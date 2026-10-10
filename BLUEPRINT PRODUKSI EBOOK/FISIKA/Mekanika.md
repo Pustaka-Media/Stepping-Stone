@@ -10,7 +10,7 @@
 
 **Batas cakupan:** Belum membahas hukum Newton, persamaan gerak, kalkulus, produk titik/silang sebagai alat hitung, atau klaim bahwa semua benda nyata memenuhi model ideal. Standar numerik seluruh seri: setiap Brief yang meminta hitungan wajib mengarahkan penulis menyertakan satuan SI pada data/hasil dan memeriksa dimensi; semua besaran numerik pada contoh harus berunit.
 
-## Bab 1: Mekanika klasik, sistem, dan model
+## Bab 1: Mekanika Klasik: Sistem, Model, dan Asumsi
 
 **Fokus bab:** Menetapkan apa yang dikaji, bagian mana yang dimodelkan, serta asumsi yang membuat prediksi mekanika berlaku.
 
@@ -86,7 +86,7 @@
 ### E. Vektor Satuan dan Pilihan Koordinat
 **Brief:** Nyatakan \(\vec{A}=A_x\hat{i}+A_y\hat{j}\) dan, di ruang, tambahkan \(A_z\hat{k}\); jelaskan bahwa vektor satuan menetapkan arah sumbu. Pilih koordinat yang memudahkan geometri tanpa mengubah besaran fisik; tunda produk titik dan silang sampai diperlukan.
 
-## Bab 5: Alat matematis dan pembacaan grafik
+## Bab 5: Aljabar, Trigonometri, dan Grafik untuk Mekanika
 
 **Fokus bab:** Menyiapkan aljabar, trigonometri, estimasi, dan grafik yang diperlukan tanpa menyelundupkan kalkulus.
 
@@ -174,7 +174,7 @@
 ### E. Batas Model Gerak Beraturan
 **Brief:** Gunakan catatan perjalanan hipotetis untuk menilai kapan kecepatan rata-rata dapat dipakai sebagai model dan kapan perubahan lokal penting. Minta penulis menyebut asumsi kecepatan konstan, bukan menyatakan benda nyata selalu bergerak seragam.
 
-## Bab 4: Percepatan konstan
+## Bab 4: Gerak Lurus dengan Percepatan Konstan
 
 **Fokus bab:** Menggunakan perubahan kecepatan bertanda dan persamaan kinematika ketika percepatan satu dimensi konstan.
 
@@ -224,7 +224,7 @@
 
 **Batas cakupan:** Tidak menganalisis gaya penyebab lintasan, gerak relativistik, hambatan udara kuantitatif, atau gerak benda tegar berotasi; dinamika melingkar ditempatkan di Buku 4.
 
-## Bab 1: Vektor posisi dan gerak dalam ruang
+## Bab 1: Vektor Posisi, Kecepatan, dan Percepatan
 
 **Fokus bab:** Memakai komponen vektor untuk menyatakan posisi, perpindahan, kecepatan, dan percepatan pada dua atau tiga dimensi.
 
@@ -300,7 +300,7 @@
 ### E. Kinematika Bukan Gaya Pusat
 **Brief:** Gunakan gerak melingkar beraturan untuk memisahkan deskripsi percepatan dari penyebabnya; gaya resultan menuju pusat baru dianalisis di Buku 4. Cegah penggunaan “gaya sentripetal” sebagai gaya tambahan yang terpisah.
 
-## Bab 5: Gerak melingkar berubah dan lintasan lengkung
+## Bab 5: Gerak Melingkar Tak Seragam dan Percepatan pada Lintasan Lengkung
 
 **Fokus bab:** Menggabungkan perubahan kelajuan dan perubahan arah pada gerak melengkung, tanpa menganalisis gaya.
 
@@ -369,7 +369,7 @@
 ### E. Massa Inersial dan Percepatan
 **Brief:** Gunakan data hipotetis untuk menguji |a|∝|F_net| pada m tetap dan |a|∝1/m pada |F_net| tetap, sesuai Hukum II Newton. Minta pembaca membuat grafik, menyatakan model/kerangka inersial, mencantumkan SI, dan memeriksa dimensi; jangan menganggap data eksperimen ideal tanpa ketidakpastian.
 
-## Bab 3: Gaya kontak dan gaya model
+## Bab 3: Gaya Normal, Gesekan, Tegangan, dan Pegas
 
 **Fokus bab:** Memilih model gaya kontak yang sesuai dengan permukaan, tali, atau pegas tanpa menganggap gaya kontak memiliki nilai tetap.
 
@@ -388,7 +388,7 @@
 ### E. Komponen Gaya pada Permukaan Miring
 **Brief:** Pilih sumbu sejajar dan tegak lurus bidang; uraikan berat menjadi mg sinθ dan mg cosθ bila θ diukur dari horizontal. Jelaskan arah komponen, normal, dan gesekan sebelum menerapkan ΣF=ma.
 
-## Bab 4: Penerapan Hukum Newton
+## Bab 4: Sistem Terhubung, Lift, dan Keseimbangan Partikel
 
 **Fokus bab:** Menyelesaikan sistem sederhana dengan diagram benda bebas, kendala gerak, dan tanda yang konsisten.
 
@@ -407,7 +407,7 @@
 ### E. Audit Solusi Dinamika
 **Brief:** Minta pembaca memeriksa setiap gaya terhadap diagram bebas, membandingkan arah a dengan ΣF, dan mengecek satuan. Sertakan jawaban yang sengaja memasukkan gaya aksi-reaksi pada satu benda agar kesalahan konsep terdeteksi.
 
-## Bab 5: Dinamika gerak melingkar dan kerangka berakselerasi
+## Bab 5: Dinamika Gerak Melingkar dan Kerangka Translasi Berakselerasi
 
 **Fokus bab:** Menggunakan komponen radial Hukum II Newton dan mengenali batas kerangka inersial.
 
@@ -564,9 +564,9 @@
 ### E. Teorema Impuls-Momentum
 **Brief:** Nyatakan \(\vec{J}_{net}=\Delta\vec{p}\) untuk sistem bermassa tetap sebagai bentuk integral Hukum II Newton; untuk gaya rata-rata, gunakan \(\vec{J}=\vec{F}_{rata}\,\Delta t\). Minta pembaca menjelaskan gaya mana yang termasuk dalam impuls total.
 
-## Bab 2: Kekekalan momentum dan pusat massa
+## Bab 2: Kekekalan Momentum pada Sistem
 
-**Fokus bab:** Menurunkan kekekalan momentum dari impuls eksternal dan menggunakan pusat massa untuk meringkas gerak sistem.
+**Fokus bab:** Menurunkan kekekalan momentum dari impuls eksternal dan menerapkannya pada sistem; definisi serta analisis pusat massa dikembangkan pada Bab 4.
 
 ### A. Gaya Internal dan Hukum III Newton
 **Brief:** Untuk sistem tertutup yang telah dipilih, tunjukkan bahwa pasangan gaya internal saling meniadakan pada jumlah gaya total ideal. Bedakan pembatalan internal dari gaya eksternal yang dapat mengubah momentum sistem.
@@ -580,8 +580,8 @@
 ### D. Momentum pada Dua Dimensi
 **Brief:** Terapkan konservasi secara terpisah pada komponen x dan y ketika impuls luar pada masing-masing sumbu dapat diabaikan. Gunakan diagram sebelum/sesudah tumbukan dan jangan menyamakan besar momentum dengan komponennya.
 
-### E. Pusat Massa dan Gerak Sistem
-**Brief:** Definisikan \(\vec{r}_{CM}=\sum_i m_i\vec{r}_i/M\) dan \(\vec{v}_{CM}=\vec{P}/M\) untuk massa tetap; jelaskan bahwa gaya luar resultan mengatur gerak pusat massa. Gunakan dua benda untuk menunjukkan gerak internal tidak menentukan lintasan CM.
+### E. Momentum Total dan Kecepatan Pusat Massa
+**Brief:** Nyatakan hubungan vektor P_total=M v_CM untuk sistem bermassa total tetap sebagai penghubung antara kekekalan momentum dan kecepatan pusat massa. Batasi bab ini pada penggunaan hubungan tersebut dalam persamaan momentum; definisi posisi dan analisis lengkap pusat massa dirujuk ke Bab 4.
 
 ## Bab 3: Tumbukan satu dimensi
 
@@ -671,7 +671,7 @@
 ### E. Tanda dan Putaran Berulang
 **Brief:** Gunakan contoh roda yang berputar beberapa putaran untuk membedakan sudut perpindahan bertanda dari jumlah putaran kumulatif. Minta pembaca menjaga konsistensi radian/putaran dan memeriksa periodisitas.
 
-## Bab 2: Torsi dan keseimbangan rotasi
+## Bab 2: Torsi, Lengan Momen, dan Keseimbangan pada Poros
 
 **Fokus bab:** Menilai kecenderungan gaya memutar benda dari titik acuan, lengan momen, dan arah torsi.
 
@@ -728,7 +728,7 @@
 ### E. Kekekalan Momentum Sudut
 **Brief:** Terapkan \(\vec{L}_{awal}=\vec{L}_{akhir}\) bila torsi eksternal resultan terhadap acuan yang dipilih nol atau dapat diabaikan. Gunakan orang menarik massa ke sumbu pada kursi putar dan bedakan perubahan ω dari perubahan L.
 
-## Bab 5: Menggelinding dan keseimbangan benda tegar
+## Bab 5: Menggelinding Tanpa Selip dan Keseimbangan Benda Tegar
 
 **Fokus bab:** Menggabungkan translasi dan rotasi serta menerapkan keseimbangan pada benda dengan ukuran nyata.
 
@@ -751,9 +751,9 @@
 
 **Fokus:** Menjelaskan interaksi gravitasi universal, medan, energi, dan gerak orbit dalam model Newtonian.
 
-**Posisi dalam seri:** Sintesis Hukum Newton, gerak melingkar, dan energi; ditempatkan setelah Buku 4, 5, dan 7.
+**Posisi dalam seri:** Cabang gravitasi setelah dinamika dan energi (Buku 4–5) serta kinematika melingkar (Buku 3); Buku 6–7 dapat dipelajari berdampingan, tetapi bukan prasyarat jalur inti.
 
-**Prasyarat:** Buku 1–7; vektor, gaya radial, kerja-energi, dan aljabar akar. Kalkulus tidak wajib untuk jalur inti.
+**Prasyarat:** Buku 1–5; khususnya vektor, Hukum Newton, gerak melingkar, kerja-energi, dan aljabar akar. Kalkulus tidak wajib untuk jalur inti.
 
 **Capaian pembelajaran:** Pembaca mampu menggunakan hukum gravitasi, medan dan potensial, pendekatan g dekat permukaan, kecepatan/periode orbit, hukum Kepler, dan kecepatan lepas dengan asumsi yang benar.
 
@@ -778,7 +778,7 @@
 ### E. Konstanta Gravitasi dan Dimensi
 **Brief:** Cantumkan G≈6,67×10⁻¹¹ N·m²/kg² dan uji dimensi F=Gm₁m₂/r². Minta pembaca membedakan G universal dari g lokal yang nilainya bergantung lokasi dan benda sumber.
 
-## Bab 2: Medan gravitasi dan percepatan g
+## Bab 2: Medan Gravitasi dan Percepatan Gravitasi Lokal
 
 **Fokus bab:** Menggambarkan gaya gravitasi per satuan massa dan menghubungkannya dengan berat serta jatuh bebas.
 
@@ -816,7 +816,7 @@
 ### E. Neraca Energi dalam Medan Gravitasi
 **Brief:** Gunakan K+U konstan untuk sistem terisolasi dari kerja nonkonservatif saat hanya gravitasi konservatif bekerja. Sajikan perpindahan radial hipotetis dan cek apakah energi akhir memungkinkan kelajuan nyata.
 
-## Bab 4: Orbit melingkar
+## Bab 4: Gerak Orbit Melingkar Newtonian
 
 **Fokus bab:** Menurunkan ciri orbit melingkar dari keseimbangan antara gaya gravitasi dan kebutuhan percepatan sentripetal.
 
@@ -827,7 +827,7 @@
 **Brief:** Turunkan v=√(GM/r) untuk benda uji bermassa jauh lebih kecil dari M pada orbit melingkar; batasi asumsi gaya lain diabaikan. Minta pemeriksaan bahwa kelajuan turun saat r membesar.
 
 ### C. Periode dan Hukum Ketiga Kepler
-**Brief:** Dari v=2πr/T, turunkan T²=4π²r³/(GM) untuk orbit melingkar benda uji; untuk dua massa sebanding, nyatakan penggantian M dengan jumlah massa pada masalah dua-benda ideal. Sebut satuan periode dan radius.
+**Brief:** Untuk dua massa titik M dan m yang saling mengorbit pada lintasan melingkar, gunakan r sebagai jarak pisah dan T²=4π²r³/[G(M+m)]; kelajuan relatifnya v_rel=2πr/T. Besar kecepatan masing-masing massa terhadap pusat massa berbeda: v_M=[m/(M+m)]v_rel dan v_m=[M/(M+m)]v_rel, dengan arah kedua kecepatan berlawanan pada tiap saat. Pada limit m≪M, hasil kembali ke T²≈4π²r³/(GM). Tandai kasus dua massa sebanding sebagai pengayaan yang merujuk hubungan pusat massa Buku 6 Bab 4; jangan samakan r dengan radius orbit salah satu massa. Gunakan M dan m dalam kg, r dalam m, T dalam s, dan G dalam m³·kg⁻¹·s⁻²; periksa dimensi persamaan.
 
 ### D. Energi Orbit Melingkar
 **Brief:** Gabungkan K=½mv² dan U=−GMm/r untuk memperoleh E=−GMm/(2r) pada orbit melingkar ideal. Tegaskan bahwa hasil ini bukan rumus energi setiap lintasan, lalu tafsirkan tanda energi terikat.
@@ -835,7 +835,7 @@
 ### E. Satelit dan Batas Orbit Ideal
 **Brief:** Analisis satelit hipotetis dengan radius diukur dari pusat Bumi, bukan dari permukaan; bandingkan periode/kelajuan tanpa memasukkan rotasi Bumi kecuali diminta. Singgung hambatan atmosfer dan gangguan orbit sebagai batas model.
 
-## Bab 5: Hukum Kepler dan kecepatan lepas
+## Bab 5: Orbit Elips, Hukum Kepler, dan Kecepatan Lepas
 
 **Fokus bab:** Menafsirkan orbit elips dan syarat energi untuk melepaskan benda dari medan gravitasi.
 
@@ -843,7 +843,7 @@
 **Brief:** Nyatakan orbit elips dengan benda pusat pada salah satu fokus, luas sapuan per waktu sama, dan hubungan periode dengan sumbu semi-mayor. Bedakan hukum empiris Kepler dari penjelasan dinamis Newton.
 
 ### B. Hubungan Kepler-Newton
-**Brief:** Tunjukkan bagaimana gravitasi Newton menjelaskan hukum ketiga pada model dua-benda ideal; untuk orbit elips, gunakan sumbu semi-mayor a, bukan radius sesaat. Batasi derivasi matematis sesuai prasyarat.
+**Brief:** Untuk pengayaan dua-benda bermassa hingga, tulis T²=4π²a_rel³/[G(M+m)], dengan a_rel sumbu semi-mayor lintasan relatif (jumlah sumbu semi-mayor orbit masing-masing massa terhadap pusat massa); untuk m≪M, gunakan pendekatan massa uji dengan M. Bedakan a_rel dari radius sesaat dan rujuk relasi pusat massa Buku 6 Bab 4 bila menurunkan gerak tiap massa. Gunakan a_rel dalam m, M dan m dalam kg, T dalam s, serta G dalam m³·kg⁻¹·s⁻².
 
 ### C. Kecepatan Lepas
 **Brief:** Turunkan v_lepas=√(2GM/r) dari energi awal minimum menuju takhingga dengan U(∞)=0, tanpa atmosfer atau dorongan lanjutan. Jelaskan bahwa ini bukan kecepatan orbit melingkar dan nyatakan radius awal.
@@ -856,17 +856,19 @@
 
 # Buku 9: Osilasi dan Gelombang Mekanik
 
-**Fokus:** Memahami osilasi mekanik dan gelombang mekanik melalui gaya pemulih, energi, redaman/pemaksaan, serta perambatan gangguan pada tali dan medium bunyi.
+**Fokus:** Memahami osilasi mekanik dan gelombang mekanik melalui gaya pemulih, energi, redaman, gaya periodik, serta perambatan gangguan pada tali dan medium bunyi.
 
-**Posisi dalam seri:** Menerapkan Hukum Newton, gaya pegas, energi, dan rotasi; menghubungkan gerak osilator lokal dengan rambatan gelombang mekanik sebagai kelanjutan kinematika dan dinamika.
+**Posisi dalam seri:** Cabang osilasi dan gelombang setelah dinamika dan energi (Buku 4–5); dapat dipelajari tanpa Buku 6–8. Rotasi Buku 7 hanya menjadi prasyarat pengayaan pada Bab 3 E.
 
-**Prasyarat:** Buku 1–7; Hukum Newton, gaya pegas linear, energi, trigonometri, dan gerak melingkar. Aljabar dan grafik cukup untuk jalur inti; kalkulus hanya diperlukan untuk penurunan gelombang atau daya yang ditandai opsional.
+**Prasyarat:** Buku 1–5; Hukum Newton, gaya pegas linear, energi, trigonometri, dan gerak melingkar. Buku 6–7 dan kalkulus tidak diperlukan untuk jalur inti; aljabar dan grafik sudah memadai.
 
-**Capaian pembelajaran:** Pembaca mampu mengenali gerak harmonik sederhana, menggunakan hubungan amplitudo-periode-frekuensi, menganalisis pegas/pendulum dan energi osilasi, menjelaskan redaman dan resonansi, membedakan gelombang transversal/longitudinal, memakai hubungan laju rambat–frekuensi–panjang gelombang, serta menganalisis energi/intensitas, superposisi, gelombang berdiri, dan Doppler bunyi pada model sederhana.
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–11 dengan model dan hasil rumus dasar tanpa derivasi kalkulus formal. Pengayaan: bandul fisik pada Bab 3 E memerlukan konsep rotasi Buku 7; penurunan daya gelombang pada Bab 8 B memerlukan kalkulus.
+
+**Capaian pembelajaran:** Pembaca mampu mengenali gerak harmonik sederhana, menggunakan hubungan amplitudo-periode-frekuensi, menganalisis pegas/bandul dan energi osilasi, menjelaskan redaman dan resonansi, membedakan gelombang transversal/longitudinal, memakai hubungan laju rambat–frekuensi–panjang gelombang, serta menganalisis energi/intensitas, superposisi, gelombang berdiri, dan Doppler bunyi pada model sederhana.
 
 **Batas cakupan:** Fokus pada osilator mekanik linear satu derajat kebebasan dan gelombang mekanik dasar pada tali serta bunyi; tidak mencakup derivasi formal persamaan diferensial parsial/Fourier, analisis matriks moda normal untuk osilasi kopel multi-derajat kebebasan, gelombang elastik kontinu atau permukaan fluida secara mendalam, optik/gelombang elektromagnetik, sistem nonlinier/parametrik, maupun respons acak.
 
-## Bab 1: Besaran osilasi dan keseimbangan
+## Bab 1: Titik Setimbang, Besaran Osilasi, dan Gerak Harmonik Sederhana
 
 **Fokus bab:** Menetapkan keadaan setimbang dan parameter yang membedakan gerak periodik dari gerak harmonik sederhana.
 
@@ -904,11 +906,11 @@
 ### E. Pegas Vertikal dan Posisi Setimbang
 **Brief:** Untuk pegas vertikal, bedakan regangan statis mg/k yang menggeser titik setimbang dari simpangan osilasi terhadap setimbang baru. Tunjukkan bahwa gravitasi menggeser posisi setimbang tetapi tidak mengubah ω pada model linear.
 
-## Bab 3: Pendulum
+## Bab 3: Bandul Sederhana dan Bandul Fisik
 
 **Fokus bab:** Menjelaskan osilasi gravitasi pendulum dan syarat pendekatan sudut kecil.
 
-### A. Pendulum Sederhana
+### A. Bandul Sederhana
 **Brief:** Modelkan bob sebagai partikel pada tali ringan tak-mulur dengan panjang ℓ, titik gantung tetap, dan hambatan diabaikan. Gambar gaya serta sudut dari vertikal; bedakan tegangan dari komponen gravitasi pemulih.
 
 ### B. Pendekatan Sudut Kecil
@@ -920,10 +922,10 @@
 ### D. Ayunan Beramplitudo Besar
 **Brief:** Jelaskan secara kualitatif bahwa periode pendulum nyata bergantung pada amplitudo ketika pendekatan sudut kecil tidak berlaku. Jangan memakai rumus sudut kecil untuk ayunan besar tanpa koreksi.
 
-### E. Pendulum Fisik sebagai Pengayaan
+### E. Bandul Fisik sebagai Pengayaan
 **Brief:** Untuk benda tegar berayun kecil pada poros tetap, gunakan T≈2π√(I/(mgd)), dengan I terhadap poros dan d jarak pusat massa ke poros. Tandai prasyarat rotasi Buku 7 dan batas sudut kecil.
 
-## Bab 4: Energi dalam GHS
+## Bab 4: Energi pada Gerak Harmonik Sederhana
 
 **Fokus bab:** Menghubungkan posisi, kelajuan, dan energi sepanjang satu siklus osilasi tanpa menganggap energi kinetik konstan.
 
@@ -942,7 +944,7 @@
 ### E. Perubahan Parameter Sistem
 **Brief:** Prediksi akibat perubahan m atau k terhadap periode dan kelajuan maksimum dengan kondisi amplitudo tetap dinyatakan. Bedakan perubahan parameter dari energi yang diberikan saat sistem mulai berosilasi.
 
-## Bab 5: Redaman, pemaksaan, dan resonansi
+## Bab 5: Osilasi Teredam, Gaya Periodik, dan Resonansi
 
 **Fokus bab:** Memperluas osilator ideal ke sistem yang kehilangan energi atau digerakkan gaya periodik.
 
@@ -959,9 +961,9 @@
 **Brief:** Gunakan satu sistem hipotetis—misalnya suspensi atau ayunan—untuk menghubungkan fase gaya pemaksa dengan daya masuk dan disipasi. Hindari klaim keselamatan/kerusakan tanpa parameter dan model.
 
 ### E. Batas Model Osilator
-**Brief:** Bedakan model pegas linear, pendulum sudut kecil, dan osilator teredam/paksa; sebutkan parameter yang diperlukan untuk prediksi kuantitatif. Persamaan diferensial lanjutan dan sistem nonlinier ditempatkan di luar cakupan buku ini.
+**Brief:** Bedakan model pegas linear, bandul sudut kecil, dan osilator teredam atau digerakkan gaya periodik; sebutkan parameter yang diperlukan untuk prediksi kuantitatif. Persamaan diferensial lanjutan dan sistem nonlinier ditempatkan di luar cakupan buku ini.
 
-## Bab 6: Gelombang mekanik dan besaran perambatan
+## Bab 6: Gelombang Mekanik: Fase, Panjang Gelombang, dan Laju Rambat
 
 **Fokus bab:** Mengubah gambaran osilator satu titik menjadi gangguan yang merambat melalui medium.
 
@@ -1004,13 +1006,13 @@
 **Fokus bab:** Menjelaskan bagaimana gelombang membawa energi dan kapan besaran daya atau intensitas dapat digunakan.
 
 ### A. Energi yang Dibawa Gelombang
-**Brief:** Bedakan energi yang berpindah bersama pola gelombang dari gerak osilasi lokal medium; gunakan satu pulsa tali dan satu gelombang bunyi sebagai perbandingan. Sebutkan bahwa medium nyata dapat menyerap energi.
+**Brief:** Bedakan energi yang berpindah bersama pola gelombang dari gerak osilasi lokal medium menggunakan pulsa pada tali; sebutkan bahwa medium nyata dapat menyerap energi. Simpan contoh bunyi sampai pengantar akustik di Bab 11.
 
 ### B. Daya Rata-Rata pada Tali
 **Brief:** Untuk gelombang sinusoidal kecil pada tali seragam, gunakan \(\overline{P}=\tfrac12\mu\omega^2A^2v\) sebagai daya rata-rata; definisikan \(\mu\), \(\omega\), \(A\), dan \(v\) beserta satuan SI, lalu cek hasil dalam watt. Tandai penurunan kalkulus sebagai opsional dan jangan gunakan rumus ini untuk bentuk gelombang atau medium lain tanpa pembenaran.
 
 ### C. Intensitas Gelombang
-**Brief:** Definisikan \(I=\overline{P}/S\) sebagai daya rata-rata yang melintasi luas \(S\) tegak lurus arah rambat, dalam W/m²; bedakan intensitas dari daya pada tali satu dimensi. Gunakan contoh sumber bunyi atau gelombang bidang dengan luas ukur yang dinyatakan.
+**Brief:** Definisikan \(I=\overline{P}/S\) sebagai daya rata-rata yang melintasi luas \(S\) tegak lurus arah rambat, dalam W/m²; bedakan intensitas dari daya pada tali satu dimensi. Gunakan gelombang bidang hipotetis dengan luas ukur yang dinyatakan; penerapan khusus pada intensitas bunyi dibahas di Bab 11.
 
 ### D. Penyebaran dari Sumber Titik
 **Brief:** Untuk sumber isotropik ideal tanpa pantulan maupun absorpsi, tunjukkan \(I=\overline{P}/(4\pi r^2)\) dan akibat \(I\propto 1/r^2\). Nyatakan \(r\) sebagai jarak dari sumber dan jangan menerapkan hukum kuadrat terbalik di dekat sumber terarah atau dalam ruang bergema.
@@ -1032,7 +1034,7 @@
 **Brief:** Jelaskan bahwa pola stabil memerlukan hubungan fase sumber yang tetap; gunakan dua sumber identik sebagai model dan tunjukkan lokasi penguatan/pelemahan secara kualitatif. Jangan menganggap dua sumber dengan frekuensi berbeda menghasilkan pola tetap.
 
 ### D. Ketukan dari Frekuensi Berdekatan
-**Brief:** Untuk dua gelombang sinusoidal beramplitudo sebanding dan frekuensi berdekatan, gunakan f_ketuk=|f₁−f₂| untuk laju perubahan kuat-lemah bunyi; bedakan frekuensi ketukan dari frekuensi rata-rata nada. Berikan contoh penyetelan dua alat musik.
+**Brief:** Untuk dua gelombang sinusoidal beramplitudo sebanding dan frekuensi berdekatan, gunakan f_ketuk=|f₁−f₂| untuk laju modulasi amplitudo; bedakan frekuensi ketukan dari frekuensi rata-rata tiap gelombang. Gunakan dua gelombang pada tali sebagai model inti dan sebutkan ketukan bunyi sebagai aplikasi yang dibahas pada Bab 11.
 
 ### E. Batas Superposisi
 **Brief:** Pisahkan interferensi linear dari tumbukan benda dan jelaskan bahwa medium tetap memenuhi asumsi model setelah gelombang lewat. Tandai efek nonlinier, disipasi kuat, dan perubahan medium sebagai alasan pola sederhana dapat gagal.
@@ -1056,7 +1058,7 @@
 ### E. Resonansi dan Contoh Instrumen
 **Brief:** Kaitkan eksitasi periodik dengan penguatan mode yang cocok pada tali gitar ideal; sebutkan pengaruh redaman dan kondisi batas nyata. Hindari klaim bahwa semua mode mendapat amplitudo sama atau resonansi menghasilkan amplitudo takhingga.
 
-## Bab 11: Gelombang bunyi dan efek Doppler
+## Bab 11: Bunyi: Laju, Intensitas, Taraf Desibel, dan Efek Doppler
 
 **Fokus bab:** Menerapkan konsep gelombang mekanik pada bunyi, tingkat intensitas, serta perubahan frekuensi akibat gerak sumber atau pengamat.
 
@@ -1070,7 +1072,7 @@
 **Brief:** Definisikan taraf bunyi β=10 log₁₀(I/I₀) dB dengan I₀=10⁻¹² W/m² sebagai acuan bunyi di udara; jelaskan bahwa dB berskala logaritmik dan bukan ukuran langsung rasa keras yang identik bagi semua pendengar. Jaga agar rasio intensitas tak berdimensi.
 
 ### D. Efek Doppler Klasik
-**Brief:** Untuk medium diam, gerak segaris, dan laju sumber/pengamat di bawah laju bunyi; tetapkan f_o sebagai frekuensi teramati dan f_s sebagai frekuensi sumber (keduanya dalam Hz), lalu gunakan \(f_o=f_s(c_s+v_o)/(c_s-v_s)\) saat saling mendekat; di sini \(v_o>0\) bila pengamat menuju sumber dan \(v_s>0\) bila sumber menuju pengamat. Saat saling menjauh, gunakan \(f_o=f_s(c_s-v_o)/(c_s+v_s)\), dengan \(v_o\) laju pengamat menjauhi sumber dan \(v_s\) laju sumber menjauhi pengamat. Ukur semua laju relatif terhadap medium, setel laju pihak diam ke nol, definisikan \(c_s\) sebagai laju bunyi dalam m/s, dan jangan mencampur tanda/arah radial.
+**Brief:** Untuk medium diam, gerak segaris, dan laju sumber/pengamat di bawah laju bunyi, definisikan f_teramati sebagai frekuensi teramati, f_sumber sebagai frekuensi sumber (Hz), dan c_bunyi sebagai laju bunyi dalam medium (m/s). Saat saling mendekat, gunakan f_teramati=f_sumber(c_bunyi+u_o)/(c_bunyi−u_s), dengan u_o>0 bila pengamat menuju sumber dan u_s>0 bila sumber menuju pengamat. Saat saling menjauh, gunakan f_teramati=f_sumber(c_bunyi−u_o)/(c_bunyi+u_s), dengan u_o laju pengamat menjauhi sumber dan u_s laju sumber menjauhi pengamat. Ukur semua laju relatif terhadap medium, setel laju pihak diam ke nol, dan gunakan komponen radial dengan tanda yang sesuai.
 
 ### E. Batas dan Aplikasi Bunyi
 **Brief:** Gunakan sirene, sonar, atau ultrasonik sebagai aplikasi dengan frekuensi sumber dan medium dinyatakan; bedakan perubahan frekuensi Doppler dari perubahan intensitas. Sebutkan secara kualitatif bahwa sumber supersonik membentuk kerucut Mach/sonic boom sehingga rumus Doppler subsonik di atas tidak berlaku.
@@ -1144,7 +1146,7 @@
 ### E. Batas Persamaan Kontinuitas Sederhana
 **Brief:** Jelaskan bahwa bentuk A₁v₁=A₂v₂ mengasumsikan massa jenis tetap dan profil kecepatan yang direpresentasikan oleh nilai rata-rata. Sebutkan perubahan model untuk fluida termampatkan atau aliran tak tunak.
 
-## Bab 4: Persamaan Bernoulli dan penerapan
+## Bab 4: Persamaan Bernoulli, Venturi, dan Hukum Torricelli
 
 **Fokus bab:** Menggunakan neraca energi aliran ideal sepanjang garis arus dan menguji kapan persamaan tidak layak dipakai.
 
@@ -1163,7 +1165,7 @@
 ### E. Kegagalan Asumsi Bernoulli
 **Brief:** Identifikasi rugi viskos—yang diperkenalkan dengan model terbatas pada Bab 5—pompa/turbin, aliran tak tunak, dan perubahan massa jenis sebagai alasan bentuk sederhana Bernoulli tidak berlaku langsung. Gunakan contoh hipotetis dan minta pembaca menyatakan koreksi yang diperlukan, bukan memaksakan persamaan.
 
-## Bab 5: Viskositas dan aliran laminar
+## Bab 5: Viskositas, Hukum Poiseuille, dan Hambatan Stokes
 
 **Fokus bab:** Memperluas model fluida ideal dengan gesekan internal pada fluida Newtonian dan contoh aliran laminar yang dibatasi asumsi jelas.
 
@@ -1182,7 +1184,7 @@
 ### E. Memilih Model Viskos
 **Brief:** Bandingkan kapan model fluida ideal cukup dengan kapan viskositas perlu diperhitungkan; gunakan contoh hipotetis aliran oli lambat atau sedimentasi bola kecil. Minta pembaca mencatat geometri, suhu, kondisi aliran, serta asumsi Newtonian sebelum memakai Poiseuille atau Stokes.
 
-## Bab 6: Bilangan Reynolds dan rezim aliran
+## Bab 6: Bilangan Reynolds, Rezim Aliran, dan Koefisien Hambatan
 
 **Fokus bab:** Menggunakan skala inersia dan viskositas untuk mengenali rezim aliran serta batas penggunaan model hambatan.
 
@@ -1251,7 +1253,7 @@
 ### E. Kesetaraan dengan Newton
 **Brief:** Bandingkan persamaan Lagrange dan Newton pada satu massa dalam koordinat Kartesius untuk menunjukkan kesetaraan prediksi, bukan hukum fisika baru. Minta pembaca menyebut kondisi kerangka dan potensial yang digunakan.
 
-## Bab 3: Contoh sistem Lagrange
+## Bab 3: Penerapan Lagrange: Bandul, Mesin Atwood, dan Gaya Pusat
 
 **Fokus bab:** Menggunakan koordinat umum untuk menyederhanakan sistem dengan kendala dan membandingkan hasilnya dengan deskripsi Newtonian.
 
@@ -1289,7 +1291,7 @@
 ### E. Simetri dan Teorema Noether
 **Brief:** Perkenalkan secara konseptual bahwa simetri kontinu menghasilkan besaran kekal dalam kerangka Teorema Noether; kaitkan translasi/rotasi/waktu dengan momentum/energi. Batasi pembuktian penuh dan teori medan di luar seri ini.
 
-## Bab 5: Kendala, gaya umum, dan batas formulasi
+## Bab 5: Kendala, Gaya Umum, dan Batas Metode Lagrange
 
 **Fokus bab:** Memilih cara memasukkan kendala dan menilai kapan pendekatan Lagrange memberi manfaat nyata.
 
