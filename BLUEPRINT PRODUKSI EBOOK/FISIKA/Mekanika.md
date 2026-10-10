@@ -854,17 +854,17 @@
 ### E. Batas Hukum Gravitasi Newton
 **Brief:** Sebut pengaruh massa terdistribusi, benda ketiga, atmosfer, dan koreksi relativistik pada konteks yang sesuai. Nyatakan kapan model massa titik dan orbit Kepler cukup akurat serta kapan perlu teori lain.
 
-# Buku 9: Osilasi dan Gerak Periodik
+# Buku 9: Osilasi dan Gelombang Mekanik
 
-**Fokus:** Memahami gerak berulang melalui keseimbangan, gaya pemulih, energi, serta respons terhadap redaman dan pemaksaan.
+**Fokus:** Memahami osilasi mekanik dan gelombang mekanik melalui gaya pemulih, energi, redaman/pemaksaan, serta perambatan gangguan pada tali dan medium bunyi.
 
-**Posisi dalam seri:** Menerapkan Hukum Newton, gaya pegas, energi, dan rotasi; menjadi dasar konsep gelombang tanpa membahas perambatan gelombang secara penuh.
+**Posisi dalam seri:** Menerapkan Hukum Newton, gaya pegas, energi, dan rotasi; menghubungkan gerak osilator lokal dengan rambatan gelombang mekanik sebagai kelanjutan kinematika dan dinamika.
 
-**Prasyarat:** Buku 1–7; Hukum Newton, gaya pegas linear, energi, trigonometri, dan gerak melingkar. Diferensiasi hanya diperlukan pada penurunan opsional.
+**Prasyarat:** Buku 1–7; Hukum Newton, gaya pegas linear, energi, trigonometri, dan gerak melingkar. Aljabar dan grafik cukup untuk jalur inti; kalkulus hanya diperlukan untuk penurunan gelombang atau daya yang ditandai opsional.
 
-**Capaian pembelajaran:** Pembaca mampu mengenali gerak harmonik sederhana, menggunakan hubungan amplitudo-periode-frekuensi, menganalisis pegas/pendulum dan energi osilasi, serta menjelaskan pengaruh redaman, gaya periodik, dan resonansi.
+**Capaian pembelajaran:** Pembaca mampu mengenali gerak harmonik sederhana, menggunakan hubungan amplitudo-periode-frekuensi, menganalisis pegas/pendulum dan energi osilasi, menjelaskan redaman dan resonansi, membedakan gelombang transversal/longitudinal, memakai hubungan laju rambat–frekuensi–panjang gelombang, serta menganalisis energi/intensitas, superposisi, gelombang berdiri, dan Doppler bunyi pada model sederhana.
 
-**Batas cakupan:** Fokus pada osilator mekanik linear dan model ideal; tidak menurunkan teori gelombang, sistem nonlinier umum, atau respons acak.
+**Batas cakupan:** Fokus pada osilator mekanik linear satu derajat kebebasan dan gelombang mekanik dasar pada tali serta bunyi; tidak mencakup derivasi formal persamaan diferensial parsial/Fourier, analisis matriks moda normal untuk osilasi kopel multi-derajat kebebasan, gelombang elastik kontinu atau permukaan fluida secara mendalam, optik/gelombang elektromagnetik, sistem nonlinier/parametrik, maupun respons acak.
 
 ## Bab 1: Besaran osilasi dan keseimbangan
 
@@ -961,17 +961,131 @@
 ### E. Batas Model Osilator
 **Brief:** Bedakan model pegas linear, pendulum sudut kecil, dan osilator teredam/paksa; sebutkan parameter yang diperlukan untuk prediksi kuantitatif. Persamaan diferensial lanjutan dan sistem nonlinier ditempatkan di luar cakupan buku ini.
 
+## Bab 6: Gelombang mekanik dan besaran perambatan
+
+**Fokus bab:** Mengubah gambaran osilator satu titik menjadi gangguan yang merambat melalui medium.
+
+### A. Gelombang sebagai Perambatan Gangguan
+**Brief:** Bedakan gerak lokal partikel medium dari perpindahan pola gelombang; gunakan pulsa pada tali untuk menunjukkan bahwa energi merambat sementara bagian tali berosilasi di sekitar posisi setimbang. Nyatakan bahwa gelombang mekanik memerlukan medium.
+
+### B. Gelombang Transversal dan Longitudinal
+**Brief:** Klasifikasikan arah osilasi partikel terhadap arah rambat; gunakan tali tegang sebagai contoh transversal dan rapatan-regangan udara sebagai contoh longitudinal. Jangan menganggap semua gelombang permukaan murni transversal.
+
+### C. Panjang Gelombang dan Fase
+**Brief:** Definisikan λ sebagai jarak dua titik berfase sama yang berurutan pada saat yang sama; nyatakan λ dalam meter dan fase dalam radian. Hubungkan amplitudo, periode, dan frekuensi gelombang dengan definisi osilasi di Bab 1 tanpa mengulang penurunan GHS.
+
+### D. Frekuensi Sumber dan Laju Rambat
+**Brief:** Untuk gelombang periodik pada model nondispersif, gunakan v=λf dengan v dalam m/s, λ dalam m, dan f dalam Hz; periksa konsistensi satuan. Jelaskan bahwa frekuensi mengikuti sumber, sedangkan laju rambat ditentukan medium/model, sehingga perubahan f oleh sumber pada medium sama mengubah λ.
+
+### E. Laju Gelombang dan Laju Partikel Medium
+**Brief:** Bedakan kelajuan pola yang merambat dari kelajuan sesaat partikel medium yang berosilasi; gunakan sketsa satu titik tali dan beberapa puncak gelombang. Hindari menafsirkan v=λf sebagai kecepatan material tali atau udara.
+
+## Bab 7: Gelombang berjalan pada tali
+
+**Fokus bab:** Memakai model sinusoidal dan sifat tali tegang untuk memprediksi arah serta laju rambat gelombang.
+
+### A. Bentuk Gelombang Sinusoidal
+**Brief:** Tulis \(y(x,t)=A\sin(kx-\omega t+\phi)\) untuk gelombang transversal ideal yang merambat ke +x; definisikan \(k=2\pi/\lambda\), \(\omega=2\pi f\), dan fase awal \(\phi\). Tunjukkan bahwa tanda +\(\omega t\) menggambarkan arah −x, serta bedakan koordinat x dari simpangan y.
+
+### B. Laju Rambat pada Tali Tegang
+**Brief:** Sajikan \(v=\sqrt{F_T/\mu}\) sebagai hasil model tali seragam, dengan \(F_T\) besar tegangan tali dalam N dan \(\mu\) massa per panjang dalam kg/m; verifikasi hasil dalam m/s. Nyatakan asumsi tali fleksibel, tegangan seragam, simpangan kecil, dan redaman diabaikan.
+
+### C. Peran Medium dan Sumber
+**Brief:** Pada tali ideal nondispersif, bandingkan perubahan \(F_T\) atau \(\mu\) yang mengubah laju rambat saat frekuensi sumber tetap dengan perubahan frekuensi sumber yang pada tegangan tetap mengubah \(\lambda\) melalui \(v=\lambda f\). Gunakan satu contoh numerik hipotetis dan pertahankan satuan SI serta tegangan positif sepanjang tali.
+
+### D. Refleksi Pulsa pada Batas
+**Brief:** Gambarkan pulsa yang dipantulkan pada ujung tetap dan ujung bebas; jelaskan pembalikan fase hanya pada ujung tetap dalam model ideal. Bedakan refleksi dari perubahan laju rambat dan nyatakan bahwa sambungan dua medium dapat menghasilkan transmisi.
+
+### E. Batas Model Gelombang Tali
+**Brief:** Audit penggunaan tali homogen, gelombang kecil, tegangan tetap, dan medium tanpa dispersi/serapan berarti. Jangan menggeneralisasi rumus laju tali ke bunyi atau membran tanpa model elastisitas yang sesuai.
+
+## Bab 8: Energi, daya, dan intensitas gelombang
+
+**Fokus bab:** Menjelaskan bagaimana gelombang membawa energi dan kapan besaran daya atau intensitas dapat digunakan.
+
+### A. Energi yang Dibawa Gelombang
+**Brief:** Bedakan energi yang berpindah bersama pola gelombang dari gerak osilasi lokal medium; gunakan satu pulsa tali dan satu gelombang bunyi sebagai perbandingan. Sebutkan bahwa medium nyata dapat menyerap energi.
+
+### B. Daya Rata-Rata pada Tali
+**Brief:** Untuk gelombang sinusoidal kecil pada tali seragam, gunakan \(\overline{P}=\tfrac12\mu\omega^2A^2v\) sebagai daya rata-rata; definisikan \(\mu\), \(\omega\), \(A\), dan \(v\) beserta satuan SI, lalu cek hasil dalam watt. Tandai penurunan kalkulus sebagai opsional dan jangan gunakan rumus ini untuk bentuk gelombang atau medium lain tanpa pembenaran.
+
+### C. Intensitas Gelombang
+**Brief:** Definisikan \(I=\overline{P}/S\) sebagai daya rata-rata yang melintasi luas \(S\) tegak lurus arah rambat, dalam W/m²; bedakan intensitas dari daya pada tali satu dimensi. Gunakan contoh sumber bunyi atau gelombang bidang dengan luas ukur yang dinyatakan.
+
+### D. Penyebaran dari Sumber Titik
+**Brief:** Untuk sumber isotropik ideal tanpa pantulan maupun absorpsi, tunjukkan \(I=\overline{P}/(4\pi r^2)\) dan akibat \(I\propto 1/r^2\). Nyatakan \(r\) sebagai jarak dari sumber dan jangan menerapkan hukum kuadrat terbalik di dekat sumber terarah atau dalam ruang bergema.
+
+### E. Batas Neraca Energi
+**Brief:** Hubungkan amplitudo, frekuensi, medium, dan daya hanya dalam model yang telah disebut; misalnya daya tali berbanding A² untuk parameter lain tetap. Minta pembaca membedakan perubahan daya sumber dari perubahan intensitas akibat geometri atau absorpsi.
+
+## Bab 9: Superposisi, interferensi, dan ketukan
+
+**Fokus bab:** Menganalisis hasil tumpang-tindih gelombang tanpa mencampuradukkan gangguan sesaat dan interaksi permanen.
+
+### A. Prinsip Superposisi
+**Brief:** Untuk medium linear dan simpangan kecil, jumlahkan simpangan sesaat dari gelombang yang bertemu; gunakan dua pulsa pada tali sebagai contoh. Nyatakan bahwa prinsip ini tidak otomatis berlaku untuk amplitudo besar atau medium nonlinier.
+
+### B. Interferensi Konstruktif dan Destruktif
+**Brief:** Bandingkan gelombang berfrekuensi sama yang sefase dan berlawanan fase; hubungkan penguatan/pelemahan dengan beda fase atau beda lintasan. Definisikan titik pengamatan dan hindari menyebut pelemahan setempat sebagai hilangnya energi total.
+
+### C. Sumber Koheren dan Pola Interferensi
+**Brief:** Jelaskan bahwa pola stabil memerlukan hubungan fase sumber yang tetap; gunakan dua sumber identik sebagai model dan tunjukkan lokasi penguatan/pelemahan secara kualitatif. Jangan menganggap dua sumber dengan frekuensi berbeda menghasilkan pola tetap.
+
+### D. Ketukan dari Frekuensi Berdekatan
+**Brief:** Untuk dua gelombang sinusoidal beramplitudo sebanding dan frekuensi berdekatan, gunakan f_ketuk=|f₁−f₂| untuk laju perubahan kuat-lemah bunyi; bedakan frekuensi ketukan dari frekuensi rata-rata nada. Berikan contoh penyetelan dua alat musik.
+
+### E. Batas Superposisi
+**Brief:** Pisahkan interferensi linear dari tumbukan benda dan jelaskan bahwa medium tetap memenuhi asumsi model setelah gelombang lewat. Tandai efek nonlinier, disipasi kuat, dan perubahan medium sebagai alasan pola sederhana dapat gagal.
+
+## Bab 10: Gelombang berdiri dan resonansi pada tali
+
+**Fokus bab:** Menghubungkan gelombang yang berlawanan arah dengan pola simpul, perut, dan frekuensi alami tali berujung tetap.
+
+### A. Terbentuknya Gelombang Berdiri
+**Brief:** Bentuk pola berdiri dari superposisi dua gelombang berfrekuensi dan amplitudo sama yang merambat berlawanan arah pada medium linear. Bedakan pola ruang yang tetap dari aliran energi bersih gelombang berjalan.
+
+### B. Simpul dan Perut
+**Brief:** Definisikan simpul sebagai titik dengan simpangan selalu nol dan perut sebagai titik dengan amplitudo maksimum; tunjukkan jarak simpul berurutan λ/2 dan simpul ke perut terdekat λ/4. Gunakan sketsa pada waktu berbeda.
+
+### C. Syarat Batas Tali Berujung Tetap
+**Brief:** Untuk tali seragam panjang L dengan kedua ujung tetap, gunakan L=nλ_n/2 sehingga λ_n=2L/n untuk n=1,2,3,…; jelaskan bahwa kedua ujung harus menjadi simpul. Jangan memakai syarat ini untuk ujung bebas atau kolom udara.
+
+### D. Frekuensi Dasar dan Harmonik
+**Brief:** Gabungkan syarat batas dengan laju tali v untuk memperoleh f_n=nv/(2L); identifikasi f₁ sebagai frekuensi dasar dan n>1 sebagai harmonik. Periksa satuan Hz dan nyatakan bahwa tegangan serta μ dianggap tetap.
+
+### E. Resonansi dan Contoh Instrumen
+**Brief:** Kaitkan eksitasi periodik dengan penguatan mode yang cocok pada tali gitar ideal; sebutkan pengaruh redaman dan kondisi batas nyata. Hindari klaim bahwa semua mode mendapat amplitudo sama atau resonansi menghasilkan amplitudo takhingga.
+
+## Bab 11: Gelombang bunyi dan efek Doppler
+
+**Fokus bab:** Menerapkan konsep gelombang mekanik pada bunyi, tingkat intensitas, serta perubahan frekuensi akibat gerak sumber atau pengamat.
+
+### A. Bunyi sebagai Gelombang Mekanik
+**Brief:** Jelaskan bunyi di udara sebagai rapatan-regangan longitudinal yang memerlukan medium; bedakan gerak partikel udara dari arah rambat dan nyatakan bahwa bunyi tidak merambat di vakum. Bandingkan secara kualitatif padat, cair, dan gas tanpa menyamakan semua lajunya.
+
+### B. Laju Bunyi dalam Medium
+**Brief:** Nyatakan bahwa laju bunyi ditentukan sifat elastis dan massa jenis medium serta dapat berubah dengan suhu; gunakan sekitar 343 m/s hanya sebagai perkiraan udara kering dekat 20 °C. Cantumkan medium dan kondisi pada setiap perhitungan, bukan memakai satu nilai universal.
+
+### C. Intensitas dan Taraf Desibel
+**Brief:** Definisikan taraf bunyi β=10 log₁₀(I/I₀) dB dengan I₀=10⁻¹² W/m² sebagai acuan bunyi di udara; jelaskan bahwa dB berskala logaritmik dan bukan ukuran langsung rasa keras yang identik bagi semua pendengar. Jaga agar rasio intensitas tak berdimensi.
+
+### D. Efek Doppler Klasik
+**Brief:** Untuk medium diam, gerak segaris, dan laju sumber/pengamat di bawah laju bunyi; tetapkan f_o sebagai frekuensi teramati dan f_s sebagai frekuensi sumber (keduanya dalam Hz), lalu gunakan \(f_o=f_s(c_s+v_o)/(c_s-v_s)\) saat saling mendekat; di sini \(v_o>0\) bila pengamat menuju sumber dan \(v_s>0\) bila sumber menuju pengamat. Saat saling menjauh, gunakan \(f_o=f_s(c_s-v_o)/(c_s+v_s)\), dengan \(v_o\) laju pengamat menjauhi sumber dan \(v_s\) laju sumber menjauhi pengamat. Ukur semua laju relatif terhadap medium, setel laju pihak diam ke nol, definisikan \(c_s\) sebagai laju bunyi dalam m/s, dan jangan mencampur tanda/arah radial.
+
+### E. Batas dan Aplikasi Bunyi
+**Brief:** Gunakan sirene, sonar, atau ultrasonik sebagai aplikasi dengan frekuensi sumber dan medium dinyatakan; bedakan perubahan frekuensi Doppler dari perubahan intensitas. Sebutkan secara kualitatif bahwa sumber supersonik membentuk kerucut Mach/sonic boom sehingga rumus Doppler subsonik di atas tidak berlaku.
+
 # Buku 10: Mekanika Fluida Dasar
 
-**Fokus:** Menganalisis fluida diam dan aliran ideal melalui tekanan, gaya apung, kontinuitas, serta Bernoulli.
+**Fokus:** Menganalisis fluida diam dan aliran melalui tekanan, gaya apung, kontinuitas, Bernoulli, viskositas Newtonian dasar, dan bilangan Reynolds.
 
-**Posisi dalam seri:** Jalur lanjutan terapan setelah gaya dan energi; dapat dipelajari setelah Buku 5 tanpa harus menunggu cabang momentum Buku 6 atau mengubah urutan inti mekanika.
+**Posisi dalam seri:** Jalur lanjutan terapan setelah gaya dan energi; dapat dipelajari setelah Buku 5 tanpa harus menunggu cabang momentum Buku 6 atau mengubah urutan inti mekanika. Urutan bab bergerak dari hidrostatika dan aliran ideal menuju efek viskos.
 
-**Prasyarat:** Buku 1–5; gaya, tekanan sebagai gaya per luas, energi, aljabar, dan luas penampang. Tidak memerlukan kalkulus untuk jalur inti.
+**Prasyarat:** Buku 1–5; gaya, tekanan sebagai gaya per luas, energi, aljabar, massa jenis, dan luas penampang. Tidak memerlukan kalkulus untuk jalur inti; rumus aliran pipa/drag lanjutan disajikan beserta asumsi, bukan diturunkan dengan kalkulus.
 
-**Capaian pembelajaran:** Pembaca mampu menghitung massa jenis/tekanan, memakai prinsip Pascal dan Archimedes, menerapkan kontinuitas massa, serta menggunakan Bernoulli hanya pada aliran yang memenuhi asumsi.
+**Capaian pembelajaran:** Pembaca mampu menghitung massa jenis/tekanan, memakai prinsip Pascal dan Archimedes, menerapkan kontinuitas dan Bernoulli dengan memeriksa asumsi, serta mengenali viskositas, aliran laminar, bilangan Reynolds, dan batas rumus drag sederhana.
 
-**Batas cakupan:** Fluida ideal atau hidrostatika dasar; viskositas kuantitatif, turbulensi, persamaan Navier–Stokes, aliran kompresibel, dan tegangan permukaan tidak dibahas mendalam.
+**Batas cakupan:** Mencakup hidrostatika, aliran ideal, dan pengantar kuantitatif fluida Newtonian pada kondisi terbatas; turbulensi dibahas secara kualitatif. Tidak menurunkan persamaan Navier–Stokes, memodelkan turbulensi secara rinci, atau membahas aliran kompresibel, MHD, fluida non-Newtonian, CFD, dan tegangan permukaan secara mendalam.
 
 ## Bab 1: Massa jenis dan tekanan hidrostatik
 
@@ -1047,7 +1161,45 @@
 **Brief:** Turunkan v≈√(2gh) dari Bernoulli untuk lubang kecil pada reservoir besar, dengan permukaan dan lubang pada tekanan sama serta kecepatan permukaan diabaikan; h adalah beda tinggi vertikal permukaan-lubang. Nyatakan v dalam m/s, cek dimensi, dan sebutkan batas model.
 
 ### E. Kegagalan Asumsi Bernoulli
-**Brief:** Identifikasi rugi viskos, pompa/turbin, aliran tak tunak, dan perubahan massa jenis sebagai alasan bentuk sederhana Bernoulli tidak berlaku langsung. Gunakan contoh hipotetis dan minta pembaca menyatakan koreksi yang diperlukan, bukan memaksakan persamaan.
+**Brief:** Identifikasi rugi viskos—yang diperkenalkan dengan model terbatas pada Bab 5—pompa/turbin, aliran tak tunak, dan perubahan massa jenis sebagai alasan bentuk sederhana Bernoulli tidak berlaku langsung. Gunakan contoh hipotetis dan minta pembaca menyatakan koreksi yang diperlukan, bukan memaksakan persamaan.
+
+## Bab 5: Viskositas dan aliran laminar
+
+**Fokus bab:** Memperluas model fluida ideal dengan gesekan internal pada fluida Newtonian dan contoh aliran laminar yang dibatasi asumsi jelas.
+
+### A. Viskositas Dinamis dan Kinematik
+**Brief:** Definisikan viskositas dinamis η dalam Pa·s dan viskositas kinematik ν=η/ρ dalam m²/s; bedakan keduanya dari massa jenis ρ. Jelaskan secara kualitatif bahwa viskositas mengukur respons geser dan nilainya dapat bergantung pada suhu serta jenis fluida.
+
+### B. Geser Newtonian dan Aliran Laminar
+**Brief:** Untuk dua lapisan dengan beda laju Δv dan jarak Δy, gunakan besar tegangan geser τ≈ηΔv/Δy dalam model Newtonian sederhana; cek τ dalam Pa dan nyatakan arah gaya geser menentang gerak relatif. Perkenalkan profil kecepatan laminar dan kondisi no-slip di dinding tanpa menurunkan gradien dengan kalkulus.
+
+### C. Hukum Poiseuille sebagai Model Terbatas
+**Brief:** Sajikan Q=πR⁴Δp/(8ηL) untuk fluida Newtonian yang mengalir tunak, inkompresibel, laminar, berkembang penuh dengan no-slip pada pipa lurus berpenampang lingkaran berjari-jari R; Δp positif dari hulu ke hilir dan Q searah penurunan tekanan. Definisikan R dalam m, L dalam m, Δp dalam Pa, dan η dalam Pa·s; verifikasi Q dalam m³/s, serta nyatakan bahwa penurunan profil parabola memerlukan kalkulus dan bukan bagian jalur inti.
+
+### D. Hambatan Stokes pada Bola Kecil
+**Brief:** Untuk bola kaku berjari-jari r yang bergerak perlahan relatif terhadap fluida Newtonian, gunakan besar gaya hambat F_D=6πηr v_rel dengan arah berlawanan terhadap kecepatan relatif; nyatakan η dalam Pa·s, r dalam m, v_rel dalam m/s, dan gaya dalam N. Batasi pada Re≪1, bola jauh dari dinding, dan aliran tanpa gangguan besar; jangan pakai hukum Stokes pada kendaraan atau aliran cepat.
+
+### E. Memilih Model Viskos
+**Brief:** Bandingkan kapan model fluida ideal cukup dengan kapan viskositas perlu diperhitungkan; gunakan contoh hipotetis aliran oli lambat atau sedimentasi bola kecil. Minta pembaca mencatat geometri, suhu, kondisi aliran, serta asumsi Newtonian sebelum memakai Poiseuille atau Stokes.
+
+## Bab 6: Bilangan Reynolds dan rezim aliran
+
+**Fokus bab:** Menggunakan skala inersia dan viskositas untuk mengenali rezim aliran serta batas penggunaan model hambatan.
+
+### A. Bilangan Reynolds
+**Brief:** Definisikan Re=ρUL/η=UL/ν dengan U laju karakteristik, L panjang karakteristik, ρ massa jenis, dan η viskositas dinamis, U dalam m/s, L dalam m, ρ dalam kg/m³, η dalam Pa·s, dan ν dalam m²/s; tunjukkan bahwa Re tak berdimensi. Gunakan laju relatif terhadap fluida dan jangan mencampur η dengan μ massa per panjang pada gelombang tali.
+
+### B. Memilih Panjang Karakteristik
+**Brief:** Tetapkan L sesuai geometri—misalnya diameter bagian dalam untuk pipa atau diameter bola untuk aliran mengitari bola—dan nyatakan pilihan itu sebelum menghitung Re. Bandingkan dua pilihan skala hanya bila definisinya dijelaskan; nilai kritis tidak boleh dipindahkan antar-geometri begitu saja.
+
+### C. Laminar, Transisi, dan Turbulen
+**Brief:** Bedakan aliran laminar yang berlapis dari aliran turbulen yang berfluktuasi dan rezim transisi di antaranya. Untuk pipa bundar lurus, berikan ambang sekitar Re<2300 dan Re>4000 hanya sebagai pedoman eksperimen; jelaskan bahwa gangguan, kekasaran, dan kondisi masuk dapat menggeser transisi.
+
+### D. Koefisien Hambatan
+**Brief:** Definisikan C_D=F_D/(½ρU²S) menggunakan besar gaya hambat F_D dalam N, luas frontal S dalam m² tegak lurus aliran, dan U relatif terhadap fluida; verifikasi bahwa C_D tak berdimensi. Jelaskan ketergantungannya pada Re, bentuk, dan orientasi, serta bedakan rezim Re≪1 yang memungkinkan hukum Stokes dari aliran inersial.
+
+### E. Aplikasi dan Batas Rezim
+**Brief:** Bandingkan secara kualitatif asap tipis, aliran dalam pipa, dan udara di sekitar kendaraan untuk menunjukkan peran skala serta kecepatan. Gunakan Re sebagai alat klasifikasi, bukan pengganti penyelesaian aliran; turbulensi kuantitatif, persamaan Navier–Stokes, dan fluida non-Newtonian tetap di luar cakupan.
 
 # Buku 11: Pengantar Mekanika Analitik (Jalur Lanjutan)
 
