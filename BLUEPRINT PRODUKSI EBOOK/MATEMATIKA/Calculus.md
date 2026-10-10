@@ -523,7 +523,7 @@
 <details>
 <summary>C. Definisi Turunan di Satu Titik</summary>
 
-**Brief:** Definisikan f′(a)=lim h→0 [f(a+h)−f(a)]/h jika limit hingga ada, serta jelaskan bahwa turunan adalah bilangan kemiringan lokal. Bandingkan definisi setara lim x→a [f(x)−f(a)]/(x−a); latihan meminta kedua bentuk dikenali.
+**Brief:** Untuk titik interior a dari domain f, definisikan f′(a)=lim_{h→0, h≠0, a+h∈domain f}[f(a+h)−f(a)]/h jika limit dua sisi yang hingga ada. Tunjukkan bentuk setara lim_{x→a, x∈domain f, x≠a}[f(x)−f(a)]/(x−a). Jelaskan bahwa f(a) harus terdefinisi; bedakan turunan dua sisi dari turunan satu sisi yang mungkin dibahas di batas domain.
 
 </details>
 
@@ -556,7 +556,7 @@
 <details>
 <summary>B. Posisi, Kecepatan Sesaat, dan Percepatan</summary>
 
-**Brief:** Untuk posisi s(t), definisikan kecepatan v=s′ dan percepatan a=v′=s″; bedakan kecepatan bertanda dari laju |v|. Pakai contoh gerak satu dimensi dengan satuan konsisten dan minta pembaca menafsirkan tanda v serta a pada waktu tertentu.
+**Brief:** Jika turunan terkait ada, untuk posisi s(t) definisikan kecepatan v(t)=s′(t) dan percepatan a(t)=v′(t)=s″(t); bedakan kecepatan bertanda v dari laju |v|. Pakai gerak satu dimensi dengan satuan konsisten (misalnya meter, detik, meter/detik, meter/detik²) dan minta pembaca menafsirkan tanda v serta a pada waktu tertentu.
 
 </details>
 
@@ -570,14 +570,14 @@
 <details>
 <summary>D. Tanda dan Besar Turunan pada Grafik</summary>
 
-**Brief:** Hubungkan f′(a)&gt;0, f′(a)&lt;0, dan f′(a)=0 dengan kecenderungan naik, turun, dan garis singgung mendatar di sekitar a, tanpa menyimpulkan ekstrem hanya dari satu titik. Minta pembaca membandingkan kemiringan pada beberapa lokasi grafik.
+**Brief:** Tafsirkan tanda f′(a) sebagai tanda hasil bagi perubahan dekat a: jika f′(a)&gt;0, maka untuk x cukup dekat di kanan a berlaku f(x)&gt;f(a), dan di kiri berlaku f(x)&lt;f(a); f′(a)=0 memberi garis singgung mendatar. Ini tidak dengan sendirinya membuktikan f monoton pada seluruh lingkungan atau memiliki ekstrem. Berikan grafik pembanding dan minta pembaca memisahkan klaim lokal dari uji tanda turunan pada interval.
 
 </details>
 
 <details>
-<summary>E. Membedakan Laju Rata-Rata dan Laju Sesaat</summary>
+<summary>E. Mengestimasi Kecepatan Sesaat dari Data Posisi</summary>
 
-**Brief:** Bandingkan kemiringan sekant pada interval berhingga dengan kemiringan garis singgung di satu saat; gunakan tabel posisi-waktu dan grafik halus. Sertakan data yang berubah arah agar pembaca tidak menyamakan rata-rata dengan nilai sesaat atau jarak tempuh dengan perpindahan.
+**Brief:** Dari posisi s(t₀−h), s(t₀), dan s(t₀+h), bandingkan taksiran satu sisi [s(t₀+h)−s(t₀)]/h dan [s(t₀)−s(t₀−h)]/h dengan beda tengah [s(t₀+h)−s(t₀−h)]/(2h) untuk s′(t₀). Kerjakan data polinomial dengan turunan eksak dan data berderau; bandingkan saat h mengecil, sertakan satuan, dan jelaskan bahwa data diskret hanya memberi estimasi.
 
 </details>
 
@@ -617,7 +617,7 @@
 <details>
 <summary>E. Pangkat Bulat Negatif dari Definisi Turunan</summary>
 
-**Brief:** Turunkan (1/x)′=−1/x² langsung dari hasil bagi selisih untuk x≠0. Untuk n bilangan bulat positif, turunkan (x⁻ⁿ)′=−n x⁻ⁿ⁻¹ dengan memfaktorkan ((x+h)ⁿ−xⁿ)/h sebelum mengambil limit, bukan dengan mengasumsikan aturan pangkat negatif yang belum dibuktikan. Nyatakan domain x≠0 dan cek hasil pada n=1,2.
+**Brief:** Untuk n bilangan bulat positif, x≠0, dan h cukup kecil sehingga x+h≠0, tulis hasil bagi selisih x⁻ⁿ sebagai −[((x+h)ⁿ−xⁿ)/h]/[xⁿ(x+h)ⁿ]. Faktorkan pembilang menjadi Σ_{j=0}^{n−1}(x+h)^{n−1−j}xʲ, ambil limit, dan simpulkan (x⁻ⁿ)′=−n x⁻ⁿ⁻¹; kasus n=1 memberi turunan 1/x. Minta pembaca memeriksa n=1,2 dan tidak mengutip aturan pangkat negatif sebelum dibuktikan.
 
 </details>
 
@@ -657,7 +657,7 @@
 <details>
 <summary>E. Turunan Trigonometri saat Masukan Berderajat</summary>
 
-**Brief:** Bandingkan sin x dengan sin(πx/180): aturan rantai menghasilkan faktor π/180 jika x dinyatakan dalam derajat. Minta penulis menurunkan faktor tersebut, lalu berikan soal yang sengaja menghilangkannya agar pembaca dapat mengoreksi kesalahan satuan sudut.
+**Brief:** Jika x menyatakan besar sudut dalam derajat, tulis sin(x°)=sin(πx/180) dan turunkan dari hasil bagi selisih dengan α=π/180 serta limit sin(αh)/(αh)→1 (dengan αh dalam radian); hasilnya (d/dx)sin(x°)=α cos(αx). Jangan memakai aturan rantai yang baru dibahas di Buku 4. Bandingkan dengan masukan dalam radian dan minta pembaca memeriksa faktor konversi.
 
 </details>
 
@@ -709,7 +709,7 @@
 <details>
 <summary>A. Linearisasi sebagai Model Tangen Lokal</summary>
 
-**Brief:** Definisikan L(x)=f(a)+f′(a)(x−a) untuk f terdiferensialkan di a dan jelaskan bahwa model ini mencocokkan nilai serta kemiringan di titik acuan. Sketsakan f dan L dekat a; latihan membandingkan akurasi dekat dan jauh dari a.
+**Brief:** Definisikan L(x)=f(a)+f′(a)(x−a) untuk f terdiferensialkan di a. Nyatakan bahwa [f(x)−L(x)]/|x−a|→0 saat x→a (atau gunakan notasi o(|x−a|) setelah dijelaskan), sehingga galat relatif terhadap |x−a| mengecil secara lokal. Sketsakan f dan L dekat a, bedakan pendekatan dari kesamaan tepat, lalu bandingkan akurasi dekat dan jauh dari a.
 
 </details>
 
@@ -4258,14 +4258,14 @@
 <details>
 <summary>C. Bukti Langsung dan Kontraposisi</summary>
 
-**Brief:** Susun bukti langsung dengan mengambil hipotesis dan menurunkan kesimpulan; pilih kontraposisi bila negasi kesimpulan memberi struktur lebih mudah. Kerjakan pernyataan keterbatasan nilai mutlak; latihan menandai titik penggunaan setiap asumsi.
+**Brief:** Buktikan bahwa jika |x|≤ε untuk setiap ε&gt;0, maka x=0; tulis juga kontrapositifnya, yakni x≠0 mengakibatkan ada ε&gt;0 dengan |x|&gt;ε. Tunjukkan pilihan ε=|x|/2, bedakan negasi kesimpulan dari kontraposisi, dan tandai asumsi yang digunakan.
 
 </details>
 
 <details>
 <summary>D. Kontradiksi, Induksi, dan Contoh Penyangkal</summary>
 
-**Brief:** Bedakan kontradiksi dari kontraposisi, uraikan basis dan langkah induksi, serta gunakan satu contoh tandingan untuk menolak klaim universal. Sertakan pembuktian sederhana tentang jumlah; minta pembaca memastikan contoh penyangkal memenuhi semua hipotesis.
+**Brief:** Bedakan kontradiksi dari kontraposisi, lalu buktikan 1+2+⋯+n=n(n+1)/2 dengan basis induksi dan langkah induksi yang eksplisit. Gunakan (0,1) sebagai contoh tandingan terhadap klaim “setiap himpunan terbatas memiliki maksimum”; minta pembaca memeriksa bahwa contoh itu memenuhi hipotesis klaim.
 
 </details>
 
@@ -4284,14 +4284,14 @@
 <details>
 <summary>A. Sifat Terurut Bilangan Real dan Batas Himpunan</summary>
 
-**Brief:** Gunakan sifat aljabar dan urutan R untuk mendefinisikan batas atas/bawah, himpunan terbatas, serta interval. Bandingkan Q dan R melalui lubang rasional; latihan mengklasifikasi batas tanpa menganggap maksimum selalu ada.
+**Brief:** Definisikan batas atas/bawah dan himpunan terbatas dengan ketaksamaan pada R. Gunakan [0,1] untuk menentukan semua batas atas dan bawah, lalu tunjukkan bahwa R tidak terbatas di atas: untuk setiap M∈R, M+1∈R dan M+1&gt;M. Latihan meminta pembaca membedakan batas yang merupakan anggota himpunan dari yang bukan serta menuliskan ketaksamaan pendukung.
 
 </details>
 
 <details>
 <summary>B. Supremum, Infimum, Maksimum, dan Minimum</summary>
 
-**Brief:** Definisikan supremum sebagai batas atas terkecil dan infimum sebagai batas bawah terbesar; bedakan dari maksimum/minimum yang harus menjadi anggota himpunan. Gunakan (0,1) dan {x∈Q:x²&lt;2}; minta semua batas dan status pencapaian dijelaskan.
+**Brief:** Definisikan supremum sebagai batas atas terkecil dan infimum sebagai batas bawah terbesar; maksimum/minimum harus menjadi anggota himpunan. Bandingkan (0,1), yang supremum dan infimumnya tidak tercapai, dengan [0,1], yang mencapai keduanya. Minta pembaca menentukan batas, supremum/infimum, maksimum/minimum, dan alasan tiap status.
 
 </details>
 
@@ -4312,7 +4312,7 @@
 <details>
 <summary>E. Konvergensi Monoton dan Interval Bersarang</summary>
 
-**Brief:** Hubungkan kelengkapan dengan teorema barisan monoton terbatas dan prinsip interval tertutup bersarang dengan panjang menuju nol. Berikan interval bersarang yang menentukan satu bilangan; latihan menunjukkan peran panjang yang mengecil dalam keunikan titik.
+**Brief:** Turunkan dari kelengkapan teorema konvergensi barisan monoton terbatas, prinsip interval tertutup bersarang dengan panjang menuju nol, dan sifat Bolzano–Weierstrass bahwa setiap barisan dalam [a,b] memiliki subbarisan konvergen; buktikan sifat terakhir dengan pembagian interval bersarang. Berikan interval bersarang yang menentukan satu bilangan dan minta pembaca menjelaskan peran panjang yang mengecil dalam keunikan serta kekompakan interval.
 
 </details>
 
@@ -4324,7 +4324,7 @@
 <details>
 <summary>A. Urutan Kuantor dalam Definisi ε–δ Limit</summary>
 
-**Brief:** Nyatakan lim x→a f(x)=L dengan ∀ε&gt;0 ∃δ&gt;0 sehingga 0&lt;|x−a|&lt;δ mengakibatkan |f(x)−L|&lt;ε. Jelaskan pengecualian x=a; latihan menulis negasi definisi untuk menyatakan limit tidak sama dengan L.
+**Brief:** Untuk a titik akumulasi domain f, tulis lim_{x→a}f(x)=L tepat jika ∀ε&gt;0 ∃δ&gt;0 ∀x∈domain f: 0&lt;|x−a|&lt;δ mengakibatkan |f(x)−L|&lt;ε. Jelaskan mengapa x=a dikecualikan; minta pembaca menulis negasi lengkap dengan urutan kuantor dan menunjukkan saksi x untuk menolak limit.
 
 </details>
 
@@ -4338,7 +4338,7 @@
 <details>
 <summary>C. Kriteria Barisan untuk Limit Fungsi</summary>
 
-**Brief:** Nyatakan kriteria sekuensial: limit f di a bernilai L tepat jika untuk setiap barisan xₙ→a dengan xₙ≠a, f(xₙ)→L. Gunakan untuk membuktikan limit gagal lewat dua barisan; tegaskan kuantor “setiap” untuk membuktikan keberadaan.
+**Brief:** Nyatakan kriteria sekuensial untuk fungsi yang terdefinisi pada lingkungan tertusuk a: lim_{x→a}f(x)=L tepat jika untuk setiap barisan xₙ dalam domain, xₙ≠a, dan xₙ→a berlaku f(xₙ)→L. Gunakan dua barisan dengan limit keluaran berbeda untuk menolak limit; untuk membuktikan keberadaan, tekankan bahwa syarat harus berlaku bagi setiap barisan yang memenuhi hipotesis.
 
 </details>
 
@@ -4352,7 +4352,7 @@
 <details>
 <summary>E. Bukti ε–δ untuk Limit Rasional Sederhana</summary>
 
-**Brief:** Buktikan limit fungsi seperti (x²−a²)/(x−a) di a dengan menyederhanakan untuk x≠a, lalu pilih δ dari target ε. Sertakan pembatasan domain bila penyebut fungsi asli bermasalah; pembaca harus membedakan nilai fungsi dan limit.
+**Brief:** Buktikan secara ε–δ bahwa lim_{x→a, x≠a}(x²−a²)/(x−a)=2a untuk setiap a∈R: faktorkan pembilang, nyatakan bahwa fungsi asal tidak terdefinisi di x=a, lalu pilih δ dari ε setelah penyederhanaan. Minta pembaca menjelaskan mengapa nilai di titik yang dikecualikan tidak mengubah limit.
 
 </details>
 
@@ -4364,21 +4364,21 @@
 <details>
 <summary>A. Teorema Nilai Ekstrem dan Kekompakan Interval</summary>
 
-**Brief:** Buktikan atau uraikan bahwa fungsi kontinu pada interval tertutup-terbatas [a,b] mencapai maksimum dan minimum; soroti kekompakan sebagai hipotesis utama. Bandingkan (0,1); latihan menunjukkan tepat syarat yang hilang saat ekstrem tidak tercapai.
+**Brief:** Buktikan Teorema Nilai Ekstrem untuk f kontinu pada [a,b]. Turunkan kekompakan interval dari prinsip interval bersarang; tunjukkan f terbatas dengan argumen barisan, pilih xₙ dengan f(xₙ) mendekati supremum f([a,b]), lalu gunakan subbarisan konvergen dan kontinuitas untuk memperoleh titik pencapai maksimum; ulangi untuk minimum. Minta pembaca menandai penggunaan kelengkapan, ketertutupan, dan keterbatasan interval.
 
 </details>
 
 <details>
 <summary>B. Teorema Nilai Antara dan Konstruksi Akar</summary>
 
-**Brief:** Nyatakan bahwa nilai di antara f(a) dan f(b) dicapai oleh fungsi kontinu pada [a,b], lalu terapkan pada perubahan tanda untuk memperoleh akar. Jelaskan bahwa teorema tidak memberi keunikan; latihan membuat bukti eksistensi dengan interval dan tanda yang eksplisit.
+**Brief:** Untuk f kontinu pada [a,b] dan f(a)&lt;y&lt;f(b), bentuk S={x∈[a,b]:f(x)≤y} dan tetapkan c=sup S. Gunakan kontinuitas serta sifat supremum untuk membuktikan f(c)=y; tangani y=f(a) atau y=f(b) secara terpisah. Terapkan pada perubahan tanda untuk keberadaan akar dan tegaskan bahwa teorema tidak menjamin keunikan.
 
 </details>
 
 <details>
 <summary>C. Diferensiabilitas Mengakibatkan Kontinuitas</summary>
 
-**Brief:** Buktikan f(x)−f(a)=[(f(x)−f(a))/(x−a)](x−a) dan ambil limit saat f′(a) ada. Gunakan hasil untuk memeriksa fungsi; sertakan contoh kontinu tak terdiferensialkan agar arah kebalikan tidak diasumsikan.
+**Brief:** Formalkan hasil pengantar Buku 3: jika turunan hingga f′(a) ada, maka f kontinu di a. Untuk x≠a, faktorkan f(x)−f(a) menjadi hasil bagi selisih dikali (x−a); pilih δ₀ agar hasil bagi selisih terbatas dekat a, lalu pilih δ≤min(δ₀,ε/(|f′(a)|+1)). Tunjukkan bahwa |x−a|&lt;δ menjamin |f(x)−f(a)|&lt;ε, dan jelaskan mengapa arah kebalikannya gagal melalui |x| di nol.
 
 </details>
 
@@ -4418,7 +4418,7 @@
 <details>
 <summary>C. Fungsi Kontinu dan Monoton pada Interval Tertutup</summary>
 
-**Brief:** Buktikan/nyatakan sebagai kriteria cukup bahwa fungsi kontinu pada [a,b] Riemann-integrabel; fungsi monoton terbatas pada interval tertutup juga integrabel. Jelaskan perbedaan syarat cukup dan definisi; latihan mengklasifikasi fungsi sederhana.
+**Brief:** Buktikan bahwa fungsi kontinu pada [a,b] Riemann-integrabel dengan memakai kontinuitas seragam untuk memilih partisi berosilasi kecil. Untuk fungsi monoton, gunakan partisi sama panjang dan tunjukkan U(P,f)−L(P,f)≤(b−a)|f(b)−f(a)|/n→0; jelaskan bahwa kedua hasil ini syarat cukup, bukan definisi. Bandingkan dengan fungsi bertingkat.
 
 </details>
 
@@ -4432,7 +4432,7 @@
 <details>
 <summary>E. Teorema Dasar Kalkulus di Bawah Hipotesis Kontinuitas</summary>
 
-**Brief:** Buktikan garis besar bahwa A(x)=∫ₐˣf(t)dt terdiferensialkan dengan A′=f saat f kontinu, lalu hubungkan antiturunan dengan evaluasi integral tentu. Nyatakan hipotesis sebelum kesimpulan dan bedakan bagian turunan-akumulasi dari evaluasi batas.
+**Brief:** Buktikan bagian pertama Teorema Dasar Kalkulus dengan menulis [A(x+h)−A(x)]/h−f(x)=(1/h)∫ₓˣ⁺ʰ[f(t)−f(x)]dt dan membatasi nilai mutlak ruas kanan oleh sup_{t di antara x dan x+h}|f(t)−f(x)|, yang menuju nol karena f kontinu; simpulkan A′(x)=f(x). Untuk bagian kedua, jika F′=f dan f kontinu, terapkan bagian pertama pada A(x)=∫ₐˣf dan Teorema Nilai Rata-rata pada F−A untuk membuktikan ∫ₐᵇf=F(b)−F(a). Nyatakan hipotesis pada kedua bagian.
 
 </details>
 
@@ -4465,14 +4465,14 @@
 <details>
 <summary>D. Akibat Konvergensi Seragam bagi Kontinuitas dan Integral</summary>
 
-**Brief:** Nyatakan teorema bahwa limit seragam barisan fungsi kontinu pada domainnya kontinu. Untuk integral, ambil fₙ Riemann-integrabel pada [a,b] dan fₙ→f seragam; jelaskan bahwa f Riemann-integrabel serta ∫ₐᵇ fₙ→∫ₐᵇ f. Bandingkan dengan fₙ(x)=xⁿ pada [0,1], yang konvergen titik demi titik tetapi tidak seragam; jelaskan mengapa contoh itu tidak boleh dipakai untuk menyimpulkan pertukaran integral secara umum.
+**Brief:** Buktikan bahwa limit seragam fungsi kontinu pada domain yang sama tetap kontinu. Untuk integral, nyatakan dan buktikan: jika setiap fₙ Riemann-integrabel pada [a,b] dan fₙ→f seragam, maka f Riemann-integrabel serta ∫ₐᵇfₙ→∫ₐᵇf. Tunjukkan bahwa konvergensi titik demi titik saja tidak cukup dengan fungsi tangga Riemann-integrabel gₙ pada [0,1]: gₙ(0)=0, gₙ(x)=n untuk 0&lt;x≤1/n, dan gₙ(x)=0 untuk x&gt;1/n. Barisan ini menuju 0 titik demi titik tetapi ∫₀¹gₙ=1; jelaskan bagaimana uniformitas mencegah kegagalan tersebut.
 
 </details>
 
 <details>
 <summary>E. Deret Pangkat, Konvergensi Seragam Lokal, dan Operasi Suku</summary>
 
-**Brief:** Jelaskan bahwa deret pangkat konvergen seragam pada setiap interval tertutup di dalam radius konvergensi sehingga dapat diintegralkan/didiferensiasikan suku demi suku di sana. Bedakan jaminan interior dari kasus ujung; jangan menggeneralisasi operasi turunan ke barisan fungsi sembarang.
+**Brief:** Untuk deret pangkat berjari-jari konvergensi R, tunjukkan bahwa pada setiap |x|≤r&lt;R, deret asal dan deret turunannya konvergen seragam (gunakan pembandingan pada radius antara r dan R). Gunakan teorema yang sesuai untuk mengintegralkan dan mendiferensiasikan suku demi suku di interval kompak tersebut; tegaskan bahwa keseragaman deret asal saja tidak membenarkan diferensiasi suku demi suku. Bahas kasus ujung secara terpisah.
 
 </details>
 
