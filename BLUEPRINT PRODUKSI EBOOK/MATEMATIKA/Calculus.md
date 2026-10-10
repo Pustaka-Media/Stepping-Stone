@@ -657,7 +657,7 @@
 <details>
 <summary>E. Turunan Trigonometri saat Masukan Berderajat</summary>
 
-**Brief:** Jika x menyatakan besar sudut dalam derajat, tulis sin(x°)=sin(πx/180) dan turunkan dari hasil bagi selisih dengan α=π/180 serta limit sin(αh)/(αh)→1 (dengan αh dalam radian); hasilnya (d/dx)sin(x°)=α cos(αx). Jangan memakai aturan rantai yang baru dibahas di Buku 4. Bandingkan dengan masukan dalam radian dan minta pembaca memeriksa faktor konversi.
+**Brief:** Jika x menyatakan besar sudut dalam derajat, tulis sin(x°)=sin(πx/180) dan turunkan dari hasil bagi selisih dengan α=π/180, identitas penjumlahan sudut, lim_{u→0}sin u/u=1, dan lim_{u→0}(cos u−1)/u=0 (u dalam radian); hasilnya (d/dx)sin(x°)=α cos(αx). Jangan memakai aturan rantai yang baru dibahas di Buku 4. Bandingkan dengan masukan dalam radian dan minta pembaca memeriksa faktor konversi.
 
 </details>
 
@@ -4418,7 +4418,7 @@
 <details>
 <summary>C. Fungsi Kontinu dan Monoton pada Interval Tertutup</summary>
 
-**Brief:** Buktikan bahwa fungsi kontinu pada [a,b] Riemann-integrabel dengan memakai kontinuitas seragam untuk memilih partisi berosilasi kecil. Untuk fungsi monoton, gunakan partisi sama panjang dan tunjukkan U(P,f)−L(P,f)≤(b−a)|f(b)−f(a)|/n→0; jelaskan bahwa kedua hasil ini syarat cukup, bukan definisi. Bandingkan dengan fungsi bertingkat.
+**Brief:** Gunakan kekompakan [a,b] dari Bab 4 untuk memastikan fungsi kontinu terbatas dan kontinu seragam; pilih partisi dengan osilasi kecil untuk membuktikan integrabilitas Riemann. Untuk fungsi monoton, gunakan partisi sama panjang dan tunjukkan U(P,f)−L(P,f)≤(b−a)|f(b)−f(a)|/n→0; jelaskan bahwa kedua hasil ini syarat cukup, bukan definisi. Bandingkan dengan fungsi bertingkat.
 
 </details>
 
