@@ -9,7 +9,7 @@
 <summary><strong>Bab 1: Bahasa matematika dan notasi fungsi</strong></summary>
 
 <details>
-<summary>1.1: Himpunan, interval, notasi, dan nilai mutlak</summary>
+<summary>A. Himpunan, interval, notasi, dan nilai mutlak</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -22,7 +22,7 @@
 </details>
 
 <details>
-<summary>1.2: Domain, kodomain, range, dan notasi fungsi</summary>
+<summary>B. Domain, kodomain, range, dan notasi fungsi</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>1.3: Membaca serta membangun grafik fungsi</summary>
+<summary>C. Membaca serta membangun grafik fungsi</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -53,7 +53,7 @@
 <summary><strong>Bab 2: Manipulasi aljabar yang diperlukan</strong></summary>
 
 <details>
-<summary>2.1: Faktorisasi dan identitas aljabar</summary>
+<summary>A. Faktorisasi dan identitas aljabar</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -66,7 +66,7 @@
 </details>
 
 <details>
-<summary>2.2: Pecahan aljabar dan penyederhanaan</summary>
+<summary>B. Pecahan aljabar dan penyederhanaan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -79,7 +79,7 @@
 </details>
 
 <details>
-<summary>2.3: Pangkat, akar, dan eksponen</summary>
+<summary>C. Pangkat, akar, dan eksponen</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -97,7 +97,7 @@
 <summary><strong>Bab 3: Keluarga fungsi dasar</strong></summary>
 
 <details>
-<summary>3.1: Polinomial dan fungsi rasional</summary>
+<summary>A. Polinomial dan fungsi rasional</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -110,7 +110,7 @@
 </details>
 
 <details>
-<summary>3.2: Fungsi eksponensial dan logaritma</summary>
+<summary>B. Fungsi eksponensial dan logaritma</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -123,7 +123,7 @@
 </details>
 
 <details>
-<summary>3.3: Fungsi nilai mutlak dan fungsi bertahap</summary>
+<summary>C. Fungsi nilai mutlak dan fungsi bertahap</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -141,7 +141,7 @@
 <summary><strong>Bab 4: Trigonometri untuk kalkulus</strong></summary>
 
 <details>
-<summary>4.1: Lingkaran satuan dan radian</summary>
+<summary>A. Lingkaran satuan dan radian</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -154,7 +154,7 @@
 </details>
 
 <details>
-<summary>4.2: Identitas trigonometri penting</summary>
+<summary>B. Identitas trigonometri penting</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -167,7 +167,7 @@
 </details>
 
 <details>
-<summary>4.3: Grafik dan transformasi fungsi trigonometri</summary>
+<summary>C. Grafik dan transformasi fungsi trigonometri</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -185,7 +185,7 @@
 <summary><strong>Bab 5: Transformasi dan komposisi fungsi</strong></summary>
 
 <details>
-<summary>5.1: Translasi, refleksi, dan peregangan grafik</summary>
+<summary>A. Translasi, refleksi, dan peregangan grafik</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -198,7 +198,7 @@
 </details>
 
 <details>
-<summary>5.2: Komposisi dan fungsi invers</summary>
+<summary>B. Komposisi dan fungsi invers</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -211,7 +211,7 @@
 </details>
 
 <details>
-<summary>5.3: Menentukan domain komposisi dan invers</summary>
+<summary>C. Menentukan domain komposisi dan invers</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -229,7 +229,7 @@
 <summary><strong>Bab 6: Koordinat, garis, dan laju perubahan awal</strong></summary>
 
 <details>
-<summary>6.1: Kemiringan garis dan persamaan garis</summary>
+<summary>A. Kemiringan garis dan persamaan garis</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -242,7 +242,7 @@
 </details>
 
 <details>
-<summary>6.2: Selisih hingga dan laju perubahan rata-rata</summary>
+<summary>B. Selisih hingga dan laju perubahan rata-rata</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -255,7 +255,7 @@
 </details>
 
 <details>
-<summary>6.3: Membaca perubahan dari grafik dan tabel</summary>
+<summary>C. Membaca perubahan dari grafik dan tabel</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -282,7 +282,7 @@
 <summary><strong>Bab 1: Gagasan limit</strong></summary>
 
 <details>
-<summary>1.1: Perilaku fungsi di sekitar titik</summary>
+<summary>A. Perilaku fungsi di sekitar titik</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -295,7 +295,7 @@
 </details>
 
 <details>
-<summary>1.2: Limit satu sisi</summary>
+<summary>B. Limit satu sisi</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -308,7 +308,7 @@
 </details>
 
 <details>
-<summary>1.3: Membaca limit dari grafik, tabel, dan rumus</summary>
+<summary>C. Membaca limit dari grafik, tabel, dan rumus</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -326,7 +326,7 @@
 <summary><strong>Bab 2: Teknik menghitung limit</strong></summary>
 
 <details>
-<summary>2.1: Substitusi langsung</summary>
+<summary>A. Substitusi langsung</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -339,7 +339,7 @@
 </details>
 
 <details>
-<summary>2.2: Faktorisasi dan rasionalisasi</summary>
+<summary>B. Faktorisasi dan rasionalisasi</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -352,7 +352,7 @@
 </details>
 
 <details>
-<summary>2.3: Limit fungsi trigonometri dasar</summary>
+<summary>C. Limit fungsi trigonometri dasar</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -370,7 +370,7 @@
 <summary><strong>Bab 3: Limit tak hingga dan asimtot</strong></summary>
 
 <details>
-<summary>3.1: Limit saat variabel menuju tak hingga</summary>
+<summary>A. Limit saat variabel menuju tak hingga</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -383,7 +383,7 @@
 </details>
 
 <details>
-<summary>3.2: Limit tak hingga dekat titik</summary>
+<summary>B. Limit tak hingga dekat titik</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -396,7 +396,7 @@
 </details>
 
 <details>
-<summary>3.3: Asimtot vertikal dan horizontal</summary>
+<summary>C. Asimtot vertikal dan horizontal</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -414,7 +414,7 @@
 <summary><strong>Bab 4: Definisi formal limit</strong></summary>
 
 <details>
-<summary>4.1: Makna epsilon-delta secara intuitif</summary>
+<summary>A. Makna epsilon-delta secara intuitif</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -427,7 +427,7 @@
 </details>
 
 <details>
-<summary>4.2: Membaca dan menyusun pernyataan epsilon-delta</summary>
+<summary>B. Membaca dan menyusun pernyataan epsilon-delta</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -440,7 +440,7 @@
 </details>
 
 <details>
-<summary>4.3: Bukti limit sederhana</summary>
+<summary>C. Bukti limit sederhana</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -458,7 +458,7 @@
 <summary><strong>Bab 5: Kontinuitas</strong></summary>
 
 <details>
-<summary>5.1: Kontinuitas di titik dan interval</summary>
+<summary>A. Kontinuitas di titik dan interval</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -471,7 +471,7 @@
 </details>
 
 <details>
-<summary>5.2: Diskontinuitas yang dapat dihilangkan dan tak dapat dihilangkan</summary>
+<summary>B. Diskontinuitas yang dapat dihilangkan dan tak dapat dihilangkan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -484,7 +484,7 @@
 </details>
 
 <details>
-<summary>5.3: Teorema Nilai Antara</summary>
+<summary>C. Teorema Nilai Antara</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -502,7 +502,7 @@
 <summary><strong>Bab 6: Strategi dan diagnosis limit</strong></summary>
 
 <details>
-<summary>6.1: Bentuk tak tentu</summary>
+<summary>A. Bentuk tak tentu</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -515,7 +515,7 @@
 </details>
 
 <details>
-<summary>6.2: Memilih teknik berdasarkan struktur soal</summary>
+<summary>B. Memilih teknik berdasarkan struktur soal</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -528,7 +528,7 @@
 </details>
 
 <details>
-<summary>6.3: Memeriksa hasil secara numerik dan grafik</summary>
+<summary>C. Memeriksa hasil secara numerik dan grafik</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -555,7 +555,7 @@
 <summary><strong>Bab 1: Dari laju rata-rata ke laju sesaat</strong></summary>
 
 <details>
-<summary>1.1: Garis secan dan garis singgung</summary>
+<summary>A. Garis secan dan garis singgung</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -568,7 +568,7 @@
 </details>
 
 <details>
-<summary>1.2: Limit hasil bagi selisih</summary>
+<summary>B. Limit hasil bagi selisih</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -581,7 +581,7 @@
 </details>
 
 <details>
-<summary>1.3: Definisi turunan</summary>
+<summary>C. Definisi turunan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -599,7 +599,7 @@
 <summary><strong>Bab 2: Makna geometris dan fisik turunan</strong></summary>
 
 <details>
-<summary>2.1: Kemiringan garis singgung</summary>
+<summary>A. Kemiringan garis singgung</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -612,7 +612,7 @@
 </details>
 
 <details>
-<summary>2.2: Posisi, kecepatan, dan percepatan</summary>
+<summary>B. Posisi, kecepatan, dan percepatan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -625,7 +625,7 @@
 </details>
 
 <details>
-<summary>2.3: Satuan dan interpretasi laju perubahan</summary>
+<summary>C. Satuan dan interpretasi laju perubahan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -643,7 +643,7 @@
 <summary><strong>Bab 3: Aturan diferensiasi awal</strong></summary>
 
 <details>
-<summary>3.1: Aturan konstanta, pangkat, dan kelipatan</summary>
+<summary>A. Aturan konstanta, pangkat, dan kelipatan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -656,7 +656,7 @@
 </details>
 
 <details>
-<summary>3.2: Penjumlahan dan pengurangan</summary>
+<summary>B. Penjumlahan dan pengurangan</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -669,7 +669,7 @@
 </details>
 
 <details>
-<summary>3.3: Turunan fungsi polinomial</summary>
+<summary>C. Turunan fungsi polinomial</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -687,7 +687,7 @@
 <summary><strong>Bab 4: Turunan fungsi trigonometri</strong></summary>
 
 <details>
-<summary>4.1: Turunan sinus dan kosinus</summary>
+<summary>A. Turunan sinus dan kosinus</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -700,7 +700,7 @@
 </details>
 
 <details>
-<summary>4.2: Turunan fungsi trigonometri lain</summary>
+<summary>B. Turunan fungsi trigonometri lain</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -713,7 +713,7 @@
 </details>
 
 <details>
-<summary>4.3: Syarat dan pola yang perlu diingat</summary>
+<summary>C. Syarat dan pola yang perlu diingat</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -731,7 +731,7 @@
 <summary><strong>Bab 5: Diferensiabilitas dan kontinuitas</strong></summary>
 
 <details>
-<summary>5.1: Diferensiabilitas mengimplikasikan kontinuitas</summary>
+<summary>A. Diferensiabilitas mengimplikasikan kontinuitas</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -744,7 +744,7 @@
 </details>
 
 <details>
-<summary>5.2: Sudut tajam, cusp, dan garis singgung vertikal</summary>
+<summary>B. Sudut tajam, cusp, dan garis singgung vertikal</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -757,7 +757,7 @@
 </details>
 
 <details>
-<summary>5.3: Membaca diferensiabilitas dari grafik</summary>
+<summary>C. Membaca diferensiabilitas dari grafik</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -775,7 +775,7 @@
 <summary><strong>Bab 6: Aproksimasi linear awal</strong></summary>
 
 <details>
-<summary>6.1: Diferensial dan perubahan kecil</summary>
+<summary>A. Diferensial dan perubahan kecil</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -788,7 +788,7 @@
 </details>
 
 <details>
-<summary>6.2: Estimasi galat sederhana</summary>
+<summary>B. Estimasi galat sederhana</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
@@ -801,7 +801,7 @@
 </details>
 
 <details>
-<summary>6.3: Membandingkan nilai eksak dan aproksimasi</summary>
+<summary>C. Membandingkan nilai eksak dan aproksimasi</summary>
 
 **Konsep inti:** Jelaskan definisi, makna, notasi, dan hubungan konsep.
 
