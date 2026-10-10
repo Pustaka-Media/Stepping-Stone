@@ -1,10 +1,6 @@
 <details>
 <summary><strong>Buku 1: Fondasi Pra-Kalkulus untuk Calculus</strong></summary>
 
-Setiap bab wajib menyentuh 4.200 kata lebih & di lengkapi dengan beberapa H2.
-
-Dilarang keras menambahkan kode eksternal atau kode serial di naskah.
-
 **Fokus:** Menyiapkan bahasa fungsi, aljabar, grafik, dan trigonometri yang dibutuhkan sebelum limit.
 
 **Prasyarat:** Aljabar sekolah menengah dasar.
