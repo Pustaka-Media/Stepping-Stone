@@ -617,7 +617,7 @@
 <details>
 <summary>E. Pangkat Bulat Negatif dari Definisi Turunan</summary>
 
-**Brief:** Turunkan turunan 1/x pada x≠0 dari hasil bagi selisih, lalu gunakan aturan pangkat/identitas untuk contoh x⁻ⁿ dengan n positif. Nyatakan titik yang dikecualikan; minta pembaca memeriksa hasil dengan diferensiasi aljabar tanpa memakai aturan hasil bagi yang belum dibahas.
+**Brief:** Turunkan (1/x)′=−1/x² langsung dari hasil bagi selisih untuk x≠0. Untuk n bilangan bulat positif, turunkan (x⁻ⁿ)′=−n x⁻ⁿ⁻¹ dengan memfaktorkan ((x+h)ⁿ−xⁿ)/h sebelum mengambil limit, bukan dengan mengasumsikan aturan pangkat negatif yang belum dibuktikan. Nyatakan domain x≠0 dan cek hasil pada n=1,2.
 
 </details>
 
@@ -641,9 +641,9 @@
 </details>
 
 <details>
-<summary>C. Turunan Tangen dan Sekan pada Domainnya</summary>
+<summary>C. Turunan tan x dan sec x pada Domain Alaminya</summary>
 
-**Brief:** Dari hasil bagi selisih tan, gunakan identitas sin(x+h)cos x−sin x cos(x+h)=sin h untuk memperoleh (tan x)′=sec²x saat cos x≠0. Terapkan limit serupa pada sec x untuk mendapat sec x tan x; tandai asimtot dan cek domain tanpa mengandalkan aturan hasil bagi yang belum dibahas.
+**Brief:** Dari hasil bagi selisih tan, gunakan identitas sin(x+h)cos x−sin x cos(x+h)=sin h untuk memperoleh (tan x)′=sec²x saat cos x≠0. Turunkan juga (sec x)′=sec x tan x dari definisi dan identitas selisih sudut. Tandai titik cos x=0 sebagai titik di luar domain kedua fungsi; jangan memakai aturan hasil bagi yang belum dibahas.
 
 </details>
 
@@ -4465,7 +4465,7 @@
 <details>
 <summary>D. Akibat Konvergensi Seragam bagi Kontinuitas dan Integral</summary>
 
-**Brief:** Nyatakan bahwa limit seragam fungsi kontinu tetap kontinu dan, pada interval terbatas dengan syarat integrabilitas yang sesuai, limit dapat dipertukarkan dengan integral. Sertakan contoh yang memenuhi dan contoh konvergensi titik demi titik saja; sebutkan hipotesis.
+**Brief:** Nyatakan teorema bahwa limit seragam barisan fungsi kontinu pada domainnya kontinu. Untuk integral, ambil fₙ Riemann-integrabel pada [a,b] dan fₙ→f seragam; jelaskan bahwa f Riemann-integrabel serta ∫ₐᵇ fₙ→∫ₐᵇ f. Bandingkan dengan fₙ(x)=xⁿ pada [0,1], yang konvergen titik demi titik tetapi tidak seragam; jelaskan mengapa contoh itu tidak boleh dipakai untuk menyimpulkan pertukaran integral secara umum.
 
 </details>
 
