@@ -1,7 +1,7 @@
 <details>
 <summary><strong>Buku 1: Fondasi Pra-Kalkulus untuk Calculus</strong></summary>
 
-**Fokus:** Menyiapkan bahasa fungsi, aljabar, grafik, dan trigonometri yang dibutuhkan sebelum limit.
+**Fokus:** Membangun bahasa fungsi, keterampilan aljabar, pembacaan grafik, dan trigonometri yang diperlukan untuk memulai limit.
 
 **Prasyarat:** Aljabar sekolah menengah dasar.
 
@@ -9,57 +9,37 @@
 <summary><strong>Bab 1: Bahasa matematika dan notasi fungsi</strong></summary>
 
 <details>
-<summary>A. Himpunan, interval, notasi, dan nilai mutlak</summary>
+<summary>A. Himpunan Bilangan dan Notasi Interval</summary>
 
-**Brief:** Terangkan arti Himpunan, interval, notasi, dan nilai mutlak dan kaitannya dengan bahasa matematika dan notasi fungsi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenalkan himpunan bilangan real, bilangan bulat/rasional/irasional, serta interval terbuka, tertutup, dan setengah terbuka. Tunjukkan konversi pertidaksamaan ke notasi interval, termasuk gabungan interval; latihan harus menguji apakah tiap titik ujung termasuk atau tidak.
 
 </details>
 
 <details>
-<summary>B. Domain, kodomain, range, dan notasi fungsi</summary>
+<summary>B. Relasi, Pemetaan, dan Notasi f(x)</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan relasi umum dari fungsi yang memasangkan tepat satu keluaran pada setiap masukan. Jelaskan notasi f(x), variabel bebas/terikat, serta representasi aturan, tabel, dan panah; gunakan contoh relasi yang gagal menjadi fungsi dan minta pembaca mengidentifikasi alasan kegagalannya.
 
 </details>
 
 <details>
-<summary>C. Membaca serta membangun grafik fungsi</summary>
+<summary>C. Domain, Kodomain, dan Daerah Hasil Fungsi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tegaskan bahwa domain berisi masukan yang diizinkan, kodomain adalah himpunan sasaran, dan daerah hasil (range) adalah keluaran yang benar-benar tercapai. Latih penentuan domain dari rumus pecahan dan akar serta daerah hasil dari tabel atau grafik; jangan menyamakan daerah hasil dengan kodomain.
 
 </details>
 
 <details>
-<summary>D. Notasi himpunan dan logika yang sering muncul</summary>
+<summary>D. Grafik Fungsi dan Uji Garis Vertikal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan pembacaan titik (x, f(x)), titik potong sumbu, dan perilaku grafik pada domain yang diberikan. Pakai uji garis vertikal untuk membedakan grafik fungsi dari kurva umum; minta pembaca membangun sketsa dari tabel nilai dan menjelaskan keterbatasan sampel titik.
 
 </details>
 
 <details>
-<summary>E. Kesalahan notasi dan pemeriksaan pemahaman</summary>
+<summary>E. Nilai Mutlak sebagai Jarak dan Himpunan Solusi</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan |x−a| sebagai jarak x dari a, lalu hubungkan |x−a|&lt;r untuk r&gt;0 dengan lingkungan terbuka (a−r,a+r). Uraikan penyelesaian pertidaksamaan nilai mutlak sebagai gabungan interval dan periksa batasnya dengan substitusi; kaitkan lingkungan ini dengan bahasa limit tanpa membuktikan limit formal.
 
 </details>
 
@@ -69,57 +49,37 @@
 <summary><strong>Bab 2: Manipulasi aljabar yang diperlukan</strong></summary>
 
 <details>
-<summary>A. Faktorisasi dan identitas aljabar</summary>
+<summary>A. Identitas Aljabar dan Faktorisasi Polinomial</summary>
 
-**Brief:** Terangkan arti Faktorisasi dan identitas aljabar dan kaitannya dengan manipulasi aljabar yang diperlukan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tinjau distributivitas, selisih kuadrat, kuadrat sempurna, dan pemfaktoran polinom sederhana. Gunakan faktorisasi untuk mengungkap akar tanpa mengubah persamaan; latihan perlu membandingkan ekspansi dan pemfaktoran balik agar kesalahan tanda terdeteksi.
 
 </details>
 
 <details>
-<summary>B. Pecahan aljabar dan penyederhanaan</summary>
+<summary>B. Pecahan Rasional dan Nilai yang Dikecualikan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan penyederhanaan pecahan aljabar hanya setelah faktor pembilang dan penyebut dikenali, sambil mencatat nilai yang membuat penyebut awal nol. Bandingkan bentuk sebelum/sesudah pencoretan melalui domain; latihan harus meminta domain ekspresi asli, bukan hanya bentuk sederhananya.
 
 </details>
 
 <details>
-<summary>C. Pangkat, akar, dan eksponen</summary>
+<summary>C. Hukum Pangkat dan Akar Berpangkat Rasional</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun hukum pangkat positif, nol, negatif, dan rasional dengan syarat basis yang sesuai. Bedakan akar genap real dari akar ganjil dan jangan menghilangkan pembatasan domain saat mengubah akar menjadi pangkat; minta pembaca menguji identitas pada nilai yang diizinkan.
 
 </details>
 
 <details>
-<summary>D. Persamaan dan pertidaksamaan yang melibatkan pecahan</summary>
+<summary>D. Persamaan, Pertidaksamaan, dan Tabel Tanda</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan penyelesaian persamaan linear/kuadrat dan pertidaksamaan rasional dengan titik nol pembilang serta titik larangan penyebut. Buat tabel tanda per interval, lalu verifikasi kandidat pada bentuk semula agar solusi semu akibat perkalian atau pembagian yang tidak sah tersaring.
 
 </details>
 
 <details>
-<summary>E. Pemeriksaan hasil serta batas manipulasi aljabar</summary>
+<summary>E. Rasionalisasi dengan Sekawan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Perlihatkan identitas (√A−√B)(√A+√B)=A−B sebagai alasan rasionalisasi, bukan trik tanpa penjelasan. Terapkan pada bentuk selisih akar dan pecahan berpenyebut akar, nyatakan syarat domain, lalu minta latihan yang memeriksa hasil dengan mengalikan kembali.
 
 </details>
 
@@ -129,57 +89,37 @@
 <summary><strong>Bab 3: Keluarga fungsi dasar</strong></summary>
 
 <details>
-<summary>A. Polinomial dan fungsi rasional</summary>
+<summary>A. Polinomial: Derajat, Akar, dan Perilaku Ujung</summary>
 
-**Brief:** Terangkan arti Polinomial dan fungsi rasional dan kaitannya dengan keluarga fungsi dasar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan derajat dan koefisien utama dengan bentuk dasar grafik polinomial, akar dengan titik potong sumbu-x, serta multiplisitas akar dengan perilaku grafik di sekitar akar. Sertakan sketsa kuadrat dan kubik; latihan meminta pemeriksaan melalui substitusi akar.
 
 </details>
 
 <details>
-<summary>B. Fungsi eksponensial dan logaritma</summary>
+<summary>B. Fungsi Rasional: Lubang, Kutub, dan Asimtot</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan domain fungsi rasional, pembatalan faktor yang menghasilkan lubang, dan penyebut nol yang menghasilkan perilaku tak berbatas. Gunakan tabel tanda dan perbandingan derajat untuk membuat dugaan asimtot; tekankan bahwa titik larangan domain tetap berlaku setelah penyederhanaan.
 
 </details>
 
 <details>
-<summary>C. Fungsi nilai mutlak dan fungsi bertahap</summary>
+<summary>C. Fungsi Eksponensial, Logaritma, dan Hubungan Invers</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan a^x dan log_a x untuk a&gt;0, a≠1, dengan menekankan domain, daerah hasil, sifat satu-ke-satu, dan hubungan sebagai fungsi invers. Tampilkan pertumbuhan untuk a&gt;1 serta peluruhan untuk 0&lt;a&lt;1; latihan mengubah bentuk eksponensial ke logaritmik tanpa melanggar syarat argumen positif.
 
 </details>
 
 <details>
-<summary>D. Komposisi keluarga fungsi dan perilaku dasarnya</summary>
+<summary>D. Fungsi Bertahap dan Fungsi Nilai Mutlak</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan membaca definisi fungsi per interval, memilih rumus yang berlaku pada masukan tertentu, dan menulis |x| secara bertahap. Gunakan grafik dengan perubahan aturan di titik batas; minta pembaca memeriksa nilai di batas dan tidak menganggap rumus satu ruas berlaku di seluruh domain.
 
 </details>
 
 <details>
-<summary>E. Memilih model fungsi dari konteks sederhana</summary>
+<summary>E. Memilih Fungsi untuk Memodelkan Data Sederhana</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan model linear untuk perubahan konstan, kuadrat untuk perubahan dengan kelengkungan sederhana, eksponensial untuk rasio pertumbuhan tetap, dan rasional untuk hubungan dengan pembatasan/asimtot. Minta pembaca memilih model dari konteks, menetapkan arti parameter dan satuannya, lalu menilai batas validitasnya.
 
 </details>
 
@@ -189,57 +129,37 @@
 <summary><strong>Bab 4: Trigonometri untuk kalkulus</strong></summary>
 
 <details>
-<summary>A. Lingkaran satuan dan radian</summary>
+<summary>A. Lingkaran Satuan, Sudut, dan Ukuran Radian</summary>
 
-**Brief:** Terangkan arti Lingkaran satuan dan radian dan kaitannya dengan trigonometri untuk kalkulus. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan radian melalui panjang busur s=rθ dan hubungkan titik lingkaran satuan dengan (cos θ, sin θ). Latih konversi derajat-radian serta nilai sudut istimewa; tekankan bahwa turunan trigonometri standar menggunakan radian.
 
 </details>
 
 <details>
-<summary>B. Identitas trigonometri penting</summary>
+<summary>B. Identitas Pythagoras, Sudut Jumlah, dan Sudut Ganda</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan atau jelaskan identitas sin²θ+cos²θ=1, identitas hasil bagi/reciprokal, sudut jumlah, dan sudut ganda. Gunakan identitas untuk menyederhanakan ekspresi sambil mempertahankan domain; latihan meminta pembaca menyebut identitas yang dipakai pada tiap langkah.
 
 </details>
 
 <details>
-<summary>C. Grafik dan transformasi fungsi trigonometri</summary>
+<summary>C. Grafik Sinus, Kosinus, dan Tangen</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Uraikan pengaruh amplitudo, periode, pergeseran fase, dan translasi pada A sin(Bx−C)+D serta A cos(Bx−C)+D. Untuk tangen, tunjukkan periode dan asimtot vertikal; minta pembaca menandai skala sumbu sebelum membuat sketsa.
 
 </details>
 
 <details>
-<summary>D. Persamaan trigonometri dan identitas untuk penyederhanaan</summary>
+<summary>D. Persamaan Trigonometri pada Interval Tertentu</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Selesaikan persamaan dasar sin x=c, cos x=c, dan tan x=c dengan lingkaran satuan, lalu tuliskan seluruh solusi dalam interval yang diminta. Sertakan penggunaan identitas untuk persamaan yang dapat difaktorkan; periksa solusi dengan substitusi dan jangan berhenti pada satu sudut utama.
 
 </details>
 
 <details>
-<summary>E. Kesalahan radian, tanda, dan domain</summary>
+<summary>E. Fungsi Trigonometri Invers dan Nilai Utama</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenalkan arcsin, arccos, dan arctan sebagai invers pada interval domain yang dibatasi agar fungsi asal satu-ke-satu. Nyatakan interval nilai utama masing-masing dan evaluasi komposisi seperti arcsin(sin x) hanya pada interval yang sesuai; latihan harus mengungkap kesalahan menganggap komposisi selalu sama dengan x.
 
 </details>
 
@@ -249,57 +169,37 @@
 <summary><strong>Bab 5: Transformasi dan komposisi fungsi</strong></summary>
 
 <details>
-<summary>A. Translasi, refleksi, dan peregangan grafik</summary>
+<summary>A. Translasi, Refleksi, dan Peregangan Grafik</summary>
 
-**Brief:** Terangkan arti Translasi, refleksi, dan peregangan grafik dan kaitannya dengan transformasi dan komposisi fungsi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan f(x)+k, f(x−h), −f(x), f(−x), dan af(bx) sebagai perubahan vertikal/horizontal dengan tanda dan faktor yang benar. Gunakan satu grafik induk untuk menunjukkan urutan transformasi; latihan meminta titik-titik penting dipetakan sebelum sketsa dibuat.
 
 </details>
 
 <details>
-<summary>B. Komposisi dan fungsi invers</summary>
+<summary>B. Komposisi Fungsi dan Identifikasi Fungsi Luar-Dalam</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan (f∘g)(x)=f(g(x)) dan ajarkan membaca fungsi terdalam lebih dahulu. Bandingkan f∘g dengan g∘f melalui contoh numerik dan simbolik; minta pembaca memecah rumus bertingkat menjadi fungsi-fungsi penyusunnya.
 
 </details>
 
 <details>
-<summary>C. Menentukan domain komposisi dan invers</summary>
+<summary>C. Sifat Satu-ke-Satu dan Keberadaan Fungsi Invers</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan fungsi invers dengan sifat satu-ke-satu dan uji garis horizontal pada grafik. Jika fungsi gagal satu-ke-satu, tunjukkan pembatasan domain yang membuat invers terdefinisi; latihan perlu membedakan invers fungsi dari kebalikan 1/f(x).
 
 </details>
 
 <details>
-<summary>D. Menentukan fungsi invers secara sistematis</summary>
+<summary>D. Menentukan Rumus Invers dan Menukar Domain serta Daerah Hasil</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi satu-ke-satu, tukar peran x dan y lalu selesaikan terhadap y; nyatakan domain fungsi asal menjadi daerah hasil invers dan sebaliknya. Sertakan contoh akar/logaritma dengan pembatasan yang eksplisit, kemudian verifikasi rumus melalui komposisi pada domainnya.
 
 </details>
 
 <details>
-<summary>E. Komposisi, invers, dan pemeriksaan identitas</summary>
+<summary>E. Domain Komposisi dan Pemeriksaan Identitas Invers</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tentukan domain f∘g dengan menggabungkan domain g dan syarat g(x) berada di domain f. Periksa f⁻¹(f(x))=x serta f(f⁻¹(y))=y hanya pada himpunan yang tepat; latihan memakai pecahan dan akar agar syarat domain tidak terlewat.
 
 </details>
 
@@ -309,57 +209,37 @@
 <summary><strong>Bab 6: Koordinat, garis, dan laju perubahan awal</strong></summary>
 
 <details>
-<summary>A. Kemiringan garis dan persamaan garis</summary>
+<summary>A. Koordinat Kartesius, Jarak, dan Kemiringan Garis</summary>
 
-**Brief:** Terangkan arti Kemiringan garis dan persamaan garis dan kaitannya dengan koordinat, garis, dan laju perubahan awal. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan perubahan koordinat Δx dan Δy dengan kemiringan m=Δy/Δx untuk dua titik berbeda. Tinjau jarak Euclid dan kasus garis vertikal yang kemiringannya tidak terdefinisi; latihan meminta satuan kemiringan jika sumbu mewakili besaran fisik.
 
 </details>
 
 <details>
-<summary>B. Selisih hingga dan laju perubahan rata-rata</summary>
+<summary>B. Persamaan Garis dan Garis Sekan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun bentuk titik-kemiringan, kemiringan-titik potong, dan garis melalui dua titik, lalu tafsirkan garis sekant sebagai penghubung dua titik grafik. Pakai data sederhana untuk memperoleh persamaan garis; verifikasi dengan memasukkan kedua titik.
 
 </details>
 
 <details>
-<summary>C. Membaca perubahan dari grafik dan tabel</summary>
+<summary>C. Selisih Hingga dan Laju Perubahan Rata-Rata</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan laju rata-rata f(a+h)−f(a) dibagi h untuk h≠0 dan bedakan dari perubahan total. Hitung pada fungsi kuadrat dan data waktu-jarak; latihan meminta interpretasi nilai negatif, nol, dan positif dalam konteks.
 
 </details>
 
 <details>
-<summary>D. Laju perubahan dalam konteks gerak dan data</summary>
+<summary>D. Membaca Perubahan dari Grafik dan Tabel Data</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan membandingkan Δy dan Δx pada interval yang sama, mengestimasi kemiringan sekant dari tabel, serta mengenali interval kenaikan/penurunan. Sertakan data dengan selang tidak sama agar pembaca tidak menyamakan selisih keluaran dengan laju.
 
 </details>
 
 <details>
-<summary>E. Menghubungkan kemiringan, satuan, dan interpretasi</summary>
+<summary>E. Satuan, Tanda, dan Makna Laju dalam Konteks</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan satuan laju sebagai satuan keluaran per satuan masukan dan bedakan arah perubahan dari besar perubahan. Gunakan posisi terhadap waktu untuk membandingkan kecepatan rata-rata dengan jarak tempuh; minta pembaca memeriksa tanda dan kewajaran satuan jawabannya.
 
 </details>
 
@@ -370,65 +250,45 @@
 <details>
 <summary><strong>Buku 2: Limit dan Kontinuitas</strong></summary>
 
-**Fokus:** Memahami limit sebagai perilaku lokal fungsi dan dasar definisi turunan.
+**Fokus:** Memahami perilaku lokal fungsi, menghitung limit, dan menghubungkan limit dengan kontinuitas sebelum definisi turunan.
 
-**Prasyarat:** Buku 1.
+**Prasyarat:** Buku 1, terutama notasi fungsi, domain, grafik, dan trigonometri dalam radian.
 
 <details>
 <summary><strong>Bab 1: Gagasan limit</strong></summary>
 
 <details>
-<summary>A. Perilaku fungsi di sekitar titik</summary>
+<summary>A. Perilaku Fungsi pada Lingkungan Tertusuk</summary>
 
-**Brief:** Terangkan arti Perilaku fungsi di sekitar titik dan kaitannya dengan gagasan limit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan lim x→a f(x)=L sebagai perilaku f(x) ketika x mendekati a tetapi x≠a, bukan nilai fungsi tepat di a. Gunakan grafik berlubang dan fungsi bertabel; latihan meminta pembaca memisahkan informasi di titik dari perilaku sekitarnya.
 
 </details>
 
 <details>
-<summary>B. Limit satu sisi</summary>
+<summary>B. Limit Kiri, Limit Kanan, dan Keberadaan Limit</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan limit satu sisi dan syarat limit dua sisi ada: kedua limit satu sisi harus ada serta sama. Berikan contoh lompatan dan fungsi bertahap; pembaca harus menyebut arah pendekatan dan tidak menyimpulkan limit dari satu sisi saja.
 
 </details>
 
 <details>
-<summary>C. Membaca limit dari grafik, tabel, dan rumus</summary>
+<summary>C. Mengestimasi Limit dari Grafik dan Tabel</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Arahkan pembaca membaca nilai f(x) dari kiri dan kanan pada grafik, lalu membuat tabel dengan x yang makin dekat ke a. Tegaskan bahwa pembulatan dan sampel terbatas hanya memberi dugaan; latihan meminta dugaan disertai alasan dan batas kepastian numeriknya.
 
 </details>
 
 <details>
-<summary>D. Aplikasi dan pemeriksaan hasil</summary>
+<summary>D. Lubang Grafik dan Ketidakbergantungan Limit pada f(a)</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan fungsi yang memiliki lubang, fungsi yang nilainya di titik diubah, dan fungsi yang tidak didefinisikan di titik itu tetapi limitnya tetap ada. Gunakan fungsi rasional sederhana; minta pembaca mengidentifikasi limit, f(a), dan status kontinuitas secara terpisah.
 
 </details>
 
 <details>
-<summary>E. Strategi pemecahan masalah dan kesalahan umum</summary>
+<summary>E. Lompatan, Osilasi, dan Perilaku Tak Berbatas</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Klasifikasikan penyebab limit gagal: limit kiri-kanan berbeda, osilasi terus-menerus, atau nilai membesar tanpa batas. Sertakan contoh sin(1/x) dan 1/x di sekitar nol; pembaca perlu membedakan tidak adanya limit hingga dari limit tak hingga.
 
 </details>
 
@@ -438,57 +298,37 @@
 <summary><strong>Bab 2: Teknik menghitung limit</strong></summary>
 
 <details>
-<summary>A. Substitusi langsung</summary>
+<summary>A. Hukum Limit dan Substitusi Langsung</summary>
 
-**Brief:** Terangkan arti Substitusi langsung dan kaitannya dengan teknik menghitung limit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan hukum jumlah, hasil kali, hasil bagi, dan pangkat dengan syarat limit penyebut tidak nol. Tunjukkan kapan substitusi langsung memberi nilai hingga dan kapan menghasilkan bentuk tak tentu; latihan meminta syarat hukum yang digunakan dicatat sebelum hitung.
 
 </details>
 
 <details>
-<summary>B. Faktorisasi dan rasionalisasi</summary>
+<summary>B. Pemfaktoran dan Pembatalan Bentuk 0/0</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk limit rasional yang menghasilkan 0/0, faktorkan pembilang dan penyebut, batalkan faktor yang sama hanya pada x≠a, lalu evaluasi bentuk sederhananya. Jelaskan bahwa pembatalan tidak mengubah limit di sekitar a tetapi tidak mengubah definisi fungsi di a.
 
 </details>
 
 <details>
-<summary>C. Limit fungsi trigonometri dasar</summary>
+<summary>C. Rasionalisasi Limit yang Memuat Akar</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan sekawan untuk mengubah selisih akar menjadi selisih kuadrat, kemudian sederhanakan faktor yang menimbulkan 0/0. Sertakan contoh dengan akar polinomial dan cek domain real; latihan meminta alasan mengapa bentuk hasil ekuivalen untuk x di sekitar titik.
 
 </details>
 
 <details>
-<summary>D. Aplikasi dan pemeriksaan hasil</summary>
+<summary>D. Limit Trigonometri Dasar dalam Radian</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bangun penggunaan lim u→0 sin u/u=1 dan lim u→0 (1−cos u)/u=0, lalu ubah argumen menjadi kelipatan u. Tekankan syarat ukuran radian; sertakan contoh dan latihan yang membedakan hasil benar dari substitusi langsung 0/0.
 
 </details>
 
 <details>
-<summary>E. Strategi pemecahan masalah dan kesalahan umum</summary>
+<summary>E. Teorema Apit untuk Ekspresi yang Terjepit</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan teorema apit: jika g(x)≤f(x)≤h(x) di sekitar a dan kedua batas menuju L, maka f menuju L. Gunakan |sin x|≤1 untuk membatasi x sin(1/x); minta pembaca menunjukkan pertidaksamaan, bukan hanya menyebut teorema.
 
 </details>
 
@@ -498,57 +338,37 @@
 <summary><strong>Bab 3: Limit tak hingga dan asimtot</strong></summary>
 
 <details>
-<summary>A. Limit saat variabel menuju tak hingga</summary>
+<summary>A. Limit Fungsi Rasional saat x Menuju ±∞</summary>
 
-**Brief:** Terangkan arti Limit saat variabel menuju tak hingga dan kaitannya dengan limit tak hingga dan asimtot. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan derajat dan koefisien utama untuk menganalisis rasio polinomial: derajat penyebut lebih besar, sama, atau lebih kecil. Tunjukkan pembagian dengan pangkat tertinggi; latihan mencakup kedua arah tak hingga dan tanda koefisien.
 
 </details>
 
 <details>
-<summary>B. Limit tak hingga dekat titik</summary>
+<summary>B. Dominasi Pertumbuhan dan Limit Ekspresi Polinomial</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan suku berderajat tertinggi pada polinomial dan fungsi rasional setelah membagi dengan pangkat dominan. Terapkan pada selisih atau rasio yang tak tentu secara bentuk; pembaca harus memeriksa apakah suku utama benar-benar tidak saling meniadakan.
 
 </details>
 
 <details>
-<summary>C. Asimtot vertikal dan horizontal</summary>
+<summary>C. Limit Tak Hingga di Sekitar Titik Singular</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis limit satu sisi ketika penyebut menuju nol dengan tabel tanda untuk menentukan +∞ atau −∞. Bedakan pernyataan limit tak hingga dari nilai fungsi; latihan menggunakan faktor linear berulang agar tanda tiap sisi tidak ditebak dari satu sampel.
 
 </details>
 
 <details>
-<summary>D. Aplikasi dan pemeriksaan hasil</summary>
+<summary>D. Asimtot Vertikal dan Horizontal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan asimtot vertikal x=a dengan pertumbuhan tak berbatas dari satu atau kedua sisi, dan asimtot horizontal y=L dengan limit saat x→±∞. Periksa kedua arah tak hingga secara terpisah; jangan menyamakan lubang domain dengan asimtot.
 
 </details>
 
 <details>
-<summary>E. Strategi pemecahan masalah dan kesalahan umum</summary>
+<summary>E. Asimtot Miring dan Selisih terhadap Garis Penduga</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi rasional dengan derajat pembilang satu lebih besar, lakukan pembagian polinom dan identifikasi garis y=mx+b; verifikasi bahwa f(x)−(mx+b)→0. Berikan contoh yang gagal memiliki asimtot miring dan minta alasan berdasarkan limit.
 
 </details>
 
@@ -558,57 +378,37 @@
 <summary><strong>Bab 4: Definisi formal limit</strong></summary>
 
 <details>
-<summary>A. Makna epsilon-delta secara intuitif</summary>
+<summary>A. Kuantor ε–δ dan Lingkungan Nilai Limit</summary>
 
-**Brief:** Terangkan arti Makna epsilon-delta secara intuitif dan kaitannya dengan definisi formal limit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Uraikan definisi formal: untuk setiap ε&gt;0 ada δ&gt;0 sehingga 0&lt;|x−a|&lt;δ mengakibatkan |f(x)−L|&lt;ε. Jelaskan urutan kuantor dan pengecualian x=a; minta pembaca menerjemahkan definisi ke bahasa grafik tanpa menukar peran ε dan δ.
 
 </details>
 
 <details>
-<summary>B. Membaca dan menyusun pernyataan epsilon-delta</summary>
+<summary>B. Bukti ε–δ untuk Fungsi Linear</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan lim x→a (mx+b)=ma+b dengan memilih δ≤ε/|m| untuk m≠0; tangani m=0 terpisah. Tampilkan implikasi |f(x)−L|=|m||x−a|; latihan meminta pasangan ε dan pilihan δ yang sah.
 
 </details>
 
 <details>
-<summary>C. Bukti limit sederhana</summary>
+<summary>C. Mengendalikan Faktor untuk Bukti Limit Kuadrat</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk f(x)=x² di a, faktorkan |x²−a²|=|x−a||x+a| lalu batasi |x+a| dengan terlebih dahulu mensyaratkan |x−a|&lt;1. Bentuk pilihan δ sebagai minimum dua batas; soroti alasan batas tambahan diperlukan.
 
 </details>
 
 <details>
-<summary>D. Aplikasi dan pemeriksaan hasil</summary>
+<summary>D. Bukti Limit Polinomial dengan Pembatasan Lingkungan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun bukti untuk polinomial sederhana dengan memfaktorkan f(x)−f(a)=(x−a)Q(x) dan membatasi Q pada lingkungan terbatas di sekitar a. Sertakan contoh kuadrat/kubik; pembaca harus menyatakan δ yang menjamin target ε.
 
 </details>
 
 <details>
-<summary>E. Strategi pemecahan masalah dan kesalahan umum</summary>
+<summary>E. Keunikan Limit dan Pembuktian Hukum Aljabar</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan keunikan limit dengan memilih lingkungan nilai yang saling lepas, lalu sketsakan bukti hukum jumlah memakai ketaksamaan segitiga dan pembagian ε. Minta pembaca mengidentifikasi di mana pilihan δ bergantung pada beberapa syarat sekaligus.
 
 </details>
 
@@ -618,57 +418,37 @@
 <summary><strong>Bab 5: Kontinuitas</strong></summary>
 
 <details>
-<summary>A. Kontinuitas di titik dan interval</summary>
+<summary>A. Kontinuitas di Titik, pada Interval, dan di Ujung Domain</summary>
 
-**Brief:** Terangkan arti Kontinuitas di titik dan interval dan kaitannya dengan kontinuitas. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan tiga syarat kontinuitas di a: f(a) terdefinisi, limit dua sisi (atau limit satu sisi di ujung domain) ada, dan nilainya sama dengan f(a). Bedakan kontinuitas pada interval terbuka dan tertutup; latih pemeriksaan dengan definisi, bukan bentuk grafik saja.
 
 </details>
 
 <details>
-<summary>B. Diskontinuitas yang dapat dihilangkan dan tak dapat dihilangkan</summary>
+<summary>B. Diskontinuitas Dapat Dihilangkan, Lompatan, dan Tak Berbatas</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Klasifikasikan lubang yang dapat diperbaiki, lompatan dengan limit satu sisi berbeda, dan diskontinuitas tak berbatas; sebutkan osilasi bila relevan. Gunakan grafik dan rumus pasangan; pembaca harus menentukan apakah pengubahan satu nilai dapat memulihkan kontinuitas.
 
 </details>
 
 <details>
-<summary>C. Teorema Nilai Antara</summary>
+<summary>C. Menentukan Parameter agar Fungsi Bertahap Kontinu</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada fungsi bertahap, samakan limit kiri, limit kanan, dan nilai di titik sambung untuk mencari parameter. Berikan sistem dengan satu atau dua koefisien; latihan meminta pengecekan tiap syarat secara terpisah agar kontinuitas tidak disimpulkan dari kecocokan dua ruas saja.
 
 </details>
 
 <details>
-<summary>D. Aplikasi dan pemeriksaan hasil</summary>
+<summary>D. Teorema Nilai Antara dan Keberadaan Akar</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa fungsi kontinu pada [a,b] mengambil setiap nilai di antara f(a) dan f(b). Gunakan f(a)f(b)&lt;0 untuk menyimpulkan adanya akar, bukan langsung jumlah atau keunikan akar; minta pembaca memeriksa kontinuitas pada seluruh interval.
 
 </details>
 
 <details>
-<summary>E. Strategi pemecahan masalah dan kesalahan umum</summary>
+<summary>E. Teorema Nilai Ekstrem pada Interval Tertutup</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa fungsi kontinu pada interval kompak [a,b] mencapai maksimum dan minimum absolut. Bandingkan dengan (0,1) atau fungsi diskontinu untuk menunjukkan hipotesis yang hilang; latihan meminta alasan mengapa “terbatas” saja belum menjamin nilai ekstrem tercapai.
 
 </details>
 
@@ -678,57 +458,37 @@
 <summary><strong>Bab 6: Strategi dan diagnosis limit</strong></summary>
 
 <details>
-<summary>A. Bentuk tak tentu</summary>
+<summary>A. Mengenali Bentuk Tak Tentu tanpa Menebak Nilai Limit</summary>
 
-**Brief:** Terangkan arti Bentuk tak tentu dan kaitannya dengan strategi dan diagnosis limit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan bentuk 0/0, ∞/∞, 0·∞, ∞−∞, dan 1^∞ sebagai sinyal perlunya analisis lanjutan, bukan jawaban. Minta pembaca membangun dua contoh dengan bentuk awal sama tetapi limit berbeda untuk membuktikan bahwa bentuk saja tidak menentukan hasil.
 
 </details>
 
 <details>
-<summary>B. Memilih teknik berdasarkan struktur soal</summary>
+<summary>B. Memilih antara Substitusi, Faktorisasi, dan Sekawan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan diagnosis berdasarkan struktur: substitusi bila fungsi kontinu di titik, faktorisasi untuk faktor nol bersama, dan sekawan untuk selisih akar. Sertakan tiga soal dengan bentuk awal mirip; pembaca harus menyatakan domain dan alasan memilih teknik sebelum menghitung.
 
 </details>
 
 <details>
-<summary>C. Memeriksa hasil secara numerik dan grafik</summary>
+<summary>C. Menggabungkan Identitas Trigonometri dan Teorema Apit</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan identitas atau batas seperti |sin u|≤|u| untuk menangani hasil kali osilatif dan ekspresi trigonometrik yang tidak langsung tersubstitusi. Minta pembaca menulis batas bawah-atas yang sah; contoh harus menunjukkan kapan penyederhanaan aljabar lebih efektif daripada apitan.
 
 </details>
 
 <details>
-<summary>D. Aplikasi dan pemeriksaan hasil</summary>
+<summary>D. Mendiagnosis Ketiadaan Limit dengan Sisi atau Barisan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk menolak dugaan limit, bandingkan limit kiri-kanan atau pilih dua barisan yang sama-sama menuju a tetapi nilai f(x_n) menuju nilai berbeda. Jelaskan bahwa satu lintasan/barisan saja tidak membuktikan keberadaan limit; latihan meminta bukti penyangkal yang eksplisit.
 
 </details>
 
 <details>
-<summary>E. Strategi pemecahan masalah dan kesalahan umum</summary>
+<summary>E. Memvalidasi Dugaan Limit dengan Hitung, Grafik, dan Bukti</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Minta pembaca membandingkan hasil aljabar dengan tabel beresolusi bertahap dan sketsa di sekitar titik, lalu menjelaskan mengapa keduanya hanya alat diagnosis. Sertakan contoh grafik menyesatkan dekat asimtot; jawaban akhir harus bertumpu pada argumen eksak yang sesuai.
 
 </details>
 
@@ -739,65 +499,45 @@
 <details>
 <summary><strong>Buku 3: Turunan dan Diferensiasi Dasar</strong></summary>
 
-**Fokus:** Turunan sebagai limit, kemiringan garis singgung, dan laju perubahan sesaat.
+**Fokus:** Memperkenalkan turunan melalui limit hasil bagi selisih, makna laju sesaat, aturan awal, dan pendekatan linear.
 
-**Prasyarat:** Buku 2.
+**Prasyarat:** Buku 2; kuasai limit satu sisi, hukum limit, dan limit trigonometri dasar.
 
 <details>
 <summary><strong>Bab 1: Dari laju rata-rata ke laju sesaat</strong></summary>
 
 <details>
-<summary>A. Garis secan dan garis singgung</summary>
+<summary>A. Garis Sekan dan Laju Perubahan Rata-Rata</summary>
 
-**Brief:** Terangkan arti Garis secan dan garis singgung dan kaitannya dengan dari laju rata-rata ke laju sesaat. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Mulai dari kemiringan sekant antara (a,f(a)) dan (a+h,f(a+h)), yaitu [f(a+h)−f(a)]/h. Hubungkan dengan laju rata-rata pada selang waktu; minta pembaca menghitung beberapa h yang mengecil dan menafsirkan satuannya.
 
 </details>
 
 <details>
-<summary>B. Limit hasil bagi selisih</summary>
+<summary>B. Hasil Bagi Selisih dan Penyederhanaan Sebelum Limit</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis hasil bagi selisih dengan h≠0 dan sederhanakan aljabar sebelum mengambil h→0. Gunakan f(x)=x² dan f(x)=1/x pada domain yang sesuai; tegaskan bahwa memasukkan h=0 langsung memberi bentuk tak tentu, bukan turunan.
 
 </details>
 
 <details>
-<summary>C. Definisi turunan</summary>
+<summary>C. Definisi Turunan di Satu Titik</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan f′(a)=lim h→0 [f(a+h)−f(a)]/h jika limit hingga ada, serta jelaskan bahwa turunan adalah bilangan kemiringan lokal. Bandingkan definisi setara lim x→a [f(x)−f(a)]/(x−a); latihan meminta kedua bentuk dikenali.
 
 </details>
 
 <details>
-<summary>D. Menguji perilaku integral ketika batas atau fungsi bermasalah</summary>
+<summary>D. Fungsi Turunan dan Domain Diferensiasinya</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan nilai f′(a) dari fungsi turunan f′(x), yang hanya terdefinisi pada titik tempat limit hasil bagi selisih ada. Gunakan contoh polinomial dan fungsi dengan domain terbatas; minta pembaca menyatakan domain turunan, bukan sekadar rumusnya.
 
 </details>
 
 <details>
-<summary>E. Menguji konvergensi dan menafsirkan nilai integral</summary>
+<summary>E. Menghitung Turunan dari Definisi untuk Fungsi Dasar</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kerjakan turunan x², x³, fungsi konstan, dan √x pada a&gt;0 dengan ekspansi atau rasionalisasi, lalu cek limit satu sisi di batas domain. Latihan meminta setiap manipulasi dilakukan saat h≠0 dan hasil diuji lewat kemiringan numerik.
 
 </details>
 
@@ -807,57 +547,37 @@
 <summary><strong>Bab 2: Makna geometris dan fisik turunan</strong></summary>
 
 <details>
-<summary>A. Kemiringan garis singgung</summary>
+<summary>A. Garis Singgung sebagai Limit Garis Sekan</summary>
 
-**Brief:** Terangkan arti Kemiringan garis singgung dan kaitannya dengan makna geometris dan fisik turunan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan persamaan garis singgung y=f(a)+f′(a)(x−a) dari limit kemiringan sekant, dengan f′(a) hingga. Gunakan grafik untuk membedakan garis singgung dari kurva; latihan meminta titik singgung, kemiringan, dan persamaannya diperiksa bersama.
 
 </details>
 
 <details>
-<summary>B. Posisi, kecepatan, dan percepatan</summary>
+<summary>B. Posisi, Kecepatan Sesaat, dan Percepatan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk posisi s(t), definisikan kecepatan v=s′ dan percepatan a=v′=s″; bedakan kecepatan bertanda dari laju |v|. Pakai contoh gerak satu dimensi dengan satuan konsisten dan minta pembaca menafsirkan tanda v serta a pada waktu tertentu.
 
 </details>
 
 <details>
-<summary>C. Satuan dan interpretasi laju perubahan</summary>
+<summary>C. Turunan sebagai Laju Respons Seketika</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan f′(a) sebagai perubahan keluaran per perubahan masukan yang sangat kecil, misalnya suhu terhadap waktu atau biaya terhadap jumlah produksi. Tetapkan variabel dan satuan sebelum menghitung; latihan meminta kalimat interpretasi, bukan hanya nilai numerik.
 
 </details>
 
 <details>
-<summary>D. Menentukan batas daerah dan sketsa sebelum integrasi</summary>
+<summary>D. Tanda dan Besar Turunan pada Grafik</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan f′(a)&gt;0, f′(a)&lt;0, dan f′(a)=0 dengan kecenderungan naik, turun, dan garis singgung mendatar di sekitar a, tanpa menyimpulkan ekstrem hanya dari satu titik. Minta pembaca membandingkan kemiringan pada beberapa lokasi grafik.
 
 </details>
 
 <details>
-<summary>E. Memeriksa satuan, tanda, dan kewajaran hasil</summary>
+<summary>E. Membedakan Laju Rata-Rata dan Laju Sesaat</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan kemiringan sekant pada interval berhingga dengan kemiringan garis singgung di satu saat; gunakan tabel posisi-waktu dan grafik halus. Sertakan data yang berubah arah agar pembaca tidak menyamakan rata-rata dengan nilai sesaat atau jarak tempuh dengan perpindahan.
 
 </details>
 
@@ -867,57 +587,37 @@
 <summary><strong>Bab 3: Aturan diferensiasi awal</strong></summary>
 
 <details>
-<summary>A. Aturan konstanta, pangkat, dan kelipatan</summary>
+<summary>A. Turunan Fungsi Konstan dan Fungsi Identitas</summary>
 
-**Brief:** Terangkan arti Aturan konstanta, pangkat, dan kelipatan dan kaitannya dengan aturan diferensiasi awal. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan dari definisi bahwa turunan konstanta nol dan turunan f(x)=x adalah satu. Kaitkan dengan grafik garis horizontal dan garis diagonal; latihan meminta interpretasi geometris serta pengecekan hasil lewat hasil bagi selisih.
 
 </details>
 
 <details>
-<summary>B. Penjumlahan dan pengurangan</summary>
+<summary>B. Aturan Pangkat untuk Pangkat Bulat Positif</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan d(xⁿ)/dx=nxⁿ⁻¹ untuk n bilangan bulat positif dengan ekspansi binomial pada hasil bagi selisih. Sertakan n=2 dan n=3 secara rinci lalu satu n umum; cegah kekeliruan mengalikan pangkat tanpa menurunkan eksponen satu.
 
 </details>
 
 <details>
-<summary>C. Turunan fungsi polinomial</summary>
+<summary>C. Aturan Kelipatan Konstan, Jumlah, dan Selisih</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan dan buktikan linearitas turunan dari limit: (cf)′=cf′ serta (f±g)′=f′±g′ ketika turunan terkait ada. Latih ekspresi bertanda kurung dengan koefisien; pemeriksaan harus menelusuri tanda suku negatif.
 
 </details>
 
 <details>
-<summary>D. Barisan sebagai jembatan menuju deret</summary>
+<summary>D. Turunan Polinomial melalui Linearitas</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gabungkan aturan pangkat dan linearitas untuk mendiferensiasi polinomial suku demi suku, termasuk konstanta dan koefisien nol yang implisit. Sertakan evaluasi f′(a) setelah memperoleh rumus; latihan meminta pembaca tidak mengubah urutan operasi atau menghilangkan koefisien.
 
 </details>
 
 <details>
-<summary>E. Membedakan konvergensi barisan, suku, dan jumlah</summary>
+<summary>E. Pangkat Bulat Negatif dari Definisi Turunan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan turunan 1/x pada x≠0 dari hasil bagi selisih, lalu gunakan aturan pangkat/identitas untuk contoh x⁻ⁿ dengan n positif. Nyatakan titik yang dikecualikan; minta pembaca memeriksa hasil dengan diferensiasi aljabar tanpa memakai aturan hasil bagi yang belum dibahas.
 
 </details>
 
@@ -927,57 +627,37 @@
 <summary><strong>Bab 4: Turunan fungsi trigonometri</strong></summary>
 
 <details>
-<summary>A. Turunan sinus dan kosinus</summary>
+<summary>A. Limit sin h/h dan Peran Ukuran Radian</summary>
 
-**Brief:** Terangkan arti Turunan sinus dan kosinus dan kaitannya dengan turunan fungsi trigonometri. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan geometri lingkaran atau teorema apit untuk menjelaskan lim h→0 sin h/h=1 saat h diukur dalam radian. Tunjukkan bahwa ukuran derajat menambah faktor konversi; latihan membandingkan dua satuan agar sumber faktor π/180 terlihat.
 
 </details>
 
 <details>
-<summary>B. Turunan fungsi trigonometri lain</summary>
+<summary>B. Turunan Sinus dan Kosinus dari Hasil Bagi Selisih</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan (sin x)′=cos x dan (cos x)′=−sin x memakai identitas selisih sudut dan limit dasar, bukan hafalan tabel. Nyatakan domain seluruh bilangan real; sertakan evaluasi kemiringan pada sudut khusus dan cek tanda melalui grafik.
 
 </details>
 
 <details>
-<summary>C. Syarat dan pola yang perlu diingat</summary>
+<summary>C. Turunan Tangen dan Sekan pada Domainnya</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Dari hasil bagi selisih tan, gunakan identitas sin(x+h)cos x−sin x cos(x+h)=sin h untuk memperoleh (tan x)′=sec²x saat cos x≠0. Terapkan limit serupa pada sec x untuk mendapat sec x tan x; tandai asimtot dan cek domain tanpa mengandalkan aturan hasil bagi yang belum dibahas.
 
 </details>
 
 <details>
-<summary>D. Membangun deret dari turunan di titik pusat</summary>
+<summary>D. Turunan Kotangen dan Kosekan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan hasil bagi selisih cot x=cos x/sin x dan csc x=1/sin x bersama identitas selisih sudut untuk memperoleh (cot x)′=−csc²x dan (csc x)′=−csc x cot x. Nyatakan sin x≠0; latihan memeriksa tanda serta titik di luar asimtot.
 
 </details>
 
 <details>
-<summary>E. Menentukan ketelitian dan menggunakan uji sisa</summary>
+<summary>E. Turunan Trigonometri saat Masukan Berderajat</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan sin x dengan sin(πx/180): aturan rantai menghasilkan faktor π/180 jika x dinyatakan dalam derajat. Minta penulis menurunkan faktor tersebut, lalu berikan soal yang sengaja menghilangkannya agar pembaca dapat mengoreksi kesalahan satuan sudut.
 
 </details>
 
@@ -987,57 +667,37 @@
 <summary><strong>Bab 5: Diferensiabilitas dan kontinuitas</strong></summary>
 
 <details>
-<summary>A. Diferensiabilitas mengimplikasikan kontinuitas</summary>
+<summary>A. Mengapa Diferensiabilitas Mengakibatkan Kontinuitas</summary>
 
-**Brief:** Terangkan arti Diferensiabilitas mengimplikasikan kontinuitas dan kaitannya dengan diferensiabilitas dan kontinuitas. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan bahwa jika f′(a) ada, maka f kontinu di a dengan menulis f(x)−f(a) sebagai hasil bagi selisih dikali (x−a). Soroti limit hingga hasil bagi; latihan meminta pembaca mengidentifikasi asumsi yang tidak boleh dihapus.
 
 </details>
 
 <details>
-<summary>B. Sudut tajam, cusp, dan garis singgung vertikal</summary>
+<summary>B. Turunan Kiri dan Kanan pada Titik Sambung</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi bertahap, hitung turunan kiri dan kanan di titik sambung dari definisi; turunan dua sisi ada hanya bila keduanya hingga dan sama. Gunakan |x| serta satu fungsi bertahap berparameter, lalu bedakan kontinuitas dari kecocokan kemiringan.
 
 </details>
 
 <details>
-<summary>C. Membaca diferensiabilitas dari grafik</summary>
+<summary>C. Sudut Tajam dan Titik Runcing sebagai Kegagalan Diferensiabilitas</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan perubahan kemiringan satu sisi pada |x| dengan titik runcing seperti grafik |x|^(2/3) di nol. Jelaskan bahwa grafik tetap kontinu tetapi hasil bagi selisih tidak menuju satu bilangan hingga; latihan meminta analisis limit kiri/kanan.
 
 </details>
 
 <details>
-<summary>D. Membandingkan representasi parametrik dan polar</summary>
+<summary>D. Garis Singgung Vertikal dan Turunan yang Tidak Hingga</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan x^(1/3) di nol untuk menunjukkan kemiringan yang membesar tanpa batas dan garis singgung vertikal, sehingga turunan real hingga tidak ada. Bedakan kasus ini dari diskontinuitas; minta pembaca memeriksa kontinuitas fungsi dan hasil bagi selisih secara terpisah.
 
 </details>
 
 <details>
-<summary>E. Membaca simetri, orientasi, dan keterbatasan representasi</summary>
+<summary>E. Turunan yang Ada tetapi Tidak Kontinu</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis f(x)=x² sin(1/x²) untuk x≠0 dan f(0)=0: turunan di nol ada, tetapi rumus turunan untuk x≠0 tidak kontinu di sana. Hitung limit definisinya; gunakan contoh ini untuk menolak klaim bahwa setiap fungsi terdiferensialkan memiliki turunan kontinu.
 
 </details>
 
@@ -1047,57 +707,37 @@
 <summary><strong>Bab 6: Aproksimasi linear awal</strong></summary>
 
 <details>
-<summary>A. Diferensial dan perubahan kecil</summary>
+<summary>A. Linearisasi sebagai Model Tangen Lokal</summary>
 
-**Brief:** Terangkan arti Diferensial dan perubahan kecil dan kaitannya dengan aproksimasi linear awal. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan L(x)=f(a)+f′(a)(x−a) untuk f terdiferensialkan di a dan jelaskan bahwa model ini mencocokkan nilai serta kemiringan di titik acuan. Sketsakan f dan L dekat a; latihan membandingkan akurasi dekat dan jauh dari a.
 
 </details>
 
 <details>
-<summary>B. Estimasi galat sederhana</summary>
+<summary>B. Diferensial dy dan Perubahan Kecil Δy</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis dy=f′(a)dx sebagai perubahan linear yang diperkirakan, sedangkan Δy=f(a+dx)−f(a) adalah perubahan sebenarnya. Gunakan contoh numerik kecil; cegah penyamaan tepat dy=Δy kecuali pada fungsi linear.
 
 </details>
 
 <details>
-<summary>C. Membandingkan nilai eksak dan aproksimasi</summary>
+<summary>C. Memilih Titik Acuan untuk Menghampiri Akar dan Logaritma</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pilih a dengan nilai f(a) dan f′(a) mudah dihitung untuk mendekati √N atau ln(1+u) di sekitar nilai yang diketahui. Tunjukkan perhitungan L(x), besar perubahan, dan pemeriksaan pada kalkulator; latihan meminta alasan pemilihan a.
 
 </details>
 
 <details>
-<summary>D. Penerapan pada gerak partikel dan lintasan ruang</summary>
+<summary>D. Estimasi Galat melalui Kelengkungan Lokal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan secara kualitatif bahwa perubahan kemiringan mengendalikan selisih antara kurva dan garis singgung; bandingkan hasil linear dengan nilai langsung pada jarak berbeda dari a. Jangan menjanjikan batas galat tanpa hipotesis tambahan; minta pembaca menyatakan bahwa ini estimasi.
 
 </details>
 
 <details>
-<summary>E. Membedakan besaran skalar, vektor, dan medan</summary>
+<summary>E. Membandingkan Nilai Eksak, Aproksimasi, dan Satuan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Minta pembaca melaporkan L(x), nilai fungsi yang tersedia, selisih absolut, serta satuan pada konteks pengukuran. Gunakan contoh panjang atau suhu; tekankan bahwa banyaknya angka desimal tidak membuktikan ketelitian dan bahwa pendekatan linear bersifat lokal.
 
 </details>
 
@@ -1108,65 +748,45 @@
 <details>
 <summary><strong>Buku 4: Aturan Turunan dan Diferensiasi Lanjutan</strong></summary>
 
-**Fokus:** Mengembangkan teknik diferensiasi dan pemilihan aturan yang efisien.
+**Fokus:** Memperluas diferensiasi ke hasil kali, hasil bagi, komposisi, hubungan implisit, fungsi invers, eksponensial/logaritma, dan turunan orde tinggi.
 
-**Prasyarat:** Buku 3.
+**Prasyarat:** Buku 3; kuasai definisi turunan, linearitas, aturan pangkat, dan turunan sinus-kosinus.
 
 <details>
 <summary><strong>Bab 1: Aturan hasil kali dan hasil bagi</strong></summary>
 
 <details>
-<summary>A. Konsep dan notasi: Aturan hasil kali dan hasil bagi</summary>
+<summary>A. Aturan Hasil Kali dari Definisi Turunan</summary>
 
-**Brief:** Terangkan arti Konsep dan notasi: Aturan hasil kali dan hasil bagi dan kaitannya dengan aturan hasil kali dan hasil bagi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan (fg)′=f′g+fg′ dengan menambah dan mengurangi f(x+h)g(x), lalu mengambil limit; f dan g harus terdiferensialkan di titik tersebut. Gunakan dua fungsi sederhana dan minta pembaca menjelaskan mengapa turunan bukan sekadar hasil kali turunan.
 
 </details>
 
 <details>
-<summary>B. Aturan utama dan syarat penggunaan: Aturan hasil kali dan hasil bagi</summary>
+<summary>B. Aturan Hasil Bagi dan Syarat Penyebut Tak Nol</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan (f/g)′=(f′g−fg′)/g² pada titik dengan g≠0 dan f,g terdiferensialkan. Tunjukkan asal tanda minus dari identitas hasil bagi selisih; latihan mencakup fungsi rasional dengan titik domain terlarang dan pemeriksaan tanda.
 
 </details>
 
 <details>
-<summary>C. Penurunan rumus langkah demi langkah: Aturan hasil kali dan hasil bagi</summary>
+<summary>C. Diferensiasi Produk dengan Tiga Faktor atau Lebih</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan aturan hasil kali berulang pada fgh dan produk bertingkat, dengan satu suku turunan untuk setiap faktor. Gunakan contoh x² sin x eˣ; latihan meminta tanda kurung tetap jelas dan hasil dibandingkan setelah faktor sejenis dikumpulkan.
 
 </details>
 
 <details>
-<summary>D. Contoh gabungan dan pemeriksaan hasil: Aturan hasil kali dan hasil bagi</summary>
+<summary>D. Memilih Bentuk Produk atau Hasil Bagi sebelum Mendiferensiasi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan penggunaan aturan hasil kali langsung dengan menyederhanakan ekspresi lebih dahulu, misalnya membagi suku atau menulis akar sebagai pangkat saat domain mengizinkan. Sertakan contoh yang menghemat langkah dan satu yang tidak; pembaca harus mempertahankan syarat penyebut.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, strategi, dan kesalahan umum: Aturan hasil kali dan hasil bagi</summary>
+<summary>E. Turunan Luas dan Hasil Kali Besaran yang Berubah</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Modelkan A(t)=p(t)q(t) untuk dua panjang yang berubah dan gunakan A′=p′q+pq′, lengkap dengan satuan tiap suku. Kerjakan contoh persegi panjang; minta pembaca menafsirkan kedua kontribusi perubahan dan tidak memakai p′q′.
 
 </details>
 
@@ -1176,57 +796,37 @@
 <summary><strong>Bab 2: Aturan rantai dan fungsi komposisi</strong></summary>
 
 <details>
-<summary>A. Konsep dan notasi: Aturan rantai dan fungsi komposisi</summary>
+<summary>A. Mengurai Fungsi Komposisi menjadi Fungsi Luar dan Dalam</summary>
 
-**Brief:** Terangkan arti Konsep dan notasi: Aturan rantai dan fungsi komposisi dan kaitannya dengan aturan rantai dan fungsi komposisi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan mengidentifikasi u=g(x) sebagai fungsi dalam dan y=f(u) sebagai fungsi luar, sambil mencatat domain berjenjang. Gunakan √(1+x²) dan sin(3x); latihan meminta struktur pohon operasi sebelum turunan ditulis.
 
 </details>
 
 <details>
-<summary>B. Aturan utama dan syarat penggunaan: Aturan rantai dan fungsi komposisi</summary>
+<summary>B. Aturan Rantai dan Syarat Diferensiabilitas</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan (f∘g)′(a)=f′(g(a))g′(a) jika g terdiferensialkan di a dan f di g(a); jelaskan pengalian laju perubahan luar-dalam. Turunkan dengan perubahan kecil atau limit; minta pembaca menandai titik tempat salah satu turunan tidak ada.
 
 </details>
 
 <details>
-<summary>C. Penurunan rumus langkah demi langkah: Aturan rantai dan fungsi komposisi</summary>
+<summary>C. Rantai Bertingkat dan Notasi Leibniz</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk y=f(g(h(x))), tulis dy/dx=(dy/du)(du/dv)(dv/dx) dengan variabel perantara yang jelas. Kerjakan fungsi berlapis tiga dan fungsi berpangkat; latihan harus menelusuri setiap faktor agar turunan fungsi dalam tidak terlewat.
 
 </details>
 
 <details>
-<summary>D. Contoh gabungan dan pemeriksaan hasil: Aturan rantai dan fungsi komposisi</summary>
+<summary>D. Turunan Komposisi Trigonometri, Eksponensial, dan Logaritma</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan rantai pada sin(g(x)), e^{g(x)}, dan ln(g(x)); untuk logaritma real wajib g(x)&gt;0. Sertakan satu fungsi komposisi dari tiap keluarga dan minta pemeriksaan domain serta faktor g′(x) pada hasil.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, strategi, dan kesalahan umum: Aturan rantai dan fungsi komposisi</summary>
+<summary>E. Memeriksa Faktor Dalam dan Titik Tak Diferensiabel</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan hasil benar dan salah pada (sin x²)′ serta √(x−1)′; tunjukkan bahwa rumus turunan hanya berlaku di interior domain yang sesuai. Latihan meminta pembaca memeriksa dengan substitusi titik dan menguji apakah seluruh faktor rantai sudah muncul.
 
 </details>
 
@@ -1236,57 +836,37 @@
 <summary><strong>Bab 3: Diferensiasi implisit</strong></summary>
 
 <details>
-<summary>A. Konsep dan notasi: Diferensiasi implisit</summary>
+<summary>A. Kurva Implisit dan Syarat Grafik Lokal</summary>
 
-**Brief:** Terangkan arti Konsep dan notasi: Diferensiasi implisit dan kaitannya dengan diferensiasi implisit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan persamaan F(x,y)=0 dari rumus eksplisit y=f(x). Kenalkan bahwa F_y≠0 di titik merupakan syarat cukup lokal agar kurva dapat ditulis sebagai fungsi y(x); gunakan lingkaran untuk menunjukkan beberapa cabang dan titik khusus.
 
 </details>
 
 <details>
-<summary>B. Aturan utama dan syarat penggunaan: Diferensiasi implisit</summary>
+<summary>B. Menurunkan Persamaan Implisit terhadap x</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Diferensiasikan kedua sisi F(x,y)=0 dengan y=y(x), sehingga setiap kemunculan y memerlukan faktor y′. Kerjakan x²+y²=r² dan x³+y³=1; minta pembaca menyelesaikan y′ serta mencatat syarat penyebutnya.
 
 </details>
 
 <details>
-<summary>C. Penurunan rumus langkah demi langkah: Diferensiasi implisit</summary>
+<summary>C. Kemiringan dan Garis Singgung Kurva Implisit</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan y′=−F_x/F_y ketika F_y≠0 untuk memperoleh kemiringan garis singgung, lalu susun persamaan garis di titik yang diberikan. Sertakan titik dengan kemiringan nol dan titik dengan garis singgung vertikal agar pembaca memeriksa pembilang serta penyebut.
 
 </details>
 
 <details>
-<summary>D. Contoh gabungan dan pemeriksaan hasil: Diferensiasi implisit</summary>
+<summary>D. Turunan Kedua pada Hubungan Implisit</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Diferensiasikan kembali persamaan hasil turunan pertama dengan menganggap y′ bergantung pada x; untuk x²+y²=r² peroleh y″=−(1+(y′)²)/y saat y≠0. Latihan meminta substitusi y′ lebih dahulu dan penjelasan titik yang dikecualikan.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, strategi, dan kesalahan umum: Diferensiasi implisit</summary>
+<summary>E. Titik Singular, Cabang, dan Kegagalan Pembagian</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Periksa titik dengan F_y=0 sebelum membagi untuk mendapatkan y′; titik tersebut dapat memberi garis singgung vertikal, cabang berpotongan, atau singularitas. Gunakan contoh y²=x³ di asal; minta pembaca mengecek persamaan asal dan bentuk lokal, bukan mengandalkan rumus hasil bagi.
 
 </details>
 
@@ -1296,57 +876,37 @@
 <summary><strong>Bab 4: Turunan fungsi eksponensial dan logaritma</strong></summary>
 
 <details>
-<summary>A. Konsep dan notasi: Turunan fungsi eksponensial dan logaritma</summary>
+<summary>A. Turunan Fungsi Eksponensial Alamiah eˣ</summary>
 
-**Brief:** Terangkan arti Konsep dan notasi: Turunan fungsi eksponensial dan logaritma dan kaitannya dengan turunan fungsi eksponensial dan logaritma. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan e sebagai basis yang membuat kemiringan fungsi eksponensial sama dengan nilainya, lalu turunkan (eˣ)′=eˣ dari definisi limit atau sifat e. Tampilkan grafik yang menyinggung garis y=eˣ di x=0 dengan kemiringan satu; minta verifikasi numerik.
 
 </details>
 
 <details>
-<summary>B. Aturan utama dan syarat penggunaan: Turunan fungsi eksponensial dan logaritma</summary>
+<summary>B. Turunan aˣ dan Faktor ln a</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk a&gt;0, tulis aˣ=e^{x ln a} sehingga (aˣ)′=aˣ ln a; bahas a=1 sebagai kasus turunan nol. Bandingkan pertumbuhan a&gt;1 dan peluruhan 0&lt;a&lt;1, lalu minta pembaca menjelaskan tanda ln a.
 
 </details>
 
 <details>
-<summary>C. Penurunan rumus langkah demi langkah: Turunan fungsi eksponensial dan logaritma</summary>
+<summary>C. Turunan ln x pada Domain Positif</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan (ln x)′=1/x untuk x&gt;0 menggunakan fakta ln adalah invers eˣ atau limit hasil bagi. Tekankan domain real positif dan kemiringan yang menurun; latihan mengevaluasi turunan di beberapa x&gt;0 dan memeriksa tanda.
 
 </details>
 
 <details>
-<summary>D. Contoh gabungan dan pemeriksaan hasil: Turunan fungsi eksponensial dan logaritma</summary>
+<summary>D. Logaritma Berbasis a dan Argumen Berupa Fungsi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan log_a x=ln x/ln a untuk a&gt;0, a≠1, lalu terapkan rantai: (ln u)′=u′/u ketika u&gt;0 dan (log_a u)′=u′/(u ln a). Sertakan argumen yang mendekati nol tanpa melintasinya.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, strategi, dan kesalahan umum: Turunan fungsi eksponensial dan logaritma</summary>
+<summary>E. Model Pertumbuhan Eksponensial dan Interpretasi Parameter</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk Q(t)=Q₀e^{kt}, hitung Q′=kQ dan tafsirkan k sebagai laju relatif dengan satuan waktu⁻¹; tanda k membedakan pertumbuhan dan peluruhan. Gunakan data awal untuk menentukan Q₀, lalu latihan meminta asumsi model dan batas interpretasinya.
 
 </details>
 
@@ -1356,57 +916,37 @@
 <summary><strong>Bab 5: Turunan fungsi invers dan trigonometri invers</strong></summary>
 
 <details>
-<summary>A. Konsep dan notasi: Turunan fungsi invers dan trigonometri invers</summary>
+<summary>A. Teorema Turunan Fungsi Invers Lokal</summary>
 
-**Brief:** Terangkan arti Konsep dan notasi: Turunan fungsi invers dan trigonometri invers dan kaitannya dengan turunan fungsi invers dan trigonometri invers. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa jika f C¹ di sekitar a dan f′ tidak nol di sana, invers lokal ada dan (f⁻¹)′(f(a))=1/f′(a). Turunkan dari f(f⁻¹(y))=y; latihan menukar titik evaluasi dengan benar dan menyebut syarat satu-ke-satu lokal.
 
 </details>
 
 <details>
-<summary>B. Aturan utama dan syarat penggunaan: Turunan fungsi invers dan trigonometri invers</summary>
+<summary>B. Turunan arcsin dan arccos pada Interval Nilai Utama</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Dari sin y=x dan cos y=x, turunkan (arcsin x)′=1/√(1−x²) serta (arccos x)′=−1/√(1−x²) untuk |x|&lt;1. Nyatakan interval nilai utama; minta pembaca membentuk segitiga untuk tanda dan menangani ujung domain sebagai titik turunan tak hingga.
 
 </details>
 
 <details>
-<summary>C. Penurunan rumus langkah demi langkah: Turunan fungsi invers dan trigonometri invers</summary>
+<summary>C. Turunan arctan dan Interpretasi Kemiringan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tetapkan interval nilai utama arctan sebagai (−π/2,π/2), lalu gunakan tan y=x untuk memperoleh (arctan x)′=1/(1+x²) bagi semua x real. Sertakan grafik serta nilai di x=0; latihan menghubungkan kemiringan positif dengan asimtot horizontal.
 
 </details>
 
 <details>
-<summary>D. Contoh gabungan dan pemeriksaan hasil: Turunan fungsi invers dan trigonometri invers</summary>
+<summary>D. Aturan Rantai pada Komposisi Trigonometri Invers</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan rantai untuk arcsin u(x), arccos u(x), dan arctan u(x); tuliskan syarat |u(x)|&lt;1 untuk turunan pertama dan perhatikan domain argumen. Kerjakan contoh polinomial di dalam fungsi invers dan verifikasi bahwa radikannya tidak negatif.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, strategi, dan kesalahan umum: Turunan fungsi invers dan trigonometri invers</summary>
+<summary>E. Titik Batas dan Pemeriksaan Rumus Invers</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis mengapa turunan arcsin/arccos membesar saat x mendekati ±1, sedangkan arctan tetap memiliki turunan hingga. Minta latihan memeriksa rumus lewat diferensiasi identitas komposisi; cegah penggunaan rumus di luar domain riilnya.
 
 </details>
 
@@ -1416,57 +956,37 @@
 <summary><strong>Bab 6: Diferensiasi logaritmik dan turunan orde tinggi</strong></summary>
 
 <details>
-<summary>A. Konsep dan notasi: Diferensiasi logaritmik dan turunan orde tinggi</summary>
+<summary>A. Diferensiasi Logaritmik untuk Produk dan Pangkat Berubah</summary>
 
-**Brief:** Terangkan arti Konsep dan notasi: Diferensiasi logaritmik dan turunan orde tinggi dan kaitannya dengan diferensiasi logaritmik dan turunan orde tinggi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk y=f(x)&gt;0 pada suatu interval, ambil ln kedua sisi agar produk dan pangkat menjadi jumlah, lalu diferensiasikan dan selesaikan y′. Jelaskan penggunaan ln|y| bila y tidak nol dan bertanda tetap; latihan memeriksa interval sebelum mengambil log.
 
 </details>
 
 <details>
-<summary>B. Aturan utama dan syarat penggunaan: Diferensiasi logaritmik dan turunan orde tinggi</summary>
+<summary>B. Turunan Fungsi Berbentuk u(x)^{v(x)}</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk basis u(x)&gt;0, tulis ln y=v ln u sehingga y′=u^v[v′ ln u+v u′/u]. Kerjakan xˣ pada x&gt;0 dan satu basis komposit; minta pembaca memeriksa syarat positif serta menguji hasil pada nilai sederhana.
 
 </details>
 
 <details>
-<summary>C. Penurunan rumus langkah demi langkah: Diferensiasi logaritmik dan turunan orde tinggi</summary>
+<summary>C. Notasi Turunan Kedua dan Orde Tinggi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan f″(x), d²y/dx², dan turunan orde n sebagai diferensiasi berulang; tekankan bahwa adanya turunan pertama tidak otomatis menjamin turunan kedua. Hitung contoh polinomial dan eˣ, lalu minta pembaca menyatakan domain setiap orde.
 
 </details>
 
 <details>
-<summary>D. Contoh gabungan dan pemeriksaan hasil: Diferensiasi logaritmik dan turunan orde tinggi</summary>
+<summary>D. Turunan Orde Tinggi pada Gerak dan Perubahan Laju</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan posisi s(t), kecepatan s′, percepatan s″, dan sentakan s‴ dengan satuan yang konsisten. Gunakan gerak polinomial dan eksponensial; latihan meminta interpretasi tanda percepatan tanpa menyamakan tanda percepatan dengan arah gerak.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, strategi, dan kesalahan umum: Diferensiasi logaritmik dan turunan orde tinggi</summary>
+<summary>E. Pola Turunan Berulang Fungsi Eksponensial dan Trigonometri</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Telusuri siklus turunan sin x dan cos x serta pola (e^{kx})⁽ⁿ⁾=kⁿe^{kx}; kaitkan dengan persiapan deret Taylor tanpa mengklaim konvergensi deret. Minta pembaca menebak pola, membuktikan dengan induksi sederhana, dan memeriksa dua orde awal.
 
 </details>
 
@@ -1477,65 +997,45 @@
 <details>
 <summary><strong>Buku 5: Aplikasi Turunan dan Optimisasi</strong></summary>
 
-**Fokus:** Menggunakan turunan untuk menganalisis perilaku fungsi dan menyelesaikan masalah.
+**Fokus:** Menggunakan turunan dan teorema nilai rata-rata untuk menganalisis ekstrem, perilaku fungsi, laju terkait, dan masalah optimisasi.
 
-**Prasyarat:** Buku 4.
+**Prasyarat:** Buku 4; kuasai aturan diferensiasi, turunan implisit, dan turunan orde tinggi.
 
 <details>
 <summary><strong>Bab 1: Titik kritis dan nilai ekstrem</strong></summary>
 
 <details>
-<summary>A. Klasifikasi titik dan kondisi ekstrem: Titik kritis dan nilai ekstrem</summary>
+<summary>A. Bilangan Kritis dan Titik Ekstrem Lokal</summary>
 
-**Brief:** Terangkan arti Klasifikasi titik dan kondisi ekstrem: Titik kritis dan nilai ekstrem dan kaitannya dengan titik kritis dan nilai ekstrem. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan bilangan kritis sebagai c di domain interior dengan f′(c)=0 atau f′(c) tidak ada; bedakan dari titik ekstrem yang juga dapat terjadi di ujung interval. Gunakan grafik dengan titik datar dan sudut runcing, lalu minta klasifikasi lokal tanpa menyebut setiap bilangan kritis sebagai ekstrem.
 
 </details>
 
 <details>
-<summary>B. Teorema pendukung dan syaratnya: Titik kritis dan nilai ekstrem</summary>
+<summary>B. Ekstrem Absolut pada Interval Tertutup</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan Teorema Nilai Ekstrem: fungsi kontinu pada [a,b] mencapai maksimum dan minimum absolut. Terapkan metode kandidat pada contoh polinomial dengan membandingkan titik kritis interior serta kedua ujung; nyatakan bahwa kontinuitas dan interval tertutup penting.
 
 </details>
 
 <details>
-<summary>C. Prosedur analisis langkah demi langkah: Titik kritis dan nilai ekstrem</summary>
+<summary>C. Teorema Fermat dan Batas Kesimpulannya</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa ekstrem lokal pada titik interior yang terdiferensialkan mengharuskan f′(c)=0, tetapi kebalikannya tidak dijamin. Buktikan gagasan melalui kemiringan secan kiri/kanan; minta contoh penyangkal seperti x³ di nol dan kasus turunan tidak ada.
 
 </details>
 
 <details>
-<summary>D. Contoh interpretasi grafik atau model: Titik kritis dan nilai ekstrem</summary>
+<summary>D. Daftar Kandidat untuk Nilai Maksimum dan Minimum</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun prosedur: tentukan domain, cari f′=0 dan titik turunan tak ada yang termasuk domain, tambahkan ujung interval, lalu hitung semua nilai f. Berikan fungsi dengan lebih dari satu kandidat; latihan meminta tabel nilai agar ekstrem absolut tidak tertukar dengan lokal.
 
 </details>
 
 <details>
-<summary>E. Optimisasi, pemeriksaan, dan kesalahan umum: Titik kritis dan nilai ekstrem</summary>
+<summary>E. Ekstrem pada Domain Terbuka atau Fungsi Diskontinu</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan x pada (0,1), yang mendekati batas tanpa mencapainya, dengan fungsi kontinu pada [0,1]. Tunjukkan bahwa nilai supremum belum tentu maksimum; minta pembaca memeriksa ketercapaian nilai serta syarat teorema sebelum menyimpulkan ekstrem.
 
 </details>
 
@@ -1545,57 +1045,37 @@
 <summary><strong>Bab 2: Teorema Rolle dan Teorema Nilai Rata-rata</strong></summary>
 
 <details>
-<summary>A. Klasifikasi titik dan kondisi ekstrem: Teorema Rolle dan Teorema Nilai Rata-rata</summary>
+<summary>A. Hipotesis dan Kesimpulan Teorema Rolle</summary>
 
-**Brief:** Terangkan arti Klasifikasi titik dan kondisi ekstrem: Teorema Rolle dan Teorema Nilai Rata-rata dan kaitannya dengan teorema rolle dan teorema nilai rata-rata. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan syarat Rolle: f kontinu pada [a,b], terdiferensialkan pada (a,b), dan f(a)=f(b); simpulkan ada c interior dengan f′(c)=0. Gunakan sketsa tali busur mendatar dan contoh yang melanggar satu syarat untuk menunjukkan mengapa hipotesis harus diperiksa.
 
 </details>
 
 <details>
-<summary>B. Teorema pendukung dan syaratnya: Teorema Rolle dan Teorema Nilai Rata-rata</summary>
+<summary>B. Teorema Nilai Rata-rata sebagai Kesamaan Kemiringan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk f kontinu pada [a,b] dan terdiferensialkan pada (a,b), nyatakan f′(c)=[f(b)−f(a)]/(b−a) bagi suatu c interior. Hubungkan dengan garis sekant; minta pembaca mengecek dua hipotesis sebelum mencari c.
 
 </details>
 
 <details>
-<summary>C. Prosedur analisis langkah demi langkah: Teorema Rolle dan Teorema Nilai Rata-rata</summary>
+<summary>C. Menentukan Titik c pada Contoh Polinomial</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan Teorema Nilai Rata-rata pada polinomial di interval tertentu, hitung kemiringan sekant, lalu selesaikan persamaan f′(c)=kemiringan dengan a&lt;c&lt;b. Sertakan kasus dengan lebih dari satu c dan minta semua solusi interval dilaporkan.
 
 </details>
 
 <details>
-<summary>D. Contoh interpretasi grafik atau model: Teorema Rolle dan Teorema Nilai Rata-rata</summary>
+<summary>D. Akibat Nilai Rata-rata untuk Batas Perubahan Fungsi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan |f′(x)|≤M pada interval untuk menurunkan |f(b)−f(a)|≤M|b−a| melalui Teorema Nilai Rata-rata. Berikan contoh batas galat sederhana; pembaca harus menyatakan diferensiabilitas dan tidak menggunakan batas turunan yang belum dibuktikan.
 
 </details>
 
 <details>
-<summary>E. Optimisasi, pemeriksaan, dan kesalahan umum: Teorema Rolle dan Teorema Nilai Rata-rata</summary>
+<summary>E. Membuktikan Keunikan Akar dengan Monotonisitas Turunan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika f′ bertanda tetap pada interval, gunakan Teorema Nilai Rata-rata untuk menunjukkan f monoton ketat dan paling banyak memiliki satu akar. Pasangkan dengan perubahan tanda untuk keberadaan akar; latihan membedakan bukti eksistensi dari bukti keunikan.
 
 </details>
 
@@ -1605,57 +1085,37 @@
 <summary><strong>Bab 3: Interval naik-turun dan uji turunan pertama</strong></summary>
 
 <details>
-<summary>A. Klasifikasi titik dan kondisi ekstrem: Interval naik-turun dan uji turunan pertama</summary>
+<summary>A. Kriteria Monotonisitas dari Tanda Turunan</summary>
 
-**Brief:** Terangkan arti Klasifikasi titik dan kondisi ekstrem: Interval naik-turun dan uji turunan pertama dan kaitannya dengan interval naik-turun dan uji turunan pertama. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa f′≥0 pada interval terdiferensialkan mengakibatkan f tidak menurun, sedangkan f′&gt;0 memberi kenaikan ketat; uraikan peran Teorema Nilai Rata-rata. Gunakan contoh turunan nol pada sebagian titik agar “≥0” tidak disalahartikan sebagai pertumbuhan ketat.
 
 </details>
 
 <details>
-<summary>B. Teorema pendukung dan syaratnya: Interval naik-turun dan uji turunan pertama</summary>
+<summary>B. Membagi Domain pada Nol dan Titik Turunan Tak Ada</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari titik yang membuat f′=0 atau tidak terdefinisi serta batas domain, lalu gunakan titik-titik itu untuk membagi garis bilangan menjadi interval analisis. Latih fungsi rasional dan akar; pembaca harus mengecualikan titik di luar domain dari tabel tanda.
 
 </details>
 
 <details>
-<summary>C. Prosedur analisis langkah demi langkah: Interval naik-turun dan uji turunan pertama</summary>
+<summary>C. Uji Turunan Pertama melalui Perubahan Tanda</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Periksa tanda f′ di kiri dan kanan bilangan kritis: perubahan + ke − memberi maksimum lokal, − ke + minimum lokal, sedangkan tanpa perubahan tanda bukan ekstrem. Sertakan x³ dan fungsi nilai mutlak; minta alasan berdasarkan interval, bukan nilai f′ di satu titik.
 
 </details>
 
 <details>
-<summary>D. Contoh interpretasi grafik atau model: Interval naik-turun dan uji turunan pertama</summary>
+<summary>D. Tabel Tanda untuk Menentukan Interval Naik dan Turun</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buat tabel berisi faktor f′, titik pemisah, tanda hasil kali, dan kesimpulan monotonisitas pada tiap interval. Gunakan fungsi rasional dengan pembilang/penyebut terfaktor; latihan meminta satu titik uji per interval dan kesimpulan dalam notasi interval.
 
 </details>
 
 <details>
-<summary>E. Optimisasi, pemeriksaan, dan kesalahan umum: Interval naik-turun dan uji turunan pertama</summary>
+<summary>E. Titik Kritis di Batas Domain dan Klasifikasi Global</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan titik interior kritis dari ujung domain, lubang, dan asimtot ketika merangkum perubahan fungsi. Pakai fungsi pada interval terbatas dan tak terbatas; minta pembaca melaporkan ekstrem lokal/absolut hanya setelah domain serta nilai batas dianalisis.
 
 </details>
 
@@ -1665,57 +1125,37 @@
 <summary><strong>Bab 4: Kecekungan, titik belok, dan uji turunan kedua</strong></summary>
 
 <details>
-<summary>A. Klasifikasi titik dan kondisi ekstrem: Kecekungan, titik belok, dan uji turunan kedua</summary>
+<summary>A. Kecekungan dari Tanda Turunan Kedua</summary>
 
-**Brief:** Terangkan arti Klasifikasi titik dan kondisi ekstrem: Kecekungan, titik belok, dan uji turunan kedua dan kaitannya dengan kecekungan, titik belok, dan uji turunan kedua. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan f″&gt;0 pada interval dengan f′ meningkat dan grafik cekung ke atas, serta f″&lt;0 dengan cekung ke bawah, dengan asumsi turunan kedua ada. Gunakan parabola dan fungsi eksponensial; minta pembaca mengaitkan tanda f″ dengan perubahan kemiringan.
 
 </details>
 
 <details>
-<summary>B. Teorema pendukung dan syaratnya: Kecekungan, titik belok, dan uji turunan kedua</summary>
+<summary>B. Titik Belok dan Perubahan Kecekungan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan titik belok melalui perubahan kecekungan saat melewati titik; f″=0 atau tidak ada hanya memberi kandidat. Tunjukkan x³ sebagai kasus perubahan tanda dan x⁴ sebagai kontra-contoh tanpa perubahan; latihan memeriksa tanda di kedua sisi.
 
 </details>
 
 <details>
-<summary>C. Prosedur analisis langkah demi langkah: Kecekungan, titik belok, dan uji turunan kedua</summary>
+<summary>C. Uji Turunan Kedua untuk Ekstrem Lokal</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada titik kritis interior c dengan f′(c)=0, f″(c)&gt;0 memberi minimum lokal dan f″(c)&lt;0 memberi maksimum lokal; f″(c)=0 tidak memutuskan. Sertakan contoh tiap hasil dan minta pembaca beralih ke uji turunan pertama bila tes tidak konklusif.
 
 </details>
 
 <details>
-<summary>D. Contoh interpretasi grafik atau model: Kecekungan, titik belok, dan uji turunan kedua</summary>
+<summary>D. Interval Kecekungan melalui Akar dan Singularitas f″</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tentukan nol serta titik f″ tak terdefinisi yang berada dalam domain, buat tabel tanda, lalu tulis interval cekung atas/bawah. Gunakan fungsi rasional; jangan menyebut titik di luar domain sebagai titik belok dan uji perubahan tanda pada setiap kandidat.
 
 </details>
 
 <details>
-<summary>E. Optimisasi, pemeriksaan, dan kesalahan umum: Kecekungan, titik belok, dan uji turunan kedua</summary>
+<summary>E. Sketsa Kelengkungan dan Perilaku Grafik Menyeluruh</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gabungkan titik potong, asimtot, monotonisitas, ekstrem, dan kecekungan untuk membuat sketsa yang konsisten dengan turunan pertama/kedua. Berikan fungsi yang memiliki infleksi tanpa ekstrem; latihan meminta pembaca menguji sketsa dengan sampel numerik.
 
 </details>
 
@@ -1725,57 +1165,37 @@
 <summary><strong>Bab 5: Optimisasi dengan kendala</strong></summary>
 
 <details>
-<summary>A. Klasifikasi titik dan kondisi ekstrem: Optimisasi dengan kendala</summary>
+<summary>A. Menetapkan Variabel, Fungsi Objektif, dan Kendala</summary>
 
-**Brief:** Terangkan arti Klasifikasi titik dan kondisi ekstrem: Optimisasi dengan kendala dan kaitannya dengan optimisasi dengan kendala. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terjemahkan masalah verbal menjadi variabel, fungsi yang dioptimalkan, persamaan kendala, serta domain layak. Gunakan masalah pagar atau biaya; gambar sketsa dan minta pembaca menyatakan satuan sebelum mengeliminasi variabel.
 
 </details>
 
 <details>
-<summary>B. Teorema pendukung dan syaratnya: Optimisasi dengan kendala</summary>
+<summary>B. Mereduksi Masalah ke Fungsi Satu Variabel</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Selesaikan kendala untuk menyatakan variabel lain, substitusikan ke fungsi objektif, lalu tentukan domain dari syarat fisik dan aljabar. Sertakan dimensi persegi panjang dengan luas tetap; cegah pilihan akar yang memberi panjang negatif.
 
 </details>
 
 <details>
-<summary>C. Prosedur analisis langkah demi langkah: Optimisasi dengan kendala</summary>
+<summary>C. Kandidat Ekstrem dan Pemeriksaan Batas Kelayakan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari titik interior dengan turunan nol atau tidak ada, periksa batas domain layak, dan bandingkan nilai objektif untuk memastikan maksimum/minimum global. Berikan kendala yang menghasilkan interval tertutup; minta pembaca menjustifikasi bahwa solusi memang dapat dicapai.
 
 </details>
 
 <details>
-<summary>D. Contoh interpretasi grafik atau model: Optimisasi dengan kendala</summary>
+<summary>D. Optimisasi Geometris dengan Verifikasi Dimensi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kerjakan contoh kotak terbuka dari lembar bahan atau silinder dengan volume tetap: nyatakan besaran, turunkan fungsi, dan temukan kandidat. Uji hasil terhadap batas serta periksa satuan dan makna fisik agar solusi aljabar yang tak layak tidak diterima.
 
 </details>
 
 <details>
-<summary>E. Optimisasi, pemeriksaan, dan kesalahan umum: Optimisasi dengan kendala</summary>
+<summary>E. Memastikan Solusi Optimum Bukan Sekadar Titik Kritis</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan kandidat menggunakan nilai fungsi, kecekungan, atau perilaku di batas; uji turunan kedua hanya mengklasifikasikan ekstrem lokal dan tidak selalu membuktikan optimalitas global. Sertakan soal dengan dua kandidat dan minta alasan pemilihan hasil akhir.
 
 </details>
 
@@ -1785,57 +1205,37 @@
 <summary><strong>Bab 6: Laju terkait dan analisis grafik lengkap</strong></summary>
 
 <details>
-<summary>A. Klasifikasi titik dan kondisi ekstrem: Laju terkait dan analisis grafik lengkap</summary>
+<summary>A. Diagram dan Relasi Besaran pada Laju Terkait</summary>
 
-**Brief:** Terangkan arti Klasifikasi titik dan kondisi ekstrem: Laju terkait dan analisis grafik lengkap dan kaitannya dengan laju terkait dan analisis grafik lengkap. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Mulai dengan sketsa geometri, definisikan besaran yang berubah terhadap waktu, lalu tulis relasi yang berlaku setiap saat sebelum memasukkan angka. Gunakan tangga bersandar atau kerucut; latihan meminta simbol, satuan, dan arah perubahan tiap besaran.
 
 </details>
 
 <details>
-<summary>B. Teorema pendukung dan syaratnya: Laju terkait dan analisis grafik lengkap</summary>
+<summary>B. Diferensiasi terhadap Waktu dengan Aturan Rantai</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan relasi seperti x²+y²=L² terhadap t untuk memperoleh 2x dx/dt+2y dy/dt=0; jelaskan mengapa variabel bergantung pada waktu. Berikan data pada satu saat dan minta pembaca mempertahankan tanda laju bertanda.
 
 </details>
 
 <details>
-<summary>C. Prosedur analisis langkah demi langkah: Laju terkait dan analisis grafik lengkap</summary>
+<summary>C. Substitusi Kondisi Sesaat dan Pemeriksaan Satuan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Masukkan panjang, radius, atau volume hanya setelah persamaan laju diturunkan, lalu selesaikan laju yang diminta. Gunakan contoh tangki/lingkaran yang mengembang; periksa satuan hasil dan apakah tanda cocok dengan situasi membesar atau mengecil.
 
 </details>
 
 <details>
-<summary>D. Contoh interpretasi grafik atau model: Laju terkait dan analisis grafik lengkap</summary>
+<summary>D. Menyusun Inventaris Fitur untuk Sketsa Fungsi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun domain, titik potong, simetri, limit ujung, asimtot, bilangan kritis, interval naik-turun, dan kecekungan dalam urutan yang dapat dilaksanakan. Latihan memakai fungsi rasional; minta tabel ringkas sebelum sketsa akhir.
 
 </details>
 
 <details>
-<summary>E. Optimisasi, pemeriksaan, dan kesalahan umum: Laju terkait dan analisis grafik lengkap</summary>
+<summary>E. Menguji Konsistensi Sketsa dengan Turunan dan Batas</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cocokkan setiap puncak/lembah dengan perubahan tanda f′, setiap infleksi dengan perubahan kecekungan, dan setiap asimtot dengan limit terkait. Sertakan grafik yang menipu bila domain diabaikan; pembaca harus mengoreksi sketsa serta menyebut fitur yang belum terbukti.
 
 </details>
 
@@ -1846,65 +1246,45 @@
 <details>
 <summary><strong>Buku 6: Integral Tak Tentu dan Teorema Dasar Kalkulus</strong></summary>
 
-**Fokus:** Antiturunan, integral tentu, dan hubungan diferensiasi-integrasi.
+**Fokus:** Menghubungkan antiturunan, jumlah Riemann, integral tentu, dan perubahan bersih melalui Teorema Dasar Kalkulus.
 
-**Prasyarat:** Buku 4; konsep limit dari Buku 2.
+**Prasyarat:** Buku 2 untuk limit dan Buku 4 untuk diferensiasi, terutama turunan dasar.
 
 <details>
 <summary><strong>Bab 1: Antiturunan dan keluarga fungsi</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan notasi: Antiturunan dan keluarga fungsi</summary>
+<summary>A. Antiturunan sebagai Fungsi dengan Turunan Tertentu</summary>
 
-**Brief:** Terangkan arti Makna geometris dan notasi: Antiturunan dan keluarga fungsi dan kaitannya dengan antiturunan dan keluarga fungsi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan F sebagai antiturunan f pada suatu interval jika F′(x)=f(x) di setiap titik interval itu. Berikan pasangan polinom dan turunannya; latihan meminta pengecekan dengan mendiferensiasi kembali dan menyatakan interval tempat identitas berlaku.
 
 </details>
 
 <details>
-<summary>B. Definisi serta sifat dasar: Antiturunan dan keluarga fungsi</summary>
+<summary>B. Mengapa Antiturunan pada Interval Terhubung Berbeda Konstanta</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika F′=G′ pada interval, gunakan Teorema Nilai Rata-rata untuk menyimpulkan F−G konstan. Jelaskan bahwa pada domain terputus konstanta dapat berbeda di tiap komponen; sertakan contoh 1/x pada dua interval terpisah.
 
 </details>
 
 <details>
-<summary>C. Teorema dan hubungan antarkonsep: Antiturunan dan keluarga fungsi</summary>
+<summary>C. Aturan Pangkat Terbalik dan Kasus n=−1</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan ∫xⁿ dx=xⁿ⁺¹/(n+1)+C untuk n≠−1 pada interval tempat pangkat terdefinisi, misalnya x&gt;0 untuk pangkat real umum dan x≠0 untuk pangkat bulat negatif. Pisahkan ∫1/x dx=ln|x|+C; latihan memverifikasi turunan serta domain.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Antiturunan dan keluarga fungsi</summary>
+<summary>D. Menentukan Konstanta dari Kondisi Nilai Awal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Setelah memperoleh keluarga F(x)+C untuk F′=f, gunakan syarat F(a)=b untuk menentukan C dan solusi khusus. Kerjakan contoh gerak dengan kecepatan diketahui; pembaca harus memasukkan kondisi awal ke fungsi, bukan ke turunannya.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Antiturunan dan keluarga fungsi</summary>
+<summary>E. Verifikasi Solusi dan Peran Interval Antiturunan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Periksa kandidat antiturunan dengan diferensiasi dan bandingkan domainnya dengan integran. Gunakan ln|x| dan fungsi yang singular di nol; minta pembaca menuliskan konstanta per interval terhubung bila domain terpisah.
 
 </details>
 
@@ -1914,57 +1294,37 @@
 <summary><strong>Bab 2: Notasi integral tak tentu</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan notasi: Notasi integral tak tentu</summary>
+<summary>A. Simbol Integral, Integran, Variabel, dan Konstanta C</summary>
 
-**Brief:** Terangkan arti Makna geometris dan notasi: Notasi integral tak tentu dan kaitannya dengan notasi integral tak tentu. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan ∫f(x)dx sebagai keluarga antiturunan, dengan ∫ sebagai simbol, f integran, dan x variabel integrasi; dx menandai variabel. Bandingkan dengan integral tentu yang bernilai bilangan; latihan mengidentifikasi peran tiap simbol dan memasukkan +C.
 
 </details>
 
 <details>
-<summary>B. Definisi serta sifat dasar: Notasi integral tak tentu</summary>
+<summary>B. Linearitas Integral Tak Tentu</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan ∫[af(x)+bg(x)]dx=a∫f dx+b∫g dx dengan mengembalikan definisi antiturunan, sambil mengelola konstanta integrasi sebagai satu konstanta umum. Berikan ekspresi gabungan; minta pembaca memeriksa hasil lewat turunan.
 
 </details>
 
 <details>
-<summary>C. Teorema dan hubungan antarkonsep: Notasi integral tak tentu</summary>
+<summary>C. Tabel Antiturunan Polinomial dan Eksponensial</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan aturan pangkat, ∫eˣdx=eˣ+C, dan ∫aˣdx=aˣ/ln a+C untuk a&gt;0, a≠1; perhatikan x=0 untuk pangkat negatif tertentu. Latihan meminta setiap syarat domain dicatat dan hasil didiferensiasi ulang.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Notasi integral tak tentu</summary>
+<summary>D. Antiturunan Sinus, Kosinus, dan Fungsi Trigonometri Dasar</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan tabel turunan untuk memperoleh ∫cos x dx=sin x+C, ∫sin x dx=−cos x+C, ∫sec²x dx=tan x+C, dan ∫csc²x dx=−cot x+C pada interval yang menghindari singularitas. Latihan mendiferensiasi setiap hasil dan memeriksa tandanya.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Notasi integral tak tentu</summary>
+<summary>E. Menata Ulang Integran sebelum Membaca Tabel</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Latih penulisan ulang akar sebagai pangkat dan pemisahan jumlah sebelum menerapkan tabel, misalnya x^(1/2)−3x^(−2). Nyatakan nilai yang dikecualikan; latihan meminta bentuk integran sederhana dan satu diferensiasi balik untuk tiap jawaban.
 
 </details>
 
@@ -1974,57 +1334,37 @@
 <summary><strong>Bab 3: Jumlah Riemann dan luas bertanda</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan notasi: Jumlah Riemann dan luas bertanda</summary>
+<summary>A. Partisi, Lebar Subinterval, dan Titik Sampel</summary>
 
-**Brief:** Terangkan arti Makna geometris dan notasi: Jumlah Riemann dan luas bertanda dan kaitannya dengan jumlah riemann dan luas bertanda. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan partisi a=x₀&lt;…&lt;xₙ=b, lebar Δxᵢ, dan titik sampel xᵢ*. Jelaskan mesh maksimum serta bagaimana tiap persegi panjang memberi pendekatan luas bertanda; latihan meminta menggambar partisi tak seragam dan memberi label yang konsisten.
 
 </details>
 
 <details>
-<summary>B. Definisi serta sifat dasar: Jumlah Riemann dan luas bertanda</summary>
+<summary>B. Jumlah Riemann Kiri, Kanan, dan Titik Tengah</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bentuk Σf(xᵢ*)Δxᵢ untuk pilihan titik ujung kiri, kanan, atau titik tengah dan bandingkan kecenderungan galat pada fungsi naik. Sertakan tabel nilai sederhana; pembaca harus menghitung jumlah dan menyebut metode sampelnya.
 
 </details>
 
 <details>
-<summary>C. Teorema dan hubungan antarkonsep: Jumlah Riemann dan luas bertanda</summary>
+<summary>C. Limit Jumlah Riemann sebagai Definisi Integral</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan integral tentu sebagai limit jumlah Riemann saat mesh menuju nol bila limit ada; fungsi kontinu pada [a,b] memenuhi syarat cukup integrabilitas. Kerjakan contoh pendekatan persegi panjang, lalu bedakan definisi limit dari rumus antiturunan.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Jumlah Riemann dan luas bertanda</summary>
+<summary>D. Luas Bertanda di Atas dan di Bawah Sumbu-x</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan kontribusi f(x)Δx positif di atas sumbu dan negatif di bawahnya; integral bukan selalu luas geometris. Gunakan grafik yang memotong sumbu-x; latihan menghitung luas bersih lalu membandingkannya dengan total luas tanpa tanda.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Jumlah Riemann dan luas bertanda</summary>
+<summary>E. Menghitung Limit Jumlah untuk Fungsi Pangkat Sederhana</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada [0,1], gunakan Σi=n(n+1)/2 dan Σi²=n(n+1)(2n+1)/6 untuk memperoleh ∫x dx dan ∫x² dx dari jumlah Riemann dengan partisi seragam. Tunjukkan substitusi Δx serta limit; geometri menjadi pemeriksaan, bukan definisi.
 
 </details>
 
@@ -2034,57 +1374,37 @@
 <summary><strong>Bab 4: Integral tentu dan sifat-sifatnya</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan notasi: Integral tentu dan sifat-sifatnya</summary>
+<summary>A. Notasi Integral Tentu dan Batas Berorientasi</summary>
 
-**Brief:** Terangkan arti Makna geometris dan notasi: Integral tentu dan sifat-sifatnya dan kaitannya dengan integral tentu dan sifat-sifatnya. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan ∫ₐᵇ f(x)dx sebagai nilai akumulasi berorientasi dari a ke b dan ∫ᵦᵃ=−∫ₐᵇ. Gunakan diagram sumbu untuk batas terbalik; latihan meminta pembaca menafsirkan tanda sebelum menghitung.
 
 </details>
 
 <details>
-<summary>B. Definisi serta sifat dasar: Integral tentu dan sifat-sifatnya</summary>
+<summary>B. Linearitas dan Pemecahan Interval Integrasi</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan penjumlahan, kelipatan konstan, dan ∫ₐᶜf+∫꜀ᵇf=∫ₐᵇf untuk a≤c≤b. Sertakan fungsi bertahap; pembaca harus memecah di titik perubahan aturan dan menjaga orientasi batas.
 
 </details>
 
 <details>
-<summary>C. Teorema dan hubungan antarkonsep: Integral tentu dan sifat-sifatnya</summary>
+<summary>C. Positivitas, Perbandingan, dan Batas Integral</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika f≤g pada [a,b], simpulkan ∫f≤∫g; bila m≤f≤M, gunakan m(b−a)≤∫f≤M(b−a) untuk a&lt;b. Berikan grafik dan batas kasar; tegaskan asumsi integrabilitas serta urutan batas.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Integral tentu dan sifat-sifatnya</summary>
+<summary>D. Memisahkan Luas Geometris dari Integral Bersih</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk memperoleh luas antara grafik dan sumbu-x, pecah interval di akar f lalu jumlahkan |∫ f| per bagian; jangan mengambil nilai mutlak setelah seluruh integral jika tanda berubah. Sertakan contoh dua lobus dengan luas yang saling meniadakan pada integral bersih.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Integral tentu dan sifat-sifatnya</summary>
+<summary>E. Simetri dan Sifat Integral pada Fungsi Genap-Ganjil</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada [−a,a], gunakan integral fungsi ganjil yang bernilai nol dan integral fungsi genap yang menjadi 2∫₀ᵃf, dengan syarat integrabilitas. Latihan meminta simetri diperiksa dari f(−x), bukan dari sketsa yang tampak simetris saja.
 
 </details>
 
@@ -2094,57 +1414,37 @@
 <summary><strong>Bab 5: Teorema Dasar Kalkulus bagian I dan II</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan notasi: Teorema Dasar Kalkulus bagian I dan II</summary>
+<summary>A. Fungsi Akumulasi dan Bagian Pertama Teorema Dasar</summary>
 
-**Brief:** Terangkan arti Makna geometris dan notasi: Teorema Dasar Kalkulus bagian I dan II dan kaitannya dengan teorema dasar kalkulus bagian i dan ii. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan A(x)=∫ₐˣ f(t)dt; jika f kontinu di x, jelaskan mengapa A′(x)=f(x). Gunakan rasio perubahan integral kecil; minta pembaca membedakan variabel dummy t dari batas x.
 
 </details>
 
 <details>
-<summary>B. Definisi serta sifat dasar: Teorema Dasar Kalkulus bagian I dan II</summary>
+<summary>B. Batas Atas dan Bawah yang Bergantung pada x</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk f kontinu dan batas terdiferensialkan, terapkan d/dx ∫_{g(x)}^{h(x)}f(t)dt=f(h(x))h′(x)−f(g(x))g′(x). Kerjakan contoh dengan batas atas dan bawah bergerak; latihan menguji tanda suku batas bawah.
 
 </details>
 
 <details>
-<summary>C. Teorema dan hubungan antarkonsep: Teorema Dasar Kalkulus bagian I dan II</summary>
+<summary>C. Bagian Kedua dan Evaluasi melalui Antiturunan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa jika F′=f pada [a,b] dan f kontinu, ∫ₐᵇf=F(b)−F(a). Jelaskan bahwa evaluasi memakai antiturunan yang sama pada batas; sertakan contoh yang menunjukkan konstanta C saling menghapus.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Teorema Dasar Kalkulus bagian I dan II</summary>
+<summary>D. Memisahkan Dua Peran Teorema Dasar Kalkulus</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan bagian I yang mendiferensiasi fungsi akumulasi dengan bagian II yang menghitung integral tentu lewat antiturunan. Berikan satu soal untuk tiap arah hubungan; minta pembaca memilih bagian teorema dan menyatakan kontinuitas yang diperlukan.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Teorema Dasar Kalkulus bagian I dan II</summary>
+<summary>E. Kegagalan Syarat dan Pemeriksaan Rumus Batas</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bahas penggunaan versi dasar ketika integran kontinu pada interval dan hindari menerapkan rumus turunan di titik diskontinuitas tanpa analisis. Gunakan fungsi bertahap dengan perubahan satu titik; latihan meminta membandingkan definisi akumulasi dengan klaim turunan.
 
 </details>
 
@@ -2154,57 +1454,37 @@
 <summary><strong>Bab 6: Evaluasi integral tentu dan interpretasi</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan notasi: Evaluasi integral tentu dan interpretasi</summary>
+<summary>A. Evaluasi Integral Polinomial dan Fungsi Dasar</summary>
 
-**Brief:** Terangkan arti Makna geometris dan notasi: Evaluasi integral tentu dan interpretasi dan kaitannya dengan evaluasi integral tentu dan interpretasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan Teorema Dasar Kalkulus pada polinomial, eksponensial, dan fungsi trigonometri dengan antiturunan yang benar. Tulis notasi [F(x)]ₐᵇ=F(b)−F(a); latihan memeriksa substitusi batas dan tanda hasil.
 
 </details>
 
 <details>
-<summary>B. Definisi serta sifat dasar: Evaluasi integral tentu dan interpretasi</summary>
+<summary>B. Nilai Integral pada Batas Terbalik dan Interval Terpecah</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan perubahan tanda saat urutan batas ditukar dan sifat aditif saat interval dipisah, termasuk integran yang berubah tanda. Berikan perhitungan dalam dua urutan berbeda; minta pembaca menunjukkan hasil yang konsisten sebelum menyederhanakan.
 
 </details>
 
 <details>
-<summary>C. Teorema dan hubungan antarkonsep: Evaluasi integral tentu dan interpretasi</summary>
+<summary>C. Integral Bersih, Total Luas, dan Nilai Mutlak</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan ∫ₐᵇf dengan ∫ₐᵇ|f| dan pecah di setiap akar saat perlu menghitung luas total. Gunakan kurva yang memotong sumbu dua kali; latihan meminta sketsa, batas lokal, dan alasan nilai integral bisa nol untuk luas positif.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Evaluasi integral tentu dan interpretasi</summary>
+<summary>D. Akumulasi Perubahan dari Laju ke Besaran Total</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika r(t) adalah laju bertanda dan Q′=r, gunakan Q(b)−Q(a)=∫ₐᵇr(t)dt untuk menghitung perubahan bersih. Terapkan pada posisi/arus/volume; bedakan total perubahan bersih dari akumulasi laju absolut dan sertakan satuan.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Evaluasi integral tentu dan interpretasi</summary>
+<summary>E. Menilai Kewajaran Nilai dan Satuan Integral</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan satuan ∫f(x)dx sebagai satuan f dikali satuan x, lalu bandingkan hasil dengan batas atas-bawah atau pendekatan jumlah Riemann. Gunakan soal kontekstual; latihan meminta komentar tentang tanda, besaran, dan angka penting.
 
 </details>
 
@@ -2215,65 +1495,45 @@
 <details>
 <summary><strong>Buku 7: Teknik Integrasi</strong></summary>
 
-**Fokus:** Memilih dan menerapkan teknik integrasi berdasarkan bentuk integran.
+**Fokus:** Memilih dan menerapkan teknik antiturunan berdasarkan struktur integran, lalu memeriksa hasil dengan diferensiasi.
 
-**Prasyarat:** Buku 6.
+**Prasyarat:** Buku 6; kuasai aturan antiturunan dasar dan Teorema Dasar Kalkulus.
 
 <details>
 <summary><strong>Bab 1: Substitusi u</strong></summary>
 
 <details>
-<summary>A. Bentuk integral yang sesuai: Substitusi u</summary>
+<summary>A. Mengenali Bentuk Komposisi dan Turunan Fungsi Dalam</summary>
 
-**Brief:** Terangkan arti Bentuk integral yang sesuai: Substitusi u dan kaitannya dengan substitusi u. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari pola f(g(x))g′(x) sebagai kebalikan aturan rantai dan pilih u=g(x). Bandingkan ∫2x cos(x²)dx dengan integran yang tidak memiliki faktor turunan dalam; latihan meminta alasan kecocokan sebelum substitusi.
 
 </details>
 
 <details>
-<summary>B. Rumus dasar dan kondisi penggunaan: Substitusi u</summary>
+<summary>B. Rumus Perubahan Variabel du=g′(x)dx</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa du=g′(x)dx mengubah seluruh faktor yang bergantung pada x menjadi fungsi u, sehingga ∫f(g(x))g′(x)dx=∫f(u)du. Sertakan pemeriksaan apakah penggantian lengkap; minta pembaca tidak menyisakan x tanpa mengembalikannya.
 
 </details>
 
 <details>
-<summary>C. Prosedur penyelesaian bertahap: Substitusi u</summary>
+<summary>C. Menyelesaikan Integral Tak Tentu dan Mengembalikan Variabel</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Uraikan urutan memilih u, menghitung du, mengintegralkan dalam u, mengganti kembali ke x, lalu menambahkan satu konstanta C. Gunakan akar dan fungsi eksponensial; latihan mewajibkan diferensiasi hasil akhir untuk verifikasi.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Substitusi u</summary>
+<summary>D. Substitusi pada Integral Tentu dan Perubahan Batas</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk integral tentu, ubah batas x=a,b menjadi u=g(a),g(b) atau kembalikan antiturunan ke x, tetapi jangan mencampur batas dari dua variabel. Kerjakan g menurun agar orientasi terlihat; latihan mengecek tanda dan konsistensi hasil kedua cara.
 
 </details>
 
 <details>
-<summary>E. Strategi, kasus khusus, dan kesalahan umum: Substitusi u</summary>
+<summary>E. Menangani Faktor Turunan yang Hanya Berbeda Konstanta</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenali bahwa pengali konstan dapat dikeluarkan saat faktor turunan dalam muncul hingga konstanta, misalnya ∫x e^{x²}dx. Berikan contoh yang memerlukan pemfaktoran awal serta contoh yang tidak cocok; pembaca harus memvalidasi dengan turunan.
 
 </details>
 
@@ -2283,57 +1543,37 @@
 <summary><strong>Bab 2: Integrasi parsial</strong></summary>
 
 <details>
-<summary>A. Bentuk integral yang sesuai: Integrasi parsial</summary>
+<summary>A. Membalik Aturan Hasil Kali</summary>
 
-**Brief:** Terangkan arti Bentuk integral yang sesuai: Integrasi parsial dan kaitannya dengan integrasi parsial. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Mulai dari (uv)′=u′v+uv′ dan integrasikan untuk memperoleh ∫u dv=uv−∫v du. Jelaskan bahwa pemilihan u dan dv menentukan kemudahan sisa integral; minta pembaca menuliskan pasangan u,v sebelum menghitung.
 
 </details>
 
 <details>
-<summary>B. Rumus dasar dan kondisi penggunaan: Integrasi parsial</summary>
+<summary>B. Memilih u dan dv dengan Alasan yang Terukur</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pilih u yang menyederhana setelah diturunkan dan dv yang mudah diintegralkan; heuristik LIATE mengurutkan logaritma, fungsi trigonometri invers, aljabar, trigonometri, dan eksponensial, tetapi bukan teorema. Bandingkan dua pilihan pada ∫x eˣdx dan jelaskan integral sisa yang paling sederhana.
 
 </details>
 
 <details>
-<summary>C. Prosedur penyelesaian bertahap: Integrasi parsial</summary>
+<summary>C. Integrasi Parsial Berulang untuk Polinom dan Eksponensial</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan rumus berulang pada ∫xⁿeˣdx atau ∫xⁿsin x dx, catat perubahan pangkat dan tanda setiap tahap. Sertakan tabel turunan/integral untuk polinom; latihan meminta pemeriksaan diferensiasi karena kesalahan tanda sering terakumulasi.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Integrasi parsial</summary>
+<summary>D. Integral Siklis yang Mengandung Sinus dan Kosinus</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk ∫eˣsin x dx atau ∫eˣcos x dx, lakukan integrasi parsial dua kali, lalu susun persamaan yang memuat integral semula dan selesaikan secara aljabar. Jelaskan mengapa memindahkan suku integral diperlukan; latihan memeriksa hasil akhirnya.
 
 </details>
 
 <details>
-<summary>E. Strategi, kasus khusus, dan kesalahan umum: Integrasi parsial</summary>
+<summary>E. Batas Evaluasi pada Integrasi Parsial Tentu</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan [uv]ₐᵇ−∫ₐᵇv du dan evaluasi suku batas secara terpisah dari integral sisa. Sertakan contoh polinom-logaritma; minta pembaca menuliskan batas setelah substitusi dan mempertahankan satuan/arah integral.
 
 </details>
 
@@ -2343,57 +1583,37 @@
 <summary><strong>Bab 3: Integral trigonometri</strong></summary>
 
 <details>
-<summary>A. Bentuk integral yang sesuai: Integral trigonometri</summary>
+<summary>A. Pangkat Sinus dan Kosinus dengan Pangkat Ganjil</summary>
 
-**Brief:** Terangkan arti Bentuk integral yang sesuai: Integral trigonometri dan kaitannya dengan integral trigonometri. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk ∫sinᵐx cosⁿx dx, jika salah satu pangkat ganjil, pisahkan satu faktor dan ubah sisanya memakai sin²x+cos²x=1 agar substitusi u yang sesuai muncul. Kerjakan kedua pola; latihan meminta pilihan u dinyatakan sebelum integrasi.
 
 </details>
 
 <details>
-<summary>B. Rumus dasar dan kondisi penggunaan: Integral trigonometri</summary>
+<summary>B. Pangkat Genap Sinus dan Kosinus dengan Sudut Ganda</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Saat kedua pangkat genap, gunakan sin²x=(1−cos 2x)/2 dan cos²x=(1+cos 2x)/2 untuk mereduksi pangkat. Sertakan ∫sin²x dx; tekankan bahwa batas tentu perlu tetap disesuaikan setelah identitas dipakai.
 
 </details>
 
 <details>
-<summary>C. Prosedur penyelesaian bertahap: Integral trigonometri</summary>
+<summary>C. Integral Pangkat Tangen dan Sekan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk ∫tanᵐx secⁿx dx, gunakan identitas sec²=1+tan²: sisakan sec x tan x jika pangkat tangen ganjil atau sec²x jika pangkat sekan genap. Nyatakan interval yang menghindari singularitas dan uji hasil dengan diferensiasi.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Integral trigonometri</summary>
+<summary>D. Antiturunan Secan Tunggal dan Kosekan Tunggal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan ∫sec x dx=ln|sec x+tan x|+C dan ∫csc x dx=−ln|csc x+cot x|+C dengan mengalikan bentuk yang sesuai agar turunan logaritmik muncul. Kerjakan satu contoh; nyatakan interval yang menghindari singularitas dan cek dengan diferensiasi.
 
 </details>
 
 <details>
-<summary>E. Strategi, kasus khusus, dan kesalahan umum: Integral trigonometri</summary>
+<summary>E. Memilih Identitas melalui Struktur Pangkat</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan dua integral dengan pangkat sedikit berbeda untuk menunjukkan bahwa strategi ditentukan oleh paritas eksponen dan faktor turunan yang tersedia. Minta pembaca menuliskan rencana integrasi singkat, menyelesaikan salah satu pola, dan memeriksa hasil pada interval domain.
 
 </details>
 
@@ -2403,57 +1623,37 @@
 <summary><strong>Bab 4: Substitusi trigonometri</strong></summary>
 
 <details>
-<summary>A. Bentuk integral yang sesuai: Substitusi trigonometri</summary>
+<summary>A. Bentuk √(a²−x²) dan Substitusi x=a sin θ</summary>
 
-**Brief:** Terangkan arti Bentuk integral yang sesuai: Substitusi trigonometri dan kaitannya dengan substitusi trigonometri. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk |x|≤a, gunakan x=a sin θ sehingga √(a²−x²)=a cos θ pada interval θ yang membuat cos θ≥0. Turunkan dx=a cos θ dθ; sertakan segitiga bantu dan minta pembaca menyatakan batas sudut yang dipilih.
 
 </details>
 
 <details>
-<summary>B. Rumus dasar dan kondisi penggunaan: Substitusi trigonometri</summary>
+<summary>B. Bentuk √(a²+x²) dan Substitusi x=a tan θ</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan 1+tan²θ=sec²θ untuk mengubah √(a²+x²) setelah x=a tan θ; tentukan interval θ agar sec θ bertanda sesuai akar utama. Kerjakan contoh integral rasional berakar dan cek transformasi akar sebelum melanjutkan.
 
 </details>
 
 <details>
-<summary>C. Prosedur penyelesaian bertahap: Substitusi trigonometri</summary>
+<summary>C. Bentuk √(x²−a²) dan Substitusi x=a sec θ</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk |x|≥a, gunakan sec²θ−1=tan²θ dengan pilihan interval yang menjaga tanda akar serta menangani cabang x positif/negatif. Sertakan diagram segitiga dan satu contoh dengan batas domain; jangan menghapus nilai mutlak tanpa alasan.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Substitusi trigonometri</summary>
+<summary>D. Mengembalikan θ ke x dan Memeriksa Cabang Akar</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Setelah integrasi dalam θ, gunakan segitiga atau identitas x=a sin θ/x=a tan θ/x=a sec θ untuk menulis kembali semua suku dalam x. Latihan meminta domain asal dicantumkan dan hasil akhir didiferensiasi pada interval yang dipilih.
 
 </details>
 
 <details>
-<summary>E. Strategi, kasus khusus, dan kesalahan umum: Substitusi trigonometri</summary>
+<summary>E. Membandingkan Substitusi Trigonometri dengan Penyederhanaan Aljabar</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Sajikan integral akar yang memang menjadi lebih sederhana dengan substitusi trigonometrik dan satu kasus yang cukup memakai substitusi biasa atau identitas aljabar. Pembaca harus menilai biaya aljabar, batas, dan cabang sebelum memilih; akhiri dengan pemeriksaan turunan.
 
 </details>
 
@@ -2463,57 +1663,37 @@
 <summary><strong>Bab 5: Pecahan parsial</strong></summary>
 
 <details>
-<summary>A. Bentuk integral yang sesuai: Pecahan parsial</summary>
+<summary>A. Menjadikan Pecahan Rasional Proper</summary>
 
-**Brief:** Terangkan arti Bentuk integral yang sesuai: Pecahan parsial dan kaitannya dengan pecahan parsial. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Sebelum dekomposisi, lakukan pembagian polinom bila derajat pembilang sekurang-kurangnya derajat penyebut. Sertakan identifikasi faktor penyebut real; latihan meminta domain asal dan hasil bagi polinom dicatat agar pecahan proper tersisa.
 
 </details>
 
 <details>
-<summary>B. Rumus dasar dan kondisi penggunaan: Pecahan parsial</summary>
+<summary>B. Faktor Linear Berbeda pada Penyebut</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk penyebut (x−a)(x−b), tulis A/(x−a)+B/(x−b), samakan pembilang, dan tentukan koefisien dengan substitusi atau pencocokan. Integralkan menjadi logaritma dengan nilai mutlak pada interval yang tidak melintasi kutub.
 
 </details>
 
 <details>
-<summary>C. Prosedur penyelesaian bertahap: Pecahan parsial</summary>
+<summary>C. Faktor Linear Berulang dan Deret Pecahan yang Wajib Lengkap</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk (x−a)ᵐ, masukkan A₁/(x−a)+…+Aₘ/(x−a)ᵐ; jangan melewatkan pangkat antara. Kerjakan faktor pangkat tiga, integralkan tiap suku termasuk logaritma untuk pangkat satu, dan verifikasi dengan menyatukan kembali pecahan.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Pecahan parsial</summary>
+<summary>D. Faktor Kuadrat Tak Teruraikan dan Pembilang Linear</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk faktor kuadrat irreduksibel x²+px+q, gunakan (Ax+B)/(x²+px+q); ulangi bentuk bertingkat untuk faktor kuadrat berulang. Pisahkan turunan penyebut dari sisa konstanta agar logaritma dan arctan muncul dengan syarat diskriminan yang tepat.
 
 </details>
 
 <details>
-<summary>E. Strategi, kasus khusus, dan kesalahan umum: Pecahan parsial</summary>
+<summary>E. Menyelesaikan Koefisien dan Memeriksa Dekomposisi Campuran</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Latih dekomposisi dengan faktor linear dan kuadrat sekaligus, gunakan koefisien tak tentu, lalu samakan pembilang untuk memeriksa semua konstanta. Minta pembaca menguji satu nilai yang bukan kutub dan mendiferensiasi hasil integral akhir.
 
 </details>
 
@@ -2523,57 +1703,37 @@
 <summary><strong>Bab 6: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</strong></summary>
 
 <details>
-<summary>A. Bentuk integral yang sesuai: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</summary>
+<summary>A. Mengenali Antiturunan Dasar sebelum Memilih Teknik</summary>
 
-**Brief:** Terangkan arti Bentuk integral yang sesuai: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer dan kaitannya dengan strategi integrasi dan integral yang tidak memiliki antiturunan elementer. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Mulai dari tabel turunan untuk menguji apakah integran merupakan bentuk langsung atau komposisi sederhana; sederhanakan aljabar sebelum memakai teknik baru. Sertakan integral yang tampak rumit tetapi menjadi pangkat biasa setelah ekspansi, lalu minta verifikasi lewat diferensiasi.
 
 </details>
 
 <details>
-<summary>B. Rumus dasar dan kondisi penggunaan: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</summary>
+<summary>B. Pohon Keputusan Substitusi, Parsial, Trigonometri, dan Pecahan Parsial</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun alur pemilihan: cari turunan fungsi dalam, produk yang cocok untuk parsial, pangkat trigonometrik, akar kuadrat baku, atau fungsi rasional proper. Berikan empat integral beragam; pembaca memilih metode dan menyebut ciri integran yang mendukung pilihannya.
 
 </details>
 
 <details>
-<summary>C. Prosedur penyelesaian bertahap: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</summary>
+<summary>C. Antiturunan Ada tetapi Tidak Elementer</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan keberadaan antiturunan dari kemampuan menuliskannya dengan fungsi elementer: fungsi kontinu pada interval memiliki antiturunan melalui fungsi akumulasi, tetapi ∫e^(−x²)dx tidak memiliki bentuk elementer. Gunakan contoh ini tanpa menuntut pembuktian non-elementaritas.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</summary>
+<summary>D. Fungsi Khusus dan Nilai Integral Tentu</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Perkenalkan bahwa integral tentu dari e^(−x²) pada batas hingga tetap terdefinisi meski antiturunan elementernya tidak tersedia; fungsi galat dapat menjadi notasi khusus. Bandingkan nilai eksak berbentuk integral dengan aproksimasi numerik yang akan dipelajari kemudian.
 
 </details>
 
 <details>
-<summary>E. Strategi, kasus khusus, dan kesalahan umum: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</summary>
+<summary>E. Memutuskan Kapan Hasil Simbolik Perlu Ditinggalkan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Sajikan contoh yang berhasil setelah beberapa transformasi dan contoh yang tidak disederhanakan oleh teknik elementer yang dibahas. Minta pembaca mendokumentasikan percobaan yang wajar, memastikan integrabilitas pada interval, lalu memilih representasi khusus atau numerik tanpa mengarang antiturunan.
 
 </details>
 
@@ -2584,65 +1744,45 @@
 <details>
 <summary><strong>Buku 8: Aplikasi Integral</strong></summary>
 
-**Fokus:** Akumulasi, luas, volume, panjang kurva, dan aplikasi fisik.
+**Fokus:** Memodelkan luas, volume, panjang, kerja, massa, dan akumulasi dengan membangun elemen diferensial yang tepat.
 
-**Prasyarat:** Buku 7.
+**Prasyarat:** Buku 6 dan 7; kuasai integral tentu, pemilihan batas, dan teknik antiturunan dasar.
 
 <details>
 <summary><strong>Bab 1: Luas daerah antara kurva</strong></summary>
 
 <details>
-<summary>A. Model geometri atau fisik: Luas daerah antara kurva</summary>
+<summary>A. Irisan Vertikal dan Rumus Luas ∫(Atas−Bawah)dx</summary>
 
-**Brief:** Terangkan arti Model geometri atau fisik: Luas daerah antara kurva dan kaitannya dengan luas daerah antara kurva. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gambar daerah dan bagi dengan irisan vertikal; satu irisan memberi tinggi f_atas(x)−f_bawah(x) dan lebar dx. Tetapkan batas dari titik potong; latihan meminta sketsa berlabel sebelum integral dibentuk.
 
 </details>
 
 <details>
-<summary>B. Menurunkan besaran yang dicari: Luas daerah antara kurva</summary>
+<summary>B. Irisan Horizontal dan Rumus Luas ∫(Kanan−Kiri)dy</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis kurva sebagai x fungsi y bila irisan horizontal lebih sederhana, lalu integrasikan x_kanan(y)−x_kiri(y). Gunakan daerah yang perlu diselesaikan terhadap y; cek bahwa setiap irisan berada sepenuhnya di dalam daerah.
 
 </details>
 
 <details>
-<summary>C. Menentukan batas dan variabel: Luas daerah antara kurva</summary>
+<summary>C. Menemukan Batas dari Titik Potong Kurva</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Samakan persamaan kurva untuk mencari batas integrasi dan tentukan interval tempat keduanya membatasi daerah tertutup. Kerjakan satu pasangan parabola-garis; minta pembaca mengurutkan titik potong serta menguji kurva mana yang berada di atas pada titik sampel.
 
 </details>
 
 <details>
-<summary>D. Contoh penyelesaian terpandu: Luas daerah antara kurva</summary>
+<summary>D. Memecah Daerah saat Kurva Bertukar Posisi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika kurva atas/bawah atau kanan/kiri berubah, pisahkan integral pada titik perpotongan atau gunakan irisan dengan variabel lain. Berikan daerah berbentuk silang; latihan membandingkan dua pengaturan yang sah dan mencegah luas bertanda negatif.
 
 </details>
 
 <details>
-<summary>E. Interpretasi hasil dan pemilihan metode: Luas daerah antara kurva</summary>
+<summary>E. Memilih Arah Irisan dan Menguji Luas Geometris</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan jumlah integral untuk irisan vertikal dan horizontal, lalu pilih yang batasnya paling sederhana tanpa mengubah daerah. Hitung satu contoh dengan dua metode; hasil harus nonnegatif dan berdimensi satuan panjang kuadrat.
 
 </details>
 
@@ -2652,57 +1792,37 @@
 <summary><strong>Bab 2: Volume dengan metode cakram dan cincin</strong></summary>
 
 <details>
-<summary>A. Model geometri atau fisik: Volume dengan metode cakram dan cincin</summary>
+<summary>A. Cakram sebagai Batas Penjumlahan Penampang</summary>
 
-**Brief:** Terangkan arti Model geometri atau fisik: Volume dengan metode cakram dan cincin dan kaitannya dengan volume dengan metode cakram dan cincin. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Putar daerah di bawah y=f(x)≥0 terhadap sumbu-x; setiap irisan tegak lurus sumbu menghasilkan cakram berjari-jari R dan luas πR². Turunkan dV=πR²dx dari luas penampang dan minta sketsa sumbu putar serta irisan.
 
 </details>
 
 <details>
-<summary>B. Menurunkan besaran yang dicari: Volume dengan metode cakram dan cincin</summary>
+<summary>B. Cincin dengan Jari-jari Luar dan Dalam</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk daerah berlubang pada tiap penampang, gunakan dV=π(R²−r²)dx dengan R≥r≥0 sebagai jarak ke sumbu putar. Sertakan fungsi batas luar/dalam dan latihan yang meminta identifikasi lubang agar rumus tidak tertukar.
 
 </details>
 
 <details>
-<summary>C. Menentukan batas dan variabel: Volume dengan metode cakram dan cincin</summary>
+<summary>C. Jari-jari terhadap Sumbu Putar yang Bergeser</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika diputar terhadap y=c atau x=c, ukur radius sebagai jarak geometris dari kurva ke garis putar, bukan nilai fungsi mentah. Kerjakan daerah di atas y=1; pembaca harus menggambar radius dan menyatakan apakah satu penampang berbentuk cakram atau cincin.
 
 </details>
 
 <details>
-<summary>D. Contoh penyelesaian terpandu: Volume dengan metode cakram dan cincin</summary>
+<summary>D. Batas dan Radius Berubah pada Rotasi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tentukan batas x atau y dari ujung daerah, pecah integral saat batas dalam/luar berubah, dan pastikan sumbu irisan tegak lurus terhadap sumbu putar. Latihan memakai daerah dengan dua kurva dan memeriksa tidak ada penampang yang dihitung dua kali.
 
 </details>
 
 <details>
-<summary>E. Interpretasi hasil dan pemilihan metode: Volume dengan metode cakram dan cincin</summary>
+<summary>E. Memilih Cakram atau Cincin Berdasarkan Geometri</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan bahwa metode cakram/cincin cocok saat irisan tegak lurus sumbu putar mudah dijelaskan; bandingkan dengan metode kulit pada daerah yang sama. Pembaca memilih metode dari gambar, lalu memeriksa batas, radius, dan satuan volume.
 
 </details>
 
@@ -2712,57 +1832,37 @@
 <summary><strong>Bab 3: Volume dengan metode kulit tabung</strong></summary>
 
 <details>
-<summary>A. Model geometri atau fisik: Volume dengan metode kulit tabung</summary>
+<summary>A. Elemen Kulit dan Rumus 2πrh dr</summary>
 
-**Brief:** Terangkan arti Model geometri atau fisik: Volume dengan metode kulit tabung dan kaitannya dengan volume dengan metode kulit tabung. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bangun kulit tipis berjari-jari r, tinggi h, dan tebal dr sehingga volumenya mendekati keliling kali tinggi kali tebal, 2πrh dr. Jelaskan bahwa integral menjumlahkan kulit; minta pembaca melabeli radius, tinggi, dan variabel pada sketsa.
 
 </details>
 
 <details>
-<summary>B. Menurunkan besaran yang dicari: Volume dengan metode kulit tabung</summary>
+<summary>B. Kulit Vertikal untuk Rotasi terhadap Sumbu-y</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk irisan vertikal diputar terhadap sumbu-y, gunakan radius x dan tinggi selisih fungsi atas-bawah, lalu integrasikan 2πx·tinggi dx. Sertakan daerah di antara kurva; latihan menentukan batas x dari proyeksi daerah.
 
 </details>
 
 <details>
-<summary>C. Menentukan batas dan variabel: Volume dengan metode kulit tabung</summary>
+<summary>C. Kulit Horizontal untuk Rotasi terhadap Sumbu-x</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk irisan horizontal diputar terhadap sumbu-x, gunakan radius y dan tinggi kanan-kiri dalam dy. Kerjakan kurva yang sukar diselesaikan sebagai x=f(y) jika memakai cakram; minta pembaca memastikan fungsi batas memang dinyatakan terhadap y.
 
 </details>
 
 <details>
-<summary>D. Contoh penyelesaian terpandu: Volume dengan metode kulit tabung</summary>
+<summary>D. Radius Kulit pada Garis Putar Bergeser</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ukur jarak kulit ke sumbu y=c atau x=c, termasuk kasus daerah berada pada kedua sisi garis putar yang perlu dipecah. Berikan gambar dua irisan; latihan meminta tanda radius dibuat nonnegatif dan perubahan tinggi di titik batas.
 
 </details>
 
 <details>
-<summary>E. Interpretasi hasil dan pemilihan metode: Volume dengan metode kulit tabung</summary>
+<summary>E. Membandingkan Kulit dengan Cakram atau Cincin</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan jumlah integral dan kesulitan invers fungsi untuk rotasi daerah yang sama; metode kulit tidak selalu lebih sederhana. Minta pembaca menjelaskan orientasi irisan, menguji satu nilai tinggi, dan memeriksa hasil memiliki satuan kubik.
 
 </details>
 
@@ -2772,57 +1872,37 @@
 <summary><strong>Bab 4: Panjang kurva dan luas permukaan putar</strong></summary>
 
 <details>
-<summary>A. Model geometri atau fisik: Panjang kurva dan luas permukaan putar</summary>
+<summary>A. Elemen Panjang Kurva y=f(x)</summary>
 
-**Brief:** Terangkan arti Model geometri atau fisik: Panjang kurva dan luas permukaan putar dan kaitannya dengan panjang kurva dan luas permukaan putar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Dari segitiga kecil dengan dx dan dy, turunkan ds=√(1+(f′(x))²)dx untuk kurva terdiferensialkan pada tiap ruas di [a,b]. Nyatakan syarat kelicinan per ruas; latihan membangun integral panjang sebelum mengevaluasi.
 
 </details>
 
 <details>
-<summary>B. Menurunkan besaran yang dicari: Panjang kurva dan luas permukaan putar</summary>
+<summary>B. Menghitung Panjang Kurva dan Menilai Integral yang Sulit</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Evaluasi ∫ₐᵇ√(1+(f′)²)dx pada contoh garis dan kurva dengan antiturunan yang tersedia, lalu identifikasi kapan integral memerlukan metode numerik. Bandingkan panjang dengan jarak lurus antartitik dan jelaskan mengapa panjang tidak bisa lebih pendek.
 
 </details>
 
 <details>
-<summary>C. Menentukan batas dan variabel: Panjang kurva dan luas permukaan putar</summary>
+<summary>C. Luas Permukaan Putar dengan Unsur 2πr ds</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun luas permukaan putar dari keliling lintasan 2πr dikali elemen busur ds; untuk y=f(x)≥0 yang diputar terhadap sumbu-x, S=2π∫ₐᵇf(x)√(1+(f′)²)dx. Sketsakan radius dan busur yang diputar.
 
 </details>
 
 <details>
-<summary>D. Contoh penyelesaian terpandu: Panjang kurva dan luas permukaan putar</summary>
+<summary>D. Radius Permukaan saat Kurva Diputar terhadap Sumbu Lain</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk sumbu y atau garis sejajar sumbu koordinat, tentukan r sebagai jarak tegak lurus kurva ke sumbu putar dan pilih dx/dy agar ds ditulis konsisten. Sertakan contoh radius yang bukan y; latihan meminta gambar dan satuan luas.
 
 </details>
 
 <details>
-<summary>E. Interpretasi hasil dan pemilihan metode: Panjang kurva dan luas permukaan putar</summary>
+<summary>E. Menghindari Hitung Ganda pada Permukaan Putar</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bahas kurva yang memotong sumbu putar atau menghasilkan bagian permukaan bertumpang tindih; pecah interval dan jelaskan kapan rumus sederhana dapat menghitung area lebih dari sekali. Berikan sketsa kontra-contoh dan minta pembaca mengidentifikasi bagian yang berulang.
 
 </details>
 
@@ -2832,57 +1912,37 @@
 <summary><strong>Bab 5: Kerja, gaya, massa, dan pusat massa dalam model dasar</strong></summary>
 
 <details>
-<summary>A. Model geometri atau fisik: Kerja, gaya, massa, dan pusat massa dalam model dasar</summary>
+<summary>A. Kerja oleh Gaya yang Berubah terhadap Posisi</summary>
 
-**Brief:** Terangkan arti Model geometri atau fisik: Kerja, gaya, massa, dan pusat massa dalam model dasar dan kaitannya dengan kerja, gaya, massa, dan pusat massa dalam model dasar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk gaya satu dimensi F(x) sejajar perpindahan, modelkan kerja W=∫ₐᵇF(x)dx dengan tanda sesuai arah gaya. Turunkan dari penjumlahan FΔx; latihan membedakan kerja positif, negatif, dan nol serta memeriksa satuan joule.
 
 </details>
 
 <details>
-<summary>B. Menurunkan besaran yang dicari: Kerja, gaya, massa, dan pusat massa dalam model dasar</summary>
+<summary>B. Pegas Hooke dan Energi untuk Meregangkan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan hukum Hooke F=kx untuk gaya eksternal yang meregangkan pegas sejauh x dari panjang alami, sehingga W=∫ₐᵇkx dx. Jelaskan arti k dan posisi awal-akhir; minta pembaca tidak memasukkan gaya pegas pemulih dengan tanda yang salah.
 
 </details>
 
 <details>
-<summary>C. Menentukan batas dan variabel: Kerja, gaya, massa, dan pusat massa dalam model dasar</summary>
+<summary>C. Mengangkat atau Memompa Fluida dengan Gaya Berubah</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bagi cairan/kabel menjadi lapisan, hitung berat tiap elemen dari densitas dan volume, lalu kalikan jarak angkat. Sertakan sketsa kedalaman dan satuan; latihan harus menetapkan variabel vertikal serta jarak yang ditempuh setiap lapisan.
 
 </details>
 
 <details>
-<summary>D. Contoh penyelesaian terpandu: Kerja, gaya, massa, dan pusat massa dalam model dasar</summary>
+<summary>D. Massa dan Momen Pusat Massa Batang Satu Dimensi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk rapat massa linear ρ(x), gunakan M=∫ρ(x)dx dan momen M₀=∫xρ(x)dx, sehingga x̄=M₀/M. Kerjakan batang dengan kerapatan tak seragam; periksa x̄ berada dalam interval batang dan satuan momen.
 
 </details>
 
 <details>
-<summary>E. Interpretasi hasil dan pemilihan metode: Kerja, gaya, massa, dan pusat massa dalam model dasar</summary>
+<summary>E. Pusat Massa Lamina di antara Dua Kurva</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk lamina seragam antara y=f(x) dan y=g(x), susun M=ρ∫(f−g)dx, M_y=ρ∫x(f−g)dx, dan M_x=(ρ/2)∫(f²−g²)dx, lalu hitung (x̄,ȳ). Minta pembaca menggambar daerah dan menguji posisi centroid.
 
 </details>
 
@@ -2892,57 +1952,37 @@
 <summary><strong>Bab 6: Nilai rata-rata fungsi dan aplikasi akumulasi</strong></summary>
 
 <details>
-<summary>A. Model geometri atau fisik: Nilai rata-rata fungsi dan aplikasi akumulasi</summary>
+<summary>A. Nilai Rata-rata Fungsi pada Interval</summary>
 
-**Brief:** Terangkan arti Model geometri atau fisik: Nilai rata-rata fungsi dan aplikasi akumulasi dan kaitannya dengan nilai rata-rata fungsi dan aplikasi akumulasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan f_avg=(1/(b−a))∫ₐᵇf(x)dx untuk a&lt;b dan f integrabel. Jika f kontinu, gunakan Teorema Nilai Rata-rata untuk Integral agar ada c dengan f(c)=f_avg; latihan membedakan nilai rata-rata dari nilai integral.
 
 </details>
 
 <details>
-<summary>B. Menurunkan besaran yang dicari: Nilai rata-rata fungsi dan aplikasi akumulasi</summary>
+<summary>B. Fungsi Akumulasi dari Laju yang Diketahui</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Modelkan total Q(x)=Q(a)+∫ₐˣr(t)dt untuk laju r dan jelaskan Q′=r saat r kontinu. Gunakan debit atau produksi; pembaca harus menafsirkan nilai awal, perubahan bersih, dan satuan akumulasi.
 
 </details>
 
 <details>
-<summary>C. Menentukan batas dan variabel: Nilai rata-rata fungsi dan aplikasi akumulasi</summary>
+<summary>C. Perpindahan, Jarak Tempuh, dan Integral Kecepatan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan perpindahan ∫v(t)dt dari jarak tempuh ∫|v(t)|dt; pecah interval pada saat v berganti tanda. Berikan gerak yang berbalik arah; latihan meminta posisi akhir dan jarak total dihitung terpisah.
 
 </details>
 
 <details>
-<summary>D. Contoh penyelesaian terpandu: Nilai rata-rata fungsi dan aplikasi akumulasi</summary>
+<summary>D. Rata-rata Suhu, Laju Alir, atau Konsumsi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pilih konteks terukur untuk menerapkan nilai rata-rata fungsi, tetapkan interval dan satuan, lalu tafsirkan satu nilai konstan ekuivalen yang menghasilkan akumulasi sama. Sertakan data laju bertahap dan minta pembaca menjelaskan asumsi model kontinu.
 
 </details>
 
 <details>
-<summary>E. Interpretasi hasil dan pemilihan metode: Nilai rata-rata fungsi dan aplikasi akumulasi</summary>
+<summary>E. Memeriksa Akumulasi melalui Batas dan Satuan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan batas minimum-maksimum laju, tanda integran, dan satuan laju×waktu untuk menguji kewajaran total akumulasi. Berikan jawaban numerik yang sengaja salah skala; latihan meminta pembaca menemukan apakah kesalahan berada pada batas, unit, atau interpretasi tanda.
 
 </details>
 
@@ -2953,65 +1993,45 @@
 <details>
 <summary><strong>Buku 9: Integral Tak Wajar dan Deret Tak Hingga</strong></summary>
 
-**Fokus:** Konvergensi integral tak wajar dan pengantar deret sebagai limit jumlah parsial.
+**Fokus:** Memeriksa konvergensi integral tak wajar, barisan, deret, uji konvergensi, dan pengantar deret pangkat.
 
-**Prasyarat:** Buku 7; limit dan deret dasar.
+**Prasyarat:** Buku 2 untuk limit, Buku 6–7 untuk integral tentu, serta aljabar dan notasi sigma dari Buku 1.
 
 <details>
 <summary><strong>Bab 1: Integral pada interval tak terbatas</strong></summary>
 
 <details>
-<summary>A. Definisi dan intuisi konvergensi: Integral pada interval tak terbatas</summary>
+<summary>A. Definisi Integral dari a sampai Tak Hingga sebagai Limit</summary>
 
-**Brief:** Terangkan arti Definisi dan intuisi konvergensi: Integral pada interval tak terbatas dan kaitannya dengan integral pada interval tak terbatas. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ∫ₐ^∞f sebagai lim b→∞∫ₐᵇf bila limit hingga ada; integran harus terintegralkan pada setiap interval hingga yang digunakan. Hitung integral e^{−x} dan 1/x; bedakan nilai terbatas dari prosedur limit.
 
 </details>
 
 <details>
-<summary>B. Kriteria atau teknik utama: Integral pada interval tak terbatas</summary>
+<summary>B. Integral pada Seluruh Garis Real dan Pemisahan di Titik c</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ∫_{−∞}^∞f dengan memilih c dan menjumlahkan ∫_{−∞}ᶜf serta ∫꜀^∞f; keduanya harus konvergen secara terpisah. Gunakan fungsi ganjil dengan ekor tak terintegralkan untuk membedakan konvergensi biasa dari nilai pokok Cauchy.
 
 </details>
 
 <details>
-<summary>C. Kasus batas dan syarat penerapan: Integral pada interval tak terbatas</summary>
+<summary>C. Uji-p untuk Integral pada Ekor Tak Hingga</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan/nyatakan ∫₁^∞x^{−p}dx konvergen tepat ketika p&gt;1, dengan p=1 sebagai kasus batas divergen. Latihan mengklasifikasi beberapa pangkat; minta pembaca menghitung limit antiturunan dan tidak menyamakan uji deret-p.
 
 </details>
 
 <details>
-<summary>D. Contoh uji langkah demi langkah: Integral pada interval tak terbatas</summary>
+<summary>D. Uji Perbandingan untuk Ekor Positif</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk f,g≥0 pada ekor interval, gunakan f≤g untuk konvergensi f dari konvergensi g, atau f≥g untuk divergensi f dari divergensi g; limit-perbandingan memerlukan rasio menuju konstanta positif hingga. Berikan contoh fungsi eksponensial dan pangkat.
 
 </details>
 
 <details>
-<summary>E. Kesimpulan, kontra-contoh, dan kesalahan umum: Integral pada interval tak terbatas</summary>
+<summary>E. Kasus Batas dan Bahaya Pembatalan Ekor</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan x^{−1} dengan x^{−(1+ε)} dan jelaskan bahwa simetri ganjil tidak menyelamatkan integral tak wajar jika dua ekor divergen terpisah. Sertakan contoh nilai pokok Cauchy; pembaca harus mengevaluasi kedua limit satu per satu.
 
 </details>
 
@@ -3021,57 +2041,37 @@
 <summary><strong>Bab 2: Integral dengan singularitas</strong></summary>
 
 <details>
-<summary>A. Definisi dan intuisi konvergensi: Integral dengan singularitas</summary>
+<summary>A. Singularitas di Batas Integrasi</summary>
 
-**Brief:** Terangkan arti Definisi dan intuisi konvergensi: Integral dengan singularitas dan kaitannya dengan integral dengan singularitas. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika f tak berbatas di a atau b, definisikan integral sebagai limit satu sisi, misalnya lim ε→0⁺∫_{a+ε}ᵇf. Gunakan x^{−p} dekat nol; minta pembaca memastikan nilai integral pada setiap ε terdefinisi sebelum mengambil limit.
 
 </details>
 
 <details>
-<summary>B. Kriteria atau teknik utama: Integral dengan singularitas</summary>
+<summary>B. Singularitas di Dalam Interval dan Pemecahan Integral</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk singularitas c∈(a,b), pisahkan ∫ₐᶜf dan ∫꜀ᵇf sebagai dua limit independen; integral konvergen hanya jika keduanya konvergen. Kerjakan 1/(x−c) di kedua sisi dan cegah pembatalan semu antar-limit.
 
 </details>
 
 <details>
-<summary>C. Kasus batas dan syarat penerapan: Integral dengan singularitas</summary>
+<summary>C. Uji-p di Sekitar Singularitas Batas</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan ∫₀¹x^{−p}dx konvergen tepat untuk p&lt;1, berbeda dari ambang p&gt;1 pada tak hingga. Bandingkan p=1−ε, p=1, dan p=1+ε; latihan meminta lokasi singularitas disebut bersama kriteria.
 
 </details>
 
 <details>
-<summary>D. Contoh uji langkah demi langkah: Integral dengan singularitas</summary>
+<summary>D. Perbandingan Lokal untuk Integran Tak Terbatas</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Di sekitar singularitas, bandingkan fungsi positif dengan model |x−c|^{−p}; rasio menuju konstanta positif mempertahankan status konvergensi. Sertakan contoh logaritma atau akar yang berorde tertentu; pembaca harus membenarkan batas hanya pada lingkungan kecil.
 
 </details>
 
 <details>
-<summary>E. Kesimpulan, kontra-contoh, dan kesalahan umum: Integral dengan singularitas</summary>
+<summary>E. Nilai Mutlak, Tanda, dan Konvergensi Dua Sisi</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Uji setiap sisi singularitas secara mandiri dan bedakan konvergensi absolut dari pembatalan tanda yang tidak sah. Gunakan integral 1/(x−c) serta fungsi bernilai berganti tanda; minta pembaca menyatakan dua limit, lalu kesimpulan total.
 
 </details>
 
@@ -3081,57 +2081,37 @@
 <summary><strong>Bab 3: Barisan dan limit barisan</strong></summary>
 
 <details>
-<summary>A. Definisi dan intuisi konvergensi: Barisan dan limit barisan</summary>
+<summary>A. Barisan sebagai Fungsi pada Bilangan Asli</summary>
 
-**Brief:** Terangkan arti Definisi dan intuisi konvergensi: Barisan dan limit barisan dan kaitannya dengan barisan dan limit barisan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenalkan aₙ sebagai pemetaan dari indeks n∈ℕ ke bilangan real, beserta rumus eksplisit dan rekurens. Latih pembuatan suku awal dan notasi limit; cegah kesalahan menganggap indeks sebagai variabel kontinu.
 
 </details>
 
 <details>
-<summary>B. Kriteria atau teknik utama: Barisan dan limit barisan</summary>
+<summary>B. Limit Barisan dan Definisi ε–N Intuitif</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan aₙ→L jika untuk setiap ε&gt;0 semua suku mulai suatu N berada dalam ε dari L. Tampilkan tabel suku awal dan batas formal; latihan meminta pembaca membedakan perilaku ekor dari suku-suku awal.
 
 </details>
 
 <details>
-<summary>C. Kasus batas dan syarat penerapan: Barisan dan limit barisan</summary>
+<summary>C. Hukum Limit dan Teknik Menghitung Limit Barisan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan hukum limit, pembagian pangkat tertinggi pada rasio polinomial n, serta teorema apit pada barisan. Sertakan contoh √(n²+an)−n yang memerlukan sekawan; pembaca harus memastikan penyebut limit tidak nol.
 
 </details>
 
 <details>
-<summary>D. Contoh uji langkah demi langkah: Barisan dan limit barisan</summary>
+<summary>D. Barisan Monoton dan Terbatas</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan teorema bahwa barisan monoton dan terbatas konvergen; batas atas/bawah memberi batas limit, bukan nilai otomatis. Gunakan rekurens sederhana dan tunjukkan monotonisitas serta keterbatasan secara terpisah sebelum menyimpulkan konvergensi.
 
 </details>
 
 <details>
-<summary>E. Kesimpulan, kontra-contoh, dan kesalahan umum: Barisan dan limit barisan</summary>
+<summary>E. Barisan Divergen, Berosilasi, dan Subbarisan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan divergensi karena tak terbatas dari osilasi seperti (−1)ⁿ; gunakan subbarisan dengan limit berbeda untuk menolak konvergensi. Latihan meminta pembaca menguji nilai genap/ganjil dan tidak menyimpulkan konvergensi hanya dari beberapa suku awal.
 
 </details>
 
@@ -3141,57 +2121,37 @@
 <summary><strong>Bab 4: Deret tak hingga dan jumlah parsial</strong></summary>
 
 <details>
-<summary>A. Definisi dan intuisi konvergensi: Deret tak hingga dan jumlah parsial</summary>
+<summary>A. Jumlah Parsial dan Definisi Konvergensi Deret</summary>
 
-**Brief:** Terangkan arti Definisi dan intuisi konvergensi: Deret tak hingga dan jumlah parsial dan kaitannya dengan deret tak hingga dan jumlah parsial. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan Σaₙ sebagai limit Sₙ=Σ_{k=1}ⁿaₖ bila limit Sₙ hingga ada; deret bukan sekadar daftar suku. Hitung Sₙ pada contoh sederhana dan minta pembaca menuliskan urutan jumlah parsial sebelum menyatakan jumlah.
 
 </details>
 
 <details>
-<summary>B. Kriteria atau teknik utama: Deret tak hingga dan jumlah parsial</summary>
+<summary>B. Deret Geometri dan Rasio Konvergensi</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan Sₙ=a(1−rⁿ)/(1−r) untuk r≠1 dan simpulkan jumlah tak hingga a/(1−r) hanya jika |r|&lt;1. Sertakan r=1 dan |r|≥1 sebagai pembanding; latihan menilai rasio sebelum memakai rumus jumlah.
 
 </details>
 
 <details>
-<summary>C. Kasus batas dan syarat penerapan: Deret tak hingga dan jumlah parsial</summary>
+<summary>C. Deret Teleskopik dan Pembatalan Jumlah Parsial</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Uraikan suku sebagai selisih dua bentuk berturutan agar Sₙ menyisakan suku awal/akhir, misalnya 1/[n(n+1)]=1/n−1/(n+1). Minta pembaca menulis beberapa Sₙ untuk melihat pembatalan lalu mengambil limit.
 
 </details>
 
 <details>
-<summary>D. Contoh uji langkah demi langkah: Deret tak hingga dan jumlah parsial</summary>
+<summary>D. Uji Suku ke-n sebagai Syarat Perlu</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa Σaₙ konvergen mengharuskan aₙ→0, tetapi kebalikannya salah. Bandingkan deret harmonik dengan deret geometri; latihan mengklasifikasi apa yang dapat dan tidak dapat disimpulkan dari limit suku.
 
 </details>
 
 <details>
-<summary>E. Kesimpulan, kontra-contoh, dan kesalahan umum: Deret tak hingga dan jumlah parsial</summary>
+<summary>E. Operasi Terbatas pada Deret yang Sudah Konvergen</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan penjumlahan, pengalian konstanta, dan pengubahan indeks pada deret konvergen dengan batas jumlah parsial yang tetap konsisten. Gunakan deret geometri bergeser; pembaca harus menjaga indeks awal serta tidak menggabungkan deret divergen secara formal.
 
 </details>
 
@@ -3201,57 +2161,37 @@
 <summary><strong>Bab 5: Uji konvergensi deret</strong></summary>
 
 <details>
-<summary>A. Definisi dan intuisi konvergensi: Uji konvergensi deret</summary>
+<summary>A. Perbandingan dan Limit Perbandingan untuk Suku Positif</summary>
 
-**Brief:** Terangkan arti Definisi dan intuisi konvergensi: Uji konvergensi deret dan kaitannya dengan uji konvergensi deret. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan perbandingan langsung pada aₙ,bₙ≥0 atau limit aₙ/bₙ→c dengan 0&lt;c&lt;∞ untuk menyamakan sifat konvergensi. Sertakan deret pembanding p dan geometri; latihan meminta ketaksamaan/limit ditulis sebelum kesimpulan.
 
 </details>
 
 <details>
-<summary>B. Kriteria atau teknik utama: Uji konvergensi deret</summary>
+<summary>B. Uji Integral dan Estimasi Ekor Deret</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika f positif, kontinu, dan menurun untuk x≥1 dengan aₙ=f(n), hubungkan Σaₙ dengan ∫f(x)dx; kedua objek konvergen atau divergen bersama. Tunjukkan batas sisa deret dari integral dan tandai setiap hipotesis yang dipakai.
 
 </details>
 
 <details>
-<summary>C. Kasus batas dan syarat penerapan: Uji konvergensi deret</summary>
+<summary>C. Uji Rasio dan Akar beserta Kasus Tidak Konklusif</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan batas L&lt;1 memberi konvergensi absolut dan L&gt;1 divergensi; L=1 tidak memberi keputusan. Terapkan rasio pada faktorial dan akar pada pangkat n; sertakan deret harmonik/geometri sebagai kontra-contoh kasus L=1.
 
 </details>
 
 <details>
-<summary>D. Contoh uji langkah demi langkah: Uji konvergensi deret</summary>
+<summary>D. Uji Deret Berganti Tanda dan Batas Galat</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk Σ(−1)ⁿbₙ, syarat bₙ≥0, menurun, dan bₙ→0 menjamin konvergensi serta galat pemotongan paling besar suku pertama yang dihilangkan. Gunakan deret harmonik berganti; latihan memeriksa penurunan, bukan hanya limit nol.
 
 </details>
 
 <details>
-<summary>E. Kesimpulan, kontra-contoh, dan kesalahan umum: Uji konvergensi deret</summary>
+<summary>E. Konvergensi Absolut, Bersyarat, dan Batas Tiap Uji</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan konvergensi Σ|aₙ| dari konvergensi Σaₙ; konvergensi absolut menjamin konvergensi, sedangkan deret harmonik berganti konvergen bersyarat. Minta pembaca menguji nilai mutlak dan menjelaskan kapan uji rasio/perbandingan tidak memutuskan.
 
 </details>
 
@@ -3261,57 +2201,37 @@
 <summary><strong>Bab 6: Deret pangkat dan interval konvergensi awal</strong></summary>
 
 <details>
-<summary>A. Definisi dan intuisi konvergensi: Deret pangkat dan interval konvergensi awal</summary>
+<summary>A. Pusat, Koefisien, dan Radius Deret Pangkat</summary>
 
-**Brief:** Terangkan arti Definisi dan intuisi konvergensi: Deret pangkat dan interval konvergensi awal dan kaitannya dengan deret pangkat dan interval konvergensi awal. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan Σcₙ(x−a)ⁿ, pusat a, dan radius R; deret konvergen absolut untuk |x−a|&lt;R dan divergen untuk |x−a|&gt;R, sedangkan ujung harus diuji tersendiri. Gunakan contoh geometri untuk menggambar interval konvergensi.
 
 </details>
 
 <details>
-<summary>B. Kriteria atau teknik utama: Deret pangkat dan interval konvergensi awal</summary>
+<summary>B. Menentukan Radius dengan Uji Rasio</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan uji rasio pada suku umum cₙ(x−a)ⁿ dan selesaikan ketaksamaan limit&lt;1 untuk memperoleh R; bila limit rasio koefisien ada, R=1/L. Sertakan deret dengan faktorial dan minta semua langkah aljabar ditampilkan.
 
 </details>
 
 <details>
-<summary>C. Kasus batas dan syarat penerapan: Deret pangkat dan interval konvergensi awal</summary>
+<summary>C. Menguji Kedua Ujung Interval secara Terpisah</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Setelah memperoleh R, substitusikan x=a−R dan x=a+R ke deret lalu gunakan uji yang sesuai pada masing-masing ujung. Kerjakan contoh yang satu ujung konvergen bersyarat dan yang lain divergen; jangan memakai uji rasio saat menghasilkan L=1.
 
 </details>
 
 <details>
-<summary>D. Contoh uji langkah demi langkah: Deret pangkat dan interval konvergensi awal</summary>
+<summary>D. Diferensiasi dan Integrasi Suku demi Suku di Dalam Radius</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa deret pangkat boleh didiferensiasikan atau diintegralkan suku demi suku pada setiap interval tertutup di dalam |x−a|&lt;R; radius tetap sama, tetapi perilaku ujung perlu diperiksa kembali. Sertakan turunan deret geometri.
 
 </details>
 
 <details>
-<summary>E. Kesimpulan, kontra-contoh, dan kesalahan umum: Deret pangkat dan interval konvergensi awal</summary>
+<summary>E. Deret Geometri sebagai Representasi Fungsi pada Interval</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan 1/(1−x)=Σxⁿ hanya untuk |x|&lt;1 dari jumlah parsial dan limit xⁿ→0. Gunakan substitusi skala untuk membangun contoh lain; bedakan kesamaan fungsi pada interval dari sekadar konvergensi deret di titik tertentu.
 
 </details>
 
@@ -3322,65 +2242,45 @@
 <details>
 <summary><strong>Buku 10: Barisan, Deret, dan Aproksimasi Taylor</strong></summary>
 
-**Fokus:** Representasi fungsi dengan deret dan estimasi galat.
+**Fokus:** Menggunakan konvergensi deret pangkat untuk membangun aproksimasi fungsi dan mengendalikan galat pemotongan.
 
-**Prasyarat:** Buku 9.
+**Prasyarat:** Buku 9; kuasai limit barisan, jumlah parsial, uji konvergensi, dan radius konvergensi.
 
 <details>
 <summary><strong>Bab 1: Konvergensi dan sifat barisan</strong></summary>
 
 <details>
-<summary>A. Representasi dan definisi dasar: Konvergensi dan sifat barisan</summary>
+<summary>A. Barisan Galat dan Makna Toleransi Numerik</summary>
 
-**Brief:** Terangkan arti Representasi dan definisi dasar: Konvergensi dan sifat barisan dan kaitannya dengan konvergensi dan sifat barisan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan barisan eₙ=xₙ−L atau |xₙ−L| untuk menyatakan bahwa pendekatan makin akurat jika galat menuju nol. Bedakan toleransi ε dari banyaknya suku yang dipakai; latihan meminta mencari N untuk barisan galat eksplisit.
 
 </details>
 
 <details>
-<summary>B. Syarat konvergensi dan teorema: Konvergensi dan sifat barisan</summary>
+<summary>B. Monotonisitas dan Batas pada Barisan Aproksimasi</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tinjau barisan pendekatan yang meningkat/menurun dan dibatasi untuk menjamin adanya limit, lalu tentukan batas yang membatasi nilai sebenarnya. Berikan iterasi sederhana; pembaca harus membuktikan kedua sifat, bukan menyimpulkan konvergensi dari pola beberapa suku.
 
 </details>
 
 <details>
-<summary>C. Prosedur pengembangan atau pengujian: Konvergensi dan sifat barisan</summary>
+<summary>C. Kriteria Cauchy dan Ekor Jumlah Parsial</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Perkenalkan secara operasional bahwa barisan real konvergen tepat ketika suku-sukunya pada akhirnya saling berdekatan, dan terapkan pada ekor Sₙ deret. Hitung |S_m−S_n| untuk deret geometri; jangan menganggap suku aₙ→0 sudah cukup.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan perhitungan galat: Konvergensi dan sifat barisan</summary>
+<summary>D. Jumlah Parsial sebagai Barisan Aproksimasi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada x tetap di dalam radius, bandingkan jumlah parsial Sₙ(x) dari deret pangkat yang telah diperkenalkan di Buku 9. Tentukan apakah Sₙ(x) memiliki limit dan apakah limit sama dengan fungsi yang diwakili; latihan membedakan kedua klaim tersebut.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, batas validitas, dan kesalahan umum: Konvergensi dan sifat barisan</summary>
+<summary>E. Menentukan Banyak Suku dari Batas Galat Barisan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan rumus galat geometri atau batas ekor yang diketahui untuk memilih indeks n sehingga |eₙ|&lt;ε. Sertakan toleransi desimal tertentu; latihan meminta verifikasi ketaksamaan dan membedakan jaminan analitik dari dugaan numerik.
 
 </details>
 
@@ -3390,57 +2290,37 @@
 <summary><strong>Bab 2: Deret Taylor dan Maclaurin</strong></summary>
 
 <details>
-<summary>A. Representasi dan definisi dasar: Deret Taylor dan Maclaurin</summary>
+<summary>A. Polinom Taylor dari Nilai Turunan di Titik Pusat</summary>
 
-**Brief:** Terangkan arti Representasi dan definisi dasar: Deret Taylor dan Maclaurin dan kaitannya dengan deret taylor dan maclaurin. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bangun Tₙ(x)=Σ_{k=0}ⁿ f⁽ᵏ⁾(a)(x−a)ᵏ/k! dengan mencocokkan turunan polinom dan fungsi sampai orde n di a. Bedakan polinom hingga dari deret tak hingga; latihan menghitung T₂ atau T₃ dari tabel turunan.
 
 </details>
 
 <details>
-<summary>B. Syarat konvergensi dan teorema: Deret Taylor dan Maclaurin</summary>
+<summary>B. Menghitung Koefisien Taylor dengan Turunan Berulang</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi tertentu, hitung f(a), f′(a), …, f⁽ⁿ⁾(a), masukkan ke rumus, dan sederhanakan faktorial serta pangkat. Kerjakan eˣ di a=0 dan ln x di a=1; minta pembaca memeriksa suku konstan serta pusatnya.
 
 </details>
 
 <details>
-<summary>C. Prosedur pengembangan atau pengujian: Deret Taylor dan Maclaurin</summary>
+<summary>C. Deret Maclaurin Dasar untuk eˣ, Sinus, dan Kosinus</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tampilkan pola koefisien dari turunan di nol untuk eˣ, sin x, dan cos x, lalu jelaskan bahwa kesamaan dengan fungsi memerlukan argumen konvergensi. Sertakan deret geometri 1/(1−x) sebagai pembanding yang domainnya terbatas.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan perhitungan galat: Deret Taylor dan Maclaurin</summary>
+<summary>D. Membentuk Deret Baru lewat Pergeseran dan Operasi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan penggantian x→x−a, perkalian konstanta, atau penjumlahan deret untuk menghasilkan representasi baru pada irisan interval konvergensi. Sertakan ln(1+x) dari deret geometri; pembaca harus melacak domain dan tidak menukar operasi tak hingga tanpa syarat.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, batas validitas, dan kesalahan umum: Deret Taylor dan Maclaurin</summary>
+<summary>E. Kapan Deret Taylor Benar-benar Sama dengan Fungsinya</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan keberadaan semua turunan di a dari kesamaan f(x)=Σf⁽ⁿ⁾(a)(x−a)ⁿ; kesamaan harus dibuktikan, misalnya dengan sisa Taylor yang menuju nol. Gunakan f(x)=e^(−1/x²) untuk x≠0 dan f(0)=0: semua turunan di nol nol, tetapi f(x)&gt;0 untuk x≠0. Latihan membedakan kehalusan tak hingga dari kesamaan dengan deret Taylor.
 
 </details>
 
@@ -3450,117 +2330,77 @@
 <summary><strong>Bab 3: Radius dan interval konvergensi</strong></summary>
 
 <details>
-<summary>A. Representasi dan definisi dasar: Radius dan interval konvergensi</summary>
+<summary>A. Jarak dari Pusat dan Tiga Wilayah Konvergensi</summary>
 
-**Brief:** Terangkan arti Representasi dan definisi dasar: Radius dan interval konvergensi dan kaitannya dengan radius dan interval konvergensi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan |x−a|&lt;R sebagai wilayah konvergensi absolut, |x−a|&gt;R sebagai divergensi, dan x=a±R sebagai dua kasus terpisah. Gambarkan pusat dan radius pada garis bilangan; latihan menulis interval terbuka awal sebelum memeriksa ujung.
 
 </details>
 
 <details>
-<summary>B. Syarat konvergensi dan teorema: Radius dan interval konvergensi</summary>
+<summary>B. Radius melalui Uji Rasio atau Uji Akar</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan rasio/akar pada |cₙ(x−a)ⁿ| untuk memperoleh ketaksamaan konvergensi dan radius R; bila lim |cₙ₊₁/cₙ|=L, gunakan R=1/L dengan kasus L=0 atau L=∞ ditafsirkan terpisah. Sertakan koefisien faktorial dan jelaskan mengapa batas tidak diputuskan oleh uji rasio.
 
 </details>
 
 <details>
-<summary>C. Prosedur pengembangan atau pengujian: Radius dan interval konvergensi</summary>
+<summary>C. Uji Dua Ujung dan Penulisan Interval Akhir</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Masukkan masing-masing ujung ke deret asli dan pilih uji yang sesuai, termasuk deret berganti tanda atau p-deret. Sajikan contoh interval dengan ujung tertutup berbeda; latihan meminta notasi interval akhir beserta alasan tiap tanda kurung.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan perhitungan galat: Radius dan interval konvergensi</summary>
+<summary>D. Perubahan Jari-jari setelah Diferensiasi atau Integrasi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa turunan/integral suku demi suku mempertahankan radius R, tetapi konvergensi pada ujung dapat berubah. Turunkan deret geometri menjadi deret 1/(1−x)²; minta pembaca menguji x=±1 kembali pada deret hasil.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, batas validitas, dan kesalahan umum: Radius dan interval konvergensi</summary>
+<summary>E. Kesamaan Representasi Fungsi di Dalam Interval Konvergensi</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi yang diketahui dihasilkan dari deret, nyatakan interval tempat kesamaan berlaku dan bedakan dengan sekadar radius koefisien. Gunakan 1/(1−x) pada |x|&lt;1; latihan membandingkan perilaku fungsi di ujung dengan konvergensi deret.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Galat truncation dan sisa Taylor</strong></summary>
+<summary><strong>Bab 4: Galat Pemotongan dan Sisa Taylor</strong></summary>
 
 <details>
-<summary>A. Representasi dan definisi dasar: Galat truncation dan sisa Taylor</summary>
+<summary>A. Teorema Taylor dan Bentuk Sisa Lagrange</summary>
 
-**Brief:** Terangkan arti Representasi dan definisi dasar: Galat truncation dan sisa Taylor dan kaitannya dengan galat truncation dan sisa taylor. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan f(x)=Tₙ(x)+Rₙ(x), dengan Rₙ=f⁽ⁿ⁺¹⁾(ξ)(x−a)ⁿ⁺¹/(n+1)! untuk ξ di antara a dan x, di bawah syarat turunan terkait kontinu. Jelaskan bahwa ξ tidak biasanya diketahui.
 
 </details>
 
 <details>
-<summary>B. Syarat konvergensi dan teorema: Galat truncation dan sisa Taylor</summary>
+<summary>B. Batas Galat dari Maksimum Turunan Berikutnya</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika |f⁽ⁿ⁺¹⁾(t)|≤M pada interval antara a dan x, simpulkan |Rₙ(x)|≤M|x−a|ⁿ⁺¹/(n+1)!. Latihan menghitung M pada interval yang benar dan memperlihatkan mengapa batas global terlalu kasar dapat terjadi.
 
 </details>
 
 <details>
-<summary>C. Prosedur pengembangan atau pengujian: Galat truncation dan sisa Taylor</summary>
+<summary>C. Sisa Deret Berganti Tanda dan Suku Pertama yang Terbuang</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan batas galat satu suku untuk deret alternasi hanya ketika besar suku menurun menuju nol dan deret memang memenuhi uji alternasi. Bandingkan dengan batas Lagrange; latihan meminta syarat metode ditulis sebelum estimasi.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan perhitungan galat: Galat truncation dan sisa Taylor</summary>
+<summary>D. Memilih Orde Polinom untuk Target Ketelitian</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Beri toleransi ε, hitung batas sisa untuk n berturut-turut, dan pilih orde terendah yang menjamin |Rₙ|&lt;ε. Gunakan aproksimasi eˣ atau sin x; pembaca harus membedakan galat aktual dari batas galat yang dijamin.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, batas validitas, dan kesalahan umum: Galat truncation dan sisa Taylor</summary>
+<summary>E. Galat Pemotongan, Pembulatan, dan Angka Signifikan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pisahkan galat akibat membuang suku Taylor dari galat pembulatan koefisien/evaluasi numerik. Gunakan contoh perhitungan dengan dua orde; latihan meminta menyebut sumber galat, batas yang diketahui, dan jumlah digit yang layak dilaporkan.
 
 </details>
 
@@ -3570,57 +2410,37 @@
 <summary><strong>Bab 5: Aproksimasi numerik fungsi</strong></summary>
 
 <details>
-<summary>A. Representasi dan definisi dasar: Aproksimasi numerik fungsi</summary>
+<summary>A. Mengevaluasi Polinom Taylor secara Stabil dan Teratur</summary>
 
-**Brief:** Terangkan arti Representasi dan definisi dasar: Aproksimasi numerik fungsi dan kaitannya dengan aproksimasi numerik fungsi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung Tₙ(x) dengan mengelompokkan pangkat dan faktorial secara cermat; perkenalkan bentuk Horner untuk mengurangi operasi bila sesuai. Sertakan substitusi angka yang dekat pusat dan minta pemeriksaan hasil dengan evaluasi langsung berpresisi lebih tinggi.
 
 </details>
 
 <details>
-<summary>B. Syarat konvergensi dan teorema: Aproksimasi numerik fungsi</summary>
+<summary>B. Memilih Pusat Ekspansi dan Banyaknya Suku</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan jarak |x−a|, kemudahan turunan di a, serta radius konvergensi saat memilih pusat; pusat terdekat belum selalu paling praktis. Berikan dua ekspansi untuk menghitung nilai yang sama dan minta pembaca membenarkan pilihan.
 
 </details>
 
 <details>
-<summary>C. Prosedur pengembangan atau pengujian: Aproksimasi numerik fungsi</summary>
+<summary>C. Galat Absolut dan Relatif pada Aproksimasi Fungsi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan galat absolut |f−Tₙ| dan galat relatif |f−Tₙ|/|f| untuk f≠0; jelaskan bahwa galat relatif tak cocok saat nilai acuan nol atau sangat kecil. Latihan membandingkan dua pendekatan dengan skala keluaran berbeda.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan perhitungan galat: Aproksimasi numerik fungsi</summary>
+<summary>D. Mengubah Batas Sisa menjadi Ketelitian Desimal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan batas |Rₙ|&lt;0,5×10⁻ᵏ sebagai batas galat absolut yang lebih kecil dari setengah satuan tempat desimal ke-k; untuk menjamin hasil pembulatan benar, pastikan seluruh interval nilai yang mungkin berada dalam satu sel pembulatan. Gunakan sin x dan minta alasan digit yang dilaporkan.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, batas validitas, dan kesalahan umum: Aproksimasi numerik fungsi</summary>
+<summary>E. Memeriksa Aproksimasi dengan Nilai Acuan dan Domain</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan polinom dengan nilai fungsi pada beberapa x dalam interval yang dinyatakan, hitung selisih, dan jelaskan apakah jaminan teoretis tersedia. Sertakan titik dekat batas konvergensi; pembaca harus menyebut domain validitas dan sumber nilai acuan.
 
 </details>
 
@@ -3630,57 +2450,37 @@
 <summary><strong>Bab 6: Aplikasi deret dalam model dan komputasi</strong></summary>
 
 <details>
-<summary>A. Representasi dan definisi dasar: Aplikasi deret dalam model dan komputasi</summary>
+<summary>A. Pendekatan Sudut Kecil untuk Sinus dan Kosinus</summary>
 
-**Brief:** Terangkan arti Representasi dan definisi dasar: Aplikasi deret dalam model dan komputasi dan kaitannya dengan aplikasi deret dalam model dan komputasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Dari sin x≈x dan cos x≈1−x²/2 di sekitar nol, tunjukkan satuan sudut harus radian dan galat tumbuh saat |x| membesar. Terapkan pada ayunan kecil; latihan meminta batas sudut yang dipakai dan pemeriksaan dengan suku berikutnya.
 
 </details>
 
 <details>
-<summary>B. Syarat konvergensi dan teorema: Aplikasi deret dalam model dan komputasi</summary>
+<summary>B. Model Eksponensial dan Logaritmik di Sekitar Titik Acuan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan eˣ≈1+x+x²/2 dan ln(1+x)≈x−x²/2 untuk perubahan kecil, dengan interval/domain yang benar. Terapkan pada pertumbuhan atau perubahan persentase; minta pembaca mengubah variabel ke bentuk tak berdimensi sebelum memakai ekspansi.
 
 </details>
 
 <details>
-<summary>C. Prosedur pengembangan atau pengujian: Aplikasi deret dalam model dan komputasi</summary>
+<summary>C. Memperkirakan Konstanta dan Nilai Fungsi dengan Deret</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun deret yang konvergen pada nilai sasaran, misalnya deret arctan untuk π atau deret geometri untuk 1/(1−x), lalu pilih jumlah parsial. Sertakan uji batas sisa yang sah dan jangan memakai deret pada titik di luar intervalnya.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan perhitungan galat: Aplikasi deret dalam model dan komputasi</summary>
+<summary>D. Pengaruh Orde Polinom pada Akurasi Model</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan model linear, kuadrat, dan kubik pada selang yang sama untuk menunjukkan bagaimana suku orde tinggi memperbaiki atau mengubah prediksi lokal. Gunakan tabel galat terhadap jarak dari pusat; pembaca harus membedakan tren empiris dari jaminan sisa.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, batas validitas, dan kesalahan umum: Aplikasi deret dalam model dan komputasi</summary>
+<summary>E. Menetapkan Batas Pakai Ekspansi dalam Aplikasi</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk setiap pendekatan, nyatakan pusat, rentang x, asumsi parameter kecil, dan batas sisa yang mendukung ketelitian. Berikan contoh ketika aproksimasi keluar dari domain atau kehilangan akurasi; latihan meminta rekomendasi model dan keterbatasannya.
 
 </details>
 
@@ -3691,65 +2491,45 @@
 <details>
 <summary><strong>Buku 11: Persamaan Parametrik dan Koordinat Polar</strong></summary>
 
-**Fokus:** Kurva yang tidak praktis dinyatakan sebagai y=f(x).
+**Fokus:** Menganalisis kurva yang lebih alami dinyatakan dengan parameter atau koordinat polar, termasuk laju, panjang, dan luas.
 
-**Prasyarat:** Buku 4 dan trigonometri.
+**Prasyarat:** Buku 1 untuk trigonometri, Buku 4 untuk turunan, serta Buku 6–8 untuk integral dan panjang/luas.
 
 <details>
 <summary><strong>Bab 1: Persamaan parametrik dan arah gerak</strong></summary>
 
 <details>
-<summary>A. Representasi dan hubungan koordinat: Persamaan parametrik dan arah gerak</summary>
+<summary>A. Jejak Kurva dari x(t) dan y(t)</summary>
 
-**Brief:** Terangkan arti Representasi dan hubungan koordinat: Persamaan parametrik dan arah gerak dan kaitannya dengan persamaan parametrik dan arah gerak. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan kurva parametrik sebagai r(t)=(x(t),y(t)) pada interval parameter yang ditentukan; buat tabel nilai dan sketsa jejak. Gunakan lingkaran atau parabola; minta pembaca menyebut bagian kurva yang tidak dilalui bila interval t dibatasi.
 
 </details>
 
 <details>
-<summary>B. Rumus turunan atau besaran terkait: Persamaan parametrik dan arah gerak</summary>
+<summary>B. Orientasi, Arah Gerak, dan Pengulangan Titik</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ikuti perubahan t untuk menunjukkan arah penelusuran, titik awal/akhir, serta kurva yang dilalui lebih dari sekali. Bandingkan dua parameterisasi lingkaran dengan orientasi berbeda; latihan meminta panah arah, bukan hanya bentuk geometris.
 
 </details>
 
 <details>
-<summary>C. Geometri, orientasi, dan batas: Persamaan parametrik dan arah gerak</summary>
+<summary>C. Menghilangkan Parameter dan Mempertahankan Pembatasan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Eliminasi t untuk memperoleh hubungan Kartesius, tetapi pertahankan syarat interval parameter dan tanda yang hilang saat dikuadratkan. Kerjakan parabola x=t²,y=t³; pembaca harus membandingkan jejak asli dengan kurva implisit hasil eliminasi.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Persamaan parametrik dan arah gerak</summary>
+<summary>D. Persamaan Parametrik Garis, Lingkaran, dan Elips</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bangun parameterisasi garis, lingkaran, dan elips lalu tentukan interval t yang menelusuri seluruh atau sebagian kurva. Sertakan elips dengan orientasi berbeda; latihan meminta koordinat awal/akhir dan apakah ada pengulangan.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, interpretasi, dan kesalahan umum: Persamaan parametrik dan arah gerak</summary>
+<summary>E. Menentukan Perpotongan dari Pasangan Parameter</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari titik potong dengan menyamakan koordinat atau mencocokkan parameterisasi, dan bedakan perpotongan dua lintasan dari kurva yang sama dilalui pada waktu berbeda. Berikan kurva berulang; minta pembaca memvalidasi kedua koordinat, bukan hanya nilai x.
 
 </details>
 
@@ -3759,57 +2539,37 @@
 <summary><strong>Bab 2: Turunan pada kurva parametrik</strong></summary>
 
 <details>
-<summary>A. Representasi dan hubungan koordinat: Turunan pada kurva parametrik</summary>
+<summary>A. Rumus dy/dx dari dx/dt dan dy/dt</summary>
 
-**Brief:** Terangkan arti Representasi dan hubungan koordinat: Turunan pada kurva parametrik dan kaitannya dengan turunan pada kurva parametrik. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika x dan y terdiferensialkan terhadap t serta dx/dt≠0, gunakan dy/dx=(dy/dt)/(dx/dt). Turunkan dengan aturan rantai; sertakan contoh elips dan minta pembaca mencatat nilai t saat pembagian tidak sah.
 
 </details>
 
 <details>
-<summary>B. Rumus turunan atau besaran terkait: Turunan pada kurva parametrik</summary>
+<summary>B. Garis Singgung Horizontal dan Vertikal pada Parameter</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kandidat garis singgung horizontal terjadi saat dy/dt=0 dan dx/dt≠0; vertikal saat dx/dt=0 dan dy/dt≠0. Periksa turunan tingkat lebih tinggi jika kedua pembilang nol; latihan menentukan titik koordinat serta membedakan kasus singular.
 
 </details>
 
 <details>
-<summary>C. Geometri, orientasi, dan batas: Turunan pada kurva parametrik</summary>
+<summary>C. Turunan Kedua terhadap x untuk Kurva Parametrik</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan d²y/dx²=(d/dt(dy/dx))/(dx/dt) pada interval dx/dt≠0. Kerjakan parabola parametrik dan elips; tekankan turunan luar terhadap t sebelum membagi dengan dx/dt.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Turunan pada kurva parametrik</summary>
+<summary>D. Kecepatan dan Laju Perubahan Koordinat</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan (dx/dt,dy/dt) sebagai vektor kecepatan di bidang dan √[(dx/dt)²+(dy/dt)²] sebagai laju. Gunakan lintasan partikel; latihan meminta satuan koordinat per satuan waktu serta arah gerak.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, interpretasi, dan kesalahan umum: Turunan pada kurva parametrik</summary>
+<summary>E. Memeriksa Kemiringan saat Parameter Berhenti atau Berbalik</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis titik dengan dx/dt=0, dy/dt=0, atau perubahan tanda turunan untuk membedakan garis vertikal, titik stasioner, dan pembalikan lintasan. Berikan contoh sikloid sederhana; minta sketsa lokal dan jangan memakai rasio 0/0.
 
 </details>
 
@@ -3819,57 +2579,37 @@
 <summary><strong>Bab 3: Panjang busur parametrik</strong></summary>
 
 <details>
-<summary>A. Representasi dan hubungan koordinat: Panjang busur parametrik</summary>
+<summary>A. Elemen Panjang ds dari Vektor Kecepatan</summary>
 
-**Brief:** Terangkan arti Representasi dan hubungan koordinat: Panjang busur parametrik dan kaitannya dengan panjang busur parametrik. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Dari perubahan kecil koordinat, turunkan ds=√[(x′(t))²+(y′(t))²]dt dan jelaskan perannya sebagai besar vektor kecepatan kali dt. Sertakan parameterisasi halus; latihan membangun integran tanpa mengintegrasikan tanda arah.
 
 </details>
 
 <details>
-<summary>B. Rumus turunan atau besaran terkait: Panjang busur parametrik</summary>
+<summary>B. Rumus Panjang pada Interval Parameter</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung L=∫ₐᵇ√[(x′)²+(y′)²]dt untuk parameterisasi C¹ pada tiap ruas; titik dengan r′=0 tidak membatalkan rumus panjang, tetapi perlu pemeriksaan terpisah untuk arah singgung. Kerjakan lingkaran dan bandingkan dengan kelilingnya.
 
 </details>
 
 <details>
-<summary>C. Geometri, orientasi, dan batas: Panjang busur parametrik</summary>
+<summary>C. Arah Parameter dan Panjang Geometris Positif</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan bahwa pembalikan orientasi mengubah arah lintasan tetapi tidak mengubah panjang, sedangkan pengulangan satu putaran menggandakan panjang yang dihitung. Gunakan elips/lingkaran dengan interval t berbeda; minta pembaca memastikan jejak yang dimaksud.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Panjang busur parametrik</summary>
+<summary>D. Panjang Kurva yang Tidak Memiliki Antiturunan Sederhana</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bentuk integral panjang untuk kurva seperti elips dan jelaskan bahwa rumus tepat dapat melibatkan integral eliptik, bukan fungsi elementer. Bedakan representasi integral dari nilai aproksimasi; latihan memeriksa batas dengan jarak lurus dan poligon.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, interpretasi, dan kesalahan umum: Panjang busur parametrik</summary>
+<summary>E. Titik Stasioner dan Pemecahan Lintasan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika x′=y′=0 atau parameterisasi tidak regular (r′=0) pada titik, bagi interval dan periksa panjang per ruas; jangan menganggap rumus kemiringan masih berlaku. Sertakan kurva bertitik runcing; minta pembaca menganalisis setiap ruas dan menjumlahkan panjang.
 
 </details>
 
@@ -3879,57 +2619,37 @@
 <summary><strong>Bab 4: Koordinat polar dan konversi koordinat</strong></summary>
 
 <details>
-<summary>A. Representasi dan hubungan koordinat: Koordinat polar dan konversi koordinat</summary>
+<summary>A. Konversi x=r cos θ dan y=r sin θ</summary>
 
-**Brief:** Terangkan arti Representasi dan hubungan koordinat: Koordinat polar dan konversi koordinat dan kaitannya dengan koordinat polar dan konversi koordinat. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan koordinat Kartesius dengan polar melalui x=r cos θ, y=r sin θ, dan r²=x²+y²; bahas bahwa (r,θ) tidak unik karena periodisitas dan r negatif. Latihan mengubah titik dengan kuadran yang berbeda.
 
 </details>
 
 <details>
-<summary>B. Rumus turunan atau besaran terkait: Koordinat polar dan konversi koordinat</summary>
+<summary>B. Mengubah Persamaan Kartesius menjadi Bentuk Polar</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan x²+y²=r² dan tan θ=y/x dengan pemeriksaan kuadran untuk mengubah lingkaran/garis ke polar. Sertakan lingkaran berpusat di asal dan garis melalui asal; minta pembaca menguji kembali satu titik pada kedua persamaan.
 
 </details>
 
 <details>
-<summary>C. Geometri, orientasi, dan batas: Koordinat polar dan konversi koordinat</summary>
+<summary>C. Uji Simetri Kurva Polar</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Periksa apakah persamaan tetap sama di bawah θ→−θ, θ→π−θ, atau θ→θ+π untuk menguji simetri terhadap sumbu polar, garis vertikal, atau asal. Tegaskan bahwa uji aljabar yang gagal tidak selalu membuktikan kurva tanpa simetri; verifikasi dengan pemetaan titik.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Koordinat polar dan konversi koordinat</summary>
+<summary>D. Membaca Jarak Bertanda r dan Titik Asal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa r&lt;0 memplot titik berjarak |r| pada arah θ+π dan r=0 selalu memberi asal. Gunakan persamaan polar dengan r berubah tanda; latihan meminta daftar titik untuk menghindari salah baca grafik radial.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, interpretasi, dan kesalahan umum: Koordinat polar dan konversi koordinat</summary>
+<summary>E. Persamaan Polar sebagai Parameterisasi Sudut</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ubah r=f(θ) menjadi x=f(θ)cosθ, y=f(θ)sinθ untuk melacak orientasi, titik singgung, dan perulangan. Berikan satu kurva tertutup; pembaca harus menentukan interval sudut yang menelusuri kurva tepat sekali jika memungkinkan.
 
 </details>
 
@@ -3939,57 +2659,37 @@
 <summary><strong>Bab 5: Kemiringan serta luas dalam koordinat polar</strong></summary>
 
 <details>
-<summary>A. Representasi dan hubungan koordinat: Kemiringan serta luas dalam koordinat polar</summary>
+<summary>A. Turunan dy/dx pada Kurva r=f(θ)</summary>
 
-**Brief:** Terangkan arti Representasi dan hubungan koordinat: Kemiringan serta luas dalam koordinat polar dan kaitannya dengan kemiringan serta luas dalam koordinat polar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan dy/dx=[r′ sinθ+r cosθ]/[r′ cosθ−r sinθ] dengan menyatakan penyebut tidak nol. Gunakan identitas x(θ),y(θ); latihan memeriksa turunan melalui rumus parametrik dan menyebut titik kandidat vertikal.
 
 </details>
 
 <details>
-<summary>B. Rumus turunan atau besaran terkait: Kemiringan serta luas dalam koordinat polar</summary>
+<summary>B. Menentukan Garis Singgung Horizontal dan Vertikal Polar</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari pembilang nol untuk kandidat horizontal dan penyebut nol untuk kandidat vertikal, lalu uji apakah keduanya sekaligus nol atau parameterisasi singular. Kerjakan kardioid/mawar; minta koordinat polar dan penjelasan lokal, bukan hanya penyelesaian trigonometrinya.
 
 </details>
 
 <details>
-<summary>C. Geometri, orientasi, dan batas: Kemiringan serta luas dalam koordinat polar</summary>
+<summary>C. Luas Satu Lintasan Polar dengan ½∫r²dθ</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan elemen luas sektor dA≈½r²dθ dan gunakan A=½∫ₐᵇr(θ)²dθ untuk lintasan tanpa penghitungan ganda. Gambar kurva dan batas sudut; latihan memeriksa apakah interval menutup satu daerah yang dimaksud.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Kemiringan serta luas dalam koordinat polar</summary>
+<summary>D. Luas Irisan Dua Kurva Polar</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada rentang sudut tempat kedua kurva memakai radius nonnegatif pada sinar yang sama, luas daerah bersama memakai ½ min(r₁²,r₂²); luas di antara kurva memakai ½(r_luar²−r_dalam²). Cari sudut potong dan pergantian batas; jika r berubah tanda, pecah atau parameterkan ulang.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, interpretasi, dan kesalahan umum: Kemiringan serta luas dalam koordinat polar</summary>
+<summary>E. Interval Sudut, Perulangan, dan Tanda pada Integral Luas</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tentukan periode dan rentang sudut yang menelusuri loop yang diminta; kurva dengan r negatif atau periodisitas dapat menggambar wilayah sama beberapa kali. Sajikan mawar dengan beberapa kelopak; pembaca harus menghindari penghitungan ganda dan menguji batas pada grafik.
 
 </details>
 
@@ -3999,57 +2699,37 @@
 <summary><strong>Bab 6: Kurva polar khusus dan interpretasi geometri</strong></summary>
 
 <details>
-<summary>A. Representasi dan hubungan koordinat: Kurva polar khusus dan interpretasi geometri</summary>
+<summary>A. Mawar Polar r=a cos(nθ) dan r=a sin(nθ)</summary>
 
-**Brief:** Terangkan arti Representasi dan hubungan koordinat: Kurva polar khusus dan interpretasi geometri dan kaitannya dengan kurva polar khusus dan interpretasi geometri. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk a&gt;0 dan bilangan bulat n≥1, analisis nol, periode, simetri, dan jumlah kelopak pada r=a cos(nθ) atau a sin(nθ): n ganjil memberi n kelopak dan n genap memberi 2n. Gambar contoh n=3 dan n=4; minta penjelasan dari pengulangan sudut.
 
 </details>
 
 <details>
-<summary>B. Rumus turunan atau besaran terkait: Kurva polar khusus dan interpretasi geometri</summary>
+<summary>B. Kardioid dan Limason r=a±b cos θ</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk a,b&gt;0, gunakan perbandingan a/b untuk membedakan kardioid (a=b), limason ber-loop (a&lt;b), cekung (1&lt;a/b&lt;2), dan cembung (a/b≥2); tentukan arah simetri dari sin/cos. Latihan membuat sketsa melalui nilai maksimum, nol, dan nilai pada sudut utama.
 
 </details>
 
 <details>
-<summary>C. Geometri, orientasi, dan batas: Kurva polar khusus dan interpretasi geometri</summary>
+<summary>C. Lemniskata dan Kurva dengan Loop Polar</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Periksa persamaan seperti r²=a² cos(2θ) pada domain cos(2θ)≥0 untuk menemukan dua loop dan rentang sudutnya. Sertakan pemetaan titik ke Kartesius; pembaca harus menandai interval yang tidak menghasilkan titik real.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Kurva polar khusus dan interpretasi geometri</summary>
+<summary>D. Sketsa dengan Simetri, Nol, dan Jarak Maksimum</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun urutan sketsa: uji simetri, cari r=0, nilai r pada sudut kunci, ekstrem radial, lalu telusuri orientasi. Terapkan pada satu kurva yang belum dikenal; latihan meminta tabel titik dan menguji bentuk akhir dengan plot.
 
 </details>
 
 <details>
-<summary>E. Aplikasi, interpretasi, dan kesalahan umum: Kurva polar khusus dan interpretasi geometri</summary>
+<summary>E. Membandingkan Representasi Polar dan Kartesius</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pilih koordinat yang menyingkap simetri atau batas dengan lebih jelas; jelaskan keterbatasan kurva polar saat satu titik memiliki beberapa pasangan (r,θ). Gunakan satu lingkaran dan satu mawar dalam dua representasi, lalu minta pembaca memilih bentuk yang memudahkan luas atau kemiringan.
 
 </details>
 
@@ -4060,65 +2740,45 @@
 <details>
 <summary><strong>Buku 12: Kalkulus Vektor</strong></summary>
 
-**Fokus:** Fungsi bernilai vektor, gerak ruang, dan medan vektor sebagai persiapan kalkulus multivariabel.
+**Fokus:** Membangun geometri vektor ruang, fungsi vektor, gerak pada kurva ruang, dan gambaran awal medan vektor.
 
-**Prasyarat:** Buku 4 dan geometri analitik ruang.
+**Prasyarat:** Buku 4 serta geometri analitik tiga dimensi; operasi vektor dasar dapat diperkenalkan kembali pada Bab 1.
 
 <details>
 <summary><strong>Bab 1: Vektor dan geometri tiga dimensi</strong></summary>
 
 <details>
-<summary>A. Definisi, notasi, dan representasi: Vektor dan geometri tiga dimensi</summary>
+<summary>A. Komponen, Panjang, dan Arah Vektor di R³</summary>
 
-**Brief:** Terangkan arti Definisi, notasi, dan representasi: Vektor dan geometri tiga dimensi dan kaitannya dengan vektor dan geometri tiga dimensi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan vektor sebagai komponen, hitung norma √(a₁²+a₂²+a₃²), dan bedakan vektor posisi dari vektor perpindahan. Sertakan titik di ruang; latihan menentukan vektor satuan dan memeriksa panjangnya satu.
 
 </details>
 
 <details>
-<summary>B. Operasi serta sifat dasar: Vektor dan geometri tiga dimensi</summary>
+<summary>B. Hasil Kali Titik, Sudut, dan Proyeksi</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan u·v=|u||v|cosθ untuk sudut dan ortogonalitas, serta proj_v u=((u·v)/|v|²)v untuk proyeksi saat v≠0. Kerjakan contoh gaya pada arah perpindahan; minta pembaca membedakan proyeksi skalar, proyeksi vektor, dan hasil kali titik.
 
 </details>
 
 <details>
-<summary>C. Turunan, integral, atau besaran terkait: Vektor dan geometri tiga dimensi</summary>
+<summary>C. Hasil Kali Silang dan Orientasi Tangan Kanan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan u×v sebagai vektor tegak lurus dengan besar |u||v|sinθ dan arah menurut kaidah tangan kanan; kaitkan dengan luas jajaran genjang. Hitung hasil kali basis i,j,k; latihan membalik urutan untuk melihat perubahan tanda.
 
 </details>
 
 <details>
-<summary>D. Contoh geometris atau fisik: Vektor dan geometri tiga dimensi</summary>
+<summary>D. Persamaan Garis dan Bidang melalui Vektor Arah/Normal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis garis ruang r=a+tv dan bidang n·(r−a)=0, lalu hubungkan v sebagai arah garis dan n sebagai normal bidang. Sertakan titik uji; pembaca memeriksa keanggotaan dengan substitusi dan menghindari kekeliruan komponen.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Vektor dan geometri tiga dimensi</summary>
+<summary>E. Jarak Titik ke Bidang dan Geometri Bola</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan persamaan bola |r−c|²=R² dan jarak titik p ke bidang n·(r−a)=0, yaitu |n·(p−a)|/|n|. Kerjakan contoh dengan pusat di luar asal; minta pembaca mengecek satu titik pada permukaan dan satuan panjang.
 
 </details>
 
@@ -4128,57 +2788,37 @@
 <summary><strong>Bab 2: Fungsi vektor dan limitnya</strong></summary>
 
 <details>
-<summary>A. Definisi, notasi, dan representasi: Fungsi vektor dan limitnya</summary>
+<summary>A. Fungsi Vektor r(t) dan Domain Parameter</summary>
 
-**Brief:** Terangkan arti Definisi, notasi, dan representasi: Fungsi vektor dan limitnya dan kaitannya dengan fungsi vektor dan limitnya. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan r(t)=⟨f(t),g(t),h(t)⟩ sebagai fungsi dari interval real ke R³ dan tampilkan komponen serta jejaknya. Gunakan heliks sederhana; latihan menyatakan domain t, titik awal/akhir, dan arah parameter.
 
 </details>
 
 <details>
-<summary>B. Operasi serta sifat dasar: Fungsi vektor dan limitnya</summary>
+<summary>B. Limit Fungsi Vektor melalui Limit Komponen</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan lim r(t)=⟨lim f,lim g,lim h⟩ bila semua limit komponen ada; gunakan norma untuk menafsirkan kedekatan di ruang. Berikan komponen dengan satu limit gagal; pembaca harus menyebut komponen penyebabnya.
 
 </details>
 
 <details>
-<summary>C. Turunan, integral, atau besaran terkait: Fungsi vektor dan limitnya</summary>
+<summary>C. Kontinuitas Kurva Ruang pada Parameter t</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan r kontinu di t=a jika tiap komponennya kontinu di sana dan hubungkan dengan lintasan tanpa lompatan pada titik itu. Sertakan kurva bertahap; latihan menentukan apakah nilai ruas dan limit cocok di titik sambung.
 
 </details>
 
 <details>
-<summary>D. Contoh geometris atau fisik: Fungsi vektor dan limitnya</summary>
+<summary>D. Menafsirkan Jejak Kurva dari Komponen</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan eliminasi parameter, proyeksi ke bidang koordinat, atau tabel titik untuk mengenali apakah lintasan berupa heliks, lingkaran, atau kurva lain. Berikan satu proyeksi yang kehilangan informasi; minta pembaca menjelaskan dimensi yang tidak terlihat.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Fungsi vektor dan limitnya</summary>
+<summary>E. Perubahan Parameter dan Kurva Geometris yang Sama</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan parameterisasi yang berbeda untuk jejak sama, termasuk perubahan kecepatan penelusuran dan orientasi. Latihan mencocokkan dua r(t) melalui hubungan parameter; tekankan bahwa kesamaan himpunan titik tidak berarti geraknya sama.
 
 </details>
 
@@ -4188,57 +2828,37 @@
 <summary><strong>Bab 3: Turunan serta integral fungsi vektor</strong></summary>
 
 <details>
-<summary>A. Definisi, notasi, dan representasi: Turunan serta integral fungsi vektor</summary>
+<summary>A. Turunan Fungsi Vektor secara Komponen</summary>
 
-**Brief:** Terangkan arti Definisi, notasi, dan representasi: Turunan serta integral fungsi vektor dan kaitannya dengan turunan serta integral fungsi vektor. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan r′(t)=⟨f′(t),g′(t),h′(t)⟩ saat turunan komponen ada dan kaitkan dengan limit vektor. Gunakan contoh heliks; latihan menentukan domain turunan serta vektor singgung di parameter tertentu.
 
 </details>
 
 <details>
-<summary>B. Operasi serta sifat dasar: Turunan serta integral fungsi vektor</summary>
+<summary>B. Aturan Turunan Hasil Kali Titik dan Silang</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan (u·v)′=u′·v+u·v′ dan (u×v)′=u′×v+u×v′ dari definisi bilinearitas. Sertakan u,v bergantung pada t; pembaca memeriksa urutan silang dan tanda dengan contoh basis.
 
 </details>
 
 <details>
-<summary>C. Turunan, integral, atau besaran terkait: Turunan serta integral fungsi vektor</summary>
+<summary>C. Integral Fungsi Vektor secara Komponen</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ∫r(t)dt sebagai vektor antiturunan komponen demi komponen dan tambahkan vektor konstanta. Kerjakan fungsi dengan polinom/trigonometri; latihan mendiferensiasi hasil dan membedakan konstanta skalar dari konstanta vektor.
 
 </details>
 
 <details>
-<summary>D. Contoh geometris atau fisik: Turunan serta integral fungsi vektor</summary>
+<summary>D. Teorema Dasar untuk Integral Vektor dan Perpindahan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan ∫ₐᵇr′(t)dt=r(b)−r(a) secara komponen untuk menghitung perpindahan; jelaskan syarat kontinuitas turunan yang cukup. Berikan contoh kecepatan tiga dimensi; minta pembaca tidak menafsirkan norma perpindahan sebagai jarak lintasan.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Turunan serta integral fungsi vektor</summary>
+<summary>E. Menentukan Fungsi Vektor dari Turunan dan Kondisi Awal</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Integralkan komponen kecepatan atau percepatan lalu gunakan r(t₀) atau v(t₀) untuk menentukan konstanta. Sertakan satu sistem dengan beberapa komponen; latihan memeriksa kondisi awal dan mendiferensiasi kembali seluruh vektor.
 
 </details>
 
@@ -4248,57 +2868,37 @@
 <summary><strong>Bab 4: Kurva ruang, kecepatan, dan percepatan</strong></summary>
 
 <details>
-<summary>A. Definisi, notasi, dan representasi: Kurva ruang, kecepatan, dan percepatan</summary>
+<summary>A. Kurva Ruang r(t) dan Proyeksi ke Bidang Koordinat</summary>
 
-**Brief:** Terangkan arti Definisi, notasi, dan representasi: Kurva ruang, kecepatan, dan percepatan dan kaitannya dengan kurva ruang, kecepatan, dan percepatan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tampilkan r(t)=⟨x(t),y(t),z(t)⟩ serta proyeksi xy, xz, dan yz untuk memahami lintasan tiga dimensi. Gunakan heliks atau parabola ruang; minta pembaca menggabungkan proyeksi tanpa menganggap satu proyeksi menentukan kurva sepenuhnya.
 
 </details>
 
 <details>
-<summary>B. Operasi serta sifat dasar: Kurva ruang, kecepatan, dan percepatan</summary>
+<summary>B. Vektor Kecepatan dan Percepatan Partikel</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tetapkan v=r′(t) dan a=r″(t), dengan arah v menyinggung lintasan dan a menggambarkan perubahan vektor kecepatan. Kerjakan gerak dengan komponen; latihan memisahkan perubahan besar kecepatan dari perubahan arah.
 
 </details>
 
 <details>
-<summary>C. Turunan, integral, atau besaran terkait: Kurva ruang, kecepatan, dan percepatan</summary>
+<summary>C. Kelajuan dan Vektor Arah Gerak</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung kelajuan |v(t)|=√(x′²+y′²+z′²) dan unit arah gerak v/|v| hanya ketika |v|≠0. Sertakan satu saat berhenti; minta pembaca memberi satuan dan tidak membagi dengan vektor nol.
 
 </details>
 
 <details>
-<summary>D. Contoh geometris atau fisik: Kurva ruang, kecepatan, dan percepatan</summary>
+<summary>D. Gerak Melingkar dan Heliks dengan Kecepatan Konstan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis r(t)=⟨R cos ωt,R sin ωt,ct⟩ untuk memperoleh kecepatan, percepatan, dan kelajuan; identifikasi komponen yang menyebabkan gerak naik. Latihan memeriksa bahwa besar kelajuan konstan dan arah percepatan radial.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Kurva ruang, kecepatan, dan percepatan</summary>
+<summary>E. Satuan dan Interpretasi Gerak dalam Tiga Dimensi</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tetapkan satuan posisi, waktu, kecepatan, dan percepatan pada model ruang; jelaskan arti tanda komponen tanpa menyamakannya dengan kelajuan. Berikan lintasan dengan gerak mundur pada satu sumbu; pembaca menafsirkan komponen serta norma secara terpisah.
 
 </details>
 
@@ -4308,57 +2908,37 @@
 <summary><strong>Bab 5: Vektor tangen, normal, dan kelengkungan</strong></summary>
 
 <details>
-<summary>A. Definisi, notasi, dan representasi: Vektor tangen, normal, dan kelengkungan</summary>
+<summary>A. Vektor Satuan Tangen T pada Kurva Regular</summary>
 
-**Brief:** Terangkan arti Definisi, notasi, dan representasi: Vektor tangen, normal, dan kelengkungan dan kaitannya dengan vektor tangen, normal, dan kelengkungan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan T=r′/|r′| ketika r′≠0 dan jelaskan bahwa T menunjukkan arah lintasan tanpa menyimpan kelajuan. Hitung T pada lingkaran dan heliks; latihan memastikan norma T sama dengan satu.
 
 </details>
 
 <details>
-<summary>B. Operasi serta sifat dasar: Vektor tangen, normal, dan kelengkungan</summary>
+<summary>B. Vektor Normal Utama dari Perubahan T</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Saat T terdiferensialkan dan T′≠0, definisikan N=T′/|T′| sebagai arah perubahan tangen. Gunakan lingkaran untuk menunjukkan N mengarah ke pusat kelengkungan; sebutkan titik ketika definisi gagal.
 
 </details>
 
 <details>
-<summary>C. Turunan, integral, atau besaran terkait: Vektor tangen, normal, dan kelengkungan</summary>
+<summary>C. Kelengkungan dan Radius Kelengkungan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan κ=|dT/ds|=|T′(t)|/|r′(t)| untuk kurva regular (r′≠0), serta κ=|r′×r″|/|r′|³ bila turunan kedua ada. Uji pada garis lurus dan lingkaran berjari-jari R agar κ=0 dan 1/R.
 
 </details>
 
 <details>
-<summary>D. Contoh geometris atau fisik: Vektor tangen, normal, dan kelengkungan</summary>
+<summary>D. Komponen Tangensial dan Normal Percepatan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk kelajuan v=ds/dt, uraikan a=(dv/dt)T+v²κN ketika T,N terdefinisi; komponen tangensial mengubah laju, komponen normal mengubah arah. Gunakan gerak melingkar; latihan memeriksa besar tiap komponen dan satuannya.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Vektor tangen, normal, dan kelengkungan</summary>
+<summary>E. Membandingkan Kelengkungan Garis, Lingkaran, dan Heliks</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung atau tafsirkan κ untuk garis, lingkaran, dan heliks agar pembaca memahami kelengkungan sebagai perubahan arah per panjang busur. Sertakan grafik/diagram; minta pembaca membedakan kelengkungan dari percepatan total dan dari laju.
 
 </details>
 
@@ -4368,57 +2948,37 @@
 <summary><strong>Bab 6: Medan vektor dan garis arus sebagai pengantar</strong></summary>
 
 <details>
-<summary>A. Definisi, notasi, dan representasi: Medan vektor dan garis arus sebagai pengantar</summary>
+<summary>A. Medan Vektor sebagai Pemetaan dari Titik ke Vektor</summary>
 
-**Brief:** Terangkan arti Definisi, notasi, dan representasi: Medan vektor dan garis arus sebagai pengantar dan kaitannya dengan medan vektor dan garis arus sebagai pengantar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan F(x,y,z)=⟨P,Q,R⟩ pada suatu domain dan bedakan dari fungsi vektor yang bergantung pada satu parameter. Gunakan medan kecepatan angin sederhana; latihan membaca nilai, domain, dan arah di titik tertentu.
 
 </details>
 
 <details>
-<summary>B. Operasi serta sifat dasar: Medan vektor dan garis arus sebagai pengantar</summary>
+<summary>B. Garis Arus sebagai Kurva yang Menyinggung Medan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa garis arus memenuhi r′(t) sejajar atau sama dengan F(r(t)) sesuai parameterisasi, sehingga arah kurva mengikuti panah medan. Gambar medan radial; minta pembaca menguji apakah kurva calon benar-benar menyinggung arah lokal.
 
 </details>
 
 <details>
-<summary>C. Turunan, integral, atau besaran terkait: Medan vektor dan garis arus sebagai pengantar</summary>
+<summary>C. Membaca Medan Konstan, Radial, dan Berputar</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan F konstan, F=⟨x,y⟩, dan F=⟨−y,x⟩ melalui arah serta panjang panah; tafsirkan pola sebagai translasi, sumber/keluar, dan rotasi secara kualitatif. Jangan gunakan teorema divergensi/curl yang belum dibahas.
 
 </details>
 
 <details>
-<summary>D. Contoh geometris atau fisik: Medan vektor dan garis arus sebagai pengantar</summary>
+<summary>D. Skala Panah dan Kerapatan Visual Medan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan bahwa arah panah menyatakan arah medan dan panjangnya menyatakan besar medan hanya jika skala gambar konsisten. Berikan dua plot dengan skala berbeda; latihan meminta pembaca tidak menyimpulkan magnitudo dari kerapatan garis arus saja.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Medan vektor dan garis arus sebagai pengantar</summary>
+<summary>E. Membedakan Medan, Lintasan Partikel, dan Grafik Permukaan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan contoh aliran untuk membedakan F(x) yang terdefinisi pada ruang, r(t) yang menelusuri partikel, dan permukaan yang menggambarkan skalar. Minta pembaca menyebut domain serta jenis keluaran tiap objek sebelum menafsirkan gambar.
 
 </details>
 
@@ -4429,65 +2989,45 @@
 <details>
 <summary><strong>Buku 13: Kalkulus Multivariabel dan Turunan Parsial</strong></summary>
 
-**Fokus:** Fungsi beberapa variabel, limit multivariabel, dan diferensiasi parsial.
+**Fokus:** Memperluas fungsi, limit, kontinuitas, dan diferensiasi ke dua atau lebih variabel dengan interpretasi geometris.
 
-**Prasyarat:** Buku 12 serta turunan satu variabel.
+**Prasyarat:** Buku 12 untuk vektor/koordinat ruang dan Buku 4 untuk diferensiasi satu variabel.
 
 <details>
 <summary><strong>Bab 1: Fungsi dua atau lebih variabel</strong></summary>
 
 <details>
-<summary>A. Domain, representasi, dan intuisi geometris: Fungsi dua atau lebih variabel</summary>
+<summary>A. Notasi z=f(x,y) dan Himpunan Masukan di R²</summary>
 
-**Brief:** Terangkan arti Domain, representasi, dan intuisi geometris: Fungsi dua atau lebih variabel dan kaitannya dengan fungsi dua atau lebih variabel. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan fungsi dua variabel sebagai aturan yang memberi satu z untuk setiap pasangan (x,y) dalam domain D⊆R²; bedakan pasangan masukan dari keluaran skalar. Gunakan contoh polinom dan akar; latihan meminta domain dinyatakan sebagai himpunan titik.
 
 </details>
 
 <details>
-<summary>B. Definisi formal dan syarat keberlakuan: Fungsi dua atau lebih variabel</summary>
+<summary>B. Domain dan Daerah Hasil dari Rumus Multivariabel</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tentukan syarat penyebut tak nol, radikan akar genap tak negatif, dan argumen logaritma positif untuk memperoleh domain. Berikan f(x,y)=√(1−x²−y²) dan fungsi rasional; pembaca menggambar atau menjelaskan bentuk domain serta membedakan domain dari daerah hasil.
 
 </details>
 
 <details>
-<summary>C. Teknik analisis dan perhitungan: Fungsi dua atau lebih variabel</summary>
+<summary>C. Fungsi Tiga Variabel dan Interpretasi Keluaran</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Perluas notasi ke w=f(x,y,z) tanpa mencoba menggambar grafik empat dimensi; gunakan level set atau penampang untuk merepresentasikannya. Terapkan pada suhu/densitas ruang; latihan menyebut variabel bebas, keluaran, domain, dan satuan.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan grafik atau permukaan: Fungsi dua atau lebih variabel</summary>
+<summary>D. Variabel Bebas, Terikat, dan Kendala Model</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Identifikasi masukan yang dapat dipilih, hubungan ketergantungan, dan batas fisik seperti x≥0 atau x²+y²≤R². Susun domain model sederhana dari konteks; minta pembaca menjelaskan mengapa rumus aljabar saja tidak selalu menentukan wilayah yang relevan.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Fungsi dua atau lebih variabel</summary>
+<summary>E. Mengevaluasi Fungsi pada Titik dan Membandingkan Nilai</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung f(a,b), bandingkan keluaran pada titik berbeda, dan gunakan tabel untuk melihat pengaruh perubahan satu atau beberapa masukan. Sertakan fungsi dengan domain melingkar; latihan harus memeriksa bahwa setiap pasangan yang dievaluasi berada di domain.
 
 </details>
 
@@ -4497,57 +3037,37 @@
 <summary><strong>Bab 2: Grafik permukaan dan kurva level</strong></summary>
 
 <details>
-<summary>A. Domain, representasi, dan intuisi geometris: Grafik permukaan dan kurva level</summary>
+<summary>A. Permukaan z=f(x,y) dan Penampang Vertikal</summary>
 
-**Brief:** Terangkan arti Domain, representasi, dan intuisi geometris: Grafik permukaan dan kurva level dan kaitannya dengan grafik permukaan dan kurva level. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan grafik fungsi dua variabel sebagai permukaan di R³, lalu potong dengan bidang x=c atau y=c untuk memperoleh kurva satu variabel. Gunakan paraboloid; minta pembaca mengaitkan bentuk penampang dengan perilaku permukaan.
 
 </details>
 
 <details>
-<summary>B. Definisi formal dan syarat keberlakuan: Grafik permukaan dan kurva level</summary>
+<summary>B. Kurva Level f(x,y)=k dan Peta Kontur</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan kurva level sebagai himpunan titik dengan keluaran sama dan hubungkan peta kontur dengan permukaan tiga dimensi. Gambar level lingkaran untuk f=x²+y²; latihan membaca perubahan kerapatan kontur tanpa menyamakan jarak kontur dengan nilai fungsi.
 
 </details>
 
 <details>
-<summary>C. Teknik analisis dan perhitungan: Grafik permukaan dan kurva level</summary>
+<summary>C. Penampang Mendatar dan Jejak pada Bidang z=k</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Iris permukaan dengan bidang horizontal z=k untuk menemukan himpunan f(x,y)=k, lalu bandingkan dengan penampang vertikal. Gunakan paraboloid dan bidang datar; minta pembaca menyatakan kurva hasil untuk beberapa nilai k termasuk kasus kosong.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan grafik atau permukaan: Grafik permukaan dan kurva level</summary>
+<summary>D. Permukaan Kuadrik: Paraboloid, Kerucut, dan Pelana</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenali bentuk dari penampang persamaan seperti z=x²+y², z=x²−y², dan z²=x²+y². Gunakan penampang sumbu dan kurva level untuk membedakannya; latihan meminta satu sketsa berlabel dan satu pemeriksaan aljabar.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Grafik permukaan dan kurva level</summary>
+<summary>E. Membaca Kemiringan dan Ketinggian dari Peta Kontur</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan nilai kontur dengan ketinggian medan serta jarak antarlevel dengan perubahan relatif, tanpa menghitung gradien formal. Berikan peta bukit dan lembah; pembaca menentukan arah naik/turun paling mungkin dan menjelaskan keterbatasan peta diskret.
 
 </details>
 
@@ -4557,57 +3077,37 @@
 <summary><strong>Bab 3: Limit dan kontinuitas multivariabel</strong></summary>
 
 <details>
-<summary>A. Domain, representasi, dan intuisi geometris: Limit dan kontinuitas multivariabel</summary>
+<summary>A. Lingkungan dan Definisi Limit dalam R²</summary>
 
-**Brief:** Terangkan arti Domain, representasi, dan intuisi geometris: Limit dan kontinuitas multivariabel dan kaitannya dengan limit dan kontinuitas multivariabel. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan (x,y)→(a,b) sebagai pendekatan dari semua arah dan nyatakan jarak Euclid √[(x−a)²+(y−b)²]. Perkenalkan definisi ε–δ tanpa pembuktian panjang; latihan menggambar lingkungan melingkar dan membedakannya dari pendekatan satu koordinat.
 
 </details>
 
 <details>
-<summary>B. Definisi formal dan syarat keberlakuan: Limit dan kontinuitas multivariabel</summary>
+<summary>B. Menggagalkan Limit dengan Dua Lintasan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Evaluasi ekspresi sepanjang y=mx, y=x², atau lintasan lain menuju titik; dua nilai limit yang berbeda membuktikan limit multivariabel tidak ada. Gunakan xy/(x²+y²) di asal; tegaskan bahwa kecocokan pada beberapa lintasan belum membuktikan limit ada.
 
 </details>
 
 <details>
-<summary>C. Teknik analisis dan perhitungan: Limit dan kontinuitas multivariabel</summary>
+<summary>C. Limit melalui Koordinat Polar dan Teorema Apit</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ganti x=r cosθ, y=r sinθ untuk menulis ekspresi sebagai fungsi r dan θ; limit nol terbukti bila besar ekspresi dibatasi oleh fungsi r yang menuju nol seragam terhadap θ. Sertakan contoh yang memerlukan pembatasan; jangan mengandalkan substitusi polar saja.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan grafik atau permukaan: Limit dan kontinuitas multivariabel</summary>
+<summary>D. Kontinuitas Fungsi Multivariabel di Titik</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan kontinuitas sebagai limit ada dan sama dengan f(a,b), dengan fungsi juga terdefinisi di titik. Gunakan polinom yang kontinu serta fungsi pecahan dengan domain berlubang; latihan memeriksa domain dan limit secara terpisah.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Limit dan kontinuitas multivariabel</summary>
+<summary>E. Contoh Ketergantungan Lintasan dan Fungsi Kontinu</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan fungsi xy/(x²+y²) yang tidak memiliki limit di asal dengan fungsi yang faktor r berpangkat cukup besar sehingga teorema apit berlaku. Minta pembaca menyatakan bukti penyangkal atau batas seragam, bukan hanya tabel lintasan.
 
 </details>
 
@@ -4617,57 +3117,37 @@
 <summary><strong>Bab 4: Turunan parsial dan interpretasi geometris</strong></summary>
 
 <details>
-<summary>A. Domain, representasi, dan intuisi geometris: Turunan parsial dan interpretasi geometris</summary>
+<summary>A. Turunan Parsial dengan Variabel Lain Tetap</summary>
 
-**Brief:** Terangkan arti Domain, representasi, dan intuisi geometris: Turunan parsial dan interpretasi geometris dan kaitannya dengan turunan parsial dan interpretasi geometris. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan f_x(a,b) dan f_y(a,b) melalui limit satu variabel dengan masukan lain tetap. Hitung turunan parsial dari polinom dan hasil kali; latihan meminta penulisan notasi ∂f/∂x serta titik evaluasi yang tidak tertukar.
 
 </details>
 
 <details>
-<summary>B. Definisi formal dan syarat keberlakuan: Turunan parsial dan interpretasi geometris</summary>
+<summary>B. Aturan Diferensiasi pada Fungsi Multivariabel</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan aturan pangkat, hasil kali, dan rantai satu variabel sambil memperlakukan variabel lain sebagai konstanta hanya untuk turunan yang sedang dihitung. Kerjakan f(x,y)=x²e^{xy}; minta pembaca menghitung f_x dan f_y secara terpisah.
 
 </details>
 
 <details>
-<summary>C. Teknik analisis dan perhitungan: Turunan parsial dan interpretasi geometris</summary>
+<summary>C. Turunan Parsial sebagai Kemiringan Penampang</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan f_x(a,b) sebagai kemiringan penampang y=b dan f_y(a,b) sebagai kemiringan penampang x=a; hubungkan dengan dua arah permukaan. Sertakan gambar permukaan; latihan membandingkan tanda turunan dengan kenaikan penampang.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan grafik atau permukaan: Turunan parsial dan interpretasi geometris</summary>
+<summary>D. Turunan Parsial Campuran dan Teorema Clairaut</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung f_xy dan f_yx dengan urutan diferensiasi yang dinyatakan; jika turunan campuran kedua kontinu di lingkungan titik, Teorema Clairaut menjamin keduanya sama. Sertakan fungsi polinomial serta nyatakan bahwa kesamaan tidak boleh diasumsikan tanpa syarat.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Turunan parsial dan interpretasi geometris</summary>
+<summary>E. Satuan dan Sensitivitas Parsial terhadap Satu Masukan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan f_x sebagai laju perubahan keluaran per satuan x ketika y tetap, dan f_y dengan peran sebaliknya. Gunakan model suhu/biaya; latihan menuliskan satuan turunan dan menjelaskan mengapa perubahan simultan perlu aturan rantai/total.
 
 </details>
 
@@ -4677,57 +3157,37 @@
 <summary><strong>Bab 5: Diferensiabilitas dan pendekatan linear</strong></summary>
 
 <details>
-<summary>A. Domain, representasi, dan intuisi geometris: Diferensiabilitas dan pendekatan linear</summary>
+<summary>A. Bidang Linear sebagai Aproksimasi di (a,b)</summary>
 
-**Brief:** Terangkan arti Domain, representasi, dan intuisi geometris: Diferensiabilitas dan pendekatan linear dan kaitannya dengan diferensiabilitas dan pendekatan linear. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bentuk L(x,y)=f(a,b)+f_x(a,b)(x−a)+f_y(a,b)(y−b) dan tafsirkan sebagai bidang tangen lokal bila f terdiferensialkan. Gunakan permukaan halus; latihan menghitung nilai perkiraan dan menggambar perpindahan dari titik dasar.
 
 </details>
 
 <details>
-<summary>B. Definisi formal dan syarat keberlakuan: Diferensiabilitas dan pendekatan linear</summary>
+<summary>B. Syarat Diferensiabilitas melalui Sisa o(||h||)</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa f terdiferensialkan bila galat setelah dikurangi bagian linear dibagi norma perpindahan menuju nol. Bedakan syarat ini dari sekadar adanya dua turunan parsial; latihan memeriksa rasio galat sepanjang semua arah secara konseptual.
 
 </details>
 
 <details>
-<summary>C. Teknik analisis dan perhitungan: Diferensiabilitas dan pendekatan linear</summary>
+<summary>C. Turunan Parsial Ada tetapi Fungsi Tidak Diferensiabel</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan f(x,y)=xy/√(x²+y²) untuk (x,y)≠(0,0), f(0,0)=0: turunan parsial di asal ada, tetapi rasio f/√(x²+y²) tidak menuju nol pada semua arah. Minta pembaca menguji definisi, bukan menyimpulkan dari sumbu.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan grafik atau permukaan: Diferensiabilitas dan pendekatan linear</summary>
+<summary>D. Uji Cukup melalui Kontinuitas Turunan Parsial</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa kontinuitas f_x dan f_y pada suatu lingkungan titik merupakan syarat cukup bagi diferensiabilitas di titik tersebut. Gunakan fungsi polinomial/eksponensial; bedakan syarat cukup dari syarat perlu dan minta pembaca memeriksa lingkungan, bukan hanya nilai di titik.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Diferensiabilitas dan pendekatan linear</summary>
+<summary>E. Galat Bidang Tangen dan Perubahan Masukan Kecil</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan Δf≈f_xΔx+f_yΔy untuk memperkirakan perubahan kecil dan bandingkan dengan nilai fungsi sebenarnya pada contoh. Jelaskan bahwa galat relatif terhadap norma perpindahan menuju nol; latihan meminta domain, satuan, dan batas lokal model.
 
 </details>
 
@@ -4737,57 +3197,37 @@
 <summary><strong>Bab 6: Aturan rantai multivariabel dan turunan implisit</strong></summary>
 
 <details>
-<summary>A. Domain, representasi, dan intuisi geometris: Aturan rantai multivariabel dan turunan implisit</summary>
+<summary>A. Aturan Rantai untuk Lintasan Parametrik</summary>
 
-**Brief:** Terangkan arti Domain, representasi, dan intuisi geometris: Aturan rantai multivariabel dan turunan implisit dan kaitannya dengan aturan rantai multivariabel dan turunan implisit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika z=f(x(t),y(t)), turunkan dz/dt=f_x dx/dt+f_y dy/dt sebagai hasil kali gradien dengan kecepatan masukan. Sertakan lintasan di permukaan; latihan memisahkan turunan parsial dari laju total.
 
 </details>
 
 <details>
-<summary>B. Definisi formal dan syarat keberlakuan: Aturan rantai multivariabel dan turunan implisit</summary>
+<summary>B. Aturan Rantai untuk Beberapa Parameter dan Jacobian</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun turunan fungsi komposit menggunakan matriks Jacobian dan aturan rantai, misalnya ∂z/∂u=f_x x_u+f_y y_u. Kerjakan perubahan dua variabel; minta pembaca melabeli ukuran matriks agar urutan perkalian tidak tertukar.
 
 </details>
 
 <details>
-<summary>C. Teknik analisis dan perhitungan: Aturan rantai multivariabel dan turunan implisit</summary>
+<summary>C. Turunan Implisit dari F(x,y,z)=0</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika F_z≠0 dan hubungan menentukan z secara lokal, turunkan z_x=−F_x/F_z serta z_y=−F_y/F_z. Gunakan bola x²+y²+z²=R² pada hemisfer atas; latihan menyatakan cabang dan syarat z≠0.
 
 </details>
 
 <details>
-<summary>D. Contoh dengan grafik atau permukaan: Aturan rantai multivariabel dan turunan implisit</summary>
+<summary>D. Turunan Total dan Perbedaan dari Turunan Parsial</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis dz=f_xdx+f_ydy sebagai perubahan linear total ketika x dan y sama-sama berubah, sedangkan f_x memegang y tetap. Gunakan suhu yang bergantung pada ruang dan waktu; minta pembaca menentukan mana masukan yang berubah.
 
 </details>
 
 <details>
-<summary>E. Interpretasi, aplikasi, dan kesalahan umum: Aturan rantai multivariabel dan turunan implisit</summary>
+<summary>E. Laju Terkait dengan Beberapa Variabel</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan kendala seperti x²+y²=z² terhadap waktu memakai aturan rantai multivariabel, lalu substitusikan keadaan sesaat dan laju yang diketahui. Sertakan satuan dan tanda; latihan meminta relasi geometri ditulis sebelum angka dimasukkan.
 
 </details>
 
@@ -4798,65 +3238,45 @@
 <details>
 <summary><strong>Buku 14: Optimisasi Multivariabel dan Integral Lipat</strong></summary>
 
-**Fokus:** Ekstrem fungsi multivariabel dan integrasi pada daerah bidang atau ruang.
+**Fokus:** Menggunakan gradien dan pengali Lagrange untuk ekstrem serta menyusun integral ganda/tiga pada wilayah yang tepat.
 
-**Prasyarat:** Buku 13.
+**Prasyarat:** Buku 13 untuk diferensiasi parsial serta Buku 6 untuk integral tentu satu variabel.
 
 <details>
 <summary><strong>Bab 1: Gradien dan turunan arah</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan formulasi masalah: Gradien dan turunan arah</summary>
+<summary>A. Gradien sebagai Vektor Turunan Parsial</summary>
 
-**Brief:** Terangkan arti Makna geometris dan formulasi masalah: Gradien dan turunan arah dan kaitannya dengan gradien dan turunan arah. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ∇f=⟨f_x,f_y⟩ (atau komponennya di R³) dan tafsirkan arahnya sebagai arah kenaikan tercepat untuk fungsi terdiferensialkan. Hitung gradien fungsi kuadrat; latihan memeriksa komponennya dengan turunan parsial.
 
 </details>
 
 <details>
-<summary>B. Syarat ekstrem atau batas integrasi: Gradien dan turunan arah</summary>
+<summary>B. Turunan Arah dan Keharusan Vektor Satuan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk vektor satuan u, gunakan D_uf=∇f·u; bila arah diberi v tak satuan, normalkan terlebih dahulu. Kerjakan dua arah pada titik yang sama; minta pembaca membedakan laju per satuan jarak dari laju sepanjang v.
 
 </details>
 
 <details>
-<summary>C. Prosedur perhitungan bertahap: Gradien dan turunan arah</summary>
+<summary>C. Arah Kenaikan Tercepat dan Laju Maksimum</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Dari ketaksamaan Cauchy–Schwarz, simpulkan turunan arah maksimum ||∇f|| tercapai searah gradien tak nol dan minimum searah berlawanan. Sertakan contoh peta ketinggian; latihan menghitung besar perubahan maksimum serta arah unitnya.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Gradien dan turunan arah</summary>
+<summary>D. Gradien Tegak Lurus Kurva Level</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Diferensiasikan f(r(t))=k untuk memperoleh ∇f·r′=0, sehingga gradien tegak lurus garis singgung kurva level saat gradien tidak nol. Gunakan elips level; minta pembaca mengecek hasil kali titik dan mengidentifikasi titik gradien nol.
 
 </details>
 
 <details>
-<summary>E. Aplikasi dan kesalahan umum: Gradien dan turunan arah</summary>
+<summary>E. Interpretasi Gradien pada Suhu dan Elevasi</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan arah gradien sebagai arah pemanasan atau kenaikan elevasi tercepat, sedangkan besar gradien menyatakan perubahan per satuan panjang. Gunakan fungsi skalar dengan satuan; latihan meminta arah satuan, besar laju, dan batas interpretasi lokal.
 
 </details>
 
@@ -4866,57 +3286,37 @@
 <summary><strong>Bab 2: Titik kritis dan uji turunan kedua</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan formulasi masalah: Titik kritis dan uji turunan kedua</summary>
+<summary>A. Titik Kritis Interior dari ∇f=0 atau Gradien Tak Ada</summary>
 
-**Brief:** Terangkan arti Makna geometris dan formulasi masalah: Titik kritis dan uji turunan kedua dan kaitannya dengan titik kritis dan uji turunan kedua. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari titik domain interior tempat kedua turunan parsial nol atau gradien tidak terdefinisi; titik batas perlu dianalisis terpisah. Gunakan fungsi polinomial dua variabel; latihan menyelesaikan sistem persamaan dan memeriksa kembali koordinat.
 
 </details>
 
 <details>
-<summary>B. Syarat ekstrem atau batas integrasi: Titik kritis dan uji turunan kedua</summary>
+<summary>B. Matriks Hessian dan Determinan D pada Dua Variabel</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk f dengan turunan parsial kedua kontinu di sekitar titik kritis, bentuk Hessian dan gunakan D=f_xx f_yy−(f_xy)². Jika D&gt;0, tanda f_xx membedakan minimum/maksimum lokal; D&lt;0 memberi titik pelana; D=0 tidak konklusif.
 
 </details>
 
 <details>
-<summary>C. Prosedur perhitungan bertahap: Titik kritis dan uji turunan kedua</summary>
+<summary>C. Mengklasifikasikan Minimum, Maksimum, dan Titik Pelana</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan perilaku fungsi sepanjang arah berbeda untuk membedakan minimum, maksimum, dan pelana; gunakan x²+y², −x²−y², dan x²−y². Latihan menghitung nilai fungsi di sekitar kandidat sebagai pemeriksaan, bukan pengganti uji.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Titik kritis dan uji turunan kedua</summary>
+<summary>D. Menyelesaikan Sistem Turunan Parsial pada Contoh</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cari seluruh solusi f_x=f_y=0, hitung f_xx,f_yy,f_xy di setiap titik, lalu terapkan tes Hessian dengan asumsi turunan kedua kontinu di sekitar titik. Gunakan polinom yang memiliki beberapa kandidat dan sajikan tabel klasifikasi.
 
 </details>
 
 <details>
-<summary>E. Aplikasi dan kesalahan umum: Titik kritis dan uji turunan kedua</summary>
+<summary>E. Ekstrem Global dan Pemeriksaan Batas Daerah</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Teorema Nilai Ekstrem menjamin ekstrem global bila f kontinu pada daerah tertutup dan terbatas; kandidat batas harus ikut diperiksa, misalnya dengan parameterisasi sisi. Berikan daerah cakram; minta pembaca membandingkan interior dan batas.
 
 </details>
 
@@ -4926,57 +3326,37 @@
 <summary><strong>Bab 3: Pengali Lagrange dan kendala</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan formulasi masalah: Pengali Lagrange dan kendala</summary>
+<summary>A. Gradien Sejajar pada Ekstrem dengan Kendala Halus</summary>
 
-**Brief:** Terangkan arti Makna geometris dan formulasi masalah: Pengali Lagrange dan kendala dan kaitannya dengan pengali lagrange dan kendala. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan geometri ∇f=λ∇g pada kendala g=c ketika ∇g≠0 dan ekstrem berada di bagian halus kendala. Gambar kurva level yang menyinggung kendala; latihan mengidentifikasi titik singular kendala yang tidak tercakup syarat.
 
 </details>
 
 <details>
-<summary>B. Syarat ekstrem atau batas integrasi: Pengali Lagrange dan kendala</summary>
+<summary>B. Sistem Pengali Lagrange untuk Satu Kendala Persamaan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun f_x=λg_x, f_y=λg_y, dan g(x,y)=c (atau bentuk gradien setara), dengan tanda λ konsisten. Kerjakan ekstrem f pada lingkaran; pembaca harus memasukkan persamaan kendala dalam sistem.
 
 </details>
 
 <details>
-<summary>C. Prosedur perhitungan bertahap: Pengali Lagrange dan kendala</summary>
+<summary>C. Memeriksa Kandidat dan Menentukan Nilai Ekstrem</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Selesaikan sistem, buang titik yang tidak memenuhi kendala, hitung f pada semua kandidat, lalu bandingkan. Untuk kendala tertutup-terbatas dan f kontinu, jelaskan keberadaan ekstrem; latihan meminta nilai optimal dan titik pencapainya.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Pengali Lagrange dan kendala</summary>
+<summary>D. Optimisasi pada Kendala Linear dan Kuadratik</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan metode pada kendala x+y=c dan elips, lalu tafsirkan λ sebagai sensitivitas nilai optimum terhadap perubahan level kendala hanya dalam kondisi reguler. Sertakan contoh numerik; minta pembaca memeriksa hasil melalui substitusi.
 
 </details>
 
 <details>
-<summary>E. Aplikasi dan kesalahan umum: Pengali Lagrange dan kendala</summary>
+<summary>E. Titik Kendala Singular dan Kegagalan Syarat Lagrange</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika ∇g=0 di titik layak atau kendala memiliki sudut/ujung, persamaan Lagrange mungkin melewatkan kandidat; uji titik tersebut langsung dan analisis batas. Berikan kendala bertitik sudut; latihan membedakan solusi sistem dari seluruh himpunan kandidat.
 
 </details>
 
@@ -4986,57 +3366,37 @@
 <summary><strong>Bab 4: Integral lipat dua</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan formulasi masalah: Integral lipat dua</summary>
+<summary>A. Integral Iterasi pada Persegi Panjang dan Teorema Fubini</summary>
 
-**Brief:** Terangkan arti Makna geometris dan formulasi masalah: Integral lipat dua dan kaitannya dengan integral lipat dua. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi kontinu pada persegi panjang, jelaskan kesetaraan integral ganda dengan integral berulang pada urutan dx dy atau dy dx. Hitung fungsi sederhana; latihan memberi label batas luar/dalam dan satuan luas.
 
 </details>
 
 <details>
-<summary>B. Syarat ekstrem atau batas integrasi: Integral lipat dua</summary>
+<summary>B. Wilayah Tipe I dan Tipe II sebagai Batas Berubah</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan wilayah tipe I dengan a≤x≤b, g₁(x)≤y≤g₂(x), dan tipe II dengan batas y tetap serta x kiri/kanan sebagai fungsi y. Gambar satu wilayah; minta pembaca menurunkan batas dari irisan.
 
 </details>
 
 <details>
-<summary>C. Prosedur perhitungan bertahap: Integral lipat dua</summary>
+<summary>C. Volume di Bawah Permukaan dan Massa Lamina</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan ∬_R f dA sebagai volume bertanda bila f≥0, atau massa bila f rapat areal; untuk f dapat negatif, bedakan integral bersih dari volume geometris. Sertakan sketsa permukaan dan cek satuan keluaran.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Integral lipat dua</summary>
+<summary>D. Mengubah Urutan Integrasi dengan Membalik Sketsa</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Mulai dari batas iterasi yang diberikan, gambar proyeksi wilayah, tentukan batas dalam/luar pada arah sebaliknya, dan pecah wilayah jika satu deskripsi tidak cukup. Latihan memakai daerah yang memerlukan dua integral; minta pemeriksaan titik uji.
 
 </details>
 
 <details>
-<summary>E. Aplikasi dan kesalahan umum: Integral lipat dua</summary>
+<summary>E. Integral pada Wilayah Tak Beraturan dengan Fungsi Kontinu</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun ∬_R f(x,y)dA sebagai integral berulang pada wilayah terbatas yang dapat diiris dan integran kontinu; jelaskan bahwa pilihan urutan memengaruhi kemudahan, bukan nilai. Gunakan daerah di antara parabola dan garis; bandingkan dua setup.
 
 </details>
 
@@ -5046,57 +3406,37 @@
 <summary><strong>Bab 5: Integral lipat tiga dan perubahan urutan integrasi</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan formulasi masalah: Integral lipat tiga dan perubahan urutan integrasi</summary>
+<summary>A. Integral Iterasi pada Kotak Tiga Dimensi</summary>
 
-**Brief:** Terangkan arti Makna geometris dan formulasi masalah: Integral lipat tiga dan perubahan urutan integrasi dan kaitannya dengan integral lipat tiga dan perubahan urutan integrasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ∭_B f dV pada kotak dan tulis integral berulang dalam enam urutan koordinat saat Fubini berlaku untuk f kontinu. Hitung f=1 untuk memperoleh volume; latihan memeriksa dimensi serta urutan batas.
 
 </details>
 
 <details>
-<summary>B. Syarat ekstrem atau batas integrasi: Integral lipat tiga dan perubahan urutan integrasi</summary>
+<summary>B. Wilayah Ruang dengan Proyeksi dan Batas Atas-Bawah</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan wilayah sebagai alas D di bidang xy dengan u(x,y)≤z≤v(x,y), lalu tulis integral dz dy dx atau dz dx dy. Gunakan paraboloid dan bidang; pembaca harus menggambar proyeksi sebelum memasang batas.
 
 </details>
 
 <details>
-<summary>C. Prosedur perhitungan bertahap: Integral lipat tiga dan perubahan urutan integrasi</summary>
+<summary>C. Memutar Urutan Integrasi melalui Penampang Ruang</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ubah arah irisan dengan menulis ulang proyeksi volume, pertahankan batas yang mengurung wilayah sama, dan pecah bila penampang berubah bentuk. Sertakan daerah sederhana di antara bidang; minta pembaca menguji titik interior pada setiap deskripsi.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Integral lipat tiga dan perubahan urutan integrasi</summary>
+<summary>D. Massa dan Momen dalam Benda dengan Kerapatan Ruang</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk kerapatan δ(x,y,z)≥0, gunakan M=∭_Eδ dV dan momen koordinat, misalnya M_xy=∭_E zδ dV untuk koordinat z pusat massa. Kerjakan benda sederhana; latihan mencatat satuan massa dan simetri.
 
 </details>
 
 <details>
-<summary>E. Aplikasi dan kesalahan umum: Integral lipat tiga dan perubahan urutan integrasi</summary>
+<summary>E. Syarat Fubini dan Pemeriksaan Batas Volume</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan kontinuitas pada wilayah terbatas sebagai syarat cukup untuk menukar urutan, lalu jelaskan bahwa integral berulang tidak boleh dipertukarkan tanpa keterpaduan yang memadai. Sertakan setup yang salah satu batasnya terbalik; pembaca memeriksa inklusi wilayah.
 
 </details>
 
@@ -5106,57 +3446,37 @@
 <summary><strong>Bab 6: Koordinat polar, silinder, dan bola untuk integrasi</strong></summary>
 
 <details>
-<summary>A. Makna geometris dan formulasi masalah: Koordinat polar, silinder, dan bola untuk integrasi</summary>
+<summary>A. Jacobian dan Skala Luas pada Perubahan Koordinat</summary>
 
-**Brief:** Terangkan arti Makna geometris dan formulasi masalah: Koordinat polar, silinder, dan bola untuk integrasi dan kaitannya dengan koordinat polar, silinder, dan bola untuk integrasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa perubahan variabel mengalikan elemen luas dengan |det J|, dengan pemetaan terdiferensialkan dan satu-ke-satu pada interior wilayah yang dipakai. Turunkan faktor r untuk polar; latihan membandingkan luas sektor dengan dx dy.
 
 </details>
 
 <details>
-<summary>B. Syarat ekstrem atau batas integrasi: Koordinat polar, silinder, dan bola untuk integrasi</summary>
+<summary>B. Koordinat Polar dan Elemen Luas r dr dθ</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan x=r cosθ, y=r sinθ dan dA=r dr dθ; petakan batas lingkaran/sektor ke rentang r,θ. Berikan integral pada cakram; minta pembaca menetapkan rentang sudut tepat sekali dan tidak melupakan faktor r.
 
 </details>
 
 <details>
-<summary>C. Prosedur perhitungan bertahap: Koordinat polar, silinder, dan bola untuk integrasi</summary>
+<summary>C. Koordinat Silinder dan Elemen Volume r dz dr dθ</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Perluas polar dengan z tetap, sehingga dV=r dz dr dθ; gunakan untuk tabung dan benda berputar terhadap sumbu z. Latihan menggambar proyeksi xy dan menyusun tiga batas dari bawah ke atas.
 
 </details>
 
 <details>
-<summary>D. Contoh pemilihan metode dan verifikasi: Koordinat polar, silinder, dan bola untuk integrasi</summary>
+<summary>D. Koordinat Bola dan Faktor ρ² sin φ</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tetapkan konvensi ρ≥0, θ sudut azimut di bidang xy, dan φ sudut dari sumbu z positif; gunakan dV=ρ²sinφ dρ dφ dθ. Tulis batas bola/kerucut; latihan memeriksa faktor Jacobian dan konvensi sudut.
 
 </details>
 
 <details>
-<summary>E. Aplikasi dan kesalahan umum: Koordinat polar, silinder, dan bola untuk integrasi</summary>
+<summary>E. Memilih Koordinat dari Simetri Wilayah dan Integran</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan Kartesius, polar/silinder, dan bola untuk wilayah serta fungsi yang simetris; pemilihan koordinat harus menyederhanakan batas atau integran, bukan sekadar mengganti simbol. Sertakan satu integral dalam dua sistem dan minta pembaca menilai perubahan bebannya.
 
 </details>
 
@@ -5167,65 +3487,45 @@
 <details>
 <summary><strong>Buku 15: Integral Garis, Integral Permukaan, dan Teorema Integral</strong></summary>
 
-**Fokus:** Integrasi pada kurva dan permukaan serta hubungan lokal-global pada medan vektor.
+**Fokus:** Mengintegralkan medan skalar/vektor pada kurva dan permukaan serta menerapkan teorema Green, Stokes, dan Divergensi dengan orientasi yang benar.
 
-**Prasyarat:** Buku 12 dan Buku 13.
+**Prasyarat:** Buku 12 untuk vektor dan kurva ruang, Buku 13 untuk turunan parsial, serta Buku 14 untuk integral lipat dan Jacobian.
 
 <details>
 <summary><strong>Bab 1: Medan vektor, divergensi, dan curl</strong></summary>
 
 <details>
-<summary>A. Definisi dan interpretasi geometris: Medan vektor, divergensi, dan curl</summary>
+<summary>A. Komponen Medan Vektor dan Domain Diferensiabel</summary>
 
-**Brief:** Terangkan arti Definisi dan interpretasi geometris: Medan vektor, divergensi, dan curl dan kaitannya dengan medan vektor, divergensi, dan curl. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan F(x,y,z)=⟨P,Q,R⟩ pada domainnya dan pastikan komponen mempunyai turunan parsial yang diperlukan sebelum operator diferensial digunakan. Berikan medan polinomial dan medan dengan singularitas; latihan menandai domain terlebih dahulu.
 
 </details>
 
 <details>
-<summary>B. Operasi, orientasi, dan syarat: Medan vektor, divergensi, dan curl</summary>
+<summary>B. Divergensi sebagai Ukuran Sumber Lokal</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan div F=∇·F=P_x+Q_y+R_z sebagai skalar yang mengukur kecenderungan fluks keluar lokal. Hitung pada medan radial dan medan konstan; minta pembaca membedakan nilai positif/negatif dari fluks total suatu permukaan.
 
 </details>
 
 <details>
-<summary>C. Formulasi integral atau teorema terkait: Medan vektor, divergensi, dan curl</summary>
+<summary>C. Curl sebagai Ukuran Rotasi Lokal</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan curl F=∇×F dengan komponen turunan silang dan tafsirkan arah memakai kaidah tangan kanan. Hitung medan rotasi planar dan medan gradien sederhana; latihan memeriksa tanda komponen z pada bidang.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Medan vektor, divergensi, dan curl</summary>
+<summary>D. Perhitungan Divergensi dan Curl dari Medan Polinomial</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terapkan operator komponen demi komponen pada F=⟨xy,z²,xz⟩ dan satu contoh medan lain, tulis hasil beserta variabel bebasnya. Minta pembaca melakukan pemeriksaan turunan parsial secara terpisah agar susunan determinan curl tidak membalik tanda.
 
 </details>
 
 <details>
-<summary>E. Pemilihan teorema, aplikasi, dan kesalahan umum: Medan vektor, divergensi, dan curl</summary>
+<summary>E. Makna Lokal Berbeda dari Integral Global</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan div/curl yang dihitung di satu titik dengan fluks atau sirkulasi yang diintegralkan sepanjang permukaan/kurva. Gunakan dua medan dengan nilai lokal serupa tetapi domain berbeda; pembaca harus menjelaskan mengapa informasi lokal saja belum memberi integral total.
 
 </details>
 
@@ -5235,57 +3535,37 @@
 <summary><strong>Bab 2: Integral garis skalar dan vektor</strong></summary>
 
 <details>
-<summary>A. Definisi dan interpretasi geometris: Integral garis skalar dan vektor</summary>
+<summary>A. Integral Skalar Sepanjang Kurva dan Elemen ds</summary>
 
-**Brief:** Terangkan arti Definisi dan interpretasi geometris: Integral garis skalar dan vektor dan kaitannya dengan integral garis skalar dan vektor. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk kurva C:r(t), gunakan ∫_C f ds=∫ₐᵇf(r(t))|r′(t)|dt; nilai tidak bergantung pada arah parameter. Kerjakan massa kawat dengan rapat linear; latihan memeriksa bahwa ds selalu nonnegatif.
 
 </details>
 
 <details>
-<summary>B. Operasi, orientasi, dan syarat: Integral garis skalar dan vektor</summary>
+<summary>B. Integral Vektor F·dr dan Parameterisasi Kurva</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis ∫_C F·dr=∫ₐᵇF(r(t))·r′(t)dt untuk kurva mulus per ruas dan tunjukkan ketergantungan pada orientasi. Sertakan lintasan garis dan seperempat lingkaran; minta pembaca menyatakan titik awal/akhir serta vektor tangen.
 
 </details>
 
 <details>
-<summary>C. Formulasi integral atau teorema terkait: Integral garis skalar dan vektor</summary>
+<summary>C. Kerja, Sirkulasi, dan Satuan Integral Vektor</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan integral vektor sebagai kerja gaya sepanjang perpindahan atau sirkulasi medan, dengan tanda ditentukan oleh hasil kali titik. Gunakan gaya konstan dan lintasan sederhana; latihan membandingkan arah gerak searah/berlawanan gaya serta memeriksa satuan.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Integral garis skalar dan vektor</summary>
+<summary>D. Reparameterisasi dan Kurva yang Terdiri atas Beberapa Ruas</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan integral garis tidak berubah di bawah reparameterisasi yang mulus dan monoton jika orientasi dipertahankan; membalik arah mengubah tanda integral vektor tetapi tidak integral skalar. Kerjakan kurva bersegmen dan minta tiap ruas dijumlahkan dengan ujung yang cocok.
 
 </details>
 
 <details>
-<summary>E. Pemilihan teorema, aplikasi, dan kesalahan umum: Integral garis skalar dan vektor</summary>
+<summary>E. Membalik Orientasi dan Membedakan Dua Jenis Integral</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan ∫_C f ds dengan ∫_C F·dr pada kurva yang sama, lalu hitung integral vektor pada C terbalik. Sertakan contoh dengan hasil skalar positif tetapi kerja negatif; pembaca harus menunjukkan besaran yang berubah dan yang tetap.
 
 </details>
 
@@ -5295,57 +3575,37 @@
 <summary><strong>Bab 3: Teorema Dasar Kalkulus untuk integral garis</strong></summary>
 
 <details>
-<summary>A. Definisi dan interpretasi geometris: Teorema Dasar Kalkulus untuk integral garis</summary>
+<summary>A. Medan Konservatif dan Fungsi Potensial</summary>
 
-**Brief:** Terangkan arti Definisi dan interpretasi geometris: Teorema Dasar Kalkulus untuk integral garis dan kaitannya dengan teorema dasar kalkulus untuk integral garis. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan medan konservatif sebagai F=∇φ pada domain dan φ sebagai fungsi potensial; hubungkan komponen F dengan turunan parsial φ. Kerjakan medan gradien polinomial; latihan memeriksa semua komponen, bukan hanya satu.
 
 </details>
 
 <details>
-<summary>B. Operasi, orientasi, dan syarat: Teorema Dasar Kalkulus untuk integral garis</summary>
+<summary>B. Evaluasi Integral Garis melalui Nilai Potensial</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika F=∇φ pada wilayah lintasan, gunakan ∫_C F·dr=φ(B)−φ(A) untuk kurva mulus per ruas dari A ke B. Sertakan lintasan dengan dua bentuk berbeda; minta pembaca memastikan kedua ujung sama sebelum mengabaikan lintasan.
 
 </details>
 
 <details>
-<summary>C. Formulasi integral atau teorema terkait: Teorema Dasar Kalkulus untuk integral garis</summary>
+<summary>C. Kesetaraan Konservatif, Bebas Lintasan, dan Sirkulasi Tertutup</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada domain terbuka terhubung dengan medan kontinu, jelaskan hubungan keberadaan potensial, bebas lintasan, dan integral nol pada setiap kurva tertutup. Latihan membuktikan satu implikasi; jangan menganggap curl nol cukup pada domain berlubang.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Teorema Dasar Kalkulus untuk integral garis</summary>
+<summary>D. Menemukan Potensial dengan Mencocokkan Turunan Parsial</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Integralkan komponen pertama terhadap x, tambahkan fungsi “konstanta” yang masih bergantung pada variabel lain, lalu cocokkan komponen berikutnya. Gunakan medan konservatif di R²; minta pembaca memeriksa syarat domain dan mendiferensiasi potensial akhir.
 
 </details>
 
 <details>
-<summary>E. Pemilihan teorema, aplikasi, dan kesalahan umum: Teorema Dasar Kalkulus untuk integral garis</summary>
+<summary>E. Curl Nol pada Domain Berlubang: Contoh Penyangkal</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis F=⟨−y/(x²+y²),x/(x²+y²)⟩ pada R² tanpa asal: curl-nya nol tetapi sirkulasi pada lingkaran satuan adalah 2π. Gunakan contoh untuk menunjukkan pentingnya domain; latihan menghitung integral langsung dan menyebut singularitas.
 
 </details>
 
@@ -5355,57 +3615,37 @@
 <summary><strong>Bab 4: Integral permukaan dan fluks</strong></summary>
 
 <details>
-<summary>A. Definisi dan interpretasi geometris: Integral permukaan dan fluks</summary>
+<summary>A. Parameterisasi Permukaan dan Vektor Normal</summary>
 
-**Brief:** Terangkan arti Definisi dan interpretasi geometris: Integral permukaan dan fluks dan kaitannya dengan integral permukaan dan fluks. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk r(u,v), bentuk r_u×r_v sebagai normal berorientasi dan dS=|r_u×r_v|du dv pada permukaan regular (r_u×r_v≠0). Gunakan bidang miring; latihan menentukan domain parameter dan memeriksa normal tidak nol.
 
 </details>
 
 <details>
-<summary>B. Operasi, orientasi, dan syarat: Integral permukaan dan fluks</summary>
+<summary>B. Integral Skalar Permukaan f dS</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ∬_S f dS=∬_D f(r(u,v))|r_u×r_v|du dv; untuk f=1 hasilnya luas permukaan. Sertakan satu permukaan paraboloid terbatas; pembaca menetapkan domain D dan faktor luas dengan benar.
 
 </details>
 
 <details>
-<summary>C. Formulasi integral atau teorema terkait: Integral permukaan dan fluks</summary>
+<summary>C. Fluks F·n dS dan Pilihan Orientasi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung fluks sebagai ∬_D F(r(u,v))·(r_u×r_v)du dv, dengan tanda mengikuti orientasi normal; membalik normal membalik fluks. Kerjakan bidang datar dengan normal ke atas dan ke bawah; latihan memeriksa tanda secara geometris.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Integral permukaan dan fluks</summary>
+<summary>D. Permukaan Grafik z=g(x,y) dan Normal ke Atas</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk z=g(x,y), gunakan dS=√(1+g_x²+g_y²)dxdy dan elemen vektor normal ke atas n dS=⟨−g_x,−g_y,1⟩dxdy. Susun fluks serta luas permukaan; minta pembaca membedakan dS dari elemen proyeksi dxdy.
 
 </details>
 
 <details>
-<summary>E. Pemilihan teorema, aplikasi, dan kesalahan umum: Integral permukaan dan fluks</summary>
+<summary>E. Permukaan Tertutup, Normal Keluar, dan Fluks Bertanda</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk permukaan tertutup, nyatakan orientasi positif sebagai normal keluar dan jelaskan bagaimana parameterisasi tiap keping harus konsisten. Gunakan kubus; latihan menguji tanda fluks pada satu sisi dan mencatat kontribusi semua sisi.
 
 </details>
 
@@ -5415,57 +3655,37 @@
 <summary><strong>Bab 5: Teorema Green dan Stokes</strong></summary>
 
 <details>
-<summary>A. Definisi dan interpretasi geometris: Teorema Green dan Stokes</summary>
+<summary>A. Teorema Green untuk Sirkulasi pada Daerah Bidang</summary>
 
-**Brief:** Terangkan arti Definisi dan interpretasi geometris: Teorema Green dan Stokes dan kaitannya dengan teorema green dan stokes. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk C sederhana tertutup berorientasi positif berlawanan arah jarum jam yang membatasi D, nyatakan ∮_C P dx+Q dy=∬_D(Q_x−P_y)dA dengan turunan parsial kontinu di lingkungan yang sesuai. Kerjakan contoh ketika integral ganda lebih mudah.
 
 </details>
 
 <details>
-<summary>B. Operasi, orientasi, dan syarat: Teorema Green dan Stokes</summary>
+<summary>B. Bentuk Fluks Teorema Green dan Normal Keluar</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bentuk fluks ∮_C P dy−Q dx=∬_D(P_x+Q_y)dA untuk batas positif, sehingga sisi kiri adalah fluks keluar medan ⟨P,Q⟩. Gunakan medan radial; minta pembaca membedakan bentuk sirkulasi dari bentuk fluks.
 
 </details>
 
 <details>
-<summary>C. Formulasi integral atau teorema terkait: Teorema Green dan Stokes</summary>
+<summary>C. Teorema Stokes dan Orientasi Batas Permukaan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan ∮_{∂S}F·dr=∬_S(curl F)·n dS untuk permukaan berorientasi mulus per ruas dan medan C¹ di lingkungan permukaan. Terapkan kaidah tangan kanan pada batas; latihan membalik orientasi dan memprediksi perubahan tanda.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Teorema Green dan Stokes</summary>
+<summary>D. Batas, Normal, dan Syarat Regularitas Green-Stokes</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa orientasi kurva batas harus konsisten dengan normal permukaan dan bahwa medan/daerah perlu memenuhi syarat regularitas teorema. Sertakan permukaan belahan bola dan batas lingkarannya; pembaca menentukan arah positif sebelum memilih integral.
 
 </details>
 
 <details>
-<summary>E. Pemilihan teorema, aplikasi, dan kesalahan umum: Teorema Green dan Stokes</summary>
+<summary>E. Memilih Integral Langsung atau Teorema Green/Stokes</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan perhitungan sirkulasi langsung dengan integral curl pada permukaan yang lebih sederhana, termasuk pilihan permukaan lain dengan batas sama. Minta pembaca memeriksa orientasi dan singularitas medan sebelum memakai teorema; hasil harus konsisten pada kedua cara.
 
 </details>
 
@@ -5475,57 +3695,37 @@
 <summary><strong>Bab 6: Teorema Divergensi dan pemilihan teorema</strong></summary>
 
 <details>
-<summary>A. Definisi dan interpretasi geometris: Teorema Divergensi dan pemilihan teorema</summary>
+<summary>A. Teorema Divergensi untuk Fluks Permukaan Tertutup</summary>
 
-**Brief:** Terangkan arti Definisi dan interpretasi geometris: Teorema Divergensi dan pemilihan teorema dan kaitannya dengan teorema divergensi dan pemilihan teorema. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk volume terbatas E dengan batas tertutup yang mulus per ruas dan berorientasi keluar dan F C¹ di lingkungan E, nyatakan ∬_{∂E}F·n dS=∭_E div F dV. Kerjakan bola atau kotak; minta pembaca memeriksa bahwa permukaan benar-benar tertutup.
 
 </details>
 
 <details>
-<summary>B. Operasi, orientasi, dan syarat: Teorema Divergensi dan pemilihan teorema</summary>
+<summary>B. Orientasi Keluar dan Singularitas di Dalam Volume</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan pengaruh normal ke luar pada tanda fluks dan larangan memakai teorema bila medan singular di volume/batas. Gunakan medan radial yang singular di asal; latihan membandingkan fluks langsung dan integral divergensi hanya setelah syarat diperiksa.
 
 </details>
 
 <details>
-<summary>C. Formulasi integral atau teorema terkait: Teorema Divergensi dan pemilihan teorema</summary>
+<summary>C. Mengganti Fluks Rumit dengan Integral Divergensi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pilih Teorema Divergensi saat div F sederhana dan permukaan menutup volume dengan geometri mudah; tetapkan batas volume sebelum mengintegralkan. Sertakan medan polinomial pada bola; pembaca membandingkan jumlah perhitungan dengan integral permukaan langsung.
 
 </details>
 
 <details>
-<summary>D. Contoh perhitungan terpandu: Teorema Divergensi dan pemilihan teorema</summary>
+<summary>D. Peta Pemilihan Green, Stokes, atau Divergensi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Cocokkan sirkulasi bidang dengan Green, sirkulasi batas permukaan dengan Stokes, dan fluks permukaan tertutup dengan Divergensi. Sajikan tiga tugas campuran; minta pembaca menyebut objek batas, integral target, orientasi, serta syarat sebelum memilih teorema.
 
 </details>
 
 <details>
-<summary>E. Pemilihan teorema, aplikasi, dan kesalahan umum: Teorema Divergensi dan pemilihan teorema</summary>
+<summary>E. Memeriksa Hasil Teorema dengan Orientasi dan Satuan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Validasi hasil melalui normal, arah batas, dimensi fisik, dan perhitungan langsung pada satu kasus kecil. Sertakan solusi yang salah tanda akibat normal masuk; latihan meminta lokasi kesalahan, bukan hanya nilai yang benar.
 
 </details>
 
@@ -5536,65 +3736,45 @@
 <details>
 <summary><strong>Buku 16: Persamaan Diferensial untuk Pembaca Calculus</strong></summary>
 
-**Fokus:** Pengantar persamaan diferensial biasa, solusi, dan pemodelan.
+**Fokus:** Memodelkan perubahan dengan persamaan diferensial biasa, menyelesaikan bentuk dasar, dan menafsirkan perilaku solusi.
 
-**Prasyarat:** Buku 4, Buku 6, dan pemahaman fungsi eksponensial.
+**Prasyarat:** Buku 4 untuk turunan, Buku 6 untuk antiturunan, serta fungsi eksponensial/logaritma dari Buku 1 dan 4.
 
 <details>
 <summary><strong>Bab 1: Model diferensial, orde, dan kondisi awal</strong></summary>
 
 <details>
-<summary>A. Model, asumsi, dan kondisi awal: Model diferensial, orde, dan kondisi awal</summary>
+<summary>A. Orde, Variabel Bebas, dan Bentuk Persamaan Diferensial</summary>
 
-**Brief:** Terangkan arti Model, asumsi, dan kondisi awal: Model diferensial, orde, dan kondisi awal dan kaitannya dengan model diferensial, orde, dan kondisi awal. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan ODE sebagai hubungan antara variabel bebas, fungsi tak diketahui, dan turunannya; ordonya adalah turunan tertinggi yang muncul. Klasifikasikan persamaan linear/nonlinear dan orde satu/dua; latihan meminta semua variabel serta domain dinyatakan.
 
 </details>
 
 <details>
-<summary>B. Bentuk standar dan metode penyelesaian: Model diferensial, orde, dan kondisi awal</summary>
+<summary>B. Solusi Umum, Solusi Khusus, dan Masalah Nilai Awal</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan keluarga solusi yang memuat konstanta dari solusi khusus setelah kondisi y(t₀)=y₀ diterapkan; untuk orde dua diperlukan dua kondisi awal. Sertakan substitusi ke persamaan; latihan memastikan jumlah data awal sesuai orde.
 
 </details>
 
 <details>
-<summary>C. Langkah analitik dan pemeriksaan solusi: Model diferensial, orde, dan kondisi awal</summary>
+<summary>C. Memverifikasi Solusi dan Interval Keberlakuan</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Uji kandidat dengan substitusi ke ODE dan kondisi awal, lalu nyatakan interval tempat fungsi serta koefisien terdefinisi. Kenalkan bahwa kontinuitas f dan kondisi Lipschitz lokal terhadap y pada y′=f(t,y) cukup untuk keberadaan dan keunikan lokal; jangan klaim tanpa hipotesis.
 
 </details>
 
 <details>
-<summary>D. Contoh aplikasi dengan interpretasi: Model diferensial, orde, dan kondisi awal</summary>
+<summary>D. Mengubah Hukum Perubahan menjadi Model ODE</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Terjemahkan kalimat “laju sebanding dengan jumlah”, “percepatan bergantung pada posisi”, atau “pendinginan sebanding dengan selisih suhu” menjadi ODE dengan parameter dan kondisi awal. Minta pembaca menyatakan satuan dan asumsi sebelum menyelesaikan.
 
 </details>
 
 <details>
-<summary>E. Perilaku solusi, batas model, dan kesalahan umum: Model diferensial, orde, dan kondisi awal</summary>
+<summary>E. Keseimbangan, Kondisi Awal, dan Batas Model</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenalkan solusi kesetimbangan sebagai solusi konstan dan bedakan prediksi matematis dari realitas model. Gunakan model populasi sederhana; latihan menjelaskan kondisi awal, rentang waktu masuk akal, serta faktor yang diabaikan.
 
 </details>
 
@@ -5604,57 +3784,37 @@
 <summary><strong>Bab 2: Persamaan separabel</strong></summary>
 
 <details>
-<summary>A. Model, asumsi, dan kondisi awal: Persamaan separabel</summary>
+<summary>A. Mengenali Bentuk y′=g(t)h(y) dan Solusi Kesetimbangan</summary>
 
-**Brief:** Terangkan arti Model, asumsi, dan kondisi awal: Persamaan separabel dan kaitannya dengan persamaan separabel. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Identifikasi ODE yang dapat ditulis y′=g(t)h(y), dan cari lebih dahulu akar h(y)=0 sebagai kandidat solusi konstan. Sertakan bentuk yang tidak dapat dipisahkan; latihan meminta klasifikasi beserta alasan aljabarnya.
 
 </details>
 
 <details>
-<summary>B. Bentuk standar dan metode penyelesaian: Persamaan separabel</summary>
+<summary>B. Memisahkan Variabel dan Mengintegralkan Kedua Sisi</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk h(y)≠0, tulis dy/h(y)=g(t)dt, integralkan kedua sisi, dan pertahankan konstanta integrasi. Kerjakan contoh dengan solusi eksplisit serta satu yang implisit; verifikasi dengan substitusi ke ODE.
 
 </details>
 
 <details>
-<summary>C. Langkah analitik dan pemeriksaan solusi: Persamaan separabel</summary>
+<summary>C. Menyelesaikan Kondisi Awal dan Menentukan Domain Solusi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan nilai y(t₀)=y₀ untuk menentukan konstanta setelah integrasi, lalu tentukan interval maksimum yang tidak melintasi singularitas atau batas logaritma/akar. Latihan membandingkan solusi eksplisit dengan persamaan implisit dan menyebut domainnya.
 
 </details>
 
 <details>
-<summary>D. Contoh aplikasi dengan interpretasi: Persamaan separabel</summary>
+<summary>D. Solusi yang Hilang saat Membagi dengan h(y)</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tegaskan bahwa membagi dengan h(y) dapat menghapus solusi kesetimbangan h(y)=0; substitusikan setiap akar h langsung ke ODE sebelum pemisahan. Gunakan persamaan logistik; latihan membandingkan semua solusi konstan dengan keluarga nonkonstan.
 
 </details>
 
 <details>
-<summary>E. Perilaku solusi, batas model, dan kesalahan umum: Persamaan separabel</summary>
+<summary>E. Pertumbuhan dan Peluruhan Eksponensial dari ODE Separabel</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Selesaikan y′=ky untuk k konstan hingga y=y₀e^{k(t−t₀)}, lalu tafsirkan tanda k dan waktu paruh untuk k&lt;0. Nyatakan asumsi laju relatif tetap; latihan memeriksa kondisi awal serta satuan k.
 
 </details>
 
@@ -5664,57 +3824,37 @@
 <summary><strong>Bab 3: Persamaan linear orde satu</strong></summary>
 
 <details>
-<summary>A. Model, asumsi, dan kondisi awal: Persamaan linear orde satu</summary>
+<summary>A. Bentuk Standar y′+p(t)y=q(t)</summary>
 
-**Brief:** Terangkan arti Model, asumsi, dan kondisi awal: Persamaan linear orde satu dan kaitannya dengan persamaan linear orde satu. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Kenali persamaan linear orde satu setelah membagi koefisien y′ yang tidak nol dan pastikan p,q kontinu pada interval kerja. Bedakan dari persamaan separabel/nonlinear; latihan menata ulang beberapa ODE dan menunjukkan koefisiennya.
 
 </details>
 
 <details>
-<summary>B. Bentuk standar dan metode penyelesaian: Persamaan linear orde satu</summary>
+<summary>B. Faktor Integrasi μ(t)=e^{∫p(t)dt}</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan bahwa μ′=pμ membuat μy′+μpy=(μy)′, sehingga (μy)′=μq. Kerjakan contoh dengan p konstan dan p(t) sederhana; pembaca harus menghitung faktor integrasi sebelum mengalikan persamaan.
 
 </details>
 
 <details>
-<summary>C. Langkah analitik dan pemeriksaan solusi: Persamaan linear orde satu</summary>
+<summary>C. Menyelesaikan Masalah Nilai Awal dengan Faktor Integrasi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Integralkan (μy)′=μq, bagi dengan μ, lalu gunakan y(t₀)=y₀ untuk menentukan konstanta. Sertakan q(t) tak nol; latihan memverifikasi hasil pada bentuk standar dan kondisi awal.
 
 </details>
 
 <details>
-<summary>D. Contoh aplikasi dengan interpretasi: Persamaan linear orde satu</summary>
+<summary>D. Solusi Homogen, Respons Paksa, dan Keseimbangan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pisahkan solusi persamaan homogen y′+py=0 dari respons terhadap q(t), lalu tunjukkan bagaimana suku paksa mengubah keadaan jangka panjang. Gunakan model pencampuran/pendinginan; minta interpretasi parameter dan batas sistem.
 
 </details>
 
 <details>
-<summary>E. Perilaku solusi, batas model, dan kesalahan umum: Persamaan linear orde satu</summary>
+<summary>E. Interval Koefisien dan Pemeriksaan Solusi Linear</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan solusi pada interval tempat p,q kontinu dan μ tidak nol; jangan melanjutkan melalui titik singular koefisien tanpa analisis. Berikan p(t)=1/t sebagai contoh; latihan memeriksa domain solusi serta kecocokan kondisi awal.
 
 </details>
 
@@ -5724,57 +3864,37 @@
 <summary><strong>Bab 4: Persamaan linear orde dua dasar</strong></summary>
 
 <details>
-<summary>A. Model, asumsi, dan kondisi awal: Persamaan linear orde dua dasar</summary>
+<summary>A. Bentuk Linear Orde Dua dan Prinsip Superposisi</summary>
 
-**Brief:** Terangkan arti Model, asumsi, dan kondisi awal: Persamaan linear orde dua dasar dan kaitannya dengan persamaan linear orde dua dasar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis a(t)y″+b(t)y′+c(t)y=g(t) dengan a(t)≠0 pada interval; untuk persamaan homogen linear, kombinasi linear solusi juga solusi. Berikan dua solusi independen sederhana dan minta pembaca memeriksa substitusi.
 
 </details>
 
 <details>
-<summary>B. Bentuk standar dan metode penyelesaian: Persamaan linear orde dua dasar</summary>
+<summary>B. Persamaan Karakteristik dengan Akar Real Berbeda</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk koefisien konstan ay″+by′+cy=0, bentuk ar²+br+c=0; akar real berbeda r₁,r₂ memberi y=C₁e^{r₁t}+C₂e^{r₂t}. Sertakan contoh dan latihan menentukan perilaku dari tanda akar.
 
 </details>
 
 <details>
-<summary>C. Langkah analitik dan pemeriksaan solusi: Persamaan linear orde dua dasar</summary>
+<summary>C. Akar Karakteristik Berulang atau Kompleks</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk akar berulang r, gunakan (C₁+C₂t)e^{rt}; untuk α±βi, gunakan e^{αt}(C₁cos βt+C₂sin βt). Turunkan dari persamaan karakteristik; latihan mencocokkan bentuk solusi dengan diskriminan.
 
 </details>
 
 <details>
-<summary>D. Contoh aplikasi dengan interpretasi: Persamaan linear orde dua dasar</summary>
+<summary>D. Solusi Tak Homogen dengan Koefisien Tak Tentu</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk gaya paksa berupa polinom, eksponensial, atau sinus-kosinus, pilih tebakan yp sejenis; bila bertumpang tindih dengan solusi homogen, kalikan dengan t^s hingga tebakan bebas dari bagian yang sudah ada, sesuai multiplisitas akar. Nyatakan cakupan metode; latihan substitusi balik untuk menentukan koefisien.
 
 </details>
 
 <details>
-<summary>E. Perilaku solusi, batas model, dan kesalahan umum: Persamaan linear orde dua dasar</summary>
+<summary>E. Dua Kondisi Awal dan Osilasi Harmonik Sederhana</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tentukan C₁,C₂ dari y(t₀) dan y′(t₀) pada model m y″+k y=0 dengan m,k&gt;0; jelaskan frekuensi alami √(k/m). Latihan memeriksa posisi/kecepatan awal serta satuan parameter.
 
 </details>
 
@@ -5784,57 +3904,37 @@
 <summary><strong>Bab 5: Sistem sederhana dan medan arah</strong></summary>
 
 <details>
-<summary>A. Model, asumsi, dan kondisi awal: Sistem sederhana dan medan arah</summary>
+<summary>A. Sistem ODE sebagai Persamaan Vektor Orde Satu</summary>
 
-**Brief:** Terangkan arti Model, asumsi, dan kondisi awal: Sistem sederhana dan medan arah dan kaitannya dengan sistem sederhana dan medan arah. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tulis sistem x′=F(t,x) dengan keadaan vektor x(t) dan kondisi awal vektor; hubungkan persamaan orde dua dengan dua variabel orde satu. Berikan model dua kompartemen; latihan memetakan tiap laju ke komponen sistem.
 
 </details>
 
 <details>
-<summary>B. Bentuk standar dan metode penyelesaian: Sistem sederhana dan medan arah</summary>
+<summary>B. Medan Arah dan Kurva Solusi Persamaan Skalar</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada y′=f(t,y), gambarkan segmen berkemiringan f(t,y) di tiap titik dan jelaskan bahwa kurva solusi harus menyinggung segmen. Sertakan beberapa kondisi awal; pembaca membuat sketsa kualitatif tanpa menganggap medan sebagai satu solusi tunggal.
 
 </details>
 
 <details>
-<summary>C. Langkah analitik dan pemeriksaan solusi: Sistem sederhana dan medan arah</summary>
+<summary>C. Titik Kesetimbangan dan Garis Fase Persamaan Autonom</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk y′=f(y), cari akar f(y)=0, tentukan tanda f di sela akar, dan gunakan panah pada garis fase untuk menunjukkan arah solusi. Kerjakan model logistik; latihan mengklasifikasikan kesetimbangan tanpa menyelesaikan ODE eksplisit.
 
 </details>
 
 <details>
-<summary>D. Contoh aplikasi dengan interpretasi: Sistem sederhana dan medan arah</summary>
+<summary>D. Nullcline dan Potret Fase Sistem Dua Variabel</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk x′=P(x,y), y′=Q(x,y), gambar nullcline P=0 dan Q=0, temukan titik setimbang, lalu tentukan arah panah dari tanda kedua komponen. Sertakan sistem sederhana; minta pembaca menyatakan bahwa nullcline bukan lintasan solusi.
 
 </details>
 
 <details>
-<summary>E. Perilaku solusi, batas model, dan kesalahan umum: Sistem sederhana dan medan arah</summary>
+<summary>E. Membaca Pengaruh Kondisi Awal pada Lintasan Sistem</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan potret fase untuk beberapa kondisi awal dan jelaskan bahwa solusi tidak berpotongan bila syarat keunikan lokal berlaku. Gunakan medan arah/panah; latihan meminta arah jangka pendek serta batas kesimpulan tanpa solusi analitik.
 
 </details>
 
@@ -5844,57 +3944,37 @@
 <summary><strong>Bab 6: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi</strong></summary>
 
 <details>
-<summary>A. Model, asumsi, dan kondisi awal: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi</summary>
+<summary>A. Stabilitas Kesetimbangan dari Tanda Medan</summary>
 
-**Brief:** Terangkan arti Model, asumsi, dan kondisi awal: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi dan kaitannya dengan stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk y′=f(y), klasifikasikan kesetimbangan dari arah panah di kiri/kanan: solusi yang mendekat berarti stabil asimtotik lokal, sedangkan yang menjauh berarti tidak stabil. Jika memakai kriteria f′(y*)&lt;0 atau f′(y*)&gt;0, nyatakan asumsi diferensiabilitas dan kasus f′(y*)=0 yang tak konklusif.
 
 </details>
 
 <details>
-<summary>B. Bentuk standar dan metode penyelesaian: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi</summary>
+<summary>B. Pertumbuhan dan Peluruhan dengan Laju Proporsional</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tinjau y′=ky, y(0)=y₀ dengan parameter k konstan; hubungkan tanda k, waktu penggandaan atau waktu paruh, dan asumsi laju relatif tetap. Latihan menafsirkan parameter dari data serta menolak model ketika laju berubah.
 
 </details>
 
 <details>
-<summary>C. Langkah analitik dan pemeriksaan solusi: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi</summary>
+<summary>C. Model Logistik dan Kapasitas Dukung K</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Analisis y′=r y(1−y/K) untuk r,K&gt;0: kesetimbangan 0 dan K, tanda medan, serta pertumbuhan berbentuk sigmoid bagi 0&lt;y₀&lt;K. Sertakan arti kapasitas dukung dan batas model saat kepadatan tidak lagi mengikuti asumsi.
 
 </details>
 
 <details>
-<summary>D. Contoh aplikasi dengan interpretasi: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi</summary>
+<summary>D. Osilasi Bebas dengan Redaman dan Tanpa Redaman</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk m x″+c x′+k x=0 dengan m,k&gt;0,c≥0, kaitkan diskriminan c²−4mk dengan gerak teredam lemah (underdamped), redaman kritis (critically damped), atau teredam kuat (overdamped); bila c=0 solusi berosilasi periodik. Latihan menafsirkan akar dan kondisi awal.
 
 </details>
 
 <details>
-<summary>E. Perilaku solusi, batas model, dan kesalahan umum: Stabilitas kualitatif serta aplikasi pertumbuhan, peluruhan, dan osilasi</summary>
+<summary>E. Menilai Stabilitas, Satuan, dan Jangkauan Model</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan solusi analitik dengan diagram fase, periksa parameter dan satuan, serta jelaskan perilaku jangka panjang untuk kondisi awal berbeda. Berikan model yang akhirnya keluar dari rentang fisik; pembaca harus menyebut kapan prediksi matematis tidak lagi realistis.
 
 </details>
 
@@ -5905,65 +3985,45 @@
 <details>
 <summary><strong>Buku 17: Metode Numerik untuk Calculus</strong></summary>
 
-**Fokus:** Aproksimasi numerik untuk masalah kalkulus yang sulit atau tidak praktis diselesaikan secara simbolik.
+**Fokus:** Mengaproksimasi akar, turunan, integral, dan solusi ODE dengan algoritma yang asumsi, galat, dan kegagalannya dilaporkan.
 
-**Prasyarat:** Buku 5, Buku 7, dan Buku 10.
+**Prasyarat:** Buku 5 untuk turunan/aplikasi, Buku 7 untuk integral, Buku 10 untuk deret/galat, dan Buku 16 untuk model ODE.
 
 <details>
 <summary><strong>Bab 1: Galat, presisi, dan stabilitas numerik</strong></summary>
 
 <details>
-<summary>A. Tujuan metode dan sumber galat: Galat, presisi, dan stabilitas numerik</summary>
+<summary>A. Galat Absolut, Relatif, dan Persentase</summary>
 
-**Brief:** Terangkan arti Tujuan metode dan sumber galat: Galat, presisi, dan stabilitas numerik dan kaitannya dengan galat, presisi, dan stabilitas numerik. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan galat absolut |x̃−x| dan galat relatif |x̃−x|/|x| untuk x≠0; ubah ke persentase bila diperlukan. Sertakan nilai acuan nol dan kecil; latihan menjelaskan mengapa galat relatif dapat tak terdefinisi atau menyesatkan.
 
 </details>
 
 <details>
-<summary>B. Rumus, algoritma, dan asumsi: Galat, presisi, dan stabilitas numerik</summary>
+<summary>B. Galat Pemotongan dan Galat Pembulatan</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan galat akibat mengganti proses tak hingga/rumus dengan skema hingga dari galat representasi titik-mengambang dan pembulatan. Gunakan jumlah Taylor dan pengurangan bilangan hampir sama; minta pembaca mengidentifikasi sumber galat dominan.
 
 </details>
 
 <details>
-<summary>C. Langkah komputasi dan kriteria berhenti: Galat, presisi, dan stabilitas numerik</summary>
+<summary>C. Sensitivitas Masalah dan Kondisi Numerik</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan kondisi numerik (conditioning) sebagai sensitivitas keluaran terhadap perubahan kecil masukan, misalnya melalui turunan atau rasio kondisi relatif; masalah berkondisi buruk dapat memperbesar galat data. Bandingkan dua fungsi dekat akar; latihan memisahkan sensitivitas masalah dari mutu algoritma.
 
 </details>
 
 <details>
-<summary>D. Contoh hitung serta validasi: Galat, presisi, dan stabilitas numerik</summary>
+<summary>D. Stabilitas Algoritma dan Pembatalan Numerik</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tafsirkan stabilitas sebagai pengendalian dampak galat antara selama komputasi, bukan jaminan jawaban benar untuk semua data. Tunjukkan pengurangan dua bilangan hampir sama dan bentuk aljabar alternatif; minta pembaca membandingkan digit yang hilang.
 
 </details>
 
 <details>
-<summary>E. Stabilitas, pelaporan, dan kesalahan umum: Galat, presisi, dan stabilitas numerik</summary>
+<summary>E. Presisi, Digit Signifikan, dan Pelaporan Hasil</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Ajarkan pembulatan sesuai ketelitian data, pelaporan satuan, toleransi, dan batas galat yang benar-benar diketahui. Berikan hasil kalkulasi dengan digit berlebih; latihan meminta laporan ringkas yang tidak menyiratkan presisi palsu.
 
 </details>
 
@@ -5973,57 +4033,37 @@
 <summary><strong>Bab 2: Pencarian akar dengan metode bagi dua dan Newton</strong></summary>
 
 <details>
-<summary>A. Tujuan metode dan sumber galat: Pencarian akar dengan metode bagi dua dan Newton</summary>
+<summary>A. Braket Akar dan Hipotesis Metode Bagi Dua</summary>
 
-**Brief:** Terangkan arti Tujuan metode dan sumber galat: Pencarian akar dengan metode bagi dua dan Newton dan kaitannya dengan pencarian akar dengan metode bagi dua dan newton. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika f kontinu pada [a,b] dan f(a)f(b)&lt;0, Teorema Nilai Antara menjamin sedikitnya satu akar; metode bagi dua mempertahankan perubahan tanda. Tegaskan bahwa syarat ini tidak menjamin akar tunggal; latihan memilih braket yang sah.
 
 </details>
 
 <details>
-<summary>B. Rumus, algoritma, dan asumsi: Pencarian akar dengan metode bagi dua dan Newton</summary>
+<summary>B. Iterasi Titik Tengah dan Batas Lebar Interval</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung mₙ=(aₙ+bₙ)/2, pertahankan subinterval yang ujungnya berlainan tanda, dan berhenti saat lebar interval cukup kecil. Setelah n langkah, lebar awal terbagi 2ⁿ; minta tabel iterasi serta batas galat titik tengah.
 
 </details>
 
 <details>
-<summary>C. Langkah komputasi dan kriteria berhenti: Pencarian akar dengan metode bagi dua dan Newton</summary>
+<summary>C. Rumus Newton dan Syarat Turunan Tak Nol</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan x_{n+1}=xₙ−f(xₙ)/f′(xₙ) dari garis singgung, dengan f′(xₙ)≠0. Kerjakan contoh akar sederhana; pembaca harus menampilkan setiap iterasi dan membedakan sisa f(xₙ) dari galat akar.
 
 </details>
 
 <details>
-<summary>D. Contoh hitung serta validasi: Pencarian akar dengan metode bagi dua dan Newton</summary>
+<summary>D. Konvergensi Lokal Newton dan Kondisi Kegagalan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa konvergensi cepat Newton bersifat lokal, umumnya untuk akar sederhana dengan fungsi cukup mulus dan tebakan awal memadai; tebakan buruk, turunan nol, atau akar ganda dapat menggagalkan/menurunkan laju. Sertakan satu contoh divergen.
 
 </details>
 
 <details>
-<summary>E. Stabilitas, pelaporan, dan kesalahan umum: Pencarian akar dengan metode bagi dua dan Newton</summary>
+<summary>E. Kriteria Berhenti dan Perbandingan Dua Metode Akar</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan berhenti berdasarkan lebar braket, |f(xₙ)|, atau perubahan |xₙ₊₁−xₙ|; tak satu pun otomatis sama dengan galat akar tanpa kondisi tambahan. Jalankan dua metode pada satu fungsi dan minta alasan memilih toleransi.
 
 </details>
 
@@ -6033,57 +4073,37 @@
 <summary><strong>Bab 3: Diferensiasi numerik</strong></summary>
 
 <details>
-<summary>A. Tujuan metode dan sumber galat: Diferensiasi numerik</summary>
+<summary>A. Beda Maju, Mundur, dan Tengah dari Ekspansi Taylor</summary>
 
-**Brief:** Terangkan arti Tujuan metode dan sumber galat: Diferensiasi numerik dan kaitannya dengan diferensiasi numerik. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan beda maju/mundur dengan galat O(h) bila f″ terbatas, dan beda tengah [f(x+h)−f(x−h)]/(2h) dengan galat O(h²) bila f‴ terbatas. Nyatakan kebutuhan sampel di sisi domain; latihan membandingkan ketiga rumus pada polinom yang turunannya diketahui.
 
 </details>
 
 <details>
-<summary>B. Rumus, algoritma, dan asumsi: Diferensiasi numerik</summary>
+<summary>B. Menyeimbangkan Galat Pemotongan dan Pembulatan melalui h</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa mengecilkan h mengurangi galat pemotongan tetapi dapat memperbesar pembatalan/pembulatan; galat total umumnya tidak turun monoton. Gunakan tabel hasil untuk beberapa h; latihan memilih langkah dengan alasan, bukan mengambil h terkecil.
 
 </details>
 
 <details>
-<summary>C. Langkah komputasi dan kriteria berhenti: Diferensiasi numerik</summary>
+<summary>C. Ekstrapolasi Richardson untuk Memperbaiki Beda Tengah</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jika D(h)=f′+ch²+O(h⁴), gabungkan kedua langkah sebagai [4D(h/2)−D(h)]/3 untuk meniadakan suku galat utama. Turunkan kombinasi Richardson dan uji pada fungsi mulus; jangan menggunakannya saat derau pada data mendominasi.
 
 </details>
 
 <details>
-<summary>D. Contoh hitung serta validasi: Diferensiasi numerik</summary>
+<summary>D. Turunan di Batas, Data Bising, dan Ketidakstabilan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Di ujung domain gunakan beda satu sisi; untuk data bising jelaskan bahwa diferensiasi memperkuat fluktuasi dan perlu pemilihan langkah/penyaringan yang hati-hati. Bandingkan kurva halus dengan data berisik; pembaca menyebut keterbatasan sampel.
 
 </details>
 
 <details>
-<summary>E. Stabilitas, pelaporan, dan kesalahan umum: Diferensiasi numerik</summary>
+<summary>E. Validasi Aproksimasi Turunan dengan Fungsi yang Diketahui</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bandingkan hasil numerik dengan turunan eksak pada polinom atau sin x, hitung galat absolut/relatif, dan uji perubahan h. Minta tabel yang mencatat skema serta langkah; jangan menyatakan akurasi hanya karena digit keluaran banyak.
 
 </details>
 
@@ -6093,57 +4113,37 @@
 <summary><strong>Bab 4: Kuadratur numerik dan aturan komposit</strong></summary>
 
 <details>
-<summary>A. Tujuan metode dan sumber galat: Kuadratur numerik dan aturan komposit</summary>
+<summary>A. Aturan Titik Tengah dan Trapesium Satu Panel</summary>
 
-**Brief:** Terangkan arti Tujuan metode dan sumber galat: Kuadratur numerik dan aturan komposit dan kaitannya dengan kuadratur numerik dan aturan komposit. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan pendekatan luas dari persegi panjang tengah dan trapesium untuk f kontinu pada [a,b]. Nyatakan bahwa galat bergantung kelengkungan; hitung keduanya pada satu integral dengan nilai eksak sebagai pembanding.
 
 </details>
 
 <details>
-<summary>B. Rumus, algoritma, dan asumsi: Kuadratur numerik dan aturan komposit</summary>
+<summary>B. Aturan Simpson dan Syarat Jumlah Subinterval Genap</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bangun aturan Simpson 1/3 dari interpolasi kuadrat pada tiga titik; untuk aturan komposit jumlah subinterval harus genap dan langkah seragam. Tampilkan formula dan contoh; latihan meminta pemeriksaan simpul serta pembobot 1,4,2,…,4,1.
 
 </details>
 
 <details>
-<summary>C. Langkah komputasi dan kriteria berhenti: Kuadratur numerik dan aturan komposit</summary>
+<summary>C. Kuadratur Komposit dan Pengaruh Ukuran Langkah</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pecah [a,b] menjadi n subinterval sama lebar dan bandingkan konvergensi aturan titik tengah, trapesium, serta Simpson saat h mengecil. Catat jumlah evaluasi fungsi; minta pembaca menggambar nilai aproksimasi terhadap n.
 
 </details>
 
 <details>
-<summary>D. Contoh hitung serta validasi: Kuadratur numerik dan aturan komposit</summary>
+<summary>D. Batas Galat Kuadratur dari Turunan</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk n subinterval sama lebar h, gunakan |E_T|≤(b−a)h² max|f″|/12 dan |E_S|≤(b−a)h⁴ max|f⁽⁴⁾|/180; turunan terkait harus kontinu/terbatas dan Simpson mensyaratkan n genap. Hitung M pada interval, lalu bedakan batas jaminan dari galat aktual.
 
 </details>
 
 <details>
-<summary>E. Stabilitas, pelaporan, dan kesalahan umum: Kuadratur numerik dan aturan komposit</summary>
+<summary>E. Singularitas, Integral Tak Wajar, dan Batas Aturan Dasar</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jangan langsung menerapkan rumus galat klasik pada integran yang tak mulus, singular, atau interval tak terbatas; pisahkan singularitas atau lakukan transformasi dan validasi syarat. Berikan contoh 1/√x dekat nol; latihan menjelaskan mengapa pemecahan interval diperlukan.
 
 </details>
 
@@ -6153,57 +4153,37 @@
 <summary><strong>Bab 5: Penyelesaian numerik persamaan diferensial</strong></summary>
 
 <details>
-<summary>A. Tujuan metode dan sumber galat: Penyelesaian numerik persamaan diferensial</summary>
+<summary>A. Metode Euler dan Pembaruan Nilai Awal</summary>
 
-**Brief:** Terangkan arti Tujuan metode dan sumber galat: Penyelesaian numerik persamaan diferensial dan kaitannya dengan penyelesaian numerik persamaan diferensial. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk y′=f(t,y), y(t₀)=y₀, turunkan y_{n+1}=yₙ+h f(tₙ,yₙ) dari garis singgung; nyatakan langkah h dan rentang waktu. Kerjakan dua iterasi dan minta pembaca mencatat titik aproksimasi serta arah galat.
 
 </details>
 
 <details>
-<summary>B. Rumus, algoritma, dan asumsi: Penyelesaian numerik persamaan diferensial</summary>
+<summary>B. Heun dan Runge–Kutta Orde Empat</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk Heun, gunakan k₁=f(tₙ,yₙ), k₂=f(tₙ+h,yₙ+hk₁), lalu yₙ₊₁=yₙ+h(k₁+k₂)/2. Untuk RK4 tulis k₁=f(t,y), k₂=f(t+h/2,y+hk₁/2), k₃=f(t+h/2,y+hk₂/2), k₄=f(t+h,y+hk₃), lalu yₙ₊₁=yₙ+h(k₁+2k₂+2k₃+k₄)/6; kerjakan satu langkah.
 
 </details>
 
 <details>
-<summary>C. Langkah komputasi dan kriteria berhenti: Penyelesaian numerik persamaan diferensial</summary>
+<summary>C. Galat Lokal, Galat Global, dan Penghalusan Langkah</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan galat lokal satu langkah dari akumulasi galat global pada interval tetap; Euler berorde global satu dan metode RK4 berorde empat untuk solusi cukup mulus. Bandingkan h dan h/2; latihan memperkirakan laju konvergensi tanpa menganggapnya bukti mutlak.
 
 </details>
 
 <details>
-<summary>D. Contoh hitung serta validasi: Penyelesaian numerik persamaan diferensial</summary>
+<summary>D. Stabilitas Numerik dan Persamaan Kaku</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan y′=λy dengan λ&lt;0 untuk menunjukkan bahwa Euler eksplisit stabil hanya jika |1+hλ|≤1; langkah terlalu besar dapat membuat solusi membesar. Kenalkan kekakuan secara kualitatif dan minta pembaca memisahkan stabilitas dari galat pemotongan.
 
 </details>
 
 <details>
-<summary>E. Stabilitas, pelaporan, dan kesalahan umum: Penyelesaian numerik persamaan diferensial</summary>
+<summary>E. Membandingkan Solusi Numerik dengan Solusi Acuan</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Pada ODE yang solusi eksaknya diketahui, hitung galat di simpul, uji konvergensi saat h diperkecil, dan periksa kondisi awal. Untuk model tanpa solusi eksak, gunakan pembanding independen; pembaca harus menyebut keterbatasan validasi.
 
 </details>
 
@@ -6213,57 +4193,37 @@
 <summary><strong>Bab 6: Validasi hasil komputasi dan pelaporan galat</strong></summary>
 
 <details>
-<summary>A. Tujuan metode dan sumber galat: Validasi hasil komputasi dan pelaporan galat</summary>
+<summary>A. Residual Persamaan dan Galat Solusi</summary>
 
-**Brief:** Terangkan arti Tujuan metode dan sumber galat: Validasi hasil komputasi dan pelaporan galat dan kaitannya dengan validasi hasil komputasi dan pelaporan galat. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan residual yang mengukur seberapa baik hasil memenuhi persamaan dari galat terhadap solusi sebenarnya; residual kecil tidak selalu berarti galat solusi kecil pada masalah sensitif. Gunakan akar aproksimasi dan ODE; latihan menghitung keduanya bila solusi acuan tersedia.
 
 </details>
 
 <details>
-<summary>B. Rumus, algoritma, dan asumsi: Validasi hasil komputasi dan pelaporan galat</summary>
+<summary>B. Uji Konvergensi melalui Penghalusan Grid atau Langkah</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hitung ulang dengan h, h/2, dan h/4 atau grid yang makin rapat, lalu bandingkan perubahan hasil dan orde yang diharapkan. Sertakan satu kasus yang tidak konvergen; pembaca melaporkan pola, bukan menyebut kesimpulan pasti dari dua angka.
 
 </details>
 
 <details>
-<summary>C. Langkah komputasi dan kriteria berhenti: Validasi hasil komputasi dan pelaporan galat</summary>
+<summary>C. Estimasi Galat A posteriori dan Pembanding Independen</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan selisih dua tingkat resolusi, residu, invarians, atau solusi analitik sebagai alat validasi dengan syarat masing-masing; taksiran empiris bukan jaminan kecuali ada teorema galat. Minta pembaca menyebut dasar serta batas estimasinya.
 
 </details>
 
 <details>
-<summary>D. Contoh hitung serta validasi: Validasi hasil komputasi dan pelaporan galat</summary>
+<summary>D. Menyajikan Hasil dengan Toleransi, Satuan, dan Digit Wajar</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Laporkan metode, nilai aproksimasi, galat absolut/relatif atau batas yang diketahui, toleransi, dan satuan; bulatkan sesuai ketelitian. Berikan keluaran dengan presisi palsu; latihan meminta format ringkas yang tetap jujur.
 
 </details>
 
 <details>
-<summary>E. Stabilitas, pelaporan, dan kesalahan umum: Validasi hasil komputasi dan pelaporan galat</summary>
+<summary>E. Reproduksibilitas Input, Algoritma, dan Kondisi Gagal</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Catat fungsi/data, interval atau kondisi awal, parameter, langkah, kriteria berhenti, perangkat presisi, dan pesan kegagalan agar hasil dapat direproduksi. Gunakan studi kasus metode Newton; pembaca menjelaskan bagaimana melaporkan divergensi atau nonkonvergensi.
 
 </details>
 
@@ -6274,65 +4234,45 @@
 <details>
 <summary><strong>Buku 18: Analisis Real dan Sintesis Kalkulus</strong></summary>
 
-**Fokus:** Memperkuat fondasi logis kalkulus dan menyatukan ide limit, kontinuitas, diferensiasi, integrasi, dan konvergensi.
+**Fokus:** Menyusun kembali kalkulus melalui definisi dan pembuktian real, limit, kontinuitas, turunan, integral Riemann, dan konvergensi fungsi.
 
-**Prasyarat:** Buku 2, 3, 6, dan 9; kenyamanan dengan pembuktian dasar.
+**Prasyarat:** Buku 2, 3, 6, dan 9, serta kemampuan membaca pembuktian dasar; materi ini memberi landasan formal, bukan pengulangan latihan hitung.
 
 <details>
 <summary><strong>Bab 1: Logika, kuantor, dan teknik pembuktian</strong></summary>
 
 <details>
-<summary>A. Definisi dan bahasa matematis: Logika, kuantor, dan teknik pembuktian</summary>
+<summary>A. Implikasi, Ekuivalensi, dan Negasi Pernyataan</summary>
 
-**Brief:** Terangkan arti Definisi dan bahasa matematis: Logika, kuantor, dan teknik pembuktian dan kaitannya dengan logika, kuantor, dan teknik pembuktian. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan p⇒q, konvers, kontrapositif, dan ekuivalensi; kontrapositif setara secara logis sedangkan konvers belum tentu. Gunakan contoh teorema limit; latihan menulis negasi dan menguji pernyataan dengan tabel kebenaran.
 
 </details>
 
 <details>
-<summary>B. Pernyataan teorema dan asumsi: Logika, kuantor, dan teknik pembuktian</summary>
+<summary>B. Kuantor Universal dan Eksistensial dalam Definisi</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Baca ∀ dan ∃ sesuai urutan, lalu bentuk negasinya dengan menukar kuantor serta menegasikan predikat. Terapkan pada definisi limit ε–δ; minta pembaca menjelaskan mengapa memilih δ setelah ε berbeda dari memilih satu δ untuk semua ε.
 
 </details>
 
 <details>
-<summary>C. Strategi pembuktian atau konstruksi: Logika, kuantor, dan teknik pembuktian</summary>
+<summary>C. Bukti Langsung dan Kontraposisi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Susun bukti langsung dengan mengambil hipotesis dan menurunkan kesimpulan; pilih kontraposisi bila negasi kesimpulan memberi struktur lebih mudah. Kerjakan pernyataan keterbatasan nilai mutlak; latihan menandai titik penggunaan setiap asumsi.
 
 </details>
 
 <details>
-<summary>D. Contoh, bukti, dan kontra-contoh: Logika, kuantor, dan teknik pembuktian</summary>
+<summary>D. Kontradiksi, Induksi, dan Contoh Penyangkal</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Bedakan kontradiksi dari kontraposisi, uraikan basis dan langkah induksi, serta gunakan satu contoh tandingan untuk menolak klaim universal. Sertakan pembuktian sederhana tentang jumlah; minta pembaca memastikan contoh penyangkal memenuhi semua hipotesis.
 
 </details>
 
 <details>
-<summary>E. Implikasi, batas teorema, dan kesalahan umum: Logika, kuantor, dan teknik pembuktian</summary>
+<summary>E. Menulis Definisi, Lemma, Teorema, dan Bukti</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Latih format pernyataan lengkap: domain, hipotesis, kesimpulan, lalu bukti yang merujuk definisi/hasil sebelumnya. Berikan bukti yang sengaja memakai asumsi tak disebutkan; pembaca mengaudit langkah logika dan menulis ulang secara mandiri.
 
 </details>
 
@@ -6342,57 +4282,37 @@
 <summary><strong>Bab 2: Bilangan real, supremum, dan kelengkapan</strong></summary>
 
 <details>
-<summary>A. Definisi dan bahasa matematis: Bilangan real, supremum, dan kelengkapan</summary>
+<summary>A. Sifat Terurut Bilangan Real dan Batas Himpunan</summary>
 
-**Brief:** Terangkan arti Definisi dan bahasa matematis: Bilangan real, supremum, dan kelengkapan dan kaitannya dengan bilangan real, supremum, dan kelengkapan. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Gunakan sifat aljabar dan urutan R untuk mendefinisikan batas atas/bawah, himpunan terbatas, serta interval. Bandingkan Q dan R melalui lubang rasional; latihan mengklasifikasi batas tanpa menganggap maksimum selalu ada.
 
 </details>
 
 <details>
-<summary>B. Pernyataan teorema dan asumsi: Bilangan real, supremum, dan kelengkapan</summary>
+<summary>B. Supremum, Infimum, Maksimum, dan Minimum</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan supremum sebagai batas atas terkecil dan infimum sebagai batas bawah terbesar; bedakan dari maksimum/minimum yang harus menjadi anggota himpunan. Gunakan (0,1) dan {x∈Q:x²&lt;2}; minta semua batas dan status pencapaian dijelaskan.
 
 </details>
 
 <details>
-<summary>C. Strategi pembuktian atau konstruksi: Bilangan real, supremum, dan kelengkapan</summary>
+<summary>C. Sifat Kelengkapan dan Aproksimasi Supremum</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan aksioma kelengkapan: setiap himpunan tak kosong yang terbatas atas memiliki supremum di R. Gunakan sifat bahwa untuk setiap ε&gt;0 ada elemen himpunan di atas sup S−ε; latihan membuktikan supremum interval atau himpunan akar.
 
 </details>
 
 <details>
-<summary>D. Contoh, bukti, dan kontra-contoh: Bilangan real, supremum, dan kelengkapan</summary>
+<summary>D. Sifat Archimedes dan Kerapatan Bilangan Rasional</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan bahwa untuk setiap x real ada n asli dengan n&gt;x, lalu gunakan untuk menunjukkan rasional dapat ditemukan di antara dua real berbeda. Tulis konstruksi m/n; minta pembaca memilih penyebut cukup besar dan memverifikasi ketaksamaan.
 
 </details>
 
 <details>
-<summary>E. Implikasi, batas teorema, dan kesalahan umum: Bilangan real, supremum, dan kelengkapan</summary>
+<summary>E. Konvergensi Monoton dan Interval Bersarang</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Hubungkan kelengkapan dengan teorema barisan monoton terbatas dan prinsip interval tertutup bersarang dengan panjang menuju nol. Berikan interval bersarang yang menentukan satu bilangan; latihan menunjukkan peran panjang yang mengecil dalam keunikan titik.
 
 </details>
 
@@ -6402,57 +4322,37 @@
 <summary><strong>Bab 3: Definisi formal limit dan kontinuitas</strong></summary>
 
 <details>
-<summary>A. Definisi dan bahasa matematis: Definisi formal limit dan kontinuitas</summary>
+<summary>A. Urutan Kuantor dalam Definisi ε–δ Limit</summary>
 
-**Brief:** Terangkan arti Definisi dan bahasa matematis: Definisi formal limit dan kontinuitas dan kaitannya dengan definisi formal limit dan kontinuitas. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan lim x→a f(x)=L dengan ∀ε&gt;0 ∃δ&gt;0 sehingga 0&lt;|x−a|&lt;δ mengakibatkan |f(x)−L|&lt;ε. Jelaskan pengecualian x=a; latihan menulis negasi definisi untuk menyatakan limit tidak sama dengan L.
 
 </details>
 
 <details>
-<summary>B. Pernyataan teorema dan asumsi: Definisi formal limit dan kontinuitas</summary>
+<summary>B. Keunikan Limit dan Hukum Limit Formal</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan limit tunggal dengan memilih ε cukup kecil agar dua lingkungan nilai tak beririsan, lalu turunkan hukum jumlah/hasil kali menggunakan ketaksamaan. Nyatakan batas penyebut untuk hasil bagi; pembaca harus menunjukkan pilihan δ yang memenuhi semua syarat.
 
 </details>
 
 <details>
-<summary>C. Strategi pembuktian atau konstruksi: Definisi formal limit dan kontinuitas</summary>
+<summary>C. Kriteria Barisan untuk Limit Fungsi</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan kriteria sekuensial: limit f di a bernilai L tepat jika untuk setiap barisan xₙ→a dengan xₙ≠a, f(xₙ)→L. Gunakan untuk membuktikan limit gagal lewat dua barisan; tegaskan kuantor “setiap” untuk membuktikan keberadaan.
 
 </details>
 
 <details>
-<summary>D. Contoh, bukti, dan kontra-contoh: Definisi formal limit dan kontinuitas</summary>
+<summary>D. Kontinuitas melalui Limit dan Operasi Fungsi</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan kontinuitas f(a)=lim f(x) dan buktikan jumlah, produk, komposisi, serta fungsi elementer kontinu pada domainnya. Berikan contoh komposisi dengan domain terbatas; latihan menyatakan interval tempat setiap klaim berlaku.
 
 </details>
 
 <details>
-<summary>E. Implikasi, batas teorema, dan kesalahan umum: Definisi formal limit dan kontinuitas</summary>
+<summary>E. Bukti ε–δ untuk Limit Rasional Sederhana</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan limit fungsi seperti (x²−a²)/(x−a) di a dengan menyederhanakan untuk x≠a, lalu pilih δ dari target ε. Sertakan pembatasan domain bila penyebut fungsi asli bermasalah; pembaca harus membedakan nilai fungsi dan limit.
 
 </details>
 
@@ -6462,57 +4362,37 @@
 <summary><strong>Bab 4: Teorema kontinuitas dan diferensiasi</strong></summary>
 
 <details>
-<summary>A. Definisi dan bahasa matematis: Teorema kontinuitas dan diferensiasi</summary>
+<summary>A. Teorema Nilai Ekstrem dan Kekompakan Interval</summary>
 
-**Brief:** Terangkan arti Definisi dan bahasa matematis: Teorema kontinuitas dan diferensiasi dan kaitannya dengan teorema kontinuitas dan diferensiasi. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan atau uraikan bahwa fungsi kontinu pada interval tertutup-terbatas [a,b] mencapai maksimum dan minimum; soroti kekompakan sebagai hipotesis utama. Bandingkan (0,1); latihan menunjukkan tepat syarat yang hilang saat ekstrem tidak tercapai.
 
 </details>
 
 <details>
-<summary>B. Pernyataan teorema dan asumsi: Teorema kontinuitas dan diferensiasi</summary>
+<summary>B. Teorema Nilai Antara dan Konstruksi Akar</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa nilai di antara f(a) dan f(b) dicapai oleh fungsi kontinu pada [a,b], lalu terapkan pada perubahan tanda untuk memperoleh akar. Jelaskan bahwa teorema tidak memberi keunikan; latihan membuat bukti eksistensi dengan interval dan tanda yang eksplisit.
 
 </details>
 
 <details>
-<summary>C. Strategi pembuktian atau konstruksi: Teorema kontinuitas dan diferensiasi</summary>
+<summary>C. Diferensiabilitas Mengakibatkan Kontinuitas</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan f(x)−f(a)=[(f(x)−f(a))/(x−a)](x−a) dan ambil limit saat f′(a) ada. Gunakan hasil untuk memeriksa fungsi; sertakan contoh kontinu tak terdiferensialkan agar arah kebalikan tidak diasumsikan.
 
 </details>
 
 <details>
-<summary>D. Contoh, bukti, dan kontra-contoh: Teorema kontinuitas dan diferensiasi</summary>
+<summary>D. Teorema Rolle dan Nilai Rata-rata dengan Hipotesis Lengkap</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Turunkan Rolle dari nilai ekstrem lalu dapatkan Teorema Nilai Rata-rata dengan mengurangi garis sekant; tulis kontinuitas [a,b] dan diferensiabilitas (a,b). Latihan mengidentifikasi setiap pemakaian syarat dalam bukti.
 
 </details>
 
 <details>
-<summary>E. Implikasi, batas teorema, dan kesalahan umum: Teorema kontinuitas dan diferensiasi</summary>
+<summary>E. Akibat Teorema Nilai Rata-rata untuk Monotonisitas</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan bahwa f′≥0 pada interval menghasilkan fungsi tak menurun dan f′&gt;0 menghasilkan kenaikan ketat dengan menerapkan teorema pada dua titik. Sertakan titik saat f′=0; pembaca harus menyebut interval dan asumsi diferensiabilitas.
 
 </details>
 
@@ -6522,57 +4402,37 @@
 <summary><strong>Bab 5: Riemann integral dan sifat integrabilitas</strong></summary>
 
 <details>
-<summary>A. Definisi dan bahasa matematis: Riemann integral dan sifat integrabilitas</summary>
+<summary>A. Partisi, Jumlah Atas, dan Jumlah Bawah</summary>
 
-**Brief:** Terangkan arti Definisi dan bahasa matematis: Riemann integral dan sifat integrabilitas dan kaitannya dengan riemann integral dan sifat integrabilitas. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fungsi terbatas pada [a,b], definisikan supremum/infimum lokal pada tiap subinterval dan bentuk jumlah atas U(P,f) serta bawah L(P,f). Gunakan fungsi bertingkat; latihan membandingkan jumlah saat partisi diperhalus.
 
 </details>
 
 <details>
-<summary>B. Pernyataan teorema dan asumsi: Riemann integral dan sifat integrabilitas</summary>
+<summary>B. Kriteria Darboux untuk Integrabilitas Riemann</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan f Riemann-integrabel jika untuk setiap ε&gt;0 ada partisi dengan U(P,f)−L(P,f)&lt;ε, ekuivalen dengan kesamaan integral atas dan bawah. Berikan contoh fungsi bertingkat; pembaca menghubungkan kriteria dengan limit jumlah Riemann.
 
 </details>
 
 <details>
-<summary>C. Strategi pembuktian atau konstruksi: Riemann integral dan sifat integrabilitas</summary>
+<summary>C. Fungsi Kontinu dan Monoton pada Interval Tertutup</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan/nyatakan sebagai kriteria cukup bahwa fungsi kontinu pada [a,b] Riemann-integrabel; fungsi monoton terbatas pada interval tertutup juga integrabel. Jelaskan perbedaan syarat cukup dan definisi; latihan mengklasifikasi fungsi sederhana.
 
 </details>
 
 <details>
-<summary>D. Contoh, bukti, dan kontra-contoh: Riemann integral dan sifat integrabilitas</summary>
+<summary>D. Diskontinuitas Terbatas dan Fungsi Dirichlet</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Tunjukkan fungsi terbatas dengan jumlah diskontinuitas hingga tetap Riemann-integrabel, sedangkan fungsi indikator rasional pada [0,1] memiliki jumlah atas-bawah yang tidak mengecil dan tidak integrabel. Minta pembaca menghitung U−L untuk partisi sebarang.
 
 </details>
 
 <details>
-<summary>E. Implikasi, batas teorema, dan kesalahan umum: Riemann integral dan sifat integrabilitas</summary>
+<summary>E. Teorema Dasar Kalkulus di Bawah Hipotesis Kontinuitas</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Buktikan garis besar bahwa A(x)=∫ₐˣf(t)dt terdiferensialkan dengan A′=f saat f kontinu, lalu hubungkan antiturunan dengan evaluasi integral tentu. Nyatakan hipotesis sebelum kesimpulan dan bedakan bagian turunan-akumulasi dari evaluasi batas.
 
 </details>
 
@@ -6582,61 +4442,40 @@
 <summary><strong>Bab 6: Konvergensi barisan/deret fungsi sebagai pengantar</strong></summary>
 
 <details>
-<summary>A. Definisi dan bahasa matematis: Konvergensi barisan/deret fungsi sebagai pengantar</summary>
+<summary>A. Konvergensi Titik demi Titik Barisan Fungsi</summary>
 
-**Brief:** Terangkan arti Definisi dan bahasa matematis: Konvergensi barisan/deret fungsi sebagai pengantar dan kaitannya dengan konvergensi barisan/deret fungsi sebagai pengantar. Perkenalkan istilah, notasi, intuisi, serta representasi yang diperlukan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan fₙ→f titik demi titik bila untuk setiap x tetap, fₙ(x)→f(x); urutan kuantornya memilih N setelah x. Gunakan fₙ(x)=xⁿ di [0,1]; latihan menghitung fungsi limit pada x&lt;1 dan x=1.
 
 </details>
 
 <details>
-<summary>B. Pernyataan teorema dan asumsi: Konvergensi barisan/deret fungsi sebagai pengantar</summary>
+<summary>B. Konvergensi Seragam dan Urutan Kuantor</summary>
 
-**Brief:** Rumuskan definisi dan sifat yang relevan; nyatakan asumsi, domain, syarat berlaku, dan kondisi yang membuat metode tidak dapat digunakan.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Definisikan konvergensi seragam dengan satu N yang bekerja untuk semua x pada domain setelah ε dipilih. Bandingkan dengan definisi titik demi titik; minta pembaca memeriksa supremum_x|fₙ−f|, bukan hanya tiap titik terpisah.
 
 </details>
 
 <details>
-<summary>C. Strategi pembuktian atau konstruksi: Konvergensi barisan/deret fungsi sebagai pengantar</summary>
+<summary>C. Contoh Konvergensi Titik demi Titik yang Tidak Seragam</summary>
 
-**Brief:** Susun prosedur atau penalaran tahap demi tahap. Jelaskan alasan setiap langkah, bukan hanya menampilkan rumus akhir.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Untuk fₙ(x)=xⁿ pada [0,1], tentukan limit titik demi titik yang diskontinu lalu gunakan fakta limit seragam fungsi kontinu harus kontinu untuk menolak keseragaman. Berikan argumen langsung di dekat x=1 sebagai pemeriksaan alternatif.
 
 </details>
 
 <details>
-<summary>D. Contoh, bukti, dan kontra-contoh: Konvergensi barisan/deret fungsi sebagai pengantar</summary>
+<summary>D. Akibat Konvergensi Seragam bagi Kontinuitas dan Integral</summary>
 
-**Brief:** Berikan contoh terpandu yang sesuai dengan subbab ini, lengkap dengan proses penyelesaian, interpretasi, dan pemeriksaan hasil.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Nyatakan bahwa limit seragam fungsi kontinu tetap kontinu dan, pada interval terbatas dengan syarat integrabilitas yang sesuai, limit dapat dipertukarkan dengan integral. Sertakan contoh yang memenuhi dan contoh konvergensi titik demi titik saja; sebutkan hipotesis.
 
 </details>
 
 <details>
-<summary>E. Implikasi, batas teorema, dan kesalahan umum: Konvergensi barisan/deret fungsi sebagai pengantar</summary>
+<summary>E. Deret Pangkat, Konvergensi Seragam Lokal, dan Operasi Suku</summary>
 
-**Brief:** Terapkan konsep pada variasi soal atau konteks nyata yang sesuai. Bahas kesalahan umum, batas metode, dan cara mengecek jawaban.
-
-**Cakupan isi:** Definisi dan notasi penting, penjelasan bertahap, serta hubungan dengan subbab lain. Gunakan grafik, tabel, diagram, derivasi, atau bukti bila relevan.
-
-**Contoh dan latihan:** Sertakan contoh terselesaikan dan latihan konseptual, prosedural, serta penerapan dengan tingkat kesulitan bertahap.
+**Brief:** Jelaskan bahwa deret pangkat konvergen seragam pada setiap interval tertutup di dalam radius konvergensi sehingga dapat diintegralkan/didiferensiasikan suku demi suku di sana. Bedakan jaminan interior dari kasus ujung; jangan menggeneralisasi operasi turunan ke barisan fungsi sembarang.
 
 </details>
 
 </details>
 
 </details>
-
