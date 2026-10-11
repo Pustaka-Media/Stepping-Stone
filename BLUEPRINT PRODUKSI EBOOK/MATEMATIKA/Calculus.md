@@ -5,8 +5,14 @@
 
 **Prasyarat:** Aljabar sekolah menengah dasar.
 
+**Batas:** Berisi pra-kalkulus tanpa limit formal, turunan, atau integral; asimtot dibaca dari bentuk aljabar dan grafik (rujuk Buku 2 Bab 3), sedangkan laju sesaat serta turunan dibahas mulai Buku 2 dan Buku 3.
+
 <details>
 <summary><strong>Bab 1: Bahasa matematika dan notasi fungsi</strong></summary>
+
+**Fokus:** Menetapkan bahasa himpunan, notasi fungsi, domain-kodomain-daerah hasil, dan pembacaan grafik sebagai dasar seluruh seri kalkulus.
+
+**Batas:** Berhenti pada notasi dan pembacaan; limit, turunan, dan integral belum dipakai, dan nilai mutlak hanya diperkenalkan sebagai jarak pada subbab E.
 
 <details>
 <summary>A. Himpunan Bilangan dan Notasi Interval</summary>
@@ -48,6 +54,10 @@
 <details>
 <summary><strong>Bab 2: Manipulasi aljabar yang diperlukan</strong></summary>
 
+**Fokus:** Melatih manipulasi aljabar berupa faktorisasi, pecahan rasional, akar, dan rasionalisasi yang menjadi prasyarat pengerjaan limit serta turunan.
+
+**Batas:** Hanya manipulasi simbolik dan tabel tanda sederhana; sistem persamaan linear serta pertidaksamaan lanjutan dibahas pada Bab 3, tanpa penggunaan kalkulus.
+
 <details>
 <summary>A. Identitas Aljabar dan Faktorisasi Polinomial</summary>
 
@@ -86,7 +96,55 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Keluarga fungsi dasar</strong></summary>
+<summary><strong>Bab 3: Sistem Persamaan Linear dan Penerapannya dalam Pra-Kalkulus</strong></summary>
+
+**Fokus:** Menyelesaikan sistem persamaan linear dua dan tiga variabel dengan substitusi dan eliminasi serta menafsirkan solusinya secara geometris.
+
+**Batas:** Terbatas pada sistem linear berkoefisien real dengan solusi eksak; matriks, determinan, dan sistem nonlinear lanjutan diserahkan ke buku berikutnya, dan sistem pertidaksamaan tidak dibahas.
+
+<details>
+<summary>A. Metode Substitusi untuk Sistem Dua Variabel</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem dua persamaan linear dua variabel dengan substitusi dan memeriksa solusinya. Cakupan: mengubah salah satu persamaan menjadi bentuk eksplisit, mensubstitusikan ke persamaan lain, menyelesaikan satu variabel, lalu memverifikasi ke kedua persamaan awal. Kedalaman: setiap langkah ditulis lengkap agar kebiasaan kerja sistematis terbentuk sebelum soal cerita. Notasi: pasangan (x,y) sebagai solusi dan penulisan sistem dengan kurung kurawal. Asumsi dan batas: koefisien real dan sistem bersolusi tunggal; kasus tanpa solusi atau tak hingga solusi dibahas pada subbab B. Kesalahan umum: mensubstitusikan hasil ke persamaan yang sama sehingga verifikasi kehilangan makna, dan salah tanda saat memindahkan suku. Keterkaitan: melanjutkan manipulasi aljabar Bab 2 dan menyiapkan penafsiran grafik pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Penafsiran Grafik, Banyaknya Solusi, dan Kasus Khusus</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan banyaknya solusi sistem linear dengan posisi dua garis pada bidang. Cakupan: tiga kemungkinan (berpotongan pada satu titik, sejajar tanpa solusi, berimpit dengan tak hingga solusi) beserta syarat kemiringan dan intersep yang menentukan kasus tersebut. Kedalaman: penjelasan bersifat grafik dan aljabar sederhana, tanpa matriks atau determinan. Notasi: y=mx+c dengan kemiringan m dan intersep c sebagai alat pembanding. Asumsi dan batas: dua garis pada bidang datar; sistem dengan lebih dari dua persamaan diserahkan ke latihan pengayaan. Kesalahan umum: menyimpulkan tak hingga solusi karena kedua persamaan tampak mirip, padahal setelah penyederhanaan sistemnya sejajar tanpa solusi. Keterkaitan: memakai hasil subbab A dan menjadi dasar sistem tiga variabel pada subbab D.
+
+</details>
+
+<details>
+<summary>C. Eliminasi dan Pemilihan Metode yang Efisien</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem linear dengan eliminasi dan memilih metode paling efisien antara substitusi dan eliminasi. Cakupan: menyamakan koefisien satu variabel, menjumlahkan atau mengurangkan persamaan, dan kriteria pemilihan metode berdasarkan bentuk sistem. Kedalaman: dilatih pada sistem berkoefisien bulat, pecahan, dan desimal sederhana. Notasi: penulisan operasi antar-persamaan secara eksplisit agar penelusuran langkah tetap jelas. Asumsi dan batas: sistem linear dua variabel berkoefisien real; eliminasi Gauss formal tidak dituntut di sini. Kesalahan umum: mengurangkan persamaan dengan urutan terbalik lalu salah tanda, dan mengenakan operasi pada satu suku tanpa mengenakannya pada seluruh persamaan. Keterkaitan: melengkapi subbab A-B dan menjadi bekal sistem tiga variabel pada subbab D serta pemodelan Bab 12.
+
+</details>
+
+<details>
+<summary>D. Sistem Tiga Variabel dan Eliminasi Bertahap</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem tiga variabel dengan mengeliminasi variabel secara bertahap hingga tersisa sistem dua variabel. Cakupan: memilih variabel yang paling mudah dieliminasi, menyusun dua persamaan baru, menyelesaikan bertingkat, lalu memverifikasi pada ketiga persamaan. Kedalaman: satu contoh dikerjakan penuh, dilanjutkan latihan berkoefisien kelipatan. Notasi: variabel x, y, z dan penyajian sistem dalam tiga persamaan bernomor. Asumsi dan batas: tepat satu solusi; kasus tanpa solusi serta tak hingga solusi tiga variabel disajikan sebagai pembahasan pengayaan. Kesalahan umum: melompati verifikasi sehingga solusi tidak konsisten tetap dilaporkan, dan mencampur pasangan persamaan sehingga variabel yang sama tereliminasi berulang. Keterkaitan: melanjutkan subbab C dan menyiapkan penerapan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Penerapan: Titik Potong, Parameter, dan Perencanaan Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat memodelkan situasi sederhana sebagai sistem linear dan menafsirkan solusinya dalam konteks. Cakupan: penentuan titik potong dua kurva linear, masalah campuran dan tarif, serta penentuan parameter agar sistem memiliki solusi tertentu. Kedalaman: penekanan pada penetapan variabel, satuan, dan penafsiran hasil, bukan kecepatan berhitung. Notasi: setiap variabel diberi makna dan satuan pada saat didefinisikan. Asumsi dan batas: hubungan antarbesaran linear; masalah yang menuntut fungsi nonlinear diserahkan ke Bab 12 dan buku lanjutan. Kesalahan umum: menukar definisi variabel di tengah pengerjaan sehingga jawaban benar secara aljabar tetapi salah konteks, dan mengabaikan kewajaran solusi seperti nilai negatif untuk besaran yang harus positif. Keterkaitan: merangkum bab ini dan menyiapkan pemodelan lengkap pada Bab 12 serta pengerjaan sistem pada Buku 17.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Keluarga Fungsi Elementer: Polinomial, Rasional, Eksponensial, Logaritma, dan Trigonometri</strong></summary>
+
+**Fokus:** Memetakan keluarga fungsi elementer beserta bentuk grafik dasar, domain bawaan, dan perilaku ujungnya sebagai bahan pemilihan model.
+
+**Batas:** Pembacaan bentuk, grafik, dan sifat dasar; hukum logaritma lanjutan ada di Bab 6, penyelesaian segitiga di Bab 8, sedangkan turunan dan integral fungsi ini dibahas pada Buku 3, Buku 4, dan Buku 7.
 
 <details>
 <summary>A. Polinomial: Derajat, Akar, dan Perilaku Ujung</summary>
@@ -126,7 +184,106 @@
 </details>
 
 <details>
-<summary><strong>Bab 4: Trigonometri untuk kalkulus</strong></summary>
+<summary><strong>Bab 5: Barisan, Notasi Sigma, dan Pola Bilangan</strong></summary>
+
+**Fokus:** Mengenalkan barisan, notasi sigma, serta pola aritmetika dan geometri sebagai bekal deret dan aproksimasi pada Buku 10.
+
+**Batas:** Terbatas pada pola diskret dan penjumlahan berhingga; kekonvergenan deret tak hingga, uji konvergensi, dan deret pangkat dibahas di Buku 10, sedangkan barisan rekursif lanjutan tidak dibahas.
+
+<details>
+<summary>A. Barisan sebagai Fungsi dari Bilangan Asli</summary>
+
+**Brief:** Tujuan: pembaca dapat memandang barisan sebagai fungsi berdomain bilangan asli dan menuliskan suku ke-n dari rumus eksplisit. Cakupan: notasi a-n, indeks n, barisan hingga dan tak hingga, penentuan beberapa suku pertama, serta penyusunan rumus eksplisit dari pola sederhana. Kedalaman: pola dikenali dari tabel dan grafik agar pembaca memeriksa dugaan, bukan menebak langsung. Notasi: a_n sebagai suku ke-n dan kurung kurawal untuk menyatakan barisan. Asumsi dan batas: n bilangan asli; limit barisan tidak dipakai di sini karena dibahas di Buku 10. Kesalahan umum: menganggap indeks selalu mulai dari satu padahal soal dapat memulai dari nol, dan menyimpulkan rumus dari beberapa suku tanpa menguji suku berikutnya. Keterkaitan: melanjutkan pembacaan pola pada Bab 4 dan menyiapkan notasi sigma pada subbab C.
+
+</details>
+
+<details>
+<summary>B. Barisan Aritmetika dan Geometri</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan barisan aritmetika dan geometri serta menentukan suku ke-n beserta beda atau rasionya. Cakupan: rumus suku ke-n aritmetika dan geometri, penentuan suku tengah, serta penerapan pada pola pertumbuhan dan peluruhan diskret. Kedalaman: rumus diturunkan dengan mengamati pola selisih dan rasio, bukan dihafal. Notasi: b sebagai beda, r sebagai rasio dengan syarat r tidak nol. Asumsi dan batas: barisan hingga untuk penerapan langsung; bentuk kontinu dan eksponen real dirujuk ke Bab 6. Kesalahan umum: memakai rumus geometri pada barisan aritmetika, dan menghitung rasio secara terbalik sehingga r menjadi kebalikannya. Keterkaitan: melanjutkan subbab A dan menyiapkan penjumlahan suku pada subbab D.
+
+</details>
+
+<details>
+<summary>C. Notasi Sigma dan Sifat Penjumlahan</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca, menulis, dan memanipulasi penjumlahan dalam notasi sigma. Cakupan: bentuk penjumlahan berindeks, pergeseran indeks, pemisahan jumlah, pengeluaran faktor konstan, dan penjumlahan berhingga sederhana. Kedalaman: sifat penjumlahan ditunjukkan melalui penulisan suku demi suku agar notasi tidak terasa sebagai aturan tanpa alasan. Notasi: k sebagai indeks penjumlahan, m batas bawah, dan n batas atas. Asumsi dan batas: penjumlahan berhingga atas bilangan real; deret tak hingga dan ujinya ada di Buku 10. Kesalahan umum: menukar batas atas dan bawah lalu menganggap hasilnya sama, dan memakai indeks yang sama untuk dua penjumlahan berbeda dalam satu ekspresi. Keterkaitan: melanjutkan subbab A-B dan menjadi alat pada subbab D-E serta Buku 10.
+
+</details>
+
+<details>
+<summary>D. Jumlah Suku Barisan Aritmetika dan Geometri</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung jumlah n suku pertama barisan aritmetika dan geometri serta memilih rumus yang tepat. Cakupan: rumus jumlah aritmetika, rumus jumlah geometri, penanganan kasus rasio sama dengan satu, dan penerapan pada masalah akumulasi sederhana. Kedalaman: rumus aritmetika diturunkan melalui pasangan suku berjumlah tetap, rumus geometri melalui teknik perkalian rasio. Notasi: S_n sebagai jumlah n suku pertama. Asumsi dan batas: jumlah berhingga; deret geometri tak hingga beserta syarat rasionya dibahas di Buku 10. Kesalahan umum: memakai rumus deret geometri ketika rasionya satu sehingga terjadi pembagian nol, dan salah menentukan banyak suku saat batas barisan bukan indeks awal. Keterkaitan: melanjutkan subbab B-C dan menyiapkan pola pertumbuhan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Pola Bilangan, Induksi Awal, dan Penerapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa dugaan pola bilangan dan memakai induksi matematika sederhana untuk membuktikannya. Cakupan: pola bilangan kuadrat dan kubus, penjumlahan berurutan, langkah dasar dan langkah induksi, serta penerapan pada masalah susunan dan pertumbuhan. Kedalaman: induksi diperkenalkan sebagai alat verifikasi pola, bukan kajian formal penuh yang ada di Buku 18. Notasi: pernyataan P(n) dan implikasi dari P(k) ke P(k+1). Asumsi dan batas: pernyataan berindeks bilangan asli dengan bentuk sederhana; kekonvergenan diserahkan ke Buku 10. Kesalahan umum: membuktikan beberapa kasus lalu menganggap pola berlaku umum, dan pada langkah induksi memakai pernyataan yang justru sedang dibuktikan. Keterkaitan: merangkum bab dan menyiapkan barisan serta deret pada Buku 10 Bab 1-3.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Fungsi Logaritma Lanjutan: Hukum, Persamaan, dan Skala Logaritmik</strong></summary>
+
+**Fokus:** Menerapkan hukum logaritma untuk menyelesaikan persamaan eksponen dan logaritma serta membaca data pada skala logaritmik.
+
+**Batas:** Berfokus pada manipulasi dan penerapan; definisi serta hubungan invers dengan eksponen dirujuk ke Bab 4 C, sedangkan turunan dan integral fungsi logaritma dibahas di Buku 4 dan deretnya di Buku 10.
+
+<details>
+<summary>A. Hukum Logaritma dan Penyederhanaan Ekspresi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai hukum hasil kali, hasil bagi, dan pangkat untuk menyederhanakan ekspresi logaritma. Cakupan: hukum-hukum logaritma, syarat argumen positif, serta penggabungan dan pemecahan ekspresi logaritma. Kedalaman: setiap hukum dipakai bersama penulisan syarat domain agar kebiasaan memeriksa keabsahan langkah terbentuk. Notasi: log_a x dengan a positif dan tidak sama dengan satu, serta x positif. Asumsi dan batas: bilangan real positif; logaritma bilangan negatif dan kompleks di luar cakupan. Kesalahan umum: menganggap logaritma jumlah sama dengan jumlah logaritma, dan menerapkan hukum pangkat pada pangkat bervariabel tanpa memeriksa syarat argumen. Keterkaitan: melanjutkan hubungan invers pada Bab 4 C dan menyiapkan penyelesaian persamaan pada subbab B-C.
+
+</details>
+
+<details>
+<summary>B. Menyelesaikan Persamaan Eksponen</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan persamaan eksponen dengan menyamakan basis atau memakai logaritma. Cakupan: bentuk kesamaan basis, bentuk dengan basis berbeda, penggunaan logaritma alami, dan pemeriksaan solusi. Kedalaman: pemilihan strategi dibahas lebih dahulu sebelum perhitungan, dengan penekanan pada efisiensi. Notasi: basis a positif dan tidak sama dengan satu, serta ln untuk logaritma alami. Asumsi dan batas: satu basis dengan eksponen linear atau kuadrat sederhana; sistem persamaan eksponen diserahkan ke latihan pengayaan. Kesalahan umum: mencoret basis tanpa memastikan kesamaan basis, dan melaporkan solusi yang membuat ekspresi asal tak terdefinisi. Keterkaitan: memakai hukum subbab A dan menjadi bekal persamaan logaritma pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Menyelesaikan Persamaan Logaritma dan Solusi Palsu</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan persamaan logaritma dan mengenali solusi palsu yang muncul akibat manipulasi. Cakupan: bentuk logaritma sama dengan konstanta, kesamaan dua logaritma, penggabungan logaritma, dan pemeriksaan akhir ke domain asal. Kedalaman: setiap solusi wajib diuji ke persamaan asal, dan alasan munculnya solusi palsu dijelaskan melalui pelebaran domain. Notasi: syarat argumen positif ditulis sebelum penyelesaian, bukan sesudahnya. Asumsi dan batas: persamaan logaritma sederhana; pertidaksamaan logaritma diserahkan ke latihan dan Buku 5. Kesalahan umum: langsung menyimpulkan kesamaan argumen tanpa memeriksa tanda, sehingga solusi yang membuat argumen negatif tetap diterima. Keterkaitan: melanjutkan subbab B dan menyiapkan penerapan berskala pada subbab D-F.
+
+</details>
+
+<details>
+<summary>D. Perubahan Basis dan Perbandingan Skala</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah basis logaritma dan membandingkan besaran yang berbeda skala. Cakupan: rumus perubahan basis, hubungan logaritma basis a dengan logaritma alami, penggunaan basis sepuluh dan e, serta perbandingan orde besaran. Kedalaman: rumus perubahan basis diturunkan dari definisi lalu dilatih pada perhitungan nilai logaritma. Notasi: log_a x, log x untuk basis sepuluh, dan ln x untuk basis e. Asumsi dan batas: argumen positif dan ketelitian perhitungan dibatasi angka penting yang dibahas pada Bab 10. Kesalahan umum: menuliskan pembagian dua logaritma sebagai logaritma hasil bagi, dan menukar posisi basis dengan argumen. Keterkaitan: melanjutkan subbab A-C dan menyiapkan pembacaan skala pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Skala Logaritmik, Setengah Log, dan Pembacaan Grafik</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca dan membuat grafik pada skala logaritmik serta mengenali pola eksponensial dan pangkat dari kelurusan grafik. Cakupan: skala setengah log dan log-log, pelinieran hubungan eksponensial dan pangkat melalui dua titik, serta contoh data berentang lebar. Kedalaman: pembacaan grafik ditekankan; pelinieran dilatih pada data sederhana tanpa analisis regresi formal. Notasi: label sumbu logaritmik, orde besaran, dan satuan pada sumbu. Asumsi dan batas: data positif; kuadrat terkecil dan uji kebaikan suai diserahkan ke Buku 17. Kesalahan umum: membaca jarak pada skala logaritmik sebagai jarak aritmetika, dan menandai titik nol pada sumbu logaritmik. Keterkaitan: melanjutkan subbab D dan menyiapkan penerapan pada subbab F serta pemodelan Bab 12.
+
+</details>
+
+<details>
+<summary>F. Penerapan: Bunga Majemuk, Pertumbuhan, dan pH</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan fungsi logaritma pada model keuangan, pertumbuhan, dan skala kimia dengan menetapkan variabel serta satuan. Cakupan: bunga majemuk, waktu ganda melalui logaritma, laju pertumbuhan relatif, dan skala pH sebagai negatif logaritma konsentrasi ion hidrogen. Kedalaman: rumus dipakai dengan penafsiran parameter; penurunan ringkas dan arahan ke Buku 16 untuk model kontinu. Notasi: P pokok, r laju per periode, n banyak penggabungan per tahun, t waktu, dan konsentrasi molar. Asumsi dan batas: laju konstan tanpa setoran tambahan; model logistik dan pertumbuhan terbatas ada di Buku 16. Kesalahan umum: mencampur satuan waktu pada laju dan waktu sehingga hasil meleset satu orde, dan menganggap perubahan pH satu satuan berarti perubahan konsentrasi linear. Keterkaitan: merangkum bab dan menyiapkan pemodelan pada Bab 12 serta penerapan pada Buku 16.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Trigonometri untuk kalkulus</strong></summary>
+
+**Fokus:** Menguasai radian, lingkaran satuan, identitas dasar, dan grafik fungsi trigonometri sebagai bekal limit serta turunan trigonometri.
+
+**Batas:** Identitas lanjutan dan teknik integrasi trigonometri diserahkan ke Buku 7; penyelesaian segitiga sembarang ada di Bab 8; turunan trigonometri dibahas di Buku 3 Bab 4.
 
 <details>
 <summary>A. Lingkaran Satuan, Sudut, dan Ukuran Radian</summary>
@@ -166,7 +323,55 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Transformasi dan komposisi fungsi</strong></summary>
+<summary><strong>Bab 8: Trigonometri Segitiga: Aturan Sinus, Aturan Kosinus, dan Aplikasi</strong></summary>
+
+**Fokus:** Menyelesaikan segitiga sembarang dengan aturan sinus dan kosinus serta menerapkan trigonometri pada masalah jarak dan sudut.
+
+**Batas:** Berfokus pada segitiga dan hubungan sudut-sisi; identitas lanjutan, grafik, serta turunan fungsi trigonometri dirujuk ke Bab 7 dan Buku 3, sedangkan vektor dua dimensi dibahas di Buku 12.
+
+<details>
+<summary>A. Segitiga Siku-Siku, Perbandingan Trigonometri, dan Sudut Elevasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai perbandingan trigonometri untuk mencari sisi atau sudut segitiga siku-siku dan menafsirkan sudut elevasi serta depresi. Cakupan: definisi sinus, kosinus, dan tangen melalui sisi segitiga, hubungan kebalikan, pemilihan perbandingan yang tepat, dan aplikasi tinggi tak terukur. Kedalaman: pemodelan gambar dikerjakan sebelum perhitungan agar soal cerita tidak dikerjakan dengan menebak rumus. Notasi: sisi depan, samping, dan miring relatif terhadap sudut acuan, serta satuan derajat dan radian. Asumsi dan batas: bidang datar dan segitiga siku-siku; pengukuran nyata beserta galatnya dibahas pada Bab 10. Kesalahan umum: memakai perbandingan yang salah karena sudut acuan diganti tanpa menyesuaikan sisi, dan mencampur derajat dengan radian pada kalkulator. Keterkaitan: melanjutkan Bab 7 dan menyiapkan aturan sinus serta kosinus pada subbab B-C.
+
+</details>
+
+<details>
+<summary>B. Aturan Sinus dan Kasus Ambigu</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai aturan sinus untuk menyelesaikan segitiga dan mengenali kemungkinan dua solusi pada kasus ambigu. Cakupan: perbandingan sisi dengan sinus sudut di hadapannya, penentuan unsur yang belum diketahui, syarat munculnya satu atau dua segitiga, dan pemeriksaan jumlah sudut. Kedalaman: kasus ambigu dibahas melalui sketsa dan pemeriksaan keberadaan solusi, bukan sekadar penerapan rumus. Notasi: huruf besar untuk sudut dan huruf kecil untuk sisi di hadapannya. Asumsi dan batas: segitiga bidang datar dengan sudut lancip atau tumpul; geometri bola di luar cakupan. Kesalahan umum: memakai fungsi invers sinus lalu melaporkan hanya sudut lancip padahal sudut tumpul juga memenuhi, dan memasangkan sisi dengan sudut yang bukan di hadapannya. Keterkaitan: melanjutkan subbab A dan menyiapkan aturan kosinus pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Aturan Kosinus dan Penentuan Sisi serta Sudut</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai aturan kosinus ketika aturan sinus tidak dapat diterapkan langsung. Cakupan: bentuk aturan kosinus, penerapan pada dua sisi dengan sudut apit atau tiga sisi, serta penurunan aturan kosinus dari teorema Pythagoras. Kedalaman: pemilihan aturan dilatih berdasarkan data yang tersedia lebih dahulu. Notasi: sudut apit diberi lambang dan sisi di hadapannya dinyatakan dengan huruf kecil yang bersesuaian. Asumsi dan batas: segitiga bidang datar; sudut tumpul dijangkau melalui tanda kosinus. Kesalahan umum: memakai aturan kosinus pada pasangan sisi-sudut yang tidak diapit, dan salah tanda pada suku koreksi ketika sudut yang diapit tumpul. Keterkaitan: melanjutkan subbab B dan menjadi bekal luas segitiga pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Luas Segitiga dan Rumus Alternatif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung luas segitiga dengan beberapa rumus sesuai data yang tersedia. Cakupan: rumus setengah hasil kali dua sisi dengan sinus sudut apit, rumus luas melalui setengah keliling, dan pemeriksaan satuan luas. Kedalaman: setiap rumus diturunkan ringkas dari hubungan tinggi dan sisi agar tidak dihafal terpisah. Notasi: lambang setengah keliling dan sudut apit beserta sisi di hadapannya. Asumsi dan batas: segitiga bidang datar; luas daerah lengkung melalui integral ada di Buku 8. Kesalahan umum: memakai sudut yang bukan sudut apit pada rumus sinus, dan salah menghitung setengah keliling sehingga akar pada rumus luas menghasilkan nilai tak real. Keterkaitan: melanjutkan subbab C dan menyiapkan penerapan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Aplikasi: Jarak, Navigasi, dan Pengukuran Tak Langsung</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan sinus, aturan kosinus, dan rumus luas untuk mengukur jarak atau tinggi yang sulit dijangkau. Cakupan: penentuan jarak melalui dua pengamatan, arah dan bantalan sederhana, tinggi objek dari dua posisi, serta pemeriksaan kewajaran hasil. Kedalaman: setiap soal dimulai dengan sketsa, penetapan variabel, dan penetapan satuan sebelum perhitungan. Notasi: sudut pengamatan, jarak dasar pengamatan, dan satuan panjang yang konsisten. Asumsi dan batas: bidang datar dan pengukuran ideal; kelengkungan Bumi serta galat instrumen dirujuk ke cabang lain dan Bab 10. Kesalahan umum: mencampur satuan panjang dan sudut dalam satu perhitungan, dan memakai selisih sudut pengamatan secara terbalik sehingga jarak terhitung tidak wajar. Keterkaitan: merangkum bab dan menyiapkan vektor dua dimensi serta gerak proyektil pada Buku 3 dan Buku 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Transformasi dan komposisi fungsi</strong></summary>
+
+**Fokus:** Menyusun fungsi baru melalui translasi, peregangan, pencerminan, komposisi, dan invers beserta pemeriksaan domainnya.
+
+**Batas:** Dibahas pada tingkat rumus dan grafik; aturan turunan komposisi ada di Buku 4 Bab 2 dan pembahasan mendalam invers trigonometri ada di Buku 4 Bab 5.
 
 <details>
 <summary>A. Translasi, Refleksi, dan Peregangan Grafik</summary>
@@ -206,7 +411,55 @@
 </details>
 
 <details>
-<summary><strong>Bab 6: Koordinat, garis, dan laju perubahan awal</strong></summary>
+<summary><strong>Bab 10: Angka Penting, Notasi Ilmiah, dan Estimasi Orde Besaran</strong></summary>
+
+**Fokus:** Mengelola ketelitian numerik, notasi ilmiah, dan estimasi orde besaran agar hasil perhitungan pra-kalkulus dilaporkan secara jujur dan konsisten.
+
+**Batas:** Terbatas pada pengelolaan angka dan pelaporan hasil; analisis galat formal, propagasi galat, dan stabilitas numerik dibahas di Buku 17, sedangkan penulisan satuan SI lengkap ada pada buku bidang terkait.
+
+<details>
+<summary>A. Notasi Ilmiah dan Pengelolaan Bilangan Sangat Besar atau Kecil</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis dan mengoperasikan bilangan dalam notasi ilmiah serta memilih bentuk yang layak untuk konteksnya. Cakupan: bentuk baku dengan koefisien antara satu dan sepuluh, konversi dari notasi desimal, perkalian dan pembagian, serta penjumlahan melalui penyamaan eksponen. Kedalaman: operasi dilatih dengan dan tanpa alat bantu agar kesalahan eksponen terdeteksi. Notasi: koefisien dan eksponen bulat, serta satuan yang mengikuti bilangan. Asumsi dan batas: bilangan real berpresisi terbatas; aritmetika presisi mesin dan pembulatan biner diserahkan ke Buku 17. Kesalahan umum: menulis koefisien di luar rentang baku, dan menjumlahkan dua bilangan bereksponen berbeda tanpa menyetarakan pangkatnya. Keterkaitan: melanjutkan manipulasi pangkat Bab 2 dan menyiapkan pengelolaan ketelitian pada subbab B-C.
+
+</details>
+
+<details>
+<summary>B. Angka Penting dan Aturan Pembulatan dalam Perhitungan</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan banyak angka penting yang layak dilaporkan pada hasil operasi hitung. Cakupan: aturan angka penting pada perkalian dan pembagian serta penjumlahan dan pengurangan, pembulatan bertahap, dan pembedaan angka pasti dari angka hasil ukur. Kedalaman: aturan dipakai konsisten pada contoh disertai alasan mengapa pelaporan berlebih menyesatkan pembaca. Notasi: penulisan hasil beserta satuan dan jumlah angka penting yang jelas. Asumsi dan batas: data berasal dari pengukuran tunggal; ketidakpastian baku dan propagasi galat dibahas di Buku 17. Kesalahan umum: melaporkan seluruh digit yang tampil pada alat hitung, dan membulatkan di tengah perhitungan sehingga galat menumpuk. Keterkaitan: melanjutkan subbab A dan menyiapkan estimasi serta pemeriksaan kewajaran pada subbab D-E.
+
+</details>
+
+<details>
+<summary>C. Ketidakpastian Sederhana dan Penulisan Hasil Ukur</summary>
+
+**Brief:** Tujuan: pembaca dapat melaporkan hasil ukur sebagai nilai beserta ketidakpastian dan satuan yang konsisten. Cakupan: penulisan nilai beserta ketidakpastian absolut dan relatif, perbedaan variasi acak dari bias sistematis, serta penyesuaian banyak angka pada ketidakpastian. Kedalaman: konsep diperkenalkan secara kualitatif melalui contoh sederhana tanpa statistika formal. Notasi: lambang ketidakpastian, nilai rata-rata, dan satuan yang menyertai keduanya. Asumsi dan batas: satu hingga tiga pengukuran ulang; deviasi baku dan interval kepercayaan ada di Buku 17. Kesalahan umum: menulis ketidakpastian dengan terlalu banyak angka, dan menyatakan hasil lebih teliti daripada kemampuan alat ukur yang dipakai. Keterkaitan: melanjutkan subbab B dan menyiapkan estimasi orde besaran pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Estimasi Orde Besaran dan Pemeriksaan Kewajaran</summary>
+
+**Brief:** Tujuan: pembaca dapat membuat estimasi cepat orde besaran dan memakainya untuk memeriksa kewajaran hasil perhitungan. Cakupan: pembulatan agresif, estimasi bertahap dengan asumsi yang dinyatakan, pemeriksaan dimensi, dan penandaan hasil yang menyimpang jauh dari perkiraan. Kedalaman: latihan memakai soal berdata tidak lengkap agar pembaca terbiasa menetapkan asumsi. Notasi: tanda pendekatan untuk hasil pembulatan dan pernyataan asumsi yang menyertainya. Asumsi dan batas: estimasi dipakai untuk memeriksa kewajaran, bukan menggantikan perhitungan teliti. Kesalahan umum: memakai hasil estimasi sebagai jawaban akhir tanpa perhitungan, dan mengabaikan satuan sehingga perbandingan antar besaran menjadi tidak bermakna. Keterkaitan: melanjutkan subbab B-C dan menjadi bekal pemeriksaan hasil pada subbab E serta pemodelan Bab 12.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil dan Etika Pelaporan Angka</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil akhir dari sudut besaran, satuan, tanda, dan kelayakan pelaporan. Cakupan: daftar periksa pemeriksaan hasil, penandaan asumsi, penanganan nilai negatif atau nol pada konteks yang menuntut nilai positif, serta penyajian hasil agar dapat direproduksi. Kedalaman: daftar periksa dilatih pada contoh yang memuat kesalahan tersembunyi agar pembaca terbiasa mengaudit pekerjaannya sendiri. Notasi: penulisan hasil akhir yang memuat nilai, satuan, dan penanda asumsi. Asumsi dan batas: lingkup satu soal; audit perhitungan berskala besar dan penggunaan perangkat lunak ada di Buku 17. Kesalahan umum: mencantumkan hasil tanpa satuan, dan menyembunyikan asumsi sehingga hasil tidak dapat direproduksi pembaca lain. Keterkaitan: merangkum bab dan menyiapkan pelaporan hasil pada Bab 12 serta Buku 17.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Koordinat, garis, dan laju perubahan awal</strong></summary>
+
+**Fokus:** Menghubungkan koordinat, kemiringan garis sekan, dan laju perubahan rata-rata sebagai jembatan menuju gagasan turunan.
+
+**Batas:** Laju perubahan dibahas sebagai rata-rata pada interval; laju sesaat, limit, dan definisi turunan baru muncul di Buku 2 dan Buku 3.
 
 <details>
 <summary>A. Koordinat Kartesius, Jarak, dan Kemiringan Garis</summary>
@@ -244,6 +497,58 @@
 </details>
 
 </details>
+
+<details>
+<summary><strong>Bab 12: Pemodelan Awal: Menerjemahkan Situasi ke Fungsi, Grafik, dan Satuan</strong></summary>
+
+**Fokus:** Menjalankan siklus pemodelan awal dari situasi nyata ke variabel, fungsi, grafik, dan pemeriksaan kewajaran dengan penetapan asumsi yang jujur.
+
+**Batas:** Model elementer berbasis fungsi pra-kalkulus; model kalkulus, model persamaan diferensial, dan penaksiran parameter lanjutan diserahkan ke Buku 16 dan Buku 17.
+
+<details>
+<summary>A. Menetapkan Variabel, Besaran, dan Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan variabel bebas, variabel terikat, dan satuan pada situasi yang dinyatakan dalam narasi. Cakupan: pemilihan lambang, penulisan definisi variabel beserta satuan, pembedaan besaran masukan dan keluaran, serta pencatatan rentang nilai yang masuk akal. Kedalaman: penekanan pada penulisan definisi yang dapat dibaca ulang orang lain sebelum rumus disusun. Notasi: penulisan fungsi beserta penjelasan lambang, satuan, dan domain konteksnya. Asumsi dan batas: situasi dengan satu variabel bebas utama; model multivariabel ada di Buku 13. Kesalahan umum: memakai satu lambang untuk dua besaran berbeda, dan menetapkan satuan hanya pada hasil akhir sehingga rumus menjadi tidak konsisten saat diverifikasi. Keterkaitan: melanjutkan pengelolaan satuan Bab 10 dan menjadi dasar penyusunan rumus pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Dari Narasi ke Rumus: Pola Linear, Kuadrat, dan Eksponensial</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih bentuk fungsi yang sesuai dengan pola perubahan yang dinyatakan pada situasi. Cakupan: pengenalan laju perubahan tetap, perubahan bertingkat, dan perubahan relatif tetap, serta penyusunan rumus dari dua titik data. Kedalaman: pemilihan bentuk fungsi dibahas lebih dahulu dari pola kata dan tabel, baru penentuan parameter. Notasi: bentuk linear, kuadrat, dan eksponensial beserta makna setiap parameter. Asumsi dan batas: data awal sedikit dan pola sederhana; pencocokan model secara statistik ada di Buku 17. Kesalahan umum: memaksakan model linear pada data yang berubah secara relatif, dan menetapkan parameter tanpa memeriksa satuan sehingga konstanta kehilangan makna. Keterkaitan: melanjutkan subbab A dan memperdalam pembacaan pola pada Bab 6.
+
+</details>
+
+<details>
+<summary>C. Grafik sebagai Alat Pemeriksa Kewajaran Model</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai grafik untuk memeriksa kesesuaian model dengan konteks dan rentang yang masuk akal. Cakupan: penentuan skala sumbu yang layak, pembacaan titik potong dan kemiringan dalam konteks, pembandingan model dengan data, dan pengenalan daerah yang tidak valid. Kedalaman: grafik dipakai sebagai alat pemeriksa, bukan hiasan, dengan penekanan pada interpretasi sumbu beserta satuannya. Notasi: label sumbu beserta satuan, titik data, dan kurva model. Asumsi dan batas: grafik dua dimensi dengan satu variabel bebas; permukaan dan kurva level ada di Buku 13. Kesalahan umum: menggambar grafik tanpa satuan pada sumbu sehingga interpretasi kabur, dan menyimpulkan tren di luar rentang data tanpa peringatan. Keterkaitan: melanjutkan subbab B dan menyiapkan pemeriksaan dimensi pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Pemeriksaan Dimensi dan Konsistensi Skala</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa konsistensi satuan dan skala pada model yang telah disusun. Cakupan: pemeriksaan dimensi setiap suku, penyelarasan satuan sebelum perhitungan, pengecekan besaran hasil, dan penandaan konstanta yang membawa satuan tersembunyi. Kedalaman: pemeriksaan dilakukan pada setiap langkah penyusunan model sehingga kesalahan satuan terdeteksi lebih awal. Notasi: satuan ditulis bersama setiap besaran dan tanda pendekatan dipakai pada hasil pembulatan. Asumsi dan batas: sistem satuan konsisten; konversi satuan majemuk lanjutan diserahkan ke buku bidang. Kesalahan umum: menjumlahkan dua suku bersatuan berbeda, dan menganggap konstanta model sebagai bilangan tanpa satuan padahal satuannya menentukan makna. Keterkaitan: melanjutkan subbab C dan menyiapkan analisis asumsi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Asumsi, Batas Model, dan Sumber Galat</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan asumsi model dan mengidentifikasi sumber galat sehingga batas keberlakuan model dapat dijelaskan. Cakupan: asumsi lazim berupa idealitas dan proporsionalitas, galat pengukuran, galat model, serta penyebab penyimpangan prediksi. Kedalaman: pembaca dilatih membedakan galat model dari galat hitung dan menuliskan batas pemakaian model secara eksplisit. Notasi: pernyataan asumsi bernomor dan penandaan rentang berlaku model. Asumsi dan batas: pembahasan bersifat kualitatif; analisis galat numerik terperinci ada di Buku 17. Kesalahan umum: menyembunyikan asumsi agar hasil tampak lebih tepat, dan menyimpulkan berlaku umum dari satu contoh yang dipengaruhi kondisi khusus. Keterkaitan: melanjutkan subbab D dan menyiapkan pelaporan proyek pada subbab F.
+
+</details>
+
+<details>
+<summary>F. Proyek Mini: Siklus Pemodelan Lengkap dan Pelaporan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu siklus pemodelan lengkap dari situasi nyata hingga laporan hasil yang dapat diperiksa. Cakupan: pemilihan situasi, penetapan variabel dan satuan, penyusunan model, penggambaran grafik, pemeriksaan dimensi dan kewajaran, penulisan asumsi serta batas, dan penyajian kesimpulan singkat. Kedalaman: proyek berskala kecil dengan data terbatas namun seluruh tahap dijalankan penuh dan ditulis ringkas. Notasi: laporan memuat rumus, satuan, grafik berlabel, dan pernyataan batas model. Asumsi dan batas: tanpa perangkat lunak khusus dan tanpa analisis statistik lanjutan; model lanjutan diserahkan ke Buku 16 dan Buku 17. Kesalahan umum: melaporkan kesimpulan tanpa menyebut asumsi, dan menyajikan grafik tanpa satuan sehingga hasil tidak dapat diverifikasi pembaca lain. Keterkaitan: merangkum bab, menutup Buku 1, dan menyiapkan kajian limit, turunan, serta integral pada buku-buku berikutnya.
+
+</details>
+
+</details>
+
 
 </details>
 
