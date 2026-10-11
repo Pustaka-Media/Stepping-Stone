@@ -1712,10 +1712,16 @@
 
 **Fokus:** Memperluas diferensiasi ke hasil kali, hasil bagi, komposisi, hubungan implisit, fungsi invers, eksponensial/logaritma, dan turunan orde tinggi.
 
-**Prasyarat:** Buku 3; kuasai definisi turunan, linearitas, aturan pangkat, dan turunan sinus-kosinus.
+**Batas:** Berfokus pada teknik diferensiasi lanjutan berupa aturan hasil kali, hasil bagi, rantai, implisit, logaritmik, invers, serta fungsi eksponen, logaritma, dan hiperbolik; analisis grafik dan optimisasi ada di Buku 5, deret Taylor serta aproksimasi berorde lebih tinggi di Buku 10, dan teknik integrasi yang memakai substitusi hiperbolik di Buku 7.
 
 <details>
 <summary><strong>Bab 1: Aturan hasil kali dan hasil bagi</strong></summary>
+
+**Fokus:** Membedah turunan hasil kali dan hasil bagi beserta syarat berlakunya.
+
+**Capaian:** Pembaca mampu menurunkan aturan hasil kali dan hasil bagi dari definisi serta menerapkannya pada produk dan rasio fungsi.
+
+**Batas:** Terbatas pada dua faktor pokok; aturan rantai untuk komposisi ada di Bab 2 dan diferensiasi logaritmik untuk produk panjang ada di Bab 8.
 
 <details>
 <summary>A. Aturan Hasil Kali dari Definisi Turunan</summary>
@@ -1757,6 +1763,12 @@
 <details>
 <summary><strong>Bab 2: Aturan rantai dan fungsi komposisi</strong></summary>
 
+**Fokus:** Menurunkan aturan rantai dan menerapkannya pada komposisi bertingkat.
+
+**Capaian:** Pembaca mampu menguraikan fungsi komposisi, memakai notasi Leibniz, dan menerapkan aturan rantai pada rantai bertingkat.
+
+**Batas:** Komposisi fungsi satu variabel; aturan rantai multivariabel ada di Buku 13 Bab 6.
+
 <details>
 <summary>A. Mengurai Fungsi Komposisi menjadi Fungsi Luar dan Dalam</summary>
 
@@ -1796,6 +1808,12 @@
 
 <details>
 <summary><strong>Bab 3: Diferensiasi implisit</strong></summary>
+
+**Fokus:** Mendiferensiasikan hubungan implisit tanpa lebih dahulu menyelesaikan variabelnya.
+
+**Capaian:** Pembaca mampu menurunkan hubungan implisit, menentukan kemiringan serta turunan kedua, dan mengenali titik singular.
+
+**Batas:** Kurva bidang dan hubungan yang dapat didiferensiasi; konstruksi geometris lanjutannya ada di Bab 6 dan aplikasi fisikanya di Bab 10.
 
 <details>
 <summary>A. Kurva Implisit dan Syarat Grafik Lokal</summary>
@@ -1837,6 +1855,12 @@
 <details>
 <summary><strong>Bab 4: Turunan fungsi eksponensial dan logaritma</strong></summary>
 
+**Fokus:** Menurunkan turunan fungsi eksponensial dan logaritma beserta penerapannya pada model pertumbuhan.
+
+**Capaian:** Pembaca mampu menurunkan turunan e^x, a^x, dan logaritma berbagai basis serta menafsirkan parameter model pertumbuhan serta peluruhan.
+
+**Batas:** Fungsi eksponen dan logaritma real; fungsi hiperbolik dibahas di Bab 5 dan deret eksponensial di Buku 10.
+
 <details>
 <summary>A. Turunan Fungsi Eksponensial Alamiah eˣ</summary>
 
@@ -1875,7 +1899,112 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Turunan fungsi invers dan trigonometri invers</strong></summary>
+<summary><strong>Bab 5: Fungsi Hiperbolik dan Inversnya</strong></summary>
+
+**Fokus:** Memperkenalkan fungsi hiperbolik sebagai keluarga elementer yang dibangun dari fungsi eksponen.
+
+**Capaian:** Pembaca mampu memakai definisi, identitas, grafik, turunan, dan invers hiperbolik beserta bentuk logaritmanya.
+
+**Batas:** Definisi, identitas, grafik, dan turunan; antiturunan hiperbolik ada di Buku 6 Bab 3, sedangkan substitusi hiperbolik sebagai teknik integrasi di Buku 7.
+
+<details>
+<summary>A. Definisi sinh, cosh, dan tanh dari Fungsi Eksponen</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan fungsi hiperbolik dari kombinasi eksponen dan mengenali nilainya di titik kunci. Cakupan: definisi sinus, kosinus, dan tangen hiperbolik, nilai di nol, perilaku untuk nilai positif dan negatif, serta domain masing-masing fungsi. Kedalaman: definisi dipakai sebagai titik tolak seluruh bab sehingga identitas dan turunan diturunkan, bukan dihafal. Notasi: penulisan sinh x, cosh x, dan tanh x beserta hubungan dengan e^x dan e^(−x). Asumsi dan batas: variabel real; fungsi hiperbolik kompleks di luar cakupan. Kesalahan umum: menganggap cosh selalu sama dengan cos dan sinh sama dengan sin, sehingga tanda negatif di dalam eksponen terlewat. Keterkaitan: melanjutkan Bab 4 dan menjadi dasar identitas pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Grafik, Paritas, dan Identitas Hiperbolik</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan grafik fungsi hiperbolik dan memakai identitas dasarnya. Cakupan: bentuk grafik sinh, cosh, dan tanh, sifat ganjil dan genap, identitas cosh² x − sinh² x = 1, serta identitas penjumlahan sudut hiperbolik. Kedalaman: identitas diturunkan dari definisi eksponen agar pembaca melihat asal-usulnya. Notasi: penulisan cosh² x dan sinh² x yang dibedakan dari cosh(x²), serta lambang paritas fungsi. Asumsi dan batas: identitas dasar saja; identitas lanjutan dan hubungan dengan trigonometri kompleks tidak dibahas. Kesalahan umum: menuliskan identitas dengan tanda tambah seperti identitas Pythagoras trigonometri, dan salah menafsirkan tanda fungsi untuk masukan negatif. Keterkaitan: melanjutkan subbab A dan menyiapkan penurunan turunan pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Turunan Fungsi Hiperbolik</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan dan menerapkan turunan fungsi hiperbolik. Cakupan: turunan sinh, cosh, dan tanh, kesimetrian pola turunan, serta penerapan pada fungsi bersusun melalui aturan rantai. Kedalaman: penurunan ditampilkan langsung dari definisi eksponen sehingga tidak bergantung pada hafalan. Notasi: penulisan turunan sinh x sama dengan cosh x tanpa tanda negatif, sebaliknya turunan cosh x sama dengan sinh x tanpa tanda negatif. Asumsi dan batas: hanya turunan orde pertama pada bab ini; antiturunan hiperbolik dibahas di Buku 6 Bab 3. Kesalahan umum: menyisipkan tanda negatif yang berasal dari kebiasaan fungsi trigonometri, padahal pola hiperbolik berbeda pada turunan kosinus. Keterkaitan: melanjutkan subbab B dan menyiapkan invers hiperbolik pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Fungsi Hiperbolik Invers dan Bentuk Logaritmanya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan invers fungsi hiperbolik dalam bentuk logaritma dan menurunkannya. Cakupan: definisi invers sinus dan kosinus hiperbolik, syarat domain, penulisan dalam bentuk logaritma seperti invers sinh x = ln(x + akar(x²+1)), dan turunannya. Kedalaman: pembentukan bentuk logaritma diturunkan dari definisi sehingga pembaca dapat merekonstruksinya. Notasi: penulisan invers dengan awalan ar, serta syarat argumen logaritma positif. Asumsi dan batas: hanya invers sinh, cosh dengan batas domain, dan tanh; cabang lain di luar cakupan. Kesalahan umum: memakai tanda kurang pada bentuk logaritma sehingga argumen logaritma dapat bernilai negatif, dan melupakan pembatasan domain untuk invers kosinus hiperbolik. Keterkaitan: melanjutkan subbab C dan menyiapkan penerapan geometri pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Kurva Rantai dan Penerapan Geometri</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai fungsi hiperbolik untuk memodelkan kurva rantai dan bentuk terkait. Cakupan: kurva rantai sebagai grafik kosinus hiperbolik, penentuan parameter dari dua titik, panjang busur ringkas sebagai pembanding, serta contoh jembatan gantung dan kabel listrik. Kedalaman: model dipakai dengan menetapkan asumsi beban merata dan membandingkannya dengan pendekatan parabola. Notasi: penulisan persamaan kurva rantai beserta parameter skala dan satuan panjang. Asumsi dan batas: kabel tanpa kekakuan dengan beban merata; perhitungan panjang busur secara lengkap memerlukan integral Buku 8. Kesalahan umum: memakai model parabola untuk rentang besar tanpa menyebut galatnya, dan mengabaikan satuan parameter sehingga bentuk kurva tidak konsisten. Keterkaitan: melanjutkan subbab D dan menyiapkan pembahasan substitusi pada subbab F.
+
+</details>
+
+<details>
+<summary>F. Substitusi Hiperbolik sebagai Persiapan Buku 7</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai identitas hiperbolik untuk menyederhanakan bentuk berakar. Cakupan: substitusi bentuk akar x²+a², x²−a², dan a²−x² dengan fungsi hiperbolik, penyederhanaan melalui identitas dasar, dan penentuan batas nilai. Kedalaman: substitusi diperkenalkan sebagai perbandingan terhadap substitusi trigonometri tanpa mengerjakan integral. Notasi: penulisan bentuk substitusi x = a sinh u dan x = a cosh u beserta syarat nilai u. Asumsi dan batas: hanya penyerdehanaan aljabar; teknik integrasi hasilnya dibahas di Buku 7 Bab 7. Kesalahan umum: memilih substitusi yang membuat bentuk akar tetap rumit, dan melupakan penyesuaian batas nilai setelah substitusi. Keterkaitan: menutup Bab 5 dan menyambung ke Buku 6 Bab 3 serta Buku 7 Bab 7.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Diferensiasi Implisit dalam Geometri: Garis Normal, Kurva Konik, dan Ortogonalitas</strong></summary>
+
+**Fokus:** Memakai diferensiasi implisit untuk konstruksi geometri pada kurva implisit.
+
+**Capaian:** Pembaca mampu menyusun garis normal, menghitung garis singgung kurva konik, dan menguji ortogonalitas dua keluarga kurva.
+
+**Batas:** Mekanisme diferensiasi implisit ada di Bab 3; bab ini menerapkan diferensiasi implisit pada konstruksi geometri kurva bidang, sedangkan kelengkungan dan geometri ruang ada di Buku 12 dan optimisasi geometri di Buku 5.
+
+<details>
+<summary>A. Garis Normal pada Kurva Implisit</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan garis normal kurva implisit melalui diferensiasi implisit. Cakupan: penentuan kemiringan singgung implisit, penanganan kemiringan nol dan tak hingga, serta penulisan persamaan normal pada titik tertentu. Kedalaman: penyelesaian menegaskan urutan penentuan titik, kemiringan, lalu persamaan garis. Notasi: penulisan kemiringan implisit sebagai negatif hasil bagi turunan parsial bentuk implisit. Asumsi dan batas: titik yang ditinjau bukan titik singular; penanganan titik singular dibahas pada subbab D. Kesalahan umum: memakai kemiringan singgung sebagai kemiringan normal tanpa membalik dan mengubah tandanya, dan mengabaikan kasus garis vertikal. Keterkaitan: melanjutkan Bab 3 dan menyiapkan penerapan pada kurva konik di subbab B.
+
+</details>
+
+<details>
+<summary>B. Garis Singgung dan Normal pada Kurva Konik</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan garis singgung dan normal pada lingkaran, elips, parabola, dan hiperbola. Cakupan: bentuk baku kurva konik, penentuan kemiringan singgung di titik tertentu, dan pemeriksaan konsistensi dengan bentuk baku. Kedalaman: setiap konik dikerjakan pada satu titik contoh dengan pengecekan hasil melalui bentuk baku. Notasi: penulisan persamaan konik beserta titik singgung dan syarat titik berada pada kurva. Asumsi dan batas: konik berpusat pada sumbu koordinat atau tergeser sederhana; rotasi sumbu tidak dibahas. Kesalahan umum: memakai rumus singgung lingkaran pada elips tanpa menyesuaikan koefisien, dan menyusun garis singgung untuk titik yang tidak berada pada kurva. Keterkaitan: melanjutkan subbab A dan menyiapkan pembahasan ortogonalitas pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Keluarga Kurva Ortogonal dan Syarat Tegak Lurus</summary>
+
+**Brief:** Tujuan: pembaca dapat menguji dan menentukan keluarga kurva yang saling tegak lurus. Cakupan: syarat hasil kali kemiringan dua kurva sama dengan negatif satu, penentuan keluarga ortogonal pada kurva sederhana, dan pemeriksaan melalui titik potong. Kedalaman: penentuan keluarga ortogonal diselesaikan dengan mengganti kemiringan menjadi kebalikan negatifnya lalu menyelesaikan hubungan barunya. Notasi: penulisan kemiringan kedua keluarga dan lambang parameter keluarga kurva. Asumsi dan batas: kurva bidang dengan kemiringan berhingga; pembahasan persamaan diferensial ortogonal lengkap ada di Buku 16. Kesalahan umum: membalik kemiringan tanpa mengubah tanda, dan menyimpulkan ortogonal dari satu titik potong saja. Keterkaitan: melanjutkan subbab B dan menyiapkan pemeriksaan titik singular pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Deteksi Titik Singular melalui Diferensiasi Implisit</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali titik singular kurva implisit dan menafsirkan bentuk kurvanya. Cakupan: syarat penyebut kemiringan bernilai nol, titik dengan kemiringan tak terdefinisi, pengaruh gradien yang hilang, serta contoh kurva berpotong diri. Kedalaman: pembahasan bersifat kualitatif dengan pemeriksaan numerik di sekitar titik agar bentuk lokal terbaca. Notasi: penulisan bentuk implisit beserta turunan parsialnya, dan lambang titik singular. Asumsi dan batas: kurva elementer berderajat rendah; klasifikasi lengkap titik singular dengan turunan orde tinggi di luar cakupan. Kesalahan umum: menyimpulkan tidak ada garis singgung di titik singular, padahal kurva dapat memiliki dua cabang dengan kemiringan berbeda. Keterkaitan: melanjutkan subbab C dan menyiapkan latihan terpadu pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Latihan Terpadu Geometri Implisit</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil geometri kurva implisit melalui sketsa dan substitusi balik. Cakupan: pemeriksaan titik pada kurva, pemeriksaan tegak lurus, konsistensi kemiringan dengan sketsa, dan rangkaian latihan campuran. Kedalaman: setiap hasil diperiksa dengan dua cara berbeda sebelum dinyatakan sahih. Notasi: penulisan hasil beserta titik singgung dan nilai kemiringan. Asumsi dan batas: kurva implisit elementer; verifikasi simbolik otomatis di luar cakupan. Kesalahan umum: menerima hasil hanya karena satu titik memenuhi, dan mengabaikan pemeriksaan apakah hasilnya berupa garis yang benar-benar menyinggung. Keterkaitan: merangkum Bab 6 dan menyiapkan penerapan model fisika pada Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Turunan fungsi invers dan trigonometri invers</strong></summary>
+
+**Fokus:** Menurunkan turunan fungsi invers dan trigonometri invers beserta syarat nilai utamanya.
+
+**Capaian:** Pembaca mampu menurunkan turunan fungsi invers lokal serta rumus arcsin, arccos, dan arctan beserta penerapannya.
+
+**Batas:** Rumus turunan pada interval nilai utama; pembahasan rigor kekontinuan invers dan negasi definisi ada di Buku 18.
 
 <details>
 <summary>A. Teorema Turunan Fungsi Invers Lokal</summary>
@@ -1915,7 +2044,13 @@
 </details>
 
 <details>
-<summary><strong>Bab 6: Diferensiasi logaritmik dan turunan orde tinggi</strong></summary>
+<summary><strong>Bab 8: Diferensiasi logaritmik dan turunan orde tinggi</strong></summary>
+
+**Fokus:** Memakai diferensiasi logaritmik dan menangani turunan orde tinggi.
+
+**Capaian:** Pembaca mampu mendiferensiasikan produk panjang dan pangkat bervariabel serta menuliskan turunan orde tinggi beserta polanya.
+
+**Batas:** Bentuk produk dan pangkat bervariabel; penerapan laju relatif ada di Bab 9 dan deret Taylor di Buku 10.
 
 <details>
 <summary>A. Diferensiasi Logaritmik untuk Produk dan Pangkat Berubah</summary>
@@ -1954,6 +2089,189 @@
 
 </details>
 
+<details>
+<summary><strong>Bab 9: Diferensiasi Logaritmik Terapan: Laju Relatif, Elastisitas, dan Skala Logaritmik</strong></summary>
+
+**Fokus:** Menerapkan diferensiasi logaritmik pada laju relatif, elastisitas, dan skala logaritmik.
+
+**Capaian:** Pembaca mampu menghitung laju relatif, menafsirkan elastisitas, dan membaca laju pertumbuhan pada skala logaritmik.
+
+**Batas:** Aplikasi ekonomi dan populasi sederhana; optimisasi keuntungan ada di Buku 5 Bab 10 dan pencocokan model pada data ada di Buku 17.
+
+<details>
+<summary>A. Laju Relatif sebagai Turunan Logaritma</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan laju relatif suatu besaran sebagai turunan logaritmanya. Cakupan: definisi laju relatif, hubungannya dengan turunan biasa dan nilai besaran, serta penafsiran dalam persen per satuan waktu. Kedalaman: hubungan diturunkan dari aturan rantai pada logaritma sehingga makna relatifnya jelas. Notasi: penulisan laju relatif sebagai turunan logaritma beserta satuan per waktu. Asumsi dan batas: besaran bernilai positif; penanganan nilai nol atau negatif dibahas sebagai kasus khusus. Kesalahan umum: menafsirkan laju relatif sebagai laju mutlak, dan mengabaikan syarat positif sehingga logaritma tidak terdefinisi. Keterkaitan: melanjutkan Bab 8 dan menyiapkan pembahasan elastisitas pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Elastisitas sebagai Laju Relatif Berskala</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan menafsirkan elastisitas suatu fungsi. Cakupan: definisi elastisitas sebagai hasil bagi laju relatif keluaran dan masukan, hubungannya dengan turunan logaritma, serta penafsiran elastis, inelastis, dan satuan. Kedalaman: penafsiran ditekankan lebih dahulu, perhitungan menyusul, dan hasil diterjemahkan kembali ke konteks ekonomi. Notasi: penulisan elastisitas dengan lambang khusus beserta penulisan turunan logaritma. Asumsi dan batas: fungsi satu variabel dengan nilai positif; elastisitas multivariabel tidak dibahas. Kesalahan umum: mencampur elastisitas dengan kemiringan, dan mengabaikan titik acuan ketika menafsirkan nilai elastisitas. Keterkaitan: melanjutkan subbab A dan menyiapkan pembacaan skala logaritmik pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Skala Logaritmik dan Penaksiran Orde Pertumbuhan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai skala logaritmik untuk menaksir orde pertumbuhan. Cakupan: pelinieran fungsi eksponen dan pangkat pada plot log, pembacaan kemiringan sebagai parameter pertumbuhan, dan penaksiran dengan dua titik data. Kedalaman: pembacaan grafik dipakai untuk menaksir, sedangkan penetapan model tetap melalui perhitungan. Notasi: penulisan logaritma natural dan basis sepuluh beserta label sumbu log. Asumsi dan batas: data positif dan berjarak cukup; pencocokan model secara statistik ada di Buku 17. Kesalahan umum: membaca kemiringan pada skala log sebagai laju linear, dan menyimpulkan orde pertumbuhan hanya dari dua titik tanpa memeriksa kelinearan. Keterkaitan: melanjutkan subbab B dan menyiapkan aplikasi pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Aplikasi: Pertumbuhan Ekonomi, Populasi, dan Peluruhan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan laju relatif pada model pertumbuhan dan peluruhan. Cakupan: laju pertumbuhan majemuk, waktu ganda, peluruhan radioaktif sederhana, dan perbandingan laju antar besaran berbeda skala. Kedalaman: parameter model ditafsirkan beserta satuannya, dan hasil diperiksa terhadap rentang nilai yang wajar. Notasi: penulisan laju pertumbuhan per satuan waktu beserta waktu ganda dan model peluruhan. Asumsi dan batas: laju relatif tetap pada rentang model; model logistik dan persamaan diferensial lanjut ada di Buku 16. Kesalahan umum: mencampur laju per tahun dan per bulan tanpa konversi, dan menerapkan model pertumbuhan tetap pada rentang panjang yang jelas tidak wajar. Keterkaitan: melanjutkan subbab C dan menyiapkan pemeriksaan batas model pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Batas Model dan Verifikasi Interpretasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai batas keberlakuan model laju relatif dan memeriksa tafsirnya. Cakupan: asumsi laju tetap, pengaruh pembulatan pada pelaporan laju, penafsiran tanda, serta penulisan kesimpulan yang jujur terhadap asumsi. Kedalaman: pembahasan menekankan bahwa tafsir yang salah dapat menyesatkan meskipun perhitungan benar. Notasi: penulisan rentang berlaku model dan penandaan asumsi. Asumsi dan batas: kajian kualitatif batas model; penyelidikan berbasis data ada di Buku 17. Kesalahan umum: melaporkan laju tanpa satuan waktu, dan menyimpulkan keberlanjutan pertumbuhan tanpa meninjau batas sumber daya. Keterkaitan: merangkum Bab 9 dan menyiapkan penerapan pada model fisika Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Penerapan Diferensiasi Lanjutan pada Model Fisika: Lensa, Gas Ideal, dan Rangkaian</strong></summary>
+
+**Fokus:** Menerapkan diferensiasi implisit dan aturan rantai pada model fisika klasik.
+
+**Capaian:** Pembaca mampu menurunkan laju besaran pada persamaan lensa, gas ideal, dan rangkaian hambatan sederhana.
+
+**Batas:** Model dengan dua sampai tiga besaran; metode laju terkait yang sistematis ada di Buku 5 Bab 7 dan Bab 12.
+
+<details>
+<summary>A. Persamaan Lensa dan Laju Perbesaran</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan laju perubahan jarak bayangan dan perbesaran melalui diferensiasi implisit. Cakupan: persamaan lensa tipis, penurunan hubungan laju antar jarak, penentuan laju perbesaran, serta pemeriksaan tanda hasil. Kedalaman: penyelesaian menetapkan variabel dan satuan lebih dahulu, lalu menurunkan hubungan laju terhadap waktu. Notasi: penulisan persamaan lensa beserta lambang jarak dan perbesaran beserta satuannya. Asumsi dan batas: lensa tipis ideal dengan pembiasan ideal; aberasi dan sistem multi lensa tidak dibahas. Kesalahan umum: menurunkan tanpa memperhatikan bahwa jarak bergantung waktu, dan mengabaikan tanda negatif yang menyatakan bayangan terbalik. Keterkaitan: melanjutkan Bab 6 dan menjadi pola penyelesaian model fisika pada subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Gas Ideal dan Diferensiasi Implisit PV = nRT</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan laju perubahan besaran gas ideal pada kondisi tertentu. Cakupan: diferensiasi implisit persamaan gas ideal, penanganan proses isotermal dan adiabatik sederhana, serta penafsiran tanda laju tekanan terhadap perubahan volume. Kedalaman: setiap kasus menegaskan besaran mana yang dianggap tetap pada saat diferensiasi. Notasi: penulisan P, V, T sebagai fungsi waktu beserta n dan R konstan dengan satuannya. Asumsi dan batas: gas ideal dengan jumlah zat tetap; proses nyata dan koreksi gaya antar molekul di luar cakupan. Kesalahan umum: mendiferensiasikan tanpa menyatakan besaran yang tetap, dan mencampur satuan tekanan serta volume pada hasil laju. Keterkaitan: melanjutkan subbab A dan menyiapkan model rangkaian pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Rangkaian Hambatan dan Laju Perubahan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan diferensiasi pada hubungan rangkaian hambatan sederhana. Cakupan: hambatan seri dan paralel, laju perubahan hambatan total, hubungan tegangan-arus-hambatan, dan pemeriksaan pengaruh perubahan satu komponen. Kedalaman: penurunan dilakukan dengan aturan rantai dan hasil bagi sesuai bentuk hubungan, disertai penafsiran fisis. Notasi: penulisan R, V, dan I beserta satuannya dan lambang perubahan kecil. Asumsi dan batas: rangkaian dua sampai tiga komponen ideal; perilaku transien dan kapasitansi tidak dibahas. Kesalahan umum: menganggap hambatan paralel berubah secara proporsional dengan satu komponen, padahal hubungannya kebalikan. Keterkaitan: melanjutkan subbab B dan menyiapkan model termal pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Besaran yang Berubah Bersama pada Model Termal</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan laju perubahan pada hubungan termal sederhana. Cakupan: pemuaian linear dan volumetrik, hubungan kalor dengan perubahan suhu, serta penurunan laju ketebalan atau panjang terhadap suhu. Kedalaman: penurunan mengaitkan koefisien yang berdimensi khusus dengan satuannya agar tafsir tetap benar. Notasi: penulisan koefisien muai beserta satuan per derajat dan lambang perubahan suhu terhadap waktu. Asumsi dan batas: rentang suhu kecil dengan koefisien dianggap tetap; model termodinamika lengkap ada di buku bidang. Kesalahan umum: mengabaikan satuan per derajat pada koefisien muai, dan memakai model linear di luar rentang keberlakuannya. Keterkaitan: melanjutkan subbab C dan menyiapkan pemeriksaan satuan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Satuan, Tanda, dan Kewajaran Model</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil model fisika dari segi satuan, tanda, dan kewajarannya. Cakupan: penelusuran satuan pada laju hasil, pemeriksaan arah perubahan, pengujian nilai pada kasus batas, dan penandaan asumsi ideal. Kedalaman: pemeriksaan dilakukan pada setiap model sebelum kesimpulan ditulis. Notasi: penulisan satuan hasil, tanda besaran, dan rentang nilai uji. Asumsi dan batas: model ideal sederhana; verifikasi eksperimen dan analisis galat rinci ada di buku bidang terkait. Kesalahan umum: melaporkan laju dengan satuan yang tercampur, dan menerima hasil yang bertentangan dengan arah perubahan yang jelas dari pengamatan. Keterkaitan: merangkum Bab 10 dan menyiapkan strategi diferensiasi pada Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Aproksimasi Orde Dua dan Pengendalian Galat</strong></summary>
+
+**Fokus:** Meningkatkan aproksimasi linear menjadi aproksimasi kuadratik lokal beserta taksiran galatnya.
+
+**Capaian:** Pembaca mampu menyusun aproksimasi orde dua, membandingkan ketelitiannya dengan orde satu, dan memilih orde sesuai target.
+
+**Batas:** Orde dua saja sebagai perluasan Buku 3 Bab 11; deret Taylor lengkap beserta sisa Lagrange ada di Buku 10.
+
+<details>
+<summary>A. Kuadratik Lokal dari Turunan Pertama dan Kedua</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun aproksimasi kuadratik lokal suatu fungsi di sekitar titik acuan. Cakupan: bentuk polinom orde dua yang mencocokkan nilai, kemiringan, dan kecekungan, penentuan koefisien, serta pemeriksaan hasil pada titik acuan. Kedalaman: penyusunan menekankan alasan mengapa turunan kedua menentukan suku kuadrat. Notasi: penulisan bentuk kuadratik dengan suku turunan pertama dan setengah turunan kedua beserta satuan tiap suku. Asumsi dan batas: aproksimasi lokal di sekitar titik acuan; deret Taylor lengkap beserta sisa Lagrange ada di Buku 10. Kesalahan umum: melupakan faktor setengah pada suku kuadrat, dan mengabaikan satuan sehingga suku-suku tidak sekonsisten. Keterkaitan: melanjutkan Buku 3 Bab 11 dan menjadi dasar taksiran galat pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Taksiran Galat Sisa Orde Kedua</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir besar galat aproksimasi kuadratik. Cakupan: pengaruh turunan ketiga terhadap galat, penaksiran melalui batas turunan pada interval, dan perbandingan galat orde satu serta orde dua. Kedalaman: galat ditaksir melalui pendekatan selisih dan dibandingkan dengan nilai eksak pada contoh kecil. Notasi: penulisan lambang galat, tanda pendekatan, dan batas nilai turunan pada interval. Asumsi dan batas: penaksiran sederhana tanpa bentuk sisa formal; bentuk sisa Lagrange ada di Buku 10 Bab 10. Kesalahan umum: menganggap galat selalu mengecil dengan sendirinya, dan menaksir galat memakai nilai turunan di titik acuan padahal batas berlaku pada interval. Keterkaitan: melanjutkan subbab A dan menyiapkan perbandingan pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Perbandingan Aproksimasi Linear dan Kuadratik</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan ketelitian aproksimasi orde satu dan orde dua pada kasus nyata. Cakupan: pengujian pada akar, fungsi trigonometri, dan eksponen; pengaruh jarak dari titik acuan; serta penentuan kapan orde satu sudah memadai. Kedalaman: perbandingan disajikan melalui tabel nilai dan grafik galat agar bedanya terukur. Notasi: penulisan hasil eksak, hasil orde satu, hasil orde dua, dan galat relatif masing-masing. Asumsi dan batas: fungsi halus yang dapat didiferensiasi dua kali di sekitar titik acuan. Kesalahan umum: menyimpulkan orde dua selalu lebih baik tanpa memeriksa jarak titik acuan, dan membandingkan galat mutlak untuk besaran yang berskala sangat berbeda. Keterkaitan: melanjutkan subbab B dan menyiapkan pemilihan orde pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Pemilihan Orde untuk Ketelitian Target</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih orde aproksimasi sesuai ketelitian yang ditargetkan. Cakupan: penentuan jarak maksimum dari titik acuan untuk galat tertentu, pemilihan titik acuan yang lebih baik, dan keputusan antara memperbanyak suku atau memindahkan acuan. Kedalaman: keputusan pemilihan disertai argumen kuantitatif sederhana berbasis turunan kedua atau ketiga. Notasi: penulisan target galat, jari-jari keberlakuan aproksimasi, dan penulisan galat relatif. Asumsi dan batas: fungsi halus; pemilihan orde secara sistematis melalui deret ada di Buku 10. Kesalahan umum: memperkecil jarak acuan tanpa memeriksa biaya perhitungan, dan memakai target galat mutlak pada besaran yang berubah skala. Keterkaitan: melanjutkan subbab C dan menyiapkan jembatan ke Buku 10 pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Jembatan ke Deret Taylor dan Batas Model</summary>
+
+**Brief:** Tujuan: pembaca memahami hubungan aproksimasi orde dua dengan deret Taylor sehingga siap ke Buku 10. Cakupan: kecenderungan pola koefisien, gagasan menambah suku berorde lebih tinggi, batas keberlakuan aproksimasi lokal, dan penandaan asumsi. Kedalaman: pembahasan bersifat penyiapan konsep tanpa menurunkan deret atau memakai notasi faktorial penuh. Notasi: penulisan pola koefisien 1, turunan pertama, setengah turunan kedua sebagai jembatan ke bentuk umum. Asumsi dan batas: tidak menurunkan deret Taylor dan tidak memakai bentuk sisa; keduanya ada di Buku 10 Bab 9 dan Bab 10. Kesalahan umum: menyimpulkan aproksimasi orde dua sama dengan fungsi aslinya, dan mengabaikan jari-jari keberlakuan lokal dari hasil yang diperoleh. Keterkaitan: menutup Bab 11 dan menyambung ke Buku 10 Bab 9.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Diferensiasi Fungsi Bersusun Kompleks: Strategi Berlapis dan Diagnosis Kesalahan</strong></summary>
+
+**Fokus:** Menyusun strategi berlapis untuk fungsi bersusun kompleks dan mendiagnosis kesalahan diferensiasi.
+
+**Capaian:** Pembaca mampu memetakan struktur fungsi, memilih urutan aturan, dan memverifikasi hasil melalui kasus khusus serta penyederhanaan.
+
+**Batas:** Latihan strategi pada fungsi elementer bersusun; penurunan simbolik otomatis dan audit perangkat lunak ada di Buku 17.
+
+<details>
+<summary>A. Memetakan Struktur Fungsi Bersusun</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan struktur fungsi bersusun sebelum mendiferensiasikan. Cakupan: penguraian fungsi menjadi lapisan operasi, penandaan operasi terluar, dan penentuan aturan yang berlaku di setiap lapisan. Kedalaman: pemetaan dilakukan dengan notasi panah atau pohon operasi agar tidak ada lapisan yang terlewat. Notasi: penulisan lapisan fungsi dan penandaan operasi terluar sebagai penentu aturan pertama. Asumsi dan batas: fungsi elementer bersusun sampai tiga lapisan; penurunan simbolik otomatis di luar cakupan. Kesalahan umum: langsung mendiferensiasikan tanpa memetakan struktur sehingga lapisan terdalam terlewat. Keterkaitan: merangkum aturan Bab 1-8 dan menjadi dasar subbab B.
+
+</details>
+
+<details>
+<summary>B. Urutan Penerapan Aturan dan Penulisan Berlapis</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan diferensiasi menurut urutan lapisan yang benar. Cakupan: urutan pemakaian aturan hasil bagi, hasil kali, dan rantai pada fungsi campuran, penulisan bertahap agar penelusuran mudah, serta pemeriksaan setiap lapisan. Kedalaman: penulisan bertahap dipakai agar kesalahan dapat dilokalisasi pada lapisan tertentu. Notasi: penulisan faktor demi faktor beserta penanda lapisan yang belum diturunkan. Asumsi dan batas: fungsi yang dapat didiferensiasi pada domain yang ditinjau; aturan logaritmik sebagai alternatif dibahas pada Bab 8. Kesalahan umum: menukar urutan penerapan aturan sehingga muncul faktor yang salah, dan menurunkan lapisan yang sama dua kali. Keterkaitan: melanjutkan subbab A dan menyiapkan verifikasi pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Verifikasi dengan Kasus Khusus dan Penyederhanaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil diferensiasi fungsi bersusun melalui kasus khusus. Cakupan: pengujian nilai khusus, pemeriksaan tanda, pengecekan dengan penyederhanaan bentuk, dan perbandingan dengan penurunan ulang yang lebih ringkas. Kedalaman: verifikasi dipakai untuk mendeteksi kesalahan lapisan yang tidak tampak pada bentuk akhir yang rumit. Notasi: penulisan hasil sebelum dan sesudah penyederhanaan beserta nilai uji. Asumsi dan batas: verifikasi analitik dan numerik sederhana; audit menyeluruh berbasis perangkat lunak ada di Buku 17. Kesalahan umum: menyederhanakan sebelum memverifikasi sehingga kesalahan lapisan tertutup, dan memilih nilai uji yang kebetulan membuat kesalahan tidak terlihat. Keterkaitan: melanjutkan subbab B dan menyiapkan diagnosis kesalahan pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Diagnosis Kesalahan Umum pada Fungsi Bersusun</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali pola kesalahan yang paling sering muncul. Cakupan: kelalaian faktor dalam dari aturan rantai, kesalahan tanda pada hasil bagi, salah menempatkan pangkat negatif, dan penggunaan aturan yang tidak berlaku karena syaratnya tidak dipenuhi. Kedalaman: setiap kesalahan diperlihatkan melalui contoh salah dan pembetulannya. Notasi: penulisan langkah keliru yang dibedakan dari langkah benar beserta penanda kesalahan. Asumsi dan batas: kesalahan pada tingkat teknik diferensiasi, bukan kesalahan konsep limit atau definisi. Kesalahan umum: menganggap hasil berbeda berarti aturan salah, padahal bentuk setara dapat tampak berbeda setelah penyederhanaan. Keterkaitan: melanjutkan subbab C dan menyiapkan latihan berjenjang pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Latihan Terpadu Berjenjang</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan rangkaian fungsi bersusun dari tingkat mudah ke rumit secara sistematis. Cakupan: soal berjenjang meliputi komposisi eksponen dan logaritma, produk fungsi trigonometri dan hiperbolik, serta campuran implisit. Kedalaman: setiap penyelesaian memuat peta struktur, langkah, dan verifikasi sehingga kebiasaan kerja terbentuk. Notasi: penulisan lengkap setiap langkah beserta hasil akhir dan pemeriksaan satuan bila relevan. Asumsi dan batas: fungsi elementer bersusun; turunan orde tinggi dan aproksimasi diserahkan ke bab lain. Kesalahan umum: melompat ke hasil akhir tanpa verifikasi, dan berhenti pada bentuk yang belum disederhanakan sehingga kesalahan tanda tidak terdeteksi. Keterkaitan: menutup Bab 12 dan menyiapkan analisis grafik serta optimisasi pada Buku 5.
+
+</details>
+
+</details>
 </details>
 
 <details>
