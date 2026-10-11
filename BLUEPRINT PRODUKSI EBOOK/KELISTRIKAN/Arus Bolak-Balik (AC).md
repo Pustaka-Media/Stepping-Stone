@@ -4509,3 +4509,716 @@
 </details>
 
 </details>
+<details>
+<summary><strong>Buku 7: Resonansi dan Rangkaian Tertala</strong></summary>
+
+**Fokus:** Fenomena resonansi pada rangkaian RLC seri dan paralel: frekuensi resonansi, faktor kualitas, lebar pita, selektivitas, tegangan lebih, resonansi dengan rugi kumparan, rangkaian penalaan, serta bahaya dan peredaman resonansi pada sistem tenaga.
+
+**Posisi dalam seri:** Buku ketujuh dari dua belas; memadukan bahasa impedansi dan admitansi Buku 3 dengan analisis jaringan Buku 4 menjadi fenomena bergantung frekuensi, prasyarat langsung filter Buku 8, dan pelengkap konteks daya untuk risiko resonansi kapasitor koreksi Buku 6 Bab 9 serta resonansi harmonisa Buku 11.
+
+**Prasyarat:** Buku 3 seluruhnya khususnya reaktansi dan perilakunya terhadap frekuensi Bab 3 dan Bab 4, admitansi Bab 6, gabungan seri-paralel Bab 7 sampai Bab 9, dan model elemen nyata Bab 14; Buku 4 untuk analisis jaringan; konsep daya reaktif dan energi tersimpan Buku 5 Bab 9 dan Bab 10; aljabar kompleks Buku 2.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 11 jalur inti fenomena dan karakteristik; Bab 12 penerapan penalaan dengan pagar batas yang tegas; Bab 13 dan Bab 14 wajib bagi praktisi sistem tenaga; Bab 15 studi kasus perancangan berangka.
+
+**Capaian pembelajaran:** Pembaca mampu menghitung frekuensi resonansi dan faktor kualitas untuk rangkaian seri maupun paralel termasuk pengaruh rugi kumparan, menurunkan lebar pita dan menilai selektivitas, mengevaluasi risiko tegangan lebih saat resonansi, merancang rangkaian tertala untuk spesifikasi frekuensi tengah dan lebar pita, serta mengidentifikasi dan meredam resonansi yang tidak diinginkan pada instalasi tenaga.
+
+**Batas cakupan:** Fungsi alih, diagram Bode, dan filter bertingkat milik Buku 8; resonansi dalam konteks pemilihan kapasitor koreksi telah dibahas Buku 6 Bab 9 dan buku ini melengkapi teorinya; resonansi dalam konteks harmonisa sistem milik Buku 11; penerapan radio rinci di luar cakupan seri sehingga Bab 12 dibatasi hanya pada rangkaian tertala sebagai beban dan kopling, pemilihan L dan C variabel, rentang penalaan, dan selektivitas, bukan front-end radio frekuensi, pencampur frekuensi, penguat frekuensi antara, antena, atau rantai penerima lengkap.
+
+<details>
+<summary><strong>Bab 1: Fenomena Resonansi dalam Rangkaian RLC</strong></summary>
+
+**Fokus bab:** Membangun gambaran fenomena resonansi dari sisi reaktansi, energi, dan analogi sebelum rumus diperkenalkan.
+
+**Capaian bab:** Pembaca mampu mendefinisikan resonansi, menjelaskan pertukaran energi L-C, memakai analogi massa-pegas, dan membedakan resonansi seri serta paralel.
+
+**Batas bab:** Gambaran fenomena; syarat dan rumus resonansi milik Bab 2 dan Bab 8; faktor kualitas milik Bab 5 dan Bab 9.
+
+<details>
+<summary>A. Definisi Resonansi sebagai Kondisi Reaktansi Total Bernilai Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan resonansi dari kondisi reaktansi dan mengenalinya pada data impedansi. Cakupan: definisi resonansi seri sebagai keadaan X_L + X_C = 0 sehingga impedansi total menjadi resistif murni, akibat langsung yaitu tegangan dan arus sefasa yang menjadi ciri terukur resonansi, pengaitan dengan keadaan X total nol yang telah disiapkan Buku 3 Bab 12 subbab C, pernyataan bahwa definisi paralel yang setara adalah B total nol dan ditunda ke Bab 8, contoh mengenali resonansi dari tiga data impedansi pada frekuensi berbeda, dan latihan mengidentifikasi kondisi resonan pada empat data. Kedalaman: empat latihan identifikasi dengan alasan per data. Notasi: X_L dan X_C ohm bertanda sesuai konvensi Buku 1 Bab 12; Z = R + jX dengan X = 0 sebagai penanda; sudut 0 derajat sebagai ciri fasa. Asumsi dan batas: definisi berlaku untuk rangkaian linier pada satu frekuensi; resonansi pada gelombang tak sinusoidal berkaitan dengan harmonisa dan menjadi Buku 11. Kesalahan umum: mengira resonansi berarti arus maksimum padahal pada paralel justru impedansi maksimum dan arus sumber minimum. Keterkaitan: memakai Buku 3 Bab 5 subbab B dan Bab 12 subbab C; penurunan syaratnya Bab 2 subbab A dan versi paralel Bab 8 subbab A.
+
+</details>
+
+<details>
+<summary>B. Pertukaran Energi antara Induktor dan Kapasitor saat Resonansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan resonansi sebagai pertukaran energi penuh antara dua penyimpan. Cakupan: mekanisme bahwa saat energi medan magnet induktor maksimum maka energi medan listrik kapasitor nol dan sebaliknya sesuai siklus Buku 5 Bab 9 subbab C dan Bab 10 subbab C yang berselisih seperempat periode, akibat pada resonansi bahwa daya reaktif keduanya saling meniadakan persis sehingga sumber hanya memasok daya aktif rugi R, gambaran sumber yang melihat rangkaian seolah murni resistif, contoh kuantitatif kecil energi berpindah antara L = 0,1 H dan C = 100 µF pada kondisi resonan, dan latihan menjelaskan urutan empat tahap pertukaran energi. Kedalaman: satu contoh kuantitatif kecil dan satu latihan urutan tahap. Notasi: W joule pada L dan C; tahap dinamai dari keadaan arus dan tegangan elemen; Q_L dan Q_C var yang saling meniadakan dinyatakan bertanda. Asumsi dan batas: gambaran mengandaikan rugi kecil; dengan rugi besar pertukaran tidak sempurna dan sebagian energi tetap diambil sumber tiap siklus yang kuantifikasinya Bab 5. Kesalahan umum: membayangkan energi hilang saat berpindah padahal pada elemen ideal ia utuh berganti bentuk. Keterkaitan: memakai energi elemen Buku 5 Bab 9 dan Bab 10; kuantifikasi kualitas pertukaran menjadi faktor kualitas Bab 5 subbab A.
+
+</details>
+
+<details>
+<summary>C. Gambaran Analogi Mekanis Sistem Massa-Pegas untuk Resonansi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai analogi mekanis untuk membangun intuisi resonansi dan batas pemakaiannya. Cakupan: pasangan analogi yaitu massa sebagai induktansi, kekakuan pegas sebagai kebalikan kapasitansi, gesekan viscous sebagai resistansi, gaya dorong sebagai sumber, dan kecepatan sebagai arus, fenomena resonansi mekanis yaitu amplitudo terbesar saat frekuensi dorong sama dengan frekuensi alami, contoh sehari-hari mendorong ayunan pada waktu yang tepat sebagai resonansi, pernyataan batas analogi bahwa ia alat intuisi bukan alat hitung sehingga seluruh perhitungan tetap dengan rumus listrik, dan latihan memasangkan lima besaran mekanis dengan besaran listriknya. Kedalaman: lima latihan pemasangan analogi dengan pernyataan batas satu paragraf. Notasi: pasangan analogi dinyatakan sebagai senarai berpasangan; tidak ada simbol mekanis formal karena analogi tidak dipakai menghitung. Asumsi dan batas: analogi berlaku untuk sistem linier kedua pihak; gesekan statis dan saturasi tidak memiliki pasangan yang rapi. Kesalahan umum: menurunkan rumus resonansi dari analogi lalu membawa konstanta mekanis ke perhitungan listrik. Keterkaitan: menjadi jembatan intuisi bagi Bab 2 dan Bab 5; analogi yang sama lazim dipakai pada berkas Mekanika di kategori FISIKA sebagai rujukan silang konsep tanpa salin isi.
+
+</details>
+
+<details>
+<summary>D. Dua Jenis Rangkaian Resonansi: Seri dan Paralel</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan dua jenis resonansi dari struktur dan perilaku makronya. Cakupan: pengenalan resonansi seri yaitu L dan C terseri dengan arus sama dan impedansi minimum, pengenalan resonansi paralel yaitu L dan C berparalel dengan tegangan sama dan admitansi minimum, perlawanan perilaku makro kedua jenis yaitu arus maksimum melawan arus sumber minimum, pratinjau bahwa faktor kualitas dan lebar pita memiliki padanan di kedua jenis dengan rumus berbeda, contoh mengenali jenis dari dua gambar rangkaian sederhana, dan latihan mengklasifikasikan lima topologi RLC. Kedalaman: lima latihan klasifikasi dengan pernyataan ciri makro per topologi. Notasi: istilah seri dan paralel merujuk kedudukan L dan C satu sama lain bukan terhadap sumber; ciri impedansi minimum dan admitansi minimum dinyatakan berpasangan. Asumsi dan batas: klasifikasi untuk topologi dasar; topologi campuran dapat bersifat seri pada satu frekuensi dan paralel pada frekuensi lain yang analisisnya memakai alat Buku 4. Kesalahan umum: mengklasifikasikan dari letak sumber padahal yang menentukan adalah hubungan L terhadap C. Keterkaitan: menjadi peta isi Bab 2 sampai Bab 7 untuk seri dan Bab 8 sampai Bab 10 untuk paralel; perbandingan sistematis keduanya Bab 11.
+
+</details>
+
+<details>
+<summary>E. Contoh Gejala Resonansi yang Dapat Diamati di Laboratorium</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali gejala resonansi dari pengamatan laboratorium sederhana sebelum teori rincinya. Cakupan: senarai lima gejala teramati yaitu arus sumber memuncak pada satu frekuensi untuk rangkaian seri, tegangan L atau C jauh melampaui tegangan sumber, pergeseran fasa tegangan-arus melewati nol tepat di frekuensi puncak, lampu indikator pada cabang resonan paralel yang redup saat frekuensi resonansi karena arus sumber minimum, dan perubahan tajam perilaku terhadap perubahan kecil frekuensi di sekitar puncak, gambaran prosedur pengamatan menyapu frekuensi pembangkit sinyal sambil mencatat arus, penegasan bahwa aspek alat dan prosedur ukur rinci milik Buku 12, dan latihan memprediksi gejala untuk dua konfigurasi sebelum praktikum. Kedalaman: dua latihan prediksi gejala dengan gambaran prosedur satu paragraf. Notasi: gejala dinyatakan besaran yang diamati dan arah perubahannya; frekuensi sapuan dalam hertz; tidak ada angka pasti karena bergantung komponen praktikum. Asumsi dan batas: pengamatan mengandaikan pembangkit sinyal dan alat ukur tersedia; keselamatan praktikum tegangan rendah tetap mengikuti aturan laboratorium dan berkas Keselamatan Kerja Kelistrikan. Kesalahan umum: menyapu frekuensi terlalu kasar sehingga puncak resonansi tajam terlewat di antara dua titik ukur. Keterkaitan: menjadi motivator empiris Bab 2 sampai Bab 6; prosedur ukur dan sapuan frekuensi sistematis menjadi Buku 12 Bab 5 dan pengukuran respons frekuensi Buku 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Syarat Resonansi Seri ω₀ = 1/√(LC)</strong></summary>
+
+**Fokus bab:** Menurunkan syarat dan rumus frekuensi resonansi seri serta cara memasukinya dari tiga arah.
+
+**Capaian bab:** Pembaca mampu menurunkan f₀ = 1/(2π√(LC)), menganalisis ketergantungan pada L dan C, dan menghitung frekuensi resonansi berangka.
+
+**Batas bab:** Syarat resonansi seri ideal; pengaruh rugi kumparan pada frekuensi milik Bab 10; resonansi paralel milik Bab 8.
+
+<details>
+<summary>A. Menurunkan Syarat X_L = X_C dari Persamaan Impedansi Seri</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan sendiri syarat resonansi seri dari persamaan impedansi. Cakupan: titik tolak Z = R + j(ωL − 1/(ωC)) dari gabungan seri Buku 3 Bab 5 dan Bab 7, argumen bahwa resonansi didefinisikan sebagai sudut impedansi nol sehingga bagian imajiner wajib nol, penyusunan ωL = 1/(ωC) sebagai syarat resonansi, penyelesaian aljabar menjadi ω₀² = 1/(LC) lalu ω₀ = 1/√(LC), pemeriksaan satuan bahwa henry kali farad menghasilkan sekon kuadrat, dan latihan menurunkan syarat yang sama untuk dua susunan elemen berbeda. Kedalaman: penurunan lima baris dengan pemeriksaan dimensi dan dua latihan. Notasi: ω₀ rad/s dibedakan dari ω kerja umum; L henry dan C farad; pemeriksaan dimensi H × F = s² ditulis eksplisit. Asumsi dan batas: penurunan mengandaikan L dan C ideal dan tetap terhadap frekuensi; komponen nyata dengan parasitik menggeser hasil yang menjadi Bab 10. Kesalahan umum: menulis ω₀ = 1/(LC) tanpa akar karena terburu-buru aljabar. Keterkaitan: memakai impedansi Buku 3 Bab 3 dan Bab 4; hasil ω₀ menjadi rumus f₀ subbab B dan bahan faktor kualitas Bab 5.
+
+</details>
+
+<details>
+<summary>B. Rumus Frekuensi Resonansi f₀ = 1/(2π√(LC)) dan Satuan Setiap Besaran</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai rumus frekuensi resonansi dengan satuan tertib dalam dua arah. Cakupan: konversi ω₀ ke f₀ = ω₀/(2π) = 1/(2π√(LC)), penegasan satuan baku L dalam henry, C dalam farad, dan f₀ dalam hertz dengan konversi awal mH dan µF sebagai langkah wajib, contoh menghitung f₀ untuk L = 0,1 H dan C = 100 µF yaitu 1/(2π√(10⁻⁵)) sekitar 50,3 Hz yang sengaja dekat frekuensi jaringan, arah balik menghitung L atau C dari f₀ yang diminta sebagai persiapan perancangan, dan latihan menghitung f₀ empat pasangan L dan C. Kedalaman: empat latihan dua arah dengan konversi satuan eksplisit tiap butir. Notasi: f₀ hertz; L henry hasil konversi; C farad hasil konversi; faktor 2π ditulis eksplisit tidak dibulatkan lebih awal. Asumsi dan batas: rumus untuk rangkaian seri ideal; pada paralel ideal rumus sama dan pada paralel dengan rugi sedikit bergeser yang menjadi Bab 8 dan Bab 10. Kesalahan umum: memasukkan C dalam mikrofarad tanpa konversi sehingga f₀ salah seribu kali akarnya. Keterkaitan: memakai subbab A dan disiplin konversi Buku 3 Bab 13 subbab C; pemakaian balik untuk perancangan menjadi Bab 15 subbab C dan penalaan Bab 12.
+
+</details>
+
+<details>
+<summary>C. Ketergantungan ω₀ pada Nilai L dan C Secara Terpisah</summary>
+
+**Brief:** Tujuan: pembaca dapat menalar pengaruh perubahan tiap komponen terhadap frekuensi resonansi tanpa menghitung ulang penuh. Cakupan: sifat akar bahwa ω₀ berbanding terbalik dengan √L dan dengan √C, akibat praktis bahwa melipatduakan L menurunkan f₀ faktor 1/√2 sekitar 0,707 kali, simetri peran L dan C dalam rumus sehingga keduanya alat penala yang setara arah, contoh menghitung f₀ untuk satu L dengan tiga nilai C yang berbedaorde, dan latihan menaksir perubahan f₀ untuk empat modifikasi komponen. Kedalaman: empat latihan taksiran dengan satu konfirmasi perhitungan eksak. Notasi: faktor perubahan dinyatakan √2 dan 1/√2 dengan nilai desimalnya; f₀ hasil dalam hertz; orde C dinyatakan dalam pangkat sepuluh. Asumsi dan batas: penalaran mengandaikan perubahan satu komponen pada satu waktu; perubahan bersamaan dihitung langsung dari rumus. Kesalahan umum: menyimpulkan melipatduakan C melipatduakan f₀ padahal hubungannya akar terbalik. Keterkaitan: memakai subbab B; penalaran ini menjadi alat seleksi komponen penalaan Bab 12 subbab A dan sensitivitas toleransi Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>D. Resonansi dapat Dimasuki dari Tiga Arah: Mengubah f, L, atau C</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tiga cara mencapai kondisi resonan dan konteks pemakaian masing-masing. Cakupan: arah pertama mengubah frekuensi sumber dengan L dan C tetap sebagai cara laboratorium untuk mencari f₀, arah kedua mengubah C dengan kapasitor variabel sebagai cara penalaan penerima radio sesuai pratinjau Bab 12, arah ketiga mengubah L dengan inti bergeser sebagai cara penalaan presisi dan contoh penerapan induktor variabel, contoh identifikasi arah yang dipakai pada tiga situasi berbeda yaitu pengukuran laboratorium, penalaan radio, dan penalaan reaktor daya, dan latihan mencocokkan tiga skenario dengan arah resonansinya. Kedalaman: tiga latihan pencocokan skenario dengan alasan per kasus. Notasi: tiga arah dinamai konsisten ubah-f, ubah-C, dan ubah-L; komponen variabel disebut kapasitor variabel dan induktor variabel dengan simbol C(tuna) dihindari dan cukup nama. Asumsi dan batas: pada sistem tenaga frekuensi tetap 50 Hz sehingga resonansi hanya bisa dimasuki dari arah L dan C atau muncul tak sengaja dari kombinasi jaringan yang menjadi Bab 13. Kesalahan umum: di sistem daya mengira resonansi dapat dihindari dengan mengubah frekuensi padahal frekuensi jaringan tetap. Keterkaitan: memakai subbab B dan C; arah ubah-C dan ubah-L menjadi prinsip penalaan Bab 12 subbab A; resonansi tak sengaja sistem daya menjadi Bab 13 dan Bab 14.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Frekuensi Resonansi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan resonansi seri lengkap pada dua konteks frekuensi berbeda. Cakupan: konteks pertama frekuensi jaringan dengan L = 0,05 H dan C = 200 µF yang f₀-nya dihitung sekitar 50,3 Hz lalu dinilai kedekatannya dengan 50 Hz sebagai kondisi berbahaya pada pemasangan kapasitor koreksi merujuk Buku 6 Bab 9; konteks kedua frekuensi penalaan tengah dengan L = 1 mH dan C = 253 pF yang f₀-nya sekitar 10 kHz sebagai contoh rangkaian tertala; perhitungan X_L dan X_C pada masing-masing f₀ sebagai verifikasi keduanya sama besar; perhitungan impedansi total yang tinggal R; dan latihan menghitung f₀ dan verifikasi reaktansi untuk tiga pasangan komponen. Kedalaman: dua konteks penuh dengan verifikasi reaktansi dan tiga latihan. Notasi: L dalam henry dan milihenry, C dalam farad, mikrofarad, dan pikofarad dengan konversi pangkat sepuluh eksplisit; f₀ hertz; X ohm sebagai verifikasi kesamaan. Asumsi dan batas: komponen ideal; konteks pertama sengaja dipilih dekat 50 Hz untuk menyambung kesadaran risiko resonansi jaringan Buku 6 Bab 9. Kesalahan umum: lupa mengonversi 253 pF menjadi 2,53 × 10⁻¹⁰ F sehingga f₀ meleset jauh. Keterkaitan: memakai subbab B sampai D; konteks pertama menyambung Buku 6 Bab 9 subbab E dan konteks kedua menjadi bahan Bab 12 dan Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Impedansi Minimum dan Arus Maksimum pada Resonansi Seri</strong></summary>
+
+**Fokus bab:** Menetapkan perilaku impedansi, arus, dan tegangan elemen tepat pada resonansi seri beserta bentuk kurva di sekitarnya.
+
+**Capaian bab:** Pembaca mampu menghitung Z, I, dan tegangan elemen pada resonansi serta menjelaskan bentuk kurva arus terhadap frekuensi.
+
+**Batas bab:** Perilaku amplitudo pada resonansi seri; tegangan lebih rinci milik Bab 4; kurva sebagai fungsi alih formal milik Buku 8.
+
+<details>
+<summary>A. Impedansi yang Menyusut Menjadi Resistansi Murni R</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan menafsirkan impedansi rangkaian seri tepat pada resonansi. Cakupan: pernyataan Z(ω₀) = R karena suku reaktif saling menghapus persis, penafsiran bahwa pada resonansi rangkaian berperilaku seperti resistor murni sebesar R berapa pun nilai L dan C-nya, contoh menghitung Z untuk R = 10 ohm dengan L dan C dari Bab 2 subbab E pada 50,3 Hz yaitu tepat 10 ∠ 0° ohm, catatan bahwa di luar resonansi |Z| tumbuh cepat ke kedua arah frekuensi sebagai pratinjau subbab D, dan latihan menghitung Z pada resonansi dan pada dua frekuensi geser untuk tiga rangkaian. Kedalaman: tiga latihan tiga titik frekuensi dengan perbandingan |Z|. Notasi: Z ohm kartesius dan polar; sudut 0 derajat pada resonansi dinyatakan eksplisit; frekuensi geser dinyatakan persen terhadap f₀. Asumsi dan batas: R adalah seluruh resistansi rangkaian termasuk DCR kumparan nyata sesuai Buku 3 Bab 14 subbab A; bila DCR diabaikan hasil terlalu optimistis. Kesalahan umum: memasukkan |X_L| + |X_C| sebagai impedansi pada resonansi padahal keduanya saling meniadakan bertanda. Keterkaitan: memakai syarat Bab 2 subbab A; arus maksimumnya subbab B dan tegangan elemennya Bab 4.
+
+</details>
+
+<details>
+<summary>B. Arus Rangkaian yang Mencapai Nilai Maksimum I = V/R</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus resonansi dan membuktikan bahwa itu nilai maksimum yang mungkin untuk rangkaian tersebut. Cakupan: perhitungan I(ω₀) = V/R sebagai arus terbesar karena |Z| terkecil, argumen bahwa |Z| = √(R² + X²) ≥ R untuk semua frekuensi sehingga I ≤ V/R selalu, contoh menghitung arus resonansi 220 volt pada R = 10 ohm yaitu 22 ampere terhadap arus pada frekuensi geser 10 persen yang jauh lebih kecil, penafsiran bahaya arus besar pada rangkaian tertala berdaya yang pengamannya wajib memperhitungkannya, dan latihan menghitung arus resonansi dan arus geser tiga rangkaian. Kedalaman: tiga latihan dengan satu perbandingan geseran 10 persen. Notasi: I ampere efektif; V volt; R ohm; geseran frekuensi dinyatakan persen; perbandingan arus dinyatakan rasio. Asumsi dan batas: arus maksimum berlaku untuk sumber tegangan tetap amplitudonya terhadap frekuensi; pembangkit nyata dapat berbeda dan dicatat sebagai asumsi. Kesalahan umum: menghitung arus resonansi dengan |Z| pada frekuensi kerja biasa karena lupa rangkaian sedang tertala. Keterkaitan: memakai subbab A dan hukum Ohm fasorial Buku 3 Bab 1; kurva arus terhadap frekuensi subbab D dan risiko tegangan elemennya Bab 4.
+
+</details>
+
+<details>
+<summary>C. Tegangan Resistor yang Menyamai Tegangan Sumber saat Resonansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan pembagian tegangan pada resonansi seri dan kedudukan tegangan resistor. Cakupan: pernyataan bahwa pada resonansi seluruh tegangan sumber jatuh pada R karena V_L dan V_C saling meniadakan fasorial, verifikasi melalui pembagi tegangan Buku 3 Bab 10 bahwa V_R = V sumber tepat, catatan bahwa V_L dan V_C masing-masing dapat sangat besar meski jumlahnya nol yang menjadi isi Bab 4, contoh menghitung ketiga tegangan elemen rangkaian subbab B pada resonansi dengan R = 10 ohm, X_L = X_C = 31,5 ohm sehingga V_L dan V_C masing-masing sekitar 693 volt melawan sumber 220 volt, dan latihan menghitung tegangan elemen tiga rangkaian resonan. Kedalaman: tiga latihan tegangan elemen dengan satu contoh tegangan besar dibahas pengantarnya. Notasi: tegangan elemen volt efektif bersudut; V_L = +j X_L I dan V_C = −j X_C I ditulis sebagai fasor yang jumlahnya nol; perbandingan terhadap sumber dinyatakan kelipatan. Asumsi dan batas: contoh menunjukkan tegangan elemen melampaui sumber secara sah; isolasi komponen wajib dipilih untuk tegangan elemen bukan tegangan sumber yang rinciannya Bab 4 subbab C. Kesalahan umum: mengukur tegangan L dan C yang besar lalu menyimpulkan rangkaian salah padahal itu sifat resonansi. Keterkaitan: memakai pembagi Buku 3 Bab 10 dan arus subbab B; kelipatan tegangan ini dikuantifikasi sebagai faktor kualitas Bab 4 subbab B dan Bab 5.
+
+</details>
+
+<details>
+<summary>D. Bentuk Kurva Arus terhadap Frekuensi di Sekitar Resonansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan dan membaca bentuk kurva arus terhadap frekuensi rangkaian seri. Cakupan: ciri kurva yaitu puncak tunggal di f₀ setinggi V/R, simetri kira-kira untuk Q tinggi dengan sayap yang turun menuju V/|X| di kedua arah, perilaku sayap yaitu kapasitif di bawah f₀ dengan arus naik perlahan dan induktif di atas f₀, pengaruh R terhadap ketajaman bahwa R kecil memberi puncak tajam dan R besar puncak landai sebagai pratinjau Q, sketsa dua kurva R berbeda pada satu sumbu sebagai gambaran verbal karena plot presisi milik Buku 8 dan Buku 12, dan latihan mensketsa kurva untuk tiga nilai R. Kedalaman: tiga latihan sketsa dengan patokan tinggi puncak dan lebar kualitatif. Notasi: sumbu frekuensi hertz dan sumbu arus ampere; patokan titik puncak V/R dan titik sayap dinyatakan; sifat kapasitif dan induktif per sisi ditandai. Asumsi dan batas: sketsa kualitatif berpatokan; analisis kurva sebagai fungsi alih dengan diagram formal menjadi Buku 8 Bab 4 dan Bab 5. Kesalahan umum: menggambar kurva simetris sempurna terhadap sumbu linear padahal simetri mendekati hanya pada skala rasio frekuensi f/f₀. Keterkaitan: memakai subbab A sampai C; ketajaman kurva dikuantifikasi sebagai Q pada Bab 5 dan lebar pita Bab 6.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Arus Resonansi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan lengkap perilaku resonansi seri satu rangkaian nyata. Cakupan: kasus rangkaian tertala R = 5 ohm termasuk DCR kumparan, L = 25 mH, C = 10,1 µF dengan sumber 10 volt efektif yang frekuensinya dapat disapu; perhitungan f₀ sekitar 10 kHz; impedansi pada resonansi 5 ∠ 0° ohm; arus puncak 2 ampere; tegangan L dan C pada resonansi yaitu X_L = X_C sekitar 15,7 ohm sehingga masing-masing sekitar 31,4 volt atau 3,1 kali sumber; perhitungan arus pada 9 kHz dan 11 kHz sebagai dua titik sayap; dan simpulan bentuk kurva dari ketiga titik. Kedalaman: satu kasus penuh tujuh langkah dengan satuan tiap angka. Notasi: L milihenry dan C mikrofarad dikonversi eksplisit; f₀ hertz dan kilohertz; arus ampere; tegangan elemen volt dengan kelipatan terhadap sumber. Asumsi dan batas: DCR sudah termasuk dalam R; kapasitor dianggap tanpa ESR yang pengaruhnya kecil pada contoh ini dan menjadi Bab 10 bila signifikan. Kesalahan umum: melaporkan arus resonansi tanpa menghitung tegangan elemen sehingga risiko isolasi tak terlihat. Keterkaitan: merangkum Bab 2 dan Bab 3; kelipatan 3,1 kali menjadi faktor kualitas yang dibakukan Bab 5 subbab D dan risiko tegangannya Bab 4.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Tegangan Lebih pada Induktor dan Kapasitor saat Resonansi Seri</strong></summary>
+
+**Fokus bab:** Mengkuantifikasi dan mengelola risiko tegangan lebih elemen L dan C pada resonansi seri melalui faktor kualitas.
+
+**Capaian bab:** Pembaca mampu menghitung tegangan lebih melalui Q, menilai risiko isolasi, dan mengambil langkah pencegahan pada rancangan.
+
+**Batas bab:** Tegangan lebih resonansi seri sinusoidal; surja petir dan transien bukan topik buku ini; penguatan pada paralel milik Bab 8 dan Bab 9.
+
+<details>
+<summary>A. Tegangan L dan C yang Saling Meniadakan namun Dapat Sangat Besar</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan paradoks tegangan elemen besar dengan jumlah nol pada resonansi seri. Cakupan: penjelasan fasorial bahwa V_L dan V_C berlawanan arah persis 180 derajat sehingga jumlahnya nol sementara masing-masing besarnya Q kali tegangan sumber, penegasan bahwa jumlah nol berbicara tentang sumber sedangkan tiap elemen tetap mengalami tegangan besarnya sendiri, contoh angka dari Bab 3 subbab C dengan 693 volt pada masing-masing L dan C dari sumber 220 volt, akibat praktis bahwa setiap elemen wajib dinilai isolasinya terhadap tegangan elemennya sendiri, dan latihan menghitung tegangan elemen tiga rangkaian resonan dengan Q berbeda. Kedalaman: tiga latihan tegangan elemen dengan pernyataan selisih fasa 180 derajat. Notasi: V_L dan V_C volt efektif; selisih fasa dinyatakan derajat; kelipatan terhadap sumber diperkenalkan sebagai pratinjau Q subbab B. Asumsi dan batas: penjelasan sinusoidal tunak; saat penyalaan pertama dapat terjadi transien melebihi nilai tunak yang menjadi catatan praktis dan milik berkas transien. Kesalahan umum: memilih kapasitor bertegangan kerja sama dengan tegangan sumber pada rangkaian tertala. Keterkaitan: memakai Bab 3 subbab C; kuantifikasi kelipatan menjadi subbab B dan Bab 5; risiko isolasi subbab C.
+
+</details>
+
+<details>
+<summary>B. Mekanisme Penguatan Tegangan melalui Faktor Kualitas Q</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan hubungan tegangan lebih dengan faktor kualitas sebagai mekanisme penguatan. Cakupan: penurunan bahwa |V_L| = X_L I = X_L V/R = (ω₀L/R) V sehingga kelipatannya adalah ω₀L/R yang didefinisikan sebagai Q, kesamaan kelipatan untuk kapasitor karena X_C = X_L pada resonansi, penamaan Q sebagai faktor kualitas yang definisi energinya dibakukan Bab 5 subbab A, contoh menghitung Q = 3,14 dan tegangan elemen 31,4 volt untuk kasus Bab 3 subbab E, tafsiran mekanisme bahwa sumber mengisi energi kecil tiap siklus tetapi energi berputar besar di antara L dan C, dan latihan menghitung Q dan tegangan lebih tiga rangkaian. Kedalaman: penurunan tiga baris dan tiga latihan. Notasi: Q tak bersatuan; |V_L| = Q V dinyatakan sebagai hubungan kunci; ω₀L/R dan 1/(ω₀CR) setara pada resonansi. Asumsi dan batas: hubungan eksak pada resonansi seri; sedikit di luar resonansi kelipatannya berkurang dan kurva tegangan elemen puncaknya bergeser untuk Q rendah yang dicatat sebagai hal lanjutan tanpa dihitung. Kesalahan umum: memakai Q untuk menaksir tegangan elemen jauh dari resonansi. Keterkaitan: memakai Bab 3 dan menjadi definisi operasional Q yang energinya Bab 5 subbab A; tegangan lebih paralel padanannya Bab 8 subbab C.
+
+</details>
+
+<details>
+<summary>C. Risiko Tegangan Lebih terhadap Isolasi Komponen</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai risiko tegangan lebih terhadap komponen dan menetapkan spesifikasi tegangan kerja yang aman. Cakupan: jenis kerusakan akibat tegangan melebihi peringkat yaitu tembus dielektrik kapasitor dan lapisan antar lilitan induktor, aturan spesifikasi bahwa tegangan kerja komponen sekurang-kurangnya Q kali tegangan sumber ditambah margin keamanan, contoh memilih tegangan kerja kapasitor untuk kasus Q = 3,1 dan sumber 220 volt yaitu minimum sekitar 700 volt sehingga kelas 1000 volt wajar dengan margin, gambaran bahwa penuaan dielektrik dipercepat oleh tegangan dan suhu sebagai proses kumulatif, rujukan rincian dielektrik ke berkas material dan Buku 3 Bab 14 subbab B, dan latihan menetapkan kelas tegangan tiga kasus Q berbeda. Kedalaman: tiga latihan spesifikasi dengan margin dinyatakan persen. Notasi: Q kali V dalam volt; kelas tegangan baku disebut sebagai pilihan katalog yang perlu verifikasi ketersediaan; margin dinyatakan persen di atas hasil kali Q V. Asumsi dan batas: perhitungan untuk sinusoidal tunak; adanya harmonisa menambah tegangan puncak nyata yang menjadi pertimbangan Buku 11. Kesalahan umum: memilih kapasitor kelas 400 volt untuk rangkaian Q tinggi bersumber 220 volt karena hanya melihat tegangan sumber. Keterkaitan: memakai subbab B dan ESR Buku 3 Bab 14; langkah pencegahannya subbab E dan verifikasi tegangan puncak nyata dengan osiloskop menjadi Buku 12 Bab 3.
+
+</details>
+
+<details>
+<summary>D. Contoh Bahaya Tegangan Lebih dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan rekonstruksi satu kejadian kegagalan isolasi akibat resonansi sebagai pelajaran angka. Cakupan: kasus rangkaian tertala laboratorium dengan sumber 30 volt, L = 10 mH, C = 1 µF, dan R total hanya 1 ohm dari DCR kumparan dan penghantar; perhitungan f₀ sekitar 15,9 kHz; perhitungan Q = ω₀L/R sekitar 100; tegangan L dan C tunak sekitar 3000 volt dari sumber 30 volt; penjelasan bahwa kapasitor polipropilena kelas 400 volt di rangkaian itu tembus dan kumparan berselisih lilitan rusak; identifikasi akar masalah yaitu mengabaikan Q dalam spesifikasi tegangan kerja; dan latihan menghitung tegangan elemen untuk tiga variasi R. Kedalaman: satu kasus rekonstruksi penuh enam langkah dan tiga latihan variasi. Notasi: Q tak bersatuan; tegangan elemen volt; kelas tegangan kapasitor volt; R ohm sebagai satu-satunya peredam. Asumsi dan batas: kasus rekonstruksi pedagogis dengan angka bulat; kejadian nyata memiliki rincian yang perlu verifikasi laporan kegagalan masing-masing. Kesalahan umum: menganggap sumber tegangan rendah selalu aman padahal Q dapat melipatnya ratusan kali. Keterkaitan: memakai subbab A sampai C; pencegahan sistematisnya subbab E; pengukuran Q dan tegangan elemen secara aman menjadi Buku 12 Bab 5.
+
+</details>
+
+<details>
+<summary>E. Langkah Pencegahan Tegangan Lebih pada Rancangan Rangkaian Tertala</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan senarai pencegahan tegangan lebih sejak tahap rancangan. Cakupan: senarai lima langkah yaitu hitung Q rancangan sebelum memilih komponen, pilih tegangan kerja komponen sekurang-kurangnya Q kali tegangan sumber dengan margin subbab C, pertimbangkan menambah R peredam bila Q boleh dikorbankan sesuai pertukaran dengan selektivitas Bab 7 subbab D, batasi tegangan sumber atau pakai pembagi bila Q terpaksa tinggi, dan verifikasi tegangan elemen dengan pengukuran pada prototipe sebelum produksi, contoh menerapkan senarai pada kasus subbab D yang dirancang ulang dengan Q turun menjadi 20 melalui R seri tambahan 4 ohm, diskusi konsekuensi selektivitas yang melebar sebagai harga peredaman, dan latihan merancang ulang dua rangkaian ber-Q tinggi. Kedalaman: dua latihan perancangan ulang dengan pernyataan harga selektivitas tiap kasus. Notasi: Q rancangan dan Q hasil peredaman dinyatakan berpasangan; R tambahan ohm; konsekuensi lebar pita dirujuk ke Bab 6 subbab C. Asumsi dan batas: penambahan R menurunkan efisiensi rangkaian tertala; untuk aplikasi daya rugi tambahan dihitung sebagai panas sesuai Bab 3 Buku 5 pola. Kesalahan umum: meredam Q tanpa memeriksa bahwa selektivitas yang dibutuhkan aplikasi masih terpenuhi. Keterkaitan: merangkum Bab 4; pertukaran Q-selektivitas menjadi Bab 7 dan lebar pita Bab 6; verifikasi prototipe menjadi Buku 12 Bab 5 dan Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Faktor Kualitas Q pada Rangkaian Resonansi Seri</strong></summary>
+
+**Fokus bab:** Membakukan faktor kualitas dari sisi energi dan rumus, beserta makna ketajaman rangkaian.
+
+**Capaian bab:** Pembaca mampu menghitung Q dari energi maupun dari komponen, menafsirkan Q tinggi dan rendah, dan menghubungkannya dengan tegangan lebih.
+
+**Batas bab:** Q rangkaian seri; Q paralel milik Bab 9; Q sebagai parameter fungsi alih formal milik Buku 8.
+
+<details>
+<summary>A. Definisi Q sebagai Rasio Energi Tersimpan terhadap Energi Terdesipasi</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan faktor kualitas dari perbandingan energi yang mendasari seluruh rumusnya. Cakupan: definisi Q = 2π kali energi maksimum tersimpan dibagi energi terdesipasi per periode sebagai definisi umum yang berlaku lintas sistem resonan, penafsiran bahwa Q tinggi berarti energi berputar banyak kali sebelum habis terdesipasi, penurunan singkat bahwa definisi ini menghasilkan Q = ω₀L/R untuk rangkaian seri yang dinyatakan sebagai hasil dengan rincian penurunan milik berkas Analisis Rangkaian Listrik atau Buku 8, contoh menghitung Q dari energi untuk kasus Bab 3 subbab E yaitu energi tersimpan LI² sekitar 0,5 joule dan desipasi per periode I²R T sekitar 0,0004 joule, dan latihan menghitung Q dari energi dua rangkaian. Kedalaman: satu contoh perhitungan energi penuh dan dua latihan. Notasi: energi joule; periode T = 1/f₀ sekon; Q tak bersatuan; definisi 2π ditulis eksplisit pada kemunculan pertama. Asumsi dan batas: definisi energi paling umum tetapi jarang dipakai hitung harian; rumus komponen subbab B adalah jalur praktisnya. Kesalahan umum: lupa faktor 2π pada definisi energi sehingga Q hasil energi berbeda 6,28 kali dari Q rumus. Keterkaitan: memakai energi Buku 5 Bab 9 subbab D; rumus praktisnya subbab B dan makna ketajamannya subbab C.
+
+</details>
+
+<details>
+<summary>B. Rumus Q = ω₀L/R = 1/(ω₀CR) untuk Rangkaian Seri</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Q rangkaian seri dari nilai komponen dengan kedua bentuk rumus yang setara. Cakupan: pernyataan kedua bentuk rumus dan kesetaraannya karena ω₀L = 1/(ω₀C) pada resonansi, prosedur menghitung Q tiga langkah yaitu cari f₀, hitung X_L pada f₀, bagi dengan R total, penegasan bahwa R adalah seluruh resistansi seri termasuk DCR dan resistansi penghantar serta keluaran sumber bila relevan, contoh menghitung Q kasus Bab 3 subbab E melalui kedua bentuk dengan hasil sama 3,14, dan latihan menghitung Q empat rangkaian termasuk satu dengan R sumber yang diperdebatkan masuk atau tidak. Kedalaman: empat latihan dengan satu pembahasan R mana yang dihitung. Notasi: Q tak bersatuan dua desimal; ω₀ rad/s; R ohm total seri; kesetaraan kedua bentuk diperiksa per latihan. Asumsi dan batas: R sumber masuk perhitungan bila sumber dipandang bagian rangkaian resonan; keputusan ini dinyatakan eksplisit sebagai asumsi per kasus. Kesalahan umum: memakai R beban saja dan melupakan DCR sehingga Q tertaksir jauh lebih tinggi daripada kenyataan. Keterkaitan: memakai Bab 2 subbab B dan DCR Buku 3 Bab 14 subbab A; Q hasil menjadi tegangan lebih Bab 4 subbab B dan lebar pita Bab 6.
+
+</details>
+
+<details>
+<summary>C. Makna Q Tinggi: Rangkaian Tajam dan Rugi Kecil</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan nilai Q sebagai gambaran ketajaman dan efisiensi rangkaian resonan. Cakupan: tafsiran Q tinggi yaitu puncak kurva tajam, lebar pita sempit, tegangan lebih besar, dan rugi relatif kecil, tafsiran Q rendah yaitu puncak landai, lebar pita lebar, dan rangkaian lebih toleran terhadap geseran frekuensi, contoh perbandingan dua rangkaian dengan Q = 100 dan Q = 5 pada f₀ sama yang lebar pitanya berbeda 20 kali sebagai pratinjau Bab 6, panduan kasar rentang Q aplikasi yaitu Q besar untuk penalaan selektif dan Q kecil untuk peredam dan penala lebar, dan latihan menafsirkan empat nilai Q ke dalam kalimat sifat rangkaian. Kedalaman: empat latihan tafsiran dengan satu perbandingan kuantitatif. Notasi: Q sebagai bilangan tak bersatuan; lebar pita disebut arah perbandingannya tanpa angka sampai Bab 6; rentang aplikasi dinyatakan kualitatif. Asumsi dan batas: tafsiran mengandaikan rangkaian seri; pada paralel makna Q serupa tetapi rumus dan perilaku arus berbeda yang menjadi Bab 9. Kesalahan umum: mengejar Q setinggi mungkin tanpa memeriksa bahwa tegangan lebih dan kepekaan toleransi ikut membesar. Keterkaitan: memakai subbab A dan B; kuantifikasi ketajaman menjadi Bab 6 dan pertukaran aplikasinya Bab 7; kepekaan toleransi Q tinggi menjadi Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>D. Hubungan Q dengan Tegangan Lebih pada L dan C</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai Q sebagai faktor pengali tegangan elemen dan alat periksa rancangan. Cakupan: pengulangan terapan |V_L| = |V_C| = Q V dari Bab 4 subbab B kini sebagai alat periksa dua arah yaitu dari Q ke tegangan elemen dan dari batas tegangan elemen ke Q maksimum yang diizinkan, contoh menentukan Q maksimum agar tegangan kapasitor kelas 1000 volt tidak terlampaui pada sumber 220 volt yaitu Q ≤ 4,5 dengan margin nol, perhitungan komponen yang memenuhi Q tersebut melalui pemilihan R, penegasan bahwa periksa ini wajib sebelum rangkaian dienergikan, dan latihan menghitung Q maksimum tiga kasus batas tegangan. Kedalaman: tiga latihan perancangan balik dari batas tegangan ke Q dan R. Notasi: Q maksimum dinyatakan pertidaksamaan; V volt efektif; R ohm hasil pilihan; margin disebut sebagai faktor keamanan yang dinyatakan eksplisit bila dipakai. Asumsi dan batas: perhitungan tunak sinusoidal; tegangan transien penyalaan dapat sesaat melampaui tunak sehingga margin praktis dianjurkan dan besarnya pertimbangan perancang. Kesalahan umum: menetapkan R hanya dari kebutuhan selektivitas tanpa memeriksa batas tegangan elemen. Keterkaitan: memakai Bab 4 subbab B dan C; perancangan dua arah ini menjadi langkah verifikasi Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Q dengan Angka Nyata dan Interpretasinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan Q lengkap satu rangkaian nyata beserta seluruh tafsirannya. Cakupan: kasus kumparan penala L = 200 µH dengan DCR 5 ohm dan kapasitor C = 126,6 pF pada rangkaian tertala penerima contoh; perhitungan f₀ sekitar 1 MHz; perhitungan X_L sekitar 1257 ohm; Q = 1257/5 sekitar 251 yang sangat tinggi; tegangan lebih elemen pada sumber 1 mV yaitu sekitar 0,25 volt yang aman karena level sinyal kecil; tafsiran bahwa Q tinggi memberi selektivitas tajam yang diinginkan penerima tetapi peka terhadap toleransi dan rugi tambahan beban; catatan bahwa pembebanan oleh tahap berikutnya menurunkan Q efektif yang konsepnya Bab 9 subbab D; dan latihan menghitung Q dan tafsirannya untuk tiga kumparan berbeda. Kedalaman: satu kasus penuh tujuh langkah dengan tafsiran dan tiga latihan. Notasi: L mikrohenry dan C pikofarad dikonversi eksplisit; f₀ hertz dan megahertz; Q tanpa satuan; tegangan elemen volt pada level miliVolt sumber. Asumsi dan batas: kasus level sinyal kecil sehingga bahaya tegangan lebih tidak relevan dan yang relevan adalah selektivitas; pada level daya kesimpulan terbalik sesuai Bab 4. Kesalahan umum: memuji Q 251 tanpa mencatat bahwa pembebanan nyata akan menurunkannya drastis. Keterkaitan: merangkum Bab 2 sampai Bab 5; pembebanan menjadi Bab 9 subbab D dan aplikasi penerima dengan pagar batas menjadi Bab 12.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Lebar Pita dan Frekuensi Setengah Daya</strong></summary>
+
+**Fokus bab:** Mengkuantifikasi ketajaman resonansi melalui lebar pita dan titik setengah daya beserta hubungannya dengan Q.
+
+**Capaian bab:** Pembaca mampu menghitung frekuensi setengah daya, lebar pita dari f₀ dan Q, dan menafsirkan sempit-lebarnya pita.
+
+**Batas bab:** Lebar pita rangkaian resonan tunggal; respons desibel dan Bode formal milik Buku 8 Bab 4 dan Bab 5.
+
+<details>
+<summary>A. Definisi Lebar Pita BW = f₂ − f₁ pada Titik Setengah Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan lebar pita melalui dua frekuensi batas daya. Cakupan: definisi f₁ dan f₂ sebagai frekuensi bawah dan atas tempat daya yang diserap rangkaian turun menjadi separuh daya resonansinya, definisi lebar pita BW = f₂ − f₁ dalam hertz, alasan memakai patokan daya bukan arus karena daya besaran yang terdesipasi nyata, hubungan arus pada titik setengah daya yaitu 1/√2 kali arus puncak yang diturunkan dari P = I²R, contoh menghitung BW untuk puncak tajam dengan f₁ = 9,5 kHz dan f₂ = 10,5 kHz, dan latihan menentukan BW dari empat pasang frekuensi batas. Kedalaman: empat latihan dengan satu penurunan hubungan arus 0,707. Notasi: f₀, f₁, f₂ dalam hertz; BW hertz; faktor 1/√2 ≈ 0,707 dinyatakan sebagai patokan arus setengah daya. Asumsi dan batas: definisi untuk puncak resonansi tunggal; rangkaian bertingkat memiliki BW gabungan yang berbeda dan menjadi Buku 8 Bab 12. Kesalahan umum: mengukur BW pada titik arus setengah puncak yaitu 0,5 yang bukan patokan daya. Keterkaitan: memakai kurva arus Bab 3 subbab D; patokan −3 dB-nya subbab B dan hubungan Q subbab C.
+
+</details>
+
+<details>
+<summary>B. Titik Setengah Daya sebagai Titik −3 dB (rujukan Buku 8 Bab 4)</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan patokan setengah daya dengan bahasa desibel yang dipakai luas. Cakupan: pengenalan desibel sebagai 10 kali logaritma rasio daya sehingga rasio 0,5 menjadi sekitar −3 dB, pernyataan bahwa titik setengah daya dan titik −3 dB adalah satu titik yang sama dengan dua bahasa, pratinjau bahwa skala desibel menjadi bahasa baku respons frekuensi dan diagram Bode di Buku 8 Bab 4, contoh menghitung dB untuk tiga rasio daya yaitu 1, 0,5, dan 0,1 sebagai latihan logaritma, penegasan bahwa untuk rasio tegangan atau arus pada impedansi sama faktornya menjadi 20 kali logaritma sehingga 0,707 juga −3 dB, dan latihan mengonversi empat rasio ke dB. Kedalaman: empat latihan konversi dB dengan penjelasan dua faktor 10 dan 20. Notasi: dB didefinisikan pada kemunculan pertama; logaritma basis 10; rasio daya dan rasio amplitudo dibedakan tegas. Asumsi dan batas: konversi dB di sini alat baca silang; pemakaian sistematis pada diagram milik Buku 8 Bab 4 dan Bab 5 sesuai rujukan kerangka. Kesalahan umum: memakai faktor 20 untuk rasio daya sehingga semua angka dB-nya dua kali. Keterkaitan: memakai subbab A; bahasa dB penuh menjadi Buku 8 Bab 4; pembacaan kurva −3 dB pada alat ukur menjadi Buku 12.
+
+</details>
+
+<details>
+<summary>C. Rumus BW = f₀/Q dan Ketergantungannya pada Q</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung lebar pita dari frekuensi resonansi dan faktor kualitas. Cakupan: pernyataan rumus BW = f₀/Q sebagai hasil analisis rangkaian seri yang diterima tanpa penurunan penuh karena penurunannya memakai aljabar kurva dan menjadi bagian Buku 8, contoh menghitung BW untuk f₀ = 10 kHz dan Q = 20 yaitu 500 Hz, contoh kedua Q = 100 dengan f₀ sama yaitu BW 100 Hz sebagai penegas kepekaan Q, penafsiran bahwa Q tinggi berarti pita sempit dan selektivitas tajam, pemeriksaan konsistensi dengan definisi energi Q subbab Bab 5 sebagai dua wajah besaran yang sama, dan latihan menghitung BW empat pasangan f₀ dan Q. Kedalaman: empat latihan dengan satu pembahasan konsistensi definisi. Notasi: BW hertz; f₀ hertz; Q tak bersatuan; rasio f₀/BW = Q dinyatakan sebagai bentuk lain rumus. Asumsi dan batas: rumus eksak untuk rangkaian seri Q cukup tinggi; untuk Q sangat rendah di bawah sekitar 5 titik setengah daya tidak lagi simetris dan rumus menjadi hampiran yang ditandai. Kesalahan umum: memakai BW = Q/f₀ karena tertukar susunan. Keterkaitan: memakai Bab 5 dan definisi subbab A; selektivitas turunannya Bab 7 dan rancangan lebar pita menjadi Bab 15 subbab A.
+
+</details>
+
+<details>
+<summary>D. Menghitung Frekuensi Batas Bawah dan Atas dari f₀ dan BW</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan kedua frekuensi batas dari data f₀ dan Q untuk keperluan rancangan dan ukur. Cakupan: pendekatan simetris untuk Q tinggi yaitu f₁ ≈ f₀ − BW/2 dan f₂ ≈ f₀ + BW/2, bentuk eksak melalui simetri geometris f₁f₂ = f₀² untuk Q berapa pun yang dinyatakan sebagai hasil dengan catatan penurunannya milik Buku 8, contoh menghitung f₁ dan f₂ untuk f₀ = 1 MHz dan Q = 251 dari Bab 5 subbab E yaitu BW sekitar 3,98 kHz sehingga batasnya sekitar 998,0 dan 1002,0 kHz, perbandingan hasil pendekatan dan eksak yang hampir identik untuk Q tinggi, dan latihan menghitung batas untuk tiga kasus termasuk satu Q rendah yang selisih keduanya tampak. Kedalaman: tiga latihan dengan satu perbandingan pendekatan terhadap eksak. Notasi: f₁ dan f₂ hertz atau kilohertz konsisten dengan f₀; BW dari rumus subbab C; simetri geometris dinyatakan f₁f₂ = f₀². Asumsi dan batas: untuk Q rendah bentuk eksak wajib dipakai; kesalahan memakai pendekatan pada Q rendah menjadi butir latihan. Kesalahan umum: menempatkan f₀ tepat di tengah aritmetik f₁ dan f₂ pada Q rendah sehingga batas atas salah. Keterkaitan: memakai subbab C; batas-batas ini menjadi spesifikasi pemisahan stasiun Bab 12 subbab C dan verifikasi rancangan Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Lebar Pita dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan lebar pita lengkap satu rangkaian nyata dari komponen sampai batas frekuensi. Cakupan: kasus rangkaian Bab 3 subbab E dengan R = 5 ohm, L = 25 mH, C = 10,1 µF, f₀ sekitar 10 kHz, dan Q sekitar 3,14; perhitungan BW = f₀/Q sekitar 3,18 kHz; perhitungan f₁ dan f₂ melalui bentuk eksak yaitu sekitar 8,5 dan 11,7 kHz; pengamatan bahwa Q rendah memberi pita lebar dan batas yang tidak simetris aritmetik; verifikasi bahwa pada f₁ dan f₂ arus benar 0,707 kali arus puncak dengan menghitung impedansi pada kedua frekuensi; dan tafsiran rangkaian ini cocok untuk penala lebar bukan pemisah saluran sempit. Kedalaman: satu kasus penuh enam langkah dengan verifikasi arus 0,707 eksplisit. Notasi: impedansi pada f₁ dan f₂ dihitung ohm dengan sudut; arus rasio 0,707 diperiksa dua desimal; BW dan batas dalam kilohertz. Asumsi dan batas: verifikasi memakai impedansi eksak per frekuensi sesuai alat Buku 3; bentuk kurva penuh digambar pada Buku 8 dan Buku 12. Kesalahan umum: memverifikasi titik batas dengan rumus BW tanpa menghitung impedansi sehingga verifikasi berputar. Keterkaitan: merangkum Bab 3 sampai Bab 6; kasus Q rendah ini menjadi pembanding rancangan Q tinggi pada Bab 15 dan evaluasi selektivitas Bab 7.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Selektivitas Rangkaian Tertala</strong></summary>
+
+**Fokus bab:** Menetapkan selektivitas sebagai ukuran kemampuan memisahkan frekuensi dan pertukarannya dengan lebar sinyal.
+
+**Capaian bab:** Pembaca mampu menilai selektivitas dari Q dan BW, menjelaskan pertukaran rancangan, dan membandingkan dua rancangan tertala.
+
+**Batas bab:** Selektivitas rangkaian tunggal; rantai filter bertingkat milik Buku 8; aplikasi radio rinci dibatasi pagar V-5.
+
+<details>
+<summary>A. Definisi Selektivitas sebagai Kemampuan Memisahkan Frekuensi</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan selektivitas secara operasional dari bentuk kurva respons. Cakupan: definisi selektivitas sebagai kemampuan rangkaian meneruskan frekuensi yang diinginkan sambil menolak frekuensi berdekatan, ukuran operasional yaitu perbandingan respons pada f₀ terhadap respons pada frekuensi pengganggu tertentu, gambaran kurva Q tinggi yang menolak tetangga dekat secara kuat terhadap kurva Q rendah yang meneruskannya, contoh menyatakan selektivitas dua rangkaian sebagai rasio arus pada frekuensi pengganggu 10 persen di atas f₀, dan latihan menilai selektivitas empat kurva gambaran verbal. Kedalaman: empat latihan penilaian dengan satu contoh rasio penolakan. Notasi: selektivitas dinyatakan rasio atau dB memakai bahasa subbab Bab 6 B; frekuensi pengganggu dinyatakan persen atau hertz terhadap f₀. Asumsi dan batas: penilaian satu frekuensi pengganggu; penolakan spektrum penuh memerlukan analisis filter Buku 8. Kesalahan umum: menyamakan selektivitas dengan sensitivitas yaitu kemampuan menangkap sinyal lemah yang merupakan konsep penerima berbeda dan di luar pagar cakupan buku ini. Keterkaitan: memakai kurva Bab 3 subbab D dan BW Bab 6; hubungan terbalik dengan BW subbab B dan peran Q subbab C.
+
+</details>
+
+<details>
+<summary>B. Hubungan Terbalik antara Selektivitas dan Lebar Pita</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa selektivitas dan lebar pita tidak dapat dimaksimalkan bersamaan. Cakupan: pernyataan hubungan bahwa meningkatkan selektivitas berarti menyempitkan BW melalui Q yang lebih tinggi, konsekuensi bahwa sinyal yang lebarnya melebihi BW akan terpotong komponennya sehingga terdistorsi, contoh sinyal informasi yang menempati pita beberapa kilohertz di sekitar pembawa yang memerlukan BW cukup lebar agar isi informasinya lolos, gambaran pertukaran sebagai dua ujung tali yang ditarik berlawanan, dan latihan menilai kebutuhan BW untuk tiga jenis sinyal gambaran. Kedalaman: tiga latihan penilaian kebutuhan pita dengan penjelasan pertukaran dua paragraf. Notasi: BW hertz dibandingkan lebar spektrum sinyal yang dinyatakan hertz; istilah pembawa dan pita samping disebut sekali kualitatif karena rinciannya di luar pagar V-5. Asumsi dan batas: pembahasan sinyal terbatas pada konsep lebarnya pita; modulasi dan demodulasi rinci tidak dibahas sesuai batas buku dan pagar V-5. Kesalahan umum: memilih Q setinggi mungkin untuk sinyal lebar sehingga informasi sisi pita terpotong. Keterkaitan: memakai Bab 6 subbab C; pertukaran ini menjadi inti subbab D dan pertimbangan rancangan Bab 12 dan Bab 15.
+
+</details>
+
+<details>
+<summary>C. Peran Q dalam Menentukan Ketajaman Selektivitas</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai Q sebagai tombol rancangan selektivitas dan menghitung konsekuensinya. Cakupan: rantai pengaruh bahwa Q menentukan BW melalui rumus Bab 6 subbab C dan BW menentukan pemisahan frekuensi terkecil yang masih terbedakan, contoh kuantitatif dua rancangan Q = 50 dan Q = 200 pada f₀ = 1 MHz yang BW-nya 20 kHz dan 5 kHz sehingga pemisahan stasiun minimum yang aman berbeda, konsekuensi lain Q tinggi yaitu tegangan lebih besar sesuai Bab 4 dan kepekaan toleransi serta beban sesuai Bab 9 subbab D, panduan memilih Q dari kebutuhan pemisahan ditambah margin, dan latihan menentukan Q minimum untuk tiga skenario pemisahan frekuensi. Kedalaman: tiga latihan penentuan Q dengan margin dinyatakan. Notasi: pemisahan frekuensi dalam kilohertz; Q hasil dinyatakan bilangan bulat praktis; margin persen terhadap BW. Asumsi dan batas: perhitungan menganggap satu pengganggu dominan; banyak pengganggu memerlukan evaluasi spektral yang menjadi Buku 8 dan Buku 11. Kesalahan umum: menetapkan Q dari satu angka pemisahan tanpa margin sehingga geseran f₀ komponen menelan tetangga. Keterkaitan: memakai Bab 5 dan Bab 6; Q terpilih diwujudkan melalui komponen pada Bab 15 subbab C dan kepekaannya diperiksa subbab E bab itu.
+
+</details>
+
+<details>
+<summary>D. Pertukaran (Trade-off) antara Selektivitas dan Lebar Sinyal yang Lolos</summary>
+
+**Brief:** Tujuan: pembaca dapat merumuskan keputusan pertukaran selektivitas-lebar sinyal sebagai kriteria rancangan eksplisit. Cakupan: perumusan kriteria bahwa BW rancangan wajib sedikit lebih lebar daripada lebar spektrum sinyal yang diinginkan dan sedikit lebih sempit daripada jarak ke pengganggu terdekat, contoh kasus sinyal lebar 8 kHz dengan pengganggu di 20 kHz sehingga BW target sekitar 10 sampai 12 kHz yang menghasilkan Q sekitar 80 sampai 100 pada f₀ 100 kHz, konsekuensi biaya Q pilihan yaitu tegangan lebih dan toleransi yang diperiksa dengan Bab 4 subbab D dan Bab 5 subbab E, gambaran solusi bertingkat yaitu dua rangkaian Q sedang berantai memberi kemiringan penolakan lebih curam yang teorinya milik Buku 8 Bab 12, dan latihan merumuskan kriteria BW untuk dua skenario sinyal. Kedalaman: dua latihan perumusan kriteria dengan satu perhitungan Q hasilnya. Notasi: lebar sinyal dan jarak pengganggu dalam kilohertz; BW target sebagai rentang bukan satu angka; Q hasil dibulatkan ke nilai praktis. Asumsi dan batas: solusi bertingkat hanya disebut sebagai arah lanjut karena analisis kaskade milik Buku 8 sesuai batas buku ini. Kesalahan umum: memilih BW sama persis dengan lebar sinyal sehingga komponen tepi spektrum terpotong. Keterkaitan: merangkum subbab A sampai C; kriteria ini menjadi langkah spesifikasi Bab 15 subbab A dan pemisahan stasiun Bab 12 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Evaluasi Selektivitas Dua Rancangan Rangkaian Tertala</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan evaluasi pembanding dua rancangan tertala terhadap kebutuhan pemisahan yang ditetapkan. Cakupan: kasus kebutuhan memisahkan dua sumber 1 MHz dan 1,02 MHz dengan sinyal diinginkan lebar sekitar 5 kHz; rancangan A ber-Q 100 dengan BW 10 kHz; rancangan B ber-Q 250 dengan BW 4 kHz; evaluasi tiap rancangan terhadap dua kriteria yaitu pengganggu pada 2 persen geser tertolak berapa dB dan sinyal 5 kHz lolos utuh atau terpotong; temuan bahwa rancangan A kurang menolak tetangga dan rancangan B memotong tepi sinyal sehingga keputusan memilih Q sekitar 150 sampai 200 dengan BW 5 sampai 6,7 kHz; perhitungan tegangan lebih rancangan terpilih; dan latihan mengevaluasi dua rancangan untuk skenario pemisahan berbeda. Kedalaman: satu evaluasi penuh dua rancangan dengan keputusan beralasan dan satu latihan. Notasi: penolakan dinyatakan dB melalui rasio impedansi atau arus pada frekuensi pengganggu; BW kilohertz; Q tanpa satuan; tegangan lebih kelipatan. Asumsi dan batas: evaluasi dua titik frekuensi sebagai penyederhanaan; evaluasi spektral penuh memakai kurva yang menjadi Buku 8 dan pengukuran Buku 12. Kesalahan umum: memutuskan hanya dari satu kriteria sehingga rancangan lolos di satu sisi dan gagal di sisi lain. Keterkaitan: merangkum Bab 5 sampai Bab 7; pola evaluasi dua kriteria ini menjadi kerangka Bab 15 subbab B dan D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Resonansi Paralel dan Admitansi Minimum</strong></summary>
+
+**Fokus bab:** Menetapkan resonansi paralel ideal melalui admitansi minimum, impedansi maksimum, dan arus beredar.
+
+**Capaian bab:** Pembaca mampu menghitung kondisi resonansi paralel ideal, impedansi maksimumnya, dan menjelaskan arus sirkulasi internal.
+
+**Batas bab:** Paralel ideal tanpa rugi; rugi kumparan nyata milik Bab 10; fungsi admitansi terhadap frekuensi formal milik Buku 8.
+
+<details>
+<summary>A. Syarat Resonansi Paralel Ideal: B_C = B_L dan Admitansi Minimum</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan syarat resonansi paralel ideal dari admitansi cabang. Cakupan: titik tolak admitansi total Y = 1/R + j(B_C + B_L) dengan B_C = ωC positif dan B_L = −1/(ωL) negatif sesuai tanda suseptansi Buku 3 Bab 6 subbab C, argumen bahwa admitansi minimum tercapai saat B_C + B_L = 0, penyelesaian menjadi ω₀ = 1/√(LC) yaitu rumus yang sama dengan seri untuk kasus ideal, penegasan bahwa kesamaan rumus ini khusus paralel ideal tanpa rugi dan akan bergeser bila rugi masuk sesuai Bab 10, contoh menghitung f₀ untuk L = 10 mH dan C = 100 nF paralel yaitu sekitar 5,03 kHz, dan latihan menghitung syarat dan f₀ tiga pasangan paralel. Kedalaman: penurunan empat baris dan tiga latihan. Notasi: B siemens bertanda; ω₀ rad/s dan f₀ hertz; L dan C dikonversi ke satuan pokok eksplisit. Asumsi dan batas: ideal berarti cabang L tanpa resistansi; penyimpangan nyata menjadi Bab 10 dan batas keberlakuan dinyatakan di sana. Kesalahan umum: memakai syarat B total nol untuk rangkaian paralel dengan rugi lalu heran frekuensinya bergeser. Keterkaitan: memakai admitansi Buku 3 Bab 6; pergeseran akibat rugi Bab 10 subbab B dan perbandingan dengan seri Bab 11 subbab A.
+
+</details>
+
+<details>
+<summary>B. Impedansi Maksimum pada Frekuensi Resonansi Paralel</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung impedansi rangkaian paralel pada resonansi dan menafsirkan maksimumnya. Cakupan: pernyataan bahwa pada B total nol admitansi tinggal konduktansi sehingga Z maksimum dan bersifat resistif, kasus ideal cabang L dan C murni dengan hanya R beban paralel bahwa Z resonansi sama dengan R tersebut, contoh menghitung Z pada f₀ untuk rangkaian paralel dengan R = 1 kiloohm yaitu 1000 ∠ 0° ohm dan membandingkannya dengan Z pada frekuensi geser yang lebih kecil, penafsiran bahwa rangkaian paralel menolak arus pada f₀ kebalikan seri yang meneruskannya, dan latihan menghitung Z resonansi dan Z geser tiga rangkaian. Kedalaman: tiga latihan dua titik frekuensi dengan perbandingan. Notasi: Z ohm polar; geseran dinyatakan persen; R beban paralel ohm sebagai penentu Z resonansi ideal. Asumsi dan batas: Z maksimum = R hanya untuk model ideal; dengan rugi kumparan nilai dan sudutnya bergeser sesuai Bab 10 subbab C. Kesalahan umum: menghitung Z paralel ideal sebagai tak hingga lalu bingung saat ada R beban; keduanya kasus berbeda yang dibedakan eksplisit. Keterkaitan: memakai subbab A dan admitansi Buku 3 Bab 8; perilaku arus sumbernya subbab C dan aplikasi beban penguatnya Bab 12 subbab D.
+
+</details>
+
+<details>
+<summary>C. Arus Sumber Minimum sementara Arus internal L dan C Beredar Besar</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan dan menghitung fenomena arus beredar yang melampaui arus sumber pada resonansi paralel. Cakupan: perhitungan bahwa arus cabang I_C = V/X_C dan I_L = V/X_L sama besar berlawanan fasa sehingga saling meniadakan di simpul sumber, akibat arus sumber hanya memasok arus R yaitu minimum, contoh angka rangkaian R = 1 kiloohm dengan X_L = X_C = 100 ohm pada f₀ sehingga arus cabang 10 kali arus sumber, penafsiran bahwa energi berosilasi di dalam loop L-C dan sumber hanya mengganti rugi, kaitan bahwa rasio arus beredar terhadap arus sumber adalah Q paralel yang dibakukan Bab 9 subbab A, dan latihan menghitung arus cabang dan sumber tiga rangkaian paralel. Kedalaman: tiga latihan dengan satu pembahasan rasio 10 kali. Notasi: arus cabang dan arus sumber ampere efektif; rasio beredar dinyatakan kelipatan; fasor arus cabang dinyatakan berlawanan 180 derajat. Asumsi dan batas: fenomena arus besar internal menuntut spesifikasi komponen cabang yang memadai meski arus sumber kecil; ini kebalikan pelajaran tegangan lebih seri Bab 4. Kesalahan umum: memilih penghantar cabang berdasarkan arus sumber sehingga cabang L-C kepanasan. Keterkaitan: memakai Bab 3 subbab C versi paralel; rasionya menjadi Q Bab 9 subbab A; julukan rangkaiannya subbab D.
+
+</details>
+
+<details>
+<summary>D. Julukan Rangkaian Tank karena Arus yang Berputar di Dalamnya</summary>
+
+**Brief:** Tujuan: pembaca dapat memahami dan memakai istilah rangkaian tank beserta konotasi praktisnya. Cakupan: asal julukan yaitu arus beredar yang berputar di dalam loop L-C seperti cairan berputar dalam tangki yang istilah Inggrisnya tank circuit dan padanan Indonesia rangkaian tank atau rangkaian tangki dinyatakan pada kemunculan pertama, makna praktis bahwa tank menyimpan energi osilasi dan melepaskannya perlahan sesuai Q-nya, pemakaian istilah di literatur dan lembar data sehingga pembaca mengenalinya, contoh menyebutkan tiga konteks pemakaian istilah yaitu osilator, penala penerima, dan bank kapasitor jaringan yang analoginya arus reaktif beredar Buku 6, dan latihan menjelaskan julukan dalam tiga kalimat sebagai pemantapan. Kedalaman: satu latihan penjelasan dengan tiga konteks pemakaian istilah. Notasi: istilah rangkaian tank didefinisikan eksplisit; konteks disebut tanpa rincian karena osilator milik berkas Elektronika Analog. Asumsi dan batas: analogi bank kapasitor jaringan disebut sebagai kemiripan konsep arus beredar bukan kesamaan rangkaian; resonansi jaringan yang berbahaya dibahas Bab 13. Kesalahan umum: mengira rangkaian tank adalah jenis komponen padahal julukan topologi. Keterkaitan: memakai subbab C; Q sebagai ukuran mutu penyimpanan tank menjadi Bab 9; osilator sebagai penerapan dirujuk ke berkas Elektronika Analog.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Resonansi Paralel Ideal dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan resonansi paralel ideal lengkap dari komponen sampai arus cabang. Cakupan: kasus tank dengan L = 10 mH, C = 100 nF, dan R beban paralel 1 kiloohm didorong sumber arus 1 mA efektif variabel frekuensi; perhitungan f₀ sekitar 5,03 kHz; perhitungan X_L = X_C pada f₀ sekitar 316 ohm; impedansi tank pada f₀ yaitu 1000 ohm resistif; tegangan tank pada f₀ yaitu 1 volt maksimum; arus cabang L dan C sekitar 3,16 mA yaitu 3,16 kali arus sumber; verifikasi arus cabang saling meniadakan di simpul; dan simpulan perilaku maksimum tegangan pada resonansi paralel. Kedalaman: satu kasus penuh tujuh langkah dengan verifikasi simpul. Notasi: sumber arus mA; tegangan tank volt; X ohm; arus cabang mA dengan rasio terhadap sumber; verifikasi fasor dinyatakan kartesius. Asumsi dan batas: cabang L ideal tanpa rugi; versi dengan DCR dihitung ulang pada Bab 10 subbab E sebagai kelanjutan kasus ini. Kesalahan umum: menghitung tegangan tank dari pembagi arus tanpa menyadari Z maksimum tepat di f₀. Keterkaitan: merangkum Bab 8; kasus ini diulang dengan rugi pada Bab 10 subbab E dan menjadi tank contoh Bab 12 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Faktor Kualitas pada Resonansi Paralel</strong></summary>
+
+**Fokus bab:** Membakukan Q paralel dari rasio arus beredar beserta pengaruh resistansi beban.
+
+**Capaian bab:** Pembaca mampu menghitung Q paralel, membandingkannya dengan Q seri, dan memperhitungkan pembebanan terhadap Q efektif.
+
+**Batas bab:** Q paralel ideal dan terbebani resistif; model rugi lengkap milik Bab 10; Q dalam fungsi alih milik Buku 8.
+
+<details>
+<summary>A. Definisi Q Paralel sebagai Rasio Arus Beredar terhadap Arus Sumber</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan Q paralel dari arus beredar dan menghitungnya. Cakupan: definisi Q paralel sebagai rasio arus beredar di cabang L atau C terhadap arus sumber pada resonansi, kesetaraannya dengan definisi energi 2π kali energi tersimpan dibagi desipasi per periode yang dinyatakan sebagai hasil dengan penurunan milik berkas Analisis Rangkaian Listrik, contoh menghitung Q = 3,16/1 = 3,16 untuk kasus Bab 8 subbab E, catatan bahwa definisi arus beredar ini cermin definisi tegangan lebih pada seri Bab 4 subbab B, dan latihan menghitung Q paralel tiga rangkaian dari arus cabang dan sumbernya. Kedalaman: tiga latihan dengan satu pembahasan cermin seri-paralel. Notasi: Q tak bersatuan; arus beredar dan arus sumber ampere atau mA konsisten; rasio dinyatakan dua desimal. Asumsi dan batas: definisi mengandaikan resonansi tepat dan cabang ideal; dengan rugi dan geseran frekuensi nilai efektifnya Bab 10. Kesalahan umum: menghitung Q paralel dengan rumus Q seri ω₀L/R karena tertukar struktur. Keterkaitan: memakai Bab 8 subbab C; rumus praktisnya subbab B dan perbandingan kedua Q subbab C.
+
+</details>
+
+<details>
+<summary>B. Rumus Q = R/(ω₀L) untuk Rangkaian Paralel Ideal</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Q paralel langsung dari komponen dengan rumus dan memahami kebalikannya terhadap seri. Cakupan: pernyataan rumus Q = R/(ω₀L) = ω₀CR untuk paralel ideal dengan R resistansi paralel total, penjelasan mengapa Q paralel naik dengan R besar sedangkan Q seri naik dengan R kecil sebagai konsekuensi struktur, contoh menghitung Q kasus Bab 8 subbab E melalui rumus yaitu 1000/316 sekitar 3,16 yang cocok dengan definisi arus, pemeriksaan konsistensi dua jalur sebagai kebiasaan verifikasi, dan latihan menghitung Q paralel empat rangkaian berbeda R. Kedalaman: empat latihan dengan satu verifikasi dua jalur. Notasi: R ohm paralel; ω₀L ohm; Q tak bersatuan; kesetaraan bentuk ω₀CR dinyatakan dan diperiksa satuan. Asumsi dan batas: R adalah gabungan paralel seluruh resistansi termasuk resistansi beban dan rugi yang dikonversi ke bentuk paralel; dengan rugi kumparan seri konversinya menjadi Bab 10. Kesalahan umum: memasukkan R seri kumparan ke rumus paralel tanpa konversi. Keterkaitan: memakai subbab A; konversi rugi seri ke paralel Bab 10 subbab C dan pembebanan subbab D.
+
+</details>
+
+<details>
+<summary>C. Perbandingan Perilaku Q Seri dan Q Paralel</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun dan memakai perbandingan sistematis Q kedua struktur tanpa tertukar. Cakupan: perbandingan berpasangan yang disajikan sebagai senarai karena tabel dilarang yaitu rumus Q seri ω₀L/R melawan Q paralel R/(ω₀L), efek memperbesar R yaitu Q seri turun melawan Q paralel naik, besaran yang diperkuat saat resonansi yaitu tegangan elemen pada seri melawan arus cabang pada paralel, impedansi pada resonansi yaitu minimum R melawan maksimum R, dan arus sumber yaitu maksimum melawan minimum, latihan mengisi sepuluh sel perbandingan dari ingatan sebagai drill, dan contoh mendiagnosis satu kesalahan tukar rumus pada cuplikan perhitungan. Kedalaman: sepuluh latihan pengisian pasangan dan satu diagnosis kesalahan. Notasi: pasangan dinyatakan konsisten urutan seri dahulu; rumus ditulis dengan simbol yang sama L, C, R, ω₀ agar kontrasnya tampak. Asumsi dan batas: perbandingan untuk struktur dasar masing-masing; struktur hibrida dianalisis dari definisi bukan dari hafalan pasangan. Kesalahan umum: menghafal pasangan tanpa memahami alasan struktur sehingga kasus hibrida dijawab salah. Keterkaitan: merangkum Bab 4, Bab 5, Bab 8, dan Bab 9; perbandingan ini menjadi isi Bab 11 subbab A dan B dalam bentuk lebih lengkap.
+
+</details>
+
+<details>
+<summary>D. Pengaruh Resistansi Beban terhadap Q Efektif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung penurunan Q akibat pembebanan dan memperhitungkannya sejak rancangan. Cakupan: mekanisme bahwa beban resistif yang tersambung paralel dengan tank menggabungkan diri menjadi R total lebih kecil sehingga Q efektif turun sesuai rumus subbab B, contoh tank Q = 50 tanpa beban yang jatuh ke Q = 10 setelah dibebani resistansi setara seperlima R tank, konsekuensi rancangan yaitu selektivitas nyata di papan rangkaian jauh lebih buruk daripada di atas kertas, praktik memperhitungkan resistansi keluaran tahap penggerak dan resistansi masukan tahap berikut sejak awal sebagai konsep yang rinciannya milik berkas Elektronika Analog, dan latihan menghitung Q terbebani tiga kasus. Kedalaman: tiga latihan Q terbebani dengan satu pembahasan konsekuensi rancangan. Notasi: R tank dan R beban ohm digabung paralel melalui rumus Buku 3 Bab 8; Q tanpa beban dan terbebani dinyatakan berpasangan. Asumsi dan batas: pembebanan dimodelkan resistif murni; beban reaktif menggeser juga f₀ yang analisisnya gabungan Bab 10 dan buku ini. Kesalahan umum: merancang Q tinggi di kertas lalu heran selektivitas hilang setelah dirakit karena pembebanan. Keterkaitan: memakai rumus subbab B dan paralel Buku 3 Bab 8; konsekuensinya pada rancangan penerima menjadi Bab 12 subbab D dan verifikasi rakitan Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Q Paralel dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan Q paralel lengkap tanpa dan dengan beban. Cakupan: kasus tank L = 10 mH, C = 100 nF dengan rugi kumparan diabaikan dahulu dan R tank 10 kiloohm; perhitungan f₀ sekitar 5,03 kHz dan X_L sekitar 316 ohm; Q tanpa beban = 10000/316 sekitar 31,6; BW sekitar 159 Hz; pemasangan beban 2,5 kiloohm paralel sehingga R total 2 kiloohm; Q efektif turun menjadi sekitar 6,3 dan BW melebar menjadi sekitar 800 Hz; perbandingan selektivitas sebelum dan sesudah beban dalam dB penolakan pada satu frekuensi pengganggu; dan simpulan pentingnya memperhitungkan beban. Kedalaman: satu kasus penuh tujuh langkah dengan perbandingan selektivitas. Notasi: R kiloohm dan ohm konsisten; Q dua desimal; BW hertz; penolakan dB dihitung dari rasio impedansi pada frekuensi pengganggu. Asumsi dan batas: rugi kumparan sengaja diabaikan di kasus ini dan dimasukkan pada versi Bab 10 subbab E sebagai kelanjutan; sumber dianggap arus ideal. Kesalahan umum: melaporkan Q 31,6 sebagai spesifikasi padahal dalam rangkaian nyata Q efektifnya 6,3. Keterkaitan: memakai Bab 8 subbab E sebagai dasar kasus; versi dengan rugi kumparan Bab 10 subbab E dan tank terbebani ini menjadi model Bab 12 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Resonansi pada Rangkaian dengan Rugi Kumparan</strong></summary>
+
+**Fokus bab:** Memasukkan rugi nyata kumparan ke analisis resonansi paralel beserta pergeseran dan batas pendekatan yang diakibatkannya.
+
+**Capaian bab:** Pembaca mampu memodelkan kumparan nyata, menghitung pergeseran frekuensi resonansi, impedansi resonansi nyata, dan menilai keberlakuan pendekatan Q tinggi.
+
+**Batas bab:** Rugi kumparan sebagai R seri; rugi dielektrik kapasitor disinggung setara; model frekuensi tinggi lanjut milik Buku 3 Bab 14 subbab C.
+
+<details>
+<summary>A. Model Nyata Kumparan: Induktansi dengan Resistansi Seri (menyambung Buku 3 Bab 14)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun model kumparan nyata sebagai dasar analisis resonansi yang realistis. Cakupan: pengulangan terapan model Z_kumparan = R_s + jωL dari Buku 3 Bab 14 subbab A dengan R_s yaitu DCR, alasan mengapa rugi kumparan dominan terhadap rugi kapasitor pada kebanyakan rangkaian tertala sehingga kapasitor sering boleh dianggap ideal sebagai penyederhanaan beralasan, konsekuensi bahwa cabang L-C paralel kini memuat R_s yang mengubah syarat resonansi dan impedansi maksimum, contoh menyatakan model untuk kumparan 10 mH dengan DCR 5 ohm pada kasus tank, dan latihan menyusun model tiga kumparan berbeda data lembar. Kedalaman: tiga latihan penyusunan model dari data DCR dan L. Notasi: R_s ohm sebagai lambang rugi seri kumparan yang didefinisikan pada kemunculan pertama; L henry; cabang dinyatakan sebagai Z seri R_s dan L lalu paralel dengan C. Asumsi dan batas: model orde pertama tanpa kapasitansi antar lilitan; batas frekuensi tinggi model milik Buku 3 Bab 14 subbab C. Kesalahan umum: menggambar R_s paralel dengan L padahal posisi serinya yang sesuai fisis kawat. Keterkaitan: menyambung Buku 3 Bab 14 subbab A; akibat R_s pada resonansi menjadi subbab B sampai D bab ini.
+
+</details>
+
+<details>
+<summary>B. Pergeseran Frekuensi Resonansi akibat Rugi Kumparan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung frekuensi resonansi paralel nyata yang bergeser dari nilai ideal. Cakupan: pernyataan hasil bahwa dengan R_s pada cabang induktif syarat admitansi imajiner nol memberi ω_r = √(1/(LC) − (R_s/L)²) sebagai hasil yang diterima dengan penurunan aljabar admitansi yang ditunjukkan kerangkanya satu langkah, pengamatan bahwa frekuensi resonansi nyata sedikit lebih rendah daripada ideal dan hanya berbeda nyata bila R_s besar relatif terhadap ω₀L, contoh menghitung pergeseran untuk tank 10 mH, 100 nF, R_s = 5 ohm yang bergeser dari 5,03 kHz menjadi sekitar 5,02 kHz yaitu di bawah 0,3 persen, kriteria praktis bahwa untuk Q kumparan di atas sekitar 20 pergeseran boleh diabaikan, dan latihan menghitung pergeseran tiga kasus R_s berbeda. Kedalaman: tiga latihan dengan satu penilaian kelayakan abaian per kasus. Notasi: ω_r rad/s hasil nyata dibedakan dari ω₀ ideal; Q kumparan didefinisikan ω₀L/R_s pada kemunculan pertama; pergeseran dinyatakan persen. Asumsi dan batas: rumus untuk model R_s seri L paralel C; definisi frekuensi resonansi sendiri beragam menurut kriteria sudut nol atau impedansi maksimum murni yang selisihnya kecil untuk Q tinggi dan dicatat. Kesalahan umum: selalu memakai rumus ideal pada kumparan Q rendah sehingga hasil melenceng tanpa disadari. Keterkaitan: memakai model kumparan nyata subbab A yang menyambung Buku 3 Bab 14 subbab A; kriteria abaian Q tinggi menjadi subbab D bab ini dan impedansi resonansinya subbab C.
+
+</details>
+
+<details>
+<summary>C. Impedansi Resonansi Paralel Nyata yang Tidak Lagi Tak Hingga</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung impedansi maksimum tank nyata melalui konversi seri-paralel. Cakupan: prosedur mengonversi cabang seri R_s dan L menjadi bentuk paralel ekivalen R_p dan L_p melalui hubungan R_p ≈ R_s(1 + Q_k²) untuk Q_k cukup tinggi sebagai hampiran baku yang dinyatakan batasnya, akibat bahwa impedansi resonansi tank nyata berhingga yaitu gabungan R_p dengan R beban paralel lain, contoh menghitung R_p untuk R_s = 5 ohm dan Q_k = 31,6 sehingga R_p sekitar 5 kiloohm yang menjelaskan mengapa tank ideal 10 kiloohm pada Bab 9 subbab E secara nyata tinggal separuhnya, penegasan bahwa rugi kumparanlah yang membatasi Z resonansi bukan hanya beban luar, dan latihan menghitung R_p dan Z resonansi tiga kasus. Kedalaman: tiga latihan konversi dengan satu pembahasan pencocokan kasus Bab 9. Notasi: R_s dan R_p ohm; Q_k = ω₀L/R_s tak bersatuan; hampiran dinyatakan sah untuk Q_k di atas sekitar 10; Z resonansi ohm resistif. Asumsi dan batas: hampiran konversi untuk Q_k tinggi; konversi eksak memakai aljabar admitansi penuh yang ditugaskan sebagai latihan lanjut merujuk Buku 4. Kesalahan umum: menjumlahkan R_s langsung dengan R beban paralel karena tertukar topologi. Keterkaitan: memakai konversi seri-paralel Buku 3 Bab 9 pola dan Buku 4 Bab 12 konsep; hasilnya menjadi Q efektif Bab 9 subbab D versi rugi dan contoh subbab E.
+
+</details>
+
+<details>
+<summary>D. Pendekatan Q Tinggi dan Batas Keberlakuannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengetahui kapan seluruh penyederhanaan bab ini sah dan kapan wajib kembali ke aljabar penuh. Cakupan: senarai tiga penyederhanaan yang lahir dari asumsi Q tinggi yaitu f_r ≈ f₀, R_p ≈ R_s Q_k², dan simetri kurva sekitar resonansi, pernyataan batas praktis bahwa ketiganya baik untuk Q_k di atas sekitar 10 dan meragukan di bawah 5, contoh kasus Q_k = 3,16 dari Bab 8 subbab E yang berada di wilayah meragukan sehingga perhitungan idealnya menyimpang terukur, prosedur fallback yaitu hitung admitansi total secara aljabar kompleks penuh dengan alat Buku 3 Bab 6 dan Buku 4, dan latihan mengklasifikasikan empat kasus ke wilayah Q tinggi atau rendah beserta jalur hitung yang tepat. Kedalaman: empat latihan klasifikasi dengan penunjukan jalur hitung. Notasi: Q_k tanpa satuan sebagai penentu wilayah; batas 10 dan 5 dinyatakan sebagai pedoman praktis bukan angka tajam; fallback dinamai jalur aljabar penuh. Asumsi dan batas: pedoman wilayah berlaku untuk tank paralel RLC; untuk seri penyederhanaan lain berlaku sesuai Bab 6 subbab C. Kesalahan umum: memakai semua rumus Q tinggi pada tank rugi besar lalu menyalahkan rumusnya padahal asumsinya yang dilanggar. Keterkaitan: merangkum asumsi subbab A sampai C; jalur aljabar penuh memakai Buku 3 Bab 6; kesadaran asumsi ini menjadi budaya pemeriksaan model Buku 12 Bab 12.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Resonansi dengan Rugi dan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan analisis tank nyata lengkap dan membandingkannya dengan versi idealnya. Cakupan: kasus kelanjutan Bab 8 subbab E dengan L = 10 mH, C = 100 nF, R_s = 5 ohm, sumber arus 1 mA, tanpa R beban luar; perhitungan Q_k = ω₀L/R_s sekitar 63 yang ternyata tinggi sehingga pendekatan sah; perhitungan R_p sekitar 5 × 63² sekitar 19,8 kiloohm; impedansi resonansi nyata sekitar 19,8 kiloohm terhadap ideal tak hingga; tegangan tank pada f_r sekitar 19,8 volt; perhitungan f_r bergeser kecil dari 5,03 ke sekitar 5,029 kHz; arus cabang L sekitar 3,2 mA dan cabang C serupa dengan selisih kecil memasok rugi; dan perbandingan ringkas dengan hasil ideal Bab 8 subbab E. Kedalaman: satu kasus penuh tujuh langkah dengan perbandingan ideal-nyata. Notasi: R_p dan Z resonansi ohm atau kiloohm; tegangan tank volt; f_r hertz lima angka berarti; arus cabang mA. Asumsi dan batas: tanpa R beban luar agar kontras rugi kumparan murni terlihat; penambahan beban mengikuti pola Bab 9 subbab D. Kesalahan umum: menyimpulkan tank ideal menghasilkan tegangan tak hingga dari sumber arus lalu menganggap model ideal selalu lebih aman padahal justru menyesatkan. Keterkaitan: merangkum Bab 10 dengan dasar Bab 8; tank nyata ini menjadi model pembanding Bab 11 dan bahan komponen nyata Bab 15 subbab C.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Perbandingan Resonansi Seri dan Paralel serta Penerapannya</strong></summary>
+
+**Fokus bab:** Mengonsolidasikan seluruh perbandingan kedua resonansi dan memetakan penerapannya.
+
+**Capaian bab:** Pembaca mampu membandingkan perilaku kedua resonansi secara sistematis, memilih jenis sesuai fungsi, dan mengidentifikasi jenis dari data terukur.
+
+**Batas bab:** Konsolidasi isi bab terdahulu buku ini; penerapan rinci masing-masing menjadi bab penerapannya sendiri.
+
+<details>
+<summary>A. Perbandingan Perilaku Impedansi Kedua Jenis Resonansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun perbandingan impedansi kedua resonansi sebagai peta ringkas. Cakupan: pasangan kontras yang disajikan senarai yaitu impedansi pada f₀ minimum R melawan maksimum R, sifat impedansi di bawah f₀ kapasitif untuk seri dan induktif untuk paralel, sifat di atas f₀ berkebalikan, kemiringan perubahan terhadap frekuensi yang tajam di sekitar f₀ pada keduanya, dan rumus f₀ yang sama untuk ideal tetapi berbeda syaratnya dengan rugi, contoh membaca tiga data impedansi-frekuensi lalu menyimpulkan jenis rangkaiannya, dan latihan mengklasifikasikan empat data set. Kedalaman: empat latihan klasifikasi dari data impedansi. Notasi: Z ohm dengan sudut; arah sifat kapasitif dan induktif per wilayah frekuensi dinyatakan konsisten; data set berupa pasangan frekuensi dan |Z|. Asumsi dan batas: klasifikasi dari data mengandaikan pengukuran pada cukup titik frekuensi; tiga titik minimum di sekitar dugaan f₀. Kesalahan umum: menyimpulkan jenis hanya dari satu titik di f₀ padahal sisi-sisi frekuensilah pembeda kuatnya. Keterkaitan: merangkum Bab 2, Bab 3, Bab 8, dan Bab 10; versi arus-tegangannya subbab B dan identifikasi terukur menjadi subbab E serta prosedur ukur Buku 12.
+
+</details>
+
+<details>
+<summary>B. Perbandingan Perilaku Arus dan Tegangan saat Resonansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun perbandingan arus-tegangan kedua resonansi dan mengenali cermin gandanya. Cakupan: pasangan kontras senarai yaitu arus sumber maksimum melawan minimum, besaran internal yang diperkuat yaitu tegangan L dan C melawan arus cabang L dan C, faktor pengali yang sama-sama Q, dan sumber tegangan sebagai penggerak alami seri melawan sumber arus sebagai penggerak alami paralel, penjelasan dualitas sebagai alasan kedua struktur saling mencerminkan yang konsep dualnya disebut kualitatif merujuk Buku 4 Bab 13, contoh menghitung besaran internal kedua struktur untuk Q = 10 dengan sumber 10 volt dan 10 mA berpasangan, dan latihan mengisi delapan sel kontras dari ingatan. Kedalaman: delapan latihan pengisian dan satu contoh berpasangan. Notasi: pasangan seri-paralel dinyatakan berurutan konsisten; arus mA dan tegangan volt; Q pengali bersama. Asumsi dan batas: dualitas eksak untuk struktur ideal; dengan rugi dualitasnya menjadi hampiran konversi Bab 10 subbab C. Kesalahan umum: mengharapkan arus cabang paralel besar saat didorong sumber tegangan ideal padahal itu wilayah seri. Keterkaitan: memakai Bab 3, Bab 4, Bab 8, dan Bab 9; dualitas jaringan menjadi Buku 4 Bab 13; pemilihan jenis per fungsi subbab C.
+
+</details>
+
+<details>
+<summary>C. Memilih Jenis Resonansi sesuai Fungsi Rangkaian</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih topologi resonansi dari daftar fungsi yang dibutuhkan rangkaian. Cakupan: aturan pilih fungsi-ke-topologi yaitu penerusan selektif satu frekuensi dari sumber tegangan memakai seri karena Z minimum meneruskan, penolakan satu frekuensi atau penyerapan arus minimum memakai paralel karena Z maksimum memblokir, penyimpanan energi osilasi dengan pembebanan arus memakai tank paralel, dan pengali tegangan elemen memakai seri ber-Q tinggi, contoh menerapkan aturan pada tiga kebutuhan yaitu melewatkan nada penala, menolak frekuensi gangguan tunggal, dan membangkitkan osilasi yang ketiganya menunjuk topologi berbeda, rujukan bahwa penerapan trap penolak frekuensi pada sistem daya menjadi Bab 14 subbab B, dan latihan memilih topologi empat kebutuhan. Kedalaman: empat latihan pemilihan dengan alasan satu kalimat per kasus. Notasi: topologi dinamai seri dan paralel atau tank konsisten; fungsi dinyatakan kata kerja penerusan, penolakan, penyimpanan, penguatan tegangan. Asumsi dan batas: aturan untuk satu fungsi dominan; kebutuhan gabungan seperti penerusan sekaligus penolakan memerlukan rangkaian bertingkat milik Buku 8. Kesalahan umum: memilih seri untuk fungsi penolakan karena mengira resonansi selalu meneruskan. Keterkaitan: merangkum Bab 3 sampai Bab 10; peta penerapannya subbab D; keputusan topologi menjadi langkah Bab 15 subbab B.
+
+</details>
+
+<details>
+<summary>D. Peta Penerapan: Penalaan, Penyaringan, dan Penguatan Selektif</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan ketiga keluarga penerapan resonansi pada satu peta beserta pagar cakupannya. Cakupan: keluarga pertama penalaan yaitu mencocokkan f₀ dengan frekuensi kerja yang diinginkan yang rincian radio-nya Bab 12 dengan pagar batas tegas; keluarga kedua penyaringan yaitu trap dan penyerap frekuensi pengganggu tunggal yang versi sistem dayanya Bab 14 dan versi filter umumnya Buku 8; keluarga ketiga penguatan selektif yaitu beban tank pada penguat agar hanya frekuensi tertala yang mendapat impedansi besar yang konsepnya Bab 12 subbab D dan rinciannya milik berkas Elektronika Analog, contoh menyebut satu produk tiap keluarga secara kualitatif, dan latihan memasangkan lima deskripsi kebutuhan dengan keluarganya. Kedalaman: lima latihan pemasangan keluarga penerapan. Notasi: tiga keluarga dinamai konsisten penalaan, penyaringan, penguatan selektif; pagar cakupan tiap keluarga dinyatakan satu klausa. Asumsi dan batas: peta bersifat penunjuk arah bukan rincian; tiap panah keluar buku ditandai berkas tujuannya sesuai batas lintas-berkas. Kesalahan umum: menarik rincian penerapan dari peta padahal peta hanya penunjuk bab dan berkas. Keterkaitan: merangkum seluruh buku; penalaan Bab 12, penyaringan daya Bab 14, filter umum Buku 8, penguat berkas Elektronika Analog; latihan identifikasi subbab E.
+
+</details>
+
+<details>
+<summary>E. Latihan Identifikasi Jenis Resonansi dari Karakteristik Terukur</summary>
+
+**Brief:** Tujuan: pembaca dapat mengidentifikasi jenis resonansi dan parameternya dari data pengukuran laboratorium. Cakupan: prosedur identifikasi empat langkah yaitu sapu frekuensi dan catat arus sumber, cari frekuensi arus ekstrem, periksa jenis ekstrem maksimum atau minimum, dan hitung Q dari BW titik 0,707; kasus pertama data arus memuncak 200 mA di 1 kHz dari sumber 10 volt dengan sayap 0,707 di 950 dan 1050 Hz yang teridentifikasi seri R = 50 ohm dan Q = 10; kasus kedua data arus sumber minimum 1 mA di 5 kHz dengan cabang 20 mA yang teridentifikasi tank Q = 20; latihan mandiri tiga data set tanpa kunci penuh; dan rujukan alat sapuan frekuensi ke Buku 12. Kedalaman: dua kasus terpecahkan penuh dan tiga latihan mandiri. Notasi: arus mA dan tegangan volt; f₀ dan BW hertz; Q dan R hasil dua angka berarti; pola data dinyatakan senarai titik bukan tabel. Asumsi dan batas: identifikasi mengandaikan pengukuran sinusoidal tunak dan sumber ideal; impedansi sumber nyata menggeser hasil yang dicatat sebagai koreksi lanjutan. Kesalahan umum: menyimpulkan paralel dari arus minimum tanpa memeriksa arus cabang sehingga bisa tertukar dengan seri jauh dari resonansi. Keterkaitan: merangkum Bab 11 dengan alat Bab 3, Bab 6, Bab 8, dan Bab 9; prosedur ukur sapuan menjadi Buku 12 Bab 5; kasus tank menjadi bahan Bab 12 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Rangkaian Penalaan dan Aplikasinya pada Penerima Radio</strong></summary>
+
+**Fokus bab:** Prinsip penalaan frekuensi dengan komponen variabel dalam pagar cakupan yang tegas: hanya rangkaian tertala sebagai beban dan kopling, pemilihan L dan C variabel, rentang penalaan, serta selektivitas.
+
+**Capaian bab:** Pembaca mampu menjelaskan prinsip penalaan, menghitung rentang penalaan dari komponen variabel, dan menilai pemisahan stasiun melalui selektivitas.
+
+**Batas bab:** Sesuai putusan verifikasi, bab ini HANYA membahas rangkaian tertala sebagai beban atau kopling, pemilihan induktor dan kapasitor variabel, rentang penalaan, dan selektivitas pemisahan saluran; front-end radio frekuensi, pencampur frekuensi, penguat frekuensi antara, antena, dan rantai penerima lengkap TIDAK dibahas dan berada di luar cakupan seri ini; pembebanan tank mengikuti Bab 9 subbab D.
+
+<details>
+<summary>A. Prinsip Penalaan dengan Kapasitor Variabel atau Induktor Variabel</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan prinsip penalaan frekuensi melalui komponen variabel dan memilih jenisnya. Cakupan: prinsip bahwa mengubah C atau L menggeser f₀ sesuai arah Bab 2 subbab D sehingga rangkaian dapat dicocokkan ke frekuensi kerja yang diinginkan, pengenalan kapasitor variabel yaitu pelat berputar dengan kapasitansi berubah menurut sudut putar dan rentang khasnya puluhan sampai ratusan pikofarad yang perlu verifikasi lembar data, pengenalan induktor variabel yaitu inti ferit yang digeser keluar-masuk kumparan untuk perubahan halus, perbandingan pemilihan yaitu kapasitor variabel untuk penalaan lebar dan mudah, induktor variabel untuk trim presisi, dan latihan memilih jenis penala untuk tiga kebutuhan rentang. Kedalaman: tiga latihan pemilihan dengan alasan per kasus. Notasi: C variabel dinyatakan rentang C_min sampai C_max pikofarad; pergeseran inti dinyatakan arah dan efek L; f₀ hasil dari rumus Bab 2 subbab B. Asumsi dan batas: pembahasan komponen sebagai alat penala f₀; rangkaian penerima tempat komponen itu bekerja tidak dibahas sesuai pagar batas bab. Kesalahan umum: menganggap kapasitor variabel mengubah juga tegangan kerjanya padahal kelas tegangannya tetap dan wajib diperiksa terpisah. Keterkaitan: memakai Bab 2 subbab C dan D; perhitungan rentang menjadi subbab E; selektivitas hasil penalaan subbab C.
+
+</details>
+
+<details>
+<summary>B. Menala Rangkaian ke Stasiun: Mencocokkan f₀ dengan Frekuensi Pembawa</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung kedudukan penala untuk frekuensi pembawa yang dituju. Cakupan: konsep frekuensi pembawa sebagai gelombang sinusoidal utama suatu siaran yang frekuensinya ditetapkan regulator dalam pita siaran dan dinyatakan kualitatif tanpa angka alokasi karena rinciannya perlu verifikasi regulasi setempat, prosedur menala yaitu pilih kombinasi L tetap dan C putar sehingga f₀ = 1/(2π√(LC)) sama dengan frekuensi pembawa yang dituju, contoh menghitung C yang diperlukan untuk pembawa 1 MHz dengan L = 200 µH yaitu sekitar 126,6 pF yang cocok dengan kasus Bab 5 subbab E, arah balik menghitung kedudukan C untuk pembawa 800 kHz pada L sama yaitu sekitar 198 pF, dan latihan menghitung C penala untuk empat frekuensi pembawa. Kedalaman: empat latihan dengan satu pembahasan arah balik. Notasi: frekuensi pembawa kilohertz atau megahertz; C pikofarad hasil perhitungan; L mikrohenry tetap. Asumsi dan batas: kecocokan f₀ tepat ke pembawa adalah penyederhanaan; kebutuhan melewatkan pita informasi di sekitar pembawa ditangani selektivitas subbab C dan lebar pita Bab 6; alokasi kanal dan regulasi siaran tidak dibahas. Kesalahan umum: menala f₀ ke tepi pita informasi sehingga isinya terpotong separuh. Keterkaitan: memakai Bab 2 subbab B dan Bab 5 subbab E; kebutuhan BW sinyalnya Bab 6 subbab D; perwujudan komponen subbab A.
+
+</details>
+
+<details>
+<summary>C. Peran Selektivitas dalam Memisahkan Stasiun yang Berdekatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai kemampuan rangkaian penala memisahkan dua stasiun berdekatan. Cakupan: pernyataan masalah bahwa dua pembawa berjarak beberapa puluh kilohertz menuntut BW tank cukup sempit untuk menolak yang tak dituju namun cukup lebar untuk pita informasi stasiun yang dituju, contoh evaluasi tank Q = 251 pada f₀ = 1 MHz dengan BW sekitar 4 kHz yang menolak pembawa di 1,02 MHz sekitar 34 dB melalui perhitungan rasio impedansi, penilaian bahwa Q terbebani nyata sekitar 10 sampai 50 akibat pembebanan Bab 9 subbab D sehingga penolakan praktisnya lebih rendah dan wajib dihitung dari Q efektif, kriteria pemisahan aman yaitu jarak pengganggu sekurang-kurangnya dua kali BW efektif, dan latihan menilai pemisahan tiga pasang stasiun dengan Q efektif berbeda. Kedalaman: tiga latihan penilaian dengan satu perhitungan penolakan dB. Notasi: jarak stasiun kilohertz; BW efektif dari Q terbebani; penolakan dB dari rasio impedansi pada frekuensi pengganggu; Q efektif dinyatakan sumbernya Bab 9 subbab D. Asumsi dan batas: evaluasi dua stasiun sebagai model; lingkungan spektrum ramai memerlukan analisis filter yang menjadi Buku 8. Kesalahan umum: menilai pemisahan dari Q tanpa beban sehingga hasil terlalu optimistis. Keterkaitan: memakai Bab 7 dan Bab 9 subbab D; angka penolakan menjadi bahan spesifikasi Bab 15 subbab A.
+
+</details>
+
+<details>
+<summary>D. Rangkaian Penala Sederhana sebagai Beban Penguat</summary>
+
+**Brief:** Tujuan: pembaca dapat menganalisis tank tertala dalam peran yang masih dalam pagar cakupan yaitu sebagai beban atau kopling selektif. Cakupan: konsep bahwa tank yang dipasang sebagai impedansi beban memberi impedansi maksimum hanya pada f₀ sehingga hanya frekuensi itu yang berkembang besar pada simpul keluaran sesuai prinsip Bab 8 subbab B, contoh menghitung tegangan simpul keluaran tank Bab 9 subbab E yaitu 1 volt pada f₀ terhadap sekitar 0,3 volt pada frekuensi geser 20 persen dengan sumber arus 1 mA, penegasan pagar bahwa analisis penguat transistor atau op-amp yang mengelilingi tank adalah milik berkas Elektronika Analog dan buku ini berhenti pada impedansi beban yang dilihat penguat, konsep kopling antar tank sebagai pemindah energi selektif yang disebut kualitatif karena analisis gandeng milik Buku 3 Bab 15 pola dan Buku 4, dan latihan menghitung impedansi beban tank pada tiga frekuensi. Kedalaman: tiga latihan impedansi beban dengan satu contoh tegangan simpul. Notasi: Z beban ohm dengan sudut; tegangan simpul volt dari hasil kali sumber arus dan Z; geseran frekuensi persen. Asumsi dan batas: penguat dimodelkan sumber arus ideal agar fokus pada tank; model penguat nyata milik Elektronika Analog sesuai pagar batas bab. Kesalahan umum: menganalisis penguatan transistor di dalam buku ini sehingga melampaui pagar V-5. Keterkaitan: memakai Bab 8 subbab B dan Bab 9 subbab E; pagar batas ditegaskan di metadata bab; konsep beban selektif menjadi salah satu keluarga peta Bab 11 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Rentang Penalaan dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat merancang rentang penalaan lengkap dari spesifikasi pita frekuensi ke komponen variabel. Cakupan: kasus penala dengan pita yang diminta 800 kHz sampai 1,6 MHz memakai L tetap dan kapasitor variabel; rasio frekuensi 2 menuntut rasio kapasitansi 4 karena f₀ berbanding 1/√C; pemilihan C_min = 50 pF dan C_max = 200 pF sebagai kandidat yang rasionya tepat 4; perhitungan L yang memenuhi yaitu dari f maksimum L = 1/(4π²f²C_min) sekitar 248 µH dan pemeriksaan f minimum dengan C_max menghasilkan sekitar 800 kHz yang cocok; penyesuaian ke nilai baku 250 µH dan perhitungan ulang kedua ujung rentang yaitu sekitar 805 kHz sampai 1,61 MHz; penilaian selisih terhadap spesifikasi; dan latihan merancang rentang penala dua pita berbeda. Kedalaman: satu kasus penuh enam langkah dengan nilai baku dan dua latihan. Notasi: f kilohertz dan megahertz; C pikofarad; L mikrohenry; rasio dinyatakan pangkat karena hubungan akar. Asumsi dan batas: L dianggap tetap dan bebas rugi besar; Q penalaan nyata dan selektivitas hasilnya mengikuti Bab 12 subbab C; pita di luar contoh tidak diklaim sebagai alokasi resmi. Kesalahan umum: melupakan hubungan kuadrat sehingga memilih rasio C = 2 untuk rasio f = 2. Keterkaitan: memakai Bab 2 subbab B dan C; komponen variabelnya subbab A; verifikasi selektivitas rentang terpilih menjadi pola Bab 15 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Bahaya Resonansi pada Sistem Tenaga Listrik</strong></summary>
+
+**Fokus bab:** Mekanisme resonansi yang tidak diinginkan pada sistem tenaga antara induktansi jaringan, kapasitor, dan harmonisa beban.
+
+**Capaian bab:** Pembaca mampu menjelaskan pasangan L-C jaringan, mekanisme ferroresonansi, pemicuan harmonisa, dan menghitung frekuensi resonansi jaringan sederhana.
+
+**Batas bab:** Perhitungan orde resonansi sederhana; analisis harmonisa spektral penuh milik Buku 11; pengaman dan koordinasi milik berkas Proteksi dan Pengaman Listrik.
+
+<details>
+<summary>A. Sumber Induktansi Jaringan yang Berpasangan dengan Bank Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat mengidentifikasi pasangan resonan tersembunyi antara jaringan dan kapasitor koreksi. Cakupan: penjelasan bahwa setiap titik pemasangan kapasitor melihat induktansi sumber yaitu gabungan transformator dan impedansi jaringan hulu sehingga pasangan L-C terbentuk otomatis tanpa dirancang, pernyataan bahwa orde resonansi h_r ≈ √(S_sc/Q_c) dari Buku 6 Bab 9 subbab E adalah cara cepat menaksir frekuensi resonansinya, contoh taksiran S_sc = 3 MVA dan Q_c = 104 kvar yang h_r-nya sekitar 5,4 yaitu 270 Hz dan dekat harmonisa ke-5, penegasan bahwa resonansi jaringan bukan gangguan eksotis melainkan konsekuensi pasti pemasangan kapasitor yang wajib diperiksa, dan latihan menghitung h_r untuk tiga pasangan S_sc dan Q_c. Kedalaman: tiga latihan taksiran dengan satu pembahasan kedekatan harmonisa ke-5. Notasi: S_sc daya hubung singkat VA; Q_c var; h_r orde tanpa satuan; frekuensi resonansi = h_r dikali 50 Hz dinyatakan eksplisit. Asumsi dan batas: taksiran mengandaikan jaringan hulu dominan induktif; kapasitansi kabel panjang menambah pasangan resonansi lain yang dicatat sebagai faktor tambahan. Kesalahan umum: menganggap risiko selesai karena kapasitor dipasang jauh dari beban nonlinier padahal resonansi terlihat dari titik pemasangan ke hulu. Keterkaitan: memakai Buku 6 Bab 9 subbab E; pemicuan harmonisanya subbab C dan analisis penuh Buku 11 Bab 12; peredamannya Bab 14.
+
+</details>
+
+<details>
+<summary>B. Mekanisme Ferroresonansi dengan Transformator dan Kapasitansi Jaringan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mekanisme ferroresonansi dan membedakannya dari resonansi linier. Cakupan: penjelasan bahwa ferroresonansi melibatkan induktansi inti transformator yang jenuh sehingga L tidak tetap melainkan bergantung arus, pasangan fisisnya yaitu transformator tanpa beban atau ringan berhadapan dengan kapasitansi kabel atau kapasitor kopling, gejala khasnya yaitu tegangan lebih yang bertahan dan tak sinusoidal, lonjakan arus, dengung, dan panas yang dapat merusak transformator dan arrester, pemicu umum yaitu penyakelaran satu fasa pada jaringan tiga fasa atau kehilangan tanah yang situasinya dirujuk ke berkas Proteksi dan Pengaman Listrik, dan latihan menjelaskan tiga gejala dan menelusuri kemungkinan pemicunya. Kedalaman: tiga latihan gejala-pemicu dengan pembedaan linier-nonlinier. Notasi: istilah ferroresonansi didefinisikan pada kemunculan pertama; saturasi inti dirujuk ke Buku 11 atau berkas Transformator; tidak ada rumus karena nonlinier. Asumsi dan batas: analisis kuantitatif ferroresonansi memerlukan simulasi nonlinier dan di luar cakupan; buku ini memberi pengenalan mekanisme dan kesadaran risiko. Kesalahan umum: menerapkan rumus f₀ = 1/(2π√(LC)) pada ferroresonansi padahal L-nya berubah-ubah selama kejadian. Keterkaitan: memakai konsep saturasi Buku 11 dan berkas Transformator; pemicu penyakelaran dirujuk berkas Proteksi dan Pengaman Listrik; pencegahan umumnya Bab 14.
+
+</details>
+
+<details>
+<summary>C. Resonansi yang Terpicu Harmonisa Beban Nonlinier (rujukan Buku 11 Bab 12)</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bagaimana harmonisa beban nonlinier menemukan frekuensi resonansi jaringan. Cakupan: mekanisme bahwa beban nonlinier menyuntik arus harmonisa spektrum luas dan setiap komponen yang frekuensinya dekat h_r jaringan diperkuat Q rangkaian sesuai prinsip Bab 5 dan Bab 8, akibat pada kapasitor yaitu arus riak harmonisa menambah panas dan memperpendek umur karena rugi dielektrik dan I²R yang kuantifikasi spektralnya milik Buku 11 Bab 12 dan Bab 13, akibat pada tegangan yaitu distorsi tegangan bus yang dapat mengganggu peralatan elektronik lain, contoh kualitatif bank kapasitor di pabrik dengan penyearah besar yang h_r-nya jatuh di orde 5, rujukan tegas analisis lengkap ke Buku 11, dan latihan mengurutkan rantai sebab-akibat lima mata rantai. Kedalaman: satu latihan rantai lima mata rantai dengan dua rujukan kuantifikasi. Notasi: harmonisa dinyatakan orde h dan frekuensi h kali 50 Hz; h_r dari subbab A; penguatan dinyatakan Q kali tanpa angka spektral penuh. Asumsi dan batas: buku ini hanya mekanisme pemicuan; perhitungan spektral arus harmonisa per orde dan standar batas menjadi Buku 11 sesuai rujukan kerangka. Kesalahan umum: menyalahkan kapasitor sebagai sumber harmonisa padahal kapasitor justru korban yang memperbesar arus harmonisa yang sudah ada. Keterkaitan: memakai subbab A; analisis penuh Buku 11 Bab 12; pencegahan reaktor detuned menjadi Bab 14 subbab B dan Buku 6 Bab 11.
+
+</details>
+
+<details>
+<summary>D. Gejala Tegangan Lebih dan Arus Lebih yang Merusak Peralatan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali gejala kerusakan akibat resonansi jaringan dan menghubungkannya dengan mekanisme buku ini. Cakupan: senarai empat gejala merusak yaitu tegangan lebih pada bus yang melampaui kelas isolasi peralatan sesuai mekanisme Bab 4 versi jaringan, arus lebih pada kapasitor yang melampaui arus riak maksimumnya dan memicu jebolnya unit, kerja pengaman yang tidak diharapkan karena arus besar terdeteksi sebagai gangguan, dan panas serta dengung reaktor atau transformator, penjelasan bahwa penguatan Q jaringan yang rendah sekalipun dapat berbahaya karena tegangan dasar sistem tenaga sudah tinggi, penegasan rujukan koordinasi pengaman ke berkas Proteksi dan Pengaman Listrik dan keselamatan kerja ke berkas Keselamatan Kerja Kelistrikan, dan latihan memasangkan empat gejala dengan mekanisme dan peralatan korbannya. Kedalaman: empat latihan pemasangan gejala-mekanisme-korban. Notasi: tegangan lebih dinyatakan persen terhadap nominal; arus kapasitor dinyatakan rasio terhadap arus nominalnya; Q jaringan tanpa satuan. Asumsi dan batas: angka batas peralatan mengikuti lembar data masing-masing dan perlu verifikasi; pembahasan tidak mencakup desain pengaman. Kesalahan umum: mengira resonansi jaringan selalu menghasilkan angka Q raksasa padahal Q rendah dengan tegangan dasar tinggi sudah cukup merusak. Keterkaitan: memakai Bab 4 subbab C pola dan subbab A sampai C bab ini; rujukan pengaman dan keselamatan ke berkas masing-masing; pencegahannya Bab 14.
+
+</details>
+
+<details>
+<summary>E. Studi Kasus Sederhana Perhitungan Frekuensi Resonansi Jaringan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung frekuensi resonansi satu konfigurasi jaringan sederhana dan menilai risikonya. Cakupan: kasus gardu 20 kV dengan transformator 1 MVA yang impedansi hubung singkatnya 5 persen sehingga S_sc di sisi 20 kV sekitar 20 MVA, rencana pemasangan bank kapasitor 400 kvar untuk koreksi faktor daya sesuai pola Buku 6 Bab 10; perhitungan h_r = √(20000/400) sekitar 7,1 yaitu 354 Hz; penilaian terhadap spektrum harmonisa khas beban yaitu dekat orde 7 yang lazim dari beban enam denyut; diskusi pilihan mitigasi yaitu geser ukuran bank menjadi dua langkah 200 kvar yang h_r-nya naik ke sekitar 10, atau pasang reaktor detuned rasio 7 persen yang menggeser cabang ke bawah orde 5 sesuai Buku 6 Bab 11; keputusan memilih reaktor detuned dengan alasan; dan latihan menghitung h_r untuk tiga ukuran bank berbeda. Kedalaman: satu kasus penuh enam langkah dengan keputusan mitigasi dan tiga latihan. Notasi: S_sc MVA dari perhitungan S_trafo dibagi persen impedansi dinyatakan langkahnya; Q_c kvar; h_r dua angka berarti; frekuensi resonansi = h_r × 50 Hz. Asumsi dan batas: model satu sumber induktif dominan; kabel dan kapasitansi lain diabaikan dan dinyatakan; spektrum harmonisa nyata wajib diukur sesuai Bab 14 subbab D. Kesalahan umum: menghitung S_sc tanpa membagi persen impedansi sehingga h_r tertaksir terlalu rendah. Keterkaitan: memakai Buku 6 Bab 9, Bab 10, dan Bab 11; mitigasi reaktor rinciannya Bab 14 subbab B; pengukuran harmonisa pra-pemasangan Bab 14 subbab D dan Buku 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Cara Menghindari dan Meredam Resonansi yang Tidak Diinginkan</strong></summary>
+
+**Fokus bab:** Strategi pencegahan dan peredaman resonansi jaringan melalui penempatan frekuensi, redaman, dan pembagian langkah kapasitor.
+
+**Capaian bab:** Pembaca mampu menerapkan lima strategi mitigasi resonansi dan menyusun daftar periksa perencanaan.
+
+**Batas bab:** Strategi tingkat perencanaan; spesifikasi rinci reaktor detuned milik Buku 6 Bab 11; analisis spektral milik Buku 11.
+
+<details>
+<summary>A. Menjauhkan Frekuensi Resonansi dari Harmonisa Dominan Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai penempatan frekuensi sebagai strategi mitigasi pertama. Cakupan: prinsip bahwa bahaya terjadi bila h_r jatuh dekat orde harmonisa yang amplitudonya besar sehingga strategi dasarnya menggeser h_r menjauh dari orde dominan, daftar orde dominan lazim beban nonlinier yaitu orde 3, 5, dan 7 yang keberadaannya per instalasi wajib diukur bukan diandaikan, cara menggeser h_r yaitu ubah Q_c atau ubah titik pemasangan yang mengubah S_sc terlihat sesuai rumus subbab Bab 13 A, contoh menggeser h_r dari 5,4 ke 3,0 dengan melipatkan Q_c dan penilaian bahwa 3,0 justru dekat orde 3 sehingga contoh menunjukkan pergeseran wajib dua arah dinilai, dan latihan mengevaluasi tiga rencana ukuran bank terhadap tiga kandidat orde dominan. Kedalaman: tiga latihan evaluasi penempatan dengan penilaian dua arah. Notasi: h_r orde tanpa satuan; orde harmonisa bilangan bulat; frekuensi = orde × 50 Hz dinyatakan; margin aman dinyatakan selisih orde. Asumsi dan batas: orde dominan per instalasi perlu verifikasi pengukuran; buku ini tidak menetapkan spektrum baku. Kesalahan umum: menggeser h_r ke satu arah tanpa memeriksa orde di arah sebaliknya sehingga keluar dari orde 5 masuk orde 3. Keterkaitan: memakai Bab 13 subbab A dan E; ukuran bank bertahap subbab C; pengukuran spektrum subbab D dan Buku 11 Bab 12.
+
+</details>
+
+<details>
+<summary>B. Menambahkan Resistansi atau Reaktor untuk Meredam Q</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih antara peredaman resistif dan penalaan detuned dengan reaktor. Cakupan: opsi pertama menambah resistansi pada cabang kapasitor untuk menurunkan Q jaringan sehingga puncak resonansi landai dengan harga rugi daya tetap yang dihitung dengan pola Buku 5 Bab 3, opsi kedua memasang reaktor seri dengan kapasitor yang menggeser frekuensi cabang menjadi di bawah orde harmonisa dominan sehingga cabang bersifat induktif pada orde tersebut dan tidak beresonansi dengannya yaitu reaktor detuned yang konsep dan pemilihan rasio 7 persen atau 14 persen telah dibahas Buku 6 Bab 11 subbab B dan C, perbandingan kedua opsi yaitu redaman lawan penggeseran dengan rugi panas masing-masing, contoh memilih opsi untuk kasus Bab 13 subbab E, dan latihan memilih opsi untuk tiga skenario. Kedalaman: tiga latihan pemilihan dengan pernyataan harga rugi per opsi. Notasi: Q jaringan tanpa satuan; rasio detuned persen terhadap reaktansi kapasitor pada 50 Hz merujuk Buku 6 Bab 11; rugi watt sebagai harga dinyatakan rumus arahnya. Asumsi dan batas: spesifikasi rinci reaktor termasuk tegangan dan arus pada frekuensi harmonisa milik Buku 6 Bab 11 dan lembar data pabrikan yang perlu verifikasi; perancangan filter aktif milik berkas Elektronika Daya. Kesalahan umum: memasang reaktor tanpa menghitung ulang tegangan kapasitor yang naik karena pembagian tegangan induktif-kapasitif. Keterkaitan: memakai Buku 6 Bab 11 dan Bab 13 subbab E; peredaman Q konsepnya Bab 4 subbab E versi sistem; strategi pembagian langkah subbab C.
+
+</details>
+
+<details>
+<summary>C. Membagi Bank Kapasitor Menjadi Beberapa Langkah (rujukan Buku 6 Bab 10)</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai pembagian langkah bank sebagai alat geser resonansi sekaligus kendali daya reaktif. Cakupan: prinsip bahwa setiap kombinasi langkah yang masuk memberi Q_c berbeda sehingga h_r berbeda dan satu ukuran tunggal menciptakan satu h_r tetap yang bisa sial, keuntungan ganda pembagian yaitu penalaan daya reaktif sesuai kebutuhan beban sesuai Buku 6 Bab 10 subbab B dan penyebaran h_r sehingga tidak ada satu titik resonansi yang selalu aktif, konsekuensi transien setiap penyakelaran langkah yaitu arus masuk dan tegangan lebih sesaat yang analisisnya dirujuk Buku 6 Bab 10 subbab D dan berkas transien, contoh skema dua langkah 200 + 200 kvar dari kasus Bab 13 subbab E dengan h_r per kombinasi yaitu 7,1 untuk satu langkah dan 5,0 untuk dua langkah masuk, dan latihan merancang pembagian tiga langkah untuk kebutuhan 600 kvar. Kedalaman: satu latihan perancangan tiga langkah dengan h_r per kombinasi. Notasi: ukuran langkah kvar; h_r per kombinasi dihitung dengan rumus Bab 13 subbab A; jumlah kombinasi dinyatakan bilangan. Asumsi dan batas: analisis hanya h_r statis per kombinasi; transien penyakelaran dan kendali otomatisnya milik Buku 6 Bab 10 dan berkas Proteksi dan Pengaman Listrik. Kesalahan umum: membagi langkah tanpa menghitung h_r tiap kombinasi sehingga satu kombinasi tetap jatuh di orde berbahaya. Keterkaitan: memakai Buku 6 Bab 10; h_r dari Bab 13 subbab A; strategi lengkap digabung pada daftar periksa subbab E.
+
+</details>
+
+<details>
+<summary>D. Survei Harmonisa sebelum Memasang Kapasitor Besar</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun kerangka survei harmonisa pra-pemasangan sebagai syarat mitigasi yang benar. Cakupan: alasan bahwa seluruh strategi subbab A sampai C memerlukan data spektrum nyata bukan dugaan, butir minimum survei yaitu pengukuran spektrum arus dan tegangan di titik pemasangan pada berbagai pola beban termasuk beban puncak nonlinier, identifikasi orde dominan dan amplitudonya, perhitungan h_r calon dari data S_sc dan Q_c rencana, penilaian kedekatan h_r dengan orde terukur beserta margin, rujukan alat ukur harmonisa dan prosedurnya ke Buku 12 dan teori spektral ke Buku 11 Bab 2 dan Bab 3, pernyataan bahwa angka batas distorsi yang diizinkan mengikuti regulasi setempat dan perlu verifikasi, dan latihan menyusun urutan tujuh langkah survei. Kedalaman: satu latihan urutan tujuh langkah dengan rujukan alat per langkah. Notasi: spektrum dinyatakan daftar orde dan amplitudo persen; h_r orde; margin dinyatakan selisih orde dan persen. Asumsi dan batas: buku ini memberi kerangka survei bukan standar batas; nilai ambang distorsi dan kewajiban hukum menjadi Buku 6 Bab 14 dan Buku 11 Bab 14. Kesalahan umum: melakukan survei sekali pada beban ringan lalu menyimpulkan aman padahal pola harmonisa berubah menurut beban. Keterkaitan: memakai Buku 6 Bab 14 pola survei; pengukuran rinci Buku 12; teori Fourier Buku 11 Bab 2; hasilnya menjadi masukan daftar periksa subbab E.
+
+</details>
+
+<details>
+<summary>E. Daftar Periksa Pencegahan Resonansi pada Perencanaan Instalasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai dan menyesuaikan daftar periksa pencegahan resonansi pada dokumen perencanaan. Cakupan: daftar sepuluh butir yang disajikan sebagai senarai bernomor karena tabel dilarang yaitu kumpulkan S_sc titik pemasangan, hitung h_r untuk setiap kandidat ukuran bank, ukur atau perkirakan orde harmonisa dominan, pastikan margin h_r terhadap orde dominan, pertimbangkan reaktor detuned bila margin tipis, rancang pembagian langkah beserta h_r tiap kombinasi, periksa tegangan kapasitor termasuk kondisi reaktor seri, periksa arus riak maksimum kapasitor terhadap spektrum terukur, tetapkan titik ukur dan pantau berkala pasca-pemasangan, dan dokumentasikan seluruh asumsi beserta status perlu verifikasinya; contoh penerapan daftar pada kasus Bab 13 subbab E yang menunjukkan butir mana yang memutuskan reaktor detuned; dan latihan menerapkan daftar pada skenario bank 300 kvar baru. Kedalaman: satu latihan penerapan sepuluh butir dengan keluaran keputusan. Notasi: butir dinyatakan kalimat perintah terukur; angka hasil per butir memakai notasi bab-bab sebelumnya. Asumsi dan batas: daftar bersifat kerangka minimum yang wajib disesuaikan kondisi instalasi dan regulasi setempat; butir berstatus perlu verifikasi ditandai eksplisit dalam dokumentasi. Kesalahan umum: mencentang butir tanpa mencatat angka dan sumber datanya sehingga keputusan tak tertelusur. Keterkaitan: merangkum Bab 13 dan Bab 14; dokumentasi asumsi mengikuti pola Buku 6 Bab 14 subbab D dan Bab 15 subbab F; laporan perencanaan menjadi praktik Buku 12 Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Studi Kasus: Merancang Rangkaian Tertala pada Frekuensi Tertentu</strong></summary>
+
+**Fokus bab:** Perancangan rangkaian tertala lengkap berangka dari spesifikasi sampai sensitivitas sebagai rangkuman terapan seluruh buku.
+
+**Capaian bab:** Pembaca mampu menyusun spesifikasi, memilih topologi, menghitung L C R, memverifikasi Q BW dan tegangan lebih, menganalisis sensitivitas toleransi, dan mendokumentasikan rancangan.
+
+**Batas bab:** Perancangan rangkaian tertala tunggal; filter bertingkat milik Buku 8; penerapan radio rinci di luar pagar V-5; kasus daya resonansi jaringan telah di Bab 13 dan Bab 14.
+
+<details>
+<summary>A. Spesifikasi Rancangan: Frekuensi Tengah dan Lebar Pita yang Diminta</summary>
+
+**Brief:** Tujuan: pembaca dapat merumuskan spesifikasi rangkaian tertala secara terukur sebagai titik tolak perancangan. Cakupan: kasus studi yaitu rancangan rangkaian penala untuk melewatkan sinyal berpusat 455 kHz dengan lebar pita diminta sekitar 9 kHz dan penolakan sekurang-kurangnya 20 dB pada 470 kHz yaitu 15 kHz dari pusat dengan level sumber arus 1 mA dan beban yang akan dipasang resistansi 20 kiloohm, penafsiran setiap butir spesifikasi ke besaran rancangan yaitu f₀, BW, Q efektif minimum, dan Z yang dilihat beban, penetapan asumsi awal yaitu topologi tank paralel karena fungsi penerusan selektif dengan sumber arus sesuai kriteria Bab 11 subbab C, penandaan butir yang belum pasti sebagai perlu verifikasi terhadap kebutuhan pemakai, dan latihan merumuskan spesifikasi untuk dua kasus frekuensi berbeda. Kedalaman: dua latihan perumusan spesifikasi empat besaran. Notasi: f₀ dan BW serta jarak pengganggu kilohertz; penolakan dB; Q efektif tanpa satuan; resistansi beban kiloohm. Asumsi dan batas: angka 455 kHz dipilih sebagai frekuensi contoh pedagogis dan bukan klaim alokasi atau standar yang berlaku; pemenuhan regulasi frekuensi perlu verifikasi setempat. Kesalahan umum: menulis spesifikasi hanya f₀ tanpa BW dan penolakan sehingga rancangan tak terverifikasi. Keterkaitan: memakai kriteria Bab 7 subbab D dan Bab 11 subbab C; perhitungannya subbab B sampai D; dokumentasinya subbab F.
+
+</details>
+
+<details>
+<summary>B. Memilih Topologi Seri atau Paralel beserta Alasannya</summary>
+
+**Brief:** Tujuan: pembaca dapat memutuskan topologi resonansi dari spesifikasi dengan alasan yang dapat diaudit. Cakupan: penilaian kandidat seri yaitu cocok bila sumber tegangan dan dibutuhkan arus maksimum pada f₀ namun tegangan elemen Q kali sumber menuntut peringkat isolasi sesuai Bab 4, penilaian kandidat paralel yaitu cocok untuk sumber arus dan beban resistansi tinggi karena Z maksimum mengembangkan tegangan selektif pada simpul sesuai Bab 8 subbab B dan Bab 12 subbab D, keputusan kasus yaitu tank paralel karena sumber arus 1 mA dan beban 20 kiloohm sehingga tegangan simpul selektif langsung terpakai beban, pencatatan konsekuensi pilihan yaitu pembebanan akan menurunkan Q sesuai Bab 9 subbab D sehingga Q rancangan wajib dihitung dengan beban terpasang, dan latihan memilih topologi untuk tiga spesifikasi berbeda. Kedalaman: tiga latihan keputusan topologi dengan alasan dua kalimat. Notasi: kandidat dinamai seri dan tank paralel konsisten; kriteria dinyatakan pasangan jenis sumber dan besaran keluaran; Q rancangan dibedakan dari Q komponen. Asumsi dan batas: keputusan untuk satu tahap tertala tunggal; kebutuhan kemiringan penolakan lebih curam mengarah ke bertingkat yang menjadi Buku 8 Bab 12. Kesalahan umum: memilih topologi dari kebiasaan bukan dari jenis sumber dan besaran yang dibutuhkan beban. Keterkaitan: memakai Bab 11 subbab C; angka keputusannya menjadi subbab C; beban dan Q efektif Bab 9 subbab D.
+
+</details>
+
+<details>
+<summary>C. Menghitung Nilai L, C, dan R yang Memenuhi Spesifikasi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung komponen tank yang memenuhi spesifikasi termasuk memperhitungkan beban dan rugi. Cakupan: langkah pertama menetapkan Q efektif dari BW yaitu Q = f₀/BW = 455/9 sekitar 50,6; langkah kedua menghitung R paralel total yang diperlukan dari hubungan BW dengan komponen yaitu R_total = Q × ω₀L sehingga perlu satu persamaan tambahan yaitu pilihan L; langkah ketiga memilih L = 1 mH sebagai nilai praktis lalu menghitung C = 1/(4π²f₀²L) sekitar 121,5 pF; langkah keempat menghitung ω₀L sekitar 2859 ohm sehingga R_total perlu sekitar 144,7 kiloohm; langkah kelima karena beban 20 kiloohm jauh lebih kecil dari kebutuhan, diputuskan R_total tidak tercapai dengan pembebanan langsung sehingga spesifikasi BW 9 kHz menuntut penyangga atau beban yang lebih tinggi dan dicatat sebagai temuan rancangan; langkah keenam menghitung DCR kumparan maksimum yang masih diizinkan agar Q kumparan tidak merosot; dan latihan mengulang perhitungan untuk L pilihan berbeda. Kedalaman: satu kasus enam langkah dengan temuan ketidaklayakan dan satu latihan. Notasi: L milihenry, C pikofarad, R kiloohm, ω₀L ohm, Q tanpa satuan; tiap langkah menyebut rumus sumbernya. Asumsi dan batas: temuan bahwa beban 20 kiloohm membatasi Q efektif pada sekitar 7 sehingga BW melebar menjadi sekitar 65 kHz adalah bagian sah dari hasil perancangan dan diteruskan ke subbab D; penyangga aktif sebagai solusi dirujuk ke berkas Elektronika Analog. Kesalahan umum: memaksakan Q = 50 di atas kertas dengan mengabaikan bahwa R paralel total didominasi beban nyata. Keterkaitan: memakai rumus Bab 2, Bab 6 subbab C, dan Bab 9 subbab B dan D; temuan diverifikasi subbab D; pilihan L dan C baku diperiksa subbab E.
+
+</details>
+
+<details>
+<summary>D. Memverifikasi Q, Lebar Pita, dan Tegangan Lebih Hasil Rancangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan verifikasi terstruktur atas rancangan termasuk mengakui hasil yang tidak memenuhi spesifikasi. Cakupan: verifikasi Q efektif dengan beban terpasang yaitu R_total = gabungan 20 kiloohm beban dan rugi kumparan terkonversi sekitar 2 kiloohm dari DCR 1,4 ohm melalui pola Bab 10 subbab C sehingga R_total sekitar 1,8 kiloohm dan Q efektif = 1800/2859 sekitar 0,63 yang ternyata sangat rendah, perhitungan BW nyata = f₀/Q sekitar 722 kHz yang jauh melampaui 9 kHz sehingga rancangan GAGAL memenuhi spesifikasi dalam konfigurasi ini, verifikasi tegangan simpul maksimum yaitu 1 mA × 1,8 kiloohm = 1,8 volt yang aman, perumusan tiga jalur perbaikan yaitu naikkan L untuk memperbesar ω₀L, naikkan resistansi beban melalui penyangga, atau terima BW lebar dengan merevisi spesifikasi, dan latihan memverifikasi satu rancangan alternatif dengan L = 10 mH. Kedalaman: satu verifikasi penuh dengan putusan gagal beralasan dan satu latihan alternatif. Notasi: R hasil konversi ohm; Q efektif dua desimal; BW kilohertz; tegangan simpul volt; putusan dinyatakan GAGAL atau LULUS eksplisit. Asumsi dan batas: putusan gagal adalah hasil yang sah dan wajib terdokumentasi bukan disembunyikan; verifikasi pengukuran pada prototipe menjadi Buku 12 Bab 5 dan Bab 11. Kesalahan umum: melaporkan rancangan lulus padahal Q efektif dengan beban hanya 0,63 karena verifikasi memakai Q tanpa beban. Keterkaitan: memakai Bab 9 subbab D, Bab 10 subbab C, dan Bab 6; jalur perbaikan menjadi subbab E dan F; pola verifikasi jujur mengikuti Buku 12 Bab 12.
+
+</details>
+
+<details>
+<summary>E. Analisis Sensitivitas Rancangan terhadap Toleransi Komponen</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai kepekaan f₀ dan Q terhadap toleransi komponen dan memilih kelas toleransi yang memadai. Cakupan: penurunan kepekaan bahwa geseran relatif f₀ akibat geseran L dan C adalah setengah geseran relatifnya masing-masing karena f₀ ∝ 1/√(LC), contoh angka toleransi 10 persen pada C menggeser f₀ sekitar 5 persen yaitu 22,8 kHz pada 455 kHz yang dibandingkan dengan BW diminta 9 kHz sehingga jelas melampaui dan menuntut toleransi ketat atau trimmer, sensitivitas Q terhadap DCR yaitu Q kumparan berbanding terbalik R_s sehingga variasi DCR 20 persen antar produksi menggeser Q efektif sesuai rumus Bab 9, strategi praktis yaitu komponen seleksi kelas 2 persen sampai 5 persen untuk C penala, kapasitor trimmer paralel kecil untuk penyetelan akhir, dan kumparan dengan DCR terukur bukan terkira, dan latihan menghitung geseran f₀ untuk empat kombinasi toleransi. Kedalaman: empat latihan sensitivitas dengan satu strategi kelas toleransi. Notasi: geseran dinyatakan persen dan kilohertz; toleransi persen; hubungan akar dinyatakan f₀ ∝ 1/√(LC); trimmer didefinisikan kapasitor variabel kecil penyetelan halus. Asumsi dan batas: analisis sensitivitas orde pertama di sekitar titik rancangan; variasi besar dianalisis ulang penuh dari rumus bukan dari kepekaan linear. Kesalahan umum: memilih toleransi komponen dari harga termurah lalu menyalahkan rangkaian saat f₀ melenceng dua kali BW. Keterkaitan: memakai Bab 2 subbab C, Bab 5 subbab E, dan Bab 10; kepekaan menjadi bahan keputusan akhir subbab F; pengukuran f₀ prototipe menjadi Buku 12 Bab 5.
+
+</details>
+
+<details>
+<summary>F. Menyusun Ringkasan Rancangan dan Batas Keberlakuannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mendokumentasikan hasil perancangan termasuk kegagalan, asumsi, dan batas keberlakuan secara tertelusur. Cakupan: butir wajib ringkasan yaitu spesifikasi awal dari subbab A, keputusan topologi dan alasannya dari subbab B, nilai komponen terpilih beserta nilai bakunya, hasil verifikasi termasuk putusan GAGAL pada konfigurasi langsung dari subbab D, jalur perbaikan yang dipilih yaitu menaikkan L ke 10 mH dan memakai penyangga dengan Q efektif hasil hitung ulang, analisis sensitivitas dan kelas toleransi terpilih dari subbab E, daftar asumsi beserta status perlu verifikasinya termasuk klaim frekuensi contoh bukan alokasi resmi, dan batas keberlakuan yaitu berlaku untuk sumber arus 1 mA dan beban melalui penyangga serta tidak berlaku bila beban langsung dipasang; latihan menyusun ringkasan tujuh butir untuk rancangan alternatif L = 10 mH. Kedalaman: satu latihan ringkasan tujuh butir dengan putusan akhir. Notasi: butir ringkasan dinyatakan senarai bernomor; angka merujuk hasil subbab terdahulu; status asumsi ditandai perlu verifikasi eksplisit. Asumsi dan batas: dokumentasi mengikuti pola laporan Buku 6 Bab 14 subbab D dan pengukuran konfirmasi Buku 12 Bab 12; tanpa pengukuran prototipe ringkasan berstatus rancangan belum terverifikasi lapangan. Kesalahan umum: menulis ringkasan yang hanya memuat hasil sukses sehingga jejak keputusan dan asumsi hilang. Keterkaitan: merangkum subbab A sampai E bab ini; pola dokumentasi dari Buku 6 Bab 14; pengukuran konfirmasi Buku 12; buku ini ditutup simpulan setelah subbab ini.
+
+</details>
+
+</details>
+
+**Simpulan buku:** Resonansi adalah kondisi reaktansi total nol yang pada rangkaian seri menampilkan impedansi minimum dengan arus maksimum dan tegangan elemen Q kali sumber, sedangkan pada rangkaian paralel menampilkan admitansi minimum dengan tegangan simpul maksimum dan arus cabang beredar Q kali arus sumber. Frekuensi resonansi ideal kedua struktur sama yaitu f₀ = 1/(2π√(LC)) dan dapat dimasuki dari arah frekuensi, induktansi, atau kapasitansi. Faktor kualitas Q menghubungkan energi, tegangan lebih, dan lebar pita melalui BW = f₀/Q sehingga menentukan selektivitas beserta seluruh pertukarannya dengan lebar sinyal. Rugi kumparan menggeser frekuensi resonansi paralel dan membatasi impedansi maksimumnya melalui konversi R_p ≈ R_s(1 + Q_k²), dan seluruh pendekatan Q tinggi memiliki batas keberlakuan yang wajib dinyatakan. Pada sisi terapan, rangkaian tertala bekerja sebagai penala dan beban selektif dalam pagar cakupan yang tegas, sedangkan pada sistem tenaga resonansi muncul sebagai bahaya ketika induktansi jaringan berpasangan dengan bank kapasitor dan harmonisa beban menemukannya, yang mitigasinya melalui penempatan h_r, reaktor detuned, pembagian langkah, dan survei harmonisa. Studi kasus perancangan menunjukkan alur lengkap dari spesifikasi sampai dokumentasi termasuk putusan gagal yang terverifikasi. Buku 8 akan membakukan seluruh perilaku bergantung frekuensi ini ke dalam bahasa fungsi alih dan diagram Bode.
+
+</details>
