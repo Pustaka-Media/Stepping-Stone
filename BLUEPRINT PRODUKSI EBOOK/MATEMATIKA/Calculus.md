@@ -657,7 +657,7 @@
 <details>
 <summary>E. Turunan Trigonometri saat Masukan Berderajat</summary>
 
-**Brief:** Jika x menyatakan besar sudut dalam derajat, tulis sin(x°)=sin(πx/180) dan turunkan dari hasil bagi selisih dengan α=π/180, identitas penjumlahan sudut, lim_{u→0}sin u/u=1, dan lim_{u→0}(cos u−1)/u=0 (u dalam radian); hasilnya (d/dx)sin(x°)=α cos(αx). Jangan memakai aturan rantai yang baru dibahas di Buku 4. Bandingkan dengan masukan dalam radian dan minta pembaca memeriksa faktor konversi.
+**Brief:** Jika x menyatakan besar sudut dalam derajat, tulis sin(x°)=sin(πx/180) dan turunkan dari hasil bagi selisih dengan α=π/180, identitas penjumlahan sudut, lim_{u→0}sin u/u=1, dan lim_{u→0}(cos u−1)/u=0 (u dalam radian); hasilnya (d/dx)sin(x°)=α cos(αx). Jangan memakai aturan rantai yang akan dibahas di Buku 4 Bab 2. Bandingkan dengan masukan dalam radian dan minta pembaca memeriksa faktor konversi.
 
 </details>
 
@@ -925,7 +925,7 @@
 <details>
 <summary>B. Turunan arcsin dan arccos pada Interval Nilai Utama</summary>
 
-**Brief:** Dari sin y=x dan cos y=x, turunkan (arcsin x)′=1/√(1−x²) serta (arccos x)′=−1/√(1−x²) untuk |x|&lt;1. Nyatakan interval nilai utama; minta pembaca membentuk segitiga untuk tanda dan menangani ujung domain sebagai titik turunan tak hingga.
+**Brief:** Dari sin y=x dan cos y=x, turunkan (arcsin x)′=1/√(1−x²) serta (arccos x)′=−1/√(1−x²) untuk |x|&lt;1. Nyatakan interval nilai utama; minta pembaca membentuk segitiga untuk tanda, lalu jelaskan bahwa di ujung domain |x|=1 tidak ada turunan real berhingga: kemiringan satu sisinya membesar tanpa batas sehingga garis singgungnya vertikal, bukan nilai turunan yang benar-benar ada.
 
 </details>
 
@@ -1928,7 +1928,7 @@
 <details>
 <summary>C. Mengangkat atau Memompa Fluida dengan Gaya Berubah</summary>
 
-**Brief:** Bagi cairan/kabel menjadi lapisan, hitung berat tiap elemen dari densitas dan volume, lalu kalikan jarak angkat. Sertakan sketsa kedalaman dan satuan; latihan harus menetapkan variabel vertikal serta jarak yang ditempuh setiap lapisan.
+**Brief:** Bagi cairan/kabel menjadi lapisan dan kalikan berat tiap elemen dengan jarak angkat. Nyatakan lebih dahulu simbol dan satuan yang dipakai: bila memakai densitas massa ρ (kg/m³), hitung dW=ρg dV; bila memakai densitas berat γ (N/m³), hitung dW=γ dV. Sertakan sketsa kedalaman; latihan harus menetapkan variabel vertikal serta jarak yang ditempuh setiap lapisan.
 
 </details>
 
@@ -2327,40 +2327,40 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Radius dan interval konvergensi</strong></summary>
+<summary><strong>Bab 3: Pengingat radius konvergensi untuk deret Taylor</strong></summary>
 
 <details>
-<summary>A. Jarak dari Pusat dan Tiga Wilayah Konvergensi</summary>
+<summary>A. Ringkasan Cepat: Pusat, Radius, dan Tiga Wilayah Konvergensi</summary>
 
-**Brief:** Tafsirkan |x−a|&lt;R sebagai wilayah konvergensi absolut, |x−a|&gt;R sebagai divergensi, dan x=a±R sebagai dua kasus terpisah. Gambarkan pusat dan radius pada garis bilangan; latihan menulis interval terbuka awal sebelum memeriksa ujung.
+**Brief:** Segarkan hasil Buku 9 Bab 6 secara ringkas: pusat a, koefisien cₙ, radius R, konvergensi absolut untuk |x−a|&lt;R, divergensi untuk |x−a|&gt;R, dan kedua ujung sebagai kasus terpisah. Jangan menurunkan ulang uji rasio atau mengerjakan contoh panjang; cukup minta pembaca menuliskan definisi dan aturan ujung dari ingatan sebelum menerapkannya pada deret Taylor yang telah dibentuk di Bab 2.
 
 </details>
 
 <details>
-<summary>B. Radius melalui Uji Rasio atau Uji Akar</summary>
+<summary>B. Menerapkan Uji Rasio pada Koefisien Taylor</summary>
 
-**Brief:** Terapkan rasio/akar pada |cₙ(x−a)ⁿ| untuk memperoleh ketaksamaan konvergensi dan radius R; bila lim |cₙ₊₁/cₙ|=L, gunakan R=1/L dengan kasus L=0 atau L=∞ ditafsirkan terpisah. Sertakan koefisien faktorial dan jelaskan mengapa batas tidak diputuskan oleh uji rasio.
-
-</details>
-
-<details>
-<summary>C. Uji Dua Ujung dan Penulisan Interval Akhir</summary>
-
-**Brief:** Masukkan masing-masing ujung ke deret asli dan pilih uji yang sesuai, termasuk deret berganti tanda atau p-deret. Sajikan contoh interval dengan ujung tertutup berbeda; latihan meminta notasi interval akhir beserta alasan tiap tanda kurung.
+**Brief:** Terapkan uji rasio/akar langsung pada koefisien Taylor cₙ=f⁽ⁿ⁾(a)/n! dari Bab 2 untuk memperoleh R, termasuk penafsiran kasus L=0 dan L=∞; tunjukkan bahwa hasilnya konsisten dengan contoh fungsi baku seperti 1/(1−x), eˣ, atau sin x. Cukup satu contoh singkat, karena mekanisme ujinya sendiri sudah dibahas di Buku 9 Bab 6 B.
 
 </details>
 
 <details>
-<summary>D. Perubahan Jari-jari setelah Diferensiasi atau Integrasi</summary>
+<summary>C. Ujung Interval dan Kasus L=1 sebagai Peringatan</summary>
 
-**Brief:** Jelaskan bahwa turunan/integral suku demi suku mempertahankan radius R, tetapi konvergensi pada ujung dapat berubah. Turunkan deret geometri menjadi deret 1/(1−x)²; minta pembaca menguji x=±1 kembali pada deret hasil.
+**Brief:** Ingatkan bahwa pada x=a±R dan pada kasus L=1 uji rasio tidak memberi keputusan, sehingga ujung harus diuji dengan uji lain seperti pada Buku 9 Bab 6 C. Nyatakan akibatnya untuk deret Taylor: konvergensi di ujung tidak dapat disimpulkan dari radius saja, dan pemeriksaan ujung dipisahkan dari pengendalian galat di dalam interval pada Bab 4.
 
 </details>
 
 <details>
-<summary>E. Kesamaan Representasi Fungsi di Dalam Interval Konvergensi</summary>
+<summary>D. Konsekuensi Radius bagi Aproksimasi dan Batas Berlakunya</summary>
 
-**Brief:** Untuk fungsi yang diketahui dihasilkan dari deret, nyatakan interval tempat kesamaan berlaku dan bedakan dengan sekadar radius koefisien. Gunakan 1/(1−x) pada |x|&lt;1; latihan membandingkan perilaku fungsi di ujung dengan konvergensi deret.
+**Brief:** Tegaskan bahwa untuk |x−a|&gt;R deret Taylor tidak konvergen sehingga polinom Taylor tidak sah dipakai sebagai aproksimasi; di dalam |x−a|&lt;R deret konvergen, tetapi radius saja tidak memberi batas galat, sehingga pengendalian galat diserahkan ke Bab 4 dan Bab 5. Latihan meminta menetapkan interval sah pemakaian untuk satu ekspansi.
+
+</details>
+
+<details>
+<summary>E. Perubahan Perilaku Ujung setelah Diferensiasi atau Integrasi Suku demi Suku</summary>
+
+**Brief:** Ulangi ringkas hasil Buku 9 Bab 6 D: diferensiasi atau integrasi suku demi suku mempertahankan radius R, tetapi konvergensi di ujung dapat berubah. Terapkan pada deret Taylor untuk memperoleh deret turunan atau integralnya, lalu minta pembaca memeriksa ulang kedua ujung deret hasil.
 
 </details>
 
@@ -2628,7 +2628,7 @@
 <details>
 <summary>B. Mengubah Persamaan Kartesius menjadi Bentuk Polar</summary>
 
-**Brief:** Gunakan x²+y²=r² dan tan θ=y/x dengan pemeriksaan kuadran untuk mengubah lingkaran/garis ke polar. Sertakan lingkaran berpusat di asal dan garis melalui asal; minta pembaca menguji kembali satu titik pada kedua persamaan.
+**Brief:** Gunakan x²+y²=r²; untuk titik selain asal tangani sudut dengan tan θ=y/x hanya saat x≠0 disertai pemeriksaan kuadran, sedangkan x=0 diuji terpisah (θ=π/2 atau θ=3π/2 menurut tanda y); sebagai alternatif, sebut atan2(y,x) yang menangani semua kuadran. Pada titik asal (0,0) sudut polar tidak tunggal, jadi tetapkan satu pilihan sudut dan jelaskan alasannya. Terapkan untuk mengubah lingkaran/garis ke polar, termasuk lingkaran berpusat di asal dan garis melalui asal; minta pembaca menguji kembali satu titik pada kedua persamaan.
 
 </details>
 
