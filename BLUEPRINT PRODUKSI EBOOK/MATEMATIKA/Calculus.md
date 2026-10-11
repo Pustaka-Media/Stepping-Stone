@@ -1945,7 +1945,7 @@
 <details>
 <summary>F. Substitusi Hiperbolik sebagai Persiapan Buku 7</summary>
 
-**Brief:** Tujuan: pembaca dapat memakai identitas hiperbolik untuk menyederhanakan bentuk berakar. Cakupan: substitusi bentuk akar x²+a², x²−a², dan a²−x² dengan fungsi hiperbolik, penyederhanaan melalui identitas dasar, dan penentuan batas nilai. Kedalaman: substitusi diperkenalkan sebagai perbandingan terhadap substitusi trigonometri tanpa mengerjakan integral. Notasi: penulisan bentuk substitusi x = a sinh u dan x = a cosh u beserta syarat nilai u. Asumsi dan batas: hanya penyerdehanaan aljabar; teknik integrasi hasilnya dibahas di Buku 7 Bab 7. Kesalahan umum: memilih substitusi yang membuat bentuk akar tetap rumit, dan melupakan penyesuaian batas nilai setelah substitusi. Keterkaitan: menutup Bab 5 dan menyambung ke Buku 6 Bab 3 serta Buku 7 Bab 7.
+**Brief:** Tujuan: pembaca dapat memakai identitas hiperbolik untuk menyederhanakan bentuk berakar. Cakupan: substitusi bentuk akar x²+a², x²−a², dan a²−x² dengan fungsi hiperbolik, penyederhanaan melalui identitas dasar, dan penentuan batas nilai. Kedalaman: substitusi diperkenalkan sebagai perbandingan terhadap substitusi trigonometri tanpa mengerjakan integral. Notasi: penulisan bentuk substitusi x = a sinh u dan x = a cosh u beserta syarat nilai u. Asumsi dan batas: hanya penyerdehanaan aljabar; teknik integrasi hasilnya dibahas di Buku 7 Bab 5. Kesalahan umum: memilih substitusi yang membuat bentuk akar tetap rumit, dan melupakan penyesuaian batas nilai setelah substitusi. Keterkaitan: menutup Bab 5 dan menyambung ke Buku 6 Bab 3 serta Buku 7 Bab 5.
 
 </details>
 
@@ -2993,7 +2993,7 @@
 
 **Capaian:** Pembaca mampu memakai sifat kelinearan, penjumlahan interval, dan perbandingan untuk menghitung serta menaksir integral tentu.
 
-**Batas:** Sifat dasar pada fungsi kontinu; integral tak wajar dan kekonvergenan lanjutan ada di Buku 7 Bab 9.
+**Batas:** Sifat dasar pada fungsi kontinu; integral tak wajar dan kekonvergenan lanjutan ada di Buku 8 Bab 2.
 
 <details>
 <summary>A. Notasi Integral Tentu dan Batas Berorientasi</summary>
@@ -3150,7 +3150,7 @@
 <details>
 <summary>C. Antiturunan Fungsi Hiperbolik dan Inversnya</summary>
 
-**Brief:** Tujuan: pembaca dapat menentukan antiturunan fungsi hiperbolik beserta bentuk yang menghasilkan fungsi inversnya. Cakupan: antiturunan sinh dan cosh, antiturunan sech kuadrat serta kaitan dengan tanh, dan bentuk yang menghasilkan invers sinh beserta invers tanh. Kedalaman: hasil diturunkan dari pola turunan Buku 4 Bab 5 sehingga kedua arah mudah dibaca. Notasi: penulisan antiturunan sinh dan cosh beserta tanda yang khas hiperbolik, serta penulisan bentuk logaritma untuk hasil invers. Asumsi dan batas: antiturunan bentuk tertutup fungsi elementer; substitusi hiperbolik sebagai teknik integrasi ada di Buku 7 Bab 7. Kesalahan umum: memakai pola trigonometri biasa seperti tanda negatif pada antiturunan kosinus, padahal pola hiperboliknya berbeda. Keterkaitan: menutup rangkaian antiturunan fungsi elementer pada Bab 7 dan menyiapkan taksiran luas pada Bab 8.
+**Brief:** Tujuan: pembaca dapat menentukan antiturunan fungsi hiperbolik beserta bentuk yang menghasilkan fungsi inversnya. Cakupan: antiturunan sinh dan cosh, antiturunan sech kuadrat serta kaitan dengan tanh, dan bentuk yang menghasilkan invers sinh beserta invers tanh. Kedalaman: hasil diturunkan dari pola turunan Buku 4 Bab 5 sehingga kedua arah mudah dibaca. Notasi: penulisan antiturunan sinh dan cosh beserta tanda yang khas hiperbolik, serta penulisan bentuk logaritma untuk hasil invers. Asumsi dan batas: antiturunan bentuk tertutup fungsi elementer; substitusi hiperbolik sebagai teknik integrasi ada di Buku 7 Bab 5. Kesalahan umum: memakai pola trigonometri biasa seperti tanda negatif pada antiturunan kosinus, padahal pola hiperboliknya berbeda. Keterkaitan: menutup rangkaian antiturunan fungsi elementer pada Bab 7 dan menyiapkan taksiran luas pada Bab 8.
 
 </details>
 
@@ -3164,7 +3164,7 @@
 <details>
 <summary>E. Verifikasi dan Latihan Terpadu Antiturunan Lanjutan</summary>
 
-**Brief:** Tujuan: pembaca dapat memverifikasi hasil antiturunan lanjutan secara sistematis dan menyelesaikan soal campuran. Cakupan: pemeriksaan melalui turunan kembali, pemeriksaan domain, rangkaian soal campuran eksponen, logaritma, hiperbolik, dan bentuk rasional sederhana, serta pemeriksaan satuan bila relevan. Kedalaman: setiap hasil diperiksa melalui turunan kembali sehingga kebiasaan audit mandiri terbentuk. Notasi: penulisan langkah pemeriksaan melalui turunan hasil beserta penandaan domain. Asumsi dan batas: antiturunan bentuk tertutup elementer; teknik integrasi lanjutan ada di Buku 7 Bab 1-8. Kesalahan umum: menerima hasil tanpa memeriksa turunannya kembali, dan melaporkan hasil tanpa memperhatikan domain serta nilai mutlak pada bentuk logaritma. Keterkaitan: menutup Bab 7 dan menyiapkan taksiran luas serta nilai rata-rata pada Bab 8.
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil antiturunan lanjutan secara sistematis dan menyelesaikan soal campuran. Cakupan: pemeriksaan melalui turunan kembali, pemeriksaan domain, rangkaian soal campuran eksponen, logaritma, hiperbolik, dan bentuk rasional sederhana, serta pemeriksaan satuan bila relevan. Kedalaman: setiap hasil diperiksa melalui turunan kembali sehingga kebiasaan audit mandiri terbentuk. Notasi: penulisan langkah pemeriksaan melalui turunan hasil beserta penandaan domain. Asumsi dan batas: antiturunan bentuk tertutup elementer; teknik integrasi lanjutan ada di Buku 7 Bab 1-18. Kesalahan umum: menerima hasil tanpa memeriksa turunannya kembali, dan melaporkan hasil tanpa memperhatikan domain serta nilai mutlak pada bentuk logaritma. Keterkaitan: menutup Bab 7 dan menyiapkan taksiran luas serta nilai rata-rata pada Bab 8.
 
 </details>
 
