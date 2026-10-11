@@ -235,4 +235,219 @@ Sumber: [`Fisika Atom.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA
 | 36 | Aplikasi Fisika Atom dalam Sensor, Teknologi, dan Riset | Belum diverifikasi | | | | |
 
 
+### Fisika Medis
+
+Sumber: [`Fisika Medis.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Medis.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Fondasi Fisika Medis dan Besaran dalam Praktik Klinis | Belum diverifikasi | | | | |
+| 02 | Interaksi Radiasi dengan Jaringan Biologis | Belum diverifikasi | | | | |
+| 03 | Dosimetri Radiasi untuk Diagnosis dan Terapi | Belum diverifikasi | | | | |
+| 04 | Proteksi Radiasi dan Keselamatan Pasien | Belum diverifikasi | | | | |
+| 05 | Fisika Sinar-X dan Pembentukan Citra Radiografi | Belum diverifikasi | | | | |
+| 06 | Tomografi Terkomputasi: Akuisisi dan Rekonstruksi Citra | Belum diverifikasi | | | | |
+| 07 | Fisika Pencitraan Fluoroskopi dan Angiografi | Belum diverifikasi | | | | |
+| 08 | Fisika Mamografi dan Deteksi Dini Kelainan Payudara | Belum diverifikasi | | | | |
+| 09 | Resonansi Magnetik: Prinsip Fisika dan Kontras Jaringan | Belum diverifikasi | | | | |
+| 10 | Ultrasonografi Medis dan Propagasi Gelombang Akustik | Belum diverifikasi | | | | |
+| 11 | Doppler Medis untuk Pengukuran Aliran Darah | Belum diverifikasi | | | | |
+| 12 | Kedokteran Nuklir dan Fisika Radiofarmaka | Belum diverifikasi | | | | |
+| 13 | Tomografi Emisi Positron dan Pencitraan Fungsional | Belum diverifikasi | | | | |
+| 14 | Tomografi Emisi Foton Tunggal dan Rekonstruksi SPECT | Belum diverifikasi | | | | |
+| 15 | Terapi Radiasi Eksternal dan Perencanaan Dosis | Belum diverifikasi | | | | |
+| 16 | Brachytherapy dan Distribusi Dosis Lokal | Belum diverifikasi | | | | |
+| 17 | Fisika Akselerator untuk Radioterapi Modern | Belum diverifikasi | | | | |
+| 18 | Proton dan Ion Berat dalam Terapi Kanker | Belum diverifikasi | | | | |
+| 19 | Fisika Laser dalam Prosedur Medis | Belum diverifikasi | | | | |
+| 20 | Optika Biomedis dan Interaksi Cahaya dengan Jaringan | Belum diverifikasi | | | | |
+| 21 | Termografi Medis dan Pemetaan Suhu Tubuh | Belum diverifikasi | | | | |
+| 22 | Bioelektrisitas dan Pengukuran Sinyal Elektrofisiologis | Belum diverifikasi | | | | |
+| 23 | Fisika Elektrokardiografi dan Sinyal Jantung | Belum diverifikasi | | | | |
+| 24 | Fisika Elektroensefalografi dan Aktivitas Otak | Belum diverifikasi | | | | |
+| 25 | Bioimpedansi untuk Pemantauan dan Analisis Jaringan | Belum diverifikasi | | | | |
+| 26 | Biomekanika Klinis dan Analisis Gerak Manusia | Belum diverifikasi | | | | |
+| 27 | Fisika Aliran Darah dan Hemodinamika | Belum diverifikasi | | | | |
+| 28 | Perpindahan Panas dalam Tubuh dan Terapi Termal | Belum diverifikasi | | | | |
+| 29 | Fisika Ventilasi, Difusi, dan Pertukaran Gas | Belum diverifikasi | | | | |
+| 30 | Fisika Alat Bantu Dengar dan Implan Koklea | Belum diverifikasi | | | | |
+| 31 | Kalibrasi, Kendali Mutu, dan Jaminan Mutu Peralatan Medis | Belum diverifikasi | | | | |
+| 32 | Analisis Ketidakpastian Pengukuran dalam Fisika Medis | Belum diverifikasi | | | | |
+| 33 | Pemrosesan Citra Medis dan Pengurangan Artefak | Belum diverifikasi | | | | |
+| 34 | Rekonstruksi Citra dan Metode Komputasi dalam Kedokteran | Belum diverifikasi | | | | |
+| 35 | Instrumentasi Medis: Sensor, Detektor, dan Sistem Akuisisi | Belum diverifikasi | | | | |
+| 36 | Etika, Regulasi, dan Manajemen Risiko Teknologi Fisika Medis | Belum diverifikasi | | | | |
+
+### Fisika Modern
+
+Sumber: [`Fisika Modern.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Modern.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Peralihan dari Fisika Klasik ke Fisika Modern | Belum diverifikasi | | | | |
+| 02 | Relativitas Khusus: Postulat, Ruang, dan Waktu | Belum diverifikasi | | | | |
+| 03 | Transformasi Lorentz dan Kinematika Relativistik | Belum diverifikasi | | | | |
+| 04 | Energi, Momentum, dan Massa dalam Relativitas | Belum diverifikasi | | | | |
+| 05 | Radiasi Benda Hitam dan Asal Gagasan Kuantum | Belum diverifikasi | | | | |
+| 06 | Efek Fotolistrik dan Kuantisasi Energi Cahaya | Belum diverifikasi | | | | |
+| 07 | Efek Compton dan Momentum Foton | Belum diverifikasi | | | | |
+| 08 | Dualitas Gelombang-Partikel dalam Eksperimen Modern | Belum diverifikasi | | | | |
+| 09 | Gelombang de Broglie dan Materi sebagai Gelombang | Belum diverifikasi | | | | |
+| 10 | Prinsip Ketidakpastian dan Batas Pengukuran Kuantum | Belum diverifikasi | | | | |
+| 11 | Model Atom Awal dan Lahirnya Teori Kuantum | Belum diverifikasi | | | | |
+| 12 | Percobaan Stern-Gerlach dan Kuantisasi Spin | Belum diverifikasi | | | | |
+| 13 | Persamaan Schrödinger dan Evolusi Keadaan Kuantum | Belum diverifikasi | | | | |
+| 14 | Operator, Observable, dan Pengukuran Kuantum | Belum diverifikasi | | | | |
+| 15 | Osilator Harmonik Kuantum dan Keadaan Energinya | Belum diverifikasi | | | | |
+| 16 | Sumur Potensial, Penghalang, dan Efek Tunneling | Belum diverifikasi | | | | |
+| 17 | Atom Hidrogen sebagai Sistem Kuantum | Belum diverifikasi | | | | |
+| 18 | Spektrum Atom dan Transisi Kuantum | Belum diverifikasi | | | | |
+| 19 | Statistik Bose-Einstein dan Fermi-Dirac | Belum diverifikasi | | | | |
+| 20 | Radiasi Termal dan Statistik Kuantum | Belum diverifikasi | | | | |
+| 21 | Fisika Laser dan Emisi Terstimulasi | Belum diverifikasi | | | | |
+| 22 | Superkonduktivitas: Gejala dan Dasar Mikroskopik | Belum diverifikasi | | | | |
+| 23 | Superfluida dan Fenomena Kuantum Makroskopik | Belum diverifikasi | | | | |
+| 24 | Semikonduktor dan Dasar Perangkat Elektronik Modern | Belum diverifikasi | | | | |
+| 25 | Efek Hall Kuantum dan Transportasi Elektronik | Belum diverifikasi | | | | |
+| 26 | Partikel Elementer dan Kerangka Model Standar | Belum diverifikasi | | | | |
+| 27 | Radioaktivitas dan Pengukuran Peluruhan Inti | Belum diverifikasi | | | | |
+| 28 | Reaksi Nuklir dan Kesetaraan Massa-Energi | Belum diverifikasi | | | | |
+| 29 | Deteksi Radiasi dan Instrumentasi Fisika Modern | Belum diverifikasi | | | | |
+| 30 | Sinar Kosmik dan Hujan Partikel Atmosfer | Belum diverifikasi | | | | |
+| 31 | Gelombang Gravitasi dan Pengamatan Alam Semesta | Belum diverifikasi | | | | |
+| 32 | Materi Gelap dan Bukti Fisik Keberadaannya | Belum diverifikasi | | | | |
+| 33 | Kosmologi Modern: Ekspansi dan Latar Gelombang Mikro | Belum diverifikasi | | | | |
+| 34 | Nanofisika dan Efek Ukuran pada Material | Belum diverifikasi | | | | |
+| 35 | Metode Eksperimen, Ketidakpastian, dan Analisis Data Modern | Belum diverifikasi | | | | |
+| 36 | Simulasi Komputasi untuk Model Fisika Modern | Belum diverifikasi | | | | |
+
+### Fisika Nuklir
+
+Sumber: [`Fisika Nuklir.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Nuklir.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Struktur Inti Atom dan Sifat Dasar Nuklida | Belum diverifikasi | | | | |
+| 02 | Proton, Neutron, dan Gaya Nuklir Residual | Belum diverifikasi | | | | |
+| 03 | Jari-Jari Inti, Kerapatan Materi Nuklir, dan Bentuk Inti | Belum diverifikasi | | | | |
+| 04 | Model Tetes Cair dan Energi Ikat Inti | Belum diverifikasi | | | | |
+| 05 | Model Kulit Inti dan Struktur Tingkat Energi Nuklir | Belum diverifikasi | | | | |
+| 06 | Spin, Paritas, dan Momentum Sudut Inti | Belum diverifikasi | | | | |
+| 07 | Ketidakstabilan Inti dan Peta Nuklida | Belum diverifikasi | | | | |
+| 08 | Hukum Peluruhan Radioaktif dan Aktivitas Sumber | Belum diverifikasi | | | | |
+| 09 | Peluruhan Alfa dan Penjelasan Tunneling Kuantum | Belum diverifikasi | | | | |
+| 10 | Peluruhan Beta dan Interaksi Lemah dalam Inti | Belum diverifikasi | | | | |
+| 11 | Emisi Gamma dan Transisi Keadaan Inti | Belum diverifikasi | | | | |
+| 12 | Penangkapan Elektron dan Konversi Internal | Belum diverifikasi | | | | |
+| 13 | Rantai Peluruhan dan Kesetimbangan Radioaktif | Belum diverifikasi | | | | |
+| 14 | Spektroskopi Gamma untuk Identifikasi Nuklida | Belum diverifikasi | | | | |
+| 15 | Deteksi Partikel Alfa, Beta, dan Neutron | Belum diverifikasi | | | | |
+| 16 | Interaksi Neutron dengan Materi dan Penampang Lintang | Belum diverifikasi | | | | |
+| 17 | Reaksi Nuklir dan Mekanisme Transfer Energi | Belum diverifikasi | | | | |
+| 18 | Fisi Nuklir: Mekanisme, Produk, dan Energi | Belum diverifikasi | | | | |
+| 19 | Reaktor Nuklir: Prinsip Fisika dan Kinetika Neutron | Belum diverifikasi | | | | |
+| 20 | Moderasi, Difusi, dan Transport Neutron di Reaktor | Belum diverifikasi | | | | |
+| 21 | Kontrol Reaktivitas dan Dinamika Operasi Reaktor | Belum diverifikasi | | | | |
+| 22 | Fusi Nuklir dan Penghalang Coulomb | Belum diverifikasi | | | | |
+| 23 | Plasma Fusi dan Konfinemen Energi | Belum diverifikasi | | | | |
+| 24 | Reaksi Termonuklir di Bintang dan Evolusi Unsur | Belum diverifikasi | | | | |
+| 25 | Reaksi Nuklir Terinduksi Partikel Bermuatan | Belum diverifikasi | | | | |
+| 26 | Reaksi Penangkapan Neutron dan Nukleosintesis | Belum diverifikasi | | | | |
+| 27 | Metode Eksperimen Hamburan dan Struktur Inti | Belum diverifikasi | | | | |
+| 28 | Akselerator untuk Riset Fisika Nuklir | Belum diverifikasi | | | | |
+| 29 | Dosimetri Neutron dan Paparan Radiasi Pengion | Belum diverifikasi | | | | |
+| 30 | Perisai Radiasi dan Analisis Transport Partikel | Belum diverifikasi | | | | |
+| 31 | Pengelolaan Bahan Bakar Nuklir dan Siklus Bahan | Belum diverifikasi | | | | |
+| 32 | Produk Fisi, Limbah Radioaktif, dan Peluruhan Jangka Panjang | Belum diverifikasi | | | | |
+| 33 | Keselamatan Nuklir Berbasis Analisis Fisika | Belum diverifikasi | | | | |
+| 34 | Metode Numerik untuk Model Struktur dan Reaksi Inti | Belum diverifikasi | | | | |
+| 35 | Ketidakpastian Pengukuran dalam Eksperimen Nuklir | Belum diverifikasi | | | | |
+| 36 | Aplikasi Isotop Radioaktif dalam Industri, Riset, dan Kedokteran | Belum diverifikasi | | | | |
+
+### Fisika Partikel
+
+Sumber: [`Fisika Partikel.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Partikel.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Pengantar Fisika Partikel dan Skala Fundamental Materi | Belum diverifikasi | | | | |
+| 02 | Model Standar dan Struktur Teori Interaksi Elementer | Belum diverifikasi | | | | |
+| 03 | Quark, Rasa, Warna, dan Muatan Elektromagnetik | Belum diverifikasi | | | | |
+| 04 | Lepton, Neutrino, dan Generasi Materi | Belum diverifikasi | | | | |
+| 05 | Boson Pembawa Gaya dan Interaksi Fundamental | Belum diverifikasi | | | | |
+| 06 | Medan Kuantum sebagai Kerangka Fisika Partikel | Belum diverifikasi | | | | |
+| 07 | Simetri Gauge dan Dasar Interaksi Elektrolemah | Belum diverifikasi | | | | |
+| 08 | Kromodinamika Kuantum dan Dinamika Muatan Warna | Belum diverifikasi | | | | |
+| 09 | Mekanisme Higgs dan Asal Massa Partikel Elementer | Belum diverifikasi | | | | |
+| 10 | Antimateri dan Simetri Partikel-Antipartikel | Belum diverifikasi | | | | |
+| 11 | Peluruhan Partikel dan Aturan Kekekalan Kuantum | Belum diverifikasi | | | | |
+| 12 | Pencampuran Kuark dan Matriks CKM | Belum diverifikasi | | | | |
+| 13 | Osilasi Neutrino dan Pencampuran Rasa | Belum diverifikasi | | | | |
+| 14 | Pelanggaran Simetri C, P, dan CP | Belum diverifikasi | | | | |
+| 15 | Diagram Feynman dan Perhitungan Amplitudo Hamburan | Belum diverifikasi | | | | |
+| 16 | Penampang Lintang, Laju Reaksi, dan Luminositas | Belum diverifikasi | | | | |
+| 17 | Kinematika Relativistik dalam Tabrakan Partikel | Belum diverifikasi | | | | |
+| 18 | Akselerator Partikel dan Teknik Pembentukan Berkas | Belum diverifikasi | | | | |
+| 19 | Detektor Pelacak dan Rekonstruksi Lintasan Partikel | Belum diverifikasi | | | | |
+| 20 | Kalorimeter Partikel dan Pengukuran Energi | Belum diverifikasi | | | | |
+| 21 | Identifikasi Partikel dan Sistem Pemicu Eksperimen | Belum diverifikasi | | | | |
+| 22 | Fisika Tabrakan Elektron-Positron | Belum diverifikasi | | | | |
+| 23 | Fisika Tabrakan Hadron dan Proses Proton-Proton | Belum diverifikasi | | | | |
+| 24 | Jet Partikel dan Hadronisasi Quark-Gluon | Belum diverifikasi | | | | |
+| 25 | Hadron, Meson, Baryon, dan Spektroskopi Hadron | Belum diverifikasi | | | | |
+| 26 | Keadaan Eksotik: Tetraquark, Pentaquark, dan Glueball | Belum diverifikasi | | | | |
+| 27 | Fisika Flavor dan Peluruhan Hadron Berat | Belum diverifikasi | | | | |
+| 28 | Fisika Top Quark dan Pengukuran Sifatnya | Belum diverifikasi | | | | |
+| 29 | Boson Higgs: Produksi, Peluruhan, dan Pengukuran | Belum diverifikasi | | | | |
+| 30 | Pencarian Partikel di Luar Model Standar | Belum diverifikasi | | | | |
+| 31 | Materi Gelap dari Perspektif Fisika Partikel | Belum diverifikasi | | | | |
+| 32 | Neutrino Energi Tinggi dan Deteksi Astropartikel | Belum diverifikasi | | | | |
+| 33 | Sinar Kosmik dan Interaksi Partikel di Atmosfer | Belum diverifikasi | | | | |
+| 34 | Komputasi Monte Carlo untuk Simulasi Fisika Partikel | Belum diverifikasi | | | | |
+| 35 | Statistik Eksperimen dan Signifikansi Penemuan Partikel | Belum diverifikasi | | | | |
+| 36 | Reproduksibilitas, Kalibrasi, dan Analisis Data Eksperimen Partikel | Belum diverifikasi | | | | |
+
+### Fisika Plasma
+
+Sumber: [`Fisika Plasma.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Plasma.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Dasar Fisika Plasma dan Konsep Kuasinetralitas | Belum diverifikasi | | | | |
+| 02 | Lintasan Partikel Bermuatan dalam Medan Elektromagnetik | Belum diverifikasi | | | | |
+| 03 | Frekuensi Plasma, Panjang Debye, dan Skala Kolektif | Belum diverifikasi | | | | |
+| 04 | Model Fluida Plasma dan Persamaan Magnetohidrodinamika | Belum diverifikasi | | | | |
+| 05 | Deskripsi Kinetik Plasma dan Persamaan Vlasov | Belum diverifikasi | | | | |
+| 06 | Fungsi Distribusi Kecepatan dan Kesetimbangan Plasma | Belum diverifikasi | | | | |
+| 07 | Gelombang Plasma Elektrostatik dan Osilasi Langmuir | Belum diverifikasi | | | | |
+| 08 | Gelombang Elektromagnetik dalam Plasma Magnetisasi | Belum diverifikasi | | | | |
+| 09 | Gelombang Alfvén dan Dinamika Magnetohidrodinamika | Belum diverifikasi | | | | |
+| 10 | Ketidakstabilan Plasma dan Pertumbuhan Gangguan | Belum diverifikasi | | | | |
+| 11 | Gelombang Kejut dan Diskontinuitas dalam Plasma | Belum diverifikasi | | | | |
+| 12 | Rekoneksi Magnetik dan Pelepasan Energi Plasma | Belum diverifikasi | | | | |
+| 13 | Turbulensi Plasma dan Transport Anomali | Belum diverifikasi | | | | |
+| 14 | Difusi, Konduktivitas, dan Transport Partikel Plasma | Belum diverifikasi | | | | |
+| 15 | Selubung Plasma, Pre-sheath, dan Interaksi dengan Dinding | Belum diverifikasi | | | | |
+| 16 | Plasma Bersuhu Rendah dan Pelepasan Gas | Belum diverifikasi | | | | |
+| 17 | Pelepasan Korona, Glow Discharge, dan Arc Plasma | Belum diverifikasi | | | | |
+| 18 | Plasma Nontermal untuk Proses Permukaan Material | Belum diverifikasi | | | | |
+| 19 | Plasma Termal dan Pemrosesan Material Industri | Belum diverifikasi | | | | |
+| 20 | Plasma Debu dan Dinamika Partikel Bermuatan Makroskopik | Belum diverifikasi | | | | |
+| 21 | Plasma Magnetisasi dan Konfinemen Partikel | Belum diverifikasi | | | | |
+| 22 | Konfinemen Tokamak dan Kesetimbangan Plasma Toroidal | Belum diverifikasi | | | | |
+| 23 | Stellarator dan Konsep Konfinemen Magnetik Alternatif | Belum diverifikasi | | | | |
+| 24 | Plasma Inersial dan Kompresi Target Fusi | Belum diverifikasi | | | | |
+| 25 | Pemasokan Energi, Pemanasan, dan Arus pada Plasma Fusi | Belum diverifikasi | | | | |
+| 26 | Transport Energi dan Kehilangan Partikel dalam Reaktor Fusi | Belum diverifikasi | | | | |
+| 27 | Plasma Astrofisika pada Angin Bintang dan Medium Antarbintang | Belum diverifikasi | | | | |
+| 28 | Plasma Magnetosfer dan Interaksi Matahari-Bumi | Belum diverifikasi | | | | |
+| 29 | Plasma Ionosfer dan Fenomena Elektrodinamika Atmosfer Atas | Belum diverifikasi | | | | |
+| 30 | Plasma Relativistik dan Berkas Partikel Energi Tinggi | Belum diverifikasi | | | | |
+| 31 | Plasma Kuantum dan Efek Statistik pada Kerapatan Tinggi | Belum diverifikasi | | | | |
+| 32 | Diagnostik Plasma melalui Probe, Spektroskopi, dan Hamburan | Belum diverifikasi | | | | |
+| 33 | Interferometri dan Pengukuran Kerapatan Elektron Plasma | Belum diverifikasi | | | | |
+| 34 | Simulasi Partikel-dalam-Sel untuk Dinamika Plasma | Belum diverifikasi | | | | |
+| 35 | Metode Numerik Magnetohidrodinamika dan Model Kinetik | Belum diverifikasi | | | | |
+| 36 | Desain Eksperimen, Ketidakpastian, dan Validasi Model Plasma | Belum diverifikasi | | | | |
+
 </details>
