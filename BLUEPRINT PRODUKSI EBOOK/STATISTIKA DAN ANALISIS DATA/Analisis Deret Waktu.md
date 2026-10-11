@@ -1,2 +1,0 @@
-# Analisis Deret Waktu
-

@@ -1,2 +1,0 @@
-# Anatomi Manusia
-

@@ -1,2 +1,0 @@
-# Analisis Data dengan Python
-

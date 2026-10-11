@@ -1,2 +1,0 @@
-# Mikrobiologi Medis
-
