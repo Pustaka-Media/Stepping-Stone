@@ -2640,6 +2640,20 @@
 
 </details>
 
+<details>
+<summary>D. Ketaksamaan Lanjutan dan Optimisasi Parameter</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani ketaksamaan yang memuat parameter dan menentukan rentang parameter yang memenuhi. Cakupan: penyusunan fungsi bantu dengan parameter, penentuan syarat agar fungsi tetap bertanda pada interval, penentuan nilai batas parameter, dan pemeriksaan hasil pada kasus batas. Kedalaman: penyelesaian dilakukan dengan memisahkan peran parameter dan variabel agar rentang yang diperoleh dapat diuji pada dua nilai pembanding. Notasi: penulisan fungsi bantu beserta parameter dan penulisan rentang nilai parameter yang memenuhi. Asumsi dan batas: ketaksamaan elementer dengan fungsi halus; ketaksamaan lanjutan dan pembuktian formal ada di Buku 18. Kesalahan umum: menyelesaikan parameter setelah menetapkan variabel secara terbalik sehingga rentang yang diperoleh tidak memadai, dan mengabaikan titik ujung saat memeriksa tanda. Keterkaitan: melanjutkan subbab B dan C serta menyiapkan latihan terpadu pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Latihan Terpadu Nilai Ekstrem Global</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil nilai ekstrem global dan menyelesaikan rangkaian soal campuran. Cakupan: pemeriksaan melalui grafik, perbandingan nilai kandidat, pengujian numerik, dan rangkaian soal campuran optimisasi tertutup serta pembuktian ketaksamaan. Kedalaman: setiap hasil diperiksa dengan dua cara berbeda sebelum dinyatakan sahih. Notasi: penulisan tabel kandidat titik beserta nilai fungsi dan satuan bila relevan. Asumsi dan batas: fungsi elementer pada interval tertutup; verifikasi berskala besar dengan perangkat lunak ada di Buku 17. Kesalahan umum: memeriksa hanya titik kritis sehingga nilai ujung terlewat, dan menerima hasil tanpa membandingkan seluruh kandidat. Keterkaitan: menutup Bab 8 dan menyiapkan penerapan geometri pada Bab 9.
+
+</details>
+
 </details>
 
 <details>
@@ -2761,6 +2775,20 @@
 <summary>C. Kapan Benda Berhenti, Berbalik, dan Menempuh Jarak Terjauh</summary>
 
 **Brief:** Tujuan: pembaca dapat menentukan waktu berhenti, titik balik, dan jarak tempuh melalui analisis turunan. Cakupan: penyelesaian s′(t) sama dengan nol, penentuan selang gerak maju dan mundur, penghitungan jarak tempuh sebagai jumlah nilai mutlak perpindahan, dan pemeriksaan hasil secara numerik. Kedalaman: jarak tempuh dibedakan dari perpindahan melalui contoh yang memuat titik balik. Notasi: penulisan waktu berhenti, titik balik, perpindahan, dan jarak tempuh beserta satuannya. Asumsi dan batas: fungsi posisi yang mulus; gerak dengan tumbukan atau perubahan gaya mendadak ada di Buku 16. Kesalahan umum: menjumlahkan perpindahan tanpa memperhitungkan perubahan arah sehingga jarak tempuh salah, dan melupakan satuan waktu pada hasil. Keterkaitan: melanjutkan subbab B dan menyiapkan nilai ekstrem gerak pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Grafik Gerak: Membaca Sketsa Posisi, Kecepatan, dan Percepatan</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca dan menyusun sketsa grafik gerak serta menghubungkannya dengan turunan. Cakupan: hubungan kemiringan grafik posisi dengan kecepatan, kemiringan grafik kecepatan dengan percepatan, penandaan interval gerak dipercepat dan diperlambat, serta penyusunan sketsa dari informasi turunan. Kedalaman: pembacaan grafik dilatih bolak-balik yaitu dari grafik ke tafsir dan dari tafsir ke sketsa. Notasi: penulisan sumbu beserta satuan dan penandaan nilai khas seperti titik balik dan kemiringan nol. Asumsi dan batas: gerak satu dimensi dengan fungsi mulus; kinematika bidang dan grafik vektor ada di Buku 12. Kesalahan umum: menafsirkan grafik posisi yang naik sebagai gerak dipercepat tanpa memeriksa kecekungannya, dan melupakan satuan pada sumbu sehingga tafsir kemiringan salah. Keterkaitan: melanjutkan subbab C dan menyiapkan latihan terpadu pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Latihan Terpadu Gerak Lurus</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil analisis gerak dan menyelesaikan rangkaian soal campuran. Cakupan: pemeriksaan tanda dan satuan, pengujian nilai waktu khas, konsistensi antara grafik dan hasil hitung, serta rangkaian soal campuran gerak dengan lebih dari satu tahap. Kedalaman: setiap hasil diperiksa melalui dua representasi yaitu grafik dan perhitungan. Notasi: penulisan waktu berhenti, titik balik, jarak tempuh, dan penafsiran arah gerak beserta satuan. Asumsi dan batas: model gerak satu dimensi; gerak dengan gaya berubah dan dinamika lengkap ada di Buku 16. Kesalahan umum: menjumlahkan perpindahan tanpa memperhitungkan perubahan arah, dan melaporkan hasil tanpa satuan waktu. Keterkaitan: menutup Bab 11 dan menyiapkan laju terkait berganda pada Bab 12.
 
 </details>
 
