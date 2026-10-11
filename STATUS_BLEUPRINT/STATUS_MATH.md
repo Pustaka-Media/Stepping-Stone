@@ -2,7 +2,8 @@
 
 Dokumen ini memuat tabel status terpisah untuk setiap cabang yang tersedia sebagai file Markdown di `BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/`. Nama cabang dan judul buku diambil dari file blueprint aktual pada branch `main`.
 
-## Petunjuk pengisian
+<details>
+<summary>Petunjuk pengisian</summary>
 
 - Setiap cabang memiliki tabel sendiri dan hanya memuat judul yang ditemukan pada file blueprint sumbernya.
 - Nama file dan judul buku mengikuti sumber; jangan mengarang, mengganti, atau menyatukan entri.
@@ -11,7 +12,10 @@ Dokumen ini memuat tabel status terpisah untuk setiap cabang yang tersedia sebag
 - Isi tanggal verifikasi setelah pemeriksaan dilakukan. Tautan Google Docs boleh kosong jika naskah belum tersedia.
 - Tabel ini mencatat status katalog dan tidak dengan sendirinya menyatakan bahwa isi blueprint telah diaudit.
 
-## 1. Aljabar
+</details>
+
+<details>
+<summary>1. Aljabar</summary>
 
 Sumber: [`Aljabar.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Aljabar.md)
 
@@ -54,7 +58,10 @@ Sumber: [`Aljabar.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARE
 | 35 | Teori Representasi Lanjutan dan Aljabar Enveloping | Belum diverifikasi | | | | |
 | 36 | Teori Bilangan Aljabar dan Struktur Lapangan Bilangan | Belum diverifikasi | | | | |
 
-## 2. Aritmatika
+</details>
+
+<details>
+<summary>2. Aritmatika</summary>
 
 Sumber: [`Aritmatika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Aritmatika.md)
 
@@ -97,7 +104,10 @@ Sumber: [`Aritmatika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_
 | 35 | Membantu Siswa Memahami Aritmatika: Panduan Strategi Mengajar Konseptual | Belum diverifikasi | | | | |
 | 36 | Menerapkan Aritmatika pada Masalah Nyata: Model, Studi Kasus, dan Proyek | Belum diverifikasi | | | | |
 
-## 3. Calculus
+</details>
+
+<details>
+<summary>3. Calculus</summary>
 
 Sumber: [`Calculus.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Calculus.md)
 
@@ -140,7 +150,10 @@ Sumber: [`Calculus.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 | 35 | Analisis Real untuk Kalkulus | Belum diverifikasi | | | | |
 | 36 | Pemodelan Matematika dengan Kalkulus | Belum diverifikasi | | | | |
 
-## 4. Geometri
+</details>
+
+<details>
+<summary>4. Geometri</summary>
 
 Sumber: [`Geometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Geometri.md)
 
@@ -177,7 +190,10 @@ Sumber: [`Geometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 | 29 | Geometri Diskrit Lanjutan: Graf Geometris dan Struktur Kombinatorik | Belum diverifikasi | | | | |
 | 30 | Geometri Ruang-Waktu: Geometri untuk Relativitas dan Fisika | Belum diverifikasi | | | | |
 
-## 5. Logika Matematika
+</details>
+
+<details>
+<summary>5. Logika Matematika</summary>
 
 Sumber: [`Logika Matematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Logika%20Matematika.md)
 
@@ -220,7 +236,10 @@ Sumber: [`Logika Matematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN
 | 35 | Pengajaran dan Pembelajaran Logika: Miskonsepsi, Representasi, dan Penilaian | Belum diverifikasi | | | | |
 | 36 | Laboratorium Logika Matematika: Studi Kasus, Pembuktian, dan Pemodelan Formal | Belum diverifikasi | | | | |
 
-## 6. Matematika Diskrit
+</details>
+
+<details>
+<summary>6. Matematika Diskrit</summary>
 
 Sumber: [`Matematika Diskrit.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Matematika%20Diskrit.md)
 
@@ -263,7 +282,10 @@ Sumber: [`Matematika Diskrit.md`](https://github.com/pusakamediaid-dotcom/PANDUA
 | 35 | Pengajaran Matematika Diskrit: Visualisasi, Pembuktian, dan Penilaian | Belum diverifikasi | | | | |
 | 36 | Laboratorium Matematika Diskrit: Studi Kasus, Implementasi, dan Proyek | Belum diverifikasi | | | | |
 
-## 7. Matematika Keuangan
+</details>
+
+<details>
+<summary>7. Matematika Keuangan</summary>
 
 Sumber: [`Matematika Keuangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Matematika%20Keuangan.md)
 
@@ -306,7 +328,10 @@ Sumber: [`Matematika Keuangan.md`](https://github.com/pusakamediaid-dotcom/PANDU
 | 35 | Kesalahan Umum dalam Perhitungan Keuangan dan Validasi Model | Belum diverifikasi | | | | |
 | 36 | Laboratorium Matematika Keuangan: Studi Kasus dan Model Keputusan | Belum diverifikasi | | | | |
 
-## 8. Matematika Terapan
+</details>
+
+<details>
+<summary>8. Matematika Terapan</summary>
 
 Sumber: [`Matematika Terapan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Matematika%20Terapan.md)
 
@@ -349,7 +374,10 @@ Sumber: [`Matematika Terapan.md`](https://github.com/pusakamediaid-dotcom/PANDUA
 | 35 | Verifikasi, Kalibrasi, dan Analisis Sensitivitas Model Matematika | Belum diverifikasi | | | | |
 | 36 | Laboratorium Matematika Terapan: Proyek Lintas Disiplin dan Studi Kasus | Belum diverifikasi | | | | |
 
-## 9. Persamaan Diferensial
+</details>
+
+<details>
+<summary>9. Persamaan Diferensial</summary>
 
 Sumber: [`Persamaan Diferensial.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Persamaan%20Diferensial.md)
 
@@ -392,7 +420,10 @@ Sumber: [`Persamaan Diferensial.md`](https://github.com/pusakamediaid-dotcom/PAN
 | 35 | Identifikasi Parameter dan Estimasi Model Diferensial dari Data | Belum diverifikasi | | | | |
 | 36 | Inversi dan Masalah Terbalik pada Persamaan Diferensial: Identifiabilitas dan Regularisasi | Belum diverifikasi | | | | |
 
-## 10. Statistika & Probabilitas
+</details>
+
+<details>
+<summary>10. Statistika & Probabilitas</summary>
 
 Sumber: [`Statistika & Probabilitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Statistika%20%26%20Probabilitas.md)
 
@@ -435,7 +466,10 @@ Sumber: [`Statistika & Probabilitas.md`](https://github.com/pusakamediaid-dotcom
 | 35 | Statistik Spasial: Autokorelasi, Pola Titik, dan Ketergantungan Wilayah | Belum diverifikasi | | | | |
 | 36 | Reproduksibilitas Analisis Statistik: Asumsi, Pelaporan, dan Audit Hasil | Belum diverifikasi | | | | |
 
-## 11. Teori Bilangan
+</details>
+
+<details>
+<summary>11. Teori Bilangan</summary>
 
 Sumber: [`Teori Bilangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Teori%20Bilangan.md)
 
@@ -478,7 +512,10 @@ Sumber: [`Teori Bilangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KE
 | 35 | Aritmetika Modular dalam Kriptografi Kunci Publik | Belum diverifikasi | | | | |
 | 36 | Masalah Terbuka Teori Bilangan: Konjektur, Bukti, dan Batas Pengetahuan | Belum diverifikasi | | | | |
 
-## 12. Topologi
+</details>
+
+<details>
+<summary>12. Topologi</summary>
 
 Sumber: [`Topologi.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Topologi.md)
 
@@ -521,7 +558,10 @@ Sumber: [`Topologi.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 | 35 | Homologi Persisten: Filtrasi, Barcode, dan Analisis Bentuk Data | Belum diverifikasi | | | | |
 | 36 | Topologi dalam Analisis dan Geometri: Teorema, Contoh, dan Strategi Pembuktian | Belum diverifikasi | | | | |
 
-## 13. Trigonometri
+</details>
+
+<details>
+<summary>13. Trigonometri</summary>
 
 Sumber: [`Trigonometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Trigonometri.md)
 
@@ -564,6 +604,11 @@ Sumber: [`Trigonometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJ
 | 35 | Trigonometri Diskret: Akar Kesatuan dan Struktur Periodik | Belum diverifikasi | | | | |
 | 36 | Pemodelan Trigonometri Terapan: Kalibrasi, Validasi, dan Analisis Ketidakpastian | Belum diverifikasi | | | | |
 
-## Ringkasan
+</details>
+
+<details>
+<summary>Ringkasan</summary>
 
 Jumlah cabang berdasarkan file yang ditemukan: **13**. Jumlah judul dicatat sesuai hasil ekstraksi dari masing-masing blueprint; seluruh status awal tetap **Belum diverifikasi** hingga diperiksa.
+
+</details>
