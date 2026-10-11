@@ -3798,3 +3798,714 @@
 </details>
 
 </details>
+<details>
+<summary><strong>Buku 6: Faktor Daya, Perbaikan Faktor Daya, dan Efisiensi Penyaluran</strong></summary>
+
+**Fokus:** Dampak faktor daya rendah pada penyaluran energi, prinsip dan perhitungan koreksi kapasitor paralel, pemilihan target dan titik pemasangan, risiko resonansi dan harmonisa pada kapasitor koreksi, koreksi bertahap dan otomatis, evaluasi ekonomi sederhana, keselamatan pelepasan muatan, serta gambaran standar dan regulasi.
+
+**Posisi dalam seri:** Buku keenam dari dua belas dan buku aplikasi pertama yang memakai bahasa daya Buku 5 pada masalah nyata efisiensi distribusi; motivasinya muncul kembali pada reaktor detuned Buku 11 dan penerapan tiga fasanya pada Buku 10.
+
+**Prasyarat:** Buku 5 seluruhnya khususnya daya reaktif dan tandanya Bab 4, segitiga daya Bab 6, faktor daya Bab 7, dan beban gabungan Bab 13; reaktansi kapasitif Buku 3 Bab 4; jatuh tegangan pembagi fasorial Buku 3 Bab 10 subbab E.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 10 jalur inti prinsip, perhitungan, dan penerapan; Bab 11 sampai Bab 13 pengayaan penting tentang risiko, ekonomi, dan keselamatan yang wajib dibaca perencana; Bab 14 gambaran regulasi yang menuntut penelusuran mandiri; Bab 15 studi kasus industri berangka.
+
+**Capaian pembelajaran:** Pembaca mampu menjelaskan dampak faktor daya rendah terhadap arus, rugi, dan kapasitas; menghitung daya reaktif kompensasi dan kapasitansi bank; memilih target dan titik pemasangan yang ekonomis; memeriksa risiko resonansi dan arus lebih harmonisa pada kapasitor; merancang konsep bank bertahap dengan pengendalinya; melakukan evaluasi ekonomi waktu balik modal sederhana; serta menerapkan prosedur keselamatan minimum pekerjaan kapasitor.
+
+**Batas cakupan:** Aliran daya sistem besar dan stabilitas milik berkas Sistem Tenaga Listrik; tarif listrik komersial rinci di luar cakupan seri; standar dan regulasi disebut sebagai gambaran dengan penandaan perlu verifikasi; resonansi di buku ini khusus risiko pada kapasitor koreksi karena teori resonansinya milik Buku 7; harmonisa di buku ini khusus dampaknya pada kapasitor karena analisis lengkapnya milik Buku 11; prosedur keselamatan rinci milik berkas Keselamatan Kerja Kelistrikan; kompensator statis dan filter aktif milik berkas Elektronika Daya; perhitungan bank tiga fasa penuh milik Buku 10.
+
+<details>
+<summary><strong>Bab 1: Dampak Faktor Daya Rendah bagi Sistem Distribusi</strong></summary>
+
+**Fokus bab:** Menunjukkan dengan angka mengapa faktor daya rendah merugikan dari sisi pembangkit sampai titik beban.
+
+**Capaian bab:** Pembaca mampu menjelaskan rantai dampak arus reaktif terhadap beban ganda infrastruktur, rugi tegangan, dan kapasitas, didukung contoh perbandingan angka.
+
+**Batas bab:** Dampak kualitatif dan kuantitatif dasar; hubungan kapasitas rinci Bab 2 dan rugi rinci Bab 3.
+
+<details>
+<summary>A. Definisi Operasional Faktor Daya Rendah pada Beban Industri</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai definisi operasional faktor daya rendah sebagai titik tolak kuantitatif buku ini. Cakupan: definisi cos φ rendah sebagai keadaan P jauh lebih kecil daripada S sehingga arus yang mengalir melebihi kebutuhan kerja berguna, angka acuan pedagogis bahwa cos φ di bawah sekitar 0,8 tertinggal lazim disebut rendah untuk beban industri dengan catatan batas resmi bergantung regulasi setempat yang perlu verifikasi, penyebab umum yaitu dominasi motor induksi dan transformator yang terbebani sebagian, contoh mengenali ciri beban berfaktor daya rendah dari pelat nama dan pengukuran, dan latihan mengklasifikasikan lima beban sebagai rendah atau wajar. Kedalaman: lima latihan klasifikasi dengan alasan per beban. Notasi: cos φ dua desimal; istilah tertinggal selalu menyertai angka; ambang 0,8 dinyatakan sebagai angka pedagogis bukan ketentuan. Asumsi dan batas: klasifikasi dari pelat nama mengandaikan beban bekerja dekat kondisi ternama; beban ringan membuat faktor daya lebih rendah lagi yang menjadi catatan Bab 3 Buku 5. Kesalahan umum: menyebut faktor daya rendah sebagai pemborosan energi pada kWh meter rumah padahal yang boros adalah kapasitas dan rugi jaringan. Keterkaitan: memakai definisi faktor daya Buku 5 Bab 7; rantai dampaknya menjadi subbab B sampai E dan motivasi koreksi Bab 4 buku ini.
+
+</details>
+
+<details>
+<summary>B. Mengapa Beban Induktif Menarik Arus Lebih Besar pada Daya Sama</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan dan menafsirkan hubungan I = P/(V cos φ) sebagai akar seluruh masalah faktor daya. Cakupan: penurunan hubungan dari P = VI cos φ bahwa untuk P dan V tetap arus berbanding terbalik dengan cos φ, contoh numerik beban 10 kW pada 220 volt yang menarik 59,1 ampere pada cos φ 0,77 terhadap 45,5 ampere pada cos φ 1, tafsiran bahwa tambahan arus adalah arus reaktif yang tidak menghasilkan kerja di beban tetapi tetap memanaskan seluruh rantai penyaluran, penjelasan bahwa arus besar ini yang memaksa semua peralatan hilir dan hulu berukuran lebih besar, dan latihan menghitung arus tiga beban pada dua faktor daya. Kedalaman: satu contoh perbandingan penuh dan tiga latihan arus. Notasi: P watt atau kW konsisten; V volt; I ampere efektif; cos φ dua desimal; selisih arus dinyatakan ampere dan persen. Asumsi dan batas: contoh satu fasa 220 volt; rumus tiga fasa dengan faktor √3 menjadi Buku 10 Bab 5 dan pola penalarannya sama. Kesalahan umum: mengira arus reaktif tidak nyata karena tidak tercatat di kWh meter padahal arus itu nyata mengalir dan memanaskan penghantar. Keterkaitan: memakai Buku 5 Bab 2 subbab C dan Bab 7; hubungan ini menjadi alat hitung utama Bab 2 subbab D dan seluruh perhitungan koreksi Bab 4 sampai Bab 7.
+
+</details>
+
+<details>
+<summary>C. Beban Ganda pada Pembangkit, Jaringan, dan Transformator</summary>
+
+**Brief:** Tujuan: pembaca dapat merunut dampak arus reaktif ke setiap mata rantai sistem penyaluran. Cakupan: penelusuran berurutan bahwa arus yang sama mengalir melalui penghantar layanan, transformator distribusi, penyulang, dan belitan generator sehingga setiap mata rantai wajib berkapasitas arus total bukan hanya arus berguna, konsep pembebanan peralatan oleh S bukan P sesuai Buku 5 Bab 5 subbab C, contoh kapasitas transformator 100 kVA yang pada cos φ 0,7 hanya menyalurkan 70 kW berguna, akibat investasi infrastruktur membengkak untuk mengangkut daya yang tidak dipakai bekerja, dan latihan menghitung kapasitas terpakai dan terbuang tiga transformator. Kedalaman: tiga latihan kapasitas dengan penelusuran rantai dampak satu paragraf per mata rantai. Notasi: S kVA sebagai kapasitas; P kW berguna; selisih dinyatakan kVA dan persen; mata rantai dinomori dari beban ke sumber. Asumsi dan batas: penelusuran berhenti pada konsep kapasitas; perhitungan aliran daya dan susut teknis sistem utilitas milik berkas Sistem Tenaga Listrik. Kesalahan umum: menganggap masalah faktor daya berhenti di meter pelanggan padahal bebannya dipikul seluruh rantai. Keterkaitan: memakai Buku 5 Bab 5 subbab C dan D; pembebasan kapasitas setelah koreksi dihitung Bab 2 subbab E dan menjadi argumen ekonomi Bab 12.
+
+</details>
+
+<details>
+<summary>D. Rugi Tegangan Saluran yang Membesar akibat Arus Reaktif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan menafsirkan pembesaran jatuh tegangan akibat komponen arus reaktif. Cakupan: hubungan jatuh tegangan saluran yang kira-kira sebanding dengan R I cos φ + X I sin φ sebagai bentuk praktis satu fasa yang dinyatakan dengan penjelasan tiap suku, peran arus reaktif melalui suku X I sin φ yang pada saluran berreaktansi justru dominan, contoh menghitung jatuh tegangan untuk beban 10 kW cos φ 0,7 terhadap cos φ 0,95 pada saluran R = 0,4 ohm dan X = 0,6 ohm, akibat tegangan layanan turun di bawah batas dan peralatan bekerja tidak optimal, dan latihan menghitung jatuh tegangan tiga kasus. Kedalaman: satu contoh perbandingan penuh dan tiga latihan. Notasi: R dan X saluran ohm; I ampere dari subbab B; jatuh tegangan volt dan persen terhadap 220; bentuk hampiran dinyatakan sebagai hampiran yang sah untuk jatuh tegangan kecil. Asumsi dan batas: hampiran mengandaikan sudut jatuh tegangan kecil; perhitungan jatuh tegangan eksak memakai fasor penuh pola Buku 3 Bab 10 subbab E; batas persen jatuh tegangan yang diizinkan perlu verifikasi standar setempat. Kesalahan umum: menghitung jatuh tegangan hanya dari R I padahal pada saluran udara X sering lebih besar daripada R. Keterkaitan: memakai jatuh tegangan Buku 3 Bab 10 subbab E dan arus subbab B; perbaikan tegangan setelah koreksi menjadi salah satu manfaat pada Bab 12 dan studi kasus Bab 15.
+
+</details>
+
+<details>
+<summary>E. Contoh Angka Perbandingan Arus pada Dua Faktor Daya Berbeda</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan satu contoh angka utuh yang merangkum seluruh dampak bab ini. Cakupan: kasus beban industri kecil 22 kW pada 220 volt satu fasa dengan cos φ awal 0,7 tertinggal; perhitungan arus 142,9 ampere; perhitungan arus pada cos φ tujuan 0,95 yaitu 105,3 ampere; penurunan arus 26 persen; perhitungan rugi saluran R = 0,3 ohm sebelum dan sesudah yaitu sekitar 6,1 kW melawan 3,3 kW; perhitungan kapasitas transformator yang terpakai sebelum dan sesudah; dan simpulan satu paragraf yang menautkan semua angka ke dampak subbab B sampai D. Kedalaman: satu kasus penuh enam langkah dengan satuan tiap angka. Notasi: P kW dan watt konsisten; arus ampere efektif; rugi watt dan kW; kapasitas kVA; penurunan dinyatakan persen. Asumsi dan batas: beban 22 kW pada satu fasa 220 volt adalah kasus pedagogis yang arusnya besar; industri nyata memakai tiga fasa dan perhitungan identiknya per fasa menjadi Buku 10; angka rugi memakai R contoh. Kesalahan umum: membandingkan arus tanpa menyebut P tetap sehingga perbandingan kehilangan maknanya. Keterkaitan: merangkum Bab 1; angka kasus ini dilanjutkan ke perhitungan kapasitor Bab 5, evaluasi rugi Bab 3, dan ekonomi Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Hubungan Faktor Daya, Arus Saluran, dan Kapasitas Terpasang</strong></summary>
+
+**Fokus bab:** Mengkuantifikasi hubungan faktor daya dengan arus saluran dan kapasitas infrastruktur serta manfaat pembebasan kapasitas.
+
+**Capaian bab:** Pembaca mampu memakai I = P/(V cos φ), menghitung kapasitas VA yang terpakai daya reaktif, dan menghitung kapasitas terbebas setelah koreksi.
+
+**Batas bab:** Hubungan kuantitatif satu fasa; versi tiga fasa milik Buku 10; aliran daya sistem milik berkas Sistem Tenaga Listrik.
+
+<details>
+<summary>A. Arus Saluran Berbanding Terbalik dengan Faktor Daya pada P Tetap</summary>
+
+**Brief:** Tujuan: pembaca dapat menguasai hubungan perbandingan terbalik arus terhadap faktor daya sebagai alat taksir cepat. Cakupan: pernyataan hubungan I ∝ 1/cos φ pada P dan V tetap dari penurunan Bab 1 subbab B, tabel dilarang sehingga disajikan senarai nilai cos φ 1; 0,95; 0,85; 0,7; 0,6 dengan faktor pembesaran arusnya masing-masing 1; 1,05; 1,18; 1,43; 1,67, pemakaian senarai sebagai alat taksir tanpa kalkulator, contoh menaksir arus beban 10 kW pada cos φ 0,7 melalui pembesaran 1,43 kali arus pada cos φ 1, dan latihan menaksir dan menghitung eksak empat kasus untuk membandingkan. Kedalaman: empat latihan taksiran dengan konfirmasi perhitungan eksak. Notasi: faktor pembesaran 1/cos φ tak bersatuan dua desimal; arus ampere; P dan V tetap dinyatakan sebagai syarat. Asumsi dan batas: senarai faktor berlaku selama P dan V tetap; perubahan tegangan layanan ikut mengubah arus dan di luar taksiran ini. Kesalahan umum: memakai faktor pembesaran untuk membandingkan dua beban berbeda P. Keterkaitan: memakai Bab 1 subbab B; faktor pembesaran ini dipakai cepat pada Bab 3 subbab B untuk rugi dan Bab 12 untuk penghematan.
+
+</details>
+
+<details>
+<summary>B. Kapasitas VA Transformator yang Terpakai oleh Daya Reaktif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung bagian kapasitas transformator yang habis mengangkut daya reaktif. Cakupan: konsep bahwa S transformator terbagi menjadi P berguna dan Q yang hanya bolak-balik sesuai segitiga daya Buku 5 Bab 6, perhitungan kapasitas terpakai oleh Q sebagai selisih S dan P atau langsung dari Q, contoh transformator 100 kVA melayani beban cos φ 0,7 yaitu P = 70 kW dan Q = 71,4 kvar sehingga lebih dari separuh kapasitasnya sibuk mengangkut reaktif, tafsiran bahwa koreksi ke 0,95 menurunkan Q menjadi sekitar 23 kvar dan membebaskan kapasitas, dan latihan menghitung pembagian kapasitas tiga transformator berbeda cos φ beban. Kedalaman: tiga latihan pembagian kapasitas dengan tafsiran satu kalimat per kasus. Notasi: S kVA; P kW; Q kvar bertanda positif untuk tertinggal; pembagian dinyatakan persen kapasitas. Asumsi dan batas: transformator ideal tanpa rugi; pembebanan nyata dibatasi juga oleh suhu dan rugi yang menjadi Buku 9 dan berkas Transformator. Kesalahan umum: menjumlahkan P beban baru ke kapasitas kVA tersisa tanpa menghitung cos φ gabungannya. Keterkaitan: memakai Buku 5 Bab 5 subbab C dan Bab 6; kapasitas terbebasa dihitung subbab C dan E; pembebanan transformator nyata menjadi Buku 9.
+
+</details>
+
+<details>
+<summary>C. Penurunan Jumlah Beban Baru yang Dapat Dilayani</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung berapa beban tambahan yang gagal dilayani akibat kapasitas termakan daya reaktif. Cakupan: konsep bahwa kapasitas arus yang tersisa menentukan beban baru yang dapat disambung, contoh kuantitatif transformator 100 kVA yang sudah melayani 70 kW pada cos φ 0,7 lalu dihitung sisa kapasitas arusnya, perhitungan beban baru maksimum yang dapat masuk sebelum koreksi dan sesudah koreksi ke 0,95 dengan P beban lama tetap, selisihnya sebagai kapasitas terbebas dalam kW layanan baru, dan latihan menghitung kapasitas layanan baru tiga kasus. Kedalaman: satu contoh sebelum-sesudah penuh dan tiga latihan mandiri. Notasi: kapasitas dalam kVA dan padanan kW pada cos φ beban baru yang dinyatakan; arus ampere sebagai besaran pembatas fisik; selisih dinyatakan kW dan persen. Asumsi dan batas: beban baru diasumsikan bercos φ sama dengan beban lama kecuali dinyatakan; perhitungan arus tiga fasa milik Buku 10. Kesalahan umum: menolak permohonan penyambungan beban baru padahal koreksi faktor daya dapat membebaskan kapasitas tanpa membeli transformator baru. Keterkaitan: memakai subbab A dan B; kapasitas terbebasa ini menjadi komponen manfaat ekonomi Bab 12 dan studi kasus Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>D. Hubungan Kuantitatif I = P/(V cos φ) dan Pemakaiannya</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai rumus arus sebagai alat kerja harian perhitungan faktor daya dalam tiga arah. Cakupan: susunan pertama menghitung arus dari P, V, dan cos φ, susunan kedua menghitung cos φ dari P, V, dan I hasil pengukuran, susunan ketiga menghitung P dari V, I, dan cos φ, contoh tiap susunan pada kasus beban 22 kW Bab 1 subbab E, penegasan bahwa susunan kedua adalah cara lapangan menentukan faktor daya dari data meter, dan latihan menyelesaikan enam soal tiga susunan. Kedalaman: enam latihan lintas susunan dengan kunci. Notasi: P watt; V volt; I ampere; cos φ tiga desimal pada hasil ukur; satuan konsisten per susunan. Asumsi dan batas: rumus satu fasa sinusoidal; tiga fasa memakai √3 V_L I_L yang menjadi Buku 10 Bab 5 dan pola pemakaiannya sama. Kesalahan umum: memakai susunan kedua pada data alat yang mengukur S langsung lalu melaporkan cos φ = P/S tanpa memeriksa satuannya kW terhadap kVA. Keterkaitan: memakai Bab 1 subbab B dan Buku 5 Bab 7 subbab E; susunan kedua menjadi alat ukur cos φ lapangan pada Bab 7 subbab A dan Buku 12 Bab 6.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Kapasitas Terbebas setelah Perbaikan dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan kapasitas terbebas lengkap sebagai bahan keputusan investasi. Cakupan: kasus pabrik kecil dengan transformator 160 kVA melayani beban 100 kW pada cos φ 0,72 tertinggal; perhitungan S terpakai sekitar 139 kVA dan sisa kapasitas sekitar 21 kVA; rencana penambahan mesin 30 kW yang tidak muat; perhitungan koreksi ke 0,95 yang menurunkan Q dari sekitar 105 kvar ke sekitar 33 kvar sehingga S terpakai turun ke sekitar 105 kVA; kapasitas terbebas sekitar 55 kVA yang kini memuat mesin baru; dan simpulan bahwa koreksi menunda investasi transformator baru. Kedalaman: satu kasus penuh enam langkah dengan perbandingan sebelum-sesudah. Notasi: S dan Q dalam kVA dan kvar; P kW; kapasitas terbebas dinyatakan kVA dan padanan kW layanan; angka dibulatkan wajar dua desimal. Asumsi dan batas: beban baru diasumsikan bercos φ 0,85 dan diperhitungkan dalam kapasitas; perhitungan rinci pembebanan transformator termasuk suhu milik Buku 9 dan praktik perlu verifikasi panduan pembebanan pabrikan. Kesalahan umum: menghitung kapasitas terbebas dari selisih cos φ langsung tanpa melalui S dan Q. Keterkaitan: memakai subbab B dan C serta segitiga Buku 5 Bab 6; angka koreksi ini dihitung kapasitornya pada Bab 5 dan dievaluasi ekonominya Bab 12 dan Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Rugi I²R pada Penghantar akibat Arus Reaktif</strong></summary>
+
+**Fokus bab:** Mengkuantifikasi rugi tembaga yang ditimbulkan arus reaktif dan penghematannya setelah koreksi.
+
+**Capaian bab:** Pembaca mampu menghitung rugi sebelum dan sesudah koreksi, menyatakan indikator persen rugi, dan menghitung penghematan energi.
+
+**Batas bab:** Rugi I²R penghantar; rugi inti transformator dan rugi korona di luar cakupan; susut sistem utilitas milik berkas Sistem Tenaga Listrik.
+
+<details>
+<summary>A. Mekanisme Rugi Tembaga pada Penghantar Saluran</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mekanisme fisis rugi tembaga dan mengapa arus reaktif ikut membayarnya. Cakupan: penjelasan bahwa setiap arus yang mengalir pada resistansi penghantar menghasilkan panas I²R tanpa membedakan asal fasanya, penegasan bahwa penghantar tidak tahu mana arus berguna dan mana arus reaktif sehingga keduanya menyumbang rugi, identifikasi lokasi rugi yaitu penghantar layanan, belitan transformator, dan penyulang, contoh menghitung rugi pada satu segmen penghantar berarus campuran, dan latihan menghitung rugi tiga segmen berbeda arus dan resistansi. Kedalaman: tiga latihan perhitungan rugi dengan penjelasan mekanisme dua paragraf. Notasi: R ohm per segmen; I ampere efektif total; rugi watt dan kW; lokasi rugi dinomori dari beban ke sumber. Asumsi dan batas: R dianggap konstan terhadap suhu untuk latihan; kenaikan R tembaga dengan suhu disinggung sebagai koreksi kecil yang rinciannya milik lembar data dan Buku 3 Bab 14. Kesalahan umum: menghitung rugi hanya dari arus aktif P/V padahal yang mengalir adalah arus total. Keterkaitan: memakai arus Bab 1 subbab B dan hukum pemanasan Buku 1 Bab 13; pertumbuhan kuadratnya subbab B dan perbandingan sebelum-sesudah subbab C.
+
+</details>
+
+<details>
+<summary>B. Rugi yang Tumbuh dengan Kuadrat Arus dan Konsekuensinya</summary>
+
+**Brief:** Tujuan: pembaca dapat memanfaatkan sifat kuadratik rugi untuk menaksir dampak perubahan faktor daya secara cepat. Cakupan: pernyataan bahwa rugi berbanding kuadrat arus sehingga membandingkan dua keadaan cukup dengan kuadrat perbandingan arusnya, pemakaian faktor pembesaran 1/cos φ dari Bab 2 subbab A sehingga rugi membesar sebanding 1/cos²φ, contoh taksiran cepat bahwa penurunan cos φ dari 0,95 ke 0,7 memperbesar rugi penghantar sekitar 1,85 kali, konsekuensi bahwa perbaikan kecil cos φ di daerah tinggi memberi penghematan rugi yang tidak proporsional besarnya, dan latihan menaksir rasio rugi empat perubahan faktor daya. Kedalaman: empat latihan taksiran rasio dengan satu konfirmasi perhitungan eksak. Notasi: rasio rugi tak bersatuan; 1/cos²φ dinyatakan sebagai faktor kuadrat; persen kenaikan rugi dilaporkan. Asumsi dan batas: taksiran mengandaikan P, V, dan R tetap; perubahan beban aktif menuntut perhitungan ulang penuh. Kesalahan umum: menaksir penghematan linier terhadap kenaikan cos φ padahal hubungannya kuadratik terbalik. Keterkaitan: memakai Bab 2 subbab A dan Bab 3 subbab A; taksiran kuadrat ini menjadi alat argumen ekonomi Bab 12 dan pemeriksaan cepat Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>C. Menghitung Rugi sebelum dan sesudah Perbaikan Faktor Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung pasangan rugi sebelum dan sesudah koreksi beserta selisih penghematannya. Cakupan: prosedur menghitung arus awal dari P dan cos φ awal, arus akhir dari cos φ tujuan, rugi awal dan akhir melalui I²R pada resistansi rantai yang dinyatakan, selisih sebagai penghematan daya dalam watt dan energi dalam kWh per periode, contoh kasus Bab 1 subbab E dengan R = 0,3 ohm yang rugi awalnya sekitar 6,1 kW turun ke sekitar 3,3 kW sehingga hemat sekitar 2,8 kW, dan latihan menghitung pasangan rugi tiga kasus. Kedalaman: satu contoh penuh dan tiga latihan mandiri. Notasi: rugi watt dan kW; penghematan dinyatakan kW dan persen terhadap rugi awal; R rantai dinyatakan titik batasnya dari mana ke mana. Asumsi dan batas: penghematan dihitung pada P beban tetap; bila koreksi disertai perubahan beban, perhitungan wajib diulang per keadaan. Kesalahan umum: mengklaim seluruh rugi awal hilang padahal koreksi ke 0,95 pun masih menyisakan arus dan rugi. Keterkaitan: memakai subbab A dan B serta arus Bab 2 subbab D; penghematan kW ini menjadi energi kWh pada subbab penghematan Bab 12 subbab B.
+
+</details>
+
+<details>
+<summary>D. Persentase Rugi terhadap Daya Terkirim sebagai Indikator</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai indikator persen rugi untuk menilai kesehatan penyaluran dan membandingkan kasus. Cakupan: definisi indikator sebagai rugi dibagi daya terkirim kali seratus persen, contoh menghitung indikator untuk kasus subbab C yaitu sekitar 27,7 persen sebelum koreksi terhadap 15 persen sesudah yang keduanya tinggi karena R contoh besar, angka pembanding bahwa distribusi nyata yang sehat beroperasi pada persen rugi jauh lebih kecil dan angka pastinya bervariasi per sistem yang perlu verifikasi data utilitas setempat, pemakaian indikator untuk membandingkan beberapa penyulang atau periode, dan latihan menghitung indikator empat kasus. Kedalaman: empat latihan indikator dengan satu pembahasan pembanding. Notasi: persen rugi dua desimal; daya terkirim adalah P beban ditambah rugi atau P di pangkal yang dinyatakan pilihannya; perbandingan antar kasus memakai definisi yang sama. Asumsi dan batas: angka contoh sengaja besar agar efek terlihat; kesimpulan untuk sistem nyata menuntut data R dan beban sebenarnya. Kesalahan umum: membandingkan indikator antar sistem dengan definisi pembilang atau penyebut berbeda. Keterkaitan: memakai subbab C; indikator ini menjadi metrik laporan pada Bab 12 dan Bab 15 serta metrik susut pada berkas Sistem Tenaga Listrik.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Penghematan Rugi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan penghematan rugi lengkap sampai nilai energi dan uang tahunan. Cakupan: kasus pabrik Bab 2 subbab E dengan beban 100 kW cos φ 0,72 dikoreksi ke 0,95; arus sebelum sekitar 630 ampere dan sesudah sekitar 476 ampere pada 220 volt satu fasa ekuivalen per fasa; resistansi rantai layanan 0,05 ohm; rugi sebelum sekitar 19,8 kW dan sesudah sekitar 11,3 kW; penghematan 8,5 kW; energi tahunan dengan 6000 jam operasi sekitar 51.000 kWh; nilai uang dengan tarif contoh rupiah per kWh yang perlu verifikasi; dan simpulan kelayakan sebagai pintu evaluasi Bab 12. Kedalaman: satu kasus penuh tujuh langkah dengan satuan tiap angka. Notasi: arus ampere; rugi dan hemat kW; energi kWh; jam operasi per tahun; tarif rupiah contoh ditandai. Asumsi dan batas: resistansi 0,05 ohm adalah angka contoh untuk layanan besar satu fasa ekuivalen; sistem tiga fasa nyata dihitung per fasa dengan pola sama dan totalnya menjadi Buku 10; jam operasi dianggap seragam. Kesalahan umum: mengalikan penghematan kW dengan 8760 jam padahal jam operasi beban lebih kecil. Keterkaitan: merangkum Bab 1 sampai Bab 3; angka penghematan ini menjadi masukan waktu balik modal Bab 12 subbab D dan studi kasus Bab 15 subbab D dan E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Prinsip Kerja Koreksi Kapasitor Paralel</strong></summary>
+
+**Fokus bab:** Menetapkan prinsip kompensasi daya reaktif oleh kapasitor paralel beserta efeknya pada arus dan segitiga daya.
+
+**Capaian bab:** Pembaca mampu menjelaskan prinsip kompensasi Q, menggambarkan skema pemasangan, dan menunjukkan efek koreksi pada arus saluran.
+
+**Batas bab:** Prinsip dan gambaran skema; perhitungan kapasitansi milik Bab 5; titik pemasangan rinci milik Bab 6.
+
+<details>
+<summary>A. Kapasitor sebagai Sumber Daya Reaktif Lokal bagi Beban Induktif</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan prinsip kompensasi dari sudut pandang pertukaran energi lokal. Cakupan: pengulangan singkat bahwa beban induktif meminjam energi medan dari jaringan tiap setengah periode sesuai Buku 5 Bab 9 dan kapasitor justru menyimpan energi saat tegangan memuncak sesuai Buku 5 Bab 10, kunci prinsip bahwa siklus energi keduanya berselisih seperempat periode sehingga energi yang dibutuhkan induktor dapat dipasok kapasitor di sebelahnya, gambaran bahwa jaringan di hulu hanya perlu memasok selisihnya, istilah kompensasi reaktif atau penyediaan Q lokal yang didefinisikan pada kemunculan pertama, dan latihan menjelaskan prinsip dalam tiga kalimat untuk dua konfigurasi berbeda. Kedalaman: dua latihan penjelasan singkat dengan satu gambaran urutan siklus energi. Notasi: Q_L var positif dan Q_C var negatif sesuai konvensi Buku 5 Bab 4 subbab C; selisih Q netto sebagai yang ditarik dari jaringan. Asumsi dan batas: gambaran mengandaikan kapasitor terpasang dekat beban induktif; pemasangan jauh mengurangi manfaat lokalnya yang menjadi pertimbangan Bab 6 subbab A. Kesalahan umum: membayangkan kapasitor menghasilkan energi baru padahal ia hanya mempertukarkan energi medan secara lokal. Keterkaitan: memakai Buku 5 Bab 9 subbab C dan Bab 10 subbab D; kompensasi aljabarnya subbab B dan ukuran kapasitornya Bab 5.
+
+</details>
+
+<details>
+<summary>B. Kompensasi Q Beban oleh Q Kapasitor secara Aljabar</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung kompensasi sebagai penjumlahan aljabar daya reaktif bertanda. Cakupan: penulisan Q_netto = Q_L + Q_C dengan Q_C negatif sehingga kompensasi adalah pengurangan besar, contoh beban Q_L = 105 kvar dikompensasi kapasitor Q_C = −72 kvar sehingga Q_netto = 33 kvar, perhitungan cos φ baru dari P dan Q_netto melalui segitiga daya Buku 5 Bab 6, penegasan bahwa P beban tidak berubah oleh kapasitor ideal sehingga perbaikan cos φ seluruhnya dari sisi Q, dan latihan menghitung Q_netto dan cos φ baru empat kasus kompensasi. Kedalaman: empat latihan dengan perhitungan cos φ hasil per kasus. Notasi: Q kvar bertanda; P kW tetap; cos φ hasil tiga desimal dengan sifat tertinggal atau mendahului bila Q_netto negatif. Asumsi dan batas: kapasitor ideal tanpa rugi; kasus Q_netto negatif berarti koreksi berlebih yang risikonya menjadi Bab 8. Kesalahan umum: mengurangi besar Q tanpa tanda lalu melaporkan cos φ baru tanpa sifat. Keterkaitan: memakai tanda Q Buku 5 Bab 4 subbab C dan segitiga Bab 6; perhitungan target Q_C dari cos φ tujuan menjadi Bab 5 subbab A dan Bab 7 subbab B.
+
+</details>
+
+<details>
+<summary>C. Skema Pemasangan Kapasitor Paralel terhadap Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan secara verbal skema pemasangan kapasitor paralel beserta titik sambungnya. Cakupan: deskripsi skema dasar yaitu bank kapasitor disambung paralel dengan beban di sisi yang sama terhadap titik pengukuran, posisi pengaman dan sakelar bank di antara titik sambung dan kapasitor, posisi titik pengukuran energi yang tetap di hulu sehingga melihat hasil kompensasi, variasi penempatan di terminal beban langsung, di panel kelompok, atau terpusat di panel utama sebagai pratinjau pilihan Bab 6, deskripsi memakai kalimat karena gambar kerja menjadi Buku 12 dan praktik instalasi, dan latihan menyusun deskripsi skema untuk dua variasi penempatan. Kedalaman: dua latihan deskripsi skema dengan penyebutan urutan komponen dari sumber ke kapasitor. Notasi: komponen dinamai konsisten yaitu pengaman, sakelar atau kontaktor, bank kapasitor, dan resistansi pelepasan muatan yang terakhir disebut sebagai pratinjau Bab 13; titik pengukuran dinyatakan relatif terhadap bank. Asumsi dan batas: skema konseptual satu fasa; skema tiga fasa dengan bank delta atau bintang menjadi Buku 10 dan praktik instalasi. Kesalahan umum: menempatkan titik pengukuran di hilir bank sehingga energi kapasitor ikut terukur sebagai beban. Keterkaitan: memakai prinsip subbab A dan B; pilihan titik pemasangan rinci Bab 6 subbab A dan perlengkapan penyertanya Bab 6 subbab C serta Bab 13.
+
+</details>
+
+<details>
+<summary>D. Efek Koreksi terhadap Arus Saluran di Hulu Titik Pemasangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menunjukkan dan menghitung efek koreksi pada arus saluran dan membedakannya dari arus beban. Cakupan: penjelasan bahwa arus beban sendiri tidak berubah karena tegangan dan impedansinya tetap, arus saluran di hulu bank yang mengecil karena komponen reaktifnya kini dipasok lokal, contoh menghitung arus saluran kasus subbab B dari 630 ampere turun ke sekitar 476 ampere sementara arus cabang beban tetap, penegasan bahwa manfaat koreksi dinikmati rangkaian di hulu titik pasang yaitu penghantar, pengaman, dan transformator, konsekuensi bahwa koreksi di hilir suatu segmen tidak meringankan segmen di hilir titik pasang, dan latihan menghitung arus hulu tiga konfigurasi penempatan. Kedalaman: tiga latihan konfigurasi dengan pernyataan segmen mana yang diuntungkan tiap kasus. Notasi: arus saluran dan arus beban dibedakan lambang I_s dan I_b; sudut arus saluran mengecil mendekati nol dinyatakan derajat. Asumsi dan batas: perhitungan mengandaikan tegangan titik beban tetap; pada kenyataan kenaikan tegangan kecil terjadi akibat turunnya jatuh tegangan dan efek orde kedua ini dicatat tanpa dihitung. Kesalahan umum: mengklaim arus motor turun setelah koreksi padahal yang turun adalah arus saluran hulunya. Keterkaitan: memakai arus Bab 1 subbab B dan Bab 2 subbab D; pilihan titik pasang agar segmen target diuntungkan menjadi Bab 6 subbab A dan verifikasi hasilnya Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Gambaran Perbaikan Segitiga Daya sebelum dan sesudah Koreksi</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan dan membaca transformasi segitiga daya akibat koreksi kapasitor. Cakupan: sketsa verbal segitiga sebelum koreksi dengan P tetap dan Q_L besar sehingga S panjang dan φ lebar, sketsa sesudah koreksi dengan Q_netto kecil sehingga S memendek mendekati P dan φ menyempit, vektor Q_C yang digambar ke bawah melawan Q_L sebagai visualisasi kompensasi, hubungan pengecilan S dengan pembebasan kapasitas Bab 2 dan pengecilan arus subbab D, dan latihan menggambar pasangan segitiga tiga kasus berbeda tingkat kompensasi. Kedalaman: tiga latihan gambar pasangan segitiga berskala. Notasi: P kW mendatar; Q kvar tegak bertanda; S kVA miring; φ derajat; skala dinyatakan kvar per sentimeter. Asumsi dan batas: gambar pasangan wajib memakai skala sama agar pengecilan S terlihat proporsional; kasus kompensasi berlebih membuat Q_netto negatif dan segitiga mencerminkan yang menjadi Bab 8. Kesalahan umum: menggambar S mengecil dengan P ikut mengecil padahal P beban tetap. Keterkaitan: memakai segitiga daya Buku 5 Bab 6 subbab A dan D; pasangan segitiga ini menjadi alat laporan Bab 7 subbab E dan Bab 15 subbab F.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Menghitung Kapasitansi Koreksi dari Daya Reaktif yang Dikompensasi</strong></summary>
+
+**Fokus bab:** Menghitung besar kapasitor koreksi dari target kompensasi dengan rumus yang diturunkan dan satuan tertib.
+
+**Capaian bab:** Pembaca mampu menghitung Q_c target, menurunkan dan memakai C = Q_c/(ωV²), memilih tegangan nominal, dan mengonversi ke farad.
+
+**Batas bab:** Kapasitansi satu fasa sinusoidal 50 Hz; bank tiga fasa dan sambungan delta milik Buku 10; harmonisa pada kapasitor milik Bab 11.
+
+<details>
+<summary>A. Menghitung Q_c Target dari Selisih Faktor Daya Awal dan Tujuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya reaktif kompensasi yang dibutuhkan dari dua faktor daya. Cakupan: penurunan Q_c = P(tan φ₁ − tan φ₂) dari selisih dua segitiga daya dengan φ₁ kondisi awal dan φ₂ kondisi tujuan, contoh menghitung Q_c beban 100 kW dari cos φ 0,72 ke 0,95 yaitu 100 × (0,96 − 0,33) sekitar 63 kvar dengan tan dari cos melalui identitas tan φ = √(1 − cos²φ)/cos φ, pemeriksaan hasil melalui Q_L awal dikurangi Q_netto akhir sebagai jalur kedua, catatan bahwa P yang dipakai adalah daya aktif total yang akan dikompensasi, dan latihan menghitung Q_c empat pasang faktor daya. Kedalaman: satu contoh dua jalur dan empat latihan mandiri. Notasi: cos φ₁ dan cos φ₂ dua desimal; tan φ tiga desimal dari identitas; Q_c kvar positif sebagai besar kompensasi; P kW. Asumsi dan batas: rumus mengandaikan P tetap selama koreksi; beban yang berubah-ubah menuntut koreksi bertahap Bab 10. Kesalahan umum: memakai selisih cos φ langsung alih-alih selisih tan φ sehingga Q_c salah. Keterkaitan: memakai segitiga Buku 5 Bab 6 dan Bab 4 subbab B buku ini; Q_c hasil menjadi masukan rumus kapasitansi subbab B dan pemilihan bank Bab 10.
+
+</details>
+
+<details>
+<summary>B. Rumus C = Q_c/(ωV²) dan Penurunannya dari Q = V²ωC</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan sendiri rumus kapasitansi koreksi sehingga memakainya dengan paham. Cakupan: titik tolak daya reaktif kapasitor |Q_C| = V²ωC dari Buku 5 Bab 10 subbab B, penyusunan ulang menjadi C = Q_c/(ωV²) dengan Q_c dalam var, V volt kerja kapasitor, dan ω = 2πf, contoh menghitung C untuk Q_c = 63 kvar pada 220 volt 50 Hz yaitu sekitar 4135 µF, penegasan bahwa V dalam rumus adalah tegangan titik pemasangan bukan tegangan nominal sistem bila berbeda, dan latihan menghitung C tiga target kompensasi. Kedalaman: satu contoh penurunan dan perhitungan penuh diikuti tiga latihan. Notasi: C farad dan mikrofarad hasil konversi; ω rad/s; V volt efektif; Q_c var sebelum masuk rumus dengan konversi kvar ke var eksplisit. Asumsi dan batas: rumus satu fasa; bank tiga fasa dengan sambungan bintang atau delta memiliki tegangan kerja per kapasitor berbeda dan menjadi Buku 10. Kesalahan umum: memasukkan Q_c dalam kvar tanpa konversi ke var sehingga C salah seribu kali. Keterkaitan: memakai Buku 5 Bab 10 subbab B dan konversi satuan Buku 3 Bab 13 subbab C; hasil C dipilih tegangan nominalnya subbab C dan direalisasikan bertahap Bab 10.
+
+</details>
+
+<details>
+<summary>C. Pemilihan Tegangan Kerja Nominal Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih tegangan nominal kapasitor koreksi yang aman terhadap kondisi operasi. Cakupan: aturan bahwa tegangan nominal kapasitor wajib sekurang-kurangnya sama dengan tegangan titik pemasangan termasuk kemungkinan kenaikannya, pertimbangan kenaikan tegangan akibat efek koreksi sendiri dan variasi tegangan jaringan, praktik memilih kelas tegangan satu tingkat di atas nominal misalnya 230 volt atau 250 volt untuk jaringan 220 volt sebagai gambaran yang perlu verifikasi katalog pabrikan, konsekuensi pemilihan tegangan nominal lebih tinggi yaitu kapasitansi efektif turun pada tegangan kerja sehingga keluaran var-nya perlu dihitung ulang, dan latihan memilih tegangan nominal tiga kasus titik pemasangan. Kedalaman: tiga latihan pemilihan dengan satu perhitungan ulang keluaran var akibat kelas tegangan lebih tinggi. Notasi: tegangan nominal dan tegangan kerja dalam volt; keluaran var aktual dihitung dengan (V kerja/V nominal)² kali var ternama sebagai hubungan kuadrat yang dinyatakan eksplisit. Asumsi dan batas: kelas tegangan baku mengikuti katalog pabrikan yang perlu verifikasi; perhitungan derasi tegangan lebih rinci menjadi lembar data dan Buku 3 Bab 14 subbab D. Kesalahan umum: memasang kapasitor bernominal tepat 220 volt pada titik yang tegangannya sering naik sehingga umur kapasitor pendek. Keterkaitan: memakai subbab B dan sifat kapasitor Buku 3 Bab 14 subbab B; pemilihan ini menjadi bagian spesifikasi bank Bab 10 dan Bab 15 subbab F.
+
+</details>
+
+<details>
+<summary>D. Konversi Q_c dalam Var menjadi Kapasitansi dalam Farad</summary>
+
+**Brief:** Tujuan: pembaca dapat melaksanakan rantai konversi satuan kompensasi tanpa galat orde besar. Cakupan: rantai konversi berurutan yaitu kvar ke var kali 10³, hasil farad ke mikrofarad kali 10⁶, penulisan contoh numerik penuh 63 kvar menjadi 63.000 var lalu C = 63.000/(100π × 220²) sekitar 0,004135 F yaitu 4135 µF, pemeriksaan dimensi satuan var dibagi radian per sekon kali volt kuadrat menghasilkan farad, praktik menyatakan hasil dalam mikrofarad untuk komunikasi teknisi dan dalam kvar untuk komunikasi perencana, dan latihan mengonversi empat pasangan Q_c dan C. Kedalaman: empat latihan konversi dengan satu pemeriksaan dimensi eksplisit. Notasi: faktor 10³ dan 10⁶ ditulis eksplisit tiap konversi; ω = 100π rad/s pada 50 Hz; hasil dua bentuk farad dan mikrofarad. Asumsi dan batas: konversi mengandaikan frekuensi 50 Hz; pada 60 Hz kapasitansi untuk Q_c sama lebih kecil dan perhitungannya tinggal mengganti ω. Kesalahan umum: melaporkan kapasitansi dalam farad mentah 0,004135 tanpa bentuk mikrofarad sehingga sulit dicocokkan ke katalog. Keterkaitan: memakai disiplin satuan Buku 3 Bab 13 subbab C; hasil konversi menjadi spesifikasi bank Bab 10 subbab E dan studi kasus Bab 15 subbab B.
+
+</details>
+
+<details>
+<summary>E. Contoh Lengkap Perhitungan Kapasitansi 50 Hz dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan kapasitor koreksi lengkap dari data beban sampai spesifikasi komponen. Cakupan: kasus bengkel 22 kW cos φ 0,77 tertinggal pada 220 volt 50 Hz dengan target 0,95; perhitungan P dan Q awal; perhitungan Q_c sekitar 11 kvar melalui selisih tan; perhitungan C sekitar 720 µF melalui rumus subbab B; pemilihan tegangan nominal kelas 250 volt dan perhitungan ulang keluaran var pada 220 volt kerja sekitar 8,5 kvar sehingga perlu penyesuaian langkah atau menerima keluaran lebih kecil; perhitungan arus kapasitor sekitar 38,6 ampere mendahului pada tegangan kerja; dan simpulan spesifikasi bank untuk Bab 10. Kedalaman: satu kasus penuh tujuh langkah dengan keputusan tegangan nominal dan arus kapasitor. Notasi: Q_c var dan kvar; C mikrofarad; arus kapasitor ampere dengan sifat mendahului; tegangan nominal dan kerja dibedakan tegas. Asumsi dan batas: kasus satu fasa pedagogis; arus kapasitor 38 ampere menuntut pengaman dan penghantar cabang sendiri yang rinciannya Bab 6 subbab C; kata kunci spesifikasi disusun untuk bank bertahap Bab 10. Kesalahan umum: mengabaikan efek pemilihan kelas tegangan lebih tinggi sehingga bank terkirim menghasilkan var lebih kecil daripada rencana. Keterkaitan: merangkum Bab 4 dan Bab 5; spesifikasi ini menjadi masukan konfigurasi bank Bab 10 subbab E, pemeriksaan resonansi Bab 9, dan studi kasus Bab 15 subbab B.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Pemasangan Kapasitor Paralel pada Terminal Beban</strong></summary>
+
+**Fokus bab:** Memilih titik pemasangan dan perlengkapan penyerta bank kapasitor beserta gambaran arus inrush dan keselamatannya.
+
+**Capaian bab:** Pembaca mampu memilih pola pemasangan terpusat, kelompok, atau per beban dengan alasan teknis, serta menyebut perlengkapan wajib penyerta bank.
+
+**Batas bab:** Pemilihan titik dan perlengkapan secara konsep; prosedur keselamatan rinci milik Bab 13 dan berkas Keselamatan Kerja Kelistrikan; kendali otomatis milik Bab 10.
+
+<details>
+<summary>A. Memilih Titik Pemasangan: Terpusat, per Kelompok, atau per Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih pola pemasangan bank kapasitor sesuai struktur beban dan jaringan. Cakupan: tiga pola yaitu terpusat di panel utama dengan satu bank untuk seluruh beban, per kelompok di panel cabang untuk beberapa beban sejenis, dan per beban langsung di terminal motor besar, kriteria pemilihan yaitu sebaran beban, faktor pemakaian beban yang berubah-ubah, panjang penghantar cabang, dan biaya, kelebihan pola terpusat yaitu satu titik kendali dan investasi lebih kecil serta kelemahannya yaitu rugi cabang hilir tidak terkoreksi, kelebihan pola per beban yaitu kompensasi paling tepat dan dapat ikut tersakelar bersama motor serta kelemahannya yaitu biaya per kvar lebih tinggi, dan latihan memilih pola untuk tiga denah beban. Kedalaman: tiga latihan pemilihan pola dengan alasan dua kriteria per kasus. Notasi: pola dinamai konsisten terpusat, kelompok, dan per beban; titik pemasangan dinyatakan relatif terhadap titik pengukuran dan segmen penghantar. Asumsi dan batas: pemilihan bersifat teknis-ekonomi konseptual; perhitungan rinci per segmen memakai alat Bab 3 dan detail instalasi milik praktik dan Buku 10. Kesalahan umum: memasang terpusat lalu mengharapkan rugi penghantar cabang panjang ikut turun padahal koreksi hanya meringankan hulu titik pasang. Keterkaitan: memakai efek hulu Bab 4 subbab D; arus inrush dan perlengkapan subbab B dan C; pola per beban motor menjadi praktik lazim yang rinciannya perlu verifikasi panduan pabrikan.
+
+</details>
+
+<details>
+<summary>B. Pertimbangan Arus Inrush saat Kapasitor Pertama Kali Ditegangi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan arus inrush kapasitor dan menyebut cara membatasinya secara konsep. Cakupan: mekanisme inrush yaitu kapasitor kosong muatan tampak sebagai hubung singkat sesaat saat disakelar sehingga arus puncak awal dibatasi hanya oleh impedansi loop yang sangat kecil, orde arus inrush yang dapat mencapai puluhan kali arus nominal kapasitor sebagai gambaran kualitatif yang perlu verifikasi perhitungan loop nyata, dampak pada kontak sakelar yaitu keausan dan kemungkinan las titik kontak, cara pembatasan konseptual yaitu reaktor seri, resistansi pratumpuk, atau sakelar khusus kapasitor, kaitan dengan penumpukan saat bank bertahap menyala berurutan sebagai pratinjau Bab 10, dan latihan menyebutkan dua cara pembatasan untuk tiga kasus pemasangan. Kedalaman: tiga latihan penyebutan cara dengan penjelasan mekanisme satu paragraf. Notasi: arus inrush dinyatakan sebagai kelipatan arus nominal tanpa angka pasti karena bergantung impedansi loop; impedansi loop disebut sebagai penentu besarnya. Asumsi dan batas: perhitungan puncak inrush menuntut data impedansi loop dan titik sakelar yang rinciannya milik praktik instalasi dan berkas Elektronika Daya untuk sakelar statis; di sini cukup kesadaran adanya fenomena dan arah penanganannya. Kesalahan umum: menyakelar bank besar dengan kontaktor umum tanpa pertimbangan inrush sehingga kontak cepat rusak. Keterkaitan: memakai sifat kapasitor Buku 5 Bab 10 dan penyalaan Buku 1 Bab 14 konsep transien singkat; reaktor pembatas menjadi pintu reaktor detuned Buku 11 Bab 13 dan bank bertahap Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary>C. Perlengkapan Penyerta: Pengaman, Sakelar, dan Resistansi Pelepasan Muatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan dan menjelaskan fungsi tiap perlengkapan wajib penyerta bank kapasitor. Cakupan: senarai perlengkapan yaitu pengaman arus lebih dedicated untuk bank karena arus kapasitor mendahului dan peka terhadap inrush dan harmonisa, sakelar atau kontaktor kelas kapasitor, resistansi pelepasan muatan untuk menurunkan tegangan sisa setelah diputus, pengendali bila bank bertahap sesuai Bab 10, dan penghantar bercukup arus dengan kelonggaran, penjelasan fungsi satu kalimat per perlengkapan, penegasan bahwa nilai setelan dan pemilihan tipe rinci mengikuti standar instalasi dan katalog yang perlu verifikasi, dan latihan melengkapi daftar perlengkapan untuk dua skema pemasangan. Kedalaman: dua latihan kelengkapan daftar dengan fungsi per butir. Notasi: perlengkapan dinamai konsisten; istilah dedicated diganti khusus pada penulisan yaitu pengaman khusus bank; kelas kapasitor sebagai penanda kontaktor disebut eksplisit. Asumsi dan batas: daftar bersifat konseptual minimum; persyaratan instalasi resmi setempat wajib dirujuk dan perlu verifikasi standar yang berlaku. Kesalahan umum: memakai pengaman umum tanpa memperhitungkan arus nominal kapasitor dan inrush sehingga pengaman trip nuisance atau sebaliknya kurang melindungi. Keterkaitan: memakai arus kapasitor Bab 5 subbab E; resistansi pelepasan menjadi topik keselamatan Bab 13 subbab B dan pengendali menjadi Bab 10.
+
+</details>
+
+<details>
+<summary>D. Gambaran Aspek Keselamatan Pelepasan Muatan (rujukan berkas Keselamatan Kerja Kelistrikan)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyadari bahaya energi tersimpan kapasitor koreksi dan mengetahui di mana prosedur rincinya. Cakupan: pernyataan bahaya bahwa bank kapasitor menyimpan energi yang dapat mempertahankan tegangan berbahaya beberapa saat setelah diputus dari sumber, gambaran bahwa energi tersimpan W = ½CV² per unit dapat berupa joule yang cukup menimbulkan kejutan berbahaya, rujukan tegas bahwa prosedur rinci pelepasan muatan, waktu tunggu, alat ukur verifikasi, dan alat pelindung diri milik berkas Keselamatan Kerja Kelistrikan, ringkasan tiga prinsip minimum yaitu anggap selalu bertegangan, tunggu waktu pelepasan, dan verifikasi dengan alat sebelum menyentuh, dan latihan mengurutkan tiga prinsip menjadi prosedur mini. Kedalaman: satu latihan pengurutan dengan penjelasan bahaya dua paragraf. Notasi: W joule; C farad; V volt; waktu tunggu disebut tanpa angka pasti karena bergantung resistansi pelepasan yang dihitung Bab 13 subbab B. Asumsi dan batas: buku ini hanya memberi gambaran sadar bahaya; pekerjaan nyata pada bank kapasitor wajib mengikuti berkas Keselamatan Kerja Kelistrikan dan prosedur resmi setempat. Kesalahan umum: menyentuh terminal bank segera setelah pemutusan karena mengira sudah mati. Keterkaitan: menjadi pratinjau Bab 13 seluruhnya; energi kapasitor dari Buku 5 Bab 10 subbab D; prosedur rinci milik berkas Keselamatan Kerja Kelistrikan pada kategori yang sama.
+
+</details>
+
+<details>
+<summary>E. Contoh Skema Pemasangan Kapasitor pada Panel Beban Industri</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun deskripsi skema pemasangan lengkap satu panel industri kecil dari titik pengukuran sampai bank. Cakupan: kasus panel utama bengkel dengan titik pengukuran di hulu, busbar beban, dua kelompok beban yaitu mesin produksi bermotor dan penerangan, bank terpusat 25 kvar bertahap dua langkah di panel utama, satu bank per beban 5 kvar di terminal motor besar 15 kW, perlengkapan tiap bank sesuai subbab C, urutan deskripsi dari sumber ke setiap bank beserta titik sadap pengendali faktor daya, dan latihan menyusun skema untuk panel berbeda susunan beban. Kedalaman: satu skema penuh tujuh komponen dan satu latihan mandiri. Notasi: kapasitas bank kvar; langkah bank dinyatakan jumlah dan besar tiap langkah; titik sadap pengukuran dinyatakan posisinya terhadap busbar. Asumsi dan batas: skema konseptual satu garis yang digambarkan dengan kalimat; gambar satu garis formal menjadi praktik instalasi dan Buku 10 untuk tiga fasa; pilihan kombinasi terpusat dan per beban adalah salah satu opsi sah. Kesalahan umum: menempatkan bank per beban dan terpusat tanpa koordinasi sehingga total kompensasi berlebih saat motor besar mati. Keterkaitan: memakai pola subbab A dan perlengkapan subbab C; koordinasi langkah menjadi kendali Bab 10 dan risiko kelebihan kompensasi Bab 8.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Menentukan Target Koreksi dari cos φ Awal ke cos φ Tujuan</strong></summary>
+
+**Fokus bab:** Menetapkan cara memilih target koreksi yang realistis dan menghitung kebutuhan Q_c dari selisih sudut daya.
+
+**Capaian bab:** Pembaca mampu memilih target ekonomis, menghitung Q_c per langkah target, dan menilai biaya target berlebihan.
+
+**Batas bab:** Pemilihan target dan perhitungan Q_c; realisasi kapasitor milik Bab 5 dan Bab 10; batas regulasi resmi perlu verifikasi dokumen setempat.
+
+<details>
+<summary>A. Memilih Target Faktor Daya yang Realistis dan Ekonomis</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih target koreksi dengan menimbang manfaat, biaya, dan risiko. Cakupan: prinsip bahwa manfaat tiap kenaikan cos φ mengecil saat mendekati satu karena arus dan rugi berubah kuadratik sementara biaya kapasitor tumbuh hampir linier terhadap Q_c, pertimbangan target praktis yaitu cukup di atas ambang regulasi dan di bawah wilayah rawan koreksi berlebih, gambaran praktik umum industri menarget sekitar 0,9 sampai 0,98 tertinggal yang angkanya bervariasi dan perlu verifikasi ketentuan serta kebiasaan setempat, pertimbangan beban yang berubah-ubah sehingga target tinggi rawan menjadi leading saat beban turun, dan latihan memilih target tiga profil beban berbeda kestabilannya. Kedalaman: tiga latihan pemilihan target dengan alasan manfaat-biaya-risiko per kasus. Notasi: cos φ target dua desimal dengan sifat tertinggal dinyatakan; manfaat dinyatakan arah perubahan arus dan rugi bukan angka sampai dihitung subbab berikutnya. Asumsi dan batas: pilihan target bersifat keputusan teknik-ekonomi; angka ambang resmi bergantung regulasi utilitas setempat dan dirujuk ke Bab 14. Kesalahan umum: menarget cos φ = 1 persis sehingga beban ringan sedikit saja langsung membuat sistem leading. Keterkaitan: memakai sifat kuadratik Bab 3 subbab B; perhitungan Q_c per target subbab B dan risiko leading Bab 8.
+
+</details>
+
+<details>
+<summary>B. Menghitung Daya Reaktif Kapasitor Q_c dari Selisih Sudut Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Q_c untuk pasangan awal-tujuan mana pun sebagai keterampilan inti perencanaan bank. Cakupan: pengulangan terapan rumus Q_c = P(tan φ₁ − tan φ₂) dari Bab 5 subbab A kini sebagai alat iterasi target, contoh menghitung Q_c beban 100 kW dari 0,72 ke tiga target berjenjang 0,85, 0,95, dan 0,98 yaitu sekitar 37, 63, dan 72 kvar, pengamatan bahwa kenaikan dari 0,95 ke 0,98 menambah 9 kvar kapasitor untuk manfaat arus yang kecil, penyajian pilihan sebagai senarai bernomor target dengan Q_c dan taksiran manfaatnya, dan latihan menghitung Q_c berjenjang untuk dua beban berbeda. Kedalaman: dua latihan berjenjang tiga target dengan satu pembahasan marginal. Notasi: tan φ dari cos φ melalui identitas yang dinyatakan sekali; Q_c kvar; manfaat arus dinyatakan persen dari Bab 2 subbab A. Asumsi dan batas: perhitungan mengandaikan P tetap dan beban sinusoidal; kandungan harmonisa mengubah pertimbangan dan menjadi Bab 11. Kesalahan umum: membeli kapasitor untuk target tertinggi tanpa menghitung manfaat marginal tiap langkah. Keterkaitan: memakai Bab 5 subbab A dan faktor Bab 2 subbab A; hasil berjenjang ini menjadi dasar pembagian langkah bank Bab 10 dan evaluasi ekonomi Bab 12.
+
+</details>
+
+<details>
+<summary>C. Efek Pemilihan Target Berlebihan terhadap Ukuran Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat mengkuantifikasi pembengkakan ukuran bank akibat target yang terlalu ambisius. Cakupan: perhitungan perbandingan ukuran bank untuk target 0,95 terhadap 0,99 pada beban 100 kW cos φ awal 0,72 yaitu sekitar 63 kvar melawan sekitar 84 kvar atau membengkak sekitar 33 persen, penjelasan bahwa tambahan 21 kvar hampir tidak mengurangi arus tetapi menambah biaya, risiko teknis target dekat satu yaitu sensitivitas leading saat beban turun dan kemungkinan resonansi yang digeser frekuensinya sesuai Bab 9, ilustrasi wilayah target wajar sebagai rentang bukan titik, dan latihan menghitung pembengkakan bank dua pasang target. Kedalaman: dua latihan perhitungan pembengkakan dengan pernyataan risiko per kasus. Notasi: Q_c kvar per target; pembengkakan dinyatakan persen; rentang wajar dinyatakan sebagai rentang cos φ. Asumsi dan batas: angka contoh sinusoidal tanpa harmonisa; pada beban terdistorsi target tinggi memperbesar risiko resonansi dengan harmonisa rendah yang analisisnya Bab 9 dan Bab 11. Kesalahan umum: mengejar angka cos φ tertinggi pada laporan tanpa memeriksa profil beban minimum harian. Keterkaitan: memakai subbab B; risiko leading menjadi Bab 8 dan pergeseran resonansi Bab 9; keputusan ekonominya Bab 12 subbab A.
+
+</details>
+
+<details>
+<summary>D. Target Umum 0,95 Tertinggal dan Alasan Praktisnya (perlu verifikasi regulasi setempat)</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa angka 0,95 tertinggal lazim dijadikan target kerja sambil sadar statusnya sebagai gambaran. Cakupan: alasan praktis pemilihan 0,95 yaitu jauh di atas ambang denda kebanyakan skema tarif sehingga aman dari penalti, masih tertinggal sehingga tidak rawan leading saat beban turun, dan manfaat arusnya sudah menangkap hampir seluruh penghematan yang tersedia sesuai kurva marginal subbab B, penegasan bahwa angka ambang resmi berbeda per utilitas dan per negara sehingga wajib perlu verifikasi regulasi setempat sebelum dipakai sebagai dasar kontrak, contoh membandingkan Q_c dan manfaat arus target 0,9 terhadap 0,95 sebagai dasar pilihan, dan latihan memberi alasan target untuk dua profil pelanggan berbeda. Kedalaman: dua latihan pemberian alasan dengan satu perbandingan angka. Notasi: cos φ 0,95 dengan sifat tertinggal; ambang regulasi disebut tanpa angka pasti dan ditandai perlu verifikasi; manfaat arus persen. Asumsi dan batas: seluruh isi subbab adalah gambaran praktik bukan kutipan regulasi; dokumen resmi ditelusuri dengan cara Bab 14 subbab E. Kesalahan umum: mengutip 0,95 sebagai ketentuan hukum tanpa verifikasi dokumen setempat. Keterkaitan: memakai subbab A sampai C; penelusuran regulasi menjadi Bab 14; target terpilih menjadi masukan Q_c Bab 5 dan konfigurasi bank Bab 10.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Langkah Target Koreksi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perencanaan target lengkap dari pengukuran awal sampai spesifikasi Q_c final. Cakupan: kasus pabrik dengan pengukuran P = 180 kW, I = 1000 ampere pada 220 volt satu fasa ekuivalen sehingga cos φ terukur sekitar 0,82 tertinggal melalui susunan kedua rumus Bab 2 subbab D; pemilihan target 0,95 tertinggal dengan alasan subbab D; perhitungan Q_c sekitar 62 kvar; pemeriksaan sensitivitas dengan menghitung cos φ hasil bila beban turun 40 persen sementara bank tetap menyala sehingga menjadi leading dan perlunya langkah kendali Bab 10; keputusan akhir spesifikasi Q_c 62 kvar dengan kendali bertahap; dan latihan merencanakan target dua kasus pengukuran berbeda. Kedalaman: satu kasus penuh lima langkah termasuk uji sensitivitas dan dua latihan. Notasi: data ukur P kW, I ampere, V volt; cos φ terukur tiga desimal; Q_c kvar; skenario beban turun dinyatakan persen. Asumsi dan batas: kasus satu fasa ekuivalen pedagogis; tiga fasa nyata memakai pola sama per fasa dan menjadi Buku 10; uji sensitivitas menunjukkan perlunya kendali otomatis bukan alasan membatalkan koreksi. Kesalahan umum: merencanakan bank tetap tanpa uji sensitivitas beban minimum. Keterkaitan: merangkum Bab 7 dengan alat Bab 2 dan Bab 5; kondisi leading hasil sensitivitas menjadi Bab 8 dan solusi bertahapnya Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Koreksi Berlebihan dan Risiko Faktor Daya Mendahului</strong></summary>
+
+**Fokus bab:** Mengenali kondisi koreksi berlebih, dampaknya pada tegangan dan peralatan, serta cara mendeteksi dan menghindarinya.
+
+**Capaian bab:** Pembaca mampu mendefinisikan overcompensation, menjelaskan risiko leading bagi tegangan dan generator, dan mendeteksinya dari alat ukur.
+
+**Batas bab:** Konsep dan deteksi koreksi berlebih; stabilitas sistem besar milik berkas Sistem Tenaga Listrik; kendali pencegahan milik Bab 10.
+
+<details>
+<summary>A. Definisi Koreksi Berlebihan (Overcompensation) dan Penyebabnya</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan koreksi berlebih dan mendaftar penyebabnya pada operasi nyata. Cakupan: definisi overcompensation sebagai keadaan Q_C melebihi Q_L sehingga Q_netto negatif dan beban gabungan bersifat kapasitif, istilah Indonesia koreksi berlebih dinyatakan sebagai padanan pada kemunculan pertama, senarai empat penyebab yaitu bank tetap menyala saat beban induktif turun, perencanaan target terlalu dekat satu sesuai Bab 7 subbab C, langkah bank yang terlalu kasar sehingga satu langkah melewati titik seimbang, dan kegagalan pengendali melepas langkah, contoh skenario harian pabrik yang beban siangnya penuh dan malamnya ringan dengan bank tetap, dan latihan mengidentifikasi penyebab pada empat skenario. Kedalaman: empat latihan identifikasi penyebab dengan satu skenario harian dibahas penuh. Notasi: Q_netto kvar bertanda negatif sebagai penanda; cos φ hasil dilaporkan dengan sifat mendahului; skenario dinyatakan profil beban terhadap waktu. Asumsi dan batas: definisi pada titik pengukuran yang sama dengan bank; leading lokal di satu cabang tidak selalu berarti leading di titik ukur utama. Kesalahan umum: mengira koreksi berlebih hanya akibat salah hitung padahal penyebab tersering adalah perubahan beban terhadap waktu. Keterkaitan: memakai tanda Q Buku 5 Bab 4 subbab C; penyebab langkah kasar diselesaikan Bab 10 dan deteksi alat subbab D.
+
+</details>
+
+<details>
+<summary>B. Dampak Beban Menjadi Kapasitif terhadap Tegangan dan Arus</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan dampak koreksi berlebih pada tegangan titik beban dan arus saluran. Cakupan: penjelasan bahwa arus kapasitif yang mengalir melalui reaktansi saluran menaikkan tegangan di titik beban sesuai suku X I sin φ dengan sin φ kini negatif yang menaikkan V beban, contoh angka kenaikan tegangan untuk kasus Bab 7 subbab E saat beban ringan dengan bank penuh, dampak pada peralatan yaitu tegangan berlebih mempercepat penuaan isolasi dan membuat lampu serta elektronika bekerja di luar rentang, arus saluran yang tetap besar karena komponen reaktif kini berlawanan arah tetapi besar, dan latihan menghitung kenaikan tegangan dua kasus koreksi berlebih. Kedalaman: dua latihan perhitungan kenaikan tegangan dengan tafsiran dampaknya. Notasi: V naik dinyatakan volt dan persen terhadap nominal; X saluran ohm; I kapasitif ampere; tanda suku tegangan dijelaskan melalui arah fasor. Asumsi dan batas: perhitungan memakai hampiran jatuh tegangan Bab 1 subbab D dengan tanda yang kini berbalik; kenaikan tegangan sistem besar melibatkan regulasi utilitas dan milik berkas Sistem Tenaga Listrik. Kesalahan umum: mengira leading selalu menghemat karena arus tampak kecil padahal tegangan naik dan rugi tetap ada. Keterkaitan: memakai Bab 1 subbab D dan segitiga daya; dampak penuaan isolasi merujuk Buku 3 Bab 14 dan berkas Keselamatan; pencegahannya Bab 10 subbab B.
+
+</details>
+
+<details>
+<summary>C. Risiko bagi Generator dan Stabilitas Tegangan Lokal</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan secara konsep risiko koreksi berlebih bagi sumber pembangkit dan tegangan lokal. Cakupan: gambaran bahwa generator sinkron yang melayani beban kapasitif berlebihan mengalami penguatan berlebih dan risiko kehilangan kendali tegangan yang dijelaskan kualitatif tanpa analisis mesin rinci, fenomena kenaikan tegangan lokal yang dapat menular ke pelanggan lain pada jaringan yang sama, risiko resonansi yang makin dekat frekuensinya ke harmonisa rendah saat kapasitansi besar tersambung sesuai pratinjau Bab 9, penegasan bahwa analisis stabilitas dan mesin rinci milik berkas Sistem Tenaga Listrik dan berkas Mesin Listrik, dan latihan menyebutkan tiga risiko leading pada dua skala yaitu instalasi dan jaringan lokal. Kedalaman: dua latihan penyebutan risiko per skala dengan penjelasan konsep dua paragraf. Notasi: istilah penguatan berlebih dan stabilitas tegangan didefinisikan satu kalimat masing-masing; skala dinyatakan instalasi terhadap jaringan lokal. Asumsi dan batas: seluruh isi kualitatif sebagai gambaran sadar risiko; perhitungan stabilitas di luar cakupan seri dan dirujuk eksplisit. Kesalahan umum: memasang bank besar di ujung jaringan lemah tanpa memeriksa dampak tegangan ke tetangga. Keterkaitan: memakai subbab B; risiko resonansi menjadi Bab 9; batas sistem besar tetap milik berkas Sistem Tenaga Listrik dan mesin milik berkas Mesin Listrik.
+
+</details>
+
+<details>
+<summary>D. Mendeteksi Kondisi Mendahului dari Pembacaan Alat Ukur</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali koreksi berlebih dari pola pembacaan alat ukur lapangan. Cakupan: senarai tanda deteksi yaitu faktor daya meter atau pengendali menampilkan indikator leading, varmeter membaca negatif atau kvar mengalir ke arah sumber, ammeter kapasitor cabang tetap tinggi saat beban ringan, dan tegangan titik beban terbaca naik di atas nominal saat beban turun, contoh membaca tampilan pengendali faktor daya dengan indikator C-K-W atau kapasitif yang lazim sebagai gambaran yang perlu verifikasi antarmuka produk, prosedur respons cepat yaitu melepas langkah bank manual lalu menyelidiki pengendali, dan latihan mendiagnosis kondisi leading dari empat set pembacaan. Kedalaman: empat latihan diagnosis dari data bacaan dengan respons per kasus. Notasi: tanda bacaan dinyatakan arah dan tanda misalnya Q negatif; istilah leading dan kapasitif dipakai bergantian dengan konsisten. Asumsi dan batas: deteksi dari alat pengukur mengandaikan alat tersambung benar; kesalahan sambung alat dapat menampilkan tanda palsu yang pemeriksaannya Buku 12 Bab 6. Kesalahan umum: mengabaikan kenaikan tegangan malam hari sebagai gejala karena tidak menghubungkannya dengan bank yang tetap menyala. Keterkaitan: memakai subbab A sampai C; respons pelepasan langkah menjadi logika pengendali Bab 10 subbab B dan C.
+
+</details>
+
+<details>
+<summary>E. Contoh Angka Kondisi Overcompensation dan Cara Menghindarinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu kasus koreksi berlebih berangka lengkap dari gejala sampai tindakan pencegahan. Cakupan: kasus pabrik Bab 7 subbab E dengan bank tetap 62 kvar yang pada beban malam 60 kW menjadi Q_netto negatif karena Q_L malam hanya sekitar 26 kvar; perhitungan cos φ malam sekitar 0,92 mendahului; perhitungan kenaikan tegangan titik beban sekitar 4 sampai 5 volt melalui suku reaktif; perhitungan rugi saluran malam yang justru naik terhadap kondisi terkoreksi wajar; tiga tindakan pencegahan yaitu bank bertahap dengan pengendali, setelan pelepasan langkah pada cos φ tujuan, dan penjadwalan pelepasan saat beban ringan; dan latihan menganalisis kasus leading berbeda profil. Kedalaman: satu kasus penuh lima langkah dengan tiga tindakan pencegahan dan satu latihan. Notasi: Q kvar bertanda per keadaan siang dan malam; cos φ dengan sifat; kenaikan tegangan volt; rugi watt perbandingan dua keadaan. Asumsi dan batas: profil beban malam adalah skenario latihan; pencegahan ketiga bersifat operasional dan bergantung prosedur setempat. Kesalahan umum: menambah kapasitor untuk memperbaiki cos φ malam yang leading sehingga kondisi makin parah. Keterkaitan: merangkum Bab 7 dan Bab 8; bank bertahap dan pengendalinya menjadi Bab 10; kasus ini diulang sebagai bagian pemeriksaan studi kasus Bab 15 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Risiko Resonansi antara Kapasitor Koreksi dan Induktansi Jaringan</strong></summary>
+
+**Fokus bab:** Mengenali dan memeriksa risiko resonansi paralel antara bank kapasitor dan induktansi sumber atau penghantar.
+
+**Capaian bab:** Pembaca mampu menghitung frekuensi resonansi yang mungkin, menjelaskan amplifikasi harmonisa, dan memeriksa risiko untuk satu konfigurasi bank.
+
+**Batas bab:** Pemeriksaan risiko khusus kapasitor koreksi; teori resonansi lengkap milik Buku 7 Bab 8; analisis harmonisa lengkap milik Buku 11; mitigasi reaktor detuned dirujuk ke Buku 11 Bab 13.
+
+<details>
+<summary>A. Induktansi Sumber dan Penghantar sebagai Pasangan Resonansi Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat mengidentifikasi pasangan L-C tak sengaja yang terbentuk oleh pemasangan bank kapasitor. Cakupan: penjelasan bahwa jaringan di hulu titik pasang memiliki induktansi bocor transformator dan penghantar yang tidak nol, pemasangan kapasitor menciptakan rangkaian resonansi paralel antara L jaringan dan C bank yang tidak diinginkan, gambaran titik resonansi sebagai frekuensi di mana impedansi jaringan terhadap kapasitor menjadi sangat besar sehingga tegangan dan arus pada frekuensi itu teramplifikasi, penegasan bahwa pada 50 Hz murni efeknya kecil dan bahaya muncul ketika ada harmonisa dari beban elektronik dan motor yang frekuensanya mendekati titik resonansi, dan latihan mengidentifikasi pasangan L-C pada tiga konfigurasi pemasangan. Kedalaman: tiga latihan identifikasi dengan penjelasan mekanisme dua paragraf. Notasi: L jaringan dinyatakan sebagai induktansi ekivalen hulu termasuk bocor transformator; C bank dalam farad atau sebagai Q_c kvar yang setara; titik resonansi disebut frekuensi atau orde harmonisa. Asumsi dan batas: identifikasi kualitatif; perhitungan angka subbab B; teori resonansi paralel lengkap tidak diulang dan milik Buku 7 Bab 8. Kesalahan umum: menganggap jaringan sebagai sumber tegangan ideal tanpa impedansi sehingga risiko resonansi tak terlihat. Keterkaitan: memakai reaktansi Buku 3 Bab 3 dan Bab 4; perhitungan frekuensi subbab B dan teori lengkapnya Buku 7 Bab 8 sesuai rujukan kerangka.
+
+</details>
+
+<details>
+<summary>B. Menghitung Frekuensi Resonansi Paralel yang Mungkin Terjadi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung frekuensi atau orde harmonisa resonansi dari data jaringan dan bank. Cakupan: rumus f_r = 1/(2π√(LC)) dengan L induktansi ekivalen hulu dan C kapasitansi bank sebagai pratinjau hasil Buku 7 Bab 8, bentuk praktis menggunakan rasio daya hubung singkat yaitu orde resonansi h_r ≈ √(S_sc/Q_c) dengan S_sc daya hubung singkat titik pasang dan Q_c kapasitas bank yang bentuknya dinyatakan sebagai hampiran lazim dan penurunannya milik Buku 7 dan Buku 11, contoh menghitung orde resonansi untuk S_sc = 10 MVA dan Q_c = 100 kvar yaitu √100 = orde 10 sekitar 500 Hz, tafsiran bahaya bila orde resonansi jatuh dekat harmonisa kuat beban misalnya orde 5 pada 250 Hz, dan latihan menghitung orde resonansi tiga pasangan S_sc dan Q_c. Kedalaman: satu contoh penuh dengan tafsiran dan tiga latihan. Notasi: S_sc dalam MVA atau kVA konsisten dengan Q_c; h_r tak bersatuan sebagai kelipatan 50 Hz; f_r = h_r × 50 Hz; bentuk hampiran dinyatakan sebagai estimasi perencanaan. Asumsi dan batas: rumus mengandaikan jaringan hulu direpresentasi satu L ekivalen; data S_sc diperoleh dari utilitas atau perhitungan yang perlu verifikasi; bentuk eksak dan penurunannya milik Buku 7 Bab 8. Kesalahan umum: merencanakan bank besar tanpa menghitung orde resonansi sehingga tanpa sadar menempatkannya di orde 5 yang kaya harmonisa. Keterkaitan: memakai Bab 9 subbab A; hasil orde ini dibandingkan dengan spektrum harmonisa beban pada subbab C dan mitigasi reaktor menjadi Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>C. Amplifikasi Tegangan dan Arus ketika Resonansi Terpicu Harmonisa</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mekanisme dan besarnya bahaya ketika harmonisa mendekati titik resonansi. Cakupan: mekanisme bahwa pada orde resonansi impedansi paralel L-C memuncak sehingga arus harmonisa kecil dari beban menghasilkan tegangan harmonisa besar di busbar, mekanisme kedua bahwa kapasitor berimpedansi turun terhadap orde tinggi sesuai Bab 11 subbab A sehingga menyedot arus harmonisa yang memanaskannya, gambaran faktor amplifikasi yang dapat berlipat-lipat tergantung redaman jaringan sebagai kualitatif dengan penandaan bahwa angka pastinya memerlukan analisis harmonisa Buku 11, gejala lapangan yaitu kapasitor panas, pengaman sering trip, dan kedip atau distorsi tegangan, dan latihan mencocokkan tiga set gejala dengan mekanisme pemicunya. Kedalaman: tiga latihan pencocokan gejala dengan penjelasan mekanisme dua jalur. Notasi: amplifikasi dinyatakan arah dan sebab bukan angka; orde harmonisa sebagai h × 50 Hz; impedansi kapasitor terhadap orde h dinyatakan turun faktor h. Asumsi dan batas: kuantifikasi amplifikasi memerlukan impedansi jaringan per orde dan menjadi Buku 11 Bab 8 dan Bab 9; di sini kesadaran mekanisme dan gejala. Kesalahan umum: menyalahkan kualitas kapasitor atas panas yang sebenarnya akibat resonansi sistem. Keterkaitan: memakai subbab B; arus kapasitor terdistorsi dihitung pada Bab 11 subbab B dan E; mitigasi reaktor detuned menjadi Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>D. Kaitan dengan Teori Resonansi Paralel (rujukan Buku 7 Bab 8)</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan konsep resonansi buku ini ke teori lengkapnya di Buku 7 sehingga belajar lanjut terarah. Cakupan: peta konsep yaitu titik resonansi paralel dan impedansi maksimum milik Buku 7 Bab 8, faktor kualitas Q faktor dan selektivitas yang menentukan tajamnya puncak resonansi milik Buku 7 Bab 9, redaman jaringan sebagai kebalikan faktor kualitas dalam bahasa sistem daya, pernyataan bahwa buku ini memakai hasilnya saja yaitu rumus orde resonansi dan sifat puncak impedansi, contoh soal yang sama dibaca dengan dua bahasa yaitu bahasa kapasitor koreksi di sini dan bahasa rangkaian tertala di Buku 7, dan latihan memetakan lima konsep bab ini ke bab rujukan Buku 7. Kedalaman: lima latihan pemetaan konsep dengan satu contoh dua bahasa. Notasi: istilah kunci didaftarkan berpasangan titik resonansi terhadap frekuensi resonansi dan redaman terhadap kebalikan faktor kualitas; rujukan dinyatakan buku dan bab eksplisit. Asumsi dan batas: pemetaan konseptual tanpa penurunan; pembaca yang memerlukan teori penuh diarahkan membaca Buku 7 Bab 8 dan Bab 9 sebelum Buku 11. Kesalahan umum: mencoba menurunkan sendiri faktor amplifikasi tanpa alat faktor kualitas lalu memperoleh angka yang menyesatkan. Keterkaitan: menjembatani ke Buku 7 Bab 8 dan Bab 9; penerapan lanjutan pada analisis harmonisa menjadi Buku 11 Bab 8 dan mitigasinya Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>E. Contoh Pemeriksaan Risiko Resonansi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan pemeriksaan risiko resonansi lengkap untuk satu rencana pemasangan bank. Cakupan: kasus rencana bank 62 kvar dari Bab 7 subbab E pada titik dengan daya hubung singkat 4 MVA; perhitungan orde resonansi sekitar √(4000/62) ≈ 8 yaitu sekitar 400 Hz; penilaian posisi orde 8 terhadap harmonisa khas beban yaitu orde 3, 5, dan 7 sehingga orde 8 relatif aman dari harmonisa kuat tetapi berdekatan dengan orde 7 perlu diwaspadai; perhitungan ulang bila bank dikembangkan ke 100 kvar sehingga orde turun ke sekitar 6,3 yang makin dekat orde 5 dan 7; keputusan menambahkan margin atau merencanakan reaktor detuned dengan rujukan Buku 11 Bab 13; dan latihan memeriksa risiko dua rencana bank berbeda. Kedalaman: satu kasus penuh lima langkah dengan keputusan beralasan dan dua latihan. Notasi: S_sc kVA; Q_c kvar; orde resonansi satu desimal; harmonisa khas disebut ordenya; keputusan dinyatakan pilihannya beserta syarat. Asumsi dan batas: S_sc 4 MVA angka contoh yang perlu verifikasi data utilitas; penilaian harmonisa khas bersifat gambaran dan spektrum nyata diukur sesuai Buku 11 dan Buku 12. Kesalahan umum: memeriksa resonansi hanya untuk ukuran bank hari ini tanpa memperhitungkan rencana pengembangan bank. Keterkaitan: memakai subbab B dan C; keputusan reaktor menjadi Buku 11 Bab 13; pemeriksaan ini diulang sebagai langkah wajib studi kasus Bab 15 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Koreksi Bertahap dan Koreksi Otomatis</strong></summary>
+
+**Fokus bab:** Merancang konsep bank kapasitor bertahap dengan pengendali otomatis agar koreksi mengikuti beban.
+
+**Capaian bab:** Pembaca mampu menjelaskan alasan langkah, menyusun pembagian langkah bank, dan menala setelan dasar pengendali faktor daya.
+
+**Batas bab:** Konsep dan konfigurasi kendali; detail produk pengendali perlu verifikasi manual pabrikan; proteksi rinci milik Bab 13 dan berkas terkait.
+
+<details>
+<summary>A. Alasan Koreksi Dibagi Menjadi Beberapa Langkah Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa bank praktis dibagi beberapa langkah alih-alih satu kapasitas tetap. Cakupan: alasan pertama beban industri berubah terhadap waktu sehingga Q_c optimal ikut berubah dan bank tetap akan berlebih atau kurang pada sebagian waktu sesuai Bab 8 subbab A, alasan kedua resolusi koreksi yaitu langkah kecil memungkinkan cos φ dijaga dekat target tanpa melewati titik seimbang, alasan ketiga keandalan yaitu bank dapat terus beroperasi sebagian saat satu langkah bermasalah, alasan keempat inrush dan transisi sakelar yang lebih terkendali per langkah kecil, contoh pembagian bank 60 kvar menjadi langkah 15-15-30 atau 10-10-10-10-10-10 dengan pertimbangan resolusi dan jumlah sakelar, dan latihan membagi dua kapasitas bank menjadi langkah. Kedalaman: dua latihan pembagian langkah dengan alasan resolusi dan keandalan. Notasi: kapasitas langkah kvar; pola pembagian ditulis sebagai senarai jumlah langkah; resolusi dinyatakan sebagai langkah terkecil terhadap Q_c total. Asumsi dan batas: pembagian mengandaikan tiap langkah punya sakelar dan pengaman sendiri yang biayanya menjadi pertimbangan Bab 12; kombinasi langkah memakai deret yang memungkinkan banyak tingkat tanpa sakelar sebanyak tingkat. Kesalahan umum: memakai satu langkah besar sehingga tiap penyakelaran melompat jauh melewati target. Keterkaitan: memakai Bab 8 subbab A dan perhitungan Q_c Bab 7; logika penyakelaran langkah subbab B dan penalaan pengendali subbab D.
+
+</details>
+
+<details>
+<summary>B. Bank Kapasitor Bertahap dan Logika Pengendalinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan struktur bank bertahap dan logika dasar pengendali yang mengelolanya. Cakupan: struktur bank yaitu beberapa kelompok kapasitor dengan sakelar sendiri yang tersambung paralel pada busbar yang sama, logika dasar pengendali yaitu mengukur cos φ atau Q di titik sadap lalu menyakelar langkah masuk bila beban induktif kurang terkompensasi dan melepas langkah bila berlebih, prinsip antrean giliran penyakelaran agar umur kontak merata yaitu langkah yang paling lama mati disakelar lebih dahulu sebagai gambaran praktik umum, pertimbangan urutan dan tunda waktu agar tidak terjadi berburu yaitu langkah masuk dan keluar berulang cepat, dan latihan menyusun urutan logika untuk satu skenario perubahan beban harian. Kedalaman: satu latihan urutan logika dengan skenario beban tiga periode. Notasi: langkah dinamai K1, K2, dan seterusnya; status masuk atau keluar; titik sadap dinyatakan posisinya; tunda waktu dalam sekon sebagai parameter. Asumsi dan batas: logika dijelaskan konseptual; implementasi relai atau mikroprosesor produk tertentu perlu verifikasi manual pabrikan. Kesalahan umum: menala tunda waktu terlalu pendek sehingga bank berburu dan kontak cepat aus. Keterkaitan: memakai alasan langkah subbab A dan deteksi leading Bab 8 subbab D; penalaan parameter subbab D dan konfigurasi angka subbab E.
+
+</details>
+
+<details>
+<summary>C. Pengendali Faktor Daya Otomatis Berbasis Relai atau Mikroprosesor</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenal dua keluarga pengendali faktor daya dan fungsi dasarnya tanpa masuk ke detail produk. Cakupan: gambaran pengendali elektromekanis berbasis relai sebagai teknologi lama yang sederhana dan pengendali mikroprosesor sebagai standar kini dengan tampilan dan parameter yang dapat disetel, fungsi dasar yang wajib ada pada keduanya yaitu pengukuran cos φ atau Q, keluaran kontak penyakelar langkah, dan indikator keadaan, fitur tambahan pengendali modern yaitu tampilan harmonisa atau alarm suhu sebagai gambaran yang perlu verifikasi kemampuan produk, posisi titik sadap pengukuran yang menentukan apa yang dikendalikan sesuai prinsip Bab 4 subbab D, dan latihan mencocokkan empat kebutuhan kendali dengan fitur pengendali. Kedalaman: empat latihan pencocokan kebutuhan dan fitur dengan penjelasan dua keluarga satu paragraf. Notasi: keluarga pengendali dinamai konsisten; fungsi dan fitur dibedakan tegas; titik sadap dinyatakan relatif terhadap bank dan beban. Asumsi dan batas: tidak menyebut merek atau model; kemampuan produk tertentu selalu perlu verifikasi manualnya. Kesalahan umum: menyadap pengukuran di sisi yang salah sehingga pengendali mengoreksi besaran yang tidak dilihat titik pengukuran energi. Keterkaitan: memakai logika subbab B; penalaan parameternya subbab D; pemilihan perangkat praktis menjadi pertimbangan Buku 12 dan praktik instalasi.
+
+</details>
+
+<details>
+<summary>D. Penalaan Target, Langkah (Step), dan Tunda Waktu pada Pengendali</summary>
+
+**Brief:** Tujuan: pembaca dapat menala tiga parameter dasar pengendali dengan alasan tiap nilai. Cakupan: parameter target cos φ yang disetel sedikit di bawah target perencanaan misalnya 0,93 untuk rencana 0,95 agar pengendali memiliki pita mati dan tidak berburu, parameter langkah yaitu kapasitas kvar tiap keluaran yang wajib cocok dengan bank fisik terpasang, parameter tunda waktu masuk dan keluar yang memberi jarak antar penyakelaran misalnya puluhan detik sebagai gambaran orde yang perlu verifikasi praktik, konsep pita mati atau histeresis yaitu rentang cos φ yang diterima tanpa aksi, dan latihan menala tiga parameter untuk konfigurasi bank subbab A. Kedalaman: satu latihan penalaan penuh dengan alasan per parameter. Notasi: target cos φ dua desimal; langkah kvar; tunda waktu sekon dengan kata orde; pita mati dinyatakan sebagai rentang cos φ. Asumsi dan batas: nilai contoh adalah orde praktis bukan setelan baku; manual pengendali tertentu selalu menjadi acuan final dan perlu verifikasi. Kesalahan umum: menyamakan kapasitas langkah di pengendali dengan nilai yang tidak sama dengan bank fisik sehingga kendali salah hitung Q. Keterkaitan: memakai subbab A sampai C; hasil penalaan diverifikasi pada komisioning yang polanya menjadi Bab 15 subbab F dan pengukuran Buku 12.
+
+</details>
+
+<details>
+<summary>E. Contoh Konfigurasi Bank Kapasitor Bertahap dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun konfigurasi lengkap bank bertahap dari kebutuhan Q_c sampai tabel langkah dan setelan pengendali. Cakupan: kasus kebutuhan Q_c 62 kvar dari Bab 7 subbab E dengan beban berubah 40 sampai 100 persen; konfigurasi usulan empat langkah 8-16-16-22 kvar yang resolusi terkecilnya 8 kvar cukup halus terhadap perubahan beban; perhitungan tingkat kompensasi yang dapat dicapai dari kombinasi langkah; setelan pengendali target 0,93, kapasitas langkah terkecil 8 kvar, tunda waktu 30 sekon sebagai orde contoh, dan pita mati 0,02; pemeriksaan kondisi beban minimum 40 persen bahwa langkah terkecil tidak membuat leading; dan latihan mengonfigurasi bank untuk dua kebutuhan Q_c berbeda. Kedalaman: satu konfigurasi penuh enam langkah dengan uji beban minimum dan dua latihan. Notasi: langkah kvar dalam senarai; tingkat kombinasi dinyatakan jumlah tingkat efektif; setelan pengendali sebagai senarai parameter bernilai; uji beban minimum dinyatakan Q_L minimum terhadap langkah terkecil. Asumsi dan batas: kombinasi langkah tidak selalu menghasilkan setiap tingkat kvar sehingga resolusi efektif dinyatakan apa adanya; angka setelan adalah contoh orde yang perlu verifikasi manual produk. Kesalahan umum: memilih langkah pertama terlalu besar sehingga pada beban minimum satu langkah pun sudah overcompensation. Keterkaitan: merangkum Bab 10 dengan masukan Bab 5 dan Bab 7; konfigurasi ini menjadi bagian rekomendasi studi kasus Bab 15 subbab F.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Pengaruh Harmonisa terhadap Kapasitor Koreksi</strong></summary>
+
+**Fokus bab:** Mengenali mengapa kapasitor koreksi peka terhadap harmonisa dan menghitung akibat arus lebihnya secara pengantar.
+
+**Capaian bab:** Pembaca mampu menjelaskan impedansi kapasitor yang turun per orde, menghitung arus efektif kapasitor pada kondisi harmonisa sederhana, dan menyadari perlunya reaktor pelindung.
+
+**Batas bab:** Dampak harmonisa pada kapasitor saja; analisis harmonisa lengkap milik Buku 11; reaktor detuned rinci milik Buku 11 Bab 13; mitigasi aktif milik berkas Elektronika Daya.
+
+<details>
+<summary>A. Impedansi Kapasitor yang Menurun pada Orde Harmonisa Tinggi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan kepekaan kapasitor terhadap harmonisa dari sifat impedansinya. Cakupan: sifat |Z_C| = 1/(hωC) yang turun berbanding terbalik dengan orde h sehingga kapasitor tampak makin seperti hubung singkat bagi harmonisa tinggi, akibat kapasitor menjadi jalur termurah bagi arus harmonisa di seluruh jaringan, contoh numerik impedansi kapasitor 50 µF pada orde 1, 5, dan 7 yaitu sekitar 63,7 ohm turun ke 12,7 dan 9,1 ohm, penegasan bahwa sifat ini kebalikan dari induktor yang impedansinya naik per orde, dan latihan menghitung impedansi kapasitor pada empat orde. Kedalaman: empat latihan perhitungan dengan satu perbandingan arah terhadap induktor. Notasi: h orde tak bersatuan; f_h = h × 50 Hz; |Z_C| ohm; ω dasar 100π rad/s. Asumsi dan batas: perhitungan per orde mengandaikan sinusoidal murni tiap orde; penjumlahan efek lintas orde memakai akar jumlah kuadrat subbab B dan teori lengkapnya Buku 11. Kesalahan umum: menganggap kapasitor menghambat harmonisa seperti halnya frekuensi dasar karena terbiasa konteks filter lolos bawah. Keterkaitan: memakai Buku 3 Bab 4 subbab C dan E; arus lebih akibatnya subbab B dan konsep penyaring harmonisanya milik Buku 11 Bab 9 dan Buku 8.
+
+</details>
+
+<details>
+<summary>B. Arus Lebih pada Kapasitor akibat Kandungan Harmonisa</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus efektif kapasitor pada tegangan terdistorsi sederhana dan menilai kelebihannya. Cakupan: aturan arus efektif total kapasitor sebagai akar jumlah kuadrat arus per orde yaitu I_C = √(Σ I_h²) dengan I_h = V_h/|Z_C(h)| sesuai prinsip Buku 4 Bab 9 subbab D, contoh tegangan dengan 5 persen harmonisa orde 5 dan 3 persen orde 7 yang menghasilkan arus kapasitor sekitar 1,2 sampai 1,3 kali arus dasar, perbandingan dengan batas arus kontinu kapasitor yang lazim sekitar 1,3 sampai 1,43 kali nominal sebagai gambaran yang perlu verifikasi standar produk, kesimpulan bahwa distorsi sedang pun sudah memakan hampir seluruh kelonggaran arus kapasitor, dan latihan menghitung I_C dua spektrum sederhana. Kedalaman: dua latihan perhitungan arus efektif dengan penilaian terhadap batas gambaran. Notasi: V_h persen terhadap dasar lalu dikonversi volt; I_h ampere per orde; I_C efektif ampere; batas dinyatakan kelipatan nominal dengan penanda perlu verifikasi. Asumsi dan batas: spektrum contoh hanya dua orde; spektrum nyata diukur dan dianalisis dengan alat Buku 11 dan Buku 12; resonansi dapat melipatgandakan V_h dan itu menjadi Bab 9. Kesalahan umum: menghitung arus kapasitor hanya dari tegangan dasar sehingga panas nyata tak terjelaskan. Keterkaitan: memakai Bab 9 subbab C dan prinsip efektif Buku 4 Bab 9; pemanasan akibatnya subbab C dan reaktor pelindung subbab D serta Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>C. Pemanasan Berlebih dan Percepatan Penuaan Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan arus lebih harmonisa dengan umur kapasitor melalui mekanisme panas. Cakupan: mekanisme bahwa rugi kapasitor tumbuh dengan kuadrat arus melalui ESR sesuai Buku 3 Bab 14 subbab B sehingga arus 1,3 kali nominal memberi rugi panas sekitar 1,7 kali, hubungan kenaikan suhu dengan percepatan penuaan dielektrik sebagai gambaran kualitatif bahwa umur isolasi turun tajam tiap kenaikan suhu beberapa derajat dengan angka pastinya milik lembar data pabrikan dan perlu verifikasi, gejala lapangan yaitu bodi kapasitor panas, pengaman thermal trip, dan kapasitansi turun terukur, akibat ekonomi penggantian bank lebih awal, dan latihan menaksir kenaikan rugi untuk tiga tingkat arus lebih. Kedalaman: tiga latihan taksiran rugi kuadratik dengan pembahasan gejala satu paragraf. Notasi: rugi dinyatakan kelipatan dari rugi arus dasar; suhu disebut tanpa angka batas pasti karena produk tertentu perlu verifikasi; arus lebih sebagai kelipatan nominal. Asumsi dan batas: hubungan Arrhenius penuaan isolasi disebut kualitatif; model umur rinci milik lembar data pabrikan dan bidang material isolasi. Kesalahan umum: menyalahkan mutu kapasitor atas kegagalan yang penyebabnya spektrum harmonisa jaringan. Keterkaitan: memakai ESR Buku 3 Bab 14 dan arus subbab B; diagnosis spektrum menjadi Buku 11 Bab 8 dan pengukuran panas menjadi Buku 12.
+
+</details>
+
+<details>
+<summary>D. Gambaran Reaktor Seri sebagai Pelindung Kapasitor (rujukan Buku 11 Bab 13)</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenal konsep reaktor seri pelindung kapasitor dan mengetahui di mana rinciannya. Cakupan: gagasan memasang induktor seri dengan kapasitor sehingga cabang menjadi induktif pada orde harmonisa tinggi dan berhenti menyedot arus harmonisa, konsep frekuensi penalaan reaktor detuned yaitu pasangan L dan C dipilih agar resonansi cabang berada di bawah harmonisa kuat pertama misalnya sekitar 189 Hz untuk rasio 7 persen agar orde 5 pada 250 Hz tidak lagi disedot cabang sebagai gambaran yang penurunannya milik Buku 11 Bab 13, efek samping positif yaitu pergeseran titik resonansi jaringan Bab 9 menjauhi orde berbahaya, efek yang wajib diperiksa yaitu kenaikan tegangan kerja kapasitor karena reaktor sehingga kelas tegangannya naik, rujukan tegas perhitungan dan pemilihan rinci ke Buku 11 Bab 13, dan latihan menyatakan alasan pemasangan reaktor untuk dua kasus spektrum. Kedalaman: dua latihan penyataan alasan dengan penjelasan konsep dua paragraf. Notasi: rasio penalaan dinyatakan persen sebagai gambaran; f penalaan hertz; kenaikan tegangan kapasitor dinyatakan arah tanpa angka rinci. Asumsi dan batas: subbab ini gambaran sadar solusi bukan panduan perancangan; seluruh perhitungan menjadi Buku 11 Bab 13 sesuai rujukan kerangka. Kesalahan umum: memasang reaktor tanpa menaikkan kelas tegangan kapasitor sehingga kapasitor bekerja di atas nominalnya. Keterkaitan: memakai Bab 9 dan subbab A sampai C; penurunan f_t = f/√(rasio) dan pasangan 7 persen orde 5 menjadi Buku 11 Bab 13 subbab B sesuai revisi kerangka V-4.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Arus Kapasitor pada Kondisi Harmonisa dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan arus kapasitor terdistorsi lengkap dengan penilaian kelayakan. Cakupan: kasus bank 25 kvar 220 volt pada busbar dengan tegangan dasar 220 volt plus harmonisa orde 5 sebesar 6 persen dan orde 7 sebesar 4 persen; arus dasar kapasitor sekitar 65,6 ampere; arus orde 5 yaitu V₅/|Z_C(5)| sekitar 19,7 ampere; arus orde 7 sekitar 18,3 ampere; arus efektif total √(65,6² + 19,7² + 18,3²) sekitar 71 ampere atau 1,08 kali nominal; penilaian terhadap batas gambaran 1,3 kali yaitu masih aman tetapi kelonggaran tinggal sedikit; dan rekomendasi memantau spektrum bila beban elektronik bertambah. Kedalaman: satu kasus penuh enam langkah dengan penilaian dan rekomendasi. Notasi: V_h volt dari persen eksplisit; |Z_C(h)| ohm per orde; I_h dan I_C ampere efektif; rasio terhadap nominal dua desimal. Asumsi dan batas: tanpa resonansi yaitu V_h dianggap sama dengan spektrum sumber; bila orde resonansi Bab 9 dekat orde 5 atau 7 maka V_h teramplifikasi dan perhitungan ini konservatif ke arah tidak aman sehingga analisis Buku 11 wajib. Kesalahan umum: menjumlahkan arus per orde secara aritmetik sehingga total tertaksir berlebih. Keterkaitan: merangkum Bab 11 dengan alat Bab 9 dan Buku 4 Bab 9; kasus dengan reaktor pelindung dihitung di Buku 11 Bab 13 dan pengukuran spektrumnya Buku 12 Bab 9.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Evaluasi Ekonomi Sederhana Penghematan Rugi</strong></summary>
+
+**Fokus bab:** Menyusun evaluasi ekonomi koreksi faktor daya dari komponen biaya sampai waktu balik modal.
+
+**Capaian bab:** Pembaca mampu mengidentifikasi komponen biaya, menghitung penghematan energi, mengestimasi investasi, dan menghitung waktu balik modal sederhana.
+
+**Batas bab:** Evaluasi sederhana arus tunai tanpa diskonto; analisis finansial lengkap dan tarif komersial rinci di luar cakupan seri.
+
+<details>
+<summary>A. Mengidentifikasi Komponen Biaya yang Dipengaruhi Faktor Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat mendaftar komponen biaya yang bergerak oleh faktor daya sebelum menghitung apa pun. Cakupan: senarai komponen yaitu denda atau tarif reaktif bila cos φ di bawah ambang utilitas yang skemanya gambaran dan perlu verifikasi ketentuan setempat, biaya energi rugi I²R yang turun setelah koreksi sesuai Bab 3, biaya kapasitas yaitu kemungkinan penundaan upgrade transformator atau penambahan daya tersambung sesuai Bab 2 subbab C, biaya pemeliharaan dan umur peralatan yang membaik karena arus dan panas turun, dan biaya investasi bank kapasitor beserta pengendali dan pemasangannya sebagai sisi pengeluaran, penegasan pemisahan komponen yang masuk perhitungan kuantitatif dan yang dicatat kualitatif, dan latihan mengklasifikasikan enam item biaya ke dalam kategori penghematan atau pengeluaran. Kedalaman: enam latihan klasifikasi dengan penandaan kuantitatif atau kualitatif. Notasi: komponen dinamai konsisten dan dirujuk ke bab perhitungannya; mata uang rupiah untuk contoh dengan penandaan angka contoh. Asumsi dan batas: struktur tarif dan denda sangat bergantung utilitas dan regulasi sehingga seluruh butir tarif ditandai perlu verifikasi Bab 14. Kesalahan umum: menghitung hanya denda yang hilang padahal penghematan rugi dan kapasitas sering lebih besar untuk industri. Keterkaitan: memakai Bab 2 dan Bab 3; komponen kuantitatif dihitung subbab B dan C lalu digabung subbab D.
+
+</details>
+
+<details>
+<summary>B. Menghitung Penghematan Energi Kilowatt-Jam dari Rugi yang Turun</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah penghematan daya rugi menjadi energi dan nilai uang tahunan. Cakupan: alur perhitungan penghematan kW dari Bab 3 subbab C dikali jam operasi tahunan menjadi kWh dikali tarif rupiah per kWh menjadi penghematan rupiah tahunan, contoh kasus Bab 3 subbab E dengan penghematan 8,5 kW dan 6000 jam operasi yaitu 51.000 kWh per tahun lalu dikalikan tarif contoh yang perlu verifikasi, kehati-hatian bahwa jam operasi rugi adalah jam beban mengalir bukan jam kalender, komponen tambahan penghematan denda reaktif bila ada sebagai rupiah terpisah yang datanya dari utilitas, dan latihan menghitung penghematan tahunan tiga profil operasi. Kedalaman: tiga latihan perhitungan tahunan dengan pemisahan komponen rugi dan denda. Notasi: penghematan kW, jam per tahun, kWh, dan rupiah per tahun berurutan; tarif contoh ditandai; komponen dipisah baris. Asumsi dan batas: tarif dianggap tetap sepanjang tahun tanpa struktur blok waktu; tarif nyata berblok membuat perhitungan rinci yang di luar cakupan. Kesalahan umum: memakai 8760 jam kalender untuk beban yang hanya beroperasi satu giliran. Keterkaitan: memakai Bab 3 subbab C dan E; komponen ini menjadi pembilang waktu balik modal subbab D dan bagian laporan Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>C. Estimasi Biaya Investasi Bank Kapasitor dan Umur Pakainya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun estimasi investasi bank kapasitor lengkap dengan komponen dan umur pakainya. Cakupan: komponen investasi yaitu harga bank per kvar, pengendali faktor daya, panel dan pengaman, kabel dan pemasangan, serta komisioning, gambaran orde harga per kvar yang sangat bervariasi per pasar dan waktu sehingga wajib perlu verifikasi penawaran terkini dan tidak ditulis angka pasti di sini, umur pakai kapasitor daya sebagai gambaran 8 sampai 15 tahun bergantung suhu dan harmonisa yang perlu verifikasi lembar data, praktik meminta beberapa penawaran dan mencatat asumsi kurs bila komponen impor, dan latihan menyusun struktur estimasi untuk dua ukuran bank tanpa mengisi angka pasar. Kedalaman: dua latihan penyusunan struktur estimasi dengan daftar komponen lengkap. Notasi: komponen biaya sebagai senarai bernomor; umur tahun sebagai rentang gambaran; tidak ada angka rupiah pasti karena variasi pasar dan penanda perlu verifikasi dipasang eksplisit. Asumsi dan batas: subbab sengaja tidak memberi angka harga agar tidak menyesatkan; angka nyata diambil dari penawaran yang berlaku saat evaluasi. Kesalahan umum: memakai harga lama atau harga luar negeri tanpa penyesuaian sehingga waktu balik modal tampak terlalu pendek. Keterkaitan: memakai spesifikasi bank Bab 10 subbab E; komponen ini menjadi penyebut waktu balik modal subbab D dan bagian investasi Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>D. Perhitungan Waktu Balik Modal secara Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung waktu balik modal sederhana dan menafsirkan hasilnya untuk keputusan. Cakupan: rumus waktu balik modal sebagai investasi dibagi penghematan tahunan tanpa diskonto sebagai evaluasi orde pertama, contoh dengan investasi angka contoh dan penghematan dari subbab B yang menghasilkan waktu balik dalam tahun, kriteria penilaian umum bahwa proyek konservasi energi dengan balik modal di bawah umur pakai layak dipertimbangkan lanjut ke analisis lebih rinci, penyebutan keterbatasan metode sederhana yaitu mengabaikan nilai waktu uang, biaya pemeliharaan, dan penurunan kinerja sehingga keputusan final memerlukan analisis yang lebih lengkap di luar cakupan seri, dan latihan menghitung waktu balik tiga kasus. Kedalaman: tiga latihan perhitungan dengan satu pembahasan keterbatasan. Notasi: investasi rupiah; penghematan rupiah per tahun; waktu balik tahun satu desimal; umur pakai tahun dari subbab C sebagai pembanding. Asumsi dan batas: metode tanpa diskonto dinyatakan eksplisit sebagai penyederhanaan; angka investasi dalam latihan adalah angka contoh bukan harga pasar. Kesalahan umum: membandingkan waktu balik dengan umur kalender proyek bukan umur pakai komponen terlemah yaitu kapasitor. Keterkaitan: memakai subbab B dan C; perhitungan ini menjadi puncak evaluasi Bab 15 subbab E dan dasar rekomendasi subbab F.
+
+</details>
+
+<details>
+<summary>E. Contoh Evaluasi Ekonomi Koreksi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan satu evaluasi ekonomi utuh dari data teknis sampai kalimat rekomendasi. Cakupan: kasus pabrik Bab 3 subbab E dengan penghematan rugi 8,5 kW, 6000 jam operasi, tarif contoh sehingga penghematan energi rupiah tahunan dihitung dengan angka contoh yang ditandai, ditambah penghindaran denda reaktif angka contoh; investasi bank 62 kvar dengan komponen subbab C diisi angka contoh seragam untuk latihan; perhitungan waktu balik modal sekitar 1 sampai 2 tahun pada angka contoh; penilaian terhadap umur pakai 10 tahun sehingga layak; penyusunan kalimat rekomendasi tiga baris yang memisahkan fakta hitungan dari asumsi contoh; dan latihan mengulang evaluasi dengan satu parameter diubah. Kedalaman: satu evaluasi penuh enam langkah dengan pernyataan asumsi eksplisit dan satu latihan sensitivitas. Notasi: seluruh angka rupiah ditandai angka contoh latihan; satuan konsisten kW, kWh, rupiah, tahun; rekomendasi dibedakan dari hasil hitung dengan format kalimat. Asumsi dan batas: semua nilai uang adalah pedagogis; evaluasi nyata wajib memakai penawaran dan tarif berlaku yang perlu verifikasi. Kesalahan umum: menyajikan angka contoh sebagai estimasi pasar dalam dokumen sungguhan. Keterkaitan: merangkum Bab 12 dengan masukan Bab 3; evaluasi yang sama diulang pada data studi kasus Bab 15 subbab E sebagai latihan puncak.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Aspek Keselamatan dan Pelepasan Muatan Kapasitor Koreksi</strong></summary>
+
+**Fokus bab:** Membekali kesadaran dan prosedur minimum keselamatan bekerja pada bank kapasitor, khususnya energi tersimpan.
+
+**Capaian bab:** Pembaca mampu menjelaskan bahaya tegangan sisa, menghitung orde waktu pelepasan, dan menjalankan daftar periksa keselamatan minimum.
+
+**Batas bab:** Kesadaran dan prosedur minimum; prosedur keselamatan kerja rinci dan resmi milik berkas Keselamatan Kerja Kelistrikan.
+
+<details>
+<summary>A. Bahaya Energi Tersimpan pada Kapasitor yang Baru Diputus</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa bank kapasitor tetap berbahaya setelah diputus dari sumber. Cakupan: mekanisme bahwa kapasitor menyimpan energi W = ½CV² dan memutus sumber tidak menghilangkan muatan yang sudah tersimpan, tegangan sisa dapat bertahan pada nilai puncak saat pemutusan yaitu sekitar 311 volt untuk sistem 220 volt efektif, contoh menghitung energi tersimpan bank 25 kvar 220 volt yang ekuivalen kapasitansinya sekitar 1650 µF sehingga W sekitar 80 joule sebagai orde yang mampu menimbulkan cedera serius, perbandingan kualitatif bahwa puluhan joule pada tegangan ratusan volt berbahaya bagi tubuh manusia, dan rujukan tegas bahwa rincian fisiologis dan prosedur pertolongan milik berkas Keselamatan Kerja Kelistrikan, dan latihan menghitung energi tersimpan tiga bank berbeda kapasitas. Kedalaman: tiga latihan energi dengan satu pembahasan bahaya dua paragraf. Notasi: C farad dari konversi kvar dan volt melalui rumus Bab 5; V volt puncak dari efektif dengan faktor √2; W joule. Asumsi dan batas: perhitungan mengandaikan pemutusan pada puncak tegangan sebagai kasus terburuk; bank dengan resistansi pelepasan internal meluruh sendiri dengan waktu yang dihitung subbab B. Kesalahan umum: menganggap bank aman lima detik setelah breaker terbuka. Keterkaitan: memakai energi kapasitor Buku 5 Bab 10 subbab D dan rumus Bab 5 buku ini; waktu pelepasan subbab B dan prosedur rinci milik berkas Keselamatan Kerja Kelistrikan.
+
+</details>
+
+<details>
+<summary>B. Resistansi Pelepasan Muatan dan Waktu Tunggu yang Aman</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung orde waktu pelepasan muatan dan menetapkan waktu tunggu minimum. Cakupan: fungsi resistansi pelepasan yang dipasang permanen paralel dengan bank untuk menurunkan tegangan sisa dalam waktu tertentu setelah pemutusan, model peluruhan eksponensial v(t) = V₀ e^(−t/RC) dengan konstanta waktu τ = RC sebagai gambaran yang penurunan rincinya milik berkas rangkaian transien, contoh menghitung waktu turun dari 311 volt ke bawah 50 volt untuk bank dengan C sekitar 1650 µF dan R pelepasan 100 kiloohm yaitu sekitar 3τ atau 0,5 detik secara orde namun standar produk sering mensyaratkan waktu lebih panjang yang perlu verifikasi, praktik menetapkan waktu tunggu kerja beberapa menit sebagai margin berlapis di luar perhitungan, dan latihan menghitung waktu tunggu dua nilai R pelepasan. Kedalaman: dua latihan peluruhan dengan pembahasan margin berlapis. Notasi: τ = RC sekon; R kiloohm; C mikrofarad dengan konversi eksplisit; batas tegangan aman 50 volt disebut sebagai gambaran batas sentuh yang perlu verifikasi standar setempat. Asumsi dan batas: model RC murni mengabaikan induktansi dan rekatapan pengaman; angka batas aman dan waktu tunggu resmi mengikuti standar keselamatan setempat. Kesalahan umum: menghitung waktu tunggu hanya 3τ lalu bekerja tanpa verifikasi tegangan nol. Keterkaitan: memakai subbab A; verifikasi tegangan menjadi subbab C dan model transien lengkap milik berkas rangkaian orde satu di luar cakupan seri.
+
+</details>
+
+<details>
+<summary>C. Prosedur Verifikasi Tidak Ada Tegangan sebelum Menyentuh</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan langkah verifikasi tegangan nol sebagai syarat mutlak sebelum menyentuh bagian bank. Cakupan: urutan konsep yaitu putus dan kunci sumber, tunggu waktu pelepasan subbab B, verifikasi tidak ada tegangan dengan alat ukur yang tepat pada setiap fasa ke fasa dan fasa ke bumi pada sisi kerja, uji alat verifikasi sebelum dan sesudah pemakaian pada sumber dikenal untuk memastikan alat tidak rusak, dan hanya setelah semua itu pekerjaan boleh dimulai dengan tetap memasang pembumian kerja bila prosedur setempat mensyaratkan, penegasan bahwa gambaran ini bukan pengganti prosedur resmi dan seluruh rincian milik berkas Keselamatan Kerja Kelistrikan, dan latihan mengurutkan enam langkah prosedur verifikasi. Kedalaman: satu latihan pengurutan enam langkah dengan penjelasan alasan tiap langkah. Notasi: langkah dinomori; istilah pembumian kerja didefinisikan satu kalimat; alat verifikasi disebut tanpa merek. Asumsi dan batas: urutan bersifat konsep minimum; prosedur resmi setempat dan izin kerja selalu mengikat dan perlu verifikasi. Kesalahan umum: memverifikasi hanya satu pasangan terminal lalu menganggap seluruh bank mati. Keterkaitan: memakai subbab B; daftar periksa minimum subbab E; prosedur lengkap dan resmi milik berkas Keselamatan Kerja Kelistrikan.
+
+</details>
+
+<details>
+<summary>D. Batas Cakupan: Prosedur Rinci Milik Berkas Keselamatan Kerja Kelistrikan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengetahui dengan tegas batas buku ini dalam topik keselamatan dan memetakan keperluan lanjutnya. Cakupan: senarai topik yang sengaja tidak dibahas yaitu klasifikasi bahaya busur listrik, alat pelindung diri per kelas tegangan, prosedur izin kerja dan penguncian-penandaan rinci, pertolongan pertama sengatan listrik, kompetensi dan sertifikasi pekerja, dan regulasi keselamatan kerja nasional, rujukan tiap topik ke berkas Keselamatan Kerja Kelistrikan dengan pernyataan bahwa berkas itu pemilik sah seluruh prosedur resmi, alasan pembatasan yaitu keselamatan menuntut dokumen prosedural utuh bukan pengantar yang terpotong, dan latihan memetakan lima kebutuhan kerja ke berkas rujukannya. Kedalaman: lima latihan pemetaan dengan penjelasan batas dua paragraf. Notasi: topik keselamatan dinamai dengan istilah Indonesia baku; penguncian-penandaan disebut sebagai padanan prosedur lockout-tagout satu kali untuk pencarian rujukan. Asumsi dan batas: tidak ada prosedur keselamatan yang boleh dijalankan hanya bermodal bab ini; bab ini hanya membangun kesadaran dan arah rujukan. Kesalahan umum: menganggap pengetahuan pengantar cukup untuk memimpin pekerjaan bertegangan. Keterkaitan: menutup subbab A sampai C dengan pagar rujukan; berkas Keselamatan Kerja Kelistrikan berada pada kategori yang sama dalam direktori blueprint ini.
+
+</details>
+
+<details>
+<summary>E. Daftar Periksa Keselamatan Minimum untuk Pekerjaan Kapasitor</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun dan memakai daftar periksa keselamatan minimum sebagai kebiasaan kerja. Cakupan: daftar periksa tujuh butir sebagai senarai bernomor yaitu pastikan kompetensi dan izin, putus dan kunci sumber, verifikasi alat ukur sebelum pakai, tunggu waktu pelepasan, verifikasi tegangan nol semua pasangan terminal, pasang pembumian kerja bila disyaratkan, dan catat setiap langkah pada formulir kerja, latihan menyusun daftar periksa versi pribadi dari tujuh butir tersebut dengan kolom verifikasi, penegasan bahwa daftar minimum tidak menggantikan prosedur resmi subbab D, kebiasaan meninjau ulang daftar setelah setiap pekerjaan sebagai umpan balik, dan latihan menilai tiga cuplikan laporan kerja terhadap daftar periksa. Kedalaman: dua latihan yaitu penyusunan daftar pribadi dan penilaian tiga laporan. Notasi: butir dinomori 1 sampai 7; kolom verifikasi dinyatakan ada atau tidak beserta paraf; tidak ada simbol teknik lain. Asumsi dan batas: daftar berlaku untuk pekerjaan bank kapasitor tegangan rendah instalasi; tegangan menengah dan tinggi menuntut prosedur tambahan milik berkas Keselamatan Kerja Kelistrikan. Kesalahan umum: mencontreng daftar tanpa benar-benar menjalankan butirnya yaitu formalisme yang justru berbahaya. Keterkaitan: merangkum Bab 13; daftar ini menjadi bagian rencana kerja studi kasus Bab 15 subbab F dan kebiasaan verifikasi Buku 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Gambaran Standar dan Aturan Faktor Daya</strong></summary>
+
+**Fokus bab:** Memberi peta lanskap regulasi faktor daya dan keterampilan menelusuri dokumen resmi yang berlaku.
+
+**Capaian bab:** Pembaca mampu menggambarkan jenis ketentuan yang lazim ada, menyadari status gambaran seluruh isinya, dan menelusuri dokumen regulasi terkini secara mandiri.
+
+**Batas bab:** Gambaran dan cara penelusuran; tidak ada satu pun angka atau ketentuan di bab ini yang boleh dikutip sebagai aturan resmi tanpa verifikasi dokumen sumber.
+
+<details>
+<summary>A. Ketentuan Umum Batas Faktor Daya Minimum Pelanggan (perlu verifikasi dokumen resmi)</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali bentuk ketentuan batas faktor daya minimum yang lazim ada tanpa mengutip angka sebagai aturan. Cakupan: gambaran bahwa perjanjian jual beli tenaga listrik lazim memuat batas cos φ minimum pelanggan misalnya pada orde 0,85 tertinggal dengan angka pasti berbeda per golongan tarif dan per negara yang seluruhnya perlu verifikasi dokumen resmi, bentuk ketentuan biasanya disertai periode pengukuran dan pengecualian golongan tertentu, konsekuensi umum pelanggaran batas yaitu pengenaan biaya reaktif sesuai subbab B, cara membaca ketentuan yaitu temukan dokumen tarif berlaku lalu periksa pasal faktor dayanya, dan latihan menyusun tiga pertanyaan penelusuran untuk menemukan angka resmi yang berlaku bagi satu golongan pelanggan. Kedalaman: tiga latihan penyusunan pertanyaan penelusuran dengan penjelasan bentuk ketentuan dua paragraf. Notasi: angka disebut sebagai orde gambaran dengan penanda perlu verifikasi pada setiap kemunculan; istilah golongan tarif dipakai generik tanpa nama produk regulasi. Asumsi dan batas: seluruh isi subbab gambaran umum lintas yurisdiksi bukan pernyataan aturan Indonesia yang berlaku hari ini; dokumen resmi ditelusuri melalui subbab E. Kesalahan umum: menulis angka gambaran ke dalam dokumen kontrak atau laporan resmi. Keterkaitan: memakai konsep cos φ Bab 7; skema biaya pelanggarannya subbab B dan cara penelusuran dokumennya subbab E.
+
+</details>
+
+<details>
+<summary>B. Gambaran Skema Tarif Reaktif dan Denda Faktor Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali bentuk-bentuk skema pembiayaan daya reaktif yang lazim dipakai utilitas. Cakupan: gambaran tiga bentuk skema yaitu biaya kvarh atau kVAh berlebih di atas ambang, denda persentase dari tagihan aktif bila cos φ rata-rata di bawah batas, dan tarif ganda aktif-reaktif terpisah untuk pelanggan besar, penjelasan bahwa bentuk apa pun tujuannya sama yaitu membuat pelanggan menanggung biaya arus reaktif yang dihasilkannya, catatan bahwa pelanggan rumah tangga kecil umumnya tidak dikenakan skema reaktif sehingga masalahnya adalah rugi dan kapasitas sistem, penegasan bahwa angka ambang dan tarif seluruhnya perlu verifikasi dokumen tarif berlaku, dan latihan mengklasifikasikan tiga cuplikan klausul tarif ke bentuk skemanya. Kedalaman: tiga latihan klasifikasi skema dengan penjelasan tujuan satu paragraf. Notasi: bentuk skema dinamai konsisten; satuan kvarh dan kVAh disebut sebagai satuan penagihan reaktif pada kemunculan pertama; tidak ada angka tarif. Asumsi dan batas: cuplikan klausul dalam latihan adalah karangan pedagogis; klausul nyata diperoleh dari dokumen tarif yang ditelusuri subbab E. Kesalahan umum: menjanjikan penghematan denda kepada pelanggan rumah tangga yang sebenarnya tidak terkena skema reaktif. Keterkaitan: memakai subbab A; komponen denda ini masuk evaluasi ekonomi Bab 12 subbab B sebagai penghematan penghindaran.
+
+</details>
+
+<details>
+<summary>C. Standar Kualitas Daya yang Menyentuh Aspek Faktor Daya (perlu verifikasi)</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan hubungan faktor daya dengan dokumen standar kualitas daya secara umum. Cakupan: gambaran bahwa standar kualitas daya mengatur antara lain batas tegangan, frekuensi, harmonisa, dan ketidakseimbangan yang beberapa pasalnya beririsan dengan praktik koreksi faktor daya misalnya batas harmonisa yang membatasi pula pemasangan kapasitor polos, pengenalan bahwa standar internasional dan nasional ada berlapis dan nomor serta edisi yang berlaku perlu verifikasi karena selalu diperbarui, hubungan dengan buku ini yaitu risiko resonansi Bab 9 dan harmonisa Bab 11 adalah alasan mengapa standar kualitas daya wajib dibaca sebelum memasang bank besar, cara membaca standar yaitu mulai dari daftar isi lalu cari kata kunci faktor daya dan kapasitor, dan latihan menyusun tiga kata kunci penelusuran standar untuk satu rencana pemasangan. Kedalaman: tiga latihan kata kunci dengan penjelasan lapisan standar dua paragraf. Notasi: standar disebut generik tanpa nomor karena nomor berlaku perlu verifikasi; kata kunci sebagai istilah pencarian. Asumsi dan batas: tidak ada nomor standar yang dikutip agar tidak menyesatkan dengan edisi kedaluwarsa; penomoran ditelusuri melalui subbab E. Kesalahan umum: merujuk nomor standar dari ingatan atau dari dokumen lama tanpa memeriksa edisi berlaku. Keterkaitan: memakai Bab 9 dan Bab 11 sebagai konteks teknis; cara penelusuran dokumen subbab E; pengukuran kualitas dayanya Buku 12 dan analisisnya Buku 11.
+
+</details>
+
+<details>
+<summary>D. Posisi Aturan Lokal PLN dan Regulator Energi (perlu verifikasi dokumen terkini)</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan hierarki dokumen aturan faktor daya di Indonesia secara umum tanpa mengutip isinya. Cakupan: gambaran hierarki bahwa regulasi sektor ketenagalistrikan diterbitkan regulator, ketentuan tarif dan mutu layanan ditetapkan pemerintah berdasarkan usulan utilitas negara, dan aturan teknis sambungan serta perjanjian jual beli diterbitkan utilitas yaitu PLN sebagai gambaran posisi bukan kutipan isi, penjelasan bahwa angka faktor daya minimum dan skema reaktif bagi pelanggan Indonesia berada pada lapisan tarif dan perjanjian tersebut sehingga dokumen itulah yang wajib ditemukan, penegasan perlu verifikasi dokumen terkini karena edisi berubah seiring waktu, larangan mengutip bab ini sebagai sumber ketentuan, dan latihan menyusun jalur penelusuran tiga lapis untuk satu pertanyaan ketentuan. Kedalaman: satu latihan jalur penelusuran tiga lapis dengan penjelasan hierarki dua paragraf. Notasi: lapisan dokumen dinamai regulator, pemerintah, dan utilitas; nama PLN disebut sebagai utilitas negara yang posisinya gambaran. Asumsi dan batas: hierarki bersifat gambaran umum struktur regulasi; isi tiap dokumen tidak dikutip sama sekali dan wajib ditelusuri sendiri. Kesalahan umum: menyandarkan keputusan investasi pada gambaran hierarki tanpa membuka dokumen tarif yang berlaku. Keterkaitan: memakai subbab A sampai C bab ini; keterampilan penelusuran konkretnya menjadi Bab 14 subbab E dan catatan sumbernya dipakai laporan Bab 15 subbab F.
+
+</details>
+
+<details>
+<summary>E. Cara Menelusuri Dokumen Regulasi yang Berlaku saat Ini</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan prosedur penelusuran dokumen regulasi terkini secara mandiri dan terverifikasi. Cakupan: prosedur lima langkah yaitu identifikasi jenis dokumen yang dibutuhkan dari subbab A sampai D, cari di situs resmi penerbitnya yaitu regulator dan utilitas, periksa tanggal penetapan dan status berlaku pada dokumen, unduh dan baca pasal yang relevan dengan mencatat nomor dan tanggalnya, dan konfirmasi ke layanan pelanggan resmi bila meragukan, kebiasaan mencatat sumber dengan lengkap yaitu nama dokumen, nomor, tanggal, dan pasal agar temuan dapat diaudit ulang, peringatan terhadap sumber sekunder seperti blog dan dokumen salinan yang mungkin kedaluwarsa, dan latihan menerapkan prosedur untuk menemukan ketentuan faktor daya bagi satu golongan pelanggan fiktif sebagai skenario. Kedalaman: satu latihan skenario penelusuran lima langkah dengan format catatan sumber. Notasi: catatan sumber berformat nama, nomor, tanggal, pasal; tidak ada tautan atau angka ketentuan di buku ini. Asumsi dan batas: latihan bersifat skenario karena isi dokumen berubah; hasil penelusuran nyata selalu perlu verifikasi silang ke penerbit resmi. Kesalahan umum: mengutip dokumen turunan tanpa memeriksa apakah dokumen induknya masih berlaku. Keterkaitan: menutup Bab 14 dan menjadi keterampilan wajib untuk seluruh penanda perlu verifikasi di seri ini; hasil penelusuran menjadi lampiran laporan studi kasus Bab 15 subbab F.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Studi Kasus Perbaikan Faktor Daya Beban Industri dengan Angka Nyata</strong></summary>
+
+**Fokus bab:** Workshop terpadu memperbaiki faktor daya satu pabrik kecil dari data awal sampai rekomendasi bertahap dan rencana verifikasi.
+
+**Capaian bab:** Pembaca mampu menjalankan proyek koreksi lengkap secara hitungan termasuk pemeriksaan risiko dan evaluasi ekonomi.
+
+**Batas bab:** Satu fasa ekuivalen pedagogis sinusoidal dengan harmonisa diperiksa terpisah; versi tiga fasa penuh milik Buku 10; angka uang adalah contoh.
+
+<details>
+<summary>A. Data Pabrik: Daya Aktif, Faktor Daya Awal, dan Tegangan Suplai</summary>
+
+**Brief:** Tujuan: pembaca dapat menerima dan menata data awal proyek koreksi sebagai dasar seluruh langkah berikut. Cakupan: kasus pabrik pengolahan kecil dengan P = 150 kW pada cos φ 0,70 tertinggal, suplai digambarkan satu fasa ekuivalen 220 volt untuk pedagogi dengan catatan pabrik nyata tiga fasa dan perhitungan per fasanya identik polanya milik Buku 10, jam operasi 5000 jam per tahun, resistansi rantai layanan 0,04 ohm, daya hubung singkat titik pasang 3 MVA, dan profil beban minimum malam 40 persen; penataan data sebagai senarai bernomor besaran dan nilai; perhitungan besaran turunan awal yaitu S sekitar 214 kVA, Q sekitar 150 kvar, dan arus sekitar 974 ampere; dan pemeriksaan kelengkapan data terhadap kebutuhan langkah B sampai F. Kedalaman: satu penataan data penuh dengan tiga besaran turunan dan satu daftar periksa kelengkapan. Notasi: P kW; S kVA; Q kvar; arus ampere; jam per tahun; ohm; MVA; profil beban persen terhadap puncak. Asumsi dan batas: gambaran satu fasa ekuivalen dinyatakan eksplisit sebagai penyederhanaan pedagogis; angka uang dan tarif pada subbab E adalah contoh latihan. Kesalahan umum: mulai menghitung Q_c sebelum data profil beban minimum tersedia padahal itu penentu langkah bank. Keterkaitan: memakai rumus dasar Bab 2 subbab D; data ini menjadi masukan seluruh subbab berikut dan merangkum kebutuhan data Bab 7 dan Bab 9.
+
+</details>
+
+<details>
+<summary>B. Menghitung Q_c Target dan Kapasitansi Bank Kapasitor yang Diperlukan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung kebutuhan kompensasi dan kapasitansi bank dari data subbab A. Cakupan: pemilihan target 0,95 tertinggal dengan alasan Bab 7 subbab D; perhitungan Q_c = 150 × (tan 45,6° − tan 18,2°) sekitar 150 × (1,02 − 0,33) sekitar 104 kvar; perhitungan arus setelah koreksi sekitar 689 ampere dari I = P/(V cos φ); perhitungan kapasitansi total per fasa ekuivalen C = Q_c/(ωV²) sekitar 6800 µF; keputusan membagi menjadi bank bertahap enam langkah mengikuti pola Bab 10 subbab E dengan langkah terkecil cukup halus untuk beban minimum 40 persen; uji beban minimum yaitu Q_L malam sekitar 60 kvar sehingga langkah terkecil 12 kvar tidak menyebabkan leading; dan latihan mengulang perhitungan untuk target 0,90. Kedalaman: satu kasus penuh enam langkah dengan uji beban minimum dan satu latihan variasi target. Notasi: tan φ dari cos φ melalui identitas yang dinyatakan; Q_c kvar; C mikrofarad; arus ampere; langkah kvar dalam senarai. Asumsi dan batas: perhitungan sinusoidal; dampak harmonisa pada ukuran dan jenis bank diperiksa subbab C sebelum spesifikasi final. Kesalahan umum: menetapkan bank tetap 104 kvar tanpa uji beban minimum sehingga malam hari leading. Keterkaitan: memakai Bab 5 dan Bab 7; hasil uji resonansi dan harmonisa subbab C dapat mengubah spesifikasi menjadi bank dengan reaktor.
+
+</details>
+
+<details>
+<summary>C. Memeriksa Risiko Resonansi dan Arus Lebih Harmonisa</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan pemeriksaan risiko ganda sebelum spesifikasi bank dinyatakan final. Cakupan: perhitungan orde resonansi dengan S_sc = 3000 kVA dan Q_c = 104 kvar yaitu √(3000/104) sekitar 5,4 yang jatuh sangat dekat harmonisa orde 5 pada 250 Hz yaitu temuan kritis; penjelasan bahwa kedekatan ini akan mengamplifikasi tegangan dan arus harmonisa sesuai Bab 9 subbab C; evaluasi opsi yaitu memecah bank ke beberapa titik pasang sehingga Q_c per titik lebih kecil dan orde resonansinya naik, atau memasang reaktor detuned rasio 7 persen dengan rujukan perhitungan ke Buku 11 Bab 13, perhitungan arus kapasitor pada spektrum contoh subbab Bab 11 subbab E yang dengan amplifikasi menjadi tidak dapat diterima; dan keputusan rekomendasi bank dengan reaktor detuned. Kedalaman: satu kasus pemeriksaan penuh lima langkah dengan keputusan beralasan. Notasi: orde resonansi satu desimal; S_sc kVA; Q_c kvar; rasio reaktor persen sebagai gambaran merujuk Buku 11; arus kapasitor kelipatan nominal. Asumsi dan batas: S_sc angka contoh perlu verifikasi data utilitas; keputusan reaktor menuntut perhitungan rinci Buku 11 Bab 13 yang tidak diulang di sini. Kesalahan umum: melanjutkan spesifikasi bank polos karena perhitungan Q_c sudah benar padahal pemeriksaan resonansi gagal. Keterkaitan: memakai Bab 9 subbab B dan E serta Bab 11 subbab B sampai D; rekomendasi reaktor menjadi bagian laporan subbab F dan perhitungannya Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>D. Menghitung Penurunan Arus Saluran dan Penghematan Rugi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung manfaat arus dan rugi dari koreksi sebagai komponen ekonomi utama. Cakupan: penurunan arus dari 974 ke 689 ampere atau sekitar 29 persen; perhitungan rugi sebelum yaitu I²R = 974² × 0,04 sekitar 38,0 kW dan sesudah sekitar 19,0 kW; penghematan rugi sekitar 19 kW; perhitungan energi hemat tahunan 19 × 5000 jam = 95.000 kWh; pemeriksaan indikator persen rugi terhadap P sebelum sekitar 25 persen yang tinggi karena R contoh besar dan sesudah sekitar 12,5 persen; catatan bahwa pembebasan kapasitas transformator dari Bab 2 subbab E dihitung terpisah sebagai manfaat non-energi; dan latihan menghitung manfaat untuk profil data berbeda. Kedalaman: satu kasus penuh enam langkah dan satu latihan mandiri. Notasi: arus ampere; rugi dan hemat kW; energi kWh; persen rugi dua desimal; kapasitas kVA disebut terpisah. Asumsi dan batas: R contoh 0,04 ohm membuat persen rugi tinggi secara pedagogis; angka nyata sistem distribusi lebih kecil dan perlu verifikasi data lapangan. Kesalahan umum: menggandakan penghematan dengan menghitung energi yang sama sebagai penghematan tagihan dan kapasitas sekaligus. Keterkaitan: memakai Bab 3 dan Bab 2; angka penghematan ini menjadi masukan evaluasi subbab E.
+
+</details>
+
+<details>
+<summary>E. Evaluasi Ekonomi: Investasi, Penghematan, dan Waktu Balik Modal</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun evaluasi ekonomi studi kasus lengkap dengan pemisahan tegas angka contoh dari metode. Cakupan: komponen penghematan yaitu energi rugi 95.000 kWh per tahun dikali tarif contoh yang ditandai angka latihan misalnya menghasilkan nilai rupiah contoh, ditambah penghindaran denda reaktif angka contoh, ditambah nilai tunda upgrade kapasitas yang dicatat kualitatif; komponen investasi yaitu bank 104 kvar dengan reaktor detuned yang biaya per kvar-nya lebih tinggi daripada bank polos sebagai catatan arah tanpa angka pasar, ditambah panel, pengendali, pemasangan, dan komisioning dengan seluruh angka rupiah sebagai contoh latihan; perhitungan waktu balik modal sederhana investasi dibagi penghematan tahunan; penilaian terhadap umur pakai 10 tahun; dan pernyataan sensitivitas bahwa kenaikan tarif atau jam operasi memperpendek balik modal. Kedalaman: satu evaluasi penuh lima langkah dengan pernyataan status angka contoh di setiap butir uang. Notasi: rupiah per tahun dan rupiah investasi sebagai angka contoh bertanda; waktu balik tahun satu desimal; komponen dipisah baris penghematan dan pengeluaran. Asumsi dan batas: semua angka uang pedagogis; evaluasi nyata wajib memakai penawaran dan tarif berlaku sesuai Bab 12 subbab C dan Bab 14. Kesalahan umum: menghapus tanda angka contoh saat menyalin evaluasi ke dokumen sungguhan. Keterkaitan: memakai Bab 12 seluruhnya dan hasil subbab D; hasil evaluasi menjadi bahan rekomendasi subbab F.
+
+</details>
+
+<details>
+<summary>F. Menyusun Rekomendasi Koreksi Bertahap dan Rencana Verifikasinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menutup studi kasus dengan dokumen rekomendasi dan rencana verifikasi yang dapat dijalankan. Cakupan: struktur rekomendasi enam butir yaitu spesifikasi bank 104 kvar bertahap enam langkah dengan reaktor detuned rasio 7 persen yang perhitungannya merujuk Buku 11 Bab 13, titik pemasangan kombinasi terpusat dan per beban motor besar sesuai Bab 6 subbab A, setelan pengendali target 0,93 dengan pita mati dan tunda waktu dari Bab 10 subbab D, daftar perlengkapan dan keselamatan dari Bab 6 subbab C dan Bab 13 subbab E, ringkasan manfaat arus, rugi, energi, dan kapasitas dari subbab D, dan rencana verifikasi setelah komisioning yaitu pengukuran cos φ dan arus per keadaan beban, pemeriksaan spektrum harmonisa, dan pemantauan suhu kapasitor dengan rujukan alat ke Buku 12; latihan menyusun rekomendasi untuk profil pabrik berbeda. Kedalaman: satu penyusunan rekomendasi penuh enam butir dengan rencana verifikasi tiga kegiatan dan satu latihan. Notasi: butir rekomendasi dinomori; parameter setelan disebut dengan nilainya dari bab sumber; kegiatan verifikasi dinyatakan besaran yang diukur dan alatnya secara rujukan. Asumsi dan batas: rekomendasi bersifat hitungan di atas kertas; pelaksanaan menuntut survei lapangan, penawaran, dan izin kerja yang sah. Kesalahan umum: menyerahkan rekomendasi tanpa rencana verifikasi sehingga keberhasilan koreksi tidak pernah terkonfirmasi. Keterkaitan: merangkum Buku 6 seluruhnya; verifikasi pengukuran menjadi Buku 12, perhitungan reaktor Buku 11 Bab 13, dan versi tiga fasa pabrik nyata Buku 10.
+
+</details>
+
+</details>
+
+</details>
