@@ -3361,7 +3361,7 @@
 
 **Capaian:** Pembaca mampu menyusun integral untuk perpindahan dan kerja sederhana, memilih batas integrasi yang benar, dan memeriksa satuan serta kewajaran hasil.
 
-**Batas:** Aplikasi satu variabel dengan besaran sederhana; aplikasi geometri berupa panjang busur dan volume benda putar ada di Buku 8 Bab 1-3.
+**Batas:** Aplikasi satu variabel dengan besaran sederhana; aplikasi geometri berupa panjang busur dan volume benda putar ada di Buku 8 Bab 6-10.
 
 <details>
 <summary>A. Perpindahan dan Jarak Tempuh melalui Integral Kecepatan</summary>
@@ -4243,245 +4243,927 @@
 <details>
 <summary><strong>Buku 8: Aplikasi Integral</strong></summary>
 
-**Fokus:** Memodelkan luas, volume, panjang, kerja, massa, dan akumulasi dengan membangun elemen diferensial yang tepat.
+**Fokus:** Memodelkan luas, volume, panjang, kerja, massa, tekanan, dan akumulasi dengan membangun elemen diferensial yang tepat, serta menangani integral tak wajar beserta uji kekonvergenan dan nilai utama Cauchy.
 
-**Prasyarat:** Buku 6 dan 7; kuasai integral tentu, pemilihan batas, dan teknik antiturunan dasar.
+**Prasyarat:** Buku 6 dan 7; kuasai integral tentu, pemilihan batas, limit, dan teknik antiturunan dasar.
+
+**Batas:** Berfokus pada aplikasi integral satu variabel dan integral tak wajar beserta uji kekonvergenan dasarnya; barisan dan deret bilangan dibahas di Buku 9, deret Taylor dan Maclaurin di Buku 10, sedangkan integral lipat, koordinat polar, dan analisis vektor ada di buku lanjut di luar seri ini.
 
 <details>
-<summary><strong>Bab 1: Luas daerah antara kurva</strong></summary>
+<summary><strong>Bab 1: Peta Aplikasi & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan keluarga aplikasi integral yang dibahas di buku ini beserta prasyarat membangun elemen diferensial.
+
+**Capaian:** Pembaca mampu menyebutkan keluarga aplikasi integral, mengenali prasyarat yang belum dikuasai, dan membangun elemen diferensial sederhana sebelum menghitung.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; integral tak wajar diperkenalkan sebagai keluarga tersendiri pada Bab 2 sampai Bab 5, dan setiap aplikasi dibahas tuntas pada babnya.
 
 <details>
-<summary>A. Irisan Vertikal dan Rumus Luas ∫(Atas−Bawah)dx</summary>
+<summary>A. Peta Enam Keluarga Aplikasi Integral</summary>
 
-**Brief:** Gambar daerah dan bagi dengan irisan vertikal; satu irisan memberi tinggi f_atas(x)−f_bawah(x) dan lebar dx. Tetapkan batas dari titik potong; latihan meminta sketsa berlabel sebelum integral dibentuk.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap aplikasi integral pada keluarga asalnya, yaitu luas dan volume geometri, panjang busur dan luas permukaan, kerja dan tekanan fluida, pusat massa dan momen, akumulasi besaran dari laju, serta integral tak wajar. Cakupan: diagram alur dari besaran terukur ke bentuk integral beserta satu contoh pengenal tiap keluarga. Kedalaman: peta disajikan sebagai rujukan yang diisi ulang pada Bab 20, bukan ringkasan rumus. Notasi: penulisan integral tentu beserta satuan besaran yang dihitung agar dimensi jawaban selalu tampak. Asumsi dan batas: hanya besaran satu variabel yang dibahas; medan vektor, massa jenis ruang, dan integral lipat berada di luar cakupan. Kesalahan umum: memilih rumus sebelum menetapkan besaran yang dicari sehingga satuan jawaban tidak dapat diperiksa. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 19 dan ditutup kembali sebagai sintesis.
 
 </details>
 
 <details>
-<summary>B. Irisan Horizontal dan Rumus Luas ∫(Kanan−Kiri)dy</summary>
+<summary>B. Prasyarat: Integral Tentu, Batas, dan Teknik Antiturunan</summary>
 
-**Brief:** Tulis kurva sebagai x fungsi y bila irisan horizontal lebih sederhana, lalu integrasikan x_kanan(y)−x_kiri(y). Gunakan daerah yang perlu diselesaikan terhadap y; cek bahwa setiap irisan berada sepenuhnya di dalam daerah.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali perkakas Buku 6 dan Buku 7 yang wajib tersedia sebelum menempuh aplikasi. Cakupan: penulisan integral tentu, penentuan batas dari titik potong, limit sebagai dasar integral tak wajar, dan pemilihan teknik antiturunan beserta rujukan babnya di Buku 7. Kedalaman: disertakan diagnosa berupa lima soal pemanasan yang menandai bagian mana yang perlu diulang. Notasi: penulisan batas integrasi secara eksplisit dan penyebutan satuan pada hasil akhir. Asumsi dan batas: teknik antiturunan dianggap sudah tersedia; bila belum, pembaca diarahkan membaca ulang bab terkait di Buku 7. Kesalahan umum: melompat ke aplikasi dengan limit yang belum dipahami sehingga integral tak wajar dianggap sekadar integral biasa. Keterkaitan: menjadi penyaring kesiapan bagi Bab 2 dan seluruh bab aplikasi berikutnya.
+
+</details>
+
+<details>
+<summary>C. Membangun Elemen Diferensial sebelum Menghitung</summary>
+
+**Brief:** Tujuan: pembaca membiasakan diri menuliskan elemen dA, dV, ds, dW, dF, dan dM beserta alasannya sebelum menyusun integral. Cakupan: latihan membangun elemen dari sketsa berupa irisan tipis, pengecekan dimensi elemen, dan pemeriksaan bahwa penjumlahan elemen menghasilkan besaran yang dicari. Kedalaman: setiap latihan diakhiri penerjemahan elemen menjadi integral tentu dengan batas yang dibaca dari gambar. Notasi: penulisan elemen lengkap dengan faktor ketebalan dx, dy, atau ds agar peran variabel integrasi jelas. Asumsi dan batas: pendekatan elemen tipis hanya sah bila suku sisa lenyap saat ketebalan menuju nol; anggapan itu dinyatakan sebagai bagian penalaran. Kesalahan umum: menuliskan rumus jadi tanpa dapat menjelaskan sumber tiap faktornya. Keterkaitan: menjadi keterampilan inti yang dipakai di Bab 6 sampai Bab 17 dan diperiksa kembali di Bab 19.
+
+</details>
+
+<details>
+<summary>D. Membaca Konteks: Geometri, Fisika, dan Data</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan kalimat soal menjadi besaran, satuan, dan variabel sebelum memilih rumus. Cakupan: contoh konteks geometri, konteks fisika dengan satuan SI, dan konteks data berupa laju atau kerapatan bertahap. Kedalaman: penekanan pada penulisan daftar besaran yang diketahui sebelum langkah pengerjaan dimulai. Notasi: penulisan satuan seperti meter, joule, newton, kilogram, dan satuan turunannya secara konsisten. Asumsi dan batas: pembahasan dibatasi pada konteks yang dapat dimodelkan oleh integral satu variabel. Kesalahan umum: mencampur satuan panjang dan berat sehingga jawaban meleset faktor gravitasi atau faktor konversi. Keterkaitan: menyiapkan Bab 12 dan Bab 13 yang paling rawan kekeliruan satuan serta menjadi bekal studi kasus Bab 17.
+
+</details>
+
+<details>
+<summary>E. Alur Belajar Buku 8 dan Kriteria Kemandirian</summary>
+
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan serta kriteria terukur kapan suatu aplikasi dianggap dikuasai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan tiap bab, dan daftar periksa berupa jenis soal yang harus dapat diselesaikan tanpa contoh. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya menyusun tiga model volume berbeda untuk satu daerah dan memverifikasi kesetaraan hasilnya. Notasi: penyebutan bab dengan nama aplikasinya agar peta tetap terbaca saat dipakai kembali. Asumsi dan batas: alur bersifat anjuran; pembaca dengan bekal kuat dapat masuk langsung ke Bab 6 atau Bab 12. Kesalahan umum: melewati bagian peta dan jebakan lalu merasa aplikasi sudah kuasai padahal pemodelannya belum terlatih. Keterkaitan: membuka buku dan diuji kembali melalui kriteria penilaian di Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Integral Tak Wajar: Batas Tak Hingga</strong></summary>
+
+**Fokus:** Mendefinisikan integral tak wajar tipe pertama melalui limit dan menilai kekonvergenannya.
+
+**Capaian:** Pembaca mampu menuliskan integral tak wajar sebagai limit, mengevaluasinya secara simbolik, dan menyatakan dengan tegas apakah integralnya konvergen (beserta nilainya) atau divergen.
+
+**Batas:** Dibatasi pada batas tak hingga dan integran yang kontinu pada selang berhingga mana pun; diskontinuitas integran dibahas di Bab 3 dan uji perbandingan di Bab 4.
+
+<details>
+<summary>A. Definisi Integral Tak Wajar pada Batas Tak Hingga</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan integral tak wajar tipe pertama sebagai limit dari integral tentu berhingga dan menjelaskan mengapa definisi itu diperlukan. Cakupan: definisi untuk batas atas tak hingga, batas bawah tak hingga negatif, dan kedua batas tak hingga, beserta syarat kedua bagian harus konvergen sendiri. Kedalaman: setiap contoh diawali penggantian batas tak hingga oleh variabel b lalu pengambilan limit, sehingga alur limit terlihat. Notasi: penulisan limit b menuju tak hingga secara eksplisit sebelum limit dievaluasi. Asumsi dan batas: integran harus terdefinisi pada setiap selang berhingga; titik yang membuat integran lenyap tidak diabaikan. Kesalahan umum: menuliskan tak hingga sebagai batas evaluasi seolah bilangan biasa lalu kehilangan langkah limit. Keterkaitan: menjadi dasar Bab 3, Bab 4, dan Bab 5 serta dipakai Buku 9 untuk deret.
+
+</details>
+
+<details>
+<summary>B. Kekonvergenan melalui Limit dan Notasi yang Tepat</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan status konvergensi secara tegas berdasarkan nilai limit dan menuliskannya dengan notasi yang benar. Cakupan: contoh limit berhingga, limit tak hingga, dan limit yang tidak ada karena berosilasi, beserta tafsir masing-masing terhadap integral asal. Kedalaman: ditunjukkan bahwa divergen bukan berarti proses gagal, melainkan nilai integral tidak berhingga atau tidak ada. Notasi: penulisan kesimpulan berupa kalimat konvergen dengan nilai tertentu atau divergen, tanpa menuliskan tanda sama dengan untuk kasus divergen. Asumsi dan batas: status ditentukan dari limit, bukan dari bentuk integran yang tampak mengecil. Kesalahan umum: menyimpulkan konvergen hanya karena integran menuju nol, padahal luas ekornya tetap dapat tak berhingga. Keterkaitan: mencakup penataan argumen yang dipakai ulang pada uji deret di Buku 9.
+
+</details>
+
+<details>
+<summary>C. Integral Tak Wajar Bentuk Eksponen dan Rasional</summary>
+
+**Brief:** Tujuan: pembaca dapat mengevaluasi integral tak wajar dengan integran eksponen negatif dan pangkat rasional. Cakupan: contoh yang memuat eksponen menurun, contoh dengan pangkat p pada penyebut, dan contoh yang memerlukan substitusi lebih dahulu sebelum limit diambil. Kedalaman: ditampilkan nilai ambang p yang memisahkan konvergensi dan divergensi sebagai temuan yang dijelaskan, bukan dihafal. Notasi: penulisan limit pada batas tak hingga tetap disertakan meski hasilnya langsung terlihat. Asumsi dan batas: substitusi hanya dilakukan setelah batas diubah menjadi variabel berhingga. Kesalahan umum: melakukan substitusi pada variabel yang batasnya masih tak hingga sehingga aturan substitusi batas tidak lagi sah. Keterkaitan: memakai kembali teknik Buku 7 Bab 3 dan menjadi bahan pembanding di Bab 4.
+
+</details>
+
+<details>
+<summary>D. Integral Tak Wajar dengan Beberapa Batas Tak Hingga</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani integral dengan kedua batas tak hingga atau integran yang perlu dipecah pada titik tertentu. Cakupan: pemecahan integral pada titik sebarang, penulisan dua integral tak wajar yang harus konvergen keduanya, dan contoh yang konvergen meski integran tidak simetris. Kedalaman: ditunjukkan bahwa divergensi salah satu bagian sudah cukup membuat keseluruhan divergen. Notasi: penulisan pemecahan selang dengan titik pemisah yang dinyatakan sebelum penilaian. Asumsi dan batas: titik pemisah dipilih di dalam domain integran dan tidak boleh titik singular. Kesalahan umum: memakai simetri untuk membatalkan bagian yang divergen sehingga muncul kesimpulan konvergen yang keliru. Keterkaitan: menyiapkan Bab 5 tentang limit simetris dan Bab 4 tentang uji pembanding.
+
+</details>
+
+<details>
+<summary>E. Kaitan dengan Deret dan Kriteria Awal Konvergensi</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat hubungan antara kekonvergenan integral tak wajar dan deret sebagai dua bentuk akumulasi pada ranah tak berhingga. Cakupan: perbandingan jumlah parsial dengan integral di atas dan di bawah indeks, serta gambaran awal mengapa keduanya menguji hal yang sama. Kedalaman: pembahasan dibatasi pada gagasan perbandingan, sedangkan uji deret yang lengkap diserahkan ke Buku 9. Notasi: penulisan integral sebagai pembatas jumlah parsial dan penulisan suku deret sebagai tinggi persegi panjang. Asumsi dan batas: fungsi pembanding harus positif, menurun, dan kontinu agar pembatasannya sah. Kesalahan umum: menganggap nilai integral dan jumlah deret selalu sama, padahal yang dibandingkan adalah status konvergensinya. Keterkaitan: menjadi jembatan resmi ke Buku 9 dan menyiapkan uji integral pada bab tersebut.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Integral Tak Wajar: Diskontinuitas</strong></summary>
+
+**Fokus:** Menangani integral tak wajar tipe kedua, yaitu integran yang tidak terbatas pada atau di dalam selang integrasi.
+
+**Capaian:** Pembaca mampu mengenali titik singular, memecah selang, menuliskan limit satu sisi yang tepat, dan menetapkan status konvergensi.
+
+**Batas:** Dibatasi pada singularitas integran satu variabel; uji pembanding untuk kasus ini dirangkum di Bab 4, dan nilai utama Cauchy dibahas di Bab 5.
+
+<details>
+<summary>A. Integran yang Tidak Terbatas di Ujung Selang</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan integral dengan singularitas di batas bawah atau batas atas sebagai limit satu sisi. Cakupan: definisi untuk singularitas di batas, contoh pangkat negatif pada penyebut, dan perbandingan dengan integral tak wajar tipe pertama. Kedalaman: ditunjukkan bahwa pendekatan limit harus dari dalam selang, bukan dari luar. Notasi: penulisan limit b menuju batas singular dari arah dalam selang, misalnya limit dari kiri pada batas atas. Asumsi dan batas: integran harus terintegralkan pada setiap selang tertutup bagian dalam selang asal. Kesalahan umum: langsung menerapkan Teorema Dasar Kalkulus pada batas yang memuat titik singular. Keterkaitan: melengkapi Bab 2 dan menjadi bahan utama Bab 4 subbab D.
+
+</details>
+
+<details>
+<summary>B. Singularitas di Tengah Selang dan Pemecahan Wajib</summary>
+
+**Brief:** Tujuan: pembaca dapat memecah selang pada titik singular di tengah dan menilai masing-masing bagian secara terpisah. Cakupan: contoh dengan penyebut yang lenyap di titik dalam, penulisan dua limit satu sisi, dan penilaian status setiap bagian. Kedalaman: ditunjukkan bahwa kedua bagian harus konvergen agar integral keseluruhan konvergen. Notasi: penulisan titik pemecah c dan dua integral berlimit dengan arah yang berlawanan. Asumsi dan batas: jika titik singular berada di luar selang, integralnya bukan tak wajar dan tidak perlu dipecah. Kesalahan umum: memecah pada titik yang bukan singular sehingga muncul pekerjaan tambahan tanpa alasan. Keterkaitan: menyiapkan Bab 5 yang justru mendefinisikan nilai simetris pada titik singular tersebut.
+
+</details>
+
+<details>
+<summary>C. Contoh Campuran dan Penggabungan Dua Tipe</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani integral yang sekaligus memuat batas tak hingga dan singularitas integran. Cakupan: contoh yang menuntut pemecahan pada titik singular lalu pengambilan limit di batas tak hingga, serta pemeriksaan tiap bagian secara terpisah. Kedalaman: disusun prosedur berurutan, yaitu identifikasi semua sumber ketakwajaran, pecah selang, lalu nilai setiap bagian. Notasi: penulisan daftar sumber ketakwajaran sebagai langkah pertama sebelum perhitungan. Asumsi dan batas: penggabungan hanya sah bila seluruh bagian konvergen; bila satu bagian divergen, keseluruhan dinyatakan divergen. Kesalahan umum: menilai hanya satu bagian lalu menyimpulkan status keseluruhan. Keterkaitan: menjadi latihan puncak bagi Bab 2 dan Bab 3 sebelum masuk uji pembanding.
+
+</details>
+
+<details>
+<summary>D. Kekonvergenan Tipe Kedua dan Nilai Ambang Pangkat</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan nilai ambang pangkat yang memisahkan konvergensi dan divergensi pada singularitas. Cakupan: pengujian beberapa nilai pangkat, penyusunan kesimpulan umum, dan pemeriksaan melalui perbandingan langsung untuk satu nilai pada tiap sisi ambang. Kedalaman: hasil ambang dinyatakan sebagai pedoman yang diturunkan, bukan rumus hafalan, dan dibandingkan dengan ambang pada Bab 2. Notasi: penulisan pangkat p sebagai parameter dan penulisan syarat p yang membuat limit berhingga. Asumsi dan batas: berlaku untuk singularitas di batas selang yang berhingga; singularitas di dalam selang diperlakukan sebagai gabungan dua kasus. Kesalahan umum: menganggap ambang tipe kedua sama persis dengan tipe pertama tanpa memeriksa arah limitnya. Keterkaitan: menjadi dasar uji pembanding Bab 4 dan pedoman pemodelan di Bab 17.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum: Memakai Teorema Dasar Kalkulus di Luar Syarat</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kekeliruan yang muncul ketika teorema dasar kalkulus diterapkan pada integran yang tidak memenuhi syaratnya. Cakupan: contoh antiturunan yang tampak sah namun menghasilkan nilai keliru karena melintasi titik singular, beserta penjelasan letak pelanggaran syaratnya. Kedalaman: ditampilkan pekerjaan yang salah secara utuh dan perbaikannya melalui limit, sehingga pola keliru mudah dikenali. Notasi: penulisan syarat kontinuitas pada selang tertutup sebagai bagian dari langkah pemeriksaan. Asumsi dan batas: pemeriksaan syarat dilakukan sebelum antiturunan dipakai, bukan setelah hasil diperoleh. Kesalahan umum: menyimpulkan konvergen hanya karena antiturunannya bernilai berhingga pada batas. Keterkaitan: menutup bab dan menjadi bahan jebakan aplikasi pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Uji Perbandingan</strong></summary>
+
+**Fokus:** Menilai kekonvergenan integral tak wajar tanpa menghitung nilainya melalui perbandingan dengan integral pembanding baku.
+
+**Capaian:** Pembaca mampu memilih pembanding yang tepat, menuliskan pertidaksamaan yang sah, dan menarik kesimpulan konvergensi atau divergensi beserta alasannya.
+
+**Batas:** Dibatasi pada integran positif; penanganan integran yang tidak selalu positif dan gagasan kekonvergenan mutlak menyusul di Buku 9, sedangkan nilai simetris dibahas di Bab 5.
+
+<details>
+<summary>A. Uji Perbandingan Langsung</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai pertidaksamaan antar integran untuk memindahkan status kekonvergenan dari pembanding yang dikenal. Cakupan: pernyataan uji untuk integran nonnegatif, penggunaan batas atas untuk membuktikan konvergensi, dan batas bawah untuk membuktikan divergensi. Kedalaman: ditampilkan dua arah pertidaksamaan agar pembaca tidak memakai arah yang salah pada kesimpulan. Notasi: penulisan 0 ≤ f(x) ≤ g(x) pada seluruh selang dan penulisan syarat selang yang berlaku. Asumsi dan batas: perbandingan hanya sah bila pertidaksamaan berlaku pada seluruh selang, bukan hanya dekat batas. Kesalahan umum: menyimpulkan divergensi dari batas atas, atau konvergensi dari batas bawah, yang keduanya tidak sah. Keterkaitan: melanjutkan hasil ambang Bab 2 dan Bab 3 serta menyiapkan uji perbandingan limit.
+
+</details>
+
+<details>
+<summary>B. Uji Perbandingan Limit dan Pemilihan Pembanding</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan pembanding melalui perilaku asimtotik integran di sekitar sumber ketakwajaran. Cakupan: penyusunan rasio integran dengan pembanding, penilaian limit rasio, serta pemilihan pembanding untuk bentuk rasional, eksponen, dan logaritma. Kedalaman: ditunjukkan bahwa limit rasio positif dan berhingga memindahkan status konvergensi secara dua arah. Notasi: penulisan limit rasio dan penulisan istilah asimtotik sebagai alat bantu pemilihan. Asumsi dan batas: hanya berlaku bila rasio memiliki limit positif berhingga; kasus limit nol atau tak hingga diperiksa terpisah. Kesalahan umum: memilih pembanding berpangkat yang salah sehingga rasio justru menuju nol atau tak hingga. Keterkaitan: menjadi alat utama pada subbab C dan D serta dipakai kembali pada uji deret di Buku 9.
+
+</details>
+
+<details>
+<summary>C. Pembanding Baku: Eksponen, Pangkat, dan Logaritma</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar pembanding baku yang selalu tersedia dan tahu kekuatan relatifnya. Cakupan: pembanding berupa eksponen menurun, pangkat dengan ambang pada tiap tipe, dan bentuk yang memuat logaritma sebagai faktor tambahan. Kedalaman: setiap pembanding diturunkan statusnya melalui limit sehingga penggunaannya dapat dipertanggungjawabkan. Notasi: penulisan bentuk baku seperti integran eksponen negatif dan integran pangkat pada penyebut. Asumsi dan batas: pembanding digabungkan dengan hasil Bab 2 dan Bab 3 tentang ambang konvergensinya. Kesalahan umum: memakai pembanding pangkat pada integran yang pertumbuhannya sebenarnya menyerupai logaritma. Keterkaitan: menopang seluruh latihan Bab 4 dan menjadi bekal Bab 16 tentang kepadatan probabilitas.
+
+</details>
+
+<details>
+<summary>D. Perbandingan pada Singularitas Ujung</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai uji perbandingan pada integran yang memiliki singularitas di batas selang. Cakupan: pemilihan pembanding berbentuk pangkat dengan ambang tipe kedua, contoh dengan akar pada penyebut, dan contoh dengan campuran akar dan polinom. Kedalaman: ditekankan bahwa perbandingan dilakukan dekat titik singular, sedangkan perilaku jauh dari titik itu tidak menentukan. Notasi: penulisan pertidaksamaan yang dinyatakan berlaku pada selang kecil di sekitar titik singular. Asumsi dan batas: integran harus nonnegatif pada selang yang ditinjau dan terbatas di luar lingkungan titik singular. Kesalahan umum: memakai ambang tipe pertama pada singularitas ujung sehingga kesimpulan terbalik. Keterkaitan: melengkapi Bab 3 dengan perkakas penilaian tanpa perhitungan antiturunan.
+
+</details>
+
+<details>
+<summary>E. Nilai dan Kekonvergenan: Membedakan Dua Pertanyaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memisahkan pertanyaan apakah integral konvergen dari pertanyaan berapa nilainya. Cakupan: contoh integral yang jelas konvergen namun nilainya tidak dicari, contoh yang statusnya diketahui melalui perbandingan, dan contoh yang nilainya justru mudah dihitung. Kedalaman: ditegaskan bahwa uji perbandingan menjawab status, sedangkan nilai memerlukan perhitungan tersendiri atau pendekatan numerik. Notasi: penulisan pernyataan status sebagai jawaban lengkap yang sah meskipun nilai tidak dinyatakan. Asumsi dan batas: nilai hanya dilaporkan bila dapat dihitung atau ditaksir dengan ketelitian yang dinyatakan. Kesalahan umum: menolak menjawab karena nilai integral tidak tersedia padahal statusnya sudah terbukti. Keterkaitan: menyiapkan disiplin penulisan jawaban pada Bab 18 serta pemakaian status konvergensi di Bab 16 dan Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Nilai Utama Cauchy</strong></summary>
+
+**Fokus:** Memperkenalkan nilai utama Cauchy sebagai penetapan nilai pada limit simetris untuk integral yang divergen secara biasa.
+
+**Capaian:** Pembaca mampu menuliskan definisi nilai utama, menghitungnya pada kasus ganjil sederhana, dan menjelaskan perbedaannya dengan kekonvergenan biasa.
+
+**Batas:** Bersifat pengenalan dan pembanding terhadap Bab 2 sampai Bab 4; penerapan lanjutan nilai utama pada integral kontur dan fisika teoretis berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Gagasan Nilai Utama pada Limit Simetris</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa limit simetris dapat memberi nilai berhingga meskipun integral tak wajarnya divergen. Cakupan: definisi nilai utama Cauchy untuk singularitas di titik dalam, contoh pembanding dua limit yang tidak simetris, dan alasan penetapan definisi tersebut. Kedalaman: ditekankan bahwa nilai utama adalah kesepakatan penetapan nilai, bukan hasil kekonvergenan biasa. Notasi: penulisan lambang nilai utama dan penulisan limit dengan jarak simetris epsilon menuju nol. Asumsi dan batas: definisi hanya bermakna bila kedua potongan simetris memiliki limit yang ada. Kesalahan umum: menyatakan integral divergen sebagai konvergen hanya karena nilai utamanya ada. Keterkaitan: melanjutkan Bab 3 subbab B dan menjadi dasar subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Nilai Utama pada Integran Ganjil</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai sifat ganjil integran untuk memperoleh nilai utama nol pada selang simetris. Cakupan: contoh fungsi ganjil sederhana dengan singularitas di pusat, penulisan dua potongan simetris, dan pemeriksaan bahwa potongan-potongan itu saling meniadakan. Kedalaman: ditunjukkan bahwa hasil nol muncul dari pembatalan simetris, bukan dari perhitungan antiturunan. Notasi: penulisan sifat ganjil dan penulisan batas potongan yang simetris terhadap pusat. Asumsi dan batas: sifat ganjil hanya berlaku pada selang simetris; selang tidak simetris menuntut perhitungan penuh. Kesalahan umum: memakai sifat ganjil pada selang yang tidak simetris lalu menyimpulkan nilai nol. Keterkaitan: menegaskan kembali gagasan simetri yang dipakai pada Bab 6 dan Bab 15.
+
+</details>
+
+<details>
+<summary>C. Perbedaan Nilai Utama dengan Integral Tak Wajar Biasa</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan kedua gagasan pada integran yang sama dan menyimpulkan kapan keduanya berbeda. Cakupan: contoh integran yang konvergen biasa sehingga nilai utamanya sama, contoh yang divergen biasa namun bernilai utama berhingga, dan tabel naratif perbandingan syaratnya. Kedalaman: ditampilkan alasan limit satu sisi berbeda arah dapat menghasilkan nilai berbeda pada kasus yang tidak simetris. Notasi: penulisan kedua jenis limit secara berdampingan agar perbedaannya terlihat. Asumsi dan batas: hasil nilai utama tidak menggantikan pernyataan divergensi biasa; keduanya dilaporkan bersama bila relevan. Kesalahan umum: menuliskan nilai utama sebagai jawaban tunggal tanpa menyebut status divergensi biasa. Keterkaitan: menegakkan ketelitian pernyataan yang dipakai kembali pada Bab 19.
+
+</details>
+
+<details>
+<summary>D. Penerapan pada Integral yang Tidak Konvergen Mutlak</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani integral dengan integran berganti tanda yang kekonvergenannya bergantung pada pembatalan. Cakupan: contoh integran berganti tanda pada batas tak hingga, pemakaian nilai utama untuk menetapkan nilai, dan penjelasan mengapa kekonvergenan mutlak tidak terpenuhi. Kedalaman: dibahas hubungan antara pembatalan tanda dan definisi limit simetris tanpa menuntut teori lanjut. Notasi: penulisan nilai mutlak integran untuk menunjukkan bahwa kekonvergenan mutlak gagal. Asumsi dan batas: pembahasan tidak menyentuh teori ukur maupun integral kontur. Kesalahan umum: menganggap semua integral tak wajar berganti tanda otomatis memiliki nilai utama. Keterkaitan: menyiapkan pembahasan konvergensi bersyarat pada deret di Buku 9.
+
+</details>
+
+<details>
+<summary>E. Batas Penerapan dan Peringatan Interpretasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan batas penggunaan nilai utama serta menuliskan peringatannya dalam jawaban. Cakupan: daftar syarat, contoh soal yang tidak boleh diselesaikan dengan nilai utama, dan kalimat penutup yang menyatakan interpretasi hasil. Kedalaman: ditekankan bahwa nilai utama dipakai ketika konteks fisika atau rekayasa memang menuntut definisi simetris. Notasi: penulisan keterangan interpretasi setelah nilai dinyatakan agar pembaca lain tidak salah menafsirkan. Asumsi dan batas: pembahasan dibatasi pada satu singularitas di dalam selang. Kesalahan umum: memakai nilai utama untuk menghindari pekerjaan memeriksa kekonvergenan yang sebenarnya diperlukan. Keterkaitan: menutup bab dan menyiapkan pembaca masuk ke bab aplikasi geometri.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Luas: Antara Kurva</strong></summary>
+
+**Fokus:** Menghitung luas daerah antara kurva melalui elemen irisan tipis dan menyusun integralnya dari sketsa berlabel.
+
+**Capaian:** Pembaca mampu memilih arah irisan, menentukan batas integrasi, memecah daerah saat kurva bertukar posisi, dan memeriksa kewajaran hasil luas.
+
+**Batas:** Dibatasi pada daerah bidang antara kurva satu variabel; volume benda putar dibahas di Bab 7 sampai Bab 9, dan aplikasi fisis pada Bab 12 dan seterusnya.
+
+<details>
+<summary>A. Irisan Vertikal dan Rumus Luas (Atas−Bawah)dx</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun luas daerah antara dua kurva melalui irisan vertikal dengan tinggi selisih fungsi atas dan bawah. Cakupan: penggambaran daerah, penulisan satu elemen luas (atas−bawah)dx, penentuan batas dari titik potong, dan contoh lengkap satu daerah tertutup. Kedalaman: latihan mewajibkan sketsa berlabel sebelum integral dibentuk, termasuk penandaan fungsi atas dan bawah. Notasi: penulisan f_atas(x) dan f_bawah(x) beserta penulisan elemen luas dA agar perannya jelas. Asumsi dan batas: irisan harus berada sepenuhnya di dalam daerah dan tinggi selisih harus tidak berganti tanda pada selang yang dipakai. Kesalahan umum: menuliskan selisih fungsi dengan urutan terbalik sehingga luas menjadi negatif tanpa koreksi. Keterkaitan: melanjutkan keterampilan elemen diferensial Bab 1 subbab C dan menjadi dasar Bab 6 subbab E.
+
+</details>
+
+<details>
+<summary>B. Irisan Horizontal dan Rumus Luas (Kanan−Kiri)dy</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan kurva sebagai fungsi y dan memakai irisan horizontal ketika batasnya lebih sederhana. Cakupan: penulisan ulang persamaan kurva sebagai x fungsi y, penulisan elemen (kanan−kiri)dy, dan contoh daerah yang sulit dibatasi pada irisan vertikal. Kedalaman: ditunjukkan kriteria memilih irisan horizontal, yaitu ketika penyelesaian terhadap x lebih mudah daripada terhadap y. Notasi: penulisan x_kanan(y) dan x_kiri(y) beserta variabel integrasi dy secara eksplisit. Asumsi dan batas: setiap irisan horizontal harus berada sepenuhnya di dalam daerah pada selang yang dipilih. Kesalahan umum: mencampur kurva yang dinyatakan dalam x dengan irisan horizontal sehingga batasnya tidak konsisten. Keterkaitan: melengkapi subbab A dan dipakai kembali pada Bab 15 saat menghitung momen.
 
 </details>
 
 <details>
 <summary>C. Menemukan Batas dari Titik Potong Kurva</summary>
 
-**Brief:** Samakan persamaan kurva untuk mencari batas integrasi dan tentukan interval tempat keduanya membatasi daerah tertutup. Kerjakan satu pasangan parabola-garis; minta pembaca mengurutkan titik potong serta menguji kurva mana yang berada di atas pada titik sampel.
+**Brief:** Tujuan: pembaca dapat menentukan batas integrasi dengan menyamakan persamaan kurva dan mengurutkan titik potongnya. Cakupan: penyelesaian satu pasangan parabola dan garis, pemeriksaan urutan titik potong, serta pengujian fungsi yang berada di atas pada selang yang dipilih. Kedalaman: disertakan pemeriksaan melalui satu titik uji di antara titik potong agar kesimpulan posisi kurva tidak sekadar dugaan. Notasi: penulisan himpunan titik potong dan penulisan selang integrasi secara terpisah. Asumsi dan batas: bila kurva berpotongan lebih dari dua kali, selang harus dipecah sesuai urutan perpotongan. Kesalahan umum: memakai seluruh selang antar titik potong pertama dan terakhir padahal urutannya berbeda di tengah. Keterkaitan: menjadi langkah wajib sebelum integrasi pada semua bab geometri.
 
 </details>
 
 <details>
 <summary>D. Memecah Daerah saat Kurva Bertukar Posisi</summary>
 
-**Brief:** Jika kurva atas/bawah atau kanan/kiri berubah, pisahkan integral pada titik perpotongan atau gunakan irisan dengan variabel lain. Berikan daerah berbentuk silang; latihan membandingkan dua pengaturan yang sah dan mencegah luas bertanda negatif.
+**Brief:** Tujuan: pembaca dapat memecah integral pada titik pertukaran posisi kurva sehingga setiap potongan memiliki tinggi positif. Cakupan: contoh daerah berbentuk silang, pemecahan pada titik potong internal, dan perbandingan dengan pemilihan irisan variabel yang lain. Kedalaman: ditunjukkan bahwa kedua pengaturan sah, namun satu di antaranya biasanya lebih hemat langkah. Notasi: penulisan dua integral terpisah dengan selang yang bertetangga pada titik pemecah. Asumsi dan batas: titik pemecah adalah titik potong yang berada di dalam selang, bukan titik sembarang. Kesalahan umum: melaporkan selisih negatif sebagai luas tanpa menyesuaikan tanda. Keterkaitan: menyiapkan Bab 7 subbab D tentang batas dan radius yang berubah pada rotasi.
 
 </details>
 
 <details>
 <summary>E. Memilih Arah Irisan dan Menguji Luas Geometris</summary>
 
-**Brief:** Bandingkan jumlah integral untuk irisan vertikal dan horizontal, lalu pilih yang batasnya paling sederhana tanpa mengubah daerah. Hitung satu contoh dengan dua metode; hasil harus nonnegatif dan berdimensi satuan panjang kuadrat.
+**Brief:** Tujuan: pembaca dapat memilih arah irisan yang paling sederhana lalu memverifikasi hasil melalui perbandingan bentuk lain. Cakupan: perhitungan satu contoh dengan dua arah irisan, pengujian bahwa hasilnya sama, serta pemeriksaan dimensi satuan luas. Kedalaman: hasil wajib nonnegatif dan diperiksa melalui pendekatan geometris sederhana seperti persegi panjang pembatas. Notasi: penulisan hasil akhir beserta satuan satuan panjang kuadrat. Asumsi dan batas: pengujian melalui bentuk pembatas hanya sebagai pemeriksaan kewajaran, bukan bukti. Kesalahan umum: menerima hasil negatif atau hasil yang jauh melampaui luas persegi panjang pembatas tanpa memeriksa ulang batasnya. Keterkaitan: menutup bab dan melatih kebiasaan pemeriksaan yang dipakai sepanjang Buku 8.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Volume dengan metode cakram dan cincin</strong></summary>
+<summary><strong>Bab 7: Volume: Cakram & Cincin</strong></summary>
+
+**Fokus:** Menyusun volume benda putar melalui penampang berupa cakram dan cincin beserta pengukuran radius yang benar.
+
+**Capaian:** Pembaca mampu memilih cakram atau cincin berdasarkan geometri penampang, mengukur radius terhadap sumbu putar yang sesungguhnya, dan memecah integral saat radius berubah aturan.
+
+**Batas:** Dibatasi pada rotasi terhadap garis mendatar atau tegak; metode kulit dipisahkan ke Bab 8 dan gabungan dengan teorema Pappus ada di Bab 9.
 
 <details>
 <summary>A. Cakram sebagai Batas Penjumlahan Penampang</summary>
 
-**Brief:** Putar daerah di bawah y=f(x)≥0 terhadap sumbu-x; setiap irisan tegak lurus sumbu menghasilkan cakram berjari-jari R dan luas πR². Turunkan dV=πR²dx dari luas penampang dan minta sketsa sumbu putar serta irisan.
+**Brief:** Tujuan: pembaca dapat menurunkan elemen volume cakram dari luas penampang tegak lurus sumbu putar dan menjumlahkannya melalui integral. Cakupan: penurunan dV = π R kuadrat dx dari luas penampang, penentuan batas x dari ujung daerah, dan satu contoh rotasi terhadap sumbu x. Kedalaman: dituntut sketsa yang menandai sumbu putar, satu penampang, dan radiusnya sebelum integral ditulis. Notasi: penulisan R sebagai jari-jari penampang dan penulisan variabel integrasi yang sesuai dengan arah sumbu putar. Asumsi dan batas: daerah harus berada pada satu sisi sumbu putar dan fungsi pembatasnya tunggal pada selang yang dipakai. Kesalahan umum: memakai kuadrat nilai fungsi tanpa memeriksa apakah fungsi itu benar-benar jarak ke sumbu putar. Keterkaitan: melanjutkan peta aplikasi Bab 1 dan menyiapkan subbab B serta C.
 
 </details>
 
 <details>
 <summary>B. Cincin dengan Jari-jari Luar dan Dalam</summary>
 
-**Brief:** Untuk daerah berlubang pada tiap penampang, gunakan dV=π(R²−r²)dx dengan R≥r≥0 sebagai jarak ke sumbu putar. Sertakan fungsi batas luar/dalam dan latihan yang meminta identifikasi lubang agar rumus tidak tertukar.
+**Brief:** Tujuan: pembaca dapat menghitung volume benda berlubang dengan selisih luas penampang luar dan dalam. Cakupan: penulisan dV = π(R kuadrat − r kuadrat)dx, identifikasi fungsi batas luar dan dalam, dan contoh daerah di antara dua kurva yang diputar. Kedalaman: latihan menuntut identifikasi letak lubang pada gambar agar radius luar dan dalam tidak tertukar. Notasi: penulisan R dan r dengan keterangan eksplisit mana yang jaraknya lebih besar ke sumbu putar. Asumsi dan batas: syarat R lebih besar atau sama dengan r harus dipenuhi pada seluruh selang; bila urutannya berbalik, integral dipecah. Kesalahan umum: menuliskan selisih kuadrat dengan urutan terbalik sehingga volume menjadi negatif. Keterkaitan: menjadi pasangan wajib subbab A dan dipakai kembali pada Bab 9 saat membandingkan metode.
 
 </details>
 
 <details>
 <summary>C. Jari-jari terhadap Sumbu Putar yang Bergeser</summary>
 
-**Brief:** Jika diputar terhadap y=c atau x=c, ukur radius sebagai jarak geometris dari kurva ke garis putar, bukan nilai fungsi mentah. Kerjakan daerah di atas y=1; pembaca harus menggambar radius dan menyatakan apakah satu penampang berbentuk cakram atau cincin.
+**Brief:** Tujuan: pembaca dapat mengukur radius sebagai jarak geometris ke garis putar yang bergeser, bukan sebagai nilai fungsi mentah. Cakupan: contoh rotasi terhadap garis y = c dan x = c, penulisan radius dalam bentuk nilai mutlak jarak, dan pemeriksaan apakah penampangnya cakram atau cincin. Kedalaman: ditunjukkan bahwa menggeser sumbu putar tidak mengubah aturan penjumlahan, hanya mengubah ungkapan radius. Notasi: penulisan radius sebagai selisih antara nilai fungsi dan nilai garis putar. Asumsi dan batas: bila daerah berada pada kedua sisi garis putar, selang dipecah agar radius tetap nonnegatif. Kesalahan umum: memakai nilai fungsi sebagai radius sehingga volume salah ketika garis putar tidak berimpit dengan sumbu koordinat. Keterkaitan: menyiapkan Bab 8 subbab D yang menghadapi persoalan jarak serupa pada kulit tabung.
 
 </details>
 
 <details>
 <summary>D. Batas dan Radius Berubah pada Rotasi</summary>
 
-**Brief:** Tentukan batas x atau y dari ujung daerah, pecah integral saat batas dalam/luar berubah, dan pastikan sumbu irisan tegak lurus terhadap sumbu putar. Latihan memakai daerah dengan dua kurva dan memeriksa tidak ada penampang yang dihitung dua kali.
+**Brief:** Tujuan: pembaca dapat memecah integral ketika batas dalam atau batas luar berubah aturan di tengah selang. Cakupan: contoh daerah dengan dua kurva yang posisinya bertukar, penentuan titik pemecah, dan penulisan integral terpisah untuk tiap potongan. Kedalaman: ditekankan bahwa sumbu irisan harus tegak lurus terhadap sumbu putar agar rumus penampang tetap sah. Notasi: penulisan radius sebagai fungsi sepotong-sepotong bila diperlukan. Asumsi dan batas: aturan radius hanya berubah pada titik tempat kurva berpotongan, bukan pada titik sembarang. Kesalahan umum: memakai satu rumus radius untuk seluruh selang sehingga potongan yang terbalik terhitung keliru. Keterkaitan: memperdalam Bab 6 subbab D dan menjadi bahan pemeriksaan pada Bab 19.
 
 </details>
 
 <details>
 <summary>E. Memilih Cakram atau Cincin Berdasarkan Geometri</summary>
 
-**Brief:** Tunjukkan bahwa metode cakram/cincin cocok saat irisan tegak lurus sumbu putar mudah dijelaskan; bandingkan dengan metode kulit pada daerah yang sama. Pembaca memilih metode dari gambar, lalu memeriksa batas, radius, dan satuan volume.
+**Brief:** Tujuan: pembaca dapat memutuskan antara cakram dan cincin dari sifat penampang, lalu mengantisipasi kapan metode kulit lebih menguntungkan. Cakupan: kriteria berupa ada tidaknya lubang pada penampang dan kemudahan menyatakan fungsi batas, disertai satu contoh yang dikerjakan dengan dua pandangan. Kedalaman: ditunjukkan bahwa pilihan metode tidak mengubah volume, hanya panjang pengerjaan. Notasi: penulisan kesimpulan pemilihan beserta alasan yang dinyatakan sebelum perhitungan dimulai. Asumsi dan batas: keputusan boleh diubah bila perhitungan ternyata rumit; perubahan dicatat sebagai keputusan yang sah. Kesalahan umum: bertahan pada metode cakram padahal fungsi batasnya sulit dinyatakan sehingga integralnya jauh lebih sulit. Keterkaitan: menutup bab dan menjadi bekal pemilihan metode pada Bab 18.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Volume dengan metode kulit tabung</strong></summary>
+<summary><strong>Bab 8: Volume: Kulit Tabung</strong></summary>
+
+**Fokus:** Menyusun volume benda putar melalui penjumlahan kulit tabung tipis sebagai alternatif cakram dan cincin.
+
+**Capaian:** Pembaca mampu membangun elemen kulit dengan radius dan tinggi yang benar, memilih arah irisan yang menguntungkan, dan membandingkan hasilnya dengan metode penampang.
+
+**Batas:** Dibatasi pada kulit dari irisan lurus terhadap sumbu putar; bentuk cangkang melengkung dan metode Pappus dibahas di Bab 9.
 
 <details>
 <summary>A. Elemen Kulit dan Rumus 2πrh dr</summary>
 
-**Brief:** Bangun kulit tipis berjari-jari r, tinggi h, dan tebal dr sehingga volumenya mendekati keliling kali tinggi kali tebal, 2πrh dr. Jelaskan bahwa integral menjumlahkan kulit; minta pembaca melabeli radius, tinggi, dan variabel pada sketsa.
+**Brief:** Tujuan: pembaca dapat menurunkan elemen volume kulit sebagai keliling kali tinggi kali tebal. Cakupan: penurunan dV = 2πrh dr dari pembukaan kulit menjadi lempeng tipis, penandaan radius, tinggi, dan tebal pada sketsa, serta satu contoh lengkap. Kedalaman: ditekankan makna radius sebagai jarak kulit ke sumbu putar dan tinggi sebagai panjang kulit menurut arah sumbu. Notasi: penulisan r untuk radius kulit, h untuk tinggi, dan dr untuk tebal beserta variabel integrasinya. Asumsi dan batas: seluruh kulit pada selang yang ditinjau harus memiliki satu aturan tinggi tunggal; bila tidak, integral dipecah. Kesalahan umum: menukar peran radius dan tinggi sehingga hasilnya salah secara sistematis. Keterkaitan: melanjutkan Bab 7 dan menjadi dasar subbab B sampai E.
 
 </details>
 
 <details>
 <summary>B. Kulit Vertikal untuk Rotasi terhadap Sumbu-y</summary>
 
-**Brief:** Untuk irisan vertikal diputar terhadap sumbu-y, gunakan radius x dan tinggi selisih fungsi atas-bawah, lalu integrasikan 2πx·tinggi dx. Sertakan daerah di antara kurva; latihan menentukan batas x dari proyeksi daerah.
+**Brief:** Tujuan: pembaca dapat memakai irisan vertikal dengan radius x dan tinggi selisih dua fungsi untuk rotasi terhadap sumbu y. Cakupan: penulisan elemen 2πx kali tinggi dx, penentuan batas x dari proyeksi daerah, dan contoh daerah di antara dua kurva. Kedalaman: ditunjukkan bahwa metode ini menghindari kebutuhan menyatakan kurva sebagai fungsi y. Notasi: penulisan radius x dan tinggi dalam bentuk fungsi x, beserta batas integrasi pada sumbu x. Asumsi dan batas: radius sebagai jarak ke sumbu y tetap nonnegatif; daerah yang melintasi sumbu putar harus dipecah. Kesalahan umum: memakai tinggi sebagai nilai y mutlak sehingga mengabaikan batas daerah. Keterkaitan: menjadi pasangan pembanding utama bagi Bab 7 pada Bab 9 dan Bab 18.
 
 </details>
 
 <details>
 <summary>C. Kulit Horizontal untuk Rotasi terhadap Sumbu-x</summary>
 
-**Brief:** Untuk irisan horizontal diputar terhadap sumbu-x, gunakan radius y dan tinggi kanan-kiri dalam dy. Kerjakan kurva yang sukar diselesaikan sebagai x=f(y) jika memakai cakram; minta pembaca memastikan fungsi batas memang dinyatakan terhadap y.
+**Brief:** Tujuan: pembaca dapat memakai irisan horizontal dengan radius y dan tinggi kanan−kiri untuk rotasi terhadap sumbu x. Cakupan: penulisan elemen 2πy kali tinggi dy, contoh kurva yang sukar diselesaikan sebagai fungsi y bila memakai penampang, dan pemeriksaan fungsi batas. Kedalaman: dituntut pemeriksaan bahwa fungsi batas benar-benar berlaku pada seluruh selang y yang dipakai. Notasi: penulisan tinggi sebagai selisih x kanan dan x kiri beserta variabel integrasi dy. Asumsi dan batas: bila kurva berpotongan lebih dari sekali, selang y dipecah sesuai urutan cabangnya. Kesalahan umum: memakai selisih fungsi x padahal batas dinyatakan dalam y sehingga variabelnya tercampur. Keterkaitan: memperluas subbab B dan dipakai kembali pada Bab 11 untuk luas permukaan.
 
 </details>
 
 <details>
-<summary>D. Radius Kulit pada Garis Putar Bergeser</summary>
+<summary>D. Radius Kulit pada Garis Putar yang Bergeser</summary>
 
-**Brief:** Ukur jarak kulit ke sumbu y=c atau x=c, termasuk kasus daerah berada pada kedua sisi garis putar yang perlu dipecah. Berikan gambar dua irisan; latihan meminta tanda radius dibuat nonnegatif dan perubahan tinggi di titik batas.
+**Brief:** Tujuan: pembaca dapat menghitung radius kulit terhadap garis putar y = c atau x = c, termasuk daerah yang berada pada kedua sisi garis. Cakupan: penulisan radius sebagai jarak mutlak ke garis putar, pemecahan selang ketika daerah melintasi garis putar, dan contoh dengan dua irisan berbeda. Kedalaman: ditampilkan perbandingan dua gambar irisan agar perbedaan radius dan tinggi terlihat serta tanda radius tetap dibuat nonnegatif. Notasi: penulisan radius dalam bentuk nilai mutlak beserta alasan mengapa pemecahan selang diperlukan. Asumsi dan batas: rumus kulit tidak sah untuk irisan yang memotong garis putar; kasus itu ditangani dengan memecah daerah. Kesalahan umum: melaporkan volume terlalu kecil atau negatif akibat radius bertanda salah pada sisi yang berlawanan. Keterkaitan: menyiapkan Bab 9 yang juga menuntut penentuan sentroid sebagai pusat lintasan.
 
 </details>
 
 <details>
 <summary>E. Membandingkan Kulit dengan Cakram atau Cincin</summary>
 
-**Brief:** Bandingkan jumlah integral dan kesulitan invers fungsi untuk rotasi daerah yang sama; metode kulit tidak selalu lebih sederhana. Minta pembaca menjelaskan orientasi irisan, menguji satu nilai tinggi, dan memeriksa hasil memiliki satuan kubik.
+**Brief:** Tujuan: pembaca dapat memilih metode yang paling hemat langkah dengan mempertimbangkan kesulitan menyatakan fungsi batas. Cakupan: perbandingan jumlah integral dan tingkat kesulitan invers fungsi pada satu daerah yang sama, beserta dua contoh pemicu keputusan. Kedalaman: ditegaskan bahwa metode kulit tidak selalu lebih sederhana; keputusan bergantung pada bentuk kurva dan sumbu putar. Notasi: penulisan dua susunan integral berdampingan sebagai pembanding, bukan sebagai dua jawaban terpisah. Asumsi dan batas: hanya metode yang batasnya dapat ditentukan dengan yakin yang dipakai. Kesalahan umum: memilih metode berdasarkan panjang rumus yang dihafal, bukan berdasarkan kesulitan menentukan batas. Keterkaitan: menyiapkan ringkasan pemilihan metode pada Bab 18 dan pemeriksaan ganda pada Bab 20.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Panjang kurva dan luas permukaan putar</strong></summary>
+<summary><strong>Bab 9: Volume: Teorema Pappus</strong></summary>
+
+**Fokus:** Menghitung volume benda putar melalui teorema Pappus dengan memanfaatkan sentroid dan panjang lintasan.
+
+**Capaian:** Pembaca mampu menentukan sentroid daerah sederhana, menerapkan teorema Pappus, dan membandingkan hasilnya dengan metode cakram serta kulit.
+
+**Batas:** Dibatasi pada daerah yang diputar tanpa memotong sumbu putar; sentroid bidang dibahas lebih lanjut di Bab 15, dan benda dengan kerapatan tak seragam diserahkan ke jalan perhitungan langsung.
 
 <details>
-<summary>A. Elemen Panjang Kurva y=f(x)</summary>
+<summary>A. Gagasan Volume sebagai Luas Kali Panjang Lintasan</summary>
 
-**Brief:** Dari segitiga kecil dengan dx dan dy, turunkan ds=√(1+(f′(x))²)dx untuk kurva terdiferensialkan pada tiap ruas di [a,b]. Nyatakan syarat kelicinan per ruas; latihan membangun integral panjang sebelum mengevaluasi.
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa volume benda putar sama dengan luas daerah dikalikan panjang lintasan sentroidnya. Cakupan: penurunan gagasan dari pemutaran satu elemen luas, pemeriksaan dengan daerah persegi panjang sederhana, dan penulisan rumus V = 2π kali jarak sentroid kali luas. Kedalaman: ditunjukkan mengapa hasilnya tidak bergantung pada bentuk rinci daerah selama sentroidnya diketahui. Notasi: penulisan luas daerah, jarak sentroid ke sumbu putar, dan penulisan hasil sebagai perkalian keduanya. Asumsi dan batas: sentroid harus dinyatakan relatif terhadap sumbu putar, bukan terhadap sumbu koordinat semata. Kesalahan umum: memakai jarak ke sumbu koordinat padahal sumbu putarnya berupa garis lain. Keterkaitan: melanjutkan Bab 7 dan Bab 8 sebagai jalan ketiga menghitung volume.
 
 </details>
 
 <details>
-<summary>B. Menghitung Panjang Kurva dan Menilai Integral yang Sulit</summary>
+<summary>B. Teorema Pappus untuk Volume Benda Putar</summary>
 
-**Brief:** Evaluasi ∫ₐᵇ√(1+(f′)²)dx pada contoh garis dan kurva dengan antiturunan yang tersedia, lalu identifikasi kapan integral memerlukan metode numerik. Bandingkan panjang dengan jarak lurus antartitik dan jelaskan mengapa panjang tidak bisa lebih pendek.
-
-</details>
-
-<details>
-<summary>C. Luas Permukaan Putar dengan Unsur 2πr ds</summary>
-
-**Brief:** Susun luas permukaan putar dari keliling lintasan 2πr dikali elemen busur ds; untuk y=f(x)≥0 yang diputar terhadap sumbu-x, S=2π∫ₐᵇf(x)√(1+(f′)²)dx. Sketsakan radius dan busur yang diputar.
+**Brief:** Tujuan: pembaca dapat menerapkan teorema Pappus pada daerah dengan sentroid yang dapat ditentukan melalui simetri atau perhitungan. Cakupan: contoh daerah simetris, contoh gabungan dua daerah sederhana, dan penulisan langkah penentuan sentroid sebelum rumus dipakai. Kedalaman: ditunjukkan bahwa teorema Pappus sering jauh lebih pendek daripada integrasi langsung bila sentroid mudah diperoleh. Notasi: penulisan lambang sentroid dan jarak lintasan beserta satuan yang konsisten. Asumsi dan batas: teorema hanya berlaku bila daerah tidak memotong sumbu putar dan kerapatannya seragam. Kesalahan umum: memakai teorema pada daerah yang melintasi sumbu putar sehingga muncul volume yang terhitung ganda. Keterkaitan: menyiapkan subbab C dan D serta menjadi penghubung ke Bab 15.
 
 </details>
 
 <details>
-<summary>D. Radius Permukaan saat Kurva Diputar terhadap Sumbu Lain</summary>
+<summary>C. Menentukan Sentroid Daerah yang Diputar</summary>
 
-**Brief:** Untuk sumbu y atau garis sejajar sumbu koordinat, tentukan r sebagai jarak tegak lurus kurva ke sumbu putar dan pilih dx/dy agar ds ditulis konsisten. Sertakan contoh radius yang bukan y; latihan meminta gambar dan satuan luas.
-
-</details>
-
-<details>
-<summary>E. Menghindari Hitung Ganda pada Permukaan Putar</summary>
-
-**Brief:** Bahas kurva yang memotong sumbu putar atau menghasilkan bagian permukaan bertumpang tindih; pecah interval dan jelaskan kapan rumus sederhana dapat menghitung area lebih dari sekali. Berikan sketsa kontra-contoh dan minta pembaca mengidentifikasi bagian yang berulang.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menentukan sentroid daerah melalui simetri, rata-rata berbobot, atau penguraian menjadi bentuk sederhana. Cakupan: sentroid persegi panjang, segitiga, dan gabungan bentuk sederhana, serta penanganan daerah hasil pengurangan dua bentuk. Kedalaman: ditunjukkan bahwa sentroid daerah berlubang dihitung sebagai selisih momen, bukan rata-rata sederhana. Notasi: penulisan koordinat sentroid dan penulisan momen sebagai luas dikali jarak. Asumsi dan batas: penentuan melalui simetri hanya sah bila daerahnya benar-benar simetris. Kesalahan umum: menjumlahkan koordinat tanpa memberikan bobot luas sehingga sentroid meleset. Keterkaitan: menjadi jembatan menuju Bab 15 yang menghitung sentroid secara sistematis melalui integral.
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Kerja, gaya, massa, dan pusat massa dalam model dasar</strong></summary>
+<summary>D. Kasus Daerah yang Diputar Tidak Menembus Sumbu</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa syarat keberlakuan teorema dan menyesuaikan jarak lintasan bila daerah berada di dekat garis putar. Cakupan: contoh daerah yang berjarak tetap dari garis putar, contoh daerah yang salah satu sisinya menyinggung garis, dan contoh yang dinyatakan tidak sah untuk teorema. Kedalaman: ditampilkan sketsa dua kondisi agar batas keberlakuan terlihat langsung, bukan hanya dinyatakan. Notasi: penulisan jarak sentroid beserta keterangan bahwa jarak itu positif pada seluruh pemutaran. Asumsi dan batas: bila daerah menyentuh tetapi tidak memotong garis putar, teorema masih boleh dipakai dengan pemeriksaan tambahan. Kesalahan umum: menganggap teorema selalu gagal ketika daerah menyentuh garis putar. Keterkaitan: memperdalam Bab 8 subbab D dan menyiapkan pemeriksaan pada Bab 19.
+
+</details>
+
+<details>
+<summary>E. Perbandingan Pappus dengan Cakram, Cincin, dan Kulit</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih di antara keempat jalan penghitungan volume dengan alasan yang dapat dipertanggungjawabkan. Cakupan: satu contoh yang dihitung dengan cakram, kulit, dan Pappus, perbandingan panjang pengerjaan, serta pemeriksaan kesetaraan hasil. Kedalaman: diringkas kriteria pemilihan berupa kemudahan memperoleh sentroid, kesederhanaan bentuk penampang, dan kejelasan batas. Notasi: penulisan ketiga hasil berdampingan dengan nilai akhir yang sama sebagai bukti kesetaraan. Asumsi dan batas: kesetaraan hasil berlaku selama tiap metode dipakai dalam syaratnya masing-masing. Kesalahan umum: menyimpulkan suatu metode salah hanya karena hasilnya berbeda, tanpa memeriksa pelanggaran syaratnya. Keterkaitan: menutup bab dan langsung dipakai pada ringkasan strategi Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Busur Panjang</strong></summary>
+
+**Fokus:** Menghitung panjang kurva melalui elemen busur ds baik untuk kurva y = f(x) maupun x = g(y).
+
+**Capaian:** Pembaca mampu menurunkan elemen panjang dari segitiga kecil, mengevaluasi integral panjang pada kurva licin, dan mengenali kapan hasilnya perlu pendekatan numerik.
+
+**Batas:** Dibatasi pada kurva bidang yang licin per ruas; luas permukaan putar dipisahkan ke Bab 11, sedangkan kurva parametrik dan kutub dibahas di buku lanjut di luar seri.
+
+<details>
+<summary>A. Elemen Panjang Kurva y = f(x)</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan elemen panjang ds dari segitiga kecil dengan sisi dx dan dy. Cakupan: penurunan ds = akar dari satu ditambah kuadrat turunan dx, syarat kelicinan pada tiap ruas, dan contoh kurva polinom sederhana. Kedalaman: latihan mewajibkan penyusunan integral panjang lebih dahulu sebelum melakukan evaluasi. Notasi: penulisan ds dan penulisan akar dari satu ditambah f aksen kuadrat dengan variabel integrasi yang jelas. Asumsi dan batas: turunan harus kontinu per ruas; titik patah menuntut pemecahan selang. Kesalahan umum: mengabaikan syarat kelicinan sehingga panjang kurva patah dihitung sebagai satu integral. Keterkaitan: melanjutkan elemen diferensial Bab 1 dan menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Menghitung Panjang Kurva dan Menilai Kesulitan Integralnya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengevaluasi integral panjang pada kasus yang antiturunannya tersedia dan mengenali kasus yang menuntut pendekatan lain. Cakupan: contoh garis, contoh kurva dengan substitusi sederhana dari Buku 7, dan contoh yang integralnya tidak memiliki antiturunan elementer. Kedalaman: panjang selalu dibandingkan dengan jarak lurus antartitik ujung sebagai pemeriksaan kewajaran. Notasi: penulisan hasil dalam bentuk tertutup bila tersedia dan penulisan bentuk integral bila tidak. Asumsi dan batas: bila antiturunan tidak elementer, pembaca diarahkan memakai pendekatan numerik dengan ketelitian yang dinyatakan. Kesalahan umum: menyimpulkan hasil tak bisa diperoleh padahal nilainya dapat ditaksir secara numerik. Keterkaitan: memakai kembali Buku 7 Bab 16 tentang antiturunan non-elementer.
+
+</details>
+
+<details>
+<summary>C. Elemen Panjang untuk Kurva x = g(y)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun elemen panjang dalam variabel y ketika kurva lebih mudah dinyatakan sebagai x fungsi y. Cakupan: penulisan ds dalam bentuk akar dari satu ditambah turunan x terhadap y, contoh kurva yang sulit dieksplisitkan sebagai y fungsi x, dan pemilihan variabel integrasi. Kedalaman: ditunjukkan bahwa hasil panjang tidak bergantung pada pilihan variabel, hanya pada kemudahan perhitungannya. Notasi: penulisan turunan x terhadap y beserta elemen dy. Asumsi dan batas: kurva tetap harus licin pada selang y yang dipakai. Kesalahan umum: mencampur elemen dx dengan batas y sehingga integralnya tidak bermakna. Keterkaitan: menyiapkan Bab 11 subbab C yang memerlukan bentuk ds serupa untuk permukaan.
+
+</details>
+
+<details>
+<summary>D. Memecah Kurva pada Titik Patah dan Titik Balik</summary>
+
+**Brief:** Tujuan: pembaca dapat memecah selang ketika kurva memiliki sudut, titik balik, atau tempat turunan tidak ada. Cakupan: contoh kurva bernilai mutlak, contoh kurva dengan tangen vertikal, dan penulisan jumlah panjang tiap ruas. Kedalaman: ditunjukkan bahwa panjang total adalah jumlah panjang bagian yang masing-masing licin. Notasi: penulisan selang tiap ruas secara berurutan sebelum integral disusun. Asumsi dan batas: titik patah dan titik balik harus dicari lebih dahulu melalui analisis turunan. Kesalahan umum: mengintegralkan melintasi titik patah lalu memperoleh panjang yang lebih pendek dari jarak lurus. Keterkaitan: memperdalam subbab A dan B serta menjadi bahan pemeriksaan Bab 19.
+
+</details>
+
+<details>
+<summary>E. Batas Kehalusan dan Pemeriksaan Kewajaran Panjang</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar pemeriksaan agar hasil panjang selalu masuk akal secara geometris. Cakupan: pemeriksaan berupa panjang tidak kurang dari jarak lurus, tidak jauh melampaui jumlah panjang poligon pendekat, dan konsistensi satuan. Kedalaman: setiap pemeriksaan diuji pada dua contoh, satu benar dan satu hasil keliru karena kesalahan turunan. Notasi: penulisan perbandingan hasil dengan jarak lurus pada kalimat kesimpulan. Asumsi dan batas: pemeriksaan ini bersifat penjagaan mutu, bukan pengganti perhitungan yang benar. Kesalahan umum: melaporkan panjang yang hampir sama dengan jarak lurus untuk kurva yang jelas melengkung. Keterkaitan: menutup bab dan menyiapkan penerapan ds pada luas permukaan Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Luas Permukaan Rotasi</strong></summary>
+
+**Fokus:** Menghitung luas permukaan benda putar melalui penjumlahan keliling lintasan dikalikan elemen busur.
+
+**Capaian:** Pembaca mampu menyusun elemen permukaan 2πr ds, memilih ds yang konsisten dengan variabel integrasi, dan menghindari penghitungan ganda pada kurva yang memotong sumbu putar.
+
+**Batas:** Dibatasi pada permukaan hasil pemutaran kurva licin bidang; luas permukaan bangun ruang yang telah dikenal hanya dipakai sebagai pemeriksaan, dan jaring parametrik ada di buku lanjut.
+
+<details>
+<summary>A. Luas Permukaan Putar dengan Unsur 2πr ds</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan elemen luas permukaan sebagai keliling lintasan dikalikan elemen busur. Cakupan: penurunan rumus untuk kurva y = f(x) yang diputar terhadap sumbu x, penandaan radius dan busur pada sketsa, serta satu contoh lengkap. Kedalaman: ditekankan bahwa yang diputar adalah busur, sehingga semua faktor harus dinyatakan melalui elemen busur yang sama. Notasi: penulisan elemen 2π dikali f dikali ds beserta penulisan ds dalam bentuk akar dari satu ditambah kuadrat turunan. Asumsi dan batas: fungsi harus nonnegatif pada selang yang diputar agar radius bermakna sebagai jarak. Kesalahan umum: memakai dx sebagai pengganti ds sehingga permukaan yang melengkung dihitung terlalu kecil. Keterkaitan: melanjutkan Bab 10 subbab A dan menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Radius Permukaan saat Kurva Diputar terhadap Sumbu Lain</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan radius sebagai jarak tegak lurus kurva ke garis putar yang bergeser. Cakupan: contoh rotasi terhadap garis mendatar dan tegak, penulisan radius dalam bentuk selisih fungsi dengan garis putar, dan pemeriksaan tanda radius. Kedalaman: latihan mewajibkan gambar satu busur beserta radiusnya sebelum integral disusun. Notasi: penulisan radius sebagai nilai mutlak jarak dan penulisan elemen busur yang dipilih agar tetap konsisten. Asumsi dan batas: bila kurva berada pada kedua sisi garis putar, selang dipecah dan tanda radius dilaporkan. Kesalahan umum: memakai ordinat kurva sebagai radius padahal garis putarnya bukan sumbu koordinat. Keterkaitan: melanjutkan pola jarak pada Bab 7 subbab C dan Bab 8 subbab D.
+
+</details>
+
+<details>
+<summary>C. Permukaan dari Kurva x = g(y) dan Pemilihan Bentuk Elemen Busur</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun elemen permukaan memakai elemen busur dalam variabel y. Cakupan: penulisan ds dengan turunan x terhadap y, contoh kurva yang sukar dinyatakan sebagai y fungsi x, dan pemilihan bentuk yang paling ringkas. Kedalaman: ditunjukkan bahwa hasil luas tidak bergantung pada pilihan variabel, hanya pada kemudahan integrasinya. Notasi: penulisan elemen 2π dikali g dikali ds dengan ds dalam bentuk turunan terhadap y. Asumsi dan batas: kurva harus licin pada selang yang dipakai dan radius harus tetap terdefinisi. Kesalahan umum: mencampur bentuk ds dengan batas variabel yang berbeda sehingga integralnya salah dimensi. Keterkaitan: melengkapi Bab 10 subbab C dan menyiapkan contoh campuran pada Bab 17.
+
+</details>
+
+<details>
+<summary>D. Menghindari Hitung Ganda pada Permukaan Putar</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kondisi yang membuat rumus sederhana menghitung bagian permukaan lebih dari sekali. Cakupan: contoh kurva yang memotong sumbu putar, contoh kurva yang menghasilkan bagian permukaan bertumpang tindih, dan cara memecah interval agar tiap bagian dihitung sekali. Kedalaman: disertakan sketsa kontra-contoh beserta penjelasan mengapa luas yang dilaporkan menjadi terlalu besar. Notasi: penulisan selang bagian yang tidak bertumpang tindih secara eksplisit. Asumsi dan batas: bila kurva memotong sumbu putar, permukaan yang dihasilkan menutup dan rumus sederhana tidak sah tanpa pemecahan. Kesalahan umum: mengabaikan titik potong dengan sumbu putar lalu melaporkan luas permukaan yang jauh melampaui kenyataan. Keterkaitan: memperdalam Bab 10 subbab D dan menjadi bahan pemeriksaan Bab 19.
+
+</details>
+
+<details>
+<summary>E. Memeriksa Hasil Permukaan dengan Batas dan Pendekatan Geometris</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil luas permukaan melalui batas kewajaran dan bangun pembanding. Cakupan: pemeriksaan berupa luas tidak kurang dari luas permukaan selimut pembanding, perbandingan dengan rumus bangun yang dikenal seperti kerucut terpancung, dan pemeriksaan satuan. Kedalaman: ditampilkan satu contoh yang hasilnya dapat dicocokkan tepat dengan rumus geometri sebagai penguat kepercayaan. Notasi: penulisan satuan luas permukaan dan penulisan perbandingan dengan rumus bangun yang relevan. Asumsi dan batas: pencocokan dengan rumus bangun hanya berlaku untuk kasus yang memang bersesuaian. Kesalahan umum: menerima hasil yang lebih kecil dari luas penampang datar yang jelas termasuk di dalam permukaan. Keterkaitan: menutup bab dan menyiapkan strategi pemeriksaan menyeluruh pada Bab 18 dan Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Usaha: Gaya Bervariasi</strong></summary>
+
+**Fokus:** Menghitung kerja melalui integral gaya terhadap perpindahan pada gaya yang berubah menurut posisi.
+
+**Capaian:** Pembaca mampu membangun integral kerja untuk pegas, fluida yang dipompa, dan benda bermassa terdistribusi, serta memeriksa tanda dan satuannya.
+
+**Batas:** Dibatasi pada kerja satu dimensi dan pemompaan tegak; kerja oleh gaya medan vektor, torsi, dan usaha pada lintasan lengkung berada di buku lanjut.
 
 <details>
 <summary>A. Kerja oleh Gaya yang Berubah terhadap Posisi</summary>
 
-**Brief:** Untuk gaya satu dimensi F(x) sejajar perpindahan, modelkan kerja W=∫ₐᵇF(x)dx dengan tanda sesuai arah gaya. Turunkan dari penjumlahan FΔx; latihan membedakan kerja positif, negatif, dan nol serta memeriksa satuan joule.
+**Brief:** Tujuan: pembaca dapat menurunkan kerja sebagai jumlah elemen gaya dikali perpindahan kecil lalu menyatakannya sebagai integral. Cakupan: penurunan dari penjumlahan F dikali delta x, penulisan tanda kerja sesuai arah gaya dan perpindahan, dan contoh gaya linear sederhana. Kedalaman: latihan membedakan kerja positif, negatif, dan nol beserta alasan tandanya. Notasi: penulisan W sebagai integral F dx dengan batas posisi awal dan akhir beserta satuan joule. Asumsi dan batas: gaya harus dianggap sejajar perpindahan dan bergantung hanya pada posisi; gaya gesek yang bergantung arah dibahas sebagai catatan. Kesalahan umum: menggunakan gaya berubah sebagai konstanta sehingga kerja dihitung keliru. Keterkaitan: melanjutkan peta aplikasi Bab 1 dan menjadi dasar subbab B sampai E.
 
 </details>
 
 <details>
 <summary>B. Pegas Hooke dan Energi untuk Meregangkan</summary>
 
-**Brief:** Gunakan hukum Hooke F=kx untuk gaya eksternal yang meregangkan pegas sejauh x dari panjang alami, sehingga W=∫ₐᵇkx dx. Jelaskan arti k dan posisi awal-akhir; minta pembaca tidak memasukkan gaya pegas pemulih dengan tanda yang salah.
+**Brief:** Tujuan: pembaca dapat menghitung kerja pada pegas yang diregangkan atau dimampatkan dari panjang alaminya. Cakupan: penggunaan hubungan gaya sebanding simpangan, penulisan integral lengkap dari simpangan awal ke simpangan akhir, dan contoh dengan simpangan awal tidak nol. Kedalaman: ditegaskan konvensi tanda untuk gaya luar dan gaya pemulih agar tandanya tidak tertukar. Notasi: penulisan konstanta pegas beserta satuan newton per meter dan penulisan simpangan terhadap panjang alami. Asumsi dan batas: berlaku pada daerah elastis linear; simpangan besar yang melampaui daerah elastis berada di luar model. Kesalahan umum: memasukkan gaya pemulih sebagai gaya luar sehingga tanda kerja menjadi terbalik. Keterkaitan: memakai kembali pengalaman kerja tanda Bab 12 subbab A dan menyiapkan contoh campuran Bab 17.
 
 </details>
 
 <details>
 <summary>C. Mengangkat atau Memompa Fluida dengan Gaya Berubah</summary>
 
-**Brief:** Bagi cairan/kabel menjadi lapisan dan kalikan berat tiap elemen dengan jarak angkat. Nyatakan lebih dahulu simbol dan satuan yang dipakai: bila memakai densitas massa ρ (kg/m³), hitung dW=ρg dV; bila memakai densitas berat γ (N/m³), hitung dW=γ dV. Sertakan sketsa kedalaman; latihan harus menetapkan variabel vertikal serta jarak yang ditempuh setiap lapisan.
+**Brief:** Tujuan: pembaca dapat menyusun integral kerja pemompaan fluida dengan membagi cairan menjadi lapisan tipis. Cakupan: penurunan elemen kerja sebagai berat lapisan dikali jarak angkat, contoh tangki berbentuk tabung, dan contoh wadah dengan penampang berubah. Kedalaman: dituntut penulisan simbol dan satuan lebih dahulu, termasuk keputusan memakai massa jenis massa atau massa jenis berat. Notasi: penulisan elemen volume, elemen berat, dan jarak angkat secara terpisah agar dimensinya terlihat. Asumsi dan batas: jarak angkat diukur dari posisi setiap lapisan ke titik keluar, bukan dari dasar wadah. Kesalahan umum: memakai satu jarak tetap untuk seluruh lapisan sehingga kerja jauh meleset. Keterkaitan: menyiapkan Bab 13 yang juga memilikiberat sebagai faktor utama dan menjadi contoh pada Bab 18.
 
 </details>
 
 <details>
-<summary>D. Massa dan Momen Pusat Massa Batang Satu Dimensi</summary>
+<summary>D. Kerja pada Kabel, Tali, dan Massa Terdistribusi</summary>
 
-**Brief:** Untuk rapat massa linear ρ(x), gunakan M=∫ρ(x)dx dan momen M₀=∫xρ(x)dx, sehingga x̄=M₀/M. Kerjakan batang dengan kerapatan tak seragam; periksa x̄ berada dalam interval batang dan satuan momen.
-
-</details>
-
-<details>
-<summary>E. Pusat Massa Lamina di antara Dua Kurva</summary>
-
-**Brief:** Untuk lamina seragam antara y=f(x) dan y=g(x), susun M=ρ∫(f−g)dx, M_y=ρ∫x(f−g)dx, dan M_x=(ρ/2)∫(f²−g²)dx, lalu hitung (x̄,ȳ). Minta pembaca menggambar daerah dan menguji posisi centroid.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menghitung kerja untuk mengangkat kabel atau rantai yang beratnya tersebar sepanjang panjangnya. Cakupan: potongan kabel yang diangkat seluruhnya, kabel yang sebagian tergantung, dan beban yang diangkat bersamaan dengan kabel. Kedalaman: ditunjukkan bahwa panjang bagian yang masih tergantung berubah selama pengangkatan sehingga faktor jaraknya ikut berubah. Notasi: penulisan kerapatan linear kabel, elemen panjang, dan panjang sisa sebagai fungsi posisi. Asumsi dan batas: kerapatan linear dianggap seragam; kabel tak seragam memerlukan integrasi terhadap fungsi kerapatan. Kesalahan umum: memakai panjang kabel penuh sebagai jarak angkat padahal hanya sebagian yang terangkat. Keterkaitan: melanjutkan subbab C dan menghubungkan Bab 14 tentang kerapatan linear.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Nilai rata-rata fungsi dan aplikasi akumulasi</strong></summary>
+<summary>E. Memeriksa Tanda, Satuan, dan Titik Acuan Kerja</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar pemeriksaan kerja agar setiap jawaban terukur dan konsisten. Cakupan: pemeriksaan tanda, satuan joule, kewajaran besaran dibanding kerja mengangkat seluruh benda sebagai satu massa di pusatnya, dan pemeriksaan titik acuan. Kedalaman: ditampilkan satu jawaban keliru yang dapat ditangkap melalui perbandingan dengan batas atas sederhana. Notasi: penulisan pemeriksaan sebagai kalimat kesimpulan pada akhir jawaban. Asumsi dan batas: perkiraan batas atas dipakai hanya sebagai penjagaan mutu, bukan perhitungan utama. Kesalahan umum: melaporkan kerja bernilai negatif untuk proses yang jelas menambah energi potensial. Keterkaitan: menutup bab dan menyiapkan pemeriksaan menyeluruh Bab 19 dan Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Tekanan Hidrostatis</strong></summary>
+
+**Fokus:** Menghitung gaya dan tekanan fluida pada permukaan terendam melalui elemen kedalaman.
+
+**Capaian:** Pembaca mampu menyusun elemen gaya tekanan, mengukur kedalaman dari permukaan zat cair, dan menghitung gaya total pada pelat, dinding, serta bendungan.
+
+**Batas:** Dibatasi pada fluida diam dengan massa jenis seragam; bentuk sederhana tekanan hidrostatis telah disinggung di Buku 6 Bab 9 sebagai pemanasan, sedangkan gaya apung dan dinamika fluida ada di luar seri ini.
+
+<details>
+<summary>A. Gaya Tekan pada Permukaan Datar Terendam</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa tekanan pada bidang terendam meningkat seiring kedalaman sehingga gaya total harus dihitung melalui integrasi. Cakupan: penulisan tekanan sebagai hasil massa jenis, percepatan gravitasi, dan kedalaman, serta penurunan elemen gaya pada satu jalur mendatar. Kedalaman: ditekankan bahwa kedalaman diukur dari permukaan zat cair, bukan dari dasar atau dari titik lain. Notasi: penulisan kedalaman, elemen luas, dan elemen gaya secara terpisah agar satuan dapat diperiksa. Asumsi dan batas: massa jenis dianggap seragam dan permukaan zat cair terbuka terhadap tekanan atmosfer yang dapat disertakan sebagai catatan. Kesalahan umum: memakai kedalaman yang diukur dari dasar sehingga tekanan justru terbalik. Keterkaitan: menyiapkan subbab B dan menjadi kelanjutan pemanasan di Buku 6 Bab 9.
+
+</details>
+
+<details>
+<summary>B. Elemen Tekanan pada Pelat yang Terendam Vertikal</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun integral gaya pada pelat vertikal melalui irisan mendatar dengan luas berubah menurut kedalaman. Cakupan: contoh pelat persegi panjang, contoh pelat segitiga, dan penulisan lebar sebagai fungsi kedalaman. Kedalaman: ditunjukkan bahwa yang berubah terhadap kedalaman adalah tekanan dan lebar irisan secara bersamaan. Notasi: penulisan lebar irisan sebagai fungsi variabel kedalaman dan penulisan batas dari puncak ke dasar pelat. Asumsi dan batas: pelat dianggap terendam seluruhnya dan permukaan air tetap pada posisi yang dinyatakan. Kesalahan umum: mengeluarkan tekanan dari integral sebagai konstanta sehingga gaya dihitung terlalu kecil. Keterkaitan: menjadi inti teknis bab ini dan dipakai kembali pada subbab C serta D.
+
+</details>
+
+<details>
+<summary>C. Pelat dengan Batas Kurva dan Kedalaman Berubah</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung gaya pada pelat yang lebarnya ditentukan oleh kurva sederhana. Cakupan: contoh setengah lingkaran, contoh pelat berbentuk trapesium, dan pemilihan variabel kedalaman yang membuat batas menjadi sederhana. Kedalaman: latihan menuntut penulisan fungsi lebar lebih dahulu, lalu penyusunan integral, baru perhitungan. Notasi: penulisan fungsi lebar dari bentuk geometri pelat beserta pemeriksaan nilainya di puncak dan dasar. Asumsi dan batas: pelat tetap terendam seluruhnya; bila puncaknya muncul di atas permukaan air, batas harus disesuaikan. Kesalahan umum: memakai rumus luas seluruh pelat dikali tekanan rata-rata tanpa menuliskan integralnya. Keterkaitan: memperluas subbab B dan menjadi bahan studi kasus Bab 17.
+
+</details>
+
+<details>
+<summary>D. Tekanan pada Dinding, Bendungan, dan Tangki</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan pemodelan yang sama pada dinding penahan air, bendungan bertingkat, dan tangki berisi cairan. Cakupan: contoh dinding vertikal sempit, bendungan dengan penampang melebar ke bawah, dan dinding tangki yang bersekat. Kedalaman: ditunjukkan bahwa tekanan pada berbagai bentuk hanya berbeda pada fungsi lebar dan batas kedalaman. Notasi: penulisan kedalaman relatif terhadap permukaan cairan pada tiap konteks agar acuannya tidak tercampur. Asumsi dan batas: cairan dianggap diam dan seragam; tekanan atmosfer di luar diabaikan kecuali dinyatakan lain. Kesalahan umum: menghitung gaya pada satu sisi lalu mengalikannya dua untuk bangunan yang tidak simetris tekanannya. Keterkaitan: menyiapkan perhitungan pusat tekanan dan pemeriksaan pada Bab 19.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum: Kedalaman Diukur dari Titik yang Keliru</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kesalahan pengukuran kedalaman yang paling sering muncul pada soal tekanan. Cakupan: contoh mengukur kedalaman dari dasar, dari sisi miring, dan dari titik tertinggi pelat yang tidak berimpit dengan permukaan air, beserta perbaikan tiap kasus. Kedalaman: ditampilkan pekerjaan keliru secara utuh agar pola kesalahannya terbaca, disertai perbaikan melalui pertidaksamaan kewajaran. Notasi: penulisan acuan kedalaman sebagai pernyataan tegas sebelum integral dibentuk. Asumsi dan batas: acuan kedalaman tetap sama sepanjang perhitungan dan tidak boleh berpindah di tengah. Kesalahan umum: memakai selisih kedalaman antar titik untuk mengukur tekanan, padahal yang menentukan adalah jarak vertikal ke permukaan. Keterkaitan: menutup bab dan menjadi salah satu butir jebakan aplikasi Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Pusat Massa & Barisentrum Satu Dimensi</strong></summary>
+
+**Fokus:** Menghitung massa dan pusat massa sistem satu dimensi melalui integral kerapatan.
+
+**Capaian:** Pembaca mampu menghitung massa, momen, dan barisentrum batang dengan kerapatan berubah, serta memeriksa hasilnya melalui simetri.
+
+**Batas:** Dibatasi pada objek satu dimensi berupa batang, kabel, dan sistem massa terpisah; bidang datar dan lamina dibahas di Bab 15, sedangkan momen inersia dasar disinggung pada Bab 15 subbab D.
+
+<details>
+<summary>A. Massa dan Momen Pusat Massa Batang Satu Dimensi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung massa dan momen batang dari fungsi kerapatan linear. Cakupan: penurunan massa sebagai integral kerapatan, penulisan momen terhadap titik asal, dan perhitungan barisentrum sebagai momen dibagi massa. Kedalaman: setiap hasil diperiksa agar barisentrum berada di dalam batang dan bersatuan panjang. Notasi: penulisan kerapatan linear, elemen massa, dan momen beserta satuannya. Asumsi dan batas: kerapatan tidak negatif pada seluruh selang; bila batang terdiri atas beberapa ruas bahan berbeda, integral dipecah. Kesalahan umum: memakai panjang tengah sebagai barisentrum meski kerapatannya tidak seragam. Keterkaitan: melanjutkan kerapatan linear pada Bab 12 subbab D dan menyiapkan Bab 15.
+
+</details>
+
+<details>
+<summary>B. Kerapatan Tak Seragam dan Titik Berat Batang</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani batang dengan kerapatan yang berubah secara linear maupun kuadratik. Cakupan: contoh kerapatan bertambah ke satu ujung, contoh kerapatan menurun, dan penafsiran letak barisentrum terhadap distribusi massa. Kedalaman: ditunjukkan bahwa barisentrum selalu bergeser ke arah bagian yang lebih berat. Notasi: penulisan fungsi kerapatan serta penulisan hasil barisentrum secara eksplisit dengan satuannya. Asumsi dan batas: kerapatan diasumsikan kontinu pada selang batang; loncatan kerapatan menuntut pemecahan selang. Kesalahan umum: menyimpulkan letak barisentrum tanpa menghitung sehingga arah pergeserannya salah. Keterkaitan: memperdalam subbab A dan menjadi contoh penerapan pada Bab 17 subbab B.
+
+</details>
+
+<details>
+<summary>C. Barisentrum Sistem Massa Terpisah dan Kaitannya dengan Integral</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan rumus jumlah berbobot untuk massa terpisah dengan bentuk integral pada distribusi kontinu. Cakupan: perhitungan barisentrum tiga massa titik, pembandingan dengan batang setara, dan penjelasan mengapa integral adalah limit dari jumlah berbobot. Kedalaman: ditunjukkan bahwa rumus diskret merupakan bentuk hampiran yang menjadi integral saat jumlah partisi menuju tak hingga. Notasi: penulisan jumlah berbobot dan penulisan bentuk integralnya secara berdampingan. Asumsi dan batas: berlaku bila massa titik dapat dianggap terkumpul pada satu posisi. Kesalahan umum: menjumlahkan posisi tanpa pembobotan massa sehingga barisentrum bergeser ke titik yang massanya kecil. Keterkaitan: menjadi jembatan konseptual antara subbab A dan Bab 15.
+
+</details>
+
+<details>
+<summary>D. Massa dan Momen pada Kabel serta Batang Lengkung Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung massa dan barisentrum kabel yang berbentuk kurva licin sederhana. Cakupan: penulisan elemen massa sebagai kerapatan dikali elemen busur, contoh kabel berbentuk parabola sederhana, dan perhitungan momen terhadap sumbu. Kedalaman: ditunjukkan bahwa elemen busur menggantikan elemen panjang lurus pada batang. Notasi: penulisan elemen busur dari Bab 10 dan penulisan kerapatan per satuan panjang. Asumsi dan batas: kerapatan seragam sepanjang busur kecuali dinyatakan lain; kurva harus licin per ruas. Kesalahan umum: memakai panjang selang mendatar sebagai pengganti panjang busur sehingga massa kabel dihitung terlalu kecil. Keterkaitan: menghubungkan Bab 10 dengan bab ini dan menyiapkan Bab 15 subbab A.
+
+</details>
+
+<details>
+<summary>E. Memeriksa Hasil Pusat Massa dengan Simetri dan Batas</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar pemeriksaan agar hasil barisentrum selalu masuk akal. Cakupan: pemeriksaan berupa letak di dalam objek, pergeseran sesuai arah kerapatan yang lebih besar, dan hasil yang sama untuk kerapatan seragam dengan titik tengah. Kedalaman: ditampilkan dua hasil keliru yang dapat ditangkap melalui pemeriksaan simetri dan rentang nilai. Notasi: penulisan pemeriksaan sebagai kalimat kesimpulan pendek pada akhir jawaban. Asumsi dan batas: pemeriksaan berlaku untuk objek dengan kerapatan tidak negatif. Kesalahan umum: melaporkan barisentrum di luar rentang posisi objek tanpa melakukan pemeriksaan. Keterkaitan: menutup bab dan menyiapkan pemeriksaan serupa pada Bab 15 dan Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Pusat Massa Bidang Datar</strong></summary>
+
+**Fokus:** Menghitung pusat massa lamina bidang melalui integral momen terhadap kedua sumbu.
+
+**Capaian:** Pembaca mampu menghitung massa, momen, dan sentroid daerah bidang, menangani daerah gabungan serta berlubang, dan memanfaatkan simetri sebagai pemeriksaan.
+
+**Batas:** Dibatasi pada lamina dengan kerapatan seragam maupun fungsi kerapatan sederhana; momen inersia hanya diperkenalkan sebagai perluasan, sedangkan benda berdimensi tiga berada di luar seri.
+
+<details>
+<summary>A. Pusat Massa Lamina di antara Dua Kurva</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun massa dan momen lamina yang dibatasi dua kurva melalui irisan vertikal. Cakupan: penurunan massa sebagai integral selisih fungsi, momen terhadap sumbu tegak dan sumbu datar, serta perhitungan koordinat barisentrum. Kedalaman: latihan mewajibkan penggambaran daerah dan penentuan titik pusat perkiraan sebelum perhitungan. Notasi: penulisan massa, kedua momen, dan penulisan barisentrum sebagai hasil bagi momen dengan massa. Asumsi dan batas: kerapatan seragam sehingga dapat dikeluarkan dari integral dan saling menghapus pada hasil bagi. Kesalahan umum: tertukar antara momen terhadap sumbu tegak dan sumbu datar sehingga koordinatnya bertukar. Keterkaitan: melanjutkan kerapatan linear Bab 14 dan menjadi dasar subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Sentroid Daerah dengan Kerapatan Seragam</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa sentroid adalah barisentrum pada kerapatan seragam dan menghitungnya tanpa mengetahui bahan lamina. Cakupan: penurunan rumus sentroid sebagai hasil bagi integral, contoh daerah antara parabola dan garis, serta penafsiran geometris hasil. Kedalaman: ditegaskan bahwa sentroid hanya bergantung pada bentuk daerah, sedangkan barisentrum bergantung pada distribusi massa. Notasi: penulisan lambang sentroid dan penulisan pemeriksaan hasil melalui rata-rata sederhana untuk daerah persegi. Asumsi dan batas: kerapatan konstan; bila tidak konstan, perhitungan kembali ke bentuk berbobot. Kesalahan umum: memakai titik tengah persegi pembatas sebagai sentroid daerah yang tidak simetris. Keterkaitan: menghubungkan Bab 9 subbab C dengan perhitungan momen pada bab ini.
+
+</details>
+
+<details>
+<summary>C. Sentroid Daerah Gabungan dan Daerah Berlubang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung sentroid daerah yang disusun dari beberapa bentuk atau memiliki lubang. Cakupan: penguraian daerah menjadi bentuk sederhana, perlakuan lubang sebagai bentuk bermassa negatif, dan pemeriksaan hasil. Kedalaman: ditunjukkan bahwa penguraian sering lebih cepat daripada integrasi langsung, namun hanya sah bila penjumlahan momennya benar. Notasi: penulisan luas dan momen untuk tiap bagian secara terpisah sebelum digabungkan. Asumsi dan batas: bagian-bagian tidak saling bertumpang tindih kecuali melalui perlakuan massa negatif yang disengaja. Kesalahan umum: menjumlahkan koordinat sentroid bagian tanpa memberi bobot luas sehingga hasilnya bergeser. Keterkaitan: menopang penerapan teorema Pappus pada Bab 9 subbab C.
+
+</details>
+
+<details>
+<summary>D. Momen Inersia Sederhana untuk Lamina</summary>
+
+**Brief:** Tujuan: pembaca dapat memperkenalkan momen inersia lamina sebagai integral kuadrat jarak terhadap sumbu. Cakupan: penulisan momen inersia terhadap sumbu tegak dan datar untuk daerah bidang, satu contoh perhitungan lengkap, dan pembandingan dengan nilai barisentrum. Kedalaman: ditegaskan bahwa momen inersia selalu positif dan tidak dapat dihitung hanya dari barisentrum. Notasi: penulisan jarak kuadrat dan penulisan hasil beserta satuan panjang pangkat empat dikali satuan massa per luas. Asumsi dan batas: pembahasan dibatasi pada lamina tipis dengan kerapatan seragam; teorema sumbu sejajar dinyatakan sebagai catatan. Kesalahan umum: memakai jarak berpangkat satu sehingga hasil momen inersia meleset secara berdimensi. Keterkaitan: memperluas pemanasan momen inersia di Buku 6 Bab 10 dan menjadi contoh penerapan pada Bab 17.
+
+</details>
+
+<details>
+<summary>E. Memeriksa Sentroid dengan Simetri dan Batas Daerah</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar pemeriksaan agar hasil sentroid selalu dapat dipertanggungjawabkan. Cakupan: pemeriksaan berupa letak sentroid di dalam daerah, kesesuaian dengan sumbu simetri, dan nilai pada perubahan bentuk yang berlawanan arah. Kedalaman: ditampilkan satu jawaban keliru yang tertangkap melalui pemeriksaan letak di luar daerah. Notasi: penulisan pemeriksaan sebagai kalimat kesimpulan pada akhir jawaban. Asumsi dan batas: pemeriksaan berlaku untuk daerah tertutup yang terbatas. Kesalahan umum: melaporkan sentroid di luar daerah tanpa menerima tanda bahwa momennya salah. Keterkaitan: menutup bab dan menyiapkan pemeriksaan menyeluruh pada Bab 19 serta Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Aplikasi Probabilitas Awal</strong></summary>
+
+**Fokus:** Menerapkan integral pada nilai rata-rata fungsi, akumulasi dari laju, dan gagasan awal kepadatan serta nilai harapan.
+
+**Capaian:** Pembaca mampu menghitung nilai rata-rata fungsi, memodelkan akumulasi dari laju, membedakan perpindahan dari jarak tempuh, dan memakai kepadatan sederhana untuk menghitung nilai harapan.
+
+**Batas:** Dibatasi pada pengenalan gagasan probabilitas kontinu dengan kepadatan sederhana; teori probabilitas lengkap, sebaran, dan inferensi dibahas di buku Statistika dan Probabilitas di luar seri ini.
 
 <details>
 <summary>A. Nilai Rata-rata Fungsi pada Interval</summary>
 
-**Brief:** Definisikan f_avg=(1/(b−a))∫ₐᵇf(x)dx untuk a&lt;b dan f integrabel. Jika f kontinu, gunakan Teorema Nilai Rata-rata untuk Integral agar ada c dengan f(c)=f_avg; latihan membedakan nilai rata-rata dari nilai integral.
+**Brief:** Tujuan: pembaca dapat menghitung nilai rata-rata fungsi melalui integral dan membedakannya dari nilai integral. Cakupan: penulisan rata-rata sebagai integral dibagi panjang selang, penggunaan teorema nilai rata-rata untuk integral bila fungsinya kontinu, dan contoh fungsi sederhana. Kedalaman: latihan menuntut penafsiran satu nilai konstan yang menghasilkan akumulasi sama pada selang tersebut. Notasi: penulisan rata-rata fungsi beserta satuan fungsi asal dan penulisan panjang selang sebagai pembagi. Asumsi dan batas: berlaku untuk fungsi integrabel dan selang berhingga; fungsi bernilai negatif diolah dengan menghitung luas bersih. Kesalahan umum: melaporkan nilai integral sebagai rata-rata tanpa membagi panjang selang. Keterkaitan: melanjutkan akumulasi di Buku 6 dan menjadi dasar subbab D serta Bab 17 subbab C.
 
 </details>
 
 <details>
 <summary>B. Fungsi Akumulasi dari Laju yang Diketahui</summary>
 
-**Brief:** Modelkan total Q(x)=Q(a)+∫ₐˣr(t)dt untuk laju r dan jelaskan Q′=r saat r kontinu. Gunakan debit atau produksi; pembaca harus menafsirkan nilai awal, perubahan bersih, dan satuan akumulasi.
+**Brief:** Tujuan: pembaca dapat memodelkan besaran total sebagai nilai awal ditambah integral laju. Cakupan: penulisan fungsi akumulasi beserta sifat turunannya, contoh debit air, dan contoh laju produksi beserta penafsiran satuan akumulasi. Kedalaman: dituntut penafsiran tiga hal sekaligus, yaitu nilai awal, perubahan bersih, dan nilai akhir. Notasi: penulisan laju sebagai fungsi waktu dan penulisan total sebagai nilai awal ditambah integral. Asumsi dan batas: laju diasumsikan terdefinisi pada selang yang ditinjau; laju yang berubah aturan menuntut pemecahan selang. Kesalahan umum: mengabaikan nilai awal sehingga totalnya hanya berupa perubahan bersih. Keterkaitan: menyiapkan subbab C dan D serta menjadi pola dasar studi kasus Bab 17 subbab C.
 
 </details>
 
 <details>
 <summary>C. Perpindahan, Jarak Tempuh, dan Integral Kecepatan</summary>
 
-**Brief:** Bedakan perpindahan ∫v(t)dt dari jarak tempuh ∫|v(t)|dt; pecah interval pada saat v berganti tanda. Berikan gerak yang berbalik arah; latihan meminta posisi akhir dan jarak total dihitung terpisah.
+**Brief:** Tujuan: pembaca dapat membedakan perpindahan sebagai integral kecepatan dari jarak tempuh sebagai integral kelajuan. Cakupan: contoh gerak yang berbalik arah, pemecahan selang pada saat kecepatan berganti tanda, dan perhitungan posisi akhir serta jarak total. Kedalaman: ditunjukkan bahwa keduanya sama hanya bila gerak tidak pernah berbalik arah. Notasi: penulisan nilai mutlak kecepatan pada jarak tempuh dan penulisan posisi awal pada perhitungan posisi akhir. Asumsi dan batas: kecepatan diasumsikan kontinu per ruas agar tanda dapat dianalisis melalui titik nolnya. Kesalahan umum: memakai integral kecepatan untuk jarak tempuh sehingga jarak dilaporkan terlalu kecil. Keterkaitan: memakai analisis tanda dari Buku 5 dan menjadi pemeriksaan pada Bab 19 subbab E.
 
 </details>
 
 <details>
-<summary>D. Rata-rata Suhu, Laju Alir, atau Konsumsi</summary>
+<summary>D. Fungsi Kepadatan dan Nilai Harapan Sederhana</summary>
 
-**Brief:** Pilih konteks terukur untuk menerapkan nilai rata-rata fungsi, tetapkan interval dan satuan, lalu tafsirkan satu nilai konstan ekuivalen yang menghasilkan akumulasi sama. Sertakan data laju bertahap dan minta pembaca menjelaskan asumsi model kontinu.
+**Brief:** Tujuan: pembaca dapat mengenali fungsi kepadatan sederhana beserta syarat luas totalnya satu dan menghitung nilai harapannya. Cakupan: contoh kepadatan seragam, contoh kepadatan menurun linear, pemeriksaan syarat kepadatan, dan penafsiran nilai harapan sebagai titik keseimbangan. Kedalaman: ditegaskan hubungan nilai harapan dengan barisentrum yang telah dipelajari pada Bab 14 dan Bab 15. Notasi: penulisan kepadatan, syarat nonnegatif, syarat luas satu, dan penulisan nilai harapan sebagai integral berbobot. Asumsi dan batas: pembahasan tidak menyentuh sebaran baku, fungsi sebaran kumulatif lanjutan, maupun inferensi. Kesalahan umum: memakai fungsi yang luas totalnya bukan satu sehingga nilai harapannya tidak bermakna. Keterkaitan: menghubungkan seluruh Buku 8 dengan pengenalan statistika dan dipakai pada Bab 17 subbab D.
 
 </details>
 
 <details>
 <summary>E. Memeriksa Akumulasi melalui Batas dan Satuan</summary>
 
-**Brief:** Gunakan batas minimum-maksimum laju, tanda integran, dan satuan laju×waktu untuk menguji kewajaran total akumulasi. Berikan jawaban numerik yang sengaja salah skala; latihan meminta pembaca menemukan apakah kesalahan berada pada batas, unit, atau interpretasi tanda.
+**Brief:** Tujuan: pembaca dapat menilai kewajaran hasil akumulasi melalui batas atas bawah dan satuan. Cakupan: pemeriksaan melalui laju minimum dan maksimum, pemakaian satuan laju dikali waktu, dan contoh jawaban keliru yang tertangkap melalui pemeriksaan tersebut. Kedalaman: ditampilkan cara menemukan letak kesalahan, apakah pada batas, pada tanda, atau pada satuan. Notasi: penulisan hasil beserta satuannya dan penulisan taksiran batas kesalahan secara kasar. Asumsi dan batas: pemeriksaan batas hanya sebagai penjagaan mutu terhadap hasil utama. Kesalahan umum: melaporkan total akumulasi yang lebih besar dari laju maksimum dikali panjang selang. Keterkaitan: menutup bab dan menyiapkan pemeriksaan menyeluruh Bab 19 dan Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Studi Kasus Campuran</strong></summary>
+
+**Fokus:** Menggabungkan beberapa keluarga aplikasi integral dalam satu soal terapan yang menuntut perencanaan bertahap.
+
+**Capaian:** Pembaca mampu mengurai soal campuran menjadi tahap-tahap terpisah, memilih model yang tepat untuk setiap tahap, dan menyajikan laporan solusi yang dapat ditelusuri.
+
+**Batas:** Bersifat penerapan gabungan; setiap teknik tunggal tetap merujuk pada babnya masing-masing, dan kasus yang menuntut pemodelan diferensial lanjut berada di Buku 16 yang di luar seri ini.
+
+<details>
+<summary>A. Kasus Geometri: Daerah, Volume, dan Permukaan dalam Satu Soal</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani satu daerah yang menuntut perhitungan luas, volume, dan luas permukaan secara berurutan. Cakupan: satu contoh lengkap dengan daerah terbatas, perhitungan luas melalui irisan, volume melalui dua metode, dan pemeriksaan konsistensi hasil ketiganya. Kedalaman: ditekankan urutan pengerjaan dan pemanfaatan hasil perhitungan sebelumnya sebagai pemeriksaan. Notasi: penulisan hasil ketiga besaran secara terpisah beserta satuannya masing-masing. Asumsi dan batas: sumbu putar dan batas daerah dianggap sudah ditetapkan oleh soal. Kesalahan umum: memakai kembali batas dari perhitungan luas untuk volume padahal variabel integrasinya berbeda. Keterkaitan: menggabungkan Bab 6 sampai Bab 11 dalam satu rangkaian kerja.
+
+</details>
+
+<details>
+<summary>B. Kasus Fisika: Kerja, Tekanan, dan Pusat Massa Bersama</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani soal yang menuntut lebih dari satu model fisika pada objek yang sama. Cakupan: contoh tangki berisi cairan yang menuntut perhitungan gaya tekanan pada dinding, kerja pemompaan, dan letak barisentrum massa cairan. Kedalaman: dituntut penulisan daftar besaran dan satuan lebih dahulu agar tidak tercampur antar bagian. Notasi: penulisan massa jenis, percepatan gravitasi, dan kedalaman secara konsisten pada seluruh bagian soal. Asumsi dan batas: cairan dianggap diam, seragam, dan tidak mengalami gesekan; model di luar itu tidak dibahas. Kesalahan umum: memakai satu acuan kedalaman pada perhitungan tekanan dan acuan lain pada perhitungan barisentrum. Keterkaitan: menggabungkan Bab 12, Bab 13, dan Bab 14 dalam satu konteks terpadu.
+
+</details>
+
+<details>
+<summary>C. Kasus Data: Akumulasi, Rata-rata, dan Laju Bertahap</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan integral pada data laju yang diberikan bertahap menurut selang waktu. Cakupan: contoh laju alir atau konsumsi yang berubah aturan tiap selang, perhitungan total akumulasi, dan penafsiran rata-rata setara termasuk rata-rata suhu serta rata-rata laju. Kedalaman: ditekankan bahwa data bertahap tetap dapat diperlakukan melalui integral sepotong-sepotong. Notasi: penulisan laju tiap selang beserta batas waktunya dan penulisan total akumulasi dari seluruh selang. Asumsi dan batas: pembahasan tidak menyentuh regresi data maupun penaksiran statistik; hanya model yang ditetapkan soal. Kesalahan umum: mengalikan satu laju dengan seluruh durasi padahal lajunya berubah pada tiap selang. Keterkaitan: melanjutkan Bab 16 subbab A sampai C dengan konteks terapan.
+
+</details>
+
+<details>
+<summary>D. Kasus Integral Tak Wajar dalam Konteks Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan integral tak wajar pada konteks yang memerlukan penilaian kekonvergenan. Cakupan: contoh nilai sekarang dari arus penerimaan berlanjut, contoh total populasi berlanjut, dan pemeriksaan status konvergensi melalui uji perbandingan sebelum nilai ditafsirkan. Kedalaman: ditunjukkan bahwa menafsirkan nilai tanpa lebih dahulu memastikan konvergensinya dapat menyesatkan. Notasi: penulisan batas tak hingga sebagai limit dan penulisan syarat konvergensi sebelum hasil ditafsirkan. Asumsi dan batas: pembahasan dibatasi pada model kontinu sederhana tanpa faktor diskon majemuk rumit. Kesalahan umum: langsung menghitung nilai dengan batas tak hingga lalu melaporkan hasil meski integralnya divergen. Keterkaitan: menggabungkan Bab 2 sampai Bab 5 dengan konteks keuangan serta sains sederhana.
+
+</details>
+
+<details>
+<summary>E. Menyusun Laporan Solusi yang Dapat Ditelusuri</summary>
+
+**Brief:** Tujuan: pembaca dapat menyajikan solusi soal campuran secara bertahap sehingga dapat diperiksa orang lain. Cakupan: pola penyajian berupa daftar besaran yang diketahui, gambar berlabel, model tiap tahap, perhitungan, dan pemeriksaan akhir. Kedalaman: setiap tahap dinyatakan sebagai menjawab satu pertanyaan sehingga jejak penalaran tetap terbaca. Notasi: penulisan pemeriksaan akhir berupa pemeriksaan satuan dan kewajaran nilai. Asumsi dan batas: gaya penyajian ini bersifat pilihan mutu, bukan keharusan format penulisan resmi. Kesalahan umum: menyatukan seluruh perhitungan dalam satu baris sehingga kesalahan sulit ditemukan ketika jawaban tidak wajar. Keterkaitan: menutup bab dan menyiapkan penilaian mutu solusi pada Bab 20 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Strategi Aplikasi</strong></summary>
+
+**Fokus:** Menyusun urutan keputusan yang sistematis pada soal aplikasi integral, dari pemilihan metode sampai pengalihan pendekatan.
+
+**Capaian:** Pembaca mampu memilih metode volume, arah irisan, dan sistem acuan secara beralasan, memutuskan kapan berpindah ke pendekatan numerik, serta mengubah rencana ketika integral menjadi terlalu sulit.
+
+**Batas:** Bersifat strategi; rincian teknis setiap metode tetap ada pada babnya, dan teknik antiturunan tetap merujuk pada Buku 7.
+
+<details>
+<summary>A. Memilih Metode Volume: Cakram, Cincin, Kulit, atau Pappus</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih satu di antara empat jalan penghitungan volume dengan alasan yang dapat dinyatakan lebih dahulu. Cakupan: kriteria berupa bentuk penampang, kemudahan menyatakan fungsi batas, dan kemudahan memperoleh sentroid, disertai dua contoh pemilihan. Kedalaman: setiap pemilihan diuji dengan memperkirakan panjang pengerjaan sebelum mulai menghitung. Notasi: penulisan keputusan metode beserta alasannya sebagai langkah resmi pertama. Asumsi dan batas: kriteria bersifat praktis dan dapat dilanggar bila perhitungan menunjukkan hal lain; perubahan dicatat. Kesalahan umum: memilih metode yang paling diingat, bukan yang paling sesuai dengan sumbu putar dan batas daerah. Keterkaitan: merangkum Bab 7 sampai Bab 9 dalam satu kerangka keputusan.
+
+</details>
+
+<details>
+<summary>B. Memilih Sistem Acuan dan Arah Irisan</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan arah irisan dan acuan sumbu yang membuat batas serta radius menjadi paling sederhana. Cakupan: perbandingan irisan tegak dan mendatar pada daerah yang sama, pengaruh pemilihan acuan pada penulisan radius, dan contoh pengalihan acuan yang menghemat langkah. Kedalaman: ditampilkan satu soal yang dikerjakan dengan dua acuan untuk memperlihatkan perbedaan panjang pengerjaan. Notasi: penulisan acuan dan variabel integrasi sebagai dua keputusan yang dinyatakan lebih dahulu. Asumsi dan batas: penggantian acuan tidak mengubah besaran yang dicari, hanya bentuk integralnya. Kesalahan umum: memilih acuan yang menghasilkan dua integral padahal satu acuan cukup dengan satu integral. Keterkaitan: memperdalam Bab 6 subbab E dan Bab 8 subbab E.
+
+</details>
+
+<details>
+<summary>C. Menetapkan Simbol, Satuan, dan Sketsa sebelum Integral</summary>
+
+**Brief:** Tujuan: pembaca membiasakan penetapan simbol, satuan, dan sketsa sebagai langkah wajib sebelum menyusun integral. Cakupan: pola daftar besaran yang diketahui, penandaan variabel pada gambar, dan pemeriksaan satuan tiap faktor elemen diferensial. Kedalaman: ditunjukkan bahwa kesalahan paling mahal pada soal terapan berasal dari satuan dan acuan yang tidak dinyatakan sejak awal. Notasi: penulisan satuan pada setiap besaran yang didefinisikan dan penulisan hasil akhir beserta satuannya. Asumsi dan batas: konvensi satuan yang dipakai konsisten sepanjang soal, termasuk pemilihan satuan gaya dan pertambahan panjang. Kesalahan umum: mencampur satuan panjang seperti sentimeter dan meter dalam satu perhitungan. Keterkaitan: menopang Bab 12 dan Bab 13 serta pemeriksaan pada Bab 19 subbab D.
+
+</details>
+
+<details>
+<summary>D. Memutuskan antara Bentuk Tertutup dan Pendekatan Numerik</summary>
+
+**Brief:** Tujuan: pembaca dapat memutuskan kapan hasil dapat dinyatakan dalam bentuk tertutup dan kapan pendekatan numerik diperlukan. Cakupan: penanda seperti antiturunan non-elementer dari Buku 7, integral yang rumit tetapi terbatas, dan contoh perhitungan yang diakhiri penaksiran numerik beserta ketelitiannya. Kedalaman: keputusan diambil setelah menyusun integral secara benar, bukan sebelum menyusunnya. Notasi: penulisan hasil sebagai bentuk integral yang tidak elementer bila bentuk tertutup tidak tersedia, disertai nilai pendekatan. Asumsi dan batas: nilai pendekatan dilaporkan bersama tingkat ketelitian yang dinyatakan secara jujur. Kesalahan umum: menghentikan pemodelan karena integralnya sulit, padahal modelnya sudah benar dan nilainya dapat ditaksir. Keterkaitan: memakai kembali Buku 7 Bab 14 subbab D dan Bab 16 subbab E.
+
+</details>
+
+<details>
+<summary>E. Mengubah Rencana saat Integral Menjadi Terlalu Sulit</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tanda bahwa rencana awal perlu diubah dan menentukan perubahan yang paling masuk akal. Cakupan: daftar penanda seperti integran yang makin rumit, batas yang bercabang tanpa akhir, dan metode yang menuntut balik ke bentuk semula. Kedalaman: setiap penanda disertai alternatif yang masuk akal, seperti mengganti metode, mengubah acuan, atau memecah daerah. Notasi: penulisan perubahan rencana beserta alasannya sebagai bagian dari solusi. Asumsi dan batas: perubahan rencana tidak boleh mengubah model maupun besaran yang dicari. Kesalahan umum: bertahan pada metode awal hanya karena sudah menuliskan banyak langkah. Keterkaitan: menutup bab dan menjadi bekal pemeriksaan diri pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Jebakan Aplikasi</strong></summary>
+
+**Fokus:** Menginventarisasi kekeliruan khas pada aplikasi integral beserta cara mengenali dan memperbaikinya.
+
+**Capaian:** Pembaca mampu memeriksa pekerjaan sendiri, mengenali kekeliruan model sebelum perhitungan panjang, dan menolak jawaban yang tidak wajar.
+
+**Batas:** Dibatasi pada kekeliruan pemodelan dan pemeriksaan hasil; kekeliruan teknik antiturunan dibahas di Buku 7 Bab 17, sedangkan kekeliruan konsep integral tentu ada di Buku 6.
+
+<details>
+<summary>A. Radius yang Salah Diukur terhadap Sumbu Putar</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali radius yang keliru, baik karena mengukur ke sumbu koordinat maupun karena salah memilih jenis penampang. Cakupan: contoh pengukuran radius terhadap sumbu yang bukan garis putar, contoh radius yang seharusnya berupa selisih dua fungsi, dan perbaikan tiap kasus. Kedalaman: ditampilkan pekerjaan keliru secara utuh beserta pemeriksaan melalui perhitungan volume pembanding. Notasi: penulisan pernyataan radius sebagai jarak ke garis putar sehingga acuannya tegas. Asumsi dan batas: perbaikan tetap berada pada metode yang sama bila acuannya yang salah, atau berpindah metode bila jenis penampangnya keliru. Kesalahan umum: memperbaiki hasil dengan faktor pengali tanpa memperbaiki ungkapan radiusnya. Keterkaitan: memperdalam Bab 7 subbab C dan Bab 8 subbab D.
+
+</details>
+
+<details>
+<summary>B. Kedalaman Tekanan yang Diukur dari Titik yang Keliru</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali dan memperbaiki kesalahan acuan kedalaman pada soal tekanan hidrostatis. Cakupan: contoh acuan dari dasar wadah, contoh kedalaman yang seharusnya diukur sampai permukaan bebas cairan, dan pemeriksaan melalui perbandingan gaya total. Kedalaman: ditunjukkan bahwa pergeseran acuan menggeser seluruh distribusi tekanan, bukan hanya nilai akhirnya. Notasi: penulisan acuan kedalaman sebagai pernyataan tegas pada awal perhitungan. Asumsi dan batas: cairan diasumsikan terbuka pada permukaan sehingga kedalaman nol berada di permukaan cairan. Kesalahan umum: mencampur acuan kedalaman antar bagian soal yang sebenarnya memakai titik dasar berbeda. Keterkaitan: memperdalam Bab 13 subbab E dan menjadi contoh pemeriksaan pada Bab 20.
+
+</details>
+
+<details>
+<summary>C. Batas Integrasi yang Tidak Disesuaikan saat Kurva Bertukar</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali batas yang membuat integran berganti tanda atau radius berubah aturan. Cakupan: contoh daerah yang kurva batasnya bertukar posisi, contoh irisan yang memotong sumbu putar, dan cara memecah selang secara benar. Kedalaman: ditampilkan hasil yang tampak wajar namun sebenarnya saling meniadakan sehingga luas atau volume terlalu kecil. Notasi: penulisan titik pemecah beserta alasan geometrisnya sebelum integral disusun. Asumsi dan batas: titik pemecah selalu berasal dari titik potong, titik nol, atau titik sentuh kurva. Kesalahan umum: menganggap hasil kecil sebagai tanda efisiensi padahal tanda integran yang membuatnya saling menghapus. Keterkaitan: menautkan Bab 6 subbab D dengan Bab 7 subbab D dan Bab 9.
+
+</details>
+
+<details>
+<summary>D. Simbol dan Satuan yang Tercampur antar Besaran</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kekeliruan akibat mencampur satuan panjang, massa, dan gaya pada soal terapan. Cakupan: contoh sentimeter dengan meter, gram dengan kilogram, dan massa jenis massa dengan massa jenis berat, beserta penyeragaman tiap kasus. Kedalaman: ditampilkan jawaban yang salah secara numerik namun benar secara aljabar agar pentingnya satuan terlihat. Notasi: penulisan satuan pada setiap langkah dan pemeriksaan dimensi pada elemen diferensial. Asumsi dan batas: satuan gaya mengikuti pemilihan satuan massa dan percepatan gravitasi yang dinyatakan. Kesalahan umum: mengabaikan faktor gravitasi ketika soal menyatakan berat dalam satuan massa. Keterkaitan: memperkuat Bab 1 subbab D dan Bab 18 subbab C.
+
+</details>
+
+<details>
+<summary>E. Jawaban Tak Wajar: Memeriksa Tanda, Skala, dan Dimensi</summary>
+
+**Brief:** Tujuan: pembaca dapat menolak jawaban yang tidak wajar melalui pemeriksaan tanda, skala, dan dimensi sebelum jawaban diserahkan. Cakupan: daftar pemeriksaan berupa luas dan volume yang tidak negatif, panjang yang melebihi jarak lurus, serta barisentrum yang berada di dalam objek. Kedalaman: ditampilkan satu rangkaian solusi dengan kesalahan tanda yang tertangkap melalui pemeriksaan sederhana. Notasi: penulisan pemeriksaan sebagai kalimat kesimpulan wajib pada akhir jawaban. Asumsi dan batas: pemeriksaan kewajaran tidak menggantikan perhitungan yang benar, namun menjadi penjaring kesalahan besar. Kesalahan umum: menyerahkan jawaban negatif untuk besaran yang secara fisis tidak mungkin negatif. Keterkaitan: menutup bab dan menyiapkan kriteria penilaian pada Bab 20 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh keluarga aplikasi integral sebagai satu kesatuan dan memetakan penggunaannya pada buku-buku berikutnya.
+
+**Capaian:** Pembaca mampu menilai mutu solusi terapan sendiri, memilih jalan terbaik pada soal campuran, dan melihat arah penggunaan integral tak wajar serta aplikasinya pada deret dan pemodelan lanjut.
+
+**Batas:** Bersifat sintesis dan proyeksi; topik lanjutan hanya ditunjukkan kaitannya dan tidak dibahas teknis di sini karena menjadi cakupan Buku 9 dan Buku 10 serta buku lanjut di luar seri.
+
+<details>
+<summary>A. Peta Ulang Dua Puluh Bab dan Keluarga Aplikasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar kembali peta aplikasi integral beserta keterkaitan antarbab berdasarkan pengalaman latihan. Cakupan: penyusunan ulang peta enam keluarga dari Bab 1 dengan tambahan penilaian pribadi atas aplikasi yang paling sering digunakan. Kedalaman: peta diisi melalui refleksi tertulis setelah menyelesaikan latihan tiap bab. Notasi: penulisan peta dalam bentuk daftar bernomor mengikuti konvensi produksi tanpa tabel. Asumsi dan batas: peta bersifat pribadi dan dapat berbeda antar pembaca; perbedaan itu wajar. Kesalahan umum: menyalin peta Bab 1 tanpa menambahkan temuan dari pengalaman mengerjakan soal. Keterkaitan: menutup lingkaran yang dibuka pada Bab 1 subbab A.
+
+</details>
+
+<details>
+<summary>B. Studi Kasus Terpadu dengan Dua Metode Pengecekan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu soal terapan melalui dua jalan berbeda dan membandingkan hasil serta mutu pengerjaannya. Cakupan: satu contoh menghitung volume melalui penampang dan melalui Pappus, satu contoh menghitung gaya tekanan melalui integrasi dan melalui pemeriksaan pusat tekanan sederhana. Kedalaman: setiap jalur dinilai dari kerapian, ketahanan terhadap kesalahan, dan konteks yang paling sesuai. Notasi: penulisan hasil kedua jalur yang diseragamkan agar kesetaraannya terlihat. Asumsi dan batas: kedua jalur harus sah pada syaratnya masing-masing; pelanggaran syarat membuat perbandingan tidak bermakna. Kesalahan umum: menyimpulkan salah satu jalur keliru hanya karena hasilnya berbeda tanpa memeriksa syarat. Keterkaitan: menerapkan Bab 9 dan Bab 18 secara terpadu.
+
+</details>
+
+<details>
+<summary>C. Kriteria Menilai Kerapian dan Kebenaran Solusi Terapan</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar periksa untuk menilai solusi aplikasi integral, baik miliknya maupun milik orang lain. Cakupan: kriteria berupa sketsa berlabel, penetapan simbol dan satuan, langkah yang dapat ditelusuri, pemeriksaan kewajaran, dan kesimpulan yang menyatakan makna hasil. Kedalaman: daftar diterapkan pada tiga contoh solusi bermutu berbeda untuk melatih penilaian. Notasi: penulisan daftar periksa sebagai bagian kebiasaan kerja, bukan pelengkap akhir. Asumsi dan batas: kriteria menilai mutu penyajian dan kebenaran bersama, bukan tingkat kesulitan soal. Kesalahan umum: menilai solusi hanya dari angka akhir tanpa membaca tahap pemodelannya. Keterkaitan: menutup seluruh jebakan pada Bab 19 sebagai penanda.
+
+</details>
+
+<details>
+<summary>D. Proyeksi ke Barisan dan Deret di Buku 9</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat bagaimana gagasan integral tak wajar dan akumulasi menjadi dasar barisan, deret, serta uji kekonvergenannya. Cakupan: contoh jumlah parsial sebagai akumulasi suku, pengaitan uji integral dengan integral tak wajar yang telah dipelajari, dan gambaran deret sebagai pendekatan besaran yang sulit dihitung langsung. Kedalaman: pembahasan dibatasi pada gagasan jembatan agar pembaca mengenali tuntutan Buku 9. Notasi: penulisan jumlah parsial dan penulisan pembandingannya dengan integral beserta batas. Asumsi dan batas: uji kekonvergenan deret dibahas tuntas di Buku 9, bukan di sini. Kesalahan umum: menganggap status konvergensi integral dan deret selalu identik tanpa memeriksa syarat fungsinya. Keterkaitan: menjadi pintu masuk resmi ke Buku 9.
+
+</details>
+
+<details>
+<summary>E. Proyeksi ke Deret Taylor, Fisika, dan Matematika Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan penggunaan aplikasi integral pada deret Taylor, pemodelan fisika, dan matematika terapan. Cakupan: contoh akumulasi suku deret untuk menaksir besaran, contoh kerja dan tekanan pada konteks rekayasa, serta contoh nilai harapan pada statistika terapan. Kedalaman: contoh dirancang cukup untuk memperlihatkan arah, tanpa menuntut penguasaan topik lanjut tersebut. Notasi: penulisan hasil integrasi pada tiap konteks beserta satuan yang relevan. Asumsi dan batas: topik lanjut dibahas pada buku berikutnya dan pada buku bidang terkait di luar seri ini. Kesalahan umum: menyimpulkan bahwa aplikasi integral hanya berguna pada soal geometri bentuk tertutup. Keterkaitan: menutup buku dan menyiapkan kesinambungan ke Buku 9, Buku 10, serta seri Fisika dan Statistika.
 
 </details>
 
