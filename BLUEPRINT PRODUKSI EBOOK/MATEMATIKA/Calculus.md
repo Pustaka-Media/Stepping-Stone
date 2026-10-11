@@ -9126,247 +9126,1021 @@
 </details>
 
 <details>
-<summary><strong>Buku 13: Kalkulus Multivariabel dan Turunan Parsial</strong></summary>
+<summary><strong>Buku 13: Kalkulus Vektor Komprehensif: Integral Garis, Green & Teorema Stokes-Divergensi</strong></summary>
 
-**Fokus:** Memperluas fungsi, limit, kontinuitas, dan diferensiasi ke dua atau lebih variabel dengan interpretasi geometris.
+**Fokus:** Membangun medan vektor, integral garis dan permukaan, lalu menyatukannya melalui teorema Green, Stokes, dan Divergensi beserta penerapannya.
 
-**Prasyarat:** Buku 12 untuk vektor/koordinat ruang dan Buku 4 untuk diferensiasi satu variabel.
+**Prasyarat:** Buku 1 sampai Buku 12; kuasai vektor dasar, turunan parsial Buku 11, integral lipat Buku 12, serta integral tentu dan parametrisasi kurva.
+
+**Batas:** Berfokus pada medan vektor di bidang dan ruang beserta tiga teorema integral utama; persamaan Maxwell penuh, analisis tensor, dan fisika lanjut berada di buku bidang terkait di luar seri ini.
 
 <details>
-<summary><strong>Bab 1: Fungsi dua atau lebih variabel</strong></summary>
+<summary><strong>Bab 1: Peta & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan alur medan vektor, integral sepanjang kurva dan permukaan, serta tiga teorema besar.
+
+**Capaian:** Pembaca mampu menyebutkan tiga lapis bahasan buku ini, memeriksa kesiapan alat dasar, dan menyusun urutan belajar yang sesuai.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap topik dibahas tuntas pada babnya dan alat vektor dasar dianggap sudah dikenal.
 
 <details>
-<summary>A. Notasi z=f(x,y) dan Himpunan Masukan di R²</summary>
+<summary>A. Peta Tiga Lapis: Medan, Integral, dan Teorema</summary>
 
-**Brief:** Definisikan fungsi dua variabel sebagai aturan yang memberi satu z untuk setiap pasangan (x,y) dalam domain D⊆R²; bedakan pasangan masukan dari keluaran skalar. Gunakan contoh polinom dan akar; latihan meminta domain dinyatakan sebagai himpunan titik.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap topik pada tiga lapis, yaitu medan vektor, integral garis serta permukaan, dan teorema penghubung. Cakupan: diagram alur dari medan dan operator turunannya menuju integral sepanjang lintasan, lalu teorema Green, Stokes, dan Divergensi, dengan penanda bab tiap topik. Kedalaman: peta diisi ulang pada Bab 22 sebagai sintesis. Notasi: penulisan medan vektor dan penulisan lambang integral lintasan serta permukaan secara berdampingan. Asumsi dan batas: hanya bidang dan ruang berdimensi tiga; medan berdimensi lebih tinggi berada di luar cakupan. Kesalahan umum: menganggap integral garis dan permukaan sebagai dua topik terpisah tanpa melihat penghubungnya. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 21.
 
 </details>
 
 <details>
-<summary>B. Domain dan Daerah Hasil dari Rumus Multivariabel</summary>
+<summary>B. Prasyarat: Vektor, Kurva, dan Turunan Parsial</summary>
 
-**Brief:** Tentukan syarat penyebut tak nol, radikan akar genap tak negatif, dan argumen logaritma positif untuk memperoleh domain. Berikan f(x,y)=√(1−x²−y²) dan fungsi rasional; pembaca menggambar atau menjelaskan bentuk domain serta membedakan domain dari daerah hasil.
-
-</details>
-
-<details>
-<summary>C. Fungsi Tiga Variabel dan Interpretasi Keluaran</summary>
-
-**Brief:** Perluas notasi ke w=f(x,y,z) tanpa mencoba menggambar grafik empat dimensi; gunakan level set atau penampang untuk merepresentasikannya. Terapkan pada suhu/densitas ruang; latihan menyebut variabel bebas, keluaran, domain, dan satuan.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali aljabar vektor, parametrisasi kurva, dan turunan parsial sebelum menempuh medan vektor. Cakupan: penjumlahan dan hasil kali vektor, penulisan kurva berparameter, serta turunan parsial arah sebagai bekal operator. Kedalaman: disertakan lima soal diagnosa yang menandai bagian mana yang perlu diulang. Notasi: penulisan vektor satuan, penulisan kurva berparameter, dan penulisan turunan parsial dari Buku 11. Asumsi dan batas: alat dasar dianggap tersedia; bila belum, pembaca diarahkan mengulang bab terkait pada Buku 11 dan Buku 12. Kesalahan umum: mencampur notasi titik dan panah vektor sehingga batasannya kabur. Keterkaitan: menyiapkan Bab 2 dan Bab 3 secara langsung.
 
 </details>
 
 <details>
-<summary>D. Variabel Bebas, Terikat, dan Kendala Model</summary>
+<summary>C. Notasi Medan Vektor dan Penulisan Komponen</summary>
 
-**Brief:** Identifikasi masukan yang dapat dipilih, hubungan ketergantungan, dan batas fisik seperti x≥0 atau x²+y²≤R². Susun domain model sederhana dari konteks; minta pembaca menjelaskan mengapa rumus aljabar saja tidak selalu menentukan wilayah yang relevan.
-
-</details>
-
-<details>
-<summary>E. Mengevaluasi Fungsi pada Titik dan Membandingkan Nilai</summary>
-
-**Brief:** Hitung f(a,b), bandingkan keluaran pada titik berbeda, dan gunakan tabel untuk melihat pengaruh perubahan satu atau beberapa masukan. Sertakan fungsi dengan domain melingkar; latihan harus memeriksa bahwa setiap pasangan yang dievaluasi berada di domain.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menuliskan medan vektor dalam komponen maupun notasi ringkas dengan konsisten. Cakupan: penulisan medan sebagai pasangan atau tripel fungsi, penulisan vektor satuan baku, dan contoh medan dari fisika. Kedalaman: disediakan ringkasan konvensi penulisan yang dipakai sepanjang buku. Notasi: penulisan komponen fungsi, penulisan lambang vektor, dan penulisan nilai medan di titik. Asumsi dan batas: pembahasan dibatasi pada medan yang komponennya kontinu dan turunannya tersedia saat diperlukan. Kesalahan umum: menukar urutan komponen sehingga tafsiran medannya salah. Keterkaitan: menopang seluruh buku dan langsung dipakai Bab 2.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Grafik permukaan dan kurva level</strong></summary>
+<summary>D. Gagasan Pemersatu: Turunan Lokal dan Akumulasi Sepanjang Batas</summary>
 
-<details>
-<summary>A. Permukaan z=f(x,y) dan Penampang Vertikal</summary>
-
-**Brief:** Tafsirkan grafik fungsi dua variabel sebagai permukaan di R³, lalu potong dengan bidang x=c atau y=c untuk memperoleh kurva satu variabel. Gunakan paraboloid; minta pembaca mengaitkan bentuk penampang dengan perilaku permukaan.
+**Brief:** Tujuan: pembaca dapat menjelaskan benang merah buku ini, yaitu hubungan antara sifat turunan setempat dan akumulasi di sepanjang batas. Cakupan: gambaran umum teorema penghubung, contoh sederhana satu dimensi sebagai analogi, dan arah pembacaannya. Kedalaman: ditunjukkan bahwa ketiga teorema besar hanyalah versi berbeda dari satu gagasan yang sama. Notasi: penulisan sifat turunan di dalam daerah dan penulisan hasil akumulasi di batasnya. Asumsi dan batas: penyataan bersifat penyiapan; syarat rinci tiap teorema muncul pada babnya. Kesalahan umum: menghafal teorema tanpa mengenali kesamaan gagasannya. Keterkaitan: menyiapkan Bab 8, Bab 14, dan Bab 15.
 
 </details>
 
 <details>
-<summary>B. Kurva Level f(x,y)=k dan Peta Kontur</summary>
+<summary>E. Alur Belajar dan Kriteria Kemandirian</summary>
 
-**Brief:** Definisikan kurva level sebagai himpunan titik dengan keluaran sama dan hubungkan peta kontur dengan permukaan tiga dimensi. Gambar level lingkaran untuk f=x²+y²; latihan membaca perubahan kerapatan kontur tanpa menyamakan jarak kontur dengan nilai fungsi.
-
-</details>
-
-<details>
-<summary>C. Penampang Mendatar dan Jejak pada Bidang z=k</summary>
-
-**Brief:** Iris permukaan dengan bidang horizontal z=k untuk menemukan himpunan f(x,y)=k, lalu bandingkan dengan penampang vertikal. Gunakan paraboloid dan bidang datar; minta pembaca menyatakan kurva hasil untuk beberapa nilai k termasuk kasus kosong.
-
-</details>
-
-<details>
-<summary>D. Permukaan Kuadrik: Paraboloid, Kerucut, dan Pelana</summary>
-
-**Brief:** Kenali bentuk dari penampang persamaan seperti z=x²+y², z=x²−y², dan z²=x²+y². Gunakan penampang sumbu dan kurva level untuk membedakannya; latihan meminta satu sketsa berlabel dan satu pemeriksaan aljabar.
-
-</details>
-
-<details>
-<summary>E. Membaca Kemiringan dan Ketinggian dari Peta Kontur</summary>
-
-**Brief:** Hubungkan nilai kontur dengan ketinggian medan serta jarak antarlevel dengan perubahan relatif, tanpa menghitung gradien formal. Berikan peta bukit dan lembah; pembaca menentukan arah naik/turun paling mungkin dan menjelaskan keterbatasan peta diskret.
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan beserta kriteria terukur kapan kemampuannya dianggap memadai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan, dan daftar periksa kemandirian. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya menghitung kerja sepanjang lintasan lalu memeriksa hasilnya dengan potensial. Notasi: penyebutan bab dengan nama topiknya agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur bersifat anjuran; pembaca yang kuat dapat mempercepat bagian permukaan. Kesalahan umum: melompat ke teorema Stokes sebelum menguasai integral permukaan dan curl. Keterkaitan: membuka buku dan diuji kembali pada Bab 22 subbab B.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Limit dan kontinuitas multivariabel</strong></summary>
+<summary><strong>Bab 2: Medan Vektor</strong></summary>
+
+**Fokus:** Menyusun, menafsirkan, dan menggambarkan medan vektor beserta operasi dasarnya.
+
+**Capaian:** Pembaca mampu menuliskan medan vektor, membuat sketsa garis arusnya, dan memakai operasi dasar pada medan.
+
+**Batas:** Dibatasi pada representasi dan operasi dasar; operator turunan pada medan dibahas pada Bab 10 dan Bab 11.
 
 <details>
-<summary>A. Lingkungan dan Definisi Limit dalam R²</summary>
+<summary>A. Definisi Medan Vektor dan Contohnya</summary>
 
-**Brief:** Tafsirkan (x,y)→(a,b) sebagai pendekatan dari semua arah dan nyatakan jarak Euclid √[(x−a)²+(y−b)²]. Perkenalkan definisi ε–δ tanpa pembuktian panjang; latihan menggambar lingkungan melingkar dan membedakannya dari pendekatan satu koordinat.
+**Brief:** Tujuan: pembaca dapat mendefinisikan medan vektor dan menyebutkan contohnya pada bidang maupun ruang. Cakupan: definisi melalui aturan yang memberi satu vektor pada tiap titik, contoh medan kecepatan angin dan medan gravitasi, serta pemeriksaan nilai medan di titik tertentu. Kedalaman: dituntut penulisan medan dalam komponen sebelum menggambarkannya. Notasi: penulisan medan terkomponen, penulisan lambang titik, dan penulisan nilai di satu titik. Asumsi dan batas: medan yang dibahas bernilai tunggal pada setiap titik daerahnya. Kesalahan umum: membayangkan medan sebagai kumpulan vektor terpisah tanpa aturan yang mengikatnya. Keterkaitan: menjadi dasar subbab B sampai E.
 
 </details>
 
 <details>
-<summary>B. Menggagalkan Limit dengan Dua Lintasan</summary>
+<summary>B. Medan Gaya, Kecepatan, dan Aliran</summary>
 
-**Brief:** Evaluasi ekspresi sepanjang y=mx, y=x², atau lintasan lain menuju titik; dua nilai limit yang berbeda membuktikan limit multivariabel tidak ada. Gunakan xy/(x²+y²) di asal; tegaskan bahwa kecocokan pada beberapa lintasan belum membuktikan limit ada.
-
-</details>
-
-<details>
-<summary>C. Limit melalui Koordinat Polar dan Teorema Apit</summary>
-
-**Brief:** Ganti x=r cosθ, y=r sinθ untuk menulis ekspresi sebagai fungsi r dan θ; limit nol terbukti bila besar ekspresi dibatasi oleh fungsi r yang menuju nol seragam terhadap θ. Sertakan contoh yang memerlukan pembatasan; jangan mengandalkan substitusi polar saja.
+**Brief:** Tujuan: pembaca dapat menafsirkan medan vektor pada konteks gaya, kecepatan, dan aliran. Cakupan: contoh medan gaya bergantung posisi, medan kecepatan aliran, dan penafsiran arah beserta besarnya di beberapa titik. Kedalaman: dituntut penyebutan satuan komponen pada setiap contoh terapan. Notasi: penulisan komponen bersatuan dan penulisan besar serta arah medan di titik. Asumsi dan batas: contoh dibatasi pada medan yang tidak bergantung waktu. Kesalahan umum: mengabaikan satuan sehingga tafsiran besaran medannya kabur. Keterkaitan: menyiapkan aplikasi Bab 18.
 
 </details>
 
 <details>
-<summary>D. Kontinuitas Fungsi Multivariabel di Titik</summary>
+<summary>C. Operasi Dasar: Penjumlahan, Skala, dan Hasil Kali Titik</summary>
 
-**Brief:** Definisikan kontinuitas sebagai limit ada dan sama dengan f(a,b), dengan fungsi juga terdefinisi di titik. Gunakan polinom yang kontinu serta fungsi pecahan dengan domain berlubang; latihan memeriksa domain dan limit secara terpisah.
-
-</details>
-
-<details>
-<summary>E. Contoh Ketergantungan Lintasan dan Fungsi Kontinu</summary>
-
-**Brief:** Bandingkan fungsi xy/(x²+y²) yang tidak memiliki limit di asal dengan fungsi yang faktor r berpangkat cukup besar sehingga teorema apit berlaku. Minta pembaca menyatakan bukti penyangkal atau batas seragam, bukan hanya tabel lintasan.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memakai operasi dasar pada medan vektor dan hasil kali titik antar medan. Cakupan: penjumlahan medan, perkalian dengan fungsi skalar, hasil kali titik medan dengan medan, serta pemeriksaan hasil di satu titik. Kedalaman: dituntut pemeriksaan hasil operasi melalui substitusi satu titik konkret. Notasi: penulisan operasi titik demi titik dan penulisan hasil kali titik sebagai fungsi skalar. Asumsi dan batas: operasi berlaku pada titik yang termasuk daerah kedua medan. Kesalahan umum: mengalikan dua medan secara titik namun menuliskan hasilnya sebagai vektor. Keterkaitan: menyiapkan integral garis vektor Bab 5.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Turunan parsial dan interpretasi geometris</strong></summary>
+<summary>D. Garis Arus dan Sketsa Medan</summary>
 
-<details>
-<summary>A. Turunan Parsial dengan Variabel Lain Tetap</summary>
-
-**Brief:** Definisikan f_x(a,b) dan f_y(a,b) melalui limit satu variabel dengan masukan lain tetap. Hitung turunan parsial dari polinom dan hasil kali; latihan meminta penulisan notasi ∂f/∂x serta titik evaluasi yang tidak tertukar.
+**Brief:** Tujuan: pembaca dapat membuat sketsa medan vektor melalui panah dan mengenali garis arusnya. Cakupan: langkah penggambaran panah pada kisi titik, penelusuran garis arus secara kualitatif, dan pengenalan pola sederhana seperti seragam dan radial. Kedalaman: dituntut pembedaan medan seragam, radial, dan berputar pada sketsa. Notasi: penulisan vektor gradien posisi dan penulisan arah garis arus. Asumsi dan batas: sketsa bersifat kualitatif; ketelitian angka tetap dituntut pada perhitungan. Kesalahan umum: menggambar besar panah tanpa memperhatikan perbedaan skala antar titik. Keterkaitan: menyiapkan tafsiran curl Bab 10 dan divergensi Bab 11.
 
 </details>
 
 <details>
-<summary>B. Aturan Diferensiasi pada Fungsi Multivariabel</summary>
+<summary>E. Menafsirkan Medan dari Rumus dan Sebaliknya</summary>
 
-**Brief:** Terapkan aturan pangkat, hasil kali, dan rantai satu variabel sambil memperlakukan variabel lain sebagai konstanta hanya untuk turunan yang sedang dihitung. Kerjakan f(x,y)=x²e^{xy}; minta pembaca menghitung f_x dan f_y secara terpisah.
-
-</details>
-
-<details>
-<summary>C. Turunan Parsial sebagai Kemiringan Penampang</summary>
-
-**Brief:** Tafsirkan f_x(a,b) sebagai kemiringan penampang y=b dan f_y(a,b) sebagai kemiringan penampang x=a; hubungkan dengan dua arah permukaan. Sertakan gambar permukaan; latihan membandingkan tanda turunan dengan kenaikan penampang.
-
-</details>
-
-<details>
-<summary>D. Turunan Parsial Campuran dan Teorema Clairaut</summary>
-
-**Brief:** Hitung f_xy dan f_yx dengan urutan diferensiasi yang dinyatakan; jika turunan campuran kedua kontinu di lingkungan titik, Teorema Clairaut menjamin keduanya sama. Sertakan fungsi polinomial serta nyatakan bahwa kesamaan tidak boleh diasumsikan tanpa syarat.
-
-</details>
-
-<details>
-<summary>E. Satuan dan Sensitivitas Parsial terhadap Satu Masukan</summary>
-
-**Brief:** Tafsirkan f_x sebagai laju perubahan keluaran per satuan x ketika y tetap, dan f_y dengan peran sebaliknya. Gunakan model suhu/biaya; latihan menuliskan satuan turunan dan menjelaskan mengapa perubahan simultan perlu aturan rantai/total.
+**Brief:** Tujuan: pembaca dapat berpindah antara rumus medan, sketsa panah, dan deskripsi verbal. Cakupan: contoh menaksir rumus dari pola panah, menafsirkan rumus menjadi gambar, dan pemeriksaan silang keduanya. Kedalaman: ditampilkan satu medan yang rumusnya tampak rumit namun sketsanya sederhana. Notasi: penulisan pengamatan pola seperti bergantung jarak atau sudut. Asumsi dan batas: latihan bersifat pendukung pemahaman; hasil tetap diverifikasi melalui perhitungan. Kesalahan umum: menyimpulkan rumus dari sketsa tanpa pemeriksaan titik uji. Keterkaitan: menutup bab dan menyambung ke kurva vektor.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Diferensiabilitas dan pendekatan linear</strong></summary>
+<summary><strong>Bab 3: Kurva Vektor & Busur</strong></summary>
+
+**Fokus:** Menuliskan kurva melalui fungsi bernilai vektor dan menghitung panjang busurnya.
+
+**Capaian:** Pembaca mampu memparametrisasi kurva ruang, menghitung vektor singgung serta panjang busurnya, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada kurva yang mulus sebagian dan dapat diparametrisasi; kelengkungan dibahas ringkas sebagai bekal permukaan.
 
 <details>
-<summary>A. Bidang Linear sebagai Aproksimasi di (a,b)</summary>
+<summary>A. Fungsi Bernilai Vektor dan Kurva Ruang</summary>
 
-**Brief:** Bentuk L(x,y)=f(a,b)+f_x(a,b)(x−a)+f_y(a,b)(y−b) dan tafsirkan sebagai bidang tangen lokal bila f terdiferensialkan. Gunakan permukaan halus; latihan menghitung nilai perkiraan dan menggambar perpindahan dari titik dasar.
+**Brief:** Tujuan: pembaca dapat menuliskan kurva ruang melalui fungsi bernilai vektor beserta domain parameternya. Cakupan: penulisan kurva sebagai tripel fungsi, contoh garis, lingkaran, dan heliks, serta pemeriksaan titik pada kurva. Kedalaman: dituntut penyebutan arah positif penelusuran kurva. Notasi: penulisan vektor posisi berparameter dan penulisan selang parameter. Asumsi dan batas: kurva dibahas pada selang tertutup agar panjangnya berhingga. Kesalahan umum: menuliskan domain parameter tanpa menyesuaikan bentuk kurvanya. Keterkaitan: menyiapkan integral garis Bab 4 dan Bab 5.
 
 </details>
 
 <details>
-<summary>B. Syarat Diferensiabilitas melalui Sisa o(||h||)</summary>
+<summary>B. Turunan Kurva: Vektor Singgung dan Kecepatan</summary>
 
-**Brief:** Jelaskan bahwa f terdiferensialkan bila galat setelah dikurangi bagian linear dibagi norma perpindahan menuju nol. Bedakan syarat ini dari sekadar adanya dua turunan parsial; latihan memeriksa rasio galat sepanjang semua arah secara konseptual.
-
-</details>
-
-<details>
-<summary>C. Turunan Parsial Ada tetapi Fungsi Tidak Diferensiabel</summary>
-
-**Brief:** Gunakan f(x,y)=xy/√(x²+y²) untuk (x,y)≠(0,0), f(0,0)=0: turunan parsial di asal ada, tetapi rasio f/√(x²+y²) tidak menuju nol pada semua arah. Minta pembaca menguji definisi, bukan menyimpulkan dari sumbu.
+**Brief:** Tujuan: pembaca dapat menghitung turunan fungsi bernilai vektor dan menafsirkannya sebagai kecepatan serta vektor singgung. Cakupan: turunan komponen demi komponen, penulisan vektor singgung satuan, dan contoh tafsiran gerak. Kedalaman: ditekankan bahwa vektor singgung hanya bermakna bila turunannya tidak lenyap. Notasi: penulisan turunan berparameter dan penulisan vektor singgung satuannya. Asumsi dan batas: pembahasan mengandaikan kurva mulus pada titik tinjauan. Kesalahan umum: menormalkan vektor singgung yang nilainya nol sehingga arahnya tak terdefinisi. Keterkaitan: menopang panjang busur subbab C.
 
 </details>
 
 <details>
-<summary>D. Uji Cukup melalui Kontinuitas Turunan Parsial</summary>
+<summary>C. Panjang Busur dan Parameterisasi Panjang Busur</summary>
 
-**Brief:** Nyatakan bahwa kontinuitas f_x dan f_y pada suatu lingkungan titik merupakan syarat cukup bagi diferensiabilitas di titik tersebut. Gunakan fungsi polinomial/eksponensial; bedakan syarat cukup dari syarat perlu dan minta pembaca memeriksa lingkungan, bukan hanya nilai di titik.
-
-</details>
-
-<details>
-<summary>E. Galat Bidang Tangen dan Perubahan Masukan Kecil</summary>
-
-**Brief:** Gunakan Δf≈f_xΔx+f_yΔy untuk memperkirakan perubahan kecil dan bandingkan dengan nilai fungsi sebenarnya pada contoh. Jelaskan bahwa galat relatif terhadap norma perpindahan menuju nol; latihan meminta domain, satuan, dan batas lokal model.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menghitung panjang busur kurva dan menyusun parameterisasi berdasarkan panjang busur. Cakupan: penurunan rumus panjang busur dari laju, contoh lingkaran dan heliks, serta penyusunan parameter panjang busur. Kedalaman: dituntut pemeriksaan hasil pada kurva yang panjangnya telah diketahui. Notasi: penulisan elemen panjang busur dan penulisan fungsi panjang busur. Asumsi dan batas: rumus berlaku untuk kurva mulus; kurva bersudut perlu dipecah. Kesalahan umum: melupakan akar laju sehingga panjang busurnya keliru. Keterkaitan: menyambung panjang busur Buku 8 dan dipakai pada integral garis skalar.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Aturan rantai multivariabel dan turunan implisit</strong></summary>
+<summary>D. Kelengkungan dan Vektor Normal: Pengantar</summary>
 
-<details>
-<summary>A. Aturan Rantai untuk Lintasan Parametrik</summary>
-
-**Brief:** Jika z=f(x(t),y(t)), turunkan dz/dt=f_x dx/dt+f_y dy/dt sebagai hasil kali gradien dengan kecepatan masukan. Sertakan lintasan di permukaan; latihan memisahkan turunan parsial dari laju total.
+**Brief:** Tujuan: pembaca dapat menghitung kelengkungan sederhana dan mengenali vektor normal satuan. Cakupan: gagasan laju perubahan arah singgung, contoh kelengkungan lingkaran, dan penulisan vektor normal utama. Kedalaman: dibahas sebagai pengantar yang cukup untuk keperluan permukaan dan gerak. Notasi: penulisan kelengkungan dan penulisan pasangan singgung serta normal. Asumsi dan batas: pembahasan penuh kelengkungan dan torsi berada di buku lanjut. Kesalahan umum: menukar peran vektor singgung dan normal sehingga arah pembelokannya salah. Keterkaitan: menyambung kurva ruang Buku 12 subbab lama dan menyiapkan permukaan Bab 12.
 
 </details>
 
 <details>
-<summary>B. Aturan Rantai untuk Beberapa Parameter dan Jacobian</summary>
+<summary>E. Pemeriksaan Kurva: Titik Kritis dan Orientasi</summary>
 
-**Brief:** Susun turunan fungsi komposit menggunakan matriks Jacobian dan aturan rantai, misalnya ∂z/∂u=f_x x_u+f_y y_u. Kerjakan perubahan dua variabel; minta pembaca melabeli ukuran matriks agar urutan perkalian tidak tertukar.
+**Brief:** Tujuan: pembaca dapat memeriksa kurva yang memiliki titik kritis maupun perubahan orientasi. Cakupan: contoh kurva dengan turunan lenyap, contoh penelusuran berulang, dan langkah pemeriksaan sebelum perhitungan integral. Kedalaman: dituntut penulisan titik kritis beserta penanganannya pada tiap contoh. Notasi: penulisan titik kritis, penulisan selang parameter, dan penulisan kesimpulan kelayakan. Asumsi dan batas: bila kurva tidak mulus di satu titik, integral dipecah pada titik tersebut. Kesalahan umum: mengabaikan titik kritis sehingga integral garis pada kurva tak mulus dihitung keliru. Keterkaitan: menutup bab dan merekam jebakan untuk Bab 20 subbab A.
+
+</details>
 
 </details>
 
 <details>
-<summary>C. Turunan Implisit dari F(x,y,z)=0</summary>
+<summary><strong>Bab 4: Integral Garis: Skalar</strong></summary>
 
-**Brief:** Jika F_z≠0 dan hubungan menentukan z secara lokal, turunkan z_x=−F_x/F_z serta z_y=−F_y/F_z. Gunakan bola x²+y²+z²=R² pada hemisfer atas; latihan menyatakan cabang dan syarat z≠0.
+**Fokus:** Menghitung integral fungsi skalar sepanjang kurva dan menafsirkannya sebagai akumulasi.
+
+**Capaian:** Pembaca mampu memparametrisasi lintasan, menghitung integral garis skalar, dan memakainya untuk massa kawat.
+
+**Batas:** Dibatasi pada kurva yang dapat diparametrisasi mulus; integral garis medan vektor dibahas pada Bab 5.
+
+<details>
+<summary>A. Definisi Integral Garis Fungsi Skalar</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan integral garis fungsi skalar melalui penjumlahan pada potongan kecil kurva. Cakupan: pembentukan potongan, pemilihan titik contoh, penjumlahan hasil kali nilai fungsi dan panjang potongan, serta penulisan lambangnya. Kedalaman: dituntut penulisan penjumlahan pendekatan sebelum beralih ke notasi integral. Notasi: penulisan elemen panjang busur dan penulisan nilai fungsi di titik potongan. Asumsi dan batas: lintasan dianggap mulus sebagian dan panjangnya berhingga. Kesalahan umum: menganggap integral garis skalar bergantung arah penelusuran. Keterkaitan: menyambung panjang busur Bab 3 dan menjadi dasar subbab berikutnya.
 
 </details>
 
 <details>
-<summary>D. Turunan Total dan Perbedaan dari Turunan Parsial</summary>
+<summary>B. Menghitung melalui Parameterisasi</summary>
 
-**Brief:** Tulis dz=f_xdx+f_ydy sebagai perubahan linear total ketika x dan y sama-sama berubah, sedangkan f_x memegang y tetap. Gunakan suhu yang bergantung pada ruang dan waktu; minta pembaca menentukan mana masukan yang berubah.
+**Brief:** Tujuan: pembaca dapat menghitung integral garis skalar dengan mengganti variabelnya melalui parameterisasi. Cakupan: penyusunan rumus ganti, contoh garis lurus dan lingkaran, dan pemeriksaan langkah elemen panjangnya. Kedalaman: dituntut penulisan elemen panjang busur secara eksplisit pada setiap perhitungan. Notasi: penulisan parametrisasi, penulisan laju, dan penulisan integral baru satu peubah. Asumsi dan batas: parameterisasi harus menelusuri lintasan satu kali penuh. Kesalahan umum: menelusuri sebagian lintasan sehingga hasilnya kurang panjang. Keterkaitan: menjadi keterampilan inti bab ini.
 
 </details>
 
 <details>
-<summary>E. Laju Terkait dengan Beberapa Variabel</summary>
+<summary>C. Massa Kawat dan Besaran Sejenis</summary>
 
-**Brief:** Turunkan kendala seperti x²+y²=z² terhadap waktu memakai aturan rantai multivariabel, lalu substitusikan keadaan sesaat dan laju yang diketahui. Sertakan satuan dan tanda; latihan meminta relasi geometri ditulis sebelum angka dimasukkan.
+**Brief:** Tujuan: pembaca dapat memakai integral garis skalar untuk massa kawat dengan kerapatan. Cakupan: penulisan integral massa, kasus kerapatan konstan sebagai pemeriksaan, dan contoh kawat berbentuk lingkaran serta heliks. Kedalaman: dituntut penyebutan satuan kerapatan, panjang, dan massa pada hasil. Notasi: penulisan kerapatan per satuan panjang dan penulisan integral massanya. Asumsi dan batas: kerapatan dianggap fungsi kontinu tak negatif sepanjang lintasan. Kesalahan umum: memakai kerapatan konstan begitu saja pada kawat yang kerapatannya berubah. Keterkaitan: menyambung konsep massa lempengan dan benda Buku 12.
+
+</details>
+
+<details>
+<summary>D. Penjumlahan Lintasan dan Ketidakbergantungan Arah</summary>
+
+**Brief:** Tujuan: pembaca dapat menjumlahkan integral garis skalar atas beberapa potongan dan menjelaskan ketidakbergantungan arahnya. Cakupan: contoh lintasan bergabung dari dua bagian, contoh penelusuran terbalik, dan pemeriksaan kesamaan nilainya. Kedalaman: ditunjukkan mengapa penelusuran terbalik tidak mengubah hasil integral skalar. Notasi: penulisan penjumlahan integral dan penulisan orientasi lintasan. Asumsi dan batas: sifat ini berlaku untuk integral skalar, berbeda dari integral medan vektor. Kesalahan umum: mengubah tanda hasil ketika lintasan ditelusuri terbalik. Keterkaitan: menyiapkan pembandingan dengan Bab 5 subbab D.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil Integral Garis Skalar</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kewajaran hasil integral garis skalar secara mandiri. Cakupan: pemeriksaan melalui pembandingan dengan kerapatan kali panjang, pemeriksaan tanda, dan pemeriksaan satuan. Kedalaman: ditampilkan satu hasil yang tertangkap menyimpang lewat pembandingan sederhana. Notasi: penulisan penaksir pendukung dan penulisan hasil beserta kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan tidak menggantikan perhitungan teliti pada kurva rumit. Kesalahan umum: menerima hasil karena perhitungannya panjang tanpa penaksiran pendukung. Keterkaitan: menutup bab dan menyambung ke integral garis vektor.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Integral Garis: Vektor</strong></summary>
+
+**Fokus:** Menghitung integral medan vektor sepanjang lintasan dan menafsirkannya sebagai kerja.
+
+**Capaian:** Pembaca mampu menghitung integral garis medan vektor, menangani orientasi lintasan, dan menafsirkan hasilnya sebagai kerja atau sirkulasi.
+
+**Batas:** Dibatasi pada lintasan mulus sebagian di bidang dan ruang; medan konservatif dibahas tuntas pada Bab 6.
+
+<details>
+<summary>A. Medan Vektor Sepanjang Lintasan dan Kerja</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan gagasan kerja sebagai akumulasi komponen medan searah lintasan. Cakupan: peran komponen sejajar lintasan, contoh gaya gesek versus gaya yang menunjang, dan penafsiran tanda hasilnya. Kedalaman: dituntut penulisan penafsiran komponen searah pada satu contoh sebelum berhitung. Notasi: penulisan vektor singgung satuan dan penulisan komponen medan searahnya. Asumsi dan batas: pembahasan dibatasi pada medan gaya yang bekerja sepanjang lintasan tetap. Kesalahan umum: memakai besar medan tanpa mengambil komponennya searah lintasan. Keterkaitan: menyambung energi dan usaha Buku 6 serta Bab 18.
+
+</details>
+
+<details>
+<summary>B. Definisi Integral Garis Medan Vektor</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan definisi integral garis medan vektor melalui hasil kali titik. Cakupan: pembentukan jumlah hasil kali komponen medan dengan elemen panjang searah, penyusunan definisi, dan contoh kecil. Kedalaman: dituntut penulisan pengaitan hasil kali titik dengan besar proyeksi. Notasi: penulisan hasil kali titik medan dan elemen lintasan serta penulisan lambangnya. Asumsi dan batas: medan dianggap kontinu sepanjang lintasan dan lintasan dapat diparametrisasi. Kesalahan umum: menuliskan hasil kali titik namun mengambil besar vektor searah yang salah. Keterkaitan: menyiapkan seluruh bab dan teorema Green.
+
+</details>
+
+<details>
+<summary>C. Menghitung melalui Parameterisasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral garis medan vektor melalui substitusi parameter. Cakupan: penyusunan rumus ganti, contoh medan sederhana pada lintasan lurus dan lingkaran, dan pemeriksaan melalui perhitungan komponen. Kedalaman: dituntut penulisan hasil kali titik sebelum diintegralkan agar pekerjaan teratur. Notasi: penulisan medan tersubstitusi parameter, penulisan turunan lintasan, dan penulisan batas integral. Asumsi dan batas: parameterisasi mengikuti arah penelusuran yang diminta soal. Kesalahan umum: memakai arah penelusuran terbalik sehingga tandanya keliru. Keterkaitan: menjadi keterampilan inti bab ini dan dipakai pada Bab 8.
+
+</details>
+
+<details>
+<summary>D. Ketergantungan Hasil pada Orientasi Lintasan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa membalik arah lintasan membalik tanda integral medan vektor. Cakupan: contoh penelusuran dua arah pada lintasan yang sama, pemeriksaan tanda hasilnya, dan penulisan lintasan bersusun. Kedalaman: dituntut pernyataan arah penelusuran pada setiap jawaban. Notasi: penulisan lambang lintasan beserta penanda arah negatifnya. Asumsi dan batas: sifat ini berbeda dari integral skalar Bab 4 dan menjadi sumber banyak kekeliruan. Kesalahan umum: melupakan perubahan tanda saat lintasan digabung dari arah berlawanan. Keterkaitan: merekam jebakan untuk Bab 20 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Kerja dan Sirkulasi Awal</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung contoh kerja dan sirkulasi medan pada lintasan tertutup sederhana. Cakupan: contoh kerja gaya sepanjang jalan tertutup, contoh sirkulasi medan putar, dan penafsiran hasilnya. Kedalaman: ditampilkan satu contoh yang sirkulasinya nol dan satu yang tidak, sebagai penyiapan Bab 6 dan Bab 10. Notasi: penulisan lintasan tertutup dan penulisan hasil beserta tanda arah putarnya. Asumsi dan batas: contoh dibatasi pada lintasan yang mudah diparametrisasi. Kesalahan umum: menyimpulkan sirkulasi selalu nol pada lintasan tertutup. Keterkaitan: menutup bab dan menyambung ke medan konservatif.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Medan Konservatif</strong></summary>
+
+**Fokus:** Mengenali medan konservatif melalui fungsi potensial dan sifat kebebasan lintasan.
+
+**Capaian:** Pembaca mampu menguji kekonservatifan medan, menentukan fungsi potensial, dan memanfaatkannya untuk menghitung kerja.
+
+**Batas:** Dibatasi pada medan di bidang dan ruang sederhana; kriteria lanjutan melalui curl dibahas pada Bab 10 dan Bab 14.
+
+<details>
+<summary>A. Fungsi Potensial dan Medan Gradien</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan hubungan medan konservatif dengan fungsi potensialnya. Cakupan: definisi medan sebagai gradien potensial, contoh gravitasi dan pegas, serta penulisan potensial beserta tanda medannya. Kedalaman: dituntut pemeriksaan komponen medan terhadap turunan potensial pada setiap arah. Notasi: penulisan fungsi potensial dan penulisan gradiennya sebagai medan. Asumsi dan batas: potensial hanya ada bila medannya konservatif pada daerah yang ditinjau. Kesalahan umum: mengabaikan daerah definisi medan yang berlubang pada sifat konservatifnya. Keterkaitan: menyambung gradien Buku 11 dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Kriteria Medan Konservatif di Bidang</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai kriteria kesamaan turunan silang untuk menguji kekonservatifan medan di bidang. Cakupan: pernyataan syarat, contoh medan yang memenuhi, contoh yang gagal, dan pemeriksaan pada daerah yang disyaratkan. Kedalaman: ditegaskan bahwa kriteria ini menuntut daerah yang terhubung sederhana. Notasi: penulisan turunan parsial silang dari kedua komponen medan. Asumsi dan batas: syarat berlaku pada bidang yang tidak berlubang; jika berlubang, hasilnya harus dicermati. Kesalahan umum: menerapkan kriteria pada medan yang pusatnya bolong tanpa pemeriksaan. Keterkaitan: menyambung turunan parsial Buku 11 dan menyiapkan topologi Bab 7.
+
+</details>
+
+<details>
+<summary>C. Kebebasan Lintasan dan Integral Tertutup</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan kesetaraan antara kekonservatifan, kebebasan lintasan, dan integral tertutup bernilai nol. Cakupan: penulisan ketiga pernyataan, contoh pemeriksaan pada satu medan, dan contoh penyangkal sederhana. Kedalaman: ditampilkan medan yang pada kurva tertentu berintegral nol namun tidak konservatif untuk menunjukkan perlunya kecermatan. Notasi: penulisan pernyataan setara dan penulisan lintasan pembeda. Asumsi dan batas: kesetaraan berlaku pada daerah yang disyaratkan saja. Kesalahan umum: menggeneralisasi kesetaraan pada semua daerah termasuk yang berlubang. Keterkaitan: memperkuat subbab A dan B serta Bab 8.
+
+</details>
+
+<details>
+<summary>D. Mencari Fungsi Potensial secara Sistematis</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan fungsi potensial melalui pengintegralan komponen secara bertahap. Cakupan: pengintegralan komponen pertama, penentuan fungsi sisa dari komponen kedua, dan pemeriksaan hasil melalui gradiennya. Kedalaman: dituntut pemeriksaan akhir dengan menghitung gradien potensial yang diperoleh. Notasi: penulisan konstanta pengintegralan berbentuk fungsi peubah lain dan penulisan potensial akhirnya. Asumsi dan batas: prosedur berlaku untuk medan yang memenuhi kriteria kekonservatifan. Kesalahan umum: memperlakukan konstanta pengintegralan sebagai bilangan padahal dapat berupa fungsi peubah lain. Keterkaitan: menyiapkan penerapan usaha Bab 18 dan contoh Bab 21.
+
+</details>
+
+<details>
+<summary>E. Penerapan: Usaha, Energi Potensial, dan Kekonservatifan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai potensial untuk menghitung usaha tanpa menyusuri lintasan. Cakupan: penulisan usaha sebagai selisih potensial, contoh gravitasi dan pegas, serta pemeriksaan konsistensi tanda. Kedalaman: dituntut pemeriksaan bahwa usaha pada lintasan tertutup bernilai nol. Notasi: penulisan potensial di titik awal dan akhir beserta penulisan usaha sebagai selisihnya. Asumsi dan batas: cara ini hanya sah untuk medan konservatif pada daerah yang sah. Kesalahan umum: memakai selisih potensial pada medan yang tidak konservatif. Keterkaitan: menyambung fisika energi dan menjadi bekal Bab 21 subbab A.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Daerah Sederhana & Topologi Awal</strong></summary>
+
+**Fokus:** Mengenali jenis daerah dan batas yang menjadi syarat berlakunya teorema Green dan sekitarnya.
+
+**Capaian:** Pembaca mampu membedakan daerah sederhana, berlubang, dan berbatas mulus, serta menentukan orientasi batas yang benar.
+
+**Batas:** Dibatasi pada topologi praktis untuk keperluan teorema integral; teori topologi formal berada di luar cakupan.
+
+<details>
+<summary>A. Daerah Tertutup, Terbatas, dan Berbatas Mulus</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali sifat keterbatasan, ketertutupan, dan kemulusan batas suatu daerah. Cakupan: contoh daerah tertutup terbatas, contoh batas bersudut, dan pemeriksaan sifat pada daerah berongga penuh. Kedalaman: dituntut penulisan sifat tiap daerah sebelum teorema dipakai. Notasi: penulisan daerah beserta penulisan ciri batasnya. Asumsi dan batas: pembahasan memakai istilah secara operasional agar langsung berguna. Kesalahan umum: memakai teorema pada daerah dengan batas yang belum diperiksa kemulusannya. Keterkaitan: menyiapkan subbab B sampai D.
+
+</details>
+
+<details>
+<summary>B. Kurva Tertutup Sederhana dan Orientasi Positif</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kurva tertutup sederhana dan menentukan orientasi positifnya. Cakupan: contoh lingkaran, elips, dan kurva poligonal tertutup, serta aturan orientasi berlawanan arah jarum jam. Kedalaman: dituntut penulisan arah orientasi yang dipakai pada setiap soal. Notasi: penulisan lambang kurva batas dan penanda arah positifnya. Asumsi dan batas: orientasi negatif diizinkan namun harus dinyatakan tegas. Kesalahan umum: menuliskan orientasi tanpa memeriksa arah putarannya sehingga tanda hasilnya keliru. Keterkaitan: menyambung orientasi lintasan Bab 5 dan menopang Bab 8.
+
+</details>
+
+<details>
+<summary>C. Daerah Terhubung Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan gagasan daerah terhubung sederhana dan mengenali lubang di dalamnya. Cakupan: contoh cakram dan persegi sebagai daerah tanpa lubang, contoh cincin sebagai penyangkal, dan pemeriksaan melalui kurva yang tidak dapat menyusut. Kedalaman: ditampilkan peran keberadaan lubang terhadap sifat medan pada Bab 6. Notasi: penulisan istilah terhubung sederhana dan penulisan contoh penyangkalnya. Asumsi dan batas: pembahasan bersifat praktis melalui gambar dan contoh. Kesalahan umum: menganggap setiap daerah tertutup otomatis terhubung sederhana. Keterkaitan: menjadi kunci ketelitian Bab 8 dan Bab 15.
+
+</details>
+
+<details>
+<summary>D. Peran Topologi pada Teorema Green dan Sekitarnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa topologi daerah memengaruhi keabsahan teorema integral. Cakupan: contoh teorema yang sahih pada daerah tanpa lubang namun perlu penyesuaian pada daerah berlubang, dan langkah pemotongan daerah. Kedalaman: ditunjukkan cara menangani lubang dengan memotong daerah menjadi bagian terhubung sederhana. Notasi: penulisan potongan penghubung daerah dan penulisan penjumlahan integral tiap bagian. Asumsi dan batas: penanganan resmi daerah berlubang dilakukan bertahap pada bab teorema. Kesalahan umum: mengabaikan lubang sehingga menyimpulkan hasil yang tidak sah. Keterkaitan: menopang Bab 8 subbab E dan Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Daerah pada Contoh dan Gambar</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa syarat daerah pada contoh konkret melalui gambar dan pertidaksamaan. Cakupan: latihan menandai lubang, sudut, dan batas tidak mulus, serta penyusunan catatan kelayakannya. Kedalaman: dituntut penulisan catatan kelayakan tiap contoh sebelum melanjutkan perhitungan. Notasi: penulisan ciri daerah dan penulisan kesimpulan kelayakannya. Asumsi dan batas: pemeriksaan ini menjadi langkah wajib sebelum memakai teorema apapun. Kesalahan umum: langsung menghitung tanpa memeriksa kelayakan sehingga hasilnya tidak bermakna. Keterkaitan: menutup bab dan membuka rangkaian teorema.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Teorema Green</strong></summary>
+
+**Fokus:** Menghubungkan integral garis pada kurva tertutup dengan integral ganda atas daerahnya.
+
+**Capaian:** Pembaca mampu menyatakan teorema Green, memakainya pada kedua arah, dan menjelaskan syarat berlakunya.
+
+**Batas:** Dibatasi pada daerah bidang yang dapat dijelaskan batasnya; daerah berlubang ditangani melalui pemotongan sederhana.
+
+<details>
+<summary>A. Pernyataan Teorema Green</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan teorema Green beserta penulisan kedua sisinya secara lengkap. Cakupan: penulisan integral garis pada batas berorientasi positif, penulisan integral ganda dari selisih turunan parsial, dan contoh pemeriksaan sederhana. Kedalaman: dituntut penulisan kedua sisi berdampingan agar hubungannya terlihat. Notasi: penulisan komponen medan, penulisan turunan silang, dan penulisan orientasi batas. Asumsi dan batas: teorema menuntut medan dengan turunan parsial kontinu pada daerah beserta batasnya. Kesalahan umum: menukar urutan pengurangan turunan silang sehingga tandanya terbalik. Keterkaitan: menyatukan Bab 5 dan integral ganda Buku 12.
+
+</details>
+
+<details>
+<summary>B. Menghitung Integral Garis melalui Integral Ganda</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai teorema Green untuk mengubah integral garis tertutup menjadi integral ganda yang lebih mudah. Cakupan: contoh lingkaran dan poligon, penggunaan koordinat polar bila sesuai, dan pemeriksaan hasilnya. Kedalaman: dituntut pemilihan koordinat yang mempermudah sebelum menghitung. Notasi: penulisan integral ganda hasil konversi beserta batas daerahnya. Asumsi dan batas: lintasan harus tertutup dan berorientasi positif. Kesalahan umum: memakai teorema pada lintasan yang belum tentu sederhana tanpa pemeriksaan. Keterkaitan: memperkuat keluwesan dalam memilih arah Green.
+
+</details>
+
+<details>
+<summary>C. Menghitung Integral Ganda melalui Integral Garis</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai teorema Green arah sebaliknya, dari integral ganda ke integral garis. Cakupan: pemilihan komponen medan yang membuat integral ganda sederhana, contoh luas daerah melalui batasnya, dan pemeriksaan hasil. Kedalaman: dituntut penyebutan alasan pemilihan komponen medan pada tiap contoh. Notasi: penulisan pemilihan komponen P dan Q beserta pemeriksaan turunan silangnya. Asumsi dan batas: pemilihan komponen bersifat bebas selama selisihnya sesuai integran yang dituju. Kesalahan umum: memilih komponen tanpa memeriksa kesesuaian selisih turunannya. Keterkaitan: menyambung Bab 9 tentang luas.
+
+</details>
+
+<details>
+<summary>D. Garis Besar Pembuktian untuk Daerah Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat mengikuti garis besar pembuktian teorema Green pada daerah tipe sederhana. Cakupan: pembuktian untuk daerah vertically simple, penjumlahan dua bentuk integral, dan penggabungan hasilnya. Kedalaman: dituntut penulisan langkah pembuktian secara ringkas namun lengkap alurnya. Notasi: penulisan penguraian integral ganda menjadi dua bagian dan penggabungan hasil. Asumsi dan batas: bukti untuk daerah umum dilakukan melalui pemecahan; rinisnya disajikan sebagai catatan. Kesalahan umum: melompat dari kasus sederhana ke seluruh daerah tanpa argumen pemecahan. Keterkaitan: memperkuat pemahaman syarat pada subbab A.
+
+</details>
+
+<details>
+<summary>E. Syarat Berlakunya dan Contoh Penerapan</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai kesahihan pemakaian teorema Green pada contoh yang diberi. Cakupan: contoh medan dengan titik singular di dalam daerah, contoh daerah berlubang, dan langkah penyelidikan yang tepat. Kedalaman: ditunjukkan bagaimana singularitas menuntut pengecualian atau pemotongan. Notasi: penulisan titik singular, penulisan pemotongan, dan penulisan hasil beserta catatannya. Asumsi dan batas: bila syarat tidak terpenuhi, hasilnya dilaporkan disertai catatan keterbatasan. Kesalahan umum: memakai teorema pada medan yang tidak terdefinisi di satu titik di dalam daerah. Keterkaitan: menyambung Bab 7 dan merekam jebakan untuk Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Aplikasi Green: Luas & Sirkulasi</strong></summary>
+
+**Fokus:** Memakai teorema Green untuk menghitung luas daerah dan menafsirkan sirkulasi.
+
+**Capaian:** Pembaca mampu menghitung luas melalui integral garis batas, menafsirkan sirkulasi, dan memakai bentuk normal teorema Green.
+
+**Batas:** Dibatasi pada penerapan langsung di bidang; bentuk fluks menjadi jembatan ke Teorema Divergensi Bab 15.
+
+<details>
+<summary>A. Menghitung Luas Daerah melalui Integral Garis</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung luas daerah melalui integral garis sepanjang batasnya. Cakupan: penurunan rumus luas, contoh elips, contoh daerah poligonal, dan pemeriksaan hasil dengan rumus baku. Kedalaman: dituntut pemakaian orientasi positif dan pemeriksaan satuan luas pada hasil. Notasi: penulisan rumus luas berbentuk integral garis dan penulisan batasnya. Asumsi dan batas: rumus menuntut batas tertutup sederhana berorientasi positif. Kesalahan umum: memakai orientasi negatif sehingga luas menjadi negatif. Keterkaitan: menyambung luas integral ganda Buku 12 dan memperluas cara menghitungnya.
+
+</details>
+
+<details>
+<summary>B. Sirkulasi Medan dan Tafsirannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan integral garis tertutup sebagai sirkulasi medan. Cakupan: contoh medan berputar dan medan seragam, penafsiran visual melalui panah medan, dan pemeriksaan tanda sirkulasi. Kedalaman: ditunjukkan bahwa sirkulasi mengukur kecenderungan medan berputar mengelilingi daerah. Notasi: penulisan sirkulasi beserta arah putar positifnya. Asumsi dan batas: tafsiran berlaku pada medan kontinu yang terdefinisi pada daerah beserta batasnya. Kesalahan umum: menafsirkan sirkulasi positif sebagai medan yang selalu berputar. Keterkaitan: menyiapkan curl Bab 10 dan Teorema Stokes Bab 14.
+
+</details>
+
+<details>
+<summary>C. Bentuk Normal (Fluks) Teorema Green</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan bentuk normal teorema Green dan menafsirkannya sebagai fluks melintasi kurva batas. Cakupan: penulisan bentuk normal, perbedaan dengan bentuk tangensial, dan contoh perhitungan fluks keluar. Kedalaman: dituntut pemeriksaan kecocokan kedua bentuk melalui medan sederhana. Notasi: penulisan komponen normal kurva dan penulisan integral divergensi bidang. Asumsi dan batas: bentuk ini adalah versi dua dimensi dari Teorema Divergensi Bab 15. Kesalahan umum: mencampur bentuk tangensial dan normal sehingga tafsirannya tertukar. Keterkaitan: menyambung divisi Bab 11 dan menyiapkan Bab 15.
+
+</details>
+
+<details>
+<summary>D. Contoh: Luas dari Kurva Parametrik</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung luas daerah yang dibatasi kurva berparameter melalui teorema Green. Cakupan: contoh kurva sikloid sederhana, contoh kurva polar yang diubah parameter, dan pemeriksaan hasilnya. Kedalaman: dituntut pemilihan parameterisasi yang menelusuri batas satu kali penuh. Notasi: penulisan parameterisasi batas dan penulisan integral luas hasil substitusinya. Asumsi dan batas: contoh dipilih agar integralnya terselesaikan dengan teknik yang telah dipelajari. Kesalahan umum: memilih parameterisasi yang membuat orientasinya negatif tanpa penyesuaian tanda. Keterkaitan: menyambung kurva berparameter Bab 3 dan luas polar.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil dan Tafsiran Aplikasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil aplikasi teorema Green melalui penaksiran dan tafsiran. Cakupan: pemeriksaan luas melalui cara geometri, pemeriksaan tanda sirkulasi, dan pemeriksaan besaran fluks. Kedalaman: ditampilkan satu hasil yang tertangkap menyimpang lewat pemeriksaan tanda. Notasi: penulisan hasil beserta satuannya dan penulisan pemeriksaan yang dilakukan. Asumsi dan batas: pemeriksaan bersifat pelengkap dan tidak menggantikan ketelitian perhitungan. Kesalahan umum: melaporkan hasil tanpa memeriksa tanda putaran atau arah keluar. Keterkaitan: menutup bab dan menyambung ke curl.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Curl: Rotasi Medan</strong></summary>
+
+**Fokus:** Menghitung curl medan vektor dan menafsirkannya sebagai ukuran rotasi setempat.
+
+**Capaian:** Pembaca mampu menghitung curl di bidang dan ruang, menafsirkan arti tanda serta nilainya, dan memakai curl nol dengan tepat.
+
+**Batas:** Dibatasi pada perhitungan langsung dan tafsirannya; peran curl pada Teorema Stokes dibahas pada Bab 14.
+
+<details>
+<summary>A. Definisi Curl sebagai Operator Vektor</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan definisi curl melalui susunan turunan parsial komponen medan. Cakupan: penulisan determinan simbolik, penghitungan curl medan bidang yang diperluas ke ruang, dan pemeriksaan hasil pada medan sederhana. Kedalaman: dituntut penulisan komponen hasil curl secara berurutan agar tandanya benar. Notasi: penulisan operator nabla, penulisan hasil kali silang simbolik, dan penulisan komponen curl. Asumsi dan batas: medan dianggap memiliki turunan parsial kontinu pada daerah tinjauan. Kesalahan umum: menukar urutan pengurangan pada komponen sehingga tanda curlnya terbalik. Keterkaitan: menyambung turunan parsial Buku 11 dan sirkulasi Bab 9.
+
+</details>
+
+<details>
+<summary>B. Penghitungan Curl di Bidang dan Ruang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung curl medan pada contoh bidang maupun ruang secara terampil. Cakupan: contoh medan linear, kuadratik, dan medan radial, serta pemeriksaan hasil di beberapa titik. Kedalaman: dituntut pemeriksaan satu titik secara langsung sebagai verifikasi. Notasi: penulisan medan terkomponen dan penulisan hasil curlnya. Asumsi dan batas: contoh dipilih yang perhitungannya wajar dilakukan tangan. Kesalahan umum: mengabaikan komponen yang bergantung peubah lain sehingga hasilnya tidak lengkap. Keterkaitan: menopang subbab C dan Bab 14.
+
+</details>
+
+<details>
+<summary>C. Tafsiran: Rotasi Setempat dan Sirkulasi per Luas</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan curl sebagai sirkulasi per satuan luas pada batas kecil. Cakupan: penalaran melalui pembagian daerah kecil, contoh medan berputar dan medan geser, serta pemeriksaan skala nilai. Kedalaman: ditampilkan medan yang tampak sederhana namun tetap memiliki curl. Notasi: penulisan komponen curl sebagai limit hasil bagi sirkulasi dan luas. Asumsi dan batas: tafsiran bersifat setempat pada titik yang turunannya kontinu. Kesalahan umum: menyamakan curl bukan nol dengan medan yang tampak berputar saja. Keterkaitan: menyambung sirkulasi Bab 9 dan menyiapkan Teorema Stokes.
+
+</details>
+
+<details>
+<summary>D. Curl Nol dan Implikasinya</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai fakta curl nol dan menghubungkannya dengan medan gradien. Cakupan: contoh medan gradien bercurl nol, catatan bahwa kesebalikannya menuntut daerah yang tepat, dan pemeriksaan melalui potensial. Kedalaman: ditegaskan peran topologi seperti pada Bab 6. Notasi: penulisan curl medan gradien dan penulisan pemeriksaan potensialnya. Asumsi dan batas: pernyataan kebalikan berlaku pada daerah terhubung sederhana. Kesalahan umum: menyimpulkan medan konservatif dari curl nol tanpa memeriksa daerahnya. Keterkaitan: menyatukan Bab 6, Bab 10, dan Bab 14.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Curl dan Kesalahan Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil curl dan menghindari kekeliruan tanda yang sering muncul. Cakupan: pemeriksaan urutan komponen, pemeriksaan tanda, dan pemeriksaan titik uji. Kedalaman: ditampilkan satu kesalahan tanda yang tertangkap melalui pemeriksaan titik. Notasi: penulisan komponen curl beserta penulisan titik uji yang dipakai. Asumsi dan batas: pemeriksaan cepat melengkapi perhitungan tetapi tidak menggantikannya. Kesalahan umum: tertukar antara komponen x dan y saat menuliskan hasil. Keterkaitan: menutup bab dan menyambung ke divergensi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Divergensi: Sumber & Cakram</strong></summary>
+
+**Fokus:** Menghitung divergensi medan vektor dan menafsirkannya sebagai rapat sumber.
+
+**Capaian:** Pembaca mampu menghitung divergensi, menafsirkan tandanya, mengenali medan tak termampatkan, dan memeriksanya.
+
+**Batas:** Dibatasi pada perhitungan dan tafsiran setempat; penggunaannya pada Teorema Divergensi dibahas pada Bab 15.
+
+<details>
+<summary>A. Definisi Divergensi sebagai Operator Skalar</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan definisi divergensi sebagai jumlah turunan parsial komponen medan. Cakupan: penulisan rumus, contoh medan linear dan radial, serta pemeriksaan hasil di satu titik. Kedalaman: dituntut penulisan jumlah tiga suku secara lengkap sebelum disederhanakan. Notasi: penulisan hasil kali titik operator nabla dengan medan dan penulisan nilai divergensi. Asumsi dan batas: medan dianggap memiliki turunan parsial kontinu pada daerah tinjauan. Kesalahan umum: menjumlahkan komponen medan alih-alih turunannya. Keterkaitan: menyambung fluks Bab 9 subbab C dan menyiapkan bab ini.
+
+</details>
+
+<details>
+<summary>B. Penghitungan Divergensi dan Tafsirannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung divergensi pada berbagai contoh dan menafsirkannya secara kualitatif. Cakupan: contoh medan sumber, medan serapan, dan medan campuran dengan nilai berbeda di titik berbeda. Kedalaman: dituntut penafsiran tanda divergensi pada setiap titik contoh. Notasi: penulisan nilai divergensi positif, negatif, dan nol beserta tafsirannya. Asumsi dan batas: tafsiran bersifat setempat dan mengandaikan medan yang dapat diturunkan. Kesalahan umum: menafsirkan divergensi nol sebagai medan yang pasti seragam. Keterkaitan: menopang subbab C dan D.
+
+</details>
+
+<details>
+<summary>C. Divergensi sebagai Rapat Sumber (Fluks Keluar per Volume)</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan divergensi sebagai fluks keluar per satuan volume dari kotak kecil. Cakupan: penalaran melalui selisih fluks masuk dan keluar, contoh medan radial, dan pemeriksaan skala nilainya. Kedalaman: ditampilkan kasus ketika fluks bersih positif menandakan adanya sumber. Notasi: penulisan hasil bagi fluks bersih dengan volume kecil dan penulisan limitnya. Asumsi dan batas: tafsiran ini menjadi dasar Teorema Divergensi dan berlaku pada medan mulus. Kesalahan umum: menyimpulkan adanya sumber dari fluks pada satu sisi saja. Keterkaitan: menyiapkan Bab 15 secara langsung dan Bab 17.
+
+</details>
+
+<details>
+<summary>D. Divergensi Nol: Medan Tak Termampatkan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali medan berdivergensi nol dan menafsirkannya sebagai aliran tak termampatkan. Cakupan: contoh medan putar sederhana, pemeriksaan komponennya, dan tafsiran kekekalan volume pada alirannya. Kedalaman: ditunjukkan perbedaan medan berdivergensi nol dari medan konservatif. Notasi: penulisan syarat divergensi nol dan penulisan medan contoh yang memenuhinya. Asumsi dan batas: sifat ini menandakan tidak adanya sumber maupun serapan, bukan berarti medan diam. Kesalahan umum: menyamakan medan berdivergensi nol dengan medan nol. Keterkaitan: menyambung Bab 10 subbab D dan menyiapkan Bab 17.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan dan Contoh Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil divergensi dan memakainya pada contoh keteknikan. Cakupan: contoh aliran air dalam pipa, contoh medan listrik titik, dan pemeriksaan satuan hasilnya. Kedalaman: dituntut penyebutan satuan divergensi sebagai besaran per satuan turun dalam konteks, dibahas ringkas tanpa menuntut latar fisika mendalam. Notasi: penulisan satuan komponen medan dan penulisan satuan divergensinya. Asumsi dan batas: contoh terapan dibatasi pada medan yang rumusnya sederhana. Kesalahan umum: melaporkan nilai tanpa satuan sehingga tafsirannya kabur. Keterkaitan: menutup bab dan menyambung ke permukaan.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Integral Permukaan: Skalar</strong></summary>
+
+**Fokus:** Menghitung integral fungsi skalar pada permukaan melalui parametrisasi dan unsur luasnya.
+
+**Capaian:** Pembaca mampu memparametrisasi permukaan, menyusun unsur luas, menghitung integral permukaan skalar, dan memeriksanya.
+
+**Batas:** Dibatasi pada permukaan yang dapat diparametrisasi dan berbentuk grafik; integral vektor pada permukaan dibahas pada Bab 13.
+
+<details>
+<summary>A. Parametrisasi Permukaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memparametrisasi permukaan melalui dua parameter. Cakupan: contoh bidang miring, tabung, dan bola, serta pemeriksaan domain parameternya. Kedalaman: dituntut penulisan domain parameter yang menutupi permukaan satu kali penuh. Notasi: penulisan fungsi bernilai vektor dua parameter dan penulisan domainnya. Asumsi dan batas: permukaan dianggap mulus sebagian dan terbatas luasnya. Kesalahan umum: memilih domain yang menutupi permukaan dua kali sehingga luasnya berlipat. Keterkaitan: menyambung kurva berparameter Bab 3 ke dua parameter.
+
+</details>
+
+<details>
+<summary>B. Unsur Luas Permukaan dan Vektor Normal</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun unsur luas permukaan melalui hasil kali silang turunan parameternya. Cakupan: penurunan rumus, contoh bidang dan bola, serta pemeriksaan hasil pada permukaan yang luasnya telah diketahui. Kedalaman: dituntut penulisan hasil kali silang secara lengkap sebelum mengambil panjangnya. Notasi: penulisan turunan parsial parameter dan penulisan panjang hasil kali silangnya. Asumsi dan batas: hasil kali silang tidak lenyap pada titik mulus agar normalnya terdefinisi. Kesalahan umum: melupakan panjang hasil kali silang sehingga unsur luasnya salah skala. Keterkaitan: menyiapkan unsur berorientasi pada Bab 13.
+
+</details>
+
+<details>
+<summary>C. Definisi Integral Permukaan Fungsi Skalar</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan integral permukaan skalar melalui penjumlahan pada potongan permukaan. Cakupan: pembentukan potongan kecil, penjumlahan hasil kali nilai fungsi dan luas potongan, dan penulisan lambangnya. Kedalaman: dituntut penulisan hubungannya dengan integral ganda atas domain parameter. Notasi: penulisan elemen luas permukaan dan penulisan integral atas domain parameternya. Asumsi dan batas: permukaan dianggap dapat diparametrisasi mulus dan fungsinya kontinu. Kesalahan umum: mengintegralkan langsung atas domain parameter tanpa faktor unsur luas. Keterkaitan: memperluas integral garis skalar Bab 4 ke dimensi permukaan.
+
+</details>
+
+<details>
+<summary>D. Massa Selaput dan Besaran Sejenis</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai integral permukaan skalar untuk massa selaput dan besaran serupa. Cakupan: contoh selaput berbentuk bidang dan setengah bola, kasus kerapatan konstan sebagai pemeriksaan, dan penulisan satuannya. Kedalaman: dituntut pemeriksaan melalui kerapatan konstan kali luas permukaannya. Notasi: penulisan kerapatan per satuan luas dan penulisan integral massanya. Asumsi dan batas: kerapatan dianggap kontinu tak negatif pada permukaannya. Kesalahan umum: mencampur kerapatan per satuan luas dengan kerapatan per satuan panjang. Keterkaitan: menyambung massa kawat Bab 4 dan massa lempengan Buku 12.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil dan Kasus Permukaan Baku</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil integral permukaan melalui pembandingan luas baku. Cakupan: pemeriksaan pada bola dan tabung melalui rumus luas, pemeriksaan tanda, dan pemeriksaan satuan. Kedalaman: ditampilkan satu hasil yang tertangkap keliru lewat pembandingan luas baku. Notasi: penulisan luas baku, penulisan hasil integral, dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan pembanding hanya tersedia pada permukaan dengan rumus luas baku. Kesalahan umum: menerima hasil karena bangun permukaannya rumit tanpa menaksir kewajarannya. Keterkaitan: menutup bab dan menyambung ke integral permukaan vektor.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Integral Permukaan: Vektor (Fluks)</strong></summary>
+
+**Fokus:** Menghitung fluks medan vektor melalui permukaan berorientasi.
+
+**Capaian:** Pembaca mampu memparametrisasi permukaan berorientasi, menghitung fluks, dan menafsirkan tandanya.
+
+**Batas:** Dibatasi pada permukaan dua sisi; permukaan satu sisi hanya disebut sekadar catatan, dan permukaannya dipilih berorientasi agar fluks bermakna.
+
+<details>
+<summary>A. Permukaan Berorientasi dan Vektor Normal Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan konsep orientasi permukaan dan memilih vektor normal satuannya. Cakupan: contoh sisi atas dan bawah grafik, normal luar dan dalam bola, serta pemeriksaan konsistensi arah normal. Kedalaman: dituntut penulisan vektor normal satuan yang dipilih pada tiap soal. Notasi: penulisan hasil kali silang turunan parameter dan penulisan vektor normal satuannya. Asumsi dan batas: permukaan yang dibahas berorientasi, yaitu memiliki dua sisi. Kesalahan umum: memilih normal yang arahnya bertentangan dengan permintaan soal. Keterkaitan: menyambung normal permukaan Bab 12 dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Definisi Fluks Medan melalui Permukaan</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan fluks sebagai integral hasil kali titik medan dengan elemen permukaan berorientasi. Cakupan: pembentukan definisi melalui penjumlahan, tafsiran aliran menembus permukaan, dan contoh kecil. Kedalaman: dituntut penulisan hasil kali titik dengan normal satuan sebelum diintegralkan. Notasi: penulisan elemen vektor permukaan dan penulisan lambang fluksnya. Asumsi dan batas: medan dianggap kontinu pada permukaan dan permukaannya berorientasi. Kesalahan umum: mengabaikan proyeksi medan pada arah normal. Keterkaitan: memperluas integral garis vektor Bab 5 ke dua dimensi.
+
+</details>
+
+<details>
+<summary>C. Menghitung Fluks melalui Parametrisasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung fluks melalui substitusi parameter permukaan. Cakupan: contoh bidang miring, tabung, dan bola, serta pemeriksaan arah normal yang dipakai. Kedalaman: dituntut penyederhanaan hasil kali titik sebelum pengintegralan. Notasi: penulisan medan tersubstitusi, penulisan hasil kali silang parameter, dan penulisan batas integralnya. Asumsi dan batas: parametrisasi mengikuti orientasi yang diminta soal. Kesalahan umum: memakai normal berlawanan arah sehingga tanda fluksnya terbalik. Keterkaitan: menyiapkan teorema divergensi Bab 15 dan aplikasi Bab 18.
+
+</details>
+
+<details>
+<summary>D. Tafsiran Fluks: Keluar, Masuk, dan Kesetimbangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan tanda fluks sebagai aliran keluar, masuk, atau seimbang. Cakupan: contoh fluks positif, negatif, dan nol pada permukaan tertutup, serta pemeriksaan totalnya. Kedalaman: dituntut penafsiran lengkap pada setiap hasil, bukan hanya angkanya. Notasi: penulisan permukaan tertutup dan penulisan arah normal keluarnya. Asumsi dan batas: tafsiran menuntut konteks medan yang jelas dan satuan yang konsisten. Kesalahan umum: melaporkan fluks nol sebagai tanda medan yang nol. Keterkaitan: menyambung tafsiran divergensi Bab 11 dan menyiapkan Bab 15.
+
+</details>
+
+<details>
+<summary>E. Fluks pada Permukaan Tertutup dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung fluks total pada permukaan tertutup sederhana dan memeriksanya. Cakupan: contoh kubus dan bola, penjumlahan fluks tiap sisi, serta pemeriksaan melalui taksiran volume. Kedalaman: dituntut konsistensi arah normal luar pada seluruh sisi. Notasi: penulisan penjumlahan fluks sisi dan penulisan hasil totalnya. Asumsi dan batas: contoh dipilih dengan rumus medan sederhana agar fokus pada prosedurnya. Kesalahan umum: menjumlahkan fluks sisi dengan arah normal yang saling bertentangan. Keterkaitan: menutup bab dan menjadi persiapan langsung Teorema Stokes serta Teorema Divergensi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Teorema Stokes</strong></summary>
+
+**Fokus:** Menghubungkan integral garis pada kurva batas dengan integral permukaan dari curl medan.
+
+**Capaian:** Pembaca mampu menyatakan Teorema Stokes, memilih permukaan dengan batas yang sama, dan menjelaskan orientasi keduanya.
+
+**Batas:** Dibatasi pada permukaan berorientasi berbentuk grafik atau bagian bola; pembuktian umum berada di luar cakupan.
+
+<details>
+<summary>A. Pernyataan Teorema Stokes</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan Teorema Stokes beserta penulisan kedua sisinya. Cakupan: penulisan integral garis pada kurva batas, penulisan integral permukaan dari curl, serta perbandingannya dengan Teorema Green Bab 8. Kedalaman: dituntut penulisan sisi-sisi teorema berdampingan dengan arah orientasinya. Notasi: penulisan curl medan, penulisan elemen permukaan berorientasi, dan penulisan arah kurva batas. Asumsi dan batas: teorema menuntut medan dengan turunan parsial kontinu dan permukaan berorientasi mulus sebagian. Kesalahan umum: melupakan orientasi kurva batas ketika menghitung sisi kiri. Keterkaitan: memperumum Bab 8 dari bidang ke ruang.
+
+</details>
+
+<details>
+<summary>B. Orientasi dan Aturan Tangan Kanan</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan arah penelusuran kurva batas dari arah normal permukaan yang dipilih. Cakupan: aturan tangan kanan, contoh bidang datar, dan contoh permukaan lengkung, serta pemeriksaan konsistensi. Kedalaman: dituntut penulisan arah penelusuran pada setiap contoh sebelum menghitung. Notasi: penulisan arah normal permukaan dan penulisan arah penelusuran batasnya. Asumsi dan batas: aturan berlaku bila normal yang dipilih menjadi acuan; membalik normal membalik arah penelusuran. Kesalahan umum: memilih batas dan normal secara terpisah sehingga teoremanya tidak terpenuhi. Keterkaitan: menjadi kunci pengerjaan soal Stokes yang benar.
+
+</details>
+
+<details>
+<summary>C. Menghitung dengan Memilih Permukaan yang Sama Batas</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih permukaan termudah di antara semua permukaan dengan batas yang sama. Cakupan: contoh kurva batas lingkaran yang dapat ditutup bidang datar atau mangkuk, dan pemeriksaan hasilnya sama. Kedalaman: dituntut penyebutan alasan pemilihan permukaan pada tiap pengerjaan. Notasi: penulisan alternatif permukaan dan penulisan integral permukaan yang dipilih. Asumsi dan batas: pemilihan permukaan dilakukan selama medan terdefinisi mulus di seluruh permukaan yang dipilih. Kesalahan umum: memilih permukaan yang melewati titik singular medan. Keterkaitan: menyiapkan permukaan pembanding Bab 16.
+
+</details>
+
+<details>
+<summary>D. Hubungan dengan Teorema Green dan Curl</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa Teorema Green adalah kasus datar dari Teorema Stokes. Cakupan: penulisan komponen curl yang muncul pada bidang datar, dan pemeriksaan kesesuaian kedua teorema pada satu contoh. Kedalaman: dituntut pemeriksaan contoh yang sama dihitung dengan dua cara. Notasi: penulisan komponen curl pada arah normal serta penulisan integran Green sebagai komponen tersebut. Asumsi dan batas: batasan daerah mengikuti Bab 8; perbedaan utamanya hanyalah dimensi permukaannya. Kesalahan umum: menganggap kedua teorema tidak berhubungan. Keterkaitan: menutup rangkaian Green, curl, dan Stokes.
+
+</details>
+
+<details>
+<summary>E. Contoh Penerapan dan Pemeriksaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai Teorema Stokes pada contoh nyata dan memeriksa hasilnya. Cakupan: contoh sirkulasi medan pada batas silinder, pemeriksaan melalui penaksiran tanda, dan pemeriksaan satuan. Kedalaman: dituntut pembandingan hasil kedua sisi teorema pada satu contoh. Notasi: penulisan kurva batas, penulisan permukaan, dan penulisan kedua hasilnya. Asumsi dan batas: contoh dibatasi agar integralnya terjangkau dengan teknik yang telah dipelajari. Kesalahan umum: memakai batas yang tidak sesuai dengan permukaan yang dipilih. Keterkaitan: menutup bab dan menyambung ke Teorema Divergensi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Teorema Divergensi</strong></summary>
+
+**Fokus:** Menghubungkan fluks melalui permukaan tertutup dengan integral rangkap tiga dari divergensi.
+
+**Capaian:** Pembaca mampu menyatakan Teorema Divergensi, memeriksa syaratnya, dan memakai teorema itu pada kedua arah beserta aplikasinya.
+
+**Batas:** Dibatasi pada daerah ruang yang dapat dijelaskan; pemotongan untuk daerah berlubang hanya disinggung melalui contoh.
+
+<details>
+<summary>A. Pernyataan Teorema Divergensi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan Teorema Divergensi beserta penulisan kedua sisinya. Cakupan: penulisan fluks pada permukaan tertutup, penulisan integral rangkap tiga atas divergensi, dan contoh sederhana. Kedalaman: dituntut penyebutan arah normal luar pada sisi permukaan teoremanya. Notasi: penulisan permukaan tertutup, penulisan elemen volume, dan penulisan divergensi medan. Asumsi dan batas: daerah dianggap tertutup terbatas dengan batas mulus sebagian dan medannya mulus. Kesalahan umum: memakai normal sembarang arah padahal teorema menuntut arah keluar. Keterkaitan: menyatukan divergensi Bab 11 dan integral lipat tiga Buku 12.
+
+</details>
+
+<details>
+<summary>B. Memakai Teorema untuk Menghitung Fluks</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah perhitungan fluks permukaan tertutup menjadi integral rangkap tiga. Cakupan: contoh kubus dan bola, pemilihan koordinat yang sesuai, dan pemeriksaan hasil. Kedalaman: dituntut pemeriksaan hasil melalui penaksiran volume kali taksiran divergensi. Notasi: penulisan integral rangkap tiga pengganti dan penulisan batas daerahnya. Asumsi dan batas: permukaan penutupnya harus tertutup; bila tidak, permukaan tambahan harus disiapkan. Kesalahan umum: menggunakan teorema pada permukaan yang belum tertutup. Keterkaitan: menyambung fluks Bab 13 dan memperluas keluwesan hitungan.
+
+</details>
+
+<details>
+<summary>C. Memakai Teorema untuk Menghitung Integral Rangkap Tiga</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah integral rangkap tiga menjadi integral permukaan bila lebih mudah. Cakupan: pemilihan medan yang divergensinya sama dengan integran, contoh perhitungan volume, dan pemeriksaan hasil. Kedalaman: dituntut pemeriksaan bahwa divergensi medan pilihan memang menghasilkan integran yang dituju. Notasi: penulisan medan pilihan dan penulisan divergensinya. Asumsi dan batas: bila integran sulit diwujudkan sebagai divergensi, cara ini tidak dipaksakan. Kesalahan umum: memilih medan tanpa memeriksa kesesuaian divergensinya. Keterkaitan: menyambung volume dan aplikasi Buku 12.
+
+</details>
+
+<details>
+<summary>D. Kaitan dengan Green dan Stokes</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan kaitan ketiga teorema besar dalam satu kerangka. Cakupan: perbandingan teorema Green, Stokes, dan Divergensi melalui jenis objek dan sisi integralnya, serta contoh medan yang dihitung dengan dua cara. Kedalaman: dituntut penyusunan tabel perbandingan lisan maupun tulisan singkat tanpa memakai tabel formal. Notasi: penulisan objek turunan, objek integrasi, dan batas untuk masing-masing teorema. Asumsi dan batas: pembahasan bersifat pemetaan; pembuktian menyeluruh berada di luar cakupan. Kesalahan umum: menganggap ketiganya saling bebas alih-alih satu keluarga. Keterkaitan: menyiapkan Bab 16 secara langsung.
+
+</details>
+
+<details>
+<summary>E. Syarat, Pemeriksaan, dan Contoh Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa syarat Teorema Divergensi pada contoh medan dengan singularitas. Cakupan: contoh medan yang tidak terdefinisi di titik pusat, contoh daerah berlubang dengan potongan, serta langkah penyelesaiannya. Kedalaman: dituntut laporan hasil disertai catatan pengecualian bila syarat tidak terpenuhi. Notasi: penulisan titik singular, permukaan kecil pengecualian, dan penulisan hasil akhirnya. Asumsi dan batas: penanganan resmi memakai pengeluaran lingkungan kecil di sekitar singularitas. Kesalahan umum: menerapkan teorema pada medan yang tidak mulus di dalam daerahnya. Keterkaitan: menyambung Bab 16 dan Bab 20 serta contoh Gauss dalam Bab 21.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Tiga Teorema: Perbandingan</strong></summary>
+
+**Fokus:** Membandingkan teorema Green, Stokes, dan Divergensi melalui kerangka pemetaan yang satu.
+
+**Capaian:** Pembaca mampu memilih teorema yang tepat untuk suatu soal, menjelaskan batas keberlakuannya, dan menghindari pencampuran syarat.
+
+**Batas:** Dibatasi pada pemetaan konseptual dan contoh pemilihan; detail pembuktian tiap teorema tetap berada di babnya.
+
+<details>
+<summary>A. Pola Bersama: Turunan di Dalam, Akumulasi di Batas</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan pola bersama ketiga teorema besar. Cakupan: perbandingan pola pada satu, dua, dan tiga dimensi, contoh sederhana masing-masing, dan pemeriksaan kerangkanya. Kedalaman: dituntut perumusan pola dengan bahasa sendiri pada latihan. Notasi: penulisan lambang turunan dalam dan lambang akumulasi batas pada tiap dimensi. Asumsi dan batas: pola dipakai sebagai alat mengingat, bukan pengganti pernyataan resmi tiap teorema. Kesalahan umum: memakai pola tanpa memeriksa syarat teorema yang sebenarnya. Keterkaitan: menyatukan Bab 8, Bab 14, dan Bab 15.
+
+</details>
+
+<details>
+<summary>B. Perbandingan Syarat dan Asumsi</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan syarat tiap teorema dan menerapkannya pada contoh. Cakupan: syarat mulusan, orientasi batas, dan sifat daerah; contoh soal yang sahih dan yang tidak. Kedalaman: dituntut penyebutan syarat yang menentukan pada tiap contoh soal. Notasi: penulisan syarat mulusan dan penulisan orientasi yang berlaku pada tiap teorema. Asumsi dan batas: pembahasan menekankan syarat yang paling sering terlanggar. Kesalahan umum: menganggap syarat ketiga teorema persis sama sehingga dapat ditukar. Keterkaitan: menghubungkan bab ini dengan jebakan Bab 20.
+
+</details>
+
+<details>
+<summary>C. Memilih Teorema untuk Suatu Soal</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih teorema berdasar bentuk soal dan tujuan hitungannya. Cakupan: peta bentuk soal berupa integral garis, permukaan, atau volume beserta teorema yang sesuai, dan contoh pemilihan. Kedalaman: dituntut penulisan alasan pemilihan sebelum menghitung pada setiap contoh. Notasi: penulisan bentuk soal dan penulisan teorema pilihan beserta alasan lisan singkat. Asumsi dan batas: keberhasilan pemilihan tetap bergantung pada pemeriksaan syarat. Kesalahan umum: memilih teorema karena tampak paling cepat tanpa memeriksa syaratnya. Keterkaitan: menjadi keterampilan inti bab perbandingan ini.
+
+</details>
+
+<details>
+<summary>D. Contoh Penghitungan dengan Dua Cara</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung satu besaran yang sama melalui dua teorema berbeda untuk saling memeriksa. Cakupan: contoh sirkulasi dan fluks yang dihitung langsung lalu dihitung melalui teorema, dan pemeriksaan kesesuaiannya. Kedalaman: dituntut penyelesaian dua cara pada minimal satu contoh lengkap. Notasi: penulisan hasil cara langsung dan penulisan hasil cara teorema. Asumsi dan batas: contoh dipilih dengan syarat yang dipenuhi kedua cara. Kesalahan umum: membandingkan hasil dua cara pada contoh yang syaratnya tidak sahih. Keterkaitan: menjadi bekal Bab 19 subbab C.
+
+</details>
+
+<details>
+<summary>E. Rangkuman dan Kesalahan Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat merangkum perbandingan ketiga teorema dan menghindari kekeliruan yang sering muncul. Cakupan: rangkuman per teorema, daftar kekeliruan orientasi dan syarat, serta langkah pencegahan. Kedalaman: dituntut penulisan daftar periksa pribadi sebelum mengerjakan soal teorema. Notasi: penulisan nama teorema, syarat, dan orientasinya secara berdampingan. Asumsi dan batas: rangkuman bersifat ringkas dan disempurnakan pada Bab 22. Kesalahan umum: mengabaikan catatan pengecualian daerah berlubang. Keterkaitan: menutup bab dan menyambung ke penerapan medan elektromagnetik.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Medan Elektromagnetik: Pratinjau</strong></summary>
+
+**Fokus:** Menghubungkan operator dan teorema kalkulus vektor dengan gagasan hukum medan listrik dan magnet.
+
+**Capaian:** Pembaca mampu menjelaskan hubungan divergensi dengan hukum Gauss serta curl dengan hukum sirkuit Ampere sebagai pratinjau.
+
+**Batas:** Berbentuk pratinjau konseptual; penurunan penuh persamaan Maxwell dan penyelesaian medan dinamik berada di luar cakupan.
+
+<details>
+<summary>A. Hukum Gauss dan Divergensi Medan Listrik</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan hukum Gauss sebagai pernyataan tentang fluks dan muatan. Cakupan: contoh medan listrik titik, pemeriksaan fluks pada bola berpusat di muatan, serta kaitan bentuk integral dan bentuk divergensinya. Kedalaman: dituntut penyebutan peran bola berjari-jari sembarang dalam pemeriksaannya. Notasi: penulisan medan listrik, penulisan fluksnya, dan penulisan rapat muatannya. Asumsi dan batas: pembahasan memakai konstanta proporsional sederhana tanpa penurunan penuh. Kesalahan umum: menyimpulkan divergensi nol untuk setiap medan titik di luar muatannya tanpa memeriksa titik asalnya. Keterkaitan: menyambung Bab 11 dan Bab 15.
+
+</details>
+
+<details>
+<summary>B. Hukum Ampere, Sirkuit, dan Curl Medan Magnet</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bentuk integral hukum Ampere dan kaitannya dengan curl medan magnet. Cakupan: contoh medan magnet kawat berarus, sirkulasi pada lintasan melingkar, dan bentuk setempat melalui Teorema Stokes. Kedalaman: dituntut pemeriksaan konsistensi antara bentuk integral dan setempatnya. Notasi: penulisan sirkulasi medan magnet dan penulisan rapat arusnya. Asumsi dan batas: pembahasan dibatasi pada keadaan tunak sederhana tanpa pergeseran arus untuk menghindari kekeliruan. Kesalahan umum: menerapkan hukum Ampere bentuk sederhana pada keadaan arus yang tidak tunak. Keterkaitan: menyambung Bab 10 dan Bab 14.
+
+</details>
+
+<details>
+<summary>C. Peran Stokes dan Divergensi pada Bentuk Setempat</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai kedua teorema untuk mengubah hukum integral menjadi bentuk setempat. Cakupan: penalaran penyusutan kurva batas, penyusutan permukaan tertutup, dan pemeriksaan hasil perubahan bentuknya. Kedalaman: dituntut penjelasan mengapa bentuk setempat berlaku karena permukaannya sembarang. Notasi: penulisan lambang bentuk integral dan bentuk setempatnya. Asumsi dan batas: penurunan bersifat penalaran garis besar, bukan pembuktian penuh. Kesalahan umum: melompat dari bentuk integral ke setempat tanpa alasan permukaan sembarang. Keterkaitan: menjadi inti penghubung bab ini.
+
+</details>
+
+<details>
+<summary>D. Divergensi Nol dan Medan Tak Bersumber</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan gagasan medan magnet berdivergensi nol dan medan tak bermuatan. Cakupan: contoh pernyataan divergensi medan magnet nol, tafsiran garis medan yang tertutup, dan pemeriksaan melalui fluks permukaan tertutup. Kedalaman: dituntut penjelasan bahwa garis medan magnet tidak berpangkal pada sumber muatan magnet. Notasi: penulisan syarat divergensi nol dan penulisan fluks permukaan tertutupnya. Asumsi dan batas: pembahasan mendahului perlakuan penuh vektor potensial pada buku lanjut. Kesalahan umum: menyamakan divergensi nol dengan medan yang tidak ada. Keterkaitan: menyambung Bab 11 subbab D dan menyiapkan buku lanjut.
+
+</details>
+
+<details>
+<summary>E. Pratinjau Versi Lengkap dan Pemeriksaan Konsep</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan kerangka persamaan medan lengkap sebagai pratinjau dan memeriksa pemahaman konsepnya. Cakupan: penyebutan empat hubungan besar dalam bentuk ringkas, peran masing-masing operator, dan daftar periksa konsep. Kedalaman: dituntut penyebutan pasangan teorema dan operator pada tiap hubungan secara benar tanpa penurunan. Notasi: penulisan nama operator dan lambang medan yang dipakai. Asumsi dan batas: bab ini berfungsi sebagai jembatan, bukan pengganti buku fisika. Kesalahan umum: menganggap bab ini telah cukup untuk mengerjakan soal elektromagnetik penuh. Keterkaitan: menutup bab dan bersambung ke aplikasi teknik Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Aplikasi Teknik</strong></summary>
+
+**Fokus:** Menerapkan integral garis, permukaan, dan teorema integral pada kerja, aliran, dan fluks bidang keteknikan.
+
+**Capaian:** Pembaca mampu menyusun model sederhana dari situasi teknik, memilih teorema yang tepat, dan menafsirkan hasilnya bersatuan.
+
+**Batas:** Dibatasi pada model sederhana dua dan tiga dimensi; model dinamik penuh, simulasi numerik, dan kekentalan fluida berada di luar cakupan.
+
+<details>
+<summary>A. Kerja, Usaha, dan Energi di Bidang Teknik</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung kerja gaya sepanjang lintasan teknik melalui integral garis. Cakupan: contoh pekerjaan gaya pegas dan gravitasi, pemeriksaan melalui potensial bila memungkinkan, dan penafsiran satuannya. Kedalaman: dituntut pemilihan cara potensial atau integral langsung beserta alasannya. Notasi: penulisan gaya sebagai medan vektor dan penulisan kerja sebagai integral garisnya. Asumsi dan batas: lintasan dianggap diketahui parameternya dan gaya ditinjau hanya bergantung posisi. Kesalahan umum: mengabaikan sudut antara gaya dan arah lintasan pada bagian yang membelok. Keterkaitan: menyambung Bab 5 dan Bab 6.
+
+</details>
+
+<details>
+<summary>B. Aliran Fluida Sederhana: Sumber, Serapan, dan Sirkulasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan sumber, serapan, dan putaran aliran melalui divergensi dan sirkulasi medannya. Cakupan: contoh aliran bidang dengan divergensi nol, contoh aliran dengan sumber, dan pemeriksaan sirkulasi di sekitar pusatnya. Kedalaman: dituntut perhitungan keduanya pada satu medan contoh secara lengkap. Notasi: penulisan medan kecepatan dua komponen, penulisan divergensinya, dan penulisan sirkulasinya. Asumsi dan batas: model dibatasi pada aliran tunak tanpa kekentalan. Kesalahan umum: menyamakan aliran berputar selalu berdivergensi bukan nol. Keterkaitan: menyambung Bab 10 dan Bab 11.
+
+</details>
+
+<details>
+<summary>C. Fluks Panas dan Permukaan Tertutup</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai Teorema Divergensi untuk menaksir fluks pada permukaan tertutup, termasuk pemeriksaan neraca aliran. Cakupan: contoh neraca panas pada balok, penerapan teorema pada permukaan lengkapnya, dan penafsiran hasil keluar atau masuk. Kedalaman: dituntut pemeriksaan bahwa permukaannya tertutup sebelum teorema dipakai. Notasi: penulisan medan fluks panas dan penulisan integral permukaan tertutupnya. Asumsi dan batas: medan fluks dianggap mulus dan tidak ada sumber di luar daerah tinjauan. Kesalahan umum: memakai teorema pada permukaan terbuka atau permukaan berlubang tanpa catatan. Keterkaitan: menyambung Bab 15 dan menjadi bekal contoh kasus Bab 21.
+
+</details>
+
+<details>
+<summary>D. Arus Medan dan Pemilihan Teorema pada Soal Teknik</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih teorema dan cara hitung yang paling sesuai untuk soal-soal teknik sederhana. Cakupan: contoh soal yang lebih mudah lewat Green, Stokes, atau Divergensi, serta pembandingan biaya hitungnya. Kedalaman: dituntut penulisan alasan pemilihan pada setiap contoh soal yang dibahas. Notasi: penulisan bentuk soal, teorema pilihan, dan hasil akhir beserta satuannya. Asumsi dan batas: pemilihan bersifat praktis dan tetap memperhatikan syarat tiap teorema. Kesalahan umum: memilih cara terpendek tanpa memeriksa kelayakan syaratnya. Keterkaitan: menyambung Bab 16 dan menyiapkan strategi Bab 19.
+
+</details>
+
+<details>
+<summary>E. Studi Kasus dan Pemeriksaan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu studi kasus teknik secara utuh dan memeriksa kewajaran hasilnya. Cakupan: penyusunan model, pemilihan teorema, penghitungan, dan pemeriksaan melalui taksiran besaran. Kedalaman: dituntut satu penyelesaian lengkap dari pemodelan sampai pemeriksaan tanda dan satuan. Notasi: penulisan asumsi model, penulisan perhitungan, dan penulisan kesimpulan tekniknya. Asumsi dan batas: kasus dipilih ringkas dan bukan pengganti analisis rekayasa yang menyeluruh. Kesalahan umum: melaporkan angka tanpa menafsirkan arti tekniknya. Keterkaitan: menutup bab dan menuju strategi penyelesaian.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Strategi Kalkulus Vektor</strong></summary>
+
+**Fokus:** Menyusun langkah sistematis memilih representasi, orientasi, dan teorema sebelum menghitung.
+
+**Capaian:** Pembaca mampu membaca soal kalkulus vektor, memilih bentuk kalkulus yang efisien, dan memverifikasi hasilnya secara mandiri.
+
+**Batas:** Dibatasi pada strategi pengerjaan soal, tanpa memperluas materi baru; contoh-contohnya merujuk bab-bab sebelumnya.
+
+<details>
+<summary>A. Membaca Soal: Objek dan Pertanyaan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali objek soal dan jenis besaran yang diminta pada pembacaan pertama. Cakupan: pembacaan objek berupa kurva, permukaan, atau daerah beserta pertanyaan garis, permukaan, atau volume, serta penulisan langkah awal. Kedalaman: dituntut penulisan catatan objek dan besaran pada setiap latihan pembacaan. Notasi: penulisan istilah objek soal dan penulisan istilah besaran yang diminta. Asumsi dan batas: pembacaan menjadi keterampilan pertama sebelum menghitung. Kesalahan umum: mulai menghitung sebelum mengenali bentuk integral yang diminta. Keterkaitan: membuka rangkaian strategi bab ini.
+
+</details>
+
+<details>
+<summary>B. Memilih Representasi: Komponen, Parameter, atau Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih representasi yang paling menyederhanakan perhitungan. Cakupan: pemilihan bentuk komponen, parameter, polar, dan permukaan grafik, serta alasan pemilihannya pada contoh soal. Kedalaman: dituntut penulisan alasan pemilihan sebelum menghitung. Notasi: penulisan alternatif representasi dan penulisan pilihannya. Asumsi dan batas: representasi dipilih sesuai bentuk daerah atau lintasan, bukan berdasarkan selera semata. Kesalahan umum: langsung memakai koordinat polar pada daerah yang lebih mudah ditangani dalam koordinat kartesius. Keterkaitan: menyatukan kebiasaan dari Buku 12 sampai Bab 13.
+
+</details>
+
+<details>
+<summary>C. Memilih Teorema dan Arah Penggunaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih teorema Green, Stokes, atau Divergensi beserta arah pemakaian yang menguntungkan. Cakupan: pemeriksaan bentuk soal, penyusunan peta keputusan sederhana, dan penerapannya pada contoh campuran. Kedalaman: dituntut satu keputusan tertulis per contoh beserta alasan singkatnya. Notasi: penulisan bentuk integral yang diminta dan penulisan teorema yang dipilih. Asumsi dan batas: keputusan selalu disertai pemeriksaan syarat teorema. Kesalahan umum: memilih teorema tanpa memastikan kurva batas atau permukaan penutupnya tersedia. Keterkaitan: menyambung Bab 16 dan Bab 18 subbab D.
+
+</details>
+
+<details>
+<summary>D. Pemeriksaan Hasil: Tanda, Satuan, dan Penaksiran</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil melalui pemeriksaan tanda, satuan, dan penaksiran besaran. Cakupan: daftar pemeriksaan singkat, penerapan pada hasil integral garis dan permukaan, serta catatan pengecualian pola yang sahih. Kedalaman: dituntut pelaksanaan ketiga pemeriksaan pada minimal satu hasil setiap latihan. Notasi: penulisan satuan yang diharapkan, penulisan tanda yang diharapkan, dan penulisan taksiran pembandingnya. Asumsi dan batas: pemeriksaan tersebut bersifat penyaring kekeliruan besar, bukan pengganti hitungan teliti. Kesalahan umum: melewati pemeriksaan tanda karena yakin perhitungannya sudah benar. Keterkaitan: menjadi penutup praktis rangkaian strategi.
+
+</details>
+
+<details>
+<summary>E. Latihan Strategi dan Studi Kasus</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan strategi utuh pada kumpulan soal campuran. Cakupan: soal cerita teknik sederhana, soal hitung campuran tiga teorema, dan pembahasan langkah pemilihannya. Kedalaman: dituntut penyelesaian soal dengan langkah strategi tertulis, bukan sekadar hasil akhir. Notasi: penulisan langkah demi langkah sesuai urutan strategi bab ini. Asumsi dan batas: latihan diarahkan pada pemilihan cara, bukan pada teknik hitung baru. Kesalahan umum: mengerjakan soal tanpa menuliskan alasan pemilihan cara sehingga tidak terbiasa. Keterkaitan: menutup bab dan menyambung ke jebakan yang perlu dihindari.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Jebakan Kalkulus Vektor</strong></summary>
+
+**Fokus:** Mengenali kekeliruan yang sering terjadi pada medan, orientasi, syarat teorema, dan singularitas.
+
+**Capaian:** Pembaca mampu mengenali, menyebutkan penyebab, dan menghindari kekeliruan umum kalkulus vektor.
+
+**Batas:** Dibatasi pada daftar kekeliruan praktis yang pernah muncul pada buku ini; bukan katalog menyeluruh.
+
+<details>
+<summary>A. Orientasi Terbalik, Tanda, dan Arah Normal</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kekeliruan tanda akibat orientasi yang tidak konsisten. Cakupan: contoh penelusuran terbalik pada integral garis, pemilihan normal berlawanan pada fluks, dan langkah pencegahannya. Kedalaman: dituntut penyebutan orientasi secara eksplisit pada setiap latihan pencegahan. Notasi: penulisan orientasi yang diharapkan dan penulisan hasil bertandanya. Asumsi dan batas: kekeliruan ini paling sering muncul pada soal yang tidak menegaskan arahnya. Kesalahan umum: mengubah tanda hasil tanpa menelusuri kembali arah yang dipakai. Keterkaitan: menghimpun pengalaman Bab 5, Bab 7, dan Bab 13.
+
+</details>
+
+<details>
+<summary>B. Memakai Teorema tanpa Memenuhi Syarat</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kelengkapan syarat sebelum memakai teorema integral. Cakupan: contoh permukaan belum tertutup, contoh kurva batas belum sederhana, dan contoh daerah berlubang tanpa penyesuaian. Kedalaman: dituntut penulisan daftar periksa syarat pada setiap pengerjaan teorema. Notasi: penulisan syarat yang diperiksa dan penulisan keputusan kelayakannya. Asumsi dan batas: pemeriksaan syarat ialah langkah wajib, bukan pelengkap opsional. Kesalahan umum: menganggap syarat teorema selalu terpenuhi pada soal yang tampak biasa. Keterkaitan: menyambung Bab 7, Bab 8 subbab E, dan Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>C. Singularitas, Titik Pusat, dan Pembagian Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani medan yang tidak terdefinisi di titik tertentu. Cakupan: contoh medan radial satu per jarak, pemeriksaan titik pusat, dan penggunaan permukaan pengecualian yang tepat. Kedalaman: dituntut pengecualian atau pemotongan yang dinyatakan tegas pada hasilnya. Notasi: penulisan titik singular dan penulisan permukaan kecil pengelilingnya. Asumsi dan batas: bila pengecualian tidak dapat disusun, hasilnya dilaporkan sebagai batasan cakupan. Kesalahan umum: memasukkan titik singular ke dalam daerah integrasi tanpa pemberitahuan. Keterkaitan: menyambung Bab 10 subbab E dan menyiapkan contoh kasus Gauss pada Bab 21.
+
+</details>
+
+<details>
+<summary>D. Menyesatkan Penaksiran Visual</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kesimpulan visual yang menyesatkan tentang medan. Cakupan: contoh medan yang tampak berputar namun bercurl nol, contoh medan yang tampak seragam namun berdivergensi berbeda, serta langkah pemeriksaannya. Kedalaman: dituntut pemberian satu contoh penyangkal dan kesimpulan yang benar. Notasi: penulisan dugaan berdasarkan sketsa dan penulisan hasil perhitungan pemeriksanya. Asumsi dan batas: sketsa tetap berguna untuk memahami pola, tetapi bukan bukti. Kesalahan umum: menyimpulkan besar medan dari panjang panah pada titik yang berbeda. Keterkaitan: menyambung Bab 2 subbab D dan Bab 10 subbab C.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Akhir dan Kebiasaan Baik</summary>
+
+**Brief:** Tujuan: pembaca dapat menutup pengerjaan dengan pemeriksaan akhir dan membentuk kebiasaan pencegahan. Cakupan: daftar periksa lima langkah, contoh penerapan pada soal gabungan, dan penyusunan kebiasaan menulis orientasi serta syarat. Kedalaman: dituntut penyelesaian satu soal lengkap yang menampakkan seluruh langkah pemeriksaan. Notasi: penulisan urutan pemeriksaan dan penulisan hasil akhir yang telah diperiksa. Asumsi dan batas: kebiasaan ini disempurnakan melalui latihan pada Bab 21 dan Bab 22. Kesalahan umum: menganggap pemeriksaan akhir sekadar formalitas. Keterkaitan: menutup bab dan menyambung ke studi kasus terintegrasi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 21: Studi Kasus Terintegrasi</strong></summary>
+
+**Fokus:** Menyelesaikan kasus-kasus pilihan yang menuntut medan, integral, teorema, dan penafsiran sekaligus.
+
+**Capaian:** Pembaca mampu menyelesaikan kasus terintegrasi secara mandiri, memilih alat, dan memeriksa hasil beserta tafsirannya.
+
+**Batas:** Dibatasi pada tiga kasus utama dengan perhitungan yang terjangkau; kasus bertingkat lebih tinggi diserahkan pada buku lanjut.
+
+<details>
+<summary>A. Kasus Kerja dan Potensial pada Kurva</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kasus kerja lengkap dari data medan sampai tafsiran energinya. Cakupan: pemeriksaan kekonservatifan medan, pencarian potensial bila ada, penghitungan kerja lewat dua cara bila memungkinkan, dan pemeriksaan hasilnya. Kedalaman: dituntut penyelesaian lengkap satu kasus beserta tafsiran fisisnya. Notasi: penulisan medan gaya, penulisan kurva, dan penulisan hasil beserta satuannya. Asumsi dan batas: medan kasus dipilih yang memenuhi syarat kedua cara sebagai bahan saling memeriksa. Kesalahan umum: mengabaikan pemeriksaan kekonservatifan lalu memakai potensial yang tidak ada. Keterkaitan: menyatukan Bab 5 dan Bab 6.
+
+</details>
+
+<details>
+<summary>B. Kasus Green dan Perhitungan Luas</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kasus luas dan sirkulasi melalui teorema Green secara menyeluruh. Cakupan: penentuan batas dan orientasinya, pemilihan bentuk Green, penghitungan luas daerah, dan pemeriksaan melalui cara geometri. Kedalaman: dituntut satu kasus lengkap dengan komentar syarat pada pembahasan. Notasi: penulisan batas berorientasi, penulisan integran Green, dan penulisan hasil luasnya. Asumsi dan batas: daerah kasus dipilih sederhana dengan batas yang jelas parameternya. Kesalahan umum: memilih orientasi negatif ketika menghitung luas. Keterkaitan: menyatukan Bab 8 dan Bab 9.
+
+</details>
+
+<details>
+<summary>C. Kasus Stokes dan Fluks Permukaan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu kasus Stokes lengkap dari sirkulasi hingga fluks curl. Cakupan: pemilihan permukaan dengan batas yang sama, penentuan orientasi, penghitungan kedua sisi, dan pemeriksaan kesesuaian hasilnya. Kedalaman: dituntut penyelesaian dua sisi teorema pada satu kasus yang sama. Notasi: penulisan kurva batas, penulisan permukaan, dan penulisan hasil kedua sisinya. Asumsi dan batas: permukaan kasus dipilih mulus tanpa singularitas agar syaratnya lulus. Kesalahan umum: memilih batas dan normal yang tidak konsisten sehingga kedua sisi tidak sama. Keterkaitan: menyatukan Bab 13 dan Bab 14.
+
+</details>
+
+<details>
+<summary>D. Kasus Divergensi dan Pengecualian Singularitas</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kasus fluks medan radial dengan titik singular. Cakupan: penghitungan fluks langsung pada bola, penerapan teorema pada daerah berpengecualian, dan pemeriksaan hasil yang bergantung pada besar muatan sumbernya. Kedalaman: dituntut penjelasan mengapa hasil fluksnya tidak bergantung jari-jari permukaannya. Notasi: penulisan medan sumber, penulisan permukaan pengelilingnya, dan penulisan hasil fluksnya. Asumsi dan batas: kasus ini menjadi contoh baku penerapan pengecualian singularitas. Kesalahan umum: menerapkan teorema pada bola yang memuat titik singular tanpa pengecualian. Keterkaitan: menyatukan Bab 15 dan Bab 17 serta menjadi puncak rangkaian kasus.
+
+</details>
+
+<details>
+<summary>E. Menyusun Laporan Penyelesaian Kasus</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan laporan penyelesaian kasus yang memuat model, langkah, pemeriksaan, dan tafsiran. Cakupan: format laporan singkat, contoh bagian pemeriksaan, dan contoh penafsiran hasil bersatuan. Kedalaman: dituntut penyusunan laporan untuk satu kasus pilihan dari subbab A sampai D. Notasi: penulisan judul bagian laporan dan penulisan hasil beserta tafsirannya. Asumsi dan batas: laporan ditulis ringkas tetapi tetap dapat diperiksa ulang oleh orang lain. Kesalahan umum: menuliskan hasil tanpa menyertakan pemeriksaan dan tafsirannya. Keterkaitan: menutup rangkaian kasus dan menyambung ke sintesis akhir.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 22: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh buku ke dalam satu kerangka dan memetakan kelanjutannya.
+
+**Capaian:** Pembaca mampu merangkum keterkaitan seluruh konsep kalkulus vektor, menyebutkan lanjutan studinya, dan memilih tahap belajar berikutnya.
+
+**Batas:** Berfungsi sebagai sintesis penutup; tidak memperkenalkan teknik hitung baru, latihan barunya bersifat merangkum dan memproyeksikan.
+
+<details>
+<summary>A. Peta Konsep Akhir: Medan, Operator, dan Tiga Teorema</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar peta hubungan medan, operator, dan ketiga teorema. Cakupan: kerangka medan skalar serta vektor, operator gradien, curl, dan divergensi, serta tiga teorema beserta objeknya. Kedalaman: dituntut penyusunan peta tersebut tanpa membuka catatan sebagai ujian pemahaman. Notasi: penulisan lambang operator dan penulisan objek integral yang bersesuaian. Asumsi dan batas: peta bersifat rangkuman tingkat buku; rincian tiap topik tetap di babnya. Kesalahan umum: menyusun peta hanya berupa daftar bab tanpa menunjukkan hubungannya. Keterkaitan: menyatukan seluruh buku dari Bab 1 sampai Bab 21.
+
+</details>
+
+<details>
+<summary>B. Keterampilan Inti dan Uji Kemandirian</summary>
+
+**Brief:** Tujuan: pembaca dapat mengukur kemandiriannya melalui daftar keterampilan inti. Cakupan: daftar keterampilan berupa menghitung kerja, fluks, sirkulasi, luas Green, serta memilih teorema, dan cara mengujinya. Kedalaman: dituntut penilaian diri jujur beserta rencana perbaikan pada butir yang lemah. Notasi: penulisan nama keterampilan dan penulisan bukti penguasaannya. Asumsi dan batas: uji kemandirian memakai soal mandiri tanpa pembahasan terlebih dahulu. Kesalahan umum: menyatakan sudah menguasai tanpa pernah mengerjakan soalnya secara mandiri. Keterkaitan: menyambung kriteria kemandirian Bab 1 subbab E.
+
+</details>
+
+<details>
+<summary>C. Menuju Buku Lanjut: Analisis Vektor dan Fisika Matematika</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan arah kelanjutan studi setelah buku ini. Cakupan: topik lanjutan berupa teorema divergensi lanjutan, potensial vektor, koordinat umum, dan penerapan pada elektromagnetik serta fisika matematika. Kedalaman: dituntut penyebutan alasan tiap topik lanjutan membutuhkan bekal dari bab tertentu buku ini. Notasi: penulisan nama topik lanjutan dan penulisan bekal prasyaratnya. Asumsi dan batas: bab ini tidak mengajarkan topik lanjutan tersebut, hanya memetakannya. Kesalahan umum: menganggap bekal buku ini sudah cukup untuk semua pembahasan lanjut. Keterkaitan: menyambung Bab 17 dan menyiapkan bacaan berikutnya.
+
+</details>
+
+<details>
+<summary>D. Proyeksi Terapan dan Riset Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun satu proyek kecil yang memakai kalkulus vektor. Cakupan: contoh proyek berupa kajian aliran sederhana, neraca energi, atau medan listrik statik, beserta langkah dan keluarannya. Kedalaman: dituntut pemilihan satu proyek beserta rencana bab yang akan dipakai sebagai alat bantunya. Notasi: penulisan judul proyek, penulisan data, dan penulisan keluaran yang diharapkan. Asumsi dan batas: proyek bertaraf pengantar dan tidak menuntut perangkat lunak atau data laboratorium. Kesalahan umum: memilih proyek yang jauh melampaui bekal buku ini tanpa menyesuaikan cakupannya. Keterkaitan: menyambung aplikasi Bab 18 dan kasus Bab 21.
+
+</details>
+
+<details>
+<summary>E. Penutup dan Langkah Setelah Buku Ini</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan langkah belajar berikutnya dengan beralasan. Cakupan: pengulangan bagian yang lemah, latihan berjenjang, dan pilihan antara buku lanjutan analisis vektor atau fisika matematika. Kedalaman: dituntut penulisan rencana pribadi yang dapat ditindaklanjuti. Notasi: penulisan daftar langkah dan penulisan tolok ukur keberhasilannya. Asumsi dan batas: bagian ini menutup seri kalkulus inti dan membuka seri lanjutan yang lebih khusus. Kesalahan umum: berhenti pada pembacaan tanpa mengerjakan ulang latihan penting. Keterkaitan: menutup buku dan merekam proyeksi bagi pemilihan studi lanjutan pembaca.
 
 </details>
 
@@ -9379,7 +10153,7 @@
 
 **Fokus:** Menggunakan gradien dan pengali Lagrange untuk ekstrem serta menyusun integral ganda/tiga pada wilayah yang tepat.
 
-**Prasyarat:** Buku 13 untuk diferensiasi parsial serta Buku 6 untuk integral tentu satu variabel.
+**Prasyarat:** Buku 11 untuk diferensiasi parsial serta Buku 6 untuk integral tentu satu variabel.
 
 <details>
 <summary><strong>Bab 1: Gradien dan turunan arah</strong></summary>
@@ -9628,7 +10402,7 @@
 
 **Fokus:** Mengintegralkan medan skalar/vektor pada kurva dan permukaan serta menerapkan teorema Green, Stokes, dan Divergensi dengan orientasi yang benar.
 
-**Prasyarat:** Buku 12 untuk vektor dan kurva ruang, Buku 13 untuk turunan parsial, serta Buku 14 untuk integral lipat dan Jacobian.
+**Prasyarat:** Buku 13 untuk vektor dan kurva ruang, Buku 11 untuk turunan parsial, serta Buku 12 untuk integral lipat dan Jacobian.
 
 <details>
 <summary><strong>Bab 1: Medan vektor, divergensi, dan curl</strong></summary>
