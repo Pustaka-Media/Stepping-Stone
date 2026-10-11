@@ -3,19 +3,19 @@
 Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis pada tahap berikutnya sesuai standar blueprint proyek.
 
 <details>
-<summary>BUKU 01 — Fondasi Aritmatika: Bilangan, Operasi, dan Sifat Dasar</summary>
+<summary>BUKU 01 — Memahami Dasar Aritmatika: Dari Bilangan hingga Operasi Hitung</summary>
 </details>
 
 <details>
-<summary>BUKU 02 — Sistem Bilangan dan Representasi Nilai Tempat</summary>
+<summary>BUKU 02 — Memahami Nilai Setiap Digit: Panduan Sistem Bilangan dan Nilai Tempat</summary>
 </details>
 
 <details>
-<summary>BUKU 03 — Operasi Hitung Bilangan Bulat dan Aturan Prioritas Operasi</summary>
+<summary>BUKU 03 — Menghitung Bilangan Bulat dengan Tepat: Operasi dan Urutan Pengerjaannya</summary>
 </details>
 
 <details>
-<summary>BUKU 04 — Pecahan: Representasi, Kesetaraan, dan Operasi Aritmetika</summary>
+<summary>BUKU 04 — Memahami Pecahan: Konsep, Pecahan Senilai, dan Operasi Hitung</summary>
 </details>
 
 <details>
@@ -23,35 +23,35 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 06 — Persen, Perbandingan, dan Proporsi dalam Perhitungan</summary>
+<summary>BUKU 06 — Persentase, Rasio, dan Proporsi: Konsep serta Metode Perhitungan</summary>
 </details>
 
 <details>
-<summary>BUKU 07 — Rasio, Skala, dan Laju Satuan untuk Pemecahan Masalah</summary>
+<summary>BUKU 07 — Rasio, Skala, dan Laju Satuan: Konsep dan Penerapan</summary>
 </details>
 
 <details>
-<summary>BUKU 08 — Kelipatan, Faktor, dan Keterbagian Bilangan</summary>
+<summary>BUKU 08 — Faktor, Kelipatan, dan Keterbagian: Konsep Dasar Bilangan</summary>
 </details>
 
 <details>
-<summary>BUKU 09 — Faktor Persekutuan Terbesar dan Kelipatan Persekutuan Terkecil</summary>
+<summary>BUKU 09 — FPB dan KPK: Konsep, Metode, dan Penerapan</summary>
 </details>
 
 <details>
-<summary>BUKU 10 — Bilangan Prima dan Faktorisasi Prima: Metode dan Penerapan Dasar</summary>
+<summary>BUKU 10 — Bilangan Prima dan Faktorisasi Prima: Konsep serta Teknik Penguraian</summary>
 </details>
 
 <details>
-<summary>BUKU 11 — Pangkat, Akar, dan Notasi Ilmiah dalam Aritmatika</summary>
+<summary>BUKU 11 — Pangkat, Akar, dan Notasi Ilmiah: Konsep serta Operasi Dasar</summary>
 </details>
 
 <details>
-<summary>BUKU 12 — Bilangan Negatif dan Nilai Mutlak dalam Perhitungan</summary>
+<summary>BUKU 12 — Memahami Tanda Minus: Bilangan Negatif, Operasi, dan Nilai Mutlak</summary>
 </details>
 
 <details>
-<summary>BUKU 13 — Estimasi Numerik, Pembulatan, dan Pemeriksaan Kewajaran Hasil</summary>
+<summary>BUKU 13 — Apakah Hasil Hitung Ini Masuk Akal? Strategi Estimasi dan Pembulatan</summary>
 </details>
 
 <details>
@@ -59,15 +59,15 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 15 — Algoritma Perhitungan Tertulis: Penjumlahan, Pengurangan, Perkalian, dan Pembagian</summary>
+<summary>BUKU 15 — Teknik Hitung Tertulis: Penjumlahan, Pengurangan, Perkalian, dan Pembagian</summary>
 </details>
 
 <details>
-<summary>BUKU 16 — Pola Bilangan Aritmetis dan Generalisasi Pola Hitung</summary>
+<summary>BUKU 16 — Mengenali Pola Bilangan dan Menentukan Aturan Perhitungannya</summary>
 </details>
 
 <details>
-<summary>BUKU 17 — Pembagian Bersisa, Kongruensi Dasar, dan Siklus Bilangan</summary>
+<summary>BUKU 17 — Mengapa Sisa Pembagian Membentuk Pola? Pengantar Aritmatika Modular</summary>
 </details>
 
 <details>
@@ -75,7 +75,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 19 — Satuan Ukur dan Konversi dalam Aritmatika Praktis</summary>
+<summary>BUKU 19 — Menghitung Besaran dengan Benar: Panduan Satuan Ukur dan Konversi</summary>
 </details>
 
 <details>
@@ -83,65 +83,65 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 21 — Bunga Sederhana dan Perhitungan Keuangan Sehari-hari</summary>
+<summary>BUKU 21 — Bunga Sederhana: Rumus, Perhitungan, dan Penerapan Keuangan</summary>
 </details>
 
 <details>
-<summary>BUKU 22 — Aritmatika Perdagangan: Untung, Rugi, dan Harga Pokok</summary>
+<summary>BUKU 22 — Perhitungan Perdagangan: Harga Pokok, Harga Jual, Untung, dan Rugi</summary>
 </details>
 
 <details>
-<summary>BUKU 23 — Campuran, Konsentrasi, dan Perbandingan Kuantitas</summary>
+<summary>BUKU 23 — Perhitungan Campuran dan Konsentrasi: Rasio serta Perbandingan Kuantitas</summary>
 </details>
 
 <details>
-<summary>BUKU 24 — Aritmatika Terapan untuk Resep, Persediaan, dan Pembagian Sumber Daya</summary>
+<summary>BUKU 24 — Aritmatika Terapan: Perhitungan Resep, Persediaan, dan Alokasi Sumber Daya</summary>
 </details>
 
 <details>
-<summary>BUKU 25 — Aritmatika dalam Data: Total, Selisih, Rata-rata, dan Ringkasan Numerik</summary>
+<summary>BUKU 25 — Merangkum Data dengan Perhitungan Dasar: Total, Selisih, dan Rata-rata</summary>
 </details>
 
 <details>
-<summary>BUKU 26 — Kesalahan Hitung, Validasi Hasil, dan Strategi Koreksi</summary>
+<summary>BUKU 26 — Memeriksa dan Memperbaiki Perhitungan: Strategi Menghindari Kesalahan</summary>
 </details>
 
 <details>
-<summary>BUKU 27 — Aritmatika untuk Pemecahan Masalah Bertahap dan Soal Cerita</summary>
+<summary>BUKU 27 — Dari Cerita ke Perhitungan: Strategi Menyelesaikan Soal Aritmatika</summary>
 </details>
 
 <details>
-<summary>BUKU 28 — Aritmatika Lanjutan: Identitas Hitung dan Transformasi Ekspresi Numerik</summary>
+<summary>BUKU 28 — Menemukan Cara Hitung yang Lebih Efisien melalui Sifat Aritmetika</summary>
 </details>
 
 <details>
-<summary>BUKU 29 — Algoritma Aritmetika dan Efisiensi Perhitungan</summary>
+<summary>BUKU 29 — Memilih Metode Hitung yang Efisien: Prinsip Algoritma Aritmetika</summary>
 </details>
 
 <details>
-<summary>BUKU 30 — Aritmatika Komputasional: Representasi Angka dan Operasi Digital</summary>
+<summary>BUKU 30 — Bagaimana Komputer Menghitung? Memahami Representasi Angka dan Operasi Digital</summary>
 </details>
 
 <details>
-<summary>BUKU 31 — Aritmatika Bilangan Rasional: Struktur, Kerapatan, dan Perhitungan</summary>
+<summary>BUKU 31 — Bilangan Rasional: Operasi, Sifat, dan Kerapatan pada Garis Bilangan</summary>
 </details>
 
 <details>
-<summary>BUKU 32 — Aritmatika Bilangan Riil: Interval, Aproksimasi, dan Batas Ketelitian</summary>
+<summary>BUKU 32 — Bilangan Riil: Interval, Aproksimasi, dan Ketelitian Representasi</summary>
 </details>
 
 <details>
-<summary>BUKU 33 — Aritmatika Modular untuk Siklus, Pola, dan Pemeriksaan Perhitungan</summary>
+<summary>BUKU 33 — Mengapa Pola Bilangan Berulang? Memahami Aritmatika Modular</summary>
 </details>
 
 <details>
-<summary>BUKU 34 — Aritmatika Kombinatorial: Menghitung Kemungkinan dan Susunan Dasar</summary>
+<summary>BUKU 34 — Teknik Pencacahan Dasar: Menghitung Banyaknya Pilihan dan Susunan</summary>
 </details>
 
 <details>
-<summary>BUKU 35 — Strategi Pembelajaran dan Pengajaran Aritmatika Berbasis Pemahaman Konsep</summary>
+<summary>BUKU 35 — Membantu Siswa Memahami Aritmatika: Panduan Strategi Mengajar Konseptual</summary>
 </details>
 
 <details>
-<summary>BUKU 36 — Laboratorium Aritmatika: Studi Kasus, Model Numerik, dan Proyek Pemecahan Masalah</summary>
+<summary>BUKU 36 — Menerapkan Aritmatika pada Masalah Nyata: Model, Studi Kasus, dan Proyek</summary>
 </details>
