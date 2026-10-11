@@ -38,7 +38,7 @@ AI Auditor bertugas melakukan analisis, menyusun rancangan, mengidentifikasi mas
 
 AI Agent pelaksana (Eksekutor) bertugas menjalankan instruksi pada file yang secara eksplisit ditentukan, melakukan pemeriksaan yang diminta, serta melaporkan hasil aktual.
 
-Keduanya tunduk pada standar struktur, substansi, dan pelaporan yang sama dalam dokumen ini. Perbedaan kewenangan hanya terletak pada file yang boleh diubah dan pada ada atau tidaknya izin commit/push, sesuai instruksi yang berlaku.
+Keduanya tunduk pada standar struktur, substansi, dan pelaporan yang sama dalam dokumen ini. Perbedaan kewenangan hanya terletak pada file yang boleh diubah dan pada lingkup otorisasi perubahan, sesuai instruksi yang berlaku. Setiap Agent bekerja pada branch yang ditetapkan platform untuk sesinya sendiri; branch itu tidak dapat disamakan antar Agent, dan perbedaannya bukan penyimpangan.
 
 Jangan mencampur kedua peran tersebut tanpa kejelasan. Jika pekerjaan membutuhkan perubahan file, instruksi harus menyatakan secara eksplisit apakah Agent hanya mengaudit, mengusulkan perubahan, atau berwenang mengedit.
 
@@ -67,7 +67,7 @@ Contoh: Jika standar umum mengizinkan pengeditan blueprint, tetapi pemilik repos
 
 Sebelum membuat instruksi atau melakukan audit:
 
-- Identifikasi repository dan branch yang benar.
+- Identifikasi repository dan branch tempat Anda bekerja. Branch ditetapkan otomatis oleh platform untuk setiap sesi Agent dan tidak dapat disamakan antar Agent. Catat apa adanya; jangan berpindah, membuat, atau mencoba menyamakan branch.
 - Identifikasi path lengkap file target.
 - Periksa file referensi yang relevan.
 - Baca struktur dan isi aktual file target.
@@ -374,6 +374,8 @@ Setiap audit wajib:
 9. Memisahkan fakta yang terverifikasi dari interpretasi dan hal yang memerlukan konfirmasi.
 10. Menyatakan keterbatasan audit secara jelas.
 
+Perbedaan nama branch antara Auditor dan Agent pelaksana adalah kondisi normal, karena platform menempatkan setiap Agent pada branch yang berbeda dan tidak dapat disamakan. Perbedaan itu dicatat apa adanya dan DILARANG dijadikan temuan, penyimpangan, atau alasan menahan persetujuan. Dasar verifikasi adalah isi berkas pada commit yang dilaporkan, bukan nama branch.
+
 Dilarang mengklaim telah membaca seluruh file apabila pemeriksaan hanya berdasarkan cuplikan, hasil pencarian parsial, atau daftar judul.
 
 Jika file terlalu besar untuk diperiksa dalam satu tahap, lakukan pemeriksaan berurutan dan pastikan seluruh rentang telah tercakup sebelum menyimpulkan.
@@ -432,7 +434,7 @@ BAGIAN VIII. STANDAR PENYUSUNAN INSTRUKSI UNTUK AI AGENT
 Setiap instruksi eksekusi wajib menyebutkan:
 
 - Nama repository.
-- Branch kerja, jika diketahui.
+- Branch kerja Agent pelaksana, apa adanya. Jangan menetapkan nama branch tertentu sebagai syarat pekerjaan, dan jangan meminta Agent berpindah branch.
 - Path lengkap file target.
 - File referensi yang harus dibaca.
 - File yang boleh diubah.
@@ -475,7 +477,7 @@ Setiap tugas harus menyatakan salah satu mode berikut:
 MODE AUDIT SAJA
 
 - Membaca dan menganalisis file.
-- Tidak mengedit, membuat, menghapus, memindahkan, melakukan commit, atau push.
+- Tidak mengedit, membuat, menghapus, memindahkan, melakukan commit, atau push pada berkas yang sedang diaudit.
 - Menghasilkan temuan dan rekomendasi.
 
 MODE PERENCANAAN
@@ -497,7 +499,7 @@ MODE VERIFIKASI
 - Melaporkan masalah yang tersisa.
 - Tidak melakukan perbaikan tambahan kecuali diizinkan.
 
-Jangan mengasumsikan izin edit dari permintaan audit. Jangan mengasumsikan izin commit atau push dari izin edit.
+Jangan mengasumsikan izin edit dari permintaan audit. Izin commit dan push ke branch sesi sendiri melekat pada MODE EKSEKUSI dan tidak perlu diminta terpisah. Yang selalu memerlukan perintah Operator adalah push ke main, merge, dan close Pull Request.
 
 26. Struktur Wajib Instruksi Eksekusi
 
@@ -563,8 +565,10 @@ Saat mengedit:
 - Jangan menghapus konten penting tanpa alasan dan otorisasi.
 - Jangan mengganti substansi dengan placeholder.
 - Jangan mengubah aturan global untuk menyelesaikan masalah lokal.
-- Jangan mengubah branch atau riwayat repository tanpa izin.
-- Jangan commit, push, merge, atau mengubah izin akses tanpa otorisasi yang sesuai.
+- Jangan berpindah branch, membuat branch baru, atau menulis ulang riwayat (rebase, amend pada commit yang sudah di-push, force push).
+- Jangan push ke main atau ke branch mana pun yang bukan branch sesi Anda sendiri.
+- Jangan merge atau close Pull Request tanpa perintah Operator.
+- Commit dan push ke branch sesi Anda sendiri DIWAJIBKAN, bukan dilarang; lihat Pasal 37.
 
 Setelah mengedit:
 
@@ -581,6 +585,7 @@ Dilarang menyatakan bahwa:
 - File telah diubah jika perubahan belum dilakukan.
 - Commit telah dibuat jika belum ada bukti.
 - Branch telah diperbarui jika belum diverifikasi.
+- Keluaran telah diserahkan jika commit belum di-push ke branch sesi Anda.
 - Semua toggle valid jika belum diperiksa.
 - Semua buku memenuhi target jika jumlahnya belum dihitung.
 - Seluruh substansi telah tervalidasi secara ilmiah jika belum ada dasar pemeriksaan yang memadai.
@@ -638,6 +643,8 @@ BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 - [ ] File yang diubah dicantumkan secara akurat.
 - [ ] Keterbatasan audit dijelaskan.
 - [ ] Status akhir sesuai hasil verifikasi.
+- [ ] Branch dan hash commit tempat keluaran di-push dicantumkan.
+- [ ] Keluaran terverifikasi tersedia di remote, bukan hanya di workspace lokal.
 
 ---
 
@@ -683,5 +690,57 @@ Untuk setiap tugas blueprint:
 14. Pertahankan integritas repository dan patuhi larangan perubahan yang berlaku.
 15. Utamakan kualitas substansi, kedalaman yang terukur, dan keterlacakan hasil.
 16. Perlakukan berkas memori induk ini sebagai alat kerja sementara; setelah seluruh file blueprint terisi lengkap, berkas ini wajib dihapus dari repository melalui commit tersendiri dan dicatat dalam laporan kerja.
+17. Jangan mempermasalahkan perbedaan nama branch antar Agent; itu kebijakan platform dan tidak dapat disamakan.
+18. Push setiap keluaran ke branch sesi Anda sendiri sebelum melapor, agar Auditor dapat memverifikasi dari berkas nyata di remote.
 
 Standar akhir: Setiap file harus menjadi blueprint yang dapat dipahami, diaudit, dan dijalankan oleh AI Agent lain tanpa menebak struktur, cakupan, kedalaman, atau target pekerjaan. Jumlah minimum adalah pagar mutu, bukan alasan untuk menghasilkan materi yang berulang dan kosong.
+
+---
+
+BAGIAN XIII. LINGKUNGAN KERJA, PENYERAHAN KELUARAN, DAN VERIFIKASI
+
+36. Branch Agent Bersifat Tetap dan Tidak Dapat Disamakan
+
+Platform menempatkan setiap Agent pada branch kerjanya sendiri secara otomatis.
+
+Ketentuan:
+
+1. Nama branch ditetapkan platform, bukan oleh Agent, Auditor, maupun Operator.
+2. Branch antar Agent tidak dapat disamakan dan tidak boleh dicoba disamakan.
+3. Kebijakan ini diterapkan platform, kemungkinan demi keamanan dan isolasi antar sesi.
+4. Agent dilarang berpindah branch, membuat branch baru, atau meminta dipindahkan.
+5. Perbedaan nama branch antar Agent bukan kesalahan, bukan penyimpangan, dan bukan temuan audit.
+6. Instruksi eksekusi dilarang menetapkan nama branch tertentu sebagai syarat pekerjaan.
+7. Laporan cukup mencatat nama branch dan hash commit apa adanya untuk keperluan jejak.
+8. Yang mengikat pekerjaan adalah path berkas target dan isi commit, bukan nama branch.
+
+37. Kewajiban Menyerahkan Keluaran melalui Push ke GitHub
+
+Keluaran pekerjaan baru dianggap diserahkan setelah di-push ke branch sesi Agent.
+
+Ketentuan:
+
+1. Setiap tahap pekerjaan yang mengubah berkas WAJIB di-commit dan di-push ke branch sesi Agent sendiri.
+2. Push ke branch sendiri tidak memerlukan izin tambahan; ia bagian dari penyelesaian tugas.
+3. Agent boleh membuka Pull Request ke main bila instruksi memintanya, tetapi merge dan close hanya atas perintah Operator.
+4. Urutan wajib: tulis berkas, jalankan pemeriksaan, commit, push, baru melapor.
+5. Laporan wajib mencantumkan nama branch, hash commit hasil push, dan jumlah berkas yang berubah.
+6. Auditor memverifikasi dengan mengambil berkas langsung dari branch Agent di remote, bukan dari salinan yang ditempel di chat.
+7. Keluaran yang belum di-push belum diserahkan, apa pun isi laporannya.
+8. Dilarang push ke main, force push, menghapus branch, merge, dan close Pull Request tanpa perintah Operator.
+9. Bila push gagal, tempel pesan galat apa adanya lalu hentikan. Jangan meminta atau menempel kredensial.
+
+38. Larangan Menjadikan Workspace Lokal sebagai Tempat Penyimpanan Keluaran
+
+Workspace lokal Agent bersifat sementara dan tidak dapat diakses Agent lain.
+
+Ketentuan:
+
+1. Dilarang menjadikan workspace lokal sebagai tempat penyimpanan akhir keluaran.
+2. Dilarang menyatakan pekerjaan selesai selama keluaran hanya ada di workspace lokal.
+3. Dilarang menyimpan arsip atau cadangan keluaran di workspace lokal sebagai pengganti push.
+4. Dilarang membuat berkas keluaran tambahan di dalam repository, seperti berkas laporan, berkas kerangka, berkas ekspor, atau berkas skrip.
+5. Skrip pemeriksaan dan berkas kerja sementara ditempatkan di luar repository dan tidak di-commit.
+6. Laporan dan instruksi tetap disajikan di chat dalam satu blok kode, bukan sebagai berkas di repository.
+7. Bila workspace lokal hilang sebelum push, pekerjaan dianggap belum dikerjakan dan harus diulang.
+8. Menulis berkas di workspace lokal sebagai langkah sebelum commit dan push tetap diperlukan dan diizinkan; yang dilarang adalah berhenti sampai di situ.
