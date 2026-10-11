@@ -1905,7 +1905,7 @@
 
 **Capaian:** Pembaca mampu memakai definisi, identitas, grafik, turunan, dan invers hiperbolik beserta bentuk logaritmanya.
 
-**Batas:** Definisi, identitas, grafik, dan turunan; antiturunan hiperbolik ada di Buku 6 Bab 3, sedangkan substitusi hiperbolik sebagai teknik integrasi di Buku 7.
+**Batas:** Definisi, identitas, grafik, dan turunan; antiturunan hiperbolik ada di Buku 6 Bab 7, sedangkan substitusi hiperbolik sebagai teknik integrasi di Buku 7.
 
 <details>
 <summary>A. Definisi sinh, cosh, dan tanh dari Fungsi Eksponen</summary>
@@ -2818,10 +2818,16 @@
 
 **Fokus:** Menghubungkan antiturunan, jumlah Riemann, integral tentu, dan perubahan bersih melalui Teorema Dasar Kalkulus.
 
-**Prasyarat:** Buku 2 untuk limit dan Buku 4 untuk diferensiasi, terutama turunan dasar.
+**Batas:** Berfokus pada antiturunan, jumlah Riemann, integral tentu, Teorema Dasar Kalkulus, serta penerapan akumulasi dasar termasuk tekanan hidrostatis dan momen inersia pada bentuk sederhana. Teknik integrasi lanjutan ada di Buku 7, aplikasi geometri integral di Buku 8, dan pembuktian formal Teorema Dasar Kalkulus di Buku 18 Bab 4.
 
 <details>
 <summary><strong>Bab 1: Antiturunan dan keluarga fungsi</strong></summary>
+
+**Fokus:** Memahami antiturunan sebagai kebalikan turunan beserta keluarga fungsi yang dihasilkannya.
+
+**Capaian:** Pembaca mampu menentukan antiturunan fungsi elementer, memakai konstanta integrasi, dan memeriksa hasilnya melalui turunan kembali.
+
+**Batas:** Terbatas pada antiturunan fungsi elementer; teknik substitusi dan integrasi parsial dibahas di Buku 7.
 
 <details>
 <summary>A. Antiturunan sebagai Fungsi dengan Turunan Tertentu</summary>
@@ -2863,6 +2869,12 @@
 <details>
 <summary><strong>Bab 2: Notasi integral tak tentu</strong></summary>
 
+**Fokus:** Memahami notasi integral tak tentu beserta makna dan aturannya.
+
+**Capaian:** Pembaca mampu membaca dan menuliskan integral tak tentu, memakai sifat kelinearan, serta menghubungkan notasi diferensial dengan proses antiturunan.
+
+**Batas:** Hanya notasi dan aturan dasar integral tak tentu; penyelesaian lanjutan ada di Buku 7.
+
 <details>
 <summary>A. Simbol Integral, Integran, Variabel, dan Konstanta C</summary>
 
@@ -2902,6 +2914,12 @@
 
 <details>
 <summary><strong>Bab 3: Jumlah Riemann dan luas bertanda</strong></summary>
+
+**Fokus:** Membangun integral tentu sebagai limit jumlah Riemann dan menghubungkannya dengan luas bertanda.
+
+**Capaian:** Pembaca mampu menyusun jumlah Riemann, menghitung jumlah Riemann sederhana, dan menafsirkan tanda hasilnya sebagai luas bertanda.
+
+**Batas:** Fungsi kontinu pada interval tertutup dengan partisi beraturan; definisi limit jumlah yang rigor ada di Buku 18 Bab 4.
 
 <details>
 <summary>A. Partisi, Lebar Subinterval, dan Titik Sampel</summary>
@@ -2943,6 +2961,12 @@
 <details>
 <summary><strong>Bab 4: Integral tentu dan sifat-sifatnya</strong></summary>
 
+**Fokus:** Menetapkan integral tentu beserta sifat-sifat aljabarnya.
+
+**Capaian:** Pembaca mampu memakai sifat kelinearan, penjumlahan interval, dan perbandingan untuk menghitung serta menaksir integral tentu.
+
+**Batas:** Sifat dasar pada fungsi kontinu; integral tak wajar dan kekonvergenan lanjutan ada di Buku 7 Bab 9.
+
 <details>
 <summary>A. Notasi Integral Tentu dan Batas Berorientasi</summary>
 
@@ -2982,6 +3006,12 @@
 
 <details>
 <summary><strong>Bab 5: Teorema Dasar Kalkulus bagian I dan II</strong></summary>
+
+**Fokus:** Menghubungkan integral tentu dengan antiturunan melalui Teorema Dasar Kalkulus bagian I dan II.
+
+**Capaian:** Pembaca mampu menyatakan hubungan antara turunan fungsi akumulasi dan integran, memakai antiturunan untuk mengevaluasi integral tentu, serta menerapkan aturan rantai pada batas bervariabel.
+
+**Batas:** Fungsi kontinu dengan antiturunan elementer; bukti formal berbasis teorema nilai rata-rata dan definisi limit ada di Buku 18 Bab 4.
 
 <details>
 <summary>A. Fungsi Akumulasi dan Bagian Pertama Teorema Dasar</summary>
@@ -3023,6 +3053,12 @@
 <details>
 <summary><strong>Bab 6: Evaluasi integral tentu dan interpretasi</strong></summary>
 
+**Fokus:** Mengevaluasi integral tentu dan menafsirkan hasilnya pada konteks terapan.
+
+**Capaian:** Pembaca mampu menghitung integral tentu secara langsung, memakai sifat simetri, dan menafsirkan hasilnya sebagai akumulasi besaran.
+
+**Batas:** Fungsi elementer dengan antiturunan langsung; teknik integrasi lanjutan dan integral tak wajar ada di Buku 7.
+
 <details>
 <summary>A. Evaluasi Integral Polinomial dan Fungsi Dasar</summary>
 
@@ -3060,6 +3096,281 @@
 
 </details>
 
+<details>
+<summary><strong>Bab 7: Antiturunan Lanjutan: Fungsi Eksponen, Logaritma, dan Hiperbolik</strong></summary>
+
+**Fokus:** Memperluas daftar antiturunan ke fungsi eksponen, logaritma, dan hiperbolik.
+
+**Capaian:** Pembaca mampu menentukan antiturunan fungsi eksponen, logaritma, dan hiperbolik beserta bentuk inversnya serta memverifikasi hasil melalui turunan kembali.
+
+**Batas:** Antiturunan dalam bentuk tertutup fungsi elementer; teknik pengintegralan yang memerlukan manipulasi lanjutan ada di Buku 7.
+
+<details>
+<summary>A. Antiturunan Fungsi Eksponen dan Bentuk Umumnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan antiturunan fungsi eksponen berbagai basis. Cakupan: antiturunan e^x, antiturunan a^x beserta faktor pembagi ln a, pemeriksaan melalui turunan kembali, dan penanganan konstanta pengali di dalam eksponen. Kedalaman: setiap hasil diperiksa dengan menurunkannya kembali sehingga kebiasaan verifikasi terbentuk. Notasi: penulisan integral e^x dan a^x beserta faktor pembagi logaritma natural basis. Asumsi dan batas: basis positif dan tidak sama dengan satu; teknik substitusi bertingkat ada di Buku 7. Kesalahan umum: melupakan faktor pembagi pada basis selain e, dan menuliskan hasil tanpa konstanta integrasi. Keterkaitan: melanjutkan Bab 1 dan menyiapkan antiturunan bentuk logaritma pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Antiturunan Bentuk Satu per x dan Fungsi Logaritma</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan antiturunan bentuk satu per x beserta bentuk rasional sederhana yang berkaitan. Cakupan: antiturunan satu per x sebagai logaritma nilai mutlak, penanganan bentuk satu per (ax+b), pemeriksaan domain, dan bentuk yang menuntut pemisahan pembilang. Kedalaman: penggunaan nilai mutlak ditegaskan karena logaritma hanya terdefinisi untuk argumen positif. Notasi: penulisan ln |x| beserta penegasan syarat domain pada hasil antiturunan. Asumsi dan batas: bentuk rasional sederhana yang dapat diubah menjadi bentuk satu per linear; dekomposisi pecahan parsial lanjutan ada di Buku 7. Kesalahan umum: menghilangkan tanda nilai mutlak sehingga hasil tidak berlaku pada nilai negatif, dan mengabaikan konstanta ketika menyamakan dua bentuk antiturunan. Keterkaitan: melanjutkan subbab A dan menyiapkan antiturunan hiperbolik pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Antiturunan Fungsi Hiperbolik dan Inversnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan antiturunan fungsi hiperbolik beserta bentuk yang menghasilkan fungsi inversnya. Cakupan: antiturunan sinh dan cosh, antiturunan sech kuadrat serta kaitan dengan tanh, dan bentuk yang menghasilkan invers sinh beserta invers tanh. Kedalaman: hasil diturunkan dari pola turunan Buku 4 Bab 5 sehingga kedua arah mudah dibaca. Notasi: penulisan antiturunan sinh dan cosh beserta tanda yang khas hiperbolik, serta penulisan bentuk logaritma untuk hasil invers. Asumsi dan batas: antiturunan bentuk tertutup fungsi elementer; substitusi hiperbolik sebagai teknik integrasi ada di Buku 7 Bab 7. Kesalahan umum: memakai pola trigonometri biasa seperti tanda negatif pada antiturunan kosinus, padahal pola hiperboliknya berbeda. Keterkaitan: menutup rangkaian antiturunan fungsi elementer pada Bab 7 dan menyiapkan taksiran luas pada Bab 8.
+
+</details>
+
+<details>
+<summary>D. Antiturunan Bentuk Rasional Sederhana dan Pemisahan Awal</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan antiturunan bentuk rasional sederhana melalui pemisahan pembilang dan penyamaan penyebut. Cakupan: pemisahan pembilang agar sebagian menjadi turunan penyebut, bentuk satu per kuadrat sederhana, dan pemeriksaan hasil melalui turunan kembali. Kedalaman: pemisahan dilakukan secara aljabar sebelum integrasi agar tekniknya terlihat, bukan dihafal. Notasi: penulisan penulisan ulang pembilang sebagai kombinasi turunan penyebut beserta sisa yang lebih sederhana. Asumsi dan batas: bentuk rasional sederhana yang dapat dipisah secara aljabar; dekomposisi pecahan parsial lanjutan ada di Buku 7. Kesalahan umum: langsung menebak hasil tanpa memisahkan pembilang sehingga tanda hasilnya salah, dan melupakan konstanta integrasi pada hasil akhir. Keterkaitan: melanjutkan subbab B dan C serta menyiapkan latihan terpadu pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Latihan Terpadu Antiturunan Lanjutan</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil antiturunan lanjutan secara sistematis dan menyelesaikan soal campuran. Cakupan: pemeriksaan melalui turunan kembali, pemeriksaan domain, rangkaian soal campuran eksponen, logaritma, hiperbolik, dan bentuk rasional sederhana, serta pemeriksaan satuan bila relevan. Kedalaman: setiap hasil diperiksa melalui turunan kembali sehingga kebiasaan audit mandiri terbentuk. Notasi: penulisan langkah pemeriksaan melalui turunan hasil beserta penandaan domain. Asumsi dan batas: antiturunan bentuk tertutup elementer; teknik integrasi lanjutan ada di Buku 7 Bab 1-8. Kesalahan umum: menerima hasil tanpa memeriksa turunannya kembali, dan melaporkan hasil tanpa memperhatikan domain serta nilai mutlak pada bentuk logaritma. Keterkaitan: menutup Bab 7 dan menyiapkan taksiran luas serta nilai rata-rata pada Bab 8.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Teorema Nilai Rata-Rata untuk Integral dan Taksiran Luas</strong></summary>
+
+**Fokus:** Menetapkan teorema nilai rata-rata untuk integral beserta taksiran luasnya.
+
+**Capaian:** Pembaca mampu menentukan nilai rata-rata fungsi pada interval, memeriksa keberadaan titik yang dijamin teorema, dan menaksir nilai integral melalui batas fungsi.
+
+**Batas:** Teorema pada fungsi kontinu dengan pembahasan berbasis interpretasi luas; bentuk rigor dan pembuktiannya ada di Buku 18 Bab 4.
+
+<details>
+<summary>A. Nilai Rata-Rata Fungsi pada Interval</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai rata-rata fungsi pada suatu interval melalui integral tentu. Cakupan: definisi nilai rata-rata sebagai integral dibagi panjang interval, tafsir geometrisnya sebagai tinggi persegi panjang berluas sama, dan hubungannya dengan rata-rata aritmetika data. Kedalaman: tafsir geometris dipakai lebih dahulu, lalu definisi formal disusun agar kedua sudut pandang terhubung. Notasi: penulisan nilai rata-rata fungsi beserta panjang interval dan lambang integral tentu. Asumsi dan batas: fungsi kontinu pada interval tertutup; rata-rata berbobot ada di buku statistika. Kesalahan umum: membagi dengan nilai interval keliru, misalnya memakai nilai maksimum sebagai pengganti panjang interval, dan mencampur rata-rata nilai fungsi dengan kemiringan rata-rata. Keterkaitan: melanjutkan Bab 6 dan menjadi dasar teorema nilai rata-rata untuk integral pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Teorema Nilai Rata-Rata untuk Integral</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai teorema nilai rata-rata untuk integral beserta pemeriksaan syaratnya. Cakupan: pernyataan teorema, jaminan keberadaan titik dengan nilai fungsi sama dengan nilai rata-rata, pemeriksaan syarat kontinuitas, dan penafsiran hasil pada grafik. Kedalaman: pembahasan berbasis interpretasi luas, sedangkan pembuktian formal diserahkan ke buku lanjutan. Notasi: penulisan titik c yang dijamin teorema beserta hubungannya dengan nilai rata-rata fungsi. Asumsi dan batas: fungsi kontinu pada interval tertutup; bentuk rigor dan bukti teorema ada di Buku 18 Bab 4. Kesalahan umum: menyimpulkan nilai fungsi selalu mencapai nilai rata-rata di sembarang titik, padahal titik yang menjamin hanya eksis tanpa diketahui posisinya secara langsung. Keterkaitan: melanjutkan subbab A dan menyiapkan taksiran integral pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Taksiran Integral melalui Batas Fungsi</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir nilai integral tentu melalui batas bawah dan batas atas fungsi. Cakupan: penaksiran melalui nilai minimum dan maksimum pada interval, penggunaan batas pada fungsi yang tidak dapat diintegralkan secara langsung, dan pemeriksaan kewajaran taksiran. Kedalaman: taksiran dipakai sebagai alat pemeriksaan hasil integral yang dihitung secara analitik. Notasi: penulisan batas bawah dan batas atas integral sebagai hasil kali nilai fungsi ekstrem dan panjang interval. Asumsi dan batas: fungsi kontinu pada interval tertutup; taksiran berlapis dan aturan numerik sistematis ada di Buku 17. Kesalahan umum: memakai nilai fungsi di salah satu titik sebagai pengganti nilai ekstrem pada seluruh interval, dan menyimpulkan hasil eksak dari taksiran tanpa perhitungan lanjutan. Keterkaitan: melanjutkan subbab B dan menyiapkan penerapan nilai rata-rata pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Nilai Rata-Rata pada Konteks Terapan dan Data Diskret</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai nilai rata-rata fungsi pada konteks terapan dan membandingkannya dengan rata-rata data diskret. Cakupan: nilai rata-rata laju, suhu, dan konsentrasi pada rentang waktu, perbandingan dengan rata-rata aritmetika sederhana, serta penafsiran selisihnya. Kedalaman: pembandingan antara rata-rata kontinu dan rata-rata data diskret dipakai untuk menandai kapan pendekatan kontinu layak dipakai. Notasi: penulisan nilai rata-rata fungsi beserta satuan dan lambang rata-rata data. Asumsi dan batas: fungsi kontinu sebagai pendekatan data; pencocokan kurva pada data dan analisis galatnya ada di Buku 17. Kesalahan umum: memakai rata-rata nilai di beberapa titik sebagai pengganti integral, dan mengabaikan satuan waktu pada rata-rata laju. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Latihan Terpadu Nilai Rata-Rata Integral</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil penerapan teorema nilai rata-rata untuk integral melalui pemeriksaan grafik dan numerik. Cakupan: pemeriksaan tinggi persegi panjang pembanding, pengujian nilai rata-rata pada contoh numerik, dan rangkaian latihan campuran taksiran, nilai rata-rata, serta interpretasi luas. Kedalaman: verifikasi dilakukan dengan menggambar sketsa persegi panjang berluas sama untuk menegaskan makna geometris hasilnya. Notasi: penulisan sketsa persegi panjang pembanding beserta nilai tinggi dan lebar intervalnya. Asumsi dan batas: fungsi kontinu sederhana; bentuk rigor dan pembuktian teorema ada di Buku 18 Bab 4. Kesalahan umum: menganggap titik rata-rata selalu berada di tengah interval, dan melaporkan nilai rata-rata tanpa satuan yang sesuai dengan integran. Keterkaitan: menutup Bab 8 dan menyiapkan penerapan gaya hidrostatis pada Bab 9.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Tekanan Hidrostatis: Integral sebagai Akumulasi Gaya</strong></summary>
+
+**Fokus:** Memakai integral tentu untuk menghitung gaya hidrostatis pada bidang terendam.
+
+**Capaian:** Pembaca mampu menetapkan tekanan sebagai besaran bergantung kedalaman, menyusun integral gaya pada bidang sederhana, dan menafsirkan hasil beserta satuannya.
+
+**Batas:** Bidang terendam berbentuk sederhana dengan massa jenis tetap; tekanan pada permukaan lengkung dan fluida bergerak ada di buku bidang.
+
+<details>
+<summary>A. Tekanan sebagai Besaran Bergantung Kedalaman</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan tekanan fluida sebagai fungsi kedalaman dan menghubungkannya dengan gaya. Cakupan: tekanan sebagai hasil kali massa jenis, percepatan gravitasi, dan kedalaman, hubungan gaya dan tekanan pada bidang datar, serta satuan pascal beserta satuannya yang setara. Kedalaman: besaran dan satuan ditetapkan lebih dahulu agar integral gaya dapat disusun dengan benar. Notasi: penulisan tekanan P pada kedalaman h beserta massa jenis rho, gravitasi g, dan satuan newton per meter persegi. Asumsi dan batas: fluida diam dengan massa jenis tetap; tekanan udara luar diabaikan atau disebut eksplisit; fluida bergerak ada di buku bidang. Kesalahan umum: memakai kedalaman diukur dari dasar, padahal tekanan bergantung kedalaman dari permukaan. Keterkaitan: melanjutkan Bab 6 dan menjadi dasar penyusunan integral gaya pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Menyusun Integral Gaya pada Bidang Terendam</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun integral gaya hidrostatis pada bidang datar terendam. Cakupan: pemilihan elemen luasan mendatar, penyusunan gaya pada elemen sebagai tekanan kali luas, penentuan batas kedalaman, dan penyusunan integralnya. Kedalaman: penyusunan elemen dilakukan secara eksplisit agar peran kedalaman sebagai variabel integrasi terlihat. Notasi: penulisan gaya pada elemen luasan sempit, lebar bidang sebagai fungsi kedalaman, dan integral beserta batasnya. Asumsi dan batas: bidang vertikal atau miring dengan lebar yang dapat dinyatakan sebagai fungsi kedalaman; bentuk lengkung ada di buku bidang. Kesalahan umum: memakai kedalaman pusat sebagai pengganti integral, padahal itu hanya berlaku untuk bidang yang lebarnya tetap; dan salah menetapkan batas integrasi sehingga gaya terhitung dari sisi yang keliru. Keterkaitan: melanjutkan subbab A dan menyiapkan contoh bidang sederhana pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Penerapan pada Segitiga, Trapesium, dan Permukaan Miring</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung gaya hidrostatis pada bentuk bidang yang lazim. Cakupan: bendung segitiga, pintu air persegi panjang, lempeng trapesium, dan permukaan miring; penentuan lebar sebagai fungsi kedalaman pada setiap bentuk. Kedalaman: setiap bentuk diselesaikan melalui penyusunan lebar lebih dahulu, lalu integrasi, dan diakhiri pemeriksaan kewajaran besar gaya. Notasi: penulisan lebar bidang sebagai fungsi kedalaman dan penulisan hasil beserta satuan newton. Asumsi dan batas: bidang datar beraturan dengan kerapatan air tetap; pengaruh tekanan udara luar dan bentuk lengkung diabaikan. Kesalahan umum: menetapkan lebar konstan pada bidang yang menyempit, dan melaporkan gaya tanpa satuan sehingga tidak dapat ditafsirkan. Keterkaitan: melanjutkan subbab B dan menyiapkan kesetaraan gaya terpadu pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Titik Kerja Gaya dan Momen Hidrostatis</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan letak titik kerja gaya hidrostatis melalui momen. Cakupan: definisi momen gaya terhadap garis permukaan, penyusunan integral momen, penentuan kedalaman titik kerja sebagai hasil bagi momen dan gaya, serta pemeriksaan bahwa titik kerja berada di bawah pusat geometri bidang. Kedalaman: hubungan titik kerja dan pusat geometri dijelaskan sebagai akibat bertambahnya tekanan terhadap kedalaman. Notasi: penulisan momen gaya terhadap permukaan beserta kedalaman titik kerja hasil bagi momen dan gaya total. Asumsi dan batas: bidang sederhana dengan momen terhadap garis permukaan; perhitungan pusat tekanan pada bentuk lengkung ada di buku bidang. Kesalahan umum: menganggap titik kerja sama dengan pusat geometri bidang, padahal untuk bidang terendam titik kerja selalu lebih dalam. Keterkaitan: melanjutkan subbab C dan menyiapkan pemeriksaan satuan dan kewajaran pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Satuan, Tanda, dan Kewajaran Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil perhitungan gaya dan titik kerja hidrostatis. Cakupan: penelusuran satuan setiap tahap, pemeriksaan besar gaya terhadap rentang yang wajar, pengecekan posisi titik kerja, dan penandaan asumsi fluida ideal. Kedalaman: verifikasi dilakukan pada setiap contoh karena kesalahan batas integrasi sering tidak terlihat pada hasil akhir. Notasi: penulisan satuan gaya, momen, dan kedalaman beserta lambang pemeriksaan hasil. Asumsi dan batas: fluida diam dengan kerapatan tetap; verifikasi berbasis pengukuran nyata ada di buku bidang. Kesalahan umum: menerima hasil gaya yang lebih kecil dari berat air di atasnya, dan mengabaikan satuan percepatan gravitasi pada perhitungan. Keterkaitan: menutup Bab 9 dan menyambung ke momen inersia pada Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Momen Inersia: Integral dari Distribusi Massa</strong></summary>
+
+**Fokus:** Memakai integral untuk menentukan momen inersia benda sederhana terhadap suatu sumbu.
+
+**Capaian:** Pembaca mampu menyusun integral momen inersia untuk batang, piringan, dan cincin, memilih elemen massa yang tepat, dan menafsirkan hasilnya.
+
+**Batas:** Benda beraturan dengan kerapatan tetap dan sumbu simetri sederhana; perhitungan untuk distribusi massa tak beraturan ada di buku bidang.
+
+<details>
+<summary>A. Gagasan Momen Inersia dan Elemen Massa</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan momen inersia sebagai ukuran sebaran massa terhadap sumbu putar. Cakupan: pengertian momen inersia, pengaruh jarak massa dari sumbu, perbandingan dengan massa sebagai ukuran kelembaman translasi, dan penetapan elemen massa dalam integral. Kedalaman: pemahaman konseptual ditekankan sebelum penyusunan integral agar rumus tidak dihafal. Notasi: penulisan momen inersia I beserta elemen massa dan jarak kuadrat terhadap sumbu. Asumsi dan batas: benda kaku dengan kerapatan seragam; tenaga putar dan dinamika rotasi lanjutan ada di buku bidang. Kesalahan umum: menuliskan jarak tanpa dikuadratkan, dan mencampur momen inersia dengan momen gaya yang keduanya disingkat I maupun M. Keterkaitan: melanjutkan Bab 9 sebagai lanjutan penerapan akumulasi dan menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Momen Inersia Batang dan Sistem Partikel</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung momen inersia batang dan sistem partikel sederhana. Cakupan: batang tipis dengan sumbu melalui pusat serta melalui ujung, sistem dua sampai tiga partikel, dan pemeriksaan hasil melalui penjumlahan langsung untuk kasus diskret. Kedalaman: kasus diskret dihitung lebih dahulu sebagai pembanding kasus kontinu sehingga makna integralnya jelas. Notasi: penulisan elemen massa batang sebagai hasil kali kerapatan linear dan elemen panjang, serta penulisan batas integrasi dari ujung ke ujung. Asumsi dan batas: batang tipis satu dimensi dengan kerapatan tetap; batang tebal dan penampang berongga ada di buku bidang. Kesalahan umum: memakai batas integrasi yang sama untuk sumbu di pusat dan di ujung, dan melupakan faktor kerapatan linear saat menyusun elemen massa. Keterkaitan: melanjutkan subbab A dan menyiapkan perhitungan piringan dan cincin pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Momen Inersia Piringan, Cincin, dan Silinder</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung momen inersia benda berbentuk piringan, cincin, dan silinder. Cakupan: cincin tipis, piringan pejal, silinder pejal dengan sumbu simetri, dan teknik pemilihan elemen massa berbentuk cincin tipis berjari-jari antara. Kedalaman: pemilihan elemen massa ditekankan karena di sinilah sumber kesalahan paling sering terjadi. Notasi: penulisan elemen massa cincin tipis sebagai hasil kali kerapatan permukaan dan elemen luas, serta penulisan batas jari-jari. Asumsi dan batas: benda beraturan dengan kerapatan tetap dan sumbu simetri; teorema sumbu sejajar dibahas pada subbab D. Kesalahan umum: memakai elemen massa berbentuk piringan penuh pada benda berlubang, dan salah menuliskan luas elemen cincin sehingga faktor dua kali pi terlewat. Keterkaitan: melanjutkan subbab B dan menyiapkan pemindahan sumbu pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Perpindahan Sumbu dan Penerapan pada Penampang</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai hubungan perpindahan sumbu untuk menentukan momen inersia terhadap sumbu yang tidak melalui pusat massa. Cakupan: penambahan suku massa kali kuadrat jarak sumbu, pemeriksaan konsistensi satuan, dan penerapan pada penampang balok serta roda dengan poros di tepi. Kedalaman: hubungan perpindahan sumbu dipakai sebagai alat pemeriksaan hasil sebelumnya, bukan hanya rumus hafalan. Notasi: penulisan momen inersia terhadap sumbu baru sebagai jumlah momen inersia pusat massa dan suku perpindahan. Asumsi dan batas: benda beraturan dengan satu pemindahan sumbu; perhitungan sumbu miring dan tensor inersia ada di buku mekanika lanjutan. Kesalahan umum: mengurangi suku perpindahan padahal seharusnya menambah, dan memakai massa total yang salah saat memindahkan sumbu pada benda berlubang. Keterkaitan: melanjutkan subbab C dan menyiapkan penafsiran hasil pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Penafsiran Hasil Momen Inersia</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil momen inersia melalui pemeriksaan satuan, perbandingan, dan kasus khusus. Cakupan: pemeriksaan satuan kilogram meter persegi, perbandingan nilai antar bentuk, pengecekan kasus batas seperti jari-jari mendekati nol, dan penafsiran fisisnya. Kedalaman: verifikasi melalui kasus batas dipakai karena kesalahan koefisien sering baru terlihat pada perbandingan antar bentuk. Notasi: penulisan hasil beserta satuan kilogram meter persegi dan perbandingan terhadap bentuk rujukan. Asumsi dan batas: benda beraturan dengan kerapatan tetap; pengukuran eksperimen momen inersia ada di buku bidang. Kesalahan umum: melaporkan hasil tanpa satuan, dan menerima koefisien yang membuat momen inersia berlubang lebih besar daripada benda pejalnya. Keterkaitan: menutup Bab 10 dan menyiapkan pembahasan fungsi akumulasi pada Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Fungsi Akumulasi, Batas Bervariabel, dan Laju Akumulasi</strong></summary>
+
+**Fokus:** Memahami fungsi akumulasi dengan batas bervariabel beserta laju perubahannya.
+
+**Capaian:** Pembaca mampu menuliskan fungsi akumulasi, menentukan turunannya melalui Teorema Dasar Kalkulus, dan menangani batas bervariabel majemuk.
+
+**Batas:** Batas bervariabel sederhana yang dapat didiferensiasi; aplikasi lanjutan pada model dinamis ada di Buku 16 Bab 11.
+
+<details>
+<summary>A. Fungsi Akumulasi dengan Batas Atas Bervariabel</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun fungsi akumulasi dan menjelaskan maknanya sebagai luas atau akumulasi bergerak. Cakupan: definisi fungsi akumulasi dengan batas atas bervariabel, hubungannya dengan integral tentu, dan pembacaan grafiknya sebagai luas bergerak. Kedalaman: pembacaan grafik dipakai lebih dahulu agar hubungan akumulasi dan laju terasa alami. Notasi: penulisan fungsi akumulasi sebagai integral dengan batas atas variabel beserta variabel boneka di dalam integran. Asumsi dan batas: integran kontinu; pemakaian variabel boneka yang benar ditegaskan agar tidak bertabrakan dengan batas. Kesalahan umum: memakai lambang variabel yang sama untuk batas dan variabel boneka sehingga maknanya kabur, dan menganggap fungsi akumulasi selalu bernilai positif padahal integran dapat negatif. Keterkaitan: melanjutkan Bab 5 dan menjadi dasar penerapan Teorema Dasar Kalkulus bagian I pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Turunan Fungsi Akumulasi melalui Teorema Dasar Kalkulus</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan turunan fungsi akumulasi beserta penerapannya. Cakupan: penerapan Teorema Dasar Kalkulus bagian I pada batas bervariabel, penurunan ulang hasil ketika batas berupa fungsi sederhana, dan pemeriksaan hasil melalui contoh numerik. Kedalaman: penerapan aturan rantai pada batas bervariabel ditekankan karena menjadi sumber kesalahan utama. Notasi: penulisan turunan fungsi akumulasi sebagai integran yang dievaluasi pada batas, beserta faktor turunan batas bila disertai aturan rantai. Asumsi dan batas: integran kontinu dan batas dapat didiferensiasi; bentuk pada batas bawah dan atas sekaligus dibahas pada subbab C. Kesalahan umum: melupakan faktor turunan batas ketika batas berupa fungsi, dan salah mengurangkan nilai integran pada batas bawah ketika batas bawah juga berubah. Keterkaitan: melanjutkan subbab A dan menyiapkan bentuk majemuk pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Batas Bervariabel pada Kedua Sisi dan Bentuk Majemuk</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani fungsi akumulasi dengan batas bawah dan atas yang keduanya berubah. Cakupan: pemecahan integral pada titik tetap, penerapan aturan rantai pada kedua batas, penanganan integran yang juga bergantung pada parameter, dan penyederhanaan hasil. Kedalaman: pemecahan integral pada titik tetap dijadikan langkah baku agar tanda setiap suku benar. Notasi: penulisan pemecahan integral di titik tetap beserta penandaan suku dari batas atas dan batas bawah. Asumsi dan batas: dua batas bervariabel sederhana; bentuk dengan parameter di dalam integran dibahas sebagai pengayaan. Kesalahan umum: salah tanda pada suku batas bawah, dan mengabaikan syarat kontinuitas integran sebelum menurunkan. Keterkaitan: melanjutkan subbab B dan menyiapkan penerapan pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Penerapan pada Persamaan dan Model Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai fungsi akumulasi untuk menyelesaikan hubungan antara besaran dan lajunya. Cakupan: penentuan besaran dari laju yang diketahui, penyelesaian persamaan sederhana yang memuat integral dengan batas bervariabel, dan pemeriksaan hasil melalui nilai di titik tertentu. Kedalaman: penyelesaian diarahkan agar pembaca menyadari bahwa turunan dan integral saling membalik. Notasi: penulisan besaran sebagai fungsi akumulasi dari lajunya beserta syarat nilai awal sederhana. Asumsi dan batas: hubungan yang dapat diselesaikan dengan integrasi langsung; persamaan diferensial umum ada di Buku 16. Kesalahan umum: menentukan besaran tanpa memakai syarat nilai awal sehingga konstanta integrasinya salah, dan memakai batas integrasi yang tidak sesuai rentang soal. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Grafik, Numerik, dan Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil fungsi akumulasi melalui grafik, numerik, dan satuan. Cakupan: pemeriksaan kemiringan grafik akumulasi, pengujian nilai pada beberapa titik, penelusuran satuan hasil, dan penandaan asumsi kontinuitas. Kedalaman: verifikasi memakai dua cara berbeda agar kesalahan pada batas atau integran terdeteksi. Notasi: penulisan nilai uji, kemiringan grafik perkiraan, dan satuan hasil akumulasi. Asumsi dan batas: verifikasi sederhana tanpa perangkat lunak; analisis numerik lanjutan ada di Buku 17. Kesalahan umum: menyimpulkan hasil benar karena satu nilai uji cocok, dan melupakan satuan yang muncul dari hasil kali integran dan variabel integrasi. Keterkaitan: menutup Bab 11 dan menyiapkan penerapan akumulasi terapan pada Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Perpindahan, Kerja, dan Akumulasi dalam Konteks Terapan</strong></summary>
+
+**Fokus:** Menerapkan integral tentu pada perpindahan, kerja, dan akumulasi besaran terapan.
+
+**Capaian:** Pembaca mampu menyusun integral untuk perpindahan dan kerja sederhana, memilih batas integrasi yang benar, dan memeriksa satuan serta kewajaran hasil.
+
+**Batas:** Aplikasi satu variabel dengan besaran sederhana; aplikasi geometri berupa panjang busur dan volume benda putar ada di Buku 8 Bab 1-3.
+
+<details>
+<summary>A. Perpindahan dan Jarak Tempuh melalui Integral Kecepatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung perpindahan dan jarak tempuh dari fungsi kecepatan melalui integral. Cakupan: perpindahan sebagai integral kecepatan, jarak tempuh sebagai integral nilai mutlak kecepatan, pemecahan interval pada titik perubahan tanda, dan pemeriksaan hasil terhadap grafik. Kedalaman: perbedaan perpindahan dan jarak tempuh diperjelas melalui contoh yang memuat perubahan arah. Notasi: penulisan perpindahan dan jarak tempuh beserta batas integrasi dan titik perubahan tanda kecepatan. Asumsi dan batas: gerak satu dimensi dengan kecepatan kontinu; kinematika bidang dan vektor ada di Buku 12. Kesalahan umum: menukar perpindahan dengan jarak tempuh sehingga hasil terlalu kecil, dan melupakan pemecahan interval ketika kecepatan berubah tanda. Keterkaitan: melanjutkan Buku 5 Bab 11 dan Bab 12 serta menjadi pola penyelesaian bab ini.
+
+</details>
+
+<details>
+<summary>B. Kerja sebagai Integral Gaya terhadap Perpindahan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun integral kerja untuk gaya yang bergantung posisi. Cakupan: kerja gaya tetap dan gaya bergantung posisi, penyusunan integral gaya terhadap perpindahan, penentuan batas integrasi, dan penafsiran hasil beserta satuannya. Kedalaman: penurunan pendekatan jumlah dilakukan lebih dahulu agar bentuk integralnya beralasan. Notasi: penulisan kerja W sebagai integral gaya F(x) terhadap perpindahan beserta satuan joule. Asumsi dan batas: gaya searah perpindahan dengan arah tetap; kerja gaya membentuk sudut dan medan gaya ruang ada di Buku 12 dan Buku 13. Kesalahan umum: memakai rumus gaya tetap untuk gaya yang berubah terhadap posisi, dan melaporkan kerja negatif sebagai gaya yang selalu menghambat. Keterkaitan: melanjutkan subbab A dan menyiapkan akumulasi besaran lain pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Akumulasi Besaran Terapan: Fluida, Kalor, dan Biaya</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai integral untuk mengakumulasi besaran terapan selain gaya dan momen. Cakupan: akumulasi volume aliran, akumulasi kalor dari laju pemanasan, dan akumulasi biaya atau pendapatan dari laju yang berubah terhadap waktu. Kedalaman: setiap konteks diselesaikan dengan pola yang sama yaitu menyusun laju, batas, lalu mengintegralkan. Notasi: penulisan laju besaran sebagai integran beserta satuan hasil yang merupakan hasil kali laju dan waktu. Asumsi dan batas: laju diketahui sebagai fungsi sederhana; model yang memerlukan penyelesaian persamaan diferensial ada di Buku 16. Kesalahan umum: menjumlahkan laju rata-rata sebagai pengganti integral sehingga hasil tidak tepat, dan mencampur satuan waktu pada batas integrasi. Keterkaitan: melanjutkan subbab B dan menyiapkan pemeriksaan kewajaran pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Verifikasi Satuan, Tanda, dan Kewajaran Hasil Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil penerapan integral pada konteks terapan. Cakupan: penelusuran satuan hasil, pemeriksaan arah dan tanda, perbandingan hasil dengan taksiran sederhana, dan penandaan asumsi model. Kedalaman: pemeriksaan menyeluruh dilakukan karena soal terapan sering menggabungkan beberapa besaran dengan satuan berbeda. Notasi: penulisan satuan setiap besaran dan satuan hasil akhir beserta penafsiran arah. Asumsi dan batas: verifikasi analitik dan numerik sederhana; audit berbasis perangkat lunak ada di Buku 17. Kesalahan umum: melaporkan hasil tanpa satuan, dan menerima nilai yang bertentangan dengan arah perubahan yang jelas dari konteks. Keterkaitan: menutup Bab 12 dan menutup buku integral dasar, menyiapkan teknik integrasi pada Buku 7.
+
+</details>
+
+<details>
+<summary>E. Rangkaian Soal Berkonteks dan Pemeriksaan Menyeluruh</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan rangkaian soal terapan campuran dan memeriksa seluruh hasil secara menyeluruh. Cakupan: soal campuran perpindahan, kerja, akumulasi fluida, kalor, dan biaya; pemeriksaan batas integrasi, satuan, tanda, serta kewajaran hasil; dan penulisan kesimpulan berbahasa konteks. Kedalaman: setiap jawaban disertai satu kalimat penafsiran dan satu pemeriksaan kewajaran sebelum disimpulkan. Notasi: penulisan hasil beserta satuan, arah perubahan, dan penafsiran kontekstual. Asumsi dan batas: model jalur tunggal dengan laju diketahui; sistem dengan beberapa besaran saling terikat dan model dinamis ada di Buku 16. Kesalahan umum: melaporkan hasil tanpa penafsiran konteks, dan menerima nilai yang bertentangan dengan arah perubahan yang jelas. Keterkaitan: menutup Bab 12 dan menutup buku integral dasar, serta menyiapkan teknik integrasi pada Buku 7.
+
+</details>
+
+</details>
 </details>
 
 <details>
