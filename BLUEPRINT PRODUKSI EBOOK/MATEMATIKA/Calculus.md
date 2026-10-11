@@ -2279,10 +2279,16 @@
 
 **Fokus:** Menggunakan turunan dan teorema nilai rata-rata untuk menganalisis ekstrem, perilaku fungsi, laju terkait, dan masalah optimisasi.
 
-**Prasyarat:** Buku 4; kuasai aturan diferensiasi, turunan implisit, dan turunan orde tinggi.
+**Batas:** Berfokus pada penerapan turunan untuk menganalisis perilaku fungsi, menentukan nilai ekstrem, menyelesaikan optimisasi, dan menangani masalah laju terkait. Bentuk tak tentu ditangani dengan aturan L'Hôpital di Bab 3, sedangkan deret sebagai alternatif ada di Buku 10; optimisasi dengan kendala majemuk ada di Buku 13 dan model dinamis dengan persamaan diferensial ada di Buku 16.
 
 <details>
 <summary><strong>Bab 1: Titik kritis dan nilai ekstrem</strong></summary>
+
+**Fokus:** Menentukan titik kritis dan nilai ekstrem fungsi melalui pemeriksaan turunan pertama.
+
+**Capaian:** Pembaca mampu mencari titik kritis, membedakan nilai maksimum dan minimum lokal, serta menafsirkan hasilnya pada grafik dan konteks terapan.
+
+**Batas:** Terbatas pada fungsi satu variabel yang dapat didiferensiasi di titik kritisnya; klasifikasi melalui uji turunan kedua ada di Bab 5.
 
 <details>
 <summary>A. Bilangan Kritis dan Titik Ekstrem Lokal</summary>
@@ -2324,6 +2330,12 @@
 <details>
 <summary><strong>Bab 2: Teorema Rolle dan Teorema Nilai Rata-rata</strong></summary>
 
+**Fokus:** Menetapkan Teorema Rolle dan Teorema Nilai Rata-rata sebagai jembatan antara perilaku lokal dan perubahan menyeluruh.
+
+**Capaian:** Pembaca mampu memeriksa syarat kedua teorema, menentukan titik yang dijamin keberadaannya, dan memakai teorema nilai rata-rata untuk menyimpulkan sifat fungsi.
+
+**Batas:** Pembahasan pada fungsi kontinu dan terdiferensiasi pada interval tertutup; bentuk umumnya untuk vektor dan pembuktian rigor dengan kekompakan ada di Buku 18.
+
 <details>
 <summary>A. Hipotesis dan Kesimpulan Teorema Rolle</summary>
 
@@ -2362,7 +2374,66 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Interval naik-turun dan uji turunan pertama</strong></summary>
+<summary><strong>Bab 3: Aturan L'Hôpital dan Bentuk Tak Tentu</strong></summary>
+
+**Fokus:** Menangani bentuk tak tentu yang tidak dapat diselesaikan secara aljabar melalui aturan L'Hôpital.
+
+**Capaian:** Pembaca mampu mengenali bentuk tak tentu, memilih bentuk pecahan yang tepat, menerapkan aturan L'Hôpital berulang dengan syaratnya, dan menangani bentuk pangkat melalui logaritma.
+
+**Batas:** Terbatas pada bentuk tak tentu yang muncul dari fungsi elementer; pembuktian formal aturan ini memakai teorema nilai rata-rata lanjutan dan ada di Buku 18, sedangkan deret sebagai alternatif ada di Buku 10.
+
+<details>
+<summary>A. Bentuk Tak Tentu 0/0 dan Tak Hingga/Tak Hingga</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali bentuk tak tentu dasar dan menuliskannya sebagai pecahan yang siap diterapkan aturan L'Hôpital. Cakupan: pengenalan bentuk 0/0 dan tak hingga per tak hingga yang muncul dari fungsi elementer, penyusunan bentuk pecahan setara, dan pemeriksaan syarat penerapan aturan. Kedalaman: pengenalan bentuk ditempatkan sebelum perhitungan agar aturan hanya dipakai ketika syaratnya benar-benar terpenuhi. Notasi: penulisan limit berbentuk 0/0 dan tak hingga/tak hingga beserta lambang limit yang tetap disertakan di setiap langkah. Asumsi dan batas: fungsi di sekitar titik dapat didiferensiasi dan turunan penyebut tidak nol; pembuktian formal aturan ada di Buku 18. Kesalahan umum: memakai aturan pada bentuk yang bukan 0/0 atau tak hingga/tak hingga sehingga hasilnya salah, dan langsung menurunkan tanpa memastikan syaratnya terpenuhi. Keterkaitan: melanjutkan Buku 2 Bab 6 serta Bab 10 dan menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Penerapan Berulang dan Pemilihan Bentuk</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan L'Hôpital lebih dari sekali secara tepat. Cakupan: pemeriksaan bentuk setiap kali aturan diterapkan, penyederhanaan sebelum penerapan berikutnya, dan penghentian ketika bentuk sudah dapat dihitung langsung. Kedalaman: urutan pemeriksaan bentuk dijadikan kebiasaan agar penerapan berulang tidak menjadi mekanis. Notasi: penulisan tanda lanjutan limit di setiap baris agar tidak kehilangan tanda. Asumsi dan batas: turunan berorde lebih tinggi tersedia di sekitar titik; contoh yang memerlukan deret diserahkan ke Buku 10. Kesalahan umum: terus menurunkan tanpa memeriksa bentuk sehingga muncul bentuk yang justru lebih rumit, dan menghilangkan lambang limit di tengah perhitungan. Keterkaitan: melanjutkan subbab A dan menyiapkan penanganan bentuk pangkat pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Bentuk Pangkat: 0^0, 1^tak hingga, dan Tak Hingga^0 melalui Logaritma</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani limit berbentuk pangkat dengan mengubahnya menjadi bentuk pecahan. Cakupan: teknik mengambil logaritma pada limit pangkat, penyelesaian limit logaritma, dan pengembalian hasil melalui eksponen. Kedalaman: prosedur dikaitkan dengan kontinuitas fungsi logaritma sehingga langkah pengambilan logaritma beralasan. Notasi: penulisan y sebagai limit berbentuk pangkat, ln y sebagai bentuk pecahan, lalu pengembalian nilai limit melalui e pangkat limit logaritma. Asumsi dan batas: basis bernilai positif di sekitar titik; limit dengan basis negatif mudik di luar cakupan. Kesalahan umum: melupakan langkah pengembalian dari logaritma ke nilai asli sehingga hasil dilaporkan dalam bentuk ln, dan salah menetapkan tanda pada basis yang menuju satu dari bawah. Keterkaitan: melanjutkan subbab B dan menyiapkan bentuk lain pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Bentuk Selisih dan Hasil Kali: tak hingga tak hingga, 0 kali tak hingga</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah bentuk selisih dan hasil kali menjadi pecahan yang dapat dikerjakan aturan L'Hôpital. Cakupan: pengubahan tak hingga dikurangi tak hingga menjadi pecahan dengan penyamaan penyebut, pengubahan nol kali tak hingga menjadi bentuk 0/0 atau tak hingga/tak hingga, dan pemilihan arah pengubahan. Kedalaman: pemilihan arah pengubahan ditentukan oleh bentuk mana yang memberi turunan paling sederhana. Notasi: penulisan bentuk setara melalui penyamaan penyebut beserta alasan pemilihannya. Asumsi dan batas: fungsi elementer rasional dan trigonometri dasar; bentuk yang memerlukan deret diserahkan ke Buku 10. Kesalahan umum: memilih arah pengubahan yang membuat turunan semakin rumit, dan memakai aturan langsung pada bentuk selisih tanpa mengubahnya menjadi pecahan terlebih dahulu. Keterkaitan: melanjutkan subbab C dan menyiapkan latihan bandingkan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Perbandingan Pertumbuhan dan Verifikasi Hasil Limit</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil aturan L'Hôpital melalui perbandingan pertumbuhan dan pemeriksaan grafik. Cakupan: perbandingan laju pertumbuhan eksponen, pangkat, dan logaritma sebagai pemeriksaan, penaksiran numerik limit, dan penandaan asumsi. Kedalaman: verifikasi dipakai untuk menandai hasil yang janggal, bukan menggantikan perhitungan analitik. Notasi: penulisan hasil limit beserta pembanding numerik dan lambang pendekatan. Asumsi dan batas: verifikasi numerik sederhana; analisis laju pertumbuhan yang lebih sistematis dan deret ada di Buku 10. Kesalahan umum: menyimpulkan limit tak hingga dari satu nilai numerik besar tanpa memeriksa perilaku analitis, dan mengabaikan skala pada tabel nilai sehingga kesimpulan menyesatkan. Keterkaitan: melanjutkan subbab D dan menyiapkan latihan terpadu pada subbab F.
+
+</details>
+
+<details>
+<summary>F. Latihan Terpadu dan Penandaan Kesalahan Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih antara aljabar, aturan L'Hôpital, dan pemeriksaan limit untuk soal campuran. Cakupan: rangkaian soal memuat bentuk 0/0, tak hingga/tak hingga, pangkat, selisih, dan hasil kali beserta alasan pemilihan strategi. Kedalaman: setiap penyelesaian menegaskan mengapa bentuk tertentu dipilih lebih dahulu. Notasi: penulisan langkah lengkap dengan lambang limit, bentuk setara, dan hasil akhir. Asumsi dan batas: lingkup fungsi elementer; limit yang memerlukan perluasan deret dibahas di Buku 10 Bab 8. Kesalahan umum: memaksakan aturan L'Hôpital pada bentuk yang lebih cepat diselesaikan dengan pemfaktoran, dan menyalahgunakan aturan pada bentuk yang limitnya tidak ada. Keterkaitan: menutup Bab 3 dan menyiapkan analisis grafik pada bab berikutnya.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Interval naik-turun dan uji turunan pertama</strong></summary>
+
+**Fokus:** Menentukan interval kenaikan dan penurunan grafik fungsi melalui uji turunan pertama.
+
+**Capaian:** Pembaca mampu menyusun garis bilangan tanda turunan, menentukan interval monoton, dan menyimpulkan sifat titik kritis dari perubahan tanda.
+
+**Batas:** Terbatas pada fungsi satu variabel dengan titik kritis terisolasi; perilaku fungsi di sekitar titik singular dan asimtot dibahas bersama sketsa grafik pada Bab 7.
 
 <details>
 <summary>A. Kriteria Monotonisitas dari Tanda Turunan</summary>
@@ -2402,7 +2473,13 @@
 </details>
 
 <details>
-<summary><strong>Bab 4: Kecekungan, titik belok, dan uji turunan kedua</strong></summary>
+<summary><strong>Bab 5: Kecekungan, titik belok, dan uji turunan kedua</strong></summary>
+
+**Fokus:** Menentukan kecekungan, titik belok, dan klasifikasi titik kritis melalui uji turunan kedua.
+
+**Capaian:** Pembaca mampu menghitung turunan kedua, menyusun garis bilangan tanda, dan memakai hasilnya untuk menyimpulkan bentuk grafik.
+
+**Batas:** Klasifikasi melalui turunan kedua saja; kasus turunan kedua bernilai nol yang memerlukan pemeriksaan orde lebih tinggi dibahas sebagai kasus khusus pada Bab 8.
 
 <details>
 <summary>A. Kecekungan dari Tanda Turunan Kedua</summary>
@@ -2442,7 +2519,13 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Optimisasi dengan kendala</strong></summary>
+<summary><strong>Bab 6: Optimisasi dengan kendala</strong></summary>
+
+**Fokus:** Menyelesaikan optimisasi dengan kendala melalui substitusi atau penggantian variabel sederhana.
+
+**Capaian:** Pembaca mampu menetapkan fungsi sasaran dan kendala, mereduksi menjadi satu variabel, dan memeriksa kelayakan hasil beserta titik ujungnya.
+
+**Batas:** Terbatas pada kendala yang dapat diselesaikan menjadi satu variabel; pengali Lagrange untuk kendala majemuk ada di Buku 13.
 
 <details>
 <summary>A. Menetapkan Variabel, Fungsi Objektif, dan Kendala</summary>
@@ -2482,7 +2565,13 @@
 </details>
 
 <details>
-<summary><strong>Bab 6: Laju terkait dan analisis grafik lengkap</strong></summary>
+<summary><strong>Bab 7: Laju terkait dan analisis grafik lengkap</strong></summary>
+
+**Fokus:** Menyelesaikan masalah laju terkait dan menyusun analisis grafik lengkap berdasarkan turunan.
+
+**Capaian:** Pembaca mampu menetapkan besaran yang berubah bersama waktu, menurunkan hubungannya, serta menggabungkan seluruh informasi turunan menjadi sketsa grafik yang lengkap.
+
+**Batas:** Laju terkait dengan dua sampai tiga besaran pada konteks geometri dan fisika sederhana; laju terkait berganda yang lebih rumit dan model dinamis ada di Bab 12 dan Buku 16.
 
 <details>
 <summary>A. Diagram dan Relasi Besaran pada Laju Terkait</summary>
@@ -2521,6 +2610,207 @@
 
 </details>
 
+<details>
+<summary><strong>Bab 8: Nilai Ekstrem Global pada Interval Tertutup dan Pembuktian Ketaksamaan</strong></summary>
+
+**Fokus:** Menentukan nilai ekstrem global pada interval tertutup dan memakai turunan untuk membuktikan ketaksamaan.
+
+**Capaian:** Pembaca mampu membandingkan nilai di titik kritis dan titik ujung, menetapkan nilai maksimum serta minimum global, dan menyusun pembuktian ketaksamaan melalui fungsi bantu.
+
+**Batas:** Ketaksamaan elementer dengan satu variabel; ketaksamaan lanjutan dan pembuktian analisis formal ada di Buku 18.
+
+<details>
+<summary>A. Nilai Ekstrem Global dan Perbandingan di Titik Ujung</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan nilai maksimum dan minimum global pada interval tertutup. Cakupan: prosedur membandingkan nilai fungsi di titik kritis dan titik ujung, penanganan fungsi yang tidak dapat didiferensiasi di ujung, dan penulisan kesimpulan yang lengkap. Kedalaman: prosedur dijalankan secara sistematis melalui tabel perbandingan nilai. Notasi: penulisan himpunan kandidat titik beserta nilai fungsi masing-masing. Asumsi dan batas: fungsi kontinu pada interval tertutup; keberadaan nilai ekstrem sebagai akibat teorema nilai ekstrem dipakai tanpa pembuktian penuh. Kesalahan umum: hanya memeriksa titik kritis sehingga nilai maksimum di titik ujung terlewat, dan menyimpulkan ekstrem lokal sebagai ekstrem global tanpa membandingkan seluruh kandidat. Keterkaitan: melanjutkan Bab 1 dan Bab 5 serta menjadi dasar pembuktian ketaksamaan pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Ketaksamaan Elementer melalui Fungsi Bantu</summary>
+
+**Brief:** Tujuan: pembaca dapat membuktikan ketaksamaan dengan menyusun fungsi bantu dan memeriksa tanda turunannya. Cakupan: penyusunan fungsi selisih, pemeriksaan tanda turunan pada interval, pemilihan titik awal pembanding, dan penulisan bukti yang lengkap. Kedalaman: pola pembuktian dilatih dari langkah menyusun fungsi hingga menyimpulkan tanda, sehingga kebiasaan bernalar terbentuk. Notasi: penulisan bentuk selisih kedua ruas sebagai fungsi bantu beserta nilai di titik awalnya. Asumsi dan batas: ketaksamaan satu variabel dengan fungsi elementer; ketaksamaan lanjutan dan bukti formal analisis ada di Buku 18. Kesalahan umum: memeriksa tanda di satu titik lalu menyimpulkan untuk seluruh interval, dan melupakan pemeriksaan nilai fungsi bantu di titik awal yang menjadi dasar kesimpulan. Keterkaitan: melanjutkan subbab A dan menyiapkan aplikasi pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Titik Kritis yang Memerlukan Turunan Orde Lebih Tinggi</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa titik kritis ketika uji turunan kedua tidak memberi kesimpulan. Cakupan: pemeriksaan tanda turunan pertama di sekitar titik, penggunaan turunan ketiga dan keempat untuk klasifikasi sederhana, dan penandaan kasus yang memerlukan pendekatan alternatif. Kedalaman: pemeriksaan dilakukan melalui tabel tanda di sekitar titik agar kesimpulan tidak bergantung pada satu nilai turunan. Notasi: penulisan turunan orde ketiga dan keempat beserta lambang klasifikasi titik belok datar. Asumsi dan batas: fungsi elementer dengan turunan berorde rendah yang mudah dihitung; uji orde tinggi yang umum di luar cakupan. Kesalahan umum: menyimpulkan titik belok hanya karena turunan kedua bernilai nol, dan menghentikan pemeriksaan tanpa memeriksa tanda turunan pertama di sekitar titik. Keterkaitan: melanjutkan Bab 5 dan menyiapkan penerapan pada masalah geometri dan ekonomi di bab berikutnya.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Optimisasi Geometri: Jarak, Luas, dan Volume Optimum</strong></summary>
+
+**Fokus:** Menyelesaikan masalah optimisasi geometri berupa jarak, luas, dan volume optimum.
+
+**Capaian:** Pembaca mampu menerjemahkan syarat geometri menjadi fungsi sasaran, memakai kendala bentuk, dan memeriksa hasil terhadap batas domain.
+
+**Batas:** Bentuk geometri bidang dan ruang elementer; optimisasi kurva dan permukaan yang memerlukan kalkulus multivariabel ada di Buku 13.
+
+<details>
+<summary>A. Menerjemahkan Syarat Geometri menjadi Fungsi Sasaran</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan masalah geometri menjadi fungsi satu variabel beserta kendalanya. Cakupan: penetapan besaran yang dioptimalkan, penulisan kendala bentuk, pengurangan variabel melalui substitusi, dan penentuan domain yang layak. Kedalaman: penerjemahan dilakukan sebelum perhitungan agar soal tidak dikerjakan dengan menebak rumus. Notasi: penulisan fungsi sasaran beserta variabel tunggal hasil substitusi dan batas domainnya. Asumsi dan batas: bentuk geometri elementer; masalah dengan kendala majemuk diserahkan ke Buku 13. Kesalahan umum: melupakan batas domain sehingga solusi di luar rentang wajar ikut diterima, dan mengoptimalkan besaran yang bukan sasaran soal. Keterkaitan: melanjutkan Bab 6 dan menjadi pola penyelesaian seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Optimisasi Jarak: Titik ke Kurva dan Dua Kurva</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan jarak minimum antara titik dan kurva serta antara dua kurva. Cakupan: penyusunan fungsi jarak, penggunaan kuadrat jarak untuk menyederhanakan turunan, syarat tegak lurus garis hubung terhadap kurva, dan pemeriksaan titik ujung. Kedalaman: penggunaan kuadrat jarak dibenarkan melalui kemonotonan akar kuadrat sehingga hasil turunannya tidak berubah. Notasi: penulisan fungsi jarak beserta versi kuadrat jarak dan syarat minimumnya. Asumsi dan batas: kurva yang dapat dinyatakan eksplisit; optimisasi jarak pada permukaan melengkung ada di Buku 13. Kesalahan umum: mendiferensiasikan bentuk akar tanpa alasan sehingga perhitungan menjadi rumit, dan menerima hasil yang sebenarnya jarak maksimum pada rentang terbatas. Keterkaitan: melanjutkan subbab A dan menyiapkan optimisasi luas pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Optimisasi Luas: Pagar, Wadah, dan Bentuk Bidang</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan masalah luas maksimum dengan kendala keliling atau bahan terbatas. Cakupan: masalah pagar dengan satu sisi mengikuti batas alam, penampang bidang dengan bentuk tertentu, dan pembandingan beberapa bentuk kandidat. Kedalaman: pembandingan antar bentuk dipakai untuk menegaskan bahwa hasil bergantung pada kendala, bukan hanya pada rumus umum. Notasi: penulisan fungsi luas, kendala keliling, dan variabel tunggal hasil substitusi. Asumsi dan batas: bentuk bidang sederhana dengan kendala tunggal; kendala majemuk dan bentuk tak beraturan ada di Buku 13. Kesalahan umum: mengabaikan sisi yang tidak memerlukan bahan sehingga kendalanya salah, dan menyimpulkan bentuk tertentu selalu optimal tanpa menyebut kendalanya. Keterkaitan: melanjutkan subbab B dan menyiapkan optimisasi volume pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Optimisasi Volume: Wadah Tertutup dan Terbuka</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan dimensi wadah yang memaksimalkan atau meminimalkan volume atau bahan. Cakupan: wadah terbuka dan tertutup, wadah dengan penampang tertentu, serta pembandingan hasil perhitungan dengan kewajaran pengemasan. Kedalaman: hasil diperiksa melalui perbandingan antar kandidat bentuk dan penafsiran dalam konteks pengemasan. Notasi: penulisan fungsi volume dan fungsi luas permukaan beserta kendala bahan. Asumsi dan batas: bentuk wadah sederhana; optimisasi bahan dengan ketebalan bertingkat ada di buku terapan. Kesalahan umum: menukar fungsi sasaran dengan fungsi kendala sehingga solusi yang diperoleh justru mengekstremkan besaran yang salah. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Hasil Geometri dan Penafsiran Batas</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil optimisasi geometri melalui pemeriksaan turunan kedua dan penafsiran batas. Cakupan: penggunaan uji turunan kedua untuk memastikan jenis ekstrem, penafsiran makna batas domain, dan penulisan kesimpulan beserta satuannya. Kedalaman: verifikasi menegaskan bahwa hasil optimum masuk akal secara geometris, bukan sekadar lolos perhitungan. Notasi: penulisan nilai turunan kedua di titik optimum beserta satuan hasil. Asumsi dan batas: verifikasi analitik sederhana; verifikasi melalui perangkat lunak ada di Buku 17. Kesalahan umum: menyimpulkan maksimum hanya dari kemiringan nol, dan melaporkan hasil tanpa satuan sehingga tafsirnya ambigu. Keterkaitan: merangkum Bab 9 dan menyiapkan penerapan ekonomi pada Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Optimisasi dalam Konteks Ekonomi: Keuntungan, Biaya, dan Penerimaan Marjinal</strong></summary>
+
+**Fokus:** Menerapkan turunan pada optimisasi ekonomi berupa keuntungan, biaya, dan penerimaan marjinal.
+
+**Capaian:** Pembaca mampu menyusun fungsi keuntungan serta biaya, menentukan tingkat produksi optimum, dan menafsirkan hasil beserta syarat marjinalnya.
+
+**Batas:** Fungsi biaya dan permintaan sederhana yang kontinu; optimisasi dengan kendala anggaran majemuk ada di Buku 13 dan analisis kepekaan berbasis data di Buku 17.
+
+<details>
+<summary>A. Fungsi Biaya, Penerimaan, dan Keuntungan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun fungsi biaya, penerimaan, dan keuntungan dari data atau fungsi permintaan sederhana. Cakupan: fungsi permintaan linear, penerimaan sebagai hasil kali harga dan jumlah, biaya total, serta keuntungan sebagai selisih keduanya. Kedalaman: penyusunan fungsi ditekankan agar soal ekonomi tidak dikerjakan dengan rumus yang tidak dipahami asalnya. Notasi: penulisan C(x), R(x), dan P(x) beserta satuan rupiah per unit. Asumsi dan batas: pasar sederhana dengan fungsi permintaan linear; model persaingan dan ekonometri di luar cakupan. Kesalahan umum: menukar fungsi permintaan dengan fungsi penerimaan, dan melupakan satuan sehingga penafsiran nilai salah. Keterkaitan: melanjutkan Bab 12 Buku 3 dan menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Tingkat Produksi Optimum dan Syarat Marjinal</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan tingkat produksi yang memaksimalkan keuntungan melalui syarat marjinal. Cakupan: syarat penerimaan marjinal sama dengan biaya marjinal, pemeriksaan melalui uji turunan kedua, dan penafsiran hasil beserta rentang produksi yang wajar. Kedalaman: syarat marjinal dijelaskan sebagai bentuk khusus dari kemiringan nol pada fungsi keuntungan. Notasi: penulisan penerimaan marjinal dan biaya marjinal beserta persamaan syaratnya. Asumsi dan batas: fungsi kontinu dan dapat didiferensiasi pada rentang produksi; biaya produksi diskret dan kapasitas terbatas ada di buku ekonomi. Kesalahan umum: menyamakan penerimaan marjinal dengan harga jual, dan menerima solusi tanpa memeriksa apakah masih berada pada rentang produksi yang masuk akal. Keterkaitan: melanjutkan subbab A dan menyiapkan pembahasan biaya rata-rata pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Biaya Rata-Rata, Titik Impas, dan Analisis Marjinal</summary>
+
+**Brief:** Tujuan: pembaca dapat menganalisis biaya rata-rata dan titik impas melalui turunan. Cakupan: biaya rata-rata sebagai hasil bagi, hubungannya dengan biaya marjinal di titik minimum, titik impas sebagai perpotongan penerimaan dan biaya, serta penafsiran elastisitas sederhana. Kedalaman: hubungan antara biaya rata-rata dan biaya marjinal diturunkan, bukan dinyatakan sebagai aturan hafalan. Notasi: penulisan biaya rata-rata beserta turunannya dan penulisan titik impas. Asumsi dan batas: analisis satu produk dengan fungsi sederhana; analisis multiproduk dan elastisitas majemuk ada di Buku 13. Kesalahan umum: menganggap biaya rata-rata selalu minimum pada saat biaya marjinal minimum, padahal keduanya berbeda konsep. Keterkaitan: melanjutkan subbab B dan menyiapkan masalah keuntungan dengan kendala pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Keuntungan dengan Kendala Sederhana dan Titik Patah Parameter</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan masalah optimisasi ekonomi dengan kendala sederhana atau parameter. Cakupan: kendala kapasitas produksi, pajak per unit, subsidi, serta pengaruh perubahan parameter terhadap tingkat produksi optimum. Kedalaman: pengaruh parameter ditelusuri melalui dua nilai pembanding agar arah perubahan hasil terbaca. Notasi: penulisan parameter pajak atau kapasitas beserta solusi optimum sebagai fungsi parameter tersebut. Asumsi dan batas: kendala tunggal berbentuk batas atau biaya tambahan tetap per unit; optimisasi dengan kendala majemuk ada di Buku 13. Kesalahan umum: mengabaikan kemampuan produksi sehingga solusi optimum berada di luar kapasitas nyata, dan salah menempatkan tanda pajak pada fungsi keuntungan. Keterkaitan: melanjutkan subbab C dan menyiapkan penafsiran dan kewajaran hasil pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Penafsiran Hasil dan Pemeriksaan Kewajaran Ekonomi</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan hasil optimisasi ekonomi dan memeriksa kewajarannya. Cakupan: penafsiran tanda dan besar turunan dalam bahasa ekonomi, pemeriksaan rentang nilai yang masuk akal, penulisan kesimpulan kebijakan sederhana, dan penandaan asumsi model. Kedalaman: setiap jawaban disertai satu kalimat penafsiran dan satu pemeriksaan kewajaran sebelum disimpulkan. Notasi: penulisan hasil optimum beserta satuan dan penafsiran arah perubahan keuntungan. Asumsi dan batas: model deterministik sederhana; ketidakpastian dan analisis kepekaan berbasis data ada di Buku 17. Kesalahan umum: melaporkan tingkat produksi optimum tanpa satuan dan rentang keberlakuan, serta menyimpulkan kebijakan umum dari model yang sangat sederhana. Keterkaitan: menutup Bab 10 dan menyambung ke penerapan gerak pada Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Gerak Lurus: Hubungan Posisi, Kecepatan, dan Percepatan</strong></summary>
+
+**Fokus:** Menghubungkan posisi, kecepatan, dan percepatan sebagai turunan pertama dan kedua.
+
+**Capaian:** Pembaca mampu menentukan kecepatan dari fungsi posisi, percepatan dari kecepatan, serta menafsirkan tanda dan besar keduanya pada gerak lurus.
+
+**Batas:** Gerak lurus satu dimensi dengan fungsi posisi yang dapat didiferensiasi; kinematika bidang dan vektor ada di Buku 12 serta penerapan pada dinamika di Buku 16.
+
+<details>
+<summary>A. Posisi sebagai Fungsi Waktu dan Kecepatan sebagai Turunannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan fungsi kecepatan dari fungsi posisi dan menafsirkan tandanya. Cakupan: penentuan kecepatan rata-rata dan kecepatan sesaat dari fungsi posisi, penafsiran tanda kecepatan sebagai arah gerak, dan pembacaan grafik posisi terhadap waktu. Kedalaman: hubungan kecepatan dengan kemiringan grafik posisi ditekankan agar tafsir fisisnya terbaca. Notasi: penulisan s(t) beserta turunannya s′(t) atau ds/dt dan tanda sebagai arah gerak. Asumsi dan batas: gerak lurus satu dimensi dengan fungsi posisi yang dapat didiferensiasi; kinematika bidang ada di Buku 12. Kesalahan umum: menafsirkan kecepatan negatif sebagai kelambatan, padahal negatif menyatakan arah gerak yang berlawanan. Keterkaitan: melanjutkan Buku 3 Bab 2 dan 3 serta menjadi dasar subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Percepatan, Perlambatan, dan Analisis Tanda</summary>
+
+**Brief:** Tujuan: pembaca dapat menganalisis percepatan sebagai turunan kedua posisi dan membedakan percepatan dari perlambatan. Cakupan: penentuan percepatan dari kecepatan, syarat perlambatan ketika tanda kecepatan dan percepatan berlawanan, dan penafsiran pada grafik. Kedalaman: pembedaan percepatan dan perlambatan diperjelas melalui tabel tanda agar tidak tertukar. Notasi: penulisan a(t) = s″(t) beserta syarat tanda untuk gerak dipercepat dan diperlambat. Asumsi dan batas: gerak satu dimensi; gerak dengan percepatan berubah arah dan kinematika vektor ada di Buku 12. Kesalahan umum: menyamakan percepatan negatif dengan perlambatan tanpa memeriksa tanda kecepatannya. Keterkaitan: melanjutkan subbab A dan menyiapkan masalah nilai ekstrem gerak pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Kapan Benda Berhenti, Berbalik, dan Menempuh Jarak Terjauh</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan waktu berhenti, titik balik, dan jarak tempuh melalui analisis turunan. Cakupan: penyelesaian s′(t) sama dengan nol, penentuan selang gerak maju dan mundur, penghitungan jarak tempuh sebagai jumlah nilai mutlak perpindahan, dan pemeriksaan hasil secara numerik. Kedalaman: jarak tempuh dibedakan dari perpindahan melalui contoh yang memuat titik balik. Notasi: penulisan waktu berhenti, titik balik, perpindahan, dan jarak tempuh beserta satuannya. Asumsi dan batas: fungsi posisi yang mulus; gerak dengan tumbukan atau perubahan gaya mendadak ada di Buku 16. Kesalahan umum: menjumlahkan perpindahan tanpa memperhitungkan perubahan arah sehingga jarak tempuh salah, dan melupakan satuan waktu pada hasil. Keterkaitan: melanjutkan subbab B dan menyiapkan nilai ekstrem gerak pada subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Laju Terkait Berganda dan Model Kontekstual Berbasis Turunan</strong></summary>
+
+**Fokus:** Menyelesaikan masalah laju terkait berganda dan menyusun model kontekstual berbasis turunan.
+
+**Capaian:** Pembaca mampu menangani beberapa besaran yang berubah bersama, memakai relasi geometri majemuk, dan memeriksa satuan serta kewajaran hasil.
+
+**Batas:** Masih berbasis turunan langsung tanpa persamaan diferensial; model dinamis penuh dan persamaan diferensial ada di Buku 16 Bab 11.
+
+<details>
+<summary>A. Kerangka Umum Laju Terkait: Menetapkan Besaran dan Relasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun kerangka sistematis untuk masalah laju terkait yang memuat beberapa besaran. Cakupan: penetapan besaran dan satuannya, penulisan relasi geometri, pendiferensiasian terhadap waktu, dan penentuan laju yang diminta. Kedalaman: kerangka diringkas menjadi langkah baku yang selalu dijalankan sebelum menghitung. Notasi: penulisan setiap laju dalam bentuk turunan terhadap waktu beserta satuannya. Asumsi dan batas: relasi dalam bentuk persamaan elementer; sistem yang memerlukan persamaan diferensial ada di Buku 16. Kesalahan umum: mendiferensiasikan terhadap besaran yang salah, dan melupakan penggunaan aturan rantai terhadap waktu. Keterkaitan: melanjutkan Bab 7 dan Buku 4 Bab 10 serta menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Relasi Majemuk: Bola, Kerucut, dan Geometri Bertingkat</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani masalah laju terkait dengan relasi geometri bertingkat. Cakupan: laju pada bola dan kerucut, hubungan serupa segitiga, penentuan laju perubahan besaran antara, dan pemeriksaan satuan hasil. Kedalaman: penyelesaian menampilkan relasi utama lebih dahulu, lalu menurunkan relasi turunan agar alurnya jelas. Notasi: penulisan volume, jari-jari, dan tinggi sebagai fungsi waktu beserta lajunya masing-masing. Asumsi dan batas: bentuk geometri ideal; bentuk nyata dengan perubahan tak seragam ada di buku terapan. Kesalahan umum: menganggap laju jari-jari dan laju tinggi selalu sama, dan mengabaikan faktor skala geometri yang muncul setelah substitusi. Keterkaitan: melanjutkan subbab A dan menyiapkan masalah sudut serta pengamatan pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Masalah Sudut, Bayangan, dan Pengamatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan laju terkait yang melibatkan sudut pandang dan bayangan. Cakupan: laju perubahan sudut, panjang bayangan dan gerak bayangan pada bidang, hubungan jarak-jarak melalui fungsi trigonometri, dan penafsiran hasil. Kedalaman: hasil ditafsirkan dalam konteks pengamatan agar pembaca menilai kewajaran nilainya. Notasi: penulisan sudut sebagai fungsi waktu beserta laju sudut dalam radian per satuan waktu. Asumsi dan batas: geometri bidang sederhana dengan sudut kecil bila diperlukan; optika dan pemodelan bayangan nyata ada di buku bidang. Kesalahan umum: menurunkan fungsi trigonometri tanpa memperhatikan satuan radian pada laju sudut, dan salah menentukan sudut tetap serta sudut berubah. Keterkaitan: melanjutkan subbab B dan menyiapkan model dinamis sederhana pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Model Dinamis Sederhana tanpa Persamaan Diferensial</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun model perubahan sederhana yang masih dapat diselesaikan dengan turunan langsung. Cakupan: model tangki dengan laju masuk dan keluar diketahui, model populasi dengan laju relatif, dan model biaya atau pendapatan yang berubah terhadap waktu. Kedalaman: penyelesaian dibatasi pada relasi yang telah diketahui sehingga tidak memerlukan penyelesaian persamaan diferensial. Notasi: penulisan besaran sebagai fungsi waktu beserta lajunya dan satuan yang konsisten. Asumsi dan batas: relasi tersedia secara eksplisit; model dengan laju yang bergantung pada besaran itu sendiri ada di Buku 16 Bab 11. Kesalahan umum: memaksakan model setelah rentang keberlakuannya berakhir, dan mengabaikan konsistensi satuan saat menggabungkan beberapa relasi. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Satuan, Tanda, dan Kewajaran Model Berganda</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil masalah laju terkait berganda secara sistematis. Cakupan: penelusuran satuan setiap laju, pemeriksaan arah perubahan antar besaran, pengujian dengan angka bulat sederhana, dan penandaan asumsi. Kedalaman: pemeriksaan menyeluruh dilakukan karena masalah berganda rentan terhadap kesalahan substitusi. Notasi: penulisan tabel besaran, satuan, dan lajunya sebagai alat verifikasi. Asumsi dan batas: verifikasi analitik dan numerik sederhana; audit berbasis perangkat lunak ada di Buku 17. Kesalahan umum: melaporkan laju tanpa satuan dan menerima hasil yang bertentangan dengan arah perubahan yang jelas dari konteks. Keterkaitan: menutup Bab 12 dan menyiapkan analisis integral pada Buku 6.
+
+</details>
+
+</details>
 </details>
 
 <details>
