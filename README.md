@@ -57,30 +57,6 @@ Tabel kode empat huruf untuk ke-13 kategori tertulis satu kali di # 4 subbagian 
 </details>
 
 <details>
-<summary>C. Status blueprint siap produksi</summary>
-
-Status blueprint siap produksi (terverifikasi pada origin/main):
-
-```
-SIAP   : BLUEPRINT PRODUKSI EBOOK/FISIKA/Mekanika.md
-         283.502 byte | 36 buku | 154 bab | 770 subbab | 770 Brief | toggle 960:960
-         CATATAN: hanya BUKU 1 sampai 11 yang berisi.
-         Buku 12 sampai 36 = kerangka kosong (0 bab, 0 subbab, 0 Brief).
-
-RUSAK  : BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Calculus.md
-         dulu  (2155de2) : 1.061.493 byte | 18 buku | 261 bab | 1.312 subbab  (JADI)
-         kini  (main)    :     6.633 byte | 36 buku |   0 bab |     0 subbab  (KOSONG)
-         Isi lama MASIH BISA dipulihkan:
-             git show '2155de2:BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Calculus.md'
-         (perintah ini sudah diuji Auditor dan mengembalikan 1.061.493 byte)
-
-Sisanya: 230 berkas blueprint lain di main berukuran 0 sampai 6.633 byte, semuanya
-         kerangka judul. TIDAK ADA yang siap produksi.
-```
-
-</details>
-
-<details>
 <summary>D. Struktur satu berkas blueprint</summary>
 
 Satu berkas blueprint tersusun dalam hierarki: Buku -> Bab -> Subbab -> Brief. Setiap Buku memuat metadata buku; setiap Bab memuat metadata bab; setiap Subbab memuat tepat satu Brief, yaitu instruksi produksi naskah subbab itu. Komponen Brief sebagai aturan penulisan naskah tertulis di # 5 subbagian C.
@@ -133,12 +109,7 @@ Contoh:
 <details>
 <summary>C. Tabel kode subjek siap produksi</summary>
 
-Saat ini HANYA satu subjek yang siap:
-
-- MECH  FISIKA/Mekanika.md  -> Buku 01 sampai 11 SIAP; Buku 12 sampai 36 BELUM BERISI
-- CALC  MATEMATIKA/Calculus.md -> BELUM SIAP, blueprint kosong (lihat # 3 subbagian C)
-
-Kode subjek baru ditambahkan ke tabel ini HANYA setelah blueprint-nya selesai diisi.
+Kode subjek baru ditambahkan ke tabel ini setelah kesiapan blueprint diverifikasi berdasarkan isi file aktual.
 
 </details>
 
