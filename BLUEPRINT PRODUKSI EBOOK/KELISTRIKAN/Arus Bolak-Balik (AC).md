@@ -6669,3 +6669,726 @@
 **Simpulan buku:** Kopling magnetik antar kumparan dikuantifikasi oleh induktansi bersama M dan koefisien kopling k = M/√(L₁L₂) yang terbatas antara nol dan satu sebagai konsekuensi syarat energi nonnegatif. Konvensi titik menetapkan polaritas tegangan imbas sehingga suku kopling ±jωM masuk secara konsisten ke persamaan fasor, energi, dan matriks analisis mesh maupun node, dengan metode selisih seri L_a − L_b = 4M sebagai cara ukur praktisnya. Di atas kopling sempurna berdiri transformator ideal dengan tiga relasi eksak yaitu tegangan sebanding lilitan, arus berbanding terbalik, dan daya masuk sama dengan daya keluar, yang melahirkan refleksi impedansi a² Z_L sebagai alat analisis dan penyamaan impedansi untuk transfer daya maksimum. Autotransformator menawarkan keuntungan ukuran melalui perpindahan daya konduktif dengan harga ketiadaan penyekatan galvanik yang berisiko keselamatan. Pada penerapan sinyal, model ideal dibatasi rentang frekuensi oleh magnetisasi di bawah dan parasit bocor serta kapasitansi di atas, dan studi kasus penyamaan impedansi audio menunjukkan alur lengkap dari spesifikasi sampai rencana verifikasi eksperimental. Buku 10 akan membawa seluruh alat ini ke sistem tiga fasa.
 
 </details>
+<details>
+<summary><strong>Buku 10: Sistem Tiga Fasa: Sumber, Beban, dan Pengukuran Daya</strong></summary>
+
+**Fokus:** Sumber tiga fasa seimbang dan pemisahan 120 derajat, urutan fasa positif dan negatif, hubungan bintang dan delta, relasi besaran garis-fasa beserta faktor √3, analisis per fasa beban bintang dan delta seimbang, konversi beban bintang-delta, daya tiga fasa P, Q, dan S, pengukuran daya dengan metode tiga wattmeter dan dua wattmeter, beban tak seimbang dan arus netral, dampak praktis ketidakseimbangan, serta studi kasus berangka penyeimbangan beban.
+
+**Posisi dalam seri:** Buku kesepuluh dari dua belas; mengangkat analisis fasor satu fasa Buku 2 sampai Buku 5 menjadi sistem tiga fasa, memakai transformator ideal Buku 9 sebagai konteks sumber dan beban tiga fasa, serta menunaikan rujukan maju Buku 1 sampai Buku 9 tentang besaran garis, faktor √3, rumus √3 V_L I_L, neraca daya tiga fasa, dan pembacaan wattmeter tiga fasa; harmonisa dan kualitas daya pada sistem tiga fasa menjadi Buku 11 dan pengukuran daya tiga fasa di laboratorium menjadi Buku 12.
+
+**Prasyarat:** Buku 2 untuk bilangan kompleks, operasi fasor, konjugasi, dan penjumlahan fasor khususnya Bab 9 dan Bab 13; Buku 3 untuk impedansi, reaktansi, dan gabungan elemen; Buku 4 untuk analisis node dan mesh fasor khususnya Bab 3; Buku 5 untuk daya satu fasa, faktor daya, daya kompleks, dan pengantar wattmeter; Buku 6 untuk konteks praktik instalasi satu fasa; Buku 9 untuk transformator ideal.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 6 jalur inti motivasi, sumber seimbang, urutan fasa, hubungan bintang, hubungan delta, dan asal faktor √3; Bab 7 sampai Bab 9 analisis per fasa beban seimbang dan konversi bintang-delta; Bab 10 sampai Bab 11 daya tiga fasa dan skala besaran sistem; Bab 12 sampai Bab 13 pengukuran daya metode tiga wattmeter dan dua wattmeter; Bab 14 sampai Bab 15 beban tak seimbang, arus netral, dampak praktis, dan studi kasus berangka.
+
+**Capaian pembelajaran:** Pembaca mampu menjelaskan keunggulan sistem tiga fasa atas satu fasa, menulis ekspresi waktu dan fasor tegangan tiga fasa seimbang, menentukan urutan fasa, mengonversi besaran garis dan fasa pada hubungan bintang dan delta, menganalisis beban seimbang dengan rangkaian ekivalen satu fasa, melakukan konversi impedansi bintang-delta, menghitung daya P, Q, dan S tiga fasa dengan besaran garis maupun fasa, menentukan faktor daya dari bacaan dua wattmeter termasuk menafsirkan bacaan negatif, menghitung arus netral beban tak seimbang dengan penjumlahan fasor dan analisis node, serta menilai dampak praktis ketidakseimbangan dan menyusun rekomendasi penyeimbangan berangka.
+
+**Batas cakupan:** Aliran daya, stabilitas, dan keandalan sistem belum dibahas dan milik berkas Sistem Tenaga Listrik; komponen simetris dan pengaman belum dibahas dan milik berkas Proteksi dan Pengaman Listrik; detail konstruksi transformator tiga fasa milik berkas Transformator; detail praktis alat ukur milik Buku 12; motor tiga fasa hanya disebut sebagai contoh beban dengan detail milik berkas Mesin Listrik; harmonisa dan distorsi pada sistem tiga fasa milik Buku 11.
+
+<details>
+<summary><strong>Bab 1: Motivasi Sistem Tiga Fasa dibandingkan Sistem Satu Fasa</strong></summary>
+
+**Fokus bab:** Alasan rasional pemilihan sistem tiga fasa: daya sesaat total yang konstan, material penghantar yang lebih hemat, kemampuan menghasilkan medan putar, skala daya yang dilayani, dan peta besaran fasa-garis-netral.
+
+**Capaian bab:** Pembaca mampu menjelaskan kekonstanan daya sesaat total pada beban seimbang, membandingkan kebutuhan penghantar sistem satu fasa dan tiga fasa, menggambarkan asal medan putar, membedakan skala daya kedua sistem, dan mendefinisikan besaran fasa, garis, serta netral.
+
+**Batas bab:** Medan putar hanya gambaran dengan detail milik berkas Mesin Listrik; perbandingan material memakai asumsi penyederhanaan sedangkan pemilihan penghantar rinci milik Buku 6 dan berkas Transmisi dan Distribusi Tenaga Listrik; penurunan relasi garis-fasa menjadi Bab 4 dan Bab 5.
+
+<details>
+<summary>A. Daya Sesaat Total yang Konstan pada Beban Tiga Fasa Seimbang</summary>
+
+**Brief:** Tujuan: pembaca dapat menunjukkan bahwa daya sesaat total beban tiga fasa seimbang bernilai konstan dan sama dengan daya rata-ratanya. Cakupan: daya sesaat satu fasa p = v i yang berdenyut pada dua kali frekuensi dan sempat bernilai nol setiap setengah periode sesuai ulasan Buku 5; daya total tiga fasa sebagai jumlah tiga daya denyut yang saling bergeser 120 derajat; identitas trigonometri sudut ganda yang menghasilkan komponen denyut cos(2ωt + θ) terpisah 120 derajat sehingga jumlahnya nol oleh sifat tiga fasor seimbang; hasil akhir p total = 3 V_f I_f cos φ yang konstan dengan V_f dan I_f tegangan serta arus efektif per fasa dan φ sudut impedansi beban; konsekuensi fisis motor tiga fasa menerima torsi tanpa denyutan daya; dan verifikasi numerik dua saat berbeda yang memberi jumlah sama. Kedalaman: satu penurunan terpandu dan satu verifikasi numerik dua saat. Notasi: p dalam watt; V_f volt dan I_f ampere efektif per fasa didefinisikan pada kemunculan pertama; φ radian atau derajat konsisten; ω rad/s. Asumsi dan batas: beban seimbang dengan impedansi identik ketiga fasa; kasus tak seimbang yang dayanya berdenyut menjadi Bab 14; penurunan memakai identitas trigonometri prasyarat Buku 1 dan Buku 2. Kesalahan umum: mengira daya konstan total berarti daya tiap fasa juga konstan padahal tiap fasa tetap berdenyut dan yang konstan hanyalah jumlahnya. Keterkaitan: denyutan daya satu fasa dipakai dari Buku 5; sifat jumlah tiga fasor nol dipakai dari Buku 2 Bab 13; penerapan pada motor milik berkas Mesin Listrik; rumus daya tiga fasa diturunkan rinci pada Bab 10.
+
+</details>
+
+<details>
+<summary>B. Kebutuhan Material Penghantar yang Lebih Rendah untuk Daya Sama</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan kebutuhan material penghantar sistem satu fasa dan tiga fasa yang menyalurkan daya sama. Cakupan: dasar perbandingan: daya P sama, tegangan antar penghantar V sama, dan rugi penghantar sama; arus satu fasa I₁ = P/(V cos φ) lebih besar daripada arus tiga fasa I₃ = P/(√3 V cos φ) dengan faktor 1/√3 ≈ 0,577; penampang tiap penghantar tiga fasa boleh lebih kecil karena rugi sebanding arus kuadrat kali resistansi; hasil klasik: tiga kawat tiga fasa memerlukan sekitar 75 persen volume tembaga dua kawat satu fasa pada asumsi itu; arus netral nol pada beban seimbang menghapus kebutuhan penghantar balik seberat fasa; dan contoh numerik P = 12 kW, V = 380 V, cos φ = 0,9 yang memberi I₁ ≈ 35,1 A terhadap I₃ ≈ 20,3 A. Kedalaman: satu penurunan sederhana dan satu contoh perhitungan arus dua sistem. Notasi: P watt; V volt antar penghantar; I₁ dan I₃ ampere untuk satu fasa dan tiga fasa; √3 ≈ 1,732. Asumsi dan batas: keadaan tunak sinusoidal; angka 75 persen berlaku hanya pada asumsi perbandingan yang sama dan bukan klaim universal; ekonomi penghantar nyata melibatkan kekuatan mekanis dan pemasangan milik Buku 6 dan berkas Transmisi dan Distribusi Tenaga Listrik. Kesalahan umum: mengklaim tiga fasa selalu menghemat 25 persen tembaga tanpa memeriksa asumsi atau lupa bahwa tiga fasa memakai tiga penghantar terhadap dua pada satu fasa. Keterkaitan: rumus daya tiga fasa dipakai dari Bab 10 subbab B; pemilihan penghantar dari arus dan rugi menjadi Buku 6; skala ekonomi transmisi milik berkas Transmisi dan Distribusi Tenaga Listrik.
+
+</details>
+
+<details>
+<summary>C. Kemampuan Menghasilkan Medan Putar untuk Motor (gambaran; detail milik berkas Mesin Listrik)</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan asal medan putar dari kombinasi tiga arus yang terpisah waktu dan tiga belitan yang terpisah ruang. Cakupan: tiga belitan identik yang dipasang terpisah 120 derajat ruang pada stator; tiga arus seimbang terpisah 120 derajat waktu menghasilkan gaya magnetomotor yang resultannya bermagnitudo konstan dan berputar pada kecepatan sinkron; rumus kecepatan sinkron n_s = 120 f / p dalam rpm dengan f frekuensi hertz dan p jumlah kutub; contoh numerik f = 50 Hz dan p = 4 memberi n_s = 1500 rpm serta p = 2 memberi 3000 rpm; konsekuensi motor tiga fasa mampu memulai sendiri tanpa belitan bantu dan kapasitor seperti motor satu fasa; dan pernyataan tegas bahwa uraian ini gambaran sedangkan analisis medan putar, torsi, dan unjuk kerja motor penuh milik berkas Mesin Listrik. Kedalaman: satu uraian deskriptif dan dua perhitungan kecepatan sinkron. Notasi: n_s rpm; f hertz; p jumlah kutub tanpa satuan; rumus 120 f / p dinyatakan pada kemunculan pertama. Asumsi dan batas: arus sinusoidal seimbang dan belitan seragam; harmonisa pasokan mengubah medan putar dan menjadi Buku 11; konstruksi dan karakteristik motor milik berkas Mesin Listrik. Kesalahan umum: menukar sudut listrik dengan sudut mekanis sehingga motor empat kutub terhitung berputar 3000 rpm. Keterkaitan: sumber tiga fasa yang memasok belitan menjadi Bab 2; pengaruh urutan fasa pada arah putar menjadi Bab 3 subbab D; motor satu fasa dan belitan bantunya menjadi Buku 6 dan berkas Mesin Listrik.
+
+</details>
+
+<details>
+<summary>D. Skala Daya yang Dilayani Sistem Satu Fasa dan Tiga Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan skala daya yang secara praktis dilayani sistem satu fasa dan tiga fasa. Cakupan: rumah tangga di Indonesia lazim dilayani satu fasa 220 V, ratusan VA sampai puluhan kVA; sistem tiga fasa dengan tegangan garis 380 V melayani pelanggan bisnis dan industri dari puluhan kVA sampai MVA; alasannya: di atas puluhan kVA arus satu fasa terlalu besar sehingga penghantar mahal dan pembagian fasa distribusi timpang; beban besar seperti motor dan tanur industri hampir selalu tiga fasa; ilustrasi numerik daya 22 kVA pada 220 V satu fasa menarik 100 A sedangkan daya sama pada 380 V tiga fasa menarik hanya sekitar 33,4 A; dan catatan bahwa angka penggolongan pelanggan dan tarif resmi perlu verifikasi data utilitas serta perlu verifikasi regulasi yang berlaku. Kedalaman: dua perhitungan arus dan satu pemetaan skala deskriptif. Notasi: S dalam VA dan kVA; V volt; I ampere efektif; konversi satu fasa I = S/V dan tiga fasa I = S/(√3 V) dipakai sebagai perkenalan dan diturunkan Bab 10. Asumsi dan batas: angka tegangan nominal 220/380 V yang umum dinyatakan; nilai nyata di titik pasang bervariasi dan perlu verifikasi pengukuran lapangan; penggolongan pelanggan resmi milik dokumen regulasi. Kesalahan umum: memaksakan beban besar tiga fasa ke sambungan satu fasa dengan alasan daya terpasang cukup padahal arus dan keseimbangan fasa menjadi korban. Keterkaitan: rumus arus tiga fasa dipakai dari Bab 10 subbab B; jaringan distribusi dan penyeimbangan bebannya menjadi Bab 14; sisi formal penyediaan tenaga milik berkas Sistem Tenaga Listrik.
+
+</details>
+
+<details>
+<summary>E. Peta Besaran Sistem Tiga Fasa: Fasa, Garis, dan Netral</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun peta besaran sistem tiga fasa dan membedakan besaran fasa, garis, dan netral. Cakupan: definisi tegangan fasa V_f sebagai tegangan pada satu elemen fasa atau antara fasa dan netral serta arus fasa I_f sebagai arus yang mengalir pada satu elemen fasa; definisi tegangan garis V_L sebagai tegangan antara dua penghantar fasa dan arus garis I_L sebagai arus pada satu penghantar fasa; arus netral I_N sebagai arus pada penghantar netral bila ada; pratinjau relasi bintang I_L = I_f dan V_L = √3 V_f serta relasi delta V_L = V_f dan I_L = √3 I_f yang keduanya diturunkan pada Bab 4 dan Bab 5; pasangan angka lazim Indonesia V_f = 220 V dan V_L = 380 V yang memenuhi √3 × 220 ≈ 381; dan pentingnya disiplin menuliskan besaran mana yang dimaksud karena kekeliruan memilih V_f terhadap V_L menjadi sumber galat paling umum perhitungan tiga fasa. Kedalaman: dua latihan identifikasi besaran dari gambar rangkaian. Notasi: subskrip f untuk besaran fasa, L untuk garis, dan N untuk netral didefinisikan pada kemunculan pertama; V volt dan I ampere. Asumsi dan batas: peta berlaku untuk sistem tiga kawat dan empat kawat; hubungan delta tidak memiliki netral; penurunan dan pergeseran sudut 30 derajat tidak diulang di sini dan menjadi Bab 4 serta Bab 5. Kesalahan umum: membaca angka 380 V pada pelat nama lalu memakainya sebagai V_f dalam rumus per fasa sehingga arus salah sebesar faktor √3. Keterkaitan: angka 220 V menyambung konteks Buku 1 Bab 1; relasi bintang diturunkan Bab 4 dan relasi delta Bab 5; pemakaian dalam rumus daya menjadi Bab 10 subbab B.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Sumber Tiga Fasa Seimbang dan Pemisahan 120 Derajat</strong></summary>
+
+**Fokus bab:** Sumber tiga fasa seimbang: tiga gaya gerak listrik dengan amplitudo dan frekuensi sama yang terpisah 120 derajat, dalam bentuk gelombang waktu maupun fasor, beserta sifat jumlah nolnya.
+
+**Capaian bab:** Pembaca mampu menulis ekspresi waktu dan fasor tegangan tiga fasa, menjelaskan pemisahan 120 derajat, membuktikan jumlah tiga tegangan seimbang selalu nol, dan mengerjakan contoh penulisan dengan angka nyata.
+
+**Batas bab:** Urutan fasa baru disebut sepintas dengan rincian Bab 3; konstruksi internal generator milik berkas Pembangkit Tenaga Listrik dan berkas Mesin Listrik; sambungan belitan transformator sisi sumber milik berkas Transformator.
+
+<details>
+<summary>A. Tiga Gaya Gerak Listrik dengan Amplitudo dan Frekuensi Sama</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan asal tiga gaya gerak listrik yang sama amplitudo dan frekuensi namun terpisah fasa. Cakupan: tiga belitan identik pada stator terpisah 120 derajat ruang; medan rotor berputar menginduksi gaya gerak listrik berpuncak E_m dan berfrekuensi sama pada tiap belitan karena fluks yang sama memotong semua belitan pada kecepatan putar sama; asal pemisahan waktu dari posisi ruang yaitu belitan yang terletak 120 derajat di belakang mencapai puncak sepertiga periode kemudian; tegangan sisi distribusi berasal dari sekunder transformator tiga fasa dengan model ideal Buku 9, detail konstruksi milik berkas Transformator; dan ekspresi waktu e_a = E_m sin ωt, e_b = E_m sin(ωt − 120°), e_c = E_m sin(ωt + 120°) untuk urutan positif a-b-c. Kedalaman: satu uraian asal mula dan satu latihan menuliskan ketiga ekspresi dari data nominal. Notasi: e tegangan sesaat volt; E_m nilai puncak volt; ω = 2πf kecepatan sudut rad/s didefinisikan pada kemunculan pertama; subskrip a, b, c label fasa. Asumsi dan batas: sumber ideal dengan belitan identik dan fluks celah udara seragam; ketidaksempurnaan generator nyata perlu verifikasi pengukuran lapangan; konstruksi mesin milik berkas Pembangkit Tenaga Listrik dan berkas Mesin Listrik. Kesalahan umum: mengira tiga tegangan berbeda frekuensi karena puncaknya terjadi pada waktu berbeda padahal yang berbeda hanya sudut fasanya. Keterkaitan: konsep frekuensi dan periode dipakai dari Buku 1; medan putar sebagai penyebab digambarkan Bab 1 subbab C; pemisahan sudut dikuantifikasi subbab B.
+
+</details>
+
+<details>
+<summary>B. Pemisahan Sudut 120 Derajat antar Fasor Tegangan Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat merepresentasikan pemisahan 120 derajat dalam bentuk fasor dan memahami alasan pemilihan sudut itu. Cakupan: representasi tiap tegangan sinusoidal sebagai fasor dengan panjang nilai efektif dan sudut fasa awal; penulisan fasor urutan positif V_an = V_f ∠0°, V_bn = V_f ∠−120°, dan V_cn = V_f ∠+120°; alasan pemisahan tepat 120 derajat yaitu satu lingkaran penuh dibagi jumlah fasa sehingga ketiga fasor simetris dan berjumlah nol; hubungan pergeseran waktu dan sudut yaitu sepertiga periode yang pada f = 50 Hz berarti 6,67 ms; pembedaan fasor tertinggal bersudut negatif dan mendahului bersudut positif terhadap fasor acuan; dan verifikasi bahwa ketiga sudut berjarak tepat 120 derajat mengelilingi lingkaran. Kedalaman: dua latihan konversi pergeseran waktu ke sudut fasor dan sebaliknya. Notasi: V_f volt efektif per fasa; lambang ∠ untuk sudut fasor derajat didefinisikan pada kemunculan pertama; T = 1/f periode sekon. Asumsi dan batas: sumber seimbang sempurna; penyimpangan sudut kecil pada sumber nyata mempengaruhi mutu daya dan pengukurannya milik Buku 12. Kesalahan umum: menuliskan fasa ketiga sebagai ∠−240° tanpa menyadari kesamaannya dengan ∠+120° lalu menghitung selisih sudut dua kali. Keterkaitan: representasi fasor dipakai dari Buku 2; sifat jumlah nol dibuktikan subbab D; akibat menukar urutan fasa menjadi Bab 3 subbab B.
+
+</details>
+
+<details>
+<summary>C. Bentuk Gelombang Waktu dan Bentuk Fasor Ketiga Tegangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar dan membaca bentuk gelombang waktu serta diagram fasor tegangan tiga fasa secara berpasangan. Cakupan: sketsa tiga sinus amplitudo sama yang puncaknya terpisah sepertiga periode; diagram fasor tiga vektor berjarak 120 derajat yang berputar berlawanan arah jarum jam terhadap sumbu acuan; cara membaca nilai sesaat ketiga fasa pada saat tertentu misalnya ωt = 90° ketika fasa a berada di puncak sedangkan fasa b dan c sama-sama bernilai −0,5 dari puncak; korespondensi proyeksi fasor pada sumbu vertikal dengan nilai sesaat gelombang; latihan membaca diagram untuk tiga waktu pilihan; dan kegunaan memeriksa diagram fasor sebagai sanity check sebelum perhitungan numerik panjang. Kedalaman: dua latihan membaca nilai sesaat dan satu latihan menggambar diagram fasor. Notasi: ωt dinyatakan derajat atau radian secara konsisten dalam satu pengerjaan; E_m = √2 V_f untuk sinusoidal mengikuti relasi Buku 1. Asumsi dan batas: gelombang sinusoidal seimbang; bentuk gelombang terdistorsi mempunyai diagram fasor berbeda dan menjadi Buku 11. Kesalahan umum: menghitung nilai fasa b pada ωt = 90° sebagai sin(90° − 120°) lalu menghilangkan tanda negatif sehingga menyimpulkan fasa b dan c bernilai +0,5. Keterkaitan: gelombang sinus dan nilai efektif dipakai dari Buku 1; representasi fasor dipakai dari Buku 2; contoh angka nyata dihitung pada subbab E.
+
+</details>
+
+<details>
+<summary>D. Jumlah Ketiga Tegangan Seimbang Selalu Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat membuktikan jumlah tiga tegangan seimbang bernilai nol secara sesaat maupun fasorial serta menyatakan konsekuensinya. Cakupan: bukti trigonometri memakai identitas cos x + cos(x − 120°) + cos(x + 120°) = 0 yang berlaku untuk semua x; bukti geometri tiga fasor sama panjang terpisah 120 derajat yang membentuk segitiga tertutup sehingga resultannya nol; pernyataan bahwa sifat sama berlaku untuk jumlah tiga tegangan garis yang juga seimbang; konsekuensi pertama titik bintang sumber dapat dihubungkan ke tanah tanpa beda potensial melintasi sambungan itu dan penghantar netral beban seimbang tidak berarus sebagaimana dirinci Bab 7; konsekuensi kedua tidak ada arus sirkulasi dalam loop delta tertutup sumber seimbang; dan penyambungan eksplisit ke kasus hasil nol penjumlahan tiga sinus Buku 2 Bab 13. Kedalaman: dua bukti dan satu latihan konsekuensi loop delta tertutup. Notasi: x = ωt derajat; identitas trigonometri dinyatakan sebelum dipakai; jumlah fasor ditulis V_an + V_bn + V_cn = 0. Asumsi dan batas: keseimbangan amplitudo dan pemisahan sudut tepat; sumber atau beban tak seimbang menghasilkan jumlah tak nol yang muncul sebagai tegangan pergeseran netral pada Bab 14. Kesalahan umum: menerapkan sifat jumlah nol pada sistem tak seimbang atau pada frekuensi berbeda sehingga kesimpulan analisis runtuh. Keterkaitan: menyambung langsung kasus hasil nol Buku 2 Bab 13; arus netral nol pada beban seimbang menjadi Bab 7 subbab D; pergeseran tegangan titik netral menjadi Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Menulis Ekspresi Waktu Tegangan Tiga Fasa dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis lengkap ekspresi waktu dan fasor tegangan tiga fasa dari data nominal yang diberikan. Cakupan: data sistem V_f = 220 V dan f = 50 Hz; langkah menghitung puncak E_m = √2 × 220 ≈ 311 V; langkah menghitung kecepatan sudut ω = 2π × 50 ≈ 314,2 rad/s; penulisan v_an = 311 sin(314,2 t) volt, v_bn = 311 sin(314,2 t − 120°) volt, dan v_cn = 311 sin(314,2 t + 120°) volt untuk urutan positif a-b-c; penulisan bentuk fasor V_an = 220 ∠0°, V_bn = 220 ∠−120°, dan V_cn = 220 ∠+120° volt; verifikasi jumlah nilai sesaat pada t = 0 yaitu 0 + (−269,3) + 269,3 ≈ 0 sebagai pemeriksaan; dan latihan menulis ulang seluruh ekspresi untuk urutan negatif serta untuk nominal 230/400 V. Kedalaman: satu contoh penuh lima langkah dan dua latihan variasi. Notasi: t sekon; ω rad/s; E_m volt; argumen sinus dinyatakan dengan konversi derajat-radian eksplisit. Asumsi dan batas: fasa a dipilih sebagai acuan bersudut nol dan pilihan acuan bersifat bebas tanpa mengubah relasi fisis; nominal 230/400 V berlaku di sebagian sistem dan perlu verifikasi regulasi setempat. Kesalahan umum: mencampur radian dan derajat dalam satu argumen sinus misalnya menulis 314,2 t − 120 dengan maksud derajat padahal 314,2 t dalam radian. Keterkaitan: relasi puncak dan efektif dipakai dari Buku 1; notasi fasor dipakai dari Buku 2; penulisan urutan diverifikasi Bab 3 subbab B.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Urutan Fasa Positif dan Negatif</strong></summary>
+
+**Fokus bab:** Konsep urutan fasa, pembedaan urutan positif dan negatif, cara menentukannya dari diagram fasor atau gelombang, serta pengaruhnya pada arah putar motor dan praktik instalasi.
+
+**Capaian bab:** Pembaca mampu mendefinisikan urutan fasa dari urutan puncak, menulis kedua set fasor urutan, menentukan urutan dari diagram, menjelaskan akibat penukaran dua fasa, dan menyatakan konsekuensi praktis urutan terbalik.
+
+**Batas bab:** Alat ukur urutan fasa hanya dikenalkan dengan rincian milik Buku 12; mekanisme putar motor gambaran mengikuti Bab 1 subbab C dan milik berkas Mesin Listrik; relai pengaman urutan dan gagal fasa milik berkas Proteksi dan Pengaman Listrik.
+
+<details>
+<summary>A. Definisi Urutan Fasa sebagai Urutan Puncak Tegangan</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan urutan fasa secara operasional dari urutan puncak tegangan yang melewati satu titik pengamatan. Cakupan: pengertian urutan fasa sebagai urutan tiga tegangan fasa mencapai puncak positifnya secara bergiliran; pengamatan pada waktu tetap lalu penamaan urutan a-b-c bila setelah puncak fasa a datang puncak fasa b lalu fasa c; hubungan urutan dengan set sudut fasor yaitu urutan a-b-c berarti V_bn tertinggal 120 derajat dari V_an; kebebasan urutan terhadap pilihan acuan waktu karena menggeser acuan menggeser ketiga puncak secara sama tanpa mengubah urutan; pentingnya urutan bagi beban yang bergantung arah putar; dan latihan menentukan urutan dari tiga ekspresi waktu yang diberikan. Kedalaman: dua latihan menentukan urutan dari ekspresi waktu. Notasi: urutan ditulis a-b-c atau a-c-b; label fasa huruf kecil a, b, c; konsep tertinggal dan mendahului dipakai dari Buku 2. Asumsi dan batas: sistem seimbang dengan pemisahan 120 derajat; urutan pada sistem tak seimbang melibatkan komponen yang lebih rumit dan menjadi bagian komponen simetris milik berkas Proteksi dan Pengaman Listrik. Kesalahan umum: menamai urutan dari susunan fisik terminal pada papan hubung tanpa mengukur urutan puncak tegangan yang sebenarnya. Keterkaitan: sumber tiga fasa pembangkit tegangan menjadi Bab 2; pembacaan puncak pada gelombang memakai Bab 2 subbab C; kedua kemungkinan urutan dinamai pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Urutan Positif a-b-c dan Urutan Negatif a-c-b</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis set fasor kedua urutan fasa dan mengubah satu urutan menjadi lainnya. Cakupan: set urutan positif a-b-c yaitu V_an = V_f ∠0°, V_bn = V_f ∠−120°, dan V_cn = V_f ∠+120° sebagai konvensi baku seluruh penurunan buku ini kecuali dinyatakan lain; set urutan negatif a-c-b yaitu V_an = V_f ∠0°, V_cn = V_f ∠−120°, dan V_bn = V_f ∠+120° yang diperoleh dengan menukar label fasa b dan c; kesetaraan menukar sembarang dua label fasa dengan membalik urutan; verifikasi urutan dari urutan puncak waktu pada kedua set; pernyataan pengaruh urutan terhadap besaran yaitu magnitudo V_L = √3 V_f dan I_L = √3 I_f tidak berubah namun arah pergeseran 30 derajatnya berbalik; dan latihan menulis set urutan negatif dari set positif. Kedalaman: dua latihan penulisan set fasor dan satu latihan verifikasi arah pergeseran. Notasi: istilah urutan positif dan negatif didefinisikan pada kemunculan pertama; V_L dan I_L mengikuti peta Bab 1 subbab E. Asumsi dan batas: sumber seimbang; campuran komponen urutan pada kondisi tak seimbang menjadi bagian komponen simetris milik berkas Proteksi dan Pengaman Listrik. Kesalahan umum: mengubah tanda ketiga sudut fasor ketika membalik urutan padahal yang dilakukan hanyalah menukar dua fasa. Keterkaitan: fasor sumber dipakai dari Bab 2 subbab B; pergeseran 30 derajat yang berubah arah menjadi Bab 4 subbab D dan Bab 5 subbab D; pengaruh pada motor menjadi subbab D.
+
+</details>
+
+<details>
+<summary>C. Cara Menentukan Urutan Fasa dari Diagram Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan urutan fasa sumber yang tidak diketahui dari diagram fasor maupun dari bentuk gelombangnya. Cakupan: prosedur dari diagram fasor yaitu menetapkan acuan lalu mengamati urutan fasor yang melewati sumbu riil positif seiring rotasi berlawanan arah jarum jam; prosedur dari gelombang yaitu mencatat waktu puncak positif tiap fasa lalu mengurutkannya; contoh penuh pada f = 50 Hz dengan puncak a di t = 5 ms, b di t = 11,67 ms, dan c di t = 18,33 ms yang memberi urutan a-b-c serta perubahan kesimpulan bila label b dan c tertukar; pemeriksaan silang dari sudut fasor yaitu fasa bersudut −120° terhadap acuan adalah fasa yang datang kedua; pengenalan indikator urutan fasa sebagai alat lapangan dengan pemilihan dan prosedur pakainya milik Buku 12; dan latihan menentukan urutan dari dua diagram. Kedalaman: satu contoh penuh dan dua latihan penentuan urutan. Notasi: t milisekon; T = 20 ms pada 50 Hz; pergeseran antar fasa T/3 = 6,67 ms. Asumsi dan batas: sinusoidal seimbang; penentuan urutan pada gelombang terdistorsi memerlukan kehati-hatian dan menjadi Buku 11. Kesalahan umum: menyamakan arah gambar rotasi pada diagram statis dengan urutan puncak pada gelombang lalu menarik kesimpulan terbalik. Keterkaitan: pembacaan gelombang dipakai dari Bab 2 subbab C; sudut fasor dipakai dari Bab 2 subbab B; pengukuran urutan fasa di lapangan menjadi Buku 12.
+
+</details>
+
+<details>
+<summary>D. Pengaruh Urutan Fasa terhadap Arah Putar Motor Tiga Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa penukaran dua fasa membalik arah putar motor tiga fasa. Cakupan: arah medan putar mengikuti urutan fasa karena vektor resultan berputar menuju belitan yang menerima puncak berikutnya; urutan positif memutar medan ke satu arah dan rotor mengikutinya sedangkan urutan negatif membalik arah itu; cara membalik putar motor di lapangan yaitu menukar sembarang dua dari tiga penghantar pada terminal motor; akibat pada pompa, kipas, dan konveyor yang fungsinya bergantung arah karena putaran terbalik menurunkan unjuk kerja atau merusak; pernyataan bahwa uraian ini gambaran dan analisis penuh medan putar, torsi, serta pengasutan milik berkas Mesin Listrik; dan catatan keselamatan bahwa pekerjaan pada sambungan motor mengikuti prosedur berkas Keselamatan Kerja Kelistrikan. Kedalaman: satu uraian kausal dan satu latihan menentukan pasangan penghantar yang ditukar. Notasi: label penghantar a, b, c konsisten dengan label sumber; arah putar dinyatakan deskriptif searah atau berlawanan jarum jam dilihat dari sisi poros. Asumsi dan batas: motor induksi tiga fasa sebagai contoh wakil; motor satu fasa tidak terpengaruh urutan dengan cara ini dan menjadi berkas Mesin Listrik; relai pengaman urutan terbalik milik berkas Proteksi dan Pengaman Listrik. Kesalahan umum: menukar dua fasa di sisi sumber utama untuk membalik satu motor sehingga seluruh beban lain pada sumber itu ikut terbalik urutannya. Keterkaitan: gambaran medan putar dipakai dari Bab 1 subbab C; urutan didefinisikan subbab A dan B; akibat praktis urutan terbalik menjadi subbab E.
+
+</details>
+
+<details>
+<summary>E. Akibat Praktis Urutan Fasa Terbalik pada Instalasi</summary>
+
+**Brief:** Tujuan: pembaca dapat mendaftar akibat praktis urutan fasa terbalik dan prosedur standar penanganannya pada instalasi. Cakupan: akibat pertama motor tiga fasa berputar terbalik yang merusak fungsi pompa, kipas, lift, dan mesin produksi; akibat kedua sambungan alat ukur berarah seperti wattmeter memerlukan tafsir bacaan sebagaimana Bab 13; akibat ketiga relai pengaman urutan fasa trip dan menahan operasi peralatan; prosedur komisioning: periksa urutan dengan indikator urutan fasa sebelum motor disambung, lalu uji putar sesaat; koreksi standar berupa penukaran dua penghantar pada terminal beban yang bersangkutan bukan pada panel induk; dokumentasi hasil pemeriksaan urutan dalam berita acara komisioning; pemilihan dan pemakaian alat ukur urutan milik Buku 12; relai pengaman urutan milik berkas Proteksi dan Pengaman Listrik. Kedalaman: satu latihan menyusun urutan kerja komisioning dan satu latihan diagnosis masalah arah putar. Notasi: label lapangan L1, L2, L3 diperkenalkan sebagai padanan lazim a, b, c; istilah trip dipakai sebagai padanan lepasnya pemutus. Asumsi dan batas: instalasi tiga fasa tegangan rendah; prosedur tegangan menengah lebih ketat dan perlu verifikasi prosedur serta perlu verifikasi regulasi setempat. Kesalahan umum: mengoreksi urutan di panel induk sehingga beban lain yang sebelumnya normal ikut terbalik arah putarnya. Keterkaitan: pengaruh urutan pada motor dipakai dari subbab D; tafsir bacaan wattmeter menjadi Bab 13 subbab D; alat dan prosedur lapangan menjadi Buku 12 dan berkas Keselamatan Kerja Kelistrikan.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 4: Hubungan Bintang (Y): Relasi Tegangan dan Arus Garis-Fasa</strong></summary>
+
+**Fokus bab:** Hubungan bintang: konfigurasi titik bintang dan netral, kesamaan arus garis dengan arus fasa, penurunan fasorial tegangan garis √3 kali tegangan fasa, dan pergeseran 30 derajat.
+
+**Capaian bab:** Pembaca mampu menggambar konfigurasi bintang, menjelaskan I_L = I_f, menurunkan V_L = √3 V_f beserta pergeseran 30 derajat, dan menghitung ketiga tegangan garis dari tegangan fasa 220 V.
+
+**Batas bab:** Analisis beban bintang seimbang menjadi Bab 7; pentanahan titik bintang sisi distribusi milik berkas Transformator dan berkas Proteksi dan Pengaman Listrik; pembandingan dengan delta menjadi Bab 5.
+
+<details>
+<summary>A. Konfigurasi Titik Bintang dan Konduktor Netral</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar hubungan bintang dan mendefinisikan titik bintang serta peran konduktor netral. Cakupan: sambungan tiga elemen fasa identik pada satu titik bersama yang disebut titik bintang n; tiga ujung bebas yang terhubung ke penghantar garis a, b, c; sistem empat kawat bila konduktor netral menghubungkan titik bintang sumber N ke titik bintang beban n; definisi tegangan fasa sebagai V_an, V_bn, V_cn yaitu antara garis dan netral; praktik distribusi bahwa sekunder transformator distribusi lazim terhubung bintang dengan titik bintang ditanahkan memakai model ideal Buku 9 Bab 9 sedangkan konstruksi dan detail pentanahan milik berkas Transformator dan berkas Proteksi dan Pengaman Listrik; dan identifikasi jalur arus tiap fasa dari garis melalui elemen ke netral. Kedalaman: dua latihan mengidentifikasi tegangan fasa dan tegangan garis pada gambar. Notasi: huruf Y dan kata bintang merujuk konfigurasi ini; n titik bintang beban dan N titik bintang sumber didefinisikan pada kemunculan pertama. Asumsi dan batas: uraian konfigurasi berlaku seimbang maupun tak seimbang; analisis tak seimbang menjadi Bab 14; bintang tiga kawat tanpa netral sah untuk beban seimbang sesuai Bab 7. Kesalahan umum: menyebut tegangan antara dua garis sebagai tegangan fasa hanya karena melibatkan dua elemen fasa. Keterkaitan: peta besaran fasa-garis dipakai dari Bab 1 subbab E; penurunan relasi tegangan garis menjadi subbab C; konfigurasi pembanding delta menjadi Bab 5 subbab A.
+
+</details>
+
+<details>
+<summary>B. Arus Garis Sama dengan Arus Fasa pada Hubungan Bintang</summary>
+
+**Brief:** Tujuan: pembaca dapat menunjukkan bahwa arus garis sama dengan arus fasa pada hubungan bintang. Cakupan: argumen topologi bahwa tiap penghantar garis terseri dengan tepat satu elemen fasa tanpa percabangan di antaranya; hukum Kirchhoff arus pada jalur seri itu memberi I_L = I_f secara identik baik pada beban seimbang maupun tak seimbang; arus netral sebagai jumlah ketiga arus garis yaitu I_N = I_a + I_b + I_c yang bernilai nol pada beban seimbang; contoh numerik beban bintang menarik arus fasa 10 A sehingga tiap penghantar garis juga mengalirkan 10 A; dan konsekuensi pemilihan penghantar garis yang langsung didasarkan arus fasa tanpa faktor koreksi. Kedalaman: satu contoh numerik dan satu latihan menghitung arus netral dari tiga arus garis. Notasi: I_L dan I_f ampere mengikuti peta Bab 1 subbab E; KCL merujuk hukum Kirchhoff arus. Asumsi dan batas: tidak ada jalur bocor dari garis ke tanah; arus bocor dan arus konduktor proteksi menjadi berkas Proteksi dan Pengaman Listrik. Kesalahan umum: mengalikan arus garis bintang dengan √3 padahal faktor itu berlaku untuk tegangan garisnya bukan arusnya. Keterkaitan: hukum Kirchhoff dipakai dari Buku 4; arus netral nol pada beban seimbang dibuktikan Bab 7 subbab D; kontras dengan arus delta menjadi Bab 5 subbab C.
+
+</details>
+
+<details>
+<summary>C. Penurunan Fasorial Tegangan Garis = √3 kali Tegangan Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan relasi V_L = √3 V_f melalui pengurangan fasorial dua tegangan fasa. Cakupan: definisi tegangan garis V_ab = V_an − V_bn sebagai selisih potensial dua titik yang dinyatakan fasorial; substitusi set urutan positif V_an = V_f ∠0° dan V_bn = V_f ∠−120°; konversi ke bentuk rektangular V_f(1 + j0) − V_f(−0,5 − j0,866) = V_f(1,5 + j0,866); perhitungan modulus √(1,5² + 0,866²) = √3 ≈ 1,732 dan sudut arctan(0,866/1,5) = 30°; hasil V_ab = √3 V_f ∠30° beserta simetri V_bc = √3 V_f ∠−90° dan V_ca = √3 V_f ∠150°; verifikasi jumlah tiga tegangan garis nol sesuai sifat Bab 2 subbab D; dan pernyataan bahwa penurunan ini versi tiga fasa kasus penjumlahan fasor Buku 3 Bab 13 dengan pola kerja yang sama. Kedalaman: satu penurunan penuh dan satu latihan simetri untuk dua tegangan garis lain. Notasi: V_ab tegangan garis a terhadap b dengan subskrip berurutan penting karena V_ab = −V_ba; j satuan imajiner. Asumsi dan batas: sumber seimbang urutan positif; urutan negatif mempertahankan magnitudo √3 namun membalik arah sudut 30 derajat. Kesalahan umum: mengurangi nilai efektif secara aritmetik 220 − 220 = 0 atau mengurangi sudutnya saja tanpa mengonversi ke rektangular. Keterkaitan: operasi fasor dipakai dari Buku 2 dan kasus lengkap Buku 3 Bab 13; angka 220 V menyambung konteks Buku 1 Bab 1; pergeseran 30 derajat dibahas subbab D; contoh numerik menjadi subbab E.
+
+</details>
+
+<details>
+<summary>D. Pergeseran 30 Derajat antara Tegangan Garis dan Tegangan Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan dan menjelaskan pergeseran 30 derajat antara tegangan garis dan tegangan fasa pada hubungan bintang. Cakupan: hasil subbab C bahwa V_ab mendahului V_an sebesar 30 derajat pada urutan positif; set lengkap V_ab ∠30°, V_bc ∠−90°, V_ca ∠150° terhadap set fasa V_an ∠0°, V_bn ∠−120°, V_cn ∠120°; pembalikan pergeseran menjadi tertinggal 30 derajat pada urutan negatif; pemeriksaan visual pada diagram fasor yang memuat enam vektor; konsekuensi bahwa pilihan tegangan acuan mempengaruhi sudut dalam perhitungan daya dan bacaan metode dua wattmeter; dan latihan memprediksi arah pergeseran tanpa menurunkan ulang. Kedalaman: dua latihan arah pergeseran dan satu latihan menggambar diagram fasor enam vektor. Notasi: mendahului dan tertinggal mengikuti konvensi sudut Buku 2. Asumsi dan batas: sumber seimbang; pergeseran 30 derajat sifat sambungan sumber dan terpisah dari sudut impedansi beban φ yang muncul pada analisis daya. Kesalahan umum: menjumlahkan pergeseran 30 derajat ini ke sudut beban φ ketika menghitung daya per fasa sehingga faktor daya terlapor salah. Keterkaitan: memakai hasil subbab C; pembalikan akibat urutan memakai Bab 3 subbab B; sudut (30° ± φ) pada bacaan wattmeter menjadi Bab 13 subbab B.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Tegangan Garis dari Tegangan Fasa 220 V</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung ketiga tegangan garis dari tegangan fasa bernumerik dan memeriksa konsistensinya. Cakupan: data V_f = 220 V urutan positif; perhitungan V_L = √3 × 220 ≈ 381 V yang dalam praktik disebut nominal 380 V; penulisan lengkap V_ab = 381 ∠30° V, V_bc = 381 ∠−90° V, dan V_ca = 381 ∠150° V; verifikasi jumlah rektangular ketiga tegangan garis mendekati nol; arah sebaliknya yaitu menghitung V_f = 380/√3 ≈ 219,4 V dari nominal garis dan menyimpulkan konsistensinya dengan 220 V; pernyataan bahwa angka 220 V subbab ini meneruskan data pelat nama Buku 1 Bab 1; dan dua latihan untuk nominal 230/400 V serta 127/220 V. Kedalaman: satu contoh penuh dua arah dan dua latihan variasi nominal. Notasi: hasil dibulatkan tiga angka penting; tanda ≈ menyatakan pembulatan. Asumsi dan batas: sumber sinusoidal seimbang keadaan tunak; pasangan nominal 220/380 V nilai sebutan sedangkan nilai nyata di titik pasang perlu verifikasi pengukuran lapangan. Kesalahan umum: membagi nominal 380 V dengan 3 alih-alih √3 sehingga memperoleh tegangan fasa 127 V yang salah untuk sistem ini. Keterkaitan: memakai subbab C dan subbab D; angka 220 V menyambung Buku 1 Bab 1; pemakaian dalam analisis per fasa menjadi Bab 7 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Hubungan Delta (Δ): Relasi Tegangan dan Arus Garis-Fasa</strong></summary>
+
+**Fokus bab:** Hubungan delta: konfigurasi segitiga tanpa netral, kesamaan tegangan garis dengan tegangan fasa, penurunan fasorial arus garis √3 kali arus fasa, dan pergeseran 30 derajat.
+
+**Capaian bab:** Pembaca mampu menggambar konfigurasi delta, menjelaskan V_L = V_f, menurunkan I_L = √3 I_f beserta pergeseran 30 derajat, dan menghitung arus garis dari arus fasa bernumerik.
+
+**Batas bab:** Analisis beban delta seimbang menjadi Bab 8; konstruksi belitan transformator milik berkas Transformator; konversi antar konfigurasi bintang dan delta menjadi Bab 9.
+
+<details>
+<summary>A. Konfigurasi Segitiga Tanpa Konduktor Netral</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar hubungan delta dan menjelaskan ketiadaan konduktor netral. Cakupan: sambungan tiga elemen fasa membentuk loop segitiga tertutup dengan tiga titik sudutnya menjadi tempat sambungan penghantar garis a, b, c; tegangan fasa yang otomatis sama dengan tegangan garis karena tiap elemen terhubung langsung di antara dua garis; ketiadaan titik netral sehingga sistem delta adalah sistem tiga kawat; praktik bahwa delta lazim dijumpai pada sisi primer transformator distribusi dan pada beban industri seperti elemen pemanas tiga fasa sedangkan konstruksi belitan milik berkas Transformator; identifikasi arus fasa yang mengalir dalam loop yaitu I_ab, I_bc, I_ca sebagai besaran berbeda dari arus garis I_a, I_b, I_c; dan latihan menandai kedua jenis arus pada gambar. Kedalaman: dua latihan identifikasi arus fasa dan arus garis pada gambar. Notasi: lambang Δ dan kata delta merujuk konfigurasi segitiga ini; subskrip ganda ab berarti arah dari a ke b. Asumsi dan batas: uraian konfigurasi berlaku seimbang maupun tak seimbang; loop sumber delta menuntut jumlah gaya gerak listrik nol sesuai Bab 2 subbab D agar tidak ada arus sirkulasi. Kesalahan umum: mencari titik netral pada delta lalu mendefinisikan tegangan fasa-netral beban yang tidak ada secara fisis. Keterkaitan: peta besaran dipakai dari Bab 1 subbab E; sifat jumlah nol dipakai dari Bab 2 subbab D; kontras dengan bintang menjadi Bab 4 subbab A.
+
+</details>
+
+<details>
+<summary>B. Tegangan Garis Sama dengan Tegangan Fasa pada Hubungan Delta</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan dan memakai kesamaan tegangan garis dengan tegangan fasa pada hubungan delta. Cakupan: argumen topologi bahwa dua terminal tiap elemen fasa tersambung langsung ke dua penghantar garis sehingga tegangan elemen adalah tegangan garis itu sendiri; pernyataan V_L = V_f secara identik baik seimbang maupun tak seimbang; konsekuensi pelat nama beban delta harus sesuai tegangan garis sistem yaitu beban delta 380 V dipasang pada sistem 380 V; kontras dengan bintang yang elemennya hanya melihat V_L/√3; dasar notasi pelat nama motor seperti 220/380 V Δ/Y yang berarti belitan dirancang untuk 220 V sehingga pada sistem 380 V motor dipasang bintang dengan detail milik berkas Mesin Listrik; dan latihan membaca pelat nama dua tegangan. Kedalaman: dua latihan membaca pelat nama dan satu latihan identifikasi tegangan elemen. Notasi: tegangan pelat nama didefinisikan sebagai tegangan yang boleh muncul pada satu belitan. Asumsi dan batas: kesesuaian tegangan mengabaikan jatuh tegangan penghantar yang perhitungannya milik Buku 6; praktik sambungan motor milik berkas Mesin Listrik. Kesalahan umum: memasang beban delta 220 V ke garis 380 V dengan anggapan delta selalu aman sehingga elemen menerima tegangan 1,73 kali rancangan. Keterkaitan: kontras dengan bintang memakai Bab 4 subbab C; logika pemilihan Δ atau Y menjadi Bab 8 subbab D; analisis beban delta menjadi Bab 8 subbab A.
+
+</details>
+
+<details>
+<summary>C. Penurunan Fasorial Arus Garis = √3 kali Arus Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan relasi I_L = √3 I_f melalui pengurangan fasorial dua arus fasa pada titik sudut delta. Cakupan: hukum Kirchhoff arus di titik sudut a yang memberi I_a = I_ab − I_ca; substitusi set arus fasa seimbang urutan positif I_ab = I_f ∠0°, I_bc = I_f ∠−120°, dan I_ca = I_f ∠+120°; konversi rektangular yang menghasilkan I_a = I_f(1,5 − j0,866) = √3 I_f ∠−30°; simetri untuk dua titik sudut lain; rantai konsekuensi bahwa dengan V_L = V_f dan I_L = √3 I_f maka daya total 3 V_f I_f cos φ dapat ditulis √3 V_L I_L cos φ yang diturunkan Bab 10 dan inilah rumus tiga fasa yang berbeda dari rumus satu fasa S = V I sebagaimana dirujuk Buku 5 dan Buku 6; dan contoh numerik I_f = 10 A yang memberi I_L ≈ 17,3 A. Kedalaman: satu penurunan penuh dan satu contoh numerik. Notasi: I_a, I_b, I_c arus garis ampere; I_ab, I_bc, I_ca arus fasa dalam loop ampere. Asumsi dan batas: beban delta seimbang urutan positif; urutan negatif membalik arah pergeseran 30 derajat; delta tak seimbang menuntut KCL per titik sudut dengan metode Buku 4. Kesalahan umum: menulis I_a = I_ab + I_ca tanpa memperhatikan arah arus terhadap titik sudut sehingga hasil meleset tanda atau sudut. Keterkaitan: KCL dipakai dari Buku 4; pola penurunan fasorial mengikuti Bab 4 subbab C; rumus √3 V_L I_L menjadi Bab 10 subbab A dan Bab 11 subbab D; contoh angka nyata penuh menjadi subbab E.
+
+</details>
+
+<details>
+<summary>D. Pergeseran 30 Derajat antara Arus Garis dan Arus Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan pergeseran 30 derajat antara arus garis dan arus fasa delta beserta arah dan kontrasnya terhadap bintang. Cakupan: hasil subbab C bahwa I_a tertinggal 30 derajat dari I_ab pada urutan positif; set lengkap I_a ∠−30°, I_b ∠−150°, I_c ∠90° terhadap set arus fasa I_ab ∠0°, I_bc ∠−120°, I_ca ∠120°; pergeseran menjadi mendahului 30 derajat pada urutan negatif; kontras dengan bintang yang pergeseran 30 derajatnya muncul pada sisi tegangan bukan arus; diagram fasor enam vektor sebagai alat periksa; konsekuensi bahwa sudut arus garis terhadap tegangan garis berbeda dari sudut arus fasa terhadap tegangan fasa yang menjadi akar kesalahan Bab 10 subbab F; dan latihan memprediksi arah pergeseran. Kedalaman: dua latihan arah dan satu latihan kontras dengan bintang. Notasi: tertinggal dan mendahului mengikuti konvensi Buku 2. Asumsi dan batas: beban seimbang; pergeseran sifat sambungan dan terpisah dari sudut impedansi beban φ. Kesalahan umum: menghafal angka 30 derajat tanpa menghafal sisi besaran dan arahnya lalu menerapkannya tertukar pada hubungan bintang. Keterkaitan: memakai subbab C; kontras bintang memakai Bab 4 subbab D; akibat pada perhitungan daya menjadi Bab 10 subbab F.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Arus Garis dari Arus Fasa dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus garis dari arus fasa delta bernumerik dan memverifikasi kesesuaian dua jalur daya semu. Cakupan: data beban delta pada sistem 380 V urutan positif dengan arus fasa I_ab = 10 ∠0° A sebagai acuan; perhitungan I_a = √3 × 10 ∠−30° ≈ 17,3 ∠−30° A serta simetri I_b ≈ 17,3 ∠−150° A dan I_c ≈ 17,3 ∠90° A; verifikasi jumlah fasor ketiga arus garis mendekati nol; perhitungan daya semu total dua jalur yaitu S = 3 V_f I_f = 3 × 380 × 10 = 11,4 kVA dan S = √3 V_L I_L = √3 × 380 × 17,3 ≈ 11,4 kVA yang saling mengonfirmasi; penyebutan daya per cabang S/3 = 3,8 kVA; dan dua latihan dengan I_f berbeda serta dengan sudut arus fasa tertinggal 36,9 derajat. Kedalaman: satu contoh penuh dengan verifikasi dua jalur dan dua latihan. Notasi: S dalam VA dan kVA; sudut derajat; pembulatan tiga angka penting. Asumsi dan batas: ilustrasi numerik dengan arus fasa diketahui; hubungan S dengan P dan Q melalui faktor daya menjadi Bab 10 dan Bab 11. Kesalahan umum: menghitung S dengan arus 10 A seolah arus garis sehingga memperoleh 6,6 kVA yang terlalu kecil sebesar faktor √3. Keterkaitan: memakai subbab C dan subbab D; pola S = √3 V_L I_L menjadi Bab 10 subbab B dan Bab 11 subbab D; analisis lengkap beban delta menjadi Bab 8 subbab B.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Faktor √3 dan Asal Usul Geometrinya</strong></summary>
+
+**Fokus bab:** Asal faktor √3 dari geometri fasor 120 derajat, kedudukannya sebagai faktor konversi garis-fasa dan bukan bagian denyutan daya, katalog salah pemakaian, serta ringkasan bernomor relasi bintang dan delta.
+
+**Capaian bab:** Pembaca mampu menurunkan √3 secara geometrik, menjelaskan mengapa faktor itu tidak muncul pada daya sesaat, menghindari lima kesalahan pemakaian yang lazim, dan memakai empat butir relasi bintang-delta secara dua arah.
+
+**Batas bab:** Penurunan mengandaikan sistem seimbang; kasus tak seimbang ditangani Bab 14; penerapan faktor pada rumus daya dihitung Bab 10 dan Bab 11.
+
+<details>
+<summary>A. Penurunan Faktor √3 dari Geometri Fasor 120 Derajat</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan faktor √3 dari geometri dua fasor yang terpisah 120 derajat tanpa koordinat rektangular. Cakupan: gambaran selisih dua fasor sama panjang V_f yang mengapit sudut 120 derajat sebagai segitiga sama kaki; perhitungan panjang sisi hadapan dengan hukum kosinus yaitu |V_ab|² = V_f² + V_f² − 2 V_f² cos 120° = 3 V_f² sehingga |V_ab| = √3 V_f; jalur alternatif membelah segitiga sama kaki menjadi dua segitiga siku-siku sehingga sisinya 2 V_f cos 30° = 2 × 0,866 V_f = √3 V_f; pernyataan bahwa geometri yang sama bekerja pada selisih arus di titik sudut delta; kesimpulan bahwa √3 konsekuensi murni pemisahan sudut 120 derajat dan bukan konstanta empiris; dan latihan pembanding menghitung rasio selisih dua fasor sama panjang yang terpisah 90 derajat yaitu √2. Kedalaman: dua jalur penurunan dan satu latihan sudut pembanding. Notasi: hukum kosinus dinyatakan sebelum dipakai; cos 120° = −0,5 dan cos 30° = 0,866. Asumsi dan batas: kedua fasor sama panjang sebagai syarat keseimbangan; panjang berbeda membuat hukum kosinus tetap berlaku namun hasilnya bukan lagi √3 kali. Kesalahan umum: menghafal √3 tanpa paham asal geometrinya sehingga tidak mampu merekonstruksi ketika sudut pemisahan berbeda. Keterkaitan: selisih fasor dipakai dari Bab 4 subbab C dan Bab 5 subbab C; trigonometri dipakai dari Buku 1 dan Buku 2; penerapan pada daya menjadi Bab 10.
+
+</details>
+
+<details>
+<summary>B. Mengapa Faktor √3 Muncul pada Garis-Fasa, Bukan pada Daya Sesaat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan kedudukan faktor √3 sebagai faktor konversi besaran garis-fasa dan bukan besaran fisis daya sesaat. Cakupan: kedudukan √3 sebagai rasio besaran garis terhadap besaran fasa akibat geometri 120 derajat subbab A; substitusi bintang P = 3 V_f I_f cos φ = 3 (V_L/√3) I_L cos φ = √3 V_L I_L cos φ karena pada bintang I_L = I_f; substitusi delta P = 3 V_L (I_L/√3) cos φ = √3 V_L I_L cos φ karena pada delta V_L = V_f; penegasan bahwa 3/√3 = √3 adalah aljabar pembukuan konversi besaran bukan fenomena fisis baru; daya sesaat tiga fasa tetap konstan tanpa denyutan sebagaimana Bab 1 subbab A sehingga tidak ada √3 yang berosilasi di dalamnya; dan latihan menulis satu ungkapan daya dalam besaran fasa lalu dalam besaran garis. Kedalaman: dua latihan substitusi dan satu latihan menafsirkan hasil. Notasi: P watt; V_L dan I_L besaran garis; V_f dan I_f besaran fasa konsisten peta Bab 1 subbab E. Asumsi dan batas: beban seimbang sinusoidal; sistem tak seimbang jumlahkan daya per fasa tanpa bentuk ringkas √3. Kesalahan umum: mengira faktor √3 menambah daya sehingga sistem tiga fasa disangka menghasilkan 1,73 kali daya satu fasa pada V_f dan I_f yang sama. Keterkaitan: geometri dipakai dari subbab A; kekonstanan daya dipakai dari Bab 1 subbab A; penurunan daya lengkap menjadi Bab 10 subbab A dan subbab B.
+
+</details>
+
+<details>
+<summary>C. Kesalahan Umum Memakai Faktor √3 pada Besaran yang Salah</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali dan mengoreksi kesalahan pemakaian faktor √3 yang paling lazim terjadi. Cakupan: katalog lima kesalahan beserta koreksinya yaitu pertama memakai V_L dalam rumus per fasa padahal yang dibutuhkan V_f = V_L/√3, kedua menghitung daya semu tiga fasa sebagai V_L I_L tanpa √3 sehingga kurang besar sebesar faktor itu, ketiga membagi tegangan garis dengan 3 alih-alih √3 ketika mencari tegangan fasa bintang, keempat mengalikan arus garis bintang dengan √3 padahal arus bintang tidak mengalami konversi itu, dan kelima menerapkan konversi √3 dua kali sehingga kembali ke besaran yang salah; tiap butir disertai pemeriksaan numerik singkat dengan angka 220/380 V dan arus 10 A agar mudah diuji mental; kebiasaan menuliskan lebih dahulu besaran yang diketahui dan yang dicari lengkap dengan label garis atau fasa sebelum substitusi; dan latihan mendiagnosis tiga penyelesaian salah. Kedalaman: tiga latihan diagnosis dan lima butir katalog. Notasi: pemeriksaan numerik memakai pasangan 220/380 V; hasil salah dan benar ditulis berdampingan. Asumsi dan batas: katalog untuk sistem seimbang sinusoidal; sistem tak seimbang memunculkan bentuk kesalahan lain yang menjadi Bab 14. Kesalahan umum: menerapkan katalog ini pada rumus satu fasa lalu menambahkan √3 pada tempat yang tidak pernah memilikinya. Keterkaitan: relasi yang benar dipakai dari Bab 4 dan Bab 5; ringkasan relasi menjadi subbab D; kesalahan sudut pada perhitungan daya menjadi Bab 10 subbab F.
+
+</details>
+
+<details>
+<summary>D. Pasangan Relasi Bintang dan Delta dalam Satu Ringkasan Bernomor</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun pasangan relasi bintang dan delta menjadi satu ringkasan bernomor dan memakainya dua arah. Cakupan: butir pertama bintang V_L = √3 V_f dan I_L = I_f; butir kedua delta V_L = V_f dan I_L = √3 I_f; butir ketiga pergeseran 30 derajat muncul pada sisi tegangan di bintang yaitu V_ab mendahului V_an dan pada sisi arus di delta yaitu I_a tertinggal I_ab dengan arah berbalik pada urutan negatif; butir keempat ungkapan daya P = √3 V_L I_L cos φ, Q = √3 V_L I_L sin φ, dan S = √3 V_L I_L berlaku sama untuk kedua sambungan selama beban seimbang dengan φ sudut impedansi per fasa; kebiasaan memeriksa jenis sambungan lebih dahulu sebelum memilih butir relasi; dan latihan dua arah dari besaran garis ke fasa serta sebaliknya untuk kedua sambungan. Kedalaman: empat pasang latihan dua arah. Notasi: ringkasan ditulis prosa bernomor bukan tabel; simbol konsisten peta Bab 1 subbab E. Asumsi dan batas: ringkasan sah untuk sistem seimbang; sistem tak seimbang kembali ke KCL dan KVL per elemen dengan metode Buku 4. Kesalahan umum: menghafal ringkasan tanpa label sambungan lalu menerapkan relasi bintang pada beban delta. Keterkaitan: butir pertama diturunkan Bab 4 dan butir kedua Bab 5; butir ketiga dari Bab 4 subbab D dan Bab 5 subbab D; butir keempat diturunkan Bab 10 dan Bab 11.
+
+</details>
+
+<details>
+<summary>E. Latihan Menentukan Besaran Garis dari Besaran Fasa dan Sebaliknya</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan besaran garis dari besaran fasa dan sebaliknya dengan lancar melalui latihan bervariasi. Cakupan: set latihan worked pertama beban bintang V_f = 220 V ditanya V_L dengan jawaban √3 × 220 ≈ 381 V; kedua beban delta I_L = 50 A ditanya I_f dengan jawaban 50/√3 ≈ 28,9 A; ketiga beban delta V_L = 380 V ditanya V_f dengan jawaban 380 V; keempat beban bintang I_L = 20 A ditanya I_f dengan jawaban 20 A; kelima beban bintang V_L = 400 V ditanya V_f dengan jawaban 400/√3 ≈ 231 V; tiap penyelesaian diawali penyebutan sambungan dan butir relasi dari subbab D; pola pemeriksaan cepat bahwa pada bintang tegangan garis lebih besar dan pada delta arus garis lebih besar; dan set latihan mandiri lima soal tanpa kunci untuk uji diri. Kedalaman: lima latihan worked dan lima latihan mandiri. Notasi: jawaban tiga angka penting; 50/√3 ≈ 28,9 dan 400/√3 ≈ 231. Asumsi dan batas: seluruh latihan sistem seimbang; hanya magnitudo yang diminta sedangkan versi sudutnya menjadi latihan Bab 4 subbab E dan Bab 5 subbab E. Kesalahan umum: tidak menuliskan jenis sambungan di awal penyelesaian sehingga relasi terpilih secara acak. Keterkaitan: relasi dipakai dari ringkasan subbab D; versi sudut dan pergeseran memakai Bab 4 subbab E dan Bab 5 subbab E; menjadi persiapan analisis beban Bab 7 dan Bab 8.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Beban Bintang Seimbang: Analisis per Fasa</strong></summary>
+
+**Fokus bab:** Analisis beban bintang seimbang melalui rangkaian ekivalen satu fasa: arus dari tegangan fasa dan impedansi, sudut faktor daya beban, arus netral nol, dan contoh numerik lengkap.
+
+**Capaian bab:** Pembaca mampu menyusun rangkaian ekivalen satu fasa, menghitung arus fasa dan arus garis, menyatakan sudut faktor daya beban, membuktikan arus netral nol pada keseimbangan sempurna, dan menyelesaikan contoh berangka lengkap dengan verifikasi dua jalur.
+
+**Batas bab:** Hanya beban seimbang; beban bintang tak seimbang ditangani Bab 14; beban delta menjadi Bab 8; impedansi saluran bila disertakan masuk sebagai impedansi seri pada ekivalen satu fasa.
+
+<details>
+<summary>A. Prinsip Rangkaian Ekivalen Satu Fasa untuk Beban Seimbang</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun rangkaian ekivalen satu fasa untuk sistem bintang seimbang dan membenarkan keabsahannya. Cakupan: syarat sistem yaitu sumber seimbang Bab 2, sambungan sumber dan beban keduanya bintang, dan impedansi beban Z identik ketiga fasa; argumen simetri bahwa dengan arus netral nol maka beda potensial titik bintang sumber N dan beban n adalah nol sehingga tiap fasa dapat diselesaikan mandiri; rangkaian ekivalen fasa a berupa sumber V_an terseri impedansi saluran dan impedansi beban Z dengan jalur balik netral; hasil fasa b dan c diperoleh dengan memutar hasil fasa a sebesar −120 derajat dan +120 derajat tanpa menyelesaikan ulang; efisiensi besar yaitu masalah tiga fasa menyusut menjadi masalah satu fasa yang sudah dikuasai dari Buku 3 sampai Buku 5; dan latihan menggambar ekivalen satu fasa dari sistem lengkap. Kedalaman: satu latihan pembenaran simetri dan satu latihan menggambar. Notasi: Z impedansi kompleks beban per fasa ohm; V_Nn tegangan antara dua titik bintang. Asumsi dan batas: sah hanya selama beban seimbang; ketidakseimbangan menggeser titik netral dan membatalkan jalan pintas simetri sesuai Bab 14. Kesalahan umum: memakai ekivalen satu fasa untuk beban tak seimbang karena gambarnya tampak serupa. Keterkaitan: sumber seimbang dipakai dari Bab 2; konfigurasi bintang dipakai dari Bab 4 subbab A; kasus tak seimbang menjadi Bab 14 subbab C dan subbab D.
+
+</details>
+
+<details>
+<summary>B. Menghitung Arus Fasa dari Tegangan Fasa dan Impedansi per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus fasa beban bintang dari tegangan fasa dan impedansi per fasa dalam bentuk fasor. Cakupan: hukum Ohm fasorial I_f = V_an / Z; contoh penuh Z = 8 + j6 ohm dengan modulus 10 ohm dan sudut 36,9° serta V_an = 220 ∠0° V yang memberi I_f = 22 ∠−36,9° A; pernyataan bahwa pada bintang I_L = I_f sehingga arus garis langsung 22 A tanpa konversi; penulisan arus dua fasa lain dengan simetri yaitu I_b = 22 ∠−156,9° A dan I_c = 22 ∠83,1° A; verifikasi jumlah fasor ketiga arus nol sebagai pemeriksaan; peran impedansi saluran yang menambah Z bila tidak dapat diabaikan; dan latihan menghitung arus dengan impedansi saluran 0,5 + j0,5 ohm disertakan. Kedalaman: satu contoh penuh dan satu latihan dengan impedansi saluran. Notasi: Z = R + jX dengan R resistansi dan X reaktansi ohm; |Z| modulus; sudut derajat. Asumsi dan batas: keadaan tunak sinusoidal pada frekuensi tetap; contoh utama mengabaikan impedansi saluran sedangkan latihan memasukkannya. Kesalahan umum: membagi 220 dengan bagian riil 8 saja dan mengabaikan reaktansi sehingga arus terhitung 27,5 A. Keterkaitan: pembagian bilangan kompleks dipakai dari Buku 2; relasi arus bintang dipakai dari Bab 4 subbab B; sudut faktor dayanya dibahas subbab C.
+
+</details>
+
+<details>
+<summary>C. Sudut Faktor Daya Beban per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan sudut faktor daya beban per fasa dan membedakan sifat tertinggal dari mendahului. Cakupan: definisi φ sebagai sudut impedansi per fasa yang sama dengan sudut antara tegangan fasa V_an dan arus fasa I_a; contoh Z = 8 + j6 ohm yang memberi cos φ = 0,8 tertinggal karena beban induktif; contoh kapasitif Z = 8 − j6 ohm yang memberi cos φ = 0,8 mendahului; pentingnya label tertinggal atau mendahului karena menentukan tanda daya reaktif Q pada Bab 10; pernyataan bahwa pada sistem seimbang φ per fasa adalah juga φ sistem sehingga cukup dihitung sekali; hubungan φ dengan segitiga impedansi R, X, |Z| dari Buku 3; dan latihan membaca φ dari pasangan tegangan dan arus yang diberikan. Kedalaman: dua latihan menentukan φ beserta labelnya. Notasi: φ derajat; cos φ faktor daya ditulis dua desimal; label tertinggal dan mendahului wajib menyertai. Asumsi dan batas: beban linier sinusoidal; arus nonsinusoidal membuat faktor daya mengandung komponen distorsi yang menjadi Buku 11. Kesalahan umum: melaporkan cos φ = 0,8 tanpa label tertinggal atau mendahului sehingga tanda Q ambigu dan koreksi faktor daya salah arah. Keterkaitan: impedansi dan segitiganya dipakai dari Buku 3; faktor daya satu fasa dipakai dari Buku 5; pemakaian dalam daya tiga fasa menjadi Bab 10 subbab C.
+
+</details>
+
+<details>
+<summary>D. Arus Netral Nol pada Kondisi Seimbang Sempurna</summary>
+
+**Brief:** Tujuan: pembaca dapat membuktikan arus netral nol pada keseimbangan sempurna dan menyatakan konsekuensi praktisnya. Cakupan: ungkapan I_N = I_a + I_b + I_c sebagai jumlah fasor; bukti bahwa tiga fasor sama panjang dan terpisah 120 derajat berjumlah nol yang merupakan penerapan langsung kasus hasil nol tiga sinus yang dibuktikan Buku 2 Bab 13 subbab C; verifikasi rektangular arus contoh subbab B yaitu 22 ∠−36,9° + 22 ∠−156,9° + 22 ∠83,1° = 0 dalam batas pembulatan; konsekuensi konduktor netral tidak mengalirkan arus sehingga secara teoretis boleh dihilangkan menjadi sistem tiga kawat; catatan praktis bahwa beban nyata tidak pernah seimbang sempurna sehingga netral tetap dipasang pada distribusi empat kawat dan arusnya dihitung Bab 14; pembedaan arus netral nol dari tegangan netral yang tetap ada antara fasa dan titik bintang; dan latihan menyatakannya untuk set arus lain. Kedalaman: satu verifikasi rektangular dan satu latihan konsekuensi. Notasi: I_N arus netral ampere; jumlah fasor dinyatakan sebagai penjumlahan vektor. Asumsi dan batas: keseimbangan sempurna dan frekuensi sama; harmonisa kelipatan tiga membuat arus netral tetap ada meski fundamental seimbang dan itu menjadi Buku 11. Kesalahan umum: menyimpulkan konduktor netral tidak perlu lalu menghilangkannya pada instalasi nyata yang bebannya selalu berubah. Keterkaitan: menyambung kasus hasil nol Buku 2 Bab 13 subbab C; sifat jumlah nol sumber dipakai dari Bab 2 subbab D; arus netral tak seimbang dihitung Bab 14 subbab B.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Beban Bintang Seimbang dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan contoh beban bintang seimbang lengkap dan memverifikasi hasilnya dua jalur. Cakupan: data sistem 220/380 V 50 Hz dengan beban bintang seimbang Z = 8 + j6 ohm per fasa dan impedansi saluran diabaikan; langkah pertama menyusun ekivalen satu fasa dan menghitung I_f = 220/10 = 22 A sudut −36,9°; langkah kedua menyatakan I_L = I_f = 22 A; langkah ketiga menghitung daya per fasa P_f = V_f I_f cos φ = 220 × 22 × 0,8 ≈ 3,87 kW; langkah keempat total P = 3 P_f ≈ 11,6 kW; langkah kelima uji silang P = √3 V_L I_L cos φ = √3 × 381 × 22 × 0,8 ≈ 11,6 kW; langkah keenam menghitung Q = 3 × 220 × 22 × 0,6 ≈ 8,7 kVAR dan S = 3 × 220 × 22 ≈ 14,5 kVA dengan pemeriksaan segitiga daya S² = P² + Q²; dan latihan mengulang seluruh langkah dengan impedansi saluran 0,5 + j0,5 ohm per penghantar. Kedalaman: satu contoh enam langkah dan satu latihan bervariasi. Notasi: P kilowatt, Q kilovar, S kilovoltampere; cos φ = 0,8 dan sin φ = 0,6 dari segitiga 3-4-5. Asumsi dan batas: keadaan tunak seimbang; rumus daya lengkap dipinjam lebih dahulu dari Bab 10 sebagai verifikasi dini. Kesalahan umum: menghitung S dari 380 V dan 22 A lalu menyebut hasilnya sebagai P tanpa mengalikan cos φ. Keterkaitan: memakai subbab A sampai subbab D; rumus daya diturunkan penuh Bab 10; versi delta dari contoh serupa menjadi Bab 8 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Beban Delta Seimbang: Analisis per Fasa</strong></summary>
+
+**Fokus bab:** Analisis beban delta seimbang: tegangan cabang sama dengan tegangan garis, arus cabang dan arus garis, perbandingan daya delta terhadap bintang pada impedansi sama, dan penentuan sambungan dari tegangan nominal.
+
+**Capaian bab:** Pembaca mampu menganalisis beban delta per cabang, menghitung arus fasa dan arus garis, membandingkan daya delta dan bintang pada impedansi sama, memutuskan sambungan berdasarkan pelat nama, dan menyelesaikan contoh berangka lengkap.
+
+**Batas bab:** Hanya beban delta seimbang; delta tak seimbang menjadi Bab 14 dengan metode Buku 4; pengasutan bintang-delta motor hanya disebut dengan detail milik berkas Mesin Listrik.
+
+<details>
+<summary>A. Tegangan per Fasa Beban Delta Sama dengan Tegangan Garis</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun analisis per cabang beban delta dengan tegangan fasa sama dengan tegangan garis. Cakupan: prinsip bahwa tiap cabang delta melihat langsung tegangan garis sehingga V_f = V_L misalnya 380 V; ekivalen satu cabang berupa tegangan V_ab melintasi impedansi Z dengan arus cabang I_ab = V_ab / Z; dua cabang lain mengikuti simetri −120 derajat dan +120 derajat tanpa menghitung ulang; perbedaan dengan ekivalen bintang yang bekerja fasa-ke-netral sedangkan delta bekerja cabang-ke-cabang tanpa titik netral; pertanyaan tentang titik netral buatan untuk keperluan pengukuran daya ditangani Bab 12 subbab D; contoh numerik Z = 30 + j40 ohm modulus 50 ohm yang memberi I_ab = 380/50 = 7,6 A sudut −53,1°; dan latihan menyusun arus dua cabang lainnya. Kedalaman: satu contoh numerik dan satu latihan simetri. Notasi: subskrip ganda I_ab berarti arus cabang dari titik a ke titik b melalui elemen; cos φ = 0,6 dari Z contoh. Asumsi dan batas: beban delta seimbang; impedansi saluran yang tidak nol menuntut konversi atau metode Buku 4 sesuai Bab 9. Kesalahan umum: membagi 380 V dengan √3 pada beban delta seolah bintang sehingga arus cabang terhitung terlalu kecil. Keterkaitan: konfigurasi delta dipakai dari Bab 5 subbab A dan subbab B; pembagian fasor dipakai dari Buku 2; arus garisnya dihitung subbab B.
+
+</details>
+
+<details>
+<summary>B. Menghitung Arus Fasa Beban dan Arus Garisnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung keenam arus beban delta seimbang yaitu tiga arus cabang dan tiga arus garis. Cakupan: contoh lanjutan subbab A dengan I_ab = 7,6 ∠−53,1° A dan simetri I_bc = 7,6 ∠−173,1° A serta I_ca = 7,6 ∠66,9° A; perhitungan arus garis memakai relasi Bab 5 subbab C yaitu I_a = √3 I_ab ∠−30° = 13,2 ∠−83,1° A beserta simetri I_b dan I_c; verifikasi numerik KCL di titik sudut a bahwa I_a = I_ab − I_ca dalam bentuk rektangular; ringkasan pola bahwa arus garis bermagnitudo √3 kali arus cabang dan bersudut tergeser −30 derajat pada urutan positif; perubahan menjadi +30 derajat pada urutan negatif; dan latihan menghitung keenam arus untuk V_L dan Z berbeda. Kedalaman: satu verifikasi KCL rektangular dan satu latihan lengkap enam arus. Notasi: sudut bertumpuk dijelaskan eksplisit yaitu sudut cabang −53,1° dikurangi 30° menjadi −83,1°. Asumsi dan batas: beban seimbang urutan positif; delta tak seimbang menuntut KCL per titik sudut penuh dengan metode Buku 4. Kesalahan umum: menambahkan 30 derajat alih-alih mengurangkan sehingga sudut arus garis menjadi −23,1° dan gambar diagram fasor rusak. Keterkaitan: relasi √3 dan pergeseran dipakai dari Bab 5 subbab C dan subbab D; contoh cabang dipakai dari subbab A; daya total dihitung subbab E dan Bab 10.
+
+</details>
+
+<details>
+<summary>C. Membandingkan Daya yang Ditarik Beban Delta dan Bintang pada Impedansi Sama</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan daya total beban delta dan bintang yang tersusun dari tiga impedansi identik pada tegangan garis sama. Cakupan: penurunan kasus bintang bahwa tiap elemen melihat V_L/√3 sehingga P_Y = 3 (V_L/√3)² cos φ / |Z|; penurunan kasus delta bahwa tiap elemen melihat V_L penuh sehingga P_Δ = 3 V_L² cos φ / |Z|; rasio P_Δ terhadap P_Y sama dengan 3 dan tidak bergantung nilai Z selama ketiga elemen identik; contoh numerik pada 380 V dengan Z = 8 + j6 ohm yaitu P_Y = 3 × 220² × 0,8 / 10 ≈ 11,6 kW terhadap P_Δ = 3 × 380² × 0,8 / 10 ≈ 34,7 kW; penerapan pada pengasutan motor bintang-delta yang memulai pada bintang agar tegangan dan daya pengasutan turun lalu berpindah ke delta saat berjalan dengan detail milik berkas Mesin Listrik; dan latihan menghitung rasio untuk kasus elemen pemanas. Kedalaman: satu contoh perbandingan penuh dan satu latihan. Notasi: P_Y dan P_Δ daya total watt dengan subskrip menyatakan sambungan; angka 220 muncul sebagai 380/√3. Asumsi dan batas: Z sama pada kedua kasus dan suhu kerja sama; elemen nyata berubah resistansi terhadap suhu sehingga rasio tepat 3 adalah hampiran perlu verifikasi pengukuran lapangan. Kesalahan umum: menyimpulkan delta selalu lebih baik karena dayanya tiga kali tanpa memeriksa tegangan nominal elemen. Keterkaitan: relasi tegangan dipakai dari Bab 4 subbab C dan Bab 5 subbab B; logika pelat nama dipakai dari Bab 5 subbab B; pengasutan motor milik berkas Mesin Listrik.
+
+</details>
+
+<details>
+<summary>D. Kapan Beban Dihubungkan Delta atau Bintang pada Tegangan Tertentu</summary>
+
+**Brief:** Tujuan: pembaca dapat memutuskan sambungan delta atau bintang agar tegangan tiap elemen sama dengan tegangan nominalnya. Cakupan: prinsip keputusan bahwa sambungan dipilih sehingga tegangan melintasi tiap elemen sama dengan tegangan nominal elemen; sistem V_L = 380 V dengan elemen bernominal 220 V harus bintang dan dengan elemen bernominal 380 V harus delta; cara membaca pelat nama ganda seperti 220/380 V Δ/Y beserta maknanya; peran transformator distribusi menyediakan kedua tingkat tegangan melalui sambungan belitannya dengan detail konstruksi milik berkas Transformator dan model ideal Buku 9; kasus khusus sistem tiga fasa 220 V yang membuat motor berpelat 220/380 Δ/Y harus dipasang delta; alur keputusan tiga pertanyaan yaitu berapa V_L sistem, berapa nominal elemen, dan sambungan mana yang menyamakan keduanya; dan tiga latihan keputusan dari data pelat nama bervariasi. Kedalaman: tiga latihan keputusan sambungan. Notasi: tegangan nominal elemen didefinisikan sebagai tegangan maksimum yang boleh melintasinya terus-menerus. Asumsi dan batas: keputusan untuk keadaan tunak; pengaruh pengasutan dan transien motor milik berkas Mesin Listrik; jatuh tegangan saluran diabaikan dan bila penting dihitung dengan pola Buku 6. Kesalahan umum: mengikuti kebiasaan bahwa beban industri selalu delta tanpa memeriksa nominal elemen sehingga elemen 220 V menerima 380 V. Keterkaitan: logika pelat nama dipakai dari Bab 5 subbab B; perbandingan daya dipakai dari subbab C; belitan transformator tiga fasa milik berkas Transformator dan Buku 9.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Beban Delta Seimbang dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan contoh beban delta seimbang lengkap dan memverifikasi dayanya dua jalur. Cakupan: data sistem 380 V 50 Hz urutan positif dengan beban delta Z = 30 + j40 ohm per cabang; langkah pertama arus cabang I_f = 380/50 = 7,6 A sudut −53,1° dengan cos φ = 0,6 tertinggal; langkah kedua arus garis I_L = √3 × 7,6 ≈ 13,2 A; langkah ketiga daya per cabang P_f = 380 × 7,6 × 0,6 ≈ 1,73 kW; langkah keempat total P = 3 P_f ≈ 5,20 kW; langkah kelima uji silang P = √3 V_L I_L cos φ = √3 × 380 × 13,2 × 0,6 ≈ 5,21 kW yang cocok dalam batas pembulatan; langkah keenam Q = 3 × 380 × 7,6 × 0,8 ≈ 6,93 kVAR dan S = 3 × 380 × 7,6 ≈ 8,66 kVA; perbandingan singkat dengan beban bintang berimpedansi sama dari Bab 7 subbab E yang menarik tiga kali daya; dan latihan mengulang dengan Z = 19 + j13 ohm. Kedalaman: satu contoh enam langkah dan satu latihan variasi. Notasi: kilowatt, kilovar, kilovoltampere; selisih 5,20 terhadap 5,21 kW dijelaskan sebagai pembulatan tiga angka penting. Asumsi dan batas: keadaan tunak seimbang tanpa impedansi saluran; rumus daya lengkap dipinjam dari Bab 10 sebagai verifikasi. Kesalahan umum: memasukkan arus cabang 7,6 A ke rumus √3 V_L I_L sehingga daya kurang sebesar faktor √3. Keterkaitan: memakai subbab A dan subbab B; pembanding bintang dipakai dari Bab 7 subbab E; rumus daya diturunkan Bab 10 dan pengukurannya menjadi Bab 12 dan Bab 13.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 9: Konversi Beban Bintang ke Delta dan Sebaliknya</strong></summary>
+
+**Fokus bab:** Konversi bintang-delta impedansi kompleks per fasa, rumus umum dan kasus khusus seimbang Z_Δ = 3 Z_Y, serta pemakaiannya menyederhanakan jaringan tiga fasa gabungan.
+
+**Capaian bab:** Pembaca mampu mengonversi impedansi Y-Δ dan Δ-Y bentuk kompleks, menerapkan kasus khusus impedansi identik, menyederhanakan jaringan gabungan, dan memverifikasi konversi dengan angka nyata melalui arus garis dan daya.
+
+**Batas bab:** Konversi berlaku pada satu frekuensi karena impedansi bergantung frekuensi; konversi jaringan tak seimbang mengikuti rumus umum Buku 4; sambungan belitan transformator tiga fasa bukan konversi impedansi dan milik berkas Transformator serta Buku 9.
+
+<details>
+<summary>A. Rumus Konversi Y-Δ untuk Impedansi Kompleks per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan dan menerapkan rumus konversi bintang ke delta untuk impedansi kompleks per fasa. Cakupan: konteks kebutuhan konversi ketika jaringan memuat campuran beban bintang dan delta atau ketika impedansi saluran harus diseragamkan letaknya; rumus umum Z_ab = (Z_a Z_b + Z_b Z_c + Z_c Z_a) / Z_c beserta permutasi siklik untuk Z_bc dan Z_ca; pengamatan bahwa pembilangnya sama untuk ketiga cabang yaitu jumlah hasil kali berpasangan; kasus seimbang Z_a = Z_b = Z_c = Z_Y yang langsung memberi Z_Δ = 3 Z_Y; catatan bahwa seluruh operasi perkalian dan pembagian kompleks mengikuti aturan Buku 2 sehingga modulus dan sudut ikut terkonversi; contoh numerik Z_Y = 8 + j6 ohm yang memberi Z_Δ = 24 + j18 ohm; dan latihan mengonversi Z_Y = 10 ∠30° ohm. Kedalaman: satu contoh penuh rektangular dan satu latihan bentuk polar. Notasi: Z_a, Z_b, Z_c lengan bintang; Z_ab, Z_bc, Z_ca cabang delta; pembagi adalah lengan yang berhadapan dengan cabang. Asumsi dan batas: ekivalensi berlaku pada satu frekuensi; pada frekuensi lain nilai R dan X berubah sehingga konversi harus diulang. Kesalahan umum: membagi pembilang dengan lengan bintang yang bersebelahan dengan cabang alih-alih lengan yang berhadapan sehingga hasil melenceng. Keterkaitan: rumus umum jaringan tak seimbang dipakai dari Buku 4; aritmetika kompleks dipakai dari Buku 2; kasus khusus seimbang diperdalam subbab C.
+
+</details>
+
+<details>
+<summary>B. Rumus Konversi Δ-Y untuk Impedansi Kompleks per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan dan menerapkan rumus konversi delta ke bintang untuk impedansi kompleks per fasa. Cakupan: rumus umum Z_a = Z_ab Z_ca / (Z_ab + Z_bc + Z_ca) beserta permutasi siklik untuk Z_b dan Z_c; penyebut yang sama untuk ketiga lengan yaitu jumlah impedansi tiga cabang; kasus seimbang yang memberi Z_Y = Z_Δ / 3; arah pemakaian yang paling sering yaitu beban delta dikonversi ke bintang agar rangkaian ekivalen satu fasa Bab 7 dapat dipakai; contoh numerik Z_Δ = 30 + j40 ohm yang memberi Z_Y = 10 + j13,3 ohm; verifikasi bolak-balik dengan mengonversi hasilnya kembali memakai subbab A sehingga diperoleh nilai asal; dan latihan mengonversi Z_Δ = 60 ∠−45° ohm. Kedalaman: satu contoh penuh dengan verifikasi bolak-balik dan satu latihan polar. Notasi: Z_Y dan Z_Δ kasus seimbang didefinisikan sebagai impedansi per lengan dan per cabang. Asumsi dan batas: syarat frekuensi tunggal sama dengan subbab A; delta tak seimbang menuntut rumus umum dengan aritmetika kompleks penuh. Kesalahan umum: menghafal terbalik menjadi Z_Y = 3 Z_Δ sehingga lengan bintang tiga kali lebih besar padahal seharusnya sepertiga. Keterkaitan: rumus umum dipakai dari Buku 4; konversi kebalikannya subbab A; pemakaian Z_Y dalam ekivalen satu fasa menjadi subbab D dan Bab 7 subbab A.
+
+</details>
+
+<details>
+<summary>C. Kasus Khusus Impedansi Identik: Z_Δ = 3 Z_Y</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan kasus khusus impedansi identik Z_Δ = 3 Z_Y dan menghubungkannya dengan rasio daya delta-bintang. Cakupan: pernyataan kasus khusus bahwa tiga lengan bintang identik ekivalen dengan tiga cabang delta identik bernilai tiga kalinya dan sebaliknya Z_Y = Z_Δ/3; alasan dari rumus umum subbab A dan subbab B yang pembilang dan penyebutnya menyusut pada impedansi identik; koneksi dengan rasio daya Bab 8 subbab C yaitu elemen sama yang dipindah dari bintang ke delta menarik tiga kali daya karena tegangannya naik √3 kali; contoh numerik tiga lengan bintang 24 + j18 ohm modulus 30 ohm yang ekivalen dengan cabang delta 72 + j54 ohm modulus 90 ohm; verifikasi dengan menghitung arus garis pada 380 V untuk kedua konfigurasi yaitu 220/30 ≈ 7,33 A terhadap √3 × 380/90 ≈ 7,31 A yang sama dalam batas pembulatan; dan latihan menentukan Z_Y dari Z_Δ setara yang diketahui. Kedalaman: satu contoh verifikasi dua konfigurasi dan satu latihan. Notasi: rumus Z_Δ = 3 Z_Y dinyatakan sebagai kasus khusus keseimbangan; modulus dihitung eksplisit. Asumsi dan batas: ketiga impedansi harus identik; satu saja berbeda mengharuskan kembali ke rumus umum subbab A dan subbab B. Kesalahan umum: menerapkan faktor tiga hanya pada bagian resistansi dan melupakan reaktansi sehingga sudut impedansi berubah dan arus salah arah. Keterkaitan: diturunkan dari subbab A dan subbab B; rasio daya dipakai dari Bab 8 subbab C; pola verifikasi arus mengikuti Bab 7 subbab E.
+
+</details>
+
+<details>
+<summary>D. Memakai Konversi untuk Menyederhanakan Analisis Jaringan Tiga Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai konversi bintang-delta untuk menyederhanakan jaringan tiga fasa gabungan sebelum dianalisis. Cakupan: skenario lazim dua beban berbeda sambungan misal bintang dan delta yang paralel pada rel yang sama; strategi menyeragamkan yaitu mengonversi beban delta menjadi bintang setara sehingga kedua beban menjadi lengan bintang per fasa yang dapat diparalel dengan rumus impedansi Buku 3 lalu diselesaikan dengan ekivalen satu fasa Bab 7; skenario impedansi saluran yang menuntut beban delta dikonversi agar seluruh impedansi terseri rapi per fasa; arah sebaliknya jarang diperlukan dan muncul misalnya pada jaringan pengukuran fasa-ke-fasa; peringatan bahwa sambungan belitan transformator tiga fasa tidak dikonversi dengan rumus ini karena melibatkan kopling magnetik milik berkas Transformator dan Buku 9; dan latihan menyederhanakan jaringan dua beban. Kedalaman: satu contoh strategi penyederhanaan dan satu latihan jaringan dua beban. Notasi: impedansi paralel per fasa dihitung dengan rumus hasil kali dibagi jumlah dari Buku 3. Asumsi dan batas: ekivalen satu fasa sah hanya selama seluruh beban seimbang setelah konversi; jaringan tak seimbang menuntut metode node atau mesh Buku 4 yang dipakai Bab 14. Kesalahan umum: memaralelkan impedansi bintang langsung dengan impedansi delta tanpa konversi dengan alasan keduanya sama-sama beban. Keterkaitan: ekivalen satu fasa dipakai dari Bab 7 subbab A; rumus konversi dipakai dari subbab A sampai subbab C; gabungannya dengan impedansi mengikuti Buku 3; jaringan tak seimbang menjadi Bab 14.
+
+</details>
+
+<details>
+<summary>E. Contoh Konversi Beban dengan Angka Nyata dan Verifikasi</summary>
+
+**Brief:** Tujuan: pembaca dapat melakukan konversi beban dengan angka nyata dan memverifikasi ekivalensinya melalui arus garis dan daya. Cakupan: data beban delta Z_Δ = 30 + j40 ohm per cabang pada sistem 380 V 50 Hz; langkah pertama konversi ke bintang setara Z_Y = (30 + j40)/3 = 10 + j13,3 ohm dengan modulus 16,7 ohm; langkah kedua ekivalen satu fasa dengan V_f = 220 V memberi I_L = 220/16,7 ≈ 13,2 A; langkah ketiga verifikasi dengan analisis delta langsung Bab 8 subbab E yang juga memberi 13,2 A; langkah keempat verifikasi daya P = √3 × 380 × 13,2 × 0,6 ≈ 5,21 kW yang sama dengan hasil Bab 8 subbab E; kesimpulan bahwa konversi bukan perubahan fisis melainkan dua pandangan setara atas jaringan yang sama; dan latihan dua jalur untuk beban bintang Z_Y = 6 + j8 ohm yang dikonversi ke delta lalu dianalisis pada 380 V. Kedalaman: satu contoh penuh empat langkah dan satu latihan dua jalur. Notasi: modulus 16,7 dari √(10² + 13,3²); cos φ = 0,6 identik sebelum dan sesudah konversi karena sudut impedansi tetap. Asumsi dan batas: verifikasi berlaku pada keadaan seimbang; kasus tak seimbang hanya ekivalen bila rumus umum subbab A dan subbab B dipakai penuh tanpa penyederhanaan. Kesalahan umum: berhenti pada verifikasi arus tanpa memeriksa daya sehingga galat sudut yang kebetulan saling menghapus di modulus tidak terdeteksi. Keterkaitan: pembanding dipakai dari Bab 8 subbab E; konversi dipakai dari subbab B; ekivalen satu fasa dipakai dari Bab 7 subbab A; rumus daya dari Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Daya Tiga Fasa Seimbang: P = √3 V_L I_L cos φ</strong></summary>
+
+**Fokus bab:** Penurunan rumus daya tiga fasa seimbang dari tiga kali daya per fasa, bentuk besaran garis dan fasa, makna sudut φ, daya reaktif dan semu, contoh berangka, serta kesalahan sudut antar besaran garis.
+
+**Capaian bab:** Pembaca mampu menurunkan P = √3 V_L I_L cos φ untuk kedua sambungan, menghitung P, Q, dan S dalam besaran garis maupun fasa, menjelaskan makna φ sebagai sudut impedansi per fasa, dan menghindari kesalahan memakai sudut antara tegangan garis dan arus garis.
+
+**Batas bab:** Hanya sistem seimbang sinusoidal; daya nonsinusoidal menjadi Buku 11; pengukuran daya praktik menjadi Bab 12 dan Bab 13; koreksi faktor daya mengikuti pola satu fasa Buku 5 dengan besaran tiga fasa.
+
+<details>
+<summary>A. Penurunan Daya Total dari Tiga Kali Daya per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan rumus daya total tiga fasa dari tiga kali daya per fasa untuk kedua jenis sambungan. Cakupan: titik tolak daya per fasa P_f = V_f I_f cos φ dengan φ sudut antara tegangan fasa dan arus fasa; penjumlahan beban seimbang P = 3 P_f yang berlaku apa pun sambungannya; jalur bintang dengan substitusi V_f = V_L/√3 dan I_f = I_L sehingga P = 3 (V_L/√3) I_L cos φ = √3 V_L I_L cos φ; jalur delta dengan substitusi V_f = V_L dan I_f = I_L/√3 yang memberi hasil identik; kesimpulan satu rumus besaran garis untuk kedua sambungan sehingga besaran garis dipilih karena itulah yang diukur dan tertera pada pelat nama; kaitan dengan daya sesaat total yang konstan dan sama dengan nilai rata-rata ini sesuai Bab 1 subbab A; dan mini contoh V_L = 380 V, I_L = 22 A, cos φ = 0,8 yang memberi P ≈ 11,6 kW. Kedalaman: dua jalur penurunan penuh dan satu mini contoh numerik. Notasi: P watt; φ didefinisikan sebagai sudut impedansi per fasa pada kemunculan pertama; √3 ≈ 1,732. Asumsi dan batas: beban seimbang sinusoidal; beban tak seimbang jumlahkan tiga daya per fasa yang berbeda dan ditangani Bab 14; kasus nonsinusoidal menjadi Buku 11. Kesalahan umum: menurunkan untuk bintang saja lalu menganggap rumusnya tidak berlaku untuk delta karena tidak mengerjakan substitusi keduanya. Keterkaitan: relasi √3 dipakai dari Bab 4 dan Bab 5; kekonstanan daya sesaat dipakai dari Bab 1 subbab A; pola daya satu fasa dipakai dari Buku 5.
+
+</details>
+
+<details>
+<summary>B. Bentuk Rumus dengan Besaran Garis dan dengan Besaran Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis rumus daya tiga fasa dalam besaran garis dan dalam besaran fasa serta memilih bentuk yang sesuai data. Cakupan: bentuk besaran garis P = √3 V_L I_L cos φ, Q = √3 V_L I_L sin φ, dan S = √3 V_L I_L; bentuk besaran fasa P = 3 V_f I_f cos φ, Q = 3 V_f I_f sin φ, dan S = 3 V_f I_f; konversi balik yang diturunkan yaitu I_L = S/(√3 V_L) untuk mencari arus dari kapasitas serta V_L = S/(√3 I_L); penegasan bahwa konversi kapasitas ke arus inilah versi tiga fasa relasi satu fasa Buku 5 yang dirujuk maju ke buku ini; contoh numerik beban S = 100 kVA pada 380 V yang menarik I_L = 100000/(√3 × 380) ≈ 152 A; latihan mencari S dan I_L dari P = 40 kW dengan cos φ = 0,85; dan latihan arah sebaliknya dari I_L = 71,5 A pada 380 V. Kedalaman: dua contoh numerik dan dua latihan dua arah. Notasi: S dalam VA dan kVA; P dalam W dan kW; Q dalam var dan kvar; satuan ditulis eksplisit tiap substitusi. Asumsi dan batas: sistem seimbang; rumus arus balik mengandaikan tegangan di titik sambung sama dengan nominal pelat nama sedangkan jatuh tegangan saluran pola Buku 6. Kesalahan umum: menghitung I_L = S/(3 V_L) karena mencampur bentuk fasa dengan besaran garis sehingga arus kurang sebesar faktor √3. Keterkaitan: relasi dipakai dari ringkasan Bab 6 subbab D; relasi satu fasa S = V I dipakai dari Buku 5; skala kapasitas sistem menjadi Bab 11 subbab D dan subbab E.
+
+</details>
+
+<details>
+<summary>C. Makna Sudut φ sebagai Sudut Impedansi Beban per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan makna sudut φ dalam rumus daya tiga fasa secara presisi sebagai sudut impedansi beban per fasa. Cakupan: definisi φ sebagai sudut antara tegangan fasa V_an dan arus fasa I_a yang sama dengan sudut impedansi per fasa; penegasan bahwa φ bukan sudut antara tegangan garis dan arus garis karena pada bintang tegangan garis tergeser 30 derajat sesuai Bab 4 subbab D dan pada delta arus garis tergeser 30 derajat sesuai Bab 5 subbab D; konsekuensi bahwa cos φ adalah faktor daya per fasa sekaligus faktor daya sistem pada keadaan seimbang; ilustrasi numerik beban bintang φ = 36,9° yang sudut antara V_ab dan I_a menjadi 66,9°; penjelasan bahwa pengukuran satu wattmeter fasa-netral memberi φ langsung; catatan bahwa sudut (30° ± φ) antara besaran garis muncul secara sah pada metode dua wattmeter Bab 13 sebagai sifat sambungan alat ukur bukan sebagai definisi faktor daya; dan latihan mengidentifikasi φ pada dua sambungan. Kedalaman: dua latihan identifikasi sudut pada bintang dan delta. Notasi: φ per fasa dibedakan penulisannya dari sudut antargaris yang ditulis (30° ± φ). Asumsi dan batas: sistem seimbang; pada tak seimbang faktor daya tiap fasa berbeda dan tidak ada φ sistem tunggal. Kesalahan umum: mengukur sudut antara V_ab dan I_a lalu memasukkan cosinusnya langsung ke rumus daya sebagai faktor daya. Keterkaitan: pergeseran 30 derajat dipakai dari Bab 4 subbab D dan Bab 5 subbab D; faktor daya satu fasa dipakai dari Buku 5; sudut (30° ± φ) menjadi Bab 13 subbab B dan subbab C.
+
+</details>
+
+<details>
+<summary>D. Daya Reaktif Q = √3 V_L I_L sin φ dan Daya Semu S = √3 V_L I_L</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya reaktif dan daya semu tiga fasa serta menyusun segitiga dayanya. Cakupan: rumus Q = √3 V_L I_L sin φ dalam var dan S = √3 V_L I_L dalam VA; daya kompleks tiga fasa sebagai P + jQ yang memperluas konsep satu fasa Buku 5; konvensi tanda bahwa Q positif untuk beban induktif tertinggal dan negatif untuk kapasitif mendahului mengikuti konvensi Buku 5; segitiga daya dengan sisi miring S, sudut φ, dan relasi S² = P² + Q² sebagai pemeriksaan; penegasan bahwa S tiga fasa adalah total sistem bukan per fasa; contoh numerik pada 380 V dan I_L = 30 A dengan cos φ = 0,85 yang memberi S ≈ 19,7 kVA, P ≈ 16,8 kW, dan Q ≈ 10,4 kvar beserta pemeriksaan segitiga; dan catatan bahwa pengurangan Q dengan bank kapasitor tiga fasa mengikuti pola satu fasa Buku 5 dengan besaran tiga fasa. Kedalaman: satu contoh numerik lengkap dan satu latihan pemeriksaan segitiga. Notasi: S dipakai untuk daya semu modulus maupun daya kompleks dengan pembedaan dari konteks; kVA dan kvar. Asumsi dan batas: sinusoidal seimbang; komponen daya reaktif akibat distorsi harmonisa menjadi Buku 11. Kesalahan umum: menjumlahkan Q per fasa secara aritmetik padahal tandanya campur induktif dan kapasitif sehingga hasil saling menghapus tanpa disadari. Keterkaitan: daya kompleks satu fasa dipakai dari Buku 5; asal φ dipakai dari subbab C; angka contoh dipakai ulang subbab E; skala sistem menjadi Bab 11 subbab A dan subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Daya Tiga Fasa dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya tiga fasa dengan angka nyata pada dua arah yaitu dari data ukur ke daya dan dari sasaran daya ke arus. Cakupan: arah pertama beban tiga fasa 380 V menarik I_L = 30 A pada cos φ = 0,85 tertinggal sehingga S = √3 × 380 × 30 ≈ 19,7 kVA, P = S cos φ ≈ 16,8 kW, dan Q = S sin φ ≈ 10,4 kvar dengan sin φ ≈ 0,527; arah kedua kebutuhan bengkel P = 50 kW pada cos φ = 0,9 di sistem 380 V sehingga S = 55,6 kVA dan I_L = 55600/(√3 × 380) ≈ 84,5 A sebagai dasar pemilihan perlengkapan milik Buku 6; verifikasi per fasa bahwa P/3 = 5,6 kW sama dengan V_f I_f cos φ = 220 × 30 × 0,85 ≈ 5,6 kW untuk beban bintang yang I_f = I_L; penjelasan tiap langkah agar pola dapat diulang; dan latihan dua beban berbeda cos φ serta kasus arah kedua pada sistem tiga fasa 220 V. Kedalaman: dua contoh penuh dua arah dan dua latihan. Notasi: hasil tiga angka penting; kW, kVA, kvar dibedakan tegas; pembulatan dinyatakan dengan ≈. Asumsi dan batas: keadaan tunak seimbang sinusoidal; arus pengasutan motor dan variasi beban milik berkas Mesin Listrik dan Buku 6. Kesalahan umum: mencampur kW per fasa dengan kVA total dalam satu persamaan tanpa faktor 3 atau √3 sehingga hasil tidak berdimensi konsisten. Keterkaitan: rumus dipakai dari subbab A sampai subbab D; pemilihan perlengkapan dari arus menjadi Buku 6; pengukuran daya ini di lapangan menjadi Bab 12 dan Bab 13.
+
+</details>
+
+<details>
+<summary>F. Kesalahan Umum: Memakai Sudut antara Tegangan Garis dan Arus Garis</summary>
+
+**Brief:** Tujuan: pembaca dapat mendemonstrasikan besarnya kesalahan memakai sudut antara tegangan garis dan arus garis lalu menghindarinya. Cakupan: fakta pergeseran bahwa sudut antara V_ab dan I_a adalah φ + 30° pada bintang dan φ − 30° pada delta untuk urutan positif; demonstrasi numerik beban bintang φ = 36,9° sehingga sudut antargaris 66,9° dengan cos 66,9° ≈ 0,392; perhitungan salah P = √3 × 380 × 22 × 0,392 ≈ 5,7 kW terhadap nilai benar 11,6 kW yaitu hampir separuhnya; akar kesalahan yaitu rumus daya menuntut cos φ per fasa sedangkan sudut antargaris artefak geometri sambungan; cara memulihkan φ bila yang terukur sudut antargaris yaitu mengurangkan atau menambah 30 derajat sesuai sambungan; penjelasan bahwa metode dua wattmeter Bab 13 sah memakai cos(30° ± φ) karena rumus bacaannya memang tersusun demikian namun daya total tetap jumlah W₁ + W₂; dan kebiasaan bertanya sudut ini antara fasor mana dan fasor mana sebelum substitusi. Kedalaman: satu demonstrasi numerik penuh dan satu latihan pemulihan φ. Notasi: sudut antargaris ditulis eksplisit φ + 30° atau φ − 30° agar tidak tertukar dengan φ. Asumsi dan batas: seimbang urutan positif; urutan negatif membalik tanda pergeseran 30 derajat. Kesalahan umum: mengoreksi hanya pada rumus P namun membiarkan rumus Q memakai sudut yang sama sehingga kedua hasil saling tidak konsisten. Keterkaitan: pergeseran 30 derajat dipakai dari Bab 4 subbab D dan Bab 5 subbab D; makna φ dipakai dari subbab C; rumus bacaan bersudut (30° ± φ) menjadi Bab 13 subbab B.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Daya Reaktif dan Semu pada Sistem Tiga Fasa Seimbang</strong></summary>
+
+**Fokus bab:** Daya reaktif dan semu pada tingkat sistem: segitiga daya dan skala besaran, faktor daya sistem, pembagian merata beban per fasa, dan hubungan kapasitas VA dengan arus garis.
+
+**Capaian bab:** Pembaca mampu membaca segitiga daya tiga fasa pada skala sistem, mendefinisikan faktor daya sistem, membagi merata beban satu fasa ke ketiga fasa, menghitung arus garis dari kapasitas kVA, dan menyelesaikan contoh berangka kapasitas beban gabungan.
+
+**Batas bab:** Hanya sistem seimbang; perhitungan tak seimbang menjadi Bab 14; detail penagihan dan denda faktor daya milik berkas Sistem Tenaga Listrik; pemasangan bank kapasitor rinci milik Buku 6.
+
+<details>
+<summary>A. Segitiga Daya Tiga Fasa dan Skala Besaran Sistem</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca segitiga daya tiga fasa pada skala besaran sistem perencanaan. Cakupan: segitiga yang sama dengan Bab 10 subbab D yaitu P mendatar, Q tegak, S miring, dan sudut φ di antaranya namun dipakai pada skala sistem untuk perencanaan kapasitas; skala besaran lazim yaitu rumah tangga ratusan VA sampai puluhan kVA, gedung komersial ratusan kVA, dan industri MVA; kapasitas sistem dibatasi pengenal kVA transformator distribusi dengan model ideal Buku 9 sedangkan konstruksi milik berkas Transformator; makna faktor daya sistem kurang dari satu yaitu transformator dan penghantar menyalurkan arus lebih besar daripada yang dibutuhkan daya aktif sehingga rugi naik; contoh numerik sistem S = 52,6 kVA dengan P = 48 kW dan Q = 21,5 kvar; dan latihan mengubah tiga pasangan P dan Q menjadi S beserta sudutnya. Kedalaman: dua latihan konversi segitiga dan satu latihan membaca skala. Notasi: kVA, kW, kvar; φ = arctan(Q/P) derajat. Asumsi dan batas: sistem seimbang sinusoidal; daya nonsinusoidal menjadi Buku 11; angka skala resmi berbeda antar negara dan kategori pelanggan sehingga perlu verifikasi data utilitas. Kesalahan umum: membandingkan beban dalam kW langsung terhadap kapasitas transformator dalam kVA tanpa konversi sehingga margin tersedia terhitung terlalu besar. Keterkaitan: segitiga dipakai dari Bab 10 subbab D; relasi kapasitas dan arus menjadi subbab D; contoh angka nyata penuh menjadi subbab E.
+
+</details>
+
+<details>
+<summary>B. Faktor Daya Sistem Tiga Fasa sebagai Faktor Daya per Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan faktor daya sistem tiga fasa dan memahami konteks regulasi serta perbaikannya. Cakupan: definisi faktor daya sistem sebagai P/S yang pada keadaan seimbang sinusoidal sama dengan cos φ per fasa; alasan kesamaan yaitu P dan S keduanya tiga kali nilai per fasa sehingga rasionya tidak berubah; contoh numerik P = 48 kW dan S = 52,6 kVA yang memberi faktor daya 0,91; konteks bahwa utilitas menetapkan batas minimum faktor daya dan denda energi reaktif di atas ambang dengan angka resmi perlu verifikasi regulasi dan perlu verifikasi data utilitas; perbaikan faktor daya memakai kapasitor paralel mengikuti pola Buku 5 dengan besaran tiga fasa yaitu Q_c = P (tan φ₁ − tan φ₂); mini contoh menaikkan 0,8 menjadi 0,95 pada 30 kW yang membutuhkan Q_c = 30 × (0,75 − 0,33) ≈ 12,6 kvar; dan latihan menghitung Q_c untuk dua sasaran berbeda. Kedalaman: satu contoh faktor daya sistem dan satu mini contoh kapasitor. Notasi: faktor daya tanpa satuan dua desimal; Q_c kvar; tan φ dari cos φ melalui segitiga. Asumsi dan batas: seimbang sinusoidal; pada harmonisa faktor daya mengandung faktor distorsi dan menjadi Buku 11; pemasangan kapasitor dan pengamannya milik Buku 6 dan berkas Proteksi dan Pengaman Listrik. Kesalahan umum: menghitung faktor daya sistem sebagai rata-rata aritmetik faktor daya tiap fasa pada keadaan tak seimbang yang definisi sahnya P/S total. Keterkaitan: φ dipakai dari Bab 10 subbab C; pola koreksi satu fasa dipakai dari Buku 5; kondisi tak seimbang menjadi Bab 14; skala sistem dipakai subbab A.
+
+</details>
+
+<details>
+<summary>C. Membagi Beban Total ke Tiap Fasa secara Merata</summary>
+
+**Brief:** Tujuan: pembaca dapat merencanakan pembagian merata beban satu fasa ke ketiga fasa agar sistem mendekati seimbang. Cakupan: prinsip perancangan bahwa beban satu fasa dibagi rata mungkin ke tiga fasa agar ekivalen per fasa sah dan arus netral kecil; langkah perencanaan yaitu mendaftar beban satu fasa beserta dayanya, menjumlahkan, membagi tiga sebagai sasaran per fasa, lalu menugaskan beban ke fasa hingga selisih kecil; contoh numerik dua belas beban 2 kW dengan sasaran 8 kW per fasa dan susunan empat beban per fasa; akibat bila hasilnya timpang misalnya 10, 8, dan 6 kW yaitu fasa terberat berarus besar, jatuh tegangan tidak sama, dan netral berarus yang dianalisis Bab 14; catatan bahwa beban tiga fasa seperti motor otomatis seimbang dan tidak perlu dibagi; kebiasaan meninjau ulang pembagian setiap ada penambahan atau pemindahan beban; dan latihan membagi daftar sembilan beban berdaya berbeda. Kedalaman: satu contoh pembagian dan satu latihan daftar bervariasi. Notasi: daya per fasa kW; penyimpangan dari sasaran dinyatakan persen terhadap sasaran. Asumsi dan batas: pembagian tingkat perencanaan; keseimbangan sempurna tidak tercapai karena dinamika beban dan perhitungan arus netral nyatanya menjadi Bab 14. Kesalahan umum: menyamakan jumlah unit beban alih-alih jumlah dayanya sehingga tiga beban kecil pada satu fasa dianggap setara satu beban besar pada fasa lain. Keterkaitan: arus netral nol pada seimbang dipakai dari Bab 7 subbab D; analisis akibat timpang menjadi Bab 14 subbab B; studi kasus pembagian ulang menjadi Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>D. Hubungan Kapasitas VA dengan Arus Garis pada Tegangan Tertentu</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai hubungan kapasitas VA dan arus garis untuk pemilihan perlengkapan pada tegangan tertentu. Cakupan: rumus I_L = S/(√3 V_L) sebagai konversi balik dari S = √3 V_L I_L; contoh numerik transformator 100 kVA pada 380 V yang memberi arus beban penuh 100000/(√3 × 380) ≈ 152 A; konsep persentase pembebanan yaitu S beban dibagi S kapasitas dan margin perancangan yang lazim disisakan; pemakaian arah sebaliknya yaitu dari arus terukur memperkirakan kapasitas beban yang tertarik; sensitivitas tegangan bahwa kapasitas sama pada 220 V menarik 262 A atau 1,73 kali lebih besar sehingga sistem tegangan lebih tinggi menghemat penampang penghantar sesuai semangat Bab 1 subbab B; praktik pemilihan pemutus dan penghantar dari arus ini milik Buku 6 dan berkas Proteksi dan Pengaman Listrik; dan latihan untuk dua kapasitas pada dua tegangan. Kedalaman: dua contoh numerik dan dua latihan. Notasi: S dalam VA; I_L ampere; persentase pembebanan tanpa satuan. Asumsi dan batas: tegangan nominal dianggap sama dengan tegangan nyata; jatuh tegangan saat beban penuh menggeser arus nyata dan perlu verifikasi pengukuran lapangan. Kesalahan umum: memakai rumus satu fasa I = S/V untuk kapasitas tiga fasa sehingga arus terhitung 1,73 kali terlalu besar dan perlengkapan terpilih berlebihan. Keterkaitan: rumus dipakai dari Bab 10 subbab B; konteks material penghantar dipakai dari Bab 1 subbab B; pemilihan perlengkapan menjadi Buku 6; contoh gabungan menjadi subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Kapasitas dan Arus Beban Tiga Fasa dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung kapasitas dan arus gabungan beban tiga fasa dengan angka nyata untuk perencanaan. Cakupan: data bengkel yaitu motor tiga fasa P = 30 kW faktor daya 0,85, penerangan satu fasa terbagi rata total 6 kW faktor daya 0,9, dan pemanas tiga fasa 12 kW faktor daya 1; langkah pertama menghitung Q motor = 30 tan(arccos 0,85) ≈ 18,6 kvar dan Q penerangan = 6 tan(arccos 0,9) ≈ 2,9 kvar; langkah kedua menjumlah P total = 48 kW dan Q total ≈ 21,5 kvar; langkah ketiga S = √(48² + 21,5²) ≈ 52,6 kVA dengan faktor daya sistem 0,91; langkah keempat arus garis I_L = 52600/(√3 × 380) ≈ 80 A; langkah kelima memilih transformator 63 kVA yang memberi pembebanan ≈ 83 persen dengan margin pengembangan; langkah keenam meninjau bahwa penerangan harus tetap terbagi rata per fasa sesuai subbab C; dan latihan menambah kompresor 10 kW faktor daya 0,8 lalu menghitung ulang seluruhnya termasuk memeriksa apakah 63 kVA masih cukup. Kedalaman: satu contoh enam langkah dan satu latihan perluasan. Notasi: kW dan kvar dijumlah terpisah per komponen; faktor daya sistem = P/S. Asumsi dan batas: faktor kebutuhan dianggap satu yaitu semua beban bekerja serentak; faktor keragaman nyata dalam perancangan instalasi perlu verifikasi praktik yang berlaku. Kesalahan umum: menjumlah S tiap beban secara aritmetik alih-alih mengombinasikan P dan Q terpisah sehingga kapasitas terhitung berlebihan. Keterkaitan: penggabungan P dan Q memakai pola Buku 5 dan Bab 10 subbab D; pembagian beban dipakai dari subbab C; arus dari kapasitas dipakai dari subbab D; verifikasi pembagian fasa menjadi Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Pengukuran Daya Tiga Fasa: Metode Tiga Wattmeter</strong></summary>
+
+**Fokus bab:** Metode tiga wattmeter: konfigurasi sambungan pada beban bintang dan delta, prinsip penjumlahan tiga bacaan, keberlakuan untuk beban seimbang maupun tak seimbang, dan kebutuhan akses titik netral nyata atau buatan.
+
+**Capaian bab:** Pembaca mampu menjelaskan konfigurasi tiga wattmeter, membenarkan jumlah bacaan sama dengan daya total, menyatakan syarat keberlakuan metode, menjelaskan pembentukan titik netral buatan, dan menghitung contoh bacaan berangka.
+
+**Batas bab:** Hanya prinsip dan konfigurasi; detail praktis pemilihan alat, kalibrasi, dan keselamatan kerja milik Buku 12; transformator instrumen untuk sistem tegangan menengah milik berkas Transformator dan Buku 12; pembandingan dengan metode dua wattmeter menjadi Bab 13.
+
+<details>
+<summary>A. Konfigurasi Tiga Wattmeter pada Beban Bintang dan Delta</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan konfigurasi sambungan tiga wattmeter untuk beban bintang maupun delta. Cakupan: prinsip pengukuran satu fasa Buku 5 yaitu kumparan arus terseri dengan penghantar terukur dan kumparan tegangan antara penghantar itu dan netral; penempatan tiga wattmeter satu per fasa dengan W₁ di garis a, W₂ di garis b, dan W₃ di garis c; pada bintang empat kawat ujung kumparan tegangan bertemu di netral beban yang nyata; pada delta tanpa netral fisis penyelesaiannya menjadi subbab D; cara sambung: kumparan arus dimasuki dari sisi sumber dikeluarkan ke beban, kumparan tegangan dari garis ke netral; pengingat tanda polaritas kumparan mengikuti konvensi Buku 5; detail pemilihan alat, pemasangan, dan keselamatan milik Buku 12 serta berkas Keselamatan Kerja Kelistrikan; dan latihan menuliskan konfigurasi untuk sistem empat kawat. Kedalaman: satu latihan menuliskan konfigurasi dan satu latihan identifikasi polaritas kumparan. Notasi: W₁, W₂, W₃ bacaan wattmeter watt; subskrip 1, 2, 3 dipetakan ke fasa a, b, c. Asumsi dan batas: alat dianggap cukup ideal sehingga tidak membebani rangkaian; galat alat, kalibrasi, dan konsumsi daya kumparan menjadi Buku 12. Kesalahan umum: memasang kumparan tegangan antara dua garis alih-alih garis ke netral sehingga bacaan menjadi daya antar garis bukan daya per fasa. Keterkaitan: prinsip wattmeter satu fasa dipakai dari Buku 5 Bab 14; janji aturan sambungan wattmeter tiga fasa dari Buku 5 ditunaikan bab ini; penjumlahan bacaan menjadi subbab B; sistem tiga kawat dibandingkan Bab 13.
+
+</details>
+
+<details>
+<summary>B. Prinsip Penjumlahan Tiga Pembacaan Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat membenarkan bahwa jumlah tiga bacaan wattmeter sama dengan daya total tiga fasa. Cakupan: argumen bahwa tiap wattmeter membaca rata-rata hasil kali tegangan fasa-netral dan arus garis fasanya yaitu tepat daya per fasa pada beban bintang; penjumlahan W₁ + W₂ + W₃ = P_a + P_b + P_c = P total; keabsahan sesaat karena p total setiap saat adalah jumlah p per fasa sehingga rata-ratanya juga jumlah rata-ratanya; kaitan dengan neraca daya tiga fasa sebagai kelanjutan pola neraca daya Buku 5 Bab 12 pada sistem tiga fasa; contoh seimbang dengan tiap bacaan 3,87 kW dan jumlah 11,6 kW yang cocok dengan hasil Bab 7 subbab E; contoh tak seimbang dengan bacaan 4,2, 3,5, dan 3,9 kW yang berjumlah 11,6 kW; konsekuensi metode ini memberi informasi tambahan berupa pembagian daya per fasa yang berguna mendiagnosis timpang; dan latihan menjumlah bacaan dan menilai keseimbangan. Kedalaman: satu pembenaran konsep dan dua contoh numerik. Notasi: P per fasa adalah daya rata-rata satu periode; kW satu desimal. Asumsi dan batas: titik bersama kumparan tegangan harus berpotensi sama dengan netral beban agar bacaan per fasa sahih; kasus titik netral buatan menjadi subbab D. Kesalahan umum: mengira penjumlahan hanya sah untuk beban seimbang sehingga ragu memakai metode ini pada beban nyata yang timpang. Keterkaitan: daya per fasa dipakai dari Bab 10 subbab A; pola neraca daya dipakai dari Buku 5 Bab 12; angka contoh seimbang dari Bab 7 subbab E; beban tak seimbang menjadi Bab 14.
+
+</details>
+
+<details>
+<summary>C. Syarat Keberlakuan untuk Beban Seimbang Maupun Tak Seimbang</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan syarat keberlakuan metode tiga wattmeter untuk beban seimbang maupun tak seimbang. Cakupan: syarat pokok yaitu tersedia titik netral sebagai ujung bersama tiga kumparan tegangan baik netral nyata sistem empat kawat maupun netral buatan subbab D; bila syarat terpenuhi metode sahih untuk beban seimbang, tak seimbang, bahkan sumber terdistorsi selama alat ukurnya memadai dengan aspek harmonisa menjadi Buku 11 dan aspek alat menjadi Buku 12; kontras dengan metode dua wattmeter Bab 13 yang justru menuntut sistem tiga kawat tanpa arus netral; konsekuensi praktis bahwa metode tiga wattmeter menjadi acuan laboratorium dan kalibrasi karena memberi informasi per fasa; pertimbangan jumlah alat dan titik ukur dalam memilih metode; dan latihan memilih metode untuk empat konfigurasi jaringan berbeda. Kedalaman: empat latihan pemilihan metode per konfigurasi. Notasi: istilah netral nyata dan netral buatan dibedakan pada kemunculan pertama. Asumsi dan batas: pernyataan untuk alat ukur yang cakupan frekuensinya memadai; bacaan alat tipe tertentu pada gelombang terdistorsi perlu verifikasi lembar data pabrikan. Kesalahan umum: memakai metode tiga wattmeter pada sistem tiga kawat tanpa netral buatan lalu menganggap jumlah bacaannya tetap daya total per fasa. Keterkaitan: netral buatan menjadi subbab D; kontras dua wattmeter menjadi Bab 13 subbab A dan subbab F; distorsi dan alat ukur menjadi Buku 11 dan Buku 12.
+
+</details>
+
+<details>
+<summary>D. Kebutuhan Akses ke Titik Netral atau Pembentukan Titik Netral Buatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan pembentukan titik netral buatan ketika titik netral nyata tidak tersedia. Cakupan: masalah: sistem tiga kawat dan beban delta tidak menyediakan netral tempat ujung kumparan tegangan berakhir; solusi netral buatan dari tiga resistansi yang masing-masing menghubungkan ujung kumparan tegangan ke titik bersama buatan; syarat ketiga resistansi dan ketiga impedansi kumparan tegangan membentuk bintang simetris sehingga titik buatan berpotensi sama dengan netral sistem pada keadaan seimbang; jawaban atas pertanyaan Bab 8 subbab A tentang acuan pengukuran untuk beban delta; catatan bahwa penyimpangan pada beban tak seimbang dan analisis galatnya menjadi Buku 12; transformator instrumen untuk sistem tegangan menengah milik berkas Transformator dan Buku 12; dan latihan menentukan resistansi netral buatan untuk kumparan tegangan berimpedansi tertentu. Kedalaman: satu latihan perhitungan resistansi dan satu latihan penalaran syarat simetri. Notasi: resistansi netral buatan ohm; impedansi kumparan tegangan dinyatakan dari data alat. Asumsi dan batas: kesetaraan potensial tepat hanya pada keadaan seimbang dan simetris; nilai resistansi dan impedansi kumparan nyata perlu verifikasi lembar data pabrikan. Kesalahan umum: memakai tiga resistansi yang tidak sama sehingga titik netral buatan bergeser dari netral sistem dan ketiga bacaan melenceng bersama tanpa terdeteksi. Keterkaitan: menjawab pertanyaan Bab 8 subbab A; impedansi kumparan dan galat alat menjadi Buku 12; metode tanpa kebutuhan netral dibandingkan pada Bab 13 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Pembacaan Tiga Wattmeter dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung bacaan tiga wattmeter dengan angka nyata pada kasus seimbang dan tak seimbang. Cakupan: kasus seimbang yaitu beban bintang Bab 7 subbab E sehingga W₁ = W₂ = W₃ = V_f I_f cos φ = 220 × 22 × 0,8 ≈ 3,87 kW dengan jumlah 11,6 kW; kasus tak seimbang yaitu beban satu fasa berbeda per fasa dengan P_a = 4,2 kW faktor daya 0,9, P_b = 3,5 kW faktor daya 0,85, dan P_c = 3,9 kW faktor daya 0,95 sehingga bacaan sama dengan daya per fasa dan jumlah 11,6 kW; perhitungan faktor daya sistem dari gabungan yaitu Q_a ≈ 2,03 kvar, Q_b ≈ 2,17 kvar, Q_c ≈ 1,28 kvar sehingga Q ≈ 5,5 kvar, S = √(11,6² + 5,5²) ≈ 12,8 kVA, dan faktor daya ≈ 0,90; pembacaan diagnostik bahwa selisih antar bacaan menandai ketidakseimbangan; dan latihan menghitung tiga bacaan dari tegangan dan arus per fasa yang diberikan. Kedalaman: dua kasus lengkap dan satu latihan. Notasi: bacaan kW satu desimal; faktor daya per fasa dua desimal. Asumsi dan batas: sistem empat kawat dengan netral nyata; kasus tiga kawat memakai netral buatan subbab D atau metode Bab 13. Kesalahan umum: menghitung faktor daya sistem dari P total dibagi jumlah aritmetik S per fasa alih-alih mengombinasikan P dan Q lebih dahulu. Keterkaitan: angka seimbang dipakai dari Bab 7 subbab E; penggabungan P dan Q memakai pola Bab 11 subbab E; analisis tak seimbang penuh menjadi Bab 14; metode pembanding menjadi Bab 13.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 13: Pengukuran Daya Tiga Fasa: Metode Dua Wattmeter</strong></summary>
+
+**Fokus bab:** Metode dua wattmeter pada sistem tiga kawat: konfigurasi sambungan, rumus bacaan W₁ dan W₂ beserta jumlahnya, penentuan faktor daya dari kedua bacaan, tafsir bacaan negatif, dan batas metode.
+
+**Capaian bab:** Pembaca mampu menjelaskan konfigurasi dua wattmeter, menurunkan rumus bacaan dan jumlahnya sama dengan daya total, menghitung faktor daya dari rasio dan selisih bacaan, menafsirkan bacaan negatif, dan mengenali batas metode pada sistem empat kawat.
+
+**Batas bab:** Penurunan rumus untuk beban seimbang sinusoidal; detail praktis alat, kalibrasi, dan keselamatan milik Buku 12; beban tak seimbang dengan netral diarahkan ke metode tiga wattmeter Bab 12; aspek harmonisa pada bacaan menjadi Buku 11.
+
+<details>
+<summary>A. Konfigurasi Dua Wattmeter pada Sistem Tiga Kawat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan konfigurasi sambungan dua wattmeter pada sistem tiga kawat. Cakupan: konfigurasi baku yaitu W₁ dengan kumparan arus di garis a dan kumparan tegangan antara garis a dan b serta W₂ dengan kumparan arus di garis c dan kumparan tegangan antara garis c dan b; tidak digunakannya netral sama sekali sehingga syarat sistemnya tiga kawat; kebebasan memilih garis mana pun sebagai titik bersama kumparan tegangan dengan contoh pemilihan b dan bahwa pilihan berbeda hanya mengubah pembagian bacaan bukan jumlahnya; keberlakuan untuk beban bintang maupun delta karena yang menentukan adalah jumlah kawat di sisi sumber bukan sambungan internal beban; kontras dengan metode tiga wattmeter Bab 12 yang menuntut akses netral; penempatan detail pemasangan alat dan keselamatan pada Buku 12 serta berkas Keselamatan Kerja Kelistrikan; dan latihan menuliskan konfigurasi dengan titik bersama garis a. Kedalaman: satu latihan konfigurasi dan satu latihan pemilihan garis bersama. Notasi: W₁ dan W₂ bacaan wattmeter dalam watt; garis bersama dilabeli eksplisit. Asumsi dan batas: sistem tiga kawat dengan jumlah ketiga arus garis nol; sistem bernetral berarus berada di luar keberlakuan dan menjadi subbab F. Kesalahan umum: memasang metode dua wattmeter pada sistem empat kawat bernetral sehingga daya yang kembali lewat netral tidak terukur. Keterkaitan: kontras tiga wattmeter dipakai dari Bab 12 subbab A; rumus bacaan diturunkan subbab B; batas keberlakuan menjadi subbab F.
+
+</details>
+
+<details>
+<summary>B. Rumus Bacaan W₁ dan W₂ serta Jumlahnya Sama dengan Daya Total</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan rumus bacaan W₁ dan W₂ lalu membuktikan jumlahnya sama dengan daya total tiga fasa. Cakupan: bacaan W₁ adalah rata-rata hasil kali v_ab dan i_a yang pada beban seimbang menjadi W₁ = V_L I_L cos(30° + φ) karena sudut antara V_ab dan I_a adalah 30° + φ sesuai Bab 10 subbab F; bacaan W₂ dari v_cb dan i_c menjadi W₂ = V_L I_L cos(30° − φ); penjumlahan dengan identitas cos(30° + φ) + cos(30° − φ) = 2 cos 30° cos φ sehingga W₁ + W₂ = √3 V_L I_L cos φ = P; selisihnya W₂ − W₁ = V_L I_L sin φ sehingga Q = √3 (W₂ − W₁); penegasan bahwa bacaan satuan bukan daya per fasa kecuali pada faktor daya tertentu; catatan bahwa jumlah tetap sama dengan daya total juga pada beban tak seimbang tiga kawat namun rumus φ subbab C tidak lagi berlaku; dan latihan menurunkan jumlah untuk titik bersama garis a. Kedalaman: satu penurunan penuh dan satu latihan variasi titik bersama. Notasi: identitas trigonometri jumlah kosinus dinyatakan sebelum dipakai; sudut derajat. Asumsi dan batas: penurunan rumus per bacaan mengandaikan seimbang sinusoidal; klaim jumlah pada tak seimbang bersandar pada teorema subbab F. Kesalahan umum: mengira W₁ dan W₂ masing-masing daya satu fasa lalu membaginya untuk memperoleh besaran per fasa yang tidak sah. Keterkaitan: sudut (30° ± φ) dipakai dari Bab 10 subbab C dan subbab F; identitas trigonometri dari Buku 1; pemakaian faktor daya menjadi subbab C; teorema jumlah menjadi subbab F.
+
+</details>
+
+<details>
+<summary>C. Menentukan Faktor Daya dari Rasio dan Selisih Kedua Bacaan</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan faktor daya beban seimbang dari kedua bacaan wattmeter. Cakupan: relasi yang dipakai yaitu P = W₁ + W₂ dan Q = √3 (W₂ − W₁) dari subbab B; rumus tan φ = √3 (W₂ − W₁) / (W₁ + W₂); alur hitung yaitu jumlahkan bacaan, selisihkan, hitung tan φ, tarik φ, lalu cos φ; contoh numerik W₁ = 3,28 kW dan W₂ = 8,30 kW yang memberi P = 11,58 kW, selisih 5,02 kW, tan φ = √3 × 5,02/11,58 ≈ 0,751, φ ≈ 36,9°, dan cos φ ≈ 0,8; kasus khusus diagnostik yaitu W₁ = W₂ memberi faktor daya 1, salah satu bacaan nol memberi 0,5, dan bacaan berlawanan sama besar memberi 0; catatan bahwa tanda tertinggal atau mendahului tidak dapat dipastikan dari dua bacaan saja sehingga sifat beban atau uji tambahan diperlukan; dan latihan menentukan faktor daya dari dua set bacaan. Kedalaman: satu contoh numerik dan dua latihan set bacaan. Notasi: tan φ tiga desimal; cos φ dua desimal; kasus khusus dinyatakan berpasangan bacaan dan faktor daya. Asumsi dan batas: rumus sah untuk beban seimbang sinusoidal; penerapan pada tak seimbang tidak terdefinisi karena tidak ada φ tunggal. Kesalahan umum: melaporkan cos φ dari rumus ini tanpa memeriksa keseimbangan beban lebih dahulu. Keterkaitan: relasi P dan Q dipakai dari subbab B; kasus bacaan negatif dan nol menyambung subbab D; daya seimbang dipakai dari Bab 10.
+
+</details>
+
+<details>
+<summary>D. Interpretasi Bacaan Negatif dan Cara Menanganinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan bacaan wattmeter negatif dan menanganinya secara benar dalam pengukuran. Cakupan: syarat munculnya bacaan negatif yaitu W₁ = V_L I_L cos(30° + φ) menjadi negatif ketika φ melewati 60° atau faktor daya di bawah 0,5; makna fisisnya sebagai arah aliran daya rata-rata yang berlawanan terhadap polaritas tegangan yang dipasang yang analog dengan pembahasan pembalikan tanda dan konjugasi Buku 2 Bab 9 subbab C; perilaku alat analog yaitu jarum mencoba menyimpang ke kiri dari nol; penanganan baku berupa pembalikan sambungan kumparan tegangan memakai sakelar polaritas alat sebagaimana dibahas Buku 5 Bab 14 lalu mencatat bacaannya sebagai negatif; alat digital yang menampilkan tanda negatif langsung tanpa pembalikan; pemakaian dalam rumus yaitu W₁ bertanda dimasukkan apa adanya ke P = W₁ + W₂ dan ke rumus tan φ subbab C; contoh numerik φ = 70° yang memberi W₁ ≈ −0,17 V_L I_L dan W₂ ≈ 0,77 V_L I_L dengan jumlah 0,59 V_L I_L; dan latihan prosedur penanganan. Kedalaman: satu contoh numerik dan satu latihan prosedur. Notasi: tanda negatif ditulis eksplisit pada catatan data pengukuran. Asumsi dan batas: beban seimbang; bacaan negatif akibat salah sambung atau tak seimbang mempunyai diagnosis berbeda yang menjadi Buku 12. Kesalahan umum: mencatat besar bacaan setelah pembalikan sebagai positif sehingga P terhitung terlalu besar dan tan φ salah tanda. Keterkaitan: konsep tanda dan konjugasi menyambung Buku 2 Bab 9 subbab C; sakelar polaritas dipakai dari Buku 5 Bab 14; pemakaian bacaan bertanda menjadi subbab B dan subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Metode Dua Wattmeter dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung bacaan dua wattmeter dengan angka nyata dan memverifikasi konsistensinya tiga jalur. Cakupan: data beban bintang seimbang Bab 7 subbab E yaitu V_L = 381 V, I_L = 22 A, dan φ = 36,9° tertinggal; perhitungan W₁ = 381 × 22 × cos(66,9°) ≈ 3,29 kW dan W₂ = 381 × 22 × cos(6,9°) ≈ 8,31 kW; verifikasi pertama jumlah 11,60 kW sama dengan P = √3 × 381 × 22 × 0,8 ≈ 11,6 kW; verifikasi kedua Q = √3 (W₂ − W₁) = √3 × 5,02 ≈ 8,69 kvar sama dengan 8,7 kvar hasil Bab 7 subbab E; verifikasi ketiga tan φ dari kedua bacaan mengembalikan 36,9°; kasus tambahan faktor daya 0,4 dengan φ = 66,4° yang memberi W₁ ≈ −0,93 kW negatif sesuai subbab D dan W₂ ≈ 7,66 kW dengan jumlah ≈ 5,81 kW cocok dengan √3 V_L I_L cos φ; dan latihan untuk φ berbeda. Kedalaman: satu contoh dua kasus dan satu latihan. Notasi: bacaan kW dua desimal; V_L = 381 V konsisten Bab 7 subbab E. Asumsi dan batas: keadaan tunak seimbang sinusoidal; galat alat dan konsumsi kumparan tidak diperhitungkan dan menjadi Buku 12. Kesalahan umum: memasukkan sudut derajat ke kalkulator mode radian sehingga bacaan keluar tak masuk akal tanpa disadari. Keterkaitan: data beban dipakai dari Bab 7 subbab E; rumus bacaan dipakai dari subbab B; penanganan negatif dari subbab D; faktor daya dari subbab C.
+
+</details>
+
+<details>
+<summary>F. Batas Metode Dua Wattmeter pada Beban Tak Seimbang dengan Netral</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan batas keberlakuan metode dua wattmeter dan memilih metode yang benar per konfigurasi sistem. Cakupan: teorema Blondel sebagai dasar bahwa sistem N kawat memerlukan N wattmeter untuk pengukuran daya total; penerapan pada sistem tiga kawat sehingga dua wattmeter cukup karena arus garis ketiga tersirat dari jumlah dua lainnya yang nol; kegagalan pada sistem empat kawat bernetral karena daya yang kembali melalui netral tidak tertangkap dua alat; syarat I_a + I_b + I_c = 0 yang membuat metode ini sah dan syarat itu pecah tepat ketika arus netral ada sesuai Bab 14 subbab B; pilihan benar yaitu metode tiga wattmeter Bab 12 untuk sistem empat kawat; ilustrasi numerik beban tak seimbang dengan I_N = 16 A yang membuat dua bacaan kehilangan komponen daya netral; ringkasan keputusan yaitu tiga kawat pilih dua wattmeter dan empat kawat pilih tiga wattmeter; dan latihan memilih metode untuk dua konfigurasi. Kedalaman: dua latihan pemilihan dan satu penalaran numerik. Notasi: teorema Blondel dinyatakan verbal tanpa penurunan formal. Asumsi dan batas: sistem sinusoidal; pada gelombang terdistorsi teorema tetap berlaku namun aspek alat ukur menjadi Buku 11 dan Buku 12. Kesalahan umum: memaksakan dua wattmeter pada panel distribusi empat kawat karena lebih murah lalu mensahkan jumlahnya sebagai daya total. Keterkaitan: konfigurasi dipakai dari subbab A; metode tiga wattmeter dipakai dari Bab 12; arus netral menjadi Bab 14 subbab B; harmonisa menjadi Buku 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Beban Tak Seimbang dan Arus Netral</strong></summary>
+
+**Fokus bab:** Beban tak seimbang: penyebab pada instalasi nyata, perhitungan arus netral sebagai jumlah fasor, pergeseran tegangan titik netral pada bintang tanpa netral, metode analisis node, dan contoh berangka beban rumah.
+
+**Capaian bab:** Pembaca mampu mendaftar penyebab ketidakseimbangan, menghitung arus netral secara fasorial, menjelaskan pergeseran titik netral, menyusun persamaan node untuk beban tak seimbang, dan menyelesaikan contoh berangka beban rumah tak seimbang.
+
+**Batas bab:** Analisis tak seimbang orde pertama tanpa komponen simetris yang milik berkas Proteksi dan Pengaman Listrik; regulasi tegangan sisi jaringan milik berkas Sistem Tenaga Listrik; dampak ketidakseimbangan dan studi kasus menjadi Bab 15.
+
+<details>
+<summary>A. Penyebab Ketidakseimbangan Beban pada Instalasi Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat mendaftar dan mengenali penyebab ketidakseimbangan beban pada instalasi nyata. Cakupan: penyebab pertama pembagian beban satu fasa yang tidak merata antar fasa sejak perancangan atau berubah setelah penambahan; penyebab kedua beda besar dan faktor daya beban satu fasa tiap fasa misalnya penerangan yang hampir resistif terhadap pompa dan pendingin ruang yang induktif; penyebab ketiga beban satu fasa antar garis seperti mesin las 380 V yang membebani hanya dua penghantar; penyebab keempat operasi tidak serentak seperti satu fasa dari kelompok pendingin trip atau dimatikan; penyebab kelima penambahan dan pemindahan beban seiring waktu tanpa peninjauan pembagian; contoh panel gedung kecil dengan arus fasa 40 A, 30 A, dan 20 A sebagai tingkat timpang yang lazim; ketidakseimbangan tidak selalu kesalahan namun harus dijaga dalam batas Bab 15 subbab D; dan latihan mengidentifikasi penyebab dominan dari deskripsi panel. Kedalaman: satu latihan diagnosis dari deskripsi panel. Notasi: arus fasa dinyatakan magnitudo ampere untuk keperluan deskripsi. Asumsi dan batas: instalasi tegangan rendah; ketidakseimbangan sisi transmisi melibatkan komponen simetris milik berkas Proteksi dan Pengaman Listrik serta berkas Sistem Tenaga Listrik. Kesalahan umum: menganggap setiap ketidakseimbangan sebagai kesalahan perancangan padahal sebagian kecil tak seimbang tidak terhindarkan karena sifat beban yang stokastik. Keterkaitan: prinsip pembagian merata dipakai dari Bab 11 subbab C; arus netral akibatnya dihitung subbab B; batas dianjurkan menjadi Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>B. Menghitung Arus Netral sebagai Jumlah Fasor Arus Tiga Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus netral sebagai jumlah fasor ketiga arus fasa. Cakupan: rumus I_N = I_a + I_b + I_c pada sistem bintang empat kawat dengan arah netral didefinisikan dari beban ke sumber; contoh numerik penuh dengan I_a = 40 ∠−36,9° A faktor daya 0,8, I_b = 30 ∠−165° A faktor daya 0,707, dan I_c = 20 ∠120° A faktor daya 1; konversi rektangular (32 − j24) + (−29,0 − j7,8) + (−10 + j17,3) = −7,0 − j14,4; hasil |I_N| ≈ 16,0 A dengan sudut ≈ 244° atau setara −116°; pembahasan bahwa hasilnya bukan 40 + 30 + 20 = 90 A dan bukan pula selisih aritmetik; catatan bahwa beda faktor daya antar fasa dapat memperbesar arus netral melebihi dugaan dan kasus harmonisa kelipatan tiga menjadi Buku 11; konsekuensi penghantar netral ikut dialiri arus terus-menerus sehingga pemilihannya tidak boleh diremehkan milik Buku 6; dan latihan menghitung I_N untuk set arus berbeda. Kedalaman: satu contoh numerik penuh dan satu latihan. Notasi: jumlah fasor melalui komponen rektangular; sudut derajat; modulus dua desimal. Asumsi dan batas: frekuensi dasar saja; komponen harmonisa orde nol yang menjumlah di netral menjadi Buku 11. Kesalahan umum: menjumlahkan magnitudo arus secara aritmetik karena lupa bahwa ketiga arus berbeda sudut 120 derajat ditambah beda sudut faktor dayanya. Keterkaitan: kasus seimbang berjumlah nol dipakai dari Bab 7 subbab D; penyebab tak seimbang dipakai subbab A; dampak arus netral menjadi Bab 15 subbab A; harmonisa menjadi Buku 11.
+
+</details>
+
+<details>
+<summary>C. Pergeseran Tegangan Titik Netral pada Beban Bintang Tanpa Netral</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan pergeseran tegangan titik netral pada beban bintang tiga kawat yang tak seimbang. Cakupan: konfigurasi bintang tanpa penghantar netral sehingga titik n mengambang; pada beban seimbang berlaku V_Nn = 0 oleh simetri sesuai Bab 2 subbab D dan Bab 7 subbab D; pada beban tak seimbang potensial titik n bergeser terhadap N sehingga V_Nn tidak lagi nol; akibatnya tegangan fasa beban menjadi tak seimbang: fasa terberat menerima tegangan lebih rendah dan fasa teringan lebih tinggi; fasa ringan dapat menerima tegangan jauh di atas nominal dan merusak peralatan; contoh numerik dengan Z_a kecil serta Z_b dan Z_c besar yang memperlihatkan V_an turun dan V_bn serta V_cn naik; pengukuran praktis bahwa tegangan antara titik n dan N menandai tingkat ketidakseimbangan; mitigasi: sediakan penghantar netral pada sistem yang bebannya berpotensi timpang; dan latihan kualitatif memprediksi arah pergeseran. Kedalaman: satu contoh numerik dan satu latihan kualitatif. Notasi: V_Nn tegangan titik bintang beban terhadap titik bintang sumber dalam volt. Asumsi dan batas: sumber sinusoidal seimbang; konfigurasi pentanahan mempengaruhi pengukuran dan detailnya milik berkas Transformator serta berkas Proteksi dan Pengaman Listrik. Kesalahan umum: mengandaikan tegangan fasa beban tetap 220 V masing-masing padahal tanpa netral pembagian tegangan mengikuti impedansi. Keterkaitan: kasus seimbang V_Nn = 0 dipakai dari Bab 2 subbab D dan Bab 7 subbab D; perhitungan V_Nn menjadi subbab D; akibat tegangan timpang pada peralatan menjadi Bab 15 subbab B.
+
+</details>
+
+<details>
+<summary>D. Metode Analisis Node untuk Beban Tak Seimbang (menyambung Buku 4 Bab 3)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun persamaan node untuk beban bintang tak seimbang memakai metode Buku 4 Bab 3. Cakupan: penetapan node yaitu titik bintang sumber N sebagai referensi dan titik bintang beban n sebagai node tak diketahui; penulisan hukum Kirchhoff arus di node n yaitu (V_an − V_Nn)/Z_a + (V_bn − V_Nn)/Z_b + (V_cn − V_Nn)/Z_c = 0; penyusunan ulang menjadi V_Nn (1/Z_a + 1/Z_b + 1/Z_c) = V_an/Z_a + V_bn/Z_b + V_cn/Z_c; penyelesaian V_Nn sebagai satu bilangan kompleks lalu tegangan tiap beban V_an − V_Nn dan seterusnya serta arus tiap fasa; pernyataan bahwa alur ini persis metode analisis node fasor Buku 4 Bab 3 yaitu menentukan node esensial, menulis hukum Kirchhoff arus, menyatakan arus cabang sebagai selisih tegangan node dibagi impedansi, dan menyusun sistem linier; verifikasi bahwa pada beban seimbang penyelesaiannya mengembalikan V_Nn = 0; perluasan sistem empat kawat dengan menambah cabang impedansi netral pada ruas kiri; dan latihan menyusun persamaan untuk angka Z tertentu. Kedalaman: satu latihan penyusunan persamaan dan satu latihan verifikasi kasus seimbang. Notasi: admitansi 1/Z muncul sebagai koefisien; seluruh persamaan berbentuk kompleks. Asumsi dan batas: bintang tiga kawat menjadi kasus utama; delta tak seimbang memakai persamaan node garis dengan pola Buku 4 yang sama. Kesalahan umum: menulis jumlah V/Z langsung sama dengan nol tanpa menyertakan V_Nn yang hanya sah pada keadaan seimbang. Keterkaitan: menyambung metode node Buku 4 Bab 3; pergeseran netral dipakai dari subbab C; arus hasil dipakai subbab B; verifikasi seimbang memakai Bab 7 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Arus Netral pada Beban Rumah Tak Seimbang dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus netral beban rumah tak seimbang dengan angka nyata. Cakupan: data rumah tiga fasa 220/380 V yaitu fasa a penerangan dan peralatan 3,5 kW faktor daya 0,95, fasa b 2,8 kW faktor daya 0,9, dan fasa c pendingin ruang 4,4 kW faktor daya 0,85; perhitungan arus fasa I_a = 3500/(220 × 0,95) ≈ 16,7 A, I_b = 2800/(220 × 0,9) ≈ 14,1 A, dan I_c = 4400/(220 × 0,85) ≈ 23,5 A; penetapan sudut dari acuan V_an dan sifat tertinggal tiap fasa yaitu I_a = 16,7 ∠−18,2° A, I_b = 14,1 ∠−145,8° A, dan I_c = 23,5 ∠88,2° A; penjumlahan rektangular (15,9 − j5,2) + (−11,7 − j7,9) + (0,7 + j23,5) = 4,9 + j10,4; hasil |I_N| ≈ 11,5 A sudut ≈ 64,5° atau sekitar separuh arus fasa terbesar; diskusi bahwa pembagian ulang beban sesuai Bab 11 subbab C dapat mengecilkan I_N; verifikasi penyeimbang yaitu tiga fasa sama rata 3,57 kW dengan faktor daya sama memberi I_N = 0; dan latihan membagi ulang beban lalu menghitung ulang arus netral. Kedalaman: satu contoh numerik penuh dan satu latihan pembagian ulang. Notasi: arus satu desimal; sudut satu desimal; faktor daya dua desimal. Asumsi dan batas: keadaan tunak pada 220 V nominal; faktor daya peralatan rumah bervariasi terhadap mode operasi dan perlu verifikasi pengukuran lapangan. Kesalahan umum: memakai sudut 0° untuk ketiga arus dan mengabaikan pemisahan 120 derajat sehingga hasilnya jumlah aritmetik yang salah. Keterkaitan: konvensi sudut dipakai dari Bab 2; penjumlahan fasor dipakai subbab B; pembagian merata dipakai dari Bab 11 subbab C; studi kasus pembagian ulang menjadi Bab 15 subbab E.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 15: Dampak Praktis Ketidakseimbangan Beban</strong></summary>
+
+**Fokus bab:** Dampak praktis ketidakseimbangan beban: rugi tambahan pada penghantar, tegangan timpang yang diterima beban lain, pemanasan motor, batas ketidakseimbangan yang dianjurkan, studi kasus pembagian ulang beban, dan penyusunan rekomendasi berangka.
+
+**Capaian bab:** Pembaca mampu menghitung rugi tambahan dan selisih jatuh tegangan akibat ketidakseimbangan, menggambarkan pemanasan motor, menghitung persentase ketidakseimbangan tegangan, menuntaskan studi kasus pembagian ulang beban, dan menyusun rekomendasi penyeimbangan dengan kuantifikasi manfaat.
+
+**Batas bab:** Penilaian dampak orde pertama; detail pemanasan dan derating motor milik berkas Mesin Listrik; komponen simetris dan relai pengaman ketidakseimbangan milik berkas Proteksi dan Pengaman Listrik; angka batas dari standar perlu verifikasi regulasi yang berlaku.
+
+<details>
+<summary>A. Rugi Tambahan pada Penghantar Netral dan Konduktor Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung rugi tambahan pada penghantar netral dan konduktor fasa akibat beban tak seimbang. Cakupan: dua sumber rugi tambahan yaitu penghantar netral yang kini berarus I_N sehingga merugi I_N² R_N yang pada keadaan seimbang tidak ada, dan fasa terberat yang berarus lebih besar sehingga ruginya naik secara kuadratik; contoh numerik memakai set arus Bab 14 subbab B dengan R netral 0,15 ohm dan R tiap fasa 0,1 ohm yaitu rugi netral 16² × 0,15 ≈ 38 W dan rugi fasa (40² + 30² + 20²) × 0,1 = 290 W; pembanding seimbang mendekati daya sama dengan 30 A per fasa yang memberi rugi fasa 3 × 30² × 0,1 = 270 W tanpa rugi netral; selisih total ≈ 58 W yang pada 5000 jam operasi setahun menjadi ≈ 290 kWh energi terbuang; kebiasaan menerjemahkan rugi ke biaya dengan tarif yang perlu verifikasi data utilitas; dan latihan menghitung rugi tambahan untuk set arus tak seimbang lain. Kedalaman: satu contoh numerik penuh dan satu latihan perbandingan. Notasi: rugi watt; resistansi ohm dianggap konstan; jam operasi per tahun dinyatakan eksplisit. Asumsi dan batas: pembanding seimbang memakai 30 A per fasa sebagai hampiran beban setara dengan faktor daya sama; resistansi berubah terhadap suhu dan efek kulit serta harmonisa menambah rugi yang menjadi Buku 11. Kesalahan umum: mengabaikan rugi netral dengan alasan netral hanyalah jalur balik padahal pada keadaan timpang netral benar-benar berarus dan berpanas. Keterkaitan: arus netral dipakai dari Bab 14 subbab B; pola rugi penghantar I²R dipakai dari Buku 5; ekonomi material penghantar dipakai dari Bab 1 subbab B.
+
+</details>
+
+<details>
+<summary>B. Ketidakseimbangan Tegangan yang Diterima Beban Lain</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung ketidakseimbangan tegangan yang diterima beban akibat pembagian arus yang timpang. Cakupan: mekanisme: impedansi penghantar dikali arus garis menghasilkan jatuh tegangan berbeda per fasa; contoh numerik dengan impedansi penghantar 0,1 + j0,1 ohm modulus ≈ 0,14 ohm per penghantar yaitu fasa terberat 40 A jatuh ≈ 5,7 V terhadap fasa teringan 20 A jatuh ≈ 2,8 V; akibat beban di fasa berat menerima tegangan lebih rendah dan beban di fasa ringan menerima tegangan lebih tinggi; sistem tiga kawat tanpa netral menambahkan pergeseran titik netral Bab 14 subbab C; dampak peralatan: umur lampu pijar berkurang pada tegangan tinggi, kedip penerangan, dan umur elektronik memendek; mitigasi berupa pembagian ulang beban dan penambahan penampang penghantar yang detailnya milik Buku 6; dan latihan menghitung selisih jatuh tegangan untuk dua skenario ketimpangan. Kedalaman: satu contoh numerik dan satu latihan skenario. Notasi: jatuh tegangan dihampiri magnitudo I dikali modulus impedansi penghantar dalam volt. Asumsi dan batas: hampiran orde pertama mengabaikan sudut antara arus dan impedansi penghantar; perhitungan fasor penuh mengikuti pola Buku 4; regulasi tegangan sisi jaringan milik berkas Sistem Tenaga Listrik. Kesalahan umum: hanya menyelidiki fasa berat saat ada keluhan tegangan padahal fasa ringan berisiko tegangan naik melewati batas peralatan. Keterkaitan: arus fasa dipakai dari Bab 14 subbab B; pergeseran titik netral dipakai dari Bab 14 subbab C; persentase ketidakseimbangan dihitung subbab D; penampang penghantar menjadi Buku 6.
+
+</details>
+
+<details>
+<summary>C. Pemanasan Berlebih pada Motor Tiga Fasa (gambaran; detail milik berkas Mesin Listrik)</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan mekanisme pemanasan berlebih motor tiga fasa akibat tegangan tak seimbang. Cakupan: tegangan tak seimbang menimbulkan arus motor tak seimbang dengan ketimpangan arus beberapa kali lebih besar daripada ketimpangan tegangan; komponen arus berputar berlawanan rotor menghasilkan torsi pengereman dan panas tambahan; ketidakseimbangan tegangan 1 sampai 3 persen dapat menaikkan suhu belitan secara tidak proporsional; derating atau penurunan kemampuan beban yang angkanya perlu verifikasi lembar data pabrikan; kaidah umur isolasi berkurang sekitar separuh tiap kenaikan 10 derajat Celsius di atas suhu rancangan dan kaidah ini perlu verifikasi literatur; relai pengaman ketidakseimbangan milik berkas Proteksi dan Pengaman Listrik; analisis kuantitatif motor milik berkas Mesin Listrik; latihan membaca derating pada contoh lembar data. Kedalaman: satu latihan membaca lembar data dan satu latihan menaksir dampak. Notasi: persentase ketidakseimbangan tegangan mengikuti definisi subbab D; kenaikan suhu derajat Celsius. Asumsi dan batas: gambaran kualitatif orde pertama; perhitungan torsi komponen berlawanan milik bagian komponen simetris berkas Proteksi dan Pengaman Listrik serta berkas Mesin Listrik. Kesalahan umum: membiarkan motor berbeban penuh pelat nama padahal ketidakseimbangan tegangan terukur melewati batas anjuran. Keterkaitan: persentase ketidakseimbangan dipakai dari subbab D; konsep urutan fasa dipakai dari Bab 3; pengaman milik berkas Proteksi dan Pengaman Listrik; detail motor milik berkas Mesin Listrik.
+
+</details>
+
+<details>
+<summary>D. Batas Ketidakseimbangan yang Dianjurkan (perlu verifikasi standar yang berlaku)</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung persentase ketidakseimbangan tegangan dan memahami kedudukan batas yang dianjurkan. Cakupan: definisi persentase ketidakseimbangan: penyimpangan terbesar ketiga tegangan terhadap rata-ratanya, dibagi rata-rata itu, dinyatakan persen; contoh dengan tegangan terukur 216, 220, dan 226 V: rata-rata 220,7 V, penyimpangan −4,7, −0,7, dan +5,3 V, ketidakseimbangan 5,3/220,7 ≈ 2,4 persen; terdapat lebih dari satu definisi antar dokumen standar sehingga laporan wajib menyebut definisi yang dipakai; petunjuk umum menyebut batas sekitar 1 sampai 3 persen bergantung peralatan dan dokumen acuan dengan angka pasti perlu verifikasi regulasi serta perlu verifikasi lembar data pabrikan untuk peralatan sensitif; prosedur pengukuran: catat tiga tegangan fasa-netral atau tiga tegangan garis pada kondisi beban wakil; definisi serupa untuk arus; dan latihan menghitung persentase untuk dua set tegangan. Kedalaman: satu contoh penuh dan dua latihan. Notasi: persen satu desimal; rata-rata dan penyimpangan dalam volt satu desimal. Asumsi dan batas: definisi penyimpangan maksimum dipakai sebagai contoh; definisi berbasis komponen simetris milik berkas Proteksi dan Pengaman Listrik. Kesalahan umum: membandingkan persentase dari dua laporan berdefinisi berbeda lalu menyimpulkan kepatuhan tanpa memeriksa definisinya. Keterkaitan: tegangan timpang dipakai dari subbab B; dampak motor memakai subbab C; prosedur ukur lapangan menjadi Buku 12; pengecilan ketidakseimbangan melalui pembagian ulang menjadi subbab E dan subbab F.
+
+</details>
+
+<details>
+<summary>E. Studi Kasus Pembagian Ulang Beban Satu Fasa pada Jaringan Distribusi</summary>
+
+**Brief:** Tujuan: pembaca dapat menuntaskan studi kasus pembagian ulang beban satu fasa pada panel distribusi dengan angka nyata. Cakupan: data awal panel pertokoan 220/380 V dengan beban satu fasa per fasa yaitu fasa a 12,5 kW, fasa b 8,2 kW, dan fasa c 6,3 kW dengan faktor daya diasumsikan 0,95 seragam; arus terhitung I_a ≈ 59,8 A, I_b ≈ 39,2 A, dan I_c ≈ 30,1 A; arus netral mengikuti pola Bab 14 subbab E memberi |I_N| ≈ 26 A; identifikasi beban yang dapat dipindah yaitu toko 3,5 kW dari fasa a ke fasa c lalu 0,8 kW dari fasa c ke fasa b; hasil pembagian ulang a 9,0 kW, b 9,0 kW, dan c 9,0 kW dengan arus ≈ 43,1 A tiap fasa dan |I_N| ≈ 1 A dalam batas asumsi faktor daya seragam; kesimpulan bahwa arus netral turun dari ≈ 26 A menjadi ≈ 1 A dan ketiga fasa hampir sama berat; kendala pelaksanaan yaitu pemindahan menuntut perubahan wiring, penyesuaian pengaman, dan pekerjaan mengikuti berkas Keselamatan Kerja Kelistrikan; dan latihan mengusulkan pembagian ulang bila bertambah beban 2 kW. Kedalaman: satu studi kasus penuh dan satu latihan lanjutan. Notasi: kW satu desimal; ampere satu desimal; asumsi faktor daya dinyatakan eksplisit. Asumsi dan batas: faktor daya seragam 0,95 sebagai penyederhanaan; arus dan faktor daya nyata per beban perlu verifikasi pengukuran lapangan; faktor keserempakan dianggap satu. Kesalahan umum: memindahkan beban di atas kertas tanpa memeriksa kemampuan penghantar dan setelan pengaman fasa penerima. Keterkaitan: pola arus netral dipakai dari Bab 14 subbab E; prinsip pembagian merata dipakai dari Bab 11 subbab C; kuantifikasi manfaat rugi menjadi subbab F.
+
+</details>
+
+<details>
+<summary>F. Menyusun Rekomendasi Penyeimbangan Beban dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun rekomendasi penyeimbangan beban yang lengkap dengan kuantifikasi manfaat berangka. Cakupan: struktur enam butir: hasil pengukuran arus dan tegangan per fasa, persentase ketidakseimbangan 2,4 persen dari 216/220/226 V mengikuti subbab D, usulan pemindahan beban subbab E, kuantifikasi rugi sebelum dan sesudah, konversi energi tahunan, dan jadwal pelaksanaan serta verifikasi ulang; kuantifikasi dengan resistansi fasa 0,1 ohm dan netral 0,15 ohm: rugi fasa sebelum ≈ (59,8² + 39,2² + 30,1²) × 0,1 ≈ 602 W, sesudah ≈ 3 × 43,1² × 0,1 ≈ 557 W; rugi netral sebelum ≈ 26² × 0,15 ≈ 101 W, sesudah ≈ 0,2 W; penghematan ≈ 146 W yang pada 5000 jam setahun menjadi ≈ 730 kWh; penerjemahan ke rupiah yang perlu verifikasi data utilitas; kriteria verifikasi: ukur ulang dan pastikan ketidakseimbangan di bawah batas berlaku; dan latihan menyusun rekomendasi untuk panel dengan data berbeda. Kedalaman: satu penyusunan rekomendasi penuh dan satu latihan. Notasi: rugi watt; energi kWh per tahun; persen satu desimal; setiap angka menyebut asumsinya. Asumsi dan batas: resistansi konstan dan 5000 jam operasi per tahun sebagai asumsi contoh; angka nyata perlu verifikasi pengukuran lapangan; ekonomi jaringan milik berkas Sistem Tenaga Listrik. Kesalahan umum: menyusun rekomendasi tanpa angka manfaat sehingga usulan sulit dinilai kelayakannya oleh pengelola fasilitas. Keterkaitan: memakai studi kasus subbab E dan definisi subbab D; pola rugi I²R dari Buku 5; pengukuran verifikasi ulang mengikuti Buku 12 dan berkas Pengukuran Listrik.
+
+</details>
+
+</details>
+
+**Simpulan buku:** Keunggulan sistem tiga fasa berakar pada tiga hal yaitu daya sesaat total yang konstan pada beban seimbang, penghematan material penghantar sekitar seperempat untuk daya salur sama, dan medan putar yang memungkinkan motor memulai sendiri. Sumber seimbang terdiri atas tiga gaya gerak listrik sama amplitudo dan frekuensi yang terpisah 120 derajat dengan jumlah selalu nol, dan urutan puncaknya mendefinisikan urutan fasa yang menentukan arah putar motor. Hubungan bintang dan delta melahirkan pasangan relasi V_L = √3 V_f dengan I_L = I_f pada bintang serta V_L = V_f dengan I_L = √3 I_f pada delta beserta pergeseran 30 derajat yang seluruhnya turunan geometri fasor 120 derajat. Beban seimbang menyusut menjadi rangkaian ekivalen satu fasa dengan φ sebagai sudut impedansi per fasa, melahirkan P = √3 V_L I_L cos φ, Q = √3 V_L I_L sin φ, dan S = √3 V_L I_L, dilengkapi konversi bintang-delta Z_Δ = 3 Z_Y untuk jaringan gabungan. Pengukuran daya memakai tiga wattmeter bila netral tersedia atau dua wattmeter pada sistem tiga kawat dengan rumus bacaan bersudut (30° ± φ) yang sekaligus memberi faktor daya, dan bacaan negatif adalah informasi arah bukan kerusakan alat. Ketidakseimbangan nyata dikuantifikasi melalui arus netral, tegangan pergeseran titik bintang dengan persamaan node, dan persentase ketidakseimbangan tegangan, dengan dampak mulai rugi tambahan sampai pemanasan motor; studi kasus menunjukkan pembagian ulang beban menurunkan arus netral dari sekitar 26 A menjadi sekitar 1 A dan menghemat ratusan kWh per tahun. Buku 11 akan membahas apa yang terjadi ketika bentuk gelombang sinusoidal yang sepanjang buku ini diasumsikan tidak lagi berlaku, yaitu harmonisa dan kualitas daya.
+
+</details>
