@@ -5172,247 +5172,1021 @@
 </details>
 
 <details>
-<summary><strong>Buku 9: Integral Tak Wajar dan Deret Tak Hingga</strong></summary>
+<summary><strong>Buku 9: Barisan dan Deret Bilangan</strong></summary>
 
-**Fokus:** Memeriksa konvergensi integral tak wajar, barisan, deret, uji konvergensi, dan pengantar deret pangkat.
+**Fokus:** Memeriksa perilaku barisan dan deret bilangan real melalui limit, uji konvergensi, penaksiran galat, serta manipulasi deret yang sah.
 
-**Prasyarat:** Buku 2 untuk limit, Buku 6–7 untuk integral tentu, serta aljabar dan notasi sigma dari Buku 1.
+**Prasyarat:** Buku 2 untuk limit, Buku 6 dan Buku 8 untuk integral tentu serta integral tak wajar, dan aljabar serta notasi sigma dari Buku 1.
+
+**Batas:** Berfokus pada barisan dan deret bilangan real beserta uji kekonvergenannya; deret pangkat, deret Taylor, dan deret Maclaurin dibahas di Buku 10, sedangkan deret fungsi dua variabel dan deret Fourier berada di buku lanjut di luar seri ini.
 
 <details>
-<summary><strong>Bab 1: Integral pada interval tak terbatas</strong></summary>
+<summary><strong>Bab 1: Peta & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan alur barisan, deret, uji konvergensi, dan taksiran galat beserta prasyarat yang menopangnya.
+
+**Capaian:** Pembaca mampu menyebutkan keluarga uji konvergensi, mengenali prasyarat yang belum dikuasai, dan menyusun urutan belajar yang sesuai kesiapannya.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap uji dibahas tuntas pada babnya sendiri, dan deret pangkat diserahkan ke Buku 10.
 
 <details>
-<summary>A. Definisi Integral dari a sampai Tak Hingga sebagai Limit</summary>
+<summary>A. Peta Barisan, Deret, dan Uji Konvergensi</summary>
 
-**Brief:** Definisikan ∫ₐ^∞f sebagai lim b→∞∫ₐᵇf bila limit hingga ada; integran harus terintegralkan pada setiap interval hingga yang digunakan. Hitung integral e^{−x} dan 1/x; bedakan nilai terbatas dari prosedur limit.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap topik buku ini pada tiga lapis bahasan, yaitu barisan beserta limitnya, deret beserta jumlah parsialnya, dan uji konvergensi beserta taksiran galatnya. Cakupan: diagram alur dari barisan ke deret lalu ke uji, dengan penanda bab untuk tiap topik. Kedalaman: peta diisi ulang pada Bab 22 sebagai sintesis. Notasi: penulisan indeks suku, jumlah parsial, dan suku umum deret secara konsisten sejak awal. Asumsi dan batas: hanya deret bilangan real yang dibahas; deret pangkat dan deret fungsi diserahkan ke Buku 10 dan buku lanjut. Kesalahan umum: menganggap deret sekadar daftar suku sehingga syarat perlu dan uji formal diabaikan. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 21.
 
 </details>
 
 <details>
-<summary>B. Integral pada Seluruh Garis Real dan Pemisahan di Titik c</summary>
+<summary>B. Prasyarat: Limit, Notasi Sigma, dan Aljabar Barisan</summary>
 
-**Brief:** Definisikan ∫_{−∞}^∞f dengan memilih c dan menjumlahkan ∫_{−∞}ᶜf serta ∫꜀^∞f; keduanya harus konvergen secara terpisah. Gunakan fungsi ganjil dengan ekor tak terintegralkan untuk membedakan konvergensi biasa dari nilai pokok Cauchy.
-
-</details>
-
-<details>
-<summary>C. Uji-p untuk Integral pada Ekor Tak Hingga</summary>
-
-**Brief:** Buktikan/nyatakan ∫₁^∞x^{−p}dx konvergen tepat ketika p&gt;1, dengan p=1 sebagai kasus batas divergen. Latihan mengklasifikasi beberapa pangkat; minta pembaca menghitung limit antiturunan dan tidak menyamakan uji deret-p.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali perkakas limit, notasi sigma, dan manipulasi aljabar bentuk suku sebelum menempuh uji konvergensi. Cakupan: hukum limit yang dipakai pada barisan, penulisan sigma beserta penggeseran indeks, dan penyederhanaan bentuk rasional maupun faktorial. Kedalaman: disertakan lima soal diagnosa yang menandai bagian yang perlu diulang sebelum melanjutkan. Notasi: penulisan sigma, batas indeks, dan penulisan bentuk suku secara eksplisit pada setiap langkah. Asumsi dan batas: limit barisan dianggap sudah dikenali dari Buku 2; bila belum, pembaca diarahkan mengulang bab limit. Kesalahan umum: menggeser indeks tanpa menyesuaikan batas sehingga jumlah deret berubah tanpa disadari. Keterkaitan: menyiapkan seluruh bab berikutnya, khususnya Bab 3 tentang limit barisan.
 
 </details>
 
 <details>
-<summary>D. Uji Perbandingan untuk Ekor Positif</summary>
+<summary>C. Peran Ketelitian: Jumlah Parsial dan Status Konvergensi</summary>
 
-**Brief:** Untuk f,g≥0 pada ekor interval, gunakan f≤g untuk konvergensi f dari konvergensi g, atau f≥g untuk divergensi f dari divergensi g; limit-perbandingan memerlukan rasio menuju konstanta positif hingga. Berikan contoh fungsi eksponensial dan pangkat.
-
-</details>
-
-<details>
-<summary>E. Kasus Batas dan Bahaya Pembatalan Ekor</summary>
-
-**Brief:** Bandingkan x^{−1} dengan x^{−(1+ε)} dan jelaskan bahwa simetri ganjil tidak menyelamatkan integral tak wajar jika dua ekor divergen terpisah. Sertakan contoh nilai pokok Cauchy; pembaca harus mengevaluasi kedua limit satu per satu.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa pertanyaan utama buku ini adalah status konvergensi, bukan sekadar mencari nilai jumlah. Cakupan: contoh deret yang statusnya jelas namun jumlahnya sukar dihitung, contoh sebaliknya, dan penekanan bahwa keduanya adalah dua pertanyaan berbeda. Kedalaman: ditunjukkan bahwa banyak uji hanya menjawab status, sedangkan jumlah ditaksir melalui batas galat. Notasi: penulisan jumlah parsial S_n dan penulisan pernyataan status konvergen atau divergen yang tegas. Asumsi dan batas: pembahasan berfokus pada deret bilangan; deret fungsi yang memerlukan kajian seragam berada di luar cakupan. Kesalahan umum: menyimpulkan deret konvergen karena beberapa jumlah parsialnya terlihat berhenti berubah. Keterkaitan: menopang bab uji dan bab analisis kesalahan pada Bab 20.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Integral dengan singularitas</strong></summary>
+<summary>D. Membaca Notasi dan Menuliskan Alasan pada Setiap Uji</summary>
 
-<details>
-<summary>A. Singularitas di Batas Integrasi</summary>
-
-**Brief:** Jika f tak berbatas di a atau b, definisikan integral sebagai limit satu sisi, misalnya lim ε→0⁺∫_{a+ε}ᵇf. Gunakan x^{−p} dekat nol; minta pembaca memastikan nilai integral pada setiap ε terdefinisi sebelum mengambil limit.
+**Brief:** Tujuan: pembaca membiasakan menuliskan alasan pemakaian uji dan syarat yang harus dipenuhi sebelum memakai hasilnya. Cakupan: pola penulisan berupa nama uji, syarat pemenuhan, langkah perhitungan limit atau perbandingan, dan kesimpulan. Kedalaman: ditampilkan dua jawaban dengan hasil sama namun mutu alasannya berbeda agar kebiasaan ini terbentuk. Notasi: penulisan syarat seperti suku positif, fungsi menurun, atau rasio berlimit secara eksplisit. Asumsi dan batas: gaya penulisan ini menjadi bagian penilaian pada Bab 18 dan Bab 22. Kesalahan umum: menuliskan kesimpulan konvergensi tanpa pernah menyatakan uji mana yang dipakai. Keterkaitan: menyiapkan disiplin penulisan pada seluruh bab uji.
 
 </details>
 
 <details>
-<summary>B. Singularitas di Dalam Interval dan Pemecahan Integral</summary>
+<summary>E. Alur Belajar Buku 9 dan Kriteria Kemandirian</summary>
 
-**Brief:** Untuk singularitas c∈(a,b), pisahkan ∫ₐᶜf dan ∫꜀ᵇf sebagai dua limit independen; integral konvergen hanya jika keduanya konvergen. Kerjakan 1/(x−c) di kedua sisi dan cegah pembatalan semu antar-limit.
-
-</details>
-
-<details>
-<summary>C. Uji-p di Sekitar Singularitas Batas</summary>
-
-**Brief:** Tunjukkan ∫₀¹x^{−p}dx konvergen tepat untuk p&lt;1, berbeda dari ambang p&gt;1 pada tak hingga. Bandingkan p=1−ε, p=1, dan p=1+ε; latihan meminta lokasi singularitas disebut bersama kriteria.
-
-</details>
-
-<details>
-<summary>D. Perbandingan Lokal untuk Integran Tak Terbatas</summary>
-
-**Brief:** Di sekitar singularitas, bandingkan fungsi positif dengan model |x−c|^{−p}; rasio menuju konstanta positif mempertahankan status konvergensi. Sertakan contoh logaritma atau akar yang berorde tertentu; pembaca harus membenarkan batas hanya pada lingkungan kecil.
-
-</details>
-
-<details>
-<summary>E. Nilai Mutlak, Tanda, dan Konvergensi Dua Sisi</summary>
-
-**Brief:** Uji setiap sisi singularitas secara mandiri dan bedakan konvergensi absolut dari pembatalan tanda yang tidak sah. Gunakan integral 1/(x−c) serta fungsi bernilai berganti tanda; minta pembaca menyatakan dua limit, lalu kesimpulan total.
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan dan kriteria terukur kapan suatu uji dianggap dikuasai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan tiap bab, dan daftar periksa kemandirian. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya mengklasifikasi status sepuluh deret campuran dan mempertanggungjawabkan pilihan ujinya. Notasi: penyebutan bab dengan nama topiknya agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur bersifat anjuran; pembaca dengan bekal kuat dapat langsung masuk ke Bab 8 atau Bab 13. Kesalahan umum: melewati Bab 18 dan Bab 19 lalu merasa uji sudah kuasai padahal pemilihan ujinya belum terlatih. Keterkaitan: membuka buku dan diuji kembali melalui kriteria penilaian Bab 22.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Barisan dan limit barisan</strong></summary>
+<summary><strong>Bab 2: Barisan: Definisi & Notasi</strong></summary>
+
+**Fokus:** Memperkenalkan barisan sebagai fungsi pada bilangan asli beserta cara menyajikannya.
+
+**Capaian:** Pembaca mampu menuliskan barisan secara eksplisit maupun rekursif, menggambar perilaku ekornya, dan melakukan operasi dasar pada barisan.
+
+**Batas:** Dibatasi pada penyajian dan pemeriksaan awal barisan; limit barisan beserta teknik menghitungnya dibahas di Bab 3 dan sifat monotan di Bab 4.
 
 <details>
 <summary>A. Barisan sebagai Fungsi pada Bilangan Asli</summary>
 
-**Brief:** Kenalkan aₙ sebagai pemetaan dari indeks n∈ℕ ke bilangan real, beserta rumus eksplisit dan rekurens. Latih pembuatan suku awal dan notasi limit; cegah kesalahan menganggap indeks sebagai variabel kontinu.
+**Brief:** Tujuan: pembaca dapat menjelaskan barisan sebagai pemetaan dari indeks bilangan asli ke bilangan real beserta penulisan suku umumnya. Cakupan: penulisan rumus suku umum, pembuatan tabel suku awal, dan penjelasan mengapa indeks bukan nilai yang dicari. Kedalaman: latihan meminta penyajian barisan dalam tiga bentuk, yaitu daftar suku, rumus, dan grafik titik. Notasi: penulisan a_n dengan indeks n dimulai dari satu atau nol sesuai keperluan dan diberitahukan. Asumsi dan batas: hanya barisan bilangan real; barisan fungsi dan barisan pada ruang lain tidak dibahas. Kesalahan umum: menganggap n sebagai variabel kontinu sehingga grafiknya digambar sebagai kurva bersambung. Keterkaitan: melanjutkan notasi Bab 1 subbab B dan dipakai berulang pada bab berikutnya.
 
 </details>
 
 <details>
-<summary>B. Limit Barisan dan Definisi ε–N Intuitif</summary>
+<summary>B. Rumus Eksplisit dan Rumus Rekursif Awal</summary>
 
-**Brief:** Jelaskan aₙ→L jika untuk setiap ε&gt;0 semua suku mulai suatu N berada dalam ε dari L. Tampilkan tabel suku awal dan batas formal; latihan meminta pembaca membedakan perilaku ekor dari suku-suku awal.
-
-</details>
-
-<details>
-<summary>C. Hukum Limit dan Teknik Menghitung Limit Barisan</summary>
-
-**Brief:** Terapkan hukum limit, pembagian pangkat tertinggi pada rasio polinomial n, serta teorema apit pada barisan. Sertakan contoh √(n²+an)−n yang memerlukan sekawan; pembaca harus memastikan penyebut limit tidak nol.
+**Brief:** Tujuan: pembaca dapat membedakan penyajian eksplisit dari penyajian rekursif dan berpindah di antara keduanya pada kasus sederhana. Cakupan: contoh barisan aritmetika dan geometri, contoh yang hanya diketahui lewat rekursi, dan pemeriksaan suku-suku awal untuk memastikan rumusnya cocok. Kedalaman: ditunjukkan bahwa tidak setiap rekursi memiliki rumus eksplisit sederhana. Notasi: penulisan suku awal dan aturan rekursi sebagai pasangan yang tidak terpisahkan. Asumsi dan batas: pengertian rekursi lanjutan beserta modelnya dibahas pada Bab 5. Kesalahan umum: menuliskan aturan rekursi tanpa suku awal sehingga barisannya tidak tunggal. Keterkaitan: menyiapkan Bab 5 tentang barisan rekursif terapan.
 
 </details>
 
 <details>
-<summary>D. Barisan Monoton dan Terbatas</summary>
+<summary>C. Menggambar dan Membaca Perilaku Ekor Barisan</summary>
 
-**Brief:** Nyatakan teorema bahwa barisan monoton dan terbatas konvergen; batas atas/bawah memberi batas limit, bukan nilai otomatis. Gunakan rekurens sederhana dan tunjukkan monotonisitas serta keterbatasan secara terpisah sebelum menyimpulkan konvergensi.
+**Brief:** Tujuan: pembaca dapat membaca kecenderungan barisan dari suku-suku awal maupun grafik titiknya, namun tidak menyimpulkan hasil hanya dari gambar. Cakupan: contoh barisan menuju nilai tertentu, barisan yang tumbuh tanpa batas, dan barisan yang berosilasi. Kedalaman: ditegaskan bahwa gambar bersifat indikasi, sedangkan kepastian datang dari argumen limit. Notasi: penulisan suku ke-n pada sumbu tegak dan indeks pada sumbu datar. Asumsi dan batas: perilaku suku-suku awal tidak menentukan perilaku ekor; contoh yang bertentangan disertakan. Kesalahan umum: menyimpulkan limit dari pola beberapa suku pertama tanpa pembuktian. Keterkaitan: melatih kepekaan yang dipakai pada Bab 3 subbab E dan Bab 4.
+
+</details>
+
+<details>
+<summary>D. Operasi pada Barisan dan Sifat Aljabarnya</summary>
+
+**Brief:** Tujuan: pembaca dapat melakukan penjumlahan, pengurangan, perkalian skalar, dan perkalian antar barisan serta menyatakan suku umumnya. Cakupan: operasi suku demi suku, penulisan hasil dalam satu rumus, dan pemeriksaan kesesuaian indeks. Kedalaman: ditunjukkan bahwa operasi ini hanya bermakna bila indeks kedua barisan diselaraskan lebih dahulu. Notasi: penulisan hasil operasi sebagai barisan baru dengan indeks yang dinyatakan. Asumsi dan batas: pembagian antar barisan memerlukan syarat suku penyebut tidak nol pada seluruh indeks yang dipakai. Kesalahan umum: menjumlahkan barisan dengan titik awal indeks berbeda tanpa menyelaraskan. Keterkaitan: menjadi bekal operasi pada deret di Bab 6 subbab D.
+
+</details>
+
+<details>
+<summary>E. Barisan Terapan: Pertumbuhan, Bunga, dan Data Bertahap</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca dan menyusun barisan dari konteks nyata seperti pertumbuhan populasi, bunga majemuk, dan data bertahap. Cakupan: model pertumbuhan bertingkat, model penyusutan, dan contoh data yang hanya tersedia pada selang tetap. Kedalaman: ditekankan pemilihan bentuk barisan yang sesuai apakah pertumbuhannya penjumlahan tetap atau pengalian tetap. Notasi: penulisan suku awal, rasio, dan suku ke-n dalam bahasa konteks beserta satuannya. Asumsi dan batas: model linear dan geometri sederhana dibahas di sini; model rekursif yang lebih rumit ada di Bab 5. Kesalahan umum: memakai model geometri pada data yang sesungguhnya bertambah dengan beda tetap. Keterkaitan: menyiapkan penerapan pada aplikasi keuangan di Bab 17 subbab B.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Limit Barisan</strong></summary>
+
+**Fokus:** Menentukan limit barisan secara intuitif melalui definisi epsilon serta menghitungnya dengan hukum limit dan manipulasi aljabar.
+
+**Capaian:** Pembaca mampu menentukan nilai limit barisan rasional dan bentuk akar, memakai teorema apit, dan membuktikan divergensi melalui subbarisan.
+
+**Batas:** Dibatasi pada barisan real satu indeks; kekonvergenan jumlahan deret dibahas mulai Bab 6, dan barisan fungsi tidak termasuk cakupan.
+
+<details>
+<summary>A. Gagasan Limit dan Definisi Epsilon–N secara Intuitif</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan makna barisan menuju nilai L melalui gagasan seluruh suku ekor berada dekat L. Cakupan: penafsiran kuasa epsilon dan N, contoh barisan menuju nol, dan penyajian tabel suku awal sebagai pendamping penjelasan formal. Kedalaman: ditekankan makna kuantor urutannya, yaitu untuk setiap epsilon terdapat N sehingga semua suku setelahnya memenuhi. Notasi: penulisan limit barisan beserta syarat ketaksamaan nilai mutlak selisih suku dan L. Asumsi dan batas: pembahasan bergaya intuitif; bukti formal lengkap diberikan secara bertahap melalui contoh. Kesalahan umum: memahami N sebagai bilangan yang bergantung pada suku, bukan pada pilihan epsilon. Keterkaitan: menopang seluruh bab uji dan menjadi bahan pada Bab 20 tentang ketelitian.
+
+</details>
+
+<details>
+<summary>B. Hukum Limit dan Teknik Menghitung Limit Rasio Polinom</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung limit barisan rasio polinom dan barisan berbentuk akar melalui hukum limit dan pembagian pangkat tertinggi. Cakupan: contoh pembagian pangkat tertinggi, contoh dengan bentuk akar yang memerlukan perkalian sekawan, dan contoh dengan pertumbuhan campuran. Kedalaman: setiap langkah dituliskan beserta hukum limit yang dipakai agar alasan pembagiannya tampak. Notasi: penulisan limit sebelum manipulasi dan penulisan hasil setelah penyederhanaan secara terpisah. Asumsi dan batas: pembagian dengan pangkat tertinggi hanya mengubah bentuk, tidak mengubah nilai limit barisan. Kesalahan umum: membagi hanya sebagian suku sehingga hasilnya mengandung bentuk tak tentu yang tidak disederhanakan. Keterkaitan: memakai kembali hukum limit Buku 2 dan menyiapkan subbab C.
+
+</details>
+
+<details>
+<summary>C. Bentuk Tak Tentu pada Barisan: Sekawan dan Pembandingan</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani bentuk selisih akar dan bentuk pecahan yang menghasilkan tak tentu melalui perkalian sekawan atau penyamaan penyebut. Cakupan: contoh selisih akar berpangkat dua, contoh selisih bentuk pecahan, dan pemeriksaan hasil melalui taksiran pertumbuhan. Kedalaman: ditunjukkan bahwa sekawan mengubah selisih menjadi bentuk rasional yang dapat dibagi pangkat tertingginya. Notasi: penulisan perkalian dengan bentuk sekawan beserta pemeriksaan bahwa faktornya bernilai satu. Asumsi dan batas: sekawan hanya mengubah bentuk aljabar; nilai limitnya tetap sama. Kesalahan umum: mengalikan sekawan tanpa ikut mengalikan pada penyebut sehingga nilainya berubah. Keterkaitan: menyiapkan penerapan pada bentuk tak tentu di buku kalkulus lanjut dan dipakai kembali pada Bab 21.
+
+</details>
+
+<details>
+<summary>D. Teorema Apit dan Laju Pertumbuhan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai teorema apit ketika suku barisan diapit dua barisan yang limitnya sama. Cakupan: contoh barisan dengan faktor berosilasi terbatas, contoh bentuk pembagian yang mengecil, dan gagasan urutan laju pertumbuhan antar bentuk baku. Kedalaman: ditunjukkan bahwa faktor terbatas tidak mengubah perilaku ekor meski suku-sukunya berubah tanda. Notasi: penulisan pertidaksamaan apit dan penulisan kedua batas yang menuju nilai sama. Asumsi dan batas: pengapitan harus berlaku untuk semua indeks setelah suatu titik, bukan hanya pada beberapa suku awal. Kesalahan umum: memakai batas yang hanya berlaku pada sebagian indeks sehingga kesimpulannya tidak sah. Keterkaitan: melengkapi subbab B dan C serta menjadi dasar pada Bab 10 dan Bab 11.
 
 </details>
 
 <details>
 <summary>E. Barisan Divergen, Berosilasi, dan Subbarisan</summary>
 
-**Brief:** Bedakan divergensi karena tak terbatas dari osilasi seperti (−1)ⁿ; gunakan subbarisan dengan limit berbeda untuk menolak konvergensi. Latihan meminta pembaca menguji nilai genap/ganjil dan tidak menyimpulkan konvergensi hanya dari beberapa suku awal.
+**Brief:** Tujuan: pembaca dapat membedakan divergensi karena tumbuh tanpa batas dari divergensi karena berosilasi, serta memakai subbarisan sebagai alat penolak konvergensi. Cakupan: contoh barisan berganti tanda, barisan yang nilai mutlaknya tumbuh, dan dua subbarisan dengan limit berbeda. Kedalaman: ditunjukkan bahwa keberadaan dua subbarisan menuju nilai berbeda sudah cukup untuk menolak konvergensi. Notasi: penulisan subbarisan melalui indeks khusus seperti indeks genap dan ganjil. Asumsi dan batas: barisan yang konvergen selalu memiliki seluruh subbarisan menuju limit yang sama. Kesalahan umum: menyimpulkan limit dari satu subbarisan saja tanpa memeriksa subbarisan lain. Keterkaitan: menyiapkan pembahasan osilasi pada deret berganti tanda di Bab 13.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Deret tak hingga dan jumlah parsial</strong></summary>
+<summary><strong>Bab 4: Monoton & Terbatas</strong></summary>
+
+**Fokus:** Memakai sifat monoton dan keterbatasan untuk menyimpulkan konvergensi barisan tanpa menghitung limitnya lebih dahulu.
+
+**Capaian:** Pembaca mampu memeriksa monotonisitas dan keterbatasan barisan, menerapkan teorema barisan monoton terbatas, dan menaksir nilai limitnya.
+
+**Batas:** Dibatasi pada barisan real monoton; barisan rekursif beserta modelnya dibahas di Bab 5, sedangkan barisan fungsi yang memerlukan kekonvergenan seragam ada di buku lanjut.
+
+<details>
+<summary>A. Monotonisitas Barisan dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan apakah barisan naik, turun, atau tidak monoton melalui perbandingan suku berurutan. Cakupan: teknik selisih suku berurutan, teknik rasio untuk barisan bernilai positif, dan contoh barisan yang monoton mulai dari indeks tertentu. Kedalaman: ditekankan makna monoton mulai suatu titik, karena sifat ekor yang menentukan. Notasi: penulisan perbandingan suku ke-n dan ke-n+1 beserta kesimpulan tanda. Asumsi dan batas: teknik rasio hanya sah untuk barisan yang seluruh sukunya positif. Kesalahan umum: memeriksa hanya tiga suku awal lalu menganggap monotonisitas berlaku untuk seluruh barisan. Keterkaitan: dipakai pada uji Leibniz Bab 13 dan uji integral Bab 12.
+
+</details>
+
+<details>
+<summary>B. Keterbatasan sebagai Penjamin Konvergensi</summary>
+
+**Brief:** Tujuan: pembaca dapat membuktikan keterbatasan barisan dan menjelaskan mengapa keterbatasan saja belum cukup tanpa monoton. Cakupan: contoh barisan terbatas yang tidak konvergen, contoh barisan monoton yang tak terbatas, dan pemeriksaan batas atas serta batas bawah. Kedalaman: ditampilkan kontra-contoh secukupnya agar kedua syarat tidak tertukar. Notasi: penulisan batas atas dan batas bawah beserta penulisan negasi keterbatasan. Asumsi dan batas: keterbatasan diperiksa pada seluruh suku, termasuk suku awal yang berperilaku berbeda. Kesalahan umum: menyimpulkan konvergensi hanya karena barisan terbatas. Keterkaitan: menegaskan syarat teorema pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Teorema Barisan Monoton Terbatas dan Penerapannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan teorema barisan monoton terbatas untuk menyimpulkan konvergensi tanpa mengetahui nilai limitnya. Cakupan: contoh barisan bertambah dengan batas atas yang jelas, contoh barisan berkurang dengan batas bawah, dan penafsiran hasil. Kedalaman: ditegaskan bahwa teorema memberi jaminan keberadaan limit, sedangkan nilainya dicari melalui cara lain. Notasi: penulisan kesimpulan konvergen beserta penulisan pernyataan bahwa limit berada di antara batas atas dan bawah. Asumsi dan batas: syarat monoton dan terbatas harus dibuktikan, bukan diasumsikan dari gambar. Kesalahan umum: menyimpulkan nilai limit sama dengan batas atas yang ditebak. Keterkaitan: menjadi alat utama pada Bab 5 subbab D.
+
+</details>
+
+<details>
+<summary>D. Barisan Rekursif dengan Limit yang Ditaksir Lebih Dahulu</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir nilai limit barisan rekursif dengan mengandaikan limit ada lalu mencari titik tetapnya. Cakupan: contoh rekursi akar dan rekursi pecahan, pemeriksaan konsistensi taksiran, dan penegasan bahwa taksiran tetap memerlukan bukti konvergensi. Kedalaman: ditunjukkan bahwa pengandaian limit hanya boleh dipakai setelah konvergensi dibuktikan melalui monoton dan keterbatasan. Notasi: penulisan titik tetap sebagai nilai L yang memenuhi relasi rekursinya. Asumsi dan batas: taksiran tidak sah untuk rekursi yang barisannya divergen atau berosilasi. Kesalahan umum: melaporkan nilai titik tetap sebagai limit tanpa memeriksa apakah barisannya konvergen. Keterkaitan: menghubungkan Bab 4 dengan Bab 5.
+
+</details>
+
+<details>
+<summary>E. Batas Atas Bawah sebagai Taksiran Nilai Limit</summary>
+
+**Brief:** Tujuan: pembaca dapat memperkirakan nilai limit barisan melalui batas atas dan bawah yang makin rapat. Cakupan: penyusunan rentang taksiran dari beberapa suku awal, pemeriksaan bahwa rentangnya menyempit pada suku-suku berikutnya, dan pelaporan taksiran beserta ketelitiannya. Kedalaman: ditunjukkan bahwa taksiran ini tidak menggantikan bukti konvergensi, melainkan melengkapinya. Notasi: penulisan rentang taksiran dan penulisan galat maksimum yang mungkin. Asumsi dan batas: taksiran hanya bermakna bila selisih batas atas dan batas bawah mengecil. Kesalahan umum: melaporkan taksiran tanpa menyatakan berapa ketelitiannya. Keterkaitan: menyiapkan analisis kesalahan pada Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Rekursi & Barisan Terapan</strong></summary>
+
+**Fokus:** Menyusun dan menganalisis barisan rekursif dari konteks terapan sederhana.
+
+**Capaian:** Pembaca mampu menyusun model rekursif dari uraian konteks, mencari titik tetapnya, dan menilai kestabilan serta keterbatasan model.
+
+**Batas:** Dibatasi pada rekursi orde satu dengan bentuk sederhana; sistem persamaan beda, matriks iterasi, dan dinamika non-linear lanjut berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Menyusun Model Rekursif dari Konteks Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan situasi berulang menjadi barisan rekursif beserta suku awalnya. Cakupan: contoh pertumbuhan populasi, contoh tabungan berulang, dan contoh pembusukan zat yang dinyatakan bertahap. Kedalaman: dituntut penyebutan variabel, satuan, dan asumsi model sebelum penulisan relasi rekursinya. Notasi: penulisan suku berikutnya sebagai fungsi suku sebelumnya beserta parameter laju. Asumsi dan batas: model mengandaikan laju tetap dan tidak bergantung pada faktor luar; batas ini dinyatakan sebagai bagian model. Kesalahan umum: mencampur tingkat perubahan relatif dengan tingkat perubahan mutlak sehingga parameternya salah. Keterkaitan: melanjutkan barisan terapan Bab 2 subbab E dan menyiapkan subbab B sampai D.
+
+</details>
+
+<details>
+<summary>B. Mencari Titik Tetap dan Menafsirkannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan titik tetap rekursi dan menjelaskan maknanya sebagai keadaan yang tidak berubah bila dicapai. Cakupan: penyelesaian relasi titik tetap, contoh dengan satu dan dua titik tetap, dan penafsiran tiap titik tetap pada konteksnya. Kedalaman: ditegaskan bahwa keberadaan titik tetap tidak berarti barisan akan mencapainya. Notasi: penulisan syarat kesetimbangan dan penulisan penyelesaiannya secara aljabar. Asumsi dan batas: hanya titik tetap real yang ditafsirkan; penyelesaian kompleks tidak dibahas. Kesalahan umum: menganggap titik tetap otomatis merupakan limit barisan untuk sembarang suku awal. Keterkaitan: menopang bagian kestabilan pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Analisis Kestabilan Sederhana pada Rekursi Linear</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai apakah barisan rekursif linear menuju titik tetap atau menjauh darinya. Cakupan: rekursi berbentuk pengali tetap, perbandingan nilai pengali terhadap satu, dan contoh perilaku menuju tetap, menuju tak hingga, serta berosilasi. Kedalaman: ditunjukkan hubungan antara besar pengali dan pola perubahan suku-suku berurutan. Notasi: penulisan pengali dan penulisan syarat yang membuat barisan menuju titik tetap. Asumsi dan batas: analisis dibatasi pada rekursi linear dengan parameter konstan. Kesalahan umum: menyimpulkan kestabilan dari satu suku awal saja tanpa memeriksa pengalinya. Keterkaitan: memperluas Bab 4 subbab D dan menyiapkan latihan pada Bab 21.
+
+</details>
+
+<details>
+<summary>D. Iterasi Numerik dan Laju Konvergensi Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan iterasi numerik dan mengukur seberapa cepat suku-sukunya mendekati limit. Cakupan: tabel iterasi, pemeriksaan perubahan suku berurutan, dan perbandingan tingkat penyusutan galat antar contoh. Kedalaman: ditunjukkan bahwa pengurangan galat dapat berlangsung secara bertingkat atau berpotongan, tanpa menuntut teori laju konvergensi lanjut. Notasi: penulisan galat sebagai selisih suku dan limit beserta penulisan perubahan galat. Asumsi dan batas: pembahasan terbatas pada pengamatan sederhana, bukan analisis orde kekonvergenan. Kesalahan umum: melaporkan hasil iterasi tanpa menyatakan banyak iterasi dan galatnya. Keterkaitan: menyiapkan pelaporan ketelitian pada Bab 20.
+
+</details>
+
+<details>
+<summary>E. Keterbatasan Model Rekursif dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan batas keberlakuan model rekursif dan memeriksa kewajaran hasilnya. Cakupan: contoh model yang gagal pada jangka panjang, pemeriksaan tanda dan besar suku, serta perbandingan hasil model dengan data bila tersedia. Kedalaman: ditekankan bahwa hasil model hanya berlaku selama asumsi laju dan parameter masih masuk akal. Notasi: penulisan rentang keberlakuan dan penulisan catatan pemeriksaan pada kesimpulan. Asumsi dan batas: model dengan parameter berubah terhadap waktu berada di luar cakupan. Kesalahan umum: memakai model pertumbuhan berlanjut tanpa memeriksa apakah suku-sukunya tetap bernilai masuk akal. Keterkaitan: menutup bab dan menyiapkan penerapan terapan pada Bab 17 dan Bab 21.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Deret: Definisi & Jumlah Parsial</strong></summary>
+
+**Fokus:** Mendefinisikan deret melalui limit jumlah parsial dan memakai deret geometri sebagai contoh utama.
+
+**Capaian:** Pembaca mampu menghitung jumlah parsial, menentukan konvergensi deret geometri, memakai syarat perlu suku menuju nol, dan melakukan operasi terbatas pada deret konvergen.
+
+**Batas:** Dibatasi pada deret dengan suku sederhana; teknik pembatalan suku dibahas di Bab 7 dan seluruh uji konvergensi mulai Bab 8.
 
 <details>
 <summary>A. Jumlah Parsial dan Definisi Konvergensi Deret</summary>
 
-**Brief:** Definisikan Σaₙ sebagai limit Sₙ=Σ_{k=1}ⁿaₖ bila limit Sₙ hingga ada; deret bukan sekadar daftar suku. Hitung Sₙ pada contoh sederhana dan minta pembaca menuliskan urutan jumlah parsial sebelum menyatakan jumlah.
+**Brief:** Tujuan: pembaca dapat mendefinisikan deret sebagai limit barisan jumlah parsial beserta penulisan yang tepat. Cakupan: penulisan jumlah parsial ke-n, contoh perhitungannya pada deret sederhana, dan penafsiran konvergensi sebagai keberadaan limit jumlah parsial. Kedalaman: ditekankan bahwa deret bukan penjumlahan biasa, melainkan hasil pengambilan limit. Notasi: penulisan S_n, suku umum a_n, dan pernyataan nilai jumlah deret bila konvergen. Asumsi dan batas: deret dengan suku tak terdefinisi pada sebagian indeks harus diselidiki lebih dahulu. Kesalahan umum: menuliskan jumlah deret sebelum membuktikan limit jumlah parsialnya ada. Keterkaitan: menjadi definisi dasar bagi seluruh bab uji berikutnya.
 
 </details>
 
 <details>
-<summary>B. Deret Geometri dan Rasio Konvergensi</summary>
+<summary>B. Deret Geometri dan Syarat Rasionya</summary>
 
-**Brief:** Turunkan Sₙ=a(1−rⁿ)/(1−r) untuk r≠1 dan simpulkan jumlah tak hingga a/(1−r) hanya jika |r|&lt;1. Sertakan r=1 dan |r|≥1 sebagai pembanding; latihan menilai rasio sebelum memakai rumus jumlah.
-
-</details>
-
-<details>
-<summary>C. Deret Teleskopik dan Pembatalan Jumlah Parsial</summary>
-
-**Brief:** Uraikan suku sebagai selisih dua bentuk berturutan agar Sₙ menyisakan suku awal/akhir, misalnya 1/[n(n+1)]=1/n−1/(n+1). Minta pembaca menulis beberapa Sₙ untuk melihat pembatalan lalu mengambil limit.
+**Brief:** Tujuan: pembaca dapat menurunkan jumlah parsial deret geometri dan menyimpulkan syarat konvergensinya. Cakupan: penurunan bentuk tertutup jumlah parsial, penafsiran syarat nilai mutlak rasio, dan contoh deret geometri yang divergen. Kedalaman: ditampilkan peran rasio sebagai penentu tunggal perilaku deret geometri. Notasi: penulisan rasio, suku pertama, dan rumus jumlah deret beserta catatan batas keberlakuannya. Asumsi dan batas: rumus jumlah tak hingga hanya berlaku untuk rasio dengan nilai mutlak kurang dari satu. Kesalahan umum: memakai rumus jumlah tak hingga pada rasio yang diluar syarat sehingga hasilnya tidak bermakna. Keterkaitan: menjadi pembanding utama pada semua uji di bab-bab berikutnya.
 
 </details>
 
 <details>
-<summary>D. Uji Suku ke-n sebagai Syarat Perlu</summary>
+<summary>C. Uji Suku ke-n sebagai Syarat Perlu</summary>
 
-**Brief:** Nyatakan bahwa Σaₙ konvergen mengharuskan aₙ→0, tetapi kebalikannya salah. Bandingkan deret harmonik dengan deret geometri; latihan mengklasifikasi apa yang dapat dan tidak dapat disimpulkan dari limit suku.
-
-</details>
-
-<details>
-<summary>E. Operasi Terbatas pada Deret yang Sudah Konvergen</summary>
-
-**Brief:** Jelaskan penjumlahan, pengalian konstanta, dan pengubahan indeks pada deret konvergen dengan batas jumlah parsial yang tetap konsisten. Gunakan deret geometri bergeser; pembaca harus menjaga indeks awal serta tidak menggabungkan deret divergen secara formal.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memakai syarat suku menuju nol sebagai penyaring awal dan menjelaskan mengapa syarat itu bukan penjamin. Cakupan: contoh deret yang gugur seketika karena sukunya tidak menuju nol, dan pembanding deret harmonik yang divergen meski sukunya menuju nol. Kedalaman: ditegaskan pembagian peran, yaitu syarat perlu untuk menolak, bukan untuk menerima. Notasi: penulisan pemeriksaan limit suku umum sebelum uji lain dipakai. Asumsi dan batas: kegagalan syarat perlu langsung menyimpulkan divergensi; keberhasilannya hanya mengizinkan pemeriksaan lanjut. Kesalahan umum: menyimpulkan deret konvergen karena sukunya menuju nol. Keterkaitan: menjadi poin pertama pohon keputusan pada Bab 18.
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Uji konvergensi deret</strong></summary>
+<summary>D. Operasi Terbatas pada Deret yang Sudah Konvergen</summary>
 
-<details>
-<summary>A. Perbandingan dan Limit Perbandingan untuk Suku Positif</summary>
-
-**Brief:** Gunakan perbandingan langsung pada aₙ,bₙ≥0 atau limit aₙ/bₙ→c dengan 0&lt;c&lt;∞ untuk menyamakan sifat konvergensi. Sertakan deret pembanding p dan geometri; latihan meminta ketaksamaan/limit ditulis sebelum kesimpulan.
+**Brief:** Tujuan: pembaca dapat menjumlahkan, mengurangkan, dan mengalikan deret dengan konstanta secara sah disertai pemeriksaan syaratnya. Cakupan: penjumlahan dua deret konvergen, pengalian konstanta, penggeseran indeks, dan contoh yang menunjukkan larangan operasi pada deret divergen. Kedalaman: ditunjukkan bahwa operasi ini bertumpu pada sifat limit jumlah parsial, bukan pada intuisi penjumlahan biasa. Notasi: penulisan hasil operasi sebagai deret baru beserta batas indeks yang disesuaikan. Asumsi dan batas: penjumlahan deret hanya sah bila kedua deret konvergen; deret divergen tidak dapat diperlakukan seakan konvergen. Kesalahan umum: mengurangi dua deret divergen lalu memperoleh bilangan berhingga lalu dianggap sah. Keterkaitan: menyiapkan manipulasi deret pada Bab 16 dan penataan ulang pada Bab 15.
 
 </details>
 
 <details>
-<summary>B. Uji Integral dan Estimasi Ekor Deret</summary>
+<summary>E. Menuliskan Bukti Konvergensi melalui Jumlah Parsial</summary>
 
-**Brief:** Jika f positif, kontinu, dan menurun untuk x≥1 dengan aₙ=f(n), hubungkan Σaₙ dengan ∫f(x)dx; kedua objek konvergen atau divergen bersama. Tunjukkan batas sisa deret dari integral dan tandai setiap hipotesis yang dipakai.
-
-</details>
-
-<details>
-<summary>C. Uji Rasio dan Akar beserta Kasus Tidak Konklusif</summary>
-
-**Brief:** Nyatakan batas L&lt;1 memberi konvergensi absolut dan L&gt;1 divergensi; L=1 tidak memberi keputusan. Terapkan rasio pada faktorial dan akar pada pangkat n; sertakan deret harmonik/geometri sebagai kontra-contoh kasus L=1.
-
-</details>
-
-<details>
-<summary>D. Uji Deret Berganti Tanda dan Batas Galat</summary>
-
-**Brief:** Untuk Σ(−1)ⁿbₙ, syarat bₙ≥0, menurun, dan bₙ→0 menjamin konvergensi serta galat pemotongan paling besar suku pertama yang dihilangkan. Gunakan deret harmonik berganti; latihan memeriksa penurunan, bukan hanya limit nol.
-
-</details>
-
-<details>
-<summary>E. Konvergensi Absolut, Bersyarat, dan Batas Tiap Uji</summary>
-
-**Brief:** Bedakan konvergensi Σ|aₙ| dari konvergensi Σaₙ; konvergensi absolut menjamin konvergensi, sedangkan deret harmonik berganti konvergen bersyarat. Minta pembaca menguji nilai mutlak dan menjelaskan kapan uji rasio/perbandingan tidak memutuskan.
+**Brief:** Tujuan: pembaca dapat menyajikan bukti konvergensi deret melalui penyelesaian bentuk tertutup jumlah parsialnya. Cakupan: contoh deret yang jumlah parsialnya tersederhanakan, contoh dengan pembatalan sederhana, dan pola penyajian bukti yang rapi. Kedalaman: dituntut urutan penulisan yang lengkap, yaitu bentuk jumlah parsial, pengambilan limit, lalu kesimpulan beserta nilai jumlahnya. Notasi: penulisan langkah limit secara eksplisit meski hasilnya langsung terlihat. Asumsi dan batas: cara ini hanya praktis untuk deret yang jumlah parsialnya sederhana; deret lain memakai uji. Kesalahan umum: melaporkan bentuk jumlah parsial sebagai jumlah deret tanpa mengambil limitnya. Keterkaitan: menjadi bekal langsung bagi Bab 7 tentang deret teleskopik.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Deret pangkat dan interval konvergensi awal</strong></summary>
+<summary><strong>Bab 7: Teleskopik & Teknik Awal</strong></summary>
+
+**Fokus:** Menghitung jumlah deret melalui pembatalan suku pada jumlah parsial dan memakai deret harmonik sebagai penanda batas teknik awal.
+
+**Capaian:** Pembaca mampu mengenali struktur teleskopik, membentuknya melalui penguraian, membuktikan divergensi deret harmonik, dan menilai kapan uji lanjutan diperlukan.
+
+**Batas:** Dibatasi pada teknik yang langsung bekerja melalui jumlah parsial; uji sistematis dimulai pada Bab 8 dan penataan suku dibahas di Bab 15.
 
 <details>
-<summary>A. Pusat, Koefisien, dan Radius Deret Pangkat</summary>
+<summary>A. Deret Teleskopik dan Pembatalan Jumlah Parsial</summary>
 
-**Brief:** Definisikan Σcₙ(x−a)ⁿ, pusat a, dan radius R; deret konvergen absolut untuk |x−a|&lt;R dan divergen untuk |x−a|&gt;R, sedangkan ujung harus diuji tersendiri. Gunakan contoh geometri untuk menggambar interval konvergensi.
+**Brief:** Tujuan: pembaca dapat mengenali deret yang jumlah parsialnya mengalami pembatalan berantai. Cakupan: pola penulisan suku sebagai selisih dua bentuk berturutan, contoh penulisan beberapa jumlah parsial awal, dan penentuan nilai jumlah deretnya. Kedalaman: ditunjukkan bagaimana bentuk yang tersisa hanya menyisakan suku awal dan suku penutup. Notasi: penulisan selisih bentuk berturutan dan penulisan jumlah parsial ke-n secara eksplisit. Asumsi dan batas: pola pembatalan harus berlanjut pada seluruh indeks, bukan hanya pada beberapa suku awal. Kesalahan umum: melaporkan nilai jumlah berdasarkan pengamatan beberapa suku tanpa menuliskan bentuk umum jumlah parsialnya. Keterkaitan: melanjutkan Bab 6 subbab E dan menyiapkan subbab B.
 
 </details>
 
 <details>
-<summary>B. Menentukan Radius dengan Uji Rasio</summary>
+<summary>B. Penguraian untuk Membentuk Teleskopik</summary>
 
-**Brief:** Terapkan uji rasio pada suku umum cₙ(x−a)ⁿ dan selesaikan ketaksamaan limit&lt;1 untuk memperoleh R; bila limit rasio koefisien ada, R=1/L. Sertakan deret dengan faktorial dan minta semua langkah aljabar ditampilkan.
-
-</details>
-
-<details>
-<summary>C. Menguji Kedua Ujung Interval secara Terpisah</summary>
-
-**Brief:** Setelah memperoleh R, substitusikan x=a−R dan x=a+R ke deret lalu gunakan uji yang sesuai pada masing-masing ujung. Kerjakan contoh yang satu ujung konvergen bersyarat dan yang lain divergen; jangan memakai uji rasio saat menghasilkan L=1.
+**Brief:** Tujuan: pembaca dapat mengubah suku berbentuk pecahan menjadi selisih dua suku agar terbentuk pola teleskopik. Cakupan: penguraian pecahan parsial sederhana sebagai alat, contoh penyebut hasil kali dua faktor linear, dan pemeriksaan ulang penguraiannya. Kedalaman: teknik penguraian yang lengkap tetap merujuk pada Buku 7 Bab 10 dan Bab 11, sedangkan di sini dipakai sebagai langkah pembuka. Notasi: penulisan koefisien penguraian dan penulisan bentuk teleskopik yang dihasilkan. Asumsi dan batas: hanya berlaku bila penguraiannya menghasilkan pembatalan berantai; bila tidak, deretnya diserahkan ke uji perbandingan. Kesalahan umum: salah menentukan koefisien sehingga pembatalannya tidak terjadi dan hasilnya keliru. Keterkaitan: menghubungkan Buku 7 Bab 10 dan Bab 11 dengan bab ini.
 
 </details>
 
 <details>
-<summary>D. Diferensiasi dan Integrasi Suku demi Suku di Dalam Radius</summary>
+<summary>C. Deret Harmonik dan Pembuktian Divergensinya</summary>
 
-**Brief:** Jelaskan bahwa deret pangkat boleh didiferensiasikan atau diintegralkan suku demi suku pada setiap interval tertutup di dalam |x−a|&lt;R; radius tetap sama, tetapi perilaku ujung perlu diperiksa kembali. Sertakan turunan deret geometri.
+**Brief:** Tujuan: pembaca dapat membuktikan bahwa deret harmonik divergen meskipun sukunya menuju nol. Cakupan: pembuktian melalui pengelompokan suku berkelompok dua, empat, delapan, dan seterusnya, serta penafsiran hasilnya. Kedalaman: ditunjukkan bahwa setiap kelompok menyumbang paling sedikit setengah sehingga jumlah parsialnya tumbuh tanpa batas. Notasi: penulisan kelompok suku beserta batas bawah sumbangan tiap kelompok. Asumsi dan batas: pembuktian ini bertipe pembuktian langsung tanpa memerlukan alat lanjut. Kesalahan umum: menyimpulkan konvergensi dari penyusutan suku harmonik yang makin kecil. Keterkaitan: menjadi contoh penolak utama bagi syarat perlu pada Bab 6 subbab C.
 
 </details>
 
 <details>
-<summary>E. Deret Geometri sebagai Representasi Fungsi pada Interval</summary>
+<summary>D. Deret Berganti Tanda Sederhana dan Pengelompokan Suku</summary>
 
-**Brief:** Turunkan 1/(1−x)=Σxⁿ hanya untuk |x|&lt;1 dari jumlah parsial dan limit xⁿ→0. Gunakan substitusi skala untuk membangun contoh lain; bedakan kesamaan fungsi pada interval dari sekadar konvergensi deret di titik tertentu.
+**Brief:** Tujuan: pembaca dapat menangani deret berganti tanda sederhana melalui pengelompokan pasangan suku. Cakupan: contoh pengelompokan dua suku berturutan, contoh yang menghasilkan teleskopik setelah pengelompokan, dan pemeriksaan kebenaran nilainya. Kedalaman: ditegaskan bahwa pengelompokan suku pada deret yang belum terbukti konvergen harus disertai justifikasi. Notasi: penulisan pasangan suku dan penulisan jumlah kelompok sebagai deret baru. Asumsi dan batas: pengelompokan hanya sah bila deretnya konvergen atau bila pembahasannya dinyatakan sebagai langkah menuju pembuktian. Kesalahan umum: mengelompokkan suku pada deret divergen lalu menyimpulkan nilai berhingga. Keterkaitan: menjadi pemanasan sebelum uji Leibniz pada Bab 13.
+
+</details>
+
+<details>
+<summary>E. Batas Teknik Awal dan Kapan Uji Lanjutan Diperlukan</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai kapan teknik jumlah parsial berhenti praktis dan uji sistematis harus dipakai. Cakupan: daftar penanda seperti suku yang tidak membentuk selisih sederhana, ketiadaan bentuk tertutup jumlah parsial, dan sukunya yang berbentuk campuran. Kedalaman: ditampilkan dua contoh deret yang tampak teleskopik namun ternyata menuntut uji perbandingan. Notasi: penulisan keputusan berpindah teknik sebagai bagian dari jawaban. Asumsi dan batas: keputusan berpindah uji tidak mengurangi mutu jawaban selama alasannya dinyatakan. Kesalahan umum: memaksakan penguraian teleskopik pada deret yang sesungguhnya cocok dengan uji integral. Keterkaitan: menjadi jembatan resmi ke Bab 8 sampai Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Perbandingan Langsung</strong></summary>
+
+**Fokus:** Menentukan konvergensi deret suku positif melalui perbandingan langsung dengan deret pembanding baku.
+
+**Capaian:** Pembaca mampu memilih pembanding, menuliskan pertidaksamaan yang sah, dan menarik kesimpulan konvergensi atau divergensi beserta alasannya.
+
+**Batas:** Dibatasi pada suku nonnegatif dan pembanding baku; kasus limit rasio dibahas di Bab 9 dan pembanding berbentuk integral di Bab 12.
+
+<details>
+<summary>A. Uji Perbandingan untuk Suku Positif</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai pertidaksamaan antar suku untuk memindahkan status konvergensi dari deret pembanding yang telah diketahui. Cakupan: pernyataan dua arah uji, yaitu batas atas untuk konvergensi dan batas bawah untuk divergensi, beserta satu contoh tiap arah. Kedalaman: ditunjukkan bahwa arah pertidaksamaan menentukan jenis kesimpulan yang boleh ditarik. Notasi: penulisan pertidaksamaan suku, syarat indeks berlakunya, dan penulisan kesimpulan status. Asumsi dan batas: pertidaksamaan harus berlaku untuk semua indeks mulai suatu titik, bukan hanya beberapa suku awal. Kesalahan umum: menyimpulkan divergensi dari batas atas, atau konvergensi dari batas bawah. Keterkaitan: melanjutkan pembanding geometri Bab 6 subbab B dan menyiapkan Bab 9.
+
+</details>
+
+<details>
+<summary>B. Pembanding Baku: Geometri, Deret-p, dan Bentuk Logaritma</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar pembanding baku beserta status konvergensinya yang dapat dipakai berulang. Cakupan: deret geometri, deret-p dengan ambang pangkat, dan deret yang memuat logaritma sebagai faktor tambahan. Kedalaman: setiap pembanding disertai alasan statusnya agar penggunaannya dapat dipertanggungjawabkan. Notasi: penulisan bentuk suku pembanding dan penulisan ambang nilai parameter yang berlaku. Asumsi dan batas: deret-p diuji melalui uji integral pada Bab 12, sedangkan di sini statusnya dipakai sebagai hasil yang telah diketahui. Kesalahan umum: memakai pembanding deret-p di luar ambang yang benar sehingga kesimpulannya terbalik. Keterkaitan: menopang seluruh latihan Bab 8 dan Bab 9.
+
+</details>
+
+<details>
+<summary>C. Membuktikan Konvergensi melalui Batas Atas</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun pembuktian konvergensi dengan menaksir suku deret dari atas memakai pembanding yang konvergen. Cakupan: contoh dengan suku berpenyebut polinom, contoh dengan faktor pembatas seperti sinus, dan pemeriksaan bahwa taksirannya sah. Kedalaman: dituntut penulisan pertidaksamaan bertahap agar setiap langkahnya dapat diperiksa. Notasi: penulisan taksiran suku dan penulisan indeks mulai berlakunya pertidaksamaan. Asumsi dan batas: penaksiran harus menghasilkan pembanding yang benar-benar konvergen. Kesalahan umum: memakai pembanding yang lebih kecil dari suku asal sehingga arah kesimpulannya salah. Keterkaitan: memperdalam subbab A dan dipakai kembali pada Bab 12.
+
+</details>
+
+<details>
+<summary>D. Membuktikan Divergensi melalui Batas Bawah</summary>
+
+**Brief:** Tujuan: pembaca dapat membuktikan divergensi dengan menaksir suku deret dari bawah memakai pembanding yang divergen. Cakupan: contoh suku yang lebih besar dari bentuk pembanding divergen, contoh dengan penyederhanaan penyebut, dan pemeriksaan arah taksirannya. Kedalaman: ditunjukkan bahwa taksiran dari bawah memerlukan ketelitian berbeda agar tidak menghasilkan klaim yang terlalu kuat. Notasi: penulisan pertidaksamaan taksiran bawah beserta penulisan kesimpulan divergensi. Asumsi dan batas: taksiran bawah harus sah pada seluruh indeks yang dipakai, bukan hanya pada suku-suku besar. Kesalahan umum: menyimpulkan divergensi dari pembanding yang ternyata lebih besar daripada sukunya. Keterkaitan: melengkapi subbab C dan menyiapkan latihan campuran pada Bab 18.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum dalam Menyusun Pertidaksamaan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kekeliruan khas penyusunan pertidaksamaan perbandingan. Cakupan: contoh pertidaksamaan yang hanya berlaku untuk sebagian indeks, contoh taksiran yang arahnya tertukar, dan contoh pembanding yang statusnya belum diketahui. Kedalaman: setiap kekeliruan ditampilkan bersama perbaikannya melalui pemeriksaan nilai pada beberapa indeks. Notasi: penulisan syarat keberlakuan pertidaksamaan sebagai bagian wajib. Asumsi dan batas: pemeriksaan pada beberapa indeks hanya indikasi, sedangkan kesahihan tetap memerlukan alasan aljabar. Kesalahan umum: menerapkan pertidaksamaan pada indeks kecil tempat nilainya belum berlaku. Keterkaitan: menutup bab dan menyiapkan bab jebakan deret pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Perbandingan Limit</strong></summary>
+
+**Fokus:** Menentukan status deret melalui limit rasio suku dengan pembanding yang dipilih menurut perilaku asimtotik.
+
+**Capaian:** Pembaca mampu memilih pembanding yang tepat, menghitung limit rasio, dan menarik kesimpulan dua arah dengan benar.
+
+**Batas:** Dibatasi pada deret suku positif; kasus limit rasio nol atau tak hingga diperiksa secara khusus, sedangkan uji rasio antar suku deret ada di Bab 10.
+
+<details>
+<summary>A. Uji Perbandingan Limit dan Limit Rasio Suku</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai limit rasio antar suku untuk memindahkan status konvergensi dua arah. Cakupan: pernyataan uji, contoh limit rasio bernilai tetap positif, dan pemeriksaan bahwa pembandingnya memang dipilih sesuai bentuk suku. Kedalaman: ditunjukkan bahwa limit rasio memperkuat perbandingan langsung karena tidak menuntut pertidaksamaan pada setiap indeks. Notasi: penulisan limit rasio a_n dibagi b_n beserta syarat nilainya positif berhingga. Asumsi dan batas: uji ini mensyaratkan suku-suku positif mulai suatu indeks. Kesalahan umum: memakai uji ini ketika limit rasionya nol atau tak hingga lalu tetap menarik kesimpulan dua arah. Keterkaitan: melanjutkan Bab 8 dan menjadi alat utama subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Memilih Pembanding melalui Perilaku Asimtotik</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan pembanding dengan memeriksa perilaku suku untuk indeks besar. Cakupan: penaksiran asimtotik penyebut dominan, contoh suku berbentuk pecahan polinom, dan contoh suku dengan akar serta faktorial. Kedalaman: dituntut penulisan alasan pemilihan pembanding sebelum limit dihitung. Notasi: penulisan istilah dominan dan penulisan pembanding yang dipilih beserta alasannya. Asumsi dan batas: penaksiran asimtotik dipakai sebagai pemandu, sedangkan kesimpulan tetap diperoleh melalui limit rasio. Kesalahan umum: memilih pembanding dari suku terkecil sehingga limit rasionya menuju tak hingga. Keterkaitan: melatih kepekaan yang dipakai pada Bab 10 dan Bab 11.
+
+</details>
+
+<details>
+<summary>C. Kasus Limit Nol dan Limit Tak Hingga</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan kasus limit rasio bernilai nol atau tak hingga dengan benar. Cakupan: contoh limit nol beserta kesimpulan yang sah, contoh limit tak hingga beserta kesimpulan yang sah, dan perbandingan dengan uji perbandingan langsung. Kedalaman: ditunjukkan bahwa kedua kasus hanya memberi kesimpulan satu arah, bukan dua arah. Notasi: penulisan hasil limit rasio beserta penulisan jenis kesimpulan yang dapat ditarik. Asumsi dan batas: kesimpulan satu arah tetap sah selama dipakai pada bentuk perbandingan yang tepat. Kesalahan umum: menyimpulkan kesetaraan status pada kasus limit nol atau tak hingga. Keterkaitan: menyiapkan bagian batas keberlakuan pada Bab 18 dan Bab 19.
+
+</details>
+
+<details>
+<summary>D. Perbandingan pada Deret dengan Faktorial dan Akar</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih pembanding untuk deret yang memuat faktorial atau akar berpangkat. Cakupan: contoh suku dengan faktorial yang dibandingkan terhadap deret geometri, contoh suku berakar yang dibandingkan dengan deret-p, dan pemeriksaan limit rasionya. Kedalaman: ditunjukkan bahwa pembanding tidak selalu berbentuk polinom sederhana, namun harus tetap berstatus jelas. Notasi: penulisan bentuk faktorial bertahap dan penulisan pangkat rasional dari akar. Asumsi dan batas: penaksiran faktorial dibatasi pada cara pembandingan sederhana, bukan rumus pendekatan lanjut. Kesalahan umum: salah menaksir pertumbuhan faktorial sehingga pembandingnya terlalu kecil. Keterkaitan: menjembatani Bab 9 dengan uji rasio pada Bab 10.
+
+</details>
+
+<details>
+<summary>E. Menyusun Rangkaian Argumen Perbandingan yang Rapi</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan solusi perbandingan secara berurutan sehingga mudah diaudit. Cakupan: pola penulisan berupa pemilihan pembanding beserta alasan, perhitungan limit rasio, penyebutan syarat suku positif, dan kesimpulan status. Kedalaman: ditampilkan satu jawaban yang benar namun tidak tertata agar pentingnya urutan terlihat. Notasi: penulisan setiap langkah limit secara terpisah beserta penggunaannya pada kesimpulan. Asumsi dan batas: gaya penyajian ini dipakai sebagai standar pada penilaian Bab 22. Kesalahan umum: menyusun langkah limit tanpa pernah menyatakan pembanding yang dipakai. Keterkaitan: menutup bab dan menyiapkan strategi Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Uji Rasio</strong></summary>
+
+**Fokus:** Menentukan konvergensi deret melalui perbandingan suku berurutan.
+
+**Capaian:** Pembaca mampu menghitung limit rasio suku berurutan, menafsirkan hasilnya, dan mengenali kasus yang tidak memberi keputusan.
+
+**Batas:** Dibatasi pada suku yang rasio berurutan dapat disederhanakan; uji akar sebagai pasangannya dibahas di Bab 11 dan pembanding asimtotik di Bab 9.
+
+<details>
+<summary>A. Uji Rasio dan Batas Penentuannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan uji rasio beserta batas yang membuatnya memberi keputusan. Cakupan: pernyataan uji untuk tiga nilai ambang limitnya, contoh sederhana, dan penegasan bahwa hasil berlaku untuk konvergensi mutlak. Kedalaman: ditunjukkan mengapa uji ini sangat kuat pada deret yang memuat faktorial dan pangkat. Notasi: penulisan rasio suku ke-n+1 dan ke-n beserta penulisan nilai limitnya. Asumsi dan batas: suku deret tidak boleh bernilai nol pada indeks yang dipakai untuk membentuk rasio. Kesalahan umum: menuliskan rasio terbalik sehingga kesimpulan konvergensi dan divergensi bertukar. Keterkaitan: melanjutkan Bab 9 dan menyiapkan subbab B sampai D.
+
+</details>
+
+<details>
+<summary>B. Penerapan pada Faktorial, Pangkat, dan Eksponen</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan uji rasio pada deret yang memuat faktorial, pangkat bergantung indeks, dan bentuk eksponen. Cakupan: contoh penyederhanaan faktorial berurutan, contoh pangkat n dengan basis tetap, dan contoh campuran yang menyederhana setelah pembagian. Kedalaman: dituntut penulisan penyederhanaan rasio secara bertahap agar pembatalan faktorial terlihat. Notasi: penulisan rasio dan penulisan bentuk yang tersisa setelah pembatalan faktor yang sama. Asumsi dan batas: penyederhanaan berlaku karena rasio dibentuk dari suku berurutan yang berbagi faktor. Kesalahan umum: salah membatalkan faktorial sehingga limit rasionya keliru. Keterkaitan: melatih keterampilan aljabar yang dipakai kembali pada Bab 11 dan Bab 12.
+
+</details>
+
+<details>
+<summary>C. Kasus Limit Sama dengan Satu dan Kebutuhan Uji Lain</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali situasi ketika uji rasio tidak memberi keputusan dan memilih uji pengganti. Cakupan: contoh deret-p yang limit rasionya satu, contoh deret rasional, dan pemilihan uji perbandingan atau uji integral sebagai pengganti. Kedalaman: ditunjukkan bahwa kasus ini sering muncul pada deret rasional sehingga uji rasio bukan pilihan pertama. Notasi: penulisan hasil limit rasio sama dengan satu beserta pernyataan bahwa ujinya tidak konklusif. Asumsi dan batas: pernyataan tidak konklusif merupakan jawaban yang sah, bukan kegagalan pengerjaan. Kesalahan umum: melanjutkan kesimpulan konvergensi atau divergensi padahal limit rasionya satu. Keterkaitan: menjadi butir penting pohon keputusan pada Bab 18.
+
+</details>
+
+<details>
+<summary>D. Membandingkan Kekuatan Uji Rasio dengan Perbandingan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih antara uji rasio dan uji perbandingan dengan mempertimbangkan struktur suku deret. Cakupan: contoh deret yang jelas lebih cepat diselesaikan uji rasio, contoh deret yang lebih cepat diselesaikan perbandingan limit, dan pemeriksaan hasil yang sama. Kedalaman: ditampingkan perkiraan panjang pengerjaan sebagai bahan keputusan, bukan aturan mutlak. Notasi: penulisan kedua jalur pengerjaan secara singkat berdampingan. Asumsi dan batas: pilihan metode tidak mengubah status konvergensi yang diperoleh. Kesalahan umum: memakai uji rasio pada deret rasional sehingga waktu habis untuk kasus yang tidak konklusif. Keterkaitan: menyiapkan latihan pemilihan uji pada Bab 18 subbab C.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum: Salah Menghitung Rasio Suku Berurutan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan khas ketika membentuk rasio suku berurutan. Cakupan: kekeliruan mengganti indeks hanya pada sebagian ungkapan, salah menulis pangkat setelah pergeseran indeks, dan pembatalan faktor yang sebenarnya berbeda. Kedalaman: setiap kekeliruan ditampilkan lengkap dengan perbaikannya, agar polanya mudah dikenali pada soal lain. Notasi: penulisan suku ke-n+1 secara terpisah sebelum rasionya dibentuk. Asumsi dan batas: pemeriksaan dapat dilakukan dengan mengevaluasi rasio pada satu atau dua indeks kecil. Kesalahan umum: menganggap rasio selalu dapat disederhanakan tanpa memeriksa ulang indeks yang terlibat. Keterkaitan: menutup bab dan menjadi butir jebakan pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Uji Akar</strong></summary>
+
+**Fokus:** Menentukan konvergensi deret melalui akar pangkat indeks dari suku umumnya.
+
+**Capaian:** Pembaca mampu menghitung limit akar suku, menafsirkan hasilnya, dan memilih antara uji akar dan uji rasio.
+
+**Batas:** Dibatasi pada suku yang akar pangkat indeksnya dapat disederhanakan; uji rasio sebagai pasangannya dibahas di Bab 10 dan uji integral di Bab 12.
+
+<details>
+<summary>A. Uji Akar dan Hubungannya dengan Laju Pertumbuhan Suku</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan uji akar beserta tafsirannya sebagai ukuran laju pertumbuhan suku deret. Cakupan: pernyataan uji untuk tiga nilai ambang limitnya, contoh sederhana, dan penjelasan mengapa ambangnya satu. Kedalaman: ditunjukkan bahwa pengambilan akar pangkat indeks melembutkan faktor pangkat yang bergantung pada indeks. Notasi: penulisan akar pangkat n dari nilai mutlak suku beserta penulisan limitnya. Asumsi dan batas: berlaku pula untuk suku yang dapat bernilai negatif melalui penggunaan nilai mutlak. Kesalahan umum: menghitung akar hanya pada sebagian faktor suku sehingga limitnya keliru. Keterkaitan: melanjutkan Bab 10 dan menyiapkan subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Penerapan pada Suku Berpangkat Indeks dan Bentuk Campuran</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan uji akar pada suku berbentuk pangkat indeks dan suku rasional berpangkat. Cakupan: contoh suku berpangkat n dengan basis berupa bentuk pecahan rasional, contoh suku dengan akar bertingkat, dan penyederhanaan limitnya. Kedalaman: dituntut penulisan penyederhanaan sebelum pengambilan limit agar hasilnya bukan taksiran. Notasi: penulisan pangkat berbentuk fungsi indeks dan penulisan bentuk hasil setelah akar diambil. Asumsi dan batas: bila basisnya bergantung pada indeks, limit basis dihitung lebih dahulu. Kesalahan umum: memakai uji akar pada suku yang tidak memiliki struktur pangkat indeks sehingga penyederhanaannya tidak bermakna. Keterkaitan: melatih manipulasi eksponen yang dipakai kembali di Bab 16.
+
+</details>
+
+<details>
+<summary>C. Kasus Limit Sama dengan Satu dan Batas Ketelitian Uji</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kasus ketika uji akar tidak memberi keputusan dan menyatakan hasilnya secara jujur. Cakupan: contoh deret-p yang limit akarnya satu, contoh deret polinom, dan pilihan uji pengganti yang sesuai. Kedalaman: ditunjukkan bahwa pernyataan tidak konklusif harus disertai uji lain, bukan diakhiri begitu saja. Notasi: penulisan hasil limit akar sama dengan satu beserta penulisan keputusan berpindah uji. Asumsi dan batas: uji akar dan uji rasio sama-sama gagal pada kelas deret ini. Kesalahan umum: memaksakan kesimpulan dari nilai limit yang mendekati satu secara numerik. Keterkaitan: menopang keputusan pada Bab 18 subbab D.
+
+</details>
+
+<details>
+<summary>D. Perbandingan Uji Akar dengan Uji Rasio</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih uji yang lebih ringkas berdasarkan bentuk suku deret. Cakupan: contoh yang jelas lebih cepat diselesaikan uji akar, contoh yang lebih cepat diselesaikan uji rasio, dan pemeriksaan kesetaraan hasil pada satu contoh. Kedalaman: ditunjukkan bahwa keduanya sering memberi keputusan yang sama, sehingga pilihan menjadi soal efisiensi. Notasi: penulisan kedua nilai limit secara berdampingan agar kesetaraannya terlihat. Asumsi dan batas: pilihan uji tidak mengubah status konvergensi yang benar. Kesalahan umum: mencoba kedua uji panjang pada satu soal tanpa menyadari hasilnya pasti sama. Keterkaitan: menyiapkan ringkasan pemilihan uji pada Bab 18.
+
+</details>
+
+<details>
+<summary>E. Latihan Memilih Uji yang Paling Ringkas</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan alasan pemilihan uji akar atau rasio sebelum menghitung. Cakupan: lima deret campuran dengan struktur berbeda, catatan alasan pemilihan, dan perbandingan hasil setelah pengerjaan. Kedalaman: penilaian difokuskan pada mutu alasan dan ketepatan penafsiran kasus tidak konklusif. Notasi: penulisan alasan pemilihan sebagai kalimat pendek sebelum langkah perhitungan. Asumsi dan batas: alasan boleh berubah setelah perhitungan dimulai, asalkan perubahan dicatat. Kesalahan umum: menuliskan alasan hanya sebagai formalitas tanpa memengaruhi pilihan sebenarnya. Keterkaitan: menjadi latihan puncak Bab 10 dan Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Uji Integral</strong></summary>
+
+**Fokus:** Menghubungkan status deret dengan integral fungsi yang sesuai dan menaksir sisa deret melalui integral.
+
+**Capaian:** Pembaca mampu memeriksa syarat uji integral, menerapkannya pada deret-p dan deret berlogaritma, serta menaksir sisa deret beserta batas galatnya.
+
+**Batas:** Dibatasi pada fungsi positif, kontinu, dan menurun mulai suatu titik; integral tak wajar yang dipakai telah dibahas di Buku 8 Bab 2 sampai Bab 4.
+
+<details>
+<summary>A. Uji Integral dan Syarat Fungsinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan uji integral beserta syarat fungsi yang harus dipenuhi. Cakupan: pernyataan uji, pemeriksaan positif, kontinu, dan menurun, serta contoh deret sederhana yang memenuhi syarat. Kedalaman: ditunjukkan bahwa fungsi harus menurun untuk menjamin pembandingan jumlah parsial dengan integral. Notasi: penulisan fungsi pengganti suku deret beserta penulisan integral tak wajarnya. Asumsi dan batas: syarat menurun dapat berlaku mulai indeks tertentu, bukan harus sejak suku pertama. Kesalahan umum: memakai uji integral pada fungsi yang tidak menurun sehingga kesimpulannya tidak sah. Keterkaitan: memakai kembali integral tak wajar Buku 8 Bab 2 dan Bab 3.
+
+</details>
+
+<details>
+<summary>B. Penerapan pada Deret-p dan Deret dengan Logaritma</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan uji integral untuk menetapkan ambang konvergensi deret-p dan deret sejenis. Cakupan: penurunan ambang pangkat, contoh deret dengan faktor logaritma pada penyebut, dan penafsiran hasilnya. Kedalaman: ditunjukkan bahwa deret-p divergen tepat pada ambang yang membuat integralnya divergen. Notasi: penulisan parameter pangkat dan penulisan kesimpulan untuk tiap rentang nilainya. Asumsi dan batas: hasil ambang berlaku untuk pangkat real; pangkat nol dan negatif diperiksa terpisah. Kesalahan umum: menyalin ambang pangkat dari integral tak wajar tanpa memeriksa arah pembandingan jumlah parsialnya. Keterkaitan: memperkuat daftar pembanding baku pada Bab 8 subbab B.
+
+</details>
+
+<details>
+<summary>C. Menaksir Sisa Deret melalui Integral</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir jumlah deret yang dipotong melalui batas integral ekornya. Cakupan: penurunan batas atas dan bawah untuk sisa deret, contoh taksiran jumlah sampai beberapa suku, dan pemeriksaan ketelitiannya. Kedalaman: ditunjukkan bahwa batas bawah dan batas atas sisa dapat dipakai sebagai rentang nilai jumlah deret. Notasi: penulisan sisa deret sebagai selisih jumlah total dan jumlah parsial beserta batas integralnya. Asumsi dan batas: penaksiran berlaku bila syarat uji integral sudah dipenuhi. Kesalahan umum: melaporkan taksiran tanpa menyebut berapa batas galatnya. Keterkaitan: menjadi inti analisis kesalahan pada Bab 20 subbab A dan B.
+
+</details>
+
+<details>
+<summary>D. Batas Atas Bawah Jumlah Parsial</summary>
+
+**Brief:** Tujuan: pembaca dapat membangun pertidaksamaan yang mengurung jumlah parsial deret memakai integral fungsi terkait. Cakupan: penyusunan batas atas dan bawah, contoh perbandingan dengan luas daerah berbentuk persegi panjang, dan penafsiran hasilnya. Kedalaman: dihubungkan dengan gagasan luas pada Buku 6 sehingga asal batasnya terlihat. Notasi: penulisan jumlah parsial dan penulisan integral beserta batas yang bersesuaian. Asumsi dan batas: pertidaksamaan ini mensyaratkan fungsi yang menurun, seperti pada subbab A. Kesalahan umum: tertukar antara batas atas dan batas bawah karena mengabaikan posisi persegi panjang pembatas. Keterkaitan: menyiapkan taksiran pada subbab C dan Bab 20.
+
+</details>
+
+<details>
+<summary>E. Kaitan dengan Integral Tak Wajar di Buku 8</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan hubungan antara status deret dan status integral tak wajar yang memakai fungsi terkait. Cakupan: contoh yang keduanya konvergen, contoh yang keduanya divergen, dan contoh yang memperlihatkan nilai keduanya berbeda meski statusnya sama. Kedalaman: ditegaskan bahwa yang dipindahkan adalah status konvergensi, bukan nilai jumlahnya. Notasi: penulisan pasangan deret dan integral secara berdampingan agar hubungannya tampak. Asumsi dan batas: pemindahan status hanya sah bila syarat fungsi pengganti dipenuhi. Kesalahan umum: menganggap jumlah deret sama dengan nilai integralnya. Keterkaitan: menghubungkan Buku 8 Bab 2 sampai Bab 4 dengan bab ini dan menyiapkan Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Deret Alternatif & Uji Leibniz</strong></summary>
+
+**Fokus:** Menangani deret berganti tanda melalui uji Leibniz beserta taksiran galatnya.
+
+**Capaian:** Pembaca mampu memeriksa syarat uji Leibniz, membuktikan konvergensi deret berganti tanda, dan menaksir jumlahnya beserta batas galat.
+
+**Batas:** Dibatasi pada deret berganti tanda dengan suku menurun; kekonvergenan mutlak dan status bersyarat dibahas di Bab 14, sedangkan penataan ulang suku di Bab 15.
+
+<details>
+<summary>A. Deret Berganti Tanda dan Syarat Uji Leibniz</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan uji Leibniz beserta tiga syaratnya, yaitu suku positif, menurun, dan menuju nol. Cakupan: contoh deret harmonik berganti tanda, contoh deret yang gugur syarat menurun, dan pemeriksaan syarat secara berurutan. Kedalaman: ditunjukkan bahwa ketiga syarat itu bersifat terpisah dan semuanya harus dipenuhi. Notasi: penulisan suku tanpa tanda beserta penulisan faktor tanda bergantiannya. Asumsi dan batas: syarat menurun tidak harus berlaku sejak suku pertama, cukup mulai suatu indeks. Kesalahan umum: memakai uji ini pada deret yang sukunya tidak menurun sehingga kesimpulannya tidak sah. Keterkaitan: melanjutkan pengelompokan suku pada Bab 7 subbab D.
+
+</details>
+
+<details>
+<summary>B. Bukti Konvergensi melalui Pasangan Suku Berturutan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bukti konvergensi uji Leibniz melalui jumlah kelompok yang monoton dan terbatas. Cakupan: penyusunan pasangan suku berturutan, pengamatan dua barisan jumlah parsial, dan kesimpulan bahwa keduanya menuju limit yang sama. Kedalaman: ditunjukkan bahwa penurunan suku membuat jumlah kelompok bertambah dan terkurung oleh suku pertama. Notasi: penulisan jumlah parsial berindeks genap dan ganjil beserta kesimpulan kesetaraan limitnya. Asumsi dan batas: bukti bergantung pada syarat menurun, sehingga syarat itu tidak boleh dilewati. Kesalahan umum: menyimpulkan konvergensi tanpa memeriksa kesamaan limit kedua barisan jumlah parsial. Keterkaitan: memperkuat pemahaman bukti yang juga dipakai pada Bab 14.
+
+</details>
+
+<details>
+<summary>C. Batas Galat dan Taksiran Jumlah Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir jumlah deret berganti tanda dan menyatakan batas galatnya. Cakupan: penulisan sisa deret yang ukurannya tidak melebihi suku pertama yang dihilangkan, contoh taksiran jumlah sampai beberapa suku, dan pemeriksaan tanda galatnya. Kedalaman: ditunjukkan hubungan antara tanda sisa dan urutan penjumlahan sehingga arah taksiran dapat diperkirakan. Notasi: penulisan sisa deret beserta penulisan pertidaksamaan batasnya. Asumsi dan batas: berlaku bila syarat uji Leibniz terpenuhi; bila tidak, batas galat ini tidak sah. Kesalahan umum: memakai batas galat uji Leibniz pada deret yang sukunya tidak menurun. Keterkaitan: menjadi perkakas utama Bab 20 subbab B dan C.
+
+</details>
+
+<details>
+<summary>D. Contoh Deret Berganti Tanda Sejenis dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan uji Leibniz pada deret berganti tanda berbentuk rasional, akar, dan bentuk campuran. Cakupan: contoh deret dengan penyebut polinom, contoh dengan suku berbentuk akar, dan contoh deret yang sesungguhnya konvergen mutlak sehingga uji lain lebih tepat. Kedalaman: ditampilkan perbandingan antara memakai uji Leibniz dan memeriksa konvergensi mutlak lebih dahulu. Notasi: penulisan suku tanpa tanda dan penulisan pemeriksaan syarat menurun melalui perbandingan suku berurutan. Asumsi dan batas: pemeriksaan mutlak lebih dahulu sering lebih menghemat langkah. Kesalahan umum: langsung memakai uji Leibniz tanpa memeriksa apakah deretnya sebenarnya konvergen mutlak. Keterkaitan: menyiapkan urutan pemeriksaan pada Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum: Menyimpulkan Konvergensi Tanpa Syarat Menurun</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kesalahan menyimpulkan konvergensi hanya dari suku yang menuju nol. Cakupan: contoh deret berganti tanda yang gagal syarat menurun, contoh suku yang menurun tidak monoton, dan perbaikan analisisnya. Kedalaman: ditampilkan pekerjaan keliru secara utuh beserta pemeriksaan melalui pengelompokan suku. Notasi: penulisan pemeriksaan monotonisitas sebagai langkah wajib sebelum kesimpulan. Asumsi dan batas: kegagalan syarat menurun tidak otomatis berarti divergen, hanya berarti uji Leibniz tidak dapat dipakai. Kesalahan umum: menyimpulkan divergensi karena uji Leibniz gagal. Keterkaitan: menjadi butir jebakan pada Bab 19 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Konvergensi Absolut & Kondisional</strong></summary>
+
+**Fokus:** Membedakan konvergensi nilai mutlak dari konvergensi biasa serta menetapkan status deret secara tegas.
+
+**Capaian:** Pembaca mampu menguji konvergensi mutlak, mengidentifikasi konvergensi bersyarat, dan menjelaskan konsekuensinya pada manipulasi deret.
+
+**Batas:** Dibatasi pada deret bilangan real; konsekuensi lanjutan berupa penataan ulang dibahas di Bab 15 dan manipulasi deret di Bab 16.
+
+<details>
+<summary>A. Konvergensi Nilai Mutlak dan Implikasinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa konvergensi nilai mutlak menjamin konvergensi deret asalnya. Cakupan: pernyataan implikasi, bukti ringkas melalui pengurungan sisa jumlah parsial, dan contoh deret yang konvergen mutlak. Kedalaman: ditekankan bahwa implikasi ini hanya berlaku satu arah. Notasi: penulisan deret nilai mutlak dan penulisan pertidaksamaan pengurung yang dipakai. Asumsi dan batas: implikasi tidak berlaku sebaliknya, seperti ditunjukkan oleh contoh di subbab B. Kesalahan umum: menyimpulkan konvergensi mutlak dari konvergensi biasa. Keterkaitan: melanjutkan Bab 13 dan menjadi dasar subbab B sampai D.
+
+</details>
+
+<details>
+<summary>B. Konvergensi Bersyarat dan Contoh Baku</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali deret yang konvergen namun tidak konvergen mutlak beserta status bersyaratnya. Cakupan: contoh deret harmonik berganti tanda sebagai contoh baku, contoh deret dengan suku menurun berbentuk akar, dan pemeriksaan kedua status secara berurutan. Kedalaman: ditunjukkan bahwa status bersyarat berarti nilai jumlah deret sangat bergantung pada urutan suku. Notasi: penulisan kedua pernyataan status secara eksplisit, yaitu konvergen dan tidak konvergen mutlak. Asumsi dan batas: status harus dinyatakan lengkap, tidak cukup menyebut konvergen saja. Kesalahan umum: menyatakan deret bersifat konvergen mutlak hanya karena jenis deretnya berganti tanda. Keterkaitan: menyiapkan Bab 15 tentang penataan ulang.
+
+</details>
+
+<details>
+<summary>C. Menguji Konvergensi Mutlak Lebih Dahulu</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan urutan pemeriksaan yang menghemat langkah, yaitu memeriksa mutlak lebih dahulu lalu beralih ke uji berganti tanda. Cakupan: contoh deret yang langsung terbukti konvergen mutlak, contoh yang menuntut uji Leibniz, dan contoh yang gugur keduanya. Kedalaman: ditampilkan pohon keputusan ringkas sebagai pengantar Bab 18 subbab B. Notasi: penulisan pemeriksaan nilai mutlak sebagai langkah pertama yang dinyatakan tegas. Asumsi dan batas: urutan ini bersifat praktis dan boleh dilonggarkan bila uji lain jelas lebih ringkas. Kesalahan umum: memakai uji Leibniz pada deret yang sesungguhnya konvergen mutlak sehingga melaporkan status yang lebih lemah. Keterkaitan: menjadi langkah penting dalam pemilihan uji pada Bab 18.
+
+</details>
+
+<details>
+<summary>D. Konsekuensi Status Mutlak pada Manipulasi Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa konvergensi mutlak memberi kebebasan lebih besar pada manipulasi deret. Cakupan: contoh penggeseran indeks dan penggabungan deret yang sah pada kasus mutlak, dan contoh yang justru menjadi bermasalah pada kasus bersyarat. Kedalaman: ditunjukkan bahwa kebebasan ini bukan sekadar kemudahan teknis, melainkan berasal dari teorema penataan ulang. Notasi: penulisan manipulasi yang dilakukan beserta pernyataan status mutlak sebagai syaratnya. Asumsi dan batas: pembuktian teorema penataan ulang disajikan secara ringkas pada Bab 15. Kesalahan umum: melakukan manipulasi bebas pada deret bersyarat lalu memperoleh nilai yang berbeda dari seharusnya. Keterkaitan: menyiapkan Bab 15 dan Bab 16 secara langsung.
+
+</details>
+
+<details>
+<summary>E. Merangkum Status Konvergensi Secara Tegas</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan kesimpulan status konvergensi yang lengkap dan tidak ambigu. Cakupan: pola penulisan tiga kemungkinan, yaitu konvergen mutlak, konvergen bersyarat, dan divergen, beserta contoh penerapannya. Kedalaman: ditampilkan jawaban yang tidak lengkap agar pentingnya pernyataan status terlihat. Notasi: penulisan pernyataan status sebagai kalimat penuh pada akhir solusi. Asumsi dan batas: pernyataan status harus konsisten dengan uji yang telah dijalankan sebelumnya. Kesalahan umum: menuliskan konvergen saja tanpa menyatakan apakah mutlak atau bersyarat. Keterkaitan: menutup bab dan menjadi standar penulisan pada Bab 18 dan Bab 22.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Penataan Ulang & Teorema Riemann</strong></summary>
+
+**Fokus:** Memahami akibat penataan ulang suku pada deret mutlak konvergen dan pada deret bersyarat.
+
+**Capaian:** Pembaca mampu menjelaskan teorema penataan ulang, menunjukkan contoh perubahan jumlah deret bersyarat, dan menyatakan operasi yang memerlukan justifikasi.
+
+**Batas:** Dibatasi pada penataan ulang deret bilangan real; perkalian deret dan manipulasi lain dibahas di Bab 16, sedangkan teori ukur dan kekonvergenan seragam berada di luar cakupan.
+
+<details>
+<summary>A. Gagasan Penataan Ulang Suku Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan apa yang dimaksud penataan ulang deret dan mengapa urutan suku dapat berpengaruh. Cakupan: contoh penataan ulang sederhana pada deret berhingga sebagai pembanding, penataan ulang pada deret tak hingga, dan penulisan deret hasilnya. Kedalaman: ditekankan bahwa pada deret berhingga urutan tidak berpengaruh, sedangkan pada deret tak hingga pengaruhnya bisa besar. Notasi: penulisan pemetaan indeks yang mendefinisikan urutan baru suku-suku. Asumsi dan batas: penataan ulang tidak boleh menghilangkan atau menggandakan suku mana pun. Kesalahan umum: menganggap penataan ulang selalu menjaga nilai jumlah deret. Keterkaitan: melanjutkan status bersyarat Bab 14 subbab B.
+
+</details>
+
+<details>
+<summary>B. Penataan Ulang Deret yang Konvergen Mutlak</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan bahwa penataan ulang tidak mengubah jumlah pada deret konvergen mutlak. Cakupan: pernyataan teorema penataan ulang, gagasan pembuktian melalui pengurungan sisa, dan contoh penataan ulang yang tetap memberi nilai sama. Kedalaman: ditunjukkan bahwa konvergensi mutlak adalah syarat yang menjamin kestabilan jumlah. Notasi: penulisan deret hasil penataan ulang dan penulisan kesetaraan nilainya dengan deret asal. Asumsi dan batas: teorema hanya berlaku untuk deret mutlak konvergen, bukan untuk deret yang konvergen biasa. Kesalahan umum: memakai kebebasan penataan ulang pada deret bersyarat. Keterkaitan: menegaskan kembali implikasi Bab 14 subbab D.
+
+</details>
+
+<details>
+<summary>C. Teorema Riemann dan Konvergensi Bersyarat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa deret bersyarat dapat ditata ulang untuk menghasilkan nilai apa pun. Cakupan: pernyataan teorema Riemann, gagasan bahwa suku positif dan negatif masing-masing berjumlah tak berhingga, dan penafsiran hasilnya. Kedalaman: ditunjukkan bahwa penataan ulang dapat dipakai untuk menuju nilai yang dikehendaki atau bahkan membuat deretnya divergen. Notasi: penulisan kelompok suku positif dan negatif beserta penulisan jumlah kelompoknya. Asumsi dan batas: pembahasan bersifat penjelasan konsep; bukti lengkap berada di luar cakupan buku ini. Kesalahan umum: menyimpulkan deret bersyarat memiliki nilai yang tidak tunggal, padahal nilainya tunggal pada urutan aslinya. Keterkaitan: melengkapi Bab 14 dan menyiapkan peringatan pada Bab 16 subbab E.
+
+</details>
+
+<details>
+<summary>D. Contoh Penataan Ulang yang Mengubah Jumlah</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun contoh penataan ulang deret harmonik berganti tanda yang menghasilkan nilai berbeda. Cakupan: penataan ulang dengan pola kelompok suku, penulisan jumlah tiap kelompok, dan pemeriksaan hasilnya terhadap nilai asal. Kedalaman: ditampilkan langkah demi langkah sehingga peran pengelompokan suku terlihat jelas. Notasi: penulisan pola kelompok dan penulisan nilai jumlah barunya beserta keterangan nilai asalnya. Asumsi dan batas: contoh disajikan sebagai ilustrasi teorema, bukan sebagai pembuktian umum. Kesalahan umum: menganggap hasil berbeda sebagai kesalahan hitung, padahal justru inilah inti teoremanya. Keterkaitan: memperkuat Bab 15 subbab C dan menjadi bahan diskusi Bab 19.
+
+</details>
+
+<details>
+<summary>E. Peringatan: Operasi yang Memerlukan Justifikasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan operasi apa saja pada deret yang memerlukan justifikasi, khususnya status mutlak. Cakupan: daftar operasi berupa penataan ulang, pengelompokan suku, dan penjumlahan dua deret, beserta syarat yang membuatnya sah. Kedalaman: ditampilkan satu rangkaian manipulasi keliru pada deret bersyarat agar akibatnya terlihat. Notasi: penulisan status konvergensi sebagai syarat sebelum setiap manipulasi. Asumsi dan batas: daftar ini dibatasi pada operasi yang muncul pada bab-bab buku ini. Kesalahan umum: melakukan manipulasi demi kenyamanan perhitungan tanpa memeriksa syaratnya. Keterkaitan: menutup bab dan menjadi pintu masuk Bab 16 tentang manipulasi deret.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Manipulasi Deret</strong></summary>
+
+**Fokus:** Melakukan penggeseran indeks, penjumlahan, dan penggabungan deret secara sah beserta pemeriksaan syaratnya.
+
+**Capaian:** Pembaca mampu menggeser indeks dengan benar, menjumlahkan deret konvergen, dan membentuk deret baru dari bentuk geometri maupun rasional.
+
+**Batas:** Dibatasi pada manipulasi deret yang dapat dijustifikasi melalui sifat jumlah parsial; perkalian deret secara umum dan deret fungsi berada di luar cakupan.
+
+<details>
+<summary>A. Penggeseran Indeks dan Penggabungan Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menggeser indeks deret tanpa mengubah nilainya. Cakupan: penggeseran maju dan mundur, penyesuaian batas indeks, dan penggabungan dua deret dengan titik awal berbeda. Kedalaman: dituntut penulisan ulang suku umum setelah pergeseran agar kesetaraannya terlihat. Notasi: penulisan indeks baru beserta penulisan suku umum yang menyesuaikan. Asumsi dan batas: penggeseran mengubah penampilan deret, bukan menghapus atau menambah suku. Kesalahan umum: menggeser indeks tanpa menyesuaikan suku umum sehingga jumlah deretnya berubah. Keterkaitan: melanjutkan operasi dasar Bab 6 subbab D.
+
+</details>
+
+<details>
+<summary>B. Penjumlahan dan Pengurangan Deret Konvergen</summary>
+
+**Brief:** Tujuan: pembaca dapat menjumlahkan atau mengurangkan dua deret konvergen dengan benar dan memeriksa syaratnya. Cakupan: penjumlahan suku demi suku, pengurangan deret, dan contoh deret yang hasilnya teleskopik setelah dijumlahkan. Kedalaman: ditegaskan bahwa sifat ini berasal dari sifat limit jumlah parsial, bukan dari penjumlahan biasa. Notasi: penulisan deret hasil operasi beserta penulisan suku umum gabungannya. Asumsi dan batas: kedua deret harus konvergen; bila salah satu divergen, operasinya tidak sah. Kesalahan umum: mengurangkan deret divergen lalu menganggap hasilnya bermakna. Keterkaitan: memperdalam Bab 6 subbab D dan menyiapkan subbab C.
+
+</details>
+
+<details>
+<summary>C. Menyusun Deret dari Bentuk Geometri dan Rasional</summary>
+
+**Brief:** Tujuan: pembaca dapat membentuk deret baru dari deret geometri melalui substitusi skala, penggeseran, atau penjumlahan sederhana. Cakupan: contoh deret geometri bergeser, contoh deret yang muncul dari penguraian pecahan rasional, dan pemeriksaan nilai hasilnya. Kedalaman: ditunjukkan bahwa banyak deret yang tampak rumit sebenarnya turunan sederhana dari deret geometri. Notasi: penulisan deret asal, manipulasi yang dilakukan, dan penulisan deret hasilnya. Asumsi dan batas: manipulasi hanya sah bila deret asalnya konvergen pada rentang yang dipakai. Kesalahan umum: membentuk deret baru dari deret geometri di luar rentang konvergensinya. Keterkaitan: menyiapkan Bab 17 subbab B dan aplikasi pada Buku 10.
+
+</details>
+
+<details>
+<summary>D. Perkalian Terbatas dan Penggabungan Suku Sejenis</summary>
+
+**Brief:** Tujuan: pembaca dapat melakukan penggabungan suku sejenis dan penjumlahan berhingga deret secara benar. Cakupan: penggabungan suku dengan pangkat sama, penjumlahan dua deret geometri dengan rasio berbeda, dan pemeriksaan kelayakan hasilnya. Kedalaman: dibatasi pada manipulasi yang dapat diverifikasi melalui jumlah parsial, tanpa menuntut teori perkalian deret lanjut. Notasi: penulisan pengelompokan suku menurut bentuknya beserta penulisan jumlah tiap kelompok. Asumsi dan batas: pengelompokan suku pada deret bersyarat memerlukan justifikasi tambahan seperti pada Bab 15. Kesalahan umum: menggabungkan suku sejenis pada deret bersyarat tanpa menyebut statusnya. Keterkaitan: menegaskan kembali peringatan Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>E. Batas Manipulasi dan Pemeriksaan Kesahihannya</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kesahihan setiap manipulasi deret sebelum hasilnya dipakai. Cakupan: daftar periksa berupa status konvergensi kedua deret, kelayakan penggeseran indeks, dan kewajaran nilai hasil. Kedalaman: ditampilkan dua manipulasi yang tampak serupa, satu sah dan satu tidak, agar batasnya terlihat jelas. Notasi: penulisan syarat yang dipenuhi sebagai bagian dari langkah manipulasi. Asumsi dan batas: pemeriksaan kesahihan menjadi bagian wajib jawaban, bukan catatan tambahan. Kesalahan umum: menerima hasil manipulasi yang rapi tanpa memeriksa syaratnya. Keterkaitan: menutup bab dan menyiapkan bab jebakan pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Deret dalam Aplikasi</strong></summary>
+
+**Fokus:** Menerapkan deret pada pemodelan akumulasi tak terhingga, keuangan, dan taksiran besaran terapan.
+
+**Capaian:** Pembaca mampu menyusun model deret dari konteks nyata, menghitung nilainya bila memungkinkan, dan menaksir besaran dengan sejumlah suku terbatas.
+
+**Batas:** Dibatasi pada model deret bilangan dengan parameter tetap; pervaisi deret fungsi, deret Taylor, dan analisis suku bunga majemuk berlanjut dibahas di Buku 10 atau di luar seri ini.
+
+<details>
+<summary>A. Pemodelan Akumulasi Tak Terhingga pada Konteks Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan situasi berpola berulang menjadi model deret beserta suku umumnya. Cakupan: contoh penjumlahan jarak berpola, contoh akumulasi bertahap yang mengecil, dan pemeriksaan apakah modelnya berupa deret geometri atau deret-p. Kedalaman: dituntut penulisan suku umum dan alasan bentuk deretnya sebelum perhitungan. Notasi: penulisan suku umum, rasio atau pangkat, dan satuan besaran yang diakumulasi. Asumsi dan batas: model mengandaikan pola berlanjut tanpa batas; batas ini dinyatakan sebagai asumsi. Kesalahan umum: memakai deret geometri pada pola yang sesungguhnya menurun seperti pangkat negatif. Keterkaitan: melanjutkan Bab 6 sampai Bab 9 dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Penerapan pada Bunga, Angsuran, dan Nilai Sekarang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai sekarang dari rangkaian pembayaran tetap maupun menurun memakai deret geometri. Cakupan: penurunan model nilai sekarang pembayaran tetap, contoh pembayaran yang menurun menurut pola, dan penafsiran hasilnya. Kedalaman: ditunjukkan bahwa faktor pendiskontoan membentuk rasio deret sehingga rumus jumlah dapat dipakai. Notasi: penulisan faktor diskon, suku pembayaran, dan penulisan hasil nilai sekarang beserta satuannya. Asumsi dan batas: suku bunga dan pola pembayaran dianggap tetap sesuai yang dinyatakan soal. Kesalahan umum: memakai rumus deret geometri tanpa memeriksa apakah rasionya memenuhi syarat konvergensi. Keterkaitan: menyiapkan penerapan serupa di Buku 10 dan pada buku Matematika Keuangan di luar seri ini.
+
+</details>
+
+<details>
+<summary>C. Deret dalam Probabilitas Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai deret untuk menghitung peluang pada percobaan berulang yang berlanjut tanpa batas. Cakupan: contoh peluang keberhasilan berulang, contoh nilai harapan sederhana, dan pemeriksaan bahwa jumlah seluruh peluang sama dengan satu. Kedalaman: ditunjukkan bahwa deret geometri sering menjadi tulang punggung model peluang berulang. Notasi: penulisan peluang tiap kejadian dan penulisan jumlah totalnya sebagai deret. Asumsi dan batas: pembahasan terbatas pada model diskret sederhana tanpa sebaran lanjut. Kesalahan umum: melupakan pemeriksaan normalisasi sehingga peluang totalnya tidak sama dengan satu. Keterkaitan: menghubungkan Bab 17 dengan pengenalan peluang pada Buku 8 Bab 16.
+
+</details>
+
+<details>
+<summary>D. Menaksir Besaran dengan Sejumlah Suku Terbatas</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir nilai deret dengan memakai sejumlah suku awal beserta pernyataan galatnya. Cakupan: penaksiran memakai beberapa suku, pemakaian batas galat dari uji integral atau uji Leibniz, dan pelaporan hasil beserta ketelitiannya. Kedalaman: ditunjukkan bahwa jumlah suku yang diperlukan bergantung pada besarnya suku pertama yang dihilangkan. Notasi: penulisan jumlah parsial, taksiran sisanya, dan penulisan rentang nilai yang mungkin. Asumsi dan batas: batas galat yang dipakai harus berasal dari uji yang syaratnya memang terpenuhi. Kesalahan umum: melaporkan taksiran dengan banyak angka tanpa dasar ketelitian. Keterkaitan: menjadi jembatan ke Bab 20 tentang analisis kesalahan.
+
+</details>
+
+<details>
+<summary>E. Menyatakan Asumsi dan Batasan Model Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan asumsi model deret dan menilai pengaruh pelanggarannya. Cakupan: contoh model yang bergantung pada laju tetap, model dengan pola pembayaran berubah, dan pemeriksaan kewajaran hasil pada jangka panjang. Kedalaman: ditekankan bahwa model deret tak hingga hanya masuk akal bila polanya dapat dipertanggungjawabkan berlanjut. Notasi: penulisan daftar asumsi dan penulisan catatan keterbatasan pada kesimpulan. Asumsi dan batas: model dengan parameter berubah terhadap waktu berada di luar cakupan. Kesalahan umum: menyajikan hasil model tanpa menyebut asumsi pola berlanjutnya. Keterkaitan: menutup bab dan menyiapkan kebiasaan yang dipakai pada Bab 21.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Strategi Memilih Uji</strong></summary>
+
+**Fokus:** Menyusun urutan pemeriksaan sistematis untuk memilih uji konvergensi yang paling tepat.
+
+**Capaian:** Pembaca mampu memilih uji secara terarah, menuliskan alasan pemilihannya, menghentikan uji yang tidak produktif, dan menyerahkan keputusan pada uji lain bila perlu.
+
+**Batas:** Bersifat strategi pemilihan; rincian teknis tiap uji tetap ada pada babnya masing-masing dan analisis galat mendalam ada di Bab 20.
+
+<details>
+<summary>A. Pohon Keputusan Memilih Uji Konvergensi</summary>
+
+**Brief:** Tujuan: pembaca memiliki urutan pemeriksaan baku dari syarat perlu sampai pilihan uji lanjutan. Cakupan: urutan pemeriksaan berupa limit suku umum, pengenalan bentuk suku, pemilihan pembanding atau uji, dan pemeriksaan status mutlak. Kedalaman: urutan dinyatakan sebagai pertanyaan berurutan agar pemilihan tidak lagi bergantung tebakan. Notasi: penulisan pohon keputusan dalam bentuk daftar bernomor mengikuti konvensi produksi tanpa tabel. Asumsi dan batas: urutan dapat dilompati bila pembaca langsung mengenali struktur deret dengan yakin. Kesalahan umum: memilih uji favorit sebelum memeriksa bentuk sukunya. Keterkaitan: merangkum Bab 6 sampai Bab 14 dalam satu kerangka keputusan.
+
+</details>
+
+<details>
+<summary>B. Urutan Pemeriksaan: Syarat Perlu, Bentuk Suku, dan Pembanding</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa syarat perlu, mengenali bentuk suku, dan memilih pembanding dalam urutan yang tepat. Cakupan: contoh deret yang gugur pada syarat perlu, contoh yang cocok dengan perbandingan, dan contoh yang menuntut uji rasio atau akar. Kedalaman: setiap tahap pemeriksaan disertai penanda yang menunjukkan kapan tahap berikutnya diambil. Notasi: penulisan hasil tiap pemeriksaan sebagai langkah yang dapat ditelusuri. Asumsi dan batas: pemeriksaan syarat perlu selalu dijalankan lebih dahulu karena paling murah. Kesalahan umum: melewati pemeriksaan syarat perlu lalu mengerjakan uji lanjutan yang panjang. Keterkaitan: menyiapkan latihan alasan tertulis pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Latihan Pemilihan Uji dengan Alasan Tertulis</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan alasan pemilihan uji sebelum mengerjakan dan menilainya setelah selesai. Cakupan: sepuluh deret campuran dengan tingkat kesulitan bertingkat, catatan alasan, dan perbandingan dengan uji alternatif yang sah. Kedalaman: penilaian difokuskan pada mutu penalaran, bukan semata hasil status. Notasi: penulisan alasan sebagai kalimat pendek sebelum perhitungan dimulai. Asumsi dan batas: jalur alternatif yang dibandingkan harus tetap sah pada syaratnya. Kesalahan umum: menuliskan alasan yang tidak berkaitan dengan pilihan uji yang benar-benar dipakai. Keterkaitan: menjadi inti latihan mandiri buku ini.
+
+</details>
+
+<details>
+<summary>D. Menghentikan Uji yang Tidak Menghasilkan Keputusan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tanda uji yang tidak konklusif dan segera beralih ke uji lain. Cakupan: contoh kasus limit sama dengan satu pada uji rasio dan uji akar, contoh kegagalan syarat pada uji integral, dan keputusan berpindah yang disertai alasan. Kedalaman: ditunjukkan perkiraan waktu yang terbuang bila uji tidak konklusif tetap dipaksakan. Notasi: penulisan pernyataan tidak konklusif sebagai hasil yang sah, diikuti uji pengganti. Asumsi dan batas: perpindahan uji tidak mengurangi mutu jawaban selama alasannya dinyatakan. Kesalahan umum: melanjutkan perhitungan pada kasus yang tidak memberi keputusan lalu menebak kesimpulan. Keterkaitan: menopang analisis pada Bab 19 dan Bab 21.
+
+</details>
+
+<details>
+<summary>E. Ketika Beberapa Uji Sama-sama Sah: Memilih yang Ringkas</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih uji terpendek di antara beberapa uji yang sah pada satu deret. Cakupan: contoh deret yang dapat diselesaikan dengan perbandingan, uji rasio, dan uji akar sekaligus, beserta perbandingan panjang pengerjaannya. Kedalaman: ditunjukkan bahwa kesimpulan status tidak berubah, sehingga pilihan menjadi soal efisiensi dan risiko kesalahan. Notasi: penulisan perkiraan langkah tiap uji sebelum memilih. Asumsi dan batas: pilihan boleh diubah di tengah jalan bila perhitungannya menunjukkan hal lain. Kesalahan umum: memilih uji yang paling diingat, bukan yang paling sesuai struktur deret. Keterkaitan: menutup bab dan langsung dipakai pada Bab 21.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Jebakan Deret</strong></summary>
+
+**Fokus:** Menginventarisasi kekeliruan khas pada pengerjaan soal deret beserta cara mengenali dan memperbaikinya.
+
+**Capaian:** Pembaca mampu memeriksa pekerjaan sendiri, mengenali jebakan sebelum terjerumus, dan memakai periksa-balik yang membuktikan kebenaran kesimpulan status.
+
+**Batas:** Dibatasi pada kekeliruan prosedural dalam barisan dan deret; kekeliruan limit dasar dibahas di Buku 2, dan kekeliruan terkait deret Taylor dibahas di Buku 10.
+
+<details>
+<summary>A. Menganggap Konvergensi dari Suku yang Menuju Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kesalahan menyimpulkan konvergensi hanya karena suku deretnya menuju nol. Cakupan: contoh deret harmonik sebagai penolak utama, contoh deret lain dengan suku menuju nol namun divergen, dan perbaikan melalui uji yang sesuai. Kedalaman: ditampilkan pekerjaan keliru secara utuh beserta pemeriksaan melalui pengelompokan suku atau uji integral. Notasi: penulisan pemeriksaan syarat perlu sebagai langkah penyaring, bukan sebagai kesimpulan. Asumsi dan batas: syarat perlu hanya sah dipakai untuk menolak konvergensi, bukan menerimanya. Kesalahan umum: melaporkan konvergensi setelah memeriksa limit suku saja. Keterkaitan: memperdalam Bab 6 subbab C dan menyiapkan periksa-balik pada Bab 22.
+
+</details>
+
+<details>
+<summary>B. Menyalahgunakan Operasi Aritmetika pada Deret Divergen</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali operasi yang tidak sah pada deret yang belum terbukti konvergen. Cakupan: contoh pengurangan dua deret divergen, contoh pengelompokan suku pada deret divergen, dan perbaikan dengan memeriksa status lebih dahulu. Kedalaman: ditunjukkan bagaimana operasi yang tampak wajar dapat menghasilkan nilai yang bertentangan dengan uji divergensi. Notasi: penulisan status konvergensi sebagai syarat sebelum operasi dilakukan. Asumsi dan batas: operasi aritmetika pada deret hanya sah bila seluruh deret yang terlibat konvergen. Kesalahan umum: memakai hasil pengurangan untuk menyimpulkan status deret yang sebenarnya divergen. Keterkaitan: menghubungkan Bab 6 subbab D, Bab 15, dan Bab 16.
+
+</details>
+
+<details>
+<summary>C. Salah Menerapkan Uji Rasio dan Uji Akar pada Kasus Tidak Konklusif</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kasus ketika uji rasio atau uji akar tidak memberi keputusan dan menindaklanjutinya. Cakupan: contoh deret-p, contoh deret rasional, dan pemilihan uji pengganti yang benar disertai alasan. Kedalaman: ditegaskan bahwa pernyataan tidak konklusif merupakan hasil sah, bukan tanda kegagalan pengerjaan. Notasi: penulisan nilai limit sama dengan satu beserta penulisan uji pengganti. Asumsi dan batas: uji pengganti harus memenuhi syaratnya sendiri sebelum dipakai. Kesalahan umum: memaksakan kesimpulan dari hasil numerik yang kebetulan mendekati nilai ambang. Keterkaitan: memperkuat Bab 10 subbab C dan Bab 11 subbab C.
+
+</details>
+
+<details>
+<summary>D. Mencampur Konvergensi Absolut dan Konvergensi Bersyarat</summary>
+
+**Brief:** Tujuan: pembaca dapat memisahkan kedua jenis konvergensi dan menghindari manipulasi yang hanya sah untuk salah satunya. Cakupan: contoh deret yang dinyatakan konvergen mutlak padahal hanya bersyarat, contoh manipuasi penataan ulang yang tidak sah, dan perbaikan pernyataan statusnya. Kedalaman: ditampilkan akibat manipulasi tidak sah terhadap nilai jumlah deretnya. Notasi: penulisan status lengkap berupa konvergen mutlak atau konvergen bersyarat. Asumsi dan batas: kebebasan manipulasi hanya berlaku pada deret yang konvergen mutlak. Kesalahan umum: menyebut konvergen saja lalu memakai kebebasan manipulasi deret mutlak. Keterkaitan: menghubungkan Bab 13 sampai Bab 16 secara langsung.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Penulisan Batas Galat dan Taksiran</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan taksiran jumlah deret beserta batas galatnya secara lengkap dan jujur. Cakupan: contoh taksiran tanpa pernyataan galat, contoh batas galat yang dipakai di luar syaratnya, dan perbaikan pelaporannya. Kedalaman: dituntut penyebutan uji sumber batas galat sebagai bagian dari jawaban. Notasi: penulisan rentang nilai taksiran dan penulisan banyak suku yang dipakai. Asumsi dan batas: batas galat hanya sah bila syarat uji sumbernya terpenuhi pada deret tersebut. Kesalahan umum: melaporkan bilangan dengan banyak angka tanpa dasar ketelitian. Keterkaitan: menjadi jembatan ke Bab 20 tentang analisis kesalahan.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Analisis Kesalahan & Presisi</strong></summary>
+
+**Fokus:** Menaksir galat pemotongan deret dan menentukan banyak suku yang diperlukan untuk mencapai ketelitian tertentu.
+
+**Capaian:** Pembaca mampu menaksir sisa deret melalui batas integral dan batas uji Leibniz, menentukan banyak suku untuk ketelitian yang diminta, dan melaporkan ketelitian secara bertanggung jawab.
+
+**Batas:** Dibatasi pada penaksiran galat untuk deret yang ujinya sudah dibahas di buku ini; analisis galat deret Taylor beserta bentuk sisa Lagrange dibahas di Buku 10.
+
+<details>
+<summary>A. Galat Pemotongan dan Taksiran Sisa Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan makna galat pemotongan sebagai selisih jumlah deret dan jumlah parsialnya. Cakupan: penulisan galat sebagai sisa deret, contoh perhitungannya pada deret geometri, dan pemeriksaan tandanya. Kedalaman: ditunjukkan bahwa galat dapat ditaksir tanpa mengetahui nilai jumlah totalnya. Notasi: penulisan sisa deret dan penulisan nilai mutlak galat beserta batasnya. Asumsi dan batas: penaksiran bergantung pada uji sumber batas yang memang berlaku pada deret itu. Kesalahan umum: menganggap jumlah parsial tertentu sudah sama dengan jumlah deret tanpa dasar penaksiran. Keterkaitan: melanjutkan Bab 12 subbab C dan Bab 13 subbab C.
+
+</details>
+
+<details>
+<summary>B. Batas Galat melalui Uji Integral dan Uji Leibniz</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai dua perkakas utama penaksiran galat pada deret yang sesuai. Cakupan: batas galat dari uji integral untuk deret suku positif menurun, batas galat dari uji Leibniz untuk deret berganti tanda, dan perbandingan kedua hasilnya. Kedalaman: ditunjukkan bahwa bentuk deret menentukan perkakas mana yang sah dipakai. Notasi: penulisan pertidaksamaan batas galat dan penulisan suku pertama yang dihilangkan. Asumsi dan batas: masing-masing batas hanya berlaku bila syarat ujinya terpenuhi. Kesalahan umum: memakai batas galat uji Leibniz pada deret yang sukunya tidak menurun. Keterkaitan: menjadi perkakas inti subbab C dan menjadi bahan pemeriksaan Bab 21.
+
+</details>
+
+<details>
+<summary>C. Menentukan Banyak Suku untuk Ketelitian Tertentu</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan banyak suku minimum agar galat taksiran berada di bawah batas yang diminta. Cakupan: penyusunan pertidaksamaan batas galat, penyelesaiannya terhadap banyak suku, dan pemeriksaan hasil dengan perhitungan sebagian. Kedalaman: dituntut penulisan argumen mengapa banyak suku yang dipilih sudah mencukupi, bukan sekadar mencoba beberapa nilai. Notasi: penulisan batas galat yang diminta dan penulisan banyak suku sebagai jawaban. Asumsi dan batas: penentuan ini mengandaikan deret memenuhi syarat uji yang dipakai. Kesalahan umum: melaporkan banyak suku berdasarkan percobaan numerik tanpa argumen batas galat. Keterkaitan: menghubungkan Bab 20 dengan penerapan pada Bab 21 subbab C.
+
+</details>
+
+<details>
+<summary>D. Membandingkan Taksiran Teoretis dengan Hasil Numerik</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan batas galat teoretis dengan galat nyata hasil perhitungan. Cakupan: contoh deret berganti tanda beserta perbandingan tanda dan besar galatnya, contoh deret suku positif dengan batas integral, dan penafsiran selisihnya. Kedalaman: ditunjukkan bahwa batas teoretis biasanya lebih longgar, namun tetap berguna sebagai jaminan. Notasi: penulisan galat nyata dan penulisan batas teoretis secara berdampingan. Asumsi dan batas: perbandingan ini tidak boleh disimpulkan sebagai bukti berlakunya batas teoretis pada semua kasus. Kesalahan umum: menyimpulkan batas teoretis salah hanya karena galat nyatanya lebih kecil. Keterkaitan: menegaskan kembali pembahasan Bab 19 subbab E.
+
+</details>
+
+<details>
+<summary>E. Melaporkan Ketelitian secara Bertanggung Jawab</summary>
+
+**Brief:** Tujuan: pembaca dapat menyajikan hasil numerik deret beserta pernyataan ketelitiannya secara jujur. Cakupan: pola pelaporan berupa nilai pendekatan, banyak suku yang dipakai, sumber batas galat, dan kesimpulan rentang nilai. Kedalaman: ditampilkan dua laporan dengan angka sama namun mutu pernyataan ketelitiannya berbeda. Notasi: penulisan banyak angka bermakna yang sesuai dan penulisan rentang nilai yang sah. Asumsi dan batas: bila batas galat tidak dapat dinyatakan, hasilnya dilaporkan sebagai taksiran tanpa jaminan. Kesalahan umum: menyajikan bilangan dengan banyak angka desimal tanpa dasar ketelitian. Keterkaitan: menutup bab dan menyiapkan penyajian laporan pada Bab 21 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 21: Studi Kasus Terintegrasi</strong></summary>
+
+**Fokus:** Menggabungkan beberapa uji dan teknik deret dalam satu soal yang menuntut perencanaan bertahap.
+
+**Capaian:** Pembaca mampu mengurai soal campuran menjadi tahap terpisah, memilih uji yang tepat untuk setiap tahap, dan menyajikan laporan solusi yang dapat ditelusuri.
+
+**Batas:** Bersifat penerapan gabungan; setiap uji tetap merujuk pada babnya, dan kasus deret fungsi atau deret pangkat berada di Buku 10.
+
+<details>
+<summary>A. Kasus Teleskopik dan Perbandingan dalam Satu Soal</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani deret yang memerlukan penguraian lebih dahulu lalu perbandingan untuk memastikan statusnya. Cakupan: satu contoh lengkap dengan penguraian pecahan parsial, pemeriksaan status melalui perbandingan, dan perhitungan jumlahnya. Kedalaman: ditekankan urutan kerja, yaitu memeriksa status lebih dahulu sebelum menghitung jumlah. Notasi: penulisan dua tahap pekerjaan secara terpisah beserta alasan tiap tahap. Asumsi dan batas: penguraian harus lengkap agar pembatalannya benar-benar terjadi. Kesalahan umum: menghitung jumlah deret yang statusnya belum dipastikan konvergen. Keterkaitan: menggabungkan Bab 7 dan Bab 8 dalam satu rangkaian.
+
+</details>
+
+<details>
+<summary>B. Kasus Deret dengan Parameter dan Klasifikasi Nilai Parameter</summary>
+
+**Brief:** Tujuan: pembaca dapat mengklasifikasi status deret terhadap nilai parameter yang terkandung di dalamnya. Cakupan: contoh deret berbentuk pangkat berparameter, pemisahan kasus menurut nilai parameter, dan penulisan kesimpulan untuk tiap rentang. Kedalaman: dituntut penulisan daftar kasus beserta uji yang dipakai pada tiap kasus. Notasi: penulisan parameter, rentangnya, dan penulisan status konvergensi untuk tiap rentang. Asumsi dan batas: klasifikasi harus mencakup seluruh nilai parameter, termasuk kasus batas. Kesalahan umum: hanya menguji satu nilai parameter lalu menggeneralisasi ke semua nilai. Keterkaitan: menyiapkan pembahasan deret pangkat di Buku 10 subbab radius konvergensi.
+
+</details>
+
+<details>
+<summary>C. Kasus Taksiran Numerik dengan Batas Galat</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir nilai deret dengan ketelitian tertentu dan menyatakan jaminannya. Cakupan: contoh deret berganti tanda dan contoh deret suku positif menurun, penentuan banyak suku, dan pelaporan hasil. Kedalaman: dituntut penyebutan uji sumber batas galat beserta pemeriksaan syaratnya. Notasi: penulisan banyak suku, nilai taksiran, dan rentang nilai yang sah. Asumsi dan batas: bila syarat uji tidak dipenuhi, taksiran dilaporkan tanpa jaminan ketelitian. Kesalahan umum: menyajikan taksiran sebagai nilai eksak tanpa keterangan apa pun. Keterkaitan: menerapkan Bab 20 secara utuh pada satu kasus.
+
+</details>
+
+<details>
+<summary>D. Kasus Aplikasi Keuangan dan Akumulasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai deret geometri untuk menyelesaikan masalah nilai sekarang dan akumulasi bertahap. Cakupan: contoh pembayaran tetap berlanjut, contoh pembayaran menurun menurut pola, dan pemeriksaan kewajaran hasilnya. Kedalaman: dituntut penulisan model deret, pemeriksaan syarat konvergensi rasionya, dan penafsiran hasil dalam konteks. Notasi: penulisan faktor diskon dan penulisan nilai sekarang beserta satuannya. Asumsi dan batas: suku bunga tetap dan pola pembayaran berlanjut tanpa batas dinyatakan sebagai asumsi. Kesalahan umum: memakai rumus jumlah deret tanpa memeriksa syarat rasionya. Keterkaitan: menerapkan Bab 17 subbab B pada kasus terbimbing.
+
+</details>
+
+<details>
+<summary>E. Menyusun Laporan Solusi yang Dapat Ditelusuri</summary>
+
+**Brief:** Tujuan: pembaca dapat menyajikan solusi soal deret secara bertahap sehingga dapat diperiksa orang lain. Cakupan: pola penyajian berupa bentuk deret, pemeriksaan syarat uji, langkah uji, kesimpulan status, dan taksiran bila diminta. Kedalaman: setiap tahap dinyatakan sebagai menjawab satu pertanyaan sehingga jejak penalarannya terbaca. Notasi: penulisan kesimpulan status yang lengkap beserta nilai taksiran bila ada. Asumsi dan batas: gaya penyajian ini menjadi dasar penilaian mutu pada Bab 22 subbab C. Kesalahan umum: menyatukan seluruh langkah dalam satu paragraf sehingga kesalahan sulit ditemukan. Keterkaitan: menutup bab dan menyiapkan sintesis akhir buku.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 22: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh uji dan teknik deret sebagai satu kesatuan serta memetakan penggunaannya pada buku berikutnya.
+
+**Capaian:** Pembaca mampu menilai mutu jawaban deret sendiri, memilih jalan terbaik pada soal campuran, dan melihat arah penggunaan deret pada Taylor, Maclaurin, dan pemodelan lanjut.
+
+**Batas:** Bersifat sintesis dan proyeksi; topik lanjutan hanya ditunjukkan kaitannya karena menjadi cakupan Buku 10 dan buku-buku lanjut di luar seri ini.
+
+<details>
+<summary>A. Peta Ulang Dua Puluh Dua Bab dan Hubungan antar Uji</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar kembali peta uji konvergensi beserta keterkaitan antar bab berdasarkan pengalaman latihan. Cakupan: penyusunan ulang peta Bab 1 dengan tambahan penilaian pribadi atas uji yang paling sering dipakai dan paling rawan kesalahan. Kedalaman: peta diisi melalui refleksi tertulis setelah menyelesaikan latihan tiap bab. Notasi: penulisan peta sebagai daftar bernomor mengikuti konvensi produksi tanpa tabel. Asumsi dan batas: peta bersifat pribadi dan boleh berbeda antar pembaca. Kesalahan umum: menyalin peta Bab 1 tanpa menambahkan temuan dari pengalaman mengerjakan soal. Keterkaitan: menutup lingkaran yang dibuka pada Bab 1 subbab A.
+
+</details>
+
+<details>
+<summary>B. Studi Kasus Terpadu dengan Dua Jalur Penyelesaian</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu deret melalui dua uji yang berbeda dan membandingkan mutu serta hasilnya. Cakupan: contoh deret yang dapat diselesaikan melalui perbandingan limit dan uji integral, beserta pemeriksaan kesetaraan kesimpulannya. Kedalaman: setiap jalur dinilai dari kerapian, ketahanan terhadap kesalahan, dan kejelasan alasannya. Notasi: penulisan kesimpulan kedua jalur yang diseragamkan agar kesetaraannya terlihat. Asumsi dan batas: kedua jalur harus memenuhi syaratnya masing-masing. Kesalahan umum: menyimpulkan salah satu jalur keliru hanya karena panjang pengerjaannya berbeda. Keterkaitan: menerapkan Bab 18 secara terpadu.
+
+</details>
+
+<details>
+<summary>C. Kriteria Menilai Jawaban Konvergensi yang Rapi</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar periksa untuk menilai jawaban soal deret, baik miliknya maupun milik orang lain. Cakupan: kriteria berupa penyebutan uji beserta alasan, pemeriksaan syarat, langkah limit yang dapat ditelusuri, kesimpulan status lengkap, dan taksiran galat bila diminta. Kedalaman: daftar diterapkan pada tiga jawaban contoh dengan mutu berbeda untuk melatih penilaian. Notasi: penulisan daftar periksa sebagai bagian kebiasaan kerja. Asumsi dan batas: kriteria menilai mutu penyajian dan kebenaran bersama, bukan tingkat kesulitan soal. Kesalahan umum: menilai jawaban hanya dari kesimpulan status tanpa membaca pemeriksaan syaratnya. Keterkaitan: memakai kembali seluruh jebakan Bab 19 sebagai penanda.
+
+</details>
+
+<details>
+<summary>D. Proyeksi ke Deret Taylor dan Maclaurin di Buku 10</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat bagaimana uji konvergensi buku ini menjadi perkakas pada deret pangkat, deret Taylor, dan deret Maclaurin. Cakupan: contoh pemeriksaan ujung interval konvergensi deret pangkat, pengaitan batas galat dengan bentuk sisa, dan gambaran deret sebagai alat aproksimasi. Kedalaman: pembahasan dibatasi pada gagasan jembatan agar pembaca mengenali tuntutan Buku 10. Notasi: penulisan deret pangkat dan penulisan uji yang dipakai untuk memeriksa ujung intervalnya. Asumsi dan batas: kekonvergenan seragam dan sifat analitik lanjut berada di luar cakupan. Kesalahan umum: menganggap kekonvergenan deret pangkat sama di seluruh titik tanpa memeriksa ujung intervalnya. Keterkaitan: menjadi pintu masuk resmi ke Buku 10.
+
+</details>
+
+<details>
+<summary>E. Proyeksi ke Persamaan Diferensial dan Matematika Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan penggunaan barisan dan deret pada penyelesaian persamaan diferensial serta pemodelan terapan. Cakupan: gambaran penyelesaian deret untuk persamaan diferensial, penggunaan deret pada perhitungan numerik, dan penerapan deret pada Aplikasi keuangan serta statistika. Kedalaman: contoh dirancang cukup untuk memperlihatkan arah, tanpa menuntut penguasaan topik lanjut tersebut. Notasi: penulisan suku umum deret solusi dan penulisan syarat keberlakuan taksirannya. Asumsi dan batas: topik lanjut dibahas pada buku berikutnya dan pada buku bidang terkait di luar seri ini. Kesalahan umum: menyimpulkan deret hanya berguna pada soal konvergensi murni. Keterkaitan: menutup buku dan menyiapkan kesinambungan ke Buku 10 serta seri Matematika Terapan.
 
 </details>
 
@@ -5513,21 +6287,21 @@
 <details>
 <summary>A. Ringkasan Cepat: Pusat, Radius, dan Tiga Wilayah Konvergensi</summary>
 
-**Brief:** Segarkan hasil Buku 9 Bab 6 secara ringkas: pusat a, koefisien cₙ, radius R, konvergensi absolut untuk |x−a|&lt;R, divergensi untuk |x−a|&gt;R, dan kedua ujung sebagai kasus terpisah. Jangan menurunkan ulang uji rasio atau mengerjakan contoh panjang; cukup minta pembaca menuliskan definisi dan aturan ujung dari ingatan sebelum menerapkannya pada deret Taylor yang telah dibentuk di Bab 2.
+**Brief:** Segarkan hasil Buku 10 Bab 2 dan Bab 3 secara ringkas: pusat a, koefisien cₙ, radius R, konvergensi absolut untuk |x−a|&lt;R, divergensi untuk |x−a|&gt;R, dan kedua ujung sebagai kasus terpisah. Jangan menurunkan ulang uji rasio atau mengerjakan contoh panjang; cukup minta pembaca menuliskan definisi dan aturan ujung dari ingatan sebelum menerapkannya pada deret Taylor yang telah dibentuk di Bab 2.
 
 </details>
 
 <details>
 <summary>B. Menerapkan Uji Rasio pada Koefisien Taylor</summary>
 
-**Brief:** Terapkan uji rasio/akar langsung pada koefisien Taylor cₙ=f⁽ⁿ⁾(a)/n! dari Bab 2 untuk memperoleh R, termasuk penafsiran kasus L=0 dan L=∞; tunjukkan bahwa hasilnya konsisten dengan contoh fungsi baku seperti 1/(1−x), eˣ, atau sin x. Cukup satu contoh singkat, karena mekanisme ujinya sendiri sudah dibahas di Buku 9 Bab 6 B.
+**Brief:** Terapkan uji rasio/akar langsung pada koefisien Taylor cₙ=f⁽ⁿ⁾(a)/n! dari Bab 2 untuk memperoleh R, termasuk penafsiran kasus L=0 dan L=∞; tunjukkan bahwa hasilnya konsisten dengan contoh fungsi baku seperti 1/(1−x), eˣ, atau sin x. Cukup satu contoh singkat, karena mekanisme ujinya sendiri sudah dibahas di Buku 10 Bab 3.
 
 </details>
 
 <details>
 <summary>C. Ujung Interval dan Kasus L=1 sebagai Peringatan</summary>
 
-**Brief:** Ingatkan bahwa pada x=a±R dan pada kasus L=1 uji rasio tidak memberi keputusan, sehingga ujung harus diuji dengan uji lain seperti pada Buku 9 Bab 6 C. Nyatakan akibatnya untuk deret Taylor: konvergensi di ujung tidak dapat disimpulkan dari radius saja, dan pemeriksaan ujung dipisahkan dari pengendalian galat di dalam interval pada Bab 4.
+**Brief:** Ingatkan bahwa pada x=a±R dan pada kasus L=1 uji rasio tidak memberi keputusan, sehingga ujung harus diuji dengan uji lain seperti pada Buku 10 Bab 3. Nyatakan akibatnya untuk deret Taylor: konvergensi di ujung tidak dapat disimpulkan dari radius saja, dan pemeriksaan ujung dipisahkan dari pengendalian galat di dalam interval pada Bab 4.
 
 </details>
 
@@ -5541,7 +6315,7 @@
 <details>
 <summary>E. Perubahan Perilaku Ujung setelah Diferensiasi atau Integrasi Suku demi Suku</summary>
 
-**Brief:** Ulangi ringkas hasil Buku 9 Bab 6 D: diferensiasi atau integrasi suku demi suku mempertahankan radius R, tetapi konvergensi di ujung dapat berubah. Terapkan pada deret Taylor untuk memperoleh deret turunan atau integralnya, lalu minta pembaca memeriksa ulang kedua ujung deret hasil.
+**Brief:** Ulangi ringkas hasil Buku 10 Bab 5: diferensiasi atau integrasi suku demi suku mempertahankan radius R, tetapi konvergensi di ujung dapat berubah. Terapkan pada deret Taylor untuk memperoleh deret turunan atau integralnya, lalu minta pembaca memeriksa ulang kedua ujung deret hasil.
 
 </details>
 
