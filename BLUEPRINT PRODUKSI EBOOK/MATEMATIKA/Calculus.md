@@ -11,6 +11,7 @@
 <summary><strong>Bab 1: Bahasa matematika dan notasi fungsi</strong></summary>
 
 **Fokus:** Menetapkan bahasa himpunan, notasi fungsi, domain-kodomain-daerah hasil, dan pembacaan grafik sebagai dasar seluruh seri kalkulus.
+**Capaian:** Pembaca mampu menuliskan domain, kodomain, dan daerah hasil dari notasi fungsi, memakai notasi interval, serta membaca grafik dan nilai mutlak sebagai jarak.
 
 **Batas:** Berhenti pada notasi dan pembacaan; limit, turunan, dan integral belum dipakai, dan nilai mutlak hanya diperkenalkan sebagai jarak pada subbab E.
 
@@ -55,6 +56,7 @@
 <summary><strong>Bab 2: Manipulasi aljabar yang diperlukan</strong></summary>
 
 **Fokus:** Melatih manipulasi aljabar berupa faktorisasi, pecahan rasional, akar, dan rasionalisasi yang menjadi prasyarat pengerjaan limit serta turunan.
+**Capaian:** Pembaca mampu memfaktorkan, menyederhanakan pecahan aljabar, mengoperasikan pangkat dan akar, serta menyelesaikan persamaan dan pertidaksamaan dengan tabel tanda dan rasionalisasi.
 
 **Batas:** Hanya manipulasi simbolik dan tabel tanda sederhana; sistem persamaan linear serta pertidaksamaan lanjutan dibahas pada Bab 3, tanpa penggunaan kalkulus.
 
@@ -99,6 +101,7 @@
 <summary><strong>Bab 3: Sistem Persamaan Linear dan Penerapannya dalam Pra-Kalkulus</strong></summary>
 
 **Fokus:** Menyelesaikan sistem persamaan linear dua dan tiga variabel dengan substitusi dan eliminasi serta menafsirkan solusinya secara geometris.
+**Capaian:** Pembaca mampu menyelesaikan sistem linear dua dan tiga variabel dengan substitusi dan eliminasi serta menafsirkan banyaknya solusi secara grafik maupun pada konteksnya.
 
 **Batas:** Terbatas pada sistem linear berkoefisien real dengan solusi eksak; matriks, determinan, dan sistem nonlinear lanjutan diserahkan ke buku berikutnya, dan sistem pertidaksamaan tidak dibahas.
 
@@ -143,6 +146,7 @@
 <summary><strong>Bab 4: Keluarga Fungsi Elementer: Polinomial, Rasional, Eksponensial, Logaritma, dan Trigonometri</strong></summary>
 
 **Fokus:** Memetakan keluarga fungsi elementer beserta bentuk grafik dasar, domain bawaan, dan perilaku ujungnya sebagai bahan pemilihan model.
+**Capaian:** Pembaca mampu mengenali bentuk, domain, dan perilaku ujung keluarga fungsi elementer serta memilih fungsi yang layak untuk memodelkan data sederhana.
 
 **Batas:** Pembacaan bentuk, grafik, dan sifat dasar; hukum logaritma lanjutan ada di Bab 6, penyelesaian segitiga di Bab 8, sedangkan turunan dan integral fungsi ini dibahas pada Buku 3, Buku 4, dan Buku 7.
 
@@ -187,6 +191,7 @@
 <summary><strong>Bab 5: Barisan, Notasi Sigma, dan Pola Bilangan</strong></summary>
 
 **Fokus:** Mengenalkan barisan, notasi sigma, serta pola aritmetika dan geometri sebagai bekal deret dan aproksimasi pada Buku 10.
+**Capaian:** Pembaca mampu menuliskan suku ke-n, menjumlahkan barisan aritmetika dan geometri dengan notasi sigma, serta membuktikan pola sederhana melalui induksi awal.
 
 **Batas:** Terbatas pada pola diskret dan penjumlahan berhingga; kekonvergenan deret tak hingga, uji konvergensi, dan deret pangkat dibahas di Buku 10, sedangkan barisan rekursif lanjutan tidak dibahas.
 
@@ -231,6 +236,7 @@
 <summary><strong>Bab 6: Fungsi Logaritma Lanjutan: Hukum, Persamaan, dan Skala Logaritmik</strong></summary>
 
 **Fokus:** Menerapkan hukum logaritma untuk menyelesaikan persamaan eksponen dan logaritma serta membaca data pada skala logaritmik.
+**Capaian:** Pembaca mampu menerapkan hukum logaritma untuk menyelesaikan persamaan eksponen dan logaritma, mengganti basis, dan membaca data pada skala logaritmik termasuk bunga majemuk dan pH.
 
 **Batas:** Berfokus pada manipulasi dan penerapan; definisi serta hubungan invers dengan eksponen dirujuk ke Bab 4 C, sedangkan turunan dan integral fungsi logaritma dibahas di Buku 4 dan deretnya di Buku 10.
 
@@ -282,6 +288,7 @@
 <summary><strong>Bab 7: Trigonometri untuk kalkulus</strong></summary>
 
 **Fokus:** Menguasai radian, lingkaran satuan, identitas dasar, dan grafik fungsi trigonometri sebagai bekal limit serta turunan trigonometri.
+**Capaian:** Pembaca mampu memakai radian, identitas dasar, grafik, dan fungsi invers trigonometri untuk menyelesaikan persamaan trigonometri pada interval tertentu.
 
 **Batas:** Identitas lanjutan dan teknik integrasi trigonometri diserahkan ke Buku 7; penyelesaian segitiga sembarang ada di Bab 8; turunan trigonometri dibahas di Buku 3 Bab 4.
 
@@ -326,6 +333,7 @@
 <summary><strong>Bab 8: Trigonometri Segitiga: Aturan Sinus, Aturan Kosinus, dan Aplikasi</strong></summary>
 
 **Fokus:** Menyelesaikan segitiga sembarang dengan aturan sinus dan kosinus serta menerapkan trigonometri pada masalah jarak dan sudut.
+**Capaian:** Pembaca mampu menyelesaikan segitiga sembarang dengan aturan sinus dan aturan kosinus, menghitung luasnya, serta menerapkannya pada pengukuran jarak dan tinggi tak langsung.
 
 **Batas:** Berfokus pada segitiga dan hubungan sudut-sisi; identitas lanjutan, grafik, serta turunan fungsi trigonometri dirujuk ke Bab 7 dan Buku 3, sedangkan vektor dua dimensi dibahas di Buku 12.
 
@@ -370,6 +378,7 @@
 <summary><strong>Bab 9: Transformasi dan komposisi fungsi</strong></summary>
 
 **Fokus:** Menyusun fungsi baru melalui translasi, peregangan, pencerminan, komposisi, dan invers beserta pemeriksaan domainnya.
+**Capaian:** Pembaca mampu menyusun fungsi baru melalui translasi, peregangan, pencerminan, dan komposisi, serta menentukan fungsi invers beserta domainnya.
 
 **Batas:** Dibahas pada tingkat rumus dan grafik; aturan turunan komposisi ada di Buku 4 Bab 2 dan pembahasan mendalam invers trigonometri ada di Buku 4 Bab 5.
 
@@ -414,6 +423,7 @@
 <summary><strong>Bab 10: Angka Penting, Notasi Ilmiah, dan Estimasi Orde Besaran</strong></summary>
 
 **Fokus:** Mengelola ketelitian numerik, notasi ilmiah, dan estimasi orde besaran agar hasil perhitungan pra-kalkulus dilaporkan secara jujur dan konsisten.
+**Capaian:** Pembaca mampu mengelola notasi ilmiah, angka penting, dan ketidakpastian sederhana serta membuat estimasi orde besaran untuk memeriksa kewajaran hasil.
 
 **Batas:** Terbatas pada pengelolaan angka dan pelaporan hasil; analisis galat formal, propagasi galat, dan stabilitas numerik dibahas di Buku 17, sedangkan penulisan satuan SI lengkap ada pada buku bidang terkait.
 
@@ -458,6 +468,7 @@
 <summary><strong>Bab 11: Koordinat, garis, dan laju perubahan awal</strong></summary>
 
 **Fokus:** Menghubungkan koordinat, kemiringan garis sekan, dan laju perubahan rata-rata sebagai jembatan menuju gagasan turunan.
+**Capaian:** Pembaca mampu menafsirkan kemiringan, garis sekan, dan laju perubahan rata-rata beserta satuannya sebagai jembatan menuju gagasan turunan.
 
 **Batas:** Laju perubahan dibahas sebagai rata-rata pada interval; laju sesaat, limit, dan definisi turunan baru muncul di Buku 2 dan Buku 3.
 
@@ -502,6 +513,7 @@
 <summary><strong>Bab 12: Pemodelan Awal: Menerjemahkan Situasi ke Fungsi, Grafik, dan Satuan</strong></summary>
 
 **Fokus:** Menjalankan siklus pemodelan awal dari situasi nyata ke variabel, fungsi, grafik, dan pemeriksaan kewajaran dengan penetapan asumsi yang jujur.
+**Capaian:** Pembaca mampu menjalankan siklus pemodelan lengkap: menetapkan variabel dan satuan, menyusun rumus, memeriksa grafik dan dimensi, menyatakan asumsi serta batas model, dan melaporkan hasil.
 
 **Batas:** Model elementer berbasis fungsi pra-kalkulus; model kalkulus, model persamaan diferensial, dan penaksiran parameter lanjutan diserahkan ke Buku 16 dan Buku 17.
 
@@ -559,8 +571,16 @@
 
 **Prasyarat:** Buku 1, terutama notasi fungsi, domain, grafik, dan trigonometri dalam radian.
 
+**Batas:** Berfokus pada limit dan kontinuitas fungsi satu variabel tanpa aturan L'Hôpital; bentuk tak tentu lanjutan diselesaikan secara aljabar, sedangkan aturan L'Hôpital beserta turunannya ada di Buku 5 Bab 3. Barisan dan deret tidak dibahas di sini dan diserahkan ke Buku 10. Landasan rigor ε–δ penuh serta bukti keunikan limit ada di Buku 18 Bab 3.
+
 <details>
 <summary><strong>Bab 1: Gagasan limit</strong></summary>
+
+**Fokus:** Membentuk gagasan limit melalui perilaku fungsi di sekitar titik, bukan nilai fungsi di titik itu.
+
+**Capaian:** Pembaca mampu menjelaskan limit sebagai nilai pendekatan, membedakan limit kiri dan kanan, serta mengestimasi limit dari grafik dan tabel.
+
+**Batas:** Terbatas pada pendekatan intuitif dan estimasi; definisi formal ε–δ ada di Bab 7 dan teknik aljabar ada di Bab 2.
 
 <details>
 <summary>A. Perilaku Fungsi pada Lingkungan Tertusuk</summary>
@@ -602,6 +622,12 @@
 <details>
 <summary><strong>Bab 2: Teknik menghitung limit</strong></summary>
 
+**Fokus:** Menyediakan teknik aljabar dan trigonometri untuk menghitung limit bentuk 0/0 tanpa definisi formal.
+
+**Capaian:** Pembaca mampu memakai hukum limit, pemfaktoran, rasionalisasi, dan limit trigonometri dasar disertai teorema apit untuk menghitung limit.
+
+**Batas:** Hanya untuk bentuk yang dapat disederhanakan secara aljabar; bentuk tak tentu lanjutan ada di Bab 6 dan aturan L'Hôpital ada di Buku 5 Bab 3.
+
 <details>
 <summary>A. Hukum Limit dan Substitusi Langsung</summary>
 
@@ -640,7 +666,59 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Limit tak hingga dan asimtot</strong></summary>
+<summary><strong>Bab 3: Limit Komposisi Fungsi dan Syarat Substitusi Langsung</strong></summary>
+
+**Fokus:** Menetapkan syarat kapan limit fungsi komposisi dapat dihitung dengan substitusi langsung.
+
+**Capaian:** Pembaca mampu menguraikan komposisi, menguji syarat substitusi langsung, dan menghitung limit komposisi termasuk kasus syarat yang gagal.
+
+**Batas:** Terbatas pada komposisi dua sampai tiga fungsi elementer; pembuktian formal syarat komposisi diserahkan ke Buku 18.
+
+<details>
+<summary>A. Bentuk Komposisi dan Penguraian Fungsi Luar-Dalam</summary>
+
+**Brief:** Tujuan: pembaca dapat menguraikan fungsi komposisi menjadi fungsi luar dan dalam sebelum menghitung limitnya. Cakupan: penulisan f(g(x)) untuk fungsi elementer, penentuan fungsi dalam dan luar, dan pembacaan domain komposisi. Kedalaman: penguraian dilakukan sampai tingkat fungsi dasar agar substitusi dapat diuji bagian demi bagian. Notasi: notasi komposisi dan variabel bantu u=g(x) beserta hubungan x menuju a. Asumsi dan batas: komposisi dua sampai tiga fungsi elementer; komposisi berulang tak hingga di luar cakupan. Kesalahan umum: menukar fungsi luar dan dalam sehingga variabel bantu yang dipakai salah, dan mengabaikan domain komposisi saat menghitung limit. Keterkaitan: melanjutkan Bab 2 dan menyiapkan uji syarat substitusi pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Syarat Substitusi Langsung pada Limit Komposisi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai syarat kontinuitas fungsi luar untuk menghitung limit komposisi melalui substitusi. Cakupan: pernyataan syarat limit f(g(x)) sama dengan f(limit g(x)) ketika f kontinu di titik tujuan, pemeriksaan syarat, dan penerapan pada fungsi elementer. Kedalaman: syarat diperiksa lebih dahulu sebelum substitusi dipakai, disertai alasan mengapa syarat itu perlu. Notasi: penulisan limit dalam dan limit luar secara terpisah dengan lambang u untuk nilai limit dalam. Asumsi dan batas: f kontinu pada nilai limit dalam; jika syarat gagal, penanganan berpindah ke subbab C. Kesalahan umum: mensubstitusikan langsung nilai x ke komposisi tanpa memeriksa kontinuitas fungsi luar, sehingga hasilnya salah ketika fungsi luar tidak kontinu. Keterkaitan: melanjutkan subbab A dan menyiapkan penanganan kasus gagal pada subbab C-D.
+
+</details>
+
+<details>
+<summary>C. Kasus Syarat Gagal: Limit di Titik Sambung</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani limit komposisi ketika fungsi luar tidak kontinu di titik tujuan. Cakupan: kasus fungsi luar bertahap, nilai limit dalam tepat berada di titik sambung, dan penyelesaian melalui pemeriksaan satu sisi. Kedalaman: setiap kasus diselesaikan dengan menelusuri daerah nilai fungsi dalam sebelum mengambil limit. Notasi: penulisan limit kiri dan kanan fungsi luar di titik sambung. Asumsi dan batas: fungsi elementer bertahap dengan satu titik sambung; kasus lebih rumit dirujuk ke Bab 9. Kesalahan umum: menganggap nilai fungsi luar di titik sambung selalu sama dengan limitnya, sehingga sisi yang berbeda tidak diperiksa. Keterkaitan: melanjutkan subbab B dan menyiapkan pembahasan fungsi bernilai mutlak pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Limit Komposisi dengan Fungsi Bernilai Mutlak dan Akar</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung limit komposisi yang memuat nilai mutlak dan bentuk akar. Cakupan: penguraian |u|, akar pangkat dua, dan komposisi campuran keduanya, termasuk pemeriksaan syarat domain akar. Kedalaman: penyelesaian memakai pergeseran tanda pada nilai mutlak dan rasionalisasi bila perlu. Notasi: penulisan |u| sebagai fungsi bertahap beserta syarat u positif atau negatif pada lingkungan yang ditinjau. Asumsi dan batas: integran elementer; komposisi yang melibatkan limit tak hingga dirujuk ke Bab 4. Kesalahan umum: membuka nilai mutlak dengan tanda tetap padahal tanda bergantung pada sisi pendekatan, dan melupakan syarat u tidak negatif di dalam akar. Keterkaitan: melanjutkan subbab C dan menjadi bekal bab fungsi bernilai mutlak pada Bab 9.
+
+</details>
+
+<details>
+<summary>E. Latihan Terpadu dan Pemeriksaan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih urutan penyelesaian limit komposisi secara sistematis dan memeriksa hasilnya. Cakupan: rangkaian soal campuran yang menuntut pemilihan antara substitusi, pemeriksaan satu sisi, dan manipulasi aljabar, serta verifikasi dengan estimasi numerik. Kedalaman: setiap penyelesaian menyertakan alasan pemilihan langkah, bukan hanya hasil akhir. Notasi: penulisan langkah beralasan dengan lambang limit dan tanda pendekatan untuk pemeriksaan. Asumsi dan batas: soal dirancang dapat diselesaikan tanpa aturan L'Hôpital yang ada di Buku 5 Bab 3. Kesalahan umum: memeriksa hasil hanya dengan melihat kecocokan angka tanpa memastikan syarat kontinuitas terpenuhi, dan melompati langkah pemeriksaan domain. Keterkaitan: merangkum bab dan menyiapkan bentuk tak tentu lanjutan pada Bab 6.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Limit tak hingga dan asimtot</strong></summary>
+
+**Fokus:** Menganalisis perilaku fungsi pada nilai x yang membesar tanpa batas dan di sekitar titik singular.
+
+**Capaian:** Pembaca mampu menentukan limit di tak hingga, mengidentifikasi suku dominan, serta menemukan asimtot vertikal, horizontal, dan miring beserta persamaannya.
+
+**Batas:** Terbatas pada fungsi rasional dan bentuk akar sederhana; perbandingan pertumbuhan eksponen dan logaritma dibahas di Bab 5.
 
 <details>
 <summary>A. Limit Fungsi Rasional saat x Menuju ±∞</summary>
@@ -680,7 +758,112 @@
 </details>
 
 <details>
-<summary><strong>Bab 4: Definisi formal limit</strong></summary>
+<summary><strong>Bab 5: Perbandingan Laju Pertumbuhan: Eksponen, Pangkat, dan Logaritma</strong></summary>
+
+**Fokus:** Membandingkan laju pertumbuhan antarkeluarga fungsi untuk menetapkan nilai limit dan orde besaran.
+
+**Capaian:** Pembaca mampu mengurutkan pertumbuhan logaritma, pangkat, dan eksponen, lalu memakainya untuk menentukan limit dan menaksir orde hasil.
+
+**Batas:** Dibatasi pada perbandingan kualitatif dan limit dasar; uji konvergensi deret yang berbasis perbandingan ini ada di Buku 10.
+
+<details>
+<summary>A. Urutan Pertumbuhan Fungsi: Logaritma, Pangkat, dan Eksponen</summary>
+
+**Brief:** Tujuan: pembaca dapat mengurutkan laju pertumbuhan logaritma, pangkat, dan eksponen ketika x membesar. Cakupan: perbandingan ln x, x pangkat p untuk berbagai p, dan a^x untuk a lebih dari satu, serta penyusunan hierarki pertumbuhan. Kedalaman: hierarki dinyatakan sebagai hasil limit pembanding dan diuji secara numerik pada beberapa titik. Notasi: penulisan limit hasil bagi dua fungsi dan lambang orde pertumbuhan. Asumsi dan batas: x menuju tak hingga positif; basis lebih dari satu dan pangkat real. Kesalahan umum: menyimpulkan eksponen selalu menang tanpa memeriksa basis, dan membandingkan pertumbuhan dari nilai pada satu titik saja. Keterkaitan: melanjutkan Bab 4 dan menjadi dasar limit hasil bagi pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Limit Hasil Bagi dan Bentuk ∞/∞ secara Elementer</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan limit hasil bagi fungsi campuran dengan mengeluarkan faktor dominan. Cakupan: teknik mengeluarkan faktor dominan, penyederhanaan perbandingan eksponen berbeda basis, dan penanganan bentuk ∞/∞ tanpa aturan L'Hôpital. Kedalaman: penyelesaian memakai manipulasi aljabar dan sifat eksponen serta logaritma. Notasi: penulisan faktor dominan dan lambang pendekatan menuju tak hingga. Asumsi dan batas: bentuk yang dapat difaktorkan; bentuk tak tentu pangkat dibahas pada Bab 6. Kesalahan umum: memakai aturan turunan pada tahap ini padahal Buku 2 belum memakai turunan, dan menyimpulkan hasil tanpa menyederhanakan basis eksponen. Keterkaitan: melanjutkan subbab A dan menyiapkan skala logaritmik pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Skala Logaritmik dan Orde Besaran Pertumbuhan</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca perbandingan pertumbuhan melalui grafik pada skala logaritmik. Cakupan: pelinieran eksponen dan pangkat pada sumbu log, pembacaan kemiringan sebagai orde pertumbuhan, dan penaksiran orde besaran. Kedalaman: grafik dipakai untuk menaksir orde, sedangkan penetapan nilai limit tetap melalui aljabar. Notasi: label sumbu logaritmik, log x, dan ln x beserta satuan bila ada. Asumsi dan batas: data positif; pencocokan model secara statistik diserahkan ke Buku 17. Kesalahan umum: membaca kemiringan pada skala log sebagai laju pertumbuhan linear, dan mengabaikan pengaruh faktor konstanta terhadap orde besaran. Keterkaitan: melanjutkan subbab A-B dan menyiapkan pembandingan basis pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Perbandingan Eksponen dengan Basis Berbeda</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan pertumbuhan dua eksponen berbasis berbeda. Cakupan: penyamaan basis melalui logaritma, perbandingan 2^x dengan e^x dan 3^x, serta penentuan basis yang tumbuh lebih cepat. Kedalaman: perbandingan dikaitkan dengan perubahan basis pada Bab 6 Buku 1. Notasi: penulisan a^x = e^(x ln a) dan perbandingan melalui ln a. Asumsi dan batas: basis positif dan tidak sama dengan satu; pangkat bervariabel. Kesalahan umum: menganggap basis lebih besar selalu menang tanpa memeriksa rentang x, dan salah menerapkan hukum logaritma pada pangkat bervariabel. Keterkaitan: melanjutkan subbab C dan menyiapkan penerapan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Penerapan: Memilih Pendekatan untuk Nilai Besar dan Kecil</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih bentuk pendekatan yang layak untuk perhitungan pada nilai x besar atau sangat kecil. Cakupan: pemilihan suku dominan untuk taksiran, penilaian galat relatif sederhana, dan keputusan kapan suku kecil boleh diabaikan. Kedalaman: setiap keputusan pendekatan disertai batas keberlakuan dan alasan kuantitatif. Notasi: lambang pendekatan, galat relatif, dan orde suku yang diabaikan. Asumsi dan batas: taksiran orde satu; pendekatan deret yang lebih teliti ada di Buku 10. Kesalahan umum: membuang suku tanpa memperkirakan besar galatnya sehingga hasil tampak lebih teliti daripada yang layak dilaporkan. Keterkaitan: merangkum bab dan menyiapkan bentuk tak tentu lanjutan pada Bab 6 serta deret di Buku 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Bentuk Tak Tentu Lanjutan tanpa Aturan L'Hôpital</strong></summary>
+
+**Fokus:** Menyelesaikan bentuk tak tentu hasil kali, selisih, dan pangkat melalui manipulasi aljabar dan logaritma.
+
+**Capaian:** Pembaca mampu mengubah bentuk 0·∞, ∞−∞, 1^∞, 0^0, dan ∞^0 menjadi bentuk yang dapat dihitung lalu menentukan limitnya.
+
+**Batas:** Sengaja tidak memakai aturan L'Hôpital; aturan tersebut beserta hipotesis dan kontra-contohnya dibahas di Buku 5 Bab 3.
+
+<details>
+<summary>A. Bentuk 0·∞ dan Pengubahan ke Bentuk Pecahan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah bentuk 0·∞ menjadi bentuk pecahan yang dapat dihitung. Cakupan: penulisan ulang perkalian sebagai hasil bagi, pemilihan faktor yang dipindahkan ke penyebut, dan penentuan hasil limit. Kedalaman: pemilihan bentuk pecahan dibandingkan agar diperoleh bentuk paling sederhana. Notasi: penulisan ulang f·g sebagai f/(1/g) dan sebaliknya. Asumsi dan batas: fungsi elementer; aturan L'Hôpital belum dipakai karena baru dibahas di Buku 5. Kesalahan umum: memilih bentuk pecahan yang justru menambah kerumitan, dan menyimpulkan hasil nol dari bentuk 0·∞ tanpa manipulasi. Keterkaitan: melanjutkan Bab 2 dan menjadi dasar bentuk selisih pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Bentuk ∞−∞ dan Penyamaan Penyebut</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani selisih dua fungsi yang keduanya menuju tak hingga. Cakupan: penyamaan penyebut, rasionalisasi untuk bentuk akar, dan penyederhanaan sampai diperoleh bentuk yang dapat dihitung. Kedalaman: penanganan dilakukan secara aljabar tanpa menurunkan fungsi. Notasi: penulisan selisih sebagai satu pecahan serta perkalian sekawan untuk bentuk akar. Asumsi dan batas: bentuk akar dan rasional sederhana; kasus yang memerlukan turunan dirujuk ke Buku 5 Bab 3. Kesalahan umum: menganggap ∞−∞ selalu nol, dan melakukan rasionalisasi tanpa menyederhanakan hasil akhir sehingga bentuk tak tentu tetap muncul. Keterkaitan: melanjutkan subbab A dan menyiapkan bentuk pangkat pada subbab C-D.
+
+</details>
+
+<details>
+<summary>C. Bentuk 1^∞ melalui Logaritma</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung limit bentuk 1^∞ dengan memakai logaritma alami. Cakupan: penulisan y = f^g, pengambilan logaritma, perhitungan limit ln y, dan pengembalian hasil melalui eksponen. Kedalaman: setiap langkah menegaskan sifat kontinuitas eksponen yang membenarkan penukaran limit. Notasi: ln y, L sebagai nilai limit ln y, dan hasil akhir e^L. Asumsi dan batas: basis menuju satu dengan eksponen menuju tak hingga; bentuk pangkat lainnya dibahas di subbab D. Kesalahan umum: menganggap 1^∞ selalu bernilai satu, dan lupa mengembalikan hasil dari ln y ke y sehingga jawaban tertinggal dalam bentuk logaritma. Keterkaitan: melanjutkan subbab B dan menyiapkan bentuk 0^0 dan ∞^0 pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Bentuk 0^0 dan ∞^0</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani limit pangkat dengan basis dan eksponen yang sekaligus menuju nol atau tak hingga. Cakupan: prosedur logaritma yang sama seperti bentuk 1^∞, penanganan eksponen bervariabel, dan pemeriksaan syarat basis positif. Kedalaman: pembahasan menekankan mengapa bentuk ini tak tentu melalui contoh dengan hasil berbeda-beda. Notasi: penulisan f^g beserta syarat f positif pada lingkungan yang ditinjau. Asumsi dan batas: basis positif; pangkat dengan basis negatif dan eksponen irasional di luar cakupan bilangan real. Kesalahan umum: memakai nilai batas secara langsung seperti 0^0 = 1, dan mengabaikan syarat basis positif sehingga muncul kesimpulan yang tak terdefinisi. Keterkaitan: melanjutkan subbab C dan menyiapkan pembahasan batas model pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Batas Model: Mengapa Aturan L'Hôpital Ditunda</summary>
+
+**Brief:** Tujuan: pembaca memahami alasan aturan L'Hôpital belum dipakai dan metode apa yang tersedia tanpa turunan. Cakupan: perbandingan pendekatan aljabar dengan pendekatan berbasis turunan, penyebutan hipotesis aturan L'Hôpital secara ringkas, dan penandaan kapan metode aljabar tidak lagi memadai. Kedalaman: pembahasan bersifat konseptual untuk menyiapkan Buku 5 tanpa mengajarkan aturannya lebih awal. Notasi: penyebutan bentuk tak tentu dan syarat keterdiferensialan secara kualitatif. Asumsi dan batas: aturan L'Hôpital tidak dipakai, tidak dibuktikan, dan tidak diuji pada bab ini. Kesalahan umum: memakai aturan yang belum dibahas sehingga langkah tidak dapat dipertanggungjawabkan pada tingkat buku ini. Keterkaitan: menjembatani Bab 6 dengan Buku 5 Bab 3 dan menegaskan urutan prasyarat seri.
+
+</details>
+
+<details>
+<summary>F. Strategi Terpadu dan Verifikasi Numerik</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih strategi untuk kelima bentuk tak tentu dan memverifikasi hasilnya secara numerik. Cakupan: bagan pemilihan metode, penyelesaian soal campuran, dan pemeriksaan melalui tabel nilai atau estimasi grafik. Kedalaman: verifikasi numerik dilakukan sampai terlihat pola pendekatan yang konsisten dengan hasil aljabar. Notasi: tanda pendekatan, tabel nilai, dan penulisan hasil akhir beserta alasan. Asumsi dan batas: soal dirancang selesai dengan manipulasi aljabar; bentuk yang menuntut turunan masuk Buku 5. Kesalahan umum: mengandalkan tabel nilai saja tanpa argumen aljabar sehingga kesimpulan tidak sahih, dan mengabaikan pemeriksaan arah pendekatan dari dua sisi. Keterkaitan: merangkum Bab 6 dan menyiapkan definisi formal pada Bab 7 serta aturan L'Hôpital pada Buku 5 Bab 3.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Definisi formal limit</strong></summary>
+
+**Fokus:** Merumuskan limit secara kuantitatif dengan kuantor ε–δ dan melatih pemilihan δ.
+
+**Capaian:** Pembaca mampu menuliskan definisi ε–δ, memilih δ untuk fungsi linear, kuadrat, dan polinomial, serta mendiagnosis kegagalan pembuktian.
+
+**Batas:** Bersifat prosedural: pemilihan δ dan diagnosis kegagalan, bukan pembuktian rigor penuh. Bukti keunikan limit, negasi definisi, dan kriteria sekuensial dibahas di Buku 18 Bab 3.
 
 <details>
 <summary>A. Kuantor ε–δ dan Lingkungan Nilai Limit</summary>
@@ -711,16 +894,22 @@
 </details>
 
 <details>
-<summary>E. Keunikan Limit dan Pembuktian Hukum Aljabar</summary>
+<summary>E. Strategi Memilih δ dan Diagnosis Kegagalan Pembuktian</summary>
 
-**Brief:** Buktikan keunikan limit dengan memilih lingkungan nilai yang saling lepas, lalu sketsakan bukti hukum jumlah memakai ketaksamaan segitiga dan pembagian ε. Minta pembaca mengidentifikasi di mana pilihan δ bergantung pada beberapa syarat sekaligus.
+**Brief:** Tujuan: pembaca dapat memilih δ secara sistematis dan mengenali penyebab pembuktian ε–δ gagal. Cakupan: menyusun |f(x)−L| menjadi bentuk k·|x−a|, memilih δ sebagai minimum beberapa batas, membatasi lingkungan x, dan mendiagnosis kegagalan ketika pengendalian faktor tidak berhasil. Kedalaman: bersifat prosedural pada fungsi linear, kuadrat, dan polinomial. Notasi: δ sebagai fungsi ε dan penulisan min(1, ε/k). Asumsi dan batas: bukti keunikan limit tidak dibahas di bab ini karena menjadi lingkup rigor Buku 18 Bab 3. Kesalahan umum: memilih δ lebih besar daripada yang diperlukan sehingga implikasi tidak terbukti, dan mengabaikan syarat 0&lt;|x−a| sehingga titik a sendiri ikut diuji. Keterkaitan: merangkum Bab 7 dan menyiapkan pembuktian rigor pada Buku 18.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Kontinuitas</strong></summary>
+<summary><strong>Bab 8: Kontinuitas</strong></summary>
+
+**Fokus:** Menetapkan syarat kontinuitas dan memakai sifatnya untuk menjamin keberadaan nilai serta ekstrem.
+
+**Capaian:** Pembaca mampu menguji kontinuitas di titik, interval, dan ujung domain, mengklasifikasi diskontinuitas, serta menerapkan Teorema Nilai Antara dan Teorema Nilai Ekstrem.
+
+**Batas:** Terbatas pada fungsi satu variabel elementer; kontinuitas seragam dan kekompakan umum dibahas di Buku 18.
 
 <details>
 <summary>A. Kontinuitas di Titik, pada Interval, dan di Ujung Domain</summary>
@@ -760,7 +949,151 @@
 </details>
 
 <details>
-<summary><strong>Bab 6: Strategi dan diagnosis limit</strong></summary>
+<summary><strong>Bab 9: Kontinuitas Fungsi Komposisi, Invers, dan Bernilai Mutlak</strong></summary>
+
+**Fokus:** Memperluas uji kontinuitas ke fungsi yang dibentuk dari fungsi lain.
+
+**Capaian:** Pembaca mampu menentukan kontinuitas komposisi, fungsi invers pada domainnya, fungsi bernilai mutlak, dan gabungan fungsi bertahap.
+
+**Batas:** Dibatasi pada fungsi elementer dan komposisi sederhana; teorema kontinuitas seragam serta bukti formalnya ada di Buku 18.
+
+<details>
+<summary>A. Kontinuitas Komposisi Fungsi</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan kontinuitas fungsi komposisi dari kontinuitas fungsi penyusunnya. Cakupan: teorema komposisi fungsi kontinu, pemeriksaan daerah hasil fungsi dalam, dan penanganan kasus ketika fungsi luar tidak kontinu di titik tujuan. Kedalaman: pemeriksaan dilakukan melalui tiga langkah baku: kontinuitas fungsi dalam, daerah hasilnya, dan kontinuitas fungsi luar. Notasi: penulisan f∘g dan penelusuran nilai g(a) menuju f(g(a)). Asumsi dan batas: fungsi elementer; fungsi luar yang tidak kontinu ditangani sebagai kasus khusus. Kesalahan umum: menyimpulkan komposisi kontinu hanya karena kedua fungsi kontinu tanpa memeriksa daerah hasil fungsi dalam. Keterkaitan: melanjutkan Bab 8 dan menyiapkan fungsi invers pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Kontinuitas Fungsi Invers pada Domainnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan kontinuitas fungsi invers dari fungsi kontinu yang satu-ke-satu. Cakupan: syarat monotonisitas pada interval, hubungan grafik fungsi dan inversnya, serta penentuan domain agar invers kontinu. Kedalaman: pembahasan menekankan hubungan grafik dan alasan mengapa kekontinuan terjaga pada interval. Notasi: penulisan f⁻¹ beserta domain dan daerah hasil yang ditukar. Asumsi dan batas: fungsi satu-ke-satu pada interval; kasus fungsi tidak monoton dibatasi sebagai peringatan. Kesalahan umum: menyimpulkan invers kontinu tanpa membatasi domain sehingga fungsi tidak lagi satu-ke-satu. Keterkaitan: melanjutkan subbab A dan menyiapkan pembahasan nilai mutlak pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Fungsi Bernilai Mutlak dan Titik Sambung</summary>
+
+**Brief:** Tujuan: pembaca dapat menguji kontinuitas fungsi yang memuat nilai mutlak. Cakupan: penulisan nilai mutlak sebagai fungsi bertahap, pemeriksaan titik sambung, dan pemeriksaan kontinuitas di titik nol bentuk dalam. Kedalaman: penyelesaian dilakukan dengan memeriksa limit kiri, limit kanan, dan nilai fungsi di titik sambung. Notasi: penulisan |u| sebagai dua rumus bertahap beserta syaratnya. Asumsi dan batas: bentuk dalam berupa fungsi kontinu; kasus diskontinu dirujuk kembali ke Bab 8. Kesalahan umum: menganggap nilai mutlak selalu kontinu di mana pun tanpa memeriksa kontinuitas fungsi di dalamnya. Keterkaitan: melanjutkan subbab B dan menyiapkan gabungan fungsi bertahap pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Fungsi Bertahap Gabungan dan Konsistensi Nilai</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kontinuitas fungsi bertahap yang tersusun dari beberapa rumus. Cakupan: pemeriksaan setiap titik sambung, penyusunan syarat kesesuaian nilai dan limit, dan penelusuran domain efektif tiap cabang. Kedalaman: pemeriksaan dilakukan sistematis per titik sambung agar tidak ada cabang yang terlewat. Notasi: penulisan fungsi bertahap dengan syarat interval tiap cabang. Asumsi dan batas: fungsi bertahap dengan dua sampai tiga cabang; penentuan parameter dibahas pada Bab 11. Kesalahan umum: memeriksa hanya nilai fungsi tanpa membandingkannya dengan limit dari kedua sisi, dan mengabaikan titik sambung di luar domain. Keterkaitan: melanjutkan subbab C dan menyiapkan penerapan keberadaan nilai pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Aplikasi: Menjamin Keberadaan Nilai pada Fungsi Susunan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai kontinuitas komposisi dan fungsi susunan untuk menjamin keberadaan nilai serta akar. Cakupan: penerapan Teorema Nilai Antara pada fungsi komposisi dan fungsi bertahap, penentuan interval yang memuat akar, dan pemeriksaan syarat berlakunya. Kedalaman: setiap kesimpulan keberadaan disertai pemeriksaan kontinuitas dan tanda di ujung interval. Notasi: penulisan f(a) dan f(b) dengan tanda berlawanan serta penentuan interval akar. Asumsi dan batas: teorema dipakai pada interval tertutup dengan fungsi kontinu; keberadaan akar tidak menjamin banyaknya akar. Kesalahan umum: menerapkan Teorema Nilai Antara pada fungsi yang belum diperiksa kontinuitasnya, dan menyimpulkan akar tunggal dari perubahan tanda semata. Keterkaitan: merangkum bab dan menyiapkan penanganan parameter pada Bab 11 serta pembuktian rigor di Buku 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Teorema Apit Lanjutan dan Limit Fungsi Berosilasi</strong></summary>
+
+**Fokus:** Menangani limit fungsi yang berosilasi atau sukar dihitung langsung melalui fungsi pengapit.
+
+**Capaian:** Pembaca mampu menyusun pengapit atas dan bawah, menaksir amplitudo osilasi, dan membuktikan limit fungsi seperti x sin(1/x).
+
+**Batas:** Terbatas pada pengapit elementer; barisan dipakai hanya secara intuitif karena pembahasan formalnya ada di Buku 10.
+
+<details>
+<summary>A. Menyusun Pengapit Atas dan Bawah</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun pengapit atas dan bawah untuk fungsi yang berosilasi atau sukar dihitung langsung. Cakupan: penentuan batas amplitudo osilasi, penyusunan pertidaksamaan pengapit, dan pemeriksaan kesamaan limit kedua pengapit. Kedalaman: pengapit dicari dari sifat fungsi pembatas seperti sinus dan kosinus yang nilainya terbatas. Notasi: penulisan pertidaksamaan g(x) ≤ f(x) ≤ h(x) pada lingkungan yang ditinjau. Asumsi dan batas: pengapit elementer pada lingkungan tertusuk di sekitar titik; limit satu sisi ditangani terpisah bila perlu. Kesalahan umum: memakai pengapit yang tidak berlaku pada seluruh lingkungan yang ditinjau, dan lupa memeriksa kesamaan limit kedua pengapit sebagai syarat utama. Keterkaitan: melanjutkan Bab 2 E dan menyiapkan osilasi pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Limit x sin(1/x) dan Amplitudo Osilasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan limit fungsi berbentuk perkalian variabel dengan fungsi osilasi. Cakupan: penyusunan pengapit melalui sifat |sin u| ≤ 1, penyelesaian limit x sin(1/x) di nol dan di tak hingga, serta interpretasi amplitudo yang mengecil. Kedalaman: penyelesaian disertai grafik pendukung agar osilasi yang mengecil dapat terbaca. Notasi: penulisan |f(x)| ≤ |x| sebagai pengapit dan lambang pendekatan menuju nol. Asumsi dan batas: faktor terbatas dikali fungsi yang menuju nol; osilasi tanpa faktor pengecil dibahas pada subbab D. Kesalahan umum: menyimpulkan limit tidak ada hanya karena fungsi berosilasi, padahal amplitudonya mengecil menuju nol. Keterkaitan: melanjutkan subbab A dan menyiapkan bentuk umum pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Fungsi Terbatas Dikali Fungsi Menuju Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan prinsip fungsi terbatas dikali fungsi menuju nol secara umum. Cakupan: pernyataan prinsip, syarat keterbatasan pada lingkungan, contoh dengan fungsi terbatas selain trigonometri, dan pemeriksaan hasil. Kedalaman: prinsip dinyatakan sebagai akibat teorema apit lalu dilatih pada berbagai bentuk. Notasi: penulisan M sebagai batas keterbatasan dan penulisan hasil kali dua fungsi. Asumsi dan batas: keterbatasan lokal di sekitar titik; osilasi tak terbatas tanpa faktor pengecil dikecualikan. Kesalahan umum: memakai prinsip ini ketika faktor kedua tidak benar-benar menuju nol, dan mengabaikan syarat keterbatasan pada lingkungan yang dipakai. Keterkaitan: melanjutkan subbab B dan menyiapkan aplikasi pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Pengapit dengan Fungsi Trigonometri dan Eksponen</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun pengapit untuk fungsi campuran trigonometri dan eksponen. Cakupan: pengapit berbasis sifat sinus dan kosinus, penanganan eksponen yang menuju nol atau satu, serta kombinasi keduanya pada limit tak hingga. Kedalaman: setiap pengapit disusun dari sifat dasar lalu diverifikasi pada nilai uji. Notasi: penulisan batas nilai fungsi trigonometri dan eksponen pada rentang yang ditinjau. Asumsi dan batas: bentuk campuran elementer; limit yang memerlukan deret dirujuk ke Buku 10. Kesalahan umum: menukar batas bawah dan batas atas pengapit, dan memakai sifat periodik tanpa memperhatikan rentang x yang ditinjau. Keterkaitan: melanjutkan subbab C dan menyiapkan diskusi batas teorema pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Batas Teorema Apit dan Contoh yang tidak Terjepit</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali situasi ketika teorema apit tidak dapat dipakai. Cakupan: contoh fungsi yang tidak memiliki pengapit sepihak, osilasi tak terbatas, dan penanganan alternatif melalui pemeriksaan sisi atau bentuk aljabar. Kedalaman: contoh kontra dipakai untuk menegaskan batas keberlakuan teorema, bukan sekadar menyatakan teorema gagal. Notasi: penulisan negasi keberadaan pengapit melalui dua nilai pendekatan berbeda. Asumsi dan batas: pembahasan bersifat kualitatif; kriteria sekuensial formal ada di Buku 18. Kesalahan umum: memaksakan teorema apit pada fungsi tanpa pengapit, dan menganggap keterbatasan fungsi cukup tanpa faktor pengecil. Keterkaitan: merangkum bab dan menyiapkan penentuan parameter pada Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Limit dengan Parameter dan Konsistensi Sambungan</strong></summary>
+
+**Fokus:** Menentukan nilai parameter agar limit ada dan fungsi bertahap menjadi kontinu.
+
+**Capaian:** Pembaca mampu menyusun persamaan dari syarat kesamaan limit kiri dan kanan, menyelesaikan parameter, serta memverifikasi hasil pada fungsi aslinya.
+
+**Batas:** Terbatas pada satu sampai dua parameter dan fungsi bertahap sederhana; sistem nonlinear serta optimisasi parameter di luar cakupan.
+
+<details>
+<summary>A. Syarat Limit Ada: Kesamaan Limit Kiri dan Kanan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan syarat keberadaan limit menjadi persamaan yang memuat parameter. Cakupan: perhitungan limit kiri dan kanan yang memuat parameter, penyusunan syarat kesamaan, dan penafsiran banyaknya penyelesaian. Kedalaman: penyelesaian menekankan alasan mengapa kesamaan kedua sisi menjadi syarat mutlak. Notasi: penulisan parameter a dan b beserta penulisan limit satu sisi secara terpisah. Asumsi dan batas: fungsi bertahap dengan satu titik sambung; lebih dari dua titik sambung disajikan sebagai latihan pengayaan. Kesalahan umum: memeriksa hanya satu sisi karena sisi lain tampak sederhana, dan menyamakan nilai fungsi dengan limitnya padahal keduanya syarat berbeda. Keterkaitan: melanjutkan Bab 8 dan menyiapkan penyelesaian parameter pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Menyelesaikan Parameter pada Fungsi Bertahap</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan nilai parameter dari sistem persamaan yang timbul dari syarat limit. Cakupan: penyusunan sistem persamaan dari titik sambung, penyelesaian dengan substitusi atau eliminasi, dan penanganan kasus tak ada solusi. Kedalaman: penyelesaian memakai teknik aljabar Bab 3 Buku 1 sehingga tidak bergantung pada alat baru. Notasi: penulisan sistem persamaan linear atau kuadrat sederhana dalam parameter. Asumsi dan batas: satu sampai dua parameter dengan sistem yang dapat diselesaikan secara elementer. Kesalahan umum: menyelesaikan sistem tanpa mengembalikan nilai parameter ke fungsi semula, sehingga kesalahan tanda tidak terdeteksi. Keterkaitan: melanjutkan subbab A dan menyiapkan pemeriksaan nilai fungsi pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Konsistensi Nilai Fungsi di Titik Sambung</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan syarat agar fungsi bertahap kontinu di titik sambung. Cakupan: penambahan syarat nilai fungsi sama dengan limit, penanganan titik sambung yang dapat dihilangkan, dan pengaruh nilai yang ditetapkan pada grafik. Kedalaman: pembahasan membedakan tiga syarat kontinuitas secara eksplisit agar tidak tertukar dengan syarat limit. Notasi: penulisan f(a) beserta perbandingannya dengan limit di titik a. Asumsi dan batas: fungsi bertahap elementer; diskontinuitas tak berbatas dikecualikan untuk penentuan parameter. Kesalahan umum: menganggap kesamaan limit satu sisi otomatis menjamin kontinuitas, padahal nilai fungsi di titik sambung belum tentu sama. Keterkaitan: melanjutkan subbab B dan menyiapkan syarat nilai limit tertentu pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Parameter agar Limit Bernilai Tertentu</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan parameter agar limit memiliki nilai yang ditetapkan. Cakupan: penyusunan persamaan dari nilai limit yang diminta, pemilihan parameter paling sederhana, dan pemeriksaan hasil dengan penghitungan ulang. Kedalaman: pembahasan menekankan pemeriksaan bahwa solusi benar-benar menghasilkan nilai limit yang diminta. Notasi: penulisan L sebagai nilai limit yang ditetapkan dan penulisan syarat dalam parameter. Asumsi dan batas: satu parameter utama; kasus dua parameter dengan satu syarat dibahas sebagai pengayaan. Kesalahan umum: menemukan nilai parameter yang membuat limit ada tetapi mengabaikan nilai limit yang diminta, sehingga jawaban tidak memenuhi soal. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Hasil dan Pemeriksaan Kasus Khusus</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi solusi parameter dan memeriksa kasus khusus yang mungkin terlewat. Cakupan: pengujian ulang pada fungsi asli, penanganan nilai parameter yang membuat penyebut nol, dan pemeriksaan titik sambung lain. Kedalaman: verifikasi dilakukan dengan substitusi balik dan pengecekan numerik pada nilai uji. Notasi: penulisan substitusi parameter, tanda pendekatan, dan hasil pemeriksaan. Asumsi dan batas: fungsi elementer; kasus dengan parameter yang memunculkan bentuk tak tentu dirujuk kembali ke Bab 6. Kesalahan umum: melaporkan solusi tanpa memeriksa apakah parameter membuat fungsi tak terdefinisi, dan melewatkan kasus batas ketika parameter bernilai nol. Keterkaitan: merangkum bab dan menyiapkan strategi terpadu pada Bab 12 serta aplikasi di Buku 3.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Strategi dan diagnosis limit</strong></summary>
+
+**Fokus:** Membekali pembaca prosedur memilih metode dan memvalidasi dugaan limit.
+
+**Capaian:** Pembaca mampu memilih teknik yang efisien, mendiagnosis ketiadaan limit, dan memvalidasi hasil melalui hitungan, grafik, serta argumen pendukung.
+
+**Batas:** Merangkum Buku 2; teknik lanjutan berbasis turunan diserahkan ke Buku 5 Bab 3.
 
 <details>
 <summary>A. Mengenali Bentuk Tak Tentu tanpa Menebak Nilai Limit</summary>
@@ -798,7 +1131,6 @@
 </details>
 
 </details>
-
 </details>
 
 <details>
