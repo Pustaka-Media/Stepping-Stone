@@ -2,25 +2,26 @@
   "metadata": {
     "judul": "Checklist Status Produksi Blueprint Ebook",
     "dibuat": "2026-10-11",
+    "diperbarui": "2026-10-11",
     "repo": "pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT",
     "branch": "arena/26436915-panduan-kerja-arena-agent",
-    "commit_saat_dibuat": "309a2cb",
+    "commit_saat_diperbarui": "ff949dc",
     "acuan_status": {
       "penuh": "berkas terisi (lebih dari 5000 byte): berisi blok Buku, Bab, subbab bertoggle, dan Brief",
-      "judul": "berkas hanya memuat judul bidang (mis. '# Biologi Dasar')",
+      "judul": "berkas hanya memuat judul bidang",
       "kosong": "berkas 0 byte"
     },
     "kriteria_semua_terisi": "seluruh berkas berstatus 'penuh'",
     "kewajiban_terkait": "MEMORI_INDUK_ARENA_AGENT.md boleh dihapus setelah semua blueprint terisi",
-    "cara_perbarui": "Minta agent menjalankan ulang pemeriksa status blueprint (scan 155 berkas: byte, baris, md5, struktur Buku/Bab/subbab/Brief), lalu perbarui commit_saat_dibuat",
-    "status_saat_ini": "2 dari 155 berkas terisi (1,29 persen); 153 berkas belum dikerjakan"
+    "cara_perbarui": "Minta agent menjalankan ulang pemeriksa status blueprint (scan 155 berkas: byte, baris, md5, struktur), lalu perbarui commit_saat_diperbarui",
+    "status_saat_ini": "2 dari 155 berkas terisi (1,29 persen)"
   },
   "ringkasan": {
     "total_berkas": 155,
     "penuh": 2,
     "judul": 57,
     "kosong": 96,
-    "total_byte": 767604,
+    "total_byte": 856950,
     "persen_berkas_terisi": 1.29
   },
   "kategori": [
@@ -94,7 +95,7 @@
       "penuh": 1,
       "judul": 0,
       "kosong": 12,
-      "byte": 490233
+      "byte": 579579
     },
     {
       "nama": "PENDIDIKAN DAN PSIKOLOGI",
@@ -407,8 +408,7 @@
         "detail_0": 11,
         "detail_1": 154,
         "detail_2": 770,
-        "brief": 770,
-        "kutipan_brief": "**Brief:** "
+        "brief": 770
       }
     },
     {
@@ -1127,17 +1127,16 @@
       "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Calculus.md",
       "kategori": "MATEMATIKA",
       "nama": "Calculus",
-      "byte": 490233,
-      "baris": 6981,
+      "byte": 579579,
+      "baris": 7663,
       "status": "penuh",
-      "md5": "236ef051d0774c70791ec9c3c5da32f0",
+      "md5": "c5d86c9eaf4adb3dba4947f6ab8321e4",
       "struktur": {
-        "baris": 6981,
+        "baris": 7663,
         "detail_0": 18,
-        "detail_1": 156,
-        "detail_2": 787,
-        "brief": 787,
-        "kutipan_brief": "**Brief:** "
+        "detail_1": 170,
+        "detail_2": 857,
+        "brief": 857
       }
     },
     {
