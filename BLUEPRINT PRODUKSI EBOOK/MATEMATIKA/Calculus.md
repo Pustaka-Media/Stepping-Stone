@@ -335,7 +335,7 @@
 **Fokus:** Menyelesaikan segitiga sembarang dengan aturan sinus dan kosinus serta menerapkan trigonometri pada masalah jarak dan sudut.
 **Capaian:** Pembaca mampu menyelesaikan segitiga sembarang dengan aturan sinus dan aturan kosinus, menghitung luasnya, serta menerapkannya pada pengukuran jarak dan tinggi tak langsung.
 
-**Batas:** Berfokus pada segitiga dan hubungan sudut-sisi; identitas lanjutan, grafik, serta turunan fungsi trigonometri dirujuk ke Bab 7 dan Buku 3, sedangkan vektor dua dimensi dibahas di Buku 12.
+**Batas:** Berfokus pada segitiga dan hubungan sudut-sisi; identitas lanjutan, grafik, serta turunan fungsi trigonometri dirujuk ke Bab 7 dan Buku 3, sedangkan vektor dua dimensi dibahas di Buku 13.
 
 <details>
 <summary>A. Segitiga Siku-Siku, Perbandingan Trigonometri, dan Sudut Elevasi</summary>
@@ -368,7 +368,7 @@
 <details>
 <summary>E. Aplikasi: Jarak, Navigasi, dan Pengukuran Tak Langsung</summary>
 
-**Brief:** Tujuan: pembaca dapat menerapkan aturan sinus, aturan kosinus, dan rumus luas untuk mengukur jarak atau tinggi yang sulit dijangkau. Cakupan: penentuan jarak melalui dua pengamatan, arah dan bantalan sederhana, tinggi objek dari dua posisi, serta pemeriksaan kewajaran hasil. Kedalaman: setiap soal dimulai dengan sketsa, penetapan variabel, dan penetapan satuan sebelum perhitungan. Notasi: sudut pengamatan, jarak dasar pengamatan, dan satuan panjang yang konsisten. Asumsi dan batas: bidang datar dan pengukuran ideal; kelengkungan Bumi serta galat instrumen dirujuk ke cabang lain dan Bab 10. Kesalahan umum: mencampur satuan panjang dan sudut dalam satu perhitungan, dan memakai selisih sudut pengamatan secara terbalik sehingga jarak terhitung tidak wajar. Keterkaitan: merangkum bab dan menyiapkan vektor dua dimensi serta gerak proyektil pada Buku 3 dan Buku 12.
+**Brief:** Tujuan: pembaca dapat menerapkan aturan sinus, aturan kosinus, dan rumus luas untuk mengukur jarak atau tinggi yang sulit dijangkau. Cakupan: penentuan jarak melalui dua pengamatan, arah dan bantalan sederhana, tinggi objek dari dua posisi, serta pemeriksaan kewajaran hasil. Kedalaman: setiap soal dimulai dengan sketsa, penetapan variabel, dan penetapan satuan sebelum perhitungan. Notasi: sudut pengamatan, jarak dasar pengamatan, dan satuan panjang yang konsisten. Asumsi dan batas: bidang datar dan pengukuran ideal; kelengkungan Bumi serta galat instrumen dirujuk ke cabang lain dan Bab 10. Kesalahan umum: mencampur satuan panjang dan sudut dalam satu perhitungan, dan memakai selisih sudut pengamatan secara terbalik sehingga jarak terhitung tidak wajar. Keterkaitan: merangkum bab dan menyiapkan vektor dua dimensi serta gerak proyektil pada Buku 3 dan Buku 13.
 
 </details>
 
@@ -1285,7 +1285,7 @@
 
 **Capaian:** Pembaca mampu menyusun persamaan garis normal, menghitung sudut antar dua kurva, dan memakai syarat tegak lurus pada masalah geometri.
 
-**Batas:** Terbatas pada bidang dua dimensi dan kurva yang dapat dinyatakan eksplisit; kelengkungan dan geometri ruang ada di Buku 12.
+**Batas:** Terbatas pada bidang dua dimensi dan kurva yang dapat dinyatakan eksplisit; kelengkungan dan geometri ruang ada di Buku 13.
 
 <details>
 <summary>A. Garis Normal dan Syarat Tegak Lurus</summary>
@@ -1297,7 +1297,7 @@
 <details>
 <summary>B. Panjang Ruas Normal, Intersep, dan Evaluasi Geometris</summary>
 
-**Brief:** Tujuan: pembaca dapat menghitung panjang ruas normal serta intersepnya pada sumbu koordinat. Cakupan: penentuan titik potong normal dengan sumbu, panjang ruas antara titik singgung dan sumbu, serta pemeriksaan hasil terhadap sketsa. Kedalaman: setiap perhitungan disertai sketsa agar hasil geometris dapat diperiksa. Notasi: penulisan persamaan garis hasil dan titik potong beserta koordinatnya. Asumsi dan batas: bidang dua dimensi; panjang busur kurva dibahas di Buku 8 dan geometri ruang di Buku 12. Kesalahan umum: menukar koordinat titik potong ketika mensubstitusikan syarat sumbu, dan melaporkan panjang bernilai negatif. Keterkaitan: melanjutkan subbab A dan menjadi bekal sudut antar kurva serta aplikasi pada subbab D.
+**Brief:** Tujuan: pembaca dapat menghitung panjang ruas normal serta intersepnya pada sumbu koordinat. Cakupan: penentuan titik potong normal dengan sumbu, panjang ruas antara titik singgung dan sumbu, serta pemeriksaan hasil terhadap sketsa. Kedalaman: setiap perhitungan disertai sketsa agar hasil geometris dapat diperiksa. Notasi: penulisan persamaan garis hasil dan titik potong beserta koordinatnya. Asumsi dan batas: bidang dua dimensi; panjang busur kurva dibahas di Buku 8 dan geometri ruang di Buku 13. Kesalahan umum: menukar koordinat titik potong ketika mensubstitusikan syarat sumbu, dan melaporkan panjang bernilai negatif. Keterkaitan: melanjutkan subbab A dan menjadi bekal sudut antar kurva serta aplikasi pada subbab D.
 
 </details>
 
@@ -1958,7 +1958,7 @@
 
 **Capaian:** Pembaca mampu menyusun garis normal, menghitung garis singgung kurva konik, dan menguji ortogonalitas dua keluarga kurva.
 
-**Batas:** Mekanisme diferensiasi implisit ada di Bab 3; bab ini menerapkan diferensiasi implisit pada konstruksi geometri kurva bidang, sedangkan kelengkungan dan geometri ruang ada di Buku 12 dan optimisasi geometri di Buku 5.
+**Batas:** Mekanisme diferensiasi implisit ada di Bab 3; bab ini menerapkan diferensiasi implisit pada konstruksi geometri kurva bidang, sedangkan kelengkungan dan geometri ruang ada di Buku 13 dan optimisasi geometri di Buku 5.
 
 <details>
 <summary>A. Garis Normal pada Kurva Implisit</summary>
@@ -2755,19 +2755,19 @@
 
 **Capaian:** Pembaca mampu menentukan kecepatan dari fungsi posisi, percepatan dari kecepatan, serta menafsirkan tanda dan besar keduanya pada gerak lurus.
 
-**Batas:** Gerak lurus satu dimensi dengan fungsi posisi yang dapat didiferensiasi; kinematika bidang dan vektor ada di Buku 12 serta penerapan pada dinamika di Buku 16.
+**Batas:** Gerak lurus satu dimensi dengan fungsi posisi yang dapat didiferensiasi; kinematika bidang dan vektor ada di Buku 13 serta penerapan pada dinamika di Buku 16.
 
 <details>
 <summary>A. Posisi sebagai Fungsi Waktu dan Kecepatan sebagai Turunannya</summary>
 
-**Brief:** Tujuan: pembaca dapat menurunkan fungsi kecepatan dari fungsi posisi dan menafsirkan tandanya. Cakupan: penentuan kecepatan rata-rata dan kecepatan sesaat dari fungsi posisi, penafsiran tanda kecepatan sebagai arah gerak, dan pembacaan grafik posisi terhadap waktu. Kedalaman: hubungan kecepatan dengan kemiringan grafik posisi ditekankan agar tafsir fisisnya terbaca. Notasi: penulisan s(t) beserta turunannya s′(t) atau ds/dt dan tanda sebagai arah gerak. Asumsi dan batas: gerak lurus satu dimensi dengan fungsi posisi yang dapat didiferensiasi; kinematika bidang ada di Buku 12. Kesalahan umum: menafsirkan kecepatan negatif sebagai kelambatan, padahal negatif menyatakan arah gerak yang berlawanan. Keterkaitan: melanjutkan Buku 3 Bab 2 dan 3 serta menjadi dasar subbab berikutnya.
+**Brief:** Tujuan: pembaca dapat menurunkan fungsi kecepatan dari fungsi posisi dan menafsirkan tandanya. Cakupan: penentuan kecepatan rata-rata dan kecepatan sesaat dari fungsi posisi, penafsiran tanda kecepatan sebagai arah gerak, dan pembacaan grafik posisi terhadap waktu. Kedalaman: hubungan kecepatan dengan kemiringan grafik posisi ditekankan agar tafsir fisisnya terbaca. Notasi: penulisan s(t) beserta turunannya s′(t) atau ds/dt dan tanda sebagai arah gerak. Asumsi dan batas: gerak lurus satu dimensi dengan fungsi posisi yang dapat didiferensiasi; kinematika bidang ada di Buku 13. Kesalahan umum: menafsirkan kecepatan negatif sebagai kelambatan, padahal negatif menyatakan arah gerak yang berlawanan. Keterkaitan: melanjutkan Buku 3 Bab 2 dan 3 serta menjadi dasar subbab berikutnya.
 
 </details>
 
 <details>
 <summary>B. Percepatan, Perlambatan, dan Analisis Tanda</summary>
 
-**Brief:** Tujuan: pembaca dapat menganalisis percepatan sebagai turunan kedua posisi dan membedakan percepatan dari perlambatan. Cakupan: penentuan percepatan dari kecepatan, syarat perlambatan ketika tanda kecepatan dan percepatan berlawanan, dan penafsiran pada grafik. Kedalaman: pembedaan percepatan dan perlambatan diperjelas melalui tabel tanda agar tidak tertukar. Notasi: penulisan a(t) = s″(t) beserta syarat tanda untuk gerak dipercepat dan diperlambat. Asumsi dan batas: gerak satu dimensi; gerak dengan percepatan berubah arah dan kinematika vektor ada di Buku 12. Kesalahan umum: menyamakan percepatan negatif dengan perlambatan tanpa memeriksa tanda kecepatannya. Keterkaitan: melanjutkan subbab A dan menyiapkan masalah nilai ekstrem gerak pada subbab C.
+**Brief:** Tujuan: pembaca dapat menganalisis percepatan sebagai turunan kedua posisi dan membedakan percepatan dari perlambatan. Cakupan: penentuan percepatan dari kecepatan, syarat perlambatan ketika tanda kecepatan dan percepatan berlawanan, dan penafsiran pada grafik. Kedalaman: pembedaan percepatan dan perlambatan diperjelas melalui tabel tanda agar tidak tertukar. Notasi: penulisan a(t) = s″(t) beserta syarat tanda untuk gerak dipercepat dan diperlambat. Asumsi dan batas: gerak satu dimensi; gerak dengan percepatan berubah arah dan kinematika vektor ada di Buku 13. Kesalahan umum: menyamakan percepatan negatif dengan perlambatan tanpa memeriksa tanda kecepatannya. Keterkaitan: melanjutkan subbab A dan menyiapkan masalah nilai ekstrem gerak pada subbab C.
 
 </details>
 
@@ -2781,7 +2781,7 @@
 <details>
 <summary>D. Grafik Gerak: Membaca Sketsa Posisi, Kecepatan, dan Percepatan</summary>
 
-**Brief:** Tujuan: pembaca dapat membaca dan menyusun sketsa grafik gerak serta menghubungkannya dengan turunan. Cakupan: hubungan kemiringan grafik posisi dengan kecepatan, kemiringan grafik kecepatan dengan percepatan, penandaan interval gerak dipercepat dan diperlambat, serta penyusunan sketsa dari informasi turunan. Kedalaman: pembacaan grafik dilatih bolak-balik yaitu dari grafik ke tafsir dan dari tafsir ke sketsa. Notasi: penulisan sumbu beserta satuan dan penandaan nilai khas seperti titik balik dan kemiringan nol. Asumsi dan batas: gerak satu dimensi dengan fungsi mulus; kinematika bidang dan grafik vektor ada di Buku 12. Kesalahan umum: menafsirkan grafik posisi yang naik sebagai gerak dipercepat tanpa memeriksa kecekungannya, dan melupakan satuan pada sumbu sehingga tafsir kemiringan salah. Keterkaitan: melanjutkan subbab C dan menyiapkan latihan terpadu pada subbab E.
+**Brief:** Tujuan: pembaca dapat membaca dan menyusun sketsa grafik gerak serta menghubungkannya dengan turunan. Cakupan: hubungan kemiringan grafik posisi dengan kecepatan, kemiringan grafik kecepatan dengan percepatan, penandaan interval gerak dipercepat dan diperlambat, serta penyusunan sketsa dari informasi turunan. Kedalaman: pembacaan grafik dilatih bolak-balik yaitu dari grafik ke tafsir dan dari tafsir ke sketsa. Notasi: penulisan sumbu beserta satuan dan penandaan nilai khas seperti titik balik dan kemiringan nol. Asumsi dan batas: gerak satu dimensi dengan fungsi mulus; kinematika bidang dan grafik vektor ada di Buku 13. Kesalahan umum: menafsirkan grafik posisi yang naik sebagai gerak dipercepat tanpa memeriksa kecekungannya, dan melupakan satuan pada sumbu sehingga tafsir kemiringan salah. Keterkaitan: melanjutkan subbab C dan menyiapkan latihan terpadu pada subbab E.
 
 </details>
 
@@ -3366,14 +3366,14 @@
 <details>
 <summary>A. Perpindahan dan Jarak Tempuh melalui Integral Kecepatan</summary>
 
-**Brief:** Tujuan: pembaca dapat menghitung perpindahan dan jarak tempuh dari fungsi kecepatan melalui integral. Cakupan: perpindahan sebagai integral kecepatan, jarak tempuh sebagai integral nilai mutlak kecepatan, pemecahan interval pada titik perubahan tanda, dan pemeriksaan hasil terhadap grafik. Kedalaman: perbedaan perpindahan dan jarak tempuh diperjelas melalui contoh yang memuat perubahan arah. Notasi: penulisan perpindahan dan jarak tempuh beserta batas integrasi dan titik perubahan tanda kecepatan. Asumsi dan batas: gerak satu dimensi dengan kecepatan kontinu; kinematika bidang dan vektor ada di Buku 12. Kesalahan umum: menukar perpindahan dengan jarak tempuh sehingga hasil terlalu kecil, dan melupakan pemecahan interval ketika kecepatan berubah tanda. Keterkaitan: melanjutkan Buku 5 Bab 11 dan Bab 12 serta menjadi pola penyelesaian bab ini.
+**Brief:** Tujuan: pembaca dapat menghitung perpindahan dan jarak tempuh dari fungsi kecepatan melalui integral. Cakupan: perpindahan sebagai integral kecepatan, jarak tempuh sebagai integral nilai mutlak kecepatan, pemecahan interval pada titik perubahan tanda, dan pemeriksaan hasil terhadap grafik. Kedalaman: perbedaan perpindahan dan jarak tempuh diperjelas melalui contoh yang memuat perubahan arah. Notasi: penulisan perpindahan dan jarak tempuh beserta batas integrasi dan titik perubahan tanda kecepatan. Asumsi dan batas: gerak satu dimensi dengan kecepatan kontinu; kinematika bidang dan vektor ada di Buku 13. Kesalahan umum: menukar perpindahan dengan jarak tempuh sehingga hasil terlalu kecil, dan melupakan pemecahan interval ketika kecepatan berubah tanda. Keterkaitan: melanjutkan Buku 5 Bab 11 dan Bab 12 serta menjadi pola penyelesaian bab ini.
 
 </details>
 
 <details>
 <summary>B. Kerja sebagai Integral Gaya terhadap Perpindahan</summary>
 
-**Brief:** Tujuan: pembaca dapat menyusun integral kerja untuk gaya yang bergantung posisi. Cakupan: kerja gaya tetap dan gaya bergantung posisi, penyusunan integral gaya terhadap perpindahan, penentuan batas integrasi, dan penafsiran hasil beserta satuannya. Kedalaman: penurunan pendekatan jumlah dilakukan lebih dahulu agar bentuk integralnya beralasan. Notasi: penulisan kerja W sebagai integral gaya F(x) terhadap perpindahan beserta satuan joule. Asumsi dan batas: gaya searah perpindahan dengan arah tetap; kerja gaya membentuk sudut dan medan gaya ruang ada di Buku 12 dan buku lanjut Kalkulus Vektor. Kesalahan umum: memakai rumus gaya tetap untuk gaya yang berubah terhadap posisi, dan melaporkan kerja negatif sebagai gaya yang selalu menghambat. Keterkaitan: melanjutkan subbab A dan menyiapkan akumulasi besaran lain pada subbab C.
+**Brief:** Tujuan: pembaca dapat menyusun integral kerja untuk gaya yang bergantung posisi. Cakupan: kerja gaya tetap dan gaya bergantung posisi, penyusunan integral gaya terhadap perpindahan, penentuan batas integrasi, dan penafsiran hasil beserta satuannya. Kedalaman: penurunan pendekatan jumlah dilakukan lebih dahulu agar bentuk integralnya beralasan. Notasi: penulisan kerja W sebagai integral gaya F(x) terhadap perpindahan beserta satuan joule. Asumsi dan batas: gaya searah perpindahan dengan arah tetap; kerja gaya membentuk sudut dan medan gaya ruang ada di Buku 13. Kesalahan umum: memakai rumus gaya tetap untuk gaya yang berubah terhadap posisi, dan melaporkan kerja negatif sebagai gaya yang selalu menghambat. Keterkaitan: melanjutkan subbab A dan menyiapkan akumulasi besaran lain pada subbab C.
 
 </details>
 
@@ -8087,7 +8087,7 @@
 <details>
 <summary>D. Jembatan ke Integral Lipat dan Kalkulus Vektor</summary>
 
-**Brief:** Tujuan: pembaca dapat melihat bagaimana turunan parsial dan gradien menjadi landasan bagi integral lipat dan kalkulus vektor. Cakupan: gambaran integral lipat sebagai penjumlahan pada daerah bidang atau ruang, peran Jacobian pada penggantian koordinat, serta pengenalan integral garis dan teorema besar kalkulus vektor. Kedalaman: bersifat proyeksi yang menautkan konsep tanpa menuntut teknik baru. Notasi: penulisan istilah lanjut secara umum sebagai penanda, bukan bahan ujian. Asumsi dan batas: rincian tiap topik berada di Buku 12 dan buku-buku lanjut di luar seri ini. Kesalahan umum: menganggap teknik dua peubah berpindah langsung ke integral tanpa penyesuaian. Keterkaitan: menyiapkan pembaca menuju buku berikutnya.
+**Brief:** Tujuan: pembaca dapat melihat bagaimana turunan parsial dan gradien menjadi landasan bagi integral lipat dan kalkulus vektor. Cakupan: gambaran integral lipat sebagai penjumlahan pada daerah bidang atau ruang, peran Jacobian pada penggantian koordinat, serta pengenalan integral garis dan teorema besar kalkulus vektor. Kedalaman: bersifat proyeksi yang menautkan konsep tanpa menuntut teknik baru. Notasi: penulisan istilah lanjut secara umum sebagai penanda, bukan bahan ujian. Asumsi dan batas: rincian tiap topik berada di Buku 12, Buku 13, dan buku-buku lanjut di luar seri ini. Kesalahan umum: menganggap teknik dua peubah berpindah langsung ke integral tanpa penyesuaian. Keterkaitan: menyiapkan pembaca menuju buku berikutnya.
 
 </details>
 
@@ -8103,247 +8103,1021 @@
 </details>
 
 <details>
-<summary><strong>Buku 12: Kalkulus Vektor</strong></summary>
+<summary><strong>Buku 12: Integral Lipat Ganda & Tiga Fundamental</strong></summary>
 
-**Fokus:** Membangun geometri vektor ruang, fungsi vektor, gerak pada kurva ruang, dan gambaran awal medan vektor.
+**Fokus:** Menghitung integral lipat dua dan tiga pada berbagai daerah melalui integral berulang, penggantian koordinat, dan faktor Jacobian, lalu memakainya untuk volume, massa, dan rata-rata.
 
-**Prasyarat:** Buku 4 serta geometri analitik tiga dimensi; operasi vektor dasar dapat diperkenalkan kembali pada Bab 1.
+**Prasyarat:** Buku 6 sampai Buku 11; kuasai integral tentu, teknik integrasi, aplikasi integral Buku 8, fungsi dua dan tiga peubah, serta turunan parsial Buku 11.
+
+**Batas:** Berfokus pada integral lipat dua dan tiga beserta penerapan dasarnya; integral garis, integral permukaan, dan teorema integral dibahas di Buku 13 dan buku lanjut di luar seri ini.
 
 <details>
-<summary><strong>Bab 1: Vektor dan geometri tiga dimensi</strong></summary>
+<summary><strong>Bab 1: Peta & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan alur integral lipat dua, integral lipat tiga, dan penerapannya beserta kesiapan awalnya.
+
+**Capaian:** Pembaca mampu menyebutkan tiga lapis bahasan buku ini, memeriksa prasyarat integral satu peubah dan turunan parsial, serta menyusun urutan belajar yang sesuai.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap topik dibahas tuntas pada babnya dan integral satu peubah dianggap sudah dikuasai.
 
 <details>
-<summary>A. Komponen, Panjang, dan Arah Vektor di R³</summary>
+<summary>A. Peta Tiga Lapis: Integral Ganda, Integral Tiga, dan Penerapan</summary>
 
-**Brief:** Nyatakan vektor sebagai komponen, hitung norma √(a₁²+a₂²+a₃²), dan bedakan vektor posisi dari vektor perpindahan. Sertakan titik di ruang; latihan menentukan vektor satuan dan memeriksa panjangnya satu.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap topik pada tiga lapis, yaitu integral lipat dua, integral lipat tiga, dan penerapan besaran fisis. Cakupan: diagram alur dari jumlah Riemann menuju integral berulang, lalu penggantian koordinat, lalu volume serta massa, dengan penanda bab tiap topik. Kedalaman: peta diisi ulang pada Bab 22 sebagai sintesis. Notasi: penulisan integral lipat dan integral berulang secara berdampingan agar alurnya tampak. Asumsi dan batas: hanya integral lipat dua dan tiga; integral garis dan permukaan berada di luar cakupan. Kesalahan umum: mencampur urutan pembahasan sehingga mencoba penggantian koordinat sebelum menguasai batas daerah. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 21.
 
 </details>
 
 <details>
-<summary>B. Hasil Kali Titik, Sudut, dan Proyeksi</summary>
+<summary>B. Prasyarat: Integral Tentu dan Aplikasi Integral Buku 8</summary>
 
-**Brief:** Gunakan u·v=|u||v|cosθ untuk sudut dan ortogonalitas, serta proj_v u=((u·v)/|v|²)v untuk proyeksi saat v≠0. Kerjakan contoh gaya pada arah perpindahan; minta pembaca membedakan proyeksi skalar, proyeksi vektor, dan hasil kali titik.
-
-</details>
-
-<details>
-<summary>C. Hasil Kali Silang dan Orientasi Tangan Kanan</summary>
-
-**Brief:** Definisikan u×v sebagai vektor tegak lurus dengan besar |u||v|sinθ dan arah menurut kaidah tangan kanan; kaitkan dengan luas jajaran genjang. Hitung hasil kali basis i,j,k; latihan membalik urutan untuk melihat perubahan tanda.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali integral tentu, teknik integrasi dasar, dan tafsiran volume dari Buku 8. Cakupan: perhitungan integral tentu satu peubah, penguraian sederhana, serta tafsiran volume benda putar sebagai pembanding konsep. Kedalaman: disertakan lima soal diagnosa yang menandai bagian mana yang perlu diulang. Notasi: penulisan batas integrasi satu peubah sebagai perbandingan dengan batas dua peubah. Asumsi dan batas: alat satu peubah dianggap tersedia; bila belum, pembaca diarahkan mengulang bab terkait di Buku 6 sampai Buku 8. Kesalahan umum: mengabaikan kerumitan batas dua peubah karena terbiasa dengan batas satu peubah yang berupa bilangan. Keterkaitan: menyiapkan Bab 3 dan Bab 4.
 
 </details>
 
 <details>
-<summary>D. Persamaan Garis dan Bidang melalui Vektor Arah/Normal</summary>
+<summary>C. Prasyarat: Turunan Parsial dan Bidang Singgung Buku 11</summary>
 
-**Brief:** Tulis garis ruang r=a+tv dan bidang n·(r−a)=0, lalu hubungkan v sebagai arah garis dan n sebagai normal bidang. Sertakan titik uji; pembaca memeriksa keanggotaan dengan substitusi dan menghindari kekeliruan komponen.
-
-</details>
-
-<details>
-<summary>E. Jarak Titik ke Bidang dan Geometri Bola</summary>
-
-**Brief:** Gunakan persamaan bola |r−c|²=R² dan jarak titik p ke bidang n·(r−a)=0, yaitu |n·(p−a)|/|n|. Kerjakan contoh dengan pusat di luar asal; minta pembaca mengecek satu titik pada permukaan dan satuan panjang.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memakai turunan parsial dan tafsiran permukaan dari Buku 11 sebagai bekal integral lipat. Cakupan: penulisan permukaan z sebagai fungsi dua peubah, tafsiran volume di bawah permukaan, serta pengenalan daerah pada bidang. Kedalaman: ditampilkan satu permukaan sederhana beserta volume di bawahnya sebagai gambaran sasaran buku ini. Notasi: penulisan permukaan dan penulisan daerah tapak integrasi. Asumsi dan batas: turunan parsial dipakai secukupnya; teknik optimasi Buku 11 tidak diulang di sini. Kesalahan umum: melupakan batas daerah tapak sehingga integral gandanya tidak berdasar. Keterkaitan: menyambung Bab 2 subbab C dan Bab 19.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Fungsi vektor dan limitnya</strong></summary>
+<summary>D. Notasi Daerah, Batas, dan Penulisan Integral Berulang</summary>
 
-<details>
-<summary>A. Fungsi Vektor r(t) dan Domain Parameter</summary>
-
-**Brief:** Definisikan r(t)=⟨f(t),g(t),h(t)⟩ sebagai fungsi dari interval real ke R³ dan tampilkan komponen serta jejaknya. Gunakan heliks sederhana; latihan menyatakan domain t, titik awal/akhir, dan arah parameter.
+**Brief:** Tujuan: pembaca dapat menuliskan daerah integrasi dan batasnya dengan notasi yang konsisten sepanjang buku. Cakupan: penulisan daerah sebagai himpunan, penulisan batas bawah dan batas atas, serta penulisan integral berulang bersarang. Kedalaman: disediakan ringkasan konvensi penulisan agar pembaca dapat merujuknya kembali. Notasi: penulisan simbol integral lipat, penulisan diferensial berurutan, dan penulisan batas yang bergantung peubah lain. Asumsi dan batas: konvensi penulisan dijaga konsisten; perubahan konvensi selalu dinyatakan tegas. Kesalahan umum: menuliskan urutan diferensial yang tidak sesuai urutan batas sehingga hasilnya keliru. Keterkaitan: menopang seluruh bab dan menjadi bekal Bab 3.
 
 </details>
 
 <details>
-<summary>B. Limit Fungsi Vektor melalui Limit Komponen</summary>
+<summary>E. Alur Belajar dan Kriteria Kemandirian</summary>
 
-**Brief:** Jelaskan lim r(t)=⟨lim f,lim g,lim h⟩ bila semua limit komponen ada; gunakan norma untuk menafsirkan kedekatan di ruang. Berikan komponen dengan satu limit gagal; pembaca harus menyebut komponen penyebabnya.
-
-</details>
-
-<details>
-<summary>C. Kontinuitas Kurva Ruang pada Parameter t</summary>
-
-**Brief:** Nyatakan r kontinu di t=a jika tiap komponennya kontinu di sana dan hubungkan dengan lintasan tanpa lompatan pada titik itu. Sertakan kurva bertahap; latihan menentukan apakah nilai ruas dan limit cocok di titik sambung.
-
-</details>
-
-<details>
-<summary>D. Menafsirkan Jejak Kurva dari Komponen</summary>
-
-**Brief:** Gunakan eliminasi parameter, proyeksi ke bidang koordinat, atau tabel titik untuk mengenali apakah lintasan berupa heliks, lingkaran, atau kurva lain. Berikan satu proyeksi yang kehilangan informasi; minta pembaca menjelaskan dimensi yang tidak terlihat.
-
-</details>
-
-<details>
-<summary>E. Perubahan Parameter dan Kurva Geometris yang Sama</summary>
-
-**Brief:** Bandingkan parameterisasi yang berbeda untuk jejak sama, termasuk perubahan kecepatan penelusuran dan orientasi. Latihan mencocokkan dua r(t) melalui hubungan parameter; tekankan bahwa kesamaan himpunan titik tidak berarti geraknya sama.
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan beserta kriteria terukur kapan suatu keterampilan dianggap dikuasai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan, dan daftar periksa kemandirian. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya menyusun batas integral berulang dari gambar daerah lalu menghitungnya. Notasi: penyebutan bab dengan nama topiknya agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur bersifat anjuran; pembaca berbekal kuat dapat mempercepat bagian penggantian koordinat. Kesalahan umum: melompat ke koordinat bola sebelum menguasai penyusunan batas baku. Keterkaitan: membuka buku dan diuji kembali pada Bab 22 subbab B.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Turunan serta integral fungsi vektor</strong></summary>
+<summary><strong>Bab 2: Integral Ganda: Motivasi Volume</strong></summary>
+
+**Fokus:** Membangun gagasan integral ganda melalui penjumlahan pada daerah bidang dan tafsiran volume.
+
+**Capaian:** Pembaca mampu menjelaskan definisi integral ganda melalui jumlah Riemann, menafsirkan artinya, dan memakai sifat dasarnya.
+
+**Batas:** Dibatasi pada definisi, tafsiran, dan sifat dasar; cara menghitung yang praktis dibahas pada Bab 3 dan seterusnya.
 
 <details>
-<summary>A. Turunan Fungsi Vektor secara Komponen</summary>
+<summary>A. Gagasan Penjumlahan pada Daerah Bidang</summary>
 
-**Brief:** Definisikan r′(t)=⟨f′(t),g′(t),h′(t)⟩ saat turunan komponen ada dan kaitkan dengan limit vektor. Gunakan contoh heliks; latihan menentukan domain turunan serta vektor singgung di parameter tertentu.
+**Brief:** Tujuan: pembaca dapat menjelaskan gagasan membagi daerah bidang menjadi petak kecil lalu menjumlahkan kontribusinya. Cakupan: pembentukan petak, pemilihan titik contoh, dan penjumlahan hasil kali tinggi dengan luas petak. Kedalaman: dituntut penulisan penjumlahan untuk sedikit petak secara manual sebelum beralih ke notasi umum. Notasi: penulisan luas petak, penulisan titik contoh, dan penulisan jumlah bertingkat. Asumsi dan batas: daerah pembahasan terbatas dan terbatas ukurannya agar penjumlahan bermakna. Kesalahan umum: mengabaikan pengaruh ukuran petak terhadap ketelitian jumlah. Keterkaitan: menjadi dasar definisi subbab B dan menyambung penjumlahan Riemann Buku 6.
 
 </details>
 
 <details>
-<summary>B. Aturan Turunan Hasil Kali Titik dan Silang</summary>
+<summary>B. Definisi Integral Ganda melalui Jumlah Riemann</summary>
 
-**Brief:** Turunkan (u·v)′=u′·v+u·v′ dan (u×v)′=u′×v+u×v′ dari definisi bilinearitas. Sertakan u,v bergantung pada t; pembaca memeriksa urutan silang dan tanda dengan contoh basis.
-
-</details>
-
-<details>
-<summary>C. Integral Fungsi Vektor secara Komponen</summary>
-
-**Brief:** Definisikan ∫r(t)dt sebagai vektor antiturunan komponen demi komponen dan tambahkan vektor konstanta. Kerjakan fungsi dengan polinom/trigonometri; latihan mendiferensiasi hasil dan membedakan konstanta skalar dari konstanta vektor.
+**Brief:** Tujuan: pembaca dapat menuliskan definisi integral ganda sebagai limit jumlah Riemann atas pembagian daerah. Cakupan: perumusan limit ketika ukuran petak mengecil, syarat keterintegralan ringkas, dan contoh fungsi yang terintegralkan. Kedalaman: dijelaskan bahwa nilai limit harus sama untuk semua cara pembagian dan pemilihan titik. Notasi: penulisan limit jumlah, penulisan norma pembagian, dan penulisan lambang integral ganda. Asumsi dan batas: pembahasan bersifat operasional tanpa bukti keterintegralan penuh. Kesalahan umum: menganggap nilai jumlah sudah menjadi nilai integral sebelum limitnya diambil. Keterkaitan: menyiapkan sifat dasar subbab D.
 
 </details>
 
 <details>
-<summary>D. Teorema Dasar untuk Integral Vektor dan Perpindahan</summary>
+<summary>C. Tafsiran Volume di Bawah Permukaan</summary>
 
-**Brief:** Terapkan ∫ₐᵇr′(t)dt=r(b)−r(a) secara komponen untuk menghitung perpindahan; jelaskan syarat kontinuitas turunan yang cukup. Berikan contoh kecepatan tiga dimensi; minta pembaca tidak menafsirkan norma perpindahan sebagai jarak lintasan.
-
-</details>
-
-<details>
-<summary>E. Menentukan Fungsi Vektor dari Turunan dan Kondisi Awal</summary>
-
-**Brief:** Integralkan komponen kecepatan atau percepatan lalu gunakan r(t₀) atau v(t₀) untuk menentukan konstanta. Sertakan satu sistem dengan beberapa komponen; latihan memeriksa kondisi awal dan mendiferensiasi kembali seluruh vektor.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menafsirkan integral ganda fungsi tak negatif sebagai volume di bawah permukaan. Cakupan: contoh volume balok dan prisma sederhana, penafsiran ketika fungsi bernilai nol atau negatif, dan gambar pendukung. Kedalaman: dituntut penulisan tafsiran beserta alasan geometrisnya, bukan sekadar menyebut volume. Notasi: penulisan fungsi tinggi dan penulisan daerah tapak beserta volume yang ditinjau. Asumsi dan batas: tafsiran volume langsung berlaku untuk fungsi tak negatif; untuk fungsi bernilai campuran hasilnya berupa selisih volume. Kesalahan umum: menafsirkan hasil negatif sebagai volume yang tidak mungkin. Keterkaitan: memakai aplikasi volume Buku 8 sebagai pembanding.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Kurva ruang, kecepatan, dan percepatan</strong></summary>
+<summary>D. Sifat Dasar Integral Ganda</summary>
 
-<details>
-<summary>A. Kurva Ruang r(t) dan Proyeksi ke Bidang Koordinat</summary>
-
-**Brief:** Tampilkan r(t)=⟨x(t),y(t),z(t)⟩ serta proyeksi xy, xz, dan yz untuk memahami lintasan tiga dimensi. Gunakan heliks atau parabola ruang; minta pembaca menggabungkan proyeksi tanpa menganggap satu proyeksi menentukan kurva sepenuhnya.
+**Brief:** Tujuan: pembaca dapat memakai sifat kelinieran, penjumlahan daerah, dan pembandingan pada integral ganda. Cakupan: kelinieran terhadap penjumlahan dan konstanta, aditivitas terhadap pemecahan daerah, serta pembandingan dua fungsi. Kedalaman: setiap sifat disertai contoh singkat beserta penggunaannya pada perhitungan yang menyederhanakan. Notasi: penulisan jumlah integral dan penulisan pemecahan daerah menjadi dua bagian. Asumsi dan batas: sifat berlaku pada fungsi yang terintegralkan pada daerah yang ditinjau. Kesalahan umum: memakai aditivitas pada daerah yang saling tumpang tindih tanpa penyesuaian. Keterkaitan: menyiapkan Bab 6 tentang daerah terbagi.
 
 </details>
 
 <details>
-<summary>B. Vektor Kecepatan dan Percepatan Partikel</summary>
+<summary>E. Contoh Perhitungan Sederhana dan Pemeriksaan</summary>
 
-**Brief:** Tetapkan v=r′(t) dan a=r″(t), dengan arah v menyinggung lintasan dan a menggambarkan perubahan vektor kecepatan. Kerjakan gerak dengan komponen; latihan memisahkan perubahan besar kecepatan dari perubahan arah.
-
-</details>
-
-<details>
-<summary>C. Kelajuan dan Vektor Arah Gerak</summary>
-
-**Brief:** Hitung kelajuan |v(t)|=√(x′²+y′²+z′²) dan unit arah gerak v/|v| hanya ketika |v|≠0. Sertakan satu saat berhenti; minta pembaca memberi satuan dan tidak membagi dengan vektor nol.
-
-</details>
-
-<details>
-<summary>D. Gerak Melingkar dan Heliks dengan Kecepatan Konstan</summary>
-
-**Brief:** Analisis r(t)=⟨R cos ωt,R sin ωt,ct⟩ untuk memperoleh kecepatan, percepatan, dan kelajuan; identifikasi komponen yang menyebabkan gerak naik. Latihan memeriksa bahwa besar kelajuan konstan dan arah percepatan radial.
-
-</details>
-
-<details>
-<summary>E. Satuan dan Interpretasi Gerak dalam Tiga Dimensi</summary>
-
-**Brief:** Tetapkan satuan posisi, waktu, kecepatan, dan percepatan pada model ruang; jelaskan arti tanda komponen tanpa menyamakannya dengan kelajuan. Berikan lintasan dengan gerak mundur pada satu sumbu; pembaca menafsirkan komponen serta norma secara terpisah.
+**Brief:** Tujuan: pembaca dapat menghitung integral ganda sederhana melalui penjumlahan langsung atau tafsiran geometris. Cakupan: kasus fungsi konstan pada persegi panjang, kasus fungsi tinggi linear, dan pemeriksaan hasil melalui rumus volume baku. Kedalaman: dituntut pemeriksaan tiap hasil melalui cara kedua yang lebih sederhana. Notasi: penulisan integral, penulisan hasil, dan penulisan cara pemeriksaannya. Asumsi dan batas: contoh dibatasi pada daerah persegi panjang agar perhitungan tetap lugas. Kesalahan umum: menerima hasil tanpa pemeriksaan padahal bentuknya mudah diperiksa secara geometris. Keterkaitan: menutup bab dan menyiapkan cara praktis Bab 3.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Vektor tangen, normal, dan kelengkungan</strong></summary>
+<summary><strong>Bab 3: Integral Iterasi & Fubini</strong></summary>
+
+**Fokus:** Menghitung integral ganda melalui integral berulang dan memakai teorema Fubini.
+
+**Capaian:** Pembaca mampu menyusun integral berulang, memakai teorema Fubini pada daerah persegi panjang, dan memilih urutan yang lebih mudah.
+
+**Batas:** Dibatasi pada daerah persegi panjang dan bentuk sederhana; penyusunan batas untuk daerah umum dibahas pada Bab 4 sampai Bab 6.
 
 <details>
-<summary>A. Vektor Satuan Tangen T pada Kurva Regular</summary>
+<summary>A. Integral Berulang dan Penulisan Bersarang</summary>
 
-**Brief:** Definisikan T=r′/|r′| ketika r′≠0 dan jelaskan bahwa T menunjukkan arah lintasan tanpa menyimpan kelajuan. Hitung T pada lingkaran dan heliks; latihan memastikan norma T sama dengan satu.
+**Brief:** Tujuan: pembaca dapat menuliskan dan menghitung integral berulang dua lapis dengan urutan batas yang benar. Cakupan: penulisan integral dalam kurung, urutan pengerjaan dari dalam ke luar, dan contoh perhitungan sederhana. Kedalaman: dituntut penulisan langkah dalam secara terpisah sebelum mengerjakan langkah luar. Notasi: penulisan kurung bersarang, penulisan batas dalam, dan penulisan batas luar. Asumsi dan batas: batas luar berupa bilangan, sedangkan batas dalam boleh bergantung peubah luar. Kesalahan umum: mengerjakan integral luar lebih dahulu sehingga batasnya tidak konsisten. Keterkaitan: menjadi keterampilan inti Bab 4 sampai Bab 6.
 
 </details>
 
 <details>
-<summary>B. Vektor Normal Utama dari Perubahan T</summary>
+<summary>B. Teorema Fubini untuk Daerah Persegi Panjang</summary>
 
-**Brief:** Saat T terdiferensialkan dan T′≠0, definisikan N=T′/|T′| sebagai arah perubahan tangen. Gunakan lingkaran untuk menunjukkan N mengarah ke pusat kelengkungan; sebutkan titik ketika definisi gagal.
-
-</details>
-
-<details>
-<summary>C. Kelengkungan dan Radius Kelengkungan</summary>
-
-**Brief:** Nyatakan κ=|dT/ds|=|T′(t)|/|r′(t)| untuk kurva regular (r′≠0), serta κ=|r′×r″|/|r′|³ bila turunan kedua ada. Uji pada garis lurus dan lingkaran berjari-jari R agar κ=0 dan 1/R.
+**Brief:** Tujuan: pembaca dapat menyatakan teorema Fubini dan memakainya untuk menukar urutan integrasi pada daerah persegi panjang. Cakupan: pernyataan teorema beserta syarat ringkasnya, contoh pertukaran urutan, dan pemeriksaan hasil yang sama melalui dua cara. Kedalaman: ditampilkan satu contoh yang jauh lebih mudah dihitung setelah urutannya ditukar. Notasi: penulisan dua urutan integral berulang atas daerah yang sama. Asumsi dan batas: teorema berlaku pada fungsi yang terintegralkan; pembahasan syarat disajikan dalam bentuk ringkas. Kesalahan umum: menukar urutan tanpa mengubah batas dalamnya. Keterkaitan: menyiapkan Bab 4 dan Bab 5.
 
 </details>
 
 <details>
-<summary>D. Komponen Tangensial dan Normal Percepatan</summary>
+<summary>C. Urutan Integrasi Bebas pada Daerah Persegi Panjang</summary>
 
-**Brief:** Untuk kelajuan v=ds/dt, uraikan a=(dv/dt)T+v²κN ketika T,N terdefinisi; komponen tangensial mengubah laju, komponen normal mengubah arah. Gunakan gerak melingkar; latihan memeriksa besar tiap komponen dan satuannya.
-
-</details>
-
-<details>
-<summary>E. Membandingkan Kelengkungan Garis, Lingkaran, dan Heliks</summary>
-
-**Brief:** Hitung atau tafsirkan κ untuk garis, lingkaran, dan heliks agar pembaca memahami kelengkungan sebagai perubahan arah per panjang busur. Sertakan grafik/diagram; minta pembaca membedakan kelengkungan dari percepatan total dan dari laju.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memilih urutan integrasi yang paling hemat pada daerah persegi panjang. Cakupan: perbandingan dua urutan pada integran yang lebih mudah terhadap salah satu peubah, dan aturan pemilihan cepat. Kedalaman: dituntut penulisan alasan pemilihan urutan, bukan sekadar memilih yang tampak ringkas. Notasi: penulisan integran yang dipandang sebagai fungsi peubah dalam. Asumsi dan batas: kebebasan urutan bergantung pada syarat Fubini, bukan berlaku umum untuk semua soal. Kesalahan umum: memilih urutan karena terbiasa tanpa memeriksa bentuk integran. Keterkaitan: menopang strategi Bab 20 subbab A.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Medan vektor dan garis arus sebagai pengantar</strong></summary>
+<summary>D. Latihan Menghitung Integral Berulang</summary>
 
-<details>
-<summary>A. Medan Vektor sebagai Pemetaan dari Titik ke Vektor</summary>
-
-**Brief:** Definisikan F(x,y,z)=⟨P,Q,R⟩ pada suatu domain dan bedakan dari fungsi vektor yang bergantung pada satu parameter. Gunakan medan kecepatan angin sederhana; latihan membaca nilai, domain, dan arah di titik tertentu.
+**Brief:** Tujuan: pembaca dapat menghitung ragam integral berulang dengan tingkat kerumitan bertahap. Cakupan: variasi integran polinom, eksponen, dan trigonometri sederhana beserta pemeriksaan hasilnya. Kedalaman: dituntut penyelesaian beberapa soal dengan urutan yang sengaja berbeda-beda agar keluwesan terbentuk. Notasi: penulisan hasil langkah dalam dan penulisan hasil akhir beserta satuannya bila konteksnya terapan. Asumsi dan batas: integran dibatasi pada bentuk yang antiturunannya tersedia dari Buku 7. Kesalahan umum: salah menurunkan atau mengintegralkan suku campuran kedua peubah. Keterkaitan: menyiapkan perhitungan pada bab-bab aplikasi.
 
 </details>
 
 <details>
-<summary>B. Garis Arus sebagai Kurva yang Menyinggung Medan</summary>
+<summary>E. Kapan Fubini Boleh Dipakai: Syarat Ringkas</summary>
 
-**Brief:** Jelaskan bahwa garis arus memenuhi r′(t) sejajar atau sama dengan F(r(t)) sesuai parameterisasi, sehingga arah kurva mengikuti panah medan. Gambar medan radial; minta pembaca menguji apakah kurva calon benar-benar menyinggung arah lokal.
+**Brief:** Tujuan: pembaca dapat menjelaskan syarat ringkas yang menjamin pertukaran urutan integrasi sah. Cakupan: syarat keterintegralkan dan kekontinuan yang cukup, contoh aman, dan contoh yang menuntut kehati-hatian. Kedalaman: disajikan sebagai aturan pakai praktis dengan pembahasan ketat ditunda ke buku lanjut. Notasi: penulisan syarat dan penulisan kesimpulan pertukaran yang diizinkan. Asumsi dan batas: untuk fungsi yang muncul di buku ini, syarat ringkas hampir selalu terpenuhi; kesadaran syarat tetap ditanamkan. Kesalahan umum: menganggap pertukaran urutan selalu bebas tanpa syarat apapun. Keterkaitan: menutup bab dan menyambung Bab 5.
+
+</details>
 
 </details>
 
 <details>
-<summary>C. Membaca Medan Konstan, Radial, dan Berputar</summary>
+<summary><strong>Bab 4: Daerah Tipe I & II</strong></summary>
 
-**Brief:** Bandingkan F konstan, F=⟨x,y⟩, dan F=⟨−y,x⟩ melalui arah serta panjang panah; tafsirkan pola sebagai translasi, sumber/keluar, dan rotasi secara kualitatif. Jangan gunakan teorema divergensi/curl yang belum dibahas.
+**Fokus:** Menyusun batas integral berulang untuk daerah tipe I dan tipe II beserta variasi gabungannya.
+
+**Capaian:** Pembaca mampu mengidentifikasi tipe daerah, menyusun batas yang benar, dan memeriksa penyusunannya melalui gambar.
+
+**Batas:** Dibatasi pada daerah yang dapat dijelaskan dengan dua fungsi batas; daerah yang perlu dipecah dibahas di Bab 6.
+
+<details>
+<summary>A. Daerah Tipe I: Batas Atas dan Bawah Fungsi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun integral berulang pada daerah tipe I dengan batas bawah dan atas berupa fungsi x. Cakupan: definisi daerah tipe I, penetapan batas dalam terhadap y, dan penetapan batas luar berupa selang x. Kedalaman: dituntut penulisan daerah sebagai pertidaksamaan sebelum menulis batas integralnya. Notasi: penulisan batas bawah dan batas atas sebagai fungsi, serta penulisan selang luar. Asumsi dan batas: kurva batas dianggap mulus dan tidak saling memotong di dalam selang. Kesalahan umum: menukar peran batas bawah dan batas atas sehingga tandanya terbalik. Keterkaitan: menjadi pola utama penyusunan batas sepanjang buku.
 
 </details>
 
 <details>
-<summary>D. Skala Panah dan Kerapatan Visual Medan</summary>
+<summary>B. Daerah Tipe II: Batas Kiri dan Kanan Fungsi</summary>
 
-**Brief:** Ajarkan bahwa arah panah menyatakan arah medan dan panjangnya menyatakan besar medan hanya jika skala gambar konsisten. Berikan dua plot dengan skala berbeda; latihan meminta pembaca tidak menyimpulkan magnitudo dari kerapatan garis arus saja.
+**Brief:** Tujuan: pembaca dapat menyusun integral berulang pada daerah tipe II dengan batas kiri dan kanan berupa fungsi y. Cakupan: definisi daerah tipe II, penetapan batas dalam terhadap x, dan penetapan batas luar berupa selang y. Kedalaman: ditampilkan satu daerah yang sama sebagai tipe I dan tipe II agar hubungan keduanya terlihat. Notasi: penulisan batas kiri dan kanan sebagai fungsi, serta penulisan selang luar terhadap y. Asumsi dan batas: tipe II dipakai ketika penyusunan terhadap y lebih sederhana atau daerahnya memaksa. Kesalahan umum: menyalin pola tipe I tanpa mengganti peubah batasnya. Keterkaitan: melengkapi subbab A dan menyiapkan pembalikan urutan Bab 5.
 
 </details>
 
 <details>
-<summary>E. Membedakan Medan, Lintasan Partikel, dan Grafik Permukaan</summary>
+<summary>C. Menyusun Integral Berulang untuk Kedua Tipe</summary>
 
-**Brief:** Gunakan contoh aliran untuk membedakan F(x) yang terdefinisi pada ruang, r(t) yang menelusuri partikel, dan permukaan yang menggambarkan skalar. Minta pembaca menyebut domain serta jenis keluaran tiap objek sebelum menafsirkan gambar.
+**Brief:** Tujuan: pembaca dapat menyusun integral berulang dua versi dari satu daerah yang sama. Cakupan: penyusunan versi tipe I dan tipe II, pemeriksaan kesetaraan batasnya, dan contoh perhitungan singkat pada keduanya. Kedalaman: dituntut penulisan kedua versi secara lengkap sebelum memilih yang lebih mudah. Notasi: penulisan dua bentuk batas bersanding agar perbedaannya jelas. Asumsi dan batas: kedua versi hanya sah bila daerahnya dapat dijelaskan sebagai kedua tipe. Kesalahan umum: memaksakan salah satu tipe pada daerah yang sebenarnya memerlukan tipe lain. Keterkaitan: menjadi inti latihan bab ini dan bekal Bab 5.
+
+</details>
+
+<details>
+<summary>D. Menentukan Tipe Daerah dari Gambar dan Pertidaksamaan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tipe daerah dari gambar sketsa maupun dari pertidaksamaan yang diberikan. Cakupan: langkah pembacaan arah batas, penandaan peubah bebas batas, dan pemeriksaan contoh daerah yang tersamar. Kedalaman: dituntut penggambaran sketsa bagi setiap daerah sebelum penetapan tipenya. Notasi: penulisan arah batas dan penulisan peubah bebas yang muncul pada batas. Asumsi dan batas: pengenalan tipe bersifat alat bantu; hasil akhir tetap harus sah secara aljabar. Kesalahan umum: menetapkan tipe hanya dari bentuk persamaan batas tanpa menggambar daerahnya. Keterkaitan: menyiapkan Bab 6 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Gabungan dan Pemeriksaan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral pada daerah tipe I dan tipe II beserta pemeriksaan mandiri. Cakupan: contoh daerah segitiga, daerah di antara dua kurva, dan pemeriksaan hasil melalui penaksiran luas atau simetri. Kedalaman: dituntut pemeriksaan tanda dan besaran hasil pada setiap contoh. Notasi: penulisan hasil akhir beserta penulisan pemeriksaan yang dilakukan. Asumsi dan batas: fungsi dan batas dipilih agar perhitungan tetap terjangkau secara manual. Kesalahan umum: melaporkan hasil tanpa memeriksa apakah besarnya wajar terhadap daerahnya. Keterkaitan: menutup bab dan menyambung ke pembalikan urutan.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Membalik Urutan Integrasi</strong></summary>
+
+**Fokus:** Menukar urutan integrasi melalui penggambaran ulang daerah dan penyesuaian batas.
+
+**Capaian:** Pembaca mampu membalik urutan integrasi dengan benar, menyusun batas baru, dan memeriksa kesetaraan hasilnya.
+
+**Batas:** Dibatasi pada daerah yang masih dijelaskan oleh dua batas fungsi; daerah berpecah dibahas pada Bab 6.
+
+<details>
+<summary>A. Mengapa Urutan Kadang Perlu Dibalik</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tanda-tanda bahwa urutan integrasi perlu ditukar agar perhitungan menjadi mungkin atau lebih sederhana. Cakupan: contoh integran yang antiturunannya sulit pada urutan awal namun mudah setelah pembalikan, dan aturan pengenalan cepat. Kedalaman: ditunjukkan satu contoh lengkap yang praktis tidak dikerjakan sebelum pembalikan. Notasi: penulisan integran pada urutan awal dan bentuknya setelah pertukaran. Asumsi dan batas: pembalikan hanya mengubah cara hitung, bukan nilai integralnya. Kesalahan umum: membalik urutan hanya karena kebiasaan tanpa memeriksa manfaatnya. Keterkaitan: menyambung sifat Fubini Bab 3 dan menjadi motif bab ini.
+
+</details>
+
+<details>
+<summary>B. Menggambar Ulang Daerah dan Batas Barunya</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar ulang daerah dan menurunkan batas baru setelah urutan ditukar. Cakupan: penentuan titik potong kurva batas, penulisan daerah dalam tipe baru, dan penyusunan batas sesuai tipe tersebut. Kedalaman: dituntut penulisan pertidaksamaan daerah baru sebelum menulis integralnya. Notasi: penulisan batas lama, penulisan titik potong, dan penulisan batas baru setelah penukaran. Asumsi dan batas: titik potong harus benar dihitung karena menentukan selang luar yang baru. Kesalahan umum: menukar batas lama secara mekanis tanpa menggambar ulang daerahnya. Keterkaitan: memakai Bab 4 subbab A sampai D secara utuh.
+
+</details>
+
+<details>
+<summary>C. Latihan Membalik Urutan pada Berbagai Daerah</summary>
+
+**Brief:** Tujuan: pembaca dapat membalik urutan pada bermacam bentuk daerah dengan lancar. Cakupan: variasi daerah segitiga, trapesium, dan daerah di antara dua parabola beserta penyusunan batas barunya. Kedalaman: dituntut pengerjaan beberapa soal dengan pemeriksaan gambar pada setiap langkah. Notasi: penulisan integral awal dan integral hasil pembalikan secara berdampingan. Asumsi dan batas: soal dipilih yang batas barunya masih berupa dua fungsi sederhana. Kesalahan umum: kehilangan satu bagian daerah ketika gambar ulangnya tidak teliti. Keterkaitan: menyiapkan Bab 6 dan Bab 20 subbab B.
+
+</details>
+
+<details>
+<summary>D. Pemeriksaan Hasil setelah Pembalikan</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa bahwa hasil pembalikan benar sebelum menghitung lebih jauh. Cakupan: pemeriksaan kesetaraan daerah, pemeriksaan titik uji pada batas baru, dan pemeriksaan kewajaran arah batasnya. Kedalaman: ditampilkan satu kasus ketika kekeliruan tertangkap lewat titik uji pada batas. Notasi: penulisan titik uji, penulisan batas yang diuji, dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan ini bersifat penyaring cepat, bukan pengganti ketelitian penurunan. Kesalahan umum: langsung menghitung integral panjang padahal batasnya masih keliru. Keterkaitan: menopang subbab C dan merekam jebakan untuk Bab 21 subbab A.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum pada Pembalikan Urutan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kesalahan yang paling sering muncul saat membalik urutan integrasi. Cakupan: batas luar yang tetap memuat peubah, titik potong yang diabaikan, dan bagian daerah yang hilang atau berlebih. Kedalaman: setiap kesalahan disertai gejala yang mudah dikenali beserta penangkalnya. Notasi: penulisan bentuk batas yang salah dan penulisan bentuk yang seharusnya. Asumsi dan batas: daftar ini bersifat praktis; kasus rumit tetap menuntut gambar yang teliti. Kesalahan umum: memandang remeh penggambaran daerah karena merasa aljabarnya sudah cukup. Keterkaitan: menutup bab dan menyambung ke Bab 6.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Daerah Umum & Ketidakteraturan</strong></summary>
+
+**Fokus:** Menangani daerah yang perlu dipecah, berlubang, atau tidak terbatas melalui penjumlahan dan pemecahan.
+
+**Capaian:** Pembaca mampu memecah daerah menjadi bagian yang teratur, menjumlahkan integralnya, dan mengenali kapan pemecahan diperlukan.
+
+**Batas:** Dibatasi pada pemecahan sederhana dan pengantar daerah tak terbatas; teori ukuran dan keterintegralan lanjut berada di luar cakupan.
+
+<details>
+<summary>A. Daerah yang Perlu Dipecah Menjadi Bagian Tipe I atau II</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali daerah yang harus dipecah sebelum integralnya disusun. Cakupan: ciri daerah berbatas berganti aturan, contoh daerah dengan batas atas berganti kurva, dan penyusunan integral sebagai jumlah bagian. Kedalaman: dituntut penulisan batas tiap bagian beserta alasan pemecahannya. Notasi: penulisan daerah sebagai gabungan bagian dan penulisan jumlah integralnya. Asumsi dan batas: bagian-bagian pemecahan dianggap hanya bersinggungan pada batas, tidak bertumpang tindih. Kesalahan umum: memaksakan satu pasang batas pada daerah yang batasnya berganti aturan. Keterkaitan: memakai aditivitas Bab 2 subbab D.
+
+</details>
+
+<details>
+<summary>B. Daerah dengan Lubang dan Batas Melengkung</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani daerah berlubang melalui pengurangan integral daerah luar oleh daerah dalam. Cakupan: contoh cincin dan daerah berlubang sederhana, penyusunan integral pengurang, dan pemeriksaan hasil. Kedalaman: dituntut penulisan daerah luar, daerah lubang, dan selisih kedua integralnya secara lengkap. Notasi: penulisan selisih dua integral atas dua daerah yang bersarang. Asumsi dan batas: lubang dianggap seluruhnya berada di dalam daerah luar. Kesalahan umum: menjumlahkan integral lubang alih-alih menguranginya. Keterkaitan: menyiapkan perhitungan massa berlubang pada Bab 10 dan Bab 11.
+
+</details>
+
+<details>
+<summary>C. Penjumlahan Integral pada Daerah Terbagi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjumlahkan integral atas beberapa bagian dengan pengelolaan batas yang rapi. Cakupan: contoh daerah terbagi oleh garis lurus, pengelolaan batas tiap bagian, dan penjumlahan hasil akhirnya. Kedalaman: dituntut penulisan tiap bagian secara terpisah agar kekeliruan mudah ditelusuri. Notasi: penulisan penjumlahan integral dan penulisan batas tiap suku. Asumsi dan batas: pemecahan dipilih yang meminimalkan jumlah bagian agar perhitungan hemat. Kesalahan umum: menuliskan penjumlahan tanpa memastikan bagian-bagiannya menutup seluruh daerah. Keterkaitan: menyambung subbab A dan B.
+
+</details>
+
+<details>
+<summary>D. Pengantar Daerah Tak Terbatas</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali daerah tak terbatas dan menyusun integral tak wajar gandanya secara sederhana. Cakupan: contoh daerah memanjang tak terbatas, penulisan limit batas, dan pemeriksaan kekonvergenan hasilnya. Kedalaman: ditampilkan satu contoh yang konvergen dan satu yang divergen sebagai pembanding. Notasi: penulisan batas dengan parameter lalu penulisan limit parameternya. Asumsi dan batas: pembahasan bersifat pengantar; sifat lanjut integral tak wajar ganda berada di luar cakupan. Kesalahan umum: memperlakukan daerah tak terbatas seperti daerah biasa tanpa limit. Keterkaitan: menyambung integral tak wajar Buku 8 Bab 2 sampai Bab 5.
+
+</details>
+
+<details>
+<summary>E. Strategi Memilih Pemecahan Daerah</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih cara pemecahan daerah yang paling hemat dan mudah diperiksa. Cakupan: pertanyaan pemilah berupa pergantian aturan batas, keberadaan lubang, dan kemungkinan penggantian koordinat. Kedalaman: ditampilkan dua cara penanganan atas satu daerah dengan perbandingan panjang pekerjaan. Notasi: penulisan cara pemecahan beserta penulisan daerah tiap bagiannya. Asumsi dan batas: pemecahan bukan satu-satunya jalan; penggantian koordinat pada Bab 7 menjadi alternatif. Kesalahan umum: memecah daerah secara berlebihan padahal satu penggantian koordinat lebih sederhana. Keterkaitan: menutup bab dan menyambung ke koordinat polar.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Koordinat Polar: Integral Ganda</strong></summary>
+
+**Fokus:** Menghitung integral ganda melalui koordinat polar beserta elemen luasnya.
+
+**Capaian:** Pembaca mampu mengonversi daerah dan integran ke koordinat polar, menyusun batas polar, dan memakai elemen luas yang benar.
+
+**Batas:** Dibatasi pada daerah yang batasnya alami dalam koordinat polar seperti lingkaran, sektor, dan kardioid sederhana.
+
+<details>
+<summary>A. Koordinat Polar: Peninjauan Ulang dan Konversi</summary>
+
+**Brief:** Tujuan: pembaca dapat mengonversi titik dan persamaan antara koordinat kartesius dan polar dengan lancar. Cakupan: hubungan jejari dan sudut dengan koordinat kartesius, contoh konversi dua arah, dan pengenalan kurva polar baku seperti lingkaran dan kardioid. Kedalaman: dituntut penulisan konversi lengkap pada setiap contoh, bukan hanya hasil akhirnya. Notasi: penulisan pasangan polar, penulisan persamaan konversi, dan penulisan daerah sudut yang sah. Asumsi dan batas: sudut ditulis dalam radian dan daerah sudut biasanya dipilih satu putaran penuh atau bagiannya. Kesalahan umum: menuliskan sudut dalam derajat sehingga batasnya bertabrakan dengan rumus lain. Keterkaitan: menyambung geometri polar sebagai bekal bab ini.
+
+</details>
+
+<details>
+<summary>B. Elemen Luas dalam Koordinat Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa elemen luas polar memuat faktor jejari dan memakainya dengan benar. Cakupan: penurunan elemen luas melalui petak melengkung, perbandingan dengan elemen luas kartesius, dan contoh perhitungan luas sederhana. Kedalaman: dituntut penulisan alasan faktor jejari, bukan sekadar menghafal bentuknya. Notasi: penulisan elemen luas polar beserta penulisan elemen luas kartesius sebagai pembanding. Asumsi dan batas: pendekatan elemen ini sah untuk petak yang cukup kecil. Kesalahan umum: melupakan faktor jejari sehingga hasilnya berskala keliru. Keterkaitan: menyiapkan Jacobian Bab 8 dan Bab 9.
+
+</details>
+
+<details>
+<summary>C. Integral Ganda pada Daerah Lingkaran dan Sektornya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral ganda pada cakram, cincin, dan sektor lingkaran. Cakupan: penyusunan batas jejari dan sudut, contoh integran yang menjadi sederhana dalam polar, dan pemeriksaan hasil melalui rumus luas. Kedalaman: dituntut penulisan batas polar secara lengkap sebelum berhitung. Notasi: penulisan batas jejari, batas sudut, dan integran hasil konversi. Asumsi dan batas: pusat daerah berimpit dengan pusat koordinat; pusat yang bergeser ditangani dengan substitusi sederhana. Kesalahan umum: memakai batas sudut yang tidak menutup seluruh daerah yang dimaksud. Keterkaitan: menjadi pola utama bab ini dan bekal Bab 14 serta Bab 15.
+
+</details>
+
+<details>
+<summary>D. Menyusun Batas Polar dari Daerah dan Sebaliknya</summary>
+
+**Brief:** Tujuan: pembaca dapat berpindah antara deskripsi daerah kartesius dan deskripsi polarnya. Cakupan: pembacaan daerah dari gambar, penentuan selang sudut, dan penentuan batas jejari sebagai fungsi sudut. Kedalaman: ditampilkan satu daerah yang dijelaskan cara kartesiusnya rumit namun cara polarnya ringkas. Notasi: penulisan deskripsi daerah dalam kedua sistem beserta penulisan pemeriksaannya. Asumsi dan batas: pemilihan sistem bergantung bentuk daerah maupun integran, bukan kebiasaan. Kesalahan umum: memilih polar untuk daerah yang batasnya justru lebih rumit dalam polar. Keterkaitan: menyiapkan keputusan Bab 16 dan Bab 20 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Terapan dan Pemeriksaan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai koordinat polar pada perhitungan luas, volume, dan massa sederhana. Cakupan: contoh volume di bawah permukaan di atas cakram, massa lempengan berbentuk cincin, dan pemeriksaan hasil dengan rumus baku. Kedalaman: dituntut pemeriksaan pada setiap contoh melalui penaksiran geometris atau simetri. Notasi: penulisan satuan hasil dan penulisan pemeriksaan yang dilakukan. Asumsi dan batas: bentuk contoh dijaga agar perhitungan manual tetap wajar. Kesalahan umum: melaporkan hasil tanpa memeriksa kewajarannya terhadap ukuran daerah. Keterkaitan: menutup bab dan menyambung ke Jacobian.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Jacobian: Konsep</strong></summary>
+
+**Fokus:** Memahami Jacobian sebagai faktor skala lokal transformasi koordinat.
+
+**Capaian:** Pembaca mampu menjelaskan gagasan transformasi, menghitung Jacobian sederhana, dan menafsirkannya sebagai faktor peregangan luas.
+
+**Batas:** Dibatasi pada transformasi dua peubah yang sederhana; penggunaan umumnya pada integral tiga dibahas di Bab 9 dan Bab 12.
+
+<details>
+<summary>A. Gagasan Transformasi Koordinat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan apa yang dimaksud transformasi koordinat dan mengapa hal itu diperlukan. Cakupan: contoh pemetaan satu daerah ke daerah lain, istilah domain asal dan domain hasil, serta alasan transformasi mempermudah perhitungan. Kedalaman: ditampilkan satu daerah yang rumit dalam koordinat asal namun menjadi persegi panjang setelah transformasi. Notasi: penulisan pasangan peubah baru sebagai fungsi peubah lama dan sebaliknya. Asumsi dan batas: transformasi yang dibahas bersifat satu-satu di dalam daerah tinjauan. Kesalahan umum: memakai transformasi yang tidak satu-satu lalu mengklaim kesetaraan daerah. Keterkaitan: membuka bab dan menyambung koordinat polar Bab 7.
+
+</details>
+
+<details>
+<summary>B. Faktor Skala Lokal dan Determinan Jacobi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa faktor skala lokal berupa determinan dari turunan parsial. Cakupan: gagasan pemanjangan dua arah sumbu, perhitungan determinan dua kali dua, dan tafsiran nilainya. Kedalaman: dituntut penulisan determinan secara lengkap beserta penafsiran tandanya. Notasi: penulisan matriks turunan parsial dan penulisan nilai mutlak determinannya. Asumsi dan batas: nilai mutlak dipakai karena luas selalu positif meski determinannya negatif. Kesalahan umum: melupakan nilai mutlak sehingga luas yang dihitung menjadi negatif. Keterkaitan: menyiapkan rumus penggantian variabel subbab D dan Bab 9.
+
+</details>
+
+<details>
+<summary>C. Elemen Luas Setelah Transformasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan elemen luas baru setelah transformasi melalui Jacobian. Cakupan: penggantian elemen luas, contoh transformasi skala, dan pemeriksaan hasil terhadap elemen luas polar. Kedalaman: dituntut pemeriksaan bahwa elemen luas polar dapat diperoleh kembali sebagai kasus khusus. Notasi: penulisan elemen luas lama, elemen luas baru, dan penulisan faktor Jacobiannya. Asumsi dan batas: elemen luas baru berlaku untuk transformasi yang mulus dan satu-satu. Kesalahan umum: menuliskan elemen luas tanpa faktor tanpa memeriksa dimensinya. Keterkaitan: menyatukan Bab 7 dengan bab ini.
+
+</details>
+
+<details>
+<summary>D. Contoh: Transformasi Linear Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Jacobian transformasi linear dan memakainya pada integral ganda. Cakupan: contoh transformasi penskalaan, pergeseran, dan rotasi beserta nilai Jacobiannya. Kedalaman: dituntut pemeriksaan bahwa rotasi tidak mengubah luas sedangkan penskalaan mengubahnya sesuai faktor. Notasi: penulisan matriks transformasi dan penulisan hasil determinannya. Asumsi dan batas: transformasi linear menjadi contoh paling bersih sebelum masuk ke bentuk umum. Kesalahan umum: menganggap pergeseran mengubah luas padahal Jacobiannya bernilai satu. Keterkaitan: menyiapkan latihan Bab 9 subbab C dan D.
+
+</details>
+
+<details>
+<summary>E. Membaca Jacobian sebagai Faktor Peregangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan besar dan tanda Jacobian secara geometris pada titik tertentu. Cakupan: contoh titik dengan peregangan kuat dan lemah, titik dengan Jacobian nol beserta artinya, dan tafsiran orientasi. Kedalaman: dituntut penjelasan bahwa Jacobian nol menandakan penyusutan lokal yang membuat transformasi tidak satu-satu. Notasi: penulisan nilai Jacobian di titik tertentu beserta penulisan tafsirannya. Asumsi dan batas: tafsiran ini bersifat lokal di sekitar titik tinjauan. Kesalahan umum: mengabaikan titik dengan Jacobian nol sehingga penggantian variabelnya tidak sah. Keterkaitan: menutup bab dan menyambung ke transformasi umum.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Jacobian: Transformasi Umum</strong></summary>
+
+**Fokus:** Menghitung Jacobian transformasi umum dan memakainya untuk mengubah integral ganda.
+
+**Capaian:** Pembaca mampu menghitung Jacobian berbagai transformasi, memilih transformasi yang menguntungkan, dan memeriksa kesahihan hasilnya.
+
+**Batas:** Dibatasi pada transformasi dua peubah yang mulus dan satu-satu; pembahasan penggantian untuk integral tiga muncul pada Bab 12 sampai Bab 15.
+
+<details>
+<summary>A. Menghitung Jacobian untuk Transformasi Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Jacobian transformasi nonlinear sederhana dengan tertib. Cakupan: langkah penyusunan matriks turunan parsial, perhitungan determinan, dan penyederhanaan hasilnya. Kedalaman: dituntut penulisan langkah lengkap agar pemeriksaan mudah dilakukan. Notasi: penulisan turunan parsial tiap komponen dan penulisan determinan hasilnya. Asumsi dan batas: transformasi dianggap mulus dan turunan parsialnya tersedia pada daerah tinjauan. Kesalahan umum: salah menurunkan komponen silang sehingga determinannya keliru. Keterkaitan: memperluas Bab 8 subbab B.
+
+</details>
+
+<details>
+<summary>B. Rumus Penggantian Variabel pada Integral Ganda</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan rumus penggantian variabel beserta syarat penggunaannya. Cakupan: penulisan rumus lengkap, penentuan batas baru, dan contoh penerapan pada satu transformasi. Kedalaman: dituntut penulisan ketiga bagian, yaitu integran baru, batas baru, dan faktor Jacobian. Notasi: penulisan integral baru dan penulisan faktor nilai mutlak Jacobian. Asumsi dan batas: rumus menuntut korespondensi satu-satu antara daerah lama dan baru. Kesalahan umum: mengubah integran dan batas namun lupa faktor Jacobian. Keterkaitan: menjadi inti bab dan bekal Bab 14 serta Bab 15.
+
+</details>
+
+<details>
+<summary>C. Pemilihan Transformasi yang Menguntungkan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih transformasi yang menyederhanakan daerah atau integrannya. Cakupan: pengenalan pola batas elips, daerah jajar genjang, dan bentuk kuadrat sederhana beserta transformasi yang cocok. Kedalaman: ditampilkan perbandingan perhitungan dengan dan tanpa transformasi pada satu contoh. Notasi: penulisan transformasi yang dipilih beserta penulisan alasan pemilihannya. Asumsi dan batas: pilihan transformasi memengaruhi panjang pekerjaan, sedangkan nilainya tetap sama jika sah. Kesalahan umum: memilih transformasi yang mempermudah batas namun mempersulit integrannya tanpa alasan. Keterkaitan: menyiapkan latihan terpadu subbab D dan E.
+
+</details>
+
+<details>
+<summary>D. Contoh: Elips, Rotasi, dan Skala Bertingkat</summary>
+
+**Brief:** Tujuan: pembaca dapat mengerjakan contoh transformasi yang paling sering muncul beserta Jacobiannya. Cakupan: contoh daerah elips melalui skala, contoh rotasi, dan contoh gabungan skala serta pergeseran. Kedalaman: dituntut pemeriksaan hasil melalui penaksiran luas daerah sebelum dan sesudah transformasi. Notasi: penulisan transformasi, penulisan Jacobian, dan penulisan hasil integralnya. Asumsi dan batas: contoh dijaga pada tingkat kerumitan yang dapat diselesaikan tangan. Kesalahan umum: salah menentukan batas daerah baru setelah transformasi gabungan. Keterkaitan: memperdalam subbab B dan C.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Tanda dan Nilai Mutlak Jacobian</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa tanda Jacobian dan memastikan pemakaian nilai mutlaknya benar. Cakupan: contoh transformasi berorientasi terbalik, contoh dengan Jacobian negatif, dan pemeriksaan hasil akhirnya. Kedalaman: dituntut penulisan alasan mengapa nilai mutlak diperlukan pada perhitungan luas dan volume. Notasi: penulisan Jacobian bertanda dan penulisan nilai mutlaknya pada rumus akhir. Asumsi dan batas: tanda Jacobian penting untuk orientasi, sedangkan besaran integral memakai nilai mutlaknya. Kesalahan umum: mempertahankan tanda negatif sehingga hasil integralnya negatif. Keterkaitan: menutup bab dan menyambung ke aplikasi luas serta massa.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Aplikasi: Luas & Massa</strong></summary>
+
+**Fokus:** Menghitung luas daerah dan massa lempengan melalui integral ganda.
+
+**Capaian:** Pembaca mampu memakai integral ganda untuk luas dan massa, memilih koordinat yang cocok, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada lempengan bidang dengan kerapatan sederhana; momen dan pusat massa dilanjutkan pada Bab 11 dan benda ruang pada Bab 17.
+
+<details>
+<summary>A. Menghitung Luas Daerah Bidang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung luas daerah bidang melalui integral ganda dengan integran satu. Cakupan: contoh daerah poligon, daerah di antara kurva, dan pemeriksaan hasil dengan rumus geometri baku. Kedalaman: dituntut pemeriksaan luas melalui cara alternatif pada setiap contoh. Notasi: penulisan integral luas dan penulisan batas daerah yang dipakai. Asumsi dan batas: daerah dianggap terukur dan dapat dijelaskan dengan batas fungsi. Kesalahan umum: lupa memakai integran satu sehingga luas tertukar dengan besaran lain. Keterkaitan: menyambung luas Buku 8 dan menjadi pola dasar bab ini.
+
+</details>
+
+<details>
+<summary>B. Massa Lempengan dengan Kerapatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung massa lempengan melalui integral ganda kerapatan. Cakupan: penulisan integral massa, kerapatan konstan sebagai kasus khusus, dan contoh lempengan berbentuk segitiga. Kedalaman: dituntut penyebutan satuan kerapatan dan luas pada setiap hasil. Notasi: penulisan fungsi kerapatan dan penulisan integral massanya. Asumsi dan batas: kerapatan dianggap fungsi kontinu tak negatif pada lempengan. Kesalahan umum: mengabaikan satuan sehingga besaran hasilnya tidak jelas. Keterkaitan: menyiapkan momen dan pusat massa Bab 11.
+
+</details>
+
+<details>
+<summary>C. Kerapatan Seragam dan Tak Seragam</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan perhitungan massa pada kerapatan seragam dan tak seragam. Cakupan: contoh kerapatan konstan, kerapatan linear, dan penafsiran perbedaan hasilnya. Kedalaman: ditunjukkan bahwa kerapatan seragam memungkinkan pemeriksaan melalui luas, sedangkan kerapatan tak seragam menuntut integral penuh. Notasi: penulisan fungsi kerapatan tiap kasus dan penulisan hasil massanya. Asumsi dan batas: contoh kerapatan dipilih yang nonnegatif pada daerahnya. Kesalahan umum: memakai luas dikalikan nilai kerapatan rata-rata tanpa dasar. Keterkaitan: menopang subbab B dan Bab 11 subbab B.
+
+</details>
+
+<details>
+<summary>D. Contoh Terapan dan Pengelolaan Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan contoh terapan massa dan luas dengan satuan yang konsisten. Cakupan: contoh lempengan logam, contoh daerah lahan sederhana, dan penyajian hasil beserta satuannya. Kedalaman: dituntut penulisan langkah penyamaan satuan sebelum berhitung. Notasi: penulisan satuan panjang, kerapatan, dan massa secara berurutan. Asumsi dan batas: model terapan dibatasi pada kerapatan yang hanya bergantung satu peubah. Kesalahan umum: mencampur satuan panjang dalam hasil akhir. Keterkaitan: menyambung pengelolaan satuan Buku 1 Bab 10.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Kewajaran Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kewajaran hasil luas dan massa melalui penaksiran dan pembandingan. Cakupan: pemeriksaan terhadap batas maksimum, pemeriksaan melalui simetri, dan pemeriksaan dimensi hasil. Kedalaman: ditampilkan satu hasil yang tertangkap keliru melalui pemeriksaan batas atas sederhana. Notasi: penulisan batas penaksir beserta penulisan hasil dan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan tidak menggantikan perhitungan, melainkan melengkapinya. Kesalahan umum: menerima hasil karena angkanya tampak wajar tanpa pembanding. Keterkaitan: menutup bab dan menyiapkan momen serta pusat massa.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Pusat Massa & Momen</strong></summary>
+
+**Fokus:** Menghitung momen dan pusat massa lempengan melalui integral ganda.
+
+**Capaian:** Pembaca mampu menghitung momen terhadap sumbu, menentukan pusat massa, dan memanfaatkan simetri untuk memeriksa hasil.
+
+**Batas:** Dibatasi pada lempengan bidang dengan kerapatan sederhana; momen inersia dibahas ringkas sebagai pengantar dan benda ruang dilanjutkan pada Bab 17.
+
+<details>
+<summary>A. Momen terhadap Sumbu pada Lempengan Bidang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung momen lempengan terhadap sumbu koordinat melalui integral ganda. Cakupan: penulisan momen terhadap sumbu x dan sumbu y, contoh lempengan sederhana, dan penafsiran jarak sebagai lengan momen. Kedalaman: dituntut penulisan integran lengkap beserta penjelasan peran jaraknya. Notasi: penulisan lambang momen, penulisan integran, dan penulisan satuan hasilnya. Asumsi dan batas: kerapatan dianggap kontinu dan lempengan berada di bidang koordinat. Kesalahan umum: tertukar antara momen terhadap sumbu dan momen terhadap garis lain. Keterkaitan: menyiapkan pusat massa subbab B.
+
+</details>
+
+<details>
+<summary>B. Pusat Massa melalui Integral Ganda</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan pusat massa lempengan sebagai hasil bagi momen dengan massa. Cakupan: penulisan koordinat pusat massa, contoh kerapatan seragam dan tak seragam, dan pemeriksaan melalui simetri. Kedalaman: dituntut penyajian ketiga besaran, yaitu massa, momen, dan titik pusatnya. Notasi: penulisan koordinat pusat massa beserta penulisan hasil bagi momen dan massa. Asumsi dan batas: massa total dianggap tidak nol agar pembagian bermakna. Kesalahan umum: menukar urutan momen pada penulisan koordinat pusat. Keterkaitan: menyambung sentroid Buku 8 dan dipakai pada Bab 17.
+
+</details>
+
+<details>
+<summary>C. Momen Inersia Lempengan: Pengantar</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenal bentuk momen inersia lempengan dan menghitungnya pada contoh sederhana. Cakupan: penulisan momen inersia terhadap sumbu, perbedaan dengan momen biasa melalui faktor jarak kuadrat, dan contoh cakram seragam. Kedalaman: pembahasan bersifat pengantar sebagai penutup rangkaian momen. Notasi: penulisan integran dengan jarak kuadrat dan penulisan hasil beserta satuannya. Asumsi dan batas: contoh dibatasi pada bentuk dan kerapatan yang memungkinkan perhitungan tangan. Kesalahan umum: memakai jarak tak berkuadrat sehingga hasilnya berdimensi salah. Keterkaitan: menyambung momen inersia Buku 8 Bab 15.
+
+</details>
+
+<details>
+<summary>D. Hubungan dengan Hasil Buku 8</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat hubungan hasil bab ini dengan sentroid dan momen satu peubah dari Buku 8. Cakupan: perbandingan penurunan satu peubah dan dua peubah, kasus lempengan yang dijelaskan fungsi satu peubah, dan pemeriksaan hasil yang saling cocok. Kedalaman: ditampilkan satu sentroid yang dihitung melalui dua cara sehingga kesetaraan rumusnya terlihat. Notasi: penulisan rumus satu peubah dan rumus dua peubah secara berdampingan. Asumsi dan batas: hubungan berlaku pada lempengan yang daerahnya merupakan daerah di bawah kurva. Kesalahan umum: menganggap rumus dua peubah selalu menggantikan rumus satu peubah tanpa memeriksa konteksnya. Keterkaitan: menyatukan Buku 8 dengan bab ini.
+
+</details>
+
+<details>
+<summary>E. Contoh dan Pemeriksaan melalui Simetri</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai simetri untuk memahami dan memeriksa pusat massa. Cakupan: contoh lempengan simetris terhadap sumbu, simetris terhadap garis lain, dan penafsiran letak pusat massanya. Kedalaman: dituntut penulisan alasan simetri beserta kesimpulan koordinat pusat yang bisa dipastikan lebih dahulu. Notasi: penulisan sumbu simetri dan penulisan koordinat yang otomatis bernilai tertentu. Asumsi dan batas: simetri menyederhanakan perhitungan, namun tetap memerlukan massa total untuk koordinat lainnya. Kesalahan umum: menyimpulkan pusat massa di titik potong sumbu tanpa menghitung koordinat lainnya. Keterkaitan: menutup bab dan menyiapkan pembahasan benda ruang.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Integral Tiga: Definisi</strong></summary>
+
+**Fokus:** Membangun definisi integral lipat tiga dan bentuk berulangnya.
+
+**Capaian:** Pembaca mampu menjelaskan definisi integral tiga melalui jumlah Riemann, menafsirkannya, dan menuliskan bentuk berulang tiga lapis.
+
+**Batas:** Dibatasi pada definisi, tafsiran, dan bentuk berulang dasar; penyusunan batas daerah tiga dibahas pada Bab 13 dan seterusnya.
+
+<details>
+<summary>A. Gagasan Integral Tiga melalui Jumlah Riemann</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan pembentukan integral tiga sebagai limit jumlah atas kotak-kotak kecil. Cakupan: pembagian daerah ruang menjadi balok kecil, pemilihan titik contoh, dan penjumlahan hasil kali nilai fungsi dengan volume balok. Kedalaman: dituntut penulisan penjumlahan tiga tingkat secara konseptual sebelum beralih ke notasi integral. Notasi: penulisan volume balok kecil, penulisan titik contoh, dan penulisan jumlah tiga indeks. Asumsi dan batas: daerah dibatasi agar volumenya berhingga dan penjumlahan bermakna. Kesalahan umum: mengabaikan bahwa ukuran balok harus mengecil serentak pada ketiga arah. Keterkaitan: memperluas gagasan Bab 2 ke tiga peubah.
+
+</details>
+
+<details>
+<summary>B. Tafsiran Fisis dan Geometris Integral Tiga</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan integral tiga sebagai massa benda maupun volume. Cakupan: tafsiran massa untuk kerapatan satuan, tafsiran muatan dan besaran sejenis, serta contoh benda sederhana. Kedalaman: dituntut penyebutan tafsiran yang dipakai pada tiap contoh beserta satuannya. Notasi: penulisan integran sebagai kerapatan dan penulisan hasil sebagai massa atau volume. Asumsi dan batas: tafsiran volume langsung berlaku untuk integran bernilai satu. Kesalahan umum: menafsirkan hasil negatif sebagai massa yang tidak mungkin. Keterkaitan: menyiapkan Bab 17.
+
+</details>
+
+<details>
+<summary>C. Sifat Dasar Integral Tiga</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai kelinieran dan aditivitas integral tiga seperti pada kasus dua peubah. Cakupan: sembilan sifat dasar yang serupa, contoh penjumlahan daerah ruang, dan pembandingan besaran. Kedalaman: ditampilkan satu pemecahan daerah ruang menjadi dua bagian sebagai contoh aditivitas. Notasi: penulisan penjumlahan integral atas bagian-bagian daerah. Asumsi dan batas: bagian pemecahan hanya bersinggungan pada batasnya. Kesalahan umum: memakai aditivitas pada bagian yang bertumpang tindih. Keterkaitan: menopang Bab 13 dan Bab 17.
+
+</details>
+
+<details>
+<summary>D. Integral Berulang Tiga Lapis dan Fubini</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun dan menghitung integral berulang tiga lapis pada daerah kotak. Cakupan: urutan integrasi yang tersedia, contoh perhitungan pada balok, dan pemeriksaan melalui volume yang diketahui. Kedalaman: dituntut penulisan langkah dari lapis terdalam ke terluar secara berurutan. Notasi: penulisan integral bersarang tiga tingkat beserta batas tiap lapisnya. Asumsi dan batas: pada daerah kotak semua urutan sahih berkat sifat Fubini. Kesalahan umum: menuliskan batas lapis jauh yang bergantung peubah yang salah. Keterkaitan: menyambung Fubini Bab 3 dan menyiapkan Bab 13.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral tiga sederhana beserta pemeriksaan mandiri. Cakupan: contoh integran konstan, integran satu peubah, dan penafsiran hasil pada benda sederhana. Kedalaman: dituntut pemeriksaan hasil melalui perbandingan dengan volume atau besaran baku. Notasi: penulisan hasil tiap lapis dan penulisan hasil akhirnya. Asumsi dan batas: contoh dibatasi pada daerah balok agar batasnya tetap sederhana. Kesalahan umum: salah mengerjakan lapis tengah sehingga lapis terluarnya ikut salah. Keterkaitan: menutup bab dan menyambung ke penyusunan batas daerah umum.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Daerah Integral Tiga</strong></summary>
+
+**Fokus:** Menyusun batas integral tiga untuk daerah ruang melalui proyeksi dan pemeriksaan gambar.
+
+**Capaian:** Pembaca mampu menyatakan daerah ruang melalui pertidaksamaan, menyusun batas tiga lapis, dan memproyeksikannya ke bidang koordinat.
+
+**Batas:** Dibatasi pada daerah yang dapat dijelaskan dengan batas fungsi sederhana; daerah yang memerlukan penggantian koordinat dilanjutkan pada Bab 14 sampai Bab 16.
+
+<details>
+<summary>A. Daerah Baku: Batas z sebagai Fungsi Dua Peubah</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun batas vertikal daerah ruang sebagai selisih dua permukaan z. Cakupan: penulisan daerah baku dengan batas bawah dan atas berupa fungsi x dan y, contoh daerah di bawah paraboloid, dan penetapan batas luar pada bidang xy. Kedalaman: dituntut penulisan ketiga batas, yaitu batas z, lintasan x, dan lintasan y, secara berurutan. Notasi: penulisan fungsi batas bawah dan atas beserta penulisan daerah proyeksinya. Asumsi dan batas: setiap garis vertikal melalui proyeksi memotong daerah dalam satu selang. Kesalahan umum: menukar kedudukan batas bawah dan batas atas sehingga tandanya terbalik. Keterkaitan: memperluas pola tipe I Bab 4 ke tiga peubah.
+
+</details>
+
+<details>
+<summary>B. Menggambar dan Menyusun Batas dari Deskripsi</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar sketsa daerah ruang dari deskripsi verbal maupun pertidaksamaan. Cakupan: langkah pembacaan permukaan pembatas, penentuan irisan dengan bidang koordinat, dan penyusunan batas setelahnya. Kedalaman: dituntut penulisan sketsa konseptual sebelum penulisan batasnya. Notasi: penulisan pertidaksamaan pembatas dan penulisan daerah hasil penafsirannya. Asumsi dan batas: permukaan pembatas dianggap berbentuk baku yang dikenali dari persamaannya. Kesalahan umum: menyusun batas tanpa memahami bentuk daerah sehingga urutannya kacau. Keterkaitan: menjadi keterampilan wajib seluruh bab ini.
+
+</details>
+
+<details>
+<summary>C. Daerah dengan Simetri: Kotak, Silinder, dan Bola</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali daerah simetri dan menyusun batasnya secara hemat. Cakupan: contoh balok, silinder tegak, dan bola sederhana beserta bentuk pertidaksamaannya. Kedalaman: ditampilkan satu daerah yang batasnya jauh lebih rapi bila disusun terhadap sumbu tertentu. Notasi: penulisan pertidaksamaan bola dan silinder serta penulisan selang tiap peubahnya. Asumsi dan batas: simetri dipakai sebagai penyederhana; penggantian koordinat dibahas pada bab berikutnya. Kesalahan umum: mengabaikan kesempatan simetri sehingga batasnya ditulis rumit. Keterkaitan: menyiapkan Bab 14 dan Bab 15.
+
+</details>
+
+<details>
+<summary>D. Memproyeksikan Daerah ke Bidang Koordinat</summary>
+
+**Brief:** Tujuan: pembaca dapat memproyeksikan daerah ruang ke salah satu bidang koordinat untuk menyederhanakan batas. Cakupan: pemilihan bidang proyeksi, penyusunan batas luar dari proyeksi, dan contoh pemilihan proyeksi yang lebih mudah. Kedalaman: ditampilkan satu daerah yang jauh lebih sederhana bila diproyeksikan ke bidang xz dibanding xy. Notasi: penulisan proyeksi daerah dan penulisan batas luar yang dihasilkannya. Asumsi dan batas: proyeksi harus menangkap seluruh daerah tanpa menumpuk bagian yang berbeda. Kesalahan umum: memilih proyeksi yang membuat dua bagian daerah saling menumpuk. Keterkaitan: menopang subbab A dan menyiapkan latihan terpadu Bab 16.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum pada Penyusunan Batas Tiga</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kekeliruan yang paling sering muncul pada batas integral tiga. Cakupan: batas yang bergantung peubah yang salah, batas luar yang memuat peubah dalam, dan daerah proyeksi yang keliru. Kedalaman: setiap kekeliruan disertai gejala pengenal beserta penangkalnya. Notasi: penulisan bentuk batas yang salah dan penulisan bentuk yang seharusnya. Asumsi dan batas: daftar ini bersifat praktis; pemeriksaan lewat sketsa tetap yang utama. Kesalahan umum: merasa batas sudah benar karena bentuknya mirip contoh padahal peubahnya tertukar. Keterkaitan: merekam jebakan untuk Bab 21 subbab A.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Koordinat Silinder</strong></summary>
+
+**Fokus:** Memakai koordinat silinder untuk integral tiga pada daerah berbentuk tabung dan kerucut.
+
+**Capaian:** Pembaca mampu mengonversi daerah dan integran ke koordinat silinder, menyusun batasnya, dan memakai elemen volume yang benar.
+
+**Batas:** Dibatasi pada daerah yang simetris terhadap satu sumbu; penggunaan bola dibahas pada Bab 15 dan pemilihan koordinat pada Bab 16.
+
+<details>
+<summary>A. Konversi ke Koordinat Silinder</summary>
+
+**Brief:** Tujuan: pembaca dapat mengonversi titik dan persamaan antara koordinat kartesius dan silinder. Cakupan: hubungan jejari bidang, sudut, dan ketinggian dengan koordinat kartesius, contoh konversi dua arah, dan pengenalan permukaan baku silinder. Kedalaman: dituntut penulisan konversi lengkap pada setiap contoh dengan sudut dalam radian. Notasi: penulisan tripel silinder, penulisan persamaan konversi, dan penulisan selang sudut yang sah. Asumsi dan batas: ketinggian tetap diukur sepanjang sumbu tegak, sedangkan jejari diukur pada bidang datar. Kesalahan umum: menukar peran ketinggian dan jejari sehingga batasnya kacau. Keterkaitan: memperluas koordinat polar Bab 7 ke ruang.
+
+</details>
+
+<details>
+<summary>B. Elemen Volume Silinder</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa elemen volume silinder memuat faktor jejari. Cakupan: penurunan elemen volume melalui potongan balok melengkung, contoh pengecekan dimensi, dan perbandingan dengan elemen volume kartesius. Kedalaman: dituntut penulisan alasan faktor jejari beserta kaitannya dengan elemen luas polar. Notasi: penulisan elemen volume silinder dalam urutan diferensial yang konsisten. Asumsi dan batas: pendekatan elemen ini sah untuk potongan yang cukup kecil. Kesalahan umum: melupakan faktor jejari sehingga nilai integralnya berskala keliru. Keterkaitan: menyatukan Bab 7 dengan integral tiga.
+
+</details>
+
+<details>
+<summary>C. Menyusun Batas untuk Daerah Silindris</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun batas silinder dari deskripsi daerah yang bertabung. Cakupan: contoh silinder tegak, kerucut, dan paraboloid beserta batas sudut dan ketinggiannya. Kedalaman: dituntut penulisan tiap batas secara terpisah sebelum disusun menjadi integral berulang. Notasi: penulisan batas jejari, batas sudut, dan batas ketinggian pada tiap kasus. Asumsi dan batas: batas ketinggian boleh bergantung jejari, sedangkan batas sudut biasanya tetap. Kesalahan umum: menuliskan batas ketinggian sebagai fungsi sudut padahal seharusnya fungsi jejari. Keterkaitan: menyiapkan contoh perhitungan subbab D.
+
+</details>
+
+<details>
+<summary>D. Contoh: Silinder, Kerucut, dan Paraboloid</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral tiga pada daerah silindris dengan lancar. Cakupan: contoh volume silinder, volume di bawah kerucut, dan massa benda bertabung sederhana. Kedalaman: dituntut pemeriksaan hasil pada minimal satu contoh melalui rumus volume baku. Notasi: penulisan integral hasil konversi beserta penulisan hasil dan pemeriksaannya. Asumsi dan batas: contoh dijaga pada kerumitan yang dapat diselesaikan tanpa perangkat lunak. Kesalahan umum: menukar urutan integrasi yang mengakibatkan batas saling bergantung secara keliru. Keterkaitan: memperdalam subbab C dan menopang Bab 17.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan dan Penafsiran Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil integral silinder melalui penafsiran dan pembandingan. Cakupan: pemeriksaan tanda, pemeriksaan besaran terhadap volume baku, dan penafsiran hasil pada konteks massa. Kedalaman: ditampilkan satu hasil yang tertangkap menyimpang lewat perbandingan volume. Notasi: penulisan hasil, penulisan pembanding, dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan bersifat pelengkap, bukan pengganti perhitungan teliti. Kesalahan umum: menerima hasil karena rumusnya panjang tanpa menaksir kewajarannya. Keterkaitan: menutup bab dan menyambung ke koordinat bola.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Koordinat Bola</strong></summary>
+
+**Fokus:** Memakai koordinat bola untuk integral tiga pada daerah berbentuk bola dan kerucut.
+
+**Capaian:** Pembaca mampu mengonversi ke koordinat bola, memakai elemen volumenya, menyusun batas, dan memilih kasus yang cocok.
+
+**Batas:** Dibatasi pada daerah yang berpusat di titik asal atau tergeser sederhana; pemilihan koordinat secara umum dibahas pada Bab 16.
+
+<details>
+<summary>A. Konversi ke Koordinat Bola</summary>
+
+**Brief:** Tujuan: pembaca dapat mengonversi titik dan persamaan antara koordinat kartesius dan bola. Cakupan: hubungan jejari ruang dengan dua sudut, konvensi sudut yang dipakai, dan contoh konversi dua arah. Kedalaman: dituntut penulisan selang sah tiap sudut agar batasnya tidak keliru. Notasi: penulisan tripel bola dan penulisan persamaan konversinya. Asumsi dan batas: konvensi sudut dijelaskan tegas karena berbeda-beda antar buku. Kesalahan umum: mencampur konvensi sudut sehingga batasnya bergeser pada satu kuadran. Keterkaitan: menyiapkan subbab B dan C secara langsung.
+
+</details>
+
+<details>
+<summary>B. Elemen Volume Bola</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bentuk elemen volume bola beserta faktor kuadrat jejaknya. Cakupan: penurunan melalui potongan melengkung dua sudut, pengecekan pada kasus jejari tetap, dan perbandingan dengan elemen silinder. Kedalaman: dituntut penulisan elemen volume lengkap beserta alasan faktor sinus pada salah satu sudut. Notasi: penulisan elemen volume bola dan penulisan urutan diferensial yang dipakai. Asumsi dan batas: pendekatan elemen ini sah untuk potongan kecil dan sudut di dalam selang sahnya. Kesalahan umum: melupakan faktor sinus sudut sehingga hasilnya terlalu besar. Keterkaitan: menjadi kunci perhitungan pada seluruh bab ini.
+
+</details>
+
+<details>
+<summary>C. Menyusun Batas untuk Daerah Bola dan Kerucut</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun batas bola, setengah bola, dan daerah di dalam kerucut. Cakupan: contoh bola penuh, bola di dalam kerucut, dan potongan sudut tertentu beserta batas tiap peubahnya. Kedalaman: dituntut penulisan batas ketiga peubah secara berurutan dengan alasan geometrisnya. Notasi: penulisan batas jejari, batas sudut kutub, dan batas sudut azimuth. Asumsi dan batas: batas jejari biasanya konstanta atau bergantung sudut, sementara sudut menjelajah selang tertentu. Kesalahan umum: tertukar antara kedua sudut sehingga daerahnya tidak sesuai maksud. Keterkaitan: menyiapkan contoh perhitungan subbab D.
+
+</details>
+
+<details>
+<summary>D. Contoh: Bola, Setengah Bola, dan Baji</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral pada daerah bola dan potongannya dengan lancar. Cakupan: contoh volume bola, volume baji sudut, dan massa benda berbentuk bola sederhana. Kedalaman: dituntut pemeriksaan satu hasil dengan rumus volume bola yang telah dikenal. Notasi: penulisan integral hasil konversi beserta penulisan hasil akhirnya. Asumsi dan batas: contoh dipilih yang memungkinkan perhitungan tangan tanpa penurunan rumit. Kesalahan umum: menuliskan batas sudut yang tidak sesuai dengan potongan yang dimaksud. Keterkaitan: memperdalam subbab C dan menyiapkan Bab 17.
+
+</details>
+
+<details>
+<summary>E. Kapan Koordinat Bola Menguntungkan</summary>
+
+**Brief:** Tujuan: pembaca dapat memutuskan kapan koordinat bola lebih menguntungkan daripada silinder atau kartesius. Cakupan: pengenalan pola daerah bola, kerucut berpusat, dan integran yang hanya bergantung jejari ruang. Kedalaman: ditampilkan satu soal yang jauh lebih sederhana dalam koordinat bola dan satu yang lebih baik dalam koordinat lain. Notasi: penulisan pola integran radial dan penulisan pilihan koordinat beserta alasannya. Asumsi dan batas: keuntungan koordinat bola datang dari simetri; tanpa simetri, koordinat lain biasanya lebih baik. Kesalahan umum: memakai koordinat bola untuk daerah kotak hanya karena tampak lebih canggih. Keterkaitan: menutup bab dan menyambung ke peta keputusan Bab 16.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Memilih Koordinat</strong></summary>
+
+**Fokus:** Memilih sistem koordinat yang paling hemat melalui pembacaan simetri daerah dan integran.
+
+**Capaian:** Pembaca mampu menentukan pilihan koordinat secara beralasan, menguji pilihan alternatif, dan memeriksa kembali batasnya.
+
+**Batas:** Dibatasi pada empat sistem koordinat yang telah dibahas; sistem koordinat lain berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Peta Keputusan Kartesius, Polar, Silinder, dan Bola</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai peta keputusan sederhana untuk memilih sistem koordinat. Cakupan: pertanyaan pemilah berupa bentuk daerah, letak sumbu simetri, dan bentuk integran beserta rekomendasi sistemnya. Kedalaman: setiap rekomendasi disertai contoh penguat agar bukan sekadar daftar hafalan. Notasi: penulisan pertanyaan pemilah dan penulisan sistem yang direkomendasikan. Asumsi dan batas: peta ini bersifat praktis; kasus rumit menuntut percobaan beberapa pilihan. Kesalahan umum: memilih sistem sebelum membaca bentuk daerahnya. Keterkaitan: membuka bab dan menjadi kerangka subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Membaca Simetri Daerah dan Integran</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali simetri yang menguntungkan pada daerah maupun integran secara terpisah. Cakupan: simetri terhadap satu sumbu, simetri radial, dan integran yang hanya bergantung satu besaran radial. Kedalaman: ditunjukkan bahwa keuntungan terbesar muncul ketika simetri daerah dan integran searah. Notasi: penulisan sumbu simetri, penulisan bentuk radial integran, dan penulisan kesimpulan pilihannya. Asumsi dan batas: simetri parsial dapat tetap menyederhanakan satu atau dua peubah saja. Kesalahan umum: menyimpulkan keuntungan penuh padahal hanya sebagian simetrinya cocok. Keterkaitan: menopang subbab A dan C.
+
+</details>
+
+<details>
+<summary>C. Contoh Perbandingan Dua Koordinat</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan dua sistem koordinat pada satu soal yang sama. Cakupan: perhitungan versi kartesius dan versi silinder untuk satu daerah, dan kesimpulan sistem mana yang lebih hemat. Kedalaman: dituntut penulisan kedua versi batasnya sebelum menyimpulkan pilihan. Notasi: penulisan batas versi pertama, batas versi kedua, dan penulisan hasil akhir keduanya. Asumsi dan batas: kedua versi harus menghasilkan nilai yang sama bila keduanya sah. Kesalahan umum: menyimpulkan pilihan tanpa menuliskan batas lengkapnya. Keterkaitan: latihan kunci bab ini.
+
+</details>
+
+<details>
+<summary>D. Pemeriksaan Batas setelah Penggantian</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa batas hasil penggantian koordinat sebelum menghitung. Cakupan: pemeriksaan titik uji pada batas baru, pemeriksaan rentang sudut, dan pemeriksaan kecocokan dengan sketsa daerah. Kedalaman: ditampilkan satu batas hasil konversi yang tertangkap keliru melalui titik uji. Notasi: penulisan titik uji, penulisan batas yang diperiksa, dan penulisan kesimpulannya. Asumsi dan batas: pemeriksaan bersifat penyaring cepat yang menghemat perhitungan panjang. Kesalahan umum: langsung menghitung integral padahal batas konversinya belum diperiksa. Keterkaitan: menyambung latihan Bab 14 subbab E dan Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Latihan Terpadu Memilih Koordinat</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan peta keputusan pada rangkaian soal campuran. Cakupan: variasi soal daerah dan integran yang sengaja mencakup keempat sistem koordinat. Kedalaman: dituntut penulisan alasan pemilihan sistem pada setiap soal sebelum mengerjakannya. Notasi: penulisan pilihan sistem, penulisan batas, dan penulisan hasil akhirnya. Asumsi dan batas: soal dirancang pada tingkat kesulitan yang merata namun beragam bentuknya. Kesalahan umum: mengerjakan soal dengan sistem yang sama berulang kali karena terbawa kebiasaan. Keterkaitan: menutup bab dan menyambung ke aplikasi bab berikutnya.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Volume & Massa 3D</strong></summary>
+
+**Fokus:** Menghitung volume, massa, dan pusat massa benda ruang melalui integral lipat tiga.
+
+**Capaian:** Pembaca mampu menghitung volume dan massa benda ruang, menentukan pusat massanya, dan memeriksa hasil melalui alat lain.
+
+**Batas:** Dibatasi pada benda dengan kerapatan sederhana dan bentuk yang terjangkau perhitungan tangan.
+
+<details>
+<summary>A. Volume Benda Ruang melalui Integral Tiga</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung volume benda ruang melalui integral tiga dengan integran satu. Cakupan: contoh volume piramida, tabung, dan benda simetris lain beserta pemeriksaan hasilnya. Kedalaman: dituntut pemeriksaan melalui rumus volume baku pada setiap contoh. Notasi: penulisan integral volume dan penulisan batas daerah yang dipakai. Asumsi dan batas: benda dianggap terukur dan batasnya dapat dinyatakan sebagai fungsi. Kesalahan umum: lupa memakai integran satu sehingga volume tertukar dengan besaran lain. Keterkaitan: menyambung volume Buku 8 dan Bab 10.
+
+</details>
+
+<details>
+<summary>B. Massa Benda dengan Kerapatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung massa benda ruang melalui integral tiga kerapatan. Cakupan: kerapatan konstan, kerapatan yang hanya bergantung ketinggian, dan contoh balok logam. Kedalaman: dituntut penyebutan satuan kerapatan volume dan kesesuaiannya dengan hasil akhir. Notasi: penulisan fungsi kerapatan tiga peubah dan penulisan integral massanya. Asumsi dan batas: kerapatan dianggap kontinu dan tak negatif pada benda. Kesalahan umum: menukar satuan kerapatan volume dengan kerapatan luas. Keterkaitan: memperluas massa lempengan Bab 10 ke ruang.
+
+</details>
+
+<details>
+<summary>C. Pusat Massa Benda Ruang</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan pusat massa benda ruang melalui momen terhadap tiga bidang koordinat. Cakupan: penulisan tiga momen, pembagian oleh massa total, dan contoh benda simetris. Kedalaman: dituntut pemeriksaan melalui simetri pada setiap contoh sebelum menghitung penuh. Notasi: penulisan koordinat pusat massa dan penulisan momen-masing-masing terhadap bidangnya. Asumsi dan batas: massa total dianggap positif agar pembagian bermakna. Kesalahan umum: menukar momen terhadap bidang dengan momen terhadap sumbu. Keterkaitan: menyambung pusat massa Bab 11 dan memperluasnya ke ruang.
+
+</details>
+
+<details>
+<summary>D. Contoh Terapan dan Pengelolaan Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan contoh terapan volume dan massa benda ruang secara konsisten. Cakupan: contoh tangki berbentuk paraboloid, contoh benda komposit dua bahan, dan penyajian hasil beserta satuannya. Kedalaman: dituntut penyamaan satuan panjang, kerapatan, dan volume sebelum perhitungan akhir. Notasi: penulisan satuan tiap besaran dan penulisan hasil akhir yang lengkap. Asumsi dan batas: benda komposit ditangani sebagai penjumlahan bagian yang masing-masing homogen. Kesalahan umum: menjumlahkan massa dari bagian yang satuannya belum disamakan. Keterkaitan: menyambung pengelolaan satuan Bab 10 subbab D.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil dengan Alat Lain</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil volume dan massa melalui alat pembanding dari buku sebelumnya. Cakupan: pembandingan dengan rumus volume geometri, dengan hasil metode satu peubah Buku 8, dan dengan penaksiran kasar. Kedalaman: ditampilkan satu contoh yang dihitung dua cara untuk memperlihatkan kekonsistenan rumus. Notasi: penulisan hasil cara pertama, cara kedua, dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan pembanding hanya tersedia pada bentuk yang memiliki rumus baku. Kesalahan umum: menyimpulkan hasil salah kaprah karena tidak memiliki pembanding lalu tidak memeriksa dimensinya. Keterkaitan: menutup bab dan menyambung ke rata-rata fungsi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Rata-rata Fungsi Multivariabel</strong></summary>
+
+**Fokus:** Menghitung nilai rata-rata fungsi pada daerah bidang dan ruang beserta versi berbobotnya.
+
+**Capaian:** Pembaca mampu menghitung rata-rata fungsi melalui integral lipat, membedakan rata-rata biasa dan berbobot, serta menafsirkan hasilnya.
+
+**Batas:** Dibatasi pada daerah terukur sederhana dan fungsi kontinu; penafsiran statistik lanjut berada di luar cakupan.
+
+<details>
+<summary>A. Nilai Rata-rata Fungsi pada Daerah Bidang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai rata-rata fungsi dua peubah pada daerah bidang. Cakupan: penulisan definisi rata-rata sebagai integral dibagi luas, contoh fungsi linear, dan pemeriksaan hasil melalui simetri. Kedalaman: dituntut pemeriksaan bahwa rata-rata fungsi konstan sama dengan nilai konstantanya. Notasi: penulisan rata-rata, penulisan integral fungsinya, dan penulisan luas pembaginya. Asumsi dan batas: daerah dianggap berluas positif agar pembagian bermakna. Kesalahan umum: membagi dengan luas daerah yang salah sehingga hasilnya bergeser. Keterkaitan: memperluas nilai rata-rata integral satu peubah Buku 8.
+
+</details>
+
+<details>
+<summary>B. Nilai Rata-rata Fungsi pada Daerah Ruang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai rata-rata fungsi tiga peubah pada benda ruang. Cakupan: penulisan definisi rata-rata melalui integral tiga dan volume, contoh fungsi yang hanya bergantung ketinggian, dan pemeriksaan hasilnya. Kedalaman: dituntut penulisan volume benda lebih dahulu agar pembagiannya jelas. Notasi: penulisan rata-rata, penulisan volume benda, dan penulisan hasil akhirnya. Asumsi dan batas: benda dianggap bervolume positif dan fungsinya terintegralkan. Kesalahan umum: mencampur definisi rata-rata fungsi dengan koordinat pusat massa. Keterkaitan: menyambung subbab A dan menopang contoh terapan subbab D.
+
+</details>
+
+<details>
+<summary>C. Nilai Rata-rata Berbobot dan Kerapatan</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung rata-rata berbobot dengan kerapatan sebagai pemberat. Cakupan: penulisan rata-rata berbobot, bandingannya dengan rata-rata biasa, dan contoh lempengan dengan kerapatan tak seragam. Kedalaman: ditunjukkan bahwa pemberat mengubah hasil bila kerapatan tidak seragam, dan tidak mengubah bila seragam. Notasi: penulisan integran berbobot, penulisan massa sebagai pembagi, dan penulisan hasilnya. Asumsi dan batas: kerapatan dianggap tak negatif dan tidak nol hampir di seluruh daerah. Kesalahan umum: memakai luas sebagai pembagi padahal seharusnya massa berbobot. Keterkaitan: menyatukan Bab 10 dan Bab 17 dengan bab ini.
+
+</details>
+
+<details>
+<summary>D. Contoh Terapan: Suhu Rata-rata dan Sifat Gabungan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan rata-rata fungsi pada konteks suhu, tekanan, dan sifat gabungan sederhana. Cakupan: contoh suhu rata-rata pelat, tekanan rata-rata pada bidang, dan rata-rata besaran campuran. Kedalaman: dituntut penafsiran hasil beserta satuannya pada setiap contoh. Notasi: penulisan besaran yang dirata-ratakan dan penulisan satuan hasilnya. Asumsi dan batas: medan besaran dianggap kontinu pada daerahnya. Kesalahan umum: melaporkan hasil tanpa satuan sehingga penafsirannya ambigu. Keterkaitan: menyambung pengelolaan satuan dan aplikasi terapan.
+
+</details>
+
+<details>
+<summary>E. Penafsiran dan Pemeriksaan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan nilai rata-rata dan memeriksanya melalui batas dan simetri. Cakupan: pemeriksaan posisi nilai rata-rata di antara nilai minimum dan maksimum fungsi, dan pemeriksaan melalui simetri. Kedalaman: ditampilkan satu hasil yang tertangkap melampaui nilai maksimum sehingga jelas keliru. Notasi: penulisan batas minimum dan maksimum beserta penulisan hasil yang diperiksa. Asumsi dan batas: rata-rata selalu berada di antara nilai minimum dan maksimum fungsi pada daerahnya. Kesalahan umum: menerima hasil di luar rentang nilai fungsi tanpa menyadari kekeliruannya. Keterkaitan: menutup bab dan menyiapkan penilaian pada Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Fluks & Aplikasi Permukaan Awal</strong></summary>
+
+**Fokus:** Mengenalkan gagasan fluks melalui permukaan dan menaksirnya dengan integral lipat.
+
+**Capaian:** Pembaca mampu menjelaskan gagasan fluks, menaksirnya pada permukaan berbentuk grafik, dan mengenali jembatan ke kalkulus vektor.
+
+**Batas:** Dibatasi pada pengantar dan permukaan berbentuk grafik; perlakuan penuh integral permukaan dan teorema integral berada di Buku 13.
+
+<details>
+<summary>A. Gagasan Fluks melalui Permukaan: Pengantar</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan gagasan fluks sebagai banyaknya aliran yang menembus permukaan. Cakupan: gambaran aliran fluida, peran sudut antara arah aliran dan arah normal permukaan, dan contoh kualitatif. Kedalaman: pembaca diminta membedakan aliran yang menembus tegak lurus, miring, dan sejajar permukaan. Notasi: penulisan vektor aliran, penulisan vektor normal, dan penulisan sudut antar keduanya. Asumsi dan batas: pembahasan bersifat konseptual; definisi formal beserta integralnya berada di buku lanjut. Kesalahan umum: menganggap aliran sejajar permukaan tetap menembusnya. Keterkaitan: menyiapkan bab kalkulus vektor pada buku berikutnya.
+
+</details>
+
+<details>
+<summary>B. Menaksir Fluks pada Permukaan Berbentuk Grafik</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir fluks melalui permukaan yang berbentuk grafik fungsi dua peubah. Cakupan: langkah penaksiran lokal dengan bidang singgung, pemakaian integral ganda sebagai penjumlah, dan contoh sederhana. Kedalaman: dituntut penulisan taksiran setempat sebelum digabungkan menjadi integral. Notasi: penulisan komponen aliran tegak lurus, penulisan unsur luas, dan penulisan integral penaksirnya. Asumsi dan batas: penaksiran berlaku untuk aliran yang berubah perlahan pada permukaan yang mulus. Kesalahan umum: mengabaikan kemiringan permukaan sehingga taksirannya terlalu besar. Keterkaitan: memakai bidang singgung Buku 11 dan integral ganda bab-bab sebelumnya.
+
+</details>
+
+<details>
+<summary>C. Jembatan ke Medan Vektor dan Kalkulus Vektor</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan gagasan fluks dalam peta besar kalkulus lanjut. Cakupan: gambaran medan vektor, hubungan fluks dengan divergensi, dan gambaran teorema integral besar yang akan datang. Kedalaman: bersifat proyeksi yang menautkan konsep tanpa menuntut teknik baru. Notasi: penulisan istilah medan vektor dan penulisan hubungan yang digambarkan secara konseptual. Asumsi dan batas: rincian tiap topik berada di Buku 13 dan buku lanjut di luar seri ini. Kesalahan umum: menganggap fluks sekadar integral biasa tanpa makna geometris. Keterkaitan: menyiapkan Bab 22 subbab D.
+
+</details>
+
+<details>
+<summary>D. Contoh Terapan Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan gagasan fluks pada contoh aliran dan medan sederhana. Cakupan: contoh aliran seragam menembus bidang datar, aliran radial menembus permukaan berselimut, dan penafsiran hasilnya. Kedalaman: dituntut penyebutan arah positif yang dipilih pada setiap contoh. Notasi: penulisan arah normal terpilih dan penulisan hasil beserta satuannya. Asumsi dan batas: contoh dibatasi pada geometri yang mudah ditaksir secara analitis. Kesalahan umum: melaporkan besaran fluks tanpa menyebut arah normal sehingga tandanya ambigu. Keterkaitan: memperkuat subbab B dengan situasi nyata.
+
+</details>
+
+<details>
+<summary>E. Batas Pengantar dan Arah Lanjutan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan keterbatasan pendekatan pengantar dan arah belajar berikutnya. Cakupan: batas penaksiran, kasus permukaan yang tidak berbentuk grafik, dan topik lanjut yang akan menanganinya. Kedalaman: ditutup dengan saran membaca Buku 13 dengan bekal integral lipat yang baru saja diperoleh. Notasi: penulisan istilah lanjut secara umum sebagai penanda, bukan bahan ujian. Asumsi dan batas: pembahasan ini bersifat pengantar; ketegasan penuh dituntut pada buku lanjut. Kesalahan umum: menyimpulkan telah menguasai fluks secara penuh dari bab pengantar ini. Keterkaitan: menutup bab dan menyambung ke strategi Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Strategi Integral Lipat</strong></summary>
+
+**Fokus:** Menyusun strategi menyelesaikan soal integral lipat dari pemilihan koordinat sampai pemeriksaan hasil.
+
+**Capaian:** Pembaca mampu mengikuti alur kerja yang sistematis pada soal integral lipat dan aplikasinya, serta memeriksa hasilnya.
+
+**Batas:** Dibatasi pada soal yang terjangkau perhitungan tangan dengan alat yang tersedia dalam buku ini.
+
+<details>
+<summary>A. Pohon Keputusan Memilih Koordinat dan Urutan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih koordinat dan urutan integrasi melalui pohon keputusan yang ringkas. Cakupan: pertanyaan pemilah berupa simetri daerah, bentuk integran, dan batas yang paling sederhana; contoh alur penerapannya. Kedalaman: ditampilkan satu soal dengan dua pilihan koordinat beserta alasan memilih salah satunya. Notasi: penulisan pertanyaan pemilah dan penulisan keputusan yang dihasilkan. Asumsi dan batas: pohon ini mengandaikan penyusunan batas baku sudah dikuasai. Kesalahan umum: memilih koordinat sebelum membentuk gambaran daerahnya. Keterkaitan: merangkum Bab 7, Bab 14 sampai Bab 16.
+
+</details>
+
+<details>
+<summary>B. Menyusun Batas secara Sistematis</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun batas integral lipat melalui langkah yang selalu berurutan. Cakupan: penentuan proyeksi, penyusunan batas luar, lalu batas dalam; contoh penerapan pada satu soal lengkap. Kedalaman: dituntut penulisan pertidaksamaan daerah lebih dahulu sebelum menulis batas integralnya. Notasi: penulisan daerah, penulisan batas, dan penulisan integral hasilnya secara berurutan. Asumsi dan batas: langkah ini berlaku baik untuk koordinat kartesius maupun koordinat lengkung. Kesalahan umum: menuliskan batas dalam lebih dahulu tanpa menentukan proyeksinya. Keterkaitan: merangkum Bab 4 sampai Bab 6 dan Bab 13.
+
+</details>
+
+<details>
+<summary>C. Memeriksa Hasil melalui Simetri dan Tafsiran</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai simetri dan tafsiran sebagai pemeriksa hasil yang cepat. Cakupan: pemeriksaan pusat massa pada daerah simetris, pemeriksaan luas atau volume terhadap bentuk baku, dan pemeriksaan tanda. Kedalaman: ditampilkan dua contoh yang hasilnya langsung terlihat menyimpang melalui pemeriksaan ini. Notasi: penulisan hasil pemeriksaan beserta penulisan kesimpulan yang diambil. Asumsi dan batas: pemeriksaan ini menangkap kekeliruan besar, bukan kesalahan kecil pembulatan. Kesalahan umum: memakai simetri yang tidak benar-benar dimiliki daerahnya. Keterkaitan: menyambung Bab 11 dan Bab 17 serta Bab 21 subbab D.
+
+</details>
+
+<details>
+<summary>D. Alur Kerja Soal Aplikasi</summary>
+
+**Brief:** Tujuan: pembaca dapat mengerjakan soal aplikasi integral lipat melalui alur kerja yang tertata. Cakupan: langkah pemodelan besaran, pemilihan fungsi dan daerah, perhitungan, serta penyajian hasil beserta satuan. Kedalaman: dituntut penyelesaian satu contoh lengkap dari deskripsi cerita sampai jawaban akhir. Notasi: penulisan besaran yang dicari, penulisan integralnya, dan penulisan hasil dengan satuan. Asumsi dan batas: soal aplikasi dibatasi pada model yang besaran integralnya jelas. Kesalahan umum: menyusun integral tanpa menetapkan lebih dahulu besaran yang sebenarnya dicari. Keterkaitan: menyatukan Bab 10, Bab 11, dan Bab 17.
+
+</details>
+
+<details>
+<summary>E. Ringkasan Daftar Periksa</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar periksa ringkas yang dipakai sebelum menutup setiap soal integral lipat. Cakupan: pemeriksaan sketsa, batas, faktor Jacobian, satuan, dan kewajaran hasil. Kedalaman: daftar disusun seringkas mungkin agar benar-benar dipakai, bukan sekadar dibaca. Notasi: penulisan butir periksa dalam bentuk tindakan singkat. Asumsi dan batas: daftar ini bersifat pelengkap dan tetap mengandaikan pemahaman konsep. Kesalahan umum: melewati pemeriksaan karena merasa perhitungannya sudah panjang. Keterkaitan: menutup bab dan menyambung ke jebakan.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 21: Jebakan Integral Lipat</strong></summary>
+
+**Fokus:** Mengenali kekeliruan khas pada batas, koordinat, dan penafsiran integral lipat.
+
+**Capaian:** Pembaca mampu menyebutkan jebakan, penyebabnya, dan langkah pencegahan yang tepat pada setiap kasus.
+
+**Batas:** Dibatasi pada kekeliruan yang muncul di kerangka buku ini; jebakan pada integral permukaan dan teorema integral berada di buku lanjut.
+
+<details>
+<summary>A. Batas Tertukar dan Pembalikan yang Keliru</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan batas atas-bawah yang tertukar dan pembalikan urutan yang salah. Cakupan: contoh batas luar yang masih memuat peubah, titik potong yang salah, dan bagian daerah yang hilang ketika urutan ditukar. Kedalaman: setiap jebakan disertai gejala pengenal dan penangkal berupa penggambaran ulang daerah. Notasi: penulisan bentuk batas yang salah dan penulisan pemeriksaan titik ujinya. Asumsi dan batas: sketsa daerah menjadi pencegahan utama, bukan pilihan tambahan. Kesalahan umum: mengandalkan pola hafalan pada soal yang daerahnya berbeda bentuk. Keterkaitan: mengulang Bab 5 dan Bab 13 subbab E.
+
+</details>
+
+<details>
+<summary>B. Lupa Faktor Jacobian</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kelalaian faktor Jacobian pada penggantian koordinat. Cakupan: contoh perhitungan polar dan silinder yang menjadi salah ketika faktornya hilang, serta pola pemeriksaan cepat. Kedalaman: ditampilkan perbandingan hasil benar dan hasil tanpa faktor agar selisihnya terlihat. Notasi: penulisan elemen luas atau volume sebelum dan sesudah penggantian. Asumsi dan batas: faktor selalu muncul ketika peubah pengganti bukan sekadar pergeseran yang mempertahankan skala. Kesalahan umum: mengubah batas dan integran namun tidak elemen luasnya. Keterkaitan: mengulang Bab 7 subbab B, Bab 9 subbab B, dan Bab 14 subbab B.
+
+</details>
+
+<details>
+<summary>C. Salah Menafsirkan Elemen Luas dan Volume</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan dimensi pada penulisan elemen luas dan volume. Cakupan: contoh penulisan elemen yang kelebihan atau kekurangan faktor, pemeriksaan dimensi, dan pola penulisan yang konsisten. Kedalaman: dituntut pemeriksaan dimensi elemen sebelum integral disusun. Notasi: penulisan urutan diferensial dan penulisan faktor yang menyertainya. Asumsi dan batas: aturan dimensi menjadi penyaring cepat yang jarang mengecewakan. Kesalahan umum: menyalin elemen dari sistem koordinat lain tanpa menyesuaikannya. Keterkaitan: memperkuat disiplin penulisan Bab 1 subbab D.
+
+</details>
+
+<details>
+<summary>D. Simetri yang Diklaim tetapi Tidak Ada</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa klaim simetri sebelum memakainya untuk menyimpulkan hasil. Cakupan: contoh klaim simetri yang gugur karena integran tidak simetris, dan langkah pemeriksaan sederhana. Kedalaman: dituntut pemeriksaan fungsi pada titik cermin sebelum memakai argumen simetri. Notasi: penulisan titik cermin, penulisan nilai fungsi di keduanya, dan penulisan kesimpulannya. Asumsi dan batas: simetri memerlukan kesesuaian daerah sekaligus integran, bukan salah satu saja. Kesalahan umum: menyimpulkan pusat massa di tengah daerah padahal kerapatannya tidak simetris. Keterkaitan: mengulang Bab 11 subbab E dan Bab 20 subbab C.
+
+</details>
+
+<details>
+<summary>E. Jebakan pada Daerah Tak Wajar dan Terbagi</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani kasus tak wajar dan daerah terbagi tanpa kekeliruan khasnya. Cakupan: contoh limit yang diabaikan pada daerah tak terbatas, pemecahan yang bertumpang tindih, dan lubang yang dijumlahkan alih-alih dikurangkan. Kedalaman: setiap jebakan disertai contoh singkat dan langkah pencegahannya. Notasi: penulisan penanganan kasus beserta penulisan pemeriksaan kelengkapannya. Asumsi dan batas: pencegahan bersifat prosedural dan tetap memerlukan pemeriksaan teliti. Kesalahan umum: menganggap daerah terbagi sudah tertangani tanpa memastikan penutupannya. Keterkaitan: mengulang Bab 6 dan menutup rangkaian jebakan.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 22: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh alur integral lipat dan memproyeksikan kelanjutannya.
+
+**Capaian:** Pembaca mampu memetakan kembali seluruh materi, menilai penguasaannya melalui daftar periksa, dan menyiapkan diri menuju buku lanjutan.
+
+**Batas:** Bersifat sintesis dan proyeksi; seluruh topik dirinci pada bab sebelumnya dan pengayaan seri lanjut berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Sintesis: dari Penjumlahan Lokal ke Integral Lipat</summary>
+
+**Brief:** Tujuan: pembaca dapat merangkum alur besar buku ini dari jumlah Riemann sampai penerapan besaran fisis. Cakupan: rangkaian gagasan kunci setiap kelompok bab dalam beberapa kalimat padat beserta penanda keterkaitannya. Kedalaman: rangkuman bersifat satu halaman dan dipakai sebagai peta ulang Bab 1 subbab A. Notasi: penulisan istilah kunci beserta penulisan bab tempat istilah itu dibahas. Asumsi dan batas: sintesis mengandaikan bab-bab sebelumnya telah dikerjakan, bukan hanya dibaca. Kesalahan umum: membaca rangkuman tanpa mengaitkannya pada latihan yang telah diselesaikan. Keterkaitan: menutup lingkaran peta yang dibuka Bab 1.
+
+</details>
+
+<details>
+<summary>B. Daftar Periksa Penguasaan dan Diagnosa Diri</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai penguasaannya melalui daftar periksa bertindak dan menguji diri secara mandiri. Cakupan: butir kemampuan menyusun batas, memilih koordinat, memakai Jacobian, menghitung volume serta massa, dan menghitung rata-rata fungsi. Kedalaman: setiap butir disertai bentuk soal ringkas untuk menguji diri. Notasi: penulisan butir kemampuan dalam bentuk tindakan yang dapat diukur. Asumsi dan batas: daftar ini bersifat diagnosa diri, bukan pengganti penilaian pengajar. Kesalahan umum: menandai butir sudah dikuasai hanya karena terasa familier. Keterkaitan: menjadi penutup Bab 1 subbab E.
+
+</details>
+
+<details>
+<summary>C. Kriteria Jawaban Utuh pada Soal Integral Lipat</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai kelengkapan jawaban soal integral lipat dari sketsa sampai hasil akhirnya. Cakupan: kriteria adanya sketsa daerah, batas yang benar, faktor Jacobian, satuan, dan pemeriksaan kewajaran. Kedalaman: ditampilkan dua jawaban atas soal yang sama untuk perbandingan mutu. Notasi: penulisan daftar kriteria beserta penulisan contoh pemenuhannya. Asumsi dan batas: kriteria berlaku untuk soal dalam buku ini, bukan seluruh soal kalkulus lanjut. Kesalahan umum: menganggap hasil numerik benar sebagai satu-satunya ukuran mutu jawaban. Keterkaitan: mengonsolidasikan strategi Bab 20 dan jebakan Bab 21.
+
+</details>
+
+<details>
+<summary>D. Jembatan ke Kalkulus Vektor</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat bagaimana integral lipat menjadi landasan bagi kalkulus vektor. Cakupan: gambaran integral permukaan sebagai perluasan penjumlahan pada permukaan melengkung, peran fluks, serta pengenalan teorema integral besar seperti Green, Stokes, dan Divergensi. Kedalaman: bersifat proyeksi yang menautkan konsep tanpa menuntut teknik baru. Notasi: penulisan istilah lanjut secara umum sebagai penanda, bukan bahan ujian. Asumsi dan batas: rincian tiap topik berada di Buku 13 dan buku-buku lanjut di luar seri ini. Kesalahan umum: menganggap teorema integral sekadar kumpulan rumus baru tanpa melihat kesamaan gagasannya. Keterkaitan: menyiapkan pembaca menuju Kalkulus Vektor pada buku berikutnya.
+
+</details>
+
+<details>
+<summary>E. Proyeksi: Analisis Lanjut dan Penerapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan arah pengembangan materi integral lipat pada tingkat lanjut beserta kegunaannya. Cakupan: gambaran penerapan pada fisika medan, teori peluang, dan analisis numerik, ditutup dengan saran langkah belajar lanjut. Kedalaman: ditekankan bahwa banyak persoalan nyata menuntut gabungan integral lipat dengan alat lain. Notasi: penulisan istilah bidang lanjut dan penulisan sumber lanjutan secara umum. Asumsi dan batas: proyeksi bersifat pengantar; keputusan mendalam menuntut sumber lanjutan. Kesalahan umum: menganggap materi lanjut hanya menambah rumus tanpa mengubah cara memandang masalah. Keterkaitan: menutup buku dan menyambung proyeksi seri pada Bab 18 subbab E.
 
 </details>
 
