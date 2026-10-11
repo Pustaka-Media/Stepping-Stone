@@ -109,14 +109,7 @@ Contoh:
 </details>
 
 <details>
-<summary>C. Tabel kode subjek siap produksi</summary>
-
-Kode subjek baru ditambahkan ke tabel ini setelah kesiapan blueprint diverifikasi berdasarkan isi file aktual.
-
-</details>
-
-<details>
-<summary>D. Aturan baca setelah menerima kode</summary>
+<summary>C. Aturan baca setelah menerima kode</summary>
 
 Setelah menerima kode dokumen, agent HANYA membaca:
 
@@ -136,12 +129,12 @@ e. DILARANG membuka berkas blueprint subjek lain dengan alasan apa pun.
 </details>
 
 <details>
-<summary>E. Bila kode tidak dapat dipetakan, berhenti</summary>
+<summary>D. Bila kode tidak dapat dipetakan, berhenti</summary>
 
 Agent WAJIB berhenti dan bertanya kepada Operator, JANGAN menebak, bila:
 
 - kode kategori tidak ada di tabel subbagian B
-- kode subjek tidak ada di tabel subbagian C
+- kode subjek tidak dapat dipetakan ke nama berkas blueprint
 - nomor Buku melebihi jumlah buku di berkas
 - Buku yang ditunjuk ternyata kerangka kosong (0 bab)
 - kode bahasa bukan ID atau EN
