@@ -665,4 +665,176 @@ Sumber: [`Mekanika Kuantum.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_
 | 35 | Simulasi Numerik Sistem Mekanika Kuantum | Belum diverifikasi | | | | |
 | 36 | Fondasi Eksperimental dan Pengujian Dasar Kuantum | Belum diverifikasi | | | | |
 
+### Mekanika
+
+Sumber: [`Mekanika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Mekanika.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Dasar Pengukuran dan Pemodelan Mekanika | Belum diverifikasi | | | | |
+| 02 | Gerak Lurus Tanpa Kalkulus: Posisi, Kecepatan, dan Percepatan | Belum diverifikasi | | | | |
+| 03 | Kinematika Vektor: Gerak dalam Bidang dan Ruang | Belum diverifikasi | | | | |
+| 04 | Hukum Newton dalam Praktik: Diagram Benda Bebas hingga Gaya Semu | Belum diverifikasi | | | | |
+| 05 | Usaha dan Energi: Metode Alternatif Dinamika | Belum diverifikasi | | | | |
+| 06 | Momentum dan Impuls: Analisis Tumbukan dan Pusat Massa | Belum diverifikasi | | | | |
+| 07 | Dinamika Rotasi Benda Tegar | Belum diverifikasi | | | | |
+| 08 | Dari Apel ke Satelit: Gravitasi Newton dan Dinamika Orbit | Belum diverifikasi | | | | |
+| 09 | Getaran dan Bunyi: Osilasi serta Gelombang Mekanik | Belum diverifikasi | | | | |
+| 10 | Mekanika Fluida: Hidrostatika dan Aliran | Belum diverifikasi | | | | |
+| 11 | Mekanika Analitik: Koordinat Umum dan Formulasi Lagrange | Belum diverifikasi | | | | |
+| 12 | Mekanika Klasik: Konsep, Model, dan Batas Berlakunya | Belum diverifikasi | | | | |
+| 13 | Kerangka Acuan dan Transformasi Gerak | Belum diverifikasi | | | | |
+| 14 | Dinamika Sistem Partikel: Pusat Massa dan Kekekalan | Belum diverifikasi | | | | |
+| 15 | Energi pada Sistem Konservatif | Belum diverifikasi | | | | |
+| 16 | Analisis Tumbukan: Impuls, Restitusi, dan Pusat Massa | Belum diverifikasi | | | | |
+| 17 | Mengapa Penari Berputar Lebih Cepat: Momentum Sudut dan Kekekalannya | Belum diverifikasi | | | | |
+| 18 | Rotasi Tiga Dimensi: Tensor Inersia dan Sumbu Utama | Belum diverifikasi | | | | |
+| 19 | Persamaan Euler untuk Rotasi Benda Tegar | Belum diverifikasi | | | | |
+| 20 | Mengapa Giroskop Tidak Jatuh: Presesi dan Momentum Sudut | Belum diverifikasi | | | | |
+| 21 | Prinsip Aksi Terkecil: Kalkulus Variasi dalam Fisika | Belum diverifikasi | | | | |
+| 22 | Mekanika Lagrange: Persamaan Euler-Lagrange dan Penerapannya | Belum diverifikasi | | | | |
+| 23 | Mekanika Hamilton: Persamaan Kanonik dan Ruang Fase | Belum diverifikasi | | | | |
+| 24 | Koordinat Umum dan Kendala dalam Mekanika Analitik | Belum diverifikasi | | | | |
+| 25 | Teorema Noether: Simetri yang Melahirkan Hukum Kekekalan | Belum diverifikasi | | | | |
+| 26 | Gerak Harmonik Sederhana dan Sistem Pegas | Belum diverifikasi | | | | |
+| 27 | Ketika Getaran Mereda: Osilasi Teredam dan Faktor Kualitas | Belum diverifikasi | | | | |
+| 28 | Resonansi: Ketika Gaya Kecil Menghasilkan Getaran Besar | Belum diverifikasi | | | | |
+| 29 | Menemukan Moda Normal: Analisis Osilasi Terkopel dengan Matriks | Belum diverifikasi | | | | |
+| 30 | Kekacauan Deterministik: Pengantar Dinamika Nonlinier | Belum diverifikasi | | | | |
+| 31 | Tegangan, Regangan, dan Hukum Hooke | Belum diverifikasi | | | | |
+| 32 | Teori Elastisitas dan Deformasi Benda Padat | Belum diverifikasi | | | | |
+| 33 | Gelombang dalam Benda Padat: Elastik, Akustik, dan Seismik | Belum diverifikasi | | | | |
+| 34 | Ketika Kolom Tiba-tiba Melengkung: Stabilitas Struktur dan Tekuk | Belum diverifikasi | | | | |
+| 35 | Hidrostatika: Tekanan, Gaya Apung, dan Kestabilan Terapung | Belum diverifikasi | | | | |
+| 36 | Dinamika Fluida: Aliran, Kontinuitas, dan Bernoulli | Belum diverifikasi | | | | |
+
+### Optika
+
+Sumber: [`Optika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Optika.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Dasar-Dasar Optika Geometris | Belum diverifikasi | | | | |
+| 02 | Pemantulan Cahaya dan Pembentukan Bayangan | Belum diverifikasi | | | | |
+| 03 | Pembiasan Cahaya dan Hukum Snellius | Belum diverifikasi | | | | |
+| 04 | Cermin Datar, Cekung, dan Cembung | Belum diverifikasi | | | | |
+| 05 | Lensa Tipis dan Sistem Pembentukan Bayangan | Belum diverifikasi | | | | |
+| 06 | Kombinasi Lensa dan Instrumen Optik | Belum diverifikasi | | | | |
+| 07 | Prisma, Dispersi, dan Spektrum Cahaya | Belum diverifikasi | | | | |
+| 08 | Serat Optik dan Pemantulan Internal Total | Belum diverifikasi | | | | |
+| 09 | Fotometri dan Besaran Radiometrik | Belum diverifikasi | | | | |
+| 10 | Optika Fisis dan Prinsip Huygens-Fresnel | Belum diverifikasi | | | | |
+| 11 | Interferensi Cahaya dan Koherensi | Belum diverifikasi | | | | |
+| 12 | Percobaan Celah Ganda dan Pola Interferensi | Belum diverifikasi | | | | |
+| 13 | Interferometer dan Pengukuran Presisi | Belum diverifikasi | | | | |
+| 14 | Difraksi Fraunhofer dan Fresnel | Belum diverifikasi | | | | |
+| 15 | Kisi Difraksi dan Analisis Spektrum | Belum diverifikasi | | | | |
+| 16 | Polarisasi Cahaya dan Hukum Malus | Belum diverifikasi | | | | |
+| 17 | Birefringensi dan Kristal Optik | Belum diverifikasi | | | | |
+| 18 | Aktivitas Optik dan Rotasi Polarisasi | Belum diverifikasi | | | | |
+| 19 | Gelombang Elektromagnetik dan Sifat Optik Material | Belum diverifikasi | | | | |
+| 20 | Indeks Bias Kompleks dan Absorpsi Cahaya | Belum diverifikasi | | | | |
+| 21 | Optika Fourier dan Pemrosesan Medan Cahaya | Belum diverifikasi | | | | |
+| 22 | Holografi dan Rekonstruksi Gelombang | Belum diverifikasi | | | | |
+| 23 | Laser: Prinsip, Resonator, dan Karakteristik Berkas | Belum diverifikasi | | | | |
+| 24 | Optika Nonlinier dan Interaksi Cahaya-Materi | Belum diverifikasi | | | | |
+| 25 | Optika Kuantum dan Statistik Foton | Belum diverifikasi | | | | |
+| 26 | Detektor Cahaya dan Sistem Pencitraan | Belum diverifikasi | | | | |
+| 27 | Fotografi Ilmiah dan Pembentukan Citra Digital | Belum diverifikasi | | | | |
+| 28 | Optika Mikroskopi dan Batas Resolusi | Belum diverifikasi | | | | |
+| 29 | Optika Teleskop dan Sistem Astronomi | Belum diverifikasi | | | | |
+| 30 | Optika Adaptif dan Koreksi Aberasi | Belum diverifikasi | | | | |
+| 31 | Optika Atmosfer dan Perambatan Cahaya | Belum diverifikasi | | | | |
+| 32 | Optika Terpadu dan Fotonika pada Chip | Belum diverifikasi | | | | |
+| 33 | Metrologi Optik dan Interferometri Permukaan | Belum diverifikasi | | | | |
+| 34 | Tomografi Koherensi Optik untuk Pencitraan | Belum diverifikasi | | | | |
+| 35 | Simulasi Numerik dan Perancangan Sistem Optik | Belum diverifikasi | | | | |
+| 36 | Praktikum Optika: Kalibrasi, Ketidakpastian, dan Analisis Data | Belum diverifikasi | | | | |
+
+### Relativitas
+
+Sumber: [`Relativitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Relativitas.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Pengantar Prinsip Relativitas dan Ruang-Waktu | Belum diverifikasi | | | | |
+| 02 | Postulat Relativitas Khusus dan Kerangka Inersial | Belum diverifikasi | | | | |
+| 03 | Transformasi Lorentz dan Konsekuensi Kinematik | Belum diverifikasi | | | | |
+| 04 | Relativitas Keserentakan dan Sinkronisasi Jam | Belum diverifikasi | | | | |
+| 05 | Dilatasi Waktu dan Paradoks Kembar | Belum diverifikasi | | | | |
+| 06 | Kontraksi Panjang dan Pengukuran Relativistik | Belum diverifikasi | | | | |
+| 07 | Penjumlahan Kecepatan dan Gerak Relativistik | Belum diverifikasi | | | | |
+| 08 | Empat-Vektor dan Geometri Ruang-Waktu Minkowski | Belum diverifikasi | | | | |
+| 09 | Momentum Relativistik dan Energi Partikel | Belum diverifikasi | | | | |
+| 10 | Hubungan Massa-Energi dan Defek Massa | Belum diverifikasi | | | | |
+| 11 | Dinamika Relativistik dan Gaya pada Kecepatan Tinggi | Belum diverifikasi | | | | |
+| 12 | Efek Doppler Relativistik dan Aberasi Cahaya | Belum diverifikasi | | | | |
+| 13 | Paradoks Relativitas dan Eksperimen Pemikiran | Belum diverifikasi | | | | |
+| 14 | Elektrodinamika dalam Kerangka Relativistik | Belum diverifikasi | | | | |
+| 15 | Formulasi Kovarian Hukum Fisika | Belum diverifikasi | | | | |
+| 16 | Prinsip Ekuivalensi dan Dasar Relativitas Umum | Belum diverifikasi | | | | |
+| 17 | Tensor, Metrik, dan Geometri Diferensial untuk Relativitas | Belum diverifikasi | | | | |
+| 18 | Geodesik dan Gerak Bebas dalam Ruang-Waktu Melengkung | Belum diverifikasi | | | | |
+| 19 | Persamaan Medan Einstein dan Sumber Gravitasi | Belum diverifikasi | | | | |
+| 20 | Solusi Schwarzschild dan Lubang Hitam Tak Berotasi | Belum diverifikasi | | | | |
+| 21 | Rotasi Kerr dan Struktur Ruang-Waktu Lubang Hitam | Belum diverifikasi | | | | |
+| 22 | Gelombang Gravitasi dan Sumber Astrofisika | Belum diverifikasi | | | | |
+| 23 | Lensa Gravitasi dan Pembelokan Cahaya | Belum diverifikasi | | | | |
+| 24 | Pergeseran Merah Gravitasi dan Pengujian Relativitas | Belum diverifikasi | | | | |
+| 25 | Presesi Orbit dan Gerak dalam Medan Gravitasi Kuat | Belum diverifikasi | | | | |
+| 26 | Relativitas Umum dalam Kosmologi | Belum diverifikasi | | | | |
+| 27 | Kosmologi Relativistik dan Persamaan Friedmann | Belum diverifikasi | | | | |
+| 28 | Termodinamika Lubang Hitam dan Entropi Bekenstein-Hawking | Belum diverifikasi | | | | |
+| 29 | Radiasi Hawking dan Penguapan Lubang Hitam | Belum diverifikasi | | | | |
+| 30 | Kerangka Acuan Berakselerasi dan Efek Rindler | Belum diverifikasi | | | | |
+| 31 | Prinsip Kausalitas, Kerucut Cahaya, dan Struktur Kausal | Belum diverifikasi | | | | |
+| 32 | Relativitas dan Sistem Navigasi Satelit | Belum diverifikasi | | | | |
+| 33 | Pengujian Eksperimental Relativitas Khusus | Belum diverifikasi | | | | |
+| 34 | Pengujian Presisi Relativitas Umum | Belum diverifikasi | | | | |
+| 35 | Metode Komputasi dan Simulasi Relativistik | Belum diverifikasi | | | | |
+| 36 | Relativitas, Informasi, dan Batas Konseptual Teori | Belum diverifikasi | | | | |
+
+### Termodinamika
+
+Sumber: [`Termodinamika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Termodinamika.md)
+
+| No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
+|---:|---|---|---|---|---|---|
+| 01 | Dasar Termodinamika dan Sistem Termal | Belum diverifikasi | | | | |
+| 02 | Sistem, Keadaan, dan Persamaan Keadaan | Belum diverifikasi | | | | |
+| 03 | Suhu, Kesetimbangan Termal, dan Hukum Nol | Belum diverifikasi | | | | |
+| 04 | Kalor, Kerja, dan Energi Internal | Belum diverifikasi | | | | |
+| 05 | Hukum Pertama Termodinamika dan Neraca Energi | Belum diverifikasi | | | | |
+| 06 | Gas Ideal dan Transformasi Termodinamika | Belum diverifikasi | | | | |
+| 07 | Gas Nyata dan Persamaan Keadaan Realistik | Belum diverifikasi | | | | |
+| 08 | Kapasitas Kalor dan Kalorimetri | Belum diverifikasi | | | | |
+| 09 | Perubahan Fase dan Kalor Laten | Belum diverifikasi | | | | |
+| 10 | Hukum Kedua Termodinamika dan Arah Proses | Belum diverifikasi | | | | |
+| 11 | Entropi dan Ketakterbalikan Proses | Belum diverifikasi | | | | |
+| 12 | Siklus Carnot dan Batas Efisiensi Mesin Kalor | Belum diverifikasi | | | | |
+| 13 | Mesin Kalor, Kulkas, dan Pompa Kalor | Belum diverifikasi | | | | |
+| 14 | Potensial Termodinamika dan Energi Bebas | Belum diverifikasi | | | | |
+| 15 | Relasi Maxwell dan Identitas Termodinamika | Belum diverifikasi | | | | |
+| 16 | Kesetimbangan Fasa dan Diagram Fasa | Belum diverifikasi | | | | |
+| 17 | Campuran, Larutan, dan Potensial Kimia | Belum diverifikasi | | | | |
+| 18 | Termodinamika Reaksi dan Kesetimbangan Kimia | Belum diverifikasi | | | | |
+| 19 | Termodinamika Statistik dan Makna Mikroskopik Entropi | Belum diverifikasi | | | | |
+| 20 | Fluktuasi Termal dan Teori Respons | Belum diverifikasi | | | | |
+| 21 | Termodinamika Tak Setimbang dan Produksi Entropi | Belum diverifikasi | | | | |
+| 22 | Transport Panas dan Konduktivitas Termal | Belum diverifikasi | | | | |
+| 23 | Konveksi, Radiasi Termal, dan Perpindahan Panas | Belum diverifikasi | | | | |
+| 24 | Termodinamika Aliran dan Sistem Terbuka | Belum diverifikasi | | | | |
+| 25 | Eksergi dan Analisis Kualitas Energi | Belum diverifikasi | | | | |
+| 26 | Termodinamika Pembakaran dan Sistem Energi | Belum diverifikasi | | | | |
+| 27 | Termodinamika Mesin dan Siklus Pembangkit | Belum diverifikasi | | | | |
+| 28 | Termodinamika Refrigerasi dan Siklus Pendinginan | Belum diverifikasi | | | | |
+| 29 | Termodinamika Material dan Transisi Fasa | Belum diverifikasi | | | | |
+| 30 | Termodinamika Permukaan dan Kapilaritas | Belum diverifikasi | | | | |
+| 31 | Termodinamika Sistem Kecil dan Skala Nano | Belum diverifikasi | | | | |
+| 32 | Termodinamika Biologis dan Sistem Hidup | Belum diverifikasi | | | | |
+| 33 | Termodinamika Atmosfer dan Proses Iklim | Belum diverifikasi | | | | |
+| 34 | Pengukuran Termal, Sensor, dan Kalibrasi | Belum diverifikasi | | | | |
+| 35 | Simulasi Numerik Proses Termodinamika | Belum diverifikasi | | | | |
+| 36 | Analisis Ketidakpastian dan Studi Kasus Termal | Belum diverifikasi | | | | |
+
 </details>
