@@ -5949,3 +5949,723 @@
 **Simpulan buku:** Respons frekuensi rangkaian pasif dijelaskan lengkap oleh fungsi alih H(jω) yang memuat magnitudo sebagai rasio amplitudo dan fasa sebagai pergeseran sudut. Bahasa desibel mengubah perkalian menjadi penjumlahan dan patokan −3 dB menyatukan titik cut-off dengan titik setengah daya resonansi. Diagram Bode menyajikan kurva melalui asimtot lurus −20 dB per dekade tiap kutub dengan koreksi 3 dB di titik belok, dan setiap gambar wajib diverifikasi dengan perhitungan titik per titik. Empat filter pasif dasar lahir dari dua elemen penyimpan energi: lolos bawah dan lolos atas orde satu dari RC atau RL, lolos pita dari resonansi seri, dan tolak pita dari resonansi paralel, masing-masing dengan prosedur rancangan dari spesifikasi frekuensi. Orde filter menentukan kemiringan roll-off, namun kaskade dan tangga pasif saling membebani sehingga analisisnya wajib sebagai rangkaian utuh, dan batas ini pula yang memisahkan wilayah buku ini dari filter aktif milik berkas Elektronika Analog. Impedansi masukan dan keluaran menjelaskan seluruh efek pembebanan dan menuntun syarat sambungan antar tingkat. Seluruh alat ini berujung pada aplikasi nyata penyaringan riak, kopling sinyal, dan pembagi jalur frekuensi yang rancangannya ditutup dengan verifikasi eksak dan dokumentasi asumsi. Buku 9 akan membawa analisis rangkaian ke kawasan frekuensi dengan alat transformasi yang lebih umum.
 
 </details>
+<details>
+<summary><strong>Buku 9: Induktansi Bersama, Rangkaian Terkopel, dan Transformator Ideal</strong></summary>
+
+**Fokus:** Induktansi bersama antar kumparan, koefisien kopling, konvensi tanda titik, persamaan rangkaian terkopel dalam domain fasor, energi kumparan terkopel, hubungan seri mendukung dan menentang, analisis dengan metode standar, transformator ideal, rasio lilitan, refleksi impedansi, penyekatan dan penyamaan impedansi, autotransformator ideal, serta kopling sinyal.
+
+**Posisi dalam seri:** Buku kesembilan dari dua belas; memperluas induktansi diri Buku 3 Bab 3 menjadi kopling antar kumparan, menyediakan model transformator ideal yang dipakai konteks tiga fasa Buku 10, dan menunaikan rujukan maju Buku 1 sampai Buku 8 tentang induktansi bersama, energi kumparan terkopel, koefisien kopling, dan transformator ideal; verifikasi laboratoriumnya menjadi Buku 12.
+
+**Prasyarat:** Buku 3 seluruhnya khususnya induktansi dan reaktansi Bab 3, gabungan impedansi Bab 5 sampai Bab 9, dan model elemen nyata Bab 14; Buku 4 khususnya analisis mesh dan node Bab 5 dan Bab 6, sumber terkendali Bab 8, dan transfer daya maksimum Bab 12; Buku 2 untuk aljabar kompleks; Buku 5 untuk daya dan energi.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 8 jalur inti teori kopling dan analisis; Bab 9 sampai Bab 12 transformator ideal dan empat kemampuan utamanya; Bab 13 autotransformator; Bab 14 penerapan sinyal; Bab 15 studi kasus berangka.
+
+**Capaian pembelajaran:** Pembaca mampu menghitung induktansi bersama dan koefisien kopling, menentukan polaritas tegangan imbas dengan konvensi titik, menyusun dan menyelesaikan persamaan fasor rangkaian terkopel, memverifikasi energi dan batas induktansi bersama, menentukan M melalui pengukuran seri, menerapkan transformator ideal untuk rasio tegangan dan arus serta refleksi impedansi, merancang penyamaan impedansi, dan mengenali batas model ideal.
+
+**Batas cakupan:** Konstruksi inti, rangkaian ekivalen transformator nyata, uji tanpa beban, uji hubung singkat, dan efisiensi milik berkas Transformator; pengukuran rasio dan polaritas di laboratorium milik Buku 12; sistem tiga fasa dengan transformator milik Buku 10; kopling magnetik sebagai sumber interferensi dan kompatibilitas elektromagnetik di luar cakupan seri ini.
+
+<details>
+<summary><strong>Bab 1: Induktansi Diri dan Fluks Magnet: Tinjauan Ulang</strong></summary>
+
+**Fokus bab:** Menyegarkan induktansi diri, tegangan imbas, dan energi induktor sebagai fondasi kopling.
+
+**Capaian bab:** Pembaca mampu menjelaskan fluks kumparan, definisi L, tegangan imbas diri, energi tersimpan, dan faktor penentu nilai L.
+
+**Batas bab:** Tinjauan ulang satu kumparan; kopling dua kumparan mulai Bab 2; detail bahan dan konstruksi inti milik berkas Transformator.
+
+<details>
+<summary>A. Fluks Magnet yang Dihasilkan Arus Kumparan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan asal fluks magnet kumparan sebagai akar fenomena induktansi. Cakupan: arus yang mengalir pada kumparan N lilitan menghasilkan fluks magnet Φ searah kaidah tangan kanan; fluks total yang dilingkupi kumparan adalah NΦ karena setiap lilitan dilalui fluks yang hampir sama; ketergantungan besar fluks pada arus, jumlah lilitan, dan sifat medium inti; pernyataan bahwa seluruh teori bab-bab berikut berdasar pada hubungan sebab-akibat arus ke fluks ini; dan latihan menalar akibat melipatduakan arus dan lilitan terhadap fluks. Kedalaman: dua latihan penalaran proporsional. Notasi: Φ weber didefinisikan pada kemunculan pertama; N jumlah lilitan tanpa satuan; I ampere. Asumsi dan batas: medium dianggap linier sehingga fluks sebanding arus; saturasi inti membuat hubungan tak linier dan menjadi catatan berkas Transformator. Kesalahan umum: mengira fluks hanya ada di dalam inti padahal sebagian kecil bocor ke udara yang justru menjadi konsep fluks bocor Bab 3. Keterkaitan: menyambung Buku 3 Bab 3 subbab A; induktansi dirinya subbab B; perluasannya ke kumparan kedua menjadi Bab 2 subbab A.
+
+</details>
+
+<details>
+<summary>B. Definisi Induktansi Diri L = NΦ/I dan Satuan Henry</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai definisi induktansi diri dari perbandingan fluks dan arus. Cakupan: definisi L = NΦ/I sebagai konstanta proporsionalitas antara fluks yang dilingkupi dan arus penyebabnya; satuan henry yaitu weber per ampere atau volt sekon per ampere; contoh menghitung L untuk kumparan N = 500 dengan Φ = 0,2 mWb pada I = 1 A yaitu 0,1 H; penafsiran L besar berarti fluks besar per satuan arus karena inti atau geometri yang efektif; dan latihan menghitung L dan N dari tiga data berbeda. Kedalaman: tiga latihan dua arah dengan konversi satuan. Notasi: L henry; Φ miliweber dikonversi eksplisit; N tanpa satuan; rumus dinyatakan pada kemunculan pertama. Asumsi dan batas: definisi mengandaikan linieritas; pada inti feromagnetik L berubah terhadap arus dan nilai lembar data adalah hampiran kecil-sinyal yang perlu verifikasi lembar data pabrikan. Kesalahan umum: memasukkan Φ dalam miliweber tanpa konversi sehingga L salah seribu kali. Keterkaitan: memakai subbab A; tegangan imbasnya subbab C; padanan dua kumparannya menjadi M pada Bab 2 subbab B.
+
+</details>
+
+<details>
+<summary>C. Tegangan Imbas akibat Perubahan Arus Sendiri (menyambung Buku 3 Bab 3)</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan tegangan imbas diri dalam domain waktu dan fasor. Cakupan: hukum imbas bahwa tegangan pada induktor v = L di/dt sebagai tinjauan ulang Buku 3 Bab 3 subbab B; bentuk fasornya V = jωL I yang menjadi alat kerja seluruh buku ini; tafsiran bahwa pada arus searah tunak induktor berperilaku hubung singkat dan pada frekuensi tinggi menentang; contoh menghitung V untuk L = 0,1 H pada I = 2 ∠ 0° A dan 50 Hz yaitu sekitar 62,8 ∠ 90° volt; dan latihan menghitung tegangan imbas diri tiga kasus frekuensi. Kedalaman: tiga latihan fasor dengan satu contoh lengkap. Notasi: v = L di/dt untuk sesaat dan V = jωL I untuk fasor dibedakan tegas; ω rad/s; tegangan volt dengan sudut. Asumsi dan batas: L tetap; tanda tegangan mengikuti konvensi pasif yang sudah ditetapkan Buku 1 dan Buku 3. Kesalahan umum: memakai rumus fasor untuk arus yang berubah tak sinusoidal. Keterkaitan: menyambung Buku 3 Bab 3; tegangan imbas dari arus kumparan LAIN menjadi Bab 2 subbab D dan polaritasnya Bab 4.
+
+</details>
+
+<details>
+<summary>D. Energi yang Tersimpan dalam Induktor: W = ½ L I²</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung energi tersimpan induktor sebagai bekal energi kopling. Cakupan: rumus W = ½ L I² joule sebagai tinjauan ulang Buku 5 Bab 9 subbab D; contoh menghitung energi untuk L = 0,1 H pada arus efektif 2 A yaitu 0,2 joule dengan catatan bahwa I di sini arus sesaat dan untuk sinusoidal energi berdenyut di sekitar nilai rata-ratanya; penegasan bahwa energi tak pernah negatif karena L positif dan I kuadrat; peran energi sebagai pemeriksa kewajaran yang diperluas ke dua kumparan pada Bab 6; dan latihan menghitung energi tiga induktor. Kedalaman: tiga latihan dengan satu catatan denyut energi. Notasi: W joule; L henry; I ampere; nilai rata-rata ½ L I_rms² dinyatakan sebagai besaran yang dipakai Bab 6. Asumsi dan batas: rumus untuk L tetap; energi pada inti saturasi lebih kecil dari rumus dan menjadi wilayah berkas Transformator. Kesalahan umum: memakai amplitudo puncak alih-alih arus efektif sehingga energi tertaksir dua kali. Keterkaitan: memakai Buku 5 Bab 9; perluasan suku kopling menjadi Bab 6 subbab A; bahaya energi tersimpan pada kapasitor dan induktor besar dirujuk Buku 6 Bab 13 dan Buku 12 Bab 13.
+
+</details>
+
+<details>
+<summary>E. Faktor Geometri dan Bahan Inti yang Menentukan Nilai L (gambaran; detail milik berkas Transformator)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebut faktor penentu nilai L dan mengetahui batas pembahasan buku ini. Cakupan: gambaran bahwa L ditentukan jumlah lilitan kuadratik, luas penampang inti, panjang jalur magnet, dan permeabilitas bahan inti; contoh kualitatif bahwa inti feromagnetik memperbesar L ratusan sampai ribuan kali terhadap inti udara; pengenalan istilah permeabilitas relatif tanpa perhitungan rangkaian magnet karena rinciannya milik berkas Transformator; pernyataan pagar bahwa konstruksi inti, jenis bahan, dan desain magnetik tidak dibahas di seri ini; dan latihan mengurutkan empat modifikasi kumparan menurut efeknya pada L. Kedalaman: empat latihan urutan efek dengan alasan kualitatif. Notasi: permeabilitas disebut sebagai istilah satu kali; efek dinyatakan arah naik atau turun tanpa angka faktor karena angka bahan nyata perlu verifikasi lembar data pabrikan. Asumsi dan batas: gambaran kualitatif; perhitungan rangkaian magnet penuh milik berkas Transformator. Kesalahan umum: mengira L hanya ditentukan lilitan padahal bahan inti faktor pengali terbesarnya. Keterkaitan: melengkapi Buku 3 Bab 14 subbab C model frekuensi tinggi; nilai L hasil pabrik dipakai apa adanya di Bab 2 sampai Bab 8; detail inti milik berkas Transformator.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Induktansi Bersama antara Dua Kumparan</strong></summary>
+
+**Fokus bab:** Konsep induktansi bersama M, sifat timbal baliknya, dan tegangan imbas silang antar dua kumparan.
+
+**Capaian bab:** Pembaca mampu menghitung M dari data fluks, memakai sifat M₁₂ = M₂₁, dan menghitung tegangan imbas pada kumparan kedua.
+
+**Batas bab:** Dua kumparan linier; ukuran keterkaitan fluks menjadi Bab 3; polaritas tegangan imbas menjadi Bab 4.
+
+<details>
+<summary>A. Fluks Kumparan Pertama yang Memotong Kumparan Kedua</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan fluks sendiri dan fluks bersama antara dua kumparan. Cakupan: gambaran dua kumparan berdekatan sehingga sebagian fluks Φ₁ dari arus I₁ memotong juga lilitan kumparan kedua sebagai fluks bersama Φ₁₂; pembedaan Φ₁₂ dari fluks bocor yaitu bagian Φ₁ yang tidak mencapai kumparan kedua; pernyataan bahwa hanya fluks bersama yang menimbulkan tegangan imbas di kumparan kedua; contoh kualitatif kumparan pada inti besi tertutup yang hampir seluruh fluksnya bersama melawan dua kumparan berjauhan yang hampir seluruhnya bocor; dan latihan mengklasifikasikan empat situasi sebagai kopling kuat atau lemah. Kedalaman: empat latihan klasifikasi dengan alasan jalur fluks. Notasi: Φ₁ fluks sendiri dan Φ₁₂ fluks bersama didefinisikan pada kemunculan pertama dengan indeks yang dipakai konsisten; weber sebagai satuan. Asumsi dan batas: dua kumparan; kopling tiga kumparan atau lebih mengikuti pola yang sama dengan lebih banyak pasangan dan tidak dibahas. Kesalahan umum: menganggap seluruh fluks kumparan pertama sampai ke kumparan kedua. Keterkaitan: memakai fluks Bab 1 subbab A; besaran rasionya menjadi k pada Bab 3; kuantifikasi M subbab B.
+
+</details>
+
+<details>
+<summary>B. Definisi Induktansi Bersama M = N₂Φ₁₂/I₁ dan Satuan Henry</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung induktansi bersama dari data fluks dan memakainya dua arah. Cakupan: definisi M₁₂ = N₂Φ₁₂/I₁ sebagai fluks bersama yang dilingkupi kumparan kedua per satuan arus penyebab di kumparan pertama; satuan henry yang sama dengan L; contoh menghitung M untuk N₂ = 200, Φ₁₂ = 0,2 mWb, dan I₁ = 1 A yaitu 40 mH yang menjadi angka contoh konsisten buku ini bersama L₁ = 100 mH dan L₂ = 25 mH; arah balik menghitung fluks bersama dari M dan arus; dan latihan menghitung M tiga data serta satu arah balik. Kedalaman: tiga latihan dua arah dengan konversi satuan. Notasi: M henry atau milihenry; indeks 12 dibaca dari kumparan satu ke dua; Φ₁₂ miliweber dikonversi eksplisit. Asumsi dan batas: linieritas sehingga M konstan terhadap arus; pada inti saturasi M efektif turun yang menjadi catatan berkas Transformator. Kesalahan umum: menukar N pembilang sehingga memakai N₁ padahal yang dilingkupi fluks bersama adalah lilitan kumparan penerima. Keterkaitan: memakai subbab A dan pola definisi Bab 1 subbab B; sifat timbal baliknya subbab C dan tegangan imbasnya subbab D.
+
+</details>
+
+<details>
+<summary>C. Sifat Timbal Balik Induktansi Bersama: M₁₂ = M₂₁</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai sifat timbal balik sehingga cukup satu M untuk sepasang kumparan. Cakupan: pernyataan bahwa untuk medium linier M₁₂ = M₂₁ = M sehingga arah penyebab tidak mengubah nilainya; penerimaan sebagai sifat yang dibuktikan di berkas Analisis Rangkaian Listrik melalui kekekalan energi sedangkan buku ini memakainya sebagai alat; konsekuensi praktis bahwa pengukuran M dapat dilakukan dari sisi mana pun yang menjadi dasar metode seri Bab 7; contoh memeriksa konsistensi M dari dua arah data fluks pada pasangan kumparan contoh buku ini; dan latihan memeriksa timbal balik tiga pasangan data. Kedalaman: tiga latihan pemeriksaan dengan satu contoh penuh. Notasi: M tunggal tanpa indeks setelah sifat ini ditetapkan; bukti disebut sebagai rujukan berkas bukan diulang. Asumsi dan batas: berlaku untuk medium linier tanpa bahan magnetik bergantung arah; kasus nonlinier di luar cakupan. Kesalahan umum: menyangka M₁₂ dan M₂₁ dua besaran berbeda sehingga persamaan rangkaian ditulis dengan dua parameter. Keterkaitan: memakai subbab B; bukti formal milik berkas Analisis Rangkaian Listrik; pemakaian satu M dalam persamaan menjadi Bab 5 dan energi Bab 6.
+
+</details>
+
+<details>
+<summary>D. Tegangan Imbas pada Kumparan Kedua akibat Arus Pertama</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung tegangan imbas silang dalam domain waktu dan fasor. Cakupan: hukum imbas silang bahwa v₂ = M di₁/dt untuk domain waktu dan V₂ = jωM I₁ untuk domain fasor; contoh menghitung tegangan pada kumparan kedua dengan M = 40 mH, I₁ = 2 ∠ 0° A, dan 50 Hz yaitu ωM sekitar 12,57 ohm sehingga V₂ sekitar 25,1 ∠ 90° volt; pernyataan bahwa besar dan tanda sudutnya bergantung polaritas lilitan yang konvensinya belum ditetapkan sampai Bab 4 sehingga contoh ini mengandaikan polaritas penjumlahan; penegasan bahwa kumparan kedua terbuka tidak memengaruhi pernyataan ini karena tegangan imbas ditentukan arus sisi pertama; dan latihan menghitung tegangan imbas silang tiga kasus frekuensi. Kedalaman: tiga latihan fasor dengan satu catatan polaritas. Notasi: jωM I ohm kali ampere menjadi volt; indeks 2 untuk sisi penerima dan 1 untuk sisi penyebab konsisten; sudut derajat. Asumsi dan batas: arus sisi pertama sinusoidal tunak; tanda sebenarnya menunggu konvensi titik Bab 4 dan sampai itu hasil dibaca sebagai besar. Kesalahan umum: menghitung tegangan imbas silang dengan ωL padahal pengalinya ωM. Keterkaitan: memakai M subbab B dan pola Bab 1 subbab C; tandanya menjadi Bab 4 dan suku kopling persamaan lengkap Bab 5.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Induktansi Bersama dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan M lengkap satu pasangan kumparan dari data geometri sampai tegangan imbas. Cakupan: kasus dua kumparan pada inti bersama dengan N₁ = 500, N₂ = 200, fluks inti Φ = 0,2 mWb pada I₁ = 1 A, dan faktor bocor bahwa 90 persen fluks kumparan pertama memotong kumparan kedua; perhitungan L₁ = N₁Φ/I₁ = 100 mH; fluks bersama Φ₁₂ = 0,18 mWb; perhitungan M = N₂Φ₁₂/I₁ = 36 mH; perhitungan tegangan imbas pada kumparan kedua terbuka untuk i₁ = 2 sin(ωt) A pada 50 Hz yaitu amplitudo ωM I sekitar 22,6 volt; pemeriksaan konsistensi dengan menghitung juga L₂ dari asumsi bocor yang sama; dan latihan menghitung M dan tegangan imbas untuk dua data inti berbeda. Kedalaman: satu kasus penuh enam langkah dan dua latihan. Notasi: fluks persen bocor dinyatakan faktor 0,9; M dan L milihenry; tegangan imbas volt amplitudo dan efektif dibedakan. Asumsi dan batas: bocor 10 persen dinyatakan sebagai data contoh; pengukuran bocor nyata perlu verifikasi pengukuran lapangan per unit. Kesalahan umum: memakai fluks total untuk M padahal yang masuk hanya fluks bersama. Keterkaitan: merangkum Bab 2; rasio fluks bersama ini dikuantifikasi sebagai k pada Bab 3 subbab A; angka 36 mH dan 100 mH menjadi bahan contoh Bab 5 dan Bab 6.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Koefisien Kopling k dan Rentangnya</strong></summary>
+
+**Fokus bab:** Koefisien kopling k sebagai ukuran keterkaitan fluks, batas fisiknya, dan pemakaiannya menghitung M.
+
+**Capaian bab:** Pembaca mampu menghitung k, menafsirkan ujung-ujung rentangnya, dan menghitung M dari k dengan L₁ dan L₂.
+
+**Batas bab:** k untuk dua kumparan linier; penurunan batas dari energi menjadi Bab 6 subbab D; EMC sebagai konteks terapan di luar cakupan seri.
+
+<details>
+<summary>A. Definisi k = M/√(L₁L₂) sebagai Ukuran Keterkaitan Fluks</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung koefisien kopling dan menafsirkannya sebagai rasio fluks. Cakupan: definisi k = M/√(L₁L₂) tanpa satuan sebagai ukuran seberapa rapat kedua kumparan berbagi fluks; contoh menghitung k untuk L₁ = 100 mH, L₂ = 25 mH, dan M = 36 mH dari Bab 2 subbab E yaitu 36/√(2500) = 36/50 = 0,72; hubungan k dengan rasio fluks bersama terhadap fluks sendiri untuk kasus bocor searah; penafsiran k dekat 1 sebagai inti bersama tertutup dan k kecil sebagai kumparan berjauhan atau inti udara; dan latihan menghitung k empat pasangan komponen. Kedalaman: empat latihan dengan satu contoh penuh dari kasus Bab 2. Notasi: k huruf kecil tanpa satuan dibedakan dari konstanta lain; akar √(L₁L₂) ditulis polos; hasil dua desimal. Asumsi dan batas: definisi untuk pasangan kumparan linier; k pada perangkat nyata bervariasi terhadap frekuensi dan posisi yang pengukurannya perlu verifikasi lembar data pabrikan. Kesalahan umum: menghitung k dari L saja tanpa M atau menganggap k bersatuan henry. Keterkaitan: memakai Bab 2 subbab E; batas rentangnya subbab B; perhitungan M arah balik subbab D.
+
+</details>
+
+<details>
+<summary>B. Batas Fisik 0 ≤ k ≤ 1 dan Makna Setiap Ujungnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa k terbatas antara nol dan satu beserta makna kedua ujungnya. Cakupan: makna k = 0 yaitu tidak ada fluks bersama sehingga M = 0 dan kedua kumparan bebas magnetik; makna k = 1 yaitu seluruh fluks masing-masing kumparan memotong kumparan lain yang hanya mungkin secara ideal karena selalu ada bocor; pernyataan bahwa k lebih dari 1 tidak fisis dan penurunannya dari syarat energi nonnegatif menjadi Bab 6 subbab D; contoh tiga tingkat kopling nyata secara kualitatif yaitu inti tertutup mendekati 0,95 sampai 0,99, inti batang sekitar 0,2 sampai 0,6, dan kumparan udara berjauhan di bawah 0,1 yang rentang angkanya perlu verifikasi literatur bahan; dan latihan mengklasifikasikan empat nilai k ke tingkat koplingnya. Kedalaman: empat latihan klasifikasi dengan satu rujukan penurunan energi. Notasi: pertidaksamaan 0 ≤ k ≤ 1 ditulis polos; rentang contoh dinyatakan kualitatif dengan penanda verifikasi. Asumsi dan batas: angka tingkat kopling nyata adalah gambaran dan bukan tabel baku; pengukuran k per perangkat menjadi Bab 7 subbab C dan Buku 12. Kesalahan umum: menerima hasil hitung k = 1,2 tanpa curiga bahwa ada data atau hitungan yang salah. Keterkaitan: memakai subbab A; bukti batas dari energi Bab 6 subbab C dan D; nilai k menjadi bahan rancangan Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>C. Kopling Ketat pada Inti Besi dan Kopling Longgar pada Inti Udara</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih jenis kopling sesuai kebutuhan rangkaian. Cakupan: karakteristik kopling ketat inti besi yaitu k tinggi, M besar, dan cocok untuk transformator daya yang memindahkan daya besar; karakteristik kopling longgar inti udara yaitu k rendah, linier sempurna tanpa saturasi, dan cocok untuk aplikasi sinyal dan penalaan; contoh penerapan masing-masing yaitu transformator catu daya melawan kumparan penala Buku 7 dan transformator frekuensi radio gambaran; pernyataan bahwa model rangkaian keduanya sama dan yang berbeda hanya nilai parameternya; dan latihan memilih jenis kopling untuk empat kebutuhan. Kedalaman: empat latihan pemilihan dengan alasan satu kalimat. Notasi: jenis dinamai kopling ketat dan kopling longgar konsisten; k dinyatakan rentangnya tanpa angka baku. Asumsi dan batas: transformator daya nyata dengan rugi dan saturasi milik berkas Transformator; buku ini memakai model idealnya mulai Bab 9. Kesalahan umum: memakai transformator inti besi untuk penalaan frekuensi lalu heran induktansinya berubah terhadap arus karena saturasi. Keterkaitan: memakai subbab A dan B; model ideal kopling ketat menjadi Bab 9; penerapan sinyal longgar menjadi Bab 14.
+
+</details>
+
+<details>
+<summary>D. Menghitung M dari k, L₁, dan L₂ yang Diketahui</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai arah balik definisi k sebagai jalur perancangan. Cakupan: penyusunan M = k√(L₁L₂) dari definisi subbab A; contoh menghitung M untuk L₁ = 100 mH, L₂ = 25 mH, dan k = 0,8 yaitu 0,8 × 50 = 40 mH sebagai pasangan angka contoh utama buku ini; contoh kedua k = 0,5 yang memberi M = 25 mH sebagai pembanding; pemakaian arah ini pada perancangan yaitu menetapkan k target melalui penempatan kumparan lalu memperoleh M yang dibutuhkan; dan latihan menghitung M empat kombinasi k dengan L. Kedalaman: empat latihan dengan dua contoh terpecahkan. Notasi: M milihenry hasil; k dua desimal; √(L₁L₂) sebagai rata-rata geometrik disebut satu kali. Asumsi dan batas: L₁ dan L₂ dianggap diketahui dari pengukuran atau lembar data; k hasil taksiran geometri yang ketepatannya perlu verifikasi pengukuran lapangan. Kesalahan umum: memakai rata-rata aritmetik L₁ dan L₂ alih-alih akar hasil kalinya. Keterkaitan: memakai subbab A; angka 40 mH menjadi contoh konsisten Bab 5, Bab 6, dan Bab 8; pengukuran M nyata melalui metode seri Bab 7 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Koefisien Kopling dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan k lengkap satu kasus pengukuran dan satu kasus perancangan. Cakupan: kasus pengukuran yaitu dua kumparan terukur L₁ = 100 mH dan L₂ = 25 mH dengan M terukur 36 mH dari metode Bab 7 sehingga k = 0,72 lalu ditafsirkan sebagai inti bersama dengan bocor berarti; kasus perancangan yaitu kebutuhan M = 40 mH pada pasangan L yang sama sehingga k target 0,8 yang menuntut perbaikan jalur fluks misalnya inti lebih tertutup; perhitungan fluks bersama yang sesuai untuk masing-masing k sebagai pemeriksaan silang melalui definisi Bab 2; perbandingan kedua kasus dalam satu senarai keputusan; dan latihan menghitung k dan menafsirkan untuk tiga data pengukuran. Kedalaman: tiga latihan pengukuran-tafsiran dengan dua kasus terpecahkan. Notasi: k dua desimal; M terukur dan M target dibedakan; fluks bersama miliweber hasil pemeriksaan silang. Asumsi dan batas: M terukur dianggap dari prosedur Bab 7 subbab C yang ketelitiannya dibatasi alat dan menjadi Buku 12. Kesalahan umum: menafsirkan k 0,72 sebagai buruk padahal untuk inti sederhana nilai itu wajar; tafsiran wajib dibandingkan dengan konstruksi yang dimaksud. Keterkaitan: merangkum Bab 2 dan Bab 3; metode pengukuran M menjadi Bab 7; k sebagai asumsi rancangan diperiksa ulang pada Bab 15 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Konvensi Tanda Titik (Dot Convention)</strong></summary>
+
+**Fokus bab:** Konvensi titik sebagai penentu polaritas tegangan imbas dan tanda suku kopling.
+
+**Capaian bab:** Pembaca mampu menafsirkan tanda titik, menentukan polaritas dari arah arus, dan menetapkan tanda ±jωM dengan benar.
+
+**Batas bab:** Konvensi untuk dua kumparan linier; penandaan titik fisik pada transformator nyata dan ujinya milik Buku 12 dan berkas Transformator.
+
+<details>
+<summary>A. Makna Fisis Tanda Titik pada Terminal Kumparan</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan tanda titik sebagai pernyataan polaritas sesaat yang konsisten. Cakupan: makna bahwa titik menandai terminal yang sesaat berpotensial sama polaritasnya ketika fluks bersama berubah; asal fisis titik dari arah lilitan kumparan terhadap inti yang menentukan arah fluks; pernyataan bahwa titik adalah kesepakatan gambar bukan sifat alat sehingga sekali ditetapkan wajib dipakai konsisten; contoh membaca dua kumparan bertitik pada ujung atas sebagai polaritas searah; dan latihan menafsirkan polaritas sesaat empat gambar verbal. Kedalaman: empat latihan tafsiran dengan alasan arah fluks. Notasi: tanda titik dinyatakan sebagai penanda pada terminal; polaritas sesaat dibedakan dari polaritas tetap arus searah. Asumsi dan batas: gambar verbal menggantikan skema karena buku tanpa gambar; penandaan fisik terminal transformator nyata diukur dengan prosedur Buku 12. Kesalahan umum: mengira titik menandai terminal positif permanen padahal maknanya hanya kesamaan polaritas sesaat. Keterkaitan: memakai fluks bersama Bab 2 subbab A; aturan polaritasnya subbab B dan tanda suku koplingnya subbab D.
+
+</details>
+
+<details>
+<summary>B. Aturan Menentukan Polaritas Tegangan Imbas dari Arah Arus</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan baku hubungan arah arus dan polaritas tegangan imbas. Cakupan: aturan pertama bahwa arus yang MASUK titik kumparan pertama menimbulkan tegangan imbas POSITIF pada titik kumparan kedua; aturan kedua bahwa arus yang KELUAR titik menimbulkan tegangan negatif pada titik; penyatuan kedua aturan dalam satu kalimat kerja yaitu tanda tegangan imbas di titik mengikuti tanda masuk-keluarnya arus di titik kumparan penyebab; contoh menerapkan aturan pada kasus arus sinusoidal masuk titik di puncak positifnya; dan latihan menentukan polaritas empat konfigurasi arah arus. Kedalaman: empat latihan penerapan aturan. Notasi: masuk titik dan keluar titik sebagai istilah baku konsisten; positif berarti potensial terminal bertitik lebih tinggi dinyatakan eksplisit. Asumsi dan batas: aturan untuk konvensi pasif yang sudah dipakai seluruh seri; kombinasi dengan arah referensi tegangan sembarang dikerjakan di subbab D. Kesalahan umum: menerapkan aturan pada arah arus acak tanpa menetapkan lebih dahulu arah referensi arus di gambar rangkaian. Keterkaitan: memakai subbab A; kasus lengkap masuk dan keluar subbab C; penerapan ke suku persamaan Bab 5 subbab C.
+
+</details>
+
+<details>
+<summary>C. Dua Kasus: Arus Masuk Titik dan Arus Keluar Titik</summary>
+
+**Brief:** Tujuan: pembaca dapat mengerjakan kedua kasus arah arus terhadap titik secara berdampingan agar kontrasnya tegas. Cakupan: kasus satu arus i₁ masuk titik kumparan satu sehingga v₂ imbas positif di titik kumparan dua yang ditulis v₂ = +M di₁/dt; kasus dua arus i₁ keluar titik sehingga v₂ negatif di titik yang ditulis v₂ = −M di₁/dt; penegasan bahwa kedua kasus hanya berbeda tanda dan besarnya tetap M dikali laju perubahan arus; contoh fasor kedua kasus yaitu V₂ = +jωM I₁ melawan V₂ = −jωM I₁ untuk arus referensi sama; dan latihan menulis persamaan kedua kasus untuk empat pasangan arah. Kedalaman: empat latihan penulisan persamaan bertanda. Notasi: tanda + dan − di depan M atau jωM ditulis eksplisit tiap persamaan; arah arus dinyatakan masuk atau keluar titik bukan kiri kanan. Asumsi dan batas: pasangan tanda berlaku per kumparan penyebab; dua penyebab sekaligus dijumlahkan sesuai superposisi yang menjadi Bab 5. Kesalahan umum: mengubah besar M padahal yang berubah hanya tandanya. Keterkaitan: memakai subbab B; bentuk fasornya menjadi suku kopling Bab 5 subbab A dan B; latihan gabungannya subbab F.
+
+</details>
+
+<details>
+<summary>D. Menetapkan Tanda Positif atau Negatif pada Suku jωM</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan tanda suku kopling dalam persamaan fasor secara sistematis. Cakupan: prosedur tiga langkah yaitu tetapkan arah referensi arus tiap kumparan, periksa apakah arus masuk atau keluar titik, lalu tulis suku ±jωM I dengan tanda sesuai aturan subbab B dan C; kasus kedua arus sama-sama masuk titik sehingga kedua suku kopling positif; kasus campuran satu masuk satu keluar sehingga satu suku positif dan lainnya negatif; contoh menetapkan tanda untuk pasangan angka buku ini M = 40 mH pada 50 Hz yaitu jωM = +j12,57 ohm atau −j12,57 ohm menurut kasusnya; dan latihan menetapkan tanda empat konfigurasi dua arus. Kedalaman: empat latihan dengan satu contoh angka. Notasi: suku kopling ditulis ±jωM I₁ dan ±jωM I₂ berpasangan silang; nilai ohm untuk ωM disebut reaktansi bersama. Asumsi dan batas: prosedur mengandaikan titik sudah tergambar; bila titik tidak diketahui polaritas wajib diukur dahulu dengan prosedur Buku 12. Kesalahan umum: menetapkan tanda dari posisi geometrik kumparan di gambar padahal penentunya hanya titik dan arah arus. Keterkaitan: memakai subbab B dan C; hasil tanda masuk persamaan lengkap Bab 5; kesalahan penempatan titik subbab E.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum Penempatan Tanda Titik dan Akibatnya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali gejala salah titik dan memeriksa ulang rangkaian terkopel secara mandiri. Cakupan: kesalahan pertama titik tertukar antara dua terminal satu kumparan sehingga seluruh suku kopling berubah tanda dan arus hasil berlawanan fasa; kesalahan kedua hanya satu dari dua kumparan yang diberi titik sehingga persamaan tidak konsisten; gejala terukur yaitu hasil perhitungan daya atau fasa yang janggal misalnya daya negatif pada beban pasif; prosedur periksa yaitu ulangi penetapan tanda dengan arah arus referensi berbeda dan pastikan besaran hasil tidak berubah; contoh satu kasus salah titik dengan selisih hasil yang dihitung; dan latihan mendiagnosis tiga cuplikan persamaan terkopel. Kedalaman: tiga latihan diagnosis dengan satu kasus selisih angka. Notasi: gejala dinyatakan besaran yang menyimpang dan arahnya; periksa ulang dinyatakan prosedur dua langkah. Asumsi dan batas: diagnosis dari persamaan; pada alat nyata pemeriksaan polaritas memakai sumber dan voltmeter sesuai prosedur Buku 12. Kesalahan umum: memperbaiki hasil dengan membalik angka bukan dengan memeriksa ulang tanda titik. Keterkaitan: memakai subbab B sampai D; pemeriksaan kewajaran daya menjadi Bab 8 subbab D; pengukuran polaritas laboratorium Buku 12.
+
+</details>
+
+<details>
+<summary>F. Latihan Menentukan Polaritas pada Beberapa Konfigurasi Kumparan</summary>
+
+**Brief:** Tujuan: pembaca dapat melatih penentuan polaritas pada ragam konfigurasi sampai prosedurnya otomatis. Cakupan: latihan satu dua kumparan seri saling mendukung yang titik-titiknya berurutan; latihan dua dua kumparan seri saling menentang sebagai pembanding tanda; latihan tiga kumparan paralel dengan titik pada simpul yang sama; latihan empat tiga kumparan berjajar dengan dua penyebab arus sehingga suku imbas di kumparan tengah berjumlah; kunci singkat tiap latihan berupa tanda suku koplingnya; dan pengaitan latihan tiga dan empat ke kombinasi nyata pada transformator ber sadapan yang gambaran lanjutannya Bab 13. Kedalaman: empat latihan dengan kunci tanda per latihan. Notasi: konfigurasi dinyatakan urutan hubungan dan letak titik secara verbal; hasil latihan berupa tanda + atau − pada suku jωM. Asumsi dan batas: latihan memakai titik yang sudah diberikan; penentuan titik dari arah lilitan fisik menjadi latihan lanjutan berkas Transformator. Kesalahan umum: pada latihan empat menjumlahkan besar tanpa tanda sehingga suku yang saling menentang hilang. Keterkaitan: merangkum Bab 4; tanda hasil latihan menjadi masukan persamaan Bab 5 subbab C dan analisis Bab 8.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Persamaan Rangkaian Terkopel dalam Domain Fasor</strong></summary>
+
+**Fokus bab:** Menyusun persamaan tegangan kumparan terkopel lengkap dengan suku ±jωM dan menyelesaikannya sebagai sistem fasor.
+
+**Capaian bab:** Pembaca mampu menulis kedua persamaan kumparan, memilih tanda suku kopling, dan menyelesaikan rangkaian dua kumparan berangka.
+
+**Batas bab:** Penyusunan dan penyelesaian persamaan dasar; analisis dengan metode mesh dan node sistematis milik Bab 8.
+
+<details>
+<summary>A. Persamaan Tegangan Kumparan Pertama dengan Suku Kopling ±jωM I₂</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis persamaan tegangan kumparan pertama yang memuat pengaruh arus kumparan kedua. Cakupan: persamaan V₁ = jωL₁ I₁ ± jωM I₂ sebagai jumlah tegangan imbas diri dan imbas silang; penjelasan bahwa suku kedua ada karena arus kumparan kedua yang berubah turut mengimbasi kumparan pertama sesuai timbal balik Bab 2 subbab C; contoh menulis V₁ untuk angka buku ini L₁ = 100 mH dan M = 40 mH pada 50 Hz sehingga jωL₁ = +j31,4 ohm dan jωM = ±j12,6 ohm; penegasan bahwa tanda suku kopling menunggu penetapan subbab C; dan latihan menulis persamaan V₁ tiga pasangan parameter. Kedalaman: tiga latihan dengan satu contoh angka lengkap. Notasi: suku ditulis jωL₁ I₁ dan ±jωM I₂ dalam ohm kali ampere; nilai reaktansi dua angka desimal; indeks konsisten 1 untuk kumparan pertama. Asumsi dan batas: sinusoidal tunak dan linier; kedua arus dianggap mengalir sehingga kedua suku hidup. Kesalahan umum: menghilangkan suku kopling karena terbiasa induktor tunggal. Keterkaitan: memakai Bab 4 subbab D untuk tanda dan Bab 2 subbab C untuk dasar fisis; pasangan persamaannya subbab B dan sistemnya subbab D.
+
+</details>
+
+<details>
+<summary>B. Persamaan Tegangan Kumparan Kedua dengan Suku Kopling ±jωM I₁</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis persamaan kumparan kedua sebagai cermin persamaan pertama. Cakupan: persamaan V₂ = ±jωM I₁ + jωL₂ I₂ dengan struktur cermin subbab A; contoh menulis V₂ untuk L₂ = 25 mH sehingga jωL₂ = +j7,85 ohm bersama jωM = ±j12,6 ohm; penegasan simetri bahwa reaktansi bersama ωM sama di kedua persamaan karena M tunggal sesuai sifat timbal balik; kasus khusus kumparan kedua terbuka yaitu I₂ = 0 sehingga persamaan pertama kehilangan suku koplingnya dan persamaan kedua tinggal V₂ = ±jωM I₁ sebagai tegangan sisi terbuka; dan latihan menulis persamaan V₂ tiga kasus termasuk sisi terbuka. Kedalaman: tiga latihan dengan satu pembahasan sisi terbuka. Notasi: cermin dinyatakan urutan suku konsisten; kasus I₂ = 0 ditulis eksplisit sebagai penyederhanaan; volt dan ohm. Asumsi dan batas: sisi terbuka mengandaikan tidak ada beban sama sekali; dengan beban persamaan penuh tetap berlaku dan diselesaikan subbab D. Kesalahan umum: pada sisi terbuka menulis V₂ = jωL₂ I₂ yang nol padahal tegangan imbas silangnya tidak nol. Keterkaitan: memakai subbab A dan Bab 2 subbab D; sistem dua persamaan subbab D; contoh penyelesaiannya subbab E.
+
+</details>
+
+<details>
+<summary>C. Memilih Tanda Suku Kopling berdasarkan Konvensi Titik</summary>
+
+**Brief:** Tujuan: pembaca dapat mengunci tanda kedua suku kopling satu paket sebelum persamaan dipakai. Cakupan: aturan paket bahwa bila kedua arus masuk titik atau keduanya keluar titik maka kedua suku kopling positif; bila satu masuk dan satu keluar maka kedua suku negatif terhadap arah referensi tegangannya; penegasan bahwa kedua suku selalu bertanda sama untuk satu pasangan arah arus karena timbal balik; contoh menetapkan tanda untuk dua konfigurasi arah arus pada angka buku ini; dan latihan mengunci tanda empat konfigurasi sebelum menulis persamaan. Kedalaman: empat latihan penentuan tanda paket. Notasi: konfigurasi dinyatakan pasangan masuk atau keluar; hasil tanda ditulis ± di depan jωM kedua persamaan serentak. Asumsi dan batas: aturan paket mengandaikan arah referensi tegangan mengikuti konvensi pasif di tiap kumparan; penyimpangan referensi dikerjakan kasus per kasus dengan Bab 4 subbab D. Kesalahan umum: memberi tanda berbeda pada kedua suku kopling dalam satu konfigurasi. Keterkaitan: memakai Bab 4; persamaan bertanda menjadi sistem subbab D; pemeriksaan hasilnya Bab 8 subbab D.
+
+</details>
+
+<details>
+<summary>D. Menyusun Sistem Persamaan Fasor untuk Rangkaian Terkopel</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun sistem persamaan lengkap rangkaian dua kumparan terkopel dengan elemen luar. Cakupan: prosedur empat langkah yaitu tetapkan arah arus dan tanda titik, tulis persamaan tiap kumparan dengan suku kopling bertanda, masukkan elemen luar sebagai tambahan impedansi seri atau hubungan simpul, lalu kumpulkan menjadi sistem dua persamaan dua besaran arus tak diketahui; contoh menyusun sistem untuk sumber 220 ∠ 0° volt pada kumparan pertama dengan R₁ = 10 ohm dan beban Z_L = 50 ohm pada kumparan kedua memakai angka buku ini dan tanda positif; penyajian sistem dalam bentuk tersusun rapi sebagai dua baris persamaan; dan latihan menyusun sistem untuk dua variasi beban. Kedalaman: dua latihan penyusunan sistem lengkap. Notasi: sistem dinyatakan pasangan persamaan baris pertama untuk mesh satu dan baris kedua untuk mesh dua; impedansi ohm; sumber volt fasor. Asumsi dan batas: dua kumparan satu pasangan kopling; tiga kumparan atau lebih menghasilkan sistem lebih besar yang penyelesaiannya alat Buku 4. Kesalahan umum: memasukkan elemen luar ke persamaan yang salah kumparan. Keterkaitan: memakai subbab A sampai C; penyelesaian numeriknya subbab E dan metode umum sistem menjadi Buku 4 Bab 5 dan Bab 7.
+
+</details>
+
+<details>
+<summary>E. Contoh Penyelesaian Rangkaian Dua Kumparan Terkopel dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem fasor rangkaian terkopel sampai angka arus dan tegangan. Cakupan: kasus sistem dari subbab D dengan angka penuh yaitu baris pertama (10 + j31,4) I₁ + j12,6 I₂ = 220 dan baris kedua j12,6 I₁ + (50 + j7,85) I₂ = 0; penyelesaian dengan eliminasi atau determinan sesuai alat Buku 4 Bab 7; hasil I₂ kemudian I₁ dengan tiga angka berarti beserta sudutnya; perhitungan tegangan beban V = Z_L I₂ dan daya yang diserap beban; pemeriksaan kewaran bahwa daya beban lebih kecil dari daya sumber dengan selisihnya rugi R₁; dan latihan menyelesaikan satu sistem serupa dengan beban berbeda. Kedalaman: satu kasus penuh lima langkah dan satu latihan. Notasi: determinan atau eliminasi disebut metodenya satu kali; arus ampere fasor; daya watt; angka tiga berarti. Asumsi dan batas: penyelesaian tangan untuk sistem 2 × 2; sistem lebih besar memakai alat hitung yang prosedurnya Buku 4 dan Buku 12. Kesalahan umum: lupa bahwa suku kopling masuk ke KEDUA baris sehingga hanya satu baris yang dikoreksi. Keterkaitan: memakai subbab D dan determinan Buku 4 Bab 7; verifikasi daya ulangnya Bab 8 subbab D; energi sistemnya Bab 6 subbab E.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Energi Tersimpan pada Kumparan Terkopel</strong></summary>
+
+**Fokus bab:** Rumus energi dua kumparan terkopel dengan suku kopling bertanda dan batas M yang diturunkannya.
+
+**Capaian bab:** Pembaca mampu menghitung energi kopling, menetapkan tanda sukunya, dan menurunkan batas M dari syarat energi nonnegatif.
+
+**Batas bab:** Energi dua kumparan linier; rugi inti dan histeresis milik berkas Transformator; energi sistem daya menjadi Buku 5.
+
+<details>
+<summary>A. Rumus Energi W = ½L₁I₁² + ½L₂I₂² ± M I₁ I₂</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis rumus energi dua kumparan terkopel dan menjelaskan tiap sukunya. Cakupan: rumus W = ½L₁I₁² + ½L₂I₂² ± M I₁I₂ sebagai energi diri kedua kumparan ditambah suku kopling; penjelasan bahwa suku kopling dapat menambah atau mengurangi energi total tergantung arah arus terhadap titik; contoh menghitung W untuk angka buku ini L₁ = 100 mH, L₂ = 25 mH, M = 40 mH dengan I₁ = 2 A dan I₂ = 3 A yaitu energi diri 0,2 dan 0,1125 joule ditambah atau dikurangi suku kopling 0,24 joule sehingga total 0,5525 atau 0,0725 joule; penafsiran selisih besar kedua kasus sebagai energi yang dipindahkan melalui medium magnet; dan latihan menghitung W untuk tiga pasangan arus. Kedalaman: tiga latihan dengan satu contoh dua kasus lengkap. Notasi: I di rumus energi adalah arus sesaat dan untuk sinusoidal nilai efektifnya yang dipakai sebagai hampiran rata-rata dinyatakan satu kali; W joule; suku kopling ± M I₁ I₂ ditulis eksplisit. Asumsi dan batas: linier dan tanpa rugi; energi medan pada inti nyata sebagian menjadi panas yang menjadi wilayah berkas Transformator. Kesalahan umum: menjumlahkan energi diri saja dan melupakan suku kopling. Keterkaitan: memakai energi diri Buku 5 Bab 9 dan Bab 1 subbab D buku ini; tandanya subbab B dan batas M subbab D.
+
+</details>
+
+<details>
+<summary>B. Tanda Suku Kopling Ditentukan oleh Arah Arus terhadap Titik</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan tanda suku energi kopling dari konvensi titik secara konsisten. Cakupan: aturan bahwa suku kopling positif bila kedua arus masuk titik atau keduanya keluar titik dan negatif bila campur yaitu aturan paket yang sama dengan Bab 5 subbab C; alasan fisis yaitu arus searah terhadap titik menguatkan fluks bersama sehingga medan menyimpan energi lebih; contoh menetapkan tanda untuk dua konfigurasi arus pada angka buku ini; penegasan konsistensi bahwa tanda yang sama muncul di suku tegangan dan suku energi sehingga satu penetapan titik dipakai di seluruh analisis; dan latihan menetapkan tanda suku energi empat konfigurasi. Kedalaman: empat latihan dengan satu pembahasan konsistensi silang. Notasi: tanda ± di suku M I₁ I₂; konfigurasi dinyatakan pasangan arah arus terhadap titik; joule. Asumsi dan batas: aturan untuk referensi arus yang sudah ditetapkan; pembalikan referensi arus membalik tanda suku dan hasil energi total tetap sama bila konsisten. Kesalahan umum: memakai tanda suku energi yang berbeda dari tanda suku tegangan dalam satu analisis. Keterkaitan: memakai Bab 4 dan Bab 5 subbab C; energi bertanda menjadi pemeriksa Bab 8 subbab D dan contoh subbab E.
+
+</details>
+
+<details>
+<summary>C. Batas Energi Nonnegatif sebagai Pemeriksa Nilai M</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai syarat energi tak negatif sebagai pemeriksa kewajaran data kopling. Cakupan: argumen bahwa rangkaian pasif tak mungkin menyimpan energi negatif sehingga W ≥ 0 untuk SEMUA kombinasi arus yang mungkin; pencarian kasus terburuk yaitu arus berbanding tertentu yang meminimumkan W dan menunjukkan bahwa kasus itu terjadi saat suku kopling negatif; pernyataan bahwa pemeriksaan praktis cukup menguji W untuk beberapa rasio arus termasuk kasus yang saling melemahkan; contoh menguji pasangan L₁ = 100 mH, L₂ = 25 mH dengan M = 60 mH yang memberi W negatif untuk suatu rasio arus sehingga data ditolak sebagai tak fisis; dan latihan menguji kewajaran tiga set data M. Kedalaman: tiga latihan pengujian dengan satu kasus penolakan data. Notasi: W ≥ 0 sebagai pertidaksamaan pemeriksa; rasio arus I₁/I₂ dinyatakan sebagai parameter uji; joule dan milihenry. Asumsi dan batas: pengujian beberapa rasio bersifat numerik praktis; jaminan untuk semua rasio datang dari penurunan subbab D. Kesalahan umum: menguji hanya arus searah searah sehingga kasus melemahkan tak pernah terdeteksi. Keterkaitan: memakai subbab A dan B; penurunan analitik batasnya subbab D; pemeriksaan data pabrikan menjadi praktik Buku 12 Bab 11.
+
+</details>
+
+<details>
+<summary>D. Menurunkan Batas M ≤ √(L₁L₂) dari Syarat Energi</summary>
+
+**Brief:** Tujuan: pembaca dapat mengikuti penurunan batas atas M dan menghubungkannya ke koefisien kopling. Cakupan: kerangka penurunan yaitu tulis W sebagai bentuk kuadrat dalam rasio x = I₁/I₂ lalu syarat diskriminan nonpositif memberi M² ≤ L₁L₂; hasil akhir M ≤ √(L₁L₂) dinyatakan sebagai batas fisis; pengaitan bahwa pembagian kedua ruas dengan √(L₁L₂) menghasilkan tepat k ≤ 1 sehingga Bab 3 subbab B dan batas ini satu pernyataan yang sama; contoh memeriksa batas untuk angka buku ini yaitu √(100 × 25) = 50 mH sehingga M = 40 mH sah dan M = 60 m dari subbab C ditolak; dan latihan menurunkan batas untuk tiga pasangan L. Kedalaman: tiga latihan pemeriksaan dengan kerangka penurunan tiga langkah. Notasi: diskriminan disebut satu kali sebagai alat; x = I₁/I₂ tanpa satuan; batas ditulis √(L₁L₂) polos; hasil milihenry. Asumsi dan batas: penurunan lengkap aljabar kuadrat disajikan sebagai kerangka sedangkan rincian tiap langkah menjadi latihan; bukti formal energi medan milik berkas Analisis Rangkaian Listrik. Kesalahan umum: membaca batas sebagai M ≤ L₁ + L₂ yang jauh lebih longgar dan salah. Keterkaitan: memakai subbab C dan Bab 3 subbab A; batas ini menjadi pemeriksa rancangan Bab 15 subbab D dan dasar k maksimum.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Energi Kumparan Terkopel dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan energi lengkap satu pasangan kumparan terkopel. Cakupan: kasus angka buku ini L₁ = 100 mH, L₂ = 25 mH, M = 40 mH pada arus sesaat i₁ = 2 A dan i₂ = 3 A; perhitungan energi diri ½ × 0,1 × 4 = 0,2 joule dan ½ × 0,025 × 9 = 0,1125 joule; suku kopling 0,04 × 2 × 3 = 0,24 joule; total untuk tanda positif 0,5525 joule dan tanda negatif 0,0725 joule; pemeriksaan batas M ≤ 50 mH dinyatakan sah; tafsiran bahwa konfigurasi melemahkan menyimpan energi jauh lebih kecil karena fluks bersama saling meniadakan; dan latihan menghitung energi total untuk tiga pasangan arus dan tanda. Kedalaman: tiga latihan dengan satu kasus penuh enam langkah. Notasi: joule tiga desimal; arus sesaat ampere dibedakan dari efektif; pemeriksaan batas ditulis satu baris. Asumsi dan batas: arus diperlakukan sebagai nilai sesaat sesaat tertentu sesuai sifat energi yang berubah waktu; nilai rata-rata sinusoidal dibahas sebagai hampiran subbab A. Kesalahan umum: mencampur arus sesaat dan efektif dalam satu perhitungan energi. Keterkaitan: merangkum Bab 6; tanda dari Bab 5 subbab C; bahaya energi tersimpan pada induktor besar dirujuk Buku 6 Bab 13 dan pelepasannya Buku 12 Bab 13.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Hubungan Seri Kumparan yang Saling Terkopel</strong></summary>
+
+**Fokus bab:** Induktansi total hubungan seri mendukung dan menentang serta metode pengukuran M darinya.
+
+**Capaian bab:** Pembaca mampu menghitung L total kedua konfigurasi, menentukan M dari selisih pengukuran, dan menghubungkannya ke verifikasi laboratorium.
+
+**Batas bab:** Dua kumparan terseri; kombinasi paralel terkopel menjadi latihan lanjut Buku 4; pengukuran instrumentasi rinci milik Buku 12.
+
+<details>
+<summary>A. Hubungan Seri Saling Mendukung (Series Aiding) dan Induktansi Totalnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan dan memakai rumus induktansi total seri mendukung. Cakupan: konfigurasi yaitu dua kumparan terseri sehingga arus yang sama masuk titik keduanya sehingga fluks bersama saling menguat; penurunan singkat bahwa tegangan total memuat jωL₁ I + jωL₂ I + 2 × jωM I sehingga L_total = L₁ + L₂ + 2M dengan suku 2M muncul karena imbas silang bekerja di kedua kumparan; contoh menghitung L_total untuk angka buku ini yaitu 100 + 25 + 80 = 205 mH; pemeriksaan bahwa hasil lebih besar dari jumlah L sendiri sebagai ciri mendukung; dan latihan menghitung L_total tiga pasangan kumparan. Kedalaman: tiga latihan dengan penurunan tiga baris. Notasi: L_total henry atau milihenry; suku 2M dijelaskan asalnya satu kali; arus sama I sebagai ciri seri. Asumsi dan batas: kopling linier; pada inti besi arus besar mendekatkan saturasi sehingga L_total efektif turun yang menjadi catatan berkas Transformator. Kesalahan umum: menulis L₁ + L₂ + M karena lupa imbas silang bekerja dua kali. Keterkaitan: memakai tanda Bab 5 subbab C; konfigurasi lawannya subbab B; penentuan M dari selisihnya subbab C.
+
+</details>
+
+<details>
+<summary>B. Hubungan Seri Saling Menentang (Series Opposing) dan Induktansi Totalnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan rumus seri menentang dan membandingkannya dengan mendukung. Cakupan: konfigurasi yaitu salah satu kumparan dibalik sehingga arus masuk titik yang satu dan keluar titik yang lain dan fluks bersama saling melemahkan; hasil L_total = L₁ + L₂ − 2M dengan penurunan sama pola subbab A namun tanda suku kopling negatif; contoh menghitung untuk angka buku ini yaitu 100 + 25 − 80 = 45 mH; catatan kewajaran bahwa hasil tetap positif karena batas M ≤ √(L₁L₂) dari Bab 6 subbab D menjamin L₁ + L₂ − 2M ≥ (√L₁ − √L₂)² yang selalu nonnegatif; dan latihan menghitung L_total menentang tiga pasangan termasuk satu yang M-nya di batas maksimum. Kedalaman: tiga latihan dengan satu pembuktian kecil nonnegatif. Notasi: milihenry; pertidaksamaan (√L₁ − √L₂)² ditulis polos sebagai pemeriksa; tanda − 2M eksplisit. Asumsi dan batas: pembalikan fisik kumparan mengandaikan terminal dapat diakses; pada transformator tersegel polaritas ditandai pabrik dan menjadi prosedur Buku 12. Kesalahan umum: menyimpulkan M negatif dari hasil menentang yang kecil padahal M tetap positif dan yang berubah konfigurasi. Keterkaitan: memakai subbab A dan Bab 6 subbab D; selisih kedua konfigurasi menjadi metode subbab C.
+
+</details>
+
+<details>
+<summary>C. Selisih Pengukuran Kedua Konfigurasi sebagai Cara Menentukan M</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan M secara praktis dari dua pengukuran induktansi total. Cakupan: penurunan metode yaitu L_mendukung − L_menentang = 4M sehingga M = (L_a − L_b)/4; prosedur pengukuran dua langkah dengan LCR meter atau jembatan induktansi yang namanya disebut satu kali sebagai alat; contoh menghitung M dari pengukuran L_a = 205 mH dan L_b = 45 mH yaitu M = 160/4 = 40 mH yang menutup lingkaran dengan angka buku ini; catatan ketelitian bahwa metode ini menggandakan pengaruh galat pengukuran pada selisih sehingga alat dan frekuensi ukur wajib dicatat; dan latihan menghitung M dari tiga pasangan hasil ukur. Kedalaman: tiga latihan dengan satu catatan ketelitian. Notasi: L_a dan L_b sebagai lambang hasil ukur mendukung dan menentang yang didefinisikan pada kemunculan pertama; M milihenry hasil; faktor 4 dinyatakan asalnya dari 2M dikurangi −2M. Asumsi dan batas: kedua pengukuran pada frekuensi dan level arus yang sama agar L₁ dan L₂ tidak berubah; alat dan prosedurnya rinci menjadi Buku 12. Kesalahan umum: membagi selisih dengan 2 alih-alih 4. Keterkaitan: memakai subbab A dan B; prosedur alat ukur menjadi Buku 12 Bab 5; M hasil ukur dipakai menghitung k melalui Bab 3 subbab E.
+
+</details>
+
+<details>
+<summary>D. Contoh Mengukur Induktansi Total dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu siklus ukur-hitung lengkap pasangan kumparan nyata. Cakupan: kasus dua kumparan tak dikenal di meja kerja dengan hasil ukur L sendiri terpisah L₁ = 98 mH dan L₂ = 24,6 mH lalu hasil ukur seri L_a = 201 mH dan L_b = 46 mH; perhitungan M = (201 − 46)/4 = 38,75 mH; perhitungan k = 38,75/√(98 × 24,6) sekitar 0,79; pemeriksaan batas k ≤ 1 dinyatakan sah; tafsiran konstruksi yaitu inti bersama sederhana dengan bocor sekitar 21 persen; prediksi arus pada 50 Hz untuk tegangan 24 volt seri mendukung yaitu Z = jωL_a sekitar 63,1 ohm dan I sekitar 0,38 A; dan latihan menjalankan siklus yang sama untuk dua data ukur lain. Kedalaman: dua latihan siklus penuh dengan satu kasus terpecahkan. Notasi: hasil ukur milihenry apa adanya termasuk angka desimal alat; k dua desimal; arus ampere; reaktansi ohm. Asumsi dan batas: L diukur pada frekuensi dan level yang sama dengan pemakaian; perbedaan kondisi ukur menjadi sumber galat yang perlu verifikasi prosedur pengukuran lapangan. Kesalahan umum: memakai L nominal pabrikan untuk k padahal yang sahih adalah L terukur pada kondisi nyata. Keterkaitan: merangkum Bab 7; k dari Bab 3 subbab E; prediksi arus memakai alat Buku 3 Bab 1; verifikasi laboratorium sistematis Buku 12 Bab 5.
+
+</details>
+
+<details>
+<summary>E. Kaitan Metode Ini dengan Verifikasi Laboratorium (rujukan Buku 12)</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan metode seri dalam alur verifikasi laboratorium yang lebih luas. Cakupan: pernyataan bahwa metode selisih seri adalah salah satu dari beberapa cara mengukur parameter kopling di laboratorium; gambaran alternatif yaitu pengukuran sisi terbuka dan sisi hubung singkat yang memberikan L₁, rasio, dan M melalui dua set pembacaan; pernyataan bahwa prosedur rinci alat, kalibrasi, ketidakpastian, dan lembar kerja seluruh metode menjadi isi Buku 12 sehingga buku ini berhenti pada prinsipnya; contoh memilih metode yang tepat untuk tiga situasi yaitu kumparan terbuka terminalnya, transformator tersegel, dan kopling lemah; dan latihan memasangkan tiga situasi dengan metode yang sesuai. Kedalaman: tiga latihan pemasangan situasi-metode. Notasi: metode dinamai konsisten metode selisih seri, metode sisi terbuka, dan metode hubung singkat; parameter yang dihasilkan tiap metode dinyatakan daftar. Asumsi dan batas: gambaran prinsip tanpa prosedur alat; pengukuran rasio dan polaritas di laboratorium tegas milik Buku 12 sesuai batas buku. Kesalahan umum: menjalankan hubung singkat pada kumparan daya besar tanpa membatasi arus sehingga merusak alat atau kumparan. Keterkaitan: memakai subbab C dan D; prosedur lengkap menjadi Buku 12 Bab 5 dan Bab 11; parameter terukur dipakai di model Bab 9 sampai Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Analisis Rangkaian Terkopel dengan Metode Standar</strong></summary>
+
+**Fokus bab:** Memasukkan suku kopling ke analisis mesh dan node, teknik sumber bergantung ekivalen, dan pemeriksaan kekekalan daya.
+
+**Capaian bab:** Pembaca mampu menganalisis rangkaian terkopel dengan metode standar Buku 4 dan memverifikasi hasilnya dengan daya.
+
+**Batas bab:** Rangkaian dua kumparan linier; sistem besar dan teorema jaringan formal milik Buku 4 dan berkas Analisis Rangkaian Listrik.
+
+<details>
+<summary>A. Memasukkan Suku Kopling ke Persamaan Analisis Mesh (menyambung Buku 4 Bab 5)</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis persamaan mesh rangkaian terkopel dengan suku kopling pada posisi yang benar. Cakupan: aturan bahwa mesh yang melewati kumparan terkopel memperoleh suku tambahan ±jωM kali arus mesh tetangga yang juga melewati kumparan pasangannya; contoh menyusun dua persamaan mesh untuk rangkaian Bab 5 subbab E dan menunjukkan letak suku j12,6 I₂ di mesh satu dan j12,6 I₁ di mesh dua; penegasan bahwa matriks impedansi mesh tetap simetris untuk kopling tunggal sebagai pemeriksa; penyelesaian singkat dengan determinan mengutip hasil Bab 5 subbab E; dan latihan menyusun persamaan mesh untuk dua rangkaian terkopel berbeda letak sumbernya. Kedalaman: dua latihan penyusunan dengan satu pembahasan simetri matriks. Notasi: suku off-diagonal matriks = ±jωM dinyatakan eksplisit; ohm; arus mesh ampere fasor. Asumsi dan batas: dua mesh terkopel satu pasangan; banyak pasangan kopling mengisi lebih banyak posisi matriks dan penyelesaiannya alat Buku 4 Bab 7. Kesalahan umum: meletakkan suku kopling hanya di satu mesh sehingga matriks tidak simetris dan hasil salah. Keterkaitan: menyambung Buku 4 Bab 5; persamaan kumparannya Bab 5 buku ini; versi node subbab B dan pemeriksaan daya subbab D.
+
+</details>
+
+<details>
+<summary>B. Memasukkan Suku Kopling ke Persamaan Analisis Node</summary>
+
+**Brief:** Tujuan: pembaca dapat menganalisis rangkaian terkopel dari sisi node dengan admitansi dan sumber imbas. Cakupan: penjelasan bahwa analisis node murni sukar untuk kopling langsung karena M bukan admitansi sehingga jalan bakunya memperkenalkan arus atau sumber yang mewakili tegangan imbas silang; prosedur yaitu tulis persamaan node dengan impedansi sendiri lalu tambahkan hubungan tegangan imbas dari Bab 5 sebagai persamaan tambahan; contoh satu rangkaian dua node dengan kumparan terkopel di salah satu cabang dan persamaan tambahannya; pernyataan bahwa untuk kebanyakan kasus praktis mesh lebih alami dan node dipakai bila jumlah node lebih sedikit jelas; dan latihan menyusun persamaan node plus persamaan tambahan untuk satu rangkaian. Kedalaman: satu latihan lengkap dengan dua persamaan node dan satu persamaan kopling. Notasi: persamaan tambahan dinyatakan sebagai hubungan V kumparan dan arus mesh atau cabang; admitansi siemens disebut satu kali. Asumsi dan batas: metode ini menambah jumlah persamaan sehingga untuk sistem besar pemilihan metode mengikuti kriteria Buku 4 Bab 8. Kesalahan umum: menulis persamaan node seolah M dapat diubah menjadi admitansi bersama langsung. Keterkaitan: memakai Bab 5 dan kriteria metode Buku 4 Bab 8; pemeriksaan hasilnya subbab D; contoh gabungan subbab E.
+
+</details>
+
+<details>
+<summary>C. Menghilangkan Kopling melalui Sumber Tegangan Tergantung Ekivalen</summary>
+
+**Brief:** Tujuan: pembaca dapat mengganti pasangan terkopel dengan rangkaian ekivalen bersumber bergantung. Cakupan: gagasan bahwa suku ±jωM I di tiap kumparan dapat diperlakukan sebagai sumber tegangan bergantung arus yaitu ±jωM I₂ ber seri di kumparan satu dan ±jωM I₁ ber seri di kumparan dua sehingga kopling hilang dari matriks impedansi dan pindah ke ruas sumber; keuntungan yaitu rangkaian menjadi rangkaian biasa yang dapat dianalisis dengan semua alat Buku 4 termasuk Thevenin; contoh menerapkan ekivalen pada rangkaian Bab 5 subbab E dan menunjukkan hasil arus yang sama; catatan bahwa ekivalen ini bergantung nilai arus sehingga untuk penyelesaian tetap menjadi sistem persamaan; dan latihan menggambar verbal ekivalen untuk dua konfigurasi tanda. Kedalaman: dua latihan ekivalen dengan satu verifikasi hasil sama. Notasi: sumber bergantung dinyatakan ±jωM I dengan arah polaritas mengikuti titik; istilah sumber tegangan bergantung arus didefinisikan satu kali merujuk Buku 4 Bab 8. Asumsi dan batas: ekivalen berlaku untuk sinusoidal tunak linier; ekivalen T tanpa sumber bergantung untuk kopling memerlukan salah satu sisi terhubung bersama yang tidak selalu ada. Kesalahan umum: memperlakukan sumber bergantung sebagai sumber bebas saat menerapkan superposisi. Keterkaitan: memakai Bab 5 dan sumber terkendali Buku 4 Bab 8; penyederhanaan Thevenin menjadi Buku 4 Bab 9; verifikasi hasil subbab D.
+
+</details>
+
+<details>
+<summary>D. Memeriksa Kewajaran Hasil dengan Kekekalan Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi solusi rangkaian terkopel melalui neraca daya. Cakupan: prosedur yaitu hitung daya kompleks sumber, daya yang diserap tiap resistor dan impedansi beban, lalu periksa selisihnya nol dalam batas pembulatan; catatan khusus kopling bahwa kumparan ideal tidak menyerap daya aktif sehingga seluruh daya aktif sumber habis di resistor; contoh menjalankan neraca pada hasil Bab 5 subbab E yaitu daya sumber sekitar 220 kali I₁ kali cosinus sudutnya dibandingkan rugi R₁ 10 ohm dan daya beban 50 ohm; tafsiran bila neraca tidak tutup yaitu tanda suku kopling salah sebagai tersangka pertama; dan latihan menjalankan neraca daya untuk dua solusi. Kedalaman: dua latihan neraca dengan satu kasus penuh. Notasi: S = V I* volt ampere disebut satu kali sebagai alat; daya aktif watt; selisih persen terhadap total sebagai kriteria tutup. Asumsi dan batas: pemeriksaan memakai arus fasor hasil; konjugat dan daya kompleks mengikuti definisi Buku 5 Bab 6 dan Bab 7. Kesalahan umum: memasukkan reaktansi ke neraca daya aktif lalu menyimpulkan solusi salah padahal reaktansi memang tak menyerap daya aktif. Keterkaitan: memakai daya kompleks Buku 5 Bab 6; tersangka tanda dari Bab 4 subbab E; pola verifikasi sama dipakai Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Lengkap Analisis Rangkaian Terkopel dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan satu rangkaian terkopel dianalisis tuntas dengan dua metode yang saling memeriksa. Cakupan: kasus sumber 100 ∠ 0° volt pada 50 Hz menggerak mesh primer berisi R₁ = 5 ohm dan L₁ = 100 mH yang terkopel k = 0,8 dengan sekunder berisi L₂ = 25 mH dan beban 20 + j0 ohm sehingga M = 40 mH; metode mesh langsung yaitu dua persamaan dengan suku ±j12,6 ohm dan penyelesaian determinan; metode ekivalen sumber bergantung subbab C yang menghasilkan sistem yang sama melalui jalan berbeda; hasil arus I₁ dan I₂ tiga angka berarti dengan sudut; neraca daya subbab D yang menutup dalam 0,5 persen; dan latihan mengulang kasus dengan beban j10 ohm tambahan. Kedalaman: satu kasus penuh dua metode dengan neraca dan satu latihan. Notasi: persamaan mesh ditulis dua baris penuh; arus ampere fasor; daya watt dan volt ampere; kriteria selisih persen. Asumsi dan batas: tanda suku kopling diambil positif untuk kedua arus masuk titik dan dinyatakan sebagai asumsi gambar; konfigurasi lain tinggal membalik tanda. Kesalahan umum: berhenti di arus tanpa neraca daya sehingga salah tanda tak terdeteksi. Keterkaitan: merangkum Bab 5 sampai Bab 8; energi sistemnya Bab 6 subbab E pola; kasus daya besar dengan transformator menjadi Bab 9 sampai Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Transformator Ideal: Asumsi dan Relasi Dasar</strong></summary>
+
+**Fokus bab:** Daftar asumsi transformator ideal dan tiga relasi dasarnya yaitu tegangan, arus, dan daya.
+
+**Capaian bab:** Pembaca mampu menyatakan asumsi ideal, memakai relasi rasio lilitan dua arah, dan memverifikasi kesamaan daya.
+
+**Batas bab:** Model ideal tanpa rugi dan tanpa bocor; transformator nyata, rangkaian ekivalen, dan seluruh ujinya milik berkas Transformator.
+
+<details>
+<summary>A. Daftar Asumsi Transformator Ideal: Tanpa Rugi, Tanpa Bocor Fluks, Inti Tak Jenuh</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan dan menafsirkan tiap asumsi transformator ideal beserta penyimpangan nyatanya. Cakupan: asumsi pertama kopling sempurna k = 1 sehingga seluruh fluks bersama dan tidak ada fluks bocor; asumsi kedua tanpa rugi yaitu kumparan tanpa resistansi dan inti tanpa rugi histeresis maupun arus eddy; asumsi ketiga inti tak jenuh sehingga permeabilitas tak hingga dan arus magnetisasi diabaikan; pernyataan bahwa tiga asumsi ini menghasilkan relasi eksak subbab B sampai D dan penyimpangan tiap asumsi di dunia nyata diarahkan ke berkas Transformator; dan latihan mengidentifikasi asumsi mana yang dilanggar pada empat gejala transformator nyata. Kedalaman: empat latihan pemasangan gejala-asumsi. Notasi: k = 1 merujuk Bab 3; rugi disebut sebagai histeresis dan arus eddy satu kali definisi singkat; permeabilitas tak hingga sebagai gambaran inti ideal. Asumsi dan batas: model hanya untuk analisis rangkaian dan perancangan sistem; perhitungan rugi, efisiensi, dan pemanasan nyata tegas milik berkas Transformator. Kesalahan umum: menerapkan relasi ideal untuk menghitung efisiensi lalu heran hasilnya selalu 100 persen. Keterkaitan: memakai k dari Bab 3; relasi yang lahir dari asumsi ini subbab B sampai D; kuantifikasi penyimpangan milik berkas Transformator.
+
+</details>
+
+<details>
+<summary>B. Relasi Tegangan sesuai Rasio Lilitan: V₂/V₁ = N₂/N₁</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai relasi tegangan rasio lilitan dua arah. Cakupan: pernyataan bahwa pada fluks bersama yang sama tegangan tiap kumparan sebanding jumlah lilitannya sehingga V₂/V₁ = N₂/N₁ sebagai akibat langsung hukum imbas Bab 1 subbab C; contoh menghitung tegangan sekunder untuk N₁ = 500, N₂ = 250, dan V₁ = 220 volt yaitu 110 volt; arah balik menghitung N₂ yang diperlukan untuk tegangan keluaran tertentu; penegasan bahwa relasi ini berlaku untuk besaran fasor efektif sehingga sudut fasa primer dan sekunder sama untuk polaritas titik yang searah; dan latihan menghitung tegangan dan lilitan untuk empat kasus. Kedalaman: empat latihan dua arah. Notasi: V volt efektif; N tanpa satuan; rasio ditulis N₂/N₁ konsisten urutan; sudut fasa nol relatif dinyatakan satu kali. Asumsi dan batas: eksak hanya untuk k = 1; pada transformator nyata tegangan keluaran berbeban sedikit lebih rendah karena rugi dan bocor yang kuantifikasinya milik berkas Transformator. Kesalahan umum: membalik rasio sehingga penaik tegangan dihitung sebagai penurun. Keterkaitan: memakai Bab 1 subbab C; rasio lilitan dibakukan sebagai a di Bab 10 subbab A; arus pasangannya subbab C.
+
+</details>
+
+<details>
+<summary>C. Relasi Arus sesuai Kebalikan Rasio Lilitan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai relasi arus dan menjelaskan mengapa arusnya kebalikan tegangan. Cakupan: pernyataan I₂/I₁ = N₁/N₂ sebagai konsekuensi gaya gerak magnet bersih nol pada inti ideal sehingga N₁I₁ = N₂I₂; alasan fisis singkat bahwa arus besar mengalir di sisi bertegangan rendah dan sebaliknya; contoh menghitung arus primer untuk beban sekunder 10 A pada rasio 2 banding 1 yaitu 5 A; penegasan bahwa hasil kali V × I tetap sama di kedua sisi sebagai jembatan ke subbab D; dan latihan menghitung arus dua sisi untuk empat kasus rasio. Kedalaman: empat latihan dengan satu penjelasan gaya gerak magnet. Notasi: I ampere efektif; N₁I₁ ampere lilit disebut satu kali sebagai besaran gaya gerak magnet; rasio kebalikan dinyatakan eksplisit. Asumsi dan batas: mengabaikan arus magnetisasi sesuai asumsi tiga subbab A; pada transformator nyata arus tanpa beban kecil tetap ada dan menjadi berkas Transformator. Kesalahan umum: memakai rasio searah untuk arus sehingga sisi tegangan rendah justru diberi arus rendah. Keterkaitan: memakai subbab B; kesamaan dayanya subbab D; refleksi impedansi yang lahir dari kedua relasi menjadi Bab 11.
+
+</details>
+
+<details>
+<summary>D. Relasi Daya Masuk Sama dengan Daya Keluar</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi kesamaan daya sebagai pemeriksa konsistensi model ideal. Cakupan: penurunan bahwa S₁ = V₁I₁ = V₂I₂ = S₂ langsung dari substitusi kedua relasi rasio; penafsiran bahwa transformator ideal memindahkan daya tanpa menambah atau mengurangi sehingga ia pengubah tingkat tegangan-arus bukan sumber daya; contoh memeriksa daya untuk kasus 220 volt 5 A primer dan 110 volt 10 A sekunder yaitu 1100 volt ampere di kedua sisi; catatan bahwa faktor daya beban terlihat sama dari sisi primer karena sudut tegangan dan arus bergeser bersama; dan latihan memeriksa neraca daya tiga kasus termasuk satu dengan data yang sengaja tidak konsisten untuk didiagnosis. Kedalaman: tiga latihan pemeriksaan dengan satu diagnosis ketidakonsistenan. Notasi: S volt ampere dan P watt dibedakan; kesamaan V₁I₁ = V₂I₂ ditulis eksplisit; faktor daya disebut tanpa simbol baru. Asumsi dan batas: kesamaan eksak hanya untuk ideal; efisiensi nyata selalu di bawah 1 dan perhitungannya milik berkas Transformator serta praktik pengukuran Buku 12. Kesalahan umum: menyimpulkan transformator menaikkan daya karena arus sekundernya besar. Keterkaitan: memakai subbab B dan C; neraca daya ini menjadi pemeriksa refleksi Bab 11 dan studi kasus Bab 15 subbab C.
+
+</details>
+
+<details>
+<summary>E. Batas Cakupan: Transformator Nyata dan Uji-ujinya Milik Berkas Transformator</summary>
+
+**Brief:** Tujuan: pembaca dapat mendaftar secara tegas apa yang tidak dibahas buku ini tentang transformator dan ke mana perginya. Cakupan: daftar topik nyata yang keluar dari buku ini yaitu rangkaian ekivalen dengan resistansi kumparan dan reaktansi bocor, arus magnetisasi dan rugi inti, uji tanpa beban dan uji hubung singkat, efisiensi dan regulasi tegangan, konstruksi inti dan bahan, serta transformator tiga fasa yang semuanya diarahkan ke berkas Transformator dan Buku 10 untuk konteks tiga fasanya; alasan pemisahan yaitu buku ini membekali model ideal sebagai alat analisis rangkaian; pernyataan apa yang tetap di buku ini yaitu seluruh relasi ideal, refleksi impedansi, dan penerapan penyamaan impedansi; contoh satu kalimat pembeda untuk tiap pasangan topik ideal versus nyata; dan latihan mengklasifikasikan enam kebutuhan ke buku ini atau berkas Transformator. Kedalaman: enam latihan klasifikasi cakupan. Notasi: topik nyata disebut namanya satu kali masing-masing tanpa rincian; rujukan berkas dinyatakan eksplisit. Asumsi dan batas: pagar cakupan ini mengikat Bab 9 sampai Bab 15 buku ini; pengukuran rasio dan polaritas di laboratorium tetap dirujuk ke Buku 12. Kesalahan umum: mencari rugi dan efisiensi di buku ini lalu memakai model ideal untuk perhitungan yang menuntut model nyata. Keterkaitan: mempertegas Batas cakupan buku; pengukuran laboratorium Buku 12; tiga fasa Buku 10; konstruksi dan uji milik berkas Transformator.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Rasio Lilitan dan Pengaruhnya terhadap Tegangan dan Arus</strong></summary>
+
+**Fokus bab:** Rasio lilitan a sebagai parameter tunggal transformator ideal beserta pemakaian praktisnya pada penaik dan penurun tegangan.
+
+**Capaian bab:** Pembaca mampu memakai konvensi a, mengklasifikasikan penaik dan penurun, menghitung arus sisi, dan membaca data pelat nama secara ideal.
+
+**Batas bab:** Rasio dalam model ideal; detail pelat nama nyata dan regulasi tegangan milik berkas Transformator.
+
+<details>
+<summary>A. Definisi Rasio Lilitan a = N₁/N₂ dan Konvensi Penulisan</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan rasio lilitan dengan konvensi yang dipakai konsisten. Cakupan: definisi a = N₁/N₂ yaitu lilitan primer dibagi sekunder sebagai konvensi buku ini yang dinyatakan eksplisit karena sebagian literatur memakai kebalikannya; penulisan ulang kedua relasi Bab 9 dalam a yaitu V₁ = a V₂ dan I₁ = I₂/a; contoh menyatakan a untuk transformator 220 ke 110 volt yaitu a = 2; peringatan bahwa membaca a dari literatur atau lembar data wajib memeriksa konvensinya lebih dulu yang untuk perangkat nyata perlu verifikasi lembar data pabrikan; dan latihan mengonversi empat data lilitan menjadi a beserta kedua relasinya. Kedalaman: empat latihan dengan satu pembahasan beda konvensi. Notasi: a tanpa satuan didefinisikan pada kemunculan pertama; kedua bentuk relasi ditulis dengan a eksplisit; konvensi buku dinyatakan satu kali dan dipakai sampai Bab 15. Asumsi dan batas: a konstan terhadap frekuensi dan beban dalam model ideal; pada nyata a efektif berubah sedikit dengan beban yang menjadi berkas Transformator. Kesalahan umum: mencampur konvensi dalam satu perhitungan sehingga hasil berbeda faktor a kuadrat. Keterkaitan: memakai Bab 9 subbab B dan C; a kuadrat menjadi refleksi impedansi Bab 11; contoh praktis subbab E.
+
+</details>
+
+<details>
+<summary>B. Transformator Penaik Tegangan dan Penurun Tegangan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengklasifikasikan transformator dari rasio dan memahami simetri pemakaiannya. Cakupan: definisi penurun yaitu a lebih dari 1 sehingga tegangan sekunder lebih rendah dan arus sekunder lebih besar sebagai kasus paling umum pada catu daya dan distribusi akhir; definisi penaik yaitu a kurang dari 1 yang dipakai misalnya di pembangkit untuk menaikkan tegangan sebelum transmisi sebagai gambaran kualitatif; penegasan simetri bahwa transformator ideal dapat dipakai terbalik karena relasi tidak membedakan arah; contoh mengklasifikasikan tiga rasio dan menghitung kedua tegangan serta arus untuk beban tertentu; dan latihan mengklasifikasikan empat transformator beserta arah pemakaian wajarnya. Kedalaman: empat latihan dengan satu contoh penuh. Notasi: a lebih atau kurang dari 1 sebagai kriteria; istilah penaik dan penurun didefinisikan pada kemunculan pertama; gambaran transmisi disebut kualitatif karena sistemnya milik berkas Sistem Tenaga. Asumsi dan batas: klasifikasi dari sisi tegangan; pembebanan dan arus lebih pengaman instalasi nyata milik berkas Proteksi dan Pengaman Listrik. Kesalahan umum: mengira transformator penurun tidak boleh dipasang terbalik padahal secara ideal sah meski secara praktis tegangan dan isolasi sisi wajib diperiksa. Keterkaitan: memakai subbab A; pemakaian terbalik dan bahayanya dirujuk berkas Transformator; transmisi gambaran dirujuk berkas Sistem Tenaga; contoh angka subbab E.
+
+</details>
+
+<details>
+<summary>C. Menghitung Arus Sisi Primer dari Arus Sisi Sekunder</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung arus kedua sisi untuk perencanaan penghantar dan pengaman secara ideal. Cakupan: prosedur yaitu hitung arus beban sekunder dari daya dan tegangan sekunder lalu arus primer dari I₁ = I₂/a; contoh beban 2200 volt ampere pada sekunder 110 volt yaitu I₂ = 20 A sehingga primer 220 volt ditarik I₁ sekitar 9,1 A; penegasan bahwa sisi tegangan tinggi selalu berarus lebih kecil sehingga penghantar sisi itu boleh lebih halus sebagai prinsip yang rinciannya mengikuti ketentuan instalasi dan perlu verifikasi regulasi setempat yang berlaku; catatan bahwa arus magnetisasi diabaikan sesuai model ideal; dan latihan menghitung arus kedua sisi untuk tiga beban berbeda. Kedalaman: tiga latihan dua sisi dengan satu pembahasan ukuran penghantar. Notasi: S volt ampere; I ampere kedua sisi berpasangan; tegangan volt; hubungan I₁ = I₂/a dari subbab A. Asumsi dan batas: perhitungan arus ideal; pemilihan pengaman dan penghantar nyata mengikuti berkas Proteksi dan Pengaman Listrik serta ketentuan instalasi setempat. Kesalahan umum: menghitung arus primer dari daya dibagi tegangan sekunder karena tertukar sisi. Keterkaitan: memakai subbab A dan B; daya dari Buku 5 Bab 6; pengaman dan penghantar dirujuk berkas Proteksi dan Pengaman Listrik; pelat nama subbab D.
+
+</details>
+
+<details>
+<summary>D. Nilai Nominal Tegangan dan Arus pada Pelat Nama (rujukan berkas Transformator untuk detail)</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca data pelat nama dalam kerangka model ideal dan mengetahui batas tafsirannya. Cakupan: gambaran bahwa pelat nama mencantumkan tegangan nominal primer dan sekunder, daya atau volt ampere nominal, frekuensi, dan kadang arus nominal; cara membaca dalam model ideal yaitu tegangan nominal memberi a dan daya nominal memberi arus nominal kedua sisi melalui subbab C; contoh membaca pelat nama gambaran 220/110 volt 50 Hz 1000 VA yaitu a = 2 dengan arus nominal sekitar 4,5 A primer dan 9,1 A sekunder; penegasan bahwa arti rinci tiap nilai nominal termasuk regulasi tegangan, kelas isolasi, dan suhu milik berkas Transformator dan angka pelat nama nyata perlu verifikasi lembar data pabrikan; dan latihan membaca tiga pelat nama gambaran. Kedalaman: tiga latihan pembacaan dengan satu contoh penuh. Notasi: nilai nominal dinyatakan volt, hertz, dan volt ampere; arus hasil dua desimal; pelat nama gambaran ditandai sebagai contoh bukan data produk. Asumsi dan batas: pembacaan hanya sejauh yang dipakai model ideal; penyimpangan nyata seperti tegangan sekunder berbeban turun menjadi berkas Transformator. Kesalahan umum: memperlakukan tegangan nominal sekunder sebagai tegangan keluaran pasti pada semua beban. Keterkaitan: memakai subbab A sampai C; detail pelat nama milik berkas Transformator; pengukuran rasio sebenarnya menjadi Buku 12; penyamaan impedansi dari data nominal menjadi Bab 12 subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Rasio Lilitan 220 V ke 110 V dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan lengkap satu transformator penurun dari pelat nama sampai neraca daya. Cakupan: kasus transformator 220/110 volt 50 Hz 1000 VA pembanding subbab D dengan beban impedansi Z_L = 12,1 ohm resistif di sekunder; perhitungan arus sekunder 110/12,1 sekitar 9,09 A; arus primer 9,09/2 sekitar 4,55 A; daya sekunder 110 × 9,09 sekitar 1000 W dan daya primer 220 × 4,55 sekitar 1000 W sebagai verifikasi subbab Bab 9 D; perhitungan impedansi yang terlihat primer yaitu 220/4,55 sekitar 48,4 ohm dan pengenalan bahwa 48,4 = 4 × 12,1 yaitu a kuadrat kali Z_L sebagai jembatan ke Bab 11; pemeriksaan bahwa arus masih dalam nominal 4,5 A primer sedikit terlampaui 1 persen sebagai catatan praktis; dan latihan mengulang kasus dengan beban j berbeda. Kedalaman: satu kasus penuh tujuh langkah dan satu latihan. Notasi: Z_L ohm; arus ampere tiga angka; daya watt; perbandingan 48,4 terhadap 12,1 dinyatakan sebagai a² = 4 eksplisit. Asumsi dan batas: beban resistif murni; beban reaktif menggeser sudut tetapi relasi rasio dan refleksi tidak berubah. Kesalahan umum: menghitung impedansi primer dengan a kali Z_L bukan a kuadrat. Keterkaitan: merangkum Bab 9 dan Bab 10; temuan a kuadrat dibuktikan dan dibakukan Bab 11 subbab A dan B; beban dan nominal pelat nama subbab D.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Refleksi Impedansi melalui Transformator Ideal</strong></summary>
+
+**Fokus bab:** Impedansi beban yang terlihat dari sisi primer sebesar a² Z_L beserta penurunan dan pemakaiannya menyederhanakan analisis.
+
+**Capaian bab:** Pembaca mampu menurunkan rumus refleksi, memakainya dua arah, dan merefleksikan impedansi sumber ke sekunder.
+
+**Batas bab:** Refleksi melalui transformator ideal; refleksi saluran transmisi di luar cakupan seri; transformator nyata dengan bocor milik berkas Transformator.
+
+<details>
+<summary>A. Impedansi Beban yang Terefleksi ke Sisi Primer sebesar a² Z_L</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan dan memakai hasil refleksi impedansi sebagai fakta kerja. Cakupan: pernyataan bahwa impedansi beban Z_L di sekunder terlihat dari primer sebagai Z_refleksi = a² Z_L dengan a = N₁/N₂ konvensi Bab 10 subbab A; contoh langsung dari Bab 10 subbab E yaitu Z_L = 12,1 ohm dengan a = 2 terlihat sebagai 48,4 ohm di primer; tafsiran bahwa transformator menaikkan atau menurunkan impedansi tampak sebesar kuadrat rasio tanpa mengubah beban fisiknya; penegasan bahwa refleksi berlaku untuk impedansi kompleks berapa pun sudutnya karena a² pengali nyata; dan latihan menghitung impedansi terefleksi empat kombinasi a dan Z_L. Kedalaman: empat latihan dengan satu contoh terhubung Bab 10. Notasi: a² ditulis polos sebagai kuadrat rasio; Z ohm kompleks; indeks refleksi didefinisikan pada kemunculan pertama. Asumsi dan batas: eksak untuk ideal; pada transformator nyata impedansi bocor dan rugi menambah suku seri yang menjadi berkas Transformator. Kesalahan umum: memakai a bukan a² sehingga refleksi salah faktor rasio. Keterkaitan: memakai Bab 10 subbab E; penurunannya subbab B; pemakaian analisis subbab C dan refleksi sumber subbab D.
+
+</details>
+
+<details>
+<summary>B. Penurunan Rumus Refleksi dari Relasi Tegangan dan Arus Ideal</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan sendiri rumus refleksi sehingga tidak bergantung hafalan. Cakupan: titik tolak V₁ = a V₂ dan I₁ = I₂/a dari Bab 9; definisi impedansi tampak primer sebagai V₁ dibagi I₁ dengan V₂ = Z_L I₂; substitusi yang memberi V₁/I₁ = a V₂ dikali a dibagi I₂ = a² Z_L dalam tiga baris; pemeriksaan satuan dan kewajaran bahwa untuk a = 1 refleksi mengembalikan Z_L apa adanya; contoh menurunkan ulang untuk kasus angka Bab 10 subbab E sebagai verifikasi; dan latihan menurunkan refleksi untuk dua konvensi rasio berbeda sebagai penegas pentingnya konvensi. Kedalaman: dua latihan penurunan dengan satu pemeriksaan batas a = 1. Notasi: penurunan ditulis aljabar polos tanpa pecahan bertingkat; a tanpa satuan; Z ohm. Asumsi dan batas: penurunan memakai seluruh asumsi ideal Bab 9 subbab A; dengan arus magnetisasi nyata penyebut memperoleh suku tambahan milik berkas Transformator. Kesalahan umum: menurunkan dengan konvensi a terbalik lalu mencampurnya dengan angka dari sumber berkonvensi lain. Keterkaitan: memakai Bab 9 subbab B dan C; hasil subbab A terkonfirmasi; pemakaian Thevenin menjadi Buku 4 Bab 9 pola.
+
+</details>
+
+<details>
+<summary>C. Memakai Refleksi untuk Menyederhanakan Analisis Rangkaian</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai refleksi sebagai alat analisis yang menghilangkan transformator dari rangkaian. Cakupan: prosedur yaitu refleksi seluruh sisi sekunder ke primer sehingga rangkaian menjadi satu mesh biasa tanpa transformator, selesaikan dengan alat Buku 3 dan Buku 4, lalu kembalikan hasil ke sisi sekunder melalui relasi rasio; contoh menganalisis sumber 220 volt dengan impedansi sumber 5 ohm dan transformator a = 2 membebani Z_L = 12,1 ohm yaitu Z total primer 5 + 48,4 = 53,4 ohm sehingga I₁ sekitar 4,12 A lalu I₂ = a I₁ sekitar 8,24 A dan V₂ = Z_L I₂ sekitar 99,7 volt; catatan bahwa tegangan sekunder turun dari 110 volt tanpa beban karena impedansi sumber sebagai gejala nyata yang sehat; dan latihan menganalisis dua rangkaian dengan refleksi. Kedalaman: dua latihan penuh dengan satu contoh terpecahkan. Notasi: Z total primer ohm; arus kedua sisi ampere; tegangan sekunder volt; penurunan tegangan dinyatakan selisih terhadap tanpa beban. Asumsi dan batas: prosedur sah selama hanya impedansi yang direfleksikan; sumber di sisi sekunder bila ada wajib direfleksikan juga dengan aturan subbab D. Kesalahan umum: merefleksikan beban tetapi membiarkan sumber sekunder apa adanya sehingga neraca salah. Keterkaitan: memakai subbab A dan alat Buku 3 Bab 1; refleksi sumber subbab D; verifikasi daya pola Bab 8 subbab D.
+
+</details>
+
+<details>
+<summary>D. Refleksi Sumber Impedansi ke Sisi Sekunder</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan refleksi arah sebaliknya untuk analisis dari sisi sekunder. Cakupan: aturan bahwa impedansi yang direfleksikan dari primer ke sekunder dibagi a² yaitu Z_refleksi,sekunder = Z_primer/a² sebagai kebalikan subbab A; aturan sumber tegangan bahwa sumber primer V₁ menjadi V₁/a di sekunder; contoh merefleksikan kasus subbab C ke sisi sekunder yaitu sumber 110 volt dengan impedansi 5/4 = 1,25 ohm seri Z_L = 12,1 ohm sehingga I₂ = 110/13,35 sekitar 8,24 A yang cocok dengan hasil subbab C; penegasan bahwa kedua arah refleksi wajib memberi hasil fisik yang sama sebagai pemeriksaan silang; dan latihan merefleksikan dua rangkaian ke sisi sekunder dan memverifikasi kecocokannya. Kedalaman: dua latihan dengan satu verifikasi silang penuh. Notasi: pembagian a² dan a dinyatakan per besaran impedansi dan tegangan; hasil tiga angka berarti; kecocokan dinyatakan eksplisit. Asumsi dan batas: arus sumber dan impedansi mengikuti aturan yang sama dengan arah rasio dibalik; konsistensi konvensi a wajib dijaga. Kesalahan umum: membagi tegangan dengan a tetapi mengalikan impedansi dengan a² di arah yang sama sehingga campur aduk. Keterkaitan: memakai subbab A sampai C; ekivalen Thevenin dua sisi menjadi Buku 4 Bab 9; aplikasi penyamaan impedansi Bab 12 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Refleksi Impedansi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kasus refleksi lengkap dengan beban kompleks dan pemeriksaan daya. Cakupan: kasus transformator a = 4 membebani Z_L = 8 + j6 ohm di sekunder dari sumber 400 volt dengan impedansi sumber 10 + j0 ohm di primer; refleksi Z_L ke primer yaitu 16 × (8 + j6) = 128 + j96 ohm; arus primer 400/(138 + j96) yang dihitung besar dan sudutnya sekitar 2,40 ∠ −34,8° A; tegangan dan arus sekunder melalui relasi rasio yaitu V₂ sekitar 95,9 volt dan I₂ sekitar 9,6 A; pemeriksaan daya yaitu daya beban I₂² × 8 sekitar 737 W dan daya sumber 400 × 2,40 × cos(34,8°) sekitar 792 W dengan selisihnya rugi impedansi sumber sekitar 55 W sehingga neraca menutup; dan latihan mengulang kasus dengan a = 2. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: impedansi kompleks kartesius ohm; arus fasor tiga angka; daya watt dengan neraca dinyatakan selisihnya. Asumsi dan batas: transformator ideal sehingga seluruh selisih daya adalah rugi impedansi sumber bukan rugi transformator; dengan rugi transformator nyata neracanya bertambah suku milik berkas Transformator. Kesalahan umum: memeriksa neraca dengan daya tampak saja sehingga sudut tak terverifikasi. Keterkaitan: merangkum Bab 11; neraca daya pola Bab 8 subbab D dan Buku 5 Bab 6; refleksi ini menjadi alat inti Bab 12 dan Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Transformator Ideal sebagai Penyekat dan Penyama Impedansi</strong></summary>
+
+**Fokus bab:** Dua kemampuan sistem transformator ideal yaitu penyekatan galvanik dan penyamaan impedansi untuk transfer daya maksimum.
+
+**Capaian bab:** Pembaca mampu menjelaskan fungsi penyekatan, merancang rasio untuk penyamaan impedansi, dan mengenal batas penerapannya.
+
+**Batas bab:** Penyamaan impedansi resistif frekuensi rendah; detail penguat milik berkas Elektronika Analog; antena dan saluran transmisi di luar cakupan seri.
+
+<details>
+<summary>A. Fungsi Penyekatan (Isolasi) Galvanik antara Primer dan Sekunder</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan fungsi penyekatan galvanik dan manfaat keselamatannya secara ideal. Cakupan: pengertian penyekatan galvanik yaitu tidak ada jalur hantaran langsung antara sisi primer dan sekunder karena energi berpindah melalui medan magnet; manfaat pertama keselamatan yaitu sisi sekunder dapat dipilih mengambang terhadap bumi sehingga sentuh tunggal tidak otomatis menutup rangkaian melalui tubuh sebagai gambaran yang rinciannya milik berkas Keselamatan Kerja Kelistrikan; manfaat kedua pemutusan loop bumi yang menghilangkan arus sirkulasi derau sebagai gambaran kualitatif; batas bahwa penyekatan ideal tidak bocor sedangkan transformator nyata memiliki kapasitansi antar lilitan yang membocorkan arus kecil frekuensi tinggi; dan latihan menilai manfaat penyekatan untuk empat situasi pemasangan. Kedalaman: empat latihan penilaian dengan rujukan berkas per situasi. Notasi: istilah penyekatan galvanik dan mengambang didefinisikan pada kemunculan pertama; arus bocor disebut kualitatif tanpa angka. Asumsi dan batas: pembahasan ideal; uji isolasi dan kelasnya milik berkas Transformator dan pengukuran Buku 12; keselamatan rinci tegas milik berkas Keselamatan Kerja Kelistrikan. Kesalahan umum: menganggap sekunder terisolasi berarti aman disentuh pada tegangan tinggi berapa pun. Keterkaitan: memakai Bab 9; autotransformator tanpa penyekatan menjadi kontras Bab 13 subbab D; keselamatan dirujuk berkas Keselamatan Kerja Kelistrikan.
+
+</details>
+
+<details>
+<summary>B. Prinsip Penyamaan Impedansi untuk Transfer Daya Maksimum (menyambung Buku 4 Bab 12)</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan refleksi impedansi dengan teorema transfer daya maksimum. Cakupan: pengulangan singkat teorema Buku 4 Bab 12 bahwa daya maksimum terserap beban bila impedansi beban sama dengan konjugat impedansi sumber untuk rangkaian umum dan sama besar untuk kasus resistif; masalah praktis bahwa beban nyata sering jauh lebih kecil atau lebih besar dari impedansi sumber sehingga tanpa transformator daya yang terserap hanya sebagian kecil; solusi yaitu sisipkan transformator dengan a sedemikian sehingga a² Z_L tampak sama dengan Z_s dari sisi sumber; contoh cepat sumber 400 ohm dan beban 4 ohm menuntut a² = 100 yaitu a = 10; dan latihan menentukan a penyamaan untuk tiga pasangan impedansi resistif. Kedalaman: tiga latihan dengan satu contoh cepat. Notasi: Z_s dan Z_L ohm; a hasil tanpa satuan; konjugat disebut satu kali untuk kasus umum dengan rujukan Buku 4. Asumsi dan batas: penyamaan eksak hanya resistif atau konjugat pada satu frekuensi; beban berubah atau frekuensi menyapu membuat penyamaan hanya hampiran yang dibahas Bab 14 subbab C. Kesalahan umum: menyamakan magnitudo tanpa memperhatikan sudut pada beban reaktif sehingga daya maksimum tidak tercapai. Keterkaitan: menyambung Buku 4 Bab 12; refleksi dari Bab 11 subbab A; perancangan rasionya subbab C dan studi kasus Bab 15.
+
+</details>
+
+<details>
+<summary>C. Memilih Rasio Lilitan agar Beban Terlihat Sama dengan Impedansi Sumber</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan prosedur pemilihan rasio lilitan untuk penyamaan impedansi. Cakupan: prosedur tiga langkah yaitu tulis Z_s dan Z_L, hitung a = √(Z_s/Z_L) untuk kasus resistif, dan bulatkan ke rasio lilitan praktis yang tersedia; contoh penuh sumber 400 ohm dan beban 4 ohm yaitu a = 10 diwujudkan N₁ = 1000 dan N₂ = 100 sebagai rasio praktis; pemeriksaan hasil dengan refleksi balik bahwa 10² × 4 = 400 ohm cocok; pembahasan pembulatan yaitu rasio 9 atau 11 memberi daya sekitar 99,7 dan 99,8 persen dari maksimum sebagai toleransi praktis yang dihitung polanya; dan latihan memilih rasio untuk tiga pasangan impedansi termasuk satu yang hasilnya bukan bilangan bulat. Kedalaman: tiga latihan dengan satu pembahasan toleransi pembulatan. Notasi: a = √(Z_s/Z_L) ditulis polos; N₁ dan N₂ lilitan sebagai perwujudan; persen daya terhadap maksimum sebagai kriteria pembulatan. Asumsi dan batas: kasus resistif frekuensi tunggal; penyamaan konjugat dengan beban reaktif memakai bagian real dan mengkompensasi reaktansi terpisah yang menjadi latihan lanjut Buku 4. Kesalahan umum: membulatkan a ke rasio lilitan sebelum mengkuadratkan sehingga galatnya membesar. Keterkaitan: memakai subbab B dan Bab 11 subbab A; perwujudan komponen nyata perlu verifikasi ketersediaan pabrikan; studi kasus penuh Bab 15.
+
+</details>
+
+<details>
+<summary>D. Gambaran Penerapan pada Penguat Audio dan Antena (detail penguat milik Elektronika Analog)</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan penyamaan impedansi pada dua konteks penerapan dengan pagar cakupan tegas. Cakupan: konteks pertama penguat audio yaitu transformator keluaran menyamakan impedansi keluaran tahap penguat dengan impedansi pengeras suara sebagai gambaran sebab rangkaian penguatnya sendiri milik berkas Elektronika Analog; konteks kedua antena yaitu penyamaan impedansi antena dengan saluran dan penerima sebagai gambaran dengan penegasan bahwa antena dan saluran transmisi di luar cakupan seri ini; benang merah bahwa kedua konteks hanyalah penerapan rumus subbab C pada Z_s dan Z_L yang berbeda asal; contoh menyebut angka khas gambaran 4000 ohm ke 4 ohm untuk audio dan 50 atau 75 ohm untuk konteks antena yang perlu verifikasi praktik masing-masing; dan latihan memasangkan empat konteks dengan pasangan impedansi khasnya. Kedalaman: empat latihan pemasangan konteks. Notasi: angka khas dinyatakan gambaran dengan penanda verifikasi; pagar cakupan tiap konteks dinyatakan satu klausa. Asumsi dan batas: buku ini berhenti pada transformatornya; topologi penguat, akustik, dan rambatan gelombang tegas di luar seri. Kesalahan umum: menarik rincian penguat atau antena dari gambaran ini padahal keduanya hanya penunjuk arah berkas. Keterkaitan: memakai subbab C; penguat milik berkas Elektronika Analog; antena dan saluran di luar cakupan sesuai Batas cakupan buku; kopling sinyal transformator kecil menjadi Bab 14.
+
+</details>
+
+<details>
+<summary>E. Contoh Perancangan Penyamaan Impedansi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perancangan penyamaan impedansi penuh dengan verifikasi daya. Cakupan: kasus sumber audio thevenin 20 volt efektif dengan Z_s = 256 ohm membebani pengeras suara 4 ohm tanpa transformator lebih dulu sebagai pembanding; perhitungan daya tanpa penyamaan yaitu I = 20/260 sekitar 0,0769 A dan P = I² × 4 sekitar 23,7 mW; perhitungan dengan penyamaan yaitu a = √(256/4) = 8 sehingga tampak 256 ohm dan arus primer 20/512 sekitar 0,0391 A; daya maksimum V²/(4 Z_s) = 400/1024 sekitar 390,6 mW yaitu sekitar 16,5 kali daya tanpa penyamaan; pemeriksaan sisi sekunder yaitu I₂ = a I₁ sekitar 0,3125 A dan V₂ = 4 × 0,3125 = 1,25 volt dengan daya sama 390,6 mW sebagai verifikasi; dan latihan merancang penyamaan untuk sumber 100 ohm dan beban 25 ohm. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: daya miliwatt; a tanpa satuan; perbandingan kali dinyatakan terhadap kasus tanpa penyamaan; rumus V²/(4R) disebut sebagai bentuk daya maksimum resistif. Asumsi dan batas: Z_s resistif murni dan sumber sinusoidal; impedansi pengeras suara nyata bervariasi terhadap frekuensi sehingga penyamaan eksak hanya di satu frekuensi yang penanganannya Bab 14 subbab C. Kesalahan umum: merayakan kenaikan daya tanpa mencatat bahwa efisiensinya 50 persen karena separuh daya habis di Z_s pada kondisi maksimum. Keterkaitan: merangkum Bab 12 dengan alat Buku 4 Bab 12; variasi impedansi nyata Bab 14; kasus ini pola langsung studi kasus Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Pengantar Autotransformator Ideal</strong></summary>
+
+**Fokus bab:** Autotransformator ideal yaitu satu kumparan bersadapan: relasi, keuntungan, dan keterbatasan keselamatannya.
+
+**Capaian bab:** Pembaca mampu menghitung relasi autotransformator ideal, menjelaskan keuntungan ukurannya, dan menilai risiko tanpa penyekatan.
+
+**Batas bab:** Autotransformator ideal; konstruksi nyata, sadapan berbeban, dan pengamanannya milik berkas Transformator dan Proteksi.
+
+<details>
+<summary>A. Struktur Satu Kumparan dengan Sadapan (Tap) sebagai Autotransformator</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali struktur autotransformator dan membedakannya dari transformator dua kumparan. Cakupan: deskripsi yaitu satu kumparan N lilitan dengan sadapan pada N₂ sehingga bagian bawah bersama bagi sisi masukan dan keluaran; pembedaan mendasar bahwa pada autotransformator ada hubungan hantaran langsung antara sisi sehingga selain perpindahan induktif ada perpindahan daya konduktif; pengenalan istilah sadapan dan autotransformator pada kemunculan pertama; contoh gambaran pemakaian penurun 220 ke 110 volt dengan sadapan tepat di tengah; penegasan bahwa seluruh relasi ideal tetap berasal dari hukum imbas yang sama dengan Bab 9; dan latihan mengidentifikasi bagian bersama dan bagian seri dari tiga konfigurasi sadapan. Kedalaman: tiga latihan identifikasi bagian kumparan. Notasi: N total dan N₂ bagian sadapan tanpa satuan; bagian bersama dan bagian seri didefinisikan verbal; tegangan sisi dinyatakan terhadap sadapan. Asumsi dan batas: satu sadapan tunggal; autotransformator sadapan banyak atau variabel mengikuti pola yang sama dengan lebih banyak titik. Kesalahan umum: menganalisis autotransformator sebagai dua kumparan terpisah padahal arus bagian bersama adalah selisih arus kedua sisi. Keterkaitan: memakai hukum imbas Bab 9 subbab B; relasinya subbab B; arus bagian bersama subbab C; keterbatasan keselamatan subbab D.
+
+</details>
+
+<details>
+<summary>B. Relasi Tegangan dan Arus pada Autotransformator Ideal</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis relasi autotransformator ideal dari rasio lilitan bagian. Cakupan: relasi tegangan bahwa V₁/V₂ = N₁_total/N₂ sama bentuknya dengan transformator dua kumparan karena fluks bersama yang sama; relasi arus bahwa I₁/I₂ = N₂/N₁_total dengan arus bagian bersama adalah I₂ − I₁ yang lebih kecil dari arus sisi mana pun; contoh angka sadapan tengah yaitu V₁ = 220 volt maka V₂ = 110 volt dan untuk beban 10 A bagian bersama hanya dilalui 5 A; pemeriksaan daya bahwa V₁I₁ = V₂I₂ tetap terpenuhi; pengenalan bahwa karena arus bagian bersama kecil maka bagian itu dapat memakai kawat lebih halus sebagai jembatan ke keuntungan subbab C; dan latihan menghitung relasi dan arus bagian bersama tiga sadapan. Kedalaman: tiga latihan dengan satu contoh penuh. Notasi: N₁_total dinyatakan jumlah lilitan penuh; arus bagian bersama = I₂ − I₁ ditulis eksplisit; ampere dan volt. Asumsi dan batas: ideal tanpa rugi dan bocor; posisi sadapan tetap; autotransformator variabel nyata dibahas sebagai gambaran berkas Transformator. Kesalahan umum: menghitung arus bagian bersama sebagai jumlah I₁ + I₂ karena arah referensi tak ditetapkan. Keterkaitan: memakai subbab A dan pola Bab 9; keuntungan ukuran subbab C; contoh lengkap subbab E.
+
+</details>
+
+<details>
+<summary>C. Keuntungan Ukuran dan Rugi dibandingkan Transformator Dua Kumparan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa autotransformator lebih kecil dan lebih efisien untuk rasio dekat satu. Cakupan: alasan pertama bahwa daya yang dipindahkan secara induktif hanya sebagian yaitu selisih daya masuk dan daya konduktif sehingga inti dan kumparan boleh lebih kecil untuk daya keluaran yang sama; alasan kedua arus bagian bersama yang kecil mengurangi rugi I²R pada bagian itu; kuantifikasi sederhana bahwa keuntungan ukuran membesar saat rasio mendekati satu dan menghilang saat rasio besar; contoh membandingkan ukuran relatif untuk rasio 220/200 melawan 220/24 sebagai gambaran; penegasan bahwa efisiensi nyata dan detail konstruksi tetap milik berkas Transformator; dan latihan menilai kelayakan autotransformator untuk empat rasio. Kedalaman: empat latihan penilaian dengan satu contoh perbandingan. Notasi: daya konduktif dan induktif didefinisikan satu kali; rasio dinyatakan V₁/V₂; ukuran relatif dinyatakan kualitatif. Asumsi dan batas: perbandingan untuk model ideal; angka efisiensi nyata perlu verifikasi lembar data pabrikan. Kesalahan umum: memakai autotransformator untuk rasio besar lalu kehilangan seluruh keuntungannya. Keterkaitan: memakai subbab B; kerugian tanpanya menjadi subbab D; pemilihan antara dua jenis pada aplikasi menjadi Bab 14 subbab A konteks.
+
+</details>
+
+<details>
+<summary>D. Keterbatasan: Tanpa Penyekatan Galvanik dan Konsekuensi Keselamatannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai risiko keselamatan autotransformator akibat ketiadaan penyekatan. Cakupan: pernyataan kontras bahwa hubungan hantaran langsung subbab A membuat sisi keluaran tidak pernah terisolasi dari sisi masukan sehingga kegagalan isolasi atau salah sambung dapat menegangkan keluaran penuh masukan; contoh bahaya yaitu autotransformator penurun 220 ke 110 volt yang bila kawat bagian bersama putus dapat menegangkan keluaran mendekati 220 volt; konsekuensi pemilihan bahwa aplikasi yang menuntut keselamatan sentuh memakai transformator dua kumparan berpenyekat sesuai Bab 12 subbab A; rujukan bahwa pengamanan, pembumian, dan detail keselamatan menjadi berkas Keselamatan Kerja Kelistrikan serta Proteksi dan Pengaman Listrik; dan latihan menilai empat aplikasi layak atau tidak layak memakai autotransformator. Kedalaman: empat latihan penilaian dengan alasan keselamatan. Notasi: istilah tanpa penyekatan dinyatakan kontras terhadap Bab 12 subbab A; tegangan bahaya volt sebagai gambaran. Asumsi dan batas: analisis ideal; kondisi gangguan nyata dan koordinasi pengaman milik berkas Proteksi dan Pengaman Listrik. Kesalahan umum: memilih autotransformator semata karena lebih murah tanpa menilai kebutuhan penyekatan. Keterkaitan: memakai Bab 12 subbab A sebagai kontras; keselamatan rinci berkas Keselamatan Kerja Kelistrikan; contoh perhitungan subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Autotransformator Ideal dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan autotransformator ideal lengkap dan membandingkannya dengan dua kumparan. Cakupan: kasus menaikkan 200 volt ke 220 volt untuk beban 10 A memakai kumparan 1000 lilitan dengan sadapan; penentuan letak sadapan yaitu N₂ = 200/220 × 1000 sekitar 909 lilitan sehingga bagian seri 91 lilitan; perhitungan arus sisi 200 volt yaitu 11 A dan arus bagian bersama 1 A; perhitungan daya keluaran 2200 VA dengan daya yang lewat induktif hanya 200 VA sisanya konduktif sebagai verifikasi kuantitatif subbab C; pembanding transformator dua kumparan untuk daya sama yang intinya harus dirancang untuk 2200 VA penuh; simpulan keuntungan ukuran sekitar sepuluh kali pada bagian induktif; dan latihan mengulang kasus untuk penaik 110 ke 120 volt. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: lilitan dibulatkan ke bilangan bulat dengan catatan; daya volt ampere; bagian induktif dan konduktif dinyatakan angka. Asumsi dan batas: sadapan ideal pada lilitan ke-909 yang perwujudannya dibulatkan; konstruksi dan pendinginan nyata milik berkas Transformator. Kesalahan umum: menghitung daya induktif sebagai seluruh daya keluaran sehingga keuntungan ukuran tak terlihat. Keterkaitan: merangkum Bab 13; pembanding dua kumparan dari Bab 9 dan Bab 10; kontras keselamatan subbab D; verifikasi pola Bab 8 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Penerapan Kopling Sinyal dan Penyamaan Impedansi</strong></summary>
+
+**Fokus bab:** Transformator kecil untuk sinyal: kopling antar tingkat, rentang frekuensi kerja, dan batas model ideal di frekuensi tinggi.
+
+**Capaian bab:** Pembaca mampu menjelaskan fungsi kopling sinyal, memilih rentang kerja, dan mengenali penyimpangan model pada frekuensi tinggi.
+
+**Batas bab:** Transformator sinyal dalam model rangkaian; rangkaian penguat milik berkas Elektronika Analog; saluran transmisi dan antena di luar cakupan seri.
+
+<details>
+<summary>A. Kopling Sinyal Antar Tingkat melalui Transformator Kecil</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan peran transformator kecil sebagai penghubung antar tingkat rangkaian sinyal. Cakupan: fungsi kopling yaitu memindahkan sinyal bolak-balik antar tingkat sambil menahan komponen searah sehingga titik kerja tiap tingkat tidak saling mengganggu sebagai padanan induktif dari kopling kapasitif Buku 8 Bab 9 subbab E; fungsi kedua yaitu penyamaan impedansi keluaran tingkat penggerak dengan masukan tingkat berikut sesuai Bab 12; fungsi ketiga gambaran yaitu membalik fasa atau menyediakan sadapan tengah untuk kebutuhan rangkaian yang disebut kualitatif karena rinciannya milik berkas Elektronika Analog; perbandingan singkat dengan kopling kapasitif yaitu transformator lebih berat dan mahal namun menyamakan impedansi sekaligus; dan latihan memilih jenis kopling untuk tiga kebutuhan. Kedalaman: tiga latihan pemilihan dengan alasan satu kalimat. Notasi: istilah tingkat dipakai untuk blok rangkaian berurutan; komponen searah dan bolak-balik dibedakan konsisten; sadapan tengah disebut satu kali. Asumsi dan batas: pagar tegas bahwa analisis penguat dan titik kerjanya tidak dibahas di buku ini. Kesalahan umum: memasang transformator kopling dengan rasio sembarang sehingga impedansi tidak tersamakan dan sinyal hilang sebagian. Keterkaitan: memakai Bab 12 subbab C; pembanding kopling kapasitif Buku 8 Bab 9; rentang frekuensi subbab C; batas frekuensi tinggi subbab D.
+
+</details>
+
+<details>
+<summary>B. Penyamaan Impedansi Antena dan Saluran Transmisi (gambaran; saluran transmisi di luar cakupan seri)</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan konteks antena sebagai penerapan dengan pagar cakupan yang tegas. Cakupan: gambaran bahwa sistem antena menuntut impedansi masukan yang cocok dengan impedansi khas saluran misalnya 50 atau 75 ohm agar daya tersalur dan pantulan kecil; peran transformator penyeimbang atau balun sebagai penyama impedansi sekaligus penyeimbang saluran yang disebut namanya satu kali; penegasan pagar bahwa teori antena, gelombang berdiri, dan saluran transmisi berada di luar cakupan seri ini sehingga pembahasan berhenti pada sisi transformatornya saja; contoh satu perhitungan sah dalam pagar yaitu menentukan rasio untuk menyamakan 300 ohm ke 75 ohm yaitu a = 2; dan latihan menghitung rasio penyamaan untuk tiga pasangan impedansi khas. Kedalaman: tiga latihan rasio dengan pagar dinyatakan eksplisit. Notasi: impedansi khas ohm dinyatakan gambaran dan perlu verifikasi praktik masing-masing; a hasil tanpa satuan; istilah balun didefinisikan singkat. Asumsi dan batas: hanya aspek transformator; analisis pantulan dan gelombang milik literatur di luar seri. Kesalahan umum: menarik kesimpulan tentang pancaran atau pantulan dari gambaran ini padahal di luar pagar. Keterkaitan: memakai Bab 12 subbab C dan D; pagar sesuai Batas cakupan buku; kopling sinyal subbab A.
+
+</details>
+
+<details>
+<summary>C. Pemilihan Rentang Frekuensi Kerja Transformator Sinyal</summary>
+
+**Brief:** Tujuan: pembaca dapat menalar batas bawah dan batas atas frekuensi kerja transformator sinyal. Cakupan: batas bawah yaitu pada frekuensi rendah reaktansi magnetisasi ωL₁ turun sehingga arus magnetisasi membesar dan sinyal kehilangan tegangan pada impedansi sumber; batas atas yaitu pada frekuensi tinggi kapasitansi antar lilitan dan induktansi bocor membentuk resonansi serta pelemahan yang mekanismenya subbab D; pernyataan bahwa rentang kerja adalah wilayah di antara kedua batas yang pada lembar data pabrikan dinyatakan eksplisit dan perlu verifikasi lembar data pabrikan; contoh menaksir batas bawah untuk L₁ = 1 H pada Z_s = 1 kiloohm yaitu frekuensi saat ωL₁ = Z_s sekitar 159 Hz sebagai patokan kasar; dan latihan menaksir batas bawah untuk tiga nilai L₁ dan Z_s. Kedalaman: tiga latihan taksiran dengan satu contoh patokan. Notasi: ωL₁ ohm; patokan ωL₁ = Z_s dinyatakan sebagai kriteria kasar; frekuensi hertz; rentang kerja didefinisikan satu kali. Asumsi dan batas: taksiran orde besar; karakteristik pabrikan nyata memuat juga rugi inti yang menjadi berkas Transformator. Kesalahan umum: memakai transformator daya 50 Hz untuk kopling sinyal audio lebar lalu kehilangan nada rendah dan tinggi. Keterkaitan: memakai reaktansi Buku 3 Bab 3; resonansi parasit Buku 7 Bab 13 pola; batas atas rinci subbab D.
+
+</details>
+
+<details>
+<summary>D. Batas Model Ideal pada Frekuensi Tinggi: Kapasitansi Antar Lilitan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa model ideal gagal di frekuensi tinggi dan menyusun model yang lebih jujur. Cakupan: unsur parasit pertama yaitu kapasitansi antar lilitan dan antar lapisan yang pada frekuensi tinggi menjadi jalan pintas sehingga keluaran turun; unsur parasit kedua yaitu induktansi bocor yang tidak terkopling sempurna karena k kurang dari satu yang seri dengan lilitan; gambaran model lengkap yaitu L magnetisasi paralel dengan kapasitansi parasit dan seri dengan bocor lalu ideal transformator di tengahnya sebagai model verbal; pengaitan bahwa pasangan bocor dan kapasitansi dapat beresonansi sesuai alat Buku 7 sehingga respons puncak atau lembah muncul di ujung rentang; rujukan bahwa pengukuran parameter parasit menjadi Buku 12 dan model elemen nyata Buku 3 Bab 14 subbab C; dan latihan mengidentifikasi parasit dominan pada tiga gejala frekuensi tinggi. Kedalaman: tiga latihan identifikasi parasit dari gejala. Notasi: kapasitansi parasit pikofarad orde gambaran; model verbal dinyatakan urutan unsurnya; resonansi dirujuk Buku 7 tanpa perhitungan. Asumsi dan batas: model verbal untuk pemahaman; ekstraksi nilai parasit memerlukan pengukuran dan menjadi Buku 12. Kesalahan umum: memakai relasi ideal di atas rentang kerja lalu menganggap hasil ukur yang menyimpang sebagai kerusakan alat. Keterkaitan: memakai Bab 3 subbab C dan Buku 3 Bab 14; resonansi parasit Buku 7 Bab 13 pola; pengukuran Buku 12 Bab 11.
+
+</details>
+
+<details>
+<summary>E. Contoh Penerapan Kopling Sinyal dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perancangan kopling sinyal sederhana lengkap dengan pemeriksaan rentang. Cakupan: kasus mengkopel sumber sinyal 1 volt dengan impedansi 10 kiloohm ke beban 600 ohm pada rentang audio 100 Hz sampai 10 kHz; penyamaan impedansi menuntut a = √(10000/600) sekitar 4,08 dibulatkan rasio lilitan 4 banding 1 sehingga tampak 9,6 kiloohm dengan dayanya sekitar 96 persen maksimum; pemeriksaan batas bawah dengan L₁ minimum agar ωL₁ jauh lebih besar dari 10 kiloohm pada 100 Hz yaitu L₁ sekurang-kurangnya sekitar 16 H yang menjelaskan mengapa transformator kopling audio berkualitas memakai inti besar; pemeriksaan batas atas kualitatif yaitu kapasitansi antar lilitan wajib kecil agar resonansi parasit di atas 10 kHz; keputusan menerima rasio 4 dengan catatan L₁ dan parasit perlu verifikasi lembar data pabrikan; dan latihan merancang kopling untuk sumber 2 kiloohm dan beban 50 ohm. Kedalaman: satu kasus penuh lima langkah dan satu latihan. Notasi: a dua desimal; L₁ henry; persen daya terhadap maksimum; rentang hertz. Asumsi dan batas: resistif murni di kedua sisi; reaktansi beban nyata menggeser penyamaan sesuai catatan Bab 12 subbab B. Kesalahan umum: menetapkan rasio tanpa memeriksa batas bawah sehingga nada rendah hilang walau penyamaan sempurna. Keterkaitan: merangkum Bab 14; penyamaan dari Bab 12 subbab C; batas bawah pola subbab C; verifikasi pabrikan Buku 12 Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Studi Kasus: Penyamaan Impedansi Beban Audio dengan Transformator Ideal</strong></summary>
+
+**Fokus bab:** Perancangan penyamaan impedansi beban audio dari spesifikasi sampai rencana verifikasi sebagai rangkuman terapan seluruh buku.
+
+**Capaian bab:** Pembaca mampu menyusun spesifikasi, menghitung rasio lilitan, menghitung besaran kedua sisi, memeriksa asumsi ideal, dan merencanakan verifikasi.
+
+**Batas bab:** Penyamaan impedansi resistif model ideal; impedansi pengeras suara nyata bervariasi frekuensi dan penanganannya ditandai; penguat milik berkas Elektronika Analog.
+
+<details>
+<summary>A. Spesifikasi Beban dan Sumber yang Harus Disamakan Impedansinya</summary>
+
+**Brief:** Tujuan: pembaca dapat merumuskan spesifikasi penyamaan impedansi secara terukur. Cakupan: kasus studi yaitu sumber thevenin 30 volt efektif dengan impedansi 900 ohm yang harus menyerahkan daya maksimum ke beban 4 ohm pada frekuensi uji 1 kHz; perumusan besaran rancangan yaitu rasio a, jumlah lilitan kedua sisi, tegangan dan arus kedua sisi, daya beban, dan asumsi yang dipakai; penetapan kriteria terima yaitu daya beban sekurang-kurangnya 95 persen daya maksimum teoritis pada frekuensi uji; penandaan data yang belum pasti yaitu impedansi pengeras suara nyata yang bervariasi terhadap frekuensi sebagai butir perlu verifikasi lembar data pabrikan; dan latihan merumuskan spesifikasi untuk dua pasangan sumber-beban lain. Kedalaman: dua latihan perumusan spesifikasi lima besaran. Notasi: volt, ohm, hertz, watt sebagai satuan spesifikasi; kriteria terima persen terhadap maksimum; a tanpa satuan. Asumsi dan batas: resistif murni pada 1 kHz sebagai penyederhanaan yang dinyatakan; variasi frekuensi beban nyata masuk subbab D sebagai penyimpangan. Kesalahan umum: menulis spesifikasi tanpa kriteria terima sehingga rancangan tak dapat diputus lulus atau gagal. Keterkaitan: memakai Bab 12 subbab B; perhitungannya subbab B dan C; penyimpangan subbab D; ringkasan subbab E.
+
+</details>
+
+<details>
+<summary>B. Menghitung Rasio Lilitan yang Diperlukan dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung rasio lilitan penyamaan dan mewujudkannya dalam jumlah lilitan praktis. Cakupan: perhitungan a = √(900/4) = √225 = 15; perwujudan lilitan yaitu N₁ = 1500 dan N₂ = 100 sebagai pasangan praktis dengan catatan bahwa rasio yang penting bukan jumlah mutlaknya; pemeriksaan bahwa a² Z_L = 225 × 4 = 900 ohm sama persis dengan Z_s sehingga penyamaan eksak dan kriteria 100 persen terpenuhi di atas kertas; pertimbangan pembulatan bila lilitan dibatasi misalnya 1450 terhadap 100 yaitu a = 14,5 yang memberi tampak 841 ohm dan daya sekitar 99,6 persen maksimum sehingga masih lulus kriteria; keputusan memakai 1500 banding 100; dan latihan menghitung rasio dan daya persen untuk dua pasangan impedansi. Kedalaman: dua latihan dengan satu analisis pembulatan. Notasi: a tanpa satuan; N lilitan bilangan bulat; persen daya terhadap maksimum dihitung dari pola Bab 12 subbab C. Asumsi dan batas: perhitungan pada frekuensi uji dengan beban resistif; induktansi magnetisasi minimum agar batas bawah aman ditangani subbab D. Kesalahan umum: mengejar jumlah lilitan bulat cantik sehingga rasionya melenceng dari kebutuhan penyamaan. Keterkaitan: memakai Bab 12 subbab C; besaran kedua sisi subbab C bab ini; pemeriksaan asumsi subbab D.
+
+</details>
+
+<details>
+<summary>C. Menghitung Tegangan, Arus, dan Daya pada Kedua Sisi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung seluruh besaran operasi kedua sisi dan memverifikasi neraca dayanya. Cakupan: arus primer I₁ = 30/(900 + 900) = 16,7 mA; tegangan primer transformator V₁ = 30 − 900 × 0,0167 = 15 volt; sisi sekunder V₂ = V₁/a = 1 volt dan I₂ = a I₁ = 0,25 A; daya beban 1 × 0,25 = 0,25 W yang sama dengan V²/(4 Z_s) = 900/3600 = 0,25 W sebagai verifikasi daya maksimum; daya sumber 30 × 0,0167 = 0,5 W sehingga separuh hilang di Z_s yang dikonfirmasi sebagai sifat kondisi transfer maksimum sesuai catatan Bab 12 subbab E; dan latihan menghitung seluruh besaran untuk kasus subbab A latihan pertama. Kedalaman: satu latihan penuh dengan verifikasi dua jalur. Notasi: miliampere dan ampere dibedakan per sisi; volt; watt; efisiensi 50 persen pada transfer maksimum dinyatakan eksplisit sebagai sifat bukan cacat. Asumsi dan batas: transformator ideal tanpa rugi; rugi nyata menambah suku yang menjadi berkas Transformator. Kesalahan umum: melaporkan efisiensi 50 persen sebagai kegagalan rancangan padahal itu konsekuensi teorema transfer maksimum. Keterkaitan: memakai Bab 11 subbab C dan Bab 9 subbab D; neraca pola Bab 8 subbab D; penyimpangan ideal subbab D.
+
+</details>
+
+<details>
+<summary>D. Memeriksa Asumsi Ideal dan Menandai Penyimpangan yang Mungkin</summary>
+
+**Brief:** Tujuan: pembaca dapat mendaftar penyimpangan nyata terhadap model ideal dan menilai pengaruh tiap penyimpangan. Cakupan: daftar empat penyimpangan beserta arah pengaruhnya yaitu resistansi kumparan mengurangi tegangan beban, induktansi magnetisasi terbatas menurunkan respons frekuensi rendah sesuai Bab 14 subbab C, induktansi bocor dan kapasitansi parasit menurunkan respons frekuensi tinggi sesuai Bab 14 subbab D, dan impedansi pengeras suara nyata yang bukan 4 ohm rata melainkan bervariasi terhadap frekuensi sehingga penyamaan eksak hanya di sekitar 1 kHz; penilaian kuantitatif sederhana untuk resistansi kumparan 5 ohm seri sekunder yaitu tambahan 5 ohm terhadap 4 ohm beban mengurangi daya menjadi sekitar 64 persen sebagai contoh signifikan; penandaan tiap penyimpangan sebagai butir perlu verifikasi lembar data pabrikan atau perlu verifikasi pengukuran lapangan; dan latihan menilai pengaruh dua penyimpangan lain secara kuantitatif sederhana. Kedalaman: dua latihan kuantitatif dengan daftar empat penyimpangan. Notasi: pengaruh dinyatakan persen daya terhadap kasus ideal; resistansi ohm; variasi impedansi dinyatakan arah tanpa angka baku. Asumsi dan batas: penilaian orde pertama; pengukuran penyimpangan nyata menjadi rencana verifikasi subbab F dan Buku 12. Kesalahan umum: menganggap daftar penyimpangan membatalkan rancangan padahal fungsinya menetapkan batas keberlakuan. Keterkaitan: memakai Bab 14 subbab C dan D serta Bab 9 subbab A; butir verifikasi mengikuti aturan penanda Buku 9; ringkasan subbab E.
+
+</details>
+
+<details>
+<summary>E. Menyusun Ringkasan Rancangan beserta Batas Keberlakuannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mendokumentasikan rancangan penyamaan impedansi secara tertelusur. Cakupan: butir wajib ringkasan yaitu spesifikasi subbab A, rasio terpilih 15 banding 1 dengan lilitan 1500 dan 100, besaran operasi kedua sisi subbab C, daftar penyimpangan dan batas keberlakuan subbab D, serta daftar asumsi dengan status verifikasinya; pernyataan batas keberlakuan yaitu rancangan berlaku untuk beban resistif 4 ohm di sekitar 1 kHz dengan sumber 30 volt dan tidak berlaku di luar rentang itu tanpa pemeriksaan ulang; kebiasaan menyebut angka pembanding yaitu daya 0,25 W terhadap 23,7 mW tanpa penyamaan sebagai pembenaran manfaat; format satu paragraf ringkasan sebagai contoh yang dituliskan penuh; dan latihan menyusun ringkasan untuk kasus latihan subbab A. Kedalaman: satu latihan ringkasan tujuh butir. Notasi: butir ringkasan dinyatakan senarai bernomor; angka merujuk hasil subbab terdahulu; status verifikasi ditandai eksplisit. Asumsi dan batas: dokumentasi mengikuti pola Buku 7 Bab 15 subbab F; tanpa pengukuran rancangan berstatus terverifikasi hitung belum terverifikasi lapangan. Kesalahan umum: menulis ringkasan tanpa batas keberlakuan sehingga rancangan dipakai di luar wilayah sahnya. Keterkaitan: merangkum subbab A sampai D; pola dokumentasi Buku 7 Bab 15 subbab F; verifikasi lapangan subbab F.
+
+</details>
+
+<details>
+<summary>F. Merencanakan Verifikasi Eksperimental Rancangan (rujukan Buku 12 Bab 12)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun rencana uji eksperimental yang memverifikasi tiap klaim rancangan. Cakupan: daftar lima butir uji yaitu mengukur rasio tegangan tanpa beban pada 1 kHz untuk mengonfirmasi a = 15, mengukur resistansi kumparan untuk memasukkannya ke koreksi daya, menyapu frekuensi 100 Hz sampai 10 kHz untuk memperoleh rentang kerja nyata terhadap batas subbab Bab 14 C dan D, mengukur daya beban dengan voltmeter dan ammeter lalu membandingkannya dengan 0,25 W hitungan, dan memeriksa penyimpangan impedansi beban dengan mengukur arus pada beberapa frekuensi; penetapan kriteria lulus tiap butir beserta alat yang diperlukan sebagai gambaran yang rinciannya menjadi Buku 12 Bab 12; pernyataan bahwa seluruh prosedur alat, kalibrasi, dan keselamatan rinci mengikuti Buku 12 dan berkas Keselamatan Kerja Kelistrikan; dan latihan menyusun rencana uji untuk kasus latihan subbab A. Kedalaman: satu latihan rencana lima butir uji. Notasi: butir uji dinyatakan besaran yang diukur dan kriteria lulusnya; frekuensi hertz; daya watt pembanding. Asumsi dan batas: rencana tingkat konsep; eksekusi laboratorium mengikuti prosedur dan alat Buku 12 Bab 12. Kesalahan umum: merencanakan uji hanya pada 1 kHz sehingga batas rentang frekuensi tak pernah terverifikasi. Keterkaitan: memakai subbab C dan D; prosedur rinci menjadi Buku 12 Bab 12; buku ini ditutup simpulan setelah subbab ini.
+
+</details>
+
+</details>
+
+**Simpulan buku:** Kopling magnetik antar kumparan dikuantifikasi oleh induktansi bersama M dan koefisien kopling k = M/√(L₁L₂) yang terbatas antara nol dan satu sebagai konsekuensi syarat energi nonnegatif. Konvensi titik menetapkan polaritas tegangan imbas sehingga suku kopling ±jωM masuk secara konsisten ke persamaan fasor, energi, dan matriks analisis mesh maupun node, dengan metode selisih seri L_a − L_b = 4M sebagai cara ukur praktisnya. Di atas kopling sempurna berdiri transformator ideal dengan tiga relasi eksak yaitu tegangan sebanding lilitan, arus berbanding terbalik, dan daya masuk sama dengan daya keluar, yang melahirkan refleksi impedansi a² Z_L sebagai alat analisis dan penyamaan impedansi untuk transfer daya maksimum. Autotransformator menawarkan keuntungan ukuran melalui perpindahan daya konduktif dengan harga ketiadaan penyekatan galvanik yang berisiko keselamatan. Pada penerapan sinyal, model ideal dibatasi rentang frekuensi oleh magnetisasi di bawah dan parasit bocor serta kapasitansi di atas, dan studi kasus penyamaan impedansi audio menunjukkan alur lengkap dari spesifikasi sampai rencana verifikasi eksperimental. Buku 10 akan membawa seluruh alat ini ke sistem tiga fasa.
+
+</details>
