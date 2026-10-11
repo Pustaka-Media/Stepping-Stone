@@ -1138,10 +1138,16 @@
 
 **Fokus:** Memperkenalkan turunan melalui limit hasil bagi selisih, makna laju sesaat, aturan awal, dan pendekatan linear.
 
-**Prasyarat:** Buku 2; kuasai limit satu sisi, hukum limit, dan limit trigonometri dasar.
+**Batas:** Berfokus pada turunan fungsi satu variabel berbasis definisi, aturan pangkat, dan linearitas; aturan hasil kali, hasil bagi, serta aturan rantai dibahas di Buku 4, sedangkan optimisasi, analisis grafik menyeluruh, dan laju terkait berganda ada di Buku 5. Metode diferensiasi numerik yang sistematis diserahkan ke Buku 17.
 
 <details>
 <summary><strong>Bab 1: Dari laju rata-rata ke laju sesaat</strong></summary>
+
+**Fokus:** Menghubungkan laju perubahan rata-rata pada interval dengan laju sesaat di satu titik melalui limit hasil bagi selisih.
+
+**Capaian:** Pembaca mampu menghitung laju perubahan rata-rata, menyusun hasil bagi selisih, dan menentukan turunan di satu titik beserta fungsi turunannya dari definisi.
+
+**Batas:** Terbatas pada perhitungan dari definisi; aturan hasil kali, hasil bagi, dan rantai baru dipakai di Buku 4.
 
 <details>
 <summary>A. Garis Sekan dan Laju Perubahan Rata-Rata</summary>
@@ -1181,7 +1187,59 @@
 </details>
 
 <details>
-<summary><strong>Bab 2: Makna geometris dan fisik turunan</strong></summary>
+<summary><strong>Bab 2: Notasi Turunan, Satuan, dan Konsistensi Dimensi Laju</strong></summary>
+
+**Fokus:** Menetapkan notasi turunan yang beragam beserta satuan dan dimensinya agar laju selalu terbaca dalam konteks besaran.
+
+**Capaian:** Pembaca mampu berpindah antar notasi turunan, menentukan satuan turunan sebagai rasio dua besaran, dan memeriksa dimensinya.
+
+**Batas:** Berhenti pada notasi tingkat pertama; notasi turunan orde tinggi dan operator diferensial dibahas di Buku 4 Bab 8.
+
+<details>
+<summary>A. Notasi Turunan: Leibniz, Lagrange, dan Newton</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca dan menuliskan turunan dalam beberapa notasi yang lazim. Cakupan: dy/dx, f′(x), D_x f, dan notasi titik untuk laju terhadap waktu beserta pemilihan notasi sesuai konteks. Kedalaman: penulisan dilatih bolak-balik untuk fungsi yang sama agar makna notasi terbaca utuh. Notasi: dy/dx diperlakukan sebagai satu lambang, bukan pecahan yang dapat disederhanakan sewenang-wenang. Asumsi dan batas: hanya turunan tingkat pertama; notasi orde tinggi dan operator dibahas di Buku 4 Bab 8. Kesalahan umum: memperlakukan dy/dx sebagai pecahan lalu mencoret diferensial, dan mencampur beberapa notasi dalam satu perhitungan. Keterkaitan: melanjutkan Bab 1 dan menjadi bekal penulisan seluruh buku berikutnya.
+
+</details>
+
+<details>
+<summary>B. Satuan Turunan sebagai Rasio Dua Besaran</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan satuan turunan dari satuan besaran yang dibagi. Cakupan: satuan turunan sebagai satuan keluaran per satuan masukan, contoh laju seperti m/s, derajat per menit, rupiah per unit, dan liter per detik. Kedalaman: satuan ditelusuri dari definisi hasil bagi selisih agar bukan hafalan. Notasi: penulisan satuan pada pembilang dan penyebut serta tanda per sebagai pembaca rasio. Asumsi dan batas: sistem satuan konsisten; perpindahan satuan majemuk lanjutan ada di buku bidang terkait. Kesalahan umum: menuliskan satuan terbalik sehingga laju menjadi kebalikannya, dan mencampur satuan waktu pada pembilang serta penyebut. Keterkaitan: melanjutkan subbab A dan menyiapkan pemeriksaan dimensi pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Dimensi Turunan dan Pemeriksaan Konsistensi</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa dimensi turunan dan memakainya untuk menguji kebenaran hasil. Cakupan: dimensi turunan sebagai hasil bagi dimensi keluaran dan masukan, pemeriksaan pada persamaan turunan, dan penggunaan dimensi untuk mendeteksi kesalahan. Kedalaman: pemeriksaan dimensi dilakukan pada setiap hasil turunan yang memuat besaran fisis. Notasi: penulisan dimensi panjang, waktu, dan massa serta satuan hasil. Asumsi dan batas: besaran berdimensi sederhana; analisis dimensi lanjutan untuk verifikasi model ada di buku terapan. Kesalahan umum: menyimpulkan hasil benar hanya karena dimensinya cocok, padahal faktor numerik bisa tetap salah. Keterkaitan: melanjutkan subbab B dan menyambung ke pemeriksaan hasil pada Bab 10.
+
+</details>
+
+<details>
+<summary>D. Membaca Laju dari Tabel dan Grafik Bersatuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir laju sesaat dari data tabel dan grafik yang bersatuan. Cakupan: penaksiran kemiringan garis sekan terdekat, pemilihan interval data yang layak, dan penulisan hasil beserta satuan serta ketidakpastian kasar. Kedalaman: penaksiran dipakai untuk memeriksa hasil analitik, bukan menggantikannya. Notasi: penulisan selisih nilai dan selisih masukan beserta satuan masing-masing. Asumsi dan batas: data berjarak teratur dan mulus; interpolasi serta regresi formal ada di Buku 17. Kesalahan umum: memakai selisih besar lalu melaporkannya sebagai laju sesaat, dan mengabaikan satuan sehingga nilai laju tidak bermakna. Keterkaitan: melanjutkan subbab B-C dan menyiapkan latihan verifikasi pada Bab 10.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum Notasi dan Satuan serta Verifikasinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menandai kesalahan notasi dan satuan yang sering muncul pada pengerjaan turunan. Cakupan: daftar kesalahan berupa penulisan nilai turunan sebagai fungsi, penafsiran dy/dx sebagai pecahan, satuan yang hilang, dan pencampuran notasi. Kedalaman: setiap kesalahan diperlihatkan melalui contoh singkat beserta cara pemeriksaannya. Notasi: penulisan nilai turunan di titik yang dibedakan dari fungsi turunannya. Asumsi dan batas: lingkup notasi dan satuan; kesalahan aljabar dibahas pada Bab 10. Kesalahan umum: menuliskan fungsi turunan ketika yang diminta nilai di satu titik, dan menyatakan hasil laju tanpa satuan. Keterkaitan: merangkum Bab 2 dan menyiapkan penulisan hasil pada bab-bab aplikasi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Makna geometris dan fisik turunan</strong></summary>
+
+**Fokus:** Menafsirkan turunan sebagai kemiringan garis singgung dan sebagai laju sesaat pada konteks fisika maupun ekonomi.
+
+**Capaian:** Pembaca mampu menjelaskan makna geometris dan fisik turunan, menghubungkan tanda serta besar turunan dengan bentuk grafik, dan menaksir kecepatan sesaat dari data.
+
+**Batas:** Interpretasi bersifat lokal di satu titik; analisis grafik menyeluruh dan optimisasi ada di Buku 5, sedangkan model dinamika ada di Buku 16.
 
 <details>
 <summary>A. Garis Singgung sebagai Limit Garis Sekan</summary>
@@ -1221,7 +1279,59 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Aturan diferensiasi awal</strong></summary>
+<summary><strong>Bab 4: Garis Normal, Sudut antar Kurva, dan Geometri Turunan</strong></summary>
+
+**Fokus:** Melengkapi geometri turunan dengan garis normal, sudut antar kurva, dan konstruksi geometris lain.
+
+**Capaian:** Pembaca mampu menyusun persamaan garis normal, menghitung sudut antar dua kurva, dan memakai syarat tegak lurus pada masalah geometri.
+
+**Batas:** Terbatas pada bidang dua dimensi dan kurva yang dapat dinyatakan eksplisit; kelengkungan dan geometri ruang ada di Buku 12.
+
+<details>
+<summary>A. Garis Normal dan Syarat Tegak Lurus</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun persamaan garis normal kurva pada satu titik. Cakupan: syarat hasil kali kemiringan dua garis tegak lurus sama dengan negatif satu, penanganan kemiringan nol dan tak hingga, dan penulisan persamaan normal. Kedalaman: kasus khusus garis vertikal dan horizontal dibahas eksplisit agar tidak menghasilkan pembagian nol. Notasi: kemiringan garis singgung m dan kemiringan normal negatif satu per m beserta syarat m tidak nol. Asumsi dan batas: kurva yang dapat dinyatakan sebagai y=f(x) dan dapat didiferensiasi di titik yang ditinjau. Kesalahan umum: memakai rumus kebalikan negatif ketika m bernilai nol sehingga muncul pembagian nol, padahal normalnya berupa garis vertikal. Keterkaitan: melanjutkan Bab 3 dan menyiapkan perhitungan sudut pada subbab C.
+
+</details>
+
+<details>
+<summary>B. Panjang Ruas Normal, Intersep, dan Evaluasi Geometris</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung panjang ruas normal serta intersepnya pada sumbu koordinat. Cakupan: penentuan titik potong normal dengan sumbu, panjang ruas antara titik singgung dan sumbu, serta pemeriksaan hasil terhadap sketsa. Kedalaman: setiap perhitungan disertai sketsa agar hasil geometris dapat diperiksa. Notasi: penulisan persamaan garis hasil dan titik potong beserta koordinatnya. Asumsi dan batas: bidang dua dimensi; panjang busur kurva dibahas di Buku 8 dan geometri ruang di Buku 12. Kesalahan umum: menukar koordinat titik potong ketika mensubstitusikan syarat sumbu, dan melaporkan panjang bernilai negatif. Keterkaitan: melanjutkan subbab A dan menjadi bekal sudut antar kurva serta aplikasi pada subbab D.
+
+</details>
+
+<details>
+<summary>C. Sudut antara Dua Kurva di Titik Potong</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung sudut antara dua kurva yang berpotongan. Cakupan: penentuan titik potong, penghitungan kemiringan masing-masing kurva, dan penggunaan rumus tangen sudut antara dua garis. Kedalaman: penurunan rumus ditunjukkan ringkas dari selisih sudut agar pemakaiannya beralasan. Notasi: penulisan kemiringan kedua kurva beserta syarat penyebut rumus tidak nol. Asumsi dan batas: perpotongan transversal dengan kemiringan berhingga; kasus tegak lurus dan sejajar dibahas sebagai kasus khusus. Kesalahan umum: memakai sudut antara garis dengan arah yang salah sehingga diperoleh sudut tumpul padahal yang diminta sudut lancip, dan lupa memeriksa titik potong lain. Keterkaitan: melanjutkan subbab B dan menyiapkan aplikasi geometris pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Konstruksi Garis Singgung Bersama dan Aplikasi Geometris</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun garis singgung yang memenuhi syarat geometris tertentu. Cakupan: garis singgung melalui titik di luar kurva, garis singgung dengan kemiringan tertentu, dan pemeriksaan banyaknya solusi secara geometris. Kedalaman: penyelesaian dilakukan dengan menyusun persamaan dari syarat singgung lalu memeriksa keberadaan solusi. Notasi: penulisan titik singgung sebagai variabel yang harus dicari. Asumsi dan batas: kurva elementer dan syarat sederhana; masalah jarak serta optimisasi geometri yang memerlukan uji turunan ada di Buku 5. Kesalahan umum: menganggap titik di luar kurva sebagai titik singgung, dan melaporkan hanya satu solusi padahal terdapat beberapa titik singgung. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Geometris dan Latihan Terpadu</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil geometri turunan melalui sketsa dan pemeriksaan numerik. Cakupan: pemeriksaan posisi garis terhadap kurva, konsistensi tanda kemiringan dengan bentuk grafik, dan rangkaian latihan campuran. Kedalaman: setiap hasil diperiksa dengan dua cara berbeda sebelum dinyatakan sahih. Notasi: penulisan persamaan garis hasil, titik singgung, dan nilai kemiringan. Asumsi dan batas: kurva eksplisit di bidang; bentuk implisit ditangani di Buku 4 Bab 6. Kesalahan umum: menerima hasil hanya karena cocok dengan satu titik tanpa memeriksa apakah garis benar-benar menyinggung. Keterkaitan: merangkum Bab 4 dan menyiapkan diferensiasi implisit pada Buku 4 Bab 3.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Aturan Pangkat dan Linearitas Turunan</strong></summary>
+
+**Fokus:** Membangun aturan diferensiasi dasar untuk fungsi pangkat bulat, polinomial, dan kombinasi linear.
+
+**Capaian:** Pembaca mampu menerapkan aturan pangkat serta sifat linearitas turunan pada polinomial dan bentuk pangkat negatif.
+
+**Batas:** Hanya pangkat bulat pada bab ini, sedangkan pangkat rasional dan akar dibahas di Bab 6; aturan hasil kali dan hasil bagi ada di Buku 4 Bab 1.
 
 <details>
 <summary>A. Turunan Fungsi Konstan dan Fungsi Identitas</summary>
@@ -1261,7 +1371,66 @@
 </details>
 
 <details>
-<summary><strong>Bab 4: Turunan fungsi trigonometri</strong></summary>
+<summary><strong>Bab 6: Turunan Akar, Pangkat Rasional, dan Fungsi Rasional dari Definisi</strong></summary>
+
+**Fokus:** Memperluas aturan pangkat ke pangkat rasional dan fungsi rasional sederhana melalui perhitungan dari definisi.
+
+**Capaian:** Pembaca mampu menurunkan turunan akar dan pangkat rasional serta fungsi rasional sederhana dari definisi beserta pemeriksaan domainnya.
+
+**Batas:** Dibatasi pada bentuk yang masih dapat disederhanakan secara aljabar; fungsi rasional umum memakai aturan hasil bagi di Buku 4.
+
+<details>
+<summary>A. Turunan Akar Kuadrat dan Akar ke-n dari Definisi</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan turunan fungsi akar langsung dari definisi turunan. Cakupan: perhitungan hasil bagi selisih untuk akar kuadrat dan akar ke-n, penggunaan bentuk sekawan, dan penyederhanaan limitnya. Kedalaman: langkah aljabar ditulis lengkap karena inti bab ini adalah manipulasi bentuk akar. Notasi: penulisan akar sebagai pangkat rasional dan penulisan hasil bagi selisih dengan variabel h. Asumsi dan batas: titik yang ditinjau berada di dalam domain dengan nilai di bawah akar positif. Kesalahan umum: mengalikan dengan sekawan yang salah tanda sehingga limit tetap berbentuk tak tentu, dan mengabaikan syarat domain akar. Keterkaitan: melanjutkan Bab 5 dan menyiapkan aturan pangkat rasional pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Aturan Pangkat untuk Pangkat Rasional</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan pangkat pada pangkat berbentuk pecahan. Cakupan: penurunan aturan dari hasil subbab A, penerapan pada akar berpangkat, dan pemeriksaan kesesuaian dengan hasil dari definisi. Kedalaman: aturan dinyatakan sebagai perluasan aturan pangkat bulat beserta syarat domainnya. Notasi: penulisan pangkat pecahan dan penulisan aturan turunan beserta syarat basis positif atau tidak nol sesuai penyebut pangkat. Asumsi dan batas: pangkat rasional dengan basis pada domain real; pangkat irasional dibahas melalui fungsi eksponen di Buku 4. Kesalahan umum: memakai aturan pangkat pada basis negatif dengan penyebut pangkat genap sehingga hasil tidak terdefinisi. Keterkaitan: melanjutkan subbab A dan menyiapkan turunan fungsi rasional pada subbab D.
+
+</details>
+
+<details>
+<summary>C. Rasionalisasi dan Penyederhanaan dalam Perhitungan Turunan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih bentuk aljabar yang paling efisien ketika menurunkan fungsi berakar. Cakupan: teknik mengalikan sekawan, menyatukan pecahan bertingkat, dan menyederhanakan sebelum mengambil limit. Kedalaman: perbandingan dua jalur penyelesaian diperlihatkan agar pembaca menilai efisiensi. Notasi: penulisan pecahan bertingkat dan penulisan bentuk hasil akhir tanpa akar pada penyebut bila memungkinkan. Asumsi dan batas: bentuk aljabar elementer; teknik rasionalisasi trigonometri ada di Bab 7. Kesalahan umum: menyederhanakan sebelum mengalikan sekawan sehingga bentuk tak tentu tetap muncul, dan melakukan kesalahan tanda pada penyebut hasil rasionalisasi. Keterkaitan: melanjutkan subbab B dan menjadi bekal perhitungan pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Turunan Fungsi Rasional Sederhana dari Definisi</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan turunan fungsi rasional sederhana dari definisi turunan. Cakupan: perhitungan untuk bentuk satu per x dan satu per (x dikurangi a), penyamaan penyebut pada hasil bagi selisih, dan penyederhanaan sampai limit terhitung. Kedalaman: dua contoh dikerjakan penuh sedangkan bentuk yang lebih rumit diserahkan ke aturan hasil bagi. Notasi: penulisan fungsi rasional beserta syarat penyebut tidak nol. Asumsi dan batas: bentuk rasional sederhana; fungsi rasional umum ditangani dengan aturan hasil bagi di Buku 4 Bab 1. Kesalahan umum: mengabaikan syarat penyebut tidak nol sehingga titik yang tidak termasuk domain ikut dihitung, dan salah menyatukan penyebut bertingkat. Keterkaitan: melanjutkan subbab C dan menyiapkan pembahasan domain pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Domain Diferensiabilitas dan Perilaku di Titik Ujung</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan interval diferensiabilitas fungsi berakar dan rasional. Cakupan: pemeriksaan titik ujung domain, titik dengan penyebut nol, dan perilaku kemiringan di sekitar titik tersebut. Kedalaman: pembahasan menghubungkan domain fungsi dengan domain turunannya secara eksplisit. Notasi: penulisan interval diferensiabilitas dengan kurung yang tepat. Asumsi dan batas: fungsi elementer berakar dan rasional; kegagalan diferensiabilitas yang lebih umum dibahas pada Bab 8. Kesalahan umum: menuliskan domain turunan sama dengan domain fungsi tanpa memeriksa titik ujung dan titik singular. Keterkaitan: melanjutkan subbab D dan menyiapkan latihan pemilihan alat pada subbab F.
+
+</details>
+
+<details>
+<summary>F. Latihan Terpadu: Memilih antara Definisi dan Aturan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih antara menurunkan dari definisi dan memakai aturan pangkat yang diperluas. Cakupan: rangkaian soal campuran berisi fungsi polinomial, berakar, dan rasional sederhana beserta alasan pemilihan alat. Kedalaman: setiap penyelesaian menegaskan mengapa alat tertentu dipilih dan bagaimana hasilnya diperiksa. Notasi: penulisan hasil akhir beserta satuan atau domain bila relevan. Asumsi dan batas: tanpa aturan hasil bagi dan rantai; kedua aturan itu dibahas di Buku 4. Kesalahan umum: memaksakan definisi pada fungsi yang jelas lebih cepat ditangani aturan, dan sebaliknya memakai aturan pada bentuk yang belum memenuhi syaratnya. Keterkaitan: merangkum Bab 6 dan menyiapkan aturan turunan lanjutan pada Buku 4.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Turunan fungsi trigonometri</strong></summary>
+
+**Fokus:** Menurunkan dan menerapkan turunan fungsi trigonometri beserta syarat radian.
+
+**Capaian:** Pembaca mampu menurunkan turunan sinus, kosinus, tangen, kotangen, dan kosekan serta menangani masukan bersatuan derajat.
+
+**Batas:** Terbatas pada fungsi trigonometri dasar; turunan trigonometri invers ada di Buku 4 Bab 7 dan turunan hiperbolik di Buku 4 Bab 5.
 
 <details>
 <summary>A. Limit sin h/h dan Peran Ukuran Radian</summary>
@@ -1301,7 +1470,13 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Diferensiabilitas dan kontinuitas</strong></summary>
+<summary><strong>Bab 8: Diferensiabilitas dan kontinuitas</strong></summary>
+
+**Fokus:** Menetapkan hubungan diferensiabilitas dan kontinuitas beserta bentuk-bentuk kegagalan turunan.
+
+**Capaian:** Pembaca mampu membuktikan implikasi diferensiabilitas terhadap kontinuitas, memeriksa turunan satu sisi, dan mengenali titik sudut serta garis singgung vertikal.
+
+**Batas:** Pembahasan bersifat satu variabel dan tanpa kekompakan; kontinuitas seragam serta contoh patologis dibahas di Buku 18.
 
 <details>
 <summary>A. Mengapa Diferensiabilitas Mengakibatkan Kontinuitas</summary>
@@ -1341,7 +1516,105 @@
 </details>
 
 <details>
-<summary><strong>Bab 6: Aproksimasi linear awal</strong></summary>
+<summary><strong>Bab 9: Sambungan Mulus: Menetapkan Parameter agar Turunan Kontinu</strong></summary>
+
+**Fokus:** Menyambung dua potongan fungsi agar turunannya kontinu di titik sambung.
+
+**Capaian:** Pembaca mampu menyusun syarat kesinambungan nilai dan turunan, menetapkan satu atau dua parameter, dan memverifikasi hasilnya.
+
+**Batas:** Terbatas pada dua potongan dan satu titik sambung; interpolasi splin serta kontinuitas orde tinggi dalam metode numerik ada di Buku 17.
+
+<details>
+<summary>A. Dua Syarat Berbeda: Kontinuitas Nilai dan Kontinuitas Turunan</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan syarat kontinuitas fungsi dari syarat kontinuitas turunan di titik sambung. Cakupan: pemeriksaan nilai fungsi, limit kiri dan kanan, serta kesamaan turunan satu sisi pada titik sambung. Kedalaman: pembedaan ditunjukkan melalui contoh fungsi yang kontinu tetapi tidak mulus. Notasi: penulisan turunan kiri dan kanan di titik sambung beserta syarat kesamaannya. Asumsi dan batas: fungsi sepotong dengan satu titik sambung; kontinuitas orde tinggi ada di Buku 17. Kesalahan umum: menyimpulkan sambungan mulus hanya dari kesamaan nilai fungsi, padahal turunannya masih berbeda. Keterkaitan: melanjutkan Bab 8 dan menyiapkan penetapan parameter pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Menetapkan Satu Parameter agar Turunan Kontinu</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan nilai parameter tunggal dari syarat kesinambungan turunan. Cakupan: penyusunan persamaan dari kesamaan turunan satu sisi, penyelesaiannya, dan pemeriksaan hasil pada kedua potongan. Kedalaman: penyelesaian menekankan urutan pemeriksaan nilai lalu turunan. Notasi: penulisan parameter a dan penulisan syarat dalam bentuk persamaan linear sederhana. Asumsi dan batas: satu parameter dengan satu syarat; jika syarat nilai dan turunan keduanya mengikat, kasusnya menjadi tak tentu dan dibahas pada subbab C. Kesalahan umum: memakai syarat turunan lebih dahulu tanpa memastikan fungsi kontinu, dan salah menurunkan potongan yang memuat parameter. Keterkaitan: melanjutkan subbab A dan menyiapkan dua parameter pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Dua Parameter: Menyelesaikan Sistem Syarat</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan dua parameter dari syarat nilai dan syarat turunan sekaligus. Cakupan: penyusunan sistem dua persamaan, penyelesaian dengan eliminasi, dan pemeriksaan bahwa solusi memenuhi kedua syarat. Kedalaman: sistem diselesaikan secara manual tanpa matriks karena aljabar linear ada di buku lain. Notasi: penulisan dua parameter beserta sistem persamaan yang terbentuk. Asumsi dan batas: sistem dapat direduksi menjadi persamaan linear; kasus nonlinear disajikan sebagai pengayaan. Kesalahan umum: menyusun dua persamaan dari syarat yang sama sehingga sistem tidak independen dan solusinya tak tunggal. Keterkaitan: melanjutkan subbab B dan menyiapkan penerapan pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Fungsi Sepotong Terapan: Profil Kecepatan dan Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai sambungan mulus untuk memodelkan profil yang berubah rumusnya. Cakupan: profil kecepatan kendaraan, profil beban bertahap, dan fungsi tarif bertingkat yang menuntut kesinambungan pada titik perubahan. Kedalaman: setiap model diperiksa nilai dan turunannya agar tidak muncul lonjakan tak wajar. Notasi: penulisan potongan fungsi beserta titik sambung dan satuannya. Asumsi dan batas: model dua sampai tiga potongan sederhana; splin dan interpolasi halus ada di Buku 17. Kesalahan umum: mengabaikan satuan pada titik sambung sehingga parameter hasil tidak bermakna, dan menyimpulkan model realistis tanpa memeriksa kewajaran nilai. Keterkaitan: melanjutkan subbab C dan menyiapkan verifikasi pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Grafik dan Numerik Sambungan Mulus</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi hasil sambungan melalui grafik dan uji numerik. Cakupan: pemeriksaan kemiringan di sekitar titik sambung, pengujian nilai parameter pada kedua potongan, dan penandaan kesalahan tersembunyi. Kedalaman: verifikasi menegaskan bahwa kesinambungan turunan tampak sebagai perubahan kemiringan yang tidak melonjak. Notasi: penulisan nilai uji, tanda pendekatan, dan hasil pemeriksaan. Asumsi dan batas: fungsi elementer sepotong; pemeriksaan formal dengan definisi limit satu sisi tetap dipakai bila hasil numerik meragukan. Kesalahan umum: menerima hasil hanya karena grafik tampak halus, tanpa memeriksa kesamaan turunan secara analitik. Keterkaitan: merangkum Bab 9 dan menyiapkan pemeriksaan hasil turunan pada Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Verifikasi Hasil Turunan: Numerik, Grafik, dan Dimensi</strong></summary>
+
+**Fokus:** Membiasakan pemeriksaan hasil turunan melalui pendekatan numerik, grafik, dimensi, dan penyederhanaan aljabar.
+
+**Capaian:** Pembaca mampu memverifikasi hasil turunan dengan selisih terbatas, kemiringan grafik, pemeriksaan satuan, dan penandaan kesalahan umum.
+
+**Batas:** Pemeriksaan numerik dipakai hanya sebagai verifikasi; diferensiasi numerik sistematis beserta analisis galatnya ada di Buku 17.
+
+<details>
+<summary>A. Pemeriksaan Numerik dengan Selisih Terbatas</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai selisih terbatas untuk memeriksa hasil turunan. Cakupan: pemilihan nilai uji, penghitungan selisih maju dan tengah sederhana, serta perbandingan dengan hasil analitik. Kedalaman: pemeriksaan dipakai untuk mendeteksi kesalahan tanda dan faktor, bukan menggantikan perhitungan analitik. Notasi: penulisan selisih fungsi dibagi selisih masukan dengan h kecil beserta satuan. Asumsi dan batas: h dipilih sedang agar galat pembulatan kecil; analisis galat numerik sistematis ada di Buku 17 Bab 3. Kesalahan umum: memakai h terlalu kecil sehingga galat pembulatan dominan, dan menyimpulkan turunan salah hanya karena selisih hasil terlalu ketat. Keterkaitan: melanjutkan Bab 8 dan menjadi alat pemeriksaan pada seluruh bab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Pemeriksaan Grafik dan Kemiringan</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil turunan melalui perbandingan dengan kemiringan grafik. Cakupan: penandaan titik dengan kemiringan nol, positif, dan negatif, serta pemeriksaan kecuraman relatif antar titik. Kedalaman: pemeriksaan dilakukan pada sketsa kasar yang dibuat cepat. Notasi: penulisan tanda turunan pada interval dan penulisan nilai kemiringan perkiraan. Asumsi dan batas: fungsi kontinu dan mulus pada interval yang ditinjau; analisis grafik menyeluruh ada di Buku 5. Kesalahan umum: menyimpulkan turunan benar karena grafik tampak naik, padahal tanda pada interval lain mungkin salah. Keterkaitan: melanjutkan subbab A dan menyiapkan pemeriksaan dimensi pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Pemeriksaan Dimensi serta Satuan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa dimensi dan satuan hasil turunan sebagai bagian dari verifikasi. Cakupan: penelusuran satuan melalui aturan turunan, pemeriksaan pada jumlah dan hasil kali turunan, serta penandaan konstanta bersatuan. Kedalaman: pemeriksaan dilakukan pada setiap hasil yang memuat besaran fisis. Notasi: penulisan satuan pada fungsi, variabel, dan hasil turunan. Asumsi dan batas: besaran berdimensi sederhana; pemeriksaan dimensi model lanjutan ada di buku terapan. Kesalahan umum: mengabaikan satuan konstanta sehingga hasil tampak benar secara angka tetapi salah satuan. Keterkaitan: melanjutkan Bab 2 C dan subbab B serta menyiapkan penyederhanaan pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Penyederhanaan Aljabar, Domain, dan Bentuk Setara</summary>
+
+**Brief:** Tujuan: pembaca dapat memastikan hasil turunan sudah disederhanakan dan domainnya benar. Cakupan: pemeriksaan bentuk setara, penghilangan faktor bersama, penanganan bentuk yang tidak terdefinisi, dan penulisan domain turunan. Kedalaman: penyederhanaan dipakai untuk memudahkan pemeriksaan, bukan untuk mengubah nilai fungsi. Notasi: penulisan bentuk sebelum dan sesudah penyederhanaan beserta domainnya. Asumsi dan batas: aljabar dasar; bentuk yang memerlukan manipulasi lanjutan ditangani dengan aturan di Buku 4. Kesalahan umum: mencoret faktor yang bernilai nol pada titik tertentu sehingga domain turunan melebar tanpa disadari. Keterkaitan: melanjutkan subbab C dan menyiapkan daftar periksa pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Daftar Periksa Hasil Turunan dan Penandaan Kesalahan Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai daftar periksa untuk memverifikasi hasil turunan secara sistematis. Cakupan: pemeriksaan aturan yang dipakai, tanda, faktor, satuan, domain, dan pencocokan dengan perkiraan numerik. Kedalaman: daftar periksa dilatih pada contoh yang memuat kesalahan tersembunyi agar pembaca terlatih mengaudit pekerjaannya sendiri. Notasi: penulisan langkah periksa secara bernomor pada lembar kerja. Asumsi dan batas: lingkup satu soal; audit perhitungan berskala besar memakai perangkat lunak ada di Buku 17. Kesalahan umum: melewati pemeriksaan karena hasil terlihat rapi, dan melaporkan hasil tanpa domain sehingga tidak dapat diverifikasi. Keterkaitan: merangkum Bab 10 dan menyiapkan penerapan pada Bab 12 serta aproksimasi pada Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Aproksimasi Linear, Diferensial, dan Galat Orde Satu</strong></summary>
+
+**Fokus:** Menggunakan garis singgung dan diferensial untuk menghampiri perubahan kecil beserta taksiran galatnya.
+
+**Capaian:** Pembaca mampu menyusun linearisasi, memakai diferensial untuk menaksir perubahan, memilih titik acuan, dan menilai galat orde satu.
+
+**Batas:** Hanya aproksimasi orde satu; aproksimasi orde dua ada di Buku 4 Bab 11 dan deret Taylor yang lengkap di Buku 10.
 
 <details>
 <summary>A. Linearisasi sebagai Model Tangen Lokal</summary>
@@ -1380,6 +1653,58 @@
 
 </details>
 
+<details>
+<summary><strong>Bab 12: Turunan sebagai Laju pada Konteks Terapan: Aliran, Biaya, dan Konsentrasi</strong></summary>
+
+**Fokus:** Menerapkan turunan pada laju terapan berupa aliran, biaya, konsentrasi, dan suhu dengan penekanan pada satuan.
+
+**Capaian:** Pembaca mampu menetapkan besaran, satuan, dan laju pada soal terapan, menafsirkan tanda, serta memeriksa kewajaran hasil.
+
+**Batas:** Aplikasi masih berlapis tunggal; laju terkait dengan beberapa besaran berubah bersama ada di Buku 5 Bab 7 dan Bab 12, sedangkan model dinamika ada di Buku 16.
+
+<details>
+<summary>A. Menetapkan Besaran, Satuan, dan Laju pada Soal Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan soal cerita menjadi besaran, fungsi, dan laju yang jelas. Cakupan: penetapan variabel bebas dan terikat, penulisan satuan, penentuan besaran yang diminta, dan pemeriksaan kesesuaian satuan pada hasil. Kedalaman: penulisan definisi besaran dilakukan sebelum perhitungan agar soal tidak dikerjakan dengan menebak rumus. Notasi: penulisan fungsi beserta satuan dan penulisan laju sebagai turunan terhadap waktu atau besaran lain. Asumsi dan batas: satu laju utama per soal; laju terkait dengan beberapa besaran berubah bersama ada di Buku 5 Bab 12. Kesalahan umum: mencampur satuan waktu pada laju, dan menuliskan variabel bebas tanpa satuan sehingga turunan kehilangan makna. Keterkaitan: melanjutkan Bab 2 B dan menjadi dasar seluruh bab ini.
+
+</details>
+
+<details>
+<summary>B. Laju Aliran dan Perubahan Volume</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai turunan untuk menyatakan laju perubahan volume atau isi. Cakupan: laju pengisian tangki, laju pengosongan, dan hubungan laju aliran dengan perubahan isi pada bentuk geometri sederhana. Kedalaman: penyelesaian memakai relasi geometri yang sudah diketahui tanpa kalkulus integral. Notasi: penulisan V(t) dan turunannya beserta satuan volume per waktu. Asumsi dan batas: bentuk geometri sederhana dengan aliran seragam; hubungan volume dan tinggi yang memerlukan integral ada di Buku 8. Kesalahan umum: menukar laju volume dengan laju tinggi tanpa memakai relasi geometri, dan mengabaikan satuan liter terhadap meter kubik. Keterkaitan: melanjutkan subbab A dan menyiapkan pembahasan laju biaya pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Laju Biaya, Produksi, dan Marjinal Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan turunan biaya dan produksi sebagai besaran marjinal. Cakupan: biaya rata-rata dan biaya marjinal, produksi marjinal, serta penafsiran tanda dan besar nilainya. Kedalaman: penafsiran ditekankan lebih dahulu, perhitungan menyusul, dan hasil diterjemahkan kembali ke bahasa ekonomi. Notasi: penulisan C(x) untuk biaya dan turunannya untuk biaya marjinal beserta satuan rupiah per unit. Asumsi dan batas: fungsi biaya kontinu dan dapat didiferensiasi; elastisitas dan analisis kepekaan ada di Buku 4 Bab 9 dan optimisasi keuntungan di Buku 5 Bab 10. Kesalahan umum: mencampur biaya total dengan biaya marjinal, dan menafsirkan nilai marjinal sebagai biaya seluruh tambahan produksi dalam jumlah besar. Keterkaitan: melanjutkan subbab B dan menyiapkan laju konsentrasi pada subbab D.
+
+</details>
+
+<details>
+<summary>D. Laju Konsentrasi dan Pencampuran Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan laju perubahan konsentrasi pada pencampuran sederhana. Cakupan: penentuan konsentrasi sebagai massa per volume, laju masuk dan keluar zat, serta tanda laju ketika konsentrasi naik atau turun. Kedalaman: penyelesaian masih berbasis aljabar dan turunan langsung tanpa persamaan diferensial. Notasi: penulisan massa, volume, dan konsentrasi sebagai fungsi waktu beserta satuannya. Asumsi dan batas: pencampuran sempurna dan volume berubah secara diketahui; model tangki yang menuntut persamaan diferensial ada di Buku 16. Kesalahan umum: mengabaikan perubahan volume saat menghitung konsentrasi, dan salah menetapkan tanda pada laju keluar zat. Keterkaitan: melanjutkan subbab C dan menyiapkan laju suhu pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Laju Suhu, Pendinginan, dan Linearisasi Model</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan laju perubahan suhu dan memakai linearisasi untuk taksiran jangka pendek. Cakupan: laju pendinginan sebagai selisih suhu terhadap lingkungan, penggunaan aproksimasi linear untuk menaksir suhu sesaat berikutnya, dan batas keberlakuan taksiran tersebut. Kedalaman: model dipakai hanya untuk jangka pendek dengan penegasan batas karena persamaan diferensialnya belum dibahas. Notasi: penulisan suhu sebagai fungsi waktu dan lajunya beserta satuan derajat per waktu. Asumsi dan batas: linearisasi jangka pendek; model pendinginan Newton yang lengkap ada di Buku 16 Bab 11. Kesalahan umum: memakai linearisasi untuk rentang waktu panjang sehingga taksiran menyimpang jauh, dan mengabaikan satuan waktu pada laju. Keterkaitan: melanjutkan subbab D dan menyambung ke aproksimasi linear pada Bab 11.
+
+</details>
+
+<details>
+<summary>F. Rangkaian Soal Berkonteks dan Pemeriksaan Kewajaran</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan rangkaian soal terapan dan memeriksa kewajaran hasilnya. Cakupan: soal campuran aliran, biaya, konsentrasi, dan suhu beserta pemeriksaan tanda, satuan, dan rentang nilai yang masuk akal. Kedalaman: setiap jawaban disertai satu kalimat penafsiran dalam konteks beserta pemeriksaan kewajaran. Notasi: penulisan hasil beserta satuan dan penafsiran arah perubahan. Asumsi dan batas: model sederhana jalur tunggal; sistem dengan beberapa besaran yang saling terikat ada di Buku 5 Bab 12. Kesalahan umum: melaporkan hasil tanpa penafsiran, dan menerima nilai yang tidak wajar seperti konsentrasi negatif tanpa memeriksa asumsi. Keterkaitan: merangkum Bab 12 dan menyiapkan analisis grafik serta optimisasi pada Buku 5.
+
+</details>
+
+</details>
 </details>
 
 <details>
