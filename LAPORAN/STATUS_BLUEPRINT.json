@@ -1,0 +1,1449 @@
+{
+  "metadata": {
+    "judul": "Checklist Status Produksi Blueprint Ebook",
+    "dibuat": "2026-10-11",
+    "repo": "pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT",
+    "branch": "arena/26436915-panduan-kerja-arena-agent",
+    "commit_saat_dibuat": "309a2cb",
+    "acuan_status": {
+      "penuh": "berkas terisi (lebih dari 5000 byte): berisi blok Buku, Bab, subbab bertoggle, dan Brief",
+      "judul": "berkas hanya memuat judul bidang (mis. '# Biologi Dasar')",
+      "kosong": "berkas 0 byte"
+    },
+    "kriteria_semua_terisi": "seluruh berkas berstatus 'penuh'",
+    "kewajiban_terkait": "MEMORI_INDUK_ARENA_AGENT.md boleh dihapus setelah semua blueprint terisi",
+    "cara_perbarui": "Minta agent menjalankan ulang pemeriksa status blueprint (scan 155 berkas: byte, baris, md5, struktur Buku/Bab/subbab/Brief), lalu perbarui commit_saat_dibuat",
+    "status_saat_ini": "2 dari 155 berkas terisi (1,29 persen); 153 berkas belum dikerjakan"
+  },
+  "ringkasan": {
+    "total_berkas": 155,
+    "penuh": 2,
+    "judul": 57,
+    "kosong": 96,
+    "total_byte": 767604,
+    "persen_berkas_terisi": 1.29
+  },
+  "kategori": [
+    {
+      "nama": "BIOLOGI",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 117
+    },
+    {
+      "nama": "EKONOMI DAN KEUANGAN",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 180
+    },
+    {
+      "nama": "FISIKA",
+      "total": 19,
+      "penuh": 1,
+      "judul": 0,
+      "kosong": 18,
+      "byte": 276142
+    },
+    {
+      "nama": "ILMU KOMPUTER",
+      "total": 25,
+      "penuh": 0,
+      "judul": 0,
+      "kosong": 25,
+      "byte": 0
+    },
+    {
+      "nama": "ILMU LINGKUNGAN",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 217
+    },
+    {
+      "nama": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 165
+    },
+    {
+      "nama": "KELISTRIKAN",
+      "total": 21,
+      "penuh": 0,
+      "judul": 0,
+      "kosong": 21,
+      "byte": 0
+    },
+    {
+      "nama": "KIMIA",
+      "total": 20,
+      "penuh": 0,
+      "judul": 0,
+      "kosong": 20,
+      "byte": 0
+    },
+    {
+      "nama": "MATEMATIKA",
+      "total": 13,
+      "penuh": 1,
+      "judul": 0,
+      "kosong": 12,
+      "byte": 490233
+    },
+    {
+      "nama": "PENDIDIKAN DAN PSIKOLOGI",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 178
+    },
+    {
+      "nama": "STATISTIKA DAN ANALISIS DATA",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 187
+    },
+    {
+      "nama": "TEKNIK MESIN",
+      "total": 8,
+      "penuh": 0,
+      "judul": 8,
+      "kosong": 0,
+      "byte": 167
+    },
+    {
+      "nama": "TEKNIK SIPIL",
+      "total": 1,
+      "penuh": 0,
+      "judul": 1,
+      "kosong": 0,
+      "byte": 18
+    }
+  ],
+  "berkas": [
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Anatomi dan Fisiologi.md",
+      "kategori": "BIOLOGI",
+      "nama": "Anatomi dan Fisiologi",
+      "byte": 25,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Anatomi dan Fisiologi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Biologi Dasar.md",
+      "kategori": "BIOLOGI",
+      "nama": "Biologi Dasar",
+      "byte": 17,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Biologi Dasar"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Biologi Sel.md",
+      "kategori": "BIOLOGI",
+      "nama": "Biologi Sel",
+      "byte": 15,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Biologi Sel"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Botani.md",
+      "kategori": "BIOLOGI",
+      "nama": "Botani",
+      "byte": 10,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Botani"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Ekologi.md",
+      "kategori": "BIOLOGI",
+      "nama": "Ekologi",
+      "byte": 11,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Ekologi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Genetika.md",
+      "kategori": "BIOLOGI",
+      "nama": "Genetika",
+      "byte": 12,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Genetika"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Mikrobiologi.md",
+      "kategori": "BIOLOGI",
+      "nama": "Mikrobiologi",
+      "byte": 16,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Mikrobiologi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/BIOLOGI/Zoologi.md",
+      "kategori": "BIOLOGI",
+      "nama": "Zoologi",
+      "byte": 11,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Zoologi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Akuntansi Dasar.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Akuntansi Dasar",
+      "byte": 19,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Akuntansi Dasar"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Ekonomi Pembangunan.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Ekonomi Pembangunan",
+      "byte": 23,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Ekonomi Pembangunan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Investasi dan Pasar Modal.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Investasi dan Pasar Modal",
+      "byte": 29,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Investasi dan Pasar Modal"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Makroekonomi.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Makroekonomi",
+      "byte": 16,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Makroekonomi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Manajemen Keuangan.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Manajemen Keuangan",
+      "byte": 22,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Manajemen Keuangan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Mikroekonomi.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Mikroekonomi",
+      "byte": 16,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Mikroekonomi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Pengantar Ekonomi.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Pengantar Ekonomi",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Pengantar Ekonomi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/EKONOMI DAN KEUANGAN/Perbankan dan Keuangan Digital.md",
+      "kategori": "EKONOMI DAN KEUANGAN",
+      "nama": "Perbankan dan Keuangan Digital",
+      "byte": 34,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Perbankan dan Keuangan Digital"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Akustik.md",
+      "kategori": "FISIKA",
+      "nama": "Akustik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Astrofisika.md",
+      "kategori": "FISIKA",
+      "nama": "Astrofisika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Dinamika.md",
+      "kategori": "FISIKA",
+      "nama": "Dinamika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Elektromagnetisme.md",
+      "kategori": "FISIKA",
+      "nama": "Elektromagnetisme",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Atom.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Atom",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Medis.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Medis",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Modern.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Modern",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Nuklir.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Nuklir",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Partikel.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Partikel",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Plasma.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Plasma",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Statistik.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Statistik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Fisika Zat Padat.md",
+      "kategori": "FISIKA",
+      "nama": "Fisika Zat Padat",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Geofisika.md",
+      "kategori": "FISIKA",
+      "nama": "Geofisika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Kinematika.md",
+      "kategori": "FISIKA",
+      "nama": "Kinematika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Mekanika Kuantum.md",
+      "kategori": "FISIKA",
+      "nama": "Mekanika Kuantum",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Mekanika.md",
+      "kategori": "FISIKA",
+      "nama": "Mekanika",
+      "byte": 276142,
+      "baris": 7271,
+      "status": "penuh",
+      "md5": "441ef16fccba7b1a43fc5c7c81c2437e",
+      "struktur": {
+        "baris": 7271,
+        "detail_0": 11,
+        "detail_1": 154,
+        "detail_2": 770,
+        "brief": 770,
+        "kutipan_brief": "**Brief:** "
+      }
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Optika.md",
+      "kategori": "FISIKA",
+      "nama": "Optika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Relativitas.md",
+      "kategori": "FISIKA",
+      "nama": "Relativitas",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/FISIKA/Termodinamika.md",
+      "kategori": "FISIKA",
+      "nama": "Termodinamika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Algoritma dan Struktur Data.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Algoritma dan Struktur Data",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Arsitektur Komputer.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Arsitektur Komputer",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Bahasa Pemrograman.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Bahasa Pemrograman",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Basis Data.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Basis Data",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Blockchain.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Blockchain",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/DevOps dan CI-CD.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "DevOps dan CI-CD",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Grafika Komputer.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Grafika Komputer",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Ilmu Data.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Ilmu Data",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Interaksi Manusia dan Komputer.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Interaksi Manusia dan Komputer",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Internet of Things.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Internet of Things",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Jaringan Komputer.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Jaringan Komputer",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Keamanan Siber.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Keamanan Siber",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Kecerdasan Buatan.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Kecerdasan Buatan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Komputasi Awan.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Komputasi Awan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Komputasi Paralel dan Terdistribusi.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Komputasi Paralel dan Terdistribusi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pembelajaran Mesin.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pembelajaran Mesin",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pemrograman Berorientasi Objek.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pemrograman Berorientasi Objek",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pemrograman Dasar.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pemrograman Dasar",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pemrograman Web.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pemrograman Web",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pengembangan Aplikasi Mobile.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pengembangan Aplikasi Mobile",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pengolahan Citra Digital.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pengolahan Citra Digital",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Pengujian Perangkat Lunak.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Pengujian Perangkat Lunak",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Rekayasa Perangkat Lunak.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Rekayasa Perangkat Lunak",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Sistem Operasi.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Sistem Operasi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU KOMPUTER/Teori Komputasi.md",
+      "kategori": "ILMU KOMPUTER",
+      "nama": "Teori Komputasi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Analisis Mengenai Dampak Lingkungan.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Analisis Mengenai Dampak Lingkungan",
+      "byte": 39,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Analisis Mengenai Dampak Lingkungan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Ekologi Lingkungan.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Ekologi Lingkungan",
+      "byte": 22,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Ekologi Lingkungan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Energi dan Lingkungan.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Energi dan Lingkungan",
+      "byte": 25,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Energi dan Lingkungan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Konservasi Keanekaragaman Hayati.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Konservasi Keanekaragaman Hayati",
+      "byte": 36,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Konservasi Keanekaragaman Hayati"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Pembangunan Berkelanjutan.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Pembangunan Berkelanjutan",
+      "byte": 29,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Pembangunan Berkelanjutan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Pencemaran Lingkungan.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Pencemaran Lingkungan",
+      "byte": 25,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Pencemaran Lingkungan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Pengelolaan Limbah.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Pengelolaan Limbah",
+      "byte": 22,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Pengelolaan Limbah"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/ILMU LINGKUNGAN/Perubahan Iklim.md",
+      "kategori": "ILMU LINGKUNGAN",
+      "nama": "Perubahan Iklim",
+      "byte": 19,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Perubahan Iklim"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Anatomi Manusia.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Anatomi Manusia",
+      "byte": 19,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Anatomi Manusia"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Epidemiologi.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Epidemiologi",
+      "byte": 16,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Epidemiologi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Etika Kedokteran.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Etika Kedokteran",
+      "byte": 20,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Etika Kedokteran"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Farmakologi Dasar.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Farmakologi Dasar",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Farmakologi Dasar"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Fisiologi Manusia.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Fisiologi Manusia",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Fisiologi Manusia"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Gizi dan Kesehatan.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Gizi dan Kesehatan",
+      "byte": 22,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Gizi dan Kesehatan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Kesehatan Masyarakat.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Kesehatan Masyarakat",
+      "byte": 24,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Kesehatan Masyarakat"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KEDOKTERAN DAN ILMU KESEHATAN/Mikrobiologi Medis.md",
+      "kategori": "KEDOKTERAN DAN ILMU KESEHATAN",
+      "nama": "Mikrobiologi Medis",
+      "byte": 22,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Mikrobiologi Medis"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Analisis Rangkaian Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Analisis Rangkaian Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Arus Bolak-Balik (AC).md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Arus Bolak-Balik (AC)",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Arus Searah (DC).md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Arus Searah (DC)",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Dasar-Dasar Kelistrikan.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Dasar-Dasar Kelistrikan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Elektronika Analog.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Elektronika Analog",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Elektronika Dasar.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Elektronika Dasar",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Elektronika Daya.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Elektronika Daya",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Elektronika Digital.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Elektronika Digital",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Energi Terbarukan dan Sistem Kelistrikan.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Energi Terbarukan dan Sistem Kelistrikan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Instalasi Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Instalasi Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Keselamatan Kerja Kelistrikan.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Keselamatan Kerja Kelistrikan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Kontrol dan Otomasi Industri.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Kontrol dan Otomasi Industri",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Mesin Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Mesin Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/PLC (Programmable Logic Controller).md",
+      "kategori": "KELISTRIKAN",
+      "nama": "PLC (Programmable Logic Controller)",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Pembangkit Tenaga Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Pembangkit Tenaga Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Pengukuran Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Pengukuran Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Proteksi dan Pengaman Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Proteksi dan Pengaman Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Sistem Tenaga Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Sistem Tenaga Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Teori Rangkaian Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Teori Rangkaian Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Transformator.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Transformator",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KELISTRIKAN/Transmisi dan Distribusi Tenaga Listrik.md",
+      "kategori": "KELISTRIKAN",
+      "nama": "Transmisi dan Distribusi Tenaga Listrik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Biokimia.md",
+      "kategori": "KIMIA",
+      "nama": "Biokimia",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Elektrokimia.md",
+      "kategori": "KIMIA",
+      "nama": "Elektrokimia",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Analitik.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Analitik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Anorganik.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Anorganik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Dasar.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Dasar",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Farmasi.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Farmasi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Fisik.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Fisik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Forensik.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Forensik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Industri.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Industri",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Komputasi.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Komputasi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Lingkungan.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Lingkungan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Material.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Material",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Medisinal.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Medisinal",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Nuklir.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Nuklir",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Organik.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Organik",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Pangan.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Pangan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Permukaan dan Koloid.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Permukaan dan Koloid",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Polimer.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Polimer",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Kimia Teoretis.md",
+      "kategori": "KIMIA",
+      "nama": "Kimia Teoretis",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/KIMIA/Spektroskopi.md",
+      "kategori": "KIMIA",
+      "nama": "Spektroskopi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Aljabar.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Aljabar",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Aritmatika.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Aritmatika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Calculus.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Calculus",
+      "byte": 490233,
+      "baris": 6981,
+      "status": "penuh",
+      "md5": "236ef051d0774c70791ec9c3c5da32f0",
+      "struktur": {
+        "baris": 6981,
+        "detail_0": 18,
+        "detail_1": 156,
+        "detail_2": 787,
+        "brief": 787,
+        "kutipan_brief": "**Brief:** "
+      }
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Geometri.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Geometri",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Logika Matematika.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Logika Matematika",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Matematika Diskrit.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Matematika Diskrit",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Matematika Keuangan.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Matematika Keuangan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Matematika Terapan.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Matematika Terapan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Persamaan Diferensial.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Persamaan Diferensial",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Statistika & Probabilitas.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Statistika & Probabilitas",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Teori Bilangan.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Teori Bilangan",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Topologi.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Topologi",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Trigonometri.md",
+      "kategori": "MATEMATIKA",
+      "nama": "Trigonometri",
+      "byte": 0,
+      "baris": 0,
+      "status": "kosong"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Desain Pembelajaran.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Desain Pembelajaran",
+      "byte": 23,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Desain Pembelajaran"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Evaluasi Pendidikan.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Evaluasi Pendidikan",
+      "byte": 23,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Evaluasi Pendidikan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Manajemen Pendidikan.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Manajemen Pendidikan",
+      "byte": 24,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Manajemen Pendidikan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Pendidikan Inklusif.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Pendidikan Inklusif",
+      "byte": 23,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Pendidikan Inklusif"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Psikologi Pendidikan.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Psikologi Pendidikan",
+      "byte": 24,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Psikologi Pendidikan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Psikologi Perkembangan.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Psikologi Perkembangan",
+      "byte": 26,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Psikologi Perkembangan"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Psikologi Umum.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Psikologi Umum",
+      "byte": 18,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Psikologi Umum"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/PENDIDIKAN DAN PSIKOLOGI/Teori Belajar.md",
+      "kategori": "PENDIDIKAN DAN PSIKOLOGI",
+      "nama": "Teori Belajar",
+      "byte": 17,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Teori Belajar"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Analisis Data dengan Python.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Analisis Data dengan Python",
+      "byte": 31,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Analisis Data dengan Python"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Analisis Deret Waktu.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Analisis Deret Waktu",
+      "byte": 24,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Analisis Deret Waktu"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Desain Eksperimen.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Desain Eksperimen",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Desain Eksperimen"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Probabilitas.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Probabilitas",
+      "byte": 16,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Probabilitas"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Regresi dan Korelasi.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Regresi dan Korelasi",
+      "byte": 24,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Regresi dan Korelasi"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Statistika Deskriptif.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Statistika Deskriptif",
+      "byte": 25,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Statistika Deskriptif"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Statistika Inferensial.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Statistika Inferensial",
+      "byte": 26,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Statistika Inferensial"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/STATISTIKA DAN ANALISIS DATA/Visualisasi Data.md",
+      "kategori": "STATISTIKA DAN ANALISIS DATA",
+      "nama": "Visualisasi Data",
+      "byte": 20,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Visualisasi Data"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Elemen Mesin.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Elemen Mesin",
+      "byte": 16,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Elemen Mesin"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Mekanika Fluida.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Mekanika Fluida",
+      "byte": 19,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Mekanika Fluida"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Mekanika Teknik.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Mekanika Teknik",
+      "byte": 19,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Mekanika Teknik"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Perancangan Mesin.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Perancangan Mesin",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Perancangan Mesin"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Perpindahan Kalor.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Perpindahan Kalor",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Perpindahan Kalor"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Proses Manufaktur.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Proses Manufaktur",
+      "byte": 21,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Proses Manufaktur"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Sistem Kendali Mekanik.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Sistem Kendali Mekanik",
+      "byte": 26,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Sistem Kendali Mekanik"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK MESIN/Termodinamika Teknik.md",
+      "kategori": "TEKNIK MESIN",
+      "nama": "Termodinamika Teknik",
+      "byte": 24,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Termodinamika Teknik"
+    },
+    {
+      "path": "BLUEPRINT PRODUKSI EBOOK/TEKNIK SIPIL/Mekanika Tanah.md",
+      "kategori": "TEKNIK SIPIL",
+      "nama": "Mekanika Tanah",
+      "byte": 18,
+      "baris": 3,
+      "status": "judul",
+      "judul": "Mekanika Tanah"
+    }
+  ]
+}
