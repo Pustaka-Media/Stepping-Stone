@@ -5,7 +5,7 @@
     "diperbarui": "2026-10-11",
     "repo": "pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT",
     "branch": "arena/26436915-panduan-kerja-arena-agent",
-    "commit_saat_diperbarui": "0158d25",
+    "commit_saat_diperbarui": "1e80039",
     "acuan_status": {
       "penuh": "berkas terisi (lebih dari 5000 byte): berisi blok Buku, Bab, subbab bertoggle, dan Brief",
       "judul": "berkas hanya memuat judul bidang",
@@ -21,7 +21,7 @@
     "penuh": 2,
     "judul": 57,
     "kosong": 96,
-    "total_byte": 1105351,
+    "total_byte": 1185522,
     "persen_berkas_terisi": 1.29
   },
   "kategori": [
@@ -1127,16 +1127,16 @@
       "path": "BLUEPRINT PRODUKSI EBOOK/MATEMATIKA/Calculus.md",
       "kategori": "MATEMATIKA",
       "nama": "Calculus",
-      "byte": 827980,
-      "baris": 9847,
+      "byte": 908151,
+      "baris": 10621,
       "status": "penuh",
-      "md5": "babc981fde200d8714491ffb12d0b2fa",
+      "md5": "b9818201d969c331fafefe0c2f88d14b",
       "struktur": {
-        "baris": 9847,
+        "baris": 10621,
         "detail_0": 18,
-        "detail_1": 215,
-        "detail_2": 1082,
-        "brief": 1082
+        "detail_1": 231,
+        "detail_2": 1162,
+        "brief": 1162
       }
     },
     {
