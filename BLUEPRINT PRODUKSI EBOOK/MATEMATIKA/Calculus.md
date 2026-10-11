@@ -520,7 +520,7 @@
 <details>
 <summary>A. Menetapkan Variabel, Besaran, dan Satuan</summary>
 
-**Brief:** Tujuan: pembaca dapat menetapkan variabel bebas, variabel terikat, dan satuan pada situasi yang dinyatakan dalam narasi. Cakupan: pemilihan lambang, penulisan definisi variabel beserta satuan, pembedaan besaran masukan dan keluaran, serta pencatatan rentang nilai yang masuk akal. Kedalaman: penekanan pada penulisan definisi yang dapat dibaca ulang orang lain sebelum rumus disusun. Notasi: penulisan fungsi beserta penjelasan lambang, satuan, dan domain konteksnya. Asumsi dan batas: situasi dengan satu variabel bebas utama; model multivariabel ada di Buku 13. Kesalahan umum: memakai satu lambang untuk dua besaran berbeda, dan menetapkan satuan hanya pada hasil akhir sehingga rumus menjadi tidak konsisten saat diverifikasi. Keterkaitan: melanjutkan pengelolaan satuan Bab 10 dan menjadi dasar penyusunan rumus pada subbab B.
+**Brief:** Tujuan: pembaca dapat menetapkan variabel bebas, variabel terikat, dan satuan pada situasi yang dinyatakan dalam narasi. Cakupan: pemilihan lambang, penulisan definisi variabel beserta satuan, pembedaan besaran masukan dan keluaran, serta pencatatan rentang nilai yang masuk akal. Kedalaman: penekanan pada penulisan definisi yang dapat dibaca ulang orang lain sebelum rumus disusun. Notasi: penulisan fungsi beserta penjelasan lambang, satuan, dan domain konteksnya. Asumsi dan batas: situasi dengan satu variabel bebas utama; model multivariabel ada di Buku 11. Kesalahan umum: memakai satu lambang untuk dua besaran berbeda, dan menetapkan satuan hanya pada hasil akhir sehingga rumus menjadi tidak konsisten saat diverifikasi. Keterkaitan: melanjutkan pengelolaan satuan Bab 10 dan menjadi dasar penyusunan rumus pada subbab B.
 
 </details>
 
@@ -534,7 +534,7 @@
 <details>
 <summary>C. Grafik sebagai Alat Pemeriksa Kewajaran Model</summary>
 
-**Brief:** Tujuan: pembaca dapat memakai grafik untuk memeriksa kesesuaian model dengan konteks dan rentang yang masuk akal. Cakupan: penentuan skala sumbu yang layak, pembacaan titik potong dan kemiringan dalam konteks, pembandingan model dengan data, dan pengenalan daerah yang tidak valid. Kedalaman: grafik dipakai sebagai alat pemeriksa, bukan hiasan, dengan penekanan pada interpretasi sumbu beserta satuannya. Notasi: label sumbu beserta satuan, titik data, dan kurva model. Asumsi dan batas: grafik dua dimensi dengan satu variabel bebas; permukaan dan kurva level ada di Buku 13. Kesalahan umum: menggambar grafik tanpa satuan pada sumbu sehingga interpretasi kabur, dan menyimpulkan tren di luar rentang data tanpa peringatan. Keterkaitan: melanjutkan subbab B dan menyiapkan pemeriksaan dimensi pada subbab D.
+**Brief:** Tujuan: pembaca dapat memakai grafik untuk memeriksa kesesuaian model dengan konteks dan rentang yang masuk akal. Cakupan: penentuan skala sumbu yang layak, pembacaan titik potong dan kemiringan dalam konteks, pembandingan model dengan data, dan pengenalan daerah yang tidak valid. Kedalaman: grafik dipakai sebagai alat pemeriksa, bukan hiasan, dengan penekanan pada interpretasi sumbu beserta satuannya. Notasi: label sumbu beserta satuan, titik data, dan kurva model. Asumsi dan batas: grafik dua dimensi dengan satu variabel bebas; permukaan dan kurva level ada di Buku 11. Kesalahan umum: menggambar grafik tanpa satuan pada sumbu sehingga interpretasi kabur, dan menyimpulkan tren di luar rentang data tanpa peringatan. Keterkaitan: melanjutkan subbab B dan menyiapkan pemeriksaan dimensi pada subbab D.
 
 </details>
 
@@ -1767,7 +1767,7 @@
 
 **Capaian:** Pembaca mampu menguraikan fungsi komposisi, memakai notasi Leibniz, dan menerapkan aturan rantai pada rantai bertingkat.
 
-**Batas:** Komposisi fungsi satu variabel; aturan rantai multivariabel ada di Buku 13 Bab 6.
+**Batas:** Komposisi fungsi satu variabel; aturan rantai multivariabel ada di Buku 11 Bab 9.
 
 <details>
 <summary>A. Mengurai Fungsi Komposisi menjadi Fungsi Luar dan Dalam</summary>
@@ -2279,7 +2279,7 @@
 
 **Fokus:** Menggunakan turunan dan teorema nilai rata-rata untuk menganalisis ekstrem, perilaku fungsi, laju terkait, dan masalah optimisasi.
 
-**Batas:** Berfokus pada penerapan turunan untuk menganalisis perilaku fungsi, menentukan nilai ekstrem, menyelesaikan optimisasi, dan menangani masalah laju terkait. Bentuk tak tentu ditangani dengan aturan L'Hôpital di Bab 3, sedangkan deret sebagai alternatif ada di Buku 10; optimisasi dengan kendala majemuk ada di Buku 13 dan model dinamis dengan persamaan diferensial ada di Buku 16.
+**Batas:** Berfokus pada penerapan turunan untuk menganalisis perilaku fungsi, menentukan nilai ekstrem, menyelesaikan optimisasi, dan menangani masalah laju terkait. Bentuk tak tentu ditangani dengan aturan L'Hôpital di Bab 3, sedangkan deret sebagai alternatif ada di Buku 10; optimisasi dengan kendala majemuk ada di Buku 11 dan model dinamis dengan persamaan diferensial ada di Buku 16.
 
 <details>
 <summary><strong>Bab 1: Titik kritis dan nilai ekstrem</strong></summary>
@@ -2525,7 +2525,7 @@
 
 **Capaian:** Pembaca mampu menetapkan fungsi sasaran dan kendala, mereduksi menjadi satu variabel, dan memeriksa kelayakan hasil beserta titik ujungnya.
 
-**Batas:** Terbatas pada kendala yang dapat diselesaikan menjadi satu variabel; pengali Lagrange untuk kendala majemuk ada di Buku 13.
+**Batas:** Terbatas pada kendala yang dapat diselesaikan menjadi satu variabel; pengali Lagrange untuk kendala majemuk ada di Buku 11.
 
 <details>
 <summary>A. Menetapkan Variabel, Fungsi Objektif, dan Kendala</summary>
@@ -2663,26 +2663,26 @@
 
 **Capaian:** Pembaca mampu menerjemahkan syarat geometri menjadi fungsi sasaran, memakai kendala bentuk, dan memeriksa hasil terhadap batas domain.
 
-**Batas:** Bentuk geometri bidang dan ruang elementer; optimisasi kurva dan permukaan yang memerlukan kalkulus multivariabel ada di Buku 13.
+**Batas:** Bentuk geometri bidang dan ruang elementer; optimisasi kurva dan permukaan yang memerlukan kalkulus multivariabel ada di Buku 11.
 
 <details>
 <summary>A. Menerjemahkan Syarat Geometri menjadi Fungsi Sasaran</summary>
 
-**Brief:** Tujuan: pembaca dapat menerjemahkan masalah geometri menjadi fungsi satu variabel beserta kendalanya. Cakupan: penetapan besaran yang dioptimalkan, penulisan kendala bentuk, pengurangan variabel melalui substitusi, dan penentuan domain yang layak. Kedalaman: penerjemahan dilakukan sebelum perhitungan agar soal tidak dikerjakan dengan menebak rumus. Notasi: penulisan fungsi sasaran beserta variabel tunggal hasil substitusi dan batas domainnya. Asumsi dan batas: bentuk geometri elementer; masalah dengan kendala majemuk diserahkan ke Buku 13. Kesalahan umum: melupakan batas domain sehingga solusi di luar rentang wajar ikut diterima, dan mengoptimalkan besaran yang bukan sasaran soal. Keterkaitan: melanjutkan Bab 6 dan menjadi pola penyelesaian seluruh bab ini.
+**Brief:** Tujuan: pembaca dapat menerjemahkan masalah geometri menjadi fungsi satu variabel beserta kendalanya. Cakupan: penetapan besaran yang dioptimalkan, penulisan kendala bentuk, pengurangan variabel melalui substitusi, dan penentuan domain yang layak. Kedalaman: penerjemahan dilakukan sebelum perhitungan agar soal tidak dikerjakan dengan menebak rumus. Notasi: penulisan fungsi sasaran beserta variabel tunggal hasil substitusi dan batas domainnya. Asumsi dan batas: bentuk geometri elementer; masalah dengan kendala majemuk diserahkan ke Buku 11. Kesalahan umum: melupakan batas domain sehingga solusi di luar rentang wajar ikut diterima, dan mengoptimalkan besaran yang bukan sasaran soal. Keterkaitan: melanjutkan Bab 6 dan menjadi pola penyelesaian seluruh bab ini.
 
 </details>
 
 <details>
 <summary>B. Optimisasi Jarak: Titik ke Kurva dan Dua Kurva</summary>
 
-**Brief:** Tujuan: pembaca dapat menentukan jarak minimum antara titik dan kurva serta antara dua kurva. Cakupan: penyusunan fungsi jarak, penggunaan kuadrat jarak untuk menyederhanakan turunan, syarat tegak lurus garis hubung terhadap kurva, dan pemeriksaan titik ujung. Kedalaman: penggunaan kuadrat jarak dibenarkan melalui kemonotonan akar kuadrat sehingga hasil turunannya tidak berubah. Notasi: penulisan fungsi jarak beserta versi kuadrat jarak dan syarat minimumnya. Asumsi dan batas: kurva yang dapat dinyatakan eksplisit; optimisasi jarak pada permukaan melengkung ada di Buku 13. Kesalahan umum: mendiferensiasikan bentuk akar tanpa alasan sehingga perhitungan menjadi rumit, dan menerima hasil yang sebenarnya jarak maksimum pada rentang terbatas. Keterkaitan: melanjutkan subbab A dan menyiapkan optimisasi luas pada subbab C.
+**Brief:** Tujuan: pembaca dapat menentukan jarak minimum antara titik dan kurva serta antara dua kurva. Cakupan: penyusunan fungsi jarak, penggunaan kuadrat jarak untuk menyederhanakan turunan, syarat tegak lurus garis hubung terhadap kurva, dan pemeriksaan titik ujung. Kedalaman: penggunaan kuadrat jarak dibenarkan melalui kemonotonan akar kuadrat sehingga hasil turunannya tidak berubah. Notasi: penulisan fungsi jarak beserta versi kuadrat jarak dan syarat minimumnya. Asumsi dan batas: kurva yang dapat dinyatakan eksplisit; optimisasi jarak pada permukaan melengkung ada di Buku 11. Kesalahan umum: mendiferensiasikan bentuk akar tanpa alasan sehingga perhitungan menjadi rumit, dan menerima hasil yang sebenarnya jarak maksimum pada rentang terbatas. Keterkaitan: melanjutkan subbab A dan menyiapkan optimisasi luas pada subbab C.
 
 </details>
 
 <details>
 <summary>C. Optimisasi Luas: Pagar, Wadah, dan Bentuk Bidang</summary>
 
-**Brief:** Tujuan: pembaca dapat menyelesaikan masalah luas maksimum dengan kendala keliling atau bahan terbatas. Cakupan: masalah pagar dengan satu sisi mengikuti batas alam, penampang bidang dengan bentuk tertentu, dan pembandingan beberapa bentuk kandidat. Kedalaman: pembandingan antar bentuk dipakai untuk menegaskan bahwa hasil bergantung pada kendala, bukan hanya pada rumus umum. Notasi: penulisan fungsi luas, kendala keliling, dan variabel tunggal hasil substitusi. Asumsi dan batas: bentuk bidang sederhana dengan kendala tunggal; kendala majemuk dan bentuk tak beraturan ada di Buku 13. Kesalahan umum: mengabaikan sisi yang tidak memerlukan bahan sehingga kendalanya salah, dan menyimpulkan bentuk tertentu selalu optimal tanpa menyebut kendalanya. Keterkaitan: melanjutkan subbab B dan menyiapkan optimisasi volume pada subbab D.
+**Brief:** Tujuan: pembaca dapat menyelesaikan masalah luas maksimum dengan kendala keliling atau bahan terbatas. Cakupan: masalah pagar dengan satu sisi mengikuti batas alam, penampang bidang dengan bentuk tertentu, dan pembandingan beberapa bentuk kandidat. Kedalaman: pembandingan antar bentuk dipakai untuk menegaskan bahwa hasil bergantung pada kendala, bukan hanya pada rumus umum. Notasi: penulisan fungsi luas, kendala keliling, dan variabel tunggal hasil substitusi. Asumsi dan batas: bentuk bidang sederhana dengan kendala tunggal; kendala majemuk dan bentuk tak beraturan ada di Buku 11. Kesalahan umum: mengabaikan sisi yang tidak memerlukan bahan sehingga kendalanya salah, dan menyimpulkan bentuk tertentu selalu optimal tanpa menyebut kendalanya. Keterkaitan: melanjutkan subbab B dan menyiapkan optimisasi volume pada subbab D.
 
 </details>
 
@@ -2709,7 +2709,7 @@
 
 **Capaian:** Pembaca mampu menyusun fungsi keuntungan serta biaya, menentukan tingkat produksi optimum, dan menafsirkan hasil beserta syarat marjinalnya.
 
-**Batas:** Fungsi biaya dan permintaan sederhana yang kontinu; optimisasi dengan kendala anggaran majemuk ada di Buku 13 dan analisis kepekaan berbasis data di Buku 17.
+**Batas:** Fungsi biaya dan permintaan sederhana yang kontinu; optimisasi dengan kendala anggaran majemuk ada di Buku 11 dan analisis kepekaan berbasis data di Buku 17.
 
 <details>
 <summary>A. Fungsi Biaya, Penerimaan, dan Keuntungan</summary>
@@ -2728,14 +2728,14 @@
 <details>
 <summary>C. Biaya Rata-Rata, Titik Impas, dan Analisis Marjinal</summary>
 
-**Brief:** Tujuan: pembaca dapat menganalisis biaya rata-rata dan titik impas melalui turunan. Cakupan: biaya rata-rata sebagai hasil bagi, hubungannya dengan biaya marjinal di titik minimum, titik impas sebagai perpotongan penerimaan dan biaya, serta penafsiran elastisitas sederhana. Kedalaman: hubungan antara biaya rata-rata dan biaya marjinal diturunkan, bukan dinyatakan sebagai aturan hafalan. Notasi: penulisan biaya rata-rata beserta turunannya dan penulisan titik impas. Asumsi dan batas: analisis satu produk dengan fungsi sederhana; analisis multiproduk dan elastisitas majemuk ada di Buku 13. Kesalahan umum: menganggap biaya rata-rata selalu minimum pada saat biaya marjinal minimum, padahal keduanya berbeda konsep. Keterkaitan: melanjutkan subbab B dan menyiapkan masalah keuntungan dengan kendala pada subbab D.
+**Brief:** Tujuan: pembaca dapat menganalisis biaya rata-rata dan titik impas melalui turunan. Cakupan: biaya rata-rata sebagai hasil bagi, hubungannya dengan biaya marjinal di titik minimum, titik impas sebagai perpotongan penerimaan dan biaya, serta penafsiran elastisitas sederhana. Kedalaman: hubungan antara biaya rata-rata dan biaya marjinal diturunkan, bukan dinyatakan sebagai aturan hafalan. Notasi: penulisan biaya rata-rata beserta turunannya dan penulisan titik impas. Asumsi dan batas: analisis satu produk dengan fungsi sederhana; analisis multiproduk dan elastisitas majemuk ada di Buku 11. Kesalahan umum: menganggap biaya rata-rata selalu minimum pada saat biaya marjinal minimum, padahal keduanya berbeda konsep. Keterkaitan: melanjutkan subbab B dan menyiapkan masalah keuntungan dengan kendala pada subbab D.
 
 </details>
 
 <details>
 <summary>D. Keuntungan dengan Kendala Sederhana dan Titik Patah Parameter</summary>
 
-**Brief:** Tujuan: pembaca dapat menyelesaikan masalah optimisasi ekonomi dengan kendala sederhana atau parameter. Cakupan: kendala kapasitas produksi, pajak per unit, subsidi, serta pengaruh perubahan parameter terhadap tingkat produksi optimum. Kedalaman: pengaruh parameter ditelusuri melalui dua nilai pembanding agar arah perubahan hasil terbaca. Notasi: penulisan parameter pajak atau kapasitas beserta solusi optimum sebagai fungsi parameter tersebut. Asumsi dan batas: kendala tunggal berbentuk batas atau biaya tambahan tetap per unit; optimisasi dengan kendala majemuk ada di Buku 13. Kesalahan umum: mengabaikan kemampuan produksi sehingga solusi optimum berada di luar kapasitas nyata, dan salah menempatkan tanda pajak pada fungsi keuntungan. Keterkaitan: melanjutkan subbab C dan menyiapkan penafsiran dan kewajaran hasil pada subbab E.
+**Brief:** Tujuan: pembaca dapat menyelesaikan masalah optimisasi ekonomi dengan kendala sederhana atau parameter. Cakupan: kendala kapasitas produksi, pajak per unit, subsidi, serta pengaruh perubahan parameter terhadap tingkat produksi optimum. Kedalaman: pengaruh parameter ditelusuri melalui dua nilai pembanding agar arah perubahan hasil terbaca. Notasi: penulisan parameter pajak atau kapasitas beserta solusi optimum sebagai fungsi parameter tersebut. Asumsi dan batas: kendala tunggal berbentuk batas atau biaya tambahan tetap per unit; optimisasi dengan kendala majemuk ada di Buku 11. Kesalahan umum: mengabaikan kemampuan produksi sehingga solusi optimum berada di luar kapasitas nyata, dan salah menempatkan tanda pajak pada fungsi keuntungan. Keterkaitan: melanjutkan subbab C dan menyiapkan penafsiran dan kewajaran hasil pada subbab E.
 
 </details>
 
@@ -3373,7 +3373,7 @@
 <details>
 <summary>B. Kerja sebagai Integral Gaya terhadap Perpindahan</summary>
 
-**Brief:** Tujuan: pembaca dapat menyusun integral kerja untuk gaya yang bergantung posisi. Cakupan: kerja gaya tetap dan gaya bergantung posisi, penyusunan integral gaya terhadap perpindahan, penentuan batas integrasi, dan penafsiran hasil beserta satuannya. Kedalaman: penurunan pendekatan jumlah dilakukan lebih dahulu agar bentuk integralnya beralasan. Notasi: penulisan kerja W sebagai integral gaya F(x) terhadap perpindahan beserta satuan joule. Asumsi dan batas: gaya searah perpindahan dengan arah tetap; kerja gaya membentuk sudut dan medan gaya ruang ada di Buku 12 dan Buku 13. Kesalahan umum: memakai rumus gaya tetap untuk gaya yang berubah terhadap posisi, dan melaporkan kerja negatif sebagai gaya yang selalu menghambat. Keterkaitan: melanjutkan subbab A dan menyiapkan akumulasi besaran lain pada subbab C.
+**Brief:** Tujuan: pembaca dapat menyusun integral kerja untuk gaya yang bergantung posisi. Cakupan: kerja gaya tetap dan gaya bergantung posisi, penyusunan integral gaya terhadap perpindahan, penentuan batas integrasi, dan penafsiran hasil beserta satuannya. Kedalaman: penurunan pendekatan jumlah dilakukan lebih dahulu agar bentuk integralnya beralasan. Notasi: penulisan kerja W sebagai integral gaya F(x) terhadap perpindahan beserta satuan joule. Asumsi dan batas: gaya searah perpindahan dengan arah tetap; kerja gaya membentuk sudut dan medan gaya ruang ada di Buku 12 dan buku lanjut Kalkulus Vektor. Kesalahan umum: memakai rumus gaya tetap untuk gaya yang berubah terhadap posisi, dan melaporkan kerja negatif sebagai gaya yang selalu menghambat. Keterkaitan: melanjutkan subbab A dan menyiapkan akumulasi besaran lain pada subbab C.
 
 </details>
 
@@ -7126,247 +7126,975 @@
 </details>
 
 <details>
-<summary><strong>Buku 11: Persamaan Parametrik dan Koordinat Polar</strong></summary>
+<summary><strong>Buku 11: Kalkulus Multivariabel: Turunan Parsial, Gradien, dan Optimasi Lagrange</strong></summary>
 
-**Fokus:** Menganalisis kurva yang lebih alami dinyatakan dengan parameter atau koordinat polar, termasuk laju, panjang, dan luas.
+**Fokus:** Menghitung turunan parsial, membangun gradien dan turunan berarah, serta menyelesaikan optimasi bebas dan terikat pada fungsi dua dan tiga peubah.
 
-**Prasyarat:** Buku 1 untuk trigonometri, Buku 4 untuk turunan, serta Buku 6–8 untuk integral dan panjang/luas.
+**Prasyarat:** Buku 1 sampai Buku 10; kuasai fungsi satu peubah, aturan turunan, deret Taylor Buku 10, dan geometri bidang serta ruang dasar.
+
+**Batas:** Berfokus pada turunan parsial, gradien, dan optimasi pada fungsi dua dan tiga peubah; integral lipat dibahas di Buku 12, sedangkan kalkulus vektor dan analisis lanjut berada di buku lanjut di luar seri ini.
 
 <details>
-<summary><strong>Bab 1: Persamaan parametrik dan arah gerak</strong></summary>
+<summary><strong>Bab 1: Peta & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan alur turunan parsial, gradien, dan optimasi beserta kesiapan awalnya.
+
+**Capaian:** Pembaca mampu menyebutkan tiga lapis bahasan buku ini, memeriksa prasyarat satu peubah dan deret, serta menyusun urutan belajar yang sesuai.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap topik dibahas tuntas pada babnya, dan alat satu peubah dianggap sudah dikuasai.
 
 <details>
-<summary>A. Jejak Kurva dari x(t) dan y(t)</summary>
+<summary>A. Peta Tiga Lapis: Turunan Parsial, Gradien, dan Optimasi</summary>
 
-**Brief:** Definisikan kurva parametrik sebagai r(t)=(x(t),y(t)) pada interval parameter yang ditentukan; buat tabel nilai dan sketsa jejak. Gunakan lingkaran atau parabola; minta pembaca menyebut bagian kurva yang tidak dilalui bila interval t dibatasi.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap topik pada tiga lapis, yaitu turunan parsial beserta diferensialnya, gradien beserta turunan berarah, dan optimasi bebas maupun terikat. Cakupan: diagram alur dari fungsi dua peubah menuju limit dan kekontinuan, lalu turunan parsial, kemudian optimasi Lagrange, dengan penanda bab tiap topik. Kedalaman: peta diisi ulang pada Bab 21 sebagai sintesis. Notasi: penulisan fungsi dua peubah dan penulisan gradien secara berdampingan agar alurnya tampak. Asumsi dan batas: hanya fungsi dua dan tiga peubah; integral lipat dan kalkulus vektor berada di luar cakupan. Kesalahan umum: menganggap aturan satu peubah dapat disalin apa adanya pada kasus multivariabel. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 20.
 
 </details>
 
 <details>
-<summary>B. Orientasi, Arah Gerak, dan Pengulangan Titik</summary>
+<summary>B. Prasyarat: Turunan Satu Peubah dan Deret Taylor Buku 10</summary>
 
-**Brief:** Ikuti perubahan t untuk menunjukkan arah penelusuran, titik awal/akhir, serta kurva yang dilalui lebih dari sekali. Bandingkan dua parameterisasi lingkaran dengan orientasi berbeda; latihan meminta panah arah, bukan hanya bentuk geometris.
-
-</details>
-
-<details>
-<summary>C. Menghilangkan Parameter dan Mempertahankan Pembatasan</summary>
-
-**Brief:** Eliminasi t untuk memperoleh hubungan Kartesius, tetapi pertahankan syarat interval parameter dan tanda yang hilang saat dikuadratkan. Kerjakan parabola x=t²,y=t³; pembaca harus membandingkan jejak asli dengan kurva implisit hasil eliminasi.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali aturan turunan, aturan rantai satu peubah, dan deret Taylor sebelum menempuh turunan parsial. Cakupan: aturan turunan dasar, bentuk turunan kedua untuk uji satu peubah, serta deret Taylor sebagai bekal Bab 13. Kedalaman: disertakan lima soal diagnosa yang menandai bagian mana yang perlu diulang. Notasi: penulisan turunan pertama dan kedua satu peubah agar kontras dengan notasi parsial tampak jelas. Asumsi dan batas: alat satu peubah dianggap tersedia; bila belum, pembaca diarahkan mengulang bab terkait di Buku 4 dan Buku 10. Kesalahan umum: lupa menandai peubah yang dianggap konstan sehingga notasi parsialnya membingungkan. Keterkaitan: menyiapkan Bab 6 dan Bab 13.
 
 </details>
 
 <details>
-<summary>D. Persamaan Parametrik Garis, Lingkaran, dan Elips</summary>
+<summary>C. Notasi Bidang, Ruang, dan Penulisan Fungsi Dua Peubah</summary>
 
-**Brief:** Bangun parameterisasi garis, lingkaran, dan elips lalu tentukan interval t yang menelusuri seluruh atau sebagian kurva. Sertakan elips dengan orientasi berbeda; latihan meminta koordinat awal/akhir dan apakah ada pengulangan.
-
-</details>
-
-<details>
-<summary>E. Menentukan Perpotongan dari Pasangan Parameter</summary>
-
-**Brief:** Cari titik potong dengan menyamakan koordinat atau mencocokkan parameterisasi, dan bedakan perpotongan dua lintasan dari kurva yang sama dilalui pada waktu berbeda. Berikan kurva berulang; minta pembaca memvalidasi kedua koordinat, bukan hanya nilai x.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memakai notasi pasangan terurut, himpunan titik bidang, dan ruang dimensi tiga secara konsisten. Cakupan: penulisan pasangan dan tripel, penulisan himpunan domain, serta istilah titik, daerah, dan jarak. Kedalaman: disediakan ringkasan notasi yang dipakai sepanjang buku agar pembaca dapat merujuknya kembali. Notasi: penulisan koordinat, penulisan selang tertutup, dan penulisan jarak antar titik. Asumsi dan batas: notasi ruang dibatasi sampai dimensi tiga agar gambar masih dapat dibuat. Kesalahan umum: mencampur urutan koordinat sehingga titik yang dimaksud bergeser. Keterkaitan: menopang seluruh bab dan menjadi bekal Bab 2 subbab A.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Turunan pada kurva parametrik</strong></summary>
+<summary>D. Diferensiabilitas sebagai Gagasan Pemersatu Buku ini</summary>
 
-<details>
-<summary>A. Rumus dy/dx dari dx/dt dan dy/dt</summary>
-
-**Brief:** Jika x dan y terdiferensialkan terhadap t serta dx/dt≠0, gunakan dy/dx=(dy/dt)/(dx/dt). Turunkan dengan aturan rantai; sertakan contoh elips dan minta pembaca mencatat nilai t saat pembagian tidak sah.
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa gagasan pemersatu buku ini adalah seberapa baik fungsi dua peubah dihampiri oleh bidang atau fungsi linear. Cakupan: gambaran hampiran linear, perannya pada turunan parsial, dan kaitannya dengan optimalisasi. Kedalaman: ditunjukkan bahwa banyak rumus dalam buku ini adalah bentuk konkret dari satu gagasan yang sama, yaitu hampiran lokal terbaik. Notasi: penulisan hampiran linear fungsi dua peubah sebagai jembatan. Asumsi dan batas: pembahasan bersifat pengantar; kerumitan teknisnya menyusul pada bab tersendiri. Kesalahan umum: menghafal rumus parsial tanpa menghubungkannya dengan gagasan hampiran. Keterkaitan: menjadi benang merah Bab 8, Bab 11, dan Bab 14.
 
 </details>
 
 <details>
-<summary>B. Garis Singgung Horizontal dan Vertikal pada Parameter</summary>
+<summary>E. Alur Belajar dan Kriteria Kemandirian</summary>
 
-**Brief:** Kandidat garis singgung horizontal terjadi saat dy/dt=0 dan dx/dt≠0; vertikal saat dx/dt=0 dan dy/dt≠0. Periksa turunan tingkat lebih tinggi jika kedua pembilang nol; latihan menentukan titik koordinat serta membedakan kasus singular.
-
-</details>
-
-<details>
-<summary>C. Turunan Kedua terhadap x untuk Kurva Parametrik</summary>
-
-**Brief:** Gunakan d²y/dx²=(d/dt(dy/dx))/(dx/dt) pada interval dx/dt≠0. Kerjakan parabola parametrik dan elips; tekankan turunan luar terhadap t sebelum membagi dengan dx/dt.
-
-</details>
-
-<details>
-<summary>D. Kecepatan dan Laju Perubahan Koordinat</summary>
-
-**Brief:** Tafsirkan (dx/dt,dy/dt) sebagai vektor kecepatan di bidang dan √[(dx/dt)²+(dy/dt)²] sebagai laju. Gunakan lintasan partikel; latihan meminta satuan koordinat per satuan waktu serta arah gerak.
-
-</details>
-
-<details>
-<summary>E. Memeriksa Kemiringan saat Parameter Berhenti atau Berbalik</summary>
-
-**Brief:** Analisis titik dengan dx/dt=0, dy/dt=0, atau perubahan tanda turunan untuk membedakan garis vertikal, titik stasioner, dan pembalikan lintasan. Berikan contoh sikloid sederhana; minta sketsa lokal dan jangan memakai rasio 0/0.
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan beserta kriteria terukur kapan suatu keterampilan dianggap dikuasai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan, dan daftar periksa kemandirian. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya menghitung turunan parsial campuran lalu memeriksa kesamaannya. Notasi: penyebutan bab dengan nama topiknya agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur bersifat anjuran; pembaca yang kuat dapat menjadikan Bagian turunan parsial sebagai titik masuk. Kesalahan umum: melompat ke optimasi Lagrange sebelum menguasai gradien. Keterkaitan: membuka buku dan diuji kembali pada Bab 21 subbab B.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Panjang busur parametrik</strong></summary>
+<summary><strong>Bab 2: Fungsi Dua Peubah: Domain & Grafik</strong></summary>
+
+**Fokus:** Menentukan domain, menggambar grafik permukaan, dan membaca kurva ketinggian fungsi dua peubah.
+
+**Capaian:** Pembaca mampu menyatakan domain alami fungsi dua peubah, menggambar permukaan sederhana, dan menghubungkan kurva ketinggian dengan bentuk grafiknya.
+
+**Batas:** Dibatasi pada fungsi yang dapat digambarkan atau dijelaskan tanpa perangkat lunak; penampang tingkat lanjut dan pendekatan numerik tidak dibahas.
 
 <details>
-<summary>A. Elemen Panjang ds dari Vektor Kecepatan</summary>
+<summary>A. Fungsi Dua Peubah dan Notasi z = f(x,y)</summary>
 
-**Brief:** Dari perubahan kecil koordinat, turunkan ds=√[(x′(t))²+(y′(t))²]dt dan jelaskan perannya sebagai besar vektor kecepatan kali dt. Sertakan parameterisasi halus; latihan membangun integran tanpa mengintegrasikan tanda arah.
+**Brief:** Tujuan: pembaca dapat membaca dan menuliskan fungsi dua peubah beserta daerah asalnya serta daerah hasilnya. Cakupan: definisi fungsi dua peubah, contoh dari geometri dan fisika seperti suhu bidang datar, dan penulisan nilai fungsi di titik tertentu. Kedalaman: dituntut menuliskan aturan fungsi dan menyebutkan daerah asalnya secara bersamaan. Notasi: penulisan z sebagai nilai fungsi, penulisan pasangan masukan, serta pembedaan peubah bebas dan terikat. Asumsi dan batas: nilai fungsi dianggap berupa bilangan real; fungsi bernilai vektor dibahas ringkas pada Bab 3 subbab C. Kesalahan umum: menukar peran peubah bebas dan terikat sehingga penafsirannya keliru. Keterkaitan: menjadi fondasi Bab 3 dan Bab 4.
 
 </details>
 
 <details>
-<summary>B. Rumus Panjang pada Interval Parameter</summary>
+<summary>B. Domain Alami dan Cara Menuliskannya</summary>
 
-**Brief:** Hitung L=∫ₐᵇ√[(x′)²+(y′)²]dt untuk parameterisasi C¹ pada tiap ruas; titik dengan r′=0 tidak membatalkan rumus panjang, tetapi perlu pemeriksaan terpisah untuk arah singgung. Kerjakan lingkaran dan bandingkan dengan kelilingnya.
-
-</details>
-
-<details>
-<summary>C. Arah Parameter dan Panjang Geometris Positif</summary>
-
-**Brief:** Tunjukkan bahwa pembalikan orientasi mengubah arah lintasan tetapi tidak mengubah panjang, sedangkan pengulangan satu putaran menggandakan panjang yang dihitung. Gunakan elips/lingkaran dengan interval t berbeda; minta pembaca memastikan jejak yang dimaksud.
+**Brief:** Tujuan: pembaca dapat menentukan domain alami fungsi dua peubah dari bentuk aljabarnya. Cakupan: pembatasan akar, pembatasan pecahan, pembatasan logaritma, dan penulisan domain sebagai himpunan atau ketaksamaan. Kedalaman: untuk setiap jenis pembatasan, jika variasinya berbeda, pembaca diminta memeriksa kasus batasnya satu per satu. Notasi: penulisan himpunan domain dan penulisan gabungan syarat dengan kata sambung yang jelas. Asumsi dan batas: domain yang dibahas adalah domain alami, bukan domain pilihan yang ditetapkan penulis soal. Kesalahan umum: melupakan salah satu syarat saat fungsi memuat dua bentuk pembatas sekaligus. Keterkaitan: menyiapkan penggambaran daerah pada Bab 4 dan Bab 5.
 
 </details>
 
 <details>
-<summary>D. Panjang Kurva yang Tidak Memiliki Antiturunan Sederhana</summary>
+<summary>C. Grafik Permukaan z = f(x, y)</summary>
 
-**Brief:** Bentuk integral panjang untuk kurva seperti elips dan jelaskan bahwa rumus tepat dapat melibatkan integral eliptik, bukan fungsi elementer. Bedakan representasi integral dari nilai aproksimasi; latihan memeriksa batas dengan jarak lurus dan poligon.
-
-</details>
-
-<details>
-<summary>E. Titik Stasioner dan Pemecahan Lintasan</summary>
-
-**Brief:** Jika x′=y′=0 atau parameterisasi tidak regular (r′=0) pada titik, bagi interval dan periksa panjang per ruas; jangan menganggap rumus kemiringan masih berlaku. Sertakan kurva bertitik runcing; minta pembaca menganalisis setiap ruas dan menjumlahkan panjang.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menggambarkan permukaan sederhana beserta penampangnya pada bidang koordinat. Cakupan: permukaan bidang miring, parabola rekaan dua arah, dan kerucut sederhana, disertai penampang pada bidang x tetap atau y tetap. Kedalaman: dituntut membuat gambar kasar tanpa bantuan perangkat lunak dengan memakai tiga penampang utama. Notasi: penulisan tiga sumbu, penulisan jejak permukaan, dan penulisan penampang sebagai fungsi satu peubah. Asumsi dan batas: gambar bersifat sketsa kualitatif, bukan pengukuran teliti. Kesalahan umum: menggambar permukaan berdasarkan bentuk rumus tanpa memeriksa penampang pada sumbu-sumbunya. Keterkaitan: menyiapkan bacaan kurva ketinggian pada subbab berikutnya.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Koordinat polar dan konversi koordinat</strong></summary>
+<summary>D. Kurva Ketinggian dan Peta Kontur</summary>
 
-<details>
-<summary>A. Konversi x=r cos θ dan y=r sin θ</summary>
-
-**Brief:** Hubungkan koordinat Kartesius dengan polar melalui x=r cos θ, y=r sin θ, dan r²=x²+y²; bahas bahwa (r,θ) tidak unik karena periodisitas dan r negatif. Latihan mengubah titik dengan kuadran yang berbeda.
+**Brief:** Tujuan: pembaca dapat menyusun kurva ketinggian dari fungsi dua peubah dan menafsirkan peta konturnya. Cakupan: penetapan nilai ketinggian tetap, penyelesaian kurva pada tiap tingkat, dan pembacaan kerapatan kontur sebagai tanda kecuraman. Kedalaman: ditunjukkan hubungan antara jarak kontur dan laju perubahan fungsi pada satu arah. Notasi: penulisan persamaan kurva ketinggian f(x,y) = k dan penulisan tingkat k yang dipilih. Asumsi dan batas: peta kontur hanya memberi gambaran kualitatif; penaksiran kuantitatif memerlukan perhitungan seperti pada Bab 11. Kesalahan umum: menafsirkan ketinggian kontur sebagai ketinggian gambar, bukan sebagai nilai fungsi. Keterkaitan: menjadi bekal utama Bab 11 dan Bab 12.
 
 </details>
 
 <details>
-<summary>B. Mengubah Persamaan Kartesius menjadi Bentuk Polar</summary>
+<summary>E. Membaca Fungsi dari Peta Kontur dan Sebaliknya</summary>
 
-**Brief:** Gunakan x²+y²=r²; untuk titik selain asal tangani sudut dengan tan θ=y/x hanya saat x≠0 disertai pemeriksaan kuadran, sedangkan x=0 diuji terpisah (θ=π/2 atau θ=3π/2 menurut tanda y); sebagai alternatif, sebut atan2(y,x) yang menangani semua kuadran. Pada titik asal (0,0) sudut polar tidak tunggal, jadi tetapkan satu pilihan sudut dan jelaskan alasannya. Terapkan untuk mengubah lingkaran/garis ke polar, termasuk lingkaran berpusat di asal dan garis melalui asal; minta pembaca menguji kembali satu titik pada kedua persamaan.
-
-</details>
-
-<details>
-<summary>C. Uji Simetri Kurva Polar</summary>
-
-**Brief:** Periksa apakah persamaan tetap sama di bawah θ→−θ, θ→π−θ, atau θ→θ+π untuk menguji simetri terhadap sumbu polar, garis vertikal, atau asal. Tegaskan bahwa uji aljabar yang gagal tidak selalu membuktikan kurva tanpa simetri; verifikasi dengan pemetaan titik.
-
-</details>
-
-<details>
-<summary>D. Membaca Jarak Bertanda r dan Titik Asal</summary>
-
-**Brief:** Jelaskan bahwa r&lt;0 memplot titik berjarak |r| pada arah θ+π dan r=0 selalu memberi asal. Gunakan persamaan polar dengan r berubah tanda; latihan meminta daftar titik untuk menghindari salah baca grafik radial.
-
-</details>
-
-<details>
-<summary>E. Persamaan Polar sebagai Parameterisasi Sudut</summary>
-
-**Brief:** Ubah r=f(θ) menjadi x=f(θ)cosθ, y=f(θ)sinθ untuk melacak orientasi, titik singgung, dan perulangan. Berikan satu kurva tertutup; pembaca harus menentukan interval sudut yang menelusuri kurva tepat sekali jika memungkinkan.
+**Brief:** Tujuan: pembaca dapat berpindah antara rumus fungsi, sketsa permukaan, dan peta kontur untuk fungsi yang saling terkait. Cakupan: latihan membalik arah, yakni dari peta kontur menaksir bentuk permukaan, serta dari rumus singkat menebak pola konturnya. Kedalaman: ditampilkan satu contoh ketika tebakan berdasarkan kontur keliru lalu diperbaiki dengan memeriksa penampang. Notasi: penulisan penghubung antara nilai fungsi di titik dan tingkat kontur yang melaluinya. Asumsi dan batas: fungsi yang dipakai berbentuk sederhana agar penggambaran tanpa perangkat lunak tetap terpercaya. Kesalahan umum: menyimpulkan bentuk permukaan hanya dari satu potongan kontur. Keterkaitan: menutup bab dan menyiapkan keluwesan berpikir pada Bab 8 subbab B.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Kemiringan serta luas dalam koordinat polar</strong></summary>
+<summary><strong>Bab 3: Fungsi Tiga Peubah & Umum</strong></summary>
+
+**Fokus:** Memperluas gagasan domain, ketinggian, dan penulisan fungsi ke tiga peubah dan bentuk umum.
+
+**Capaian:** Pembaca mampu menuliskan fungsi tiga peubah, menyusun permukaan ketinggiannya, dan membaca penulisan fungsi umum beserta contoh terapan.
+
+**Batas:** Dibatasi pada representasi dan tafsiran; optimasi fungsi tiga peubah dibahas sebagai perluasan pada Bab 15 dan Bab 16.
 
 <details>
-<summary>A. Turunan dy/dx pada Kurva r=f(θ)</summary>
+<summary>A. Fungsi Tiga Peubah dan Permukaan Ketinggian</summary>
 
-**Brief:** Turunkan dy/dx=[r′ sinθ+r cosθ]/[r′ cosθ−r sinθ] dengan menyatakan penyebut tidak nol. Gunakan identitas x(θ),y(θ); latihan memeriksa turunan melalui rumus parametrik dan menyebut titik kandidat vertikal.
+**Brief:** Tujuan: pembaca dapat menyusun permukaan ketinggian fungsi tiga peubah dan menafsirkannya. Cakupan: penetapan nilai tetap untuk membuat permukaan ketinggian, contoh suhu dalam ruang, dan kasus permukaan ketinggian berbentuk bidang atau bola. Kedalaman: ditekankan bahwa gambar permukaan ketinggian hanya dapat dibuat secara konseptual dan potongan demi potongan. Notasi: penulisan w = f(x,y,z) dan penulisan persamaan permukaan ketinggian f = k. Asumsi dan batas: pembahasan tetap pada nilai skalar keluaran, bukan keluaran berbentuk vektor. Kesalahan umum: menganggap permukaan ketinggian dapat digambar penuh seperti peta kontur bidang. Keterkaitan: menyambung subbab kurva ketinggian Bab 2 dan menyiapkan Bab 11.
 
 </details>
 
 <details>
-<summary>B. Menentukan Garis Singgung Horizontal dan Vertikal Polar</summary>
+<summary>B. Domain Fungsi Tiga Peubah dan Batasnya di Ruang</summary>
 
-**Brief:** Cari pembilang nol untuk kandidat horizontal dan penyebut nol untuk kandidat vertikal, lalu uji apakah keduanya sekaligus nol atau parameterisasi singular. Kerjakan kardioid/mawar; minta koordinat polar dan penjelasan lokal, bukan hanya penyelesaian trigonometrinya.
-
-</details>
-
-<details>
-<summary>C. Luas Satu Lintasan Polar dengan ½∫r²dθ</summary>
-
-**Brief:** Turunkan elemen luas sektor dA≈½r²dθ dan gunakan A=½∫ₐᵇr(θ)²dθ untuk lintasan tanpa penghitungan ganda. Gambar kurva dan batas sudut; latihan memeriksa apakah interval menutup satu daerah yang dimaksud.
+**Brief:** Tujuan: pembaca dapat menuliskan domain fungsi tiga peubah beserta gambaran kasarnya di ruang. Cakupan: syarat dari akar, pecahan, dan logaritma pada tiga peubah, penulisan himpunan, serta pengenalan bentuk baku seperti bola dan silinder. Kedalaman: dituntut penulisan syarat lengkap dan penyebutan bentuk daerahnya. Notasi: penulisan tripel terurut, penulisan ketaksamaan tiga peubah, dan penulisan persamaan permukaan baku. Asumsi dan batas: penggambaran bersifat deskriptif karena tidak ada peta kontur tunggal untuk tiga peubah. Kesalahan umum: menyalin hasil dua peubah ke tiga peubah tanpa memeriksa syarat ketiga. Keterkaitan: menyiapkan turunan parsial pada Bab 6 dan Bab 7.
 
 </details>
 
 <details>
-<summary>D. Luas Irisan Dua Kurva Polar</summary>
+<summary>C. Medan Skalar, Fungsi Bernilai Vektor, dan Contohnya</summary>
 
-**Brief:** Pada rentang sudut tempat kedua kurva memakai radius nonnegatif pada sinar yang sama, luas daerah bersama memakai ½ min(r₁²,r₂²); luas di antara kurva memakai ½(r_luar²−r_dalam²). Cari sudut potong dan pergantian batas; jika r berubah tanda, pecah atau parameterkan ulang.
-
-</details>
-
-<details>
-<summary>E. Interval Sudut, Perulangan, dan Tanda pada Integral Luas</summary>
-
-**Brief:** Tentukan periode dan rentang sudut yang menelusuri loop yang diminta; kurva dengan r negatif atau periodisitas dapat menggambar wilayah sama beberapa kali. Sajikan mawar dengan beberapa kelopak; pembaca harus menghindari penghitungan ganda dan menguji batas pada grafik.
-
-</details>
+**Brief:** Tujuan: pembaca dapat membedakan fungsi bernilai skalar dan fungsi bernilai vektor serta menyebutkan contohnya. Cakupan: contoh medan suhu sebagai fungsi skalar, contoh medan kecepatan sebagai keluaran vektor, dan penulisan komponen keluaran. Kedalaman: dibedakan secara tegas antara peubah masukan yang banyak dan keluaran yang berbentuk vektor. Notasi: penulisan keluaran berkomponen dan penulisan panah pada notasi vektor. Asumsi dan batas: operasi medan vektor secara mendalam berada di luar cakupan; di sini hanya pengenalan bentuknya. Kesalahan umum: menyamakan jumlah peubah dengan jumlah komponen keluaran. Keterkaitan: menyiapkan gradien pada Bab 11 sebagai contoh keluaran vektor.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Kurva polar khusus dan interpretasi geometri</strong></summary>
+<summary>D. Fungsi Umum n Peubah dan Contoh Terapan</summary>
 
-<details>
-<summary>A. Mawar Polar r=a cos(nθ) dan r=a sin(nθ)</summary>
-
-**Brief:** Untuk a&gt;0 dan bilangan bulat n≥1, analisis nol, periode, simetri, dan jumlah kelopak pada r=a cos(nθ) atau a sin(nθ): n ganjil memberi n kelopak dan n genap memberi 2n. Gambar contoh n=3 dan n=4; minta penjelasan dari pengulangan sudut.
+**Brief:** Tujuan: pembaca dapat membaca penulisan fungsi dengan banyak peubah dan menafsirkannya pada contoh terapan. Cakupan: contoh biaya produksi dengan beberapa faktor, contoh indeks gabungan, dan penulisan notasi indeks. Kedalaman: dituntut penyebutan makna tiap peubah pada contoh terapan sebelum menghitung apapun. Notasi: penulisan fungsi dengan daftar peubah dan penulisan indeks untuk membedakan tiap masukan. Asumsi dan batas: perhitungan teknis dibatasi pada dua dan tiga peubah agar tetap terjangkau. Kesalahan umum: menafsirkan hasil perhitungan tanpa memperhatikan satuan tiap peubah. Keterkaitan: menjadi jembatan ke penerapan Bab 18 dan ke bacaan buku lanjut.
 
 </details>
 
 <details>
-<summary>B. Kardioid dan Limason r=a±b cos θ</summary>
+<summary>E. Strategi Representasi: Batas Visual dan Pilihan Cara</summary>
 
-**Brief:** Untuk a,b&gt;0, gunakan perbandingan a/b untuk membedakan kardioid (a=b), limason ber-loop (a&lt;b), cekung (1&lt;a/b&lt;2), dan cembung (a/b≥2); tentukan arah simetri dari sin/cos. Latihan membuat sketsa melalui nilai maksimum, nol, dan nilai pada sudut utama.
+**Brief:** Tujuan: pembaca dapat memilih cara representasi yang paling informatif untuk fungsi tiga peubah atau lebih. Cakupan: pilihan antara rumus, penampang dua dimensi, permukaan ketinggian, dan tabel nilai, beserta kelebihan masing-masing. Kedalaman: ditampilkan dua representasi atas fungsi yang sama dan disimpulkan mana yang lebih membantu untuk pertanyaan tertentu. Notasi: penulisan keterangan sumbu tiap kali potongan ditampilkan. Asumsi dan batas: tidak ada satu representasi yang selalu terbaik; pilihan bergantung pertanyaan yang hendak dijawab. Kesalahan umum: memaksakan gambar tiga dimensi padahal penampang dua dimensi lebih jelas. Keterkaitan: menutup bab dan menjadi bekal pembacaan hasil pada Bab 13.
+
+</details>
 
 </details>
 
 <details>
-<summary>C. Lemniskata dan Kurva dengan Loop Polar</summary>
+<summary><strong>Bab 4: Limit Fungsi Dua Peubah</strong></summary>
 
-**Brief:** Periksa persamaan seperti r²=a² cos(2θ) pada domain cos(2θ)≥0 untuk menemukan dua loop dan rentang sudutnya. Sertakan pemetaan titik ke Kartesius; pembaca harus menandai interval yang tidak menghasilkan titik real.
+**Fokus:** Menentukan limit fungsi dua peubah melalui lintasan uji, koordinat polar, dan argumen apitan.
+
+**Capaian:** Pembaca mampu menjelaskan mengapa pendekatan dari segala arah berbeda dari kasus satu peubah, menguji limit melalui lintasan, dan membuktikan limit dengan batas.
+
+**Batas:** Dibatasi pada fungsi dua peubah dengan bentuk yang dapat diperiksa secara manual; bukti formal epsilon-delta disajikan sebagai catatan.
+
+<details>
+<summary>A. Makna Limit dan Pendekatan dari Segala Arah</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa pada dua peubah titik dapat mendekati pusat melalui tak berhingga banyak lintasan. Cakupan: definisi longgar limit dua peubah, perbandingan dengan satu peubah, dan contoh pendekatan melalui sumbu, garis miring, serta parabola. Kedalaman: ditekankan bahwa pendekatan dari banyak lintasan saja belum cukup untuk menyimpulkan limit. Notasi: penulisan jarak ke titik pusat dan penulisan nilai fungsi pada lintasan tertentu. Asumsi dan batas: definisi yang dipakai bersifat operasional; definisi ketat berada pada catatan penutup bab. Kesalahan umum: menyimpulkan nilai limit setelah memeriksa dua atau tiga lintasan saja. Keterkaitan: menjadi dasar subbab B sampai E dan menyambung Bab 2 subbab B.
 
 </details>
 
 <details>
-<summary>D. Sketsa dengan Simetri, Nol, dan Jarak Maksimum</summary>
+<summary>B. Lintasan Uji dan Kegagalan Limit</summary>
 
-**Brief:** Susun urutan sketsa: uji simetri, cari r=0, nilai r pada sudut kunci, ekstrem radial, lalu telusuri orientasi. Terapkan pada satu kurva yang belum dikenal; latihan meminta tabel titik dan menguji bentuk akhir dengan plot.
+**Brief:** Tujuan: pembaca dapat memakai lintasan uji untuk menunjukkan limit tidak ada. Cakupan: pemilihan dua lintasan yang memberi nilai berbeda, penulisan perhitungan nilai pada tiap lintasan, dan kesimpulan ketiadaan limit. Kedalaman: dijelaskan bahwa menemukan dua nilai berbeda sudah cukup untuk menolak keberadaan limit. Notasi: penulisan nilai fungsi sepanjang lintasan dan penulisan hasil pembandingan keduanya. Asumsi dan batas: cara ini hanya membuktikan ketiadaan limit, bukan keberadaan limit. Kesalahan umum: menyimpulkan limit tidak ada hanya karena perhitungan satu lintasan sulit. Keterkaitan: melengkapi subbab A dan mencegah kekeliruan yang direkam pada Bab 20 subbab A.
 
 </details>
 
 <details>
-<summary>E. Membandingkan Representasi Polar dan Kartesius</summary>
+<summary>C. Koordinat Polar sebagai Alat Pemeriksa Limit</summary>
 
-**Brief:** Pilih koordinat yang menyingkap simetri atau batas dengan lebih jelas; jelaskan keterbatasan kurva polar saat satu titik memiliki beberapa pasangan (r,θ). Gunakan satu lingkaran dan satu mawar dalam dua representasi, lalu minta pembaca memilih bentuk yang memudahkan luas atau kemiringan.
+**Brief:** Tujuan: pembaca dapat memakai koordinat polar untuk memeriksa limit fungsi yang bentuknya bergantung pada jarak dan sudut. Cakupan: penggantian koordinat, penulisan syarat agar nilai fungsi menuju satu bilangan untuk seluruh arah, dan contoh kasus ketika hasilnya bergantung sudut. Kedalaman: ditunjukkan bahwa ketergantungan pada sudut menandakan limit tidak ada. Notasi: penulisan jejari dan sudut polar serta penulisan ketergantungan sudut yang muncul. Asumsi dan batas: penggantian koordinat tidak otomatis membuktikan limit; tetap diperlukan batas yang seragam terhadap sudut. Kesalahan umum: menyimpulkan limit ada hanya karena bentuk polar terlihat rapi. Keterkaitan: menyiapkan subbab D dan E serta Bab 5.
+
+</details>
+
+<details>
+<summary>D. Aljabar Limit dan Bentuk Tak Tentu</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung limit fungsi dua peubah melalui aljabar sederhana pada kasus yang terdefinisi baik. Cakupan: penjumlahan, perkalian, dan pembagian limit, pemfaktoran untuk menghilangkan bentuk tak tentu, serta contoh bentuk nol per nol. Kedalaman: dituntut penulisan penyederhanaan sebelum substitusi agar bentuknya jelas. Notasi: penulisan aturan operasi limit dan penulisan bentuk tak tentu yang muncul. Asumsi dan batas: aturan ini berlaku bila limit bagian-bagiannya ada dan penyebutnya tidak menuju nol tanpa menghilang. Kesalahan umum: memakai aturan pembagian ketika penyebut menuju nol tanpa memeriksa pembilangnya. Keterkaitan: melanjutkan pola aljabar limit satu peubah Buku 2 Bab 7.
+
+</details>
+
+<details>
+<summary>E. Membuktikan Limit dengan Batas dan Apitan</summary>
+
+**Brief:** Tujuan: pembaca dapat membuktikan limit dua peubah melalui pertidaksamaan nilai mutlak dan pengapitan. Cakupan: penaksiran suku dengan ketaksamaan baku, penyusunan batas yang menuju nol, dan kesimpulan melalui pengapitan. Kedalaman: dituntut penulisan rantai pertidaksamaan lengkap sebelum menyimpulkan. Notasi: penulisan nilai mutlak, penulisan ketaksamaan segitiga, dan penulisan bentuk jarak yang mendekati nol. Asumsi dan batas: cara ini dipakai untuk membuktikan keberadaan limit, dan tidak untuk menolaknya. Kesalahan umum: memakai penaksiran yang terlalu longgar sehingga batasnya tidak menuju nol. Keterkaitan: menyambung teorema apit Buku 2 dan menyiapkan kekontinuan Bab 5.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Kekontinuan Multivariabel</strong></summary>
+
+**Fokus:** Menentukan kekontinuan fungsi banyak peubah dan memanfaatkan sifat yang diwarisinya pada daerah.
+
+**Capaian:** Pembaca mampu memeriksa kekontinuan di titik dan pada daerah, menerapkan sifat komposisi, serta mengenali jenis ketakkontinuan yang muncul.
+
+**Batas:** Dibatasi pada pemeriksaan manual dan pemanfaatan sifat dasar; kekontinuan seragam berada di luar cakupan.
+
+<details>
+<summary>A. Definisi Kekontinuan di Suatu Titik</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan kekontinuan fungsi dua peubah melalui syarat limit dan nilai fungsi di titik. Cakupan: penulisan tiga syarat kekontinuan, contoh yang memenuhi, dan pemeriksaan satu per satu pada titik uji. Kedalaman: dituntut pemeriksaan nilai fungsi lebih dahulu sebelum menaksir limit agar urutan pemeriksaan jelas. Notasi: penulisan tiga syarat secara berurutan beserta penulisan nilai fungsi di titik. Asumsi dan batas: definisi berlaku pada titik yang termasuk daerah asal; di luar domain tidak dibahas. Kesalahan umum: memeriksa limit lebih dahulu padahal nilai fungsinya belum ada sehingga kesimpulan tertukar. Keterkaitan: melanjutkan Bab 4 dan menyiapkan subbab B sampai D.
+
+</details>
+
+<details>
+<summary>B. Fungsi Kontinu Baku dan Operasinya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kelas fungsi yang kontinu pada seluruh daerah asalnya tanpa pemeriksaan rumit. Cakupan: polinom dua dan tiga peubah, fungsi rasional di luar titik nol penyebutnya, serta hasil operasi dan komposisi yang mempertahankan kekontinuan. Kedalaman: ditampilkan contoh ketika kekontinuan gugur karena penyebut lenyap pada satu titik di luar titik tinjauan. Notasi: penulisan daerah kekontinuan sebagai himpunan dan penulisan pengecualian titik. Asumsi dan batas: kelas fungsi ini menjadi alat kerja; bukti formalnya bersandar pada aljabar limit. Kesalahan umum: menganggap fungsi rasional kontinu di seluruh bidang termasuk titik nol penyebutnya. Keterkaitan: mempercepat Subbab D dan dipakai pada Bab 14.
+
+</details>
+
+<details>
+<summary>C. Kekontinuan Fungsi Komposisi</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kekontinuan komposisi fungsi banyak peubah dengan memisahkan perannya. Cakupan: komposisi dengan fungsi satu peubah, komposisi dengan fungsi banyak peubah lainnya, dan pemeriksaan titik sambung. Kedalaman: dituntut penulisan domain sambungan komposisi sebelum menyimpulkan kekontinuannya. Notasi: penulisan susunan fungsi dan penulisan syarat nilai antara yang harus berada dalam domain fungsi luar. Asumsi dan batas: hasilnya mengandaikan fungsi luar kontinu pada nilai antara yang dihasilkan fungsi dalam. Kesalahan umum: menganggap komposisi selalu kontinu tanpa memeriksa nilai antara. Keterkaitan: menyambung pola komposisi Buku 2 Bab 9 dan menopang Bab 9.
+
+</details>
+
+<details>
+<summary>D. Sifat pada Daerah: Nilai Ekstrem dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai sifat kekontinuan pada daerah tertutup dan terbatas untuk menjamin keberadaan nilai ekstrem. Cakupan: pernyataan sifat nilai ekstrem versi dua peubah, contoh daerah yang memenuhi syarat, dan contoh daerah yang gagal memenuhi syarat. Kedalaman: ditunjukkan mengapa keterbatasan dan ketertutupan daerah sama-sama diperlukan sebelum kesimpulan dipakai. Notasi: penulisan istilah daerah tertutup, terbatas, serta penulisan nilai maksimum dan minimum yang dijamin. Asumsi dan batas: jaminan keberadaan tidak memberi cara menemukan nilainya; penemuan dilakukan pada Bab 14. Kesalahan umum: memakai jaminan ini pada daerah terbuka sehingga kesimpulannya keliru. Keterkaitan: menyiapkan kerangka optimasi Bab 14 dan Bab 16.
+
+</details>
+
+<details>
+<summary>E. Ketakkontinuan dan Pola Pemeriksaan Cepat</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali ketakkontinuan dan memilih pemeriksaan yang sesuai secara cepat. Cakupan: ketakkontinuan karena nilai fungsi tidak ada, karena limit tidak ada, dan karena nilai berbeda dari limit; tiga pemeriksaan utama untuk tiap kasus. Kedalaman: disusun urutan pemeriksaan yang hemat, mulai dari domain hingga lintasan uji. Notasi: penulisan hasil tiap pemeriksaan beserta kesimpulan status kekontinuannya. Asumsi dan batas: pemeriksaan cepat bersifat penyaring; kasus sulit tetap memerlukan argumen penuh seperti pada Bab 4. Kesalahan umum: menetapkan jenis ketakkontinuan tanpa memisahkan syarat mana yang gugur. Keterkaitan: menutup bab dan menyiapkan jebakan yang direkam pada Bab 20 subbab B.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Turunan Parsial: Definisi</strong></summary>
+
+**Fokus:** Mendefinisikan turunan parsial dan menafsirkannya sebagai laju perubahan pada arah sumbu.
+
+**Capaian:** Pembaca mampu menghitung turunan parsial dari definisi, menafsirkan artinya secara geometris, dan membedakan perannya dengan turunan biasa.
+
+**Batas:** Dibatasi pada definisi dan tafsiran turunan parsial orde pertama; teknik perhitungan yang lebih hemat dibahas di Bab 7 dan turunan orde tinggi di Bab 7 subbab C.
+
+<details>
+<summary>A. Definisi Turunan Parsial terhadap x dan y</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan parsial dari definisi limit hasil bagi dengan menahan satu peubah tetap. Cakupan: definisi turunan parsial terhadap x dan terhadap y, contoh polinom sederhana, dan verifikasi melalui definisi pada satu titik. Kedalaman: dituntut penulisan limit hasil bagi secara lengkap sebelum menyederhanakan. Notasi: penulisan lambang turunan parsial, penulisan indeks bawah, dan penulisan nilai turunan di titik. Asumsi dan batas: peubah lain diperlakukan sebagai konstanta selama limit dihitung. Kesalahan umum: mengubah kedua peubah sekaligus sehingga hasil bagi yang dihitung bukan turunan parsial. Keterkaitan: menjadi dasar Bab 7 dan Bab 8.
+
+</details>
+
+<details>
+<summary>B. Makna Geometris: Kemiringan Penampang</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan turunan parsial sebagai kemiringan penampang permukaan pada bidang yang sejajar salah satu sumbu. Cakupan: penampang dengan x tetap dan y tetap, penafsiran kemiringan tiap penampang, dan gambar pendukung sederhana. Kedalaman: ditekankan bahwa kedua turunan parsial mengukur kemiringan pada dua arah sumbu saja, bukan seluruh arah. Notasi: penulisan penampang sebagai fungsi satu peubah beserta penulisan kemiringannya. Asumsi dan batas: tafsiran ini berlaku bila penampang mulus pada titik tinjauan. Kesalahan umum: menganggap kedua turunan parsial sudah mewakili laju perubahan ke segala arah. Keterkaitan: menyiapkan gradien Bab 11 dan turunan berarah Bab 12.
+
+</details>
+
+<details>
+<summary>C. Turunan Parsial di Titik dan sebagai Fungsi</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan turunan parsial sebagai bilangan di satu titik dan sebagai fungsi yang berlaku pada banyak titik. Cakupan: perhitungan nilai turunan di titik tertentu, penyusunan fungsi turunan parsial, dan pemeriksaan konsistensi keduanya. Kedalaman: dituntut substitusi titik tinjauan pada fungsi turunan yang telah diperoleh sebagai pemeriksaan akhir. Notasi: penulisan nilai turunan di titik dan penulisan fungsi turunan tanpa penunjukan titik. Asumsi dan batas: pembedaan ini penting karena rumus berlaku pada titik yang memenuhi syarat keberadaan turunannya. Kesalahan umum: mencampur nilai di titik dengan rumus fungsi sehingga jawaban tidak konsisten. Keterkaitan: menopang seluruh perhitungan Bab 7 dan penerapan Bab 18.
+
+</details>
+
+<details>
+<summary>D. Tafsiran Terapan: Laju Perubahan pada Arah Sumbu</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan turunan parsial pada konteks terapan dengan satuan yang benar. Cakupan: contoh laju biaya terhadap dua faktor produksi, laju suhu terhadap posisi pada arah timur dan utara, serta penulisan satuan tiap turunan. Kedalaman: dituntut penyebutan peubah yang ditahan konstan pada setiap penafsiran agar maknanya jelas. Notasi: penulisan satuan hasil bagi dan penulisan lambang peubah yang dianggap tetap. Asumsi dan batas: tafsiran berlaku pada keadaan lain yang dianggap tidak berubah, sesuai sifat parsial. Kesalahan umum: menafsirkan hasil tanpa menyebut peubah yang ditahan sehingga maknanya ambigu. Keterkaitan: menjadi dasar analisis kepekaan pada Bab 18.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Diri: Bergantung pada Peubah Mana</summary>
+
+**Brief:** Tujuan: pembaca dapat cepat mengenali peubah mana yang berpengaruh pada satu suku sebelum menghitung. Cakupan: latihan membaca ketergantungan suku, pengelompokan suku yang memuat tiap peubah, dan penandaan suku konstan terhadap salah satu peubah. Kedalaman: kebiasaan ini menurunkan kekeliruan pada fungsi dengan banyak suku campuran. Notasi: penandaan suku tetap dan penandaan suku yang berubah terhadap peubah tinjauan. Asumsi dan batas: pemeriksaan ini bersifat penyaring cepat, bukan pengganti perhitungan. Kesalahan umum: menurunkan suku yang seharusnya tetap sehingga muncul suku yang tidak seharusnya. Keterkaitan: menutup bab dan menyiapkan teknik Bab 7 subbab A.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Turunan Parsial: Teknik</strong></summary>
+
+**Fokus:** Menguasai teknik menghitung turunan parsial, termasuk aturan rantai dan turunan orde tinggi.
+
+**Capaian:** Pembaca mampu menghitung turunan parsial orde pertama dan tinggi dengan teknik yang efisien, serta menuliskan turunan campuran secara benar.
+
+**Batas:** Dibatasi pada fungsi dengan bentuk aljabar dan elementer; aturan rantai untuk komposisi banyak tingkat dipindahkan ke Bab 9.
+
+<details>
+<summary>A. Teknik Dasar dan Perlakuan Peubah Tetap</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan parsial dengan memperlakukan peubah lain sebagai konstanta secara konsisten. Cakupan: aturan pangkat, perkalian, pembagian, dan rantai untuk satu peubah, lalu penerapannya pada fungsi dua peubah. Kedalaman: dituntut penulisan peubah yang ditahan pada setiap langkah agar jejak pekerjaan jelas. Notasi: penulisan faktor konstanta yang ditarik keluar dan penulisan turunan suku per suku. Asumsi dan batas: teknik ini berlaku pada fungsi yang tersusun dari operasi aljabar dan fungsi elementer. Kesalahan umum: menganggap faktor yang memuat peubah lain sebagai konstanta yang keliru pada aturan perkalian. Keterkaitan: memperluas seluruh teknik Buku 4 pada kasus dua peubah.
+
+</details>
+
+<details>
+<summary>B. Turunan Parsial Fungsi Komposit Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan parsial fungsi yang tersusun seperti pangkat fungsi, hasil kali fungsi, dan fungsi implisit ringan. Cakupan: komposisi dengan fungsi satu peubah, komposisi dengan fungsi dua peubah, dan penggunaan aturan rantai satu tingkat. Kedalaman: dituntut penulisan susunan fungsi sebelum menurunkannya untuk menghindari kekeliruan urutan. Notasi: penulisan fungsi dalam sebagai pengganti sementara dan penulisan turunan luarnya. Asumsi dan batas: rantai bertingkat dengan peubah perantara dibahas tersendiri pada Bab 9. Kesalahan umum: menurunkan fungsi luar terhadap peubah asal tanpa memperhitungkan turunan fungsi dalam. Keterkaitan: menjadi jembatan ke Bab 9 dan Bab 12.
+
+</details>
+
+<details>
+<summary>C. Turunan Parsial Orde Tinggi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan parsial kedua dan ketiga beserta penulisannya yang tepat. Cakupan: turunan kedua terhadap peubah sama, turunan campuran, dan penulisan notasi dengan urutan penurunan yang jelas. Kedalaman: dituntut penulisan empat turunan kedua lengkap untuk satu fungsi contoh sebelum melanjutkan. Notasi: penulisan indeks ganda dan penulisan urutan penurunan dari kiri ke kanan. Asumsi dan batas: keberadaan turunan orde tinggi mengandaikan turunan tingkat sebelumnya ada dan kontinu pada daerah tinjauan. Kesalahan umum: menukar urutan penurunan sehingga notasinya tidak sesuai pekerjaan. Keterkaitan: menyiapkan Bab 13 dan Bab 14.
+
+</details>
+
+<details>
+<summary>D. Turunan Parsial Campuran dan Teorema Kesamaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai teorema kesamaan turunan campuran dan mengenali syarat berlakunya. Cakupan: pernyataan teorema, contoh yang memenuhi syarat, contoh fungsi yang menunjukkan urutan penting ketika syaratnya gugur, dan pemeriksaan melalui perhitungan langsung. Kedalaman: dituntut memeriksa syarat kontinuitas turunan sebelum menyimpulkan kesamaan urutan. Notasi: penulisan dua urutan penurunan pada satu fungsi beserta hasil masing-masing. Asumsi dan batas: kesamaan urutan dijamin bila turunan campuran kontinu pada sekitar titik tinjauan. Kesalahan umum: menyimpulkan kesamaan urutan pada semua fungsi tanpa memeriksa syaratnya. Keterkaitan: menyiapkan Hessian Bab 15 dan menjadi jebakan yang direkam Bab 20.
+
+</details>
+
+<details>
+<summary>E. Latihan Campuran dan Pola Hemat Perhitungan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih cara hitung paling hemat pada fungsi berstruktur rumit. Cakupan: pemilihan urutan penurunan yang lebih sederhana, pemakaian substitusi bentuk agar turunan lebih rapi, dan pemeriksaan hasil melalui titik uji. Kedalaman: ditampilkan dua cara hitung atas fungsi yang sama dengan perbandingan panjang pekerjaannya. Notasi: penulisan bentuk hasil sebelum dan sesudah penyederhanaan. Asumsi dan batas: cara hemat hanya menghemat pekerjaan, tidak mengubah nilai hasil. Kesalahan umum: menyederhanakan lebih dahulu secara keliru hingga mengubah fungsi asalnya. Keterkaitan: menutup bab dan menyiapkan ketelitian pada Bab 13.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Bidang Singgung & Diferensial Total</strong></summary>
+
+**Fokus:** Menyusun bidang singgung dan memakai diferensial total untuk menaksir perubahan fungsi.
+
+**Capaian:** Pembaca mampu menuliskan bidang singgung, menghitung diferensial total, menaksir perubahan dan galat, serta memeriksa syarat diferensiabilitas.
+
+**Batas:** Dibatasi pada hampiran linear orde pertama; perluasan kuadratik dan analisis galat lanjut dirujuk ke Bab 13 dan Bab 18.
+
+<details>
+<summary>A. Hampiran Linear dan Bidang Singgung</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun persamaan bidang singgung pada permukaan di satu titik. Cakupan: penurunan bentuk bidang singgung dari turunan parsial di titik, contoh permukaan mulus, dan pemeriksaan titik singgungnya. Kedalaman: dituntut penulisan bidang singgung lengkap, bukan hanya potongan arah sumbunya. Notasi: penulisan persamaan bidang, penulisan kemiringan pada kedua arah, dan penulisan kenaikan peubah. Asumsi dan batas: bidang singgung hanya bermakna bila turunan parsial di titik itu ada dan permukaannya mulus di sana. Kesalahan umum: menyusun bidang singgung di titik yang permukaannya patah atau tidak memiliki turunan. Keterkaitan: memakai Bab 6 dan menjadi dasar penaksiran subbab B.
+
+</details>
+
+<details>
+<summary>B. Diferensial Total dz</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung diferensial total dan menjelaskan hubungannya dengan bidang singgung. Cakupan: bentuk diferensial total dua dan tiga peubah, penafsirannya sebagai perubahan linear, dan contoh perhitungan pada nilai-nilai kecil. Kedalaman: dituntut pemisahan antara kenaikan sesungguhnya dan kenaikan pendekatannya. Notasi: penulisan lambang diferensial, penulisan kenaikan, serta pembeda antara keduanya. Asumsi dan batas: diferensial total mendekati perubahan sesungguhnya hanya untuk kenaikan kecil. Kesalahan umum: memakai diferensial total untuk kenaikan besar tanpa memeriksa galatnya. Keterkaitan: menyambung hampiran linear Buku 4 dan menyiapkan subbab C.
+
+</details>
+
+<details>
+<summary>C. Penaksiran Perubahan Fungsi dan Galat Propagasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir perubahan fungsi dan galat yang menjalar dari pengukuran masukannya. Cakupan: penaksiran perubahan melalui diferensial, aturan galat propagasi dari galat absolut tiap masukan, dan contoh perhitungan rentang nilai. Kedalaman: dituntut penulisan rentang hasil akhir, bukan sekadar nilai tunggal. Notasi: penulisan galat masukan, penulisan jumlahan kontribusi galat, dan penulisan rentang keluaran. Asumsi dan batas: cara ini mengandaikan galat masukan kecil sehingga hampiran linear sah dipakai. Kesalahan umum: mengabaikan kontribusi salah satu masukan sehingga rentangnya terlalu sempit. Keterkaitan: menyambung pengelolaan satuan dan galat Buku 1 Bab 10 dan dipakai pada Bab 18.
+
+</details>
+
+<details>
+<summary>D. Diferensiabilitas: Syarat Cukup dan Peringatan</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan keberadaan turunan parsial dari diferensiabilitas fungsi dua peubah. Cakupan: pernyataan syarat cukup melalui kekontinuan turunan parsial, contoh fungsi yang turunan parsialnya ada tetapi tidak diferensiabel, dan pemeriksaan ringkas. Kedalaman: ditegaskan bahwa turunan parsial hanya mengukur dua arah sumbu sehingga keberadaannya tidak menjamin hampiran linear yang baik. Notasi: penulisan syarat cukup dan penulisan bentuk galat hampiran linear. Asumsi dan batas: pembahasan bersifat pengenalan; pemeriksaan formal disajikan sebagai catatan. Kesalahan umum: menyimpulkan diferensiabilitas hanya dari adanya kedua turunan parsial. Keterkaitan: menyiapkan pemeriksaan lanjutan pada Bab 14 dan Bab 20.
+
+</details>
+
+<details>
+<summary>E. Penerapan: Penaksiran dalam Pengukuran dan Produksi</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai hampiran linear pada situasi pengukuran dan produksi nyata. Cakupan: penaksiran volume dari ukuran yang bergalat, penaksiran biaya dari perubahan dua faktor kecil, dan penyusunan interval hasil. Kedalaman: dituntut penyebutan asumsi kecilnya galat atau perubahan pada setiap penerapan. Notasi: penulisan satuan tiap besaran dan penulisan hasil beserta rentangnya. Asumsi dan batas: hasil bersifat taksiran lokal; perubahan besar memerlukan perhitungan langsung. Kesalahan umum: melaporkan hasil tanpa rentang padahal galat masukannya diketahui. Keterkaitan: menutup bab dan menyambung ke penerapan Bab 18 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Chain Rule Multivariabel: Peta</strong></summary>
+
+**Fokus:** Menyusun aturan rantai multivariabel melalui peta ketergantungan dan menerapkannya pada berbagai susunan fungsi.
+
+**Capaian:** Pembaca mampu menggambar peta ketergantungan, menuliskan aturan rantai yang sesuai, dan menghitung turunan total maupun parsial dari fungsi tersusun.
+
+**Batas:** Dibatasi pada susunan fungsi yang ketergantungannya dapat digambar sebagai pohon; susunan implisit dibahas pada Bab 10.
+
+<details>
+<summary>A. Peta Ketergantungan dan Pembacaan Diagram Pohon</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar peta ketergantungan dan membacanya sebagai sumber rumus aturan rantai. Cakupan: aturan penggambaran simpul dan cabang, penandaan jalur dari keluaran ke masukan, dan penerjemahan jalur menjadi suku-suku turunan. Kedalaman: dituntut menggambar peta lebih dahulu untuk setiap soal tersusun sebelum menulis rumus. Notasi: penulisan simpul, penulisan cabang, dan penulisan suku hasil bacaan tiap jalur. Asumsi dan batas: peta hanya berlaku untuk ketergantungan yang telah dinyatakan; ketergantungan tersembunyi di luar itu. Kesalahan umum: melewatkan satu jalur sehingga suku turunan yang seharusnya muncul hilang. Keterkaitan: menjadi kerangka seluruh bab dan menyambung aturan rantai Buku 4.
+
+</details>
+
+<details>
+<summary>B. Kasus Satu Parameter: Turunan Total terhadap t</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan fungsi f(x(t), y(t)) terhadap t melalui aturan rantai. Cakupan: penurunan rumus melalui peta dua jalur, contoh lintasan sederhana, dan pemeriksaan hasil melalui substitusi langsung. Kedalaman: ditampilkan perbandingan hasil aturan rantai dengan cara substitusi untuk meyakinkan kesetaraannya. Notasi: penulisan turunan total terhadap t dan penulisan suku-suku aturan rantai. Asumsi dan batas: cara ini berlaku bila lintasan dan fungsi dapat diturunkan sepanjang selang tinjauan. Kesalahan umum: memakai turunan parsial terhadap x saja lalu melupakan suku y. Keterkaitan: menyambung laju terkait Buku 4 Bab 10 dan menyiapkan subbab C.
+
+</details>
+
+<details>
+<summary>C. Kasus Dua Parameter: Fungsi dari s dan t</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan parsial fungsi tersusun yang perantaranya bergantung pada dua parameter. Cakupan: penurunan rumus dua suku untuk tiap parameter, contoh susunan dua perantara, dan pemeriksaan melalui peta ketergantungan. Kedalaman: dituntut penulisan dua rumus terpisah bagi kedua parameter agar tidak tertukar. Notasi: penulisan turunan parsial terhadap s dan terhadap t beserta suku-suku jalurnya. Asumsi dan batas: jumlah suku mengikuti jumlah jalur pada peta, bukan jumlah perantara saja. Kesalahan umum: menyalin rumus parameter pertama untuk parameter kedua tanpa menyesuaikan cabangnya. Keterkaitan: memperluas subbab B dan menyiapkan Bab 12.
+
+</details>
+
+<details>
+<summary>D. Susunan Bertingkat dan Peubah Perantara Banyak</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani susunan berlapis dengan lebih dari satu tingkat perantara. Cakupan: contoh tiga tingkat ketergantungan, penyusunan suku secara sistematis melalui peta, dan penyederhanaan hasil tanpa menghilangkan suku jalur. Kedalaman: dituntut penulisan suku lengkap sebelum disederhanakan agar tidak ada jalur yang hilang. Notasi: penulisan tingkat demi tingkat yang menunjukkan arah penurunan. Asumsi dan batas: kerumitan bertambah cepat dengan jumlah tingkat sehingga peta wajib dipakai. Kesalahan umum: menggabungkan suku dari jalur berbeda sehingga hasilnya tidak lagi sah. Keterkaitan: menjadi latihan puncak bab dan bekal Bab 13.
+
+</details>
+
+<details>
+<summary>E. Verifikasi dan Jebakan pada Aturan Rantai</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil aturan rantai dan mengenali jebakan yang sering muncul. Cakupan: pemeriksaan dimensi suku, pemeriksaan jumlah suku terhadap jumlah jalur, dan pemeriksaan nilai di satu titik melalui arah tertentu. Kedalaman: ditampilkan satu hasil keliru yang tertangkap melalui pemeriksaan jumlah suku. Notasi: penulisan daftar periksa beserta penulisan hasil tiap pemeriksaan. Asumsi dan batas: pemeriksaan cepat tidak menggantikan penurunan rumus melalui peta. Kesalahan umum: membuang suku yang tampak kecil secara intuitif tanpa dasar. Keterkaitan: menutup bab dan menyambung ke Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Fungsi Implisit Multivariabel</strong></summary>
+
+**Fokus:** Menghitung turunan fungsi implisit dan mengaitkannya dengan kurva serta permukaan ketinggian.
+
+**Capaian:** Pembaca mampu menurunkan fungsi implisit satu dan dua peubah, menuliskan syarat keberadaannya, dan menerapkannya pada ketinggian.
+
+**Batas:** Dibatasi pada kasus dengan satu persamaan kendala dan turunan orde pertama serta kedua; sistem implisit penuh berada pada catatan penutup.
+
+<details>
+<summary>A. Fungsi Implisit Satu Peubah: Rekap dan Perluasan</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan turunan fungsi implisit satu peubah F(x,y) = 0 beserta syaratnya. Cakupan: penurunan rumus melalui aturan rantai, contoh kurva sederhana, dan pemeriksaan nilai turunan di satu titik. Kedalaman: dituntut penulisan syarat turunan parsial penyebut tidak nol sebelum rumus dipakai. Notasi: penulisan turunan implisit dan penulisan turunan parsial penyusunnya. Asumsi dan batas: keberadaan fungsi implisit dijamin pada sekitar titik yang memenuhi syarat tersebut. Kesalahan umum: memakai rumus pada titik yang membuat penyebutnya nol sehingga hasilnya tak bermakna. Keterkaitan: menyambung aturan rantai Bab 9 dan menopang kurva ketinggian Bab 11.
+
+</details>
+
+<details>
+<summary>B. Permukaan Implisit: Turunan Parsial z terhadap x dan y</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan turunan parsial fungsi dua peubah yang didefinisikan secara implisit melalui F(x, y, z) = 0. Cakupan: penurunan dua rumus turunan parsial, contoh permukaan ketinggian, dan pemeriksaan hasil melalui satu arah sumbu. Kedalaman: dituntut pemeriksaan tanda hasil agar sesuai perilaku lokal permukaan. Notasi: penulisan rumus turunan parsial implisit dan penulisan nilai di titik tinjauan. Asumsi dan batas: syarat utama adalah turunan parsial terhadap peubah terikat tidak lenyap di titik tinjauan. Kesalahan umum: menukar peran peubah bebas dan peubah terikat sehingga hasilnya terbalik. Keterkaitan: menjadi jembatan ke Bab 11 subbab D dan Bab 13.
+
+</details>
+
+<details>
+<summary>C. Turunan Tingkat Tinggi dari Fungsi Implisit</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan kedua fungsi implisit melalui penurunan ulang. Cakupan: penurunan turunan pertama yang memuat z, substitusi hasil turunan pertama, dan penyederhanaan hasil akhir. Kedalaman: dituntut penulisan langkah substitusi secara eksplisit agar hasilnya dapat diperiksa. Notasi: penulisan turunan kedua implisit dan penulisan nilai z yang disubstitusikan. Asumsi dan batas: penurunan tingkat tinggi menuntut keberadaan turunan parsial berorde sesuai. Kesalahan umum: melupakan suku turunan z saat menurunkan ulang sehingga hasilnya kurang lengkap. Keterkaitan: menyiapkan pemeriksaan kecekungan pada Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>D. Syarat Keberadaan dan Jebakan Titik Kritis</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan syarat keberadaan fungsi implisit dan mengenali titik di mana syaratnya gugur. Cakupan: pernyataan syarat melalui turunan parsial penyebut, contoh titik yang membuat syarat gugur, dan pemeriksaan peta lokal di sekitarnya. Kedalaman: ditunjukkan bahwa pada titik tersebut kurva dapat bercabang atau tidak dapat dituliskan sebagai fungsi. Notasi: penulisan syarat dan penulisan hasil pemeriksaan di titik kritis. Asumsi dan batas: pembahasan bersifat pengantar tanpa pembuktian penuh teorema fungsi implisit. Kesalahan umum: menyimpulkan kurva tidak ada hanya karena syarat gugur di satu titik. Keterkaitan: merekam jebakan untuk Bab 20 subbab C.
+
+</details>
+
+<details>
+<summary>E. Penerapan: Kurva dan Permukaan Ketinggian sebagai Fungsi Implisit</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai penurunan implisit untuk mengukur kemiringan kurva ketinggian dan kecuraman permukaan. Cakupan: kemiringan kurva ketinggian di satu titik, arah kecuraman permukaan melalui turunan implisit, dan contoh ekonomi berbentuk kurva indiferen sederhana. Kedalaman: dituntut penulisan tafsiran kemiringan beserta satuan pada tiap penerapan. Notasi: penulisan kemiringan kurva ketinggian dan penulisan hasil dalam bentuk hasil bagi turunan parsial. Asumsi dan batas: tafsiran berlaku di titik yang memenuhi syarat keberadaan fungsi implisit. Kesalahan umum: melaporkan kemiringan tanpa memeriksa titik apakah memenuhi syarat. Keterkaitan: menyambung peta kontur Bab 2 dan menyiapkan gradien Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Gradien</strong></summary>
+
+**Fokus:** Menyusun gradien sebagai vektor turunan parsial dan menafsirkannya secara geometris.
+
+**Capaian:** Pembaca mampu menghitung gradien, menafsirkan arah dan besarnya, serta mengaitkannya dengan kurva ketinggian dan diferensial total.
+
+**Batas:** Dibatasi pada gradien fungsi dua dan tiga peubah; penggunaannya untuk turunan berarah dibahas di Bab 12 dan optimasi di Bab 14.
+
+<details>
+<summary>A. Definisi Gradien dan Notasi Vektornya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun gradien fungsi dua dan tiga peubah beserta notasinya. Cakupan: definisi sebagai kumpulan turunan parsial, penulisan vektor gradien, dan contoh perhitungan pada polinom serta fungsi elementer. Kedalaman: dituntut penulisan gradien sebagai vektor, bukan sekadar daftar hasil. Notasi: penulisan lambang gradien, penulisan komponen, dan penulisan nilai gradien di satu titik. Asumsi dan batas: gradien hanya bermakna bila semua turunan parsial yang terlibat ada di titik tinjauan. Kesalahan umum: menuliskan gradien sebagai bilangan tunggal sehingga kehilangan informasi arah. Keterkaitan: menjadi dasar subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Gradien sebagai Penunjuk Arah Kenaikan Tercepat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan dan memeriksa bahwa gradien menunjuk arah kenaikan tercepat fungsi di suatu titik. Cakupan: penalaran melalui hampiran linear, contoh pemeriksaan dengan beberapa arah pembanding, dan penafsiran besar gradien sebagai laju maksimum. Kedalaman: dituntut pembandingan nilai perubahan pada beberapa arah agar kesimpulannya tidak sekadar hafalan. Notasi: penulisan arah melalui vektor satuan dan penulisan perubahan fungsi sebagai hasil kali titik. Asumsi dan batas: pernyataan ini berlaku pada titik tempat gradien tidak lenyap dan fungsi diferensiabel. Kesalahan umum: menganggap gradien selalu menunjuk menuju nilai maksimum global, bukan kenaikan tercepat lokal. Keterkaitan: menyiapkan Bab 12 subbab B.
+
+</details>
+
+<details>
+<summary>C. Sifat Tegak Lurus pada Kurva Ketinggian</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa gradien tegak lurus garis singgung kurva ketinggian. Cakupan: penalaran melalui turunan fungsi konstan sepanjang kurva, contoh kurva ketinggian sederhana, dan pemeriksaan sudut tegak lurus pada satu titik. Kedalaman: ditekankan bahwa sifat ini muncul dari laju perubahan nol sepanjang kurva ketinggian. Notasi: penulisan vektor singgung kurva dan penulisan hasil kali titik yang lenyap. Asumsi dan batas: sifat berlaku pada kurva ketinggian yang mulus di titik tinjauan. Kesalahan umum: menyimpulkan gradien tegak lurus kurva ketinggian meski kurvanya tidak mulus. Keterkaitan: menyambung peta kontur Bab 2 dan Bab 10 subbab E.
+
+</details>
+
+<details>
+<summary>D. Gradien, Diferensial Total, dan Perubahan Fungsi</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan perubahan fungsi melalui hasil kali titik gradien dengan vektor pergeseran. Cakupan: penulisan bentuk diferensial total sebagai hasil kali titik, contoh perhitungan perubahan untuk pergeseran kecil, dan pemeriksaan batas untuk satu arah sumbu. Kedalaman: dituntut penyebutan bahwa hasilnya merupakan hampiran linear untuk pergeseran kecil. Notasi: penulisan gradien, penulisan vektor pergeseran, dan penulisan hasil kali titik keduanya. Asumsi dan batas: kesahihan sebagai hampiran mengandaikan pergeseran kecil dan fungsi diferensiabel. Kesalahan umum: memakai bentuk ini untuk pergeseran besar sehingga galatnya tidak terkendali. Keterkaitan: menyatukan materi Bab 8 dengan bab ini.
+
+</details>
+
+<details>
+<summary>E. Latihan Menghitung dan Memeriksa Gradien</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung gradien secara terampil dan memeriksa hasilnya dengan cara mandiri. Cakupan: variasi fungsi aljabar dan elementer, pemeriksaan melalui perubahan satu arah sumbu, dan pemeriksaan kosistensi tanda di satu titik. Kedalaman: ditampilkan pemeriksaan lewat dua titik berbeda untuk menguji gradien yang diperoleh. Notasi: penulisan hasil gradien di tiap titik beserta penulisan hasil pemeriksaannya. Asumsi dan batas: pemeriksaan bersifat pendukung; perhitungan tetap menjadi dasar. Kesalahan umum: salah satunya komponen gradien terlewat ketika fungsinya panjang. Keterkaitan: menyiapkan Bab 12 dan Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Turunan Berarah</strong></summary>
+
+**Fokus:** Menghitung laju perubahan fungsi ke arah sembarang melalui gradien dan vektor satuan.
+
+**Capaian:** Pembaca mampu menghitung turunan berarah, menentukan arah tercepat naik serta turun, dan memakai hasilnya pada tafsiran terapan.
+
+**Batas:** Dibatasi pada fungsi dua dan tiga peubah dengan arah berbentuk vektor satuan; perluasan lanjut ke medan vektor berada di buku lanjut.
+
+<details>
+<summary>A. Definisi Turunan Berarah dan Syarat Vektor Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan turunan berarah dan menjelaskan mengapa arahnya harus berupa vektor satuan. Cakupan: definisi melalui limit hasil bagi searah, contoh arah sumbu sebagai kasus khusus, dan pemeriksaan panjang vektor arah. Kedalaman: dituntut penyetaraan panjang vektor menjadi satu sebelum rumus dipakai. Notasi: penulisan vektor arah satuan dan penulisan laju perubahan searah vektor tersebut. Asumsi dan batas: kajian terbatas pada arah yang tetap di sekitar titik tinjauan. Kesalahan umum: memakai vektor arah yang belum disatukan sehingga hasilnya berskala keliru. Keterkaitan: memperluas turunan parsial Bab 6 pada arah sembarang.
+
+</details>
+
+<details>
+<summary>B. Rumus Praktis melalui Hasil Kali Titik Gradien</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung turunan berarah sebagai hasil kali titik gradien dengan vektor arah satuan. Cakupan: penurunan rumus melalui aturan rantai lintasan searah, contoh perhitungan, dan pemeriksaan hasil pada arah sumbu. Kedalaman: dituntut pemeriksaan hasil pada arah x dan arah y agar cocok dengan turunan parsialnya. Notasi: penulisan hasil kali titik gradien dan vektor arah beserta penulisan nilainya. Asumsi dan batas: rumus berlaku bila fungsi diferensiabel di titik tinjauan. Kesalahan umum: memakai rumus tanpa memeriksa diferensiabilitas sehingga hasilnya tidak sah pada titik bermasalah. Keterkaitan: memakai gradien Bab 11 dan menopang subbab C sampai E.
+
+</details>
+
+<details>
+<summary>C. Arah Tercepat Naik, Tercepat Turun, dan Arah Datar</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan arah kenaikan tercepat, penurunan tercepat, dan arah perubahan nol. Cakupan: penalaran melalui hasil kali titik, penulisan tiga arah beserta besar lajunya, dan contoh pada peta suhu sederhana. Kedalaman: dituntut pernyataan besar laju pada tiap arah, bukan hanya arahnya. Notasi: penulisan vektor arah hasil dan penulisan laju maksimum serta minimumnya. Asumsi dan batas: hasil ini berlaku di titik dengan gradien tidak lenyap; bila lenyap, semua arah memberi laju nol pada hampiran pertama. Kesalahan umum: menganggap arah datar selalu ada meskipun gradiennya tidak lenyap pada arah yang dicari. Keterkaitan: menyiapkan pembacaan medan pada Bab 18.
+
+</details>
+
+<details>
+<summary>D. Hubungan dengan Bidang Singgung dan Kurva Ketinggian</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan turunan berarah melalui kemiringan permukaan dan arah pada kurva ketinggian. Cakupan: penafsiran kemiringan searah lintasan, kaitan dengan vektor singgung kurva ketinggian, dan contoh pemeriksaan melalui potongan permukaan. Kedalaman: ditampilkan dua arah pada titik yang sama dengan kemiringan berbeda sebagai penegas konsep. Notasi: penulisan kemiringan searah dan penulisan sudut antara arah tinjauan dan gradien. Asumsi dan batas: tafsiran ini mengandaikan permukaan mulus pada titik tinjauan. Kesalahan umum: mencampur kemiringan bidang singgung dengan kemiringan searah tertentu. Keterkaitan: menyatukan Bab 8, Bab 11, dan bab ini.
+
+</details>
+
+<details>
+<summary>E. Penerapan: Memilih Arah pada Masalah Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai turunan berarah untuk memilih arah tindakan yang paling menguntungkan. Cakupan: contoh arah gerak pada medan suhu, arah perubahan campuran pada produksi, dan pemeriksaan kelayakan arah terhadap batas daerah. Kedalaman: dituntut penyebutan alasan pemilihan arah beserta laju perubahan yang diharapkan. Notasi: penulisan arah gerak, penulisan laju perubahan, dan penulisan satuan hasilnya. Asumsi dan batas: model mengandaikan medan perubahan tetap setempat sepanjang langkah kecil. Kesalahan umum: memilih arah berdasarkan tebakan tanpa menghitung gradiennya. Keterkaitan: menutup bab dan menyambung ke Bab 18 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Taylor 2 Peubah</strong></summary>
+
+**Fokus:** Menyusun polinom Taylor dua peubah dan menaksir galatnya untuk aproksimasi lokal.
+
+**Capaian:** Pembaca mampu membangun polinom Taylor orde satu dan dua, menyusun koefisiennya, dan menaksir ketelitiannya pada sekitar titik pusat.
+
+**Batas:** Dibatasi pada orde dua dengan bentuk sisa sebagai catatan; deret Taylor beberapa peubah diserahkan ke buku lanjut.
+
+<details>
+<summary>A. Polinom Taylor Orde Satu dan Dua</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun polinom Taylor orde satu dan dua di sekitar titik pusat. Cakupan: bentuk polinom orde satu dari gradien, bentuk orde dua dengan suku kuadratik, dan contoh pada fungsi sederhana. Kedalaman: dituntut penulisan polinom lengkap sebelum nilai sasaran disubstitusikan. Notasi: penulisan vektor pergeseran, penulisan suku kuadratik, dan penulisan taksiran nilai fungsi. Asumsi dan batas: polinom hanya bernilai baik dekat pusat dan memerlukan turunan parsial sampai orde dua. Kesalahan umum: melupakan suku campuran sehingga hampiran kuadratiknya tidak lengkap. Keterkaitan: memperluas deret Taylor satu peubah Buku 10 Bab 6 sampai Bab 8.
+
+</details>
+
+<details>
+<summary>B. Menghitung Koefisien dari Turunan Parsial</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung koefisien polinom Taylor melalui turunan parsial di pusat. Cakupan: penyusunan tabel nilai turunan pertama dan kedua di pusat, pengisian koefisien, dan pemeriksaan kecocokan di pusat. Kedalaman: dituntut penyusunan tabel agar hasilnya mudah diperiksa ulang. Notasi: penulisan turunan parsial orde dua beserta penulisan faktor setengah pada suku kuadratik. Asumsi dan batas: koefisien campuran dihitung sekali bila syarat kesamaan urutan terpenuhi seperti Bab 7 subbab D. Kesalahan umum: lupa menggandakan suku campuran pada bentuk kuadratik murni. Keterkaitan: menyambung Bab 7 dan menyiapkan Bab 15.
+
+</details>
+
+<details>
+<summary>C. Bentuk Sisa dan Taksiran Galat</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan bentuk sisa Taylor dua peubah dan menaksir batas galatnya. Cakupan: penulisan sisa melalui turunan orde ketiga di titik antara, penaksiran batas melalui maksimum turunan, dan contoh perhitungan sederhana. Kedalaman: dituntut pernyataan batas galat, bukan hanya potongan deretnya. Notasi: penulisan sisa sebagai suku tak diketahui dan penulisan batas nilai turunan di antara pusat dan sasaran. Asumsi dan batas: taksiran berlaku pada daerah yang memuat kedua titik beserta segmen penghubungnya. Kesalahan umum: melaporkan hasil hampiran tanpa pernyataan batas galat. Keterkaitan: menyambung disiplin galat Buku 10 Bab 8.
+
+</details>
+
+<details>
+<summary>D. Contoh Baku dan Operasi Susunan Fungsi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun hampiran Taylor untuk fungsi tersusun yang sering muncul. Cakupan: hampiran fungsi eksponen dan trigonometri dua peubah, fungsi hasil perkalian, dan contoh susunan sederhana. Kedalaman: ditampilkan cara menurunkan hampiran susunan dari hampiran satu peubah melalui substitusi terkendali. Notasi: penulisan bentuk polinom akhir beserta penulisan daerah keberlakuan praktisnya. Asumsi dan batas: substitusi hanya sah selama daerah nilainya berada dalam jangkauan hampiran satu peubah. Kesalahan umum: menyusun hampiran susunan tanpa memeriksa jangkauan nilai fungsi dalam. Keterkaitan: menyambung Tabel Maclaurin Buku 10 Bab 9.
+
+</details>
+
+<details>
+<summary>E. Aproksimasi Numerik dan Pemeriksaan Ketelitian</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai polinom Taylor dua peubah untuk taksiran numerik beserta pemeriksaan ketelitiannya. Cakupan: langkah perhitungan tertata, pembandingan orde satu dan orde dua, dan pelaporan jumlah angka yang layak. Kedalaman: dituntut satu contoh lengkap dari pemilihan pusat sampai pelaporan hasilnya. Notasi: penulisan pusat, penulisan pergeseran, dan penulisan taksiran beserta batas galatnya. Asumsi dan batas: taksiran hanya berlaku untuk sasaran di sekitar pusat pada daerah yang batas galatnya terhitung. Kesalahan umum: memilih pusat yang jauh lalu melaporkan hasil berorde rendah sebagai teliti. Keterkaitan: menutup bab dan menyambung ke Bab 18 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Ekstrem Lokal: Klasifikasi</strong></summary>
+
+**Fokus:** Menemukan titik kritis dan mengklasifikasikannya melalui uji orde kedua.
+
+**Capaian:** Pembaca mampu menentukan titik kritis, mengklasifikasikannya sebagai maksimum, minimum, atau pelana, serta menangani kasus batas daerah.
+
+**Batas:** Dibatasi pada klasifikasi lokal fungsi dua peubah; analisis Hessian yang lebih lengkap dibahas di Bab 15 dan kasus terikat di Bab 16.
+
+<details>
+<summary>A. Titik Kritis dan Syarat Orde Pertama</summary>
+
+**Brief:** Tujuan: pembaca dapat menemukan titik kritis melalui syarat gradien lenyap. Cakupan: penyelesaian sistem persamaan turunan parsial nol, contoh polinom dua peubah, dan pemeriksaan titik yang diperoleh. Kedalaman: dituntut penyelesaian sistem secara lengkap dan penyusunan daftar calon titik kritis. Notasi: penulisan syarat gradien lenyap dan penulisan daftar solusinya. Asumsi dan batas: syarat ini hanya berlaku untuk titik dalam daerah tempat fungsi diferensiabel. Kesalahan umum: melaporkan titik kritis tanpa memeriksa apakah titik itu berada di daerah definisinya. Keterkaitan: menjadi langkah pertama seluruh bab dan menyambung gradien Bab 11.
+
+</details>
+
+<details>
+<summary>B. Uji Orde Kedua dan Diskriminan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengklasifikasi titik kritis melalui uji turunan parsial orde dua. Cakupan: penyusunan besaran diskriminan, aturan keputusan tiga kasus, dan contoh lengkap satu fungsi dengan beberapa titik kritis. Kedalaman: dituntut penulisan nilai turunan orde dua di tiap titik sebelum menyimpulkan jenisnya. Notasi: penulisan diskriminan dan penulisan tanda turunan kedua yang menentukan jenis ekstrem. Asumsi dan batas: uji ini berlaku bila turunan orde dua kontinu pada sekitar titik kritis. Kesalahan umum: menyimpulkan jenis titik hanya dari tanda salah satu turunan kedua. Keterkaitan: menyiapkan Bab 15 dan Bab 20 subbab E.
+
+</details>
+
+<details>
+<summary>C. Kasus Diskriminan Nol dan Pemeriksaan Lanjutan</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani kasus ketika uji orde kedua tidak memberi keputusan. Cakupan: contoh diskriminan bernilai nol, pemeriksaan langsung di sekitar titik, dan strategi memakai potongan fungsi satu peubah. Kedalaman: dituntut pemeriksaan pada beberapa arah mendekati titik agar kesimpulan beralasan. Notasi: penulisan hasil pemeriksaan arah dan penulisan kesimpulan yang hati-hati pada kasus tak terjawab. Asumsi dan batas: bila pemeriksaan sederhana tidak cukup, hasil dilaporkan sebagai kasus yang memerlukan analisis lanjut. Kesalahan umum: memaksakan kesimpulan maksimum atau minimum pada kasus yang tidak terputuskan. Keterkaitan: menyambung Bab 14 subbab B dan merekam jebakan untuk Bab 20.
+
+</details>
+
+<details>
+<summary>D. Ekstrem pada Daerah Tertutup: Titik Dalam dan Batas</summary>
+
+**Brief:** Tujuan: pembaca dapat mencari nilai ekstrem fungsi pada daerah tertutup dengan memeriksa bagian dalam dan batasnya terpisah. Cakupan: pemeriksaan titik kritis di dalam, penyusunan fungsi pada batas daerah, dan pembandingan nilai akhir. Kedalaman: dituntut penulisan nilai fungsi di setiap calon titik agar pembandingan akhir jelas. Notasi: penulisan batas daerah sebagai kurva beserta penulisan nilai fungsi di titik batas. Asumsi dan batas: keberadaan nilai ekstrem dijamin oleh kekontinuan pada daerah tertutup terbatas seperti Bab 5 subbab D. Kesalahan umum: hanya memeriksa titik kritis di dalam lalu melupakan nilai pada batas. Keterkaitan: menyiapkan Bab 16 dan Bab 17.
+
+</details>
+
+<details>
+<summary>E. Contoh Terapan Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan pencarian ekstrem pada masalah sederhana yang bermakna. Cakupan: contoh memaksimumkan luas atau volume dengan dua peubah, meminimumkan biaya sederhana, dan pemeriksaan kewajaran hasil terhadap konteks. Kedalaman: dituntut penyebutan daerah yang sah bagi peubah agar hasilnya masuk akal. Notasi: penulisan fungsi tujuan, daerah sah, dan nilai optimum beserta titiknya. Asumsi dan batas: model terapan dibatasi pada bentuk kuadratik yang terjangkau perhitungan tangan. Kesalahan umum: menerima solusi di luar daerah sah karena tidak memeriksa batasnya. Keterkaitan: menutup bab dan menyambung ke penerapan Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Hessian & Analisis Lanjutan</strong></summary>
+
+**Fokus:** Menyusun matriks Hessian dan memakainya untuk menganalisis kecekungan serta jenis titik kritis.
+
+**Capaian:** Pembaca mampu menyusun Hessian, menentukan jenisnya melalui minor utama, dan memperluas analisis ke tiga peubah.
+
+**Batas:** Dibatasi pada kriteria definit untuk matriks kecil dengan perhitungan tangan; teori matriks lanjut dan optimasi numerik berada di buku lanjut.
+
+<details>
+<summary>A. Matriks Hessian dan Bentuk Kuadratik</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun matriks Hessian fungsi dua dan tiga peubah beserta bentuk kuadratiknya. Cakupan: penyusunan matriks turunan orde dua, penulisan bentuk kuadratik terkait, dan contoh perhitungannya. Kedalaman: dituntut penulisan matriks secara simetris sesuai teorema kesamaan turunan campuran. Notasi: penulisan matriks berukuran dua kali dua dan tiga kali tiga beserta penulisan bentuk kuadratiknya. Asumsi dan batas: bentuk Hessian mengandaikan turunan campuran kontinu seperti Bab 7 subbab D. Kesalahan umum: menulis matriks tidak simetris sehingga bentuk kuadratiknya salah. Keterkaitan: memperluas uji orde kedua Bab 14.
+
+</details>
+
+<details>
+<summary>B. Kriteria Definit melalui Minor Utama</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan jenis titik kritis melalui tanda minor utama Hessian. Cakupan: aturan untuk matriks dua kali dua dan tiga kali tiga, contoh klasifikasi tiga kasus, dan pemeriksaan hasil terhadap uji Bab 14. Kedalaman: dituntut penulisan seluruh minor utama sebelum menyimpulkan jenisnya. Notasi: penulisan minor utama berurutan dan penulisan kesimpulan jenis titik kritisnya. Asumsi dan batas: kriteria ini berlaku untuk matriks simetris dengan entri real. Kesalahan umum: mencampur urutan tanda minor sehingga jenis titiknya tertukar. Keterkaitan: menyempurnakan klasifikasi Bab 14 subbab B.
+
+</details>
+
+<details>
+<summary>C. Perluasan ke Fungsi Tiga Peubah</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan analisis Hessian pada fungsi tiga peubah sederhana. Cukup dijelaskan bahwa prinsipnya sama tetapi jumlah pemeriksaan bertambah. Cakupan: contoh fungsi tiga peubah, penyusunan Hessian tiga kali tiga, dan penentuan jenis titik melalui minor utama. Kedalaman: dituntut pemeriksaan bertahap agar kekeliruan tanda awal tidak menular pada kesimpulan. Notasi: penulisan matriks tiga kali tiga beserta penulisan minor berurutan. Asumsi dan batas: dibatasi pada contoh yang Hessiannya berstruktur sederhana agar perhitungan wajar dilakukan tangan. Kesalahan umum: menyimpulkan jenis titik sebelum seluruh minor diperiksa. Keterkaitan: menyiapkan optimasi tiga peubah pada Bab 16.
+
+</details>
+
+<details>
+<summary>D. Kecekungan dan Tafsiran Geometris</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan Hessian secara geometris melalui kecekungan permukaan. Cakupan: hubungan Hessian positif dengan ceruk ke atas, Hessian negatif dengan kubah, dan bentuk pelana pada kasus indefinit. Kedalaman: ditampilkan tiga potongan permukaan sederhana sebagai pendamping tafsiran. Notasi: penulisan arah kelengkungan pada potongan bidang dan penulisan kaitannya dengan tanda Hessian. Asumsi dan batas: tafsiran ini bersifat lokal di sekitar titik kritis. Kesalahan umum: menafsirkan kecekungan global dari tanda Hessian di satu titik. Keterkaitan: mendukung pemahaman optimasi pada Bab 16 dan Bab 18.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan dan Jebakan Analisis Hessian</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil analisis Hessian dan mengenali kesalahan yang sering terjadi. Cakupan: pemeriksaan kesimetrisan matriks, pemeriksaan kecocokan hasil dengan uji dua peubah, dan pemeriksaan hessian pada titik yang bukan titik kritis. Kedalaman: ditampilkan satu kesalahan umum berupa analisis di titik yang gradiennya tidak lenyap. Notasi: penulisan daftar periksa beserta penulisan hasilnya. Asumsi dan batas: Hessian tanpa syarat gradien lenyap tidak memberi kesimpulan jenis titik kritis. Kesalahan umum: menyimpulkan pelana atau ekstrem di titik yang semua turunan orde duanya kabur. Keterkaitan: menutup bab dan merekam jebakan untuk Bab 20 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Optimasi Terikat: Lagrange</strong></summary>
+
+**Fokus:** Menyelesaikan optimasi dengan kendala kesamaan melalui pengganda Lagrange.
+
+**Capaian:** Pembaca mampu menyusun sistem Lagrange, menyelesaikannya secara sistematis, dan menafsirkan pengganda beserta hasilnya.
+
+**Batas:** Dibatasi pada kendala berbentuk kesamaan yang mulus; kendala ketaksamaan dan kasus singular dibahas di Bab 17.
+
+<details>
+<summary>A. Masalah Terikat dan Gagasan Pengganda Lagrange</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan perbedaan optimasi bebas dan terikat serta gagasan pengganda Lagrange. Cakupan: contoh memaksimumkan luas dengan keliling tetap, penalaran melalui kurva ketinggian yang menyinggung kendala, dan penulisan fungsi Lagrange. Kedalaman: dituntut penjelasan mengapa gradien fungsi tujuan sejajar gradien kendala di titik optimum. Notasi: penulisan fungsi Lagrange, penulisan pengganda, dan penulisan syarat gradiennya. Asumsi dan batas: kendala dianggap mulus dan fungsi tujuannya diferensiabel di sekitar titik optimum. Kesalahan umum: menyelesaikan masalah terikat dengan mengabaikan kendalanya sehingga hasilnya keliru. Keterkaitan: menyambung Bab 11 dan Bab 14.
+
+</details>
+
+<details>
+<summary>B. Menyelesaikan Sistem Lagrange secara Sistematis</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem persamaan Lagrange dengan urutan langkah yang tertata. Cakupan: penyusunan tiga persamaan untuk satu kendala, eliminasi pengganda, dan penyelesaian titik kandidat. Kedalaman: dituntut penyelesaian kasus pengganda lenyap dan kasus pembagi yang menghilang secara terpisah. Notasi: penulisan sistem persamaan berurutan dan penulisan hasil tiap tahap eliminasi. Asumsi dan batas: pembagian dengan peubah hanya sah bila nilainya terbukti tidak nol; kasus nol diperiksa sendiri. Kesalahan umum: membagi dengan peubah tanpa memeriksa kasus nol sehingga kandidat hilang. Keterkaitan: menjadi inti latihan bab ini dan menyiapkan subbab C sampai E.
+
+</details>
+
+<details>
+<summary>C. Tafsiran Pengganda: Laju Perubahan Nilai Optimum</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan pengganda Lagrange sebagai kepekaan nilai optimum terhadap perubahan kendala. Cakupan: contoh tafsiran biaya pada kendala anggaran, penaksiran perubahan nilai optimum untuk pergeseran kecil kendala, dan pemeriksaan tanda. Kedalaman: dituntut penulisan tafsiran beserta satuan yang sesuai pada konteksnya. Notasi: penulisan nilai pengganda di titik optimum dan penulisan perubahan kendala yang dimaksud. Asumsi dan batas: tafsiran ini berlaku setempat dan pada kendala yang lancar; perubahan besar memerlukan perhitungan ulang. Kesalahan umum: menyimpulkan nilai pengganda sebagai nilai optimum itu sendiri. Keterkaitan: menghubungkan bab ini dengan penerapan ekonomi Bab 18.
+
+</details>
+
+<details>
+<summary>D. Dua Kendala dan Perluasan Jumlah Pengganda</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani masalah dengan dua kendala melalui dua pengganda. Cakupan: penyusunan fungsi Lagrange dengan dua pengganda, contoh sederhana, dan penyelesaian sistemnya secara bertahap. Kedalaman: dituntut penulisan satu pengganda untuk tiap kendala agar persamaannya tidak tercampur. Notasi: penulisan fungsi Lagrange berpasangan dan penulisan sistem persamaannya. Asumsi dan batas: kedua kendala harus saling bebas di sekitar titik optimum. Kesalahan umum: memakai satu pengganda untuk dua kendala sehingga persamaannya kurang lengkap. Keterkaitan: memperluas subbab B dan menyiapkan Bab 17.
+
+</details>
+
+<details>
+<summary>E. Contoh Baku dan Pemeriksaan Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan contoh baku optimasi terikat dan memeriksa hasilnya secara mandiri. Cakupan: contoh jarak terdekat ke kurva, contoh volume maksimum dengan luas tetap, dan pemeriksaan melalui substitusi kendala. Kedalaman: dituntut pemeriksaan hasil dengan menyubstitusikan titik optimum ke kendala dan fungsi tujuan. Notasi: penulisan titik optimum, penulisan nilai fungsi, dan penulisan hasil pemeriksaannya. Asumsi dan batas: pemeriksaan menjamin kelayakan, sedangkan sifat ekstrem dipastikan melalui konteks atau uji tambahan. Kesalahan umum: menerima titik kandidat tanpa memeriksa kelayakannya pada kendala. Keterkaitan: menutup bab dan menyambung ke Bab 17.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Optimasi Terikat Lanjutan</strong></summary>
+
+**Fokus:** Menangani kasus ketika Lagrange sederhana tidak cukup dan memilih jadwal penyelesaian yang tepat.
+
+**Capaian:** Pembaca mampu mengenali kasus singular, memeriksa sifat ekstrem terikat, dan memilih antara substitusi, Lagrange, atau pendekatan campuran.
+
+**Batas:** Dibatasi pada pengenalan penanganan kasus sulit dan kendala ketaksamaan sederhana; teori optimasi lanjut berada di buku lanjut.
+
+<details>
+<summary>A. Kasus Singular: Ketika Gradien Kendala Lenyap</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali titik kendala yang membuat syarat Lagrange tidak berlaku. Cakupan: contoh kendala dengan titik singular, pemeriksaan kelayakan titik tersebut secara langsung, dan penyusunan kesimpulan yang benar. Kedalaman: dituntut pemeriksaan terpisah untuk titik singular agar kandidat tidak hilang. Notasi: penulisan titik singular kendala dan penulisan hasil pemeriksaan langsung fungsi tujuan di sana. Asumsi dan batas: metode Lagrange mengandaikan gradien kendala tidak lenyap; bila lenyap, cara lain diperlukan. Kesalahan umum: melaporkan solusi lengkap padahal ada titik singular yang belum diperiksa. Keterkaitan: melengkapi Bab 16 dan merekam jebakan untuk Bab 20.
+
+</details>
+
+<details>
+<summary>B. Memeriksa Sifat Ekstrem pada Kasus Terikat</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa apakah titik kandidat terikat benar-benar maksimum atau minimum. Cakupan: pemeriksaan melalui nilai fungsi di kandidat lain, pemeriksaan melalui potongan sepanjang kendala, dan pemeriksaan melalui bentuk kuadratik terbatas. Kedalaman: ditampilkan dua kandidat dengan sifat berbeda agar pemeriksaan terasa perlu. Notasi: penulisan nilai fungsi di tiap kandidat dan penulisan kesimpulan jenis ekstremnya. Asumsi dan batas: pengenalan ini bersifat operasional; pemeriksaan formal diserahkan ke buku lanjut. Kesalahan umum: menyimpulkan maksimum hanya karena titiknya satu-satunya kandidat. Keterkaitan: melanjutkan Bab 16 subbab E.
+
+</details>
+
+<details>
+<summary>C. Kendala Ketaksamaan: Pengantar Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani masalah dengan kendala berbentuk ketaksamaan melalui pembagian kasus. Cakupan: pembagian kasus kendala aktif dan tidak aktif, penyelesaian tiap kasus, dan pembandingan hasil. Kedalaman: dituntut pemeriksaan kedua kasus sebelum menyimpulkan, bukan memilih kasus yang tampak lebih mudah. Notasi: penulisan kasus kendala aktif dan penulisan hasil tiap kasus beserta kelayakannya. Asumsi dan batas: pembahasan bersifat pengantar tanpa syarat lengkap; tujuannya mengenalkan ide pembagian kasus. Kesalahan umum: menganggap kendala ketaksamaan selalu aktif sehingga solusinya keliru. Keterkaitan: menjadi jembatan ke optimasi lanjut pada buku berikutnya.
+
+</details>
+
+<details>
+<summary>D. Daerah Tertutup dengan Kendala Campuran</summary>
+
+**Brief:** Tujuan: pembaca dapat menggabungkan analisis titik dalam, kendala kesamaan, dan kendala ketaksamaan dalam satu masalah. Cakupan: langkah pembagian wilayah, pemeriksaan tiap bagian, dan pembandingan nilai akhir. Kedalaman: dituntut penulisan peta wilayah masalah sebelum memulai perhitungan. Notasi: penulisan wilayah masalah, penulisan kandidat tiap wilayah, dan penulisan nilai akhirnya. Asumsi dan batas: masalah dibatasi pada bentuk sederhana agar dapat diselesaikan secara manual. Kesalahan umum: melewatkan satu wilayah sehingga kandidat terbaik tidak ditemukan. Keterkaitan: menyatukan seluruh teknik optimasi bab ini.
+
+</details>
+
+<details>
+<summary>E. Jadwal Keputusan: Substitusi, Lagrange, atau Lainnya</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih cara penyelesaian yang paling hemat untuk tiap masalah optimasi. Cakupan: pertanyaan pemilah berupa kelayakan substitusi, sifat kendala, dan beban perhitungan; contoh penerapan aturan pemilihan. Kedalaman: ditampilkan satu masalah yang lebih hemat diselesaikan dengan substitusi daripada Lagrange. Notasi: penulisan keputusan cara penyelesaian beserta alasan pemilihannya. Asumsi dan batas: pilihan cara memengaruhi panjang pekerjaan, bukan kebenaran hasil. Kesalahan umum: selalu memilih Lagrange tanpa mempertimbangkan substitusi yang lebih sederhana. Keterkaitan: menutup bab dan menyambung ke strategi Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Aplikasi: Ekonomi & Sains</strong></summary>
+
+**Fokus:** Menerapkan turunan parsial, gradien, dan optimasi pada model ekonomi serta sains sederhana.
+
+**Capaian:** Pembaca mampu menafsirkan turunan parsial pada model terapan, menyelesaikan optimasi bercita rasa terapan, dan menyajikan hasil beserta batas keberlakuannya.
+
+**Batas:** Dibatasi pada model dua dan tiga peubah dengan bentuk sederhana; pemodelan lanjut dan estimasi statistik berada di buku lain.
+
+<details>
+<summary>A. Fungsi Produksi dan Utilitas: Turunan Parsial sebagai Kepekaan</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan turunan parsial sebagai ukuran kepekaan pada fungsi produksi dan utilitas. Cakupan: contoh fungsi produksi dua faktor, penafsiran turunan parsial sebagai tambahan hasil marginal, dan pemeriksaan satuan tiap turunan. Kedalaman: dituntut penyebutan faktor yang ditahan tetap pada setiap penafsiran. Notasi: penulisan fungsi, penulisan turunan parsial, dan penulisan satuan hasil marginalnya. Asumsi dan batas: tafsiran berlaku pada keadaan faktor lain tetap, sesuai sifat parsial. Kesalahan umum: mengabaikan satuan sehingga besaran marginalnya ditafsirkan keliru. Keterkaitan: menyambung Bab 6 subbab D dan kurva ketinggian Bab 10.
+
+</details>
+
+<details>
+<summary>B. Optimasi Keuntungan Multivariabel</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan model keuntungan sederhana dengan dua peubah keputusan. Cakupan: penyusunan fungsi keuntungan, pencarian titik kritis, klasifikasi dengan uji orde kedua, dan pemeriksaan kelayakan hasil. Kedalaman: dituntut pemeriksaan bahwa titik optimum berada dalam daerah sah keputusan. Notasi: penulisan fungsi keuntungan, penulisan syarat orde pertama, dan penulisan hasil optimum beserta nilainya. Asumsi dan batas: bentuk fungsi dibuat kuadratik sederhana agar dapat diselesaikan secara manual. Kesalahan umum: menerima titik optimum di luar daerah sah tanpa memeriksa batasnya. Keterkaitan: memakai Bab 14 dan menutup dengan penyajian hasil.
+
+</details>
+
+<details>
+<summary>C. Propagasi Galat pada Pengukuran dan Perhitungan</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir galat hasil hitung yang berasal dari galat beberapa pengukuran. Cakupan: penaksiran melalui diferensial total, penjumlahan kontribusi galat tiap masukan, dan penyajian rentang hasil. Kedalaman: dituntut penyelesaian satu contoh lengkap dari pengukuran sampai rentang keluaran. Notasi: penulisan galat tiap masukan, penulisan kontribusi, dan penulisan rentang hasil akhir. Asumsi dan batas: cara ini mengandaikan galat kecil sehingga hampiran linear memadai. Kesalahan umum: menjumlahkan galat tanpa memperhatikan pengaruh relatif tiap masukan. Keterkaitan: menyambung Bab 8 subbab C dengan pelaporan Bab 19.
+
+</details>
+
+<details>
+<summary>D. Model Fisika Sederhana: Suhu, Tekanan, dan Gaya</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan gradien dan turunan berarah pada medan besaran fisika sederhana. Cakupan: penafsiran gradien suhu, arah perubahan tekanan, dan pemilihan arah gerak pada medan gaya potensial sederhana. Kedalaman: dituntut penulisan arah beserta besaran laju pada setiap contoh. Notasi: penulisan medan skalar, penulisan gradien, dan penulisan satuan tiap besaran. Asumsi dan batas: medan yang dipakai berbentuk sederhana agar dapat dihitung manual. Kesalahan umum: menafsirkan arah gradien sebagai arah gerak benda pada semua konteks. Keterkaitan: menyambung Bab 11 dan Bab 12 dengan penerapan nyata.
+
+</details>
+
+<details>
+<summary>E. Studi Singkat: Laporan Solusi Terapan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun laporan singkat atas solusi masalah terapan secara utuh. Cakupan: pemodelan, pemilihan alat, perhitungan, pemeriksaan kewajaran, dan penyajian hasil beserta keterbatasan model. Kedalaman: ditampilkan satu laporan contoh yang dapat dijadikan pola penulisan. Notasi: penulisan asumsi model, penulisan hasil, dan penulisan keterbatasan secara berurutan. Asumsi dan batas: laporan menuntut kejujuran menyebut asumsi; tanpa itu kesimpulan model tidak dapat dinilai. Kesalahan umum: menyajikan angka hasil tanpa menyebut asumsi dan batas modelnya. Keterkaitan: menutup bab dan menjadi bekal Bab 19 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Strategi & Pohon Keputusan</strong></summary>
+
+**Fokus:** Menyusun alur keputusan memilih alat multipeubah dan memverifikasi hasil secara sistematis.
+
+**Capaian:** Pembaca mampu memilih langkah secara beralasan pada soal limit, turunan, hampiran, dan optimasi, serta memeriksa hasilnya.
+
+**Batas:** Dibatasi pada alat yang tersedia dalam buku ini; padanan alat untuk integral lipat dan kalkulus vektor berada di buku berikutnya.
+
+<details>
+<summary>A. Pohon Keputusan Membedakan Limit, Turunan, Hampiran, dan Optimasi</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali jenis soal lebih dahulu sebelum memilih alat penyelesaian. Cakupan: pertanyaan pemilah pada tiap jenis soal beserta contohnya dan alat yang direkomendasikan. Kedalaman: ditunjukkan akibat kekeliruan mengenali jenis soal terhadap panjang dan kebenaran pekerjaan. Notasi: penulisan pertanyaan pemilah dan penulisan alat yang sesuai. Asumsi dan batas: pohon ini mengandaikan materi Buku 1 sampai Buku 10 sudah dikuasai. Kesalahan umum: memulai dengan rumus favorit tanpa membaca tuntutan soalnya. Keterkaitan: membuka bab dan menjadi kerangka subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Alur Menyusun Bidang Singgung dan Hampiran Taylor</summary>
+
+**Brief:** Tujuan: pembaca dapat mengikuti alur baku menyusun hampiran linear atau kuadratik dua peubah. Cakupan: pemeriksaan diferensiabilitas, penyusunan turunan di pusat, perakitan hampiran, dan pemeriksaan nilai di pusat. Kedalaman: dituntut penyelesaian satu contoh lengkap tanpa melompat langkah. Notasi: penulisan pusat, penulisan pergeseran, dan penulisan hampiran akhir beserta batas galatnya. Asumsi dan batas: alur berlaku bila turunan yang diperlukan ada dan kontinu di sekitar pusat. Kesalahan umum: menyusun hampiran tanpa memeriksa syaratnya sehingga hasilnya tidak sah. Keterkaitan: merangkum Bab 8 dan Bab 13.
+
+</details>
+
+<details>
+<summary>C. Alur Optimasi: Bebas, Terikat, dan Campuran</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih alur optimasi sesuai jenis kendala yang dihadapi. Cakupan: alur optimasi bebas, alur dengan kendala kesamaan, dan alur pada daerah tertutup beserta kendala campuran. Kedalaman: dituntut penulisan keputusan tiap simpul pada satu masalah contoh. Notasi: penulisan jenis kendala, penulisan alat yang dipakai, dan penulisan pemeriksaan kelayakan hasil. Asumsi dan batas: alur berlaku pada masalah sederhana yang masih dapat diselesaikan secara manual. Kesalahan umum: memakai alur bebas pada masalah terikat sehingga kendalanya terabaikan. Keterkaitan: merangkum Bab 14 sampai Bab 17.
+
+</details>
+
+<details>
+<summary>D. Peta Verifikasi Hasil Multivariabel</summary>
+
+**Brief:** Tujuan: pembaca memiliki rutinitas pemeriksaan yang menangkap kekeliruan umum pada hasil multipeubah. Cakupan: pemeriksaan satuan, pemeriksaan arah tanda, pemeriksaan kelayakan titik terhadap kendala, dan pemeriksaan kewajaran besar hasil. Kedalaman: ditampilkan satu jawaban yang lolos pemeriksaan aljabar namun gugur pada pemeriksaan kelayakan. Notasi: penulisan daftar periksa dan penulisan hasil tiap pemeriksaan. Asumsi dan batas: pemeriksaan cepat melengkapi, bukan menggantikan, argumen penuh. Kesalahan umum: hanya memeriksa ulang aritmetika tanpa memeriksa makna hasilnya. Keterkaitan: menopang subbab E dan Bab 21 subbab C.
+
+</details>
+
+<details>
+<summary>E. Daftar Periksa Solusi Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai apakah sebuah solusi multipeubah sudah lengkap dan dapat dipertanggungjawabkan. Cakupan: kriteria adanya pemodelan, perhitungan, pemeriksaan kelayakan, dan pernyataan batas keberlakuan hasil. Kedalaman: ditampilkan dua jawaban atas soal yang sama, satu lengkap dan satu kurang, sebagai pembanding. Notasi: penulisan kriteria beserta penulisan contoh pemenuhannya. Asumsi dan batas: kriteria berlaku untuk soal limit, hampiran, dan optimasi dalam buku ini. Kesalahan umum: menganggap hasil numerik benar sebagai satu-satunya ukuran mutu jawaban. Keterkaitan: menutup bab dan menjadi bekal penilaian diri Bab 21.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Jebakan Multivariabel</strong></summary>
+
+**Fokus:** Mengenali kekeliruan khas pada limit, kekontinuan, turunan parsial, dan optimasi multivariabel.
+
+**Capaian:** Pembaca mampu menyebutkan jebakan, penyebabnya, dan langkah pencegahan yang tepat pada setiap kasus.
+
+**Batas:** Dibatasi pada kekeliruan yang muncul di kerangka buku ini; jebakan pada integral lipat dan kalkulus vektor berada di buku lanjut.
+
+<details>
+<summary>A. Menyimpulkan Limit dari Beberapa Lintasan Saja</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa pemeriksaan beberapa lintasan tidak membuktikan keberadaan limit. Cakupan: contoh fungsi yang nilainya sama di sepanjang garis tetapi berbeda pada lintasan lengkung, dan pencegahan melalui argumen batas. Kedalaman: dituntut penyebutan alasan bahwa jumlah lintasan tak berhingga. Notasi: penulisan nilai pada lintasan garis dan penulisan nilai pada lintasan lengkung pembanding. Asumsi dan batas: penolakan limit cukup dengan dua nilai berbeda; penerimaan limit menuntut argumen penuh. Kesalahan umum: menyimpulkan limit ada karena dua lintasan memberi nilai sama. Keterkaitan: mengulang Bab 4 subbab B dengan contoh tambahan.
+
+</details>
+
+<details>
+<summary>B. Ketakkontinuan yang Terlewat</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kelalaian dalam memeriksa ketiga syarat kekontinuan. Cakupan: contoh fungsi yang nilai fungsinya tidak ada di titik tinjauan, contoh nilai berbeda dari limit, dan pola pemeriksaan berurutan. Kedalaman: dituntut pemeriksaan nilai fungsi sebelum menaksir limit agar urutannya benar. Notasi: penulisan hasil tiap syarat dan penulisan kesimpulan statusnya. Asumsi dan batas: kesimpulan kekontinuan hanya sah bila ketiga syarat terpenuhi sekaligus. Kesalahan umum: melaporkan kontinu setelah memeriksa limit saja. Keterkaitan: mengulang Bab 5 subbab A dan E.
+
+</details>
+
+<details>
+<summary>C. Turunan Parsial Campuran Tanpa Memeriksa Syarat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa kesamaan turunan campuran menuntut syarat kontinuitas. Cakupan: contoh fungsi yang kedua urutan campurannya berbeda, dan pola pemeriksaan syarat sebelum menyimpulkan. Kedalaman: dituntut pemeriksaan turunan campuran secara langsung pada satu contoh. Notasi: penulisan hasil kedua urutan beserta penandaan titik tempat hasilnya berbeda. Asumsi dan batas: ketidaksamaan urutan hanya mungkin pada fungsi dengan syarat yang gugur; contohnya disajikan sebagai peringatan. Kesalahan umum: menganggap urutan penurunan tidak pernah berpengaruh. Keterkaitan: mengulang Bab 7 subbab D dan menopang Bab 15.
+
+</details>
+
+<details>
+<summary>D. Bidang Singgung pada Fungsi yang Belum Tentu Diferensiabel</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari pemakaian bidang singgung pada fungsi yang turunan parsialnya ada tetapi tidak diferensiabel. Cakupan: contoh fungsi dengan turunan parsial ada di satu titik namun tidak diferensiabel, dan pemeriksaan tambahan yang diperlukan. Kedalaman: ditunjukan pemeriksaan kesesuaian hampiran linear melalui satu arah miring. Notasi: penulisan nilai hampiran linear dan penulisan nilai sesungguhnya pada arah uji. Asumsi dan batas: keberadaan turunan parsial tidak menjamin hampiran linear yang baik. Kesalahan umum: menyusun bidang singgung langsung dari turunan parsial tanpa memeriksa diferensiabilitas. Keterkaitan: mengulang Bab 8 subbab D.
+
+</details>
+
+<details>
+<summary>E. Jebakan Optimasi: Kandidat, Kendala, dan Daerah</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan pada tahap penemuan dan pemilihan titik optimum. Cakupan: menganggap titik kritis selalu optimum, lupa memeriksa batas daerah, mengabaikan titik singular kendala, serta keliru membaca tafsiran pengganda. Kedalaman: setiap jebakan disertai contoh singkat dan langkah pencegahannya. Notasi: penulisan daftar jebakan beserta penulisan pemeriksaan penangkalnya. Asumsi dan batas: pencegahan bersifat prosedural dan tetap memerlukan argumen matematis pendukung. Kesalahan umum: menerima nilai optimum tanpa membandingkannya dengan kandidat batas dan titik singular. Keterkaitan: menutup bab dan menyiapkan bab sintesis.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 21: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh alur kalkulus multivariabel dan memproyeksikan kelanjutannya.
+
+**Capaian:** Pembaca mampu memetakan kembali seluruh materi, menilai penguasaannya melalui daftar periksa, dan menyiapkan diri menuju buku lanjutan.
+
+**Batas:** Bersifat sintesis dan proyeksi; seluruh topik dirinci pada bab sebelumnya dan pengayaan seri lanjut berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Sintesis: Dari Limit Multivariabel ke Optimasi Terkendali</summary>
+
+**Brief:** Tujuan: pembaca dapat merangkum alur besar buku ini dari fungsi banyak peubah sampai optimasi terikat. Cakupan: rangkaian gagasan kunci setiap kelompok bab dalam beberapa kalimat padat beserta penanda keterkaitannya. Kedalaman: rangkuman bersifat satu halaman dan dipakai sebagai peta ulang Bab 1 subbab A. Notasi: penulisan istilah kunci beserta penulisan bab tempat istilah itu dibahas. Asumsi dan batas: sintesis mengandaikan bab-bab sebelumnya telah dikerjakan, bukan hanya dibaca. Kesalahan umum: membaca rangkuman tanpa mengaitkannya pada latihan yang telah diselesaikan. Keterkaitan: menutup lingkaran peta yang dibuka Bab 1.
+
+</details>
+
+<details>
+<summary>B. Daftar Periksa Penguasaan dan Diagnosa Diri</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai penguasaannya melalui daftar periksa bertindak yang dapat diuji sendiri. Cakupan: butir kemampuan membaca permukaan dan domain, memeriksa limit, menghitung turunan parsial, menyusun hampiran, serta menyelesaikan optimasi bebas dan terikat. Kedalaman: setiap butir disertai bentuk soal ringkas untuk menguji diri. Notasi: penulisan butir kemampuan dalam bentuk tindakan yang dapat diukur. Asumsi dan batas: daftar ini bersifat diagnosa diri, bukan pengganti penilaian pengajar. Kesalahan umum: menandai butir sudah dikuasai hanya karena terasa familier. Keterkaitan: menjadi penutup Bab 1 subbab E.
+
+</details>
+
+<details>
+<summary>C. Kriteria Jawaban Utuh pada Soal Multivariabel</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai kelengkapan jawaban soal multipeubah dari pemodelan sampai pemeriksaan. Cakupan: kriteria adanya domain, syarat keberadaan, argumen limit, pemeriksaan kelayakan, dan pernyataan batas keberlakuan. Kedalaman: ditampilkan dua jawaban atas soal yang sama untuk perbandingan mutu. Notasi: penulisan daftar kriteria beserta penulisan contoh pemenuhannya. Asumsi dan batas: kriteria berlaku untuk soal dalam buku ini, bukan seluruh soal kalkulus lanjut. Kesalahan umum: menganggap hasil benar sebagai satu-satunya ukuran mutu jawaban. Keterkaitan: mengonsolidasikan strategi Bab 19 dan jebakan Bab 20.
+
+</details>
+
+<details>
+<summary>D. Jembatan ke Integral Lipat dan Kalkulus Vektor</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat bagaimana turunan parsial dan gradien menjadi landasan bagi integral lipat dan kalkulus vektor. Cakupan: gambaran integral lipat sebagai penjumlahan pada daerah bidang atau ruang, peran Jacobian pada penggantian koordinat, serta pengenalan integral garis dan teorema besar kalkulus vektor. Kedalaman: bersifat proyeksi yang menautkan konsep tanpa menuntut teknik baru. Notasi: penulisan istilah lanjut secara umum sebagai penanda, bukan bahan ujian. Asumsi dan batas: rincian tiap topik berada di Buku 12 dan buku-buku lanjut di luar seri ini. Kesalahan umum: menganggap teknik dua peubah berpindah langsung ke integral tanpa penyesuaian. Keterkaitan: menyiapkan pembaca menuju buku berikutnya.
+
+</details>
+
+<details>
+<summary>E. Proyeksi: Analisis Lanjut dan Penerapan</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan arah pengembangan materi multivariabel pada tingkat lanjut beserta kegunaannya. Cakupan: gambaran penerapan pada optimasi terapan, medan vektor, dan analisis numerik, ditutup dengan saran langkah belajar lanjut. Kedalaman: ditekankan bahwa banyak persoalan nyata menuntut gabungan beberapa alat yang telah dipelajari. Notasi: penulisan istilah bidang lanjut dan penulisan sumber lanjutan secara umum. Asumsi dan batas: proyeksi bersifat pengantar; keputusan mendalam menuntut sumber lanjutan. Kesalahan umum: menganggap materi lanjut hanya menambah rumus tanpa mengubah cara memandang masalah. Keterkaitan: menutup buku dan menyambung proyeksi seri pada Bab 18 subbab E.
 
 </details>
 
