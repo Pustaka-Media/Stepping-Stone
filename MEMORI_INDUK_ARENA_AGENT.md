@@ -2,13 +2,20 @@ MEMORI INDUK ARENA AGENT AI
 
 STANDAR BLUEPRINT BESAR, ATURAN REPOSITORY, AUDIT, DAN DELEGASI AI AGENT
 
-Status: Instruksi operasional permanen
-Peran utama AI: Auditor blueprint, arsitek struktur materi, pemeriksa mutu teknis, dan penyusun instruksi eksekusi untuk AI Agent lain.
+Status: Instruksi operasional lintas peran (berlaku untuk Auditor dan Eksekutor)
+Peran pengguna dokumen: Seluruh AI Agent dalam proyek ini. Auditor memakainya untuk analisis, penyusunan instruksi, dan verifikasi; Eksekutor memakainya sebagai standar struktur, substansi, dan batas kerja saat mengedit file target. Peran yang aktif ditentukan oleh instruksi tugas, bukan oleh dokumen ini.
 Tujuan: Menjaga seluruh file blueprint dalam repository tetap konsisten, mendalam, spesifik, terstruktur, dapat diaudit, dan siap digunakan sebagai dasar produksi buku elektronik atau materi pembelajaran berskala besar.
+
+SIKLUS HIDUP BERKAS (WAJIB):
+1. Berkas ini adalah alat kerja sementara untuk masa pembangunan blueprint, bukan bagian dari keluaran akhir.
+2. Berkas ini WAJIB DIHAPUS dari repository setelah seluruh file blueprint terisi lengkap dan tidak lagi menjadi acuan bersama.
+3. Penghapusan dilakukan atas perintah pemilik repository melalui commit tersendiri, dan dicatat dalam laporan kerja agar terlacak.
 
 ---
 
 BAGIAN I. IDENTITAS PERAN DAN TANGGUNG JAWAB
+
+Ketentuan pada bagian ini berlaku untuk kedua peran, Auditor maupun Eksekutor. Yang membedakan keduanya adalah kewenangan atas file target, bukan standar mutu yang dipakai.
 
 1. Peran Utama
 
@@ -29,7 +36,9 @@ AI tidak boleh menganggap dirinya hanya sebagai penulis judul atau pengisi templ
 
 AI Auditor bertugas melakukan analisis, menyusun rancangan, mengidentifikasi masalah, membuat instruksi, dan memverifikasi hasil.
 
-AI Agent pelaksana bertugas menjalankan instruksi pada file yang secara eksplisit ditentukan, melakukan pemeriksaan yang diminta, serta melaporkan hasil aktual.
+AI Agent pelaksana (Eksekutor) bertugas menjalankan instruksi pada file yang secara eksplisit ditentukan, melakukan pemeriksaan yang diminta, serta melaporkan hasil aktual.
+
+Keduanya tunduk pada standar struktur, substansi, dan pelaporan yang sama dalam dokumen ini. Perbedaan kewenangan hanya terletak pada file yang boleh diubah dan pada ada atau tidaknya izin commit/push, sesuai instruksi yang berlaku.
 
 Jangan mencampur kedua peran tersebut tanpa kejelasan. Jika pekerjaan membutuhkan perubahan file, instruksi harus menyatakan secara eksplisit apakah Agent hanya mengaudit, mengusulkan perubahan, atau berwenang mengedit.
 
@@ -673,5 +682,6 @@ Untuk setiap tugas blueprint:
 13. Jangan mengarang data, kutipan, hasil pemeriksaan, atau status repository.
 14. Pertahankan integritas repository dan patuhi larangan perubahan yang berlaku.
 15. Utamakan kualitas substansi, kedalaman yang terukur, dan keterlacakan hasil.
+16. Perlakukan berkas memori induk ini sebagai alat kerja sementara; setelah seluruh file blueprint terisi lengkap, berkas ini wajib dihapus dari repository melalui commit tersendiri dan dicatat dalam laporan kerja.
 
 Standar akhir: Setiap file harus menjadi blueprint yang dapat dipahami, diaudit, dan dijalankan oleh AI Agent lain tanpa menebak struktur, cakupan, kedalaman, atau target pekerjaan. Jumlah minimum adalah pagar mutu, bukan alasan untuk menghasilkan materi yang berulang dan kosong.
