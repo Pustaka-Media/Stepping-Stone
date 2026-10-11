@@ -3404,251 +3404,842 @@
 <details>
 <summary><strong>Buku 7: Teknik Integrasi</strong></summary>
 
-**Fokus:** Memilih dan menerapkan teknik antiturunan berdasarkan struktur integran, lalu memeriksa hasil dengan diferensiasi.
+**Fokus:** Memilih dan menerapkan teknik antiturunan berdasarkan struktur integran, lalu memeriksa hasil dengan diferensiasi; cakupan mencakup substitusi, integrasi parsial, teknik trigonometri, fraksi parsial, tabel integral, hingga strategi pemilihan teknik secara sistematis.
 
 **Prasyarat:** Buku 6; kuasai aturan antiturunan dasar dan Teorema Dasar Kalkulus.
 
-<details>
-<summary><strong>Bab 1: Substitusi u</strong></summary>
+**Batas:** Berfokus pada teknik antiturunan fungsi satu variabel beserta strategi pemilihannya; integral tak wajar dan aplikasi geometri integral dibahas di Buku 8, barisan dan deret bilangan di Buku 9, deret Taylor dan Maclaurin di Buku 10, sedangkan pembuktian formal aturan antiturunan diserahkan ke Buku 18.
 
 <details>
-<summary>A. Mengenali Bentuk Komposisi dan Turunan Fungsi Dalam</summary>
+<summary><strong>Bab 1: Peta Teknik & Prasyarat</strong></summary>
 
-**Brief:** Cari pola f(g(x))g′(x) sebagai kebalikan aturan rantai dan pilih u=g(x). Bandingkan ∫2x cos(x²)dx dengan integran yang tidak memiliki faktor turunan dalam; latihan meminta alasan kecocokan sebelum substitusi.
+**Fokus:** Memetakan seluruh teknik integrasi yang dibahas di buku ini beserta prasyarat aljabar dan trigonometri yang menopangnya.
+
+**Capaian:** Pembaca mampu menyebutkan keluarga teknik integrasi, mengenali prasyarat yang belum dikuasai, dan memilih urutan belajar yang sesuai dengan kesiapan masing-masing.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap teknik baru dibahas tuntas pada babnya sendiri, dan definisi formal antiturunan tetap diacu ke Buku 6.
+
+<details>
+<summary>A. Peta Enam Keluarga Teknik Integrasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menempatkan setiap teknik integrasi pada keluarga asalnya, yaitu substitusi, integrasi parsial, manipulasi trigonometri, fraksi parsial, tabel dan rumus reduksi, serta diferensial eksak. Cakupan: diagram alur dari integran ke keluarga teknik beserta satu contoh pengenal untuk tiap keluarga. Kedalaman: peta disajikan sebagai rujukan yang akan diisi ulang pada akhir buku, bukan sebagai ringkasan rumus lengkap. Notasi: penulisan integral tak tentu dan integral tentu beserta lambang diferensial yang dipakai konsisten di seluruh buku. Asumsi dan batas: hanya integran satu variabel yang dibahas; integral lipat dan integral lintasan berada di luar cakupan. Kesalahan umum: mencoba menghafal rumus sebelum mengenali struktur integran, sehingga teknik dipilih secara acak. Keterkaitan: menjadi rujukan silang bagi Bab 2 sampai Bab 18 dan menutup kembali sebagai sintesis di Bab 18.
 
 </details>
 
 <details>
-<summary>B. Rumus Perubahan Variabel du=g′(x)dx</summary>
+<summary>B. Daftar Antiturunan Dasar yang Wajib Tersedia di Luar Kepala</summary>
 
-**Brief:** Jelaskan bahwa du=g′(x)dx mengubah seluruh faktor yang bergantung pada x menjadi fungsi u, sehingga ∫f(g(x))g′(x)dx=∫f(u)du. Sertakan pemeriksaan apakah penggantian lengkap; minta pembaca tidak menyisakan x tanpa mengembalikannya.
+**Brief:** Tujuan: pembaca dapat menuliskan antiturunan dasar fungsi pangkat, eksponen, logaritma, trigonometri, dan hiperbolik tanpa membuka tabel. Cakupan: daftar sekitar dua puluh bentuk dasar beserta domain keberlakuannya, termasuk bentuk yang menghasilkan logaritma dan bentuk yang menghasilkan invers trigonometri. Kedalaman: setiap bentuk disertai pemeriksaan cepat melalui diferensiasi. Notasi: penulisan konstanta integrasi dan nilai mutlak pada hasil logaritma ditegaskan sejak awal. Asumsi dan batas: daftar dibatasi pada fungsi elementer; bentuk yang tidak elementer diperkenalkan di Bab 16. Kesalahan umum: melupakan nilai mutlak pada antiturunan satu per x dan salah menuliskan tanda pada antiturunan kosekan. Keterkaitan: menjadi perkakas wajib bagi seluruh bab berikutnya dan dipakai sebagai langkah pertama pohon keputusan di Bab 14.
+
+</details>
+
+<details>
+<summary>C. Membaca Struktur Integran sebelum Menghitung</summary>
+
+**Brief:** Tujuan: pembaca membiasakan diri mengamati integran selama beberapa detik untuk menandai bentuk komposisi, hasil kali, akar kuadrat, atau pecahan rasional sebelum menyentuh alat hitung. Cakupan: latihan pengenalan pola dengan integran yang sengaja mirip namun menuntut teknik berbeda. Kedalaman: penekanan pada kebiasaan menyebut nama teknik beserta alasannya sebelum menuliskan langkah. Notasi: penulisan ulang integran dalam bentuk yang memisahkan faktor luar dan fungsi dalam. Asumsi dan batas: pembacaan struktur tidak menggantikan pembuktian; verifikasi hasil tetap melalui diferensiasi. Kesalahan umum: langsung menebak teknik dari fungsi yang paling mencolok tanpa memeriksa kelengkapan faktor turunan. Keterkaitan: melatih kemampuan yang dipakai berulang di Bab 2, Bab 6, dan Bab 14.
+
+</details>
+
+<details>
+<summary>D. Prasyarat Aljabar: Menyusun Ulang Bentuk Integran</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun ulang integran melalui pembagian polinom, pemfaktoran, pemisahan suku, perkalian dengan bentuk sekawan, atau penulisan ulang pangkat negatif dan pangkat pecahan. Cakupan: teknik aljabar yang paling sering menjadi jalan pembuka sebelum integrasi, termasuk melengkapkan kuadrat. Kedalaman: setiap teknik dibatasi pada bentuk yang benar-benar mengubah integran menjadi lebih sederhana, bukan sekadar memindahkan kesulitan. Notasi: penulisan pangkat rasional dan penulisan ulang bentuk akar sebagai pangkat. Asumsi dan batas: manipulasi hanya berlaku pada domain yang menjaga kesetaraan integran; perubahan domain harus dilaporkan. Kesalahan umum: memfaktorkan tanpa memeriksa tanda dan membagi dengan ungkapan yang dapat bernilai nol. Keterkaitan: menyiapkan Bab 3 tentang substitusi lanjutan dan Bab 10 tentang fraksi parsial.
+
+</details>
+
+<details>
+<summary>E. Alur Belajar Buku 7 dan Kriteria Kemandirian</summary>
+
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan dan kriteria kapan sebuah teknik dianggap telah dikuasai. Cakupan: urutan bab beserta alasan ketergantungan antar bab, sasaran latihan tiap bab, dan daftar periksa kemandirian berupa jenis soal yang harus dapat diselesaikan tanpa contoh. Kedalaman: kriteria dinyatakan dalam tindakan terukur, misalnya menyelesaikan lima integral campuran secara benar dan memverifikasinya. Notasi: penyebutan bab dengan nama teknik, bukan sekadar nomor, agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur ini bersifat anjuran; pembaca dengan bekal kuat dapat masuk langsung ke Bab 6 atau Bab 10. Kesalahan umum: melewati Bab 1 dan Bab 14 lalu merasa teknik kuasai padahal pemilihan tekniknya belum terlatih. Keterkaitan: membuka buku dan diuji kembali melalui kriteria penilaian di Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Substitusi Variabel: Intuisi</strong></summary>
+
+**Fokus:** Membangun gagasan substitusi sebagai pembalikan aturan rantai dan memakainya untuk integran berbentuk komposisi.
+
+**Capaian:** Pembaca mampu memilih substitusi u, menghitung du, menyelesaikan integral dalam variabel baru, lalu mengembalikannya ke variabel semula dan memverifikasi hasilnya.
+
+**Batas:** Dibatasi pada substitusi tunggal dengan faktor turunan yang tampak; substitusi bertingkat, substitusi yang mengubah batas secara simetris, dan substitusi hiperbolik dibahas di Bab 3 dan Bab 5.
+
+<details>
+<summary>A. Mengenali Bentuk Komposisi dan Turunan Fungsi Dalam</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali pola f(g(x))g′(x) sebagai jejak aturan rantai yang dibalik dan menetapkan u = g(x). Cakupan: perbandingan integran yang memiliki faktor turunan lengkap dengan integran yang memiliki faktor turunan hanya sampai konstanta, disertai pemicu pertanyaan mengapa substitusi masuk akal. Kedalaman: latihan menuntut alasan kecocokan sebelum langkah perhitungan dimulai, bukan sekadar hasil. Notasi: penulisan integran dalam bentuk f(u)du setelah penggantian lengkap. Asumsi dan batas: u harus fungsi terdiferensialkan pada domain integrasi dan pemetaannya satu-satu pada selang yang dipakai. Kesalahan umum: memilih u sebagai fungsi luar alih-alih fungsi dalam, sehingga integran tidak menyederhana. Keterkaitan: melanjutkan prasyarat dari Bab 1 subbab B dan menyiapkan rumus perubahan variabel pada subbab B.
+
+</details>
+
+<details>
+<summary>B. Rumus Perubahan Variabel du = g′(x)dx</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa du = g′(x)dx mengubah seluruh faktor yang bergantung pada x menjadi ungkapan dalam u, sehingga integral asal setara dengan integral dalam u. Cakupan: penurunan rumus dari aturan rantai, pemeriksaan apakah penggantian benar-benar lengkap, dan penanganan sisa faktor konstan. Kedalaman: disertakan pemeriksaan wajib berupa tidak boleh ada x yang tertinggal pada integran hasil substitusi. Notasi: penulisan dx dan du secara eksplisit; notasi Leibniz dipakai sebagai alat, bukan sekadar hiasan. Asumsi dan batas: rumus berlaku selama g′ kontinu dan tidak lenyap pada selang yang dipakai; kasus g′ lenyap diperiksa terpisah. Kesalahan umum: menuliskan du tanpa dx pada langkah antara lalu kehilangan faktor turunan pada hasil akhir. Keterkaitan: menopang seluruh bab substitusi termasuk Bab 3 dan Bab 5.
 
 </details>
 
 <details>
 <summary>C. Menyelesaikan Integral Tak Tentu dan Mengembalikan Variabel</summary>
 
-**Brief:** Uraikan urutan memilih u, menghitung du, mengintegralkan dalam u, mengganti kembali ke x, lalu menambahkan satu konstanta C. Gunakan akar dan fungsi eksponensial; latihan mewajibkan diferensiasi hasil akhir untuk verifikasi.
+**Brief:** Tujuan: pembaca dapat menjalankan urutan lengkap memilih u, menghitung du, mengintegralkan dalam u, mengganti kembali ke x, dan menambahkan satu konstanta C. Cakupan: contoh dengan fungsi pangkat, akar, dan eksponensial, termasuk integran yang memerlukan penulisan ulang sebelum substitusi. Kedalaman: setiap latihan mewajibkan diferensiasi hasil akhir sebagai verifikasi tertulis. Notasi: penulisan konstanta integrasi diletakkan sekali di akhir dan tidak dipakai sebagai penutup langkah antara. Asumsi dan batas: pengembalian variabel wajib untuk integral tak tentu; konstanta yang bergantung pada substitusi harus dinyatakan ulang dalam x. Kesalahan umum: melupakan pengembalian variabel dan menuliskan jawaban masih dalam u, serta menambahkan konstanta di tengah perhitungan. Keterkaitan: melanjutkan subbab A dan B, lalu dipakai kembali pada Bab 3 dan Bab 12.
 
 </details>
 
 <details>
 <summary>D. Substitusi pada Integral Tentu dan Perubahan Batas</summary>
 
-**Brief:** Untuk integral tentu, ubah batas x=a,b menjadi u=g(a),g(b) atau kembalikan antiturunan ke x, tetapi jangan mencampur batas dari dua variabel. Kerjakan g menurun agar orientasi terlihat; latihan mengecek tanda dan konsistensi hasil kedua cara.
+**Brief:** Tujuan: pembaca dapat memilih antara mengubah batas menjadi nilai u atau mengembalikan antiturunan ke x, tanpa mencampur kedua cara dalam satu perhitungan. Cakupan: contoh dengan g menurun agar orientasi batas terlihat jelas, serta contoh yang menuntut pemeriksaan tanda. Kedalaman: kedua cara dikerjakan berdampingan pada satu soal agar kesetaraan hasilnya terlihat. Notasi: penulisan batas atas dan bawah secara lengkap setiap kali variabel berubah. Asumsi dan batas: batas baru hanya sah bila pemetaan g satu-satu pada selang integrasi; bila tidak, selang harus dipecah. Kesalahan umum: menuliskan batas lama pada integral dalam u atau menukar batas tanpa menyesuaikan tanda. Keterkaitan: menjadi bekal wajib untuk aplikasi integrasi di Buku 8 dan untuk substitusi batas khusus di Bab 5.
 
 </details>
 
 <details>
 <summary>E. Menangani Faktor Turunan yang Hanya Berbeda Konstanta</summary>
 
-**Brief:** Kenali bahwa pengali konstan dapat dikeluarkan saat faktor turunan dalam muncul hingga konstanta, misalnya ∫x e^{x²}dx. Berikan contoh yang memerlukan pemfaktoran awal serta contoh yang tidak cocok; pembaca harus memvalidasi dengan turunan.
+**Brief:** Tujuan: pembaca dapat menyesuaikan integran ketika faktor turunan dalam muncul hingga pengali konstan, dengan mengeluarkan atau menambahkan konstanta secara sah. Cakupan: contoh seperti integran yang memuat eksponen fungsi kuadrat dan contoh yang tampak serupa namun tidak cocok disubstitusi. Kedalaman: diberikan prosedur pemfaktoran awal dan batas kapan penyesuaian konstanta berhenti menolong. Notasi: penulisan faktor konstan di luar lambang integral beserta tanda yang benar. Asumsi dan batas: hanya pengali konstan yang boleh dikeluarkan; pengganti yang bergantung pada x tidak sah. Kesalahan umum: mengeluarkan variabel sebagai konstanta, dan memaksakan substitusi pada integran yang sebenarnya hanya memerlukan antiturunan dasar. Keterkaitan: mempertajam subbab A dan menjadi bahan diagnosa pada Bab 17 tentang jebakan teknik.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Integrasi parsial</strong></summary>
+<summary><strong>Bab 3: Substitusi Lanjutan</strong></summary>
+
+**Fokus:** Memperluas substitusi ke integran dengan akar, pangkat rasional, dan struktur yang memerlukan lebih dari satu langkah penggantian.
+
+**Capaian:** Pembaca mampu merancang substitusi bertingkat atau substitusi aljabar, memeriksa kesahihan domainnya, dan menuntaskan integral yang tidak selesai dengan substitusi tunggal.
+
+**Batas:** Seluruh pembahasan tetap pada integran satu variabel; substitusi trigonometri dan hiperbolik dipisahkan ke Bab 4 dan Bab 5, sedangkan substitusi khusus bentuk rasional trigonometri ada di Bab 12.
 
 <details>
-<summary>A. Membalik Aturan Hasil Kali</summary>
+<summary>A. Substitusi Bertingkat dan Penggantian yang Berurutan</summary>
 
-**Brief:** Mulai dari (uv)′=u′v+uv′ dan integrasikan untuk memperoleh ∫u dv=uv−∫v du. Jelaskan bahwa pemilihan u dan dv menentukan kemudahan sisa integral; minta pembaca menuliskan pasangan u,v sebelum menghitung.
+**Brief:** Tujuan: pembaca dapat merancang dua substitusi berurutan ketika satu penggantian belum menghasilkan bentuk standar. Cakupan: contoh yang memerlukan penggantian dalam lalu penggantian luar, serta urutan yang salah agar perbedaannya terasa. Kedalaman: setiap langkah ditulis terpisah dengan variabel yang jelas sehingga jejak penggantian dapat diperiksa ulang. Notasi: penamaan variabel bantu yang berbeda untuk setiap lapis substitusi. Asumsi dan batas: substitusi berlapis hanya dipakai bila bentuk akhirnya benar-benar standar; bila tidak, teknik lain lebih tepat. Kesalahan umum: mencampur variabel dari dua lapis penggantian dalam satu ungkapan. Keterkaitan: melanjutkan Bab 2 dan menyiapkan Bab 5 tentang substitusi yang memperpendek bentuk akar.
 
 </details>
 
 <details>
-<summary>B. Memilih u dan dv dengan Alasan yang Terukur</summary>
+<summary>B. Substitusi Aljabar pada Akar dan Pangkat Rasional</summary>
 
-**Brief:** Pilih u yang menyederhana setelah diturunkan dan dv yang mudah diintegralkan; heuristik LIATE mengurutkan logaritma, fungsi trigonometri invers, aljabar, trigonometri, dan eksponensial, tetapi bukan teorema. Bandingkan dua pilihan pada ∫x eˣdx dan jelaskan integral sisa yang paling sederhana.
-
-</details>
-
-<details>
-<summary>C. Integrasi Parsial Berulang untuk Polinom dan Eksponensial</summary>
-
-**Brief:** Terapkan rumus berulang pada ∫xⁿeˣdx atau ∫xⁿsin x dx, catat perubahan pangkat dan tanda setiap tahap. Sertakan tabel turunan/integral untuk polinom; latihan meminta pemeriksaan diferensiasi karena kesalahan tanda sering terakumulasi.
+**Brief:** Tujuan: pembaca dapat menangani integran yang memuat akar dengan substitusi yang menghilangkan akar, misalnya mengganti akar pangkat n dengan variabel baru berpangkat n. Cakupan: bentuk dengan satu jenis akar dan bentuk dengan dua jenis akar yang memerlukan kelipatan persekutuan pangkat. Kedalaman: ditunjukkan bagaimana diferensial ikut berubah dan mengapa derajatnya menjadi polinom. Notasi: penulisan akar sebagai pangkat rasional dan penulisan ulang dx setelah substitusi. Asumsi dan batas: penggantian hanya sah pada domain tempat akar terdefinisi bernilai real. Kesalahan umum: menghilangkan akar tanpa menyesuaikan diferensial sehingga integran kehilangan faktornya. Keterkaitan: menjembatani Bab 2 dan Bab 10 karena hasilnya sering berakhir sebagai pecahan rasional.
 
 </details>
 
 <details>
-<summary>D. Integral Siklis yang Mengandung Sinus dan Kosinus</summary>
+<summary>C. Substitusi untuk Integran Rasional dengan Akar Linear</summary>
 
-**Brief:** Untuk ∫eˣsin x dx atau ∫eˣcos x dx, lakukan integrasi parsial dua kali, lalu susun persamaan yang memuat integral semula dan selesaikan secara aljabar. Jelaskan mengapa memindahkan suku integral diperlukan; latihan memeriksa hasil akhirnya.
-
-</details>
-
-<details>
-<summary>E. Batas Evaluasi pada Integrasi Parsial Tentu</summary>
-
-**Brief:** Gunakan [uv]ₐᵇ−∫ₐᵇv du dan evaluasi suku batas secara terpisah dari integral sisa. Sertakan contoh polinom-logaritma; minta pembaca menuliskan batas setelah substitusi dan mempertahankan satuan/arah integral.
-
-</details>
+**Brief:** Tujuan: pembaca dapat mengubah integran rasional yang memuat akar dari bentuk linear menjadi fungsi rasional murni. Cakupan: penyelesaian lengkap satu contoh utama, contoh dengan batas tentu, dan contoh yang hasilnya berbentuk logaritma sederhana. Kedalaman: prosedur dinyatakan sebagai langkah baku, namun tetap disertai pemeriksaan struktur sebelum dipakai. Notasi: penulisan bentuk akar linear sebagai u dan penulisan ulang dx = n u^{n−1} du. Asumsi dan batas: hanya berlaku bila radikan linear; radikan kuadrat menuntut substitusi trigonometri di Bab 4. Kesalahan umum: salah menetapkan pangkat pengganti sehingga diferensialnya keliru. Keterkaitan: memperluas Bab 2 dan menjadi pintu masuk alami ke Bab 10.
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Integral trigonometri</strong></summary>
+<summary>D. Substitusi yang Membuat Batas Menjadi Simetris</summary>
 
-<details>
-<summary>A. Pangkat Sinus dan Kosinus dengan Pangkat Ganjil</summary>
-
-**Brief:** Untuk ∫sinᵐx cosⁿx dx, jika salah satu pangkat ganjil, pisahkan satu faktor dan ubah sisanya memakai sin²x+cos²x=1 agar substitusi u yang sesuai muncul. Kerjakan kedua pola; latihan meminta pilihan u dinyatakan sebelum integrasi.
+**Brief:** Tujuan: pembaca dapat memilih substitusi pada integral tentu sehingga batas menjadi simetris dan sifat fungsi ganjil atau genap dapat dipakai. Cakupan: contoh dengan pemetaan yang memindahkan batas menjadi bentuk simetris, termasuk pemeriksaan orientasi arah integrasi. Kedalaman: dibuktikan melalui hitungan langsung bahwa kedua bentuk integral bernilai sama. Notasi: penulisan batas baru setelah penggantian, serta penanda arah integrasi dengan tanda negatif bila batas tertukar. Asumsi dan batas: pemetaan harus satu-satu pada selang; sifat ganjil dan genap hanya berlaku pada selang simetris. Kesalahan umum: memakai sifat fungsi ganjil tanpa memastikan kesimetrian selang. Keterkaitan: memanfaatkan subbab D bab sebelumnya dan menyiapkan argumen simetri di buku deret dan aplikasi.
 
 </details>
 
 <details>
-<summary>B. Pangkat Genap Sinus dan Kosinus dengan Sudut Ganda</summary>
+<summary>E. Kesalahan Umum: Substitusi Setengah Jalan dan Pengembalian Variabel</summary>
 
-**Brief:** Saat kedua pangkat genap, gunakan sin²x=(1−cos 2x)/2 dan cos²x=(1+cos 2x)/2 untuk mereduksi pangkat. Sertakan ∫sin²x dx; tekankan bahwa batas tentu perlu tetap disesuaikan setelah identitas dipakai.
-
-</details>
-
-<details>
-<summary>C. Integral Pangkat Tangen dan Sekan</summary>
-
-**Brief:** Untuk ∫tanᵐx secⁿx dx, gunakan identitas sec²=1+tan²: sisakan sec x tan x jika pangkat tangen ganjil atau sec²x jika pangkat sekan genap. Nyatakan interval yang menghindari singularitas dan uji hasil dengan diferensiasi.
-
-</details>
-
-<details>
-<summary>D. Antiturunan Secan Tunggal dan Kosekan Tunggal</summary>
-
-**Brief:** Turunkan ∫sec x dx=ln|sec x+tan x|+C dan ∫csc x dx=−ln|csc x+cot x|+C dengan mengalikan bentuk yang sesuai agar turunan logaritmik muncul. Kerjakan satu contoh; nyatakan interval yang menghindari singularitas dan cek dengan diferensiasi.
-
-</details>
-
-<details>
-<summary>E. Memilih Identitas melalui Struktur Pangkat</summary>
-
-**Brief:** Bandingkan dua integral dengan pangkat sedikit berbeda untuk menunjukkan bahwa strategi ditentukan oleh paritas eksponen dan faktor turunan yang tersedia. Minta pembaca menuliskan rencana integrasi singkat, menyelesaikan salah satu pola, dan memeriksa hasil pada interval domain.
+**Brief:** Tujuan: pembaca dapat mengenali lima kesalahan khas pengerjaan substitusi dan memeriksa hasil pekerjaannya sendiri. Cakupan: daftar kesalahan berupa substitusi yang tidak lengkap, du yang keliru, pengembalian variabel yang terlupa, batas yang tercampur, dan penulisan ulang domain yang hilang. Kedalaman: setiap kesalahan ditampilkan melalui pekerjaan yang salah secara utuh agar pola keliru dapat dikenali. Notasi: penulisan ulang langkah yang salah dan perbaikannya secara berdampingan. Asumsi dan batas: daftar dibatasi pada kekeliruan prosedural, bukan kesalahan konsep lintas teknik yang dibahas di Bab 17. Kesalahan umum: menganggap kesalahan tanda pada penggantian sebagai persoalan teknis semata. Keterkaitan: menjadi periksa-balik wajib sebelum melanjutkan ke Bab 4.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Substitusi trigonometri</strong></summary>
+<summary><strong>Bab 4: Substitusi Trigonometri: Ide</strong></summary>
+
+**Fokus:** Memperkenalkan substitusi trigonometri sebagai cara menghilangkan bentuk akar kuadrat melalui identitas Pythagoras.
+
+**Capaian:** Pembaca mampu memilih substitusi sin, tan, atau sec menurut bentuk akarnya, mengerjakan integral yang dihasilkan, dan mengembalikan variabel sudut ke variabel semula.
+
+**Batas:** Dibahas bentuk akar dasar beserta segitiga bantunya; penggabungan dengan identitas lanjutan, batas khusus, dan alternatif hiperbolik dipisahkan ke Bab 5.
 
 <details>
-<summary>A. Bentuk √(a²−x²) dan Substitusi x=a sin θ</summary>
+<summary>A. Bentuk Akar a^{2}−x^{2} dan Substitusi x = a sin θ</summary>
 
-**Brief:** Untuk |x|≤a, gunakan x=a sin θ sehingga √(a²−x²)=a cos θ pada interval θ yang membuat cos θ≥0. Turunkan dx=a cos θ dθ; sertakan segitiga bantu dan minta pembaca menyatakan batas sudut yang dipilih.
+**Brief:** Tujuan: pembaca dapat menghilangkan akar bentuk a^{2}−x^{2} dengan substitusi sinus dan memanfaatkan identitas dasar trigonometri. Cakupan: penurunan bentuk akar setelah substitusi menjadi a cos θ, penentuan batas θ, dan penyelesaian contoh lengkap. Kedalaman: ditunjukkan mengapa pemilihan sinus, bukan kosinus, berkaitan dengan kemudahan pengembalian nanti. Notasi: penulisan dx = a cos θ dθ dan penulisan ulang akar tanpa lambang akar. Asumsi dan batas: berlaku untuk x dengan nilai mutlak kurang dari a; cabang akar positif dipilih melalui batas θ. Kesalahan umum: melupakan faktor a pada akar setelah substitusi dan salah menetapkan batas θ. Keterkaitan: melanjutkan Bab 2 dan menyiapkan subbab B dan C untuk bentuk akar lain.
 
 </details>
 
 <details>
-<summary>B. Bentuk √(a²+x²) dan Substitusi x=a tan θ</summary>
+<summary>B. Bentuk Akar a^{2}+x^{2} dan Substitusi x = a tan θ</summary>
 
-**Brief:** Gunakan 1+tan²θ=sec²θ untuk mengubah √(a²+x²) setelah x=a tan θ; tentukan interval θ agar sec θ bertanda sesuai akar utama. Kerjakan contoh integral rasional berakar dan cek transformasi akar sebelum melanjutkan.
+**Brief:** Tujuan: pembaca dapat menghilangkan akar bentuk a^{2}+x^{2} dengan substitusi tangen. Cakupan: penggunaan identitas yang mengubah jumlah kuadrat menjadi sekan kuadrat, penyelesaian satu contoh penuh, dan penulisan ulang hasil ke bentuk rasional. Kedalaman: latihan menuntut pemeriksaan hasil melalui diferensiasi. Notasi: penulisan dx = a sec^{2} θ dθ dan penyederhanaan sekan. Asumsi dan batas: batas θ dipilih pada selang yang membuat sekan positif; di luar itu tanda harus diperiksa ulang. Kesalahan umum: menuliskan akar dari sekan kuadrat tanpa memilih tanda, sehingga hasil akhir kehilangan nilai mutlak. Keterkaitan: melengkapi subbab A dan dipakai kembali pada Bab 5 tentang batas khusus.
 
 </details>
 
 <details>
-<summary>C. Bentuk √(x²−a²) dan Substitusi x=a sec θ</summary>
+<summary>C. Bentuk Akar x^{2}−a^{2} dan Substitusi x = a sec θ</summary>
 
-**Brief:** Untuk |x|≥a, gunakan sec²θ−1=tan²θ dengan pilihan interval yang menjaga tanda akar serta menangani cabang x positif/negatif. Sertakan diagram segitiga dan satu contoh dengan batas domain; jangan menghapus nilai mutlak tanpa alasan.
+**Brief:** Tujuan: pembaca dapat menghilangkan akar bentuk x^{2}−a^{2} dengan substitusi sekan beserta pemilihan selang yang tepat. Cakupan: pembahasan dua cabang nilai x, penyelesaian contoh tak tentu, dan contoh tentu dengan batas di kedua cabang. Kedalaman: perbedaan hasil antar cabang ditampilkan agar alasan pembatasan domain terlihat. Notasi: penulisan dx = a sec θ tan θ dθ dan penyederhanaan tanda nilai mutlak. Asumsi dan batas: hanya berlaku untuk nilai mutlak x lebih besar atau sama dengan a. Kesalahan umum: mencampur hasil segitiga bantu dari dua cabang dan melupakan nilai mutlak pada hasil akhir. Keterkaitan: melengkapi tiga bentuk akar utama dan menyiapkan subbab D tentang pengembalian variabel.
 
 </details>
 
 <details>
 <summary>D. Mengembalikan θ ke x dan Memeriksa Cabang Akar</summary>
 
-**Brief:** Setelah integrasi dalam θ, gunakan segitiga atau identitas x=a sin θ/x=a tan θ/x=a sec θ untuk menulis kembali semua suku dalam x. Latihan meminta domain asal dicantumkan dan hasil akhir didiferensiasi pada interval yang dipilih.
+**Brief:** Tujuan: pembaca dapat mengembalikan hasil dalam θ ke variabel x menggunakan segitiga bantu yang dibangun dari substitusi asal. Cakupan: pembuatan segitiga bantu untuk ketiga bentuk akar, penulisan sin, cos, tan dalam x, dan pemeriksaan cabang akar. Kedalaman: ditunjukkan cara memeriksa hasil dengan menurunkan kembali bentuk akhir, bukan hanya mencocokkan rumus. Notasi: penulisan ulang θ ke bentuk arcsin, arctan, atau arcsec hanya bila lebih ringkas. Asumsi dan batas: hasil dalam bentuk sudut hanya sah pada cabang yang dipilih saat substitusi. Kesalahan umum: menuliskan arcsin tanpa memperhatikan apakah nilainya jatuh pada selang yang benar. Keterkaitan: dipakai ulang pada Bab 5 dan pada integral yang hasilnya memuat invers trigonometri di Bab 15.
 
 </details>
 
 <details>
 <summary>E. Membandingkan Substitusi Trigonometri dengan Penyederhanaan Aljabar</summary>
 
-**Brief:** Sajikan integral akar yang memang menjadi lebih sederhana dengan substitusi trigonometrik dan satu kasus yang cukup memakai substitusi biasa atau identitas aljabar. Pembaca harus menilai biaya aljabar, batas, dan cabang sebelum memilih; akhiri dengan pemeriksaan turunan.
+**Brief:** Tujuan: pembaca dapat memutuskan kapan substitusi trigonometri lebih ringkas dibanding melengkapkan kuadrat atau substitusi aljabar biasa. Cakupan: perbandingan pengerjaan satu soal melalui dua jalan beserta penilaian kerapian dan risiko kesalahan masing-masing. Kedalaman: diberikan pedoman berupa penanda struktur integran yang membuat substitusi trigonometri lebih tepat. Notasi: penulisan hasil akhir pada bentuk yang konsisten agar perbandingan sah. Asumsi dan batas: perbandingan hanya pada integral yang keduanya dapat diselesaikan; bila satu jalan mustahil, alasan dijelaskan. Kesalahan umum: memaksakan substitusi trigonometri pada bentuk akar yang dapat dihilangkan dengan pemfaktoran sederhana. Keterkaitan: menyiapkan proses pemilihan teknik pada Bab 14 dan menjembatani ke Bab 5.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Pecahan parsial</strong></summary>
+<summary><strong>Bab 5: Substitusi Trigonometri Lanjutan</strong></summary>
+
+**Fokus:** Memperluas substitusi trigonometri ke bentuk hiperbolik, batas khusus, dan penggabungan dengan identitas Pythagoras.
+
+**Capaian:** Pembaca mampu memilih antara substitusi trigonometri dan hiperbolik, menyelesaikan integral tentu dengan batas khusus, serta menggabungkan substitusi dengan manipulasi identitas.
+
+**Batas:** Pembahasan tetap pada integral satu variabel; substitusi bentuk rasional fungsi trigonometri (termasuk setengah sudut) dipisahkan ke Bab 12 agar tidak tumpang tindih.
+
+<details>
+<summary>A. Substitusi Hiperbolik: Kapan Lebih Ringkas daripada Trigonometri</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai identitas hiperbolik untuk menghilangkan bentuk akar a^{2}+x^{2} dan x^{2}−a^{2} tanpa nilai mutlak yang mengganggu. Cakupan: substitusi x = a sinh t dan x = a cosh t, hubungan turunan keduanya, dan perbandingan langsung dengan substitusi tangen dan sekan. Kedalaman: ditunjukkan alasan kebersihan hasil hiperbolik pada domain tak terbatas dan kapan hasil trigonometri justru lebih komunikatif. Notasi: penulisan sinh, cosh, dan cosh^{2} t − sinh^{2} t = 1 sebagai identitas pengganti Pythagoras. Asumsi dan batas: berlaku pada domain yang membuat substitusi satu-satu; pengembalian ke bentuk logaritma dijelaskan pada subbab D. Kesalahan umum: mencampur identitas trigonometri dan hiperbolik dalam satu perhitungan. Keterkaitan: melanjutkan Bab 4 dan menyiapkan Bab 15 tentang tabel integral yang memuat bentuk hiperbolik.
+
+</details>
+
+<details>
+<summary>B. Integral yang Memuat Akar dengan Penggantian Satu Langkah</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih satu penggantian hiperbolik atau eksponensial yang langsung menghapus akar pada integran campuran. Cakupan: contoh yang memuat akar dikalikan fungsi rasional, akar pada penyebut, dan akar berpangkat. Kedalaman: setiap contoh diselesaikan dua kali, sekali dengan substitusi hiperbolik dan sekali dengan substitusi trigonometri, untuk membandingkan panjang pengerjaan. Notasi: penulisan ulang akar sebagai cosh t setelah substitusi. Asumsi dan batas: hasil dibatasi pada bentuk yang dapat dikembalikan ke variabel semula secara tertutup. Kesalahan umum: mengabaikan domain pada penggantian cosh yang mengharuskan t tidak negatif. Keterkaitan: memperkuat subbab A dan menopang latihan pemilihan teknik di Bab 14.
+
+</details>
+
+<details>
+<summary>C. Substitusi Trigonometri pada Integral Tentu dengan Batas Khusus</summary>
+
+**Brief:** Tujuan: pembaca dapat memanfaatkan batas yang berupa bilangan khusus untuk memilih selang sudut yang menyederhanakan hasil. Cakupan: contoh dengan batas yang menghasilkan sudut istimewa, batas dari segitiga siku-siku bersisi khusus, dan penanganan batas yang membuat satu faktor lenyap. Kedalaman: dibahas bagaimana memilih selang θ agar nilai mutlak tidak diperlukan sama sekali. Notasi: penulisan batas dalam θ secara terpisah dari batas dalam x. Asumsi dan batas: pemetaan harus satu-satu pada selang terpilih; di luar itu integral dipecah. Kesalahan umum: memilih selang yang membuat batas menjadi terbalik lalu menukarnya tanpa menyesuaikan perhitungan. Keterkaitan: melanjutkan Bab 2 subbab D dan menyiapkan aplikasi panjang busur di Buku 8.
+
+</details>
+
+<details>
+<summary>D. Menggabungkan Substitusi dengan Identitas Pythagoras</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan integral yang menuntut substitusi lebih dahulu lalu penyederhanaan melalui identitas trigonometri. Cakupan: contoh dengan pangkat campuran, contoh yang memerlukan identitas sudut ganda setelah substitusi, dan contoh dengan hasil yang berbentuk logaritma dari fungsi trigonometri. Kedalaman: langkah identitas dipisahkan dari langkah substitusi agar jejak pengerjaan mudah diperiksa. Notasi: penulisan identitas yang dipakai setiap kali dikutip sebagai alasan transformasi. Asumsi dan batas: identitas hanya diterapkan pada selang yang menjaga kesetaraan ungkapan. Kesalahan umum: memakai identitas yang mengubah nilai pada titik tertentu tanpa melaporkan pengecualiannya. Keterkaitan: menjembatani bab ini dengan Bab 8 dan Bab 9 tentang integral trigonometri.
+
+</details>
+
+<details>
+<summary>E. Memilih antara Sinus, Tangen, Sekan, dan Hiperbolik</summary>
+
+**Brief:** Tujuan: pembaca memiliki pedoman pemilihan penggantian yang dapat dipertanggungjawabkan, termasuk alasan memilih bentuk hiperbolik alih-alih trigonometri. Cakupan: tabel keputusan naratif berdasarkan bentuk akar, domain, dan bentuk hasil yang diinginkan, disertai latihan memberi alasan tertulis. Kedalaman: setiap pilihan diuji pada dua soal yang tampak serupa namun domainnya berbeda. Notasi: penulisan batas domain sebagai bagian wajib dari jawaban pemilihan. Asumsi dan batas: pedoman bersifat heuristik dan dapat dilanggar bila hasilnya lebih ringkas; alasan tetap dicatat. Kesalahan umum: memilih penggantian hanya karena familiar, lalu bekerja lebih panjang tanpa manfaat. Keterkaitan: menutup rangkaian substitusi dan menyerahkan keputusan besar pemilihan teknik ke Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Integrasi Parsial: Rumus & Intuisi</strong></summary>
+
+**Fokus:** Menurunkan rumus integrasi parsial dari aturan hasil kali dan memakainya untuk integran berbentuk hasil kali fungsi berbeda jenis.
+
+**Capaian:** Pembaca mampu memilih u dan dv secara beralasan, menerapkan rumus pada integral tak tentu maupun tentu, dan menilai kapan pemilihan perlu ditukar.
+
+**Batas:** Dibatasi pada penerapan langsung dan pemilihan awal; siklus, pengulangan bertingkat, dan rumus reduksi pembuka dibahas di Bab 7 dan Bab 15.
+
+<details>
+<summary>A. Membalik Aturan Hasil Kali</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan rumus integrasi parsial secara mandiri dari aturan turunan hasil kali. Cakupan: penurunan langkah demi langkah, penulisan rumus tak tentu dan rumus tentu, serta satu contoh pembuka yang dikerjakan lengkap. Kedalaman: penekanan pada peran memindahkan kesulitan dari satu integral ke integral yang lebih sederhana, bukan pada hafalan bentuk rumus. Notasi: penulisan rumus dengan u, dv, du, dan v serta penempatan batas pada bentuk tentu. Asumsi dan batas: berlaku bila kedua fungsi mempunyai turunan kontinu pada selang yang dipakai. Kesalahan umum: menuliskan rumus terbalik sehingga integral menjadi lebih rumit daripada integran asal. Keterkaitan: melanjutkan perkakas Bab 1 subbab B dan menjadi dasar Bab 7 serta Bab 15.
+
+</details>
+
+<details>
+<summary>B. Memilih u dan dv dengan Alasan yang Terukur</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih u dan dv memakai alasan yang dinyatakan sebelum perhitungan, bukan menebak. Cakupan: kriteria berupa tingkat kesulitan antiturunan dv, penyederhanaan bentuk setelah diturunkan, dan kemungkinan integral baru lebih mudah. Kedalaman: kriteria diuji pada integran yang pemilihan awal ternyata kurang tepat, lalu diperbaiki. Notasi: penulisan daftar u dan dv sebagai langkah tersendiri sebelum rumus dipakai. Asumsi dan batas: kriteria bersifat heuristik; hasil pengerjaan tetap menjadi penentu akhir. Kesalahan umum: memilih u yang turunannya tidak menyederhana sehingga integral baru tetap sulit. Keterkaitan: menyiapkan siklus dan pengulangan pada Bab 7 serta menjadi bahan pohon keputusan Bab 14.
+
+</details>
+
+<details>
+<summary>C. Integrasi Parsial Berulang untuk Polinom dan Eksponensial</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan integrasi parsial berulang sampai polinom habis atau integral baru kembali ke bentuk semula. Cakupan: contoh dengan polinom berderajat rendah dan menengah, penggunaan aturan berulang secara sistematis, dan pencatatan integral sisa pada setiap langkah. Kedalaman: ditunjukkan bagaimana derajat polinom menentukan banyaknya langkah dan kapan pengulangan harus berhenti. Notasi: penomoran langkah dan penulisan integral sisa secara eksplisit. Asumsi dan batas: berhenti ketika integral sisa sudah termasuk daftar antiturunan dasar di Bab 1. Kesalahan umum: salah mengulang penempatan u pada langkah kedua sehingga terjadi pengembalian ke bentuk awal. Keterkaitan: melanjutkan subbab A dan B, serta membuka jalan ke rumus reduksi Bab 15.
+
+</details>
+
+<details>
+<summary>D. Batas Evaluasi pada Integrasi Parsial Tentu</summary>
+
+**Brief:** Tujuan: pembaca dapat mengevaluasi suku hasil kali pada batas dengan benar tanpa mengulang perhitungan antiturunan yang sama. Cakupan: contoh dengan batas nol dan batas yang memuat eksponen, contoh dengan suku batas lenyap, dan contoh dengan suku batas yang justru menjadi inti jawaban. Kedalaman: penekanan pada pajak waktu berupa pencatatan suku batas sebelum perhitungan integral sisa. Notasi: penulisan kurung siku evaluasi batas secara konsisten. Asumsi dan batas: aturan tentu hanya sah bila kedua fungsi dan turunannya kontinu pada selang tertutup. Kesalahan umum: mengevaluasi suku batas dengan antiturunan yang salah atau melupakan tanda negatif pada rumus. Keterkaitan: menyiapkan aplikasi pada nilai rata-rata dan usaha di Buku 8.
+
+</details>
+
+<details>
+<summary>E. Tabel Ringkas Pasangan u dan dv serta Batasnya</summary>
+
+**Brief:** Tujuan: pembaca memiliki rujukan ringkas pasangan u dan dv yang lazim berhasil, lengkap dengan penanda kapan pola itu gagal. Cakupan: pasangan untuk polinom, logaritma, invers trigonometri, eksponen, dan fungsi trigonometri, beserta alasan pemilihannya. Kedalaman: disertakan contoh tandingan yang membuat pola ringkas ini justru menambah panjang pengerjaan. Notasi: penyajian daftar dalam bentuk kalimat dan notasi, bukan tabel, mengikuti konvensi produksi buku. Asumsi dan batas: pola hanya berlaku bila integran berbentuk hasil kali dua keluarga fungsi yang jelas. Kesalahan umum: memakai pola hafalan pada integran yang salah satunya merupakan fungsi komposisi. Keterkaitan: menutup bab dan menyiapkan Bab 7 tentang siklus serta Bab 14 tentang strategi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Parsial Lanjutan & Siklus</strong></summary>
+
+**Fokus:** Menangani integrasi parsial yang membentuk siklus, memerlukan pengulangan bertingkat, atau berpadu dengan rumus reduksi.
+
+**Capaian:** Pembaca mampu menyelesaikan integral siklis melalui penyusunan persamaan, menangani pengulangan bertingkat, dan memilih arah penyelesaian yang mengakhiri perhitungan.
+
+**Batas:** Fokus pada pengelolaan siklus dan pengulangan; penurunan rumus reduksi yang lengkap sebagai daftar rujukan dibahas di Bab 15.
+
+<details>
+<summary>A. Integral Siklis yang Mengandung Sinus dan Kosinus</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan integral yang kembali ke bentuk asal setelah dua kali integrasi parsial dengan menyusun persamaan untuk integral tersebut. Cakupan: contoh dengan hasil kali eksponen dan sinus, langkah penamaan integral asal sebagai I, serta penyelesaian persamaan untuk memperoleh I. Kedalaman: ditunjukkan mengapa dua kali pemilihan arah yang sama justru menutup siklus, dan apa yang terjadi bila arah ditukar. Notasi: penulisan I sebagai lambang integral asal dan penulisan ulang persamaan akhir tanpa sisa lambang integral. Asumsi dan batas: berlaku bila penukaran tidak mengubah integran; bila berubah, arah pemilihan harus disesuaikan. Kesalahan umum: berhenti pada persamaan yang memuat I lalu menyatakan integral tidak dapat diselesaikan. Keterkaitan: melanjutkan Bab 6 dan menyiapkan kombinasi eksponen serta trigonometri di subbab B.
+
+</details>
+
+<details>
+<summary>B. Siklus dengan Eksponen dan Trigonometri</summary>
+
+**Brief:** Tujuan: pembaca dapat mengelola siklus yang muncul ketika integran memuat eksponen dan sinus atau kosinus sekaligus. Cakupan: penyelesaian lengkap satu contoh siklus, pemeriksaan kebenaran melalui diferensiasi, dan pemakaian hasil untuk integral tentu dengan batas khusus. Kedalaman: ditampilkan bentuk jawaban akhir yang memuat eksponen dikalikan kombinasi sinus dan kosinus sebagai pola yang bisa diantisipasi. Notasi: penulisan koefisien pada penyelesaian persamaan siklus secara eksplisit. Asumsi dan batas: hasil hanya berlaku pada rentang parameter tempat eksponen terdefinisi baik. Kesalahan umum: membagi dengan faktor yang memuat parameter tanpa memeriksa kasus khusus nilainya. Keterkaitan: menopang Bab 15 dan menjadi contoh khas integran yang tidak selesai dengan satu langkah parsial.
+
+</details>
+
+<details>
+<summary>C. Parsial Berulang dengan Rumus Reduksi Awal</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun hubungan antar integral berpangkat berbeda melalui integrasi parsial, sebagai pengantar rumus reduksi. Cakupan: penurunan hubungan untuk pangkat sinus, kosinus, dan bentuk yang memuat logaritma berpangkat. Kedalaman: hubungan antar pangkat dinyatakan sebagai rantai yang dapat ditelusuri dari pangkat tinggi ke pangkat dasar. Notasi: penulisan I_{n} untuk integral dengan parameter pangkat n dan penulisan hubungan antar I_{n}. Asumsi dan batas: hubungan berlaku untuk pangkat bulat positif; pangkat pecahan diperiksa terpisah. Kesalahan umum: salah menempatkan faktor pangkat pada suku batas sehingga hubungan antar pangkat bergeser. Keterkaitan: menjadi fondasi Bab 15 dan dipakai kembali pada deret Taylor di Buku 10.
+
+</details>
+
+<details>
+<summary>D. Parsial pada Integral yang Memuat Logaritma dan Invers Trigonometri</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani integran yang memuat logaritma atau invers trigonometri dengan memilih bagian tersebut sebagai u dan sisa integran sebagai dv. Cakupan: contoh antiturunan logaritma, contoh antiturunan invers sinus dan invers tangen, serta contoh berpangkat. Kedalaman: ditunjukkan mengapa pemilihan terbalik membuat perhitungan gagal dan bagaimana mengenalinya lebih cepat. Notasi: penulisan turunan logaritma dan turunan invers trigonometri yang dipakai pada langkah du. Asumsi dan batas: berlaku pada domain tempat logaritma dan invers trigonometri terdefinisi; batas domain dilaporkan pada jawaban. Kesalahan umum: menempatkan logaritma sebagai dv sehingga antiturunannya malah menambah rumit. Keterkaitan: memperluas Bab 6 subbab E dan menyiapkan tabel integral pada Bab 15.
+
+</details>
+
+<details>
+<summary>E. Menghindari Siklus Tak Berujung dan Memilih Arah Penyelesaian</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tanda-tanda siklus yang tidak akan menutup dan memilih tindakan alternatif. Cakupan: diagnosa berupa integral baru yang lebih rumit, pengembalian ke bentuk semula tanpa persamaan, dan pemilihan substitusi alternatif. Kedalaman: disertakan dua pekerjaan lengkap, satu yang berakhir pada persamaan siklus dan satu yang harus dialihkan ke substitusi. Notasi: penulisan ulang alasan pengalihan sebagai catatan keputusan yang boleh dibaca kembali. Asumsi dan batas: keputusan mengalihkan metode dinyatakan sebagai bagian dari jawaban, bukan dihapus dari pekerjaan. Kesalahan umum: melanjutkan pengulangan yang sama berulang kali karena menganggap lebih banyak langkah berarti lebih benar. Keterkaitan: menyiapkan penalaran pemilihan teknik pada Bab 14 dan Bab 17.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Integral Fungsi Trigonometri I: Kuadrat</strong></summary>
+
+**Fokus:** Mengintegralkan pangkat sinus, kosinus, tangen, sekAN, dan pasangan resiprokalnya dengan fokus pada bentuk kuadrat.
+
+**Capaian:** Pembaca mampu memilih identitas yang tepat menurut struktur pangkat dan menyelesaikan integral trigonometri berbentuk kuadrat secara sistematis.
+
+**Batas:** Dibatasi pada pangkat sederhana dan kuadrat; produk antar sudut berbeda, pangkat campuran tinggi, dan pengantar pendekatan rasional ada di Bab 9 dan Bab 12.
+
+<details>
+<summary>A. Pangkat Genap Sinus dan Kosinus dengan Sudut Ganda</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan integran pangkat genap sinus dan kosinus menjadi bentuk yang dapat diintegralkan melalui identitas sudut ganda. Cakupan: penurunan identitas setengah sudut, penggunaannya berulang untuk pangkat empat dan enam, serta penanganan koefisien. Kedalaman: ditunjukkan bahwa tugas utama adalah mengubah pangkat menjadi jumlah suku berpangkat satu. Notasi: penulisan sin^{2} x dan cos^{2} x dalam bentuk setengah sudut beserta pemeriksaan cepat melalui nilai rata-rata pada satu periode. Asumsi dan batas: berlaku untuk pangkat genap positif; pangkat ganjil ditangani pada subbab B. Kesalahan umum: menggunakan identitas sudut ganda tanpa menyesuaikan koefisien sehingga hasilnya meleset faktor dua. Keterkaitan: melanjutkan Bab 5 subbab D dan menyiapkan subbab B serta Bab 9.
+
+</details>
+
+<details>
+<summary>B. Pangkat Ganjil Sinus dan Kosinus melalui Pemisahan Satu Faktor</summary>
+
+**Brief:** Tujuan: pembaca dapat memisahkan satu faktor fungsi untuk mengubah integran menjadi bentuk yang dapat disubstitusi. Cakupan: pemisahan satu faktor sinus atau kosinus, pemakaian identitas Pythagoras pada sisa pangkat genap, dan penyelesaian melalui substitusi. Kedalaman: ditunjukkan keuntungan memperlakukan pangkat ganjil sebagai kasus yang lebih sederhana dibanding pangkat genap. Notasi: penulisan ulang pangkat sebagai hasil kali faktor tunggal dikalikan pangkat genap. Asumsi dan batas: pemisahan hanya berlaku bila sekurang-kurangnya satu pangkat ganjil; bila keduanya genap, kembali ke subbab A. Kesalahan umum: memisahkan faktor dari fungsi yang salah, sehingga substitusi tidak menghapus seluruh variabel lama. Keterkaitan: memakai kembali substitusi Bab 2 dan menutup rangkaian kuadrat bersama subbab A.
+
+</details>
+
+<details>
+<summary>C. Kuadrat Tangen dan Sekan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengintegralkan tangen kuadrat dan sekan kuadrat memakai identitas Pythagoras dan antiturunan dasar. Cakupan: contoh antiturunan tangen kuadrat, sekan kuadrat, dan bentuk kuadrat yang dikombinasikan dengan konstanta atau pengali sudut. Kedalaman: setiap hasil diperiksa melalui diferensiasi, terutama karena tanda pada antiturunan tangen sering keliru. Notasi: penulisan tan^{2} x sebagai selisih sekan kuadrat dan satu. Asumsi dan batas: berlaku pada selang yang tidak memuat titik singular tangen atau sekan. Kesalahan umum: menuliskan antiturunan tangen tanpa nilai mutlak pada logaritma sekan. Keterkaitan: melanjutkan subbab A dan B serta menyiapkan pangkat lebih tinggi di Bab 9.
+
+</details>
+
+<details>
+<summary>D. Kuadrat Kotangen dan Kosekan</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani kuadrat kotangen dan kosekan dengan pola yang sejajar namun tandanya berbeda. Cakupan: penggunaan identitas Pythagoras resiprokal, contoh dengan pengali sudut, serta kaitan hasil dengan logaritma sinus dan kosekan. Kedalaman: ditampilkan perbandingan berdampingan tangen–sekan dan kotangen–kosekan agar simetri tandanya terlihat. Notasi: penulisan csc^{2} x dan cot^{2} x beserta identitas penghubungnya. Asumsi dan batas: berlaku pada selang yang tidak memuat titik singular fungsi resiprokal trigonometri. Kesalahan umum: menukar tanda pada antiturunan kotangen dan melupakan nilai mutlak pada logaritma. Keterkaitan: melengkapi peta empat fungsi trigonometri pada bab ini dan menyiapkan Bab 9.
+
+</details>
+
+<details>
+<summary>E. Memilih Identitas melalui Struktur Pangkat</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan identitas yang dipakai hanya dengan membaca struktur pangkat integran. Cakupan: pedoman empat kasus utama, yaitu keduanya genap, salah satu ganjil, memuat faktor sekan kuadrat, dan memuat faktor sekan ganjil. Kedalaman: pedoman diuji pada sepuluh integran ringkas dengan pengerjaan tertulis. Notasi: penulisan identitas dan substitusi sebagai dua langkah terpisah dengan alasan masing-masing. Asumsi dan batas: pedoman berlaku untuk pangkat bulat; pangkat pecahan dan bentuk rasional diperiksa melalui Bab 12. Kesalahan umum: memilih substitusi lebih dahulu lalu mencari identitas yang menopangnya. Keterkaitan: menjadi ringkasan bab ini dan bekal langsung bagi Bab 9 dan Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Integral Fungsi Trigonometri II: Produk & Campuran</strong></summary>
+
+**Fokus:** Mengintegralkan produk sinus dan kosinus dengan sudut berbeda serta campuran pangkat tangen, sekAN, kotangen, dan kosekan.
+
+**Capaian:** Pembaca mampu memakai identitas perkalian ke penjumlahan, menangani pangkat campuran secara berurutan, dan mengenali kapan pendekatan rasional diperlukan.
+
+**Batas:** Berhenti pada pengantar bentuk rasional trigonometri; langkah lengkap substitusi setengah sudut ada di Bab 12, dan rumus reduksi pangkat tinggi ada di Bab 15.
+
+<details>
+<summary>A. Produk Sinus dan Kosinus dengan Sudut Berbeda</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah produk fungsi trigonometri bersudut berbeda menjadi jumlah suku yang mudah diintegralkan. Cakupan: identitas perkalian ke penjumlahan untuk kombinasi sinus–sinus, kosinus–kosinus, dan sinus–kosinus, termasuk pemeriksaan melalui nilai pada titik tertentu. Kedalaman: ditunjukkan bahwa hasil akhir berupa jumlah antiturunan sederhana, sehingga kesalahan biasanya terletak pada koefisien identitas. Notasi: penulisan identitas perkalian ke penjumlahan dengan koefisien setengah dan penulisan sudut gabungan. Asumsi dan batas: berlaku untuk sudut berbentuk kelipatan linear; sudut yang tidak linear perlu penyesuaian. Kesalahan umum: menukar pasangan sudut pada identitas sehingga tanda hasil berlawanan. Keterkaitan: memanfaatkan subbab D Bab 5 dan menyiapkan subbab berikutnya tentang campuran pangkat.
+
+</details>
+
+<details>
+<summary>B. Produk Tangen–Sekan dan Kotangen–Kosekan dengan Pangkat Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani produk pangkat tangen dengan sekAN dan pasangan resiprokalnya melalui aturan pemisahan yang terurut. Cakupan: aturan untuk pangkat sekAN genap, pangkat tangen ganjil, pangkat sekAN ganjil, dan kasus yang memerlukan integrasi parsial. Kedalaman: urutan pemeriksaan dinyatakan sebagai langkah baku, bukan pilihan bebas, agar hasilnya dapat direproduksi. Notasi: penulisan tan^{m} x sec^{n} x dan penulisan substitusi u = tan x atau u = sec x sesuai kasus. Asumsi dan batas: untuk pangkat sekAN ganjil murni, perhitungan biasanya lebih panjang dan harus diselesaikan dengan integrasi parsial. Kesalahan umum: memaksakan substitusi tan x pada kasus yang hanya cocok dengan substitusi sec x. Keterkaitan: memperluas Bab 8 subbab C dan D serta menyiapkan Bab 15 subbab C.
+
+</details>
+
+<details>
+<summary>C. Pola Berulang pada Pangkat Tangen dan Sekan</summary>
+
+**Brief:** Tujuan: pembaca dapat menelusuri pola berulang yang muncul ketika pangkat tangen atau sekAN dikurangi dua demi dua. Cakupan: penurunan hubungan antar pangkat tangen, penggunaan identitas Pythagoras, dan penulisan hasil akhir sebagai rantai yang berhenti di pangkat dasar. Kedalaman: ditunjukkan bagaimana pola yang sama akan muncul kembali sebagai rumus reduksi pada Bab 15. Notasi: penulisan indeks pangkat dan penulisan hubungan antar integral berpangkat. Asumsi dan batas: pola berlaku untuk pangkat bulat positif dengan selang yang menghindari titik singular. Kesalahan umum: berhenti pada pangkat negatif tanpa menyesuaikan bentuk fungsi yang dipakai. Keterkaitan: menyiapkan Bab 15 dan menjadi contoh khas dari pengelolaan siklus di Bab 7.
+
+</details>
+
+<details>
+<summary>D. Antiturunan Sekan Tunggal dan Kosekan Tunggal</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan antiturunan sekAN dan kosekan tanpa tabel melalui perkalian bentuk sekawan dan substitusi. Cakupan: penurunan antiturunan sekAN melalui perkalian dengan pecahan bernilai satu, langkah substitusi yang dihasilkan, serta bentuk sejajar untuk kosekan. Kedalaman: setiap bentuk disertai pemeriksaan melalui diferensiasi dan catatan nilai mutlak pada logaritma. Notasi: penulisan bentuk sejajar sekAN–tangen dan kosekan–kotangen sebagai penghubung ke hasil akhir. Asumsi dan batas: berlaku pada selang yang menghindari titik singular, dengan hasil berupa logaritma nilai mutlak. Kesalahan umum: memakai rumus antiturunan sekAN tanpa nilai mutlak lalu kehilangan domain keberlakuan. Keterkaitan: melengkapi daftar antiturunan Bab 1 subbab B dan menyiapkan Bab 12.
+
+</details>
+
+<details>
+<summary>E. Campuran Rasional Trigonometri: Pengantar ke Pendekatan Setengah Sudut</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali integran berbentuk pecahan fungsi trigonometri yang tidak ditangani identitas biasa dan memutuskan perlunya pendekatan rasional. Cakupan: contoh pecahan sederhana yang dapat diatasi manipulasi langsung, contoh yang menuntut substitusi setengah sudut, dan alasan mengapa bentuk rasional lebih mudah. Kedalaman: dibahas perbedaan penanganan untuk penyebut berbentuk jumlah dan selisih fungsi trigonometri. Notasi: penulisan pecahan trigonometri dan penanda kesiapan untuk penggantian variabel tunggal. Asumsi dan batas: pembahasan dibatasi sebagai pengantar; langkah teknis penuh ada di Bab 12. Kesalahan umum: mencoba identitas Pythagoras pada bentuk yang sebenarnya menuntut penggantian rasional. Keterkaitan: membuka jalan ke Bab 12 dan menyiapkan Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Fraksi Parsial: Pendekatan</strong></summary>
+
+**Fokus:** Menguraikan pecahan rasional menjadi jumlah pecahan sederhana agar dapat diintegralkan.
+
+**Capaian:** Pembaca mampu memastikan pecahan dalam bentuk proper, menyusun bentuk penguraian, menentukan koefisien, dan memeriksa hasil penguraian sebelum mengintegralkan.
+
+**Batas:** Dibatasi pada faktor linear berbeda dan penguraian dasar; faktor berulang, faktor kuadrat tak teruraikan, dan pembagian polinom untuk pecahan tak proper diuraikan di Bab 11.
 
 <details>
 <summary>A. Menjadikan Pecahan Rasional Proper</summary>
 
-**Brief:** Sebelum dekomposisi, lakukan pembagian polinom bila derajat pembilang sekurang-kurangnya derajat penyebut. Sertakan identifikasi faktor penyebut real; latihan meminta domain asal dan hasil bagi polinom dicatat agar pecahan proper tersisa.
+**Brief:** Tujuan: pembaca dapat memastikan pecahan rasional berbentuk proper sebelum memilih penguraian. Cakupan: pembagian polinom panjang bila derajat pembilang lebih besar atau sama dengan penyebut, penulisan ulang sebagai polinom ditambah pecahan proper, dan contoh pembagian berderajat rendah. Kedalaman: ditunjukkan bahwa penguraian fraksi parsial hanya sah untuk pecahan proper, sehingga langkah ini tidak boleh dilewati. Notasi: penulisan hasil pembagian sebagai bagian polinom ditambah sisa yang dibagi penyebut. Asumsi dan batas: penyebut tidak boleh polinom nol dan derajat diperiksa sebelum langkah berikutnya. Kesalahan umum: langsung menuliskan bentuk penguraian pada pecahan tak proper sehingga model koefisiennya tidak konsisten. Keterkaitan: melanjutkan Bab 3 subbab B dan C, serta menjadi langkah pertama alur penguraian bab ini.
 
 </details>
 
 <details>
 <summary>B. Faktor Linear Berbeda pada Penyebut</summary>
 
-**Brief:** Untuk penyebut (x−a)(x−b), tulis A/(x−a)+B/(x−b), samakan pembilang, dan tentukan koefisien dengan substitusi atau pencocokan. Integralkan menjadi logaritma dengan nilai mutlak pada interval yang tidak melintasi kutub.
+**Brief:** Tujuan: pembaca dapat memfaktorkan penyebut menjadi faktor linear berbeda dan menuliskan bentuk penguraian yang lengkap. Cakupan: penulisan bentuk penguraian dengan satu konstanta tak diketahui untuk setiap faktor, penyamaan penyebut, dan contoh dua serta tiga faktor. Kedalaman: ditunjukkan bahwa jumlah pecahan parsial harus sama dengan derajat penyebut agar sistem koefisiennya menentukan solusi tunggal. Notasi: penulisan koefisien A, B, dan seterusnya beserta persamaan penyamaan pembilang. Asumsi dan batas: berlaku bila penyebut terfaktor penuh atas bilangan real menjadi faktor linear berbeda. Kesalahan umum: menuliskan satu pecahan untuk dua faktor berbeda sehingga koefisien tidak dapat ditentukan. Keterkaitan: menjadi pola dasar yang diperluas pada Bab 11.
 
 </details>
 
 <details>
-<summary>C. Faktor Linear Berulang dan Deret Pecahan yang Wajib Lengkap</summary>
+<summary>C. Menyusun Bentuk Umum dan Menyamakan Koefisien</summary>
 
-**Brief:** Untuk (x−a)ᵐ, masukkan A₁/(x−a)+…+Aₘ/(x−a)ᵐ; jangan melewatkan pangkat antara. Kerjakan faktor pangkat tiga, integralkan tiap suku termasuk logaritma untuk pangkat satu, dan verifikasi dengan menyatukan kembali pecahan.
-
-</details>
-
-<details>
-<summary>D. Faktor Kuadrat Tak Teruraikan dan Pembilang Linear</summary>
-
-**Brief:** Untuk faktor kuadrat irreduksibel x²+px+q, gunakan (Ax+B)/(x²+px+q); ulangi bentuk bertingkat untuk faktor kuadrat berulang. Pisahkan turunan penyebut dari sisa konstanta agar logaritma dan arctan muncul dengan syarat diskriminan yang tepat.
+**Brief:** Tujuan: pembaca dapat menyusun sistem persamaan linear dari penyamaan koefisien dan menyelesaikannya secara sistematis. Cakupan: penjabaran ruas kanan penguraian, pengelompokan menurut pangkat, dan penyelesaian sistem dua sampai empat variabel. Kedalaman: ditunjukkan cara memeriksa solusi dengan menggantikan nilai koefisien kembali ke bentuk penguraian. Notasi: penulisan sistem persamaan secara berurutan dan penulisan matriks koefisien sebagai alternatif penyelesaian. Asumsi dan batas: berlaku untuk penyebut dengan faktor berbeda; kasus khusus seperti faktor yang muncul berulang memerlukan tambahan pada Bab 11. Kesalahan umum: salah mengelompokkan suku sejenis ketika menjabarkan sehingga sistem persamaannya keliru satu tanda. Keterkaitan: memakai kembali keterampilan aljabar Bab 1 subbab D dan menyiapkan subbab D.
 
 </details>
 
 <details>
-<summary>E. Menyelesaikan Koefisien dan Memeriksa Dekomposisi Campuran</summary>
+<summary>D. Menyelesaikan Koefisien melalui Substitusi Nilai Akar</summary>
 
-**Brief:** Latih dekomposisi dengan faktor linear dan kuadrat sekaligus, gunakan koefisien tak tentu, lalu samakan pembilang untuk memeriksa semua konstanta. Minta pembaca menguji satu nilai yang bukan kutub dan mendiferensiasi hasil integral akhir.
+**Brief:** Tujuan: pembaca dapat mempercepat penentuan koefisien dengan menyubstitusikan nilai yang membuat faktor bernilai nol. Cakupan: penggunaan metode nilai akar untuk penyebut berfaktor linear berbeda, perbandingannya dengan metode penyamaan koefisien, dan pemilihan metode yang lebih ringkas menurut bentuk soal. Kedalaman: ditunjukkan kapan metode nilai akar gagal dan penyamaan koefisien harus dipakai, khususnya pada faktor berulang. Notasi: penulisan substitusi nilai akar secara eksplisit pada persamaan penyamaan pembilang. Asumsi dan batas: metode ini sah karena persamaan berlaku untuk semua nilai variabel, bukan hanya pada akar. Kesalahan umum: menyubstitusikan nilai akar lalu mengabaikan suku lain yang ikut lenyap sehingga koefisien lain terhitung salah. Keterkaitan: menjadi teknik pengelolaan koefisien yang dipakai ulang di Bab 11.
+
+</details>
+
+<details>
+<summary>E. Memeriksa Hasil Penguraian sebelum Mengintegralkan</summary>
+
+**Brief:** Tujuan: pembaca membiasakan pemeriksaan penguraian sebelum mengintegralkan agar kesalahan koefisien tidak menular ke hasil akhir. Cakupan: cara memeriksa dengan menyatukan kembali pecahan parsial, memeriksa nilai pada beberapa titik, dan memeriksa derajat serta jumlah suku. Kedalaman: ditampilkan satu penguraian dengan koefisien keliru beserta cara pemeriksaan yang menangkapnya. Notasi: penulisan langkah pemeriksaan sebagai bagian dari pekerjaan resmi, bukan catatan tambahan. Asumsi dan batas: pemeriksaan tidak menggantikan verifikasi hasil integrasi melalui diferensiasi. Kesalahan umum: menganggap penguraian benar hanya karena tampak rapi secara aljabar. Keterkaitan: menjadi kebiasaan wajib yang menyertai Bab 11 dan dipakai ulang di Bab 15.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Strategi integrasi dan integral yang tidak memiliki antiturunan elementer</strong></summary>
+<summary><strong>Bab 11: Fraksi Parsial Lanjutan</strong></summary>
+
+**Fokus:** Memperluas penguraian fraksi parsial ke faktor berulang, faktor kuadrat tak teruraikan, dan pecahan tak proper berderajat tinggi.
+
+**Capaian:** Pembaca mampu menuliskan penguraian lengkap untuk penyebut campuran, menentukan koefisiennya, menuntaskan integrasi, dan menangani pecahan tak proper.
+
+**Batas:** Tetap pada pecahan rasional satu variabel; integran rasional yang memuat akar dibahas di Bab 3 dan bentuk rasional trigonometri di Bab 12.
+
+<details>
+<summary>A. Faktor Linear Berulang dan Deret Pecahan yang Wajib Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan deret pecahan parsial yang lengkap untuk faktor linear berulang dengan pangkat menaik dari satu hingga pangkat tertinggi. Cakupan: penulisan bentuk deret pecahan, contoh faktor berulang pangkat tiga, dan penentuan koefisien melalui penyamaan koefisien. Kedalaman: ditunjukkan akibat kelalaian menuliskan pangkat bawah, yaitu sistem persamaan yang tidak memiliki solusi. Notasi: penulisan indeks pangkat pada setiap pecahan parsial dan penulisan pembilang konstan untuk faktor linear. Asumsi dan batas: berlaku pada penyebut berfaktor linear berulang; faktor tak teruraikan ditangani pada subbab B. Kesalahan umum: menuliskan hanya satu pecahan untuk faktor berulang sehingga koefisien salah. Keterkaitan: melanjutkan Bab 10 subbab B dan menyiapkan integrasi hasil penguraian pada subbab C.
+
+</details>
+
+<details>
+<summary>B. Faktor Kuadrat Tak Teruraikan dan Pembilang Linear</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani faktor kuadrat yang tidak dapat difaktorkan atas bilangan real dengan menuliskan pembilang linear. Cakupan: bentuk penguraian untuk faktor kuadrat tunggal dan berulang, perbedaan perlakuan dengan faktor linear, serta penjelasan mengapa pembilang harus linear. Kedalaman: ditunjukkan langkah lanjutan berupa melengkapkan kuadrat agar hasil integrasinya memuat logaritma dan arctangen. Notasi: penulisan pembilang berbentuk Bx + C pada pecahan bersangkutan. Asumsi dan batas: diskriminan faktor selalu negatif; bila dapat difaktorkan, aturan faktor linear yang berlaku. Kesalahan umum: menuliskan pembilang konstan pada faktor kuadrat sehingga sistem koefisien kehilangan solusi. Keterkaitan: memakai kembali Bab 4 subbab B untuk bentuk hasil dan menyiapkan Bab 15.
+
+</details>
+
+<details>
+<summary>C. Menuntaskan Integrasi setelah Penguraian Campuran</summary>
+
+**Brief:** Tujuan: pembaca dapat mengintegralkan hasil penguraian yang memuat faktor linear, faktor berulang, dan faktor kuadrat sekaligus. Cakupan: contoh lengkap dengan tiga jenis faktor, penanganan suku berpangkat negatif, dan penulisan hasil akhir dalam satu ekspresi yang rapi. Kedalaman: setiap suku diintegralkan secara terpisah lebih dahulu, baru digabungkan agar kesalahan mudah dilacak. Notasi: penulisan logaritma nilai mutlak untuk suku linear dan bentuk arctangen untuk suku kuadrat. Asumsi dan batas: selang integrasi tidak memuat titik yang membuat penyebut bernilai nol. Kesalahan umum: melupakan nilai mutlak pada logaritma dan salah menuliskan faktor koefisien pada suku berpangkat negatif. Keterkaitan: menutup rangkaian penguraian dasar bersama Bab 10 dan menyiapkan bab jebakan teknik.
+
+</details>
+
+<details>
+<summary>D. Kombinasi dengan Substitusi untuk Menuntaskan Integral</summary>
+
+**Brief:** Tujuan: pembaca dapat memadukan penguraian fraksi parsial dengan substitusi ketika integran mula-mula bukan pecahan rasional murni. Cakupan: contoh dengan penggantian variabel lebih dahulu, contoh dengan penyederhanaan aljabar sebelum penguraian, dan pemeriksaan kelayakan urutan langkah. Kedalaman: ditunjukkan dua urutan pengerjaan pada soal yang sama untuk menilai urutan mana yang lebih hemat langkah. Notasi: penulisan variabel bantu secara konsisten dan penulisan kembali ke variabel asal di akhir. Asumsi dan batas: penggantian hanya sah pada domain yang menjaga kesetaraan integran. Kesalahan umum: melakukan penguraian lebih dahulu pada integran yang sebenarnya menjadi rasional hanya setelah substitusi, sehingga pekerjaan menjadi jauh lebih berat. Keterkaitan: menjembatani Bab 3 dan Bab 10, serta menyiapkan keputusan urutan pada Bab 14.
+
+</details>
+
+<details>
+<summary>E. Pecahan Tak Proper Berderajat Tinggi dan Pembagian Polinom</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani pecahan dengan derajat pembilang jauh lebih tinggi melalui pembagian polinom yang tertata. Cakupan: pembagian polinom derajat tinggi, penulisan hasil sebagai polinom ditambah pecahan proper, dan integrasi polinom hasil bagi. Kedalaman: ditunjukkan pemeriksaan derajat sisa untuk memastikan bahwa pecahan sisa benar-benar proper. Notasi: penulisan hasil pembagian dengan menyertakan pangkat yang berkurang secara berurutan, termasuk suku yang koefisiennya nol. Asumsi dan batas: pembagian dilakukan atas bilangan real dan penyebut tetap tidak boleh nol. Kesalahan umum: melewatkan suku berkoefisien nol sehingga hasil pembagian bergeser derajatnya. Keterkaitan: memperluas Bab 10 subbab A dan menutup rangkaian fraksi parsial pada buku ini.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Substitusi Weierstrass & Bentuk Khusus</strong></summary>
+
+**Fokus:** Menangani integran rasional terhadap fungsi trigonometri serta bentuk khusus melalui penggantian variabel tunggal.
+
+**Capaian:** Pembaca mampu menerapkan substitusi setengah sudut beserta rumus turunannya, menangani kasus khusus dan batasnya, serta memilih penggantian khusus yang paling ringkas.
+
+**Batas:** Dibatasi pada penggantian variabel rasional; teknik trigonometri berbasis identitas tetap dibahas di Bab 8 dan Bab 9, sedangkan rumus reduksi pangkat tinggi ada di Bab 15.
+
+<details>
+<summary>A. Substitusi t = tan(x/2) dan Rumus Turunannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan dan memakai rumus penggantian setengah sudut untuk sinus, kosinus, dan dx. Cakupan: penurunan sin x, cos x, dan dx dalam t melalui segitiga bantu setengah sudut, serta contoh penyelesaian integral sederhana. Kedalaman: penekanan pada pemahaman bahwa penggantian ini mengubah integran trigonometri menjadi fungsi rasional murni. Notasi: penulisan t = tan(x/2), penulisan sin x = 2t/(1+t^{2}), dan cos x = (1−t^{2})/(1+t^{2}). Asumsi dan batas: penggantian tidak berlaku pada titik yang membuat tangen setengah sudut tidak terdefinisi; titik tersebut diperiksa terpisah. Kesalahan umum: melupakan faktor pada dx sehingga hasil akhir salah faktor dua. Keterkaitan: melanjutkan Bab 9 subbab E dan menjadi bekal Bab 15.
+
+</details>
+
+<details>
+<summary>B. Integrasi Fungsi Rasional terhadap Sinus dan Kosinus</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan integral pecahan yang memuat sinus dan kosinus melalui penggantian setengah sudut. Cakupan: contoh penyebut berbentuk jumlah fungsi, selisih fungsi, dan bentuk yang memuat konstanta; penyelesaian lengkap sampai pengembalian variabel. Kedalaman: ditunjukkan bahwa setelah penggantian, seluruh pekerjaan menjadi penguraian fraksi parsial biasa. Notasi: penulisan integran hasil penggantian sebagai fungsi rasional dalam t sebelum penguraian. Asumsi dan batas: berlaku bila bentuk asal benar-benar rasional terhadap sinus dan kosinus; bentuk lain dipisahkan pada subbab D. Kesalahan umum: menguraikan fraksi parsial tanpa lebih dahulu memastikan pecahan berbentuk proper. Keterkaitan: menggabungkan Bab 10 dan Bab 11 dengan bab ini, dan menutup kesenjangan integran rasional trigonometri.
+
+</details>
+
+<details>
+<summary>C. Batas dan Kasus Khusus pada Penggantian Setengah Sudut</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani batas integrasi dan titik singular yang muncul akibat penggantian setengah sudut. Cakupan: penanganan batas yang membuat t tak hingga, pemecahan selang pada titik singular, dan contoh integral tentu yang hasilnya berupa nilai khusus. Kedalaman: ditunjukkan cara memeriksa kesahihan hasil melalui sifat simetri fungsi asal. Notasi: penulisan batas dalam t sebagai limit dan penulisan pemecahan selang secara eksplisit. Asumsi dan batas: pada titik yang tidak tertutup penggantian, integral dipecah dan tiap bagian dihitung terpisah. Kesalahan umum: menerapkan penggantian pada selang yang memuat titik singular tanpa memecahnya sehingga hasilnya keliru. Keterkaitan: menyiapkan pembahasan integral tak wajar di Buku 8 dan memperkuat disiplin domain pada Bab 17.
+
+</details>
+
+<details>
+<summary>D. Penggantian Khusus Lain: Tangent Tunggal dan Eksponen</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih penggantian khusus alternatif yang lebih ringkas daripada setengah sudut, seperti penggantian t = tan x atau t = e^{x}. Cakupan: kriteria pemilihan berdasarkan struktur integran, contoh yang jauh lebih pendek dengan penggantian khusus, dan contoh yang tetap menuntut setengah sudut. Kedalaman: ditampilkan perbandingan panjang pengerjaan pada satu integran yang sama melalui dua penggantian. Notasi: penulisan penggantian beserta penyesuaian diferensial dan batas. Asumsi dan batas: setiap penggantian hanya sah pada selang yang menjaga korespondensi satu-satu. Kesalahan umum: memakai penggantian khusus pada bentuk yang menyisakan fungsi trigonometri berpangkat dua sehingga variabelnya tidak benar-benar tunggal. Keterkaitan: menambah koleksi perkakas Bab 14 dan menyiapkan Bab 15.
+
+</details>
+
+<details>
+<summary>E. Membandingkan Penggantian Rasional dengan Manipulasi Identitas</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai apakah penggantian rasional perlu dipakai atau manipulasi identitas justru lebih pendek. Cakupan: contoh yang selesai dua langkah dengan identitas tetapi panjang dengan setengah sudut, contoh sebaliknya, serta pedoman pemilihan. Kedalaman: penilaian dilakukan dengan menuliskan perkiraan panjang pengerjaan sebelum memilih, lalu dibuktikan dengan pengerjaan nyata. Notasi: penulisan dua jalur pengerjaan secara terpisah dengan hasil akhir yang dibandingkan. Asumsi dan batas: pedoman bersifat praktis dan dapat dilanggar bila terbukti lebih ringkas; alasan tetap dicatat. Kesalahan umum: memakai alat berat pada integran yang sederhana hanya karena bentuknya menyerupai contoh di buku. Keterkaitan: menutup bab dan menyiapkan strategi menyeluruh pada Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Diferensial Eksak</strong></summary>
+
+**Fokus:** Mengenali integran yang merupakan turunan total dari suatu ungkapan sehingga dapat diintegralkan tanpa teknik panjang.
+
+**Capaian:** Pembaca mampu memfaktorkan integran menjadi bentuk turunan hasil kali atau turunan fungsi tersusun, memakai faktor integrasi sederhana, dan menjelaskan batas penerapannya.
+
+**Batas:** Dibatasi pada pengenalan pola dan faktor integrasi sederhana satu variabel; teknik substitusi tetap menjadi jalur utama, dan penguraian fraksi parsial tetap dibahas di Bab 10 dan Bab 11.
+
+<details>
+<summary>A. Mengenali Turunan Hasil Kali yang Tersembunyi</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat integran yang sebenarnya berbentuk turunan hasil kali dua fungsi. Cakupan: contoh integran yang memuat kombinasi fungsi dan turunannya, pemeriksaan pola melalui aturan hasil kali, serta penulisan antiturunan langsung. Kedalaman: penekanan pada langkah pengenalan yang menghemat seluruh rangkaian integrasi parsial. Notasi: penulisan integran sebagai d(F(x)) dan penulisan antiturunannya tanpa langkah antara. Asumsi dan batas: pola hanya boleh dipakai setelah dibuktikan dengan menurunkan kembali ungkapan dugaan. Kesalahan umum: menganggap setiap hasil kali sebagai turunan hasil kali, padahal tidak semua integran memiliki pola tersebut. Keterkaitan: menjadi penyederhana bagi hasil Bab 6 dan Bab 7.
+
+</details>
+
+<details>
+<summary>B. Memfaktorkan Integran menjadi Turunan Fungsi Tersusun</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan integran sebagai hasil kali faktor turunan fungsi dalam dan fungsi luar, lalu memakainya untuk antiturunan langsung. Cakupan: contoh dengan eksponen, logaritma, dan fungsi trigonometri tersusun; latihan menuliskan F(x) yang tepat sebelum mengintegralkan. Kedalaman: ditunjukkan bahwa teknik ini adalah versi tercepat dari substitusi yang sudah dipahami pada Bab 2. Notasi: penulisan turunan fungsi tersusun secara lengkap sebagai pembanding integran. Asumsi dan batas: hanya berlaku bila integran benar-benar memuat turunan fungsi dalam secara lengkap, sampai pengali konstan. Kesalahan umum: menuliskan F(x) yang tidak sesuai integran lalu menutupi kekeliruan dengan pengali tambahan. Keterkaitan: menghubungkan kembali Bab 2 dan Bab 6 dalam satu sudut pandang.
+
+</details>
+
+<details>
+<summary>C. Faktor Integrasi Sederhana untuk Memunculkan Diferensial Eksak</summary>
+
+**Brief:** Tujuan: pembaca dapat mengalikan integran dengan faktor sederhana agar muncul bentuk turunan hasil kali yang utuh. Cakupan: contoh yang memerlukan pengali berupa fungsi eksponen atau fungsi sederhana lain, alasan pemilihan pengali, serta pemeriksaan hasil. Kedalaman: dijelaskan bahwa pengali tidak mengubah nilai integral bila disertai penyesuaian yang sah. Notasi: penulisan langkah mengalikan dan membagi dengan faktor yang sama agar kesetaraan tampak. Asumsi dan batas: pengali tidak boleh bernilai nol pada selang integrasi; bila ada titik nol, selang dipecah. Kesalahan umum: mengalikan integran tanpa membagi kembali sehingga nilai integral berubah. Keterkaitan: memperluas subbab A dan menyiapkan bentuk yang muncul kembali di persamaan diferensial Buku 16.
+
+</details>
+
+<details>
+<summary>D. Penerapan pada Integran Campuran Eksponen–Trigonometri</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai pandangan diferensial eksak untuk mempersingkat sebagian integral campuran yang sebelumnya diselesaikan melalui siklus. Cakupan: contoh yang dapat difaktorkan menjadi turunan hasil kali, perbandingannya dengan penyelesaian siklus di Bab 7, dan contoh yang tidak dapat disederhanakan. Kedalaman: ditunjukkan cara memilih jalur sesuai struktur integran agar pengerjaan tidak menempuh siklus yang tidak perlu. Notasi: penulisan hasil faktorisasi dan penulisan perkalian fungsi eksponen dengan fungsi trigonometri. Asumsi dan batas: hanya sebagian integran campuran memiliki bentuk diferensial eksak; sisanya tetap diselesaikan dengan siklus. Kesalahan umum: memaksakan pandangan ini pada integran yang struktur turunannya tidak cocok. Keterkaitan: menghubungkan Bab 7 dengan bab ini dan menjadi bahan perbandingan pada Bab 14.
+
+</details>
+
+<details>
+<summary>E. Batas Penerapan Diferensial Eksak</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan batas kapan pandangan diferensial eksak menolong dan kapan harus ditinggalkan. Cakupan: daftar penanda keberhasilan berupa hadirnya turunan lengkap fungsi dalam, serta penanda kegagalan berupa sisa fungsi yang tak dapat dipasangkan. Kedalaman: disertakan tiga contoh gagal yang masing-masing diselesaikan dengan teknik lain secara lengkap. Notasi: penulisan catatan keputusan sebagai bagian dari jawaban agar penalaran dapat diaudit. Asumsi dan batas: pandangan ini bersifat penghemat langkah, bukan pengganti teknik baku. Kesalahan umum: menghabiskan waktu mencari faktor integrasi pada integran yang sebenarnya hanya memerlukan substitusi biasa. Keterkaitan: menutup bab dan menyiapkan pohon keputusan strategi pada Bab 14.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Strategi Integrasi: Pohon Keputusan</strong></summary>
+
+**Fokus:** Menyusun urutan pemeriksaan yang sistematis untuk memilih teknik integrasi pada integran campuran.
+
+**Capaian:** Pembaca mampu memilih teknik secara terarah, menuliskan alasan pemilihan, mengubah rencana bila langkah pertama tidak membuahkan bentuk yang lebih sederhana, dan menilai kapan hasil simbolik perlu ditinggalkan.
+
+**Batas:** Berfokus pada strategi pemilihan teknik; pembahasan tuntas setiap teknik tetap menjadi tanggung jawab babnya masing-masing, dan penanganan hasil non-elementer diarahkan ke Bab 16.
 
 <details>
 <summary>A. Mengenali Antiturunan Dasar sebelum Memilih Teknik</summary>
 
-**Brief:** Mulai dari tabel turunan untuk menguji apakah integran merupakan bentuk langsung atau komposisi sederhana; sederhanakan aljabar sebelum memakai teknik baru. Sertakan integral yang tampak rumit tetapi menjadi pangkat biasa setelah ekspansi, lalu minta verifikasi lewat diferensiasi.
+**Brief:** Tujuan: pembaca dapat memastikan apakah integran sudah termasuk daftar antiturunan dasar sebelum melibatkan teknik lanjutan. Cakupan: pemeriksaan cepat atas bentuk dasar, penyederhanaan aljabar ringan, dan contoh integran yang tampak rumit namun hanya memerlukan penulisan ulang. Kedalaman: langkah ini ditempatkan sebagai pemeriksaan pertama pohon keputusan agar pengerjaan tidak berlebihan. Notasi: penulisan ulang integran sebagai langkah resmi sebelum memilih teknik. Asumsi dan batas: pemeriksaan tidak menghalangi pemakaian teknik bila penyederhanaan tidak menghasilkan bentuk dasar. Kesalahan umum: melompat ke teknik lanjutan pada integran yang cukup disusun ulang. Keterkaitan: memakai daftar Bab 1 subbab B dan menjadi simpul pertama pohon keputusan subbab B.
 
 </details>
 
 <details>
-<summary>B. Pohon Keputusan Substitusi, Parsial, Trigonometri, dan Pecahan Parsial</summary>
+<summary>B. Pohon Keputusan Substitusi, Parsial, Trigonometri, dan Fraksi Parsial</summary>
 
-**Brief:** Susun alur pemilihan: cari turunan fungsi dalam, produk yang cocok untuk parsial, pangkat trigonometrik, akar kuadrat baku, atau fungsi rasional proper. Berikan empat integral beragam; pembaca memilih metode dan menyebut ciri integran yang mendukung pilihannya.
-
-</details>
-
-<details>
-<summary>C. Antiturunan Ada tetapi Tidak Elementer</summary>
-
-**Brief:** Bedakan keberadaan antiturunan dari kemampuan menuliskannya dengan fungsi elementer: fungsi kontinu pada interval memiliki antiturunan melalui fungsi akumulasi, tetapi ∫e^(−x²)dx tidak memiliki bentuk elementer. Gunakan contoh ini tanpa menuntut pembuktian non-elementaritas.
+**Brief:** Tujuan: pembaca memiliki urutan pemeriksaan baku dari bentuk komposisi, bentuk hasil kali, bentuk akar kuadrat, sampai bentuk pecahan rasional. Cakupan: empat cabang utama pohon keputusan beserta penanda yang mengarahkannya, disertai contoh tiap cabang. Kedalaman: urutan dinyatakan sebagai pertanyaan berurutan sehingga keputusan tidak lagi bergantung pada tebakan. Notasi: penulisan pohon keputusan dalam bentuk kalimat bernomor mengikuti konvensi produksi tanpa tabel. Asumsi dan batas: urutan dapat dilompati bila pembaca langsung mengenali struktur integran secara meyakinkan. Kesalahan umum: memilih teknik hanya berdasar fungsi yang paling mencolok tanpa menelusuri urutan pemeriksaan. Keterkaitan: merangkum Bab 2 sampai Bab 13 dalam satu kerangka pengambilan keputusan.
 
 </details>
 
 <details>
-<summary>D. Fungsi Khusus dan Nilai Integral Tentu</summary>
+<summary>C. Latihan Pemilihan Teknik dengan Alasan Tertulis</summary>
 
-**Brief:** Perkenalkan bahwa integral tentu dari e^(−x²) pada batas hingga tetap terdefinisi meski antiturunan elementernya tidak tersedia; fungsi galat dapat menjadi notasi khusus. Bandingkan nilai eksak berbentuk integral dengan aproksimasi numerik yang akan dipelajari kemudian.
+**Brief:** Tujuan: pembaca dapat menuliskan alasan pemilihan teknik sebelum mengerjakan, lalu menilai ketepatan pilihannya setelah selesai. Cakupan: sepuluh integran campuran dengan tingkat kesulitan bertingkat, catatan alasan pemilihan, dan perbandingan terhadap penyelesaian yang mungkin. Kedalaman: setiap soal disertai jalur alternatif yang sah agar terlihat bahwa pilihan terbaik bukan satu-satunya pilihan benar. Notasi: penulisan alasan sebagai kalimat pendek sebelum langkah perhitungan. Asumsi dan batas: penilaian difokuskan pada mutu penalaran pemilihan, bukan semata hasil akhir. Kesalahan umum: menuliskan alasan hanya sebagai formalitas tanpa memengaruhi pilihan yang benar-benar diambil. Keterkaitan: menyiapkan kriteria penilaian pada Bab 18 dan menjadi inti latihan mandiri buku ini.
 
 </details>
 
 <details>
-<summary>E. Memutuskan Kapan Hasil Simbolik Perlu Ditinggalkan</summary>
+<summary>D. Memutuskan Kapan Hasil Simbolik Perlu Ditinggalkan</summary>
 
-**Brief:** Sajikan contoh yang berhasil setelah beberapa transformasi dan contoh yang tidak disederhanakan oleh teknik elementer yang dibahas. Minta pembaca mendokumentasikan percobaan yang wajar, memastikan integrabilitas pada interval, lalu memilih representasi khusus atau numerik tanpa mengarang antiturunan.
+**Brief:** Tujuan: pembaca dapat memutuskan kapan pekerjaan simbolik dihentikan dan pendekatan lain, termasuk numerik atau bentuk khusus, diambil alih. Cakupan: penanda seperti angka muncul berulang tanpa kemajuan, bentuk tak teruraikan, dan integran yang antiturunannya tidak elementer. Kedalaman: masing-masing penanda disertai contoh dan keputusan yang dapat dipertanggungjawabkan. Notasi: penulisan hasil akhir dalam bentuk yang jelas menyatakan bahwa antiturunannya tidak elementer. Asumsi dan batas: keputusan menghentikan pekerjaan simbolik wajib disertai alasan, bukan sekadar menyerah. Kesalahan umum: menghentikan pekerjaan terlalu cepat pada integran yang sebenarnya masih dapat diselesaikan dengan satu langkah lagi. Keterkaitan: menjadi jembatan ke Bab 16 dan ke pembahasan deret sebagai alternatif di Buku 9 dan Buku 10.
+
+</details>
+
+<details>
+<summary>E. Rencana Serangan untuk Integran Campuran</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun rencana bertahap untuk integran yang memerlukan dua teknik berurutan. Cakupan: contoh integran yang menuntut substitusi lalu fraksi parsial, contoh yang menuntut manipulasi trigonometri lalu parsial, serta contoh dengan tiga langkah. Kedalaman: rencana dituliskan sebagai daftar langkah beserta perkiraan bentuk setelah setiap langkah. Notasi: penulisan integran setelah setiap tahap agar kemajuan tiap langkah terukur. Asumsi dan batas: rencana boleh diubah di tengah jalan, asalkan perubahan disertai alasan baru. Kesalahan umum: mengerjakan dua teknik sekaligus dalam satu langkah sehingga kesalahan sulit dilacak. Keterkaitan: menjadi penutup strategi dan menyiapkan sintesis pada Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Tabel Integral & Rumus Reduksi</strong></summary>
+
+**Fokus:** Memakai tabel integral dan rumus reduksi secara kritis, termasuk menurunkan sendiri rumus yang diperlukan.
+
+**Capaian:** Pembaca mampu membaca tabel dengan benar, menurunkan rumus reduksi melalui integrasi parsial, memakai rumus reduksi berulang, dan memverifikasi hasil tabel melalui diferensiasi.
+
+**Batas:** Tabel dibatasi pada bentuk standar yang muncul dari bab-bab sebelumnya; rumus reduksi dibatasi pada pangkat bulat, dan bentuk non-elementer diperkenalkan pada Bab 16.
+
+<details>
+<summary>A. Membaca Tabel Integral Standar secara Kritis</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai tabel integral tanpa salah menyesuaikan konstanta, pengali, dan bentuk variabel. Cakupan: pembacaan entri tabel, penyesuaian bentuk integran agar cocok dengan entri, dan pemeriksaan syarat berikutnya pada tiap entri. Kedalaman: ditunjukkan bahwa tabel bukan tempat mencari jawaban, melainkan mempercepat langkah yang sudah dipahami. Notasi: penulisan ulang integran agar variabel dan konstanta pada entri tabel cocok. Asumsi dan batas: entri hanya sah pada syarat yang dituliskan; syarat tanda dan domain harus diperiksa. Kesalahan umum: memakai entri tabel yang variabelnya bukan variabel integrasi atau mengabaikan koefisien di dalam fungsi. Keterkaitan: merangkum antiturunan Bab 1 sampai Bab 12 dalam satu daftar rujukan.
+
+</details>
+
+<details>
+<summary>B. Rumus Reduksi untuk Pangkat Sinus dan Kosinus</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan dan memakai rumus reduksi yang menurunkan pangkat sinus dan kosinus dua demi dua. Cakupan: penurunan rumus melalui integrasi parsial, pemakaian berulang sampai pangkat dasar, serta penanganan pangkat genap dan ganjil. Kedalaman: ditunjukkan bahwa rumus ini adalah pengelolaan siklus Bab 7 yang ditulis sebagai hubungan antar pangkat. Notasi: penulisan hubungan antar integral berpangkat dengan indeks n dan n−2. Asumsi dan batas: berlaku untuk pangkat bulat positif; pangkat nol ditangani sebagai kasus dasar. Kesalahan umum: salah menempatkan penyebut n pada suku batas sehingga hasil akhir meleset secara sistematis. Keterkaitan: menyambung Bab 7 subbab C dan menyiapkan pemakaian pada deret Taylor di Buku 10.
+
+</details>
+
+<details>
+<summary>C. Rumus Reduksi untuk Tangen dan Sekan</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai hubungan antar pangkat untuk tangen dan sekAN beserta pasangan resiprokalnya. Cakupan: penurunan rumus untuk tangen berpangkat, sekAN berpangkat, dan kombinasi keduanya, termasuk kasus yang berhenti pada antiturunan logaritma. Kedalaman: ditampilkan pemeriksaan bahwa rumus yang diperoleh setara dengan hasil pengerjaan langsung pada pangkat rendah. Notasi: penulisan hubungan antar pangkat dengan tanda yang diperiksa pada setiap langkah. Asumsi dan batas: rumus berlaku pada selang yang menghindari titik singular fungsi terkait. Kesalahan umum: menukar tanda antara rumus tangen dan rumus sekAN karena keduanya tampak serupa. Keterkaitan: menuntaskan subbab C dan D Bab 9 serta melengkapi tabel rujukan bab ini.
+
+</details>
+
+<details>
+<summary>D. Menurunkan Sendiri Rumus Reduksi melalui Integrasi Parsial</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan rumus reduksi yang belum tersedia di tabel dengan langkah integrasi parsial yang tertata. Cakupan: penurunan untuk pangkat logaritma, pangkat bentuk akar, dan integral berbobot pangkat. Kedalaman: setiap penurunan disertai pemeriksaan dengan menurunkan kembali bentuk hasilnya. Notasi: penulisan langkah integrasi parsial secara lengkap sebelum menuliskan hubungan akhir. Asumsi dan batas: penurunan berlaku selama langkah antara sah, termasuk tidak membagi dengan besaran yang dapat bernilai nol. Kesalahan umum: menuliskan hubungan yang tampak benar namun tidak memenuhi pemeriksaan numerik pada beberapa nilai. Keterkaitan: menguji keterampilan Bab 6 dan Bab 7 secara mandiri dan menyiapkan Bab 16.
+
+</details>
+
+<details>
+<summary>E. Memverifikasi Hasil Tabel dengan Diferensiasi</summary>
+
+**Brief:** Tujuan: pembaca membiasakan verifikasi setiap hasil dari tabel atau rumus melalui diferensiasi, terutama pada bentuk yang memuat nilai mutlak dan logaritma. Cakupan: pemeriksaan entri tabel yang melibatkan sekan, kosekan, dan bentuk akar, serta pencatatan syarat domain yang ikut terverifikasi. Kedalaman: ditampilkan satu entri yang sering dikutip keliru beserta cara menemukan kekeliruannya. Notasi: penulisan langkah diferensiasi sebagai bukti kebenaran hasil. Asumsi dan batas: verifikasi tidak menggantikan pemeriksaan asumsi yang dipakai saat rumus diturunkan. Kesalahan umum: memverifikasi hanya pada satu titik sehingga tidak menangkap kesalahan yang bergantung variabel. Keterkaitan: menegakkan disiplin pembuktian yang dipakai kembali di Bab 16 sampai Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Integrasi Fungsi Hampa & Parameter</strong></summary>
+
+**Fokus:** Menangani integral yang antiturunannya tidak elementer serta integral yang bergantung pada parameter.
+
+**Capaian:** Pembaca mampu mengenali antiturunan non-elementer, memakai fungsi khusus untuk menyatakan hasil, dan menurunkan integral bersandar parameter melalui diferensiasi parameter.
+
+**Batas:** Dibatasi pada pengenalan fungsi khusus dan satu teknik parameter; penurunan sifat mendalam fungsi khusus dan integral lipat berada di luar cakupan buku ini dan diserahkan ke kalkulus lanjut.
+
+<details>
+<summary>A. Antiturunan yang Ada tetapi Tidak Elementer</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan integran yang antiturunannya ada namun tidak dapat dinyatakan dalam fungsi elementer dari integran yang memang diselesaikan dengan teknik baku. Cakupan: contoh klasik seperti integral eksponen negatif kuadrat, integral resiprokal logaritma, dan integral sinus resiprokal, beserta alasan mengapa bentuk elementer tidak tersedia. Kedalaman: ditunjukkan bahwa keberadaan antiturunan sebagai fungsi kontinu tetap terjamin meski bentuk elementernya tidak ada. Notasi: penulisan antiturunan dalam bentuk integral tentu dengan batas variabel bila diperlukan. Asumsi dan batas: pembahasan tidak menyentuh pembuktian ketidak-elementeran yang bersifat lanjut. Kesalahan umum: menyimpulkan integralnya tidak dapat dihitung, padahal nilainya dapat dihitung melalui deret atau metode numerik. Keterkaitan: melanjutkan Bab 14 subbab D dan menyiapkan pemakaian deret di Buku 9 dan Buku 10.
+
+</details>
+
+<details>
+<summary>B. Fungsi Khusus dan Nilai Integral Tentu</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan hasil integral non-elementer memakai fungsi khusus standar dan menghitung nilai integral tentu tertentu. Cakupan: pengenalan fungsi kesalahan, fungsi integral sinus, dan fungsi integral kosinus; contoh perhitungan nilai khusus melalui simetri dan substitusi. Kedalaman: ditunjukkan cara memakai substitusi untuk mengubah integral non-elementer menjadi bentuk fungsi khusus yang dikenal. Notasi: penulisan fungsi khusus beserta batas ketetapan definisinya. Asumsi dan batas: pembahasan dibatasi pada definisi dan pemakaian dasar, bukan penurunan sifat analitik. Kesalahan umum: memakai fungsi khusus tanpa memeriksa normalisasi dan batas definisinya sehingga hasil salah skala. Keterkaitan: menyiapkan kaitan dengan deret Maclaurin di Buku 10 yang memberi cara menghitung nilainya.
+
+</details>
+
+<details>
+<summary>C. Integral Bergantung Parameter dan Diferensiasi terhadap Parameter</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral yang memuat parameter dengan menurunkannya terhadap parameter tersebut. Cakupan: penurunan aturan diferensiasi terhadap parameter, contoh klasik integral rasional yang bergantung parameter, dan pemeriksaan syarat penukaran urutan operasi. Kedalaman: ditunjukkan bahwa menurunkan terhadap parameter kadang mengubah integral yang sulit menjadi integral dasar. Notasi: penulisan I(α) sebagai fungsi parameter dan penulisan turunannya terhadap α. Asumsi dan batas: syarat kontinuitas dan kelayakan penukaran urutan diferensiasi dinyatakan sebagai catatan asumsi, bukan dibuktikan penuh. Kesalahan umum: menurunkan terhadap parameter pada integral dengan batas yang juga bergantung parameter tanpa memperhitungkan suku batas. Keterkaitan: memperluas pandangan Bab 6 dan menyiapkan penerapan di Buku 15.
+
+</details>
+
+<details>
+<summary>D. Fungsi Kesalahan, Integral Sinus, dan Integral Kosinus dalam Praktik</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai fungsi khusus untuk menjawab soal yang menuntut keterampilan khusus, termasuk perhitungan nilai pendekatan. Cakupan: contoh tabel nilai berhingga untuk fungsi kesalahan, pemakaian sifat ganjil dan genap, serta pemeriksaan melalui nilai batas yang diketahui. Kedalaman: ditampilkan perbandingan hasil fungsi khusus terhadap nilai pendekatan numerik untuk menumbuhkan kepercayaan pembaca. Notasi: penulisan argumen fungsi khusus dan penulisan hasil dalam bentuk yang dapat dibaca dengan mudah. Asumsi dan batas: nilai numerik hanya dilaporkan sesuai ketelitian yang wajar. Kesalahan umum: menuliskan hasil simetris tanpa memeriksa apakah fungsinya ganjil atau genap. Keterkaitan: menutup pembahasan fungsi khusus dan menyiapkan penggunaan deret sebagai alat hitung pada Buku 10.
+
+</details>
+
+<details>
+<summary>E. Menyajikan Hasil Non-Elementer secara Bertanggung Jawab</summary>
+
+**Brief:** Tujuan: pembaca dapat menyajikan jawaban akhir ketika antiturunan tidak elementer, dengan menyebutkan bentuk yang dipakai, asumsi, dan tingkat ketelitiannya. Cakupan: pedoman penulisan jawaban, penyebutan sumber fungsi khusus, serta penyertaan nilai pendekatan bila diperlukan. Kedalaman: ditampilkan satu soal yang dijawab dengan tiga cara, yaitu bentuk fungsi khusus, deret, dan pendekatan numerik, beserta kelebihan masing-masing. Notasi: penulisan pernyataan bahwa antiturunan tidak elementer sebagai bagian sah dari jawaban. Asumsi dan batas: pembahasan tidak menuntut pembuktian ketidak-elementeran. Kesalahan umum: menuliskan jawaban berupa lambang fungsi khusus tanpa penjelasan sehingga pembaca lain tidak dapat memeriksanya. Keterkaitan: menutup bab dan menyiapkan disiplin penulisan pada Bab 17 dan Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Jebakan Teknik</strong></summary>
+
+**Fokus:** Menginventarisasi kekeliruan yang paling sering terjadi pada pengerjaan integrasi beserta cara mengenali dan memperbaikinya.
+
+**Capaian:** Pembaca mampu memeriksa pekerjaan sendiri, mengenali jebakan sebelum terjerumus, dan memakai periksa-balik yang membuktikan kebenaran hasil.
+
+**Batas:** Dibatasi pada kekeliruan prosedural dalam teknik integrasi; kekeliruan konseptual tentang antiturunan dan integral tentu dibahas di Buku 6, sedangkan kekeliruan deret dibahas di Buku 9 dan Buku 10.
+
+<details>
+<summary>A. Substitusi yang Justru Memperumit Integran</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tanda bahwa substitusi yang dipilih justru menambah kerumitan dan tahu kapan harus berbalik. Cakupan: contoh integran yang gagal setelah satu substitusi namun berhasil dengan substitusi lain, beserta penanda dini kegagalan. Kedalaman: setiap kegagalan disertai perbaikan serta perkiraan waktu yang terbuang bila diteruskan. Notasi: penulisan ulang integran setelah substitusi sebagai alat penilaian kemajuan. Asumsi dan batas: penggantian arah pekerjaan dicatat sebagai keputusan yang sah, bukan kegagalan. Kesalahan umum: bertahan pada substitusi awal karena sudah telanjur menuliskan banyak langkah. Keterkaitan: memperdalam Bab 3 subbab E dan menyiapkan periksa-balik pada subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Kesalahan Tanda dan Faktor Konstanta pada Antiturunan</summary>
+
+**Brief:** Tujuan: pembaca dapat melacak sumber kesalahan tanda dan faktor konstanta yang paling sering muncul pada jawaban integrasi. Cakupan: daftar bentuk rawan seperti antiturunan tangen, kotangen, sekan, kosekan, invers trigonometri, dan hasil substitusi yang melibatkan eksponen negatif. Kedalaman: setiap bentuk ditampilkan berdampingan dengan pekerjaan yang salah dan hasil yang benar. Notasi: penulisan pemeriksaan nilai pada satu titik sebagai penguji cepat. Asumsi dan batas: daftar dibatasi pada bentuk yang muncul dalam buku ini. Kesalahan umum: memperbaiki tanda hanya pada jawaban akhir tanpa menyadari asal kesalahannya pada langkah terdahulu. Keterkaitan: memperkuat disiplin Bab 8 dan Bab 9 serta latihan verifikasi Bab 15.
+
+</details>
+
+<details>
+<summary>C. Batas Variabel yang Tercampur pada Integral Tentu</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari pencampuran batas dari dua variabel yang berbeda saat melakukan substitusi. Cakupan: contoh pekerjaan yang mencampur batas x dengan batas u, penulisan ulang yang benar, dan latihan memilih antara mengubah batas atau mengembalikan variabel. Kedalaman: ditunjukkan bahwa kedua cara sama benar asalkan dijalankan konsisten sampai akhir. Notasi: penulisan variabel pada batas secara eksplisit setiap kali berubah. Asumsi dan batas: pengubahan batas hanya sah bila pemetaan substitusi satu-satu pada selang integrasi. Kesalahan umum: menuliskan batas dalam x pada hasil antara dalam u sehingga nilai akhirnya keliru. Keterkaitan: memperdalam Bab 2 subbab D dan dipakai ulang pada aplikasi di Buku 8.
+
+</details>
+
+<details>
+<summary>D. Dekomposisi Fraksi Parsial yang Tidak Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali penguraian yang kehilangan suku sehingga sistem koefisiennya tidak memiliki solusi. Cakupan: kasus faktor linear berulang yang ditulis kurang lengkap, faktor kuadrat dengan pembilang konstan, dan campuran keduanya. Kedalaman: ditampilkan penyelesaian yang gagal di tengah jalan beserta cara memperbaiki penguraian sejak awal. Notasi: penulisan bentuk umum penguraian lengkap sebagai langkah wajib sebelum mencari koefisien. Asumsi dan batas: keberadaan solusi sistem koefisien menjadi tanda kebenaran bentuk penguraian. Kesalahan umum: menambal penguraian yang salah dengan menambah pecahan pada langkah akhir. Keterkaitan: memperkuat Bab 10 dan Bab 11 serta menyiapkan pemeriksaan mandiri Bab 18.
+
+</details>
+
+<details>
+<summary>E. Melupakan Konstanta Integrasi dan Domain Keberlakuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menutup dua kekeliruan yang paling sering lolos pemeriksaan, yaitu konstanta integrasi dan domain keberlakuan. Cakupan: penulisan konstanta pada posisi yang benar, pelaporan selang keberlakuan hasil, dan penyebutan titik yang dikecualikan. Kedalaman: ditampilkan dua jawaban yang sama secara rumus namun berbeda pada ranah keberlakuannya. Notasi: penulisan konstanta C sekali di akhir dan penulisan selang domain sebagai bagian jawaban. Asumsi dan batas: domain dinyatakan sesuai fungsi asal, bukan sesuai bentuk akhir yang mungkin memiliki ranah lebih sempit. Kesalahan umum: menyempitkan domain tanpa keperluan karena menyederhanakan bentuk secara gegabah. Keterkaitan: menutup daftar jebakan dan menyiapkan kriteria penilaian jawaban pada Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh teknik integrasi sebagai satu kesatuan dan memetakan penggunaannya pada buku-buku berikutnya.
+
+**Capaian:** Pembaca mampu menilai mutu pekerjaan integrasi sendiri, memilih jalan terbaik pada soal campuran, dan melihat arah penggunaan teknik ini pada integral tak wajar, aplikasi geometri, deret, dan persamaan diferensial.
+
+**Batas:** Bersifat sintesis dan proyeksi; setiap topik lanjutan hanya ditunjukkan kaitannya dan tidak dibahas teknis di sini karena menjadi cakupan Buku 8 sampai Buku 10 serta buku lanjut.
+
+<details>
+<summary>A. Peta Ulang Delapan Belas Bab dan Keterkaitan antar Teknik</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar kembali peta teknik buku ini beserta keterkaitan antar bab berdasarkan pengalaman mengerjakan soal. Cakupan: penyusunan ulang peta enam keluarga teknik dari Bab 1 dengan tambahan temuan pribadi, termasuk teknik yang dirasa paling sering dipakai. Kedalaman: peta diisi melalui refleksi tertulis setelah menyelesaikan latihan tiap bab. Notasi: penulisan peta dalam bentuk daftar bernomor mengikuti konvensi produksi tanpa tabel. Asumsi dan batas: peta bersifat pribadi dan dapat berbeda antar pembaca sesuai pengalaman latihan. Kesalahan umum: menyalin peta Bab 1 tanpa menambahkan penilaian pengalaman sendiri. Keterkaitan: menutup lingkaran yang dibuka pada Bab 1 subbab A.
+
+</details>
+
+<details>
+<summary>B. Studi Kasus Terpadu: Satu Integral, Beberapa Jalan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu integran menantang melalui dua atau tiga jalur berbeda dan membandingkan mutu tiap jalur. Cakupan: contoh utama yang dapat diselesaikan melalui substitusi, parsial, dan pandangan diferensial eksak, beserta pemeriksaan bahwa hasil akhirnya identik. Kedalaman: setiap jalur dinilai dari kerapian, risiko kesalahan, dan panjang pengerjaan. Notasi: penulisan hasil akhir yang diseragamkan agar kesetaraan bentuknya terlihat. Asumsi dan batas: perbandingan hanya pada jalur yang sah; jalur yang tampak singkat namun menyembunyikan asumsi dipisahkan. Kesalahan umum: memilih jalur terpendek tanpa memeriksa keabsahan setiap langkahnya. Keterkaitan: menerapkan Bab 13 dan Bab 14 secara terpadu.
+
+</details>
+
+<details>
+<summary>C. Kriteria Menilai Kerapian dan Kebenaran Jawaban</summary>
+
+**Brief:** Tujuan: pembaca memiliki daftar periksa untuk menilai jawaban integrasi sendiri maupun jawaban orang lain. Cakupan: kriteria berupa langkah yang dapat ditelusuri, notasi yang konsisten, penulisan konstanta, domain yang dinyatakan, dan verifikasi melalui diferensiasi. Kedalaman: daftar diterapkan pada tiga jawaban contoh dengan mutu berbeda untuk melatih penilaian. Notasi: penulisan daftar periksa sebagai bagian dari kebiasaan pengerjaan, bukan pelengkap. Asumsi dan batas: kriteria menilai mutu penyajian dan kebenaran, bukan tingkat kesulitan soal. Kesalahan umum: menilai jawaban hanya dari hasil akhir tanpa membaca langkahnya. Keterkaitan: memakai kembali seluruh jebakan pada Bab 17 sebagai penanda.
+
+</details>
+
+<details>
+<summary>D. Proyeksi ke Integral Tak Wajar dan Aplikasi di Buku 8</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat bagaimana teknik buku ini menjadi perkakas bagi integral tak wajar, luas, volume, dan penerapan fisika di Buku 8. Cakupan: contoh singkat integral tak wajar dan volume benda putar yang menuntut subtitusi atau fraksi parsial yang telah dipelajari. Kedalaman: pembahasan dibatasi pada pemanasan agar pembaca mengenali tuntutan teknik di buku berikutnya. Notasi: penulisan bentuk integral tak wajar dengan batas tak hingga sebagai pengenalan. Asumsi dan batas: pembahasan tuntas mengenai kekonvergenan ditunda ke Buku 9 dan Buku 10. Kesalahan umum: menganggap integral tak wajar selalu memerlukan teknik baru, padahal sering cukup dengan perkakas buku ini. Keterkaitan: menjadi pintu masuk resmi ke Buku 8.
+
+</details>
+
+<details>
+<summary>E. Proyeksi ke Deret, Persamaan Diferensial, dan Kalkulus Lanjut</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan penggunaan teknik integrasi pada deret Taylor, penyelesaian persamaan diferensial, dan topik lanjut. Cakupan: contoh integral suku demi suku pada deret pangkat, integrasi faktor pengintegral pada persamaan diferensial linear, dan penggunaan tabel integral pada mata kuliah lanjut. Kedalaman: contoh dirancang cukup untuk memperlihatkan arah, tanpa menuntut penguasaan topik lanjut tersebut. Notasi: penulisan hasil integrasi deret beserta batas keberlakuannya sebagai penanda jembatan. Asumsi dan batas: topik lanjut dibahas tuntas pada buku berikutnya dan di luar cakupan buku ini. Kesalahan umum: menyimpulkan bahwa teknik buku ini hanya berguna untuk soal-soal bentuk tertutup. Keterkaitan: menutup buku dan menyiapkan kesinambungan ke Buku 8, Buku 9, dan Buku 10.
 
 </details>
 
 </details>
 
 </details>
+
 
 <details>
 <summary><strong>Buku 8: Aplikasi Integral</strong></summary>
