@@ -226,7 +226,7 @@
 <details>
 <summary>E. Pola Bilangan, Induksi Awal, dan Penerapan</summary>
 
-**Brief:** Tujuan: pembaca dapat memeriksa dugaan pola bilangan dan memakai induksi matematika sederhana untuk membuktikannya. Cakupan: pola bilangan kuadrat dan kubus, penjumlahan berurutan, langkah dasar dan langkah induksi, serta penerapan pada masalah susunan dan pertumbuhan. Kedalaman: induksi diperkenalkan sebagai alat verifikasi pola, bukan kajian formal penuh yang ada di Buku 18. Notasi: pernyataan P(n) dan implikasi dari P(k) ke P(k+1). Asumsi dan batas: pernyataan berindeks bilangan asli dengan bentuk sederhana; kekonvergenan diserahkan ke Buku 10. Kesalahan umum: membuktikan beberapa kasus lalu menganggap pola berlaku umum, dan pada langkah induksi memakai pernyataan yang justru sedang dibuktikan. Keterkaitan: merangkum bab dan menyiapkan barisan serta deret pada Buku 10 Bab 1-3.
+**Brief:** Tujuan: pembaca dapat memeriksa dugaan pola bilangan dan memakai induksi matematika sederhana untuk membuktikannya. Cakupan: pola bilangan kuadrat dan kubus, penjumlahan berurutan, langkah dasar dan langkah induksi, serta penerapan pada masalah susunan dan pertumbuhan. Kedalaman: induksi diperkenalkan sebagai alat verifikasi pola, bukan kajian formal penuh yang ada di Buku 18. Notasi: pernyataan P(n) dan implikasi dari P(k) ke P(k+1). Asumsi dan batas: pernyataan berindeks bilangan asli dengan bentuk sederhana; kekonvergenan diserahkan ke Buku 10. Kesalahan umum: membuktikan beberapa kasus lalu menganggap pola berlaku umum, dan pada langkah induksi memakai pernyataan yang justru sedang dibuktikan. Keterkaitan: merangkum bab dan menyiapkan barisan dan deret bilangan pada Buku 9 serta deret pangkat pada Buku 10 Bab 2 dan Bab 3.
 
 </details>
 
@@ -2200,7 +2200,7 @@
 <details>
 <summary>B. Taksiran Galat Sisa Orde Kedua</summary>
 
-**Brief:** Tujuan: pembaca dapat menaksir besar galat aproksimasi kuadratik. Cakupan: pengaruh turunan ketiga terhadap galat, penaksiran melalui batas turunan pada interval, dan perbandingan galat orde satu serta orde dua. Kedalaman: galat ditaksir melalui pendekatan selisih dan dibandingkan dengan nilai eksak pada contoh kecil. Notasi: penulisan lambang galat, tanda pendekatan, dan batas nilai turunan pada interval. Asumsi dan batas: penaksiran sederhana tanpa bentuk sisa formal; bentuk sisa Lagrange ada di Buku 10 Bab 10. Kesalahan umum: menganggap galat selalu mengecil dengan sendirinya, dan menaksir galat memakai nilai turunan di titik acuan padahal batas berlaku pada interval. Keterkaitan: melanjutkan subbab A dan menyiapkan perbandingan pada subbab C.
+**Brief:** Tujuan: pembaca dapat menaksir besar galat aproksimasi kuadratik. Cakupan: pengaruh turunan ketiga terhadap galat, penaksiran melalui batas turunan pada interval, dan perbandingan galat orde satu serta orde dua. Kedalaman: galat ditaksir melalui pendekatan selisih dan dibandingkan dengan nilai eksak pada contoh kecil. Notasi: penulisan lambang galat, tanda pendekatan, dan batas nilai turunan pada interval. Asumsi dan batas: penaksiran sederhana tanpa bentuk sisa formal; bentuk sisa Lagrange ada di Buku 10 Bab 8. Kesalahan umum: menganggap galat selalu mengecil dengan sendirinya, dan menaksir galat memakai nilai turunan di titik acuan padahal batas berlaku pada interval. Keterkaitan: melanjutkan subbab A dan menyiapkan perbandingan pada subbab C.
 
 </details>
 
@@ -2221,7 +2221,7 @@
 <details>
 <summary>E. Jembatan ke Deret Taylor dan Batas Model</summary>
 
-**Brief:** Tujuan: pembaca memahami hubungan aproksimasi orde dua dengan deret Taylor sehingga siap ke Buku 10. Cakupan: kecenderungan pola koefisien, gagasan menambah suku berorde lebih tinggi, batas keberlakuan aproksimasi lokal, dan penandaan asumsi. Kedalaman: pembahasan bersifat penyiapan konsep tanpa menurunkan deret atau memakai notasi faktorial penuh. Notasi: penulisan pola koefisien 1, turunan pertama, setengah turunan kedua sebagai jembatan ke bentuk umum. Asumsi dan batas: tidak menurunkan deret Taylor dan tidak memakai bentuk sisa; keduanya ada di Buku 10 Bab 9 dan Bab 10. Kesalahan umum: menyimpulkan aproksimasi orde dua sama dengan fungsi aslinya, dan mengabaikan jari-jari keberlakuan lokal dari hasil yang diperoleh. Keterkaitan: menutup Bab 11 dan menyambung ke Buku 10 Bab 9.
+**Brief:** Tujuan: pembaca memahami hubungan aproksimasi orde dua dengan deret Taylor sehingga siap ke Buku 10. Cakupan: kecenderungan pola koefisien, gagasan menambah suku berorde lebih tinggi, batas keberlakuan aproksimasi lokal, dan penandaan asumsi. Kedalaman: pembahasan bersifat penyiapan konsep tanpa menurunkan deret atau memakai notasi faktorial penuh. Notasi: penulisan pola koefisien 1, turunan pertama, setengah turunan kedua sebagai jembatan ke bentuk umum. Asumsi dan batas: tidak menurunkan deret Taylor dan tidak memakai bentuk sisa; keduanya ada di Buku 10 Bab 7 dan Bab 8. Kesalahan umum: menyimpulkan aproksimasi orde dua sama dengan fungsi aslinya, dan mengabaikan jari-jari keberlakuan lokal dari hasil yang diperoleh. Keterkaitan: menutup Bab 11 dan menyambung ke Buku 10 Bab 7.
 
 </details>
 
@@ -2420,7 +2420,7 @@
 <details>
 <summary>F. Latihan Terpadu dan Penandaan Kesalahan Umum</summary>
 
-**Brief:** Tujuan: pembaca dapat memilih antara aljabar, aturan L'Hôpital, dan pemeriksaan limit untuk soal campuran. Cakupan: rangkaian soal memuat bentuk 0/0, tak hingga/tak hingga, pangkat, selisih, dan hasil kali beserta alasan pemilihan strategi. Kedalaman: setiap penyelesaian menegaskan mengapa bentuk tertentu dipilih lebih dahulu. Notasi: penulisan langkah lengkap dengan lambang limit, bentuk setara, dan hasil akhir. Asumsi dan batas: lingkup fungsi elementer; limit yang memerlukan perluasan deret dibahas di Buku 10 Bab 8. Kesalahan umum: memaksakan aturan L'Hôpital pada bentuk yang lebih cepat diselesaikan dengan pemfaktoran, dan menyalahgunakan aturan pada bentuk yang limitnya tidak ada. Keterkaitan: menutup Bab 3 dan menyiapkan analisis grafik pada bab berikutnya.
+**Brief:** Tujuan: pembaca dapat memilih antara aljabar, aturan L'Hôpital, dan pemeriksaan limit untuk soal campuran. Cakupan: rangkaian soal memuat bentuk 0/0, tak hingga/tak hingga, pangkat, selisih, dan hasil kali beserta alasan pemilihan strategi. Kedalaman: setiap penyelesaian menegaskan mengapa bentuk tertentu dipilih lebih dahulu. Notasi: penulisan langkah lengkap dengan lambang limit, bentuk setara, dan hasil akhir. Asumsi dan batas: lingkup fungsi elementer; limit yang memerlukan perluasan deret dibahas di Buku 10 Bab 7 dan Bab 9. Kesalahan umum: memaksakan aturan L'Hôpital pada bentuk yang lebih cepat diselesaikan dengan pemfaktoran, dan menyalahgunakan aturan pada bentuk yang limitnya tidak ada. Keterkaitan: menutup Bab 3 dan menyiapkan analisis grafik pada bab berikutnya.
 
 </details>
 
@@ -6195,247 +6195,929 @@
 </details>
 
 <details>
-<summary><strong>Buku 10: Barisan, Deret, dan Aproksimasi Taylor</strong></summary>
+<summary><strong>Buku 10: Deret Taylor dan Maclaurin</strong></summary>
 
-**Fokus:** Menggunakan konvergensi deret pangkat untuk membangun aproksimasi fungsi dan mengendalikan galat pemotongan.
+**Fokus:** Menggunakan deret pangkat, deret Taylor, dan deret Maclaurin untuk merepresentasikan fungsi, mengaproksimasi nilai, dan mengendalikan galat pemotongan.
 
-**Prasyarat:** Buku 9; kuasai limit barisan, jumlah parsial, uji konvergensi, dan radius konvergensi.
+**Prasyarat:** Buku 9; kuasai limit barisan, jumlah parsial, uji konvergensi, integral tak wajar Buku 8, dan turunan berorde tinggi Buku 4.
+
+**Batas:** Berfokus pada deret pangkat satu variabel beserta representasi dan aproksimasinya; barisan serta deret bilangan dibahas di Buku 9, sedangkan kalkulus multivariabel, deret Fourier, dan analisis lanjut berada di buku lanjut di luar seri ini.
 
 <details>
-<summary><strong>Bab 1: Konvergensi dan sifat barisan</strong></summary>
+<summary><strong>Bab 1: Peta & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan alur deret pangkat, representasi Taylor, dan aproksimasi beserta galatnya.
+
+**Capaian:** Pembaca mampu menyebutkan tiga lapis bahasan buku ini, mengenali prasyarat yang belum dikuasai, dan menyusun urutan belajar yang sesuai.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap topik dibahas tuntas pada babnya, dan uji konvergensi dasar tetap merujuk ke Buku 9.
 
 <details>
-<summary>A. Barisan Galat dan Makna Toleransi Numerik</summary>
+<summary>A. Peta Konvergensi, Representasi, dan Aproksimasi</summary>
 
-**Brief:** Gunakan barisan eₙ=xₙ−L atau |xₙ−L| untuk menyatakan bahwa pendekatan makin akurat jika galat menuju nol. Bedakan toleransi ε dari banyaknya suku yang dipakai; latihan meminta mencari N untuk barisan galat eksplisit.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap topik pada tiga lapis, yaitu konvergensi deret pangkat, representasi fungsi oleh deret, dan aproksimasi beserta kendali galatnya. Cakupan: diagram alur dari deret pangkat ke deret Taylor lalu ke tabel Maclaurin, dengan penanda bab tiap topik. Kedalaman: peta diisi ulang pada Bab 20 sebagai sintesis. Notasi: penulisan deret pangkat dan deret Taylor secara berdampingan agar hubungannya terlihat. Asumsi dan batas: hanya deret pangkat satu variabel; deret Fourier dan deret fungsi lanjut berada di luar cakupan. Kesalahan umum: menganggap deret Taylor selalu sama dengan fungsinya tanpa memeriksa kekonvergenan. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 19.
 
 </details>
 
 <details>
-<summary>B. Monotonisitas dan Batas pada Barisan Aproksimasi</summary>
+<summary>B. Prasyarat: Uji Konvergensi Buku 9 dan Turunan Berorde Tinggi</summary>
 
-**Brief:** Tinjau barisan pendekatan yang meningkat/menurun dan dibatasi untuk menjamin adanya limit, lalu tentukan batas yang membatasi nilai sebenarnya. Berikan iterasi sederhana; pembaca harus membuktikan kedua sifat, bukan menyimpulkan konvergensi dari pola beberapa suku.
-
-</details>
-
-<details>
-<summary>C. Kriteria Cauchy dan Ekor Jumlah Parsial</summary>
-
-**Brief:** Perkenalkan secara operasional bahwa barisan real konvergen tepat ketika suku-sukunya pada akhirnya saling berdekatan, dan terapkan pada ekor Sₙ deret. Hitung |S_m−S_n| untuk deret geometri; jangan menganggap suku aₙ→0 sudah cukup.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali uji konvergensi Buku 9 dan keterampilan menurunkan fungsi berulang kali sebelum menempuh deret Taylor. Cakupan: uji rasio dan uji akar untuk radius, penulisan turunan berorde tinggi, serta penanganan faktorial. Kedalaman: disertakan lima soal diagnosa yang menandai bagian mana yang perlu diulang. Notasi: penulisan turunan orde ke-k dan penulisan faktorial dalam koefisien deret. Asumsi dan batas: uji konvergensi dianggap sudah tersedia; bila belum, pembaca diarahkan mengulang bab terkait di Buku 9. Kesalahan umum: memakai uji rasio tanpa memeriksa kasus limit sama dengan satu sehingga radius keliru. Keterkaitan: menyiapkan Bab 3 subbab A dan Bab 6 subbab B.
 
 </details>
 
 <details>
-<summary>D. Jumlah Parsial sebagai Barisan Aproksimasi</summary>
+<summary>C. Notasi Sigma, Faktorial, dan Konvensi Penulisan Deret</summary>
 
-**Brief:** Pada x tetap di dalam radius, bandingkan jumlah parsial Sₙ(x) dari deret pangkat yang telah diperkenalkan di Buku 9. Tentukan apakah Sₙ(x) memiliki limit dan apakah limit sama dengan fungsi yang diwakili; latihan membedakan kedua klaim tersebut.
-
-</details>
-
-<details>
-<summary>E. Menentukan Banyak Suku dari Batas Galat Barisan</summary>
-
-**Brief:** Gunakan rumus galat geometri atau batas ekor yang diketahui untuk memilih indeks n sehingga |eₙ|&lt;ε. Sertakan toleransi desimal tertentu; latihan meminta verifikasi ketaksamaan dan membedakan jaminan analitik dari dugaan numerik.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menuliskan deret dengan indeks yang konsisten dan membaca konvensi penulisan yang dipakai buku ini. Cakupan: penulisan batas indeks, penulisan suku umum, pergeseran indeks, dan penulisan deret mulai dari suku konstan. Kedalaman: ditunjukkan pengaruh titik awal indeks terhadap bentuk suku umum agar penulisan tetap setara. Notasi: penulisan sigma beserta batas bawah dan batas atasnya pada setiap langkah. Asumsi dan batas: konvensi penulisan konsisten sepanjang buku; perubahan konvensi selalu dinyatakan. Kesalahan umum: menggeser indeks tanpa menyesuaikan suku umum sehingga deretnya berubah. Keterkaitan: menopang seluruh bab dan menyambung manipulasi deret Buku 9 Bab 16.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Deret Taylor dan Maclaurin</strong></summary>
+<summary>D. Membedakan Polinom Hingga dari Deret Tak Hingga</summary>
 
-<details>
-<summary>A. Polinom Taylor dari Nilai Turunan di Titik Pusat</summary>
-
-**Brief:** Bangun Tₙ(x)=Σ_{k=0}ⁿ f⁽ᵏ⁾(a)(x−a)ᵏ/k! dengan mencocokkan turunan polinom dan fungsi sampai orde n di a. Bedakan polinom hingga dari deret tak hingga; latihan menghitung T₂ atau T₃ dari tabel turunan.
+**Brief:** Tujuan: pembaca dapat membedakan polinom Taylor berderajat hingga dari deret Taylor tak hingga beserta peran sisa. Cakupan: contoh polinom Taylor orde rendah, penulisan sisa sebagai selisih fungsi dan polinom, dan perbandingan perilaku keduanya pada satu fungsi. Kedalaman: ditekankan bahwa polinom selalu dapat dihitung, sedangkan deret memerlukan kekonvergenan. Notasi: penulisan derajat polinom, orde pendekatan, dan penulisan sisa. Asumsi dan batas: pembahasan dibatasi pada fungsi yang memiliki turunan yang diperlukan pada titik pusat. Kesalahan umum: menyebut polinom Taylor sebagai deret Taylor tanpa memperhatikan orde dan sisanya. Keterkaitan: menyiapkan Bab 6 dan Bab 8 secara langsung.
 
 </details>
 
 <details>
-<summary>B. Menghitung Koefisien Taylor dengan Turunan Berulang</summary>
+<summary>E. Alur Belajar Buku 10 dan Kriteria Kemandirian</summary>
 
-**Brief:** Untuk fungsi tertentu, hitung f(a), f′(a), …, f⁽ⁿ⁾(a), masukkan ke rumus, dan sederhanakan faktorial serta pangkat. Kerjakan eˣ di a=0 dan ln x di a=1; minta pembaca memeriksa suku konstan serta pusatnya.
-
-</details>
-
-<details>
-<summary>C. Deret Maclaurin Dasar untuk eˣ, Sinus, dan Kosinus</summary>
-
-**Brief:** Tampilkan pola koefisien dari turunan di nol untuk eˣ, sin x, dan cos x, lalu jelaskan bahwa kesamaan dengan fungsi memerlukan argumen konvergensi. Sertakan deret geometri 1/(1−x) sebagai pembanding yang domainnya terbatas.
-
-</details>
-
-<details>
-<summary>D. Membentuk Deret Baru lewat Pergeseran dan Operasi</summary>
-
-**Brief:** Gunakan penggantian x→x−a, perkalian konstanta, atau penjumlahan deret untuk menghasilkan representasi baru pada irisan interval konvergensi. Sertakan ln(1+x) dari deret geometri; pembaca harus melacak domain dan tidak menukar operasi tak hingga tanpa syarat.
-
-</details>
-
-<details>
-<summary>E. Kapan Deret Taylor Benar-benar Sama dengan Fungsinya</summary>
-
-**Brief:** Bedakan keberadaan semua turunan di a dari kesamaan f(x)=Σf⁽ⁿ⁾(a)(x−a)ⁿ; kesamaan harus dibuktikan, misalnya dengan sisa Taylor yang menuju nol. Gunakan f(x)=e^(−1/x²) untuk x≠0 dan f(0)=0: semua turunan di nol nol, tetapi f(x)&gt;0 untuk x≠0. Latihan membedakan kehalusan tak hingga dari kesamaan dengan deret Taylor.
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan serta kriteria terukur kapan suatu representasi atau aproksimasi dianggap dikuasai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan, dan daftar periksa kemandirian. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya menaksir nilai fungsi dengan jaminan galat dan mempertanggungjawabkan orderya. Notasi: penyebutan bab dengan nama topiknya agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur bersifat anjuran; pembaca berbekal kuat dapat masuk langsung ke Bab 6 atau Bab 11. Kesalahan umum: melompat ke aproksimasi tanpa menguasai radius dan interval konvergensi. Keterkaitan: membuka buku dan diuji kembali pada Bab 20 subbab C.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Pengingat radius konvergensi untuk deret Taylor</strong></summary>
+<summary><strong>Bab 2: Deret Pangkat: Definisi</strong></summary>
+
+**Fokus:** Mendefinisikan deret pangkat beserta pusat, koefisien, dan perilaku konvergensinya.
+
+**Capaian:** Pembaca mampu menuliskan deret pangkat, menjelaskan tiga wilayah konvergensinya, dan membentuk deret pangkat sederhana dari bentuk rasional.
+
+**Batas:** Dibatasi pada definisi dan gambaran konvergensi; penentuan radius secara sistematis ada di Bab 3 dan sifat analitiknya di Bab 4.
 
 <details>
-<summary>A. Ringkasan Cepat: Pusat, Radius, dan Tiga Wilayah Konvergensi</summary>
+<summary>A. Pusat, Koefisien, dan Bentuk Umum Deret Pangkat</summary>
 
-**Brief:** Segarkan hasil Buku 10 Bab 2 dan Bab 3 secara ringkas: pusat a, koefisien cₙ, radius R, konvergensi absolut untuk |x−a|&lt;R, divergensi untuk |x−a|&gt;R, dan kedua ujung sebagai kasus terpisah. Jangan menurunkan ulang uji rasio atau mengerjakan contoh panjang; cukup minta pembaca menuliskan definisi dan aturan ujung dari ingatan sebelum menerapkannya pada deret Taylor yang telah dibentuk di Bab 2.
+**Brief:** Tujuan: pembaca dapat menuliskan deret pangkat beserta pusat dan koefisiennya dan menjelaskan peran masing-masing. Cakupan: bentuk umum deret pangkat, contoh dengan pusat nol dan pusat bukan nol, serta penulisan suku umumnya. Kedalaman: dituntut penulisan bentuk deret lebih dahulu sebelum menguji apapun. Notasi: penulisan pusat, koefisien ke-n, dan variabel deret secara terpisah. Asumsi dan batas: pembahasan dibatasi pada deret pangkat variabel tunggal dengan koefisien real. Kesalahan umum: mencampur pusat dengan nilai variabel sehingga batas intervalnya salah. Keterkaitan: menjadi dasar bagi radius pada Bab 3 dan representasi pada Bab 6.
 
 </details>
 
 <details>
-<summary>B. Menerapkan Uji Rasio pada Koefisien Taylor</summary>
+<summary>B. Konvergensi Mutlak di Dalam Radius</summary>
 
-**Brief:** Terapkan uji rasio/akar langsung pada koefisien Taylor cₙ=f⁽ⁿ⁾(a)/n! dari Bab 2 untuk memperoleh R, termasuk penafsiran kasus L=0 dan L=∞; tunjukkan bahwa hasilnya konsisten dengan contoh fungsi baku seperti 1/(1−x), eˣ, atau sin x. Cukup satu contoh singkat, karena mekanisme ujinya sendiri sudah dibahas di Buku 10 Bab 3.
-
-</details>
-
-<details>
-<summary>C. Ujung Interval dan Kasus L=1 sebagai Peringatan</summary>
-
-**Brief:** Ingatkan bahwa pada x=a±R dan pada kasus L=1 uji rasio tidak memberi keputusan, sehingga ujung harus diuji dengan uji lain seperti pada Buku 10 Bab 3. Nyatakan akibatnya untuk deret Taylor: konvergensi di ujung tidak dapat disimpulkan dari radius saja, dan pemeriksaan ujung dipisahkan dari pengendalian galat di dalam interval pada Bab 4.
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa deret pangkat konvergen mutlak pada setiap titik yang lebih dekat ke pusat daripada radiusnya. Cakupan: pernyataan sifat konvergensi mutlak, contoh pemeriksaan pada satu titik dalam, dan tafsirannya terhadap keleluasaan manipulasi. Kedalaman: ditekankan bahwa sifat ini berlaku ketat di dalam radius, tidak pada ujungnya. Notasi: penulisan jarak titik ke pusat dan penulisan pemeriksaan nilai mutlak suku. Asumsi dan batas: sifat ini tidak memberi informasi pada ujung interval; ujung diuji terpisah. Kesalahan umum: menyimpulkan konvergensi mutlak pada ujung interval. Keterkaitan: menyiapkan Bab 3 subbab D dan Bab 4.
 
 </details>
 
 <details>
-<summary>D. Konsekuensi Radius bagi Aproksimasi dan Batas Berlakunya</summary>
+<summary>C. Tiga Wilayah Konvergensi: Dalam, Ujung, dan Luar</summary>
 
-**Brief:** Tegaskan bahwa untuk |x−a|&gt;R deret Taylor tidak konvergen sehingga polinom Taylor tidak sah dipakai sebagai aproksimasi; di dalam |x−a|&lt;R deret konvergen, tetapi radius saja tidak memberi batas galat, sehingga pengendalian galat diserahkan ke Bab 4 dan Bab 5. Latihan meminta menetapkan interval sah pemakaian untuk satu ekspansi.
-
-</details>
-
-<details>
-<summary>E. Perubahan Perilaku Ujung setelah Diferensiasi atau Integrasi Suku demi Suku</summary>
-
-**Brief:** Ulangi ringkas hasil Buku 10 Bab 5: diferensiasi atau integrasi suku demi suku mempertahankan radius R, tetapi konvergensi di ujung dapat berubah. Terapkan pada deret Taylor untuk memperoleh deret turunan atau integralnya, lalu minta pembaca memeriksa ulang kedua ujung deret hasil.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memetakan tiga wilayah perilaku deret pangkat beserta jenis konvergensinya. Cakupan: wilayah konvergen mutlak, wilayah ujung yang harus diuji, dan wilayah divergen beserta contoh tiap wilayah. Kedalaman: ditampilkan satu contoh lengkap dengan perilaku berbeda di kedua ujungnya. Notasi: penulisan interval konvergensi dan penulisan kesimpulan tiap ujung secara terpisah. Asumsi dan batas: radius dapat bernilai nol atau tak hingga sehingga wilayahnya menyesuaikan. Kesalahan umum: menganggap kedua ujung selalu berperilaku sama. Keterkaitan: menjadi kerangka bagi seluruh bab berikutnya.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Galat Pemotongan dan Sisa Taylor</strong></summary>
+<summary>D. Deret Geometri sebagai Deret Pangkat Paling Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat memperlakukan deret geometri sebagai deret pangkat dengan koefisien konstan dan radius satu. Cakupan: penurunan representasi fungsi rasional sederhana, penetapan pusat dan radiusnya, dan pemeriksaan di ujung intervalnya. Kedalaman: ditunjukkan bahwa deret geometri menjadi model dasar bagi deret lain yang lebih rumit. Notasi: penulisan koefisien konstan dan penulisan penyajian ulang bentuk rasional sebagai deret. Asumsi dan batas: representasi hanya berlaku pada interval konvergensinya, bukan di luar itu. Kesalahan umum: memakai representasi di luar interval sehingga bentuknya tidak sah. Keterkaitan: menyiapkan Bab 5 subbab B dan Bab 10.
+
+</details>
+
+<details>
+<summary>E. Menuliskan Deret Pangkat dari Bentuk Rasional Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun deret pangkat bagi fungsi rasional sederhana melalui penyetaraan bentuk geometri. Cakupan: contoh penyebut linear, contoh bentuk dengan pusat bukan nol, dan pemeriksaan interval konvergensinya. Kedalaman: dituntut penulisan penyetaraan bentuk lalu penulisan koefisiennya sebagai pola. Notasi: penulisan penyetaraan bentuk dan penulisan faktor skala yang muncul. Asumsi dan batas: hanya berlaku pada bentuk yang dapat disetarakan dengan deret geometri. Kesalahan umum: melupakan faktor skala pada penyetaraan sehingga koefisiennya salah. Keterkaitan: memperdalam subbab D dan menyiapkan Bab 10 subbab A.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Menentukan Radius & Interval</strong></summary>
+
+**Fokus:** Menentukan radius konvergensi melalui uji rasio dan uji akar lalu menguji kedua ujung intervalnya.
+
+**Capaian:** Pembaca mampu menghitung radius, menangani kasus khusus, menguji ujung interval, dan menyatakan interval konvergensi secara lengkap.
+
+**Batas:** Dibatasi pada penentuan radius dan interval; sifat analitik deret pangkat dibahas di Bab 4 dan pengujian ujung memakai uji dari Buku 9.
+
+<details>
+<summary>A. Uji Rasio untuk Radius Konvergensi</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan radius konvergensi dengan menerapkan uji rasio pada koefisien deret. Cakupan: penyusunan rasio koefisien, penyelesaian ketaksamaan limit, dan penulisan hubungan antara limit rasio dan radius. Kedalaman: dituntut penulisan langkah uji rasio secara lengkap sebelum menyimpulkan radiusnya. Notasi: penulisan rasio koefisien berurutan dan penulisan radius sebagai kebalikan limitnya. Asumsi dan batas: cara ini berlaku bila limit rasionya ada; kasus lain ditangani pada subbab C. Kesalahan umum: membalik hubungan antara limit rasio dan radius sehingga radiusnya keliru. Keterkaitan: memakai uji rasio Buku 9 Bab 10 dan menyiapkan subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Uji Akar dan Kasus Koefisien Khusus</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai uji akar untuk menentukan radius ketika koefisien berbentuk pangkat indeks atau campuran. Cakupan: contoh koefisien berpangkat n, contoh koefisien dengan faktorial, dan penafsiran kasus radius nol serta radius tak hingga. Kedalaman: ditunjukkan bahwa radius tak hingga berarti deret konvergen pada seluruh garis bilangan. Notasi: penulisan akar pangkat indeks dari koefisien dan penulisan kesimpulan radiusnya. Asumsi dan batas: uji akar memberi kesimpulan yang sama dengan uji rasio bila keduanya berlaku. Kesalahan umum: menafsirkan radius tak hingga sebagai kekonvergenan di semua titik termasuk titik cacat fungsi. Keterkaitan: melengkapi subbab A dan menyiapkan kasus batas pada Bab 18.
+
+</details>
+
+<details>
+<summary>C. Kasus Ketika Limit Rasio Tidak Ada</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani deret pangkat yang koefisiennya tidak memiliki limit rasio sederhana. Cakupan: contoh koefisien yang beroscilasi, contoh koefisien bercabang menurut paritas indeks, dan strategi pembandingan pembantu. Kedalaman: dituntut penulisan pemeriksaan pola koefisien sebelum memilih alat penentu radius. Notasi: penulisan suku koefisien per kelompok indeks dan penulisan pembanding yang dipakai. Asumsi dan batas: bila radius tidak dapat ditentukan dengan alat sederhana, hasilnya dilaporkan sebagai catatan keterbatasan. Kesalahan umum: memaksakan uji rasio pada koefisien yang tidak memiliki limit rasionya. Keterkaitan: menyiapkan ketelitian pada Bab 18 subbab B.
+
+</details>
+
+<details>
+<summary>D. Menguji Kedua Ujung Interval secara Terpisah</summary>
+
+**Brief:** Tujuan: pembaca dapat menguji kekonvergenan deret di kedua ujung interval setelah radius diperoleh. Cakupan: substitusi titik ujung ke deret, pemilihan uji yang sesuai di tiap ujung, dan penulisan status tiap ujung. Kedalaman: ditunjukkan bahwa dua ujung dapat memiliki status berbeda sehingga harus dilaporkan terpisah. Notasi: penulisan substitusi titik ujung dan penulisan uji yang dipakai beserta hasilnya. Asumsi dan batas: uji rasio tidak memberi keputusan pada ujung sehingga uji lain diperlukan. Kesalahan umum: menganggap kedua ujung selalu konvergen atau selalu divergen bersama. Keterkaitan: memakai uji Leibniz dan uji perbandingan Buku 9 Bab 8 sampai Bab 13.
+
+</details>
+
+<details>
+<summary>E. Menyatakan Interval Konvergensi secara Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan interval konvergensi lengkap dengan jenis tanda kurung yang tepat. Cakupan: penulisan interval terbuka, tertutup, dan setengah terbuka, beserta contoh ringkas tiga kasus. Kedalaman: dituntut pernyataan kesimpulan yang memuat radius, ujung, dan jenis konvergensinya. Notasi: penulisan interval dengan tanda kurung yang sesuai status ujungnya. Asumsi dan batas: pernyataan interval hanya sah bila ujungnya telah diuji, bukan diasumsikan. Kesalahan umum: menuliskan interval tertutup padahal salah satu ujungnya divergen. Keterkaitan: menutup bab dan menjadi standar penulisan pada Bab 18 dan Bab 20.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Sifat Deret Pangkat</strong></summary>
+
+**Fokus:** Menggunakan sifat kekontinuan, diferensiasi, dan integrasi suku demi suku pada deret pangkat.
+
+**Capaian:** Pembaca mampu menjelaskan sifat analitik deret pangkat di dalam intervalnya, menerapkan diferensiasi dan integrasi suku demi suku, serta melakukan operasi aljabar dasar.
+
+**Batas:** Dibatasi pada operasi yang sah di dalam interval konvergensi; perilaku di ujung interval dan operasi lanjutan dibahas di Bab 5 dan Bab 10.
+
+<details>
+<summary>A. Kekontinuan Jumlah Deret di Dalam Interval</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa jumlah deret pangkat kontinu pada setiap titik di dalam interval konvergensinya. Cakupan: pernyataan sifat, contoh pemeriksaan pada titik dalam, dan catatan bahwa sifat ini tidak otomatis berlaku di ujung. Kedalaman: ditunjukkan bahwa kekontinuan berasal dari kekonvergenan yang bersifat merata di dalam interval. Notasi: penulisan fungsi jumlah deret dan penulisan penafsiran nilai di titik dalam. Asumsi dan batas: pernyataan berlaku di dalam interval, bukan pada ujung yang belum diuji. Kesalahan umum: menyimpulkan kekontinuan di titik ujung tanpa pemeriksaan. Keterkaitan: menopang subbab B dan C.
+
+</details>
+
+<details>
+<summary>B. Diferensiasi Suku demi Suku dan Radius yang Tetap</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan deret pangkat suku demi suku serta menyatakan radiusnya tetap. Cakupan: penurunan suku umum, penulisan deret hasil turunan, dan pemeriksaan radiusnya. Kedalaman: dituntut penyebutan bahwa perilaku ujung dapat berubah meski radiusnya tetap. Notasi: penulisan suku umum sebelum dan sesudah diferensiasi beserta pergeseran indeksnya. Asumsi dan batas: diferensiasi hanya sah di dalam interval konvergensi deret asal. Kesalahan umum: menganggap perilaku ujung ikut terjaga sehingga intervalnya disalin tanpa uji ulang. Keterkaitan: menyiapkan Bab 5 dan Bab 10 subbab C.
+
+</details>
+
+<details>
+<summary>C. Integrasi Suku demi Suku dan Penerapannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengintegralkan deret pangkat suku demi suku dan memakai hasilnya untuk menyusun representasi baru. Cakupan: penulisan deret hasil integrasi, penentuan konstanta integrasi melalui nilai fungsi di pusat, dan contoh representasi fungsi logaritma. Kedalaman: dituntut pemakaian nilai di pusat untuk menentukan konstanta agar representasinya benar. Notasi: penulisan deret hasil integrasi beserta penulisan konstanta yang diperoleh. Asumsi dan batas: integrasi suku demi suku sah di dalam interval konvergensi dan mempertahankan radiusnya. Kesalahan umum: melupakan konstanta integrasi sehingga representasinya bergeser nilai. Keterkaitan: menjadi dasar Bab 11 tentang integral melalui deret.
+
+</details>
+
+<details>
+<summary>D. Penjumlahan dan Pengurangan Deret Pangkat</summary>
+
+**Brief:** Tujuan: pembaca dapat menjumlahkan dan mengurangkan dua deret pangkat yang sepusat beserta penentuan intervalnya. Cakupan: penjumlahan suku demi suku, penentuan radius hasil sebagai radius terkecil, dan pemeriksaan di ujung yang perlu diuji ulang. Kedalaman: ditunjukkan bahwa operasi ini tidak memperbesar maupun memperkecil jangkauan tanpa alasan. Notasi: penulisan suku umum gabungan dan penulisan interval hasilnya. Asumsi dan batas: deret yang dioperasikan harus sepusat; bila tidak, salah satunya digeser lebih dahulu. Kesalahan umum: menjumlahkan dua deret berpusat berbeda tanpa menyelaraskan pusatnya. Keterkaitan: menyiapkan manipuasi pada Bab 10 subbab B.
+
+</details>
+
+<details>
+<summary>E. Perkalian Deret Pangkat secara Terbatas</summary>
+
+**Brief:** Tujuan: pembaca dapat mengalikan dua deret pangkat secara terbatas dan menuliskan koefisien hasilnya. Cakupan: penurunan koefisien hasil sebagai jumlah hasil kali koefisien, contoh perkalian deret geometri dengan deret sederhana, dan pemeriksaan beberapa suku awal. Kedalaman: dibatasi pada perkalian yang dapat diperiksa melalui suku awal, tanpa menuntut teori kekonvergenan hasil kali lanjut. Notasi: penulisan koefisien hasil dengan penjumlahan berindeks dan penulisan suku awalnya. Asumsi dan batas: hasil hanya dinyatakan sah di dalam irisan interval konvergensi kedua deret. Kesalahan umum: mengabaikan irisan interval sehingga hasilnya dipakai di luar keberlakuannya. Keterkaitan: menyiapkan manipulasi lanjutan pada Bab 10 dan pemakaian pada Bab 11.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Operasi Lanjutan pada Deret Pangkat</strong></summary>
+
+**Fokus:** Melakukan substitusi, pergeseran pusat, dan penyusunan deret bagi fungsi rasional serta fungsi logaritma.
+
+**Capaian:** Pembaca mampu menggeser pusat, menyusun deret baru melalui substitusi dan pembagian, serta menentukan suku umum dari pola koefisien.
+
+**Batas:** Dibatasi pada operasi yang dapat diperiksa melalui deret baku; pengintegralan untuk memperoleh deret baru dipakai di Bab 11, sedangkan deret binomial dibahas di Bab 9.
+
+<details>
+<summary>A. Substitusi Skala dan Pergeseran Pusat</summary>
+
+**Brief:** Tujuan: pembaca dapat membentuk deret baru melalui penggantian variabel dan pergeseran pusat. Cakupan: substitusi bentuk skala, pergeseran pusat ke titik lain, dan penyesuaian interval konvergensinya. Kedalaman: dituntut penulisan penggantian variabel secara eksplisit agar interval barunya tampak. Notasi: penulisan variabel pengganti dan penulisan interval baru hasil penyesuaian. Asumsi dan batas: penggantian harus menjaga korespondensi satu-satu variabel lama dan baru. Kesalahan umum: menyalin interval lama tanpa menyesuaikannya ke variabel baru. Keterkaitan: melanjutkan Bab 2 subbab E dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Menyusun Deret Fungsi Rasional melalui Pembagian</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun deret pangkat bagi fungsi rasional melalui penyetaraan, pembagian polinom, atau penguraian. Cakupan: contoh penyebut linear, contoh penyebut kuadrat sederhana, dan pemeriksaan beberapa suku awal hasilnya. Kedalaman: ditunjukkan bahwa penguraian pecahan parsial dari Buku 7 membantu menyusun deret tiap bagian. Notasi: penulisan hasil penguraian dan penulisan deret tiap suku beserta intervalnya. Asumsi dan batas: hasil hanya berlaku pada irisan interval bagian-bagiannya. Kesalahan umum: menjumlahkan deret bagian tanpa memeriksa irisan intervalnya. Keterkaitan: menghubungkan Buku 7 Bab 10 dan Bab 11 dengan bab ini.
+
+</details>
+
+<details>
+<summary>C. Menyusun Deret untuk Fungsi Logaritma dan Invers Trigonometri</summary>
+
+**Brief:** Tujuan: pembaca dapat membangun deret bagi fungsi logaritma dan invers trigonometri melalui integrasi deret yang lebih sederhana. Cakupan: penurunan deret logaritma dari deret geometri, penurunan deret arctangen, dan pemeriksaan nilai di titik khusus. Kedalaman: dituntut penulisan langkah integrasi beserta penentuan konstantanya. Notasi: penulisan deret hasil dan penulisan interval keberlakuannya. Asumsi dan batas: penurunan ini sah di dalam interval konvergensi deret asal, dengan pemeriksaan ujung sebagai catatan. Kesalahan umum: memakai hasil di luar interval sehingga nilainya menyimpang. Keterkaitan: menyiapkan tabel Maclaurin Bab 9 dan penerapan konstanta Bab 14.
+
+</details>
+
+<details>
+<summary>D. Menentukan Suku Umum dari Pola Koefisien</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan suku umum deret dari beberapa suku awal yang diketahui atau dari pola hasil operasi. Cakupan: pengenalan pola tanda, pola faktorial, dan pola pangkat; penulisan suku umum beserta uji tiga nilai indeksnya. Kedalaman: dituntut verifikasi pola dengan menyubstitusikan indeks kecil sebelum pola dipakai. Notasi: penulisan suku umum dengan tanda bergantian dan penulisan bentuk faktorialnya. Asumsi dan batas: pola yang tidak terverifikasi tidak boleh dipakai sebagai suku umum deret. Kesalahan umum: menetapkan pola dari dua suku saja sehingga suku umumnya salah. Keterkaitan: menjadi keterampilan wajib pada Bab 10 subbab D.
+
+</details>
+
+<details>
+<summary>E. Batas Kesahihan Operasi dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa kesahihan setiap operasi pada deret pangkat sebelum hasilnya dipakai. Cakupan: daftar periksa berupa kesepadanan pusat, penyesuaian interval, dan pemeriksaan nilai pada satu titik. Kedalaman: ditampilkan satu hasil operasi yang benar secara aljabar namun salah interval agar pentingnya pemeriksaan terlihat. Notasi: penulisan interval hasil sebagai bagian wajib dari jawaban. Asumsi dan batas: pemeriksaan dilakukan setelah setiap operasi, bukan di akhir seluruh pekerjaan. Kesalahan umum: menganggap hasil operasi otomatis berlaku pada interval deret asal. Keterkaitan: menutup bab dan menjadi bekal Bab 18 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Polinomial Taylor: Rekap</strong></summary>
+
+**Fokus:** Menyusun polinom Taylor melalui pencocokan turunan di pusat dan menghitung koefisiennya.
+
+**Capaian:** Pembaca mampu membangun polinom Taylor berbagai orde, menghitung koefisiennya, dan membandingkan polinom untuk pusat yang berbeda.
+
+**Batas:** Dibatasi pada polinom berderajat hingga; bentuk sisa beserta teorema Taylor dibahas di Bab 8, dan deret tak hingganya di Bab 7.
+
+<details>
+<summary>A. Polinom Taylor dan Pencocokan Turunan di Pusat</summary>
+
+**Brief:** Tujuan: pembaca dapat membangun polinom Taylor dengan mencocokkan nilai fungsi dan turunannya di titik pusat. Cakupan: penurunan koefisien dari syarat pencocokan, penulisan polinom orde satu dan dua, dan pemeriksaan hasil pada titik pusat. Kedalaman: ditekankan bahwa koefisien ditentukan oleh turunan di pusat, bukan oleh nilai di tempat lain. Notasi: penulisan polinom Taylor berderajat n beserta penulisan turunan ke-k di pusat. Asumsi dan batas: fungsi harus memiliki turunan yang diperlukan hingga orde yang diinginkan di pusat. Kesalahan umum: memakai titik selain pusat untuk menghitung koefisien sehingga polinomnya tidak cocok. Keterkaitan: menjadi dasar Bab 7 dan Bab 8.
+
+</details>
+
+<details>
+<summary>B. Menghitung Koefisien dengan Turunan Berulang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung koefisien Taylor melalui penurunanan berulang dan penyederhanaan faktorial. Cakupan: langkah penurunan berurutan, penulisan nilai tiap turunan di pusat, dan penyusunan koefisien. Kedalaman: dituntut penulisan tabel nilai turunan di pusat sebagai langkah antara yang dapat diperiksa. Notasi: penulisan turunan orde ke-k di pusat dan penulisan koefisiennya setelah dibagi faktorial. Asumsi dan batas: penurunan berulang hanya praktis untuk beberapa orde pertama. Kesalahan umum: salah menghitung faktorial sehingga koefisiennya meleset skala. Keterkaitan: menyiapkan penyusunan tabel Maclaurin pada Bab 9.
+
+</details>
+
+<details>
+<summary>C. Polinom Maclaurin Fungsi Eksponen, Sinus, dan Kosinus</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun polinom Maclaurin fungsi eksponen, sinus, dan kosinus beserta pola koefisiennya. Cakupan: penurunan pola turunan di nol, penulisan polinom orde rendah, dan pemeriksaan kualitas hampiran di sekitar nol. Kedalaman: ditampilkan grafik perilaku hampiran orde rendah untuk membangun kepekaan pembaca. Notasi: penulisan pola tanda bergantian pada sinus dan tidak bergantian pada kosinus. Asumsi dan batas: kesamaan dengan fungsi hanya berlaku setelah galatnya dikendalikan seperti pada Bab 8. Kesalahan umum: melupakan pembagian faktorial sehingga suku orde dua menjadi terlalu besar. Keterkaitan: menyiapkan tabel Maclaurin Bab 9 dan penerapan Bab 15.
+
+</details>
+
+<details>
+<summary>D. Orde, Derajat, dan Tafsiran Grafiknya</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan orde polinom melalui kedekatan grafiknya dengan fungsi di sekitar pusat. Cakupan: perbandingan grafik polinom orde satu, dua, dan tiga, pemeriksaan kelebihan dan kekurangan masing-masing, dan penafsiran radius kepercayaan praktis. Kedalaman: ditunjukkan bahwa orde lebih tinggi memperbaiki hampiran hanya pada jarak tertentu dari pusat. Notasi: penulisan orde pendekatan dan penulisan derajat polinom secara terpisah agar tidak tertukar. Asumsi dan batas: tafsiran grafik bersifat indikatif; jaminan tetap berasal dari batas galat. Kesalahan umum: menyimpulkan keakuratan dari tampilan grafik tanpa batas galat. Keterkaitan: menyiapkan Bab 13 tentang galat dan penyajian.
+
+</details>
+
+<details>
+<summary>E. Membandingkan Polinom Taylor untuk Pusat Berbeda</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih pusat ekspansi yang membuat polinom berorde rendah sudah cukup teliti. Cakupan: contoh pusat di nol dan pusat di titik lain, perbandingan galat pada satu nilai sasaran, dan kriteria pemilihan pusat. Kedalaman: ditunjukkan bahwa memilih pusat yang dekat dengan nilai sasaran biasanya menurunkan orde yang diperlukan. Notasi: penulisan pusat tiap polinom dan penulisan nilai sasaran yang dipakai untuk perbandingan. Asumsi dan batas: pusat harus berada di dalam domain fungsi dan turunannya tersedia di sana. Kesalahan umum: memilih pusat yang jauh lalu menaikkan orde hingga berlebihan. Keterkaitan: menyiapkan strategi pemilihan pada Bab 17.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Deret Taylor: Teorema</strong></summary>
+
+**Fokus:** Menyatakan deret Taylor dan syarat kapan deret itu benar-benar sama dengan fungsinya.
+
+**Capaian:** Pembaca mampu menuliskan deret Taylor dan Maclaurin, menjelaskan syarat kesamaannya, dan mengenali fungsi yang deretnya tidak mewakilinya.
+
+**Batas:** Dibatasi pada pernyataan dan syarat kesamaan; bentuk sisa beserta taksirannya diuraikan di Bab 8 dan tabel deret baku di Bab 9.
+
+<details>
+<summary>A. Dari Polinom ke Deret: Penulisan Deret Taylor</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan deret Taylor sebagai limit polinom Taylor beserta penulisan bentuk umumnya. Cukup menyatakan pengaitan polinom orde n dengan deret tak hingga dan contoh penulisannya. Cakupan: penulisan deret Taylor terpusat di satu titik, contoh fungsi eksponen, dan penulisan tiga suku pertamanya. Kedalaman: ditekankan bahwa deret Taylor adalah deret pangkat dengan koefisien turunan di pusat. Notasi: penulisan deret dengan koefisien turunan dibagi faktorial dan penulisan sebagai deret pangkat berpusat. Asumsi dan batas: deret hanya bermakna bila turunan pada pusat ada untuk semua orde yang diperlukan. Kesalahan umum: menuliskan deret Taylor tanpa menyebut pusatnya. Keterkaitan: melanjutkan Bab 6 dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Syarat Kesamaan Fungsi dengan Deret Taylor</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa kesamaan fungsi dengan deret Taylor tidak otomatis berlaku dan harus diperiksa melalui sisa. Cakupan: penyataan syarat, contoh fungsi yang memenuhinya, dan catatan bahwa penurunanan tak berhingga di pusat tidak cukup. Kedalaman: ditunjukkan perbedaan antara memiliki semua turunan dan memiliki representasi deret. Notasi: penulisan pernyataan kesamaan beserta penulisan syarat sisa menuju nol. Asumsi dan batas: bukti lengkap untuk fungsi khusus berada di luar cakupan; pembahasan bersifat pengenalan. Kesalahan umum: menyimpulkan kesamaan hanya karena koefisiennya terbentuk dengan rapi. Keterkaitan: menopang Bab 8 dan menjadi jebakan pada Bab 18 subbab A.
+
+</details>
+
+<details>
+<summary>C. Deret Maclaurin dan Pusat Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan deret Maclaurin sebagai kasus khusus deret Taylor dan mengenali contoh baku. Cakupan: deret Maclaurin eksponen, sinus, dan kosinus beserta penulisan bentuk tak hingganya, dan pemeriksaan kesesuaian dengan nilai fungsi di nol. Kedalaman: dituntut penyebutan interval keberlakuan tiap deret meski pengujiannya dilakukan pada bab tabel. Notasi: penulisan deret dengan indeks mulai nol dan penulisan istilah faktorial. Asumsi dan batas: nama Maclaurin hanya menyatakan pusat di nol, bukan syarat tambahan. Kesalahan umum: menganggap setiap deret Maclaurin konvergen pada seluruh garis bilangan. Keterkaitan: menyiapkan Bab 9 secara langsung dan Bab 14.
+
+</details>
+
+<details>
+<summary>D. Deret Taylor Fungsi Logaritma dan Bentuk Turunannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun deret Taylor fungsi logaritma dan fungsi yang diturunkan darinya. Cakupan: penurunan deret logaritma terpusat di nol melalui integrasi, penurunan deret bentuk pangkat negatif, dan pemeriksaan nilai di beberapa titik. Notasi: penulisan tanda bergantian pada bentuk logaritma dan penulisan interval keberlakuannya. Kedalaman: dituntut pemeriksaan nilai fungsi di satu titik di dalam interval sebagai verifikasi. Asumsi dan batas: hasil hanya berlaku pada interval yang ditentukan, dengan pemeriksaan ujung sebagai catatan. Kesalahan umum: memakai deret logaritma pada nilai di luar interval sehingga hasilnya menyimpang jauh. Keterkaitan: menyambung Bab 5 subbab C dengan Bab 9 dan Bab 14.
+
+</details>
+
+<details>
+<summary>E. Contoh Fungsi yang Deret Taylor-nya Tidak Sama dengan Fungsinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan contoh fungsi yang memiliki semua turunan di pusat namun deretnya tidak mewakilinya. Cakupan: contoh fungsi yang seluruh turunannya di nol bernilai nol, penjelasan mengapa deretnya menjadi deret nol, dan pemeriksaan sisa yang tidak menuju nol. Kedalaman: ditampilkan perbandingan nilai fungsi dan nilai deret di satu titik sebagai bukti ketidaksamaan. Notasi: penulisan nilai turunan di pusat dan penulisan nilai fungsi di titik uji. Asumsi dan batas: contoh disajikan sebagai peringatan konseptual tanpa menuntut analisis fungsi lanjut. Kesalahan umum: menggeneralisasi kesamaan deret Taylor untuk seluruh fungsi mulus. Keterkaitan: menutup bab dan menjadi butir utama jebakan Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Teorema Taylor & Sisa</strong></summary>
+
+**Fokus:** Mengendalikan galat polinom Taylor melalui bentuk sisa dan taksirannya.
+
+**Capaian:** Pembaca mampu menuliskan bentuk sisa, menaksir batas galatnya, memilih orde polinom untuk ketelitian tertentu, dan membedakan jenis galat.
+
+**Batas:** Dibatasi pada bentuk sisa Lagrange beserta taksirannya; bentuk sisa lain dan pembuktian teorema Taylor disajikan sebagai catatan pada Buku 18 Bab 4.
 
 <details>
 <summary>A. Teorema Taylor dan Bentuk Sisa Lagrange</summary>
 
-**Brief:** Nyatakan f(x)=Tₙ(x)+Rₙ(x), dengan Rₙ=f⁽ⁿ⁺¹⁾(ξ)(x−a)ⁿ⁺¹/(n+1)! untuk ξ di antara a dan x, di bawah syarat turunan terkait kontinu. Jelaskan bahwa ξ tidak biasanya diketahui.
+**Brief:** Tujuan: pembaca dapat menyatakan teorema Taylor beserta bentuk sisa Lagrange dan menjelaskan peran titik antara. Cakupan: penulisan hubungan fungsi, polinom, dan sisa, penulisan bentuk sisa Lagrange, dan penafsiran titik antara yang tidak diketahui nilainya. Kedalaman: ditegaskan bahwa titik antara hanya diketahui berada di antara pusat dan titik evaluasi. Notasi: penulisan sisa berorde n dan penulisan turunan berorde n+1 di titik antara. Asumsi dan batas: berlaku bila turunan berorde n+1 kontinu pada selang yang memuat pusat dan titik evaluasi. Kesalahan umum: memperlakukan titik antara sebagai titik yang dapat dipilih bebas untuk memperkecil galat. Keterkaitan: menjadi dasar taksiran galat pada subbab B sampai E.
 
 </details>
 
 <details>
-<summary>B. Batas Galat dari Maksimum Turunan Berikutnya</summary>
+<summary>B. Batas Galat melalui Maksimum Turunan Berikutnya</summary>
 
-**Brief:** Jika |f⁽ⁿ⁺¹⁾(t)|≤M pada interval antara a dan x, simpulkan |Rₙ(x)|≤M|x−a|ⁿ⁺¹/(n+1)!. Latihan menghitung M pada interval yang benar dan memperlihatkan mengapa batas global terlalu kasar dapat terjadi.
-
-</details>
-
-<details>
-<summary>C. Sisa Deret Berganti Tanda dan Suku Pertama yang Terbuang</summary>
-
-**Brief:** Gunakan batas galat satu suku untuk deret alternasi hanya ketika besar suku menurun menuju nol dan deret memang memenuhi uji alternasi. Bandingkan dengan batas Lagrange; latihan meminta syarat metode ditulis sebelum estimasi.
+**Brief:** Tujuan: pembaca dapat menaksir batas galat polinom Taylor melalui maksimum turunan berorde berikutnya pada selang yang tepat. Cakupan: penentuan maksimum turunan, penggantian titik antara oleh batas tersebut, dan penulisan pertidaksamaan batas galatnya. Kedalaman: disertakan pemeriksaan selang yang dipakai agar batasnya tidak diambil dari titik yang salah. Notasi: penulisan batas M dan penulisan pertidaksamaan batas nilai sisa. Asumsi dan batas: batas ini berlaku pada selang antara pusat dan titik evaluasi, bukan pada seluruh domain. Kesalahan umum: memakai maksimum turunan pada selang yang terlalu luas sehingga batasnya jauh lebih longgar dari yang perlu. Keterkaitan: menyiapkan subbab C dan D serta Bab 13 subbab C.
 
 </details>
 
 <details>
-<summary>D. Memilih Orde Polinom untuk Target Ketelitian</summary>
+<summary>C. Memilih Orde Polinom untuk Target Ketelitian</summary>
 
-**Brief:** Beri toleransi ε, hitung batas sisa untuk n berturut-turut, dan pilih orde terendah yang menjamin |Rₙ|&lt;ε. Gunakan aproksimasi eˣ atau sin x; pembaca harus membedakan galat aktual dari batas galat yang dijamin.
+**Brief:** Tujuan: pembaca dapat menentukan orde polinom terendah yang menjamin galat di bawah batas yang diminta. Cakupan: penyusunan pertidaksamaan batas galat, penyelesaiannya terhadap orde, dan pemeriksaan hasil dengan nilai numerik. Kedalaman: dituntut penulisan argumen bahwa orde yang dipilih memang mencukupi, bukan sekadar percobaan. Notasi: penulisan batas tujuan, batas sisa tiap orde, dan penulisan orde yang dipilih. Asumsi dan batas: pemilihan orde mengandaikan batas turunan pada selang yang bersangkutan sudah ditaksir. Kesalahan umum: memilih orde berdasarkan percobaan numerik tanpa argumen batas. Keterkaitan: menjadi inti penyajian aproksimasi pada Bab 13 dan Bab 19.
+
+</details>
+
+<details>
+<summary>D. Sisa Deret Berganti Tanda dan Suku Pertama yang Terbuang</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir galat deret yang berganti tanda melalui besar suku pertama yang dihilangkan. Cakupan: pemakaian sifat deret berganti tanda dari Buku 9 Bab 13, contoh taksiran galat pada fungsi sinus, dan pemeriksaan tanda galatnya. Kedalaman: ditegaskan bahwa batas ini hanya sah bila suku-sukunya menurun menuju nol. Notasi: penulisan suku pertama yang dihilangkan dan penulisan pernyataan batas galatnya. Asumsi dan batas: bila syarat menurun tidak dipenuhi, taksiran ini tidak boleh dipakai. Kesalahan umum: memakai cara ini pada deret dengan suku yang tidak menurun secara monoton. Keterkaitan: menyambung Buku 9 Bab 13 dengan bab ini.
 
 </details>
 
 <details>
 <summary>E. Galat Pemotongan, Pembulatan, dan Angka Signifikan</summary>
 
-**Brief:** Pisahkan galat akibat membuang suku Taylor dari galat pembulatan koefisien/evaluasi numerik. Gunakan contoh perhitungan dengan dua orde; latihan meminta menyebut sumber galat, batas yang diketahui, dan jumlah digit yang layak dilaporkan.
+**Brief:** Tujuan: pembaca dapat membedakan galat akibat pemotongan deret dari galat pembulatan perhitungan numerik. Cakupan: contoh perhitungan pada dua orde berbeda, penulisan besaran tiap jenis galat, dan penafsiran angka signifikan hasil akhir. Kedalaman: ditunjukkan bahwa menambah orde tidak selalu menambah ketelitian bila galat pembulatan mendominasi. Notasi: penulisan angka signifikan dan penulisan pembulatan yang dipakai dalam evaluasi. Asumsi dan batas: pembahasan bersifat pengenalan praktis, bukan analisis numerik formal. Kesalahan umum: melaporkan lebih banyak angka signifikan daripada yang dapat dijamin. Keterkaitan: menutup bab dan menyiapkan pelaporan hasil pada Bab 14 dan Bab 19.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Aproksimasi numerik fungsi</strong></summary>
+<summary><strong>Bab 9: Tabel Maclaurin Wajib</strong></summary>
+
+**Fokus:** Menyusun tabel deret Maclaurin baku beserta interval keberlakuannya.
+
+**Capaian:** Pembaca mampu menuliskan deret Maclaurin fungsi baku, menyatakan interval keberlakuannya, dan memakainya sebagai dasar manipulasi di bab berikutnya.
+
+**Batas:** Tabel dibatasi pada fungsi baku yang muncul di buku ini; penurunannya ditunjukkan secara ringkas, sedangkan pembuktian kekonvergenan memakai alat Buku 9.
 
 <details>
-<summary>A. Mengevaluasi Polinom Taylor secara Stabil dan Teratur</summary>
+<summary>A. Tabel Fungsi Eksponen dan Logaritma</summary>
 
-**Brief:** Hitung Tₙ(x) dengan mengelompokkan pangkat dan faktorial secara cermat; perkenalkan bentuk Horner untuk mengurangi operasi bila sesuai. Sertakan substitusi angka yang dekat pusat dan minta pemeriksaan hasil dengan evaluasi langsung berpresisi lebih tinggi.
+**Brief:** Tujuan: pembaca dapat menuliskan deret Maclaurin fungsi eksponen dan logaritma beserta interval keberlakuannya. Cakupan: penulisan deret eksponen, deret logaritma berbentuk satu ditambah x, dan deret bentuk yang diturunkan melaluinya. Kedalaman: setiap entri disertai pemeriksaan nilai pada satu titik di dalam intervalnya. Notasi: penulisan indeks mulai nol, faktorial, dan penulisan tanda bergantian pada logaritma. Asumsi dan batas: interval keberlakuan dinyatakan tegas; pemakaian di luar interval tidak sah. Kesalahan umum: menyebutkan deret tanpa menyebut interval sehingga dipakai di luar keberlakuannya. Keterkaitan: menjadi rujukan Bab 10 dan Bab 14.
 
 </details>
 
 <details>
-<summary>B. Memilih Pusat Ekspansi dan Banyaknya Suku</summary>
+<summary>B. Tabel Fungsi Trigonometri</summary>
 
-**Brief:** Bandingkan jarak |x−a|, kemudahan turunan di a, serta radius konvergensi saat memilih pusat; pusat terdekat belum selalu paling praktis. Berikan dua ekspansi untuk menghitung nilai yang sama dan minta pembaca membenarkan pilihan.
-
-</details>
-
-<details>
-<summary>C. Galat Absolut dan Relatif pada Aproksimasi Fungsi</summary>
-
-**Brief:** Definisikan galat absolut |f−Tₙ| dan galat relatif |f−Tₙ|/|f| untuk f≠0; jelaskan bahwa galat relatif tak cocok saat nilai acuan nol atau sangat kecil. Latihan membandingkan dua pendekatan dengan skala keluaran berbeda.
+**Brief:** Tujuan: pembaca dapat menuliskan deret Maclaurin sinus, kosinus, dan tangen beserta pola koefisiennya. Cakupan: penulisan deret sinus dan kosinus, catatan bahwa tangen memerlukan koefisien yang lebih rumit, dan interval keberlakuannya. Kedalaman: ditunjukkan pola tanda dan pangkat gasal maupun genap pada masing-masing fungsi. Notasi: penulisan deret dengan pangkat gasal pada sinus dan pangkat genap pada kosinus. Asumsi dan batas: deret sinus dan kosinus berlaku pada seluruh garis bilangan, sedangkan deret lain dibatasi intervalnya. Kesalahan umum: menukar pola pangkat antara sinus dan kosinus. Keterkaitan: menyiapkan penerapan sudut kecil pada Bab 15 subbab A.
 
 </details>
 
 <details>
-<summary>D. Mengubah Batas Sisa menjadi Ketelitian Desimal</summary>
+<summary>C. Tabel Fungsi Hiperbolik dan Inversnya</summary>
 
-**Brief:** Gunakan batas |Rₙ|&lt;0,5×10⁻ᵏ sebagai batas galat absolut yang lebih kecil dari setengah satuan tempat desimal ke-k; untuk menjamin hasil pembulatan benar, pastikan seluruh interval nilai yang mungkin berada dalam satu sel pembulatan. Gunakan sin x dan minta alasan digit yang dilaporkan.
+**Brief:** Tujuan: pembaca dapat menuliskan deret Maclaurin sinus dan kosinus hiperbolik serta fungsi arcus tangen dan arcus sinus. Cakupan: penulisan deret hiperbolik sebagai pembanding deret trigonometri dan penulisan deret arcus fungsi beserta intervalnya. Kedalaman: ditunjukkan bahwa deret hiperbolik tidak memiliki tanda bergantian seperti pasangan trigonometrinya. Notasi: penulisan sinh dan cosh beserta penulisan seri dengan faktorial yang sama. Asumsi dan batas: deret arcus sinus hanya berlaku pada interval nilai mutlak kurang dari satu. Kesalahan umum: memakai deret arcus sinus pada nilai di luar intervalnya. Keterkaitan: menyambung fungsi hiperbolik Buku 4 Bab 5 dan latihan integral terkait pada Buku 7.
+
+</details>
+
+<details>
+<summary>D. Tabel Deret Binomial dan Kasus Khususnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan deret binomial umum beserta bentuk khusus yang sering dipakai. Cakupan: penulisan koefisien binomial umum, contoh pangkat setengah dan pangkat negatif, serta interval keberlakunya. Kedalaman: ditunjukkan bahwa koefisien binomial umum dinyatakan melalui hasil kali menurun, bukan faktorial biasa. Notasi: penulisan koefisien binomial umum dan penulisan kondisi parameter yang dipakai. Asumsi dan batas: interval keberlakuan bergantung nilai parameter; kasus batas diperiksa pada ujungnya. Kesalahan umum: memakai bentuk faktorial biasa untuk pangkat yang bukan bilangan bulat nonnegatif. Keterkaitan: menyiapkan pemakaian pada Bab 10 dan Bab 11.
+
+</details>
+
+<details>
+<summary>E. Membaca Tabel Beserta Interval Keberlakuannya</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai tabel Maclaurin dengan benar, termasuk batas interval setiap entri. Cakupan: pola pembacaan entri, penyesuaian bentuk fungsi agar cocok dengan entri, dan pemeriksaan intervalnya. Kedalaman: ditampilkan satu contoh pemakaian entri yang salah intervalnya beserta perbaikannya. Notasi: penulisan bentuk penyesuaian dan penulisan interval yang harus dihormati. Asumsi dan batas: tabel hanya berlaku pada bentuk yang dituliskan; penyesuaian yang tidak menghasilkan bentuk tabel menuntut manipulasi di Bab 10. Kesalahan umum: memakai entri tabel untuk bentuk yang variabelnya bukan variabel deret. Keterkaitan: menutup bab dan menjadi perkakas utama Bab 10.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Manipulasi Deret Baku</strong></summary>
+
+**Fokus:** Membentuk deret baru dari tabel baku melalui substitusi, operasi aljabar, diferensiasi, dan integrasi.
+
+**Capaian:** Pembaca mampu menyusun deret baru dari entri baku, menentukan suku umumnya, dan memeriksa interval keberlakuannya.
+
+**Batas:** Dibatasi pada manipulasi yang berpangkal dari tabel; penyusunan deret untuk keperluan integral dibahas di Bab 11 dan penerapan konstanta di Bab 14.
+
+<details>
+<summary>A. Mengganti Variabel pada Deret Baku</summary>
+
+**Brief:** Tujuan: pembaca dapat membentuk deret baru dengan mengganti variabel pada entri baku beserta penyesuaian intervalnya. Cakupan: penggantian bentuk linear, penggantian bentuk perpangkatan, dan penyesuaian batas interval baru. Kedalaman: dituntut penulisan penggantian secara eksplisit lalu penulisan interval barunya. Notasi: penulisan variabel pengganti dan penulisan suku umum hasil penggantian. Asumsi dan batas: penggantian harus dipilih yang menjaga bentuk deret tetap sederhana. Kesalahan umum: lupa menyesuaikan interval sehingga deretnya dipakai di luar keberlakuannya. Keterkaitan: melanjutkan Bab 5 subbab A dan Bab 9 subbab E.
+
+</details>
+
+<details>
+<summary>B. Perkalian Konstanta, Penjumlahan, dan Pengurangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menggabungkan beberapa entri baku melalui operasi aljabar menjadi deret tunggal. Cakupan: perkalian konstanta, penjumlahan dua deret, pengurangan yang menghasilkan suku saling meniadakan, dan penulisan hasil tunggalnya. Kedalaman: ditampilkan contoh penyederhanaan deret yang suku-sukunya saling meniadakan sehingga tersisa pola tertentu. Notasi: penulisan suku umum tiap bagian lalu penulisan gabungannya. Asumsi dan batas: hasil hanya berlaku pada irisan interval bagian-bagiannya. Kesalahan umum: menjumlahkan deret tanpa memeriksa irisan intervalnya. Keterkaitan: menyiapkan subbab C dan D serta Bab 14.
+
+</details>
+
+<details>
+<summary>C. Menurunkan Deret Baru melalui Diferensiasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan deret baru dengan mendiferensiasikan entri baku. Cakupan: contoh penurunan deret geometri, penurunan deret fungsi rasional berpangkat, dan pemeriksaan suku awalnya. Kedalaman: dituntut penulisan suku umum sebelum dan sesudah diferensiasi beserta penyesuaian indeksnya. Notasi: penulisan hasil turunan suku demi suku dan penulisan interval yang tetap. Asumsi dan batas: diferensiasi sah di dalam interval konvergensi dan dapat mengubah perilaku ujungnya. Kesalahan umum: mengabaikan perubahan perilaku ujung setelah diferensiasi. Keterkaitan: menyambung Bab 4 subbab B dan menyiapkan Bab 14 subbab A.
+
+</details>
+
+<details>
+<summary>D. Menurunkan Deret Baru melalui Integrasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan deret baru dengan mengintegrasikan entri baku beserta penentuan konstantanya. Cakupan: contoh integrasi deret geometri menjadi deret logaritma, integrasi untuk memperoleh deret arctangen, dan pemeriksaan nilai di pusat. Kedalaman: dituntut penulisan konstanta integrasi yang diperoleh dari nilai fungsi di pusat. Notasi: penulisan suku umum hasil integrasi dan penulisan konstanta yang menyertainya. Asumsi dan batas: hasil berlaku pada interval deret asal dengan ujung yang diuji terpisah. Kesalahan umum: melupakan konstanta sehingga nilai deretnya bergeser. Keterkaitan: menjadi bekal utama Bab 11 tentang integral melalui deret.
+
+</details>
+
+<details>
+<summary>E. Memeriksa Interval Keberlakuan Hasil Manipulasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memastikan interval keberlakuan deret hasil manipulasi sebelum dipakai. Cakupan: daftar periksa berupa pengaruh substitusi, pengaruh diferensiasi dan integrasi, serta pengaruh operasi aljabar terhadap ujung interval. Kedalaman: ditampilkan satu contoh hasil manipulasi yang benar namun dipakai di luar intervalnya. Notasi: penulisan interval hasil sebagai bagian wajib jawaban beserta catatan perubahan ujung. Asumsi dan batas: ujung interval selalu diuji ulang setelah manipulasi yang mengubah koefisien. Kesalahan umum: menyimpulkan interval hasil sama persis dengan interval entri asal. Keterkaitan: menutup bab dan menjadi bekal pemeriksaan Bab 18 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Menyelesaikan Integral dengan Deret</strong></summary>
+
+**Fokus:** Mengintegralkan fungsi melalui deret dan menaksir integral tentu beserta batas galatnya.
+
+**Capaian:** Pembaca mampu menyusun deret integran, mengintegrasikan suku demi suku, menaksir integral tentu, dan menentukan banyak suku untuk ketelitian tertentu.
+
+**Batas:** Dibatasi pada integran yang deretnya tersedia atau mudah disusun; integral lipat dan perubahan urutan operasi lanjut berada di luar cakupan, sedangkan bentuk non-elementer diperkenalkan di Buku 7 Bab 16.
+
+<details>
+<summary>A. Mengintegralkan Fungsi yang Antiturunannya Tidak Elementer</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan integral fungsi yang antiturunannya tidak elementer melalui representasi deret. Cakupan: contoh integran eksponen negatif kuadrat, integran resiprokal logaritma, dan penyusunan deret antiturunannya. Kedalaman: ditunjukkan kaitannya dengan pengenalan fungsi khusus pada Buku 7. Notasi: penulisan deret integran, hasil integrasi suku demi suku, dan penulisan konstanta. Asumsi dan batas: hasil hanya berlaku pada interval konvergensi deret integran. Kesalahan umum: menyimpulkan integralnya tidak dapat dihitung karena antiturunannya tidak elementer. Keterkaitan: menyambung Buku 7 Bab 16 dan menjadi dasar subbab B.
+
+</details>
+
+<details>
+<summary>B. Menaksir Integral Tentu dengan Batas Galat Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir nilai integral tentu melalui deret beserta batas galatnya. Cakupan: penyusunan deret integran, integrasi suku demi suku pada batas, dan penaksiran sisa melalui batas galat deret. Kedalaman: dituntut penyebutan sumber batas galat yang dipakai, apakah dari uji integral atau deret berganti tanda. Notasi: penulisan hasil integrasi tiap suku dan penulisan rentang nilai integral yang sah. Asumsi dan batas: batas galat hanya sah bila syarat uji sumbernya terpenuhi. Kesalahan umum: melaporkan nilai integral dengan banyak angka tanpa dasar ketelitian. Keterkaitan: memakai Buku 9 Bab 20 dan menyiapkan Bab 19 subbab B.
+
+</details>
+
+<details>
+<summary>C. Integral Fungsi Khusus dan Penulisannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan hasil integral non-elementer dalam bentuk deret maupun fungsi khusus. Cakupan: penulisan deret fungsi kesalahan, penulisan deret integral sinus, dan perbandingan kedua bentuk penyajian. Kedalaman: ditunjukkan kelebihan deret sebagai alat hitung dan kelebihan fungsi khusus sebagai bentuk ringkas. Notasi: penulisan fungsi khusus beserta penulisan deretnya sebagai bentuk alternatif. Asumsi dan batas: pembahasan dibatasi pada definisi dan pemakaian dasar fungsi khusus tersebut. Kesalahan umum: memakai fungsi khusus tanpa memeriksa batas definisi dan normalisasinya. Keterkaitan: menyambung pengenalan fungsi khusus pada Buku 7 dengan bab ini.
+
+</details>
+
+<details>
+<summary>D. Integral Trigonometri Berpangkat melalui Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung integral yang memuat pangkat fungsi trigonometri melalui deret bila cara elementer terlalu panjang. Cakupan: contoh integran berbentuk pangkat tinggi, penyusunan deret integran, dan integrasi suku demi suku pada batas yang dipilih. Kedalaman: ditampilkan perbandingan dengan pendekatan trigonometri langsung pada satu contoh agar pilihan jalan terlihat. Notasi: penulisan deret integran dan penulisan hasil tiap suku integrasi. Asumsi dan batas: pemakaian deret menuntut batas berada di dalam interval konvergensi. Kesalahan umum: memakai deret pada batas yang membuat deret integran tidak konvergen. Keterkaitan: menghubungkan teknik integral trigonometri pada Buku 7 dengan bab ini.
+
+</details>
+
+<details>
+<summary>E. Menentukan Banyak Suku untuk Ketelitian Integral</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan banyak suku minimum agar taksiran integral memenuhi ketelitian yang diminta. Cakupan: penyusunan pertidaksamaan batas galat, penyelesaiannya terhadap banyak suku, dan pemeriksaan hasil dengan perhitungan sebagian. Kedalaman: dituntut penulisan argumen kelayakan banyak suku, bukan sekadar mencoba beberapa nilai. Notasi: penulisan batas ketelitian, batas galat tiap banyak suku, dan penulisan jawaban akhir. Asumsi dan batas: penentuan ini mengandaikan batas galat deret dapat dinyatakan dengan jelas. Kesalahan umum: memilih banyak suku berdasarkan pengamatan selisih suku berturutan saja. Keterkaitan: menjadi latihan puncak bab ini dan diuji ulang pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Menyelesaikan Persamaan dengan Deret</strong></summary>
+
+**Fokus:** Memakai polinom Taylor dan deret untuk menaksir akar persamaan dan menyelesaikan bentuk yang tidak dapat diselesaikan secara elementer.
+
+**Capaian:** Pembaca mampu memilih titik ekspansi, menggabungkan deret dengan iterasi, menaksir akar, dan menilai ketelitian serta kasus gagalnya.
+
+**Batas:** Dibatasi pada persamaan satu variabel dengan pendekatan lokal; metode numerik sistematis dan analisis kekonvergenan lanjut berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Menaksir Akar Persamaan melalui Polinom Taylor</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai polinom Taylor orde rendah untuk menaksir akar persamaan di sekitar titik ekspansi. Cakupan: penyusunan polinom orde satu dan dua, penyelesaian akar pendekatannya, dan pemeriksaan selisih hasil terhadap fungsi asal. Kedalaman: dituntut penulisan batas selang tempat akar dicari agar taksirannya sah. Notasi: penulisan titik ekspansi, polinom pendekat, dan akar pendekatnya. Asumsi dan batas: taksiran hanya baik bila akar berada dekat titik ekspansi dan galatnya kecil. Kesalahan umum: memakai akar pendekat polinom tanpa memeriksa apakah nilainya dekat titik ekspansi. Keterkaitan: melanjutkan Bab 6 dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Metode Newton sebagai Aproksimasi Linear Berulang</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan metode Newton sebagai penerapan berulang dari aproksimasi linear Taylor. Cakupan: penurunan rumus iterasi dari polinom orde satu, contoh dua sampai tiga langkah iterasi, dan pemeriksaan penurunan galatnya. Kedalaman: ditunjukkan hubungan antara kecepatan penurunan galat dan kualitas tebakan awal. Notasi: penulisan rumus iterasi beserta penulisan suku dan galat tiap langkah. Asumsi dan batas: pembahasan bersifat pengenalan; syarat konvergensi dan kasus gagal dikaji lebih lanjut di buku numerik. Kesalahan umum: menjalankan iterasi di luar daerah tempat fungsi berperilaku baik sehingga hasilnya menyimpang. Keterkaitan: menyiapkan subbab C dan E.
+
+</details>
+
+<details>
+<summary>C. Menggabungkan Deret dengan Iterasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memperbaiki taksiran akar dengan menggabungkan polinom Taylor dan iterasi sederhana. Cakupan: contoh satu langkah perbaikan, contoh penggantian fungsi dengan deret lalu iterasi, dan pemeriksaan hasil. Kedalaman: ditunjukkan kapan penggabungan ini lebih cepat daripada langsung memakai deret berorde tinggi. Notasi: penulisan polinom pendekat, rumus iterasi, dan hasil akhir tiap langkah. Asumsi dan batas: penggabungan tetap menuntut fungsi dapat diturunkan pada daerah pencarian akar. Kesalahan umum: menggabungkan deret tanpa memeriksa kekonvergenan deretnya lebih dahulu. Keterkaitan: menyambung strategi pemilihan jalan pada Bab 17.
+
+</details>
+
+<details>
+<summary>D. Menyelesaikan Persamaan Transenden Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir solusi persamaan yang memuat fungsi transenden melalui deret pada selang kecil. Cakupan: contoh persamaan yang memuat sinus dan eksponen, penggunaan deret pada orde rendah, dan pemeriksaan hasil. Kedalaman: ditampilkan alasan mengapa pendekatan deret masuk akal pada selang kecil tertentu. Notasi: penulisan deret pengganti fungsi dan penulisan solusi pendekatnya. Asumsi dan batas: hasil hanya sah selama nilai variabel tetap di dalam interval konvergensi deret yang dipakai. Kesalahan umum: memakai pendekatan sudut kecil di luar rentang keberlakuannya. Keterkaitan: menyiapkan Bab 15 subbab A dan Bab 19 subbab C.
+
+</details>
+
+<details>
+<summary>E. Menilai Ketelitian dan Kasus Gagal</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai ketelitian solusi pendekat dan mengenali kasus ketika pendekatan gagal. Cakupan: daftar penanda kegagalan seperti titik ekspansi yang jauh, turunan yang lenyap, dan iterasi yang beroscilasi. Kedalaman: setiap penanda disertai contoh dan tindakan perbaikan yang masuk akal. Notasi: penulisan galat taksiran dan penulisan kriteria henti iterasi. Asumsi dan batas: penilaian bersifat praktis untuk kasus satu variabel tanpa analisis lanjut. Kesalahan umum: menerima hasil iterasi tanpa mengevaluasi fungsi asal pada titik hasilnya. Keterkaitan: menutup bab dan menyiapkan pemeriksaan pada Bab 18 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Aproksimasi & Galat</strong></summary>
+
+**Fokus:** Mengevaluasi aproksimasi secara tertata, memilih pusat dan orde, serta menyatakan ketelitiannya.
+
+**Capaian:** Pembaca mampu mengevaluasi polinom Taylor secara tertata, menghitung galat absolut dan relatif, mengubah batas sisa menjadi ketelitian desimal, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada aproksimasi satu variabel dengan jaminan galat dari Bab 8; pembahasan galat perhitungan numerik sistematis berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Mengevaluasi Polinom Taylor secara Teratur</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai polinom Taylor dengan langkah yang tertata dan efisien. Cakupan: pengelompokan pangkat, penggunaan bentuk bersarang untuk mengurangi operasi, dan pemeriksaan hasil pada satu suku tertentu. Kedalaman: ditunjukkan bahwa penataan perhitungan menurunkan risiko kesalahan aritmetika sekaligus galat pembulatan. Notasi: penulisan bentuk bersarang dan penulisan hasil antara tiap tahap. Asumsi dan batas: penataan cara perhitungan tidak mengubah nilai, hanya kestabilan dan kerapian. Kesalahan umum: menghitung pangkat besar tersendiri sehingga hasilnya tidak stabil secara numerik. Keterkaitan: menyiapkan pelaporan hasil pada Bab 14 dan Bab 19.
+
+</details>
+
+<details>
+<summary>B. Galat Absolut dan Galat Relatif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung galat absolut dan relatif serta memilih jenis galat yang sesuai konteks. Cakupan: definisi kedua jenis galat, contoh perbandingan ketika nilai acuan besar dan kecil, dan catatan ketika nilai acuan nol. Kedalaman: ditunjukkan bahwa galat relatif tidak cocok dipakai saat nilai acuan sangat kecil atau nol. Notasi: penulisan galat absolut, galat relatif, dan penyajian dalam bentuk persen. Asumsi dan batas: galat relatif hanya bermakna bila nilai acuan tidak nol. Kesalahan umum: melaporkan galat relatif pada kasus nilai acuan nol sehingga hasilnya tak bermakna. Keterkaitan: menopang subbab C dan pelaporan pada Bab 14.
+
+</details>
+
+<details>
+<summary>C. Mengubah Batas Sisa menjadi Ketelitian Desimal</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan batas galat menjadi pernyataan ketelitian desimal yang dapat dijamin. Cakupan: pemakaian batas setengah satuan tempat desimal terakhir, contoh perhitungan, dan pemeriksaan jumlah angka yang boleh dilaporkan. Kedalaman: dituntut penulisan alasan mengapa jumlah angka tertentu yang dipilih, bukan sekadar menyalin hasil hitung. Notasi: penulisan batas galat sebagai setengah pangkat sepuluh dan penulisan hasil pembulatan. Asumsi dan batas: pernyataan ketelitian ini mengandaikan galat pembulatan jauh lebih kecil dari batas sisa. Kesalahan umum: melaporkan angka lebih banyak daripada yang dapat dijamin batas galatnya. Keterkaitan: menjadi kesatuan dengan Bab 8 subbab E dan Bab 14 subbab D.
+
+</details>
+
+<details>
+<summary>D. Memilih Pusat Ekspansi dan Banyaknya Suku</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih pusat ekspansi dan banyak suku secara bersama agar ketelitian tercapai dengan usaha minimum. Cakupan: perbandingan beberapa pilihan pusat, penaksiran orde yang diperlukan tiap pilihan, dan pemilihan yang paling hemat. Kedalaman: ditunjukkan bahwa pusat yang dekat nilai sasaran biasanya menurunkan orde lebih banyak daripada menambah suku pada pusat jauh. Notasi: penulisan jarak ke pusat, batas turunan, dan penulisan orde yang dipilih. Asumsi dan batas: pusat harus berada di dalam domain fungsi beserta turunannya. Kesalahan umum: menambah suku tanpa mempertimbangkan penggantian pusat yang lebih murah. Keterkaitan: menyiapkan strategi pemilihan pada Bab 17 subbab B.
 
 </details>
 
 <details>
 <summary>E. Memeriksa Aproksimasi dengan Nilai Acuan dan Domain</summary>
 
-**Brief:** Bandingkan polinom dengan nilai fungsi pada beberapa x dalam interval yang dinyatakan, hitung selisih, dan jelaskan apakah jaminan teoretis tersedia. Sertakan titik dekat batas konvergensi; pembaca harus menyebut domain validitas dan sumber nilai acuan.
+**Brief:** Tujuan: pembaca dapat memeriksa hasil aproksimasi melalui perbandingan dengan nilai acuan dan pemeriksaan domain. Cakupan: pembandingan dengan nilai fungsi yang diketahui, pemeriksaan tanda galat, dan pemeriksaan apakah nilai sasaran berada di dalam interval keberlakuan. Kedalaman: ditampilkan satu hasil keliru yang tertangkap melalui pemeriksaan tanda dan domain. Notasi: penulisan nilai acuan, selisihnya, dan penulisan kesimpulan pemeriksaan. Asumsi dan batas: pemeriksaan tidak menggantikan batas galat teoretis, melainkan melengkapinya. Kesalahan umum: menerima hasil karena angkanya tampak wajar tanpa memeriksa domain deretnya. Keterkaitan: menutup bab dan menyiapkan pemeriksaan menyeluruh Bab 18.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Aplikasi deret dalam model dan komputasi</strong></summary>
+<summary><strong>Bab 14: Aplikasi: Konstanta & Nilai Khusus</strong></summary>
+
+**Fokus:** Menghitung konstanta dan nilai fungsi khusus melalui deret beserta pernyataan ketelitiannya.
+
+**Capaian:** Pembaca mampu menyusun deret untuk konstanta, mempercepat konvergensinya secara sederhana, menaksir batas galatnya, dan menyajikan hasil beserta ketelitian.
+
+**Batas:** Dibatasi pada konstanta dan nilai khusus yang deretnya dapat disusun dari tabel baku; percepatan konvergensi lanjut dan algoritma presisi tinggi berada di luar cakupan.
+
+<details>
+<summary>A. Menghitung Konstanta Matematis melalui Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung konstanta melalui deret yang konvergen pada nilai sasaran. Cakupan: deret arctangen untuk konstanta lingkaran, deret eksponen untuk nilai konstanta alam, dan pemilihan jumlah parsial. Kedalaman: dituntut pernyataan kecepatan konvergensi secara kualitatif agar pembaca tahu berapa suku yang wajar dipakai. Notasi: penulisan deret, penulisan jumlah parsial, dan penulisan nilai taksirannya. Asumsi dan batas: deret harus konvergen pada titik sasaran; deret yang konvergen lambat memerlukan manipulasi tambahan. Kesalahan umum: memakai deret yang konvergen sangat lambat lalu melaporkan hasil dengan ketelitian yang tidak dapat dijamin. Keterkaitan: melanjutkan Bab 10 subbab D dan menyiapkan subbab C.
+
+</details>
+
+<details>
+<summary>B. Menaksir Nilai Fungsi pada Titik Khusus</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir nilai fungsi pada titik yang tidak tersedia di tabel melalui deret yang sesuai. Cakupan: contoh nilai fungsi trigonometri pada sudut tertentu, nilai logaritma, dan nilai bentuk akar melalui deret binomial. Kedalaman: dituntut pemilihan deret yang konvergen cukup cepat pada titik tersebut. Notasi: penulisan deret, penulisan penggantian nilai, dan penulisan hasil taksiran. Asumsi dan batas: titik sasaran harus berada di dalam interval konvergensi deret yang dipakai. Kesalahan umum: memakai deret dengan interval yang tidak memuat titik sasaran. Keterkaitan: menyiapkan penerapan sains pada Bab 15 dan studi kasus Bab 19.
+
+</details>
+
+<details>
+<summary>C. Percepatan Konvergensi Sederhana melalui Manipulasi Deret</summary>
+
+**Brief:** Tujuan: pembaca dapat mempercepat konvergensi deret melalui manipulasi sederhana seperti pemakaian identitas atau pemisahan suku. Cakupan: contoh identitas sudut ganda pada deret arctangen, pemisahan deret menjadi bagian yang cepat dan lambat, dan perbandingan jumlah suku. Kedalaman: ditunjukkan bahwa manipulasi mengubah laju pendekatan, bukan nilai tujuannya. Notasi: penulisan identitas yang dipakai dan penulisan deret setelah manipulasi. Asumsi dan batas: manipulasi hanya sah dalam interval keberlakuan deret asal dan deret hasilnya. Kesalahan umum: memakai identitas di luar rentang yang menjaga kesetaraannya. Keterkaitan: menyambung Bab 10 subbab B dan C dengan bab ini.
+
+</details>
+
+<details>
+<summary>D. Batas Galat pada Perhitungan Konstanta</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan batas galat hasil perhitungan konstanta secara lengkap. Cakupan: penaksiran sisa deret melalui uji integral atau uji deret berganti tanda, penulisan rentang nilai yang sah, dan pemeriksaan tanda galatnya. Kedalaman: dituntut penyebutan uji sumber batas galat beserta pemeriksaan syaratnya. Notasi: penulisan jumlah parsial, batas sisa, dan penulisan rentang nilai konstanta. Asumsi dan batas: batas ini hanya sah bila syarat ujinya terpenuhi pada deret yang dipakai. Kesalahan umum: melaporkan nilai konstanta tanpa pernyataan batas galat. Keterkaitan: memakai Buku 9 Bab 20 secara langsung.
+
+</details>
+
+<details>
+<summary>E. Menyajikan Hasil Konstanta Beserta Ketelitiannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyajikan hasil perhitungan konstanta dengan pernyataan ketelitian yang jujur. Cakupan: pola pelaporan berupa deret yang dipakai, banyak suku, batas galat, nilai hasil, dan jumlah angka yang dilaporkan. Kedalaman: ditampilkan dua laporan dengan angka sama namun mutu pernyataan ketelitiannya berbeda. Notasi: penulisan rentang nilai dan penulisan jumlah angka bermakna yang sesuai. Asumsi dan batas: bila batas galat tidak dapat dinyatakan, hasil dilaporkan sebagai taksiran tanpa jaminan. Kesalahan umum: menyalin banyak angka dari alat hitung tanpa dasar ketelitian. Keterkaitan: menutup bab dan menyiapkan laporan solusi pada Bab 19 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Aplikasi Teknik & Sains</strong></summary>
+
+**Fokus:** Menerapkan deret Taylor dan Maclaurin pada pendekatan sudut kecil, model eksponen, dan model teknik sederhana.
+
+**Capaian:** Pembaca mampu memakai pendekatan deret pada model teknik dan sains, menilai pengaruh orde terhadap akurasi, dan menetapkan batas pakai ekspansinya.
+
+**Batas:** Dibatasi pada model satu variabel dengan pendekatan lokal; pemodelan dinamik lanjut dan sistem multivariabel berada di buku lanjut di luar seri ini.
 
 <details>
 <summary>A. Pendekatan Sudut Kecil untuk Sinus dan Kosinus</summary>
 
-**Brief:** Dari sin x≈x dan cos x≈1−x²/2 di sekitar nol, tunjukkan satuan sudut harus radian dan galat tumbuh saat |x| membesar. Terapkan pada ayunan kecil; latihan meminta batas sudut yang dipakai dan pemeriksaan dengan suku berikutnya.
+**Brief:** Tujuan: pembaca dapat memakai pendekatan sudut kecil untuk menyederhanakan model yang memuat sinus dan kosinus. Cakupan: penurunan pendekatan orde satu dan dua, penegasan bahwa sudut dinyatakan dalam radian, dan pemeriksaan galat pada sudut membesar. Kedalaman: ditunjukkan penyebab galat tumbuh cepat ketika sudutnya tidak lagi kecil. Notasi: penulisan pendekatan beserta penulisan sudut dalam radian dan batas kesahihannya. Asumsi dan batas: pendekatan hanya sah untuk sudut kecil; di luar itu orde yang lebih tinggi diperlukan. Kesalahan umum: memakai sudut dalam derajat sehingga pendekatannya meleset faktor konversi. Keterkaitan: menyambung Bab 9 subbab B dan dipakai pada Bab 19 subbab D.
 
 </details>
 
 <details>
 <summary>B. Model Eksponensial dan Logaritmik di Sekitar Titik Acuan</summary>
 
-**Brief:** Gunakan eˣ≈1+x+x²/2 dan ln(1+x)≈x−x²/2 untuk perubahan kecil, dengan interval/domain yang benar. Terapkan pada pertumbuhan atau perubahan persentase; minta pembaca mengubah variabel ke bentuk tak berdimensi sebelum memakai ekspansi.
+**Brief:** Tujuan: pembaca dapat menyusun model pendekatan perubahan kecil memakai deret eksponen dan logaritma. Cakupan: pendekatan orde satu dan dua di sekitar nol, penerapan pada pertumbuhan dan peluruhan, serta pemeriksaan domain logaritma. Kedalaman: dituntut penulisan pusat ekspansi dan selang keberlakuan model pada setiap penggunaan. Notasi: penulisan pendekatan eksponen dan logaritma beserta penulisan parameter kecilnya. Asumsi dan batas: pendekatan logaritma hanya sah untuk nilai di dalam interval keberlakuannya. Kesalahan umum: memakai pendekatan logaritma untuk nilai negatif atau nol. Keterkaitan: menghubungkan Bab 5 dan Bab 10 dengan penerapan sains.
 
 </details>
 
 <details>
-<summary>C. Memperkirakan Konstanta dan Nilai Fungsi dengan Deret</summary>
+<summary>C. Pengaruh Orde Polinom pada Akurasi Model</summary>
 
-**Brief:** Susun deret yang konvergen pada nilai sasaran, misalnya deret arctan untuk π atau deret geometri untuk 1/(1−x), lalu pilih jumlah parsial. Sertakan uji batas sisa yang sah dan jangan memakai deret pada titik di luar intervalnya.
+**Brief:** Tujuan: pembaca dapat membandingkan model berorde berbeda pada selang yang sama dan menyimpulkan pengaruh orderya. Cakupan: perbandingan model linear, kuadrat, dan kubik pada satu data atau fungsi, serta penilaian perbaikan akurasi. Kedalaman: ditunjukkan bahwa penambahan orde hanya memperbaiki akurasi pada rentang terbatas tertentu. Notasi: penulisan orde model dan penulisan perbandingan galatnya pada beberapa titik. Asumsi dan batas: perbandingan hanya sah pada selang yang sama dan titik acuan yang sama. Kesalahan umum: menyimpulkan orde tinggi selalu lebih baik di seluruh rentang. Keterkaitan: menyambung Bab 8 subbab C dengan penerapan teknik.
 
 </details>
 
 <details>
-<summary>D. Pengaruh Orde Polinom pada Akurasi Model</summary>
+<summary>D. Penerapan pada Getaran, Peluruhan, dan Pertumbuhan</summary>
 
-**Brief:** Bandingkan model linear, kuadrat, dan kubik pada selang yang sama untuk menunjukkan bagaimana suku orde tinggi memperbaiki atau mengubah prediksi lokal. Gunakan tabel galat terhadap jarak dari pusat; pembaca harus membedakan tren empiris dari jaminan sisa.
+**Brief:** Tujuan: pembaca dapat menerapkan pendekatan deret pada model getaran kecil, peluruhan zat, dan pertumbuhan populasi. Cakupan: contoh ayunan sederhana dengan sudut kecil, model peluruhan bertahap, dan model pertumbuhan pada selang waktu terbatas. Kedalaman: dituntut penulisan asumsi model dan batas selang keberlakuannya pada tiap contoh. Notasi: penulisan besaran fisis beserta satuannya dan penulisan pendekatan yang dipakai. Asumsi dan batas: model hanya berlaku pada selang waktu atau sudut yang dinyatakan. Kesalahan umum: memakai pendekatan pada rentang yang jauh di luar asumsinya tanpa menyatakan risiko. Keterkaitan: menyiapkan proyeksi ke Fisika pada Bab 20 subbab E.
 
 </details>
 
 <details>
 <summary>E. Menetapkan Batas Pakai Ekspansi dalam Aplikasi</summary>
 
-**Brief:** Untuk setiap pendekatan, nyatakan pusat, rentang x, asumsi parameter kecil, dan batas sisa yang mendukung ketelitian. Berikan contoh ketika aproksimasi keluar dari domain atau kehilangan akurasi; latihan meminta rekomendasi model dan keterbatasannya.
+**Brief:** Tujuan: pembaca dapat menyatakan batas keberlakuan setiap ekspansi yang dipakai pada aplikasi teknik dan sains. Cakupan: daftar keterangan wajib berupa pusat, rentang, asumsi parameter kecil, dan batas galat pendukung. Kedalaman: ditampilkan contoh ketika batas yang tidak dinyatakan membuat kesimpulan model menjadi salah. Notasi: penulisan batas galat pendukung dan penulisan rentang parameter yang sah. Asumsi dan batas: batas dinyatakan berdasarkan argumen galat, bukan berdasarkan dugaan kewajaran. Kesalahan umum: menyajikan hasil model tanpa keterangan rentang keberlakuannya. Keterkaitan: menutup bab dan menyiapkan kriteria penilaian pada Bab 20 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Deret & Rekursi: Batas</strong></summary>
+
+**Fokus:** Menghubungkan deret dengan barisan rekursif dan mengendalikan batas aproksimasi berulang.
+
+**Capaian:** Pembaca mampu mengenali deret yang koefisiennya memenuhi relasi rekursi, menghitung batas dari jumlah parsial, dan mengendalikan galat aproksimasi berulang.
+
+**Batas:** Dibatasi pada rekursi satu langkah yang terkait dengan deret pangkat; analisis rekursi lanjut dan persamaan beda berada di buku lanjut di luar seri ini.
+
+<details>
+<summary>A. Deret yang Koefisiennya Memenuhi Relasi Rekursi</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali pola koefisien deret yang ditentukan oleh relasi antar koefisien berdekatan. Cakupan: contoh relasi satu langkah, penulisan beberapa koefisien awal, dan pemeriksaan konsistensi polanya. Kedalaman: dituntut verifikasi pola melalui tiga koefisien pertama sebelum pola dipakai. Notasi: penulisan relasi antar koefisien dan penulisan suku umum hasilnya bila memungkinkan. Asumsi dan batas: pembahasan dibatasi pada relasi yang menghasilkan pola sederhana. Kesalahan umum: memakai relasi tanpa memeriksa apakah nilai awalnya konsisten. Keterkaitan: menyambung Bab 10 subbab D dengan penyelesaian pada buku lanjut.
+
+</details>
+
+<details>
+<summary>B. Menghitung Batas dari Jumlah Parsial dan Rekursinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung batas barisan jumlah parsial yang didefinisikan secara rekursif. Cakupan: contoh jumlah parsial berulang, penyusunan bentuk tertutup pada kasus geometri, dan pemeriksaan limitnya. Kedalaman: ditunjukkan bahwa bentuk tertutup mempermudah penentuan limit dibanding menjumlahkan suku satu per satu. Notasi: penulisan relasi rekursi jumlah parsial dan penulisan bentuk tertutupnya. Asumsi dan batas: bentuk tertutup hanya tersedia untuk kelas deret tertentu. Kesalahan umum: menyimpulkan limit hanya dari beberapa nilai awal yang dihitung. Keterkaitan: memakai kembali gagasan barisan dan deret Buku 9 Bab 1 sampai Bab 6.
+
+</details>
+
+<details>
+<summary>C. Galat Aproksimasi Berulang dan Batasnya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengendalikan galat aproksimasi yang dilakukan secara berulang melalui batas galat tiap langkah. Cakupan: contoh aproksimasi berulang pada deret, penulisan batas galat tiap tahap, dan pemeriksaan penurunan galat totalnya. Kedalaman: ditunjukkan bahwa sedikit langkah yang dirancang baik sering lebih teliti daripada banyak langkah tanpa kendali galat. Notasi: penulisan galat tiap langkah dan penulisan batas galat gabungannya. Asumsi dan batas: batas gabungan mengandaikan galat tiap langkah dapat ditaksir terpisah. Kesalahan umum: menjumlahkan banyak langkah tanpa memeriksa apakah galat tiap langkah terkendali. Keterkaitan: menyambung Bab 13 subbab B dan Bab 19 subbab A.
+
+</details>
+
+<details>
+<summary>D. Menyelesaikan Rekursi Menggunakan Deret Pangkat</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun penyelesaian rekursi sederhana melalui bentuk deret pangkat beserta pengenalan polanya. Cakupan: contoh rekursi dua suku, penyusunan deret pembangkit sederhana, dan pemeriksaan nilai awal yang dipakai. Kedalaman: ditampilkan pemeriksaan hasil rekursi dengan nilai awal pada satu kasus. Notasi: penulisan deret pembangkit beserta penulisan koefisiennya dari relasi rekursi. Asumsi dan batas: dibatasi pada rekursi dengan nilai awal yang jelas dan pola yang terbatas. Kesalahan umum: melupakan nilai awal sehingga penyelesaiannya bergeser. Keterkaitan: menyiapkan jembatan ke buku lanjut dan menjadi latihan sintesis bab ini.
+
+</details>
+
+<details>
+<summary>E. Batas Kesahihan: Ketika Rekursi Tidak Konvergen</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali rekursi yang tidak menuju nilai tetap atau beroscilasi sehingga batasnya tidak dapat dipakai. Cakupan: contoh rekursi yang tumbuh tak terbatas, contoh yang beroscilasi, dan penanda pemeriksaan sederhana sebelum melanjutkan. Kedalaman: ditunjukkan pemeriksaan beberapa iterasi awal sebagai penyaring cepat sebelum analisis lebih dalam. Notasi: penulisan iterasi awal dan penulisan kesimpulan tentang pola perilakunya. Asumsi dan batas: pemeriksaan awal bersifat indikatif; klaim konvergensi tetap memerlukan alasan yang lebih kuat. Kesalahan umum: meneruskan iterasi pada rekursi yang jelas divergen lalu melaporkan hasilnya sebagai solusi. Keterkaitan: menutup bab dan menyisipkan pemeriksaan ke Bab 18 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Strategi & Pohon Keputusan</strong></summary>
+
+**Fokus:** Menyusun alur keputusan memilih alat representasi, pusat ekspansi, orde, dan cara menaksir galat.
+
+**Capaian:** Pembaca mampu memilih langkah secara beralasan pada soal representasi dan aproksimasi, serta memeriksa hasilnya secara sistematis.
+
+**Batas:** Dibatasi pada alat yang tersedia dalam buku ini; padanan alat untuk deret Fourier dan kalkulus multivariabel berada di buku lanjut.
+
+<details>
+<summary>A. Pohon Keputusan Membedakan Konvergensi, Representasi, dan Aproksimasi</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali jenis soal lebih dahulu sebelum memilih alat, apakah soal konvergensi, representasi fungsi, atau aproksimasi. Cakupan: pertanyaan pemilah pada tiap jenis soal beserta contoh soal untuk masing-masing jenis. Kedalaman: ditunjukkan akibat kekeliruan mengenali jenis soal terhadap pilihan alat yang dipakai. Notasi: penulisan pertanyaan pemilah dan penulisan alat yang direkomendasikan. Asumsi dan batas: pohon ini mengandaikan alat dasar Buku 9 sudah dikuasai. Kesalahan umum: memulai dengan menerapkan deret Taylor pada soal yang sebenarnya soal konvergensi deret pangkat. Keterkaitan: membuka bab dan menjadi kerangka subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Memilih Pusat Ekspansi dan Orde</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih pusat ekspansi dan orde secara bersama dengan mempertimbangkan jarak, kemudahan turunan, dan ketelitian. Cakupan: aturan pemilihan pusat dekat nilai sasaran, penaksiran orde melalui batas turunan, dan pemeriksaan kelayakan biaya hitungnya. Kedalaman: ditampilkan dua pilihan pusat pada satu soal dengan perbandingan orderya. Notasi: penulisan jarak nilai sasaran ke pusat dan penulisan orde yang dituntut tiap pilihan. Asumsi dan batas: pusat harus berada di dalam domain fungsi dan turunannya tersedia di sana. Kesalahan umum: menetapkan pusat di titik yang jauh tanpa alasan lalu menaikkan orde berlebihan. Keterkaitan: memperkuat Bab 13 subbab D dan Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>C. Memilih Alat Penaksir Galat</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih cara menaksir galat sesuai bentuk deretnya, apakah melalui sisa Taylor, deret berganti tanda, atau uji integral. Cakupan: pertanyaan pemilah jenis deret, contoh taksiran dengan tiap alat, dan pemeriksaan syarat pakai masing-masing. Kedalaman: ditekankan bahwa alat yang salah menghasilkan batas galat yang tidak sah meski angkanya tampak wajar. Notasi: penulisan batas galat beserta penulisan alat dan syaratnya. Asumsi dan batas: tiap alat menuntut syarat tertentu yang harus diperiksa lebih dahulu. Kesalahan umum: memakai batas suku pertama terbuang pada deret yang tidak berganti tanda. Keterkaitan: merangkum Bab 8 dan Buku 9 Bab 20.
+
+</details>
+
+<details>
+<summary>D. Alur Menyusun Representasi Deret dari Tabel Baku</summary>
+
+**Brief:** Tujuan: pembaca dapat mengikuti alur baku untuk menyusun representasi fungsi, mulai dari pencocokan bentuk sampai pemeriksaan interval. Cakupan: langkah pengenalan bentuk, penyesuaian variabel, operasi yang diperlukan, dan pemeriksaan interval hasil. Kedalaman: dituntut penulisan tiap langkah pada satu contoh lengkap tanpa melompat. Notasi: penulisan bentuk awal, bentuk setelah penyesuaian, dan penulisan interval akhir. Asumsi dan batas: alur berlaku bila fungsi dapat dinyatakan dari entri tabel baku melalui manipulasi buku ini. Kesalahan umum: melompat ke operasi lanjutan sebelum mencoba pencocokan bentuk sederhana. Keterkaitan: merangkum Bab 5 dan Bab 10.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Hasil: Pemeriksaan Cepat Sebelum Menutup Jawaban</summary>
+
+**Brief:** Tujuan: pembaca memiliki rutinitas pemeriksaan singkat yang menangkap kekeliruan umum sebelum jawaban diserahkan. Cakupan: pemeriksaan pusat dan interval, pemeriksaan suku awal dengan substitusi, pemeriksaan tanda, dan pemeriksaan kewajaran besaran hasil. Kedalaman: ditampilkan satu jawaban yang lolos dua pemeriksaan namun gagal pada pemeriksaan interval. Notasi: penulisan daftar periksa beserta penulisan hasil tiap pemeriksaan. Asumsi dan batas: pemeriksaan cepat melengkapi, bukan menggantikan, argumen galat dan konvergensi. Kesalahan umum: hanya memeriksa suku pertama lalu menganggap seluruh jawaban benar. Keterkaitan: menutup bab dan menjadi bekal Bab 20 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Jebakan</strong></summary>
+
+**Fokus:** Mengenali dan menghindari kekeliruan khas pada deret pangkat, deret Taylor, dan aproksimasi.
+
+**Capaian:** Pembaca mampu mengenali jebakan konseptual dan praktis, menyebutkan penyebabnya, serta menerapkan langkah pencegahan yang tepat.
+
+**Batas:** Dibatasi pada kekeliruan yang muncul di kerangka buku ini; jebakan pada deret fungsi lanjut dan analisis kompleks berada di luar cakupan.
+
+<details>
+<summary>A. Menganggap Turunan Tak Berhingga Berarti Sama dengan Deretnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa keberadaan semua turunan di pusat tidak menjamin fungsi sama dengan deret Taylor-nya. Cakupan: contoh fungsi dengan turunan lenyap di pusat, akibat deretnya menjadi deret nol, dan pemeriksaan sisa yang tidak menuju nol. Kedalaman: dituntut penulisan kesimpulan berdasarkan pemeriksaan sisa, bukan berdasarkan pengamatan sepintas. Notasi: penulisan nilai turunan di pusat dan penulisan nilai fungsi di titik uji. Asumsi dan batas: contoh disajikan sebagai peringatan; analisis fungsi lanjut berada di luar cakupan. Kesalahan umum: menyimpulkan kesamaan deret hanya dari bentuk koefisien yang rapi. Keterkaitan: mengulang Bab 7 subbab E dengan contoh tambahan.
+
+</details>
+
+<details>
+<summary>B. Radius dari Uji Rasio yang Terlalu Cepat</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari penentuan radius yang keliru akibat memaksakan uji rasio atau mengabaikan kasus limit satu. Cakupan: contoh limit rasio sama dengan satu, contoh koefisien beroscilasi, dan langkah alternatif memakai uji akar atau pembanding. Kedalaman: ditampilkan kesalahan pengambilan kesimpulan radius tak hingga padahal limitnya satu. Notasi: penulisan rasio koefisien dan penulisan kesimpulan radius tiap kasus. Asumsi dan batas: bila alat sederhana tidak cukup, radius dilaporkan dengan catatan keterbatasan penentuannya. Kesalahan umum: menuliskan radius sebagai kebalikan limit tanpa lebih dahulu memastikan limitnya ada. Keterkaitan: memperdalam Bab 3 subbab C.
+
+</details>
+
+<details>
+<summary>C. Kesalahan pada Ujung Interval</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan menyalin status ujung interval tanpa pengujian. Cakupan: contoh kedua ujung berstatus berbeda, contoh perubahan status setelah manipulasi, dan pola pengujian tiap ujung secara terpisah. Kedalaman: dituntut penulisan hasil uji tiap ujung beserta alat pengujinya. Notasi: penulisan substitusi titik ujung dan penulisan keputusan tiap ujung. Asumsi dan batas: uji rasio tidak memberi keputusan pada ujung sehingga alat lain wajib dipakai. Kesalahan umum: menuliskan interval tertutup karena menganggap ujung selalu menyatu dengan radiusnya. Keterkaitan: memperdalam Bab 3 subbab D serta Bab 10 subbab E.
+
+</details>
+
+<details>
+<summary>D. Operasi Deret Tanpa Menyesuaikan Pusat dan Interval</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan menjumlahkan deret berpusat berbeda dan mengabaikan dampak operasi terhadap interval. Cakupan: contoh penjumlahan yang harus menyelaraskan pusat lebih dahulu, contoh pengaruh diferensiasi pada perilaku ujung, dan contoh pemakaian hasil di luar intervalnya. Kedalaman: dituntut penulisan interval pada setiap hasil operasi sebagai bagian jawaban. Notasi: penulisan pusat tiap deret dan penulisan irisan intervalnya. Asumsi dan batas: hasil operasi hanya sah pada interval yang benar-benar diuji, bukan pada interval terkecil yang dikira. Kesalahan umum: menyalin interval entri asal tanpa memeriksa ujung setelah operasi. Keterkaitan: menutup rangkaian jebakan operasional sebelum jebakan aproksimasi.
+
+</details>
+
+<details>
+<summary>E. Jebakan Aproksimasi dan Pelaporan Angka</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan pada tahap aproksimasi, mulai dari taksiran galat sampai pelaporan angka. Cakupan: taksiran galat tanpa syarat uji, galat relatif pada nilai acuan nol, satuan sudut derajat dan radian, serta pelaporan angka melebihi jaminan. Kedalaman: setiap jebakan disertai contoh singkat dan langkah pencegahannya. Notasi: penulisan batas galat, penulisan satuan sudut, dan penulisan jumlah angka yang dilaporkan. Asumsi dan batas: pencegahan bersifat prosedural dan tetap memerlukan argumen teoretis pendukung. Kesalahan umum: melaporkan hasil dengan ketelitian yang tidak didukung batas galat. Keterkaitan: menutup bab dan menyiapkan penilaian solusi pada Bab 19.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Studi Kasus Terintegrasi</strong></summary>
+
+**Fokus:** Menyelesaikan kasus menyeluruh yang menggabungkan pemilihan pusat, orde, taksiran galat, dan pelaporan hasil.
+
+**Capaian:** Pembaca mampu menyusun solusi utuh mulai dari pemodelan, pemilihan alat, perhitungan, sampai pelaporan beserta ketelitiannya.
+
+**Batas:** Dibatasi pada kasus dengan data terbatas dan alat buku ini; pemodelan lapangan serta perangkat lunak produksi tidak dibahas.
+
+<details>
+<summary>A. Kasus: Menaksir Nilai Fungsi dengan Jaminan Galat</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun taksiran nilai fungsi lengkap dengan jaminan galat pada tingkat ketelitian yang diminta. Cakupan: pemilihan pusat dan orde, penaksiran batas turunan, pelaporan rentang nilai, dan penulisan angka yang layak. Kedalaman: dituntut penyajian laporan lengkap yang memuat deret, banyak suku, batas galat, dan nilai akhir. Notasi: penulisan rentang nilai yang sah dan penulisan jumlah angka bermakna. Asumsi dan batas: jaminan galat bergantung pada ketepatan penaksiran batas turunan. Kesalahan umum: menyajikan nilai tunggal tanpa rentang padahal batas galat sudah tersedia. Keterkaitan: menggabungkan Bab 8, Bab 13, dan Bab 14.
+
+</details>
+
+<details>
+<summary>B. Kasus: Integral Non-Elementer pada Aplikasi Teknik</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kebutuhan integral non-elementer pada konteks teknik melalui deret beserta batas galatnya. Cakupan: penyusunan deret integran, integrasi suku demi suku, penaksiran galat, dan penafsiran hasil dalam konteks aplikasinya. Kedalaman: ditampilkan perbandingan hasil kasar berorde rendah dengan hasil berorde cukup sebagai pemeriksaan. Notasi: penulisan deret, hasil integrasi tiap suku, dan penulisan satuan hasil akhir. Asumsi dan batas: hasil hanya sah pada rentang batas integrasi di dalam interval konvergensi. Kesalahan umum: melaporkan hasil numerik tanpa menyatakan batas galat dan satuan. Keterkaitan: menggabungkan Bab 11, Bab 15, dan pelaporan Bab 14.
+
+</details>
+
+<details>
+<summary>C. Kasus: Menyelesaikan Persamaan Transenden di Sains</summary>
+
+**Brief:** Tujuan: pembaca dapat menaksir solusi persamaan transenden pada konteks sains melalui gabungan deret dan iterasi. Cakupan: penyusunan deret pada selang kecil, satu sampai dua langkah perbaikan, dan penilaian ketelitian hasil akhirnya. Kedalaman: dituntut pemeriksaan hasil dengan substitusi ke fungsi asal sebagai penutup kasus. Notasi: penulisan selang pencarian, penulisan taksiran solusi, dan penulisan galatnya. Asumsi dan batas: hasil hanya sah selama solusi berada di dalam selang yang dinyatakan. Kesalahan umum: mengunci pusat ekspansi tanpa menyesuaikannya setelah taksiran awal diperbaiki. Keterkaitan: menggabungkan Bab 12, Bab 15, dan pemeriksaan Bab 13 subbab E.
+
+</details>
+
+<details>
+<summary>D. Kasus: Model Sudut Kecil dan Validasi Orde Tinggi</summary>
+
+**Brief:** Tujuan: pembaca dapat memvalidasi model sudut kecil dan menunjukkan kapan orde lebih tinggi diperlukan. Cakupan: perbandingan model orde satu dan tiga pada sudut sedang, penaksiran galat, dan penentuan batas sudut yang aman bagi tiap model. Kedalaman: dituntut pernyataan rekomendasi batas pemakaian model disertai argumen galat. Notasi: penulisan sudut dalam radian, penulisan pendekatan orde tiap model, dan penulisan batas galatnya. Asumsi dan batas: validasi dibatasi pada model satu variabel tanpa efek peredaman atau gaya lain. Kesalahan umum: mempertahankan model orde satu pada sudut yang sudah tidak kecil. Keterkaitan: menggabungkan Bab 15 subbab A dengan Bab 8 subbab C.
+
+</details>
+
+<details>
+<summary>E. Kasus: Perhitungan Konstanta dan Penyajian Laporan Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun laporan perhitungan konstanta secara lengkap, jujur, dan dapat diperiksa ulang. Cakupan: pemilihan deret dan manipulasi percepatannya, penaksiran batas galat, perhitungan sebagian, serta penyajian nilai beserta jumlah angka yang layak. Kedalaman: ditampilkan laporan contoh yang mencantumkan seluruh langkah sehingga pembaca dapat meniru polanya. Notasi: penulisan deret, jumlah suku, batas galat, dan penulisan nilai akhir beserta rentangnya. Asumsi dan batas: bila percepatan tidak dilakukan, laporan memuat alasan mengapa deret asal tetap layak. Kesalahan umum: menyembunyikan langkah penaksiran galat sehingga hasil tidak dapat diverifikasi. Keterkaitan: menggabungkan Bab 14, Bab 17, dan menutup rangkaian kasus.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh alur deret pangkat dan Taylor serta memproyeksikan kelanjutannya.
+
+**Capaian:** Pembaca mampu memetakan kembali seluruh materi, menilai penguasaannya melalui daftar periksa, dan menyiapkan diri menuju buku lanjutan.
+
+**Batas:** Bersifat sintesis dan proyeksi; seluruh topik dirinci pada bab sebelumnya dan pengayaan seri lanjut berada di luar cakupan buku ini.
+
+<details>
+<summary>A. Sintesis: Dari Deret Pangkat ke Aproksimasi Terkendali</summary>
+
+**Brief:** Tujuan: pembaca dapat merangkum alur besar buku ini dari definisi deret pangkat sampai aproksimasi yang galatnya terkendali. Cakupan: rangkaian gagasan kunci setiap kelompok bab dalam beberapa kalimat padat, dan penanda keterkaitan antar kelompok. Kedalaman: rangkuman bersifat satu halaman dan dipakai sebagai peta ulang Bab 1 subbab A. Notasi: penulisan istilah kunci beserta penulisan bab tempat istilah itu dibahas. Asumsi dan batas: sintesis mengandaikan bab-bab sebelumnya telah dikerjakan, bukan hanya dibaca. Kesalahan umum: membaca rangkuman tanpa mengaitkannya kembali pada latihan yang telah diselesaikan. Keterkaitan: menutup lingkaran peta yang dibuka Bab 1.
+
+</details>
+
+<details>
+<summary>B. Daftar Periksa Penguasaan dan Diagnosa Diri</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai penguasaannya melalui daftar periksa bertindak yang dapat diuji sendiri. Cakupan: butir kemampuan menuliskan deret baku, menentukan radius dan interval, menaksir galat, memilih pusat dan orde, serta menyusun laporan hasil. Kedalaman: setiap butir disertai bentuk soal ringkas yang dapat dipakai untuk menguji diri. Notasi: penulisan butir kemampuan dalam bentuk tindakan yang dapat diukur. Asumsi dan batas: daftar ini bersifat diagnosa diri, bukan pengganti penilaian dari pengajar. Kesalahan umum: menandai butir sudah dikuasai hanya karena memorinya terasa familier. Keterkaitan: menjadi penutup Bab 1 subbab E.
+
+</details>
+
+<details>
+<summary>C. Kriteria Jawaban yang Utuh dan Jujur</summary>
+
+**Brief:** Tujuan: pembaca dapat menilai apakah sebuah jawaban deret telah lengkap, sah, dan jujur dalam pelaporan ketelitiannya. Cakupan: kriteria adanya deret, interval, argumen galat, dan penyajian angka yang sesuai. Kedalaman: ditampilkan dua jawaban atas soal yang sama, satu lengkap dan satu kurang, untuk perbandingan. Notasi: penulisan daftar kriteria beserta penulisan contoh pemenuhannya. Asumsi dan batas: kriteria ini berlaku untuk soal representasi dan aproksimasi dalam buku ini. Kesalahan umum: menganggap hasil numerik benar sebagai satu-satunya ukuran mutu jawaban. Keterkaitan: mengonsolidasikan strategi Bab 17 subbab E dan jebakan Bab 18 subbab E.
+
+</details>
+
+<details>
+<summary>D. Jembatan ke Kalkulus Multivariabel dan Bidang Lanjut</summary>
+
+**Brief:** Tujuan: pembaca dapat melihat bagaimana deret Taylor satu variabel menjadi landasan bagi perluasan ke fungsi beberapa variabel dan bidang lanjut. Cakupan: gambaran perluasan turunan parsial dan hampiran linear di beberapa variabel, serta peran deret pada metode numerik dan persamaan diferensial. Kedalaman: bersifat proyeksi yang menautkan konsep tanpa menuntut teknik baru. Notasi: penulisan istilah lanjut secara umum sebagai penanda, bukan bahan ujian. Asumsi dan batas: rincian tiap bidang berada di buku-buku lanjut di luar seri ini. Kesalahan umum: menganggap teknik satu variabel berpindah langsung tanpa penyesuaian pada kasus multivariabel. Keterkaitan: menyiapkan pembaca menuju Kalkulus Multivariabel pada buku berikutnya.
+
+</details>
+
+<details>
+<summary>E. Proyeksi Seri: Deret Fungsi, Fungsi Khusus, dan Numerik</summary>
+
+**Brief:** Tujuan: pembaca dapat memetakan arah pengembangan bahan deret pada tingkat lanjut beserta kegunaannya. Cakupan: gambaran deret Fourier sebagai perluasan gagasan deret fungsi, fungsi khusus sebagai hasil integral non-elementer, dan metode numerik sebagai pemakai praktis ekspansi. Kedalaman: ditutup dengan saran langkah belajar lanjut bagi pembaca yang ingin mendalami. Notasi: penulisan istilah bidang lanjut dan penulisan buku rujukan umum secara umum. Asumsi dan batas: proyeksi bersifat pengantar; keputusan mendalam menuntut sumber lanjutan. Kesalahan umum: menganggap bahan lanjut hanya menambah rumus tanpa mengubah cara berpikir tentang hampiran. Keterkaitan: menutup buku dan menyambung proyeksi seri pada Bab 15 subbab D.
 
 </details>
 
