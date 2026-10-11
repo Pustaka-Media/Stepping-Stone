@@ -243,8 +243,8 @@ KDP memiliki kebijakan zero-tolerance untuk konten yang bertujuan mengiklan, mem
 
 ### Tabel
 
-- Hindari tabel untuk memformat data non-tabular.
-- KRITIS: Tabel dengan konten terpotong di ukuran font 3 (default).
+- Jangan ada 1 pun tabel di naskah.
+- Di chat, instruksi/laporan=boleh.
 
 ### Konten Berulang, Hilang, dan Salah
 
