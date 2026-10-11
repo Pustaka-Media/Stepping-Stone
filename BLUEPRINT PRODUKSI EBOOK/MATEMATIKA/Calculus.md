@@ -4240,7 +4240,6 @@
 
 </details>
 
-
 <details>
 <summary><strong>Buku 8: Aplikasi Integral</strong></summary>
 
