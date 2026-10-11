@@ -7268,3 +7268,182 @@
 </details>
 
 </details>
+
+## Katalog tambahan untuk melengkapi 36 judul
+
+Judul berikut melengkapi 11 buku yang sudah ada. Entri ini merupakan katalog judul dan fokus ringkas; belum berisi blueprint bab, subbab, atau Brief.
+
+<details>
+<summary><strong>Buku 12: Mekanika Klasik: Pemodelan dan Hukum Dasar</strong></summary>
+
+**Fokus:** Mekanika Klasik: Pemodelan dan Hukum Dasar. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 13: Gerak Relatif dan Kerangka Acuan</strong></summary>
+
+**Fokus:** Gerak Relatif dan Kerangka Acuan. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 14: Dinamika Sistem Banyak Partikel</strong></summary>
+
+**Fokus:** Dinamika Sistem Banyak Partikel. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 15: Kerja dan Energi pada Sistem Konservatif</strong></summary>
+
+**Fokus:** Kerja dan Energi pada Sistem Konservatif. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 16: Impuls, Tumbukan, dan Pusat Massa</strong></summary>
+
+**Fokus:** Impuls, Tumbukan, dan Pusat Massa. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 17: Momentum Sudut dan Kekekalannya</strong></summary>
+
+**Fokus:** Momentum Sudut dan Kekekalannya. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 18: Tensor Inersia dan Sumbu Utama</strong></summary>
+
+**Fokus:** Tensor Inersia dan Sumbu Utama. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 19: Persamaan Euler untuk Benda Tegar</strong></summary>
+
+**Fokus:** Persamaan Euler untuk Benda Tegar. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 20: Giroskop dan Presesi</strong></summary>
+
+**Fokus:** Giroskop dan Presesi. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 21: Prinsip Variasi dan Kalkulus Variasi</strong></summary>
+
+**Fokus:** Prinsip Variasi dan Kalkulus Variasi. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 22: Formulasi Lagrange untuk Sistem Mekanik</strong></summary>
+
+**Fokus:** Formulasi Lagrange untuk Sistem Mekanik. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 23: Formulasi Hamilton dan Ruang Fase</strong></summary>
+
+**Fokus:** Formulasi Hamilton dan Ruang Fase. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 24: Kendala dan Koordinat Umum</strong></summary>
+
+**Fokus:** Kendala dan Koordinat Umum. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 25: Simetri dan Hukum Kekekalan dalam Mekanika</strong></summary>
+
+**Fokus:** Simetri dan Hukum Kekekalan dalam Mekanika. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 26: Osilasi Harmonik dan Sistem Pegas</strong></summary>
+
+**Fokus:** Osilasi Harmonik dan Sistem Pegas. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 27: Osilasi Teredam dan Faktor Kualitas</strong></summary>
+
+**Fokus:** Osilasi Teredam dan Faktor Kualitas. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 28: Resonansi dan Osilasi Paksa</strong></summary>
+
+**Fokus:** Resonansi dan Osilasi Paksa. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 29: Sistem Osilasi Terkopel dan Moda Normal</strong></summary>
+
+**Fokus:** Sistem Osilasi Terkopel dan Moda Normal. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 30: Pengantar Dinamika Nonlinier dan Kekacauan</strong></summary>
+
+**Fokus:** Pengantar Dinamika Nonlinier dan Kekacauan. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 31: Tegangan, Regangan, dan Hukum Elastisitas</strong></summary>
+
+**Fokus:** Tegangan, Regangan, dan Hukum Elastisitas. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 32: Elastisitas Lanjut dan Deformasi Benda Padat</strong></summary>
+
+**Fokus:** Elastisitas Lanjut dan Deformasi Benda Padat. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 33: Gelombang Elastik dalam Benda Padat</strong></summary>
+
+**Fokus:** Gelombang Elastik dalam Benda Padat. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 34: Stabilitas Struktur dan Tekuk</strong></summary>
+
+**Fokus:** Stabilitas Struktur dan Tekuk. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 35: Hidrostatika dan Tekanan Fluida</strong></summary>
+
+**Fokus:** Hidrostatika dan Tekanan Fluida. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
+
+<details>
+<summary><strong>Buku 36: Dinamika Aliran dan Persamaan Kontinuitas</strong></summary>
+
+**Fokus:** Dinamika Aliran dan Persamaan Kontinuitas. Mengembangkan konsep, model, metode penyelesaian, contoh penerapan, serta batas validitasnya dalam mekanika.
+
+</details>
