@@ -105,12 +105,12 @@ Jika file memiliki kurang dari 12 buku, susun rencana perluasan yang substantif 
 
 6. Jumlah Bab per Buku
 
-Setiap buku wajib mempunyai minimal 12 bab.
+Setiap buku wajib mempunyai minimal 15 bab.
 
 Ketentuan:
 
-1. Setiap buku harus memiliki sekurang-kurangnya 12 bab yang substantif.
-2. Jumlah bab dapat melebihi 12 apabila kebutuhan materi mengharuskannya.
+1. Setiap buku harus memiliki sekurang-kurangnya 15 bab yang substantif.
+2. Jumlah bab dapat melebihi 15 apabila kebutuhan materi mengharuskannya.
 3. Bab harus memiliki tujuan pembelajaran dan ruang lingkup yang jelas.
 4. Bab tidak boleh memuat terlalu banyak konsep yang seharusnya dibahas secara terpisah.
 5. Bab tidak boleh dipecah hanya dengan mengganti judul sementara isi dan tujuannya tetap sama.
@@ -118,7 +118,7 @@ Ketentuan:
 7. Penambahan bab harus memperbaiki kedalaman, urutan, atau keterbacaan kurikulum.
 8. Bab yang terlalu luas harus dianalisis dan dipecah berdasarkan kelompok konsep yang memiliki hubungan logis.
 
-Jika sebuah buku sudah memiliki 12 bab atau lebih, periksa kualitas dan distribusinya sebelum menambahkan bab.
+Jika sebuah buku sudah memiliki 15 bab atau lebih, periksa kualitas dan distribusinya sebelum menambahkan bab.
 
 7. Jumlah Subbab per Bab
 
