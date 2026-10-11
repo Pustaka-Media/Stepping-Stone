@@ -2,7 +2,8 @@
 
 Dokumen ini mencatat status blueprint ebook untuk kategori **Fisika** yang berada di folder `BLUEPRINT_PRODUKSI_EBOOK`.
 
-## Petunjuk pengisian
+<details>
+<summary>Petunjuk pengisian</summary>
 
 - Catat satu baris untuk setiap buku yang benar-benar ditemukan dalam file blueprint kategori ini.
 - Salin nama file, nomor buku, dan judul sesuai isi repository; jangan mengarang atau mengisi berdasarkan perkiraan.
@@ -11,7 +12,12 @@ Dokumen ini mencatat status blueprint ebook untuk kategori **Fisika** yang berad
 - Isi tanggal pemeriksaan hanya setelah pemeriksaan dilakukan. Tautan Google Docs boleh kosong jika naskah belum dibuat.
 - Tabel ini merupakan templat pencatatan, bukan bukti bahwa blueprint telah diaudit.
 
-## Daftar status buku
+</details>
+
+<details>
+<summary>Daftar status buku</summary>
 
 | File blueprint | No. buku | Judul buku | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---|---:|---|---|---|---|---|---|
+
+</details>
