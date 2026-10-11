@@ -10149,247 +10149,929 @@
 </details>
 
 <details>
-<summary><strong>Buku 14: Optimisasi Multivariabel dan Integral Lipat</strong></summary>
+<summary><strong>Buku 14: Kurva Konik & Koordinat Polar Fundamental: Fokus-Direktriks, Rotasi Sumbu & Aplikasi Orbit Kepler</strong></summary>
 
-**Fokus:** Menggunakan gradien dan pengali Lagrange untuk ekstrem serta menyusun integral ganda/tiga pada wilayah yang tepat.
+**Fokus:** Menyatukan kurva parametrik, koordinat polar, dan keluarga konik beserta klasifikasi umum dan penerapannya pada orbit serta teknik.
 
-**Prasyarat:** Buku 11 untuk diferensiasi parsial serta Buku 6 untuk integral tentu satu variabel.
+**Prasyarat:** Buku 1 sampai Buku 13; khususnya koordinat dan trigonometri, turunan serta integral tentu, geometri analitik bidang, dan parametrisasi kurva pada Buku 13.
+
+**Batas:** Berfokus pada kurva bidang dalam koordinat kartesius dan polar serta konik dua dimensi; geometri ruang dan mekanika orbit penuh berada di buku lanjut di luar cakupan.
 
 <details>
-<summary><strong>Bab 1: Gradien dan turunan arah</strong></summary>
+<summary><strong>Bab 1: Peta & Prasyarat</strong></summary>
+
+**Fokus:** Memetakan alur kurva berparameter, koordinat polar, dan keluarga konik beserta alat pendukung yang diperlukan.
+
+**Capaian:** Pembaca mampu menyebutkan tiga lapis bahasan buku ini, memeriksa kesiapan aljabar dan trigonometrinya, dan menyusun urutan belajar yang sesuai.
+
+**Batas:** Bersifat peta dan diagnosa kesiapan; setiap topik dibahas tuntas pada babnya dan alat dasar dianggap sudah dikenal.
 
 <details>
-<summary>A. Gradien sebagai Vektor Turunan Parsial</summary>
+<summary>A. Peta Dua Dunia: Kurva Parametrik-Polar dan Konik</summary>
 
-**Brief:** Definisikan ∇f=⟨f_x,f_y⟩ (atau komponennya di R³) dan tafsirkan arahnya sebagai arah kenaikan tercepat untuk fungsi terdiferensialkan. Hitung gradien fungsi kuadrat; latihan memeriksa komponennya dengan turunan parsial.
+**Brief:** Tujuan: pembaca dapat menempatkan setiap topik pada dua jalur, yaitu jalur kurva berparameter serta polar dan jalur keluarga konik. Cakupan: diagram alur dari definisi kurva menuju kalkulusnya, lalu masuk ke sistem polar, keluarga kurva polar, dan keluarga konik, dengan penanda bab tiap topik. Kedalaman: peta diisi ulang pada Bab 20 sebagai sintesis akhir. Notasi: penulisan pasangan parametrik dan penulisan pasangan polar secara berdampingan sejak awal. Asumsi dan batas: hanya kurva bidang; permukaan dan kurva ruang berada di buku lain. Kesalahan umum: menganggap polar sekadar cara menggambar tanpa akibat pada rumus kalkulusnya. Keterkaitan: menjadi rujukan silang Bab 2 sampai Bab 19.
 
 </details>
 
 <details>
-<summary>B. Turunan Arah dan Keharusan Vektor Satuan</summary>
+<summary>B. Prasyarat: Koordinat, Trigonometri, dan Turunan</summary>
 
-**Brief:** Untuk vektor satuan u, gunakan D_uf=∇f·u; bila arah diberi v tak satuan, normalkan terlebih dahulu. Kerjakan dua arah pada titik yang sama; minta pembaca membedakan laju per satuan jarak dari laju sepanjang v.
-
-</details>
-
-<details>
-<summary>C. Arah Kenaikan Tercepat dan Laju Maksimum</summary>
-
-**Brief:** Dari ketaksamaan Cauchy–Schwarz, simpulkan turunan arah maksimum ||∇f|| tercapai searah gradien tak nol dan minimum searah berlawanan. Sertakan contoh peta ketinggian; latihan menghitung besar perubahan maksimum serta arah unitnya.
+**Brief:** Tujuan: pembaca dapat mengerahkan kembali koordinat kartesius, identitas trigonometri, turunan, dan integral sebelum menempuh kurva polar dan konik. Cakupan: titik dan jarak, sudut beserta satuan radian, identitas sudut ganda, turunan fungsi trigonometri, dan integral sederhana, disertai lima soal diagnosa. Kedalaman: ditampilkan penandaan bagian yang perlu diulang bila jawaban diagnosanya belum tepat. Notasi: penulisan radian, penulisan koordinat titik, dan penulisan identitas yang akan sering dipakai. Asumsi dan batas: bila ada celah, pembaca diarahkan mengulang bab terkait pada buku sebelumnya. Kesalahan umum: menghitung sudut dalam derajat saat rumus turunan mengandaikan radian. Keterkaitan: menyiapkan Bab 2 sampai Bab 5 secara langsung.
 
 </details>
 
 <details>
-<summary>D. Gradien Tegak Lurus Kurva Level</summary>
+<summary>C. Notasi Sudut, Rentang, dan Konvensi Polar</summary>
 
-**Brief:** Diferensiasikan f(r(t))=k untuk memperoleh ∇f·r′=0, sehingga gradien tegak lurus garis singgung kurva level saat gradien tidak nol. Gunakan elips level; minta pembaca mengecek hasil kali titik dan mengidentifikasi titik gradien nol.
-
-</details>
-
-<details>
-<summary>E. Interpretasi Gradien pada Suhu dan Elevasi</summary>
-
-**Brief:** Tafsirkan arah gradien sebagai arah pemanasan atau kenaikan elevasi tercepat, sedangkan besar gradien menyatakan perubahan per satuan panjang. Gunakan fungsi skalar dengan satuan; latihan meminta arah satuan, besar laju, dan batas interpretasi lokal.
-
-</details>
+**Brief:** Tujuan: pembaca dapat memakai konvensi sudut dan rentang nilai yang konsisten sepanjang buku. Cakupan: penulisan sudut positif berlawanan arah jarum jam, rentang sudut, nilai jari-jari negatif, dan titik yang memiliki banyak wakil polar. Kedalaman: dituntut penulisan satu titik dengan dua wakil polar yang berbeda sebagai bukti pemahaman. Notasi: penulisan pasangan jari-jari dan sudut serta penulisan rentang yang diizinkan. Asumsi dan batas: notasi yang dibahas dibatasi pada kurva bidang dan sudut tak berbatas sebagai wakil ekuivalen. Kesalahan umum: menganggap satu titik hanya memiliki satu wakil polar sehingga kehilangan solusi. Keterkaitan: menopang seluruh bahasan polar dari Bab 4 sampai Bab 13.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Titik kritis dan uji turunan kedua</strong></summary>
+<summary>D. Alur Belajar dan Kriteria Kemandirian</summary>
 
-<details>
-<summary>A. Titik Kritis Interior dari ∇f=0 atau Gradien Tak Ada</summary>
-
-**Brief:** Cari titik domain interior tempat kedua turunan parsial nol atau gradien tidak terdefinisi; titik batas perlu dianalisis terpisah. Gunakan fungsi polinomial dua variabel; latihan menyelesaikan sistem persamaan dan memeriksa kembali koordinat.
+**Brief:** Tujuan: pembaca memiliki rencana belajar berurutan beserta kriteria terukur kapan kemampuannya dianggap memadai. Cakupan: urutan bab beserta alasan ketergantungannya, sasaran latihan tiap bagian, dan daftar periksa kemandirian. Kedalaman: kriteria dinyatakan dalam tindakan, misalnya menuliskan persamaan konik dari unsur yang diketahui lalu memeriksa dengan sketsa. Notasi: penyebutan bab dengan nama topiknya agar peta tetap terbaca saat dipakai ulang. Asumsi dan batas: alur bersifat anjuran; pembaca yang kuat dapat mempercepat bagian kurva polar. Kesalahan umum: melompat ke rotasi sumbu sebelum menguasai bentuk baku tiap konik. Keterkaitan: membuka buku dan diuji kembali pada Bab 20 subbab B.
 
 </details>
 
 <details>
-<summary>B. Matriks Hessian dan Determinan D pada Dua Variabel</summary>
+<summary>E. Gagasan Pemersatu: Satu Kurva, Empat Bahasa</summary>
 
-**Brief:** Untuk f dengan turunan parsial kedua kontinu di sekitar titik kritis, bentuk Hessian dan gunakan D=f_xx f_yy−(f_xy)². Jika D&gt;0, tanda f_xx membedakan minimum/maksimum lokal; D&lt;0 memberi titik pelana; D=0 tidak konklusif.
-
-</details>
-
-<details>
-<summary>C. Mengklasifikasikan Minimum, Maksimum, dan Titik Pelana</summary>
-
-**Brief:** Tafsirkan perilaku fungsi sepanjang arah berbeda untuk membedakan minimum, maksimum, dan pelana; gunakan x²+y², −x²−y², dan x²−y². Latihan menghitung nilai fungsi di sekitar kandidat sebagai pemeriksaan, bukan pengganti uji.
-
-</details>
-
-<details>
-<summary>D. Menyelesaikan Sistem Turunan Parsial pada Contoh</summary>
-
-**Brief:** Cari seluruh solusi f_x=f_y=0, hitung f_xx,f_yy,f_xy di setiap titik, lalu terapkan tes Hessian dengan asumsi turunan kedua kontinu di sekitar titik. Gunakan polinom yang memiliki beberapa kandidat dan sajikan tabel klasifikasi.
-
-</details>
-
-<details>
-<summary>E. Ekstrem Global dan Pemeriksaan Batas Daerah</summary>
-
-**Brief:** Teorema Nilai Ekstrem menjamin ekstrem global bila f kontinu pada daerah tertutup dan terbatas; kandidat batas harus ikut diperiksa, misalnya dengan parameterisasi sisi. Berikan daerah cakram; minta pembaca membandingkan interior dan batas.
+**Brief:** Tujuan: pembaca dapat menjelaskan bahwa kurva yang sama dapat dinyatakan dalam empat bahasa, yaitu kartesius, parametrik, polar, dan bentuk konik. Cakupan: contoh satu lingkaran yang ditulis dengan keempat cara, contoh parabola dalam dua cara, dan pemeriksaan kesamaan kurvanya. Kedalaman: dituntut penggunaan minimal dua bahasa pada satu kurva sebagai perbandingan. Notasi: penulisan persamaan kartesius, parametrik, polar, dan bentuk baku berdampingan. Asumsi dan batas: bahasa yang dipilih disesuaikan dengan kemudahan hitungan, bukan selera semata. Kesalahan umum: mengira keempatnya menggambarkan kurva yang berbeda-beda. Keterkaitan: menyatukan seluruh buku dan disempurnakan pada Bab 19.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Pengali Lagrange dan kendala</strong></summary>
+<summary><strong>Bab 2: Kurva Parametrik: Definisi</strong></summary>
+
+**Fokus:** Menuliskan kurva melalui sepasang persamaan berparameter dan menggambarkannya beserta arahnya.
+
+**Capaian:** Pembaca mampu menuliskan kurva berparameter, menghapus parameternya, menggambar beserta arah, dan mengenali kurva klasik.
+
+**Batas:** Dibatasi pada kurva bidang yang parameternya terkendali; kalkulusnya (turunan dan panjang busur) dibahas pada Bab 3.
 
 <details>
-<summary>A. Gradien Sejajar pada Ekstrem dengan Kendala Halus</summary>
+<summary>A. Definisi Kurva Berparameter dan Contoh</summary>
 
-**Brief:** Jelaskan geometri ∇f=λ∇g pada kendala g=c ketika ∇g≠0 dan ekstrem berada di bagian halus kendala. Gambar kurva level yang menyinggung kendala; latihan mengidentifikasi titik singular kendala yang tidak tercakup syarat.
+**Brief:** Tujuan: pembaca dapat mendefinisikan kurva berparameter melalui sepasang fungsi satu parameter. Cakupan: penulisan kurva sebagai pasangan fungsi, contoh garis, parabola, dan lingkaran, serta pemeriksaan beberapa titik untuk parameter berbeda. Kedalaman: dituntut penulisan rentang parameter yang menelusuri kurva satu kali penuh. Notasi: penulisan pasangan fungsi beserta penanda selang parameternya. Asumsi dan batas: selang parameter dipilih terbatas agar kurvanya berhingga. Kesalahan umum: menuliskan selang parameter tanpa memeriksa cakupan penelusurannya. Keterkaitan: menyambung kurva vektor Buku 13 dan menjadi dasar seluruh jalur pertama.
 
 </details>
 
 <details>
-<summary>B. Sistem Pengali Lagrange untuk Satu Kendala Persamaan</summary>
+<summary>B. Menggambar Kurva Parametrik dengan Tabel dan Arah</summary>
 
-**Brief:** Susun f_x=λg_x, f_y=λg_y, dan g(x,y)=c (atau bentuk gradien setara), dengan tanda λ konsisten. Kerjakan ekstrem f pada lingkaran; pembaca harus memasukkan persamaan kendala dalam sistem.
-
-</details>
-
-<details>
-<summary>C. Memeriksa Kandidat dan Menentukan Nilai Ekstrem</summary>
-
-**Brief:** Selesaikan sistem, buang titik yang tidak memenuhi kendala, hitung f pada semua kandidat, lalu bandingkan. Untuk kendala tertutup-terbatas dan f kontinu, jelaskan keberadaan ekstrem; latihan meminta nilai optimal dan titik pencapainya.
+**Brief:** Tujuan: pembaca dapat menggambar kurva berparameter melalui tabel titik dan menandai arah penelusurannya. Cakupan: penyusunan tabel titik untuk nilai parameter terpilih, penandaan arah dengan panah, dan pemeriksaan hasil terhadap persamaan aslinya. Kedalaman: dituntut penandaan arah pada setiap sketsa yang dibuat. Notasi: penulisan tabel nilai parameter beserta titik hasilnya. Asumsi dan batas: titik yang dipilih mencakup titik khas seperti puncak, potongan sumbu, dan ujung selang. Kesalahan umum: memilih titik hanya yang mudah dihitung sehingga bentuk kurvanya tidak terbaca. Keterkaitan: menopang pemeriksaan kurva pada subbab E.
 
 </details>
 
 <details>
-<summary>D. Optimisasi pada Kendala Linear dan Kuadratik</summary>
+<summary>C. Menghapus Parameter: Eliminasi Menuju Kartesius</summary>
 
-**Brief:** Terapkan metode pada kendala x+y=c dan elips, lalu tafsirkan λ sebagai sensitivitas nilai optimum terhadap perubahan level kendala hanya dalam kondisi reguler. Sertakan contoh numerik; minta pembaca memeriksa hasil melalui substitusi.
-
-</details>
-
-<details>
-<summary>E. Titik Kendala Singular dan Kegagalan Syarat Lagrange</summary>
-
-**Brief:** Jika ∇g=0 di titik layak atau kendala memiliki sudut/ujung, persamaan Lagrange mungkin melewatkan kandidat; uji titik tersebut langsung dan analisis batas. Berikan kendala bertitik sudut; latihan membedakan solusi sistem dari seluruh himpunan kandidat.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menghapus parameter dan menuliskan kurva dalam bentuk kartesius. Cakupan: teknik substitusi langsung, penggunaan identitas trigonometri, dan teknik menguadratkan lalu menjumlahkan, beserta pemeriksaan hasilnya. Kedalaman: dituntut penyebutan batas kurva yang tetap berlaku setelah parameter dihapus. Notasi: penulisan langkah eliminasi dan penulisan persamaan kartesius akhirnya. Asumsi dan batas: bentuk kartesius mungkin tidak memuat arah dan rentang, sehingga keduanya dicatat terpisah. Kesalahan umum: menguadratkan persamaan tanpa memeriksa tambahan titik palsu yang mungkin muncul. Keterkaitan: menyiapkan bentuk baku konik pada Bab 10 sampai Bab 12.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Integral lipat dua</strong></summary>
+<summary>D. Kurva Parametrik Klasik: Sikloid, Astroid, dan Lissajous</summary>
 
-<details>
-<summary>A. Integral Iterasi pada Persegi Panjang dan Teorema Fubini</summary>
-
-**Brief:** Untuk fungsi kontinu pada persegi panjang, jelaskan kesetaraan integral ganda dengan integral berulang pada urutan dx dy atau dy dx. Hitung fungsi sederhana; latihan memberi label batas luar/dalam dan satuan luas.
+**Brief:** Tujuan: pembaca dapat mengenali dan menuliskan beberapa kurva berparameter klasik. Cakupan: penulisan sikloid sebagai jejak titik pada pelek, astroid melalui pangkat tiga, dan Lissajous melalui sinus berfase, beserta ciri sketsanya. Kedalaman: ditampilkan satu contoh penggunaan tiap kurva agar pembaca melihat konteksnya. Notasi: penulisan parameter sudut dan penulisan persamaan tiap kurva. Asumsi dan batas: pembahasan bersifat pengenalan kurva, bukan fisika geraknya. Kesalahan umum: menganggap sikloid dapat ditulis sebagai fungsi eksplisit sederhana satu peubah. Keterkaitan: memperkaya gudang kurva untuk latihan Bab 3 dan Bab 8.
 
 </details>
 
 <details>
-<summary>B. Wilayah Tipe I dan Tipe II sebagai Batas Berubah</summary>
+<summary>E. Pemeriksaan Kurva: Arah, Titik Ganda, dan Rentang</summary>
 
-**Brief:** Nyatakan wilayah tipe I dengan a≤x≤b, g₁(x)≤y≤g₂(x), dan tipe II dengan batas y tetap serta x kiri/kanan sebagai fungsi y. Gambar satu wilayah; minta pembaca menurunkan batas dari irisan.
-
-</details>
-
-<details>
-<summary>C. Volume di Bawah Permukaan dan Massa Lamina</summary>
-
-**Brief:** Tafsirkan ∬_R f dA sebagai volume bertanda bila f≥0, atau massa bila f rapat areal; untuk f dapat negatif, bedakan integral bersih dari volume geometris. Sertakan sketsa permukaan dan cek satuan keluaran.
-
-</details>
-
-<details>
-<summary>D. Mengubah Urutan Integrasi dengan Membalik Sketsa</summary>
-
-**Brief:** Mulai dari batas iterasi yang diberikan, gambar proyeksi wilayah, tentukan batas dalam/luar pada arah sebaliknya, dan pecah wilayah jika satu deskripsi tidak cukup. Latihan memakai daerah yang memerlukan dua integral; minta pemeriksaan titik uji.
-
-</details>
-
-<details>
-<summary>E. Integral pada Wilayah Tak Beraturan dengan Fungsi Kontinu</summary>
-
-**Brief:** Susun ∬_R f(x,y)dA sebagai integral berulang pada wilayah terbatas yang dapat diiris dan integran kontinu; jelaskan bahwa pilihan urutan memengaruhi kemudahan, bukan nilai. Gunakan daerah di antara parabola dan garis; bandingkan dua setup.
+**Brief:** Tujuan: pembaca dapat memeriksa kurva berparameter pada tiga hal kritis, yaitu arah, titik ganda, dan rentang parameternya. Cakupan: contoh kurva dengan titik ganda, contoh penelusuran berulang, dan contoh kurva terbatas pada rentang tertentu. Kedalaman: dituntut penulisan hasil pemeriksaan sebelum kurva dipakai untuk hitungan lanjutan. Notasi: penulisan nilai parameter titik ganda dan penulisan rentang efektifnya. Asumsi dan batas: pemeriksaan dilakukan sebelum perhitungan integral agar batasnya tepat. Kesalahan umum: mengabaikan bagian kurva yang tertelusuri dua kali saat menghitung panjang atau luas. Keterkaitan: menutup bab dan merekam jebakan untuk Bab 19.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Integral lipat tiga dan perubahan urutan integrasi</strong></summary>
+<summary><strong>Bab 3: Kalkulus pada Kurva Parametrik</strong></summary>
+
+**Fokus:** Menghitung turunan, kemiringan, panjang busur, dan luas untuk kurva berparameter.
+
+**Capaian:** Pembaca mampu menurunkan kurva berparameter terhadap x, menghitung panjang busur serta luas, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada kurva mulus sebagian dengan turunan parameter yang terkendali; kelengkungan penuh berada di Buku 13.
 
 <details>
-<summary>A. Integral Iterasi pada Kotak Tiga Dimensi</summary>
+<summary>A. Turunan dy/dx melalui Parameter</summary>
 
-**Brief:** Definisikan ∭_B f dV pada kotak dan tulis integral berulang dalam enam urutan koordinat saat Fubini berlaku untuk f kontinu. Hitung f=1 untuk memperoleh volume; latihan memeriksa dimensi serta urutan batas.
+**Brief:** Tujuan: pembaca dapat menghitung kemiringan kurva berparameter melalui aturan rantai. Cakupan: penurunan rumus hasil bagi turunan, contoh garis dan lingkaran, serta pemeriksaan kemiringan di titik khas. Kedalaman: dituntut penyebutan syarat turunan x tidak lenyap pada titik tinjauan. Notasi: penulisan turunan terhadap parameter dan penulisan hasil bagi kemiringannya. Asumsi dan batas: titik dengan turunan x nol dapat memiliki garis singgung tegak dan perlu catatan khusus. Kesalahan umum: membagi turunan dalam urutan terbalik sehingga kemiringannya menjadi kebalikannya. Keterkaitan: menyambung turunan Buku 3 sampai Buku 5 dan menyiapkan subbab B.
 
 </details>
 
 <details>
-<summary>B. Wilayah Ruang dengan Proyeksi dan Batas Atas-Bawah</summary>
+<summary>B. Turunan Kedua dan Kecekungan</summary>
 
-**Brief:** Nyatakan wilayah sebagai alas D di bidang xy dengan u(x,y)≤z≤v(x,y), lalu tulis integral dz dy dx atau dz dx dy. Gunakan paraboloid dan bidang; pembaca harus menggambar proyeksi sebelum memasang batas.
-
-</details>
-
-<details>
-<summary>C. Memutar Urutan Integrasi melalui Penampang Ruang</summary>
-
-**Brief:** Ubah arah irisan dengan menulis ulang proyeksi volume, pertahankan batas yang mengurung wilayah sama, dan pecah bila penampang berubah bentuk. Sertakan daerah sederhana di antara bidang; minta pembaca menguji titik interior pada setiap deskripsi.
+**Brief:** Tujuan: pembaca dapat menghitung turunan kedua kurva berparameter dan menafsirkan kecekungannya. Cakupan: penurunan rumus turunan kedua melalui parameter, contoh parabola dan sikloid, serta pemeriksaan tanda kecekungan di beberapa titik. Kedalaman: dituntut penulisan langkah turunan dalam urutan yang benar sebelum menyederhanakan. Notasi: penulisan turunan kedua terhadap parameter dan penulisan hasil bagi akhirnya. Asumsi dan batas: rumus berlaku selama turunan x tidak lenyap agar pembagiannya sah. Kesalahan umum: menurunkan hasil bagi kemiringan terhadap x secara langsung tanpa perantara parameter. Keterkaitan: memperkaya sketsa kurva pada Bab 2 subbab B.
 
 </details>
 
 <details>
-<summary>D. Massa dan Momen dalam Benda dengan Kerapatan Ruang</summary>
+<summary>C. Panjang Busur Kurva Parametrik</summary>
 
-**Brief:** Untuk kerapatan δ(x,y,z)≥0, gunakan M=∭_Eδ dV dan momen koordinat, misalnya M_xy=∭_E zδ dV untuk koordinat z pusat massa. Kerjakan benda sederhana; latihan mencatat satuan massa dan simetri.
-
-</details>
-
-<details>
-<summary>E. Syarat Fubini dan Pemeriksaan Batas Volume</summary>
-
-**Brief:** Gunakan kontinuitas pada wilayah terbatas sebagai syarat cukup untuk menukar urutan, lalu jelaskan bahwa integral berulang tidak boleh dipertukarkan tanpa keterpaduan yang memadai. Sertakan setup yang salah satu batasnya terbalik; pembaca memeriksa inklusi wilayah.
-
-</details>
+**Brief:** Tujuan: pembaca dapat menghitung panjang busur kurva berparameter melalui unsur laju parameternya. Cakupan: penurunan rumus panjang busur, contoh lingkaran, sikloid satu lengkung, dan pemeriksaan hasil pada kurva yang panjangnya telah diketahui. Kedalaman: dituntut penulisan unsur panjang busur secara eksplisit pada tiap perhitungan. Notasi: penulisan turunan kedua komponen dan penulisan bentuk akar panjang busurnya. Asumsi dan batas: kurva dipecah pada titik yang tidak mulus sebelum rumus dipakai. Kesalahan umum: melupakan salah satu komponen turunan sehingga panjang busur terhitung kurang. Keterkaitan: menyambung panjang busur Buku 8 dan Buku 13 serta menjadi bekal panjang busur polar Bab 8.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Koordinat polar, silinder, dan bola untuk integrasi</strong></summary>
+<summary>D. Luas Daerah dan Luas Permukaan Putar</summary>
 
-<details>
-<summary>A. Jacobian dan Skala Luas pada Perubahan Koordinat</summary>
-
-**Brief:** Jelaskan bahwa perubahan variabel mengalikan elemen luas dengan |det J|, dengan pemetaan terdiferensialkan dan satu-ke-satu pada interior wilayah yang dipakai. Turunkan faktor r untuk polar; latihan membandingkan luas sektor dengan dx dy.
+**Brief:** Tujuan: pembaca dapat menghitung luas daerah yang dibatasi kurva berparameter dan luas permukaan putarnya. Cakupan: penulisan integral luas melalui substitusi parameter, rumus luas permukaan putar, dan contoh pemutaran potongan kurva terhadap sumbu. Kedalaman: dituntut pemeriksaan tanda pada integral luas dan penyebutan sumbu putarnya. Notasi: penulisan integran luas, penulisan unsur permukaan putar, dan penulisan batas parameternya. Asumsi dan batas: pemutaran dibatasi pada sumbu koordinat dan kurva tanpa perpotongan diri pada potongan yang ditinjau. Kesalahan umum: menukar peran sumbu putar sehingga unsur jari-jarinya salah. Keterkaitan: menyambung luas permukaan putar Buku 8 dan menyiapkan luas polar Bab 8.
 
 </details>
 
 <details>
-<summary>B. Koordinat Polar dan Elemen Luas r dr dθ</summary>
+<summary>E. Pemeriksaan Hasil Kalkulus Parametrik</summary>
 
-**Brief:** Gunakan x=r cosθ, y=r sinθ dan dA=r dr dθ; petakan batas lingkaran/sektor ke rentang r,θ. Berikan integral pada cakram; minta pembaca menetapkan rentang sudut tepat sekali dan tidak melupakan faktor r.
+**Brief:** Tujuan: pembaca dapat memeriksa hasil turunan, panjang, dan luas kurva berparameter secara mandiri. Cakupan: pemeriksaan melalui kasus khusus, pemeriksaan satuan dan tanda, serta pemeriksaan melalui sketsa dan penaksiran geometri. Kedalaman: ditampilkan satu hasil yang tertangkap keliru melalui pemeriksaan kasus khusus lingkaran. Notasi: penulisan hasil beserta pembandingnya dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan pelengkap tidak menggantikan hitungan teliti pada kurva rumit. Kesalahan umum: menerima hasil karena prosesnya panjang tanpa menaksir kewajarannya. Keterkaitan: menutup bab dan berpindah ke dunia koordinat polar.
+
+</details>
 
 </details>
 
 <details>
-<summary>C. Koordinat Silinder dan Elemen Volume r dz dr dθ</summary>
+<summary><strong>Bab 4: Koordinat Polar: Definisi</strong></summary>
 
-**Brief:** Perluas polar dengan z tetap, sehingga dV=r dz dr dθ; gunakan untuk tabung dan benda berputar terhadap sumbu z. Latihan menggambar proyeksi xy dan menyusun tiga batas dari bawah ke atas.
+**Fokus:** Mendefinisikan koordinat polar, menghubungkannya dengan koordinat kartesius, dan menggambar titiknya.
+
+**Capaian:** Pembaca mampu mengonversi titik dua arah, menafsirkan wakil polar yang berbeda, dan memeriksa hasil konversinya.
+
+**Batas:** Dibatasi pada definisi dan konversi titik serta kurva sederhana; teknik sketsa kurva polar dibahas pada Bab 5.
+
+<details>
+<summary>A. Sistem Koordinat Polar dan Konvensinya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan sistem polar melalui sinar acuan, jarak, dan sudut. Cakupan: penetapan kutub dan sinar acuan, arah putaran positif, penulisan pasangan jari-jari dan sudut, serta contoh pemetaan beberapa titik. Kedalaman: dituntut penyebutan satuan sudut yang dipakai secara konsisten. Notasi: penulisan pasangan polar beserta arah putarannya. Asumsi dan batas: definisi dibatasi pada bidang dan sudut yang disepakati awalnya. Kesalahan umum: menukar urutan jari-jari dan sudut saat menulis pasangan polar. Keterkaitan: membuka seluruh jalur polar dan menyiapkan subbab B.
 
 </details>
 
 <details>
-<summary>D. Koordinat Bola dan Faktor ρ² sin φ</summary>
+<summary>B. Hubungan Polar-Kartesius: Rumus Konversi</summary>
 
-**Brief:** Tetapkan konvensi ρ≥0, θ sudut azimut di bidang xy, dan φ sudut dari sumbu z positif; gunakan dV=ρ²sinφ dρ dφ dθ. Tulis batas bola/kerucut; latihan memeriksa faktor Jacobian dan konvensi sudut.
+**Brief:** Tujuan: pembaca dapat mengonversi titik dari polar ke kartesius dan sebaliknya melalui rumus yang tepat. Cakupan: penurunan rumus melalui proyeksi pada segitiga siku-siku, contoh konversi dua arah, dan penanganan sudut istimewa. Kedalaman: dituntut penulisan langkah penentuan sudut melalui fungsi invers beserta koreksi kuadrannya. Notasi: penulisan rumus pasangan kosinus-sinus dan penulisan rumus kuadran sudutnya. Asumsi dan batas: sudut dipilih pada rentang yang disepakati dan jari-jari bertanda diperlakukan dengan hati-hati. Kesalahan umum: memakai fungsi invers tanpa koreksi kuadran sehingga sudutnya salah tempat. Keterkaitan: menjadi inti bab dan dipakai hingga Bab 13.
 
 </details>
 
 <details>
-<summary>E. Memilih Koordinat dari Simetri Wilayah dan Integran</summary>
+<summary>C. Menggambar Titik dan Rentang Sudut</summary>
 
-**Brief:** Bandingkan Kartesius, polar/silinder, dan bola untuk wilayah serta fungsi yang simetris; pemilihan koordinat harus menyederhanakan batas atau integran, bukan sekadar mengganti simbol. Sertakan satu integral dalam dua sistem dan minta pembaca menilai perubahan bebannya.
+**Brief:** Tujuan: pembaca dapat menggambar himpunan titik polar dengan memperhatikan jari-jari negatif dan rentang sudut. Cakupan: contoh titik dengan jari-jari negatif, contoh kelipatan sudut penuh yang ekuivalen, dan latihan menggambar himpunan titik sederhana. Kedalaman: dituntut penjelasan mengapa jari-jari negatif memindahkan titik ke arah berlawanan. Notasi: penulisan titik hasil dan penulisan wakil ekuivalen yang lain. Asumsi dan batas: latihan dibatasi pada titik tunggal dan himpunan sederhana, bukan kurva penuh. Kesalahan umum: menolak wakil dengan jari-jari negatif padahal itu sah dan sering muncul. Keterkaitan: menyiapkan sketsa kurva penuh pada Bab 5.
+
+</details>
+
+<details>
+<summary>D. Persamaan Polar Sederhana: Lingkaran dan Garis</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan polar lingkaran dan garis serta mengenali grafiknya. Cakupan: penurunan persamaan jari-jari konstan, lingkaran yang melalui kutub, garis tegak dan miring melalui kutub, dan pemeriksaan melalui konversi. Kedalaman: dituntut pemeriksaan satu contoh garis dan satu contoh lingkaran dengan cara kartesius. Notasi: penulisan persamaan polar sederhana dan penulisan bentuk kartesius pembandingnya. Asumsi dan batas: pembahasan dibatasi pada lingkaran dan garis yang berpusat atau melalui titik khas. Kesalahan umum: menuliskan garis lurus melalui kutub sebagai persamaan jari-jari yang bergantung sudut secara salah. Keterkaitan: menjadi batu uji konversi dan menopang Bab 5.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Konversi dan Penanganan Kuadran</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil konversi dan menangani kasus kuadran secara sistematis. Cakupan: daftar pemeriksaan tanda komponen, contoh titik di tiap kuadran, dan latihan menemukan kekeliruan pada konversi yang disajikan. Kedalaman: dituntut penulisan pemeriksaan kembali dengan menggambar titiknya. Notasi: penulisan tanda komponen kartesius dan penulisan sudut hasilnya. Asumsi dan batas: pemeriksaan menjadi kebiasaan wajib pada setiap konversi. Kesalahan umum: melaporkan sudut dari kalkulator tanpa menyesuaikan kuadran titiknya. Keterkaitan: menutup bab dan membuka teknik grafis.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Grafis Polar: Teknik</strong></summary>
+
+**Fokus:** Menggambar kurva polar secara sistematis melalui tabel sudut, uji simetri, dan penalaran rentang.
+
+**Capaian:** Pembaca mampu membuat sketsa kurva polar secara efisien, memakai uji simetri, dan memeriksa hasil sketsanya.
+
+**Batas:** Dibatasi pada teknik sketsa kualitatif; penghitungan luas dan panjang busur kurva polar dibahas pada Bab 8.
+
+<details>
+<summary>A. Simetri Polar: Sumbu, Kutub, dan Titik Asal</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali tiga jenis simetri kurva polar dan memanfaatkannya saat menggambar. Cakupan: simetri terhadap sumbu mendatar, simetri terhadap sumbu tegak, simetri terhadap kutub, serta contoh kurva yang memiliki lebih dari satu simetri. Kedalaman: dituntut penulisan jenis simetri yang dipakai sebelum menggambar separuh kurva saja. Notasi: penulisan penggantian sudut dan penggantian tanda jari-jari sebagai uji simetrinya. Asumsi dan batas: simetri berlaku sebagai jalan pintas gambar, bukan pengganti pemeriksaan titik. Kesalahan umum: menganggap kurva yang memuat kosinus selalu simetri terhadap kedua sumbu. Keterkaitan: menyambung konvensi tanda Bab 4 dan menopang subbab C.
+
+</details>
+
+<details>
+<summary>B. Menggambar dengan Tabel Sudut Kunci</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar kurva polar melalui tabel sudut kunci yang dipilih cerdas. Cakupan: pemilihan sudut kelipatan istimewa, penandaan jari-jari negatif, penyusunan sketsa dari titik yang diperoleh, dan pemeriksaan terakhir bentuknya. Kedalaman: ditekankan pemilihan sudut yang memperlihatkan bentuk, bukan sekadar yang mudah. Notasi: penulisan tabel sudut beserta jari-jarinya dan penandaan titik pada bidang polar. Asumsi dan batas: tabel dianggap pendekatan gambar; bentuk penuh tetap perlu penalaran rentang. Kesalahan umum: menyusun tabel pada rentang sudut yang terlalu sempit sehingga separuh kurva hilang. Keterkaitan: menjadi keterampilan dasar subbab berikutnya.
+
+</details>
+
+<details>
+<summary>C. Uji Simetri untuk Efisiensi Sketsa</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai uji simetri untuk memangkas pekerjaan menggambar. Cakupan: langkah uji simetri tiga jenis, contoh menggambar cukup pada separuh rentang, dan pemeriksaan hasil cerminnya. Kedalaman: dituntut penulisan alasan simetri pada latihan agar kebiasaannya terbentuk. Notasi: penulisan rentang yang cukup digambar dan penulisan hasil pencerminannya. Asumsi dan batas: bila uji simetri gagal, seluruh rentang tetap harus diperiksa. Kesalahan umum: menerapkan simetri sumbu mendatar pada kurva yang hanya simetri terhadap kutub. Keterkaitan: menyambung subbab A dan mempercepat subbab E.
+
+</details>
+
+<details>
+<summary>D. Persamaan Polar Umum: Limacon, Lemniskat, dan Mawar</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali keluarga kurva polar dari bentuk persamaannya. Cakupan: pencirian keluarga limacon, lemniskat, mawar, dan spiral melalui bentuk rumus beserta ciri gambarnya. Kedalaman: ditampilkan satu contoh tiap keluarga dengan perbandingan bentuknya. Notasi: penulisan jari-jari sebagai fungsi kosinus, sinus, atau bentuk hasil kali. Asumsi dan batas: pengenalan ini menjadi pintu masuk Bab 6 dan Bab 7, bukan bahasan penuh. Kesalahan umum: mengira semua persamaan sinus menghasilkan kurva yang sama bentuknya. Keterkaitan: menyiapkan dua bab keluarga kurva polar sesudahnya.
+
+</details>
+
+<details>
+<summary>E. Sketsa Cepat dan Pemeriksaannya</summary>
+
+**Brief:** Tujuan: pembaca dapat membuat sketsa kurva polar secara cepat dan memeriksanya melalui beberapa titik uji. Cakupan: urutan langkah sketsa cepat, penentuan titik maksimum dan minimum jari-jari, dan pemeriksaan silang dengan tabel beberapa sudut. Kedalaman: ditampilkan satu sketsa yang tampak wajar namun keliru di satu kuadran, lalu diperbaiki. Notasi: penulisan titik uji, penulisan nilai jari-jari khas, dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: sketsa cepat tetap harus disertai pemeriksaan minimal pada tiap kuadran. Kesalahan umum: mengabaikan bagian kurva dengan jari-jari negatif ketika menggambar. Keterkaitan: menutup bab dan menyambung ke keluarga kurva khas.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Kurva Polar I: Kardioid & Limacon</strong></summary>
+
+**Fokus:** Menggambar dan menganalisis keluarga limacon beserta kasus khususnya, yaitu kardioid.
+
+**Capaian:** Pembaca mampu mengenali jenis limacon dari parameternya, menggambarnya, dan menentukan titik khasnya.
+
+**Batas:** Dibatasi pada keluarga dengan bentuk jari-jari jumlah atau selisih tetapan dan kosinus atau sinus sudut tunggal.
+
+<details>
+<summary>A. Keluarga Limacon: Bentuk dan Parameter</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan keluarga limacon dan mengenali peran kedua tetapan di dalamnya. Cakupan: penulisan bentuk jari-jari sebagai tetapan ditambah tetapan lain kali kosinus atau sinus, contoh beberapa anggota keluarga, dan pengamatan perubahan bentuk saat nisbahnya berubah. Kedalaman: dituntut penggambaran minimal tiga anggota keluarga untuk membandingkan bentuknya. Notasi: penulisan dua tetapan keluarga dan penulisan bentuk umum jari-jarinya. Asumsi dan batas: tetapan dianggap positif agar pembahasan bentuknya teratur. Kesalahan umum: menukar peran kedua tetapan sehingga jenis limaconya salah dikenali. Keterkaitan: memperdalam Bab 5 subbab D dan membuka subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Kardioid: Kasus Khusus Limacon</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali kardioid sebagai kasus khusus dan menjelaskan ciri bentuknya. Cakupan: bentuk persamaan ketika kedua tetapan sama, ciri lekukan di kutub, penentuan titik terjauh, dan pemeriksaan panjangnya secara geometri. Kedalaman: dituntut sketsa kardioid beserta penandaan titik khasnya. Notasi: penulisan persamaan kardioid dan penulisan koordinat titik puncaknya. Asumsi dan batas: pembahasan dibatasi pada kardioid berorientasi mendatar atau tegak. Kesalahan umum: menganggap setiap limacon berlekuk adalah kardioid tanpa memeriksa kesamaan tetapannya. Keterkaitan: menyambung keluarga limacon dan menyiapkan luasnya pada Bab 8.
+
+</details>
+
+<details>
+<summary>C. Limacon dengan Simpul dan Cekungan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali limacon yang memiliki simpul dalam dan yang mencekung ke arah kutub. Cakupan: syarat munculnya simpul melalui nilai jari-jari nol, syarat cekungan melalui perubahan tandanya, contoh tiap jenis, dan pemeriksaan melalui tabel sudut. Kedalaman: dituntut penyebutan syarat jenis limacon pada setiap contoh yang dibahas. Notasi: penulisan syarat jari-jari nol dan penulisan nilai sudut munculnya simpul. Asumsi dan batas: pembahasan dibatasi pada anggota keluarga berorientasi mendatar. Kesalahan umum: mengabaikan bagian dengan jari-jari negatif sehingga simpulnya tidak tergambar. Keterkaitan: menopang latihan klasifikasi dan merekam jebakan untuk Bab 19.
+
+</details>
+
+<details>
+<summary>D. Menggambar Keluarga dengan Jari-Jari Tetapan Ditambah Kosinus atau Sinus</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar anggota keluarga ini secara sistematis dari persamaannya. Cakupan: urutan langkah menggambar, penentuan titik terjauh dan terdekat, pengaruh sudut positif dan negatif, serta pemeriksaan bentuk akhirnya. Kedalaman: dituntut satu pengerjaan lengkap dari rumus sampai sketsa. Notasi: penulisan tabel sudut kunci beserta jari-jarinya dan penulisan rentang yang dipakai. Asumsi dan batas: orientasi mendatar dan tegak dibedakan melalui fungsi yang dipakai. Kesalahan umum: salah menempatkan lekukan karena mengabaikan arah sudut negatifnya. Keterkaitan: menyatukan subbab A sampai C secara praktis.
+
+</details>
+
+<details>
+<summary>E. Titik Khas: Simpul, Puncak, dan Perpotongan</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan titik khas limacon dan kardioid secara analitis. Cakupan: pencarian titik dengan jari-jari nol, titik terjauh, potongan dengan sumbu, dan perpotongan diri bagi yang bersimpul. Kedalaman: dituntut penyebutan koordinat polar setiap titik khas yang ditemukan. Notasi: penulisan nilai sudut khusus dan penulisan nilai jari-jari padanannya. Asumsi dan batas: penentuan titik khas dibatasi pada persamaan yang tetapannya dipegang tetap. Kesalahan umum: melaporkan titik perpotongan diri tanpa memeriksa nilai parameternya. Keterkaitan: menutup bab dan menyiapkan perhitungan luas di Bab 8.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Kurva Polar II: Rose & Spiral</strong></summary>
+
+**Fokus:** Menggambar dan menganalisis kurva mawar berkelopak serta spiral.
+
+**Capaian:** Pembaca mampu menentukan jumlah kelopak mawar dari parameternya, menggambarkan spiral, dan memeriksa keduanya.
+
+**Batas:** Dibatasi pada mawar dengan sudut kelipatan bulat dan spiral dasar; kurva lemniskat lanjutan hanya dibahas sebagai contoh pengayaan.
+
+<details>
+<summary>A. Mawar: Bilangan Kelopak dan Rumusnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan kurva mawar dan menentukan cacah kelopaknya dari pengali sudut. Cakupan: penulisan jari-jari sebagai tetapan kali kosinus atau sinus dari sudut kelipatan, aturan cacah kelopak untuk pengali genap dan ganjil, serta pemeriksaan melalui tabel sudut. Kedalaman: dituntut penulisan alasan cacah kelopaknya berbeda pada kedua kasus tersebut. Notasi: penulisan pengali sudut dan penulisan rentang sudut yang diperlukan menggambar lengkap. Asumsi dan batas: pembahasan dibatasi pada pengali bulat positif. Kesalahan umum: menggandakan cacah kelopak pada kasus tertentu karena rentangnya berlebih. Keterkaitan: menyambung Bab 5 subbab D dan menopang subbab B.
+
+</details>
+
+<details>
+<summary>B. Mawar dengan Pengali Genap dan Ganjil</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan perilaku mawar berpengali genap dan ganjil beserta rentang gambarnya. Cakupan: contoh pengali ganjil dengan kelopak menutupi seluruh putaran, contoh pengali genap dengan kelopak yang lebih rapat, dan pemeriksaan cacah kelopaknya. Kedalaman: dituntut penulisan rentang sudut yang cukup untuk menggambar tiap kasus. Notasi: penulisan rentang sudut dan penulisan cacah kelopak hasilnya. Asumsi dan batas: kurva digambar satu periode putaran penuh terlebih dahulu sebelum disimpulkan. Kesalahan umum: menyimpulkan cacah kelopak dari rumus tanpa memeriksa gambar pada satu putaran penuh. Keterkaitan: memperkuat pengenalan keluarga kurva polar.
+
+</details>
+
+<details>
+<summary>C. Spiral: Archimedes dan Logaritmik</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar spiral Archimedes dan spiral logaritmik serta menyebutkan bedanya. Cakupan: penulisan jari-jari yang bertambah sebanding sudut, penulisan jari-jari yang bertambah secara berlipat, perbandingan jarak antar putaran, dan pemeriksaan arah putarnya. Kedalaman: dituntut pembedaan pola penambahan jari-jari kedua spiral melalui tabel sudut. Notasi: penulisan kedua persamaan spiral dan penulisan jarak antar titik potong pada sinar tetap. Asumsi dan batas: pembahasan bersifat pengantar bentuk, bukan penerapan lanjut spiral. Kesalahan umum: menganggap spiral logaritmik berjarak tetap antar putarannya. Keterkaitan: memperkaya gudang kurva untuk latihan Bab 8.
+
+</details>
+
+<details>
+<summary>D. Kurva Lain: Lemniskat dan Kerabatnya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali lemniskat dan beberapa kurva polar lain sebagai pengayaan. Cakupan: penulisan bentuk lemniskat berjari-jari kuadrat, ciri bentuk angka delapan, contoh kurva serupa, dan pemeriksaan tanpa menggambar penuh detailnya. Kedalaman: ditampilkan pembandingan bentuk lemniskat dengan mawar dan spiral agar tidak tertukar. Notasi: penulisan jari-jari kuadrat sebagai fungsi sudut ganda dan penulisan rentang sudut yang sah. Asumsi dan batas: bahasan bersifat pengayaan yang tidak menuntut penguasaan penuh. Kesalahan umum: memaksakan rumus kelopak mawar pada lemniskat. Keterkaitan: menyempurnakan pengenalan keluarga polar sebelum bab penerapan luas.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan dan Perbandingan Keluarga Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa sketsa keluarga polar dan membandingkan ciri antar keluarga. Cakupan: penyusunan daftar ciri berupa cacah kelopak, simetri, dan titik khas, pemeriksaan melalui tabel sudut, dan latihan mengenali persamaan dari sketsa. Kedalaman: dituntut penulisan ciri pembeda setiap keluarga dalam bahasa sendiri. Notasi: penulisan ciri bentuk dan penulisan persamaan pasangannya. Asumsi dan batas: perbandingan dibatasi pada keluarga yang telah dibahas pada Bab 5 sampai bab ini. Kesalahan umum: mengenali kurva hanya dari gambarnya tanpa memeriksa persamaannya. Keterkaitan: menutup rangkaian keluarga kurva polar dan menyambung ke perhitungan luas.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Luas & Busur Panjang Polar</strong></summary>
+
+**Fokus:** Menghitung luas daerah dan panjang busur kurva polar melalui rumus polar yang tepat.
+
+**Capaian:** Pembaca mampu menyusun integral luas kutub, menghitung luas antar kurva, menghitung panjang busur polar, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada kurva yang persamaannya sederhana dan batas sudutnya jelas; luas permukaan putar polar hanya disinggung sekadar.
+
+<details>
+<summary>A. Luas Sektor dan Elemen Luas Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan elemen luas polar dari bentuk sektor kecil. Cakupan: penurunan luas sektor melalui nisbah sudut, penyusunan jumlah pendekatan, dan peralihan menuju integral luas kutub. Kedalaman: dituntut penulisan jumlah pendekatan sebelum menuliskan integralnya. Notasi: penulisan luas sektor, penulisan setengah kuadrat jari-jari, dan penulisan elemen sudutnya. Asumsi dan batas: jari-jari dianggap fungsi kontinu tak negatif pada selang sudutnya. Kesalahan umum: memakai jari-jari linear alih-alih kuadratnya pada rumus luas polar. Keterkaitan: menyambung luas sektor yang dikenal sejak trigonometri dan menopang subbab berikutnya.
+
+</details>
+
+<details>
+<summary>B. Menghitung Luas Daerah Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung luas daerah yang dibatasi satu kurva polar. Cakupan: penentuan batas sudut yang menelusuri daerah sekali putaran, contoh kardioid dan mawar, dan pemeriksaan hasilnya melalui taksiran geometris. Kedalaman: dituntut pemeriksaan batas sudut melalui sketsa sebelum mengintegralkan. Notasi: penulisan integral setengah kuadrat jari-jari beserta batas sudutnya. Asumsi dan batas: bila daerah tertelusuri lebih dari sekali, batasnya harus dipersempit agar tidak terhitung ganda. Kesalahan umum: memakai batas satu putaran penuh untuk daerah yang hanya memerlukan seperempatnya. Keterkaitan: memakai seluruh persiapan Bab 5 sampai Bab 7 secara nyata.
+
+</details>
+
+<details>
+<summary>C. Luas antara Dua Kurva Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung luas daerah yang dibatasi dua kurva polar. Cakupan: penentuan titik potong kedua kurva melalui penyamaan persamaannya, penentuan batas sudut, penyusunan selisih dua integral, dan pemeriksaan hasilnya. Kedalaman: dituntut pemeriksaan cacah titik potong di luar rentang utama karena solusi lengkap menuntut semua wakil sudutnya. Notasi: penulisan titik potong dalam koordinat polar dan penulisan selisih integralnya. Asumsi dan batas: pembahasan dibatasi pada dua kurva dengan daerah irisan tunggal. Kesalahan umum: melewatkan titik potong pada sudut di luar rentang gambar sehingga batas integralnya salah. Keterkaitan: menyambung perpotongan kurva dan merekam jebakan untuk Bab 19.
+
+</details>
+
+<details>
+<summary>D. Panjang Busur Kurva Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung panjang busur kurva polar melalui rumus parameter polar. Cakupan: penurunan rumus melalui parametrisasi sudut, contoh lingkaran sebagai pemeriksaan, contoh kardioid yang lebih menantang, dan pemeriksaan panjangnya. Kedalaman: dituntut penulisan bentuk akar jari-jari beserta turunannya secara lengkap. Notasi: penulisan elemen panjang busur polar dan penulisan integralnya. Asumsi dan batas: rumus menuntut jari-jari dapat diturunkan terhadap sudut pada selangnya. Kesalahan umum: memakai rumus panjang busur kartesius pada kurva polar tanpa penyesuaian. Keterkaitan: menyambung panjang busur Bab 3 dan melengkapinya untuk kurva polar.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil Luas dan Busur</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil luas dan panjang busur kurva polar secara mandiri. Cakupan: pemeriksaan melalui taksiran geometri, pemeriksaan satuan dan tanda, serta pemeriksaan batas dan simetri. Kedalaman: ditampilkan satu hasil luas yang tertangkap menyimpang lewat taksiran luas persegi pembatasnya. Notasi: penulisan taksiran pembanding dan penulisan hasil beserta kesimpulan pemeriksaannya. Asumsi dan batas: taksiran bersifat penyaring kekeliruan besar, bukan pengganti hitungan teliti. Kesalahan umum: menerima luas berlebihan karena batas sudutnya tidak diperiksa. Keterkaitan: menutup jalur polar dan menyambung ke dunia konik.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Konik: Definisi Fokus-Direktriks</strong></summary>
+
+**Fokus:** Mendefinisikan konik secara seragam melalui fokus, direktriks, dan eksentrisitas.
+
+**Capaian:** Pembaca mampu menjelaskan definisi seragam konik, menghitung eksentrisitas, dan menurunkannya menjadi persamaan.
+
+**Batas:** Dibatasi pada definisi dan penurunan dasar; persamaan baku tiap konik dibahas pada tiga bab berikutnya.
+
+<details>
+<summary>A. Definisi Seragam Fokus-Direktriks</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan definisi konik sebagai himpunan titik dengan nisbah jarak tetap. Cakupan: penulisan nisbah jarak ke fokus dan jarak ke direktriks, penafsiran himpunan titiknya, dan pemeriksaan beberapa titik contoh. Kedalaman: dituntut penulisan alasan definisi ini menyatukan ketiga jenis konik. Notasi: penulisan kedua jarak dan penulisan nisbahnya sebagai tetapan. Asumsi dan batas: pembahasan dibatasi pada konik tak berdegenerasi hingga Bab 14. Kesalahan umum: menukar peran fokus dan direktriks sehingga nisbahnya terbalik. Keterkaitan: menyatukan Bab 10 sampai Bab 12 dalam satu definisi.
+
+</details>
+
+<details>
+<summary>B. Eksentrisitas dan Klasifikasi Konik</summary>
+
+**Brief:** Tujuan: pembaca dapat mengklasifikasikan konik berdasarkan nilai eksentrisitasnya. Cakupan: pembahasan nisbah kurang dari satu sebagai elips, sama dengan satu sebagai parabola, lebih dari satu sebagai hiperbola, serta contoh nilai pada tiap jenis. Kedalaman: dituntut penyebutan nilai eksentrisitas pada setiap contoh yang dibahas. Notasi: penulisan lambang eksentrisitas beserta rentang nilainya. Asumsi dan batas: eksentrisitas konik dihubungkan dengan bentuk kurvanya, bukan hanya nilainya. Kesalahan umum: menganggap nilai eksentrisitas yang lebih besar selalu berarti kurva yang lebih besar. Keterkaitan: menopang subbab C dan seluruh bab bentuk baku.
+
+</details>
+
+<details>
+<summary>C. Penurunan Persamaan dari Definisi Fokus-Direktriks</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan persamaan konik dari definisi nisbah jarak. Cakupan: penyusunan jarak ke fokus dan ke direktriks, penyamaan dengan nisbah, penguadratan, dan penyederhanaan hasilnya. Kedalaman: dituntut penulisan langkah penguadratan secara lengkap beserta pemeriksaan akhirnya. Notasi: penulisan koordinat titik umum, penulisan kedua bentuk jarak, dan penulisan persamaan hasilnya. Asumsi dan batas: penurunan disajikan untuk direktriks mendatar dan tegak. Kesalahan umum: menghilangkan akar dengan penguadratan sepihak sehingga muncul titik palsu. Keterkaitan: menyiapkan bentuk baku dan bentuk polar konik Bab 13.
+
+</details>
+
+<details>
+<summary>D. Direktriks dan Fokus: Perhitungan</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan fokus dan direktriks dari persamaan konik yang diketahui. Cakupan: contoh penentuan unsur pada parabola, elips, dan hiperbola, serta pemeriksaan melalui jarak titik puncaknya. Kedalaman: dituntut penulisan kedua unsur tersebut untuk setiap contoh. Notasi: penulisan koordinat fokus dan penulisan persamaan direktriksnya. Asumsi dan batas: contoh dibatasi pada konik yang berorientasi mendatar atau tegak. Kesalahan umum: menempatkan fokus di luar sumbu simetrinya. Keterkaitan: menyambung penurunan subbab C dan menyiapkan bentuk baku tiap konik.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Definisi pada Contoh</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa bahwa suatu persamaan benar-benar memenuhi definisi fokus-direktriks. Cakupan: pemilihan beberapa titik pada kurva, penghitungan nisbah jaraknya, dan penarikan kesimpulan kesesuaiannya. Kedalaman: dituntut pemeriksaan minimal tiga titik berbeda untuk satu contoh. Notasi: penulisan nisbah tiap titik dan penulisan kesimpulan tetapnya. Asumsi dan batas: pemeriksaan ini melengkapi penurunan aljabar dan menjadi penutup bab. Kesalahan umum: hanya memeriksa titik puncak lalu menyimpulkan seluruh kurva. Keterkaitan: menutup bab dan membuka bab bentuk baku konik.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Parabola</strong></summary>
+
+**Fokus:** Menuliskan persamaan baku parabola, menentukan unsurnya, dan memakai sifat reflektifnya.
+
+**Capaian:** Pembaca mampu menentukan persamaan parabola dari unsur yang diketahui, menggambarnya, dan memakai sifat reflektifnya.
+
+**Batas:** Dibatasi pada parabola berorientasi mendatar atau tegak dengan puncak di titik asal atau titik umum.
+
+<details>
+<summary>A. Persamaan Baku Parabola dan Grafiknya</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan baku parabola dan menggambarnya. Cakupan: dua bentuk baku berorientasi tegak dan mendatar, pengaruh tanda dan besar parameternya pada arah bukaan, serta contoh sketsa dengan beberapa titik. Kedalaman: dituntut penulisan arah bukaan dan titik puncaknya pada tiap contoh. Notasi: penulisan persamaan baku dan penulisan parameternya. Asumsi dan batas: puncak terletak di titik asal hingga pembahasan translasi pada subbab D. Kesalahan umum: menukar bentuk baku berorientasi tegak dengan yang mendatar. Keterkaitan: menjadi dasar subbab B sampai E.
+
+</details>
+
+<details>
+<summary>B. Fokus, Direktriks, dan Latus Rektum</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan fokus, direktriks, dan latus rektum parabola dari persamaan bakunya. Cakupan: penurunan jarak fokus dari parameter, penulisan persamaan direktriks, penentuan panjang latus rektum, dan pemeriksaan melalui definisi nisbah jarak. Kedalaman: dituntut pemeriksaan satu titik latus rektum melalui kedua jaraknya. Notasi: penulisan jarak fokus, penulisan persamaan direktriks, dan penulisan panjang latus rektum. Asumsi dan batas: penentuan unsur dilakukan pada bentuk baku tanpa memutar kurvanya. Kesalahan umum: memakai panjang latus rektum sebagai jarak fokus. Keterkaitan: menyambung definisi fokus-direktriks Bab 9.
+
+</details>
+
+<details>
+<summary>C. Sifat Reflektif Parabola</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan sifat reflektif parabola dan pembenarannya secara geometris. Cakupan: pernyataan bahwa berkas sejajar sumbu dipantulkan menuju fokus, sketsa jalur pantulan dua contoh, dan dasar pembenarannya melalui garis singgung. Kedalaman: ditampilkan satu pembenaran sudut pantul pada satu titik sebagai ilustrasi, bukan pembuktian penuh. Notasi: penulisan sumbu simetri, penulisan titik pantul, dan penulisan garis singgungnya. Asumsi dan batas: sifat dinyatakan untuk pantulan ideal tanpa penyerapan energi. Kesalahan umum: membalik arah penjalaran berkas sehingga sifatnya ditafsirkan terbalik. Keterkaitan: menyiapkan aplikasi reflektor pada Bab 18 subbab A.
+
+</details>
+
+<details>
+<summary>D. Translasi Puncak: Puncak di Titik Umum</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan parabola dengan puncak di titik sebarang. Cakupan: pencarian bentuk persamaan melalui pergeseran, contoh penentuan persamaan dari puncak dan satu titik lain, dan pemeriksaan melalui sketsa. Kedalaman: dituntut penulisan pergeseran sumbu secara eksplisit sebelum menuliskan persamaannya. Notasi: penulisan titik puncak umum dan penulisan persamaan hasil pergeseran. Asumsi dan batas: orientasi parabola tetap mendatar atau tegak, belum miring. Kesalahan umum: menerapkan pergeseran hanya pada salah satu peubah. Keterkaitan: menyambung pergeseran grafik dan menyiapkan rotasi sumbu Bab 15.
+
+</details>
+
+<details>
+<summary>E. Latihan dan Pemeriksaan Parabola</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan soal parabola secara utuh dan memeriksa hasilnya. Cakupan: soal menentukan persamaan dari fokus dan direktriks, soal kebalikannya, dan pemeriksaan melalui substitusi titik serta sketsa. Kedalaman: dituntut satu pengerjaan lengkap dua arah pada latihan mandiri. Notasi: penulisan unsur diketahui, penulisan persamaan hasil, dan penulisan titik pemeriksanya. Asumsi dan batas: latihan dibatasi pada parabola dengan orientasi tetap. Kesalahan umum: melaporkan persamaan tanpa memeriksa apakah fokus dan direktriksnya memenuhi definisi. Keterkaitan: menutup bab dan menjadi pola latihan bagi elips serta hiperbola.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Elips</strong></summary>
+
+**Fokus:** Menuliskan persamaan baku elips, menentukan unsurnya, dan menafsirkan eksentrisitasnya.
+
+**Capaian:** Pembaca mampu menentukan persamaan elips dari unsur yang diketahui, menghitung eksentrisitas serta titik fokusnya, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada elips berorientasi mendatar atau tegak dengan pusat di titik asal atau titik umum.
+
+<details>
+<summary>A. Persamaan Baku Elips dan Unsur-Unsurnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan baku elips beserta unsurnya. Cakupan: dua bentuk baku dengan sumbu mayor mendatar atau tegak, penentuan panjang setengah sumbunya, dan pemeriksaan beberapa titik pada kurva. Kedalaman: dituntut penulisan letak sumbu mayor sebelum menyusun persamaannya. Notasi: penulisan kuadrat setengah sumbu pada penyebut dan penulisan panjang sumbu. Asumsi dan batas: pembahasan dibatasi pada elips yang tidak berputar hingga Bab 15. Kesalahan umum: menempatkan penyebut yang lebih besar pada peubah yang salah. Keterkaitan: menyambung definisi jumlah jarak dari Bab 9 dan membuka bab ini.
+
+</details>
+
+<details>
+<summary>B. Sumbu Mayor, Minor, dan Titik Fokus</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan sumbu mayor, sumbu minor, dan titik fokus elips. Cakupan: hubungan antara setengah sumbu dan jarak fokus, penulisan koordinat kedua titik fokus, dan pemeriksaan melalui definisi jumlah jarak tetap. Kedalaman: dituntut pemeriksaan satu titik puncak melalui jumlah jaraknya ke kedua fokus. Notasi: penulisan hubungan ketiga besaran dan penulisan koordinat fokusnya. Asumsi dan batas: hubungan berlaku pada elips berpusat di titik asal atau setelah pergeseran pusatnya. Kesalahan umum: menukar peran setengah sumbu mayor dan jarak fokus pada hubungan Pythagorasnya. Keterkaitan: menyiapkan eksentrisitas pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Eksentrisitas dan Bentuk Elips</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung eksentrisitas elips dan menghubungkannya dengan bentuk kurvanya. Cakupan: penulisan rumus eksentrisitas, pembahasan rentang nilainya, contoh elips yang mendekati lingkaran dan yang lonjong, serta pemeriksaan arah perubahannya. Kedalaman: dituntut pembandingan dua-elips melalui nilai eksentrisitasnya. Notasi: penulisan nisbah jarak fokus dan setengah sumbu mayor. Asumsi dan batas: pusat dan orientasi elips dianggap tetap saat membandingkan bentuknya. Kesalahan umum: menyimpulkan elips dengan eksentrisitas lebih besar selalu lebih luas. Keterkaitan: menyambung klasifikasi konik Bab 9 dan menyiapkan bentuk polar Bab 13.
+
+</details>
+
+<details>
+<summary>D. Translasi Pusat Elips</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan elips dengan pusat di titik umum. Cakupan: penulisan bentuk persamaan setelah pergeseran pusat, contoh penentuan persamaan dari pusat dan panjang sumbu, serta pemeriksaan melalui sketsa. Kedalaman: dituntut penulisan pergeseran kedua peubah secara lengkap. Notasi: penulisan titik pusat umum dan penulisan bentuk persamaan hasilnya. Asumsi dan batas: orientasi sumbu tetap mendatar atau tegak sebelum rotasi dibahas pada Bab 15. Kesalahan umum: menggeser titik fokus namun tidak menggeser persamaan penyebutnya. Keterkaitan: menyambung translasi parabola Bab 10 subbab D dan menyiapkan kelengkapan unsur elips.
+
+</details>
+
+<details>
+<summary>E. Aplikasi Singkat dan Pemeriksaan Elips</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai elips pada satu contoh terapan sederhana dan memeriksa hasilnya. Cakupan: contoh ruang gema sederhana, contoh orbit planet pendahulu, dan pemeriksaan hasil melalui definisi jumlah jarak dan sketsa unsur. Kedalaman: dituntut penyelesaian satu aplikasi lengkap tanpa menuntut latar fisika mendalam. Notasi: penulisan besaran diketahui, penulisan persamaan elips modelnya, dan penulisan kesimpulan terapan. Asumsi dan batas: aplikasi dibatasi pada model dua dimensi; orbit dibahas lebih lanjut pada Bab 17. Kesalahan umum: melupakan penempatan pusat orbit sebagai titik pusat elips. Keterkaitan: menyambung bab berikutnya dan menyiapkan aplikasi Bab 17 serta Bab 18.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Hiperbola</strong></summary>
+
+**Fokus:** Menuliskan persamaan baku hiperbola beserta asimtotnya dan menentukan unsurnya.
+
+**Capaian:** Pembaca mampu menentukan persamaan hiperbola dari unsur yang diketahui, menggambar cabang dan asimtotnya, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada hiperbola berorientasi mendatar atau tegak dengan pusat di titik asal atau titik umum.
+
+<details>
+<summary>A. Persamaan Baku Hiperbola</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan baku hiperbola dan menggambar kedua cabangnya. Cakupan: dua bentuk baku berorientasi mendatar dan tegak, penentuan titik puncak, dan pemeriksaan beberapa titik pada tiap cabang. Kedalaman: dituntut penandaan kedua cabang secara terpisah pada sketsa. Notasi: penulisan selisih dua suku kuadrat pada persamaan bakunya. Asumsi dan batas: pembahasan dibatasi pada hiperbola tanpa putaran hingga Bab 15. Kesalahan umum: menuliskan persamaan hiperbola sebagai jumlah kuadrat seperti halnya elips. Keterkaitan: menyambung definisi selisih jarak dari Bab 9 dan menjadi dasar bab ini.
+
+</details>
+
+<details>
+<summary>B. Fokus, Puncak, dan Asimtot</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan fokus, puncak, dan asimtot hiperbola serta menggambarkannya. Cakupan: hubungan besaran dengan sisi persegi bantu, penulisan persamaan kedua asimtot, dan penyusunan sketsa melalui persegi bantunya. Kedalaman: dituntut penggambaran persegi bantu pada setiap sketsa hiperbola. Notasi: penulisan hubungan besaran, penulisan koordinat fokus, dan penulisan persamaan asimtotnya. Asumsi dan batas: hubungan berlaku setelah pusat hiperbola diketahui; asimtot dihitung melalui kemiringannya. Kesalahan umum: menukar kemiringan kedua asimtot pada hiperbola berorientasi tegak. Keterkaitan: menjadi keterampilan inti bab dan menopang subbab C.
+
+</details>
+
+<details>
+<summary>C. Hiperbola Konjugat dan Bentuk Lain</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali hiperbola konjugat dan membedakannya dari hiperbola asalnya. Cakupan: penulisan persamaan konjugat melalui pertukaran suku, pembandingan fokus dan asimtot kedua kurva, serta pemeriksaan sifat bedanya. Kedalaman: dituntut penyebutan bagian yang tetap sama dan yang berubah pada konjugatnya. Notasi: penulisan persamaan pasangan hiperbola dan penulisan asimtot bersama. Asumsi dan batas: pembahasan dibatasi pada hiperbola sepusat dengan sumbu sejajar koordinat. Kesalahan umum: menganggap hiperbola konjugat sama saja dengan hiperbola semula. Keterkaitan: memperkaya pengenalan keluarga konik dan menyiapkan klasifikasi Bab 14.
+
+</details>
+
+<details>
+<summary>D. Translasi Pusat Hiperbola</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan hiperbola dengan pusat di titik umum. Cakupan: penulisan bentuk persamaan setelah pergeseran, contoh penentuan persamaan dari pusat dan unsur lain, serta pemeriksaan melalui asimtotnya. Kedalaman: dituntut pemeriksaan pergeseran asimtot bersama pusatnya. Notasi: penulisan titik pusat umum dan penulisan persamaan hasil pergeserannya. Asumsi dan batas: orientasi sumbu tetap mendatar atau tegak sebelum Bab 15. Kesalahan umum: menggeser puncak namun membiarkan asimtot tetap melewati titik asal. Keterkaitan: menyatukan pola translasi ketiga konik pada Bab 10, Bab 11, dan bab ini.
+
+</details>
+
+<details>
+<summary>E. Latihan dan Pemeriksaan Hiperbola</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan latihan hiperbola secara utuh dan memeriksa hasilnya. Cakupan: soal menentukan persamaan dari fokus dan puncak, soal menelusuri unsur dari persamaan, dan pemeriksaan melalui definisi selisih jarak. Kedalaman: dituntut satu pengerjaan lengkap dua arah dan satu pemeriksaan definisi. Notasi: penulisan unsur diketahui, penulisan persamaan hasil, dan penulisan titik pemeriksanya. Asumsi dan batas: latihan dibatasi pada hiperbola berorientasi tetap tanpa putaran. Kesalahan umum: melaporkan persamaan tanpa memeriksa apakah selisih jaraknya benar-benar tetap. Keterkaitan: menutup rangkaian bentuk baku konik dan menyambung ke bentuk polar.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Konik dalam Bentuk Polar</strong></summary>
+
+**Fokus:** Menuliskan konik dengan fokus di kutub dan membaca eksentrisitas serta direktriksnya dari persamaan polar.
+
+**Capaian:** Pembaca mampu menuliskan persamaan polar konik, menentukan jenisnya dari eksentrisitas, dan menggambar serta mengonversinya.
+
+**Batas:** Dibatasi pada konik dengan satu fokus di kutub dan direktriks tegak atau mendatar lurus.
+
+<details>
+<summary>A. Persamaan Polar Konik dengan Fokus di Kutub</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan persamaan polar konik dengan fokus di kutub. Cakupan: penurunan bentuk persamaan dari definisi nisbah jarak, penulisan bentuk dengan tetapan langsung, dan pemeriksaan beberapa nilai sudut khas. Kedalaman: dituntut penurunan singkat benang merah dari definisi fokus-direktriks Bab 9. Notasi: penulisan jari-jari sebagai fungsi sudut dengan penyebut memuat kosinus atau sinus. Asumsi dan batas: direktriks dianggap tidak melalui fokus dan jaraknya positif. Kesalahan umum: meletakkan fokus di tempat selain kutub lalu memakai bentuk rumusnya begitu saja. Keterkaitan: menyambung Bab 9 dan menjadi jembatan bentuk baku ke koordinat polar.
+
+</details>
+
+<details>
+<summary>B. Eksentrisitas dari Persamaan Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan eksentrisitas dari bentuk persamaan polar konik. Cakupan: pencocokan penyebut dengan bentuk baku, penentuan eksentrisitas dan jarak direktriksnya, dan contoh ketiga jenis konik. Kedalaman: dituntut penulisan kedua besaran tersebut untuk setiap contoh. Notasi: penulisan tetapan pada pembilang dan penulisan tetapan pengali kosinus pada penyebutnya. Asumsi dan batas: bentuk persamaan dinormalkan terlebih dahulu bila pembilangnya belum berbentuk tetapan langsung. Kesalahan umum: membaca eksentrisitas dari pembilang alih-alih koefisien fungsi trigonometrinya. Keterkaitan: menyambung klasifikasi Bab 9 subbab B dan menopang subbab C.
+
+</details>
+
+<details>
+<summary>C. Direktriks dalam Bentuk Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan letak direktriks dari persamaan polar konik. Cakupan: penentuan sisi direktriks dari fungsi yang dipakai, penentuan jaraknya dari kutub, dan pemeriksaan melalui titik puncak kurvanya. Kedalaman: dituntut penulisan kesimpulan letak direktriks pada setiap contoh. Notasi: penulisan jarak direktriks dan penulisan persamaannya dalam koordinat kartesius. Asumsi dan batas: direktriks dibatasi tegak atau mendatar terhadap kutubnya. Kesalahan umum: salah menentukan sisi direktriks karena mengabaikan tanda pada penyebutnya. Keterkaitan: menyempurnakan pembacaan unsur konik tanpa mengubah ke bentuk baku.
+
+</details>
+
+<details>
+<summary>D. Menggambar Konik Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar konik polar melalui tabel sudut dan unsur yang telah ditentukan. Cakupan: penentuan titik terdekat dan terjauh dari kutub, penentuan arah bukaan, penggambaran asimtot bagi hiperbola, dan pemeriksaan sketsa. Kedalaman: dituntut penggambaran satu contoh bagi masing-masing jenis konik. Notasi: penulisan titik khas dalam koordinat polar dan penandaan letak direktriksnya. Asumsi dan batas: sketsa dilakukan tanpa mengubah ke bentuk baku terlebih dahulu. Kesalahan umum: menempatkan fokus di luar kurva karena salah membaca penyebutnya. Keterkaitan: memakai seluruh keterampilan Bab 4 sampai Bab 7 dan Bab 13 ini.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan dan Konversi ke Kartesius</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil pembacaan unsur konik polar melalui konversi ke kartesius. Cakupan: langkah konversi persamaan polar konik, penentuan bentuk bakunya, dan pemeriksaan silang unsur yang diperoleh melalui kedua jalur. Kedalaman: dituntut satu pemeriksaan silang lengkap pada satu contoh per jenis konik. Notasi: penulisan langkah perkalian silang dan penulisan bentuk baku hasil konversinya. Asumsi dan batas: konversi dibatasi pada orientasi direktriks tegak atau mendatar. Kesalahan umum: menguadratkan persamaan tanpa menjaga konsistensi tandanya. Keterkaitan: menutup bab dan menyiapkan bentuk umum kuadrat.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Bentuk Umum Kuadrat</strong></summary>
+
+**Fokus:** Mengenali dan mengklasifikasikan konik dari bentuk umum persamaan kuadrat dua peubah.
+
+**Capaian:** Pembaca mampu mengklasifikasikan konik melalui diskriminan, melengkapkan kuadrat, dan mengenali kasus degenerat.
+
+**Batas:** Dibatasi pada klasifikasi dan penyederhanaan; penentuan sudut rotasi secara rinci dibahas pada Bab 15.
+
+<details>
+<summary>A. Bentuk Umum Persamaan Kuadrat Dua Peubah</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan bentuk umum persamaan kuadrat dua peubah beserta peran tiap sukunya. Cakupan: penulisan bentuk umum, penafsiran suku kuadrat, suku silang, suku linear, dan suku tetap, serta contoh beberapa persamaan konik. Kedalaman: dituntut penulisan bagian persamaan yang menentukan jenis kurvanya. Notasi: penulisan koefisien tiap suku beserta penandaan namanya. Asumsi dan batas: pembahasan pada awalnya dibatasi pada persamaan dengan suku silang nol. Kesalahan umum: menganggap kehadiran suku silang hanya soal penulisan tanpa akibat geometris. Keterkaitan: menyatukan bentuk baku Bab 10 sampai Bab 12 dalam satu kerangka.
+
+</details>
+
+<details>
+<summary>B. Diskriminan dan Klasifikasi Konik</summary>
+
+**Brief:** Tujuan: pembaca dapat mengklasifikasikan konik melalui nilai diskriminan bentuk kuadratnya. Cakupan: penulisan besaran diskriminan, aturan klasifikasi bernilai negatif, nol, dan positif, serta contoh klasifikasi beberapa persamaan. Kedalaman: dituntut penyebutan jenis kurva pada tiap contoh beserta dasar klasifikasinya. Notasi: penulisan besaran diskriminan dari tiga koefisien kuadratnya. Asumsi dan batas: aturan berlaku pada persamaan tak berdegenerasi terlebih dahulu sebelum subbab D. Kesalahan umum: membaca diskriminan sebagai pembeda akar persamaan kuadrat satu peubah. Keterkaitan: menjadi inti bab dan menopang aplikasi Bab 16.
+
+</details>
+
+<details>
+<summary>C. Melengkapkan Kuadrat menuju Bentuk Baku</summary>
+
+**Brief:** Tujuan: pembaca dapat mengubah persamaan umum tanpa suku silang menjadi bentuk baku melalui pelengkap kuadrat. Cakupan: pengelompokan suku per peubah, pelengkap kuadrat, pergeseran pusat atau puncaknya, dan pembacaan unsur kurvanya. Kedalaman: dituntut dua pengerjaan lengkap dari bentuk umum sampai bentuk bakunya. Notasi: penulisan langkah pengelompokan dan penulisan bentuk baku hasilnya. Asumsi dan batas: cara ini memadai selama suku silangnya nol; bila tidak, rotasi dibutuhkan. Kesalahan umum: melupakan penyesuaian suku tetap saat melengkapkan kuadrat. Keterkaitan: menyambung translasi pada Bab 10 sampai Bab 12.
+
+</details>
+
+<details>
+<summary>D. Kasus Degenerat: Titik, Garis, dan Pasangan Garis</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali bentuk kuadrat yang menghasilkan kurva degenerat. Cakupan: contoh yang menghasilkan satu titik, satu garis, pasangan garis berpotongan, dan contoh tanpa titik real, beserta cara memeriksanya. Kedalaman: dituntut pemeriksaan hasil pelengkap kuadrat sebelum menyimpulkan jenis kasusnya. Notasi: penulisan bentuk setelah pelengkap kuadrat dan penulisan kesimpulan kasusnya. Asumsi dan batas: kasus degenerat tetap termasuk pembahasan klasifikasi, bukan pengecualian yang diabaikan. Kesalahan umum: memaksakan contoh degenerat menjadi elips atau hiperbola tanpa pemeriksaan. Keterkaitan: menyambung subbab B dan menyiapkan pemeriksaan pada Bab 16 subbab B.
+
+</details>
+
+<details>
+<summary>E. Latihan Klasifikasi dan Pemeriksaan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengerjakan klasifikasi konik secara mandiri dan memeriksa hasilnya. Cakupan: rangkaian latihan dari persamaan menuju jenis kurva dan unsurnya, pemeriksaan melalui sketsa, serta pemeriksaan silang dengan nilai diskriminan. Kedalaman: dituntut satu rangkaian lengkap dari klasifikasi hingga sketsa untuk latihan pilihan. Notasi: penulisan langkah klasifikasi dan penulisan kesimpulan tiap contoh. Asumsi dan batas: latihan dibatasi pada suku silang nol, sedangkan yang memuat suku silang menuju Bab 15. Kesalahan umum: berhenti pada penamaan jenis kurva tanpa memeriksa kasus degeneratnya. Keterkaitan: menutup bab dan menyambung ke rotasi sumbu.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Rotasi Sumbu</strong></summary>
+
+**Fokus:** Menghilangkan suku silang persamaan kuadrat melalui rotasi sumbu koordinat.
+
+**Capaian:** Pembaca mampu menentukan sudut rotasi, menuliskan rumus rotasinya, dan mengubah persamaan baku menjadi bentuk tanpa suku silang.
+
+**Batas:** Dibatasi pada rotasi terhadap titik asal dengan sudut lancip; kombinasi translasi dan rotasi dirapikan pada Bab 16.
+
+<details>
+<summary>A. Rumus Rotasi Sumbu dan Sudut Rotasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menuliskan rumus rotasi koordinat dan memahami arti sudut putarnya. Cakupan: penurunan rumus melalui matriks putaran sederhana, penafsiran sudut positif, dan pemeriksaan beberapa titik terhadap sumbu baru. Kedalaman: dituntut penyebutan arah putaran positif pada setiap contoh. Notasi: penulisan rumus koordinat baru dan penulisan sudut rotasinya. Asumsi dan batas: rotasi dilakukan terhadap titik asal tanpa menggeser kurvanya lebih dahulu. Kesalahan umum: memakai sudut negatif lalu melaporkan hasilnya sebagai putaran positif. Keterkaitan: menyambung trigonometri Bab 1 dan menyiapkan subbab B.
+
+</details>
+
+<details>
+<summary>B. Menghilangkan Suku Silang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghilangkan suku silang melalui pemilihan sudut rotasi yang tepat. Cakupan: penurunan syarat sudut melalui identitas sudut ganda, penulisan rumus sudut rotasi, dan pemeriksaan hilangnya suku silang. Kedalaman: dituntut pemeriksaan bahwa suku silang benar-benar lenyap setelah rotasi. Notasi: penulisan syarat sudut melalui koefisien dan penulisan bentuk persamaan setelah rotasi. Asumsi dan batas: rumus diturunkan untuk persamaan kuadrat umum tanpa suku silang yang telah lenyap sebelumnya. Kesalahan umum: memilih sudut dengan pembagian terbalik sehingga suku silangnya justru membesar. Keterkaitan: menjadi inti bab dan menopang contoh lengkap subbab C.
+
+</details>
+
+<details>
+<summary>C. Contoh Rotasi Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu rotasi lengkap dari persamaan bersuku silang sampai bentuk bakunya. Cakupan: contoh persamaan hiperbola miring, langkah penentuan sudut, penyederhanaan, dan pembacaan unsur kurvanya. Kedalaman: dituntut pengerjaan lengkap dengan pengecekan numerik pada beberapa titik. Notasi: penulisan langkah substitusi rotasi dan penulisan hasil akhirnya. Asumsi dan batas: contoh dipilih dengan sudut istimewa agar hasilnya dapat diperiksa tangan. Kesalahan umum: menyubstitusikan rumus rotasi hanya pada sebagian suku persamaannya. Keterkaitan: menyatukan keterampilan Bab 14 dan bab ini secara utuh.
+
+</details>
+
+<details>
+<summary>D. Menentukan Sudut Rotasi dari Koefisien</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan sudut rotasi secara langsung dari koefisien persamaan. Cakupan: penulisan rumus sudut melalui tangen sudut ganda, penerapannya pada beberapa pasangan koefisien, dan pemeriksaan hasilnya melalui hilangnya suku silang. Kedalaman: dituntut penulisan sudut dalam bentuk yang siap dipakai menghitung. Notasi: penulisan nisbah koefisien dan penulisan nilai sudut hasilnya. Asumsi dan batas: bila koefisien kuadratnya sama, sudut istimewanya langsung dapat dikenali. Kesalahan umum: memakai rumus sudut tunggal alih-alih sudut ganda pada penentuannya. Keterkaitan: menyempurnakan keterampilan teknis rotasi sumbu.
+
+</details>
+
+<details>
+<summary>E. Pemeriksaan Hasil Rotasi</summary>
+
+**Brief:** Tujuan: pembaca dapat memeriksa hasil rotasi melalui beberapa cara mandiri. Cakupan: pemeriksaan melalui nilai diskriminan yang tetap, pemeriksaan titik-titik khas, dan pemeriksaan bentuk baku hasilnya. Kedalaman: ditampilkan satu hasil rotasi yang tertangkap keliru karena sudutnya memakai tanda terbalik. Notasi: penulisan nilai pembanding, penulisan titik uji, dan penulisan kesimpulan pemeriksaannya. Asumsi dan batas: pemeriksaan ini melengkapi subbab B sampai D dan menutup bab. Kesalahan umum: menerima hasil tanpa memeriksa keutuhan suku silangnya. Keterkaitan: menutup bab dan menyambung ke algoritma lengkap klasifikasi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Klasifikasi Konik Umum & Sketsa Persamaan</strong></summary>
+
+**Fokus:** Menggabungkan translasi dan rotasi menjadi algoritma tunggal untuk mengenali dan menggambar konik umum.
+
+**Capaian:** Pembaca mampu menjalankan algoritma translasi lalu rotasi menuju bentuk baku, mengenali kasus degenerat, dan membaca gambar dari persamaan.
+
+**Batas:** Dibatasi pada persamaan kuadrat dua peubah berkoefisien real dengan penyelesaian manual; bantuan perangkat lunak disebut hanya sekadar catatan.
+
+<details>
+<summary>A. Algoritma: Translasi lalu Rotasi menuju Bentuk Baku</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan urutan baku pengubahan persamaan kuadrat menjadi bentuk bakunya. Cakupan: langkah pemeriksaan suku silang, pemilihan urutan pengerjaan, penyelesaian lengkap satu contoh, dan pembacaan unsurnya. Kedalaman: dituntut penulisan keputusan pada tiap langkah, bukan hanya hasilnya. Notasi: penulisan langkah translasi, langkah rotasi, dan penulisan bentuk baku akhirnya. Asumsi dan batas: urutan translasi lalu rotasi dipakai konsisten agar pembaca memiliki satu jalur yang andal. Kesalahan umum: mencampur kedua langkah dalam satu perhitungan sehingga penggeseran titiknya keliru. Keterkaitan: menyatukan Bab 14 dan Bab 15 secara operasional.
+
+</details>
+
+<details>
+<summary>B. Kasus Degenerat: Identifikasi dan Penanganan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengidentifikasi kasus degenerat melalui algoritma dan menanganinya dengan tepat. Cakupan: contoh persamaan yang menyusut menjadi titik, garis, pasangan garis, dan himpunan kosong, beserta pemeriksaan akhirnya. Kedalaman: dituntut penulisan kesimpulan kasus pada tiap contoh sebelum menggambar. Notasi: penulisan hasil pelengkap kuadrat dan penulisan penafsiran kasusnya. Asumsi dan batas: kasus degenerat dilaporkan apa adanya, bukan dipaksa menjadi konik biasa. Kesalahan umum: menggambar elips imajiner seolah memiliki titik-titik real. Keterkaitan: menyambung Bab 14 subbab D dan melengkapinya dengan rotasi.
+
+</details>
+
+<details>
+<summary>C. Membaca Gambar dari Persamaan</summary>
+
+**Brief:** Tujuan: pembaca dapat membayangkan bentuk gambar suatu persamaan sebelum menghitung unsurnya secara rinci. Cakupan: pembacaan tanda koefisien kuadrat, perkiraan letak pusat dari suku linearnya, dan perkiraan kemiringan kurva dari suku silangnya. Kedalaman: dituntut penulisan dugaan gambar sebelum perhitungan, lalu pembandingannya dengan hasil akhir. Notasi: penulisan tanda koefisien dan penulisan simpulan bentuk dugaan awal. Asumsi dan batas: dugaan awal bersifat pemandu perhitungan, bukan pengganti langkah lengkapnya. Kesalahan umum: mempercayai dugaan awal tanpa memverifikasi melalui bentuk baku. Keterkaitan: melatih pengenalan cepat yang berguna pada latihan subbab D.
+
+</details>
+
+<details>
+<summary>D. Latihan: Delapan Persamaan</summary>
+
+**Brief:** Tujuan: pembaca dapat mengklasifikasikan dan menggambar delapan persamaan kuadrat pilihan secara mandiri. Cakupan: delapan persamaan dengan tingkat kesulitan bertahap, dari tanpa suku silang sampai dengan suku silang penuh, beserta panduan pemeriksaannya. Kedalaman: dituntut penyelesaian minimal empat persamaan secara lengkap bagi pembaca mandiri. Notasi: penulisan langkah klasifikasi yang dipakai pada tiap persamaan. Asumsi dan batas: jawaban tiap latihan diperiksa melalui sketsa dan nilai diskriminalnya. Kesalahan umum: mengerjakan latihan hanya sampai penamaan jenis kurvanya saja. Keterkaitan: menerapkan seluruh bab 1 sampai bab ini dalam satu set latihan.
+
+</details>
+
+<details>
+<summary>E. Kesalahan Umum pada Klasifikasi</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan yang sering muncul pada klasifikasi konik umum. Cakupan: kekeliruan tanda pada pelengkap kuadrat, kekeliruan sudut rotasi, kekeliruan membaca diskriminan, dan kekeliruan mengabaikan kasus degenerat. Kedalaman: dituntut penulisan pencegahan tiap kekeliruan dalam bentuk langkah periksa. Notasi: penulisan kekeliruan beserta langkah pencegahannya. Asumsi dan batas: daftar ini merangkum pengalaman bab ini dan menyambung ke daftar jebakan Bab 19. Kesalahan umum: menganggap kekeliruan tanda sebagai hal sepele padahal mengubah jenis kurvanya. Keterkaitan: menutup rangkaian konik dan menyambung ke bab aplikasi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Aplikasi: Orbit Kepler</strong></summary>
+
+**Fokus:** Memakai konik, khususnya elips dan hiperbola, untuk memahami orbit benda langit.
+
+**Capaian:** Pembaca mampu menjelaskan hukum Kepler, menghubungkannya dengan kerucut konik, dan menafsirkan unsur orbit sederhana.
+
+**Batas:** Berbentuk aplikasi konseptual dan hitungan sederhana; derivasi mekanika penuh dan gangguan orbit berada di luar cakupan.
+
+<details>
+<summary>A. Hukum Kepler dan Latar Empirisnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan ketiga hukum Kepler beserta gagasan pokoknya. Cakupan: pernyataan hukum lintasan berbentuk elips, hukum luas yang sama dalam waktu sama, dan hukum periode, beserta contoh data pengamatan sederhana. Kedalaman: dituntut penulisan makna fisis singkat untuk setiap hukumnya. Notasi: penulisan sumbu orbit, penulisan luas sapuan, dan penulisan periode. Asumsi dan batas: pembahasan kualitatif agar tidak menuntut derivasi gaya; penurunan ringkas disajikan pada subbab B. Kesalahan umum: menganggap setiap orbit selalu berupa elips tanpa memeriksa jenis koniknya. Keterkaitan: membuka bab aplikasi dan menyambung definisi konik Bab 9 dan Bab 11.
+
+</details>
+
+<details>
+<summary>B. Orbit sebagai Kurva Konik</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa lintasan benda langit berupa salah satu keluarga konik. Cakupan: gambaran gaya tarik yang sebanding kebalikan kuadrat jarak, munculnya eksentrisitas pada penyelesaian lintasannya, dan pembedaan jenis orbit menurut energi. Kedalaman: ditampilkan tabel lisan jenis orbit berupa lingkaran, elips, parabola, dan hiperbola beserta tafsirannya. Notasi: penulisan jari-jari orbit dan penulisan eksentrisitasnya. Asumsi dan batas: pembahasan bersifat gambaran hasil; penyelesaian persamaan gerak lengkap di luar cakupan. Kesalahan umum: mengira parabola dan hiperbola tidak mungkin muncul pada orbit. Keterkaitan: menyambung klasifikasi konik dan menyiapkan pembacaan unsur orbit.
+
+</details>
+
+<details>
+<summary>C. Unsur Orbit dan Parameter Konik</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan unsur orbit dengan unsur konik yang telah dipelajari. Cakupan: penafsiran titik terdekat dan terjauh sebagai titik puncak elips, penafsiran setengah sumbu mayor sebagai ukuran orbit, dan peran eksentrisitas pada bentuk orbitnya. Kedalaman: dituntut penulisan hubungan antara titik terdekat dan terjauh dengan setengah sumbunya. Notasi: penulisan titik terdekat dan terjauh orbit beserta penulisan setengah sumbu mayornya. Asumsi dan batas: orbit dianggap elips sederhana tanpa gangguan benda ketiga. Kesalahan umum: menempatkan pusat elips orbit di pusat benda induknya. Keterkaitan: menyatukan Bab 11 dan Bab 13 secara terapan.
+
+</details>
+
+<details>
+<summary>D. Kasus: Planet, Satelit, dan Komet</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan jenis orbit beberapa benda melalui eksentrisitasnya. Cakupan: contoh orbit planet yang hampir lingkaran, orbit satelit, dan orbit komet yang lonjong, beserta pembacaan cirinya. Kedalaman: dituntut pengurutan bentuk orbit dari yang paling mendekati lingkaran berdasarkan nilai eksentrisitasnya. Notasi: penulisan nilai eksentrisitas tiap orbit dan penulisan tafsir bentuknya. Asumsi dan batas: angka yang dipakai bersifat ilustratif untuk latihan, bukan data astronomi resmi. Kesalahan umum: menyimpulkan komet selalu bergerak lebih cepat daripada planetnya. Keterkaitan: melatih penafsiran unsur orbit sebelum pemeriksaan subbab E.
+
+</details>
+
+<details>
+<summary>E. Membaca Data Orbit dan Pemeriksaan</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca data orbit sederhana dan memeriksa kewajaran hasil hitungannya. Cakupan: penghitungan salah satu unsur dari unsur lain, pemeriksaan melalui hubungan antar besaran orbit, dan pemeriksaan satuan serta tanda. Kedalaman: dituntut satu penghitungan lengkap beserta pemeriksaan silangnya. Notasi: penulisan besaran diketahui, penulisan hubungan yang dipakai, dan penulisan hasilnya. Asumsi dan batas: latihan dibatasi pada orbit elips dengan data yang saling konsisten. Kesalahan umum: melaporkan titik terdekat yang lebih jauh daripada titik terjauhnya. Keterkaitan: menutup bab dan menyambung ke aplikasi teknik bab berikutnya.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Aplikasi Teknik: Reflektor & Lintasan</strong></summary>
+
+**Fokus:** Menerapkan sifat geometris konik pada antena, lampu, ruang gema, navigasi, dan lintasan.
+
+**Capaian:** Pembaca mampu memilih konik yang sesuai untuk suatu keperluan teknik, menghitung unsur modelnya, dan memeriksa hasilnya.
+
+**Batas:** Dibatasi pada model dua dimensi ideal tanpa perhitungan energi, bahan, atau gangguan mekanika yang rinci.
+
+<details>
+<summary>A. Sifat Reflektif Parabola: Antena dan Lampu</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai sifat reflektif parabola untuk menafsirkan kerja antena dan lampu sorot. Cakupan: penyusunan model parabola untuk piringan antena, penentuan letak penempatan penerima di titik fokus, dan pemeriksaan melalui ukuran latus rektumnya. Kedalaman: dituntut penentuan unsur model pada satu contoh lengkap. Notasi: penulisan persamaan penampang, penulisan titik fokus, dan penulisan ukuran lebar piringannya. Asumsi dan batas: berkas gelombang dianggap sejajar sumbu dan pemantulnya sempurna. Kesalahan umum: menempatkan penerima di puncak parabola, bukan pada titik fokusnya. Keterkaitan: menyambung Bab 10 subbab C dan menjadi contoh utama penerapan konik.
+
+</details>
+
+<details>
+<summary>B. Sifat Reflektif Elips: Ruang Gema dan Penerapan Klinis</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai sifat reflektif elips untuk menafsirkan ruang gema dan penerapan klinis sederhana. Cakupan: pernyataan sifat berkas dari satu fokus menuju fokus lain, contoh ruang berlangit-langit elips, dan contoh penerapan gelombang terpusat. Kedalaman: dituntut penentuan letak kedua titik fokus pada satu contoh model. Notasi: penulisan persamaan penampang elips dan penulisan koordinat kedua fokusnya. Asumsi dan batas: pembahasan dibatasi pada pantulan ideal tanpa memperhitungkan peredaman. Kesalahan umum: menempatkan kedua fokus pada sumbu minor elipsnya. Keterkaitan: menyambung Bab 11 dan memperluas sifat reflektif ke keluarga konik lain.
+
+</details>
+
+<details>
+<summary>C. Hiperbola: Navigasi dan Penerapan Serupa</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai definisi selisih jarak hiperbola untuk menafsirkan penentuan posisi dan penerapan serupa. Cakupan: gagasan pengukuran selisih waktu tiba dari dua pemancar, penentuan persamaan hiperbola posisi, dan pemeriksaan melalui definisinya. Kedalaman: dituntut penyusunan satu model hiperbola dari data selisih jaraknya. Notasi: penulisan selisih jarak tetap dan penulisan persamaan hiperbola hasilnya. Asumsi dan batas: pembahasan kualitatif tanpa koreksi sinyal dan tanpa pembahasan tiga dimensi. Kesalahan umum: memakai definisi jumlah jarak elips pada persoalan selisih jarak hiperbola. Keterkaitan: menyambung Bab 12 dan bersambung dengan aplikasi lintasan.
+
+</details>
+
+<details>
+<summary>D. Lintasan Proyektil dan Busur Parabolik</summary>
+
+**Brief:** Tujuan: pembaca dapat menghubungkan bentuk lintasan proyektil ideal dengan parabola dan memeriksa modelnya. Cakupan: penyusunan fungsi ketinggian terhadap jarak, pencocokan dengan bentuk baku parabola, penentuan titik tertinggi, dan pemeriksaan satuan serta rentangnya. Kedalaman: dituntut pemeriksaan bahwa bentuk fungsinya benar-benar parabola dengan arah bukaan ke bawah. Notasi: penulisan fungsi ketinggian dan penulisan titik puncaknya beserta satuan. Asumsi dan batas: model mengabaikan hambatan udara dan rotasi; catatan keterbatasan dituliskan tegas. Kesalahan umum: mengabaikan tanda negatif pada suku kuadrat sehingga puncaknya dicari di arah yang salah. Keterkaitan: menyambung aplikasi turunan Buku 5 dan bentuk baku parabola Bab 10.
+
+</details>
+
+<details>
+<summary>E. Studi Kasus dan Pemeriksaan Model</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu studi kasus konik terapan secara utuh dan memeriksa kewajaran hasilnya. Cakupan: pemilihan konik untuk suatu keperluan, penetapan data, perhitungan unsur, dan pemeriksaan melalui taksiran dimensi. Kedalaman: dituntut satu penyelesaian lengkap dari pemodelan sampai pemeriksaan beserta tafsirannya. Notasi: penulisan data model, penulisan perhitungan, dan penulisan kesimpulan terteknisnya. Asumsi dan batas: kasus dibatasi pada model dua dimensi yang terjangkau perhitungan tangan. Kesalahan umum: melaporkan ukuran yang tidak wajar tanpa memeriksa besaran pembandingnya. Keterkaitan: menutup bab aplikasi dan menyambung ke bab strategi.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Strategi & Jebakan Konik-Polar</strong></summary>
+
+**Fokus:** Menyusun strategi memilih representasi dan menghindari kekeliruan umum pada kurva polar serta konik.
+
+**Capaian:** Pembaca mampu memilih koordinat dan bentuk persamaan yang efisien, mengenali jebakan tanda serta rentang, dan memeriksa pekerjaannya.
+
+**Batas:** Dibatasi pada strategi pengerjaan soal; tidak memperkenalkan materi baru di luar bab 1 sampai Bab 18.
+
+<details>
+<summary>A. Strategi Memilih Koordinat: Kartesius atau Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih sistem koordinat yang paling menyederhanakan suatu soal. Cakupan: ciri soal yang bersahabat dengan polar berupa simetri putar dan jarak ke satu titik, ciri soal yang bersahabat dengan kartesius berupa penyebutan sumbu dan daerah persegi, serta contoh pemilihannya. Kedalaman: dituntut penulisan alasan pemilihan pada setiap contoh latihan. Notasi: penulisan bentuk soal dan penulisan sistem yang dipilih beserta alasannya. Asumsi dan batas: pilihan tetap dapat ditinggalkan bila syarat rumusnya tidak terpenuhi. Kesalahan umum: memakai polar untuk soal garis lurus yang justru rumit dalam koordinat kutubnya. Keterkaitan: membuka rangkaian strategi dan menyambung Bab 4 sampai Bab 8.
+
+</details>
+
+<details>
+<summary>B. Strategi Mengubah Bentuk Persamaan</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih arah perubahan bentuk persamaan yang menguntungkan. Cakupan: pilihan antara konversi ke kartesius, ke polar, atau langsung ke bentuk baku beserta contoh perlunya, serta langkah pemeriksaannya. Kedalaman: dituntut penulisan keputusan bentuk tujuan sebelum memulai perhitungan. Notasi: penulisan bentuk asal, bentuk tujuan, dan penulisan alasan pemilihannya. Asumsi dan batas: perubahan bentuk dipilih berdasarkan tujuan soal, bukan sekadar kebiasaan. Kesalahan umum: mengubah ke bentuk kartesius untuk soal luas polar sehingga integralnya menjadi rumit. Keterkaitan: menyambung Bab 13 dan Bab 14.
+
+</details>
+
+<details>
+<summary>C. Jebakan Tanda, Kuadran, dan Rentang Polar</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan tanda dan rentang yang sering muncul pada koordinat polar. Cakupan: contoh titik yang salah tempat akibat koreksi kuadran yang hilang, contoh jari-jari negatif yang diabaikan, dan contoh batas sudut yang terlalu lebar. Kedalaman: dituntut penulisan langkah pencegahan pada setiap latihan pencegahan. Notasi: penulisan sudut dengan koreksi kuadrannya dan penulisan rentang yang tepat. Asumsi dan batas: jebakan ini paling sering muncul pada soal perpotongan dan luas daerah. Kesalahan umum: melaporkan sudut hasil kalkulator tanpa menyesuaikan letak titiknya. Keterkaitan: menghimpun pengalaman Bab 4 sampai Bab 8 dan Bab 19 ini.
+
+</details>
+
+<details>
+<summary>D. Jebakan Aljabar: Pengkuadratan dan Titik yang Hilang</summary>
+
+**Brief:** Tujuan: pembaca dapat menghindari kekeliruan aljabar yang memunculkan atau menghilangkan titik pada kurva. Cakupan: contoh titik palsu akibat penguadratan, contoh titik yang hilang karena membagi dengan nol, dan contoh rentang parameter yang terlalu sempit. Kedalaman: dituntut pemeriksaan akhir setiap hasil melalui minimal dua titik uji. Notasi: penulisan langkah rawan dan penulisan titik uji pemeriksanya. Asumsi dan batas: pemeriksaan titik uji menjadi kebiasaan wajib pada seluruh pengerjaan. Kesalahan umum: membagi kedua ruas dengan peubah yang dapat bernilai nol pada kurva tertentu. Keterkaitan: menyambung Bab 2 subbab C dan Bab 9 subbab C.
+
+</details>
+
+<details>
+<summary>E. Daftar Periksa dan Latihan Campuran</summary>
+
+**Brief:** Tujuan: pembaca dapat menutup pengerjaan dengan daftar periksa yang utuh dan mengujinya lewat latihan campuran. Cakupan: daftar periksa langkah demi langkah, kumpulan soal yang mencampur kurva, polar, dan konik, serta pembahasan strategi pemilihan caranya. Kedalaman: dituntut penyelesaian satu set latihan campuran dengan langkah strategi tertulis. Notasi: penulisan urutan periksa dan penulisan hasil tiap soal beserta tafsirannya. Asumsi dan batas: latihan diarahkan pada pemilihan cara, bukan pada teknik hitung baru. Kesalahan umum: mengerjakan soal campuran tanpa memeriksa jenis kurvanya terlebih dahulu. Keterkaitan: menutup bab dan menyambung ke sintesis akhir buku.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Sintesis & Proyeksi</strong></summary>
+
+**Fokus:** Merangkum seluruh buku ke dalam satu kerangka dan memetakan kelanjutan pembaca.
+
+**Capaian:** Pembaca mampu merangkum keterkaitan kurva, koordinat, dan konik, mengukur kemandiriannya, dan memilih langkah berikutnya.
+
+**Batas:** Berfungsi sebagai sintesis penutup; tidak memperkenalkan teknik hitung baru, latihannya bersifat merangkum dan memproyeksikan.
+
+<details>
+<summary>A. Peta Akhir: Kurva, Koordinat, dan Konik</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar peta hubungan seluruh topik buku tanpa membuka catatan. Cakupan: kerangka kurva berparameter, koordinat polar beserta keluasan keluarga kurvanya, dan keluarga konik dengan klasifikasi umumnya. Kedalaman: dituntut penyusunan peta yang menunjukkan hubungan antar bagian, bukan daftar bab. Notasi: penulisan nama keluarga kurva dan penulisan bentuk persamaannya secara ringkas. Asumsi dan batas: peta bersifat rangkuman tingkat buku; rincian tiap topik tetap di babnya. Kesalahan umum: menyusun peta sebagai daftar judul tanpa garis hubungan di antaranya. Keterkaitan: menyatukan Bab 1 sampai Bab 19.
+
+</details>
+
+<details>
+<summary>B. Keterampilan Inti dan Uji Kemandirian</summary>
+
+**Brief:** Tujuan: pembaca dapat mengukur kemandiriannya melalui daftar keterampilan inti buku ini. Cakupan: daftar keterampilan berupa menggambar kurva polar, menghitung luasnya, menentukan konik dari unsur, dan menjalankan klasifikasi umum, beserta cara mengujinya. Kedalaman: dituntut penilaian diri jujur beserta rencana perbaikan pada butir yang lemah. Notasi: penulisan nama keterampilan dan penulisan bukti penguasaannya. Asumsi dan batas: uji dilakukan melalui soal mandiri tanpa melihat pembahasan terlebih dahulu. Kesalahan umum: menyatakan sudah menguasai padahal belum pernah menyelesaikan latihan serupa secara mandiri. Keterkaitan: menyambung kriteria kemandirian Bab 1 subbab D.
+
+</details>
+
+<details>
+<summary>C. Menuju Buku Lanjut: Geometri Ruang dan Kalkulus Vektor</summary>
+
+**Brief:** Tujuan: pembaca dapat menyebutkan arah kelanjutan studi setelah buku ini. Cakupan: topik lanjutan berupa geometri analitik ruang, permukaan kuadrik, kalkulus vektor, dan mekanika orbit yang lebih mendalam, beserta bekal yang sudah dimiliki pembaca untuk masing-masingnya. Kedalaman: dituntut penulisan alasan tiap topik lanjutan membutuhkan bekal dari bab tertentu buku ini. Notasi: penulisan nama topik lanjutan dan penulisan bekal prasyaratnya. Asumsi dan batas: bab ini tidak mengajarkan topik lanjutan tersebut, hanya memetakannya. Kesalahan umum: menganggap bekal buku ini telah cukup untuk seluruh pembahasan lanjut. Keterkaitan: menyambung Bab 17 dan Buku 13 yang telah menyediakan kurva ruang.
+
+</details>
+
+<details>
+<summary>D. Proyeksi Terapan dan Riset Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun satu proyek kecil yang memakai kurva polar atau konik. Cakupan: contoh proyek berupa kajian lintasan sederhana, rancangan reflektor, atau kumpulan kurva polar berpola, beserta langkah dan keluarannya. Kedalaman: dituntut pemilihan satu proyek beserta rencana bab yang akan dipakai sebagai alatnya. Notasi: penulisan judul proyek, penulisan data, dan penulisan keluaran yang diharapkan. Asumsi dan batas: proyek bertaraf pengantar tanpa perangkat lunak khusus atau data laboratorium. Kesalahan umum: memilih proyek yang menuntut fisika lanjut tanpa menyesuaikan cakupannya. Keterkaitan: menyambung aplikasi Bab 17 dan Bab 18.
+
+</details>
+
+<details>
+<summary>E. Penutup dan Langkah Setelah Buku Ini</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan langkah belajar berikutnya dengan beralasan. Cakupan: pengulangan bagian yang lemah, latihan berjenjang, dan pilihan antara memperdalam geometri analitik atau melanjutkan penerapan orbit serta reflektor. Kedalaman: dituntut penulisan rencana pribadi yang dapat ditindaklanjuti beserta tolok ukurnya. Notasi: penulisan daftar langkah dan penulisan tolok ukur keberhasilannya. Asumsi dan batas: bagian ini menutup rangkaian kurva dan konik seri ini dan membuka kajian lanjutan yang lebih khusus. Kesalahan umum: berhenti pada pembacaan tanpa mengerjakan ulang latihan penting. Keterkaitan: menutup buku dan merekam proyeksi bagi pilihan studi lanjutan pembaca.
 
 </details>
 
