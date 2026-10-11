@@ -2369,3 +2369,1432 @@
 </details>
 
 </details>
+<details>
+<summary><strong>Buku 4: Analisis Rangkaian AC Tunak Sinusoidal</strong></summary>
+
+**Fokus:** Metode analisis sistematis jaringan linier pada keadaan tunak sinusoidal: hukum Kirchhoff fasorial, analisis node, analisis mesh, superposisi satu dan banyak frekuensi, ekivalen Thevenin dan Norton, transfer daya maksimum ke beban kompleks, sumber bergantung, serta verifikasi hasil.
+
+**Posisi dalam seri:** Buku keempat dari dua belas dan jantung analisis rangkaian seri ini; menggeneralisasi alat satu pintu Buku 3 menjadi metode jaringan sebarang, dan menjadi prasyarat langsung daya Buku 5, resonansi Buku 7, transformator Buku 9, dan sistem tiga fasa Buku 10.
+
+**Prasyarat:** Buku 3 seluruhnya, khususnya impedansi dan admitansi Bab 1 sampai Bab 6, reduksi campuran Bab 9, dan pembagi Bab 10 sampai Bab 11; aljabar kompleks Buku 2 Bab 5 sampai Bab 7 dan transformasi fasor Buku 2 Bab 13; konvensi tanda dan referensi Buku 1 Bab 12.
+
+**Jalur inti dan pengayaan:** Seluruh Bab 1 sampai Bab 14 adalah jalur inti yang wajib berurutan karena tiap metode menjadi alat verifikasi metode lain; Bab 15 studi kasus berangka sebagai latihan terpadu. Bukti umum teorema jaringan bersifat pengayaan dan berada di berkas Analisis Rangkaian Listrik.
+
+**Capaian pembelajaran:** Pembaca mampu menyusun dan menyelesaikan sistem persamaan node dan mesh berkoefisien kompleks, menerapkan superposisi untuk sumber sefrekuensi dan berbeda frekuensi, menurunkan ekivalen Thevenin dan Norton termasuk rangkaian bersumber bergantung, menghitung syarat dan daya transfer maksimum ke beban kompleks, memilih metode analisis secara beralasan, serta memverifikasi hasil secara sistematis.
+
+**Batas cakupan:** Bukti umum teorema jaringan yaitu superposisi, Thevenin, Norton, dan transfer daya maksimum milik berkas Analisis Rangkaian Listrik sehingga buku ini hanya menyatakan hasil lalu menerapkannya pada fasor; daya P, Q, S rinci milik Buku 5; aspek efisiensi penyaluran pada transfer daya maksimum milik Buku 6; rangkaian op-amp milik berkas Elektronika Analog; respons transien milik berkas rangkaian orde satu dan orde dua.
+
+<details>
+<summary><strong>Bab 1: Hukum Kirchhoff dalam Bentuk Fasor</strong></summary>
+
+**Fokus bab:** Menetapkan hukum Kirchhoff arus dan tegangan dalam bentuk fasor sebagai fondasi seluruh metode analisis buku ini.
+
+**Capaian bab:** Pembaca mampu menulis persamaan KCL dan KVL fasorial pada node dan loop mana pun dengan disiplin arah referensi yang konsisten.
+
+**Batas bab:** Pernyataan dan penerapan hukum; penurunan formal dari kekekalan muatan dan energi tidak diulang dan milik berkas Analisis Rangkaian Listrik.
+
+<details>
+<summary>A. Hukum Kirchhoff Arus untuk Jumlah Fasor Arus pada Satu Node</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis hukum Kirchhoff arus dalam bentuk fasor pada sembarang node. Cakupan: pernyataan KCL fasorial yaitu jumlah fasor arus masuk node sama dengan jumlah fasor arus keluar, bentuk setara jumlah aljabar fasor sama dengan nol dengan tanda masuk positif, contoh node tiga cabang dengan I₁ = 4 ∠ 0° A, I₂ = 3 ∠ −90° A masuk dan I₃ keluar yang dihitung 5 ∠ −36,87° A, penegasan bahwa penjumlahan wajib fasorial bukan aritmetik besar, dan latihan dua node berbeda. Kedalaman: satu contoh penuh dengan penjumlahan kartesius eksplisit diikuti dua latihan. Notasi: arus dalam ampere efektif bersudut derajat; node ditandai bulat pada gambar; tanda masuk dan keluar dinyatakan di awal persamaan. Asumsi dan batas: berlaku pada keadaan tunak sinusoidal satu frekuensi; node dengan cabang bersumber arus dibahas langsung tanpa perlakuan khusus. Kesalahan umum: menjumlahkan besar arus 4 + 3 = 7 ampere dan melapor I₃ = 7 ampere padahal hasil fasorialnya 5 ampere. Keterkaitan: menyambung verifikasi KCL Bab 11 subbab D Buku 3 dan menjadi persamaan dasar analisis node Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary>B. Hukum Kirchhoff Tegangan untuk Jumlah Fasor Tegangan pada Satu Loop</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis hukum Kirchhoff tegangan dalam bentuk fasor pada sembarang loop. Cakupan: pernyataan KVL fasorial yaitu jumlah fasor tegangan mengelilingi loop tertutup sama dengan nol, disiplin tanda kenaikan dan penurunan tegangan saat mengelilingi loop, contoh loop seri sumber 220 ∠ 0° V dengan dua impedansi yang tegangan fasorialnya berjumlah kembali ke sumber, perbandingan dengan verifikasi Bab 7 subbab C Buku 3 yang memakai prosedur sama, dan latihan dua loop berbeda arah keliling. Kedalaman: satu contoh penuh dengan penjumlahan kartesius eksplisit diikuti dua latihan termasuk satu dengan arah keliling berlawanan. Notasi: tegangan dalam volt efektif bersudut derajat; arah keliling loop dinyatakan eksplisit sebelum menulis persamaan; tanda positif untuk penurunan searah keliling. Asumsi dan batas: berlaku untuk loop pada satu frekuensi; loop yang memuat sumber berbeda frekuensi tidak dapat ditulis dalam satu persamaan fasor dan menjadi topik Bab 9. Kesalahan umum: mencampur tanda konvensi pasif dan arah keliling sehingga satu suku bertanda ganda. Keterkaitan: menyambung Bab 7 subbab A Buku 3 dan menjadi persamaan dasar analisis mesh Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary>C. Alasan Kedua Hukum Tetap Berlaku untuk Amplitudo Kompleks</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan secara ringkas mengapa KCL dan KVL bentuk waktu tetap sah setelah ditransformasikan ke fasor. Cakupan: gagasan bahwa transformasi fasor bersifat linier sehingga penjumlahan gelombang sefrekuensi berkorespondensi satu-satu dengan penjumlahan fasornya, akibatnya persamaan jumlah arus sama dengan nol di domain waktu setara dengan persamaan jumlah fasor sama dengan nol, pernyataan bahwa pembuktian formal kekorespondensian ini milik Buku 2 Bab 13 dan berkas Analisis Rangkaian Listrik, contoh numerik kecil memeriksa kesetaraan pada satu node tiga cabang, dan penegasan syarat satu frekuensi sebagai batas kesahihan. Kedalaman: penjelasan konsep dua paragraf dengan satu pemeriksaan numerik kesetaraan domain waktu dan fasor. Notasi: i(t) untuk domain waktu dan I untuk fasor efektif; frekuensi tunggal ω dinyatakan sebagai syarat; Re{} disebut sekali sebagai jembatan kesetaraan. Asumsi dan batas: penjelasan berhenti pada tingkat linieritas transformasi; penurunan lengkap dari kekekalan muatan tidak diulang di sini. Kesalahan umum: mengira fasor adalah besaran fisis yang mengalir di kabel sehingga menjumlahkan fasor berbeda frekuensi. Keterkaitan: menyambung sifat linier transformasi Buku 2 Bab 13 subbab A; syarat satu frekuensi inilah yang melahirkan pemisahan analisis Bab 8 dan Bab 9 buku ini.
+
+</details>
+
+<details>
+<summary>D. Disiplin Arah Referensi dan Tanda dalam Persamaan Fasor (menyambung Buku 1 Bab 12)</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan disiplin arah referensi secara konsisten sebelum menulis persamaan fasor apa pun. Cakupan: pengulangan terapan konvensi tanda pasif Buku 1 Bab 12 yaitu arus masuk terminal positif tegangan cabang, prosedur menetapkan dan menggambar arah referensi arus tiap cabang sebelum berhitung, aturan bahwa hasil negatif atau sudut terbalik bukan kesalahan melainkan informasi arah sebenarnya, contoh satu cabang yang arus hitungannya bersudut di luar rentang dugaan lalu ditafsirkan, dan latihan memberi arah referensi pada gambar jaringan lima cabang. Kedalaman: satu latihan penandaan gambar lengkap dan satu contoh tafsiran hasil bertanda mengejutkan. Notasi: arah referensi digambar sebagai panah berlabel I₁, I₂, dan seterusnya; sudut derajat; konvensi pasif dinyatakan per cabang. Asumsi dan batas: sekali arah referensi ditetapkan, seluruh persamaan wajib konsisten padanya sampai selesai; mengganti arah di tengah jalan adalah sumber galat tanda terbesar. Kesalahan umum: menulis persamaan KCL dari ingatan gambar tanpa arah referensi tercatat sehingga tanda suku bercampur. Keterkaitan: menerapkan Buku 1 Bab 12 subbab B dan C; disiplin ini menjadi syarat langkah persiapan Bab 2 subbab D dan penelusuran galat Bab 14 subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Penerapan Kedua Hukum pada Rangkaian Satu Loop</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu rangkaian satu loop lengkap memakai kedua hukum Kirchhoff fasorial sebagai miniatur seluruh buku. Cakupan: kasus loop sumber 220 ∠ 0° V seri R = 30 ohm, L dengan X_L = 50 ohm, dan C dengan X_C = −10 ohm; perhitungan Z total 30 + j40 ohm; arus loop 4,4 ∠ −53,13° A; tegangan tiap elemen melalui V = Z I; verifikasi KVL dengan menjumlahkan ketiga tegangan fasorial kembali ke sumber; penentuan sifat induktif dari sudut arus; dan tafsiran bahwa tegangan induktor melebihi tegangan sumber tanpa melanggar KVL. Kedalaman: satu kasus penuh enam langkah dengan satuan tiap angka dan verifikasi eksplisit. Notasi: nilai efektif volt dan ampere; reaktansi ohm bertanda sesuai konvensi Buku 1 Bab 12; sudut derajat; langkah bernomor. Asumsi dan batas: komponen ideal satu frekuensi 50 Hz; kasus ini diselesaikan ulang dengan metode formal Bab 3 dan Bab 5 sebagai pembanding. Kesalahan umum: memverifikasi KVL dengan menjumlahkan besar tegangan aritmetik lalu menyimpulkan ada galat. Keterkaitan: merangkum Bab 1 dan menyambung contoh Bab 7 subbab E Buku 3; loop yang sama diperumit menjadi jaringan dua loop pada Bab 2 subbab E dan studi kasus Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Langkah Persiapan Analisis Rangkaian Fasor</strong></summary>
+
+**Fokus bab:** Menetapkan lima langkah persiapan wajib yang mendahului pemilihan metode dan perhitungan.
+
+**Capaian bab:** Pembaca mampu memverifikasi syarat tunak, mentransformasi rangkaian ke domain fasor, memilih referensi, dan menyusun rencana penyelesaian tertulis.
+
+**Batas bab:** Persiapan dan perencanaan; eksekusi metode milik Bab 3 sampai Bab 13.
+
+<details>
+<summary>A. Memastikan Syarat Tunak Sinusoidal Berfrekuensi Tunggal Terpenuhi</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan pemeriksaan syarat berlakunya analisis fasor sebelum metode apa pun dipilih. Cakupan: daftar periksa empat syarat yaitu seluruh sumber sinusoidal, seluruh frekuensi sumber sama untuk satu persamaan fasor, rangkaian linier, dan yang diamati keadaan tunak bukan transien, keputusan cabang bila syarat frekuensi tunggal gagal yaitu jalur superposisi banyak frekuensi Bab 9, keputusan cabang bila yang diminta transien yaitu keluar dari cakupan seri ke berkas transien, contoh menilai tiga deskripsi masalah apakah layak fasor atau tidak, dan latihan menilai empat soal. Kedalaman: empat latihan penilaian kelayakan dengan alasan per butir. Notasi: istilah tunak sinusoidal dipakai konsisten dengan Buku 2 Bab 15; frekuensi dinyatakan hertz; tidak ada simbol baru. Asumsi dan batas: daftar periksa ini versi terapan dari daftar Buku 2 Bab 15 subbab E yang diperluas dengan cabang keputusan metode. Kesalahan umum: langsung menulis persamaan fasor untuk soal yang memuat dua frekuensi berbeda. Keterkaitan: menyambung daftar periksa Buku 2 Bab 15; cabang keputusannya mengarah ke Bab 8, Bab 9, atau keluar seri sesuai hasil periksa.
+
+</details>
+
+<details>
+<summary>B. Mentransformasi Seluruh Sumber dan Elemen ke Domain Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar ulang rangkaian sepenuhnya dalam domain fasor sebagai langkah wajib sebelum analisis. Cakupan: prosedur transformasi tiap sumber waktu menjadi fasor efektif bersudut, transformasi tiap elemen menjadi impedansi atau admitansi pada frekuensi kerja, penggambaran ulang rangkaian dengan label Z dan fasor sumber menggantikan simbol elemen waktu, contoh transformasi jaringan dua loop dari deskripsi waktu ke gambar fasor lengkap, dan latihan mentransformasi satu jaringan tiga cabang. Kedalaman: satu contoh transformasi penuh diikuti satu latihan mandiri dengan kunci gambar. Notasi: sumber ditulis 220 ∠ 0° V bentuk efektif; elemen ditulis Z₁ = 30 + j40 ohm dan seterusnya; frekuensi kerja dicatat di kepala gambar. Asumsi dan batas: gambar fasor hanya sah pada satu frekuensi; untuk Bab 9 digambar terpisah per frekuensi dengan nilai Z berbeda tiap gambar. Kesalahan umum: menganalisis langsung dari gambar waktu sehingga nilai L dan C masuk perhitungan tanpa dikonversi ke reaktansi. Keterkaitan: memakai transformasi Buku 2 Bab 13 dan impedansi Buku 3 Bab 2 sampai Bab 4; gambar fasor ini menjadi bahan wajib metode Bab 3 sampai Bab 13.
+
+</details>
+
+<details>
+<summary>C. Memilih Tegangan atau Arus Referensi Berfasa Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan referensi fasa nol secara sadar dan menjelaskan mengapa pilihan itu tidak mengubah hasil fisis. Cakupan: aturan memilih sumber utama atau tegangan node kunci sebagai referensi bersudut nol, penjelasan bahwa seluruh sudut lain bersifat relatif terhadap referensi sehingga pergeseran referensi menggeser semua sudut seragam tanpa mengubah selisih fasa mana pun, contoh satu jaringan dihitung dengan dua referensi berbeda lalu selisih fasa cabangnya dibandingkan dan terbukti sama, kebiasaan mencatat pilihan referensi di kepala lembar kerja, dan latihan memilih referensi untuk tiga jaringan. Kedalaman: satu contoh perbandingan dua referensi dengan pemeriksaan invariansi selisih fasa. Notasi: referensi dinyatakan sebagai sudut 0 derajat eksplisit; selisih fasa dalam derajat sebagai besaran invarian; simbol φ dipakai untuk selisih fasa tegangan-arus satu cabang. Asumsi dan batas: invariansi berlaku untuk selisih fasa dan besar; sudut mutlak tiap fasor bergantung referensi dan tidak bermakna fisis sendiri. Kesalahan umum: memberi sudut sembarang pada dua sumber sekaligus tanpa satu pun referensi nol sehingga persamaan penuh sudut tak perlu. Keterkaitan: menyambung konvensi fasor efektif Buku 2 Bab 10 subbab C; pilihan referensi menjadi langkah ketiga alur kerja Bab 13 subbab D Buku 3 dan dipakai konsisten seluruh bab buku ini.
+
+</details>
+
+<details>
+<summary>D. Merencanakan Metode Penyelesaian sebelum Mulai Menghitung</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun rencana tertulis pemilihan metode sehingga perhitungan berjalan terarah dan teraudit. Cakupan: senarai keputusan berurutan yaitu hitung jumlah node esensial dan mesh, bandingkan jumlah persamaan yang dihasilkan tiap metode sesuai pratinjau Bab 7, periksa adanya sumber bergantung yang memengaruhi pilihan Bab 13, periksa apakah yang diminta hanya satu besaran sehingga ekivalen Thevenin Bab 10 mungkin lebih cepat, catatan rencana dalam tiga baris di kepala lembar kerja, dan latihan menyusun rencana untuk dua jaringan berbeda. Kedalaman: dua latihan penyusunan rencana lengkap tanpa eksekusi hitungan. Notasi: jumlah node esensial dan mesh dihitung dari gambar fasor subbab B; nama metode disebut eksplisit dalam rencana; tidak ada simbol baru. Asumsi dan batas: rencana boleh direvisi di tengah jalan bila ditemukan kesulitan, tetapi revisi wajib dicatat agar jejak audit terjaga. Kesalahan umum: mulai menghitung tanpa rencana lalu berganti metode di tengah sehingga dua sistem persamaan tercampur. Keterkaitan: memakai kriteria Bab 7 sebagai isi keputusan; rencana tertulis menjadi langkah keempat alur Bab 13 subbab D Buku 3 dan kerangka kerja studi kasus Bab 15.
+
+</details>
+
+<details>
+<summary>E. Contoh Menyusun Rencana Penyelesaian untuk Jaringan Dua Loop</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan perencanaan lengkap satu jaringan dua loop dari deskripsi sampai rencana metode terpilih. Cakupan: kasus jaringan dua loop dengan sumber tegangan 220 ∠ 0° V di loop kiri, sumber 100 ∠ 90° V di loop kanan, cabang tengah Z = 20 + j20 ohm, dan impedansi sisi 30 + j40 ohm serta −j25 ohm; pemeriksaan syarat tunak satu frekuensi; transformasi ke gambar fasor; pemilihan referensi; hitung node esensial dua dan mesh dua sehingga kedua metode setara jumlahnya; keputusan memilih mesh karena kedua sumber adalah sumber tegangan; dan penulisan rencana tiga baris. Kedalaman: satu contoh perencanaan penuh lima langkah berhenti tepat sebelum eksekusi. Notasi: node esensial dan mesh dinyatakan jumlahnya; impedansi dalam ohm kartesius; sumber dalam volt efektif bersudut; rencana ditulis sebagai kalimat tiga baris. Asumsi dan batas: contoh berhenti di rencana; eksekusi jaringan ini dikerjakan pada Bab 6 subbab E dan Bab 15 sebagai pembanding dua metode. Kesalahan umum: menganggap metode node selalu lebih cepat padahal sumber tegangan tanpa resistansi seri membuatnya perlu perlakuan khusus. Keterkaitan: merangkum Bab 2 subbab A sampai D; jaringan yang sama dieksekusi dengan mesh pada Bab 6 subbab E dan dengan node pada Bab 15 subbab C sebagai verifikasi silang.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Analisis Node Fasor: Menyusun Persamaan</strong></summary>
+
+**Fokus bab:** Menetapkan prosedur penyusunan persamaan tegangan node berkoefisien kompleks dari hukum Kirchhoff arus.
+
+**Capaian bab:** Pembaca mampu menentukan node esensial dan referensi, menulis KCL fasorial per node, dan menyusun sistem persamaan tegangan node.
+
+**Batas bab:** Penyusunan persamaan; penyelesaian sistem kompleks milik Bab 4; perlakuan sumber bergantung milik Bab 13.
+
+<details>
+<summary>A. Menentukan Node Esensial dan Node Referensi pada Rangkaian AC</summary>
+
+**Brief:** Tujuan: pembaca dapat mengidentifikasi node esensial dan memilih node referensi yang menguntungkan pada gambar fasor. Cakupan: definisi node esensial sebagai titik pertemuan tiga cabang atau lebih, aturan jumlah persamaan yaitu node esensial dikurangi satu referensi, kriteria memilih referensi yaitu node dengan cabang terbanyak atau node yang terhubung ke sumber tegangan agar tegangan node lain langsung diketahui sebagian, contoh menentukan node esensial dan referensi pada jaringan dua loop Bab 2 subbab E, dan latihan menghitung jumlah persamaan tiga jaringan berbeda. Kedalaman: tiga latihan penghitungan jumlah persamaan dengan pemilihan referensi beralasan. Notasi: node referensi ditandai simbol bumi pada gambar; tegangan node ditulis V₁, V₂ relatif terhadap referensi dalam volt efektif; jumlah persamaan dinyatakan N − 1 untuk N node esensial. Asumsi dan batas: node yang hanya memisahkan dua elemen seri bukanlah node esensial dan boleh dilebur; peleburan ini mengurangi jumlah persamaan dan wajib digambar ulang. Kesalahan umum: menghitung semua titik sambungan sebagai node esensial sehingga sistem persamaan membengkak tanpa perlu. Keterkaitan: memakai gambar fasor Bab 2 subbab B; jumlah persamaan ini menjadi pertimbangan utama pemilihan metode Bab 7 subbab A.
+
+</details>
+
+<details>
+<summary>B. Menulis Hukum Kirchhoff Arus di Setiap Node dalam Bentuk Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis satu persamaan KCL fasorial yang benar untuk tiap node esensial. Cakupan: prosedur per node yaitu daftar arus cabang keluar node sebagai kebiasaan tanda seragam, penulisan tiap arus cabang melalui tegangan node dan impedansi cabang, penyusunan persamaan jumlah arus keluar sama dengan nol atau sama dengan sumber arus masuk, contoh menulis KCL pada dua node jaringan Bab 2 subbab E, dan latihan menulis persamaan tiga node tanpa menyelesaikannya. Kedalaman: tiga latihan penulisan persamaan dengan kunci yang membandingkan bentuk suku demi suku. Notasi: arus keluar positif sebagai kebiasaan yang dinyatakan sekali dan dipakai seragam; V node dalam volt; Z cabang dalam ohm; I = (V_a − V_b)/Z ditulis sebagai pola baku. Asumsi dan batas: kebiasaan tanda bebas dipilih asal seragam; campuran kebiasaan masuk dan keluar dalam satu sistem adalah sumber galat tanda utama. Kesalahan umum: menulis (V_b − V_a)/Z untuk cabang yang sama yang di node lain ditulis (V_a − V_b)/Z sehingga tanda suku tak konsisten. Keterkaitan: memakai KCL Bab 1 subbab A dan pola arus cabang subbab C bab ini; persamaan yang tersusun menjadi sistem yang diselesaikan Bab 4.
+
+</details>
+
+<details>
+<summary>C. Menyatakan Arus Cabang sebagai Selisih Tegangan Node dibagi Impedansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menguasai pola aljabar tunggal yang menjadi bahan baku setiap suku persamaan node. Cakupan: penurunan pola I_ab = (V_a − V_b)/Z_ab dari hukum Ohm fasorial Buku 3 Bab 1 subbab B, bentuk admitansi yang setara I_ab = (V_a − V_b) Y_ab dan kapan lebih praktis, kasus cabang bersumber tegangan yang memerlukan node tambahan atau perlakuan sumber sebagai pasangan constraints, contoh menyatakan lima arus cabang jaringan tiga node dalam pola ini, dan latihan menulis pola untuk enam cabang berbeda jenis. Kedalaman: enam latihan penulisan pola cabang termasuk satu cabang bersumber tegangan yang ditandai khusus. Notasi: V_a dan V_b dalam volt efektif; Z dalam ohm dan Y dalam siemens; cabang bersumber tegangan ditandai sebagai kendala tambahan bukan suku admitansi. Asumsi dan batas: pola mengandaikan arah referensi arus dari a ke b tercatat pada gambar; tanpa catatan arah, tanda selisih rawan terbalik. Kesalahan umum: membagi selisih tegangan dengan admitansi atau mengalikan dengan impedansi karena tertukar pola. Keterkaitan: memakai hukum Ohm fasorial Buku 3 Bab 1 dan admitansi Buku 3 Bab 6; pola ini menjadi suku penyusun sistem Bab 3 subbab D dan juga bahan persamaan mesh melalui dualitas Bab 5.
+
+</details>
+
+<details>
+<summary>D. Menyusun Persamaan Menjadi Sistem Linier Tegangan Node Kompleks</summary>
+
+**Brief:** Tujuan: pembaca dapat merangkai persamaan per node menjadi satu sistem linier berkoefisien kompleks dalam bentuk matriks. Cakupan: pengelompokan suku per peubah sehingga sistem terbaca sebagai jumlah koefisien kali V node sama dengan ruas kanan sumber, pengenalan bentuk matriks G V = I dengan G matriks admitansi kompleks, sifat simetri matriks untuk rangkaian tanpa sumber bergantung sebagai alat periksa penyusunan, contoh menyusun sistem dua peubah jaringan Bab 2 subbab E lengkap dengan matriksnya, dan latihan menyusun sistem tiga node. Kedalaman: satu contoh penyusunan penuh dua peubah dan satu latihan tiga peubah dengan kunci matriks. Notasi: peubah V₁ dan V₂ dalam volt kompleks; koefisien dalam siemens; matriks ditulis dalam kurung siku baris demi baris; ruas kanan dalam ampere. Asumsi dan batas: penyusunan berhenti di sistem; teknik penyelesaiannya milik Bab 4; sumber bergantung membuat matriks tak simetris dan perlakuannya milik Bab 13. Kesalahan umum: memasukkan admitansi cabang bersama hanya ke satu persamaan padahal ia muncul di kedua persamaan node dengan tanda berlawanan. Keterkaitan: merangkum subbab A sampai C bab ini; sistem yang tersusun diselesaikan Bab 4 subbab A dan B serta diverifikasi simetrinya pada Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Penyusunan Persamaan Node untuk Rangkaian Tiga Node</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan penyusunan lengkap sistem node tiga peubah pada jaringan berangka nyata sampai bentuk siap selesaikan. Cakupan: kasus jaringan tiga node esensial selain referensi dengan cabang admitansi Y₁ = 0,02 S, Y₂ = −j0,04 S, Y₃ = 0,01 + j0,02 S dan sumber arus 2 ∠ 0° A serta 1 ∠ 90° A; penulisan KCL tiap node; penyusunan sistem 3 × 3 dalam bentuk matriks; pemeriksaan simetri koefisien silang; pencatatan rencana penyelesaian untuk Bab 4; dan latihan menyusun sistem jaringan tiga node berbeda data. Kedalaman: satu contoh penyusunan penuh berhenti di sistem matriks diikuti satu latihan mandiri. Notasi: admitansi dalam siemens kartesius; arus sumber dalam ampere efektif bersudut; matriks 3 × 3 dituliskan lengkap; peubah V₁ sampai V₃ dalam volt. Asumsi dan batas: contoh berhenti sebelum penyelesaian karena teknik eliminasi dan Cramer tiga peubah adalah isi Bab 4 subbab A dan B. Kesalahan umum: terburu-buru menyelesaikan dengan kalkulator sebelum sistem diperiksa simetri dan satuannya. Keterkaitan: menjadi bahan kerja Bab 4 subbab E yang menyelesaikan sistem ini tuntas; jaringan tiga node serupa muncul sebagai beban latihan verifikasi Bab 14 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Analisis Node Fasor: Menyelesaikan Sistem Persamaan Kompleks</strong></summary>
+
+**Fokus bab:** Menguasai teknik penyelesaian sistem linier berkoefisien kompleks dan penurunan besaran cabang dari tegangan node.
+
+**Capaian bab:** Pembaca mampu menyelesaikan sistem dua dan tiga peubah dengan eliminasi atau Cramer, menjaga konsistensi bentuk, dan menghitung arus cabang dari hasilnya.
+
+**Batas bab:** Teknik aljabar linier kompleks terapan; teori determinan umum milik berkas matematika; verifikasi daya rinci milik Buku 5.
+
+<details>
+<summary>A. Metode Eliminasi dan Substitusi untuk Persamaan Linier Kompleks</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem persamaan kompleks dengan eliminasi dan substitusi secara tertib. Cakupan: prosedur eliminasi yang identik dengan sistem riil hanya aritmetikanya kompleks, aturan operasi yaitu penjumlahan suku dalam kartesius dan perkalian pembagi dalam polar sesuai Buku 2 Bab 5 dan Bab 6, contoh menyelesaikan sistem dua peubah dari Bab 3 subbab D langkah demi langkah sampai V₁ dan V₂ diperoleh, kebiasaan menuliskan tiap operasi antara agar galat terlacak, dan latihan menyelesaikan sistem dua peubah berbeda. Kedalaman: satu contoh penuh bertahap dan satu latihan mandiri dengan kunci per langkah. Notasi: peubah dalam volt kompleks; koefisien dalam siemens; tiap langkah dinomori; hasil akhir disajikan kartesius dan polar. Asumsi dan batas: eliminasi paling praktis untuk dua peubah; untuk tiga peubah atau lebih Cramer atau alat bantu lebih tertib sebagaimana dibahas subbab B. Kesalahan umum: membagi persamaan dalam bentuk kartesius sehingga tiap suku terbagi rumit; pembagian wajib polar atau konjugat. Keterkaitan: memakai aritmetika Buku 2 Bab 5 sampai Bab 7; sistem yang diselesaikan berasal dari Bab 3 subbab D dan hasilnya diolah subbab D bab ini.
+
+</details>
+
+<details>
+<summary>B. Metode Determinan Cramer untuk Sistem Kompleks Dua dan Tiga Peubah</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan Cramer pada sistem berkoefisien kompleks dua dan tiga peubah. Cakupan: pernyataan aturan Cramer yaitu peubah sama dengan determinan matriks kolom terganti dibagi determinan matriks koefisien, perhitungan determinan 2 × 2 dan 3 × 3 dengan aritmetika kompleks termasuk kofaktor 3 × 3, contoh menyelesaikan sistem 2 × 2 jaringan Bab 3 subbab D melalui Cramer lalu dibandingkan hasilnya dengan eliminasi subbab A, contoh kerangka determinan 3 × 3 sistem Bab 3 subbab E, dan latihan satu sistem 2 × 2 dan satu kerangka 3 × 3. Kedalaman: satu contoh 2 × 2 penuh dengan verifikasi silang dan satu kerangka 3 × 3 yang dihitung determinan utamanya saja. Notasi: determinan ditulis det atau garis tegak; elemen matriks dalam siemens kompleks; hasil peubah dalam volt; perkalian silang determinan memakai aturan polar Buku 2 Bab 6. Asumsi dan batas: determinan nol berarti sistem singular dan menandakan kesalahan penyusunan atau referensi ganda; penanganannya dibahas sebagai periksa Bab 14 subbab E. Kesalahan umum: salah tanda kofaktor baris tengah pada determinan 3 × 3 sehingga seluruh hasil bergeser. Keterkaitan: memakai determinan Buku 2 Bab 8 bila tersedia atau dihitung langsung di sini; hasilnya dibandingkan eliminasi subbab A sebagai verifikasi metode dan menjadi pembanding pada contoh subbab E.
+
+</details>
+
+<details>
+<summary>C. Menjaga Konsistensi Bentuk Polar dan Kartesius selama Perhitungan</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan pilih bentuk secara disiplin selama penyelesaian sistem kompleks. Cakupan: kartu aturan yaitu penjumlahan dan pengurangan dalam kartesius, perkalian dan pembagian dalam polar, larangan menyimpan hasil hanya dalam satu bentuk ketika langkah berikutnya memerlukan bentuk lain, kebijakan ketelitian empat angka signifikan selama proses dan dua desimal pada laporan sesuai Buku 3 Bab 9 subbab C, contoh satu baris perhitungan yang memperlihatkan konversi bentuk di titik yang tepat, dan latihan memperbaiki tiga baris perhitungan yang bentuknya tertukar. Kedalaman: tiga latihan perbaikan dengan penjelasan letak ketidakefisienan atau galat tiap baris. Notasi: bentuk ganda ditulis berdampingan pada hasil antara kunci; sudut derajat; faktor konversi polar-kartesius memakai cos dan sin yang dihitung eksplisit. Asumsi dan batas: aturan ini mengikat seluruh perhitungan buku ini dan buku lanjut; penyimpangan diperbolehkan hanya untuk langkah trivial yang dicatat. Kesalahan umum: menjumlahkan dua fasor langsung dalam polar dengan menjumlahkan besar dan sudutnya. Keterkaitan: menerapkan Buku 2 Bab 4 dan kebijakan Buku 3 Bab 9 subbab C; disiplin ini menjadi salah satu butir penelusuran galat Bab 14 subbab D.
+
+</details>
+
+<details>
+<summary>D. Menghitung Arus Cabang dari Tegangan Node yang Diperoleh</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan seluruh besaran cabang dari solusi tegangan node sebagai langkah penutup analisis. Cakupan: prosedur menghitung arus tiap cabang melalui pola I_ab = (V_a − V_b)/Z_ab dari subbab hasil, perhitungan tegangan elemen individual bila satu cabang memuat beberapa elemen seri melalui pembagi tegangan Buku 3 Bab 10, contoh menurunkan tiga arus cabang dari solusi sistem Bab 3 subbab D, verifikasi KCL pada satu node memakai arus hasil sebagai periksa cepat, dan latihan menurunkan arus cabang dari satu solusi node tiga peubah. Kedalaman: satu contoh penurunan tiga arus dengan verifikasi node dan satu latihan mandiri. Notasi: V node hasil dalam volt polar untuk pembagian; arus cabang dalam ampere efektif bersudut; verifikasi KCL ditulis sebagai penjumlahan kartesius yang hasilnya nol. Asumsi dan batas: penurunan arus cabang mengandaikan solusi node sudah benar; bila verifikasi KCL gagal, penelusuran kembali ke penyusunan Bab 3 bukan ke langkah ini. Kesalahan umum: menghitung arus cabang dari besar tegangan node saja tanpa sudut sehingga informasi fasa hilang. Keterkaitan: memakai pola Bab 3 subbab C dan pembagi Buku 3 Bab 10; verifikasi KCL-nya menjadi praktik awal budaya periksa Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Lengkap Analisis Node dengan Angka Nyata dan Verifikasi Hasil</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan analisis node utuh dari gambar fasor sampai verifikasi akhir pada jaringan berangka nyata. Cakupan: kasus jaringan dua node esensial dengan sumber tegangan 220 ∠ 0° V yang ditransformasikan lebih dahulu ke bentuk sumber arus ekivalen agar node murni, admitansi cabang 0,02 S dan 0,01 − j0,02 S dan 0,025 S, penyusunan sistem dua peubah, penyelesaian dengan Cramer, penurunan tiga arus cabang, verifikasi KCL kedua node, verifikasi silang satu loop dengan KVL, dan simpulan besaran yang diminta. Kedalaman: satu kasus penuh delapan langkah dengan satuan tiap angka dan dua verifikasi eksplisit. Notasi: seluruh besaran efektif; admitansi siemens; arus ampere; volt node; sudut derajat; langkah bernomor sebagai jejak audit. Asumsi dan batas: transformasi sumber ke Norton dipakai sebagai kemudahan dan dasar transformasinya milik Bab 11 subbab C; tanpa transformasi pun node tetap dapat disusun dengan kendala sumber tegangan. Kesalahan umum: lupa mengembalikan efek transformasi ketika yang diminta arus melalui sumber tegangan aslinya. Keterkaitan: merangkum Bab 3 dan Bab 4; jaringan sejenis diselesaikan ulang dengan mesh pada Bab 6 subbab E sebagai pembanding metode dan menjadi pola studi kasus Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Analisis Mesh Fasor: Menyusun Persamaan</strong></summary>
+
+**Fokus bab:** Menetapkan prosedur penyusunan persamaan arus mesh berkoefisien kompleks dari hukum Kirchhoff tegangan.
+
+**Capaian bab:** Pembaca mampu mengidentifikasi mesh, menulis KVL fasorial per mesh termasuk cabang bersama, dan menyusun sistem arus mesh.
+
+**Batas bab:** Penyusunan persamaan mesh; penyelesaian sistem milik Bab 6; sumber bergantung milik Bab 13; mesh pada rangkaian tak planar tidak dibahas.
+
+<details>
+<summary>A. Definisi Mesh dan Arus Mesh beserta Konvensi Arahnya</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan mesh dari loop umum dan menetapkan arus mesh dengan konvensi arah seragam. Cakupan: definisi mesh sebagai loop yang tidak memuat loop lain di dalamnya pada rangkaian planar, gagasan arus mesh sebagai arus khayal yang mengalir mengelilingi satu mesh, konvensi arah seragam searah jarum jam yang ditetapkan sekali untuk seluruh analisis, hubungan arus cabang sebagai kombinasi aljabar arus mesh pada cabang bersama, contoh mengidentifikasi tiga mesh pada jaringan planar dan menandai arus Iₐ, I_b, I_c, dan latihan mengidentifikasi mesh dua jaringan. Kedalaman: dua latihan identifikasi mesh dengan penandaan arus dan arah. Notasi: arus mesh ditulis Iₐ, I_b, dan seterusnya dalam ampere efektif; arah searah jarum jam dinyatakan sebagai kesepakatan; cabang bersama ditandai. Asumsi dan batas: metode mesh hanya berlaku pada rangkaian planar yang dapat digambar tanpa cabang bersilangan; jaringan tak planar diarahkan ke metode node. Kesalahan umum: menganggap setiap loop adalah mesh sehingga jumlah persamaan berlebih dan sistem tak bebas. Keterkaitan: menjadi pasangan dual analisis node Bab 3; syarat planar dan pemilihan metode dibahas Bab 7 subbab C.
+
+</details>
+
+<details>
+<summary>B. Menulis Hukum Kirchhoff Tegangan per Mesh dalam Bentuk Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis persamaan KVL fasorial yang benar untuk tiap mesh dengan impedansi sendiri dan bersama. Cakupan: prosedur per mesh yaitu mengelilingi mesh searah konvensi dan menjumlahkan penurunan tegangan fasorial sama dengan kenaikan sumber, pola suku impedansi sendiri Z_sendiri I_mesh dan suku impedansi bersama dengan tanda negatif Z_bersama I_mesh_tetangga, contoh menulis dua persamaan mesh jaringan Bab 2 subbab E, latihan menulis persamaan tiga mesh tanpa menyelesaikan, dan pemeriksaan cepat koefisien silang yang wajib simetris untuk rangkaian tanpa sumber bergantung. Kedalaman: satu contoh dua persamaan penuh dan satu latihan tiga persamaan dengan kunci simetri. Notasi: Z sendiri dan bersama dalam ohm kartesius; sumber dalam volt efektif; persamaan disusun dengan peubah berurutan Iₐ lalu I_b; koefisien silang diperiksa sama. Asumsi dan batas: pola tanda negatif suku bersama lahir dari arah mesh seragam searah jarum jam; bila konvensi arah dicampur, pola wajib diturunkan ulang per cabang bersama. Kesalahan umum: melupakan suku impedansi bersama atau menulisnya bertanda positif. Keterkaitan: memakai KVL Bab 1 subbab B; sistem yang tersusun diselesaikan Bab 6 subbab A dan simetri koefisiennya menjadi alat periksa Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>C. Menangani Cabang yang Dipakai Bersama oleh Dua Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan arus dan tegangan cabang bersama dari dua arus mesh yang memakainya. Cakupan: aturan arus cabang bersama sebagai selisih dua arus mesh sesuai arah referensi yaitu I_cabang = Iₐ − I_b untuk arah referensi searah Iₐ, contoh menghitung arus cabang tengah jaringan dua loop dari solusi sementara, penurunan tegangan cabang bersama melalui Z bersama kali arus selisih sebagai bahan verifikasi KVL dua mesh sekaligus, kasus khusus cabang bersama yang memuat sumber tegangan sehingga muncul di ruas kanan kedua persamaan dengan tanda berlawanan, dan latihan menurunkan arus dua cabang bersama dari data arus mesh. Kedalaman: dua latihan penurunan arus cabang bersama termasuk satu kasus dengan sumber di cabang bersama. Notasi: arah referensi arus cabang dinyatakan eksplisit pada gambar sebelum rumus selisih ditulis; arus dalam ampere efektif; tegangan dalam volt. Asumsi dan batas: aturan selisih mengandaikan kedua arus mesh berarah seragam; tanda hasil negatif berarti arah sebenarnya berlawanan referensi dan itu informasi sah. Kesalahan umum: melaporkan arus cabang bersama sebagai salah satu arus mesh saja padahal ia selisih keduanya. Keterkaitan: memakai Bab 5 subbab A dan B; arus cabang hasil selisih ini menjadi bahan verifikasi KCL Bab 6 subbab C dan interpretasi studi kasus Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>D. Menyusun Persamaan Menjadi Sistem Linier Arus Mesh Kompleks</summary>
+
+**Brief:** Tujuan: pembaca dapat merangkai persamaan mesh menjadi sistem linier berkoefisien kompleks dalam bentuk matriks. Cakupan: pengelompokan suku menjadi matriks Z I = V dengan Z matriks impedansi kompleks, sifat simetri matriks Z untuk rangkaian tanpa sumber bergantung sebagai cermin sifat matriks admitansi Bab 3 subbab D, contoh menyusun sistem 2 × 2 jaringan Bab 2 subbab E lengkap dengan matriks impedansinya, dualitas penyusunan node dan mesh sebagai satu paragraf pemantapan, dan latihan menyusun sistem 3 × 3 dari data tiga mesh. Kedalaman: satu contoh 2 × 2 penuh dan satu latihan 3 × 3 dengan kunci matriks. Notasi: koefisien matriks dalam ohm kartesius; peubah Iₐ sampai I_c dalam ampere; ruas kanan volt efektif; diagonal utama adalah jumlah impedansi mesh sendiri. Asumsi dan batas: penyusunan berhenti di sistem; penyelesaian dan penurunan arus cabang milik Bab 6; sumber bergantung merusak simetri dan ditangani Bab 13 subbab C. Kesalahan umum: menulis diagonal utama hanya impedansi cabang luar dan melupakan impedansi bersama yang juga dilalui arus mesh itu. Keterkaitan: cermin Bab 3 subbab D; dualitas node-mesh ini menjadi bahan pertimbangan pemilihan metode Bab 7 dan sistemnya diselesaikan Bab 6 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Penyusunan Persamaan Mesh untuk Rangkaian Dua Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan penyusunan lengkap sistem mesh dua peubah pada jaringan Bab 2 subbab E sampai bentuk siap selesaikan. Cakupan: penandaan dua arus mesh searah jarum jam pada gambar fasor; identifikasi impedansi sendiri mesh kiri 60 + j40 ohm dan mesh kanan 20 − j5 ohm serta impedansi bersama 20 + j20 ohm; penulisan dua persamaan KVL; penyusunan matriks 2 × 2; pemeriksaan simetri koefisien silang −20 − j20 pada kedua posisi; penulisan ruas kanan dari kedua sumber dengan tanda sesuai arah keliling; dan pencatatan rencana penyelesaian Cramer untuk Bab 6. Kedalaman: satu contoh penyusunan penuh enam langkah berhenti tepat di sistem matriks. Notasi: impedansi ohm kartesius; sumber 220 ∠ 0° V dan 100 ∠ 90° V; koefisien silang negatif sesuai pola subbab B; peubah Iₐ dan I_b ampere. Asumsi dan batas: contoh memakai jaringan yang sama dengan rencana Bab 2 subbab E agar pembaca melihat kesinambungan persiapan dan penyusunan; penyelesaiannya sengaja tidak dicampur ke bab ini. Kesalahan umum: menulis ruas kanan mesh kanan sebagai 100 ∠ 90° tanpa memeriksa arah keliling terhadap polaritas sumber. Keterkaitan: mewujudkan rencana Bab 2 subbab E; sistem ini diselesaikan tuntas Bab 6 subbab A dan E lalu dibandingkan dengan solusi node Bab 15 subbab C.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Analisis Mesh Fasor: Penyelesaian dan Verifikasi</strong></summary>
+
+**Fokus bab:** Menyelesaikan sistem arus mesh berkoefisien kompleks, menurunkan arus cabang, dan memverifikasi hasil secara ganda.
+
+**Capaian bab:** Pembaca mampu menyelesaikan sistem mesh dua dan tiga peubah, menghitung arus cabang dari kombinasi arus mesh, dan melacak kesalahan aljabar kompleks.
+
+**Batas bab:** Penyelesaian dan verifikasi mesh; perbandingan pilihan metode milik Bab 7; sumber bergantung milik Bab 13.
+
+<details>
+<summary>A. Menyelesaikan Sistem Persamaan Linier Kompleks Arus Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan sistem arus mesh dengan teknik aljabar kompleks yang tepat. Cakupan: penyelesaian sistem 2 × 2 dari Bab 5 subbab E melalui Cramer dengan determinan utama dan dua determinan pengganti, perhitungan tiap determinan dalam kartesius dan pembagian hasil dalam polar, penyajian Iₐ dan I_b dalam kedua bentuk, pemeriksaan determinan utama tidak nol, dan latihan menyelesaikan sistem 2 × 2 berbeda data. Kedalaman: satu contoh penuh tiga determinan diikuti satu latihan mandiri dengan kunci. Notasi: determinan dalam satuan ohm kuadrat untuk 2 × 2; arus hasil dalam ampere efektif bersudut derajat; tiap operasi dinomori. Asumsi dan batas: untuk sistem 3 × 3 prosedur sama dengan kofaktor baris pertama sebagaimana kerangka Bab 4 subbab B; alat bantu hitung kompleks diperbolehkan asal langkah antara tetap dituliskan. Kesalahan umum: menghitung determinan dengan mengalikan besar dan menjumlahkan sudut tanpa memperluas suku silang kartesius. Keterkaitan: memakai Cramer Bab 4 subbab B dan sistem Bab 5 subbab E; hasilnya diolah subbab B dan C bab ini.
+
+</details>
+
+<details>
+<summary>B. Menghitung Arus Cabang dari Kombinasi Arus-Arus Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan arus setiap cabang dari solusi arus mesh sesuai aturan cabang sendiri dan cabang bersama. Cakupan: aturan cabang luar yang arusnya sama dengan arus meshnya dan cabang bersama yang arusnya selisih dua arus mesh sesuai arah referensi, contoh menurunkan tiga arus cabang jaringan dua mesh dari hasil subbab A termasuk cabang tengah sebagai selisih, penyajian tiap arus cabang dalam polar dengan sudutnya, penandaan arah arus sebenarnya pada gambar hasil, dan latihan menurunkan empat arus cabang dari solusi tiga mesh. Kedalaman: satu contoh tiga cabang penuh dan satu latihan empat cabang dengan kunci. Notasi: I_cabang = Iₐ untuk cabang luar dan I_cabang = Iₐ − I_b untuk cabang bersama; arus ampere efektif; sudut derajat; arah sebenarnya ditandai panah tebal pada gambar. Asumsi dan batas: aturan selisih mengandaikan konvensi arah mesh seragam searah jarum jam dari Bab 5 subbab A. Kesalahan umum: melaporkan arus cabang bersama sebagai jumlah alih-alih selisih karena lupa arah kedua mesh berlawanan di cabang itu. Keterkaitan: memakai Bab 5 subbab C; arus cabang ini menjadi bahan verifikasi subbab C dan interpretasi daya studi kasus Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>C. Memverifikasi Hasil dengan Hukum Kirchhoff Arus pada Satu Node</summary>
+
+**Brief:** Tujuan: pembaca dapat menjadikan satu node yang belum terpakai sebagai tempat verifikasi silang hasil mesh. Cakupan: gagasan bahwa analisis mesh memakai KVL sehingga KCL pada satu node menjadi periksa yang benar-benar independen, prosedur menjumlahkan fasor arus cabang yang bertemu di satu node secara kartesius dan menuntut hasil nol, contoh verifikasi pada simpul cabang tengah jaringan dua mesh memakai arus hasil subbab B, kriteria penerimaan selisih hanya sebesar pembulatan, dan latihan memverifikasi satu node jaringan tiga mesh. Kedalaman: satu verifikasi penuh berangka dan satu latihan mandiri dengan kunci. Notasi: arus masuk node positif dan keluar negatif dinyatakan sekali; penjumlahan kartesius komponen real dan imajiner ditulis terpisah; sisa dinyatakan dalam miliampere. Asumsi dan batas: satu node cukup sebagai periksa cepat; kegagalan verifikasi menunjuk galat di penyusunan Bab 5 atau penyelesaian subbab A bukan di penurunan arus cabang yang polanya mekanis. Kesalahan umum: memverifikasi dengan KVL pada mesh yang persis dipakai menyusun persamaan sehingga verifikasi tidak independen. Keterkaitan: memakai KCL Bab 1 subbab A; budaya verifikasi independen ini menjadi butir Bab 14 subbab C dan pola verifikasi node-mesh studi kasus Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>D. Kesalahan Hitung yang Tipikal pada Aljabar Kompleks dan Pelacakannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali lima kesalahan aljabar kompleks paling sering dan prosedur melacaknya. Cakupan: senarai lima galat tipikal yaitu tanda suku impedansi bersama terbalik, pembagian dilakukan dalam kartesius tanpa konjugat, sudut tertukar antara derajat dan radian pada alat hitung, konversi polar ke kartesius dengan cos dan sin tertukar, serta pembulatan dini di tengah proses, gejala hasil tiap galat misalnya arus berorde tidak wajar atau verifikasi node gagal besar, prosedur pelacakan mundur dari verifikasi gagal ke langkah bernomor, contoh menemukan satu galat yang sengaja disisipkan pada sistem dua mesh, dan latihan melacak galat pada tiga baris perhitungan. Kedalaman: tiga latihan pelacakan dengan penunjukan langkah penyebab dan perbaikannya. Notasi: langkah bernomor dari Bab 4 subbab A menjadi jejak yang dilacak; gejala dinyatakan sebagai selisih persen terhadap nilai wajar. Asumsi dan batas: daftar galat berlaku untuk perhitungan tangan dan alat hitung; galat alat bantu numerik seperti singularitas semu dibahas Bab 14 subbab E. Kesalahan umum: mengulang seluruh perhitungan dari awal alih-alih melacak mundur sehingga galat yang sama terulang. Keterkaitan: melengkapi Bab 4 subbab C; daftar galat ini menjadi isi Bab 14 subbab D dan keterampilan wajib sebelum studi kasus Bab 15.
+
+</details>
+
+<details>
+<summary>E. Contoh Lengkap Analisis Mesh dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan analisis mesh utuh dari gambar fasor sampai verifikasi pada jaringan yang sama dengan contoh node Bab 4 subbab E. Cakupan: kasus jaringan dua mesh dengan sumber 220 ∠ 0° V dan impedansi 30 + j40 ohm, 20 − j5 ohm, serta cabang bersama 25 ohm; penyusunan sistem dua persamaan; penyelesaian Cramer; penurunan arus cabang; verifikasi KCL satu node; perbandingan arus cabang tengah dengan hasil metode node Bab 4 subbab E yang selisihnya wajib nol dalam batas pembulatan; dan simpulan kesetaraan kedua metode. Kedalaman: satu kasus penuh tujuh langkah dengan satu perbandingan lintas metode sebagai puncak. Notasi: impedansi ohm kartesius; arus ampere efektif bersudut derajat; selisih lintas metode dilaporkan persen; langkah bernomor. Asumsi dan batas: angka dipilih agar kedua metode menghasilkan sistem dua peubah sehingga perbandingannya adil; jaringan tak sebanding ukurannya dibahas sebagai pertimbangan Bab 7. Kesalahan umum: membandingkan arus mesh dengan arus cabang metode node padahal yang setara adalah arus cabang sama dari kedua metode. Keterkaitan: merangkum Bab 5 dan Bab 6 serta menjadi pembanding langsung Bab 4 subbab E; perbandingan sistematis kedua metode menjadi isi Bab 7 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Memilih Metode Analisis Node atau Metode Mesh</strong></summary>
+
+**Fokus bab:** Menetapkan kriteria keputusan pemilihan metode analisis agar jumlah persamaan dan peluang galat minimum.
+
+**Capaian bab:** Pembaca mampu menghitung jumlah persamaan kedua metode untuk satu jaringan dan memilih metode dengan alasan tertulis.
+
+**Batas bab:** Kriteria pemilihan untuk rangkaian planar; jaringan tak planar selalu node; metode matriks komputer di luar cakupan seri.
+
+<details>
+<summary>A. Jumlah Persamaan yang Harus Diselesaikan sebagai Pertimbangan Utama</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan membandingkan jumlah persamaan yang dihasilkan kedua metode untuk satu jaringan. Cakupan: rumus jumlah persamaan node yaitu node esensial dikurangi satu dan rumus jumlah persamaan mesh yaitu jumlah mesh pada rangkaian planar, prosedur menghitung keduanya dari gambar fasor yang sama, contoh jaringan dengan dua node esensial dan tiga mesh sehingga node unggul jelas, contoh jaringan dengan empat mesh dan tiga node esensial sehingga node tetap unggul, aturan praktis bahwa setiap pengurangan satu persamaan mengurangi peluang galat secara nyata, dan latihan menghitung pasangan jumlah untuk tiga jaringan. Kedalaman: tiga latihan penghitungan pasangan jumlah persamaan dengan pilihan metode dan alasannya. Notasi: jumlah node esensial N dan jumlah mesh M dinyatakan dari gambar; persamaan node N − 1 dan persamaan mesh M; tidak ada simbol lain. Asumsi dan batas: perbandingan mengandaikan kedua metode sah yaitu rangkaian planar; bila tak planar, mesh gugur dan perbandingan tidak diperlukan. Kesalahan umum: menghitung node esensial termasuk node di antara dua elemen seri sehingga jumlah persamaan node tampak lebih besar. Keterkaitan: memakai Bab 3 subbab A dan Bab 5 subbab A; pertimbangan jumlah ini menjadi butir pertama strategi keputusan subbab D.
+
+</details>
+
+<details>
+<summary>B. Ciri Rangkaian yang Menguntungkan Metode Node</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali ciri rangkaian yang membuat metode node lebih cepat dan lebih tahan galat. Cakupan: senarai ciri menguntungkan node yaitu banyak cabang paralel, sumber arus dominan, jumlah node sedikit relatif terhadap mesh, rangkaian tak planar yang hanya node sanggup tangani, dan permintaan besaran berupa tegangan antar node, contoh jaringan pembagi arus banyak cabang yang persamaan nodenya langsung memakai admitansi, penjelasan bahwa admitansi cabang paralel cukup dijumlahkan sehingga koefisien tersusun cepat, dan latihan menilai dua jaringan apakah cocok node beserta alasannya. Kedalaman: dua latihan penilaian dengan alasan per ciri yang cocok. Notasi: admitansi dalam siemens sebagai bahasa alami metode node; jumlah node dan mesh disebut eksplisit pada tiap penilaian. Asumsi dan batas: ciri menguntungkan bersifat panduan bukan hukum; jaringan dengan sumber tegangan banyak tanpa impedansi seri justru menyulitkan node karena kendala tambahan. Kesalahan umum: memilih node hanya karena terbiasa padahal jaringan penuh sumber tegangan seri impedansi yang mesh-nya lebih ringkas. Keterkaitan: memakai admitansi Buku 3 Bab 6; ciri ini menjadi butir penilaian strategi keputusan subbab D dan pembandingnya ada di subbab C.
+
+</details>
+
+<details>
+<summary>C. Ciri Rangkaian yang Menguntungkan Metode Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali ciri rangkaian yang membuat metode mesh lebih cepat dan lebih tahan galat. Cakupan: senarai ciri menguntungkan mesh yaitu sumber tegangan dominan, struktur seri dan loop yang jelas, jumlah mesh sedikit relatif terhadap node, cabang bersama sedikit, dan permintaan besaran berupa arus loop atau arus cabang seri, contoh jaringan dua loop Bab 2 subbab E yang persamaan meshnya tersusun dalam dua baris, penjelasan bahwa sumber tegangan langsung menjadi ruas kanan tanpa transformasi, syarat planar sebagai batas mutlak metode, dan latihan menilai dua jaringan apakah cocok mesh beserta alasannya. Kedalaman: dua latihan penilaian dengan alasan per ciri yang cocok termasuk satu jaringan yang ditolak karena tak planar. Notasi: impedansi dalam ohm sebagai bahasa alami metode mesh; jumlah mesh dan node disebut eksplisit; istilah planar didefinisikan sekali pada kemunculan pertama. Asumsi dan batas: keunggulan mesh hilang pada rangkaian tak planar dan pada jaringan dengan banyak sumber arus yang menuntut kendala tambahan. Kesalahan umum: memaksakan mesh pada rangkaian yang gambarnya bersilangan tanpa mengecek apakah ia dapat digambar ulang menjadi planar. Keterkaitan: memakai Bab 5 seluruhnya; ciri ini menjadi butir penilaian strategi subbab D dan cermin dari subbab B.
+
+</details>
+
+<details>
+<summary>D. Strategi Keputusan Metode dari Gambar Rangkaian yang Diberikan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan strategi keputusan berurutan yang berakhir pada pilihan metode beralasan tertulis. Cakupan: urutan empat pertanyaan keputusan yaitu apakah rangkaian planar, berapa N − 1 dibandingkan M, jenis sumber mana yang dominan, dan besaran apa yang diminta, aturan bahwa jawaban pertanyaan pertama yang negatif langsung memilih node, contoh menerapkan strategi pada tiga jaringan berbeda dengan hasil pilihan berbeda, format catatan keputusan satu baris di kepala lembar kerja, dan latihan menjalankan strategi pada empat jaringan. Kedalaman: empat latihan strategi lengkap dengan catatan keputusan satu baris tiap jaringan. Notasi: N dan M dari subbab A; pilihan akhir ditulis node atau mesh atau campuran dengan alasan maksimal dua klausa; tidak ada simbol baru. Asumsi dan batas: strategi mengandaikan persiapan Bab 2 sudah selesai sehingga gambar fasor tersedia; untuk rangkaian dengan sumber bergantung pertimbangan tambahan Bab 13 disisipkan setelah pertanyaan kedua. Kesalahan umum: melompat langsung ke metode favorit tanpa menghitung N − 1 dan M sehingga pilihan tak teraudit. Keterkaitan: merangkum subbab A sampai C; strategi ini menjadi langkah perencanaan Bab 2 subbab D versi lengkap dan dipakai pada studi kasus Bab 15 subbab B.
+
+</details>
+
+<details>
+<summary>E. Latihan Membandingkan Kedua Metode pada Rangkaian yang Sama</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu jaringan dengan kedua metode lalu membandingkan usaha dan hasilnya sebagai pemantapan pemilihan. Cakupan: kasus jaringan tiga cabang dua sumber yang dihitung jumlah persamaan kedua metodenya, penyelesaian penuh dengan node, penyelesaian penuh dengan mesh, perbandingan arus cabang hasil kedua metode yang wajib identik dalam batas pembulatan, perbandingan jumlah langkah dan titik rawan galat tiap metode, dan simpulan metode mana yang lebih efisien untuk jaringan ini beserta alasannya. Kedalaman: dua penyelesaian penuh paralel dengan lima titik perbandingan terstruktur. Notasi: arus pembanding dalam ampere efektif; selisih dilaporkan persen terhadap hasil metode pertama; jumlah langkah dihitung dari catatan bernomor kedua penyelesaian. Asumsi dan batas: latihan ini mengulang keterampilan Bab 3 sampai Bab 6 sehingga keduanya wajib dikuasai lebih dahulu; jaringan dipilih kecil agar dua penyelesaian muat dalam satu lembar kerja. Kesalahan umum: menyimpulkan metode lebih baik dari satu jaringan saja padahal keunggulan bersifat bergantung ciri sesuai subbab B dan C. Keterkaitan: merangkum Bab 3 sampai Bab 7; perbandingan hasil identik lintas metode menjadi pola verifikasi silang Bab 14 subbab C dan langkah Bab 15 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Superposisi Sumber Berfrekuensi Sama</strong></summary>
+
+**Fokus bab:** Menerapkan teorema superposisi pada rangkaian fasor dengan banyak sumber berfrekuensi sama.
+
+**Capaian bab:** Pembaca mampu menonaktifkan sumber dengan benar di domain fasor, menganalisis per sumber, dan menjumlahkan hasil secara fasorial.
+
+**Batas bab:** Sumber sefrekuensi; bukti teorema milik berkas Analisis Rangkaian Listrik; daya tidak boleh disuperposisikan dan itu ditegaskan di sini.
+
+<details>
+<summary>A. Pernyataan Hasil Teorema Superposisi untuk Rangkaian Linier (tanpa penurunan ulang)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan hasil teorema superposisi dalam bahasa fasor dan mengetahui letak bukti umumnya. Cakupan: pernyataan teorema yaiturespons rangkaian linier bersumber banyak sama dengan jumlah respons akibat tiap sumber bekerja sendiri dengan sumber lain dinonaktifkan, penegasan bahwa bukti umum dari linieritas persamaan rangkaian milik berkas Analisis Rangkaian Listrik dan tidak diulang di sini, syarat linieritas yaitu impedansi tetap tidak bergantung arus atau tegangan, pengecualian besaran yang tidak linier terhadap sumber yaitu daya karena bergantung kuadrat arus, dan contoh verbal memisahkan kontribusi dua sumber pada satu arus cabang. Kedalaman: pernyataan teorema satu paragraf dengan dua syarat dan satu pengecualian yang masing-masing diberi contoh verbal singkat. Notasi: respons ditulis I atau V dengan indeks kontribusi misalnya I′ dan I″; sumber dinomori; daya disebut sebagai besaran kuadratik. Asumsi dan batas: teorema berlaku untuk rangkaian linier tunak; komponen nonlinear seperti inti jenuh berada di luar cakupan seri. Kesalahan umum: menjumlahkan daya kontribusi per sumber seolah daya juga tersuperposisi. Keterkaitan: bukti umumnya milik berkas Analisis Rangkaian Listrik; penerapannya menjadi isi subbab B sampai E dan versi banyak frekuensinya Bab 9.
+
+</details>
+
+<details>
+<summary>B. Menonaktifkan Sumber Tegangan dan Sumber Arus dalam Domain Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menonaktifkan tiap jenis sumber dengan benar sesuai aturan domain fasor. Cakupan: aturan sumber tegangan dinonaktifkan menjadi hubung singkat yaitu fasor nol volt, aturan sumber arus dinonaktifkan menjadi terbuka yaitu fasor nol ampere, penegasan bahwa sumber bergantung tidak pernah dinonaktifkan dan tetap aktif pada tiap kontribusi sesuai Bab 13 subbab D, prosedur menggambar ulang rangkaian per kontribusi agar impedansi yang tersisa terlihat jelas, contoh menggambar dua rangkaian kontribusi dari jaringan dua sumber, dan latihan menggambar rangkaian kontribusi untuk jaringan tiga sumber. Kedalaman: satu contoh dua gambar kontribusi dan satu latihan tiga sumber dengan kunci. Notasi: kontribusi ditandai aksen I′ untuk sumber satu aktif dan I″ untuk sumber dua aktif; hubung singkat digambar sebagai kawat dan terbuka sebagai celah; sumber bergantung digambar dengan simbol berlian tetap aktif. Asumsi dan batas: impedansi tidak berubah antar kontribusi karena frekuensi semua sumber sama; perbedaan dengan Bab 9 yang impedansinya berubah per frekuensi ditegaskan sebagai pembeda. Kesalahan umum: menonaktifkan sumber dengan memutus cabangnya alih-alih menggantinya hubung singkat untuk sumber tegangan. Keterkaitan: memakai aturan yang sama dengan pencarian Z_th Bab 10 subbab C; pengecualian sumber bergantung menjadi Bab 13 subbab D.
+
+</details>
+
+<details>
+<summary>C. Menganalisis per Sumber lalu Menjumlahkan Fasor Hasilnya</summary>
+
+**Brief:** Tujuan: pembaca dapat melaksanakan alur superposisi lengkap dan menjumlahkan kontribusi secara fasorial. Cakupan: alur tiga langkah menganalisis rangkaian kontribusi per sumber dengan metode bebas dari Bab 7, penjumlahan fasor kontribusi secara kartesius untuk besaran yang diminta, contoh menghitung arus satu cabang jaringan dua sumber melalui dua kontribusi lalu menjumlahkannya menjadi satu fasor hasil, perbandingan hasil dengan penyelesaian mesh langsung sebagai verifikasi, dan latihan superposisi dua sumber pada jaringan berbeda. Kedalaman: satu contoh penuh dua kontribusi dengan verifikasi silang metode dan satu latihan mandiri. Notasi: kontribusi dalam ampere efektif bersudut derajat; jumlah fasor dalam kartesius eksplisit; hasil akhir polar; metode tiap kontribusi dicatat. Asumsi dan batas: penjumlahan wajib fasorial karena kontribusi berbeda fasa; verifikasi silang dengan node atau mesh dianjurkan untuk contoh pertama tiap pembaca. Kesalahan umum: menjumlahkan besar kontribusi secara aritmetik sehingga sudut tiap kontribusi terbuang. Keterkaitan: memakai Bab 3 sampai Bab 7 sebagai alat per kontribusi; pola verifikasi silangnya menjadi budaya Bab 14 dan contoh angkanya dilanjutkan subbab E.
+
+</details>
+
+<details>
+<summary>D. Kondisi ketika Superposisi Lebih Cepat daripada Node atau Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali situasi yang membuat superposisi pilihan paling efisien. Cakupan: senarai kondisi menguntungkan superposisi yaitu hanya satu besaran yang diminta pada jaringan yang analisis penuhnya panjang, rangkaian kontribusi jauh lebih sederhana misalnya menjadi seri-paralel langsung, sumber yang saling independen secara struktur sehingga kontribusinya mudah dibaca, dan kebutuhan memahami peran tiap sumber secara fisis bukan hanya angka total, contoh kasus permintaan satu arus cabang yang melalui superposisi selesai dua rangkaian sederhana padahal mesh menuntut sistem tiga peubah, pertimbangan bahwa superposisi penuh untuk semua besaran justru lebih lambat, dan latihan menilai tiga situasi cocok atau tidak. Kedalaman: tiga latihan penilaian situasi dengan alasan dan satu contoh perbandingan usaha. Notasi: jumlah peubah sistem node atau mesh dibandingkan jumlah rangkaian kontribusi sederhana; istilah sederhana berarti tereduksi seri-paralel tanpa sistem persamaan. Asumsi dan batas: penilaian efisiensi bersifat kualitatif berdasar jumlah persamaan dan bentuk rangkaian kontribusi; tidak ada metrik formal. Kesalahan umum: memakai superposisi untuk meminta lima besaran sekaligus padahal satu analisis node memberi semuanya sekaligus. Keterkaitan: memakai kriteria Bab 7 sebagai pembanding; kondisi ini menjadi bahan pertimbangan rencana Bab 2 subbab D dan contoh penerapannya subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Superposisi Dua Sumber Berfrekuensi Sama dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu kasus superposisi lengkap berangka nyata sebagai latihan baku. Cakupan: kasus cabang tengah 20 + j20 ohm di antara sumber 220 ∠ 0° V dengan impedansi seri 30 + j40 ohm dan sumber 100 ∠ 90° V dengan impedansi seri 20 − j5 ohm yaitu jaringan Bab 2 subbab E; kontribusi I′ akibat sumber kiri dengan sumber kanan dihubung-singkatkan; kontribusi I″ dengan cara cermin; jumlah fasor arus cabang tengah; verifikasi terhadap hasil mesh Bab 6 subbab E yang wajib identik; perhitungan tegangan cabang tengah dari arus hasil; dan simpulan peran relatif tiap sumber. Kedalaman: satu kasus penuh enam langkah dengan verifikasi lintas metode eksplisit. Notasi: kontribusi dan hasil dalam ampere efektif bersudut derajat; impedansi ohm kartesius; tegangan volt; langkah bernomor. Asumsi dan batas: kedua sumber berfrekuensi 50 Hz sama sehingga satu domain fasor sah; daya cabang tengah tidak dihitung dengan superposisi karena kuadratik dan menjadi milik Buku 5. Kesalahan umum: menghitung kontribusi dengan membagi tegangan sumber pada impedansi cabang tengah saja tanpa memperhitungkan impedansi seri sumber yang tersisa. Keterkaitan: memakai jaringan Bab 2 subbab E dan pembanding Bab 6 subbab E; kasus dua frekuensi yang berbeda watak menjadi Bab 9 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Superposisi Sumber Berbeda Frekuensi</strong></summary>
+
+**Fokus bab:** Menangani rangkaian dengan sumber berbeda frekuensi melalui analisis terpisah per frekuensi dan penjumlahan di domain waktu.
+
+**Capaian bab:** Pembaca mampu menjelaskan larangan penjumlahan fasor lintas frekuensi, menganalisis per frekuensi dengan impedansi berbeda, dan menjumlahkan hasil di domain waktu.
+
+**Batas bab:** Dua atau tiga frekuensi diskret; deret Fourier dan spektrum harmonisa milik Buku 11; nilai efektif campuran dirujuk ke Buku 11 Bab 4.
+
+<details>
+<summary>A. Alasan Fasor Berbeda Frekuensi Tidak Boleh Dijumlahkan Langsung</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa satu domain fasor hanya memuat satu frekuensi. Cakupan: gagasan bahwa fasor adalah perwakilan gelombang pada satu ω tertentu sehingga dua fasor berbeda ω mewakili fungsi waktu yang tidak dapat digabung menjadi satu sinusoida, contoh numerik menjumlahkan 50 Hz dan 150 Hz pada tiga titik waktu yang memperlihatkan hasilnya bukan sinusoida, akibat aturan bahwa tiap frekuensi dianalisis dalam domain fasornya sendiri, penegasan bahwa penjumlahan akhir wajib kembali ke domain waktu, dan latihan menilai tiga pasangan besaran boleh atau tidak dijumlahkan langsung. Kedalaman: satu contoh numerik tiga titik waktu dan tiga latihan penilaian. Notasi: ω₁ = 2πf₁ dan ω₂ = 2πf₂ dinyatakan terpisah; fungsi waktu ditulis v(t) = A cos(ω₁t + φ₁) + B cos(ω₂t + φ₂); fasor tiap komponen diberi indeks frekuensi. Asumsi dan batas: contoh memakai dua frekuensi; jumlah frekuensi lebih banyak hanya memperpanjang alur tanpa mengubah prinsip. Kesalahan umum: menjumlahkan fasor 220 ∠ 0° V pada 50 Hz dengan 30 ∠ 45° V pada 150 Hz menjadi satu fasor 250 volt yang tidak mewakili apa pun. Keterkaitan: menyambung sifat transformasi fasor Buku 2 Bab 13 dan nilai efektif campuran Buku 1 Bab 9 subbab E; aturan ini menjadi dasar alur subbab B dan C.
+
+</details>
+
+<details>
+<summary>B. Menganalisis per Frekuensi dengan Nilai ω yang Berbeda pada Tiap Elemen</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun analisis terpisah per frekuensi dengan impedansi yang dihitung ulang tiap frekuensi. Cakupan: aturan kunci bahwa Z_L = jωL dan Z_C = −1/(ωC) wajib dihitung ulang dengan ω masing-masing frekuensi sedangkan R tetap, prosedur menggambar satu rangkaian fasor terpisah per frekuensi, contoh jaringan R-L seri dengan sumber 50 Hz dan 150 Hz yang impedansinya dihitung pada kedua frekuensi lalu arus kontribusi masing-masing dicari, penandaan hasil dengan indeks frekuensi agar tidak tertukar, dan latihan menyusun dua analisis frekuensi untuk jaringan R-C. Kedalaman: satu contoh dua frekuensi penuh dengan dua gambar rangkaian dan satu latihan mandiri. Notasi: Z per frekuensi ditulis Z(ω₁) dan Z(ω₂); arus kontribusi I₁ dan I₂ berindeks frekuensi; satuan ohm dan ampere efektif; faktor perubahan reaktansi dinyatakan eksplisit yaitu X_L berbanding lurus f dan X_C berbanding terbalik f. Asumsi dan batas: analisis per frekuensi mengandaikan rangkaian linier sehingga prinsip superposisi sah; hasil tiap frekuensi adalah fasor di domainnya sendiri yang belum boleh digabung. Kesalahan umum: memakai impedansi hasil 50 Hz untuk analisis kontribusi 150 Hz. Keterkaitan: memakai impedansi Buku 3 Bab 3 dan Bab 4; kontribusi per frekuensi ini dijumlahkan di domain waktu pada subbab C.
+
+</details>
+
+<details>
+<summary>C. Menjumlahkan Hasil Akhir di Domain Waktu, Bukan di Domain Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menggabungkan kontribusi berbeda frekuensi menjadi satu fungsi waktu yang benar. Cakupan: prosedur mengubah tiap fasor kontribusi kembali ke fungsi waktu sinusoidal melalui transformasi balik Buku 2 Bab 13 subbab B, penulisan hasil total sebagai jumlah fungsi waktu v(t) atau i(t) dengan ω berbeda, contoh menggabungkan dua kontribusi arus dari subbab B menjadi satu persamaan waktu dua suku, penjelasan bahwa hasil total bukan sinusoida sehingga tidak memiliki fasor tunggal, dan latihan menggabungkan dua kontribusi tegangan menjadi fungsi waktu. Kedalaman: satu contoh penggabungan penuh dan satu latihan mandiri dengan kunci persamaan waktu. Notasi: transformasi balik memakai cos sebagai konvensi seri sesuai Buku 2 Bab 10; amplitudo puncak √2 kali efektif dinyatakan saat menulis fungsi waktu; indeks suku per frekuensi. Asumsi dan batas: penggabungan hanya sah di domain waktu; setiap keperluan besaran turunan seperti nilai efektif total memakai aturan subbab D bukan penjumlahan fasor. Kesalahan umum: melaporkan arus total sebagai satu fasor hasil jumlah dua fasor berbeda frekuensi. Keterkaitan: memakai transformasi balik Buku 2 Bab 13 subbab B; hasil fungsi waktu ini menjadi bahan nilai efektif subbab D dan deret harmonisa Buku 11 Bab 2 dan Bab 4.
+
+</details>
+
+<details>
+<summary>D. Nilai Efektif Total Gelombang Campuran Frekuensi (rujukan Buku 11 Bab 4)</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai efektif total gelombang campuran beberapa frekuensi dengan aturan akar jumlah kuadrat. Cakupan: aturan bahwa nilai efektif total gelombang dengan komponen frekuensi berbeda adalah akar dari jumlah kuadrat nilai efektif tiap komponen, alasan aturan dari ortogonalitas sinusoida berbeda frekuensi pada rata-rata satu periode yang dinyatakan kualitatif tanpa penurunan, contoh menghitung nilai efektif arus total dari kontribusi 4 ampere pada 50 Hz dan 1 ampere pada 150 Hz menjadi sekitar 4,12 ampere, penegasan bahwa fasor tidak boleh dijumlahkan tetapi nilai efektifnya dikuadratkan lalu dijumlahkan, rujukan penurunan umum dan kasus harmonisa ke Buku 11 Bab 4, dan latihan menghitung efektif total tiga kasus campuran. Kedalaman: tiga latihan perhitungan efektif total dengan satu kasus tiga komponen. Notasi: I_total = √(I₁² + I₂² + ...) dengan I tiap komponen nilai efektif ampere; komponen sefrekuensi dikecualikan dari aturan ini karena wajib dijumlahkan fasorial lebih dahulu. Asumsi dan batas: aturan berlaku antar komponen berbeda frekuensi saja; dua komponen sefrekuensi wajib digabung fasorial sebelum dikuadratkan dan pengecualian ini sering terlewat. Kesalahan umum: langsung mengakarkan jumlah kuadrat dua kontribusi sefrekuensi yang seharusnya dijumlahkan fasorial. Keterkaitan: memakai Buku 1 Bab 9 subbab E dan menjadi pratinjau Buku 11 Bab 4 tentang nilai efektif harmonisa; contoh angkanya dilanjutkan pada subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Dua Sumber Berbeda Frekuensi dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu kasus lengkap dua frekuensi dari transformasi sampai nilai efektif total. Cakupan: kasus rangkaian R = 30 ohm seri L = 0,1 H dengan sumber v₁(t) berupa 220 volt efektif 50 Hz dan sumber v₂(t) berupa 30 volt efektif 150 Hz yang terseri; perhitungan impedansi pada 50 Hz yaitu 30 + j31,4 ohm dan pada 150 Hz yaitu 30 + j94,2 ohm; arus kontribusi tiap frekuensi sebagai fasor di domainnya; transformasi balik kedua kontribusi ke fungsi waktu; penulisan i(t) total dua suku; perhitungan nilai efektif total melalui akar jumlah kuadrat; dan perhitungan daya rata-rata pada R sebagai I_total² R dengan catatan bahwa daya inilah besaran yang benar disuperposisi antar frekuensi. Kedalaman: satu kasus penuh tujuh langkah dengan satuan tiap angka dan satu catatan konseptual tentang daya. Notasi: ω₁ = 100π rad/s dan ω₂ = 300π rad/s; impedansi ohm kartesius; arus efektif ampere; i(t) dalam ampere sesaat dengan cos; daya dalam watt. Asumsi dan batas: R dianggap tetap pada kedua frekuensi padahal efek kulit menaikkannya sedikit pada 150 Hz dan catatan ini dirujuk ke Buku 3 Bab 14 subbab C; kasus harmonisa nyata milik Buku 11. Kesalahan umum: menjumlahkan kedua fasor arus lintas frekuensi sebelum kembali ke domain waktu. Keterkaitan: merangkum Bab 9 seluruhnya; nilai efektif campurannya menjadi Buku 11 Bab 4 dan perhitungan daya multfrekuensi menjadi Buku 5 Bab 12 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Teorema Thevenin dalam Domain Fasor</strong></summary>
+
+**Fokus bab:** Menurunkan ekivalen Thevenin fasorial satu pintu dua terminal untuk menyederhanakan analisis beban.
+
+**Capaian bab:** Pembaca mampu menghitung V_th dan Z_th termasuk kasus bersumber bergantung, lalu memakai ekivalen untuk menganalisis beban.
+
+**Batas bab:** Ekivalen satu pintu; bukti teorema milik berkas Analisis Rangkaian Listrik; transfer daya maksimum dari ekivalen milik Bab 12.
+
+<details>
+<summary>A. Pernyataan Hasil Teorema Thevenin Bentuk Kompleks (tanpa penurunan ulang)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan hasil teorema Thevenin dalam bentuk kompleks dan mengetahui letak bukti umumnya. Cakupan: pernyataan teorema yaitu setiap jaringan linier dua terminal dapat diganti sumber tegangan fasor V_th seri impedansi Z_th, definisi V_th sebagai tegangan rangkaian terbuka antar terminal dan Z_th sebagai impedansi yang terlihat dari terminal dengan sumber bebas dinonaktifkan, penegasan bahwa bukti umum milik berkas Analisis Rangkaian Listrik dan buku ini hanya menerapkan, manfaat ekivalen yaitu analisis ulang beban cukup satu pembagi tegangan tanpa mengulang seluruh jaringan, dan contoh verbal penggantian jaringan lima elemen menjadi dua elemen ekivalen. Kedalaman: pernyataan teorema satu paragraf dengan dua definisi dan satu contoh verbal manfaat. Notasi: V_th dalam volt efektif bersudut; Z_th dalam ohm kartesius dan polar; terminal pasangan ditandai a dan b pada gambar. Asumsi dan batas: teorema berlaku untuk jaringan linier tunak; ekivalen hanya sah terhadap pasangan terminal yang dipilih dan berubah bila terminalnya berbeda. Kesalahan umum: menganggap ekivalen Thevenin juga menggambarkan keadaan internal jaringan sehingga menghitung daya internal dari ekivalen. Keterkaitan: bukti umum milik berkas Analisis Rangkaian Listrik; V_th dan Z_th dihitung pada subbab B sampai D dan dipakai transfer daya Bab 12 serta ekivalen Norton Bab 11.
+
+</details>
+
+<details>
+<summary>B. Menghitung Tegangan Rangkaian Terbuka V_th sebagai Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung V_th dengan menganalisis jaringan dalam keadaan terminal terbuka. Cakupan: prosedur melepas beban sehingga terminal terbuka dan tidak ada arus melewatinya, konsekuensi kunci bahwa impedansi seri dengan terminal terbuka tidak mengalirkan arus sehingga tegangan jatuhnya nol, perhitungan tegangan terminal melalui pembagi tegangan atau analisis node seperlunya, contoh menghitung V_th jaringan dengan sumber 220 ∠ 0° V dan impedansi 30 + j40 ohm seri dengan cabang terbuka 20 ohm sehingga V_th sama dengan tegangan sumber karena arus nol, contoh kedua dengan dua sumber yang menuntut superposisi atau node, dan latihan menghitung V_th dua jaringan. Kedalaman: dua contoh penuh berbeda struktur dan dua latihan mandiri dengan kunci. Notasi: V_th dalam volt efektif bersudut derajat; kondisi terbuka dinyatakan I = 0 eksplisit sebagai alasan penyederhanaan; gambar terminal a-b ditandai. Asumsi dan batas: V_th wajib dihitung pada pasangan terminal yang ditetapkan di rencana Bab 2 subbab D; terminal berbeda menghasilkan V_th berbeda. Kesalahan umum: menghitung tegangan terminal dengan beban masih terpasang sehingga yang diperoleh bukan V_th. Keterkaitan: memakai pembagi tegangan Buku 3 Bab 10 dan node Bab 3; hasil V_th menjadi separuh ekivalen yang dilengkapi Z_th subbab C dan dipakai Bab 11 serta Bab 12.
+
+</details>
+
+<details>
+<summary>C. Menghitung Z_th dengan Menonaktifkan Seluruh Sumber Bebas</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Z_th jaringan tanpa sumber bergantung melalui penonaktifan sumber dan reduksi impedansi. Cakupan: prosedur menonaktifkan sumber bebas yaitu tegangan menjadi hubung singkat dan arus menjadi terbuka sesuai Bab 8 subbab B, reduksi jaringan impedansi yang tersisa dilihat dari terminal terbuka melalui aturan seri-paralel Buku 3 Bab 7 sampai Bab 9, contoh menghitung Z_th jaringan 30 + j40 ohm paralel 20 ohm setelah sumber dinolkan menjadi sekitar 15,4 + j12,3 ohm, pemeriksaan kewajaran bahwa Z_th berada di antara nilai cabang terkecil dan terbesar untuk susunan paralel-seri, dan latihan menghitung Z_th dua jaringan. Kedalaman: dua latihan reduksi dengan kunci kartesius dan polar. Notasi: Z_th dalam ohm; sumber dinolkan ditandai pada gambar ulang; langkah reduksi bernomor seperti budaya Buku 3 Bab 9. Asumsi dan batas: prosedur subbab ini hanya sah bila tidak ada sumber bergantung; dengan sumber bergantung wajib jalur sumber uji subbab D. Kesalahan umum: menonaktifkan sumber dengan menghapus cabangnya sehingga topologi jaringan berubah dan Z_th salah. Keterkaitan: memakai aturan penonaktifan Bab 8 subbab B dan reduksi Buku 3 Bab 7 sampai Bab 9; pasangan V_th dan Z_th menjadi ekivalen yang diverifikasi silang dengan Norton Bab 11 subbab E.
+
+</details>
+
+<details>
+<summary>D. Menentukan Z_th ketika Terdapat Sumber Bergantung melalui Sumber Uji</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan Z_th jaringan bersumber bergantung melalui metode sumber uji. Cakupan: alasan Z_th tidak dapat dicari sekadar menonaktifkan sumber karena sumber bergantung tetap aktif dan ikut menentukan perbandingan tegangan-arus terminal, prosedur sumber uji yaitu memasang sumber tegangan uji V_u pada terminal yang sumber bebasnya sudah dinolkan lalu menghitung arus respons I_u sehingga Z_th = V_u/I_u, catatan bahwa hasil tidak bergantung nilai V_u yang dipilih sehingga boleh dipakai 1 ∠ 0° V untuk kemudahan, contoh menghitung Z_th satu jaringan dengan sumber bergantung arus sehingga hasilnya memuat kontribusi sumber bergantung, dan latihan satu jaringan sumber bergantung. Kedalaman: satu contoh penuh sumber uji dan satu latihan mandiri dengan kunci. Notasi: V_u dalam volt dan I_u dalam ampere sebagai besaran uji; Z_th = V_u/I_u dalam ohm; sumber bergantung ditulis dengan simbol koefisien misalnya g dalam siemens atau β tak bersatuan yang didefinisikan pada kemunculan pertama. Asumsi dan batas: sumber bebas wajib dinolkan lebih dahulu sementara sumber bergantung tetap utuh; metode ini juga menjadi alat Bab 13 subbab D. Kesalahan umum: ikut menonaktifkan sumber bergantung sehingga Z_th kehilangan suku kendalinya. Keterkaitan: memakai KCL dan KVL Bab 1 pada rangkaian uji; jenis dan perlakuan sumber bergantung diuraikan Bab 13 subbab A dan B; hasil Z_th dipakai ekivalen Bab 12 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Ekivalen Thevenin yang Membekali Beban dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan penurunan ekivalen Thevenin lengkap lalu memakainya menganalisis beberapa beban. Cakupan: kasus jaringan sumber 220 ∠ 0° V dengan impedansi seri 30 + j40 ohm yang bercabang ke beban melalui impedansi 20 ohm; penetapan terminal a-b di sisi beban; perhitungan V_th; perhitungan Z_th dengan penonaktifan sumber; penulisan ekivalen Thevenin sebagai satu sumber seri satu impedansi; perhitungan arus dan tegangan tiga beban berbeda yaitu 20 ohm, 40 + j30 ohm, dan −j50 ohm dari ekivalen yang sama dengan satu rumus pembagi; perbandingan usaha dengan menganalisis ulang jaringan penuh untuk tiap beban; dan simpulan manfaat ekivalen. Kedalaman: satu kasus penuh delapan langkah dengan tiga variasi beban dari satu ekivalen. Notasi: V_th volt efektif; Z_th ohm kartesius dan polar; arus beban ampere; tegangan beban volt; sudut derajat; langkah bernomor. Asumsi dan batas: ekivalen hanya sah untuk pasangan terminal yang dipilih; daya yang diserap beban dari ekivalen benar tetapi daya internal jaringan aslinya tidak terwakili dan catatan ini menegaskan batas subbab A. Kesalahan umum: memakai ekivalen untuk menghitung daya yang dibangkitkan sumber asli. Keterkaitan: merangkum Bab 10; tiga beban ini menjadi bahan transfer daya maksimum Bab 12 subbab E dan pembanding Norton Bab 11 subbab E.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Teorema Norton dan Transformasi Thevenin-Norton</strong></summary>
+
+**Fokus bab:** Menurunkan ekivalen Norton fasorial dan menguasai transformasi dua arah antara bentuk Thevenin dan Norton.
+
+**Capaian bab:** Pembaca mampu menghitung I_N dan Z_N, mentransformasikan sumber antar bentuk, dan memilih bentuk ekivalen paling praktis.
+
+**Batas bab:** Ekivalen satu pintu; bukti teorema milik berkas Analisis Rangkaian Listrik; ekivalen untuk beban berubah-ubah milik Bab 12.
+
+<details>
+<summary>A. Pernyataan Hasil Teorema Norton Bentuk Kompleks (tanpa penurunan ulang)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan hasil teorema Norton dalam bentuk kompleks dan hubungannya dengan Thevenin. Cakupan: pernyataan teorema yaitu jaringan linier dua terminal dapat diganti sumber arus fasor I_N paralel admitansi atau impedansi Z_N, definisi I_N sebagai arus hubung singkat antar terminal dan Z_N yang identik dengan Z_th, penegasan bahwa bukti umum milik berkas Analisis Rangkaian Listrik, manfaat bentuk Norton pada jaringan yang analisisnya berbasis node dan sumber arus, dan contoh verbal penggantian jaringan menjadi dua elemen paralel. Kedalaman: pernyataan satu paragraf dengan dua definisi dan satu contoh verbal. Notasi: I_N dalam ampere efektif bersudut; Z_N dalam ohm dengan catatan Z_N = Z_th; terminal a-b ditandai. Asumsi dan batas: ekivalen hanya sah pada pasangan terminal terpilih; kedua bentuk mewakili perilaku terminal yang sama persis. Kesalahan umum: mengira Norton dan Thevenin menghasilkan arus beban berbeda padahal keduanya ekivalen penuh di terminal. Keterkaitan: pasangan Bab 10; transformasi dua arahnya subbab C dan pemakaiannya pada transfer daya Bab 12.
+
+</details>
+
+<details>
+<summary>B. Menghitung Arus Hubung Singkat I_N sebagai Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung I_N dengan menganalisis jaringan dalam keadaan terminal dihubung-singkatkan. Cakupan: prosedur menghubungkan singkat terminal a-b lalu menghitung arus yang mengalir melalui penghubung itu, metode bebas dari Bab 7 untuk menghitungnya termasuk node dengan kendala tegangan nol, contoh menghitung I_N jaringan sumber 220 ∠ 0° V seri 30 + j40 ohm dengan terminal tepat setelah impedansi sehingga I_N = 220/(50 ∠ 53,13°) = 4,4 ∠ −53,13° A, contoh kedua dengan cabang paralel yang menuntut reduksi lebih dahulu, dan latihan menghitung I_N dua jaringan. Kedalaman: dua contoh penuh dan dua latihan mandiri dengan kunci polar. Notasi: I_N dalam ampere efektif bersudut derajat; kondisi hubung singkat dinyatakan V_ab = 0 eksplisit; arah I_N dari a ke b melalui penghubung. Asumsi dan batas: hubung singkat analisis adalah alat hitung bukan kondisi operasi nyata; arus hubung singkat fisik jaringan daya jauh lebih besar dan milik Buku 6 serta berkas Proteksi. Kesalahan umum: menghitung arus sumber lalu menganggapnya I_N padahal cabang lain ikut mengalirkan arus saat terminal dihubung-singkatkan. Keterkaitan: memakai Bab 1 sampai Bab 7 sebagai alat; pasangan V_th dan I_N menghasilkan Z_th = V_th/I_N sebagai periksa silang subbab E.
+
+</details>
+
+<details>
+<summary>C. Transformasi Sumber antara Bentuk Thevenin dan Bentuk Norton</summary>
+
+**Brief:** Tujuan: pembaca dapat mentransformasikan sumber antar kedua bentuk ekivalen sebagai alat penyederhanaan analisis. Cakupan: hubungan transformasi I_N = V_th/Z_th dengan Z tetap sama, transformasi balik V_th = I_N Z_N, kegunaan praktis mengubah sumber tegangan seri impedansi menjadi sumber arus paralel agar metode node murni berlaku dan sebaliknya untuk mesh, contoh mentransformasikan sumber 220 ∠ 0° V seri 30 + j40 ohm menjadi 4,4 ∠ −53,13° A paralel impedansi sama, catatan bahwa transformasi hanya ekivalen di terminal sehingga daya internal tidak kekal, dan latihan mentransformasikan dua sumber dua arah. Kedalaman: dua latihan transformasi dua arah dengan kunci polar. Notasi: V_th volt, I_N ampere, Z ohm kartesius dan polar; arah sumber arus hasil mengikuti polaritas tegangan asal. Asumsi dan batas: transformasi menuntut impedansi seri atau paralel yang menyertai sumber; sumber ideal tanpa impedansi pendamping tidak dapat ditransformasikan. Kesalahan umum: menghitung daya dari rangkaian hasil transformasi lalu membandingkannya dengan daya rangkaian asli yang distribusinya berbeda. Keterkaitan: dipakai pada contoh node Bab 4 subbab E; menjadi alat penyederhanaan Bab 13 dan Buku 6 serta dasar ekivalen sumber praktis Buku 5 Bab 8.
+
+</details>
+
+<details>
+<summary>D. Memilih Bentuk Ekivalen yang Paling Praktis untuk Analisis Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih bentuk ekivalen Thevenin atau Norton sesuai struktur analisis yang akan dijalankan. Cakupan: kriteria pilih yaitu bentuk Thevenin natural untuk beban seri dan pembagi tegangan sedangkan Norton natural untuk beban paralel dan pembagi arus, contoh kasus beban yang berubah-ubah nilainya lebih cepat dianalisis dari Thevenin karena satu rumus arus, contoh kasus banyak beban paralel lebih cepat dari Norton karena arus total tinggal dibagi admitansi, pertimbangan bahwa keduanya selalu dapat saling dikonversi sehingga pilihan murni soal efisiensi, dan latihan memilih bentuk untuk tiga situasi. Kedalaman: tiga latihan pemilihan dengan alasan satu kalimat tiap situasi. Notasi: bentuk ekivalen dicatat di kepala perhitungan; kriteria dinyatakan sebagai pasangan kondisi dan pilihan; tidak ada simbol baru. Asumsi dan batas: pilihan bentuk tidak mengubah hasil terminal mana pun; hanya jumlah langkah yang berbeda. Kesalahan umum: menurunkan kedua bentuk sekaligus padahal hanya satu yang dipakai sehingga usaha ganda. Keterkaitan: memakai transformasi subbab C; pilihan bentuk menjadi langkah rencana Bab 2 subbab D versi ekivalen dan dipakai studi kasus Bab 15 subbab B.
+
+</details>
+
+<details>
+<summary>E. Contoh Ekivalen Norton dengan Angka Nyata dan Verifikasi Silang</summary>
+
+**Brief:** Tujuan: pembaca dapat menurunkan ekivalen Norton lengkap dan memverifikasinya silang terhadap ekivalen Thevenin jaringan yang sama. Cakupan: kasus jaringan Bab 10 subbab E dengan terminal beban sama; perhitungan I_N melalui hubung singkat; perhitungan Z_N dengan penonaktifan sumber; pemeriksaan silang Z_th = V_th/I_N dari hasil Bab 10 yang wajib cocok; perhitungan arus tiga beban yang sama dengan Bab 10 subbab E dari ekivalen Norton; perbandingan ketiga arus hasil kedua ekivalen yang wajib identik; dan simpulan kesetaraan kedua bentuk. Kedalaman: satu kasus penuh enam langkah dengan dua verifikasi silang eksplisit. Notasi: I_N ampere efektif bersudut; Z ohm kartesius dan polar; arus beban hasil kedua jalur disajikan berpasangan; selisih dilaporkan persen. Asumsi dan batas: kecocokan wajib tepat dalam batas pembulatan; selisih besar menunjuk galat di salah satu jalur dan ditelusuri dengan Bab 14 subbab E. Kesalahan umum: memverifikasi Norton dengan menghitung ulang Norton melalui jalur yang sama sehingga verifikasi tidak independen. Keterkaitan: merangkum Bab 10 dan Bab 11; tiga beban pembanding ini menjadi titik awal transfer daya maksimum Bab 12 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Transfer Daya Maksimum ke Beban Kompleks</strong></summary>
+
+**Fokus bab:** Menerapkan syarat transfer daya rata-rata maksimum dari ekivalen Thevenin ke beban kompleks yang dapat diatur.
+
+**Capaian bab:** Pembaca mampu menyatakan syarat konjugat, menghitung daya maksimum, dan menangani kasus beban yang hanya besarnya dapat diatur.
+
+**Batas bab:** Syarat dan perhitungan daya maksimum; penurunan buktinya milik berkas Analisis Rangkaian Listrik; efisiensi penyaluran milik Buku 6; daya rinci milik Buku 5.
+
+<details>
+<summary>A. Pernyataan Syarat Transfer Daya Rata-Rata Maksimum (tanpa penurunan ulang)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan masalah dan syarat transfer daya maksimum dalam bahasa fasor serta mengetahui letak buktinya. Cakupan: rumusan masalah yaitu beban Z_L apa yang menyerap daya rata-rata terbesar dari jaringan yang dilihat dari terminalnya, pernyataan syarat bahwa daya rata-rata maksimum tercapai saat Z_L sama dengan konjugat kompleks Z_th, penegasan bahwa penurunan syarat melalui optimisasi milik berkas Analisis Rangkaian Listrik dan buku ini menerapkannya, konteks terapan yaitu penyesuaian beban antena kecil, keluaran penguat audio, dan masukan alat ukur, dan pembedaan tegas bahwa maksimum daya bukan maksimum efisiensi yang menjadi urusan Buku 6. Kedalaman: pernyataan masalah dan syarat dua paragraf dengan tiga konteks terapan singkat. Notasi: Z_L = R_L + jX_L beban dan Z_th = R_th + jX_th sumber dalam ohm; konjugat ditandai garis atas atau tanda bintang yang didefinisikan pada kemunculan pertama; daya dalam watt. Asumsi dan batas: syarat berlaku untuk jaringan linier tunak dengan beban yang R dan X-nya dapat diatur bebas; kasus pengaturan terbatas menjadi subbab D. Kesalahan umum: mengira transfer daya maksimum otomatis berarti sistem efisien padahal separuh daya terbuang di R_th. Keterkaitan: bukti milik berkas Analisis Rangkaian Listrik; syaratnya dipakai subbab B dan C serta menjadi pembanding efisiensi pada Buku 6 Bab 1 subbab D.
+
+</details>
+
+<details>
+<summary>B. Syarat Beban Konjugat: Z_L Sama dengan Konjugat Z_th</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan syarat konjugat dan menafsirkan maknanya per komponen. Cakupan: penulisan syarat Z_L = R_th − jX_th sehingga R_L = R_th dan X_L = −X_th, tafsiran bahwa bagian reaktif beban meniadakan reaktansi sumber sehingga arus menjadi maksimum untuk kombinasi R-X tersebut dan faktor daya yang dilihat sumber menjadi satu, contoh menyusun Z_L untuk Z_th = 15,4 + j12,3 ohm dari Bab 10 subbab C menjadi 15,4 − j12,3 ohm, pemeriksaan bahwa total reaktansi loop nol, dan latihan menyusun Z_L konjugat untuk tiga Z_th berbeda. Kedalaman: tiga latihan penyusunan beban konjugat dengan satu pemeriksaan reaktansi total. Notasi: Z_th dan Z_L dalam ohm kartesius; konjugasi hanya membalik tanda bagian imajiner; kondisi X total nol dinyatakan sebagai ciri yang menghubungkan ke resonansi. Asumsi dan batas: beban konjugat adalah komponen yang dapat berupa kombinasi R-L-C sesuai tanda X_th; realisasi komponennya mengikuti keterampilan Buku 3 Bab 15. Kesalahan umum: mengonjugatkan seluruh Z_th termasuk bagian real sehingga R_L negatif yang tidak pasif. Keterkaitan: memakai konjugat Buku 2 Bab 7 dan ekivalen Bab 10; kondisi X total nol ini adalah resonansi seri Buku 7 Bab 2 yang muncul dalam konteks daya.
+
+</details>
+
+<details>
+<summary>C. Menghitung Daya Maksimum dari Parameter Rangkaian Ekivalen Thevenin</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung nilai daya maksimum dan distribusi dayanya dari parameter ekivalen. Cakupan: penurunan singkat arus pada beban konjugat yaitu I = V_th/(2R_th) karena reaktansi saling meniadakan, rumus daya maksimum P_maks = |V_th|²/(4R_th), contoh menghitung P_maks untuk V_th = 176 ∠ −33,7° V dan R_th = 15,4 ohm dari jaringan Bab 10 menjadi sekitar 504 watt, perhitungan daya yang terdisipasi di R_th yang sama besarnya sebagai konfirmasi efisiensi 50 persen, dan latihan menghitung P_maks tiga ekivalen berbeda. Kedalaman: tiga latihan perhitungan dengan satu pemeriksaan distribusi daya. Notasi: |V_th| nilai efektif volt; R_th ohm; P_maks watt; efisiensi 50 persen dinyatakan sebagai konsekuensi bukan kejutan. Asumsi dan batas: rumus berlaku untuk beban konjugat penuh; bila hanya besar Z_L dapat diatur, dayanya lebih kecil dan rumusnya berbeda sesuai subbab D. Kesalahan umum: memakai V_th puncak alih-alih efektif sehingga P_maks berlebih dua kali. Keterkaitan: memakai Bab 10 dan subbab B; daya rinci P, Q, S dari beban yang sama dihitung tuntas pada Buku 5 Bab 8 dan efisiensi penyalurannya Buku 6 Bab 1.
+
+</details>
+
+<details>
+<summary>D. Kondisi Terbatas ketika Hanya Besar Impedansi Beban Dapat Diatur</summary>
+
+**Brief:** Tujuan: pembaca dapat menangani kasus nyata ketika beban hanya dapat diatur besarnya dengan sudut tetap atau terkendala. Cakupan: pernyataan bahwa beban konjugat penuh sering tak tersedia sehingga yang diatur hanya |Z_L| dengan sudut beban tetap misalnya induktif karena beban motor, hasil klasik bahwa daya maksimum pada pengaturan besar saja tercapai saat |Z_L| = |Z_th| yang dinyatakan tanpa penurunan, contoh menghitung daya pada |Z_L| = |Z_th| untuk jaringan Bab 10 dengan sudut beban terkendala +30 derajat lalu membandingkannya dengan P_maks konjugat penuh, tafsiran selisih sebagai harga dari kendala beban, dan latihan satu kasus sudut tetap berbeda. Kedalaman: satu contoh perbandingan penuh dan satu latihan mandiri. Notasi: |Z_L| dan |Z_th| dalam ohm; sudut beban φ_L tetap dinyatakan derajat; daya dalam watt; selisih terhadap P_maks dilaporkan persen. Asumsi dan batas: hasil |Z_L| = |Z_th| untuk sudut tetap dinyatakan sebagai hasil yang diterima; penurunannya melalui optimisasi satu peubah milik berkas Analisis Rangkaian Listrik. Kesalahan umum: menerapkan syarat konjugat pada beban yang sudutnya terkendala sehingga rancangan tidak dapat direalisasi. Keterkaitan: memakai subbab B dan C sebagai pembanding; kendala sudut beban induktif ini menjadi motivasi nyata koreksi faktor daya Buku 6 Bab 1.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Penyesuaian Beban dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu masalah penyesuaian beban lengkap dari jaringan asal sampai realisasi komponen. Cakupan: kasus jaringan Bab 10 subbab E dengan terminal beban a-b; penurunan ekivalen Thevenin V_th dan Z_th; penentuan beban konjugat Z_L = R_th − jX_th; realisasi Z_L sebagai kombinasi resistor dan kapasitor atau induktor pada 50 Hz dengan menghitung nilai C atau L dari X yang diminta memakai rumus balik Buku 3 Bab 15 subbab C; perhitungan P_maks; perbandingan daya tiga beban sembarang dari Bab 10 subbab E terhadap P_maks sebagai penegas keunggulan beban konjugat; dan simpulan. Kedalaman: satu kasus penuh tujuh langkah dengan satu realisasi komponen berangka. Notasi: Z_L ohm kartesius; nilai komponen hasil dalam ohm lalu henry atau farad dengan konversi eksplisit; P_maks watt; perbandingan daya dalam persen terhadap P_maks. Asumsi dan batas: realisasi komponen mengabaikan parasitik; model nyata menjadi catatan Buku 3 Bab 14; efisiensi 50 persen pada P_maks diterima sebagai sifat syarat ini bukan cacat rancangan untuk aplikasi sinyal kecil. Kesalahan umum: melaporkan Z_L konjugat tanpa merelasikannya ke komponen nyata yang dapat dipasang. Keterkaitan: merangkum Bab 10 sampai Bab 12; keterampilan realisasi komponennya dari Buku 3 Bab 15 subbab C dan daya lengkap beban menyesuaikan ini milik Buku 5 Bab 8.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Rangkaian AC dengan Sumber Bergantung</strong></summary>
+
+**Fokus bab:** Menangani sumber bergantung dalam persamaan node, mesh, superposisi, dan pencarian impedansi ekivalen.
+
+**Capaian bab:** Pembaca mampu mengenali empat jenis sumber bergantung, memasukkannya ke persamaan sebagai fasor, dan menjaga agar tidak dinonaktifkan.
+
+**Batas bab:** Sumber bergantung linier pada rangkaian AC tunak; op-amp sebagai kasus nyata sumber bergantung milik berkas Elektronika Analog; bukti teorema tetap milik berkas Analisis Rangkaian Listrik.
+
+<details>
+<summary>A. Jenis-Jenis Sumber Bergantung dan Simbolnya dalam Rangkaian AC</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali empat jenis sumber bergantung beserta lambang dan koefisiennya. Cakupan: empat jenis yaitu sumber tegangan dikendalikan tegangan dengan koefisien μ tak bersatuan, sumber tegangan dikendalikan arus dengan koefisien r dalam ohm, sumber arus dikendalikan tegangan dengan koefisien g dalam siemens, dan sumber arus dikendalikan arus dengan koefisien β tak bersatuan, simbol berlian yang membedakan dari sumber bebas berbunyi bulat, penegasan bahwa di domain fasor koefisiennya tetap dan besaran kendalinya adalah fasor, contoh mengenali jenis pada dua cuplikan rangkaian, dan latihan mengidentifikasi jenis dan koefisien tiga simbol sumber. Kedalaman: tiga latihan identifikasi dengan penulisan hubungan kendali tiap sumber. Notasi: μ, r, g, β didefinisikan pada kemunculan pertama dengan satuannya; besaran kendali ditulis V_x atau I_x dengan indeks yang dirujuk ke gambar; sumber bergantung ditulis μV_x dan seterusnya. Asumsi dan batas: koefisien dianggap konstan yaitu sumber bergantung linier; kasus nyata op-amp dan transistor sebagai sumber bergantung dirujuk ke berkas Elektronika Analog. Kesalahan umum: memperlakukan simbol berlian sebagai sumber bebas lalu menonaktifkannya saat superposisi. Keterkaitan: menjadi dasar perlakuan subbab B sampai D; contoh rangkaian penuhnya subbab E dan Z_th bersumber bergantung memakai sumber uji Bab 10 subbab D.
+
+</details>
+
+<details>
+<summary>B. Memperlakukan Sumber Bergantung sebagai Fasor dalam Persamaan Node</summary>
+
+**Brief:** Tujuan: pembaca dapat memasukkan sumber bergantung ke persamaan node melalui hubungan kendali yang dinyatakan dalam peubah node. Cakupan: prosedur tiga langkah yaitu tulis persamaan node seperti biasa dengan sumber bergantung sebagai suku sumber, nyatakan besaran kendali V_x atau I_x dalam peubah tegangan node, substitusikan hubungan kendali sehingga sistem hanya memuat peubah node, contoh satu jaringan dua node dengan sumber arus bergantung gV_x yang sistem akhirnya disusun, catatan bahwa matriks hasil umumnya tidak simetris dan itu sah, dan latihan menyusun sistem satu jaringan bersumber bergantung tegangan. Kedalaman: satu contoh penuh tiga langkah dan satu latihan mandiri dengan kunci sistem. Notasi: koefisien g dalam siemens dan μ tak bersatuan; peubah node V₁ dan V₂ dalam volt; besaran kendali dinyatakan eksplisit sebagai selisih peubah node; matriks tak simetris ditandai. Asumsi dan batas: substitusi hubungan kendali wajib selesai sebelum sistem diselesaikan; meninggalkan V_x sebagai peubah bebas tambahan membuat sistem kurang persamaan. Kesalahan umum: mengharapkan simetri matriks lalu mengoreksi tanda yang sebenarnya sudah benar. Keterkaitan: memakai pola Bab 3; asimetri matriks menjadi salah satu ciri yang diperiksa Bab 14 subbab C; versi mesh-nya subbab C.
+
+</details>
+
+<details>
+<summary>C. Memperlakukan Sumber Bergantung dalam Persamaan Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat memasukkan sumber bergantung ke persamaan mesh melalui hubungan kendali dalam peubah arus mesh. Cakupan: prosedur cermin subbab B yaitu tulis KVL per mesh, nyatakan besaran kendali dalam arus mesh misalnya I_x = Iₐ − I_b pada cabang bersama, substitusikan sehingga sistem hanya memuat peubah mesh, contoh satu jaringan dua mesh dengan sumber tegangan bergantung βI_x, catatan matriks impedansi yang umumnya tak simetris, dan latihan menyusun sistem satu jaringan bersumber bergantung arus. Kedalaman: satu contoh penuh dan satu latihan mandiri dengan kunci sistem. Notasi: β tak bersatuan dan r dalam ohm; I_x dinyatakan sebagai kombinasi arus mesh sesuai Bab 5 subbab C; peubah Iₐ dan I_b ampere; ruas kanan volt. Asumsi dan batas: bila besaran kendali adalah tegangan suatu elemen, nyatakan tegangan itu melalui impedansi kali arus mesh lebih dahulu; langkah tambahan ini sering terlewat. Kesalahan umum: menulis besaran kendali sebagai arus satu mesh padahal ia arus cabang bersama yang merupakan selisih. Keterkaitan: cermin subbab B dan memakai Bab 5; contoh gabungan kedua perlakuan dikerjakan pada subbab E.
+
+</details>
+
+<details>
+<summary>D. Sumber Bergantung tidak Boleh Dinonaktifkan saat Superposisi atau Pencarian Z_th</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan baku perlakuan sumber bergantung pada superposisi dan ekivalen. Cakupan: aturan tegas bahwa hanya sumber bebas yang dinonaktifkan sedangkan sumber bergantung tetap aktif penuh pada setiap kontribusi superposisi dan selama pencarian Z_th, alasan bahwa sumber bergantung adalah bagian model rangkaian bukan masukan luar, akibat pada Z_th yaitu metode sumber uji Bab 10 subbab D menjadi wajib karena reduksi sederhana tidak sah, contoh kesalahan klasik menghitung Z_th dengan menolkan sumber bergantung lalu membandingkannya dengan hasil sumber uji yang berbeda jauh, dan latihan menilai empat prosedur benar atau salah. Kedalaman: satu contoh perbandingan salah-benar dan empat latihan penilaian prosedur. Notasi: sumber bebas ditandai dinolkan dan sumber bergantung ditandai tetap aktif pada tiap gambar kontribusi; Z_th hasil sumber uji dalam ohm. Asumsi dan batas: aturan berlaku untuk sumber bergantung linier; bila besaran kendali berasal dari sumber bebas tertentu, kontribusi sumber itu tetap dihitung melalui besaran kendali yang berubah per kontribusi. Kesalahan umum: menonaktifkan sumber bergantung karena bentuknya sumber lalu kehilangan suku kendali dari Z_th. Keterkaitan: melengkapi Bab 8 subbab B dan Bab 10 subbab C dan D; contoh penerapan penuh pada jaringan bersumber bergantung dikerjakan subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Rangkaian dengan Sumber Bergantung dan Penyelesaian Lengkap</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan satu jaringan bersumber bergantung secara lengkap dari persamaan sampai ekivalen Thevenin. Cakupan: kasus jaringan dengan sumber tegangan bebas 100 ∠ 0° V, impedansi 20 ohm dan j30 ohm, serta sumber tegangan bergantung 0,5V_x dengan V_x adalah tegangan lintas 20 ohm; penulisan hubungan kendali dalam arus loop; penyusunan dan penyelesaian persamaan mesh satu loop yang memuat sumber bergantung; perhitungan arus dan V_x; pencarian V_th pada terminal keluaran; pencarian Z_th melalui sumber uji 1 ∠ 0° V dengan sumber bebas dinolkan dan sumber bergantung tetap aktif; dan pemeriksaan kewajaran bahwa Z_th berbeda dari hasil reduksi tanpa sumber bergantung. Kedalaman: satu kasus penuh tujuh langkah dengan dua perhitungan ekivalen. Notasi: μ = 0,5 tak bersatuan; V_x volt; arus ampere; Z_th ohm kartesius dan polar; sumber uji ditandai sebagai alat bukan bagian rangkaian asli. Asumsi dan batas: koefisien 0,5 dipilih agar angka bersih; koefisien yang membuat rangkaian tak stabil misalnya osilasi berada di luar cakupan tunak dan menjadi milik berkas rangkaian dinamik serta Elektronika Analog. Kesalahan umum: memasukkan sumber bergantung ke ruas kanan lalu lupa bahwa besaran kendalinya sendiri fungsi peubah yang dicari. Keterkaitan: merangkum Bab 5, Bab 10, dan Bab 13; pola sumber uji yang sama dipakai Z_th rangkaian op-amp pada berkas Elektronika Analog dan model transistor kecil sinyal.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Pemeriksaan Kewajaran Hasil dan Penelusuran Kesalahan Hitung</strong></summary>
+
+**Fokus bab:** Menetapkan lapisan-lapisan pemeriksaan hasil analisis dan prosedur sistematis menelusuri galat.
+
+**Capaian bab:** Pembaca mampu memeriksa kewajaran besar, memverifikasi dengan Kirchhoff independen, mengenali galat aljabar kompleks, dan menelusuri sumbernya.
+
+**Batas bab:** Pemeriksaan hasil analisis fasor; keseimbangan daya rinci milik Buku 5 Bab 12; ketidakpastian pengukuran milik Buku 12 dan berkas Pengukuran Listrik.
+
+<details>
+<summary>A. Memeriksa Kewajaran Besar Tegangan dan Arus terhadap Nilai Sumber</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan pemeriksaan kewajaran orde besar sebagai lapisan verifikasi pertama dan termurah. Cakupan: senarai pertanyaan kewajaran yaitu apakah arus cabang seorde tegangan sumber dibagi impedansi tipikal, apakah tegangan node berada di antara nilai sumber-sumber yang mengapitnya untuk jaringan pasif, apakah tidak ada hasil yang melebihi sumber pada jaringan tanpa resonansi atau sumber bergantung, dan apakah satuan serta orde tiap hasil konsisten dengan data, contoh menilai tiga hasil analisis yang satu di antaranya jelas tidak wajar karena arus 400 ampere dari sumber 220 volt pada impedansi puluhan ohm, tindakan menolak dan menghitung ulang bila kewajaran gagal sebelum verifikasi mahal dijalankan, dan latihan menilai kewajaran empat set hasil. Kedalaman: empat latihan penilaian dengan tindakan lanjut tiap putusan. Notasi: orde besar dinyatakan sebagai kisaran pangkat sepuluh; perbandingan terhadap taksiran V/Z tipikal; hasil yang ditolak ditandai dan alasannya dicatat. Asumsi dan batas: pemeriksaan kewajaran dapat meloloskan hasil yang salah halus sehingga tidak menggantikan verifikasi Kirchhoff subbab C; pada jaringan resonan atau bersumber bergantung arus besar bisa sah dan catatan ini mencegah penolakan keliru. Kesalahan umum: membuang hasil yang sebenarnya benar karena tidak menyadari jaringan mengandung sumber bergantung yang dapat memperbesar arus. Keterkaitan: memakai taksiran |Z| Buku 3 Bab 13 subbab A; lapisan ini menjadi langkah pertama alur penelusuran subbab E.
+
+</details>
+
+<details>
+<summary>B. Memeriksa Keseimbangan Daya sebagai Verifikasi Silang (rujukan Buku 5 Bab 12)</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenal pemeriksaan keseimbangan daya sebagai verifikasi silang terkuat dan batas penggunaannya di buku ini. Cakupan: gagasan bahwa jumlah daya yang dibangkitkan sumber wajib sama dengan jumlah daya yang diserap elemen sebagai konsekuensi kekekalan energi, bentuk sederhana yang dapat dipakai sekarang yaitu daya aktif P = I²R total pada resistansi dibandingkan dengan V I cos φ tiap sumber dengan φ dari hasil analisis, contoh memeriksa keseimbangan daya aktif jaringan dua mesh dari hasil Bab 6 subbab E dengan angka yang cocok dalam batas pembulatan, penegasan bahwa keseimbangan daya lengkap mencakup daya reaktif dan semu milik Buku 5 Bab 12 sehingga di sini hanya versi aktifnya, dan latihan memeriksa keseimbangan daya aktif satu jaringan. Kedalaman: satu contoh pemeriksaan daya aktif penuh dan satu latihan mandiri. Notasi: P dalam watt; I²R per resistor dijumlahkan; cos φ dihitung dari sudut hasil analisis; selisih keseimbangan dilaporkan persen. Asumsi dan batas: versi aktif saja yang dipakai di buku ini karena Q dan S belum didefinisikan formal; ketidakcocokan besar menunjuk galat analisis bukan pelanggaran kekekalan energi. Kesalahan umum: memeriksa keseimbangan dengan daya semu V I tanpa faktor daya sehingga hasil tampak tidak seimbang padahal perbandingannya yang salah. Keterkaitan: rujukan lengkap Buku 5 Bab 12; lapisan ini menjadi verifikasi silang kedua pada alur subbab E dan pola standar studi kasus Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>C. Verifikasi dengan Hukum Kirchhoff pada Node atau Loop yang Belum Terpakai</summary>
+
+**Brief:** Tujuan: pembaca dapat memilih tempat verifikasi Kirchhoff yang benar-benar independen dari persamaan yang sudah dipakai. Cakupan: prinsip bahwa verifikasi hanya bermakna bila memakai persamaan yang tidak ikut menyusun solusi yaitu node atau loop yang belum terpakai, prosedur mencatat persamaan yang sudah terpakai lalu memilih sisa yang bebas, contoh verifikasi hasil node Bab 4 subbab E dengan KVL pada loop luar yang belum terpakai dan verifikasi hasil mesh dengan KCL satu node sesuai Bab 6 subbab C, kriteria penerimaan selisih sebesar pembulatan, dan latihan memilih dua tempat verifikasi independen untuk satu jaringan tiga node tiga mesh. Kedalaman: satu contoh verifikasi loop bebas dan satu latihan pemilihan tempat. Notasi: persamaan terpakai dan bebas dicatat sebagai senarai bernomor; selisih verifikasi dalam persen; tempat verifikasi ditandai pada gambar. Asumsi dan batas: jaringan dengan N node dan M mesh selalu menyisakan kombinasi persamaan bebas yang cukup; bila semua persamaan terpakai, verifikasi beralih ke keseimbangan daya subbab B. Kesalahan umum: memverifikasi dengan persamaan yang persis dipakai menyusun solusi sehingga verifikasi selalu lolos apa pun galatnya. Keterkaitan: memakai Bab 1 dan melengkapi Bab 4 subbab E serta Bab 6 subbab C; prinsip independensi verifikasi ini menjadi pola baku Buku 12 Bab 12 tentang validasi model.
+
+</details>
+
+<details>
+<summary>D. Kesalahan Aljabar Kompleks yang Paling Sering Terjadi</summary>
+
+**Brief:** Tujuan: pembaca dapat menguasai katalog galat aljabar kompleks beserta gejala dan koreksinya. Cakupan: katalog enam galat beserta gejala masing-masing yaitu penjumlahan dalam polar, pembagian tanpa konjugat, tertukarnya cos dan sin saat konversi, mode derajat dan radian pada alat hitung, tanda suku bersama yang terbalik pada mesh atau node, dan pembulatan dini yang menumpuk, contoh numerik kecil memperlihatkan besar galat tiap jenis misalnya hasil bagi tanpa konjugat yang sudutnya berlawanan tanda, pasangan gejala dan tersangka sebagai alat diagnosis cepat, dan latihan mendiagnosis empat baris perhitungan yang salah. Kedalaman: empat latihan diagnosis dengan penunjukan jenis galat dan koreksinya. Notasi: galat dinamai konsisten dengan daftar Bab 6 subbab D yang diperluas dua butir; contoh numerik memakai angka sederhana agar galatnya tampak jelas. Asumsi dan batas: katalog berlaku untuk perhitungan tangan dan alat hitung saku; galat pembulatan alat numerik komputer tidak dibahas. Kesalahan umum: mengoreksi satu gejala dengan mengubah tanda hasil akhir alih-alih menemukan galat di langkah antara. Keterkaitan: memperluas Bab 6 subbab D dan melengkapi Bab 4 subbab C; katalog ini menjadi bahan diagnosis pada alur penelusuran subbab E.
+
+</details>
+
+<details>
+<summary>E. Alur Sistematis Menelusuri Sumber Kesalahan Hasil Analisis</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan alur penelusuran galat yang terstruktur ketika hasil tidak lolos verifikasi. Cakupan: alur lima langkah yaitu mulai dari lapisan termurah kewajaran subbab A, lalu verifikasi Kirchhoff independen subbab C, lalu keseimbangan daya subbab B, bila gagal telusuri mundur langkah bernomor dengan katalog subbab D, dan terakhir periksa ulang penyusunan persamaan terhadap gambar fasor, aturan bahwa penelusuran selalu dari gejala ke langkah bukan mengulang semua dari nol, contoh menelusuri satu galat tanda suku bersama yang disisipkan pada sistem dua mesh sampai ketemu langkahnya, kebiasaan mencatat galat pribadi ke dalam daftar periksa pribadi, dan latihan menelusuri satu kasus gagal verifikasi. Kedalaman: satu contoh penelusuran penuh dan satu latihan mandiri dengan kunci langkah penyebab. Notasi: langkah bernomor dari catatan perhitungan menjadi ruang pencarian; hasil tiap lapisan verifikasi dicatat lolos atau gagal sebagai peta penelusuran. Asumsi dan batas: alur mengandaikan catatan perhitungan bernomor sesuai disiplin Bab 9 subbab C Buku 3; tanpa jejak bernomor penelusuran mundur tidak mungkin. Kesalahan umum: mengulang seluruh perhitungan dengan tergesa sehingga galat sistematis yang sama terulang persis. Keterkaitan: merangkum Bab 14 seluruhnya; alur ini menjadi prosedur wajib studi kasus Bab 15 subbab D dan budaya kerja verifikasi Buku 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Studi Kasus: Analisis Jaringan AC Dua Loop dengan Angka Nyata</strong></summary>
+
+**Fokus bab:** Workshop terpadu menganalisis satu jaringan dua loop berangka nyata dengan dua metode dan interpretasi fisis lengkap.
+
+**Capaian bab:** Pembaca mampu merencanakan, menyelesaikan, memverifikasi silang, dan menafsirkan analisis jaringan AC nyata dari awal sampai akhir.
+
+**Batas bab:** Jaringan dua loop satu frekuensi; interpretasi daya memakai P = I²R dan VI cos φ dasar karena P, Q, S formal milik Buku 5.
+
+<details>
+<summary>A. Deskripsi Jaringan dan Data Komponen Berupa Nilai Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menerima deskripsi jaringan nyata dan menerjemahkannya menjadi data kerja yang lengkap. Cakupan: kasus jaringan distribusi kecil satu fasa yaitu sumber 220 volt 50 Hz dengan impedansi saluran 0,4 + j0,6 ohm menuju simpul beban, beban satu motor dimodelkan 20 + j15 ohm, beban dua pemanas 40 ohm, dan beban tiga lampu dimodelkan 60 − j80 ohm setelah kapasitor internalnya diperhitungkan; penerjemahan deskripsi menjadi gambar rangkaian dua loop tiga cabang beban; pencatatan data sebagai senarai bernomor dengan satuan pokok; identifikasi besaran yang diminta yaitu arus tiap beban, tegangan simpul beban, dan daya aktif tiap cabang; dan pemeriksaan awal syarat tunak satu frekuensi. Kedalaman: satu penerjemahan deskripsi penuh menjadi data dan gambar kerja. Notasi: impedansi ohm kartesius; sumber volt efektif 50 Hz; daya watt sebagai besaran diminta; gambar kerja ditandai terminal dan node. Asumsi dan batas: model beban adalah penyederhanaan yang sah untuk latihan; model motor nyata lebih rumit dan milik berkas Mesin Listrik; angka dipilih realistis untuk skala rumah dan bengkel kecil. Kesalahan umum: langsung menghitung tanpa menerjemahkan deskripsi menjadi gambar sehingga topologi salah baca. Keterkaitan: memakai persiapan Bab 2; jaringan ini diselesaikan subbab B sampai E dan menjadi miniatur distribusi yang diperluas Buku 6 Bab 9.
+
+</details>
+
+<details>
+<summary>B. Perencanaan Metode dan Transformasi ke Domain Fasor</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun rencana metode beralasan dan gambar fasor lengkap untuk jaringan studi kasus. Cakupan: transformasi seluruh elemen ke impedansi dan sumber ke fasor 220 ∠ 0° V dengan referensi dipilih pada sumber; penghitungan jumlah node esensial dua selain referensi dan jumlah mesh dua; penerapan strategi keputusan Bab 7 subbab D yang menghasilkan kedua metode setara jumlahnya sehingga keduanya akan dipakai sebagai verifikasi silang; catatan rencana tiga baris sesuai Bab 2 subbab D; pertimbangan bahwa admitansi tiga cabang beban memudahkan node; dan penyiapan tabel kerja langkah bernomor sebelum menghitung. Kedalaman: satu perencanaan penuh lima langkah berhenti sebelum eksekusi. Notasi: N − 1 = 1 persamaan node karena salah satu node terikat sumber dan M = 2 persamaan mesh dicatat eksplisit; admitansi beban dalam siemens dipersiapkan; rencana tiga baris ditulis sebagai kalimat. Asumsi dan batas: jumlah persamaan node bergantung pilihan referensi; dengan referensi di terminal sumber, node simpul beban menjadi satu-satunya peubah bebas dan itu keunggulan yang dicatat. Kesalahan umum: merencanakan dua metode tetapi hanya mengeksekusi satu sehingga verifikasi silang batal. Keterkaitan: memakai Bab 2 dan Bab 7; rencana ini dieksekusi subbab C dan D sebagai dua jalur yang hasilnya wajib bertemu.
+
+</details>
+
+<details>
+<summary>C. Penyelesaian Lengkap dengan Metode Node</summary>
+
+**Brief:** Tujuan: pembaca dapat mengeksekusi jalur node studi kasus dari persamaan sampai seluruh besaran yang diminta. Cakupan: penulisan admitansi total simpul beban sebagai jumlah admitansi saluran seri sumber dan tiga cabang beban; penyusunan satu persamaan node tunggal; perhitungan tegangan simpul V_b sekitar 208 ∠ −6,5° V; penurunan arus tiap beban melalui I = V_b/Z; perhitungan arus saluran; penurunan daya aktif tiap cabang melalui I²R; penyajian seluruh hasil dalam senarai bernomor bersatuan; dan persiapan data untuk verifikasi mesh. Kedalaman: satu eksekusi penuh tujuh langkah dengan satuan tiap angka. Notasi: V_b volt efektif bersudut; arus beban ampere; admitansi siemens empat desimal; daya watt; langkah bernomor sebagai jejak audit. Asumsi dan batas: persamaan node tunggal sah karena referensi dipilih di sumber; hasil ini menjadi acuan yang diverifikasi subbab D bukan dianggap benar otomatis. Kesalahan umum: menghitung arus beban dari tegangan sumber penuh 220 volt bukan dari tegangan simpul hasil. Keterkaitan: memakai Bab 3 dan Bab 4; hasilnya dibandingkan dengan mesh pada subbab D dan ditafsirkan subbab E.
+
+</details>
+
+<details>
+<summary>D. Verifikasi Silang Hasil dengan Metode Mesh</summary>
+
+**Brief:** Tujuan: pembaca dapat mengeksekusi jalur mesh secara independen dan membuktikan kedua jalur bertemu. Cakupan: penyusunan dua persamaan mesh dari gambar fasor subbab B; penyelesaian sistem dua peubah dengan Cramer; penurunan arus cabang beban dari kombinasi arus mesh; perbandingan tiap besaran dengan hasil node subbab C dengan selisih wajib di bawah setengah persen; pemeriksaan tambahan keseimbangan daya aktif total dibangkitkan melawan diserap; contoh tindakan penelusuran Bab 14 subbab E bila selisih besar termasuk satu galat yang sengaja disimulasikan pada catatan kaki latihan; dan simpulan hasil terverifikasi ganda. Kedalaman: satu eksekusi mesh penuh dengan dua lapisan verifikasi dan satu simulasi penelusuran galat. Notasi: Iₐ dan I_b ampere efektif; selisih node-mesh dilaporkan persen per besaran; daya aktif total watt pada kedua sisi keseimbangan; langkah bernomor. Asumsi dan batas: kecocokan dua metode membuktikan konsistensi aljabar bukan kebenaran model; kesalahan model misalnya salah baca topologi lolos dari verifikasi ini dan menjadi urusan subbab E serta Buku 12. Kesalahan umum: menyatakan terverifikasi padahal mesh dihitung dari arus node sebagai masukan sehingga tidak independen. Keterkaitan: memakai Bab 5, Bab 6, dan Bab 14; hasil ganda ini menjadi bahan tafsiran subbab E dan pola wajib seluruh studi kasus seri.
+
+</details>
+
+<details>
+<summary>E. Interpretasi Fisis Hasil: Besar, Fasa, dan Arah Aliran Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan angka hasil menjadi pernyataan fisis yang bermakna bagi keputusan teknik. Cakupan: tafsiran jatuh tegangan saluran sekitar 12 volt atau 5,5 persen sebagai penyebab tegangan beban di bawah nominal; tafsiran sudut arus motor yang tertinggal sebagai ciri beban induktif dan sudut cabang lampu yang mendahului sebagai efek kapasitor internal; pernyataan arah aliran daya aktif dari sumber ke seluruh beban dengan nilai per cabang; pengamatan bahwa cabang kapasitif menyuplai daya reaktif lokal yang meringankan saluran sebagai pratinjau koreksi faktor daya; penilaian apakah jaringan layak atau perlu perbaikan dengan kriteria kualitatif; dan latihan menafsirkan satu variasi data beban. Kedalaman: satu tafsiran penuh lima butir dari angka subbab C dan D ditambah satu latihan variasi. Notasi: jatuh tegangan dalam volt dan persen; sudut arus derajat dengan istilah tertinggal dan mendahului; daya aktif per cabang watt; arah aliran dinyatakan sumber ke beban. Asumsi dan batas: tafsiran daya memakai P = I²R dan VI cos φ dasar; dekomposisi P, Q, S formal menunggu Buku 5 sehingga istilah daya reaktif dipakai kualitatif; batas 5,5 persen jatuh tegangan dibandingkan praktik umum dan untuk ketentuan resmi perlu verifikasi standar setempat. Kesalahan umum: melaporkan angka tanpa kalimat tafsiran sehingga pembaca non-teknis tidak memperoleh makna. Keterkaitan: memakai Bab 12 subbab E Buku 3 tentang jatuh tegangan; tafsiran kapasitor internal menjadi pintu koreksi faktor daya Buku 6 Bab 1 dan daya reaktif formal Buku 5 Bab 3.
+
+</details>
+
+<details>
+<summary>F. Pelajaran Metode yang Dapat Digeneralisasi ke Jaringan Lain</summary>
+
+**Brief:** Tujuan: pembaca dapat menyarikan pelajaran metode dari studi kasus menjadi bekal yang berlaku untuk jaringan mana pun. Cakupan: senarai enam pelajaran tergeneralisasi yaitu terjemahkan deskripsi menjadi gambar sebelum menghitung, pilih referensi yang meminimumkan peubah, rencanakan dua metode bila ukurannya memungkinkan agar verifikasi silang gratis, jaga bentuk dan satuan tiap langkah, verifikasi berlapis dari termurah ke termahal, dan akhiri dengan tafsiran fisis bukan hanya angka; pemetaan tiap pelajaran ke bab pendukungnya sebagai rujukan ulang; contoh menerapkan senarai ini pada jaringan tiga node sebagai latihan rencana tanpa hitungan; penegasan bahwa pola yang sama dipakai buku-buku lanjut dengan kompleksitas bertambah; dan latihan menulis senarai pelajaran versi pribadi pembaca. Kedalaman: satu pemetaan enam pelajaran ke bab dan satu latihan rencana penerapan. Notasi: pelajaran dinomori 1 sampai 6 dan dirujuk ke bab dengan nomor eksplisit; tidak ada simbol atau angka baru. Asumsi dan batas: senarai pelajaran bersifat metode dan tidak menggantikan penguasaan isi tiap bab; pembaca dianjurkan mengulang bab yang dirujuk bila satu pelajaran terasa asing. Kesalahan umum: melompat ke buku berikutnya tanpa mampu mengulangi studi kasus ini dari deskripsi sampai tafsiran secara mandiri. Keterkaitan: merangkum Buku 4 seluruhnya dan menjadi jembatan metode ke daya Buku 5, resonansi Buku 7, dan tiga fasa Buku 10 yang jaringan studinya memakai pola kerja yang sama.
+
+</details>
+
+</details>
+
+</details>
+<details>
+<summary><strong>Buku 5: Daya pada Rangkaian Arus Bolak-Balik</strong></summary>
+
+**Fokus:** Tiga jenis daya pada tunak sinusoidal yaitu daya aktif P, daya reaktif Q, dan daya semu S, beserta segitiga daya, faktor daya, daya kompleks dan kekekalannya, daya per elemen, dan pengantar pembacaan wattmeter.
+
+**Posisi dalam seri:** Buku kelima dari dua belas; melengkapi analisis rangkaian Buku 4 dengan bahasa energi dan menjadi motivasi langsung perbaikan faktor daya Buku 6, prasyarat daya tiga fasa Buku 10, dan daya nonsinusoidal Buku 11.
+
+**Prasyarat:** Buku 3 seluruhnya khususnya nilai efektif Bab 13 dan sifat elemen Bab 2 sampai Bab 4; Buku 4 untuk beban gabungan dan verifikasi; nilai efektif dan daya sesaat Buku 1 Bab 9 dan Bab 13 sampai Bab 14; konjugat kompleks Buku 2 Bab 7.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 13 jalur inti berurutan; Bab 14 pengantar prinsip wattmeter yang aspek praktisnya milik Buku 12; Bab 15 studi kasus tagihan energi berangka sebagai latihan terpadu.
+
+**Capaian pembelajaran:** Pembaca mampu menghitung P, Q, dan S dari data tegangan-arus, impedansi, maupun daya kompleks; menggambar segitiga daya dan menentukan faktor daya beserta sifatnya; memverifikasi hasil analisis melalui kekekalan daya kompleks; menghitung daya total gabungan beban seri dan paralel; serta menaksir energi dan arus saluran beban rumah tangga.
+
+**Batas cakupan:** Metode dan ekonomi perbaikan faktor daya milik Buku 6; sistem dan daya tiga fasa milik Buku 10; daya nonsinusoidal dan daya distorsi milik Buku 11; penyambungan wattmeter praktis dan ketidakpastian ukur milik Buku 12 dan berkas Pengukuran Listrik; tarif listrik komersial rinci di luar cakupan seri.
+
+<details>
+<summary><strong>Bab 1: Daya Sesaat Beban Umum p(t) = v(t) i(t)</strong></summary>
+
+**Fokus bab:** Membangun ungkapan daya sesaat beban umum berfasa dan menguraikannya menjadi komponen tetap dan berdenyut.
+
+**Capaian bab:** Pembaca mampu menurunkan p(t) beban umum, menjelaskan denyut berfrekuensi ganda, dan mensketsa bentuk gelombangnya untuk berbagai sudut fasa.
+
+**Batas bab:** Beban linier tunak sinusoidal; rata-rata periode penuh menjadi P milik Bab 2; energi penyimpanan elemen milik Bab 9 dan Bab 10.
+
+<details>
+<summary>A. Dari Daya Sesaat Komponen Tunggal ke Beban Umum Berfasa (menyambung Buku 1 Bab 13-14)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun ungkapan daya sesaat beban umum dari hasil kali tegangan dan arus yang berbeda fasa. Cakupan: penulisan v(t) = √2 V cos(ωt) dan i(t) = √2 I cos(ωt − φ) dengan V dan I nilai efektif serta φ selisih fasa tegangan dikurangi arus, hasil kali p(t) = v(t) i(t) sebagai titik tolak, penyambungan ke kasus komponen tunggal Buku 1 Bab 13 untuk resistor dan Bab 14 untuk L dan C sebagai kasus khusus φ = 0 dan φ = ±90 derajat, penegasan bahwa beban umum adalah campuran keduanya, dan latihan menuliskan p(t) untuk tiga nilai φ berbeda. Kedalaman: tiga latihan penulisan ungkapan dengan identifikasi kasus khusus tiap φ. Notasi: V dan I efektif volt dan ampere, φ derajat, ω rad/s, faktor √2 eksplisit pada amplitudo. Asumsi dan batas: tunak sinusoidal satu frekuensi; beban nonlinear membuat bentuk p(t) lain dan milik Buku 11. Kesalahan umum: menghilangkan √2 pada kedua amplitudo sehingga p(t) berlebih dua kali. Keterkaitan: menyambung Buku 1 Bab 13-14 dan menjadi bahan penguraian subbab B serta rata-rata Bab 2.
+
+</details>
+
+<details>
+<summary>B. Menguraikan p(t) menjadi Komponen Tetap dan Komponen Berdenyut</summary>
+
+**Brief:** Tujuan: pembaca dapat menguraikan p(t) beban umum menjadi suku tetap dan suku berdenyut melalui identitas trigonometri. Cakupan: penerapan identitas cos A cos B = ½[cos(A − B) + cos(A + B)] pada hasil kali subbab A, hasil penguraian p(t) = VI cos φ + VI cos(2ωt − φ) atau bentuk setara VI cos φ(1 + cos 2ωt) + VI sin φ sin 2ωt yang memisahkan bagian tak berdenyut dan bagian quadratur, identifikasi suku pertama sebagai cikal bakal daya aktif dan suku quadratur sebagai cikal bakal daya reaktif, pemeriksaan kasus φ = 0 dan φ = 90 derajat yang mengembalikan hasil Buku 1, dan latihan menguraikan dua kasus φ. Kedalaman: dua latihan penguraian penuh dengan pemeriksaan dua kasus khusus. Notasi: identitas trigonometri dinyatakan eksplisit sekali; suku-suku hasil dalam watt; bentuk quadratur memakai sin φ yang menghubungkan ke Bab 4. Asumsi dan batas: penguraian memakai identitas hasil kali kosinus dari Buku 1 Bab 2; kedua bentuk hasil setara dan dipilih sesuai keperluan gambar. Kesalahan umum: salah tanda pada suku selisih frekuensi karena tertukar A − B dengan B − A. Keterkaitan: memakai Buku 1 Bab 2 dan Bab 13; suku tetap menjadi P pada Bab 2 dan Bab 3 sedangkan suku quadratur menjadi Q pada Bab 4.
+
+</details>
+
+<details>
+<summary>C. Frekuensi Denyut Daya yang Dua Kali Frekuensi Tegangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan dan menghitung frekuensi denyut daya beserta konsekuensinya. Cakupan: pembacaan suku cos(2ωt − φ) sebagai denyut berfrekuensi 2ω yaitu 100 Hz pada jaringan 50 Hz, alasan penggandaan yaitu hasil kali dua sinusoida berfrekuensi sama, konsekuensi praktis denyut torsi pada motor dan kedip cahaya lampu pijar yang keduanya mengikuti 100 Hz, perhitungan periode denyut 10 milisekon, dan latihan menyatakan frekuensi dan periode denyut untuk tiga frekuensi jaringan berbeda. Kedalaman: tiga latihan perhitungan frekuensi denyut dengan satu paragraf konsekuensi praktis. Notasi: f dalam hertz, ω = 2πf rad/s, periode denyut T/2 dalam sekon dan milisekon. Asumsi dan batas: konsekuensi mekanis dan optis disebut kualitatif; analisis torsi motor rinci milik berkas Mesin Listrik. Kesalahan umum: menyatakan daya berdenyut pada 50 Hz sehingga periode dan konsekuensinya salah dua kali. Keterkaitan: menyambung pengamatan kedip Buku 1 Bab 1 dan menjadi dasar pengukuran riak daya pada Buku 12; suku denyut ini terbukti tak menyumbang rata-rata pada Bab 2 subbab B.
+
+</details>
+
+<details>
+<summary>D. Makna Fisis Bagian Tetap dan Bagian Berdenyut</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan kedua bagian p(t) sebagai aliran energi yang berbeda watak. Cakupan: tafsiran bagian tetap VI cos φ sebagai aliran energi satu arah netto dari sumber ke beban yang menjadi kerja berguna misalnya kalor dan mekanik, tafsiran bagian berdenyut quadratur VI sin φ sin 2ωt sebagai energi yang bolak-balik disimpan lalu dikembalikan tiap setengah periode denyut, analogi mekanis dorong gesek untuk bagian tetap dan pegas untuk bagian berdenyut, penjelasan bahwa beban menyerap netto hanya bagian tetap, dan latihan menafsirkan komposisi p(t) tiga beban berbeda φ. Kedalaman: tiga latihan tafsiran komposisi dengan kalimat energi per beban. Notasi: VI cos φ dan VI sin φ dalam watt sebagai amplitudo kedua bagian; arah energi dinyatakan sumber ke beban dan beban ke sumber bergantian. Asumsi dan batas: tafsiran energi bolak-balik dimaterialkan sebagai medan magnet dan medan listrik pada Bab 9 dan Bab 10. Kesalahan umum: menganggap bagian berdenyut sebagai rugi yang terbuang padahal energinya kembali ke sumber. Keterkaitan: menjadi jembatan makna Bab 3 dan Bab 4; penyimpanan energinya dihitung Bab 9 subbab D dan Bab 10 subbab D.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan p(t) untuk Beban dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan mengevaluasi p(t) beban nyata pada waktu-waktu terpilih. Cakupan: kasus beban 220 volt 50 Hz menarik 5 ampere efektif dengan arus tertinggal 36,87 derajat; penulisan v(t) dan i(t) eksplisit; penguraian p(t) menjadi 880(1 + cos(200πt − 36,87°)) watt ditambah suku quadratur 660 sin(200πt − 36,87°) watt atau bentuk setara hasil kali langsung; evaluasi p(t) pada empat titik waktu terpilih dalam satu periode denyut termasuk titik nol dan titik ekstrem; penafsiran tanda negatif sesaat sebagai pengembalian energi; dan latihan mengevaluasi p(t) beban berbeda φ pada tiga titik waktu. Kedalaman: satu contoh penuh lima langkah dan satu latihan mandiri. Notasi: nilai efektif volt dan ampere; cos 36,87° = 0,8 dan sin 36,87° = 0,6 dipakai eksplisit; waktu dalam milisekon; p(t) dalam watt sesaat. Asumsi dan batas: evaluasi titik waktu memakai kalkulator atau substitusi sudut istimewa; bentuk gelombang penuhnya digambar subbab F. Kesalahan umum: mengevaluasi suku 2ωt dengan ω alih-alih 2ω sehingga seluruh titik waktu salah. Keterkaitan: memakai Bab 1 subbab A sampai D; nilai rata-rata hasil evaluasi ini dikonfirmasi Bab 2 subbab E dan sketsanya subbab F.
+
+</details>
+
+<details>
+<summary>F. Sketsa Bentuk Gelombang Daya untuk Berbagai Sudut Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat mensketsa dan membaca bentuk gelombang daya untuk rentang sudut fasa dari nol sampai sembilan puluh derajat. Cakupan: ciri sketsa p(t) untuk φ = 0 yang seluruhnya positif beralas nol, φ = 90 derajat yang simetris murni berdenyut dengan rata-rata nol, dan φ antaranya yang bergeser ke bawah sampai menyentuh atau sedikit menembus sumbu nol, hubungan luas daerah positif netto dengan daya aktif dan luas bergantian dengan daya reaktif, prosedur sketsa tiga langkah dari amplitudo kedua suku, dan latihan mensketsa tiga kasus φ dengan sumbu berskala. Kedalaman: tiga latihan sketsa berskala dengan pembacaan luas kualitatif tiap kasus. Notasi: sumbu tegak watt dan sumbu datar milisekon atau derajat listrik 2ωt; amplitudo VI(1 + cos φ) dan titik minimum VI(cos φ − 1) dinyatakan sebagai patokan sketsa. Asumsi dan batas: sketsa kualitatif berskala patokan bukan plot presisi; plot presisi menjadi latihan alat gambar pada Buku 12 Bab 3. Kesalahan umum: menggambar p(t) berfrekuensi sama dengan v(t) padahal denyutnya dua kali lipat. Keterkaitan: memvisualkan Bab 1 seluruhnya; pembacaan luas menjadi intuisi rata-rata Bab 2 subbab A dan segitiga daya Bab 6.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Daya Rata-Rata pada Keadaan Tunak Sinusoidal</strong></summary>
+
+**Fokus bab:** Menurunkan daya rata-rata satu periode dan menetapkan peran cos φ sebagai penentunya.
+
+**Capaian bab:** Pembaca mampu merata-ratakan p(t), menjelaskan lenyapnya suku berdenyut, dan menghitung P = VI cos φ pada kasus nyata.
+
+**Batas bab:** Rata-rata periode penuh sinusoidal; definisi formal P sebagai besaran bernama milik Bab 3; energi kWh milik Bab 15.
+
+<details>
+<summary>A. Merata-ratakan Daya Sesaat selama Satu Periode Penuh</summary>
+
+**Brief:** Tujuan: pembaca dapat melaksanakan operasi rata-rata periode pada p(t) dan memperoleh ungkapan daya rata-rata. Cakupan: definisi rata-rata sebagai integral p(t) dt dibagi T tanpa menuntut penurunan integral rinci sehingga cukup dinyatakan hasilnya, penerapan pada bentuk terurai Bab 1 subbab B, hasil bahwa suku tetap lolos utuh menjadi VI cos φ, pernyataan bahwa suku berdenyut memberi nol yang dibuktikan subbab B, penulisan lambang P untuk daya rata-rata, dan latihan merata-ratakan p(t) dua beban berbeda φ. Kedalaman: dua latihan rata-rata dengan hasil numerik. Notasi: P dalam watt; T periode 20 milisekon pada 50 Hz; integral ditulis sebagai operasi rata-rata tanpa perluasan langkah kalkulus. Asumsi dan batas: rata-rata diambil atas satu periode penuh denyut; rata-rata atas jendela sembarang tidak menghasilkan P dan catatan ini mencegah salah pakai. Kesalahan umum: merata-ratakan amplitudo puncak v dan i lalu mengalikannya sehingga hasil berlebih √2 kali √2 = 2 kali. Keterkaitan: memakai penguraian Bab 1 subbab B; hasilnya menjadi definisi operasional Bab 3 dan bukti nolnya subbab B bab ini.
+
+</details>
+
+<details>
+<summary>B. Alasan Komponen Berdenyut Menyumbang Nol pada Rata-Rata</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa integral satu periode penuh dari sinusoida berfrekuensi berapa pun bernilai nol. Cakupan: argumen simetri bahwa luas positif dan negatif sinusoida lengkap saling meniadakan, pernyataan hasil untuk cos(2ωt − φ) berapa pun φ-nya, konfirmasi numerik dengan menghitung luas dua setengah periode denyut yang berlawanan tanda, kaitan dengan pengamatan energi bolak-balik Bab 1 subbab D yaitu energi yang dipinjam selalu dikembalikan dalam satu periode, dan latihan menunjukkan lenyapnya suku denyut pada dua ungkapan p(t). Kedalaman: dua latihan konfirmasi dengan satu pemeriksaan numerik luas. Notasi: 2ωt dalam derajat atau radian konsisten; luas dalam joule sebagai integral daya terhadap waktu dinyatakan sekali. Asumsi dan batas: lenyapnya suku berlaku untuk rata-rata satu periode penuh atau kelipatannya; untuk jendela pendek suku denyut justru dominan dan ini menjadi dasar pengukuran riak Buku 12. Kesalahan umum: mengira suku denyut hilang karena kecil padahal ia hilang karena simetri berapa pun amplitudonya. Keterkaitan: melengkapi Bab 2 subbab A dan Bab 1 subbab D; argumen simetri yang sama dipakai nilai efektif Buku 1 Bab 9 dan ortogonalitas harmonisa Buku 11 Bab 4.
+
+</details>
+
+<details>
+<summary>C. Faktor cos φ sebagai Penentu Besar Daya Rata-Rata</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan peran cos φ dan menghitung dampaknya pada daya yang diserahkan. Cakupan: pembacaan P = VI cos φ bahwa untuk V dan I tetap daya aktif mengecil saat φ membesar, tabel dilarang sehingga disajikan tiga kasus berurutan yaitu φ = 0 dengan P = VI, φ = 60 derajat dengan P = 0,5 VI, dan φ = 90 derajat dengan P = 0, tafsiran bahwa arus yang sama besar mengantarkan daya berbeda tergantung fasanya, pengenalan istilah cos φ sebagai faktor daya yang dibakukan Bab 7, dan latihan menghitung P tiga beban dengan V dan I sama tetapi φ berbeda. Kedalaman: tiga latihan perhitungan dengan perbandingan hasil satu paragraf. Notasi: cos φ tak bersatuan; P watt; V volt dan I ampere efektif; φ derajat. Asumsi dan batas: perbandingan mengandaikan V dan I dijaga tetap; pada kenyataan beban berφ besar menarik I lebih besar untuk P sama dan itu menjadi masalah arus saluran Bab 15 subbab D. Kesalahan umum: menyimpulkan beban induktif tidak memakai daya padahal P-nya kecil tapi bukan nol. Keterkaitan: menjadi inti definisi faktor daya Bab 7 dan motivasi koreksi Buku 6 Bab 1; dampak arus salurannya dihitung Bab 15 subbab D.
+
+</details>
+
+<details>
+<summary>D. Daya Rata-Rata pada Beban Resistif Murni dan Reaktif Murni</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan menafsirkan daya rata-rata dua kasus batas beban. Cakupan: kasus resistif φ = 0 sehingga P = VI = I²R = V²/R sebagai konfirmasi hasil Buku 1 Bab 13, kasus reaktif murni φ = ±90 derajat sehingga P = 0 sebagai konfirmasi Buku 1 Bab 14, tafsiran bahwa resistor mengubah energi listrik permanen menjadi kalor sedangkan L dan C hanya meminjam dan mengembalikan, penjelasan mengapa kumparan nyata ber-DCR tetap menyerap P kecil melalui komponen resistifnya merujuk Buku 3 Bab 14, dan latihan menghitung P empat beban campuran dua kasus batas. Kedalaman: empat latihan dengan dua kasus batas dan dua kasus antara. Notasi: R dalam ohm; X dalam ohm bertanda; P watt; φ derajat; DCR disebut sebagai resistansi seri kumparan nyata. Asumsi dan batas: kasus reaktif murni mengandaikan elemen ideal; kumparan dan kapasitor nyata selalu memiliki komponen resistif kecil. Kesalahan umum: menghitung P induktor nyata sebagai nol penuh padahal DCR-nya menyerap daya dan menjadi panas. Keterkaitan: menyambung Buku 1 Bab 13-14 dan Buku 3 Bab 14; daya elemen ideal dihitung rinci pada Bab 8, Bab 9, dan Bab 10.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Daya Rata-Rata dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan daya rata-rata beban nyata dari data pelat nama maupun hasil analisis. Cakupan: kasus motor kecil 220 volt menarik 4 ampere dengan faktor sudut φ = 53,13 derajat tertinggal; perhitungan P = 220 × 4 × cos 53,13° = 528 watt; pemeriksaan silang melalui impedansi beban Z = 55 ∠ 53,13° ohm sehingga P = I²R dengan R = 33 ohm memberi 528 watt juga; perhitungan energi pemakaian 8 jam menjadi 4,22 kWh sebagai pratinjau Bab 15; perbandingan dengan beban resistif 4 ampere yang menyerap 880 watt untuk menegaskan peran φ; dan latihan menghitung P tiga beban berbeda data. Kedalaman: satu kasus penuh dua jalur pemeriksaan dan tiga latihan mandiri. Notasi: V dan I efektif; cos 53,13° = 0,6 eksplisit; R ohm dari Z; P watt; energi kWh dinyatakan sebagai P kali jam. Asumsi dan batas: motor dimodelkan R-L seri; model motor nyata lebih rumit milik berkas Mesin Listrik; tarif tidak dihitung di sini. Kesalahan umum: memakai 4 ampere sebagai arus DC lalu menghitung P = VI = 880 watt tanpa faktor cos φ. Keterkaitan: merangkum Bab 1 dan Bab 2; energi kWh-nya menjadi inti studi kasus Bab 15 dan cos φ-nya dibakukan Bab 7.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Daya Aktif P dan Satuan Watt</strong></summary>
+
+**Fokus bab:** Membakukan daya aktif sebagai besaran bernama dengan rumus, satuan, dimensi, dan peran penagihannya.
+
+**Capaian bab:** Pembaca mampu mendefinisikan P, menghitungnya dari tiga jalur data berbeda, dan menjelaskan mengapa P yang ditagih sebagai energi.
+
+**Batas bab:** Definisi dan perhitungan P; Q milik Bab 4; S milik Bab 5; tarif rinci di luar cakupan seri.
+
+<details>
+<summary>A. Definisi Daya Aktif sebagai Komponen yang Benar-Benar Bekerja</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan daya aktif secara operasional dan konseptual. Cakupan: definisi operasional P sebagai rata-rata periode dari p(t) hasil Bab 2 subbab A, definisi konseptual sebagai laju energi yang berubah bentuk permanen menjadi kalor, cahaya, atau kerja mekanik, pembedaan tegas dari komponen yang kembali ke sumber tiap periode, contoh mengenali bagian aktif pada tiga peralatan yaitu kalor setrika, cahaya lampu, dan mekanik pompa, serta penulisan tiga rumus setara P = VI cos φ = I²R = V²/R untuk beban dengan R bagian resistif Z. Kedalaman: definisi dua jalur dengan tiga contoh peralatan dan tiga rumus setara beserta syarat pakainya. Notasi: P dalam watt; R adalah komponen resistif impedansi bukan besar |Z|; syarat tiap rumus dinyatakan eksplisit. Asumsi dan batas: definisi mengandaikan tunak sinusoidal; untuk gelombang terdistorsi P tetap rata-rata p(t) tetapi rumus VI cos φ tidak langsung berlaku dan itu milik Buku 11 Bab 5. Kesalahan umum: memakai P = V²/R dengan V jatuh pada |Z| penuh alih-alih pada R saja. Keterkaitan: memakai Bab 2; pasangan Q dan S-nya Bab 4 dan Bab 5; versi nonsinusoidalnya Buku 11 Bab 5.
+
+</details>
+
+<details>
+<summary>B. Satuan Watt dan Dimensi Daya Aktif</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan satuan dan dimensi daya aktif serta awalan praktisnya. Cakupan: definisi watt sebagai joule per sekon dan kesetaraannya dengan volt kali ampere untuk bagian aktif, penelusuran dimensi dari P = VI cos φ dengan cos φ tak bersatuan, awalan praktis kilowatt dan megawatt dengan faktor pangkat sepuluh, pembedaan penamaan watt untuk P melawan VA untuk S dan var untuk Q yang rinciannya Bab 4 dan Bab 5, contoh mengonversi tiga nilai daya antar awalan, dan latihan konversi lima nilai. Kedalaman: lima latihan konversi dengan penelusuran dimensi satu kali. Notasi: W, kW, MW dengan faktor 10³ dan 10⁶; joule dan sekon sebagai satuan dasar; cos φ dinyatakan tak bersatuan. Asumsi dan batas: kesetaraan volt-ampere dan watt hanya untuk daya aktif; hasil kali VI umum adalah VA bukan watt. Kesalahan umum: menulis satuan P sebagai VA pada laporan teknis sehingga jenis dayanya kabur. Keterkaitan: menyambung disiplin satuan Buku 1 Bab 4 subbab F; pembedaan tiga satuan daya lengkap pada Bab 5 subbab B dan segitiga Bab 6.
+
+</details>
+
+<details>
+<summary>C. Menghitung P dari Tegangan, Arus, dan Faktor Daya Efektif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung P dari ketiga jalur data yang lazim tersedia di lapangan. Cakupan: jalur pertama dari V, I, dan cos φ langsung, jalur kedua dari arus dan resistansi beban P = I²R bila Z diketahui, jalur ketiga dari daya kompleks yang bagian realnya P sesuai pratinjau Bab 11, contoh menghitung P satu beban melalui ketiga jalur dengan hasil wajib identik, pemilihan jalur sesuai data yang tersedia sebagai aturan praktis, dan latihan menghitung P tiga beban berbeda jalur data. Kedalaman: satu contoh tiga jalur dengan verifikasi kesamaan hasil dan tiga latihan. Notasi: V volt dan I ampere efektif; cos φ tak bersatuan; R ohm sebagai Re(Z); P watt; ketiga jalur dinomori. Asumsi dan batas: ketiga jalur setara hanya untuk sinusoidal; cos φ jalur pertama wajib diketahui sudutnya atau dihitung dari Z. Kesalahan umum: mencampur data yaitu memakai V efektif dengan I puncak sehingga P berlebih √2 kali. Keterkaitan: memakai Bab 2 dan impedansi Buku 3; jalur ketiga dibakukan pada daya kompleks Bab 11 subbab B.
+
+</details>
+
+<details>
+<summary>D. Daya Aktif sebagai Besaran yang Ditagih pada Energi Listrik</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa energi yang ditagih berasal dari P bukan dari S atau Q. Cakupan: hubungan energi W = P t dengan W dalam joule atau kilowatt-jam untuk P dalam kilowatt dan t dalam jam, alasan fisis bahwa hanya energi yang berubah bentuk permanen yang dihitung sebagai pemakaian, penjelasan bahwa kWh meter rumah mengukur integral P terhadap waktu, catatan bahwa pelanggan industri besar sering juga ditagih komponen reaktif atau kVA maksimum sebagai kebijakan tarif yang rinciannya di luar cakupan seri, contoh menghitung energi dan biaya bulanan sederhana satu beban dengan tarif rupiah per kWh sebagai angka contoh, dan latihan menghitung energi tiga beban. Kedalaman: tiga latihan energi dengan satu contoh biaya berrupiah. Notasi: W energi dalam kWh dibedakan dari watt dengan penulisan jelas; P kilowatt; t jam; tarif rupiah per kWh sebagai angka contoh yang perlu verifikasi tarif berlaku. Asumsi dan batas: model penagihan disederhanakan pada kWh aktif; struktur tarif nyata berblok dan multiguna di luar cakupan. Kesalahan umum: menghitung tagihan dari S dalam kVA sehingga tagihan tertaksir terlalu besar untuk beban berfaktor daya rendah. Keterkaitan: memakai Bab 2 dan Bab 3; perhitungan energi bulanan penuh menjadi studi kasus Bab 15 dan peran Q pada penagihan industri menjadi motivasi Buku 6.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan P pada Beban dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan daya aktif lengkap satu beban nyata dengan pemeriksaan berlapis. Cakupan: kasus pemanas air 220 volt dengan elemen resistif 48,4 ohm; perhitungan arus efektif 4,55 ampere; perhitungan P melalui tiga jalur yaitu VI, I²R, dan V²/R dengan hasil wajib sama sekitar 1000 watt; perhitungan energi pemakaian 2 jam per hari selama 30 hari menjadi 60 kWh; penafsiran faktor daya satu karena beban resistif murni; dan latihan menghitung P dan energi dua beban lain yaitu motor kecil dan lampu. Kedalaman: satu kasus penuh lima langkah dan dua latihan mandiri. Notasi: R ohm; I ampere efektif; P watt dan kilowatt; energi kWh; sudut φ = 0 dinyatakan untuk beban resistif. Asumsi dan batas: elemen pemanas dianggap resistansi tetap padahal nilainya berubah dengan suhu dan catatan ini merujuk sifat nyata Buku 3 Bab 14; angka 1000 watt dipilih bulat agar latihan bersih. Kesalahan umum: menghitung energi sebagai P kali menit tanpa mengonversi ke jam sehingga kWh salah 60 kali. Keterkaitan: merangkum Bab 3; kasus motor kecil dengan φ bukan nol menjadi pembanding Bab 7 dan energi bulanannya pola Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Daya Reaktif Q dan Satuan Var</strong></summary>
+
+**Fokus bab:** Membakukan daya reaktif sebagai amplitudo pertukaran energi dengan satuan dan tanda yang tegas.
+
+**Capaian bab:** Pembaca mampu mendefinisikan Q, menghitungnya, menetapkan tandanya untuk beban induktif dan kapasitif, dan menjelaskan peran pembangkitan medannya.
+
+**Batas bab:** Definisi dan perhitungan Q pada sinusoidal; perbaikan Q milik Buku 6; Q nonsinusoidal milik Buku 11.
+
+<details>
+<summary>A. Definisi Daya Reaktif sebagai Komponen Pertukaran Energi</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan daya reaktif dari suku quadratur penguraian p(t). Cakupan: definisi Q sebagai amplitudo suku VI sin φ sin 2ωt dari Bab 1 subbab B yaitu komponen daya yang berdenyut simetris dengan rata-rata nol, tafsiran Q sebagai laju maksimum pertukaran energi antara sumber dan medan penyimpan beban, penegasan bahwa Q bukan daya yang hilang melainkan daya yang bolak-balik, contoh mengenali pertukaran pada kumparan motor yang membangun medan magnet tiap setengah periode, dan latihan menghitung Q tiga beban dari V, I, dan φ. Kedalaman: tiga latihan perhitungan dengan satu paragraf tafsiran per kasus. Notasi: Q = VI sin φ dalam var; φ derajat; sin φ positif untuk tertinggal dan negatif untuk mendahului sesuai Bab 2 subbab C dan tanda di subbab C bab ini. Asumsi dan batas: definisi sinusoidal; pada gelombang terdistorsi Q menjadi bagian dari persoalan daya nonsinusoidal Buku 11 Bab 5. Kesalahan umum: menyebut Q sebagai daya terbuang padahal energinya kembali ke sumber setiap setengah periode denyut. Keterkaitan: memakai Bab 1 subbab B dan D; tanda dan satuannya subbab B dan C; perannya di segitiga daya Bab 6.
+
+</details>
+
+<details>
+<summary>B. Satuan Var dan Alasan Namanya Berbeda dari Watt</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai satuan var dengan benar dan menjelaskan mengapa ia dibedakan dari watt. Cakupan: asal nama var dari volt-ampere reactive sebagai kesepakatan penamaan internasional, alasan pembedaan yaitu Q tidak melakukan kerja netto sehingga menyebutnya watt menyesatkan, dimensi Q yang secara fisika sama dengan watt yaitu joule per sekon tetapi dibedakan secara kesepakatan penamaan, awalan kilovar dan megavar, contoh menuliskan hasil perhitungan tiga beban dengan satuan yang tepat P watt dan Q var, dan latihan memberi satuan pada enam nilai daya campuran. Kedalaman: enam latihan penyatuan dengan penjelasan nama satu paragraf. Notasi: var ditulis huruf kecil sesuai kebiasaan baku; kvar dengan faktor 10³; P dan Q selalu berbeda satuan penamaan. Asumsi dan batas: secara analisis dimensi var setara watt; pembedaan murni semantik-teknis dan dipertahankan agar laporan tidak ambigu. Kesalahan umum: menuliskan Q = 500 watt pada laporan sehingga jenis daya kabur bagi pembaca. Keterkaitan: menyambung pembedaan satuan Bab 3 subbab B; satuan ketiga VA untuk S menjadi Bab 5 subbab B.
+
+</details>
+
+<details>
+<summary>C. Tanda Q Positif untuk Beban Induktif dan Negatif untuk Kapasitif</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan tanda Q sesuai sifat beban dan memakai konvensinya konsisten. Cakupan: konvensi Q positif untuk beban induktif dengan arus tertinggal karena sin φ positif, Q negatif untuk beban kapasitif dengan arus mendahului karena sin φ negatif, kesesuaian konvensi ini dengan tanda reaktansi X_L positif dan X_C negatif dari Buku 1 Bab 12 sehingga Q = I²X mengikuti tanda X, tafsiran bahwa beban kapasitif menyuntikkan daya reaktif ke jaringan yaitu menyerap Q negatif, contoh menetapkan tanda Q empat beban berbeda sifat, dan latihan menentukan tanda dan nilai Q lima kasus. Kedalaman: lima latihan tanda dan nilai dengan konsistensi dua rumus diperiksa. Notasi: Q var bertanda; φ derajat bertanda; Q = VI sin φ = I²X dinyatakan sebagai pasangan setara; X ohm bertanda. Asumsi dan batas: konvensi tanda ini mengikat seluruh seri dan sama dengan konvensi daya reaktif pada berkas Sistem Tenaga Listrik; sumber yang menyatakan Q kapasitor positif ada di literatur dan perbedaan itu ditandai agar pembaca waspada. Kesalahan umum: memberi Q kapasitor tanda positif lalu menjumlahkannya dengan Q induktor sehingga kompensasi saling meniadakan hilang dari hitungan. Keterkaitan: memakai konvensi Buku 1 Bab 12 dan sifat Bab 12 Buku 3; tanda Q ini menjadi dasar koreksi faktor daya Buku 6 dan arah aliran reaktif Buku 10.
+
+</details>
+
+<details>
+<summary>D. Peran Q dalam Membangkitkan Medan Magnet dan Medan Listrik</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa beban tetap membutuhkan Q meski Q tidak melakukan kerja netto. Cakupan: penjelasan bahwa medan magnet motor dan transformator hanya ada selama arus mengalir sehingga energi medan harus dipinjam dari jaringan tiap siklus, penjelasan serupa untuk medan listrik kapasitor, tafsiran Q sebagai ukuran kapasitas pembangkitan medan bukan konsumsi energi, contoh kuantitatif energi maksimum tersimpan pada kumparan 0,1 H berarus 4 ampere puncak yaitu ½LI² sekitar 1,6 joule yang dipertukarkan 100 kali per sekon, akibat praktis bahwa jaringan tanpa pasokan Q tidak dapat menyalakan mesin-mesin bermedan, dan latihan menghitung energi pertukaran dua elemen. Kedalaman: dua latihan energi dengan satu paragraf tafsiran kebutuhan Q sistem. Notasi: L henry; I puncak ampere dengan konversi dari efektif dinyatakan; energi joule; laju pertukaran 2f = 100 Hz. Asumsi dan batas: perhitungan energi elemen ideal; perhitungan rinci siklus energi milik Bab 9 subbab D dan Bab 10 subbab D. Kesalahan umum: menyimpulkan Q tidak penting karena rata-ratanya nol padahal tanpanya medan tidak terbangun. Keterkaitan: menjadi pratinjau Bab 9 dan Bab 10; kebutuhan Q sistem ini menjadi motivasi kompensator Buku 6 Bab 8 dan Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Q pada Beban dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan Q lengkap dengan tanda dan pemeriksaan silangnya. Cakupan: kasus motor kecil 220 volt 4 ampere dengan φ = 53,13 derajat tertinggal; perhitungan Q = VI sin φ = 220 × 4 × 0,8 = 704 var positif; pemeriksaan silang melalui reaktansi beban X = |Z| sin φ = 55 × 0,8 = 44 ohm sehingga Q = I²X = 16 × 44 = 704 var juga; pembandingan dengan P = 528 watt dari Bab 2 subbab E sebagai pasangan; perhitungan kasus kapasitor 50 µF pada 220 volt yang Q-nya negatif sekitar −152 var; dan latihan menghitung Q tiga beban dengan tanda. Kedalaman: satu kasus dua jalur pemeriksaan ditambah satu kasus kapasitif dan tiga latihan. Notasi: sin 53,13° = 0,8 eksplisit; Q var bertanda; X ohm; kasus kapasitor memakai X_C = −1/(ωC) sekitar −63,7 ohm. Asumsi dan batas: motor model R-L seri; Q kapasitor negatif menandakan arah pertukaran berlawanan sesuai konvensi subbab C. Kesalahan umum: melaporkan Q tanpa tanda sehingga sifat beban tidak terbaca. Keterkaitan: memakai Bab 2 subbab E sebagai pasangan P; tanda dan besar Q ini menjadi bahan segitiga daya Bab 6 dan sasaran koreksi Buku 6 Bab 5.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Daya Semu S dan Satuan VA</strong></summary>
+
+**Fokus bab:** Membakukan daya semu sebagai hasil kali kapasitas tegangan-arus beserta peran penamaannya.
+
+**Capaian bab:** Pembaca mampu menghitung S, menjelaskan satuan VA untuk penamaan kapasitas, dan menghubungkannya dengan kapasitas penghantar dan transformator.
+
+**Batas bab:** Definisi dan pemakaian S sinusoidal; pembebanan transformator nyata milik Buku 9 dan berkas Transformator; S nonsinusoidal milik Buku 11.
+
+<details>
+<summary>A. Definisi Daya Semu sebagai Hasil Kali Tegangan dan Arus Efektif</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan dan menghitung daya semu dari besaran terminal. Cakupan: definisi S = VI sebagai hasil kali nilai efektif tegangan dan arus tanpa faktor sudut, kedudukan S sebagai kapasitas daya yang harus disediakan sumber agar V dan I tersebut terwujud, hubungan S sebagai sisi miring yang memuat P dan Q yang dibuktikan Bab 6, contoh menghitung S motor Bab 4 subbab E yaitu 220 × 4 = 880 VA dengan P hanya 528 watt, tafsiran selisih sebagai kapasitas yang dipakai bergantian oleh pertukaran reaktif, dan latihan menghitung S empat beban. Kedalaman: empat latihan perhitungan dengan satu tafsiran selisih S dan P. Notasi: S dalam VA; V volt dan I ampere efektif; perbandingan P/S diperkenalkan sebagai pratinjau faktor daya Bab 7. Asumsi dan batas: definisi berlaku sinusoidal; pada terdistorsi S tetap VI tetapi hubungannya dengan P dan Q menjadi lebih rumit milik Buku 11 Bab 5. Kesalahan umum: menyebut S dalam watt sehingga kapasitas tertukar dengan konsumsi. Keterkaitan: memakai Bab 2 dan Bab 4; hubungan Pythagoras-nya Bab 6 subbab C dan penamaan kapasitas subbab B dan D.
+
+</details>
+
+<details>
+<summary>B. Satuan Volt-Ampere dan Pemakaiannya untuk Penamaan Kapasitas</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai VA dan kVA sebagai satuan kapasitas dan membedakannya dari watt. Cakupan: alasan penamaan VA yaitu hasil kali langsung dua besaran ukur tanpa faktor sudut, awalan kVA dan MVA dengan faktor pangkat sepuluh, kebiasaan industri menamai kapasitas perangkat dalam VA karena arus yang menentukan ukuran fisik, contoh membaca tiga pelat nama yaitu UPS 1200 VA, transformator 10 kVA, dan generator 5 kVA beserta makna arusnya pada 220 volt, konversi VA ke arus untuk pemilihan penghantar sebagai pemakaian tersering, dan latihan mengonversi lima pelat nama VA ke arus. Kedalaman: lima latihan konversi VA ke arus dengan satu pembacaan pelat nama penuh. Notasi: S dalam VA dan kVA; arus hasil dalam ampere efektif; tegangan nominal dinyatakan per perangkat. Asumsi dan batas: arus dari S/V mengandaikan satu fasa; rumus tiga fasa berbeda dan milik Buku 10 Bab 5. Kesalahan umum: memilih penghantar dari watt beban padahal yang memanaskan penghantar adalah arus yaitu S. Keterkaitan: menyambung satuan Bab 3 subbab B dan Bab 4 subbab B; pemilihan penghantar dari arus menjadi praktik Buku 6 dan berkas Instalasi; pelat nama transformator menjadi Buku 9.
+
+</details>
+
+<details>
+<summary>C. Hubungan S dengan Kapasitas Penghantar dan Transformator</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa kapasitas infrastruktur dinyatakan dalam S bukan P. Cakupan: alasan bahwa pemanasan penghantar dan inti transformator ditentukan arus dan tegangan yaitu S tanpa memandang komposisi P dan Q-nya, contoh transformator 10 kVA yang dapat melayani 10 kW beban berfaktor daya satu tetapi hanya 6 kW beban berfaktor daya 0,6 meski keduanya sama-sama 10 kVA, akibat bahwa faktor daya rendah membuang kapasitas infrastruktur, ilustrasi angka kapasitas terpakai dan terbuang pada dua faktor daya, dan latihan menghitung daya aktif maksimum yang dapat dilayani satu transformator pada tiga faktor daya. Kedalaman: tiga latihan kapasitas dengan satu ilustrasi pembandingan dua faktor daya. Notasi: S kVA sebagai kapasitas tetap; P = S cos φ sebagai bagian terpakai; faktor daya sebagai pengali kapasitas dinyatakan eksplisit. Asumsi dan batas: transformator dianggap ideal untuk ilustrasi; batas panas dan rugi nyata milik Buku 9 dan berkas Transformator. Kesalahan umum: menambah beban aktif pada transformator yang sudah penuh kVA-nya dengan alasan watt-nya masih kurang. Keterkaitan: memakai Bab 5 subbab A dan B; pemborosan kapasitas ini menjadi argumen inti perbaikan faktor daya Buku 6 Bab 1 dan Bab 2.
+
+</details>
+
+<details>
+<summary>D. Alasan Perangkat Dinilai dalam VA, Bukan Watt</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan logika penilaian VA pada perangkat yang arusnya menentukan ukuran. Cakupan: senarai perangkat bernilai VA yaitu transformator, UPS, stabilizer, generator kecil, dan kabel melalui ampacity-nya, alasan umum bahwa rugi dan batas panas perangkat bergantung arus sementara P bergantung faktor daya beban yang tidak diketahui pabrikan, contoh UPS 1200 VA yang pada beban berfaktor daya 0,6 hanya dapat memberi 720 watt, praktik ganda penamaan VA dan watt pada UPS modern sebagai informasi dua batas, dan latihan menilai kapasitas tiga perangkat untuk beban tertentu. Kedalaman: tiga latihan penilaian kapasitas dengan penjelasan dua batas pada satu perangkat. Notasi: S VA sebagai batas arus; P watt sebagai batas sekunder bila dinyatakan; faktor daya beban sebagai peubah yang membuat P tak pasti. Asumsi dan batas: penamaan ganda VA dan watt pada perangkat modern disinggung sebagai praktik pasar; angka contoh perlu verifikasi spesifikasi produk tertentu. Kesalahan umum: membeli UPS berdasarkan watt total peralatan tanpa memeriksa VA dan faktor daya beban. Keterkaitan: memakai subbab B dan C; pemilihan UPS dan kapasitas menjadi pertimbangan praktis Buku 6 Bab 9 dan Buku 12.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan S dan Pemaknaan Kapasitas dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan kapasitas lengkap satu instalasi kecil dan menafsirkan kelonggarannya. Cakupan: kasus bengkel kecil dengan beban terpasang motor 1,5 kVA faktor daya 0,75, pemanas 1 kVA faktor daya 1, dan penerangan 0,5 kVA faktor daya 0,9; perhitungan S total sebagai jumlah kVA karena dianggap satu fasa dan serempak; perhitungan P dan Q tiap beban lalu totalnya; perhitungan faktor daya gabungan dari P total dibagi S total daya; pemilihan kapasitas sumber dan penghantar dari S dengan kelonggaran 20 persen; dan latihan menghitung kapasitas dua instalasi berbeda komposisi. Kedalaman: satu kasus penuh lima langkah dan dua latihan mandiri. Notasi: S kVA per beban dan total; P kW dan Q kvar per beban; faktor daya gabungan tak bersatuan dua desimal; kelonggaran persen. Asumsi dan batas: penjumlahan S aritmetik mengandaikan keserempakan penuh yang konservatif; penjumlahan daya kompleks yang lebih teliti menjadi Bab 13 subbab C. Kesalahan umum: menjumlahkan P beban lalu membagi dengan tegangan untuk memilih penghantar padahal arusnya ditentukan S. Keterkaitan: memakai Bab 3 sampai Bab 5; penjumlahan teliti menjadi Bab 13 dan kasus kapasitas layanan menjadi Buku 6 Bab 9 subbab E.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Segitiga Daya dan Sudut Daya</strong></summary>
+
+**Fokus bab:** Menyatukan P, Q, dan S ke dalam satu geometri segitiga daya beserta sudut dayanya.
+
+**Capaian bab:** Pembaca mampu menyusun segitiga daya, membaca hubungan Pythagoras, dan menentukan besaran daya dari dua data yang diketahui.
+
+**Batas bab:** Segitiga daya sinusoidal satu beban atau gabungan yang sudah dijumlahkan benar; penjumlahan daya lintas beban milik Bab 13.
+
+<details>
+<summary>A. Menyusun Segitiga Daya dari P, Q, dan S</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun segitiga daya dari tiga besaran hasil perhitungan. Cakupan: konstruksi segitiga dengan sisi mendatar P, sisi tegak Q bertanda, dan sisi miring S, prosedur gambar tiga langkah menentukan skala lalu menempatkan P dan Q lalu menutup dengan S, contoh menyusun segitiga motor P = 528 watt dan Q = 704 var sehingga S = 880 VA, kemiripan bentuk dengan segitiga impedansi Buku 3 Bab 5 subbab E yang skalanya berbeda yaitu ohm melawan VA, dan latihan menggambar segitiga tiga beban berbeda data. Kedalaman: tiga latihan gambar berskala dengan pembacaan S dari gambar sebagai verifikasi. Notasi: P watt mendatar, Q var tegak bertanda, S VA miring; skala dinyatakan watt per sentimeter; sudut φ di antara P dan S. Asumsi dan batas: segitiga hanya sahih untuk P, Q, S satu beban atau gabungan yang dijumlahkan secara daya kompleks; menggambar segitiga dari jumlah aritmetik S per cabang tidak sah dan menjadi peringatan Bab 13. Kesalahan umum: menggambar Q tanpa tanda sehingga segitiga kapasitif dan induktif tak terbedakan. Keterkaitan: memakai Bab 3 sampai Bab 5; sudutnya menjadi faktor daya Bab 7 dan kembarannya segitiga impedansi Buku 3 Bab 5.
+
+</details>
+
+<details>
+<summary>B. Sudut Daya φ sebagai Sudut antara P dan S</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca dan menghitung sudut daya serta menghubungkannya dengan sudut impedansi. Cakupan: definisi φ sebagai sudut antara sisi P dan sisi S dengan cos φ = P/S dan tan φ = Q/P, kesamaan numerik φ daya dengan φ impedansi beban yang sama karena keduanya berasal dari selisih fasa tegangan-arus yang sama, contoh menghitung φ motor dari P dan Q yaitu arctan(704/528) = 53,13 derajat, penegasan tanda φ mengikuti tanda Q, dan latihan menghitung φ empat beban dari pasangan P dan Q. Kedalaman: empat latihan perhitungan sudut dengan tanda. Notasi: φ derajat; cos φ dan tan φ dari sisi segitiga; kesamaan φ daya dan φ impedansi dinyatakan eksplisit sekali sebagai penjembatan dua buku. Asumsi dan batas: kesamaan sudut berlaku untuk beban yang sama pada frekuensi kerja; untuk gabungan beban sudut hasil adalah sudut ekivalen dari jumlah daya kompleks. Kesalahan umum: menghitung cos φ dari P/S lalu melaporkan φ tanpa tanda sehingga sifat beban hilang. Keterkaitan: menyambung sudut impedansi Buku 3 Bab 5 subbab D; φ ini menjadi faktor daya Bab 7 dan sudut pada daya kompleks Bab 11.
+
+</details>
+
+<details>
+<summary>C. Hubungan Pythagoras antara P, Q, dan S</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai hubungan S² = P² + Q² untuk menemukan besaran ketiga dari dua data. Cakupan: pernyataan hubungan Pythagoras segitiga daya, tiga susunan pemakaiannya yaitu mencari S dari P dan Q, mencari Q dari S dan P, dan mencari P dari S dan Q, contoh mencari Q transformator 10 kVA yang melayani P = 8 kW sehingga Q = 6 kvar, catatan bahwa susunan kedua inilah yang menjadi alat ukur kapasitas sisa infrastruktur, dan latihan menyelesaikan enam kasus tiga data dua dicari satu. Kedalaman: enam latihan dengan variasi besaran yang dicari. Notasi: P watt atau kW, Q var atau kvar, S VA atau kVA dengan satuan konsisten per kasus; akar kuadrat ditulis √ polos. Asumsi dan batas: hubungan berlaku sinusoidal; pada beban nonsinusoidal muncul suku daya distorsi sehingga S² = P² + Q² + D² yang menjadi milik Buku 11 Bab 5. Kesalahan umum: memakai Pythagoras pada P dan Q dua beban berbeda yang belum dijumlahkan benar. Keterkaitan: memakai Bab 3 sampai Bab 5; versi nonsinusoidalnya Buku 11 Bab 5 dan pemakaian kapasitas sisa menjadi Buku 6 Bab 2.
+
+</details>
+
+<details>
+<summary>D. Menggambar Segitiga Daya untuk Beban Induktif dan Kapasitif</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar kedua orientasi segitiga daya dan menafsirkan perbedaannya. Cakupan: segitiga induktif dengan Q ke atas dan φ positif sebagai kasus beban motor dan transformator, segitiga kapasitif dengan Q ke bawah dan φ negatif sebagai kasus bank kapasitor dan kabel panjang, penggambaran kedua segitika berdampingan dari data S sama untuk memperlihatkan cermin, tafsiran bahwa penjumlahan beban induktif dan kapasitif terjadi pada Q yang saling mengurangi, dan latihan menggambar tiga pasang segitiga dari data campuran. Kedalaman: tiga latihan gambar pasangan dengan satu tafsiran pengurangan Q. Notasi: arah Q atas positif bawah negatif; φ derajat bertanda; skala sama untuk kedua segitiga dalam satu gambar pasangan. Asumsi dan batas: penggambaran mengandaikan beban sudah dinyatakan P dan Q-nya; kasus campuran banyak beban dijumlahkan lebih dahulu di Bab 13. Kesalahan umum: menggambar segitiga kapasitif dengan Q ke atas karena terbiasa pola induktif. Keterkaitan: memakai tanda Q Bab 4 subbab C; pengurangan Q inilah prinsip koreksi faktor daya Buku 6 Bab 4 dan kompensasi Buku 6 Bab 8.
+
+</details>
+
+<details>
+<summary>E. Contoh Menentukan Besaran Daya dari Segitiga dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kasus penentuan besaran daya lengkap melalui segitiga dari data lapangan yang tidak lengkap. Cakupan: kasus beban terukur 220 volt dan 6 ampere dengan P terukur 1000 watt dari wattmeter; perhitungan S = 1320 VA; perhitungan cos φ = 1000/1320 sekitar 0,758; perhitungan φ sekitar 40,7 derajat; perhitungan Q dari Pythagoras sekitar 862 var positif; penggambaran segitiga hasil; penyimpulan beban bersifat induktif; dan latihan menentukan besaran daya tiga set data ukur berbeda. Kedalaman: satu kasus penuh enam langkah dengan gambar dan tiga latihan mandiri. Notasi: data ukur dinyatakan efektif; P watt dari alat, S VA dan Q var hasil hitung; cos φ tiga desimal dan φ satu desimal derajat. Asumsi dan batas: data ukur dianggap sinusoidal dan alat dianggap ideal; ketidakpastian pengukuran nyata menjadi Buku 12 dan berkas Pengukuran Listrik. Kesalahan umum: menghitung Q = VI sin φ dengan φ dari cos φ tanpa memeriksa kuadran sehingga tanda Q bisa salah pada beban kapasitif. Keterkaitan: memakai Bab 6 subbab B dan C serta Bab 7 subbab E; kasus data ukur ini menjadi pola identifikasi beban pada Buku 6 Bab 3 dan Buku 12 Bab 6.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Faktor Daya dan Istilah Tertinggal serta Mendahului</strong></summary>
+
+**Fokus bab:** Membakukan faktor daya beserta istilah sifatnya dan keterampilan menghitungnya dari berbagai data.
+
+**Capaian bab:** Pembaca mampu mendefinisikan cos φ, menetapkan istilah tertinggal atau mendahului, dan menghitung faktor daya dari data Z, P-S, maupun ukur.
+
+**Batas bab:** Definisi dan perhitungan faktor daya sinusoidal; metode perbaikannya milik Buku 6 seluruhnya.
+
+<details>
+<summary>A. Definisi Faktor Daya sebagai Kosinus Sudut Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan faktor daya dan menjelaskan maknanya sebagai rasio pemanfaatan kapasitas. Cakupan: definisi cos φ = P/S sebagai rasio daya aktif terhadap daya semu, tafsiran sebagai ukuran seberapa efektif arus yang mengalir diubah menjadi kerja, rentang nilai 0 sampai 1 dengan kasus batas resistif murni dan reaktif murni, penjelasan bahwa faktor daya bukan efisiensi perangkat meskipun sering tertukar dalam percakapan, contoh menghitung faktor daya tiga beban dari pasangan P dan S, dan latihan menghitung faktor daya empat kasus. Kedalaman: empat latihan perhitungan dengan satu pembedaan tegas faktor daya melawan efisiensi. Notasi: cos φ tak bersatuan dua atau tiga desimal; P watt dan S VA konsisten satuan; istilah faktor daya dipakai penuh pada kemunculan pertama lalu boleh disingkat. Asumsi dan batas: definisi sinusoidal; pada beban terdistorsi faktor daya total memuat faktor distorsi yang menjadi Buku 11 Bab 7. Kesalahan umum: menyamakan faktor daya 0,8 dengan efisiensi 80 persen padahal efisiensi membandingkan keluaran dan masukan daya aktif. Keterkaitan: memakai Bab 2 subbab C dan Bab 6; versi terdistorsinya Buku 11 Bab 7 dan perbaikannya Buku 6.
+
+</details>
+
+<details>
+<summary>B. Faktor Daya Tertinggal untuk Beban Induktif</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan istilah tertinggal dan mengenali penyebabnya pada beban induktif. Cakupan: definisi tertinggal atau lagging sebagai keadaan arus tertinggal dari tegangan yaitu φ positif dan Q positif, daftar beban penyebab yang lazim yaitu motor induksi, transformator, ballast lampu, dan kumparan kontaktor, contoh membaca pelat nama motor cos φ 0,85 tertinggal lalu menghitung P dan Q pada S tertentu, penjelasan mengapa istilah ini penting pada laporan dan pelat nama karena menentukan arah koreksi nanti, dan latihan mengidentifikasi lima beban tertinggal beserta faktor dayanya. Kedalaman: lima latihan identifikasi dengan satu perhitungan pelat nama penuh. Notasi: istilah tertinggal dipakai konsisten dan kata lagging disebut sekali sebagai padanan pelat nama; cos φ dua desimal; Q var positif. Asumsi dan batas: identifikasi dari pelat nama mengandaikan beban bekerja pada kondisi ternama; motor ringan terbebani sebagian memiliki faktor daya lebih rendah yang menjadi catatan Buku 6 Bab 3. Kesalahan umum: melaporkan faktor daya tanpa sifatnya sehingga perancang koreksi tidak tahu jenis kompensasi yang dibutuhkan. Keterkaitan: memakai Bab 4 subbab C dan Bab 6 subbab D; koreksi beban tertinggal menjadi isi utama Buku 6 Bab 4 dan Bab 5.
+
+</details>
+
+<details>
+<summary>C. Faktor Daya Mendahului untuk Beban Kapasitif</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan istilah mendahului dan mengenali situasinya pada beban kapasitif. Cakupan: definisi mendahului atau leading sebagai keadaan arus mendahului tegangan yaitu φ negatif dan Q negatif, daftar penyebab yaitu bank kapasitor, kabel panjang tanpa beban, kapasitor internal lampu, dan beban yang terkoreksi berlebih, contoh membaca data kapasitor koreksi sebagai penyumbang faktor daya mendahului pada jaringan, penjelasan situasi koreksi berlebih sebagai kondisi yang justru merugikan dan menjadi topik reaktor Buku 11, dan latihan mengidentifikasi empat situasi mendahului. Kedalaman: empat latihan identifikasi dengan satu pembahasan koreksi berlebih. Notasi: istilah mendahului konsisten dan leading disebut sekali sebagai padanan; cos φ dilaporkan positif karena kosinus fungsi genap sehingga sifat wajib dinyatakan terpisah dengan kata tertinggal atau mendahului. Asumsi dan batas: cos φ saja tidak membedakan sifat sehingga pelaporan wajib berpasangan dengan istilah sifatnya; ini penegasan yang sering dilupakan. Kesalahan umum: melaporkan cos φ = 0,9 tanpa sifat pada beban yang ternyata terkoreksi berlebih. Keterkaitan: memakai Bab 4 subbab C; koreksi berlebih dan penanganannya dengan reaktor menjadi Buku 6 Bab 12 dan Buku 11 Bab 13.
+
+</details>
+
+<details>
+<summary>D. Faktor Daya Satu untuk Beban Resistif Murni</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan kondisi faktor daya satu dan makna praktisnya. Cakupan: definisi cos φ = 1 saat φ = 0 dengan Q = 0 dan S = P, contoh beban yang mendekatinya yaitu pemanas, setrika, dan lampu pijar, penjelasan bahwa faktor daya satu adalah sasaran koreksi karena arus saluran minimum untuk P tertentu, contoh perhitungan arus pemanas 1000 watt pada 220 volt yaitu 4,55 ampere seluruhnya arus berguna, catatan bahwa sasaran praktik industri sering 0,95 sampai 0,99 bukan tepat satu untuk menghindari resonansi dengan kapasitor koreksi yang rinciannya Buku 6, dan latihan menghitung arus tiga beban faktor daya satu. Kedalaman: tiga latihan arus dengan satu catatan sasaran praktis. Notasi: cos φ = 1; Q = 0 var dinyatakan eksplisit; arus ampere efektif; sasaran 0,95 sampai 0,99 disebut sebagai praktik yang perlu verifikasi ketentuan setempat. Asumsi dan batas: beban resistif murni ideal; pemanas nyata memiliki induktansi kecil yang biasanya diabaikan. Kesalahan umum: mengejar faktor daya tepat satu dengan kapasitor besar tanpa menyadari risiko resonansi dengan induktansi jaringan. Keterkaitan: memakai Bab 2 subbab D; sasaran koreksi dan risiko resonansi menjadi Buku 6 Bab 4 dan Buku 11 Bab 13 subbab B.
+
+</details>
+
+<details>
+<summary>E. Menghitung Faktor Daya dari Data Tegangan, Arus, dan Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung faktor daya dari tiga jenis data lapangan yang lazim. Cakupan: jalur dari impedansi yaitu cos φ = R/|Z|, jalur dari daya yaitu cos φ = P/S atau P/(VI), jalur dari sudut ukur langsung antara v dan i bila alat memberikannya, contoh menghitung faktor daya satu beban melalui ketiga jalur dengan hasil wajib sama, aturan pelaporan berpasangan nilai dan sifat tertinggal atau mendahului, dan latihan menghitung faktor daya lima beban berbeda jenis data. Kedalaman: lima latihan lintas jalur dengan pelaporan berpasangan. Notasi: R dan |Z| ohm; P watt; V volt dan I ampere; cos φ tiga desimal; sifat dinyatakan kata. Asumsi dan batas: ketiga jalur setara untuk sinusoidal; bila hasil berbeda, data tidak konsisten dan wajib ditelusuri sebelum dipakai. Kesalahan umum: mengambil cos φ dari R/|Z| rangkaian yang bukan beban yang dimaksud misalnya dari impedansi saluran. Keterkaitan: merangkum Bab 6 dan Bab 7; keterampilan tiga jalur ini menjadi alat diagnosis Buku 6 Bab 3 dan pengukuran faktor daya Buku 12 Bab 6.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Daya pada Resistor: Seluruhnya Menjadi Kalor</strong></summary>
+
+**Fokus bab:** Memantapkan perhitungan daya resistor dalam nilai efektif beserta bentuk gelombang dayanya.
+
+**Capaian bab:** Pembaca mampu menghitung P resistor dari tiga rumus setara, menjelaskan Q nol, dan membaca bentuk gelombang dayanya.
+
+**Batas bab:** Resistor ideal; model resistor nyata dan peringkat daya milik Buku 3 Bab 14 dan lembar data pabrikan.
+
+<details>
+<summary>A. Perhitungan P = I²R dan P = V²/R dalam Nilai Efektif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya resistor dengan ketiga rumus setara secara benar dalam nilai efektif. Cakupan: ketiga rumus P = VI = I²R = V²/R dengan syarat V dan I adalah besaran efektif dan V adalah tegangan jatuh pada R itu sendiri, contoh menghitung daya pemanas 48,4 ohm pada 220 volt melalui tiga jalur dengan hasil sama 1000 watt, peringatan bahwa pada beban berimpedansi rumus V²/|Z| salah karena yang bekerja hanya R, pemilihan rumus sesuai data tersedia sebagai aturan cepat, dan latihan menghitung P empat resistor berbeda data. Kedalaman: satu contoh tiga jalur dan empat latihan mandiri. Notasi: R ohm; V volt dan I ampere efektif; P watt; kondisi V jatuh pada R dinyatakan per kasus. Asumsi dan batas: resistor linier; R pemanas nyata naik dengan suhu sehingga daya hitung nominal berbeda dari keadaan panas dan dingin yang dirujuk Buku 3 Bab 14. Kesalahan umum: memakai V sumber penuh pada rumus V²/R padahal R hanya bagian dari impedansi seri. Keterkaitan: memakai Bab 3 dan nilai efektif Buku 1 Bab 9; perbandingan dengan beban reaktif menjadi Bab 9 dan Bab 10.
+
+</details>
+
+<details>
+<summary>B. Daya Reaktif Resistor yang Selalu Bernilai Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa Q resistor selalu nol dari dua sudut pandang. Cakupan: penjelasan dari sudut fasa yaitu v dan i resistor sefasa sehingga φ = 0 dan sin φ = 0, penjelasan dari sudut energi yaitu resistor tidak menyimpan energi dalam medan sehingga tidak ada yang dapat dikembalikan, konfirmasi dari bentuk p(t) resistor yang seluruhnya positif dari Buku 1 Bab 13, penulisan pasangan P = I²R dan Q = 0 sebagai laporan lengkap daya resistor, dan latihan menyatakan P dan Q empat resistor. Kedalaman: empat latihan pasangan P dan Q dengan penjelasan dua sudut pandang satu paragraf. Notasi: Q = 0 var ditulis eksplisit bukan dihilangkan agar laporan lengkap; φ = 0 derajat. Asumsi dan batas: resistor ideal; resistor nyata berfrekuensi tinggi memiliki reaktansi parasitik kecil yang menjadi Buku 3 Bab 14 subbab C. Kesalahan umum: tidak melaporkan Q nol sehingga pembaca mengira Q belum dihitung. Keterkaitan: memakai Bab 4 subbab C dan Buku 1 Bab 13; kontrasnya Q bukan nol pada Bab 9 dan Bab 10.
+
+</details>
+
+<details>
+<summary>C. Bentuk Gelombang Daya Resistor dan Nilai Rata-Ratanya</summary>
+
+**Brief:** Tujuan: pembaca dapat mensketsa bentuk gelombang daya resistor dan menghubungkan geometrinya dengan P. Cakupan: ciri p_R(t) = 2P cos²(ωt) atau bentuk setara P(1 + cos 2ωt) yang beralas nol dan berpuncak 2P, frekuensi denyut 2ω sesuai Bab 1 subbab C, hubungan nilai rata-rata sama dengan P dan nilai puncak sama dengan 2P, sketsa satu periode denyut dengan patokan puncak dan rata-rata, dan latihan mensketsa p_R(t) tiga resistor berbeda daya. Kedalaman: tiga latihan sketsa berskala patokan. Notasi: P watt sebagai tinggi rata-rata; puncak 2P; sumbu waktu milisekon; sumbu daya watt. Asumsi dan batas: sketsa memakai patokan bukan plot titik; plot presisi menjadi latihan Buku 12. Kesalahan umum: menggambar puncak pada P bukan 2P sehingga energi per periode tergambarkan setengahnya. Keterkaitan: memakai Buku 1 Bab 13 subbab B dan Bab 1 subbab C buku ini; perbandingan puncak dan rata-rata menjadi subbab D.
+
+</details>
+
+<details>
+<summary>D. Perbandingan Perhitungan Puncak dan Puncak ke Puncak Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan nilai puncak, puncak ke puncak, dan rata-rata pada gelombang daya serta memilih yang relevan. Cakupan: perhitungan puncak p_R yaitu 2P dan puncak ke puncaknya juga 2P karena gelombang tidak menembus negatif, perbandingan dengan p(t) beban reaktif murni yang berpuncak ke puncak 2Q karena simetris positif negatif, penjelasan bahwa spesifikasi komponen seperti peringkat resistor memakai daya rata-rata bukan puncak, contoh numerik resistor 1000 watt dengan puncak sesaat 2000 watt yang tidak merusak karena inersia termal, dan latihan menentukan puncak dan rata-rata tiga gelombang daya. Kedalaman: tiga latihan dengan satu penjelasan inersia termal singkat. Notasi: p puncak dan p rata-rata dalam watt; inersia termal disebut kualitatif tanpa konstanta waktu; periode denyut 10 milisekon pada 50 Hz. Asumsi dan batas: inersia termal membuat suhu mengikuti daya rata-rata selama periode denyut jauh lebih pendek daripada konstanta waktu panas; untuk pensakelaran cepat milik berkas Elektronika Daya. Kesalahan umum: memilih resistor berperingkat 2000 watt karena melihat puncak sesaat sehingga biaya berlebih. Keterkaitan: memakai subbab C dan Bab 1 subbab F; peringkat daya komponen menjadi pertimbangan Buku 3 Bab 14 subbab D dan pemilihan komponen Buku 6.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Daya Resistor dengan Angka Nyata dan Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan daya resistor lengkap sebagai latihan baku bersatuan tertib. Cakupan: kasus elemen pemanas 220 volt 1000 watt yang resistansi kerjanya dihitung 48,4 ohm; arus efektif 4,55 ampere; daya sesaat puncak 2000 watt; energi pemakaian 3 jam menjadi 3 kWh; biaya dengan tarif contoh rupiah per kWh yang perlu verifikasi tarif berlaku; pemilihan peringkat resistor dengan kelonggaran dan catatan bahwa pemanas nyata peringkatnya tepat 1000 watt karena dirancang demikian; dan latihan menghitung tiga elemen pemanas berbeda daya. Kedalaman: satu kasus penuh enam langkah dan tiga latihan mandiri. Notasi: seluruh besaran efektif; energi kWh; biaya rupiah sebagai angka contoh; kelonggaran peringkat dinyatakan persen. Asumsi dan batas: tarif contoh bukan data komersial; struktur tarif nyata di luar cakupan seri sesuai batas buku. Kesalahan umum: menghitung energi dengan arus kali tegangan kali jam tanpa menyadari hasilnya VA-jam bukan Wh bila beban bukan resistif. Keterkaitan: merangkum Bab 8; perhitungan energi dan biaya polanya menjadi studi kasus Bab 15 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Daya pada Induktor: Penyimpanan dan Pengembalian Energi</strong></summary>
+
+**Fokus bab:** Memantapkan daya reaktif induktor dan siklus energi medan magnetnya.
+
+**Capaian bab:** Pembaca mampu menjelaskan P nol pada induktor ideal, menghitung Q = I²X_L, dan menghitung energi tersimpan maksimum.
+
+**Batas bab:** Induktor ideal; DCR kumparan nyata milik Buku 3 Bab 14; energi pada sistem berkopling milik Buku 9.
+
+<details>
+<summary>A. Daya Aktif Induktor Ideal yang Bernilai Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan P = 0 pada induktor ideal dari tiga sudut pandang yang saling mengukuhkan. Cakupan: penjelasan dari sudut fasa yaitu tegangan mendahului arus 90 derajat sehingga cos φ = 0, penjelasan dari sudut energi yaitu energi yang disimpan separuh periode dikembalikan seluruhnya pada separuh berikutnya, penjelasan dari sudut impedansi yaitu Z_L murni imajiner sehingga tidak ada bagian resistif penyerap daya, konfirmasi dari p_L(t) yang simetris positif negatif pada Buku 1 Bab 14, dan latihan menyatakan P dan Q tiga induktor. Kedalaman: tiga latihan dengan penjelasan tiga sudut pandang satu paragraf. Notasi: P = 0 watt ditulis eksplisit; φ = 90 derajat; Z_L = jX_L ohm murni imajiner. Asumsi dan batas: induktor ideal; kumparan nyata dengan DCR menyerap P = I²R_DCR yang dihitung terpisah sesuai Buku 3 Bab 14 subbab A. Kesalahan umum: menghitung rugi kumparan nyata sebagai nol karena mengingat P induktor nol. Keterkaitan: memakai Buku 1 Bab 14 dan Buku 3 Bab 3; versi kapasitornya Bab 10 dan gabungan R-L nyata menjadi latihan Bab 13.
+
+</details>
+
+<details>
+<summary>B. Daya Reaktif Induktor Q = I²X_L</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Q induktor dari dua rumus setara dan menetapkan tandanya. Cakupan: rumus Q_L = VI = I²X_L = V²/X_L dengan V tegangan jatuh pada induktor, tanda positif sesuai konvensi Bab 4 subbab C karena X_L positif, contoh menghitung Q ballast 0,1 H berarus 2 ampere pada 50 Hz yaitu 4 × 31,4 sekitar 126 var, hubungan Q_L dengan amplitudo pertukaran energi subbab D, dan latihan menghitung Q empat induktor berbeda data. Kedalaman: satu contoh penuh dan empat latihan mandiri. Notasi: X_L = ωL ohm positif; I ampere efektif; Q var positif; V volt jatuh pada L. Asumsi dan batas: rumus sinusoidal tunak; pada arus terdistorsi Q per harmonisa dihitung terpisah milik Buku 11. Kesalahan umum: memakai V sumber penuh padahal induktor hanya bagian dari impedansi seri. Keterkaitan: memakai Bab 4 dan impedansi Buku 3 Bab 3; pasangan Q_C negatifnya Bab 10 subbab B dan kompensasi keduanya Buku 6.
+
+</details>
+
+<details>
+<summary>C. Siklus Penyimpanan dan Pengembalian Energi Medan Magnet</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan siklus energi induktor per periode denyut daya. Cakupan: urutan empat tahap yaitu arus naik energi medan terbangun menyerap daya positif, arus puncak energi maksimum dan daya sesaat nol, arus turun energi dikembalikan dengan daya negatif, dan arus nol energi kosong, frekuensi siklus 2f = 100 Hz sehingga siklus terjadi seratus kali per sekon, penghubungan tahap dengan bentuk p_L(t) simetris Buku 1 Bab 14, penjelasan bahwa pengembalian penuh inilah sebab P nol, dan latihan mengurutkan tahap untuk tiga titik waktu terpilih. Kedalaman: tiga latihan pengurutan tahap dengan pembacaan tanda p(t). Notasi: energi medan W = ½Li² joule dengan i arus sesaat; tahap dinomori 1 sampai 4; waktu dalam milisekon pada 50 Hz. Asumsi dan batas: siklus mengandaikan induktor ideal tanpa rugi; inti nyata memiliki rugi histeresis yang membuat pengembalian tidak penuh dan itu milik berkas Transformator dan Mesin Listrik. Kesalahan umum: mengira energi medan hilang saat arus nol padahal tepat saat itu seluruhnya sudah kembali ke sumber. Keterkaitan: memakai Buku 1 Bab 14 subbab E; kuantifikasi energi maksimumnya subbab D dan analogi kapasitornya Bab 10 subbab C.
+
+</details>
+
+<details>
+<summary>D. Energi Maksimum yang Tersimpan dalam Satu Periode</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung energi puncak yang dipertukarkan induktor dan menghubungkannya dengan Q. Cakupan: rumus W_maks = ½L I_puncak² = ½L(√2 I)² = L I² dengan I efektif, contoh menghitung W_maks ballast subbab B yaitu 0,1 × 4 = 0,4 joule, hubungan Q = ω W_maks sebagai tafsiran daya reaktif sebagai frekuensi kali energi puncak yang dinyatakan tanpa penurunan formal, contoh memeriksa hubungan pada ballast yaitu 100π × 0,4 sekitar 126 var cocok, dan latihan menghitung W_maks dan memeriksa hubungan Q tiga induktor. Kedalaman: tiga latihan dengan pemeriksaan hubungan Q = ωW_maks tiap kasus. Notasi: W joule; I efektif ampere dengan konversi puncak eksplisit; ω rad/s; Q var. Asumsi dan batas: hubungan Q = ωW_maks berlaku untuk elemen reaktif murni sinusoidal; penurunannya dari integral milik berkas Analisis Rangkaian Listrik atau fisika medan. Kesalahan umum: memakai arus efektif pada ½Li² tanpa kuadrat faktor √2 sehingga W_maks kurang dua kali. Keterkaitan: memakai Bab 9 subbab B dan C; energi kapasitor pasangannya Bab 10 subbab D dan energi kopling dua kumparan Buku 9 Bab 3.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Daya Induktor dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan daya induktor lengkap termasuk versi kumparan nyata. Cakupan: kasus ballast lampu 0,1 H dengan DCR 10 ohm pada 220 volt 50 Hz seri dengan lampu yang dimodelkan resistif 200 ohm; perhitungan Z total 210 + j31,4 ohm; arus efektif sekitar 1,03 ampere; daya aktif pada DCR sekitar 10,6 watt dan pada lampu sekitar 212 watt; daya reaktif induktor sekitar 33 var; faktor daya total; dan perbandingan dengan kasus induktor ideal tanpa DCR untuk menegaskan peran model nyata. Kedalaman: satu kasus penuh tujuh langkah dengan dua versi model. Notasi: impedansi ohm kartesius; arus ampere; P watt per elemen; Q var; cos φ tiga desimal tertinggal. Asumsi dan batas: DCR dimasukkan sesuai Buku 3 Bab 14 subbab A; lampu dimodelkan resistif murni sebagai penyederhanaan. Kesalahan umum: menghitung Q dari arus dan X_L lalu melapor itu rugi padahal rugi hanya P pada DCR. Keterkaitan: merangkum Bab 9; model nyata dari Buku 3 Bab 14; gabungan beban begini dijumlahkan dayanya pada Bab 13.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Daya pada Kapasitor: Penyimpanan dan Pengembalian Energi</strong></summary>
+
+**Fokus bab:** Memantapkan daya reaktif kapasitor bertanda negatif dan perannya sebagai sumber reaktif lokal.
+
+**Capaian bab:** Pembaca mampu menjelaskan P nol pada kapasitor ideal, menghitung Q_C negatif, dan menafsirkan peran kompensasi lokalnya.
+
+**Batas bab:** Kapasitor ideal; ESR dan batas arus ripple milik Buku 3 Bab 14; aplikasi bank kapasitor milik Buku 6.
+
+<details>
+<summary>A. Daya Aktif Kapasitor Ideal yang Bernilai Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan P = 0 pada kapasitor ideal dengan pola penjelasan cermin induktor. Cakupan: penjelasan dari sudut fasa yaitu arus mendahului tegangan 90 derajat sehingga cos φ = 0, penjelasan dari sudut energi yaitu energi medan listrik dikembalikan penuh tiap setengah periode, penjelasan dari sudut impedansi yaitu Z_C murni imajiner negatif, konfirmasi dari p_C(t) simetris pada Buku 1 Bab 14 subbab C, catatan kapasitor nyata dengan ESR menyerap P kecil yang menjadi panas dan umur, dan latihan menyatakan P dan Q tiga kapasitor. Kedalaman: tiga latihan dengan penjelasan cermin satu paragraf. Notasi: P = 0 watt eksplisit; φ = −90 derajat; Z_C = −jX_C ohm dengan X_C besar positif dalam notasi |X_C| bila perlu dibedakan dari tanda konvensi. Asumsi dan batas: kapasitor ideal tanpa bocor; arus bocor nyata membuat P kecil tak nol yang menjadi lembar data pabrikan. Kesalahan umum: mengira kapasitor tidak pernah panas padahal ESR dan ripple membuatnya panas pada aplikasi daya. Keterkaitan: cermin Bab 9 subbab A dan memakai Buku 1 Bab 14; versi nyata dengan ESR menjadi Buku 3 Bab 14 subbab B dan snubber Buku 6 Bab 12.
+
+</details>
+
+<details>
+<summary>B. Daya Reaktif Kapasitor Q = −I²/(ωC)</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung Q kapasitor dengan tanda negatif yang benar dari beberapa rumus setara. Cakupan: rumus Q_C = −V I = −I²/(ωC) = −V²ωC dengan V tegangan jatuh pada kapasitor, tanda negatif sesuai konvensi Bab 4 subbab C karena X_C negatif, contoh menghitung Q kapasitor 50 µF pada 220 volt 50 Hz yaitu sekitar −152 var, penegasan penulisan Q_C = I²X_C dengan X_C bertanda sebagai bentuk paling aman yang otomatis benar, dan latihan menghitung Q empat kapasitor berbeda data. Kedalaman: satu contoh penuh dan empat latihan mandiri. Notasi: X_C = −1/(ωC) ohm negatif; C farad hasil konversi mikrofarad eksplisit; Q var negatif; bentuk I²X_C dinyatakan sebagai bentuk baku. Asumsi dan batas: sinusoidal tunak; pada tegangan terdistorsi kontribusi harmonisa ke Q kapasitor naik kuadratik terhadap orde dan menjadi Buku 11 Bab 9. Kesalahan umum: melaporkan |Q_C| positif lalu menjumlahkannya dengan Q_L sehingga kompensasi hilang. Keterkaitan: memakai Bab 4 dan Buku 3 Bab 4; pasangan Q_L Bab 9 subbab B; penjumlahan bertanda menjadi Bab 13 dan koreksi Buku 6 Bab 5.
+
+</details>
+
+<details>
+<summary>C. Siklus Penyimpanan dan Pengembalian Energi Medan Listrik</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan siklus energi kapasitor per periode denyut sebagai cermin siklus induktor. Cakupan: urutan empat tahap yaitu tegangan naik medan listrik terbangun dengan arus pengisian dan daya positif, tegangan puncak energi maksimum dan arus nol, tegangan turun energi dikembalikan dengan arus berbalik dan daya negatif, tegangan nol energi kosong, frekuensi siklus 100 Hz, perbandingan fasa siklus kapasitor terhadap induktor yang saling berlawanan seperempat periode sehingga keduanya dapat saling menanggung bila digabung, dan latihan mengurutkan tahap tiga titik waktu. Kedalaman: tiga latihan pengurutan dengan satu pembahasan saling menanggung L dan C. Notasi: energi medan W = ½Cv² joule dengan v tegangan sesaat; tahap dinomori; pergeseran seperempat periode dinyatakan 90 derajat atau 5 milisekon pada 50 Hz. Asumsi dan batas: kapasitor ideal; pembahasan gabungan L-C di sini kualitatif dan kuantitatifnya menjadi resonansi Buku 7. Kesalahan umum: menyatakan arus nol saat tegangan nol padahal saat itu arus justru maksimum. Keterkaitan: cermin Bab 9 subbab C; saling menanggung L-C menjadi dasar resonansi Buku 7 Bab 2 dan kompensasi reaktif Buku 6.
+
+</details>
+
+<details>
+<summary>D. Peran Kapasitor sebagai Sumber Daya Reaktif Lokal</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa kapasitor disebut menyuplai daya reaktif meskipun ia beban pasif. Cakupan: tafsiran Q_C negatif sebagai penyuntikan reaktif ke jaringan yaitu jaringan tidak perlu mengirim energi medan bolak-balik ke lokasi kapasitor, gambaran arus reaktif yang bersirkulasi lokal antara kapasitor dan induktor terdekat alih-alih bolak-balik jauh ke pembangkit, analogi tangki air lokal untuk menggambarkan penyimpanan setempat, contoh kualitatif motor dan kapasitor berdampingan yang saling menanggung Q, dan latihan menafsirkan tiga konfigurasi penempatan kapasitor. Kedalaman: tiga latihan tafsiran konfigurasi dengan satu analogi. Notasi: arah Q dinyatakan panah pada sketsa konfigurasi; istilah sumber reaktif lokal didefinisikan pada kemunculan pertama. Asumsi dan batas: gambaran lokal berlaku bila kapasitor dekat beban induktif; penempatan jauh di hulu tetap mengurangi arus saluran tetapi tidak menghilangkan sirkulasi lokal. Kesalahan umum: mengira kapasitor membangkitkan energi padahal ia hanya mempertukarkan energi medan yang sudah ada di sistem. Keterkaitan: memakai Bab 4 subbab D dan Bab 10 subbab C; peran ini menjadi prinsip kerja koreksi faktor daya Buku 6 Bab 4 dan bank kapasitor Buku 6 Bab 5.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Daya Kapasitor dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan daya kapasitor lengkap termasuk pengaruh ESR versi nyata. Cakupan: kasus kapasitor koreksi 50 µF pada 220 volt 50 Hz; perhitungan X_C sekitar −63,7 ohm; arus efektif sekitar 3,45 ampere mendahului; Q_C sekitar −152 var; P nol untuk model ideal; perhitungan ulang dengan ESR 0,5 ohm yang menambah P = I²ESR sekitar 6 watt dan menggeser sudut dari −90 menjadi sekitar −89,5 derajat; penilaian dampak ESR terhadap panas dan umur kapasitor; dan latihan menghitung daya tiga kapasitor berbeda. Kedalaman: satu kasus dua versi model penuh dan tiga latihan mandiri. Notasi: arus ampere mendahului; Q var negatif; P watt dari ESR; ESR ohm; sudut derajat dua model dibandingkan. Asumsi dan batas: ESR contoh 0,5 ohm realistis untuk kapasitor film kecil; nilai produk tertentu perlu verifikasi lembar data; batas arus ripple kontinu menjadi pertimbangan panas yang rinciannya Buku 3 Bab 14 subbab B. Kesalahan umum: mengabaikan 6 watt ESR pada bank kapasitor besar yang total panasnya menjadi signifikan. Keterkaitan: merangkum Bab 10 dan memakai Buku 3 Bab 14; kapasitor ini menjadi unit dasar bank koreksi Buku 6 Bab 5 dan sasaran arus harmonisa Buku 11 Bab 9.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Daya Kompleks S = V I* dan Perhitungannya</strong></summary>
+
+**Fokus bab:** Membakukan daya kompleks sebagai alat hitung tunggal yang memuat P dan Q sekaligus.
+
+**Capaian bab:** Pembaca mampu menghitung daya kompleks dari fasor tegangan dan konjugat arus maupun dari impedansi, dan membaca bagian real dan imajinernya.
+
+**Batas bab:** Daya kompleks satu pintu sinusoidal; kekekalannya dalam rangkaian milik Bab 12; nonsinusoidal milik Buku 11.
+
+<details>
+<summary>A. Definisi Daya Kompleks dengan Fasor Tegangan dan Konjugat Fasor Arus (menyambung Buku 2 Bab 7)</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan daya kompleks dan menurunkan bentuknya dari fasor. Cakupan: definisi S = V I* dengan V fasor tegangan efektif, I* konjugat fasor arus efektif, dan S dalam VA kompleks, penurunan singkat bahwa hasil kalinya menghasilkan VI cos φ + j VI sin φ sesuai identitas konjugat Buku 2 Bab 7, penegasan bahwa S bukan fasor karena tidak mewakili gelombang waktu melainkan pasangan besaran P dan Q, contoh menghitung S motor 220 ∠ 0° V dan 4 ∠ −53,13° A menjadi 880 ∠ 53,13° VA yaitu 528 + j704 VA, dan latihan menghitung S tiga beban. Kedalaman: satu contoh penuh dan tiga latihan mandiri. Notasi: S VA kompleks ditulis P + jQ; konjugat ditandai bintang yang didefinisikan pada kemunculan pertama; sudut S sama dengan φ. Asumsi dan batas: definisi memakai fasor efektif sesuai kesepakatan seri Buku 2 Bab 10; dengan fasor puncak rumusnya memuat faktor setengah yang tidak dipakai seri ini. Kesalahan umum: memakai I tanpa konjugat sehingga sudut S terbalik tandanya dan Q tertukar sifat. Keterkaitan: menyambung konjugat Buku 2 Bab 7 dan Bab 4 subbab C; bagian real dan imajinernya subbab B dan kekekalannya Bab 12.
+
+</details>
+
+<details>
+<summary>B. Bagian Real sebagai Daya Aktif dan Bagian Imajiner sebagai Daya Reaktif</summary>
+
+**Brief:** Tujuan: pembaca dapat membaca P dan Q dari daya kompleks dan menyusun laporan daya satu baris. Cakupan: identitas P = Re(S) dalam watt dan Q = Im(S) dalam var dengan tanda Q mengikuti konvensi Bab 4 subbab C, format laporan daya satu baris S = P + jQ sebagai kebiasaan penulisan teknik, contoh membaca P dan Q dari tiga hasil S berbeda termasuk kasus Q negatif, hubungan |S| = √(P² + Q²) sebagai konfirmasi Pythagoras Bab 6, dan latihan melaporkan P, Q, dan |S| dari empat daya kompleks. Kedalaman: empat latihan pelaporan satu baris lengkap. Notasi: Re dan Im sebagai operator bagian real dan imajiner; S VA, P watt, Q var; |S| sebagai modulus dinyatakan VA. Asumsi dan batas: pelaporan satu baris mengandaikan frekuensi kerja diketahui karena Z tersirat padanya; frekuensi dicatat di kepala laporan. Kesalahan umum: melaporkan Q tanpa tanda dari S yang bagian imajinernya negatif. Keterkaitan: memakai Bab 3, Bab 4, dan Bab 6; format satu baris ini menjadi bahasa kerja kekekalan Bab 12 dan beban gabungan Bab 13.
+
+</details>
+
+<details>
+<summary>C. Pentingnya Memilih Konjugat Arus yang Benar dalam Rumus S</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan alasan konjugat dalam rumus S dan mendeteksi kesalahan tanda Q karenanya. Cakupan: penjelasan bahwa konjugat membuat sudut hasil kali sama dengan selisih fasa tegangan dikurangi arus yaitu φ yang menjadi argumen cos φ dan sin φ, demonstrasi numerik menghitung S dengan dan tanpa konjugat untuk motor Bab 11 subbab A lalu membandingkan Q hasilnya yaitu +704 var melawan −704 var, aturan periksa cepat yaitu Q positif wajib berpasangan dengan beban tertinggal, contoh mendiagnosis satu laporan daya yang tandanya terbalik, dan latihan menghitung S benar dan salah konjugat untuk tiga beban. Kedalaman: tiga latihan pasangan benar-salah dengan diagnosis tanda. Notasi: I* ditulis eksplisit tiap kemunculan rumus; selisih fasa φ = sudut V − sudut I dinyatakan sebagai isi konjugat. Asumsi dan batas: aturan periksa cepat mengandaikan sifat beban diketahui independen misalnya dari jenis elemen; bila tidak diketahui, sifat dibaca dari Z. Kesalahan umum: menghafal S = VI* tanpa memahami bahwa tanpanyya Q kapasitor akan tertulis positif. Keterkaitan: memakai konjugat Buku 2 Bab 7 dan tanda Q Bab 4 subbab C; diagnosis tanda ini menjadi salah satu butir periksa Bab 14 Buku 4 pola yang sama.
+
+</details>
+
+<details>
+<summary>D. Menghitung S dari Impedansi Beban melalui S = I²Z</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya kompleks langsung dari arus dan impedansi tanpa fasor tegangan. Cakupan: penurunan S = V I* = (Z I) I* = I² Z dengan I² = |I|² karena I kali konjugatnya adalah kuadrat modulus, akibat praktis bahwa P = |I|²R dan Q = |I|²X mengikuti tanda X otomatis sesuai konvensi reaktansi bertanda, contoh menghitung S beban Z = 30 + j40 ohm berarus 4 ampere menjadi 480 + j640 VA, perbandingan hasil dengan jalur S = V I* sebagai verifikasi, dan latihan menghitung S empat impedansi berbeda dengan arus diketahui. Kedalaman: satu contoh dua jalur dan empat latihan mandiri. Notasi: |I|² ampere kuadrat; Z ohm kartesius; S VA dalam P + jQ; kesamaan X bertanda dan Q bertanda dinyatakan eksplisit. Asumsi dan batas: rumus memakai arus yang benar-benar mengalir pada Z yang dimaksud; salah pasang arus dan impedansi adalah galat tersering. Kesalahan umum: memakai |Z| alih-alih Z sehingga Q hilang dari hasil. Keterkaitan: memakai konvensi reaktansi Buku 1 Bab 12 dan V-7 yang diulang Buku 3 Bab 5 subbab A; jalur ini paling praktis untuk verifikasi daya per elemen pada Bab 12 dan Bab 13.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Daya Kompleks dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan daya kompleks satu beban nyata melalui tiga jalur yang saling memeriksa. Cakupan: kasus beban 20 + j15 ohm pada 220 volt 50 Hz; perhitungan arus 220/(25 ∠ 36,87°) = 8,8 ∠ −36,87° A; jalur pertama S = V I* = 1936 ∠ 36,87° VA; jalur kedua S = |I|²Z = 77,44 × (20 + j15) = 1548,8 + j1161,6 VA; pemeriksaan kedua jalur yang wajib identik; pembacaan P sekitar 1549 watt, Q sekitar 1162 var, |S| = 1936 VA, dan cos φ = 0,8 tertinggal; dan latihan menghitung daya kompleks tiga beban berbeda. Kedalaman: satu kasus tiga jalur penuh dengan verifikasi silang dan tiga latihan. Notasi: Z ohm; arus ampere efektif; S VA polar dan kartesius berpasangan; P watt dan Q var hasil pembacaan; cos φ tiga desimal dengan sifat. Asumsi dan batas: beban R-L seri model motor kecil; ketiga jalur setara hanya bila arus dan tegangan yang dipakai milik pasangan elemen yang sama. Kesalahan umum: mencampur arus total dengan impedansi satu cabang pada rangkaian gabungan. Keterkaitan: merangkum Bab 11; daya per elemen rangkaian gabungan menjadi Bab 13 dan kekekalan totalnya Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Kekekalan Daya Kompleks dalam Rangkaian</strong></summary>
+
+**Fokus bab:** Menetapkan kekekalan daya kompleks sebagai hukum pemeriksaan dan alat verifikasi analisis rangkaian.
+
+**Capaian bab:** Pembaca mampu menyatakan kekekalan P dan Q terpisah, menyusun neraca daya, dan memakainya menemukan galat analisis.
+
+**Batas bab:** Kekekalan pada rangkaian sinusoidal linier; neraca daya sistem tenaga skala besar milik berkas Sistem Tenaga Listrik.
+
+<details>
+<summary>A. Pernyataan Kekekalan: Jumlah Daya Kompleks Sumber dan Beban Bernilai Nol</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan teorema kekekalan daya kompleks dan syarat berlakunya. Cakupan: pernyataan bahwa pada rangkaian linier tunak jumlah daya kompleks yang dibangkitkan seluruh sumber sama dengan jumlah daya kompleks yang diserap seluruh elemen, bentuk neraca ΣS_sumber = ΣS_beban dengan perjanjian tanda daya dibangkitkan dan diserap dinyatakan sekali di awal, alasan kekekalan dari berlakunya Kirchhoff pada fasor yang dinyatakan kualitatif tanpa penurunan formal milik berkas Analisis Rangkaian Listrik, contoh neraca sederhana satu sumber dua beban dengan angka bulat, dan latihan menyusun neraca tiga rangkaian kecil. Kedalaman: satu contoh neraca penuh dan tiga latihan penyusunan. Notasi: S VA kompleks per elemen; tanda positif diserap dan negatif dibangkitkan dinyatakan sebagai kesepakatan; neraca ditulis sebagai persamaan satu baris. Asumsi dan batas: kekekalan berlaku eksak untuk fasor; ketidakcocokan numerik hanya dari pembulatan dan ketidakcocokan besar pasti galat hitung. Kesalahan umum: memasukkan daya semu aritmetik total beban ke sisi sumber tanpa menjumlahkan kompleks. Keterkaitan: memakai Bab 11 dan Kirchhoff Buku 4 Bab 1; pemakaian neraca sebagai verifikasi menjadi subbab C dan praktik wajib Buku 4 Bab 14 subbab B.
+
+</details>
+
+<details>
+<summary>B. Kekekalan Daya Aktif dan Daya Reaktif secara Terpisah</summary>
+
+**Brief:** Tujuan: pembaca dapat memisahkan neraca kompleks menjadi dua neraca skalar yang lebih mudah diperiksa. Cakupan: akibat langsung bahwa kesamaan bilangan kompleks berarti kesamaan bagian real dan imajiner sehingga ΣP_sumber = ΣP_beban dan ΣQ_sumber = ΣQ_beban berlaku terpisah, makna fisis neraca P sebagai kekekalan energi yang berubah bentuk dan neraca Q sebagai keseimbangan pertukaran medan, contoh memeriksa kedua neraca pada kasus subbab A secara terpisah, keuntungan pemeriksaan terpisah yaitu galat R terdeteksi dari neraca P dan galat X dari neraca Q, dan latihan memeriksa dua neraca untuk tiga rangkaian. Kedalaman: tiga latihan pemeriksaan ganda dengan penunjukan neraca mana yang gagal bila ada. Notasi: P watt dan Q var per elemen dalam dua senarai terpisah; selisih neraca dilaporkan watt dan var bukan persen saja. Asumsi dan batas: pemisahan sah karena P dan Q ortogonal secara aljabar kompleks; pada sistem tiga fasa neraca berlaku per fasa dan total yang menjadi Buku 10. Kesalahan umum: memeriksa hanya neraca P lalu menyimpulkan analisis benar padahal Q bisa timpang. Keterkaitan: memakai Bab 11 subbab B; diagnosis neraca gagal menjadi subbab E dan neraca tiga fasa Buku 10 Bab 12.
+
+</details>
+
+<details>
+<summary>C. Memakai Kekekalan Daya sebagai Alat Verifikasi Hasil Analisis</summary>
+
+**Brief:** Tujuan: pembaca dapat memasukkan neraca daya sebagai lapisan verifikasi standar setelah node atau mesh. Cakupan: posisi neraca daya dalam lapisan verifikasi yaitu setelah Kirchhoff independen dan sebagai pemeriksa silang terkuat karena melibatkan seluruh elemen sekaligus, prosedur menyusun neraca dari hasil arus cabang yaitu hitung S per elemen melalui |I|²Z lalu jumlahkan dan bandingkan dengan S sumber, kriteria penerimaan selisih sebesar pembulatan, contoh menjalankan neraca pada hasil mesh jaringan dua loop Buku 4 Bab 15, dan latihan memverifikasi satu hasil analisis dengan neraca daya. Kedalaman: satu contoh verifikasi neraca penuh dan satu latihan mandiri. Notasi: S per elemen VA kompleks dari arus hasil analisis; S sumber dari V sumber kali konjugat arus yang keluar dari terminal positifnya; selisih neraca dalam VA. Asumsi dan batas: verifikasi neraca mengandaikan arus cabang sudah diturunkan benar dari solusi; bila arus cabang salah turunan, neraca dapat lolos semu dan lapisan Kirchhoff tetap diperlukan. Kesalahan umum: menghitung S sumber dengan arus cabang alih-alih arus yang benar-benar keluar dari sumber. Keterkaitan: memakai Bab 12 Buku 4 pola verifikasi dan subbab A-B bab ini; menjadi verifikasi daya penuh yang dijanjikan Buku 4 Bab 14 subbab B.
+
+</details>
+
+<details>
+<summary>D. Contoh Pemeriksaan Kekekalan Daya pada Rangkaian Dua Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan pemeriksaan neraca daya lengkap pada rangkaian dua beban paralel. Cakupan: kasus sumber 220 ∠ 0° V melayani beban satu Z₁ = 20 + j15 ohm dan beban dua Z₂ = 40 ohm paralel; perhitungan arus tiap cabang dan arus total; S₁ = |I₁|²Z₁ sekitar 1549 + j1162 VA; S₂ = |I₂|²Z₂ sekitar 1210 + j0 VA; S total beban sekitar 2759 + j1162 VA; S sumber = V kali konjugat arus total yang dihitung dan dibandingkan; kedua neraca P dan Q dinyatakan lolos dengan selisih pembulatan; dan latihan menyusun neraca rangkaian dua beban berbeda. Kedalaman: satu contoh neraca penuh tujuh langkah dan satu latihan mandiri. Notasi: arus ampere; S VA kartesius; neraca ditulis dua baris P dan Q; selisih dalam VA dan persen. Asumsi dan batas: kasus paralel dipilih agar tegangan kedua beban sama dan arus mudah; kasus seri dikerjakan pada Bab 13 subbab A. Kesalahan umum: menjumlahkan |S₁| + |S₂| secara aritmetik lalu membandingkan dengan |S sumber| yang kebetulan hampir cocok sehingga galat Q lolos. Keterkaitan: memakai Bab 11 subbab D dan menjadi latihan neraca sebelum beban gabungan Bab 13; pola sama dipakai tiga fasa Buku 10 Bab 12.
+
+</details>
+
+<details>
+<summary>E. Kesalahan yang Terungkap dari Ketidakseimbangan Daya Kompleks</summary>
+
+**Brief:** Tujuan: pembaca dapat mendiagnosis jenis galat analisis dari pola ketidakseimbangan neraca daya. Cakupan: katalog empat pola gagal beserta tersangka utamanya yaitu neraca P timpang padahal Q seimbang menandakan galat pada suku resistif atau arus cabang R, neraca Q timpang padahal P seimbang menandakan galat tanda reaktansi atau konjugat, kedua neraca timpang sebanding menandakan arus total atau tegangan sumber salah, dan neraca timpang hanya sebesar pembulatan yang berarti lolos, contoh mendiagnosis satu kasus Q timpang yang ternyata dari X_C tertulis positif, tindakan koreksi dan hitung ulang parsial, dan latihan mendiagnosis tiga pola neraca gagal. Kedalaman: tiga latihan diagnosis dengan tindakan koreksi tiap kasus. Notasi: pola gagal dinyatakan sebagai pasangan status neraca P dan Q; tersangka dirujuk ke bab alat yang relevan; selisih pembulatan dibedakan dari selisih sistematis melalui besarnya. Asumsi dan batas: katalog mengandaikan penyusunan neraca sendiri sudah benar; neraca yang disusun salah mendiagnosis palsu dan diperiksa lebih dahulu. Kesalahan umum: mengoreksi banyak langkah sekaligus setelah neraca gagal sehingga galat baru masuk. Keterkaitan: memakai katalog galat Buku 4 Bab 14 subbab D; diagnosis ini menutup budaya verifikasi Buku 4 dan menjadi prasyarat studi kasus Bab 15.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Perhitungan Daya pada Beban Gabungan Seri dan Paralel</strong></summary>
+
+**Fokus bab:** Menetapkan aturan penjumlahan daya kompleks untuk gabungan beban dan penentuan faktor daya gabungan.
+
+**Capaian bab:** Pembaca mampu menjumlahkan daya kompleks beban seri maupun paralel, membaginya per cabang, dan menentukan faktor daya hasil gabungan.
+
+**Batas bab:** Gabungan beban linier sinusoidal; gabungan dengan kapasitor koreksi terencana milik Buku 6; nonsinusoidal milik Buku 11.
+
+<details>
+<summary>A. Daya Total sebagai Jumlah Daya Tiap Beban pada Gabungan Seri</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya total gabungan seri melalui penjumlahan daya kompleks per elemen. Cakupan: aturan S_total = S₁ + S₂ + ... dengan tiap S_k = |I|²Z_k karena arus seri sama, contoh dua beban seri Z₁ = 20 + j15 ohm dan Z₂ = 10 − j5 ohm berarus 4 ampere yang S totalnya 480 + j160 VA, pemeriksaan bahwa S_total juga sama dengan |I|²Z_total sebagai jalur cepat, penjelasan bahwa P dan Q masing-masing jumlah aljabar biasa karena arus sama, dan latihan menghitung daya total tiga gabungan seri. Kedalaman: satu contoh dua jalur dan tiga latihan mandiri. Notasi: I ampere efektif sama seluruh elemen; Z ohm kartesius; S VA dalam P + jQ; Z_total sebagai pembanding jalur cepat. Asumsi dan batas: jalur cepat |I|²Z_total sah hanya untuk seri penuh; untuk gabungan campuran pembagian per cabang wajib seperti subbab C. Kesalahan umum: menjumlahkan |S| per beban secara aritmetik pada gabungan yang Q-nya berlawanan tanda. Keterkaitan: memakai Bab 11 subbab D dan seri Buku 3 Bab 7; versi paralelnya subbab B dan neraca pemeriksanya Bab 12.
+
+</details>
+
+<details>
+<summary>B. Daya Total sebagai Jumlah Daya Tiap Cabang pada Gabungan Paralel</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung daya total gabungan paralel melalui penjumlahan daya kompleks per cabang. Cakupan: aturan S_total = ΣS_k dengan tiap S_k = V²/Y_k* atau |I_k|²Z_k karena tegangan paralel sama, contoh dua cabang paralel dari Bab 12 subbab D yang S totalnya 2759 + j1162 VA sebagai penjumlahan kompleks bukan aritmetik, penegasan bahwa |S_total| umumnya lebih kecil daripada Σ|S_k| karena Q berlawanan saling mengurangi, perhitungan faktor daya gabungan dari P_total/|S_total| yang berbeda dari rata-rata faktor daya cabang, dan latihan menghitung daya total tiga gabungan paralel. Kedalaman: satu contoh penuh dengan perbandingan jumlah kompleks melawan aritmetik dan tiga latihan. Notasi: V volt efektif sama; S_k VA kompleks; Y_k* konjugat admitansi diperkenalkan sekali dengan definisi; |S_total| VA. Asumsi dan batas: penjumlahan wajib kompleks; kasus Q cabang yang saling meniadakan justru paling sering salah bila dijumlah aritmetik. Kesalahan umum: merata-ratakan cos φ cabang untuk mendapat cos φ gabungan padahal yang benar dari perbandingan P_total dan |S_total|. Keterkaitan: memakai Bab 12 subbab D dan paralel Buku 3 Bab 8; faktor daya gabungan menjadi subbab D dan dasar perhitungan koreksi Buku 6 Bab 5.
+
+</details>
+
+<details>
+<summary>C. Pembagian Daya Kompleks per Cabang lalu Penjumlahannya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan prosedur umum pembagian dan penjumlahan daya untuk gabungan campuran. Cakupan: prosedur empat langkah yaitu selesaikan rangkaian untuk arus dan tegangan tiap elemen dengan alat Buku 3 dan Buku 4, hitung S_k tiap elemen melalui |I_k|²Z_k, jumlahkan kompleks per kelompok dan total, periksa dengan neraca daya Bab 12, contoh gabungan campuran seri-paralel tiga elemen yang daya per elemennya dihitung lalu dijumlahkan dan diverifikasi terhadap S sumber, dan latihan satu gabungan campuran empat elemen. Kedalaman: satu contoh penuh empat langkah dengan verifikasi neraca dan satu latihan mandiri. Notasi: S per elemen VA kartesius; kelompok ditandai; neraca sebagai langkah keempat wajib bukan pilihan. Asumsi dan batas: prosedur mengandaikan analisis rangkaian sudah benar; daya adalah lapisan sesudah analisis bukan pengganti. Kesalahan umum: menghitung S elemen dari tegangan sumber penuh padahal jatuh tegangan elemen hanya sebagian. Keterkaitan: memakai Buku 4 seluruhnya sebagai alat dan Bab 11 subbab D; contoh campurannya menjadi bahan studi kasus Bab 15 dan pembebanan transformator Buku 9.
+
+</details>
+
+<details>
+<summary>D. Menentukan Faktor Daya Gabungan dari Hasil Penjumlahan</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan faktor daya gabungan yang benar dari hasil penjumlahan daya kompleks. Cakupan: rumus cos φ gabungan = P_total/|S_total| dengan sifat tertinggal atau mendahului dibaca dari tanda Q_total, contoh gabungan motor Q positif dan kapasitor Q negatif yang faktor dayanya membaik dari 0,75 menjadi 0,9 sebagai pratinjau kuantitatif koreksi, penjelasan mengapa faktor daya gabungan bukan rata-rata faktor daya cabang dengan contoh angka penyesatnya, prosedur pelaporan cos φ gabungan selalu berpasangan sifatnya, dan latihan menentukan faktor daya gabungan tiga kasus. Kedalaman: tiga latihan dengan satu demonstrasi sesatnya rata-rata faktor daya. Notasi: P_total watt dan |S_total| VA; Q_total var bertanda sebagai penentu sifat; cos φ gabungan tiga desimal. Asumsi dan batas: perhitungan mengandaikan semua beban pada tegangan dan frekuensi sama; gabungan lintas frekuensi menuntut pemisahan Bab 9 Buku 4 pola. Kesalahan umum: merata-ratakan cos φ cabang berbobot sama sehingga cabang kecil menyeret hasil. Keterkaitan: memakai subbab B dan C serta Bab 7; perbaikan angka 0,75 ke 0,9 ini dihitung terencana pada Buku 6 Bab 4 dan Bab 5.
+
+</details>
+
+<details>
+<summary>E. Contoh Lengkap Beban Gabungan dengan Angka Nyata dan Pemeriksaan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan kasus beban gabungan lengkap dari analisis rangkaian sampai neraca daya. Cakupan: kasus bengkel kecil satu fasa 220 volt 50 Hz dengan motor 20 + j15 ohm, pemanas 40 ohm, dan lampu 60 − j80 ohm semuanya paralel; arus tiap cabang; daya kompleks tiap cabang; S total dan faktor daya gabungan sekitar 0,86 tertinggal; arus total dan perbandingannya dengan kasus tanpa lampu kapasitif untuk memperlihatkan efek perbaikan alami; neraca daya terhadap S sumber sebagai verifikasi; dan simpulan kesiapan data ini untuk keputusan koreksi. Kedalaman: satu kasus penuh tujuh langkah dengan neraca dan satu perbandingan skenario. Notasi: impedansi ohm; arus ampere; S VA kartesius per cabang; cos φ gabungan tiga desimal dengan sifat; skenario pembanding dinyatakan eksplisit. Asumsi dan batas: model lampu dengan reaktansi kapasitif mewakili lampu berkorektor internal; angka dipilih agar hasil bersih dan realisme urutan kedua. Kesalahan umum: menghitung arus total sebagai jumlah aritmetik besar arus cabang. Keterkaitan: merangkum Bab 11 sampai Bab 13 dan memakai jaringan studi kasus Buku 4 Bab 15; kasus ini menjadi titik masuk koreksi terencana Buku 6 Bab 5 dan pembebanan saluran Buku 6 Bab 9.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Pengantar Pembacaan Wattmeter Satu Fasa</strong></summary>
+
+**Fokus bab:** Pengantar prinsip wattmeter satu fasa sehingga pembaca tahu apa yang dibaca alat dan batas pengantar ini.
+
+**Capaian bab:** Pembaca mampu menjelaskan prinsip elektrodinamik secara ringkas, menyambungkan kumparan dengan benar, dan membaca P dari alat.
+
+**Batas bab:** Prinsip dan pembacaan dasar; aspek praktis lengkap, kalibrasi, dan ketidakpastian milik Buku 12 Bab 6 dan berkas Pengukuran Listrik.
+
+<details>
+<summary>A. Prinsip Kerja Wattmeter Tipe Elektrodinamik secara Ringkas</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan prinsip wattmeter elektrodinamik satu paragraf tanpa rincian konstruksi. Cakupan: gagasan bahwa simpangan jarum sebanding dengan hasil kali arus kumparan arus dan arus kumparan tegangan sehingga rata-rata simpangannya sebanding dengan VI cos φ, alasan mekanis bahwa inersia sistem jarum merata-ratakan torsi denyut 100 Hz secara alami, catatan bahwa wattmeter digital modern mengalikan sampel v dan i lalu merata-ratakan secara numerik dengan hasil prinsip sama, penegasan bahwa yang diukur alat selalu daya aktif bukan daya semu, dan rujukan konstruksi rinci ke berkas Pengukuran Listrik. Kedalaman: penjelasan prinsip dua paragraf tanpa perhitungan. Notasi: torsi sebanding i_kali i_v dinyatakan kualitatif; P = VI cos φ sebagai besaran terukur; tidak ada simbol konstruksi. Asumsi dan batas: penjelasan berhenti pada prinsip; kesalahan kelas alat, beban frekuensi tinggi, dan konsumsi sendiri kumparan menjadi Buku 12 Bab 6. Kesalahan umum: mengira wattmeter membaca VA karena tersambung ke V dan I sekaligus. Keterkaitan: memakai definisi P Bab 3; penyambungan kumparan subbab B dan batas pengantar subbab E.
+
+</details>
+
+<details>
+<summary>B. Kumparan Arus dan Kumparan Tegangan serta Cara Penyambungannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali dua kumparan wattmeter dan menyambungkannya dengan polaritas benar secara konsep. Cakupan: kumparan arus yang disambung seri dengan beban dan kumparan tegangan yang disambung paralel ke beban, terminal bertanda polaritas yang lazim ditulis sebagai tanda plus atau titik pada kedua kumparan, aturan penyambungan bahwa kedua terminal bertanda wajib menghadap sisi sumber agar simpangan positif untuk beban penyerap daya, gambaran penyambungan sebagai deskripsi kalimat karena gambar menjadi Buku 12, akibat sambungan terbalik yaitu pembacaan negatif atau jarum menyimpang ke kiri, dan latihan menilai empat deskripsi sambungan benar atau salah. Kedalaman: empat latihan penilaian sambungan dengan alasan polaritas. Notasi: terminal bertanda disebut terminal polaritas; kumparan arus dan kumparan tegangan dipakai konsisten; arah simpangan positif didefinisikan untuk beban menyerap. Asumsi dan batas: pengantar konsep; prosedur keselamatan dan batas arus tegangan alat milik Buku 12 Bab 6 dan berkas Keselamatan Kerja Kelistrikan. Kesalahan umum: menyambung kumparan tegangan ke sisi beban yang salah sehingga yang terukur daya beban ditambah rugi kumparan arus atau sebaliknya. Keterkaitan: memakai prinsip subbab A dan definisi daya aktif Bab 3 buku ini; pembacaan hasilnya subbab C dan kesalahan tanda subbab D.
+
+</details>
+
+<details>
+<summary>C. Apa yang Sebenarnya Dibaca Wattmeter: P = V I cos φ</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan dengan tepat besaran yang dibaca wattmeter beserta V dan I miliknya. Cakupan: pernyataan bahwa wattmeter membaca P = V_kumparan_tegangan × I_kumparan_arus × cos φ antara keduanya, penegasan bahwa V dan I dalam rumus alat adalah besaran yang benar-benar dilihat kumparan bukan sembarang V dan I rangkaian, contoh kasus wattmeter mengukur daya motor sehingga bacaannya P motor termasuk rugi DCR tetapi bukan rugi saluran di hulu titik sambung, kasus penempatan untuk mengukur rugi saluran dengan menyambung kumparan tegangan di sisi yang tepat, dan latihan menentukan apa yang terbaca pada empat penempatan berbeda. Kedalaman: empat latihan penempatan dengan pernyataan besaran terbaca per kasus. Notasi: P watt terbaca; titik sambung kumparan tegangan dinyatakan relatif terhadap beban dan saluran; φ adalah sudut antara V dan I yang dilihat alat. Asumsi dan batas: konsumsi sendiri kumparan diabaikan pada pengantar; koreksinya menjadi Buku 12 Bab 6 subbab D. Kesalahan umum: menganggap bacaan wattmeter selalu sama dengan P beban tanpa memeriksa apa yang dilihat kumparan tegangannya. Keterkaitan: memakai Bab 3 subbab C; penempatan alat untuk berbagai tujuan menjadi praktik Buku 12 Bab 6 dan pengukuran energi Bab 15 pola pikirnya.
+
+</details>
+
+<details>
+<summary>D. Kesalahan Penyambungan yang Membuat Pembacaan Salah Tanda</summary>
+
+**Brief:** Tujuan: pembaca dapat mendiagnosis pembacaan negatif atau menyimpang salah arah dari pola penyambungannya. Cakupan: katalog tiga penyebab pembacaan salah tanda yaitu terminal polaritas kumparan arus terbalik, terminal polaritas kumparan tegangan terbalik, dan keduanya terbalik sekaligus yang justru membaca positif kembali tetapi mengukur simpangan fasa yang salah, penjelasan kasus faktor daya sangat rendah yang membuat bacaan kecil dan rawan salah tafsir tanda, tindakan membalik sakelar polaritas bila alat memilikinya lalu mencatatnya sebagai bacaan negatif, dan latihan mendiagnosis tiga kasus pembacaan aneh. Kedalaman: tiga latihan diagnosis dengan tindakan per kasus. Notasi: bacaan negatif dinyatakan sebagai informasi arah daya bukan kerusakan; sakelar polaritas disebut sebagai fitur alat yang rinciannya Buku 12. Asumsi dan batas: katalog untuk satu fasa; penyambungan wattmeter pada tiga fasa memiliki aturan sendiri milik Buku 10 Bab 12 dan Bab 13. Kesalahan umum: menyimpulkan alat rusak padahal polaritas sambungan yang terbalik. Keterkaitan: memakai subbab B dan C; diagnosis alat praktis menjadi Buku 12 Bab 6 dan pengukuran daya tiga fasa Buku 10 Bab 13.
+
+</details>
+
+<details>
+<summary>E. Batas Pengantar: Aspek Praktis Lengkap Dimiliki Buku 12 Bab 6</summary>
+
+**Brief:** Tujuan: pembaca dapat mengetahui dengan tegas apa yang belum dibahas di sini dan di mana melanjutkannya. Cakupan: senarai aspek yang sengaja tidak dibahas yaitu pemilihan kelas dan rentang alat, kesalahan konsumsi sendiri dan kompensasinya, pengukuran daya dengan transformator alat, keselamatan penyambungan pada jaringan hidup, kalibrasi dan ketidakpastian, serta pembacaan pada beban terdistorsi, rujukan tiap butir ke Buku 12 Bab 6 atau berkas Pengukuran Listrik dan berkas Keselamatan Kerja Kelistrikan, alasan pembatasan agar buku daya tetap fokus pada besaran bukan alat, dan latihan memetakan lima kebutuhan pengukuran ke berkas rujukannya. Kedalaman: lima latihan pemetaan kebutuhan ke rujukan. Notasi: tidak ada simbol baru; senarai rujukan ditulis dengan nomor buku dan bab eksplisit. Asumsi dan batas: pengantar ini cukup untuk memahami studi kasus Bab 15 yang datanya dianggap sudah terukur benar; praktik mengukur sendiri menuntut Buku 12 lebih dahulu. Kesalahan umum: membeli dan menyambung wattmeter berdasar pengantar ini saja tanpa membaca aspek praktis dan keselamatan. Keterkaitan: menutup Bab 14 dan mengarah ke Buku 12 Bab 6; pembacaan wattmeter tiga fasa menjadi Buku 10 Bab 12 dan Bab 13.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Studi Kasus: Perhitungan Tagihan Energi Beban Satu Fasa dengan Angka Nyata</strong></summary>
+
+**Fokus bab:** Workshop terpadu menghitung arus, daya, energi bulanan, dan peran faktor daya untuk beban rumah tangga nyata.
+
+**Capaian bab:** Pembaca mampu menyusun perhitungan tagihan energi lengkap dari data beban sampai pemeriksaan kewajaran.
+
+**Batas bab:** Satu fasa sinusoidal dengan tarif contoh; tarif komersial rinci dan tiga fasa di luar cakupan; perbaikan faktor daya milik Buku 6.
+
+<details>
+<summary>A. Deskripsi Beban Rumah Tangga dan Data Daya Terukurnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan daftar peralatan rumah tangga menjadi data kerja berdaya terukur. Cakupan: kasus rumah dengan lampu 10 × 12 watt total 120 watt faktor daya 0,9, kulkas 150 watt faktor daya 0,7 pemakaian 8 jam, pompa air 400 watt faktor daya 0,8 pemakaian 1 jam, setrika 800 watt faktor daya 1 pemakaian 1 jam, dan pendingin ruangan 900 watt faktor daya 0,85 pemakaian 6 jam; penyusunan data sebagai senarai bernomor P, cos φ, dan jam per hari; perhitungan Q tiap beban dari P dan cos φ; pencatatan asumsi pemakaian serempak dan tidak; dan pemeriksaan kelengkapan data sebelum menghitung. Kedalaman: satu penerjemahan data penuh lima beban dengan perhitungan Q pendahuluan. Notasi: P watt; cos φ dua desimal; jam per hari; Q var dari tan φ = √(1/cos²φ − 1); data disusun senarai bernomor. Asumsi dan batas: angka daya adalah tipikal produk dan untuk rumah tertentu perlu verifikasi pelat nama; profil jam pemakaian adalah skenario latihan bukan data survei. Kesalahan umum: lupa bahwa kulkas bersiklus sehingga jam menyala kompresor lebih kecil daripada jam tersambung. Keterkaitan: memakai Bab 3, Bab 6, dan Bab 7; data ini menjadi masukan seluruh subbab berikut dan pola kasusnya menjadi Buku 6 Bab 9.
+
+</details>
+
+<details>
+<summary>B. Menghitung Arus Efektif dan Daya Semu Total Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung S total dan arus saluran dari data beban rumah tangga. Cakupan: perhitungan S tiap beban dari P dan cos φ; penjumlahan P total sekitar 2370 watt bila seluruh beban puncak serempak dan skenario realistis sekitar 1500 watt; penjumlahan Q total bertanda; perhitungan |S_total| dari Pythagoras; perhitungan arus total pada 220 volt; penentuan faktor daya gabungan; pemilihan rating pengaman dan penghantar dari arus dengan kelonggaran sebagai rujukan Buku 6 dan berkas Instalasi; dan latihan menghitung dua variasi komposisi beban. Kedalaman: satu kasus dua skenario penuh dengan arus dan faktor daya tiap skenario. Notasi: S VA per beban dan total; P watt; Q var; arus ampere efektif; kelonggaran pengaman persen sebagai rujukan bukan ketentuan. Asumsi dan batas: skenario serempak penuh adalah batas atas konservatif untuk pemilihan pengaman; rating standar penghantar dan pengaman perlu verifikasi ketentuan instalasi setempat. Kesalahan umum: menjumlahkan S aritmetik antar beban yang Q-nya berbeda tanda. Keterkaitan: memakai Bab 5, Bab 6, dan Bab 13; arus hasil menjadi bahan subbab D dan pemilihan pengaman rinci milik Buku 6 Bab 9.
+
+</details>
+
+<details>
+<summary>C. Menghitung Energi Kilowatt-Jam selama Satu Bulan Pemakaian</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung energi bulanan dari profil pemakaian harian dan menaksir biayanya. Cakupan: perhitungan energi harian tiap beban sebagai P kali jam dibagi 1000 dalam kWh; penjumlahan energi harian dan bulanan 30 hari; contoh hasil energi bulanan skenario realistis sekitar 200 sampai 250 kWh untuk profil kasus; perhitungan biaya dengan tarif contoh rupiah per kWh yang perlu verifikasi tarif berlaku; pembedaan tegas bahwa energi yang ditagih berasal dari P bukan S sesuai Bab 3 subbab D; dan latihan menghitung energi bulanan dua profil berbeda. Kedalaman: dua latihan profil penuh dengan satu perhitungan biaya contoh. Notasi: energi kWh dua desimal; jam per hari per beban; tarif rupiah per kWh sebagai angka contoh; bulan 30 hari dinyatakan. Asumsi dan batas: profil pemakaian konstan antar hari sebagai penyederhanaan; tarif berblok dan waktu pakai tidak dimodelkan karena di luar cakupan. Kesalahan umum: menghitung energi dari S sehingga kWh tertagih tertaksir lebih besar daripada kenyataan. Keterkaitan: memakai Bab 3 subbab D dan data subbab A; peran faktor daya pada sisi arus bukan pada kWh menjadi subbab D.
+
+</details>
+
+<details>
+<summary>D. Menyelidiki Peran Faktor Daya dalam Pembebanan Arus Saluran</summary>
+
+**Brief:** Tujuan: pembaca dapat menunjukkan dengan angka bahwa faktor daya rendah membebani arus saluran meski tagihan kWh rumah tangga tidak berubah. Cakupan: perbandingan arus untuk P yang sama pada cos φ 0,7 dan 0,95 yaitu 9,7 ampere melawan 7,2 ampere pada 1500 watt 220 volt, perhitungan rugi saluran I²R dengan R saluran contoh 0,5 ohm untuk kedua kasus sehingga rugi turun dari sekitar 47 watt menjadi sekitar 26 watt, penjelasan bahwa pelanggan rumah tangga umumnya tidak ditagih Q tetapi kerugian tetap terjadi di jaringan utilitas, akibat kumulatif skala banyak pelanggan sebagai motivasi program koreksi, dan latihan membandingkan arus dan rugi untuk tiga faktor daya. Kedalaman: tiga latihan perbandingan dengan satu pembahasan skala sistem. Notasi: arus ampere; R saluran ohm sebagai angka contoh; rugi watt; perbandingan dinyatakan persen penurunan. Asumsi dan batas: R saluran 0,5 ohm adalah contoh pedagogis bukan data instalasi nyata; kebijakan penagihan reaktif berbeda per utilitas dan perlu verifikasi ketentuan setempat. Kesalahan umum: menyimpulkan rumah tangga rugi uang langsung dari faktor daya rendah padahal yang rugi adalah sisi jaringan dan kapasitas. Keterkaitan: memakai Bab 2 subbab C dan Bab 7; motivasi angka ini menjadi pembuka Buku 6 Bab 1 dan perhitungan koreksinya Buku 6 Bab 5.
+
+</details>
+
+<details>
+<summary>E. Menyusun Hasil Perhitungan Lengkap dengan Satuan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyajikan seluruh hasil studi kasus sebagai laporan perhitungan yang rapi dan beralur. Cakupan: struktur laporan lima bagian yaitu data beban, daya dan arus, energi dan biaya, perbandingan faktor daya, dan simpulan serta rekomendasi; penyajian hasil tiap subbab sebelumnya ke dalam struktur itu dengan satuan pada setiap angka; penulisan rekomendasi kualitatif misalnya mempertimbangkan koreksi bila arus mendekati batas pengaman; penandaan angka contoh dan asumsi secara terbuka di bagian data; dan latihan menyusun laporan dari hasil perhitungan profil berbeda. Kedalaman: satu penyusunan laporan penuh dari bahan subbab A sampai D dan satu latihan mandiri. Notasi: setiap angka membawa satuan; angka contoh ditandai frasa perlu verifikasi; rekomendasi dibedakan dari hasil hitung dengan kata pengantar yang jelas. Asumsi dan batas: laporan latihan ini tingkat rumah tangga; laporan industri memuat penagihan reaktif dan harmonisa yang menjadi Buku 6 dan Buku 11. Kesalahan umum: menyajikan angka tanpa asumsi sehingga pembaca mengira semuanya data terukur. Keterkaitan: merangkum Bab 15 subbab A sampai D; format laporan ini menjadi pola laporan perhitungan Buku 6 Bab 9 dan Buku 10.
+
+</details>
+
+<details>
+<summary>F. Memeriksa Kewajaran Seluruh Hasil dengan Penaksiran Cepat</summary>
+
+**Brief:** Tujuan: pembaca dapat menutup studi kasus dengan lapisan pemeriksaan kewajaran yang cepat dan mandiri. Cakupan: penaksiran cepat energi harian yaitu jumlah daya rata-rata sekitar 600 watt kali 24 jam sekitar 14 kWh yang konsisten dengan hasil rinci sekitar 8 sampai 9 kWh per hari untuk profil kasus, penaksiran arus yaitu P total dibagi V memberi orde 7 ampere yang cocok dengan hasil, penaksiran faktor daya gabungan harus di antara faktor daya cabang terendah dan tertinggi, pemeriksaan satuan dan orde tiap angka laporan, tindakan bila penaksiran menyimpang jauh yaitu kembali ke subbab penyebab, dan latihan menaksir kewajaran dua laporan hasil. Kedalaman: dua latihan penaksiran dengan satu penyimpangan tersisip untuk ditemukan. Notasi: penaksiran dinyatakan orde besar dengan pembulatan kasar yang sah; hasil rinci dibandingkan sebagai rasio bukan selisih. Asumsi dan batas: penaksiran tidak menggantikan perhitungan melainkan memeriksa plausibilitas; penyimpangan di bawah 30 persen umumnya wajar dari pembulatan profil. Kesalahan umum: menolak hasil rinci yang benar karena penaksirannya sendiri yang salah hitung. Keterkaitan: memakai pola kewajaran Buku 4 Bab 14 subbab A; menutup Buku 5 dan menjadi kebiasaan wajib setiap studi kasus buku-buku berikutnya.
+
+</details>
+
+</details>
+
+</details>
