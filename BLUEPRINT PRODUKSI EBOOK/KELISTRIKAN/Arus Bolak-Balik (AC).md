@@ -5222,3 +5222,730 @@
 **Simpulan buku:** Resonansi adalah kondisi reaktansi total nol yang pada rangkaian seri menampilkan impedansi minimum dengan arus maksimum dan tegangan elemen Q kali sumber, sedangkan pada rangkaian paralel menampilkan admitansi minimum dengan tegangan simpul maksimum dan arus cabang beredar Q kali arus sumber. Frekuensi resonansi ideal kedua struktur sama yaitu f₀ = 1/(2π√(LC)) dan dapat dimasuki dari arah frekuensi, induktansi, atau kapasitansi. Faktor kualitas Q menghubungkan energi, tegangan lebih, dan lebar pita melalui BW = f₀/Q sehingga menentukan selektivitas beserta seluruh pertukarannya dengan lebar sinyal. Rugi kumparan menggeser frekuensi resonansi paralel dan membatasi impedansi maksimumnya melalui konversi R_p ≈ R_s(1 + Q_k²), dan seluruh pendekatan Q tinggi memiliki batas keberlakuan yang wajib dinyatakan. Pada sisi terapan, rangkaian tertala bekerja sebagai penala dan beban selektif dalam pagar cakupan yang tegas, sedangkan pada sistem tenaga resonansi muncul sebagai bahaya ketika induktansi jaringan berpasangan dengan bank kapasitor dan harmonisa beban menemukannya, yang mitigasinya melalui penempatan h_r, reaktor detuned, pembagian langkah, dan survei harmonisa. Studi kasus perancangan menunjukkan alur lengkap dari spesifikasi sampai dokumentasi termasuk putusan gagal yang terverifikasi. Buku 8 akan membakukan seluruh perilaku bergantung frekuensi ini ke dalam bahasa fungsi alih dan diagram Bode.
 
 </details>
+<details>
+<summary><strong>Buku 8: Respons Frekuensi, Fungsi Alih, dan Filter Pasif</strong></summary>
+
+**Fokus:** Respons frekuensi rangkaian pasif melalui fungsi alih H(jω): magnitudo dan fasa, desibel, frekuensi cut-off, diagram Bode asimtotik dan terkoreksi, empat jenis filter pasif lolos bawah, lolos atas, lolos pita, dan tolak pita, orde dan roll-off kaskade, filter tangga, impedansi masukan-keluaran, efek pembebanan, serta aplikasi penyaringan riak dan kopling sinyal.
+
+**Posisi dalam seri:** Buku kedelapan dari dua belas; membakukan perilaku bergantung frekuensi yang telah ditemui di Buku 3 dan resonansi Buku 7 ke dalam bahasa fungsi alih dan diagram Bode, serta menjadi dasar analisis penyaringan harmonisa Buku 11.
+
+**Prasyarat:** Buku 3 seluruhnya khususnya impedansi Bab 3 dan Bab 4, pembagi tegangan fasorial Bab 10, admitansi Bab 6, dan gabungan impedansi Bab 7 sampai Bab 9; Buku 7 seluruhnya khususnya resonansi Bab 2 dan Bab 8, faktor kualitas Bab 5 dan Bab 9, serta lebar pita Bab 6; Buku 2 untuk aljabar kompleks; Buku 4 untuk reduksi jaringan dua terminal.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 7 jalur inti bahasa respons frekuensi dan Bode; Bab 8 sampai Bab 11 empat filter pasif dasar; Bab 12 dan Bab 13 orde, kaskade, dan tangga; Bab 14 pembebanan; Bab 15 studi kasus aplikasi.
+
+**Capaian pembelajaran:** Pembaca mampu menyusun H(jω) rangkaian pasif dari topologinya, menghitung magnitudo dan fasa pada frekuensi berapa pun, menyatakan gain dalam desibel, menggambar dan memverifikasi diagram Bode, merancang filter lolos bawah, lolos atas, lolos pita, dan tolak pita untuk spesifikasi cut-off atau lebar pita, memperkirakan efek pembebanan dan kaskade, serta menerapkan filter pasif untuk penyaringan riak dan kopling sinyal.
+
+**Batas cakupan:** HANYA filter pasif RLC; filter aktif, op-amp, dan filter orde tinggi aktif milik berkas Elektronika Analog; konsep desibel dan Bode di buku ini untuk rangkaian pasif; aplikasi penolakan pita pada sistem tenaga dengan harmonisa milik Buku 11 Bab 12; perancangan penapis riak catu daya dibatasi sebagai filter pasif penyaring riak, bukan perancangan penyearah, pemilihan dioda, atau regulasi tegangan yang seluruhnya milik berkas Elektronika Daya.
+
+<details>
+<summary><strong>Bab 1: Konsep Respons Frekuensi Rangkaian AC</strong></summary>
+
+**Fokus bab:** Membangun gagasan bahwa respons rangkaian berubah terhadap frekuensi dan cara mengamatinya.
+
+**Capaian bab:** Pembaca mampu menjelaskan sebab perubahan respons, mendefinisikan respons frekuensi, dan menggambarkan pengukurannya titik demi titik.
+
+**Batas bab:** Konsep dan pengamatan; bahasa formal fungsi alih milik Bab 2 dan pengukuran rinci milik Buku 12.
+
+<details>
+<summary>A. Mengapa Perilaku Rangkaian Berubah terhadap Frekuensi Sumber</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan akar fisis mengapa rangkaian yang sama berperilaku berbeda pada frekuensi berbeda. Cakupan: sebab dasar yaitu reaktansi L dan C bergantung frekuensi sehingga impedansi total rangkaian berubah; akibat pada pembagi tegangan bahwa pembagian keluaran bergeser mengikuti perubahan reaktansi; contoh kontras kapasitor yang tampak terbuka pada frekuensi rendah dan hampir hubung singkat pada frekuensi tinggi; contoh kontras induktor yang berkebalikan; pernyataan bahwa rangkaian murni resistif tidak berubah terhadap frekuensi sebagai pembanding; dan latihan memprediksi arah perubahan arus untuk empat rangkaian pada frekuensi naik. Kedalaman: empat latihan prediksi arah dengan alasan satu kalimat. Notasi: frekuensi dalam hertz; reaktansi ohm dinyatakan arah perubahannya terhadap frekuensi; istilah bergantung frekuensi didefinisikan pada kemunculan pertama. Asumsi dan batas: komponen dianggap ideal dan nilainya tetap terhadap frekuensi; penyimpangan komponen nyata menjadi Buku 3 Bab 14 subbab C. Kesalahan umum: mengira perubahan respons berasal dari sumber padahal sumber hanya diubah frekuensinya dan amplitudonya tetap. Keterkaitan: memakai Buku 3 Bab 3 dan Bab 4; kuantifikasi reaktansi subbab B dan definisi formalnya subbab D.
+
+</details>
+
+<details>
+<summary>B. Reaktansi L dan C sebagai Fungsi Frekuensi (menyambung Buku 3 Bab 3-4)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan dan membaca kedua reaktansi sebagai fungsi frekuensi. Cakupan: pernyataan ulang X_L = ωL yang naik linear terhadap frekuensi dari Buku 3 Bab 3; pernyataan ulang X_C = 1/(ωC) yang turun hiperbolik dari Buku 3 Bab 4; titik temu keduanya pada ω₀ = 1/√(LC) yang menyambung Buku 7 Bab 2; contoh menghitung kedua reaktansi untuk L = 10 mH dan C = 1 µF pada 50 Hz, 5 kHz, dan 500 kHz sebagai tiga titik rentang lebar; gambaran bahwa seluruh analisis buku ini berdiri di atas dua kurva ini; dan latihan menghitung dan membandingkan X_L terhadap X_C pada empat frekuensi. Kedalaman: empat latihan perbandingan dengan satu contoh tiga titik lengkap. Notasi: ω rad/s dan f hertz dinyatakan bergantian dengan faktor 2π eksplisit; X ohm; pangkat sepuluh untuk rentang frekuensi lebar. Asumsi dan batas: rumus untuk komponen ideal linier; induktor dengan inti feromagnetik dapat berubah L-nya terhadap arus yang menjadi catatan Buku 7 Bab 13 subbab B. Kesalahan umum: membandingkan X_L dan X_C pada satu frekuensi lalu menyimpulkan mana yang selalu dominan padahal perbandingannya bersilang di ω₀. Keterkaitan: menyambung Buku 3 Bab 3 dan Bab 4 serta Buku 7 Bab 2; pemakaiannya dalam fungsi alih menjadi Bab 2 subbab C.
+
+</details>
+
+<details>
+<summary>C. Contoh Nyata Perubahan Respons: Kopling Audio dan Riak Catu Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali dua contoh sehari-hari rangkaian yang berperannya justru karena respons frekuensinya. Cakupan: contoh pertama kopling audio yaitu kapasitor seri yang meneruskan sinyal suara tetapi memblokir komponen searah sehingga tingkat penguat tidak saling mengganggu biasnya; contoh kedua riak catu daya yaitu sisa gelombang frekuensi tinggi pada keluaran penyearah yang ditekan oleh kapasitor paralel ke bumi sehingga beban menerima tegangan hampir searah; penjelasan bahwa kedua contoh adalah filter lolos atas dan lolos bawah yang dianalisis penuh di Bab 9 dan Bab 8; pernyataan pagar bahwa perancangan penyearah dan regulasinya milik berkas Elektronika Daya dan buku ini hanya melihat sisi penyaringannya; dan latihan mengidentifikasi jenis penyaringan pada empat situasi. Kedalaman: empat latihan identifikasi dengan penjelasan dua contoh satu paragraf masing-masing. Notasi: istilah riak didefinisikan sebagai komponen bolak-balik sisa pada tegangan yang dimaksudkan searah; frekuensi riak dinyatakan kelipatan frekuensi jaringan tanpa rincian penyearah. Asumsi dan batas: gambaran kualitatif; angka perancangan kedua aplikasi menjadi Bab 15 subbab A dan B. Kesalahan umum: menganggap kapasitor kopling bocor arus searah besar padahal arus searah tunaknya nol setelah kapasitor termuati. Keterkaitan: menjadi motivator Bab 8 dan Bab 9; aplikasi lengkapnya Bab 15; pagar penyearah menuju berkas Elektronika Daya.
+
+</details>
+
+<details>
+<summary>D. Definisi Respons Frekuensi sebagai Fungsi Magnitudo dan Fasa</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan respons frekuensi secara lengkap sebagai dua fungsi terpisah. Cakupan: definisi respons frekuensi sebagai gambaran keluaran rangkaian terhadap masukan sinusoidal pada setiap frekuensi; pernyataan bahwa gambaran lengkap memerlukan dua fungsi yaitu magnitudo sebagai rasio amplitudo keluaran-masukan dan fasa sebagai selisih sudut keduanya; alasan keduanya wajib karena rasio fasor memang besaran kompleks bermagnitudo dan bersudut sesuai Buku 2; contoh menyatakan respons satu rangkaian pada tiga frekuensi sebagai pasangan magnitudo dan sudut; pengenalan istilah respons magnitudo dan respons fasa yang dipakai konsisten seluruh buku; dan latihan menuliskan pasangan respons dari empat data fasor. Kedalaman: empat latihan pasangan magnitudo-fasa dari fasor keluaran dan masukan. Notasi: magnitudo tanpa satuan sebagai rasio; fasa derajat atau radian dinyatakan konsisten; pasangan ditulis sebagai rasio dan sudut merujuk bentuk polar Buku 2. Asumsi dan batas: definisi untuk masukan sinusoidal tunak; respons terhadap gelombang tak sinusoidal memerlukan dekomposisi yang menjadi Buku 11 Bab 2. Kesalahan umum: melaporkan respons hanya magnitudo sehingga informasi pergeseran fasa hilang. Keterkaitan: memakai bentuk polar Buku 2; perumusan fungsionalnya menjadi H(jω) Bab 2 subbab A dan perhitungan keduanya Bab 3.
+
+</details>
+
+<details>
+<summary>E. Cara Mengukur Respons Frekuensi Titik demi Titik di Laboratorium</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan prosedur pengukuran respons frekuensi titik demi titik. Cakupan: susunan dasar yaitu pembangkit sinyal beramplitudo tetap yang dimasukkan ke rangkaian dengan keluaran dibaca osiloskop atau milivoltmeter; prosedur sapuan yaitu tetapkan amplitudo masukan, ubah frekuensi langkah demi langkah, catat rasio keluaran-masukan dan selisih fasa tiap titik; pemilihan langkah frekuensi yang rapat di sekitar dugaan cut-off dan renggang di luarnya; catatan praktis bahwa amplitudo masukan wajib dipantau karena keluaran pembangkit sendiri dapat berubah terhadap frekuensi; rujukan alat, kalibrasi, dan prosedur rinci ke Buku 12; dan latihan menyusun rencana sapuan sepuluh titik untuk dugaan cut-off 1 kHz. Kedalaman: satu latihan rencana sapuan dengan alasan kerapatan titik. Notasi: frekuensi titik dalam hertz; rasio keluaran-masukan tanpa satuan; selisih fasa derajat; langkah sapuan dinyatakan rasio antar titik. Asumsi dan batas: pengukuran sinusoidal tunak pada amplitudo kecil agar komponen tetap linier; aspek keselamatan praktikum mengikuti berkas Keselamatan Kerja Kelistrikan. Kesalahan umum: tidak memantau amplitudo masukan selama sapuan sehingga rasio yang dihitung tercemar perubahan sumber. Keterkaitan: memakai definisi subbab D; pembanding hasil ukur dengan hitungan menjadi Bab 7 subbab E; prosedur alat rinci menjadi Buku 12 Bab 5.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Fungsi Alih H(jω) dan Makna Fisisnya</strong></summary>
+
+**Fokus bab:** Merumuskan fungsi alih sebagai rasio fasor dan menyusunnya dari topologi rangkaian pasif.
+
+**Capaian bab:** Pembaca mampu mendefinisikan H(jω), memilih besaran keluaran, menyusunnya dari pembagi tegangan, dan mengenal bentuk umum rasio polinom.
+
+**Batas bab:** Fungsi alih rangkaian pasif linier; sistem berumpan balik dan aktif milik berkas Elektronika Analog; transien bukan topik fungsi alih tunak ini.
+
+<details>
+<summary>A. Definisi Fungsi Alih sebagai Rasio Fasor Keluaran terhadap Masukan</summary>
+
+**Brief:** Tujuan: pembaca dapat mendefinisikan fungsi alih dan memahami cakupan maknanya. Cakupan: definisi H(jω) = V_keluaran/V_masukan sebagai rasio fasor pada frekuensi yang sama; penjelasan bahwa H bukan rasio amplitudo saja melainkan fasor lengkap sehingga memuat magnitudo dan fasa sekaligus; penegasan bahwa definisi berlaku dalam kondisi tunak sinusoidal dan rangkaian linier; contoh menghitung H pada satu frekuensi dari data fasor keluaran 3 ∠ −45° volt dan masukan 10 ∠ 0° volt yaitu 0,3 ∠ −45°; perkenalan notasi jω sebagai penanda ketergantungan frekuensi; dan latihan menghitung H dari empat pasangan fasor. Kedalaman: empat latihan rasio fasor dengan hasil polar. Notasi: H(jω) tanpa satuan untuk rasio tegangan; j unit imajiner sesuai Buku 2; bentuk polar hasil dipertahankan agar fasa terlihat. Asumsi dan batas: linier dan tunak; pada rangkaian dengan sumber terkendali atau umpan balik definisi tetap sama tetapi penyusunannya mengikuti analisis Buku 4. Kesalahan umum: membagi hanya amplitudo lalu melaporkan H tanpa sudut. Keterkaitan: memakai aljabar fasor Buku 2; respons magnitudo dan fasa yang diwadahi definisi subbab Bab 1 D diuraikan Bab 3.
+
+</details>
+
+<details>
+<summary>B. Memilih Besaran Keluaran: Tegangan, Arus, atau Impedansi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyadari bahwa H bergantung pilihan besaran dan titik keluaran sehingga wajib dinyatakan. Cakupan: pernyataan bahwa satu rangkaian memiliki banyak fungsi alih tergantung simpul keluaran yang dipilih; tiga jenis besaran keluaran yaitu tegangan simpul, arus cabang, dan untuk kasus tertentu impedansi yang dilihat terminal; contoh rangkaian RC seri yang memberi tiga H berbeda yaitu tegangan kapasitor, tegangan resistor, dan arus rangkaian terhadap tegangan sumber; penegasan kebiasaan menuliskan definisi keluaran setiap kali H disebut agar taksa hilang; dan latihan menuliskan tiga H berbeda untuk satu rangkaian RL seri. Kedalaman: satu latihan tiga fungsi alih untuk satu rangkaian. Notasi: H diberi indeks atau keterangan keluarannya seperti H_VC untuk tegangan kapasitor yang didefinisikan pada kemunculan pertama; fasor arus dan tegangan dibedakan tegas. Asumsi dan batas: seluruh pilihan sah selama dinyatakan; perbandingan antar pilihan hanya bermakna pada masukan yang sama. Kesalahan umum: membandingkan angka dua H dari keluaran berbeda lalu menyimpulkan rangkaian salah hitung. Keterkaitan: memakai Bab 1 subbab D; penyusunan H per pilihan menjadi subbab C dan contoh Bab 2 subbab E.
+
+</details>
+
+<details>
+<summary>C. Menyusun H(jω) dari Pembagi Tegangan Fasorial (menyambung Buku 3 Bab 10)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun H(jω) langsung dari aturan pembagi tegangan fasorial. Cakupan: pola umum bahwa untuk keluaran pada impedansi Z₂ dari seri Z₁ dan Z₂ berlaku H = Z₂/(Z₁ + Z₂) sebagai lanjutan langsung Buku 3 Bab 10; penerapan pada RC dengan keluaran kapasitor yaitu H = (1/(jωC))/(R + 1/(jωC)); penyederhanaan aljabar menjadi H = 1/(1 + jωRC) sebagai bentuk yang dipakai seluruh buku; penerapan pada RL dengan keluaran resistor yaitu H = R/(R + jωL); penegasan bahwa seluruh filter orde satu Bab 8 dan Bab 9 lahir dari dua pola ini; dan latihan menyusun H untuk tiga kombinasi keluaran berbeda. Kedalaman: tiga latihan penyusunan dengan penyederhanaan aljabar penuh. Notasi: Z ohm kompleks; hasil H dinyatakan sebagai fungsi jω yang diringkas; konstanta RC dan L/R diberi nama waktu tunda dan ditunda pemakaiannya ke Bab 5. Asumsi dan batas: pola pembagi untuk dua impedansi terseri; rangkaian lebih rumit direduksi dahulu dengan alat Buku 3 Bab 9 atau Buku 4. Kesalahan umum: menulis H = Z₂/Z₁ karena tertukar dengan perbandingan tegangan-arus. Keterkaitan: menyambung Buku 3 Bab 10; bentuk hasilnya diolah Bab 3 dan contoh lengkap subbab E.
+
+</details>
+
+<details>
+<summary>D. Bentuk Umum Fungsi Alih sebagai Rasio Polinom dalam jω</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali struktur umum H sebagai rasio polinom dan menyebut unsur-unsurnya. Cakupan: pernyataan bentuk umum H(jω) = N(jω)/D(jω) dengan N dan D polinom dalam jω; pengenalan nama unsur yaitu nol sebagai akar pembilang dan kutub sebagai akar penyebut yang keduanya boleh disebut sebagai konsep pengenal tanpa teknik pencarian akar karena analisis kutub-nol penuh berada di luar cakupan pasif dasar; hubungan jumlah elemen penyimpan energi independen dengan orde polinom penyebut sebagai pratinjau Bab 12 subbab A; contoh menyatakan H = 1/(1 + jωRC) sebagai orde satu tanpa nol dan H rangkaian RLC seri Bab 10 sebagai orde dua; dan latihan menyatakan orde dan keberadaan nol untuk tiga fungsi alih. Kedalaman: tiga latihan klasifikasi orde dan nol. Notasi: N dan D polinom; orde dinyatakan bilangan bulat = pangkat tertinggi jω penyebut; nol dan kutub didefinisikan satu kalimat pada kemunculan pertama. Asumsi dan batas: pengenalan konsep saja; perancangan memakai kutub-nol secara grafis dan filter aktif orde tinggi milik berkas Elektronika Analog sesuai batas buku. Kesalahan umum: menyebut orde dari jumlah komponen padahal yang menentukan elemen penyimpan energi independen. Keterkaitan: memakai subbab C; orde dan roll-off menjadi Bab 12; contoh orde dua menjadi Bab 10 subbab C.
+
+</details>
+
+<details>
+<summary>E. Contoh Menyusun H(jω) Rangkaian RC dan RL Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan penyusunan H(jω) lengkap dua rangkaian dasar sebagai pola kerja. Cakupan: kasus RC seri R = 1 kiloohm dan C = 100 nF dengan keluaran kapasitor yang disusun menjadi H = 1/(1 + jωRC) dengan RC = 10⁻⁴ s; evaluasi H pada 50 Hz yaitu hampir 1 ∠ 0°; pada 1592 Hz yaitu 0,707 ∠ −45° yang dikenali sebagai titik cut-off Bab 5; dan pada 100 kHz yaitu sekitar 0,016 ∠ −89°; kasus RL seri R = 100 ohm dan L = 10 mH dengan keluaran resistor H = R/(R + jωL) dengan L/R = 10⁻⁴ s dan cut-off pada frekuensi yang sama 1592 Hz; pengamatan bahwa kedua rangkaian berbagi konstanta waktu sama namun berperilaku berlawanan terhadap frekuensi; dan latihan menyusun dan mengevaluasi H untuk dua rangkaian lain. Kedalaman: dua latihan penyusunan dengan evaluasi tiga frekuensi. Notasi: RC dan L/R sekon; frekuensi evaluasi hertz; H hasil polar tiga angka berarti; titik 0,707 ditandai sebagai pratinjau Bab 5. Asumsi dan batas: komponen ideal; evaluasi hanya tiga titik sebagai contoh dan bukan kurva penuh yang menjadi Bab 6 dan Bab 7. Kesalahan umum: mengevaluasi H dengan memasukkan f tanpa mengalikan 2π ke ω. Keterkaitan: memakai subbab C dan D; angka 1592 Hz dan 0,707 menjadi bahan Bab 5 subbab C dan kurva Bode Bab 6 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Magnitudo dan Fasa Fungsi Alih</strong></summary>
+
+**Fokus bab:** Menghitung dan menafsirkan dua wajah fungsi alih yaitu magnitudo dan fasa.
+
+**Capaian bab:** Pembaca mampu menghitung |H| dan sudut H dari bentuk kartesius serta menafsirkan keduanya sebagai penguatan dan pergeseran waktu.
+
+**Batas bab:** Perhitungan tunak sinusoidal; interpretasi fasa pada gelombang kompleks menjadi Buku 11.
+
+<details>
+<summary>A. Menghitung |H(jω)| dari Bentuk Kartesius Fungsi Alih</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung magnitudo fungsi alih dengan dua jalur yang konsisten. Cakupan: jalur pertama untuk H = N/D memakai |H| = |N|/|D| dengan |D| = √(bagian real kuadrat ditambah bagian imajiner kuadrat) sesuai Buku 2; penerapan pada H = 1/(1 + jωRC) yang memberi |H| = 1/√(1 + (ωRC)²); jalur kedua evaluasi numerik langsung pada frekuensi tertentu; contoh menghitung |H| rangkaian RC Bab 2 subbab E pada 1592 Hz yaitu 1/√2 sekitar 0,707; pemeriksaan kewajaran bahwa |H| filter pasif tanpa sumber terkendali tidak pernah melampaui 1 untuk rasio tegangan pembagi; dan latihan menghitung |H| empat frekuensi untuk rangkaian yang sama. Kedalaman: empat latihan dengan satu pemeriksaan kewajaran. Notasi: |H| tanpa satuan; ωRC tanpa satuan sebagai frekuensi ternormalisasi yang disebut sekali; akar kuadrat ditulis √ polos. Asumsi dan batas: kewajaran |H| ≤ 1 khusus pembagi pasif; rangkaian resonan seri dapat memberi tegangan elemen Q kali sumber sesuai Buku 7 Bab 4 yang bukan pelanggaran karena itu tegangan elemen bukan rasio pembagi ke keluaran yang sama. Kesalahan umum: mengabaikan kuadrat pada suku ωRC sehingga magnitudo salah pada frekuensi jauh dari cut-off. Keterkaitan: memakai modulus Buku 2 dan H dari Bab 2 subbab C; sudut pasangannya subbab B dan tafsirannya subbab C.
+
+</details>
+
+<details>
+<summary>B. Menghitung Sudut H(jω) melalui Arcus Tangens Komponennya</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung fasa fungsi alih dan menjaga kuadrannya benar. Cakupan: aturan bahwa sudut rasio adalah sudut pembilang dikurangi sudut penyebut; penerapan pada H = 1/(1 + jωRC) yang memberi sudut H = −arctan(ωRC); contoh menghitung sudut pada tiga frekuensi yaitu hampir 0°, −45° di cut-off, dan mendekati −90° jauh di atasnya; penegasan pemakaian arcus tangens dengan perhatian kuadran sesuai Buku 2 subbab konversi polar; latihan menghitung sudut H untuk empat frekuensi termasuk satu kasus H RL keluaran resistor yang sudutnya juga negatif; dan catatan bahwa fasa H negatif berarti keluaran tertinggal masukan. Kedalaman: empat latihan sudut dengan satu catatan arah tafsir. Notasi: sudut derajat; arctan dinyatakan sebagai arcus tangens pada kemunculan pertama; tanda negatif fasa didefinisikan sebagai keluaran tertinggal. Asumsi dan batas: perhitungan pada sinusoidal tunak; pergeseran fasa dekat cut-off filter mengubah bentuk gelombang majemuk yang menjadi perhatian Buku 11 Bab 3. Kesalahan umum: menghitung arctan dari komponen tanpa tanda sehingga sudut melompat kuadran. Keterkaitan: memakai Buku 2 konversi kartesius-polar; magnitudo pasangannya subbab A; fasa sebagai waktu tunda subbab D.
+
+</details>
+
+<details>
+<summary>C. Interpretasi Magnitudo sebagai Penguatan atau Pelemahan</summary>
+
+**Brief:** Tujuan: pembaca dapat menafsirkan angka |H| ke dalam bahasa penguatan dan pelemahan yang benar untuk rangkaian pasif. Cakupan: tafsiran |H| &gt; 1 sebagai penguatan amplitudo dan |H| &lt; 1 sebagai pelemahan atau atenuasi yang didefinisikan pada kemunculan pertama; pernyataan bahwa filter pasif pembagi hanya dapat melemahkan yaitu |H| ≤ 1 sehingga istilah penguatan pada pasif berarti penguatan relatif terhadap frekuensi lain; contoh menafsirkan |H| = 0,707 di cut-off sebagai pelemahan 3 dB yang bahasanya Bab 4; kontras dengan rangkaian resonan seri yang tegangan elemennya dapat Q kali sumber sesuai Buku 7 Bab 4 sebagai penguatan internal bukan pelanggaran kekekalan energi karena dayanya tetap dari sumber; dan latihan menafsirkan lima nilai |H|. Kedalaman: lima latihan tafsiran dengan satu pembahasan kontras resonansi. Notasi: atenuasi dinyatakan rasio dan pratinjau dB; |H| tiga desimal; penguatan relatif dinyatakan terhadap nilai maksimum kurva. Asumsi dan batas: tafsiran untuk amplitudo sinusoidal tunggal; efek pada bentuk gelombang majemuk menjadi Buku 11. Kesalahan umum: menyebut filter pasif memperkuat sinyal karena melihat tegangan elemen resonan besar. Keterkaitan: memakai subbab A; bahasa dB-nya Bab 4; kontras resonansi dari Buku 7 Bab 4 subbab B.
+
+</details>
+
+<details>
+<summary>D. Interpretasi Fasa sebagai Pergeseran Waktu Keluaran</summary>
+
+**Brief:** Tujuan: pembaca dapat menerjemahkan sudut H menjadi pergeseran waktu yang terukur. Cakupan: hubungan bahwa fasa φ derajat pada frekuensi f setara tunda waktu t = φ/(360 f) sekon; contoh menghitung tunda untuk φ = −45° pada 1592 Hz yaitu sekitar 78,5 µs; catatan bahwa tunda setara ini bergantung frekuensi sehingga filter pasif orde satu bukan penunda murni; pengenalan konsep bahwa ketidakseragaman tunda terhadap frekuensi mendistorsi gelombang majemuk yang analisisnya milik Buku 11 Bab 3; contoh membaca tunda pada dua frekuensi berbeda dari kurva fasa yang sama; dan latihan menghitung tunda setara empat pasangan fasa-frekuensi. Kedalaman: empat latihan konversi fasa ke waktu. Notasi: φ derajat; t mikrodetik atau milidetik sesuai orde; rumus t = φ/(360 f) dinyatakan eksplisit pada kemunculan pertama. Asumsi dan batas: tunda setara bermakna untuk satu komponen sinusoidal; untuk sinyal lebar pita wajib diperiksa variasi tunda terhadap frekuensi. Kesalahan umum: memakai tunda di satu frekuensi untuk seluruh spektrum sinyal. Keterkaitan: memakai subbab B; variasi fasa terhadap frekuensi menjadi kurva Bab 7; distorsi fasa gelombang majemuk Buku 11 Bab 3.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Magnitudo dan Fasa pada Tiga Frekuensi Berbeda</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan evaluasi lengkap H pada tiga wilayah frekuensi satu filter. Cakupan: kasus filter RC lolos bawah Bab 2 subbab E dengan cut-off 1592 Hz; evaluasi pada 159 Hz yaitu |H| sekitar 0,995 dan sudut sekitar −5,7° sebagai wilayah lolos; pada 1592 Hz yaitu 0,707 dan −45° sebagai titik cut-off; pada 15,92 kHz yaitu sekitar 0,0995 dan −84,3° sebagai wilayah redam; penyajian ketiga titik sebagai pasangan magnitudo-fasa dalam senarai; pengamatan pola bahwa magnitudo turun sepuluh kali tiap sepuluh kali frekuensi jauh di atas cut-off sebagai pratinjau roll-off Bab 12; dan latihan mengevaluasi tiga titik untuk filter RL pembanding. Kedalaman: satu latihan tiga titik pembanding dengan pengenalan pola penurunan. Notasi: rasio frekuensi terhadap cut-off dinyatakan 0,1×, 1×, dan 10×; |H| tiga angka berarti; sudut satu desimal; pola 10 kali disebut kualitatif sebelum Bab 12. Asumsi dan batas: tiga titik bukan kurva; penggambaran kurva penuh menjadi Bab 6 dan Bab 7. Kesalahan umum: menyimpulkan pola penurunan dari titik dekat cut-off padahal pola sepuluh kali baru berlaku jauh di atasnya. Keterkaitan: memakai subbab A sampai D; polanya dibakukan sebagai −20 dB per dekade Bab 12 subbab B; kurva lengkap Bab 6 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Desibel dan Gain Logaritmik</strong></summary>
+
+**Fokus bab:** Bahasa desibel untuk gain: definisi, rumus tegangan, patokan −3 dB, dan kemudahan kaskade.
+
+**Capaian bab:** Pembaca mampu mengonversi gain linier ke dB dan sebaliknya, memakai patokan −3 dB, dan menjumlahkan gain kaskade dalam dB.
+
+**Batas bab:** dB untuk rangkaian pasif buku ini; level daya absolut dBm dan sejenisnya hanya disebut sebagai perluasan.
+
+<details>
+<summary>A. Definisi Decibel sebagai Skala Logaritmik Rasio Daya</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan asal-usul desibel dari rasio daya dan alasan pemakaiannya. Cakupan: definisi desibel sebagai sepersepuluh bel yaitu sepuluh kali logaritma basis sepuluh rasio dua daya; alasan historis dan praktis yaitu telinga menangkap rasio bukan selisih dan rentang gain sistem nyata mencakup banyak orde besaran; contoh tiga rasio daya yaitu 2, 10, dan 100 yang menjadi sekitar 3 dB, 10 dB, dan 20 dB; pengenalan bahwa dB selalu rasio sehingga tak bersatuan dan memerlukan rujukan yang jelas; perluasan level absolut seperti dBm yang dirujuk satu kalimat sebagai di luar cakupan buku; dan latihan mengonversi empat rasio daya ke dB. Kedalaman: empat latihan konversi daya dengan logaritma ditulis langkahnya. Notasi: dB didefinisikan eksplisit; log basis 10; rasio daya tanpa satuan; angka 3 dB untuk rasio 2 dinyatakan sebagai hampiran 3,01. Asumsi dan batas: definisi daya pada impedansi sama; kasus impedansi berbeda memakai rumus tegangan subbab B dengan syarat yang dinyatakan di sana. Kesalahan umum: menulis dB sebagai satuan absolut sehingga 20 dB dilaporkan tanpa menyebut rasio terhadap apa. Keterkaitan: memakai logaritma Buku 2; rumus tegangannya subbab B; patokan cut-off subbab C.
+
+</details>
+
+<details>
+<summary>B. Rumus Gain Tegangan dalam dB: 20 log |H|</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai rumus gain tegangan dB dan menjelaskan faktor 20-nya. Cakupan: penurunan singkat bahwa pada impedansi sama daya sebanding tegangan kuadrat sehingga 10 log(V₂²/V₁²) menjadi 20 log(V₂/V₁); pernyataan rumus gain = 20 log |H(jω)| dB; contoh menghitung gain untuk |H| = 1 yaitu 0 dB, 0,707 yaitu sekitar −3 dB, 0,1 yaitu −20 dB, dan 0,01 yaitu −40 dB; penegasan tanda bahwa gain negatif dB berarti pelemahan; catatan syarat impedansi sama agar faktor 20 sah dan bahwa dalam praktik filter rasio tegangan tetap dilaporkan 20 log sebagai konvensi; dan latihan mengonversi lima |H| ke dB. Kedalaman: lima latihan konversi dengan penurunan faktor 20 dua baris. Notasi: |H| tanpa satuan; gain dB dengan tanda; pasangan baku 0,707 ↔ −3 dB dan 0,1 ↔ −20 dB dihafalkan sebagai patokan. Asumsi dan batas: konvensi 20 log untuk rasio tegangan dipakai konsisten seluruh buku; untuk rasio arus berlaku sama pada impedansi sama. Kesalahan umum: memakai 10 log untuk rasio tegangan sehingga seluruh angka dB-nya separuh. Keterkaitan: memakai subbab A dan magnitudo Bab 3 subbab A; patokan −3 dB subbab C; kaskade dB subbab D.
+
+</details>
+
+<details>
+<summary>C. Titik −3 dB sebagai Patokan Frekuensi Cut-off</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatukan tiga bahasa titik cut-off yaitu 0,707, setengah daya, dan −3 dB. Cakupan: pernyataan bahwa |H| = 0,707 dari maksimum, daya separuh, dan gain −3 dB adalah tiga sebutan satu titik yang sama; hubungan dengan titik setengah daya resonansi Buku 7 Bab 6 subbab A dan B; definisi frekuensi cut-off f_c sebagai frekuensi tempat gain turun 3 dB dari nilai pita lolosnya; contoh menyatakan cut-off 1592 Hz filter Bab 3 subbab E dalam ketiga bahasa; catatan bahwa untuk filter dengan gain pita lolos bukan 1 patokannya relatif terhadap gain pita lolos tersebut; dan latihan menyatakan empat titik cut-off dalam ketiga bahasa. Kedalaman: empat latihan penyatuan tiga bahasa. Notasi: 0,707 = 1/√2 dinyatakan eksak √; −3 dB hampiran dari −3,01; f_c hertz. Asumsi dan batas: patokan 3 dB konvensi baku; definisi lain seperti 1 dB atau 60 dB dipakai pada spesifikasi tertentu dan wajib dinyatakan bila muncul. Kesalahan umum: mencari titik gain absolut −3 dB pada filter yang pita lolosnya sudah −6 dB. Keterkaitan: menyambung Buku 7 Bab 6 subbab B; perhitungan f_c menjadi Bab 5; penampilan titik pada kurva Bab 6 subbab C.
+
+</details>
+
+<details>
+<summary>D. Kemudahan Membaca Kaskade Filter sebagai Penjumlahan dB</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung gain total kaskade melalui penjumlahan dB dan mengenal syaratnya. Cakupan: sifat logaritma bahwa gain total kaskade adalah jumlah gain dB tiap tingkat selama tingkat-tingkatnya tidak saling membebani; contoh kaskade dua tingkat −20 dB dan −6 dB yang totalnya −26 dB terhadap perkalian linier 0,1 × 0,5 = 0,05 yang ekuivalen; peringatan bahwa syarat tidak saling membebani jarang terpenuhi pada filter pasif sehingga hasil jumlah hanyalah taksiran pertama yang koreksinya menjadi Bab 12 subbab C dan Bab 14; contoh kuantitatif kecil pergeseran hasil akibat pembebanan yang dihitung ulang dengan impedansi; dan latihan menjumlahkan gain tiga tingkat lalu menilai keabsahannya. Kedalaman: dua latihan penjumlahan dengan satu penilaian syarat pembebanan. Notasi: gain tingkat dB dengan indeks; gain total dB; rasio linier pembanding tiga desimal. Asumsi dan batas: penjumlahan eksak hanya untuk tingkat terisolasi atau aktif; kaskade pasif wajib diverifikasi dengan H gabungan yang prosedurnya Bab 12 subbab C. Kesalahan umum: menjumlahkan dB dua filter pasif tersambung langsung lalu melaporkan hasil sebagai spesifikasi. Keterkaitan: memakai subbab B; efek pembebanan kaskade Bab 12 subbab C dan Bab 14 subbab C; contoh kaskade nyata Bab 13 subbab B.
+
+</details>
+
+<details>
+<summary>E. Latihan Konversi Gain Linier dan dB dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat melatih konversi dua arah linier-dB sampai lancar sebagai alat kerja harian. Cakupan: senarai enam latihan konversi linier ke dB yaitu |H| = 2, 1, 0,707, 0,5, 0,1, dan 0,032 dengan hasil 6 dB, 0 dB, −3 dB, −6 dB, −20 dB, dan sekitar −30 dB; senarai empat latihan dB ke linier yaitu −3 dB, −20 dB, −40 dB, dan −60 dB dengan hasil 0,707, 0,1, 0,01, dan 0,001; pengenalan pola bahwa tiap −20 dB adalah faktor sepuluh; catatan bahwa |H| = 2 di latihan pertama menandakan rangkaian dengan sumber terkendali karena pasif pembagi tak mungkin melampaui 1; dan drill tambahan lima konversi cepat tanpa kunci penuh. Kedalaman: sepuluh latihan terpecahkan dan lima drill mandiri. Notasi: dB satu desimal; linier tiga angka berarti; pola faktor sepuluh dinyatakan eksplisit. Asumsi dan batas: latihan memakai log basis 10; nilai seperti 0,032 dipilih agar hasilnya bulat −30 dB sebagai anchor hafalan. Kesalahan umum: menghafal pasangan tanpa bisa menurunkan sehingga nilai tak lazim seperti −7 dB gagal dikonversi. Keterkaitan: merangkum subbab A sampai D; kelancaran konversi ini dipakai Bab 6, Bab 7, Bab 12, dan Bab 13 serta pengukuran respons Buku 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Frekuensi Cut-off dan Titik Setengah Daya</strong></summary>
+
+**Fokus bab:** Menghitung frekuensi cut-off filter orde satu RC dan RL serta makna setengah dayanya.
+
+**Capaian bab:** Pembaca mampu menghitung f_c dari komponen, merancang komponen dari f_c target, dan memperhitungkan pengaruh beban.
+
+**Batas bab:** Cut-off orde satu; cut-off filter orde dua dan bertingkat dibahas pada bab filternya masing-masing.
+
+<details>
+<summary>A. Definisi Frekuensi Cut-off pada Magnitudo 0,707 dari Nilai Maksimum</summary>
+
+**Brief:** Tujuan: pembaca dapat menetapkan definisi cut-off secara operasional dari kurva magnitudo. Cakupan: definisi f_c sebagai frekuensi tempat |H| turun menjadi 0,707 kali nilai maksimum pita lolosnya; penegasan bahwa maksimum pita lolos filter pasif orde satu adalah 1 sehingga f_c adalah tempat |H| = 0,707 mutlak; prosedur operasional menemukannya pada data ukur yaitu interpolasi antara dua titik sapuan yang mengapit 0,707; contoh menemukan f_c dari empat titik data ukur hipotetis dengan interpolasi linier sederhana; pernyataan bahwa definisi ini identik dengan titik setengah daya subbab B dan −3 dB Bab 4 subbab C; dan latihan menentukan f_c dari dua data set sapuan. Kedalaman: dua latihan interpolasi data sapuan. Notasi: f_c hertz; |H| tiga desimal; interpolasi dinyatakan linier sebagai hampiran yang memadai untuk langkah sapuan rapat. Asumsi dan batas: definisi untuk kurva monoton turun atau naik satu arah; kurva lolos pita memiliki dua cut-off yang menjadi Bab 10 subbab B. Kesalahan umum: mengambil titik data terdekat 0,707 tanpa interpolasi sehingga f_c melompat sebesar langkah sapuan. Keterkaitan: memakai Bab 3 subbab A dan Bab 4 subbab C; maknanya subbab B; rumus perhitungannya subbab C dan D.
+
+</details>
+
+<details>
+<summary>B. Makna Setengah Daya pada Titik Cut-off</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa titik 0,707 disebut titik setengah daya dan konsekuensinya. Cakupan: penurunan bahwa daya pada beban sebanding tegangan kuadrat sehingga 0,707² = 0,5 yaitu separuh daya pita lolos; penyatuan dengan bahasa resonansi Buku 7 Bab 6 subbab A bahwa titik setengah daya adalah patokan universal lebar pita; konsekuensi praktis bahwa di f_c separuh daya terserap dan separuh terpantul atau tertahan sehingga titik itu batas wajar pita berguna; contoh menghitung daya pada beban 1 kiloohm untuk |H| = 1 dan 0,707 dengan masukan 10 volt yaitu 100 mW dan 50 mW; pernyataan bahwa untuk filter lolos pita daya total dalam pita dihitung dengan integrasi spektral yang menjadi Buku 11; dan latihan menghitung daya beban tiga titik kurva. Kedalaman: tiga latihan daya dengan satu penurunan kuadrat. Notasi: daya watt atau miliwatt; tegangan volt efektif; hubungan 0,707² = 0,5 ditulis eksplisit. Asumsi dan batas: beban resistif tetap; daya pada reaktansi tidak terdesipasi sehingga pernyataan setengah daya merujuk daya ke beban resistif. Kesalahan umum: menerapkan makna setengah daya pada keluaran reaktansi murni yang dayanya nol di semua frekuensi. Keterkaitan: memakai subbab A dan Buku 7 Bab 6; lebar pita filter lolos pita Bab 10 subbab B; desibel dayanya Bab 4 subbab A.
+
+</details>
+
+<details>
+<summary>C. Menghitung Frekuensi Cut-off Filter RC: f_c = 1/(2πRC)</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung dan merancang frekuensi cut-off filter RC dua arah. Cakupan: penurunan f_c dari syarat |H| = 1/√2 pada H = 1/(1 + jωRC) yang terpenuhi saat ωRC = 1 sehingga f_c = 1/(2πRC); pengenalan konstanta waktu τ = RC sekon dan hubungan f_c = 1/(2πτ); contoh dua arah yaitu menghitung f_c untuk R = 1 kiloohm dan C = 100 nF yang menghasilkan 1592 Hz dan merancang C untuk f_c = 100 Hz dengan R tetap yaitu sekitar 1,59 µF; penegasan disiplin konversi satuan µF dan nF ke farad; dan latihan dua arah untuk empat pasangan spesifikasi. Kedalaman: empat latihan dua arah dengan konversi satuan eksplisit. Notasi: τ = RC sekon didefinisikan pada kemunculan pertama; R ohm; C farad hasil konversi; f_c hertz. Asumsi dan batas: rumus untuk RC ideal tanpa beban; dengan beban resistif paralel pada C nilai R efektif berubah sesuai subbab E. Kesalahan umum: memakai f_c = 1/(RC) tanpa 2π sehingga hasil 6,28 kali terlalu tinggi. Keterkaitan: memakai H dari Bab 2 subbab C; pengaruh beban subbab E; perancangan filter lengkap Bab 8 subbab D.
+
+</details>
+
+<details>
+<summary>D. Menghitung Frekuensi Cut-off Filter RL dan Ketergantungannya pada Beban</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung cut-off filter RL dan menilai pengaruh resistansi beban terhadapnya. Cakupan: penurunan f_c = R/(2πL) dari H = R/(R + jωL) dengan syarat ωL = R; pengenalan konstanta waktu τ = L/R sebagai padanan RC; contoh menghitung f_c untuk R = 100 ohm dan L = 10 mH yaitu sekitar 1592 Hz yang kebetulan sama dengan kasus RC sebagai pembanding; analisis pengaruh beban bahwa pada filter RL keluaran resistor beban yang paralel dengan R memperkecil R efektif sehingga f_c turun; contoh kuantitatif beban 100 ohm paralel membuat R efektif 50 ohm dan f_c turun menjadi sekitar 796 Hz; dan latihan menghitung f_c RL tanpa dan dengan beban untuk tiga kasus. Kedalaman: tiga latihan berpasangan tanpa-dengan beban. Notasi: τ = L/R sekon; R efektif hasil paralel dinyatakan rumus Buku 3 Bab 8; f_c hertz dua angka berarti. Asumsi dan batas: beban dimodelkan resistif murni; beban reaktif menambah kompleksitas yang mengikuti pola Buku 7 Bab 10. Kesalahan umum: menghitung f_c RL dengan R rancangan lalu heran hasil ukur bergeser karena beban terpasang. Keterkaitan: memakai subbab C pola dan pembagi Bab 2 subbab C; impedansi keluaran dan pembebanan sistematis Bab 14; perancangan RL Bab 8 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Frekuensi Cut-off dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perancangan cut-off lengkap satu kebutuhan nyata dengan komponen baku. Cakupan: kasus kebutuhan menyaring riak 100 Hz pada keluaran catu daya pedagogis dengan beban 1 kiloohm sambil meneruskan komponen searah; pemilihan filter lolos bawah RC dengan f_c target 16 Hz agar riak 100 Hz teredam sekitar 16 dB sesuai pola Bab 3 subbab E; perhitungan C = 1/(2π f_c R) sekitar 9,9 µF lalu pembulatan ke nilai baku 10 µF; perhitungan ulang f_c nyata dengan C baku yaitu sekitar 15,9 Hz; verifikasi atenuasi pada 100 Hz yaitu |H| = 1/√(1 + (100/15,9)²) sekitar 0,157 atau −16 dB; catatan bahwa perancangan penyearah sumber riaknya milik berkas Elektronika Daya dan bab ini hanya menetapkan penyaringnya; dan latihan merancang dua filter cut-off lain dengan komponen baku. Kedalaman: dua latihan perancangan dengan pembulatan nilai baku. Notasi: f_c dan frekuensi riak hertz; C mikrofarad baku; atenuasi dB dan rasio; R kiloohm. Asumsi dan batas: beban 1 kiloohm dianggap tetap dan mendominasi; bila beban berubah f_c efektif bergeser sesuai subbab E bab ini dan Bab 14. Kesalahan umum: menetapkan f_c tepat di frekuensi riak sehingga atenuasinya hanya −3 dB dan riak masih 70 persen. Keterkaitan: merangkum subbab C sampai D; aplikasi riak lengkap Bab 15 subbab A; pagar penyearah menuju berkas Elektronika Daya dan harmonisa Buku 11 Bab 12.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 6: Diagram Bode Magnitudo Asimtotik</strong></summary>
+
+**Fokus bab:** Teknik menggambar kurva magnitudo dalam dB terhadap frekuensi logaritmik melalui asimtot.
+
+**Capaian bab:** Pembaca mampu menggambar Bode magnitudo asimtotik untuk kutub dan nol sederhana serta membaca cut-off dan gain darinya.
+
+**Batas bab:** Asimtot magnitudo orde satu dan dua sederhana; koreksi titik presisi milik Bab 7; Bode sistem aktif milik berkas Elektronika Analog.
+
+<details>
+<summary>A. Sumbu Logaritmik Frekuensi dan Sumbu dB pada Diagram Bode</summary>
+
+**Brief:** Tujuan: pembaca dapat menyiapkan dan membaca sumbu diagram Bode. Cakupan: definisi diagram Bode sebagai pasangan kurva magnitudo dB dan fasa derajat terhadap frekuensi bersumbu logaritmik; alasan sumbu logaritmik yaitu rentang frekuensi praktis mencakup banyak dekade dan kemiringan asimtot menjadi garis lurus; pengenalan satuan sumbu yaitu dekade sebagai faktor sepuluh dan oktaf sebagai faktor dua; contoh menempatkan 100 Hz, 1 kHz, 10 kHz, dan 100 kHz pada sumbu dekade yang sama; pernyataan bahwa karena sumbu dB kurva perkalian menjadi penjumlahan garis; dan latihan menempatkan enam frekuensi pada sumbu gambar verbal. Kedalaman: satu latihan penempatan sumbu dengan penjelasan dekade-oktaf. Notasi: sumbu dinyatakan log₁₀(f) hertz; gain dB; dekade dan oktaf didefinisikan pada kemunculan pertama. Asumsi dan batas: gambar dalam buku disajikan sebagai gambaran verbal berangka karena plot grafik penuh menjadi praktik Buku 12 dengan alat ukur. Kesalahan umum: menempatkan frekuensi berjarak sama untuk 100 Hz dan 150 Hz padahal jarak logaritmiknya jauh lebih rapat daripada ke 1 kHz. Keterkaitan: memakai dB Bab 4; penggambaran asimtot subbab B dan C; verifikasi titik nyata Bab 7 subbab E.
+
+</details>
+
+<details>
+<summary>B. Asimtot Datar dan Asimtot Miring serta Titik Beloknya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenal anatomi kurva Bode magnitudo yaitu dua asimtot dan satu titik belok. Cakupan: anatomi filter lolos bawah orde satu yaitu asimtot datar 0 dB di bawah f_c dan asimtot miring turun di atasnya yang bertemu di titik belok f_c; makna kemiringan sebagai laju perubahan gain per dekade yang untuk orde satu adalah −20 dB per dekade; anatomi lolos atas sebagai cermin yaitu miring naik +20 dB per dekade di bawah f_c lalu datar; contoh membaca tiga titik pada asimtot lolos bawah yaitu di f_c gain −3 dB sebenarnya namun asimtot menyebut 0 dB yang selisihnya dikoreksi Bab 7 subbab C; pengenalan bahwa tiap kutub menambah satu titik belok turun dan tiap nol menambah titik belok naik; dan latihan mensketsa anatomi empat fungsi alih sederhana. Kedalaman: empat latihan sketsa anatomi dengan penamaan titik belok. Notasi: kemiringan dB per dekade; f_c hertz sebagai titik belok; kutub dan nol memakai definisi Bab 2 subbab D. Asumsi dan batas: anatomi untuk faktor orde satu; faktor orde dua ber-Q memberi puncak atau lembah di sekitar belokan yang disebut di Bab 10. Kesalahan umum: menggambar belokan sebagai patahan di −3 dB padahal asimtot bertemu di 0 dB dan koreksilah yang memberi −3 dB. Keterkaitan: memakai Bab 5; kemiringan per kutub dibakukan Bab 12 subbab B; koreksi titik belok Bab 7 subbab B dan C.
+
+</details>
+
+<details>
+<summary>C. Menggambar Asimtot Magnitudo untuk Kutub dan Nol Sederhana</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar asimtot tiap faktor dan menjumlahkannya menjadi kurva gabungan. Cakupan: aturan per faktor yaitu konstanta K memberi garis datar 20 log K, kutub di ω_c memberi belok turun −20 dB per dekade mulai ω_c, dan nol di ω_z memberi belok naik +20 dB per dekade; prosedur menggambar tiga langkah yaitu datar hingga belokan pertama, terapkan kemiringan tiap belokan berurutan, lanjutkan ke ujung rentang; contoh menggambar asimtot H = 1/(1 + jωRC) dengan belokan tunggal di 1592 Hz; contoh kedua fungsi pembawa nol yaitu H = jωRC/(1 + jωRC) dari filter lolos atas Bab 9 yang berawal −20 dB per dekade lalu datar; dan latihan menggambar asimtot tiga fungsi alih campuran. Kedalaman: tiga latihan gambar asimtot dengan urutan belokan dinyatakan. Notasi: kemiringan kumulatif dB per dekade dinyatakan per wilayah; ω_c dan ω_z rad/s atau f c dan f z hertz konsisten; K tanpa satuan. Asumsi dan batas: prosedur asimtotik; belokan berimpit atau berdekatan menghasilkan transisi yang perlu perhitungan titik per Bab 7 subbab E. Kesalahan umum: menerapkan kemiringan sebelum frekuensi belokan faktor yang bersangkutan. Keterkaitan: memakai subbab B; faktor lolos atas menjadi Bab 9 subbab C; kaskade sebagai penjumlahan kemiringan Bab 12 subbab C.
+
+</details>
+
+<details>
+<summary>D. Membaca Frekuensi Cut-off dan Gain Langsung dari Diagram</summary>
+
+**Brief:** Tujuan: pembaca dapat mengekstrak informasi rancangan langsung dari diagram Bode yang sudah tergambar. Cakupan: prosedur membaca f_c sebagai frekuensi titik belok tempat kemiringan berubah; prosedur membaca gain pita lolos sebagai nilai datar sebelum belokan pertama; pembacaan atenuasi pada frekuensi tertentu dengan menghitung jarak dekade dari f_c dikali kemiringan; contoh membaca atenuasi pada 15,92 kHz untuk kasus subbab C yaitu satu dekade di atas f_c sehingga sekitar −20 dB asimtotik terhadap −20,7 dB hitungan eksak Bab 3 subbab E; pembacaan terbalik yaitu menentukan frekuensi tempat atenuasi mencapai −40 dB; dan latihan membaca empat besaran dari dua diagram gambaran verbal. Kedalaman: empat latihan pembacaan dengan satu verifikasi silang angka eksak. Notasi: jarak dekade dinyatakan log₁₀(f/f_c); atenuasi dB; hasil asimtotik ditandai sebagai hampiran terhadap eksak. Asumsi dan batas: pembacaan asimtotik meleset maksimum sekitar 3 dB di sekitar belokan sesuai Bab 7 subbab C; untuk keputusan spesifikasi angka eksak wajib dihitung. Kesalahan umum: melaporkan angka asimtotik dekat f_c sebagai hasil presisi. Keterkaitan: memakai subbab C; koreksinya Bab 7 subbab B dan C; verifikasi eksaknya Bab 3 subbab E dan pengukuran Buku 12.
+
+</details>
+
+<details>
+<summary>E. Latihan Menggambar Diagram Bode Magnitudo Filter RC dan RL</summary>
+
+**Brief:** Tujuan: pembaca dapat melatih penggambaran Bode magnitudo dua filter dasar sampai prosedurnya otomatis. Cakupan: latihan pertama filter RC lolos bawah Bab 5 subbab C dengan f_c = 1592 Hz yaitu datar 0 dB lalu −20 dB per dekade dengan titik periksa −20 dB di 15,92 kHz dan −40 dB di 159,2 kHz; latihan kedua filter RL lolos atas yaitu keluaran induktor dengan f_c sama yang cermin yaitu naik dari −20 dB per dekade di bawah f_c menjadi datar; penyusunan kedua sketsa berpasangan untuk memperlihatkan sifat komplementer RC dan RL; checklist mandiri lima butir yaitu sumbu, belokan, kemiringan, titik periksa, dan label f_c; dan latihan mandiri ketiga untuk filter RC dengan f_c = 100 Hz dari Bab 5 subbab C. Kedalaman: tiga latihan gambar lengkap dengan checklist lima butir. Notasi: titik periksa dinyatakan pasangan frekuensi dan dB; kemiringan per wilayah; checklist disebut senarai bukan tabel. Asumsi dan batas: sketsa asimtotik tanpa koreksi; versi terkoreksi menjadi Bab 7 subbab D. Kesalahan umum: lupa menandai titik periksa sehingga kemiringan gambar tak terverifikasi. Keterkaitan: merangkum Bab 6 dengan bahan Bab 5; versi fasa dan koreksi Bab 7; perbandingan roll-off kaskade Bab 12 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Diagram Bode Fasa dan Koreksi Asimtot</strong></summary>
+
+**Fokus bab:** Kurva fasa kutub sederhana, koreksi asimtot terhadap nilai eksak, dan verifikasi diagram dengan perhitungan titik.
+
+**Capaian bab:** Pembaca mampu menggambar Bode fasa, menerapkan koreksi di sekitar cut-off, dan memverifikasi diagram dengan angka eksak.
+
+**Batas bab:** Koreksi untuk faktor orde satu; puncak fasa orde dua ber-Q tinggi disebut kualitatif di Bab 10.
+
+<details>
+<summary>A. Kurva Fasa untuk Kutub Sederhana: Transisi 0 ke −90 Derajat</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambar dan menafsirkan kurva fasa kutub sederhana. Cakupan: bentuk kurva fasa H = 1/(1 + jωRC) yaitu mulai 0° jauh di bawah f_c, tepat −45° di f_c, dan menuju −90° jauh di atasnya sesuai angka Bab 3 subbab B; transisi efektif terjadi antara 0,1 f_c dan 10 f_c sebagai aturan praktis penggambaran; cermin untuk nol sederhana yaitu transisi 0° ke +90° pada filter lolos atas; contoh tiga titik patokan penggambaran yaitu −5,7°, −45°, dan −84,3° dari Bab 3 subbab E; pernyataan bahwa fasa turun berarti keluaran makin tertinggal yang tunda waktunya Bab 3 subbab D; dan latihan mensketsa kurva fasa untuk kutub dan nol sederhana. Kedalaman: dua latihan sketsa dengan tiga titik patokan masing-masing. Notasi: fasa derajat; sumbu frekuensi logaritmik sama dengan Bab 6; titik patokan 0,1 f_c, f_c, dan 10 f_c dinyatakan eksplisit. Asumsi dan batas: aturan 0,1 sampai 10 f_c adalah konvensi gambar; nilai eksak di luar rentang itu kecil namun tak persis nol. Kesalahan umum: menggambar fasa berubah patah tepat di f_c dari 0 ke −90 padahal transisinya gradual dua dekade. Keterkaitan: memakai angka Bab 3 subbab B dan E; koreksi asimtot subbab B; penggabungan dengan magnitudo subbab D.
+
+</details>
+
+<details>
+<summary>B. Koreksi Nilai Sebenarnya terhadap Asimtot di Sekitar Frekuensi Cut-off</summary>
+
+**Brief:** Tujuan: pembaca dapat mengoreksi gambar asimtotik menjadi kurva halus yang mendekati nilai eksak. Cakupan: pernyataan masalah bahwa asimtot magnitudo patah di f_c sedangkan kurva eksaknya halus; nilai koreksi baku yaitu tepat di f_c kurva eksak 3 dB di bawah pertemuan asimtot dan pada 0,5 f_c serta 2 f_c koreksinya sekitar 1 dB; prosedur menggambar terkoreksi yaitu gambar asimtot lalu turunkan titik f_c sebesar 3 dB dan bulatkan patahan dengan panduan koreksi; contoh mengoreksi sketsa Bab 6 subbab E latihan pertama pada tiga titik pandunya; pernyataan bahwa koreksi fasa tidak diperlukan karena aturan transisi subbab A sudah mendekati eksak; dan latihan mengoreksi dua sketsa asimtotik. Kedalaman: dua latihan koreksi dengan tiga titik panduan. Notasi: koreksi dB dinyatakan negatif terhadap asimtot; titik panduan 0,5 f_c, f_c, dan 2 f_c; hasil eksak pembanding dari rumus Bab 3 subbab A. Asumsi dan batas: nilai koreksi 3 dB dan 1 dB khusus faktor orde satu terisolasi; faktor berdekatan saling mengisi sehingga koreksi gabungan wajib dihitung titik per titik. Kesalahan umum: menerapkan koreksi 3 dB pada setiap titik gambar bukan hanya di sekitar belokan. Keterkaitan: memakai Bab 6 subbab B; kesalahan maksimum asimtot subbab C; verifikasi eksak subbab E.
+
+</details>
+
+<details>
+<summary>C. Kesalahan Asimtot Magnitudo Terbesar pada Titik Cut-off (±3 dB)</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan batas kesalahan metode asimtotik dan kapan metode itu cukup. Cakupan: pernyataan bahwa kesalahan terbesar asimtot magnitudo orde satu terjadi tepat di f_c dan besarnya 3 dB yaitu faktor 0,707 terhadap 1; perhitungan pembanding pada 2 f_c yaitu eksak −6,99 dB terhadap asimtot −6 dB sehingga kesalahan tinggal 1 dB; kesimpulan praktis bahwa asimtot memadai untuk membaca perilaku jauh dari belokan dan wajib dikoreksi atau dihitung eksak di sekitarnya; implikasi rancangan bahwa spesifikasi yang jatuh dekat f_c tidak boleh diputuskan dari gambar saja; contoh keputusan rancangan Bab 5 subbab E yang atenuasi 100 Hz-nya jauh di atas f_c sehingga angka asimtotik cukup; dan latihan menilai kelayakan asimtot untuk empat titik spesifikasi. Kedalaman: empat latihan penilaian kelayakan dengan alasan jarak ke f_c. Notasi: kesalahan dB terhadap eksak; jarak dinyatakan rasio f/f_c; eksak tiga angka berarti sebagai pembanding. Asumsi dan batas: batas 3 dB untuk satu faktor orde satu; kombinasi faktor dianalisis per kasus dengan perhitungan titik. Kesalahan umum: memakai gambar asimtotik untuk membuktikan pemenuhan spesifikasi tepat di cut-off. Keterkaitan: memakai subbab B; perhitungan eksak Bab 3; disiplin verifikasi menjadi subbab E dan praktik ukur Buku 12 Bab 11.
+
+</details>
+
+<details>
+<summary>D. Menggambar Bode Lengkap Magnitudo dan Fasa untuk Satu Rangkaian</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan prosedur lengkap menggambar kedua kurva Bode satu rangkaian dari nol sampai selesai. Cakupan: prosedur enam langkah yaitu tulis H(jω) dari topologi sesuai Bab 2 subbab C, tentukan f_c, gambar sumbu logaritmik dan dB, gambar asimtot magnitudo dan koreksi 3 dB di f_c, gambar fasa dengan tiga titik patokan transisi, dan beri label f_c beserta gain pita lolos; penerapan penuh pada filter RC lolos bawah R = 10 kiloohm dan C = 10 nF yang f_c-nya 1592 Hz; pembacaan hasil yaitu atenuasi 50 Hz sekitar 0 dB dan 50 kHz sekitar −30 dB serta fasa dari 0° ke −90°; penafsiran rangkaian sebagai penyaring komponen frekuensi tinggi; dan latihan menjalankan prosedur untuk filter RL lolos atas. Kedalaman: satu penerapan penuh enam langkah dan satu latihan. Notasi: f_c hertz; titik label dinyatakan pasangan frekuensi dan dB serta derajat; komponen kiloohm dan nanofarad dikonversi eksplisit. Asumsi dan batas: prosedur untuk satu faktor belokan; rangkaian dua belokan mengikuti urutan Bab 6 subbab C diperluas. Kesalahan umum: menggambar fasa tanpa magnitudo sehingga diagram tidak lengkap sebagai alat baca. Keterkaitan: merangkum Bab 6 dan Bab 7 subbab A sampai C; verifikasi angkanya subbab E; aplikasi pembacaan menjadi Bab 8 sampai Bab 11.
+
+</details>
+
+<details>
+<summary>E. Verifikasi Diagram Bode dengan Perhitungan Titik per Titik</summary>
+
+**Brief:** Tujuan: pembaca dapat memverifikasi gambar Bode melalui perhitungan eksak pada titik-titik terpilih. Cakupan: prinsip bahwa gambar adalah alat baca dan angka eksak dari rumus adalah kebenarannya sehingga setiap diagram wajib diuji silang; pemilihan titik verifikasi minimum yaitu 0,1 f_c, f_c, dan 10 f_c ditambah dua titik jauh; contoh memverifikasi diagram subbab D pada lima titik dengan rumus Bab 3 subbab A dan B yaitu |H| = 1/√(1 + (f/f_c)²) dan sudut = −arctan(f/f_c); penilaian selisih gambar terhadap eksak yang wajar bila di bawah 1 dB di luar belokan; kaitan dengan verifikasi hasil ukur laboratorium Bab 1 subbab E yang prosedurnya sama; dan latihan memverifikasi empat titik satu diagram lolos atas. Kedalaman: satu latihan verifikasi empat titik dengan kriteria selisih wajar. Notasi: titik verifikasi dinyatakan rasio f/f_c; |H| eksak tiga desimal; sudut satu desimal; selisih dB sebagai kriteria. Asumsi dan batas: verifikasi rumus mengandaikan komponen ideal; selisih ukur nyata terhadap rumus memuat juga toleransi komponen dan alat yang penanganannya Buku 12. Kesalahan umum: memverifikasi hanya di f_c sehingga kesalahan kemiringan jauh dari belokan tak terdeteksi. Keterkaitan: memakai Bab 3 dan subbab D; pola verifikasi sama untuk data ukur Bab 1 subbab E dan Buku 12 Bab 5; kedisiplinan verifikasi menjadi budaya Bab 15 subbab F.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Filter Lolos Bawah Pasif</strong></summary>
+
+**Fokus bab:** Filter lolos bawah RC dan RL: topologi, respons, persamaan, perancangan cut-off, dan pengaruh beban.
+
+**Capaian bab:** Pembaca mampu merancang filter lolos bawah orde satu untuk cut-off target dan memperhitungkan pembebanan.
+
+**Batas bab:** Orde satu pasif; kaskade orde dua menjadi Bab 12; filter aktif milik berkas Elektronika Analog.
+
+<details>
+<summary>A. Topologi RC dan RL Lolos Bawah serta Cara Kerjanya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun kedua topologi lolos bawah dan menjelaskan cara kerja masing-masing. Cakupan: topologi RC yaitu R seri diikuti C paralel ke bumi dengan keluaran pada C; cara kerja bahwa pada frekuensi rendah X_C besar sehingga hampir seluruh tegangan jatuh pada C dan pada frekuensi tinggi X_C kecil sehingga keluaran terhubungkan singkat ke bumi; topologi RL yaitu L seri diikuti R dengan keluaran pada R; cara kerja bahwa pada frekuensi rendah X_L kecil sehingga masukan hampir utuh ke R dan pada frekuensi tinggi X_L besar sehingga masukan tertahan L; pernyataan kesamaan fungsi meski elemen bertukar peran; dan latihan menggambar susunan dan memilih topologi untuk tiga kebutuhan. Kedalaman: tiga latihan pilihan topologi dengan alasan cara kerja. Notasi: susunan dinyatakan urutan elemen dari sumber ke bumi karena gambar skematik diganti deskripsi verbal; X_L dan X_C ohm sebagai alasan; keluaran dinamai simpul keluaran. Asumsi dan batas: topologi orde satu tanpa beban; pengaruh beban subbab E dan orde tinggi Bab 12. Kesalahan umum: menukar posisi keluaran sehingga RC menjadi lolos atas tanpa disadari. Keterkaitan: memakai reaktansi Bab 1 subbab B; persamaannya subbab C; perancangan subbab D dan pembanding lolos atas Bab 9.
+
+</details>
+
+<details>
+<summary>B. Respons Frekuensi: Lolos di Bawah Cut-off dan Lemah di Atasnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan dan membaca respons lolos bawah pada tiga wilayah frekuensi. Cakupan: wilayah lolos yaitu di bawah f_c dengan |H| mendekati 1 dan fasa mendekati 0°; wilayah transisi yaitu sekitar f_c dengan |H| = 0,707 dan fasa −45°; wilayah redam yaitu di atas f_c dengan penurunan −20 dB per dekade dan fasa menuju −90°; contoh angka tiga wilayah untuk f_c = 1592 Hz memakai titik 159 Hz, 1592 Hz, dan 15,92 kHz dari Bab 3 subbab E; penafsiran aplikasi yaitu komponen frekuensi rendah diteruskan dan tinggi dibuang sehingga cocok untuk riak dan derau; pengenalan istilah pita lolos dan pita redam yang dipakai konsisten; dan latihan mengisi besaran tiga wilayah untuk dua cut-off berbeda. Kedalaman: dua latihan tiga wilayah dengan angka eksak. Notasi: wilayah dinamai lolos, transisi, dan redam; |H| tiga desimal; fasa derajat; kemiringan dB per dekade. Asumsi dan batas: respons untuk orde satu; wilayah redam yang lebih curam memerlukan orde dua Bab 12 subbab B. Kesalahan umum: mengharapkan |H| tepat 1 di seluruh pita lolos padahal sudah turun halus sejak jauh di bawah f_c meski kecil. Keterkaitan: memakai angka Bab 3 subbab E; gambarnya Bab 6 subbab E; perancangan wilayah redam menjadi Bab 15 subbab A.
+
+</details>
+
+<details>
+<summary>C. Persamaan |H(jω)| dan Fasa Filter Lolos Bawah Orde Satu</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis dan memakai kedua persamaan lolos bawah sebagai alat kerja. Cakupan: pernyataan H = 1/(1 + jωRC) dari Bab 2 subbab C dengan bentuk setara RL yaitu H = 1/(1 + jωL/R); magnitudo |H| = 1/√(1 + (ωRC)²) dan fasa −arctan(ωRC) yang dikumpulkan sebagai pasangan persamaan baku; pengenalan penulangan normalisasi x = f/f_c sehingga |H| = 1/√(1 + x²) yang berlaku untuk semua lolos bawah orde satu; contoh memakai bentuk normalisasi untuk menghitung |H| pada x = 0,2; 1; dan 5; pernyataan bahwa seluruh angka Bab 3 subbab E lahir dari pasangan ini; dan latihan menghitung |H| dan fasa untuk empat nilai x. Kedalaman: empat latihan bentuk normalisasi. Notasi: x = f/f_c tanpa satuan didefinisikan pada kemunculan pertama; |H| tiga desimal; fasa satu desimal; pasangan persamaan disebut persamaan baku lolos bawah. Asumsi dan batas: bentuk normalisasi khusus orde satu; orde dua memiliki parameter Q tambahan yang menjadi Bab 10. Kesalahan umum: memasukkan ωRC tanpa memeriksa bahwa untuk RL penggantinya ωL/R. Keterkaitan: memakai Bab 2 subbab C dan Bab 3; bentuk normalisasi dipakai Bab 6 subbab D dan verifikasi Bab 7 subbab E; padanan lolos atas Bab 9 subbab C.
+
+</details>
+
+<details>
+<summary>D. Merancang Nilai R dan C Filter Lolos Bawah untuk Frekuensi Cut-off Target</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan prosedur perancangan komponen dari target cut-off. Cakupan: prosedur empat langkah yaitu tetapkan f_c, pilih salah satu R atau C berdasarkan ketersediaan dan impedansi sistem, hitung pasangannya dari C = 1/(2π f_c R) atau R = 1/(2π f_c C), dan bulatkan ke nilai baku lalu hitung ulang f_c nyata; pertimbangan pemilihan bahwa C besar mahal dan bervolume sehingga R sering diperbesar dahulu; contoh merancang f_c = 5 kHz dengan memilih C = 10 nF baku sehingga R = 1/(2π × 5000 × 10⁻⁸) sekitar 3,18 kiloohm dibulatkan 3,3 kiloohm dan f_c nyata sekitar 4,82 kHz; penilaian selisih 3,6 persen terhadap target sebagai konsekuensi pembulatan yang lazim; dan latihan merancang tiga cut-off dengan komponen baku. Kedalaman: tiga latihan perancangan dengan pembulatan baku dan f_c nyata. Notasi: f_c target dan nyata hertz; R kiloohm; C nanofarad atau mikrofarad baku; selisih persen terhadap target. Asumsi dan batas: perancangan tanpa beban; setelah beban dikenal f_c efektif wajib diperiksa ulang sesuai subbab E dan Bab 14. Kesalahan umum: melaporkan f_c target sebagai hasil padahal komponen baku menggesernya. Keterkaitan: memakai rumus Bab 5 subbab C; pengaruh beban subbab E; contoh terapan riak Bab 15 subbab A dan studi kasus penuh Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>E. Pengaruh Impedansi Beban terhadap Frekuensi Cut-off Efektif</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung pergeseran cut-off akibat beban resistif dan merancang dengan memperhitungkannya. Cakupan: mekanisme bahwa beban R_beban paralel dengan C membuat R efektif pembagi menjadi gabungan paralel R dan R_beban sehingga f_c naik karena R efektif mengecil; contoh kuantitatif filter subbab D dengan R = 3,3 kiloohm dibebani 10 kiloohm sehingga R efektif sekitar 2,48 kiloohm dan f_c naik dari 4,82 kHz menjadi sekitar 6,44 kHz; akibat kedua yaitu gain pita lolos turun dari 1 menjadi R_beban/(R + R_beban) sekitar 0,75 atau −2,5 dB; strategi rancangan yaitu pilih R jauh lebih kecil dari R_beban atau hitung sejak awal dengan R efektif; rujukan analisis sistematis impedansi keluaran ke Bab 14; dan latihan menghitung f_c efektif dan gain pita lolos untuk tiga beban berbeda. Kedalaman: tiga latihan berpasangan f_c efektif dan gain. Notasi: R_beban dan R efektif kiloohm; f_c efektif hertz; gain pita lolos rasio dan dB. Asumsi dan batas: beban resistif tetap; beban yang berubah-ubah membuat f_c bergeser dinamis dan penanganannya penyangga aktif milik berkas Elektronika Analog. Kesalahan umum: merancang tanpa beban lalu memasang beban dan menyalahkan rumusnya. Keterkaitan: memakai paralel Buku 3 Bab 8 dan Bab 5 subbab D pola RL; analisis umum Bab 14 subbab C; praktik pengukuran berbeban Buku 12 Bab 5.
+
+</details>
+
+<details>
+<summary>F. Contoh Perancangan Filter Lolos Bawah dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan satu perancangan lolos bawah utuh dari kebutuhan sampai verifikasi. Cakupan: kasus kebutuhan menekan riak 100 Hz sebesar sekurang-kurangnya 20 dB pada beban 100 kiloohm dari sumber tegangan; pemilihan f_c = 10 Hz agar 100 Hz berjarak satu dekade sehingga atenuasi asimtotik −20 dB terpenuhi; perhitungan dengan memilih R = 10 kiloohm maka C = 1/(2π × 10 × 10⁴) sekitar 1,59 µF dibulatkan 2,2 µF baku dan f_c nyata sekitar 7,2 Hz; verifikasi atenuasi eksak pada 100 Hz yaitu |H| = 1/√(1 + (100/7,2)²) sekitar 0,072 atau −22,9 dB yang melampaui syarat; pemeriksaan pengaruh beban 100 kiloohm yaitu R efektif 9,1 kiloohm dan f_c efektif 7,9 Hz sehingga atenuasi tetap −22 dB dan simpulan aman; catatan pagar bahwa sumber riak penyearah tidak dirancang di sini dan milik berkas Elektronika Daya; dan latihan merancang satu kasus serupa dengan syarat 30 dB. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: atenuasi dB dan rasio; f_c hertz; komponen kiloohm dan mikrofarad baku; jarak dekade dinyatakan logaritmik. Asumsi dan batas: beban 100 kiloohm konstan; verifikasi eksak memakai rumus subbab C bukan asimtot karena spesifikasi dekat syarat. Kesalahan umum: berhenti di atenuasi asimtotik −20 dB tanpa verifikasi eksak padahal tepat di batas syarat. Keterkaitan: merangkum Bab 8; pola verifikasi sama untuk Bab 15 subbab F; pagar penyearah ke berkas Elektronika Daya dan harmonisa Buku 11 Bab 12.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Filter Lolos Atas Pasif</strong></summary>
+
+**Fokus bab:** Filter lolos atas RC dan RL: topologi, respons, persamaan, perancangan, dan aplikasi kopling serta pemblokiran DC.
+
+**Capaian bab:** Pembaca mampu merancang filter lolos atas untuk cut-off target dan menjelaskan fungsinya sebagai kopling sinyal.
+
+**Batas bab:** Orde satu pasif; bias tingkat penguat sekitar kopling milik berkas Elektronika Analog.
+
+<details>
+<summary>A. Topologi RC dan RL Lolos Atas serta Cara Kerjanya</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun kedua topologi lolos atas sebagai cermin lolos bawah. Cakupan: topologi RC lolos atas yaitu C seri diikuti R paralel ke bumi dengan keluaran pada R sebagai cermin pertukaran posisi Bab 8 subbab A; cara kerja bahwa pada frekuensi tinggi X_C kecil sehingga masukan hampir utuh ke R dan pada frekuensi rendah X_C besar sehingga masukan tertahan C; topologi RL lolos atas yaitu R seri diikuti L dengan keluaran pada L; cara kerja kebalikan RL lolos bawah bahwa X_L besar pada frekuensi tinggi sehingga keluaran L besar; pernyataan dualitas bahwa menukar peran L dan C mengubah lolos bawah menjadi lolos atas; dan latihan memilih topologi untuk tiga kebutuhan pembuangan frekuensi rendah. Kedalaman: tiga latihan pilihan dengan alasan cara kerja satu kalimat. Notasi: susunan dinyatakan urutan elemen verbal; X ohm sebagai alasan; istilah cermin dan dualitas dipakai konsisten dengan Bab 8. Asumsi dan batas: topologi orde satu tanpa beban; pembebanan mengikuti pola subbab Bab 8 E yang cermin. Kesalahan umum: memasang keluaran pada elemen seri sehingga topologi kembali menjadi lolos bawah. Keterkaitan: memakai Bab 8 subbab A sebagai cermin; persamaan subbab C; aplikasi kopling subbab E.
+
+</details>
+
+<details>
+<summary>B. Respons Frekuensi: Lemah di Bawah Cut-off dan Lolos di Atasnya</summary>
+
+**Brief:** Tujuan: pembaca dapat menggambarkan respons lolos atas tiga wilayah sebagai cermin lolos bawah. Cakupan: wilayah redam di bawah f_c dengan kenaikan +20 dB per dekade ke arah atas; wilayah transisi di f_c dengan |H| = 0,707 dan fasa +45° yang positif karena keluaran mendahului; wilayah lolos di atas f_c dengan |H| mendekati 1 dan fasa menuju 0°; contoh angka untuk f_c = 15,9 Hz dengan titik 1,59 Hz yaitu |H| sekitar 0,0995 dan +84,3°, lalu 15,9 Hz yaitu 0,707 dan +45°, lalu 159 Hz yaitu sekitar 0,995 dan +5,7°; penafsiran aplikasi yaitu komponen searah dan frekuensi sangat rendah diblokir dan sinyal bolak-balik diteruskan; dan latihan mengisi tiga wilayah untuk dua cut-off berbeda. Kedalaman: dua latihan tiga wilayah dengan fasa bertanda benar. Notasi: fasa positif berarti keluaran mendahului masukan dinyatakan eksplisit; |H| tiga desimal; kemiringan +20 dB per dekade di wilayah redam. Asumsi dan batas: respons sinusoidal tunak; komponen searah murni adalah frekuensi nol yang |H|-nya persis nol untuk RC lolos atas. Kesalahan umum: menulis fasa lolos atas negatif karena terbiasa pola lolos bawah. Keterkaitan: memakai cermin Bab 8 subbab B; persamaannya subbab C; aplikasi kopling subbab E dan Bab 15 subbab B.
+
+</details>
+
+<details>
+<summary>C. Persamaan |H(jω)| dan Fasa Filter Lolos Atas Orde Satu</summary>
+
+**Brief:** Tujuan: pembaca dapat menulis pasangan persamaan lolos atas dan bentuk normalisasinya. Cakupan: pernyataan H = jωRC/(1 + jωRC) dari Bab 2 subbab D dengan bentuk RL setara H = jωL/R/(1 + jωL/R); magnitudo |H| = x/√(1 + x²) dengan x = f/f_c dan fasa = 90° − arctan(x) yang ekuivalen +arctan(1/x); pemeriksaan batas bahwa x → 0 memberi |H| → 0 dan x → ∞ memberi |H| → 1 sebagai verifikasi kewajaran; contoh menghitung |H| dan fasa pada x = 0,1; 1; dan 10 yaitu 0,0995 dan +84,3°; 0,707 dan +45°; 0,995 dan +5,7° yang cocok dengan subbab B; dan latihan menghitung empat nilai x. Kedalaman: empat latihan dengan pemeriksaan dua batas. Notasi: x = f/f_c tanpa satuan sama dengan Bab 8 subbab C; fasa derajat bertanda positif; pasangan persamaan disebut persamaan baku lolos atas. Asumsi dan batas: orde satu; komponen searah tepat x = 0 di luar jangkauan rumus sebagai limit yang dinyatakan. Kesalahan umum: memakai |H| = 1/√(1 + x²) pola lolos bawah sehingga seluruh kurvanya terbalik salah. Keterkaitan: memakai Bab 8 subbab C sebagai cermin; angka subbab B terverifikasi; gambar Bode-nya Bab 6 subbab C dan aplikasi subbab E.
+
+</details>
+
+<details>
+<summary>D. Merancang Nilai R dan C Filter Lolos Atas untuk Frekuensi Cut-off Target</summary>
+
+**Brief:** Tujuan: pembaca dapat merancang komponen lolos atas dengan prosedur yang sama namun pertimbangan berbeda. Cakupan: prosedur empat langkah sama dengan Bab 8 subbab D memakai f_c = 1/(2πRC); pertimbangan khas lolos atas yaitu R dipilih tidak terlalu kecil agar tidak membebani sumber dan C tidak terlalu besar secara fisik; contoh merancang kopling audio dengan f_c = 20 Hz agar seluruh pita dengar lolos dan memilih R = 10 kiloohm sehingga C = 1/(2π × 20 × 10⁴) sekitar 0,8 µF dibulatkan 1 µF baku dengan f_c nyata sekitar 15,9 Hz; verifikasi bahwa pada 20 Hz pelemahan hanya sekitar −1,9 dB dan fasa +50° yang dinilai dampaknya pada audio secara kualitatif; dan latihan merancang tiga cut-off lolos atas dengan komponen baku. Kedalaman: tiga latihan dengan satu verifikasi titik pita dengar. Notasi: f_c hertz; R kiloohm; C mikrofarad baku; pelemahan dB dan fasa derajat pada frekuensi periksa. Asumsi dan batas: perancangan tanpa beban; R di sini sering justru resistansi masukan tingkat berikut sehingga pembebanan sudah termasuk bila nilainya diketahui yang prosedurnya subbab Bab 8 E pola. Kesalahan umum: memilih f_c tepat di tepi pita yang ingin diloloskan sehingga tepi itu terpotong 3 dB. Keterkaitan: memakai Bab 5 subbab C dan Bab 8 subbab D pola; aplikasi kopling subbab E; perancangan audio lengkap Bab 15 subbab B dan C.
+
+</details>
+
+<details>
+<summary>E. Pemakaian sebagai Kopling Sinyal dan Pemblokir Komponen DC</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan fungsi ganda lolos atas sebagai kopling antar tingkat dan pemblokir komponen searah. Cakupan: fungsi pemblokir bahwa kapasitor seri meneruskan bolak-balik dan menahan searah sehingga beda potensial searah antar tingkat tidak saling mengganggu; fungsi kopling bahwa sinyal bolak-balik berpindah antar tingkat dengan pelemahan terkendali di atas f_c; konsekuensi rancangan yaitu f_c kopling wajib cukup di bawah frekuensi sinyal terendah yang ingin diteruskan agar pelemahan dan geseran fasa kecil; contoh bahwa kopling audio subbab D dengan f_c 15,9 Hz melemahkan nada 20 Hz hanya −1,9 dB; peringatan bahwa untuk sinyal persegi atau denyut yang kaya frekuensi rendah f_c terlalu tinggi mendistorsi bentuk karena komponen frekuensi rendahnya terpotong yang analisis spektralnya milik Buku 11 Bab 2; rujukan bahwa titik kerja searah tingkat penguat milik berkas Elektronika Analog; dan latihan menilai kelayakan f_c untuk tiga jenis sinyal. Kedalaman: tiga latihan penilaian dengan alasan spektral kualitatif. Notasi: istilah komponen searah dan komponen bolak-balik dipakai konsisten; pelemahan dB pada frekuensi sinyal terendah; distorsi disebut kualitatif tanpa angka Fourier. Asumsi dan batas: pagar tegas bahwa perancangan bias dan penguat tidak dibahas di buku ini; hanya peran filter pasifnya. Kesalahan umum: memakai f_c kopling 100 Hz untuk sinyal audio sehingga nada bas terpotong nyata. Keterkaitan: memakai subbab C dan D; aplikasi pembagi audio Bab 15 subbab C; spektrum sinyal persegi Buku 11 Bab 2; penguat berkas Elektronika Analog.
+
+</details>
+
+<details>
+<summary>F. Contoh Perancangan Filter Lolos Atas dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan perancangan lolos atas utuh dengan verifikasi titik-titik kritis. Cakupan: kasus kopling antara dua tingkat dengan resistansi masukan tingkat berikut 47 kiloohm yang merangkap sebagai R filter; sinyal terendah yang wajib lolos 30 Hz dengan pelemahan maksimum 1 dB; perhitungan C dari syarat |H| ≥ 0,891 yaitu −1 dB pada 30 Hz yang memberi f_c maksimum sekitar 15,4 Hz melalui penyelesaian x/√(1 + x²) = 0,891; pemilihan C baku 220 nF sehingga f_c = 1/(2π × 220 × 10⁻⁹ × 47 × 10³) sekitar 15,4 Hz tepat di batas lalu dievaluasi ulang dengan C baku 330 nF yang memberi f_c sekitar 10,3 Hz dan pelemahan 30 Hz hanya −0,6 dB; keputusan memilih 330 nF dengan alasan margin; verifikasi fasa pada 30 Hz sekitar +19° yang dinilai kecil; dan latihan merancang kopling dengan syarat 0,5 dB. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: pelemahan dB dikonversi ke |H| eksplisit; C nanofarad baku; f_c hertz tiga angka; fasa derajat. Asumsi dan batas: R filter adalah resistansi masukan tingkat berikut sehingga tidak ada pembebanan tambahan; bila ada resistor seri sumber perhitungan wajib diulang dengan pembagi. Kesalahan umum: menghitung C dari f_c = frekuensi sinyal terendah sehingga di frekuensi itu pelemahan justru 3 dB. Keterkaitan: memakai subbab C sampai E; pola keputusan margin sama dengan Bab 8 subbab F; aplikasi audio Bab 15 subbab B dan C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Filter Lolos Pita Pasif</strong></summary>
+
+**Fokus bab:** Filter lolos pita dari rangkaian resonansi seri: parameter rancangan f₀, BW, Q, persamaan, dan perancangan komponen.
+
+**Capaian bab:** Pembaca mampu menyusun H(jω) RLC seri keluaran resistor dan merancang L, C, R untuk f₀ dan BW target.
+
+**Batas bab:** Lolos pita orde dua pasif; versi aktif dan bertingkat milik berkas Elektronika Analog dan Buku 8 tidak membahas op-amp.
+
+<details>
+<summary>A. Konstruksi Lolos Pita dari Rangkaian Resonansi Seri (menyambung Buku 7 Bab 2)</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan mengapa RLC seri dengan keluaran resistor berperilaku sebagai lolos pita. Cakupan: konstruksi yaitu R, L, dan C terseri dengan keluaran diambil pada R; mekanisme bahwa pada f₀ impedansi total minimum R sehingga arus maksimum dan tegangan keluaran R maksimum sesuai Buku 7 Bab 3; mekanisme menjauh dari f₀ yaitu reaktansi total membesar sehingga arus dan keluaran turun di kedua arah; kontras dengan lolos bawah dan atas yang hanya melemah satu arah; pernyataan bahwa pelebaran dan penyempitan pita dikendalikan Q sesuai Buku 7 Bab 6; contoh menyebut tiga titik frekuensi dan arah keluarannya; dan latihan mengurutkan besar keluaran pada lima frekuensi sekitar f₀. Kedalaman: satu latihan urutan keluaran lima frekuensi. Notasi: f₀ hertz; keluaran dinyatakan |H| relatif; arah naik-turun terhadap f₀ dinyatakan eksplisit. Asumsi dan batas: sumber tegangan ideal; impedansi sumber nyata menambah R yang menggeser Q sesuai Bab 14. Kesalahan umum: mengira keluaran pada L atau C juga lolos pita padahal keduanya memberi bentuk berbeda yang justru dipakai Bab 11. Keterkaitan: menyambung Buku 7 Bab 2 dan Bab 3; parameter rancangan subbab B; persamaan subbab C.
+
+</details>
+
+<details>
+<summary>B. Frekuensi Tengah, Lebar Pita, dan Q sebagai Parameter Rancangan</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan spesifikasi lolos pita dalam tiga parameter dan hubungan antaranya. Cakupan: definisi frekuensi tengah f₀ sebagai puncak respons yang untuk Q tinggi berhimpit dengan 1/(2π√(LC)); definisi lebar pita BW = f₂ − f₁ pada titik 0,707 sesuai Buku 7 Bab 6 subbab A; hubungan BW = f₀/Q dan Q = ω₀L/R yang dikumpulkan sebagai tiga persamaan rancangan; contoh menyatakan spesifikasi f₀ = 455 kHz dan BW = 9 kHz yang memberi Q = 50,6 sama dengan angka Bab 7 Bab 15 subbab A sebagai kesinambungan; pernyataan bahwa dua cut-off memberi pita sedangkan satu cut-off pada Bab 8 dan 9 memberi setengah bidang; dan latihan menurunkan parameter ketiga dari dua yang diketahui untuk empat kasus. Kedalaman: empat latihan hubungan tiga parameter. Notasi: f₀ dan BW kilohertz atau hertz konsisten; Q tanpa satuan dua desimal; f₁ dan f₂ dari bentuk eksak Buku 7 Bab 6 subbab D bila Q rendah. Asumsi dan batas: hubungan BW = f₀/Q hampiran Q tinggi sesuai catatan Buku 7 Bab 6 subbab C; Q di bawah sekitar 5 pakai bentuk eksak. Kesalahan umum: menyamakan f₀ dengan tengah aritmetik f₁ dan f₂ pada Q rendah. Keterkaitan: memakai Buku 7 Bab 6; perancangan komponennya subbab D; contoh berangka Bab 7 Bab 15 subbab A disambung di sini.
+
+</details>
+
+<details>
+<summary>C. Persamaan Fungsi Alih RLC Seri dengan Keluaran pada Resistor</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun dan membaca fungsi alih lolos pita orde dua. Cakupan: penurunan H = R/(R + jωL + 1/(jωC)) dari pembagi tegangan Bab 2 subbab C; penyusunan ulang ke bentuk baku H = (jω R/L)/((jω)² + jω(R/L) + 1/(LC)) sebagai rasio polinom orde dua sesuai Bab 2 subbab D; identifikasi parameter yaitu ω₀² = 1/(LC) dan R/L = ω₀/Q dari bentuk baku; pemeriksaan di ω₀ bahwa suku imajiner penyebut hilang dan H = 1; contoh mengevaluasi |H| pada ω = 0,5 ω₀ dan 2 ω₀ untuk Q = 10 yang keduanya sekitar 0,44 dan 0,89 sebagai gambaran asimetri; dan latihan menyusun bentuk baku untuk dua set komponen. Kedalaman: dua latihan penyusunan bentuk baku dengan evaluasi dua titik. Notasi: bentuk baku ditulis dengan (jω) eksplisit; ω₀ rad/s; Q dari R/L dan ω₀ dinyatakan turunannya; |H| tiga desimal. Asumsi dan batas: penurunan untuk RLC seri ideal; rugi kumparan nyata menambah R sesuai Buku 7 Bab 10 yang prosedurnya sama dengan mengganti R total. Kesalahan umum: membaca Q dari R/L tanpa mengalikan ω₀ sehingga satuannya tidak cocok. Keterkaitan: memakai Bab 2 subbab C dan D; parameter subbab B; perancangan balik subbab D; cermin tolak pita Bab 11 subbab C.
+
+</details>
+
+<details>
+<summary>D. Merancang R, L, dan C untuk Frekuensi Tengah dan Lebar Pita Target</summary>
+
+**Brief:** Tujuan: pembaca dapat menjalankan perancangan tiga komponen dari spesifikasi f₀ dan BW. Cakupan: prosedur empat langkah yaitu hitung Q = f₀/BW, pilih L berdasarkan ketersediaan dan Q kumparan, hitung C = 1/(4π²f₀²L), dan hitung R = ω₀L/Q untuk mendapatkan BW yang diminta; contoh merancang f₀ = 455 kHz dan BW = 9 kHz dengan memilih L = 1 mH sehingga C sekitar 121,5 pF dibulatkan 120 pF baku dan R = 2π × 455 × 10³ × 10⁻³/50,6 sekitar 56,5 kiloohm; pemeriksaan ulang f₀ dengan C baku yaitu sekitar 458 kHz dan penilaian selisih 0,7 persen; catatan bahwa R sebesar itu praktis diwujudkan sebagai resistansi beban atau keluaran sumber bukan resistor diskrit tersendiri; dan latihan merancang dua spesifikasi f₀ dan BW berbeda. Kedalaman: dua latihan perancangan penuh dengan pembulatan baku. Notasi: L milihenry atau mikrohenry; C pikofarad; R kiloohm; f₀ dan BW kilohertz; selisih persen terhadap target. Asumsi dan batas: DCR kumparan nyata harus jauh di bawah R rancangan agar Q tercapai yang pemeriksaannya mengikuti Buku 7 Bab 10 subbab C; bila tidak, Q efektif turun dan BW melebar. Kesalahan umum: memilih L sembarang tanpa memeriksa bahwa DCR-nya sendiri sudah melampaui R rancangan. Keterkaitan: memakai subbab B dan C serta Buku 7 Bab 10; contoh lengkap berangka subbab E; verifikasi rancangan Bab 15 subbab F.
+
+</details>
+
+<details>
+<summary>E. Contoh Perancangan Filter Lolos Pita dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan perancangan lolos pita utuh dari spesifikasi sampai verifikasi respons. Cakupan: kasus menyaring nada uji 1 kHz dengan pita 100 Hz dari campuran yang mengandung komponen 50 Hz dan 5 kHz; spesifikasi f₀ = 1 kHz dan BW = 100 Hz sehingga Q = 10; pemilihan L = 100 mH lalu C = 1/(4π² × 10⁶ × 0,1) sekitar 253 nF dibulatkan 250 nF dan f₀ nyata sekitar 1,007 kHz; perhitungan R = ω₀L/Q = 2π × 1007 × 63 = sekitar 63 ohm; verifikasi atenuasi komponen pengganggu yaitu pada 50 Hz |H| sekitar 0,094 atau −20,5 dB dan pada 5 kHz sekitar 0,48 atau −6,4 dB; temuan bahwa pengganggu 5 kHz hanya teredam 6,4 dB karena jaraknya baru setengah dekade sehingga dinilai apakah cukup untuk kebutuhan atau perlu tahap kedua yang konsep kaskadenya Bab 12; keputusan menerima dengan catatan; dan latihan memverifikasi dua frekuensi pengganggu lain. Kedalaman: satu kasus penuh tujuh langkah dengan keputusan beralasan dan satu latihan. Notasi: L milihenry; C nanofarad; R ohm; atenuasi dB per pengganggu; jarak oktaf dan dekade dinyatakan. Asumsi dan batas: simetri asimetris kurva Q = 10 diperhitungkan dengan evaluasi eksak bukan asimtot; keputusan tahap kedua hanya dirujuk ke Bab 12 tanpa dirancang di sini. Kesalahan umum: menjanjikan penolakan seragam untuk pengganggu dekat dan jauh padahal atenuasi bergantung jarak dalam satuan dekade. Keterkaitan: merangkum Bab 10; kaskade perbaikan Bab 12 subbab C; pola verifikasi eksak Bab 7 subbab E; cermin perancangan notch Bab 11 subbab D.
+
+</details>
+
+</details>
+<details>
+<summary><strong>Bab 11: Filter Tolak Pita Pasif</strong></summary>
+
+**Fokus bab:** Filter tolak pita dan notch dari resonansi paralel: konstruksi, kedalaman notch, persamaan, dan perancangan penolak frekuensi tertentu.
+
+**Capaian bab:** Pembaca mampu menyusun fungsi alih tolak pita, menilai kedalaman notch, dan merancang penolak frekuensi pengganggu tunggal.
+
+**Batas bab:** Tolak pita pasif orde dua; trap daya sistem harmonisa aplikasinya Buku 11 Bab 12; notch aktif milik berkas Elektronika Analog.
+
+<details>
+<summary>A. Konstruksi Tolak Pita dari Rangkaian Resonansi Paralel (menyambung Buku 7 Bab 8)</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan konstruksi tolak pita dari tank paralel sebagai cermin lolos pita. Cakupan: konstruksi pertama yaitu tank L-C paralel disisipkan seri pada jalur sinyal sehingga pada f₀ impedansinya maksimum dan sinyal tertahan sesuai Buku 7 Bab 8 subbab B; konstruksi kedua yaitu tank dipasang paralel ke bumi pada pembagi sehingga pada f₀ keluaran terhubungkan ke jalur impedansi besar dan ditarik ke bawah; kontras dengan lolos pita Bab 10 subbab A bahwa elemen dan titik keluarannya bertukar peran; pernyataan bahwa kedua konstruksi memberi kurva berbentuk lembah di sekitar f₀; contoh menyebut aplikasi penolakan dengung yang rinciannya subbab D; dan latihan memilih konstruksi untuk tiga kebutuhan penolakan. Kedalaman: tiga latihan pilihan konstruksi dengan alasan. Notasi: f₀ hertz; konstruksi dinamai tank seri dan tank shunt konsisten; impedansi maksimum tank ohm sebagai alasan. Asumsi dan batas: tank dengan rugi nyata memiliki notch lebih dangkal sesuai subbab C; tank ideal tanpa rugi memberi notch tak hingga yang tidak fisis. Kesalahan umum: memasang tank shunt tanpa resistor seri pembatas sehingga di luar f₀ sinyal ikut terbebani berat. Keterkaitan: menyambung Buku 7 Bab 8; kedalaman notch subbab C; perancangan subbab D dan aplikasi daya Buku 11 Bab 12.
+
+</details>
+
+<details>
+<summary>B. Notch sebagai Pelemahan Tajam pada Satu Frekuensi Sempit</summary>
+
+**Brief:** Tujuan: pembaca dapat membedakan notch sempit dari tolak pita lebar dan memilihnya sesuai kebutuhan. Cakupan: definisi notch sebagai lembah pelemahan sangat tajam pada frekuensi tunggal dengan lebar sempit yang dikendalikan Q tinggi; definisi tolak pita sebagai lembah lebih lebar untuk menolak seluruh rentang frekuensi; hubungan bahwa keduanya satu keluarga dengan Q sebagai tombol lebar yaitu BW = f₀/Q sama seperti Bab 10 subbab B; contoh kebutuhan notch yaitu penolakan dengung 50 Hz tunggal dan contoh kebutuhan tolak pita yaitu membuang seluruh pita menengah pengganggu; pertimbangan bahwa notch sangat sempit rentan geseran f₀ komponen sehingga toleransi wajib ketat sesuai pola Buku 7 Bab 15 subbab E; dan latihan mengklasifikasikan empat kebutuhan ke notch atau tolak pita. Kedalaman: empat latihan klasifikasi dengan Q penentu. Notasi: BW hertz; Q penentu lebar dinyatakan hubungannya; istilah notch didefinisikan pada kemunculan pertama sebagai padanan takik sempit. Asumsi dan batas: klasifikasi untuk pengganggu frekuensi tunggal atau pita; pengganggu spektrum luas memerlukan kombinasi filter yang menjadi Bab 12 dan Bab 13. Kesalahan umum: memilih notch Q = 500 untuk pengganggu yang ternyata bergeser beberapa hertz sehingga penolakannya meleset. Keterkaitan: memakai Bab 10 subbab B; kerentanan toleransi Buku 7 Bab 15 subbab E; perancangan subbab D dan persamaan subbab C.
+
+</details>
+
+<details>
+<summary>C. Persamaan Fungsi Alih dan Kedalaman Notch</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun fungsi alih tolak pita dan menghitung kedalaman notch akibat rugi. Cakupan: penyusunan H untuk konstruksi tank shunt dengan resistor seri R₁ dan tank paralel Z_t yaitu H = Z_t/(R₁ + Z_t) memakai pembagi Bab 2 subbab C; perilaku di f₀ bahwa Z_t maksimum sehingga |H| mendekati 1 untuk konstruksi seri penyisip dan mendekati minimum untuk shunt bergantung topologi yang dinyatakan tegas per konstruksi; pernyataan kedalaman notch bahwa untuk tank ideal dengan rugi nol pelemahan di f₀ tak hingga secara teori namun dengan rugi kumparan nyata kedalaman terbatas yaitu ditentukan rasio R₁ terhadap impedansi resonansi tank R_p dari Buku 7 Bab 10 subbab C; contoh menghitung kedalaman untuk R₁ = 1 kiloohm dan R_p = 20 kiloohm yaitu |H| minimum sekitar 0,048 atau −26 dB bukan tak hingga; dan latihan menghitung kedalaman notch tiga kombinasi R₁ dan R_p. Kedalaman: tiga latihan kedalaman dengan satu pembahasan tank ideal versus nyata. Notasi: Z_t ohm kompleks; R_p kiloohm dari konversi rugi; kedalaman dB dan rasio; konstruksi dinyatakan eksplisit sebelum angka. Asumsi dan batas: contoh untuk konstruksi pembagi seri-tank shunt; konstruksi penyisip seri kedalamannya ditentukan pembebanan sisi keluaran yang prosedurnya Bab 14. Kesalahan umum: menjanjikan notch tak hingga pada rancangan padahal DCR kumparan membatasinya. Keterkaitan: memakai Buku 7 Bab 10 subbab C dan Bab 2 subbab C; perancangan subbab D; pembebanan Bab 14 subbab C.
+
+</details>
+
+<details>
+<summary>D. Merancang Penolak Frekuensi Tertentu, misalnya Dengung 50 Hz</summary>
+
+**Brief:** Tujuan: pembaca dapat merancang notch penolak dengung jaringan dengan komponen nyata. Cakupan: kasus menolak dengung 50 Hz pada jalur sinyal ukur dengan impedansi sumber 1 kiloohm; perhitungan f₀ = 50 Hz menuntut LC = 1/(4π² × 2500) sekitar 1,01 × 10⁻⁵; pemilihan L = 10 H sebagai induktor inti besar yang realistis untuk frekuensi rendah lalu C = 1,01 µF dibulatkan 1 µF baku dan f₀ nyata sekitar 50,3 Hz; pemeriksaan DCR kumparan induktor besar yang khas beberapa ratus ohm sehingga R_p nyata terbatas dan kedalaman notch dihitung ulang dari pola subbab C menjadi sekitar −20 dB; penilaian bahwa kedalaman itu cukup untuk mengurangi dengung 100 kali tegangan menjadi sekitar 10 kali; pertimbangan praktis bahwa induktor 10 H besar dan mahal sehingga alternatif notch aktif dirujuk ke berkas Elektronika Analog sebagai di luar buku ini; dan latihan merancang notch 150 Hz untuk harmonisa ketiga. Kedalaman: satu kasus penuh enam langkah dan satu latihan harmonisa. Notasi: L henry; C mikrofarad; DCR ohm; kedalaman dB; frekuensi harmonisa = orde × 50 Hz. Asumsi dan batas: latihan harmonisa 150 Hz hanya penolakan frekuensi tunggal pasif; analisis spektral harmonisa sistem menjadi Buku 11 dan trap daya Buku 11 Bab 12. Kesalahan umum: merancang notch 50 Hz dengan L kecil dan C raksasa tanpa memeriksa ketersediaan dan DCR-nya. Keterkaitan: memakai subbab B dan C; trap daya sistem Buku 11 Bab 12; notch aktif berkas Elektronika Analog; toleransi f₀ pola Buku 7 Bab 15 subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Perancangan Filter Tolak Pita dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan perancangan tolak pita lebar utuh sebagai pembanding notch sempit. Cakupan: kasus menolak pita 800 Hz sampai 1250 Hz yaitu pita pengganggu nada tengah pada jalur sinyal audio dengan sumber 10 kiloohm; spesifikasi dinyatakan sebagai f₀ tengah geometris √(800 × 1250) = 1000 Hz dan BW = 450 Hz sehingga Q = 2,2 yaitu rendah dan sengaja karena pita lebar; pemilihan konstruksi tank seri disisipkan dengan L = 100 mH lalu C = 1/(4π² × 10⁶ × 0,1) sekitar 253 nF dibulatkan 250 nF; perhitungan R total untuk Q = 2,2 yaitu R = ω₀L/Q = 628/2,2 sekitar 285 ohm yang diwujudkan DCR kumparan ditambah resistor seri; verifikasi eksak |H| pada 800 Hz dan 1250 Hz melalui bentuk baku Bab 10 subbab C pola dual yaitu keduanya sekitar 0,7 terhadap pita lolos dan di f₀ sekitar 0,09 atau −21 dB; penilaian bentuk lembah lebar yang sesuai spesifikasi; dan latihan merancang tolak pita 100 sampai 200 Hz. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: f₀ tengah geometris dinyatakan rumusnya; BW hertz; Q rendah 2,2 dua desimal; |H| tiga titik verifikasi. Asumsi dan batas: Q rendah sehingga BW = f₀/Q dipakai dengan bentuk eksak verifikasi karena hampiran simetris meleset; rugi kumparan sudah termasuk dalam R total. Kesalahan umum: mengejar Q tinggi untuk spesifikasi pita lebar sehingga lembahnya terlalu sempit dan tepi spesifikasi lolos. Keterkaitan: merangkum Bab 11 dengan alat Bab 10 subbab C; kontras notch subbab B; verifikasi eksak pola Bab 7 subbab E; aplikasi audio Bab 15 subbab C.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Orde Filter dan Kemiringan Roll-off</strong></summary>
+
+**Fokus bab:** Hubungan orde filter dengan kemiringan roll-off dan perilaku kaskade dua filter pasif.
+
+**Capaian bab:** Pembaca mampu menentukan orde dari topologi, menyatakan roll-off dB per dekade, dan menganalisis kaskade dengan efek pembebanan.
+
+**Batas bab:** Kaskade pasif orde satu dan dua; filter aktif orde tinggi milik berkas Elektronika Analog sesuai batas buku.
+
+<details>
+<summary>A. Definisi Orde Filter dari Jumlah Elemen Penyimpan Energi</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan orde filter dari topologinya. Cakupan: definisi orde sebagai jumlah elemen penyimpan energi independen yaitu L dan C yang keadaan awalnya bebas; contoh bahwa RC dan RL orde satu, RLC seri atau paralel orde dua, dan tangga LC berulang berorde sebanyak elemennya; penjelasan independen yaitu dua kapasitor yang selalu bertegangan sama dihitung satu karena tidak bebas; hubungan orde dengan pangkat tertinggi jω pada penyebut H sesuai Bab 2 subbab D; pernyataan bahwa orde menentukan jumlah titik belok maksimum pada Bode; dan latihan menentukan orde lima topologi. Kedalaman: lima latihan penentuan orde dengan alasan independensi. Notasi: orde bilangan bulat; elemen penyimpan energi L dan C dihitung eksplisit; pangkat penyebut sebagai pemeriksaan silang. Asumsi dan batas: definisi untuk rangkaian pasif linier; sumber terkendali dapat mengubah orde tampak yang analisisnya milik Buku 4 dan berkas Elektronika Analog. Kesalahan umum: menghitung semua L dan C tanpa memeriksa independensi sehingga orde tertaksir terlalu tinggi. Keterkaitan: memakai Bab 2 subbab D; roll-off per orde subbab B; kaskade sebagai penambah orde subbab C.
+
+</details>
+
+<details>
+<summary>B. Roll-off Orde Satu −20 dB per Dekade dan Orde Dua −40 dB per Dekade</summary>
+
+**Brief:** Tujuan: pembaca dapat menyatakan dan memakai kemiringan roll-off baku tiap orde. Cakupan: pernyataan roll-off orde satu −20 dB per dekade dari pola Bab 3 subbab E dan orde dua −40 dB per dekade sebagai kelipatannya; penjelasan bahwa tiap kutub menyumbang −20 dB per dekade di atas frekuensi belokannya sesuai Bab 6 subbab C; padanan oktaf yaitu sekitar −6 dB per oktaf untuk orde satu dan −12 dB per oktaf untuk orde dua; contoh menghitung atenuasi 2 dekade di atas f_c untuk kedua orde yaitu −40 dB melawan −80 dB; penafsiran bahwa orde dua mencapai penolakan sama dengan jarak setengahnya dalam dekade; dan latihan menghitung roll-off dan atenuasi empat kasus. Kedalaman: empat latihan dengan padanan oktaf. Notasi: roll-off dB per dekade dan dB per oktaf dinyatakan berpasangan; jarak dekade log₁₀(f/f_c); atenuasi kumulatif dB. Asumsi dan batas: kemiringan penuh baru tercapai jauh dari belokan; di sekitar f_c berlaku koreksi Bab 7 subbab B dan C. Kesalahan umum: memakai −40 dB per dekade sudah sejak f_c padahal antara belokan pertama dan kedua kemiringannya bertahap. Keterkaitan: memakai Bab 6 subbab C dan Bab 7 subbab C; perbandingan rancangan subbab E; kaskade pembentuk orde dua subbab C.
+
+</details>
+
+<details>
+<summary>C. Mengkaskade Dua Filter Orde Satu dan Efek Saling Membebani</summary>
+
+**Brief:** Tujuan: pembaca dapat menganalisis kaskade dua filter pasif dengan memperhitungkan saling pembebanan. Cakupan: harapan naif bahwa kaskade dua RC identik memberi −40 dB per dekade dan H total kuadrat H satuan; kenyataan bahwa tingkat kedua membebani tingkat pertama sehingga H total bukan kuadrat dan wajib dihitung dari impedansi gabungan; prosedur benar yaitu tulis satu H untuk seluruh rangkaian dengan analisis simpul atau reduksi Buku 3 Bab 9 dan Buku 4, bukan mengalikan H terpisah; contoh kuantitatif dua RC dengan R = 10 kiloohm dan C = 10 nF yang cut-off efektifnya bergeser dan gain pita tengah turun terhadap harapan kuadrat; strategi meminimalkan pembebanan yaitu buat impedansi tingkat kedua jauh lebih besar dari tingkat pertama atau pakai penyangga aktif yang dirujuk ke berkas Elektronika Analog; dan latihan menghitung H total kaskade RC-RC dengan analisis simpul. Kedalaman: satu latihan analisis simpul kaskade penuh. Notasi: H total dinyatakan fungsi jω hasil analisis; pergeseran cut-off dinyatakan persen terhadap satuan; impedansi tingkat ohm. Asumsi dan batas: kaskade pasif selalu saling membebani kecuali dirancang berimpedansi timpang; penyangga aktif solusi terbaik namun di luar batas buku. Kesalahan umum: mengalikan dua H satuan lalu melaporkan roll-off −40 dB per dekade dengan cut-off tak bergeser. Keterkaitan: memakai Bab 4 subbab D syarat kaskade dan reduksi Buku 3 Bab 9; efek umum pembebanan Bab 14; contoh perbandingan subbab E.
+
+</details>
+
+<details>
+<summary>D. Batas Cakupan: Filter Aktif Orde Tinggi Milik Berkas Elektronika Analog</summary>
+
+**Brief:** Tujuan: pembaca dapat mengetahui dengan tegas mengapa dan di mana pembahasan filter aktif berhenti di buku ini. Cakupan: pernyataan batas bahwa kaskade pasif orde tinggi praktis buntu karena saling pembebanan subbab C dan rugi sisip sehingga solusi nyata di industri adalah filter aktif dengan op-amp yang mengisolasi tingkat dan memberi gain; penegasan bahwa op-amp, topologi Sallen-Key, filter aktif orde tinggi, dan sintesisnya berada di berkas Elektronika Analog dan tidak dibahas di seri buku ini; apa yang tetap milik buku ini yaitu seluruh bahasa H(jω), dB, Bode, dan konsep orde yang justru dipakai berkas tersebut; contoh satu kalimat pembeda yaitu filter pasif tidak dapat memberi |H| &gt; 1 sedangkan aktif dapat; dan latihan mengklasifikasikan lima kebutuhan ke buku ini atau berkas Elektronika Analog. Kedalaman: lima latihan klasifikasi cakupan. Notasi: istilah op-amp dan Sallen-Key disebut sebagai penanda berkas tujuan tanpa rincian; |H| &gt; 1 ditulis dengan entitas &gt; sesuai konvensi. Asumsi dan batas: pagar cakupan ini mengikat seluruh buku; rujukan silang diberikan agar pembaca tahu arah lanjutnya. Kesalahan umum: mencoba merancang filter aktif di dalam cakupan buku ini sehingga melampaui batas seri. Keterkaitan: memakai Bab 2 dan Bab 4 sebagai bekal lintas berkas; pembebanan subbab C sebagai alasan batas; aplikasi pasif tetap Bab 13 dan Bab 15.
+
+</details>
+
+<details>
+<summary>E. Contoh Perbandingan Roll-off Dua Rancangan dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat membandingkan dua rancangan penyaring melalui angka roll-off dan biaya masing-masing. Cakupan: kasus kebutuhan atenuasi sekurang-kurangnya 40 dB pada 10 kHz dari cut-off 1 kHz; rancangan pertama orde satu RC yang butuh jarak 2 dekade sehingga hanya mencapai −40 dB tepat di 100 kHz dan gagal di 10 kHz yang baru −20 dB; rancangan kedua kaskade dua RC dengan analisis simpul subbab C yang mencapai sekitar −32 dB di 10 kHz dengan pembebanan diperhitungkan dan masih kurang; rancangan ketiga RLC lolos bawah orde dua dengan Q sekitar 0,707 yang mencapai −40 dB di 10 kHz; perbandingan biaya yaitu orde dua pasif butuh induktor yang besar dan ber-DCR melawan RC yang murah; keputusan memilih orde dua RLC dengan catatan induktor atau menerima filter aktif di luar buku; dan latihan menilai satu kebutuhan atenuasi lain terhadap tiga rancangan. Kedalaman: satu latihan penilaian tiga rancangan. Notasi: atenuasi dB eksak dari rumus per rancangan; jarak dekade dinyatakan; Q orde dua 0,707 disebut sebagai respons datar maksimal tanpa puncak. Asumsi dan batas: angka kaskade memakai H gabungan hasil analisis bukan kuadrat naif; orde dua RLC dihitung dari bentuk baku Bab 10 subbab C pola dual. Kesalahan umum: membandingkan rancangan memakai asumsi kuadrat naif sehingga kaskade tampak setara RLC. Keterkaitan: merangkum subbab A sampai C; bentuk baku Bab 10 subbab C; keputusan komponen nyata Bab 15 subbab D.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Filter Tangga (Ladder) Sederhana dan Atenuasinya</strong></summary>
+
+**Fokus bab:** Filter tangga RC berulang: topologi, atenuasi bertingkat, efek pembebanan antarbagian, dan penerapan sebagai penapis riak pasif.
+
+**Capaian bab:** Pembaca mampu menghitung atenuasi total filter tangga, meminimalkan saling pembebanan, dan merancang penapis riak sederhana.
+
+**Batas bab:** Sesuai putusan verifikasi, subbab penerapan catu daya di bab ini HANYA membahas filter pasif penyaring riak; perancangan penyearah, pemilihan dioda, dan regulasi tegangan TIDAK dibahas dan milik berkas Elektronika Daya; analisis harmonisa sistem milik Buku 11.
+
+<details>
+<summary>A. Topologi Tangga RC Berulang dan Perilakunya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenal struktur filter tangga dan perilaku umum yang membedakannya dari kaskade terpisah. Cakupan: deskripsi struktur yaitu rangkaian seri resistor dan shunt kapasitor yang diulang beberapa bagian menyerupai tangga; perilaku umum bahwa tiap bagian menambah kemiringan dan atenuasi total tumbuh lebih cepat daripada satu bagian; penegasan perbedaan mendasar dari kaskade terpisah yaitu bagian-bagian tangga saling membebani secara erat sehingga tidak dapat dihitung sebagai perkalian H bebas; pengenalan sebutan filter tangga RC dan padanan LC yang induktif untuk arus besar; contoh menyebut jumlah bagian dua dan tiga sebagai kasus yang dianalisis bab ini; dan latihan menggambar verbal struktur tangga tiga bagian beserta titik keluarannya. Kedalaman: satu latihan deskripsi struktur dengan penamaan bagian. Notasi: bagian tangga dinamai bagian 1, 2, dan 3 dari sumber; R dan C per bagian boleh berbeda nilai dinyatakan indeks; struktur verbal karena skema gambar tidak dipakai. Asumsi dan batas: tangga linier pasif; jumlah bagian lebih dari tiga mengikuti pola analisis yang sama namun aljabarnya panjang dan biasa dibantu simulasi yang disebut sebagai praktik lanjut. Kesalahan umum: menganalisis tangga sebagai kaskade H terpisah sehingga atenuasi total tertaksir jauh terlalu besar. Keterkaitan: memakai Bab 12 subbab C sebagai peringatan pembebanan; perhitungan benar subbab B; penerapan riak subbab D.
+
+</details>
+
+<details>
+<summary>B. Menghitung Atenuasi Total melalui Fungsi Alih Bertingkat</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung atenuasi total tangga dengan analisis rangkaian utuh. Cakupan: prosedur benar yaitu perlakukan seluruh tangga sebagai satu rangkaian dan tulis H total dengan analisis simpul berantai atau reduksi bertahap dari ujung keluaran ke sumber memakai impedansi gabungan Buku 3 Bab 9; contoh tangga dua bagian dengan R dan C sama yang H totalnya dihitung pada satu frekuensi tinggi sehingga atenuasinya mendekati −40 dB per dekade kuadratik namun dengan konstanta yang tergeser pembebanan; pemeriksaan hasil dengan menghitung impedansi masuk tiap simpul dari belakang ke depan sebagai verifikasi bertahap; pernyataan bahwa untuk frekuensi jauh di atas cut-off tiap bagian atenuasi total mendekati jumlah dB bagian sebagai limit asimtotik; contoh angka limit untuk tiga bagian yaitu −60 dB per dekade; dan latihan menghitung atenuasi tangga dua bagian pada satu frekuensi. Kedalaman: satu latihan analisis berantai penuh. Notasi: H total fungsi jω; impedansi simpul ohm dihitung dari belakang; atenuasi dB; limit asimtotik dinyatakan syaratnya. Asumsi dan batas: perhitungan eksak per frekuensi; bentuk kurva penuh digambar titik per titik mengikuti Bab 7 subbab E. Kesalahan umum: menjumlahkan dB bagian pada frekuensi dekat cut-off di mana syarat limit belum berlaku. Keterkaitan: memakai reduksi Buku 3 Bab 9 dan Bab 12 subbab C; efek pembebanan subbab C; penerapan subbab D dan contoh angka subbab E.
+
+</details>
+
+<details>
+<summary>C. Efek Pembebanan Antarbagian dan Cara Meminimalkannya</summary>
+
+**Brief:** Tujuan: pembaca dapat mengenali dan mengurangi saling pembebanan antarbagian tangga. Cakupan: mekanisme bahwa kapasitor shunt bagian berikut menjadi beban bagi resistor seri bagian sebelumnya sehingga tegangan simpul turun dan cut-off efektif bergeser; kuantifikasi bahwa untuk R dan C identik pergeseran dan penurunan gain tiap sambungan signifikan sesuai contoh subbab B; cara meminimalkan pertama yaitu taper impedansi yaitu buat R bagian berikut makin besar atau C makin kecil ke arah keluaran sehingga beban ringan; cara kedua yaitu menerima pembebanan dan menghitung tangga sebagai kesatuan yang justru lazim pada perancangan nyata; cara ketiga penyangga aktif antarbagian yang dirujuk ke berkas Elektronika Analog sesuai pagar Bab 12 subbab D; dan latihan menilai tiga susunan R bertangga dari sisi pembebanan. Kedalaman: tiga latihan penilaian susunan taper. Notasi: taper dinyatakan arah perubahan R dan C per bagian; pergeseran cut-off persen; penyangga disebut sebagai konsep rujukan tanpa rincian. Asumsi dan batas: taper mengurangi pembebanan namun menaikkan impedansi keluaran yang konsekuensinya Bab 14 subbab B; tidak ada solusi pasif tanpa kompromi. Kesalahan umum: memakai R dan C identik lalu menganalisis dengan H perkalian bebas sehingga hasil meleset dua arah. Keterkaitan: memakai Bab 12 subbab C dan Bab 14; taper diterapkan pada contoh subbab E; penyangga berkas Elektronika Analog.
+
+</details>
+
+<details>
+<summary>D. Merancang Penapis Riak Catu Daya Sederhana (rujukan Buku 11 untuk harmonisa sistem)</summary>
+
+**Brief:** Tujuan: pembaca dapat merancang penapis riak pasif sederhana pada keluaran catu daya dalam pagar cakupan yang tegas. Cakupan: pagar tegas sesuai putusan verifikasi bahwa subbab ini HANYA merancang filter pasif penyaring riak sedangkan perancangan penyearah, pemilihan dioda, dan regulasi tegangan adalah milik berkas Elektronika Daya dan tidak dibahas di sini; kasus merancang penapis tangga RC dua bagian untuk menekan riak 100 Hz pada beban 10 kiloohm dengan target atenuasi 40 dB; pemilihan f_c bagian sekitar 10 Hz melalui R = 10 kiloohm dan C = 1,6 µF per bagian dengan taper R bagian kedua 100 kiloohm dan C 160 nF agar pembebanan ringan; perhitungan atenuasi total pada 100 Hz dengan analisis subbab B yaitu sekitar −38 dB lalu penyesuaian C ke 2,2 µF sehingga target tercapai sekitar −41 dB; catatan bahwa arus beban besar membuat RC tidak efisien karena jatuh tegangan searah pada R sehingga untuk daya besar dipakai tangga LC yang tegangan searahnya hampir tak terpengaruh; rujukan bahwa riak sebagai harmonisa dan analisis spektralnya milik Buku 11 Bab 2 dan dampak sistemnya Buku 11 Bab 12; dan latihan merancang penapis LC sederhana untuk beban arus lebih besar. Kedalaman: satu latihan perancangan LC dengan alasan pemilihan. Notasi: riak hertz kelipatan frekuensi jaringan; atenuasi dB; jatuh tegangan searah pada R dinyatakan I_beban × R; L henry untuk tangga LC. Asumsi dan batas: keluaran penyearah dianggap sumber riak yang sudah ada tanpa dirancang di sini; regulasi tegangan dan pemilihan dioda tegas di luar pagar. Kesalahan umum: memilih RC untuk beban arus besar tanpa menghitung jatuh tegangan searah pada R. Keterkaitan: memakai subbab A sampai C; pagar penyearah ke berkas Elektronika Daya; harmonisa riak Buku 11 Bab 2 dan Bab 12; aplikasi penyaringan Bab 15 subbab A.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Atenuasi Filter Tangga dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan perhitungan atenuasi satu tangga nyata dan membandingkannya dengan taksiran naif. Cakupan: kasus tangga tiga bagian R = 10 kiloohm dan C = 10 nF identik dengan beban 100 kiloohm pada frekuensi uji 10 kHz; perhitungan eksak dengan reduksi dari belakang yaitu impedansi simpul ketiga sekitar 9,2 kiloohm paralel reaktansi, dilanjutkan simpul kedua dan pertama sehingga H total diperoleh; hasil eksak atenuasi sekitar −48 dB; taksiran naif tiga bagian bebas yaitu 3 × −20 dB = −60 dB sehingga taksiran meleset 12 dB karena pembebanan; pembahasan sumber selisih yaitu impedansi antar simpul yang sebanding bukan timpang; perancangan ulang cepat dengan taper R = 10, 33, 100 kiloohm yang mengurangi selisih menjadi sekitar 3 dB; dan latihan menghitung atenuasi eksak tangga dua bagian bertaper. Kedalaman: satu latihan eksak dengan pembanding naif. Notasi: impedansi simpul kiloohm; atenuasi dB eksak dan naif dibandingkan eksplisit; taper dinyatakan deret R. Asumsi dan batas: frekuensi uji tunggal; kurva penuh memerlukan sapuan perhitungan atau ukur yang menjadi Buku 12 Bab 5. Kesalahan umum: memakai taksiran naif untuk keputusan spesifikasi sehingga margin rancangan semu. Keterkaitan: merangkum Bab 13; pembebanan Bab 12 subbab C dan Bab 14; disiplin verifikasi eksak Bab 7 subbab E.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Impedansi Masukan, Impedansi Keluaran, dan Efek Pembebanan</strong></summary>
+
+**Fokus bab:** Dua impedansi terminal filter pasif dan konsekuensi pembebanan terhadap gain serta cut-off.
+
+**Capaian bab:** Pembaca mampu menghitung impedansi masukan dan keluaran filter, menilai efek pembebanan, dan menerapkan syarat perpindahan sinyal yang baik.
+
+**Batas bab:** Impedansi terminal pasif; model parameter jaringan dua pintu lengkap dan teorema perpindahan daya maksimum menjadi Buku 4 dan Buku 9.
+
+<details>
+<summary>A. Definisi Impedansi Masukan dan Cara Menghitungnya dari Terminal</summary>
+
+**Brief:** Tujuan: pembaca dapat menghitung impedansi masukan filter dari terminal masukannya. Cakupan: definisi Z_masuk sebagai impedansi yang terlihat di terminal masukan dengan seluruh unsur rangkaian di belakangnya ikut terhitung; prosedur menghitung yaitu reduksi bertahap dari ujung keluaran ke sumber memakai gabungan seri-paralel Buku 3 Bab 7 sampai Bab 9 dengan beban terpasang termasuk di dalamnya; contoh menghitung Z_masuk filter RC lolos bawah pada frekuensi rendah yaitu mendekati R dan pada frekuensi tinggi yaitu mendekati nol karena C menghubungsingkatkan; pernyataan bahwa Z_masuk bergantung frekuensi sehingga wajib disebut pada frekuensi kerja yang dimaksud; pengaruh Z_masuk kecil terhadap sumber yaitu membebani sumber dan menurunkan tegangan yang sampai ke filter; dan latihan menghitung Z_masuk tiga filter pada dua frekuensi. Kedalaman: tiga latihan dua frekuensi dengan reduksi dinyatakan langkahnya. Notasi: Z_masuk ohm kompleks dengan sudut; reduksi dari belakang ke depan sebagai prosedur baku; frekuensi evaluasi dinyatakan eksplisit. Asumsi dan batas: perhitungan dengan beban terpasang; tanpa beban hasilnya berbeda dan keduanya wajib dibedakan dalam laporan rancangan. Kesalahan umum: menghitung Z_masuk tanpa beban lalu memakainya untuk menilai pembebanan sumber pada kondisi terpasang. Keterkaitan: memakai Buku 3 Bab 7 sampai Bab 9; impedansi pasangannya subbab B; efek pembebanan subbab C.
+
+</details>
+
+<details>
+<summary>B. Definisi Impedansi Keluaran Filter Pasif dan Ketergantungannya pada Frekuensi</summary>
+
+**Brief:** Tujuan: pembaca dapat menentukan impedansi keluaran filter dan memahami akibatnya bagi beban. Cakupan: definisi Z_keluar sebagai impedansi yang terlihat dari terminal keluaran ke arah filter dengan sumber masukan dinolkan yaitu sumber tegangan diganti hubung singkat dan sumber arus dibuka sesuai prosedur Buku 4; contoh menghitung Z_keluar filter RC lolos bawah yaitu gabungan paralel R dan X_C sehingga pada frekuensi rendah mendekati R dan pada frekuensi tinggi mendekati nol; contoh lolos atas yang Z_keluar-nya paralel R dengan rangkaian seri sumber dan C; pernyataan bahwa Z_keluar yang berubah terhadap frekuensi membuat pembagian tegangan ke beban juga berubah dan inilah akar pergeseran kurva akibat pembebanan; kaitan dengan taper tangga Bab 13 subbab C bahwa impedansi keluaran besar adalah harga taper; dan latihan menghitung Z_keluar tiga filter pada dua frekuensi. Kedalaman: tiga latihan dengan penolakan sumber dinyatakan prosedurnya. Notasi: Z_keluar ohm; penolakan sumber didefinisikan pada kemunculan pertama; gabungan paralel dinyatakan rumus Buku 3 Bab 8. Asumsi dan batas: prosedur linier berlaku untuk pasif; untuk rangkaian dengan sumber terkendali prosedurnya mengikuti Buku 4 Bab 8 dan Buku 9. Kesalahan umum: lupa menolkan sumber sehingga Z_keluar terhitung salah besar. Keterkaitan: memakai Buku 4 prosedur terminal dan Buku 3 Bab 8; efek pada beban subbab C; syarat perpindahan subbab D.
+
+</details>
+
+<details>
+<summary>C. Efek Pembebanan: Pergeseran Gain dan Frekuensi Cut-off</summary>
+
+**Brief:** Tujuan: pembaca dapat mengkuantifikasi dua efek pembebanan yaitu turunnya gain dan bergesernya cut-off. Cakupan: efek pertama gain pita lolos turun menjadi pembagi Z_keluar dengan R_beban sesuai pola Bab 8 subbab E; efek kedua cut-off bergeser karena R efektif dalam konstanta waktu berubah menjadi gabungan sumber, filter, dan beban; contoh kuantitatif terpadu filter RC R = 10 kiloohm dengan sumber berimpedansi 2 kiloohm dan beban 20 kiloohm yaitu gain pita lolos 20/(12 + 20 × 12/32) sekitar 0,86 dan f_c bergeser dari 1592 Hz menjadi sekitar 1975 Hz karena R efektif paralel turun; prosedur rancangan benar yaitu hitung ulang H lengkap dengan sumber dan beban bukan tambahkan koreksi pada H tanpa beban; pernyataan bahwa seluruh contoh berbeban di bab-bab sebelumnya mengikuti prosedur ini; dan latihan menghitung kedua efek untuk tiga kombinasi sumber dan beban. Kedalaman: tiga latihan terpadu dua efek. Notasi: R efektif ohm gabungan dinyatakan rumusnya; gain rasio dan dB; pergeseran f_c hertz dan persen. Asumsi dan batas: sumber dan beban resistif; komponen reaktif keduanya menggeser juga fasa dan wajib masuk perhitungan penuh. Kesalahan umum: mengoreksi hanya gain tanpa cut-off sehingga kurva rancangan salah bentuk. Keterkaitan: memakai Bab 8 subbab E dan subbab A-B bab ini; penerapan pada tangga Bab 13 subbab C; syarat desain subbab D.
+
+</details>
+
+<details>
+<summary>D. Syarat Perpindahan Sinyal yang Baik antar Tingkat Rangkaian</summary>
+
+**Brief:** Tujuan: pembaca dapat menerapkan aturan praktis impedansi untuk sambungan antar tingkat yang baik. Cakupan: aturan praktis pertama yaitu Z_keluar tingkat penggerak jauh lebih kecil dari Z_masuk tingkat berikut agar gain hampir utuh dan cut-off tak bergeser; angka pedoman rasio sekurang-kurangnya satu berbanding sepuluh sebagai titik awal yang statusnya pedoman bukan hukum; aturan kedua untuk pengukuran yaitu impedansi alat ukur wajib jauh lebih besar dari impedansi rangkaian yang diukur agar pengukuran tidak mengubah yang diukur yang rinciannya Buku 12 Bab 2; kontras dengan perpindahan daya maksimum yang justru menuntut kesamaan impedansi dan menjadi topik Buku 9 sehingga dua tujuan ini tidak boleh tertukar; contoh menilai tiga sambungan tingkat baik atau buruk menurut aturan rasio; dan latihan menilai empat sambungan. Kedalaman: empat latihan penilaian dengan aturan yang dipakai disebut. Notasi: rasio impedansi dinyatakan penggerak terhadap berikut; pedoman satu berbanding sepuluh dinyatakan sebagai aturan praktis; daya maksimum disebut sebagai tujuan berbeda. Asumsi dan batas: aturan untuk sinyal tegangan; untuk daya dan antena berlaku konjugat yang menjadi Buku 9 dan di luar buku ini. Kesalahan umum: mengejar perpindahan daya maksimum pada sambungan sinyal tegangan sehingga gain justru anjlok. Keterkaitan: memakai subbab A sampai C; kontras daya maksimum Buku 9; impedansi alat ukur Buku 12 Bab 2; penerapan pada rancangan Bab 15.
+
+</details>
+
+<details>
+<summary>E. Contoh Perhitungan Efek Pembebanan dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyelesaikan analisis pembebanan penuh satu rantai dua filter. Cakupan: kasus filter lolos bawah RC f_c 1,6 kHz diikuti filter lolos atas RC f_c 20 Hz yang dirangkai langsung tanpa penyangga; langkah pertama menghitung Z_keluar lolos bawah pada frekuensi audio tengah 1 kHz yaitu paralel 10 kiloohm dengan X_C sekitar 15,9 kiloohm sehingga sekitar 6,1 kiloohm; langkah kedua Z_masuk lolos atas pada 1 kHz yaitu 1 kiloohm seri X_C 15,9 kiloohm sehingga sekitar 16 kiloohm; penilaian rasio 6,1 terhadap 16 yaitu sekitar 1 berbanding 2,6 yang melanggar pedoman 1 berbanding 10 sehingga sambungan buruk; perhitungan H total eksak dengan analisis simpul yang menunjukkan gain tengah sekitar 0,72 bukan hampir 1 dan kedua cut-off bergeser; rekomendasi perbaikan yaitu naikkan R lolos atas menjadi 100 kiloohm dengan C disesuaikan sehingga f_c tetap dan rasio menjadi sekitar 1 berbanding 100; dan latihan menganalisis satu rantai lain. Kedalaman: satu kasus penuh enam langkah dan satu latihan. Notasi: impedansi kiloohm pada frekuensi evaluasi dinyatakan; rasio pembebanan angka; gain eksak tiga desimal. Asumsi dan batas: evaluasi pada 1 kHz sebagai frekuensi tengah audio; analisis penuh semua frekuensi mengikuti kurva yang digambar titik per titik. Kesalahan umum: menilai sambungan hanya dari jenis filter tanpa menghitung impedansi pada frekuensi kerja. Keterkaitan: merangkum Bab 14 dengan bahan Bab 8 dan Bab 9; perbaikan menjadi pola rancangan Bab 15 subbab E; penyangga aktif dirujuk berkas Elektronika Analog.
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Aplikasi Filter Pasif: Penyaringan Riak dan Kopling Sinyal</strong></summary>
+
+**Fokus bab:** Studi kasus aplikasi: penyaringan riak, kopling kapasitif, pembagi jalur audio, kriteria pemilihan topologi, dan verifikasi rancangan.
+
+**Capaian bab:** Pembaca mampu merancang filter pasif untuk kebutuhan nyata, memilih topologi beralasan, dan memverifikasi rancangan titik per titik.
+
+**Batas bab:** Aplikasi pasif dalam pagar batas buku; penguat dan penyearah milik berkas Elektronika Analog dan Elektronika Daya; analisis harmonisa milik Buku 11.
+
+<details>
+<summary>A. Menyaring Riak Penyearah dengan Filter Lolos Bawah (gambaran; analisis harmonisa milik Buku 11)</summary>
+
+**Brief:** Tujuan: pembaca dapat merancang penyaring riak lolos bawah sebagai aplikasi dengan pagar cakupan yang jelas. Cakupan: pagar bahwa yang dirancang hanya filter pasifnya sedangkan penyearah penghasil riak milik berkas Elektronika Daya dan dekomposisi spektral riak sebagai deret harmonisa milik Buku 11 Bab 2; model kerja yaitu riak dianggap komponen sinusoidal pada kelipatan frekuensi jaringan yang amplitudonya data masukan; kasus menyaring riak 100 Hz sebesar −30 dB pada beban 47 kiloohm dengan memilih f_c = 10 Hz; perhitungan RC yaitu R = 10 kiloohm dan C = 1,59 µF dibulatkan 2,2 µF dengan f_c nyata 7,2 Hz; verifikasi atenuasi 100 Hz sekitar −22,9 dB yang kurang sehingga dinaikkan ke tangga dua bagian pola Bab 13 subbab D yang mencapai −41 dB; pemeriksaan jatuh tegangan searah pada R total untuk arus beban 1 mA yaitu sekitar 22 volt sehingga disimpulkan RC tak layak untuk beban ini dan dipilih LC; dan latihan memilih RC atau LC untuk dua arus beban. Kedalaman: dua latihan pemilihan dengan perhitungan jatuh tegangan. Notasi: riak hertz dan dB target; jatuh tegangan searah = I × R volt; L henry untuk LC; data riak sebagai masukan dinyatakan. Asumsi dan batas: amplitudo riak masukan dianggap diketahui dari pengukuran atau lembar data; perhitungan penyearahnya tegas di luar buku. Kesalahan umum: merancang RC untuk beban arus besar tanpa memeriksa jatuh tegangan searah. Keterkaitan: memakai Bab 13 subbab D dan Bab 5 subbab E; harmonisa riak Buku 11 Bab 2; penyearah berkas Elektronika Daya; kopling subbab B.
+
+</details>
+
+<details>
+<summary>B. Kopling Antar Tingkat dengan Kapasitor Seri sebagai Lolos Atas</summary>
+
+**Brief:** Tujuan: pembaca dapat merancang kapasitor kopling antar tingkat dengan kriteria frekuensi terendah sinyal. Cakupan: model yaitu kapasitor seri dengan resistansi masukan tingkat berikut sebagai filter lolos atas Bab 9 subbab E; kriteria rancangan yaitu f_c cukup di bawah frekuensi sinyal terendah agar pelemahan dan geseran fasa kecil dengan pedoman f_c sepersepuluh frekuensi terendah sebagai titik awal; kasus sinyal audio terendah 100 Hz pada resistansi masukan 47 kiloohm sehingga f_c target 10 Hz dan C = 1/(2π × 10 × 47 × 10³) sekitar 339 nF dibulatkan 470 nF baku; verifikasi pelemahan pada 100 Hz yaitu sekitar −0,5 dB dan fasa sekitar +5,7° yang dinilai tak terdengar untuk audio mono; pemeriksaan akibat kapasitor kopling terhadap transien penyalaan yaitu muatan awal yang disebut kualitatif dan rinciannya milik berkas transien; dan latihan merancang kopling untuk tiga pasangan frekuensi dan resistansi. Kedalaman: tiga latihan dengan verifikasi dB dan fasa. Notasi: C nanofarad atau mikrofarad baku; f_c dan frekuensi sinyal hertz; pelemahan dB; fasa derajat; pedoman sepersepuluh dinyatakan aturan praktis. Asumsi dan batas: resistansi masukan dianggap tetap terhadap frekuensi yang untuk transistor nyata tidak selalu benar dan menjadi catatan berkas Elektronika Analog. Kesalahan umum: memilih C dari harga terkecil yang tersedia lalu kehilangan nada rendah tanpa menyadari sebabnya. Keterkaitan: memakai Bab 9 subbab D sampai F; pembagi audio subbab C; verifikasi akhir subbab F.
+
+</details>
+
+<details>
+<summary>C. Memisahkan Jalur Frekuensi pada Pembagi Sinyal Audio (gambaran; penguat milik Elektronika Analog)</summary>
+
+**Brief:** Tujuan: pembaca dapat menjelaskan prinsip pembagi jalur frekuensi pasif dan merancang titik pisahnya. Cakupan: pagar bahwa penguat tiap jalur dan rancangan pengeras suara lengkap milik berkas Elektronika Analog dan berkas terkait sedangkan buku ini membahas filter pembaginya; prinsip yaitu satu sumber audio dipecah oleh lolos bawah untuk jalur nada rendah dan lolos atas untuk jalur nada tinggi dengan titik pisah frekuensi tunggal; kasus titik pisah 3 kHz dengan beban resistif pengganti 8 ohm per jalur; perhitungan L dan C untuk orde dua sederhana yaitu L = R/(2π × 3000) sekitar 424 µH dan C = 1/(2π × 3000 × 8) sekitar 6,6 µF; catatan bahwa beban pengeras suara nyata tidak resistif rata terhadap frekuensi sehingga titik pisah bergeser dan rancangan sejati memerlukan impedansi terukur yang statusnya perlu verifikasi per unit; pernyataan bahwa pembagi daya besar memakai induktor inti udara berarus besar yang rugi DCR-nya wajib masuk hitungan sesuai Buku 3 Bab 14; dan latihan menghitung L dan C untuk dua titik pisah lain. Kedalaman: dua latihan dengan catatan beban nyata. Notasi: titik pisah hertz; L mikrohenry atau milihenry; C mikrofarad; R beban ohm. Asumsi dan batas: beban resistif 8 ohm sebagai penyederhanaan pedagogis yang dinyatakan eksplisit; respons pengeras suara dan akustik di luar cakupan seri. Kesalahan umum: merancang pembagi dari rumus beban resistif lalu memasang pada pengeras suara nyata tanpa mengukur impedansinya. Keterkaitan: memakai Bab 8 dan Bab 9; model elemen nyata Buku 3 Bab 14; penguat dan akustik berkas Elektronika Analog; verifikasi subbab F.
+
+</details>
+
+<details>
+<summary>D. Kriteria Memilih Topologi Filter untuk Kebutuhan Tertentu</summary>
+
+**Brief:** Tujuan: pembaca dapat memakai kriteria pemilihan topologi sebagai pohon keputusan rancangan. Cakupan: kriteria berurutan yang disajikan senarai karena tabel dilarang yaitu pertama tentukan wilayah frekuensi yang ingin dilewatkan atau ditolak, kedua tentukan kemiringan roll-off yang dibutuhkan dari jarak dan atenuasi spesifikasi sesuai Bab 12 subbab E, ketiga periksa arus dan tegangan kerja karena daya besar menuntut LC dan sinyal kecil cukup RC, keempat periksa impedansi sumber dan beban untuk efek pembebanan Bab 14, dan kelima pilih orde dan topologi lalu verifikasi eksak; contoh penerapan kriteria pada tiga kebutuhan yaitu riak catu daya, kopling audio, dan penolak dengung yang masing-masing menunjuk LC tangga, RC lolos atas, dan notch; pernyataan bahwa kebutuhan gain atau cut-off sangat tajam mengarah ke filter aktif di luar buku; dan latihan menjalankan kriteria untuk empat kebutuhan. Kedalaman: empat latihan pohon keputusan dengan hasil topologi. Notasi: lima kriteria dinyatakan berurutan dan dirujuk babnya masing-masing; hasil pemilihan dinyatakan nama topologi. Asumsi dan batas: kriteria untuk pasif; bila langkah keempat gagal berulang kali karena pembebanan maka solusi penyangga aktif dirujuk ke berkas Elektronika Analog. Kesalahan umum: memulai dari topologi favorit baru mencari pembenaran spesifikasi. Keterkaitan: merangkum Bab 8 sampai Bab 14; penerapan pada kasus buku ini subbab A sampai C; studi kasus penuh subbab E.
+
+</details>
+
+<details>
+<summary>E. Contoh Perancangan Aplikasi Filter dengan Angka Nyata</summary>
+
+**Brief:** Tujuan: pembaca dapat menyaksikan satu perancangan aplikasi utuh yang menjalankan seluruh kriteria subbab D. Cakupan: kasus menyaring keluaran sensor suhu yang sinyalnya di bawah 5 Hz sementara derau jala 50 Hz dan harmonisanya mengganggu dengan sumber sensor 100 kiloohm dan beban pengukur 1 megaohm; kriteria pertama wilayah lolos bawah 5 Hz dengan penolakan 50 Hz; kriteria kedua atenuasi 50 Hz diminta 40 dB sehingga jarak satu dekade menuntut orde dua; kriteria ketiga arus mikroampere sehingga RC layak tanpa LC besar; kriteria keempat sumber 100 kiloohm sudah menjadi R filter dan beban 1 megaohm memenuhi rasio pembebanan baik; perancangan yaitu dua bagian RC dengan R = 100 kiloohm sumber dan C bagian pertama 33 nF serta bagian kedua dengan R tambahan 100 kiloohm dan C 33 nF yang f_c-nya sekitar 48 Hz lalu dianalisis eksak; hasil analisis simpul atenuasi 50 Hz sekitar −17 dB yang gagal karena f_c terlalu tinggi lalu dirancang ulang dengan f_c = 5 Hz memakai C = 330 nF sehingga atenuasi 50 Hz eksak sekitar −39 dB dan diputuskan cukup dengan margin spesifikasi 40 dB dinyatakan belum penuh serta dicatat perlu tahap ketiga atau revisi spesifikasi; dan latihan meneruskan rancangan ke tahap ketiga. Kedalaman: satu kasus penuh dengan iterasi gagal-rancang ulang dan satu latihan. Notasi: frekuensi sinyal dan derau hertz; C nanofarad; atenuasi dB eksak; putusan margin dinyatakan jujur. Asumsi dan batas: derau 50 Hz dimodelkan sinusoidal tunggal; harmonisa dan derau lebar pita penanganannya Buku 11 Bab 2. Kesalahan umum: menerima hasil iterasi pertama tanpa verifikasi eksak sehingga spesifikasi 40 dB diklaim palsu. Keterkaitan: merangkum Bab 5, Bab 12, Bab 13, dan Bab 14; verifikasi lengkapnya subbab F; pengukuran prototipe Buku 12 Bab 5 dan Bab 11.
+
+</details>
+
+<details>
+<summary>F. Verifikasi Rancangan melalui Perhitungan Titik Respons Frekuensi</summary>
+
+**Brief:** Tujuan: pembaca dapat menyusun laporan verifikasi rancangan filter sebagai penutup studi kasus. Cakupan: prosedur verifikasi lima titik baku yaitu 0,1 kali f_c, f_c, frekuensi spesifikasi, 10 kali f_c, dan satu titik jauh; penerapan pada rancangan subbab E yaitu titik 0,5 Hz gain sekitar −0,2 dB, 5 Hz sekitar −3 dB, 50 Hz sekitar −39 dB memenuhi atau tidak spesifikasi dinilai eksplisit, 500 Hz sekitar −79 dB, dan 5 kHz sekitar −119 dB; penyusunan kesimpulan verifikasi yang menyatakan status lulus, lulus dengan catatan, atau gagal beserta butir yang perlu verifikasi seperti toleransi kapasitor dan impedansi beban nyata; penegasan bahwa verifikasi hitung wajib dilanjutkan verifikasi ukur pada prototipe dengan prosedur Bab 1 subbab E dan alat Buku 12; kebiasaan mendokumentasikan asumsi dan angka mengikuti pola Buku 7 Bab 15 subbab F; dan latihan menyusun laporan verifikasi untuk rancangan subbab C pembagi audio. Kedalaman: satu latihan laporan verifikasi lima titik. Notasi: titik verifikasi dinyatakan rasio terhadap f_c; gain dB per titik; status putusan tiga nilai baku; butir perlu verifikasi ditandai eksplisit. Asumsi dan batas: verifikasi hitung memakai komponen ideal bernilai baku; selisih ukur-akibat toleransi menjadi bagian laporan sebagai butir terbuka. Kesalahan umum: menulis laporan lulus tanpa melampirkan angka titik sehingga putusan tak tertelusur. Keterkaitan: merangkum Bab 15 dan seluruh buku; pola dokumentasi Buku 7 Bab 15 subbab F; pengukuran Buku 12; buku ini ditutup simpulan setelah subbab ini.
+
+</details>
+
+</details>
+
+**Simpulan buku:** Respons frekuensi rangkaian pasif dijelaskan lengkap oleh fungsi alih H(jω) yang memuat magnitudo sebagai rasio amplitudo dan fasa sebagai pergeseran sudut. Bahasa desibel mengubah perkalian menjadi penjumlahan dan patokan −3 dB menyatukan titik cut-off dengan titik setengah daya resonansi. Diagram Bode menyajikan kurva melalui asimtot lurus −20 dB per dekade tiap kutub dengan koreksi 3 dB di titik belok, dan setiap gambar wajib diverifikasi dengan perhitungan titik per titik. Empat filter pasif dasar lahir dari dua elemen penyimpan energi: lolos bawah dan lolos atas orde satu dari RC atau RL, lolos pita dari resonansi seri, dan tolak pita dari resonansi paralel, masing-masing dengan prosedur rancangan dari spesifikasi frekuensi. Orde filter menentukan kemiringan roll-off, namun kaskade dan tangga pasif saling membebani sehingga analisisnya wajib sebagai rangkaian utuh, dan batas ini pula yang memisahkan wilayah buku ini dari filter aktif milik berkas Elektronika Analog. Impedansi masukan dan keluaran menjelaskan seluruh efek pembebanan dan menuntun syarat sambungan antar tingkat. Seluruh alat ini berujung pada aplikasi nyata penyaringan riak, kopling sinyal, dan pembagi jalur frekuensi yang rancangannya ditutup dengan verifikasi eksak dan dokumentasi asumsi. Buku 9 akan membawa analisis rangkaian ke kawasan frekuensi dengan alat transformasi yang lebih umum.
+
+</details>
