@@ -7,9 +7,11 @@
 
 **Prasyarat:** Aritmetika, aljabar dasar, pecahan, rasio, dan pembacaan grafik sederhana tingkat sekolah menengah.
 
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 dengan aritmetika, aljabar, dan grafik dasar; tidak ada pemisahan pengayaan khusus, karena hukum Newton, persamaan gerak, dan kalkulus baru dimulai pada buku berikutnya.
+
 **Capaian pembelajaran:** Pembaca mampu memilih model; merancang dan menganalisis pengukuran sederhana; mengubah satuan dan menguji dimensi; melaporkan ketidakpastian; menguraikan vektor; serta memeriksa kewajaran hasil.
 
-**Batas cakupan:** Belum membahas hukum Newton, persamaan gerak, kalkulus, produk titik/silang sebagai alat hitung, atau klaim bahwa semua benda nyata memenuhi model ideal. Standar produksi seluruh seri: setiap Brief yang meminta hitungan wajib mengarahkan penulis mendefinisikan simbol dan konvensi tanda, menyatakan asumsi serta batas model, memakai satuan SI pada data/hasil, dan memeriksa dimensi; semua besaran numerik pada contoh harus disertai satuan.
+**Batas cakupan:** Belum membahas hukum Newton, persamaan gerak, kalkulus, produk titik/silang sebagai alat hitung, atau klaim bahwa semua benda nyata memenuhi model ideal. Standar produksi seluruh seri: checklist berikut berlaku otomatis pada setiap Brief yang meminta hitungan sehingga tidak perlu diulang di tiap Brief, yaitu penulis wajib mendefinisikan simbol dan konvensi tanda, menyatakan asumsi serta batas model, memakai satuan SI pada data dan hasil, dan memeriksa dimensi; semua besaran numerik pada contoh harus disertai satuan. Khusus Brief yang memuat data numerik atau meminta hasil angka, Brief itu wajib menyebut eksplisit satuan SI data dan hasil serta pemeriksaan dimensinya.
 
 <details>
 <summary><strong>Bab 1: Mekanika Klasik: Sistem, Model, dan Asumsi</strong></summary>
@@ -90,7 +92,7 @@
 <details>
 <summary>D. Dimensi dan Homogenitas Persamaan</summary>
 
-**Brief:** Gunakan dimensi [panjang], [massa], dan [waktu] untuk menguji kesetaraan ruas serta menurunkan satuan besaran turunan. Tegaskan bahwa persamaan homogen secara dimensi belum tentu benar secara fisika atau memiliki koefisien yang tepat.
+**Brief:** Gunakan dimensi [panjang], [massa], dan [waktu] untuk menguji kesetaraan ruas serta menurunkan satuan besaran turunan. Tegaskan bahwa persamaan homogen secara dimensi belum tentu benar secara fisika atau memiliki koefisien yang tepat. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -235,7 +237,7 @@
 <details>
 <summary>E. Pemeriksaan Dimensi dan Estimasi</summary>
 
-**Brief:** Tutup pemecahan masalah dengan estimasi orde besaran, pemeriksaan dimensi, tanda, dan batas fisik yang masuk akal. Minta pembaca menandai data, asumsi, dan besaran yang dicari sebelum memasukkan angka.
+**Brief:** Tutup pemecahan masalah dengan estimasi orde besaran, pemeriksaan dimensi, tanda, dan batas fisik yang masuk akal. Minta pembaca menandai data, asumsi, dan besaran yang dicari sebelum memasukkan angka. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -666,6 +668,8 @@
 
 **Prasyarat:** Buku 1, terutama vektor satu sumbu, aljabar, satuan, dan grafik.
 
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 tanpa kalkulus formal, dengan kecepatan sesaat dibaca melalui grafik dan limit konseptual; tidak ada pengayaan terpisah karena gaya penyebab percepatan dan gerak multidimensi ditempatkan di Buku 3–4.
+
 **Capaian pembelajaran:** Pembaca mampu menganalisis gerak bertahap dan relatif satu dimensi, membaca grafik x–t/v–t, memakai persamaan untuk percepatan konstan, serta menilai estimasi dari data video atau sensor.
 
 **Batas cakupan:** Tidak menjelaskan gaya penyebab percepatan, gerak multidimensi, hambatan udara kuantitatif, atau kalkulus formal; kecepatan sesaat dikenalkan lewat grafik dan limit konseptual.
@@ -834,7 +838,7 @@
 <details>
 <summary>C. Persamaan Kecepatan dan Posisi</summary>
 
-**Brief:** Nyatakan v=v₀+at dan Δx=v₀t+½at² untuk percepatan konstan dengan t sebagai waktu yang berlalu sejak kondisi awal; definisikan sumbu, satuan, dan setiap simbol. Tunjukkan asalnya dari grafik v–t/kecepatan rata-rata, lalu cek dimensi tanpa memperluas ke percepatan berubah.
+**Brief:** Nyatakan v=v₀+at dan Δx=v₀t+½at² untuk percepatan konstan dengan t sebagai waktu yang berlalu sejak kondisi awal; definisikan sumbu, satuan, dan setiap simbol. Tunjukkan asalnya dari grafik v–t/kecepatan rata-rata, lalu cek dimensi tanpa memperluas ke percepatan berubah. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -866,14 +870,14 @@
 <details>
 <summary>A. Medan Gravitasi Dekat Permukaan</summary>
 
-**Brief:** Perkenalkan g≈9,8 m/s² dekat permukaan Bumi sebagai pendekatan medan seragam pada rentang ketinggian kecil. Bedakan g dari berat mg; nyatakan hambatan udara diabaikan.
+**Brief:** Perkenalkan g≈9,8 m/s² dekat permukaan Bumi sebagai pendekatan medan seragam pada rentang ketinggian kecil. Bedakan g dari berat mg; nyatakan hambatan udara diabaikan. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
 <details>
 <summary>B. Jatuh dari Keadaan Diam</summary>
 
-**Brief:** Pilih arah positif dan gunakan v₀=0 bersama persamaan percepatan konstan untuk benda yang dilepas. Minta pembaca menentukan posisi, kecepatan, dan waktu dengan tanda konsisten serta memeriksa satuan.
+**Brief:** Pilih arah positif dan gunakan v₀=0 m/s bersama persamaan percepatan konstan untuk benda yang dilepas. Minta pembaca menentukan posisi, kecepatan, dan waktu dengan tanda konsisten serta memeriksa satuan.
 
 </details>
 
@@ -926,7 +930,7 @@
 <details>
 <summary>C. Waktu Berhenti</summary>
 
-**Brief:** Modelkan jeda sebagai v=0 selama interval namun posisi tetap; bedakan waktu berhenti dari waktu tempuh aktif.
+**Brief:** Modelkan jeda sebagai v=0 m/s selama interval namun posisi tetap; bedakan waktu berhenti dari waktu tempuh aktif. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -1325,6 +1329,8 @@
 
 **Prasyarat:** Buku 1 dan 2; komponen vektor, trigonometri, grafik, serta persamaan percepatan konstan.
 
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 tanpa kalkulus vektor formal; tidak ada pengayaan terpisah karena analisis gaya dan dinamika melingkar ditempatkan di Buku 4.
+
 **Capaian pembelajaran:** Pembaca mampu memodelkan posisi/kecepatan/percepatan dalam komponen; menganalisis proyektil dan gerak relatif pada kerangka Galilean; serta membedakan percepatan tangensial dan normal.
 
 **Batas cakupan:** Tidak menganalisis gaya penyebab lintasan, gerak relativistik, hambatan udara kuantitatif, atau gerak benda tegar berotasi; dinamika melingkar ditempatkan di Buku 4.
@@ -1415,7 +1421,7 @@
 <details>
 <summary>E. Peluncuran dan Pendaratan pada Ketinggian Berbeda</summary>
 
-**Brief:** Selesaikan persamaan y(t) untuk waktu pendaratan lalu substitusikan ke x(t), pilih akar waktu positif yang relevan. Minta diagram lintasan, pemeriksaan satuan, dan interpretasi apakah solusi berada dalam rentang model.
+**Brief:** Selesaikan persamaan y(t) untuk waktu pendaratan lalu substitusikan ke x(t), pilih akar waktu positif yang relevan. Minta diagram lintasan, pemeriksaan satuan, dan interpretasi apakah solusi berada dalam rentang model. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -1737,7 +1743,7 @@
 <details>
 <summary>E. Frekuensi dan Laju Putaran</summary>
 
-**Brief:** Hubungkan f=1/T dengan putaran per sekon serta rpm; konversi rpm ke Hz sebelum memakai v=ωr.
+**Brief:** Hubungkan f=1/T dengan putaran per sekon serta rpm; konversi rpm ke Hz sebelum memakai v=ωr. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -1983,6 +1989,8 @@
 **Posisi dalam seri:** Mengubah deskripsi kinematika Buku 2–3 menjadi analisis sebab gerak; menjadi dasar usaha-energi dan momentum.
 
 **Prasyarat:** Buku 1–3; aljabar, komponen vektor, grafik kinematika, dan percepatan.
+
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 dengan benda diperlakukan sebagai partikel; kerangka berotasi hanya diperkenalkan secara terbatas, sedangkan analisis gaya melalui metode energi, dinamika rotasi benda tegar, dan orbit gravitasi dibahas pada Buku 5–8.
 
 **Capaian pembelajaran:** Pembaca mampu menetapkan sistem, menggambar diagram benda bebas, menerapkan Hukum Newton, memodelkan gaya kontak, serta menganalisis gesekan, gaya hambat, gerak melingkar, dan gaya semu pada kerangka yang dinyatakan.
 
@@ -2643,6 +2651,8 @@
 
 **Prasyarat:** Buku 1–4; vektor, trigonometri, gaya, perpindahan, grafik, dan aljabar. Integral hanya dipakai sebagai jalur opsional bagi pembaca yang telah belajar kalkulus.
 
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 dan membaca kerja kontinu sebagai luas grafik tanpa kalkulus; pengayaan: penurunan berbasis integral bagi pembaca yang telah belajar kalkulus, dan integral tidak menjadi prasyarat jalur inti.
+
 **Capaian pembelajaran:** Pembaca mampu menghitung usaha gaya konstan/berubah sederhana, menerapkan teorema usaha-energi, menyusun energi potensial dan mekanik, melacak energi nonkonservatif, serta membedakan usaha, energi, dan daya.
 
 **Batas cakupan:** Sistem bermassa tetap dan kecepatan jauh di bawah c; kerja kontinu dapat dibaca sebagai luas grafik tanpa kalkulus, sedangkan integral tidak menjadi prasyarat jalur inti.
@@ -3301,6 +3311,8 @@
 **Posisi dalam seri:** Setelah Hukum Newton dan usaha-energi; menyediakan metode sistem yang kuat untuk tumbukan singkat dan interaksi banyak benda.
 
 **Prasyarat:** Buku 1–5; vektor, Hukum Newton, gaya-waktu, dan energi kinetik.
+
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 untuk sistem diskret bermassa tetap; pengayaan: perlakuan benda kontinu melalui integrasi bagi pembaca yang telah belajar kalkulus.
 
 **Capaian pembelajaran:** Pembaca mampu menghitung momentum dan impuls, menyatakan syarat kekekalan momentum, mengklasifikasikan tumbukan, serta menentukan gerak pusat massa dan hasil tumbukan 1D/2D.
 
@@ -3961,6 +3973,8 @@
 
 **Prasyarat:** Buku 1–6, khususnya vektor, Newton, usaha-energi, dan momentum; integral hanya diperlukan untuk distribusi massa kontinu jika dibahas.
 
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 dengan tabel hasil momen inersia untuk bentuk seragam; pengayaan: penurunan momen inersia melalui integral dm bagi pembaca yang telah belajar kalkulus.
+
 **Capaian pembelajaran:** Pembaca mampu memakai besaran sudut SI/radian, menghitung torsi dan momen inersia, menerapkan dinamika rotasi sumbu tetap, serta menganalisis keseimbangan dan gerak menggelinding.
 
 **Batas cakupan:** Fokus utama benda tegar dan sumbu tetap; gerak giroskopik, tensor inersia penuh, elastisitas benda, dan dinamika rotasi relativistik di luar cakupan.
@@ -4214,7 +4228,7 @@
 <details>
 <summary>B. Rumus Sumbu Sejajar</summary>
 
-**Brief:** Gunakan I=I_CM+Md² untuk sumbu sejajar melalui pusat massa dan cek satuan kg·m².
+**Brief:** Gunakan I=I_CM+Md² untuk sumbu sejajar melalui pusat massa dan cek satuan kg·m². Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -4619,6 +4633,8 @@
 **Posisi dalam seri:** Cabang gravitasi setelah dinamika dan energi (Buku 4–5) serta kinematika melingkar (Buku 3); Buku 6–7 dapat dipelajari berdampingan, tetapi bukan prasyarat jalur inti.
 
 **Prasyarat:** Buku 1–5; khususnya vektor, Hukum Newton, gerak melingkar, kerja-energi, dan aljabar akar. Kalkulus tidak wajib untuk jalur inti.
+
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 tanpa kalkulus untuk benda titik dan orbit Newtonian; pengayaan: turunan lengkap berbasis kalkulus, dinamika orbit dengan gangguan, dan manuver Hohmann.
 
 **Capaian pembelajaran:** Pembaca mampu menggunakan hukum gravitasi, medan dan potensial, pendekatan g dekat permukaan, kecepatan/periode orbit, hukum Kepler, dan kecepatan lepas dengan asumsi yang benar.
 
@@ -5364,7 +5380,7 @@
 <details>
 <summary>D. Periode Pegas-Massa</summary>
 
-**Brief:** Gunakan T=2π√(m/k) dan f=1/T untuk pegas ideal; tunjukkan ketergantungan pada m dan k serta ketiadaan amplitudo pada model linear. Periksa satuan dan batas massa pegas diabaikan.
+**Brief:** Gunakan T=2π√(m/k) dan f=1/T untuk pegas ideal; tunjukkan ketergantungan pada m dan k serta ketiadaan amplitudo pada model linear. Periksa satuan dan batas massa pegas diabaikan. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -5732,7 +5748,7 @@
 <details>
 <summary>D. Frekuensi Dasar dan Harmonik</summary>
 
-**Brief:** Gabungkan syarat batas dengan laju tali v untuk memperoleh f_n=nv/(2L); identifikasi f₁ sebagai frekuensi dasar dan n&gt;1 sebagai harmonik. Periksa satuan Hz dan nyatakan bahwa tegangan serta μ dianggap tetap.
+**Brief:** Gabungkan syarat batas dengan laju tali v untuk memperoleh f_n=nv/(2L); identifikasi f₁ sebagai frekuensi dasar dan n&gt;1 sebagai harmonik. Periksa satuan Hz dan nyatakan bahwa tegangan serta μ dianggap tetap. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -5940,6 +5956,8 @@
 
 **Prasyarat:** Buku 1–5; gaya, tekanan sebagai gaya per luas, energi, aljabar, massa jenis, dan luas penampang. Tidak memerlukan kalkulus untuk jalur inti; rumus aliran pipa/gaya hambat lanjutan disajikan beserta asumsi, bukan diturunkan dengan kalkulus. Pengayaan kestabilan terapung pada Bab 9 merujuk torsi statis Buku 7 dan tidak menjadi syarat jalur inti.
 
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 dengan rumus aliran beserta asumsinya tanpa kalkulus; pengayaan: derivasi berbasis distribusi umum yang memerlukan integral, sedangkan turbulensi tetap dibahas secara kualitatif.
+
 **Capaian pembelajaran:** Pembaca mampu menghitung tekanan dan gaya hidrostatik, menerapkan Pascal/Archimedes, memakai kontinuitas dan Bernoulli, mengukur laju, serta memilih model viskositas, gaya hambat, dan Reynolds sesuai domainnya.
 
 **Batas cakupan:** Mencakup hidrostatika, aliran ideal, dan pengantar kuantitatif fluida Newtonian pada kondisi terbatas; turbulensi dibahas secara kualitatif. Tidak menurunkan persamaan Navier–Stokes, memodelkan turbulensi secara rinci, atau membahas aliran kompresibel, MHD, fluida non-Newtonian, CFD, dan tegangan permukaan secara mendalam.
@@ -6115,7 +6133,7 @@
 <details>
 <summary>D. Hukum Torricelli</summary>
 
-**Brief:** Turunkan v≈√(2gh) dari Bernoulli untuk lubang kecil pada reservoir besar, dengan permukaan dan lubang pada tekanan sama serta kecepatan permukaan diabaikan; h adalah beda tinggi vertikal permukaan-lubang. Nyatakan v dalam m/s, cek dimensi, dan sebutkan batas model.
+**Brief:** Turunkan v≈√(2gh) dari Bernoulli untuk lubang kecil pada reservoir besar, dengan permukaan dan lubang pada tekanan sama serta kecepatan permukaan diabaikan; h adalah beda tinggi vertikal permukaan-lubang. Nyatakan v dalam m/s, cek dimensi, dan sebutkan batas model. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -6437,7 +6455,7 @@
 <details>
 <summary>D. Konversi Tekanan ke Debit</summary>
 
-**Brief:** Gunakan luas penampang dan kecepatan rata-rata untuk memperoleh Q dalam m³/s; cek dimensi.
+**Brief:** Gunakan luas penampang dan kecepatan rata-rata untuk memperoleh Q dalam m³/s; cek dimensi. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -6598,6 +6616,8 @@
 **Posisi dalam seri:** Sintesis mekanika lanjutan berbasis kalkulus setelah Buku 1–9; memberi cara sistematis menangani kendala dan koordinat kompleks, sedangkan Buku 10 tentang fluida tidak menjadi prasyarat.
 
 **Prasyarat:** Buku 1–9, kalkulus diferensial dan integral satu variabel, turunan parsial dasar, aljabar vektor, serta pengantar persamaan diferensial; prinsip variasi aksi diajarkan pada buku ini. Aljabar linear dasar hanya diperlukan untuk pengayaan moda normal multidimensi di Bab 10. Pembaca yang tidak memenuhi prasyarat kalkulus tidak perlu mengambil Buku 11; Buku 10 tetap merupakan cabang terapan tersendiri.
+
+**Jalur inti dan pengayaan:** Jalur inti mengikuti Bab 1–14 dengan kalkulus satu variabel dan turunan parsial dasar; pengayaan: moda normal multidimensi pada Bab 10 yang memerlukan aljabar linear dasar, sedangkan formulasi Hamilton penuh, teori medan, dan metode numerik lanjut di luar cakupan.
 
 **Capaian pembelajaran:** Pembaca mampu memilih koordinat umum, menggunakan kerja virtual dan kendala, membangun Lagrangian, menurunkan Euler–Lagrange, menghubungkan simetri dengan besaran kekal, dan menilai kestabilan sederhana.
 
@@ -6820,7 +6840,7 @@
 <details>
 <summary>D. Audit Model dan Hasil</summary>
 
-**Brief:** Periksa satuan \(\mathcal{L}\) (energi, J), koordinat independen, kendala, kondisi awal, dan konsistensi dimensi hasil dengan Hukum Newton pada limit sederhana. Minta pembaca menyebut bagian yang bergantung pada kalkulus variasi.
+**Brief:** Periksa satuan \(\mathcal{L}\) (energi, J), koordinat independen, kendala, kondisi awal, dan konsistensi dimensi hasil dengan Hukum Newton pada limit sederhana. Minta pembaca menyebut bagian yang bergantung pada kalkulus variasi. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -6866,7 +6886,7 @@
 <details>
 <summary>D. Satuan Gaya Umum</summary>
 
-**Brief:** Periksa satuan Q_j bergantung apakah q_j berupa panjang atau sudut; torsi umum tidak selalu berdimensi newton.
+**Brief:** Periksa satuan Q_j bergantung apakah q_j berupa panjang atau sudut; torsi umum tidak selalu berdimensi newton. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 
@@ -7050,7 +7070,7 @@
 <details>
 <summary>D. Frekuensi Osilasi Kecil</summary>
 
-**Brief:** Untuk satu koordinat bermassa efektif m_eff, gunakan ω≈√(k_eff/m_eff) dan periksa satuan s⁻¹.
+**Brief:** Untuk satu koordinat bermassa efektif m_eff, gunakan ω≈√(k_eff/m_eff) dan periksa satuan s⁻¹. Sebagai pengayaan multidimensi, perluas ke sistem terkopel: susun matriks massa dan kekakuan dari ekspansi kuadratik, selesaikan persamaan eigen untuk memperoleh moda normal beserta spektrum frekuensinya, lalu hubungkan jumlah moda dengan jumlah derajat kebebasan; batasi pada dua atau tiga derajat kebebasan dengan aljabar linear dasar. Lengkapi juga dengan definisi simbol dan konvensi tanda, asumsi serta batas model, satuan SI pada data dan hasil, dan pemeriksaan dimensi.
 
 </details>
 

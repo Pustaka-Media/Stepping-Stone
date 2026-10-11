@@ -244,7 +244,7 @@ KDP memiliki kebijakan zero-tolerance untuk konten yang bertujuan mengiklan, mem
 ### Tabel
 
 - Jangan ada 1 pun tabel di naskah.
-- di chat, instruksi / laporan = boleh.
+- Di chat, instruksi/laporan=boleh.
 
 ### Konten Berulang, Hilang, dan Salah
 
