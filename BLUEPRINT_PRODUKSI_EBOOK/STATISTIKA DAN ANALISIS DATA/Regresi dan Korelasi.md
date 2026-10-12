@@ -1,2 +1,0 @@
-# Regresi dan Korelasi
-
