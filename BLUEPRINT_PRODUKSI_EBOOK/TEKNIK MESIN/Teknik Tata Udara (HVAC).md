@@ -1,10 +1,6 @@
 # Teknik Tata Udara (HVAC)
 
-## Tujuan Katalog
-
-Ventilasi, distribusi udara, beban ruang, kualitas udara dalam ruang, kenyamanan termal, ducting, dan commissioning; siklus refrigerasi mendalam berada di Sistem Refrigerasi.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Dasar HVAC dalam Teknik Mesin
 2. Perhitungan beban pendinginan ruang dalam Teknik Mesin
@@ -18,7 +14,3 @@ Ventilasi, distribusi udara, beban ruang, kualitas udara dalam ruang, kenyamanan
 10. Efisiensi bangunan dalam Teknik Mesin
 11. Commissioning HVAC dalam Teknik Mesin
 12. Diagnosis sistem udara dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
