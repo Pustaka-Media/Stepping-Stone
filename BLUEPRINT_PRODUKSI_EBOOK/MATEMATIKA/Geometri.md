@@ -86,7 +86,7 @@
 </details>
 
 <details>
-<summary>BUKU 18 — Geometri Aljabar: Varietas, Pemetaan, dan Struktur Polinomial</summary>
+<summary>BUKU 18 — Varietas Aljabar: Pemetaan, Morfisme, dan Struktur Geometris</summary>
 
 </details>
 
@@ -96,7 +96,7 @@
 </details>
 
 <details>
-<summary>BUKU 20 — Geometri Diskrit dan Kombinatorika Geometris</summary>
+<summary>BUKU 20 — Geometri Diskrit: Titik, Garis, dan Struktur Insidensi</summary>
 
 </details>
 
