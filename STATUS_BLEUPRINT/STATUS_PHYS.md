@@ -17,11 +17,11 @@ Dokumen ini mencatat status blueprint ebook untuk kategori **Fisika** yang berad
 <details>
 <summary>Daftar status buku</summary>
 
-Daftar berikut mengikuti file Markdown yang tersedia di `BLUEPRINT_PRODUKSI_EBOOK/FISIKA/`. Setiap cabang memiliki tabel sendiri; judul disalin dari entri buku pada file sumber. Semua status diawali **Belum diverifikasi**.
+Daftar berikut mengikuti file Markdown yang tersedia di `BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/`. Setiap cabang memiliki tabel sendiri; judul disalin dari entri buku pada file sumber. Semua status diawali **Belum diverifikasi**.
 
 ### Akustik
 
-Sumber: [`Akustik.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Akustik.md)
+Sumber: [`Akustik.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Akustik.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Sumber: [`Akustik.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARE
 
 ### Astrofisika
 
-Sumber: [`Astrofisika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Astrofisika.md)
+Sumber: [`Astrofisika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Astrofisika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -107,7 +107,7 @@ Sumber: [`Astrofisika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA
 
 ### Dinamika
 
-Sumber: [`Dinamika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Dinamika.md)
+Sumber: [`Dinamika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Dinamika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -150,7 +150,7 @@ Sumber: [`Dinamika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 
 ### Elektromagnetisme
 
-Sumber: [`Elektromagnetisme.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Elektromagnetisme.md)
+Sumber: [`Elektromagnetisme.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Elektromagnetisme.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -193,7 +193,7 @@ Sumber: [`Elektromagnetisme.md`](https://github.com/pusakamediaid-dotcom/PANDUAN
 
 ### Fisika Atom
 
-Sumber: [`Fisika Atom.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Atom.md)
+Sumber: [`Fisika Atom.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Atom.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -237,7 +237,7 @@ Sumber: [`Fisika Atom.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA
 
 ### Fisika Medis
 
-Sumber: [`Fisika Medis.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Medis.md)
+Sumber: [`Fisika Medis.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Medis.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -280,7 +280,7 @@ Sumber: [`Fisika Medis.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJ
 
 ### Fisika Modern
 
-Sumber: [`Fisika Modern.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Modern.md)
+Sumber: [`Fisika Modern.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Modern.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -323,7 +323,7 @@ Sumber: [`Fisika Modern.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KER
 
 ### Fisika Nuklir
 
-Sumber: [`Fisika Nuklir.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Nuklir.md)
+Sumber: [`Fisika Nuklir.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Nuklir.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -366,7 +366,7 @@ Sumber: [`Fisika Nuklir.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KER
 
 ### Fisika Partikel
 
-Sumber: [`Fisika Partikel.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Partikel.md)
+Sumber: [`Fisika Partikel.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Partikel.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -409,7 +409,7 @@ Sumber: [`Fisika Partikel.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_K
 
 ### Fisika Plasma
 
-Sumber: [`Fisika Plasma.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Plasma.md)
+Sumber: [`Fisika Plasma.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Plasma.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -452,7 +452,7 @@ Sumber: [`Fisika Plasma.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KER
 
 ### Fisika Statistik
 
-Sumber: [`Fisika Statistik.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Statistik.md)
+Sumber: [`Fisika Statistik.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Statistik.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -495,7 +495,7 @@ Sumber: [`Fisika Statistik.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_
 
 ### Fisika Zat Padat
 
-Sumber: [`Fisika Zat Padat.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Fisika%20Zat%20Padat.md)
+Sumber: [`Fisika Zat Padat.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika%20Zat%20Padat.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -538,7 +538,7 @@ Sumber: [`Fisika Zat Padat.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_
 
 ### Geofisika
 
-Sumber: [`Geofisika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Geofisika.md)
+Sumber: [`Geofisika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Geofisika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -581,7 +581,7 @@ Sumber: [`Geofisika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_A
 
 ### Kinematika
 
-Sumber: [`Kinematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Kinematika.md)
+Sumber: [`Kinematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Kinematika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -624,7 +624,7 @@ Sumber: [`Kinematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_
 
 ### Mekanika Kuantum
 
-Sumber: [`Mekanika Kuantum.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Mekanika%20Kuantum.md)
+Sumber: [`Mekanika Kuantum.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Mekanika%20Kuantum.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -667,7 +667,7 @@ Sumber: [`Mekanika Kuantum.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_
 
 ### Mekanika
 
-Sumber: [`Mekanika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Mekanika.md)
+Sumber: [`Mekanika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Mekanika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -710,7 +710,7 @@ Sumber: [`Mekanika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 
 ### Optika
 
-Sumber: [`Optika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Optika.md)
+Sumber: [`Optika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Optika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -753,7 +753,7 @@ Sumber: [`Optika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AREN
 
 ### Relativitas
 
-Sumber: [`Relativitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Relativitas.md)
+Sumber: [`Relativitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Relativitas.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -796,7 +796,7 @@ Sumber: [`Relativitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA
 
 ### Termodinamika
 
-Sumber: [`Termodinamika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/FISIKA/Termodinamika.md)
+Sumber: [`Termodinamika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Termodinamika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|

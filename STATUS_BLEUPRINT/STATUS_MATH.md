@@ -1,6 +1,6 @@
 # Status Blueprint: Matematika (MATH)
 
-Dokumen ini memuat tabel status terpisah untuk setiap cabang yang tersedia sebagai file Markdown di `BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/`. Nama cabang dan judul buku diambil dari file blueprint aktual pada branch `main`.
+Dokumen ini memuat tabel status terpisah untuk setiap cabang yang tersedia sebagai file Markdown di `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/`. Nama cabang dan judul buku diambil dari file blueprint aktual pada branch `main`.
 
 <details>
 <summary>Petunjuk pengisian</summary>
@@ -17,7 +17,7 @@ Dokumen ini memuat tabel status terpisah untuk setiap cabang yang tersedia sebag
 <details>
 <summary>1. Aljabar</summary>
 
-Sumber: [`Aljabar.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Aljabar.md)
+Sumber: [`Aljabar.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Sumber: [`Aljabar.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARE
 <details>
 <summary>2. Aritmatika</summary>
 
-Sumber: [`Aritmatika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Aritmatika.md)
+Sumber: [`Aritmatika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aritmatika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -109,7 +109,7 @@ Sumber: [`Aritmatika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_
 <details>
 <summary>3. Calculus</summary>
 
-Sumber: [`Calculus.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Calculus.md)
+Sumber: [`Calculus.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -155,7 +155,7 @@ Sumber: [`Calculus.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 <details>
 <summary>4. Geometri</summary>
 
-Sumber: [`Geometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Geometri.md)
+Sumber: [`Geometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Geometri.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -195,7 +195,7 @@ Sumber: [`Geometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 <details>
 <summary>5. Logika Matematika</summary>
 
-Sumber: [`Logika Matematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Logika%20Matematika.md)
+Sumber: [`Logika Matematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Logika%20Matematika.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -241,7 +241,7 @@ Sumber: [`Logika Matematika.md`](https://github.com/pusakamediaid-dotcom/PANDUAN
 <details>
 <summary>6. Matematika Diskrit</summary>
 
-Sumber: [`Matematika Diskrit.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Matematika%20Diskrit.md)
+Sumber: [`Matematika Diskrit.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika%20Diskrit.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -287,7 +287,7 @@ Sumber: [`Matematika Diskrit.md`](https://github.com/pusakamediaid-dotcom/PANDUA
 <details>
 <summary>7. Matematika Keuangan</summary>
 
-Sumber: [`Matematika Keuangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Matematika%20Keuangan.md)
+Sumber: [`Matematika Keuangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika%20Keuangan.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -333,7 +333,7 @@ Sumber: [`Matematika Keuangan.md`](https://github.com/pusakamediaid-dotcom/PANDU
 <details>
 <summary>8. Matematika Terapan</summary>
 
-Sumber: [`Matematika Terapan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Matematika%20Terapan.md)
+Sumber: [`Matematika Terapan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika%20Terapan.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -379,7 +379,7 @@ Sumber: [`Matematika Terapan.md`](https://github.com/pusakamediaid-dotcom/PANDUA
 <details>
 <summary>9. Persamaan Diferensial</summary>
 
-Sumber: [`Persamaan Diferensial.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Persamaan%20Diferensial.md)
+Sumber: [`Persamaan Diferensial.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Persamaan%20Diferensial.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -425,7 +425,7 @@ Sumber: [`Persamaan Diferensial.md`](https://github.com/pusakamediaid-dotcom/PAN
 <details>
 <summary>10. Statistika & Probabilitas</summary>
 
-Sumber: [`Statistika & Probabilitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Statistika%20%26%20Probabilitas.md)
+Sumber: [`Statistika & Probabilitas.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Statistika%20%26%20Probabilitas.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -471,7 +471,7 @@ Sumber: [`Statistika & Probabilitas.md`](https://github.com/pusakamediaid-dotcom
 <details>
 <summary>11. Teori Bilangan</summary>
 
-Sumber: [`Teori Bilangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Teori%20Bilangan.md)
+Sumber: [`Teori Bilangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Teori%20Bilangan.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -517,7 +517,7 @@ Sumber: [`Teori Bilangan.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KE
 <details>
 <summary>12. Topologi</summary>
 
-Sumber: [`Topologi.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Topologi.md)
+Sumber: [`Topologi.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Topologi.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
@@ -563,7 +563,7 @@ Sumber: [`Topologi.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_AR
 <details>
 <summary>13. Trigonometri</summary>
 
-Sumber: [`Trigonometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/MATEMATIKA/Trigonometri.md)
+Sumber: [`Trigonometri.md`](https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/blob/main/BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Trigonometri.md)
 
 | No. buku | Judul buku (sesuai blueprint) | Status | Tanggal verifikasi | Catatan pemeriksaan | Tautan Google Docs | Catatan koreksi |
 |---:|---|---|---|---|---|---|
