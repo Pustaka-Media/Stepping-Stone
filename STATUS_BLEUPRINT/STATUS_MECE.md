@@ -19,7 +19,7 @@ Dokumen ini memuat tabel status terpisah untuk setiap cabang yang tersedia sebag
 
 **Pernyataan Status Inventaris:**
 
-Pada tanggal pengisian (11 Oktober 2026), seluruh file blueprint di folder `BLUEPRINT_PRODUKSI_EBOOK/TEKNIK MESIN/` masih berada dalam tahap **persiapan awal** dan belum mengandung daftar judul buku yang lengkap.
+Pada tanggal pengisian (11 Oktober 2026), seluruh file blueprint di folder `BLUEPRINT_PRODUKSI_EBOOK/TEKNIK MESIN/` masih berada dalam tahap **persiapan awal** dan belum mengandung daftar judul buku yang terstruktur.
 
 **File cabang yang teridentifikasi (10 total):**
 1. Mekatronika.md
@@ -41,12 +41,6 @@ Setiap file sumber menunjukkan struktur identik:
 - Deskripsi status umum yang menyatakan file "disiapkan untuk katalog judul buku unik" tetapi "belum mencakup bab, subbab, atau Brief"
 
 Tidak ada toggle atau tabel dengan entri buku yang dapat diekstraksi pada saat pemeriksaan ini dilakukan.
-
-**Langkah Selanjutnya:**
-
-Pengisian STATUS_MECE.md dengan detail buku akan dapat dilanjutkan setelah:
-1. File blueprint di folder TEKNIK MESIN diisi dengan struktur katalog judul buku (mengikuti pola STATUS_MATH.md untuk kategori MATEMATIKA sebagai referensi), atau
-2. Diperoleh konfirmasi untuk memenuhi tabel dengan struktur placeholder untuk setiap cabang sebagai persiapan fase berikutnya.
 
 </details>
 
