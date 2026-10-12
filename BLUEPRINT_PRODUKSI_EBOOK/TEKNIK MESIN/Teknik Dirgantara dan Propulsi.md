@@ -2,15 +2,88 @@
 
 ## DAFTAR JUDUL EBOOK
 
-1. Dasar rekayasa dirgantara dalam Teknik Mesin
-2. Aerodinamika kendaraan udara dalam Teknik Mesin
-3. Struktur pesawat dalam Teknik Mesin
-4. Propulsi jet dalam Teknik Mesin
-5. Turbin gas dirgantara dalam Teknik Mesin
-6. Sistem bahan bakar pesawat dalam Teknik Mesin
-7. Sistem hidrolik pesawat dalam Teknik Mesin
-8. Getaran struktur udara dalam Teknik Mesin
-9. Material dirgantara dalam Teknik Mesin
-10. Keandalan sistem udara dalam Teknik Mesin
-11. Integrasi propulsi dalam Teknik Mesin
-12. Pemeliharaan sistem dirgantara dalam Teknik Mesin
+<!-- Setiap judul memiliki toggle mandiri. Fokus editorial memperjelas cakupan buku; rincian bab dan subbab ditetapkan pada blueprint isi. -->
+
+<details>
+<summary>Dasar rekayasa dirgantara: Lingkungan Terbang, Sistem, dan Persyaratan Rekayasa</summary>
+
+**Fokus editorial:** Lingkungan Terbang, Sistem, dan Persyaratan Rekayasa.
+
+</details>
+
+<details>
+<summary>Aerodinamika kendaraan udara: Gaya Aerodinamika dan Karakteristik Aliran</summary>
+
+**Fokus editorial:** Gaya Aerodinamika dan Karakteristik Aliran.
+
+</details>
+
+<details>
+<summary>Struktur pesawat: Beban Struktur, Tegangan, dan Integritas</summary>
+
+**Fokus editorial:** Beban Struktur, Tegangan, dan Integritas.
+
+</details>
+
+<details>
+<summary>Propulsi jet: Prinsip Dorong dan Kinerja Mesin Jet</summary>
+
+**Fokus editorial:** Prinsip Dorong dan Kinerja Mesin Jet.
+
+</details>
+
+<details>
+<summary>Turbin gas dirgantara: Siklus Inti, Dorong, dan Kinerja Mesin Pesawat</summary>
+
+**Fokus editorial:** Siklus Inti, Dorong, dan Kinerja Mesin Pesawat.
+
+</details>
+
+<details>
+<summary>Sistem bahan bakar pesawat: Distribusi Bahan Bakar dan Keandalan Suplai</summary>
+
+**Fokus editorial:** Distribusi Bahan Bakar dan Keandalan Suplai.
+
+</details>
+
+<details>
+<summary>Sistem hidrolik pesawat: Aktuasi, Distribusi Tekanan, dan Redundansi</summary>
+
+**Fokus editorial:** Aktuasi, Distribusi Tekanan, dan Redundansi.
+
+</details>
+
+<details>
+<summary>Getaran struktur udara: Respons Dinamis dan Pencegahan Flutter</summary>
+
+**Fokus editorial:** Respons Dinamis dan Pencegahan Flutter.
+
+</details>
+
+<details>
+<summary>Material dirgantara: Rasio Kekuatan-Berat dan Lingkungan Operasi</summary>
+
+**Fokus editorial:** Rasio Kekuatan-Berat dan Lingkungan Operasi.
+
+</details>
+
+<details>
+<summary>Keandalan sistem udara: Analisis Risiko dan Keandalan Sistem Pesawat</summary>
+
+**Fokus editorial:** Analisis Risiko dan Keandalan Sistem Pesawat.
+
+</details>
+
+<details>
+<summary>Integrasi propulsi: Kesesuaian Mesin, Struktur, dan Sistem Kendaraan</summary>
+
+**Fokus editorial:** Kesesuaian Mesin, Struktur, dan Sistem Kendaraan.
+
+</details>
+
+<details>
+<summary>Pemeliharaan sistem dirgantara: Inspeksi, Perawatan, dan Kelaikudaraan</summary>
+
+**Fokus editorial:** Inspeksi, Perawatan, dan Kelaikudaraan.
+
+</details>
