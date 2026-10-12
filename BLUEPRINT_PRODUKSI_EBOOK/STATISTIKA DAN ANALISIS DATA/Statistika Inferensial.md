@@ -1,2 +1,0 @@
-# Statistika Inferensial
-
