@@ -11,7 +11,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 03 — Bilangan Prima: Distribusi, Sifat Dasar, dan Strategi Pembuktian</summary>
+<summary>BUKU 03 — Bilangan Prima: Sifat Aritmetika, Faktorisasi, dan Pembuktian Elementer</summary>
 </details>
 
 <details>
