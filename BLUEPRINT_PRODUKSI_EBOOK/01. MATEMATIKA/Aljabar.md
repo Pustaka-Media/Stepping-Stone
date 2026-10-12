@@ -133,11 +133,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Bahasa simbol dan makna variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bahasa simbol dan makna variabel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bahasa simbol dan makna variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Bahasa simbol dan makna variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Bahasa simbol dan makna variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Bahasa simbol dan makna variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bahasa simbol dan makna variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bahasa simbol dan makna variabel</strong></summary>
@@ -179,11 +179,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Konstanta, koefisien, suku, dan faktor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstanta, koefisien, suku, dan faktor” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Konstanta, koefisien, suku, dan faktor” sebagai keterampilan terukur: pembaca harus menerjemahkan “Konstanta, koefisien, suku, dan faktor” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Konstanta, koefisien, suku, dan faktor” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Konstanta, koefisien, suku, dan faktor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konstanta, koefisien, suku, dan faktor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konstanta, koefisien, suku, dan faktor</strong></summary>
@@ -225,11 +225,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Menerjemahkan kalimat ke ekspresi aljabar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Menerjemahkan kalimat ke ekspresi aljabar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Menerjemahkan kalimat ke ekspresi aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Menerjemahkan kalimat ke ekspresi aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Menerjemahkan kalimat ke ekspresi aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Menerjemahkan kalimat ke ekspresi aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
@@ -271,11 +271,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Nilai ekspresi dan substitusi variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Nilai ekspresi dan substitusi variabel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Nilai ekspresi dan substitusi variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Nilai ekspresi dan substitusi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Nilai ekspresi dan substitusi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Nilai ekspresi dan substitusi variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Nilai ekspresi dan substitusi variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Nilai ekspresi dan substitusi variabel</strong></summary>
@@ -317,11 +317,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Urutan operasi dan tanda kurung</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Urutan operasi dan tanda kurung” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Urutan operasi dan tanda kurung” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Urutan operasi dan tanda kurung”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Urutan operasi dan tanda kurung”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Urutan operasi dan tanda kurung” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Urutan operasi dan tanda kurung” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Urutan operasi dan tanda kurung</strong></summary>
@@ -363,11 +363,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Suku sejenis dan penyederhanaan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Suku sejenis dan penyederhanaan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Suku sejenis dan penyederhanaan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Suku sejenis dan penyederhanaan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Suku sejenis dan penyederhanaan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Suku sejenis dan penyederhanaan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Suku sejenis dan penyederhanaan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Suku sejenis dan penyederhanaan</strong></summary>
@@ -409,11 +409,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Sifat komutatif, asosiatif, dan distributif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sifat komutatif, asosiatif, dan distributif” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sifat komutatif, asosiatif, dan distributif” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Sifat komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Sifat komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Sifat komutatif, asosiatif, dan distributif” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sifat komutatif, asosiatif, dan distributif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sifat komutatif, asosiatif, dan distributif</strong></summary>
@@ -455,11 +455,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi penjumlahan dan pengurangan bentuk aljabar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Operasi penjumlahan dan pengurangan bentuk aljabar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Operasi penjumlahan dan pengurangan bentuk aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Operasi penjumlahan dan pengurangan bentuk aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Operasi penjumlahan dan pengurangan bentuk aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Operasi penjumlahan dan pengurangan bentuk aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
@@ -501,11 +501,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Perkalian bentuk aljabar sederhana</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian bentuk aljabar sederhana” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Perkalian bentuk aljabar sederhana” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Perkalian bentuk aljabar sederhana”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Perkalian bentuk aljabar sederhana”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Perkalian bentuk aljabar sederhana” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian bentuk aljabar sederhana” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perkalian bentuk aljabar sederhana</strong></summary>
@@ -547,11 +547,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Pembagian bentuk aljabar dan syaratnya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembagian bentuk aljabar dan syaratnya” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pembagian bentuk aljabar dan syaratnya” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian bentuk aljabar dan syaratnya”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian bentuk aljabar dan syaratnya”.
 
-**Batas bab:** Materi yang dibahas adalah “Pembagian bentuk aljabar dan syaratnya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pembagian bentuk aljabar dan syaratnya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pembagian bentuk aljabar dan syaratnya</strong></summary>
@@ -593,11 +593,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pangkat bilangan dan aturan eksponen dasar” sebagai keterampilan terukur. Untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Fokus bab:** Bab ini mengembangkan “Pangkat bilangan dan aturan eksponen dasar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pangkat bilangan dan aturan eksponen dasar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pangkat bilangan dan aturan eksponen dasar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Pangkat bilangan dan aturan eksponen dasar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pangkat bilangan dan aturan eksponen dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
@@ -639,11 +639,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Pecahan aljabar elementer</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pecahan aljabar elementer” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Pecahan aljabar elementer” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pecahan aljabar elementer”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pecahan aljabar elementer”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Pecahan aljabar elementer” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pecahan aljabar elementer” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pecahan aljabar elementer</strong></summary>
@@ -685,11 +685,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Identitas, kesetaraan, dan transformasi sah</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas, kesetaraan, dan transformasi sah” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Identitas, kesetaraan, dan transformasi sah” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Identitas, kesetaraan, dan transformasi sah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Identitas, kesetaraan, dan transformasi sah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Identitas, kesetaraan, dan transformasi sah” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Identitas, kesetaraan, dan transformasi sah” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Identitas, kesetaraan, dan transformasi sah</strong></summary>
@@ -731,11 +731,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Pola aljabar dan generalisasi aritmetika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pola aljabar dan generalisasi aritmetika” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pola aljabar dan generalisasi aritmetika” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pola aljabar dan generalisasi aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pola aljabar dan generalisasi aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Pola aljabar dan generalisasi aritmetika” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pola aljabar dan generalisasi aritmetika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pola aljabar dan generalisasi aritmetika</strong></summary>
@@ -777,11 +777,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemodelan sederhana dan pemeriksaan hasil” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pemodelan sederhana dan pemeriksaan hasil” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pemodelan sederhana dan pemeriksaan hasil”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pemodelan sederhana dan pemeriksaan hasil”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Pemodelan sederhana dan pemeriksaan hasil” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemodelan sederhana dan pemeriksaan hasil” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
@@ -846,11 +846,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Makna persamaan dan himpunan solusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Makna persamaan dan himpunan solusi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Makna persamaan dan himpunan solusi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Makna persamaan dan himpunan solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Makna persamaan dan himpunan solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Makna persamaan dan himpunan solusi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Makna persamaan dan himpunan solusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Makna persamaan dan himpunan solusi</strong></summary>
@@ -892,11 +892,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Prinsip kesetaraan dan operasi pada kedua ruas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Prinsip kesetaraan dan operasi pada kedua ruas” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Prinsip kesetaraan dan operasi pada kedua ruas” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Prinsip kesetaraan dan operasi pada kedua ruas”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Prinsip kesetaraan dan operasi pada kedua ruas”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Prinsip kesetaraan dan operasi pada kedua ruas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Prinsip kesetaraan dan operasi pada kedua ruas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Prinsip kesetaraan dan operasi pada kedua ruas</strong></summary>
@@ -938,11 +938,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Persamaan linear satu variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan linear satu variabel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Persamaan linear satu variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Persamaan linear satu variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Persamaan linear satu variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan linear satu variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan linear satu variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan linear satu variabel</strong></summary>
@@ -984,11 +984,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Persamaan dengan tanda kurung dan pecahan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan dengan tanda kurung dan pecahan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Persamaan dengan tanda kurung dan pecahan” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan dengan tanda kurung dan pecahan” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan dengan tanda kurung dan pecahan” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan dengan tanda kurung dan pecahan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan dengan tanda kurung dan pecahan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan dengan tanda kurung dan pecahan</strong></summary>
@@ -1030,11 +1030,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Persamaan yang memuat variabel pada penyebut</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan yang memuat variabel pada penyebut” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Persamaan yang memuat variabel pada penyebut” sebagai keterampilan terukur: pembaca harus menerjemahkan “Persamaan yang memuat variabel pada penyebut” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Persamaan yang memuat variabel pada penyebut” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan yang memuat variabel pada penyebut” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan yang memuat variabel pada penyebut” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan yang memuat variabel pada penyebut</strong></summary>
@@ -1076,11 +1076,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Persamaan nilai mutlak</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan nilai mutlak” sebagai keterampilan terukur. Gunakan |x|=a hanya untuk a≥0; bedakan solusi |x|<a dari |x|>a melalui interval dalam/luar dan periksa kasus a<0.
+**Fokus bab:** Bab ini mengembangkan “Persamaan nilai mutlak” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan nilai mutlak” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan |x|=a hanya untuk a≥0; bedakan solusi |x|<a dari |x|>a melalui interval dalam/luar dan periksa kasus a<0..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan nilai mutlak” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan nilai mutlak” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan nilai mutlak” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan nilai mutlak</strong></summary>
@@ -1122,11 +1122,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Persamaan kuadrat dan bentuk ekuivalen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan kuadrat dan bentuk ekuivalen” sebagai keterampilan terukur. Gunakan Δ=b²−4ac untuk mengklasifikasikan akar; pada pertidaksamaan, uji tanda di setiap interval yang dipisahkan akar dan periksa titik batas.
+**Fokus bab:** Bab ini mengembangkan “Persamaan kuadrat dan bentuk ekuivalen” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan kuadrat dan bentuk ekuivalen” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan Δ=b²−4ac untuk mengklasifikasikan akar; pada pertidaksamaan, uji tanda di setiap interval yang dipisahkan akar dan periksa titik batas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan kuadrat dan bentuk ekuivalen” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan kuadrat dan bentuk ekuivalen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan kuadrat dan bentuk ekuivalen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan kuadrat dan bentuk ekuivalen</strong></summary>
@@ -1168,11 +1168,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Persamaan rasional dan pemeriksaan akar semu</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan rasional dan pemeriksaan akar semu” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Persamaan rasional dan pemeriksaan akar semu” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan rasional dan pemeriksaan akar semu” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan rasional dan pemeriksaan akar semu” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan rasional dan pemeriksaan akar semu” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan rasional dan pemeriksaan akar semu” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan rasional dan pemeriksaan akar semu</strong></summary>
@@ -1214,11 +1214,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Persamaan akar dan syarat domain</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan akar dan syarat domain” sebagai keterampilan terukur. Untuk akar real, tetapkan radikan ≥0; isolasi akar sebelum menguadratkan dan substitusikan semua kandidat ke bentuk asal karena penguadratan dapat menambah akar semu.
+**Fokus bab:** Bab ini mengembangkan “Persamaan akar dan syarat domain” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan akar dan syarat domain” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk akar real, tetapkan radikan ≥0; isolasi akar sebelum menguadratkan dan substitusikan semua kandidat ke bentuk asal karena penguadratan dapat menambah akar semu..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan akar dan syarat domain” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan akar dan syarat domain” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan akar dan syarat domain” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan akar dan syarat domain</strong></summary>
@@ -1260,11 +1260,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Makna pertidaksamaan dan garis bilangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Makna pertidaksamaan dan garis bilangan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Makna pertidaksamaan dan garis bilangan” sebagai keterampilan terukur: pembaca harus menentukan interval solusi “Makna pertidaksamaan dan garis bilangan” melalui analisis tanda dan pemeriksaan titik batas. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan interval solusi “Makna pertidaksamaan dan garis bilangan” melalui analisis tanda dan pemeriksaan titik batas.
 
-**Batas bab:** Materi yang dibahas adalah “Makna pertidaksamaan dan garis bilangan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Makna pertidaksamaan dan garis bilangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Makna pertidaksamaan dan garis bilangan</strong></summary>
@@ -1306,11 +1306,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Pertidaksamaan linear dan interval solusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan linear dan interval solusi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan linear dan interval solusi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Pertidaksamaan linear dan interval solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Pertidaksamaan linear dan interval solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Pertidaksamaan linear dan interval solusi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pertidaksamaan linear dan interval solusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pertidaksamaan linear dan interval solusi</strong></summary>
@@ -1352,11 +1352,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Pertidaksamaan majemuk dan irisan interval</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan majemuk dan irisan interval” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan majemuk dan irisan interval” sebagai keterampilan terukur: pembaca harus menentukan interval solusi “Pertidaksamaan majemuk dan irisan interval” melalui analisis tanda dan pemeriksaan titik batas. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan interval solusi “Pertidaksamaan majemuk dan irisan interval” melalui analisis tanda dan pemeriksaan titik batas.
 
-**Batas bab:** Materi yang dibahas adalah “Pertidaksamaan majemuk dan irisan interval” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pertidaksamaan majemuk dan irisan interval” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pertidaksamaan majemuk dan irisan interval</strong></summary>
@@ -1398,11 +1398,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Pertidaksamaan nilai mutlak</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan nilai mutlak” sebagai keterampilan terukur. Gunakan |x|=a hanya untuk a≥0; bedakan solusi |x|<a dari |x|>a melalui interval dalam/luar dan periksa kasus a<0.
+**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan nilai mutlak” sebagai keterampilan terukur: pembaca harus menentukan interval solusi “Pertidaksamaan nilai mutlak” melalui analisis tanda dan pemeriksaan titik batas. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan |x|=a hanya untuk a≥0; bedakan solusi |x|<a dari |x|>a melalui interval dalam/luar dan periksa kasus a<0..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan interval solusi “Pertidaksamaan nilai mutlak” melalui analisis tanda dan pemeriksaan titik batas.
 
-**Batas bab:** Materi yang dibahas adalah “Pertidaksamaan nilai mutlak” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pertidaksamaan nilai mutlak” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pertidaksamaan nilai mutlak</strong></summary>
@@ -1444,11 +1444,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Pertidaksamaan kuadrat melalui analisis tanda</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan kuadrat melalui analisis tanda” sebagai keterampilan terukur. Gunakan Δ=b²−4ac untuk mengklasifikasikan akar; pada pertidaksamaan, uji tanda di setiap interval yang dipisahkan akar dan periksa titik batas.
+**Fokus bab:** Bab ini mengembangkan “Pertidaksamaan kuadrat melalui analisis tanda” sebagai keterampilan terukur: pembaca harus menentukan interval solusi “Pertidaksamaan kuadrat melalui analisis tanda” melalui analisis tanda dan pemeriksaan titik batas. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan Δ=b²−4ac untuk mengklasifikasikan akar; pada pertidaksamaan, uji tanda di setiap interval yang dipisahkan akar dan periksa titik batas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan interval solusi “Pertidaksamaan kuadrat melalui analisis tanda” melalui analisis tanda dan pemeriksaan titik batas.
 
-**Batas bab:** Materi yang dibahas adalah “Pertidaksamaan kuadrat melalui analisis tanda” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pertidaksamaan kuadrat melalui analisis tanda” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pertidaksamaan kuadrat melalui analisis tanda</strong></summary>
@@ -1490,11 +1490,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Penyusunan model dan verifikasi solusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penyusunan model dan verifikasi solusi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Penyusunan model dan verifikasi solusi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Penyusunan model dan verifikasi solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Penyusunan model dan verifikasi solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Penyusunan model dan verifikasi solusi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Penyusunan model dan verifikasi solusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada persamaan/pertidaksamaan satu variabel dan model elementer; sistem banyak variabel, teori polinomial abstrak, dan metode numerik tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Penyusunan model dan verifikasi solusi</strong></summary>
@@ -1559,30 +1559,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Definisi, derajat, dan representasi polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi, derajat, dan representasi polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Definisi, derajat, dan representasi polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Definisi, derajat, dan representasi polinomial”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Definisi, derajat, dan representasi polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Definisi, derajat, dan representasi polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Definisi, derajat, dan representasi polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Definisi, derajat, dan representasi polinomial</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Definisi, derajat, dan representasi polinomial” dalam Polinomial dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Definisi, derajat, dan representasi polinomial” dalam Polinomial dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Definisi, derajat, dan representasi polinomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi, derajat, dan representasi polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Definisi, derajat, dan representasi polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Definisi, derajat, dan representasi polinomial</strong></summary>
 
-**Brief:** Susun alur metode untuk “Definisi, derajat, dan representasi polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Definisi, derajat, dan representasi polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -1605,11 +1605,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Koefisien, suku utama, dan bentuk standar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Koefisien, suku utama, dan bentuk standar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Koefisien, suku utama, dan bentuk standar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Koefisien, suku utama, dan bentuk standar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Koefisien, suku utama, dan bentuk standar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Koefisien, suku utama, dan bentuk standar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Koefisien, suku utama, dan bentuk standar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Koefisien, suku utama, dan bentuk standar</strong></summary>
@@ -1651,11 +1651,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Penjumlahan dan pengurangan polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penjumlahan dan pengurangan polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Penjumlahan dan pengurangan polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Penjumlahan dan pengurangan polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Penjumlahan dan pengurangan polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Penjumlahan dan pengurangan polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Penjumlahan dan pengurangan polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Penjumlahan dan pengurangan polinomial</strong></summary>
@@ -1697,11 +1697,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Perkalian dan identitas polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian dan identitas polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Perkalian dan identitas polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian dan identitas polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian dan identitas polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Perkalian dan identitas polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian dan identitas polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perkalian dan identitas polinomial</strong></summary>
@@ -1743,11 +1743,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Pembagian panjang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembagian panjang polinomial” sebagai keterampilan terukur. Untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r.
+**Fokus bab:** Bab ini mengembangkan “Pembagian panjang polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian panjang polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian panjang polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Pembagian panjang polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pembagian panjang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pembagian panjang polinomial</strong></summary>
@@ -1789,11 +1789,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Algoritma pembagian dan sisa</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian dan sisa” sebagai keterampilan terukur. Untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r.
+**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian dan sisa” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian dan sisa”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian dan sisa”.
 
-**Batas bab:** Materi yang dibahas adalah “Algoritma pembagian dan sisa” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma pembagian dan sisa” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Algoritma pembagian dan sisa</strong></summary>
@@ -1835,11 +1835,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Teorema faktor dan evaluasi polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema faktor dan evaluasi polinomial” sebagai keterampilan terukur. Gunakan p(a)=0 jika dan hanya jika (x−a) membagi p(x); sisa pembagian oleh x−a adalah p(a). Satu akar tidak membuktikan bahwa faktorisasi telah lengkap.
+**Fokus bab:** Bab ini mengembangkan “Teorema faktor dan evaluasi polinomial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Teorema faktor dan evaluasi polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan p(a)=0 jika dan hanya jika (x−a) membagi p(x); sisa pembagian oleh x−a adalah p(a). Satu akar tidak membuktikan bahwa faktorisasi telah lengkap..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Teorema faktor dan evaluasi polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema faktor dan evaluasi polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema faktor dan evaluasi polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema faktor dan evaluasi polinomial</strong></summary>
@@ -1881,11 +1881,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Akar polinomial dan multiplisitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar polinomial dan multiplisitas” sebagai keterampilan terukur. Definisikan multiplisitas m melalui (x−a)^m|p tetapi (x−a)^(m+1)∤p; bedakan akar berbeda dari jumlah akar yang dihitung dengan multiplisitas.
+**Fokus bab:** Bab ini mengembangkan “Akar polinomial dan multiplisitas” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Akar polinomial dan multiplisitas”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan multiplisitas m melalui (x−a)^m|p tetapi (x−a)^(m+1)∤p; bedakan akar berbeda dari jumlah akar yang dihitung dengan multiplisitas..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Akar polinomial dan multiplisitas”.
 
-**Batas bab:** Materi yang dibahas adalah “Akar polinomial dan multiplisitas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Akar polinomial dan multiplisitas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Akar polinomial dan multiplisitas</strong></summary>
@@ -1927,11 +1927,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Faktorisasi atas bilangan real</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi atas bilangan real” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Faktorisasi atas bilangan real” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi atas bilangan real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi atas bilangan real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Faktorisasi atas bilangan real” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi atas bilangan real” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Faktorisasi atas bilangan real</strong></summary>
@@ -1973,11 +1973,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Faktorisasi atas bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi atas bilangan kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Faktorisasi atas bilangan kompleks” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi atas bilangan kompleks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi atas bilangan kompleks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Faktorisasi atas bilangan kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi atas bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Faktorisasi atas bilangan kompleks</strong></summary>
@@ -2019,11 +2019,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Teorema akar rasional dan strategi pencarian</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema akar rasional dan strategi pencarian” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Teorema akar rasional dan strategi pencarian” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Teorema akar rasional dan strategi pencarian”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Teorema akar rasional dan strategi pencarian”.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema akar rasional dan strategi pencarian” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema akar rasional dan strategi pencarian” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema akar rasional dan strategi pencarian</strong></summary>
@@ -2065,11 +2065,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Hubungan koefisien dengan akar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hubungan koefisien dengan akar” sebagai keterampilan terukur. Hubungkan koefisien dan akar melalui p(x)=a∏(x−rᵢ); untuk kuadrat, r₁+r₂=−b/a dan r₁r₂=c/a, dengan akar dihitung menurut multiplisitas.
+**Fokus bab:** Bab ini mengembangkan “Hubungan koefisien dengan akar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Hubungan koefisien dengan akar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta hubungkan koefisien dan akar melalui p(x)=a∏(x−rᵢ); untuk kuadrat, r₁+r₂=−b/a dan r₁r₂=c/a, dengan akar dihitung menurut multiplisitas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Hubungan koefisien dengan akar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Hubungan koefisien dengan akar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Hubungan koefisien dengan akar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Hubungan koefisien dengan akar</strong></summary>
@@ -2111,11 +2111,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Polinomial interpolasi dan penentuan koefisien</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial interpolasi dan penentuan koefisien” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Polinomial interpolasi dan penentuan koefisien” sebagai keterampilan terukur: pembaca harus menerjemahkan “Polinomial interpolasi dan penentuan koefisien” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Polinomial interpolasi dan penentuan koefisien” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial interpolasi dan penentuan koefisien” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial interpolasi dan penentuan koefisien” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial interpolasi dan penentuan koefisien</strong></summary>
@@ -2157,30 +2157,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Batas akar dan perilaku derajat tinggi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Batas akar dan perilaku derajat tinggi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Batas akar dan perilaku derajat tinggi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Batas akar dan perilaku derajat tinggi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Batas akar dan perilaku derajat tinggi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Batas akar dan perilaku derajat tinggi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Batas akar dan perilaku derajat tinggi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Batas akar dan perilaku derajat tinggi</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Batas akar dan perilaku derajat tinggi” dalam Polinomial; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Batas akar dan perilaku derajat tinggi” dalam Polinomial; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Batas akar dan perilaku derajat tinggi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Batas akar dan perilaku derajat tinggi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Batas akar dan perilaku derajat tinggi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Batas akar dan perilaku derajat tinggi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Batas akar dan perilaku derajat tinggi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Batas akar dan perilaku derajat tinggi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -2203,11 +2203,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Studi kasus dan pembuktian identitas polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Studi kasus dan pembuktian identitas polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Studi kasus dan pembuktian identitas polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Studi kasus dan pembuktian identitas polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Studi kasus dan pembuktian identitas polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Studi kasus dan pembuktian identitas polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Studi kasus dan pembuktian identitas polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Studi kasus dan pembuktian identitas polinomial</strong></summary>
@@ -2272,11 +2272,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi sebagai pemetaan dan aturan korespondensi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Fungsi sebagai pemetaan dan aturan korespondensi” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi sebagai pemetaan dan aturan korespondensi”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi sebagai pemetaan dan aturan korespondensi”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Fungsi sebagai pemetaan dan aturan korespondensi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi sebagai pemetaan dan aturan korespondensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
@@ -2318,11 +2318,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Domain, kodomain, dan range</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain, kodomain, dan range” sebagai keterampilan terukur. Tetapkan domain, kodomain, dan aturan pemetaan; range adalah citra aktual dan dapat lebih kecil daripada kodomain.
+**Fokus bab:** Bab ini mengembangkan “Domain, kodomain, dan range” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain, kodomain, dan range”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan domain, kodomain, dan aturan pemetaan; range adalah citra aktual dan dapat lebih kecil daripada kodomain..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain, kodomain, dan range”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Domain, kodomain, dan range” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Domain, kodomain, dan range” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Domain, kodomain, dan range</strong></summary>
@@ -2364,11 +2364,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Notasi fungsi dan evaluasi nilai</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Notasi fungsi dan evaluasi nilai” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Notasi fungsi dan evaluasi nilai” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Notasi fungsi dan evaluasi nilai”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Notasi fungsi dan evaluasi nilai”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Notasi fungsi dan evaluasi nilai” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Notasi fungsi dan evaluasi nilai” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Notasi fungsi dan evaluasi nilai</strong></summary>
@@ -2410,11 +2410,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi tabel, rumus, grafik, dan diagram” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Representasi tabel, rumus, grafik, dan diagram” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Representasi tabel, rumus, grafik, dan diagram”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Representasi tabel, rumus, grafik, dan diagram”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Representasi tabel, rumus, grafik, dan diagram” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Representasi tabel, rumus, grafik, dan diagram” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
@@ -2456,11 +2456,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Domain fungsi polinomial dan rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain fungsi polinomial dan rasional” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Domain fungsi polinomial dan rasional” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Domain fungsi polinomial dan rasional”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Domain fungsi polinomial dan rasional”.
 
-**Batas bab:** Materi yang dibahas adalah “Domain fungsi polinomial dan rasional” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Domain fungsi polinomial dan rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Domain fungsi polinomial dan rasional</strong></summary>
@@ -2502,11 +2502,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Fungsi akar dan pembatasan domain</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi akar dan pembatasan domain” sebagai keterampilan terukur. Untuk akar real, tetapkan radikan ≥0; isolasi akar sebelum menguadratkan dan substitusikan semua kandidat ke bentuk asal karena penguadratan dapat menambah akar semu.
+**Fokus bab:** Bab ini mengembangkan “Fungsi akar dan pembatasan domain” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi akar dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk akar real, tetapkan radikan ≥0; isolasi akar sebelum menguadratkan dan substitusikan semua kandidat ke bentuk asal karena penguadratan dapat menambah akar semu..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi akar dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Fungsi akar dan pembatasan domain” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi akar dan pembatasan domain” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Fungsi akar dan pembatasan domain</strong></summary>
@@ -2548,11 +2548,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi nilai mutlak dan fungsi potongan” sebagai keterampilan terukur. Gunakan |x|=a hanya untuk a≥0; bedakan solusi |x|<a dari |x|>a melalui interval dalam/luar dan periksa kasus a<0.
+**Fokus bab:** Bab ini mengembangkan “Fungsi nilai mutlak dan fungsi potongan” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi nilai mutlak dan fungsi potongan”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan |x|=a hanya untuk a≥0; bedakan solusi |x|<a dari |x|>a melalui interval dalam/luar dan periksa kasus a<0..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi nilai mutlak dan fungsi potongan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Fungsi nilai mutlak dan fungsi potongan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi nilai mutlak dan fungsi potongan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
@@ -2594,11 +2594,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Transformasi grafik dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transformasi grafik dasar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Transformasi grafik dasar” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Transformasi grafik dasar”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Transformasi grafik dasar”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Transformasi grafik dasar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Transformasi grafik dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Transformasi grafik dasar</strong></summary>
@@ -2640,11 +2640,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi penjumlahan, perkalian, dan pembagian fungsi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Operasi penjumlahan, perkalian, dan pembagian fungsi” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi”.
 
-**Batas bab:** Materi yang dibahas adalah “Operasi penjumlahan, perkalian, dan pembagian fungsi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Operasi penjumlahan, perkalian, dan pembagian fungsi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
@@ -2686,11 +2686,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Komposisi fungsi dan urutan pemetaan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Komposisi fungsi dan urutan pemetaan” sebagai keterampilan terukur. Nyatakan (g∘f)(x)=g(f(x)) dan domain komposisi sebagai x∈Dom(f) dengan f(x)∈Dom(g); urutan komposisi umumnya tidak dapat ditukar.
+**Fokus bab:** Bab ini mengembangkan “Komposisi fungsi dan urutan pemetaan” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Komposisi fungsi dan urutan pemetaan”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta nyatakan (g∘f)(x)=g(f(x)) dan domain komposisi sebagai x∈Dom(f) dengan f(x)∈Dom(g); urutan komposisi umumnya tidak dapat ditukar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Komposisi fungsi dan urutan pemetaan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Komposisi fungsi dan urutan pemetaan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Komposisi fungsi dan urutan pemetaan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Komposisi fungsi dan urutan pemetaan</strong></summary>
@@ -2732,11 +2732,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Fungsi injektif, surjektif, dan bijektif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi injektif, surjektif, dan bijektif” sebagai keterampilan terukur. Uji injektivitas melalui f(x₁)=f(x₂)⇒x₁=x₂; uji surjektivitas dengan menunjukkan setiap y di kodomain memiliki prapeta. Invers memerlukan bijektivitas pada domain-kodomain yang dipilih.
+**Fokus bab:** Bab ini mengembangkan “Fungsi injektif, surjektif, dan bijektif” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi injektif, surjektif, dan bijektif”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta uji injektivitas melalui f(x₁)=f(x₂)⇒x₁=x₂; uji surjektivitas dengan menunjukkan setiap y di kodomain memiliki prapeta. Invers memerlukan bijektivitas pada domain-kodomain yang dipilih..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi injektif, surjektif, dan bijektif”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Fungsi injektif, surjektif, dan bijektif” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi injektif, surjektif, dan bijektif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Fungsi injektif, surjektif, dan bijektif</strong></summary>
@@ -2778,11 +2778,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Fungsi invers dan pembatasan domain</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi invers dan pembatasan domain” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Fungsi invers dan pembatasan domain” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi invers dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi invers dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Fungsi invers dan pembatasan domain” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi invers dan pembatasan domain” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Fungsi invers dan pembatasan domain</strong></summary>
@@ -2824,11 +2824,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Simetri grafik dan sifat aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Simetri grafik dan sifat aljabar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Simetri grafik dan sifat aljabar” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Simetri grafik dan sifat aljabar”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Simetri grafik dan sifat aljabar”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Simetri grafik dan sifat aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Simetri grafik dan sifat aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Simetri grafik dan sifat aljabar</strong></summary>
@@ -2870,11 +2870,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Persamaan fungsi dan identitas fungsi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan fungsi dan identitas fungsi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Persamaan fungsi dan identitas fungsi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan fungsi dan identitas fungsi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan fungsi dan identitas fungsi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan fungsi dan identitas fungsi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan fungsi dan identitas fungsi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan fungsi dan identitas fungsi</strong></summary>
@@ -2916,11 +2916,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemodelan, interpretasi, dan validasi grafik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pemodelan, interpretasi, dan validasi grafik” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Pemodelan, interpretasi, dan validasi grafik”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Pemodelan, interpretasi, dan validasi grafik”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Pemodelan, interpretasi, dan validasi grafik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemodelan, interpretasi, dan validasi grafik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
@@ -2985,11 +2985,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Makna sistem dan pasangan solusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Makna sistem dan pasangan solusi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Makna sistem dan pasangan solusi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Makna sistem dan pasangan solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Makna sistem dan pasangan solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Makna sistem dan pasangan solusi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Makna sistem dan pasangan solusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Makna sistem dan pasangan solusi</strong></summary>
@@ -3031,11 +3031,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Sistem linear dua variabel secara grafis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem linear dua variabel secara grafis” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sistem linear dua variabel secara grafis” sebagai keterampilan terukur: pembaca harus menerjemahkan “Sistem linear dua variabel secara grafis” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Sistem linear dua variabel secara grafis” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Sistem linear dua variabel secara grafis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sistem linear dua variabel secara grafis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sistem linear dua variabel secara grafis</strong></summary>
@@ -3077,11 +3077,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Substitusi sebagai eliminasi variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Substitusi sebagai eliminasi variabel” sebagai keterampilan terukur. Jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal.
+**Fokus bab:** Bab ini mengembangkan “Substitusi sebagai eliminasi variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Substitusi sebagai eliminasi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Substitusi sebagai eliminasi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Substitusi sebagai eliminasi variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Substitusi sebagai eliminasi variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Substitusi sebagai eliminasi variabel</strong></summary>
@@ -3123,11 +3123,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Eliminasi dengan kombinasi linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi dengan kombinasi linear” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Eliminasi dengan kombinasi linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Eliminasi dengan kombinasi linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Eliminasi dengan kombinasi linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Eliminasi dengan kombinasi linear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi dengan kombinasi linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Eliminasi dengan kombinasi linear</strong></summary>
@@ -3169,11 +3169,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Strategi memilih persamaan dan urutan operasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Strategi memilih persamaan dan urutan operasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Strategi memilih persamaan dan urutan operasi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Strategi memilih persamaan dan urutan operasi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Strategi memilih persamaan dan urutan operasi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Strategi memilih persamaan dan urutan operasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Strategi memilih persamaan dan urutan operasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Strategi memilih persamaan dan urutan operasi</strong></summary>
@@ -3215,11 +3215,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Sistem tiga variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem tiga variabel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sistem tiga variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Sistem tiga variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Sistem tiga variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Sistem tiga variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sistem tiga variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sistem tiga variabel</strong></summary>
@@ -3261,11 +3261,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Bentuk matriks dan matriks augmentasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk matriks dan matriks augmentasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bentuk matriks dan matriks augmentasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Bentuk matriks dan matriks augmentasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Bentuk matriks dan matriks augmentasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk matriks dan matriks augmentasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk matriks dan matriks augmentasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk matriks dan matriks augmentasi</strong></summary>
@@ -3307,11 +3307,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Eliminasi Gauss untuk sistem linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi Gauss untuk sistem linear” sebagai keterampilan terukur. Bentuk matriks augmentasi dan lakukan operasi baris elementer; baris [0 … 0 | c] dengan c≠0 menandakan inkonsistensi, sedangkan variabel nonpivot dapat menjadi parameter bebas.
+**Fokus bab:** Bab ini mengembangkan “Eliminasi Gauss untuk sistem linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Eliminasi Gauss untuk sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta bentuk matriks augmentasi dan lakukan operasi baris elementer; baris [0 … 0 | c] dengan c≠0 menandakan inkonsistensi, sedangkan variabel nonpivot dapat menjadi parameter bebas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Eliminasi Gauss untuk sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Eliminasi Gauss untuk sistem linear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi Gauss untuk sistem linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Eliminasi Gauss untuk sistem linear</strong></summary>
@@ -3353,11 +3353,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Bentuk eselon dan pivot</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk eselon dan pivot” sebagai keterampilan terukur. Bentuk matriks augmentasi dan lakukan operasi baris elementer; baris [0 … 0 | c] dengan c≠0 menandakan inkonsistensi, sedangkan variabel nonpivot dapat menjadi parameter bebas.
+**Fokus bab:** Bab ini mengembangkan “Bentuk eselon dan pivot” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Bentuk eselon dan pivot” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta bentuk matriks augmentasi dan lakukan operasi baris elementer; baris [0 … 0 | c] dengan c≠0 menandakan inkonsistensi, sedangkan variabel nonpivot dapat menjadi parameter bebas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Bentuk eselon dan pivot” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk eselon dan pivot” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk eselon dan pivot” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk eselon dan pivot</strong></summary>
@@ -3399,11 +3399,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konsistensi, ketakonsistenan, dan parameter bebas” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Konsistensi, ketakonsistenan, dan parameter bebas” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Konsistensi, ketakonsistenan, dan parameter bebas” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Konsistensi, ketakonsistenan, dan parameter bebas” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Konsistensi, ketakonsistenan, dan parameter bebas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konsistensi, ketakonsistenan, dan parameter bebas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
@@ -3445,11 +3445,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Sistem homogen dan solusi trivial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem homogen dan solusi trivial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sistem homogen dan solusi trivial” sebagai keterampilan terukur: pembaca harus menyelesaikan “Sistem homogen dan solusi trivial” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Sistem homogen dan solusi trivial” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Sistem homogen dan solusi trivial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sistem homogen dan solusi trivial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sistem homogen dan solusi trivial</strong></summary>
@@ -3491,11 +3491,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Sistem nonlinier dengan substitusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem nonlinier dengan substitusi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sistem nonlinier dengan substitusi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Sistem nonlinier dengan substitusi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Sistem nonlinier dengan substitusi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Sistem nonlinier dengan substitusi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sistem nonlinier dengan substitusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sistem nonlinier dengan substitusi</strong></summary>
@@ -3537,11 +3537,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem kuadrat dan interpretasi perpotongan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sistem kuadrat dan interpretasi perpotongan” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Sistem kuadrat dan interpretasi perpotongan” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Sistem kuadrat dan interpretasi perpotongan” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Sistem kuadrat dan interpretasi perpotongan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sistem kuadrat dan interpretasi perpotongan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
@@ -3583,11 +3583,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Model kontekstual dan satuan variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Model kontekstual dan satuan variabel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Model kontekstual dan satuan variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Model kontekstual dan satuan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Model kontekstual dan satuan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Model kontekstual dan satuan variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Model kontekstual dan satuan variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Model kontekstual dan satuan variabel</strong></summary>
@@ -3629,11 +3629,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemeriksaan solusi dan analisis sensitivitas sederhana” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pemeriksaan solusi dan analisis sensitivitas sederhana” sebagai keterampilan terukur: pembaca harus menyelesaikan “Pemeriksaan solusi dan analisis sensitivitas sederhana” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Pemeriksaan solusi dan analisis sensitivitas sederhana” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Pemeriksaan solusi dan analisis sensitivitas sederhana” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemeriksaan solusi dan analisis sensitivitas sederhana” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
@@ -3698,11 +3698,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Notasi matriks, ordo, dan entri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Notasi matriks, ordo, dan entri” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Notasi matriks, ordo, dan entri” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Notasi matriks, ordo, dan entri” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Notasi matriks, ordo, dan entri” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Notasi matriks, ordo, dan entri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Notasi matriks, ordo, dan entri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Notasi matriks, ordo, dan entri</strong></summary>
@@ -3744,11 +3744,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Kesamaan matriks dan interpretasi indeks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kesamaan matriks dan interpretasi indeks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kesamaan matriks dan interpretasi indeks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Kesamaan matriks dan interpretasi indeks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Kesamaan matriks dan interpretasi indeks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Kesamaan matriks dan interpretasi indeks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kesamaan matriks dan interpretasi indeks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kesamaan matriks dan interpretasi indeks</strong></summary>
@@ -3790,11 +3790,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penjumlahan, pengurangan, dan perkalian skalar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Penjumlahan, pengurangan, dan perkalian skalar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Penjumlahan, pengurangan, dan perkalian skalar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Penjumlahan, pengurangan, dan perkalian skalar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Penjumlahan, pengurangan, dan perkalian skalar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Penjumlahan, pengurangan, dan perkalian skalar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
@@ -3836,11 +3836,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Perkalian matriks dan ketergantungan urutan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian matriks dan ketergantungan urutan” sebagai keterampilan terukur. Jika A berordo m×n dan B berordo n×p, AB berordo m×p dengan (AB)ᵢⱼ=Σₖaᵢₖbₖⱼ; BA dapat tidak terdefinisi atau berbeda dari AB.
+**Fokus bab:** Bab ini mengembangkan “Perkalian matriks dan ketergantungan urutan” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Perkalian matriks dan ketergantungan urutan” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta jika A berordo m×n dan B berordo n×p, AB berordo m×p dengan (AB)ᵢⱼ=Σₖaᵢₖbₖⱼ; BA dapat tidak terdefinisi atau berbeda dari AB..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Perkalian matriks dan ketergantungan urutan” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Perkalian matriks dan ketergantungan urutan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian matriks dan ketergantungan urutan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perkalian matriks dan ketergantungan urutan</strong></summary>
@@ -3882,11 +3882,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks identitas, nol, diagonal, dan segitiga” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Matriks identitas, nol, diagonal, dan segitiga” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks identitas, nol, diagonal, dan segitiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks identitas, nol, diagonal, dan segitiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks identitas, nol, diagonal, dan segitiga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks identitas, nol, diagonal, dan segitiga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
@@ -3928,11 +3928,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Transpose dan simetri matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transpose dan simetri matriks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Transpose dan simetri matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Transpose dan simetri matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Transpose dan simetri matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Transpose dan simetri matriks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Transpose dan simetri matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Transpose dan simetri matriks</strong></summary>
@@ -3974,11 +3974,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Matriks elementer dan operasi baris</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks elementer dan operasi baris” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Matriks elementer dan operasi baris” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks elementer dan operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks elementer dan operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks elementer dan operasi baris” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks elementer dan operasi baris” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks elementer dan operasi baris</strong></summary>
@@ -4020,11 +4020,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Eliminasi Gauss-Jordan dan invers</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi Gauss-Jordan dan invers” sebagai keterampilan terukur. Bentuk matriks augmentasi dan lakukan operasi baris elementer; baris [0 … 0 | c] dengan c≠0 menandakan inkonsistensi, sedangkan variabel nonpivot dapat menjadi parameter bebas.
+**Fokus bab:** Bab ini mengembangkan “Eliminasi Gauss-Jordan dan invers” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Eliminasi Gauss-Jordan dan invers”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta bentuk matriks augmentasi dan lakukan operasi baris elementer; baris [0 … 0 | c] dengan c≠0 menandakan inkonsistensi, sedangkan variabel nonpivot dapat menjadi parameter bebas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Eliminasi Gauss-Jordan dan invers”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Eliminasi Gauss-Jordan dan invers” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi Gauss-Jordan dan invers” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Eliminasi Gauss-Jordan dan invers</strong></summary>
@@ -4066,30 +4066,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Determinan berordo dua dan tiga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Determinan berordo dua dan tiga” sebagai keterampilan terukur. Untuk matriks 2×2, det[[a,b],[c,d]]=ad−bc; ekspansi kofaktor memakai tanda (−1)^(i+j). Determinan tak nol ekuivalen dengan invertibilitas matriks persegi.
+**Fokus bab:** Bab ini mengembangkan “Determinan berordo dua dan tiga” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Determinan berordo dua dan tiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk matriks 2×2, det[[a,b],[c,d]]=ad−bc; ekspansi kofaktor memakai tanda (−1)^(i+j). Determinan tak nol ekuivalen dengan invertibilitas matriks persegi..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Determinan berordo dua dan tiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Determinan berordo dua dan tiga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Determinan berordo dua dan tiga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Determinan berordo dua dan tiga</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Determinan berordo dua dan tiga” pada Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Determinan berordo dua dan tiga” pada Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Determinan berordo dua dan tiga</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Determinan berordo dua dan tiga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Determinan berordo dua dan tiga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Determinan berordo dua dan tiga</strong></summary>
 
-**Brief:** Susun alur metode untuk “Determinan berordo dua dan tiga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Determinan berordo dua dan tiga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
@@ -4112,30 +4112,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Ekspansi kofaktor dan tanda permutasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekspansi kofaktor dan tanda permutasi” sebagai keterampilan terukur. Untuk matriks 2×2, det[[a,b],[c,d]]=ad−bc; ekspansi kofaktor memakai tanda (−1)^(i+j). Determinan tak nol ekuivalen dengan invertibilitas matriks persegi.
+**Fokus bab:** Bab ini mengembangkan “Ekspansi kofaktor dan tanda permutasi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Ekspansi kofaktor dan tanda permutasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk matriks 2×2, det[[a,b],[c,d]]=ad−bc; ekspansi kofaktor memakai tanda (−1)^(i+j). Determinan tak nol ekuivalen dengan invertibilitas matriks persegi..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Ekspansi kofaktor dan tanda permutasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Ekspansi kofaktor dan tanda permutasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ekspansi kofaktor dan tanda permutasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ekspansi kofaktor dan tanda permutasi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Ekspansi kofaktor dan tanda permutasi” dalam Matriks dan Determinan dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Ekspansi kofaktor dan tanda permutasi” dalam Matriks dan Determinan dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ekspansi kofaktor dan tanda permutasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekspansi kofaktor dan tanda permutasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ekspansi kofaktor dan tanda permutasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ekspansi kofaktor dan tanda permutasi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ekspansi kofaktor dan tanda permutasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ekspansi kofaktor dan tanda permutasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
@@ -4158,30 +4158,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Sifat determinan terhadap operasi baris</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sifat determinan terhadap operasi baris” sebagai keterampilan terukur. Untuk matriks 2×2, det[[a,b],[c,d]]=ad−bc; ekspansi kofaktor memakai tanda (−1)^(i+j). Determinan tak nol ekuivalen dengan invertibilitas matriks persegi.
+**Fokus bab:** Bab ini mengembangkan “Sifat determinan terhadap operasi baris” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Sifat determinan terhadap operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk matriks 2×2, det[[a,b],[c,d]]=ad−bc; ekspansi kofaktor memakai tanda (−1)^(i+j). Determinan tak nol ekuivalen dengan invertibilitas matriks persegi..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Sifat determinan terhadap operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Sifat determinan terhadap operasi baris” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sifat determinan terhadap operasi baris” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sifat determinan terhadap operasi baris</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Sifat determinan terhadap operasi baris” dalam Matriks dan Determinan; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Sifat determinan terhadap operasi baris” dalam Matriks dan Determinan; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Sifat determinan terhadap operasi baris</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sifat determinan terhadap operasi baris” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Sifat determinan terhadap operasi baris” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Sifat determinan terhadap operasi baris</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sifat determinan terhadap operasi baris”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Sifat determinan terhadap operasi baris”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
 
 </details>
 
@@ -4204,11 +4204,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Kriteria invertibilitas dan rank</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria invertibilitas dan rank” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kriteria invertibilitas dan rank” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Kriteria invertibilitas dan rank” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Kriteria invertibilitas dan rank” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Kriteria invertibilitas dan rank” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria invertibilitas dan rank” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kriteria invertibilitas dan rank</strong></summary>
@@ -4250,11 +4250,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Aturan Cramer dan batas kegunaannya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aturan Cramer dan batas kegunaannya” sebagai keterampilan terukur. Aturan Cramer berlaku untuk sistem persegi dengan det(A)≠0; nyatakan xᵢ=det(Aᵢ)/det(A) dan jelaskan mengapa metode ini tidak menyelesaikan kasus singular.
+**Fokus bab:** Bab ini mengembangkan “Aturan Cramer dan batas kegunaannya” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Aturan Cramer dan batas kegunaannya” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta aturan Cramer berlaku untuk sistem persegi dengan det(A)≠0; nyatakan xᵢ=det(Aᵢ)/det(A) dan jelaskan mengapa metode ini tidak menyelesaikan kasus singular..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Aturan Cramer dan batas kegunaannya” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Aturan Cramer dan batas kegunaannya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aturan Cramer dan batas kegunaannya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aturan Cramer dan batas kegunaannya</strong></summary>
@@ -4296,11 +4296,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Matriks sebagai representasi sistem linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks sebagai representasi sistem linear” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Matriks sebagai representasi sistem linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Matriks sebagai representasi sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Matriks sebagai representasi sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks sebagai representasi sistem linear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks sebagai representasi sistem linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks sebagai representasi sistem linear</strong></summary>
@@ -4342,11 +4342,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aplikasi matriks dan audit kesalahan komputasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aplikasi matriks dan audit kesalahan komputasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Aplikasi matriks dan audit kesalahan komputasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Aplikasi matriks dan audit kesalahan komputasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Aplikasi matriks dan audit kesalahan komputasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aplikasi matriks dan audit kesalahan komputasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
@@ -4411,11 +4411,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Ruang vektor dan medan skalar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang vektor dan medan skalar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ruang vektor dan medan skalar” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang vektor dan medan skalar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang vektor dan medan skalar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Ruang vektor dan medan skalar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ruang vektor dan medan skalar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ruang vektor dan medan skalar</strong></summary>
@@ -4457,11 +4457,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksioma ruang vektor melalui contoh dan kontra contoh” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksioma ruang vektor melalui contoh dan kontra contoh” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Aksioma ruang vektor melalui contoh dan kontra contoh” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Aksioma ruang vektor melalui contoh dan kontra contoh” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Aksioma ruang vektor melalui contoh dan kontra contoh” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksioma ruang vektor melalui contoh dan kontra contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
@@ -4503,11 +4503,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Subruang dan uji penutupan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subruang dan uji penutupan” sebagai keterampilan terukur. Uji subruang melalui ketak-kosongan, penutupan terhadap penjumlahan, dan penutupan terhadap perkalian skalar; satu kegagalan sudah cukup sebagai kontra contoh.
+**Fokus bab:** Bab ini mengembangkan “Subruang dan uji penutupan” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Subruang dan uji penutupan” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta uji subruang melalui ketak-kosongan, penutupan terhadap penjumlahan, dan penutupan terhadap perkalian skalar; satu kegagalan sudah cukup sebagai kontra contoh..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Subruang dan uji penutupan” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Subruang dan uji penutupan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subruang dan uji penutupan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subruang dan uji penutupan</strong></summary>
@@ -4549,11 +4549,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Kombinasi linear dan rentang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kombinasi linear dan rentang” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kombinasi linear dan rentang” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Kombinasi linear dan rentang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Kombinasi linear dan rentang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Kombinasi linear dan rentang” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kombinasi linear dan rentang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kombinasi linear dan rentang</strong></summary>
@@ -4595,11 +4595,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Ketergantungan dan kebebasan linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ketergantungan dan kebebasan linear” sebagai keterampilan terukur. Periksa c₁v₁+…+cₖvₖ=0; solusi nontrivial membuktikan ketergantungan, sedangkan hanya solusi nol membuktikan kebebasan linear.
+**Fokus bab:** Bab ini mengembangkan “Ketergantungan dan kebebasan linear” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ketergantungan dan kebebasan linear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa c₁v₁+…+cₖvₖ=0; solusi nontrivial membuktikan ketergantungan, sedangkan hanya solusi nol membuktikan kebebasan linear..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ketergantungan dan kebebasan linear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Ketergantungan dan kebebasan linear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ketergantungan dan kebebasan linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ketergantungan dan kebebasan linear</strong></summary>
@@ -4641,11 +4641,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Basis dan koordinat relatif basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Basis dan koordinat relatif basis” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Basis dan koordinat relatif basis” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis dan koordinat relatif basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis dan koordinat relatif basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Basis dan koordinat relatif basis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Basis dan koordinat relatif basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Basis dan koordinat relatif basis</strong></summary>
@@ -4687,11 +4687,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Dimensi dan teorema basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Dimensi dan teorema basis” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Dimensi dan teorema basis” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi dan teorema basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi dan teorema basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Dimensi dan teorema basis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Dimensi dan teorema basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Dimensi dan teorema basis</strong></summary>
@@ -4733,11 +4733,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang baris, ruang kolom, dan ruang nol” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ruang baris, ruang kolom, dan ruang nol” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang baris, ruang kolom, dan ruang nol” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang baris, ruang kolom, dan ruang nol” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Ruang baris, ruang kolom, dan ruang nol” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ruang baris, ruang kolom, dan ruang nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
@@ -4779,11 +4779,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang hasil kali dalam dan ortogonalitas dasar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ruang hasil kali dalam dan ortogonalitas dasar” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang hasil kali dalam dan ortogonalitas dasar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang hasil kali dalam dan ortogonalitas dasar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Ruang hasil kali dalam dan ortogonalitas dasar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ruang hasil kali dalam dan ortogonalitas dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
@@ -4825,11 +4825,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Pemetaan linear dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemetaan linear dan kernel” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Pemetaan linear dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Pemetaan linear dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Pemetaan linear dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Pemetaan linear dan kernel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemetaan linear dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemetaan linear dan kernel</strong></summary>
@@ -4871,11 +4871,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Citra, rank, dan nullity</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Citra, rank, dan nullity” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Citra, rank, dan nullity” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Citra, rank, dan nullity” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Citra, rank, dan nullity” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Citra, rank, dan nullity” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Citra, rank, dan nullity” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Citra, rank, dan nullity</strong></summary>
@@ -4917,11 +4917,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Matriks representasi transformasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks representasi transformasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Matriks representasi transformasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks representasi transformasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks representasi transformasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks representasi transformasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks representasi transformasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks representasi transformasi</strong></summary>
@@ -4963,11 +4963,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Perubahan basis dan matriks transisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perubahan basis dan matriks transisi” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Perubahan basis dan matriks transisi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Perubahan basis dan matriks transisi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Perubahan basis dan matriks transisi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Perubahan basis dan matriks transisi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perubahan basis dan matriks transisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perubahan basis dan matriks transisi</strong></summary>
@@ -5009,11 +5009,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Isomorfisme ruang vektor berdimensi hingga” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Isomorfisme ruang vektor berdimensi hingga” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme ruang vektor berdimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme ruang vektor berdimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Isomorfisme ruang vektor berdimensi hingga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Isomorfisme ruang vektor berdimensi hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
@@ -5055,11 +5055,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembuktian teorema dan pemecahan masalah struktural” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pembuktian teorema dan pemecahan masalah struktural” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pembuktian teorema dan pemecahan masalah struktural”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pembuktian teorema dan pemecahan masalah struktural”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Pembuktian teorema dan pemecahan masalah struktural” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pembuktian teorema dan pemecahan masalah struktural” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
@@ -5124,30 +5124,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Motivasi nilai eigen melalui transformasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi nilai eigen melalui transformasi” sebagai keterampilan terukur. Cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen.
+**Fokus bab:** Bab ini mengembangkan “Motivasi nilai eigen melalui transformasi” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Motivasi nilai eigen melalui transformasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Motivasi nilai eigen melalui transformasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Motivasi nilai eigen melalui transformasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi nilai eigen melalui transformasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Motivasi nilai eigen melalui transformasi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Motivasi nilai eigen melalui transformasi” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Motivasi nilai eigen melalui transformasi” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Motivasi nilai eigen melalui transformasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Motivasi nilai eigen melalui transformasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Motivasi nilai eigen melalui transformasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Motivasi nilai eigen melalui transformasi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Motivasi nilai eigen melalui transformasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Motivasi nilai eigen melalui transformasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5170,30 +5170,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Persamaan nilai eigen dan vektor eigen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan nilai eigen dan vektor eigen” sebagai keterampilan terukur. Cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen.
+**Fokus bab:** Bab ini mengembangkan “Persamaan nilai eigen dan vektor eigen” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan nilai eigen dan vektor eigen” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan nilai eigen dan vektor eigen” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan nilai eigen dan vektor eigen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan nilai eigen dan vektor eigen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan nilai eigen dan vektor eigen</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Persamaan nilai eigen dan vektor eigen” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Persamaan nilai eigen dan vektor eigen” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Persamaan nilai eigen dan vektor eigen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Persamaan nilai eigen dan vektor eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Persamaan nilai eigen dan vektor eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Persamaan nilai eigen dan vektor eigen</strong></summary>
 
-**Brief:** Susun alur metode untuk “Persamaan nilai eigen dan vektor eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Persamaan nilai eigen dan vektor eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5216,30 +5216,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Polinomial karakteristik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial karakteristik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Polinomial karakteristik” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial karakteristik”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial karakteristik”.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial karakteristik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial karakteristik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial karakteristik</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Polinomial karakteristik” dalam Nilai Eigen dan Diagonalisasi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Polinomial karakteristik” dalam Nilai Eigen dan Diagonalisasi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Polinomial karakteristik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial karakteristik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Polinomial karakteristik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Polinomial karakteristik</strong></summary>
 
-**Brief:** Susun alur metode untuk “Polinomial karakteristik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Polinomial karakteristik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -5262,30 +5262,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Ruang eigen dan multiplisitas geometrik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang eigen dan multiplisitas geometrik” sebagai keterampilan terukur. Definisikan multiplisitas m melalui (x−a)^m|p tetapi (x−a)^(m+1)∤p; bedakan akar berbeda dari jumlah akar yang dihitung dengan multiplisitas.
+**Fokus bab:** Bab ini mengembangkan “Ruang eigen dan multiplisitas geometrik” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Ruang eigen dan multiplisitas geometrik” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan multiplisitas m melalui (x−a)^m|p tetapi (x−a)^(m+1)∤p; bedakan akar berbeda dari jumlah akar yang dihitung dengan multiplisitas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Ruang eigen dan multiplisitas geometrik” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Ruang eigen dan multiplisitas geometrik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ruang eigen dan multiplisitas geometrik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ruang eigen dan multiplisitas geometrik</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Ruang eigen dan multiplisitas geometrik” dalam Nilai Eigen dan Diagonalisasi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Ruang eigen dan multiplisitas geometrik” dalam Nilai Eigen dan Diagonalisasi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ruang eigen dan multiplisitas geometrik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang eigen dan multiplisitas geometrik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ruang eigen dan multiplisitas geometrik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ruang eigen dan multiplisitas geometrik</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ruang eigen dan multiplisitas geometrik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ruang eigen dan multiplisitas geometrik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5308,11 +5308,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Multiplisitas aljabar dan perbandingannya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Multiplisitas aljabar dan perbandingannya” sebagai keterampilan terukur. Definisikan multiplisitas m melalui (x−a)^m|p tetapi (x−a)^(m+1)∤p; bedakan akar berbeda dari jumlah akar yang dihitung dengan multiplisitas.
+**Fokus bab:** Bab ini mengembangkan “Multiplisitas aljabar dan perbandingannya” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Multiplisitas aljabar dan perbandingannya”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan multiplisitas m melalui (x−a)^m|p tetapi (x−a)^(m+1)∤p; bedakan akar berbeda dari jumlah akar yang dihitung dengan multiplisitas..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Multiplisitas aljabar dan perbandingannya”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Multiplisitas aljabar dan perbandingannya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Multiplisitas aljabar dan perbandingannya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Multiplisitas aljabar dan perbandingannya</strong></summary>
@@ -5354,30 +5354,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Kriteria diagonalisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria diagonalisasi” sebagai keterampilan terukur. Jika kolom P adalah basis vektor eigen dan P invertibel, A=PDP⁻¹; jelaskan bahwa tidak semua matriks persegi dapat didiagonalisasi.
+**Fokus bab:** Bab ini mengembangkan “Kriteria diagonalisasi” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Kriteria diagonalisasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta jika kolom P adalah basis vektor eigen dan P invertibel, A=PDP⁻¹; jelaskan bahwa tidak semua matriks persegi dapat didiagonalisasi..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Kriteria diagonalisasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Kriteria diagonalisasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria diagonalisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kriteria diagonalisasi</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Kriteria diagonalisasi” dalam Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Kriteria diagonalisasi” dalam Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Kriteria diagonalisasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kriteria diagonalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Kriteria diagonalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Kriteria diagonalisasi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Kriteria diagonalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Kriteria diagonalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5400,30 +5400,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Membangun matriks diagonal dan basis eigen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Membangun matriks diagonal dan basis eigen” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Membangun matriks diagonal dan basis eigen” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Membangun matriks diagonal dan basis eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Membangun matriks diagonal dan basis eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Membangun matriks diagonal dan basis eigen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Membangun matriks diagonal dan basis eigen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Membangun matriks diagonal dan basis eigen</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Membangun matriks diagonal dan basis eigen” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Membangun matriks diagonal dan basis eigen” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Membangun matriks diagonal dan basis eigen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Membangun matriks diagonal dan basis eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Membangun matriks diagonal dan basis eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Membangun matriks diagonal dan basis eigen</strong></summary>
 
-**Brief:** Susun alur metode untuk “Membangun matriks diagonal dan basis eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Membangun matriks diagonal dan basis eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5446,30 +5446,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Pangkat matriks melalui diagonalisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pangkat matriks melalui diagonalisasi” sebagai keterampilan terukur. Untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Fokus bab:** Bab ini mengembangkan “Pangkat matriks melalui diagonalisasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Pangkat matriks melalui diagonalisasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Pangkat matriks melalui diagonalisasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Pangkat matriks melalui diagonalisasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pangkat matriks melalui diagonalisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pangkat matriks melalui diagonalisasi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Pangkat matriks melalui diagonalisasi” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Pangkat matriks melalui diagonalisasi” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Pangkat matriks melalui diagonalisasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pangkat matriks melalui diagonalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Pangkat matriks melalui diagonalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Pangkat matriks melalui diagonalisasi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Pangkat matriks melalui diagonalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Pangkat matriks melalui diagonalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5492,11 +5492,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Sistem dinamik diskret linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem dinamik diskret linear” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sistem dinamik diskret linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Sistem dinamik diskret linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Sistem dinamik diskret linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
 
-**Batas bab:** Materi yang dibahas adalah “Sistem dinamik diskret linear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sistem dinamik diskret linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sistem dinamik diskret linear</strong></summary>
@@ -5538,30 +5538,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Matriks simetris dan ortogonalitas eigen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks simetris dan ortogonalitas eigen” sebagai keterampilan terukur. Matriks simetris real memiliki basis ortonormal vektor eigen dan A=QDQᵀ; jangan memperluas hasil ini ke semua matriks.
+**Fokus bab:** Bab ini mengembangkan “Matriks simetris dan ortogonalitas eigen” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks simetris dan ortogonalitas eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta matriks simetris real memiliki basis ortonormal vektor eigen dan A=QDQᵀ; jangan memperluas hasil ini ke semua matriks..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks simetris dan ortogonalitas eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks simetris dan ortogonalitas eigen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks simetris dan ortogonalitas eigen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks simetris dan ortogonalitas eigen</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Matriks simetris dan ortogonalitas eigen” dalam Nilai Eigen dan Diagonalisasi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Matriks simetris dan ortogonalitas eigen” dalam Nilai Eigen dan Diagonalisasi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Matriks simetris dan ortogonalitas eigen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks simetris dan ortogonalitas eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Matriks simetris dan ortogonalitas eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Matriks simetris dan ortogonalitas eigen</strong></summary>
 
-**Brief:** Susun alur metode untuk “Matriks simetris dan ortogonalitas eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Matriks simetris dan ortogonalitas eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
 
 </details>
 
@@ -5584,30 +5584,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Teorema spektral dalam dimensi hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema spektral dalam dimensi hingga” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Teorema spektral dalam dimensi hingga” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema spektral dalam dimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema spektral dalam dimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema spektral dalam dimensi hingga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema spektral dalam dimensi hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema spektral dalam dimensi hingga</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Teorema spektral dalam dimensi hingga” dalam Nilai Eigen dan Diagonalisasi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Mulailah dari contoh konkret untuk “Teorema spektral dalam dimensi hingga” dalam Nilai Eigen dan Diagonalisasi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Teorema spektral dalam dimensi hingga</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema spektral dalam dimensi hingga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Teorema spektral dalam dimensi hingga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Teorema spektral dalam dimensi hingga</strong></summary>
 
-**Brief:** Susun alur metode untuk “Teorema spektral dalam dimensi hingga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Teorema spektral dalam dimensi hingga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5630,30 +5630,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Nilai eigen matriks segitiga dan blok</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Nilai eigen matriks segitiga dan blok” sebagai keterampilan terukur. Cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen.
+**Fokus bab:** Bab ini mengembangkan “Nilai eigen matriks segitiga dan blok” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Nilai eigen matriks segitiga dan blok” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Nilai eigen matriks segitiga dan blok” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Nilai eigen matriks segitiga dan blok” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Nilai eigen matriks segitiga dan blok” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Nilai eigen matriks segitiga dan blok</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Nilai eigen matriks segitiga dan blok” dalam Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Nilai eigen matriks segitiga dan blok” dalam Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Nilai eigen matriks segitiga dan blok</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Nilai eigen matriks segitiga dan blok” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Nilai eigen matriks segitiga dan blok” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Nilai eigen matriks segitiga dan blok</strong></summary>
 
-**Brief:** Susun alur metode untuk “Nilai eigen matriks segitiga dan blok”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Nilai eigen matriks segitiga dan blok”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5676,11 +5676,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kegagalan diagonalitas dan bentuk Jordan pengantar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kegagalan diagonalitas dan bentuk Jordan pengantar” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Kegagalan diagonalitas dan bentuk Jordan pengantar” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Kegagalan diagonalitas dan bentuk Jordan pengantar” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Kegagalan diagonalitas dan bentuk Jordan pengantar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kegagalan diagonalitas dan bentuk Jordan pengantar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
@@ -5722,30 +5722,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Nilai eigen atas medan real dan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Nilai eigen atas medan real dan kompleks” sebagai keterampilan terukur. Cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen.
+**Fokus bab:** Bab ini mengembangkan “Nilai eigen atas medan real dan kompleks” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Nilai eigen atas medan real dan kompleks” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta cari λ dari det(A−λI)=0, lalu hitung ker(A−λI) untuk memperoleh vektor eigen bukan nol; akar karakteristik saja belum menentukan basis eigen..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Nilai eigen atas medan real dan kompleks” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Nilai eigen atas medan real dan kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Nilai eigen atas medan real dan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Nilai eigen atas medan real dan kompleks</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Nilai eigen atas medan real dan kompleks” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Nilai eigen atas medan real dan kompleks” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Nilai eigen atas medan real dan kompleks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Nilai eigen atas medan real dan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Nilai eigen atas medan real dan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Nilai eigen atas medan real dan kompleks</strong></summary>
 
-**Brief:** Susun alur metode untuk “Nilai eigen atas medan real dan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Nilai eigen atas medan real dan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
 
 </details>
 
@@ -5768,11 +5768,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Interpretasi, verifikasi numerik, dan batas metode” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Interpretasi, verifikasi numerik, dan batas metode” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Interpretasi, verifikasi numerik, dan batas metode”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Interpretasi, verifikasi numerik, dan batas metode”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Interpretasi, verifikasi numerik, dan batas metode” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Interpretasi, verifikasi numerik, dan batas metode” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
@@ -5837,11 +5837,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan real</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi perluasan bilangan real” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Motivasi perluasan bilangan real” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Motivasi perluasan bilangan real”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Motivasi perluasan bilangan real”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Motivasi perluasan bilangan real” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi perluasan bilangan real” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Motivasi perluasan bilangan real</strong></summary>
@@ -5883,11 +5883,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk a+bi dan kesamaan bilangan kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bentuk a+bi dan kesamaan bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Bentuk a+bi dan kesamaan bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Bentuk a+bi dan kesamaan bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk a+bi dan kesamaan bilangan kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk a+bi dan kesamaan bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
@@ -5929,11 +5929,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penjumlahan, pengurangan, dan perkalian kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Penjumlahan, pengurangan, dan perkalian kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Penjumlahan, pengurangan, dan perkalian kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Penjumlahan, pengurangan, dan perkalian kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Penjumlahan, pengurangan, dan perkalian kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Penjumlahan, pengurangan, dan perkalian kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
@@ -5975,11 +5975,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Pembagian dan penggunaan konjugat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembagian dan penggunaan konjugat” sebagai keterampilan terukur. Untuk z=a+bi, z̄=a−bi dan |z|²=zz̄=a²+b²; pembagian oleh w memerlukan w≠0 dan dapat dilakukan dengan mengalikan konjugat w.
+**Fokus bab:** Bab ini mengembangkan “Pembagian dan penggunaan konjugat” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian dan penggunaan konjugat”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk z=a+bi, z̄=a−bi dan |z|²=zz̄=a²+b²; pembagian oleh w memerlukan w≠0 dan dapat dilakukan dengan mengalikan konjugat w..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian dan penggunaan konjugat”.
 
-**Batas bab:** Materi yang dibahas adalah “Pembagian dan penggunaan konjugat” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pembagian dan penggunaan konjugat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pembagian dan penggunaan konjugat</strong></summary>
@@ -6021,11 +6021,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Modulus dan jarak pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modulus dan jarak pada bidang kompleks” sebagai keterampilan terukur. Untuk z=a+bi, z̄=a−bi dan |z|²=zz̄=a²+b²; pembagian oleh w memerlukan w≠0 dan dapat dilakukan dengan mengalikan konjugat w.
+**Fokus bab:** Bab ini mengembangkan “Modulus dan jarak pada bidang kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Modulus dan jarak pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk z=a+bi, z̄=a−bi dan |z|²=zz̄=a²+b²; pembagian oleh w memerlukan w≠0 dan dapat dilakukan dengan mengalikan konjugat w..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Modulus dan jarak pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Modulus dan jarak pada bidang kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modulus dan jarak pada bidang kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modulus dan jarak pada bidang kompleks</strong></summary>
@@ -6067,11 +6067,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Argumen dan sudut bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Argumen dan sudut bilangan kompleks” sebagai keterampilan terukur. Tuliskan z=r(cosθ+i sinθ); De Moivre memberi zⁿ=rⁿ(cos nθ+i sin nθ), sedangkan akar ke-n memakai sudut (θ+2πk)/n untuk k=0,…,n−1.
+**Fokus bab:** Bab ini mengembangkan “Argumen dan sudut bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Argumen dan sudut bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tuliskan z=r(cosθ+i sinθ); De Moivre memberi zⁿ=rⁿ(cos nθ+i sin nθ), sedangkan akar ke-n memakai sudut (θ+2πk)/n untuk k=0,…,n−1..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Argumen dan sudut bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Argumen dan sudut bilangan kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Argumen dan sudut bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Argumen dan sudut bilangan kompleks</strong></summary>
@@ -6113,11 +6113,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Bentuk polar dan bentuk eksponensial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk polar dan bentuk eksponensial” sebagai keterampilan terukur. Untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Fokus bab:** Bab ini mengembangkan “Bentuk polar dan bentuk eksponensial” sebagai keterampilan terukur: pembaca harus menghitung “Bentuk polar dan bentuk eksponensial” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Bentuk polar dan bentuk eksponensial” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk polar dan bentuk eksponensial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk polar dan bentuk eksponensial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk polar dan bentuk eksponensial</strong></summary>
@@ -6159,11 +6159,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Perkalian serta pembagian dalam bentuk polar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian serta pembagian dalam bentuk polar” sebagai keterampilan terukur. Tuliskan z=r(cosθ+i sinθ); De Moivre memberi zⁿ=rⁿ(cos nθ+i sin nθ), sedangkan akar ke-n memakai sudut (θ+2πk)/n untuk k=0,…,n−1.
+**Fokus bab:** Bab ini mengembangkan “Perkalian serta pembagian dalam bentuk polar” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian serta pembagian dalam bentuk polar”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tuliskan z=r(cosθ+i sinθ); De Moivre memberi zⁿ=rⁿ(cos nθ+i sin nθ), sedangkan akar ke-n memakai sudut (θ+2πk)/n untuk k=0,…,n−1..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian serta pembagian dalam bentuk polar”.
 
-**Batas bab:** Materi yang dibahas adalah “Perkalian serta pembagian dalam bentuk polar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian serta pembagian dalam bentuk polar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perkalian serta pembagian dalam bentuk polar</strong></summary>
@@ -6205,11 +6205,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Rumus De Moivre dan pangkat bilangan kompleks” sebagai keterampilan terukur. Untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Fokus bab:** Bab ini mengembangkan “Rumus De Moivre dan pangkat bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Rumus De Moivre dan pangkat bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Rumus De Moivre dan pangkat bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Rumus De Moivre dan pangkat bilangan kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Rumus De Moivre dan pangkat bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
@@ -6251,11 +6251,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar ke-n dan susunan akar pada bidang kompleks” sebagai keterampilan terukur. Tuliskan z=r(cosθ+i sinθ); De Moivre memberi zⁿ=rⁿ(cos nθ+i sin nθ), sedangkan akar ke-n memakai sudut (θ+2πk)/n untuk k=0,…,n−1.
+**Fokus bab:** Bab ini mengembangkan “Akar ke-n dan susunan akar pada bidang kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Akar ke-n dan susunan akar pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tuliskan z=r(cosθ+i sinθ); De Moivre memberi zⁿ=rⁿ(cos nθ+i sin nθ), sedangkan akar ke-n memakai sudut (θ+2πk)/n untuk k=0,…,n−1..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Akar ke-n dan susunan akar pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Akar ke-n dan susunan akar pada bidang kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Akar ke-n dan susunan akar pada bidang kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
@@ -6297,11 +6297,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Persamaan polinomial dan akar kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan polinomial dan akar kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Persamaan polinomial dan akar kompleks” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan polinomial dan akar kompleks” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan polinomial dan akar kompleks” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan polinomial dan akar kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan polinomial dan akar kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan polinomial dan akar kompleks</strong></summary>
@@ -6343,11 +6343,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konjugasi, akar berpasangan, dan koefisien real” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Konjugasi, akar berpasangan, dan koefisien real” sebagai keterampilan terukur: pembaca harus menerjemahkan “Konjugasi, akar berpasangan, dan koefisien real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Konjugasi, akar berpasangan, dan koefisien real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Konjugasi, akar berpasangan, dan koefisien real” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konjugasi, akar berpasangan, dan koefisien real” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
@@ -6389,11 +6389,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transformasi geometris sederhana pada bidang kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Transformasi geometris sederhana pada bidang kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Transformasi geometris sederhana pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Transformasi geometris sederhana pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Transformasi geometris sederhana pada bidang kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Transformasi geometris sederhana pada bidang kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
@@ -6435,11 +6435,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Identitas trigonometri melalui bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas trigonometri melalui bilangan kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Identitas trigonometri melalui bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Identitas trigonometri melalui bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Identitas trigonometri melalui bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Identitas trigonometri melalui bilangan kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Identitas trigonometri melalui bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Identitas trigonometri melalui bilangan kompleks</strong></summary>
@@ -6481,11 +6481,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemodelan dan pemeriksaan hasil kompleks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pemodelan dan pemeriksaan hasil kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Pemodelan dan pemeriksaan hasil kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Pemodelan dan pemeriksaan hasil kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Pemodelan dan pemeriksaan hasil kompleks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemodelan dan pemeriksaan hasil kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
@@ -6550,11 +6550,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Masalah klasik penyelesaian polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Masalah klasik penyelesaian polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Masalah klasik penyelesaian polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Masalah klasik penyelesaian polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Masalah klasik penyelesaian polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Masalah klasik penyelesaian polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Masalah klasik penyelesaian polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Masalah klasik penyelesaian polinomial</strong></summary>
@@ -6596,11 +6596,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Akar, medan pemisah, dan medan dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar, medan pemisah, dan medan dasar” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Akar, medan pemisah, dan medan dasar” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Akar, medan pemisah, dan medan dasar”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Akar, medan pemisah, dan medan dasar”.
 
-**Batas bab:** Materi yang dibahas adalah “Akar, medan pemisah, dan medan dasar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Akar, medan pemisah, dan medan dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Akar, medan pemisah, dan medan dasar</strong></summary>
@@ -6642,30 +6642,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Ekstensi aljabar dan derajat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi aljabar dan derajat” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ekstensi aljabar dan derajat” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Ekstensi aljabar dan derajat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Ekstensi aljabar dan derajat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Ekstensi aljabar dan derajat” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi aljabar dan derajat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ekstensi aljabar dan derajat</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Ekstensi aljabar dan derajat” dalam Teori Galois, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Mulailah dari contoh konkret untuk “Ekstensi aljabar dan derajat” dalam Teori Galois, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi aljabar dan derajat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi aljabar dan derajat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ekstensi aljabar dan derajat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ekstensi aljabar dan derajat</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ekstensi aljabar dan derajat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ekstensi aljabar dan derajat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -6688,30 +6688,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Automorfisme lapangan dan aksi pada akar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Automorfisme lapangan dan aksi pada akar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Automorfisme lapangan dan aksi pada akar” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Automorfisme lapangan dan aksi pada akar”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Automorfisme lapangan dan aksi pada akar”.
 
-**Batas bab:** Materi yang dibahas adalah “Automorfisme lapangan dan aksi pada akar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Automorfisme lapangan dan aksi pada akar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Automorfisme lapangan dan aksi pada akar</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Automorfisme lapangan dan aksi pada akar” dalam Teori Galois.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Automorfisme lapangan dan aksi pada akar” dalam Teori Galois.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Automorfisme lapangan dan aksi pada akar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Automorfisme lapangan dan aksi pada akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Automorfisme lapangan dan aksi pada akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Automorfisme lapangan dan aksi pada akar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Automorfisme lapangan dan aksi pada akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Automorfisme lapangan dan aksi pada akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -6734,11 +6734,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Grup Galois sebagai grup simetri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup Galois sebagai grup simetri” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Grup Galois sebagai grup simetri” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Grup Galois sebagai grup simetri”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Grup Galois sebagai grup simetri”.
 
-**Batas bab:** Materi yang dibahas adalah “Grup Galois sebagai grup simetri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Grup Galois sebagai grup simetri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Grup Galois sebagai grup simetri</strong></summary>
@@ -6780,11 +6780,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Polinomial separabel dan inseparabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial separabel dan inseparabel” sebagai keterampilan terukur. Gunakan gcd(f,f′)=1 untuk menguji separabilitas pada konteks yang sesuai; jelaskan peran karakteristik medan dan jangan mengasumsikan karakteristik nol tanpa menyatakannya.
+**Fokus bab:** Bab ini mengembangkan “Polinomial separabel dan inseparabel” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial separabel dan inseparabel”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan gcd(f,f′)=1 untuk menguji separabilitas pada konteks yang sesuai; jelaskan peran karakteristik medan dan jangan mengasumsikan karakteristik nol tanpa menyatakannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial separabel dan inseparabel”.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial separabel dan inseparabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial separabel dan inseparabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial separabel dan inseparabel</strong></summary>
@@ -6826,11 +6826,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Medan pemisah dan konstruksi contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan pemisah dan konstruksi contoh” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Medan pemisah dan konstruksi contoh” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Medan pemisah dan konstruksi contoh”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Medan pemisah dan konstruksi contoh”.
 
-**Batas bab:** Materi yang dibahas adalah “Medan pemisah dan konstruksi contoh” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Medan pemisah dan konstruksi contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Medan pemisah dan konstruksi contoh</strong></summary>
@@ -6872,11 +6872,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Subgrup dan medan antara</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup dan medan antara” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Subgrup dan medan antara” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Subgrup dan medan antara”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Subgrup dan medan antara”.
 
-**Batas bab:** Materi yang dibahas adalah “Subgrup dan medan antara” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup dan medan antara” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subgrup dan medan antara</strong></summary>
@@ -6918,11 +6918,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Korespondensi dasar Galois</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Korespondensi dasar Galois” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Korespondensi dasar Galois” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Korespondensi dasar Galois”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Korespondensi dasar Galois”.
 
-**Batas bab:** Materi yang dibahas adalah “Korespondensi dasar Galois” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Korespondensi dasar Galois” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Korespondensi dasar Galois</strong></summary>
@@ -6964,11 +6964,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial kuadrat dan kubik sebagai studi kasus” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Polinomial kuadrat dan kubik sebagai studi kasus” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial kuadrat dan kubik sebagai studi kasus”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial kuadrat dan kubik sebagai studi kasus”.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial kuadrat dan kubik sebagai studi kasus” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial kuadrat dan kubik sebagai studi kasus” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
@@ -7010,11 +7010,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Grup permutasi akar dan polinomial umum</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup permutasi akar dan polinomial umum” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Grup permutasi akar dan polinomial umum” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Grup permutasi akar dan polinomial umum”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Grup permutasi akar dan polinomial umum”.
 
-**Batas bab:** Materi yang dibahas adalah “Grup permutasi akar dan polinomial umum” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Grup permutasi akar dan polinomial umum” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Grup permutasi akar dan polinomial umum</strong></summary>
@@ -7056,11 +7056,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Kriteria keterpecahan dengan radikal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria keterpecahan dengan radikal” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Kriteria keterpecahan dengan radikal” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Kriteria keterpecahan dengan radikal”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Kriteria keterpecahan dengan radikal”.
 
-**Batas bab:** Materi yang dibahas adalah “Kriteria keterpecahan dengan radikal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria keterpecahan dengan radikal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kriteria keterpecahan dengan radikal</strong></summary>
@@ -7102,11 +7102,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Grup solvabel dan rantai komposisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup solvabel dan rantai komposisi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Grup solvabel dan rantai komposisi” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Grup solvabel dan rantai komposisi”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Grup solvabel dan rantai komposisi”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Grup solvabel dan rantai komposisi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Grup solvabel dan rantai komposisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Grup solvabel dan rantai komposisi</strong></summary>
@@ -7148,30 +7148,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ketidakmungkinan rumus radikal umum derajat lima” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Ketidakmungkinan rumus radikal umum derajat lima” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ketidakmungkinan rumus radikal umum derajat lima”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ketidakmungkinan rumus radikal umum derajat lima”.
 
-**Batas bab:** Materi yang dibahas adalah “Ketidakmungkinan rumus radikal umum derajat lima” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ketidakmungkinan rumus radikal umum derajat lima” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Ketidakmungkinan rumus radikal umum derajat lima” dalam Teori Galois. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Ketidakmungkinan rumus radikal umum derajat lima” dalam Teori Galois. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ketidakmungkinan rumus radikal umum derajat lima” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ketidakmungkinan rumus radikal umum derajat lima” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ketidakmungkinan rumus radikal umum derajat lima”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ketidakmungkinan rumus radikal umum derajat lima”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -7194,11 +7194,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh terpandu, batas teorema, dan sintesis” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh terpandu, batas teorema, dan sintesis” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh terpandu, batas teorema, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh terpandu, batas teorema, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh terpandu, batas teorema, dan sintesis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh terpandu, batas teorema, dan sintesis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
@@ -7263,11 +7263,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Operasi biner dan definisi grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi biner dan definisi grup” sebagai keterampilan terukur. Periksa penutupan, asosiativitas, identitas, dan invers; komutativitas bukan aksioma grup umum.
+**Fokus bab:** Bab ini mengembangkan “Operasi biner dan definisi grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Operasi biner dan definisi grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa penutupan, asosiativitas, identitas, dan invers; komutativitas bukan aksioma grup umum..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Operasi biner dan definisi grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Operasi biner dan definisi grup” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Operasi biner dan definisi grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Operasi biner dan definisi grup</strong></summary>
@@ -7309,11 +7309,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Contoh grup numerik dan simetri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh grup numerik dan simetri” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh grup numerik dan simetri” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Contoh grup numerik dan simetri” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Contoh grup numerik dan simetri” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh grup numerik dan simetri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh grup numerik dan simetri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh grup numerik dan simetri</strong></summary>
@@ -7355,11 +7355,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Identitas, invers, dan hukum pembatalan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas, invers, dan hukum pembatalan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Identitas, invers, dan hukum pembatalan” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Identitas, invers, dan hukum pembatalan”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Identitas, invers, dan hukum pembatalan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Identitas, invers, dan hukum pembatalan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Identitas, invers, dan hukum pembatalan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Identitas, invers, dan hukum pembatalan</strong></summary>
@@ -7401,11 +7401,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Subgrup dan kriteria subgrup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup dan kriteria subgrup” sebagai keterampilan terukur. Untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers.
+**Fokus bab:** Bab ini mengembangkan “Subgrup dan kriteria subgrup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup dan kriteria subgrup” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup dan kriteria subgrup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Subgrup dan kriteria subgrup” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup dan kriteria subgrup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subgrup dan kriteria subgrup</strong></summary>
@@ -7447,11 +7447,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Subgrup siklik dan orde elemen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup siklik dan orde elemen” sebagai keterampilan terukur. Untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers.
+**Fokus bab:** Bab ini mengembangkan “Subgrup siklik dan orde elemen” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup siklik dan orde elemen” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup siklik dan orde elemen” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Subgrup siklik dan orde elemen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup siklik dan orde elemen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subgrup siklik dan orde elemen</strong></summary>
@@ -7493,11 +7493,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Grup permutasi dan notasi siklus</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup permutasi dan notasi siklus” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Grup permutasi dan notasi siklus” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup permutasi dan notasi siklus” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup permutasi dan notasi siklus” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Grup permutasi dan notasi siklus” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Grup permutasi dan notasi siklus” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Grup permutasi dan notasi siklus</strong></summary>
@@ -7539,11 +7539,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Koset kiri dan kanan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Koset kiri dan kanan” sebagai keterampilan terukur. Untuk grup hingga G dan subgrup H, |G|=[G:H]|H|; karena itu orde H membagi orde G. Kebalikannya tidak menjamin adanya subgrup dengan setiap orde pembagi.
+**Fokus bab:** Bab ini mengembangkan “Koset kiri dan kanan” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Koset kiri dan kanan” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk grup hingga G dan subgrup H, |G|=[G:H]|H|; karena itu orde H membagi orde G. Kebalikannya tidak menjamin adanya subgrup dengan setiap orde pembagi..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Koset kiri dan kanan” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Koset kiri dan kanan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Koset kiri dan kanan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Koset kiri dan kanan</strong></summary>
@@ -7585,11 +7585,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Teorema Lagrange dan konsekuensinya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema Lagrange dan konsekuensinya” sebagai keterampilan terukur. Tetapkan domain, kodomain, dan aturan pemetaan; range adalah citra aktual dan dapat lebih kecil daripada kodomain.
+**Fokus bab:** Bab ini mengembangkan “Teorema Lagrange dan konsekuensinya” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Teorema Lagrange dan konsekuensinya”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan domain, kodomain, dan aturan pemetaan; range adalah citra aktual dan dapat lebih kecil daripada kodomain..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Teorema Lagrange dan konsekuensinya”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema Lagrange dan konsekuensinya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema Lagrange dan konsekuensinya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema Lagrange dan konsekuensinya</strong></summary>
@@ -7631,11 +7631,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Subgrup normal dan grup hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup normal dan grup hasil bagi” sebagai keterampilan terukur. Untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers.
+**Fokus bab:** Bab ini mengembangkan “Subgrup normal dan grup hasil bagi” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup normal dan grup hasil bagi” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup normal dan grup hasil bagi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Subgrup normal dan grup hasil bagi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup normal dan grup hasil bagi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subgrup normal dan grup hasil bagi</strong></summary>
@@ -7677,11 +7677,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Homomorfisme dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme dan kernel” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Homomorfisme dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Homomorfisme dan kernel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Homomorfisme dan kernel</strong></summary>
@@ -7723,11 +7723,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Isomorfisme dan invariansi struktur</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Isomorfisme dan invariansi struktur” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Isomorfisme dan invariansi struktur” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme dan invariansi struktur” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme dan invariansi struktur” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Isomorfisme dan invariansi struktur” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Isomorfisme dan invariansi struktur” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Isomorfisme dan invariansi struktur</strong></summary>
@@ -7769,11 +7769,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Teorema isomorfisme pertama</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema isomorfisme pertama” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Teorema isomorfisme pertama” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme pertama” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme pertama” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema isomorfisme pertama” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema isomorfisme pertama” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema isomorfisme pertama</strong></summary>
@@ -7815,11 +7815,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Produk langsung grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Produk langsung grup” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Produk langsung grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Produk langsung grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Produk langsung grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Produk langsung grup” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Produk langsung grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Produk langsung grup</strong></summary>
@@ -7861,11 +7861,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Aksioma presentasi grup dan generator-relasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksioma presentasi grup dan generator-relasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksioma presentasi grup dan generator-relasi” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksioma presentasi grup dan generator-relasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksioma presentasi grup dan generator-relasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Aksioma presentasi grup dan generator-relasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksioma presentasi grup dan generator-relasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksioma presentasi grup dan generator-relasi</strong></summary>
@@ -7907,11 +7907,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Strategi pembuktian dan klasifikasi contoh hingga” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Strategi pembuktian dan klasifikasi contoh hingga” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Strategi pembuktian dan klasifikasi contoh hingga”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Strategi pembuktian dan klasifikasi contoh hingga”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Strategi pembuktian dan klasifikasi contoh hingga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Strategi pembuktian dan klasifikasi contoh hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
@@ -7976,11 +7976,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Definisi gelanggang dan variasi konvensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi gelanggang dan variasi konvensi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Definisi gelanggang dan variasi konvensi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Definisi gelanggang dan variasi konvensi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Definisi gelanggang dan variasi konvensi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Definisi gelanggang dan variasi konvensi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Definisi gelanggang dan variasi konvensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Definisi gelanggang dan variasi konvensi</strong></summary>
@@ -8022,11 +8022,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Contoh gelanggang bilangan dan matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh gelanggang bilangan dan matriks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh gelanggang bilangan dan matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Contoh gelanggang bilangan dan matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Contoh gelanggang bilangan dan matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh gelanggang bilangan dan matriks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh gelanggang bilangan dan matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh gelanggang bilangan dan matriks</strong></summary>
@@ -8068,11 +8068,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang komutatif, identitas, dan pembagi nol” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang komutatif, identitas, dan pembagi nol” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang komutatif, identitas, dan pembagi nol” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang komutatif, identitas, dan pembagi nol” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang komutatif, identitas, dan pembagi nol” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang komutatif, identitas, dan pembagi nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
@@ -8114,11 +8114,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Subgelanggang dan uji penutupan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgelanggang dan uji penutupan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Subgelanggang dan uji penutupan” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Subgelanggang dan uji penutupan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Subgelanggang dan uji penutupan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Subgelanggang dan uji penutupan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subgelanggang dan uji penutupan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subgelanggang dan uji penutupan</strong></summary>
@@ -8160,11 +8160,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Unit, elemen nilpoten, dan idempoten</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Unit, elemen nilpoten, dan idempoten” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Unit, elemen nilpoten, dan idempoten” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Unit, elemen nilpoten, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Unit, elemen nilpoten, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Unit, elemen nilpoten, dan idempoten” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Unit, elemen nilpoten, dan idempoten” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Unit, elemen nilpoten, dan idempoten</strong></summary>
@@ -8206,30 +8206,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Karakteristik gelanggang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Karakteristik gelanggang” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Karakteristik gelanggang” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik gelanggang” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik gelanggang” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Karakteristik gelanggang” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Karakteristik gelanggang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Karakteristik gelanggang</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Karakteristik gelanggang” dalam Gelanggang dan Ideal. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Karakteristik gelanggang” dalam Gelanggang dan Ideal. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Karakteristik gelanggang</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Karakteristik gelanggang” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Karakteristik gelanggang” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Karakteristik gelanggang</strong></summary>
 
-**Brief:** Susun alur metode untuk “Karakteristik gelanggang”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Karakteristik gelanggang”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -8252,11 +8252,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Ideal kiri, kanan, dan dua sisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal kiri, kanan, dan dua sisi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ideal kiri, kanan, dan dua sisi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal kiri, kanan, dan dua sisi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal kiri, kanan, dan dua sisi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal kiri, kanan, dan dua sisi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal kiri, kanan, dan dua sisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal kiri, kanan, dan dua sisi</strong></summary>
@@ -8298,11 +8298,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Ideal yang dibangkitkan oleh himpunan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal yang dibangkitkan oleh himpunan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ideal yang dibangkitkan oleh himpunan” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal yang dibangkitkan oleh himpunan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal yang dibangkitkan oleh himpunan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal yang dibangkitkan oleh himpunan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal yang dibangkitkan oleh himpunan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal yang dibangkitkan oleh himpunan</strong></summary>
@@ -8344,11 +8344,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Gelanggang hasil bagi oleh ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang hasil bagi oleh ideal” sebagai keterampilan terukur. Definisikan kelas a+I dan operasi kelas; ideal I menjamin operasi terdefinisi baik. Hubungkan hasil bagi dengan homomorfisme kanonik yang kernel-nya I.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang hasil bagi oleh ideal” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi oleh ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan kelas a+I dan operasi kelas; ideal I menjamin operasi terdefinisi baik. Hubungkan hasil bagi dengan homomorfisme kanonik yang kernel-nya I..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi oleh ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang hasil bagi oleh ideal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang hasil bagi oleh ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang hasil bagi oleh ideal</strong></summary>
@@ -8390,11 +8390,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Homomorfisme gelanggang dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme gelanggang dan kernel” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Homomorfisme gelanggang dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme gelanggang dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme gelanggang dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Homomorfisme gelanggang dan kernel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme gelanggang dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Homomorfisme gelanggang dan kernel</strong></summary>
@@ -8436,11 +8436,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Teorema isomorfisme gelanggang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema isomorfisme gelanggang” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Teorema isomorfisme gelanggang” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme gelanggang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme gelanggang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema isomorfisme gelanggang” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema isomorfisme gelanggang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema isomorfisme gelanggang</strong></summary>
@@ -8482,11 +8482,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Gelanggang polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Gelanggang polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang polinomial</strong></summary>
@@ -8528,11 +8528,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang matriks dan contoh nonkomutatif” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang matriks dan contoh nonkomutatif” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Gelanggang matriks dan contoh nonkomutatif” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Gelanggang matriks dan contoh nonkomutatif” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang matriks dan contoh nonkomutatif” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang matriks dan contoh nonkomutatif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
@@ -8574,11 +8574,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Ideal prima dan maksimal sebagai pengantar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal prima dan maksimal sebagai pengantar” sebagai keterampilan terukur. Untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini.
+**Fokus bab:** Bab ini mengembangkan “Ideal prima dan maksimal sebagai pengantar” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan maksimal sebagai pengantar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan maksimal sebagai pengantar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal prima dan maksimal sebagai pengantar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal prima dan maksimal sebagai pengantar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal prima dan maksimal sebagai pengantar</strong></summary>
@@ -8620,11 +8620,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perbandingan contoh dan kontra contoh gelanggang” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Perbandingan contoh dan kontra contoh gelanggang” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Perbandingan contoh dan kontra contoh gelanggang” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Perbandingan contoh dan kontra contoh gelanggang” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Perbandingan contoh dan kontra contoh gelanggang” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perbandingan contoh dan kontra contoh gelanggang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
@@ -8689,11 +8689,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Unit, asosiasi, dan faktorisasi trivial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Unit, asosiasi, dan faktorisasi trivial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Unit, asosiasi, dan faktorisasi trivial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Unit, asosiasi, dan faktorisasi trivial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Unit, asosiasi, dan faktorisasi trivial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Unit, asosiasi, dan faktorisasi trivial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
@@ -8735,11 +8735,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Elemen prima dan irreduksibel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Elemen prima dan irreduksibel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Elemen prima dan irreduksibel” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Elemen prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Elemen prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Elemen prima dan irreduksibel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Elemen prima dan irreduksibel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Elemen prima dan irreduksibel</strong></summary>
@@ -8781,11 +8781,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Domain integral dan pembagi nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain integral dan pembagi nol” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Domain integral dan pembagi nol” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain integral dan pembagi nol”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain integral dan pembagi nol”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Domain integral dan pembagi nol” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Domain integral dan pembagi nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Domain integral dan pembagi nol</strong></summary>
@@ -8827,11 +8827,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Algoritma pembagian di bilangan bulat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian di bilangan bulat” sebagai keterampilan terukur. Untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r.
+**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian di bilangan bulat” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian di bilangan bulat”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian di bilangan bulat”.
 
-**Batas bab:** Materi yang dibahas adalah “Algoritma pembagian di bilangan bulat” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma pembagian di bilangan bulat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Algoritma pembagian di bilangan bulat</strong></summary>
@@ -8873,11 +8873,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Domain Euclid dan fungsi ukuran</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain Euclid dan fungsi ukuran” sebagai keterampilan terukur. Nyatakan fungsi ukuran δ dan pembagian a=bq+r dengan r=0 atau δ(r)<δ(b); tunjukkan bagaimana algoritma Euclid menghasilkan gcd.
+**Fokus bab:** Bab ini mengembangkan “Domain Euclid dan fungsi ukuran” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain Euclid dan fungsi ukuran”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta nyatakan fungsi ukuran δ dan pembagian a=bq+r dengan r=0 atau δ(r)<δ(b); tunjukkan bagaimana algoritma Euclid menghasilkan gcd..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain Euclid dan fungsi ukuran”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Domain Euclid dan fungsi ukuran” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Domain Euclid dan fungsi ukuran” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Domain Euclid dan fungsi ukuran</strong></summary>
@@ -8919,11 +8919,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Domain ideal utama</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain ideal utama” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Domain ideal utama” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Domain ideal utama” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Domain ideal utama” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Domain ideal utama</strong></summary>
@@ -8965,11 +8965,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Domain faktorisasi unik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain faktorisasi unik” sebagai keterampilan terukur. UFD berarti faktorisasi hingga menjadi irreduksibel unik hingga urutan dan asosiasi; bedakan sifat ini dari keberadaan algoritma pembagian.
+**Fokus bab:** Bab ini mengembangkan “Domain faktorisasi unik” sebagai keterampilan terukur: pembaca harus menerjemahkan “Domain faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta uFD berarti faktorisasi hingga menjadi irreduksibel unik hingga urutan dan asosiasi; bedakan sifat ini dari keberadaan algoritma pembagian..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Domain faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Domain faktorisasi unik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Domain faktorisasi unik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Domain faktorisasi unik</strong></summary>
@@ -9011,11 +9011,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Hubungan prima dan irreduksibel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hubungan prima dan irreduksibel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Hubungan prima dan irreduksibel” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Hubungan prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Hubungan prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Hubungan prima dan irreduksibel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Hubungan prima dan irreduksibel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Hubungan prima dan irreduksibel</strong></summary>
@@ -9057,11 +9057,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Faktorisasi polinomial di atas medan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi polinomial di atas medan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Faktorisasi polinomial di atas medan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi polinomial di atas medan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi polinomial di atas medan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Faktorisasi polinomial di atas medan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi polinomial di atas medan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Faktorisasi polinomial di atas medan</strong></summary>
@@ -9103,11 +9103,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Kriteria Eisenstein dan perubahan variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria Eisenstein dan perubahan variabel” sebagai keterampilan terukur. Kriteria Eisenstein memerlukan prima p yang membagi semua koefisien selain koefisien utama, tidak membagi koefisien utama, dan p² tidak membagi konstanta; hubungkan ke Q[x] melalui lemma Gauss.
+**Fokus bab:** Bab ini mengembangkan “Kriteria Eisenstein dan perubahan variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Kriteria Eisenstein dan perubahan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kriteria Eisenstein memerlukan prima p yang membagi semua koefisien selain koefisien utama, tidak membagi koefisien utama, dan p² tidak membagi konstanta; hubungkan ke Q[x] melalui lemma Gauss..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Kriteria Eisenstein dan perubahan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Kriteria Eisenstein dan perubahan variabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria Eisenstein dan perubahan variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kriteria Eisenstein dan perubahan variabel</strong></summary>
@@ -9149,11 +9149,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Lemma Gauss untuk polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lemma Gauss untuk polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Lemma Gauss untuk polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lemma Gauss untuk polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lemma Gauss untuk polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Lemma Gauss untuk polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Lemma Gauss untuk polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Lemma Gauss untuk polinomial</strong></summary>
@@ -9195,11 +9195,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perluasan faktorisasi ke gelanggang polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Perluasan faktorisasi ke gelanggang polinomial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Perluasan faktorisasi ke gelanggang polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Perluasan faktorisasi ke gelanggang polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Perluasan faktorisasi ke gelanggang polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perluasan faktorisasi ke gelanggang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
@@ -9241,11 +9241,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Contoh kegagalan faktorisasi unik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh kegagalan faktorisasi unik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh kegagalan faktorisasi unik” sebagai keterampilan terukur: pembaca harus menerjemahkan “Contoh kegagalan faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Contoh kegagalan faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh kegagalan faktorisasi unik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh kegagalan faktorisasi unik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh kegagalan faktorisasi unik</strong></summary>
@@ -9287,11 +9287,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi dalam konteks bilangan aljabar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Faktorisasi dalam konteks bilangan aljabar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi dalam konteks bilangan aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi dalam konteks bilangan aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Faktorisasi dalam konteks bilangan aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi dalam konteks bilangan aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
@@ -9333,11 +9333,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Strategi pembuktian dan batas teorema faktorisasi” sebagai keterampilan terukur. Gunakan p(a)=0 jika dan hanya jika (x−a) membagi p(x); sisa pembagian oleh x−a adalah p(a). Satu akar tidak membuktikan bahwa faktorisasi telah lengkap.
+**Fokus bab:** Bab ini mengembangkan “Strategi pembuktian dan batas teorema faktorisasi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Strategi pembuktian dan batas teorema faktorisasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan p(a)=0 jika dan hanya jika (x−a) membagi p(x); sisa pembagian oleh x−a adalah p(a). Satu akar tidak membuktikan bahwa faktorisasi telah lengkap..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Strategi pembuktian dan batas teorema faktorisasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Strategi pembuktian dan batas teorema faktorisasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Strategi pembuktian dan batas teorema faktorisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
@@ -9402,30 +9402,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Lapangan dan sublapangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lapangan dan sublapangan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Lapangan dan sublapangan” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Lapangan dan sublapangan” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Lapangan dan sublapangan” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
 
-**Batas bab:** Materi yang dibahas adalah “Lapangan dan sublapangan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Lapangan dan sublapangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Lapangan dan sublapangan</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Lapangan dan sublapangan” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Lapangan dan sublapangan” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Lapangan dan sublapangan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lapangan dan sublapangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Lapangan dan sublapangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Lapangan dan sublapangan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Lapangan dan sublapangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Lapangan dan sublapangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9448,30 +9448,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Karakteristik lapangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Karakteristik lapangan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Karakteristik lapangan” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik lapangan” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik lapangan” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
 
-**Batas bab:** Materi yang dibahas adalah “Karakteristik lapangan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Karakteristik lapangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Karakteristik lapangan</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Karakteristik lapangan” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Karakteristik lapangan” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Karakteristik lapangan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Karakteristik lapangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Karakteristik lapangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Karakteristik lapangan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Karakteristik lapangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Karakteristik lapangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9494,30 +9494,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Ekstensi lapangan sebagai ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi lapangan sebagai ruang vektor” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ekstensi lapangan sebagai ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ekstensi lapangan sebagai ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ekstensi lapangan sebagai ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Ekstensi lapangan sebagai ruang vektor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi lapangan sebagai ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ekstensi lapangan sebagai ruang vektor</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ekstensi lapangan sebagai ruang vektor” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Ekstensi lapangan sebagai ruang vektor” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi lapangan sebagai ruang vektor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi lapangan sebagai ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ekstensi lapangan sebagai ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ekstensi lapangan sebagai ruang vektor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ekstensi lapangan sebagai ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ekstensi lapangan sebagai ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9540,30 +9540,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Derajat ekstensi dan hukum menara</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Derajat ekstensi dan hukum menara” sebagai keterampilan terukur. Untuk F⊆K⊆L dengan derajat hingga, [L:F]=[L:K][K:F]; tunjukkan basis komposit dan nyatakan syarat hingga.
+**Fokus bab:** Bab ini mengembangkan “Derajat ekstensi dan hukum menara” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Derajat ekstensi dan hukum menara” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk F⊆K⊆L dengan derajat hingga, [L:F]=[L:K][K:F]; tunjukkan basis komposit dan nyatakan syarat hingga..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Derajat ekstensi dan hukum menara” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
 
-**Batas bab:** Materi yang dibahas adalah “Derajat ekstensi dan hukum menara” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Derajat ekstensi dan hukum menara” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Derajat ekstensi dan hukum menara</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Derajat ekstensi dan hukum menara” dalam Teori Lapangan dan Ekstensi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Derajat ekstensi dan hukum menara” dalam Teori Lapangan dan Ekstensi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Derajat ekstensi dan hukum menara</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Derajat ekstensi dan hukum menara” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Derajat ekstensi dan hukum menara” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Derajat ekstensi dan hukum menara</strong></summary>
 
-**Brief:** Susun alur metode untuk “Derajat ekstensi dan hukum menara”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Derajat ekstensi dan hukum menara”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9586,30 +9586,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Elemen aljabar dan polinomial minimal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Elemen aljabar dan polinomial minimal” sebagai keterampilan terukur. Untuk α aljabar atas F, polinomial minimal monik mα berderajat terkecil yang menganulir α bersifat irreduksibel dan membagi setiap polinomial yang menganulir α.
+**Fokus bab:** Bab ini mengembangkan “Elemen aljabar dan polinomial minimal” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Elemen aljabar dan polinomial minimal”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk α aljabar atas F, polinomial minimal monik mα berderajat terkecil yang menganulir α bersifat irreduksibel dan membagi setiap polinomial yang menganulir α..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Elemen aljabar dan polinomial minimal”.
 
-**Batas bab:** Materi yang dibahas adalah “Elemen aljabar dan polinomial minimal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Elemen aljabar dan polinomial minimal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Elemen aljabar dan polinomial minimal</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Elemen aljabar dan polinomial minimal” dalam Teori Lapangan dan Ekstensi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Mulailah dari contoh konkret untuk “Elemen aljabar dan polinomial minimal” dalam Teori Lapangan dan Ekstensi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Elemen aljabar dan polinomial minimal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Elemen aljabar dan polinomial minimal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Elemen aljabar dan polinomial minimal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Elemen aljabar dan polinomial minimal</strong></summary>
 
-**Brief:** Susun alur metode untuk “Elemen aljabar dan polinomial minimal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Elemen aljabar dan polinomial minimal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9632,30 +9632,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Elemen transendental dan ekstensi rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Elemen transendental dan ekstensi rasional” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Elemen transendental dan ekstensi rasional” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Elemen transendental dan ekstensi rasional” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Elemen transendental dan ekstensi rasional” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
 
-**Batas bab:** Materi yang dibahas adalah “Elemen transendental dan ekstensi rasional” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Elemen transendental dan ekstensi rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Elemen transendental dan ekstensi rasional</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Elemen transendental dan ekstensi rasional” dalam Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Elemen transendental dan ekstensi rasional” dalam Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Elemen transendental dan ekstensi rasional</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Elemen transendental dan ekstensi rasional” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Elemen transendental dan ekstensi rasional” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Elemen transendental dan ekstensi rasional</strong></summary>
 
-**Brief:** Susun alur metode untuk “Elemen transendental dan ekstensi rasional”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Elemen transendental dan ekstensi rasional”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9678,30 +9678,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstruksi ekstensi dengan menambahkan akar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Konstruksi ekstensi dengan menambahkan akar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Konstruksi ekstensi dengan menambahkan akar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Konstruksi ekstensi dengan menambahkan akar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Konstruksi ekstensi dengan menambahkan akar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konstruksi ekstensi dengan menambahkan akar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konstruksi ekstensi dengan menambahkan akar” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konstruksi ekstensi dengan menambahkan akar” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konstruksi ekstensi dengan menambahkan akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Konstruksi ekstensi dengan menambahkan akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Konstruksi ekstensi dengan menambahkan akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Konstruksi ekstensi dengan menambahkan akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9724,30 +9724,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Lapangan pemisah dan pemecahan polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lapangan pemisah dan pemecahan polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Lapangan pemisah dan pemecahan polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lapangan pemisah dan pemecahan polinomial”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lapangan pemisah dan pemecahan polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Lapangan pemisah dan pemecahan polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Lapangan pemisah dan pemecahan polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Lapangan pemisah dan pemecahan polinomial</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Lapangan pemisah dan pemecahan polinomial” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Lapangan pemisah dan pemecahan polinomial” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Lapangan pemisah dan pemecahan polinomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lapangan pemisah dan pemecahan polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Lapangan pemisah dan pemecahan polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Lapangan pemisah dan pemecahan polinomial</strong></summary>
 
-**Brief:** Susun alur metode untuk “Lapangan pemisah dan pemecahan polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Lapangan pemisah dan pemecahan polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9770,30 +9770,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Ekstensi normal dan separabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi normal dan separabel” sebagai keterampilan terukur. Gunakan gcd(f,f′)=1 untuk menguji separabilitas pada konteks yang sesuai; jelaskan peran karakteristik medan dan jangan mengasumsikan karakteristik nol tanpa menyatakannya.
+**Fokus bab:** Bab ini mengembangkan “Ekstensi normal dan separabel” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ekstensi normal dan separabel”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan gcd(f,f′)=1 untuk menguji separabilitas pada konteks yang sesuai; jelaskan peran karakteristik medan dan jangan mengasumsikan karakteristik nol tanpa menyatakannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ekstensi normal dan separabel”.
 
-**Batas bab:** Materi yang dibahas adalah “Ekstensi normal dan separabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi normal dan separabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ekstensi normal dan separabel</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ekstensi normal dan separabel” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Ekstensi normal dan separabel” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi normal dan separabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi normal dan separabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ekstensi normal dan separabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ekstensi normal dan separabel</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ekstensi normal dan separabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ekstensi normal dan separabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9816,11 +9816,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Medan berhingga dan polinomial irreduksibel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan berhingga dan polinomial irreduksibel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Medan berhingga dan polinomial irreduksibel” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Medan berhingga dan polinomial irreduksibel”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Medan berhingga dan polinomial irreduksibel”.
 
-**Batas bab:** Materi yang dibahas adalah “Medan berhingga dan polinomial irreduksibel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Medan berhingga dan polinomial irreduksibel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Medan berhingga dan polinomial irreduksibel</strong></summary>
@@ -9862,30 +9862,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Akar satuan dan ekstensi siklotomik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar satuan dan ekstensi siklotomik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Akar satuan dan ekstensi siklotomik” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Akar satuan dan ekstensi siklotomik”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Akar satuan dan ekstensi siklotomik”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Akar satuan dan ekstensi siklotomik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Akar satuan dan ekstensi siklotomik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Akar satuan dan ekstensi siklotomik</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Akar satuan dan ekstensi siklotomik” dalam Teori Lapangan dan Ekstensi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Mulailah dari contoh konkret untuk “Akar satuan dan ekstensi siklotomik” dalam Teori Lapangan dan Ekstensi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Akar satuan dan ekstensi siklotomik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Akar satuan dan ekstensi siklotomik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Akar satuan dan ekstensi siklotomik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Akar satuan dan ekstensi siklotomik</strong></summary>
 
-**Brief:** Susun alur metode untuk “Akar satuan dan ekstensi siklotomik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Akar satuan dan ekstensi siklotomik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9908,30 +9908,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi melalui polinomial kuadrat dan kubik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ekstensi melalui polinomial kuadrat dan kubik” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ekstensi melalui polinomial kuadrat dan kubik”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ekstensi melalui polinomial kuadrat dan kubik”.
 
-**Batas bab:** Materi yang dibahas adalah “Ekstensi melalui polinomial kuadrat dan kubik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi melalui polinomial kuadrat dan kubik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Ekstensi melalui polinomial kuadrat dan kubik” dalam Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Ekstensi melalui polinomial kuadrat dan kubik” dalam Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi melalui polinomial kuadrat dan kubik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ekstensi melalui polinomial kuadrat dan kubik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ekstensi melalui polinomial kuadrat dan kubik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ekstensi melalui polinomial kuadrat dan kubik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -9954,11 +9954,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstruksi geometri dengan penggaris dan jangka” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Konstruksi geometri dengan penggaris dan jangka” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Konstruksi geometri dengan penggaris dan jangka”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Konstruksi geometri dengan penggaris dan jangka”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Konstruksi geometri dengan penggaris dan jangka” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konstruksi geometri dengan penggaris dan jangka” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
@@ -10000,30 +10000,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Konsep dasar ekstensi inseparabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konsep dasar ekstensi inseparabel” sebagai keterampilan terukur. Gunakan gcd(f,f′)=1 untuk menguji separabilitas pada konteks yang sesuai; jelaskan peran karakteristik medan dan jangan mengasumsikan karakteristik nol tanpa menyatakannya.
+**Fokus bab:** Bab ini mengembangkan “Konsep dasar ekstensi inseparabel” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Konsep dasar ekstensi inseparabel”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan gcd(f,f′)=1 untuk menguji separabilitas pada konteks yang sesuai; jelaskan peran karakteristik medan dan jangan mengasumsikan karakteristik nol tanpa menyatakannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Konsep dasar ekstensi inseparabel”.
 
-**Batas bab:** Materi yang dibahas adalah “Konsep dasar ekstensi inseparabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konsep dasar ekstensi inseparabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konsep dasar ekstensi inseparabel</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Konsep dasar ekstensi inseparabel” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Konsep dasar ekstensi inseparabel” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Konsep dasar ekstensi inseparabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konsep dasar ekstensi inseparabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Konsep dasar ekstensi inseparabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Konsep dasar ekstensi inseparabel</strong></summary>
 
-**Brief:** Susun alur metode untuk “Konsep dasar ekstensi inseparabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Konsep dasar ekstensi inseparabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -10046,30 +10046,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh komputasi dan pembuktian derajat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh komputasi dan pembuktian derajat” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh komputasi dan pembuktian derajat” sebagai keterampilan terukur: pembaca harus menjalankan atau mengevaluasi prosedur simbolik untuk “Contoh komputasi dan pembuktian derajat” dengan domain koefisien dan kriteria verifikasi yang eksplisit. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjalankan atau mengevaluasi prosedur simbolik untuk “Contoh komputasi dan pembuktian derajat” dengan domain koefisien dan kriteria verifikasi yang eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh komputasi dan pembuktian derajat” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh komputasi dan pembuktian derajat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh komputasi dan pembuktian derajat</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Contoh komputasi dan pembuktian derajat” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Contoh komputasi dan pembuktian derajat” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Contoh komputasi dan pembuktian derajat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh komputasi dan pembuktian derajat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Contoh komputasi dan pembuktian derajat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Contoh komputasi dan pembuktian derajat</strong></summary>
 
-**Brief:** Susun alur metode untuk “Contoh komputasi dan pembuktian derajat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Contoh komputasi dan pembuktian derajat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -10115,11 +10115,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Definisi modul kiri dan kanan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi modul kiri dan kanan” sebagai keterampilan terukur. Nyatakan aksioma modul atas gelanggang R dan bedakan modul kiri/kanan bila R nonkomutatif; basis tidak selalu ada pada modul umum.
+**Fokus bab:** Bab ini mengembangkan “Definisi modul kiri dan kanan” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Definisi modul kiri dan kanan” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta nyatakan aksioma modul atas gelanggang R dan bedakan modul kiri/kanan bila R nonkomutatif; basis tidak selalu ada pada modul umum..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Definisi modul kiri dan kanan” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Definisi modul kiri dan kanan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Definisi modul kiri dan kanan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Definisi modul kiri dan kanan</strong></summary>
@@ -10161,11 +10161,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh modul atas bilangan bulat dan gelanggang polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh modul atas bilangan bulat dan gelanggang polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh modul atas bilangan bulat dan gelanggang polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh modul atas bilangan bulat dan gelanggang polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh modul atas bilangan bulat dan gelanggang polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh modul atas bilangan bulat dan gelanggang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
@@ -10207,11 +10207,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Submodul dan kriteria submodul</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Submodul dan kriteria submodul” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Submodul dan kriteria submodul” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Submodul dan kriteria submodul” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Submodul dan kriteria submodul” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Submodul dan kriteria submodul” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Submodul dan kriteria submodul” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Submodul dan kriteria submodul</strong></summary>
@@ -10253,11 +10253,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Modul siklik dan modul yang dibangkitkan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul siklik dan modul yang dibangkitkan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Modul siklik dan modul yang dibangkitkan” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul siklik dan modul yang dibangkitkan” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul siklik dan modul yang dibangkitkan” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Modul siklik dan modul yang dibangkitkan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul siklik dan modul yang dibangkitkan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul siklik dan modul yang dibangkitkan</strong></summary>
@@ -10299,11 +10299,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Modul bebas dan basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul bebas dan basis” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Modul bebas dan basis” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Modul bebas dan basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Modul bebas dan basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Modul bebas dan basis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul bebas dan basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul bebas dan basis</strong></summary>
@@ -10345,11 +10345,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Modul hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul hasil bagi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Modul hasil bagi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Modul hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Modul hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Modul hasil bagi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul hasil bagi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul hasil bagi</strong></summary>
@@ -10391,11 +10391,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Homomorfisme modul dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme modul dan kernel” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Homomorfisme modul dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme modul dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme modul dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Homomorfisme modul dan kernel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme modul dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Homomorfisme modul dan kernel</strong></summary>
@@ -10437,11 +10437,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Produk langsung dan jumlah langsung</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Produk langsung dan jumlah langsung” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Produk langsung dan jumlah langsung” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Produk langsung dan jumlah langsung” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Produk langsung dan jumlah langsung” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Produk langsung dan jumlah langsung” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Produk langsung dan jumlah langsung” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Produk langsung dan jumlah langsung</strong></summary>
@@ -10483,11 +10483,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Modul hingga dibangkitkan dan relasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul hingga dibangkitkan dan relasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Modul hingga dibangkitkan dan relasi” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul hingga dibangkitkan dan relasi” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul hingga dibangkitkan dan relasi” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Modul hingga dibangkitkan dan relasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul hingga dibangkitkan dan relasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul hingga dibangkitkan dan relasi</strong></summary>
@@ -10529,11 +10529,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Modul sederhana dan semisederhana</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul sederhana dan semisederhana” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Modul sederhana dan semisederhana” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul sederhana dan semisederhana” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul sederhana dan semisederhana” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Modul sederhana dan semisederhana” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul sederhana dan semisederhana” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul sederhana dan semisederhana</strong></summary>
@@ -10575,11 +10575,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Modul atas domain ideal utama</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul atas domain ideal utama” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Modul atas domain ideal utama” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Modul atas domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Modul atas domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Modul atas domain ideal utama” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul atas domain ideal utama” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul atas domain ideal utama</strong></summary>
@@ -10621,11 +10621,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Teorema struktur modul hingga dibangkitkan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema struktur modul hingga dibangkitkan” sebagai keterampilan terukur. Teorema struktur modul hingga dibangkitkan berlaku atas PID dengan syarat pembangkitan hingga; jelaskan bentuk komponen siklik/torsi dan jangan menggeneralisasikannya ke semua gelanggang.
+**Fokus bab:** Bab ini mengembangkan “Teorema struktur modul hingga dibangkitkan” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Teorema struktur modul hingga dibangkitkan” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta teorema struktur modul hingga dibangkitkan berlaku atas PID dengan syarat pembangkitan hingga; jelaskan bentuk komponen siklik/torsi dan jangan menggeneralisasikannya ke semua gelanggang..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Teorema struktur modul hingga dibangkitkan” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema struktur modul hingga dibangkitkan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema struktur modul hingga dibangkitkan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema struktur modul hingga dibangkitkan</strong></summary>
@@ -10667,11 +10667,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Torsi dan modul bebas-torsi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Torsi dan modul bebas-torsi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Torsi dan modul bebas-torsi” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Torsi dan modul bebas-torsi” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Torsi dan modul bebas-torsi” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Torsi dan modul bebas-torsi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Torsi dan modul bebas-torsi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Torsi dan modul bebas-torsi</strong></summary>
@@ -10713,30 +10713,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Tensor produk sebagai pengantar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Tensor produk sebagai pengantar” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Tensor produk sebagai pengantar” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Tensor produk sebagai pengantar” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Tensor produk sebagai pengantar” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Tensor produk sebagai pengantar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Tensor produk sebagai pengantar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Tensor produk sebagai pengantar</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Tensor produk sebagai pengantar” dalam Modul atas Gelanggang; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Tensor produk sebagai pengantar” dalam Modul atas Gelanggang; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Tensor produk sebagai pengantar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Tensor produk sebagai pengantar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Tensor produk sebagai pengantar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Tensor produk sebagai pengantar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Tensor produk sebagai pengantar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Tensor produk sebagai pengantar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -10759,11 +10759,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh pembuktian dan perbedaan dari ruang vektor” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh pembuktian dan perbedaan dari ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh pembuktian dan perbedaan dari ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh pembuktian dan perbedaan dari ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh pembuktian dan perbedaan dari ruang vektor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh pembuktian dan perbedaan dari ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
@@ -10828,11 +10828,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Motivasi dan bahasa aljabar komutatif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi dan bahasa aljabar komutatif” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Motivasi dan bahasa aljabar komutatif” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Motivasi dan bahasa aljabar komutatif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Motivasi dan bahasa aljabar komutatif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Motivasi dan bahasa aljabar komutatif” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi dan bahasa aljabar komutatif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Motivasi dan bahasa aljabar komutatif</strong></summary>
@@ -10874,11 +10874,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Ideal prima dan ideal maksimal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal prima dan ideal maksimal” sebagai keterampilan terukur. Untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini.
+**Fokus bab:** Bab ini mengembangkan “Ideal prima dan ideal maksimal” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan ideal maksimal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan ideal maksimal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal prima dan ideal maksimal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal prima dan ideal maksimal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal prima dan ideal maksimal</strong></summary>
@@ -10920,11 +10920,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Spektrum prima sebagai himpunan terstruktur</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Spektrum prima sebagai himpunan terstruktur” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Spektrum prima sebagai himpunan terstruktur” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Spektrum prima sebagai himpunan terstruktur” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Spektrum prima sebagai himpunan terstruktur” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Spektrum prima sebagai himpunan terstruktur” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Spektrum prima sebagai himpunan terstruktur” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Spektrum prima sebagai himpunan terstruktur</strong></summary>
@@ -10966,11 +10966,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Radikal ideal dan nilradikal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Radikal ideal dan nilradikal” sebagai keterampilan terukur. Tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara.
+**Fokus bab:** Bab ini mengembangkan “Radikal ideal dan nilradikal” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Radikal ideal dan nilradikal”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan F, medan pemisah K, dan Gal(K/F); untuk ekstensi hingga Galois, normalitas dan separabilitas diperlukan bagi korespondensi subgrup-medan antara..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Radikal ideal dan nilradikal”.
 
-**Batas bab:** Materi yang dibahas adalah “Radikal ideal dan nilradikal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Radikal ideal dan nilradikal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Radikal ideal dan nilradikal</strong></summary>
@@ -11012,11 +11012,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang hasil bagi dan korespondensi ideal” sebagai keterampilan terukur. Definisikan kelas a+I dan operasi kelas; ideal I menjamin operasi terdefinisi baik. Hubungkan hasil bagi dengan homomorfisme kanonik yang kernel-nya I.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang hasil bagi dan korespondensi ideal” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi dan korespondensi ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan kelas a+I dan operasi kelas; ideal I menjamin operasi terdefinisi baik. Hubungkan hasil bagi dengan homomorfisme kanonik yang kernel-nya I..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi dan korespondensi ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang hasil bagi dan korespondensi ideal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang hasil bagi dan korespondensi ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
@@ -11058,11 +11058,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lokalisasi terhadap himpunan multiplikatif” sebagai keterampilan terukur. Nyatakan himpunan multiplikatif S dan konstruksi pecahan a/s; jelaskan relasi ekuivalensi serta bagaimana lokalisasi membuat elemen S invertibel.
+**Fokus bab:** Bab ini mengembangkan “Lokalisasi terhadap himpunan multiplikatif” sebagai keterampilan terukur: pembaca harus menerapkan definisi/teorema aljabar komutatif pada “Lokalisasi terhadap himpunan multiplikatif” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta nyatakan himpunan multiplikatif S dan konstruksi pecahan a/s; jelaskan relasi ekuivalensi serta bagaimana lokalisasi membuat elemen S invertibel..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan definisi/teorema aljabar komutatif pada “Lokalisasi terhadap himpunan multiplikatif” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar.
 
-**Batas bab:** Materi yang dibahas adalah “Lokalisasi terhadap himpunan multiplikatif” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Lokalisasi terhadap himpunan multiplikatif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
@@ -11104,11 +11104,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Gelanggang lokal dan ideal maksimal unik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang lokal dan ideal maksimal unik” sebagai keterampilan terukur. Untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang lokal dan ideal maksimal unik” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang lokal dan ideal maksimal unik” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang lokal dan ideal maksimal unik” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang lokal dan ideal maksimal unik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang lokal dan ideal maksimal unik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang lokal dan ideal maksimal unik</strong></summary>
@@ -11150,11 +11150,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Modul terlokalisasi dan perilaku lokal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul terlokalisasi dan perilaku lokal” sebagai keterampilan terukur. Nyatakan himpunan multiplikatif S dan konstruksi pecahan a/s; jelaskan relasi ekuivalensi serta bagaimana lokalisasi membuat elemen S invertibel.
+**Fokus bab:** Bab ini mengembangkan “Modul terlokalisasi dan perilaku lokal” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul terlokalisasi dan perilaku lokal” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta nyatakan himpunan multiplikatif S dan konstruksi pecahan a/s; jelaskan relasi ekuivalensi serta bagaimana lokalisasi membuat elemen S invertibel..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul terlokalisasi dan perilaku lokal” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Modul terlokalisasi dan perilaku lokal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Modul terlokalisasi dan perilaku lokal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Modul terlokalisasi dan perilaku lokal</strong></summary>
@@ -11196,11 +11196,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Gelanggang Noetherian dan kondisi rantai</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang Noetherian dan kondisi rantai” sebagai keterampilan terukur. Noetherian ekuivalen dengan kondisi rantai naik ideal atau setiap ideal dibangkitkan hingga; teorema basis Hilbert menyatakan R Noetherian mengakibatkan R[x] Noetherian.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang Noetherian dan kondisi rantai” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang Noetherian dan kondisi rantai” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta noetherian ekuivalen dengan kondisi rantai naik ideal atau setiap ideal dibangkitkan hingga; teorema basis Hilbert menyatakan R Noetherian mengakibatkan R[x] Noetherian..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang Noetherian dan kondisi rantai” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang Noetherian dan kondisi rantai” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang Noetherian dan kondisi rantai” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang Noetherian dan kondisi rantai</strong></summary>
@@ -11242,11 +11242,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Teorema basis Hilbert</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema basis Hilbert” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Teorema basis Hilbert” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema basis Hilbert” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema basis Hilbert” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema basis Hilbert” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema basis Hilbert” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema basis Hilbert</strong></summary>
@@ -11288,11 +11288,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Dimensi Krull sebagai ukuran rantai ideal” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Dimensi Krull sebagai ukuran rantai ideal” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi Krull sebagai ukuran rantai ideal” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi Krull sebagai ukuran rantai ideal” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Dimensi Krull sebagai ukuran rantai ideal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Dimensi Krull sebagai ukuran rantai ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
@@ -11334,30 +11334,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Integralitas dan ekstensi integral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Integralitas dan ekstensi integral” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Integralitas dan ekstensi integral” sebagai keterampilan terukur: pembaca harus menerapkan definisi/teorema aljabar komutatif pada “Integralitas dan ekstensi integral” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan definisi/teorema aljabar komutatif pada “Integralitas dan ekstensi integral” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar.
 
-**Batas bab:** Materi yang dibahas adalah “Integralitas dan ekstensi integral” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Integralitas dan ekstensi integral” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Integralitas dan ekstensi integral</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Integralitas dan ekstensi integral” dalam Aljabar Komutatif dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Integralitas dan ekstensi integral” dalam Aljabar Komutatif dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Integralitas dan ekstensi integral</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Integralitas dan ekstensi integral” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Integralitas dan ekstensi integral” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Integralitas dan ekstensi integral</strong></summary>
 
-**Brief:** Susun alur metode untuk “Integralitas dan ekstensi integral”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Integralitas dan ekstensi integral”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -11380,11 +11380,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Normalitas domain dan penutupan integral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Normalitas domain dan penutupan integral” sebagai keterampilan terukur. Untuk ekstensi bilangan, bedakan jejak sebagai jumlah konjugat dan norma sebagai hasil kali konjugat pada kasus separabel; nyatakan definisi alternatif melalui peta perkalian bila digunakan.
+**Fokus bab:** Bab ini mengembangkan “Normalitas domain dan penutupan integral” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Normalitas domain dan penutupan integral”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk ekstensi bilangan, bedakan jejak sebagai jumlah konjugat dan norma sebagai hasil kali konjugat pada kasus separabel; nyatakan definisi alternatif melalui peta perkalian bila digunakan..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Normalitas domain dan penutupan integral”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Normalitas domain dan penutupan integral” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Normalitas domain dan penutupan integral” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Normalitas domain dan penutupan integral</strong></summary>
@@ -11426,11 +11426,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Contoh komputasional ideal polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh komputasional ideal polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh komputasional ideal polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh komputasional ideal polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh komputasional ideal polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh komputasional ideal polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh komputasional ideal polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh komputasional ideal polinomial</strong></summary>
@@ -11472,11 +11472,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sintesis sifat lokal-global dan asumsi teorema” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Sintesis sifat lokal-global dan asumsi teorema” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Sintesis sifat lokal-global dan asumsi teorema”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Sintesis sifat lokal-global dan asumsi teorema”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Sintesis sifat lokal-global dan asumsi teorema” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sintesis sifat lokal-global dan asumsi teorema” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
@@ -11541,30 +11541,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Definisi aksi grup pada himpunan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi aksi grup pada himpunan” sebagai keterampilan terukur. Untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)].
+**Fokus bab:** Bab ini mengembangkan “Definisi aksi grup pada himpunan” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Definisi aksi grup pada himpunan” dan menyebutkan syarat grup hingga bila memakai hitungan orde. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)]..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Definisi aksi grup pada himpunan” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Definisi aksi grup pada himpunan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Definisi aksi grup pada himpunan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Definisi aksi grup pada himpunan</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Definisi aksi grup pada himpunan” dalam Aksi Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Definisi aksi grup pada himpunan” dalam Aksi Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Definisi aksi grup pada himpunan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi aksi grup pada himpunan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Definisi aksi grup pada himpunan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Definisi aksi grup pada himpunan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Definisi aksi grup pada himpunan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Definisi aksi grup pada himpunan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
@@ -11587,11 +11587,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi kiri, aksi kanan, dan konvensi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksi kiri, aksi kanan, dan konvensi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Aksi kiri, aksi kanan, dan konvensi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Aksi kiri, aksi kanan, dan konvensi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Aksi kiri, aksi kanan, dan konvensi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksi kiri, aksi kanan, dan konvensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
@@ -11633,30 +11633,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Orbit dan relasi ekuivalensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Orbit dan relasi ekuivalensi” sebagai keterampilan terukur. Untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)].
+**Fokus bab:** Bab ini mengembangkan “Orbit dan relasi ekuivalensi” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Orbit dan relasi ekuivalensi” dengan gelanggang skalar yang dinyatakan. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)]..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Orbit dan relasi ekuivalensi” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Orbit dan relasi ekuivalensi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Orbit dan relasi ekuivalensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Orbit dan relasi ekuivalensi</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Orbit dan relasi ekuivalensi” dalam Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Orbit dan relasi ekuivalensi” dalam Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Orbit dan relasi ekuivalensi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Orbit dan relasi ekuivalensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Orbit dan relasi ekuivalensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Orbit dan relasi ekuivalensi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Orbit dan relasi ekuivalensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Orbit dan relasi ekuivalensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
@@ -11679,30 +11679,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Subgrup stabilizer dan sifatnya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup stabilizer dan sifatnya” sebagai keterampilan terukur. Untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers.
+**Fokus bab:** Bab ini mengembangkan “Subgrup stabilizer dan sifatnya” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup stabilizer dan sifatnya” dan menyebutkan syarat grup hingga bila memakai hitungan orde. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk H tak kosong di G, kriteria xy⁻¹∈H untuk semua x,y∈H cukup menguji subgrup; jelaskan kaitannya dengan penutupan dan invers..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup stabilizer dan sifatnya” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Subgrup stabilizer dan sifatnya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup stabilizer dan sifatnya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subgrup stabilizer dan sifatnya</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Subgrup stabilizer dan sifatnya” pada Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Subgrup stabilizer dan sifatnya” pada Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Subgrup stabilizer dan sifatnya</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgrup stabilizer dan sifatnya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Subgrup stabilizer dan sifatnya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Subgrup stabilizer dan sifatnya</strong></summary>
 
-**Brief:** Susun alur metode untuk “Subgrup stabilizer dan sifatnya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Subgrup stabilizer dan sifatnya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
@@ -11725,30 +11725,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Teorema orbit-stabilizer</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema orbit-stabilizer” sebagai keterampilan terukur. Untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)].
+**Fokus bab:** Bab ini mengembangkan “Teorema orbit-stabilizer” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Teorema orbit-stabilizer” setelah memverifikasi aksi grup dan syarat hingga. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)]..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Teorema orbit-stabilizer” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema orbit-stabilizer” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema orbit-stabilizer” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema orbit-stabilizer</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Teorema orbit-stabilizer” dalam Aksi Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Teorema orbit-stabilizer” dalam Aksi Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Teorema orbit-stabilizer</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema orbit-stabilizer” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Teorema orbit-stabilizer” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Teorema orbit-stabilizer</strong></summary>
 
-**Brief:** Susun alur metode untuk “Teorema orbit-stabilizer”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Teorema orbit-stabilizer”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
@@ -11771,11 +11771,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Aksi transitif dan aksi bebas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi transitif dan aksi bebas” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksi transitif dan aksi bebas” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Aksi transitif dan aksi bebas”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Aksi transitif dan aksi bebas”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Aksi transitif dan aksi bebas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksi transitif dan aksi bebas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksi transitif dan aksi bebas</strong></summary>
@@ -11817,11 +11817,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Aksi pada koset dan konstruksi permutasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi pada koset dan konstruksi permutasi” sebagai keterampilan terukur. Untuk grup hingga G dan subgrup H, |G|=[G:H]|H|; karena itu orde H membagi orde G. Kebalikannya tidak menjamin adanya subgrup dengan setiap orde pembagi.
+**Fokus bab:** Bab ini mengembangkan “Aksi pada koset dan konstruksi permutasi” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi pada koset dan konstruksi permutasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk grup hingga G dan subgrup H, |G|=[G:H]|H|; karena itu orde H membagi orde G. Kebalikannya tidak menjamin adanya subgrup dengan setiap orde pembagi..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi pada koset dan konstruksi permutasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Aksi pada koset dan konstruksi permutasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksi pada koset dan konstruksi permutasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksi pada koset dan konstruksi permutasi</strong></summary>
@@ -11863,11 +11863,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Aksi konjugasi pada grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi konjugasi pada grup” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksi konjugasi pada grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi konjugasi pada grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi konjugasi pada grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Aksi konjugasi pada grup” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksi konjugasi pada grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksi konjugasi pada grup</strong></summary>
@@ -11909,11 +11909,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Kelas konjugasi dan pusat grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kelas konjugasi dan pusat grup” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kelas konjugasi dan pusat grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Kelas konjugasi dan pusat grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Kelas konjugasi dan pusat grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Kelas konjugasi dan pusat grup” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kelas konjugasi dan pusat grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kelas konjugasi dan pusat grup</strong></summary>
@@ -11955,11 +11955,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Aksi pada graf dan konfigurasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi pada graf dan konfigurasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksi pada graf dan konfigurasi” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Aksi pada graf dan konfigurasi” setelah memverifikasi aksi grup dan syarat hingga. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Aksi pada graf dan konfigurasi” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Aksi pada graf dan konfigurasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksi pada graf dan konfigurasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksi pada graf dan konfigurasi</strong></summary>
@@ -12001,30 +12001,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Lemma Burnside untuk penghitungan orbit</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lemma Burnside untuk penghitungan orbit” sebagai keterampilan terukur. Untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)].
+**Fokus bab:** Bab ini mengembangkan “Lemma Burnside untuk penghitungan orbit” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Lemma Burnside untuk penghitungan orbit” setelah memverifikasi aksi grup dan syarat hingga. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk aksi grup, verifikasi g·(h·x)=(gh)·x dan e·x=x; jika G hingga, |Orb(x)|=[G:Stab(x)]..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Lemma Burnside untuk penghitungan orbit” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Lemma Burnside untuk penghitungan orbit” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Lemma Burnside untuk penghitungan orbit” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Lemma Burnside untuk penghitungan orbit</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Lemma Burnside untuk penghitungan orbit” dalam Aksi Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Lemma Burnside untuk penghitungan orbit” dalam Aksi Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Lemma Burnside untuk penghitungan orbit</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lemma Burnside untuk penghitungan orbit” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Lemma Burnside untuk penghitungan orbit” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Lemma Burnside untuk penghitungan orbit</strong></summary>
 
-**Brief:** Susun alur metode untuk “Lemma Burnside untuk penghitungan orbit”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Lemma Burnside untuk penghitungan orbit”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
 
 </details>
 
@@ -12047,11 +12047,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Pewarnaan dan simetri poligon</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pewarnaan dan simetri poligon” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pewarnaan dan simetri poligon” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Pewarnaan dan simetri poligon” setelah memverifikasi aksi grup dan syarat hingga. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Pewarnaan dan simetri poligon” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Pewarnaan dan simetri poligon” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pewarnaan dan simetri poligon” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pewarnaan dan simetri poligon</strong></summary>
@@ -12093,11 +12093,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Aksi pada himpunan bagian dan partisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi pada himpunan bagian dan partisi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aksi pada himpunan bagian dan partisi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Aksi pada himpunan bagian dan partisi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Aksi pada himpunan bagian dan partisi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Aksi pada himpunan bagian dan partisi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aksi pada himpunan bagian dan partisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aksi pada himpunan bagian dan partisi</strong></summary>
@@ -12139,11 +12139,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Kernel aksi dan aksi faithful</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kernel aksi dan aksi faithful” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Kernel aksi dan aksi faithful” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Kernel aksi dan aksi faithful” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Kernel aksi dan aksi faithful” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Kernel aksi dan aksi faithful” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kernel aksi dan aksi faithful” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kernel aksi dan aksi faithful</strong></summary>
@@ -12185,11 +12185,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh klasifikasi serta audit penghitungan simetri” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh klasifikasi serta audit penghitungan simetri” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Contoh klasifikasi serta audit penghitungan simetri” setelah memverifikasi aksi grup dan syarat hingga. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Contoh klasifikasi serta audit penghitungan simetri” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh klasifikasi serta audit penghitungan simetri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh klasifikasi serta audit penghitungan simetri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
@@ -12254,11 +12254,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Pemetaan bilinear dan multilinear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemetaan bilinear dan multilinear” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pemetaan bilinear dan multilinear” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Pemetaan bilinear dan multilinear” melalui relasi atau sifat universal dan memeriksa perubahan basis. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Pemetaan bilinear dan multilinear” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Pemetaan bilinear dan multilinear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemetaan bilinear dan multilinear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemetaan bilinear dan multilinear</strong></summary>
@@ -12300,11 +12300,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Contoh bentuk bilinear pada ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh bentuk bilinear pada ruang vektor” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh bentuk bilinear pada ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh bentuk bilinear pada ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh bentuk bilinear pada ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh bentuk bilinear pada ruang vektor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh bentuk bilinear pada ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh bentuk bilinear pada ruang vektor</strong></summary>
@@ -12346,11 +12346,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Matriks bentuk bilinear dan perubahan basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks bentuk bilinear dan perubahan basis” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Matriks bentuk bilinear dan perubahan basis” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks bentuk bilinear dan perubahan basis” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks bentuk bilinear dan perubahan basis” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks bentuk bilinear dan perubahan basis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks bentuk bilinear dan perubahan basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks bentuk bilinear dan perubahan basis</strong></summary>
@@ -12392,11 +12392,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Bentuk kuadratik dan polarisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk kuadratik dan polarisasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bentuk kuadratik dan polarisasi” sebagai keterampilan terukur: pembaca harus menghitung “Bentuk kuadratik dan polarisasi” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Bentuk kuadratik dan polarisasi” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk kuadratik dan polarisasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk kuadratik dan polarisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk kuadratik dan polarisasi</strong></summary>
@@ -12438,30 +12438,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Produk tensor ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Produk tensor ruang vektor” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Produk tensor ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Produk tensor ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Produk tensor ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Produk tensor ruang vektor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Produk tensor ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Produk tensor ruang vektor</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Produk tensor ruang vektor” dalam Aljabar Multilinear dan Tensor; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Produk tensor ruang vektor” dalam Aljabar Multilinear dan Tensor; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Produk tensor ruang vektor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Produk tensor ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Produk tensor ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Produk tensor ruang vektor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Produk tensor ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Produk tensor ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12484,30 +12484,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Sifat universal produk tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sifat universal produk tensor” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Sifat universal produk tensor” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Sifat universal produk tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Sifat universal produk tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Sifat universal produk tensor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Sifat universal produk tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Sifat universal produk tensor</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Sifat universal produk tensor” dalam Aljabar Multilinear dan Tensor. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan objek yang dibutuhkan untuk “Sifat universal produk tensor” dalam Aljabar Multilinear dan Tensor. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Sifat universal produk tensor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sifat universal produk tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Sifat universal produk tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Sifat universal produk tensor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sifat universal produk tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Sifat universal produk tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12530,30 +12530,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Tensor sederhana dan jumlah tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Tensor sederhana dan jumlah tensor” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Tensor sederhana dan jumlah tensor” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Tensor sederhana dan jumlah tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Tensor sederhana dan jumlah tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Tensor sederhana dan jumlah tensor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Tensor sederhana dan jumlah tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Tensor sederhana dan jumlah tensor</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Tensor sederhana dan jumlah tensor” dalam Aljabar Multilinear dan Tensor, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Mulailah dari contoh konkret untuk “Tensor sederhana dan jumlah tensor” dalam Aljabar Multilinear dan Tensor, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Tensor sederhana dan jumlah tensor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Tensor sederhana dan jumlah tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Tensor sederhana dan jumlah tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Tensor sederhana dan jumlah tensor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Tensor sederhana dan jumlah tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Tensor sederhana dan jumlah tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12576,30 +12576,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Basis tensor dan dimensi produk tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Basis tensor dan dimensi produk tensor” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Basis tensor dan dimensi produk tensor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis tensor dan dimensi produk tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis tensor dan dimensi produk tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Basis tensor dan dimensi produk tensor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Basis tensor dan dimensi produk tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Basis tensor dan dimensi produk tensor</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Basis tensor dan dimensi produk tensor” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Basis tensor dan dimensi produk tensor” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Basis tensor dan dimensi produk tensor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Basis tensor dan dimensi produk tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Basis tensor dan dimensi produk tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Basis tensor dan dimensi produk tensor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Basis tensor dan dimensi produk tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Basis tensor dan dimensi produk tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12622,30 +12622,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Transformasi linear yang diinduksi tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transformasi linear yang diinduksi tensor” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Transformasi linear yang diinduksi tensor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Transformasi linear yang diinduksi tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Transformasi linear yang diinduksi tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Transformasi linear yang diinduksi tensor” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Transformasi linear yang diinduksi tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Transformasi linear yang diinduksi tensor</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Transformasi linear yang diinduksi tensor” pada Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Transformasi linear yang diinduksi tensor” pada Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Transformasi linear yang diinduksi tensor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Transformasi linear yang diinduksi tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Transformasi linear yang diinduksi tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Transformasi linear yang diinduksi tensor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Transformasi linear yang diinduksi tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Transformasi linear yang diinduksi tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12668,30 +12668,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Kontraksi tensor dan evaluasi dual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kontraksi tensor dan evaluasi dual” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Kontraksi tensor dan evaluasi dual” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Kontraksi tensor dan evaluasi dual” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Kontraksi tensor dan evaluasi dual” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Kontraksi tensor dan evaluasi dual” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kontraksi tensor dan evaluasi dual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kontraksi tensor dan evaluasi dual</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Kontraksi tensor dan evaluasi dual” dalam Aljabar Multilinear dan Tensor dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Kontraksi tensor dan evaluasi dual” dalam Aljabar Multilinear dan Tensor dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Kontraksi tensor dan evaluasi dual</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kontraksi tensor dan evaluasi dual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Kontraksi tensor dan evaluasi dual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Kontraksi tensor dan evaluasi dual</strong></summary>
 
-**Brief:** Susun alur metode untuk “Kontraksi tensor dan evaluasi dual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Kontraksi tensor dan evaluasi dual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12714,30 +12714,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang dual dan tensor kovarian-kontravarian” sebagai keterampilan terukur. Sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana.
+**Fokus bab:** Bab ini mengembangkan “Ruang dual dan tensor kovarian-kontravarian” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Ruang dual dan tensor kovarian-kontravarian” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta sifat universal produk tensor menyatakan pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U; bedakan tensor sederhana dari jumlah tensor sederhana..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Ruang dual dan tensor kovarian-kontravarian” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Ruang dual dan tensor kovarian-kontravarian” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ruang dual dan tensor kovarian-kontravarian” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ruang dual dan tensor kovarian-kontravarian” dalam Aljabar Multilinear dan Tensor; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Ruang dual dan tensor kovarian-kontravarian” dalam Aljabar Multilinear dan Tensor; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang dual dan tensor kovarian-kontravarian” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ruang dual dan tensor kovarian-kontravarian” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ruang dual dan tensor kovarian-kontravarian”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ruang dual dan tensor kovarian-kontravarian”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12760,44 +12760,44 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar eksterior, produk wedge, dan bentuk alternan” secara eksplisit. Aljabar eksterior memakai produk wedge dengan v∧v=0; jelaskan relasi antikomutatif dan kondisi karakteristik yang dipakai serta basis wedge dengan indeks menaik.
+**Fokus bab:** Bab ini mengembangkan “Aljabar eksterior, produk wedge, dan bentuk alternan” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Aljabar eksterior, produk wedge, dan bentuk alternan” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan produk wedge v∧v=0 dan relasi antikomutatif pada karakteristik yang sesuai; hubungkan basis wedge dengan indeks menaik dan bentuk alternan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat aljabar eksterior memakai produk wedge dengan v∧v=0; jelaskan relasi antikomutatif dan kondisi karakteristik yang dipakai serta basis wedge dengan indeks menaik.
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Aljabar eksterior, produk wedge, dan bentuk alternan” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Aljabar eksterior, produk wedge, dan bentuk alternan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar eksterior, produk wedge, dan bentuk alternan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Aljabar eksterior, produk wedge, dan bentuk alternan” dalam Aljabar Multilinear dan Tensor. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aljabar eksterior, produk wedge, dan bentuk alternan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Aljabar eksterior, produk wedge, dan bentuk alternan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
 
 </details>
 
 <details>
 <summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Aljabar eksterior, produk wedge, dan bentuk alternan” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
 
 </details>
 
 <details>
 <summary><strong>E. Kasus batas dan diagnosis: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Uji “Aljabar eksterior, produk wedge, dan bentuk alternan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
 
 </details>
 
@@ -12806,44 +12806,44 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar simetris, pangkat simetris, dan polinomial homogen” secara eksplisit. Untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Fokus bab:** Bab ini mengembangkan “Aljabar simetris, pangkat simetris, dan polinomial homogen” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen”. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen”.
 
-**Batas bab:** Materi yang dibahas adalah “Aljabar simetris, pangkat simetris, dan polinomial homogen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar simetris, pangkat simetris, dan polinomial homogen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen” dalam Aljabar Multilinear dan Tensor, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Susun alur metode untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
 
 </details>
 
 <details>
 <summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Aljabar simetris, pangkat simetris, dan polinomial homogen” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
 
 </details>
 
 <details>
 <summary><strong>E. Kasus batas dan diagnosis: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Uji “Aljabar simetris, pangkat simetris, dan polinomial homogen” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
 
 </details>
 
@@ -12852,30 +12852,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” secara eksplisit. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
 
-**Brief:** Susun alur metode untuk “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
 
 </details>
 
@@ -12898,11 +12898,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh pembuktian sifat universal dan kesalahan indeks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh pembuktian sifat universal dan kesalahan indeks” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh pembuktian sifat universal dan kesalahan indeks”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh pembuktian sifat universal dan kesalahan indeks”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh pembuktian sifat universal dan kesalahan indeks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh pembuktian sifat universal dan kesalahan indeks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
@@ -12967,11 +12967,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Motivasi aljabar Lie dari komutator matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi aljabar Lie dari komutator matriks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Motivasi aljabar Lie dari komutator matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Motivasi aljabar Lie dari komutator matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Motivasi aljabar Lie dari komutator matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Motivasi aljabar Lie dari komutator matriks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi aljabar Lie dari komutator matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Motivasi aljabar Lie dari komutator matriks</strong></summary>
@@ -13013,11 +13013,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Definisi kurung Lie dan antisimetrinya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi kurung Lie dan antisimetrinya” sebagai keterampilan terukur. Kurung Lie harus memenuhi bilinearitas, antisimetris sesuai konvensi, dan identitas Jacobi [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0.
+**Fokus bab:** Bab ini mengembangkan “Definisi kurung Lie dan antisimetrinya” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Definisi kurung Lie dan antisimetrinya” setelah memverifikasi aksi grup dan syarat hingga. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kurung Lie harus memenuhi bilinearitas, antisimetris sesuai konvensi, dan identitas Jacobi [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Definisi kurung Lie dan antisimetrinya” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Definisi kurung Lie dan antisimetrinya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Definisi kurung Lie dan antisimetrinya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Definisi kurung Lie dan antisimetrinya</strong></summary>
@@ -13059,11 +13059,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Identitas Jacobi dan konsekuensinya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas Jacobi dan konsekuensinya” sebagai keterampilan terukur. Kurung Lie harus memenuhi bilinearitas, antisimetris sesuai konvensi, dan identitas Jacobi [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0.
+**Fokus bab:** Bab ini mengembangkan “Identitas Jacobi dan konsekuensinya” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Identitas Jacobi dan konsekuensinya” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kurung Lie harus memenuhi bilinearitas, antisimetris sesuai konvensi, dan identitas Jacobi [x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Identitas Jacobi dan konsekuensinya” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Identitas Jacobi dan konsekuensinya” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Identitas Jacobi dan konsekuensinya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Identitas Jacobi dan konsekuensinya</strong></summary>
@@ -13105,11 +13105,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Contoh aljabar Lie dari matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh aljabar Lie dari matriks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh aljabar Lie dari matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Contoh aljabar Lie dari matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Contoh aljabar Lie dari matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh aljabar Lie dari matriks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh aljabar Lie dari matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh aljabar Lie dari matriks</strong></summary>
@@ -13151,11 +13151,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Subaljabar Lie dan kriteria penutupan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subaljabar Lie dan kriteria penutupan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Subaljabar Lie dan kriteria penutupan” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Subaljabar Lie dan kriteria penutupan” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Subaljabar Lie dan kriteria penutupan” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Subaljabar Lie dan kriteria penutupan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subaljabar Lie dan kriteria penutupan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subaljabar Lie dan kriteria penutupan</strong></summary>
@@ -13197,11 +13197,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Ideal Lie dan aljabar hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal Lie dan aljabar hasil bagi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ideal Lie dan aljabar hasil bagi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal Lie dan aljabar hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal Lie dan aljabar hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal Lie dan aljabar hasil bagi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal Lie dan aljabar hasil bagi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal Lie dan aljabar hasil bagi</strong></summary>
@@ -13243,11 +13243,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Aljabar Lie turunan dan pusat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Lie turunan dan pusat” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aljabar Lie turunan dan pusat” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Aljabar Lie turunan dan pusat” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Aljabar Lie turunan dan pusat” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Aljabar Lie turunan dan pusat” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Lie turunan dan pusat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar Lie turunan dan pusat</strong></summary>
@@ -13289,11 +13289,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme dan isomorfisme aljabar Lie” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Homomorfisme dan isomorfisme aljabar Lie” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan isomorfisme aljabar Lie” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan isomorfisme aljabar Lie” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Homomorfisme dan isomorfisme aljabar Lie” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme dan isomorfisme aljabar Lie” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
@@ -13335,11 +13335,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi sebagai homomorfisme ke endomorfisme” sebagai keterampilan terukur. Periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ.
+**Fokus bab:** Bab ini mengembangkan “Representasi sebagai homomorfisme ke endomorfisme” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Representasi sebagai homomorfisme ke endomorfisme” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta periksa φ(xy)=φ(x)φ(y); kernel homomorfisme grup normal, dan teorema isomorfisme pertama memberi G/kerφ≅imφ..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Representasi sebagai homomorfisme ke endomorfisme” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Representasi sebagai homomorfisme ke endomorfisme” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Representasi sebagai homomorfisme ke endomorfisme” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
@@ -13381,11 +13381,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Representasi adjoint</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi adjoint” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Representasi adjoint” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Representasi adjoint” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Representasi adjoint” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Representasi adjoint” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Representasi adjoint” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Representasi adjoint</strong></summary>
@@ -13427,11 +13427,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Aljabar Lie nilpoten dan solvabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Lie nilpoten dan solvabel” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aljabar Lie nilpoten dan solvabel” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Aljabar Lie nilpoten dan solvabel” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Aljabar Lie nilpoten dan solvabel” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Aljabar Lie nilpoten dan solvabel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Lie nilpoten dan solvabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar Lie nilpoten dan solvabel</strong></summary>
@@ -13473,11 +13473,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Komutator dan deret turunan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Komutator dan deret turunan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Komutator dan deret turunan” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Komutator dan deret turunan” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Komutator dan deret turunan” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Komutator dan deret turunan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Komutator dan deret turunan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Komutator dan deret turunan</strong></summary>
@@ -13519,11 +13519,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Aljabar Lie klasik sebagai contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Lie klasik sebagai contoh” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aljabar Lie klasik sebagai contoh” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Aljabar Lie klasik sebagai contoh” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Aljabar Lie klasik sebagai contoh” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Aljabar Lie klasik sebagai contoh” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Lie klasik sebagai contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar Lie klasik sebagai contoh</strong></summary>
@@ -13565,11 +13565,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eksponensial matriks sebagai jembatan konseptual” sebagai keterampilan terukur. Untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah.
+**Fokus bab:** Bab ini mengembangkan “Eksponensial matriks sebagai jembatan konseptual” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Eksponensial matriks sebagai jembatan konseptual” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk eksponen, bedakan a^m·a^n=a^(m+n), (a^m)^n=a^(mn), dan a^m/a^n=a^(m−n) dengan a≠0; jelaskan mengapa pembagian dengan nol tidak sah..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Eksponensial matriks sebagai jembatan konseptual” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Eksponensial matriks sebagai jembatan konseptual” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Eksponensial matriks sebagai jembatan konseptual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
@@ -13611,11 +13611,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Batas contoh, verifikasi identitas, dan sintesis” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Batas contoh, verifikasi identitas, dan sintesis” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Batas contoh, verifikasi identitas, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Batas contoh, verifikasi identitas, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Batas contoh, verifikasi identitas, dan sintesis” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Batas contoh, verifikasi identitas, dan sintesis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
@@ -13680,11 +13680,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Aljabar Boolean dan dua nilai logika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Boolean dan dua nilai logika” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Aljabar Boolean dan dua nilai logika” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Aljabar Boolean dan dua nilai logika” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Aljabar Boolean dan dua nilai logika” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
 
-**Batas bab:** Materi yang dibahas adalah “Aljabar Boolean dan dua nilai logika” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Boolean dan dua nilai logika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar Boolean dan dua nilai logika</strong></summary>
@@ -13726,11 +13726,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Operasi AND, OR, dan NOT</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi AND, OR, dan NOT” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Operasi AND, OR, dan NOT” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Operasi AND, OR, dan NOT”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Operasi AND, OR, dan NOT”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Operasi AND, OR, dan NOT” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Operasi AND, OR, dan NOT” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Operasi AND, OR, dan NOT</strong></summary>
@@ -13772,11 +13772,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Hukum identitas, dominasi, dan idempoten</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum identitas, dominasi, dan idempoten” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Hukum identitas, dominasi, dan idempoten” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Hukum identitas, dominasi, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Hukum identitas, dominasi, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Hukum identitas, dominasi, dan idempoten” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Hukum identitas, dominasi, dan idempoten” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Hukum identitas, dominasi, dan idempoten</strong></summary>
@@ -13818,11 +13818,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Hukum komplemen dan involusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum komplemen dan involusi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Hukum komplemen dan involusi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Hukum komplemen dan involusi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Hukum komplemen dan involusi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Hukum komplemen dan involusi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Hukum komplemen dan involusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Hukum komplemen dan involusi</strong></summary>
@@ -13864,11 +13864,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Hukum komutatif, asosiatif, dan distributif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum komutatif, asosiatif, dan distributif” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Hukum komutatif, asosiatif, dan distributif” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Hukum komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Hukum komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Hukum komutatif, asosiatif, dan distributif” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Hukum komutatif, asosiatif, dan distributif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Hukum komutatif, asosiatif, dan distributif</strong></summary>
@@ -13910,11 +13910,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Hukum De Morgan dan dualitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum De Morgan dan dualitas” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Hukum De Morgan dan dualitas” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Hukum De Morgan dan dualitas” melalui relasi atau sifat universal dan memeriksa perubahan basis. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Hukum De Morgan dan dualitas” melalui relasi atau sifat universal dan memeriksa perubahan basis.
 
-**Batas bab:** Materi yang dibahas adalah “Hukum De Morgan dan dualitas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Hukum De Morgan dan dualitas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Hukum De Morgan dan dualitas</strong></summary>
@@ -13956,11 +13956,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Ekspresi Boolean dan tabel kebenaran</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekspresi Boolean dan tabel kebenaran” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Ekspresi Boolean dan tabel kebenaran” sebagai keterampilan terukur: pembaca harus menerjemahkan “Ekspresi Boolean dan tabel kebenaran” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Ekspresi Boolean dan tabel kebenaran” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Ekspresi Boolean dan tabel kebenaran” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ekspresi Boolean dan tabel kebenaran” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ekspresi Boolean dan tabel kebenaran</strong></summary>
@@ -14002,11 +14002,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Gerbang logika sebagai implementasi operasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gerbang logika sebagai implementasi operasi” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Gerbang logika sebagai implementasi operasi” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Gerbang logika sebagai implementasi operasi” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Gerbang logika sebagai implementasi operasi” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
 
-**Batas bab:** Materi yang dibahas adalah “Gerbang logika sebagai implementasi operasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gerbang logika sebagai implementasi operasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gerbang logika sebagai implementasi operasi</strong></summary>
@@ -14048,11 +14048,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Bentuk jumlah dari hasil kali</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk jumlah dari hasil kali” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bentuk jumlah dari hasil kali” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Bentuk jumlah dari hasil kali”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Bentuk jumlah dari hasil kali”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk jumlah dari hasil kali” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk jumlah dari hasil kali” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk jumlah dari hasil kali</strong></summary>
@@ -14094,11 +14094,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Bentuk hasil kali dari jumlah</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk hasil kali dari jumlah” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bentuk hasil kali dari jumlah” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Bentuk hasil kali dari jumlah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Bentuk hasil kali dari jumlah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Bentuk hasil kali dari jumlah” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk hasil kali dari jumlah” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bentuk hasil kali dari jumlah</strong></summary>
@@ -14140,11 +14140,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Minterm, maxterm, dan bentuk kanonik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Minterm, maxterm, dan bentuk kanonik” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Minterm, maxterm, dan bentuk kanonik” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Minterm, maxterm, dan bentuk kanonik” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Minterm, maxterm, dan bentuk kanonik” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
 
-**Batas bab:** Materi yang dibahas adalah “Minterm, maxterm, dan bentuk kanonik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Minterm, maxterm, dan bentuk kanonik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Minterm, maxterm, dan bentuk kanonik</strong></summary>
@@ -14186,11 +14186,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penyederhanaan aljabar ekspresi Boolean” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Penyederhanaan aljabar ekspresi Boolean” sebagai keterampilan terukur: pembaca harus menerjemahkan “Penyederhanaan aljabar ekspresi Boolean” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Penyederhanaan aljabar ekspresi Boolean” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Penyederhanaan aljabar ekspresi Boolean” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Penyederhanaan aljabar ekspresi Boolean” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
@@ -14232,11 +14232,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Peta Karnaugh dan pengelompokan sel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Peta Karnaugh dan pengelompokan sel” sebagai keterampilan terukur. Verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar.
+**Fokus bab:** Bab ini mengembangkan “Peta Karnaugh dan pengelompokan sel” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Peta Karnaugh dan pengelompokan sel” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta verifikasi hukum Boolean melalui tabel kebenaran; hukum De Morgan memberi ¬(A∧B)=¬A∨¬B dan ¬(A∨B)=¬A∧¬B. Peta Karnaugh memakai kelompok berukuran pangkat dua dengan adjacency melingkar..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Peta Karnaugh dan pengelompokan sel” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
 
-**Batas bab:** Materi yang dibahas adalah “Peta Karnaugh dan pengelompokan sel” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Peta Karnaugh dan pengelompokan sel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Peta Karnaugh dan pengelompokan sel</strong></summary>
@@ -14278,11 +14278,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Rangkaian kombinasi dan analisis keluaran</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Rangkaian kombinasi dan analisis keluaran” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Rangkaian kombinasi dan analisis keluaran” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Rangkaian kombinasi dan analisis keluaran” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Rangkaian kombinasi dan analisis keluaran” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
 
-**Batas bab:** Materi yang dibahas adalah “Rangkaian kombinasi dan analisis keluaran” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Rangkaian kombinasi dan analisis keluaran” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Rangkaian kombinasi dan analisis keluaran</strong></summary>
@@ -14324,11 +14324,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Verifikasi ekuivalensi dan kesalahan desain logika” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Verifikasi ekuivalensi dan kesalahan desain logika” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Verifikasi ekuivalensi dan kesalahan desain logika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Verifikasi ekuivalensi dan kesalahan desain logika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Verifikasi ekuivalensi dan kesalahan desain logika” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Verifikasi ekuivalensi dan kesalahan desain logika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
@@ -14393,11 +14393,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Representasi simbolik dan pohon ekspresi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi simbolik dan pohon ekspresi” sebagai keterampilan terukur. Tetapkan representasi, domain koefisien, dan urutan monomial; bedakan bentuk normal simbolik dari evaluasi numerik serta verifikasi keluaran dengan identitas eksak.
+**Fokus bab:** Bab ini mengembangkan “Representasi simbolik dan pohon ekspresi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Representasi simbolik dan pohon ekspresi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan representasi, domain koefisien, dan urutan monomial; bedakan bentuk normal simbolik dari evaluasi numerik serta verifikasi keluaran dengan identitas eksak..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Representasi simbolik dan pohon ekspresi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Representasi simbolik dan pohon ekspresi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Representasi simbolik dan pohon ekspresi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Representasi simbolik dan pohon ekspresi</strong></summary>
@@ -14439,11 +14439,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Normalisasi dan penyederhanaan ekspresi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Normalisasi dan penyederhanaan ekspresi” sebagai keterampilan terukur. Untuk ekstensi bilangan, bedakan jejak sebagai jumlah konjugat dan norma sebagai hasil kali konjugat pada kasus separabel; nyatakan definisi alternatif melalui peta perkalian bila digunakan.
+**Fokus bab:** Bab ini mengembangkan “Normalisasi dan penyederhanaan ekspresi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Normalisasi dan penyederhanaan ekspresi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk ekstensi bilangan, bedakan jejak sebagai jumlah konjugat dan norma sebagai hasil kali konjugat pada kasus separabel; nyatakan definisi alternatif melalui peta perkalian bila digunakan..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Normalisasi dan penyederhanaan ekspresi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Normalisasi dan penyederhanaan ekspresi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Normalisasi dan penyederhanaan ekspresi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Normalisasi dan penyederhanaan ekspresi</strong></summary>
@@ -14485,11 +14485,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Aritmetika polinomial eksak</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aritmetika polinomial eksak” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aritmetika polinomial eksak” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Aritmetika polinomial eksak”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Aritmetika polinomial eksak”.
 
-**Batas bab:** Materi yang dibahas adalah “Aritmetika polinomial eksak” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aritmetika polinomial eksak” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aritmetika polinomial eksak</strong></summary>
@@ -14531,11 +14531,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Evaluasi polinomial dan interpolasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Evaluasi polinomial dan interpolasi” sebagai keterampilan terukur. Gunakan p(a)=0 jika dan hanya jika (x−a) membagi p(x); sisa pembagian oleh x−a adalah p(a). Satu akar tidak membuktikan bahwa faktorisasi telah lengkap.
+**Fokus bab:** Bab ini mengembangkan “Evaluasi polinomial dan interpolasi” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Evaluasi polinomial dan interpolasi”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta gunakan p(a)=0 jika dan hanya jika (x−a) membagi p(x); sisa pembagian oleh x−a adalah p(a). Satu akar tidak membuktikan bahwa faktorisasi telah lengkap..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Evaluasi polinomial dan interpolasi”.
 
-**Batas bab:** Materi yang dibahas adalah “Evaluasi polinomial dan interpolasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Evaluasi polinomial dan interpolasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Evaluasi polinomial dan interpolasi</strong></summary>
@@ -14577,11 +14577,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Algoritma pembagian polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian polinomial” sebagai keterampilan terukur. Untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r.
+**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk f,g∈F[x], g≠0, gunakan f=qg+r dengan r=0 atau deg(r)<deg(g); verifikasi identitas dengan menghitung qg+r..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Algoritma pembagian polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma pembagian polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Algoritma pembagian polinomial</strong></summary>
@@ -14623,11 +14623,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Algoritma Euclid untuk polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma Euclid untuk polinomial” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Algoritma Euclid untuk polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma Euclid untuk polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma Euclid untuk polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Algoritma Euclid untuk polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma Euclid untuk polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Algoritma Euclid untuk polinomial</strong></summary>
@@ -14669,11 +14669,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Algoritma faktorisasi dan uji irreduksibilitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma faktorisasi dan uji irreduksibilitas” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Algoritma faktorisasi dan uji irreduksibilitas” sebagai keterampilan terukur: pembaca harus menerjemahkan “Algoritma faktorisasi dan uji irreduksibilitas” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Algoritma faktorisasi dan uji irreduksibilitas” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Algoritma faktorisasi dan uji irreduksibilitas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma faktorisasi dan uji irreduksibilitas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Algoritma faktorisasi dan uji irreduksibilitas</strong></summary>
@@ -14715,11 +14715,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Aritmetika bilangan bulat besar dan koefisien</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aritmetika bilangan bulat besar dan koefisien” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Aritmetika bilangan bulat besar dan koefisien” sebagai keterampilan terukur: pembaca harus menerjemahkan “Aritmetika bilangan bulat besar dan koefisien” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Aritmetika bilangan bulat besar dan koefisien” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Aritmetika bilangan bulat besar dan koefisien” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aritmetika bilangan bulat besar dan koefisien” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aritmetika bilangan bulat besar dan koefisien</strong></summary>
@@ -14761,11 +14761,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Eliminasi variabel pada sistem polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi variabel pada sistem polinomial” sebagai keterampilan terukur. Jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal.
+**Fokus bab:** Bab ini mengembangkan “Eliminasi variabel pada sistem polinomial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Eliminasi variabel pada sistem polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Eliminasi variabel pada sistem polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Eliminasi variabel pada sistem polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi variabel pada sistem polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Eliminasi variabel pada sistem polinomial</strong></summary>
@@ -14807,11 +14807,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Basis Gröbner sebagai pengantar konseptual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Basis Gröbner sebagai pengantar konseptual” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Basis Gröbner sebagai pengantar konseptual” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis Gröbner sebagai pengantar konseptual” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis Gröbner sebagai pengantar konseptual” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Basis Gröbner sebagai pengantar konseptual” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Basis Gröbner sebagai pengantar konseptual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Basis Gröbner sebagai pengantar konseptual</strong></summary>
@@ -14853,11 +14853,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Urutan monomial dan dampak representasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Urutan monomial dan dampak representasi” sebagai keterampilan terukur. Tetapkan representasi, domain koefisien, dan urutan monomial; bedakan bentuk normal simbolik dari evaluasi numerik serta verifikasi keluaran dengan identitas eksak.
+**Fokus bab:** Bab ini mengembangkan “Urutan monomial dan dampak representasi” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Urutan monomial dan dampak representasi” dan membangun contoh melalui kurung atau representasi yang ditetapkan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan representasi, domain koefisien, dan urutan monomial; bedakan bentuk normal simbolik dari evaluasi numerik serta verifikasi keluaran dengan identitas eksak..
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Urutan monomial dan dampak representasi” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
 
-**Batas bab:** Materi yang dibahas adalah “Urutan monomial dan dampak representasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Urutan monomial dan dampak representasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Urutan monomial dan dampak representasi</strong></summary>
@@ -14899,11 +14899,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Subresultan dan perhitungan gcd</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subresultan dan perhitungan gcd” sebagai keterampilan terukur. Jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal.
+**Fokus bab:** Bab ini mengembangkan “Subresultan dan perhitungan gcd” sebagai keterampilan terukur: pembaca harus menjalankan atau mengevaluasi prosedur simbolik untuk “Subresultan dan perhitungan gcd” dengan domain koefisien dan kriteria verifikasi yang eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjalankan atau mengevaluasi prosedur simbolik untuk “Subresultan dan perhitungan gcd” dengan domain koefisien dan kriteria verifikasi yang eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Subresultan dan perhitungan gcd” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Subresultan dan perhitungan gcd” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Subresultan dan perhitungan gcd</strong></summary>
@@ -14945,11 +14945,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Perbandingan komputasi eksak dan floating-point</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perbandingan komputasi eksak dan floating-point” sebagai keterampilan terukur. Tetapkan representasi, domain koefisien, dan urutan monomial; bedakan bentuk normal simbolik dari evaluasi numerik serta verifikasi keluaran dengan identitas eksak.
+**Fokus bab:** Bab ini mengembangkan “Perbandingan komputasi eksak dan floating-point” sebagai keterampilan terukur: pembaca harus menjalankan atau mengevaluasi prosedur simbolik untuk “Perbandingan komputasi eksak dan floating-point” dengan domain koefisien dan kriteria verifikasi yang eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan representasi, domain koefisien, dan urutan monomial; bedakan bentuk normal simbolik dari evaluasi numerik serta verifikasi keluaran dengan identitas eksak..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjalankan atau mengevaluasi prosedur simbolik untuk “Perbandingan komputasi eksak dan floating-point” dengan domain koefisien dan kriteria verifikasi yang eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Perbandingan komputasi eksak dan floating-point” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perbandingan komputasi eksak dan floating-point” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perbandingan komputasi eksak dan floating-point</strong></summary>
@@ -14991,11 +14991,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Biaya algoritmik, ledakan ekspresi, dan optimasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Biaya algoritmik, ledakan ekspresi, dan optimasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Biaya algoritmik, ledakan ekspresi, dan optimasi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Biaya algoritmik, ledakan ekspresi, dan optimasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Biaya algoritmik, ledakan ekspresi, dan optimasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Biaya algoritmik, ledakan ekspresi, dan optimasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Biaya algoritmik, ledakan ekspresi, dan optimasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Biaya algoritmik, ledakan ekspresi, dan optimasi</strong></summary>
@@ -15037,11 +15037,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pengujian keluaran simbolik dan reproduksibilitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pengujian keluaran simbolik dan reproduksibilitas” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pengujian keluaran simbolik dan reproduksibilitas” sebagai keterampilan terukur: pembaca harus menerjemahkan “Pengujian keluaran simbolik dan reproduksibilitas” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Pengujian keluaran simbolik dan reproduksibilitas” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Pengujian keluaran simbolik dan reproduksibilitas” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pengujian keluaran simbolik dan reproduksibilitas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada algoritma simbolik eksak dan konsep dasar; implementasi sistem aljabar komputer lengkap dan pembuktian Gröbner tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pengujian keluaran simbolik dan reproduksibilitas</strong></summary>
@@ -15106,11 +15106,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Aritmetika modular dan kelas residu</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aritmetika modular dan kelas residu” sebagai keterampilan terukur. Kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima.
+**Fokus bab:** Bab ini mengembangkan “Aritmetika modular dan kelas residu” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Aritmetika modular dan kelas residu” dengan gelanggang skalar yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Aritmetika modular dan kelas residu” dengan gelanggang skalar yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Aritmetika modular dan kelas residu” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Aritmetika modular dan kelas residu” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aritmetika modular dan kelas residu</strong></summary>
@@ -15152,11 +15152,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Grup perkalian modular dan invers</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup perkalian modular dan invers” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Grup perkalian modular dan invers” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Grup perkalian modular dan invers”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Grup perkalian modular dan invers”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Grup perkalian modular dan invers” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Grup perkalian modular dan invers” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Grup perkalian modular dan invers</strong></summary>
@@ -15198,11 +15198,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Medan hingga prima</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan hingga prima” sebagai keterampilan terukur. Kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima.
+**Fokus bab:** Bab ini mengembangkan “Medan hingga prima” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Medan hingga prima” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima..
+**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Medan hingga prima” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Medan hingga prima” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Medan hingga prima” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Medan hingga prima</strong></summary>
@@ -15244,11 +15244,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Konstruksi medan hingga melalui polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstruksi medan hingga melalui polinomial” sebagai keterampilan terukur. Kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima.
+**Fokus bab:** Bab ini mengembangkan “Konstruksi medan hingga melalui polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Konstruksi medan hingga melalui polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Konstruksi medan hingga melalui polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Konstruksi medan hingga melalui polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Konstruksi medan hingga melalui polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Konstruksi medan hingga melalui polinomial</strong></summary>
@@ -15290,11 +15290,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Polinomial di atas medan hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial di atas medan hingga” sebagai keterampilan terukur. Kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima.
+**Fokus bab:** Bab ini mengembangkan “Polinomial di atas medan hingga” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial di atas medan hingga”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta kongruensi a≡b mod n berarti n|(a−b); invers modulo n ada tepat ketika gcd(a,n)=1. Z/pZ medan hanya untuk p prima..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial di atas medan hingga”.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial di atas medan hingga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial di atas medan hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial di atas medan hingga</strong></summary>
@@ -15336,11 +15336,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Akar satuan dan struktur grup hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar satuan dan struktur grup hingga” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Akar satuan dan struktur grup hingga” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Akar satuan dan struktur grup hingga” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Akar satuan dan struktur grup hingga” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Akar satuan dan struktur grup hingga” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Akar satuan dan struktur grup hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Akar satuan dan struktur grup hingga</strong></summary>
@@ -15382,11 +15382,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Kode linear dan matriks generator</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kode linear dan matriks generator” sebagai keterampilan terukur. Untuk kode linear, GHᵀ=0 bagi matriks generator/pemeriksa yang cocok; sindrom s=Hrᵀ membantu mendeteksi kesalahan, dan jarak minimum d mengoreksi paling banyak ⌊(d−1)/2⌋ kesalahan.
+**Fokus bab:** Bab ini mengembangkan “Kode linear dan matriks generator” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Kode linear dan matriks generator” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk kode linear, GHᵀ=0 bagi matriks generator/pemeriksa yang cocok; sindrom s=Hrᵀ membantu mendeteksi kesalahan, dan jarak minimum d mengoreksi paling banyak ⌊(d−1)/2⌋ kesalahan..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Kode linear dan matriks generator” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Kode linear dan matriks generator” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kode linear dan matriks generator” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kode linear dan matriks generator</strong></summary>
@@ -15428,11 +15428,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Matriks pemeriksa paritas dan sindrom</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks pemeriksa paritas dan sindrom” sebagai keterampilan terukur. Untuk kode linear, GHᵀ=0 bagi matriks generator/pemeriksa yang cocok; sindrom s=Hrᵀ membantu mendeteksi kesalahan, dan jarak minimum d mengoreksi paling banyak ⌊(d−1)/2⌋ kesalahan.
+**Fokus bab:** Bab ini mengembangkan “Matriks pemeriksa paritas dan sindrom” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks pemeriksa paritas dan sindrom” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk kode linear, GHᵀ=0 bagi matriks generator/pemeriksa yang cocok; sindrom s=Hrᵀ membantu mendeteksi kesalahan, dan jarak minimum d mengoreksi paling banyak ⌊(d−1)/2⌋ kesalahan..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks pemeriksa paritas dan sindrom” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
 
-**Batas bab:** Materi yang dibahas adalah “Matriks pemeriksa paritas dan sindrom” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Matriks pemeriksa paritas dan sindrom” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Matriks pemeriksa paritas dan sindrom</strong></summary>
@@ -15474,11 +15474,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Jarak Hamming dan kemampuan koreksi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Jarak Hamming dan kemampuan koreksi” sebagai keterampilan terukur. Untuk kode linear, GHᵀ=0 bagi matriks generator/pemeriksa yang cocok; sindrom s=Hrᵀ membantu mendeteksi kesalahan, dan jarak minimum d mengoreksi paling banyak ⌊(d−1)/2⌋ kesalahan.
+**Fokus bab:** Bab ini mengembangkan “Jarak Hamming dan kemampuan koreksi” sebagai keterampilan terukur: pembaca harus menghitung struktur modular atau parameter kode pada “Jarak Hamming dan kemampuan koreksi” dan memeriksa syarat invers, matriks, atau jarak yang relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk kode linear, GHᵀ=0 bagi matriks generator/pemeriksa yang cocok; sindrom s=Hrᵀ membantu mendeteksi kesalahan, dan jarak minimum d mengoreksi paling banyak ⌊(d−1)/2⌋ kesalahan..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung struktur modular atau parameter kode pada “Jarak Hamming dan kemampuan koreksi” dan memeriksa syarat invers, matriks, atau jarak yang relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Jarak Hamming dan kemampuan koreksi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Jarak Hamming dan kemampuan koreksi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Jarak Hamming dan kemampuan koreksi</strong></summary>
@@ -15520,11 +15520,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Kode siklik dan polinomial pembangkit</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kode siklik dan polinomial pembangkit” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kode siklik dan polinomial pembangkit” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Kode siklik dan polinomial pembangkit”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Kode siklik dan polinomial pembangkit”.
 
-**Batas bab:** Materi yang dibahas adalah “Kode siklik dan polinomial pembangkit” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kode siklik dan polinomial pembangkit” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kode siklik dan polinomial pembangkit</strong></summary>
@@ -15566,11 +15566,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Pengantar kode BCH dan Reed-Solomon</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pengantar kode BCH dan Reed-Solomon” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pengantar kode BCH dan Reed-Solomon” sebagai keterampilan terukur: pembaca harus menghitung struktur modular atau parameter kode pada “Pengantar kode BCH dan Reed-Solomon” dan memeriksa syarat invers, matriks, atau jarak yang relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung struktur modular atau parameter kode pada “Pengantar kode BCH dan Reed-Solomon” dan memeriksa syarat invers, matriks, atau jarak yang relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Pengantar kode BCH dan Reed-Solomon” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pengantar kode BCH dan Reed-Solomon” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pengantar kode BCH dan Reed-Solomon</strong></summary>
@@ -15612,11 +15612,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Struktur grup pada pertukaran kunci</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Struktur grup pada pertukaran kunci” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Struktur grup pada pertukaran kunci” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Struktur grup pada pertukaran kunci” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Struktur grup pada pertukaran kunci” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Struktur grup pada pertukaran kunci” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Struktur grup pada pertukaran kunci” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Struktur grup pada pertukaran kunci</strong></summary>
@@ -15658,11 +15658,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Logaritma diskret sebagai masalah komputasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Logaritma diskret sebagai masalah komputasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Logaritma diskret sebagai masalah komputasi” sebagai keterampilan terukur: pembaca harus menjalankan atau mengevaluasi prosedur simbolik untuk “Logaritma diskret sebagai masalah komputasi” dengan domain koefisien dan kriteria verifikasi yang eksplisit. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjalankan atau mengevaluasi prosedur simbolik untuk “Logaritma diskret sebagai masalah komputasi” dengan domain koefisien dan kriteria verifikasi yang eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Logaritma diskret sebagai masalah komputasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Logaritma diskret sebagai masalah komputasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Logaritma diskret sebagai masalah komputasi</strong></summary>
@@ -15704,11 +15704,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Prinsip aljabar pada skema kriptografi kunci publik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Prinsip aljabar pada skema kriptografi kunci publik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Prinsip aljabar pada skema kriptografi kunci publik” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Prinsip aljabar pada skema kriptografi kunci publik” setelah memverifikasi aksi grup dan syarat hingga. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Prinsip aljabar pada skema kriptografi kunci publik” setelah memverifikasi aksi grup dan syarat hingga.
 
-**Batas bab:** Materi yang dibahas adalah “Prinsip aljabar pada skema kriptografi kunci publik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Prinsip aljabar pada skema kriptografi kunci publik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Prinsip aljabar pada skema kriptografi kunci publik</strong></summary>
@@ -15750,11 +15750,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar kode dan prinsip kriptografi; tidak menyatakan keamanan praktis tanpa model ancaman, analisis protokol, dan pemeriksaan implementasi. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab</strong></summary>
@@ -15819,11 +15819,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Persamaan polinomial dan lokus geometri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan polinomial dan lokus geometri” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Persamaan polinomial dan lokus geometri” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan polinomial dan lokus geometri” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan polinomial dan lokus geometri” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Persamaan polinomial dan lokus geometri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan polinomial dan lokus geometri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Persamaan polinomial dan lokus geometri</strong></summary>
@@ -15865,11 +15865,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Himpunan aljabar di bidang afin</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Himpunan aljabar di bidang afin” sebagai keterampilan terukur. Tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin.
+**Fokus bab:** Bab ini mengembangkan “Himpunan aljabar di bidang afin” sebagai keterampilan terukur: pembaca harus menganalisis “Himpunan aljabar di bidang afin” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Himpunan aljabar di bidang afin” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Himpunan aljabar di bidang afin” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Himpunan aljabar di bidang afin” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Himpunan aljabar di bidang afin</strong></summary>
@@ -15911,11 +15911,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Polinomial multivariabel dan notasi multiindeks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial multivariabel dan notasi multiindeks” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Polinomial multivariabel dan notasi multiindeks” sebagai keterampilan terukur: pembaca harus menerjemahkan “Polinomial multivariabel dan notasi multiindeks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Polinomial multivariabel dan notasi multiindeks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial multivariabel dan notasi multiindeks” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial multivariabel dan notasi multiindeks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial multivariabel dan notasi multiindeks</strong></summary>
@@ -15957,11 +15957,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Ideal polinomial dan himpunan nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal polinomial dan himpunan nol” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Ideal polinomial dan himpunan nol” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ideal polinomial dan himpunan nol”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ideal polinomial dan himpunan nol”.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal polinomial dan himpunan nol” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal polinomial dan himpunan nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal polinomial dan himpunan nol</strong></summary>
@@ -16003,11 +16003,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Cincin koordinat dan fungsi polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Cincin koordinat dan fungsi polinomial” sebagai keterampilan terukur. Tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin.
+**Fokus bab:** Bab ini mengembangkan “Cincin koordinat dan fungsi polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Cincin koordinat dan fungsi polinomial”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Cincin koordinat dan fungsi polinomial”.
 
-**Batas bab:** Materi yang dibahas adalah “Cincin koordinat dan fungsi polinomial” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Cincin koordinat dan fungsi polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Cincin koordinat dan fungsi polinomial</strong></summary>
@@ -16049,30 +16049,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema Nullstellensatz sebagai penghubung konseptual” sebagai keterampilan terukur. Untuk medan aljabar tertutup k, bedakan bentuk lemah Nullstellensatz dari bentuk kuat I(V(I))=√I pada k[x₁,…,xₙ]; sebutkan asumsi sebelum menerapkan teorema.
+**Fokus bab:** Bab ini mengembangkan “Teorema Nullstellensatz sebagai penghubung konseptual” sebagai keterampilan terukur: pembaca harus menganalisis “Teorema Nullstellensatz sebagai penghubung konseptual” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk medan aljabar tertutup k, bedakan bentuk lemah Nullstellensatz dari bentuk kuat I(V(I))=√I pada k[x₁,…,xₙ]; sebutkan asumsi sebelum menerapkan teorema..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Teorema Nullstellensatz sebagai penghubung konseptual” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Teorema Nullstellensatz sebagai penghubung konseptual” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Teorema Nullstellensatz sebagai penghubung konseptual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Teorema Nullstellensatz sebagai penghubung konseptual” dalam Geometri Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Sajikan definisi operasional “Teorema Nullstellensatz sebagai penghubung konseptual” dalam Geometri Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema Nullstellensatz sebagai penghubung konseptual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Teorema Nullstellensatz sebagai penghubung konseptual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
 
-**Brief:** Susun alur metode untuk “Teorema Nullstellensatz sebagai penghubung konseptual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Teorema Nullstellensatz sebagai penghubung konseptual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
 
 </details>
 
@@ -16095,11 +16095,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Komponen irreduksibel dan faktorisasi geometri” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Komponen irreduksibel dan faktorisasi geometri” sebagai keterampilan terukur: pembaca harus menerjemahkan “Komponen irreduksibel dan faktorisasi geometri” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Komponen irreduksibel dan faktorisasi geometri” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Komponen irreduksibel dan faktorisasi geometri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Komponen irreduksibel dan faktorisasi geometri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
@@ -16141,11 +16141,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Kurva aljabar dan contoh konik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kurva aljabar dan contoh konik” sebagai keterampilan terukur. Tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin.
+**Fokus bab:** Bab ini mengembangkan “Kurva aljabar dan contoh konik” sebagai keterampilan terukur: pembaca harus menganalisis “Kurva aljabar dan contoh konik” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Kurva aljabar dan contoh konik” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Kurva aljabar dan contoh konik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kurva aljabar dan contoh konik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kurva aljabar dan contoh konik</strong></summary>
@@ -16187,11 +16187,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Singularitas dasar pada kurva</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Singularitas dasar pada kurva” sebagai keterampilan terukur. Tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin.
+**Fokus bab:** Bab ini mengembangkan “Singularitas dasar pada kurva” sebagai keterampilan terukur: pembaca harus menganalisis “Singularitas dasar pada kurva” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin..
+**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Singularitas dasar pada kurva” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
 
-**Batas bab:** Materi yang dibahas adalah “Singularitas dasar pada kurva” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Singularitas dasar pada kurva” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Singularitas dasar pada kurva</strong></summary>
@@ -16233,11 +16233,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Pemetaan polinomial dan citra geometri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemetaan polinomial dan citra geometri” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Pemetaan polinomial dan citra geometri” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pemetaan polinomial dan citra geometri”. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pemetaan polinomial dan citra geometri”.
 
-**Batas bab:** Materi yang dibahas adalah “Pemetaan polinomial dan citra geometri” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Pemetaan polinomial dan citra geometri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Pemetaan polinomial dan citra geometri</strong></summary>
@@ -16279,11 +16279,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Perpotongan varietas dan sistem persamaan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perpotongan varietas dan sistem persamaan” sebagai keterampilan terukur. Tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin.
+**Fokus bab:** Bab ini mengembangkan “Perpotongan varietas dan sistem persamaan” sebagai keterampilan terukur: pembaca harus menyelesaikan “Perpotongan varietas dan sistem persamaan” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta tetapkan medan dasar k dan V(I)⊆kⁿ; bedakan himpunan nol dan idealnya serta definisikan cincin koordinat sebagai hasil bagi yang tepat dalam kasus afin..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Perpotongan varietas dan sistem persamaan” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Perpotongan varietas dan sistem persamaan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perpotongan varietas dan sistem persamaan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perpotongan varietas dan sistem persamaan</strong></summary>
@@ -16325,11 +16325,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Eliminasi variabel dan resultan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi variabel dan resultan” sebagai keterampilan terukur. Jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal.
+**Fokus bab:** Bab ini mengembangkan “Eliminasi variabel dan resultan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Eliminasi variabel dan resultan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta jelaskan resultan sebagai syarat adanya akar bersama dalam penutupan aljabar dengan asumsi derajat yang sesuai; eliminasi dapat menghasilkan syarat yang perlu diverifikasi pada sistem asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Eliminasi variabel dan resultan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Eliminasi variabel dan resultan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi variabel dan resultan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Eliminasi variabel dan resultan</strong></summary>
@@ -16371,11 +16371,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Parametrisasi dan penutupan aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Parametrisasi dan penutupan aljabar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Parametrisasi dan penutupan aljabar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Parametrisasi dan penutupan aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Parametrisasi dan penutupan aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Parametrisasi dan penutupan aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Parametrisasi dan penutupan aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Parametrisasi dan penutupan aljabar</strong></summary>
@@ -16417,11 +16417,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Invarian dasar serta perubahan koordinat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Invarian dasar serta perubahan koordinat” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Invarian dasar serta perubahan koordinat” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Invarian dasar serta perubahan koordinat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Invarian dasar serta perubahan koordinat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Invarian dasar serta perubahan koordinat” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Invarian dasar serta perubahan koordinat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Invarian dasar serta perubahan koordinat</strong></summary>
@@ -16463,11 +16463,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh analisis geometri-aljabar dan batas generalisasi” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh analisis geometri-aljabar dan batas generalisasi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh analisis geometri-aljabar dan batas generalisasi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh analisis geometri-aljabar dan batas generalisasi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh analisis geometri-aljabar dan batas generalisasi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh analisis geometri-aljabar dan batas generalisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
@@ -16532,11 +16532,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi perluasan bilangan rasional” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Motivasi perluasan bilangan rasional” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Motivasi perluasan bilangan rasional”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Motivasi perluasan bilangan rasional”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Motivasi perluasan bilangan rasional” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi perluasan bilangan rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Motivasi perluasan bilangan rasional</strong></summary>
@@ -16578,11 +16578,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Bilangan aljabar dan bilangan transendental</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bilangan aljabar dan bilangan transendental” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Bilangan aljabar dan bilangan transendental” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Bilangan aljabar dan bilangan transendental” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Bilangan aljabar dan bilangan transendental” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
 
-**Batas bab:** Materi yang dibahas adalah “Bilangan aljabar dan bilangan transendental” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Bilangan aljabar dan bilangan transendental” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Bilangan aljabar dan bilangan transendental</strong></summary>
@@ -16624,30 +16624,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Polinomial minimal dan derajat aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial minimal dan derajat aljabar” sebagai keterampilan terukur. Untuk α aljabar atas F, polinomial minimal monik mα berderajat terkecil yang menganulir α bersifat irreduksibel dan membagi setiap polinomial yang menganulir α.
+**Fokus bab:** Bab ini mengembangkan “Polinomial minimal dan derajat aljabar” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial minimal dan derajat aljabar”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk α aljabar atas F, polinomial minimal monik mα berderajat terkecil yang menganulir α bersifat irreduksibel dan membagi setiap polinomial yang menganulir α..
+**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial minimal dan derajat aljabar”.
 
-**Batas bab:** Materi yang dibahas adalah “Polinomial minimal dan derajat aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial minimal dan derajat aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Polinomial minimal dan derajat aljabar</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Polinomial minimal dan derajat aljabar” pada Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Polinomial minimal dan derajat aljabar” pada Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Polinomial minimal dan derajat aljabar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial minimal dan derajat aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Polinomial minimal dan derajat aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Polinomial minimal dan derajat aljabar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Polinomial minimal dan derajat aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Polinomial minimal dan derajat aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -16670,11 +16670,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Medan bilangan dan basis atas rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan bilangan dan basis atas rasional” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Medan bilangan dan basis atas rasional” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Medan bilangan dan basis atas rasional” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Medan bilangan dan basis atas rasional” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Medan bilangan dan basis atas rasional” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Medan bilangan dan basis atas rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Medan bilangan dan basis atas rasional</strong></summary>
@@ -16716,11 +16716,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Gelanggang bilangan bulat aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang bilangan bulat aljabar” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Gelanggang bilangan bulat aljabar” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang bilangan bulat aljabar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang bilangan bulat aljabar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
 
-**Batas bab:** Materi yang dibahas adalah “Gelanggang bilangan bulat aljabar” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang bilangan bulat aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Gelanggang bilangan bulat aljabar</strong></summary>
@@ -16762,11 +16762,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Jejak dan norma elemen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Jejak dan norma elemen” sebagai keterampilan terukur. Untuk ekstensi bilangan, bedakan jejak sebagai jumlah konjugat dan norma sebagai hasil kali konjugat pada kasus separabel; nyatakan definisi alternatif melalui peta perkalian bila digunakan.
+**Fokus bab:** Bab ini mengembangkan “Jejak dan norma elemen” sebagai keterampilan terukur: pembaca harus menghitung atau menafsirkan “Jejak dan norma elemen” pada medan bilangan dan membedakan sifat elemen dari sifat ideal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk ekstensi bilangan, bedakan jejak sebagai jumlah konjugat dan norma sebagai hasil kali konjugat pada kasus separabel; nyatakan definisi alternatif melalui peta perkalian bila digunakan..
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau menafsirkan “Jejak dan norma elemen” pada medan bilangan dan membedakan sifat elemen dari sifat ideal.
 
-**Batas bab:** Materi yang dibahas adalah “Jejak dan norma elemen” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Jejak dan norma elemen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Jejak dan norma elemen</strong></summary>
@@ -16808,11 +16808,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Unit dan persamaan Pell sebagai contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Unit dan persamaan Pell sebagai contoh” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Unit dan persamaan Pell sebagai contoh” sebagai keterampilan terukur: pembaca harus menyelesaikan “Unit dan persamaan Pell sebagai contoh” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Unit dan persamaan Pell sebagai contoh” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
 
-**Batas bab:** Materi yang dibahas adalah “Unit dan persamaan Pell sebagai contoh” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Unit dan persamaan Pell sebagai contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Unit dan persamaan Pell sebagai contoh</strong></summary>
@@ -16854,11 +16854,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 8: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi elemen dalam gelanggang bilangan” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Faktorisasi elemen dalam gelanggang bilangan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi elemen dalam gelanggang bilangan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi elemen dalam gelanggang bilangan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Faktorisasi elemen dalam gelanggang bilangan” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi elemen dalam gelanggang bilangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
@@ -16900,11 +16900,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kegagalan faktorisasi unik dan contoh klasik” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Kegagalan faktorisasi unik dan contoh klasik” sebagai keterampilan terukur: pembaca harus menerjemahkan “Kegagalan faktorisasi unik dan contoh klasik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Kegagalan faktorisasi unik dan contoh klasik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Kegagalan faktorisasi unik dan contoh klasik” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Kegagalan faktorisasi unik dan contoh klasik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
@@ -16946,30 +16946,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Ideal pecahan dan faktorisasi ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal pecahan dan faktorisasi ideal” sebagai keterampilan terukur. Faktorisasi ideal tak nol secara unik memerlukan gelanggang domain Dedekind atau asumsi setara dalam konteksnya; bedakan faktorisasi ideal dari faktorisasi elemen.
+**Fokus bab:** Bab ini mengembangkan “Ideal pecahan dan faktorisasi ideal” sebagai keterampilan terukur: pembaca harus menerjemahkan “Ideal pecahan dan faktorisasi ideal” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta faktorisasi ideal tak nol secara unik memerlukan gelanggang domain Dedekind atau asumsi setara dalam konteksnya; bedakan faktorisasi ideal dari faktorisasi elemen..
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Ideal pecahan dan faktorisasi ideal” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal pecahan dan faktorisasi ideal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal pecahan dan faktorisasi ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal pecahan dan faktorisasi ideal</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Ideal pecahan dan faktorisasi ideal” dalam Teori Bilangan Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Bangun notasi kerja untuk “Ideal pecahan dan faktorisasi ideal” dalam Teori Bilangan Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Ideal pecahan dan faktorisasi ideal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal pecahan dan faktorisasi ideal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Ideal pecahan dan faktorisasi ideal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Ideal pecahan dan faktorisasi ideal</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ideal pecahan dan faktorisasi ideal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Ideal pecahan dan faktorisasi ideal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
 
 </details>
 
@@ -16992,11 +16992,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 11: Ideal prima dan dekomposisi prima</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal prima dan dekomposisi prima” sebagai keterampilan terukur. Untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini.
+**Fokus bab:** Bab ini mengembangkan “Ideal prima dan dekomposisi prima” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Ideal prima dan dekomposisi prima”, lalu menghubungkan rumus dengan representasi grafik atau invers. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta untuk gelanggang komutatif beridentitas, R/P domain integral jika P prima dan R/M lapangan jika M maksimal; nyatakan konvensi gelanggang sebelum menggunakan kriteria ini..
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Ideal prima dan dekomposisi prima”, lalu menghubungkan rumus dengan representasi grafik atau invers.
 
-**Batas bab:** Materi yang dibahas adalah “Ideal prima dan dekomposisi prima” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Ideal prima dan dekomposisi prima” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Ideal prima dan dekomposisi prima</strong></summary>
@@ -17038,11 +17038,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Diskriminan dan basis integral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Diskriminan dan basis integral” sebagai keterampilan terukur. Basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri.
+**Fokus bab:** Bab ini mengembangkan “Diskriminan dan basis integral” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Diskriminan dan basis integral” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta basis harus membangun ruang dan bebas linear; koordinat adalah representasi relatif terhadap basis, bukan vektor itu sendiri..
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Diskriminan dan basis integral” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
 
-**Batas bab:** Materi yang dibahas adalah “Diskriminan dan basis integral” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Diskriminan dan basis integral” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Diskriminan dan basis integral</strong></summary>
@@ -17084,30 +17084,30 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Perilaku prima rasional dalam ekstensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perilaku prima rasional dalam ekstensi” sebagai keterampilan terukur. Catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal.
+**Fokus bab:** Bab ini mengembangkan “Perilaku prima rasional dalam ekstensi” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Perilaku prima rasional dalam ekstensi” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta catat nilai yang membuat penyebut nol sebelum menyederhanakan; faktorkan pembilang dan penyebut, coret hanya faktor bersama, lalu uji kandidat pada ekspresi asal..
+**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Perilaku prima rasional dalam ekstensi” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
 
-**Batas bab:** Materi yang dibahas adalah “Perilaku prima rasional dalam ekstensi” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Perilaku prima rasional dalam ekstensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Perilaku prima rasional dalam ekstensi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Perilaku prima rasional dalam ekstensi” dalam Teori Bilangan Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Mulailah dari contoh konkret untuk “Perilaku prima rasional dalam ekstensi” dalam Teori Bilangan Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Perilaku prima rasional dalam ekstensi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perilaku prima rasional dalam ekstensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Pernyataan teknis untuk “Perilaku prima rasional dalam ekstensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Perilaku prima rasional dalam ekstensi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Perilaku prima rasional dalam ekstensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:** Susun alur metode untuk “Perilaku prima rasional dalam ekstensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
 
 </details>
 
@@ -17130,11 +17130,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup kelas dan ukuran kegagalan prinsipal” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Grup kelas dan ukuran kegagalan prinsipal” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup kelas dan ukuran kegagalan prinsipal” dan menyebutkan syarat grup hingga bila memakai hitungan orde. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup kelas dan ukuran kegagalan prinsipal” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
 
-**Batas bab:** Materi yang dibahas adalah “Grup kelas dan ukuran kegagalan prinsipal” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Grup kelas dan ukuran kegagalan prinsipal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
@@ -17176,11 +17176,11 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh hitungan, asumsi, dan sintesis aritmetika” sebagai keterampilan terukur. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Fokus bab:** Bab ini mengembangkan “Contoh hitungan, asumsi, dan sintesis aritmetika” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh hitungan, asumsi, dan sintesis aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
 
-**Capaian bab:** Setelah bab ini, pembaca dapat undefined, serta definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya..
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh hitungan, asumsi, dan sintesis aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
 
-**Batas bab:** Materi yang dibahas adalah “Contoh hitungan, asumsi, dan sintesis aritmetika” beserta definisi, metode, dan contoh yang diperlukan untuk menguasainya. Teorema lanjutan hanya boleh digunakan setelah hipotesisnya dinyatakan; hasil dari buku lain diringkas sebagai prasyarat dan tidak dibuktikan ulang secara penuh.
+**Batas bab:** Bab ini membatasi pembahasan pada “Contoh hitungan, asumsi, dan sintesis aritmetika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
 
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
