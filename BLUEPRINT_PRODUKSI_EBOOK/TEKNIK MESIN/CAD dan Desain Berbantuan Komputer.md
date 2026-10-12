@@ -18,7 +18,8 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 
 ## Daftar Judul Ebook
 
-### 01. Dasar-Dasar CAD untuk Teknik Mesin
+<details>
+<summary><strong>Buku 1: Dasar-Dasar CAD untuk Teknik Mesin</strong></summary>
 
 - **Subjudul:** Konsep, antarmuka, sistem koordinat, dan alur kerja awal pemodelan mekanis.
 - **Fokus dan batas cakupan:** Memperkenalkan tujuan CAD, dokumen desain, sistem koordinat, unit, pemilihan bidang kerja, navigasi tampilan, penyimpanan, dan alur kerja dasar. Tidak menjadi panduan mendalam untuk gambar teknik, fitur solid lanjutan, atau desain produk khusus.
@@ -28,7 +29,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Tinggi — kebutuhan pengantar dan batas terhadap keterampilan khusus dapat dirumuskan dengan jelas.
 
-### 02. Gambar Teknik 2D dengan CAD
+</details>
+
+<details>
+<summary><strong>Buku 2: Gambar Teknik 2D dengan CAD</strong></summary>
 
 - **Subjudul:** Geometri dasar, proyeksi ortografis, potongan, dan pemberian ukuran untuk komponen mekanis.
 - **Fokus dan batas cakupan:** Mengajarkan pembuatan geometri 2D, layer atau pengelompokan objek, proyeksi, garis tersembunyi, tampak potongan dasar, dimensi linear dan sudut, serta keterbacaan gambar. Tidak mendalami template dan anotasi kompleks, GD&T, atau paket dokumentasi produksi lengkap.
@@ -38,7 +42,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Tinggi — pemisahan dasar 2D, drafting lanjutan, dan dokumentasi keluaran cukup tegas.
 
-### 03. Pemodelan 3D Solid untuk Komponen Mekanis
+</details>
+
+<details>
+<summary><strong>Buku 3: Pemodelan 3D Solid untuk Komponen Mekanis</strong></summary>
 
 - **Subjudul:** Konstruksi geometri komponen melalui sketch, fitur solid, dan operasi bentuk.
 - **Fokus dan batas cakupan:** Berfokus pada pembuatan sketch, ekstrusi, revolusi, lubang, fillet, chamfer, pola fitur, shell, dan operasi solid dasar untuk membangun geometri komponen. Pembahasan menjelaskan pemilihan fitur berdasarkan bentuk akhir, bukan strategi dependensi parametrik yang kompleks.
@@ -48,7 +55,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Tinggi — perbedaan antara geometri hasil dan arsitektur parametrik dapat dijaga.
 
-### 04. Pemodelan CAD Parametrik dan Arsitektur Fitur
+</details>
+
+<details>
+<summary><strong>Buku 4: Pemodelan CAD Parametrik dan Arsitektur Fitur</strong></summary>
 
 - **Subjudul:** Dependensi, referensi, urutan fitur, dan strategi membangun model yang mudah diubah.
 - **Fokus dan batas cakupan:** Membahas parameter dan ekspresi, referensi sketch, urutan fitur, dependensi, penamaan fitur, datum, stabilitas referensi, pola pemodelan top-down/bottom-up bila relevan, serta diagnosis model yang gagal saat diubah. Tidak berfokus pada pengelolaan konfigurasi produk atau katalog varian.
@@ -58,7 +68,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Tinggi — objek kajian arsitektur model berbeda dari pengelolaan varian produk.
 
-### 05. Perakitan 3D dan Kendala Komponen dalam CAD
+</details>
+
+<details>
+<summary><strong>Buku 5: Perakitan 3D dan Kendala Komponen dalam CAD</strong></summary>
 
 - **Subjudul:** Penempatan komponen, relasi perakitan, struktur subrakitan, dan pemeriksaan interferensi geometris.
 - **Fokus dan batas cakupan:** Membahas struktur assembly, sistem koordinat komponen, mates/constraints, subrakitan, pola komponen, pemeriksaan interferensi dan celah geometris, serta pengelolaan referensi komponen dalam rakitan. Tidak mendalami animasi urutan gerak atau analisis dinamika.
@@ -68,7 +81,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Tinggi — objek dan hasil belajar assembly dapat dibedakan dengan jelas.
 
-### 06. Pemodelan Permukaan CAD untuk Geometri Kompleks
+</details>
+
+<details>
+<summary><strong>Buku 6: Pemodelan Permukaan CAD untuk Geometri Kompleks</strong></summary>
 
 - **Subjudul:** Kurva, patch permukaan, kontinuitas, dan pengendalian bentuk bebas.
 - **Fokus dan batas cakupan:** Mengulas kurva dan permukaan, loft, sweep, boundary surfaces, kontinuitas geometris, penyambungan permukaan, trimming, serta transisi bentuk yang sulit dibangun hanya dengan fitur solid standar. Tidak menjadi buku desain produk polimer, cetakan, atau analisis kualitas permukaan manufaktur.
@@ -78,7 +94,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — metode pemodelan permukaan memiliki identitas teknis yang jelas.
 
-### 07. Penyusunan Gambar Kerja dan Paket Dokumentasi dari Model CAD
+</details>
+
+<details>
+<summary><strong>Buku 7: Penyusunan Gambar Kerja dan Paket Dokumentasi dari Model CAD</strong></summary>
 
 - **Subjudul:** Tampilan gambar, daftar komponen, lembar, dan kelengkapan keluaran desain.
 - **Fokus dan batas cakupan:** Mengubah model part dan assembly menjadi drawing sheet, memilih tampak, membuat detail dan potongan, menata lembar, menyiapkan bill of materials bila sesuai, mengelola nomor gambar, dan memeriksa kelengkapan paket dokumen. Tidak mengajarkan dasar gambar 2D dari awal atau mendalami aturan toleransi GD&T.
@@ -88,7 +107,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Tinggi — fokusnya adalah produk dokumentasi dan kelengkapannya.
 
-### 08. Drafting CAD Tingkat Lanjut untuk Gambar Mekanis
+</details>
+
+<details>
+<summary><strong>Buku 8: Drafting CAD Tingkat Lanjut untuk Gambar Mekanis</strong></summary>
 
 - **Subjudul:** Template, anotasi kompleks, standar lembar, referensi silang, dan konsistensi dokumentasi 2D.
 - **Fokus dan batas cakupan:** Membahas template gambar, gaya dimensi, anotasi bertingkat, leader, detail callout, simbol teknis umum, layer dan standar penamaan, skala lembar, blok atau simbol berulang, serta konsistensi format antarlembar. Tidak mengulang latihan dasar geometri 2D atau mengambil alih materi GD&T.
@@ -98,7 +120,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — fokus drafting tingkat lanjut dapat dibatasi tanpa mengulang fondasi.
 
-### 09. Toleransi Geometris dan GD&T pada Model dan Gambar CAD
+</details>
+
+<details>
+<summary><strong>Buku 9: Toleransi Geometris dan GD&T pada Model dan Gambar CAD</strong></summary>
 
 - **Subjudul:** Datum, kontrol bentuk dan posisi, kerangka kontrol fitur, dan komunikasi maksud desain.
 - **Fokus dan batas cakupan:** Memperkenalkan konsep toleransi geometris, datum, feature control frame, simbol dan aturan GD&T yang relevan, serta cara menyajikannya pada gambar atau anotasi model. Pembahasan harus menyatakan standar yang dipakai pada setiap contoh dan memerlukan verifikasi ahli terhadap edisi standar. Tidak menggantikan inspeksi metrologi atau perencanaan proses manufaktur.
@@ -108,7 +133,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P1 — Fondasi.
 - **Tingkat keyakinan editorial:** Sedang — pemisahan cakupan jelas, tetapi contoh teknis harus divalidasi ahli dan disesuaikan dengan standar yang dinyatakan.
 
-### 10. Visualisasi dan Presentasi Desain Mekanis dengan CAD
+</details>
+
+<details>
+<summary><strong>Buku 10: Visualisasi dan Presentasi Desain Mekanis dengan CAD</strong></summary>
 
 - **Subjudul:** Sudut pandang, material visual, pencahayaan, komposisi, dan komunikasi desain.
 - **Fokus dan batas cakupan:** Membahas pemilihan sudut pandang, pengaturan tampilan, warna dan material visual, pencahayaan, komposisi, anotasi presentasi, tangkapan gambar, dan penyusunan visual untuk tinjauan desain. Tidak menjadikan animasi urutan gerak atau simulasi mekanisme sebagai fokus.
@@ -118,7 +146,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — hasil akhir dan tujuan komunikasi berbeda dari animasi.
 
-### 11. Animasi Perakitan dan Penjelasan Gerak Mekanisme dengan CAD
+</details>
+
+<details>
+<summary><strong>Buku 11: Animasi Perakitan dan Penjelasan Gerak Mekanisme dengan CAD</strong></summary>
 
 - **Subjudul:** Urutan eksplosi, lintasan gerak, keyframe, dan penyampaian mekanisme secara visual.
 - **Fokus dan batas cakupan:** Membahas animasi exploded view, urutan pemasangan atau pembongkaran, lintasan komponen, keyframe, kamera, durasi, dan penyajian gerak yang berasal dari kendala assembly atau definisi gerak yang tersedia. Animasi diperlakukan sebagai media penjelasan; validasi dinamika, beban, dan kebenaran fisik gerak tidak menjadi fokus.
@@ -128,7 +159,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Sedang — cakupan visual dapat dibatasi, tetapi fitur animasi dan gerak berbeda antarperangkat lunak.
 
-### 12. Reverse Engineering Geometri dengan CAD dari Data Pemindaian dan Pengukuran
+</details>
+
+<details>
+<summary><strong>Buku 12: Reverse Engineering Geometri dengan CAD dari Data Pemindaian dan Pengukuran</strong></summary>
 
 - **Subjudul:** Penyelarasan data, rekonstruksi bentuk, fitting permukaan, dan model CAD hasil rekayasa balik.
 - **Fokus dan batas cakupan:** Membahas alur dari mesh, point cloud, atau data pengukuran yang tersedia menuju geometri referensi, kurva, permukaan, dan model CAD yang dapat diedit; termasuk penyelarasan, segmentasi, fitting, serta pencatatan asumsi rekonstruksi. Tidak mendalami prosedur inspeksi metrologi, pemindaian sebagai proses laboratorium, atau rekayasa ulang proses produksi.
@@ -138,7 +172,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Sedang — identitas topik jelas, tetapi kedalaman perlu disesuaikan dengan akses pembaca terhadap data dan perangkat reverse engineering.
 
-### 13. Pemodelan Sheet Metal dengan CAD
+</details>
+
+<details>
+<summary><strong>Buku 13: Pemodelan Sheet Metal dengan CAD</strong></summary>
 
 - **Subjudul:** Fitur lembaran, ketebalan, bend, relief, pola datar, dan dokumentasi model.
 - **Fokus dan batas cakupan:** Berfokus pada fitur CAD untuk lembaran, flange, bend, hem, relief, aturan ketebalan, urutan fitur, flat pattern, serta pemeriksaan konsistensi model terlipat dan pola datar. Tidak mengajarkan parameter mesin tekuk, urutan produksi, atau perhitungan proses manufaktur sebagai pokok bahasan.
@@ -148,7 +185,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — fitur dan keluaran model lembaran memiliki identitas spesifik.
 
-### 14. Pemodelan CAD untuk Komponen Las dan Struktur Rangka
+</details>
+
+<details>
+<summary><strong>Buku 14: Pemodelan CAD untuk Komponen Las dan Struktur Rangka</strong></summary>
 
 - **Subjudul:** Geometri profil, sambungan, konfigurasi rangka, weldment, dan dokumentasi rakitan.
 - **Fokus dan batas cakupan:** Membahas penggunaan profil, pemotongan dan pertemuan batang, sambungan geometris, weldment features, penataan rangka, representasi sambungan las pada model, dan gambar kerja rangka. Tidak menjadi panduan prosedur pengelasan, perhitungan kekuatan sambungan, atau analisis struktur.
@@ -158,7 +198,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P3 — Spesialisasi dan integrasi.
 - **Tingkat keyakinan editorial:** Sedang — fokus CAD dapat dipisahkan, tetapi perlu validasi ahli untuk memastikan cakupan tidak melebar ke analisis struktur atau proses las.
 
-### 15. Desain CAD Fixture dan Jig untuk Penempatan dan Penjepitan
+</details>
+
+<details>
+<summary><strong>Buku 15: Desain CAD Fixture dan Jig untuk Penempatan dan Penjepitan</strong></summary>
 
 - **Subjudul:** Pemodelan datum, elemen locating, clamp, komponen standar, dan dokumentasi perangkat bantu.
 - **Fokus dan batas cakupan:** Membahas penerjemahan kebutuhan penempatan dan penjepitan menjadi model fixture/jig, penggunaan locator dan clamp, clearance, akses komponen, subrakitan, pemilihan komponen standar dari pustaka, dan penyusunan gambar kerja. Analisis gaya, desain proses produksi, dan optimasi operasi bukan fokus utama.
@@ -168,7 +211,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P3 — Spesialisasi dan integrasi.
 - **Tingkat keyakinan editorial:** Sedang — identitas penerapan jelas, tetapi perlu telaah ahli untuk menjaga batas dengan tooling dan perancangan mesin.
 
-### 16. Pustaka Komponen Standar dan Perakitan Modular dengan CAD
+</details>
+
+<details>
+<summary><strong>Buku 16: Pustaka Komponen Standar dan Perakitan Modular dengan CAD</strong></summary>
 
 - **Subjudul:** Penggunaan ulang model, struktur komponen, referensi pustaka, dan strategi perakitan yang dapat dipelihara.
 - **Fokus dan batas cakupan:** Membahas pengelompokan pustaka, metadata komponen, model komponen standar, aturan penamaan, penggunaan ulang model, struktur modul, referensi komponen, dan praktik assembly modular. Tidak berfokus pada definisi varian produk, aturan konfigurasi, atau otomasi generasi semua opsi.
@@ -178,7 +224,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — pengelolaan komponen reusable dapat dipisahkan dari logika konfigurasi.
 
-### 17. Pengelolaan Revisi, Versi, dan Baseline Model CAD
+</details>
+
+<details>
+<summary><strong>Buku 17: Pengelolaan Revisi, Versi, dan Baseline Model CAD</strong></summary>
 
 - **Subjudul:** Identifikasi revisi, perubahan desain, status persetujuan, dan keterlacakan berkas.
 - **Fokus dan batas cakupan:** Membahas skema penamaan revisi, perbedaan versi kerja dan rilis, catatan perubahan, baseline model, status persetujuan, pengendalian referensi antarberkas, dan pemeriksaan dampak revisi terhadap gambar atau assembly. Tidak menjadi panduan umum pertukaran format atau manajemen proyek perusahaan.
@@ -188,7 +237,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — objek pengelolaan versi berbeda dari transfer data dan otomatisasi.
 
-### 18. Pertukaran Format dan Interoperabilitas Model CAD
+</details>
+
+<details>
+<summary><strong>Buku 18: Pertukaran Format dan Interoperabilitas Model CAD</strong></summary>
 
 - **Subjudul:** Format netral, konversi, validasi geometri, dan diagnosis kehilangan informasi.
 - **Fokus dan batas cakupan:** Membahas alasan pemilihan format asli atau netral, proses ekspor-impor, kompatibilitas versi, transfer solid/surface, unit, orientasi, toleransi geometris konversi, serta pemeriksaan geometri dan atribut yang hilang. Tidak membahas pengelolaan revisi sebagai sistem utama atau persiapan lintasan pahat CAM.
@@ -198,7 +250,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Sedang — fokus stabil, tetapi contoh format dan batas transfer bergantung pada perangkat lunak dan versinya.
 
-### 19. Otomatisasi Tugas dan Pemodelan Berulang dalam CAD
+</details>
+
+<details>
+<summary><strong>Buku 19: Otomatisasi Tugas dan Pemodelan Berulang dalam CAD</strong></summary>
 
 - **Subjudul:** Skrip, macro, aturan desain, pemrosesan batch, dan pengurangan pekerjaan manual.
 - **Fokus dan batas cakupan:** Membahas identifikasi tugas berulang, macro atau API yang tersedia, otomasi parameter dan properti, penamaan keluaran, pemrosesan batch, validasi hasil, penanganan kesalahan, serta batas pemeliharaan skrip. Tidak menjadi buku konfigurasi produk atau manajemen revisi, walau dapat mengintegrasikan keduanya sebagai contoh.
@@ -208,7 +263,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P3 — Spesialisasi dan integrasi.
 - **Tingkat keyakinan editorial:** Sedang — identitas materi jelas, tetapi implementasi dan contoh perlu ditentukan setelah platform sasaran dipilih.
 
-### 20. Konfigurasi dan Pengelolaan Varian Produk Berbasis CAD
+</details>
+
+<details>
+<summary><strong>Buku 20: Konfigurasi dan Pengelolaan Varian Produk Berbasis CAD</strong></summary>
 
 - **Subjudul:** Parameter pilihan, aturan varian, tabel konfigurasi, dan validasi kombinasi desain.
 - **Fokus dan batas cakupan:** Membahas representasi pilihan produk, konfigurasi, keluarga model, tabel desain atau mekanisme setara, aturan kompatibilitas antaropsi, pengelolaan identitas varian, serta validasi kombinasi. Tidak mengajarkan arsitektur fitur parametrik dasar atau membangun pustaka komponen standar dari awal.
@@ -218,7 +276,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P2 — Pengembangan profesional.
 - **Tingkat keyakinan editorial:** Tinggi — perbedaan antara struktur model, pustaka reusable, dan logika varian dapat dijelaskan secara operasional.
 
-### 21. Pemodelan CAD untuk Komponen Polimer dan Plastik
+</details>
+
+<details>
+<summary><strong>Buku 21: Pemodelan CAD untuk Komponen Polimer dan Plastik</strong></summary>
 
 - **Subjudul:** Geometri komponen, ketebalan dinding, draft, rib, boss, dan fitur yang mendukung desain plastik.
 - **Fokus dan batas cakupan:** Membahas fitur dan pemeriksaan model yang lazim untuk komponen plastik, termasuk ketebalan dinding, draft angle, rib, boss, snap-fit sebagai geometri, parting direction sebagai pertimbangan model, dan dokumentasi fitur desain. Tidak mengajarkan formulasi polimer, parameter mesin injeksi, atau keseluruhan proses manufaktur plastik.
@@ -228,7 +289,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P3 — Spesialisasi dan integrasi.
 - **Tingkat keyakinan editorial:** Sedang — fokus dapat dibedakan, tetapi cakupan harus ditelaah ahli agar tidak bergeser ke rekayasa proses polimer.
 
-### 22. Pemodelan CAD untuk Komponen Cetak dan Cor
+</details>
+
+<details>
+<summary><strong>Buku 22: Pemodelan CAD untuk Komponen Cetak dan Cor</strong></summary>
 
 - **Subjudul:** Parting direction, draft, allowance geometris, dan model komponen untuk kebutuhan cetak atau pengecoran.
 - **Fokus dan batas cakupan:** Membahas pemodelan geometri komponen yang mempertimbangkan arah pelepasan, draft, garis pemisah, allowance yang relevan pada model, inti-rongga secara konseptual, serta pemeriksaan bentuk untuk konteks cetak/cor. Tidak menjadi panduan proses pengecoran, desain cetakan lengkap, atau perhitungan termal dan aliran.
@@ -238,7 +302,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P3 — Spesialisasi dan integrasi.
 - **Tingkat keyakinan editorial:** Sedang — topik layak, tetapi perlu validasi ahli untuk menetapkan batas proses cetak/cor yang paling koheren.
 
-### 23. Persiapan Geometri CAD untuk Integrasi dengan CAM
+</details>
+
+<details>
+<summary><strong>Buku 23: Persiapan Geometri CAD untuk Integrasi dengan CAM</strong></summary>
 
 - **Subjudul:** Penyederhanaan model, pemilihan geometri referensi, orientasi benda kerja, dan pemeriksaan kesiapan transfer.
 - **Fokus dan batas cakupan:** Membahas persiapan model CAD sebelum digunakan pada alur CAM: pemilihan konfigurasi model yang benar, pengelolaan fitur yang tidak diperlukan, penanganan geometri rusak, orientasi dan referensi, pemisahan geometri desain dan geometri proses, serta pemeriksaan transfer. Tidak mengajarkan strategi toolpath, parameter pemotongan, post-processing, atau operasi mesin.
@@ -248,7 +315,10 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 - **Prioritas penerbitan:** P3 — Spesialisasi dan integrasi.
 - **Tingkat keyakinan editorial:** Sedang — batas antarmuka dapat dipertahankan, tetapi istilah “siap CAM” perlu definisi yang disesuaikan dengan alur kerja yang dipilih.
 
-### 24. Proyek Terpadu CAD untuk Teknik Mesin: dari Kebutuhan ke Paket Desain
+</details>
+
+<details>
+<summary><strong>Buku 24: Proyek Terpadu CAD untuk Teknik Mesin: dari Kebutuhan ke Paket Desain</strong></summary>
 
 - **Subjudul:** Studi kasus bertahap yang menggabungkan part, assembly, drawing, revisi, dan presentasi.
 - **Fokus dan batas cakupan:** Menggunakan beberapa proyek terarah untuk menerapkan keterampilan CAD yang sudah dipelajari: menerjemahkan kebutuhan, memilih struktur model, membangun komponen, menyusun assembly, menghasilkan drawing, mengelola revisi, dan menyajikan hasil. Setiap proyek harus mempunyai keluaran dan kriteria evaluasi. Tidak mengulang teori pengantar secara panjang atau menggantikan buku khusus tiap teknik.
@@ -281,6 +351,8 @@ Tingkat keyakinan editorial menunjukkan keyakinan bahwa fokus dan batas buku dap
 | 17, 18, 19, dan 23 | Revisi, pertukaran format, otomasi, dan CAD-CAM dapat digabung sebagai alur digital umum. | Buku 17 menangani identitas versi dan jejak perubahan; Buku 18 menangani transfer format dan pemeriksaan kehilangan informasi; Buku 19 mengotomatisasi tugas; Buku 23 menyiapkan geometri untuk CAM tanpa mengajarkan toolpath. |
 | 01 dan 24 | Buku proyek dapat mengulang pengantar CAD. | Buku 01 mengajarkan konsep dan keterampilan awal; Buku 24 berisi proyek, keputusan integratif, artefak, dan rubrik penilaian. |
 | 03 dan 04 | Fitur solid dan pemodelan parametrik dapat menjadi satu pembahasan berulang. | Buku 03 berfokus pada konstruksi bentuk solid; Buku 04 pada struktur fitur, referensi, dependensi, dan stabilitas saat model diubah. |
+
+</details>
 
 ## Risiko dan Catatan Editorial
 
