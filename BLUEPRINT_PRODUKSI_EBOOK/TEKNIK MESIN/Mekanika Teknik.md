@@ -1,10 +1,6 @@
 # Mekanika Teknik
 
-## Tujuan Katalog
-
-Statika, resultan gaya, keseimbangan, rangka, gaya dalam, dan fondasi analisis mekanika; tegangan bahan nyata ada di Mekanika Bahan.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Vektor dan sistem gaya dalam Teknik Mesin
 2. Keseimbangan partikel dalam Teknik Mesin
@@ -18,7 +14,3 @@ Statika, resultan gaya, keseimbangan, rangka, gaya dalam, dan fondasi analisis m
 10. Kerja virtual dalam Teknik Mesin
 11. Struktur sederhana dalam Teknik Mesin
 12. Pemodelan beban dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
