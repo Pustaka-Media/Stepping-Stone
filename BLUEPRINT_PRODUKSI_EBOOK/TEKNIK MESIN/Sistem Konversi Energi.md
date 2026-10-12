@@ -1,10 +1,6 @@
 # Sistem Konversi Energi
 
-## Tujuan Katalog
-
-Prinsip dan evaluasi konversi energi lintas teknologi, efisiensi, neraca energi-eksergi, dan perbandingan siklus; fasilitas pembangkit lengkap berada di katalog pembangkit.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Dasar konversi energi dalam Teknik Mesin
 2. Neraca energi dalam Teknik Mesin
@@ -18,7 +14,3 @@ Prinsip dan evaluasi konversi energi lintas teknologi, efisiensi, neraca energi-
 10. Pemulihan panas dalam Teknik Mesin
 11. Penyimpanan energi dalam Teknik Mesin
 12. Audit energi dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
