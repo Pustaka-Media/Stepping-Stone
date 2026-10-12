@@ -1,10 +1,6 @@
 # Perpindahan Kalor
 
-## Tujuan Katalog
-
-Konduksi, konveksi, radiasi, penukar kalor, dan perhitungan laju perpindahan panas; siklus energi bukan fokus utama.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Konduksi satu dimensi dalam Teknik Mesin
 2. Konduksi transien dalam Teknik Mesin
@@ -18,7 +14,3 @@ Konduksi, konveksi, radiasi, penukar kalor, dan perhitungan laju perpindahan pan
 10. Tahanan termal dalam Teknik Mesin
 11. Metode numerik panas dalam Teknik Mesin
 12. Pengukuran temperatur dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
