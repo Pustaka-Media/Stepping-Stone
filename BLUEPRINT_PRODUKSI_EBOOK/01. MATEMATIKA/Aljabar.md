@@ -120,7 +120,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Operasi bilangan bulat, pecahan, desimal, prioritas operasi, dan pemahaman dasar tanda negatif.
 
-**Tujuan buku:** Menerjemahkan pernyataan aritmetika menjadi ekspresi; mengidentifikasi variabel, koefisien, suku, dan faktor; menyederhanakan ekspresi dengan sifat operasi; memeriksa transformasi melalui substitusi numerik.
+**Tujuan buku:** Membangun transisi dari aritmetika ke bahasa simbol dan kebiasaan memeriksa transformasi aljabar.
 
 **Cakupan:** Bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen elementer, pecahan aljabar sederhana, dan pemodelan satu variabel.
 
@@ -128,7 +128,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menerjemahkan pernyataan aritmetika menjadi ekspresi; mengidentifikasi variabel, koefisien, suku, dan faktor; menyederhanakan ekspresi dengan sifat operasi; memeriksa transformasi melalui substitusi numerik.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai terjemahan kalimat-ekspresi, penyederhanaan dengan hukum operasi, penjelasan langkah, dan diagnosis ekspresi yang tidak terdefinisi.
 
 <details>
 <summary><strong>Bab 1: Bahasa simbol dan makna variabel</strong></summary>
@@ -833,7 +833,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Operasi aljabar elementer, pecahan, eksponen dasar, dan konsep variabel serta ekspresi dari Buku 01.
 
-**Tujuan buku:** Menentukan himpunan solusi dengan transformasi ekuivalen; menyelesaikan persamaan linear, kuadrat, rasional, akar, dan nilai mutlak sesuai syarat domain; menyatakan solusi pertidaksamaan sebagai interval; memeriksa solusi semu.
+**Tujuan buku:** Memberikan metode yang menjaga kesetaraan dan domain saat menyelesaikan persamaan serta pertidaksamaan.
 
 **Cakupan:** Persamaan dan pertidaksamaan satu variabel, himpunan solusi, domain, interval, analisis tanda, serta model kontekstual dasar.
 
@@ -841,7 +841,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menentukan himpunan solusi dengan transformasi ekuivalen; menyelesaikan persamaan linear, kuadrat, rasional, akar, dan nilai mutlak sesuai syarat domain; menyatakan solusi pertidaksamaan sebagai interval; memeriksa solusi semu.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai himpunan solusi, interval, pemeriksaan domain, dan verifikasi kandidat pada persamaan asal.
 
 <details>
 <summary><strong>Bab 1: Makna persamaan dan himpunan solusi</strong></summary>
@@ -1546,7 +1546,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Operasi aljabar, persamaan dasar, eksponen, dan bilangan real; bilangan kompleks diperlukan untuk bagian faktorisasi kompleks.
 
-**Tujuan buku:** Menentukan derajat dan koefisien polinomial; melakukan operasi dan pembagian; menerapkan teorema sisa dan faktor; menganalisis akar, multiplisitas, faktorisasi, interpolasi, dan hubungan koefisien-akar.
+**Tujuan buku:** Menyusun landasan teori polinomial dari operasi hingga analisis akar dan faktorisasi.
 
 **Cakupan:** Polinomial satu variabel, algoritma pembagian, akar dan multiplisitas, faktorisasi real/kompleks, teorema akar rasional, interpolasi, serta batas akar pengantar.
 
@@ -1554,7 +1554,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menentukan derajat dan koefisien polinomial; melakukan operasi dan pembagian; menerapkan teorema sisa dan faktor; menganalisis akar, multiplisitas, faktorisasi, interpolasi, dan hubungan koefisien-akar.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai pembagian polinomial, pembuktian teorema faktor/sisa, analisis multiplisitas, dan faktorisasi dengan medan dinyatakan.
 
 <details>
 <summary><strong>Bab 1: Definisi, derajat, dan representasi polinomial</strong></summary>
@@ -2259,7 +2259,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Operasi aljabar dan persamaan elementer; pembacaan grafik Kartesius dasar.
 
-**Tujuan buku:** Membedakan domain, kodomain, dan range; mengevaluasi dan merepresentasikan fungsi; menentukan domain fungsi rasional/akar; menyusun komposisi; menguji injektivitas dan membangun invers dengan pembatasan domain.
+**Tujuan buku:** Mengajarkan fungsi sebagai pemetaan yang domain, range, komposisi, dan inversnya dapat dianalisis.
 
 **Cakupan:** Fungsi polinomial, rasional, akar, nilai mutlak, fungsi potongan, transformasi grafik, operasi, komposisi, bijeksi, invers, dan model.
 
@@ -2267,7 +2267,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Membedakan domain, kodomain, dan range; mengevaluasi dan merepresentasikan fungsi; menentukan domain fungsi rasional/akar; menyusun komposisi; menguji injektivitas dan membangun invers dengan pembatasan domain.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai domain/range, komposisi, pembuktian injektivitas/bijektivitas, dan interpretasi grafik.
 
 <details>
 <summary><strong>Bab 1: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
@@ -2972,7 +2972,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Persamaan linear satu variabel, operasi aljabar, grafik garis, dan manipulasi persamaan.
 
-**Tujuan buku:** Menyelesaikan sistem dengan substitusi, eliminasi, dan eliminasi Gauss; mengklasifikasikan sistem sebagai konsisten atau tidak; mengenali variabel bebas; menafsirkan solusi sistem linear dan nonlinier sederhana.
+**Tujuan buku:** Mengembangkan strategi sistematis untuk menemukan dan mengklasifikasikan solusi sistem persamaan.
 
 **Cakupan:** Sistem dua/tiga variabel, substitusi, kombinasi linear, matriks augmentasi, pivot, bentuk eselon, konsistensi, sistem homogen, dan model dasar.
 
@@ -2980,7 +2980,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menyelesaikan sistem dengan substitusi, eliminasi, dan eliminasi Gauss; mengklasifikasikan sistem sebagai konsisten atau tidak; mengenali variabel bebas; menafsirkan solusi sistem linear dan nonlinier sederhana.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai solusi yang diverifikasi ke semua persamaan, klasifikasi pivot, serta penjelasan sistem tak konsisten/berparameter.
 
 <details>
 <summary><strong>Bab 1: Makna sistem dan pasangan solusi</strong></summary>
@@ -3685,7 +3685,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Sistem persamaan linear, aritmetika, dan operasi simbolik elementer.
 
-**Tujuan buku:** Melakukan operasi matriks dengan dimensi yang cocok; menghitung determinan dan invers; menggunakan operasi baris, rank, dan aturan Cramer dengan syarat yang benar; menghubungkan matriks dengan sistem linear.
+**Tujuan buku:** Menjadikan matriks dan determinan sebagai alat hitung serta representasi sistem linear.
 
 **Cakupan:** Matriks, operasi, transpose, matriks elementer, eliminasi Gauss-Jordan, determinan, invertibilitas, rank, Cramer, dan representasi sistem.
 
@@ -3693,7 +3693,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Melakukan operasi matriks dengan dimensi yang cocok; menghitung determinan dan invers; menggunakan operasi baris, rank, dan aturan Cramer dengan syarat yang benar; menghubungkan matriks dengan sistem linear.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai operasi matriks dengan ordo benar, determinan/invers, dan alasan memilih Gauss atau Cramer.
 
 <details>
 <summary><strong>Bab 1: Notasi matriks, ordo, dan entri</strong></summary>
@@ -4398,7 +4398,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Sistem linear dan operasi matriks dasar. Kombinasi linear diperkenalkan pada awal buku sebelum digunakan sebagai prasyarat internal bab berikutnya.
 
-**Tujuan buku:** Memeriksa aksioma ruang vektor dan uji subruang; menentukan rentang, kebebasan, basis, dan dimensi; menghitung kernel, citra, rank, dan nullity; membangun matriks representasi dan perubahan basis.
+**Tujuan buku:** Membangun pemahaman struktural tentang ruang vektor dan transformasi linear berdimensi hingga.
 
 **Cakupan:** Ruang vektor atas medan, subruang, kombinasi linear, basis, dimensi, ruang fundamental, hasil kali dalam dasar, pemetaan linear, dan isomorfisme berdimensi hingga.
 
@@ -4406,7 +4406,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Memeriksa aksioma ruang vektor dan uji subruang; menentukan rentang, kebebasan, basis, dan dimensi; menghitung kernel, citra, rank, dan nullity; membangun matriks representasi dan perubahan basis.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai pembuktian subruang, analisis bebas linear, penentuan basis/dimensi, dan perhitungan kernel/citra.
 
 <details>
 <summary><strong>Bab 1: Ruang vektor dan medan skalar</strong></summary>
@@ -5111,7 +5111,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Matriks, determinan, polinomial, basis, dimensi, dan transformasi linear dari Buku 06–07.
 
-**Tujuan buku:** Menghitung polinomial karakteristik dan nilai eigen; menentukan ruang eigen dan multiplisitas; menguji diagonalisasi; menggunakan basis eigen untuk menghitung pangkat matriks; menerapkan teorema spektral pada matriks simetris real.
+**Tujuan buku:** Menjelaskan bagaimana spektrum dan basis eigen menyederhanakan transformasi serta dinamika linear.
 
 **Cakupan:** Nilai/vektor eigen, multiplisitas, kriteria diagonalisasi, matriks simetris, teorema spektral berdimensi hingga, sistem diskret, dan pengantar bentuk Jordan.
 
@@ -5119,7 +5119,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menghitung polinomial karakteristik dan nilai eigen; menentukan ruang eigen dan multiplisitas; menguji diagonalisasi; menggunakan basis eigen untuk menghitung pangkat matriks; menerapkan teorema spektral pada matriks simetris real.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai karakteristik, ruang eigen, pemeriksaan diagonalisasi, dan verifikasi A=PDP⁻¹.
 
 <details>
 <summary><strong>Bab 1: Motivasi nilai eigen melalui transformasi</strong></summary>
@@ -5824,7 +5824,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen.
 
-**Tujuan buku:** Menghitung operasi kompleks dalam bentuk kartesius dan polar; menggunakan konjugat, modulus, dan argumen; menerapkan rumus De Moivre untuk pangkat dan akar; menafsirkan akar kompleks polinomial.
+**Tujuan buku:** Menghubungkan operasi bilangan kompleks dengan geometri bidang dan akar polinomial.
 
 **Cakupan:** Bentuk a+bi, operasi, konjugat, modulus, argumen, bentuk polar/eksponensial, De Moivre, akar ke-n, dan geometri bidang kompleks.
 
@@ -5832,7 +5832,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menghitung operasi kompleks dalam bentuk kartesius dan polar; menggunakan konjugat, modulus, dan argumen; menerapkan rumus De Moivre untuk pangkat dan akar; menafsirkan akar kompleks polinomial.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai operasi kartesius/polar, perhitungan akar, argumen modulo 2π, dan interpretasi geometris.
 
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan real</strong></summary>
@@ -6537,7 +6537,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 03 (polinomial), Buku 11 (grup, subgrup, homomorfisme), dan Buku 14 (lapangan, ekstensi, derajat, polinomial minimal, normalitas, separabilitas). Bagian awal hanya memberi orientasi bagi pembaca yang belum menguasai teori tersebut.
 
-**Tujuan buku:** Menjelaskan medan pemisah dan grup Galois; menghitung derajat ekstensi pada contoh terbatas; menghubungkan automorfisme dengan akar; menggunakan korespondensi Galois pada ekstensi yang memenuhi syarat; menjelaskan kriteria keterpecahan dengan radikal.
+**Tujuan buku:** Menjelaskan hubungan antara simetri akar, ekstensi lapangan, dan keterpecahan polinomial oleh radikal.
 
 **Cakupan:** Ekstensi hingga yang relevan, medan pemisah, automorfisme, grup Galois, separabilitas, medan antara, korespondensi Galois, solvabilitas dengan radikal, dan studi kasus.
 
@@ -6545,7 +6545,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menjelaskan medan pemisah dan grup Galois; menghitung derajat ekstensi pada contoh terbatas; menghubungkan automorfisme dengan akar; menggunakan korespondensi Galois pada ekstensi yang memenuhi syarat; menjelaskan kriteria keterpecahan dengan radikal.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai identifikasi medan/ekstensi, pemeriksaan normalitas-separabilitas, dan analisis korespondensi pada contoh yang memenuhi syarat.
 
 <details>
 <summary><strong>Bab 1: Masalah klasik penyelesaian polinomial</strong></summary>
@@ -7250,7 +7250,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Operasi himpunan, fungsi, relasi, dan pembuktian elementer. Contoh permutasi dan simetri diperkenalkan di buku ini.
 
-**Tujuan buku:** Memeriksa aksioma grup; menguji subgrup; menentukan orde elemen dan koset; menerapkan teorema Lagrange; menguji normalitas; menentukan kernel homomorfisme dan menggunakan teorema isomorfisme pertama.
+**Tujuan buku:** Memberi dasar formal untuk menguji dan membandingkan struktur grup serta pemetaan yang mempertahankannya.
 
 **Cakupan:** Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal/hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
 
@@ -7258,7 +7258,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Memeriksa aksioma grup; menguji subgrup; menentukan orde elemen dan koset; menerapkan teorema Lagrange; menguji normalitas; menentukan kernel homomorfisme dan menggunakan teorema isomorfisme pertama.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai pemeriksaan aksioma, pembuktian subgrup, hitungan koset, dan kernel/hasil bagi homomorfisme.
 
 <details>
 <summary><strong>Bab 1: Operasi biner dan definisi grup</strong></summary>
@@ -7963,7 +7963,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Aritmetika bilangan bulat, operasi himpunan, fungsi, dan dasar pembuktian abstrak.
 
-**Tujuan buku:** Menguji aksioma gelanggang sesuai konvensi yang dinyatakan; mengidentifikasi unit, pembagi nol, elemen nilpoten, dan idempoten; membangun ideal dan gelanggang hasil bagi; menentukan kernel homomorfisme.
+**Tujuan buku:** Membangun bahasa gelanggang dan ideal untuk mempelajari struktur penjumlahan-perkalian yang lebih umum.
 
 **Cakupan:** Gelanggang dengan variasi konvensi yang eksplisit, subgelanggang, unit, ideal kiri/kanan/dua sisi, ideal dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial/matriks, dan pengantar ideal prima/maksimal.
 
@@ -7971,7 +7971,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menguji aksioma gelanggang sesuai konvensi yang dinyatakan; mengidentifikasi unit, pembagi nol, elemen nilpoten, dan idempoten; membangun ideal dan gelanggang hasil bagi; menentukan kernel homomorfisme.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai uji aksioma gelanggang, contoh ideal, operasi hasil bagi, dan klasifikasi unit/pembagi nol.
 
 <details>
 <summary><strong>Bab 1: Definisi gelanggang dan variasi konvensi</strong></summary>
@@ -8676,7 +8676,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 12 untuk gelanggang dan ideal, serta Buku 14 untuk medan dan polinomial di atas medan. Domain integral harus didefinisikan pada Bab 03 sebelum digunakan dalam teorema berikutnya.
 
-**Tujuan buku:** Membedakan unit, asosiasi, elemen prima, dan irreduksibel; menguji domain Euclid, PID, dan UFD; menerapkan lemma Gauss dan kriteria Eisenstein; membangun contoh kegagalan faktorisasi unik.
+**Tujuan buku:** Membedakan kelas domain dan menjelaskan kapan faktorisasi elemen bersifat unik.
 
 **Cakupan:** Domain integral, unit/asosiasi, prima/irreduksibel, domain Euclid, PID, UFD, faktorisasi polinomial, lemma Gauss, Eisenstein, dan contoh kegagalan UFD.
 
@@ -8684,7 +8684,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Membedakan unit, asosiasi, elemen prima, dan irreduksibel; menguji domain Euclid, PID, dan UFD; menerapkan lemma Gauss dan kriteria Eisenstein; membangun contoh kegagalan faktorisasi unik.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai pembuktian kriteria domain, penerapan Eisenstein/lemma Gauss, dan kontra contoh faktorisasi unik.
 
 <details>
 <summary><strong>Bab 1: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
@@ -9389,7 +9389,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Polinomial dan faktorisasi dasar dari Buku 03; dasar gelanggang dari Buku 12 membantu tetapi istilah lapangan dan ekstensi diperkenalkan dari definisi.
 
-**Tujuan buku:** Menentukan karakteristik dan sublapangan; menghitung derajat ekstensi dan menerapkan hukum menara; menentukan polinomial minimal; membedakan elemen aljabar/transendental; mengidentifikasi normalitas dan separabilitas pada contoh.
+**Tujuan buku:** Memberi alat untuk membangun dan membandingkan ekstensi lapangan melalui derajat dan polinomial minimal.
 
 **Cakupan:** Lapangan, karakteristik, ekstensi sebagai ruang vektor, derajat, hukum menara, polinomial minimal, ekstensi aljabar/transendental, medan pemisah, normal/separabel, medan berhingga, dan konstruksi geometri.
 
@@ -9397,7 +9397,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menentukan karakteristik dan sublapangan; menghitung derajat ekstensi dan menerapkan hukum menara; menentukan polinomial minimal; membedakan elemen aljabar/transendental; mengidentifikasi normalitas dan separabilitas pada contoh.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai perhitungan derajat, polinomial minimal, konstruksi ekstensi, dan pemeriksaan hipotesis teorema.
 
 <details>
 <summary><strong>Bab 1: Lapangan dan sublapangan</strong></summary>
@@ -10102,7 +10102,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 12 untuk gelanggang/ideal; Buku 07 membantu intuisi ruang vektor, tetapi modul bukan ruang vektor kecuali skalar berasal dari medan.
 
-**Tujuan buku:** Menguji submodul dan homomorfisme; membedakan modul bebas, siklik, torsi, dan bebas-torsi; membangun jumlah langsung; menerapkan teorema struktur modul hingga dibangkitkan atas PID pada syarat yang tepat.
+**Tujuan buku:** Memperluas intuisi ruang vektor ke modul yang skalar-skalarnya berasal dari gelanggang.
 
 **Cakupan:** Modul kiri/kanan, submodul, modul siklik/bebas/hasil bagi, homomorfisme, jumlah langsung, generator-relasi, modul sederhana, modul atas PID, torsi, dan pengantar produk tensor.
 
@@ -10110,7 +10110,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menguji submodul dan homomorfisme; membedakan modul bebas, siklik, torsi, dan bebas-torsi; membangun jumlah langsung; menerapkan teorema struktur modul hingga dibangkitkan atas PID pada syarat yang tepat.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai uji submodul, kernel/citra homomorfisme, generator-relasi, dan penerapan teorema struktur hanya saat syaratnya benar.
 
 <details>
 <summary><strong>Bab 1: Definisi modul kiri dan kanan</strong></summary>
@@ -10815,7 +10815,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 12 untuk gelanggang dan ideal; Buku 13 untuk domain integral dan faktorisasi; dasar modul dari Buku 15 diperlukan pada bab modul terlokalisasi.
 
-**Tujuan buku:** Membedakan ideal prima dan maksimal; menjelaskan spektrum prima dan radikal; melakukan lokalisasi; menggunakan kondisi Noetherian dan teorema basis Hilbert; menguji integralitas dan penutupan integral.
+**Tujuan buku:** Menggunakan ideal, lokalisasi, dan kondisi rantai untuk menganalisis gelanggang komutatif.
 
 **Cakupan:** Gelanggang komutatif, spektrum prima, radikal, lokalisasi, gelanggang lokal, modul terlokalisasi, kondisi Noetherian, teorema basis Hilbert, dimensi Krull pengantar, integralitas, normalitas, dan contoh ideal polinomial.
 
@@ -10823,7 +10823,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Membedakan ideal prima dan maksimal; menjelaskan spektrum prima dan radikal; melakukan lokalisasi; menggunakan kondisi Noetherian dan teorema basis Hilbert; menguji integralitas dan penutupan integral.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai identifikasi ideal prima/maksimal, lokalisasi, kondisi Noetherian, dan analisis integralitas dengan hipotesis eksplisit.
 
 <details>
 <summary><strong>Bab 1: Motivasi dan bahasa aljabar komutatif</strong></summary>
@@ -11528,7 +11528,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 11 untuk grup, subgrup, koset, dan homomorfisme; dasar himpunan dan permutasi.
 
-**Tujuan buku:** Memverifikasi definisi aksi grup; menentukan orbit dan stabilizer; menerapkan teorema orbit-stabilizer dan lemma Burnside; menghitung simetri konfigurasi; mengidentifikasi kernel dan faithfulness aksi.
+**Tujuan buku:** Menerapkan aksi grup untuk menghitung orbit, mengukur simetri, dan mengklasifikasikan konfigurasi.
 
 **Cakupan:** Aksi kiri/kanan, orbit, stabilizer, aksi transitif/bebas, aksi pada koset/graf/himpunan bagian, konjugasi, kelas konjugasi, Burnside, pewarnaan, dan kernel aksi.
 
@@ -11536,7 +11536,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Memverifikasi definisi aksi grup; menentukan orbit dan stabilizer; menerapkan teorema orbit-stabilizer dan lemma Burnside; menghitung simetri konfigurasi; mengidentifikasi kernel dan faithfulness aksi.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai verifikasi aksi, tabel orbit-stabilizer, penghitungan Burnside, dan penjelasan simetri yang dihitung.
 
 <details>
 <summary><strong>Bab 1: Definisi aksi grup pada himpunan</strong></summary>
@@ -12241,7 +12241,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 07 untuk ruang vektor, basis, transformasi, dan ruang dual dasar. Produk tensor diperkenalkan melalui sifat universal sebelum konstruksi lanjut.
 
-**Tujuan buku:** Membedakan pemetaan multilinear dan bentuk bilinear; merepresentasikan bentuk dengan matriks; menggunakan sifat universal produk tensor; menghitung dimensi tensor; membedakan konstruksi tensor, eksterior, dan simetris serta menerapkan perubahan basis.
+**Tujuan buku:** Mengembangkan konstruksi multilinear, tensor, eksterior, dan simetris beserta sifat universalnya.
 
 **Cakupan:** Pemetaan multilinear, bentuk bilinear/kuadratik, produk tensor, sifat universal, basis tensor, transformasi terinduksi, kontraksi, ruang dual, aljabar eksterior, aljabar simetris, dan koordinat tensor.
 
@@ -12249,7 +12249,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Membedakan pemetaan multilinear dan bentuk bilinear; merepresentasikan bentuk dengan matriks; menggunakan sifat universal produk tensor; menghitung dimensi tensor; membedakan konstruksi tensor, eksterior, dan simetris serta menerapkan perubahan basis.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai definisi multilinear, konstruksi tensor, contoh wedge/simetris, perubahan basis, dan pemeriksaan dimensi.
 
 <details>
 <summary><strong>Bab 1: Pemetaan bilinear dan multilinear</strong></summary>
@@ -12769,35 +12769,35 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
+**Brief:** Definisikan Λ(V) sebagai hasil bagi aljabar tensor oleh relasi yang menghasilkan v∧v=0. Tetapkan medan dasar dan jelaskan bahwa Λᵏ(V) dibangun oleh wedge k-vektor.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
+**Brief:** Turunkan relasi v∧w=−w∧v ketika konteks karakteristik mengizinkannya; bedakan relasi antikomutatif dari definisi alternasi dan nyatakan apa yang berubah pada karakteristik 2.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
+**Brief:** Untuk basis e₁,…,eₙ, jelaskan mengapa eᵢ₁∧…∧eᵢₖ dengan i₁<…<iₖ membentuk basis Λᵏ(V), lalu simpulkan dim Λᵏ(V)=binom(n,k) untuk dimensi hingga n.
 
 </details>
 
 <details>
 <summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
+**Brief:** Kerjakan contoh di V berdimensi tiga: hitung (e₁+e₂)∧(e₂+e₃), uraikan dengan bilinearitas, dan verifikasi tanda setelah menukar urutan faktor.
 
 </details>
 
 <details>
 <summary><strong>E. Kasus batas dan diagnosis: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Brief:** Definisikan aljabar eksterior melalui aljabar tensor dan relasi yang memaksakan v∧v=0. Gunakan produk wedge, bentuk alternan, dan basis eᵢ₁∧…∧eᵢₖ dengan indeks menaik; jelaskan syarat karakteristik saat menghubungkan antikomutativitas dengan alternasi. Berikan contoh wedge dua vektor di ruang berdimensi tiga, lalu tunjukkan contoh yang hasilnya nol karena vektor berulang. Bedakan konstruksi ini dari produk tensor penuh.
+**Brief:** Uji kasus v∧v dan dua vektor yang bergantung linear; jelaskan mengapa hasil wedge lenyap dan bedakan Λᵏ(V) dari produk tensor V⊗…⊗V.
 
 </details>
 
@@ -12815,35 +12815,35 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>A. Definisi, notasi, dan objek: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
+**Brief:** Definisikan Sym(V) sebagai hasil bagi aljabar tensor oleh relasi v⊗w−w⊗v; jelaskan bahwa produk menjadi komutatif dan tetapkan medan dasar.
 
 </details>
 
 <details>
 <summary><strong>B. Teorema/identitas dan hipotesis: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
+**Brief:** Hubungkan komponen derajat d, Symᵈ(V), dengan monomial homogen derajat d; bedakan konstruksi ini dari Λᵈ(V), yang menggunakan relasi alternan.
 
 </details>
 
 <details>
 <summary><strong>C. Metode dan penalaran: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
+**Brief:** Untuk dimensi V=n, jelaskan basis monomial simetris dan rumus dim Symᵈ(V)=binom(n+d−1,d); nyatakan asumsi dimensi hingga.
 
 </details>
 
 <details>
 <summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
+**Brief:** Pada V dengan basis e₁,e₂, tulis contoh basis derajat dua e₁², e₁e₂, e₂²; tunjukkan bagaimana pertukaran faktor memberi kelas yang sama dalam hasil bagi.
 
 </details>
 
 <details>
 <summary><strong>E. Kasus batas dan diagnosis: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Brief:** Bangun aljabar simetris sebagai hasil bagi aljabar tensor oleh relasi pertukaran faktor. Hubungkan komponen derajat d dengan polinomial homogen dan fungsi simetris pada contoh berdimensi kecil; jelaskan bagaimana konstruksi berbeda dari aljabar eksterior, tempat v∧v=0. Nyatakan medan dasar dan konvensi yang dipakai, serta berikan contoh relasi yang menghasilkan monomial simetris. Jangan menyamakan “simetris” dengan sekadar matriks simetris.
+**Brief:** Bandingkan hasil kali simetris dengan produk tensor dan wedge: berikan contoh relasi yang berlaku pada satu konstruksi tetapi tidak pada konstruksi lain, lalu identifikasi kekeliruan menyamakan istilah simetris dengan matriks simetris.
 
 </details>
 
@@ -12954,7 +12954,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 06–07 untuk matriks dan transformasi linear; Buku 11 untuk homomorfisme grup membantu sebagai konteks tetapi bukan prasyarat formal bagi definisi Lie.
 
-**Tujuan buku:** Memeriksa identitas Jacobi dan antisimetrik kurung Lie; membangun contoh dari komutator matriks; menguji subaljabar/ideal; menentukan representasi dan representasi adjoint; membedakan sifat nilpoten dan solvabel.
+**Tujuan buku:** Memperkenalkan struktur Lie melalui kurung, identitas Jacobi, dan representasi.
 
 **Cakupan:** Kurung Lie, identitas Jacobi, aljabar Lie matriks, subaljabar/ideal, hasil bagi, homomorfisme, representasi, adjoint, deret turunan, contoh klasik, dan eksponensial matriks pengantar.
 
@@ -12962,7 +12962,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Memeriksa identitas Jacobi dan antisimetrik kurung Lie; membangun contoh dari komutator matriks; menguji subaljabar/ideal; menentukan representasi dan representasi adjoint; membedakan sifat nilpoten dan solvabel.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai verifikasi Jacobi, konstruksi komutator, pembuktian subaljabar/ideal, dan contoh representasi.
 
 <details>
 <summary><strong>Bab 1: Motivasi aljabar Lie dari komutator matriks</strong></summary>
@@ -13667,7 +13667,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Operasi logika dasar, himpunan, dan aritmetika biner elementer.
 
-**Tujuan buku:** Menyederhanakan ekspresi Boolean dengan identitas; membuktikan ekuivalensi melalui tabel kebenaran; mengubah ekspresi ke bentuk kanonik; meminimalkan fungsi dengan peta Karnaugh; memverifikasi rangkaian kombinasi.
+**Tujuan buku:** Menggunakan identitas Boolean untuk membuktikan ekuivalensi dan menyederhanakan rangkaian kombinasi.
 
 **Cakupan:** Aljabar Boolean dua nilai, AND/OR/NOT, hukum dasar dan De Morgan, dualitas, tabel kebenaran, gerbang, SOP/POS, minterm/maxterm, peta Karnaugh, dan rangkaian kombinasi.
 
@@ -13675,7 +13675,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menyederhanakan ekspresi Boolean dengan identitas; membuktikan ekuivalensi melalui tabel kebenaran; mengubah ekspresi ke bentuk kanonik; meminimalkan fungsi dengan peta Karnaugh; memverifikasi rangkaian kombinasi.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai ekuivalensi melalui tabel kebenaran, bentuk SOP/POS, minimisasi Karnaugh, dan validasi semua masukan rangkaian.
 
 <details>
 <summary><strong>Bab 1: Aljabar Boolean dan dua nilai logika</strong></summary>
@@ -14380,7 +14380,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 03 untuk polinomial, Buku 12 untuk gelanggang, dan algoritma elementer. Bagian basis Gröbner bersifat pengantar konseptual.
 
-**Tujuan buku:** Merepresentasikan ekspresi sebagai pohon; menormalisasi ekspresi; menjalankan aritmetika polinomial eksak, pembagian, Euclid, dan faktorisasi; menjelaskan tujuan basis Gröbner; membedakan aritmetika eksak dari floating-point.
+**Tujuan buku:** Menjelaskan metode komputasi simbolik yang menjaga ketepatan aljabar dan dapat diverifikasi.
 
 **Cakupan:** Representasi simbolik, normalisasi, aritmetika eksak, evaluasi/interpolasi, pembagian, gcd, faktorisasi, eliminasi variabel, basis Gröbner pengantar, urutan monomial, subresultan, dan biaya algoritmik.
 
@@ -14388,7 +14388,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Merepresentasikan ekspresi sebagai pohon; menormalisasi ekspresi; menjalankan aritmetika polinomial eksak, pembagian, Euclid, dan faktorisasi; menjelaskan tujuan basis Gröbner; membedakan aritmetika eksak dari floating-point.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai kebenaran algoritma melalui uji eksak, gcd/pembagian, kasus batas, dan reproduksibilitas hasil.
 
 <details>
 <summary><strong>Bab 1: Representasi simbolik dan pohon ekspresi</strong></summary>
@@ -15093,7 +15093,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Aritmetika modular, aljabar linear, polinomial, grup dasar, dan medan hingga yang diperkenalkan bertahap sebelum aplikasi yang memerlukannya.
 
-**Tujuan buku:** Menghitung kelas residu dan invers modular; membangun medan hingga pada contoh; memeriksa kode linear melalui matriks generator/pemeriksa; menghitung sindrom dan jarak Hamming; menjelaskan batas klaim keamanan kriptografi.
+**Tujuan buku:** Menghubungkan struktur modular dan medan hingga dengan kode koreksi kesalahan serta prinsip kriptografi.
 
 **Cakupan:** Kelas residu, grup perkalian modular, medan hingga, polinomial atas medan hingga, kode linear/siklik, matriks generator/pemeriksa, sindrom, jarak Hamming, BCH/Reed–Solomon pengantar, dan konsep kunci publik.
 
@@ -15101,7 +15101,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menghitung kelas residu dan invers modular; membangun medan hingga pada contoh; memeriksa kode linear melalui matriks generator/pemeriksa; menghitung sindrom dan jarak Hamming; menjelaskan batas klaim keamanan kriptografi.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai operasi modular, konstruksi medan hingga, sindrom/kode, serta pemisahan prinsip matematis dari klaim keamanan.
 
 <details>
 <summary><strong>Bab 1: Aritmetika modular dan kelas residu</strong></summary>
@@ -15806,7 +15806,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 03 untuk polinomial, Buku 12 untuk gelanggang/ideal, dan Buku 16 untuk ideal prima, radikal, serta lokalisasi. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan.
 
-**Tujuan buku:** Membangun himpunan nol dan cincin koordinat; membedakan ideal dari varietas afin; menerapkan versi Nullstellensatz dengan medan dasar dan asumsi eksplisit; menggunakan eliminasi/resultan pada contoh; mengidentifikasi batas analisis singularitas dasar.
+**Tujuan buku:** Menghubungkan ideal polinomial dengan himpunan geometri afin di bawah asumsi medan yang dinyatakan.
 
 **Cakupan:** Himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz, komponen irreduksibel, kurva, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, dan resultan.
 
@@ -15814,7 +15814,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Membangun himpunan nol dan cincin koordinat; membedakan ideal dari varietas afin; menerapkan versi Nullstellensatz dengan medan dasar dan asumsi eksplisit; menggunakan eliminasi/resultan pada contoh; mengidentifikasi batas analisis singularitas dasar.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai penentuan medan dasar, himpunan nol/cincin koordinat, penerapan Nullstellensatz, dan pemeriksaan hasil eliminasi.
 
 <details>
 <summary><strong>Bab 1: Persamaan polinomial dan lokus geometri</strong></summary>
@@ -16519,7 +16519,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Prasyarat:** Buku 03 untuk polinomial, Buku 12 untuk gelanggang/ideal, Buku 13 untuk domain integral/faktorisasi, dan Buku 14 untuk ekstensi lapangan serta derajat.
 
-**Tujuan buku:** Menentukan elemen aljabar dan polinomial minimal; membangun contoh medan bilangan dan gelanggang bilangan bulat; menghitung jejak/norma/diskriminan; membedakan faktorisasi elemen dari faktorisasi ideal; menjelaskan peran domain Dedekind dan grup kelas.
+**Tujuan buku:** Menjelaskan bagaimana struktur ideal dan ekstensi medan bilangan mengatasi kegagalan faktorisasi elemen yang unik.
 
 **Cakupan:** Medan bilangan, bilangan bulat aljabar, basis integral, jejak, norma, unit, ideal pecahan, faktorisasi ideal, ideal prima, diskriminan, pemecahan prima rasional, domain Dedekind, dan grup kelas.
 
@@ -16527,7 +16527,7 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 
 **Hasil belajar:** Menentukan elemen aljabar dan polinomial minimal; membangun contoh medan bilangan dan gelanggang bilangan bulat; menghitung jejak/norma/diskriminan; membedakan faktorisasi elemen dari faktorisasi ideal; menjelaskan peran domain Dedekind dan grup kelas.
 
-**Pola evaluasi:** Gunakan campuran pertanyaan definisi, pembuktian atau justifikasi, latihan hitung/konstruksi, kontra contoh, serta tugas transfer ke situasi yang sedikit berbeda. Jawaban harus memperlihatkan alasan dan pemeriksaan syarat, bukan hanya hasil akhir.
+**Pola evaluasi:** Nilai perhitungan norma/jejak/diskriminan, pembedaan faktorisasi elemen-ideal, dan pernyataan syarat domain Dedekind.
 
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan rasional</strong></summary>
