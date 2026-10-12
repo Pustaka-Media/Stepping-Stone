@@ -1,5 +1,7 @@
 # CAD dan Desain Berbantuan Komputer
 
+> Batas terhadap CAE, Perancangan Mesin, Pemesinan, dan Proses Manufaktur mengikuti [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
+
 ## Tujuan Katalog
 
 Katalog ini memetakan 24 ebook tentang computer-aided design (CAD) dan desain berbantuan komputer dalam konteks Teknik Mesin. Cakupannya meliputi konsep dan alur kerja CAD, konstruksi geometri 2D/3D, pemodelan parametrik, perakitan, dokumentasi, komunikasi visual, rekonstruksi geometri, serta pengelolaan dan pertukaran data desain. Beberapa judul membahas penerapan CAD pada kelas komponen tertentu atau antarmuka CAD dengan sistem digital lain, tetapi tetap dari sudut pandang model, fitur, validasi geometri, dan dokumentasi desain.
