@@ -1,2 +1,0 @@
-# Akuntansi Dasar
-
