@@ -105,7 +105,7 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 
 **Batas cakupan:** Mencakup ruang, septum, katup, kerangka fibrosa, pembuluh besar, vaskularisasi koroner, dan susunan anatomis sistem konduksi. Siklus kardiak, curah jantung, dan mekanisme pompa dibahas dalam buku “Jantung dan Siklus Kardiak: Struktur, Pompa, dan Aliran Darah” pada katalog Anatomi dan Fisiologi.
 
-**Hubungan dan pembatasan antarbuku:** Berbeda dari buku Jantung dan Siklus Kardiak yang menekankan fisiologi.
+**Hubungan dan pembatasan antarbuku:** Uraian terperinci ruang, septum, katup, pembuluh besar, vaskularisasi koroner, dan sistem konduksi menjadi tanggung jawab katalog Anatomi ini. Buku “Jantung dan Siklus Kardiak: Struktur, Pompa, dan Aliran Darah” dalam katalog Anatomi dan Fisiologi boleh menyebut struktur jantung yang diperlukan sebagai konteks untuk menjelaskan siklus kardiak dan mekanisme pompa, tetapi tidak perlu mengulang deskripsi morfologi dan hubungan spasial secara mendalam. Batas lintas katalog ini belum dianggap tuntas sebelum katalog Anatomi dan Fisiologi ditinjau dan diselaraskan.
 
 </details>
 
@@ -120,7 +120,7 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 
 **Batas cakupan:** Mencakup percabangan trakeobronkial, lobus dan segmen paru, pleura, serta hubungan anatomi unit paru. Ventilasi, pertukaran gas, dan regulasi napas dialihkan ke buku “Sistem Pernapasan: Ventilasi, Pertukaran Gas, dan Regulasi Pernapasan” pada katalog Anatomi dan Fisiologi.
 
-**Hubungan dan pembatasan antarbuku:** Buku Sistem Pernapasan membahas fungsi.
+**Hubungan dan pembatasan antarbuku:** Uraian terperinci anatomi saluran napas, percabangan bronkial, lobus, segmen, dan pleura menjadi tanggung jawab katalog Anatomi ini. Buku “Sistem Pernapasan: Ventilasi, Pertukaran Gas, dan Regulasi Pernapasan” dalam katalog Anatomi dan Fisiologi boleh menyebut struktur saluran napas dan paru sebagai konteks yang diperlukan untuk menjelaskan mekanisme fungsi, tetapi tidak perlu mengulang deskripsi morfologi dan percabangan secara mendalam. Batas lintas katalog ini belum dianggap tuntas sebelum katalog Anatomi dan Fisiologi ditinjau dan diselaraskan.
 
 </details>
 
@@ -140,7 +140,7 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 </details>
 
 <details>
-<summary>10. Anatomi Saluran Cerna dan Organ Aksesori: Rongga Mulut hingga Anus, Hati, Pankreas, dan Kandung Empedu</summary>
+<summary>10. Anatomi Saluran Cerna dan Organ Aksesori: Struktur dari Rongga Mulut hingga Anus</summary>
 
 **Fokus:** Struktur saluran cerna dan organ aksesori serta hubungan anatominya.
 
@@ -150,7 +150,7 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 
 **Batas cakupan:** Mencakup rongga mulut, faring, esofagus, lambung, usus halus, kolon, rektum, anus, serta hati, pankreas, kandung empedu, dan kelenjar ludah sebagai organ aksesori. Fokus pada bentuk, lapisan, hubungan, pembuluh dan struktur penunjang; motilitas, sekresi, pencernaan, dan absorpsi dialihkan ke “Sistem Pencernaan: Motilitas, Pencernaan, dan Penyerapan Zat Gizi” dalam katalog Anatomi dan Fisiologi.
 
-**Hubungan dan pembatasan antarbuku:** Buku Sistem Pencernaan membahas proses fisiologis.
+**Hubungan dan pembatasan antarbuku:** Uraian terperinci bentuk, lapisan, hubungan topografis, pembuluh, dan struktur penunjang saluran cerna serta organ aksesori menjadi tanggung jawab katalog Anatomi ini. Buku “Sistem Pencernaan: Motilitas, Pencernaan, dan Penyerapan Zat Gizi” dalam katalog Anatomi dan Fisiologi boleh menyebut struktur saluran cerna dan organ aksesori sebagai konteks yang diperlukan untuk menjelaskan motilitas, sekresi, pencernaan, dan absorpsi, tetapi tidak perlu mengulang uraian anatomi regional dan morfologi organ secara mendalam. Batas lintas katalog ini belum dianggap tuntas sebelum katalog Anatomi dan Fisiologi ditinjau dan diselaraskan.
 
 </details>
 
@@ -165,7 +165,7 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 
 **Batas cakupan:** Mencakup topografi ginjal, organisasi korteks-medula, nefron sebagai unit struktural, pelvis renalis, ureter, kandung kemih, dan uretra. Filtrasi, reabsorpsi, sekresi, serta regulasi pembentukan urine dialihkan ke “Ginjal dan Pembentukan Urine: Filtrasi, Reabsorpsi, dan Sekresi” dalam katalog Anatomi dan Fisiologi.
 
-**Hubungan dan pembatasan antarbuku:** Buku Ginjal dan Pembentukan Urine menekankan fungsi.
+**Hubungan dan pembatasan antarbuku:** Uraian terperinci topografi ginjal, organisasi korteks-medula, struktur nefron, pelvis renalis, dan jalur saluran kemih menjadi tanggung jawab katalog Anatomi ini. Buku “Ginjal dan Pembentukan Urine: Filtrasi, Reabsorpsi, dan Sekresi” dalam katalog Anatomi dan Fisiologi boleh menyebut nefron dan bagian saluran kemih sebagai konteks yang diperlukan untuk menjelaskan pembentukan urine, tetapi tidak perlu mengulang deskripsi struktur dan hubungan spasial secara mendalam. Batas lintas katalog ini belum dianggap tuntas sebelum katalog Anatomi dan Fisiologi ditinjau dan diselaraskan.
 
 </details>
 
@@ -195,7 +195,7 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 
 **Batas cakupan:** Mencakup struktur organ reproduksi perempuan dan laki-laki, saluran, gonad, organ aksesori, serta penunjang anatomis. Dasar panggul dan kompartemen perineum dibahas secara silang seperlunya dan dirinci pada buku 12; regulasi hormonal dan fungsi reproduktif dialihkan ke “Sistem Reproduksi Manusia: Anatomi, Regulasi Hormonal, dan Fungsi Reproduktif” dalam katalog Anatomi dan Fisiologi.
 
-**Hubungan dan pembatasan antarbuku:** Buku Sistem Reproduksi Manusia membahas fungsi dan regulasi.
+**Hubungan dan pembatasan antarbuku:** Uraian terperinci bentuk, letak, hubungan spasial, saluran, gonad, organ aksesori, dan struktur penunjang reproduksi menjadi tanggung jawab katalog Anatomi ini. Buku “Sistem Reproduksi Manusia: Anatomi, Regulasi Hormonal, dan Fungsi Reproduktif” dalam katalog Anatomi dan Fisiologi boleh menyebut struktur reproduksi yang diperlukan sebagai konteks untuk menjelaskan regulasi hormonal dan fungsi reproduktif, tetapi tidak perlu mengulang deskripsi morfologi organ secara mendalam. Batas lintas katalog ini belum dianggap tuntas sebelum katalog Anatomi dan Fisiologi ditinjau dan diselaraskan.
 
 </details>
 
@@ -345,6 +345,6 @@ Katalog ini berfokus pada anatomi manusia: identifikasi, organisasi, dan hubunga
 
 **Batas cakupan:** Mengelompokkan variasi normal secara konsisten menurut wilayah tubuh dan jenis perubahan, misalnya jumlah, bentuk, posisi, pola percabangan, atau jalur struktur. Membedakan variasi normal dari anomali kongenital dan patologi; signifikansi klinis hanya dibahas secara konseptual, tanpa diagnosis. Contoh pada buku regional dirujuk silang, bukan diulang sebagai bab anatomi regional.
 
-**Hubungan dan pembatasan antarbuku:** Melengkapi pola umum pada buku regional.
+**Hubungan dan pembatasan antarbuku:** Gunakan buku regional atau organ yang membahas struktur normal terkait sebagai rujukan utama: buku 03 untuk kepala dan leher; 06–08 untuk toraks, jantung, paru, dan saluran napas; 09–13 untuk abdomen, saluran cerna, ginjal/saluran kemih, panggul, perineum, dan organ reproduksi; 14–15 untuk ekstremitas; serta 17–20 untuk pembuluh darah, sistem limfatik, saraf perifer, mata, dan telinga. Pilih rujukan berdasarkan wilayah atau jenis struktur yang sedang dibahas dan arahkan pembaca ke bagian relevan pada buku tersebut. Buku 23 bertugas mengelompokkan dan membandingkan variasi struktur, bukan mengulang uraian anatomi normal dari buku regional atau organ. Pertahankan pembedaan konseptual antara variasi normal, anomali kongenital, dan patologi; pembahasan signifikansi klinis tidak digunakan untuk menetapkan diagnosis.
 
 </details>
