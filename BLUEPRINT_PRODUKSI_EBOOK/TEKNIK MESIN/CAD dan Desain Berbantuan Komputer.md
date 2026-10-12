@@ -1,6 +1,6 @@
 # CAD dan Desain Berbantuan Komputer
 
-## Daftar Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 <details>
 <summary><strong>Buku 1: Dasar-Dasar CAD untuk Teknik Mesin</strong></summary>
