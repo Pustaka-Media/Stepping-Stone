@@ -1,10 +1,6 @@
 # Teknik Pengecoran Logam
 
-## Tujuan Katalog
-
-Desain proses pengecoran, pola dan cetakan, sistem saluran, pembekuan, cacat cor, inspeksi, dan perbaikan proses.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Dasar pengecoran logam dalam Teknik Mesin
 2. Desain pola dalam Teknik Mesin
@@ -18,7 +14,3 @@ Desain proses pengecoran, pola dan cetakan, sistem saluran, pembekuan, cacat cor
 10. Inspeksi hasil cor dalam Teknik Mesin
 11. Paduan pengecoran dalam Teknik Mesin
 12. Keselamatan pengecoran dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
