@@ -51,7 +51,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 13 — Apakah Hasil Hitung Ini Masuk Akal? Strategi Estimasi dan Pembulatan</summary>
+<summary>BUKU 13 — Estimasi dan Pembulatan: Menilai Kewajaran Hasil Perhitungan</summary>
 </details>
 
 <details>
@@ -67,7 +67,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 17 — Mengapa Sisa Pembagian Membentuk Pola? Pengantar Aritmatika Modular</summary>
+<summary>BUKU 17 — Aritmatika Modular: Kongruensi, Sisa Pembagian, dan Operasi Dasar</summary>
 </details>
 
 <details>
@@ -83,7 +83,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 21 — Bunga Sederhana: Rumus, Perhitungan, dan Penerapan Keuangan</summary>
+<summary>BUKU 21 — Perhitungan Bunga Sederhana: Pokok, Tarif, dan Lama Waktu</summary>
 </details>
 
 <details>
@@ -111,11 +111,11 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 28 — Menemukan Cara Hitung yang Lebih Efisien melalui Sifat Aritmetika</summary>
+<summary>BUKU 28 — Sifat Operasi Aritmetika dan Strategi Perhitungan Efisien</summary>
 </details>
 
 <details>
-<summary>BUKU 29 — Memilih Metode Hitung yang Efisien: Prinsip Algoritma Aritmetika</summary>
+<summary>BUKU 29 — Algoritma Aritmetika: Prosedur Perhitungan dan Analisis Efisiensi</summary>
 </details>
 
 <details>
@@ -131,7 +131,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis 
 </details>
 
 <details>
-<summary>BUKU 33 — Mengapa Pola Bilangan Berulang? Memahami Aritmatika Modular</summary>
+<summary>BUKU 33 — Pola Periodik Bilangan: Kongruensi dan Siklus Aritmetika</summary>
 </details>
 
 <details>
