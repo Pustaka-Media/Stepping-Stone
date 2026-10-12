@@ -41,7 +41,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Landasan konseptual sebelum mekanisme regulasi dan integrasi antarsistem.
 
-**Prasyarat:** Prinsip dan contoh variabel; rincian sensor, pusat kontrol, efektor, dan umpan balik menjadi fokus 04.
+**Prasyarat:** Pemahaman dasar tentang organisasi tubuh dan variabel fisiologis.
 
 **Batas cakupan:** Prinsip dan contoh variabel; rincian sensor, pusat kontrol, efektor, dan umpan balik menjadi fokus 04.
 
@@ -56,7 +56,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Menjembatani prinsip homeostasis dengan regulasi khusus tiap sistem.
 
-**Prasyarat:** Mekanisme regulasi umum; rincian sistem saraf dan endokrin dibahas pada 18 dan 20.
+**Prasyarat:** Pemahaman tentang homeostasis dan variabel fisiologis.
 
 **Batas cakupan:** Mekanisme regulasi umum; rincian sistem saraf dan endokrin dibahas pada 18 dan 20.
 
@@ -71,7 +71,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pengantar sistem integumen.
 
-**Prasyarat:** Anatomi kulit, rambut, kuku, kelenjar, barier, dan fungsi sensorik; termoregulasi hanya peran kulit.
+**Prasyarat:** Pemahaman tentang jaringan tubuh dan organisasi organ.
 
 **Batas cakupan:** Anatomi kulit, rambut, kuku, kelenjar, barier, dan fungsi sensorik; termoregulasi hanya peran kulit.
 
@@ -86,7 +86,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Dasar struktur muskuloskeletal.
 
-**Prasyarat:** Struktur dan fungsi rangka serta hematopoiesis sebagai fungsi terkait; bukan hematologi mendalam.
+**Prasyarat:** Pemahaman tentang jaringan tubuh dan organisasi sistem organ.
 
 **Batas cakupan:** Struktur dan fungsi rangka serta hematopoiesis sebagai fungsi terkait; bukan hematologi mendalam.
 
@@ -101,7 +101,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Lanjutan anatomi rangka menuju mekanika gerak.
 
-**Prasyarat:** Struktur dan fungsi sendi serta prinsip gerak; bukan diagnosis atau tata laksana gangguan sendi.
+**Prasyarat:** Pemahaman dasar tentang tulang dan istilah orientasi anatomi.
 
 **Batas cakupan:** Struktur dan fungsi sendi serta prinsip gerak; bukan diagnosis atau tata laksana gangguan sendi.
 
@@ -116,7 +116,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Melengkapi dasar muskuloskeletal.
 
-**Prasyarat:** Struktur otot, eksitasi-kontraksi, gaya, dan energi sejauh mendukung kontraksi; bukan program latihan.
+**Prasyarat:** Pemahaman dasar tentang jaringan otot dan sistem rangka.
 
 **Batas cakupan:** Struktur otot, eksitasi-kontraksi, gaya, dan energi sejauh mendukung kontraksi; bukan program latihan.
 
@@ -131,7 +131,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pengantar sistem transportasi internal dan limfatik.
 
-**Prasyarat:** Komponen darah, transportasi, hemostasis dasar, aliran limfa, dan drainase cairan; imunitas mendalam tidak diulang.
+**Prasyarat:** Pemahaman dasar tentang jaringan tubuh dan fungsi sistem organ.
 
 **Batas cakupan:** Komponen darah, transportasi, hemostasis dasar, aliran limfa, dan drainase cairan; imunitas mendalam tidak diulang.
 
@@ -146,7 +146,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Bagian jantung dari fisiologi kardiovaskular.
 
-**Prasyarat:** Ruang jantung, katup, konduksi terkait siklus, curah jantung, dan sirkulasi sebagai konteks; bukan hemodinamika pembuluh mendalam.
+**Prasyarat:** Pemahaman dasar tentang anatomi toraks dan sirkulasi darah.
 
 **Batas cakupan:** Ruang jantung, katup, konduksi terkait siklus, curah jantung, dan sirkulasi sebagai konteks; bukan hemodinamika pembuluh mendalam.
 
@@ -161,7 +161,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Melengkapi fisiologi jantung dengan dinamika pembuluh.
 
-**Prasyarat:** Hemodinamika sistemik dan pertukaran kapiler; mekanika pompa jantung hanya sebagai prasyarat.
+**Prasyarat:** Pemahaman dasar tentang jantung dan sirkulasi.
 
 **Batas cakupan:** Hemodinamika sistemik dan pertukaran kapiler; mekanika pompa jantung hanya sebagai prasyarat.
 
@@ -176,7 +176,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Fisiologi sistem respirasi.
 
-**Prasyarat:** Mekanika ventilasi, pertukaran gas, dan regulasi; transportasi gas dalam darah hanya sebagai penghubung.
+**Prasyarat:** Pemahaman dasar tentang anatomi saluran napas dan sirkulasi pulmonal.
 
 **Batas cakupan:** Mekanika ventilasi, pertukaran gas, dan regulasi; transportasi gas dalam darah hanya sebagai penghubung.
 
@@ -191,7 +191,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Topik integratif setelah dasar respirasi, ginjal, dan cairan tubuh.
 
-**Prasyarat:** Prinsip asam-basa fisiologis dan kompensasi; bukan diagnosis atau tata laksana klinis gangguan.
+**Prasyarat:** Pemahaman dasar tentang fungsi paru, ginjal, dan cairan tubuh.
 
 **Batas cakupan:** Prinsip asam-basa fisiologis dan kompensasi; bukan diagnosis atau tata laksana klinis gangguan.
 
@@ -206,7 +206,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pengantar fungsi sistem pencernaan.
 
-**Prasyarat:** Proses pencernaan dan penyerapan; metabolisme pascaabsorpsi dibatasi pada pengantar.
+**Prasyarat:** Pemahaman dasar tentang organisasi sistem organ.
 
 **Batas cakupan:** Proses pencernaan dan penyerapan; metabolisme pascaabsorpsi dibatasi pada pengantar.
 
@@ -221,7 +221,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Menghubungkan absorpsi dengan pemanfaatan metabolik.
 
-**Prasyarat:** Fisiologi zat gizi dan metabolisme energi; bukan rencana diet individual atau gizi klinis.
+**Prasyarat:** Pemahaman dasar tentang pencernaan, absorpsi, dan zat gizi.
 
 **Batas cakupan:** Fisiologi zat gizi dan metabolisme energi; bukan rencana diet individual atau gizi klinis.
 
@@ -236,7 +236,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Dasar fisiologi renal.
 
-**Prasyarat:** Filtrasi, reabsorpsi, sekresi, dan pemekatan urine; regulasi cairan sistemik hanya sebagai konteks.
+**Prasyarat:** Pemahaman dasar tentang struktur ginjal dan fungsi ekskresi.
 
 **Batas cakupan:** Filtrasi, reabsorpsi, sekresi, dan pemekatan urine; regulasi cairan sistemik hanya sebagai konteks.
 
@@ -251,7 +251,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Topik integratif berbasis fisiologi renal dan membran.
 
-**Prasyarat:** Cairan dan elektrolit sistemik; mekanisme nefron rinci serta asam-basa mendalam tidak diulang.
+**Prasyarat:** Pemahaman dasar tentang kompartemen cairan dan fungsi ginjal.
 
 **Batas cakupan:** Cairan dan elektrolit sistemik; mekanisme nefron rinci serta asam-basa mendalam tidak diulang.
 
@@ -266,7 +266,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Landasan untuk sensorik, nyeri, tidur, dan regulasi saraf.
 
-**Prasyarat:** Prinsip saraf umum dan kendali; sistem sensorik khusus, tidur, dan nyeri mendapat pembahasan terarah pada buku terkait.
+**Prasyarat:** Pemahaman dasar tentang sel, jaringan, dan organisasi tubuh.
 
 **Batas cakupan:** Prinsip saraf umum dan kendali; sistem sensorik khusus, tidur, dan nyeri mendapat pembahasan terarah pada buku terkait.
 
@@ -281,7 +281,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pendalaman fungsi sensorik setelah prinsip sistem saraf.
 
-**Prasyarat:** Reseptor, transduksi, jalur sensorik, dan persepsi; anatomi seluruh sistem saraf tidak diulang.
+**Prasyarat:** Pemahaman dasar tentang sistem saraf dan komunikasi sel.
 
 **Batas cakupan:** Reseptor, transduksi, jalur sensorik, dan persepsi; anatomi seluruh sistem saraf tidak diulang.
 
@@ -296,7 +296,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Landasan regulasi hormonal sebelum penerapan khusus.
 
-**Prasyarat:** Prinsip endokrin umum; regulasi reproduksi dan respons stres dibahas sesuai konteks pada 21 dan 26.
+**Prasyarat:** Pemahaman dasar tentang regulasi fisiologis dan komunikasi antarsel.
 
 **Batas cakupan:** Prinsip endokrin umum; regulasi reproduksi dan respons stres dibahas sesuai konteks pada 21 dan 26.
 
@@ -311,7 +311,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Penerapan anatomi dan regulasi pada fungsi reproduksi.
 
-**Prasyarat:** Anatomi dan fisiologi reproduksi manusia; tidak mengambil alih biologi reproduksi komparatif atau perkembangan umum.
+**Prasyarat:** Pemahaman dasar tentang anatomi reproduksi dan regulasi hormonal.
 
 **Batas cakupan:** Anatomi dan fisiologi reproduksi manusia; tidak mengambil alih biologi reproduksi komparatif atau perkembangan umum.
 
@@ -326,7 +326,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pendalaman khusus fungsi pertahanan tubuh.
 
-**Prasyarat:** Mekanisme imun, sel, mediator, dan memori; transportasi darah serta drainase limfa hanya sebagai konteks.
+**Prasyarat:** Pemahaman dasar tentang sel darah, limfatik, dan fungsi pertahanan.
 
 **Batas cakupan:** Mekanisme imun, sel, mediator, dan memori; transportasi darah serta drainase limfa hanya sebagai konteks.
 
@@ -341,7 +341,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Integrasi fisiologi sistem selama aktivitas fisik.
 
-**Prasyarat:** Respons dan adaptasi fisiologis; bukan resep latihan individual atau panduan klinis olahraga.
+**Prasyarat:** Pemahaman dasar tentang sistem muskuloskeletal, kardiovaskular, dan respirasi.
 
 **Batas cakupan:** Respons dan adaptasi fisiologis; bukan resep latihan individual atau panduan klinis olahraga.
 
@@ -356,7 +356,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pendalaman regulasi suhu setelah dasar integumen dan homeostasis.
 
-**Prasyarat:** Kontrol suhu sistemik dan pertukaran panas; adaptasi lingkungan lintas sistem bukan fokus utama.
+**Prasyarat:** Pemahaman dasar tentang homeostasis dan fungsi sistem integumen.
 
 **Batas cakupan:** Kontrol suhu sistemik dan pertukaran panas; adaptasi lingkungan lintas sistem bukan fokus utama.
 
@@ -371,7 +371,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Pendalaman fisiologi saraf dan regulasi waktu biologis.
 
-**Prasyarat:** Mekanisme tidur dan ritme biologis; bukan panduan diagnosis atau terapi gangguan tidur.
+**Prasyarat:** Pemahaman dasar tentang sistem saraf dan regulasi fisiologis.
 
 **Batas cakupan:** Mekanisme tidur dan ritme biologis; bukan panduan diagnosis atau terapi gangguan tidur.
 
@@ -386,7 +386,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Topik integratif sistem saraf dan endokrin.
 
-**Prasyarat:** Mekanisme fisiologis nyeri dan stres; bukan protokol manajemen nyeri atau kesehatan mental klinis.
+**Prasyarat:** Pemahaman dasar tentang sistem saraf dan endokrin.
 
 **Batas cakupan:** Mekanisme fisiologis nyeri dan stres; bukan protokol manajemen nyeri atau kesehatan mental klinis.
 
@@ -401,7 +401,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Sintesis perubahan fisiologis sepanjang penuaan.
 
-**Prasyarat:** Perubahan fisiologis organ manusia; mekanisme molekuler umum penuaan dibatasi dan perlu dibedakan dari katalog Biologi Penuaan.
+**Prasyarat:** Pemahaman dasar tentang fungsi sistem organ manusia.
 
 **Batas cakupan:** Perubahan fisiologis organ manusia; mekanisme molekuler umum penuaan dibatasi dan perlu dibedakan dari katalog Biologi Penuaan.
 
@@ -416,7 +416,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Integrasi fisiologi pada tantangan lingkungan.
 
-**Prasyarat:** Adaptasi lintas sistem dan aklimatisasi; mekanisme dasar pengaturan suhu tetap menjadi fokus 24.
+**Prasyarat:** Pemahaman dasar tentang fisiologi respirasi, sirkulasi, dan termoregulasi.
 
 **Batas cakupan:** Adaptasi lintas sistem dan aklimatisasi; mekanisme dasar pengaturan suhu tetap menjadi fokus 24.
 
@@ -431,7 +431,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Studi integratif respons akut setelah prinsip regulasi dan sistem organ.
 
-**Prasyarat:** Mekanisme fisiologis dan kompensasi konseptual; tidak mencakup diagnosis, pertolongan pertama, atau tata laksana klinis darurat.
+**Prasyarat:** Pemahaman dasar tentang homeostasis dan respons fisiologis terhadap stresor.
 
 **Batas cakupan:** Mekanisme fisiologis dan kompensasi konseptual; tidak mencakup diagnosis, pertolongan pertama, atau tata laksana klinis darurat.
 
@@ -446,7 +446,7 @@ Katalog ini memetakan anatomi—struktur tubuh—dan fisiologi—cara kerja sert
 
 **Posisi dalam seri:** Buku sintesis setelah pembaca mengenal sistem dan mekanismenya.
 
-**Prasyarat:** Fokus pada hubungan antarsistem dan analisis kasus fisiologis; tidak merangkum ulang seluruh buku organ atau mengulang prinsip dasar 03-04.
+**Prasyarat:** Pemahaman dasar tentang homeostasis, regulasi, dan fungsi sistem organ.
 
 **Batas cakupan:** Fokus pada hubungan antarsistem dan analisis kasus fisiologis; tidak merangkum ulang seluruh buku organ atau mengulang prinsip dasar 03-04.
 
