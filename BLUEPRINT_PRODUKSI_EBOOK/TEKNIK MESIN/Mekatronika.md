@@ -2,15 +2,88 @@
 
 ## DAFTAR JUDUL EBOOK
 
-1. Arsitektur mekatronika dalam Teknik Mesin
-2. Sensor dan aktuator dalam Teknik Mesin
-3. Integrasi motor dalam Teknik Mesin
-4. Sistem embedded dalam Teknik Mesin
-5. Akuisisi data dalam Teknik Mesin
-6. Antarmuka operator dalam Teknik Mesin
-7. Prototipe mekatronik dalam Teknik Mesin
-8. Aktuasi pneumatik dalam Teknik Mesin
-9. Aktuasi hidrolik dalam Teknik Mesin
-10. Komunikasi perangkat dalam Teknik Mesin
-11. Diagnosis sistem terpadu dalam Teknik Mesin
-12. Pengujian produk dalam Teknik Mesin
+<!-- Setiap judul memiliki toggle mandiri. Fokus editorial memperjelas cakupan buku; rincian bab dan subbab ditetapkan pada blueprint isi. -->
+
+<details>
+<summary>Arsitektur mekatronika: Integrasi Mekanik, Elektronik, dan Perangkat Lunak</summary>
+
+**Fokus editorial:** Integrasi Mekanik, Elektronik, dan Perangkat Lunak.
+
+</details>
+
+<details>
+<summary>Sensor dan aktuator: Pemilihan Sensor dan Pengendalian Aktuator</summary>
+
+**Fokus editorial:** Pemilihan Sensor dan Pengendalian Aktuator.
+
+</details>
+
+<details>
+<summary>Integrasi motor: Penggerak, Transmisi, dan Sinkronisasi Sistem</summary>
+
+**Fokus editorial:** Penggerak, Transmisi, dan Sinkronisasi Sistem.
+
+</details>
+
+<details>
+<summary>Sistem embedded: Perangkat Tertanam untuk Kendali Mesin</summary>
+
+**Fokus editorial:** Perangkat Tertanam untuk Kendali Mesin.
+
+</details>
+
+<details>
+<summary>Akuisisi data: Akuisisi Sinyal, Sampling, dan Validasi Data</summary>
+
+**Fokus editorial:** Akuisisi Sinyal, Sampling, dan Validasi Data.
+
+</details>
+
+<details>
+<summary>Antarmuka operator: Desain Interaksi dan Informasi Operasional</summary>
+
+**Fokus editorial:** Desain Interaksi dan Informasi Operasional.
+
+</details>
+
+<details>
+<summary>Prototipe mekatronik: Integrasi Prototipe dan Pengujian Fungsional</summary>
+
+**Fokus editorial:** Integrasi Prototipe dan Pengujian Fungsional.
+
+</details>
+
+<details>
+<summary>Aktuasi pneumatik: Komponen, Rangkaian, dan Kendali Pneumatik</summary>
+
+**Fokus editorial:** Komponen, Rangkaian, dan Kendali Pneumatik.
+
+</details>
+
+<details>
+<summary>Aktuasi hidrolik: Sirkuit Hidrolik, Gaya, dan Pengendalian Gerak</summary>
+
+**Fokus editorial:** Sirkuit Hidrolik, Gaya, dan Pengendalian Gerak.
+
+</details>
+
+<details>
+<summary>Komunikasi perangkat: Protokol dan Integrasi Antarperangkat</summary>
+
+**Fokus editorial:** Protokol dan Integrasi Antarperangkat.
+
+</details>
+
+<details>
+<summary>Diagnosis sistem terpadu: Pelacakan Gangguan pada Sistem Terintegrasi</summary>
+
+**Fokus editorial:** Pelacakan Gangguan pada Sistem Terintegrasi.
+
+</details>
+
+<details>
+<summary>Pengujian produk: Verifikasi Fungsi, Kinerja, dan Keandalan</summary>
+
+**Fokus editorial:** Verifikasi Fungsi, Kinerja, dan Keandalan.
+
+</details>
