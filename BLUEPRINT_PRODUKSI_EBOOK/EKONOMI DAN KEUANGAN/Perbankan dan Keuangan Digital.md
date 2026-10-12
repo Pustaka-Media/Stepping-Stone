@@ -1,2 +1,0 @@
-# Perbankan dan Keuangan Digital
-
