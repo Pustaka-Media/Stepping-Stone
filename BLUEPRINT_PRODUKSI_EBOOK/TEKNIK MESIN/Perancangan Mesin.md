@@ -2,15 +2,88 @@
 
 ## DAFTAR JUDUL EBOOK
 
-1. Proses desain mesin dalam Teknik Mesin
-2. Identifikasi kebutuhan dalam Teknik Mesin
-3. Pengembangan konsep dalam Teknik Mesin
-4. Pemilihan arsitektur dalam Teknik Mesin
-5. Desain berbasis kendala dalam Teknik Mesin
-6. Faktor keselamatan dalam Teknik Mesin
-7. Toleransi dan fit dalam Teknik Mesin
-8. Desain untuk perakitan dalam Teknik Mesin
-9. Desain untuk pemeliharaan dalam Teknik Mesin
-10. Prototipe dan verifikasi dalam Teknik Mesin
-11. Dokumentasi desain dalam Teknik Mesin
-12. Studi kasus desain terpadu dalam Teknik Mesin
+<!-- Setiap judul memiliki toggle mandiri. Fokus editorial memperjelas cakupan buku; rincian bab dan subbab ditetapkan pada blueprint isi. -->
+
+<details>
+<summary>Proses desain mesin: Tahapan Perancangan dari Kebutuhan hingga Validasi</summary>
+
+**Fokus editorial:** Tahapan Perancangan dari Kebutuhan hingga Validasi.
+
+</details>
+
+<details>
+<summary>Identifikasi kebutuhan: Spesifikasi Pengguna dan Kriteria Keberhasilan</summary>
+
+**Fokus editorial:** Spesifikasi Pengguna dan Kriteria Keberhasilan.
+
+</details>
+
+<details>
+<summary>Pengembangan konsep: Alternatif Solusi dan Evaluasi Konsep</summary>
+
+**Fokus editorial:** Alternatif Solusi dan Evaluasi Konsep.
+
+</details>
+
+<details>
+<summary>Pemilihan arsitektur: Struktur Sistem dan Trade-off Desain</summary>
+
+**Fokus editorial:** Struktur Sistem dan Trade-off Desain.
+
+</details>
+
+<details>
+<summary>Desain berbasis kendala: Batas Operasi, Kriteria, dan Optimasi Desain</summary>
+
+**Fokus editorial:** Batas Operasi, Kriteria, dan Optimasi Desain.
+
+</details>
+
+<details>
+<summary>Faktor keselamatan: Margin Desain dan Evaluasi Risiko Kegagalan</summary>
+
+**Fokus editorial:** Margin Desain dan Evaluasi Risiko Kegagalan.
+
+</details>
+
+<details>
+<summary>Toleransi dan fit: Dimensi, Kelonggaran, dan Kesesuaian Komponen</summary>
+
+**Fokus editorial:** Dimensi, Kelonggaran, dan Kesesuaian Komponen.
+
+</details>
+
+<details>
+<summary>Desain untuk perakitan: Kemudahan Perakitan dan Pengurangan Kompleksitas</summary>
+
+**Fokus editorial:** Kemudahan Perakitan dan Pengurangan Kompleksitas.
+
+</details>
+
+<details>
+<summary>Desain untuk pemeliharaan: Akses Servis dan Kemudahan Perawatan</summary>
+
+**Fokus editorial:** Akses Servis dan Kemudahan Perawatan.
+
+</details>
+
+<details>
+<summary>Prototipe dan verifikasi: Pembuatan Prototipe dan Pembuktian Persyaratan</summary>
+
+**Fokus editorial:** Pembuatan Prototipe dan Pembuktian Persyaratan.
+
+</details>
+
+<details>
+<summary>Dokumentasi desain: Gambar Teknik, Spesifikasi, dan Pengendalian Revisi</summary>
+
+**Fokus editorial:** Gambar Teknik, Spesifikasi, dan Pengendalian Revisi.
+
+</details>
+
+<details>
+<summary>Studi kasus desain terpadu: Integrasi Persyaratan dan Evaluasi Solusi</summary>
+
+**Fokus editorial:** Integrasi Persyaratan dan Evaluasi Solusi.
+
+</details>
