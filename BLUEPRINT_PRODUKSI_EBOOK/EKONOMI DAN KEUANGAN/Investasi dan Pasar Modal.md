@@ -1,2 +1,0 @@
-# Investasi dan Pasar Modal
-
