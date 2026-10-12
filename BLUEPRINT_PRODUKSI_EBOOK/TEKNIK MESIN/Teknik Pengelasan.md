@@ -1,10 +1,6 @@
 # Teknik Pengelasan
 
-## Tujuan Katalog
-
-Proses sambungan las, persiapan sambungan, parameter, metalurgi las, inspeksi, cacat, prosedur dan keselamatan.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Dasar proses las dalam Teknik Mesin
 2. SMAW dalam Teknik Mesin
@@ -18,7 +14,3 @@ Proses sambungan las, persiapan sambungan, parameter, metalurgi las, inspeksi, c
 10. Inspeksi dan NDT dalam Teknik Mesin
 11. Kualifikasi prosedur las dalam Teknik Mesin
 12. Keselamatan pengelasan dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
