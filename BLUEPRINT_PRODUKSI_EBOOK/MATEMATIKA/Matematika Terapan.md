@@ -47,7 +47,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 12 — Sistem Dinamis: Kestabilan, Titik Kesetimbangan, dan Perilaku Jangka Panjang</summary>
+<summary>BUKU 12 — Pemodelan Sistem Dinamis: Formulasi, Simulasi, dan Interpretasi Model</summary>
 </details>
 
 <details>
@@ -75,7 +75,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 19 — Simulasi Monte Carlo dan Eksperimen Komputasional</summary>
+<summary>BUKU 19 — Eksperimen Komputasional: Desain Simulasi dan Reproduksibilitas</summary>
 </details>
 
 <details>
@@ -107,7 +107,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 27 — Matematika Transportasi: Arus Lalu Lintas, Antrean, dan Perencanaan Rute</summary>
+<summary>BUKU 27 — Matematika Transportasi: Arus Lalu Lintas dan Perencanaan Rute</summary>
 </details>
 
 <details>

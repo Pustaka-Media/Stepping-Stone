@@ -115,7 +115,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 29 — Analisis Multivariat: Struktur Kovarians dan Reduksi Dimensi</summary>
+<summary>BUKU 29 — Metode Multivariat: Kovarians, Korelasi, dan Pengelompokan Variabel</summary>
 </details>
 
 <details>

@@ -95,7 +95,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 24 — Automata Hingga dan Bahasa Formal: Model Komputasi Diskrit</summary>
+<summary>BUKU 24 — Automata Hingga: Determinisme, Minimasi, dan Pengenalan Bahasa</summary>
 </details>
 
 <details>

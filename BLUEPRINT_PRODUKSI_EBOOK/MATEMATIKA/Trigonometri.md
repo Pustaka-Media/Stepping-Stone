@@ -79,7 +79,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 20 — Trigonometri dan Persamaan Diferensial Osilasi Harmonik</summary>
+<summary>BUKU 20 — Fungsi Trigonometri dalam Osilasi Harmonik: Frekuensi dan Fase</summary>
 </details>
 
 <details>

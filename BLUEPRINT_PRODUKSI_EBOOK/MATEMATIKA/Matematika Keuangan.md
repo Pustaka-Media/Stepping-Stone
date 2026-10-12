@@ -7,7 +7,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 02 — Bunga Sederhana: Rumus, Periode, dan Aplikasi Praktis</summary>
+<summary>BUKU 02 — Bunga Sederhana: Perhitungan Periode dan Nilai Bunga</summary>
 </details>
 
 <details>

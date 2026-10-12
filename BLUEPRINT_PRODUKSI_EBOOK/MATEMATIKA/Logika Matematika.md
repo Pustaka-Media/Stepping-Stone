@@ -55,7 +55,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 14 — Sistem Aksiomatik, Derivasi Formal, dan Kalkulus Pembuktian</summary>
+<summary>BUKU 14 — Sistem Aksiomatik: Bahasa Formal, Aksioma, dan Aturan Inferensi</summary>
 </details>
 
 <details>
@@ -67,11 +67,11 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 17 — Teori Pembuktian: Derivasi, Normalisasi, dan Kelengkapan</summary>
+<summary>BUKU 17 — Teori Pembuktian: Struktur Derivasi dan Normalisasi</summary>
 </details>
 
 <details>
-<summary>BUKU 18 — Kelengkapan, Kebenaran, dan Keterbatasan Sistem Formal</summary>
+<summary>BUKU 18 — Kebenaran Semantik dan Teorema Ketaklengkapan Sistem Formal</summary>
 </details>
 
 <details>
@@ -127,7 +127,7 @@ Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan disusun 
 </details>
 
 <details>
-<summary>BUKU 32 — Logika Matematika untuk Bahasa Formal dan Sistem Otomata</summary>
+<summary>BUKU 32 — Logika Temporal dan Verifikasi Formal Sistem Komputasi</summary>
 </details>
 
 <details>

@@ -6,12 +6,12 @@
 </details>
 
 <details>
-<summary>BUKU 02 — Menaklukkan Persamaan: Cara Menyelesaikan Persamaan dan Pertidaksamaan</summary>
+<summary>BUKU 02 — Persamaan dan Pertidaksamaan: Metode Penyelesaian dan Analisis Solusi</summary>
 
 </details>
 
 <details>
-<summary>BUKU 03 — Polinomial Tanpa Rumit: Operasi, Faktorisasi, dan Teorema</summary>
+<summary>BUKU 03 — Polinomial: Operasi, Faktorisasi, dan Teorema Dasar</summary>
 
 </details>
 
@@ -26,7 +26,7 @@
 </details>
 
 <details>
-<summary>BUKU 06 — Matriks yang Bekerja: Operasi, Determinan, dan Penerapannya</summary>
+<summary>BUKU 06 — Matriks dan Determinan: Operasi, Sifat, dan Aplikasi Aljabar Linear</summary>
 
 </details>
 
@@ -96,7 +96,7 @@
 </details>
 
 <details>
-<summary>BUKU 20 — Representasi Grup dan Aljabar: Menghubungkan Struktur dengan Aksi</summary>
+<summary>BUKU 20 — Aksi Grup pada Himpunan: Orbit, Stabilizer, dan Simetri</summary>
 
 </details>
 
@@ -131,7 +131,7 @@
 </details>
 
 <details>
-<summary>BUKU 27 — Aljabar dengan Komputer: Algoritma Simbolik dan Basis Gröbner</summary>
+<summary>BUKU 27 — Algoritma Simbolik dalam Aljabar: Manipulasi Polinomial dan Komputasi Eksak</summary>
 
 </details>
 
@@ -146,7 +146,7 @@
 </details>
 
 <details>
-<summary>BUKU 30 — Geometri Aljabar: Cincin, Varietas, dan Pemetaan</summary>
+<summary>BUKU 30 — Cincin Koordinat dan Varietas Aljabar: Hubungan Aljabar-Komutatif</summary>
 
 </details>
 

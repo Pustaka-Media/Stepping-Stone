@@ -5,14 +5,14 @@ Dokumen ini memuat 36 judul unik untuk katalog awal cabang ilmu Calculus. Setiap
 ## Fondasi dan Kalkulus Diferensial
 
 <details>
-<summary><strong>Buku 01: Fondasi Matematika untuk Kalkulus</strong></summary>
+<summary><strong>Buku 01: Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik</strong></summary>
 
 **Fokus:** prasyarat matematika dan notasi yang dibutuhkan untuk mempelajari kalkulus.
 
 </details>
 
 <details>
-<summary><strong>Buku 02: Fungsi, Grafik, dan Transformasi</strong></summary>
+<summary><strong>Buku 02: Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi</strong></summary>
 
 **Fokus:** representasi fungsi, pembacaan grafik, dan transformasi.
 
@@ -40,7 +40,7 @@ Dokumen ini memuat 36 judul unik untuk katalog awal cabang ilmu Calculus. Setiap
 </details>
 
 <details>
-<summary><strong>Buku 06: Analisis Grafik dan Perilaku Fungsi</strong></summary>
+<summary><strong>Buku 06: Analisis Kualitatif Fungsi: Monotonisitas, Ekstrem, dan Asimtot</strong></summary>
 
 **Fokus:** analisis interval, titik kritis, kecekungan, dan sketsa grafik.
 
@@ -218,7 +218,7 @@ Dokumen ini memuat 36 judul unik untuk katalog awal cabang ilmu Calculus. Setiap
 ## Kalkulus Terapan dan Lanjutan
 
 <details>
-<summary><strong>Buku 30: Persamaan Diferensial Biasa: Fondasi</strong></summary>
+<summary><strong>Buku 30: Pengantar Persamaan Diferensial Biasa: Formulasi dan Model Dasar</strong></summary>
 
 **Fokus:** model persamaan diferensial orde satu dan metode penyelesaian dasar.
 
@@ -232,7 +232,7 @@ Dokumen ini memuat 36 judul unik untuk katalog awal cabang ilmu Calculus. Setiap
 </details>
 
 <details>
-<summary><strong>Buku 32: Sistem Persamaan Diferensial</strong></summary>
+<summary><strong>Buku 32: Pengantar Sistem Persamaan Diferensial: Formulasi dan Model Multivariabel</strong></summary>
 
 **Fokus:** sistem persamaan diferensial dan dinamika solusi.
 
