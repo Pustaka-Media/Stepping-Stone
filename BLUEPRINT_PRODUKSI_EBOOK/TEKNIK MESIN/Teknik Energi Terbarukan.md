@@ -1,10 +1,6 @@
 # Teknik Energi Terbarukan
 
-## Tujuan Katalog
-
-Teknologi sumber energi terbarukan, komponen, evaluasi sumber daya, integrasi, dan pemeliharaan sistem; analisis konversi umum berada di Sistem Konversi Energi.
-
-## Usulan Judul Ebook
+## DAFTAR JUDUL EBOOK
 
 1. Energi surya termal dalam Teknik Mesin
 2. Fotovoltaik dari sisi sistem dalam Teknik Mesin
@@ -18,7 +14,3 @@ Teknologi sumber energi terbarukan, komponen, evaluasi sumber daya, integrasi, d
 10. Evaluasi sumber daya dalam Teknik Mesin
 11. Operasi dan pemeliharaan dalam Teknik Mesin
 12. Keekonomian teknis energi terbarukan dalam Teknik Mesin
-
-## Aturan Pengembangan
-
-Judul di atas adalah usulan awal, bukan hasil audit duplikasi global. Lengkapi setiap judul dengan subjudul, fokus dan batas cakupan, pembeda, pencegahan tumpang tindih, prioritas, dan tingkat keyakinan editorial. Setiap ebook yang dikembangkan wajib memiliki minimal 15 bab dan 5 subbab per bab. Lihat [Standar Cakupan dan Anti-Duplikasi](STANDAR_CAKUPAN_DAN_ANTI_DUPLIKASI.md).
