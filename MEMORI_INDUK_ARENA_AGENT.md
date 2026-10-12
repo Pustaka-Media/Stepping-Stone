@@ -599,7 +599,7 @@ BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 30. Pemeriksaan Struktural
 
 - [ ] File mempunyai minimal 12 buku.
-- [ ] Setiap buku mempunyai minimal 12 bab.
+- [ ] Setiap buku mempunyai minimal 15 bab.
 - [ ] Setiap bab mempunyai minimal 5 subbab.
 - [ ] Setiap subbab mempunyai Brief tersendiri.
 - [ ] Setiap buku menggunakan toggle yang benar.
@@ -677,7 +677,7 @@ Untuk setiap tugas blueprint:
 1. Pahami file aktual sebelum menyusun instruksi.
 2. Tetapkan target file secara eksplisit.
 3. Ikuti aturan khusus proyek dan file referensi yang disetujui.
-4. Terapkan standar minimum 12 buku, 12 bab per buku, dan 5 subbab per bab.
+4. Terapkan standar minimum 12 buku, 15 bab per buku, dan 5 subbab per bab.
 5. Berikan setiap subbab Brief yang spesifik, teknis, dan berguna.
 6. Gunakan judul yang unik, jelas, dan profesional.
 7. Terapkan toggle bersarang secara konsisten.
