@@ -43,16 +43,16 @@ Yang BUKAN tujuan sistem ini: agent tidak memutuskan RILIS, tidak mengubah bahas
 <details>
 <summary>A. Lokasi blueprint dan peta produksi</summary>
 
-Lokasi blueprint adalah folder BLUEPRINT PRODUKSI EBOOK di root repo ini, berisi 13 kategori dan 232 berkas .md. Perintah judul datang di chat dari Operator. Peta produksi adalah folder BLUEPRINT PRODUKSI EBOOK di repo ini; setiap berkas .md di dalamnya adalah blueprint satu subjek. Jangan membuat asumsi tentang judul yang belum diberikan.
+Lokasi blueprint adalah folder BLUEPRINT PRODUKSI EBOOK di root repo ini, berisi 12 kategori dan 224 berkas .md. Perintah judul datang di chat dari Operator. Peta produksi adalah folder BLUEPRINT PRODUKSI EBOOK di repo ini; setiap berkas .md di dalamnya adalah blueprint satu subjek. Jangan membuat asumsi tentang judul yang belum diberikan.
 
 </details>
 
 <details>
 <summary>B. Tiga belas kategori</summary>
 
-Produksi terbagi ke dalam 13 kategori, masing-masing satu folder di dalam BLUEPRINT PRODUKSI EBOOK: BIOLOGI; EKONOMI DAN KEUANGAN; FISIKA; ILMU KOMPUTER; ILMU LINGKUNGAN; KEDOKTERAN DAN ILMU KESEHATAN; KELISTRIKAN; KIMIA; MATEMATIKA; PENDIDIKAN DAN PSIKOLOGI; STATISTIKA DAN ANALISIS DATA; TEKNIK MESIN; TEKNIK SIPIL.
+Produksi terbagi ke dalam 12 kategori, masing-masing satu folder di dalam BLUEPRINT PRODUKSI EBOOK: BIOLOGI; EKONOMI DAN KEUANGAN; FISIKA; ILMU KOMPUTER; ILMU LINGKUNGAN; KEDOKTERAN DAN ILMU KESEHATAN; KELISTRIKAN; KIMIA; MATEMATIKA; PENDIDIKAN DAN PSIKOLOGI; TEKNIK MESIN; TEKNIK SIPIL.
 
-Tabel kode empat huruf untuk ke-13 kategori tertulis satu kali di # 4 subbagian B.
+Tabel kode empat huruf untuk ke-12 kategori tertulis satu kali di # 4 subbagian B.
 
 </details>
 
@@ -102,7 +102,6 @@ Contoh:
 | `CHEM` | KIMIA |
 | `MATH` | MATEMATIKA |
 | `EDUP` | PENDIDIKAN DAN PSIKOLOGI |
-| `STAT` | STATISTIKA DAN ANALISIS DATA |
 | `MECE` | TEKNIK MESIN |
 | `CIVE` | TEKNIK SIPIL |
 
