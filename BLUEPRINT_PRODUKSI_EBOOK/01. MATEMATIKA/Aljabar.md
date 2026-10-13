@@ -29361,7 +29361,7 @@
 
 **Batas cakupan:** Implementasi sistem aljabar komputer lengkap dan pembuktian teori basis Gröbner tingkat lanjut tidak dicakup.
 
-**Hasil belajar:** Merepresentasikan ekspresi sebagai pohon; menormalisasi ekspresi; menjalankan aritmetika polinomial eksak, pembagian, Euclid, dan faktorisasi; menjelaskan tujuan basis Gröbner; membedakan aritmetika eksak dan numerik; serta memverifikasi keluaran simbolik.
+**Hasil belajar:** Merepresentasikan ekspresi sebagai pohon; menormalisasi ekspresi; menjalankan aritmetika polinomial eksak, pembagian, Euclid, dan faktorisasi; menjelaskan tujuan basis Gröbner; membedakan aritmetika eksak dan numerik; serta memverifikasi keluaran simbolik. Hasil belajar tentang uji kesamaan dan galat numerik bergantung pada Bab 13 dan Bab 15 buku ini.
 
 **Pola evaluasi:** Nilai kebenaran algoritma melalui uji eksak, gcd/pembagian, kasus batas, dan reproduksibilitas hasil.
 
@@ -29402,7 +29402,7 @@
 - **Notasi:** Tanda ≡ menyatakan kesamaan semantik. Tanda ≡s menyatakan kesamaan sintaksis dua pohon.
 - **Persamaan atau metode:** Bandingkan dua pohon secara rekursif: akar harus sama, lalu anak kiri dan kanan dibandingkan setelah urutan operand distandarkan.
 - **Asumsi dan batas:** Perbandingan sintaksis hanya membuktikan kesamaan bila kedua pohon sudah berada pada bentuk normal yang sama.
-- **Contoh penerapan:** x(y + z) dan xy + xz tidak sama sintaksisnya, tetapi bernilai sama untuk setiap x, y, z bilangan rasional.
+- **Contoh penerapan:** Untuk x = 2, y = 1, z = 3: x(y + z) = 8 dan xy + xz = 2 + 6 = 8, sama nilainya, tetapi bentuk pohonnya berbeda sehingga tidak sama secara sintaksis.
 - **Kesalahan umum:** Kesalahan umum adalah menyimpulkan kesamaan semantik dari beberapa substitusi saja, padahal itu tidak membuktikan identitas.
 - **Keterkaitan:** Pembuktian identitas dengan substitusi acak dibahas di Bab 15 buku ini sebagai alat pemeriksaan keluaran.
 
@@ -29416,12 +29416,12 @@
 - **Cakupan:** Traversal preorder, inorder, dan postorder, serta evaluasi nilai numerik atau simbolik di setiap simpul.
 - **Kedalaman:** Setiap simpul dihitung setelah anaknya selesai, sehingga urutan postorder sesuai dengan dependensi nilai.
 - **Istilah dan definisi:** Traversal postorder mengunjungi subpohon kiri, subpohon kanan, lalu akar. Nilai subpohon disebut hasil antara.
-- **Notasi:** Eval(v, σ) menyatakan nilai simpul v di bawah substitusi σ, dengan σ memetakan variabel ke bilangan rasional.
+- **Notasi:** Notasi Eval(v, σ) menyatakan nilai simpul v di bawah substitusi σ, dengan σ memetakan variabel ke bilangan rasional.
 - **Persamaan atau metode:** Fungsi rekursif memanggil dirinya pada anak simpul, lalu menerapkan operator pada hasil dua anak tersebut.
 - **Asumsi dan batas:** Pohon diasumsikan berhingga dan setiap variabel memiliki nilai di σ; jika tidak, evaluasi tidak terdefinisi.
 - **Contoh penerapan:** Untuk (x + 1)(x − 2) dengan x = 3, hasil antara adalah 4 dan 1, sehingga hasil akhirnya adalah 4.
 - **Kesalahan umum:** Kesalahan umum adalah lupa menangani daun yang belum disubstitusi, sehingga evaluasi berhenti dengan simbol tak terevaluasi.
-- **Keterkaitan:** Bentuk pohon yang dipakai untuk evaluasi berasal dari subbab pertama bab ini dan tidak memerlukan parser tambahan.
+- **Keterkaitan:** Urutan kunjungan pohon serupa dengan urutan operasi yang dibahas di Buku 01 Bab 5.
 
 </details>
 
@@ -29495,7 +29495,7 @@
 - **Cakupan:** Aturan distributif, aturan pangkat, aturan nol dan satu, serta aturan penggabungan konstanta.
 - **Kedalaman:** Aturan diterapkan dari luar ke dalam, dan setiap penerapan harus mengurangi ukuran pohon atau menaikkan urutan.
 - **Istilah dan definisi:** Sistem penulisan ulang terminasi bila tidak ada rantai penerapan aturan yang berlanjut tanpa batas.
-- **Notasi:** Relasi → menyatakan satu langkah penulisan ulang. Relasi →* menyatakan nol atau lebih langkah.
+- **Notasi:** Notasi → menyatakan satu langkah penulisan ulang. Notasi →* menyatakan nol atau lebih langkah.
 - **Persamaan atau metode:** Pilih redex terluar terlebih dahulu, terapkan aturan, lalu ulangi pemeriksaan dari akar pohon hasil.
 - **Asumsi dan batas:** Terminasi dijamin untuk aturan yang mengurangi jumlah simpul pada pohon setiap kali diterapkan.
 - **Contoh penerapan:** Dari (x + 1)(x + 1) dengan aturan distributif diperoleh x · x + x + x + 1, lalu digabung menjadi x^2 + 2x + 1.
@@ -29512,7 +29512,7 @@
 - **Cakupan:** Monomial sejenis memiliki variabel dan pangkat yang sama. Pengurutan dilakukan dengan satu urutan monomial yang tetap.
 - **Kedalaman:** Suku sejenis dijumlahkan koefisiennya, lalu suku dengan koefisien nol dibuang dari daftar hasil.
 - **Istilah dan definisi:** Urutan monomial yang dipakai bersifat total, sehingga setiap pasangan monomial dapat dibandingkan.
-- **Notasi:** Koefisien c_k menyatakan koefisien x^k. Daftar suku dinyatakan sebagai pasangan (k, c_k).
+- **Notasi:** Notasi c_k menyatakan koefisien x^k. Daftar suku dinyatakan sebagai pasangan (k, c_k).
 - **Persamaan atau metode:** Kumpulkan pasangan (pangkat, koefisien) dalam tabel, jumlahkan koefisien yang pangkatnya sama, lalu urutkan menurun.
 - **Asumsi dan batas:** Pengumpulan hanya berlaku untuk monomial yang tepat sama, bukan monomial dengan variabel berbeda.
 - **Contoh penerapan:** 2x + 3x menjadi 5x, sedangkan x^2 + 4x + 4 tidak mengalami pengumpulan karena semua pangkatnya berbeda.
@@ -29596,7 +29596,7 @@
 - **Asumsi dan batas:** Koefisien dalam bilangan rasional dihitung eksak menggunakan pecahan, sehingga hasil tidak bergantung pada pembulatan.
 - **Contoh penerapan:** (x + 2)(x + 3) = x^2 + 5x + 6 diperoleh dari konvolusi koefisien [2, 1] dan [3, 1].
 - **Kesalahan umum:** Kesalahan umum adalah menghitung c_k hanya dari satu pasangan indeks, sehingga suku hasil kali lain terlewat.
-- **Keterkaitan:** Biaya perkalian dense dibahas kembali pada subbab tentang algoritma perkalian lanjut di bab ini.
+- **Keterkaitan:** Biaya perkalian dense dibahas kembali sebagai dasar analisis biaya pada Bab 14 buku ini.
 
 </details>
 
@@ -29607,11 +29607,11 @@
 - **Tujuan:** Pembaca dapat menghitung biaya perkalian naif dan memahami gagasan dasar pemecahan Karatsuba.
 - **Cakupan:** Perkalian naif dan perkalian Karatsuba pada polinomial, serta perbandingan biaya asimtotiknya.
 - **Kedalaman:** Naif membutuhkan kira-kira n^2 perkalian koefisien. Karatsuba memecah setiap polinomial menjadi dua paruh.
-- **Istilah dan definisi:** Karatsuba memakai tiga perkalian rekursif dari sembilan perkalian naif pada langkah pertama.
+- **Istilah dan definisi:** Metode naif memakai empat produk blok pada pemecahan dua paruh, sedangkan Karatsuba memakai tiga produk rekursif yang mengurangi jumlah perkalian.
 - **Notasi:** Notasi M(n) menyatakan biaya perkalian untuk polinomial berderajat n. O(·) menyatakan batas asimtotik.
 - **Persamaan atau metode:** Pisahkan f = f_1 x^m + f_0 dan g = g_1 x^m + g_0, lalu hitung tiga produk f_1g_1, f_0g_0, dan (f_1+f_0)(g_1+g_0).
 - **Asumsi dan batas:** Analisis berlaku untuk jumlah operasi koefisien dan mengabaikan biaya ukuran bilangan koefisien.
-- **Contoh penerapan:** Untuk n = 4, naif memakai 16 perkalian koefisien, sedangkan pemecahan dua paruh memakai tiga perkalian paruh.
+- **Contoh penerapan:** Untuk n = 4, naif memakai 16 perkalian koefisien, sedangkan Karatsuba dengan paruh berderajat 1 memakai tiga perkalian paruh, yaitu 12 perkalian koefisien.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap Karatsuba selalu lebih cepat pada ukuran kecil, padahal overhead rekursi bisa lebih besar.
 - **Keterkaitan:** Teknik ini kontras dengan skema Horner pada evaluasi dari Bab 4 buku ini yang memakai langkah lebih sedikit.
 
@@ -29901,7 +29901,7 @@
 - **Asumsi dan batas:** Algoritma ini bekerja untuk koefisien rasional, sedangkan pembagian pada bilangan bulat memerlukan pemeriksaan tambahan.
 - **Contoh penerapan:** Untuk f = x^2 − 1 dan g = x^2 + x: sisa terakhir adalah x + 1 dengan s dan t yang memenuhi identitas.
 - **Kesalahan umum:** Kesalahan umum adalah menukar peran s dan t, sehingga identitas menjadi s g + t f yang tidak sama dengan gcd.
-- **Keterkaitan:** Identitas Bezout juga muncul pada kombinasi linear bilangan bulat yang dibahas pada Buku 11 Bab 5 tentang subgrup siklik.
+- **Keterkaitan:** Identitas Bezout juga muncul pada kombinasi linear bilangan bulat yang dibahas pada Buku 13 Bab 4 tentang algoritma pembagian di bilangan bulat.
 
 </details>
 
@@ -29933,7 +29933,7 @@
 - **Notasi:** Notasi gcd_Z(f, g) untuk gcd atas Z. Notasi gcd_Q(f, g) untuk gcd atas bilangan rasional.
 - **Persamaan atau metode:** Hitung konten masing-masing, cari gcd kontennya, lalu hitung gcd bagian primitif.
 - **Asumsi dan batas:** Dua polinomial dengan gcd_Q berbeda dari gcd_Z hanya karena faktor konstanta, bukan karena struktur akar.
-- **Contoh penerapan:** gcd_Q(2x + 2, 4x) = x + 1 sedangkan gcd_Z(2x + 2, 4x) = 2(x + 1) sebagai polinomial bilangan bulat.
+- **Contoh penerapan:** Untuk f = 2x + 2 dan g = 4x + 4, gcd_Q(f, g) = x + 1 sedangkan gcd_Z(f, g) = 2(x + 1) sebagai polinomial bilangan bulat.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap gcd atas Q dan gcd atas Z selalu identik hingga konstanta.
 - **Keterkaitan:** Penggunaan gcd atas Z pada pemfaktoran lanjut dibahas di subbab konten Lemma Gauss pada Bab 7 buku ini.
 
@@ -29980,7 +29980,7 @@
 - **Asumsi dan batas:** Lemma ini berlaku atas Z dan tidak langsung berlaku pada gelanggang lain tanpa syarat faktorisasi tunggal.
 - **Contoh penerapan:** (x + 1)(2x + 3) primitif karena kedua faktor primitif. Hasilnya 2x^2 + 5x + 3 juga primitif.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap hasil kali dua polinomial non-primitif dapat primitif, padahal konten keduanya ikut terbawa.
-- **Keterkaitan:** Gelanggang dengan faktorisasi tunggal dan ideal utama dibahas di Buku 12 Bab 7 sebagai latar konseptual subbab ini.
+- **Keterkaitan:** Gelanggang dengan faktorisasi tunggal dan ideal utama dibahas di Buku 13 Bab 6 dan Bab 7 sebagai latar konseptual subbab ini. Lemma Gauss untuk polinomial atas domain faktorisasi tunggal dibahas lebih lanjut pada Buku 13 Bab 11.
 
 </details>
 
@@ -30300,7 +30300,7 @@
 - **Notasi:** Notasi G = {g_1, ⋯, g_t} untuk basis Gröbner. Notasi ⟨LT(I)⟩ untuk ideal leading term.
 - **Persamaan atau metode:** Tuliskan generator, reduksi S-polinomialnya, dan periksa setiap pasangan sudah menghasilkan sisa nol.
 - **Asumsi dan batas:** Contoh ini memakai urutan lex dengan x > y, sehingga hasilnya berlaku untuk urutan tersebut saja.
-- **Contoh penerapan:** I = (x + y, x − y) dengan lex x > y memiliki basis Gröbner {x, y}, karena jumlah dan selisih menghasilkan x dan y.
+- **Contoh penerapan:** I = (x + y, x − y) dengan lex x > y memiliki basis Gröbner {x, y}: (x + y) + (x − y) = 2x dan (x + y) − (x − y) = 2y, sehingga x dan y berada di I.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap sembarang himpunan generator sudah merupakan basis Gröbner.
 - **Keterkaitan:** Metode pemeriksaan keanggotaan memakai sisa pembagian, sejalan dengan pembagian polinomial di Bab 5 buku ini.
 
@@ -30341,11 +30341,11 @@
 - **Tujuan:** Pembaca dapat membandingkan dua monomial dalam urutan lex dengan membandingkan pangkat variabel pertama yang berbeda.
 - **Cakupan:** Monomial dalam banyak variabel dan urutan total pada monomial yang kompatibel dengan perkalian.
 - **Kedalaman:** Urutan lex mengutamakan pangkat variabel pertama. Jika pangkat sama, variabel berikutnya dibandingkan.
-- **Istilah dan definisi:** Notasi x^a = x_1^{a_1} ⋯ x_n^{a_n} untuk monomial dan α untuk vektor pangkatnya. Simbol ≻ dibaca lebih besar menurut urutan monomial yang dipilih.
-- **Notasi:** Dengan x ≻ y, berlaku x^2 y ≻ x y^2 karena pangkat x pada suku pertama lebih besar.
+- **Istilah dan definisi:** Urutan lex membandingkan monomial dengan pangkat variabel pertama dari kiri, sesuai urutan variabel yang dipilih.
+- **Notasi:** Notasi x^a = x_1^{a_1} ⋯ x_n^{a_n} untuk monomial dan α untuk vektor pangkatnya. Simbol ≻ dibaca lebih besar menurut urutan monomial yang dipilih.
 - **Persamaan atau metode:** Bandingkan pangkat variabel terurut dari kiri, lalu tentukan monomial pertama yang berbeda sebagai pemenang perbandingan.
 - **Asumsi dan batas:** Urutan lex dianggap total pada monomial dalam n variabel dengan nama variabel tetap dan urutannya sudah dipilih.
-- **Contoh penerapan:** Untuk x ≻ y, monomial x^2 lebih besar daripada y^3 walaupun derajat total y^3 lebih besar.
+- **Contoh penerapan:** Dengan x ≻ y, berlaku x^2 y ≻ x y^2 karena pangkat x pada suku pertama lebih besar. Untuk x ≻ y, monomial x^2 lebih besar daripada y^3 walaupun derajat total y^3 lebih besar.
 - **Kesalahan umum:** Kesalahan umum adalah membandingkan jumlah total pangkat saja tanpa melihat urutan variabel dalam lex.
 - **Keterkaitan:** Dasar urutan monomial terkait dengan perkalian polinomial yang dibahas di Bab 3 buku ini.
 
@@ -30358,11 +30358,11 @@
 - **Tujuan:** Pembaca dapat membandingkan monomial berderajat total berbeda dan berderajat sama dengan grlex dan grevlex.
 - **Cakupan:** Urutan berdasarkan derajat total, dengan tiebreaker berupa lex atau aturan terbalik pada grevlex.
 - **Kedalaman:** Grlex mendahulukan derajat total, lalu lex. Grevlex mendahulukan derajat total, lalu membandingkan variabel terakhir secara terbalik.
-- **Istilah dan definisi:** Notasi grlex dan grevlex untuk urutan total pada monomial. Derajat total dinotasikan |α| = α_1 + ⋯ + α_n.
-- **Notasi:** Untuk y^3 dan x^2 dengan x ≻ y: grlex memberi y^3 ≻ x^2 karena derajat total 3 lebih besar dari 2.
+- **Istilah dan definisi:** Urutan grlex membandingkan derajat total lebih dulu, lalu memakai lex sebagai pemutus. Grevlex juga membandingkan derajat total lebih dulu, tetapi pemutusnya memakai lex terbalik.
+- **Notasi:** Notasi |α| = α_1 + ⋯ + α_n untuk derajat total monomial x^α.
 - **Persamaan atau metode:** Hitung derajat total setiap monomial, lalu terapkan tiebreaker sesuai urutan yang dipilih untuk monomial berderajat sama.
 - **Asumsi dan batas:** Urutan total tetap berlaku untuk polinomial di atas gelanggang komutatif dengan variabel terhingga.
-- **Contoh penerapan:** Untuk x^2 y dan x y^2 yang berderajat sama, grevlex dan lex sama-sama memberi x^2 y ≻ x y^2 pada urutan x ≻ y.
+- **Contoh penerapan:** Untuk y^3 dan x^2 dengan x ≻ y, grlex memberi y^3 ≻ x^2 karena derajat total 3 lebih besar dari 2. Untuk x^2 y dan x y^2 yang berderajat sama, grevlex dan lex sama-sama memberi x^2 y ≻ x y^2 pada urutan x ≻ y.
 - **Kesalahan umum:** Kesalahan umum adalah menyamakan grevlex dengan grlex. Pada derajat sama keduanya dapat memberi urutan berbeda.
 - **Keterkaitan:** Pemilihan grlex atau grevlex mempengaruhi suku utama dan ukuran basis Gröbner, seperti dibahas di Bab 10 buku ini.
 
@@ -30375,11 +30375,11 @@
 - **Tujuan:** Pembaca dapat menentukan suku utama, monomial utama, dan koefisien utama dari polinomial terhadap urutan tertentu.
 - **Cakupan:** Suku utama, monomial utama, dan koefisien utama dalam polinomial tidak nol.
 - **Kedalaman:** Suku utama LT(f) adalah suku dengan monomial terbesar, dan koefisiennya disebut koefisien utama LC(f).
-- **Istilah dan definisi:** Notasi LT(f), LM(f), dan LC(f) untuk suku, monomial, dan koefisien utama terhadap urutan yang dipilih.
-- **Notasi:** Untuk f = y^3 + x^2 dengan x ≻ y: pada lex LT(f) = x^2, sedangkan pada grlex LT(f) = y^3.
+- **Istilah dan definisi:** LT(f), LM(f), dan LC(f) berturut-turut adalah suku, monomial, dan koefisien utama f terhadap urutan yang dipilih.
+- **Notasi:** Notasi LT(f) = LC(f) · LM(f) menghubungkan suku, koefisien, dan monomial utama terhadap urutan yang dipilih.
 - **Persamaan atau metode:** Bandingkan semua monomial pada f, pilih yang terbesar, lalu ambil koefisien yang menyertainya.
-- **Asumsi dan batas:** Polinomial nol tidak memiliki suku utama. Urutan harus total agar suku utama terdefinisi dengan tunggal.
-- **Contoh penerapan:** Pemilihan urutan berbeda dapat mengubah suku utama sepenuhnya, bukan hanya urutan suku-sukunya.
+- **Asumsi dan batas:** Polinomial nol tidak memiliki suku utama. Urutan harus total agar suku utama terdefinisi dengan tunggal. Pemilihan urutan berbeda dapat mengubah suku utama sepenuhnya.
+- **Contoh penerapan:** Untuk f = y^3 + x^2 dengan x ≻ y: pada lex LT(f) = x^2, sedangkan pada grlex LT(f) = y^3.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap suku dengan koefisien terbesar sebagai suku utama.
 - **Keterkaitan:** Konsep suku utama dipakai pada algoritma pembagian di Bab 5 buku ini untuk memilih pembagi.
 
@@ -30392,11 +30392,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa hasil pembagian multivariat bergantung pada urutan monomial yang dipilih.
 - **Cakupan:** Pembagian multivariat dengan himpunan pembagi terurut dan sisa yang tidak dapat dibagi lagi.
 - **Kedalaman:** Sisa pembagian multivariat bergantung pada urutan dan urutan pembagi di dalam himpunan.
-- **Istilah dan definisi:** Notasi r = f mod (g_1, ⋯, g_s) hanya dipakai sebagai singkatan sisa pembagian pada urutan yang tetap.
-- **Notasi:** Untuk f = x^2 y + x y^2 + y^2, g_1 = x y − 1, dan g_2 = y^2 − 1 pada lex dengan x ≻ y, langkah pembagian menghasilkan sisa r = x + y + 1.
+- **Istilah dan definisi:** Sisa pembagian multivariat r = f mod (g_1, ⋯, g_s) adalah hasil reduksi f terhadap g_1, ⋯, g_s pada urutan monomial yang tetap.
+- **Notasi:** Notasi f = q_1 g_1 + ⋯ + q_s g_s + r menyatakan pembagian multivariat dengan sisa r yang tidak memuat suku yang habis dibagi LT(g_i).
 - **Persamaan atau metode:** Pilih pembagi yang suku utamanya membagi suku utama f, kurangkan kelipatannya, lalu ulangi sampai tidak ada pembagi yang cocok.
 - **Asumsi dan batas:** Pembagian dihentikan saat sisa tidak mengandung suku yang habis dibagi oleh suku utama pembagi.
-- **Contoh penerapan:** Hasil sisa tidak unik jika urutan pembagi atau urutan monomial diubah.
+- **Contoh penerapan:** Untuk f = xy, g_1 = x − 1, dan g_2 = y − 1 pada lex x ≻ y, xy = y(x − 1) + (y − 1) + 1, sehingga sisanya adalah 1 dengan q_1 = y dan q_2 = 1.
 - **Kesalahan umum:** Kesalahan umum adalah mengira sisa yang diperoleh selalu sama untuk setiap urutan pembagi.
 - **Keterkaitan:** Pembagian ini dibandingkan dengan pembagian univariat pada Bab 5 buku ini sebagai pembanding konseptual.
 
@@ -30409,11 +30409,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana perubahan urutan memengaruhi representasi polinomial yang sama.
 - **Cakupan:** Representasi polinomial sebagai daftar suku terurut dan perubahan urutannya saat menghitung.
 - **Kedalaman:** Urutan menentukan susunan suku pada representasi terurut dan memengaruhi langkah algoritma berikutnya.
-- **Istilah dan definisi:** Notasi representasi terurut untuk polinomial f pada urutan tertentu dinyatakan sebagai daftar pasangan (koefisien, pangkat).
-- **Notasi:** Polinomial x^2 y − x y^2 + 1 ditulis menurun pada lex sebagai x^2 y − x y^2 + 1, sedangkan urutan menaik menghasilkan 1 − x y^2 + x^2 y.
+- **Istilah dan definisi:** Representasi terurut suatu polinomial adalah daftar sukunya yang disusun menurut urutan monomial yang dipilih.
+- **Notasi:** Notasi (koefisien, monomial) menyatakan satu suku dalam representasi terurut polinomial.
 - **Persamaan atau metode:** Susun ulang suku sesuai urutan yang dipilih sebelum membandingkan representasi dua polinomial.
 - **Asumsi dan batas:** Dua representasi yang berbeda susunannya dapat mewakili polinomial yang sama jika koefisiennya sama.
-- **Contoh penerapan:** Urutan representasi tidak mengubah nilai polinomial, tetapi mengubah langkah algoritma yang dikerjakan.
+- **Contoh penerapan:** Pada lex dengan x ≻ y, polinomial x^2 y − x y^2 + 1 ditulis dengan suku terbesar di depan, sedangkan urutan naik menulisnya 1 − x y^2 + x^2 y. Nilainya sama, hanya urutan penulisannya yang berbeda.
 - **Kesalahan umum:** Kesalahan umum adalah membandingkan dua daftar suku secara langsung tanpa menyusun ulang menurut urutan yang sama.
 - **Keterkaitan:** Pemeriksaan kesamaan polinomial dibahas di Bab 15 buku ini sebagai bagian dari pengujian keluaran.
 
@@ -30437,11 +30437,11 @@
 - **Tujuan:** Pembaca dapat menyusun matriks Sylvester dari dua polinomial dalam satu variabel dan menghitung determinannya.
 - **Cakupan:** Resultan dua polinomial dalam satu variabel sebagai determinan matriks Sylvester.
 - **Kedalaman:** Matriks Sylvester berukuran (m + n) × (m + n) untuk polinomial berderajat m dan n dengan koefisien yang diurutkan.
-- **Istilah dan definisi:** Notasi Res_x(f, g) untuk resultan f dan g terhadap variabel x. Matriks Sylvester dinotasikan Syl(f, g).
-- **Notasi:** Untuk f = x^2 − 1 dan g = x − 2, matriks Sylvester 3 × 3 memiliki determinan 3, sama dengan f(2).
+- **Istilah dan definisi:** Resultan Res_x(f, g) adalah determinan matriks Sylvester Syl(f, g), yang disusun dari koefisien f dan g.
+- **Notasi:** Notasi Res_x(f, g) untuk resultan terhadap variabel x dan Syl(f, g) untuk matriks Sylvester.
 - **Persamaan atau metode:** Tulis koefisien f dan g berurutan dari pangkat tertinggi, isi baris dengan pergeseran, lalu hitung determinannya.
 - **Asumsi dan batas:** Konvensi tanda dan urutan baris harus dikunci sebelum membandingkan hasil dari dua sumber.
-- **Contoh penerapan:** Resultan dihitung untuk polinomial yang koefisien utamanya tidak sama dengan nol secara identik.
+- **Contoh penerapan:** Untuk f = x^2 − 1 dan g = x − 2, matriks Sylvester 3 × 3 memiliki determinan 3, sama dengan f(2).
 - **Kesalahan umum:** Kesalahan umum adalah memakai derajat yang salah untuk menentukan ukuran matriks Sylvester.
 - **Keterkaitan:** Determinan matriks berukuran besar dibahas di Buku 06 Bab 12 sebagai dasar perhitungan resultan.
 
@@ -30454,11 +30454,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan subresultan sebagai determinan submatriks Sylvester yang menghasilkan polinomial, bukan hanya skalar.
 - **Cakupan:** Subresultan ke-j sebagai polinomial yang diperoleh dari determinan submatriks tertentu.
 - **Kedalaman:** Subresultan memperluas resultan dengan menghasilkan polinomial di setiap tingkat pangkat.
-- **Istilah dan definisi:** Notasi S_j(f, g) untuk subresultan ke-j. Subresultan pada tingkat nol sama dengan resultan hingga tanda.
-- **Notasi:** Untuk f dan g berderajat kecil, subresultan tingkat tertentu dapat dihitung langsung dari submatriks Sylvester.
+- **Istilah dan definisi:** Subresultan ke-j, ditulis S_j(f, g), adalah determinan matriks Sylvester yang dipotong pada tingkat j. Subresultan tingkat nol sama dengan resultan hingga tanda.
+- **Notasi:** Notasi sRes_j(f, g) dan Syl_j(f, g) untuk subresultan tingkat j dan submatriks Sylvester yang menghasilkannya.
 - **Persamaan atau metode:** Pilih submatriks dengan jumlah baris yang sesuai, hitung determinannya, lalu susun sebagai polinomial dalam variabel sisa.
 - **Asumsi dan batas:** Pembahasan mengasumsikan koefisien berada di medan eksak sehingga perhitungan tidak mengalami pembulatan.
-- **Contoh penerapan:** Subresultan pertama yang tidak identik nol berkaitan dengan gcd dalam kondisi tertentu.
+- **Contoh penerapan:** Untuk f = x^2 − 1 dan g = (x + 1)^2, gcd(f, g) = x + 1 diperoleh dari subresultan pertama yang tidak identik nol, sebagaimana dibahas pada subbab Gcd melalui subresultan.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap subresultan bernilai skalar.
 - **Keterkaitan:** Konsep subresultan merujuk pada gelanggang polinomial yang dibahas di Buku 12 Bab 12.
 
@@ -30471,11 +30471,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa resultan nol menandakan adanya akar bersama jika koefisien utama tidak nol.
 - **Cakupan:** Hubungan resultan nol dengan keberadaan akar bersama dua polinomial dalam satu variabel.
 - **Kedalaman:** Resultan dua polinomial dengan koefisien utama tidak nol bernilai nol jika dan hanya jika keduanya memiliki akar bersama.
-- **Istilah dan definisi:** Notasi α untuk akar bersama dan Res_x(f, g) = 0 untuk kondisi keberadaan akar bersama.
-- **Notasi:** Untuk f = x^2 − 1 dan g = x^2 − 2x + 1 = (x − 1)^2, keduanya memiliki akar bersama x = 1, sehingga resultannya nol.
+- **Istilah dan definisi:** Untuk f dan g dengan koefisien utama tak nol, Res_x(f, g) = 0 jika dan hanya jika f dan g memiliki akar bersama di penutup aljabar, yaitu gcd(f, g) berderajat positif.
+- **Notasi:** Notasi α untuk akar bersama, dan Res_x(f, g) = 0 sebagai kondisi keberadaan akar bersama di penutup aljabar.
 - **Persamaan atau metode:** Periksa koefisien utama terlebih dahulu, hitung resultan, lalu bandingkan nol atau tidak nol.
-- **Asumsi dan batas:** Kondisi koefisien utama tidak nol perlu diperiksa, karena tanpa itu resultan dapat nol tanpa akar bersama.
-- **Contoh penerapan:** Pengecualian ini membuat pernyataan biimplikasi hanya berlaku dengan asumsi koefisien utama tidak nol.
+- **Asumsi dan batas:** Kondisi koefisien utama tak nol perlu diperiksa. Jika koefisien utama formal kedua polinomial nol, resultan nol secara otomatis tanpa akar bersama.
+- **Contoh penerapan:** Untuk f = x^2 − 1 dan g = (x − 1)^2 = x^2 − 2x + 1, keduanya memiliki akar bersama x = 1, sehingga resultannya nol.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap resultan nol selalu berarti akar bersama tanpa memeriksa koefisien utama.
 - **Keterkaitan:** Pemeriksaan akar bersama juga dipakai pada eliminasi variabel di Bab 9 buku ini.
 
@@ -30488,11 +30488,11 @@
 - **Tujuan:** Pembaca dapat menggunakan subresultan untuk mencari gcd polinomial dalam kondisi generik.
 - **Cakupan:** Gcd dua polinomial sebagai pembagi persekutuan terbesar dan hubungannya dengan subresultan pertama yang tidak nol.
 - **Kedalaman:** Pada kondisi generik, subresultan pertama yang tidak identik nol memberi polinomial yang sebanding dengan gcd.
-- **Istilah dan definisi:** Notasi gcd(f, g) untuk pembagi persekutuan terbesar. Sebanding berarti sama sampai faktor konstanta tidak nol.
-- **Notasi:** Untuk f = x^2 − 1 dan g = (x + 1)^2, gcd(f, g) = x + 1 karena f = (x − 1)(x + 1).
+- **Istilah dan definisi:** Gcd(f, g) adalah pembagi persekutuan terbesar f dan g. Dua polinomial sebanding jika sama sampai faktor konstanta tak nol.
+- **Notasi:** Notasi sRes_j(f, g) untuk subresultan ke-j, yaitu determinan matriks Sylvester yang dipotong pada tingkat j.
 - **Persamaan atau metode:** Hitung subresultan dari tingkat tertinggi ke bawah, lalu ambil yang pertama tidak identik nol sebagai kandidat gcd.
-- **Asumsi dan batas:** Hasil kandidat harus diperiksa dengan pembagian untuk memastikan benar-benar membagi f dan g.
-- **Contoh penerapan:** Asumsi kondisi generik perlu dinyatakan karena kasus degenerasi dapat memberi hasil yang tidak sesuai.
+- **Asumsi dan batas:** Hasil kandidat harus diperiksa dengan pembagian untuk memastikan benar-benar membagi f dan g. Kandidat dari subresultan hanya memberi gcd hingga faktor konstanta.
+- **Contoh penerapan:** Untuk f = x^2 − 1 dan g = (x + 1)^2, gcd(f, g) = x + 1 karena f = (x − 1)(x + 1) dan g = (x + 1)^2.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap kandidat gcd dari subresultan selalu sama dengan gcd tanpa verifikasi.
 - **Keterkaitan:** Algoritma Euclid untuk gcd polinomial dibahas di Bab 6 buku ini sebagai pembanding.
 
@@ -30505,13 +30505,13 @@
 - **Tujuan:** Pembaca dapat menggunakan resultan untuk mengeliminasi satu variabel dari sistem dua persamaan polinomial.
 - **Cakupan:** Eliminasi variabel melalui resultan menghasilkan persamaan dalam variabel sisa.
 - **Kedalaman:** Res_x(f, g) untuk f dan g dalam x dan y menghasilkan polinomial dalam y yang berada pada ideal eliminasi.
-- **Istilah dan definisi:** Notasi Res_x(f, g) ∈ Q[y] menyatakan hasil resultan sebagai polinomial dalam variabel sisa y.
-- **Notasi:** Untuk f = x^2 + y^2 − 1 dan g = x − y, Res_x(f, g) = 2y^2 − 1, yang berisi informasi nilai y pada solusi.
+- **Istilah dan definisi:** Res_x(f, g) ∈ Q[y] adalah resultan sebagai polinomial dalam variabel sisa y, yang memuat nilai y pada solusi sistem.
+- **Notasi:** Notasi Res_x(f, g) untuk hasil eliminasi terhadap x; hasilnya adalah polinomial dalam y.
 - **Persamaan atau metode:** Tuliskan f dan g sebagai polinomial dalam x dengan koefisien dalam y, lalu hitung resultan terhadap x.
-- **Asumsi dan batas:** Setiap akar y dari resultan harus diperiksa kembali ke sistem asal untuk memperoleh solusi yang sah.
-- **Contoh penerapan:** Eliminasi dapat menghilangkan solusi tertentu jika koefisien utama bergantung pada y dan bernilai nol.
+- **Asumsi dan batas:** Setiap akar y dari resultan harus diperiksa kembali ke sistem asal. Eliminasi dapat menghilangkan solusi tertentu jika koefisien utama bergantung pada y dan bernilai nol.
+- **Contoh penerapan:** Untuk f = x^2 − y dan g = x − 1, Res_x(f, g) = 1 − y, karena g = x − 1 memberi x = 1 sehingga hasilnya f(1) = 1 − y.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap akar resultan selalu memberi solusi lengkap sistem asal.
-- **Keterkaitan:** Pembahasan sistem polinomial dan titik persekutuannya dilanjutkan pada Bab 9 buku ini.
+- **Keterkaitan:** Pembahasan sistem polinomial dan titik persekutuannya telah dibahas pada Bab 9 buku ini.
 
 </details>
 
@@ -30533,11 +30533,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan mengapa bilangan rasional dapat direpresentasikan secara eksak pada komputasi simbolik.
 - **Cakupan:** Bilangan rasional sebagai pasangan pembilang dan penyebut bilangan bulat tanpa faktor persekutuan.
 - **Kedalaman:** Bilangan rasional dapat disimpan eksak sebagai pecahan, sedangkan desimal berulang tidak dapat disimpan eksak dalam bentuk desimal berhingga.
-- **Istilah dan definisi:** Notasi p/q dengan q ≠ 0 dan gcd(p, q) = 1 untuk bentuk pecahan tersederhana.
-- **Notasi:** Untuk 1/10 + 2/10 hasil eksaknya adalah 3/10. Pada aritmetika biner titik-mengambang hasil ini tidak selalu tepat.
+- **Istilah dan definisi:** Bentuk pecahan p/q dengan q ≠ 0 disebut tersederhana jika gcd(p, q) = 1.
+- **Notasi:** Notasi p/q menyatakan bilangan rasional dengan pembilang p dan penyebut q bulat.
 - **Persamaan atau metode:** Sederhanakan pecahan dengan membagi pembilang dan penyebut oleh faktor persekutuan terbesarnya.
-- **Asumsi dan batas:** Komputasi eksak membutuhkan memori lebih besar karena pembilang dan penyebut dapat tumbuh pada langkah tertentu.
-- **Contoh penerapan:** Pembahasan mengasumsikan bilangan rasional dapat diwakili dalam memori yang tersedia.
+- **Asumsi dan batas:** Komputasi eksak membutuhkan memori lebih besar karena pembilang dan penyebut dapat tumbuh pada langkah tertentu. Pembahasan mengasumsikan bilangan rasional dapat diwakili dalam memori yang tersedia.
+- **Contoh penerapan:** Untuk 1/10 + 2/10, hasil eksaknya adalah 3/10. Pada aritmetika biner titik-mengambang, hasil serupa tidak selalu tepat.
 - **Kesalahan umum:** Kesalahan umum adalah mengira bahwa bilangan desimal 0,1 disimpan eksak dalam aritmetika biner.
 - **Keterkaitan:** Pola aljabar dan generalisasi aritmetika dari Buku 01 Bab 14 menjadi latar penulisan ekspresi eksak.
 
@@ -30550,13 +30550,13 @@
 - **Tujuan:** Pembaca dapat mengenali sumber galat pembulatan dan dampaknya pada hasil perhitungan polinomial.
 - **Cakupan:** Pembulatan pada aritmetika titik-mengambang dan galat yang terakumulasi selama perhitungan.
 - **Kedalaman:** Setiap operasi dengan bilangan titik-mengambang dapat membawa galat pembulatan relatif terhadap nilai eksaknya.
-- **Istilah dan definisi:** Notasi fl(x) untuk pembulatan bilangan x ke representasi titik-mengambang terdekat.
-- **Notasi:** Pengurangan dua bilangan hampir sama dapat menghilangkan digit signifikan sehingga hasil kehilangan presisi.
+- **Istilah dan definisi:** Pembulatan fl(x) adalah bilangan titik-mengambang terdekat dengan x. Kehilangan presisi terjadi bila digit signifikan hilang pada operasi tertentu.
+- **Notasi:** Notasi fl(x) untuk hasil pembulatan bilangan x ke representasi titik-mengambang terdekat.
 - **Persamaan atau metode:** Hitung ulang dengan presisi lebih tinggi atau gunakan bentuk aljabar yang menghindari pengurangan langsung.
 - **Asumsi dan batas:** Pembahasan ini mengasumsikan model pembulatan standar tanpa rincian implementasi perangkat keras.
-- **Contoh penerapan:** Akumulasi galat tergantung pada jumlah langkah dan urutan operasi, bukan hanya nilai akhir.
+- **Contoh penerapan:** Pada presisi ganda, (1 + 10^{-16}) − 1 menghasilkan 0 karena 1 + 10^{-16} dibulatkan ke 1, sehingga selisih yang sebenarnya hilang.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap hasil floating-point selalu mendekati hasil eksak dengan ketelitian yang sama.
-- **Keterkaitan:** Dampak kehilangan presisi pada akar polinomial dibahas lebih lanjut pada subbab berikutnya.
+- **Keterkaitan:** Dampak kehilangan presisi pada akar polinomial terkait dengan analisis biaya algoritmik pada Bab 14 buku ini.
 
 </details>
 
@@ -30567,11 +30567,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan mengapa akar berganda sangat sensitif terhadap perubahan kecil pada koefisien.
 - **Cakupan:** Sensitivitas akar terhadap perturbasi koefisien, terutama pada akar berganda atau mendekati berganda.
 - **Kedalaman:** Akar berganda dapat bergeser jauh lebih besar daripada perturbasi koefisien yang kecil.
-- **Istilah dan definisi:** Notasi p(x) untuk polinomial asal dan q(x) untuk polinomial yang diperturbasi.
-- **Notasi:** Untuk p(x) = (x − 1)^2 dan q(x) = (x − 1)^2 − 10^{-10}, akar q adalah 1 ± 10^{-5}, sehingga bergeser sekitar 10^{-5}.
+- **Istilah dan definisi:** Perturbasi polinomial adalah perubahan kecil pada koefisiennya, yang dapat menggeser akar secara berarti jika akar itu berganda.
+- **Notasi:** Notasi p(x) untuk polinomial asal dan q(x) untuk polinomial hasil perturbasi, dengan selisih koefisien dinyatakan sebagai ε.
 - **Persamaan atau metode:** Bandingkan akar polinomial asal dan polinomial yang diperturbasi, lalu ukur jarak pergeserannya.
 - **Asumsi dan batas:** Pembahasan ini mengasumsikan perturbasi kecil dan tidak membahas kasus koefisien yang tidak terbatas.
-- **Contoh penerapan:** Akar sederhana pada umumnya lebih stabil daripada akar berganda terhadap perturbasi yang sama.
+- **Contoh penerapan:** Untuk p(x) = (x − 1)^2 dan q(x) = (x − 1)^2 − 10^{-10}, akar q adalah 1 ± 10^{-5}, sehingga bergeser sekitar 10^{-5} dari akar p, padahal perturbasinya hanya 10^{-10}.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap akar yang tampak benar secara numerik pasti merupakan akar eksak polinomial.
 - **Keterkaitan:** Akar berganda dan faktorisasi polinomial dibahas di Bab 7 buku ini sebagai latar konseptual.
 
@@ -30584,11 +30584,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa uji nol pada aritmetika eksak memberi jawaban pasti untuk kesamaan polinomial.
 - **Cakupan:** Uji kesamaan dua polinomial dengan memeriksa apakah selisihnya sama dengan nol secara eksak.
 - **Kedalaman:** Dua polinomial sama jika dan hanya jika selisih koefisien seluruh sukunya nol secara eksak.
-- **Istilah dan definisi:** Notasi f ≡ g untuk kesamaan polinomial sebagai ekspresi, dan f = g untuk kesamaan nilai pada titik tertentu.
-- **Notasi:** Untuk (x + 1)^2 − (x^2 + 2x + 1), uji eksak memberi nol, sedangkan evaluasi numerik dapat menunjukkan selisih kecil akibat pembulatan.
+- **Istilah dan definisi:** Dua polinomial sama sebagai ekspresi jika koefisien setiap pangkatnya sama, sedangkan kesamaan nilai hanya berlaku pada titik tertentu.
+- **Notasi:** Notasi f ≡ g untuk kesamaan polinomial sebagai ekspresi, dan f = g untuk kesamaan nilai pada titik tertentu.
 - **Persamaan atau metode:** Ekspansikan kedua sisi secara eksak, lalu bandingkan koefisien tiap pangkat.
 - **Asumsi dan batas:** Uji nilai pada beberapa titik tidak cukup untuk membuktikan kesamaan polinomial tanpa argumen tambahan.
-- **Contoh penerapan:** Uji nol eksak lebih mahal untuk polinomial berderajat tinggi, tetapi memberi kepastian yang tidak dapat diberikan uji numerik.
+- **Contoh penerapan:** Untuk (x + 1)^2 − (x^2 + 2x + 1), uji eksak memberi nol, sedangkan evaluasi numerik dapat menunjukkan selisih kecil akibat pembulatan.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap selisih yang tampak kecil secara numerik sama dengan nol secara eksak.
 - **Keterkaitan:** Pembandingan kesamaan polinomial melalui koefisien dibahas di Bab 3 buku ini.
 
@@ -30601,11 +30601,11 @@
 - **Tujuan:** Pembaca dapat memilih antara komputasi eksak dan numerik sesuai tujuan dan batas galat yang dapat diterima.
 - **Cakupan:** Pertimbangan pemilihan mode komputasi berdasarkan kebutuhan kepastian, biaya, dan kebutuhan hasil akhir.
 - **Kedalaman:** Komputasi eksak dipilih saat kesamaan atau keberadaan akar harus dibuktikan. Komputasi numerik dipilih saat perkiraan cukup.
-- **Istilah dan definisi:** Notasi galat mutlak dan galat relatif untuk mengukur kesalahan hasil perhitungan numerik.
-- **Notasi:** Untuk verifikasi identitas aljabar, pilih eksak. Untuk memperkirakan akar pada rentang tertentu, numerik dapat digunakan.
+- **Istilah dan definisi:** Galat mutlak dan galat relatif adalah ukuran kesalahan hasil perhitungan numerik.
+- **Notasi:** Notasi |x − x̃| untuk galat mutlak dan |x − x̃| / |x| untuk galat relatif, dengan x̃ sebagai hasil hampiran.
 - **Persamaan atau metode:** Tentukan tujuan perhitungan, pilih mode, lalu nyatakan batas galat yang dapat diterima sebelum menghitung.
-- **Asumsi dan batas:** Hasil numerik perlu dilaporkan bersama batas galat dan asumsi presisi yang digunakan.
-- **Contoh penerapan:** Pembahasan ini tidak mengklaim bahwa salah satu mode selalu lebih baik untuk semua tugas.
+- **Asumsi dan batas:** Hasil numerik perlu dilaporkan bersama batas galat dan asumsi presisi yang digunakan. Pembahasan ini tidak mengklaim bahwa salah satu mode selalu lebih baik untuk semua tugas.
+- **Contoh penerapan:** Untuk verifikasi identitas aljabar, pilih mode eksak. Untuk memperkirakan akar pada rentang tertentu, mode numerik dapat digunakan.
 - **Kesalahan umum:** Kesalahan umum adalah memakai mode numerik untuk membuktikan pernyataan yang memerlukan kepastian eksak.
 - **Keterkaitan:** Pengujian keluaran dan reproduksibilitas dibahas pada Bab 15 buku ini sebagai pelengkap pilihan mode.
 
@@ -30629,11 +30629,11 @@
 - **Tujuan:** Pembaca dapat menghitung jumlah operasi aritmetika dasar yang dibutuhkan suatu algoritma pada polinomial.
 - **Cakupan:** Biaya algoritma diukur dengan jumlah operasi penjumlahan dan perkalian pada koefisien.
 - **Kedalaman:** Biaya dinyatakan sebagai fungsi ukuran masukan, misalnya derajat polinomial atau jumlah suku.
-- **Istilah dan definisi:** Notasi O(f(n)) untuk batas atas asimtotik pertumbuhan biaya terhadap ukuran masukan n.
-- **Notasi:** Mengalikan dua polinomial berderajat n secara langsung memerlukan sekitar n^2 perkalian koefisien.
+- **Istilah dan definisi:** Batas atas asimtotik O(f(n)) menyatakan bahwa biaya algoritma tumbuh paling cepat sebanding dengan f(n) untuk n yang besar.
+- **Notasi:** Notasi M(n) untuk biaya perkalian dua polinomial berderajat n; perkalian langsung memakai sekitar n^2 perkalian koefisien, sehingga M(n) = O(n^2).
 - **Persamaan atau metode:** Hitung jumlah operasi per langkah, jumlahkan semua langkah, lalu nyatakan hasilnya dalam notasi asimtotik.
 - **Asumsi dan batas:** Biaya bit dan biaya operasi bilangan dapat berbeda, sehingga perlu dinyatakan dengan jelas.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan operasi pada koefisien berbiaya tetap kecuali disebutkan lain.
+- **Contoh penerapan:** Untuk n = 1000, perkalian langsung memerlukan sekitar 10^6 perkalian koefisien, sedangkan untuk n = 2000 memerlukan sekitar 4 × 10^6.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung jumlah suku tanpa mempertimbangkan biaya setiap operasi pada koefisien.
 - **Keterkaitan:** Dasar perhitungan polinomial dan urutan operasi dibahas pada Buku 01 Bab 5 sebagai prasyarat.
 
@@ -30646,11 +30646,11 @@
 - **Tujuan:** Pembaca dapat membandingkan evaluasi polinomial secara langsung dan dengan metode Horner.
 - **Cakupan:** Metode Horner mengevaluasi polinomial berderajat n dengan bentuk bersarang, menggunakan n perkalian dan n penjumlahan.
 - **Kedalaman:** Evaluasi Horner menghindari perhitungan pangkat yang berulang untuk setiap suku.
-- **Istilah dan definisi:** Notasi p(x) = ((a_n x + a_{n-1}) x + ⋯ + a_1) x + a_0 untuk bentuk Horner.
-- **Notasi:** Untuk p(x) = 2x^3 + 3x^2 + x + 5 pada x = 2, Horner menghasilkan 2·2 + 3 = 7, 7·2 + 1 = 15, 15·2 + 5 = 35.
+- **Istilah dan definisi:** Bentuk Horner adalah penulisan polinomial bersarang p(x) = ((a_n x + a_{n−1}) x + ⋯ + a_1) x + a_0 untuk evaluasi efisien.
+- **Notasi:** Notasi b_k untuk hasil antara pada langkah ke-k, dengan b_n = a_n dan b_k = a_k + x · b_{k+1}.
 - **Persamaan atau metode:** Susun polinomial dalam bentuk bersarang, lalu evaluasi dari dalam ke luar satu langkah demi satu langkah.
-- **Asumsi dan batas:** Efisiensi Horner tidak mengubah nilai polinomial dan berlaku untuk koefisien di gelanggang komutatif.
-- **Contoh penerapan:** Perbandingan biaya perlu memperhitungkan jumlah langkah dan biaya penyimpanan nilai antara.
+- **Asumsi dan batas:** Efisiensi Horner tidak mengubah nilai polinomial dan berlaku untuk koefisien di gelanggang komutatif. Perbandingan biaya perlu memperhitungkan jumlah langkah dan biaya penyimpanan nilai antara.
+- **Contoh penerapan:** Untuk p(x) = 2x^3 + 3x^2 + x + 5 pada x = 2, Horner menghasilkan 2·2 + 3 = 7, 7·2 + 1 = 15, dan 15·2 + 5 = 35.
 - **Kesalahan umum:** Kesalahan umum adalah menyusun bentuk Horner dengan urutan koefisien terbalik.
 - **Keterkaitan:** Bentuk bersarang juga dipakai pada interpolasi yang dibahas di Bab 4 buku ini.
 
@@ -30663,13 +30663,13 @@
 - **Tujuan:** Pembaca dapat mengenali ledakan ekspresi, yaitu pertumbuhan ukuran representasi yang jauh melampaui ukuran masukan.
 - **Cakupan:** Ledakan ekspresi terjadi saat ekspansi menghasilkan banyak suku dengan koefisien besar.
 - **Kedalaman:** Ukuran representasi dapat tumbuh eksponensial terhadap jumlah langkah pada beberapa pola perhitungan.
-- **Istilah dan definisi:** Notasi (x + 1)^n menghasilkan n + 1 suku dengan koefisien binomial C(n, k) pada ekspansi.
-- **Notasi:** Untuk (x + 1)^n, koefisien terbesarnya tumbuh dengan orde 2^n, sehingga representasi menjadi besar walaupun bentuk awalnya kecil.
+- **Istilah dan definisi:** Ekspansi (x + 1)^n menghasilkan n + 1 suku dengan koefisien binomial, sehingga jumlah suku tumbuh linear terhadap n.
+- **Notasi:** Notasi C(n, k) = n! / (k! (n − k)!) untuk koefisien binomial pada ekspansi (x + 1)^n.
 - **Persamaan atau metode:** Periksa ukuran representasi setiap langkah, lalu pilih penyederhanaan lebih awal bila ukuran mulai membesar.
 - **Asumsi dan batas:** Ekspansi lengkap tidak selalu diperlukan jika hanya nilai tertentu yang dibutuhkan.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan representasi eksak dan tidak membahas kompresi representasi.
+- **Contoh penerapan:** Untuk n = 10, koefisien terbesar (x + 1)^10 adalah C(10, 5) = 252, sedangkan jumlah sukunya hanya 11.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap ekspresi kecil di awal selalu menghasilkan hasil kecil di akhir.
-- **Keterkaitan:** Pertumbuhan koefisien pada Euclid dibahas di Bab 12 buku ini sebagai contoh konkret.
+- **Keterkaitan:** Pertumbuhan koefisien pada Euclid dibahas di Bab 8 buku ini sebagai contoh konkret.
 
 </details>
 
@@ -30680,11 +30680,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana menyimpan subekspresi yang berulang dapat mengurangi biaya perhitungan.
 - **Cakupan:** Subekspresi bersama dihitung sekali lalu digunakan kembali pada beberapa tempat dalam perhitungan.
 - **Kedalaman:** Subekspresi yang identik dapat disimpan sebagai variabel antara untuk mengurangi jumlah operasi.
-- **Istilah dan definisi:** Notasi t = e untuk variabel antara yang menyimpan nilai subekspresi e.
-- **Notasi:** Untuk f = (x + y)^2 + 3(x + y), subekspresi x + y dihitung sekali lalu dipakai dua kali.
+- **Istilah dan definisi:** Variabel antara t menyimpan nilai subekspresi e agar subekspresi itu tidak dihitung ulang.
+- **Notasi:** Notasi t = x + y untuk variabel antara yang menyimpan subekspresi, sehingga f = t^2 + 3t.
 - **Persamaan atau metode:** Identifikasi subekspresi yang sama, simpan ke variabel antara, lalu susun ulang perhitungan dengan variabel tersebut.
 - **Asumsi dan batas:** Berbagi subekspresi tidak boleh mengubah hasil akhir, hanya cara menghitungnya.
-- **Contoh penerapan:** Pengecekan kesamaan subekspresi perlu dilakukan secara eksak agar tidak menggabungkan ekspresi yang berbeda.
+- **Contoh penerapan:** Untuk f = (x + y)^2 + 3(x + y) dengan x = 1 dan y = 2, t = 3 dan f = 9 + 9 = 18, sama dengan hasil langsung (3)^2 + 3 · 3 = 18.
 - **Kesalahan umum:** Kesalahan umum adalah menggabungkan dua subekspresi yang tampak mirip tetapi berbeda secara aljabar.
 - **Keterkaitan:** Pemeriksaan hasil setelah optimasi dibahas di Bab 15 buku ini.
 
@@ -30697,11 +30697,11 @@
 - **Tujuan:** Pembaca dapat membedakan biaya kasus terburuk dengan biaya kasus rata-rata pada algoritma simbolik.
 - **Cakupan:** Biaya kasus terburuk memberi batas atas untuk semua masukan berukuran tertentu.
 - **Kedalaman:** Biaya rata-rata bergantung pada distribusi masukan, sehingga asumsi distribusi harus dinyatakan.
-- **Istilah dan definisi:** Notasi T_worst(n) dan T_avg(n) untuk biaya kasus terburuk dan rata-rata pada ukuran masukan n.
-- **Notasi:** Algoritma yang cepat untuk sebagian besar masukan dapat tetap lambat pada masukan yang dipilih khusus.
+- **Istilah dan definisi:** Biaya kasus terburuk T_worst(n) adalah biaya maksimum pada masukan berukuran n, sedangkan biaya rata-rata T_avg(n) adalah ekspektasinya terhadap distribusi masukan.
+- **Notasi:** Notasi T_worst(n) dan T_avg(n) untuk biaya kasus terburuk dan rata-rata pada ukuran masukan n.
 - **Persamaan atau metode:** Tentukan kelas masukan, hitung biaya untuk setiap kelas, lalu bandingkan biaya terburuk dan rata-ratanya.
-- **Asumsi dan batas:** Hasil rata-rata hanya berlaku untuk distribusi yang dinyatakan dan tidak dapat digeneralisasi begitu saja.
-- **Contoh penerapan:** Pembahasan ini tidak mengukur frekuensi kasus terburuk dalam praktik.
+- **Asumsi dan batas:** Hasil rata-rata hanya berlaku untuk distribusi yang dinyatakan dan tidak dapat digeneralisasi begitu saja. Algoritma yang cepat untuk sebagian besar masukan dapat tetap lambat pada masukan yang dipilih khusus.
+- **Contoh penerapan:** Quicksort dengan pivot elemen pertama membutuhkan Θ(n^2) pada masukan yang sudah terurut, tetapi rata-rata Θ(n log n) pada masukan acak.
 - **Kesalahan umum:** Kesalahan umum adalah menilai algoritma hanya dari contoh kecil yang bersifat tidak mewakili.
 - **Keterkaitan:** Kesimpulan biaya perlu dikaitkan dengan pilihan urutan monomial di Bab 11 buku ini.
 
@@ -30725,11 +30725,11 @@
 - **Tujuan:** Pembaca dapat memverifikasi hasil faktorisasi atau pembagian dengan mengalikan kembali dan membandingkan hasilnya.
 - **Cakupan:** Uji silang memeriksa apakah hasil yang diperoleh memenuhi definisi masalahnya.
 - **Kedalaman:** Hasil pembagian f = q·g + r dapat diverifikasi dengan menghitung q·g + r dan membandingkannya dengan f.
-- **Istilah dan definisi:** Notasi f = q·g + r untuk pembagian dengan sisa r yang derajatnya lebih kecil dari derajat g.
-- **Notasi:** Untuk f = x^2 − 1 dibagi g = x − 1, hasil q = x + 1 dan r = 0 diverifikasi dengan (x + 1)(x − 1) = x^2 − 1.
+- **Istilah dan definisi:** Uji silang adalah pemeriksaan hasil dengan menggabungkan kembali bagian-bagiannya dan membandingkannya dengan masukan asal.
+- **Notasi:** Notasi f = q·g + r untuk pembagian dengan hasil bagi q dan sisa r yang derajatnya lebih kecil dari derajat g.
 - **Persamaan atau metode:** Kalikan kembali hasil, sederhanakan, lalu bandingkan dengan masukan asal secara eksak.
-- **Asumsi dan batas:** Uji silang hanya membuktikan hasil yang diperiksa, bukan bahwa tidak ada hasil lain yang lebih tepat.
-- **Contoh penerapan:** Uji silang pada faktorisasi memerlukan pemeriksaan bahwa setiap faktor memang irreduksibel jika itu diklaim.
+- **Asumsi dan batas:** Uji silang hanya membuktikan hasil yang diperiksa, bukan bahwa tidak ada hasil lain yang lebih tepat. Pada faktorisasi, uji silang juga memerlukan pemeriksaan bahwa setiap faktor memang irreduksibel jika itu diklaim.
+- **Contoh penerapan:** Untuk f = x^2 − 1 dibagi g = x − 1, hasil q = x + 1 dan r = 0 diverifikasi dengan (x + 1)(x − 1) = x^2 − 1.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap pemeriksaan satu kali sudah cukup untuk semua klaim pada keluaran.
 - **Keterkaitan:** Algoritma pembagian yang diverifikasi dibahas di Bab 5 buku ini.
 
@@ -30742,11 +30742,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana uji acak memeriksa kesamaan polinomial dengan peluang kesalahan terbatas.
 - **Cakupan:** Uji acak mengevaluasi polinomial di titik acak dari himpunan terhingga untuk mendeteksi selisih yang tidak nol.
 - **Kedalaman:** Lemma Schwartz-Zippel menyatakan bahwa polinomial tak nol berderajat total d memiliki peluang nol paling besar d/|S| pada titik acak dari himpunan S.
-- **Istilah dan definisi:** Notasi |S| untuk ukuran himpunan pengambilan sampel dan d untuk derajat total polinomial selisih.
-- **Notasi:** Jika |S| = 100 dan derajat total selisih 2, peluang titik acak menghasilkan nol paling besar 2/100.
+- **Istilah dan definisi:** Uji acak memilih titik dari himpunan sampel S dan membandingkan nilai dua polinomial pada titik-titik itu.
+- **Notasi:** Notasi |S| untuk ukuran himpunan sampel dan d untuk derajat total polinomial selisih.
 - **Persamaan atau metode:** Pilih himpunan sampel yang cukup besar, ambil beberapa titik acak, lalu bandingkan nilai kedua polinomial.
-- **Asumsi dan batas:** Batas peluang berlaku untuk pemilihan titik yang benar-benar acak dari himpunan yang ditentukan.
-- **Contoh penerapan:** Uji acak memberi bukti probabilistik, bukan bukti deterministik kesamaan polinomial.
+- **Asumsi dan batas:** Batas peluang ≤ d/|S| berlaku untuk pemilihan titik seragam dari himpunan S yang ditentukan dan untuk polinomial selisih yang tidak identik nol.
+- **Contoh penerapan:** Jika |S| = 100 dan derajat total selisih 2, peluang titik acak menghasilkan nol paling besar 2/100.
 - **Kesalahan umum:** Kesalahan umum adalah menggunakan himpunan sampel yang terlalu kecil sehingga batas kesalahan menjadi tidak berarti.
 - **Keterkaitan:** Pengambilan titik nilai dibahas juga pada interpolasi di Bab 4 buku ini.
 
@@ -30759,11 +30759,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan mengapa uji pada satu titik tidak cukup untuk membuktikan kesamaan dua polinomial.
 - **Cakupan:** Dua polinomial yang berbeda dapat bernilai sama pada satu atau beberapa titik tertentu.
 - **Kedalaman:** Jika dua polinomial berbeda, jumlah titik tempat keduanya sama dibatasi oleh derajat selisihnya.
-- **Istilah dan definisi:** Notasi f(a) = g(a) untuk kesamaan nilai pada titik a yang tidak membuktikan f = g secara umum.
-- **Notasi:** Untuk f = x^2 dan g = x, keduanya sama pada x = 0 dan x = 1, tetapi berbeda pada x = 2 karena 4 ≠ 2.
+- **Istilah dan definisi:** Kesamaan nilai f(a) = g(a) pada satu titik a tidak membuktikan f = g, karena banyak polinomial berbeda bernilai sama di titik itu.
+- **Notasi:** Notasi f(a) = g(a) untuk kesamaan nilai pada satu titik a, sedangkan f ≡ g untuk kesamaan polinomial sebagai ekspresi.
 - **Persamaan atau metode:** Periksa selisih f − g secara eksak atau gunakan uji acak dengan batas kesalahan yang dinyatakan.
 - **Asumsi dan batas:** Kasus khusus seperti titik nol atau titik satu perlu dihindari sebagai satu-satunya pemeriksaan.
-- **Contoh penerapan:** Pembahasan ini tidak mengklaim bahwa uji nilai pada beberapa titik dapat membuktikan kesamaan polinomial.
+- **Contoh penerapan:** Untuk f = x^2 dan g = x, keduanya sama pada x = 0 dan x = 1, tetapi berbeda pada x = 2 karena 4 ≠ 2.
 - **Kesalahan umum:** Kesalahan umum adalah memilih titik uji yang terlalu sederhana seperti nol atau satu sebagai pembuktian.
 - **Keterkaitan:** Kesamaan polinomial sebagai ekspresi dibahas di Bab 13 buku ini.
 
@@ -30776,11 +30776,11 @@
 - **Tujuan:** Pembaca dapat mencatat parameter dan urutan langkah sehingga hasil komputasi dapat diulang dengan hasil yang sama.
 - **Cakupan:** Reproduksibilitas memerlukan pencatatan urutan monomial, presisi, versi algoritma, dan nilai acak yang dipakai.
 - **Kedalaman:** Hasil yang sama dapat diperoleh ulang jika semua parameter yang memengaruhi langkah dicatat dan dikunci.
-- **Istilah dan definisi:** Notasi parameter P = (urutan, presisi, sumber acak) untuk konfigurasi perhitungan yang dicatat.
-- **Notasi:** Untuk uji acak, catat seed generator bilangan acak sehingga himpunan titik uji dapat dibuat ulang.
+- **Istilah dan definisi:** Parameter perhitungan adalah konfigurasi yang menentukan hasil, misalnya urutan, presisi, dan sumber acak.
+- **Notasi:** Notasi P = (urutan, presisi, sumber acak) untuk konfigurasi perhitungan yang dicatat.
 - **Persamaan atau metode:** Tuliskan parameter sebelum perhitungan dimulai, simpan bersama keluaran, lalu uji ulang untuk memastikan hasilnya sama.
 - **Asumsi dan batas:** Pencatatan tidak menjamin kebenaran matematis, tetapi memungkinkan verifikasi ulang oleh pihak lain.
-- **Contoh penerapan:** Pembahasan ini tidak membahas detail implementasi perangkat lunak tertentu.
+- **Contoh penerapan:** Untuk uji acak, catat seed generator bilangan acak sehingga himpunan titik uji dapat dibuat ulang dan hasilnya diperiksa ulang.
 - **Kesalahan umum:** Kesalahan umum adalah lupa mencatat urutan monomial sehingga keluaran yang sama tidak dapat direproduksi.
 - **Keterkaitan:** Pemilihan urutan monomial yang memengaruhi hasil dibahas di Bab 11 buku ini.
 
@@ -30793,11 +30793,11 @@
 - **Tujuan:** Pembaca dapat menyusun laporan hasil simbolik yang menyatakan metode verifikasi dan batas klaim yang didukung.
 - **Cakupan:** Laporan memuat klaim, metode verifikasi, asumsi, dan batas kesalahan atau ruang lingkup pemeriksaan.
 - **Kedalaman:** Klaim harus sesuai dengan bukti yang dilakukan, misalnya pembuktian eksak atau uji acak dengan peluang terbatas.
-- **Istilah dan definisi:** Notasi klaim: K untuk pernyataan dan V untuk metode verifikasi yang mendukungnya.
-- **Notasi:** Pernyataan bahwa dua polinomial sama harus disertai uji eksak atau uji acak dengan batas peluang yang dicantumkan.
+- **Istilah dan definisi:** Klaim adalah pernyataan matematis yang dilaporkan, dan metode verifikasi adalah cara yang mendukungnya.
+- **Notasi:** Notasi K untuk pernyataan (klaim) dan V untuk metode verifikasi yang mendukungnya.
 - **Persamaan atau metode:** Tulis klaim, lampirkan metode verifikasi, lalu nyatakan asumsi dan batas yang tidak tercakup oleh pemeriksaan.
 - **Asumsi dan batas:** Laporan yang tidak mencantumkan batas klaim dapat disalahpahami sebagai bukti lengkap.
-- **Contoh penerapan:** Pembahasan ini tidak mengatur format laporan untuk publikasi tertentu.
+- **Contoh penerapan:** Klaim bahwa dua polinomial sama, yang didukung uji acak dengan |S| = 100 dan derajat 2, harus menyebut batas peluang kesalahan 2/100.
 - **Kesalahan umum:** Kesalahan umum adalah menulis klaim kuat berdasarkan uji yang hanya mendukung klaim lemah.
 - **Keterkaitan:** Kriteria kebenaran hasil eksak dan numerik dibahas di Bab 13 buku ini sebagai pembanding.
 
@@ -30818,7 +30818,7 @@
 
 **Posisi dalam seri:** Buku kedua puluh dua cabang Aljabar, sesudah Buku 21. Buku 21 Bab 5 sampai Bab 7 dan Bab 13 dirujuk untuk pembagian, Euclid, irreduksibilitas, dan sensitivitas numerik. Buku ini tidak bergantung pada Buku 23 atau Buku 24.
 
-**Prasyarat:** Aritmetika dasar dan urutan operasi (Buku 01), polinomial (Buku 03), matriks dan rank (Buku 06), grup dan subgrup (Buku 11), serta gelanggang, ideal, dan gelanggang hasil bagi (Buku 12).
+**Prasyarat:** Aritmetika dasar dan urutan operasi (Buku 01), polinomial (Buku 03), matriks dan rank (Buku 06), grup dan subgrup (Buku 11), serta gelanggang, ideal, dan gelanggang hasil bagi (Buku 12), Buku 21 Bab 5–7 (pembagian, gcd, dan faktorisasi polinomial), dan Buku 21 Bab 13 (representasi eksak dan galat numerik). Konsep F^n, basis, dan dimensi diperkenalkan lokal pada Bab 7 buku ini; rujukan lanjut: Buku 14 Bab 3.
 
 **Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 dan Bab 12 sampai Bab 14 (modular, medan hingga, kode linear dan siklik, pertukaran kunci, logaritma diskret, dan prinsip kunci publik). Pengayaan: Bab 11 (BCH dan Reed-Solomon sebagai pengantar) dan Bab 15 (validasi dan batas klaim).
 
@@ -30848,11 +30848,11 @@
 - **Tujuan:** Pembaca dapat menentukan apakah dua bilangan bulat kongruen modulo n dan menulis kelas residunya.
 - **Cakupan:** Kongruensi a ≡ b (mod n) berarti n membagi selisih a − b. Kelas residu adalah himpunan bilangan yang kongruen dengan a.
 - **Kedalaman:** Modulus n dipilih bilangan bulat positif. Himpunan Z_n terdiri atas n kelas residu dari 0 sampai n − 1.
-- **Istilah dan definisi:** Notasi [a]_n untuk kelas residu a modulo n. Tanda ≡ selalu disertai modulus yang dinyatakan.
-- **Notasi:** Untuk n = 5, 17 ≡ 2 (mod 5) karena 17 − 2 = 15 habis dibagi 5, dan [17]_5 = [2]_5.
+- **Istilah dan definisi:** Dua bilangan a dan b kongruen modulo n, ditulis a ≡ b (mod n), jika n membagi a − b. Kelas residu [a]_n memuat semua bilangan yang kongruen dengan a.
+- **Notasi:** Notasi [a]_n untuk kelas residu a modulo n, dan tanda ≡ selalu disertai modulus yang dinyatakan.
 - **Persamaan atau metode:** Bagi bilangan dengan n, ambil sisa pembagian sebagai wakil kelas residu, lalu periksa selisih dengan kelipatan n.
-- **Asumsi dan batas:** Kongruensi dengan modulus n berlaku untuk semua bilangan bulat, termasuk yang negatif.
-- **Contoh penerapan:** Untuk n = 7, −3 ≡ 4 (mod 7) karena −3 − 4 = −7 habis dibagi 7.
+- **Asumsi dan batas:** Kongruensi dengan modulus n berlaku untuk semua bilangan bulat, termasuk yang negatif. Pembahasan ini memakai n bilangan bulat positif.
+- **Contoh penerapan:** Untuk n = 5, 17 ≡ 2 (mod 5) karena 17 − 2 = 15 habis dibagi 5, sehingga [17]_5 = [2]_5. Untuk n = 7, −3 ≡ 4 (mod 7) karena −3 − 4 = −7 habis dibagi 7.
 - **Kesalahan umum:** Kesalahan umum adalah membandingkan sisa pembagian dengan modulus yang berbeda dalam satu langkah.
 - **Keterkaitan:** Konsep relasi ekivalensi dan kelas ekivalen dibahas pada Buku 12 Bab 9 sebagai latar umum.
 
@@ -30865,11 +30865,11 @@
 - **Tujuan:** Pembaca dapat menghitung penjumlahan dan perkalian dalam Z_n dan menuliskan hasilnya sebagai wakil dari 0 sampai n − 1.
 - **Cakupan:** Penjumlahan dan perkalian kelas residu didefinisikan dengan mengambil wakil dan mengambil sisa pembagian.
 - **Kedalaman:** Operasi pada Z_n bersifat tertutup, komutatif, asosiatif, dan distributif terhadap penjumlahan.
-- **Istilah dan definisi:** Notasi a + b dan a · b di Z_n menyatakan kelas residu hasil operasi pada wakil a dan b.
-- **Notasi:** Dalam Z_7, 3 · 5 = 15 ≡ 1 (mod 7) dan 4 + 6 = 10 ≡ 3 (mod 7).
+- **Istilah dan definisi:** Penjumlahan dan perkalian di Z_n didefinisikan dengan mengambil sisa modulo n dari hasil operasi pada wakil-wakilnya.
+- **Notasi:** Notasi a + b dan a · b di Z_n menyatakan kelas residu hasil operasi pada wakil a dan b.
 - **Persamaan atau metode:** Lakukan operasi pada bilangan biasa, lalu ambil sisa pembagian oleh n sebagai hasil akhir.
-- **Asumsi dan batas:** Penjumlahan modulo n dapat dilakukan bertahap, misalnya dengan mengambil sisa setelah setiap langkah.
-- **Contoh penerapan:** Sifat distributif memungkinkan penyederhanaan ekspresi besar sebelum mengambil sisa.
+- **Asumsi dan batas:** Penjumlahan modulo n dapat dilakukan bertahap dengan mengambil sisa setelah setiap langkah, tanpa mengubah hasil akhir.
+- **Contoh penerapan:** Dalam Z_7, 4 + 6 = 10 ≡ 3 dan 3 · 5 = 15 ≡ 1 (mod 7). Sifat distributif memungkinkan penyederhanaan ekspresi besar sebelum mengambil sisa.
 - **Kesalahan umum:** Kesalahan umum adalah lupa mengambil sisa setelah perkalian, sehingga wakil hasil lebih besar dari n − 1.
 - **Keterkaitan:** Sifat asosiatif dan distributif perkalian dibahas pada Buku 06 Bab 3 sebagai pembanding untuk matriks.
 
@@ -30882,13 +30882,13 @@
 - **Tujuan:** Pembaca dapat mencari invers modular suatu elemen atau menjelaskan mengapa invers tidak ada.
 - **Cakupan:** Invers modular dari a di Z_n adalah b sehingga a·b ≡ 1 (mod n). Invers ada jika dan hanya jika gcd(a, n) = 1.
 - **Kedalaman:** Elemen a memiliki invers di Z_n jika dan hanya jika a dan n relatif prima.
-- **Istilah dan definisi:** Notasi a^{-1} untuk invers modular a di Z_n ketika invers tersebut ada.
-- **Notasi:** Untuk n = 7, invers 3 adalah 5 karena 3·5 = 15 ≡ 1 (mod 7).
-- **Persamaan atau metode:** Gunakan algoritma Euclid yang diperluas untuk mencari koefisien Bezout, lalu ambil koefisien pada posisi a.
-- **Asumsi dan batas:** Jika gcd(a, n) > 1, tidak ada invers, dan kongruensi a·x ≡ 1 (mod n) tidak memiliki solusi.
-- **Contoh penerapan:** Penjelasan invers memakai identitas Bezout yang dibahas pada Buku 11 Bab 5 tentang subgrup siklik.
+- **Istilah dan definisi:** Invers modular a^{−1} dari a di Z_n adalah elemen b dengan a · b ≡ 1 (mod n), jika b ada.
+- **Notasi:** Notasi a^{−1} untuk invers modular a di Z_n ketika invers tersebut ada.
+- **Persamaan atau metode:** Gunakan algoritma Euclid yang diperluas untuk mencari s dan t dengan sa + tn = 1, lalu ambil s sebagai invers a.
+- **Asumsi dan batas:** Jika gcd(a, n) > 1, tidak ada invers, dan kongruensi a · x ≡ 1 (mod n) tidak memiliki solusi.
+- **Contoh penerapan:** Untuk n = 7, invers 3 adalah 5 karena 3 · 5 = 15 ≡ 1 (mod 7). Identitas Bezout yang dipakai di sini dibahas pada Buku 13 Bab 4 tentang algoritma pembagian di bilangan bulat.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap elemen tidak nol di Z_n memiliki invers.
-- **Keterkaitan:** Contoh Z_4 menunjukkan bahwa 2 tidak memiliki invers karena gcd(2, 4) = 2.
+- **Keterkaitan:** Syarat gcd(a, n) = 1 untuk invers dibahas kembali pada Bab 2 buku ini; contoh Z_4 dengan a = 2 tidak memiliki invers.
 
 </details>
 
@@ -30899,11 +30899,11 @@
 - **Tujuan:** Pembaca dapat menyelesaikan dua kongruensi dengan modulus yang saling prima dan menyatakan solusinya modulo hasil kali modulus.
 - **Cakupan:** Teorema sisa Cina menyatakan solusi unik modulo hasil kali modulus jika modulus saling prima.
 - **Kedalaman:** Sistem x ≡ a_1 (mod n_1) dan x ≡ a_2 (mod n_2) dengan gcd(n_1, n_2) = 1 memiliki solusi unik modulo n_1 n_2.
-- **Istilah dan definisi:** Notasi n = n_1 n_2 untuk modulus gabungan dan x_0 untuk solusi wakil dalam rentang 0 sampai n − 1.
-- **Notasi:** Untuk x ≡ 2 (mod 3) dan x ≡ 3 (mod 5), solusi x = 8 memenuhi 8 mod 3 = 2 dan 8 mod 5 = 3.
-- **Persamaan atau metode:** Cari solusi pada salah satu kongruensi, lalu tambahkan kelipatan modulus pertama sampai kongruensi kedua terpenuhi.
-- **Asumsi dan batas:** Periksa setiap kongruensi asal dengan mengganti x dengan solusi yang diperoleh.
-- **Contoh penerapan:** Teorema ini tidak berlaku begitu saja jika modulus tidak saling prima.
+- **Istilah dan definisi:** Teorema sisa Cina pada kasus sederhana menyatakan bahwa sistem kongruensi dengan modulus saling prima memiliki solusi tunggal modulo hasil kalinya.
+- **Notasi:** Notasi n = n_1 n_2 untuk modulus gabungan dengan n_1 dan n_2 saling prima, dan x_0 untuk solusi wakil dalam rentang 0 sampai n − 1.
+- **Persamaan atau metode:** Cari solusi pada salah satu kongruensi, tambahkan kelipatan modulus pertama sampai kongruensi kedua terpenuhi, lalu periksa keduanya dengan mengganti x.
+- **Asumsi dan batas:** Teorema ini tidak berlaku begitu saja jika modulus tidak saling prima.
+- **Contoh penerapan:** Untuk x ≡ 2 (mod 3) dan x ≡ 3 (mod 5), solusi x = 8 memenuhi 8 mod 3 = 2 dan 8 mod 5 = 3.
 - **Kesalahan umum:** Kesalahan umum adalah mengira solusi unik tanpa mengecek bahwa modulus saling prima.
 - **Keterkaitan:** Aritmetika modular pada bilangan bulat besar dibahas di Buku 21 Bab 8 sebagai pembanding.
 
@@ -30916,11 +30916,11 @@
 - **Tujuan:** Pembaca dapat menghitung pangkat modular dengan cepat dan menjelaskan kegunaan kecil teorema Fermat.
 - **Cakupan:** Pangkat modular a^k mod n dapat dihitung dengan pengulangan kuadrat dan pengambilan sisa setelah setiap langkah.
 - **Kedalaman:** Jika p prima dan a tidak habis dibagi p, berlaku a^{p−1} ≡ 1 (mod p) menurut teorema kecil Fermat.
-- **Istilah dan definisi:** Notasi a^k mod n untuk sisa pembagian pangkat, dan p untuk bilangan prima.
-- **Notasi:** Untuk p = 7 dan a = 2, 2^6 = 64 ≡ 1 (mod 7) sesuai teorema kecil Fermat.
+- **Istilah dan definisi:** Teorema kecil Fermat menyatakan bahwa a^{p−1} ≡ 1 (mod p) untuk bilangan prima p dan a yang tidak habis dibagi p.
+- **Notasi:** Notasi a^k mod n untuk sisa pembagian pangkat, dengan p untuk bilangan prima.
 - **Persamaan atau metode:** Tuliskan k dalam biner, hitung pangkat kuadrat berulang, lalu kalikan bagian yang sesuai dengan sisa setiap langkah.
-- **Asumsi dan batas:** Teorema Fermat hanya berlaku untuk modulus prima dan elemen yang tidak habis dibagi modulus.
-- **Contoh penerapan:** Pada modulus komposit, pangkat tidak selalu kembali ke 1 dengan pola yang sama.
+- **Asumsi dan batas:** Teorema Fermat hanya berlaku untuk modulus prima dan elemen yang tidak habis dibagi modulus. Pada modulus komposit, pangkat tidak selalu kembali ke 1 dengan pola yang sama.
+- **Contoh penerapan:** Untuk p = 7 dan a = 2, 2^6 = 64 ≡ 1 (mod 7) sesuai teorema kecil Fermat.
 - **Kesalahan umum:** Kesalahan umum adalah memakai teorema Fermat untuk modulus komposit tanpa syarat tambahan.
 - **Keterkaitan:** Pangkat dalam grup perkalian modular dibahas lebih lanjut pada Bab 2 buku ini.
 
@@ -30944,11 +30944,11 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan unit Z_n^* dan membedakan elemen unit dari elemen yang bukan unit.
 - **Cakupan:** Unit modulo n adalah kelas residu yang memiliki invers perkalian di Z_n. Himpunan unit dinyatakan sebagai Z_n^*.
 - **Kedalaman:** Z_n^* adalah himpunan semua kelas residu a dengan gcd(a, n) = 1.
-- **Istilah dan definisi:** Notasi Z_n^* untuk grup unit modulo n dan φ(n) untuk jumlah elemennya.
-- **Notasi:** Untuk n = 8, Z_8^* = {1, 3, 5, 7}. Untuk n = 12, Z_12^* = {1, 5, 7, 11}.
+- **Istilah dan definisi:** Himpunan unit Z_n^* terdiri atas kelas residu yang memiliki invers modulo n, dan jumlah elemennya ditulis φ(n).
+- **Notasi:** Notasi Z_n^* = {a ∈ Z_n : gcd(a, n) = 1} untuk himpunan unit modulo n.
 - **Persamaan atau metode:** Tulis kelas residu 0 sampai n − 1, lalu buang yang tidak relatif prima dengan n.
 - **Asumsi dan batas:** Hasil kali dua unit tetap unit, sehingga himpunan unit tertutup terhadap perkalian.
-- **Contoh penerapan:** Himpunan unit membentuk grup terhadap perkalian modular, bukan terhadap penjumlahan.
+- **Contoh penerapan:** Untuk n = 8, 3 · 3 = 9 ≡ 1, 5 · 5 = 25 ≡ 1, dan 7 · 7 = 49 ≡ 1 (mod 8), sehingga setiap unit berorde 2 dalam Z_8^*.
 - **Kesalahan umum:** Kesalahan umum adalah memasukkan elemen yang habis dibagi faktor persekutuan dengan n ke dalam Z_n^*.
 - **Keterkaitan:** Definisi grup dan sifat-sifat dasarnya dibahas pada Buku 11 Bab 1 sebagai latar konseptual.
 
@@ -30961,11 +30961,11 @@
 - **Tujuan:** Pembaca dapat memeriksa aksioma grup pada Z_n^* dan menjelaskan elemen identitas serta inversnya.
 - **Cakupan:** Z_n^* memenuhi aksioma grup: tertutup, asosiatif, memiliki identitas 1, dan setiap elemen memiliki invers.
 - **Kedalaman:** Grup Z_n^* komutatif karena perkalian bilangan bulat komutatif, dan urutannya φ(n).
-- **Istilah dan definisi:** Notasi (Z_n^*, ·) untuk grup dengan operasi perkalian modulo n.
-- **Notasi:** Dalam Z_8^*, setiap elemen memenuhi a^2 ≡ 1 (mod 8), sehingga grupnya isomorfik dengan grup Klein berorde 4.
+- **Istilah dan definisi:** Pasangan (Z_n^*, ·) adalah grup abelian: perkalian modulo n bersifat asosiatif, memiliki identitas 1, dan setiap unit memiliki invers.
+- **Notasi:** Notasi ≅ menyatakan isomorfisme; Z_8^* ≅ Z_2 × Z_2 sebagai grup Klein berorde 4.
 - **Persamaan atau metode:** Tuliskan tabel perkalian untuk Z_8^*, lalu verifikasi bahwa setiap baris dan kolom memuat identitas.
 - **Asumsi dan batas:** Struktur grup memberi informasi tentang orde elemen tanpa perlu memeriksa setiap perkalian satu per satu.
-- **Contoh penerapan:** Pembahasan ini hanya berlaku untuk perkalian modular, bukan penjumlahan modular.
+- **Contoh penerapan:** Dalam Z_8^*, 3 · 3 = 1, 3 · 5 = 7, dan 5 · 7 = 3 (mod 8), sehingga setiap unsur berorde 1 atau 2.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap Z_n^* selalu siklik. Z_8^* tidak siklik.
 - **Keterkaitan:** Aksioma grup dibahas pada Buku 11 Bab 1 dan kriteria subgrup pada Buku 11 Bab 4.
 
@@ -30978,11 +30978,11 @@
 - **Tujuan:** Pembaca dapat menghitung orde elemen dalam Z_n^* sebagai bilangan bulat positif terkecil dengan pangkat sama dengan 1.
 - **Cakupan:** Orde elemen a adalah bilangan k terkecil sehingga a^k ≡ 1 (mod n).
 - **Kedalaman:** Orde setiap elemen dalam Z_n^* membagi φ(n), sesuai teorema Lagrange untuk grup berhingga.
-- **Istilah dan definisi:** Notasi ord_n(a) untuk orde a modulo n.
-- **Notasi:** Dalam Z_12^*, ord(5) = 2 karena 5^2 = 25 ≡ 1 (mod 12) dan 5 ≢ 1 (mod 12).
+- **Istilah dan definisi:** Orde ord_n(a) dari a di Z_n^* adalah bilangan bulat positif terkecil k dengan a^k ≡ 1 (mod n).
+- **Notasi:** Notasi ord_n(a) untuk orde a modulo n.
 - **Persamaan atau metode:** Hitung pangkat a, a^2, a^3, dan seterusnya sampai mendapat 1, lalu catat jumlah langkahnya.
-- **Asumsi dan batas:** Orde suatu elemen selalu membagi jumlah elemen grup, sehingga kandidat orde dapat dibatasi.
-- **Contoh penerapan:** Orde tidak sama dengan jumlah elemen yang dihasilkan, kecuali pada kasus grup siklik tertentu.
+- **Asumsi dan batas:** Orde suatu elemen selalu membagi jumlah elemen grup, sehingga kandidat orde dapat dibatasi. Orde tidak sama dengan jumlah elemen yang dihasilkan, kecuali pada kasus grup siklik tertentu.
+- **Contoh penerapan:** Dalam Z_12^*, ord(5) = 2 karena 5^2 = 25 ≡ 1 (mod 12) dan 5 ≢ 1 (mod 12).
 - **Kesalahan umum:** Kesalahan umum adalah menganggap orde 5 di Z_12^* sama dengan 4 hanya karena φ(12) = 4.
 - **Keterkaitan:** Konsep orde elemen juga muncul pada subgrup siklik yang dibahas di Buku 11 Bab 5.
 
@@ -30995,11 +30995,11 @@
 - **Tujuan:** Pembaca dapat memakai teorema Euler untuk menyederhanakan pangkat modulo n ketika gcd(a, n) = 1.
 - **Cakupan:** Jika gcd(a, n) = 1, maka a^{φ(n)} ≡ 1 (mod n). Teorema ini merupakan generalisasi teorema kecil Fermat.
 - **Kedalaman:** Teorema Euler menyatakan bahwa pangkat φ(n) dari setiap unit modulo n sama dengan 1.
-- **Istilah dan definisi:** Notasi φ(n) untuk fungsi Euler yang menghitung bilangan kurang dari atau sama dengan n yang relatif prima dengan n.
-- **Notasi:** Untuk n = 12, φ(12) = 4. Karena 5^4 = 625 = 12 · 52 + 1, berlaku 5^4 ≡ 1 (mod 12).
+- **Istilah dan definisi:** Teorema Euler menyatakan a^{φ(n)} ≡ 1 (mod n) untuk setiap a yang relatif prima dengan n.
+- **Notasi:** Notasi φ(n) untuk fungsi Euler, yaitu banyaknya bilangan 1 ≤ k ≤ n yang relatif prima dengan n.
 - **Persamaan atau metode:** Hitung φ(n), lalu reduksi pangkat eksponen modulo φ(n) sebelum menghitung sisa pangkat.
 - **Asumsi dan batas:** Teorema Euler hanya berlaku untuk basis yang relatif prima dengan modulus.
-- **Contoh penerapan:** Eksponen dapat direduksi modulo φ(n), tetapi bukan modulo n.
+- **Contoh penerapan:** Untuk n = 12, φ(12) = 4 sehingga 5^4 ≡ 1 (mod 12), dan 5^13 ≡ 5^1 ≡ 5 (mod 12) karena 13 ≡ 1 (mod 4).
 - **Kesalahan umum:** Kesalahan umum adalah mereduksi eksponen modulo n bukan modulo φ(n).
 - **Keterkaitan:** Konsep pangkat dan reduksi eksponen juga muncul pada Buku 21 Bab 8 untuk bilangan bulat besar.
 
@@ -31012,11 +31012,11 @@
 - **Tujuan:** Pembaca dapat mencari invers dalam Z_n^* dengan algoritma Euclid yang diperluas dan memeriksa hasilnya.
 - **Cakupan:** Invers suatu unit a dalam Z_n^* diperoleh dari koefisien Bezout s pada persamaan sa + tn = 1.
 - **Kedalaman:** Invers dalam grup dihitung dengan pemetaan dari koefisien Bezout ke wakil di rentang 0 sampai n − 1.
-- **Istilah dan definisi:** Notasi a^{-1} untuk invers dan s, t untuk koefisien Bezout dari persamaan sa + tn = gcd(a, n).
-- **Notasi:** Untuk n = 12 dan a = 7, dari 7 · 7 = 49 = 4 · 12 + 1, invers 7 adalah 7.
-- **Persamaan atau metode:** Jalankan algoritma Euclid untuk a dan n, catat hasil bagi, lalu susun mundur koefisien s dan t.
-- **Asumsi dan batas:** Periksa invers dengan mengalikan a dan hasilnya, lalu ambil sisa modulo n.
-- **Contoh penerapan:** Jika gcd bukan 1, perhitungan invers harus dihentikan karena tidak ada invers.
+- **Istilah dan definisi:** Invers a^{−1} di Z_n ada tepat jika gcd(a, n) = 1. Koefisien Bezout s dan t memenuhi sa + tn = gcd(a, n).
+- **Notasi:** Notasi a^{−1} untuk invers, dan s, t untuk koefisien Bezout dari persamaan sa + tn = gcd(a, n).
+- **Persamaan atau metode:** Jalankan algoritma Euclid untuk a dan n, susun mundur koefisien s dan t, lalu periksa hasil dengan mengalikan a dan s modulo n.
+- **Asumsi dan batas:** Jika gcd bukan 1, perhitungan invers harus dihentikan karena tidak ada invers.
+- **Contoh penerapan:** Untuk n = 12 dan a = 7, 7 · 7 = 49 = 4 · 12 + 1, sehingga invers 7 adalah 7.
 - **Kesalahan umum:** Kesalahan umum adalah menggunakan koefisien t sebagai invers tanpa memastikan posisi yang benar.
 - **Keterkaitan:** Algoritma Euclid yang diperluas untuk bilangan bulat dipakai di Bab 1 buku ini, sedangkan versi polinomialnya dibahas di Buku 21 Bab 6.
 
@@ -31040,11 +31040,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa Z_p adalah medan untuk bilangan prima p dan menjelaskan syarat medan.
 - **Cakupan:** Medan adalah gelanggang komutatif dengan identitas perkalian 1 ≠ 0, di mana setiap elemen tak nol memiliki invers perkalian.
 - **Kedalaman:** Z_p adalah medan jika dan hanya jika p prima, karena setiap elemen tak nol relatif prima dengan p.
-- **Istilah dan definisi:** Notasi F_p atau GF(p) untuk medan dengan p elemen. Notasi Z_p dipakai saat struktur gelanggang ditekankan.
-- **Notasi:** Dalam Z_5, setiap elemen tak nol memiliki invers: 1^{-1} = 1, 2^{-1} = 3, 4^{-1} = 4.
+- **Istilah dan definisi:** Medan F_p adalah gelanggang Z_p dengan p prima, sehingga setiap elemen tak nolnya memiliki invers perkalian.
+- **Notasi:** Notasi F_p atau GF(p) untuk medan dengan p elemen, dan Z_p ketika struktur gelanggangnya ditekankan.
 - **Persamaan atau metode:** Periksa setiap elemen tak nol apakah memiliki invers, lalu pastikan tidak ada pembagi nol.
 - **Asumsi dan batas:** Medan memerlukan tidak ada pembagi nol, sehingga hasil kali dua elemen tak nol selalu tak nol.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan p bilangan prima dan tidak membahas kasus bilangan komposit.
+- **Contoh penerapan:** Dalam Z_5, 2^{-1} = 3 karena 2 · 3 = 6 ≡ 1 (mod 5), dan 4^{-1} = 4 karena 4 · 4 = 16 ≡ 1 (mod 5).
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap gelanggang Z_n adalah medan.
 - **Keterkaitan:** Gelanggang komutatif dan identitas perkalian dibahas pada Buku 12 Bab 3 sebagai dasar definisi medan.
 
@@ -31057,11 +31057,11 @@
 - **Tujuan:** Pembaca dapat mengidentifikasi pembagi nol dalam Z_n komposit dan menjelaskan mengapa Z_n bukan medan.
 - **Cakupan:** Pembagi nol adalah elemen tak nol a dengan b tak nol sehingga a · b = 0.
 - **Kedalaman:** Z_n bukan medan jika n komposit, karena terdapat pembagi nol dan elemen tanpa invers.
-- **Istilah dan definisi:** Notasi a | b untuk a membagi b, dan a · b ≡ 0 (mod n) untuk pembagi nol.
-- **Notasi:** Dalam Z_6, 2 · 3 = 6 ≡ 0 (mod 6), sehingga 2 dan 3 adalah pembagi nol.
+- **Istilah dan definisi:** Pembagi nol adalah elemen tak nol a yang memiliki b tak nol sehingga a · b = 0 di gelanggang.
+- **Notasi:** Notasi a | b untuk a membagi b, dan a · b ≡ 0 (mod n) untuk pasangan pembagi nol di Z_n.
 - **Persamaan atau metode:** Cari faktor persekutuan antara elemen dan modulus. Jika ada faktor bersama, elemen itu bukan unit.
-- **Asumsi dan batas:** Pembagi nol membuat hukum pembatalan gagal, sehingga pembagian tidak selalu dapat dilakukan.
-- **Contoh penerapan:** Dalam Z_p, tidak ada pembagi nol, sehingga pembatalan berlaku untuk elemen tak nol.
+- **Asumsi dan batas:** Pembagi nol membuat hukum pembatalan gagal, sehingga pembagian tidak selalu dapat dilakukan. Dalam Z_p untuk prima p tidak ada pembagi nol.
+- **Contoh penerapan:** Dalam Z_6, 2 · 3 = 6 ≡ 0 (mod 6), sehingga 2 dan 3 adalah pembagi nol.
 - **Kesalahan umum:** Kesalahan umum adalah membatalkan faktor yang sama pada persamaan modulo komposit tanpa pemeriksaan.
 - **Keterkaitan:** Hukum pembatalan dan pembagi nol dibahas pada Buku 12 Bab 3 sebagai bagian gelanggang.
 
@@ -31074,11 +31074,11 @@
 - **Tujuan:** Pembaca dapat menghitung penjumlahan, perkalian, dan pembagian di medan Z_p kecil.
 - **Cakupan:** Penjumlahan dan perkalian pada F_p dilakukan modulo p. Pembagian a / b didefinisikan sebagai a · b^{-1}.
 - **Kedalaman:** Setiap operasi pada F_p menghasilkan elemen F_p, sehingga medan tertutup terhadap operasi.
-- **Istilah dan definisi:** Notasi a / b = a · b^{-1} untuk pembagian pada F_p dengan b ≠ 0.
-- **Notasi:** Di F_7, 3 / 5 = 3 · 3 = 9 ≡ 2 (mod 7), karena invers 5 adalah 3.
+- **Istilah dan definisi:** Pembagian di medan F_p didefinisikan a / b = a · b^{−1} untuk b ≠ 0.
+- **Notasi:** Notasi a / b untuk hasil bagi di F_p, dengan b^{−1} sebagai invers b.
 - **Persamaan atau metode:** Tulis tabel penjumlahan dan perkalian, lalu cari invers setiap elemen tak nol dari tabel perkalian.
 - **Asumsi dan batas:** Pembagian dengan nol tidak terdefinisi di medan mana pun.
-- **Contoh penerapan:** Periksa hasil pembagian dengan mengalikan kembali hasilnya dengan penyebut.
+- **Contoh penerapan:** Di F_7, 5^{−1} = 3 karena 5 · 3 = 15 ≡ 1, sehingga 3 / 5 = 3 · 3 = 9 ≡ 2 (mod 7).
 - **Kesalahan umum:** Kesalahan umum adalah menghitung 3 / 5 sebagai 3 · 5 tanpa mencari invers 5.
 - **Keterkaitan:** Notasi invers modular dipakai dari Bab 1 buku ini.
 
@@ -31091,11 +31091,11 @@
 - **Tujuan:** Pembaca dapat menentukan grup perkalian F_p^* dan mencari generator sederhana untuk p kecil.
 - **Cakupan:** F_p^* = F_p ∖ {0} adalah grup perkalian terhadap operasi medan. Generator adalah elemen dengan orde p − 1.
 - **Kedalaman:** Grup F_p^* berorde p − 1 dan merupakan grup siklik, sehingga terdapat generator.
-- **Istilah dan definisi:** Notasi g untuk generator F_p^*, dan ord(g) = p − 1 untuk generator.
-- **Notasi:** Di F_7, 3 adalah generator karena 3, 2, 6, 4, 5, 1 adalah pangkat 3 berurutan dan memuat seluruh elemen tak nol.
+- **Istilah dan definisi:** Generator g dari F_p^* adalah elemen berorde p − 1, sehingga pangkatnya memuat semua elemen tak nol.
+- **Notasi:** Notasi g untuk generator F_p^*, dan ord(g) = p − 1 untuk generator.
 - **Persamaan atau metode:** Hitung pangkat g^k untuk k = 1, 2, ⋯, p − 1 dan periksa apakah semua elemen tak nol muncul.
 - **Asumsi dan batas:** Tidak semua elemen merupakan generator, sehingga pencarian generator perlu dilakukan dengan pemeriksaan.
-- **Contoh penerapan:** Keberadaan generator untuk F_p^* digunakan pada Bab 6 buku ini tentang akar satuan.
+- **Contoh penerapan:** Di F_7, 3 adalah generator karena pangkat 3^1 sampai 3^6 menghasilkan 3, 2, 6, 4, 5, 1, yaitu seluruh elemen tak nol. Konsep ini dipakai pada Bab 6 buku ini tentang akar satuan.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap elemen tak nol merupakan generator.
 - **Keterkaitan:** Konsep orde elemen dibahas juga pada Bab 2 buku ini.
 
@@ -31108,13 +31108,13 @@
 - **Tujuan:** Pembaca dapat menjelaskan mengapa medan hingga harus memiliki orde pangkat prima, dan Z_p hanya memberi orde p.
 - **Cakupan:** Orde medan hingga adalah pangkat bilangan prima q = p^m. Z_p hanya memberi medan dengan orde prima.
 - **Kedalaman:** Ukuran medan hingga memengaruhi kode dan kriptografi karena jumlah elemen menentukan ukuran simbol.
-- **Istilah dan definisi:** Notasi F_q untuk medan hingga dengan q elemen, dan q = p^m dengan p prima.
-- **Notasi:** Tidak ada medan dengan 6 elemen, karena 6 bukan pangkat bilangan prima.
-- **Persamaan atau metode:** Periksa apakah orde yang diinginkan merupakan pangkat prima. Jika tidak, medan dengan orde itu tidak ada.
+- **Istilah dan definisi:** Medan hingga F_q adalah medan dengan q elemen. Ukuran q harus berupa pangkat bilangan prima, yaitu q = p^m dengan p prima.
+- **Notasi:** Notasi F_q untuk medan hingga dengan q elemen, dan q = p^m dengan p prima.
+- **Persamaan atau metode:** Periksa apakah ukuran yang diinginkan merupakan pangkat prima. Jika tidak, medan dengan ukuran itu tidak ada.
 - **Asumsi dan batas:** Pembahasan ini tidak membuktikan keberadaan dan ketunggalan medan hingga secara umum.
-- **Contoh penerapan:** Medan F_4 dan F_8 dibangun pada Bab 4 buku ini dengan polinomial atas Z_2.
+- **Contoh penerapan:** Tidak ada medan dengan 6 elemen, karena 6 bukan pangkat bilangan prima. Medan F_4 dan F_8 dibangun pada Bab 4 buku ini dengan polinomial atas Z_2.
 - **Kesalahan umum:** Kesalahan umum adalah membangun medan dengan 6 elemen menggunakan Z_6.
-- **Keterkaitan:** Batas keberadaan medan hingga dibahas bertahap sebelum penerapan pada kode.
+- **Keterkaitan:** Konstruksi F_4 dan F_8 dilanjutkan pada Bab 4 buku ini.
 
 </details>
 
@@ -31136,11 +31136,11 @@
 - **Tujuan:** Pembaca dapat membentuk gelanggang hasil bagi F[x]/(p(x)) dan menuliskan elemennya sebagai polinomial dengan derajat lebih kecil dari derajat p.
 - **Cakupan:** Gelanggang hasil bagi F[x]/(p(x)) adalah himpunan kelas sisa modulo p(x), dengan sisa pembagian sebagai wakil.
 - **Kedalaman:** Jika p(x) berderajat m, setiap kelas ekivalen memiliki wakil berderajat kurang dari m dengan koefisien di F.
-- **Istilah dan definisi:** Notasi F[x]/(p(x)) untuk gelanggang hasil bagi, dan α untuk kelas dari x.
-- **Notasi:** Untuk p(x) = x^2 + x + 1 di F_2, wakil kelas adalah 0, 1, α, dan α + 1.
+- **Istilah dan definisi:** Gelanggang hasil bagi F[x]/(p(x)) adalah himpunan kelas kongruensi polinomial modulo p(x), dengan α sebagai kelas dari x.
+- **Notasi:** Notasi F[x]/(p(x)) untuk gelanggang hasil bagi, dan α untuk kelas dari x.
 - **Persamaan atau metode:** Bagi setiap polinomial dengan p(x), ambil sisa pembagiannya sebagai wakil, lalu operasikan wakil itu.
-- **Asumsi dan batas:** Penjumlahan dalam gelanggang hasil bagi dilakukan koefisien demi koefisien, dengan koefisien di F.
-- **Contoh penerapan:** Perkalian dilakukan dengan mengalikan polinomial lalu mengambil sisa pembagian oleh p(x).
+- **Asumsi dan batas:** Penjumlahan dalam gelanggang hasil bagi dilakukan koefisien demi koefisien, dengan koefisien di F. Pembahasan ini mengasumsikan p(x) berderajat positif.
+- **Contoh penerapan:** Untuk p(x) = x^2 + x + 1 di F_2, wakil kelasnya adalah 0, 1, α, dan α + 1, dengan α^2 = α + 1 karena x^2 ≡ x + 1 (mod p(x)).
 - **Kesalahan umum:** Kesalahan umum adalah membiarkan wakil berderajat sama atau lebih dari derajat p(x).
 - **Keterkaitan:** Gelanggang hasil bagi oleh ideal dibahas di Buku 12 Bab 9 sebagai latar umum konstruksi ini.
 
@@ -31153,13 +31153,13 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa F[x]/(p(x)) adalah medan jika dan hanya jika p(x) irreduksibel.
 - **Cakupan:** Polinomial irreduksibel adalah polinomial tak konstan yang tidak dapat ditulis sebagai hasil kali dua polinomial berderajat lebih kecil.
 - **Kedalaman:** Jika p(x) irreduksibel, setiap wakil tak nol memiliki invers di F[x]/(p(x)).
-- **Istilah dan definisi:** Notasi p(x) irreduksibel di F[x] dan F[x]/(p(x)) untuk gelanggang hasil bagi yang dimaksud.
-- **Notasi:** Untuk x^2 + x + 1 di F_2, tidak ada akar di {0, 1} karena nilainya 1 pada kedua titik, sehingga polinomial itu irreduksibel.
+- **Istilah dan definisi:** Polinomial p(x) berderajat positif disebut irreduksibel jika tidak dapat ditulis sebagai hasil kali dua polinomial berderajat positif atas F.
+- **Notasi:** Notasi p(x) irreduksibel di F[x], dan F[x]/(p(x)) adalah gelanggang hasil bagi yang dimaksud.
 - **Persamaan atau metode:** Periksa akar di F untuk polinomial berderajat dua atau tiga, karena derajat tersebut irreduksibel jika tidak ada akar.
-- **Asumsi dan batas:** Untuk derajat empat atau lebih, pemeriksaan akar saja tidak cukup dan perlu pembagian dengan polinomial berderajat lebih kecil.
-- **Contoh penerapan:** Pembahasan ini berlaku untuk polinomial atas medan F, bukan gelanggang umum.
+- **Asumsi dan batas:** Untuk derajat empat atau lebih, pemeriksaan akar saja tidak cukup dan perlu pembagian dengan polinomial berderajat lebih kecil. Pembahasan ini berlaku untuk polinomial atas medan F, bukan gelanggang umum.
+- **Contoh penerapan:** Untuk x^2 + x + 1 di F_2, nilainya 1 pada x = 0 dan x = 1, sehingga tidak ada akar dan polinomial itu irreduksibel.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap polinomial tanpa akar pasti irreduksibel untuk derajat empat atau lebih.
-- **Keterkaitan:** Irreduksibilitas dan faktorisasi polinomial dibahas di Buku 21 Bab 7 sebagai prasyarat.
+- **Keterkaitan:** Irreduksibilitas dan faktorisasi polinomial dibahas di Buku 21 Bab 7 sebagai prasyarat. Konstruksi medan hingga dengan polinomial irreduksibel dibahas lebih rinci pada Buku 14 Bab 10.
 
 </details>
 
@@ -31170,11 +31170,11 @@
 - **Tujuan:** Pembaca dapat membangun F_4 dari F_2[x]/(x^2 + x + 1) dan menghitung seluruh operasi pada empat elemennya.
 - **Cakupan:** F_4 terdiri atas 0, 1, α, dan α + 1 dengan α^2 = α + 1, dan memiliki empat elemen.
 - **Kedalaman:** Dalam F_4, α^2 = α + 1, α^3 = 1, sehingga α memiliki orde 3.
-- **Istilah dan definisi:** Notasi F_4 = {0, 1, α, α + 1} dengan aturan α^2 = α + 1.
-- **Notasi:** Invers α adalah α + 1 karena α(α + 1) = α^2 + α = (α + 1) + α = 1.
+- **Istilah dan definisi:** F_4 adalah medan dengan empat elemen {0, 1, α, α + 1} dengan aturan α^2 = α + 1.
+- **Notasi:** Notasi α untuk kelas x di F_2[x]/(x^2 + x + 1), sehingga F_4 = {0, 1, α, α + 1}.
 - **Persamaan atau metode:** Susun tabel penjumlahan dengan XOR pada koefisien, lalu tabel perkalian dengan reduksi α^2 menjadi α + 1.
-- **Asumsi dan batas:** Setiap elemen tak nol F_4 memiliki invers, sehingga F_4 adalah medan.
-- **Contoh penerapan:** Penjumlahan di F_4 mengikuti karakteristik 2, sehingga setiap elemen memiliki negatif sendiri.
+- **Asumsi dan batas:** Setiap elemen tak nol F_4 memiliki invers, sehingga F_4 adalah medan. Penjumlahan di F_4 mengikuti karakteristik 2, sehingga setiap elemen memiliki negatif sendiri.
+- **Contoh penerapan:** Invers α adalah α + 1 karena α(α + 1) = α^2 + α = (α + 1) + α = 1.
 - **Kesalahan umum:** Kesalahan umum adalah menulis α^2 sebagai elemen baru tanpa mereduksinya dengan α^2 = α + 1.
 - **Keterkaitan:** Pangkat dan orde elemen dalam medan dibahas pada Bab 6 buku ini.
 
@@ -31187,11 +31187,11 @@
 - **Tujuan:** Pembaca dapat membangun F_8 dari F_2[x]/(x^3 + x + 1) dan menunjukkan bahwa α adalah elemen primitif.
 - **Cakupan:** F_8 terdiri atas delapan kombinasi koefisien biner polinomial berderajat kurang dari 3 di atas F_2.
 - **Kedalaman:** Dalam F_8 dengan α^3 = α + 1, pangkat α^k untuk k = 0 sampai 6 memuat semua elemen tak nol.
-- **Istilah dan definisi:** Notasi α sebagai elemen primitif dengan orde 7 dalam F_8^*.
-- **Notasi:** Hitung α^3 = α + 1, α^4 = α^2 + α, α^5 = α^2 + α + 1, α^6 = α^2 + 1, dan α^7 = 1.
-- **Persamaan atau metode:** Verifikasi dengan membandingkan koefisien setiap pangkat, lalu pastikan semua tujuh elemen tak nol muncul.
-- **Asumsi dan batas:** Elemen primitif memberi representasi logaritmik untuk perkalian di F_8^*.
-- **Contoh penerapan:** Pembahasan ini hanya memakai F_8 untuk contoh kecil dan tidak mengklaim sifat umum seluruh medan.
+- **Istilah dan definisi:** Elemen primitif α dari F_8^* adalah elemen berorde 7, sehingga pangkatnya memuat seluruh elemen tak nol.
+- **Notasi:** Notasi α untuk elemen primitif dengan α^3 = α + 1 pada F_8 = F_2[x]/(x^3 + x + 1).
+- **Persamaan atau metode:** Hitung α^3 = α + 1, α^4 = α^2 + α, α^5 = α^2 + α + 1, α^6 = α^2 + 1, dan α^7 = 1, lalu pastikan ketujuh elemen tak nol muncul.
+- **Asumsi dan batas:** Elemen primitif memberi representasi logaritmik untuk perkalian di F_8^*. Pembahasan ini hanya memakai F_8 untuk contoh kecil dan tidak mengklaim sifat umum seluruh medan.
+- **Contoh penerapan:** Dalam F_8, α · α^6 = α^7 = 1, sehingga α^6 adalah invers α.
 - **Kesalahan umum:** Kesalahan umum adalah menulis α^4 sebagai elemen baru tanpa mereduksinya dengan α^3 = α + 1.
 - **Keterkaitan:** Konsep elemen primitif terhubung dengan grup siklik pada Buku 11 Bab 5.
 
@@ -31204,11 +31204,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa gelanggang hasil bagi oleh ideal maksimal adalah medan.
 - **Cakupan:** Ideal maksimal adalah ideal sejati yang tidak termuat dalam ideal sejati lain. Untuk polinomial, ideal yang dibangkitkan oleh polinomial irreduksibel bersifat maksimal.
 - **Kedalaman:** Jika I adalah ideal maksimal, maka gelanggang hasil bagi R/I adalah medan.
-- **Istilah dan definisi:** Notasi R/I untuk gelanggang hasil bagi, dan (p(x)) untuk ideal yang dibangkitkan oleh p(x).
-- **Notasi:** Untuk R = F_2[x] dan p(x) = x^3 + x + 1, ideal (p(x)) bersifat maksimal sehingga R/(p(x)) adalah F_8.
+- **Istilah dan definisi:** Ideal I disebut maksimal jika tidak ada ideal lain di antara I dan gelanggang. Pada F[x], ideal (p(x)) maksimal jika dan hanya jika p(x) irreduksibel.
+- **Notasi:** Notasi R/I untuk gelanggang hasil bagi, dan (p(x)) untuk ideal yang dibangkitkan oleh p(x).
 - **Persamaan atau metode:** Periksa bahwa ideal yang dihasilkan oleh polinomial irreduksibel tidak memuat konstanta tak nol, lalu simpulkan maksimalitas.
 - **Asumsi dan batas:** Hubungan ideal maksimal dan medan bergantung pada gelanggang komutatif dengan identitas.
-- **Contoh penerapan:** Pembahasan ini tidak membuktikan maksimalitas untuk semua gelanggang.
+- **Contoh penerapan:** Untuk R = F_2[x] dan p(x) = x^3 + x + 1, ideal (p(x)) maksimal sehingga R/(p(x)) adalah F_8 dengan 8 elemen.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap ideal yang dibangkitkan polinomial menghasilkan medan.
 - **Keterkaitan:** Ideal prima dan maksimal sebagai pengantar dibahas di Buku 12 Bab 14.
 
@@ -31232,13 +31232,13 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial tak nol berderajat d atas medan memiliki paling banyak d akar.
 - **Cakupan:** Akar polinomial f di medan F adalah elemen a di F sehingga f(a) = 0.
 - **Kedalaman:** Polinomial tak nol berderajat d memiliki paling banyak d akar di medan mana pun.
-- **Istilah dan definisi:** Notasi f(a) untuk nilai polinomial f di titik a, dan Z(f) untuk himpunan akarnya di F.
-- **Notasi:** Untuk f(x) = x^2 + x + 1 atas F_2, tidak ada akar karena f(0) = f(1) = 1. Atas F_4, f memiliki dua akar, yaitu α dan α + 1.
+- **Istilah dan definisi:** Akar polinomial f di F adalah elemen a ∈ F dengan f(a) = 0. Himpunan akarnya dinotasikan Z(f).
+- **Notasi:** Notasi f(a) untuk nilai polinomial f di titik a, dan Z(f) untuk himpunan akarnya di F.
 - **Persamaan atau metode:** Hitung nilai f pada semua elemen medan, lalu hitung jumlah akar yang diperoleh.
-- **Asumsi dan batas:** Batas derajat berlaku untuk polinomial atas medan, bukan untuk gelanggang umum seperti Z_6.
-- **Contoh penerapan:** Di Z_8, polinomial x^2 − 1 memiliki empat akar, yaitu 1, 3, 5, dan 7, sehingga batas derajat tidak berlaku di gelanggang komposit.
+- **Asumsi dan batas:** Batas derajat berlaku untuk polinomial atas medan, bukan untuk gelanggang umum: di Z_8, x^2 − 1 memiliki empat akar, yaitu 1, 3, 5, dan 7.
+- **Contoh penerapan:** Untuk f(x) = x^2 + x + 1 atas F_2, tidak ada akar karena f(0) = f(1) = 1. Atas F_4, f memiliki dua akar, yaitu α dan α + 1.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap polinomial berderajat d selalu memiliki d akar di medan hingga.
-- **Keterkaitan:** Hubungan antara akar dan faktor linear dibahas pada Buku 21 Bab 4 sebagai pengantar.
+- **Keterkaitan:** Hubungan antara akar dan faktor linear dibahas pada Buku 03 Bab 7 sebagai pengantar.
 
 </details>
 
@@ -31249,11 +31249,11 @@
 - **Tujuan:** Pembaca dapat memfaktorkan polinomial kecil atas F_2 dengan memeriksa akar dan pembagian oleh polinomial irreduksibel.
 - **Cakupan:** Faktorisasi polinomial atas F_2 adalah penulisan sebagai hasil kali polinomial irreduksibel dengan koefisien di F_2.
 - **Kedalaman:** Setiap polinomial atas F_2 dapat difaktorkan secara tunggal sampai urutan dan konstanta, karena F_2 adalah medan.
-- **Istilah dan definisi:** Notasi f(x) = f_1(x) f_2(x) ⋯ f_k(x) untuk faktorisasi ke polinomial irreduksibel.
-- **Notasi:** Untuk x^4 + x = x(x + 1)(x^2 + x + 1) atas F_2, dengan memeriksa hasil kali faktor.
+- **Istilah dan definisi:** Setiap polinomial tak nol atas F_2 dapat difaktorkan secara tunggal, hingga urutan faktor, menjadi hasil kali polinomial irreduksibel.
+- **Notasi:** Notasi f(x) = f_1(x) f_2(x) ⋯ f_k(x) untuk faktorisasi ke polinomial irreduksibel.
 - **Persamaan atau metode:** Cari akar 0 dan 1 untuk faktor linear, lalu bagi polinomial dengan faktor yang ditemukan.
 - **Asumsi dan batas:** Sisa faktor berderajat dua atau tiga diperiksa dengan membuktikan tidak ada akar di F_2.
-- **Contoh penerapan:** Hasil faktorisasi selalu bisa diverifikasi dengan mengalikan kembali faktor-faktornya.
+- **Contoh penerapan:** Untuk x^4 + x atas F_2, x^4 + x = x(x + 1)(x^2 + x + 1). Hasil faktorisasi selalu bisa diverifikasi dengan mengalikan kembali faktor-faktornya.
 - **Kesalahan umum:** Kesalahan umum adalah melupakan faktor pangkat berulang dalam faktorisasi.
 - **Keterkaitan:** Faktorisasi lanjutan dan uji irreduksibilitas dibahas di Buku 21 Bab 7.
 
@@ -31266,11 +31266,11 @@
 - **Tujuan:** Pembaca dapat menghitung pembagian dan gcd polinomial atas F_2 dengan algoritma Euclid.
 - **Cakupan:** Algoritma pembagian polinomial atas F_2 menghasilkan hasil bagi dan sisa dengan derajat sisa lebih kecil dari pembagi.
 - **Kedalaman:** Gcd polinomial atas medan dihitung dengan algoritma Euclid dan ditentukan sampai faktor konstanta tak nol.
-- **Istilah dan definisi:** Notasi gcd(f, g) untuk pembagi persekutuan terbesar, dan f = q g + r untuk pembagian dengan sisa r.
-- **Notasi:** Untuk x^3 + 1 = (x + 1)(x^2 + x + 1), dibagi x + 1 memberi sisa 0. Pada F_2, x^2 + 1 = (x + 1)^2 dan gcd(x^2 + 1, x^3 + 1) = x + 1.
+- **Istilah dan definisi:** Gcd(f, g) adalah polinomial monik terbesar yang membagi f dan g. Pembagian dengan sisa menulis f = q g + r dengan deg r < deg g.
+- **Notasi:** Notasi gcd(f, g) untuk pembagi persekutuan terbesar, dan q serta r untuk hasil bagi dan sisa pembagian.
 - **Persamaan atau metode:** Lakukan pembagian bertahap, ganti pasangan (f, g) menjadi (g, r), dan ulangi sampai sisa nol.
 - **Asumsi dan batas:** Pembagi persekutuan dicek dengan membagi f dan g oleh hasil gcd yang diperoleh.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan koefisien di medan F sehingga pembagian dengan koefisien utama tak nol selalu mungkin.
+- **Contoh penerapan:** Untuk x^3 + 1 = (x + 1)(x^2 + x + 1) atas F_2, pembagian x^3 + 1 oleh x + 1 memberi q = x^2 + x + 1 dan r = 0. Pada F_2, gcd(x^2 + 1, x^2 + x) = x + 1.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung pembagian dengan koefisien seolah di bilangan bulat tanpa aturan medan.
 - **Keterkaitan:** Algoritma Euclid untuk polinomial dibahas di Buku 21 Bab 6.
 
@@ -31283,11 +31283,11 @@
 - **Tujuan:** Pembaca dapat memeriksa apakah polinomial kuadrat bebas dan menjelaskan hubungannya dengan akar berganda.
 - **Cakupan:** Polinomial kuadrat bebas tidak memiliki faktor kuadrat, yaitu tidak ada faktor g dengan g^2 membagi f.
 - **Kedalaman:** Pada medan berkarakteristik nol, polinomial f kuadrat bebas jika gcd(f, f') = 1.
-- **Istilah dan definisi:** Notasi f' untuk turunan formal polinomial f.
-- **Notasi:** Untuk x^2 + 1 = (x + 1)^2 atas F_2, turunan formalnya 2x + 0 = 0, sehingga pengujian dengan turunan tidak memberi informasi tentang akar berganda di kasus ini.
-- **Persamaan atau metode:** Periksa faktor kuadrat dengan menghitung gcd f dan turunan formal, dan pertimbangkan karakteristik medan.
-- **Asumsi dan batas:** Pada karakteristik kecil, turunan formal dapat nol untuk polinomial yang tidak nol, sehingga pengujian harus hati-hati.
-- **Contoh penerapan:** Pembahasan ini hanya memberi batas pengantar dan tidak membahas pembuktian lengkap untuk semua karakteristik.
+- **Istilah dan definisi:** Turunan formal f' dari polinomial f didefinisikan dengan aturan turunan biasa pada koefisiennya. Polinomial kuadrat bebas tidak memiliki faktor yang berulang.
+- **Notasi:** Notasi f' untuk turunan formal polinomial f dan gcd(f, f') untuk pembagi persekutuan terbesar keduanya.
+- **Persamaan atau metode:** Hitung gcd(f, f') dan periksa karakteristik medan. Jika gcd(f, f') ≠ 1, f tidak kuadrat bebas.
+- **Asumsi dan batas:** Pada medan hingga, gcd(f, f') ≠ 1 hanya terjadi jika f memiliki faktor berulang, karena turunan polinomial irreduksibel tidak nol. Pembahasan ini tidak membahas pembuktian lengkap untuk semua karakteristik.
+- **Contoh penerapan:** Untuk x^2 + 1 = (x + 1)^2 atas F_2, turunan formalnya 2x + 0 = 0, sehingga gcd(f, f') = f ≠ 1 dan f tidak kuadrat bebas.
 - **Kesalahan umum:** Kesalahan umum adalah menggunakan turunan formal tanpa memperhatikan karakteristik medan.
 - **Keterkaitan:** Hubungan akar berganda dan sensitivitas numerik dibahas pada Buku 21 Bab 13.
 
@@ -31300,11 +31300,11 @@
 - **Tujuan:** Pembaca dapat memfaktorkan x^n − 1 untuk n kecil atas F_2 dan memakai hasilnya pada pembahasan kode siklik.
 - **Cakupan:** Polinomial x^n − 1 atas F memiliki faktor linear x − 1 dan dapat memiliki faktor irreduksibel lain.
 - **Kedalaman:** Polinomial x^n − 1 selalu memiliki faktor x − 1 karena 1^n − 1 = 0 di medan.
-- **Istilah dan definisi:** Notasi x^n − 1 untuk polinomial pembagi siklik dengan panjang n.
-- **Notasi:** Untuk n = 3 atas F_2, x^3 + 1 = (x + 1)(x^2 + x + 1), sedangkan x^7 + 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1).
+- **Istilah dan definisi:** Polinomial x^n − 1 atas F_2 menjadi dasar kode siklik panjang n, karena faktor-faktornya menentukan polinomial pembangkit kode siklik.
+- **Notasi:** Notasi x^n − 1 untuk polinomial pembagi siklik dengan panjang n. Atas F_2, tanda − sama dengan +.
 - **Persamaan atau metode:** Bagi x^n − 1 dengan faktor x − 1, lalu periksa sisa hasil bagi untuk faktor irreduksibel berikutnya.
-- **Asumsi dan batas:** Hasil faktorisasi dapat dicek dengan mengalikan semua faktor kembali.
-- **Contoh penerapan:** Untuk n genap atas F_2, x^n + 1 = (x^{n/2} + 1)^2 sehingga tidak kuadrat bebas.
+- **Asumsi dan batas:** Untuk n genap atas F_2, x^n + 1 = (x^{n/2} + 1)^2 sehingga x^n + 1 tidak kuadrat bebas. Hasil faktorisasi dapat dicek dengan mengalikan semua faktor kembali.
+- **Contoh penerapan:** Untuk n = 3 atas F_2, x^3 + 1 = (x + 1)(x^2 + x + 1), sedangkan untuk n = 7, x^7 + 1 = (x + 1)(x^3 + x + 1)(x^3 + x^2 + 1).
 - **Kesalahan umum:** Kesalahan umum adalah menganggap x^n − 1 selalu irreduksibel untuk n prima. Contoh x^7 − 1 atas F_2 sudah menunjukkan hal sebaliknya.
 - **Keterkaitan:** Pemakaian x^n − 1 pada kode siklik dibahas di Bab 10 buku ini.
 
@@ -31328,12 +31328,12 @@
 - **Tujuan:** Pembaca dapat menentukan akar satuan ke-n di medan F dengan mencari elemen yang memenuhi x^n = 1.
 - **Cakupan:** Akar satuan ke-n adalah elemen x di F dengan x^n = 1. Himpunan akar satuan ke-n membentuk grup terhadap perkalian.
 - **Kedalaman:** Akar satuan ke-n di medan F merupakan himpunan bagian grup perkalian F^*.
-- **Istilah dan definisi:** Notasi μ_n(F) untuk himpunan akar satuan ke-n di F.
-- **Notasi:** Di F_7, akar satuan ke-3 adalah 1, 2, dan 4 karena 2^3 = 8 ≡ 1 dan 4^3 = 64 ≡ 1 (mod 7).
-- **Persamaan atau metode:** Cari elemen x di F dengan x^n − 1 = 0, lalu periksa semua kandidat secara langsung untuk medan kecil.
-- **Asumsi dan batas:** Jumlah akar satuan ke-n di medan terbatas oleh n karena polinomial x^n − 1 berderajat n.
-- **Contoh penerapan:** Kesalahan umum adalah mengira akar satuan selalu berjumlah n di setiap medan.
-- **Kesalahan umum:** Konsep grup perkalian dan orde elemen dibahas pada Bab 2 buku ini.
+- **Istilah dan definisi:** Akar satuan ke-n di F adalah elemen x ∈ F dengan x^n = 1. Himpunannya dinotasikan μ_n(F).
+- **Notasi:** Notasi μ_n(F) untuk himpunan akar satuan ke-n di F.
+- **Persamaan atau metode:** Cari elemen x di F dengan x^n = 1, lalu periksa semua kandidat secara langsung untuk medan kecil.
+- **Asumsi dan batas:** Jumlah akar satuan ke-n di medan terbatas dibatasi oleh n karena polinomial x^n − 1 berderajat n, dan jumlah itu tidak selalu sama dengan n.
+- **Contoh penerapan:** Di F_7, akar satuan ke-3 adalah 1, 2, dan 4 karena 2^3 = 8 ≡ 1 dan 4^3 = 64 ≡ 1 (mod 7). Di F_7, akar satuan ke-6 adalah seluruh elemen tak nol.
+- **Kesalahan umum:** Kesalahan umum adalah mengira setiap n memiliki akar satuan ke-n di setiap medan hingga; akar itu ada hanya jika n membagi q − 1.
 - **Keterkaitan:** Unit dalam gelanggang dibahas pada Buku 12 Bab 5 sebagai pembanding istilah akar satuan.
 
 </details>
@@ -31345,11 +31345,11 @@
 - **Tujuan:** Pembaca dapat menghitung orde elemen dalam F_q^* dan menjelaskan bahwa orde setiap elemen membagi q − 1.
 - **Cakupan:** Orde elemen a di F_q^* adalah bilangan terkecil k sehingga a^k = 1.
 - **Kedalaman:** Orde setiap elemen di F_q^* membagi q − 1, sesuai teorema Lagrange pada grup berhingga.
-- **Istilah dan definisi:** Notasi ord(a) untuk orde elemen a di F_q^*.
-- **Notasi:** Di F_7^*, elemen 6 berorde 2, elemen 2 dan 4 berorde 3, dan elemen 3 berorde 6.
-- **Persamaan atau metode:** Hitung pangkat a sampai mendapat 1 dan pastikan orde membagi q − 1.
-- **Asumsi dan batas:** Orde dapat dibatasi sebelum perhitungan dengan memeriksa pembagi q − 1.
-- **Contoh penerapan:** Hasil orde tidak berlaku untuk gelanggang komposit tanpa struktur medan.
+- **Istilah dan definisi:** Orde elemen a di F_q^* adalah bilangan bulat positif terkecil k dengan a^k = 1.
+- **Notasi:** Notasi ord(a) untuk orde elemen a di F_q^*.
+- **Persamaan atau metode:** Hitung pangkat a sampai mendapat 1, dan pastikan orde membagi q − 1.
+- **Asumsi dan batas:** Orde dapat dibatasi sebelum perhitungan dengan memeriksa pembagi q − 1. Hasil ini hanya berlaku pada medan, tidak untuk gelanggang komposit tanpa struktur medan.
+- **Contoh penerapan:** Di F_7^*, elemen 6 berorde 2, elemen 2 dan 4 berorde 3, dan elemen 3 berorde 6.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung orde tanpa memeriksa bahwa pangkat pertama yang bernilai 1 adalah pangkat terkecil.
 - **Keterkaitan:** Konsep grup dan subgrup dibahas pada Buku 11 Bab 4 sebagai rujukan.
 
@@ -31362,11 +31362,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa F_q^* adalah grup siklik dan mencari generatornya untuk q kecil.
 - **Cakupan:** Grup siklik adalah grup yang dibangkitkan oleh satu elemen. Pada F_q^*, elemen itu disebut generator.
 - **Kedalaman:** Grup perkalian F_q^* adalah siklik, sehingga memiliki generator dengan orde q − 1.
-- **Istilah dan definisi:** Notasi ⟨g⟩ untuk grup yang dibangkitkan oleh g.
-- **Notasi:** Di F_7^*, 3 adalah generator karena pangkatnya memuat semua elemen tak nol.
+- **Istilah dan definisi:** Grup siklik ⟨g⟩ adalah himpunan semua pangkat g^k. Jika ⟨g⟩ memuat seluruh elemen tak nol F_q^*, g disebut generator.
+- **Notasi:** Notasi ⟨g⟩ untuk grup yang dibangkitkan oleh g.
 - **Persamaan atau metode:** Tuliskan pangkat g^k sampai k = q − 2, lalu periksa apakah semua elemen tak nol muncul.
 - **Asumsi dan batas:** Tidak semua elemen merupakan generator, sehingga pemeriksaan orde diperlukan untuk memastikan.
-- **Contoh penerapan:** Keberadaan generator memungkinkan representasi logaritmik perkalian di medan.
+- **Contoh penerapan:** Di F_7^*, 3 adalah generator sehingga ⟨3⟩ = F_7^*. Keberadaan generator memungkinkan representasi logaritmik perkalian di medan.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap grup perkalian medan hingga selalu bukan siklik.
 - **Keterkaitan:** Subgrup siklik dan orde elemen dibahas pada Buku 11 Bab 5.
 
@@ -31379,11 +31379,11 @@
 - **Tujuan:** Pembaca dapat menentukan akar satuan dalam F_4 dan F_8 dan menghubungkannya dengan orde elemen.
 - **Cakupan:** Akar satuan ke-3 di F_4 adalah seluruh elemen tak nol F_4 karena setiap elemen tak nol memenuhi x^3 = 1.
 - **Kedalaman:** Dalam F_8, akar satuan ke-7 adalah seluruh elemen tak nol karena α^7 = 1 dan F_8^* berorde 7.
-- **Istilah dan definisi:** Notasi α^3 = 1 di F_4 dan α^7 = 1 di F_8 untuk elemen primitif masing-masing medan.
-- **Notasi:** Dalam F_4, α^3 = 1 karena α^2 = α + 1, sehingga α^3 = α(α + 1) = α^2 + α = 1.
+- **Istilah dan definisi:** Elemen primitif suatu medan hingga adalah elemen yang orde-nya sama dengan q − 1, sehingga pangkatnya memuat semua elemen tak nol.
+- **Notasi:** Notasi α^3 = 1 di F_4 dan α^7 = 1 di F_8 untuk elemen primitif masing-masing medan.
 - **Persamaan atau metode:** Hitung pangkat elemen primitif, lalu catat pangkat pertama yang bernilai 1.
-- **Asumsi dan batas:** Akar satuan ke-n di medan dengan q − 1 habis dibagi n jika ada elemen berorde n.
-- **Contoh penerapan:** Pembahasan ini hanya memakai medan kecil dan tidak membahas akar satuan dalam medan dengan karakteristik lain.
+- **Asumsi dan batas:** Akar satuan ke-n di medan dengan q − 1 habis dibagi n jika ada elemen berorde n. Pembahasan ini hanya memakai medan kecil dan tidak membahas akar satuan dalam medan dengan karakteristik lain.
+- **Contoh penerapan:** Dalam F_4, α^3 = 1 karena α^2 = α + 1, sehingga α^3 = α(α + 1) = α^2 + α = 1.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap α^3 = 1 di F_8, padahal di sana α^3 = α + 1.
 - **Keterkaitan:** Konstruksi F_4 dan F_8 dibahas pada Bab 4 buku ini.
 
@@ -31396,11 +31396,11 @@
 - **Tujuan:** Pembaca dapat menghubungkan akar satuan dengan faktorisasi x^n − 1 yang dipakai pada kode siklik.
 - **Cakupan:** Akar satuan ke-n adalah akar dari x^n − 1, sehingga faktorisasi x^n − 1 menunjukkan akar yang tersedia.
 - **Kedalaman:** Jika n dan ukuran medan saling prima, akar satuan ke-n terdapat dalam perluasan medan yang sesuai.
-- **Istilah dan definisi:** Notasi x^n − 1 = ∏ (x − β) untuk akar β yang dipilih dari medan perluasan.
-- **Notasi:** Untuk n = 7 atas F_2, akar satuan ke-7 ada di F_8, dan faktorisasi x^7 − 1 mencerminkan pangkat α.
+- **Istilah dan definisi:** Polinomial x^n − 1 dapat difaktorkan menjadi hasil kali faktor linear atas medan perluasan yang memuat akar satuan ke-n.
+- **Notasi:** Notasi β untuk akar satuan ke-n di medan perluasan, dengan β^n = 1.
 - **Persamaan atau metode:** Pilih perluasan medan yang memuat akar satuan ke-n, lalu faktorkan x^n − 1 dalam perluasan itu.
 - **Asumsi dan batas:** Keberadaan akar satuan pada medan perluasan bergantung pada ukuran medan dan n.
-- **Contoh penerapan:** Pembahasan ini tidak membuktikan kondisi keberadaan akar satuan untuk semua n dan q.
+- **Contoh penerapan:** Untuk n = 7 atas F_2, x^7 − 1 = (x − 1)(x^3 + x + 1)(x^3 + x^2 + 1), dengan akar-akarnya berada di F_8.
 - **Kesalahan umum:** Kesalahan umum adalah mencari akar satuan ke-7 di F_2 saja, padahal akarnya berada di F_8.
 - **Keterkaitan:** Penerapan akar satuan pada kode siklik dibahas di Bab 10 buku ini.
 
@@ -31424,13 +31424,13 @@
 - **Tujuan:** Pembaca dapat menjelaskan kode linear sebagai subruang vektor atas medan F berdimensi k dalam F^n.
 - **Cakupan:** Kode linear [n, k] atas F adalah subruang berdimensi k dari F^n. Elemennya disebut kodeword.
 - **Kedalaman:** Kode linear tertutup terhadap penjumlahan vektor dan perkalian skalar di F.
-- **Istilah dan definisi:** Notasi C ⊆ F^n untuk kode, dan [n, k] untuk panjang n dan dimensi k. Laju kode adalah k/n.
-- **Notasi:** Kode dengan kodeword {000, 101, 011, 110} atas F_2 adalah kode linear [3, 2] karena tertutup terhadap penjumlahan.
+- **Istilah dan definisi:** Kode linear C ⊆ F^n adalah subruang vektor dari F^n. Dimensi k kode disebut kode [n, k].
+- **Notasi:** Notasi C ⊆ F^n untuk kode, [n, k] untuk panjang n dan dimensi k, serta k/n untuk laju kode.
 - **Persamaan atau metode:** Periksa apakah himpunan kodeword memuat vektor nol dan tertutup terhadap penjumlahan serta perkalian skalar.
-- **Asumsi dan batas:** Kode yang tidak tertutup terhadap penjumlahan bukan kode linear, walaupun himpunannya mungkin berukuran sama.
-- **Contoh penerapan:** Pembahasan ini hanya memakai medan hingga F sebagai alfabet kode.
+- **Asumsi dan batas:** Kode yang tidak tertutup terhadap penjumlahan bukan kode linear, walaupun himpunannya mungkin berukuran sama. Pembahasan ini hanya memakai medan hingga F sebagai alfabet kode.
+- **Contoh penerapan:** Kode {000, 101, 011, 110} atas F_2 adalah kode linear [3, 2] karena tertutup terhadap penjumlahan: 101 + 011 = 110.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap himpunan vektor berukuran 2^k atas F_2 otomatis merupakan kode linear.
-- **Keterkaitan:** Ruang vektor dan dimensi dibahas pada Buku 06 Bab 9 melalui rank matriks sebagai latar.
+- **Keterkaitan:** Ruang vektor dan dimensi dibahas pada Buku 14 Bab 3 sebagai latar. latar.
 
 </details>
 
@@ -31441,11 +31441,11 @@
 - **Tujuan:** Pembaca dapat menyusun matriks generator G dari basis kode linear dan menghasilkan kodeword dari pesan u.
 - **Cakupan:** Matriks generator G berukuran k × n yang barisnya membentuk basis kode.
 - **Kedalaman:** Setiap kodeword c dapat ditulis sebagai c = uG untuk pesan u di F^k.
-- **Istilah dan definisi:** Notasi G untuk matriks generator dan u untuk vektor pesan berdimensi k.
-- **Notasi:** Untuk G = [[1, 0, 1], [0, 1, 1]] atas F_2, pesan u = (1, 1) menghasilkan c = (1, 1, 0).
+- **Istilah dan definisi:** Matriks generator G dari kode linear C adalah matriks k × n yang barisnya membentuk basis C.
+- **Notasi:** Notasi G untuk matriks generator dan u untuk vektor pesan berdimensi k.
 - **Persamaan atau metode:** Kalikan u dengan G dengan aturan perkalian matriks, lalu hitung hasil setiap entri modulo medan.
-- **Asumsi dan batas:** Matriks G harus memiliki rank k agar barisnya bebas linear dan membentuk basis.
-- **Contoh penerapan:** Matriks generator tidak unik; dua matriks generator berbeda dapat menghasilkan kode yang sama.
+- **Asumsi dan batas:** Matriks G harus memiliki rank k agar barisnya bebas linear dan membentuk basis. Matriks generator tidak unik; dua matriks generator berbeda dapat menghasilkan kode yang sama.
+- **Contoh penerapan:** Untuk G = [[1, 0, 1], [0, 1, 1]] atas F_2 dan pesan u = (1, 1), codeword c = uG = (1, 1, 0).
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap matriks k × n menghasilkan kode berdimensi k tanpa memeriksa rank.
 - **Keterkaitan:** Perkalian matriks dengan vektor dibahas pada Buku 06 Bab 3 sebagai pembanding.
 
@@ -31458,11 +31458,11 @@
 - **Tujuan:** Pembaca dapat mengubah matriks generator menjadi bentuk standar [I_k | P] dan mengenali kode sistematis.
 - **Cakupan:** Bentuk standar matriks generator adalah [I_k | P], dengan I_k matriks identitas berukuran k.
 - **Kedalaman:** Kode sistematis memiliki k koordinat yang secara langsung memuat pesan.
-- **Istilah dan definisi:** Notasi I_k untuk matriks identitas k × k dan P untuk blok paritas berukuran k × (n − k).
-- **Notasi:** Untuk G = [[1, 0, 1], [0, 1, 1]], bentuk standar sudah tercapai dengan P = (1, 1)^T.
+- **Istilah dan definisi:** Bentuk standar matriks generator adalah G = [I_k | P], dengan I_k matriks identitas k × k dan P blok paritas berukuran k × (n − k). Kode dengan bentuk ini disebut sistematis.
+- **Notasi:** Notasi I_k untuk matriks identitas k × k dan P untuk blok paritas berukuran k × (n − k).
 - **Persamaan atau metode:** Lakukan operasi baris elementer pada G untuk mendapatkan blok identitas di kiri, lalu baca blok P di kanan.
-- **Asumsi dan batas:** Pertukaran kolom dapat mengubah kode menjadi ekuivalen, tetapi bentuk pesan pada koordinat berubah.
-- **Contoh penerapan:** Operasi baris tidak mengubah kode yang dihasilkan, karena hanya mengganti basis.
+- **Asumsi dan batas:** Pertukaran kolom dapat mengubah kode menjadi ekuivalen, tetapi urutan koordinat pesan pada codeword ikut berubah. Operasi baris tidak mengubah kode yang dihasilkan, karena hanya mengganti basis.
+- **Contoh penerapan:** Untuk G = [[1, 0, 1], [0, 1, 1]], bentuk standar sudah tercapai dengan P = (1, 1)^T.
 - **Kesalahan umum:** Kesalahan umum adalah melakukan operasi kolom pada G tanpa mengubah urutan koordinat kodeword.
 - **Keterkaitan:** Operasi baris elementer dibahas pada Buku 06 Bab 6 sebagai alat dasar.
 
@@ -31475,11 +31475,11 @@
 - **Tujuan:** Pembaca dapat menghitung jarak minimum kode linear dengan memeriksa bobot kodeword tak nol.
 - **Cakupan:** Jarak minimum d dari kode linear adalah bobot minimum kodeword tak nol.
 - **Kedalaman:** Pada kode linear, jarak minimum sama dengan bobot minimum kodeword tak nol, sehingga tidak perlu membandingkan semua pasangan.
-- **Istilah dan definisi:** Notasi d(C) atau d untuk jarak minimum, dan wt(c) untuk bobot Hamming kodeword c.
-- **Notasi:** Untuk kode dengan G = [[1, 0, 1], [0, 1, 1]], bobot kodeword tak nol adalah 2, 2, dan 2, sehingga d = 2.
+- **Istilah dan definisi:** Jarak minimum d dari kode adalah bobot minimum kodeword tak nol. Bobot Hamming wt(c) adalah banyaknya koordinat tak nol pada c.
+- **Notasi:** Notasi d(C) atau d untuk jarak minimum, dan wt(c) untuk bobot Hamming kodeword c.
 - **Persamaan atau metode:** Hitung bobot setiap kodeword tak nol, lalu ambil nilai minimumnya sebagai jarak minimum kode.
-- **Asumsi dan batas:** Untuk k besar, daftar seluruh kodeword menjadi mahal, sehingga pemeriksaan bobot perlu dibatasi.
-- **Contoh penerapan:** Hasil ini hanya berlaku untuk kode linear. Kode tidak linear memerlukan perhitungan jarak antar pasangan.
+- **Asumsi dan batas:** Untuk k besar, daftar seluruh kodeword menjadi mahal, sehingga pemeriksaan bobot perlu dibatasi. Hasil ini hanya berlaku untuk kode linear; kode tidak linear memerlukan perhitungan jarak antar pasangan.
+- **Contoh penerapan:** Untuk kode dengan G = [[1, 0, 1], [0, 1, 1]], bobot kodeword tak nol adalah 2, 2, dan 2, sehingga d = 2.
 - **Kesalahan umum:** Kesalahan umum adalah membandingkan jarak minimum hanya dari beberapa kodeword tanpa memeriksa semuanya.
 - **Keterkaitan:** Konsep jarak Hamming dibahas lebih lanjut pada Bab 9 buku ini.
 
@@ -31492,11 +31492,11 @@
 - **Tujuan:** Pembaca dapat membangun kode linear kecil dari matriks generator dan menjelaskan parameter [n, k, d]-nya.
 - **Cakupan:** Parameter [n, k, d] merangkum panjang, dimensi, dan jarak minimum kode linear.
 - **Kedalaman:** Kode Hamming [7, 4, 3] atas F_2 memiliki matriks generator berukuran 4 × 7 dan jarak minimum 3.
-- **Istilah dan definisi:** Notasi [n, k, d] untuk parameter kode linear atas medan dengan q elemen, dengan q dinyatakan jika tidak jelas.
-- **Notasi:** Untuk kode [7, 4, 3], rate-nya adalah 4/7, dan kode itu dapat mengoreksi satu kesalahan.
+- **Istilah dan definisi:** Kode linear [n, k, d] atas medan dengan q elemen memiliki panjang n, dimensi k, dan jarak minimum d.
+- **Notasi:** Notasi R = k/n untuk laju kode linear [n, k, d].
 - **Persamaan atau metode:** Susun G dengan bentuk standar, hitung semua kodeword dari 16 pesan, lalu verifikasi bobot minimum.
 - **Asumsi dan batas:** Konstruksi kode dapat dicek dengan membandingkan parameter yang dihitung dan parameter yang diklaim.
-- **Contoh penerapan:** Pembahasan ini tidak mengklaim bahwa kode kecil cocok untuk penerapan nyata tanpa analisis tambahan.
+- **Contoh penerapan:** Untuk kode Hamming [7, 4, 3], laju 4/7 dan d = 3, sehingga satu kesalahan dapat dikoreksi karena ⌊(3 − 1)/2⌋ = 1.
 - **Kesalahan umum:** Kesalahan umum adalah menulis parameter [n, k, d] tanpa memeriksa salah satu nilainya dengan perhitungan.
 - **Keterkaitan:** Kode Hamming dan koreksi kesalahan dibahas lebih lanjut pada Bab 9 buku ini.
 
@@ -31520,11 +31520,11 @@
 - **Tujuan:** Pembaca dapat menyusun matriks pemeriksa paritas H yang memenuhi G H^T = 0 untuk kode linear.
 - **Cakupan:** Matriks pemeriksa paritas H berukuran (n − k) × n dengan semua kodeword c memenuhi c H^T = 0.
 - **Kedalaman:** Kode linear adalah himpunan semua vektor c dengan c H^T = 0, sehingga H menentukan kode yang sama.
-- **Istilah dan definisi:** Notasi H untuk matriks pemeriksa paritas dan H^T untuk transposnya.
-- **Notasi:** Untuk G = [[1, 0, 1], [0, 1, 1]] atas F_2, H = [1 1 1] memenuhi G H^T = 0 karena setiap baris G memiliki bobot genap.
-- **Persamaan atau metode:** Bentuk H dari bentuk standar G = [I_k | P] dengan H = [P^T | I_{n−k}] pada F_2.
-- **Asumsi dan batas:** Periksa setiap baris G terhadap H. Jika hasilnya nol, H benar untuk kode itu.
-- **Contoh penerapan:** H tidak unik. Pengubahan basis H menghasilkan matriks pemeriksa lain untuk kode yang sama.
+- **Istilah dan definisi:** Matriks pemeriksa paritas H dari kode linear adalah matriks yang memenuhi G H^T = 0, sehingga codeword c memenuhi H c^T = 0.
+- **Notasi:** Notasi H untuk matriks pemeriksa paritas dan H^T untuk transposnya.
+- **Persamaan atau metode:** Bentuk H dari bentuk standar G = [I_k | P] dengan H = [P^T | I_{n−k}] pada F_2, lalu periksa setiap baris G terhadap H.
+- **Asumsi dan batas:** H tidak unik. Pengubahan basis H menghasilkan matriks pemeriksa lain untuk kode yang sama.
+- **Contoh penerapan:** Untuk G = [[1, 0, 1], [0, 1, 1]] atas F_2, H = [1 1 1] memenuhi G H^T = 0 karena setiap baris G memiliki bobot genap.
 - **Kesalahan umum:** Kesalahan umum adalah menukar peran G dan H tanpa memeriksa bahwa G H^T = 0.
 - **Keterkaitan:** Transpos matriks dan perkaliannya dibahas pada Buku 06 Bab 4 dan Bab 3.
 
@@ -31537,11 +31537,11 @@
 - **Tujuan:** Pembaca dapat menghitung sindrom s = r H^T dari vektor terima r dan menjelaskan artinya.
 - **Cakupan:** Sindrom suatu vektor r adalah s = r H^T. Vektor r adalah kodeword jika dan hanya jika s = 0.
 - **Kedalaman:** Sindrom bergantung hanya pada kesalahan e karena r = c + e dan c H^T = 0, sehingga s = e H^T.
-- **Istilah dan definisi:** Notasi s = r H^T untuk sindrom, dengan panjang n − k.
-- **Notasi:** Untuk r = (1, 0, 0) pada kode dengan H = [1 1 1], sindromnya s = 1.
+- **Istilah dan definisi:** Sindrom s dari vektor terima r adalah s = r H^T. Sindrom bernilai nol tepat jika r adalah codeword.
+- **Notasi:** Notasi s = r H^T untuk sindrom, dengan panjang n − k.
 - **Persamaan atau metode:** Kalikan r dengan H^T, lalu catat hasil sebagai vektor berukuran n − k.
-- **Asumsi dan batas:** Sindrom nol tidak menjamin tidak ada kesalahan jika kesalahan itu sendiri adalah kodeword tak nol.
-- **Contoh penerapan:** Hasil sindrom dibatasi pada medan yang sama dengan kode.
+- **Asumsi dan batas:** Sindrom nol tidak menjamin tidak ada kesalahan jika kesalahan itu sendiri adalah kodeword tak nol. Hasil sindrom dibatasi pada medan yang sama dengan kode.
+- **Contoh penerapan:** Untuk r = (1, 0, 0) pada kode dengan H = [1 1 1], sindromnya s = 1.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung sindrom dengan H bukan H^T pada perkalian.
 - **Keterkaitan:** Perkalian vektor dengan matriks dibahas pada Buku 06 Bab 3 sebagai dasar perhitungan.
 
@@ -31554,11 +31554,11 @@
 - **Tujuan:** Pembaca dapat menggunakan sindrom untuk mendeteksi adanya kesalahan pada vektor terima.
 - **Cakupan:** Sindrom tak nol menandakan bahwa vektor terima bukan kodeword, sehingga kesalahan terdeteksi.
 - **Kedalaman:** Kesalahan tidak terdeteksi terjadi saat kesalahan e merupakan kodeword tak nol.
-- **Istilah dan definisi:** Notasi e untuk vektor kesalahan dan c untuk kodeword yang dikirim.
-- **Notasi:** Untuk c = (1, 0, 1) dan e = (0, 1, 1), r = (1, 1, 0) adalah kodeword lain, sehingga kesalahan ini tidak terdeteksi.
+- **Istilah dan definisi:** Vektor kesalahan e ditambahkan pada kodeword c yang dikirim, sehingga vektor terima r = c + e.
+- **Notasi:** Notasi r = c + e untuk vektor terima, dengan penjumlahan koordinat modulo 2.
 - **Persamaan atau metode:** Hitung s = r H^T. Jika s = 0, periksa apakah kesalahan mungkin berupa kodeword tak nol.
 - **Asumsi dan batas:** Jumlah kesalahan yang dapat dideteksi bergantung pada jarak minimum kode.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan saluran tanpa informasi tambahan tentang lokasi kesalahan.
+- **Contoh penerapan:** Untuk c = (1, 0, 1) dan e = (0, 1, 1) pada kode {000, 101, 011, 110}, r = (1, 1, 0) adalah kodeword lain sehingga kesalahan ini tidak terdeteksi.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap sindrom nol berarti tidak ada kesalahan sama sekali.
 - **Keterkaitan:** Jarak minimum dan kemampuan deteksi dibahas di Bab 9 buku ini.
 
@@ -31571,11 +31571,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa sindrom yang sama dapat berasal dari beberapa pola kesalahan berbeda.
 - **Cakupan:** Pola kesalahan dengan sindrom sama termasuk dalam kelas koset yang sama.
 - **Kedalaman:** Jika dua pola kesalahan memiliki sindrom sama, keduanya tidak dapat dibedakan hanya dari sindrom.
-- **Istilah dan definisi:** Notasi koset C + e untuk kelas yang memuat vektor e dan kodeword dari C.
-- **Notasi:** Untuk H = [1 1 1], pola kesalahan (1, 0, 0), (0, 1, 0), dan (0, 0, 1) memiliki sindrom sama 1, sehingga tidak dapat dibedakan.
+- **Istilah dan definisi:** Koset C + e adalah himpunan vektor c + e untuk setiap kodeword c. Vektor dalam koset yang sama memiliki sindrom yang sama.
+- **Notasi:** Notasi C + e untuk koset kode C yang memuat vektor e.
 - **Persamaan atau metode:** Bandingkan sindrom pola kesalahan kandidat, lalu pilih pola dengan bobot minimum yang cocok.
 - **Asumsi dan batas:** Pemilihan pola bobot minimum berarti asumsi bahwa pola kesalahan berbobot lebih kecil lebih mungkin terjadi.
-- **Contoh penerapan:** Pembahasan ini tidak membuktikan optimalitas dekoding untuk saluran tertentu.
+- **Contoh penerapan:** Untuk H = [1 1 1], pola kesalahan (1, 0, 0), (0, 1, 0), dan (0, 0, 1) memiliki sindrom sama, yaitu 1, sehingga sindrom saja tidak membedakannya.
 - **Kesalahan umum:** Kesalahan umum adalah memilih pola kesalahan berdasarkan sindrom saja tanpa mempertimbangkan bobot.
 - **Keterkaitan:** Kemampuan koreksi dan batas dekoding dibahas di Bab 9 buku ini.
 
@@ -31588,11 +31588,11 @@
 - **Tujuan:** Pembaca dapat membandingkan jumlah sindrom dengan jumlah pola kesalahan untuk kode kecil.
 - **Cakupan:** Banyak sindrom yang berbeda adalah q^{n−k}, sesuai dimensi ruang sindrom.
 - **Kedalaman:** Ruang sindrom berukuran q^{n−k}, sehingga jumlah sindrom berbeda dibatasi oleh n − k.
-- **Istilah dan definisi:** Notasi q^{n−k} untuk jumlah sindrom yang mungkin pada kode linear [n, k].
-- **Notasi:** Untuk kode [3, 2] atas F_2, jumlah sindrom adalah 2^1 = 2, sehingga hanya ada dua sindrom yang berbeda.
+- **Istilah dan definisi:** Pada kode linear [n, k] atas F_q, jumlah sindrom yang mungkin sama dengan jumlah vektor di F_q^{n−k}, yaitu q^{n−k}.
+- **Notasi:** Notasi q^{n−k} untuk banyaknya sindrom pada kode linear [n, k] atas F_q.
 - **Persamaan atau metode:** Hitung q^{n−k} untuk parameter kode, lalu bandingkan dengan jumlah pola kesalahan yang ingin dibedakan.
 - **Asumsi dan batas:** Jika jumlah pola kesalahan melebihi jumlah sindrom, beberapa pola harus berbagi sindrom.
-- **Contoh penerapan:** Perbandingan ini hanya memberi batas kasar dan tidak menentukan dekoder tertentu.
+- **Contoh penerapan:** Untuk kode [7, 4] atas F_2, jumlah sindrom adalah 2^3 = 8, sehingga ada 8 koset dan setiap koset memuat 16 vektor.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap pola kesalahan dapat dibedakan dengan sindrom yang berbeda.
 - **Keterkaitan:** Batas koreksi dari jumlah sindrom dibahas di Bab 9 buku ini.
 
@@ -31616,13 +31616,13 @@
 - **Tujuan:** Pembaca dapat menghitung jarak Hamming antara dua vektor berpanjang sama atas medan F.
 - **Cakupan:** Jarak Hamming d(x, y) adalah jumlah koordinat tempat x dan y berbeda.
 - **Kedalaman:** Jarak Hamming memenuhi sifat metrik: nonnegatif, simetris, dan memenuhi ketaksamaan segitiga.
-- **Istilah dan definisi:** Notasi d(x, y) untuk jarak Hamming dan wt(x) = d(x, 0) untuk bobot.
-- **Notasi:** Untuk x = (1, 0, 1) dan y = (0, 1, 1), d(x, y) = 2 karena keduanya berbeda pada koordinat pertama dan kedua.
+- **Istilah dan definisi:** Jarak Hamming d(x, y) antara dua vektor sama panjang adalah banyaknya koordinat tempat keduanya berbeda.
+- **Notasi:** Notasi d(x, y) untuk jarak Hamming dan wt(x) = d(x, 0) untuk bobot.
 - **Persamaan atau metode:** Bandingkan setiap koordinat satu per satu, lalu hitung jumlah posisi yang berbeda.
-- **Asumsi dan batas:** Jarak Hamming tidak bergantung pada nilai selisih setiap koordinat, hanya pada apakah koordinat berbeda.
-- **Contoh penerapan:** Vektor harus berpanjang sama agar jarak Hamming terdefinisi.
+- **Asumsi dan batas:** Jarak Hamming tidak bergantung pada nilai selisih setiap koordinat, hanya pada apakah koordinat berbeda. Vektor harus berpanjang sama agar jarak Hamming terdefinisi.
+- **Contoh penerapan:** Untuk x = (1, 0, 1) dan y = (0, 1, 1), d(x, y) = 2 karena keduanya berbeda pada koordinat pertama dan kedua.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung selisih numerik antar koordinat sebagai jarak Hamming.
-- **Keterkaitan:** Sifat metrik jarak dibangun langsung pada bab ini dari definisi jumlah koordinat yang berbeda.
+- **Keterkaitan:** Sifat metrik jarak Hamming ini menjadi dasar kemampuan deteksi dan koreksi pada Bab 8 buku ini.
 
 </details>
 
@@ -31633,11 +31633,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kode dengan jarak minimum d dapat mendeteksi sampai d − 1 kesalahan.
 - **Cakupan:** Jarak minimum kode adalah jarak terkecil antara dua kodeword berbeda.
 - **Kedalaman:** Kode dengan jarak minimum d mendeteksi semua pola kesalahan dengan bobot kurang dari atau sama dengan d − 1.
-- **Istilah dan definisi:** Notasi d − 1 sebagai batas jumlah kesalahan yang terdeteksi dijamin.
-- **Notasi:** Kode dengan d = 2 dapat mendeteksi satu kesalahan karena setiap pola bobot 1 mengubah kodeword menjadi bukan kodeword.
+- **Istilah dan definisi:** Kode dengan jarak minimum d dapat mendeteksi setiap pola kesalahan dengan bobot paling banyak d − 1, karena pola itu tidak mengubah codeword menjadi codeword lain.
+- **Notasi:** Notasi d − 1 sebagai batas jumlah kesalahan yang terdeteksi dijamin.
 - **Persamaan atau metode:** Hitung jarak minimum, kurangi satu, lalu nyatakan jumlah kesalahan yang dijamin dapat dideteksi.
-- **Asumsi dan batas:** Jaminan deteksi hanya berlaku untuk jumlah kesalahan yang tidak melebihi d − 1.
-- **Contoh penerapan:** Kesalahan dengan bobot lebih besar dapat berubah menjadi kodeword lain dan tidak terdeteksi.
+- **Asumsi dan batas:** Jaminan deteksi hanya berlaku untuk jumlah kesalahan yang tidak melebihi d − 1. Kesalahan dengan bobot lebih besar dapat berubah menjadi kodeword lain dan tidak terdeteksi.
+- **Contoh penerapan:** Kode dengan d = 2 dapat mendeteksi satu kesalahan karena setiap pola bobot 1 mengubah kodeword menjadi bukan kodeword.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap kode dengan jarak minimum d selalu mendeteksi semua kesalahan bobot lebih besar.
 - **Keterkaitan:** Sindrom sebagai alat deteksi dibahas pada Bab 8 buku ini.
 
@@ -31650,11 +31650,11 @@
 - **Tujuan:** Pembaca dapat menghitung jumlah kesalahan yang dapat dikoreksi dari jarak minimum dengan rumus lantai.
 - **Cakupan:** Kode dengan jarak minimum d dapat mengoreksi sampai ⌊(d − 1)/2⌋ kesalahan.
 - **Kedalaman:** Koreksi berarti kodeword terdekat dengan vektor terima unik ketika jumlah kesalahan tidak melebihi ⌊(d − 1)/2⌋.
-- **Istilah dan definisi:** Notasi ⌊x⌋ untuk bilangan bulat terbesar yang tidak melebihi x.
-- **Notasi:** Untuk d = 3, ⌊(3 − 1)/2⌋ = 1, sehingga kode dengan jarak minimum 3 dapat mengoreksi satu kesalahan.
+- **Istilah dan definisi:** Kode dengan jarak minimum d dapat mengoreksi t = ⌊(d − 1)/2⌋ kesalahan, karena kodeword terdekat untuk vektor terima dalam jarak t itu unik.
+- **Notasi:** Notasi ⌊x⌋ untuk bilangan bulat terbesar yang tidak melebihi x.
 - **Persamaan atau metode:** Hitung ⌊(d − 1)/2⌋, lalu periksa bahwa kodeword terdekat unik untuk setiap vektor terima yang relevan.
-- **Asumsi dan batas:** Kesalahan sebanyak dua pada kode dengan d = 3 dapat menyebabkan koreksi salah.
-- **Contoh penerapan:** Kemampuan koreksi tidak sama dengan kemampuan deteksi kecuali pada kasus kecil tertentu.
+- **Asumsi dan batas:** Kesalahan sebanyak dua pada kode dengan d = 3 dapat menyebabkan koreksi salah. Kemampuan koreksi tidak sama dengan kemampuan deteksi kecuali pada kasus kecil tertentu.
+- **Contoh penerapan:** Untuk d = 3, ⌊(3 − 1)/2⌋ = 1, sehingga kode dengan jarak minimum 3 dapat mengoreksi satu kesalahan.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap kode dengan d = 2 dapat mengoreksi satu kesalahan.
 - **Keterkaitan:** Dekoding dengan sindrom untuk kode linear dibahas di Bab 8 buku ini.
 
@@ -31667,11 +31667,11 @@
 - **Tujuan:** Pembaca dapat menghitung volume bola Hamming dan menggunakannya sebagai batas atas ukuran kode koreksi.
 - **Cakupan:** Bola Hamming berjari-jari t di sekitar vektor x memuat semua vektor dengan jarak Hamming paling banyak t dari x.
 - **Kedalaman:** Volume bola Hamming berjari-jari t di F_q^n adalah Σ_{i=0}^{t} C(n, i) (q − 1)^i.
-- **Istilah dan definisi:** Notasi V_q(n, t) untuk volume bola Hamming berjari-jari t di F_q^n.
-- **Notasi:** Untuk n = 7, q = 2, dan t = 1, V_2(7, 1) = 1 + 7 = 8. Dengan 16 kodeword, bola-bola tidak tumpang tindih pada batas ini.
+- **Istilah dan definisi:** Bola Hamming berjari-jari t di F_q^n adalah himpunan vektor yang berjarak paling banyak t dari suatu vektor pusat. Volumenya adalah jumlah vektor di dalam bola itu.
+- **Notasi:** Notasi V_q(n, t) untuk volume bola Hamming berjari-jari t di F_q^n.
 - **Persamaan atau metode:** Hitung volume bola, lalu bandingkan q^n dengan jumlah kodeword dikali volume bola untuk memeriksa batas.
-- **Asumsi dan batas:** Batas bola Hamming berlaku untuk kode koreksi t kesalahan dan tidak menjamin kode dengan ukuran tertentu ada.
-- **Contoh penerapan:** Pembahasan ini memakai batas atas umum dan tidak membahas kode yang mencapai batas tersebut dalam semua kasus.
+- **Asumsi dan batas:** Batas bola Hamming berlaku untuk kode koreksi t kesalahan dan tidak menjamin kode dengan ukuran tertentu ada. Pembahasan ini tidak membahas kode yang mencapai batas tersebut dalam semua kasus.
+- **Contoh penerapan:** Untuk n = 7, q = 2, dan t = 1, V_2(7, 1) = 1 + 7 = 8. Dengan 16 kodeword, 16 · 8 = 128 = 2^7, sehingga bola-bola tidak tumpang tindih dan batas ini tercapai.
 - **Kesalahan umum:** Kesalahan umum adalah mengira batas bola Hamming selalu tercapai oleh kode yang dibangun.
 - **Keterkaitan:** Koefisien binomial C(n, k) juga muncul pada ekspansi di Buku 21 Bab 14.
 
@@ -31684,11 +31684,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan kode Hamming [7, 4, 3] sebagai contoh kode sempurna dan batas Singleton sebagai batas umum.
 - **Cakupan:** Kode Hamming biner [7, 4, 3] mencapai batas bola Hamming dengan tepat, sehingga disebut kode sempurna untuk t = 1.
 - **Kedalaman:** Batas Singleton menyatakan d ≤ n − k + 1 untuk setiap kode [n, k, d] atas medan apa pun.
-- **Istilah dan definisi:** Notasi kode sempurna untuk kode yang setiap vektor berada tepat dalam satu bola koreksi.
-- **Notasi:** Untuk kode Hamming [7, 4, 3], n − k + 1 = 4, sedangkan d = 3, sehingga batas Singleton tidak tercapai.
+- **Istilah dan definisi:** Batas Singleton menyatakan d ≤ n − k + 1 untuk setiap kode linear [n, k, d].
+- **Notasi:** Notasi [n, k, d] untuk kode dengan panjang n, dimensi k, dan jarak minimum d.
 - **Persamaan atau metode:** Hitung n − k + 1 dan bandingkan dengan jarak minimum kode untuk menentukan jarak ke batas Singleton.
-- **Asumsi dan batas:** Kode yang mencapai batas Singleton disebut kode MDS dan memiliki sifat jarak maksimum untuk parameter n dan k.
-- **Contoh penerapan:** Pembahasan ini tidak mengklaim kode Hamming sebagai kode terbaik untuk semua parameter.
+- **Asumsi dan batas:** Kode yang mencapai batas Singleton disebut kode MDS. Pembahasan ini tidak mengklaim kode Hamming sebagai kode terbaik untuk semua parameter.
+- **Contoh penerapan:** Untuk kode Hamming [7, 4, 3], n − k + 1 = 4, sedangkan d = 3, sehingga batas Singleton tidak tercapai.
 - **Kesalahan umum:** Kesalahan umum adalah menyamakan kode sempurna dengan kode MDS tanpa memeriksa definisinya.
 - **Keterkaitan:** Kode Reed-Solomon yang mencapai batas Singleton dibahas pada Bab 11 buku ini.
 
@@ -31712,11 +31712,11 @@
 - **Tujuan:** Pembaca dapat memeriksa apakah suatu kode linear bersifat siklik dengan melihat pergeseran sirkular kodeword.
 - **Cakupan:** Kode linear C disebut siklik jika setiap pergeseran sirkular kodeword juga merupakan kodeword.
 - **Kedalaman:** Pergeseran sirkular memindahkan koordinat terakhir ke depan, sehingga panjang vektor tetap.
-- **Istilah dan definisi:** Notasi c = (c_0, c_1, ⋯, c_{n−1}) dipakai untuk kodeword dan c(x) = c_0 + c_1 x + ⋯ + c_{n−1} x^{n−1} untuk representasinya.
-- **Notasi:** Kode {000, 101, 011, 110} atas F_2 bersifat siklik, karena pergeseran 101 menghasilkan 110, pergeseran 110 menghasilkan 011, dan pergeseran 011 kembali ke 101.
-- **Persamaan atau metode:** Tuliskan kodeword, lakukan pergeseran sirkular, lalu periksa apakah hasilnya ada dalam kode.
-- **Asumsi dan batas:** Kode siklik selalu linear, sehingga pemeriksaan linearitas tetap diperlukan.
-- **Contoh penerapan:** Pembahasan ini memakai panjang n tetap dan tidak membahas kode dengan panjang berubah.
+- **Istilah dan definisi:** Kode siklik adalah kode linear yang tertutup terhadap pergeseran sirkular: jika c berada dalam kode, pergeseran sirkularnya juga berada dalam kode.
+- **Notasi:** Notasi c = (c_0, c_1, ⋯, c_{n−1}) untuk kodeword dan c(x) = c_0 + c_1 x + ⋯ + c_{n−1} x^{n−1} untuk representasi polinomialnya.
+- **Persamaan atau metode:** Tuliskan kodeword, lakukan pergeseran sirkular ke kanan, lalu periksa apakah hasilnya ada dalam kode.
+- **Asumsi dan batas:** Definisi ini mengasumsikan kode sudah linear, sehingga linearitas harus diperiksa lebih dulu. Pembahasan ini memakai panjang n tetap dan tidak membahas kode dengan panjang berubah.
+- **Contoh penerapan:** Kode {000, 101, 011, 110} atas F_2 bersifat siklik: pergeseran 101 menghasilkan 110, pergeseran 110 menghasilkan 011, dan pergeseran 011 kembali ke 101.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap kode dengan simetri visual pasti siklik tanpa pemeriksaan.
 - **Keterkaitan:** Kode linear dan matriks generator dibahas pada Bab 7 buku ini sebagai prasyarat.
 
@@ -31729,13 +31729,13 @@
 - **Tujuan:** Pembaca dapat mengubah kodeword menjadi polinomial dalam gelanggang F[x]/(x^n − 1) dan menjelaskan pergeseran sebagai perkalian x.
 - **Cakupan:** Dalam F[x]/(x^n − 1), perkalian dengan x menghasilkan pergeseran sirkular kodeword.
 - **Kedalaman:** Kode siklik sama dengan ideal di gelanggang F[x]/(x^n − 1).
-- **Istilah dan definisi:** Notasi R_n = F[x]/(x^n − 1) untuk gelanggang hasil bagi yang digunakan pada kode siklik.
-- **Notasi:** Untuk n = 7, kodeword c(x) = x^5 + x^2 + x + 1 bersesuaian dengan vektor (1, 1, 1, 0, 0, 1, 0).
+- **Istilah dan definisi:** Gelanggang R_n = F[x]/(x^n − 1) memuat polinomial berderajat kurang dari n, dengan perkalian dengan x sebagai pergeseran sirkular.
+- **Notasi:** Notasi R_n = F[x]/(x^n − 1) untuk gelanggang hasil bagi yang digunakan pada kode siklik.
 - **Persamaan atau metode:** Tulis koefisien kodeword dari pangkat terendah ke tertinggi, lalu gunakan reduksi x^n = 1 saat pangkat melebihi n − 1.
-- **Asumsi dan batas:** Pergeseran sirkular dihitung dengan mengalikan polinomial dengan x dan mengganti x^n dengan 1.
-- **Contoh penerapan:** Gelanggang R_n tidak pernah berupa medan untuk n ≥ 2, karena (x − 1) membagi x^n − 1 sehingga terdapat pembagi nol.
+- **Asumsi dan batas:** Gelanggang R_n tidak pernah berupa medan untuk n ≥ 2, karena (x − 1) membagi x^n − 1 sehingga terdapat pembagi nol. Pergeseran sirkular ini hanya berlaku untuk panjang n tetap.
+- **Contoh penerapan:** Untuk n = 7, kodeword c(x) = x^5 + x^2 + x + 1 bersesuaian dengan vektor (1, 1, 1, 0, 0, 1, 0).
 - **Kesalahan umum:** Kesalahan umum adalah lupa mereduksi x^n menjadi 1 setelah pergeseran.
-- **Keterkaitan:** Ideal dan gelanggang hasil bagi dibahas di Buku 12 Bab 7 dan Bab 8 sebagai latar umum.
+- **Keterkaitan:** Ideal dan gelanggang hasil bagi dibahas di Buku 12 Bab 8 dan Bab 9 sebagai latar umum.
 
 </details>
 
@@ -31746,11 +31746,11 @@
 - **Tujuan:** Pembaca dapat menentukan polinomial pembangkit g(x) dari kode siklik dan menjelaskan derajatnya terhadap dimensi.
 - **Cakupan:** Polinomial pembangkit g(x) adalah kodeword tak nol berderajat terendah dalam kode siklik, dan membagi x^n − 1.
 - **Kedalaman:** Untuk kode siklik berdimensi k, polinomial pembangkit berderajat n − k.
-- **Istilah dan definisi:** Notasi g(x) untuk polinomial pembangkit dan deg(g) untuk derajatnya.
-- **Notasi:** Untuk n = 7, g(x) = x^3 + x + 1 membagi x^7 − 1 dan memberi kode berdimensi 4, yaitu kode [7, 4].
+- **Istilah dan definisi:** Polinomial pembangkit g(x) dari kode siklik adalah polinomial monik berderajat terkecil yang tidak nol dalam kode. Kode berisi semua kelipatan g(x) dengan derajat kurang dari n.
+- **Notasi:** Notasi g(x) untuk polinomial pembangkit dan deg(g) untuk derajatnya.
 - **Persamaan atau metode:** Bagi x^n − 1 dengan kandidat g(x). Jika sisa nol, g(x) membangkitkan kode siklik dengan dimensi n − deg(g).
-- **Asumsi dan batas:** Polinomial pembangkit yang membagi x^n − 1 tidak menjamin jarak minimum yang baik.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan koefisien atas medan F sehingga pembagian oleh g(x) terdefinisi.
+- **Asumsi dan batas:** Polinomial pembangkit yang membagi x^n − 1 tidak menjamin jarak minimum yang baik. Pembahasan ini mengasumsikan koefisien atas medan F sehingga pembagian oleh g(x) terdefinisi.
+- **Contoh penerapan:** Untuk n = 7, g(x) = x^3 + x + 1 membagi x^7 − 1 dan memberi kode berdimensi 4, yaitu kode [7, 4].
 - **Kesalahan umum:** Kesalahan umum adalah mengambil polinomial apa pun sebagai pembangkit tanpa memeriksa pembagian x^n − 1.
 - **Keterkaitan:** Faktorisasi x^n − 1 atas F_2 dibahas pada Bab 5 buku ini.
 
@@ -31763,11 +31763,11 @@
 - **Tujuan:** Pembaca dapat membentuk kodeword siklik dengan mengalikan pesan polinomial dengan g(x).
 - **Cakupan:** Kodeword c(x) = m(x) g(x), dengan m(x) berderajat kurang dari k dan koefisiennya di F.
 - **Kedalaman:** Setiap kodeword siklik adalah kelipatan g(x) dalam F[x] dengan derajat kurang dari n.
-- **Istilah dan definisi:** Notasi m(x) untuk polinomial pesan dan c(x) untuk polinomial kodeword.
-- **Notasi:** Untuk m(x) = 1 + x^2 dan g(x) = x^3 + x + 1, c(x) = (1 + x^2)(x^3 + x + 1) = x^5 + x^2 + x + 1.
+- **Istilah dan definisi:** Pembentukan kodeword dengan perkalian c(x) = m(x) g(x) menghasilkan kode siklik yang memuat semua kelipatan g(x).
+- **Notasi:** Notasi m(x) untuk polinomial pesan dan c(x) untuk polinomial kodeword.
 - **Persamaan atau metode:** Kalikan pesan dengan g(x), lalu susun koefisien kodeword sesuai panjang n dengan menambahkan nol bila perlu.
 - **Asumsi dan batas:** Hasil kali pesan dan g(x) harus berderajat kurang dari n agar tidak memerlukan reduksi tambahan.
-- **Contoh penerapan:** Pembentukan dengan perkalian ini tidak sistematis secara langsung. Kode sistematis memerlukan langkah lain.
+- **Contoh penerapan:** Untuk m(x) = 1 + x^2 dan g(x) = x^3 + x + 1 atas F_2, c(x) = (1 + x^2)(x^3 + x + 1) = x^5 + x^2 + x + 1.
 - **Kesalahan umum:** Kesalahan umum adalah membentuk kodeword dengan perkalian yang melewati derajat n − 1 tanpa reduksi.
 - **Keterkaitan:** Perkalian polinomial dan pengaturan koefisien dibahas pada Buku 21 Bab 3 sebagai latar aritmetika polinomial eksak.
 
@@ -31780,11 +31780,11 @@
 - **Tujuan:** Pembaca dapat menghasilkan kodeword sistematis dari pesan dengan sisa pembagian oleh g(x).
 - **Cakupan:** Kodeword sistematis memuat pesan pada koordinat tertentu dan bagian paritas dari sisa pembagian.
 - **Kedalaman:** Dengan m(x) berderajat kurang dari k, sisa r(x) dari x^{n−k} m(x) dibagi g(x) menghasilkan kodeword c(x) = x^{n−k} m(x) + r(x).
-- **Istilah dan definisi:** Notasi r(x) untuk sisa pembagian dan x^{n−k} m(x) untuk pergeseran pesan ke posisi paritas.
-- **Notasi:** Untuk m(x) = 1 + x^2 dan g(x) = x^3 + x + 1, x^3 m(x) = x^3 + x^5 dibagi g(x) memberi sisa r(x) = x^2, sehingga kodeword sistematis c(x) = x^5 + x^3 + x^2 dan c(x) = x^2 g(x).
+- **Istilah dan definisi:** Pengkodean sistematis menaruh pesan pada koordinat tertentu dan menambahkan paritas dari sisa pembagian. Pada kode siklik, paritas diperoleh dari sisa pembagian oleh g(x).
+- **Notasi:** Notasi r(x) untuk sisa pembagian dan x^{n−k} m(x) untuk pergeseran pesan ke posisi paritas.
 - **Persamaan atau metode:** Hitung x^{n−k} m(x), bagi dengan g(x), lalu gabungkan sisa dengan bagian pesan.
-- **Asumsi dan batas:** Periksa kodeword dengan memastikan c(x) habis dibagi g(x).
-- **Contoh penerapan:** Dua metode pengkodean menghasilkan kode yang sama, tetapi urutan koordinat pesan dapat berbeda.
+- **Asumsi dan batas:** Periksa kodeword dengan memastikan c(x) habis dibagi g(x). Dua metode pengkodean dapat menghasilkan kode yang sama, tetapi urutan koordinat pesan dapat berbeda.
+- **Contoh penerapan:** Untuk m(x) = 1 + x^2 dan g(x) = x^3 + x + 1 atas F_2, x^3 m(x) = x^5 + x^3 memberi sisa r(x) = x^2 saat dibagi g(x), sehingga c(x) = x^5 + x^3 + x^2 = x^2 g(x).
 - **Kesalahan umum:** Kesalahan umum adalah menjumlahkan sisa dan pesan tanpa menggeser pesan ke posisi paritas terlebih dahulu.
 - **Keterkaitan:** Pemeriksaan kodeword melalui sindrom dibahas pada Bab 8 buku ini.
 
@@ -31808,11 +31808,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa jarak rancangan kode BCH adalah batas bawah jarak minimum berdasarkan akar-akar berurutan polinomial pembangkit.
 - **Cakupan:** Kode BCH dibangun dari polinomial pembangkit yang memuat akar α, α^2, ⋯, α^{δ−1} untuk elemen primitif α.
 - **Kedalaman:** Jika g(x) memiliki akar berurutan sebanyak δ − 1, jarak minimum kode BCH setidaknya δ.
-- **Istilah dan definisi:** Notasi δ untuk jarak rancangan dan α untuk elemen primitif di medan perluasan.
-- **Notasi:** Untuk polinomial pembangkit x^3 + x + 1 di F_8, akar α dan α^2 memberi jarak rancangan δ = 3.
+- **Istilah dan definisi:** Jarak rancangan δ dari kode BCH adalah 1 ditambah banyaknya akar berurutan dari α^b sampai α^{b+δ−2} yang dipilih sebagai akar polinomial pembangkit.
+- **Notasi:** Notasi δ untuk jarak rancangan dan α untuk elemen primitif di medan perluasan.
 - **Persamaan atau metode:** Tentukan akar berurutan dari g(x), hitung jumlahnya, lalu tambahkan satu untuk mendapatkan jarak rancangan.
 - **Asumsi dan batas:** Jarak rancangan adalah batas bawah. Jarak minimum sebenarnya dapat lebih besar.
-- **Contoh penerapan:** Pembahasan ini tidak membuktikan bahwa setiap kode BCH mencapai jarak rancangannya.
+- **Contoh penerapan:** Untuk polinomial pembangkit x^3 + x + 1 di F_8, akar α dan α^2 adalah dua akar berurutan, sehingga δ = 3 dan kode [7, 4] dapat mengoreksi satu kesalahan.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap jarak rancangan selalu sama dengan jarak minimum kode.
 - **Keterkaitan:** Elemen primitif dan orde elemen dibahas pada Bab 6 buku ini.
 
@@ -31825,11 +31825,11 @@
 - **Tujuan:** Pembaca dapat menunjukkan bahwa kode Hamming [7, 4, 3] merupakan kode BCH dengan polinomial pembangkit x^3 + x + 1.
 - **Cakupan:** Polinomial x^3 + x + 1 adalah polinomial minimal untuk α di F_8, dan juga memuat akar α^2 dan α^4.
 - **Kedalaman:** Kode siklik [7, 4] dengan polinomial pembangkit x^3 + x + 1 memiliki jarak minimum 3, sesuai jarak rancangan.
-- **Istilah dan definisi:** Notasi m_α(x) untuk polinomial minimal α atas F_2.
-- **Notasi:** Di F_8 dengan α^3 = α + 1, substitusi α ke x^3 + x + 1 memberi α^3 + α + 1 = 0, sehingga α adalah akar.
+- **Istilah dan definisi:** Polinomial minimal m_α(x) dari α atas F_2 adalah polinomial irreduksibel monik berderajat terkecil yang memiliki α sebagai akar.
+- **Notasi:** Notasi m_α(x) untuk polinomial minimal α, misalnya m_α(x) = x^3 + x + 1 jika α^3 = α + 1 di F_8.
 - **Persamaan atau metode:** Periksa akar α, α^2, dan α^4 secara langsung dengan pangkat di F_8, lalu bandingkan dengan jarak minimum kode.
 - **Asumsi dan batas:** Hubungan ini menjelaskan mengapa kode Hamming biner dapat dipandang sebagai kode siklik.
-- **Contoh penerapan:** Pengecekan jarak minimum tetap perlu dilakukan karena jarak rancangan hanya batas bawah.
+- **Contoh penerapan:** Di F_8 dengan α^3 = α + 1, α^3 + α + 1 = 0, sehingga m_α(x) = x^3 + x + 1, yang juga menjadi polinomial pembangkit kode Hamming [7, 4, 3].
 - **Kesalahan umum:** Kesalahan umum adalah mengira setiap polinomial dengan akar α sebagai kode BCH dengan jarak yang sama.
 - **Keterkaitan:** Kode Hamming dan jarak minimumnya dibahas pada Bab 9 buku ini.
 
@@ -31842,11 +31842,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan kode Reed-Solomon sebagai kode atas F_q dengan panjang n = q − 1 atau kurang.
 - **Cakupan:** Kode Reed-Solomon adalah kode siklik atas F_q yang mencapai batas Singleton dengan jarak minimum d = n − k + 1.
 - **Kedalaman:** Untuk kode Reed-Solomon dengan panjang n = q − 1 dan dimensi k, jarak minimum adalah n − k + 1.
-- **Istilah dan definisi:** Notasi RS[n, k] untuk kode Reed-Solomon dengan panjang n dan dimensi k.
-- **Notasi:** Untuk RS[6, 4] atas F_7, jarak minimum d = 6 − 4 + 1 = 3.
+- **Istilah dan definisi:** Kode Reed-Solomon RS[n, k] atas F_q adalah kode linear dengan panjang n dan dimensi k yang mencapai batas Singleton dengan kesamaan.
+- **Notasi:** Notasi RS[n, k] untuk kode Reed-Solomon dengan panjang n dan dimensi k.
 - **Persamaan atau metode:** Hitung n dan k, lalu terapkan rumus d = n − k + 1 untuk memperoleh jarak minimum.
-- **Asumsi dan batas:** Kode Reed-Solomon memiliki jarak minimum maksimum untuk parameter n dan k yang sama, sehingga disebut kode MDS.
-- **Contoh penerapan:** Pembahasan ini hanya memberi parameter dan tidak membahas dekoding Reed-Solomon secara lengkap.
+- **Asumsi dan batas:** Kode Reed-Solomon memiliki jarak minimum maksimum untuk parameter n dan k yang sama, sehingga disebut kode MDS. Pembahasan ini hanya memberi parameter dan tidak membahas dekoding Reed-Solomon secara lengkap.
+- **Contoh penerapan:** Untuk RS[6, 4] atas F_7, jarak minimum d = 6 − 4 + 1 = 3.
 - **Kesalahan umum:** Kesalahan umum adalah memakai rumus jarak minimum untuk kode yang bukan Reed-Solomon tanpa pemeriksaan.
 - **Keterkaitan:** Batas Singleton dibahas pada Bab 9 buku ini.
 
@@ -31859,11 +31859,11 @@
 - **Tujuan:** Pembaca dapat menghubungkan konstruksi kode siklik dengan akar satuan ke-n dalam medan perluasan.
 - **Cakupan:** Panjang kode siklik n dan akar satuan ke-n di medan perluasan saling terkait melalui x^n − 1.
 - **Kedalaman:** Akar-akar x^n − 1 yang dipakai membentuk himpunan akar polinomial pembangkit kode.
-- **Istilah dan definisi:** Notasi β untuk akar satuan ke-n dan Z(g) untuk himpunan akar polinomial pembangkit g(x).
-- **Notasi:** Untuk n = 7 atas F_2, akar satuan ke-7 berada di F_8, dan akar-akar g(x) berupa pangkat α.
+- **Istilah dan definisi:** Himpunan Z(g) dari polinomial pembangkit g(x) adalah himpunan akarnya di medan perluasan, dan akar-akar itu berbentuk pangkat dari akar satuan.
+- **Notasi:** Notasi Z(g) untuk himpunan akar polinomial pembangkit g(x) di medan perluasan.
 - **Persamaan atau metode:** Pilih akar satuan yang diinginkan, bentuk polinomial minimalnya, lalu gabungkan sebagai pembangkit.
 - **Asumsi dan batas:** Akar satuan tertentu harus berada di medan perluasan yang sesuai agar konstruksinya terdefinisi.
-- **Contoh penerapan:** Pembahasan ini tidak memberi syarat lengkap untuk semua panjang n dan medan.
+- **Contoh penerapan:** Untuk n = 7 atas F_2, akar α, α^2, dan α^4 dari g(x) = x^3 + x + 1 adalah pangkat dari akar satuan α dengan α^7 = 1.
 - **Kesalahan umum:** Kesalahan umum adalah mencari akar satuan ke-7 di F_2 saja dan menyimpulkan kode tidak ada.
 - **Keterkaitan:** Akar satuan dalam medan hingga dibahas pada Bab 6 buku ini.
 
@@ -31876,11 +31876,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan ide umum dekoding BCH dan Reed-Solomon melalui sindrom pada akar-akar pembangkit.
 - **Cakupan:** Sindrom kode BCH dihitung dengan mengevaluasi vektor terima di akar-akar pembangkit.
 - **Kedalaman:** Jika sindrom nol, vektor terima merupakan kodeword. Sindrom tak nol memberi informasi tentang lokasi kesalahan.
-- **Istilah dan definisi:** Notasi S_j = r(α^j) untuk sindrom ke-j, dengan j berada pada rentang akar rancangan.
-- **Notasi:** Untuk vektor terima r(x), hitung r(α) dan r(α^2) di F_8 sebagai dasar sindrom.
+- **Istilah dan definisi:** Sindrom ke-j pada dekoding BCH adalah nilai vektor terima r(x) di akar rancangan, yaitu S_j = r(α^j).
+- **Notasi:** Notasi S_j = r(α^j) untuk sindrom ke-j dengan j dari 1 sampai δ − 1.
 - **Persamaan atau metode:** Hitung sindrom dari semua akar rancangan, lalu gunakan sindrom itu untuk menyusun persamaan lokasi kesalahan.
 - **Asumsi dan batas:** Algoritma seperti Berlekamp-Massey dipakai pada tahap ini, tetapi pembahasannya tidak dilakukan di bab ini.
-- **Contoh penerapan:** Pembahasan ini tidak menjamin bahwa dekoder mengoreksi kesalahan di luar kemampuan kode.
+- **Contoh penerapan:** Untuk r(x) = x^2 pada kode [7, 4] atas F_2 dengan α^3 = α + 1, S_1 = α^2 dan S_2 = α^4 = α^2 + α.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap sindrom nol selalu berarti tidak ada kesalahan pada kode BCH.
 - **Keterkaitan:** Dasar sindrom pada kode linear dibahas di Bab 8 buku ini.
 
@@ -31904,11 +31904,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa grup perkalian F_p^* adalah siklik dan menentukan generatornya untuk p kecil.
 - **Cakupan:** Untuk prima p, grup F_p^* berorde p − 1 dan merupakan grup siklik.
 - **Kedalaman:** Generator g memenuhi bahwa orde g adalah p − 1, sehingga pangkatnya memuat seluruh elemen tak nol F_p.
-- **Istilah dan definisi:** Notasi g untuk generator dan ord(g) untuk orde elemen g di F_p^*.
-- **Notasi:** Untuk p = 23, 5 adalah generator karena 5^2 ≠ 1 dan 5^11 ≡ −1 ≠ 1 (mod 23), sehingga orde 5 adalah 22.
+- **Istilah dan definisi:** Generator g dari F_p^* adalah elemen berorde p − 1, sehingga pangkatnya memuat seluruh elemen tak nol F_p.
+- **Notasi:** Notasi ord(g) untuk orde g di F_p^*, dengan ord(g) membagi p − 1.
 - **Persamaan atau metode:** Periksa bahwa g^{(p−1)/q} ≠ 1 untuk setiap faktor prima q dari p − 1.
 - **Asumsi dan batas:** Tidak setiap elemen merupakan generator, sehingga pemilihan g perlu diperiksa dengan orde elemen.
-- **Contoh penerapan:** Pembahasan ini hanya berlaku untuk modulus prima. Modulus komposit memiliki struktur grup yang berbeda.
+- **Contoh penerapan:** Untuk p = 23, 5^2 = 25 ≡ 2 dan 5^11 ≡ −1 ≡ 22 (mod 23), sehingga orde 5 adalah 22 = p − 1 dan 5 adalah generator.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap elemen F_p^* dapat menjadi generator tanpa pemeriksaan.
 - **Keterkaitan:** Konsep orde elemen dibahas pada Bab 2 buku ini.
 
@@ -31921,11 +31921,11 @@
 - **Tujuan:** Pembaca dapat menghitung kunci publik A dan B serta rahasia bersama pada protokol Diffie-Hellman dengan p = 23 dan g = 5.
 - **Cakupan:** Pihak pertama memilih rahasia a dan mengirim A = g^a mod p. Pihak kedua memilih b dan mengirim B = g^b mod p.
 - **Kedalaman:** Kedua pihak menghitung rahasia bersama K = B^a = A^b = g^{ab} mod p.
-- **Istilah dan definisi:** Notasi A, B untuk pesan publik dan K untuk rahasia bersama.
-- **Notasi:** Dengan a = 6 dan b = 15, A = 5^6 ≡ 8 dan B = 5^15 ≡ 19 (mod 23). Kedua pihak memperoleh K = 2.
+- **Istilah dan definisi:** Protokol Diffie-Hellman memungkinkan dua pihak memperoleh rahasia bersama K = g^{ab} mod p dengan hanya bertukar A = g^a dan B = g^b.
+- **Notasi:** Notasi A dan B untuk pesan publik masing-masing pihak, dan K untuk rahasia bersama.
 - **Persamaan atau metode:** Hitung A dan B lebih dulu, lalu hitung K dari masing-masing sisi dan bandingkan hasilnya.
 - **Asumsi dan batas:** Parameter ini sangat kecil dan hanya untuk ilustrasi, bukan untuk penggunaan nyata.
-- **Contoh penerapan:** Rahasia a dan b harus dijaga dan tidak boleh dikirim melalui saluran publik.
+- **Contoh penerapan:** Dengan p = 23, g = 5, a = 6, dan b = 15: A = 5^6 ≡ 8 dan B = 5^15 ≡ 19 (mod 23). Kedua pihak memperoleh K = 2.
 - **Kesalahan umum:** Kesalahan umum adalah mengira K = g^{a+b} mod p, padahal rumus yang benar adalah g^{ab} mod p.
 - **Keterkaitan:** Pangkat modular yang dipakai di sini dibahas pada Bab 1 buku ini.
 
@@ -31938,11 +31938,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kedua pihak memperoleh g^{ab} karena sifat pangkat pada grup.
 - **Cakupan:** Dari B^a = (g^b)^a = g^{ba} dan A^b = (g^a)^b = g^{ab}, keduanya sama karena perkalian bilangan bulat komutatif.
 - **Kedalaman:** Sifat pangkat (g^b)^a = g^{ab} berlaku dalam grup apa pun untuk eksponen bilangan bulat.
-- **Istilah dan definisi:** Notasi (g^b)^a = g^{ab} untuk sifat pangkat bersarang.
-- **Notasi:** Untuk parameter di atas, B^a = 19^6 ≡ 2 dan A^b = 8^15 ≡ 2 (mod 23), sehingga keduanya sama.
+- **Istilah dan definisi:** Sifat pangkat bersarang (g^b)^a = g^{ab} menjamin bahwa kedua pihak menghitung elemen yang sama.
+- **Notasi:** Notasi (g^b)^a = g^{ab} untuk sifat pangkat bersarang.
 - **Persamaan atau metode:** Hitung kedua nilai secara terpisah dengan pangkat modular, lalu bandingkan.
-- **Asumsi dan batas:** Pembuktian ini tidak mengandung asumsi tentang bilangan prima p selain bahwa operasi berada di grup yang didefinisikan.
-- **Contoh penerapan:** Pembahasan ini tidak menyatakan bahwa setiap pihak dapat menghitung eksponen pihak lain dengan mudah.
+- **Asumsi dan batas:** Pembuktian ini tidak mengandung asumsi tentang bilangan prima p selain bahwa operasi berada di grup yang didefinisikan. Kesamaan ini tidak berarti pihak luar dapat menghitung K dengan mudah.
+- **Contoh penerapan:** Untuk parameter di atas, B^a = 19^6 ≡ 2 dan A^b = 8^15 ≡ 2 (mod 23), sehingga keduanya sama.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap kesamaan rahasia berarti rahasia itu aman dari pihak ketiga.
 - **Keterkaitan:** Asumsi keamanan dibahas pada Bab 13 buku ini.
 
@@ -31955,11 +31955,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa orde generator menentukan jumlah kemungkinan eksponen yang digunakan protokol.
 - **Cakupan:** Orde g menentukan periode pangkat g^k. Eksponen rahasia a cukup diambil dari rentang yang sesuai dengan orde.
 - **Kedalaman:** Jika orde g adalah q, eksponen dapat direduksi modulo q karena g^q = 1.
-- **Istilah dan definisi:** Notasi ord(g) = q untuk orde g, dengan q membagi p − 1.
-- **Notasi:** Untuk g = 5 dengan orde 22 di F_23^*, eksponen 6 dan 15 berada dalam rentang 0 sampai 21.
+- **Istilah dan definisi:** Subgrup berorde q dari F_p^* hanya ada jika q membagi p − 1, dan elemen berorde q membangkitkan subgrup itu.
+- **Notasi:** Notasi ord(g) = q untuk orde g, dengan q membagi p − 1.
 - **Persamaan atau metode:** Pilih eksponen dalam rentang orde, periksa bahwa g^{ord} = 1, lalu gunakan untuk menghitung A dan B.
 - **Asumsi dan batas:** Eksponen di luar rentang orde menghasilkan nilai yang sama dengan eksponen tereduksi.
-- **Contoh penerapan:** Pembahasan ini tidak membahas pemilihan subgrup berorde prima untuk parameter protokol nyata.
+- **Contoh penerapan:** Untuk g = 5 dengan orde 22 di F_23^*, eksponen privat a = 6 dan b = 15 berada dalam rentang 0 sampai 21, sehingga keduanya valid.
 - **Kesalahan umum:** Kesalahan umum adalah memilih eksponen tanpa memperhatikan orde generator sehingga mengira rentang tidak terbatas.
 - **Keterkaitan:** Pengurangan eksponen modulo orde ini sejalan dengan teorema Euler pada Bab 2 buku ini.
 
@@ -32000,11 +32000,11 @@
 - **Tujuan:** Pembaca dapat mendefinisikan logaritma diskret x = log_g(h) sebagai eksponen yang memenuhi g^x = h dalam grup.
 - **Cakupan:** Dalam grup siklik dengan generator g, logaritma diskret dari h adalah eksponen x sehingga g^x = h.
 - **Kedalaman:** Logaritma diskret bergantung pada pilihan generator dan modulus, sehingga keduanya harus dinyatakan.
-- **Istilah dan definisi:** Notasi log_g(h) untuk logaritma diskret h terhadap basis g dalam F_p^*.
-- **Notasi:** Dalam F_23^* dengan g = 5, 5^6 ≡ 8 (mod 23), sehingga log_5(8) = 6.
+- **Istilah dan definisi:** Logaritma diskret log_g(h) adalah bilangan x dengan g^x ≡ h (mod p), jika x ada dalam rentang 0 sampai ord(g) − 1.
+- **Notasi:** Notasi log_g(h) untuk logaritma diskret h terhadap basis g dalam F_p^*.
 - **Persamaan atau metode:** Cari x dengan menghitung pangkat g^k dan membandingkan dengan h sampai ditemukan kecocokan.
 - **Asumsi dan batas:** Logaritma diskret tidak selalu ada jika h tidak berada dalam grup yang dibangkitkan oleh g.
-- **Contoh penerapan:** Pembahasan ini hanya berlaku dalam grup siklik berhingga.
+- **Contoh penerapan:** Dalam F_23^* dengan g = 5, log_5(8) = 6 karena 5^6 = 15625 ≡ 8 (mod 23).
 - **Kesalahan umum:** Kesalahan umum adalah menganggap log_g(h) unik tanpa mempertimbangkan orde g.
 - **Keterkaitan:** Eksponen dan pangkat dalam grup dibahas pada Bab 12 buku ini.
 
@@ -32017,13 +32017,13 @@
 - **Tujuan:** Pembaca dapat menjelaskan pencarian langsung untuk logaritma diskret dan memperkirakan jumlah langkahnya.
 - **Cakupan:** Pencarian langsung menghitung g^0, g^1, ⋯, g^{ord−1} dan membandingkan setiap hasil dengan h.
 - **Kedalaman:** Jumlah langkah pencarian langsung sebanding dengan orde g, sehingga makin besar grup makin banyak langkah.
-- **Istilah dan definisi:** Notasi ord(g) untuk orde g. Pencarian langsung membutuhkan paling banyak ord(g) perkalian.
-- **Notasi:** Untuk F_23^* dengan g = 5, pencarian langsung mencapai 8 pada langkah keenam.
+- **Istilah dan definisi:** Pencarian langsung logaritma diskret mencoba g^0, g^1, g^2, dan seterusnya sampai menemukan h; jumlah langkahnya paling banyak ord(g).
+- **Notasi:** Notasi ord(g) untuk orde g, dengan ord(5) = 22 di F_23^*.
 - **Persamaan atau metode:** Hitung g^k secara bertahap dengan mengalikan hasil sebelumnya dengan g, lalu hentikan ketika nilainya sama dengan h.
 - **Asumsi dan batas:** Pencarian langsung cukup untuk grup kecil, tetapi tidak praktis untuk grup yang sangat besar.
-- **Contoh penerapan:** Pembahasan ini mengasumsikan setiap perkalian dihitung dengan biaya konstan.
+- **Contoh penerapan:** Untuk F_23^* dengan g = 5 dan h = 8, pencarian langsung menemukan x = 6 setelah enam perkalian: 5, 2, 10, 4, 20, 8.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap pencarian langsung selalu gagal untuk semua grup besar tanpa menghitung perbandingannya.
-- **Keterkaitan:** Biaya perhitungan dibahas juga pada Bab 14 buku ini.
+- **Keterkaitan:** Biaya perhitungan dibahas juga pada Buku 21 Bab 14.
 
 </details>
 
@@ -32034,11 +32034,11 @@
 - **Tujuan:** Pembaca dapat menerapkan langkah bayi-raksasa untuk mencari logaritma diskret dengan jumlah langkah sekitar akar orde.
 - **Cakupan:** Langkah bayi-raksasa memilih m sekitar akar kuadrat orde, menyimpan g^j untuk j = 0 sampai m − 1, lalu mencari h · g^{−mi}.
 - **Kedalaman:** Jika h · (g^{−m})^i sama dengan g^j, maka log_g(h) = im + j.
-- **Istilah dan definisi:** Notasi m = ⌈√ord(g)⌉ dan tabel bayi untuk pasangan (g^j, j).
-- **Notasi:** Untuk log_5(8) di F_23^*, orde 5 adalah 22 sehingga m = 5. Tabel bayi memuat 1, 5, 2, 10, dan 4 untuk j = 0 sampai 4.
-- **Persamaan atau metode:** Hitung g^{−m} = 15 karena 5^5 = 20 dan 20 · 15 ≡ 1 (mod 23). Lalu h · g^{−m} = 8 · 15 ≡ 5, yang terdapat di tabel pada j = 1.
-- **Asumsi dan batas:** Dengan i = 1 dan j = 1, log_5(8) = 1 · 5 + 1 = 6, sesuai hasil pencarian langsung.
-- **Contoh penerapan:** Periksa hasil dengan menghitung g^x kembali untuk memastikan kecocokan.
+- **Istilah dan definisi:** Algoritma bayi-raksasa mencari x dengan g^x = h pada grup berorde n dengan membagi x = i·m + j, dengan m = ⌈√n⌉.
+- **Notasi:** Notasi m = ⌈√ord(g)⌉ dan tabel bayi untuk pasangan (g^j, j).
+- **Persamaan atau metode:** Bangun tabel bayi (g^j, j) untuk j = 0 sampai m − 1, hitung g^{−m}, lalu cari h · (g^{−m})^i di tabel untuk i = 0, 1, dan seterusnya.
+- **Asumsi dan batas:** Algoritma ini membutuhkan memori untuk tabel bayi sekitar √n, sehingga efisien hanya jika n kecil atau memori cukup.
+- **Contoh penerapan:** Untuk log_5(8) di F_23^*, ord(5) = 22 sehingga m = 5. Tabel bayi memuat 1, 5, 2, 10, dan 4 untuk j = 0 sampai 4. Dengan g^{−5} = 15, h · g^{−5} = 8 · 15 ≡ 5 = g^1 sehingga x = 1 · 5 + 1 = 6.
 - **Kesalahan umum:** Kesalahan umum adalah lupa menghitung invers g^m, sehingga pencarian gagal.
 - **Keterkaitan:** Invers modular dibahas pada Bab 2 buku ini.
 
@@ -32051,11 +32051,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kesulitan logaritma diskret bergantung pada grup dan representasi elemennya.
 - **Cakupan:** Kesulitan komputasi tidak sama untuk setiap grup. Grup dengan orde besar dan struktur tak teratur umumnya lebih sulit.
 - **Kedalaman:** Pada grup siklik berorde prima besar, algoritma umum membutuhkan jumlah langkah yang besar.
-- **Istilah dan definisi:** Notasi n untuk ukuran grup dan kompleksitas langkah bayi-raksasa sekitar √n.
-- **Notasi:** Untuk grup berorde 22 pada contoh kecil, langkah bayi-raksasa hanya memerlukan sekitar lima langkah basis.
+- **Istilah dan definisi:** Kesulitan logaritma diskret bergantung pada ukuran grup n, karena algoritma umum seperti bayi-raksasa memerlukan sekitar √n langkah.
+- **Notasi:** Notasi n untuk ukuran grup dan √n sebagai kompleksitas kasar langkah bayi-raksasa.
 - **Persamaan atau metode:** Bandingkan jumlah langkah untuk beberapa ukuran grup, lalu catat bagaimana pertumbuhannya berubah.
-- **Asumsi dan batas:** Pengukuran kesulitan dalam praktik juga bergantung pada perangkat dan implementasi, bukan hanya pada jumlah langkah.
-- **Contoh penerapan:** Pembahasan ini tidak menyatakan parameter tertentu aman untuk penggunaan nyata.
+- **Asumsi dan batas:** Pengukuran kesulitan dalam praktik juga bergantung pada perangkat dan implementasi, bukan hanya pada jumlah langkah. Pembahasan ini tidak menyatakan parameter tertentu aman untuk penggunaan nyata.
+- **Contoh penerapan:** Untuk grup berorde 22, langkah bayi-raksasa memerlukan sekitar lima langkah basis (m = 5), sedangkan untuk grup berorde sekitar 2^256, jumlah langkah menjadi sekitar 2^128.
 - **Kesalahan umum:** Kesalahan umum adalah menyimpulkan keamanan dari contoh kecil yang dapat diselesaikan dengan pencarian langsung.
 - **Keterkaitan:** Batas klaim keamanan dibahas di Bab 15 buku ini.
 
@@ -32068,11 +32068,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa dari A = g^a, pihak ketiga yang dapat menyelesaikan logaritma diskret dapat memperoleh a.
 - **Cakupan:** Dengan A = g^a dan B = g^b, mencari a dari A adalah masalah logaritma diskret, dan mencari K dari A dan B adalah masalah Diffie-Hellman.
 - **Kedalaman:** Keterkaitan antara keduanya belum dibuktikan untuk semua grup, sehingga hanya dinyatakan sebagai asumsi.
-- **Istilah dan definisi:** Notasi DLP untuk masalah logaritma diskret dan CDH untuk masalah Diffie-Hellman komputasional.
-- **Notasi:** Untuk A = 8 pada contoh Bab 12, logaritma diskret 8 terhadap 5 adalah 6, sehingga a = 6 dapat diperoleh pada parameter kecil ini.
+- **Istilah dan definisi:** Masalah logaritma diskret (DLP) adalah mencari a dari A = g^a, sedangkan masalah Diffie-Hellman komputasional (CDH) adalah menghitung g^{ab} dari g^a dan g^b.
+- **Notasi:** Notasi DLP untuk masalah logaritma diskret dan CDH untuk masalah Diffie-Hellman komputasional.
 - **Persamaan atau metode:** Gunakan contoh kecil untuk memperlihatkan jalur serangan, lalu catat bahwa parameter nyata jauh lebih besar.
-- **Asumsi dan batas:** Pembahasan ini tidak membuktikan bahwa setiap pemecahan logaritma diskret berarti pemecahan Diffie-Hellman.
-- **Contoh penerapan:** Pembahasan ini tidak membahas detail implementasi protokol nyata.
+- **Asumsi dan batas:** Pembahasan ini tidak membuktikan bahwa setiap pemecahan logaritma diskret berarti pemecahan Diffie-Hellman. Pembahasan ini tidak membahas detail implementasi protokol nyata.
+- **Contoh penerapan:** Untuk A = 8 pada parameter Bab 12 buku ini, logaritma diskret 8 terhadap 5 adalah 6, sehingga a = 6 dapat diperoleh dengan mudah pada parameter kecil ini.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap protokol aman hanya karena logaritma diskret sulit pada parameter kecil.
 - **Keterkaitan:** Pertukaran kunci dibahas pada Bab 12 buku ini sebagai konteks protokol.
 
@@ -32096,13 +32096,13 @@
 - **Tujuan:** Pembaca dapat menjelaskan fungsi satu arah sebagai fungsi yang mudah dihitung tetapi sulit dibalik tanpa informasi tambahan.
 - **Cakupan:** Fungsi satu arah f memiliki perhitungan mudah ke depan, tetapi inversnya sulit dihitung tanpa informasi rahasia.
 - **Kedalaman:** Kunci publik memungkinkan pihak lain mengenkripsi, sedangkan kunci privat diperlukan untuk dekripsi.
-- **Istilah dan definisi:** Notasi f(x) untuk fungsi satu arah dan f^{−1}(y) untuk inversnya bila tersedia.
-- **Notasi:** Pemangkatan modular g^x mod p mudah dihitung, tetapi mencari x dari g^x mod p sulit pada parameter besar.
+- **Istilah dan definisi:** Fungsi satu arah adalah fungsi yang mudah dihitung tetapi sulit dibalik untuk kebanyakan masukan. Pemangkatan modular g^x mod p dipakai sebagai kandidatnya.
+- **Notasi:** Notasi f(x) untuk fungsi satu arah dan f^{−1}(y) untuk inversnya bila tersedia.
 - **Persamaan atau metode:** Tentukan fungsi yang mudah dihitung, lalu nyatakan informasi apa yang diperlukan untuk membalik fungsi itu.
-- **Asumsi dan batas:** Fungsi satu arah tidak terbukti sulit secara umum. Sifat ini diasumsikan pada kriptografi.
-- **Contoh penerapan:** Pembahasan ini tidak menjamin bahwa setiap fungsi yang tampak sulit benar-benar satu arah.
+- **Asumsi dan batas:** Fungsi satu arah tidak terbukti sulit secara umum. Sifat ini diasumsikan pada kriptografi. Pembahasan ini tidak menjamin bahwa setiap fungsi yang tampak sulit benar-benar satu arah.
+- **Contoh penerapan:** Untuk p = 23 dan g = 5, menghitung 5^6 mod 23 = 8 mudah, sedangkan mencari x dari 5^x ≡ 8 membutuhkan pencarian yang menjadi sulit pada parameter besar.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap fungsi satu arah sebagai fungsi yang tidak dapat dihitung ke depan.
-- **Keterkaitan:** Pemetaan antarstruktur aljabar dibahas pada Buku 12 Bab 10 sebagai latar homomorfisme.
+- **Keterkaitan:** Sifat pangkat dan invers modular yang menopang fungsi ini dibahas pada Bab 1 dan Bab 2 buku ini.
 
 </details>
 
@@ -32113,11 +32113,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan fungsi jebakan sebagai fungsi satu arah yang menjadi mudah dibalik dengan informasi rahasia.
 - **Cakupan:** Fungsi jebakan memiliki informasi rahasia, misalnya faktorisasi modulus, yang membuat inversnya dapat dihitung efisien.
 - **Kedalaman:** Informasi rahasia pada fungsi jebakan disebut trapdoor dan hanya dimiliki pihak yang membuat kunci.
-- **Istilah dan definisi:** Notasi trapdoor untuk informasi rahasia dan E_pk untuk fungsi enkripsi dengan kunci publik pk.
-- **Notasi:** Pada RSA, informasi rahasia dapat berupa φ(n) atau faktorisasi n = pq.
+- **Istilah dan definisi:** Fungsi jebakan adalah fungsi satu arah yang mudah dibalik bagi pihak yang memegang informasi rahasia (trapdoor).
+- **Notasi:** Notasi E_pk untuk fungsi enkripsi dengan kunci publik pk, dan sk untuk informasi rahasia (trapdoor).
 - **Persamaan atau metode:** Tentukan parameter publik dan rahasia, lalu periksa apakah inversi mudah dengan informasi rahasia.
 - **Asumsi dan batas:** Keamanan fungsi jebakan bergantung pada asumsi bahwa informasi rahasia sulit diperoleh dari parameter publik.
-- **Contoh penerapan:** Pembahasan ini tidak membuktikan keberadaan fungsi jebakan untuk semua asumsi.
+- **Contoh penerapan:** Pada RSA dengan n = 33, faktorisasi 3 · 11 atau nilai φ(33) = 20 adalah informasi rahasia yang memudahkan pembalikan enkripsi.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap fungsi jebakan dapat dibalik tanpa informasi rahasia.
 - **Keterkaitan:** Aritmetika modular dengan modulus komposit dibahas pada Bab 1 buku ini.
 
@@ -32130,11 +32130,11 @@
 - **Tujuan:** Pembaca dapat menghitung kunci RSA kecil, enkripsi, dan dekripsi untuk pesan sederhana.
 - **Cakupan:** RSA memakai modulus n = pq, eksponen publik e dengan gcd(e, φ(n)) = 1, dan eksponen privat d sehingga e d ≡ 1 (mod φ(n)).
 - **Kedalaman:** Dengan p = 3, q = 11, n = 33, φ(n) = 20, e = 3, dan d = 7 karena 3 · 7 = 21 ≡ 1 (mod 20).
-- **Istilah dan definisi:** Notasi n = pq, φ(n) = (p − 1)(q − 1), dan c = m^e mod n untuk enkripsi.
-- **Notasi:** Untuk pesan m = 4, c = 4^3 mod 33 = 64 mod 33 = 31. Dekripsi menghasilkan 31^7 mod 33 = 4.
+- **Istilah dan definisi:** RSA memakai n = pq, φ(n) = (p − 1)(q − 1), dan pasangan (e, d) dengan e · d ≡ 1 (mod φ(n)).
+- **Notasi:** Notasi n = pq, φ(n) = (p − 1)(q − 1), dan c = m^e mod n untuk enkripsi.
 - **Persamaan atau metode:** Hitung φ(n), pilih e yang relatif prima dengan φ(n), cari d dengan invers modular, lalu uji dengan pesan kecil.
-- **Asumsi dan batas:** Contoh ini hanya ilustrasi aljabar. Parameter sekecil ini tidak aman untuk penggunaan apa pun.
-- **Contoh penerapan:** Pesan m harus berada dalam rentang 0 sampai n − 1 agar enkripsi terdefinisi dengan baik.
+- **Asumsi dan batas:** Contoh ini hanya ilustrasi aljabar dan parameter sekecil ini tidak aman untuk penggunaan apa pun. Pesan m harus berada dalam rentang 0 sampai n − 1 agar enkripsi terdefinisi dengan baik.
+- **Contoh penerapan:** Untuk p = 3, q = 11, n = 33, e = 3, d = 7, dan pesan m = 4: c = 4^3 mod 33 = 64 mod 33 = 31, dan dekripsi 31^7 mod 33 = 4.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung d sebagai invers e modulo n, bukan modulo φ(n).
 - **Keterkaitan:** Invers modular dan teorema Euler dibahas pada Bab 2 buku ini.
 
@@ -32147,11 +32147,11 @@
 - **Tujuan:** Pembaca dapat menyebut asumsi kesulitan yang mendasari RSA dan Diffie-Hellman serta statusnya sebagai asumsi.
 - **Cakupan:** Asumsi kesulitan menyatakan bahwa masalah tertentu sulit dipecahkan dalam waktu polinomial untuk parameter yang cukup besar.
 - **Kedalaman:** Asumsi faktorisasi menyatakan bahwa memfaktorkan modulus besar sulit. Asumsi logaritma diskret menyatakan bahwa mencari eksponen sulit.
-- **Istilah dan definisi:** Notasi asumsi RSA dan asumsi DLP sebagai pernyataan yang tidak terbukti secara umum.
-- **Notasi:** Untuk n = 33, faktorisasi 3 · 11 dapat dilakukan dengan pencarian kecil, sehingga contoh ini tidak menguji asumsi apa pun.
+- **Istilah dan definisi:** Asumsi kesulitan adalah pernyataan bahwa masalah tertentu, seperti faktorisasi n atau logaritma diskret, sulit diselesaikan dalam waktu polinomial.
+- **Notasi:** Notasi asumsi RSA dan asumsi DLP untuk pernyataan kesulitan masing-masing masalah.
 - **Persamaan atau metode:** Tuliskan asumsi secara eksplisit sebelum menyimpulkan keamanan skema apa pun.
-- **Asumsi dan batas:** Pembuktian keamanan relatif terhadap asumsi tidak sama dengan jaminan keamanan absolut.
-- **Contoh penerapan:** Pembahasan ini tidak menyatakan bahwa asumsi tersebut akan tetap benar selamanya.
+- **Asumsi dan batas:** Pembuktian keamanan relatif terhadap asumsi tidak sama dengan jaminan keamanan absolut. Pembahasan ini tidak menyatakan bahwa asumsi tersebut akan tetap benar selamanya.
+- **Contoh penerapan:** Untuk n = 33, faktorisasi 3 · 11 dapat dilakukan dengan pencarian kecil, sehingga contoh ini tidak menguji asumsi apa pun.
 - **Kesalahan umum:** Kesalahan umum adalah mengklaim skema aman tanpa menyebut asumsi kesulitan yang dipakai.
 - **Keterkaitan:** Asumsi kesulitan logaritma diskret dibahas pada Bab 13 buku ini.
 
@@ -32192,11 +32192,11 @@
 - **Tujuan:** Pembaca dapat memeriksa ulang setiap contoh hitungan dengan perhitungan terpisah sebelum menerimanya.
 - **Cakupan:** Validasi contoh berarti menghitung ulang hasil dengan cara yang berbeda atau dengan langkah verifikasi.
 - **Kedalaman:** Setiap contoh modular dapat diperiksa dengan menghitung selisih terhadap kelipatan modulus.
-- **Istilah dan definisi:** Notasi uji untuk pemeriksaan ulang, dengan hasil yang dibandingkan secara eksplisit.
-- **Notasi:** Untuk Diffie-Hellman dengan p = 23 dan g = 5, A = 8, B = 19, dan rahasia 2 dapat diperiksa ulang dengan dua urutan pangkat.
+- **Istilah dan definisi:** Validasi ulang adalah pemeriksaan ulang sebuah contoh hitung oleh langkah terpisah, dengan hasil yang dibandingkan secara eksplisit.
+- **Notasi:** Notasi (p, g, A, B, K) untuk parameter, pesan publik, dan rahasia pada protokol Diffie-Hellman.
 - **Persamaan atau metode:** Tuliskan hasil antara setiap langkah, lalu bandingkan hasil akhir dari dua jalur perhitungan.
 - **Asumsi dan batas:** Validasi yang hanya mengulang langkah yang sama tidak selalu menangkap kesalahan.
-- **Contoh penerapan:** Pembahasan ini tidak menggantikan pemeriksaan oleh pihak independen untuk contoh penting.
+- **Contoh penerapan:** Untuk Diffie-Hellman dengan p = 23 dan g = 5, A = 8, B = 19, dan rahasia 2: 19^6 ≡ 2 dan 8^15 ≡ 2 (mod 23), sehingga kedua pihak memperoleh nilai yang sama.
 - **Kesalahan umum:** Kesalahan umum adalah menyalin hasil dari sumber lain tanpa menghitung ulang.
 - **Keterkaitan:** Pencatatan langkah dan reproduksibilitas dibahas pada Buku 21 Bab 15 sebagai pembanding.
 
@@ -32209,11 +32209,11 @@
 - **Tujuan:** Pembaca dapat menyatakan batas klaim keamanan dengan jelas dan membedakannya dari bukti matematis.
 - **Cakupan:** Klaim keamanan harus menyebut asumsi, model ancaman, dan parameter yang digunakan.
 - **Kedalaman:** Aljabar yang benar tidak otomatis menjamin keamanan sistem yang dibangun di atasnya.
-- **Istilah dan definisi:** Notasi klaim keamanan terhadap asumsi tertentu, bukan klaim absolut.
-- **Notasi:** Contoh RSA dengan n = 33 benar secara aljabar, tetapi tidak memberi klaim keamanan apa pun.
+- **Istilah dan definisi:** Klaim keamanan relatif adalah pernyataan bahwa suatu skema aman selama asumsi kesulitan tertentu berlaku, bukan jaminan absolut.
+- **Notasi:** Notasi A untuk asumsi kesulitan dan K untuk klaim keamanan yang bergantung pada A.
 - **Persamaan atau metode:** Susun klaim sebagai pernyataan bersyarat, misalnya aman jika masalah tertentu sulit, lalu sebutkan parameter minimumnya.
 - **Asumsi dan batas:** Klaim yang tidak menyebut asumsi dapat menyesatkan pembaca tentang tingkat kepastiannya.
-- **Contoh penerapan:** Pembahasan ini tidak menetapkan ukuran parameter minimum untuk penggunaan nyata.
+- **Contoh penerapan:** Contoh RSA dengan n = 33 benar secara aljabar: 4^3 mod 33 = 31 dan 31^7 mod 33 = 4, tetapi n = 33 terlalu kecil untuk memberi klaim keamanan.
 - **Kesalahan umum:** Kesalahan umum adalah menyimpulkan keamanan dari kebenaran hitungan kecil.
 - **Keterkaitan:** Asumsi kesulitan dibahas pada Bab 14 buku ini.
 
@@ -32226,11 +32226,11 @@
 - **Tujuan:** Pembaca dapat mengenali parameter kecil yang tidak cocok untuk penggunaan nyata dan menyebut alasannya.
 - **Cakupan:** Parameter kecil dapat diselesaikan dengan pencarian langsung atau algoritma sederhana.
 - **Kedalaman:** Ukuran parameter yang tepat bergantung pada standar terkini dan model ancaman, bukan pada contoh buku.
-- **Istilah dan definisi:** Notasi parameter p, q, g, dan n sebagai nilai yang harus dinilai terhadap standar.
-- **Notasi:** Dengan p = 23, logaritma diskret dapat dicari langsung dalam kurang dari 22 langkah, sehingga parameter ini tidak layak.
+- **Istilah dan definisi:** Parameter protokol kriptografi adalah nilai seperti p, g, dan n yang harus memenuhi ukuran minimum agar aman.
+- **Notasi:** Notasi p, g, dan n untuk parameter protokol, dengan ord(g) sebagai ukuran grup yang dipakai.
 - **Persamaan atau metode:** Periksa ukuran parameter dengan standar yang berlaku, lalu catat batas yang tidak terpenuhi.
 - **Asumsi dan batas:** Pemilihan parameter tidak boleh dilakukan hanya berdasarkan kemudahan perhitungan.
-- **Contoh penerapan:** Pembahasan ini hanya memberi peringatan, tidak menggantikan rekomendasi resmi.
+- **Contoh penerapan:** Dengan p = 23, log_5(8) = 6 dapat dicari dengan enam perkalian, sehingga parameter sekecil ini jelas tidak sesuai untuk penggunaan nyata.
 - **Kesalahan umum:** Kesalahan umum adalah memakai contoh buku sebagai parameter produksi.
 - **Keterkaitan:** Konsep pencarian langsung untuk logaritma diskret dibahas pada Bab 13 buku ini.
 
@@ -32243,11 +32243,11 @@
 - **Tujuan:** Pembaca dapat menjelaskan bahwa implementasi yang benar secara matematis dapat tetap lemah karena detail teknis.
 - **Cakupan:** Detail implementasi meliputi sumber bilangan acak, kebocoran waktu eksekusi, dan penanganan kesalahan.
 - **Kedalaman:** Bilangan acak untuk eksponen privat harus dihasilkan dengan sumber yang memadai untuk tujuan keamanan.
-- **Istilah dan definisi:** Notasi sumber acak sebagai komponen yang tidak boleh diprediksi oleh pihak lain.
-- **Notasi:** Eksponen privat a yang dipilih dari pola sederhana dapat ditebak, meskipun perhitungan pangkatnya benar.
-- **Persamaan atau metode:** Gunakan pustaka yang telah diuji untuk pembangkitan kunci dan operasi kriptografi, bukan implementasi sendiri untuk penggunaan nyata.
-- **Asumsi dan batas:** Catat sumber acak, parameter, dan versi pustaka yang digunakan saat melakukan verifikasi.
-- **Contoh penerapan:** Pembahasan ini tidak mencakup rincian serangan samping secara lengkap.
+- **Istilah dan definisi:** Sumber acak adalah komponen yang menghasilkan nilai yang tidak dapat diprediksi pihak lain, dan dipakai untuk memilih eksponen privat.
+- **Notasi:** Notasi a dan b untuk eksponen privat yang dipilih dari sumber acak.
+- **Persamaan atau metode:** Gunakan pustaka yang telah diuji untuk pembangkitan kunci dan operasi kriptografi, bukan implementasi sendiri untuk penggunaan nyata. Catat sumber acak, parameter, dan versi pustaka yang digunakan saat melakukan verifikasi.
+- **Asumsi dan batas:** Pembahasan ini tidak mencakup rincian serangan samping secara lengkap. Eksponen privat yang dipilih dari pola sederhana dapat ditebak, meskipun perhitungan pangkatnya benar.
+- **Contoh penerapan:** Eksponen privat a = 2 dapat ditebak dengan mencoba semua pilihan kecil, sehingga a harus diambil dari sumber acak yang kuat.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap eksponen yang dipilih dengan pola mudah sebagai rahasia yang kuat.
 - **Keterkaitan:** Pencatatan parameter dan reproduksibilitas dibahas pada Buku 21 Bab 15 sebagai pembanding.
 
@@ -32260,11 +32260,11 @@
 - **Tujuan:** Pembaca dapat menyusun laporan kriptografi yang jujur tentang asumsi, batas, dan hasil pengujian.
 - **Cakupan:** Penggunaan bertanggung jawab berarti tidak memakai skema tanpa analisis risiko dan pemeriksaan pihak berkompeten.
 - **Kedalaman:** Laporan yang bertanggung jawab memuat asumsi, parameter, batas klaim, dan status verifikasi.
-- **Istilah dan definisi:** Notasi A untuk asumsi dan K untuk klaim yang harus didukung oleh A.
-- **Notasi:** Klaim bahwa skema aman harus didahului oleh pernyataan asumsi, misalnya bahwa faktorisasi besar sulit.
+- **Istilah dan definisi:** Klaim keamanan adalah pernyataan bahwa suatu skema aman, dan klaim ini hanya sah bila disertai asumsi yang dinyatakan secara eksplisit.
+- **Notasi:** Notasi A untuk asumsi dan K untuk klaim yang harus didukung oleh A.
 - **Persamaan atau metode:** Tuliskan asumsi dan batas di awal laporan, lalu tandai bagian yang belum diverifikasi oleh pihak independen.
-- **Asumsi dan batas:** Pembahasan ini tidak mengatur kewajiban hukum atau kebijakan penggunaan tertentu.
-- **Contoh penerapan:** Penelitian kriptografi perlu diuji ulang seiring perkembangan algoritma dan perangkat.
+- **Asumsi dan batas:** Pembahasan ini tidak mengatur kewajiban hukum atau kebijakan penggunaan tertentu. Laporan tanpa asumsi dapat disalahpahami sebagai jaminan keamanan.
+- **Contoh penerapan:** Untuk RSA dengan n berukuran 2048 bit, klaim keamanan harus menyebut asumsi bahwa faktorisasi n sulit, bukan sekadar menulis 'skema ini aman'.
 - **Kesalahan umum:** Kesalahan umum adalah menyebarkan contoh mainan sebagai bukti kekuatan skema kepada pengguna akhir.
 - **Keterkaitan:** Batas klaim pada keseluruhan buku dibahas pada Bab 14 buku ini.
 
