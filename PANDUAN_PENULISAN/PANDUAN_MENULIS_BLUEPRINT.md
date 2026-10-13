@@ -55,8 +55,6 @@ AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Age
 
 </details>
 
-____
-
 </details>
 </details>
 <details>
