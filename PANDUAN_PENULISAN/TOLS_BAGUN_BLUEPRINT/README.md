@@ -40,6 +40,7 @@ Executor berhak memperbarui `TOLS_BAGUN_BLUEPRINT` (kode, uji, dan README) tanpa
 - 1.0.1: uji roundtrip Buku 01-15 diperbarui menjadi Buku 01-16, karena Buku 16 sudah kanonik (ditulis ulang dengan paket ini). Tidak ada perubahan kode pemeriksa atau standar minimum.
 - 1.0.2: uji roundtrip diperbarui: drift layout tinggal Buku 03, 06, 07, 08 (Buku 09 dinormalkan saat run ronde perbaikan audit). Tidak ada perubahan kode pemeriksa atau standar minimum.
 - 1.0.3: uji roundtrip diperbarui: tidak ada lagi drift layout di Buku 01-16 (Buku 03, 06, 07, 08 dinormalkan). Tidak ada perubahan kode pemeriksa atau standar minimum.
+- 1.0.4: uji roundtrip diperbarui untuk Buku 17 yang sudah kanonik (daftar kanonik 1-17, belum kanonik 18-24). Tidak ada perubahan kode pemeriksa atau standar minimum.
 
 ## Persyaratan
 

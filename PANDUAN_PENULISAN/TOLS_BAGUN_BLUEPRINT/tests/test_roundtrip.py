@@ -35,10 +35,10 @@ class RoundTripTests(unittest.TestCase):
                 continue
             (identical if R.render_book(book) == text[start:end] else drift).append(n)
         # Buku 01-16 terbaca dan seluruhnya kanonik (1.0.3).
-        # Buku 16 sudah ditulis ulang dengan TOLS_BAGUN_BLUEPRINT (versi 1.0.1); 17-24 belum.
-        self.assertEqual(sorted(identical + drift), list(range(1, 17)))
+        # Buku 16 (1.0.1) dan Buku 17 (1.0.4) sudah ditulis ulang dengan TOLS_BAGUN_BLUEPRINT; 18-24 belum.
+        self.assertEqual(sorted(identical + drift), list(range(1, 18)))
         self.assertEqual(drift, [], f"drift tidak sesuai: {drift}")  # Buku 03, 06, 07, 08 dinormalkan (1.0.3)
-        self.assertEqual(noncanonical, list(range(17, 25)))
+        self.assertEqual(noncanonical, list(range(18, 25)))
         for n in (1, 2, 4, 5, 10, 11, 12, 13, 14, 15, 16):
             self.assertIn(n, identical)
 
