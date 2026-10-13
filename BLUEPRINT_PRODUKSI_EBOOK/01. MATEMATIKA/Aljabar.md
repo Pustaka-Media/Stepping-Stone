@@ -26419,7 +26419,7 @@
 
 **Prasyarat:** Buku 06 untuk perkalian matriks, matriks identitas, transpos, dan determinan; Buku 07 untuk ruang vektor, subruang, basis, transformasi linear, dan representasi matriks.
 
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (kurung Lie, identitas Jacobi, contoh matriks, subaljabar, ideal, turunan dan pusat, homomorfisme, dan representasi). Pengayaan: Bab 10 sampai Bab 15 (representasi adjoint, nilpoten dan solvabel, aljabar klasik, eksponensial matriks, dan sintesis).
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (kurung Lie, identitas Jacobi, contoh matriks, subaljabar, ideal, turunan dan pusat, homomorfisme, representasi, dan representasi adjoint). Pengayaan: Bab 11 sampai Bab 15 (nilpoten dan solvabel, komutator dan deret turunan, aljabar klasik, eksponensial matriks, dan sintesis).
 
 **Tujuan buku:** Membangun pemahaman aljabar Lie dari kurung matriks: memeriksa syarat kurung, menghitung subaljabar, ideal, dan representasi, serta membedakan homomorfisme dari pemetaan yang hanya linear.
 
@@ -26564,7 +26564,7 @@
 - **Notasi:** a dan b menyatakan skalar dari medan. x, y, dan z menyatakan vektor dalam L.
 - **Persamaan atau metode:** Ekspansikan setiap argumen dengan linearitas, lalu kumpulkan koefisien skalar pada hasil akhir.
 - **Asumsi dan batas:** Linearitas diuji pada skalar dari medan yang sama; medan lain dapat menghasilkan struktur yang berbeda.
-- **Contoh penerapan:** Untuk kurung [x, y] = x1 y2 − x2 y1 pada R², linearitas di x dan y dapat diperiksa langsung dari rumus.
+- **Contoh penerapan:** Pada R³, produk silang memberi kurung Lie. Untuk x = (x1, x2, x3) dan y = (y1, y2, y3), linearitas di x dan y dapat diperiksa langsung dari komponennya.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap [x + y, z] = [x, z] + [y, z] saja sudah cukup tanpa memeriksa skalar.
 - **Keterkaitan:** Pembuktian linearitas pada ruang matriks memakai sifat distributif perkalian matriks dari Buku 06 Bab 2.
 
@@ -26580,7 +26580,7 @@
 - **Istilah dan definisi:** Antisimetri berarti [x, y] = −[y, x]. Kurung nol berarti [x, y] = 0 untuk pasangan tertentu.
 - **Notasi:** Notasi 0 menyatakan vektor nol dalam L. Kurung nol tidak selalu berarti x = 0 atau y = 0.
 - **Persamaan atau metode:** Ekspansikan [x + y, x + y] = 0 menjadi [x, x] + [x, y] + [y, x] + [y, y], lalu sederhanakan.
-- **Asumsi dan batas:** Antisimetri diturunkan dari [x, x] = 0 hanya bila medan tidak berkarakteristik 2.
+- **Asumsi dan batas:** Antisimetri diturunkan dari [x, x] = 0 pada medan berkarakteristik berapa pun. Yang berbeda pada karakteristik 2 hanyalah bahwa [x, x] = 0 tidak mengikuti dari antisimetri saja.
 - **Contoh penerapan:** Pada R³ dengan produk silang, [x, x] = 0 dan [e1, e2] = e3, sehingga kurung e1 dan e2 tidak nol.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap antisimetri selalu berlaku di medan karakteristik 2 tanpa pemeriksaan.
 - **Keterkaitan:** Kurung nol pada elemen pusat dibahas di Bab 7 buku ini sebagai bagian dari struktur aljabar Lie.
@@ -26900,7 +26900,7 @@
 - **Cakupan:** Kesalahan menganggap subruang sebagai subaljabar, kesalahan memakai basis salah, dan kesalahan kurung hasil.
 - **Kedalaman:** Pembaca membuat daftar pasangan basis, menghitung setiap kurung, lalu memeriksa keanggotaan hasil.
 - **Istilah dan definisi:** Penutupan berarti setiap kurung dua elemen subaljabar tetap berada di subaljabar. Keanggotaan diuji secara linear.
-- **Notasi:** ∈ menyatakan keanggotaan. Notasi span menyatakan ruang yang dibangkitkan oleh basis.
+- **Notasi:** x ∈ h berarti x termasuk subruang h. Notasi span menyatakan ruang yang dibangkitkan oleh basis.
 - **Persamaan atau metode:** Buat daftar pasangan basis, hitung setiap kurung, lalu cek apakah hasilnya merupakan kombinasi basis.
 - **Asumsi dan batas:** Pemeriksaan basis cukup hanya bila kurung bilinear; pemeriksaan elemen acak tidak menggantikan bukti.
 - **Contoh penerapan:** Subruang span{e} pada sl(2) tertutup, tetapi span{e, f} tidak tertutup karena [e, f] = h tidak berada di span{e, f}.
@@ -26928,7 +26928,7 @@
 - **Cakupan:** Definisi ideal, perbedaan dengan subaljabar, dan contoh pada gl(2) serta sl(2).
 - **Kedalaman:** Pembaca memeriksa [g, i] ⊆ i untuk setiap g dalam aljabar dan i dalam ideal yang diuji.
 - **Istilah dan definisi:** Ideal i dari aljabar Lie g adalah subruang dengan [g, i] ⊆ i. Setiap ideal juga subaljabar.
-- **Notasi:** g menyatakan aljabar Lie induk. i menyatakan ideal. ⊆ menyatakan inklusi himpunan.
+- **Notasi:** g menyatakan aljabar Lie induk dan i menyatakan ideal di dalamnya.
 - **Persamaan atau metode:** Uji subruang secara linear, lalu uji bahwa kurung elemen g dengan basis i tetap berada di i.
 - **Asumsi dan batas:** Tidak setiap subaljabar adalah ideal; perbedaan utama adalah kurung dengan seluruh g, bukan hanya dengan i.
 - **Contoh penerapan:** Pada sl(2), subruang span{e} bukan ideal karena [f, e] = −h tidak berada di span{e}.
@@ -26945,7 +26945,7 @@
 - **Cakupan:** Definisi kernel sebagai himpunan elemen yang dipetakan ke nol, serta pembuktian bahwa ia ideal.
 - **Kedalaman:** Pembaca memeriksa bahwa jika φ(i) = 0, maka φ([g, i]) = [φ(g), φ(i)] = 0.
 - **Istilah dan definisi:** ker φ = {x ∈ g | φ(x) = 0} untuk homomorfisme φ: g → h. Kernel ini adalah ideal dalam g.
-- **Notasi:** φ menyatakan homomorfisme aljabar Lie. ker menyatakan kernel. ∈ menyatakan keanggotaan.
+- **Notasi:** φ menyatakan homomorfisme aljabar Lie. ker menyatakan kernel. {x ∈ g | φ(x) = 0} dibaca himpunan semua x di g yang memenuhi syarat.
 - **Persamaan atau metode:** Gunakan sifat homomorfisme φ([x, y]) = [φ(x), φ(y)] untuk memeriksa penyerapan kurung.
 - **Asumsi dan batas:** Bukti ini bergantung pada definisi homomorfisme; pemetaan linear saja belum cukup.
 - **Contoh penerapan:** Pada sl(2), pemetaan nol ke R adalah homomorfisme dan kernelnya seluruh sl(2), yang merupakan ideal.
@@ -26975,15 +26975,15 @@
 <summary><strong>D. Ideal maksimal dan sederhana</strong></summary>
 
 **Brief:**
-- **Tujuan:** Memperkenalkan ideal sederhana sebagai ideal tak nol yang tidak memuat ideal lain selain nol dan dirinya.
-- **Cakupan:** Definisi ideal sederhana dan maksimal, serta hubungan dengan hasil bagi yang sederhana.
-- **Kedalaman:** Pembaca memeriksa ideal yang tidak memuat subideal tak trivial sebagai kandidat sederhana.
-- **Istilah dan definisi:** Ideal i sederhana bila i ≠ 0 dan satu-satunya ideal di dalam i adalah 0 dan i.
-- **Notasi:** 0 menyatakan ideal nol. Notasi ≠ menyatakan tidak sama dengan.
-- **Persamaan atau metode:** Periksa subideal satu per satu, lalu buktikan bahwa tidak ada ideal tengah selain nol dan i.
-- **Asumsi dan batas:** Konsep sederhana pada aljabar Lie tidak selalu sama dengan konsep pada gelanggang komutatif.
-- **Contoh penerapan:** Pada sl(2) dengan basis standar, sl(2) sendiri sederhana sebagai aljabar Lie atas R.
-- **Kesalahan umum:** Kesalahan umum adalah menyamakan ideal sederhana dengan ideal berdimensi satu.
+- **Tujuan:** Memperkenalkan ideal maksimal dan aljabar sederhana, dua konsep untuk membedakan aljabar Lie yang tidak dapat diuraikan lebih lanjut.
+- **Cakupan:** Definisi ideal sejati, ideal maksimal, dan aljabar Lie sederhana yang nonabelian.
+- **Kedalaman:** Pembaca memeriksa ideal sejati satu per satu, lalu menentukan apakah ia maksimal dan apakah aljabar induknya nonabelian.
+- **Istilah dan definisi:** Ideal sejati adalah ideal i dengan i ≠ g. Ideal maksimal adalah ideal sejati yang tidak berada di dalam ideal sejati lain. Aljabar sederhana adalah aljabar nonabelian yang hanya memiliki ideal 0 dan dirinya.
+- **Notasi:** i ≠ g menyatakan i bukan seluruh g. 0 menyatakan ideal nol.
+- **Persamaan atau metode:** Ideal j dalam g/i sesuai dengan ideal j' di g yang memuat i. Karena itu i maksimal bila tidak ada ideal sejati di antara i dan g.
+- **Asumsi dan batas:** Hasil bagi disebut sederhana hanya bila nonabelian, sehingga aljabar abelian berdimensi satu tidak lolos sebagai sederhana.
+- **Contoh penerapan:** Pada sl(2) tidak ada ideal sejati tak nol, sehingga sl(2) sederhana. Aljabar abelian satu dimensi tidak sederhana karena abelian.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan ideal sederhana dengan ideal berdimensi satu, atau menganggap aljabar abelian sebagai sederhana.
 - **Keterkaitan:** Ideal dalam gelanggang dibahas di Buku 12 Bab 7.
 
 </details>
@@ -27075,7 +27075,7 @@
 - **Cakupan:** Pusat sebagai himpunan kurung nol dan contoh bila pusat sama dengan seluruh aljabar.
 - **Kedalaman:** Pembaca membandingkan pusat dengan aljabar turunan untuk melihat apakah kurung memberi nol.
 - **Istilah dan definisi:** Kurung x dengan z nol untuk setiap x berarti z ∈ z(g). Pusat dan turunan saling terkait lewat dimensi.
-- **Notasi:** dim menyatakan dimensi ruang vektor. Tanda ⊆ menyatakan inklusi subruang.
+- **Notasi:** dim z(g) dan dim [g, g] menyatakan banyaknya unsur dalam basis masing-masing. Tanda ⊆ menyatakan inklusi subruang.
 - **Persamaan atau metode:** Hitung dim z(g) dan dim [g, g] untuk aljabar kecil, lalu bandingkan keduanya dengan dimensi g.
 - **Asumsi dan batas:** Hubungan dimensi ini hanya memberi gambaran; tidak selalu menentukan struktur secara lengkap.
 - **Contoh penerapan:** Untuk aljabar abelian, dim z(g) = dim g dan [g, g] = 0.
@@ -27092,7 +27092,7 @@
 - **Cakupan:** Matriks skalar cI sebagai pusat gl(n) dan pembuktiannya melalui basis E_ij.
 - **Kedalaman:** Pembaca menghitung [cI, E_ij] = 0 dan menguji apakah matriks lain di pusat juga memenuhi syarat.
 - **Istilah dan definisi:** cI adalah matriks skalar dengan c pada diagonal utama dan nol di luar diagonal. I menyatakan identitas.
-- **Notasi:** c menyatakan skalar. E_ij menyatakan matriks satuan dengan 1 pada posisi (i, j).
+- **Notasi:** c menyatakan skalar. E_ij adalah basis gl(n) yang juga dipakai pada Bab 4 buku ini.
 - **Persamaan atau metode:** Hitung kurung cI dengan E_ij; karena I komut dengan semua matriks, [cI, E_ij] = 0.
 - **Asumsi dan batas:** Pusat gl(n) memuat tepat matriks skalar; bukti lengkap membutuhkan argumen basis E_ij.
 - **Contoh penerapan:** Untuk gl(2), z(gl(2)) = span{I}, karena hanya matriks skalar yang komut dengan semua matriks 2 × 2.
@@ -27193,7 +27193,7 @@
 - **Asumsi dan batas:** Contoh yang lolos belum membuktikan homomorfisme umum; syarat harus diperiksa untuk semua elemen.
 - **Contoh penerapan:** Pemetaan X ↦ X^T pada gl(n) tidak menjaga kurung karena [X^T, Y^T] = −[X, Y]^T, sehingga bukan homomorfisme.
 - **Kesalahan umum:** Kesalahan umum adalah mengira transpos adalah homomorfisme aljabar Lie hanya karena linear.
-- **Keterkaitan:** Pembahasan transpos dan matriks simetris dilakukan di Buku 06 Bab 4.
+- **Keterkaitan:** Contoh transpos sebagai pemetaan pada matriks dibahas di Buku 06 Bab 4.
 
 </details>
 
@@ -27267,7 +27267,7 @@
 - **Cakupan:** Representasi trivial ρ(x) = 0, dan representasi adjoint ad: g → gl(g) sebagai contoh penting.
 - **Kedalaman:** Pembaca memeriksa bahwa representasi trivial menjaga kurung karena semua hasilnya nol.
 - **Istilah dan definisi:** ρ(x) = 0 untuk setiap x adalah representasi trivial. ad_x(y) = [x, y] mendefinisikan representasi adjoint.
-- **Notasi:** ad menyatakan representasi adjoint. Notasi 0 menyatakan operator nol.
+- **Notasi:** ad hanya disebut sekilas di sini; definisinya dibahas di Bab 10. Notasi 0 menyatakan operator nol.
 - **Persamaan atau metode:** Untuk representasi trivial, cukup periksa 0 = [0, 0]; untuk ad, periksa identitas Jacobi dari Bab 3.
 - **Asumsi dan batas:** Representasi trivial tidak membawa informasi struktur; ia berguna sebagai kasus batas.
 - **Contoh penerapan:** Untuk sl(2), representasi adjoint berdimensi tiga dan dibahas lebih rinci di Bab 10.
@@ -27289,7 +27289,7 @@
 - **Asumsi dan batas:** Satu pasangan basis yang lolos tidak membuktikan representasi; syarat harus diperiksa untuk semua pasangan basis.
 - **Contoh penerapan:** Pada sl(2), pemetaan yang mengirim e, f, h ke matriks diagonal sembarang tidak menjaga kurung, karena [e, f] = h tidak nol sedangkan kurung dua matriks diagonal selalu nol.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap representasi selalu berdimensi sama dengan aljabar induknya.
-- **Keterkaitan:** Pemeriksaan representasi dalam kerangka kerja gelanggang dibahas di Buku 12 Bab 13.
+- **Keterkaitan:** Contoh matriks nonkomutatif sebagai pembanding dibahas di Buku 12 Bab 13.
 
 </details>
 
@@ -27385,7 +27385,7 @@
 - **Asumsi dan batas:** Contoh satu basis tidak cukup untuk membuktikan matriks adjoint secara umum.
 - **Contoh penerapan:** Untuk [h, f] = −2f, kolom kedua ad_h harus memuat −2 pada baris kedua, bukan 2.
 - **Kesalahan umum:** Kesalahan umum adalah membalik konvensi baris dan kolom sehingga matriks adjoint menjadi transpos yang salah.
-- **Keterkaitan:** Perbandingan representasi adjoint dengan representasi lain dibahas di Bab 15 buku ini.
+- **Keterkaitan:** Verifikasi identitas pada contoh adjoint dibahas di Bab 15 buku ini.
 
 </details>
 
@@ -27408,7 +27408,7 @@
 - **Cakupan:** Definisi deret turunan g^(0) = g dan g^(k+1) = [g^(k), g^(k)], serta contoh pada aljabar kecil.
 - **Kedalaman:** Pembaca menghitung g^(1) = [g, g], lalu g^(2) = [g^(1), g^(1)], hingga hasilnya nol atau stabil.
 - **Istilah dan definisi:** g^(k+1) = [g^(k), g^(k)] adalah deret turunan. g^(k) menyatakan turunan ke-k.
-- **Notasi:** g^(k) menyatakan turunan ke-k. Panah berulang menunjukkan urutan subruang yang mengecil.
+- **Notasi:** Turunan tingkat k dinyatakan dengan g^(k), dengan g^(0) = g. Panah berulang menunjukkan urutan subruang yang mengecil.
 - **Persamaan atau metode:** Hitung turunan langkah demi langkah dengan span dari kurung elemen; hentikan bila hasilnya nol.
 - **Asumsi dan batas:** Deret turunan dapat stabil pada nilai bukan nol; pada kasus itu aljabar tidak solvabel.
 - **Contoh penerapan:** Untuk aljabar abelian, g^(1) = 0 sehingga deret turunan langsung mencapai nol.
@@ -27464,7 +27464,7 @@
 - **Asumsi dan batas:** Contoh ini memberi aljabar nilpoten tak abelian; ia tidak mewakili semua aljabar nilpoten.
 - **Contoh penerapan:** Untuk n(3), [E12, E23] = E13, sedangkan [E12, E13] = 0 dan [E23, E13] = 0.
 - **Kesalahan umum:** Kesalahan umum adalah menghitung [E12, E23] = 0 karena keduanya segitiga atas.
-- **Keterkaitan:** Matriks segitiga atas dibahas di Bab 6 buku ini melalui subaljabar Borel.
+- **Keterkaitan:** Subaljabar segitiga atas atau Borel dibahas di Bab 5 buku ini.
 
 </details>
 
@@ -27497,18 +27497,18 @@
 **Batas bab:** Bab ini hanya membahas turunan pada matriks berordo kecil dan tidak membahas hubungan umum dengan ruang modul.
 
 <details>
-<summary><strong>A. Turunan pertama sebagai span komutator</strong></summary>
+<summary><strong>A. Lokakarya turunan pertama pada gl(2)</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menunjukkan bahwa turunan pertama adalah span dari semua komutator elemen aljabar.
-- **Cakupan:** Definisi [g, g] sebagai span komutator dan contoh pada sl(2) serta gl(2).
-- **Kedalaman:** Pembaca menghitung semua komutator basis, lalu mengambil span hasil untuk memperoleh [g, g].
-- **Istilah dan definisi:** [g, g] = span{[x, y] | x, y ∈ g}. Ia subaljabar dan bahkan ideal dalam g.
-- **Notasi:** span menyatakan ruang yang dibangkitkan. [g, g] menyatakan turunan pertama.
-- **Persamaan atau metode:** Hitung semua kurung basis, lalu cari dimensi span hasil itu.
-- **Asumsi dan batas:** [g, g] bisa lebih kecil dari g; untuk gl(n) ia sama dengan sl(n).
-- **Contoh penerapan:** Pada gl(2), [g, g] = sl(2) karena setiap matriks berjejak nol dapat dinyatakan sebagai komutator.
-- **Kesalahan umum:** Kesalahan umum adalah menganggap [g, g] selalu sama dengan g.
+- **Tujuan:** Melatih perhitungan turunan pertama pada gl(2), dengan definisi [g, g] yang diambil dari Bab 7 subbab A.
+- **Cakupan:** Langkah perhitungan [g, g] untuk gl(2) dengan basis matriks satuan, serta pemeriksaan dimensi hasilnya.
+- **Kedalaman:** Pembaca menghitung kurung semua pasangan basis dan mengumpulkan hasilnya menjadi span, tanpa mengulang pembuktian sifat ideal.
+- **Istilah dan definisi:** Pengingat: [g, g] didefinisikan pada Bab 7 subbab A. Subbab ini berfokus pada cara menghitungnya untuk contoh konkret.
+- **Notasi:** dim[g, g] menyatakan dimensi aljabar turunan. Notasi definisinya mengikuti Bab 7 buku ini.
+- **Persamaan atau metode:** Susun kurung semua pasangan basis dalam tabel, lalu cari rank tabel untuk menentukan dimensi span.
+- **Asumsi dan batas:** Perhitungan ini hanya untuk gl(2) dengan basis matriks satuan; pembuktian untuk gl(n) umum tidak diberikan di sini.
+- **Contoh penerapan:** Pada gl(2) dengan basis E11, E12, E21, dan E22, kurung pasangan basis menghasilkan E12, E21, dan E11 − E22, sehingga [g, g] = sl(2).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap [g, g] sama dengan g, padahal pada gl(2) yang diperoleh hanya sl(2).
 - **Keterkaitan:** Subruang dan span dibahas di Buku 07 Bab 5.
 
 </details>
@@ -27521,7 +27521,7 @@
 - **Cakupan:** Definisi g^(2) = [g^(1), g^(1)] dan contoh bagaimana dimensi turun.
 - **Kedalaman:** Pembaca menghitung g^(2) dari g^(1), lalu membandingkan dimensi setiap tingkat.
 - **Istilah dan definisi:** g^(2) adalah span dari kurung elemen g^(1). Dimensi turunan tidak naik dari tingkat ke tingkat.
-- **Notasi:** g^(k) menyatakan turunan ke-k. dim menyatakan dimensi ruang.
+- **Notasi:** g^(k) berarti turunan tingkat k pada subbab ini. dim menyatakan dimensi ruang.
 - **Persamaan atau metode:** Hitung g^(2) dari basis g^(1) dan catat dimensi setiap tingkat dalam tabel kecil.
 - **Asumsi dan batas:** Deret dapat berhenti pada aljabar nol atau pada aljabar yang tidak berubah lagi.
 - **Contoh penerapan:** Untuk b(2) segitiga atas, g^(1) berdimensi satu dan g^(2) = 0.
@@ -27534,15 +27534,15 @@
 <summary><strong>C. Perbedaan turunan dan deret pusat</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menjelaskan bahwa deret turunan dan deret pusat dapat memberi hasil berbeda pada aljabar yang sama.
-- **Cakupan:** Perbedaan argumen kurung: deret turunan memakai turunan sebelumnya, deret pusat memakai g.
-- **Kedalaman:** Pembaca menghitung kedua deret pada satu aljabar, lalu mencatat tingkat terakhir yang tidak nol.
-- **Istilah dan definisi:** Deret turunan memakai [g^(k), g^(k)]. Deret pusat memakai [g, C^k].
-- **Notasi:** C^k menyatakan deret pusat. g^(k) menyatakan deret turunan.
-- **Persamaan atau metode:** Tulis dua deret berdampingan untuk aljabar yang sama, lalu bandingkan tingkat nolnya.
-- **Asumsi dan batas:** Deret pusat yang nol selalu memberi deret turunan nol; kebalikannya tidak selalu benar.
-- **Contoh penerapan:** Pada n(3), turunan pertama adalah span{E13} dan turunan kedua nol.
-- **Kesalahan umum:** Kesalahan umum adalah menyamakan kedua deret karena keduanya menghasilkan kurung.
+- **Tujuan:** Membandingkan turunan dan deret pusat pada contoh yang sudah dibahas di Bab 11, agar kedua definisi tidak tertukar dalam perhitungan.
+- **Cakupan:** Perbandingan langkah hitung kedua deret pada n(3), tanpa definisi baru.
+- **Kedalaman:** Pembaca menulis dua deret berdampingan untuk aljabar yang sama, lalu mencatat tingkat ketika hasilnya nol.
+- **Istilah dan definisi:** Definisi deret turunan dan deret pusat ada di Bab 11 subbab A dan C. Subbab ini hanya membandingkan hasil hitungnya.
+- **Notasi:** C^k dan g^(k) mengikuti notasi Bab 11. Keduanya tidak boleh ditukar dalam perhitungan.
+- **Persamaan atau metode:** Hitung g^(k) dari argumen g^(k) sebelumnya, lalu C^k dari argumen g, lalu bandingkan tingkat nolnya.
+- **Asumsi dan batas:** Perbandingan ini hanya untuk contoh kecil; hubungan umum antara kedua deret tidak dibuktikan di sini.
+- **Contoh penerapan:** Pada n(3), turunan pertama adalah span{E13} dan turunan kedua nol. Deret pusat juga mencapai nol pada C^2 = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kedua deret selalu sama karena keduanya berawal dari kurung.
 - **Keterkaitan:** Batas perbandingan dibahas di Bab 11 buku ini.
 
 </details>
@@ -27744,7 +27744,7 @@
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa eksponensial memetakan aljabar Lie ke grup matriks, sebagai jembatan konseptual.
-- **Cakupan:** Hubungan exp: g → G dan contoh pada sl(2) yang menghasilkan matriks berjejak satu.
+- **Cakupan:** Hubungan exp: g → G dan contoh pada sl(2) yang menghasilkan matriks berdeterminan satu.
 - **Kedalaman:** Pembaca memeriksa bahwa det exp(X) = exp(tr X) untuk matriks X, lalu menerapkannya pada sl(2).
 - **Istilah dan definisi:** exp memetakan aljabar Lie gl(n) ke grup linear umum GL(n). det menyatakan determinan.
 - **Notasi:** GL(n) menyatakan grup matriks invertibel. det(exp(X)) = exp(tr X) adalah identitas dasar.
@@ -27886,7 +27886,7 @@
 
 **Prasyarat:** Operasi logika dasar (benar dan salah, konjungsi, disjungsi, dan negasi), himpunan dasar (gabungan, irisan, dan komplemen), serta aritmetika biner elementer dengan bilangan 0 dan 1.
 
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 12 (aljabar Boolean, operasi, hukum, ekspresi, gerbang, SOP dan POS, bentuk kanonik, dan penyederhanaan aljabar). Pengayaan: Bab 13 sampai Bab 15 (peta Karnaugh, rangkaian kombinasi, dan verifikasi ekuivalensi).
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 12 dan Bab 14 (aljabar Boolean, operasi, hukum, ekspresi, gerbang, SOP dan POS, bentuk kanonik, penyederhanaan aljabar, serta rangkaian kombinasi dan analisis keluarannya). Pengayaan: Bab 13 (peta Karnaugh sebagai metode visual) dan Bab 15 (verifikasi ekuivalensi dan kesalahan desain logika).
 
 **Tujuan buku:** Membangun pemahaman aljabar Boolean dua nilai sebagai dasar logika dan rangkaian digital, dari operasi dasar sampai penyederhanaan ekspresi dan analisis rangkaian kombinasi.
 
@@ -27920,7 +27920,7 @@
 - **Asumsi dan batas:** Variabel Boolean hanya boleh bernilai 0 atau 1; nilai lain tidak termasuk dalam aljabar ini.
 - **Contoh penerapan:** Pernyataan lampu menyala bernilai 1 bila lampu menyala dan bernilai 0 bila lampu padam.
 - **Kesalahan umum:** Kesalahan umum adalah memakai nilai 2 atau −1 pada variabel Boolean, padahal nilai itu tidak ada di B.
-- **Keterkaitan:** Pola bilangan biner dan generalisasi aritmetika dibahas di Buku 01 Bab 14 sebagai pembanding.
+- **Keterkaitan:** Pola bilangan dan generalisasi aritmetika dibahas di Buku 01 Bab 14 sebagai pembanding.
 
 </details>
 
@@ -28617,14 +28617,14 @@
 <summary><strong>C. NAND dan NOR sebagai gerbang universal</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menunjukkan bahwa NAND saja dapat membentuk NOT, AND, dan OR sehingga disebut universal.
-- **Cakupan:** Konstruksi NOT dari NAND, AND dari NAND, dan OR dari NAND dengan De Morgan.
-- **Kedalaman:** Pembaca menggantikan setiap gerbang dengan kombinasi NAND, lalu memeriksa tabelnya.
-- **Istilah dan definisi:** Gerbang universal adalah gerbang yang cukup untuk membentuk semua operasi dasar Boolean.
-- **Notasi:** NOT dari A adalah (AA)'. AND dari A dan B adalah ((AB)')'. OR dari A dan B adalah (A'B')'.
-- **Persamaan atau metode:** Ganti setiap NOT dengan NAND yang masukannya sama, lalu ganti AND dan OR sesuai bentuk di atas.
+- **Tujuan:** Menunjukkan bahwa NAND saja dan NOR saja masing-masing dapat membentuk NOT, AND, dan OR, sehingga keduanya disebut universal.
+- **Cakupan:** Konstruksi NOT, AND, dan OR dari NAND, serta konstruksi NOT, AND, dan OR dari NOR dengan De Morgan.
+- **Kedalaman:** Pembaca menggantikan setiap gerbang dengan kombinasi NAND, lalu dengan kombinasi NOR, lalu memeriksa tabelnya.
+- **Istilah dan definisi:** Gerbang universal adalah gerbang yang cukup untuk membentuk semua operasi dasar Boolean. NAND dan NOR keduanya memiliki sifat ini.
+- **Notasi:** Untuk NAND: NOT A = (AA)', AND = ((AB)')', OR = (A'B')'. Untuk NOR: NOT A = (A + A)', OR = ((A + B)')', AND = ((A + A)' + (B + B)')'.
+- **Persamaan atau metode:** Ganti setiap NOT, AND, dan OR dengan kombinasi NAND atau NOR yang sesuai, lalu periksa tabel kebenarannya.
 - **Asumsi dan batas:** Konstruksi ini mengukur jumlah gerbang, bukan kecepatan atau biaya fisik rangkaian.
-- **Contoh penerapan:** Untuk A = 1, (AA)' = 0 sehingga NAND dengan masukan sama berfungsi sebagai NOT.
+- **Contoh penerapan:** Untuk A = 1, (AA)' = 0 sehingga NAND dengan masukan sama berfungsi sebagai NOT. Untuk A = 0, (A + A)' = 1 sehingga NOR dengan masukan sama berfungsi sebagai NOT.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap NOT dari NAND perlu dua masukan berbeda, padahal masukan boleh sama.
 - **Keterkaitan:** Bentuk SOP untuk implementasi dua tingkat dibahas di Bab 9 buku ini.
 
@@ -28640,7 +28640,7 @@
 - **Istilah dan definisi:** A ⊕ B adalah XOR. A ⊙ B adalah XNOR. XNOR adalah komplemen dari XOR.
 - **Notasi:** ⊕ menyatakan XOR dan ⊙ menyatakan XNOR. Keduanya dibaca sebagai operasi biner.
 - **Persamaan atau metode:** Hitung AB' dan A'B untuk XOR, lalu tambahkan dengan OR. Untuk XNOR, hitung komplemen hasilnya.
-- **Asumsi dan batas:** XOR tidak termasuk operasi dasar AND, OR, dan NOR, tetapi dapat dinyatakan dengan operasi itu.
+- **Asumsi dan batas:** XOR tidak termasuk operasi dasar AND, OR, dan NOT, tetapi dapat dinyatakan dengan operasi itu.
 - **Contoh penerapan:** Untuk A = 1 dan B = 0, A ⊕ B = 1 dan A ⊙ B = 0.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap XOR sama dengan OR, padahal XOR bernilai 0 bila kedua masukan 1.
 - **Keterkaitan:** Penjumlahan modulo dua pada bilangan biner dibahas di Bab 14 buku ini melalui half adder.
@@ -29077,18 +29077,18 @@
 </details>
 
 <details>
-<summary><strong>B. Susunan peta tiga variabel</strong></summary>
+<summary><strong>B. Susunan peta tiga dan empat variabel</strong></summary>
 
 **Brief:**
-- **Tujuan:** Memperluas peta ke tiga variabel dengan urutan Gray pada kolom untuk A dan BC.
-- **Cakupan:** Susunan delapan sel dengan label kolom 00, 01, 11, 10 dan label baris A.
-- **Kedalaman:** Pembaca memeriksa bahwa setiap sel bertetangga berbeda satu literal dari sel sebelahnya.
-- **Istilah dan definisi:** Peta tiga variabel memiliki dua baris dan empat kolom. Kolom diberi label BC dengan urutan 00, 01, 11, 10.
-- **Notasi:** BC menyatakan kolom dengan nilai B dan C. Baris A menyatakan nilai A.
-- **Persamaan atau metode:** Isi sel sesuai indeks minterm, lalu cek tetangga kiri-kanan dan atas-bawah.
-- **Asumsi dan batas:** Urutan kolom 00, 01, 11, 10 menjaga ketetanggaan; urutan biasa akan memutus pasangan sel.
-- **Contoh penerapan:** Untuk F = Σm(3, 5, 6, 7), sel bernilai 1 berada pada BC = 11, AC, dan AB pada peta tiga variabel.
-- **Kesalahan umum:** Kesalahan umum adalah menempatkan minterm pada sel yang salah karena lupa menukar urutan kolom.
+- **Tujuan:** Menyusun peta tiga dan empat variabel dengan urutan Gray pada kolom dan baris, sehingga sel bertetangga berbeda satu literal.
+- **Cakupan:** Peta 2 × 4 untuk tiga variabel dan peta 4 × 4 untuk empat variabel, beserta label Gray-nya.
+- **Kedalaman:** Pembaca menempatkan setiap minterm ke sel dengan indeks yang benar, lalu memeriksa ketetanggaannya.
+- **Istilah dan definisi:** Peta tiga variabel memuat delapan sel dan peta empat variabel memuat enam belas sel. Label memakai Gray code.
+- **Notasi:** BC menyatakan kolom dengan nilai B dan C. CD menyatakan kolom dengan nilai C dan D. A dan AB menyatakan label baris.
+- **Persamaan atau metode:** Tulis label dengan urutan 00, 01, 11, 10, isi sel dengan indeks minterm, lalu cek tetangga kiri-kanan dan atas-bawah.
+- **Asumsi dan batas:** Urutan biasa 00, 01, 10, 11 memutus pasangan sel bertetangga, sehingga urutan Gray wajib dipakai pada peta ini.
+- **Contoh penerapan:** Untuk F = Σm(3, 5, 6, 7) pada peta tiga variabel, F = AB + BC + AC (mayoritas tiga variabel). Pada peta 4 × 4, sel 0, 2, 8, dan 10 berada di sudut.
+- **Kesalahan umum:** Kesalahan umum adalah menempatkan minterm di sel yang salah karena lupa mengganti urutan kolom.
 - **Keterkaitan:** Pemetaan bit ke sel dibahas di Bab 11 buku ini.
 
 </details>
@@ -29114,16 +29114,16 @@
 <summary><strong>D. Pengelompokan sel 4 dan tepi peta</strong></summary>
 
 **Brief:**
-- **Tujuan:** Mengelompokkan empat sel dan kelompok yang melewati tepi peta agar suku lebih sederhana.
-- **Cakupan:** Kelompok empat sel menghilangkan dua literal. Tepi kiri dan kanan serta atas dan bawah dianggap bertetangga.
-- **Kedalaman:** Pembaca memeriksa sudut dan tepi peta, lalu menggabungkan sel yang terpisah secara visual.
-- **Istilah dan definisi:** Kelompok empat sel berbentuk persegi 2 × 2 atau baris penuh. Tepi peta membungkus ke sisi lain.
-- **Notasi:** Wrap-around berarti sel di tepi kiri bertetangga dengan sel di tepi kanan pada baris yang sama.
+- **Tujuan:** Mengelompokkan empat sel dan kelompok yang melewati tepi peta, termasuk pada peta empat variabel.
+- **Cakupan:** Kelompok empat sel berbentuk persegi 2 × 2 atau baris penuh, serta kelompok sudut pada peta 4 × 4.
+- **Kedalaman:** Pembaca memeriksa tepi dan sudut peta, lalu menggabungkan sel yang terpisah secara visual.
+- **Istilah dan definisi:** Wrap-around adalah ketetanggaan melalui tepi peta: sel di tepi kiri bertetangga dengan sel di tepi kanan, dan sel atas bertetangga dengan sel bawah.
+- **Notasi:** Lingkaran pada peta menandai satu kelompok. Tidak ada notasi lain yang diperkenalkan di subbab ini.
 - **Persamaan atau metode:** Gambar kelompok empat sel, lalu tentukan literal yang tetap dalam seluruh kelompok.
-- **Asumsi dan batas:** Kelompok terbesar yang mungkin harus dipilih lebih dulu agar jumlah suku minimal.
-- **Contoh penerapan:** Pada peta dua variabel, empat sel bernilai 1 membentuk F = 1, sehingga satu suku menggantikan semua minterm.
-- **Kesalahan umum:** Kesalahan umum adalah menganggap sel di tepi tidak bertetangga, sehingga kelompok wrap-around terlewat.
-- **Keterkaitan:** Pemilihan kelompok terbesar dibahas di Bab 9 buku ini melalui implikan prima.
+- **Asumsi dan batas:** Kelompok sudut pada peta 4 × 4 hanya sah bila wrap-around diterapkan; tanpa wrap-around kelompok itu tidak valid.
+- **Contoh penerapan:** Untuk F = Σm(0, 2, 8, 10) pada peta empat variabel, keempat sel sudut membentuk satu kelompok dengan literal tetap B' dan D', sehingga F = B'D'.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap sel di tepi tidak bertetangga, sehingga kelompok sudut terlewat.
+- **Keterkaitan:** Susunan peta tiga dan empat variabel dibahas di subbab B bab ini.
 
 </details>
 
@@ -29131,16 +29131,16 @@
 <summary><strong>E. Menuliskan hasil dari kelompok</strong></summary>
 
 **Brief:**
-- **Tujuan:** Mengubah setiap kelompok sel menjadi suku Boolean dan menggabungkannya menjadi ekspresi akhir.
-- **Cakupan:** Aturan membaca kelompok: literal tetap menjadi bentuk positif jika bernilai 1 dan negatif jika bernilai 0.
-- **Kedalaman:** Pembaca menuliskan literal tetap untuk setiap kelompok, lalu menggabungkannya dengan OR.
-- **Istilah dan definisi:** Literal tetap adalah variabel yang tidak berubah dalam kelompok. Tetap 1 berarti literal positif, tetap 0 berarti komplemen.
-- **Notasi:** Setiap kelompok menjadi satu suku. Hasil akhir adalah OR dari semua suku kelompok.
-- **Persamaan atau metode:** Baca nilai tetap setiap variabel dalam kelompok, tulis suku, lalu lakukan OR untuk semua kelompok.
-- **Asumsi dan batas:** Pastikan setiap sel bernilai 1 tercakup minimal satu kelompok, tetapi kelompok boleh tumpang tindih.
-- **Contoh penerapan:** Untuk F = Σm(0, 1, 2), kelompok (0, 1) memberi A' dan kelompok (0, 2) memberi B', sehingga F = A' + B'.
-- **Kesalahan umum:** Kesalahan umum adalah menulis literal yang berubah dalam kelompok, padahal literal itu harus dihapus.
-- **Keterkaitan:** Pemeriksaan hasil peta dengan aljabar dibahas di Bab 12 buku ini.
+- **Tujuan:** Menuliskan suku dari setiap kelompok dan memilih kelompok yang wajib dipakai dalam penutup minimal.
+- **Cakupan:** Implikan prima, implikan prima esensial, dan langkah penutupan sel bernilai 1 yang tersisa.
+- **Kedalaman:** Pembaca mencari kelompok terbesar yang mungkin, mencari sel yang hanya tercakup satu kelompok, lalu menutup sisa sel.
+- **Istilah dan definisi:** Implikan prima adalah kelompok terbesar yang tidak termuat dalam kelompok lain. Implikan prima esensial adalah implikan prima yang memuat sel bernilai 1 yang hanya tercakup olehnya.
+- **Notasi:** PI menyatakan implikan prima. EPI menyatakan implikan prima esensial.
+- **Persamaan atau metode:** Baca literal tetap setiap kelompok dan tulis sukunya. Pilih semua EPI lebih dulu, lalu tambahkan PI hanya untuk sel yang belum tercakup.
+- **Asumsi dan batas:** Penutup minimal yang diperoleh dengan cara ini tidak selalu tunggal, dan metode ini dibatasi pada empat variabel.
+- **Contoh penerapan:** Untuk F = Σm(0, 1, 2) pada peta dua variabel, A' dan B' keduanya esensial: A' satu-satunya yang mencakup sel 1 dan B' satu-satunya yang mencakup sel 2.
+- **Kesalahan umum:** Kesalahan umum adalah memilih kelompok terbesar tanpa memeriksa esensialitas, sehingga penutup menjadi tidak minimal.
+- **Keterkaitan:** Pilihan implikan dibahas di Bab 9 buku ini sebagai pengantar.
 
 </details>
 
@@ -29219,7 +29219,7 @@
 - **Asumsi dan batas:** Full adder dapat dibentuk dari dua half adder dan satu gerbang OR, tetapi konstruksi ini tidak dibahas detail di sini.
 - **Contoh penerapan:** Untuk A = 1, B = 1, Cin = 1, S = 1 dan Cout = 1, sesuai dengan 1 + 1 + 1 = 11 pada biner.
 - **Kesalahan umum:** Kesalahan umum adalah menulis Cout = AB saja, padahal carry masuk juga dapat menghasilkan carry keluar.
-- **Keterkaitan:** Pembentukan mayoritas tiga variabel dibahas di Bab 13 buku ini.
+- **Keterkaitan:** Pembentukan mayoritas tiga variabel juga tampak pada peta Karnaugh di Bab 13 buku ini sebagai pengayaan.
 
 </details>
 
