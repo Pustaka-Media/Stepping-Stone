@@ -4407,7 +4407,7 @@
 
 **Level:** Menengah
 
-**Posisi dalam seri:** Buku keempat cabang Aljabar. Buku ini bergantung pada Buku 01 (variabel, ekspresi, dan domain), Buku 02 (persamaan, pertidaksamaan, nilai mutlak, dan syarat akar), serta Buku 03 (polinomial dan akar polinomial). Buku ini menjadi prasyarat langsung bagi Buku 11 (fungsi dan pemetaan dalam teori grup).
+**Posisi dalam seri:** Buku keempat cabang Aljabar. Buku ini bergantung pada Buku 01 (variabel, ekspresi, dan domain), Buku 02 (persamaan, pertidaksamaan, nilai mutlak, dan syarat akar), serta Buku 03 (polinomial dan akar polinomial). Buku ini menjadi prasyarat langsung bagi Buku 11 (fungsi dan pemetaan dalam teori grup). Buku 05 memakai buku ini sebagai prasyarat untuk fungsi linear, domain fungsi rasional, dan model biaya linear (Bab 3 Subbab A, Bab 4 Subbab A, dan Bab 15 Subbab A).
 
 **Prasyarat:** Konsep variabel, ekspresi, dan domain dari Buku 01 (terutama Bab 1, Bab 4, Bab 10, dan Bab 12); konsep persamaan, pertidaksamaan, dan syarat radikand dari Buku 02 (terutama Bab 6, Bab 9, dan Bab 11); serta polinomial dan akar polinomial dari Buku 03 (terutama Bab 1, Bab 8, dan Bab 14).
 
@@ -4622,7 +4622,7 @@
 
 **Capaian bab:** Pembaca dapat membaca gradien, titik potong, dan puncak dari rumus, lalu menggambarkan sketsa grafik dan menafsirkan perubahan pada fungsi linear dan kuadrat.
 
-**Batas bab:** Fungsi derajat satu dan dua. Fungsi polinomial derajat tinggi dibahas di Bab 4 dan Buku 03; fungsi rasional di Bab 4.
+**Batas bab:** Fungsi derajat satu dan dua. Fungsi polinomial derajat tinggi dibahas di Buku 03; fungsi rasional di Bab 4.
 
 <details>
 <summary><strong>A. Fungsi linear: gradien dan titik potong</strong></summary>
@@ -5210,7 +5210,7 @@
 - **Istilah dan definisi:** (f∘g)(x) = f(g(x)). Fungsi g dikerjakan lebih dulu, lalu f.
 - **Notasi:** (f∘g)(x) dibaca “f komposisi g pada x”.
 - **Persamaan atau metode:** Tulis rumus f, ganti setiap x dengan g(x) dalam kurung, lalu sederhanakan.
-- **Asumsi dan batas:** Domain komposisi dibahas di Subbab C.
+- **Asumsi dan batas:** Berlaku bila g(x) berada dalam domain f; syarat itu dibahas pada Subbab C.
 - **Contoh penerapan:** f(x) = x² dan g(x) = x + 3: (f∘g)(x) = (x + 3)² dan (g∘f)(x) = x² + 3.
 - **Kesalahan umum:** Menganggap (f∘g)(x) = f(x)·g(x); menukar urutan tanpa menyadari bahwa hasilnya berbeda.
 - **Keterkaitan:** Subbab B untuk evaluasi numerik. Bab 2 Subbab B untuk evaluasi fungsi pada ekspresi.
@@ -5876,7 +5876,7 @@
 
 **Posisi dalam seri:** Buku kelima cabang Aljabar. Buku ini bergantung pada Buku 01 (ekspresi, substitusi, dan suku sejenis) serta Buku 02 (kesetaraan, himpunan solusi, dan persamaan linear serta kuadrat). Buku ini menjadi prasyarat langsung bagi Buku 06 (matriks dan determinan) dan Buku 07 (ruang vektor dan transformasi linear). Buku 04 merujuk ke buku ini untuk sistem dengan beberapa variabel.
 
-**Prasyarat:** Substitusi dan penyederhanaan ekspresi dari Buku 01 (terutama Bab 4 dan Bab 6); prinsip kesetaraan, himpunan solusi, dan persamaan linear dari Buku 02 (terutama Bab 1, Bab 2, dan Bab 3); pemfaktoran kuadrat dari Buku 02 Bab 7 untuk Bab 13.
+**Prasyarat:** Substitusi dan penyederhanaan ekspresi dari Buku 01 (terutama Bab 4 dan Bab 6); prinsip kesetaraan, himpunan solusi, dan persamaan linear dari Buku 02 (terutama Bab 1, Bab 2, dan Bab 3); pemfaktoran kuadrat dari Buku 02 Bab 7 untuk Bab 13; serta fungsi linear, domain fungsi rasional, dan model biaya linear dari Buku 04 (Bab 3 Subbab A, Bab 4 Subbab A, dan Bab 15 Subbab A) yang dipakai kembali pada Bab 1, Bab 4, Bab 13, dan Bab 15.
 
 **Jalur inti dan pengayaan:** Bab 1 sampai Bab 11 merupakan jalur inti. Bab 12 sampai Bab 15 merupakan pengayaan terarah: sistem berparameter, sistem tidak linear sederhana, pemodelan, dan studi kasus. Subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
 
@@ -6067,7 +6067,7 @@
 <summary><strong>E. Kasus batas: koefisien variabel terisolasi nol</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menangani situasi ketika variabel yang ingin diisolasi memiliki koefisien nol atau tidak muncul.
+- **Tujuan:** Menentukan solusi ketika variabel yang diisolasi berkoefisien nol atau tidak muncul.
 - **Cakupan:** Persamaan yang tidak memuat variabel tertentu dan cara membacanya sebagai bentuk satu variabel.
 - **Kedalaman:** Jika koefisien variabel yang diisolasi nol, pilih variabel lain atau nyatakan langsung nilai konstan dari persamaan itu.
 - **Istilah dan definisi:** Persamaan 0·x + b·y = c menyatakan y = c/b jika b ≠ 0 dan tidak memuat x.
@@ -6167,8 +6167,8 @@
 - **Cakupan:** Hasil eliminasi 0 = c dengan c ≠ 0 untuk sistem tanpa solusi; hasil 0 = 0 untuk sistem tak hingga solusi.
 - **Kedalaman:** Setelah eliminasi, periksa variabel yang tersisa. Jika tidak ada variabel dan pernyataan salah, sistem tidak konsisten.
 - **Istilah dan definisi:** Sistem tanpa solusi tidak memiliki pasangan terurut yang memenuhi kedua persamaan.
-- **Notasi:** 2x + 4y = 6 dan x + 2y = 4 setelah pengali 2 pada kedua menjadi 2x + 4y = 8, sehingga 0 = −2.
-- **Persamaan atau metode:** Dengan 2x + 4y = 6 dan x + 2y = 4, kalikan persamaan kedua dengan 2 lalu kurangkan; hasilnya 0 = −2 sehingga tidak ada solusi.
+- **Notasi:** 2x + 4y = 6 dan x + 2y = 4; menuliskan hasil operasi sebagai 0 = c untuk kontradiksi dan 0 = 0 untuk identitas.
+- **Persamaan atau metode:** Kalikan persamaan kedua dengan 2 menjadi 2x + 4y = 8, lalu kurangkan dari persamaan pertama; hasilnya 0 = −2 sehingga tidak ada solusi.
 - **Asumsi dan batas:** Persamaan kedua harus dikalikan dengan pengali yang benar. Hasil 0 = c dianggap valid hanya jika seluruh langkah benar.
 - **Contoh penerapan:** Sistem ini tidak memiliki solusi karena garis-garis sejajar dengan konstanta berbeda.
 - **Kesalahan umum:** Menganggap 0 = −2 sebagai pernyataan benar, sehingga menyimpulkan sistem memiliki solusi.
@@ -6259,7 +6259,7 @@
 <summary><strong>E. Kasus batas: variabel yang tidak muncul pada persamaan</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menangani sistem tiga variabel ketika satu persamaan tidak memuat salah satu variabel.
+- **Tujuan:** Menentukan solusi sistem tiga variabel yang salah satu persamaannya hanya memuat dua variabel.
 - **Cakupan:** Persamaan yang hanya memuat dua variabel dan dampaknya pada penentuan variabel bebas.
 - **Kedalaman:** Gunakan persamaan yang tidak memuat variabel tertentu untuk memperoleh hubungan langsung antara dua variabel lain.
 - **Istilah dan definisi:** Persamaan dengan koefisien nol pada satu variabel disebut persamaan tidak lengkap.
@@ -6311,7 +6311,7 @@
 - **Notasi:** Rᵢ ↔ Rⱼ untuk pertukaran; cRᵢ untuk perkalian dengan c ≠ 0; Rᵢ + cRⱼ untuk penambahan.
 - **Persamaan atau metode:** Dari R₁ = (x + y = 5) dan R₂ = (x − y = 1), R₂ + (−1)R₁ menghasilkan −2y = −4.
 - **Asumsi dan batas:** Konstanta pada perkalian harus tidak nol. Penambahan kelipatan baris lain tidak mengubah baris yang dikalikan.
-- **Contoh penerapan:** R₂ − R₁ pada R₁: 2x + y = 7 dan R₂: x + y = 4 menghasilkan −x = −3, sehingga x = 3 dan y = 1.
+- **Contoh penerapan:** Diketahui R₁: 2x + y = 7 dan R₂: x + y = 4. Operasi R₂ ← R₂ − R₁ memberi −x = −3, sehingga x = 3 dan y = 1.
 - **Kesalahan umum:** Mengalikan baris dengan nol; langkah ini menghapus informasi sistem dan tidak diperbolehkan.
 - **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 6 untuk penulisan operasi pada matriks augmentasi.
 
@@ -6342,8 +6342,8 @@
 - **Cakupan:** Pertukaran baris bila pivot nol, lalu penambahan kelipatan baris pertama untuk membuat nol di bawahnya.
 - **Kedalaman:** Pilih pivot pertama, buat entri di bawahnya nol dengan penambahan kelipatan baris, lalu ulangi untuk baris berikutnya.
 - **Istilah dan definisi:** Pivot adalah entri tak nol pertama pada sebuah baris yang digunakan untuk membuat nol di bawahnya.
-- **Notasi:** Dari [1 −1 | −1; 2 3 | 8], R₂ − 2R₁ menghasilkan [0 5 | 10].
-- **Persamaan atau metode:** Dari [0 5 | 10], y = 2; substitusi ke x − y = −1 memberi x = 1.
+- **Notasi:** Dari x − y = −1 dan 2x + 3y = 8, operasi R₂ − 2R₁ memberi 5y = 10.
+- **Persamaan atau metode:** Dari 5y = 10, diperoleh y = 2; substitusi ke x − y = −1 memberi x = 1.
 - **Asumsi dan batas:** Pivot dipilih dari baris tak nol. Jika entri pivot nol, pertukaran baris dilakukan lebih dulu.
 - **Contoh penerapan:** Periksa (1, 2): 1 − 2 = −1 dan 2·1 + 3·2 = 8.
 - **Kesalahan umum:** Membuat nol di atas pivot sebelum nol di bawahnya; urutan ini tidak salah, tetapi jarang diperlukan pada tahap maju.
@@ -6356,14 +6356,14 @@
 
 **Brief:**
 - **Tujuan:** Membaca baris yang menjadi nol sepenuhnya dan baris yang menjadi kontradiksi setelah operasi.
-- **Cakupan:** Baris nol [0 0 | 0] berarti persamaan redundan; baris [0 0 | c] dengan c ≠ 0 berarti sistem tidak konsisten.
+- **Cakupan:** Baris yang menjadi 0 = 0 (persamaan redundan) dan baris yang menjadi 0 = c dengan c ≠ 0 (kontradiksi), ditulis dalam bentuk persamaan.
 - **Kedalaman:** Setelah setiap operasi, periksa koefisien baris. Jika semua koefisien nol, periksa konstanta.
 - **Istilah dan definisi:** Baris nol adalah baris yang seluruh koefisiennya nol dan konstanta ruas kanannya nol.
-- **Notasi:** Dari [1 2 | 3; 2 4 | 7], R₂ − 2R₁ menghasilkan [0 0 | 1], sehingga sistem tidak konsisten.
-- **Persamaan atau metode:** Dari [1 2 | 3; 2 4 | 6], R₂ − 2R₁ menghasilkan [0 0 | 0], sehingga persamaan kedua redundan.
+- **Notasi:** Dari x + 2y = 3 dan 2x + 4y = 7, operasi R₂ − 2R₁ memberi 0 = 1, sehingga sistem tidak konsisten.
+- **Persamaan atau metode:** Dari x + 2y = 3 dan 2x + 4y = 6, operasi R₂ − 2R₁ memberi 0 = 0, sehingga persamaan kedua redundan.
 - **Asumsi dan batas:** Kontradiksi berarti tidak ada nilai variabel yang memenuhi sistem.
-- **Contoh penerapan:** Periksa [1 2 | 3; 0 0 | 1]: persamaan kedua adalah 0 = 1 sehingga tidak ada solusi.
-- **Kesalahan umum:** Menghapus baris [0 0 | 1] sebagai baris tidak penting; baris itu justru menunjukkan sistem tidak konsisten.
+- **Contoh penerapan:** Pada x − y = 2 dan 3x − 3y = 5, operasi R₂ − 3R₁ memberi 0 = −1, sehingga sistem tidak memiliki solusi.
+- **Kesalahan umum:** Menghapus persamaan 0 = 1 sebagai persamaan tidak penting; persamaan itu justru menunjukkan sistem tidak konsisten.
 - **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 10 Subbab A untuk klasifikasi solusi.
 
 </details>
@@ -6473,7 +6473,7 @@
 
 **Capaian bab:** Pembaca dapat mengenali bentuk eselon baris, menentukan kolom pivot dan variabel bebas, memilih pivot dengan pertukaran baris, dan menormalisasi pivot.
 
-**Batas bab:** Bentuk eselon baris untuk matriks augmentasi sistem linear. Bentuk tereduksi dibahas di Bab 9 dan prosedur eliminasi Gauss di Bab 8.
+**Batas bab:** Bentuk eselon baris untuk matriks augmentasi sistem linear. Bentuk tereduksi dibahas di Bab 9 dan prosedur eliminasi Gauss di Bab 8. Klasifikasi solusi secara lengkap dibahas di Bab 10.
 
 <details>
 <summary><strong>A. Definisi bentuk eselon baris</strong></summary>
@@ -6497,7 +6497,7 @@
 
 **Brief:**
 - **Tujuan:** Menentukan kolom pivot dan variabel bebas dari bentuk eselon baris.
-- **Cakupan:** Kolom pivot, kolom tanpa pivot, dan hubungannya dengan variabel bebas.
+- **Cakupan:** Identifikasi kolom pivot dan kolom tanpa pivot pada bentuk eselon, serta penetapan status terikat atau bebas setiap variabel.
 - **Kedalaman:** Tentukan kolom tempat pivot berada, lalu tandai kolom tanpa pivot sebagai variabel bebas.
 - **Istilah dan definisi:** Variabel bebas adalah variabel yang berada pada kolom tanpa pivot dan nilainya dapat dipilih secara bebas.
 - **Notasi:** Kolom pivot dinyatakan dengan indeks kolom yang memuat pivot.
@@ -6569,7 +6569,7 @@
 
 **Capaian bab:** Pembaca dapat menjalankan eliminasi maju secara sistematis, menangani pivot nol, membaca jenis solusi dari bentuk eselon, dan menyelesaikan sistem dengan substitusi balik.
 
-**Batas bab:** Eliminasi Gauss untuk sistem linear dengan hingga tiga variabel dalam contoh utama. Pembulatan numerik dan strategi pivot untuk ketelitian komputasi tidak dibahas.
+**Batas bab:** Eliminasi Gauss untuk sistem linear dengan hingga tiga variabel dalam contoh utama. Pembulatan numerik dan strategi pivot untuk ketelitian komputasi tidak dibahas. Klasifikasi solusi secara lengkap dibahas di Bab 10.
 
 <details>
 <summary><strong>A. Prosedur maju: membuat nol di bawah pivot</strong></summary>
@@ -6609,7 +6609,7 @@
 <summary><strong>C. Pivot nol dan pertukaran baris</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menangani pivot nol dengan pertukaran baris sebelum melanjutkan eliminasi.
+- **Tujuan:** Menerapkan pertukaran baris untuk memperoleh pivot tak nol sebelum melanjutkan eliminasi.
 - **Cakupan:** Pemilihan baris pivot pengganti dan urutan pertukaran pada eliminasi Gauss.
 - **Kedalaman:** Periksa posisi pivot sebelum eliminasi; bila nol, tukar dengan baris di bawahnya yang memiliki entri tak nol.
 - **Istilah dan definisi:** Pivot nol adalah entri pada posisi pivot yang bernilai nol sehingga tidak dapat dipakai sebagai pembagi.
@@ -6643,7 +6643,7 @@
 <summary><strong>E. Kasus batas: kolom tanpa pivot setelah eliminasi</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menangani kolom yang tidak memiliki pivot sehingga pencarian pivot berpindah ke kolom berikutnya.
+- **Tujuan:** Menentukan perpindahan pencarian pivot ketika sebuah kolom tidak memiliki pivot.
 - **Cakupan:** Kolom tanpa pivot dalam eliminasi Gauss dan lanjutan pencarian pivot pada kolom sesudahnya.
 - **Kedalaman:** Telusuri kolom dari kiri; jika tidak ada entri tak nol pada baris yang tersisa, lewati kolom itu.
 - **Istilah dan definisi:** Kolom tanpa pivot adalah kolom yang tidak memiliki entri tak nol pada baris pivot yang tersisa.
@@ -6706,7 +6706,7 @@
 
 **Brief:**
 - **Tujuan:** Menuliskan solusi umum dari RREF dengan variabel bebas sebagai parameter.
-- **Cakupan:** Variabel terikat pada kolom pivot dan variabel bebas pada kolom tanpa pivot.
+- **Cakupan:** Pembacaan nilai variabel terikat sebagai konstanta dikurangi koefisien kali variabel bebas dari baris RREF, dan penulisan solusi umum.
 - **Kedalaman:** Untuk setiap baris RREF, nyatakan variabel pivot sebagai konstanta dikurangi koefisien kali variabel bebas.
 - **Istilah dan definisi:** Solusi umum adalah rumusan semua solusi sistem dengan variabel bebas dinyatakan sebagai parameter.
 - **Notasi:** Parameter ditulis sebagai z = t dengan t bilangan real.
@@ -7027,8 +7027,8 @@
 <summary><strong>E. Kasus batas: pivot berparameter yang menjadi nol</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menangani parameter yang membuat pivot dalam eliminasi menjadi nol sehingga urutan baris harus diubah.
-- **Cakupan:** Pivot berparameter yang bernilai nol untuk nilai tertentu dan pertukaran baris yang bergantung nilai parameter.
+- **Tujuan:** Menentukan nilai parameter yang membuat entri pivot menjadi nol, memisahkan kasusnya, dan menjelaskan akibatnya pada jenis solusi.
+- **Cakupan:** Entri pivot berparameter, nilai parameter yang membuatnya nol, dan pemisahan kasus; pembedaan antara kasus yang masih dapat diperbaiki dengan pertukaran baris (Bab 8 Subbab C) dan kasus yang membuat baris menjadi nol sehingga sistem bergantung.
 - **Kedalaman:** Telaah satu nilai parameter yang membuat pivot nol dengan membandingkan dua langkah reduksi.
 - **Istilah dan definisi:** Pivot berparameter adalah entri pivot yang memuat parameter dan dapat bernilai nol untuk nilai tertentu.
 - **Notasi:** Entri pivot a − 2 bernilai nol ketika a = 2.
@@ -7145,7 +7145,7 @@
 
 **Capaian bab:** Pembaca dapat menyusun dua persamaan dari dua kondisi, menyelesaikannya, dan menilai kelayakan solusi dalam konteks.
 
-**Batas bab:** Model dengan dua besaran tak diketahui dan dua kondisi linear. Model dengan tiga besaran atau lebih dibahas di Bab 4 dan Bab 15.
+**Batas bab:** Model dengan dua besaran tak diketahui dan dua kondisi linear. Model dengan tiga besaran atau lebih tidak dibahas dalam buku ini; kerangka sistemnya ada di Bab 4.
 
 <details>
 <summary><strong>A. Menerjemahkan dua kondisi menjadi dua persamaan</strong></summary>
@@ -7288,7 +7288,7 @@
 - **Notasi:** g menyatakan jumlah GB dan C menyatakan total biaya dalam rupiah.
 - **Persamaan atau metode:** Tulis C = biaya tetap + biaya per GB × g untuk tiap paket, lalu samakan kedua ruas untuk memperoleh g.
 - **Asumsi dan batas:** Biaya per GB tetap dan tidak ada biaya tambahan di luar model.
-- **Contoh penerapan:** Paket A: C = 50.000 + 2.000g; paket B: C = 20.000 + 5.000g. Dari 50.000 + 2.000g = 20.000 + 5.000g diperoleh g = 10 dan C = 70.000.
+- **Contoh penerapan:** Paket A: C = 60.000 + 1.500g; paket B: C = 15.000 + 3.000g. Dari 60.000 + 1.500g = 15.000 + 3.000g diperoleh g = 30 dan C = 105.000.
 - **Kesalahan umum:** Menyamakan biaya tetap dengan biaya per GB, atau menukar paket saat membandingkan.
 - **Keterkaitan:** Subbab A di bab ini untuk penerjemahan kondisi. Buku 04 Bab 15 Subbab A untuk model biaya linear dan inversnya.
 
