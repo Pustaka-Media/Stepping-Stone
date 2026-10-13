@@ -3534,6 +3534,7 @@
 </details>
 
 </details>
+
 <details>
 <summary><strong>Bab 7: Teorema faktor dan evaluasi polinomial</strong></summary>
 
@@ -3725,6 +3726,7 @@
 </details>
 
 </details>
+
 <details>
 <summary><strong>Bab 9: Faktorisasi atas bilangan real</strong></summary>
 
@@ -3843,7 +3845,7 @@
 - **Asumsi dan batas:** Operasi kompleks dasar dipakai secara ringkas. Penjelasan lengkap ada di Buku 09.
 - **Contoh penerapan:** x² + 2x + 5 dengan D = −16 memberi x = (−2 ± 4i)/2 = −1 ± 2i.
 - **Kesalahan umum:** Menulis √(−1) = −1; lupa bahwa akar kompleks datang berpasangan jika koefisien real.
-- **Keterkaitan:** Bab 9 Subbab D untuk kuadrat tak tereduksi atas ℝ. Buku 09 untuk operasi bilangan kompleks.
+- **Keterkaitan:** Bab 9 Subbab D untuk kuadrat tak tereduksi atas ℝ. Buku 09 untuk operasi bilangan kompleks. Buku 09 dibaca lebih dulu sebagai rujukan prasyarat, meski nomornya lebih besar.
 
 </details>
 
@@ -4108,6 +4110,7 @@
 </details>
 
 </details>
+
 <details>
 <summary><strong>Bab 13: Polinomial interpolasi dan penentuan koefisien</strong></summary>
 
@@ -8801,7 +8804,6 @@
 
 ---
 
-
 <details>
 <summary><strong>Buku 07: Ruang Vektor dan Transformasi Linear: Struktur dan Representasi</strong></summary>
 
@@ -10151,7 +10153,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: transformasi nol dan identitas</strong></summary>
+<summary><strong>E. Kernel dan citra transformasi nol serta identitas</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menentukan kernel dan citra pada transformasi nol dan transformasi identitas.
@@ -10268,7 +10270,6 @@
 </details>
 
 ---
-
 
 <details>
 <summary><strong>Buku 08: Nilai Eigen dan Diagonalisasi: Spektrum dan Dinamika Linear</strong></summary>
@@ -11563,7 +11564,7 @@
 - **Asumsi dan batas:** A adalah matriks real 2 × 2.
 - **Contoh penerapan:** det([−λ −1; 1 −λ]) = λ² + 1, sehingga σ(A) = {i, −i}.
 - **Kesalahan umum:** Menyatakan bahwa matriks dengan akar kompleks tidak memiliki nilai eigen.
-- **Keterkaitan:** Buku 09 Bab 2 untuk bentuk a+bi. Bab 3 buku ini, Subbab D untuk akar sebagai nilai eigen.
+- **Keterkaitan:** Buku 09 Bab 2 untuk bentuk a+bi. Bab 3 buku ini, Subbab D untuk akar sebagai nilai eigen. Buku 09 dibaca lebih dulu sebagai fondasi, meski nomornya lebih besar.
 
 </details>
 
@@ -11736,7 +11737,6 @@
 </details>
 
 ---
-
 
 <details>
 <summary><strong>Buku 09: Bilangan Kompleks: Operasi, Geometri, dan Polinomial</strong></summary>
@@ -13402,7 +13402,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: polinomial yang sudah terpecah</strong></summary>
+<summary><strong>E. Kasus batas: medan pemisah sama dengan medan dasar</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mengenali medan pemisah yang sama dengan medan dasar ketika polinomial sudah terpecah.
@@ -14897,7 +14897,7 @@
 **Batas bab:** Sifat dasar yang berlaku untuk setiap grup, tanpa asumsi komutatif. Sifat khusus grup abelian tidak dibahas di bab ini.
 
 <details>
-<summary><strong>A. Keunikan identitas</strong></summary>
+<summary><strong>A. Keunikan identitas dalam grup</strong></summary>
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa identitas dalam grup bersifat tunggal.
@@ -15761,7 +15761,7 @@
 **Batas bab:** Teorema untuk homomorfisme grup umum. Bukti penuh diberikan secara terbatas pada langkah yang mendukung contoh.
 
 <details>
-<summary><strong>A. Pernyataan teorema</strong></summary>
+<summary><strong>A. Teorema isomorfisme pertama untuk grup</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema isomorfisme pertama: untuk homomorfisme φ: G → H, G/ker φ ≅ im φ.
@@ -16381,7 +16381,7 @@
 </details>
 
 <details>
-<summary><strong>B. Keunikan identitas</strong></summary>
+<summary><strong>B. Keunikan identitas perkalian gelanggang bersatuan</strong></summary>
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa identitas perkalian gelanggang bersatuan bersifat tunggal.
@@ -16652,7 +16652,7 @@
 **Batas bab:** Karakteristik pada gelanggang bersatuan. Karakteristik medan dibahas lanjut di Buku 14.
 
 <details>
-<summary><strong>A. Definisi karakteristik</strong></summary>
+<summary><strong>A. Karakteristik gelanggang bersatuan</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mendefinisikan karakteristik gelanggang bersatuan sebagai bilangan bulat positif n terkecil dengan n · 1 = 0.
@@ -16720,7 +16720,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: gelanggang nol</strong></summary>
+<summary><strong>E. Kasus batas: karakteristik gelanggang nol</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mengenali karakteristik gelanggang nol sebagai satu, bukan nol.
@@ -17008,7 +17008,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: ideal nol dan ideal penuh</strong></summary>
+<summary><strong>E. Kasus batas: hasil bagi terhadap I = {0} dan I = R</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mengenali dua kasus ekstrem hasil bagi: I = {0} dan I = R.
@@ -17104,7 +17104,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: pemetaan nol dan identitas</strong></summary>
+<summary><strong>E. Kasus batas: pemetaan nol bukan homomorfisme bersatuan</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa pemetaan nol bukan homomorfisme gelanggang bersatuan, kecuali target adalah gelanggang nol.
@@ -17132,7 +17132,7 @@
 **Batas bab:** Teorema isomorfisme untuk homomorfisme surjektif. Kasus nonsurjektif hanya dibahas sebagai catatan.
 
 <details>
-<summary><strong>A. Pernyataan teorema</strong></summary>
+<summary><strong>A. Teorema isomorfisme pertama untuk gelanggang</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema isomorfisme pertama untuk gelanggang.
@@ -17149,7 +17149,7 @@
 </details>
 
 <details>
-<summary><strong>B. Bukti singkat</strong></summary>
+<summary><strong>B. Bukti isomorfisme pertama untuk gelanggang</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa pemetaan ψ(r + I) = φ(r) terdefinisi baik, homomorfisme, injektif, dan surjektif.
@@ -17392,7 +17392,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: n = 1</strong></summary>
+<summary><strong>E. Kasus batas: M₁(R) sama dengan R</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mengenali M₁(R) sebagai gelanggang yang sama dengan R.
@@ -17420,7 +17420,7 @@
 **Batas bab:** Pengantar ideal prima dan maksimal pada gelanggang komutatif bersatuan. Teori lokalisasi dan spektrum tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi ideal prima</strong></summary>
+<summary><strong>A. Pengantar: definisi ideal prima</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal prima P sebagai ideal sejati dengan sifat ab ∈ P hanya jika a ∈ P atau b ∈ P.
@@ -17437,7 +17437,7 @@
 </details>
 
 <details>
-<summary><strong>B. Definisi ideal maksimal</strong></summary>
+<summary><strong>B. Pengantar: definisi ideal maksimal</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal maksimal M sebagai ideal sejati yang tidak termuat secara sejati dalam ideal sejati lain.
@@ -17944,7 +17944,7 @@
 </details>
 
 <details>
-<summary><strong>B. Bukti singkat</strong></summary>
+<summary><strong>B. Bukti keberadaan q dan r dengan urutan terkecil</strong></summary>
 
 **Brief:**
 - **Tujuan:** Membuktikan keberadaan q dan r dengan prinsip urutan terkecil pada himpunan sisa nonnegatif.
@@ -18187,7 +18187,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: ideal nol dan ideal penuh</strong></summary>
+<summary><strong>E. Kasus batas: (0) dan (1) sebagai ideal utama</strong></summary>
 
 **Brief:**
 - **Tujuan:** Mengenali (0) dan (1) sebagai ideal utama trivial dalam setiap PID.
@@ -18328,7 +18328,7 @@
 </details>
 
 <details>
-<summary><strong>B. Irreduksibel tidak selalu prima</strong></summary>
+<summary><strong>B. Ekuivalensi irreduksibel-prima gagal tanpa UFD</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa 3 di ℤ[√−5] irreduksibel tetapi tidak prima, sehingga ekuivalensi gagal ketika UFD tidak berlaku.
@@ -20134,7 +20134,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: n = 1</strong></summary>
+<summary><strong>E. Kasus batas: n = 1 pada siklotomik</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menguji kasus n = 1 pada definisi Φₙ dan derajat ℚ(ζₙ), untuk melihat bahwa batas formula tetap konsisten.
@@ -21217,7 +21217,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: pemetaan nol dan identitas</strong></summary>
+<summary><strong>E. Kasus batas: homomorfisme nol dan identitas modul</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menguji dua homomorfisme ekstrem: pemetaan nol dan identitas, untuk menyoroti kasus kernel dan citra paling sederhana.
