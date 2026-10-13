@@ -23477,17 +23477,21 @@
 <details>
 <summary><strong>Buku 17: Aksi Grup: Orbit, Stabilizer, dan Simetri Kombinatorial</strong></summary>
 
-**Fokus:** Aksi Grup — Aksi kiri/kanan, orbit, stabilizer, aksi transitif/bebas, aksi pada koset/graf/himpunan bagian, konjugasi, kelas konjugasi, Burnside, pewarnaan, dan kernel aksi.
+**Fokus:** Arah buku: memakai aksi grup pada himpunan untuk menghitung orbit, menentukan stabilizer, dan mengukur simetri konfigurasi.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 11 untuk grup, subgrup, koset, dan homomorfisme; dasar himpunan dan permutasi.
+**Posisi dalam seri:** Buku ketujuh belas cabang Aljabar, sesudah Buku 16. Dibangun di atas Buku 11 untuk grup, subgrup, koset, homomorfisme, dan teorema Lagrange. Buku 18 tidak memerlukannya sebagai prasyarat.
+
+**Prasyarat:** Buku 11 untuk grup, subgrup, koset, homomorfisme, dan teorema Lagrange; dasar himpunan dan permutasi dari Buku 11 Bab 6.
+
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 dan Bab 11 (definisi aksi, orbit, stabilizer, teorema orbit-stabilizer, aksi transitif dan bebas, koset, konjugasi, dan lemma Burnside). Pengayaan: Bab 10, Bab 12, Bab 13, dan Bab 14 (graf, pewarnaan poligon, himpunan bagian, dan kernel), serta Bab 15 untuk klasifikasi dan audit.
 
 **Tujuan buku:** Menerapkan aksi grup untuk menghitung orbit, mengukur simetri, dan mengklasifikasikan konfigurasi.
 
-**Cakupan:** Aksi kiri/kanan, orbit, stabilizer, aksi transitif/bebas, aksi pada koset/graf/himpunan bagian, konjugasi, kelas konjugasi, Burnside, pewarnaan, dan kernel aksi.
+**Cakupan:** Aksi kiri dan kanan, orbit, stabilizer, aksi transitif dan bebas, aksi pada koset, graf, dan himpunan bagian, konjugasi, kelas konjugasi, lemma Burnside, pewarnaan poligon, dan kernel aksi.
 
-**Batas cakupan:** Teori graf umum dan kombinatorika aljabar yang lebih luas tidak dianggap tercakup hanya oleh contoh aksi pada graf.
+**Batas cakupan:** Teori graf umum dan kombinatorika aljabar yang lebih luas tidak dianggap tercakup hanya oleh contoh aksi pada graf. Pewarnaan dibatasi pada poligon dan simetrinya (Bab 12).
 
 **Hasil belajar:** Memverifikasi definisi aksi grup; menentukan orbit dan stabilizer; menerapkan teorema orbit-stabilizer dan lemma Burnside; menghitung simetri konfigurasi; mengidentifikasi kernel dan faithfulness aksi.
 
@@ -23496,44 +23500,94 @@
 <details>
 <summary><strong>Bab 1: Definisi aksi grup pada himpunan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi aksi grup pada himpunan” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Definisi aksi grup pada himpunan” dan menyebutkan syarat grup hingga bila memakai hitungan orde. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Fokus bab:** Bab ini memperkenalkan aksi grup pada himpunan sebagai pemetaan yang memenuhi dua aksioma, lalu menguji aksioma itu pada beberapa contoh konkret.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Definisi aksi grup pada himpunan” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu pemetaan merupakan aksi grup dan menyebutkan aksioma mana yang gagal bila pemetaan itu bukan aksi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Definisi aksi grup pada himpunan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas aksi kiri dengan notasi g·x. Konvensi aksi kanan dibahas pada Bab 2 buku ini, dan orbit pada Bab 3 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Definisi aksi grup pada himpunan</strong></summary>
+<summary><strong>A. Aksi kiri sebagai pemetaan dari perkalian grup</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Definisi aksi grup pada himpunan” dalam Aksi Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi kiri grup G pada himpunan X sebagai pemetaan G × X → X yang memenuhi dua aksioma.
+- **Cakupan:** Pemetaan G × X → X, aksioma identitas e·x = x, aksioma asosiatif g·(h·x) = (gh)·x, dan contoh grup pada himpunan kecil.
+- **Kedalaman:** Pembaca menurunkan dari dua aksioma bahwa setiap g menghasilkan permutasi x ↦ g·x dengan invers x ↦ g⁻¹·x, sehingga aksi memberi homomorfisme G → Sym(X).
+- **Istilah dan definisi:** Aksi kiri dari grup G pada himpunan X adalah pemetaan (g, x) ↦ g·x sehingga e·x = x dan g·(h·x) = (gh)·x untuk setiap g, h di G dan x di X.
+- **Notasi:** G menyatakan grup, X himpunan tak kosong, g·x menyatakan hasil aksi g pada x, dan Sym(X) adalah grup permutasi dari himpunan X.
+- **Persamaan atau metode:** Untuk membuktikan bahwa suatu pemetaan adalah aksi, periksa e·x = x untuk setiap x, lalu periksa g·(h·x) = (gh)·x untuk setiap pasangan g, h.
+- **Asumsi dan batas:** Definisi ini mengasumsikan bahwa operasi grup dan pemetaan aksi terdefinisi untuk semua pasangan, sehingga aksi parsial tidak termasuk.
+- **Contoh penerapan:** Grup ℤ bekerja pada ℝ dengan n·x = x + n; identitas 0 + x = x dan n + (m + x) = (n + m) + x jelas berlaku.
+- **Kesalahan umum:** Pembaca sering hanya memeriksa identitas lalu menyimpulkan bahwa pemetaan itu aksi, padahal aksioma asosiatif juga wajib diperiksa.
+- **Keterkaitan:** Konsep ini memakai definisi grup dari Buku 11 Bab 1 dan permutasi dari Buku 11 Bab 6. Konvensi kanan dibahas di Bab 2 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Definisi aksi grup pada himpunan</strong></summary>
+<summary><strong>B. Memeriksa aksioma aksi pada contoh</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi aksi grup pada himpunan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Definisi aksi grup pada himpunan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Definisi aksi grup pada himpunan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Definisi aksi grup pada himpunan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Definisi aksi grup pada himpunan” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan dengan langkah baku apakah suatu rumus pada himpunan merupakan aksi grup, termasuk ketika grupnya bukan bilangan.
+- **Cakupan:** Pemeriksaan identitas, pemeriksaan asosiatif, dan penentuan aksioma mana yang gagal bila rumus tidak memenuhi definisi.
+- **Kedalaman:** Pembaca menguji rumus dengan menghitung kedua ruas untuk setiap pasangan elemen, bukan hanya untuk satu pasangan yang mudah.
+- **Istilah dan definisi:** Aksioma identitas menuntut e·x = x untuk setiap x, sedangkan aksioma asosiatif menuntut g·(h·x) = (gh)·x untuk setiap g dan h.
+- **Notasi:** Notasi e menyatakan elemen identitas grup, dan pasangan (g, h) menyatakan dua elemen yang diuji pada aksioma asosiatif.
+- **Persamaan atau metode:** Tulis ruas kiri dan ruas kanan secara terpisah, sederhanakan dengan definisi grup, lalu bandingkan hasil akhirnya.
+- **Asumsi dan batas:** Pemeriksaan ini membutuhkan operasi grup yang sudah didefinisikan dengan benar; bila operasi itu belum jelas, pemeriksaan aksi belum dapat dimulai.
+- **Contoh penerapan:** Rumus x ↦ x + 2n pada Z/4Z dengan n·x = x + 2n lolos identitas, tetapi asosiatifnya perlu diperiksa dengan 2(n + m) ≡ 2n + 2m.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa aksioma asosiatif hanya untuk g = h, padahal kegagalan sering muncul pada pasangan g dan h yang berbeda.
+- **Keterkaitan:** Pemeriksaan ini mempersiapkan konvensi aksi pada Bab 2 buku ini dan bukti orbit yang membutuhkan aksioma yang sudah diverifikasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Definisi aksi grup pada himpunan</strong></summary>
+<summary><strong>C. Contoh aksi pada bilangan dan vektor</strong></summary>
 
-**Brief:** Uji “Definisi aksi grup pada himpunan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyajikan contoh aksi grup pada bilangan real dan ruang vektor agar pembaca melihat bentuk aksi di luar grup permutasi.
+- **Cakupan:** Aksi penjumlahan pada ℝ, aksi pengalian skalar tak nol pada ℝ², dan aksi grup matriks invertibel pada vektor kolom.
+- **Kedalaman:** Pembaca melihat bahwa aksi pengalian dengan skalar tak nol hanya membentuk aksi grup bila grup skalar adalah ℝ* terhadap perkalian.
+- **Istilah dan definisi:** Aksi grup adalah keluarga pemetaan yang diindeks oleh unsur grup dan memenuhi aksioma identitas serta asosiatif.
+- **Notasi:** ℝ* menyatakan himpunan bilangan real tak nol dengan perkalian, dan GL(2, ℝ) menyatakan grup matriks 2×2 invertibel.
+- **Persamaan atau metode:** Untuk aksi matriks, hitung A·(B·v) dan bandingkan dengan (AB)·v; sifat asosiatif perkalian matriks memberi kesamaan itu.
+- **Asumsi dan batas:** Hipotesis yang dipakai hanyalah bahwa operasi grup terdefinisi dan bahwa pemetaan aksi berada pada himpunan yang dimaksud.
+- **Contoh penerapan:** Vektor nol di ℝ² tetap nol di bawah setiap aksi matriks, sehingga aksi ini membiarkan titik nol tetap.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap perkalian skalar oleh bilangan real merupakan aksi grup, padahal nol tidak punya invers.
+- **Keterkaitan:** Contoh aksi pada vektor ini dipakai ulang di Bab 4 buku ini untuk stabilizer titik pada ruang vektor.
+
+</details>
+
+<details>
+<summary><strong>D. Aksi trivial dan aksi pada himpunan kecil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan aksi trivial yang membiarkan setiap titik tetap dari aksi tak trivial yang memindahkan beberapa titik.
+- **Cakupan:** Aksi trivial g·x = x untuk semua g, serta aksi pada himpunan dua atau tiga titik melalui grup permutasi kecil.
+- **Kedalaman:** Pembaca menunjukkan bahwa aksi trivial selalu valid, dan bahwa aksi tak trivial memerlukan paling sedikit satu g yang memindahkan titik.
+- **Istilah dan definisi:** Aksi trivial adalah aksi dengan g·x = x untuk setiap g di G dan x di X; aksi tak trivial memindahkan paling sedikit satu titik.
+- **Notasi:** Notasi X = {1, 2} dan G = {e, σ} menyatakan himpunan dan grup kecil; σ adalah transposisi yang menukar 1 dan 2.
+- **Persamaan atau metode:** Untuk himpunan kecil, tulis tabel aksi untuk setiap pasangan (g, x), lalu tandai kolom yang memenuhi g·x = x.
+- **Asumsi dan batas:** Pada himpunan dua titik, transposisi memberi aksi tak trivial, sedangkan identitas selalu membiarkan semua titik tetap.
+- **Contoh penerapan:** Contoh grup S₂ pada {1, 2} dengan σ yang menukar 1 dan 2 memberi orbit tunggal {1, 2} dan tidak ada titik tetap seluruh grup.
+- **Kesalahan umum:** Kesalahan umum adalah menyebut sebuah aksi trivial hanya karena identitas membiarkan titik tetap, padahal syaratnya berlaku untuk semua g.
+- **Keterkaitan:** Pemisahan aksi trivial dan tak trivial dipakai ulang pada Bab 6 buku ini ketika aksi transitif dan aksi bebas dibahas.
+
+</details>
+
+<details>
+<summary><strong>E. Pemeriksaan aksioma yang sering terlewat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengumpulkan kesalahan pemeriksaan aksi yang sering muncul, agar pembaca dapat memeriksa setiap aksioma dengan benar.
+- **Cakupan:** Pemeriksaan identitas, pemeriksaan asosiatif pada pasangan tak komutatif, dan pemeriksaan bahwa hasil aksi tetap berada di X.
+- **Kedalaman:** Pembaca memeriksa bahwa hasil g·x berada di X, karena aksi harus memetakan G × X ke X dan bukan ke himpunan yang lebih besar.
+- **Istilah dan definisi:** Hasil aksi harus kembali ke himpunan X; pemetaan yang keluar dari X tidak memenuhi definisi aksi grup pada X.
+- **Notasi:** Simbol X menyatakan himpunan tempat aksi bekerja, sedangkan G menyatakan grup yang melakukan aksi itu.
+- **Persamaan atau metode:** Lakukan tiga pemeriksaan berurutan: hasil berada di X, identitas membiarkan x tetap, dan asosiatif berlaku untuk setiap pasangan.
+- **Asumsi dan batas:** Pemeriksaan ini tidak menggantikan bukti umum; untuk himpunan kecil, daftar kasus cukup sebagai verifikasi lengkap.
+- **Contoh penerapan:** Pemetaan x ↦ x + 1 pada ℤ dengan n·x = x + n benar, sedangkan pemetaan yang menghasilkan x² pada ℤ tidak memberi aksi grup penjumlahan.
+- **Kesalahan umum:** Kesalahan umum adalah menerima sebuah rumus karena terlihat simetris, tanpa memeriksa dua aksioma satu per satu.
+- **Keterkaitan:** Hasil pemeriksaan aksioma menjadi syarat untuk menghitung orbit di Bab 3 buku ini dan stabilizer di Bab 4 buku ini.
 
 </details>
 
@@ -23542,44 +23596,94 @@
 <details>
 <summary><strong>Bab 2: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi kiri, aksi kanan, dan konvensi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Aksi kiri, aksi kanan, dan konvensi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membandingkan aksi kiri dan aksi kanan, lalu menunjukkan cara mengubah satu jenis menjadi jenis lain tanpa mengubah orbit.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Aksi kiri, aksi kanan, dan konvensi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menulis aksi kanan dalam bentuk aksi kiri dan memilih konvensi yang konsisten dalam satu perhitungan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksi kiri, aksi kanan, dan konvensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini tidak membahas aksi pada struktur tambahan seperti graf. Aksi pada graf dibahas pada Bab 10 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
+<summary><strong>A. Aksi kanan dan syarat aksiomanya</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Aksi kiri, aksi kanan, dan konvensi” dalam Aksi Grup, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi kanan X × G → X dengan x·e = x dan (x·g)·h = x·(gh) sebagai pasangan syarat yang harus dipenuhi.
+- **Cakupan:** Aksioma aksi kanan, perbedaan urutan perkalian, dan pemeriksaan pada contoh permutasi yang bekerja dari kanan.
+- **Kedalaman:** Pembaca memeriksa bahwa urutan (gh) pada aksi kanan dibaca dari kiri ke kanan, sehingga aksioma kedua memuat urutan yang terbalik dibanding aksi kiri.
+- **Istilah dan definisi:** Aksi kanan dari G pada X adalah pemetaan X × G → X, (x, g) ↦ x·g, dengan x·e = x dan (x·g)·h = x·(gh) untuk semua x, g, h.
+- **Notasi:** x·g menyatakan aksi kanan. Buku ini menulis g·x untuk aksi kiri dan x·g untuk aksi kanan agar keduanya tidak tertukar.
+- **Persamaan atau metode:** Periksa x·e = x, lalu hitung (x·g)·h dan x·(gh) secara terpisah dan bandingkan kedua hasilnya.
+- **Asumsi dan batas:** Konvensi ini hanya berlaku bila notasi konsisten sepanjang satu pembahasan; campuran notasi dalam satu bukti harus dihindari.
+- **Contoh penerapan:** Pada {1, 2, 3}, pemetaan x·σ = σ⁻¹(x) adalah aksi kanan S₃, karena (x·σ)·τ = τ⁻¹(σ⁻¹(x)) = x·(στ).
+- **Kesalahan umum:** Pembaca sering menukar urutan g dan h pada aksioma kedua dan memperoleh x·(hg), yang tidak sama dengan aksi kanan yang benar.
+- **Keterkaitan:** Bab 1 buku ini memuat aksi kiri. Konversi aksi kanan ke aksi kiri dibahas pada subbab B bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
+<summary><strong>B. Konversi aksi kanan menjadi aksi kiri</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksi kiri, aksi kanan, dan konvensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksi kiri, aksi kanan, dan konvensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksi kiri, aksi kanan, dan konvensi” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan cara mengubah aksi kanan menjadi aksi kiri dengan mengganti setiap g menjadi invers g⁻¹.
+- **Cakupan:** Pemetaan g·x = x·g⁻¹, pemeriksaan aksioma aksi kiri, dan syarat agar konversi menghasilkan aksi yang sama.
+- **Kedalaman:** Pembaca membuktikan bahwa g·(h·x) = (x·h⁻¹)·g⁻¹ = x·(h⁻¹g⁻¹) = x·(gh)⁻¹ = (gh)·x, sehingga konversi itu sah.
+- **Istilah dan definisi:** Aksi kiri yang diturunkan dari aksi kanan didefinisikan oleh g·x = x·g⁻¹ untuk setiap g di G dan x di X.
+- **Notasi:** g⁻¹ menyatakan invers g dalam G. Dalam x·g⁻¹, elemen g⁻¹ dipakai sebagai argumen aksi kanan.
+- **Persamaan atau metode:** Hitung g·(h·x) dengan dua langkah konversi, lalu sederhanakan memakai aksioma aksi kanan menjadi (gh)·x.
+- **Asumsi dan batas:** Konversi ini membutuhkan grup, bukan monoid, karena g⁻¹ harus ada untuk setiap g agar pemetaan tersebut terdefinisi.
+- **Contoh penerapan:** Dari contoh subbab A, g·x = x·g⁻¹ memberi g·x = g(x) pada {1, 2, 3}, sehingga aksi kiri standar S₃ kembali.
+- **Kesalahan umum:** Kesalahan umum adalah menulis g·x = x·g tanpa invers; pada grup tidak abelian aturan ini gagal memenuhi aksioma asosiatif.
+- **Keterkaitan:** Konversi ini dipakai pada Bab 8 buku ini ketika konjugasi ditulis dalam bentuk aksi kiri yang konsisten.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
+<summary><strong>C. Konvensi penulisan dalam satu pembahasan</strong></summary>
 
-**Brief:** Uji “Aksi kiri, aksi kanan, dan konvensi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih satu konvensi aksi dan menjaganya sepanjang perhitungan orbit, stabilizer, dan penghitungan Burnside.
+- **Cakupan:** Pilihan aksi kiri atau kanan, pengaruhnya pada urutan komposisi, dan cara menulis orbit serta stabilizer dalam tiap konvensi.
+- **Kedalaman:** Pembaca melihat bahwa orbit tidak berubah bila konvensi dikonversi dengan benar, tetapi stabilizer yang dihitung dengan konvensi campuran dapat keliru.
+- **Istilah dan definisi:** Konvensi aksi adalah pilihan tertulis tentang sisi aksi, kiri atau kanan, yang dipakai untuk seluruh pembahasan satu topik.
+- **Notasi:** Dengan aksi kiri, Orb(x) = G·x dan Stab(x) = {g : g·x = x}. Dengan aksi kanan, x·G dan {g : x·g = x} dipakai.
+- **Persamaan atau metode:** Tulis konvensi di awal pembahasan, lalu periksa setiap langkah dengan konvensi yang sama sebelum angka akhir dihitung.
+- **Asumsi dan batas:** Pemilihan konvensi tidak mengubah jumlah orbit, tetapi bentuk aljabar antara yang dihitung berubah sesuai konvensi.
+- **Contoh penerapan:** Pada aksi kanan x·σ = σ⁻¹(x) dari subbab A, Stab(1) = {σ : σ⁻¹(1) = 1} = {σ : σ(1) = 1} yang berukuran dua.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung stabilizer dengan aksi kiri tetapi memakai orbit dari aksi kanan, sehingga hasilnya tidak bisa dibandingkan.
+- **Keterkaitan:** Konvensi ini dipakai ulang di Bab 5 buku ini untuk teorema orbit-stabilizer dalam bentuk yang konsisten.
+
+</details>
+
+<details>
+<summary><strong>D. Aksi kiri dan kanan pada grup tidak abelian</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa dua konvensi dapat memberi hasil berbeda pada grup tidak abelian bila urutan komposisi diabaikan.
+- **Cakupan:** Perbandingan g·x dan x·g pada grup, perbedaan hasil bila komposisi ditukar, dan contoh pada grup S₃.
+- **Kedalaman:** Dalam grup abelian kedua konvensi tidak terbedakan, tetapi pada S₃ urutan komposisi menentukan apakah aksi terdefinisi dengan benar.
+- **Istilah dan definisi:** Grup abelian adalah grup dengan gh = hg untuk semua g dan h; grup yang tidak memenuhi sifat ini disebut tidak abelian.
+- **Notasi:** S₃ menyatakan grup permutasi tiga unsur. (12) dan (13) menyatakan transposisi yang menukar dua unsur dan membiarkan satu tetap.
+- **Persamaan atau metode:** Hitung (12)(13) dan (13)(12) sebagai komposisi, lalu bandingkan hasilnya ketika dipakai sebagai aksi kiri pada titik yang sama.
+- **Asumsi dan batas:** Perbandingan ini hanya menjelaskan pengaruh urutan; ia tidak membuktikan bahwa setiap aksi pada setiap himpunan memberi hasil berbeda.
+- **Contoh penerapan:** Untuk titik 1, (12)(13) adalah siklus (1 3 2) dan (13)(12) adalah siklus (1 2 3), sehingga keduanya berbeda.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap S₃ abelian karena jumlah unsurnya kecil, lalu menukar urutan komposisi tanpa pemeriksaan.
+- **Keterkaitan:** Contoh ini memperkuat Bab 1 buku ini. Kelas konjugasi pada S₃ dibahas di Bab 9 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan konvensi dan cara memeriksanya</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat konvensi aksi bercampur dalam satu pembuktian dan cara memeriksanya dengan kontra contoh kecil.
+- **Cakupan:** Pemeriksaan arah komposisi, pemeriksaan identitas, dan kontra contoh kecil pada grup permutasi.
+- **Kedalaman:** Kontra contoh kecil cukup untuk menunjukkan bahwa suatu rumus campuran tidak sah; pembaca tidak perlu membuktikan kebalikannya.
+- **Istilah dan definisi:** Kontra contoh adalah satu kasus konkret yang memenuhi hipotesis tetapi melanggar kesimpulan yang ingin dibuktikan.
+- **Notasi:** Tanda ≠ dipakai untuk menyatakan dua hasil yang berbeda; kesalahan ditulis dalam kalimat agar setiap langkah dapat diperiksa.
+- **Persamaan atau metode:** Pilih grup kecil seperti S₃, hitung kedua ruas rumus dengan urutan benar dan salah, lalu tandai rumus yang tidak sama.
+- **Asumsi dan batas:** Metode ini memeriksa konsistensi konvensi, bukan kebenaran hasil akhir yang sudah diverifikasi dengan konvensi yang benar.
+- **Contoh penerapan:** Rumus x·(gh) = (x·g)·h diperiksa dengan x·σ = σ⁻¹(x) dan memberi hasil sama, sedangkan x·(gh) = (x·h)·g gagal pada S₃.
+- **Kesalahan umum:** Kesalahan paling sering adalah menukar g dan h karena kebiasaan menulis aksi kiri, lalu rumus tampak benar hanya pada grup abelian.
+- **Keterkaitan:** Kesalahan ini harus dihindari pada pembahasan konjugasi di Bab 8 buku ini, tempat konvensi aksi harus tetap konsisten.
 
 </details>
 
@@ -23588,44 +23692,94 @@
 <details>
 <summary><strong>Bab 3: Orbit dan relasi ekuivalensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Orbit dan relasi ekuivalensi” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Orbit dan relasi ekuivalensi” dengan gelanggang skalar yang dinyatakan. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Fokus bab:** Bab ini menunjukkan bahwa orbit membentuk partisi himpunan, sehingga relasi berada dalam orbit yang sama merupakan relasi ekuivalensi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Orbit dan relasi ekuivalensi” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan bahwa orbit adalah kelas ekuivalensi dan menghitung orbit pada contoh kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Orbit dan relasi ekuivalensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini memakai relasi ekuivalensi sebagai alat. Bukti teorema orbit-stabilizer baru dibahas di Bab 5 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Orbit dan relasi ekuivalensi</strong></summary>
+<summary><strong>A. Orbit sebagai himpunan semua hasil aksi</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Orbit dan relasi ekuivalensi” dalam Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Brief:**
+- **Tujuan:** Mendefinisikan orbit G·x sebagai himpunan semua hasil aksi {g·x : g ∈ G} untuk setiap titik x di X.
+- **Cakupan:** Definisi orbit, contoh orbit pada grup permutasi, dan cara menulis orbit tanpa pengulangan elemen.
+- **Kedalaman:** Pembaca menunjukkan bahwa orbit tidak kosong karena e·x = x berada di dalamnya, lalu memeriksa bahwa setiap anggotanya memiliki orbit yang sama.
+- **Istilah dan definisi:** Orbit dari x adalah G·x = {g·x : g ∈ G}. Himpunan ini memuat x karena e·x = x.
+- **Notasi:** G·x atau Orb(x) menyatakan orbit, dan |G·x| menyatakan banyak elemen orbit bila himpunan itu hingga.
+- **Persamaan atau metode:** Ambil setiap g di G, hitung g·x, lalu kumpulkan hasilnya tanpa pengulangan; untuk grup kecil, tabel aksi memudahkan penghitungan.
+- **Asumsi dan batas:** Definisi ini tidak memerlukan X hingga, tetapi penghitungan banyak elemen hanya bermakna bila orbit itu hingga.
+- **Contoh penerapan:** Grup ℤ/4ℤ bekerja pada ℤ/4ℤ dengan penjumlahan; orbit dari 0 adalah seluruh himpunan, karena setiap elemen dapat dicapai dari 0.
+- **Kesalahan umum:** Pembaca sering menulis orbit sebagai satu elemen g·x untuk satu g tertentu, padahal orbit mengumpulkan hasil dari semua g.
+- **Keterkaitan:** Orbit di sini memakai definisi aksi dari Bab 1 buku ini. Sifat partisi orbit dibahas pada subbab B bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Orbit dan relasi ekuivalensi</strong></summary>
+<summary><strong>B. Orbit membentuk partisi himpunan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Orbit dan relasi ekuivalensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Orbit dan relasi ekuivalensi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Orbit dan relasi ekuivalensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Orbit dan relasi ekuivalensi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Orbit dan relasi ekuivalensi” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa dua orbit sama atau saling lepas, sehingga orbit-orbit membentuk partisi dari himpunan X.
+- **Cakupan:** Relasi x ~ y bila y = g·x untuk suatu g, pembuktian sifat refleksif, simetris, dan transitif, serta hubungannya dengan partisi.
+- **Kedalaman:** Pembaca menurunkan transitivitas dari aksioma asosiatif: jika y = g·x dan z = h·y maka z = (hg)·x, sehingga z juga berada dalam orbit x.
+- **Istilah dan definisi:** Relasi x ~ y berarti ada g di G sehingga y = g·x. Partisi X adalah koleksi himpunan tak kosong yang saling lepas dengan gabungan X.
+- **Notasi:** x ~ y menyatakan relasi orbit. X/G menyatakan himpunan semua orbit, yaitu himpunan kelas ekuivalensi dari relasi tersebut.
+- **Persamaan atau metode:** Periksa tiga sifat relasi secara berurutan, lalu simpulkan bahwa kelas ekuivalensi dari setiap x sama dengan orbit G·x.
+- **Asumsi dan batas:** Bukti ini hanya memakai aksioma aksi dan sifat grup; tidak memerlukan syarat bahwa G atau X hingga.
+- **Contoh penerapan:** Pada aksi penjumlahan Z/4ℤ, relasi orbit hanya memiliki satu kelas, sehingga X/G berisi satu elemen.
+- **Kesalahan umum:** Kesalahan umum adalah membuktikan simetri tetapi lupa transitivitas, padahal simetri saja tidak cukup untuk relasi ekuivalensi.
+- **Keterkaitan:** Pembuktian ini memakai konvensi aksi dari Bab 2 buku ini. Akibat untuk penghitungan dibahas pada Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Orbit dan relasi ekuivalensi</strong></summary>
+<summary><strong>C. Orbit tunggal dan titik tetap</strong></summary>
 
-**Brief:** Uji “Orbit dan relasi ekuivalensi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali titik yang orbitnya berukuran satu, yaitu titik yang dibiarkan tetap oleh seluruh grup.
+- **Cakupan:** Definisi titik tetap, orbit tunggal, dan hubungan keduanya pada aksi trivial dan aksi tak trivial.
+- **Kedalaman:** Pembaca melihat bahwa x adalah titik tetap jika dan hanya jika G·x = {x}, karena orbit selalu memuat x.
+- **Istilah dan definisi:** Titik x disebut titik tetap jika g·x = x untuk setiap g di G. Dalam kasus itu G·x = {x}.
+- **Notasi:** Fix(G) menyatakan himpunan titik tetap seluruh G di X, sedangkan Fix(g) menyatakan titik yang tetap oleh satu elemen g.
+- **Persamaan atau metode:** Untuk setiap g di G, periksa apakah g·x = x; bila berlaku untuk semua g, titik x tergolong orbit tunggal.
+- **Asumsi dan batas:** Titik yang tetap bergantung pada seluruh aksi; titik yang tetap untuk satu g belum tentu tetap untuk seluruh G.
+- **Contoh penerapan:** Pada aksi S₃ pada {1, 2, 3}, tidak ada titik tetap seluruh grup, karena setiap titik dipindahkan oleh suatu permutasi.
+- **Kesalahan umum:** Kesalahan umum adalah mengira bahwa titik yang tetap oleh satu elemen g sudah menjadi orbit tunggal, padahal syaratnya untuk semua g.
+- **Keterkaitan:** Titik tetap menjadi dasar stabilizer pada Bab 4 buku ini. Hitungan titik tetap dipakai lagi di Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Orbit pada grup siklik kecil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan orbit pada aksi grup siklik Z/4ℤ yang bekerja pada himpunan empat unsur melalui pergeseran dengan 2n.
+- **Cakupan:** Aksi n·x = x + 2n pada Z/4ℤ, orbit yang terbentuk, dan jumlah orbit untuk aksi itu.
+- **Kedalaman:** Pembaca melihat bahwa orbit dari x adalah {x + 2n : n ∈ ℤ}, lalu menurunkan bahwa aksi itu memiliki tepat dua orbit.
+- **Istilah dan definisi:** Grup siklik Z/nℤ adalah grup penjumlahan bilangan bulat modulo n; setiap elemennya adalah kelas sisa modulo n.
+- **Notasi:** [k] menyatakan kelas sisa k modulo 4. Orbit ditulis dalam kurung kurawal, misalnya {[0], [2]}.
+- **Persamaan atau metode:** Hitung x + 2n untuk n = 0, 1, 2, 3, lalu kumpulkan hasilnya; nilai n yang sama modulo 2 menghasilkan orbit yang sama.
+- **Asumsi dan batas:** Pembahasan hanya memakai grup siklik kecil; penghitungan orbit untuk pembagi umum dibahas pada Bab 11 buku ini.
+- **Contoh penerapan:** Dengan aksi n·x = x + 2n pada Z/4ℤ, orbit dari [1] adalah {[1], [3]} dan orbit dari [0] adalah {[0], [2]}.
+- **Kesalahan umum:** Kesalahan umum adalah menulis aksi n·x = x + n pada Z/4ℤ lalu mengira ada dua orbit, padahal aksi itu transitif.
+- **Keterkaitan:** Grup siklik ini dipakai sebagai contoh di Bab 4 buku ini. Dasar grup siklik berasal dari Buku 11 Bab 5.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada orbit</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan yang membuat orbit tampak berukuran sama, tidak saling lepas, atau dianggap sebagai subgrup.
+- **Cakupan:** Orbit tidak selalu berukuran sama, orbit bukan subgrup, dan kesalahan memakai satu elemen sebagai seluruh orbit.
+- **Kedalaman:** Pembaca memeriksa bahwa orbit adalah himpunan bagian dari X, sehingga ia tidak perlu memuat identitas grup G.
+- **Istilah dan definisi:** Orbit adalah himpunan bagian dari X dan biasanya bukan subgrup dari G. Simbol x menyatakan elemen X dan g menyatakan elemen G.
+- **Notasi:** Pembedaan simbol: x untuk elemen X, G·x untuk orbit, dan g untuk elemen grup yang menggerakkan x.
+- **Persamaan atau metode:** Sebelum menyimpulkan ukuran orbit, hitung g·x untuk semua g, bukan hanya untuk satu atau dua elemen.
+- **Asumsi dan batas:** Orbit dapat berbeda ukuran pada aksi yang sama; hubungan ukuran orbit dengan ukuran stabilizer dibahas pada Bab 5 buku ini.
+- **Contoh penerapan:** Pada aksi S₃ pada {1, 2, 3, 4} yang hanya menggerakkan 1, 2, dan 3, titik 4 membentuk orbit tunggal sedangkan {1, 2, 3} berukuran tiga.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap orbit identik dengan grup, lalu menghitung |G·x| sebagai |G| tanpa memeriksa stabilizer.
+- **Keterkaitan:** Ketergantungan ukuran orbit pada stabilizer dibahas di Bab 4 dan Bab 5 buku ini sebagai pasangan yang saling melengkapi.
 
 </details>
 
@@ -23634,44 +23788,94 @@
 <details>
 <summary><strong>Bab 4: Subgrup stabilizer dan sifatnya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup stabilizer dan sifatnya” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup stabilizer dan sifatnya” dan menyebutkan syarat grup hingga bila memakai hitungan orde. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Fokus bab:** Bab ini memperkenalkan stabilizer sebagai subgrup dan menguji bagaimana stabilizer berubah sepanjang satu orbit.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup stabilizer dan sifatnya” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan stabilizer suatu titik dan menunjukkan bahwa stabilizer titik-titik dalam satu orbit adalah subgrup konjugat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup stabilizer dan sifatnya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini tidak membuktikan rumus ukuran orbit; rumus itu dibahas pada Bab 5 buku ini. Konjugasi umum dibahas pada Bab 8 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subgrup stabilizer dan sifatnya</strong></summary>
+<summary><strong>A. Stabilizer sebagai subgrup</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Subgrup stabilizer dan sifatnya” pada Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Brief:**
+- **Tujuan:** Mendefinisikan stabilizer Stab(x) = {g ∈ G : g·x = x} dan membuktikan bahwa ia merupakan subgrup dari G.
+- **Cakupan:** Definisi stabilizer, syarat memuat identitas, tertutup terhadap perkalian, dan tertutup terhadap invers.
+- **Kedalaman:** Pembaca memeriksa e ∈ Stab(x). Jika g·x = x dan h·x = x maka (gh)·x = g·(h·x) = x, dan g⁻¹·x = g⁻¹·(g·x) = x.
+- **Istilah dan definisi:** Stabilizer titik x adalah Stab(x) = {g ∈ G : g·x = x}, yaitu himpunan elemen grup yang membiarkan x tetap.
+- **Notasi:** G_x dapat dipakai sebagai singkatan Stab(x). Pada tulisan ini, Stab(x) dipakai secara konsisten.
+- **Persamaan atau metode:** Periksa tiga syarat subgrup secara berurutan, yaitu identitas, perkalian, dan invers, masing-masing dengan definisi g·x = x.
+- **Asumsi dan batas:** Stabilizer bergantung pada titik x; untuk titik yang berbeda, subgrup stabilizer dapat berbeda.
+- **Contoh penerapan:** Pada S₃ yang bekerja pada {1, 2, 3}, Stab(1) = {e, (23)} karena hanya dua permutasi yang membiarkan 1 tetap.
+- **Kesalahan umum:** Pembaca menulis Stab(x) sebagai himpunan titik yang tetap, padahal stabilizer adalah himpunan elemen grup, bukan himpunan titik.
+- **Keterkaitan:** Definisi subgrup yang dipakai berasal dari Buku 11 Bab 4. Hubungan stabilizer dengan orbit dibahas pada Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subgrup stabilizer dan sifatnya</strong></summary>
+<summary><strong>B. Stabilizer titik dalam satu orbit</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgrup stabilizer dan sifatnya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subgrup stabilizer dan sifatnya</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subgrup stabilizer dan sifatnya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subgrup stabilizer dan sifatnya</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subgrup stabilizer dan sifatnya” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa stabilizer titik y = g·x adalah konjugat gStab(x)g⁻¹ dari stabilizer titik x.
+- **Cakupan:** Hubungan Stab(g·x) dan Stab(x), konjugasi subgrup, dan penerapannya pada S₃.
+- **Kedalaman:** Pembaca menunjukkan h ∈ Stab(g·x) jika dan hanya jika g⁻¹hg ∈ Stab(x), sehingga Stab(g·x) = gStab(x)g⁻¹.
+- **Istilah dan definisi:** Dua subgrup H dan K disebut konjugat jika K = gHg⁻¹ untuk suatu g di G.
+- **Notasi:** gHg⁻¹ menyatakan himpunan {ghg⁻¹ : h ∈ H}. Dengan notasi ini, Stab(g·x) = gStab(x)g⁻¹.
+- **Persamaan atau metode:** Tulis h·(g·x) = g·x, lalu kalikan kedua ruas dengan g⁻¹ di sisi kiri untuk memperoleh (g⁻¹hg)·x = x.
+- **Asumsi dan batas:** Hubungan ini berlaku untuk semua g dan x. Untuk G yang tidak abelian, stabilizer titik dalam orbit yang sama tidak harus sama.
+- **Contoh penerapan:** Pada S₃ aksi pada {1, 2, 3}, titik 1 dan 2 berada dalam orbit yang sama; Stab(1) = {e, (23)} dan Stab(2) = {e, (13)} adalah konjugat.
+- **Kesalahan umum:** Pembaca mengira stabilizer semua titik dalam satu orbit harus sama, padahal yang sama hanya ukurannya dan bentuk konjugatnya.
+- **Keterkaitan:** Konjugasi subgrup ini diulang pada Bab 8 buku ini. Konsep grup hasil bagi dari Buku 11 Bab 9 terkait dengan konjugasi normal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subgrup stabilizer dan sifatnya</strong></summary>
+<summary><strong>C. Stabilizer dalam aksi transitif</strong></summary>
 
-**Brief:** Uji “Subgrup stabilizer dan sifatnya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa dalam aksi transitif semua stabilizer titik adalah konjugat satu sama lain.
+- **Cakupan:** Syarat transitif, konjugat stabilizer, dan contoh pada S₃ yang bekerja transitif pada {1, 2, 3}.
+- **Kedalaman:** Karena semua titik berada dalam satu orbit, setiap stabilizer titik adalah konjugat dari stabilizer satu titik acuan yang dipilih.
+- **Istilah dan definisi:** Aksi transitif adalah aksi dengan tepat satu orbit, yaitu G·x = X untuk suatu x dan karenanya untuk setiap x di X.
+- **Notasi:** Dalam aksi transitif, Stab(x₀) dipakai sebagai titik acuan, dan titik lain ditulis sebagai g·x₀ untuk suatu g di G.
+- **Persamaan atau metode:** Pilih x₀, lalu untuk setiap y = g·x₀ tulis Stab(y) = gStab(x₀)g⁻¹ dengan rumus pada subbab B bab ini.
+- **Asumsi dan batas:** Pembahasan ini tidak memerlukan X hingga. Ukuran stabilizer dan orbit dihubungkan pada Bab 5 buku ini.
+- **Contoh penerapan:** S₃ bekerja transitif pada {1, 2, 3}; ketiga stabilizer titik adalah tiga subgrup berukuran dua yang saling konjugat.
+- **Kesalahan umum:** Pembaca menyimpulkan bahwa aksi transitif harus memiliki stabilizer normal, padahal konjugat belum tentu sama dengan dirinya sendiri.
+- **Keterkaitan:** Aksi transitif didalami di Bab 6 buku ini. Konjugasi stabilizer memakai rumus dari Bab 4 subbab B buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Titik tetap dan stabilizer besar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghubungkan stabilizer yang besar dengan titik yang banyak dibiarkan tetap oleh unsur-unsur grup.
+- **Cakupan:** Stabilizer besar, titik tetap bersama, dan contoh grup permutasi dengan satu titik yang dibiarkan tetap oleh subgrup besar.
+- **Kedalaman:** Pembaca melihat bahwa semakin besar Stab(x), semakin sedikit elemen grup yang memindahkan x, meskipun hubungan persisnya dibahas di Bab 5 buku ini.
+- **Istilah dan definisi:** Stabilizer besar adalah stabilizer yang memuat banyak elemen. Untuk G hingga, ukurannya dibandingkan dengan |G|.
+- **Notasi:** |Stab(x)| menyatakan banyak elemen stabilizer bila himpunannya hingga.
+- **Persamaan atau metode:** Hitung Stab(x) dengan memeriksa setiap g di G, lalu catat g yang membiarkan x tetap.
+- **Asumsi dan batas:** Konsep stabilizer besar bersifat deskriptif di bab ini; hasil kuantitatifnya tidak dipakai sebelum Bab 5 buku ini.
+- **Contoh penerapan:** Pada S₄ yang bekerja pada {1, 2, 3, 4}, Stab(4) memuat semua permutasi S₃ pada {1, 2, 3}, sehingga berukuran enam.
+- **Kesalahan umum:** Pembaca mengira titik dengan stabilizer besar pasti berorbit besar, padahal keduanya berbanding terbalik pada grup hingga.
+- **Keterkaitan:** Hubungan orbit dan stabilizer dibahas pada Bab 5 buku ini. Titik tetap yang sama dipakai pada Bab 3 subbab C buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Stabilizer himpunan bagian dan perbedaannya</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan stabilizer satu titik dari stabilizer himpunan bagian, agar pembaca tidak menyamakan keduanya.
+- **Cakupan:** Definisi stabilizer satu titik, definisi stabilizer himpunan bagian, dan contoh perbedaan hasilnya pada S₃.
+- **Kedalaman:** Pembaca memeriksa bahwa stabilizer himpunan bagian S adalah {g : g·S = S}, sedangkan stabilizer titik memakai g·x = x untuk satu x.
+- **Istilah dan definisi:** Stabilizer satu titik adalah Stab(x) = {g : g·x = x}. Stabilizer himpunan bagian adalah {g ∈ G : g·S = S}.
+- **Notasi:** Stab(x) untuk titik dan Stab(S) = {g ∈ G : g·S = S} untuk himpunan bagian S dipakai dengan simbol yang berbeda.
+- **Persamaan atau metode:** Sebelum menulis stabilizer, tentukan apakah objeknya titik atau himpunan bagian, lalu pakai definisi yang sesuai.
+- **Asumsi dan batas:** Stab(S) untuk himpunan bagian dibahas lebih rinci di Bab 13 buku ini; bab ini hanya memperkenalkannya.
+- **Contoh penerapan:** Untuk S = {1, 2} pada S₃ yang bekerja pada {1, 2, 3}, Stab(S) memuat e dan (12), karena hanya dua permutasi itu memetakan S ke dirinya.
+- **Kesalahan umum:** Pembaca menyamakan Stab(S) dengan Stab(x) untuk satu anggota S, padahal kedua stabilizer ini umumnya berbeda.
+- **Keterkaitan:** Contoh himpunan bagian ini mengantar Bab 13 buku ini. Dasar subgrup dipakai dari Buku 11 Bab 4.
 
 </details>
 
@@ -23680,44 +23884,94 @@
 <details>
 <summary><strong>Bab 5: Teorema orbit-stabilizer</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema orbit-stabilizer” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Teorema orbit-stabilizer” setelah memverifikasi aksi grup dan syarat hingga. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Fokus bab:** Bab ini membuktikan bahwa ukuran orbit sama dengan indeks stabilizer, lalu memakainya untuk menghitung orbit pada grup hingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Teorema orbit-stabilizer” setelah memverifikasi aksi grup dan syarat hingga.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung |G·x| dari |G| dan |Stab(x)| dan menjelaskan syarat hingga yang dipakai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema orbit-stabilizer” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas teorema untuk grup hingga secara penuh. Untuk grup tak hingga hanya bentuk indeks yang dipakai, dan syaratnya disebut eksplisit.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema orbit-stabilizer</strong></summary>
+<summary><strong>A. Pernyataan teorema dan hipotesis hingga</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Teorema orbit-stabilizer” dalam Aksi Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Brief:**
+- **Tujuan:** Menyatakan teorema orbit-stabilizer: untuk setiap x di X, |G·x| = [G : Stab(x)], dan untuk G hingga, |G·x| · |Stab(x)| = |G|.
+- **Cakupan:** Hipotesis grup hingga, rumus ukuran orbit, dan bentuk indeks [G : Stab(x)] dalam satu pernyataan.
+- **Kedalaman:** Rumus |G·x| = [G : Stab(x)] berlaku juga untuk G tak hingga, sedangkan rumus perkalian memerlukan G hingga.
+- **Istilah dan definisi:** [G : H] adalah indeks subgrup H dalam G, yaitu banyak koset kiri H dalam G.
+- **Notasi:** |G·x| = [G : Stab(x)] dan, untuk G hingga, |G·x| = |G| / |Stab(x)|.
+- **Persamaan atau metode:** Dari G hingga, tulis |G| sebagai |Stab(x)| dikali banyak koset kiri, lalu pakai bijeksi antara koset kiri dan orbit.
+- **Asumsi dan batas:** Stab(x) harus berupa subgrup dan G harus berupa grup dengan operasi asosiatif; X tidak perlu hingga untuk bentuk indeks.
+- **Contoh penerapan:** S₃ bekerja pada {1, 2, 3}: |G| = 6, |Stab(1)| = 2, sehingga |G·1| = 3, sesuai orbit {1, 2, 3}.
+- **Kesalahan umum:** Pembaca memakai rumus perkalian untuk grup tak hingga, padahal yang dijamin secara umum hanya rumus indeks.
+- **Keterkaitan:** Indeks subgrup berasal dari koset pada Buku 11 Bab 7 dan Teorema Lagrange pada Buku 11 Bab 8. Stabilizer dari Bab 4 buku ini dipakai di sini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema orbit-stabilizer</strong></summary>
+<summary><strong>B. Bukti melalui koset kiri</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema orbit-stabilizer” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema orbit-stabilizer</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema orbit-stabilizer”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema orbit-stabilizer</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema orbit-stabilizer” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa pemetaan gStab(x) ↦ g·x adalah bijeksi dari himpunan koset kiri ke orbit G·x.
+- **Cakupan:** Pemetaan terdefinisi baik, injektif, dan surjektif; bukti memakai koset kiri dan stabilizer dari subbab A.
+- **Kedalaman:** Pembaca memeriksa bahwa g·x = h·x jika dan hanya jika h⁻¹g ∈ Stab(x), yang berarti gStab(x) = hStab(x).
+- **Istilah dan definisi:** Koset kiri gH adalah himpunan {gh : h ∈ H}. G/H adalah himpunan semua koset kiri dari H dalam G.
+- **Notasi:** Pemetaan φ(gStab(x)) = g·x menghubungkan koset dengan orbit. Simbol φ hanya dipakai dalam bukti ini.
+- **Persamaan atau metode:** Tunjukkan bahwa φ terdefinisi baik dengan langkah h⁻¹g, lalu injektif dengan ekuivalensi di atas, dan surjektif karena setiap orbit memuat g·x.
+- **Asumsi dan batas:** Bukti ini tidak memerlukan G hingga; bijeksi tetap berlaku untuk indeks tak hingga.
+- **Contoh penerapan:** Pada S₃ dan titik 1, tiga koset kiri Stab(1) dipetakan ke tiga elemen orbit {1, 2, 3}, satu koset untuk setiap titik.
+- **Kesalahan umum:** Pembaca lupa membuktikan bahwa pemetaan itu terdefinisi baik, dan hanya menunjukkan surjektif, padahal injektivitas juga wajib.
+- **Keterkaitan:** Koset kiri dibahas pada Buku 11 Bab 7. Bukti ini dipakai ulang di Bab 6 buku ini untuk aksi reguler.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema orbit-stabilizer</strong></summary>
+<summary><strong>C. Penerapan pada grup permutasi</strong></summary>
 
-**Brief:** Uji “Teorema orbit-stabilizer” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung orbit suatu titik pada grup permutasi memakai rumus orbit-stabilizer dengan langkah yang dapat diperiksa.
+- **Cakupan:** Grup permutasi, stabilizer titik, dan perhitungan orbit pada A₄ dan S₄ yang bekerja pada empat unsur.
+- **Kedalaman:** Pembaca menghitung |Stab(x)| dengan mendaftar permutasi yang membiarkan x tetap, lalu memakai rumus untuk memperoleh ukuran orbit.
+- **Istilah dan definisi:** Grup permutasi adalah subgrup dari Sym(X) yang bekerja pada X secara alami melalui penerapan permutasi pada titik.
+- **Notasi:** A₄ menyatakan grup permutasi genap pada {1, 2, 3, 4} dengan 12 elemen; S₄ berisi 24 elemen.
+- **Persamaan atau metode:** Hitung |Stab(x)| dari daftar permutasi yang membiarkan x tetap, lalu bagi |G| dengan hasilnya.
+- **Asumsi dan batas:** Penerapan ini membutuhkan G hingga dan aksi alami; untuk permutasi pada X tak hingga, rumus perkalian tidak dipakai.
+- **Contoh penerapan:** Pada A₄ yang bekerja pada {1, 2, 3, 4}, Stab(1) berisi tiga elemen, yaitu permutasi genap yang membiarkan 1 tetap, sehingga |G·1| = 12/3 = 4.
+- **Kesalahan umum:** Pembaca menghitung stabilizer dengan memilih permutasi yang membiarkan titik lain tetap, padahal syaratnya hanya untuk titik yang diuji.
+- **Keterkaitan:** Permutasi dan notasi siklus diambil dari Buku 11 Bab 6. Penerapannya ke simetri poligon dibahas pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Penerapan pada simetri segitiga</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung orbit sudut segitiga sama sisi dengan teorema orbit-stabilizer, memakai grup simetri segitiga yang berorde enam.
+- **Cakupan:** Grup simetri segitiga sama sisi D₃, aksinya pada tiga sudut, dan stabilizer satu sudut yang berisi identitas dan satu refleksi.
+- **Kedalaman:** Pembaca menunjukkan bahwa grup simetri segitiga sama sisi bekerja pada tiga sudut seperti S₃, dengan stabilizer sudut berukuran dua.
+- **Istilah dan definisi:** Simetri segitiga adalah isometri bidang yang memetakan segitiga ke dirinya sendiri. Grupnya ditulis D₃ dan berisi enam elemen.
+- **Notasi:** D₃ menyatakan grup simetri segitiga sama sisi dengan enam elemen; stabilizer sudut ditulis Stab(sudut).
+- **Persamaan atau metode:** Hitung |Stab(sudut)| dengan menentukan satu refleksi yang membiarkan sudut tetap, lalu hitung |orbit| = 6 / 2 = 3.
+- **Asumsi dan batas:** Analisis ini memakai aksi pada sudut, bukan pada sisi; dasar dihedral yang lebih lengkap dibahas di Bab 12 buku ini.
+- **Contoh penerapan:** Pada segitiga sama sisi, setiap sudut dapat dipetakan ke sudut lain oleh suatu simetri, sehingga orbit sudut berukuran tiga.
+- **Kesalahan umum:** Pembaca hanya memakai rotasi dan memperoleh stabilizer berukuran satu, lalu lupa bahwa refleksi juga membiarkan sudut tetap.
+- **Keterkaitan:** Simetri poligon dibahas lagi di Bab 12 buku ini. Grup S₃ yang sama muncul di Bab 1 subbab C buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada teorema orbit-stabilizer</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat rumus orbit-stabilizer dipakai di luar hipotesisnya atau dibalik dengan cara yang keliru.
+- **Cakupan:** Kesalahan pada grup tak hingga, kesalahan membalik rumus, dan kesalahan memakai stabilizer dari titik yang salah.
+- **Kedalaman:** Pembaca memeriksa bahwa |Stab(x)| = |G| / |G·x| yang benar, bukan perkalian, dan bahwa rumus perkalian memerlukan G hingga.
+- **Istilah dan definisi:** Hipotesis hingga berarti G memiliki banyak elemen berhingga; keterbatasan ini harus disebut sebelum rumus perkalian dipakai.
+- **Notasi:** [G : H] tidak sama dengan |H|. Kedua simbol harus dibedakan dalam setiap perhitungan indeks.
+- **Persamaan atau metode:** Sebelum memakai rumus, tulis hipotesisnya lebih dulu, yaitu G hingga dan Stab(x) subgrup, lalu hitung dengan bentuk yang sesuai.
+- **Asumsi dan batas:** Kesalahan ini dibahas khusus untuk teorema; penerapan lanjut dalam penghitungan Burnside dibahas di Bab 11 buku ini.
+- **Contoh penerapan:** Jika |G| = 12 dan |Stab(x)| = 4 maka |G·x| = 3, bukan 4 atau 8, sehingga hasil perkalian terbalik harus diperiksa ulang.
+- **Kesalahan umum:** Pembaca menulis |G·x| = |G| · |Stab(x)| yang keliru, lalu memperoleh orbit yang lebih besar daripada grupnya.
+- **Keterkaitan:** Rumus ini mendasari Bab 6 dan Bab 11 buku ini. Dasar aritmetika koset dari Buku 11 Bab 8 ditinjau ulang di sini.
 
 </details>
 
@@ -23726,44 +23980,94 @@
 <details>
 <summary><strong>Bab 6: Aksi transitif dan aksi bebas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi transitif dan aksi bebas” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Aksi transitif dan aksi bebas”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membedakan aksi transitif dan aksi bebas, lalu menunjukkan bahwa grup bekerja bebas dan transitif pada dirinya sendiri lewat perkalian kiri.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Aksi transitif dan aksi bebas”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu aksi transitif, bebas, atau keduanya, dan menentukan stabilizer untuk setiap kasus.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksi transitif dan aksi bebas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada aksi kiri. Konstruksi permutasi dari aksi transitif dibahas pada Bab 7 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksi transitif dan aksi bebas</strong></summary>
+<summary><strong>A. Aksi transitif dan satu orbit</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Aksi transitif dan aksi bebas” dalam Aksi Grup; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi transitif sebagai aksi yang hanya memiliki satu orbit, dan menguji sifat itu pada contoh permutasi.
+- **Cakupan:** Definisi aksi transitif, ekuivalensinya dengan G·x = X untuk satu x, dan contoh pada S₃ yang bekerja pada {1, 2, 3}.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika ada satu x dengan G·x = X, maka untuk setiap y di X berlaku y = g·x, sehingga G·y = X juga.
+- **Istilah dan definisi:** Aksi transitif adalah aksi dengan tepat satu orbit. Setiap dua titik x dan y di X dihubungkan oleh suatu g dengan y = g·x.
+- **Notasi:** X tidak kosong dalam aksi transitif. Notasi G·x = X menyatakan bahwa orbit x adalah seluruh himpunan X.
+- **Persamaan atau metode:** Untuk memeriksa transitif, pilih satu titik x lalu cari, untuk setiap y, satu g dengan g·x = y.
+- **Asumsi dan batas:** Aksi transitif tidak memerlukan bahwa stabilizer kecil; ukuran stabilizer dihitung dengan rumus pada Bab 5 buku ini.
+- **Contoh penerapan:** S₃ bekerja transitif pada {1, 2, 3} karena transposisi dan siklus tiga unsur memindahkan titik ke titik mana pun.
+- **Kesalahan umum:** Pembaca mengira aksi transitif harus memiliki stabilizer trivial, padahal itu hanya berlaku pada aksi transitif yang juga bebas.
+- **Keterkaitan:** Aksi transitif dipakai ulang di Bab 4 subbab C buku ini. Aksi transitif yang bebas dibahas pada subbab B bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksi transitif dan aksi bebas</strong></summary>
+<summary><strong>B. Aksi bebas dan stabilizer trivial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksi transitif dan aksi bebas” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksi transitif dan aksi bebas</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksi transitif dan aksi bebas”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksi transitif dan aksi bebas</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksi transitif dan aksi bebas” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi bebas sebagai aksi yang setiap titik hanya dibiarkan tetap oleh elemen identitas.
+- **Cakupan:** Definisi aksi bebas, stabilizer trivial, dan contoh aksi grup pada himpunan tanpa titik tetap bersama.
+- **Kedalaman:** Pembaca melihat bahwa aksi bebas berarti Stab(x) = {e} untuk setiap x, sehingga tidak ada g ≠ e yang membiarkan titik mana pun tetap.
+- **Istilah dan definisi:** Aksi bebas adalah aksi dengan g·x = x hanya bila g = e. Akibatnya setiap stabilizer titik adalah subgrup trivial {e}.
+- **Notasi:** {e} menyatakan subgrup trivial yang hanya memuat identitas. Notasi ini dipakai untuk stabilizer dalam aksi bebas.
+- **Persamaan atau metode:** Untuk memeriksa aksi bebas, ambil g ≠ e dan periksa bahwa g·x ≠ x untuk setiap x; jika ada satu pelanggaran, aksi itu tidak bebas.
+- **Asumsi dan batas:** Aksi bebas tidak berarti transitif; orbit dapat banyak, dan setiap orbit tetap memiliki ukuran |G| bila G hingga.
+- **Contoh penerapan:** Grup Z/4ℤ bekerja pada Z/4ℤ dengan n·x = x + 2n, dan aksi ini tidak bebas karena elemen 2 memenuhi 2·x = x + 4 = x untuk setiap x.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap aksi bebas sama dengan aksi tanpa titik tetap, padahal syaratnya berlaku untuk setiap elemen selain identitas.
+- **Keterkaitan:** Aksi bebas dibandingkan dengan aksi reguler pada subbab C bab ini. Stabilizer trivial dihitung ulang di Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksi transitif dan aksi bebas</strong></summary>
+<summary><strong>C. Hubungan transitif dan bebas</strong></summary>
 
-**Brief:** Uji “Aksi transitif dan aksi bebas” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa aksi transitif dan bebas dapat terjadi bersama, dan kombinasi keduanya menentukan aksi reguler.
+- **Cakupan:** Syarat transitif dan bebas sekaligus, akibatnya untuk ukuran orbit, dan hubungannya dengan orde grup hingga.
+- **Kedalaman:** Pembaca menurunkan bahwa jika aksi transitif dan bebas, maka |X| = |G| untuk G hingga, karena setiap orbit tunggal berukuran |G|.
+- **Istilah dan definisi:** Aksi reguler adalah aksi yang transitif dan bebas sekaligus. Dalam aksi ini setiap titik memiliki stabilizer trivial dan orbit tunggal.
+- **Notasi:** |X| menyatakan banyak elemen X. Dalam aksi reguler, |X| = |G| bila G hingga.
+- **Persamaan atau metode:** Hitung |G·x| dengan rumus orbit-stabilizer; jika transitif maka |G·x| = |X|, dan jika bebas maka |Stab(x)| = 1.
+- **Asumsi dan batas:** Hubungan ini hanya berlaku bila G hingga; pada G tak hingga, aksi reguler tetap ada tetapi perbandingan ukuran tidak dipakai.
+- **Contoh penerapan:** Grup ℤ/3ℤ yang bekerja pada dirinya sendiri dengan penjumlahan adalah aksi reguler, karena orbitnya tunggal dan stabilizer trivial.
+- **Kesalahan umum:** Pembaca menyimpulkan bahwa setiap aksi transitif adalah bebas, padahal S₃ pada {1, 2, 3} transitif tetapi stabilizernya tidak trivial.
+- **Keterkaitan:** Hubungan ini dipakai ulang di Bab 7 buku ini ketika aksi pada koset diuji untuk transitivitas dan kernelnya.
+
+</details>
+
+<details>
+<summary><strong>D. Grup bekerja reguler pada dirinya sendiri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa perkalian kiri pada G menghasilkan aksi reguler, sehingga setiap grup memiliki contoh aksi bebas dan transitif.
+- **Cakupan:** Pemetaan g·x = gx pada G, pemeriksaan aksioma, pemeriksaan transitivitas, dan pemeriksaan bahwa stabilizer trivial.
+- **Kedalaman:** Pembaca memeriksa bahwa untuk setiap x dan y di G, elemen yx⁻¹ memenuhi (yx⁻¹)·x = y, sehingga aksi itu transitif.
+- **Istilah dan definisi:** Perkalian kiri pada G adalah pemetaan (g, x) ↦ gx. Aksi ini disebut aksi reguler kiri.
+- **Notasi:** gx menyatakan hasil kali dalam grup G. Simbol ini dibedakan dari aksi lain karena hasilnya selalu berada di G.
+- **Persamaan atau metode:** Periksa identitas e·x = x, asosiatif g·(h·x) = (gh)·x, lalu tunjukkan transitif dengan elemen yx⁻¹ untuk x dan y.
+- **Asumsi dan batas:** Aksi ini tidak bergantung pada komutativitas G, sehingga berlaku untuk grup tidak abelian dengan urutan perkalian kiri.
+- **Contoh penerapan:** Pada S₃, perkalian kiri pada elemen-elemen S₃ memberi enam titik yang berada dalam satu orbit dan semuanya memiliki stabilizer trivial.
+- **Kesalahan umum:** Kesalahan umum adalah memakai perkalian kanan tetapi menulisnya sebagai aksi kiri tanpa konversi, padahal konvensi harus dijaga.
+- **Keterkaitan:** Konstruksi ini menjadi dasar Teorema Cayley pada Bab 7 subbab C buku ini. Aturan konvensi dari Bab 2 buku ini berlaku di sini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada aksi transitif dan bebas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat sifat transitif dan bebas tertukar, atau saat syarat satu titik dianggap cukup untuk semua titik.
+- **Cakupan:** Pertukaran transitif dan bebas, syarat satu titik versus semua titik, dan kesalahan memakai stabilizer grup pada orbit.
+- **Kedalaman:** Pembaca memeriksa bahwa transitivitas dan kebebasan adalah dua sifat terpisah, sehingga salah satu tidak menyimpulkan yang lain.
+- **Istilah dan definisi:** Aksi transitif memiliki satu orbit; aksi bebas memiliki stabilizer trivial. Keduanya berbeda walaupun dapat terjadi bersamaan.
+- **Notasi:** Simbol Stab(x) = {e} dipakai untuk kebebasan, sedangkan G·x = X dipakai untuk transitivitas.
+- **Persamaan atau metode:** Sebelum menarik kesimpulan, periksa dua pertanyaan terpisah: apakah semua orbit tunggal, dan apakah semua stabilizer trivial.
+- **Asumsi dan batas:** Pemeriksaan ini tidak mengganti rumus penghitungan orbit; untuk grup hingga, rumus tetap menentukan ukuran orbit secara kuantitatif.
+- **Contoh penerapan:** Pada S₃ pada {1, 2, 3}, aksi transitif tetapi tidak bebas karena (23) membiarkan 1 tetap; pelanggaran ini menunjukkan perbedaan kedua sifat.
+- **Kesalahan umum:** Pembaca mengira bahwa karena S₃ tiga unsur, aksinya pasti bebas, padahal stabilizer titik berukuran dua.
+- **Keterkaitan:** Perbedaan sifat ini dipakai pada subbab E Bab 4 buku ini untuk menghindari salah baca stabilizer.
 
 </details>
 
@@ -23772,44 +24076,94 @@
 <details>
 <summary><strong>Bab 7: Aksi pada koset dan konstruksi permutasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi pada koset dan konstruksi permutasi” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi pada koset dan konstruksi permutasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Bab ini memakai koset kiri sebagai himpunan tempat grup bekerja, lalu menurunkan homomorfisme dari grup ke grup permutasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi pada koset dan konstruksi permutasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Setelah bab ini, pembaca dapat menulis aksi kiri pada koset, menentukan kernelnya, dan menjelaskan teorema Cayley sebagai contoh khusus.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksi pada koset dan konstruksi permutasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas koset untuk subgrup H tertentu. Penghitungan indeks tak hingga tidak dibahas secara rinci pada bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksi pada koset dan konstruksi permutasi</strong></summary>
+<summary><strong>A. Aksi kiri G pada himpunan koset</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Aksi pada koset dan konstruksi permutasi” dalam Aksi Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi kiri G pada G/H melalui perkalian kiri, sehingga setiap koset kiri dipetakan ke koset kiri lain.
+- **Cakupan:** Definisi aksi g·(xH) = (gx)H, pemeriksaan terdefinisi baik, dan contoh pada S₃ dengan subgrup dua elemen.
+- **Kedalaman:** Pembaca memeriksa bahwa jika xH = yH maka (gx)H = (gy)H, sehingga aksi tidak bergantung pada wakil koset yang dipilih.
+- **Istilah dan definisi:** Koset kiri xH adalah himpunan {xh : h ∈ H}. G/H adalah himpunan semua koset kiri dari H dalam G.
+- **Notasi:** xH menyatakan koset kiri dan (gx)H menyatakan koset yang diperoleh setelah aksi g diterapkan.
+- **Persamaan atau metode:** Pilih wakil x dari koset xH, hitung gx, lalu tulis hasilnya sebagai koset; periksa bahwa hasilnya tidak bergantung pada pilihan wakil.
+- **Asumsi dan batas:** Aksi ini membutuhkan H subgrup dari G. Jika H hanya himpunan biasa, pemetaan tidak selalu terdefinisi baik.
+- **Contoh penerapan:** Pada S₃ dengan H = {e, (12)}, koset-kosetnya tiga buah, dan permutasi g memetakan koset-koset itu ke koset lain.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa definisi hanya untuk satu wakil koset, padahal kebebasan pilihan wakil harus dibuktikan.
+- **Keterkaitan:** Koset kiri berasal dari Buku 11 Bab 7. Bentuk aksi ini dipakai pada subbab B bab ini untuk homomorfisme ke grup permutasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksi pada koset dan konstruksi permutasi</strong></summary>
+<summary><strong>B. Homomorfisme ke grup permutasi himpunan koset</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksi pada koset dan konstruksi permutasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksi pada koset dan konstruksi permutasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksi pada koset dan konstruksi permutasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksi pada koset dan konstruksi permutasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksi pada koset dan konstruksi permutasi” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa aksi pada koset menghasilkan homomorfisme dari G ke grup permutasi Sym(G/H).
+- **Cakupan:** Pemetaan g ↦ π_g dengan π_g(xH) = (gx)H, pemeriksaan bahwa π_g permutasi, dan pemeriksaan sifat homomorfisme.
+- **Kedalaman:** Pembaca menunjukkan π_{gh} = π_g ∘ π_h dari sifat asosiatif aksi, sehingga pemetaan itu memenuhi definisi homomorfisme grup.
+- **Istilah dan definisi:** Homomorfisme G → Sym(G/H) adalah pemetaan g ↦ π_g yang mengawetkan perkalian: π_{gh} = π_g ∘ π_h.
+- **Notasi:** π_g menyatakan permutasi himpunan koset yang dihasilkan oleh g; ∘ menyatakan komposisi pemetaan.
+- **Persamaan atau metode:** Periksa bahwa π_g bijektif dengan invers π_{g⁻¹}, lalu periksa π_{gh} = π_g ∘ π_h untuk setiap pasangan g dan h.
+- **Asumsi dan batas:** Pemetaan ini selalu homomorfisme untuk setiap subgrup H, tetapi belum tentu injektif; sifat injektivitas dibahas pada subbab D.
+- **Contoh penerapan:** Pada S₃ dengan H = {e, (12)}, homomorfisme ke S₃ pada tiga koset menghasilkan bayangan yang memuat permutasi tiga koset itu.
+- **Kesalahan umum:** Pembaca menganggap homomorfisme ini pasti injektif, padahal kernelnya bisa lebih besar dari {e} jika H tidak cukup kecil.
+- **Keterkaitan:** Konsep homomorfisme grup dari Buku 11 Bab 10 dipakai langsung. Kernel pada subbab D bab ini diperiksa dengan rumus yang sama.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksi pada koset dan konstruksi permutasi</strong></summary>
+<summary><strong>C. Teorema Cayley sebagai kasus khusus</strong></summary>
 
-**Brief:** Uji “Aksi pada koset dan konstruksi permutasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa setiap grup G berisi salinan dari grup permutasi pada himpunan G, yang disebut teorema Cayley.
+- **Cakupan:** Aksi reguler kiri pada G, homomorfisme injektif ke Sym(G), dan akibat bahwa setiap grup hingga berorde n tertanam di S_n.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika g·x = x untuk semua x, maka g = e, karena g·e = g; dengan demikian kernel aksi reguler trivial.
+- **Istilah dan definisi:** Teorema Cayley menyatakan bahwa G tertanam sebagai subgrup dari Sym(G). Untuk G hingga berorde n, G tertanam di S_n.
+- **Notasi:** Sym(G) menyatakan grup permutasi himpunan G. S_n menyatakan grup permutasi n unsur.
+- **Persamaan atau metode:** Ambil aksi reguler kiri, tunjukkan injektivitas dengan g·e = g, lalu gunakan teorema isomorfisme pertama untuk mendapat salinan G di Sym(G).
+- **Asumsi dan batas:** Teorema Cayley memberi embedding, bukan klasifikasi grup. Hasil ini tidak menunjukkan bahwa setiap grup kecil sama dengan grup permutasi tertentu.
+- **Contoh penerapan:** Grup Z/3ℤ tertanam di S₃ sebagai subgrup {e, (123), (132)} melalui aksi reguler pada tiga unsurnya.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap teorema Cayley menyatakan bahwa setiap grup sama dengan S_n, padahal hanya tertanam.
+- **Keterkaitan:** Teorema ini menguatkan Bab 6 subbab C buku ini. Pemakaian homomorfisme injektif dibahas di Buku 11 Bab 10.
+
+</details>
+
+<details>
+<summary><strong>D. Kernel aksi pada koset</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan kernel aksi G pada G/H, yaitu himpunan elemen yang membiarkan setiap koset tetap.
+- **Cakupan:** Definisi kernel aksi, hubungannya dengan irisan konjugat subgrup H, dan contoh pada S₃ dengan H berukuran dua.
+- **Kedalaman:** Pembaca menunjukkan bahwa g berada di kernel jika dan hanya jika gxH = xH untuk setiap x, sehingga g berada di irisan semua xHx⁻¹.
+- **Istilah dan definisi:** Kernel aksi adalah Ker = {g ∈ G : g·(xH) = xH untuk setiap x di G}. Ker adalah subgrup normal G.
+- **Notasi:** Ker menyatakan kernel aksi pada G/H. Notasi xHx⁻¹ menyatakan konjugat H oleh x.
+- **Persamaan atau metode:** Tulis syarat gxH = xH menjadi x⁻¹gx ∈ H, lalu ambil irisan atas semua x untuk memperoleh kernel.
+- **Asumsi dan batas:** Kernel ini dapat lebih kecil dari H; ia adalah subgrup terbesar yang termuat dalam H dan normal di G.
+- **Contoh penerapan:** Pada S₃ dengan H = {e, (12)}, kernel aksi adalah {e} karena (12) tidak termuat dalam semua konjugat H.
+- **Kesalahan umum:** Pembaca menyamakan kernel aksi dengan H itu sendiri, padahal kernel memerlukan irisan semua konjugat H.
+- **Keterkaitan:** Kernel dan subgrup normal dibahas di Buku 11 Bab 9. Pemakaian kernel untuk aksi faithful dibahas di Bab 14 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada aksi koset</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat aksi pada koset dianggap terdefinisi tanpa memeriksa subgrup, wakil koset, atau kernelnya.
+- **Cakupan:** Kesalahan wakil koset, kesalahan menganggap aksi pasti injektif, dan kesalahan menganggap G/H selalu berupa grup.
+- **Kedalaman:** Pembaca memeriksa bahwa G/H berupa grup hanya bila H normal; untuk H tidak normal, G/H hanya himpunan koset dan aksi kiri tetap terdefinisi.
+- **Istilah dan definisi:** Grup faktor G/H adalah grup koset yang terbentuk bila H subgrup normal. Himpunan koset biasa tidak otomatis berupa grup.
+- **Notasi:** G/H menyatakan himpunan koset kiri; untuk H normal, notasi yang sama juga menyatakan grup hasil bagi.
+- **Persamaan atau metode:** Sebelum menyebut G/H sebagai grup, periksa apakah H normal; bila tidak, sebut hanya himpunan koset dan aksi kirinya.
+- **Asumsi dan batas:** Kesimpulan tentang grup faktor hanya berlaku untuk H normal, sedangkan aksi pada koset berlaku untuk setiap subgrup H.
+- **Contoh penerapan:** Pada S₃ dengan H = {e, (12)} yang tidak normal, G/H berisi tiga koset dan bukan grup, tetapi aksi kiri pada tiga koset tetap terdefinisi.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa aksi pada koset selalu setia, padahal kernelnya dapat berisi elemen tak trivial.
+- **Keterkaitan:** Subgrup normal dan grup hasil bagi dibahas di Buku 11 Bab 9. Penerapan kernel pada aksi dibahas di Bab 14 buku ini.
 
 </details>
 
@@ -23818,44 +24172,94 @@
 <details>
 <summary><strong>Bab 8: Aksi konjugasi pada grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi konjugasi pada grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi konjugasi pada grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Bab ini menjadikan konjugasi sebagai aksi grup pada dirinya sendiri, sehingga orbit berupa kelas konjugasi dan stabilizer berupa sentralisator.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksi konjugasi pada grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung kelas konjugasi dan sentralisator elemen pada grup kecil, serta menjelaskan hubungannya dengan normalizer.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksi konjugasi pada grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas konjugasi pada grup dan subgrupnya. Persamaan kelas dan pusat diperdalam pada Bab 9 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksi konjugasi pada grup</strong></summary>
+<summary><strong>A. Aksi konjugasi terdefinisi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Aksi konjugasi pada grup” dalam Aksi Grup, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi konjugasi g·x = gxg⁻¹ dari grup G pada dirinya sendiri, dan membuktikan bahwa ia memenuhi aksioma aksi.
+- **Cakupan:** Definisi konjugasi, pemeriksaan identitas e·x = x, pemeriksaan asosiatif, dan contoh pada S₃.
+- **Kedalaman:** Pembaca memeriksa g·(h·x) = g(hxh⁻¹)g⁻¹ = (gh)x(gh)⁻¹ = (gh)·x, sehingga konjugasi memenuhi aksioma aksi kiri.
+- **Istilah dan definisi:** Konjugasi dari x oleh g adalah gxg⁻¹. Aksi konjugasi memakai pemetaan (g, x) ↦ gxg⁻¹ dari G × G ke G.
+- **Notasi:** gxg⁻¹ menyatakan konjugat x oleh g. Simbol ini sama dengan g·x dalam aksi konjugasi.
+- **Persamaan atau metode:** Hitung ruas kiri dan kanan dari g·(h·x) dan sederhanakan dengan sifat invers hasil kali, lalu bandingkan dengan (gh)·x.
+- **Asumsi dan batas:** Konjugasi terdefinisi untuk semua grup, komutatif atau tidak, dan tidak memerlukan syarat tambahan pada G.
+- **Contoh penerapan:** Pada S₃, konjugasi (12) · (123) = (12)(123)(12)⁻¹ menghasilkan (132), karena konjugasi mengawetkan panjang siklus.
+- **Kesalahan umum:** Kesalahan umum adalah menulis konjugasi sebagai g⁻¹xg tanpa konvensi yang jelas, lalu mencampur dua konvensi dalam satu bukti.
+- **Keterkaitan:** Konvensi aksi kiri dari Bab 2 buku ini dipakai di sini. Orbit konjugasi dibahas pada subbab C bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksi konjugasi pada grup</strong></summary>
+<summary><strong>B. Stabilizer konjugasi dan sentralisator</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksi konjugasi pada grup” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksi konjugasi pada grup</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksi konjugasi pada grup”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksi konjugasi pada grup</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksi konjugasi pada grup” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa stabilizer x di bawah aksi konjugasi adalah sentralisator C_G(x) = {g : gx = xg}.
+- **Cakupan:** Definisi sentralisator, pembuktian kesamaan Stab(x) dengan C_G(x), dan contoh elemen pada S₃.
+- **Kedalaman:** Pembaca menurunkan gxg⁻¹ = x jika dan hanya jika gx = xg, sehingga himpunan elemen yang membiarkan x tetap adalah sentralisator x.
+- **Istilah dan definisi:** Sentralisator C_G(x) adalah himpunan {g ∈ G : gx = xg}. Ia subgrup dari G, dan stabilizer konjugasi x sama dengan itu.
+- **Notasi:** C_G(x) menyatakan sentralisator x dalam G. Pada tulisan ini simbol Stab(x) dipakai untuk aksi konjugasi.
+- **Persamaan atau metode:** Periksa gx = xg, lalu kalikan kedua ruas dari kanan dengan g⁻¹ untuk memperoleh gxg⁻¹ = x, sehingga g berada dalam stabilizer x.
+- **Asumsi dan batas:** Sentralisator selalu subgrup, tetapi ukurannya bergantung pada x; elemen yang berbeda dapat memiliki sentralisator berbeda.
+- **Contoh penerapan:** Pada S₃, C((12)) = {e, (12)} karena hanya e dan (12) yang bertukar tempat dengan (12).
+- **Kesalahan umum:** Pembaca menyamakan sentralisator dengan pusat grup, padahal pusat adalah irisan semua sentralisator.
+- **Keterkaitan:** Pusat grup dan irisan sentralisator dibahas di Bab 9 buku ini. Dasar subgrup berasal dari Buku 11 Bab 4.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksi konjugasi pada grup</strong></summary>
+<summary><strong>C. Kelas konjugasi sebagai orbit</strong></summary>
 
-**Brief:** Uji “Aksi konjugasi pada grup” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa orbit aksi konjugasi, yang disebut kelas konjugasi, adalah himpunan semua konjugat suatu elemen.
+- **Cakupan:** Definisi kelas konjugasi, hubungannya dengan orbit, dan contoh pada S₃ dengan kelas transposisi.
+- **Kedalaman:** Pembaca menurunkan bahwa kelas konjugasi x adalah {gxg⁻¹ : g ∈ G} dan bahwa dua elemen sekelas jika salah satu adalah konjugat lain.
+- **Istilah dan definisi:** Kelas konjugasi dari x adalah cl(x) = {gxg⁻¹ : g ∈ G}. Dua elemen berada dalam kelas yang sama bila saling konjugat.
+- **Notasi:** cl(x) menyatakan kelas konjugasi x. Notasi ini tidak sama dengan koset atau orbit lain kecuali pada aksi konjugasi.
+- **Persamaan atau metode:** Hitung gxg⁻¹ untuk setiap g di G, lalu kumpulkan hasilnya tanpa pengulangan; untuk grup kecil, daftar lengkap memudahkan penghitungan.
+- **Asumsi dan batas:** Kelas konjugasi tidak selalu sama ukurannya; ukuran setiap kelas dihitung dengan indeks sentralisator pada subbab berikutnya.
+- **Contoh penerapan:** Pada S₃, transposisi (12), (13), dan (23) membentuk satu kelas konjugasi berukuran tiga.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kelas konjugasi selalu subgrup, padahal kelas konjugasi umumnya bukan subgrup.
+- **Keterkaitan:** Persamaan kelas memakai ukuran kelas konjugasi pada Bab 9 buku ini. Ukuran orbit dihubungkan dengan rumus di Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Konjugasi pada S₄ dan indeks sentralisator</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung ukuran kelas konjugasi elemen S₄ dengan rumus indeks sentralisator dari Bab 5.
+- **Cakupan:** Ukuran kelas sama dengan [G : C_G(x)], contoh pada siklus empat unsur di S₄, dan pemeriksaan jumlah total elemen.
+- **Kedalaman:** Pembaca menghitung C_G(x) untuk satu wakil setiap tipe siklus, lalu membagi |S₄| = 24 dengan ukuran sentralisator.
+- **Istilah dan definisi:** Ukuran kelas konjugasi x adalah |cl(x)| = [G : C_G(x)], dan untuk G hingga juga |cl(x)| = |G| / |C_G(x)|.
+- **Notasi:** Tipe siklus menyatakan pola panjang siklus pada permutasi; C_G(x) menyatakan sentralisator dalam G.
+- **Persamaan atau metode:** Pilih wakil x, hitung C_G(x) dengan memeriksa permutasi yang bertukar dengan x, lalu bagi 24 dengan |C_G(x)|.
+- **Asumsi dan batas:** Rumus ini memakai hipotesis G hingga; untuk penjumlahan ukuran kelas, semua kelas harus dihitung dan jumlahnya sama dengan |G|.
+- **Contoh penerapan:** Pada S₄, siklus (1234) memiliki sentralisator berukuran empat, sehingga kelasnya berukuran enam.
+- **Kesalahan umum:** Pembaca lupa mengecek jumlah total ukuran kelas dan langsung mengambil satu kelas sebagai seluruh grup.
+- **Keterkaitan:** Pemeriksaan jumlah total mengikuti persamaan kelas pada Bab 9 buku ini. Dasar permutasi siklus berasal dari Buku 11 Bab 6.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada konjugasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat konjugasi disamakan dengan kesamaan elemen, atau saat kelas konjugasi dianggap sama untuk semua grup.
+- **Cakupan:** Kesalahan menyamakan konjugat dengan elemen yang sama, kesalahan konvensi invers, dan kesalahan pada grup abelian.
+- **Kedalaman:** Pada grup abelian gxg⁻¹ = x untuk setiap g, sehingga setiap kelas konjugasi berukuran satu; kesimpulan ini tidak berlaku pada grup tidak abelian.
+- **Istilah dan definisi:** Dua elemen x dan y disebut konjugat bila y = gxg⁻¹ untuk suatu g di G. Konjugat tidak harus sama dengan x.
+- **Notasi:** Relasi konjugasi tidak diberi simbol khusus di bab ini; hubungan itu ditulis langsung sebagai y = gxg⁻¹.
+- **Persamaan atau metode:** Untuk memeriksa apakah dua elemen konjugat, cari g yang memenuhi gxg⁻¹ = y; jika tidak ada, keduanya berada di kelas berbeda.
+- **Asumsi dan batas:** Kesimpulan kelas berukuran satu hanya berlaku bila elemen itu sentral; untuk grup tidak abelian, tidak semua elemen memiliki kelas berukuran satu.
+- **Contoh penerapan:** Pada S₃, (12) dan (13) adalah konjugat karena (23)(12)(23) = (13), sehingga keduanya berada dalam kelas transposisi yang sama.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap konjugasi pada grup abelian menghasilkan elemen baru, padahal di sana konjugasi selalu membiarkan elemen tetap.
+- **Keterkaitan:** Kelas berukuran satu dibahas sebagai pusat grup di Bab 9 buku ini. Konvensi aksi kiri dari Bab 2 buku ini tetap dipakai.
 
 </details>
 
@@ -23864,44 +24268,94 @@
 <details>
 <summary><strong>Bab 9: Kelas konjugasi dan pusat grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kelas konjugasi dan pusat grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Kelas konjugasi dan pusat grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Bab ini menggunakan kelas konjugasi untuk menyusun persamaan kelas dan mengenali pusat grup sebagai himpunan titik tetap aksi konjugasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Kelas konjugasi dan pusat grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Setelah bab ini, pembaca dapat menyusun persamaan kelas untuk grup kecil dan menentukan pusat grup dari daftar kelas konjugasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kelas konjugasi dan pusat grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini tidak membahas klasifikasi p-grup secara lengkap; contoh yang dibahas tetap kecil dan dapat diperiksa dengan tangan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kelas konjugasi dan pusat grup</strong></summary>
+<summary><strong>A. Persamaan kelas untuk grup hingga</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Kelas konjugasi dan pusat grup” dalam Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan persamaan kelas: |G| sama dengan jumlah ukuran semua kelas konjugasi, dengan kelas pusat berukuran satu.
+- **Cakupan:** Pembentukan persamaan kelas, pemisahan kelas berukuran satu dan kelas lain, dan contoh pada S₃.
+- **Kedalaman:** Pembaca menjumlahkan ukuran semua kelas konjugasi, karena kelas-kelas itu membentuk partisi G, lalu memisahkan kelas berukuran satu.
+- **Istilah dan definisi:** Persamaan kelas menyatakan |G| = Σ |cl(x_i)|, dengan penjumlahan atas wakil x_i dari setiap kelas konjugasi.
+- **Notasi:** x_i menyatakan wakil kelas ke-i. Σ menyatakan penjumlahan atas semua kelas yang berbeda.
+- **Persamaan atau metode:** Kelompokkan elemen G menurut kelasnya, hitung ukuran tiap kelas, lalu jumlahkan semuanya dan samakan dengan |G|.
+- **Asumsi dan batas:** Persamaan ini berlaku untuk G hingga; untuk G tak hingga, persamaan kelas tidak dapat dijumlahkan sebagai bilangan bulat.
+- **Contoh penerapan:** Pada S₃, kelas-kelasnya berukuran 1, 3, dan 2, sehingga 1 + 3 + 2 = 6 = |S₃|.
+- **Kesalahan umum:** Kesalahan umum adalah lupa memasukkan kelas berukuran satu, sehingga jumlah ukuran kelas tidak sama dengan |G|.
+- **Keterkaitan:** Persamaan kelas dipakai pada Bab 5 buku ini untuk memeriksa ukuran kelas. Ukuran kelas di Bab 8 subbab D buku ini diturunkan dari rumus yang sama.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kelas konjugasi dan pusat grup</strong></summary>
+<summary><strong>B. Pusat grup sebagai titik tetap</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kelas konjugasi dan pusat grup” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kelas konjugasi dan pusat grup</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kelas konjugasi dan pusat grup”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kelas konjugasi dan pusat grup</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kelas konjugasi dan pusat grup” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa pusat Z(G) adalah himpunan titik tetap aksi konjugasi, dan karena itu memuat semua kelas berukuran satu.
+- **Cakupan:** Definisi pusat, hubungan dengan titik tetap aksi konjugasi, dan contoh pada grup kecil.
+- **Kedalaman:** Pembaca melihat bahwa x berada di Z(G) jika dan hanya jika gxg⁻¹ = x untuk setiap g, yaitu jika x adalah titik tetap konjugasi.
+- **Istilah dan definisi:** Pusat grup Z(G) = {x ∈ G : gx = xg untuk setiap g ∈ G}. Ia adalah subgrup abelian dari G.
+- **Notasi:** Z(G) menyatakan pusat grup. Elemen dalam Z(G) disebut elemen sentral.
+- **Persamaan atau metode:** Periksa bahwa x membiarkan semua g tetap di bawah konjugasi; himpunan semua titik tetap ini adalah Z(G).
+- **Asumsi dan batas:** Pusat dapat trivial; pada grup tidak abelian pusatnya tidak pernah memuat seluruh G.
+- **Contoh penerapan:** Pada S₃, pusatnya trivial karena hanya e yang bertukar dengan semua elemen lain.
+- **Kesalahan umum:** Pembaca menyamakan pusat dengan kelas konjugasi berukuran satu, padahal keduanya setara hanya karena definisi titik tetap.
+- **Keterkaitan:** Bab ini memakai definisi titik tetap dari Bab 3 subbab C buku ini. Sifat komutatif grup dibahas di Buku 11 Bab 1.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kelas konjugasi dan pusat grup</strong></summary>
+<summary><strong>C. Kelas konjugasi dalam S₃</strong></summary>
 
-**Brief:** Uji “Kelas konjugasi dan pusat grup” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan semua kelas konjugasi S₃ dan ukurannya, sebagai contoh lengkap persamaan kelas pada grup tidak abelian.
+- **Cakupan:** Daftar kelas identitas, transposisi, dan siklus tiga unsur, dengan pemeriksaan ukuran setiap kelas.
+- **Kedalaman:** Pembaca melihat bahwa konjugat transposisi adalah transposisi lain, sedangkan konjugat siklus tiga unsur tetap siklus tiga unsur.
+- **Istilah dan definisi:** Kelas transposisi adalah {(12), (13), (23)}, kelas siklus tiga unsur adalah {(123), (132)}, dan kelas identitas adalah {e}.
+- **Notasi:** (ab) menyatakan transposisi yang menukar a dan b. (abc) menyatakan siklus tiga unsur.
+- **Persamaan atau metode:** Untuk setiap wakil, hitung konjugat oleh enam elemen S₃ dan kumpulkan hasil yang berbeda; ukuran kelas diperoleh dari hasil itu.
+- **Asumsi dan batas:** Daftar ini berlaku untuk S₃ saja; grup permutasi lain memiliki pola kelas yang berbeda.
+- **Contoh penerapan:** Ukuran kelas S₃ adalah 1, 3, dan 2, sehingga persamaan kelas 6 = 1 + 3 + 2 terpenuhi.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap (123) dan (132) berada dalam satu kelas transposisi, padahal keduanya siklus tiga unsur.
+- **Keterkaitan:** Daftar kelas S₃ ini dipakai ulang di Bab 1 buku ini sebagai contoh grup tidak abelian dan di Bab 4 buku ini untuk stabilizer.
+
+</details>
+
+<details>
+<summary><strong>D. Pusat grup dan elemen sentral</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali elemen sentral dan membedakan pusat grup dari subgrup abelian lain yang mungkin ada di dalam grup.
+- **Cakupan:** Elemen sentral, sifat subgrup pusat, dan contoh pusat pada grup abelian dan grup tidak abelian.
+- **Kedalaman:** Pembaca melihat bahwa pada grup abelian setiap elemen sentral, sehingga pusatnya seluruh G; pada grup tidak abelian pusatnya merupakan subgrup sejati.
+- **Istilah dan definisi:** Elemen sentral adalah elemen x ∈ Z(G). Subgrup abelian adalah subgrup yang setiap dua elemennya saling bertukar.
+- **Notasi:** Z(G) menyatakan pusat dan |Z(G)| menyatakan banyak elemen sentral bila hingga.
+- **Persamaan atau metode:** Untuk setiap elemen, periksa apakah ia bertukar dengan semua elemen lain; bila ya, elemen itu masuk ke Z(G).
+- **Asumsi dan batas:** Pusat selalu merupakan subgrup normal, tetapi subgrup abelian lain tidak harus normal.
+- **Contoh penerapan:** Pada grup ℤ/6ℤ yang abelian, pusatnya adalah seluruh grup, sehingga setiap elemen sentral.
+- **Kesalahan umum:** Pembaca mengira pusat selalu memiliki ukuran lebih dari satu, padahal pusat dapat berupa {e} saja.
+- **Keterkaitan:** Subgrup normal dibahas di Buku 11 Bab 9. Pusat grup ini dipakai ulang pada persamaan kelas di subbab A bab ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada kelas dan pusat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat kelas konjugasi, pusat, dan sentralisator dicampur atau dihitung dari wakil yang salah.
+- **Cakupan:** Pertukaran kelas dan sentralisator, kesalahan memilih wakil, dan pemeriksaan total ukuran kelas.
+- **Kedalaman:** Pembaca memastikan bahwa ukuran kelas dihitung dari wakil yang dipilih, dan bahwa hasil untuk wakil lain dalam kelas yang sama juga sama.
+- **Istilah dan definisi:** Wakil kelas adalah satu elemen yang dipilih dari kelas konjugasi. Setiap wakil dalam kelas yang sama menghasilkan ukuran kelas sama.
+- **Notasi:** Simbol cl(x) dipakai untuk kelas, C_G(x) untuk sentralisator, dan Z(G) untuk pusat.
+- **Persamaan atau metode:** Sebelum menarik kesimpulan, periksa apakah elemen itu sentral, lalu hitung kelasnya, lalu bandingkan dengan sentralisatornya.
+- **Asumsi dan batas:** Pemeriksaan ini tidak mengganti persamaan kelas; untuk grup hingga, persamaan kelas tetap menjadi pemeriksaan akhir.
+- **Contoh penerapan:** Pada S₃, memilih (12) sebagai wakil atau (13) menghasilkan kelas yang sama berukuran tiga, sehingga pilihan wakil tidak mengubah hasil.
+- **Kesalahan umum:** Pembaca mengira sentralisator satu elemen selalu sama dengan pusat, padahal sentralisator bergantung pada elemen yang dipilih.
+- **Keterkaitan:** Kesalahan ini perlu dihindari pada pembahasan pewarnaan poligon di Bab 12 buku ini, karena simetri juga dihitung per kelas.
 
 </details>
 
@@ -23910,44 +24364,94 @@
 <details>
 <summary><strong>Bab 10: Aksi pada graf dan konfigurasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi pada graf dan konfigurasi” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Aksi pada graf dan konfigurasi” setelah memverifikasi aksi grup dan syarat hingga.
+**Fokus bab:** Bab ini memakai graf sederhana sebagai objek aksi, sehingga automorfisme graf dapat dihitung sebagai grup yang bekerja pada titik dan sisi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Aksi pada graf dan konfigurasi” setelah memverifikasi aksi grup dan syarat hingga.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan orbit titik dan sisi pada graf kecil, serta menghitung stabilizer titik dari automorfisme graf.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksi pada graf dan konfigurasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini tidak membahas teori graf umum seperti keterhubungan atau pewarnaan graf. Pewarnaan dibahas pada simetri poligon di Bab 12 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksi pada graf dan konfigurasi</strong></summary>
+<summary><strong>A. Automorfisme graf sebagai aksi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Aksi pada graf dan konfigurasi” pada Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan automorfisme graf sebagai permutasi titik yang mengawetkan keadilan sisi, dan membuktikan bahwa automorfisme membentuk grup.
+- **Cakupan:** Definisi graf sederhana, automorfisme sebagai bijeksi titik yang mengawetkan sisi, dan grup automorfisme Aut(Γ).
+- **Kedalaman:** Pembaca menunjukkan bahwa komposisi dan invers automorfisme tetap automorfisme, sehingga Aut(Γ) merupakan subgrup dari Sym(V).
+- **Istilah dan definisi:** Graf sederhana Γ = (V, E) memiliki himpunan titik V dan himpunan sisi E. Automorfisme adalah bijeksi σ: V → V dengan {u, v} ∈ E jika dan hanya jika {σ(u), σ(v)} ∈ E.
+- **Notasi:** Aut(Γ) menyatakan grup automorfisme graf Γ. V dan E menyatakan titik dan sisi graf.
+- **Persamaan atau metode:** Periksa bahwa permutasi σ mengawetkan sisi, yaitu bertetangga ke bertetangga dan tidak bertetangga ke tidak bertetangga, lalu periksa komposisi dan invers.
+- **Asumsi dan batas:** Definisi ini mengasumsikan graf sederhana tanpa sisi ganda atau loop; graf ganda memerlukan definisi tersendiri.
+- **Contoh penerapan:** Pada graf siklus C₄ dengan titik 1-2-3-4-1, rotasi titik dan refleksi sumbu diagonal adalah automorfisme.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap permutasi titik adalah automorfisme, padahal sisi harus terjaga.
+- **Keterkaitan:** Konsep permutasi dan grup permutasi dari Buku 11 Bab 6 dipakai. Aksi automorfisme pada titik dibahas pada subbab C bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksi pada graf dan konfigurasi</strong></summary>
+<summary><strong>B. Aksi pada titik dan sisi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksi pada graf dan konfigurasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksi pada graf dan konfigurasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksi pada graf dan konfigurasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksi pada graf dan konfigurasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksi pada graf dan konfigurasi” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa Aut(Γ) bekerja secara alami pada himpunan titik V dan himpunan sisi E.
+- **Cakupan:** Aksi σ·v = σ(v) pada titik, aksi σ·{u, v} = {σ(u), σ(v)} pada sisi, dan pemeriksaan bahwa hasilnya tetap di V dan E.
+- **Kedalaman:** Pembaca memeriksa bahwa σ(e) untuk sisi e = {u, v} kembali menjadi sisi, sehingga aksi pada E terdefinisi dengan baik.
+- **Istilah dan definisi:** Aksi pada titik memetakan v ke σ(v). Aksi pada sisi memetakan {u, v} ke {σ(u), σ(v)}.
+- **Notasi:** σ(v) menyatakan citra titik v oleh automorfisme σ. Himpunan sisi dinotasikan E dan elemennya berbentuk {u, v}.
+- **Persamaan atau metode:** Periksa hasil aksi tetap berada di himpunan asal, lalu periksa aksioma identitas dan asosiatif dari komposisi automorfisme.
+- **Asumsi dan batas:** Aksi pada sisi dapat memetakan dua sisi berbeda ke sisi yang sama bila graf memiliki sifat simetri tertentu; ini tidak melanggar definisi aksi.
+- **Contoh penerapan:** Pada C₄ dengan sisi {1,2}, {2,3}, {3,4}, dan {4,1}, rotasi titik membagi empat sisi menjadi satu orbit.
+- **Kesalahan umum:** Kesalahan umum adalah menulis aksi sisi sebagai pasangan terurut, padahal sisi tidak berurutan dan harus diperlakukan sebagai himpunan.
+- **Keterkaitan:** Aksi pada sisi dipakai pada perhitungan orbit di subbab C bab ini dan diulang pada stabilizer di Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksi pada graf dan konfigurasi</strong></summary>
+<summary><strong>C. Orbit titik pada graf sederhana</strong></summary>
 
-**Brief:** Uji “Aksi pada graf dan konfigurasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan orbit titik pada automorfisme graf, untuk melihat titik mana yang dapat dipetakan satu sama lain.
+- **Cakupan:** Orbit titik v di Aut(Γ), pemeriksaan kesetaraan titik, dan contoh pada graf siklus dan graf lintasan.
+- **Kedalaman:** Pembaca mengelompokkan titik menurut automorfisme, lalu menyatakan dua titik sekelas jika ada automorfisme yang memetakan satu ke lainnya.
+- **Istilah dan definisi:** Orbit titik v adalah {σ(v) : σ ∈ Aut(Γ)}. Dua titik berada dalam orbit yang sama bila ada automorfisme yang memetakan satu ke yang lain.
+- **Notasi:** Aut(Γ)·v menyatakan orbit titik v. Notasi ini sejalan dengan G·x pada Bab 3 buku ini.
+- **Persamaan atau metode:** Hitung orbit v dengan memeriksa semua automorfisme yang diketahui, lalu kumpulkan hasil pemetaan titik v.
+- **Asumsi dan batas:** Orbit titik ditentukan oleh automorfisme grup, bukan oleh derajat titik saja; dua titik berderajat sama belum tentu sekelas.
+- **Contoh penerapan:** Pada graf lintasan dengan tiga titik 1-2-3, titik 1 dan 3 berada dalam satu orbit, sedangkan titik 2 membentuk orbit sendiri.
+- **Kesalahan umum:** Pembaca menyamakan orbit titik dengan kelompok titik berderajat sama, padahal derajat sama tidak menjamin automorfisme.
+- **Keterkaitan:** Orbit dan stabilizer titik dihubungkan oleh teorema di Bab 5 buku ini. Titik yang membentuk orbit tunggal dikenali dari Bab 3 subbab C.
+
+</details>
+
+<details>
+<summary><strong>D. Stabilizer titik dan konfigurasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan stabilizer titik dalam Aut(Γ) dan menerapkannya pada konfigurasi yang dibentuk oleh titik-titik graf.
+- **Cakupan:** Stab(v) = {σ ∈ Aut(Γ) : σ(v) = v}, pemakaian teorema orbit-stabilizer, dan contoh konfigurasi himpunan titik.
+- **Kedalaman:** Pembaca memakai teorema orbit-stabilizer: |Aut(Γ)| = |orbit v| · |Stab(v)|, sehingga stabilizer dapat dihitung dari orbit dan ukuran grup automorfisme.
+- **Istilah dan definisi:** Konfigurasi adalah himpunan bagian titik atau sisi graf. Stab(v) adalah subgrup automorfisme yang membiarkan titik v tetap.
+- **Notasi:** Konfigurasi dinotasikan sebagai himpunan bagian S dari V; Stab(S) menyatakan automorfisme yang memetakan S ke dirinya sendiri.
+- **Persamaan atau metode:** Hitung ukuran Aut(Γ) dan ukuran orbit v, lalu bagi untuk memperoleh |Stab(v)|, atau hitung Stab(v) langsung dari definisi.
+- **Asumsi dan batas:** Perhitungan ini membutuhkan Aut(Γ) hingga, yang berlaku untuk graf berhingga; graf takhingga tidak dibahas di bab ini.
+- **Contoh penerapan:** Pada C₄, Aut(Γ) berukuran 8 dan orbit titik berukuran 4, sehingga Stab(1) berukuran 2 dan memuat refleksi yang membiarkan 1 tetap.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung stabilizer titik tanpa menyebut titiknya, sehingga hasilnya tidak dapat dibandingkan.
+- **Keterkaitan:** Stabilizer konfigurasi dipakai pada Bab 13 buku ini, dan rumus ukuran orbit diambil dari Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas teori graf dan kesalahan umum</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membatasi cakupan bab pada aksi automorfisme dan mengenali kesalahan saat konsep graf umum dibawa ke bab ini.
+- **Cakupan:** Batas teori graf umum, perbedaan automorfisme dan isomorfisme, serta kesalahan memakai derajat titik sebagai pengganti automorfisme.
+- **Kedalaman:** Pembaca membedakan dua graf yang isomorfik dari automorfisme satu graf; automorfisme hanya mengukur simetri di dalam satu graf.
+- **Istilah dan definisi:** Isomorfisme graf adalah bijeksi antara dua graf yang mengawetkan sisi. Automorfisme adalah isomorfisme dari graf ke dirinya sendiri.
+- **Notasi:** Γ ≅ Γ′ menyatakan dua graf yang isomorfik, sedangkan Aut(Γ) menyatakan grup automorfisme dari Γ.
+- **Persamaan atau metode:** Untuk membedakan automorfisme dari isomorfisme, periksa apakah domain dan kodomain adalah graf yang sama; bila sama, pemetaan itu automorfisme.
+- **Asumsi dan batas:** Bab ini tidak membuktikan kriteria isomorfisme umum dan tidak membahas keterhubungan, pewarnaan, atau lintasan graf.
+- **Contoh penerapan:** Graf lintasan dengan tiga titik dan segitiga tidak isomorfik karena jumlah sisinya berbeda, yaitu dua dan tiga.
+- **Kesalahan umum:** Kesalahan umum adalah memakai derajat titik sebagai bukti automorfisme, padahal derajat sama hanya syarat perlu, bukan syarat cukup.
+- **Keterkaitan:** Pewarnaan yang tidak dibahas di sini dipakai pada Bab 12 buku ini secara terbatas. Dasar graf sederhana tidak dibahas di Buku 11.
 
 </details>
 
@@ -23956,44 +24460,94 @@
 <details>
 <summary><strong>Bab 11: Lemma Burnside untuk penghitungan orbit</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lemma Burnside untuk penghitungan orbit” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Lemma Burnside untuk penghitungan orbit” setelah memverifikasi aksi grup dan syarat hingga. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Fokus bab:** Bab ini memakai titik tetap setiap elemen grup untuk menghitung banyak orbit, tanpa harus mendaftar setiap orbit satu per satu.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Lemma Burnside untuk penghitungan orbit” setelah memverifikasi aksi grup dan syarat hingga.
+**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan lemma Burnside pada grup kecil, memeriksa hasilnya sebagai bilangan bulat, dan menjelaskan asumsi yang dipakai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Lemma Burnside untuk penghitungan orbit” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas lemma Burnside untuk grup hingga yang bekerja pada himpunan hingga. Audit penghitungan simetri secara lebih luas dibahas di Bab 15 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Lemma Burnside untuk penghitungan orbit</strong></summary>
+<summary><strong>A. Pernyataan lemma Burnside</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Lemma Burnside untuk penghitungan orbit” dalam Aksi Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
+**Brief:**
+- **Tujuan:** Menyatakan lemma Burnside: banyak orbit sama dengan rata-rata banyak titik tetap setiap elemen grup hingga.
+- **Cakupan:** Rumus jumlah orbit |X/G| = (1/|G|) Σ |Fix(g)|, syarat grup hingga, dan arti setiap suku dalam penjumlahan.
+- **Kedalaman:** Pembaca menurunkan rumus ini dari penghitungan pasangan (g, x) dengan g·x = x, lalu membaginya menurut orbit dan stabilizer.
+- **Istilah dan definisi:** Lemma Burnside: untuk G hingga yang bekerja pada X hingga, |X/G| = (1/|G|) Σ_{g∈G} |Fix(g)|.
+- **Notasi:** Fix(g) = {x ∈ X : g·x = x} menyatakan himpunan titik tetap elemen g. X/G menyatakan himpunan semua orbit.
+- **Persamaan atau metode:** Hitung |Fix(g)| untuk setiap g di G, jumlahkan semua hasil, lalu bagi dengan |G| untuk memperoleh banyak orbit.
+- **Asumsi dan batas:** Lemma ini membutuhkan G hingga dan X hingga; hasilnya harus berupa bilangan bulat, dan bilangan pecahan menandakan kesalahan penghitungan.
+- **Contoh penerapan:** Untuk S₃ pada {1, 2, 3}, Fix(e) = 3, Fix(transposisi) = 1, dan Fix(siklus tiga) = 0; jumlahnya 3 + 3·1 + 2·0 = 6, sehingga banyak orbit 6/6 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah membagi jumlah titik tetap dengan banyak elemen X, bukan dengan |G|, sehingga hasilnya tidak sesuai.
+- **Keterkaitan:** Lemma ini dibuktikan memakai teorema orbit-stabilizer dari Bab 5 buku ini. Konsep Fix(g) berasal dari Bab 3 subbab C buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Lemma Burnside untuk penghitungan orbit</strong></summary>
+<summary><strong>B. Bukti dengan penghitungan pasangan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lemma Burnside untuk penghitungan orbit” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Lemma Burnside untuk penghitungan orbit</strong></summary>
-
-**Brief:** Susun alur metode untuk “Lemma Burnside untuk penghitungan orbit”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Verifikasi aksi grup; untuk G hingga gunakan |Orb(x)|=[G:Stab(x)] dan sebutkan syarat hingga.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Lemma Burnside untuk penghitungan orbit</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Lemma Burnside untuk penghitungan orbit” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan lemma Burnside dengan menghitung banyak pasangan (g, x) yang memenuhi g·x = x dalam dua cara berbeda.
+- **Cakupan:** Penghitungan pasangan, penjumlahan menurut elemen g, penjumlahan menurut titik x, dan hubungan keduanya dengan orbit.
+- **Kedalaman:** Pembaca menghitung jumlah pasangan dengan dua urutan penjumlahan: Σ_g |Fix(g)| = Σ_x |Stab(x)|, lalu memakai orbit-stabilizer.
+- **Istilah dan definisi:** Pasangan (g, x) dengan g·x = x disebut pasangan tetap. Banyak pasangan tetap dihitung dengan urutan penjumlahan yang berbeda.
+- **Notasi:** Σ menyatakan penjumlahan, dan |Stab(x)| menyatakan banyak elemen stabilizer titik x jika hingga.
+- **Persamaan atau metode:** Jumlahkan Σ_g |Fix(g)| dan Σ_x |Stab(x)| untuk menyamakan dua hasil, lalu gunakan |Stab(x)| = |G| / |G·x|.
+- **Asumsi dan batas:** Bukti ini memakai G hingga dan X hingga, sehingga setiap penjumlahan memiliki nilai bilangan bulat.
+- **Contoh penerapan:** Pada S₃ pada {1, 2, 3}, Σ_g |Fix(g)| = 6 dan Σ_x |Stab(x)| = 3·2 = 6, sehingga kedua penghitungan memberi hasil sama.
+- **Kesalahan umum:** Pembaca lupa bahwa setiap orbit menyumbang |G·x| titik dalam penjumlahan, sehingga jumlah orbit tidak langsung terbaca.
+- **Keterkaitan:** Pembuktian ini membutuhkan Stab(x) dari Bab 4 buku ini dan rumus indeks dari Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Lemma Burnside untuk penghitungan orbit</strong></summary>
+<summary><strong>C. Penghitungan gelang dengan manik-manik</strong></summary>
 
-**Brief:** Uji “Lemma Burnside untuk penghitungan orbit” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung banyak gelang n manik-manik dengan k warna, dengan dua gelang dianggap sama bila saling diputar.
+- **Cakupan:** Grup rotasi Z/nℤ, titik tetap setiap rotasi, dan rumus penjumlahan atas pembagi n.
+- **Kedalaman:** Pembaca melihat bahwa rotasi sejauh r membiarkan pola tetap bila pola memiliki periode yang membagi gcd(r, n).
+- **Istilah dan definisi:** Gelang adalah kelas ekuivalensi susunan n manik-manik di bawah rotasi. Warna dipilih dari himpunan k warna.
+- **Notasi:** gcd(r, n) menyatakan pembagi persekutuan terbesar. Jumlah pola tetap rotasi r ditulis k^gcd(r,n).
+- **Persamaan atau metode:** Hitung |Fix(rotasi r)| = k^gcd(r, n) untuk setiap r dari 0 sampai n−1, lalu jumlahkan dan bagi dengan n.
+- **Asumsi dan batas:** Rumus ini hanya menghitung rotasi; untuk gelang yang juga boleh dibalik, grup yang dipakai harus diperluas dengan refleksi.
+- **Contoh penerapan:** Untuk n = 4 dan k = 2, jumlah gelang adalah (2⁴ + 2¹ + 2² + 2¹) / 4 = 24 / 4 = 6.
+- **Kesalahan umum:** Kesalahan umum adalah memakai k^n sebagai banyak gelang, padahal rotasi menyatukan banyak susunan yang sama.
+- **Keterkaitan:** Penghitungan ini dipakai ulang di Bab 12 subbab D buku ini untuk pewarnaan poligon yang dapat diputar.
+
+</details>
+
+<details>
+<summary><strong>D. Penghitungan orbit pada grup siklik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung banyak orbit aksi Z/4ℤ pada Z/4ℤ dengan rumus Burnside, sebagai pembanding hasil dari Bab 3 subbab D.
+- **Cakupan:** Aksi n·x = x + 2n, titik tetap setiap n, dan penjumlahan Fix(n) untuk seluruh grup.
+- **Kedalaman:** Pembaca memeriksa bahwa aksi ini memiliki dua orbit, sehingga hasil Burnside harus juga bernilai dua.
+- **Istilah dan definisi:** Titik tetap elemen n adalah x dengan x + 2n ≡ x (mod 4). Banyak titik tetap bergantung pada 2n mod 4.
+- **Notasi:** [k] menyatakan kelas sisa k modulo 4, dan Fix(n) menyatakan titik tetap elemen n dari Z/4ℤ.
+- **Persamaan atau metode:** Hitung Fix(0) = 4, Fix(1) = 0, Fix(2) = 4, dan Fix(3) = 0, lalu jumlahkan dan bagi dengan 4.
+- **Asumsi dan batas:** Rumus Burnside di sini memakai grup hingga dan himpunan hingga; hasilnya dibandingkan dengan daftar orbit yang sudah dibuat.
+- **Contoh penerapan:** Dengan Fix(0) = 4 dan Fix(2) = 4, jumlah titik tetap 8 dibagi 4 menghasilkan 2 orbit, sesuai orbit {[0], [2]} dan {[1], [3]}.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung Fix(1) = 4 karena menganggap semua titik tetap, padahal x + 2 tidak sama dengan x.
+- **Keterkaitan:** Hasil ini dicocokkan dengan Bab 3 subbab D buku ini sebagai pemeriksaan silang antara dua metode.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada lemma Burnside</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan yang sering muncul saat lemma Burnside diterapkan, seperti salah grup atau salah pembagi.
+- **Cakupan:** Kesalahan memilih grup yang salah, kesalahan menghitung titik tetap, dan kesalahan membagi jumlah dengan ukuran himpunan.
+- **Kedalaman:** Pembaca memeriksa bahwa grup yang dipakai adalah grup yang benar-benar bekerja pada himpunan X, bukan grup lain yang kebetulan berukuran sama.
+- **Istilah dan definisi:** Grup kerja adalah grup yang sudah mengandung semua simetri yang dihitung; memilih grup lebih kecil menghasilkan jumlah orbit yang keliru.
+- **Notasi:** |X/G| menyatakan banyak orbit, bukan banyak elemen X; kedua hasil ini sering keliru ketika grup berukuran besar.
+- **Persamaan atau metode:** Sebelum menghitung, tulis daftar grup dan syarat aksinya, lalu hitung Fix(g) untuk setiap g dan periksa jumlah total.
+- **Asumsi dan batas:** Pemeriksaan bilangan bulat tidak membuktikan hasil benar, tetapi pecahan selalu menunjukkan bahwa ada elemen grup yang terlewat.
+- **Contoh penerapan:** Pada S₃ pada {1, 2, 3}, jika hanya e dan transposisi yang dihitung, hasilnya (3 + 3)/3 = 2 dan jelas salah karena siklus tiga juga ada.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa lemma Burnside selalu memberi hasil yang sama dengan daftar orbit tanpa memeriksa grup kerja.
+- **Keterkaitan:** Audit penghitungan simetri lebih luas dibahas di Bab 15 buku ini. Kesalahan grup kerja juga dibahas di Bab 14 buku ini.
 
 </details>
 
@@ -24002,44 +24556,94 @@
 <details>
 <summary><strong>Bab 12: Pewarnaan dan simetri poligon</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pewarnaan dan simetri poligon” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Pewarnaan dan simetri poligon” setelah memverifikasi aksi grup dan syarat hingga.
+**Fokus bab:** Bab ini menerapkan aksi grup dihedral pada titik dan pewarnaan poligon, lalu menghitung pewarnaan yang berbeda dengan lemma Burnside.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Pewarnaan dan simetri poligon” setelah memverifikasi aksi grup dan syarat hingga.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan grup simetri poligon, menghitung pewarnaan yang tidak ekuivalen, dan memeriksa hasilnya dengan daftar kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pewarnaan dan simetri poligon” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada pewarnaan dan simetri poligon, bukan teori graf umum. Teori graf dibahas hanya sebatas automorfisme pada Bab 10 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pewarnaan dan simetri poligon</strong></summary>
+<summary><strong>A. Grup dihedral sebagai simetri poligon</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Pewarnaan dan simetri poligon” dalam Aksi Grup; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup dihedral D_n sebagai grup simetri poligon beraturan n sisi, yang berisi n rotasi dan n refleksi.
+- **Cakupan:** Rotasi dengan sudut kelipatan 360°/n, refleksi melalui sumbu simetri, dan urutan grup 2n untuk n ≥ 3.
+- **Kedalaman:** Pembaca melihat bahwa setiap simetri poligon memetakan titik sudut ke titik sudut, sehingga D_n dapat dipandang sebagai grup permutasi titik sudut.
+- **Istilah dan definisi:** D_n adalah grup simetri poligon beraturan dengan n sisi. Ia memuat rotasi r dan refleksi s dengan relasi r^n = e dan s² = e.
+- **Notasi:** r menyatakan rotasi dengan sudut 360°/n dan s menyatakan satu refleksi. D_n menyatakan grup dihedral berorde 2n.
+- **Persamaan atau metode:** Hitung banyaknya rotasi, yaitu n, lalu banyaknya refleksi, yaitu n, dan jumlahkan untuk memperoleh |D_n| = 2n.
+- **Asumsi dan batas:** Definisi ini berlaku untuk poligon beraturan dengan n ≥ 3; untuk n kurang dari tiga, bentuk poligon tidak lagi berupa poligon biasa.
+- **Contoh penerapan:** Untuk segiempat beraturan, D₄ berisi empat rotasi dan empat refleksi, sehingga |D₄| = 8.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap D_n hanya berisi rotasi, padahal refleksi juga merupakan simetri yang harus dihitung.
+- **Keterkaitan:** Permutasi dan notasi siklus dari Buku 11 Bab 6 dipakai untuk menulis rotasi dan refleksi sebagai permutasi titik sudut.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pewarnaan dan simetri poligon</strong></summary>
+<summary><strong>B. Aksi grup dihedral pada titik sudut</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pewarnaan dan simetri poligon” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pewarnaan dan simetri poligon</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pewarnaan dan simetri poligon”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pewarnaan dan simetri poligon</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pewarnaan dan simetri poligon” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa D_n bekerja pada himpunan n titik sudut poligon dan membentuk orbit pada titik sudut.
+- **Cakupan:** Aksi D_n pada titik sudut, orbit titik sudut, dan stabilizer titik sudut yang berisi identitas dan refleksi sumbu.
+- **Kedalaman:** Pembaca memeriksa bahwa setiap rotasi memindahkan titik sudut ke titik sudut lain, sehingga semua titik sudut berada dalam satu orbit.
+- **Istilah dan definisi:** Titik sudut poligon beraturan dengan n sisi diberi label 1 sampai n sesuai urutan keliling.
+- **Notasi:** Orbit sudut x ditulis D_n·x, dan stabilizer sudut ditulis Stab(x) dengan rumus orbit-stabilizer.
+- **Persamaan atau metode:** Hitung orbit dengan memetakan satu sudut ke semua sudut lain, lalu hitung stabilizer dengan rumus |D_n| / |orbit|.
+- **Asumsi dan batas:** Aksi ini memerlukan simetri yang memetakan sudut ke sudut; untuk poligon beraturan kondisi ini selalu terpenuhi.
+- **Contoh penerapan:** Pada D₃ yang bekerja pada tiga sudut segitiga, orbitnya berukuran 3 dan stabilizer sudut berukuran 2.
+- **Kesalahan umum:** Pembaca mengira stabilizer sudut hanya berisi identitas, padahal refleksi yang melalui sudut itu juga membiarkannya tetap.
+- **Keterkaitan:** Teorema orbit-stabilizer dari Bab 5 buku ini dipakai untuk menghitung stabilizer sudut pada subbab ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pewarnaan dan simetri poligon</strong></summary>
+<summary><strong>C. Pewarnaan poligon sebagai orbit</strong></summary>
 
-**Brief:** Uji “Pewarnaan dan simetri poligon” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa dua pewarnaan poligon dianggap sama bila satu dapat diubah menjadi yang lain oleh simetri poligon.
+- **Cakupan:** Pewarnaan sudut atau sisi dengan k warna, aksi D_n pada pewarnaan, dan orbit pewarnaan sebagai kelas ekuivalen.
+- **Kedalaman:** Pembaca memeriksa bahwa aksi D_n pada pewarnaan memang aksi grup, karena komposisi simetri menghasilkan simetri yang juga bekerja pada warna.
+- **Istilah dan definisi:** Pewarnaan adalah fungsi dari himpunan titik sudut ke himpunan k warna. Dua pewarnaan setara bila berada dalam orbit yang sama.
+- **Notasi:** k menyatakan banyak warna, dan X_k menyatakan himpunan semua pewarnaan poligon dengan k warna.
+- **Persamaan atau metode:** Tentukan himpunan pewarnaan X_k, tentukan aksi D_n padanya, lalu hitung banyak orbit sebagai banyak pewarnaan yang berbeda.
+- **Asumsi dan batas:** Analisis ini menghitung pewarnaan tanpa membedakan warna tertentu; pewarnaan dengan warna dikunci ditangani secara terpisah.
+- **Contoh penerapan:** Pada segitiga dengan dua warna, X_2 berisi delapan pewarnaan, dan D₃ membagi mereka menjadi empat orbit.
+- **Kesalahan umum:** Kesalahan umum adalah membandingkan pewarnaan yang hanya berbeda oleh rotasi, padahal simetri lain juga menyatukan pewarnaan.
+- **Keterkaitan:** Pembahasan ini memakai aksi kiri dari Bab 2 buku ini dan kelas orbit dari Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Pewarnaan poligon dengan lemma Burnside</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung banyak pewarnaan persegi dengan dua warna yang berbeda menurut simetri D₄, memakai lemma Burnside.
+- **Cakupan:** Titik tetap setiap elemen D₄ pada pewarnaan dua warna, dan jumlah 48 dibagi 8 sebagai hasil akhir.
+- **Kedalaman:** Pembaca menghitung titik tetap setiap elemen: identitas 16, rotasi 90° dan 270° masing-masing 2, rotasi 180° 4, dua refleksi titik 8, dan dua refleksi sisi 4.
+- **Istilah dan definisi:** Titik tetap elemen g adalah pewarnaan yang tidak berubah oleh g. Pewarnaan itu harus konstan pada setiap siklus permutasi titik g.
+- **Notasi:** Notasi Fix(g) dipakai untuk jumlah pewarnaan tetap. Dalam D₄ dipakai delapan elemen: e, r, r², r³, dan empat refleksi.
+- **Persamaan atau metode:** Jumlahkan delapan nilai Fix(g) untuk D₄: 16 + 2 + 4 + 2 + 8 + 8 + 4 + 4 = 48, lalu bagi 8.
+- **Asumsi dan batas:** Hasil ini hanya berlaku untuk dua warna dan persegi beraturan; untuk warna lain, perhitungan ulang harus dilakukan dari awal.
+- **Contoh penerapan:** Hasil 48/8 = 6 berarti ada enam pewarnaan persegi yang berbeda dengan dua warna, sesuai daftar bentuk yang dapat dibedakan.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan hanya rotasi, lalu membagi dengan 4, sehingga hasilnya tidak mengikutsertakan refleksi.
+- **Keterkaitan:** Hasil ini dipakai ulang di Bab 15 subbab C buku ini sebagai contoh audit penghitungan dengan jumlah pewarnaan yang sudah diperiksa.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada pewarnaan poligon</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat pewarnaan poligon dihitung hanya dengan rotasi atau dengan grup yang keliru.
+- **Cakupan:** Kesalahan memakai rotasi saja, kesalahan memakai grup D_n untuk poligon yang bukan beraturan, dan kesalahan menghitung titik tetap.
+- **Kedalaman:** Pembaca memeriksa bahwa grup simetri poligon beraturan adalah D_n dengan 2n elemen, bukan n elemen.
+- **Istilah dan definisi:** Pewarnaan yang dihitung dengan rotasi saja menghasilkan jumlah orbit yang lebih besar, karena refleksi belum menyatukan pewarnaan yang setara.
+- **Notasi:** |D_n| menyatakan banyak elemen grup dihedral, yaitu 2n. Simbol C_n menyatakan grup rotasi saja, dengan n elemen.
+- **Persamaan atau metode:** Sebelum menghitung, tulis daftar simetri yang diizinkan, lalu hitung titik tetap setiap simetri dalam daftar itu.
+- **Asumsi dan batas:** Pemeriksaan dengan daftar kecil cukup untuk poligon empat atau tiga sisi; poligon yang lebih besar memerlukan rumus umum.
+- **Contoh penerapan:** Pada persegi dengan tiga warna, hitungan rotasi saja memberi 24 orbit, sedangkan D₄ memberi 21 orbit.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap hasil rotasi saja selalu sama dengan hasil D_n, padahal keduanya dapat berbeda pada pewarnaan tertentu.
+- **Keterkaitan:** Batas cakupan bab ini dinyatakan jelas agar pewarnaan graf umum tidak tercampur dengan pewarnaan poligon. Batas itu dijelaskan di Bab 10 buku ini.
 
 </details>
 
@@ -24048,44 +24652,94 @@
 <details>
 <summary><strong>Bab 13: Aksi pada himpunan bagian dan partisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksi pada himpunan bagian dan partisi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Aksi pada himpunan bagian dan partisi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini memperluas aksi grup ke himpunan bagian dan partisi suatu himpunan, lalu menghitung orbit dan stabilizer objek-objek itu.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Aksi pada himpunan bagian dan partisi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan orbit himpunan bagian dan partisi di bawah grup permutasi, serta menghitung stabilizer setiap objek.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksi pada himpunan bagian dan partisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas aksi pada himpunan bagian dan partisi dari himpunan hingga. Stabilizer satu titik dibahas pada Bab 4 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksi pada himpunan bagian dan partisi</strong></summary>
+<summary><strong>A. Aksi pada himpunan bagian berukuran k</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Aksi pada himpunan bagian dan partisi” dalam Aksi Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi grup pada himpunan semua himpunan bagian berukuran k, dengan g·S = {g(s) : s ∈ S}.
+- **Cakupan:** Himpunan bagian berukuran k, aksi permutasi pada himpunan bagian, dan contoh pada S₄ untuk k = 2.
+- **Kedalaman:** Pembaca memeriksa bahwa g·S tetap berukuran k karena g bijektif, dan bahwa identitas serta asosiatif berlaku dari sifat komposisi.
+- **Istilah dan definisi:** Untuk himpunan X, notasi (X choose k) menyatakan semua himpunan bagian berukuran k. Aksi permutasi memetakan setiap S ke g(S).
+- **Notasi:** (X choose k) menyatakan koleksi himpunan bagian berukuran k dari X. g(S) menyatakan citra himpunan S oleh permutasi g.
+- **Persamaan atau metode:** Untuk setiap S, hitung g(S) dengan menerapkan g pada setiap anggota S, lalu periksa bahwa hasilnya tetap berukuran k.
+- **Asumsi dan batas:** Aksi ini didefinisikan untuk setiap k dengan 0 ≤ k ≤ |X|; untuk k di luar rentang itu, koleksi himpunan bagian kosong.
+- **Contoh penerapan:** Pada S₄ pada {1, 2, 3, 4}, aksi pada dua himpunan bagian berukuran dua memberi enam objek, karena (4 choose 2) = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap g·S sama dengan g(s) untuk satu s saja, padahal aksi memetakan seluruh anggota S.
+- **Keterkaitan:** Aksi pada himpunan bagian menggunakan definisi aksi dari Bab 1 buku ini dan permutasi dari Bab 4 subbab A buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksi pada himpunan bagian dan partisi</strong></summary>
+<summary><strong>B. Orbit himpunan bagian</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksi pada himpunan bagian dan partisi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksi pada himpunan bagian dan partisi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksi pada himpunan bagian dan partisi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksi pada himpunan bagian dan partisi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksi pada himpunan bagian dan partisi” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan orbit himpunan bagian berukuran k di bawah grup permutasi, untuk melihat himpunan mana yang dapat dipetakan satu sama lain.
+- **Cakupan:** Orbit S di bawah G, pemeriksaan kesetaraan himpunan bagian, dan contoh pada S₄ dengan himpunan dua unsur.
+- **Kedalaman:** Pembaca melihat bahwa dua himpunan bagian berukuran sama berada dalam orbit yang sama bila grup mampu memetakan satu ke yang lain.
+- **Istilah dan definisi:** Orbit himpunan bagian S adalah {g·S : g ∈ G}. Dua himpunan bagian berada dalam orbit yang sama bila salah satunya citra dari yang lain.
+- **Notasi:** G·S menyatakan orbit himpunan bagian S. Simbol ini dipakai seperti G·x untuk titik.
+- **Persamaan atau metode:** Untuk S₄ pada {1, 2, 3, 4}, periksa apakah ada permutasi yang memetakan satu himpunan dua unsur ke himpunan dua unsur lain.
+- **Asumsi dan batas:** Orbit himpunan bagian bergantung pada grup yang dipakai; grup yang lebih kecil menghasilkan orbit yang lebih banyak.
+- **Contoh penerapan:** Pada S₄ pada {1, 2, 3, 4}, semua enam himpunan dua unsur berada dalam satu orbit karena S₄ transitif pada pasangan titik.
+- **Kesalahan umum:** Pembaca menyimpulkan bahwa semua himpunan berukuran sama selalu sekelas, padahal itu hanya benar bila grupnya cukup besar.
+- **Keterkaitan:** Orbit ini dihitung dengan teorema orbit-stabilizer dari Bab 5 buku ini, dan hasilnya dibandingkan dengan stabilizer pada subbab C.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksi pada himpunan bagian dan partisi</strong></summary>
+<summary><strong>C. Stabilizer himpunan bagian</strong></summary>
 
-**Brief:** Uji “Aksi pada himpunan bagian dan partisi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan stabilizer himpunan bagian S, yaitu semua g yang memetakan S ke dirinya sendiri.
+- **Cakupan:** Stab(S) = {g ∈ G : g·S = S}, sifat subgrup, dan contoh stabilizer dua unsur di bawah S₄.
+- **Kedalaman:** Pembaca memeriksa bahwa Stab(S) adalah subgrup, lalu memakai rumus orbit-stabilizer untuk menghitung ukurannya.
+- **Istilah dan definisi:** Stabilizer himpunan bagian S adalah subgrup {g ∈ G : g·S = S}. Ia berbeda dari stabilizer satu titik pada Bab 4 buku ini.
+- **Notasi:** Stab(S) menyatakan stabilizer himpunan bagian S. Ukuran orbit S dinyatakan sebagai |G·S|.
+- **Persamaan atau metode:** Hitung |Stab(S)| = |G| / |G·S| dengan orbit yang sudah ditentukan, atau hitung langsung semua g yang memetakan S ke S.
+- **Asumsi dan batas:** Rumus ini memerlukan G hingga dan himpunan X hingga, sehingga penghitungan orbit dan stabilizer dapat dilakukan.
+- **Contoh penerapan:** Pada S₄, Stab({1, 2}) berisi empat elemen, yaitu e, (12), (34), dan (12)(34), sehingga orbitnya berukuran 24 / 4 = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan Stab({1, 2}) dengan stabilizer titik 1, padahal kedua stabilizer ini berbeda ukuran.
+- **Keterkaitan:** Stabilizer himpunan bagian dipakai ulang dengan definisi dari Bab 4 subbab E buku ini sebagai pembanding.
+
+</details>
+
+<details>
+<summary><strong>D. Aksi pada partisi himpunan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa grup permutasi juga bekerja pada partisi suatu himpunan, dan menghitung orbit partisi.
+- **Cakupan:** Partisi X menjadi blok-blok tak kosong, aksi permutasi pada blok, dan contoh partisi empat unsur menjadi dua pasang.
+- **Kedalaman:** Pembaca memeriksa bahwa g memetakan partisi menjadi partisi lain dengan blok-blok berukuran sama, sehingga aksi terdefinisi.
+- **Istilah dan definisi:** Partisi X adalah koleksi himpunan bagian tak kosong yang saling lepas dan gabungannya X. g·P = {g(B) : B ∈ P}.
+- **Notasi:** P menyatakan partisi, dan B menyatakan satu blok partisi. g(B) menyatakan citra blok B oleh g.
+- **Persamaan atau metode:** Untuk partisi P, hitung g(B) untuk setiap blok, lalu kumpulkan blok hasil untuk memperoleh g·P.
+- **Asumsi dan batas:** Aksi ini bekerja pada partisi dengan jenis blok yang sama; partisi dengan jumlah blok berbeda tidak berada dalam orbit yang sama.
+- **Contoh penerapan:** Pada S₄, partisi {{1, 2}, {3, 4}} berada dalam orbit berukuran tiga bersama {{1, 3}, {2, 4}} dan {{1, 4}, {2, 3}}.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap partisi sebagai urutan blok, padahal partisi tidak memperhatikan urutan blok.
+- **Keterkaitan:** Partisi dipakai ulang sebagai objek pada pembahasan kernel di Bab 14 buku ini. Orbit partisi dihitung dengan rumus dari Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada himpunan bagian</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat himpunan bagian dianggap sebagai titik, atau orbit himpunan bagian disamakan dengan orbit titik.
+- **Cakupan:** Kesalahan jenis objek, kesalahan ukuran himpunan bagian, dan kesalahan penghitungan orbit partisi.
+- **Kedalaman:** Pembaca memeriksa bahwa aksi pada himpunan bagian memetakan setiap anggota S, sehingga ukuran S dipertahankan oleh setiap permutasi.
+- **Istilah dan definisi:** Himpunan bagian berukuran k adalah himpunan S ⊆ X dengan |S| = k. Objek ini berbeda dari titik x ∈ X.
+- **Notasi:** S ⊆ X menyatakan himpunan bagian, sedangkan x ∈ X menyatakan titik. Kedua simbol tidak boleh tertukar.
+- **Persamaan atau metode:** Sebelum menghitung orbit, tentukan apakah objeknya titik, himpunan bagian, atau partisi, lalu pakai definisi aksi yang sesuai.
+- **Asumsi dan batas:** Kesimpulan tentang ukuran orbit himpunan bagian hanya berlaku bila G dan X hingga, sesuai hipotesis subbab B dan C bab ini.
+- **Contoh penerapan:** Pada S₄ yang bekerja pada {1, 2, 3, 4}, himpunan {1, 2} dan titik 1 memiliki orbit berukuran 6 dan 4, sehingga keduanya tidak boleh disamakan.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung orbit himpunan bagian hanya dengan anggota pertama S, padahal aksi harus memetakan seluruh anggota S.
+- **Keterkaitan:** Konsep stabilizer himpunan bagian dari Bab 4 subbab E buku ini dipakai di sini. Konsep titik tetap dari Bab 3 buku ini menjadi pembanding.
 
 </details>
 
@@ -24094,44 +24748,94 @@
 <details>
 <summary><strong>Bab 14: Kernel aksi dan aksi faithful</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kernel aksi dan aksi faithful” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Kernel aksi dan aksi faithful” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Bab ini menentukan kernel aksi sebagai subgrup normal yang membiarkan setiap titik tetap, dan mengenali aksi faithful sebagai aksi tanpa kernel tak trivial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Kernel aksi dan aksi faithful” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan kernel suatu aksi, memeriksa apakah aksi faithful, dan menjelaskan hasil bagi G/Ker sebagai grup yang bekerja setia.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kernel aksi dan aksi faithful” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas kernel aksi pada grup hingga dan himpunan hingga. Hubungan kernel dengan homomorfisme umum dibahas pada Buku 11 Bab 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kernel aksi dan aksi faithful</strong></summary>
+<summary><strong>A. Kernel aksi sebagai subgrup normal</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Kernel aksi dan aksi faithful” dalam Aksi Grup, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan kernel aksi sebagai himpunan elemen grup yang membiarkan setiap titik tetap, dan membuktikan bahwa ia subgrup normal.
+- **Cakupan:** Ker = {g ∈ G : g·x = x untuk setiap x di X}, sifat subgrup, dan sifat normal terhadap konjugasi.
+- **Kedalaman:** Pembaca memeriksa bahwa Ker adalah irisan semua stabilizer titik, sehingga subgrup, dan bahwa untuk setiap h, hKerh⁻¹ = Ker.
+- **Istilah dan definisi:** Kernel aksi adalah Ker = ∩_{x∈X} Stab(x). Ia memuat setiap elemen yang membiarkan seluruh X tetap.
+- **Notasi:** ∩ menyatakan irisan himpunan. Ker menyatakan kernel aksi dan merupakan subgrup normal G.
+- **Persamaan atau metode:** Tulis Ker sebagai irisan stabilizer titik, lalu gunakan sifat irisan subgrup untuk memastikan Ker subgrup; normalitas dibuktikan dari konjugasi stabilizer.
+- **Asumsi dan batas:** Kernel dapat berisi lebih dari identitas; ia hanya trivial bila aksi itu faithful, seperti dibahas pada subbab B.
+- **Contoh penerapan:** Pada S₃ yang bekerja pada {1, 2, 3}, kernelnya {e}, karena tidak ada transposisi atau siklus yang membiarkan ketiga titik tetap.
+- **Kesalahan umum:** Pembaca menganggap kernel selalu sama dengan stabilizer satu titik, padahal kernel adalah irisan dari semua stabilizer.
+- **Keterkaitan:** Konsep subgrup normal dibahas di Buku 11 Bab 9 dan dipakai di sini. Stabilizer titik dibahas di Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kernel aksi dan aksi faithful</strong></summary>
+<summary><strong>B. Aksi faithful dan kernel trivial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kernel aksi dan aksi faithful” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kernel aksi dan aksi faithful</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kernel aksi dan aksi faithful”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kernel aksi dan aksi faithful</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kernel aksi dan aksi faithful” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aksi faithful sebagai aksi yang kernelnya hanya memuat identitas, sehingga setiap elemen tak trivial memindahkan sebagian titik.
+- **Cakupan:** Syarat faithful, hubungan dengan kernel trivial, dan contoh aksi faithful pada permutasi.
+- **Kedalaman:** Pembaca melihat bahwa aksi faithful berarti tidak ada g ≠ e yang membiarkan semua titik tetap, sehingga G tertanam di Sym(X).
+- **Istilah dan definisi:** Aksi faithful adalah aksi dengan Ker = {e}. Dalam kasus ini pemetaan G → Sym(X) bersifat injektif.
+- **Notasi:** Ker = {e} menyatakan kernel trivial. Pemetaan G → Sym(X) yang dihasilkan aksi dinotasikan dengan ρ.
+- **Persamaan atau metode:** Periksa apakah ada g ≠ e yang membiarkan semua x tetap; bila tidak ada, aksi faithful dan ρ injektif.
+- **Asumsi dan batas:** Aksi faithful tidak menyatakan bahwa aksi itu transitif atau bebas; ketiga sifat itu dapat berdiri sendiri.
+- **Contoh penerapan:** S₃ yang bekerja pada {1, 2, 3} secara alami adalah aksi faithful, karena tidak ada permutasi tak trivial yang membiarkan ketiga titik tetap.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan aksi faithful dengan aksi transitif, padahal satu aksi dapat transitif tetapi tidak faithful.
+- **Keterkaitan:** Hubungan faithful dengan teorema Cayley dibahas pada Bab 7 subbab C buku ini. Dasar kernel homomorfisme dari Buku 11 Bab 10.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kernel aksi dan aksi faithful</strong></summary>
+<summary><strong>C. Hasil bagi G/Ker sebagai grup yang bekerja setia</strong></summary>
 
-**Brief:** Uji “Kernel aksi dan aksi faithful” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa aksi G pada X dapat diturunkan menjadi aksi faithful dari hasil bagi G/Ker.
+- **Cakupan:** Aksi (gKer)·x = g·x yang terdefinisi baik, aksi faithful dari G/Ker, dan syarat bahwa Ker normal.
+- **Kedalaman:** Pembaca memeriksa bahwa aksi pada G/Ker tidak bergantung pada wakil koset, karena elemen Ker tidak mengubah titik mana pun.
+- **Istilah dan definisi:** Hasil bagi G/Ker adalah grup koset dari subgrup normal Ker. Aksi turunannya memakai (gKer)·x = g·x.
+- **Notasi:** gKer menyatakan koset g oleh Ker. G/Ker menyatakan grup hasil bagi, yang berukuran |G| / |Ker| bila G hingga.
+- **Persamaan atau metode:** Tunjukkan bahwa (gKer)·x terdefinisi baik dengan mengecek bahwa (gk)·x = g·(k·x) = g·x untuk setiap k di Ker.
+- **Asumsi dan batas:** Ker selalu normal, sehingga hasil bagi selalu terbentuk; ukurannya dihitung dengan |G| / |Ker| hanya bila G hingga.
+- **Contoh penerapan:** Pada S₄ yang bekerja pada tiga pasangan pembagian {1,2,3,4}, Ker berukuran empat dan G/Ker berukuran enam, sesuai S₃ yang faithful.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap G/Ker sama dengan G, padahal hasil bagi memang lebih kecil bila kernel tak trivial.
+- **Keterkaitan:** Hasil bagi ini dipakai di Bab 15 subbab D buku ini untuk memeriksa klasifikasi aksi faithful pada contoh kecil.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh aksi tidak faithful</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyajikan contoh aksi tidak faithful, yaitu aksi dengan kernel berisi elemen tak trivial, pada grup permutasi.
+- **Cakupan:** Aksi S₄ pada tiga pasangan pembagian {1, 2, 3, 4}, kernel berisi grup Klein V₄, dan pemeriksaan hasil faithful.
+- **Kedalaman:** Pembaca memeriksa bahwa setiap elemen V₄ membiarkan tiga pasangan pembagian tetap, sehingga V₄ berada di kernel aksi.
+- **Istilah dan definisi:** V₄ = {e, (12)(34), (13)(24), (14)(23)} adalah grup Klein. Tiga pasangan pembagian dinotasikan P₁, P₂, dan P₃.
+- **Notasi:** P₁, P₂, dan P₃ menyatakan tiga partisi {{1,2},{3,4}}, {{1,3},{2,4}}, dan {{1,4},{2,3}}.
+- **Persamaan atau metode:** Untuk setiap elemen V₄, periksa bahwa setiap partisi P_i tetap, lalu simpulkan bahwa elemen itu berada di kernel.
+- **Asumsi dan batas:** Contoh ini hanya menunjukkan kernel tak trivial pada satu aksi; aksi S₄ pada titik {1, 2, 3, 4} tetap faithful.
+- **Contoh penerapan:** Aksi S₄ pada tiga partisi memberi homomorfisme ke S₃ dengan kernel V₄, dan hasil bagi S₄/V₄ berisi enam elemen.
+- **Kesalahan umum:** Kesalahan umum adalah mengira bahwa aksi S₄ pada tiga partisi faithful, padahal V₄ membiarkan ketiga partisi itu tetap.
+- **Keterkaitan:** Contoh ini dipakai untuk memeriksa klasifikasi aksi di Bab 15 buku ini. Konsep partisi dibahas di Bab 13 subbab D buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada kernel dan faithful</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat kernel dihitung dari satu titik saja atau saat aksi faithful disimpulkan tanpa pemeriksaan.
+- **Cakupan:** Kesalahan memakai satu titik, kesalahan menyamakan kernel dengan grup, dan kesalahan menyimpulkan faithful dari transitivitas.
+- **Kedalaman:** Pembaca memeriksa semua titik X dalam menentukan kernel, karena kernel adalah irisan semua stabilizer, bukan stabilizer satu titik.
+- **Istilah dan definisi:** Kernel dihitung sebagai irisan stabilizer atas seluruh X. Aksi faithful hanya bila irisan itu berisi identitas saja.
+- **Notasi:** ∩ menyatakan irisan, dan Stab(x) menyatakan stabilizer titik x; dua simbol ini tidak boleh tertukar.
+- **Persamaan atau metode:** Sebelum menyimpulkan faithful, hitung irisan stabilizer atas semua titik, lalu periksa apakah hasilnya {e}.
+- **Asumsi dan batas:** Pemeriksaan ini tidak memerlukan teorema orbit-stabilizer, tetapi hasilnya dapat dicek dengan rumus pada Bab 5 buku ini.
+- **Contoh penerapan:** Pada S₃ yang bekerja pada {1, 2, 3}, stabilizer satu titik berukuran dua, tetapi irisannya {e}, sehingga aksinya faithful.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa kernel sama dengan stabilizer titik pertama, padahal irisan semua titik dibutuhkan.
+- **Keterkaitan:** Kesalahan ini perlu dihindari di Bab 11 buku ini, tempat grup kerja dipilih untuk lemma Burnside.
 
 </details>
 
@@ -24140,44 +24844,94 @@
 <details>
 <summary><strong>Bab 15: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh klasifikasi serta audit penghitungan simetri” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Contoh klasifikasi serta audit penghitungan simetri” setelah memverifikasi aksi grup dan syarat hingga.
+**Fokus bab:** Bab ini menyusun klasifikasi objek kecil dengan aksi grup, lalu mengaudit hasil penghitungan simetri agar konsisten dengan orbit dan stabilizer.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Contoh klasifikasi serta audit penghitungan simetri” setelah memverifikasi aksi grup dan syarat hingga.
+**Capaian bab:** Setelah bab ini, pembaca dapat mengklasifikasikan objek kecil menurut orbit, memeriksa hasil Burnside dengan daftar, dan menjelaskan grup simetri yang dipakai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh klasifikasi serta audit penghitungan simetri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksi grup dan hitungan orbit; teori graf umum dan kombinatorika aljabar luas tidak dianggap tercakup. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi klasifikasi pada objek hingga yang kecil. Klasifikasi grup dan konfigurasi tak hingga tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
+<summary><strong>A. Klasifikasi orbit objek kecil</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Contoh klasifikasi serta audit penghitungan simetri” dalam Aksi Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengklasifikasikan objek kecil menurut orbit di bawah grup permutasi, dengan daftar yang lengkap dan dapat diperiksa.
+- **Cakupan:** Daftar objek, aksi grup, orbit yang terbentuk, dan wakil setiap orbit untuk penyajian yang ringkas.
+- **Kedalaman:** Pembaca membuat daftar wakil setiap orbit, lalu memeriksa bahwa semua objek muncul tepat satu kali dalam daftar orbit.
+- **Istilah dan definisi:** Klasifikasi orbit adalah pemilihan satu wakil dari setiap orbit. Setiap objek termasuk tepat satu orbit.
+- **Notasi:** Wakil orbit menyatakan elemen yang dipilih sebagai perwakilan. Notasi X/G dipakai untuk himpunan semua orbit.
+- **Persamaan atau metode:** Susun daftar objek, tandai objek yang dapat dipetakan satu sama lain, lalu pilih satu wakil untuk setiap kelompok.
+- **Asumsi dan batas:** Klasifikasi ini hanya berguna bila jumlah objek kecil; untuk objek besar, penghitungan dengan lemma Burnside lebih praktis.
+- **Contoh penerapan:** Pada grup {e, (12)} yang bekerja pada {1, 2, 3}, orbit titik adalah {1, 2} dan {3}, sehingga daftar wakil memuat 1 dan 3.
+- **Kesalahan umum:** Kesalahan umum adalah memasukkan satu objek ke dua orbit berbeda, padahal orbit membentuk partisi dari himpunan objek.
+- **Keterkaitan:** Metode klasifikasi ini memakai orbit dari Bab 3 buku ini dan stabilizer dari Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
+<summary><strong>B. Audit hasil Burnside</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh klasifikasi serta audit penghitungan simetri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh klasifikasi serta audit penghitungan simetri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh klasifikasi serta audit penghitungan simetri” dalam Aksi Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa hasil lemma Burnside dengan daftar orbit, agar jumlah orbit yang dihitung sama dengan jumlah wakil yang diperoleh.
+- **Cakupan:** Pemeriksaan bilangan bulat, pemeriksaan jumlah total titik tetap, dan pemeriksaan silang dengan daftar orbit.
+- **Kedalaman:** Pembaca menghitung jumlah total Σ|Fix(g)| dan memastikan hasil bagi dengan |G| sama dengan jumlah orbit dalam daftar.
+- **Istilah dan definisi:** Audit Burnside adalah pemeriksaan bahwa (1/|G|) Σ|Fix(g)| sama dengan banyak wakil orbit dalam daftar klasifikasi.
+- **Notasi:** Σ|Fix(g)| menyatakan jumlah titik tetap seluruh elemen grup. Hasil bagi dengan |G| harus berupa bilangan bulat.
+- **Persamaan atau metode:** Hitung Σ|Fix(g)|, bagi dengan |G|, lalu bandingkan hasilnya dengan banyak wakil yang dihasilkan daftar.
+- **Asumsi dan batas:** Audit ini tidak membuktikan bahwa grup yang dipakai benar; grup kerja harus dicek terpisah dengan definisi soal.
+- **Contoh penerapan:** Pada S₃ pada {1, 2, 3}, Σ|Fix(g)| = 6 dan 6/6 = 1, sesuai daftar yang hanya memuat satu orbit.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap audit selesai hanya karena hasilnya bilangan bulat, tanpa membandingkan dengan daftar wakil.
+- **Keterkaitan:** Audit ini memakai rumus dari Bab 11 subbab A buku ini dan contoh dari Bab 12 subbab D buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
+<summary><strong>C. Contoh segitiga dengan dua warna</strong></summary>
 
-**Brief:** Uji “Contoh klasifikasi serta audit penghitungan simetri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung pewarnaan segitiga sama sisi dengan dua warna, memakai grup simetri D₃ dan audit dengan daftar orbit.
+- **Cakupan:** Pewarnaan tiga sudut dengan dua warna, aksi D₃, titik tetap setiap simetri, dan daftar wakil orbit.
+- **Kedalaman:** Pembaca menghitung Fix(g) untuk setiap elemen D₃: identitas 8, dua rotasi masing-masing 2, dan tiga refleksi masing-masing 4.
+- **Istilah dan definisi:** Pewarnaan segitiga adalah fungsi dari tiga sudut ke {0, 1}. Dua pewarnaan setara bila satu diperoleh dari yang lain oleh simetri D₃.
+- **Notasi:** D₃ menyatakan grup simetri segitiga dengan enam elemen. Fix(g) menyatakan jumlah pewarnaan tetap oleh g.
+- **Persamaan atau metode:** Jumlahkan 8 + 2 + 2 + 4 + 4 + 4 = 24, bagi dengan 6 untuk memperoleh 4 orbit, lalu cocokkan dengan daftar wakil.
+- **Asumsi dan batas:** Hasil ini berlaku untuk tepat dua warna dan segitiga beraturan; dengan warna lebih banyak, nilai Fix(g) berubah.
+- **Contoh penerapan:** Daftar wakil orbit adalah 000, 111, satu sudut berwarna 1, dan dua sudut berwarna 1, sehingga ada empat orbit.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung delapan pewarnaan sebagai delapan orbit, padahal simetri D₃ menyatukan pewarnaan yang setara.
+- **Keterkaitan:** Contoh ini menggunakan perhitungan titik tetap dari Bab 12 subbab D buku ini dan audit dari subbab B bab ini.
+
+</details>
+
+<details>
+<summary><strong>D. Penjelasan grup simetri yang dihitung</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan secara tertulis grup simetri yang dipakai dalam setiap hasil penghitungan, agar pembaca tahu apa yang dihitung.
+- **Cakupan:** Penamaan grup, daftar elemen grup, dan pernyataan himpunan yang dikerjakan aksi itu.
+- **Kedalaman:** Pembaca menuliskan grup, himpunan objek, dan aksi dalam satu kalimat sebelum menyebutkan jumlah orbit atau pewarnaan.
+- **Istilah dan definisi:** Penjelasan grup simetri memuat tiga hal: nama grup, himpunan tempat bekerja, dan jenis aksi yang dipakai.
+- **Notasi:** Nama grup seperti D₃, D₄, atau S₃ dipakai bersama himpunan tempat aksi bekerja, misalnya sudut atau himpunan bagian.
+- **Persamaan atau metode:** Tulis pernyataan lengkap, misalnya grup D₄ bekerja pada pewarnaan dua warna sudut persegi, lalu sebut hasil orbitnya.
+- **Asumsi dan batas:** Penjelasan ini tidak mengganti pembuktian; ia hanya memastikan bahwa hasil yang disajikan dapat dibaca dengan benar.
+- **Contoh penerapan:** Pada perhitungan persegi dua warna, pernyataan grupnya adalah D₄ yang bekerja pada pewarnaan sudut, dengan hasil enam pewarnaan berbeda.
+- **Kesalahan umum:** Kesalahan umum adalah menyajikan angka tanpa grup dan himpunan, sehingga pembaca tidak dapat memeriksa asumsi hasil itu.
+- **Keterkaitan:** Penjelasan ini mengikuti konvensi notasi dari Bab 2 buku ini agar penulisan tetap konsisten.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada audit simetri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan audit yang sering terjadi, seperti grup yang tidak sesuai atau hasil yang hanya dicocokkan sebagian.
+- **Cakupan:** Kesalahan grup, kesalahan titik tetap, dan kesalahan pencocokan daftar dengan hasil bilangan.
+- **Kedalaman:** Pembaca memeriksa setiap langkah audit dari awal, termasuk grup yang dipakai dan semua elemen grup yang dihitung.
+- **Istilah dan definisi:** Audit simetri adalah pemeriksaan ulang hasil penghitungan dengan langkah berbeda. Hasil audit harus sama dengan hasil awal.
+- **Notasi:** Audit memakai dua metode, yaitu Burnside dan daftar orbit, untuk memeriksa hasil yang sama.
+- **Persamaan atau metode:** Sebelum menyatakan hasil final, jalankan dua metode, bandingkan jumlahnya, dan catat grup serta himpunan yang dipakai.
+- **Asumsi dan batas:** Audit dengan dua metode tidak selalu mungkin untuk objek besar; dalam kasus itu, audit dilakukan pada subkasus yang kecil.
+- **Contoh penerapan:** Pada audit segitiga dua warna, metode Burnside dan daftar wakil keduanya memberi empat, sehingga hasil dianggap konsisten.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap satu metode sudah cukup sebagai audit, padahal dua metode yang berbeda memberi pemeriksaan silang.
+- **Keterkaitan:** Audit ini menutup pembahasan Buku 17. Hubungan dengan Bab 11 dan Bab 12 buku ini dipakai sebagai contoh ulang.
 
 </details>
 
