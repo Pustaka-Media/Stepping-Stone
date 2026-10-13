@@ -10279,7 +10279,7 @@
 
 **Posisi dalam seri:** Buku kedelapan cabang Aljabar. Buku ini bergantung pada Buku 06 (determinan, invers, dan rank) dan Buku 07 (basis, dimensi, ruang null, dan transformasi linear). Buku ini menjadi tujuan lanjutan langsung bagi Buku 06 dan Buku 07, yang keduanya mengecualikan nilai eigen dari cakupannya.
 
-**Prasyarat:** Operasi matriks, invers, rank, dan determinan dari Buku 06 (Bab 1 sampai Bab 10 dan Bab 13); ruang null, basis, dimensi, koordinat, dan transformasi linear dari Buku 07; polinomial, akar, dan multiplisitas dari Buku 03 Bab 7 sampai Bab 10.
+**Prasyarat:** Operasi matriks, invers, rank, dan determinan dari Buku 06 (Bab 1 sampai Bab 13, dengan Bab 15 untuk pemeriksaan hasil); bentuk eselon dan sistem homogen dari Buku 05 (Bab 7 dan Bab 11); ruang null, basis, dimensi, koordinat, dan transformasi linear dari Buku 07; polinomial, akar, dan multiplisitas dari Buku 03 Bab 7 sampai Bab 10; bilangan kompleks dasar dari Buku 09 Bab 2 sampai Bab 4 untuk Bab 14 (pengenalan minimum sudah diberikan di Bab 14 sendiri).
 
 **Jalur inti dan pengayaan:** Bab 1 sampai Bab 6 merupakan jalur inti: nilai eigen, ruang eigen, multiplisitas, dan kriteria diagonalisasi. Bab 7 sampai Bab 9 menerapkan diagonalisasi pada konstruksi matriks, pangkat, dan sistem diskret. Bab 10 sampai Bab 14 membahas kasus khusus dan perluasan. Bab 15 merangkum interpretasi dan verifikasi.
 
@@ -10792,7 +10792,7 @@
 - **Istilah dan definisi:** Diagonalisasi mengubah A menjadi bentuk diagonal melalui perubahan basis.
 - **Notasi:** P menyatakan matriks basis vektor eigen, dan D menyatakan matriks diagonal nilai eigen.
 - **Persamaan atau metode:** Susun P dari vektor eigen bebas, lalu periksa apakah AP = PD.
-- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan entri real.
+- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan entri real yang diuji apakah dapat didiagonalkan.
 - **Contoh penerapan:** AP = [3 1; 3 −1] = PD, sehingga A = PDP⁻¹ dengan P invertibel.
 - **Kesalahan umum:** Menganggap setiap matriks yang memiliki nilai eigen real dapat didiagonalkan.
 - **Keterkaitan:** Bab 7 buku ini, Subbab A untuk menyusun P. Buku 06 Bab 6 untuk matriks elementer dan Bab 7 untuk invers.
@@ -10843,7 +10843,7 @@
 - **Istilah dan definisi:** Matriks diagonal sudah dalam bentuk D, sehingga setiap matriks diagonal dapat didiagonalkan dengan P = I.
 - **Notasi:** p_A menyatakan polinomial karakteristik dan σ(A) himpunan nilai eigen.
 - **Persamaan atau metode:** Pilih nilai eigen, hitung rank A − λI, lalu cek jumlah mg terhadap n = 3.
-- **Asumsi dan batas:** Matriks A berordo 3 × 3 atas bilangan real.
+- **Asumsi dan batas:** Matriks A berordo 3 × 3 atas bilangan real yang diuji dengan jumlah multiplisitas geometrik.
 - **Contoh penerapan:** p_A = (2 − λ)²(3 − λ); rank(A − 2I) = 1 memberi mg(2) = 2, dan mg(3) = 1; jumlahnya 3 = n.
 - **Kesalahan umum:** Menguji diagonalisasi hanya dengan memeriksa apakah p_A memiliki tiga akar berbeda.
 - **Keterkaitan:** Bab 3 buku ini, Subbab C untuk polinomial 3×3. Buku 06 Bab 9 untuk rank matriks.
@@ -10860,8 +10860,8 @@
 - **Istilah dan definisi:** Matriks defektif tidak memiliki basis dari vektor eigen, walaupun polinomial karakteristiknya terfaktor.
 - **Notasi:** Matriks defektif dinyatakan dengan syarat mg(λ) < am(λ) untuk suatu λ.
 - **Persamaan atau metode:** Hitung dimensi ruang eigen untuk akar ganda, lalu bandingkan dengan am.
-- **Asumsi dan batas:** Matriks berordo 2 × 2 atas bilangan real.
-- **Contoh penerapan:** E₁ = span{(1, 0)} untuk A = [1 1; 0 1], sehingga hanya ada satu vektor eigen bebas.
+- **Asumsi dan batas:** Matriks berordo 2 × 2 atas bilangan real yang memiliki akar ganda tanpa dua vektor eigen bebas.
+- **Contoh penerapan:** E₁ = span{(1, 0)} untuk A = [1 1; 0 1]; Σ mg(λ) = 1 < 2 = n, sehingga A defektif dan tidak dapat didiagonalkan.
 - **Kesalahan umum:** Menyimpulkan bahwa akar ganda selalu menyebabkan matriks tidak dapat didiagonalkan.
 - **Keterkaitan:** Bab 5 buku ini, Subbab E untuk akar ganda defektif. Bab 13 buku ini, Subbab A untuk contoh lanjut.
 
@@ -11052,7 +11052,7 @@
 - **Istilah dan definisi:** Pangkat nol mengikuti konvensi dan tidak memerlukan diagonalisasi.
 - **Notasi:** I menyatakan matriks identitas dengan ordo sama dengan A.
 - **Persamaan atau metode:** Untuk k = 0, gunakan A⁰ = I; untuk matriks defektif, gunakan metode lain pada Bab 13.
-- **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real.
+- **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real yang tidak dapat didiagonalkan, sehingga pangkatnya tidak dihitung dengan P Dᵏ P⁻¹.
 - **Contoh penerapan:** A⁰ = I₂ untuk setiap A, sedangkan A² = [1 2; 0 1] untuk A = [1 1; 0 1].
 - **Kesalahan umum:** Memakai rumus PD^kP⁻¹ untuk matriks defektif dengan P yang dipaksakan.
 - **Keterkaitan:** Subbab A di bab ini untuk rumus. Bab 13 buku ini, Subbab C untuk bentuk Jordan pengantar.
@@ -11176,7 +11176,7 @@
 - **Istilah dan definisi:** Sifat ini memastikan bahwa polinomial karakteristik matriks simetris real memiliki akar real.
 - **Notasi:** Aᵀ menyatakan transpos A; entri aᵢⱼ = aⱼᵢ untuk matriks simetris.
 - **Persamaan atau metode:** Periksa Aᵀ = A dari entri, lalu hitung polinomial karakteristiknya.
-- **Asumsi dan batas:** A adalah matriks persegi dengan entri real.
+- **Asumsi dan batas:** A adalah matriks simetris real berordo n yang nilai eigennya dicari.
 - **Contoh penerapan:** p_A(λ) = λ² − 5λ dan akar real λ = 0 dan λ = 5 untuk A = [4 2; 2 1].
 - **Kesalahan umum:** Menganggap setiap matriks dengan entri real selalu memiliki nilai eigen real.
 - **Keterkaitan:** Buku 06 Bab 4 untuk transpos dan matriks simetris. Bab 3 buku ini, Subbab B untuk polinomial 2×2.
@@ -11195,7 +11195,7 @@
 - **Persamaan atau metode:** Hitung hasil kali dalam kedua vektor, lalu periksa nilainya sama dengan nol.
 - **Asumsi dan batas:** A simetris real dan nilai eigen λ ≠ μ.
 - **Contoh penerapan:** (1, 1)·(1, −1) = 1 − 1 = 0 untuk A = [2 1; 1 2].
-- **Kesalahan umum:** Menganggap vektor eigen dari nilai yang sama juga harus ortogonal, padahal itu perlu dipilih dengan Gram-Schmidt.
+- **Kesalahan umum:** Menganggap vektor eigen dari nilai yang sama juga harus ortogonal, padahal basis ortogonal perlu dipilih dengan mengurangkan proyeksi vektor pada vektor sebelumnya.
 - **Keterkaitan:** Subbab A di bab ini untuk sifat simetris. Bab 11 buku ini, Subbab C untuk penyusunan basis ortonormal.
 
 </details>
@@ -11301,8 +11301,8 @@
 
 **Brief:**
 - **Tujuan:** Membentuk basis ortonormal dari vektor eigen, termasuk pada ruang eigen berdimensi lebih dari satu.
-- **Cakupan:** Setiap ruang eigen dipilih basis ortogonal dengan Gram-Schmidt, lalu setiap vektor dinormalkan.
-- **Kedalaman:** Untuk ruang eigen dengan basis (1, 1) dan (1, 0), Gram-Schmidt memberi vektor kedua (1, −1) setelah normalisasi.
+- **Cakupan:** Setiap ruang eigen dipilih basis ortogonal dengan mengurangkan proyeksi vektor pada vektor sebelumnya, lalu setiap vektor dinormalkan.
+- **Kedalaman:** Untuk ruang eigen dengan basis (1, 1) dan (1, 0), mengurangkan proyeksi (1, 0) pada (1, 1) memberi (1/2, −1/2), yang setelah normalisasi menjadi (1, −1)/√2.
 - **Istilah dan definisi:** Vektor eigen dari nilai berbeda sudah ortogonal untuk matriks simetris, sehingga hanya perlu normalisasi.
 - **Notasi:** uᵢ menyatakan vektor ortonormal ke-i yang dipilih dari ruang eigen.
 - **Persamaan atau metode:** Pilih basis tiap ruang eigen, ortogonalkan jika perlu, lalu bagi setiap vektor dengan normanya.
@@ -11331,7 +11331,7 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: nilai eigen berulang</strong></summary>
+<summary><strong>E. Kasus batas: nilai eigen berulang pada dekomposisi spektral</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menjelaskan dekomposisi spektral pada matriks dengan nilai eigen berulang.
@@ -11340,7 +11340,7 @@
 - **Istilah dan definisi:** Dekomposisi tidak unik jika nilai eigen berulang, tetapi hasil penjumlahannya tetap A.
 - **Notasi:** eᵢ menyatakan vektor basis standar ke-i.
 - **Persamaan atau metode:** Pilih basis ortonormal pada ruang eigen, lalu jumlahkan proyeksinya.
-- **Asumsi dan batas:** A simetris real dengan nilai eigen berulang.
+- **Asumsi dan batas:** A simetris real dengan nilai eigen berulang, sehingga basis ortonormal ruang eigen dipilih sebelum menyusun Q.
 - **Contoh penerapan:** e₁e₁ᵀ + e₂e₂ᵀ = I₂ = A, dan basis lain juga memberi jumlah yang sama.
 - **Kesalahan umum:** Menyimpulkan bahwa dekomposisi spektral selalu unik untuk setiap matriks simetris.
 - **Keterkaitan:** Subbab C di bab ini untuk basis ortonormal. Bab 4 buku ini, Subbab C untuk dimensi ruang eigen.
@@ -11659,7 +11659,7 @@
 - **Asumsi dan batas:** Vektor eigen dipandang sebagai arah tetap transformasi.
 - **Contoh penerapan:** A(1, 1) = 3(1, 1) dan A(1, −1) = 1(1, −1) untuk A = [2 1; 1 2].
 - **Kesalahan umum:** Menafsirkan semua vektor di R² diregangkan dengan faktor yang sama.
-- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk faktor skala. Subbab A di bab ini untuk interpretasi formal.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk faktor skala. Subbab B di bab ini untuk pemeriksaan jejak dan determinan.
 
 </details>
 
@@ -11747,7 +11747,7 @@
 
 **Posisi dalam seri:** Buku kesembilan cabang Aljabar. Buku ini memberi penjelasan formal bilangan kompleks yang dirujuk oleh Buku 02 Bab 7 (solusi kompleks persamaan kuadrat) dan Buku 03 Bab 10 (faktorisasi atas bilangan kompleks). Buku 08 Bab 14 membahas nilai eigen atas medan kompleks dan bergantung pada buku ini.
 
-**Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen. Untuk Bab 10 sampai Bab 12, polinomial dasar dari Buku 03 Bab 1 sampai Bab 4 sangat membantu.
+**Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen. Polinomial dan akar dari Buku 03 (terutama Bab 1 sampai Bab 4, serta Bab 8 sampai Bab 10 untuk Bab 1, Bab 11, dan Bab 12) sangat membantu.
 
 **Jalur inti dan pengayaan:** Bab 1 sampai Bab 5 merupakan jalur inti aljabar kompleks. Bab 6 sampai Bab 10 membahas argumen, bentuk polar, dan akar. Bab 11 sampai Bab 14 membahas polinomial, konjugasi, transformasi, dan identitas. Bab 15 merangkum pemodelan dan pemeriksaan.
 
@@ -12215,7 +12215,7 @@
 - **Istilah dan definisi:** Kesamaan terjadi jika z dan w menunjuk ke arah yang sama.
 - **Notasi:** Ketaksamaan ini memiliki interpretasi panjang sisi segitiga pada bidang.
 - **Persamaan atau metode:** Hitung |z + w| dan bandingkan dengan jumlah modulus.
-- **Asumsi dan batas:** z dan w bilangan kompleks sembarang.
+- **Asumsi dan batas:** z dan w bilangan kompleks sembarang yang dipandang sebagai dua vektor pada bidang.
 - **Contoh penerapan:** Untuk z = 1 + i dan w = 1 − i, |z + w| = 2 ≤ √2 + √2 ≈ 2,83.
 - **Kesalahan umum:** Membalik ketaksamaan menjadi |z + w| ≥ |z| + |w| tanpa syarat.
 - **Keterkaitan:** Subbab C di bab ini untuk sifat perkalian. Buku 07 Bab 1 untuk jarak vektor.
@@ -12427,7 +12427,7 @@
 - **Asumsi dan batas:** r > 0 pada representasi polar standar.
 - **Contoh penerapan:** 0 = 0 · e^{iθ} untuk setiap θ, sehingga argumen nol tidak tunggal.
 - **Kesalahan umum:** Menganggap r e^{iθ} dengan r negatif dapat diterima sebagai bentuk polar standar.
-- **Keterkaitan:** Subbab E di bab ini untuk ketunggalan argumen. Bab 6 buku ini, Subbab B untuk argumen utama.
+- **Keterkaitan:** Bab 10 buku ini, Subbab B untuk rumus akar dengan sudut (θ + 2kπ)/n. Bab 6 buku ini, Subbab B untuk argumen utama.
 
 </details>
 
@@ -12755,7 +12755,7 @@
 - **Cakupan:** Jika D < 0, akar persamaan ax² + bx + c = 0 adalah (−b ± i√(−D)) / (2a).
 - **Kedalaman:** Untuk x² − 2x + 5 = 0, D = −16 dan akarnya 1 ± 2i.
 - **Istilah dan definisi:** Dua akar tersebut merupakan pasangan konjugat jika koefisiennya real.
-- **Notasi:** D = b² − 4ac menyatakan diskriminan persamaan kuadrat.
+- **Notasi:** D = b² − 4ac, dengan D < 0 untuk akar kompleks konjugat.
 - **Persamaan atau metode:** Hitung D, lalu tulis √D sebagai i√(−D), kemudian bagi dengan 2a.
 - **Asumsi dan batas:** a, b, c real dengan a ≠ 0.
 - **Contoh penerapan:** Untuk x² + 2x + 2 = 0, D = −4 dan akarnya (−2 ± 2i)/2 = −1 ± i.
@@ -12890,7 +12890,7 @@
 - **Asumsi dan batas:** Koefisien polinomial real.
 - **Contoh penerapan:** (x² + 1)² = (x − i)²(x + i)², dengan kedua akar memiliki multiplisitas dua.
 - **Kesalahan umum:** Menganggap akar tak real dapat memiliki multiplisitas berbeda dari konjugatnya.
-- **Keterkaitan:** Subbab D di bab ini sebagai contoh lanjutan. Bab 11 buku ini, Subbab D untuk jumlah multiplisitas.
+- **Keterkaitan:** Subbab A di bab ini untuk pasangan konjugat. Bab 11 buku ini, Subbab D untuk jumlah multiplisitas.
 
 </details>
 
@@ -13061,7 +13061,7 @@
 - **Kedalaman:** Untuk n = 2, 1 + e^{iθ} = (e^{i2θ} − 1)/(e^{iθ} − 1).
 - **Istilah dan definisi:** Bagian real dan imajiner jumlah ini memberi jumlah cos dan sin berurutan.
 - **Notasi:** n bilangan asli dan θ real dengan e^{iθ} ≠ 1.
-- **Persamaan atau metode:** Gunakan rumus deret geometri dengan rasio e^{iθ}, lalu pisahkan bagian real dan imajiner.
+- **Persamaan atau metode:** Kalikan jumlah dengan (e^{iθ} − 1) lalu gunakan selisih berurutan, sehingga (e^{iθ} − 1)Σ e^{ikθ} = e^{inθ} − 1; pisahkan bagian real dan imajiner.
 - **Asumsi dan batas:** θ tidak berupa kelipatan 2π.
 - **Contoh penerapan:** Untuk n = 2, 1 + e^{iθ} = 1 + cos θ + i sin θ.
 - **Kesalahan umum:** Menganggap jumlah eksponensial selalu sama dengan n tanpa syarat θ.
@@ -13158,7 +13158,7 @@
 - **Istilah dan definisi:** Substitusi langsung adalah cara paling sederhana untuk memeriksa hasil akar.
 - **Notasi:** p(z) menyatakan nilai polinomial di titik z.
 - **Persamaan atau metode:** Substitusikan z ke polinomial, hitung dengan i² = −1, lalu periksa hasil nol.
-- **Asumsi dan batas:** Koefisien polinomial real.
+- **Asumsi dan batas:** Koefisien polinomial real, dan nilai z diuji langsung ke polinomial tersebut.
 - **Contoh penerapan:** (1 + i)² − 2(1 + i) + 2 = 2i − 2 − 2i + 2 = 0.
 - **Kesalahan umum:** Menganggap akar yang diperiksa dengan substitusi cukup dilihat dari bagian real saja.
 - **Keterkaitan:** Bab 11 buku ini, Subbab B untuk penyelesaian kuadrat. Bab 12 buku ini, Subbab A untuk akar berpasangan.
@@ -13170,7 +13170,7 @@
 
 **Brief:**
 - **Tujuan:** Memeriksa hasil perkalian atau pembagian dengan modulus sebagai kontrol cepat.
-- **Cakupan:** |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
+- **Cakupan:** pemeriksaan besar hasil dengan |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
 - **Kedalaman:** Untuk z = 3 + 4i dan w = 1 − i, |zw| = 5 · √2 = 5√2.
 - **Istilah dan definisi:** Kontrol modulus membantu mendeteksi kesalahan perhitungan besar.
 - **Notasi:** |z| menyatakan modulus z.
