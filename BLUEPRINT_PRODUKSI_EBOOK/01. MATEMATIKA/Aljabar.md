@@ -19084,7 +19084,7 @@
 
 **Prasyarat:** Polinomial dan faktorisasi dasar dari Buku 03; dasar gelanggang dari Buku 12 membantu tetapi istilah lapangan dan ekstensi diperkenalkan dari definisi.
 
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (lapangan, ekstensi, derajat, polinomial minimal, lapangan pemisah, normalitas, dan separabilitas). Pengayaan: Bab 10 sampai Bab 15 (medan berhingga, siklotomik, konstruksi geometri, dan inseparabilitas), kecuali bila Buku 10 atau Buku 24 memerlukan bab tertentu dari rentang itu.
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (lapangan, ekstensi, derajat, polinomial minimal, lapangan pemisah, normalitas, dan separabilitas). Pengayaan: Bab 10 sampai Bab 15 (medan berhingga, siklotomik, konstruksi geometri, dan inseparabilitas). Bab pengayaan yang dirujuk buku lain adalah Bab 10 (oleh Buku 22 dan 23), Bab 11 (oleh Buku 10 dan 24), Bab 12 (oleh Buku 10), dan Bab 14 (oleh Buku 10); bab-bab itu dibaca bila buku rujukan tersebut dipelajari.
 
 **Tujuan buku:** Memberi alat untuk membangun dan membandingkan ekstensi lapangan melalui derajat dan polinomial minimal.
 
@@ -30605,7 +30605,7 @@
 - **Notasi:** Notasi |x − x̃| untuk galat mutlak dan |x − x̃| / |x| untuk galat relatif, dengan x̃ sebagai hasil hampiran.
 - **Persamaan atau metode:** Tentukan tujuan perhitungan, pilih mode, lalu nyatakan batas galat yang dapat diterima sebelum menghitung.
 - **Asumsi dan batas:** Hasil numerik perlu dilaporkan bersama batas galat dan asumsi presisi yang digunakan. Pembahasan ini tidak mengklaim bahwa salah satu mode selalu lebih baik untuk semua tugas.
-- **Contoh penerapan:** Untuk verifikasi identitas aljabar, pilih mode eksak. Untuk memperkirakan akar pada rentang tertentu, mode numerik dapat digunakan.
+- **Contoh penerapan:** Untuk x² - 4 = (x - 2)(x + 2), mode eksak memberi faktor ini tanpa galat. Untuk akar x³ - 2x - 5 = 0 pada rentang [2, 3], mode numerik memberi akar sekitar 2,09.
 - **Kesalahan umum:** Kesalahan umum adalah memakai mode numerik untuk membuktikan pernyataan yang memerlukan kepastian eksak.
 - **Keterkaitan:** Pengujian keluaran dan reproduksibilitas dibahas pada Bab 15 buku ini sebagai pelengkap pilihan mode.
 
@@ -32285,7 +32285,7 @@
 
 **Posisi dalam seri:** Buku kedua puluh tiga cabang Aljabar, sesudah Buku 22. Buku 03 Bab 7 dan Bab 10, Buku 12 Bab 8 dan Bab 11, serta Buku 16 Bab 2 dan Bab 4 dirujuk sebagai prasyarat dan pembanding.
 
-**Prasyarat:** Buku 03 untuk polinomial dan teorema faktor, Buku 12 untuk ideal dan teorema isomorfisme gelanggang, dan Buku 16 untuk ideal prima, radikal, dan lokalisasi. Eliminasi dan resultan merujuk Buku 21 Bab 9 dan Bab 12. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan.
+**Prasyarat:** Buku 03 untuk polinomial dan teorema faktor, Buku 12 untuk ideal dan teorema isomorfisme gelanggang, dan Buku 16 untuk ideal prima, radikal, dan lokalisasi, serta kalkulus multivariabel dasar (turunan parsial) untuk Bab 9. Eliminasi dan resultan merujuk Buku 21 Bab 9 dan Bab 12. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan.
 
 **Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (persamaan, himpunan aljabar, polinomial multivariabel, ideal, cincin koordinat, Nullstellensatz, komponen irreduksibel, kurva, singularitas, dan pemetaan). Pengayaan: Bab 11 sampai Bab 15 (perpotongan, eliminasi dan resultan, parametrisasi, invarian, dan contoh analisis).
 
@@ -32466,7 +32466,7 @@
 - **Notasi:** Notasi H = V(xy - 1) untuk hiperbola, dan L = V(x - y) untuk garis diagonal.
 - **Persamaan atau metode:** V(xy - 1) atas R terdiri atas dua cabang di kuadran pertama dan ketiga, karena titik (2, 1/2) dan (-2, -1/2) memenuhi persamaan.
 - **Asumsi dan batas:** Pembahasan memakai R atau C sebagai medan dasar; penggunaan Q memberi himpunan titik rasional yang berbeda.
-- **Contoh penerapan:** Titik (1, 1) memenuhi V(x - y) tetapi bukan anggota V(xy - 1) karena 1 · 1 - 1 = 0 tidak sama dengan nol.
+- **Contoh penerapan:** Titik (1, 1) memenuhi V(x - y) dan juga V(xy - 1), karena 1 - 1 = 0 dan 1 · 1 - 1 = 0. Titik (2, 0) tidak memenuhi V(xy - 1) karena 2 · 0 - 1 = -1 tidak sama dengan nol.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap hiperbola xy = 1 sebagai persamaan yang tidak punya titik pada sumbu, padahal ia tidak memotong sumbu.
 - **Keterkaitan:** Contoh ini dipakai untuk memeriksa cincin koordinat pada Bab 5 buku ini.
 
@@ -32928,7 +32928,7 @@
 - **Istilah dan definisi:** Ideal P disebut prima jika P bukan seluruh gelanggang dan f g dalam P berakibat f dalam P atau g dalam P.
 - **Notasi:** Notasi P untuk ideal prima, dan I(X) untuk ideal polinomial dari X.
 - **Persamaan atau metode:** Jika X = V(P) dengan P prima, maka X irreduksibel, karena dekomposisi X = X_1 ∪ X_2 memberi I(X_1) atau I(X_2) yang memuat P.
-- **Asumsi dan batas:** Kesetaraan memerlukan bahwa X tidak kosong dan I(X) dihitung atas K tertutup aljabar agar korespondensi V dan I berlaku.
+- **Asumsi dan batas:** Kesetaraan memerlukan bahwa X tidak kosong. Kesetaraan ini tidak memerlukan K tertutup aljabar; syarat tertutup aljabar baru diperlukan pada Nullstellensatz di Bab 6.
 - **Contoh penerapan:** Untuk P = (y - x^2) dalam K[x, y], P prima karena K[x, y] / P isomorfik dengan K[x] yang merupakan domain, sehingga V(P) irreduksibel.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap setiap ideal yang tidak maksimal pasti prima, padahal ideal prima tidak harus maksimal.
 - **Keterkaitan:** Ideal prima dalam gelanggang umum dibahas pada Buku 16 Bab 2 sebagai prasyarat.
