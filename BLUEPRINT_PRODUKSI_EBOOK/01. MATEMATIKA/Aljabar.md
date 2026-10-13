@@ -20425,8 +20425,8 @@
 - **Tujuan:** Mendefinisikan lapangan perfek sebagai lapangan tempat setiap ekstensi aljabar bersifat separabel, dan memeriksa contohnya.
 - **Cakupan:** Lapangan berkarakteristik nol dan lapangan berhingga adalah perfek; lapangan F_p(t) tidak perfek karena memuat t tanpa akar-p.
 - **Kedalaman:** Pembaca menunjukkan bahwa F_p(t) tidak perfek dengan memperlihatkan bahwa x^p − t inseparabel.
-- **Istilah dan definisi:** Kasus batas ini menjelaskan mengapa inseparabilitas hanya muncul di lapangan tertentu, dan mengapa Frobenius bijektif di lapangan perfek.
-- **Notasi:** Lapangan perfek dinyatakan dengan Frobenius surjektif; istilah ini tidak dipakai untuk lapangan karakteristik nol secara khusus.
+- **Istilah dan definisi:** Kasus batas ini menjelaskan mengapa inseparabilitas hanya muncul di lapangan tertentu, dan mengapa Frobenius bijektif di lapangan perfek karakteristik p.
+- **Notasi:** Untuk karakteristik p, lapangan perfek dinyatakan dengan Frobenius surjektif; untuk karakteristik nol, kriteria Frobenius tidak dipakai, karena setiap lapangan karakteristik nol perfek.
 - **Persamaan atau metode:** Untuk karakteristik p, periksa apakah Frobenius surjektif; bila ya, lapangan perfek, dan semua ekstensi aljabar separabel.
 - **Asumsi dan batas:** Dalam karakteristik p, lapangan perfek ekuivalen dengan Frobenius surjektif; dalam karakteristik nol, setiap lapangan perfek karena setiap polinomial tak tereduksi separabel.
 - **Contoh penerapan:** ℚ, ℝ, F_p, dan lapangan berhingga adalah perfek; F_p(t) tidak.
