@@ -17061,7 +17061,7 @@
 - **Cakupan:** Jika φ(r) = 0 dan s ∈ R, maka φ(sr) = φ(s)φ(r) = 0 dan φ(rs) = 0, sehingga ker φ menyerap perkalian.
 - **Kedalaman:** Kernel dari reduksi ℤ → ℤₙ adalah nℤ, yang merupakan ideal dua sisi dari ℤ.
 - **Istilah dan definisi:** Sifat ini menghubungkan homomorfisme dengan konstruksi hasil bagi pada Bab 9.
-- **Notasi:** ker φ menyatakan kernel homomorfisme φ.
+- **Notasi:** ker φ = {r ∈ R : φ(r) = 0} sebagai ideal dua sisi dari R.
 - **Persamaan atau metode:** Periksa tertutup terhadap penjumlahan, negatif, dan serapan dari kiri serta kanan.
 - **Asumsi dan batas:** φ: R → S homomorfisme gelanggang.
 - **Contoh penerapan:** Untuk ℤ → ℤ₆, 6 ∈ ker φ dan kelipatan 6 juga berada di kernel.
@@ -17700,7 +17700,7 @@
 - **Istilah dan definisi:** Hubungan ini menjembatani teori unit dengan teori ideal dari Buku 12.
 - **Notasi:** (a) menyatakan ideal utama yang dibangkitkan oleh a.
 - **Persamaan atau metode:** Periksa apakah 1 berada dalam (a); bila ya, a unit.
-- **Asumsi dan batas:** R komutatif bersatuan dan a ∈ R.
+- **Asumsi dan batas:** R komutatif bersatuan, dan (a) = R hanya jika a memiliki invers di R.
 - **Contoh penerapan:** Di ℤ[i], (1 + i) ≠ ℤ[i] karena norma 2 bukan 1, sehingga 1 + i bukan unit.
 - **Kesalahan umum:** Menganggap (a) = {a} untuk setiap elemen a.
 - **Keterkaitan:** Buku 12 Bab 8 untuk ideal yang dibangkitkan. Bab 6 buku ini untuk domain ideal utama.
