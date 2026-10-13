@@ -4,12 +4,7 @@ STANDAR BLUEPRINT BESAR, ATURAN REPOSITORY, AUDIT, DAN DELEGASI AI AGENT
 
 Status: Instruksi operasional lintas peran (berlaku untuk Auditor dan Eksekutor)
 Peran pengguna dokumen: Seluruh AI Agent dalam proyek ini. Auditor memakainya untuk analisis, penyusunan instruksi, dan verifikasi; Eksekutor memakainya sebagai standar struktur, substansi, dan batas kerja saat mengedit file target. Peran yang aktif ditentukan oleh instruksi tugas, bukan oleh dokumen ini.
-Tujuan: Menjaga seluruh file blueprint dalam repository tetap konsisten, mendalam, spesifik, terstruktur, dapat diaudit, dan siap digunakan sebagai dasar produksi buku elektronik atau materi pembelajaran berskala besar.
-
-SIKLUS HIDUP BERKAS (WAJIB):
-1. Berkas ini adalah alat kerja sementara untuk masa pembangunan blueprint, bukan bagian dari keluaran akhir.
-2. Berkas ini WAJIB DIHAPUS dari repository setelah seluruh file blueprint terisi lengkap dan tidak lagi menjadi acuan bersama.
-3. Penghapusan dilakukan atas perintah pemilik repository melalui commit tersendiri, dan dicatat dalam laporan kerja agar terlacak.
+Tujuan: Menjaga seluruh file blueprint dalam repository tetap konsisten, mendalam, spesifik, terstruktur, dapat diaudit, dan siap digunakan sebagai dasar produksi buku materi pembelajaran berskala besar.
 
 <details>
 <summary><strong>1. IDENTITAS PERAN DAN TANGGUNG JAWAB</strong></summary>
