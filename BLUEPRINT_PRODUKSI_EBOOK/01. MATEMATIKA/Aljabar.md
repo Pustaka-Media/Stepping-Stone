@@ -16594,7 +16594,7 @@
 <summary><strong>C. Elemen nilpoten</strong></summary>
 
 **Brief:**
-- **Tujuan:** Mendefinisikan elemen nilpoten sebagai a ≠ 0 yang memiliki pangkat bulat positif k dengan aᵏ = 0.
+- **Tujuan:** Mendefinisikan elemen nilpoten sebagai a yang memiliki pangkat bulat positif k dengan aᵏ = 0, termasuk a = 0 dengan indeks 1.
 - **Cakupan:** a adalah nilpoten jika aᵏ = 0 untuk suatu k ≥ 1, dan pangkat terkecil itu disebut indeks nilpotensi.
 - **Kedalaman:** Di ℤ₈, 4² = 16 = 0 sehingga 4 nilpoten dengan indeks 2.
 - **Istilah dan definisi:** Elemen nilpoten tidak dapat berupa unit, dan sering muncul sebagai bukti adanya struktur tidak tereduksi.
@@ -16602,7 +16602,7 @@
 - **Persamaan atau metode:** Hitung a², a³, dan seterusnya sampai diperoleh nol.
 - **Asumsi dan batas:** R gelanggang dengan elemen a.
 - **Contoh penerapan:** Dalam M₂(ℝ), [0 1; 0 0]² = [0 0; 0 0] sehingga matriks itu nilpoten.
-- **Kesalahan umum:** Menganggap nol adalah nilpoten dengan indeks nol.
+- **Kesalahan umum:** Menganggap indeks nilpotensi dapat bernilai nol; indeks terkecil selalu k ≥ 1.
 - **Keterkaitan:** Bab 13 buku ini untuk gelanggang matriks. Bab 3 buku ini, Subbab C untuk pembagi nol.
 
 </details>
@@ -17233,7 +17233,7 @@
 
 **Brief:**
 - **Tujuan:** Mendefinisikan R[x] sebagai himpunan ekspresi Σ aᵢxⁱ dengan hanya berhingga koefisien tak nol.
-- **Cakupan:** R[x] adalah gelanggang dengan penjumlahan koefisien demi koefisien dan perkalian konvolusi, yaitu (Σ aᵢxⁱ)(Σ bⱼxʲ) = Σ(Σ aᵢbⱼ)xᵏ.
+- **Cakupan:** R[x] adalah gelanggang dengan penjumlahan koefisien demi koefisien dan perkalian konvolusi, yaitu (Σᵢ aᵢxⁱ)(Σⱼ bⱼxʲ) = Σₖ(Σ_{i+j=k} aᵢbⱼ)xᵏ, dengan koefisien di luar dukungan berhingga dianggap nol.
 - **Kedalaman:** (x + 1)(x − 1) = x² − 1 di ℤ[x], dengan koefisien x¹ muncul dari 1 · x + x · (−1) = 0.
 - **Istilah dan definisi:** Gelanggang polinomial memperluas gelanggang koefisien dengan elemen baru x.
 - **Notasi:** x menyatakan peubah yang tidak berada di R.
@@ -17369,7 +17369,7 @@
 - **Notasi:** AB = 0 menyatakan hasil kali dua matriks tak nol adalah matriks nol.
 - **Persamaan atau metode:** Cari dua matriks tak nol dengan kolom dan baris yang saling tegak lurus pada entri nol.
 - **Asumsi dan batas:** A, B ∈ M₂(ℝ) tak nol, dan perkalian dihitung dengan aturan baris kali kolom.
-- **Contoh penerapan:** Dari AB = 0 dan A tak nol, B tidak dapat dibatalkan dari persamaan AX = AY.
+- **Contoh penerapan:** Dari AB = 0 dengan A ≠ 0 dan B ≠ 0, ambil X = B dan Y = 0; maka AX = AY tetapi X ≠ Y, sehingga faktor kiri A tidak dapat dibatalkan.
 - **Kesalahan umum:** Menganggap M₂(ℝ) adalah domain karena entrinya adalah bilangan real.
 - **Keterkaitan:** Bab 3 buku ini, Subbab C untuk pembagi nol. Buku 07 Bab 14 untuk kernel dan citra.
 
@@ -17443,7 +17443,7 @@
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal maksimal M sebagai ideal sejati yang tidak termuat secara sejati dalam ideal sejati lain.
 - **Cakupan:** M ≠ R adalah maksimal jika tidak ada ideal J dengan M ⊊ J ⊊ R.
-- **Kedalaman:** Dalam ℤ, pℤ maksimal untuk p prima karena tidak ada bilangan bulat di antara pℤ dan ℤ.
+- **Kedalaman:** Dalam ℤ, pℤ maksimal untuk p prima karena ℤ/pℤ adalah medan, sehingga tidak ada ideal J dengan pℤ ⊊ J ⊊ ℤ.
 - **Istilah dan definisi:** Ideal maksimal memberi bentuk hasil bagi yang menjadi medan.
 - **Notasi:** M menyatakan ideal maksimal.
 - **Persamaan atau metode:** Periksa apakah ada ideal di antara M dan R; bila tidak ada, M maksimal.
@@ -17665,9 +17665,9 @@
 - **Kedalaman:** Di ℤ, 6 dan −6 berasosiasi karena 6 = (−1)(−6); di ℤ[i], 2 dan 2i berasosiasi karena 2i = i · 2.
 - **Istilah dan definisi:** Asosiasi memungkinkan faktorisasi ditulis hanya sampai unit, sehingga bentuknya tunggal.
 - **Notasi:** a ~ b menyatakan a dan b berasosiasi.
-- **Persamaan atau metode:** Periksa apakah rasio a/b merupakan unit; jika ya, a dan b berasosiasi.
-- **Asumsi dan batas:** a, b tak nol dalam gelanggang komutatif bersatuan.
-- **Contoh penerapan:** Di ℤ[i], 3 dan 3 − 3i tidak berasosiasi karena (3 − 3i)/3 = 1 − i bukan unit.
+- **Persamaan atau metode:** Periksa apakah ada unit u dengan a = ub; jika ya, a dan b berasosiasi.
+- **Asumsi dan batas:** a, b tak nol dalam gelanggang komutatif bersatuan R; pembagian oleh nonunit tidak digunakan.
+- **Contoh penerapan:** Di ℤ[i], 3 dan 3 − 3i tidak berasosiasi karena 3 = u(3 − 3i) memberi u = (1 + i)/2 ∉ ℤ[i].
 - **Kesalahan umum:** Menganggap a dan b berasosiasi hanya jika a = b secara harfiah.
 - **Keterkaitan:** Bab 7 buku ini untuk domain faktorisasi unik. Buku 12 Bab 5 untuk grup unit.
 
@@ -17797,7 +17797,7 @@
 - **Notasi:** N menyatakan fungsi norma pada ℤ[√−5].
 - **Persamaan atau metode:** Hitung norma setiap faktor dan periksa apakah norma tersebut dapat sama dengan 2.
 - **Asumsi dan batas:** R = ℤ[√−5] dengan norma N(a + b√−5) = a² + 5b² sebagai alat pemeriksaan.
-- **Contoh penerapan:** Karena N(1 + √−5) = 6 dan N(2) = 4, elemen 1 + √−5 tidak dapat membagi 2 dalam ℤ[√−5].
+- **Contoh penerapan:** Karena N(1 + √−5) = 6 dan N(2) = 4, jika 1 + √−5 = 2γ maka 6 = 4N(γ), mustahil, sehingga 2 tidak membagi 1 + √−5; sebaliknya 2 = (1 + √−5)γ memberi 4 = 6N(γ), juga mustahil. Argumen yang sama berlaku untuk 1 − √−5.
 - **Kesalahan umum:** Menganggap setiap irreduksibel dalam gelanggang bilangan adalah prima.
 - **Keterkaitan:** Bab 13 buku ini, Subbab A untuk ℤ[√−5]. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
 
@@ -18349,13 +18349,13 @@
 <summary><strong>C. Ideal prima dan elemen prima</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menjelaskan bahwa p prima dalam gelanggang komutatif bersatuan jika dan hanya jika (p) adalah ideal prima.
-- **Cakupan:** (p) ideal prima berarti ab ∈ (p) hanya jika a ∈ (p) atau b ∈ (p), yang setara dengan definisi elemen prima.
+- **Tujuan:** Menjelaskan bahwa untuk domain integral R dan p ≠ 0 yang bukan unit, p prima jika dan hanya jika (p) adalah ideal prima.
+- **Cakupan:** (p) ideal prima berarti ab ∈ (p) hanya jika a ∈ (p) atau b ∈ (p), yang setara dengan definisi elemen prima untuk p ≠ 0.
 - **Kedalaman:** Di ℤ, (7) = 7ℤ adalah ideal prima karena 7 adalah prima.
 - **Istilah dan definisi:** Hubungan ini memungkinkan penggunaan teori ideal pada teori faktorisasi.
 - **Notasi:** (p) menyatakan ideal utama yang dibangkitkan oleh p.
 - **Persamaan atau metode:** Periksa definisi ideal prima untuk ideal (p), lalu bandingkan dengan definisi elemen prima.
-- **Asumsi dan batas:** R komutatif bersatuan dan p bukan unit.
+- **Asumsi dan batas:** R domain integral, p ≠ 0, dan p bukan unit; kasus p = 0 dibahas terpisah.
 - **Contoh penerapan:** Di ℤ, (6) = 6ℤ bukan ideal prima karena 2 · 3 ∈ 6ℤ tetapi 2, 3 ∉ 6ℤ.
 - **Kesalahan umum:** Menganggap setiap ideal utama adalah ideal prima.
 - **Keterkaitan:** Buku 12 Bab 14 untuk ideal prima. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
@@ -18853,7 +18853,7 @@
 - **Notasi:** 𝔭 menyatakan ideal yang tidak utama.
 - **Persamaan atau metode:** Periksa apakah generator ideal dapat memiliki norma yang sesuai, lalu simpulkan ketidakmungkinan.
 - **Asumsi dan batas:** R = ℤ[√−5] sebagai gelanggang yang bukan PID, dengan ideal 𝔭 sebagai contoh.
-- **Contoh penerapan:** Jika 𝔭 = (α), maka N(α) membagi gcd(4, 6) = 2; N(α) = 1 membuat 𝔭 = ℤ[√−5], dan N(α) = 2 tidak mungkin.
+- **Contoh penerapan:** Jika 𝔭 = (α), maka N(α) membagi gcd(4, 6) = 2; N(α) = 1 membuat 𝔭 = ℤ[√−5], padahal 1 ∉ 𝔭 (perbandingan koefisien menghasilkan 2(a − b − 3d) = 1, mustahil), dan N(α) = 2 tidak mungkin.
 - **Kesalahan umum:** Menganggap setiap ideal dua generator di ℤ[√−5] adalah utama.
 - **Keterkaitan:** Bab 6 buku ini, Subbab D untuk ideal yang tidak utama. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
 
@@ -18891,7 +18891,7 @@
 <summary><strong>A. Bilangan aljabar dan gelanggang bilangan bulat</strong></summary>
 
 **Brief:**
-- **Tujuan:** Mendefinisikan bilangan aljabar sebagai akar polinomial dengan koefisien bulat dan koefisien utama 1, serta gelanggang bilangan bulatnya.
+- **Tujuan:** Mendefinisikan bilangan aljabar sebagai akar polinomial tak nol berkoefisien rasional, bilangan bulat aljabar sebagai akar polinomial monik berkoefisien bulat, serta gelanggang bilangan bulatnya.
 - **Cakupan:** Gelanggang bilangan bulat dari medan ℚ(√d) dengan d bebas kuadrat adalah ℤ[√d] jika d ≡ 2 atau 3 mod 4.
 - **Kedalaman:** Untuk ℚ(√−5), gelanggang bilangan bulatnya adalah ℤ[√−5], karena −5 ≡ 3 mod 4.
 - **Istilah dan definisi:** Gelanggang bilangan bulat menjadi tempat faktorisasi elemen dibicarakan dalam konteks bilangan aljabar.
@@ -18927,12 +18927,12 @@
 **Brief:**
 - **Tujuan:** Membuktikan bahwa ideal 𝔭 = (2, 1 + √−5) tidak utama di ℤ[√−5].
 - **Cakupan:** Jika 𝔭 = (α), maka N(α) membagi gcd(N(2), N(1 + √−5)) = gcd(4, 6) = 2, sehingga N(α) ∈ {1, 2}.
-- **Kedalaman:** N(α) = 1 berarti α unit dan 𝔭 = ℤ[√−5], yang bertentangan dengan 1 ∉ 𝔭; N(α) = 2 mustahil karena a² + 5b² = 2 tidak memiliki solusi bulat.
+- **Kedalaman:** N(α) = 1 berarti α unit dan 𝔭 = ℤ[√−5], padahal 1 ∉ 𝔭: andaikan 1 = 2(a + b√−5) + (1 + √−5)(c + d√−5) dengan a, b, c, d ∈ ℤ, perbandingan bagian real dan imajiner memberi c = −2b − d dan 2(a − b − 3d) = 1, mustahil. N(α) = 2 mustahil karena a² + 5b² = 2 tidak memiliki solusi bulat.
 - **Istilah dan definisi:** Bukti ini menunjukkan bahwa ℤ[√−5] tidak PID, sejalan dengan Bab 13.
 - **Notasi:** α menyatakan generator yang diandaikan ada.
 - **Persamaan atau metode:** Gunakan sifat norma pembagi dan periksa setiap kemungkinan nilai norma.
 - **Asumsi dan batas:** Andaikan 𝔭 = (α) untuk suatu α ∈ ℤ[√−5].
-- **Contoh penerapan:** Karena 1 ∉ 𝔭, 𝔭 bukan ideal penuh; dan karena tidak ada α dengan N(α) = 2, pengandaian salah.
+- **Contoh penerapan:** N(α) = 1 ditolak karena 1 ∉ 𝔭, dan N(α) = 2 ditolak karena a² + 5b² = 2 tidak memiliki solusi bulat; jadi pengandaian 𝔭 = (α) salah.
 - **Kesalahan umum:** Menganggap ideal 𝔭 utama karena dibangkitkan dua elemen.
 - **Keterkaitan:** Bab 6 buku ini, Subbab D untuk ideal yang tidak utama. Bab 13 buku ini, Subbab D untuk konsekuensi bukan PID.
 
@@ -18960,7 +18960,7 @@
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa faktorisasi unik dalam bentuk ideal lebih umum daripada faktorisasi elemen, dan tidak dibuktikan penuh di buku ini.
-- **Cakupan:** Dalam gelanggang bilangan bulat, ideal nol dan ideal sejati memiliki faktorisasi ideal yang tunggal, tetapi pembuktiannya memerlukan teori yang tidak dibahas di sini.
+- **Cakupan:** Dalam gelanggang bilangan bulat, setiap ideal tak nol dan sejati memiliki faktorisasi ideal prima yang tunggal, tetapi pembuktiannya memerlukan teori yang tidak dibahas di sini.
 - **Kedalaman:** Batas ini membuat pembaca tahu bahwa contoh ℤ[√−5] hanya menunjukkan kegagalan faktorisasi elemen.
 - **Istilah dan definisi:** Pembahasan lanjutan dapat dilanjutkan dengan teori bilangan aljabar pada buku berikutnya.
 - **Notasi:** Faktorisasi ideal menyatakan penulisan ideal sebagai hasil kali ideal prima.
