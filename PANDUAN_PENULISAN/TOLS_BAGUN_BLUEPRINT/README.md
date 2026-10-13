@@ -37,6 +37,7 @@ Executor berhak memperbarui `TOLS_BAGUN_BLUEPRINT` (kode, uji, dan README) tanpa
 ## Riwayat perubahan
 
 - 1.0.0: rilis awal. Spec JSON, validasi, render, parse, run (jalur tulis tunggal), export, scaffold, dan 34 uji.
+- 1.0.1: uji roundtrip Buku 01-15 diperbarui menjadi Buku 01-16, karena Buku 16 sudah kanonik (ditulis ulang dengan paket ini). Tidak ada perubahan kode pemeriksa atau standar minimum.
 
 ## Persyaratan
 
