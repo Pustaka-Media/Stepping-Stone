@@ -4403,707 +4403,1461 @@
 <details>
 <summary><strong>Buku 04: Fungsi Aljabar: Domain, Grafik, Komposisi, dan Invers</strong></summary>
 
-**Fokus:** Fungsi Aljabar — Fungsi polinomial, rasional, akar, nilai mutlak, fungsi potongan, transformasi grafik, operasi, komposisi, bijeksi, invers, dan model.
+**Fokus:** Fungsi sebagai pemetaan: domain, range, notasi dan evaluasi, fungsi linear, kuadrat, rasional, akar, nilai mutlak, dan potongan, transformasi grafik, operasi dan komposisi fungsi, injektivitas, invers, serta model fungsi.
 
-**Level:** Dasar hingga menengah
+**Level:** Menengah
 
-**Prasyarat:** Operasi aljabar dan persamaan elementer; pembacaan grafik Kartesius dasar.
+**Posisi dalam seri:** Buku keempat cabang Aljabar. Buku ini bergantung pada Buku 01 (variabel, ekspresi, dan domain), Buku 02 (persamaan, pertidaksamaan, nilai mutlak, dan syarat akar), serta Buku 03 (polinomial dan akar polinomial). Buku ini menjadi prasyarat langsung bagi Buku 11 (fungsi dan pemetaan dalam teori grup).
 
-**Tujuan buku:** Mengajarkan fungsi sebagai pemetaan yang domain, range, komposisi, dan inversnya dapat dianalisis.
+**Prasyarat:** Konsep variabel, ekspresi, dan domain dari Buku 01 (terutama Bab 1, Bab 4, Bab 10, dan Bab 12); konsep persamaan, pertidaksamaan, dan syarat radikand dari Buku 02 (terutama Bab 6, Bab 9, dan Bab 11); serta polinomial dan akar polinomial dari Buku 03 (terutama Bab 1, Bab 8, dan Bab 14).
 
-**Cakupan:** Fungsi polinomial, rasional, akar, nilai mutlak, fungsi potongan, transformasi grafik, operasi, komposisi, bijeksi, invers, dan model.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 12 merupakan jalur inti. Bab 13 sampai Bab 15 merupakan pengayaan terarah: pembatasan domain untuk invers, grafik invers, dan model fungsi. Subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
 
-**Batas cakupan:** Tidak membahas kalkulus, fungsi kompleks sebagai teori analitik, atau ruang fungsi abstrak.
+**Tujuan buku:** Membangun kebiasaan membaca fungsi sebagai pemetaan dengan domain dan range yang eksplisit, lalu menggunakannya untuk grafik, komposisi, dan invers dengan syarat yang sah.
 
-**Hasil belajar:** Membedakan domain, kodomain, dan range; mengevaluasi dan merepresentasikan fungsi; menentukan domain fungsi rasional/akar; menyusun komposisi; menguji injektivitas dan membangun invers dengan pembatasan domain.
+**Cakupan:** Notasi dan evaluasi fungsi; domain dan range; fungsi linear, kuadrat, rasional, akar, nilai mutlak, dan potongan; transformasi grafik; operasi aritmetika dan komposisi fungsi; injektivitas; invers, pembatasan domain, dan grafik invers; model fungsi sederhana.
 
-**Pola evaluasi:** Nilai domain/range, komposisi, pembuktian injektivitas/bijektivitas, dan interpretasi grafik.
+**Batas cakupan:** Tidak membahas limit, turunan, dan kekontinuan; fungsi eksponensial, logaritma, dan trigonometri; sistem persamaan dengan beberapa variabel (Buku 05); fungsi dengan lebih dari satu peubah; serta relasi umum yang bukan fungsi.
 
+**Hasil belajar:** Menentukan domain dan range dari rumus; mengevaluasi dan menyusun fungsi; menggambarkan transformasi grafik; menentukan komposisi beserta domainnya; menurunkan invers pada domain yang sah; membaca grafik invers sebagai pencerminan terhadap garis y = x; memodelkan situasi sederhana dengan fungsi.
+
+**Pola evaluasi:** Tulis domain sebelum rumus, periksa hasil dengan nilai uji, nyatakan domain dan range invers, dan verifikasi invers dengan komposisi.
+
 <details>
-<summary><strong>Bab 1: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
+<summary><strong>Bab 1: Fungsi sebagai pemetaan: domain, kodomain, dan range</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi sebagai pemetaan dan aturan korespondensi” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi sebagai pemetaan dan aturan korespondensi”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Fungsi sebagai aturan yang memasangkan setiap anggota domain tepat satu nilai, serta pembedaan domain, kodomain, dan range.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi sebagai pemetaan dan aturan korespondensi”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menguji apakah sebuah relasi merupakan fungsi, menyebut domain dan kodomain, dan menentukan range dari rumus atau grafik sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi sebagai pemetaan dan aturan korespondensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pengertian dasar dan pembacaan range. Notasi f(x) dan evaluasi dibahas di Bab 2; grafik transformasi di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
+<summary><strong>A. Fungsi sebagai aturan satu nilai keluaran</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Fungsi sebagai pemetaan dan aturan korespondensi” dalam Fungsi Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa fungsi memasangkan setiap anggota domain tepat satu nilai di kodomain.
+- **Cakupan:** Syarat satu nilai keluaran per masukan; contoh relasi yang bukan fungsi; perbedaan relasi dan fungsi.
+- **Kedalaman:** Uji definisi pada himpunan pasangan terurut kecil dan pada rumus sederhana; tanpa teori relasi umum.
+- **Istilah dan definisi:** Fungsi, relasi, domain, kodomain, dan pemetaan. Fungsi adalah relasi yang setiap anggota domainnya memiliki tepat satu pasangan.
+- **Notasi:** f: A → B menyatakan fungsi f dari himpunan A ke himpunan B; x ∈ A adalah masukan dan f(x) ∈ B adalah keluaran.
+- **Persamaan atau metode:** Untuk tabel, periksa setiap masukan muncul paling banyak sekali. Untuk rumus, substitusi setiap masukan dan pastikan hasilnya tunggal.
+- **Asumsi dan batas:** Domain dan kodomain diberikan secara eksplisit; nilai keluaran diambil dari bilangan real kecuali disebut lain.
+- **Contoh penerapan:** Tabel {(1, 2), (2, 4), (1, 3)} bukan fungsi karena masukan 1 memiliki dua keluaran, 2 dan 3. Rumus f(x) = 2x memberikan fungsi dari ℝ ke ℝ.
+- **Kesalahan umum:** Menganggap setiap rumus pasti fungsi tanpa memeriksa setiap masukan dalam domain; menyebut relasi x² + y² = 1 sebagai fungsi tanpa membatasi cabangnya.
+- **Keterkaitan:** Bab 2 Subbab A untuk notasi f(x). Buku 02 Bab 1 untuk makna himpunan solusi sebagai himpunan nilai.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
+<summary><strong>B. Domain, kodomain, dan range</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Fungsi sebagai pemetaan dan aturan korespondensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan domain, kodomain, dan range, lalu menyebut ketiganya untuk fungsi yang diberikan.
+- **Cakupan:** Makna domain dan kodomain; range sebagai himpunan keluaran nyata; notasi himpunan untuk ketiganya.
+- **Kedalaman:** Penentuan domain dan range dari rumus sederhana dengan argumen kuadrat; penjelasan tanpa pembuktian formal.
+- **Istilah dan definisi:** Domain adalah himpunan semua masukan yang sah. Kodomain adalah himpunan yang memuat semua keluaran yang mungkin. Range adalah himpunan semua f(x) untuk x di domain.
+- **Notasi:** dom f, cod f, dan ran f untuk domain, kodomain, dan range. Dalam buku ini domain implisit adalah ℝ jika tidak disebut.
+- **Persamaan atau metode:** Untuk f(x) = x², range ditemukan dengan menyadari bahwa x² tidak pernah negatif dan setiap nilai nonnegatif tercapai.
+- **Asumsi dan batas:** Domain implisit diambil sebagai himpunan bilangan real yang membuat rumus terdefinisi, kecuali konteks menyatakan lain.
+- **Contoh penerapan:** f: ℝ → ℝ, f(x) = x² memiliki kodomain ℝ dan range [0, ∞). Nilai −4 berada di kodomain tetapi bukan di range.
+- **Kesalahan umum:** Menyamakan range dengan kodomain; menulis range sebagai ℝ untuk f(x) = x² padahal nilai negatif tidak tercapai.
+- **Keterkaitan:** Subbab A untuk definisi fungsi. Buku 02 Bab 1 untuk himpunan solusi dan notasi himpunan.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
+<summary><strong>C. Range dari rumus dan dari nilai pada domain terbatas</strong></summary>
 
-**Brief:** Susun alur metode untuk “Fungsi sebagai pemetaan dan aturan korespondensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan range fungsi sederhana pada domain tertutup dengan membandingkan nilai ujung dan titik puncak.
+- **Cakupan:** Range pada domain tertutup dan terbuka; nilai maksimum dan minimum fungsi kuadrat; range sebagai interval.
+- **Kedalaman:** Penentuan range dari titik ujung dan titik puncak pada fungsi kuadrat sederhana; tanpa turunan.
+- **Istilah dan definisi:** Range adalah himpunan semua nilai f(x) untuk x dalam domain. Pada domain tertutup dan fungsi kontinu sederhana, range berupa interval.
+- **Notasi:** Interval [a, b] untuk nilai antara a dan b termasuk ujungnya. Titik puncak dinyatakan sebagai (h, k) pada f(x) = a(x − h)² + k.
+- **Persamaan atau metode:** Tulis rumus dalam bentuk puncak, cek nilai di ujung domain, lalu bandingkan dengan nilai puncak bila termasuk domain.
+- **Asumsi dan batas:** Domain yang diberikan sebagai interval tertutup. Untuk domain terbuka, ujung tidak dihitung kecuali dijelaskan secara eksplisit.
+- **Contoh penerapan:** f(x) = x² − 4x + 1 = (x − 2)² − 3 pada [0, 3]: nilai ujung f(0) = 1 dan f(3) = −2, titik puncak x = 2 memberi −3. Range = [−3, 1].
+- **Kesalahan umum:** Hanya menghitung nilai ujung dan melupakan titik puncak di dalam domain; menulis range sebagai [−2, 1] tanpa mempertimbangkan −3.
+- **Keterkaitan:** Bab 3 Subbab B untuk fungsi kuadrat. Buku 03 Bab 14 Subbab A untuk perilaku ujung polinomial.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
+<summary><strong>D. Uji garis vertikal dan fungsi dari grafik</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Fungsi sebagai pemetaan dan aturan korespondensi” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan dari grafik apakah suatu kurva merupakan fungsi.
+- **Cakupan:** Uji garis vertikal pada grafik; hubungan grafik dengan syarat satu keluaran; pembacaan grafik dari titik-titik.
+- **Kedalaman:** Pembacaan grafik fungsi polinomial dan rasional sederhana secara visual dan aljabar.
+- **Istilah dan definisi:** Uji garis vertikal menyatakan bahwa grafik fungsi memotong setiap garis vertikal paling banyak sekali.
+- **Notasi:** Pasangan terurut (x, y) pada grafik. Garis vertikal dinyatakan sebagai x = c.
+- **Persamaan atau metode:** Gambar atau bayangkan garis x = c untuk setiap c. Jika ada c yang memotong grafik di dua titik atau lebih, grafik bukan fungsi.
+- **Asumsi dan batas:** Grafik diberikan dalam bidang Kartesius dengan skala yang sama pada kedua sumbu.
+- **Contoh penerapan:** Lingkaran x² + y² = 1 bukan fungsi karena x = 0 memberi y = 1 dan y = −1. Setengah lingkaran atas, y = √(1 − x²), adalah fungsi.
+- **Kesalahan umum:** Memakai uji garis mendatar sebagai uji fungsi; menyimpulkan bahwa setiap grafik dengan bentuk melengkung bukan fungsi.
+- **Keterkaitan:** Subbab A untuk definisi satu nilai keluaran. Bab 10 untuk uji garis mendatar pada injektivitas.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Fungsi sebagai pemetaan dan aturan korespondensi</strong></summary>
+<summary><strong>E. Kasus batas: fungsi konstan dan domain yang sempit</strong></summary>
 
-**Brief:** Uji “Fungsi sebagai pemetaan dan aturan korespondensi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain dan range pada kasus khusus, yaitu fungsi konstan dan domain satu titik.
+- **Cakupan:** Fungsi konstan; domain satu titik; himpunan kosong sebagai domain.
+- **Kedalaman:** Pemeriksaan definisi pada kasus yang tampak ganjil; tanpa perluasan ke relasi umum.
+- **Istilah dan definisi:** Fungsi konstan adalah fungsi yang memberi nilai keluaran sama untuk setiap masukan dalam domain.
+- **Notasi:** f(x) = c untuk konstanta c. Himpunan {c} menyatakan range satu nilai.
+- **Persamaan atau metode:** Pada fungsi konstan, range selalu himpunan satu anggota. Pada domain satu titik, fungsi apa pun memenuhi syarat fungsi.
+- **Asumsi dan batas:** Domain tidak kosong. Fungsi dengan domain kosong tidak memiliki nilai dan biasanya tidak dibahas.
+- **Contoh penerapan:** f(x) = 5 pada domain ℝ memiliki range {5}. Fungsi g dengan domain {2} dan g(2) = 7 adalah fungsi, dengan range {7}.
+- **Kesalahan umum:** Menganggap fungsi konstan tidak memiliki range; menyimpulkan bahwa domain satu titik membuat fungsi tidak sah.
+- **Keterkaitan:** Subbab B untuk domain dan range. Bab 8 Subbab A untuk operasi fungsi konstan.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Domain, kodomain, dan range</strong></summary>
+<summary><strong>Bab 2: Notasi fungsi, evaluasi, dan pembentukan rumus dari tabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain, kodomain, dan range” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain, kodomain, dan range”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Notasi f(x), evaluasi fungsi pada ekspresi, dan pembentukan rumus dari pola tabel.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain, kodomain, dan range”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat mengevaluasi fungsi pada bilangan dan ekspresi, membedakan f(a + h) dari f(a) + f(h), dan menyusun rumus dari pola nilai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Domain, kodomain, dan range” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Notasi, evaluasi, dan rumus dari data. Definisi fungsi dan domain dibahas di Bab 1; operasi aljabar pada fungsi di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Domain, kodomain, dan range</strong></summary>
+<summary><strong>A. Notasi f(x) dan makna nama fungsi</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Domain, kodomain, dan range” dalam Fungsi Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca notasi f(x) dan membedakan nama fungsi dari variabel masukan.
+- **Cakupan:** Arti f(x) sebagai keluaran; nama fungsi lain seperti g dan h; perbedaan f(x) dengan perkalian f dan x.
+- **Kedalaman:** Pembacaan simbol dan pemeriksaan nilai pada bilangan konkret; tanpa domain bersyarat yang rumit.
+- **Istilah dan definisi:** Nama fungsi adalah lambang f, g, atau h. Nilai keluaran pada masukan x dinyatakan sebagai f(x).
+- **Notasi:** f(x) dibaca “f dari x”. f(a + h) berarti rumus f dengan x diganti a + h.
+- **Persamaan atau metode:** Tulis rumus f, ganti x dengan argumen yang diberikan dalam tanda kurung, lalu sederhanakan.
+- **Asumsi dan batas:** Argumen dianggap bilangan atau ekspresi aljabar yang berada dalam domain f.
+- **Contoh penerapan:** Untuk f(x) = x², f(a + h) = a² + 2ah + h², sedangkan f(a) + f(h) = a² + h². Keduanya tidak sama bila ah ≠ 0.
+- **Kesalahan umum:** Menguraikan f(a + h) menjadi f(a) + f(h) seperti operasi linear; lupa suku silang 2ah.
+- **Keterkaitan:** Subbab B untuk evaluasi. Buku 01 Bab 4 Subbab A untuk prosedur substitusi dengan tanda kurung.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Domain, kodomain, dan range</strong></summary>
+<summary><strong>B. Evaluasi fungsi pada ekspresi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Domain, kodomain, dan range” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengevaluasi fungsi pada bilangan, variabel lain, atau ekspresi yang memuat variabel.
+- **Cakupan:** Substitusi ekspresi ke dalam rumus; evaluasi f(a + b), f(−x), dan f(x²).
+- **Kedalaman:** Penyederhanaan bertahap dengan sifat distributif; contoh pada polinomial dan pecahan sederhana.
+- **Istilah dan definisi:** Evaluasi f pada a berarti mengganti x dengan a dalam rumus f, lalu menghitung hasilnya.
+- **Notasi:** f(a), f(t), f(x + 1), dan f(2t) menyatakan nilai fungsi pada argumen yang ditulis di dalam kurung.
+- **Persamaan atau metode:** Ganti setiap x dengan argumen dalam kurung, kalikan koefisien, lalu kumpulkan suku sejenis.
+- **Asumsi dan batas:** Rumus fungsi diketahui dan berlaku untuk semua argumen dalam domain.
+- **Contoh penerapan:** Untuk g(x) = 3x − 4: g(2t) = 6t − 4 dan g(x + 1) = 3(x + 1) − 4 = 3x − 1.
+- **Kesalahan umum:** Lupa tanda kurung saat mengganti, misalnya menulis g(x + 1) = 3x + 1 dengan mengabaikan kurung.
+- **Keterkaitan:** Subbab A untuk notasi. Buku 01 Bab 9 Subbab B untuk perkalian monomial dengan polinomial.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Domain, kodomain, dan range</strong></summary>
+<summary><strong>C. Menyusun rumus fungsi dari tabel nilai</strong></summary>
 
-**Brief:** Susun alur metode untuk “Domain, kodomain, dan range”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menemukan rumus fungsi linear dari beberapa pasangan nilai dan memverifikasinya.
+- **Cakupan:** Pola selisih tetap dan selisih kuadrat pada tabel; rumus linear dan kuadrat dari tiga titik.
+- **Kedalaman:** Pencocokan pola dari tabel kecil; tiga titik untuk fungsi kuadrat dan verifikasi pada titik keempat.
+- **Istilah dan definisi:** Gradien m adalah perbandingan selisih keluaran dan selisih masukan yang tetap. Titik potong c adalah f(0).
+- **Notasi:** f(x) = mx + c dengan m dan c konstanta. Pasangan (x₁, y₁) dan (x₂, y₂) dipakai untuk menentukan m.
+- **Persamaan atau metode:** Hitung m = (y₂ − y₁)/(x₂ − x₁), lalu c = y₁ − m x₁, kemudian verifikasi untuk semua baris tabel.
+- **Asumsi dan batas:** Tabel berasal dari fungsi linear. Jika selisih tidak tetap, rumus linear tidak berlaku.
+- **Contoh penerapan:** Tabel x = 0, 1, 2 dengan f = 1, 3, 5: m = 2 dan c = 1 sehingga f(x) = 2x + 1. Nilai x = 3 memberi f(3) = 7.
+- **Kesalahan umum:** Menyimpulkan rumus linear dari dua baris saja tanpa memeriksa baris ketiga; menghitung selisih terbalik sehingga gradien berubah tanda.
+- **Keterkaitan:** Bab 3 Subbab A untuk fungsi linear. Buku 02 Bab 3 untuk persamaan linear satu variabel.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Domain, kodomain, dan range</strong></summary>
+<summary><strong>D. Hasil bagi selisih (difference quotient) sebagai pola evaluasi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Domain, kodomain, dan range” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyederhanakan bentuk (f(x + h) − f(x))/h untuk fungsi polinomial sederhana.
+- **Cakupan:** Rumus (f(x + h) − f(x))/h; penyederhanaan dengan pembatalan h; makna gradien garis sekan.
+- **Kedalaman:** Penghitungan aljabar pada polinomial dan fungsi kuadrat; tanpa limit h mendekati nol.
+- **Istilah dan definisi:** Hasil bagi selisih adalah ekspresi (f(x + h) − f(x))/h untuk h ≠ 0.
+- **Notasi:** Hasil bagi selisih dinotasikan dengan Δf/h pada titik x, dengan h ≠ 0.
+- **Persamaan atau metode:** Jabarkan f(x + h), kurangkan f(x), bagi dengan h, dan batalkan faktor h yang tersisa.
+- **Asumsi dan batas:** h ≠ 0 agar pembagian terdefinisi. Pembahasan batas ketika h mendekati nol dilakukan di buku kalkulus.
+- **Contoh penerapan:** Untuk f(x) = x²: (f(x + h) − f(x))/h = (2xh + h²)/h = 2x + h untuk h ≠ 0.
+- **Kesalahan umum:** Membatalkan h pada suku yang tidak mengandung h; lupa mengalikan 2 pada suku silang 2xh.
+- **Keterkaitan:** Subbab A untuk f(a + h). Buku 01 Bab 4 Subbab C untuk substitusi pada pecahan dan pangkat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Domain, kodomain, dan range</strong></summary>
+<summary><strong>E. Kasus batas: evaluasi di luar domain</strong></summary>
 
-**Brief:** Uji “Domain, kodomain, dan range” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali kapan nilai fungsi tidak terdefinisi dan menuliskannya dengan benar.
+- **Cakupan:** Nilai yang tidak terdefinisi; penyebut nol dan radikand negatif; penulisan hasil tidak terdefinisi.
+- **Kedalaman:** Pemeriksaan syarat domain sebelum evaluasi; tanpa mengganti nilai tak terdefinisi dengan nilai pengganti.
+- **Istilah dan definisi:** Nilai tidak terdefinisi berarti argumen berada di luar domain fungsi, sehingga f(argumen) tidak memiliki nilai.
+- **Notasi:** f(c) tidak terdefinisi dinyatakan dengan c ∉ dom f.
+- **Persamaan atau metode:** Periksa penyebut dan radikand dari rumus sebelum mengganti. Jika syarat gagal, nyatakan bahwa f(c) tidak terdefinisi.
+- **Asumsi dan batas:** Domain alami diambil dari rumus. Domain yang diberikan secara eksplisit lebih sempit dapat membuat syarat tambahan.
+- **Contoh penerapan:** f(x) = 1/(x − 2) tidak terdefinisi di x = 2. g(x) = √(x − 3) tidak terdefinisi untuk x = 1 karena radikand negatif.
+- **Kesalahan umum:** Menulis f(2) = 0 untuk f(x) = 1/(x − 2) karena penyebut nol dianggap menghasilkan nol.
+- **Keterkaitan:** Bab 4 Subbab A untuk syarat penyebut. Bab 5 Subbab A untuk syarat radikand.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Notasi fungsi dan evaluasi nilai</strong></summary>
+<summary><strong>Bab 3: Fungsi linear dan fungsi kuadrat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Notasi fungsi dan evaluasi nilai” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Notasi fungsi dan evaluasi nilai”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Fungsi linear dengan gradien dan titik potong, serta fungsi kuadrat dengan bentuk umum, bentuk puncak, dan akar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Notasi fungsi dan evaluasi nilai”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat membaca gradien, titik potong, dan puncak dari rumus, lalu menggambarkan sketsa grafik dan menafsirkan perubahan pada fungsi linear dan kuadrat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Notasi fungsi dan evaluasi nilai” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Fungsi derajat satu dan dua. Fungsi polinomial derajat tinggi dibahas di Bab 4 dan Buku 03; fungsi rasional di Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Notasi fungsi dan evaluasi nilai</strong></summary>
+<summary><strong>A. Fungsi linear: gradien dan titik potong</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Notasi fungsi dan evaluasi nilai” dalam Fungsi Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca gradien dan titik potong dari f(x) = mx + c, lalu menggambar grafiknya.
+- **Cakupan:** Gradien dari dua titik; titik potong sumbu; bentuk y = mx + c; sifat naik dan turun garis.
+- **Kedalaman:** Penghitungan gradien dan titik potong dari dua titik; pembacaan grafik garis lurus.
+- **Istilah dan definisi:** Gradien m menyatakan kenaikan f untuk kenaikan x sebesar satu satuan. Titik potong sumbu-y adalah (0, c).
+- **Notasi:** f(x) = mx + c; titik potong sumbu-x dinyatakan sebagai (−c/m, 0) untuk m ≠ 0.
+- **Persamaan atau metode:** Untuk titik potong sumbu-x, selesaikan mx + c = 0. Untuk titik potong sumbu-y, hitung f(0) = c.
+- **Asumsi dan batas:** Fungsi linear dengan m ≠ 0 memiliki tepat satu titik potong sumbu-x. Untuk m = 0 fungsi konstan.
+- **Contoh penerapan:** f(x) = −2x + 6: gradien −2, titik potong sumbu-y (0, 6), titik potong sumbu-x (3, 0).
+- **Kesalahan umum:** Tertukar antara gradien dan titik potong; menulis titik potong sumbu-x sebagai (c/m, 0) tanpa tanda minus.
+- **Keterkaitan:** Subbab C Bab 2 untuk menyusun rumus dari tabel. Buku 02 Bab 11 untuk pertidaksamaan linear dan interval solusi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Notasi fungsi dan evaluasi nilai</strong></summary>
+<summary><strong>B. Fungsi kuadrat: bentuk umum dan bentuk puncak</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Notasi fungsi dan evaluasi nilai” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengubah f(x) = ax² + bx + c menjadi bentuk puncak dan membaca titik puncak serta arah pembukaan.
+- **Cakupan:** Bentuk ax² + bx + c dan a(x − h)² + k; titik puncak; sumbu simetri; arah bukaan parabola.
+- **Kedalaman:** Pelengkapan kuadrat sampai bentuk puncak; penafsiran grafik tanpa turunan.
+- **Istilah dan definisi:** Titik puncak (h, k) dengan h = −b/(2a) dan k = f(h). Sumbu simetri adalah garis x = h.
+- **Notasi:** f(x) = a(x − h)² + k adalah bentuk puncak. Puncak dinyatakan sebagai (h, k).
+- **Persamaan atau metode:** Hitung h = −b/(2a), lalu k = f(h). Atau selesaikan pelengkapan kuadrat dan bandingkan dengan bentuk puncak.
+- **Asumsi dan batas:** a ≠ 0. Jika a > 0 parabola terbuka ke atas dan puncak adalah titik minimum; jika a < 0 terbuka ke bawah.
+- **Contoh penerapan:** f(x) = x² − 4x + 1 = (x − 2)² − 3: puncak (2, −3), terbuka ke atas, sumbu simetri x = 2.
+- **Kesalahan umum:** Menyalin bentuk puncak dengan tanda h terbalik, misalnya menulis (x + 2)² untuk puncak di x = 2.
+- **Keterkaitan:** Buku 02 Bab 7 Subbab B untuk melengkapkan kuadrat. Subbab C Bab 3 untuk akar fungsi kuadrat.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Notasi fungsi dan evaluasi nilai</strong></summary>
+<summary><strong>C. Akar fungsi kuadrat dan diskriminan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Notasi fungsi dan evaluasi nilai”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan jumlah titik potong sumbu-x dari fungsi kuadrat menggunakan diskriminan.
+- **Cakupan:** Rumus kuadrat; diskriminan sebagai penentu banyak akar real; hubungan akar dengan titik potong sumbu-x.
+- **Kedalaman:** Penghitungan akar dan diskriminan untuk koefisien bilangan bulat; rumus diterapkan tanpa penurunan.
+- **Istilah dan definisi:** Akar fungsi kuadrat adalah nilai x dengan f(x) = 0. Diskriminan D = b² − 4ac menentukan jumlah akar real.
+- **Notasi:** Akar real x₁, x₂ dinyatakan sebagai (−b ± √D)/(2a) untuk D ≥ 0.
+- **Persamaan atau metode:** Hitung D. Jika D > 0, dua titik potong sumbu-x; D = 0, satu titik singgung; D < 0, tidak ada titik potong sumbu-x.
+- **Asumsi dan batas:** Koefisien a, b, c real dan a ≠ 0.
+- **Contoh penerapan:** f(x) = x² − 5x + 6 memiliki D = 1 sehingga dua akar x = 2 dan x = 3. f(x) = x² + 1 memiliki D = −4 dan tidak memotong sumbu-x.
+- **Kesalahan umum:** Menganggap D < 0 berarti fungsi tidak memiliki titik potong sama sekali, padahal titik potong sumbu-y tetap ada.
+- **Keterkaitan:** Buku 02 Bab 7 Subbab D untuk diskriminan persamaan kuadrat. Buku 03 Bab 9 Subbab D untuk kuadrat tak tereduksi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Notasi fungsi dan evaluasi nilai</strong></summary>
+<summary><strong>D. Fungsi kuadrat dalam bentuk faktor</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Notasi fungsi dan evaluasi nilai” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis fungsi kuadrat sebagai hasil kali faktor linear bila akar real tersedia, lalu membaca titik potong dari bentuk itu.
+- **Cakupan:** Bentuk a(x − x₁)(x − x₂); penentuan koefisien dari akar dan satu titik lain pada grafik.
+- **Kedalaman:** Penentuan a dari satu titik tambahan dan pemeriksaan dengan ekspansi kembali ke bentuk umum.
+- **Istilah dan definisi:** x₁ dan x₂ adalah akar real. Bentuk faktor menyatakan f sebagai a dikali hasil kali dua faktor linear.
+- **Notasi:** f(x) = a(x − x₁)(x − x₂) dengan a ≠ 0 dan x₁, x₂ real.
+- **Persamaan atau metode:** Cari akar, tulis bentuk faktor dengan a tak diketahui, lalu substitusi titik (p, q) untuk mencari a.
+- **Asumsi dan batas:** Bentuk faktor hanya tersedia bila D ≥ 0. Untuk D < 0 digunakan bentuk puncak.
+- **Contoh penerapan:** Fungsi dengan akar 1 dan 3 melalui titik (2, −2): f(x) = a(x − 1)(x − 3); f(2) = a(1)(−1) = −a = −2 sehingga a = 2 dan f(x) = 2(x − 1)(x − 3).
+- **Kesalahan umum:** Lupa mengganti tanda akar; menulis akar 1 sebagai faktor (x + 1). Menentukan a tanpa substitusi titik tambahan.
+- **Keterkaitan:** Bab 7 Subbab A untuk akar. Buku 03 Bab 9 Subbab B untuk faktorisasi atas bilangan real.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Notasi fungsi dan evaluasi nilai</strong></summary>
+<summary><strong>E. Kasus batas: fungsi kuadrat yang merosot menjadi linear</strong></summary>
 
-**Brief:** Uji “Notasi fungsi dan evaluasi nilai” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali kapan koefisien kuadrat nol dan fungsi tidak lagi kuadrat.
+- **Cakupan:** Fungsi yang merosot menjadi linear; a = 0; pemeriksaan syarat sebelum rumus puncak atau diskriminan.
+- **Kedalaman:** Pemeriksaan koefisien utama sebelum memilih rumus; perbandingan dua model pada contoh konkret.
+- **Istilah dan definisi:** Fungsi kuadrat mensyaratkan a ≠ 0. Jika a = 0, fungsi menjadi linear dengan gradien b.
+- **Notasi:** ax² + bx + c dengan a ≠ 0 dinamakan fungsi kuadrat.
+- **Persamaan atau metode:** Sebelum memakai rumus puncak, periksa a. Jika a = 0, gunakan metode fungsi linear dari Subbab A.
+- **Asumsi dan batas:** Rumus puncak dan diskriminan hanya berlaku untuk a ≠ 0.
+- **Contoh penerapan:** f(x) = 0·x² + 3x − 6 adalah fungsi linear dengan gradien 3 dan akar x = 2. Rumus puncak tidak dapat diterapkan.
+- **Kesalahan umum:** Membagi dengan a = 0 dalam rumus −b/(2a); menganggap setiap rumus kuadrat berlaku untuk fungsi linear.
+- **Keterkaitan:** Subbab A untuk fungsi linear. Buku 02 Bab 7 Subbab E untuk kasus koefisien utama nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
+<summary><strong>Bab 4: Fungsi rasional, domain penyebut, dan asimtot</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi tabel, rumus, grafik, dan diagram” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Representasi tabel, rumus, grafik, dan diagram”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Fungsi rasional sebagai hasil bagi dua polinomial, domainnya, lubang, dan asimtot.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Representasi tabel, rumus, grafik, dan diagram”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menentukan domain fungsi rasional, membedakan asimtot tegak dari lubang, dan menentukan asimtot datar dari perbandingan derajat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Representasi tabel, rumus, grafik, dan diagram” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Fungsi rasional sederhana dengan penyebut polinomial. Fungsi akar dibahas di Bab 5. Asimtot miring dan grafik lengkap fungsi rasional tidak dibahas di buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
+<summary><strong>A. Domain fungsi rasional</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Representasi tabel, rumus, grafik, dan diagram” dalam Fungsi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain fungsi rasional dengan mengecualikan nilai penyebut nol.
+- **Cakupan:** Penyebut nol; pengecualian akar penyebut; notasi domain dengan himpunan ℝ dikurangi titik.
+- **Kedalaman:** Penyelesaian penyebut berbentuk polinomial derajat rendah; tanpa aljabar polinomial lanjut.
+- **Istilah dan definisi:** Fungsi rasional adalah f(x) = p(x)/q(x) dengan p dan q polinomial dan q(x) bukan polinomial nol.
+- **Notasi:** Domain dinyatakan sebagai ℝ \ {c} untuk penyebut dengan akar c, atau sebagai ℝ bila penyebut tidak punya akar real.
+- **Persamaan atau metode:** Selesaikan q(x) = 0. Semua akar real q dikeluarkan dari ℝ.
+- **Asumsi dan batas:** Domain implisit ℝ. Pembatalan faktor tidak mengubah domain asal kecuali dinyatakan.
+- **Contoh penerapan:** f(x) = (x + 1)/(x − 2) memiliki domain ℝ \ {2}. g(x) = 1/(x² + 1) memiliki domain ℝ.
+- **Kesalahan umum:** Menganggap domain hanya mengecualikan akar pembilang; atau menghapus faktor penyebut tanpa mencatat pengecualiannya.
+- **Keterkaitan:** Buku 01 Bab 10 Subbab C dan Buku 01 Bab 12 untuk syarat penyebut tidak nol. Buku 02 Bab 8 untuk syarat domain persamaan rasional.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
+<summary><strong>B. Asimtot tegak</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Representasi tabel, rumus, grafik, dan diagram” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan asimtot tegak sebagai garis x = c ketika penyebut nol dan pembilang tidak nol di c.
+- **Cakupan:** Garis x = c pada akar penyebut yang tidak dibatalkan pembilang; perilaku grafik di kiri dan kanan garis.
+- **Kedalaman:** Pembacaan asimtot dari penyebut dan pembilang; uji tanda dilakukan di sekitar garis asimtot.
+- **Istilah dan definisi:** Asimtot tegak adalah garis x = c saat |f(x)| menjadi tak hingga ketika x mendekati c.
+- **Notasi:** Asimtot tegak dinyatakan sebagai x = c.
+- **Persamaan atau metode:** Faktorkan penyebut dan pembilang, batalkan faktor persekutuan, lalu tentukan akar penyebut yang tersisa.
+- **Asumsi dan batas:** Pembatalan dilakukan hanya pada faktor yang sama di pembilang dan penyebut. Faktor yang dibatalkan menjadi lubang, bukan asimtot.
+- **Contoh penerapan:** f(x) = (x + 1)/(x − 2) memiliki asimtot tegak x = 2 karena pembilang 3 tidak nol di x = 2.
+- **Kesalahan umum:** Menyatakan setiap akar penyebut sebagai asimtot tanpa memeriksa pembilang; kesalahan ini menghasilkan lubang yang disangka asimtot.
+- **Keterkaitan:** Subbab C untuk lubang. Subbab D untuk asimtot datar.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
+<summary><strong>C. Lubang akibat faktor persekutuan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Representasi tabel, rumus, grafik, dan diagram”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali lubang pada grafik fungsi rasional dan menentukan koordinat lubang.
+- **Cakupan:** Faktor yang dibatalkan; titik yang hilang dari grafik; bentuk sederhana dengan syarat domain asal.
+- **Kedalaman:** Pembatalan faktor linear; penentuan koordinat lubang dari bentuk sederhana.
+- **Istilah dan definisi:** Lubang adalah titik (c, g(c)) ketika faktor (x − c) dibatalkan dari pembilang dan penyebut, dengan g hasil penyederhanaan.
+- **Notasi:** Lubang di x = c dinyatakan sebagai titik (c, g(c)); fungsi asal tidak terdefinisi di c.
+- **Persamaan atau metode:** Faktorkan. Batalkan faktor persekutuan. Hitung g(c) dari bentuk sederhana. Titik lubang adalah (c, g(c)).
+- **Asumsi dan batas:** Pembatalan hanya mengubah bentuk di luar c. Di x = c fungsi asal tetap tidak terdefinisi.
+- **Contoh penerapan:** f(x) = (x² − 1)/(x − 1) = x + 1 untuk x ≠ 1. Lubang di (1, 2). Fungsi tidak memiliki asimtot tegak di x = 1.
+- **Kesalahan umum:** Menganggap lubang sebagai asimtot tegak; menulis f(1) = 2 sebagai bagian dari domain asal.
+- **Keterkaitan:** Subbab B untuk asimtot tegak. Buku 03 Bab 8 Subbab B untuk multiplisitas akar.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
+<summary><strong>D. Asimtot datar dari perbandingan derajat</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Representasi tabel, rumus, grafik, dan diagram” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan asimtot datar fungsi rasional dengan membandingkan derajat pembilang dan penyebut.
+- **Cakupan:** Derajat pembilang dan penyebut; rasio koefisien utama; kasus derajat lebih kecil, sama, dan lebih besar.
+- **Kedalaman:** Pembandingan derajat dan rasio koefisien; penjelasan perilaku fungsi untuk nilai masukan yang besar.
+- **Istilah dan definisi:** Asimtot datar adalah garis y = L ketika f(x) mendekati L untuk x membesar tanpa batas ke kanan atau kiri.
+- **Notasi:** Asimtot datar dinyatakan sebagai y = L. Derajat pembilang dinotasikan deg p dan derajat penyebut deg q.
+- **Persamaan atau metode:** Jika deg p < deg q, L = 0; jika deg p = deg q, L = rasio koefisien utama; jika deg p > deg q, tidak ada asimtot datar.
+- **Asumsi dan batas:** Berlaku untuk x → ∞ dan x → −∞. Asimtot datar dapat berbeda di kedua arah untuk beberapa fungsi.
+- **Contoh penerapan:** f(x) = (2x + 1)/(x − 3) memiliki asimtot datar y = 2 karena derajat sama dan rasio koefisien utama 2/1.
+- **Kesalahan umum:** Menganggap asimtot datar selalu ada; menulis rasio koefisien yang salah ketika derajat tidak sama.
+- **Keterkaitan:** Subbab B untuk asimtot tegak. Buku 03 Bab 14 Subbab A untuk perilaku ujung polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Representasi tabel, rumus, grafik, dan diagram</strong></summary>
+<summary><strong>E. Kasus batas: penyebut tanpa akar real</strong></summary>
 
-**Brief:** Uji “Representasi tabel, rumus, grafik, dan diagram” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain dan range fungsi rasional yang penyebutnya selalu positif.
+- **Cakupan:** Penyebut positif untuk semua x; domain ℝ; nilai maksimum atau minimum bentuk rasional sederhana.
+- **Kedalaman:** Analisis tanda penyebut dan pembilang konstan; penentuan nilai ekstrem sederhana.
+- **Istilah dan definisi:** Penyebut tanpa akar real adalah polinomial q(x) yang tidak memiliki akar di ℝ, sehingga q(x) selalu bertanda sama.
+- **Notasi:** Untuk q(x) = x² + 1, dinyatakan q(x) ≥ 1 untuk setiap x real.
+- **Persamaan atau metode:** Tentukan bahwa q(x) > 0 untuk setiap x. Lalu bandingkan dengan pembilang konstan untuk mendapatkan batas range.
+- **Asumsi dan batas:** Pembilang konstan 1 dan penyebut q(x) = x² + 1. Range ditentukan dari nilai maksimum q(x) pada x = 0.
+- **Contoh penerapan:** f(x) = 1/(x² + 1) memiliki domain ℝ, tidak memiliki asimtot tegak, dan range (0, 1].
+- **Kesalahan umum:** Menganggap fungsi seperti ini tidak punya range atau menulis range sebagai (0, ∞).
+- **Keterkaitan:** Subbab A untuk domain penyebut. Bab 3 Subbab C untuk akar fungsi kuadrat tanpa akar real.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Domain fungsi polinomial dan rasional</strong></summary>
+<summary><strong>Bab 5: Fungsi akar kuadrat dan domain radikand</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain fungsi polinomial dan rasional” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Domain fungsi polinomial dan rasional”.
+**Fokus bab:** Fungsi akar kuadrat sebagai bentuk fungsi dengan radikand, serta syarat domain dan nilai nonnegatif akar pokok.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Domain fungsi polinomial dan rasional”.
+**Capaian bab:** Pembaca dapat menentukan domain dan range fungsi akar kuadrat sederhana, menggambarkan kurva dasarnya, dan menjelaskan mengapa nilai akar pokok nonnegatif.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Domain fungsi polinomial dan rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Fungsi akar kuadrat sederhana dan kombinasi linear di dalam radikand. Akar pangkat n dan pangkat pecahan tidak dibahas di buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Domain fungsi polinomial dan rasional</strong></summary>
+<summary><strong>A. Domain fungsi akar kuadrat</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Domain fungsi polinomial dan rasional” pada Fungsi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain f(x) = √(g(x)) dengan menyelesaikan g(x) ≥ 0.
+- **Cakupan:** Radikand nonnegatif; pertidaksamaan linear dan kuadrat pada radikand; notasi interval.
+- **Kedalaman:** Penyelesaian pertidaksamaan radikand tingkat dasar; tanpa analisis tanda kompleks.
+- **Istilah dan definisi:** Radikand adalah ekspresi di dalam tanda akar. Akar kuadrat pokok bernilai nonnegatif.
+- **Notasi:** Domain dinyatakan sebagai interval, misalnya [3, ∞) untuk x ≥ 3.
+- **Persamaan atau metode:** Tulis syarat g(x) ≥ 0, selesaikan, lalu nyatakan domain sebagai interval atau gabungan interval.
+- **Asumsi dan batas:** Akar kuadrat pokok dipakai, sehingga nilai akar tidak negatif dan syarat radikand harus terpenuhi.
+- **Contoh penerapan:** f(x) = √(x − 3) memiliki domain x ≥ 3, yaitu [3, ∞). Nilai f(1) tidak terdefinisi dalam bilangan real.
+- **Kesalahan umum:** Menulis domain sebagai x > 3 padahal radikand nol juga memberi nilai 0; atau lupa syarat radikand nonnegatif.
+- **Keterkaitan:** Buku 02 Bab 9 untuk syarat radikand pada persamaan akar. Buku 02 Bab 11 untuk notasi interval.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Domain fungsi polinomial dan rasional</strong></summary>
+<summary><strong>B. Radikand kuadrat dan domain terbatas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Domain fungsi polinomial dan rasional” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain dan range f(x) = √(a − x²) yang berbentuk setengah lingkaran atas.
+- **Cakupan:** Radikand a − x²; domain interval tertutup; range akar pada domain tersebut.
+- **Kedalaman:** Penyelesaian pertidaksamaan kuadrat sederhana dengan simetri; tanpa analisis tanda umum.
+- **Istilah dan definisi:** f(x) = √(a − x²) memiliki domain [−√a, √a] dan range [0, √a] untuk a > 0.
+- **Notasi:** Domain dinyatakan sebagai [−√a, √a]. Range sebagai [0, √a].
+- **Persamaan atau metode:** Selesaikan x² ≤ a, lalu tentukan nilai maksimum akar di x = 0 dan nilai minimum di ujung domain.
+- **Asumsi dan batas:** a > 0. Untuk a = 0 domain satu titik.
+- **Contoh penerapan:** f(x) = √(4 − x²): domain [−2, 2] dan range [0, 2]. Nilai f(0) = 2 adalah maksimum.
+- **Kesalahan umum:** Menulis domain sebagai (−2, 2) yang membuang ujung; menganggap range sama dengan domain.
+- **Keterkaitan:** Subbab A untuk domain. Bab 1 Subbab C untuk range pada domain tertutup.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Domain fungsi polinomial dan rasional</strong></summary>
+<summary><strong>C. Akar pokok dan nilai mutlak</strong></summary>
 
-**Brief:** Susun alur metode untuk “Domain fungsi polinomial dan rasional”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa √(x²) = |x| dan menerapkannya pada fungsi akar sederhana.
+- **Cakupan:** √(x²) = |x|; akar pokok yang nonnegatif; penyederhanaan ekspresi di bawah akar.
+- **Kedalaman:** Pembagian kasus tanda dan penerapan definisi nilai mutlak; tanpa bilangan kompleks.
+- **Istilah dan definisi:** Akar kuadrat pokok dari a ≥ 0 adalah bilangan nonnegatif yang kuadratnya a. Identitas √(x²) = |x|.
+- **Notasi:** √a untuk a ≥ 0 adalah akar pokok. |x| menyatakan nilai mutlak x.
+- **Persamaan atau metode:** Gunakan definisi |x|: x untuk x ≥ 0 dan −x untuk x < 0. Pada √(x²) hasilnya selalu nonnegatif.
+- **Asumsi dan batas:** Berlaku untuk semua bilangan real x. Pada tanda akar pokok, nilai hasil selalu nonnegatif.
+- **Contoh penerapan:** f(x) = √(x²) = |x| sehingga f(−3) = 3, bukan −3. Fungsi ini memiliki range [0, ∞).
+- **Kesalahan umum:** Menulis √(x²) = x untuk semua x; kesalahan umum ini menghasilkan nilai negatif bagi akar.
+- **Keterkaitan:** Bab 6 Subbab A untuk definisi bertahap nilai mutlak. Buku 02 Bab 9 untuk tanda akar kuadrat pokok pada persamaan akar.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Domain fungsi polinomial dan rasional</strong></summary>
+<summary><strong>D. Transformasi fungsi akar dan pergeseran domain</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Domain fungsi polinomial dan rasional” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain fungsi akar yang digeser dan diskalakan di dalam radikand.
+- **Cakupan:** Pergeseran dan pengali pada fungsi akar; perubahan titik awal domain; pengaruh pengali negatif.
+- **Kedalaman:** Penentuan titik awal domain dari radikand; pembacaan grafik transformasi sederhana.
+- **Istilah dan definisi:** Titik awal domain adalah nilai x yang membuat radikand nol. Koefisien positif menjaga arah domain ke kanan.
+- **Notasi:** Domain f(x) = √(ax + b) dengan a > 0 adalah x ≥ −b/a.
+- **Persamaan atau metode:** Selesaikan ax + b ≥ 0. Jika a < 0, tanda pertidaksamaan dibalik dan domain menjadi x ≤ −b/a.
+- **Asumsi dan batas:** a ≠ 0. Pembalikan tanda mengikuti aturan pertidaksamaan linear.
+- **Contoh penerapan:** f(x) = √(2x + 4) memiliki domain x ≥ −2, yaitu [−2, ∞). g(x) = √(4 − 2x) memiliki domain x ≤ 2.
+- **Kesalahan umum:** Lupa membalik tanda saat a < 0; menulis domain g sebagai x ≥ 2.
+- **Keterkaitan:** Buku 02 Bab 11 untuk pertidaksamaan linear dan pembalikan tanda. Subbab A untuk syarat domain.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Domain fungsi polinomial dan rasional</strong></summary>
+<summary><strong>E. Kasus batas: radikand nol dan domain satu titik</strong></summary>
 
-**Brief:** Uji “Domain fungsi polinomial dan rasional” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain dan range ketika radikand hanya bernilai nol pada satu titik.
+- **Cakupan:** Radikand bernilai nol; domain satu titik; akar dari bilangan negatif sebagai syarat tak terdefinisi.
+- **Kedalaman:** Pemeriksaan radikand pada titik kritis; tanpa perluasan ke bilangan kompleks.
+- **Istilah dan definisi:** Domain satu titik adalah himpunan yang hanya memuat satu bilangan. Fungsi tetap sah dengan domain itu.
+- **Notasi:** f(x) = √(−x²) dengan domain {0} dan range {0}.
+- **Persamaan atau metode:** Selesaikan −x² ≥ 0, yang hanya dipenuhi x = 0. Hitung f(0) = 0.
+- **Asumsi dan batas:** Domain alami dari rumus. Jika domain diberikan lebih luas, nilai selain 0 tidak terdefinisi.
+- **Contoh penerapan:** f(x) = √(−x²) memiliki domain {0} dan range {0}; bentuk ini merupakan kasus batas domain tunggal.
+- **Kesalahan umum:** Menulis domain sebagai (−∞, 0] untuk −x² ≥ 0; atau menyatakan f tidak memiliki nilai sama sekali.
+- **Keterkaitan:** Subbab A untuk domain. Subbab B untuk radikand kuadrat.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Fungsi akar dan pembatasan domain</strong></summary>
+<summary><strong>Bab 6: Nilai mutlak dan fungsi potongan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi akar dan pembatasan domain” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi akar dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Fungsi nilai mutlak, fungsi bertahap atau potongan, dan fungsi tanda sebagai contoh fungsi yang didefinisikan dengan lebih dari satu aturan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi akar dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menuliskan fungsi nilai mutlak dan fungsi potongan dalam bentuk bertahap, mengevaluasinya pada titik batas, dan menggambarkan bentuk grafiknya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi akar dan pembatasan domain” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Fungsi dengan aturan bertahap dan nilai mutlak sebagai fungsi. Persamaan dan pertidaksamaan nilai mutlak dibahas di Buku 02 Bab 6 dan Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Fungsi akar dan pembatasan domain</strong></summary>
+<summary><strong>A. Nilai mutlak sebagai fungsi bertahap</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Fungsi akar dan pembatasan domain” dalam Fungsi Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menuliskan f(x) = |x − 1| sebagai fungsi bertahap dan mengevaluasinya di berbagai titik.
+- **Cakupan:** Nilai mutlak sebagai jarak dari nol; bentuk bertahap; titik pemisah argumen.
+- **Kedalaman:** Penulisan dua aturan dan evaluasi pada beberapa titik; tanpa pertidaksamaan nilai mutlak.
+- **Istilah dan definisi:** Nilai mutlak |u| adalah jarak u dari nol dan selalu bernilai nonnegatif. Titik pemisah adalah nilai yang membuat argumen nol.
+- **Notasi:** |x − 1| = x − 1 untuk x ≥ 1 dan 1 − x untuk x < 1.
+- **Persamaan atau metode:** Cari x sehingga argumen nol, yaitu x = 1. Tulis dua aturan sesuai tanda argumen, lalu periksa dengan dua nilai uji.
+- **Asumsi dan batas:** Domain ℝ. Pada titik pemisah, aturan yang dipilih harus ditulis dengan jelas agar tidak tumpang tindih.
+- **Contoh penerapan:** f(x) = |x − 1| memberi f(3) = 2 dan f(−2) = 3. Bentuk bertahap menghasilkan nilai yang sama.
+- **Kesalahan umum:** Menulis |x − 1| = x − 1 untuk semua x; atau membalik tanda pada aturan x < 1.
+- **Keterkaitan:** Bab 1 Subbab C untuk range nilai mutlak. Buku 02 Bab 6 untuk persamaan nilai mutlak.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Fungsi akar dan pembatasan domain</strong></summary>
+<summary><strong>B. Fungsi potongan dengan titik batas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Fungsi akar dan pembatasan domain” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengevaluasi dan menggambarkan fungsi yang didefinisikan dengan dua atau lebih aturan pada interval berbeda.
+- **Cakupan:** Notasi fungsi potongan; domain tiap aturan; titik batas dengan tanda ≤, <, ≥, dan >.
+- **Kedalaman:** Evaluasi nilai dan sketsa dari tabel nilai pada setiap aturan.
+- **Istilah dan definisi:** Fungsi potongan adalah fungsi yang didefinisikan oleh aturan berbeda pada subhimpunan domain yang saling lepas.
+- **Notasi:** f(x) = { x + 2, untuk x < 0; x², untuk x ≥ 0 } dengan pembagian domain yang tegas.
+- **Persamaan atau metode:** Tentukan aturan dari domain argumen. Titik batas hanya masuk ke satu aturan sesuai tanda ≤, <, ≥, atau >.
+- **Asumsi dan batas:** Aturan berlaku hanya pada domainnya masing-masing. Domain kedua aturan saling lepas dan gabungannya mencakup domain fungsi.
+- **Contoh penerapan:** f(−1) = 1 memakai aturan pertama. f(2) = 4 memakai aturan kedua. f(0) = 0 memakai aturan kedua karena 0 ≥ 0.
+- **Kesalahan umum:** Menggunakan kedua aturan pada titik batas; atau menulis x ≤ 0 pada aturan pertama dan x ≥ 0 pada aturan kedua sehingga titik batas bertumpang tindih.
+- **Keterkaitan:** Subbab A untuk nilai mutlak sebagai fungsi bertahap. Bab 1 Subbab B untuk domain dan kodomain.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Fungsi akar dan pembatasan domain</strong></summary>
+<summary><strong>C. Grafik |f(x)| sebagai pencerminan bagian negatif</strong></summary>
 
-**Brief:** Susun alur metode untuk “Fungsi akar dan pembatasan domain”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggambarkan grafik |f(x)| dari grafik f(x) dengan mencerminkan bagian yang berada di bawah sumbu-x.
+- **Cakupan:** Grafik |f| dari grafik f; akar sebagai titik pencerminan; bagian di bawah sumbu-x.
+- **Kedalaman:** Pencerminan grafik dengan titik-titik uji; contoh fungsi kuadrat dan linear.
+- **Istilah dan definisi:** |f(x)| sama dengan f(x) bila f(x) ≥ 0 dan −f(x) bila f(x) < 0.
+- **Notasi:** Grafik |f| dinyatakan sebagai y = |f(x)|. Titik potong dengan sumbu-x disebut akar f.
+- **Persamaan atau metode:** Cari akar f, pisahkan bagian f ≥ 0 dan f < 0, lalu cerminkan bagian f < 0 terhadap sumbu-x.
+- **Asumsi dan batas:** Berlaku untuk f dengan domain apa pun. Akar f menjadi titik minimum nilai |f| yang bernilai nol.
+- **Contoh penerapan:** f(x) = x² − 4 memiliki akar x = ±2. Pada −2 < x < 2, f negatif, sehingga |f| mencerminkan bagian itu dan memberi |f(0)| = 4.
+- **Kesalahan umum:** Mencerminkan seluruh grafik f, termasuk bagian yang sudah nonnegatif; atau menyimpulkan |f(x)| = f(|x|) sebagai hal yang sama.
+- **Keterkaitan:** Subbab A untuk nilai mutlak. Bab 7 Subbab B untuk pencerminan terhadap sumbu.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Fungsi akar dan pembatasan domain</strong></summary>
+<summary><strong>D. Fungsi tanda (signum)</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Fungsi akar dan pembatasan domain” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menuliskan fungsi tanda dan menggunakannya untuk menyatakan tanda suatu bilangan.
+- **Cakupan:** Fungsi tanda sgn; hubungan x sgn(x) = |x|; tiga kasus tanda.
+- **Kedalaman:** Pembuktian sederhana dengan tiga kasus; contoh numerik sebagai pendukung.
+- **Istilah dan definisi:** Fungsi tanda sgn(x) menyatakan tanda bilangan x. Nilainya hanya bisa 1, 0, atau −1.
+- **Notasi:** sgn(x) ∈ {−1, 0, 1} untuk setiap x real. Hubungan x sgn(x) = |x| untuk setiap x.
+- **Persamaan atau metode:** Pilih kasus sesuai tanda x. Untuk membuktikan x sgn(x) = |x|, periksa tiga kasus x > 0, x = 0, x < 0.
+- **Asumsi dan batas:** Domain ℝ. Fungsi ini tidak kontinu di x = 0, tetapi pembahasan kekontinuan tidak termasuk dalam buku ini.
+- **Contoh penerapan:** sgn(−5) = −1, sgn(0) = 0, sgn(3) = 1. Untuk x = −5, x·sgn(x) = (−5)(−1) = 5 = |−5|.
+- **Kesalahan umum:** Menganggap sgn(0) = 1; atau menulis x sgn(x) = x untuk semua x.
+- **Keterkaitan:** Subbab A untuk bentuk bertahap. Buku 01 Bab 2 Subbab D untuk konstanta dan variabel dalam suku.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Fungsi akar dan pembatasan domain</strong></summary>
+<summary><strong>E. Kasus batas: aturan bertumpang tindih dan nilai yang sama</strong></summary>
 
-**Brief:** Uji “Fungsi akar dan pembatasan domain” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali fungsi potongan yang ditulis dengan aturan tumpang tindih dan memperbaiki penulisannya.
+- **Cakupan:** Aturan yang tumpang tindih; syarat satu nilai keluaran pada titik batas; penulisan yang sah.
+- **Kedalaman:** Perbandingan nilai di titik irisan domain; tanpa analisis kekontinuan.
+- **Istilah dan definisi:** Penulisan fungsi potongan yang sah mensyaratkan domain tiap aturan saling lepas.
+- **Notasi:** Aturan f(x) = x + 1 untuk x ≤ 2 dan f(x) = 2x − 1 untuk x ≥ 2 tumpang tindih di x = 2.
+- **Persamaan atau metode:** Hitung kedua aturan di titik irisan. Jika hasilnya sama, fungsi sah; jika tidak, ubah batas salah satu aturan.
+- **Asumsi dan batas:** Hanya berlaku bila aturan dimaksudkan sebagai satu fungsi; jika tidak, penulisannya ambigu.
+- **Contoh penerapan:** Pada x = 2, aturan pertama memberi 3 dan aturan kedua memberi 3, sehingga penulisan sah. Jika aturan kedua diganti 2x untuk x ≥ 2, nilai f(2) menjadi tidak konsisten.
+- **Kesalahan umum:** Menganggap penulisan tumpang tindih otomatis salah tanpa menghitung nilainya; atau menganggap sah padahal nilainya berbeda.
+- **Keterkaitan:** Subbab B untuk domain saling lepas. Bab 1 Subbab A untuk syarat fungsi satu nilai keluaran.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
+<summary><strong>Bab 7: Transformasi grafik: geser, skala, dan pencerminan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi nilai mutlak dan fungsi potongan” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi nilai mutlak dan fungsi potongan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Transformasi grafik fungsi berupa pergeseran, pencerminan, peregangan, dan pemampatan, serta urutan penerapannya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi nilai mutlak dan fungsi potongan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menulis grafik hasil transformasi dari rumus dasar, menentukan titik puncak dan titik potong setelah transformasi, dan menjelaskan urutan operasi yang benar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi nilai mutlak dan fungsi potongan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Transformasi pada grafik fungsi yang sudah dikenal, yaitu fungsi kuadrat, akar, dan nilai mutlak. Transformasi melalui komposisi fungsi dibahas di Bab 9.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
+<summary><strong>A. Pergeseran horizontal dan vertikal</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Fungsi nilai mutlak dan fungsi potongan” dalam Fungsi Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis y = f(x − h) + k sebagai pergeseran grafik y = f(x) sejauh h ke kanan dan k ke atas.
+- **Cakupan:** Pergeseran horizontal dan vertikal; arah tanda h dan k; titik puncak setelah pergeseran.
+- **Kedalaman:** Pemindahan titik acuan dan penulisan rumus baru; bentuk grafik tetap.
+- **Istilah dan definisi:** Pergeseran adalah pemindahan seluruh grafik tanpa mengubah bentuknya. Tanda h berlawanan dengan arah pergeseran dalam rumus.
+- **Notasi:** y = f(x − h) + k menyatakan grafik f digeser ke (h, k).
+- **Persamaan atau metode:** Tentukan titik acuan pada f, lalu pindahkan setiap titik (a, b) menjadi (a + h, b + k).
+- **Asumsi dan batas:** Bentuk grafik tetap. Pergeseran berlaku untuk setiap fungsi dengan rumus dasar yang diketahui.
+- **Contoh penerapan:** Dari f(x) = x², g(x) = (x − 3)² + 2 memiliki titik puncak (3, 2) dan terbuka ke atas.
+- **Kesalahan umum:** Menulis (x + 3)² untuk pergeseran ke kanan 3; mengira tanda k yang negatif menggeser ke atas.
+- **Keterkaitan:** Bab 3 Subbab B untuk bentuk puncak fungsi kuadrat. Subbab B di bab ini untuk pencerminan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
+<summary><strong>B. Pencerminan terhadap sumbu</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Fungsi nilai mutlak dan fungsi potongan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan grafik f(−x) dan −f(x) sebagai pencerminan grafik f terhadap sumbu-y dan sumbu-x.
+- **Cakupan:** Pencerminan terhadap sumbu-x dan sumbu-y; f(−x) dan −f(x); perubahan domain pada f(−x).
+- **Kedalaman:** Pencerminan titik demi titik pada grafik sederhana.
+- **Istilah dan definisi:** Pencerminan terhadap sumbu-x membalik tanda keluaran. Pencerminan terhadap sumbu-y membalik tanda masukan.
+- **Notasi:** y = −f(x) mencerminkan grafik terhadap sumbu-x; y = f(−x) mencerminkan terhadap sumbu-y.
+- **Persamaan atau metode:** Untuk titik (a, b) pada f, titik (a, −b) berada pada −f dan titik (−a, b) berada pada f(−x).
+- **Asumsi dan batas:** Berlaku untuk setiap fungsi. Jika f genap, f(−x) = f(x) sehingga pencerminan terhadap sumbu-y tidak mengubah grafik.
+- **Contoh penerapan:** f(x) = √x. Grafik −f(x) = −√x berada di bawah sumbu-x, dan f(−x) = √(−x) hanya terdefinisi untuk x ≤ 0.
+- **Kesalahan umum:** Mengira f(−x) sama dengan −f(x) untuk semua fungsi; mengabaikan perubahan domain pada f(−x).
+- **Keterkaitan:** Subbab A untuk pergeseran. Subbab E di bab ini untuk fungsi ganjil.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
+<summary><strong>C. Peregangan dan pemampatan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Fungsi nilai mutlak dan fungsi potongan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan pengaruh pengali a pada y = a f(x) dan pengali b pada y = f(bx).
+- **Cakupan:** Peregangan dan pemampatan vertikal dan horizontal; pengali a dan b.
+- **Kedalaman:** Penghitungan koordinat baru dari pengali; bentuk grafik tetap untuk fungsi dasar.
+- **Istilah dan definisi:** Peregangan vertikal dengan faktor |a| > 1 membuat grafik lebih tinggi. Pemampatan horizontal dengan |b| > 1 membuat grafik lebih sempit.
+- **Notasi:** y = a·f(x) untuk peregangan vertikal dan y = f(bx) untuk transformasi horizontal dengan faktor 1/b.
+- **Persamaan atau metode:** Kalikan setiap koordinat y dengan a. Untuk f(bx), setiap koordinat x dibagi b.
+- **Asumsi dan batas:** Berlaku untuk a ≠ 0 dan b ≠ 0. Tanda negatif menambah pencerminan.
+- **Contoh penerapan:** f(x) = x² dan g(x) = f(2x) = 4x². Titik (1, 1) pada f menjadi (1/2, 1) pada g, bukan (2, 1).
+- **Kesalahan umum:** Menukar pengaruh peregangan vertikal dan horizontal; menulis f(2x) sebagai 2f(x).
+- **Keterkaitan:** Subbab B di bab ini untuk pencerminan sebagai pengali −1. Subbab D di bab ini untuk urutan transformasi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
+<summary><strong>D. Urutan transformasi dalam satu rumus</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Fungsi nilai mutlak dan fungsi potongan” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan beberapa transformasi dalam urutan yang benar pada satu rumus.
+- **Cakupan:** Urutan transformasi pada rumus y = a·f(b(x − h)) + k; pengaruh urutan operasi.
+- **Kedalaman:** Penerapan bertahap pada satu titik acuan; pemeriksaan hasil dengan titik lain.
+- **Istilah dan definisi:** Operasi pada masukan (pergeseran, pencerminan, dan pemampatan horizontal) dikerjakan sebelum operasi pada keluaran (pengali vertikal dan pergeseran vertikal).
+- **Notasi:** y = −2√(x − 1) + 3 adalah transformasi dari y = √x dengan geser kanan 1, peregangan vertikal 2, pencerminan terhadap sumbu-x, lalu geser atas 3.
+- **Persamaan atau metode:** Ambil titik (a, b) pada fungsi asal. Terapkan x → x − h, lalu keluaran dikalikan a, lalu tambahkan k.
+- **Asumsi dan batas:** Berlaku untuk rumus dengan urutan standar. Untuk pengali di dalam tanda akar, urutannya mengikuti aturan masukan.
+- **Contoh penerapan:** Titik (4, 2) pada √x menjadi (5, −1) pada g(x) = −2√(x − 1) + 3: x naik 1 menjadi 5, lalu keluaran 2 menjadi −2·2 + 3 = −1.
+- **Kesalahan umum:** Mengubah urutan sehingga pengali vertikal diterapkan sebelum pergeseran horizontal; hasil berbeda bila tidak hati-hati.
+- **Keterkaitan:** Subbab A dan B untuk operasi dasar. Bab 9 untuk transformasi melalui komposisi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Fungsi nilai mutlak dan fungsi potongan</strong></summary>
+<summary><strong>E. Kasus batas: fungsi ganjil dan transformasi yang sama</strong></summary>
 
-**Brief:** Uji “Fungsi nilai mutlak dan fungsi potongan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali kasus ketika pencerminan terhadap sumbu-x dan sumbu-y menghasilkan grafik yang sama.
+- **Cakupan:** Fungsi ganjil; simetri terhadap titik asal; kesamaan grafik hasil pencerminan pada fungsi ganjil.
+- **Kedalaman:** Verifikasi f(−x) = −f(x) pada contoh polinomial; tanpa teori fungsi periodik.
+- **Istilah dan definisi:** Fungsi ganjil memenuhi f(−x) = −f(x) untuk setiap x dalam domain. Grafiknya simetris terhadap titik asal.
+- **Notasi:** f(−x) = −f(x) menyatakan fungsi ganjil.
+- **Persamaan atau metode:** Substitusi −x ke f, sederhanakan, lalu bandingkan dengan −f(x).
+- **Asumsi dan batas:** Domain simetris terhadap nol diperlukan agar kondisi ganjil dapat diuji untuk semua x.
+- **Contoh penerapan:** f(x) = x³: f(−x) = −x³ = −f(x), sehingga grafik f(−x) dan −f(x) sama.
+- **Kesalahan umum:** Menganggap setiap pencerminan menghasilkan grafik berbeda; atau menyatakan fungsi ganjil hanya dengan satu nilai uji.
+- **Keterkaitan:** Subbab B di bab ini untuk pencerminan. Bab 10 untuk fungsi pangkat ganjil yang injektif.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Transformasi grafik dasar</strong></summary>
+<summary><strong>Bab 8: Operasi aritmetika pada fungsi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transformasi grafik dasar” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Transformasi grafik dasar”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Penjumlahan, selisih, hasil kali, dan hasil bagi dua fungsi, termasuk penentuan domain hasil operasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Transformasi grafik dasar”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menyusun rumus (f + g)(x), (f − g)(x), (fg)(x), dan (f/g)(x), serta menentukan domain hasil operasi dengan benar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Transformasi grafik dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Operasi aljabar pada pasangan fungsi. Komposisi fungsi dibahas di Bab 9; sifat invers di Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Transformasi grafik dasar</strong></summary>
+<summary><strong>A. Jumlah dan selisih fungsi</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Transformasi grafik dasar” dalam Fungsi Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun (f + g)(x) dan (f − g)(x) dari rumus dua fungsi dan mengevaluasinya.
+- **Cakupan:** Jumlah dan selisih fungsi; penggabungan suku sejenis; irisan domain.
+- **Kedalaman:** Penjumlahan rumus polinomial dan akar sederhana; domain diperiksa pada tiap langkah.
+- **Istilah dan definisi:** (f + g)(x) = f(x) + g(x) dan (f − g)(x) = f(x) − g(x) untuk x di irisan domain kedua fungsi.
+- **Notasi:** (f ± g)(x) dinyatakan sebagai f(x) ± g(x).
+- **Persamaan atau metode:** Tulis f(x) dan g(x), lalu gabungkan suku sejenis dengan urutan yang sesuai.
+- **Asumsi dan batas:** Domain hasil adalah irisan domain f dan g, dan syarat tambahan dari rumus gabungan.
+- **Contoh penerapan:** f(x) = x + 1 dan g(x) = x² − 1 memberi (f + g)(x) = x² + x dan (f − g)(x) = −x² + x + 2.
+- **Kesalahan umum:** Menulis (f − g)(x) = f(x) − g(x) tanpa mengubah tanda seluruh suku g; kesalahan tanda umum.
+- **Keterkaitan:** Buku 01 Bab 8 Subbab A dan B untuk penjumlahan dan pengurangan bentuk aljabar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Transformasi grafik dasar</strong></summary>
+<summary><strong>B. Hasil kali fungsi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Transformasi grafik dasar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun (fg)(x) dan menjabarkannya sebagai polinomial bila kedua fungsi polinomial.
+- **Cakupan:** Hasil kali fungsi; penjabaran dengan sifat distributif; domain sebagai irisan.
+- **Kedalaman:** Penjabaran hasil kali dua atau tiga suku dan penataan berdasarkan pangkat.
+- **Istilah dan definisi:** (fg)(x) = f(x)·g(x) untuk x di irisan domain f dan g.
+- **Notasi:** (fg)(x) dinyatakan sebagai f(x)g(x).
+- **Persamaan atau metode:** Gunakan sifat distributif pada f(x)g(x), lalu atur suku berdasarkan pangkat x.
+- **Asumsi dan batas:** Domain hasil kali adalah irisan domain f dan g.
+- **Contoh penerapan:** Untuk f(x) = x + 1 dan g(x) = x² − 1: (fg)(x) = x³ + x² − x − 1.
+- **Kesalahan umum:** Mengalikan hanya suku pertama masing-masing fungsi; atau menulis (fg)(x) = f(x) + g(x).
+- **Keterkaitan:** Buku 01 Bab 9 Subbab C untuk perkalian dua binomial. Buku 03 Bab 4 Subbab B untuk perkalian polinomial dengan distributif.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Transformasi grafik dasar</strong></summary>
+<summary><strong>C. Hasil bagi fungsi dan pembatalan faktor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Transformasi grafik dasar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun (f/g)(x) dan menentukan domainnya, termasuk nilai yang dibatalkan dari rumus sederhana.
+- **Cakupan:** Hasil bagi fungsi; syarat penyebut tidak nol; pembatalan faktor dan pencatatan pengecualian.
+- **Kedalaman:** Pembatalan faktor linear dan selisih kuadrat; pencatatan pengecualian pada setiap langkah.
+- **Istilah dan definisi:** (f/g)(x) = f(x)/g(x) untuk x dengan g(x) ≠ 0 dan x di irisan domain f dan g.
+- **Notasi:** (f/g)(x) dinyatakan sebagai f(x)/g(x). Domain ditulis sebagai ℝ \ {nilai yang dikecualikan}.
+- **Persamaan atau metode:** Faktorkan pembilang dan penyebut, batalkan faktor, lalu gabungkan syarat g(x) ≠ 0 dari rumus asal.
+- **Asumsi dan batas:** Faktor yang dibatalkan tidak menghapus pengecualian asal. Domain tetap memuat semua syarat rumus asal.
+- **Contoh penerapan:** f(x) = x + 1 dan g(x) = x² − 1: (f/g)(x) = 1/(x − 1) dengan domain x ≠ 1 dan x ≠ −1.
+- **Kesalahan umum:** Menghapus pengecualian x = −1 setelah pembatalan; menulis hasil sebagai 1/(x − 1) tanpa domain.
+- **Keterkaitan:** Subbab B untuk hasil kali. Bab 4 Subbab A untuk syarat penyebut sebagai domain. Buku 01 Bab 10 Subbab C untuk syarat penyebut tidak nol.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Transformasi grafik dasar</strong></summary>
+<summary><strong>D. Domain gabungan dari dua syarat</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Transformasi grafik dasar” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain f + g ketika f dan g memiliki syarat domain berbeda.
+- **Cakupan:** Domain gabungan dari radikand dan penyebut; irisan syarat; notasi interval.
+- **Kedalaman:** Penentuan domain tiap bagian lalu irisan; penyelesaian pertidaksamaan sederhana.
+- **Istilah dan definisi:** Domain (f + g) = dom f ∩ dom g.
+- **Notasi:** dom(f + g) dinyatakan sebagai dom f ∩ dom g.
+- **Persamaan atau metode:** Tulis domain f: syarat radikand. Tulis domain g: syarat penyebut. Ambil irisan dan tulis dalam notasi interval atau himpunan.
+- **Asumsi dan batas:** Domain alami dari setiap rumus. Operasi tidak menambah nilai yang sebelumnya tidak terdefinisi.
+- **Contoh penerapan:** f(x) = √x dan g(x) = 1/(x − 2): dom(f + g) = [0, ∞) ∩ ℝ \ {2} = [0, 2) ∪ (2, ∞).
+- **Kesalahan umum:** Mengambil gabungan domain, bukan irisan; atau lupa mengecualikan x = 2 karena g tidak terdefinisi di sana.
+- **Keterkaitan:** Subbab A untuk penjumlahan. Bab 5 Subbab A untuk domain akar. Bab 4 Subbab A untuk domain rasional.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Transformasi grafik dasar</strong></summary>
+<summary><strong>E. Kasus batas: hasil operasi yang lebih sempit dari yang tampak</strong></summary>
 
-**Brief:** Uji “Transformasi grafik dasar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa (f/g)(x) mungkin memiliki domain yang lebih sempit daripada bentuk sederhananya.
+- **Cakupan:** Domain fungsi hasil bagi yang lebih sempit dari bentuk sederhana; lubang pada grafik.
+- **Kedalaman:** Perbandingan domain rumus asal dan bentuk sederhana; lubang dijelaskan tanpa limit.
+- **Istilah dan definisi:** Domain fungsi hasil bagi adalah himpunan semua x yang berada dalam domain kedua fungsi dan membuat g(x) tidak nol.
+- **Notasi:** dom(f/g) = {x ∈ dom f ∩ dom g | g(x) ≠ 0}.
+- **Persamaan atau metode:** Tulis dom f ∩ dom g, lalu kurangi semua x yang membuat g(x) = 0, termasuk yang hilang setelah pembatalan.
+- **Asumsi dan batas:** Berlaku untuk pembagian fungsi. Bentuk sederhana boleh digunakan untuk perhitungan, tetapi domain harus tetap dari fungsi asal.
+- **Contoh penerapan:** h(x) = (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2. Domain h tetap ℝ \ {2}, meskipun bentuk x + 2 terdefinisi di 2.
+- **Kesalahan umum:** Menganggap h(2) = 4 karena bentuk sederhana terdefinisi di x = 2; mengabaikan lubang pada grafik.
+- **Keterkaitan:** Bab 4 Subbab C untuk lubang akibat faktor persekutuan. Subbab C untuk hasil bagi fungsi.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 9: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
+<summary><strong>Bab 9: Komposisi fungsi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi penjumlahan, perkalian, dan pembagian fungsi” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi”.
+**Fokus bab:** Komposisi fungsi sebagai penerapan satu fungsi pada keluaran fungsi lain, termasuk urutan, domain, dan penguraian fungsi majemuk.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi”.
+**Capaian bab:** Pembaca dapat menghitung dan menuliskan komposisi f∘g, menentukan domainnya, dan menguraikan fungsi majemuk menjadi komposisi dua fungsi sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Operasi penjumlahan, perkalian, dan pembagian fungsi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Komposisi dua fungsi dan penguraian fungsi majemuk. Invers fungsi dibahas di Bab 11 hingga Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
+<summary><strong>A. Notasi dan rumus komposisi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi” dalam Fungsi Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis (f∘g)(x) = f(g(x)) dan menghitung rumusnya untuk fungsi polinomial sederhana.
+- **Cakupan:** Notasi f∘g; rumus komposisi dengan substitusi; urutan kerja dari dalam ke luar.
+- **Kedalaman:** Penyusunan rumus dari fungsi linear dan polinomial sederhana.
+- **Istilah dan definisi:** (f∘g)(x) = f(g(x)). Fungsi g dikerjakan lebih dulu, lalu f.
+- **Notasi:** (f∘g)(x) dibaca “f komposisi g pada x”.
+- **Persamaan atau metode:** Tulis rumus f, ganti setiap x dengan g(x) dalam kurung, lalu sederhanakan.
+- **Asumsi dan batas:** Domain komposisi dibahas di Subbab C.
+- **Contoh penerapan:** f(x) = x² dan g(x) = x + 3: (f∘g)(x) = (x + 3)² dan (g∘f)(x) = x² + 3.
+- **Kesalahan umum:** Menganggap (f∘g)(x) = f(x)·g(x); menukar urutan tanpa menyadari bahwa hasilnya berbeda.
+- **Keterkaitan:** Subbab B untuk evaluasi numerik. Bab 2 Subbab B untuk evaluasi fungsi pada ekspresi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
+<summary><strong>B. Evaluasi komposisi pada bilangan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengevaluasi (f∘g)(a) dan (g∘f)(a) dengan urutan yang benar.
+- **Cakupan:** Evaluasi berantai pada bilangan; perbedaan (f∘g)(a) dan (g∘f)(a).
+- **Kedalaman:** Hitungan dua langkah pada bilangan konkret dengan urutan dicatat.
+- **Istilah dan definisi:** Untuk (f∘g)(a), keluaran g(a) menjadi masukan f.
+- **Notasi:** (f∘g)(a) = f(g(a)).
+- **Persamaan atau metode:** Hitung g(a), masukkan ke f, lalu hitung hasil akhirnya.
+- **Asumsi dan batas:** Rumus f dan g diketahui dan domain setiap langkah dipenuhi.
+- **Contoh penerapan:** Untuk f(x) = x² dan g(x) = x + 3: (f∘g)(2) = f(5) = 25, sedangkan (g∘f)(2) = g(4) = 7.
+- **Kesalahan umum:** Mengevaluasi dari luar ke dalam; menganggap (f∘g)(2) = f(2) + g(2).
+- **Keterkaitan:** Subbab A untuk rumus komposisi. Bab 2 Subbab A untuk makna notasi f(a).
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
+<summary><strong>C. Domain komposisi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Operasi penjumlahan, perkalian, dan pembagian fungsi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain f∘g dengan syarat bahwa g(x) harus berada di domain f.
+- **Cakupan:** Domain komposisi sebagai himpunan x yang memenuhi dua syarat; pertidaksamaan syarat bagian dalam.
+- **Kedalaman:** Penentuan domain dengan penyelesaian satu pertidaksamaan radikand atau penyebut.
+- **Istilah dan definisi:** dom(f∘g) = {x ∈ dom g | g(x) ∈ dom f}.
+- **Notasi:** dom(f∘g) dinyatakan sebagai {x ∈ dom g | g(x) ∈ dom f}.
+- **Persamaan atau metode:** Langkah 1: domain g. Langkah 2: cari x sehingga g(x) berada di domain f. Langkah 3: ambil irisan kedua syarat.
+- **Asumsi dan batas:** Domain fungsi asal diperhatikan. Rumus hasil komposisi saja tidak cukup untuk domain sah.
+- **Contoh penerapan:** f(x) = √x dan g(x) = x − 4: (f∘g)(x) = √(x − 4) dengan domain x ≥ 4, sedangkan (g∘f)(x) = √x − 4 dengan domain x ≥ 0.
+- **Kesalahan umum:** Menentukan domain hanya dari rumus hasil komposisi; mengabaikan syarat g(x) ∈ dom f.
+- **Keterkaitan:** Bab 5 Subbab A untuk domain akar kuadrat. Bab 8 Subbab D untuk domain gabungan dua fungsi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
+<summary><strong>D. Menguraikan fungsi majemuk menjadi komposisi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Operasi penjumlahan, perkalian, dan pembagian fungsi” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menguraikan h(x) menjadi f(g(x)) dengan f dan g yang lebih sederhana.
+- **Cakupan:** Penguraian fungsi majemuk menjadi f∘g; bagian dalam dan bagian luar rumus.
+- **Kedalaman:** Pengenalan pola akar, pangkat, dan pecahan; pemeriksaan hasil dengan substitusi.
+- **Istilah dan definisi:** Penguraian komposisi tidak tunggal; pilihan f dan g harus menghasilkan rumus h yang tepat.
+- **Notasi:** h(x) = √(x² + 1) = f(g(x)) dengan g(x) = x² + 1 dan f(u) = √u.
+- **Persamaan atau metode:** Ambil bagian dalam sebagai g, uji h(x) = f(g(x)) dengan substitusi sederhana, lalu periksa domain.
+- **Asumsi dan batas:** Penguraian harus menghasilkan rumus yang sama untuk semua x di domain h.
+- **Contoh penerapan:** h(x) = (2x + 1)³ = f(g(x)) dengan g(x) = 2x + 1 dan f(u) = u³.
+- **Kesalahan umum:** Memilih bagian dalam yang salah sehingga hasilnya tidak sama dengan h; atau lupa memeriksa hasil uji.
+- **Keterkaitan:** Subbab A untuk notasi komposisi. Bab 7 untuk transformasi yang dapat dipandang sebagai komposisi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Operasi penjumlahan, perkalian, dan pembagian fungsi</strong></summary>
+<summary><strong>E. Kasus batas: fungsi identitas dan komposisi yang kembali ke asal</strong></summary>
 
-**Brief:** Uji “Operasi penjumlahan, perkalian, dan pembagian fungsi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan komposisi dengan fungsi identitas dan memahami peran elemen netral.
+- **Cakupan:** Fungsi identitas I(x) = x; I∘f = f∘I = f; komposisi yang kembali ke fungsi asal.
+- **Kedalaman:** Substitusi langsung ke rumus komposisi; tanpa teori struktur aljabar.
+- **Istilah dan definisi:** Fungsi identitas I(x) = x memetakan setiap nilai ke dirinya sendiri.
+- **Notasi:** I(x) = x. Komposisi f∘I dan I∘f keduanya sama dengan f pada domain yang sama.
+- **Persamaan atau metode:** Tulis (f∘I)(x) = f(I(x)) = f(x), lalu hal yang sama untuk I∘f.
+- **Asumsi dan batas:** Domain harus sama. Identitas tidak mengubah domain fungsi asal.
+- **Contoh penerapan:** Untuk f(x) = 2x + 1: (f∘I)(x) = 2x + 1 dan (I∘f)(x) = 2x + 1.
+- **Kesalahan umum:** Menganggap I∘f selalu sama dengan f∘I untuk semua fungsi; keduanya hanya sama untuk I.
+- **Keterkaitan:** Subbab A untuk notasi komposisi. Bab 11 untuk invers, yang menghasilkan identitas bila dikomposisikan dengan fungsinya.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 10: Komposisi fungsi dan urutan pemetaan</strong></summary>
+<summary><strong>Bab 10: Injektivitas dan uji garis mendatar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Komposisi fungsi dan urutan pemetaan” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Komposisi fungsi dan urutan pemetaan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Sifat injektif sebagai syarat agar setiap nilai keluaran berasal dari tepat satu masukan, serta uji injektivitas secara aljabar dan grafik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Komposisi fungsi dan urutan pemetaan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat membuktikan injektivitas dengan argumen aljabar, menerapkan uji garis mendatar, dan memperoleh fungsi injektif dengan membatasi domain.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Komposisi fungsi dan urutan pemetaan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Injektivitas dan uji garis mendatar. Pembentukan invers dibahas di Bab 11 dan Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Komposisi fungsi dan urutan pemetaan</strong></summary>
+<summary><strong>A. Definisi fungsi injektif</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Komposisi fungsi dan urutan pemetaan” dalam Fungsi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa f injektif jika f(a) = f(b) hanya mungkin untuk a = b.
+- **Cakupan:** Definisi injektif; syarat f(a) = f(b) mengakibatkan a = b; pembuktian aljabar.
+- **Kedalaman:** Pembuktian langsung untuk fungsi linear dan kuadrat sederhana.
+- **Istilah dan definisi:** Fungsi f injektif (satu-ke-satu) bila untuk setiap a, b di domain, f(a) = f(b) mengakibatkan a = b.
+- **Notasi:** f: A → B injektif. Dinyatakan juga sebagai satu-ke-satu.
+- **Persamaan atau metode:** Ambil f(a) = f(b), sederhanakan persamaan, dan selesaikan untuk a dan b.
+- **Asumsi dan batas:** Argumen berlaku pada domain yang disebut. Injektivitas bergantung pada domain, bukan hanya rumus.
+- **Contoh penerapan:** f(x) = 2x + 1 injektif: f(a) = f(b) memberi 2a + 1 = 2b + 1 sehingga a = b.
+- **Kesalahan umum:** Menyimpulkan injektif dari satu contoh tanpa membuktikan untuk semua pasangan a dan b.
+- **Keterkaitan:** Bab 1 Subbab A untuk fungsi satu nilai keluaran. Subbab B untuk uji garis mendatar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Komposisi fungsi dan urutan pemetaan</strong></summary>
+<summary><strong>B. Uji garis mendatar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Komposisi fungsi dan urutan pemetaan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan uji garis mendatar untuk menilai injektivitas dari grafik.
+- **Cakupan:** Uji garis mendatar; hubungan grafik dengan injektivitas; garis y = c.
+- **Kedalaman:** Pembacaan grafik dan penghitungan titik potong untuk nilai c tertentu.
+- **Istilah dan definisi:** Uji garis mendatar adalah uji grafik untuk injektivitas, bukan untuk fungsi.
+- **Notasi:** Garis y = c dengan c konstanta.
+- **Persamaan atau metode:** Untuk setiap c, cari semua x yang memberi f(x) = c. Jika ada lebih dari satu, fungsi tidak injektif.
+- **Asumsi dan batas:** Berlaku pada grafik dengan domain yang tampak. Domain yang tidak terlihat harus diperhitungkan.
+- **Contoh penerapan:** f(x) = x² tidak injektif karena f(−1) = f(1) = 1; garis y = 1 memotong grafik di dua titik.
+- **Kesalahan umum:** Menggunakan uji garis vertikal untuk injektivitas; atau menyatakan injektif hanya karena grafik naik di satu bagian.
+- **Keterkaitan:** Subbab A untuk definisi. Bab 1 Subbab D untuk uji garis vertikal fungsi.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Komposisi fungsi dan urutan pemetaan</strong></summary>
+<summary><strong>C. Membatasi domain agar injektif</strong></summary>
 
-**Brief:** Susun alur metode untuk “Komposisi fungsi dan urutan pemetaan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih domain bagian sehingga fungsi kuadrat menjadi injektif.
+- **Cakupan:** Pembatasan domain agar injektif; sumbu simetri; range hasil pembatasan.
+- **Kedalaman:** Pembagian domain pada sumbu simetri fungsi kuadrat; tanpa pemilihan domain umum.
+- **Istilah dan definisi:** Pembatasan domain adalah memilih subhimpunan domain asal sehingga fungsi injektif pada subhimpunan itu.
+- **Notasi:** f(x) = x² dengan domain [0, ∞) atau (−∞, 0].
+- **Persamaan atau metode:** Cari titik simetri x = 0 untuk f(x) = x². Pilih [0, ∞), lalu buktikan injektif dengan argumen a² = b² untuk a, b ≥ 0.
+- **Asumsi dan batas:** Domain baru harus tetap memuat nilai yang dibutuhkan. Pembatasan mengubah range fungsi.
+- **Contoh penerapan:** f(x) = (x − 2)² pada x ≥ 2 injektif dengan range [0, ∞); pada x ≤ 2 juga injektif dengan range [0, ∞).
+- **Kesalahan umum:** Memilih domain yang memuat kedua sisi sumbu simetri; atau menganggap pembatasan tidak mengubah range.
+- **Keterkaitan:** Subbab A untuk argumen aljabar. Bab 13 untuk pemilihan domain sebagai syarat invers.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Komposisi fungsi dan urutan pemetaan</strong></summary>
+<summary><strong>D. Fungsi pangkat ganjil dan monotonisitas</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Komposisi fungsi dan urutan pemetaan” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa f(x) = x³ injektif pada ℝ dengan argumen aljabar.
+- **Cakupan:** Fungsi pangkat ganjil; faktorisasi a³ − b³; monotonisitas ketat.
+- **Kedalaman:** Pembuktian injektif untuk x³ dengan faktorisasi; tanpa teori monotonisitas umum.
+- **Istilah dan definisi:** Fungsi naik ketat adalah fungsi yang untuk a < b selalu berlaku f(a) < f(b). Fungsi naik ketat selalu injektif.
+- **Notasi:** a³ − b³ = (a − b)(a² + ab + b²), dengan a² + ab + b² = (a + b/2)² + 3b²/4 ≥ 0.
+- **Persamaan atau metode:** Asumsikan a³ = b³, pindahkan ke a³ − b³ = 0, faktorkan, lalu tunjukkan faktor kedua hanya nol untuk a = b = 0.
+- **Asumsi dan batas:** Berlaku untuk bilangan real. Argumen pada ℂ berbeda dan tidak dibahas di bab ini.
+- **Contoh penerapan:** f(x) = x³: jika a³ = b³, maka (a − b)(a² + ab + b²) = 0; untuk a² + ab + b² = 0 hanya bila a = b = 0, sehingga a = b.
+- **Kesalahan umum:** Menyimpulkan injektif karena f ganjil; sifat ganjil tidak otomatis menjamin injektif tanpa argumen.
+- **Keterkaitan:** Subbab A untuk definisi. Bab 6 Subbab D untuk fungsi tanda dan sifat urutan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Komposisi fungsi dan urutan pemetaan</strong></summary>
+<summary><strong>E. Kasus batas: fungsi konstan dan domain satu titik</strong></summary>
 
-**Brief:** Uji “Komposisi fungsi dan urutan pemetaan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan injektivitas fungsi konstan dan fungsi dengan domain satu titik.
+- **Cakupan:** Fungsi konstan; domain satu titik; jumlah anggota domain sebagai penentu injektivitas.
+- **Kedalaman:** Pemeriksaan definisi pada domain kecil; kasus batas dijelaskan tanpa generalisasi.
+- **Istilah dan definisi:** Fungsi injektif tidak bergantung pada apakah range penuh; hanya perbandingan pasangan masukan yang diperiksa.
+- **Notasi:** f(x) = c untuk semua x dalam domain.
+- **Persamaan atau metode:** Untuk fungsi konstan pada domain dengan dua anggota a dan b, f(a) = f(b) walaupun a ≠ b.
+- **Asumsi dan batas:** Domain harus diketahui. Pada domain satu titik, kondisi f(a) = f(b) ⇒ a = b selalu benar.
+- **Contoh penerapan:** f(x) = 5 pada ℝ tidak injektif. g(x) = 5 pada domain {2} injektif karena hanya ada satu masukan.
+- **Kesalahan umum:** Menyimpulkan bahwa fungsi konstan selalu injektif; atau mengira domain satu titik tidak boleh dipakai.
+- **Keterkaitan:** Subbab A untuk definisi. Bab 1 Subbab E untuk domain satu titik dan fungsi konstan.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Fungsi injektif, surjektif, dan bijektif</strong></summary>
+<summary><strong>Bab 11: Definisi dan syarat invers</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi injektif, surjektif, dan bijektif” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi injektif, surjektif, dan bijektif”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Invers fungsi sebagai pembalik pemetaan, syarat keberadaannya, dan pemeriksaannya melalui komposisi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi injektif, surjektif, dan bijektif”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menentukan apakah suatu fungsi memiliki invers pada domain yang diberikan, menyebut domain dan range inversnya, dan memverifikasi pasangan invers dengan komposisi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi injektif, surjektif, dan bijektif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi invers, syarat bijektivitas, dan pemeriksaan komposisi. Mencari rumus invers dibahas di Bab 12; pembatasan domain dibahas di Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Fungsi injektif, surjektif, dan bijektif</strong></summary>
+<summary><strong>A. Invers sebagai pembalik pemetaan</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Fungsi injektif, surjektif, dan bijektif” pada Fungsi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan invers f⁻¹ sebagai pemetaan yang mengembalikan setiap keluaran f ke masukannya semula.
+- **Cakupan:** Invers sebagai pembalik pemetaan; notasi f⁻¹; pasangan terurut yang dibalik.
+- **Kedalaman:** Penjelasan dengan pasangan berurutan dan contoh linear; tanpa pembuktian keunikan umum.
+- **Istilah dan definisi:** Invers f⁻¹ dari f adalah fungsi yang memenuhi f⁻¹(f(x)) = x untuk setiap x di domain f dan f(f⁻¹(y)) = y untuk setiap y di range f.
+- **Notasi:** f⁻¹ dibaca “f invers”. Notasi f⁻¹ bukan pangkat −1 dari f(x).
+- **Persamaan atau metode:** Ambil pasangan (a, b) dari f, lalu cek bahwa (b, a) memenuhi syarat f⁻¹.
+- **Asumsi dan batas:** Invers hanya didefinisikan bila setiap keluaran berasal dari tepat satu masukan.
+- **Contoh penerapan:** f(x) = 2x + 3 memiliki invers f⁻¹(x) = (x − 3)/2. Pasangan (1, 5) pada f menjadi (5, 1) pada f⁻¹.
+- **Kesalahan umum:** Menganggap f⁻¹(x) sama dengan 1/f(x); notasi f⁻¹ menyatakan invers fungsi, bukan kebalikan nilai.
+- **Keterkaitan:** Bab 2 Subbab A untuk notasi fungsi. Bab 1 Subbab B untuk domain dan range.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Fungsi injektif, surjektif, dan bijektif</strong></summary>
+<summary><strong>B. Syarat keberadaan invers</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Fungsi injektif, surjektif, dan bijektif” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan syarat yang harus dipenuhi fungsi agar memiliki invers pada domain dan kodomain yang diberikan.
+- **Cakupan:** Syarat invers: bijektivitas; surjektivitas terhadap kodomain; pengaruh pemilihan kodomain.
+- **Kedalaman:** Pengujian injektivitas dan surjektivitas terpisah pada contoh konkret.
+- **Istilah dan definisi:** Fungsi f: A → B memiliki invers f⁻¹: B → A bila dan hanya bila f bijektif.
+- **Notasi:** f: A → B bijektif. Surjektif berarti range f sama dengan B.
+- **Persamaan atau metode:** Uji injektivitas dan surjektivitas secara terpisah, lalu gabungkan hasilnya.
+- **Asumsi dan batas:** Kodomain harus ditentukan dengan jelas; fungsi yang bijektif pada satu kodomain bisa tidak bijektif pada kodomain lain.
+- **Contoh penerapan:** f(x) = x² dengan kodomain ℝ tidak surjektif, sehingga tidak memiliki invers pada ℝ. Dengan kodomain [0, ∞) dan domain [0, ∞) ia bijektif.
+- **Kesalahan umum:** Memeriksa rumus saja tanpa menyebut domain dan kodomain; menganggap setiap fungsi kontinu pasti memiliki invers.
+- **Keterkaitan:** Subbab A untuk makna invers. Bab 10 Subbab A untuk definisi injektif.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Fungsi injektif, surjektif, dan bijektif</strong></summary>
+<summary><strong>C. Verifikasi invers dengan komposisi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Fungsi injektif, surjektif, dan bijektif”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa dua fungsi merupakan invers satu sama lain dengan menghitung kedua komposisi.
+- **Cakupan:** Verifikasi invers dengan komposisi; f∘g dan g∘f sebagai identitas.
+- **Kedalaman:** Penghitungan aljabar dua komposisi untuk fungsi linear dan akar.
+- **Istilah dan definisi:** Komposisi f∘g dan g∘f keduanya harus menghasilkan fungsi identitas agar g = f⁻¹.
+- **Notasi:** I(x) = x adalah fungsi identitas. Komposisi (f∘g)(x) = f(g(x)).
+- **Persamaan atau metode:** Hitung (f∘g)(x) dan (g∘f)(x) secara aljabar. Jika salah satu tidak menghasilkan x, pasangan itu bukan invers.
+- **Asumsi dan batas:** Berlaku pada domain yang sesuai. Verifikasi satu nilai uji tidak cukup untuk membuktikan identitas.
+- **Contoh penerapan:** f(x) = 2x + 3 dan g(x) = (x − 3)/2: f(g(x)) = 2·(x − 3)/2 + 3 = x dan g(f(x)) = ((2x + 3) − 3)/2 = x.
+- **Kesalahan umum:** Hanya memeriksa satu komposisi, misalnya f∘g, lalu menyimpulkan kedua arah sudah benar.
+- **Keterkaitan:** Bab 9 Subbab A untuk notasi komposisi. Subbab A di bab ini untuk makna invers.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Fungsi injektif, surjektif, dan bijektif</strong></summary>
+<summary><strong>D. Domain dan range invers</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Fungsi injektif, surjektif, dan bijektif” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain dan range f⁻¹ dari domain dan range f.
+- **Cakupan:** Domain dan range invers; hubungan dom f⁻¹ dengan ran f.
+- **Kedalaman:** Penentuan range dari rumus dan pembalikan himpunan; tanpa teori himpunan lanjut.
+- **Istilah dan definisi:** dom f⁻¹ = ran f dan ran f⁻¹ = dom f untuk f bijektif pada domain dan kodomain yang sesuai.
+- **Notasi:** dom f⁻¹ dan ran f⁻¹ masing-masing menyatakan himpunan masukan dan keluaran f⁻¹.
+- **Persamaan atau metode:** Tentukan ran f dengan menguji nilai ekstrem atau batas domain, lalu tukar peran himpunan tersebut.
+- **Asumsi dan batas:** Domain f yang digunakan harus tetap. Mengubah domain f mengubah domain f⁻¹.
+- **Contoh penerapan:** f(x) = 1/(x − 2) untuk x ≠ 2 memiliki range ℝ \ {0}; karena itu dom f⁻¹ = ℝ \ {0}.
+- **Kesalahan umum:** Menyamakan domain f⁻¹ dengan domain f; atau lupa mengecualikan nilai yang tidak dicapai.
+- **Keterkaitan:** Subbab B untuk syarat bijektivitas. Bab 1 Subbab C untuk range dari rumus.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Fungsi injektif, surjektif, dan bijektif</strong></summary>
+<summary><strong>E. Kasus batas: fungsi yang tidak memiliki invers pada domain penuh</strong></summary>
 
-**Brief:** Uji “Fungsi injektif, surjektif, dan bijektif” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa fungsi tertentu tidak memiliki invers pada domain penuh dan menemukan cara memperbaikinya.
+- **Cakupan:** Fungsi tanpa invers pada domain penuh; pangkat genap; pangkat ganjil sebagai pembanding.
+- **Kedalaman:** Pencarian dua masukan dengan keluaran sama; penjelasan kasus batas.
+- **Istilah dan definisi:** Fungsi tidak memiliki invers pada domain penuh bila tidak injektif. Pembatasan domain dapat mengubah ini.
+- **Notasi:** f(x) = x² pada ℝ tidak memiliki invers karena f(−1) = f(1) = 1.
+- **Persamaan atau metode:** Cari pasangan a ≠ b dengan f(a) = f(b). Jika ditemukan, fungsi tidak injektif pada domain itu.
+- **Asumsi dan batas:** Berlaku untuk domain yang dipilih. Pembatasan domain ditangani di Bab 13.
+- **Contoh penerapan:** f(x) = x³ pada ℝ memiliki invers f⁻¹(x) = ∛x, karena f injektif dan surjektif terhadap ℝ.
+- **Kesalahan umum:** Menyimpulkan f(x) = x² memiliki invers hanya karena fungsinya mudah; atau menganggap invers wajib ada untuk semua fungsi.
+- **Keterkaitan:** Bab 10 Subbab E untuk fungsi konstan. Bab 13 Subbab A untuk pembatasan domain.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 12: Fungsi invers dan pembatasan domain</strong></summary>
+<summary><strong>Bab 12: Mencari rumus invers</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Fungsi invers dan pembatasan domain” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Fungsi invers dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Prosedur aljabar untuk menyelesaikan y = f(x) terhadap x, termasuk fungsi linear, pangkat, akar, dan pecahan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Fungsi invers dan pembatasan domain”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menurunkan rumus f⁻¹ dengan prosedur tertulis, menuliskan domain inversnya, dan memeriksa hasil dengan komposisi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Fungsi invers dan pembatasan domain” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Penurunan rumus invers untuk fungsi linear, pangkat, akar, dan pecahan sederhana. Syarat keberadaan invers dibahas di Bab 11 dan pemilihan domain di Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Fungsi invers dan pembatasan domain</strong></summary>
+<summary><strong>A. Prosedur tiga langkah</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Fungsi invers dan pembatasan domain” dalam Fungsi Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan prosedur tiga langkah: tulis y = f(x), tukar x dan y, lalu selesaikan untuk y.
+- **Cakupan:** Prosedur tiga langkah: tulis y, tukar x dan y, lalu selesaikan untuk y.
+- **Kedalaman:** Penerapan prosedur pada contoh linear dan pecahan sederhana dengan setiap langkah ditulis.
+- **Istilah dan definisi:** Prosedur: (1) y = f(x), (2) tukar x dan y, (3) selesaikan untuk y, hasilnya f⁻¹(x) = y.
+- **Notasi:** y = f(x) untuk penyelesaian sementara. f⁻¹(x) untuk rumus akhir.
+- **Persamaan atau metode:** Setelah menukar peubah, kumpulkan semua suku y di satu sisi, lalu gunakan operasi balikan pada urutan terbalik.
+- **Asumsi dan batas:** Prosedur hanya sah bila f bijektif pada domain yang digunakan.
+- **Contoh penerapan:** y = 3x − 6 menjadi x = 3y − 6, sehingga y = (x + 6)/3 dan f⁻¹(x) = (x + 6)/3.
+- **Kesalahan umum:** Lupa menukar x dan y sebelum menyelesaikan; atau membalik urutan operasi sehingga hasil tidak sama.
+- **Keterkaitan:** Bab 11 Subbab A untuk makna invers. Bab 11 Subbab C untuk pemeriksaan hasil.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Fungsi invers dan pembatasan domain</strong></summary>
+<summary><strong>B. Invers fungsi linear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Fungsi invers dan pembatasan domain” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan invers fungsi linear dengan koefisien pecahan atau negatif.
+- **Cakupan:** Invers fungsi linear dengan koefisien pecahan dan koefisien negatif.
+- **Kedalaman:** Penurunan f⁻¹ untuk ax + b dan penanganan tanda a negatif.
+- **Istilah dan definisi:** Untuk f(x) = ax + b dengan a ≠ 0, f⁻¹(x) = (x − b)/a.
+- **Notasi:** a dan b konstanta, a ≠ 0.
+- **Persamaan atau metode:** Tukar x dan y pada y = ax + b, lalu selesaikan x = ay + b menjadi y = (x − b)/a.
+- **Asumsi dan batas:** Fungsi linear dengan a ≠ 0 selalu bijektif pada ℝ, sehingga invers selalu ada.
+- **Contoh penerapan:** f(x) = −(2/3)x + 4 menghasilkan f⁻¹(x) = (x − 4)·(−3/2) = −(3/2)x + 6.
+- **Kesalahan umum:** Membagi dengan a tanpa memperhatikan tanda; atau menulis f⁻¹(x) = (x + b)/a.
+- **Keterkaitan:** Subbab A untuk prosedur umum. Buku 02 Bab 3 untuk persamaan linear satu variabel.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Fungsi invers dan pembatasan domain</strong></summary>
+<summary><strong>C. Invers fungsi pangkat dan akar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Fungsi invers dan pembatasan domain”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan invers f(x) = x³ + k dan f(x) = √(x + k) dengan domain yang dinyatakan benar.
+- **Cakupan:** Invers pangkat tiga, akar pangkat tiga, dan akar kuadrat dengan syarat domain.
+- **Kedalaman:** Isolasi pangkat dan penulisan syarat domain pada akar kuadrat.
+- **Istilah dan definisi:** f(x) = x³ + k memiliki f⁻¹(x) = ∛(x − k) pada ℝ. f(x) = √(x + k) untuk x ≥ −k memiliki f⁻¹(x) = x² − k untuk x ≥ 0.
+- **Notasi:** ∛ menyatakan akar pangkat tiga real. k konstanta.
+- **Persamaan atau metode:** Setelah menukar peubah, isolasi pangkat dengan mengurangi konstanta, lalu ambil akar sesuai pangkat.
+- **Asumsi dan batas:** Pada akar kuadrat, rentang nilai f menjadi domain f⁻¹ dan harus dicatat sebagai syarat rumus.
+- **Contoh penerapan:** f(x) = √(x + 2) untuk x ≥ −2 memiliki range [0, ∞); maka f⁻¹(x) = x² − 2 dengan domain x ≥ 0.
+- **Kesalahan umum:** Menulis f⁻¹(x) = x² − 2 tanpa syarat x ≥ 0; atau mengambil akar kuadrat dengan kedua tanda tanpa memilih satu.
+- **Keterkaitan:** Bab 5 Subbab A untuk domain akar. Bab 13 untuk pemilihan domain pada fungsi kuadrat.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Fungsi invers dan pembatasan domain</strong></summary>
+<summary><strong>D. Invers fungsi pecahan</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Fungsi invers dan pembatasan domain” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan invers fungsi pecahan linear per linear dan menentukan domain inversnya.
+- **Cakupan:** Invers fungsi pecahan linear per linear; determinan; domain invers.
+- **Kedalaman:** Penyelesaian dengan mengalikan penyebut dan mengumpulkan y; penentuan syarat tidak nol.
+- **Istilah dan definisi:** f⁻¹(x) = (dx − b)/(−cx + a) dengan −cx + a ≠ 0 untuk fungsi pecahan linear per linear.
+- **Notasi:** ad − bc disebut determinan dan harus tidak nol agar f tidak konstan.
+- **Persamaan atau metode:** Tulis y(cx + d) = ax + b, kumpulkan suku x, lalu selesaikan untuk x sebelum menukar peubah.
+- **Asumsi dan batas:** Syarat ad − bc ≠ 0 dan c ≠ 0 harus dipenuhi. Range f membentuk domain f⁻¹.
+- **Contoh penerapan:** f(x) = (x + 1)/(x − 2) dengan x ≠ 2 memberi f⁻¹(x) = (2x + 1)/(x − 1) dengan x ≠ 1.
+- **Kesalahan umum:** Lupa membalik tanda pada penyebut hasil, atau menulis domain f⁻¹ tanpa mengecualikan nilai yang tidak dicapai f.
+- **Keterkaitan:** Subbab A untuk prosedur. Bab 4 Subbab A untuk domain fungsi rasional. Bab 4 Subbab D untuk asimtot datar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Fungsi invers dan pembatasan domain</strong></summary>
+<summary><strong>E. Kasus batas: rumus invers yang tampak ada tetapi tidak sah</strong></summary>
 
-**Brief:** Uji “Fungsi invers dan pembatasan domain” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa menyelesaikan y = f(x) tidak selalu menghasilkan satu rumus invers.
+- **Cakupan:** Rumus yang tampak ada tetapi tidak menghasilkan satu nilai; dua cabang akar.
+- **Kedalaman:** Penyelesaian x² = y dan pemeriksaan jumlah nilai x untuk setiap y.
+- **Istilah dan definisi:** Rumus yang dihasilkan prosedur hanya menjadi fungsi invers bila tiap y berasal dari satu x.
+- **Notasi:** x = ±√y menunjukkan dua cabang.
+- **Persamaan atau metode:** Setelah menukar peubah, selesaikan y = x² untuk x dan catat bahwa tanda akar tidak dapat ditentukan tanpa syarat.
+- **Asumsi dan batas:** Berlaku pada domain penuh ℝ. Pembatasan domain diperlukan untuk memilih satu cabang.
+- **Contoh penerapan:** f(x) = x² pada ℝ menghasilkan rumus x = ±√y. Dengan domain x ≥ 0, f⁻¹(x) = √x untuk x ≥ 0; dengan domain x ≤ 0, f⁻¹(x) = −√x untuk x ≥ 0.
+- **Kesalahan umum:** Menulis f⁻¹(x) = √x untuk seluruh ℝ, padahal rumus itu hanya sah pada x ≥ 0.
+- **Keterkaitan:** Bab 11 Subbab E untuk fungsi tanpa invers. Bab 13 Subbab D untuk pemilihan cabang.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 13: Simetri grafik dan sifat aljabar</strong></summary>
+<summary><strong>Bab 13: Pembatasan domain untuk invers</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Simetri grafik dan sifat aljabar” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Simetri grafik dan sifat aljabar”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Pemilihan subhimpunan domain agar fungsi bijektif dan memiliki invers, termasuk pemilihan cabang untuk fungsi kuadrat dan rasional.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Simetri grafik dan sifat aljabar”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat memilih domain yang sah untuk fungsi tidak injektif, menurunkan invers pada domain tersebut, dan menyebut domain serta range inversnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Simetri grafik dan sifat aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembatasan domain agar fungsi injektif dan pemilihan cabang invers. Penurunan rumus dasar invers dibahas di Bab 12; grafik invers di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Simetri grafik dan sifat aljabar</strong></summary>
+<summary><strong>A. Memilih domain monoton</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Simetri grafik dan sifat aljabar” dalam Fungsi Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih domain yang membuat fungsi monoton ketat sehingga invers ada.
+- **Cakupan:** Fungsi monoton ketat pada interval; pemilihan domain; range sebagai domain invers.
+- **Kedalaman:** Pemeriksaan titik balik fungsi kuadrat; penentuan interval naik atau turun tanpa turunan.
+- **Istilah dan definisi:** Jika f monoton ketat pada I, maka f: I → f(I) memiliki invers.
+- **Notasi:** I menyatakan interval domain yang dipilih. f(I) adalah range pada I.
+- **Persamaan atau metode:** Cari titik balik, lalu pilih interval tempat fungsi naik atau turun secara ketat.
+- **Asumsi dan batas:** Pilihan domain harus memuat nilai yang dibutuhkan oleh analisis. Domain yang dipilih menentukan domain invers.
+- **Contoh penerapan:** f(x) = x² pada x ≥ 0 monoton naik ketat dengan range [0, ∞), sehingga f⁻¹(x) = √x untuk x ≥ 0.
+- **Kesalahan umum:** Memilih domain yang tidak monoton, misalnya x ∈ [−1, 1], lalu tetap menulis invers tunggal.
+- **Keterkaitan:** Bab 10 Subbab C untuk membatasi domain agar injektif. Bab 10 Subbab D untuk fungsi naik ketat.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Simetri grafik dan sifat aljabar</strong></summary>
+<summary><strong>B. Fungsi kuadrat dalam bentuk puncak</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Simetri grafik dan sifat aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan invers fungsi kuadrat pada sisi puncak yang dipilih.
+- **Cakupan:** Bentuk puncak a(x − h)² + k; pemilihan sisi; invers berbentuk akar.
+- **Kedalaman:** Isolasi (x − h)² dan pemilihan akar sesuai sisi domain.
+- **Istilah dan definisi:** Untuk f(x) = a(x − h)² + k, sisi x ≥ h memberi f⁻¹(y) = h + √((y − k)/a) jika a > 0 dan y ≥ k.
+- **Notasi:** h dan k adalah koordinat puncak. a adalah koefisien x².
+- **Persamaan atau metode:** Isolasi (x − h)² dari y = a(x − h)² + k, lalu pilih akar sesuai sisi domain.
+- **Asumsi dan batas:** Berlaku bila y berada dalam range fungsi pada sisi yang dipilih.
+- **Contoh penerapan:** f(x) = (x − 2)² + 1 pada x ≤ 2 memberi f⁻¹(x) = 2 − √(x − 1) untuk x ≥ 1.
+- **Kesalahan umum:** Mengambil tanda positif pada sisi x ≤ h; atau lupa menulis syarat x ≥ 1 pada domain invers.
+- **Keterkaitan:** Bab 3 Subbab B untuk bentuk puncak. Subbab A di bab ini untuk memilih domain monoton.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Simetri grafik dan sifat aljabar</strong></summary>
+<summary><strong>C. Fungsi pecahan dengan penyebut kuadrat</strong></summary>
 
-**Brief:** Susun alur metode untuk “Simetri grafik dan sifat aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membatasi fungsi pecahan dengan penyebut kuadrat agar memiliki invers.
+- **Cakupan:** Fungsi pecahan dengan penyebut kuadrat; sisi x > 1; invers dengan syarat domain.
+- **Kedalaman:** Penyelesaian pecahan untuk x dengan pemeriksaan tanda penyebut.
+- **Istilah dan definisi:** Pada x > 1, f memiliki range (0, ∞). Invers f⁻¹(x) = 1 + 1/√x untuk x > 0.
+- **Notasi:** Notasi (0, ∞) menyatakan himpunan bilangan real positif tanpa batas.
+- **Persamaan atau metode:** Tulis y(x − 1)² = 1, ambil akar dengan syarat x − 1 > 0, lalu selesaikan untuk x.
+- **Asumsi dan batas:** Berlaku pada domain x > 1. Pada x < 1 rumus invers berbeda.
+- **Contoh penerapan:** f(2) = 1 dan f⁻¹(1) = 1 + 1/√1 = 2 sesuai dengan pasangan invers. Selain itu, f(3) = 1/4 dan f⁻¹(1/4) = 3.
+- **Kesalahan umum:** Menggunakan akar dengan tanda negatif untuk x > 1, yang memberi x < 1 dan melanggar syarat domain.
+- **Keterkaitan:** Bab 4 Subbab A untuk syarat penyebut. Subbab B di bab ini untuk fungsi kuadrat dengan puncak.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Simetri grafik dan sifat aljabar</strong></summary>
+<summary><strong>D. Memilih cabang invers</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Simetri grafik dan sifat aljabar” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih cabang invers untuk fungsi pangkat genap dan menulis rumus untuk setiap cabang.
+- **Cakupan:** Cabang invers x² pada x ≥ 0 dan x ≤ 0; pemilihan tanda akar.
+- **Kedalaman:** Pemilihan tanda akar dari domain yang diberikan; tanpa domain implisit.
+- **Istilah dan definisi:** f(x) = x² pada x ≥ 0 memiliki f⁻¹(x) = √x untuk x ≥ 0; pada x ≤ 0 memiliki f⁻¹(x) = −√x untuk x ≥ 0.
+- **Notasi:** Cabang adalah bagian domain tempat fungsi monoton. Tanda akar mengikuti pilihan cabang.
+- **Persamaan atau metode:** Tentukan tanda x pada domain yang dipilih, lalu pilih akar dengan tanda yang sesuai.
+- **Asumsi dan batas:** Pemilihan cabang mengikuti domain yang diberikan. Tanpa domain, invers tidak tunggal.
+- **Contoh penerapan:** Untuk y = 9 pada cabang x ≥ 0, x = 3; pada cabang x ≤ 0, x = −3.
+- **Kesalahan umum:** Menggunakan kedua tanda akar bersamaan pada satu rumus invers; atau menyatakan invers tanpa domain.
+- **Keterkaitan:** Subbab A untuk pemilihan domain monoton. Bab 11 Subbab E untuk kasus tanpa invers.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Simetri grafik dan sifat aljabar</strong></summary>
+<summary><strong>E. Kasus batas: domain yang tidak memuat seluruh range</strong></summary>
 
-**Brief:** Uji “Simetri grafik dan sifat aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah domain pilihan memuat semua nilai yang dibutuhkan untuk invers.
+- **Cakupan:** Domain pilihan yang tidak memuat seluruh range; kehilangan nilai; domain invers yang sempit.
+- **Kedalaman:** Penghitungan range pada domain pilihan dan perbandingan dengan nilai target.
+- **Istilah dan definisi:** Dom f⁻¹ = ran f pada domain pilihan. Jika ran f tidak memuat seluruh nilai target, invers tidak penuh.
+- **Notasi:** ran f menyatakan range pada domain yang dipilih.
+- **Persamaan atau metode:** Pada f(x) = x² dengan x ≥ 1, ran f = [1, ∞). Nilai y = 0 tidak dicapai sehingga tidak ada invers pada y = 0.
+- **Asumsi dan batas:** Domain pilihan harus dinyatakan dengan jelas dan konsisten dengan rumus invers.
+- **Contoh penerapan:** f(x) = x² pada x ≥ 1 memiliki f⁻¹(x) = √x dengan domain x ≥ 1, bukan x ≥ 0.
+- **Kesalahan umum:** Menulis domain invers sebagai seluruh ℝ atau x ≥ 0 tanpa menghitung range pada domain pilihan.
+- **Keterkaitan:** Subbab A untuk domain monoton. Bab 12 Subbab E untuk rumus yang tidak sah pada domain penuh.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 14: Persamaan fungsi dan identitas fungsi</strong></summary>
+<summary><strong>Bab 14: Grafik fungsi dan inversnya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan fungsi dan identitas fungsi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan fungsi dan identitas fungsi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Hubungan grafik f dan f⁻¹ melalui pencerminan terhadap garis y = x, termasuk titik potong dan uji grafik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan fungsi dan identitas fungsi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menggambarkan grafik f⁻¹ dari grafik f, menentukan titik potong f dengan f⁻¹, dan memeriksa apakah grafik hasil pencerminan merupakan fungsi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan fungsi dan identitas fungsi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Grafik f dan f⁻¹ pada bidang koordinat dengan fungsi yang sudah diketahui rumusnya. Rumus invers dibahas di Bab 12 dan pemilihan domain di Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Persamaan fungsi dan identitas fungsi</strong></summary>
+<summary><strong>A. Pencerminan terhadap garis y = x</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Persamaan fungsi dan identitas fungsi” dalam Fungsi Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggambarkan grafik f⁻¹ sebagai pencerminan grafik f terhadap garis y = x.
+- **Cakupan:** Pencerminan grafik f terhadap garis y = x; pertukaran koordinat.
+- **Kedalaman:** Penggambaran titik pada kisi dan pencerminan manual.
+- **Istilah dan definisi:** Grafik f⁻¹ adalah pencerminan grafik f terhadap garis y = x.
+- **Notasi:** Garis y = x adalah himpunan titik (t, t) untuk setiap t real.
+- **Persamaan atau metode:** Ambil beberapa titik pada f, tukar koordinatnya, lalu periksa apakah titik itu berada pada f⁻¹.
+- **Asumsi dan batas:** Berlaku untuk f yang memiliki invers pada domain yang digambar.
+- **Contoh penerapan:** f(x) = 2x + 3 memuat titik (0, 3) dan (1, 5). Maka f⁻¹ memuat (3, 0) dan (5, 1), sesuai f⁻¹(x) = (x − 3)/2.
+- **Kesalahan umum:** Mencerminkan terhadap sumbu-x atau sumbu-y, bukan terhadap garis y = x.
+- **Keterkaitan:** Bab 1 Subbab A untuk makna pasangan terurut. Bab 3 Subbab A untuk grafik fungsi linear.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Persamaan fungsi dan identitas fungsi</strong></summary>
+<summary><strong>B. Pertukaran koordinat pada tabel nilai</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Persamaan fungsi dan identitas fungsi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuat tabel nilai f⁻¹ dari tabel nilai f dengan menukar kolom masukan dan keluaran.
+- **Cakupan:** Tabel nilai f dan f⁻¹; pertukaran kolom; pengurutan ulang baris.
+- **Kedalaman:** Penyusunan tabel untuk fungsi kuadrat pada domain tertentu; pemeriksaan tiga pasangan.
+- **Istilah dan definisi:** Setiap baris (x, f(x)) pada tabel f menjadi baris (f(x), x) pada tabel f⁻¹.
+- **Notasi:** Kolom x dan kolom f(x) menjadi kolom masukan dan keluaran secara berurutan.
+- **Persamaan atau metode:** Tukar kolom, urutkan ulang baris menurut nilai baru pada kolom masukan, lalu periksa tiga pasangan.
+- **Asumsi dan batas:** Tabel harus berasal dari fungsi bijektif. Baris dengan keluaran sama dari dua masukan berbeda menunjukkan tabel tidak sah.
+- **Contoh penerapan:** Tabel f: (0, 1), (1, 4), (2, 9) menjadi tabel f⁻¹: (1, 0), (4, 1), (9, 2) untuk f(x) = (x + 1)².
+- **Kesalahan umum:** Menukar tabel tetapi tidak mengurutkan ulang baris; atau menganggap tabel dengan dua keluaran sama tetap bisa dibalik.
+- **Keterkaitan:** Subbab A untuk pencerminan. Bab 2 Subbab C untuk menyusun rumus dari tabel nilai.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Persamaan fungsi dan identitas fungsi</strong></summary>
+<summary><strong>C. Titik potong f dan f⁻¹</strong></summary>
 
-**Brief:** Susun alur metode untuk “Persamaan fungsi dan identitas fungsi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan titik potong grafik f dan f⁻¹ dan membedakan titik potong pada garis y = x dari pasangan titik simetris.
+- **Cakupan:** Titik potong f dan f⁻¹; titik pada y = x; pasangan simetris (a, b) dan (b, a).
+- **Kedalaman:** Penyelesaian f(x) = x dan pencarian pasangan simetris dari dua persamaan.
+- **Istilah dan definisi:** Untuk titik potong (a, a), berlaku f(a) = a dan f⁻¹(a) = a.
+- **Notasi:** (a, b) menyatakan titik potong. (a, a) menyatakan titik pada garis y = x.
+- **Persamaan atau metode:** Selesaikan f(x) = x, lalu periksa setiap solusi pada domain f dan f⁻¹. Pasangan simetris dicari dari sistem f(a) = b, f(b) = a.
+- **Asumsi dan batas:** Titik potong yang bukan pada y = x muncul sebagai pasangan simetris (a, b) dan (b, a) pada grafik f. Pemeriksaan wajib memakai domain f dan f⁻¹.
+- **Contoh penerapan:** f(x) = 2x + 3 dan f⁻¹(x) = (x − 3)/2 berpotongan di (−3, −3) karena f(−3) = −3 dan f⁻¹(−3) = −3.
+- **Kesalahan umum:** Menganggap semua titik potong f dan f⁻¹ terletak pada y = x; atau mencari titik potong dengan menyelesaikan f(x) = f⁻¹(x) tanpa memeriksa domain.
+- **Keterkaitan:** Bab 11 Subbab C untuk verifikasi invers. Subbab A di bab ini untuk garis y = x.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Persamaan fungsi dan identitas fungsi</strong></summary>
+<summary><strong>D. Domain dan range pada grafik invers</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Persamaan fungsi dan identitas fungsi” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca domain dan range f⁻¹ dari grafik f, sesuai dengan sumbu-x dan sumbu-y yang ditukar.
+- **Cakupan:** Domain dan range f⁻¹ dari grafik f; proyeksi grafik pada sumbu.
+- **Kedalaman:** Pembacaan rentang dari grafik sederhana; tanpa konstruksi proyeksi formal.
+- **Istilah dan definisi:** Dom f⁻¹ = ran f dan ran f⁻¹ = dom f.
+- **Notasi:** Dom dan ran menyatakan domain dan range fungsi.
+- **Persamaan atau metode:** Proyeksikan grafik f ke sumbu-y untuk memperoleh domain f⁻¹, lalu proyeksikan ke sumbu-x untuk range.
+- **Asumsi dan batas:** Grafik harus dibatasi pada domain yang dipilih. Grafik fungsi tanpa batas memberi range yang tidak terbatas.
+- **Contoh penerapan:** Jika f(x) = √(x + 2) untuk x ≥ −2, maka grafik f⁻¹ memiliki domain x ≥ 0 dan range y ≥ −2.
+- **Kesalahan umum:** Membaca domain f⁻¹ langsung dari domain f tanpa menukar sumbu.
+- **Keterkaitan:** Bab 12 Subbab C untuk invers akar. Bab 1 Subbab B untuk domain dan range.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Persamaan fungsi dan identitas fungsi</strong></summary>
+<summary><strong>E. Kasus batas: grafik hasil pencerminan yang bukan fungsi</strong></summary>
 
-**Brief:** Uji “Persamaan fungsi dan identitas fungsi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan uji garis vertikal pada grafik f⁻¹ untuk menentukan apakah f⁻¹ adalah fungsi.
+- **Cakupan:** Uji garis vertikal pada grafik f⁻¹; setara dengan uji garis mendatar pada grafik f.
+- **Kedalaman:** Uji pada fungsi kuadrat tanpa pembatasan dan pada fungsi linear.
+- **Istilah dan definisi:** Uji garis mendatar pada f setara dengan uji garis vertikal pada f⁻¹ karena pencerminan menukar sumbu.
+- **Notasi:** Garis vertikal x = c dan garis mendatar y = c.
+- **Persamaan atau metode:** Untuk setiap y = c pada grafik f, hitung jumlah titik potong. Jika lebih dari satu, grafik f⁻¹ bukan fungsi.
+- **Asumsi dan batas:** Berlaku bila f diberikan sebagai grafik lengkap pada domain yang diketahui.
+- **Contoh penerapan:** f(x) = x² pada ℝ: garis y = 1 memotong grafik di x = ±1, sehingga pencerminan memberi dua titik (1, 1) dan (1, −1) yang berada pada garis x = 1.
+- **Kesalahan umum:** Menganggap grafik hasil pencerminan selalu fungsi; atau menggunakan uji garis vertikal pada f, bukan pada f⁻¹.
+- **Keterkaitan:** Bab 10 Subbab B untuk uji garis mendatar. Bab 1 Subbab D untuk uji garis vertikal.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 15: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
+<summary><strong>Bab 15: Model fungsi dan studi kasus</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemodelan, interpretasi, dan validasi grafik” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Pemodelan, interpretasi, dan validasi grafik”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Penerapan fungsi, komposisi, dan invers pada model biaya, luas, pertumbuhan rata-rata, dan gerak, termasuk pemilihan domain praktis.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Pemodelan, interpretasi, dan validasi grafik”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menyusun model fungsi dari situasi nyata, menentukan domain praktis, menurunkan invers jika dibutuhkan, dan memeriksa hasilnya dengan satuan dan nilai uji.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemodelan, interpretasi, dan validasi grafik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada fungsi aljabar dan representasinya; kalkulus, analisis kompleks, dan ruang fungsi abstrak tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Model sederhana dengan satu variabel dan satu fungsi utama. Sistem persamaan dan model dengan lebih dari satu peubah tidak dibahas di buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
+<summary><strong>A. Model biaya linear dan inversnya</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Pemodelan, interpretasi, dan validasi grafik” dalam Fungsi Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun fungsi biaya linear dari data lalu menentukan jumlah unit dari biaya yang diketahui.
+- **Cakupan:** Model biaya linear; tarif per unit; biaya tetap; invers untuk jumlah unit.
+- **Kedalaman:** Penyusunan model dari dua data dan penerapan invers untuk nilai target.
+- **Istilah dan definisi:** C(q) = c·q + F dengan c tarif per unit dan F biaya tetap, q ≥ 0 dalam unit.
+- **Notasi:** C dalam rupiah. q dalam unit. c dan F konstanta positif.
+- **Persamaan atau metode:** Tulis C(q) dari dua data, cari invers q = (C − F)/c, lalu periksa dengan nilai uji.
+- **Asumsi dan batas:** Biaya tidak negatif dan jumlah unit berupa bilangan bulat nonnegatif bila barang dihitung per unit.
+- **Contoh penerapan:** Tarif Rp5.000 per unit dengan biaya tetap Rp20.000 memberi C(q) = 5000q + 20000 dan q = (C − 20000)/5000. Untuk C = 70.000, q = 10.
+- **Kesalahan umum:** Mengabaikan biaya tetap saat membalik fungsi; atau menulis domain q tanpa membatasi q ke bilangan bulat.
+- **Keterkaitan:** Bab 12 Subbab B untuk invers linear. Bab 3 Subbab A untuk gradien dan titik potong.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
+<summary><strong>B. Model luas dan invers akar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemodelan, interpretasi, dan validasi grafik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun model luas persegi, menurunkan sisi dari luas, dan menentukan domainnya.
+- **Cakupan:** Model luas persegi; invers akar; domain nonnegatif; konsistensi satuan.
+- **Kedalaman:** Penurunan sisi dari luas dengan pemeriksaan satuan.
+- **Istilah dan definisi:** L(s) = s² untuk s ≥ 0, dengan L dalam satuan luas dan s dalam satuan panjang.
+- **Notasi:** L luas. s sisi persegi. Sisi tidak boleh negatif.
+- **Persamaan atau metode:** Bentuk invers sisi s = √L. Periksa dengan memasukkan L = 49 untuk mendapatkan s = 7.
+- **Asumsi dan batas:** Model berlaku untuk persegi dengan sisi nonnegatif dan satuan panjang yang konsisten.
+- **Contoh penerapan:** Luas lantai 49 m² berarti sisi 7 m. Dengan L(7) = 49 kembali diperoleh luas yang sama.
+- **Kesalahan umum:** Mengambil s = −√L sebagai sisi; atau menulis sisi tanpa satuan.
+- **Keterkaitan:** Bab 5 Subbab A untuk domain akar. Bab 11 Subbab D untuk domain invers.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
+<summary><strong>C. Model rata-rata biaya dan asimtot datar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Pemodelan, interpretasi, dan validasi grafik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun fungsi biaya rata-rata dan menjelaskan perilakunya ketika jumlah unit membesar.
+- **Cakupan:** Biaya rata-rata sebagai fungsi rasional; asimtot datar; domain q > 0.
+- **Kedalaman:** Pemisahan pecahan dan penilaian perilaku untuk nilai besar; tanpa limit formal.
+- **Istilah dan definisi:** A(q) = c + F/q untuk q > 0. Ketika q membesar, F/q mendekati nol sehingga A(q) mendekati c.
+- **Notasi:** A(q) dalam rupiah per unit. F biaya tetap, c tarif per unit.
+- **Persamaan atau metode:** Pisahkan pecahan menjadi c + F/q, lalu jelaskan bahwa F/q mengecil bila q membesar.
+- **Asumsi dan batas:** Domain q > 0 karena jumlah unit harus positif agar rata-rata terdefinisi.
+- **Contoh penerapan:** Untuk c = 5000 dan F = 20000, A(q) = 5000 + 20000/q. Pada q = 10, A = 7000; pada q = 100, A = 5200.
+- **Kesalahan umum:** Menganggap A(q) selalu sama dengan c untuk semua q; atau memasukkan q = 0 ke rumus.
+- **Keterkaitan:** Bab 4 Subbab D untuk asimtot datar. Bab 15 Subbab A untuk model biaya total.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
+<summary><strong>D. Model jarak dan waktu dengan invers</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemodelan, interpretasi, dan validasi grafik” dalam Fungsi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun fungsi jarak terhadap waktu dan menentukan waktu tempuh dari jarak yang diketahui.
+- **Cakupan:** Model jarak dan waktu dengan kecepatan tetap; invers waktu; konversi satuan.
+- **Kedalaman:** Penghitungan waktu dari jarak dan kecepatan; pemeriksaan konversi satuan.
+- **Istilah dan definisi:** d(t) = v·t dengan v > 0 kecepatan dan t ≥ 0 waktu.
+- **Notasi:** d jarak, t waktu, v kecepatan tetap.
+- **Persamaan atau metode:** Tentukan kecepatan dari data, tulis d(t), lalu balik menjadi t(d) = d/v.
+- **Asumsi dan batas:** Kecepatan konstan selama rentang waktu. Domain t ≥ 0 karena waktu tidak negatif.
+- **Contoh penerapan:** Dengan v = 60 km/jam, d(t) = 60t dan t(d) = d/60. Untuk d = 150 km, t = 2,5 jam.
+- **Kesalahan umum:** Mencampur satuan menit dan jam tanpa konversi; atau menulis t(d) = 60d.
+- **Keterkaitan:** Bab 12 Subbab B untuk invers linear. Bab 15 Subbab E untuk domain praktis.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemodelan, interpretasi, dan validasi grafik</strong></summary>
+<summary><strong>E. Kasus batas: domain praktis dan pemilihan cabang pada model</strong></summary>
 
-**Brief:** Uji “Pemodelan, interpretasi, dan validasi grafik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan domain praktis sebuah model dan memilih cabang invers yang sesuai dengan konteks.
+- **Cakupan:** Model lemparan dengan fungsi kuadrat; domain praktis; dua cabang waktu.
+- **Kedalaman:** Penentuan domain dari h ≥ 0 dan pemilihan cabang sesuai pertanyaan.
+- **Istilah dan definisi:** h(t) = −5t² + 20t memiliki puncak di t = 2 dengan h = 20. Domain praktis adalah 0 ≤ t ≤ 4 karena h ≥ 0.
+- **Notasi:** h tinggi dalam meter, t waktu dalam detik.
+- **Persamaan atau metode:** Ambil t = 2 sebagai pemisah cabang, lalu selesaikan untuk t dengan memilih akar sesuai sisi yang diinginkan.
+- **Asumsi dan batas:** Model diasumsikan mengabaikan hambatan udara. Domain praktis memuat hanya waktu ketika objek berada di atas tanah.
+- **Contoh penerapan:** h = 15 memberi t = 1 dan t = 3 pada domain praktis. Kedua nilai valid, tetapi hanya salah satu sesuai pertanyaan naik atau turun.
+- **Kesalahan umum:** Memakai domain t ∈ ℝ untuk model fisik; atau memilih satu akar tanpa menyebut konteks.
+- **Keterkaitan:** Bab 13 Subbab B untuk fungsi kuadrat dengan puncak. Subbab D di bab ini untuk satuan waktu dan jarak.
 
 </details>
 
@@ -5116,707 +5870,1461 @@
 <details>
 <summary><strong>Buku 05: Sistem Persamaan: Eliminasi, Substitusi, dan Struktur Solusi</strong></summary>
 
-**Fokus:** Sistem Persamaan — Sistem dua/tiga variabel, substitusi, kombinasi linear, matriks augmentasi, pivot, bentuk eselon, konsistensi, sistem homogen, dan model dasar.
+**Fokus:** Sistem persamaan linear dua dan tiga variabel: substitusi, eliminasi, matriks augmentasi, eliminasi Gauss, klasifikasi solusi, sistem homogen, sistem berparameter, sistem tidak linear sederhana, dan pemodelan.
 
 **Level:** Menengah
 
-**Prasyarat:** Persamaan linear satu variabel, operasi aljabar, grafik garis, dan manipulasi persamaan.
+**Posisi dalam seri:** Buku kelima cabang Aljabar. Buku ini bergantung pada Buku 01 (ekspresi, substitusi, dan suku sejenis) serta Buku 02 (kesetaraan, himpunan solusi, dan persamaan linear serta kuadrat). Buku ini menjadi prasyarat langsung bagi Buku 06 (matriks dan determinan) dan Buku 07 (ruang vektor dan transformasi linear). Buku 04 merujuk ke buku ini untuk sistem dengan beberapa variabel.
 
-**Tujuan buku:** Mengembangkan strategi sistematis untuk menemukan dan mengklasifikasikan solusi sistem persamaan.
+**Prasyarat:** Substitusi dan penyederhanaan ekspresi dari Buku 01 (terutama Bab 4 dan Bab 6); prinsip kesetaraan, himpunan solusi, dan persamaan linear dari Buku 02 (terutama Bab 1, Bab 2, dan Bab 3); pemfaktoran kuadrat dari Buku 02 Bab 7 untuk Bab 13.
 
-**Cakupan:** Sistem dua/tiga variabel, substitusi, kombinasi linear, matriks augmentasi, pivot, bentuk eselon, konsistensi, sistem homogen, dan model dasar.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 11 merupakan jalur inti. Bab 12 sampai Bab 15 merupakan pengayaan terarah: sistem berparameter, sistem tidak linear sederhana, pemodelan, dan studi kasus. Subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
 
-**Batas cakupan:** Teori matriks umum, ruang vektor, dan analisis numerik lanjutan dibahas di buku lain.
+**Tujuan buku:** Membangun kemampuan menyelesaikan sistem persamaan dengan substitusi dan eliminasi, lalu membaca struktur solusinya sebagai unik, tak hingga, atau tidak ada.
 
-**Hasil belajar:** Menyelesaikan sistem dengan substitusi, eliminasi, dan eliminasi Gauss; mengklasifikasikan sistem sebagai konsisten atau tidak; mengenali variabel bebas; menafsirkan solusi sistem linear dan nonlinier sederhana.
+**Cakupan:** Sistem dua dan tiga persamaan linear dan makna geometrisnya; substitusi; eliminasi; kombinasi linear dan operasi baris; matriks augmentasi; bentuk eselon baris dan RREF; eliminasi Gauss dan Gauss-Jordan; konsistensi dan klasifikasi solusi; sistem homogen; sistem berparameter; sistem tidak linear sederhana; pemodelan dan pemeriksaan solusi.
 
-**Pola evaluasi:** Nilai solusi yang diverifikasi ke semua persamaan, klasifikasi pivot, serta penjelasan sistem tak konsisten/berparameter.
+**Batas cakupan:** Tidak membahas operasi matriks umum, invers matriks, dan determinan (Buku 06); ruang vektor, basis, dan dimensi secara formal (Buku 07); sistem linear dengan banyak variabel secara umum; metode numerik iteratif; serta sistem persamaan tidak linear umum.
 
+**Hasil belajar:** Menyelesaikan sistem dua dan tiga variabel dengan substitusi dan eliminasi; menyusun matriks augmentasi dan melakukan eliminasi Gauss serta Gauss-Jordan; mengklasifikasikan solusi sebagai unik, tak hingga, atau tidak ada; menafsirkan solusi dalam konteks model.
+
+**Pola evaluasi:** Tulis sistem dan pilih metode sebelum menghitung, periksa setiap solusi pada semua persamaan, dan nyatakan jenis solusi sebelum menafsirkan hasil.
+
 <details>
-<summary><strong>Bab 1: Makna sistem dan pasangan solusi</strong></summary>
+<summary><strong>Bab 1: Sistem dua persamaan dan makna geometris</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Makna sistem dan pasangan solusi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Makna sistem dan pasangan solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Sistem dua persamaan linear dua variabel sebagai himpunan syarat yang harus dipenuhi bersama, dengan makna geometris berupa dua garis pada bidang.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Makna sistem dan pasangan solusi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menyatakan himpunan solusi sistem sebagai irisan, mengenali tiga kemungkinan posisi dua garis, dan menguji apakah sebuah pasangan terurut merupakan solusi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Makna sistem dan pasangan solusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem dua persamaan linear dua variabel dan makna geometrisnya. Sistem tiga variabel dibahas di Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Makna sistem dan pasangan solusi</strong></summary>
+<summary><strong>A. Sistem dua persamaan dan himpunan solusinya</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Makna sistem dan pasangan solusi” dalam Sistem Persamaan. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan solusi sistem dua persamaan linear dengan menemukan pasangan yang memenuhi kedua persamaan sekaligus.
+- **Cakupan:** Sistem dua persamaan linear, himpunan solusi sistem, dan perbedaannya dengan solusi satu persamaan.
+- **Kedalaman:** Pemeriksaan pasangan kandidat pada kedua persamaan, lalu penulisan himpunan solusi sebagai irisan dua himpunan.
+- **Istilah dan definisi:** Sistem persamaan adalah sekumpulan persamaan yang harus dipenuhi oleh nilai variabel yang sama secara bersamaan.
+- **Notasi:** Sistem ditulis dengan kurung kurawal, misalnya { x + y = 5; x − y = 1 }, dan solusinya ditulis sebagai pasangan terurut (x, y).
+- **Persamaan atau metode:** Himpunan solusi sistem = himpunan solusi persamaan pertama ∩ himpunan solusi persamaan kedua.
+- **Asumsi dan batas:** Kedua persamaan linear dan koefisiennya diketahui. Variabel x dan y bernilai real.
+- **Contoh penerapan:** x + y = 5 dan x − y = 1 memiliki solusi (3, 2), karena 3 + 2 = 5 dan 3 − 2 = 1.
+- **Kesalahan umum:** Mengira solusi sistem cukup memenuhi satu persamaan saja; atau menulis solusi sebagai dua nilai terpisah tanpa pasangan.
+- **Keterkaitan:** Buku 01 Bab 1 Subbab A untuk makna variabel. Buku 02 Bab 1 Subbab B untuk uji nilai pada himpunan solusi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Makna sistem dan pasangan solusi</strong></summary>
+<summary><strong>B. Makna geometris: tiga kemungkinan posisi dua garis</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Makna sistem dan pasangan solusi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan apakah dua garis berpotongan di satu titik, sejajar tanpa titik temu, atau berimpit.
+- **Cakupan:** Persamaan linear dua variabel sebagai garis pada bidang koordinat, dan posisi relatif dua garis.
+- **Kedalaman:** Bandingkan gradien dan titik potong sumbu-y untuk menentukan posisi relatif kedua garis.
+- **Istilah dan definisi:** Dua garis berimpit bila keduanya memiliki gradien dan titik potong sumbu-y yang sama setelah disederhanakan.
+- **Notasi:** y = m x + c menyatakan garis dengan gradien m dan titik potong sumbu-y c.
+- **Persamaan atau metode:** Garis sejajar memiliki gradien sama tetapi c berbeda; garis berpotongan memiliki gradien berbeda.
+- **Asumsi dan batas:** Persamaan dinyatakan dalam bentuk y = mx + c. Koefisien b tidak nol agar bentuk itu berlaku.
+- **Contoh penerapan:** x + y = 5 dan x + y = 7 sejajar; 2x + 2y = 10 dan x + y = 5 berimpit; x + y = 5 dan x − y = 1 berpotongan di (3, 2).
+- **Kesalahan umum:** Menyimpulkan dua garis berpotongan hanya dengan melihat bentuk persamaan tanpa menghitung gradien.
+- **Keterkaitan:** Buku 04 Bab 3 Subbab A untuk gradien dan titik potong fungsi linear.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Makna sistem dan pasangan solusi</strong></summary>
+<summary><strong>C. Menguji pasangan terurut sebagai solusi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Makna sistem dan pasangan solusi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah pasangan (a, b) memenuhi kedua persamaan sistem.
+- **Cakupan:** Pengujian pasangan terurut dengan substitusi pada setiap persamaan dan penilaian hasilnya.
+- **Kedalaman:** Substitusikan a ke x dan b ke y pada kedua persamaan, lalu bandingkan hasilnya dengan ruas kanan.
+- **Istilah dan definisi:** Pasangan (a, b) adalah solusi sistem bila dan hanya bila memenuhi setiap persamaan dalam sistem.
+- **Notasi:** (a, b) menyatakan nilai x = a dan y = b.
+- **Persamaan atau metode:** Hitung ruas kiri setiap persamaan untuk (a, b), lalu periksa kesamaannya dengan ruas kanan.
+- **Asumsi dan batas:** Variabel diganti dengan bilangan tetap. Pengujian tidak menghasilkan solusi baru.
+- **Contoh penerapan:** Pada sistem x + y = 5 dan x − y = 1, pasangan (2, 3) gagal karena 2 − 3 = −1 ≠ 1.
+- **Kesalahan umum:** Hanya menguji persamaan pertama; atau tertukar urutan a dan b saat mengganti variabel.
+- **Keterkaitan:** Bab 2 untuk substitusi sebagai cara menyelesaikan sistem. Buku 02 Bab 1 Subbab B untuk uji nilai.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Makna sistem dan pasangan solusi</strong></summary>
+<summary><strong>D. Notasi sistem dan urutan variabel</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Makna sistem dan pasangan solusi” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis sistem dua persamaan dengan notasi yang konsisten dan urutan variabel yang tetap.
+- **Cakupan:** Notasi kurung kurawal, urutan variabel x lalu y, dan penulisan koefisien nol pada persamaan yang tidak memuat variabel.
+- **Kedalaman:** Susun setiap persamaan dengan variabel dalam urutan yang sama, lalu tulis koefisien yang hilang sebagai nol.
+- **Istilah dan definisi:** Notasi sistem memakai kurung kurawal untuk menyatakan persamaan yang dipenuhi bersama.
+- **Notasi:** { a₁x + b₁y = c₁; a₂x + b₂y = c₂ } dengan koefisien a₁, b₁, a₂, b₂ dan konstanta c₁, c₂.
+- **Persamaan atau metode:** Susun ulang persamaan menjadi bentuk ax + by = c sebelum membandingkan koefisien.
+- **Asumsi dan batas:** Koefisien dan konstanta bernilai real. Urutan variabel dianggap tetap sepanjang penyelesaian.
+- **Contoh penerapan:** Sistem y = 2x − 1 ditulis ulang sebagai −2x + y = −1 agar koefisien x dan y dapat dibandingkan.
+- **Kesalahan umum:** Menukar urutan variabel di satu persamaan tetapi tidak di persamaan lain, sehingga koefisien terbaca salah.
+- **Keterkaitan:** Buku 01 Bab 6 Subbab A untuk syarat suku sejenis. Bab 4 untuk notasi sistem tiga variabel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Makna sistem dan pasangan solusi</strong></summary>
+<summary><strong>E. Kasus batas: sistem tanpa solusi dan tak hingga solusi</strong></summary>
 
-**Brief:** Uji “Makna sistem dan pasangan solusi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali sistem yang tidak memiliki solusi dan sistem yang memiliki tak hingga solusi.
+- **Cakupan:** Dua garis sejajar berbeda menghasilkan sistem tanpa solusi; dua persamaan yang sama menghasilkan tak hingga solusi.
+- **Kedalaman:** Sederhanakan kedua persamaan ke bentuk yang dapat dibandingkan, lalu periksa konstanta dan koefisien.
+- **Istilah dan definisi:** Sistem tanpa solusi adalah sistem yang tidak memiliki pasangan terurut yang memenuhi semua persamaan.
+- **Notasi:** Sistem tak hingga solusi memiliki banyak pasangan terurut yang memenuhi semua persamaan.
+- **Persamaan atau metode:** Bandingkan rasio koefisien dan konstanta; jika rasio koefisien sama tetapi konstanta berbeda, tidak ada solusi.
+- **Asumsi dan batas:** Koefisien tidak semuanya nol. Kasus ini berlaku untuk sistem linear dua variabel.
+- **Contoh penerapan:** x + y = 2 dan 2x + 2y = 5 tidak memiliki solusi; x + y = 2 dan 2x + 2y = 4 memiliki tak hingga solusi.
+- **Kesalahan umum:** Menyimpulkan sistem memiliki solusi unik hanya karena kedua persamaan terlihat berbeda.
+- **Keterkaitan:** Bab 3 Subbab E untuk kasus batas pada eliminasi. Buku 02 Bab 3 Subbab E untuk persamaan tanpa atau semua solusi.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Sistem linear dua variabel secara grafis</strong></summary>
+<summary><strong>Bab 2: Substitusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem linear dua variabel secara grafis” sebagai keterampilan terukur: pembaca harus menerjemahkan “Sistem linear dua variabel secara grafis” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Metode substitusi untuk menyelesaikan sistem dua persamaan linear dengan mengganti satu variabel menggunakan persamaan lain.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Sistem linear dua variabel secara grafis” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat memilih variabel yang mudah diisolasi, menyelesaikan sistem dengan substitusi, dan mendeteksi kontradiksi atau ketergantungan dari hasil substitusi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sistem linear dua variabel secara grafis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Metode substitusi untuk sistem linear dua variabel dan tiga variabel sederhana. Eliminasi dibahas di Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sistem linear dua variabel secara grafis</strong></summary>
+<summary><strong>A. Substitusi dari persamaan yang sudah terisolasi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Sistem linear dua variabel secara grafis” dalam Sistem Persamaan, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem ketika salah satu persamaan sudah memuat variabel yang terisolasi.
+- **Cakupan:** Substitusi ekspresi variabel dari satu persamaan ke persamaan lain, lalu penyelesaian persamaan satu variabel.
+- **Kedalaman:** Ganti variabel yang terisolasi ke persamaan kedua, selesaikan untuk variabel tersisa, lalu hitung variabel pertama.
+- **Istilah dan definisi:** Substitusi adalah penggantian satu variabel dengan ekspresi yang sama nilainya dari persamaan lain.
+- **Notasi:** Bentuk y = ekspresi menyatakan variabel y sebagai fungsi dari x.
+- **Persamaan atau metode:** y = 2x − 1 dan x + y = 8 menjadi x + (2x − 1) = 8; sehingga 3x = 9 dan x = 3, y = 5.
+- **Asumsi dan batas:** Persamaan yang dipilih untuk substitusi memiliki variabel dengan koefisien satu atau sudah terisolasi.
+- **Contoh penerapan:** Untuk y = 2x − 1 dan x + y = 8, diperoleh (3, 5). Periksa: 3 + 5 = 8 dan 2·3 − 1 = 5.
+- **Kesalahan umum:** Mengganti y dengan 2x − 1 tanpa tanda kurung, sehingga x + 2x − 1 = 8 terbaca sebagai benar padahal tanda minus tidak ikut.
+- **Keterkaitan:** Buku 02 Bab 3 Subbab A untuk mengisolasi variabel pada persamaan linear.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sistem linear dua variabel secara grafis</strong></summary>
+<summary><strong>B. Memilih variabel yang mudah diisolasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sistem linear dua variabel secara grafis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membandingkan dua pilihan variabel yang akan diisolasi dan memilih yang menghasilkan perhitungan paling sederhana.
+- **Cakupan:** Pilihan variabel dengan koefisien ±1 menghindari pecahan; kadang pecahan tetap tidak dapat dihindari.
+- **Kedalaman:** Hitung kedua pilihan secara singkat, bandingkan banyaknya pecahan, lalu pilih yang paling sederhana.
+- **Istilah dan definisi:** Variabel yang mudah diisolasi adalah variabel yang koefisiennya ±1 pada salah satu persamaan sehingga isolasinya tidak menghasilkan pecahan.
+- **Notasi:** x = 7 − 3y dan y = 2x − 1 adalah dua pilihan substitusi untuk sistem yang sama.
+- **Persamaan atau metode:** Untuk x + 3y = 7 dan 2x − y = 1, isolasi y dari persamaan kedua memberi y = 2x − 1 tanpa pecahan.
+- **Asumsi dan batas:** Sistem linear dengan dua variabel. Pilihan apa pun menghasilkan solusi yang sama jika perhitungannya benar.
+- **Contoh penerapan:** Dari y = 2x − 1 dan x + 3y = 7: x + 3(2x − 1) = 7 menjadi 7x = 10, sehingga x = 10/7 dan y = 13/7.
+- **Kesalahan umum:** Memilih variabel tanpa membandingkan pilihan, lalu memperoleh pecahan yang rumit tanpa perlu.
+- **Keterkaitan:** Subbab A untuk prosedur substitusi dasar. Buku 01 Bab 12 Subbab A untuk menyederhanakan pecahan.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Sistem linear dua variabel secara grafis</strong></summary>
+<summary><strong>C. Substitusi dengan tanda kurung dan variabel pada kedua ruas</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sistem linear dua variabel secara grafis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem ketika substitusi menghasilkan persamaan dengan tanda kurung.
+- **Cakupan:** Pengurangan atau perkalian dengan tanda kurung setelah substitusi, serta penyederhanaan menjadi bentuk linear.
+- **Kedalaman:** Ganti variabel dengan ekspresi dalam kurung, kalikan dengan sifat distributif, lalu kumpulkan suku sejenis.
+- **Istilah dan definisi:** Ekspresi dalam kurung yang didahului tanda minus harus dikalikan dengan −1 pada setiap sukunya.
+- **Notasi:** x = y + 4 dan 2x + 3y = 13 menjadi 2(y + 4) + 3y = 13.
+- **Persamaan atau metode:** Setelah substitusi, kalikan 2 ke (y + 4), kumpulkan 5y, lalu selesaikan 5y + 8 = 13 sehingga y = 1 dan x = 5.
+- **Asumsi dan batas:** Persamaan yang dihasilkan linear dalam satu variabel. Penyederhanaan mengikuti sifat distributif.
+- **Contoh penerapan:** Periksa (5, 1): 5 − 1 = 4 dan 2·5 + 3·1 = 13.
+- **Kesalahan umum:** Menulis 2y + 4 untuk 2(y + 4), lupa mengalikan konstanta 4 dengan 2.
+- **Keterkaitan:** Buku 01 Bab 4 Subbab A untuk substitusi dengan tanda kurung. Buku 01 Bab 6 Subbab C untuk menguraikan tanda kurung.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sistem linear dua variabel secara grafis</strong></summary>
+<summary><strong>D. Mendeteksi tidak ada solusi atau tak hingga solusi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Sistem linear dua variabel secara grafis” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali kontradiksi atau ketergantungan yang muncul setelah substitusi.
+- **Cakupan:** Hasil substitusi yang menjadi pernyataan salah seperti −2 = 3, atau pernyataan benar seperti 0 = 0.
+- **Kedalaman:** Setelah substitusi, sederhanakan kedua ruas. Jika variabel hilang dan hasil salah, tidak ada solusi; jika hasil benar, periksa parameter bebas.
+- **Istilah dan definisi:** Hasil berbentuk 0 = c dengan c ≠ 0 menunjukkan sistem tidak konsisten.
+- **Notasi:** 0·x + 0·y = 0 menunjukkan persamaan selalu benar; tidak menentukan nilai variabel.
+- **Persamaan atau metode:** y = x + 1 dan 2x − 2y = 3 menjadi 2x − 2(x + 1) = 3, sehingga −2 = 3; tidak ada solusi.
+- **Asumsi dan batas:** Substitusi dilakukan dengan benar. Hasil tanpa variabel menentukan jenis solusi.
+- **Contoh penerapan:** Untuk y = 2x dan 4x − 2y = 0: 4x − 4x = 0 menjadi 0 = 0, sehingga sistem memiliki tak hingga solusi (x, 2x).
+- **Kesalahan umum:** Menganggap 0 = 0 sebagai tanda tidak ada solusi; atau menyatakan solusi unik setelah muncul pernyataan 0 = 0.
+- **Keterkaitan:** Subbab E untuk kasus batas. Bab 3 Subbab E untuk kasus batas pada eliminasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sistem linear dua variabel secara grafis</strong></summary>
+<summary><strong>E. Kasus batas: koefisien variabel terisolasi nol</strong></summary>
 
-**Brief:** Uji “Sistem linear dua variabel secara grafis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menangani situasi ketika variabel yang ingin diisolasi memiliki koefisien nol atau tidak muncul.
+- **Cakupan:** Persamaan yang tidak memuat variabel tertentu dan cara membacanya sebagai bentuk satu variabel.
+- **Kedalaman:** Jika koefisien variabel yang diisolasi nol, pilih variabel lain atau nyatakan langsung nilai konstan dari persamaan itu.
+- **Istilah dan definisi:** Persamaan 0·x + b·y = c menyatakan y = c/b jika b ≠ 0 dan tidak memuat x.
+- **Notasi:** 0·x + 2y = 6 menghasilkan y = 3 tanpa memuat x.
+- **Persamaan atau metode:** Gunakan persamaan 0·x + 2y = 6 untuk memperoleh y = 3, lalu substitusikan y = 3 ke persamaan lain untuk x.
+- **Asumsi dan batas:** Substitusi hanya sah bila pembagian dengan koefisien tidak nol. Jika b = 0, persamaan tidak menentukan y.
+- **Contoh penerapan:** Dari 0·x + 2y = 6 dan x + y = 5: y = 3, x = 2; pasangan (2, 3) memenuhi kedua persamaan.
+- **Kesalahan umum:** Membagi dengan koefisien nol; atau menganggap persamaan 0·x + 0·y = 5 memberi nilai variabel.
+- **Keterkaitan:** Bab 3 Subbab D untuk parameter dan koefisien nol. Buku 02 Bab 3 Subbab D untuk parameter dan kasus koefisien nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Substitusi sebagai eliminasi variabel</strong></summary>
+<summary><strong>Bab 3: Eliminasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Substitusi sebagai eliminasi variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Substitusi sebagai eliminasi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Metode eliminasi untuk menyelesaikan sistem dua persamaan linear dengan menghilangkan satu variabel melalui penjumlahan atau pengurangan persamaan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Substitusi sebagai eliminasi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menyamakan koefisien dengan pengali yang tepat, menghilangkan variabel, menyelesaikan sistem dua variabel, dan mengenali kasus tanpa atau tak hingga solusi dari hasil eliminasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Substitusi sebagai eliminasi variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Eliminasi pada sistem linear dua variabel dan kasus pengali yang menghasilkan pecahan. Eliminasi pada sistem tiga variabel dibahas di Bab 4 dan Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Substitusi sebagai eliminasi variabel</strong></summary>
+<summary><strong>A. Eliminasi dengan penjumlahan langsung</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Substitusi sebagai eliminasi variabel” dalam Sistem Persamaan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghilangkan satu variabel dengan menjumlahkan dua persamaan ketika koefisiennya berlawanan.
+- **Cakupan:** Penjumlahan dua persamaan yang koefisien satu variabelnya berlawanan, sehingga variabel itu hilang.
+- **Kedalaman:** Cari pasangan koefisien yang berlawanan, jumlahkan kedua persamaan, lalu selesaikan variabel yang tersisa.
+- **Istilah dan definisi:** Eliminasi adalah menghilangkan satu variabel dengan mengombinasikan dua persamaan agar koefisiennya saling meniadakan.
+- **Notasi:** Penjumlahan (a₁ + a₂)x + (b₁ + b₂)y = c₁ + c₂ menghilangkan y jika b₁ = −b₂.
+- **Persamaan atau metode:** x + y = 10 dan x − y = 4: jumlahkan menjadi 2x = 14 sehingga x = 7; substitusi memberi y = 3.
+- **Asumsi dan batas:** Koefisien yang akan dihilangkan harus berlawanan tepat. Jika tidak, langkah pengali diperlukan.
+- **Contoh penerapan:** Periksa (7, 3): 7 + 3 = 10 dan 7 − 3 = 4.
+- **Kesalahan umum:** Menjumlahkan koefisien yang sama, bukan yang berlawanan; mengakibatkan variabel tidak hilang.
+- **Keterkaitan:** Buku 02 Bab 2 Subbab A untuk penjumlahan pada kedua ruas. Subbab B di bab ini untuk pengali koefisien.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Substitusi sebagai eliminasi variabel</strong></summary>
+<summary><strong>B. Menyamakan koefisien dengan pengali</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Substitusi sebagai eliminasi variabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengalikan persamaan dengan konstanta yang tepat sebelum eliminasi.
+- **Cakupan:** Pengali untuk menyamakan koefisien variabel dan pengurangan kedua persamaan yang sudah disejajarkan.
+- **Kedalaman:** Cari KPK koefisien variabel yang akan dihilangkan, kalikan masing-masing persamaan, lalu kurangkan.
+- **Istilah dan definisi:** Pengali adalah konstanta tak nol yang dikalikan ke kedua ruas sebuah persamaan tanpa mengubah solusinya.
+- **Notasi:** Untuk 2x + 3y = 12 dan 3x − 2y = 5, kalikan persamaan pertama dengan 3 dan kedua dengan 2 untuk menghilangkan x.
+- **Persamaan atau metode:** 6x + 9y = 36 dikurangi 6x − 4y = 10 menghasilkan 13y = 26 sehingga y = 2 dan x = 3.
+- **Asumsi dan batas:** Pengali harus diterapkan pada seluruh ruas, termasuk konstanta. Pengali nol tidak diperbolehkan.
+- **Contoh penerapan:** Periksa (3, 2): 2·3 + 3·2 = 12 dan 3·3 − 2·2 = 5.
+- **Kesalahan umum:** Mengalikan hanya koefisien variabel tanpa mengalikan konstanta ruas kanan.
+- **Keterkaitan:** Subbab A untuk eliminasi langsung. Bab 5 Subbab A untuk pengali sebagai kombinasi linear.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Substitusi sebagai eliminasi variabel</strong></summary>
+<summary><strong>C. Eliminasi dengan pengurangan dan tanda negatif</strong></summary>
 
-**Brief:** Susun alur metode untuk “Substitusi sebagai eliminasi variabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih pengurangan atau penjumlahan dengan memperhatikan tanda koefisien.
+- **Cakupan:** Pengurangan persamaan kedua dari persamaan pertama ketika koefisien variabel sama.
+- **Kedalaman:** Jika koefisien dua persamaan sama, kurangkan persamaan satu dari persamaan lain; perhatikan tanda seluruh suku.
+- **Istilah dan definisi:** Pengurangan persamaan adalah mengurangkan ruas kiri dan ruas kanan dua persamaan secara bersamaan.
+- **Notasi:** 3x + 2y = 7 dikurangi 3x − y = 1 menghasilkan 3y = 6 sehingga y = 2.
+- **Persamaan atau metode:** Substitusi y = 2 ke 3x − y = 1 memberi 3x = 3 dan x = 1.
+- **Asumsi dan batas:** Koefisien variabel yang dihilangkan harus sama persis. Setiap suku pada persamaan yang dikurangkan harus diubah tandanya.
+- **Contoh penerapan:** Periksa (1, 2): 3·1 + 2·2 = 7 dan 3·1 − 2 = 1.
+- **Kesalahan umum:** Mengurangkan persamaan tetapi lupa mengubah tanda suku persamaan yang dikurangi, sehingga y menjadi 2y bukan 3y.
+- **Keterkaitan:** Subbab B untuk pengali. Buku 02 Bab 2 Subbab A untuk penjumlahan dan pengurangan kedua ruas.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Substitusi sebagai eliminasi variabel</strong></summary>
+<summary><strong>D. Eliminasi dengan koefisien pecahan atau desimal</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Substitusi sebagai eliminasi variabel” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengubah persamaan berpecahan atau berdesimal menjadi bentuk bilangan bulat sebelum eliminasi.
+- **Cakupan:** Pengalian dengan penyebut persekutuan atau pangkat sepuluh untuk menghapus pecahan atau desimal.
+- **Kedalaman:** Kalikan setiap persamaan dengan KPK penyebut atau dengan 10^k, lalu lakukan eliminasi pada bentuk bulat.
+- **Istilah dan definisi:** Bentuk bilangan bulat adalah persamaan yang seluruh koefisiennya bilangan bulat setelah dikalikan konstanta tak nol.
+- **Notasi:** 0,5x + 0,25y = 1,5 dikalikan 4 menjadi 2x + y = 6.
+- **Persamaan atau metode:** Dengan x − y = 0: jumlahkan dengan 2x + y = 6 menjadi 3x = 6, sehingga x = 2 dan y = 2.
+- **Asumsi dan batas:** Pengalian dilakukan pada seluruh suku dan ruas kanan. Hasil setelah pengalian setara dengan persamaan asal.
+- **Contoh penerapan:** Periksa (2, 2): 0,5·2 + 0,25·2 = 1,5.
+- **Kesalahan umum:** Mengalikan hanya sebagian suku, misalnya suku pecahan saja, sehingga persamaan tidak setara lagi.
+- **Keterkaitan:** Buku 02 Bab 4 Subbab C untuk menghapus pecahan dengan penyebut persekutuan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Substitusi sebagai eliminasi variabel</strong></summary>
+<summary><strong>E. Kasus batas: eliminasi menghasilkan kontradiksi atau identitas</strong></summary>
 
-**Brief:** Uji “Substitusi sebagai eliminasi variabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca hasil eliminasi yang menghasilkan 0 = c atau 0 = 0 sebagai tanda jenis solusi.
+- **Cakupan:** Hasil eliminasi 0 = c dengan c ≠ 0 untuk sistem tanpa solusi; hasil 0 = 0 untuk sistem tak hingga solusi.
+- **Kedalaman:** Setelah eliminasi, periksa variabel yang tersisa. Jika tidak ada variabel dan pernyataan salah, sistem tidak konsisten.
+- **Istilah dan definisi:** Sistem tanpa solusi tidak memiliki pasangan terurut yang memenuhi kedua persamaan.
+- **Notasi:** 2x + 4y = 6 dan x + 2y = 4 setelah pengali 2 pada kedua menjadi 2x + 4y = 8, sehingga 0 = −2.
+- **Persamaan atau metode:** Dengan 2x + 4y = 6 dan x + 2y = 4, kalikan persamaan kedua dengan 2 lalu kurangkan; hasilnya 0 = −2 sehingga tidak ada solusi.
+- **Asumsi dan batas:** Persamaan kedua harus dikalikan dengan pengali yang benar. Hasil 0 = c dianggap valid hanya jika seluruh langkah benar.
+- **Contoh penerapan:** Sistem ini tidak memiliki solusi karena garis-garis sejajar dengan konstanta berbeda.
+- **Kesalahan umum:** Menganggap 0 = −2 sebagai pernyataan benar, sehingga menyimpulkan sistem memiliki solusi.
+- **Keterkaitan:** Subbab B untuk pengali. Bab 1 Subbab E untuk kasus batas sistem dua persamaan.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Eliminasi dengan kombinasi linear</strong></summary>
+<summary><strong>Bab 4: Sistem tiga variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi dengan kombinasi linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Eliminasi dengan kombinasi linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Sistem tiga persamaan linear dengan tiga variabel, diselesaikan dengan reduksi bertahap menjadi sistem dua variabel lalu substitusi balik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Eliminasi dengan kombinasi linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat mereduksi sistem tiga variabel menjadi sistem dua variabel, menentukan solusi unik, dan mengenali kasus tak hingga solusi dari variabel yang tidak terbatas.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi dengan kombinasi linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem tiga persamaan linear dengan tiga variabel dan reduksi bertahap dengan eliminasi serta substitusi. Bentuk matriks dan eliminasi Gauss dibahas di Bab 6 sampai Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Eliminasi dengan kombinasi linear</strong></summary>
+<summary><strong>A. Sistem tiga persamaan dan makna geometrisnya</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Eliminasi dengan kombinasi linear” pada Sistem Persamaan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menuliskan sistem tiga persamaan linear dan menjelaskan bahwa setiap persamaan mewakili bidang dalam ruang tiga dimensi.
+- **Cakupan:** Sistem tiga persamaan linear dengan variabel x, y, z dan makna geometris berupa tiga bidang.
+- **Kedalaman:** Bandingkan tiga persamaan sebagai bidang, lalu jelaskan posisi relatifnya tanpa menggambar secara lengkap.
+- **Istilah dan definisi:** Sistem tiga persamaan linear adalah himpunan tiga persamaan dengan variabel x, y, dan z yang harus dipenuhi bersama.
+- **Notasi:** { a₁x + b₁y + c₁z = d₁; a₂x + b₂y + c₂z = d₂; a₃x + b₃y + c₃z = d₃ }.
+- **Persamaan atau metode:** Solusi sistem adalah titik (x, y, z) yang berada pada ketiga bidang sekaligus.
+- **Asumsi dan batas:** Koefisien dan konstanta real. Makna geometris dijelaskan secara konseptual.
+- **Contoh penerapan:** Sistem x + y + z = 6; 2x − y + z = 3; x + 2y − z = 2 memiliki solusi (1, 2, 3) karena 1 + 2 + 3 = 6, 2 − 2 + 3 = 3, dan 1 + 4 − 3 = 2.
+- **Kesalahan umum:** Menganggap sistem tiga variabel selalu memiliki solusi unik; atau menggambar bidang tanpa memeriksa posisinya.
+- **Keterkaitan:** Bab 1 Subbab A untuk sistem dua persamaan. Buku 04 Bab 3 Subbab A untuk garis sebagai grafik fungsi linear.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Eliminasi dengan kombinasi linear</strong></summary>
+<summary><strong>B. Reduksi menjadi sistem dua variabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Eliminasi dengan kombinasi linear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghilangkan satu variabel dari dua pasang persamaan sehingga diperoleh sistem dua variabel.
+- **Cakupan:** Eliminasi satu variabel dari pasangan persamaan yang berbeda, lalu pengulangan untuk memperoleh sistem dua variabel.
+- **Kedalaman:** Pilih satu variabel untuk dihilangkan, jumlahkan atau kurangkan dua pasang persamaan, lalu gunakan dua hasil yang diperoleh.
+- **Istilah dan definisi:** Reduksi adalah proses menurunkan jumlah variabel dalam sistem dengan operasi eliminasi yang setara.
+- **Notasi:** Pasangan persamaan diberi label E₁, E₂, dan E₃; hasil reduksi ditulis sebagai E₁ + E₂ dan seterusnya.
+- **Persamaan atau metode:** Jumlahkan pasangan yang menghilangkan variabel yang sama; dua hasil yang hanya memuat x dan y membentuk sistem dua variabel.
+- **Asumsi dan batas:** Setiap pasangan dipilih agar satu variabel hilang; bila koefisiennya tidak berlawanan, pengali dari Bab 3 Subbab B diterapkan lebih dulu.
+- **Contoh penerapan:** E₁ + E₂ menghasilkan 3x + 2z = 9 (y hilang); E₁ + E₃ menghasilkan 2x + 3y = 8 (z hilang); E₂ + E₃ menghasilkan 3x + y = 5 (z hilang).
+- **Kesalahan umum:** Menghilangkan variabel yang berbeda pada dua pasang persamaan, sehingga dua hasil tidak dapat dibandingkan.
+- **Keterkaitan:** Subbab A untuk sistem tiga persamaan. Bab 3 Subbab A untuk eliminasi dengan penjumlahan langsung.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Eliminasi dengan kombinasi linear</strong></summary>
+<summary><strong>C. Substitusi balik untuk variabel terakhir</strong></summary>
 
-**Brief:** Susun alur metode untuk “Eliminasi dengan kombinasi linear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung variabel yang tersisa setelah sistem dua variabel diselesaikan.
+- **Cakupan:** Substitusi balik nilai variabel yang sudah diketahui ke persamaan asal untuk memperoleh variabel berikutnya.
+- **Kedalaman:** Setelah x dan y diketahui, pilih satu persamaan asal yang memuat z, lalu selesaikan z.
+- **Istilah dan definisi:** Substitusi balik adalah penggunaan nilai variabel yang telah diperoleh untuk menghitung variabel lain dari persamaan asal.
+- **Notasi:** z = d − ax − by dari persamaan yang memuat z, dengan a, b, dan d sebagai koefisien dan konstanta persamaan itu.
+- **Persamaan atau metode:** Dari x = 1 dan y = 2, persamaan pertama x + y + z = 6 memberi z = 3.
+- **Asumsi dan batas:** Persamaan yang dipilih untuk substitusi balik harus memuat z dengan koefisien tidak nol.
+- **Contoh penerapan:** Periksa (1, 2, 3) pada persamaan kedua dan ketiga: 2·1 − 2 + 3 = 3 dan 1 + 2·2 − 3 = 2.
+- **Kesalahan umum:** Mensubstitusi nilai yang salah pada persamaan yang tidak memuat z, sehingga z tidak dapat diperoleh.
+- **Keterkaitan:** Subbab B untuk reduksi. Bab 2 Subbab A untuk substitusi pada sistem dua variabel.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Eliminasi dengan kombinasi linear</strong></summary>
+<summary><strong>D. Ketergantungan dan tak hingga solusi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Eliminasi dengan kombinasi linear” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali sistem tiga variabel yang memiliki banyak solusi karena salah satu persamaan bergantung pada yang lain.
+- **Cakupan:** Persamaan yang identik atau kelipatan persamaan lain menyebabkan variabel bebas dan solusi tak hingga.
+- **Kedalaman:** Setelah reduksi, jika persamaan dua variabel menjadi kelipatan persamaan lain, nyatakan satu variabel sebagai parameter.
+- **Istilah dan definisi:** Persamaan bergantung adalah persamaan yang dapat diperoleh dari kombinasi linear persamaan lain dalam sistem.
+- **Notasi:** x + y + z = 3; 2x + 2y + 2z = 6; x − y = 0 memiliki solusi berbentuk (t, t, 3 − 2t).
+- **Persamaan atau metode:** Persamaan kedua adalah kelipatan dua dari persamaan pertama, sehingga hanya dua persamaan bebas yang tersisa.
+- **Asumsi dan batas:** Parameter t bernilai real. Solusi ditulis sebagai himpunan tak hingga.
+- **Contoh penerapan:** Periksa (t, t, 3 − 2t): t + t + 3 − 2t = 3 dan t − t = 0.
+- **Kesalahan umum:** Menganggap persamaan kelipatan sebagai kontradiksi; hasilnya salah karena persamaan itu memberi informasi yang sama.
+- **Keterkaitan:** Bab 1 Subbab E untuk tak hingga solusi pada sistem dua variabel. Buku 02 Bab 3 Subbab E untuk semua solusi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Eliminasi dengan kombinasi linear</strong></summary>
+<summary><strong>E. Kasus batas: variabel yang tidak muncul pada persamaan</strong></summary>
 
-**Brief:** Uji “Eliminasi dengan kombinasi linear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menangani sistem tiga variabel ketika satu persamaan tidak memuat salah satu variabel.
+- **Cakupan:** Persamaan yang hanya memuat dua variabel dan dampaknya pada penentuan variabel bebas.
+- **Kedalaman:** Gunakan persamaan yang tidak memuat variabel tertentu untuk memperoleh hubungan langsung antara dua variabel lain.
+- **Istilah dan definisi:** Persamaan dengan koefisien nol pada satu variabel disebut persamaan tidak lengkap.
+- **Notasi:** y = 2 tidak memuat x atau z. Pada sistem x + y + z = 6, y = 2, dan x + z = 4, z tidak tertentu.
+- **Persamaan atau metode:** Dari y = 2 dan x + z = 4, solusi berbentuk (x, 2, 4 − x) dengan x bebas.
+- **Asumsi dan batas:** Variabel yang tidak dibatasi oleh persamaan lain menjadi parameter dan menghasilkan tak hingga solusi.
+- **Contoh penerapan:** Periksa (1, 2, 3): 1 + 2 + 3 = 6, y = 2, dan 1 + 3 = 4.
+- **Kesalahan umum:** Menganggap z harus bernilai nol karena persamaan tidak memuat z; sehingga solusi yang dihasilkan tidak lengkap.
+- **Keterkaitan:** Subbab D untuk tak hingga solusi. Bab 10 Subbab A untuk klasifikasi solusi sistem.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Strategi memilih persamaan dan urutan operasi</strong></summary>
+<summary><strong>Bab 5: Kombinasi linear dan operasi baris</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Strategi memilih persamaan dan urutan operasi” sebagai keterampilan terukur: pembaca harus menyelesaikan “Strategi memilih persamaan dan urutan operasi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Kombinasi linear persamaan dan operasi baris elementer sebagai dasar sistematis untuk menurunkan sistem tanpa mengubah himpunan solusinya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Strategi memilih persamaan dan urutan operasi” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menerapkan operasi baris elementer, menjelaskan mengapa operasi itu mempertahankan solusi, dan memilih urutan operasi yang menurunkan sistem.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Strategi memilih persamaan dan urutan operasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kombinasi linear dan tiga operasi baris elementer untuk sistem linear. Penulisan dalam matriks augmentasi dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Strategi memilih persamaan dan urutan operasi</strong></summary>
+<summary><strong>A. Kombinasi linear dua persamaan</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Strategi memilih persamaan dan urutan operasi” dalam Sistem Persamaan dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membentuk persamaan baru sebagai kombinasi linear dua persamaan dalam sistem.
+- **Cakupan:** Kombinasi linear λE₁ + μE₂ dengan konstanta λ dan μ, serta penerapannya pada persamaan linear.
+- **Kedalaman:** Kalikan setiap persamaan dengan konstanta yang dipilih, jumlahkan kedua ruas, lalu sederhanakan.
+- **Istilah dan definisi:** Kombinasi linear dua persamaan adalah persamaan baru yang diperoleh dengan mengalikan masing-masing persamaan dengan konstanta lalu menjumlahkannya.
+- **Notasi:** λ(a₁x + b₁y) + μ(a₂x + b₂y) = λc₁ + μc₂.
+- **Persamaan atau metode:** Persamaan 1·(x + y = 5) + 1·(x − y = 1) menghasilkan 2x = 6.
+- **Asumsi dan batas:** Konstanta λ dan μ tidak keduanya nol, sehingga persamaan baru tetap memuat informasi dari sistem.
+- **Contoh penerapan:** Dari x + y = 5 dan x − y = 1, kombinasi 1·E₁ + 1·E₂ menghasilkan 2x = 6, sehingga x = 3.
+- **Kesalahan umum:** Mengalikan persamaan dengan konstanta tetapi tidak mengalikan ruas kanan, sehingga persamaan baru tidak setara.
+- **Keterkaitan:** Bab 3 Subbab B untuk pengali dan eliminasi. Buku 02 Bab 2 Subbab A untuk penjumlahan pada kedua ruas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Strategi memilih persamaan dan urutan operasi</strong></summary>
+<summary><strong>B. Tiga operasi baris elementer</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Strategi memilih persamaan dan urutan operasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyebut dan menerapkan tiga operasi baris elementer pada sistem linear.
+- **Cakupan:** Pertukaran dua baris, perkalian baris dengan konstanta tak nol, dan penambahan kelipatan satu baris ke baris lain.
+- **Kedalaman:** Tulis setiap operasi dengan notasi singkat, lalu terapkan pada persamaan yang bersangkutan.
+- **Istilah dan definisi:** Operasi baris elementer adalah transformasi pada persamaan dari tiga jenis yang tidak mengubah himpunan solusi sistem.
+- **Notasi:** Rᵢ ↔ Rⱼ untuk pertukaran; cRᵢ untuk perkalian dengan c ≠ 0; Rᵢ + cRⱼ untuk penambahan.
+- **Persamaan atau metode:** Dari R₁ = (x + y = 5) dan R₂ = (x − y = 1), R₂ + (−1)R₁ menghasilkan −2y = −4.
+- **Asumsi dan batas:** Konstanta pada perkalian harus tidak nol. Penambahan kelipatan baris lain tidak mengubah baris yang dikalikan.
+- **Contoh penerapan:** R₂ − R₁ pada R₁: 2x + y = 7 dan R₂: x + y = 4 menghasilkan −x = −3, sehingga x = 3 dan y = 1.
+- **Kesalahan umum:** Mengalikan baris dengan nol; langkah ini menghapus informasi sistem dan tidak diperbolehkan.
+- **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 6 untuk penulisan operasi pada matriks augmentasi.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Strategi memilih persamaan dan urutan operasi</strong></summary>
+<summary><strong>C. Mengapa operasi baris mempertahankan solusi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Strategi memilih persamaan dan urutan operasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa setiap operasi baris elementer menghasilkan sistem yang setara.
+- **Cakupan:** Kesetaraan sistem: dua sistem setara bila memiliki himpunan solusi yang sama.
+- **Kedalaman:** Tunjukkan bahwa setiap solusi sistem asal juga memenuhi persamaan baru, dan sebaliknya bila operasi dapat dibalik.
+- **Istilah dan definisi:** Dua sistem linear setara bila keduanya memiliki himpunan solusi yang sama.
+- **Notasi:** Operasi Rᵢ + cRⱼ dapat dibalik dengan Rᵢ − cRⱼ; cRᵢ dapat dibalik dengan (1/c)Rᵢ.
+- **Persamaan atau metode:** Dari sistem x + y = 5, x − y = 1, operasi R₂ − R₁ menghasilkan −2y = −4 yang memiliki solusi y = 2, sama dengan sistem asal.
+- **Asumsi dan batas:** Argumen kesetaraan berlaku untuk sistem linear dengan koefisien real.
+- **Contoh penerapan:** Solusi (3, 2) memenuhi x + y = 5 dan x − y = 1, serta −2y = −4 setelah operasi R₂ − R₁.
+- **Kesalahan umum:** Menyimpulkan dua sistem setara hanya karena jumlah persamaannya sama; kesetaraan bergantung pada himpunan solusi.
+- **Keterkaitan:** Subbab B untuk operasi baris. Buku 02 Bab 2 Subbab C untuk transformasi yang memperluas atau mempersempit solusi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Strategi memilih persamaan dan urutan operasi</strong></summary>
+<summary><strong>D. Menurunkan sistem dengan urutan operasi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Strategi memilih persamaan dan urutan operasi” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih urutan operasi baris agar koefisien di bawah pivot menjadi nol.
+- **Cakupan:** Pertukaran baris bila pivot nol, lalu penambahan kelipatan baris pertama untuk membuat nol di bawahnya.
+- **Kedalaman:** Pilih pivot pertama, buat entri di bawahnya nol dengan penambahan kelipatan baris, lalu ulangi untuk baris berikutnya.
+- **Istilah dan definisi:** Pivot adalah entri tak nol pertama pada sebuah baris yang digunakan untuk membuat nol di bawahnya.
+- **Notasi:** Dari [1 −1 | −1; 2 3 | 8], R₂ − 2R₁ menghasilkan [0 5 | 10].
+- **Persamaan atau metode:** Dari [0 5 | 10], y = 2; substitusi ke x − y = −1 memberi x = 1.
+- **Asumsi dan batas:** Pivot dipilih dari baris tak nol. Jika entri pivot nol, pertukaran baris dilakukan lebih dulu.
+- **Contoh penerapan:** Periksa (1, 2): 1 − 2 = −1 dan 2·1 + 3·2 = 8.
+- **Kesalahan umum:** Membuat nol di atas pivot sebelum nol di bawahnya; urutan ini tidak salah, tetapi jarang diperlukan pada tahap maju.
+- **Keterkaitan:** Bab 7 Subbab A untuk bentuk eselon baris. Subbab B di bab ini untuk tiga operasi baris.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Strategi memilih persamaan dan urutan operasi</strong></summary>
+<summary><strong>E. Kasus batas: operasi yang menghasilkan baris nol atau kontradiksi</strong></summary>
 
-**Brief:** Uji “Strategi memilih persamaan dan urutan operasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca baris yang menjadi nol sepenuhnya dan baris yang menjadi kontradiksi setelah operasi.
+- **Cakupan:** Baris nol [0 0 | 0] berarti persamaan redundan; baris [0 0 | c] dengan c ≠ 0 berarti sistem tidak konsisten.
+- **Kedalaman:** Setelah setiap operasi, periksa koefisien baris. Jika semua koefisien nol, periksa konstanta.
+- **Istilah dan definisi:** Baris nol adalah baris yang seluruh koefisiennya nol dan konstanta ruas kanannya nol.
+- **Notasi:** Dari [1 2 | 3; 2 4 | 7], R₂ − 2R₁ menghasilkan [0 0 | 1], sehingga sistem tidak konsisten.
+- **Persamaan atau metode:** Dari [1 2 | 3; 2 4 | 6], R₂ − 2R₁ menghasilkan [0 0 | 0], sehingga persamaan kedua redundan.
+- **Asumsi dan batas:** Kontradiksi berarti tidak ada nilai variabel yang memenuhi sistem.
+- **Contoh penerapan:** Periksa [1 2 | 3; 0 0 | 1]: persamaan kedua adalah 0 = 1 sehingga tidak ada solusi.
+- **Kesalahan umum:** Menghapus baris [0 0 | 1] sebagai baris tidak penting; baris itu justru menunjukkan sistem tidak konsisten.
+- **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 10 Subbab A untuk klasifikasi solusi.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Sistem tiga variabel</strong></summary>
+<summary><strong>Bab 6: Matriks augmentasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem tiga variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Sistem tiga variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Penulisan sistem linear sebagai matriks augmentasi dan pembacaan kembali hasil operasi baris sebagai sistem persamaan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Sistem tiga variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menulis matriks augmentasi dari sistem, mengatur kolom variabel, menerjemahkan operasi persamaan menjadi operasi baris, dan membaca kembali solusi dari matriks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sistem tiga variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Penulisan dan pembacaan matriks augmentasi untuk sistem linear. Operasi matriks umum seperti perkalian, invers, dan determinan dibahas di Buku 06.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sistem tiga variabel</strong></summary>
+<summary><strong>A. Menulis sistem sebagai matriks augmentasi</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Sistem tiga variabel” dalam Sistem Persamaan; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis matriks augmentasi dari sistem dua atau tiga persamaan tanpa kehilangan koefisien.
+- **Cakupan:** Koefisien variabel dan kolom konstanta dalam satu matriks, dengan garis pemisah sebelum kolom konstanta.
+- **Kedalaman:** Tulis koefisien setiap persamaan dalam urutan variabel tetap, lalu tambahkan konstanta setelah garis pemisah.
+- **Istilah dan definisi:** Matriks augmentasi adalah matriks yang memuat koefisien sistem linear dan kolom konstanta di sisi kanannya.
+- **Notasi:** [A | b] dengan A matriks koefisien dan b kolom konstanta.
+- **Persamaan atau metode:** Koefisien variabel yang tidak muncul ditulis nol, lalu konstanta ditempatkan di kolom terakhir.
+- **Asumsi dan batas:** Sistem memakai variabel real dengan urutan yang sama pada setiap persamaan.
+- **Contoh penerapan:** 2x + 3y = 8 dan x − y = −1 menjadi [2 3 | 8; 1 −1 | −1].
+- **Kesalahan umum:** Menulis konstanta di kolom koefisien; atau melupakan nol untuk variabel yang tidak muncul.
+- **Keterkaitan:** Bab 1 Subbab D untuk urutan variabel. Bab 5 untuk operasi baris pada matriks ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sistem tiga variabel</strong></summary>
+<summary><strong>B. Urutan kolom variabel dan kolom konstanta</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sistem tiga variabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun kolom matriks sehingga setiap kolom mewakili satu variabel dalam urutan yang tetap.
+- **Cakupan:** Urutan kolom, kolom nol untuk variabel yang hilang, dan penanganan persamaan yang tidak lengkap.
+- **Kedalaman:** Susun sistem tiga variabel yang tidak lengkap, lalu periksa setiap baris agar koefisien berada di kolom yang benar.
+- **Istilah dan definisi:** Kolom variabel adalah kolom matriks koefisien yang berkorespondensi dengan satu variabel tertentu.
+- **Notasi:** Kolom pertama untuk x, kolom kedua untuk y, kolom ketiga untuk z, dan kolom setelah garis pemisah untuk konstanta.
+- **Persamaan atau metode:** Setiap persamaan ditulis dengan variabel di sisi kiri dalam urutan x, y, z; koefisien yang hilang diisi nol.
+- **Asumsi dan batas:** Persamaan sudah disusun dengan variabel di kiri dan konstanta di kanan.
+- **Contoh penerapan:** x + z = 4 dan y = 2 pada sistem tiga variabel menjadi [1 0 1 | 4; 0 1 0 | 2].
+- **Kesalahan umum:** Menukar urutan kolom pada satu baris saja; atau membiarkan konstanta ikut di kolom koefisien.
+- **Keterkaitan:** Subbab A di bab ini untuk penulisan dasar. Bab 4 Subbab E untuk persamaan tanpa variabel tertentu.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Sistem tiga variabel</strong></summary>
+<summary><strong>C. Hubungan operasi baris dan operasi persamaan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sistem tiga variabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerjemahkan penjumlahan dan pengalian persamaan menjadi operasi baris pada matriks augmentasi.
+- **Cakupan:** Padanan antara kombinasi persamaan, pengalian persamaan, dan operasi baris elementer.
+- **Kedalaman:** Terapkan operasi yang sama pada seluruh elemen baris, termasuk kolom konstanta, lalu bandingkan dengan operasi pada persamaan.
+- **Istilah dan definisi:** Operasi baris pada matriks augmentasi adalah operasi yang dilakukan pada seluruh elemen satu baris, termasuk kolom konstanta.
+- **Notasi:** Rᵢ menyatakan baris ke-i; R₂ ← R₂ − R₁ menyatakan penggantian baris kedua dengan selisih baris kedua dan baris pertama.
+- **Persamaan atau metode:** Operasi yang dilakukan pada kedua ruas suatu persamaan juga harus dilakukan pada konstanta di baris itu.
+- **Asumsi dan batas:** Pengali tidak nol. Operasi yang sama diterapkan pada seluruh elemen baris.
+- **Contoh penerapan:** Dari [1 1 | 5; 1 −1 | 1], R₂ ← R₂ − R₁ menghasilkan [1 1 | 5; 0 −2 | −4], yang berarti y = 2 dan x = 3.
+- **Kesalahan umum:** Mengalikan elemen konstanta dengan pengali yang berbeda dari koefisien pada baris yang sama.
+- **Keterkaitan:** Bab 5 Subbab B untuk tiga operasi baris. Buku 02 Bab 2 Subbab A untuk operasi pada kedua ruas.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sistem tiga variabel</strong></summary>
+<summary><strong>D. Membaca kembali matriks menjadi sistem</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Sistem tiga variabel” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerjemahkan matriks augmentasi kembali menjadi sistem persamaan dan menyebut nilai variabelnya.
+- **Cakupan:** Pembacaan baris sebagai persamaan, kolom sebagai variabel, dan kolom terakhir sebagai konstanta.
+- **Kedalaman:** Baca setiap baris sebagai persamaan dengan koefisien dikalikan variabel sama dengan konstanta.
+- **Istilah dan definisi:** Kolom konstanta adalah kolom terakhir matriks augmentasi yang memuat nilai ruas kanan setiap persamaan.
+- **Notasi:** [1 0 | 2; 0 1 | −3] dibaca sebagai x = 2 dan y = −3.
+- **Persamaan atau metode:** Setiap baris dengan pivot tunggal memberi nilai satu variabel secara langsung.
+- **Asumsi dan batas:** Matriks sudah memuat pivot pada setiap kolom variabel sehingga pembacaan langsung dapat dilakukan.
+- **Contoh penerapan:** Pemeriksaan pada persamaan 2x + y = 1 dengan (2, −3) memberi 4 − 3 = 1.
+- **Kesalahan umum:** Membaca kolom konstanta sebagai variabel; atau salah menetapkan urutan variabel saat membaca.
+- **Keterkaitan:** Bab 7 untuk pivot. Buku 02 Bab 1 Subbab C untuk notasi himpunan solusi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sistem tiga variabel</strong></summary>
+<summary><strong>E. Kasus batas: lebih banyak persamaan daripada variabel</strong></summary>
 
-**Brief:** Uji “Sistem tiga variabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis matriks augmentasi untuk sistem dengan lebih banyak persamaan daripada variabel dan mengenali ketidakkonsistenan.
+- **Cakupan:** Sistem kelebihan persamaan, yaitu tiga persamaan dengan dua variabel, dan baris yang tidak sesuai dengan solusi dua persamaan pertama.
+- **Kedalaman:** Selesaikan dua persamaan pertama, lalu uji hasilnya pada persamaan ketiga.
+- **Istilah dan definisi:** Sistem kelebihan persamaan adalah sistem dengan jumlah persamaan lebih banyak daripada jumlah variabel.
+- **Notasi:** [A | b] dengan A berukuran 3×2 dan b berukuran 3×1.
+- **Persamaan atau metode:** Hitung solusi dari dua baris pertama, lalu masukkan ke baris ketiga untuk memeriksa kesesuaiannya.
+- **Asumsi dan batas:** Konsistensi baris ketiga ditentukan oleh solusi dari dua baris pertama; konsistensi lengkap dibahas di Bab 10.
+- **Contoh penerapan:** [1 1 | 4; 2 −1 | 2; 0 1 | 1]: dua baris pertama memberi x = 2 dan y = 2, tetapi baris ketiga menuntut y = 1, sehingga tidak konsisten.
+- **Kesalahan umum:** Mengabaikan baris ketiga karena dua baris pertama sudah memberi solusi.
+- **Keterkaitan:** Bab 10 Subbab A untuk klasifikasi solusi. Buku 02 Bab 15 Subbab E untuk solusi yang ditolak dalam konteks.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Bentuk matriks dan matriks augmentasi</strong></summary>
+<summary><strong>Bab 7: Bentuk eselon baris dan pivot</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk matriks dan matriks augmentasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Bentuk matriks dan matriks augmentasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Bentuk eselon baris, kolom pivot, dan variabel bebas sebagai hasil reduksi matriks augmentasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Bentuk matriks dan matriks augmentasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat mengenali bentuk eselon baris, menentukan kolom pivot dan variabel bebas, memilih pivot dengan pertukaran baris, dan menormalisasi pivot.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk matriks dan matriks augmentasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bentuk eselon baris untuk matriks augmentasi sistem linear. Bentuk tereduksi dibahas di Bab 9 dan prosedur eliminasi Gauss di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk matriks dan matriks augmentasi</strong></summary>
+<summary><strong>A. Definisi bentuk eselon baris</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Bentuk matriks dan matriks augmentasi” dalam Sistem Persamaan. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali apakah sebuah matriks berada dalam bentuk eselon baris.
+- **Cakupan:** Syarat baris nol di bagian bawah, pivot yang bertingkat ke kanan, dan nol di bawah setiap pivot.
+- **Kedalaman:** Periksa tiga syarat berurutan pada matriks kecil, lalu tentukan pivot setiap baris.
+- **Istilah dan definisi:** Bentuk eselon baris adalah bentuk matriks dengan pivot bertingkat, nol di bawah setiap pivot, dan baris nol di bagian bawah.
+- **Notasi:** Matriks eselon dinotasikan dengan E atau REF(A).
+- **Persamaan atau metode:** Periksa bahwa pivot setiap baris lebih kanan dari pivot baris di atasnya dan semua entri di bawah pivot bernilai nol.
+- **Asumsi dan batas:** Pivot tidak harus bernilai satu pada bentuk eselon.
+- **Contoh penerapan:** [1 2 −1 | 3; 0 1 4 | 2; 0 0 1 | 5] memenuhi syarat bentuk eselon baris.
+- **Kesalahan umum:** Menganggap bentuk eselon harus memiliki pivot satu; syarat itu berlaku untuk RREF, bukan eselon.
+- **Keterkaitan:** Bab 9 untuk bentuk RREF. Subbab B di bab ini untuk kolom pivot.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk matriks dan matriks augmentasi</strong></summary>
+<summary><strong>B. Kolom pivot dan variabel bebas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk matriks dan matriks augmentasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan kolom pivot dan variabel bebas dari bentuk eselon baris.
+- **Cakupan:** Kolom pivot, kolom tanpa pivot, dan hubungannya dengan variabel bebas.
+- **Kedalaman:** Tentukan kolom tempat pivot berada, lalu tandai kolom tanpa pivot sebagai variabel bebas.
+- **Istilah dan definisi:** Variabel bebas adalah variabel yang berada pada kolom tanpa pivot dan nilainya dapat dipilih secara bebas.
+- **Notasi:** Kolom pivot dinyatakan dengan indeks kolom yang memuat pivot.
+- **Persamaan atau metode:** Variabel pada kolom pivot dinyatakan dalam variabel bebas dengan membaca setiap baris dari bawah ke atas.
+- **Asumsi dan batas:** Sistem konsisten agar pembacaan variabel terikat dapat dilakukan.
+- **Contoh penerapan:** [1 2 0 | 4; 0 0 1 | 3] memiliki kolom pivot 1 dan 3, sehingga y bebas; x = 4 − 2y dan z = 3.
+- **Kesalahan umum:** Menganggap setiap kolom selalu memuat pivot; kolom tanpa pivot justru menghasilkan variabel bebas.
+- **Keterkaitan:** Bab 10 Subbab B untuk rank. Bab 12 untuk sistem dengan parameter.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Bentuk matriks dan matriks augmentasi</strong></summary>
+<summary><strong>C. Pemilihan pivot dan pertukaran baris</strong></summary>
 
-**Brief:** Susun alur metode untuk “Bentuk matriks dan matriks augmentasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih pivot tak nol dengan menukar baris jika entri pivot bernilai nol.
+- **Cakupan:** Entri nol pada posisi pivot dan pemilihan baris di bawahnya sebagai pengganti.
+- **Kedalaman:** Jika posisi pivot nol, tukar dengan satu baris di bawahnya dan catat langkah pertukaran itu.
+- **Istilah dan definisi:** Pertukaran baris adalah operasi baris yang menukar posisi dua baris matriks.
+- **Notasi:** R₁ ↔ R₂ menyatakan pertukaran baris pertama dan kedua.
+- **Persamaan atau metode:** Jika entri pivot nol, cari baris di bawahnya dengan entri tak nol pada kolom itu, lalu tukar baris tersebut.
+- **Asumsi dan batas:** Pertukaran hanya dilakukan dengan baris di bawah baris pivot saat ini.
+- **Contoh penerapan:** [0 1 | 3; 2 5 | 9] ditukar menjadi [2 5 | 9; 0 1 | 3], sehingga y = 3 dan x = −3.
+- **Kesalahan umum:** Menukar baris ke atas sehingga mengubah bentuk eselon yang sudah dibuat.
+- **Keterkaitan:** Bab 5 Subbab B untuk pertukaran baris. Bab 8 untuk eliminasi Gauss.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk matriks dan matriks augmentasi</strong></summary>
+<summary><strong>D. Membaca jenis solusi dari bentuk eselon</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk matriks dan matriks augmentasi” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan jenis solusi sistem dari pivot dan baris kontradiksi pada bentuk eselon.
+- **Cakupan:** Solusi unik, tak hingga, dan tanpa solusi berdasarkan pivot dan baris kontradiksi.
+- **Kedalaman:** Klasifikasi dilakukan dengan membandingkan jumlah pivot, jumlah variabel, dan baris yang memuat konstanta tak nol.
+- **Istilah dan definisi:** Baris kontradiksi adalah baris yang seluruh koefisiennya nol tetapi konstanta ruas kanannya tidak nol.
+- **Notasi:** [0 0 | c] dengan c ≠ 0 menandakan baris kontradiksi.
+- **Persamaan atau metode:** Jika ada baris kontradiksi, sistem tidak memiliki solusi; jika semua variabel memiliki pivot, solusi unik; jika ada kolom tanpa pivot, solusi tak hingga.
+- **Asumsi dan batas:** Bentuk eselon sudah benar; hasil klasifikasi bergantung pada ketepatan langkah sebelumnya.
+- **Contoh penerapan:** [1 2 | 3; 0 0 | 4] memiliki baris kontradiksi sehingga tidak ada solusi.
+- **Kesalahan umum:** Menyimpulkan solusi unik hanya karena jumlah baris sama dengan jumlah variabel.
+- **Keterkaitan:** Bab 10 untuk klasifikasi lengkap. Buku 02 Bab 3 Subbab E untuk persamaan tanpa solusi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk matriks dan matriks augmentasi</strong></summary>
+<summary><strong>E. Kasus batas: pivot bukan satu dan normalisasi</strong></summary>
 
-**Brief:** Uji “Bentuk matriks dan matriks augmentasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menormalisasi baris agar pivot bernilai satu tanpa mengubah himpunan solusi.
+- **Cakupan:** Pembagian seluruh elemen baris dengan pivot tak nol, termasuk konstanta ruas kanan.
+- **Kedalaman:** Bagi baris dengan pivot, pastikan konstanta ikut dibagi, lalu periksa solusi pada sistem asal.
+- **Istilah dan definisi:** Normalisasi baris adalah pembagian seluruh elemen baris dengan pivot tak nol sehingga pivot menjadi satu.
+- **Notasi:** R₁ ← (1/2)R₁ menyatakan pembagian baris pertama dengan dua.
+- **Persamaan atau metode:** Bagi seluruh elemen baris, termasuk konstanta, dengan pivot yang sama.
+- **Asumsi dan batas:** Pivot tidak boleh nol; normalisasi adalah operasi baris dengan pengali tak nol.
+- **Contoh penerapan:** [2 4 | 6] menjadi [1 2 | 3] dengan R₁ ← (1/2)R₁; solusi tidak berubah.
+- **Kesalahan umum:** Membagi koefisien tetapi lupa membagi konstanta ruas kanan.
+- **Keterkaitan:** Bab 5 Subbab B untuk perkalian baris dengan konstanta. Bab 9 untuk pivot satu pada RREF.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Eliminasi Gauss untuk sistem linear</strong></summary>
+<summary><strong>Bab 8: Eliminasi Gauss</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi Gauss untuk sistem linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Eliminasi Gauss untuk sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Prosedur eliminasi Gauss dari matriks augmentasi menjadi bentuk eselon baris, dilanjutkan dengan substitusi balik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Eliminasi Gauss untuk sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat menjalankan eliminasi maju secara sistematis, menangani pivot nol, membaca jenis solusi dari bentuk eselon, dan menyelesaikan sistem dengan substitusi balik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi Gauss untuk sistem linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Eliminasi Gauss untuk sistem linear dengan hingga tiga variabel dalam contoh utama. Pembulatan numerik dan strategi pivot untuk ketelitian komputasi tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Eliminasi Gauss untuk sistem linear</strong></summary>
+<summary><strong>A. Prosedur maju: membuat nol di bawah pivot</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Eliminasi Gauss untuk sistem linear” dalam Sistem Persamaan, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjalankan eliminasi maju untuk memperoleh bentuk eselon pada sistem tiga variabel.
+- **Cakupan:** Urutan pivot pertama, kedua, dan ketiga, serta pembuatan nol di bawah setiap pivot.
+- **Kedalaman:** Kerjakan kolom demi kolom dari kiri, membuat nol di bawah pivot dengan penambahan kelipatan baris pivot.
+- **Istilah dan definisi:** Eliminasi Gauss adalah prosedur sistematis yang mengubah matriks augmentasi menjadi bentuk eselon baris dengan operasi baris elementer.
+- **Notasi:** R₂ ← R₂ − 2R₁ menyatakan penggantian baris kedua dengan selisih baris kedua dan dua kali baris pertama.
+- **Persamaan atau metode:** Untuk setiap kolom pivot, buat entri di bawah pivot nol dengan penambahan kelipatan baris pivot.
+- **Asumsi dan batas:** Pivot tidak nol pada setiap langkah; bila nol, lakukan pertukaran baris lebih dulu.
+- **Contoh penerapan:** x + y + z = 6, 2x + 3y + z = 11, x + 2y − z = 2 menjadi [1 1 1 | 6; 0 1 −1 | −1; 0 0 −1 | −3] setelah R₂ ← R₂ − 2R₁, R₃ ← R₃ − R₁, dan R₃ ← R₃ − R₂.
+- **Kesalahan umum:** Membuat nol di atas pivot pada tahap maju; atau mengubah baris pivot padahal hanya baris di bawahnya yang dikerjakan.
+- **Keterkaitan:** Bab 7 Subbab A untuk bentuk eselon. Bab 3 Subbab B untuk pengali dan eliminasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Eliminasi Gauss untuk sistem linear</strong></summary>
+<summary><strong>B. Substitusi balik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Eliminasi Gauss untuk sistem linear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan variabel dari bawah ke atas setelah matriks berbentuk eselon.
+- **Cakupan:** Pembacaan baris terakhir, substitusi ke baris di atasnya, dan penyelesaian berurutan.
+- **Kedalaman:** Mulai dari baris terakhir, selesaikan variabel pivot, lalu masukkan hasilnya ke baris di atas.
+- **Istilah dan definisi:** Substitusi balik adalah penghitungan variabel dari baris terakhir ke baris pertama dengan nilai yang sudah diketahui.
+- **Notasi:** Baris terakhir [0 0 −1 | −3] menyatakan −z = −3, sehingga z = 3.
+- **Persamaan atau metode:** Setiap nilai yang diperoleh dari baris bawah dipakai sebagai masukan untuk baris di atasnya.
+- **Asumsi dan batas:** Setiap baris memiliki pivot yang memberi nilai satu variabel tunggal.
+- **Contoh penerapan:** Dari [0 1 −1 | −1; 0 0 −1 | −3]: z = 3, y − 3 = −1 sehingga y = 2, dan x + 2 + 3 = 6 memberi x = 1.
+- **Kesalahan umum:** Mengabaikan tanda pivot negatif saat membagi baris terakhir.
+- **Keterkaitan:** Bab 4 Subbab C untuk substitusi balik pada sistem tiga variabel. Subbab A di bab ini untuk prosedur maju.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Eliminasi Gauss untuk sistem linear</strong></summary>
+<summary><strong>C. Pivot nol dan pertukaran baris</strong></summary>
 
-**Brief:** Susun alur metode untuk “Eliminasi Gauss untuk sistem linear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menangani pivot nol dengan pertukaran baris sebelum melanjutkan eliminasi.
+- **Cakupan:** Pemilihan baris pivot pengganti dan urutan pertukaran pada eliminasi Gauss.
+- **Kedalaman:** Periksa posisi pivot sebelum eliminasi; bila nol, tukar dengan baris di bawahnya yang memiliki entri tak nol.
+- **Istilah dan definisi:** Pivot nol adalah entri pada posisi pivot yang bernilai nol sehingga tidak dapat dipakai sebagai pembagi.
+- **Notasi:** Baris yang dipertukarkan ditulis Rᵢ ↔ Rⱼ dengan j > i, sedangkan entri pivot nol ditulis 0 pada posisi pivot.
+- **Persamaan atau metode:** Jika pivot nol, tukar dengan baris di bawahnya yang memiliki entri tak nol pada kolom pivot, lalu lanjutkan.
+- **Asumsi dan batas:** Pertukaran baris dilakukan hanya dengan baris di bawah baris pivot saat ini.
+- **Contoh penerapan:** Sistem 0x + y = 3 dan 2x + 5y = 9 ditukar menjadi 2x + 5y = 9 dan y = 3, sehingga y = 3 dan x = −3.
+- **Kesalahan umum:** Membagi dengan nol karena pivot tidak diperiksa sebelum eliminasi.
+- **Keterkaitan:** Bab 7 Subbab C untuk pemilihan pivot. Buku 02 Bab 2 Subbab B untuk pembagian dengan bilangan tak nol.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Eliminasi Gauss untuk sistem linear</strong></summary>
+<summary><strong>D. Membaca jenis solusi setelah eliminasi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Eliminasi Gauss untuk sistem linear” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan jenis solusi dari hasil eliminasi Gauss sebelum substitusi balik.
+- **Cakupan:** Hubungan pivot, kolom bebas, dan baris kontradiksi setelah eliminasi Gauss.
+- **Kedalaman:** Hitung jumlah pivot dan bandingkan dengan jumlah variabel; periksa juga baris yang memuat konstanta tak nol.
+- **Istilah dan definisi:** Kolom bebas adalah kolom variabel yang tidak memiliki pivot setelah eliminasi Gauss.
+- **Notasi:** Variabel tanpa pivot ditandai sebagai parameter dalam solusi umum.
+- **Persamaan atau metode:** Jika jumlah pivot sama dengan jumlah variabel dan tidak ada kontradiksi, solusi unik.
+- **Asumsi dan batas:** Eliminasi telah dilakukan dengan benar sampai bentuk eselon.
+- **Contoh penerapan:** [1 2 0 | 4; 0 0 1 | 3] memiliki dua pivot dan satu kolom bebas, sehingga solusi tak hingga.
+- **Kesalahan umum:** Menghitung pivot tanpa memeriksa kolom konstanta pada baris yang tampak nol.
+- **Keterkaitan:** Bab 10 untuk klasifikasi solusi. Bab 7 Subbab B untuk variabel bebas.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Eliminasi Gauss untuk sistem linear</strong></summary>
+<summary><strong>E. Kasus batas: kolom tanpa pivot setelah eliminasi</strong></summary>
 
-**Brief:** Uji “Eliminasi Gauss untuk sistem linear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menangani kolom yang tidak memiliki pivot sehingga pencarian pivot berpindah ke kolom berikutnya.
+- **Cakupan:** Kolom tanpa pivot dalam eliminasi Gauss dan lanjutan pencarian pivot pada kolom sesudahnya.
+- **Kedalaman:** Telusuri kolom dari kiri; jika tidak ada entri tak nol pada baris yang tersisa, lewati kolom itu.
+- **Istilah dan definisi:** Kolom tanpa pivot adalah kolom yang tidak memiliki entri tak nol pada baris pivot yang tersisa.
+- **Notasi:** Kolom kedua tanpa pivot ditandai dengan variabel y yang bebas.
+- **Persamaan atau metode:** Lewati kolom tanpa pivot dan lanjutkan ke kolom berikutnya untuk mencari pivot baru di baris yang tersisa.
+- **Asumsi dan batas:** Operasi dilakukan hanya pada baris di bawah pivot terakhir.
+- **Contoh penerapan:** [1 2 | 3; 0 0 | 0] memiliki kolom kedua tanpa pivot, sehingga y bebas dan x = 3 − 2y.
+- **Kesalahan umum:** Mengambil entri dari baris pertama yang sudah dipakai sebagai pivot kolom kedua.
+- **Keterkaitan:** Bab 7 Subbab B untuk variabel bebas. Bab 12 untuk sistem dengan parameter.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 9: Bentuk eselon dan pivot</strong></summary>
+<summary><strong>Bab 9: Gauss-Jordan dan RREF</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk eselon dan pivot” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Bentuk eselon dan pivot” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Eliminasi Gauss-Jordan dan bentuk eselon baris tereduksi (RREF) untuk membaca solusi langsung dari matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Bentuk eselon dan pivot” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat mengubah bentuk eselon menjadi RREF, membaca solusi umum dari RREF, dan menjelaskan keunikan RREF untuk sebuah matriks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk eselon dan pivot” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Gauss-Jordan dan RREF untuk sistem linear dengan koefisien real. Penggunaan RREF untuk menghitung invers matriks dibahas di Buku 06.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk eselon dan pivot</strong></summary>
+<summary><strong>A. Eliminasi ke atas untuk membuat nol di atas pivot</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Bentuk eselon dan pivot” dalam Sistem Persamaan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjalankan eliminasi Gauss-Jordan dengan membuat nol di atas dan di bawah setiap pivot.
+- **Cakupan:** Eliminasi ke atas setelah bentuk eselon, dengan urutan dari pivot terakhir ke pivot pertama.
+- **Kedalaman:** Mulai dari pivot paling kanan, buat nol di atas setiap pivot dengan penambahan kelipatan baris pivot.
+- **Istilah dan definisi:** Gauss-Jordan adalah perluasan eliminasi Gauss yang juga membuat nol di atas setiap pivot.
+- **Notasi:** R₁ ← R₁ − R₃ menyatakan penggantian baris pertama dengan selisih baris pertama dan baris ketiga.
+- **Persamaan atau metode:** Dari pivot terakhir ke pivot pertama, buat nol di atas setiap pivot dengan penambahan kelipatan baris pivot.
+- **Asumsi dan batas:** Pivot sudah dinormalisasi menjadi satu sebelum langkah ke atas.
+- **Contoh penerapan:** Dari [1 1 1 | 6; 0 1 −1 | −1; 0 0 1 | 3], R₂ ← R₂ + R₃, R₁ ← R₁ − R₃, dan R₁ ← R₁ − R₂ menghasilkan [1 0 0 | 1; 0 1 0 | 2; 0 0 1 | 3].
+- **Kesalahan umum:** Mengubah baris pivot saat membuat nol di atasnya, sehingga pivot menjadi bukan satu.
+- **Keterkaitan:** Bab 8 Subbab A untuk eliminasi maju. Bab 7 Subbab A untuk bentuk eselon.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk eselon dan pivot</strong></summary>
+<summary><strong>B. Bentuk RREF</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk eselon dan pivot” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali bentuk eselon baris tereduksi (RREF) dan membedakannya dari bentuk eselon biasa.
+- **Cakupan:** Syarat pivot satu, nol di atas dan di bawah pivot, serta baris nol di bagian bawah.
+- **Kedalaman:** Periksa setiap syarat RREF pada matriks kecil, lalu bandingkan dengan hasil eliminasi maju.
+- **Istilah dan definisi:** Bentuk eselon baris tereduksi (RREF) adalah bentuk eselon baris dengan setiap pivot bernilai satu dan setiap kolom pivot memuat nol selain pada pivot itu.
+- **Notasi:** RREF(A) menyatakan bentuk eselon baris tereduksi dari matriks A.
+- **Persamaan atau metode:** Periksa tiga syarat: pivot bernilai satu, nol di seluruh kolom pivot selain pivot, dan pivot bertingkat dari kiri ke kanan.
+- **Asumsi dan batas:** Sistem memiliki matriks augmentasi yang dapat direduksi dengan operasi baris elementer.
+- **Contoh penerapan:** [1 0 0 | 1; 0 1 0 | 2; 0 0 1 | 3] adalah RREF dan memberi solusi (1, 2, 3).
+- **Kesalahan umum:** Menganggap setiap bentuk eselon sudah RREF; RREF memerlukan nol di atas pivot.
+- **Keterkaitan:** Bab 7 Subbab E untuk normalisasi pivot. Bab 10 untuk membaca rank dari RREF.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Bentuk eselon dan pivot</strong></summary>
+<summary><strong>C. Membaca solusi dari RREF</strong></summary>
 
-**Brief:** Susun alur metode untuk “Bentuk eselon dan pivot”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menuliskan solusi umum dari RREF dengan variabel bebas sebagai parameter.
+- **Cakupan:** Variabel terikat pada kolom pivot dan variabel bebas pada kolom tanpa pivot.
+- **Kedalaman:** Untuk setiap baris RREF, nyatakan variabel pivot sebagai konstanta dikurangi koefisien kali variabel bebas.
+- **Istilah dan definisi:** Solusi umum adalah rumusan semua solusi sistem dengan variabel bebas dinyatakan sebagai parameter.
+- **Notasi:** Parameter ditulis sebagai z = t dengan t bilangan real.
+- **Persamaan atau metode:** Bentuk x = c − a·z dibaca langsung dari koefisien baris, dengan tanda koefisien variabel bebas dibalik.
+- **Asumsi dan batas:** Sistem konsisten sehingga tidak ada baris kontradiksi.
+- **Contoh penerapan:** [1 0 2 | 4; 0 1 −1 | 1] memberi x = 4 − 2z dan y = 1 + z, dengan z bebas.
+- **Kesalahan umum:** Menulis variabel bebas sebagai nol tanpa alasan; atau mengabaikan tanda pada koefisien variabel bebas.
+- **Keterkaitan:** Bab 7 Subbab B untuk variabel bebas. Bab 12 untuk parameter pada koefisien.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk eselon dan pivot</strong></summary>
+<summary><strong>D. Keunikan RREF</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk eselon dan pivot” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa setiap matriks memiliki tepat satu RREF, sehingga klasifikasi solusi tidak bergantung pada urutan operasi.
+- **Cakupan:** Keunikan RREF dan konsekuensinya bagi klasifikasi solusi sistem linear.
+- **Kedalaman:** Bandingkan dua jalur reduksi yang berbeda untuk matriks yang sama, lalu periksa bentuk akhirnya.
+- **Istilah dan definisi:** RREF unik untuk sebuah matriks adalah sifat bahwa setiap urutan operasi baris elementer menghasilkan bentuk tereduksi yang sama.
+- **Notasi:** A → RREF(A) menyatakan hasil reduksi matriks A.
+- **Persamaan atau metode:** Bandingkan dua hasil reduksi dengan urutan berbeda; jika keduanya RREF, hasilnya sama.
+- **Asumsi dan batas:** Pembuktian keunikan tidak dibahas di buku ini; sifat ini dipakai sebagai dasar klasifikasi.
+- **Contoh penerapan:** [2 4 | 6; 1 2 | 3] direduksi dengan membagi R₁ dengan 2 lalu R₂ ← R₂ − R₁, atau dengan menukar baris lalu R₂ ← R₂ − 2R₁; keduanya memberi [1 2 | 3; 0 0 | 0].
+- **Kesalahan umum:** Menganggap RREF berbeda untuk urutan operasi yang berbeda, sehingga membandingkan bentuk akhir tidak berguna.
+- **Keterkaitan:** Bab 10 untuk rank sebagai jumlah pivot. Buku 06 untuk penggunaan RREF pada invers matriks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk eselon dan pivot</strong></summary>
+<summary><strong>E. Kasus batas: RREF tidak konsisten dan matriks nol</strong></summary>
 
-**Brief:** Uji “Bentuk eselon dan pivot” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca RREF yang memuat baris kontradiksi dan RREF dari matriks yang seluruh elemennya nol.
+- **Cakupan:** RREF dengan baris [0 0 | c] untuk c ≠ 0, dan RREF dari matriks koefisien nol.
+- **Kedalaman:** Periksa dua contoh kecil yang berbeda hasilnya: satu tidak konsisten dan satu memiliki tak hingga solusi.
+- **Istilah dan definisi:** Matriks nol adalah matriks yang seluruh elemennya nol.
+- **Notasi:** [0 0 | 0] dan [0 0 | 1] masing-masing menyatakan baris nol dan baris kontradiksi.
+- **Persamaan atau metode:** Jika RREF memuat [0 0 | c] dengan c ≠ 0, sistem tidak konsisten; jika seluruh baris nol, baris itu tidak membatasi solusi.
+- **Asumsi dan batas:** Hanya konstanta yang dapat menyebabkan kontradiksi; baris nol tanpa konstanta tidak mengubah solusi.
+- **Contoh penerapan:** [1 1 | 2; 0 0 | 3] tidak konsisten. Sistem [0 0 | 0; 0 0 | 0] dengan dua variabel memiliki tak hingga solusi.
+- **Kesalahan umum:** Menafsirkan [0 0 | 0] sebagai kontradiksi; atau mengabaikan [0 0 | 3] sebagai baris tidak penting.
+- **Keterkaitan:** Bab 7 Subbab D untuk jenis solusi dari bentuk eselon. Bab 10 Subbab A untuk klasifikasi solusi.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 10: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
+<summary><strong>Bab 10: Konsistensi dan klasifikasi solusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konsistensi, ketakonsistenan, dan parameter bebas” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Konsistensi, ketakonsistenan, dan parameter bebas” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Klasifikasi solusi sistem linear sebagai unik, tak hingga, atau tidak ada, berdasarkan rank matriks koefisien dan matriks augmentasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Konsistensi, ketakonsistenan, dan parameter bebas” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat menghitung rank dari bentuk eselon, menerapkan kriteria konsistensi, dan menentukan jenis solusi tanpa menyelesaikan seluruh sistem.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Konsistensi, ketakonsistenan, dan parameter bebas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Klasifikasi solusi untuk sistem linear dengan koefisien real. Rank dipakai sebagai jumlah pivot; generalisasi rank dibahas di Buku 06 dan dimensi di Buku 07.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
+<summary><strong>A. Tiga kelas solusi: unik, tak hingga, dan tidak ada</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konsistensi, ketakonsistenan, dan parameter bebas” pada Sistem Persamaan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan tiga kelas solusi sistem linear dan menjelaskan ciri masing-masing.
+- **Cakupan:** Solusi unik, solusi tak hingga, dan sistem tanpa solusi sebagai tiga kemungkinan hasil klasifikasi.
+- **Kedalaman:** Contoh dua persamaan dan tiga variabel untuk setiap kelas, tanpa pembuktian umum.
+- **Istilah dan definisi:** Sistem konsisten adalah sistem yang memiliki paling sedikit satu solusi; sistem tidak konsisten tidak memiliki solusi.
+- **Notasi:** Solusi unik ditulis sebagai satu titik; solusi tak hingga ditulis dengan parameter; tanpa solusi ditulis ∅.
+- **Persamaan atau metode:** Klasifikasi dilakukan dengan membandingkan rank matriks koefisien, rank matriks augmentasi, dan jumlah variabel n.
+- **Asumsi dan batas:** Koefisien dan konstanta real; hasil berlaku untuk sistem dengan banyak variabel yang terbatas.
+- **Contoh penerapan:** x + y = 2 dan x − y = 0 memiliki solusi unik (1, 1); x + y = 2 dan 2x + 2y = 4 memiliki tak hingga solusi; x + y = 2 dan x + y = 3 tidak memiliki solusi.
+- **Kesalahan umum:** Menyebut sistem tak hingga solusi tanpa menentukan parameter; atau menyimpulkan solusi unik dari jumlah persamaan saja.
+- **Keterkaitan:** Bab 1 Subbab E untuk contoh tanpa dan tak hingga solusi. Bab 9 Subbab C untuk membaca kelas solusi dari RREF.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
+<summary><strong>B. Rank sebagai jumlah pivot</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konsistensi, ketakonsistenan, dan parameter bebas” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung rank matriks dari bentuk eselonnya dengan menghitung jumlah pivot.
+- **Cakupan:** Rank matriks koefisien dan rank matriks augmentasi, serta hubungannya dengan pivot.
+- **Kedalaman:** Penghitungan rank untuk matriks 2×2 dan 2×3 dengan reduksi sederhana.
+- **Istilah dan definisi:** Rank suatu matriks adalah jumlah pivot pada bentuk eselon barisnya.
+- **Notasi:** rank(A) untuk rank matriks koefisien dan rank([A | b]) untuk rank matriks augmentasi.
+- **Persamaan atau metode:** Reduksi matriks ke bentuk eselon, hitung jumlah baris yang memuat pivot, lalu bandingkan dua rank.
+- **Asumsi dan batas:** Definisi ini mengikuti jumlah pivot pada sistem dua atau tiga variabel.
+- **Contoh penerapan:** A = [1 2; 2 4] direduksi menjadi [1 2; 0 0] sehingga rank(A) = 1; [1 2 | 3; 2 4 | 7] memiliki rank augmentasi 2 karena R₂ − 2R₁ menghasilkan [0 0 | 1].
+- **Kesalahan umum:** Menghitung rank matriks augmentasi tanpa mengikutkan kolom konstanta sebagai kemungkinan pivot.
+- **Keterkaitan:** Bab 7 Subbab B untuk pivot. Bab 9 Subbab B untuk bentuk RREF.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
+<summary><strong>C. Kriteria konsistensi dan jumlah solusi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Konsistensi, ketakonsistenan, dan parameter bebas”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan jenis solusi dengan membandingkan rank dan jumlah variabel, tanpa menulis solusi lengkap.
+- **Cakupan:** Syarat konsisten, syarat solusi unik, dan syarat solusi tak hingga berdasarkan rank dan jumlah variabel n.
+- **Kedalaman:** Penerapan kriteria pada sistem kecil yang menghasilkan satu parameter.
+- **Istilah dan definisi:** Jumlah variabel n adalah banyaknya variabel yang muncul dalam sistem.
+- **Notasi:** n menyatakan banyak variabel; rank(A) dan rank([A | b]) dibandingkan dengan n.
+- **Persamaan atau metode:** Jika rank(A) ≠ rank([A | b]), tidak ada solusi; jika keduanya sama dengan n, solusi unik; jika sama dan kurang dari n, banyaknya parameter adalah n − rank(A).
+- **Asumsi dan batas:** Kriteria berlaku untuk sistem linear atas bilangan real.
+- **Contoh penerapan:** Untuk n = 3 dan rank(A) = rank([A | b]) = 2, terdapat n − 2 = 1 parameter sehingga solusi tak hingga.
+- **Kesalahan umum:** Menyimpulkan solusi unik padahal rank lebih kecil dari n; atau membandingkan rank tanpa mengikutkan kolom konstanta.
+- **Keterkaitan:** Subbab B di bab ini untuk rank. Bab 12 untuk sistem dengan parameter.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
+<summary><strong>D. Uji konsistensi sebelum menghitung solusi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Konsistensi, ketakonsistenan, dan parameter bebas” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa konsistensi sistem sebelum menghitung nilai variabel.
+- **Cakupan:** Uji konsistensi melalui baris kontradiksi pada bentuk eselon dan perbandingan rank.
+- **Kedalaman:** Pemeriksaan dua sistem kecil yang memberi hasil berbeda.
+- **Istilah dan definisi:** Uji konsistensi adalah pemeriksaan apakah sistem memiliki paling sedikit satu solusi sebelum solusi dihitung.
+- **Notasi:** [0 0 | c] dengan c ≠ 0 menunjukkan sistem tidak konsisten.
+- **Persamaan atau metode:** Reduksi matriks augmentasi; jika muncul baris [0 0 | c] dengan c ≠ 0, berhenti dan nyatakan tidak ada solusi.
+- **Asumsi dan batas:** Reduksi dilakukan dengan operasi baris yang benar; kesalahan aritmetika mengubah hasil uji.
+- **Contoh penerapan:** x + y = 3 dan 2x + 2y = 5: R₂ − 2R₁ memberi 0 = −1, sehingga tidak konsisten. Sistem x + y = 3 dan 2x + y = 5 konsisten dengan solusi (2, 1).
+- **Kesalahan umum:** Menghitung solusi sebelum uji konsistensi, lalu menerima nilai yang tidak memenuhi kedua persamaan.
+- **Keterkaitan:** Subbab A di bab ini untuk tiga kelas solusi. Bab 5 Subbab E untuk baris kontradiksi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Konsistensi, ketakonsistenan, dan parameter bebas</strong></summary>
+<summary><strong>E. Kasus batas: persamaan berlebih yang tetap konsisten</strong></summary>
 
-**Brief:** Uji “Konsistensi, ketakonsistenan, dan parameter bebas” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali sistem dengan persamaan berlebih yang tetap konsisten dan memiliki solusi unik.
+- **Cakupan:** Persamaan berlebih dan dampaknya pada rank ketika persamaan tambahan tidak menambah batasan baru.
+- **Kedalaman:** Penerapan rank pada sistem tiga persamaan dua variabel yang konsisten.
+- **Istilah dan definisi:** Persamaan berlebih adalah persamaan tambahan dalam sistem yang sudah dipenuhi oleh solusi persamaan lain.
+- **Notasi:** rank(A) = rank([A | b]) = n = 2 untuk tiga persamaan dan dua variabel.
+- **Persamaan atau metode:** Hitung rank matriks koefisien dan matriks augmentasi setelah reduksi; jika keduanya sama dengan n, solusi unik.
+- **Asumsi dan batas:** Sistem berlebih dianggap konsisten bila kedua rank sama.
+- **Contoh penerapan:** x + y = 3, x − y = 1, dan 2x = 4 memiliki rank 2 pada kedua matriks, sehingga solusi unik (2, 1).
+- **Kesalahan umum:** Menganggap sistem berlebih selalu tidak konsisten; atau mengabaikan persamaan tambahan tanpa memeriksanya.
+- **Keterkaitan:** Bab 6 Subbab E untuk sistem berlebih persamaan. Bab 4 Subbab D untuk persamaan bergantung.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Sistem homogen dan solusi trivial</strong></summary>
+<summary><strong>Bab 11: Sistem homogen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem homogen dan solusi trivial” sebagai keterampilan terukur: pembaca harus menyelesaikan “Sistem homogen dan solusi trivial” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Sistem linear homogen Ax = 0, solusi trivial, dan hubungan solusinya dengan sistem tak homogen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Sistem homogen dan solusi trivial” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menentukan solusi trivial dan non-trivial, menulis solusi umum sistem homogen dengan parameter, dan menjelaskan struktur solusi sistem tak homogen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sistem homogen dan solusi trivial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem homogen dengan koefisien real dan solusi dinyatakan dengan parameter. Konsep ruang null, basis, dan dimensi dibahas di Buku 07.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sistem homogen dan solusi trivial</strong></summary>
+<summary><strong>A. Sistem homogen dan solusi trivial</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Sistem homogen dan solusi trivial” dalam Sistem Persamaan dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali sistem homogen dan menyebut solusi trivialnya.
+- **Cakupan:** Bentuk sistem dengan konstanta nol, solusi nol, dan syarat keberadaan solusi lain.
+- **Kedalaman:** Pemeriksaan substitusi nol pada beberapa sistem kecil.
+- **Istilah dan definisi:** Sistem homogen adalah sistem linear yang seluruh konstanta ruas kanannya nol.
+- **Notasi:** Ax = 0 dengan A matriks koefisien dan 0 vektor nol.
+- **Persamaan atau metode:** Substitusi x = 0, y = 0, z = 0 ke setiap persamaan; ruas kiri setiap persamaan menjadi nol.
+- **Asumsi dan batas:** Konstanta ruas kanan semua nol dan koefisien real.
+- **Contoh penerapan:** x + 2y − z = 0 dan 2x + y + z = 0 selalu memiliki solusi (0, 0, 0).
+- **Kesalahan umum:** Menganggap sistem homogen selalu memiliki solusi non-trivial; solusi trivial selalu ada, tetapi belum tentu satu-satunya.
+- **Keterkaitan:** Bab 1 Subbab E untuk solusi tak hingga. Bab 9 Subbab E untuk RREF tanpa kontradiksi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sistem homogen dan solusi trivial</strong></summary>
+<summary><strong>B. Syarat solusi non-trivial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sistem homogen dan solusi trivial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan syarat sistem homogen memiliki solusi non-trivial dengan membandingkan jumlah variabel dan pivot.
+- **Cakupan:** Hubungan jumlah variabel, jumlah persamaan, dan jumlah pivot dalam sistem homogen.
+- **Kedalaman:** Penerapan pada sistem dua persamaan tiga variabel dan sistem dengan koefisien penuh.
+- **Istilah dan definisi:** Solusi non-trivial adalah solusi sistem homogen yang memuat setidaknya satu variabel bernilai tak nol.
+- **Notasi:** Solusi non-trivial ditandai dengan (x, y, z) ≠ (0, 0, 0).
+- **Persamaan atau metode:** Jika jumlah variabel lebih besar dari rank(A), terdapat variabel bebas sehingga solusi non-trivial ada.
+- **Asumsi dan batas:** Berlaku untuk sistem homogen dengan koefisien real.
+- **Contoh penerapan:** Dua persamaan homogen dengan tiga variabel memiliki rank paling banyak 2, sehingga minimal satu variabel bebas dan solusi non-trivial ada.
+- **Kesalahan umum:** Menyimpulkan hanya ada solusi trivial tanpa menghitung rank; atau menganggap dua persamaan dengan tiga variabel tidak memiliki solusi non-trivial.
+- **Keterkaitan:** Subbab A di bab ini untuk solusi trivial. Bab 10 Subbab C untuk kriteria rank.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Sistem homogen dan solusi trivial</strong></summary>
+<summary><strong>C. Solusi umum dari bentuk RREF</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sistem homogen dan solusi trivial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis solusi umum sistem homogen dari RREF koefisien dengan variabel bebas sebagai parameter.
+- **Cakupan:** RREF koefisien, kolom pivot, variabel bebas, dan parameterisasi solusi.
+- **Kedalaman:** Penulisan solusi umum untuk sistem dua persamaan tiga variabel.
+- **Istilah dan definisi:** Parameterisasi adalah penulisan semua solusi sebagai fungsi dari variabel bebas yang dipilih secara bebas.
+- **Notasi:** (x, y, z) = t(a, b, c) untuk parameter t bilangan real.
+- **Persamaan atau metode:** Reduksi A ke RREF, baca variabel terikat dari setiap baris, lalu nyatakan setiap variabel terikat sebagai kelipatan variabel bebas.
+- **Asumsi dan batas:** Sistem homogen selalu konsisten karena solusi trivial ada.
+- **Contoh penerapan:** RREF [1 0 1 | 0; 0 1 −1 | 0] memberi x = −z dan y = z, sehingga solusi (−t, t, t).
+- **Kesalahan umum:** Menulis parameter sebagai konstanta tetap; atau menghilangkan tanda negatif pada variabel terikat.
+- **Keterkaitan:** Bab 9 Subbab C untuk membaca RREF. Bab 7 Subbab B untuk variabel bebas.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sistem homogen dan solusi trivial</strong></summary>
+<summary><strong>D. Hubungan solusi sistem homogen dan sistem tak homogen</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Sistem homogen dan solusi trivial” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan solusi sistem tak homogen sebagai solusi khusus ditambah solusi homogen.
+- **Cakupan:** Solusi sistem Ax = b dibandingkan dengan solusi homogen Ax = 0.
+- **Kedalaman:** Pembuktian langsung dengan selisih dua solusi untuk sistem linear kecil.
+- **Istilah dan definisi:** Solusi khusus adalah satu solusi tertentu dari sistem tak homogen.
+- **Notasi:** xₚ menyatakan solusi khusus; xₕ menyatakan solusi homogen; solusi umum x = xₚ + xₕ.
+- **Persamaan atau metode:** Cari satu solusi khusus, lalu tambahkan solusi umum sistem homogen yang bersangkutan.
+- **Asumsi dan batas:** Berlaku jika sistem tak homogen konsisten.
+- **Contoh penerapan:** x + 2y − z = 3 dan 2x + y + z = 3 memiliki solusi khusus (1, 1, 0), sehingga solusi umum (1 − t, 1 + t, t).
+- **Kesalahan umum:** Menambahkan solusi homogen ke sistem tak homogen tanpa memastikan solusi khusus memenuhi sistem asal.
+- **Keterkaitan:** Bab 12 untuk sistem dengan parameter. Buku 07 untuk penafsiran solusi sebagai himpunan dalam ruang vektor.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sistem homogen dan solusi trivial</strong></summary>
+<summary><strong>E. Kasus batas: matriks koefisien dengan pivot pada setiap variabel</strong></summary>
 
-**Brief:** Uji “Sistem homogen dan solusi trivial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali sistem homogen yang hanya memiliki solusi trivial karena setiap variabel memiliki pivot.
+- **Cakupan:** Kasus ketika tidak ada variabel bebas sehingga solusi hanya nol.
+- **Kedalaman:** Penelusuran dua persamaan dua variabel secara langsung, tanpa rumus determinan.
+- **Istilah dan definisi:** Solusi trivial tunggal adalah keadaan sistem homogen yang hanya memiliki solusi nol.
+- **Notasi:** {(0, 0)} menyatakan himpunan solusi yang hanya memuat nol.
+- **Persamaan atau metode:** Reduksi koefisien ke RREF; jika setiap kolom variabel memiliki pivot, solusi hanya nol.
+- **Asumsi dan batas:** Kasus ini berlaku bila jumlah pivot sama dengan jumlah variabel.
+- **Contoh penerapan:** x + y = 0 dan x − y = 0 menghasilkan x = y = 0 sebagai satu-satunya solusi.
+- **Kesalahan umum:** Menganggap sistem homogen selalu memiliki solusi tak hingga karena konstanta ruas kanannya nol.
+- **Keterkaitan:** Bab 10 Subbab C untuk kriteria rank. Subbab B di bab ini untuk syarat solusi non-trivial.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 12: Sistem nonlinier dengan substitusi</strong></summary>
+<summary><strong>Bab 12: Sistem dengan parameter</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem nonlinier dengan substitusi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Sistem nonlinier dengan substitusi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Sistem linear dengan parameter pada koefisien atau konstanta, dan pembagian kasus nilai parameter yang menentukan jenis solusi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Sistem nonlinier dengan substitusi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat membagi kasus parameter, menentukan nilai parameter untuk solusi unik, tak hingga, atau tidak ada, dan menuliskan solusi pada tiap kasus.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sistem nonlinier dengan substitusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem dengan satu atau dua parameter dan koefisien linear dalam parameter. Penentuan kasus dengan determinan dibahas di Buku 06.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sistem nonlinier dengan substitusi</strong></summary>
+<summary><strong>A. Parameter sebagai konstanta yang belum diketahui</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Sistem nonlinier dengan substitusi” dalam Sistem Persamaan; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan parameter dari variabel dan mengenali bahwa nilainya memengaruhi jenis solusi.
+- **Cakupan:** Peran parameter, variabel, dan konstanta dalam sistem; notasi parameter.
+- **Kedalaman:** Pembahasan konseptual dengan satu parameter pada sistem dua variabel.
+- **Istilah dan definisi:** Parameter adalah konstanta yang nilainya belum ditentukan dan dapat memengaruhi jenis solusi sistem.
+- **Notasi:** Parameter ditulis dengan huruf seperti a, b, atau k.
+- **Persamaan atau metode:** Perlakukan parameter sebagai konstanta saat reduksi, lalu bagi kasus pada langkah yang membutuhkan pembagian dengan ekspresi berparameter.
+- **Asumsi dan batas:** Parameter bernilai real; nilai parameter yang tidak diizinkan dinyatakan secara eksplisit.
+- **Contoh penerapan:** Sistem x + y = 2 dan x + ay = 3 memiliki parameter a; hasil reduksi bergantung pada nilai a.
+- **Kesalahan umum:** Membagi dengan ekspresi berparameter tanpa mengecek apakah ekspresi itu bisa nol.
+- **Keterkaitan:** Bab 2 Subbab C untuk substitusi dengan tanda kurung. Buku 02 Bab 3 Subbab D untuk parameter dan kasus koefisien nol.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sistem nonlinier dengan substitusi</strong></summary>
+<summary><strong>B. Nilai parameter yang menentukan solusi tak hingga</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sistem nonlinier dengan substitusi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan nilai parameter yang membuat sistem memiliki solusi tak hingga.
+- **Cakupan:** Kasus koefisien variabel berparameter bernilai nol dan kasus konstanta yang sama.
+- **Kedalaman:** Reduksi dua persamaan dua variabel dengan satu parameter pada koefisien y.
+- **Istilah dan definisi:** Nilai parameter kritis adalah nilai yang membuat ekspresi pivot bernilai nol dan memerlukan kasus terpisah.
+- **Notasi:** Kasus umum ditulis untuk a ≠ 2 dan kasus khusus untuk a = 2.
+- **Persamaan atau metode:** Kurangi kelipatan persamaan pertama dari persamaan kedua; bagi dengan koefisien y hanya jika koefisien itu tidak nol.
+- **Asumsi dan batas:** Nilai parameter real; hasil berlaku untuk setiap kasus yang diuji.
+- **Contoh penerapan:** x + y = 2 dan 2x + ay = 4: 2 kali persamaan pertama dikurangkan dari kedua memberi (a − 2)y = 0. Untuk a ≠ 2, y = 0 dan x = 2; untuk a = 2, solusinya x = 2 − y.
+- **Kesalahan umum:** Menentukan solusi unik tanpa memeriksa nilai a yang membuat koefisien y nol.
+- **Keterkaitan:** Subbab A di bab ini untuk peran parameter. Bab 11 Subbab B untuk syarat solusi non-trivial.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Sistem nonlinier dengan substitusi</strong></summary>
+<summary><strong>C. Syarat konsistensi yang berbentuk parameter</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sistem nonlinier dengan substitusi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan nilai konstanta yang membuat sistem berparameter konsisten.
+- **Cakupan:** Syarat konsistensi pada konstanta ruas kanan dan hubungannya dengan kelipatan persamaan.
+- **Kedalaman:** Penerapan pada sistem dua persamaan dengan konstanta berparameter.
+- **Istilah dan definisi:** Syarat konsistensi adalah hubungan antara parameter dan konstanta yang harus dipenuhi agar sistem memiliki solusi.
+- **Notasi:** Konstanta ruas kanan ditulis sebagai k; syarat konsisten dinyatakan sebagai k = 2.
+- **Persamaan atau metode:** Reduksi persamaan kedua dengan kelipatan persamaan pertama; jika ruas kiri menjadi nol, konstanta ruas kanan harus nol.
+- **Asumsi dan batas:** Koefisien variabel tidak bergantung pada k.
+- **Contoh penerapan:** x + y = 1 dan 2x + 2y = k: 2 kali persamaan pertama memberi 2x + 2y = 2, sehingga untuk k = 2 sistem konsisten dengan solusi tak hingga; untuk k ≠ 2 tidak ada solusi.
+- **Kesalahan umum:** Menyimpulkan konsisten untuk semua k karena persamaan tampak linear.
+- **Keterkaitan:** Bab 10 Subbab D untuk uji konsistensi. Subbab B di bab ini untuk kasus solusi tak hingga.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sistem nonlinier dengan substitusi</strong></summary>
+<summary><strong>D. Membagi kasus pada langkah reduksi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Sistem nonlinier dengan substitusi” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun pembagian kasus parameter secara lengkap dalam langkah reduksi.
+- **Cakupan:** Titik pembagian kasus, kasus umum, dan kasus khusus pada urutan reduksi.
+- **Kedalaman:** Penyusunan tiga kasus dari satu langkah pembagian pada sistem dua variabel.
+- **Istilah dan definisi:** Pembagian kasus adalah pemisahan nilai parameter menjadi beberapa himpunan berdasarkan nilai ekspresi pivot.
+- **Notasi:** Kasus a ≠ 2 dan a = 2 ditulis secara terpisah dengan jelas.
+- **Persamaan atau metode:** Setiap pembagian dengan ekspresi berparameter diikuti pembagian kasus untuk nilai yang membuat ekspresi itu nol.
+- **Asumsi dan batas:** Himpunan semua nilai parameter tercakup oleh kasus yang disusun.
+- **Contoh penerapan:** Dari (a − 2)y = 0, kasus a ≠ 2 dan kasus a = 2 mencakup seluruh bilangan real.
+- **Kesalahan umum:** Menyusun kasus yang tidak saling lepas atau melewatkan nilai parameter tertentu.
+- **Keterkaitan:** Subbab B di bab ini untuk pembagian pada koefisien y. Bab 8 Subbab C untuk pivot nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sistem nonlinier dengan substitusi</strong></summary>
+<summary><strong>E. Kasus batas: pivot berparameter yang menjadi nol</strong></summary>
 
-**Brief:** Uji “Sistem nonlinier dengan substitusi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menangani parameter yang membuat pivot dalam eliminasi menjadi nol sehingga urutan baris harus diubah.
+- **Cakupan:** Pivot berparameter yang bernilai nol untuk nilai tertentu dan pertukaran baris yang bergantung nilai parameter.
+- **Kedalaman:** Telaah satu nilai parameter yang membuat pivot nol dengan membandingkan dua langkah reduksi.
+- **Istilah dan definisi:** Pivot berparameter adalah entri pivot yang memuat parameter dan dapat bernilai nol untuk nilai tertentu.
+- **Notasi:** Entri pivot a − 2 bernilai nol ketika a = 2.
+- **Persamaan atau metode:** Jika pivot berparameter nol untuk nilai tertentu, pisahkan kasus nilai itu sebelum membagi.
+- **Asumsi dan batas:** Parameter hanya berada pada koefisien tertentu; pembagian dengan nol tidak diperbolehkan.
+- **Contoh penerapan:** Untuk [1 1 | 2; 2 a | 4], R₂ − 2R₁ memberi [0 a − 2 | 0]. Pivot kedua nol pada a = 2 sehingga kasus itu dipisah.
+- **Kesalahan umum:** Melewatkan kasus a = 2 karena langkah pembagian dianggap aman tanpa memeriksa pivot.
+- **Keterkaitan:** Bab 8 Subbab C untuk pertukaran pada pivot nol. Subbab D di bab ini untuk pembagian kasus.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 13: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
+<summary><strong>Bab 13: Sistem tidak linear sederhana</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem kuadrat dan interpretasi perpotongan” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Sistem kuadrat dan interpretasi perpotongan” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Sistem persamaan yang memuat kuadrat atau pecahan sederhana, diselesaikan dengan substitusi dan eliminasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Sistem kuadrat dan interpretasi perpotongan” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat menyelesaikan sistem linear-kuadrat dan sistem kuadrat sederhana, memeriksa domain, serta menyisihkan solusi asing hasil penguadratan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sistem kuadrat dan interpretasi perpotongan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem dengan satu persamaan linear dan satu kuadrat, atau dua persamaan kuadrat sederhana. Sistem tidak linear umum dan metode numerik tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
+<summary><strong>A. Sistem linear-kuadrat dengan substitusi</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Sistem kuadrat dan interpretasi perpotongan” dalam Sistem Persamaan. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem satu persamaan linear dan satu persamaan kuadrat dengan substitusi.
+- **Cakupan:** Substitusi persamaan linear ke persamaan kuadrat, lalu penyelesaian persamaan kuadrat satu variabel.
+- **Kedalaman:** Penyelesaian pada kasus dua solusi real dengan pemfaktoran sederhana.
+- **Istilah dan definisi:** Sistem linear-kuadrat adalah sistem yang terdiri atas satu persamaan linear dan satu persamaan kuadrat.
+- **Notasi:** { y = x + 1; x² + y² = 25 } sebagai contoh sistem linear-kuadrat.
+- **Persamaan atau metode:** Substitusi y dari persamaan linear ke persamaan kuadrat, sederhanakan menjadi kuadrat dalam x, lalu faktorkan.
+- **Asumsi dan batas:** Solusi real yang dicari; persamaan kuadrat dapat difaktorkan pada contoh ini.
+- **Contoh penerapan:** y = x + 1 dan x² + y² = 25 menjadi 2x² + 2x − 24 = 0, sehingga (x + 4)(x − 3) = 0; solusinya (3, 4) dan (−4, −3).
+- **Kesalahan umum:** Mengabaikan salah satu nilai x karena dianggap tidak sesuai tanpa memeriksa pada persamaan asal.
+- **Keterkaitan:** Buku 02 Bab 7 Subbab A untuk pemfaktoran kuadrat. Subbab B di bab ini untuk jumlah dan hasil kali.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
+<summary><strong>B. Sistem dengan jumlah dan hasil kali</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sistem kuadrat dan interpretasi perpotongan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem yang memuat jumlah dan hasil kali dua variabel dengan menyusun persamaan kuadrat.
+- **Cakupan:** Hubungan jumlah dan hasil kali dua bilangan dengan persamaan kuadrat berbentuk t² − st + p = 0.
+- **Kedalaman:** Penyelesaian sistem dengan jumlah dan hasil kali bilangan bulat.
+- **Istilah dan definisi:** Pasangan jumlah dan hasil kali adalah pasangan nilai s = x + y dan p = xy dari sepasang bilangan.
+- **Notasi:** s = x + y dan p = xy; kedua bilangan adalah akar dari t² − st + p = 0.
+- **Persamaan atau metode:** Dari s dan p, bentuk t² − st + p = 0, lalu faktorkan untuk memperoleh x dan y sebagai dua akarnya.
+- **Asumsi dan batas:** Solusi real; pasangan (x, y) dan (y, x) keduanya memenuhi sistem.
+- **Contoh penerapan:** x + y = 7 dan xy = 12 menghasilkan t² − 7t + 12 = 0, sehingga (x, y) = (3, 4) atau (4, 3).
+- **Kesalahan umum:** Menganggap hanya satu pasangan (x, y) yang sah; atau melupakan pasangan yang ditukar.
+- **Keterkaitan:** Buku 02 Bab 7 Subbab A untuk pemfaktoran kuadrat. Buku 01 Bab 9 Subbab C untuk perkalian dua binomial.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
+<summary><strong>C. Eliminasi pada sistem dengan suku kuadrat</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sistem kuadrat dan interpretasi perpotongan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan eliminasi pada sistem dengan x² dan y² sebagai variabel yang sama.
+- **Cakupan:** Eliminasi pada suku kuadrat, substitusi kembali untuk variabel kedua, dan penghitungan akar.
+- **Kedalaman:** Penyelesaian sistem dua kuadrat yang suku kuadratnya dapat dieliminasi langsung.
+- **Istilah dan definisi:** Suku kuadrat adalah suku yang memuat pangkat dua dari sebuah variabel.
+- **Notasi:** Nilai x² dan y² dihitung terlebih dulu, kemudian x dan y diperoleh sebagai akar.
+- **Persamaan atau metode:** Jumlahkan atau kurangkan dua persamaan untuk menghilangkan y² atau x², lalu selesaikan variabel kuadrat yang tersisa.
+- **Asumsi dan batas:** Solusi real; akar negatif dan positif keduanya dipertimbangkan.
+- **Contoh penerapan:** x² + y² = 10 dan x² − y² = 6 menghasilkan x² = 8 dan y² = 2, sehingga x = ±2√2 dan y = ±√2; terdapat empat pasangan solusi.
+- **Kesalahan umum:** Menulis hanya satu tanda akar untuk x dan y; atau menyimpulkan tidak ada solusi karena x² tampak tidak mungkin.
+- **Keterkaitan:** Bab 3 Subbab A untuk eliminasi dengan penjumlahan langsung. Buku 02 Bab 9 untuk akar dan syarat domain.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
+<summary><strong>D. Sistem berpenyebut dan syarat domain</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Sistem kuadrat dan interpretasi perpotongan” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem berpenyebut dengan memeriksa syarat variabel tidak nol.
+- **Cakupan:** Penyebut dalam persamaan, penghapusan pecahan, dan syarat domain x ≠ 0 serta y ≠ 0.
+- **Kedalaman:** Penyelesaian dengan mengubah pecahan menjadi satu pecahan dan memakai hubungan jumlah dan hasil kali.
+- **Istilah dan definisi:** Syarat domain adalah batasan nilai variabel agar setiap penyebut dalam persamaan tidak bernilai nol.
+- **Notasi:** x ≠ 0 dan y ≠ 0 ditulis sebagai syarat domain sistem.
+- **Persamaan atau metode:** Gabungkan pecahan menjadi satu pecahan, lalu samakan dengan konstanta; gunakan hasil kali xy untuk menghitung dan periksa syarat domain.
+- **Asumsi dan batas:** Nilai x dan y harus berada di domain; solusi yang membuat penyebut nol ditolak.
+- **Contoh penerapan:** x + y = 5 dan 1/x + 1/y = 5/6 menjadi (x + y)/(xy) = 5/6, sehingga xy = 6; solusinya (2, 3) dan (3, 2).
+- **Kesalahan umum:** Mengalikan persamaan dengan penyebut tanpa memeriksa apakah x atau y bernilai nol pada solusi.
+- **Keterkaitan:** Buku 02 Bab 5 Subbab A untuk menentukan syarat penyebut. Buku 04 Bab 4 Subbab A untuk domain fungsi rasional.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sistem kuadrat dan interpretasi perpotongan</strong></summary>
+<summary><strong>E. Kasus batas: solusi asing hasil penguadratan</strong></summary>
 
-**Brief:** Uji “Sistem kuadrat dan interpretasi perpotongan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali solusi asing yang muncul setelah penguadratan dan menolaknya dengan pemeriksaan.
+- **Cakupan:** Penguadratan kedua ruas, solusi asing, dan pemeriksaan pada persamaan asal.
+- **Kedalaman:** Pemeriksaan satu solusi asing pada sistem dengan akar kuadrat.
+- **Istilah dan definisi:** Solusi asing adalah nilai yang memenuhi persamaan hasil transformasi tetapi tidak memenuhi persamaan asal.
+- **Notasi:** Persamaan asal dan persamaan hasil penguadratan ditulis berdampingan untuk pemeriksaan.
+- **Persamaan atau metode:** Setelah penguadratan, periksa setiap solusi pada persamaan asal yang memuat akar.
+- **Asumsi dan batas:** Penguadratan dapat menambah solusi; pemeriksaan wajib dilakukan.
+- **Contoh penerapan:** y = x dan y = √(x + 2) menghasilkan x² = x + 2, sehingga x = 2 atau x = −1; x = −1 ditolak karena √1 = 1 ≠ −1.
+- **Kesalahan umum:** Menerima semua hasil penguadratan sebagai solusi tanpa memeriksa persamaan asal.
+- **Keterkaitan:** Buku 02 Bab 9 Subbab B untuk mengisolasi akar lalu mengkuadratkan. Buku 02 Bab 9 Subbab E untuk kasus batas akar.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 14: Model kontekstual dan satuan variabel</strong></summary>
+<summary><strong>Bab 14: Pemodelan dengan sistem persamaan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Model kontekstual dan satuan variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Model kontekstual dan satuan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Menerjemahkan situasi nyata dengan dua besaran tak diketahui menjadi sistem dua persamaan linear dan menafsirkan solusinya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Model kontekstual dan satuan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menyusun dua persamaan dari dua kondisi, menyelesaikannya, dan menilai kelayakan solusi dalam konteks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Model kontekstual dan satuan variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Model dengan dua besaran tak diketahui dan dua kondisi linear. Model dengan tiga besaran atau lebih dibahas di Bab 4 dan Bab 15.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Model kontekstual dan satuan variabel</strong></summary>
+<summary><strong>A. Menerjemahkan dua kondisi menjadi dua persamaan</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Model kontekstual dan satuan variabel” dalam Sistem Persamaan, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyebut besaran tak diketahui dan menulis dua persamaan dari dua kondisi dalam cerita.
+- **Cakupan:** Pemilihan variabel, penerjemahan kalimat kondisi, dan penyusunan sistem.
+- **Kedalaman:** Pemodelan dua besaran dengan total jumlah dan total nilai, tanpa analisis kepekaan.
+- **Istilah dan definisi:** Besaran tak diketahui adalah nilai yang dicari dan dinyatakan dengan variabel dalam model.
+- **Notasi:** Misalkan x = jumlah tiket dewasa dan y = jumlah tiket anak.
+- **Persamaan atau metode:** Tulis kondisi jumlah sebagai satu persamaan dan kondisi nilai sebagai persamaan kedua, lalu selesaikan dengan eliminasi atau substitusi.
+- **Asumsi dan batas:** Harga tiket tetap untuk setiap kategori; jumlah tiket bilangan bulat nonnegatif.
+- **Contoh penerapan:** x + y = 120 dan 50.000x + 25.000y = 4.500.000 disederhanakan menjadi 2x + y = 180; eliminasi memberi x = 60 dan y = 60.
+- **Kesalahan umum:** Menulis persamaan nilai tanpa mengalikan harga dengan jumlah tiket.
+- **Keterkaitan:** Buku 02 Bab 15 Subbab A untuk menerjemahkan kalimat menjadi persamaan. Subbab C di bab ini untuk model gerak.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Model kontekstual dan satuan variabel</strong></summary>
+<summary><strong>B. Model campuran dengan persentase</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Model kontekstual dan satuan variabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun sistem untuk campuran dengan kadar persentase dan volume total.
+- **Cakupan:** Volume campuran, kadar, dan jumlah zat terlarut dalam campuran.
+- **Kedalaman:** Model campuran dua larutan dengan dua persamaan linear.
+- **Istilah dan definisi:** Kadar adalah perbandingan jumlah zat terlarut dengan volume larutan, dinyatakan dalam persen.
+- **Notasi:** x dan y menyatakan volume larutan 40% dan 10%; 0,4x + 0,1y menyatakan jumlah zat terlarut.
+- **Persamaan atau metode:** Persamaan volume: x + y = V; persamaan zat terlarut: kadar₁·x + kadar₂·y = kadar akhir·V.
+- **Asumsi dan batas:** Volume larutan dapat dijumlahkan dan kadar tetap selama pencampuran.
+- **Contoh penerapan:** x + y = 20 dan 0,4x + 0,1y = 0,25·20 = 5 menghasilkan x = 10 dan y = 10.
+- **Kesalahan umum:** Menyamakan persentase dengan volume, atau mengalikan kadar dengan volume akhir yang salah.
+- **Keterkaitan:** Subbab A di bab ini untuk menerjemahkan kondisi. Buku 02 Bab 15 Subbab B untuk model dengan batas.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Model kontekstual dan satuan variabel</strong></summary>
+<summary><strong>C. Model gerak dua objek</strong></summary>
 
-**Brief:** Susun alur metode untuk “Model kontekstual dan satuan variabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun sistem untuk dua objek yang bergerak dengan kecepatan berbeda dan bertemu pada waktu yang sama.
+- **Cakupan:** Jarak, kecepatan, waktu, dan kondisi bertemu pada waktu yang sama.
+- **Kedalaman:** Model dua persamaan dengan jarak total dan waktu yang sama.
+- **Istilah dan definisi:** Waktu sama berarti kedua objek telah bergerak selama durasi yang sama sebelum bertemu.
+- **Notasi:** a dan b menyatakan jarak masing-masing objek; kecepatan 60 km/jam dan 40 km/jam.
+- **Persamaan atau metode:** Jarak total: a + b = D; waktu sama: a/v₁ = b/v₂, lalu selesaikan sistem.
+- **Asumsi dan batas:** Kecepatan tetap selama perjalanan dan kedua objek berangkat bersamaan.
+- **Contoh penerapan:** a + b = 200 dan a/60 = b/40 menghasilkan 2a = 3b, sehingga a = 120 dan b = 80; keduanya bertemu setelah 2 jam.
+- **Kesalahan umum:** Menyamakan jarak dengan waktu, atau memakai kecepatan dalam satuan yang berbeda.
+- **Keterkaitan:** Subbab A di bab ini untuk menerjemahkan kondisi. Bab 15 Subbab D untuk model jarak dan waktu dengan fungsi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Model kontekstual dan satuan variabel</strong></summary>
+<summary><strong>D. Model harga dengan dua produk</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Model kontekstual dan satuan variabel” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun dan menyelesaikan sistem harga untuk dua produk, lalu menafsirkan hasilnya.
+- **Cakupan:** Harga satuan, jumlah barang, dan total belanja dalam dua transaksi.
+- **Kedalaman:** Penyelesaian sistem harga dengan substitusi sederhana.
+- **Istilah dan definisi:** Harga satuan adalah biaya untuk satu unit barang.
+- **Notasi:** p menyatakan harga pena dan b menyatakan harga buku, dalam rupiah.
+- **Persamaan atau metode:** Setiap transaksi memberi satu persamaan: jumlah barang dikali harga satuan, dijumlahkan, sama dengan total.
+- **Asumsi dan batas:** Harga satuan tetap pada kedua transaksi dan bernilai positif.
+- **Contoh penerapan:** 2p + b = 20.000 dan p + 3b = 30.000 menghasilkan p = 6.000 dan b = 8.000.
+- **Kesalahan umum:** Menukar koefisien kedua transaksi; atau menyatakan solusi tanpa memeriksa kedua persamaan.
+- **Keterkaitan:** Buku 01 Bab 3 Subbab A untuk kata kunci operasi dalam kalimat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Model kontekstual dan satuan variabel</strong></summary>
+<summary><strong>E. Kasus batas: solusi negatif atau bukan bilangan bulat</strong></summary>
 
-**Brief:** Uji “Model kontekstual dan satuan variabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menolak solusi yang tidak masuk akal dalam konteks, misalnya jumlah negatif atau pecahan untuk benda utuh.
+- **Cakupan:** Domain praktis, nilai negatif, dan syarat bilangan bulat dalam model.
+- **Kedalaman:** Pemeriksaan konteks pada dua sistem yang menghasilkan nilai tidak sah.
+- **Istilah dan definisi:** Domain praktis adalah himpunan nilai yang masuk akal dalam konteks nyata.
+- **Notasi:** x, y ∈ ℕ ∪ {0} untuk jumlah benda utuh nonnegatif.
+- **Persamaan atau metode:** Selesaikan sistem, lalu periksa tanda dan sifat bilangan bulat setiap solusi terhadap konteks.
+- **Asumsi dan batas:** Konteks menentukan bahwa jumlah benda harus nonnegatif dan utuh.
+- **Contoh penerapan:** x + y = 10 dan x − y = −20 menghasilkan x = −5 dan y = 15; x ditolak karena jumlah tidak boleh negatif.
+- **Kesalahan umum:** Menerima solusi negatif karena sistem secara aljabar benar.
+- **Keterkaitan:** Buku 02 Bab 15 Subbab E untuk solusi bukan bilangan bulat dalam konteks hitung. Subbab D di bab ini untuk model harga.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 15: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
+<summary><strong>Bab 15: Studi kasus dan pemeriksaan solusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemeriksaan solusi dan analisis sensitivitas sederhana” sebagai keterampilan terukur: pembaca harus menyelesaikan “Pemeriksaan solusi dan analisis sensitivitas sederhana” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Pemeriksaan solusi terhadap semua persamaan dan konteks, dengan studi kasus perbandingan dan kelayakan model.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Pemeriksaan solusi dan analisis sensitivitas sederhana” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat memeriksa solusi pada semua persamaan, menilai satuan dan bilangan bulat, membandingkan dua model, dan menentukan kapan model memerlukan syarat tambahan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemeriksaan solusi dan analisis sensitivitas sederhana” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada metode dan klasifikasi sistem; teori matriks umum, ruang vektor abstrak, dan spektrum matriks dirujuk ke buku berikutnya. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Studi kasus dengan dua atau tiga persamaan linear dan konteks sederhana. Sistem dengan banyak variabel dan analisis sensitivitas tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
+<summary><strong>A. Pemeriksaan solusi pada semua persamaan</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Pemeriksaan solusi dan analisis sensitivitas sederhana” dalam Sistem Persamaan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa solusi dengan menguji setiap persamaan dalam sistem, bukan hanya persamaan yang dipakai untuk menghitung.
+- **Cakupan:** Pemeriksaan ulang solusi pada persamaan yang belum digunakan dan pembacaan hasilnya.
+- **Kedalaman:** Pemeriksaan tiga persamaan dengan dua variabel untuk satu solusi.
+- **Istilah dan definisi:** Pemeriksaan solusi adalah pengujian nilai variabel pada seluruh persamaan sistem asal.
+- **Notasi:** Hasil pemeriksaan ditulis sebagai kesamaan ruas kiri dan ruas kanan untuk setiap persamaan.
+- **Persamaan atau metode:** Substitusikan solusi ke setiap persamaan asal, hitung ruas kiri, lalu bandingkan dengan konstanta.
+- **Asumsi dan batas:** Solusi dihitung dengan benar sebelum pemeriksaan; pemeriksaan tidak menggantikan perhitungan.
+- **Contoh penerapan:** Untuk 3x + y = 5, x − 2y = 4, dan x + y = 1, solusi (2, −1) memenuhi 6 − 1 = 5, 2 + 2 = 4, dan 2 − 1 = 1.
+- **Kesalahan umum:** Hanya memeriksa dua persamaan yang dipakai untuk menghitung, sehingga kesalahan pada persamaan ketiga tidak terdeteksi.
+- **Keterkaitan:** Buku 02 Bab 8 Subbab D untuk pemeriksaan hasil pada persamaan asal. Bab 1 Subbab C untuk uji pasangan terurut.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
+<summary><strong>B. Pemeriksaan satuan dan bilangan bulat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemeriksaan solusi dan analisis sensitivitas sederhana” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah hasil memiliki satuan yang benar dan bilangan bulat bila konteksnya menuntut.
+- **Cakupan:** Konsistensi satuan rupiah dan jumlah benda, serta syarat bilangan bulat pada model.
+- **Kedalaman:** Pemeriksaan hasil dengan dua besaran dalam konteks uang dan koin.
+- **Istilah dan definisi:** Konsistensi satuan adalah kesesuaian satuan setiap suku dalam persamaan, misalnya rupiah dengan rupiah.
+- **Notasi:** a dan b menyatakan jumlah koin Rp500 dan Rp1.000.
+- **Persamaan atau metode:** Tulis satuan setiap suku dalam persamaan, pastikan suku yang dijumlahkan memiliki satuan yang sama, lalu periksa bilangan bulat.
+- **Asumsi dan batas:** Koin memiliki nilai tetap dan jumlahnya nonnegatif bilangan bulat.
+- **Contoh penerapan:** a + b = 40 dan 500a + 1.000b = 28.000 menghasilkan a = 24 dan b = 16; 24 × 500 + 16 × 1.000 = 28.000.
+- **Kesalahan umum:** Mencampur rupiah dengan jumlah koin dalam satu suku, sehingga persamaan tidak bermakna.
+- **Keterkaitan:** Buku 02 Bab 15 Subbab D untuk pemeriksaan kewajaran solusi terhadap konteks. Subbab E di bab ini untuk solusi tidak bulat.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
+<summary><strong>C. Studi kasus: titik impas dua paket</strong></summary>
 
-**Brief:** Susun alur metode untuk “Pemeriksaan solusi dan analisis sensitivitas sederhana”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membandingkan dua paket biaya dan menentukan titik impas ketika total biaya sama.
+- **Cakupan:** Biaya tetap, biaya per GB, dan titik impas dua paket layanan.
+- **Kedalaman:** Penyusunan dua model linear dan penyelesaian titik impas dengan substitusi.
+- **Istilah dan definisi:** Titik impas adalah jumlah pemakaian ketika dua pilihan memiliki total biaya yang sama.
+- **Notasi:** g menyatakan jumlah GB dan C menyatakan total biaya dalam rupiah.
+- **Persamaan atau metode:** Tulis C = biaya tetap + biaya per GB × g untuk tiap paket, lalu samakan kedua ruas untuk memperoleh g.
+- **Asumsi dan batas:** Biaya per GB tetap dan tidak ada biaya tambahan di luar model.
+- **Contoh penerapan:** Paket A: C = 50.000 + 2.000g; paket B: C = 20.000 + 5.000g. Dari 50.000 + 2.000g = 20.000 + 5.000g diperoleh g = 10 dan C = 70.000.
+- **Kesalahan umum:** Menyamakan biaya tetap dengan biaya per GB, atau menukar paket saat membandingkan.
+- **Keterkaitan:** Subbab A di bab ini untuk penerjemahan kondisi. Buku 04 Bab 15 Subbab A untuk model biaya linear dan inversnya.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
+<summary><strong>D. Ketergantungan persamaan dan kebutuhan syarat tambahan</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemeriksaan solusi dan analisis sensitivitas sederhana” dalam Sistem Persamaan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menilai apakah model memberi solusi unik dan kapan perlu syarat tambahan untuk memilih satu solusi.
+- **Cakupan:** Persamaan bergantung dalam model, solusi tak hingga, dan syarat tambahan dari konteks.
+- **Kedalaman:** Analisis satu model yang awalnya tak hingga solusi, lalu dibuat unik dengan satu syarat.
+- **Istilah dan definisi:** Syarat tambahan adalah informasi di luar persamaan awal yang membatasi solusi menjadi satu nilai.
+- **Notasi:** x + y = 100 menyatakan total siswa dan x = 40 menyatakan syarat tambahan.
+- **Persamaan atau metode:** Periksa rank dan jumlah variabel; jika solusi tak hingga, tambahkan syarat dari konteks lalu selesaikan ulang.
+- **Asumsi dan batas:** Syarat tambahan berasal dari konteks dan tidak bertentangan dengan model.
+- **Contoh penerapan:** x + y = 100 dan 2x + 2y = 200 hanya memberi satu persamaan bebas; dengan x = 40 diperoleh y = 60.
+- **Kesalahan umum:** Menganggap sistem berlebih sebagai model yang lebih kuat tanpa memeriksa apakah persamaannya bebas.
+- **Keterkaitan:** Bab 10 Subbab C untuk syarat rank. Bab 12 Subbab B untuk syarat solusi tak hingga.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemeriksaan solusi dan analisis sensitivitas sederhana</strong></summary>
+<summary><strong>E. Kasus batas: model tanpa solusi bulat yang dapat diterima</strong></summary>
 
-**Brief:** Uji “Pemeriksaan solusi dan analisis sensitivitas sederhana” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyimpulkan bahwa model tidak memiliki solusi bulat yang sesuai konteks dan menjelaskan alasannya.
+- **Cakupan:** Solusi real yang bukan bilangan bulat dan keputusan model dalam konteks hitung.
+- **Kedalaman:** Pemeriksaan solusi real dari dua persamaan dan penilaian kelayakannya.
+- **Istilah dan definisi:** Solusi bulat adalah solusi yang seluruh variabelnya bilangan bulat.
+- **Notasi:** x, y ∈ ℤ menyatakan syarat bilangan bulat untuk jumlah.
+- **Persamaan atau metode:** Selesaikan sistem sebagai bilangan real, lalu periksa apakah setiap variabel memenuhi syarat bilangan bulat konteks.
+- **Asumsi dan batas:** Konteks hitung membutuhkan jumlah bulat; pembulatan tidak diizinkan kecuali konteks menyatakannya.
+- **Contoh penerapan:** 2x + y = 7 dan x + y = 4,5 menghasilkan x = 2,5 dan y = 2; x tidak bulat sehingga tidak dapat dipakai sebagai jumlah.
+- **Kesalahan umum:** Membulatkan solusi tanpa memeriksa apakah pembulatan tetap memenuhi kedua persamaan.
+- **Keterkaitan:** Buku 02 Bab 15 Subbab E untuk solusi bukan bilangan bulat dalam konteks hitung. Subbab B di bab ini untuk satuan dan bilangan bulat.
 
 </details>
 
