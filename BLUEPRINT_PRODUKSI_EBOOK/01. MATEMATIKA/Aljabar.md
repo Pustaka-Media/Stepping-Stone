@@ -7430,7 +7430,7 @@
 - **Asumsi dan batas:** Definisi berlaku pada matriks persegi; matriks persegi panjang tidak termasuk.
 - **Contoh penerapan:** [2 0 0; 0 −1 0; 0 0 5] adalah matriks diagonal, sedangkan [1 4; 0 3] adalah matriks segitiga atas.
 - **Kesalahan umum:** Menyebut matriks diagonal untuk matriks yang tidak persegi, atau menganggap entri diagonal harus tak nol.
-- **Keterkaitan:** Subbab C di bab ini untuk kesamaan matriks. Bab 11 buku ini, Subbab A untuk determinan matriks segitiga.
+- **Keterkaitan:** Subbab C di bab ini untuk kesamaan matriks. Bab 10 buku ini, Subbab E untuk determinan matriks segitiga.
 
 </details>
 
@@ -7475,7 +7475,7 @@
 - **Asumsi dan batas:** Penjumlahan hanya didefinisikan untuk matriks berordo sama.
 - **Contoh penerapan:** [1 2; 3 4] + [5 −1; 0 2] = [6 1; 3 6].
 - **Kesalahan umum:** Menjumlahkan matriks berordo berbeda, atau menjumlahkan entri pada posisi yang tidak sama.
-- **Keterkaitan:** Subbab B di bab ini untuk perkalian skalar. Buku 05 Bab 5 Subbab B untuk kombinasi linear persamaan.
+- **Keterkaitan:** Subbab B di bab ini untuk perkalian skalar. Buku 05 Bab 5 Subbab A untuk kombinasi linear persamaan.
 
 </details>
 
@@ -7543,7 +7543,7 @@
 - **Asumsi dan batas:** Konteks ordo harus jelas sebelum operasi dimulai.
 - **Contoh penerapan:** [1 2] + [1; 2] tidak terdefinisi karena ordo 1×2 dan 2×1 berbeda; 0·[4 −3] = [0 0].
 - **Kesalahan umum:** Menjumlahkan matriks berordo berbeda dengan memperlakukan entri yang tidak ada sebagai nol.
-- **Keterkaitan:** Subbab A di bab ini untuk ordo. Bab 5 buku ini, Subbab E untuk matriks nol pada perkalian.
+- **Keterkaitan:** Subbab A di bab ini untuk ordo. Bab 5 buku ini, Subbab B untuk matriks nol pada perkalian.
 
 </details>
 
@@ -7556,7 +7556,7 @@
 
 **Capaian bab:** Pembaca dapat mengalikan dua matriks yang kompatibel, memeriksa syarat ordo, dan menjelaskan mengapa AB belum tentu sama dengan BA.
 
-**Batas bab:** Perkalian matriks atas bilangan real. Perkalian matriks sebagai komposisi transformasi dibahas di Buku 07 Bab 13.
+**Batas bab:** Perkalian matriks atas bilangan real. Kaitan perkalian matriks dengan transformasi linear T(x) = Ax dibahas di Buku 07 Bab 13.
 
 <details>
 <summary><strong>A. Definisi perkalian dua matriks</strong></summary>
@@ -7876,7 +7876,7 @@
 - **Asumsi dan batas:** Ordo E sama dengan banyak baris A.
 - **Contoh penerapan:** E = [1 0; 3 1] dan A = [2 1; 1 4]: EA = [2 1; 7 7], yaitu R₂ + 3R₁ pada A.
 - **Kesalahan umum:** Meletakkan matriks elementer di sisi kanan lalu mengharapkan operasi baris pada A, padahal sisi kanan melakukan operasi kolom.
-- **Keterkaitan:** Subbab A di bab ini untuk pembentukan. Bab 8 buku ini, Subbab A untuk eliminasi dengan matriks elementer.
+- **Keterkaitan:** Subbab A di bab ini untuk pembentukan. Bab 8 buku ini, Subbab A untuk operasi baris yang diterapkan pada pencarian invers.
 
 </details>
 
@@ -8132,7 +8132,7 @@
 
 **Capaian bab:** Pembaca dapat menghitung rank dari bentuk eselon, menentukan rank matriks persegi yang memiliki invers, dan menghubungkan rank dengan jumlah solusi.
 
-**Batas bab:** Rank dihitung melalui pivot dan kolom bebas linear. Definisi dimensi ruang kolom dibahas di Buku 07 Bab 11.
+**Batas bab:** Rank dihitung melalui pivot dan kolom bebas linear. Definisi dimensi ruang kolom dibahas di Buku 07 Bab 11, dan dimensinya di Bab 12 Subbab A.
 
 <details>
 <summary><strong>A. Rank sebagai jumlah pivot</strong></summary>
@@ -8215,7 +8215,7 @@
 - **Asumsi dan batas:** Ordo matriks tidak membatasi rank selama entri bernilai real.
 - **Contoh penerapan:** [1 2; 2 4] direduksi menjadi [1 2; 0 0] dengan satu pivot, sehingga rank 1; matriks nol berordo 2×2 memiliki rank 0.
 - **Kesalahan umum:** Menganggap matriks nol memiliki rank sama dengan ordonya.
-- **Keterkaitan:** Subbab A di bab ini untuk pivot. Bab 5 buku ini, Subbab E untuk matriks nol.
+- **Keterkaitan:** Subbab A di bab ini untuk pivot. Bab 5 buku ini, Subbab B untuk matriks nol.
 
 </details>
 
@@ -8659,7 +8659,7 @@
 - **Notasi:** D = 0 menyatakan determinan koefisien nol.
 - **Persamaan atau metode:** Periksa rank koefisien dan rank augmentasi seperti pada Buku 05 Bab 10; aturan Cramer tidak memberi solusi tunggal.
 - **Asumsi dan batas:** Aturan Cramer hanya berlaku untuk D ≠ 0.
-- **Contoh penerapan:** x + y = 2 dan 2x + 2y = 5 memiliki D = 0 dan tidak konsisten; x + y = 2 dan 2x + 2y = 4 memiliki tak hingga solusi.
+- **Contoh penerapan:** 3x + y = 4 dan 6x + 2y = 9 memiliki D = 0 dan tidak konsisten; 3x + y = 4 dan 6x + 2y = 8 memiliki tak hingga solusi.
 - **Kesalahan umum:** Membagi dengan D = 0 dan menyatakan hasilnya sebagai solusi tunggal.
 - **Keterkaitan:** Subbab A di bab ini untuk syarat D ≠ 0. Buku 05 Bab 10 Subbab C untuk kriteria konsistensi sistem.
 
@@ -8678,7 +8678,7 @@
 - **Asumsi dan batas:** Determinan koefisien D harus tidak nol agar pembagian dengan D terdefinisi.
 - **Contoh penerapan:** A = [2 1; 1 1], b = [5; 3]: adj(A) = [1 −1; −1 2], adj(A)b = [2; 1], det = 1, sehingga x = 2 dan y = 1.
 - **Kesalahan umum:** Mengalikan b dengan adj(A) dari kiri, sehingga ordo tidak cocok.
-- **Keterkaitan:** Bab 13 buku ini, Subbab B untuk adjugat. Bab 7 buku ini, Subbab D untuk x = A⁻¹b.
+- **Keterkaitan:** Bab 13 buku ini, Subbab B untuk adjugat. Bab 8 buku ini, Subbab D untuk x = A⁻¹b.
 
 </details>
 
@@ -8721,7 +8721,7 @@
 - **Notasi:** Q adalah matriks jumlah barang, p vektor harga, dan t vektor total belanja.
 - **Persamaan atau metode:** Susun Qp = t, lalu selesaikan p dengan invers Q atau aturan Cramer bila det(Q) ≠ 0.
 - **Asumsi dan batas:** Harga satuan tetap dan bernilai positif; data jumlah barang dianggap cukup untuk model.
-- **Contoh penerapan:** Q = [2 1; 1 3] dan t = [20000; 30000] memberi det(Q) = 5 dan p = [6000; 8000].
+- **Contoh penerapan:** Q = [3 1; 1 2] dan t = [25000; 30000] memberi det(Q) = 5 dan p = [4000; 13000].
 - **Kesalahan umum:** Menukar urutan baris dan kolom sehingga harga tertukar dengan total.
 - **Keterkaitan:** Bab 13 buku ini, Subbab A untuk invers 2×2. Buku 05 Bab 14 Subbab D untuk model harga dua produk.
 
@@ -8774,7 +8774,7 @@
 - **Asumsi dan batas:** Berlaku untuk sistem linear yang dituliskan sebagai Ax = b.
 - **Contoh penerapan:** A = [2 1; 1 3], b = [5; 7], kandidat x = (2, 1): Ax = (5, 5) dan r = (0, 2) ≠ 0, sehingga kandidat ditolak.
 - **Kesalahan umum:** Memeriksa hanya satu baris residu lalu menyatakan solusi benar.
-- **Keterkaitan:** Subbab D di bab ini untuk pemeriksaan. Buku 05 Bab 15 Subbab A untuk pemeriksaan solusi pada semua persamaan.
+- **Keterkaitan:** Bab 8 buku ini, Subbab C untuk pemeriksaan perkalian balik. Buku 05 Bab 15 Subbab A untuk pemeriksaan solusi pada semua persamaan.
 
 </details>
 
@@ -8790,7 +8790,7 @@
 - **Persamaan atau metode:** Periksa rank; jika kurang dari n, periksa kembali sumber data untuk memperoleh persamaan yang bebas linear, lalu hitung ulang rank.
 - **Asumsi dan batas:** Persamaan tambahan berasal dari konteks dan tidak bertentangan dengan model.
 - **Contoh penerapan:** A = [1 2; 2 4] tidak memiliki invers; jika konteks memberi koefisien baru A′ = [1 2; 2 5], maka det(A′) = 1 ≠ 0 sehingga invers ada.
-- **Kesalahan umum:** Memakai invers semu pada model yang sebenarnya tidak memiliki invers.
+- **Kesalahan umum:** Memaksakan rumus invers pada matriks singular (det = 0) yang tidak memiliki invers.
 - **Keterkaitan:** Subbab D di bab ini untuk pemeriksaan. Bab 9 buku ini, Subbab C untuk rank matriks persegi.
 
 </details>
@@ -8811,13 +8811,13 @@
 
 **Posisi dalam seri:** Buku ketujuh cabang Aljabar. Buku ini bergantung pada Buku 05 (kombinasi linear, sistem homogen, dan solusi umum) dan Buku 06 (operasi matriks, invers, rank, dan determinan). Buku ini menjadi prasyarat langsung bagi Buku 08 (nilai eigen dan diagonalisasi), Buku 18 (aljabar multilinear dan tensor, termasuk ruang dual dasar), dan Buku 19 (aljabar Lie).
 
-**Prasyarat:** Kombinasi linear, sistem homogen, dan solusi umum dari Buku 05 (terutama Bab 5, Bab 9, dan Bab 11); operasi matriks, rank, dan invers dari Buku 06 (Bab 1 sampai Bab 9); determinan dari Buku 06 Bab 10 untuk memeriksa kebebasan linear pada ordo tiga.
+**Prasyarat:** Kombinasi linear, sistem homogen, dan solusi umum dari Buku 05 (terutama Bab 5, Bab 9, dan Bab 11); operasi matriks, rank, dan invers dari Buku 06 (Bab 1 sampai Bab 9).
 
 **Jalur inti dan pengayaan:** Bab 1 sampai Bab 9 merupakan jalur inti ruang vektor: struktur, subruang, kebebasan linear, basis, dimensi, dan koordinat. Bab 10 sampai Bab 12 menghubungkan ruang null, ruang kolom, dan rank. Bab 13 sampai Bab 15 membahas transformasi linear dan representasi matriks.
 
 **Tujuan buku:** Membangun pemahaman struktur ruang vektor serta kemampuan menentukan basis, dimensi, dan representasi transformasi linear dalam bentuk matriks.
 
-**Cakupan:** Vektor di R^n; aksioma ruang vektor; contoh ruang matriks, polinomial, dan fungsi; subruang dan uji subruang; kombinasi linear dan rentang; kebebasan linear; basis dan dimensi; koordinat dan matriks transisi; ruang null, ruang kolom, ruang baris, dan teorema rank-nullitas; transformasi linear, kernel, citra, injektivitas, dan surjektivitas; matriks representasi dan perubahan basis.
+**Cakupan:** Vektor di R^n; aksioma ruang vektor; contoh ruang matriks, polinomial, dan fungsi; subruang dan uji subruang; kombinasi linear dan rentang; kebebasan linear; basis dan dimensi; koordinat dan matriks transisi; ruang null, ruang kolom, ruang baris, dan teorema rank-nulitas; transformasi linear, kernel, citra, injektivitas, dan surjektivitas; matriks representasi dan perubahan basis.
 
 **Batas cakupan:** Tidak membahas ruang hasil kali dalam, proyeksi ortogonal, dan proses Gram-Schmidt secara mendalam; nilai eigen dan diagonalisasi (Buku 08); ruang berdimensi tak hingga; serta ruang vektor atas medan selain bilangan real.
 
@@ -9310,7 +9310,7 @@
 
 **Fokus bab:** Definisi kebebasan linear dan ketergantungan linear, pemeriksaannya dengan sistem homogen, serta sifat-sifat dasarnya.
 
-**Capaian bab:** Pembaca dapat menentukan apakah himpunan vektor bebas linear, menjelaskan ketergantungan melalui kombinasi nontrivial, dan memakai determinan atau rank untuk pemeriksaan.
+**Capaian bab:** Pembaca dapat menentukan apakah himpunan vektor bebas linear, menjelaskan ketergantungan melalui kombinasi nontrivial, dan memakai rank atau bentuk eselon untuk pemeriksaan.
 
 **Batas bab:** Kebebasan linear pada himpunan berhingga vektor di R^n dan ruang vektor umum. Basis dibahas di Bab 7.
 
@@ -9779,7 +9779,7 @@
 - **Asumsi dan batas:** Matriks A berordo n×n dengan invers.
 - **Contoh penerapan:** Untuk A = I₂, Nul(I₂) = {(0, 0)} karena I₂x = 0 hanya untuk x = 0.
 - **Kesalahan umum:** Menganggap matriks invertibel memiliki ruang null tak nol karena elemen-elemennya tidak nol.
-- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk basis dari ruang null. Buku 06 Bab 7 untuk syarat invers matriks.
+- **Keterkaitan:** Subbab B di bab ini untuk basis ruang null. Buku 06 Bab 7 untuk syarat invers matriks.
 
 </details>
 
@@ -9858,7 +9858,7 @@
 - **Asumsi dan batas:** Matriks A berordo m×n dengan rank r.
 - **Contoh penerapan:** Dari RREF A pada Subbab B, basis Row(A) adalah {(1, 2, 0), (0, 0, 1)}.
 - **Kesalahan umum:** Mengambil baris asal A sebagai basis ruang baris tanpa melakukan reduksi.
-- **Keterkaitan:** Subbab C di bab ini untuk definisi. Bab 11 buku ini, Subbab B untuk basis ruang kolom dengan kolom pivot.
+- **Keterkaitan:** Subbab C di bab ini untuk definisi. Subbab B di bab ini untuk basis ruang kolom dengan kolom pivot.
 
 </details>
 
@@ -10016,7 +10016,7 @@
 - **Asumsi dan batas:** A adalah matriks dengan entri real.
 - **Contoh penerapan:** A = [1 0; 2 1] memberi T(3, 4) = (3, 10).
 - **Kesalahan umum:** Menganggap T(x) = Ax + b dengan b ≠ 0 adalah transformasi linear.
-- **Keterkaitan:** Buku 06 Bab 3 untuk perkalian matriks dan Subbab D untuk sistem linear. Bab 15 buku ini untuk representasi matriks.
+- **Keterkaitan:** Buku 06 Bab 3 Subbab D untuk perkalian matriks dan sistem linear. Bab 15 buku ini untuk representasi matriks.
 
 </details>
 
@@ -10208,7 +10208,7 @@
 - **Asumsi dan batas:** E adalah basis standar R^n dan B adalah basis lain.
 - **Contoh penerapan:** P = [1 0; 1 1] dan [v]_B = (3, −1) memberi P(3, −1) = (3, 2).
 - **Kesalahan umum:** Menulis P sebagai baris unsur basis, bukan sebagai kolom.
-- **Keterkaitan:** Subbab B dan C di Bab 9 untuk koordinat. Buku 06 Bab 7 untuk invers matriks transisi.
+- **Keterkaitan:** Bab 9 buku ini, Subbab B dan C untuk koordinat. Buku 06 Bab 7 untuk invers matriks transisi.
 
 </details>
 
