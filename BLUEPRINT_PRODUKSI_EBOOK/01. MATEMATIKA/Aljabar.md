@@ -5980,7 +5980,7 @@
 - **Asumsi dan batas:** Koefisien tidak semuanya nol. Kasus ini berlaku untuk sistem linear dua variabel.
 - **Contoh penerapan:** x + y = 2 dan 2x + 2y = 5 tidak memiliki solusi; x + y = 2 dan 2x + 2y = 4 memiliki tak hingga solusi.
 - **Kesalahan umum:** Menyimpulkan sistem memiliki solusi unik hanya karena kedua persamaan terlihat berbeda.
-- **Keterkaitan:** Bab 3 Subbab E untuk kasus batas pada eliminasi. Buku 02 Bab 3 Subbab E untuk persamaan tanpa atau semua solusi.
+- **Keterkaitan:** Bab 3 buku ini, Subbab E untuk kasus batas pada eliminasi. Buku 02 Bab 3 Subbab E untuk persamaan tanpa atau semua solusi.
 
 </details>
 
@@ -6059,7 +6059,7 @@
 - **Asumsi dan batas:** Substitusi dilakukan dengan benar. Hasil tanpa variabel menentukan jenis solusi.
 - **Contoh penerapan:** Untuk y = 2x dan 4x − 2y = 0: 4x − 4x = 0 menjadi 0 = 0, sehingga sistem memiliki tak hingga solusi (x, 2x).
 - **Kesalahan umum:** Menganggap 0 = 0 sebagai tanda tidak ada solusi; atau menyatakan solusi unik setelah muncul pernyataan 0 = 0.
-- **Keterkaitan:** Subbab E untuk kasus batas. Bab 3 Subbab E untuk kasus batas pada eliminasi.
+- **Keterkaitan:** Subbab E untuk kasus batas. Bab 3 buku ini, Subbab E untuk kasus batas pada eliminasi.
 
 </details>
 
@@ -6076,7 +6076,7 @@
 - **Asumsi dan batas:** Substitusi hanya sah bila pembagian dengan koefisien tidak nol. Jika b = 0, persamaan tidak menentukan y.
 - **Contoh penerapan:** Dari 0·x + 2y = 6 dan x + y = 5: y = 3, x = 2; pasangan (2, 3) memenuhi kedua persamaan.
 - **Kesalahan umum:** Membagi dengan koefisien nol; atau menganggap persamaan 0·x + 0·y = 5 memberi nilai variabel.
-- **Keterkaitan:** Bab 3 Subbab D untuk parameter dan koefisien nol. Buku 02 Bab 3 Subbab D untuk parameter dan kasus koefisien nol.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk parameter dan koefisien nol. Buku 02 Bab 3 Subbab D untuk parameter dan kasus koefisien nol.
 
 </details>
 
@@ -6121,7 +6121,7 @@
 - **Asumsi dan batas:** Pengali harus diterapkan pada seluruh ruas, termasuk konstanta. Pengali nol tidak diperbolehkan.
 - **Contoh penerapan:** Periksa (3, 2): 2·3 + 3·2 = 12 dan 3·3 − 2·2 = 5.
 - **Kesalahan umum:** Mengalikan hanya koefisien variabel tanpa mengalikan konstanta ruas kanan.
-- **Keterkaitan:** Subbab A untuk eliminasi langsung. Bab 5 Subbab A untuk pengali sebagai kombinasi linear.
+- **Keterkaitan:** Subbab A untuk eliminasi langsung. Bab 5 buku ini, Subbab A untuk pengali sebagai kombinasi linear.
 
 </details>
 
@@ -6172,7 +6172,7 @@
 - **Asumsi dan batas:** Persamaan kedua harus dikalikan dengan pengali yang benar. Hasil 0 = c dianggap valid hanya jika seluruh langkah benar.
 - **Contoh penerapan:** Sistem ini tidak memiliki solusi karena garis-garis sejajar dengan konstanta berbeda.
 - **Kesalahan umum:** Menganggap 0 = −2 sebagai pernyataan benar, sehingga menyimpulkan sistem memiliki solusi.
-- **Keterkaitan:** Subbab B untuk pengali. Bab 1 Subbab E untuk kasus batas sistem dua persamaan.
+- **Keterkaitan:** Subbab B untuk pengali. Bab 1 buku ini, Subbab E untuk kasus batas sistem dua persamaan.
 
 </details>
 
@@ -6200,7 +6200,7 @@
 - **Asumsi dan batas:** Koefisien dan konstanta real. Makna geometris dijelaskan secara konseptual.
 - **Contoh penerapan:** Sistem x + y + z = 6; 2x − y + z = 3; x + 2y − z = 2 memiliki solusi (1, 2, 3) karena 1 + 2 + 3 = 6, 2 − 2 + 3 = 3, dan 1 + 4 − 3 = 2.
 - **Kesalahan umum:** Menganggap sistem tiga variabel selalu memiliki solusi unik; atau menggambar bidang tanpa memeriksa posisinya.
-- **Keterkaitan:** Bab 1 Subbab A untuk sistem dua persamaan. Buku 04 Bab 3 Subbab A untuk garis sebagai grafik fungsi linear.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk sistem dua persamaan. Buku 04 Bab 3 Subbab A untuk garis sebagai grafik fungsi linear.
 
 </details>
 
@@ -6217,7 +6217,7 @@
 - **Asumsi dan batas:** Setiap pasangan dipilih agar satu variabel hilang; bila koefisiennya tidak berlawanan, pengali dari Bab 3 Subbab B diterapkan lebih dulu.
 - **Contoh penerapan:** E₁ + E₂ menghasilkan 3x + 2z = 9 (y hilang); E₁ + E₃ menghasilkan 2x + 3y = 8 (z hilang); E₂ + E₃ menghasilkan 3x + y = 5 (z hilang).
 - **Kesalahan umum:** Menghilangkan variabel yang berbeda pada dua pasang persamaan, sehingga dua hasil tidak dapat dibandingkan.
-- **Keterkaitan:** Subbab A untuk sistem tiga persamaan. Bab 3 Subbab A untuk eliminasi dengan penjumlahan langsung.
+- **Keterkaitan:** Subbab A untuk sistem tiga persamaan. Bab 3 buku ini, Subbab A untuk eliminasi dengan penjumlahan langsung.
 
 </details>
 
@@ -6234,7 +6234,7 @@
 - **Asumsi dan batas:** Persamaan yang dipilih untuk substitusi balik harus memuat z dengan koefisien tidak nol.
 - **Contoh penerapan:** Periksa (1, 2, 3) pada persamaan kedua dan ketiga: 2·1 − 2 + 3 = 3 dan 1 + 2·2 − 3 = 2.
 - **Kesalahan umum:** Mensubstitusi nilai yang salah pada persamaan yang tidak memuat z, sehingga z tidak dapat diperoleh.
-- **Keterkaitan:** Subbab B untuk reduksi. Bab 2 Subbab A untuk substitusi pada sistem dua variabel.
+- **Keterkaitan:** Subbab B untuk reduksi. Bab 2 buku ini, Subbab A untuk substitusi pada sistem dua variabel.
 
 </details>
 
@@ -6251,7 +6251,7 @@
 - **Asumsi dan batas:** Parameter t bernilai real. Solusi ditulis sebagai himpunan tak hingga.
 - **Contoh penerapan:** Periksa (t, t, 3 − 2t): t + t + 3 − 2t = 3 dan t − t = 0.
 - **Kesalahan umum:** Menganggap persamaan kelipatan sebagai kontradiksi; hasilnya salah karena persamaan itu memberi informasi yang sama.
-- **Keterkaitan:** Bab 1 Subbab E untuk tak hingga solusi pada sistem dua variabel. Buku 02 Bab 3 Subbab E untuk semua solusi.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk tak hingga solusi pada sistem dua variabel. Buku 02 Bab 3 Subbab E untuk semua solusi.
 
 </details>
 
@@ -6268,7 +6268,7 @@
 - **Asumsi dan batas:** Variabel yang tidak dibatasi oleh persamaan lain menjadi parameter dan menghasilkan tak hingga solusi.
 - **Contoh penerapan:** Periksa (1, 2, 3): 1 + 2 + 3 = 6, y = 2, dan 1 + 3 = 4.
 - **Kesalahan umum:** Menganggap z harus bernilai nol karena persamaan tidak memuat z; sehingga solusi yang dihasilkan tidak lengkap.
-- **Keterkaitan:** Subbab D untuk tak hingga solusi. Bab 10 Subbab A untuk klasifikasi solusi sistem.
+- **Keterkaitan:** Subbab D untuk tak hingga solusi. Bab 10 buku ini, Subbab A untuk klasifikasi solusi sistem.
 
 </details>
 
@@ -6296,7 +6296,7 @@
 - **Asumsi dan batas:** Konstanta λ dan μ tidak keduanya nol, sehingga persamaan baru tetap memuat informasi dari sistem.
 - **Contoh penerapan:** Dari x + y = 5 dan x − y = 1, kombinasi 1·E₁ + 1·E₂ menghasilkan 2x = 6, sehingga x = 3.
 - **Kesalahan umum:** Mengalikan persamaan dengan konstanta tetapi tidak mengalikan ruas kanan, sehingga persamaan baru tidak setara.
-- **Keterkaitan:** Bab 3 Subbab B untuk pengali dan eliminasi. Buku 02 Bab 2 Subbab A untuk penjumlahan pada kedua ruas.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk pengali dan eliminasi. Buku 02 Bab 2 Subbab A untuk penjumlahan pada kedua ruas.
 
 </details>
 
@@ -6311,7 +6311,7 @@
 - **Notasi:** Rᵢ ↔ Rⱼ untuk pertukaran; cRᵢ untuk perkalian dengan c ≠ 0; Rᵢ + cRⱼ untuk penambahan.
 - **Persamaan atau metode:** Dari R₁ = (x + y = 5) dan R₂ = (x − y = 1), R₂ + (−1)R₁ menghasilkan −2y = −4.
 - **Asumsi dan batas:** Konstanta pada perkalian harus tidak nol. Penambahan kelipatan baris lain tidak mengubah baris yang dikalikan.
-- **Contoh penerapan:** Diketahui R₁: 2x + y = 7 dan R₂: x + y = 4. Operasi R₂ ← R₂ − R₁ memberi −x = −3, sehingga x = 3 dan y = 1.
+- **Contoh penerapan:** Diketahui R₁: 2x + y = 7 dan R₂: x + y = 4. Operasi R₂ + (−1)R₁ memberi −x = −3, sehingga x = 3 dan y = 1.
 - **Kesalahan umum:** Mengalikan baris dengan nol; langkah ini menghapus informasi sistem dan tidak diperbolehkan.
 - **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 6 untuk penulisan operasi pada matriks augmentasi.
 
@@ -6347,7 +6347,7 @@
 - **Asumsi dan batas:** Pivot dipilih dari baris tak nol. Jika entri pivot nol, pertukaran baris dilakukan lebih dulu.
 - **Contoh penerapan:** Periksa (1, 2): 1 − 2 = −1 dan 2·1 + 3·2 = 8.
 - **Kesalahan umum:** Membuat nol di atas pivot sebelum nol di bawahnya; urutan ini tidak salah, tetapi jarang diperlukan pada tahap maju.
-- **Keterkaitan:** Bab 7 Subbab A untuk bentuk eselon baris. Subbab B di bab ini untuk tiga operasi baris.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk bentuk eselon baris. Subbab B di bab ini untuk tiga operasi baris.
 
 </details>
 
@@ -6364,7 +6364,7 @@
 - **Asumsi dan batas:** Kontradiksi berarti tidak ada nilai variabel yang memenuhi sistem.
 - **Contoh penerapan:** Pada x − y = 2 dan 3x − 3y = 5, operasi R₂ − 3R₁ memberi 0 = −1, sehingga sistem tidak memiliki solusi.
 - **Kesalahan umum:** Menghapus persamaan 0 = 1 sebagai persamaan tidak penting; persamaan itu justru menunjukkan sistem tidak konsisten.
-- **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 10 Subbab A untuk klasifikasi solusi.
+- **Keterkaitan:** Subbab A untuk kombinasi linear. Bab 10 buku ini, Subbab A untuk klasifikasi solusi.
 
 </details>
 
@@ -6392,7 +6392,7 @@
 - **Asumsi dan batas:** Sistem memakai variabel real dengan urutan yang sama pada setiap persamaan.
 - **Contoh penerapan:** 2x + 3y = 8 dan x − y = −1 menjadi [2 3 | 8; 1 −1 | −1].
 - **Kesalahan umum:** Menulis konstanta di kolom koefisien; atau melupakan nol untuk variabel yang tidak muncul.
-- **Keterkaitan:** Bab 1 Subbab D untuk urutan variabel. Bab 5 untuk operasi baris pada matriks ini.
+- **Keterkaitan:** Bab 1 buku ini, Subbab D untuk urutan variabel. Bab 5 untuk operasi baris pada matriks ini.
 
 </details>
 
@@ -6409,7 +6409,7 @@
 - **Asumsi dan batas:** Persamaan sudah disusun dengan variabel di kiri dan konstanta di kanan.
 - **Contoh penerapan:** x + z = 4 dan y = 2 pada sistem tiga variabel menjadi [1 0 1 | 4; 0 1 0 | 2].
 - **Kesalahan umum:** Menukar urutan kolom pada satu baris saja; atau membiarkan konstanta ikut di kolom koefisien.
-- **Keterkaitan:** Subbab A di bab ini untuk penulisan dasar. Bab 4 Subbab E untuk persamaan tanpa variabel tertentu.
+- **Keterkaitan:** Subbab A di bab ini untuk penulisan dasar. Bab 4 buku ini, Subbab E untuk persamaan tanpa variabel tertentu.
 
 </details>
 
@@ -6426,7 +6426,7 @@
 - **Asumsi dan batas:** Pengali tidak nol. Operasi yang sama diterapkan pada seluruh elemen baris.
 - **Contoh penerapan:** Dari [1 1 | 5; 1 −1 | 1], R₂ ← R₂ − R₁ menghasilkan [1 1 | 5; 0 −2 | −4], yang berarti y = 2 dan x = 3.
 - **Kesalahan umum:** Mengalikan elemen konstanta dengan pengali yang berbeda dari koefisien pada baris yang sama.
-- **Keterkaitan:** Bab 5 Subbab B untuk tiga operasi baris. Buku 02 Bab 2 Subbab A untuk operasi pada kedua ruas.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk tiga operasi baris. Buku 02 Bab 2 Subbab A untuk operasi pada kedua ruas.
 
 </details>
 
@@ -6460,7 +6460,7 @@
 - **Asumsi dan batas:** Konsistensi baris ketiga ditentukan oleh solusi dari dua baris pertama; konsistensi lengkap dibahas di Bab 10.
 - **Contoh penerapan:** [1 1 | 4; 2 −1 | 2; 0 1 | 1]: dua baris pertama memberi x = 2 dan y = 2, tetapi baris ketiga menuntut y = 1, sehingga tidak konsisten.
 - **Kesalahan umum:** Mengabaikan baris ketiga karena dua baris pertama sudah memberi solusi.
-- **Keterkaitan:** Bab 10 Subbab A untuk klasifikasi solusi. Buku 02 Bab 15 Subbab E untuk solusi yang ditolak dalam konteks.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk klasifikasi solusi. Buku 02 Bab 15 Subbab E untuk solusi yang ditolak dalam konteks.
 
 </details>
 
@@ -6499,13 +6499,13 @@
 - **Tujuan:** Menentukan kolom pivot dan variabel bebas dari bentuk eselon baris.
 - **Cakupan:** Identifikasi kolom pivot dan kolom tanpa pivot pada bentuk eselon, serta penetapan status terikat atau bebas setiap variabel.
 - **Kedalaman:** Tentukan kolom tempat pivot berada, lalu tandai kolom tanpa pivot sebagai variabel bebas.
-- **Istilah dan definisi:** Variabel bebas adalah variabel yang berada pada kolom tanpa pivot dan nilainya dapat dipilih secara bebas.
+- **Istilah dan definisi:** Variabel bebas adalah variabel pada kolom tanpa pivot yang nilainya dapat dipilih secara bebas; variabel terikat adalah variabel pada kolom pivot yang nilainya ditentukan oleh variabel bebas.
 - **Notasi:** Kolom pivot dinyatakan dengan indeks kolom yang memuat pivot.
 - **Persamaan atau metode:** Variabel pada kolom pivot dinyatakan dalam variabel bebas dengan membaca setiap baris dari bawah ke atas.
 - **Asumsi dan batas:** Sistem konsisten agar pembacaan variabel terikat dapat dilakukan.
 - **Contoh penerapan:** [1 2 0 | 4; 0 0 1 | 3] memiliki kolom pivot 1 dan 3, sehingga y bebas; x = 4 − 2y dan z = 3.
 - **Kesalahan umum:** Menganggap setiap kolom selalu memuat pivot; kolom tanpa pivot justru menghasilkan variabel bebas.
-- **Keterkaitan:** Bab 10 Subbab B untuk rank. Bab 12 untuk sistem dengan parameter.
+- **Keterkaitan:** Bab 10 buku ini, Subbab B untuk rank. Bab 12 untuk sistem dengan parameter.
 
 </details>
 
@@ -6522,7 +6522,7 @@
 - **Asumsi dan batas:** Pertukaran hanya dilakukan dengan baris di bawah baris pivot saat ini.
 - **Contoh penerapan:** [0 1 | 3; 2 5 | 9] ditukar menjadi [2 5 | 9; 0 1 | 3], sehingga y = 3 dan x = −3.
 - **Kesalahan umum:** Menukar baris ke atas sehingga mengubah bentuk eselon yang sudah dibuat.
-- **Keterkaitan:** Bab 5 Subbab B untuk pertukaran baris. Bab 8 untuk eliminasi Gauss.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk pertukaran baris. Bab 8 untuk eliminasi Gauss.
 
 </details>
 
@@ -6556,7 +6556,7 @@
 - **Asumsi dan batas:** Pivot tidak boleh nol; normalisasi adalah operasi baris dengan pengali tak nol.
 - **Contoh penerapan:** [2 4 | 6] menjadi [1 2 | 3] dengan R₁ ← (1/2)R₁; solusi tidak berubah.
 - **Kesalahan umum:** Membagi koefisien tetapi lupa membagi konstanta ruas kanan.
-- **Keterkaitan:** Bab 5 Subbab B untuk perkalian baris dengan konstanta. Bab 9 untuk pivot satu pada RREF.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk perkalian baris dengan konstanta. Bab 9 untuk pivot satu pada RREF.
 
 </details>
 
@@ -6584,7 +6584,7 @@
 - **Asumsi dan batas:** Pivot tidak nol pada setiap langkah; bila nol, lakukan pertukaran baris lebih dulu.
 - **Contoh penerapan:** x + y + z = 6, 2x + 3y + z = 11, x + 2y − z = 2 menjadi [1 1 1 | 6; 0 1 −1 | −1; 0 0 −1 | −3] setelah R₂ ← R₂ − 2R₁, R₃ ← R₃ − R₁, dan R₃ ← R₃ − R₂.
 - **Kesalahan umum:** Membuat nol di atas pivot pada tahap maju; atau mengubah baris pivot padahal hanya baris di bawahnya yang dikerjakan.
-- **Keterkaitan:** Bab 7 Subbab A untuk bentuk eselon. Bab 3 Subbab B untuk pengali dan eliminasi.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk bentuk eselon. Bab 3 buku ini, Subbab B untuk pengali dan eliminasi.
 
 </details>
 
@@ -6601,7 +6601,7 @@
 - **Asumsi dan batas:** Setiap baris memiliki pivot yang memberi nilai satu variabel tunggal.
 - **Contoh penerapan:** Dari [0 1 −1 | −1; 0 0 −1 | −3]: z = 3, y − 3 = −1 sehingga y = 2, dan x + 2 + 3 = 6 memberi x = 1.
 - **Kesalahan umum:** Mengabaikan tanda pivot negatif saat membagi baris terakhir.
-- **Keterkaitan:** Bab 4 Subbab C untuk substitusi balik pada sistem tiga variabel. Subbab A di bab ini untuk prosedur maju.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk substitusi balik pada sistem tiga variabel. Subbab A di bab ini untuk prosedur maju.
 
 </details>
 
@@ -6618,7 +6618,7 @@
 - **Asumsi dan batas:** Pertukaran baris dilakukan hanya dengan baris di bawah baris pivot saat ini.
 - **Contoh penerapan:** Sistem 0x + y = 3 dan 2x + 5y = 9 ditukar menjadi 2x + 5y = 9 dan y = 3, sehingga y = 3 dan x = −3.
 - **Kesalahan umum:** Membagi dengan nol karena pivot tidak diperiksa sebelum eliminasi.
-- **Keterkaitan:** Bab 7 Subbab C untuk pemilihan pivot. Buku 02 Bab 2 Subbab B untuk pembagian dengan bilangan tak nol.
+- **Keterkaitan:** Bab 7 buku ini, Subbab C untuk pemilihan pivot. Buku 02 Bab 2 Subbab B untuk pembagian dengan bilangan tak nol.
 
 </details>
 
@@ -6635,7 +6635,7 @@
 - **Asumsi dan batas:** Eliminasi telah dilakukan dengan benar sampai bentuk eselon.
 - **Contoh penerapan:** [1 2 0 | 4; 0 0 1 | 3] memiliki dua pivot dan satu kolom bebas, sehingga solusi tak hingga.
 - **Kesalahan umum:** Menghitung pivot tanpa memeriksa kolom konstanta pada baris yang tampak nol.
-- **Keterkaitan:** Bab 10 untuk klasifikasi solusi. Bab 7 Subbab B untuk variabel bebas.
+- **Keterkaitan:** Bab 10 untuk klasifikasi solusi. Bab 7 buku ini, Subbab B untuk variabel bebas.
 
 </details>
 
@@ -6652,7 +6652,7 @@
 - **Asumsi dan batas:** Operasi dilakukan hanya pada baris di bawah pivot terakhir.
 - **Contoh penerapan:** [1 2 | 3; 0 0 | 0] memiliki kolom kedua tanpa pivot, sehingga y bebas dan x = 3 − 2y.
 - **Kesalahan umum:** Mengambil entri dari baris pertama yang sudah dipakai sebagai pivot kolom kedua.
-- **Keterkaitan:** Bab 7 Subbab B untuk variabel bebas. Bab 12 untuk sistem dengan parameter.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk variabel bebas. Bab 12 untuk sistem dengan parameter.
 
 </details>
 
@@ -6680,7 +6680,7 @@
 - **Asumsi dan batas:** Pivot sudah dinormalisasi menjadi satu sebelum langkah ke atas.
 - **Contoh penerapan:** Dari [1 1 1 | 6; 0 1 −1 | −1; 0 0 1 | 3], R₂ ← R₂ + R₃, R₁ ← R₁ − R₃, dan R₁ ← R₁ − R₂ menghasilkan [1 0 0 | 1; 0 1 0 | 2; 0 0 1 | 3].
 - **Kesalahan umum:** Mengubah baris pivot saat membuat nol di atasnya, sehingga pivot menjadi bukan satu.
-- **Keterkaitan:** Bab 8 Subbab A untuk eliminasi maju. Bab 7 Subbab A untuk bentuk eselon.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk eliminasi maju. Bab 7 buku ini, Subbab A untuk bentuk eselon.
 
 </details>
 
@@ -6697,7 +6697,7 @@
 - **Asumsi dan batas:** Sistem memiliki matriks augmentasi yang dapat direduksi dengan operasi baris elementer.
 - **Contoh penerapan:** [1 0 0 | 1; 0 1 0 | 2; 0 0 1 | 3] adalah RREF dan memberi solusi (1, 2, 3).
 - **Kesalahan umum:** Menganggap setiap bentuk eselon sudah RREF; RREF memerlukan nol di atas pivot.
-- **Keterkaitan:** Bab 7 Subbab E untuk normalisasi pivot. Bab 10 untuk membaca rank dari RREF.
+- **Keterkaitan:** Bab 7 buku ini, Subbab E untuk normalisasi pivot. Bab 10 untuk membaca rank dari RREF.
 
 </details>
 
@@ -6707,14 +6707,14 @@
 **Brief:**
 - **Tujuan:** Menuliskan solusi umum dari RREF dengan variabel bebas sebagai parameter.
 - **Cakupan:** Pembacaan nilai variabel terikat sebagai konstanta dikurangi koefisien kali variabel bebas dari baris RREF, dan penulisan solusi umum.
-- **Kedalaman:** Untuk setiap baris RREF, nyatakan variabel pivot sebagai konstanta dikurangi koefisien kali variabel bebas.
+- **Kedalaman:** Untuk setiap baris RREF, nyatakan variabel terikat sebagai konstanta dikurangi koefisien kali variabel bebas.
 - **Istilah dan definisi:** Solusi umum adalah rumusan semua solusi sistem dengan variabel bebas dinyatakan sebagai parameter.
 - **Notasi:** Parameter ditulis sebagai z = t dengan t bilangan real.
 - **Persamaan atau metode:** Bentuk x = c − a·z dibaca langsung dari koefisien baris, dengan tanda koefisien variabel bebas dibalik.
 - **Asumsi dan batas:** Sistem konsisten sehingga tidak ada baris kontradiksi.
 - **Contoh penerapan:** [1 0 2 | 4; 0 1 −1 | 1] memberi x = 4 − 2z dan y = 1 + z, dengan z bebas.
 - **Kesalahan umum:** Menulis variabel bebas sebagai nol tanpa alasan; atau mengabaikan tanda pada koefisien variabel bebas.
-- **Keterkaitan:** Bab 7 Subbab B untuk variabel bebas. Bab 12 untuk parameter pada koefisien.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk variabel bebas. Bab 12 untuk parameter pada koefisien.
 
 </details>
 
@@ -6748,7 +6748,7 @@
 - **Asumsi dan batas:** Hanya konstanta yang dapat menyebabkan kontradiksi; baris nol tanpa konstanta tidak mengubah solusi.
 - **Contoh penerapan:** [1 1 | 2; 0 0 | 3] tidak konsisten. Sistem [0 0 | 0; 0 0 | 0] dengan dua variabel memiliki tak hingga solusi.
 - **Kesalahan umum:** Menafsirkan [0 0 | 0] sebagai kontradiksi; atau mengabaikan [0 0 | 3] sebagai baris tidak penting.
-- **Keterkaitan:** Bab 7 Subbab D untuk jenis solusi dari bentuk eselon. Bab 10 Subbab A untuk klasifikasi solusi.
+- **Keterkaitan:** Bab 7 buku ini, Subbab D untuk jenis solusi dari bentuk eselon. Bab 10 buku ini, Subbab A untuk klasifikasi solusi.
 
 </details>
 
@@ -6776,7 +6776,7 @@
 - **Asumsi dan batas:** Koefisien dan konstanta real; hasil berlaku untuk sistem dengan banyak variabel yang terbatas.
 - **Contoh penerapan:** x + y = 2 dan x − y = 0 memiliki solusi unik (1, 1); x + y = 2 dan 2x + 2y = 4 memiliki tak hingga solusi; x + y = 2 dan x + y = 3 tidak memiliki solusi.
 - **Kesalahan umum:** Menyebut sistem tak hingga solusi tanpa menentukan parameter; atau menyimpulkan solusi unik dari jumlah persamaan saja.
-- **Keterkaitan:** Bab 1 Subbab E untuk contoh tanpa dan tak hingga solusi. Bab 9 Subbab C untuk membaca kelas solusi dari RREF.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk contoh tanpa dan tak hingga solusi. Bab 9 buku ini, Subbab C untuk membaca kelas solusi dari RREF.
 
 </details>
 
@@ -6793,7 +6793,7 @@
 - **Asumsi dan batas:** Definisi ini mengikuti jumlah pivot pada sistem dua atau tiga variabel.
 - **Contoh penerapan:** A = [1 2; 2 4] direduksi menjadi [1 2; 0 0] sehingga rank(A) = 1; [1 2 | 3; 2 4 | 7] memiliki rank augmentasi 2 karena R₂ − 2R₁ menghasilkan [0 0 | 1].
 - **Kesalahan umum:** Menghitung rank matriks augmentasi tanpa mengikutkan kolom konstanta sebagai kemungkinan pivot.
-- **Keterkaitan:** Bab 7 Subbab B untuk pivot. Bab 9 Subbab B untuk bentuk RREF.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk pivot. Bab 9 buku ini, Subbab B untuk bentuk RREF.
 
 </details>
 
@@ -6827,7 +6827,7 @@
 - **Asumsi dan batas:** Reduksi dilakukan dengan operasi baris yang benar; kesalahan aritmetika mengubah hasil uji.
 - **Contoh penerapan:** x + y = 3 dan 2x + 2y = 5: R₂ − 2R₁ memberi 0 = −1, sehingga tidak konsisten. Sistem x + y = 3 dan 2x + y = 5 konsisten dengan solusi (2, 1).
 - **Kesalahan umum:** Menghitung solusi sebelum uji konsistensi, lalu menerima nilai yang tidak memenuhi kedua persamaan.
-- **Keterkaitan:** Subbab A di bab ini untuk tiga kelas solusi. Bab 5 Subbab E untuk baris kontradiksi.
+- **Keterkaitan:** Subbab A di bab ini untuk tiga kelas solusi. Bab 5 buku ini, Subbab E untuk baris kontradiksi.
 
 </details>
 
@@ -6844,7 +6844,7 @@
 - **Asumsi dan batas:** Sistem berlebih dianggap konsisten bila kedua rank sama.
 - **Contoh penerapan:** x + y = 3, x − y = 1, dan 2x = 4 memiliki rank 2 pada kedua matriks, sehingga solusi unik (2, 1).
 - **Kesalahan umum:** Menganggap sistem berlebih selalu tidak konsisten; atau mengabaikan persamaan tambahan tanpa memeriksanya.
-- **Keterkaitan:** Bab 6 Subbab E untuk sistem berlebih persamaan. Bab 4 Subbab D untuk persamaan bergantung.
+- **Keterkaitan:** Bab 6 buku ini, Subbab E untuk sistem berlebih persamaan. Bab 4 buku ini, Subbab D untuk persamaan bergantung.
 
 </details>
 
@@ -6872,7 +6872,7 @@
 - **Asumsi dan batas:** Konstanta ruas kanan semua nol dan koefisien real.
 - **Contoh penerapan:** x + 2y − z = 0 dan 2x + y + z = 0 selalu memiliki solusi (0, 0, 0).
 - **Kesalahan umum:** Menganggap sistem homogen selalu memiliki solusi non-trivial; solusi trivial selalu ada, tetapi belum tentu satu-satunya.
-- **Keterkaitan:** Bab 1 Subbab E untuk solusi tak hingga. Bab 9 Subbab E untuk RREF tanpa kontradiksi.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk solusi tak hingga. Bab 9 buku ini, Subbab E untuk RREF tanpa kontradiksi.
 
 </details>
 
@@ -6889,7 +6889,7 @@
 - **Asumsi dan batas:** Berlaku untuk sistem homogen dengan koefisien real.
 - **Contoh penerapan:** Dua persamaan homogen dengan tiga variabel memiliki rank paling banyak 2, sehingga minimal satu variabel bebas dan solusi non-trivial ada.
 - **Kesalahan umum:** Menyimpulkan hanya ada solusi trivial tanpa menghitung rank; atau menganggap dua persamaan dengan tiga variabel tidak memiliki solusi non-trivial.
-- **Keterkaitan:** Subbab A di bab ini untuk solusi trivial. Bab 10 Subbab C untuk kriteria rank.
+- **Keterkaitan:** Subbab A di bab ini untuk solusi trivial. Bab 10 buku ini, Subbab C untuk kriteria rank.
 
 </details>
 
@@ -6906,7 +6906,7 @@
 - **Asumsi dan batas:** Sistem homogen selalu konsisten karena solusi trivial ada.
 - **Contoh penerapan:** RREF [1 0 1 | 0; 0 1 −1 | 0] memberi x = −z dan y = z, sehingga solusi (−t, t, t).
 - **Kesalahan umum:** Menulis parameter sebagai konstanta tetap; atau menghilangkan tanda negatif pada variabel terikat.
-- **Keterkaitan:** Bab 9 Subbab C untuk membaca RREF. Bab 7 Subbab B untuk variabel bebas.
+- **Keterkaitan:** Bab 9 buku ini, Subbab C untuk membaca RREF. Bab 7 buku ini, Subbab B untuk variabel bebas.
 
 </details>
 
@@ -6940,7 +6940,7 @@
 - **Asumsi dan batas:** Kasus ini berlaku bila jumlah pivot sama dengan jumlah variabel.
 - **Contoh penerapan:** x + y = 0 dan x − y = 0 menghasilkan x = y = 0 sebagai satu-satunya solusi.
 - **Kesalahan umum:** Menganggap sistem homogen selalu memiliki solusi tak hingga karena konstanta ruas kanannya nol.
-- **Keterkaitan:** Bab 10 Subbab C untuk kriteria rank. Subbab B di bab ini untuk syarat solusi non-trivial.
+- **Keterkaitan:** Bab 10 buku ini, Subbab C untuk kriteria rank. Subbab B di bab ini untuk syarat solusi non-trivial.
 
 </details>
 
@@ -6968,7 +6968,7 @@
 - **Asumsi dan batas:** Parameter bernilai real; nilai parameter yang tidak diizinkan dinyatakan secara eksplisit.
 - **Contoh penerapan:** Sistem x + y = 2 dan x + ay = 3 memiliki parameter a; hasil reduksi bergantung pada nilai a.
 - **Kesalahan umum:** Membagi dengan ekspresi berparameter tanpa mengecek apakah ekspresi itu bisa nol.
-- **Keterkaitan:** Bab 2 Subbab C untuk substitusi dengan tanda kurung. Buku 02 Bab 3 Subbab D untuk parameter dan kasus koefisien nol.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk substitusi dengan tanda kurung. Buku 02 Bab 3 Subbab D untuk parameter dan kasus koefisien nol.
 
 </details>
 
@@ -6985,7 +6985,7 @@
 - **Asumsi dan batas:** Nilai parameter real; hasil berlaku untuk setiap kasus yang diuji.
 - **Contoh penerapan:** x + y = 2 dan 2x + ay = 4: 2 kali persamaan pertama dikurangkan dari kedua memberi (a − 2)y = 0. Untuk a ≠ 2, y = 0 dan x = 2; untuk a = 2, solusinya x = 2 − y.
 - **Kesalahan umum:** Menentukan solusi unik tanpa memeriksa nilai a yang membuat koefisien y nol.
-- **Keterkaitan:** Subbab A di bab ini untuk peran parameter. Bab 11 Subbab B untuk syarat solusi non-trivial.
+- **Keterkaitan:** Subbab A di bab ini untuk peran parameter. Bab 11 buku ini, Subbab B untuk syarat solusi non-trivial.
 
 </details>
 
@@ -7002,7 +7002,7 @@
 - **Asumsi dan batas:** Koefisien variabel tidak bergantung pada k.
 - **Contoh penerapan:** x + y = 1 dan 2x + 2y = k: 2 kali persamaan pertama memberi 2x + 2y = 2, sehingga untuk k = 2 sistem konsisten dengan solusi tak hingga; untuk k ≠ 2 tidak ada solusi.
 - **Kesalahan umum:** Menyimpulkan konsisten untuk semua k karena persamaan tampak linear.
-- **Keterkaitan:** Bab 10 Subbab D untuk uji konsistensi. Subbab B di bab ini untuk kasus solusi tak hingga.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk uji konsistensi. Subbab B di bab ini untuk kasus solusi tak hingga.
 
 </details>
 
@@ -7019,7 +7019,7 @@
 - **Asumsi dan batas:** Himpunan semua nilai parameter tercakup oleh kasus yang disusun.
 - **Contoh penerapan:** Dari (a − 2)y = 0, kasus a ≠ 2 dan kasus a = 2 mencakup seluruh bilangan real.
 - **Kesalahan umum:** Menyusun kasus yang tidak saling lepas atau melewatkan nilai parameter tertentu.
-- **Keterkaitan:** Subbab B di bab ini untuk pembagian pada koefisien y. Bab 8 Subbab C untuk pivot nol.
+- **Keterkaitan:** Subbab B di bab ini untuk pembagian pada koefisien y. Bab 8 buku ini, Subbab C untuk pivot nol.
 
 </details>
 
@@ -7029,14 +7029,14 @@
 **Brief:**
 - **Tujuan:** Menentukan nilai parameter yang membuat entri pivot menjadi nol, memisahkan kasusnya, dan menjelaskan akibatnya pada jenis solusi.
 - **Cakupan:** Entri pivot berparameter, nilai parameter yang membuatnya nol, dan pemisahan kasus; pembedaan antara kasus yang masih dapat diperbaiki dengan pertukaran baris (Bab 8 Subbab C) dan kasus yang membuat baris menjadi nol sehingga sistem bergantung.
-- **Kedalaman:** Telaah satu nilai parameter yang membuat pivot nol dengan membandingkan dua langkah reduksi.
+- **Kedalaman:** Telaah nilai parameter yang membuat pivot nol, lalu bandingkan akibatnya pada jenis solusi.
 - **Istilah dan definisi:** Pivot berparameter adalah entri pivot yang memuat parameter dan dapat bernilai nol untuk nilai tertentu.
 - **Notasi:** Entri pivot a − 2 bernilai nol ketika a = 2.
 - **Persamaan atau metode:** Jika pivot berparameter nol untuk nilai tertentu, pisahkan kasus nilai itu sebelum membagi.
 - **Asumsi dan batas:** Parameter hanya berada pada koefisien tertentu; pembagian dengan nol tidak diperbolehkan.
 - **Contoh penerapan:** Untuk [1 1 | 2; 2 a | 4], R₂ − 2R₁ memberi [0 a − 2 | 0]. Pivot kedua nol pada a = 2 sehingga kasus itu dipisah.
 - **Kesalahan umum:** Melewatkan kasus a = 2 karena langkah pembagian dianggap aman tanpa memeriksa pivot.
-- **Keterkaitan:** Bab 8 Subbab C untuk pertukaran pada pivot nol. Subbab D di bab ini untuk pembagian kasus.
+- **Keterkaitan:** Bab 8 buku ini, Subbab C untuk pertukaran pada pivot nol. Subbab D di bab ini untuk pembagian kasus.
 
 </details>
 
@@ -7098,7 +7098,7 @@
 - **Asumsi dan batas:** Solusi real; akar negatif dan positif keduanya dipertimbangkan.
 - **Contoh penerapan:** x² + y² = 10 dan x² − y² = 6 menghasilkan x² = 8 dan y² = 2, sehingga x = ±2√2 dan y = ±√2; terdapat empat pasangan solusi.
 - **Kesalahan umum:** Menulis hanya satu tanda akar untuk x dan y; atau menyimpulkan tidak ada solusi karena x² tampak tidak mungkin.
-- **Keterkaitan:** Bab 3 Subbab A untuk eliminasi dengan penjumlahan langsung. Buku 02 Bab 9 untuk akar dan syarat domain.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk eliminasi dengan penjumlahan langsung. Buku 02 Bab 9 untuk akar dan syarat domain.
 
 </details>
 
@@ -7194,7 +7194,7 @@
 - **Asumsi dan batas:** Kecepatan tetap selama perjalanan dan kedua objek berangkat bersamaan.
 - **Contoh penerapan:** a + b = 200 dan a/60 = b/40 menghasilkan 2a = 3b, sehingga a = 120 dan b = 80; keduanya bertemu setelah 2 jam.
 - **Kesalahan umum:** Menyamakan jarak dengan waktu, atau memakai kecepatan dalam satuan yang berbeda.
-- **Keterkaitan:** Subbab A di bab ini untuk menerjemahkan kondisi. Bab 15 Subbab D untuk model jarak dan waktu dengan fungsi.
+- **Keterkaitan:** Subbab A di bab ini untuk menerjemahkan kondisi. Bab 15 buku ini, Subbab D untuk model jarak dan waktu dengan fungsi.
 
 </details>
 
@@ -7256,7 +7256,7 @@
 - **Asumsi dan batas:** Solusi dihitung dengan benar sebelum pemeriksaan; pemeriksaan tidak menggantikan perhitungan.
 - **Contoh penerapan:** Untuk 3x + y = 5, x − 2y = 4, dan x + y = 1, solusi (2, −1) memenuhi 6 − 1 = 5, 2 + 2 = 4, dan 2 − 1 = 1.
 - **Kesalahan umum:** Hanya memeriksa dua persamaan yang dipakai untuk menghitung, sehingga kesalahan pada persamaan ketiga tidak terdeteksi.
-- **Keterkaitan:** Buku 02 Bab 8 Subbab D untuk pemeriksaan hasil pada persamaan asal. Bab 1 Subbab C untuk uji pasangan terurut.
+- **Keterkaitan:** Buku 02 Bab 8 Subbab D untuk pemeriksaan hasil pada persamaan asal. Bab 1 buku ini, Subbab C untuk uji pasangan terurut.
 
 </details>
 
@@ -7307,7 +7307,7 @@
 - **Asumsi dan batas:** Syarat tambahan berasal dari konteks dan tidak bertentangan dengan model.
 - **Contoh penerapan:** x + y = 100 dan 2x + 2y = 200 hanya memberi satu persamaan bebas; dengan x = 40 diperoleh y = 60.
 - **Kesalahan umum:** Menganggap sistem berlebih sebagai model yang lebih kuat tanpa memeriksa apakah persamaannya bebas.
-- **Keterkaitan:** Bab 10 Subbab C untuk syarat rank. Bab 12 Subbab B untuk syarat solusi tak hingga.
+- **Keterkaitan:** Bab 10 buku ini, Subbab C untuk syarat rank. Bab 12 buku ini, Subbab B untuk syarat solusi tak hingga.
 
 </details>
 
