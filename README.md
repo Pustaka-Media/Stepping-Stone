@@ -1,7 +1,7 @@
 # PANDUAN MENULIS NASKAH
 
 <details>
-<summary><strong>1. IDENTITAS</strong></summary>
+<summary><strong>## 1. IDENTITAS</strong></summary>
 
 <details>
 <summary><strong>A. Tiga peran utama</strong></summary>
@@ -26,7 +26,7 @@ Operator: Memberikan perintah, kode dokumen, bahasa target, dokumen master Googl
 </details>
 
 <details>
-<summary><strong>2. TUJUAN</strong></summary>
+<summary><strong>## 2. TUJUAN</strong></summary>
 
 <details>
 <summary><strong>A. Tujuan sistem</strong></summary>
@@ -45,7 +45,7 @@ Yang BUKAN tujuan sistem ini: agent tidak memutuskan RILIS, tidak mengubah bahas
 </details>
 
 <details>
-<summary><strong>3. INFO REPO DAN PETA PRODUKSI</strong></summary>
+<summary><strong>## 3. INFO REPO DAN PETA PRODUKSI</strong></summary>
 
 <details>
 <summary><strong>A. Lokasi blueprint dan peta produksi</strong></summary>
@@ -73,7 +73,7 @@ Satu berkas blueprint tersusun dalam hierarki: Buku -> Bab -> Subbab -> Brief. S
 </details>
 
 <details>
-<summary><strong>4. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
+<summary><strong>## 4. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
 
 <details>
 <summary><strong>A. Bentuk kode dokumen</strong></summary>
@@ -167,7 +167,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 </details>
 
 <details>
-<summary><strong>5. ATURAN PENULISAN NASKAH</strong></summary>
+<summary><strong>## 5. ATURAN PENULISAN NASKAH</strong></summary>
 
 <details>
 <summary><strong>A. Gambar dan visual</strong></summary>
@@ -214,7 +214,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 </details>
 
 <details>
-<summary><strong>6. TARGET PANJANG NASKAH</strong></summary>
+<summary><strong>## 6. TARGET PANJANG NASKAH</strong></summary>
 
 <details>
 <summary><strong>A. Target mengikat</strong></summary>
@@ -266,7 +266,7 @@ Laporkan jumlah kata per bab di setiap penyerahan, apa adanya.
 </details>
 
 <details>
-<summary><strong>7. PANDUAN KERJA</strong></summary>
+<summary><strong>## 7. PANDUAN KERJA</strong></summary>
 
 <details>
 <summary><strong>A. Urutan kerja</strong></summary>
@@ -308,7 +308,7 @@ Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku ber
 </details>
 
 <details>
-<summary><strong>8. GOOGLE DOCS</strong></summary>
+<summary><strong>## 8. GOOGLE DOCS</strong></summary>
 
 <details>
 <summary><strong>A. Prinsip kerja</strong></summary>
@@ -339,7 +339,7 @@ EPUB adalah artefak produksi. EPUB boleh menjadi file kedua, tetapi hanya setela
 </details>
 
 <details>
-<summary><strong>9. AUDIT DAN VALIDASI</strong></summary>
+<summary><strong>## 9. AUDIT DAN VALIDASI</strong></summary>
 
 <details>
 <summary><strong>A. Keputusan PASS / FAIL</strong></summary>
@@ -368,7 +368,7 @@ Temuan generik (frasa jangkar / meta-instruksi / kebocoran audiens) diklasifikas
 </details>
 
 <details>
-<summary><strong>10. ATURAN AMAZON KDP</strong></summary>
+<summary><strong>## 10. ATURAN AMAZON KDP</strong></summary>
 
 <details>
 <summary><strong>A. Kualitas Konten KDP</strong></summary>
@@ -463,7 +463,7 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 </details>
 
 <details>
-<summary><strong>11. LARANGAN</strong></summary>
+<summary><strong>## 11. LARANGAN</strong></summary>
 
 <details>
 <summary><strong>A. Larangan naskah</strong></summary>
