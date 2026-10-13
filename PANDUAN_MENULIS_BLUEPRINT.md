@@ -84,6 +84,20 @@ Jika file tidak dapat diakses, nyatakan keterbatasannya. Jangan menyamarkan asum
 
 BAGIAN III. STANDAR MINIMUM STRUKTUR BLUEPRINT
 
+Ketentuan Layout Global Blueprint (WAJIB)
+
+Seluruh file Blueprint dalam repository wajib menggunakan pola layout tingkat teratas yang sama. Gunakan file `BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Mekanika Bahan.md` sebagai referensi layout yang telah ditetapkan Operator. File referensi tersebut menjadi acuan bentuk dan susunan layout, bukan bukti bahwa isi atau kelengkapan blueprint-nya sudah selesai.
+
+Aturan wajib:
+1. Pada tingkat teratas file Blueprint, hanya boleh ada satu bagian dengan judul persis `DAFTAR JUDUL EBOOK`.
+2. Dilarang menambahkan bagian tingkat teratas lain, termasuk tetapi tidak terbatas pada `KONSEP`, `PORTOFOLIO`, `PRIORITAS`, `PETA PORTOFOLIO`, `MATRIKS`, `CATATAN`, atau bagian pengantar/penutup lain yang berdiri sendiri.
+3. Setelah judul file, tampilkan heading `## DAFTAR JUDUL EBOOK`, lalu susun setiap judul ebook dalam toggle `<details>` mandiri dengan `<summary>Judul Ebook</summary>` dan penutup `</details>`, mengikuti pola visual dan urutan elemen pada file referensi.
+4. Jangan membuat bagian tambahan di luar bagian `DAFTAR JUDUL EBOOK` untuk menampung informasi kurasi, prioritas, peta cakupan, atau catatan editorial. Informasi yang memang diwajibkan oleh standar substansi harus ditempatkan pada lokasi yang tepat di dalam struktur buku/toggle terkait, atau ditangani melalui audit/laporan terpisah di chat jika bukan bagian dari isi Blueprint.
+5. Keseragaman layout berlaku untuk semua file Blueprint tanpa pengecualian, kecuali Operator memberikan instruksi eksplisit yang lebih baru.
+6. File referensi `Mekanika Bahan.md` saat ini dinyatakan belum selesai ditulis. Karena itu, tiru hanya pola layout yang benar, jangan menyalin kekurangan isi atau menganggap kelengkapan kontennya sebagai standar.
+7. Sebelum menyunting atau mengaudit file, periksa heading tingkat teratas dan pastikan hanya `DAFTAR JUDUL EBOOK` yang digunakan sebagai bagian utama. Jika ditemukan bagian tingkat teratas lain, tandai sebagai pelanggaran layout dan hapus atau pindahkan hanya sesuai otorisasi tugas.
+8. Aturan layout ini mengatur susunan bagian tingkat teratas; aturan hierarki buku, bab, subbab, Brief, kedalaman isi, dan jumlah minimum yang ditetapkan pada bagian lain dokumen ini tetap berlaku di dalam struktur yang sesuai. Jangan mengorbankan kelengkapan substansi demi menyerupai file referensi yang belum selesai.
+
 5. Jumlah Buku per File
 
 Setiap file blueprint wajib mempunyai minimal 12 buku.
