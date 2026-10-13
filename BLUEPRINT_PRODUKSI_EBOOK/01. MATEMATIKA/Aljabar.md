@@ -19516,7 +19516,7 @@
 - **Asumsi dan batas:** Sifat ini memerlukan m_α tak tereduksi; jika tidak, pembagi yang memiliki α sebagai akar bisa lebih dari satu.
 - **Contoh penerapan:** Setiap polinomial atas ℚ yang memiliki √2 sebagai akar habis dibagi x² − 2, sehingga x² − 2 adalah polinomial minimal.
 - **Kesalahan umum:** Mengira polinomial minimal tidak harus tak tereduksi; sifat tak tereduksi justru yang membuatnya unik.
-- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor yang menjamin polinomial minimal membagi polinomial berakar α. Buku 12 Bab 9 untuk hasil bagi gelanggang dan pembagian polinomial.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor sebagai kasus linear dari pembagian dengan sisa yang dipakai di sini. Buku 12 Bab 9 untuk hasil bagi gelanggang dan pembagian polinomial.
 
 </details>
 
@@ -19629,7 +19629,7 @@
 - **Asumsi dan batas:** Argumen aproksimasi hanya berlaku untuk F tertentu, misalnya ℚ; atas lapangan lain pembuktiannya berbeda.
 - **Contoh penerapan:** Transendensi e dan π dikutip sebagai fakta; buku tidak mengulang pembuktian Lindemann dan Hermite.
 - **Kesalahan umum:** Mengira pola angka tertentu membuktikan transendensi; pola belum tentu cukup tanpa argumen aproksimasi.
-- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal. Buku 03 Bab 11 untuk kandidat akar rasional yang dipakai menguji kontradiksi pada polinomial bulat.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal.
 
 </details>
 
