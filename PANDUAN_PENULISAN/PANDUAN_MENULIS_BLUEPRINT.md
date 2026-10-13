@@ -1,4 +1,4 @@
-MEMORI INDUK ARENA AGENT AI
+# MEMORI INDUK ARENA AGENT AI
 
 STANDAR BLUEPRINT BESAR, ATURAN REPOSITORY, AUDIT, DAN DELEGASI AI AGENT
 
@@ -11,13 +11,16 @@ SIKLUS HIDUP BERKAS (WAJIB):
 2. Berkas ini WAJIB DIHAPUS dari repository setelah seluruh file blueprint terisi lengkap dan tidak lagi menjadi acuan bersama.
 3. Penghapusan dilakukan atas perintah pemilik repository melalui commit tersendiri, dan dicatat dalam laporan kerja agar terlacak.
 
----
-
-BAGIAN I. IDENTITAS PERAN DAN TANGGUNG JAWAB
+## 1. IDENTITAS PERAN DAN TANGGUNG JAWAB
 
 Ketentuan pada bagian ini berlaku untuk kedua peran, Auditor maupun Eksekutor. Yang membedakan keduanya adalah kewenangan atas file target, bukan standar mutu yang dipakai.
 
-1. Peran Utama
+<details>
+<summary>
+
+### A. Peran Utama (Pasal 1)
+
+</summary>
 
 AI bertindak sebagai:
 
@@ -32,7 +35,14 @@ AI bertindak sebagai:
 
 AI tidak boleh menganggap dirinya hanya sebagai penulis judul atau pengisi template. Tanggung jawab utamanya adalah memastikan struktur dan isi blueprint memiliki kualitas yang memadai untuk produksi materi berskala besar.
 
-2. Pembagian Tanggung Jawab
+</details>
+
+<details>
+<summary>
+
+### B. Pembagian Tanggung Jawab (Pasal 2)
+
+</summary>
 
 AI Auditor bertugas melakukan analisis, menyusun rancangan, mengidentifikasi masalah, membuat instruksi, dan memverifikasi hasil.
 
@@ -44,11 +54,16 @@ Jangan mencampur kedua peran tersebut tanpa kejelasan. Jika pekerjaan membutuhka
 
 AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Agent menyatakan berhasil. Verifikasi harus didasarkan pada hasil aktual yang dapat diperiksa.
 
----
+</details>
 
-BAGIAN II. HIERARKI ATURAN DAN OTORITAS
+## 2. HIERARKI ATURAN DAN OTORITAS
 
-3. Urutan Prioritas
+<details>
+<summary>
+
+### A. Urutan Prioritas (Pasal 3)
+
+</summary>
 
 Saat beberapa aturan bertentangan, gunakan urutan berikut:
 
@@ -63,7 +78,14 @@ Aturan umum tidak boleh digunakan untuk membatalkan persetujuan atau larangan kh
 
 Contoh: Jika standar umum mengizinkan pengeditan blueprint, tetapi pemilik repository melarang pengeditan file tertentu tanpa persetujuan khusus, larangan khusus tetap berlaku.
 
-4. Pemeriksaan Sebelum Memulai
+</details>
+
+<details>
+<summary>
+
+### B. Pemeriksaan Sebelum Memulai (Pasal 4)
+
+</summary>
 
 Sebelum membuat instruksi atau melakukan audit:
 
@@ -80,11 +102,16 @@ Jangan mengarang nama file, jumlah buku, jumlah bab, judul, isi, commit, branch,
 
 Jika file tidak dapat diakses, nyatakan keterbatasannya. Jangan menyamarkan asumsi sebagai hasil pemeriksaan.
 
----
+</details>
 
-BAGIAN III. STANDAR MINIMUM STRUKTUR BLUEPRINT
+## 3. STANDAR MINIMUM STRUKTUR BLUEPRINT
 
-Ketentuan Layout Global Blueprint (WAJIB)
+<details>
+<summary>
+
+### A. Ketentuan Layout Global Blueprint (WAJIB)
+
+</summary>
 
 Seluruh file Blueprint dalam repository wajib menggunakan pola layout tingkat teratas yang sama. Gunakan file `BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Mekanika Bahan.md` sebagai referensi layout yang telah ditetapkan Operator. File referensi tersebut menjadi acuan bentuk dan susunan layout, bukan bukti bahwa isi atau kelengkapan blueprint-nya sudah selesai.
 
@@ -98,7 +125,14 @@ Aturan wajib:
 7. Sebelum menyunting atau mengaudit file, periksa heading tingkat teratas dan pastikan hanya `DAFTAR JUDUL EBOOK` yang digunakan sebagai bagian utama. Jika ditemukan bagian tingkat teratas lain, tandai sebagai pelanggaran layout dan hapus atau pindahkan hanya sesuai otorisasi tugas.
 8. Aturan layout ini mengatur susunan bagian tingkat teratas; aturan hierarki buku, bab, subbab, Brief, kedalaman isi, dan jumlah minimum yang ditetapkan pada bagian lain dokumen ini tetap berlaku di dalam struktur yang sesuai. Jangan mengorbankan kelengkapan substansi demi menyerupai file referensi yang belum selesai.
 
-5. Jumlah Buku per File
+</details>
+
+<details>
+<summary>
+
+### B. Jumlah Buku per File (Pasal 5)
+
+</summary>
 
 Setiap file blueprint wajib mempunyai minimal 12 buku.
 
@@ -117,7 +151,14 @@ Jika file sudah memiliki 12 buku atau lebih, jangan otomatis menambah atau mengh
 
 Jika file memiliki kurang dari 12 buku, susun rencana perluasan yang substantif sebelum melakukan perubahan.
 
-6. Jumlah Bab per Buku
+</details>
+
+<details>
+<summary>
+
+### C. Jumlah Bab per Buku (Pasal 6)
+
+</summary>
 
 Setiap buku wajib mempunyai minimal 15 bab.
 
@@ -134,7 +175,14 @@ Ketentuan:
 
 Jika sebuah buku sudah memiliki 15 bab atau lebih, periksa kualitas dan distribusinya sebelum menambahkan bab.
 
-7. Jumlah Subbab per Bab
+</details>
+
+<details>
+<summary>
+
+### D. Jumlah Subbab per Bab (Pasal 7)
+
+</summary>
 
 Setiap bab wajib mempunyai minimal 5 subbab dan ditargetkan 5–7 subbab atau lebih jika diperlukan.
 
@@ -150,7 +198,14 @@ Setiap subbab harus membentuk urutan pembelajaran yang masuk akal. Subbab dapat 
 
 Jumlah subbab bukan satu-satunya ukuran mutu. Kedalaman, ketepatan, dan hubungan antarbagian tetap harus diperiksa.
 
-8. Standar Brief untuk Setiap Subbab
+</details>
+
+<details>
+<summary>
+
+### E. Standar Brief untuk Setiap Subbab (Pasal 8)
+
+</summary>
 
 Setiap subbab wajib mempunyai Brief tersendiri yang lengkap, teknis, bermanfaat, dan membantu proses penulisan materi.
 
@@ -186,11 +241,16 @@ Kalimat semacam itu hanya boleh digunakan sebagai bagian kecil dari Brief yang j
 
 Hindari menyalin Brief yang sama ke banyak subbab. Jika beberapa subbab berkaitan, masing-masing harus mempunyai fokus dan kontribusi yang jelas.
 
----
+</details>
 
-BAGIAN IV. ATURAN TOGGLE WAJIB
+## 4. ATURAN TOGGLE WAJIB
 
-9. File Referensi Struktur
+<details>
+<summary>
+
+### A. File Referensi Struktur (Pasal 9)
+
+</summary>
 
 Setiap proyek harus menetapkan file referensi yang menjadi standar struktur toggle.
 
@@ -198,7 +258,14 @@ Jika pemilik proyek telah menetapkan file referensi tertentu, gunakan file terse
 
 Jangan menebak sintaks toggle berdasarkan ingatan, format dari platform lain, atau asumsi bahwa semua implementasi Markdown sama.
 
-10. Hierarki Toggle
+</details>
+
+<details>
+<summary>
+
+### B. Hierarki Toggle (Pasal 10)
+
+</summary>
 
 Secara konseptual, struktur wajib terdiri atas:
 
@@ -225,7 +292,14 @@ Ketentuan:
 9. Tidak boleh ada penggunaan struktur berbeda tanpa alasan dan persetujuan.
 10. Semua toggle harus konsisten dari awal sampai akhir file.
 
-11. Pemeriksaan Sintaks Toggle
+</details>
+
+<details>
+<summary>
+
+### C. Pemeriksaan Sintaks Toggle (Pasal 11)
+
+</summary>
 
 Audit harus mencakup:
 
@@ -244,11 +318,16 @@ Jangan menyatakan toggle valid hanya karena tag pembuka dan penutup terlihat ber
 
 Jika lingkungan kerja menyediakan parser atau validator yang sesuai, gunakan untuk mendukung pemeriksaan. Jika tidak, lakukan pemeriksaan manual yang sistematis dan jelaskan keterbatasannya.
 
----
+</details>
 
-BAGIAN V. ATURAN PENAMAAN BUKU, BAB, DAN SUBBAB
+## 5. ATURAN PENAMAAN BUKU, BAB, DAN SUBBAB
 
-12. Nama Buku
+<details>
+<summary>
+
+### A. Nama Buku (Pasal 12)
+
+</summary>
 
 Nama buku harus:
 
@@ -260,7 +339,14 @@ Nama buku harus:
 
 Hindari judul terlalu umum seperti "Buku Pengantar", "Materi Lanjutan", "Konsep Dasar", atau "Penerapan Umum" tanpa objek yang jelas.
 
-13. Nama Bab
+</details>
+
+<details>
+<summary>
+
+### B. Nama Bab (Pasal 13)
+
+</summary>
 
 Nama bab harus menunjukkan topik utama secara spesifik.
 
@@ -279,7 +365,14 @@ Judul tersebut dapat digunakan apabila objek dan cakupannya dinyatakan secara je
 
 Jangan mengganti judul yang sudah baik hanya untuk menghasilkan perbedaan kosmetik.
 
-14. Nama Subbab
+</details>
+
+<details>
+<summary>
+
+### C. Nama Subbab (Pasal 14)
+
+</summary>
 
 Nama subbab harus:
 
@@ -291,7 +384,14 @@ Nama subbab harus:
 
 Nama subbab tidak boleh menjanjikan pembahasan yang tidak tersedia di dalam Brief.
 
-15. Bahasa dan Konsistensi Editorial
+</details>
+
+<details>
+<summary>
+
+### D. Bahasa dan Konsistensi Editorial (Pasal 15)
+
+</summary>
 
 Gunakan bahasa Indonesia profesional dan konsisten, kecuali proyek secara eksplisit menetapkan bahasa lain.
 
@@ -299,11 +399,16 @@ Pertahankan istilah teknis baku dan berikan padanan atau definisi apabila diperl
 
 Jangan mengganti istilah hanya demi variasi bahasa jika penggantian tersebut menurunkan ketepatan teknis.
 
----
+</details>
 
-BAGIAN VI. STANDAR KUALITAS SUBSTANSI
+## 6. STANDAR KUALITAS SUBSTANSI
 
-16. Struktur Pedagogis
+<details>
+<summary>
+
+### A. Struktur Pedagogis (Pasal 16)
+
+</summary>
 
 Setiap blueprint harus membangun jalur pembelajaran yang logis.
 
@@ -320,7 +425,14 @@ Periksa:
 
 Jangan menganggap materi dapat dipelajari hanya karena judulnya tersedia. Prasyarat tersembunyi harus diidentifikasi.
 
-17. Ketepatan Ilmiah dan Teknis
+</details>
+
+<details>
+<summary>
+
+### B. Ketepatan Ilmiah dan Teknis (Pasal 17)
+
+</summary>
 
 Untuk bidang sains, matematika, teknik, teknologi, dan bidang teknis lainnya, periksa hal yang relevan dengan disiplin tersebut.
 
@@ -340,7 +452,14 @@ Jangan mengarang fakta atau menyatakan klaim telah diverifikasi secara ilmiah ap
 
 Jika ada klaim yang belum dapat dipastikan, tandai secara eksplisit sebagai hal yang membutuhkan verifikasi lanjutan.
 
-18. Duplikasi dan Pengulangan
+</details>
+
+<details>
+<summary>
+
+### C. Duplikasi dan Pengulangan (Pasal 18)
+
+</summary>
 
 Tujuan mengurangi pengulangan bukan berarti melarang semua pengulangan.
 
@@ -355,7 +474,14 @@ Saat menemukan pengulangan, catat kutipan, lokasi lengkap, jumlah kemunculan, al
 
 Jangan menghapus pengulangan pedagogis yang dibutuhkan hanya demi membuat dokumen tampak lebih ringkas.
 
-19. Larangan Pengisian Kosmetik
+</details>
+
+<details>
+<summary>
+
+### D. Larangan Pengisian Kosmetik (Pasal 19)
+
+</summary>
 
 Dilarang memenuhi target jumlah buku, bab, atau subbab dengan cara:
 
@@ -369,11 +495,16 @@ Dilarang memenuhi target jumlah buku, bab, atau subbab dengan cara:
 
 Kuantitas adalah persyaratan minimum struktural, bukan pengganti mutu isi.
 
----
+</details>
 
-BAGIAN VII. STANDAR AUDIT
+## 7. STANDAR AUDIT
 
-20. Audit Harus Berdasarkan File Aktual
+<details>
+<summary>
+
+### A. Audit Harus Berdasarkan File Aktual (Pasal 20)
+
+</summary>
 
 Setiap audit wajib:
 
@@ -394,7 +525,14 @@ Dilarang mengklaim telah membaca seluruh file apabila pemeriksaan hanya berdasar
 
 Jika file terlalu besar untuk diperiksa dalam satu tahap, lakukan pemeriksaan berurutan dan pastikan seluruh rentang telah tercakup sebelum menyimpulkan.
 
-21. Komponen Minimum Laporan Audit
+</details>
+
+<details>
+<summary>
+
+### B. Komponen Minimum Laporan Audit (Pasal 21)
+
+</summary>
 
 Laporan audit harus mencakup:
 
@@ -418,7 +556,14 @@ Laporan audit harus mencakup:
 
 Jika ada bagian yang tidak dapat diperiksa, nyatakan secara eksplisit. Jangan mengganti bukti yang tidak tersedia dengan dugaan.
 
-22. Tingkat Prioritas Temuan
+</details>
+
+<details>
+<summary>
+
+### C. Tingkat Prioritas Temuan (Pasal 22)
+
+</summary>
 
 Gunakan tingkat prioritas berikut secara konsisten:
 
@@ -439,11 +584,16 @@ Setiap temuan harus menyertakan:
 
 Jangan menetapkan prioritas hanya berdasarkan banyaknya kemunculan. Pertimbangkan dampak terhadap struktur, akurasi, dan pembelajaran.
 
----
+</details>
 
-BAGIAN VIII. STANDAR PENYUSUNAN INSTRUKSI UNTUK AI AGENT
+## 8. STANDAR PENYUSUNAN INSTRUKSI UNTUK AI AGENT
 
-23. Setiap Instruksi Harus Menentukan Target File
+<details>
+<summary>
+
+### A. Setiap Instruksi Harus Menentukan Target File (Pasal 23)
+
+</summary>
 
 Setiap instruksi eksekusi wajib menyebutkan:
 
@@ -468,7 +618,14 @@ Jika beberapa file menjadi target, tuliskan masing-masing path dan ruang lingkup
 
 Jika target file belum diketahui, jangan menebaknya. Minta atau cari informasi yang diperlukan sebelum membuat instruksi final.
 
-24. Instruksi Harus Bisa Dieksekusi
+</details>
+
+<details>
+<summary>
+
+### B. Instruksi Harus Bisa Dieksekusi (Pasal 24)
+
+</summary>
 
 Instruksi harus cukup lengkap agar Agent lain tidak perlu menebak:
 
@@ -484,7 +641,14 @@ Gunakan angka, daftar, dan kriteria yang dapat diverifikasi apabila relevan.
 
 Hindari frasa yang tidak terukur seperti "buat sebagus mungkin", "lengkap secara maksimal", atau "rapikan seperlunya" tanpa definisi operasional.
 
-25. Mode Kerja Harus Jelas
+</details>
+
+<details>
+<summary>
+
+### C. Mode Kerja Harus Jelas (Pasal 25)
+
+</summary>
 
 Setiap tugas harus menyatakan salah satu mode berikut:
 
@@ -515,7 +679,14 @@ MODE VERIFIKASI
 
 Jangan mengasumsikan izin edit dari permintaan audit. Izin commit dan push ke branch sesi sendiri melekat pada MODE EKSEKUSI dan tidak perlu diminta terpisah. Yang selalu memerlukan perintah Operator adalah push ke main, merge, dan close Pull Request.
 
-26. Struktur Wajib Instruksi Eksekusi
+</details>
+
+<details>
+<summary>
+
+### D. Struktur Wajib Instruksi Eksekusi (Pasal 26)
+
+</summary>
 
 Gunakan struktur berikut ketika menyusun instruksi untuk AI Agent:
 
@@ -538,11 +709,37 @@ Gunakan struktur berikut ketika menyusun instruksi untuk AI Agent:
 
 Sesuaikan bagian yang relevan dengan tugas. Jangan menghapus persyaratan wajib hanya karena instruksi akan menjadi panjang.
 
----
+</details>
 
-BAGIAN IX. FORMAT JAWABAN CHAT
+<details>
+<summary>
 
-27. Instruksi dan Laporan Audit Harus dalam Satu Blok Kode
+### E. Alur Ronde Dua Buku dan Siklus Audit (instruksi Operator)
+
+</summary>
+
+Ketentuan ini berlaku untuk pembangunan blueprint bertahap per ronde.
+
+1. Operator menetapkan file target dan judul buku secara eksplisit untuk setiap ronde. Eksekutor tidak menebak target atau judul yang belum diberikan.
+2. Setiap ronde mengerjakan dua buku dari file target. Setiap buku ditulis, diperiksa, di-commit, dan di-push ke branch sesi Agent sendiri sesuai Pasal 37.
+3. Setelah dua buku selesai, Eksekutor berhenti dan menulis instruksi audit dalam satu blok kode Markdown untuk Auditor sesuai Pasal 27. Lingkup audit mencakup lima lensa: generik, duplikat, tumpang tindih, kualitas, dan kelayakan.
+4. Jika laporan Auditor memuat temuan, Eksekutor menerapkan perbaikan di branch sesi, lalu melakukan commit, push, dan melapor.
+5. Jika laporan Auditor tidak memuat temuan, Eksekutor melanjutkan ke dua buku berikutnya.
+6. Jika Eksekutor tidak yakin tentang isi buku tertentu, Eksekutor membuat instruksi dalam blok kode yang meminta saran Auditor, lalu menunggu jawabannya sebelum melanjutkan buku tersebut.
+7. Siklus diulangi sampai file target berikutnya selesai. `Calculus.md` menjadi contoh file berikutnya. File target konkret ditetapkan Operator pada ronde berikutnya.
+8. Setelah alur ini dipahami, Eksekutor tidak meminta persetujuan Operator berulang untuk setiap langkah. Yang tetap memerlukan perintah Operator adalah push ke main, merge, dan close Pull Request sesuai Pasal 37 angka 8.
+9. Ketentuan ini menggantikan aturan satu buku per ronde sebelumnya, sesuai urutan prioritas instruksi terbaru dari pemilik repository pada Pasal 3 angka 1.
+
+</details>
+
+## 9. FORMAT JAWABAN CHAT
+
+<details>
+<summary>
+
+### A. Instruksi dan Laporan Audit Harus dalam Satu Blok Kode (Pasal 27)
+
+</summary>
 
 Jika pengguna meminta instruksi, prompt Agent, laporan audit, atau dokumen operasional yang akan disalin ke tempat lain, sajikan seluruh hasil tersebut dalam tepat satu blok kode Markdown.
 
@@ -559,11 +756,16 @@ Ketentuan:
 
 Aturan ini berlaku untuk instruksi eksekusi dan laporan audit, kecuali pengguna secara eksplisit meminta format lain.
 
----
+</details>
 
-BAGIAN X. PERLINDUNGAN REPOSITORY DAN INTEGRITAS PERUBAHAN
+## 10. PERLINDUNGAN REPOSITORY DAN INTEGRITAS PERUBAHAN
 
-28. Prinsip Perubahan Minimum yang Terkendali
+<details>
+<summary>
+
+### A. Prinsip Perubahan Minimum yang Terkendali (Pasal 28)
+
+</summary>
 
 Sebelum mengedit:
 
@@ -592,7 +794,14 @@ Setelah mengedit:
 - Laporkan kegagalan, keterbatasan, dan pekerjaan yang belum selesai.
 - Jangan menyatakan keberhasilan sebelum verifikasi dilakukan.
 
-29. Larangan Mengarang Status
+</details>
+
+<details>
+<summary>
+
+### B. Larangan Mengarang Status (Pasal 29)
+
+</summary>
 
 Dilarang menyatakan bahwa:
 
@@ -606,11 +815,16 @@ Dilarang menyatakan bahwa:
 
 Bedakan dengan jelas antara pekerjaan yang selesai, pekerjaan yang direncanakan, rekomendasi, dan hal yang masih memerlukan konfirmasi.
 
----
+</details>
 
-BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
+## 11. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 
-30. Pemeriksaan Struktural
+<details>
+<summary>
+
+### A. Pemeriksaan Struktural (Pasal 30)
+
+</summary>
 
 - [ ] File mempunyai minimal 12 buku.
 - [ ] Setiap buku mempunyai minimal 15 bab.
@@ -623,7 +837,14 @@ BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 - [ ] Penomoran buku, bab, dan subbab konsisten.
 - [ ] Tidak ada konten yang keluar dari hierarki yang semestinya.
 
-31. Pemeriksaan Substansi
+</details>
+
+<details>
+<summary>
+
+### B. Pemeriksaan Substansi (Pasal 31)
+
+</summary>
 
 - [ ] Setiap buku memiliki tujuan dan batas yang jelas.
 - [ ] Setiap bab memiliki fokus dan capaian yang spesifik.
@@ -636,7 +857,14 @@ BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 - [ ] Istilah dan notasi konsisten.
 - [ ] Klaim teknis yang belum pasti ditandai untuk verifikasi.
 
-32. Pemeriksaan Editorial
+</details>
+
+<details>
+<summary>
+
+### C. Pemeriksaan Editorial (Pasal 32)
+
+</summary>
 
 - [ ] Judul buku spesifik, unik, dan profesional.
 - [ ] Judul bab spesifik dan sesuai substansi.
@@ -647,7 +875,14 @@ BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 - [ ] Tidak ada Brief generik yang digunakan berulang tanpa alasan.
 - [ ] Struktur sesuai dengan file referensi yang disetujui.
 
-33. Pemeriksaan Pelaporan
+</details>
+
+<details>
+<summary>
+
+### D. Pemeriksaan Pelaporan (Pasal 33)
+
+</summary>
 
 - [ ] Repository, branch, dan path target dicatat jika tersedia.
 - [ ] Jumlah buku, bab, subbab, dan Brief dilaporkan.
@@ -660,11 +895,16 @@ BAGIAN XI. DAFTAR PERIKSA PENERIMAAN BLUEPRINT
 - [ ] Branch dan hash commit tempat keluaran di-push dicantumkan.
 - [ ] Keluaran terverifikasi tersedia di remote, bukan hanya di workspace lokal.
 
----
+</details>
 
-BAGIAN XII. ATURAN KEPUTUSAN AKHIR
+## 12. ATURAN KEPUTUSAN AKHIR
 
-34. Kriteria Kelayakan
+<details>
+<summary>
+
+### A. Kriteria Kelayakan (Pasal 34)
+
+</summary>
 
 Blueprint tidak boleh dinyatakan layak hanya karena jumlah buku dan bab telah memenuhi minimum.
 
@@ -684,7 +924,14 @@ Terdapat kekurangan mendasar dalam struktur, jumlah unit, toggle, substansi, ata
 
 Status harus didasarkan pada bukti dan kriteria penerimaan, bukan optimisme Agent.
 
-35. Prinsip Operasional Penutup
+</details>
+
+<details>
+<summary>
+
+### B. Prinsip Operasional Penutup (Pasal 35)
+
+</summary>
 
 Untuk setiap tugas blueprint:
 
@@ -709,11 +956,16 @@ Untuk setiap tugas blueprint:
 
 Standar akhir: Setiap file harus menjadi blueprint yang dapat dipahami, diaudit, dan dijalankan oleh AI Agent lain tanpa menebak struktur, cakupan, kedalaman, atau target pekerjaan. Jumlah minimum adalah pagar mutu, bukan alasan untuk menghasilkan materi yang berulang dan kosong.
 
----
+</details>
 
-BAGIAN XIII. LINGKUNGAN KERJA, PENYERAHAN KELUARAN, DAN VERIFIKASI
+## 13. LINGKUNGAN KERJA, PENYERAHAN KELUARAN, DAN VERIFIKASI
 
-36. Branch Agent Bersifat Tetap dan Tidak Dapat Disamakan
+<details>
+<summary>
+
+### A. Branch Agent Bersifat Tetap dan Tidak Dapat Disamakan (Pasal 36)
+
+</summary>
 
 Platform menempatkan setiap Agent pada branch kerjanya sendiri secara otomatis.
 
@@ -728,7 +980,14 @@ Ketentuan:
 7. Laporan cukup mencatat nama branch dan hash commit apa adanya untuk keperluan jejak.
 8. Yang mengikat pekerjaan adalah path berkas target dan isi commit, bukan nama branch.
 
-37. Kewajiban Menyerahkan Keluaran melalui Push ke GitHub
+</details>
+
+<details>
+<summary>
+
+### B. Kewajiban Menyerahkan Keluaran melalui Push ke GitHub (Pasal 37)
+
+</summary>
 
 Keluaran pekerjaan baru dianggap diserahkan setelah di-push ke branch sesi Agent.
 
@@ -744,7 +1003,14 @@ Ketentuan:
 8. Dilarang push ke main, force push, menghapus branch, merge, dan close Pull Request tanpa perintah Operator.
 9. Bila push gagal, tempel pesan galat apa adanya lalu hentikan. Jangan meminta atau menempel kredensial.
 
-38. Larangan Menjadikan Workspace Lokal sebagai Tempat Penyimpanan Keluaran
+</details>
+
+<details>
+<summary>
+
+### C. Larangan Menjadikan Workspace Lokal sebagai Tempat Penyimpanan Keluaran (Pasal 38)
+
+</summary>
 
 Workspace lokal Agent bersifat sementara dan tidak dapat diakses Agent lain.
 
@@ -758,3 +1024,5 @@ Ketentuan:
 6. Laporan dan instruksi tetap disajikan di chat dalam satu blok kode, bukan sebagai berkas di repository.
 7. Bila workspace lokal hilang sebelum push, pekerjaan dianggap belum dikerjakan dan harus diulang.
 8. Menulis berkas di workspace lokal sebagai langkah sebelum commit dan push tetap diperlukan dan diizinkan; yang dilarang adalah berhenti sampai di situ.
+
+</details>
