@@ -16597,7 +16597,7 @@
 - **Tujuan:** Mendefinisikan elemen nilpoten sebagai a yang memiliki pangkat bulat positif k dengan aᵏ = 0, termasuk a = 0 dengan indeks 1.
 - **Cakupan:** a adalah nilpoten jika aᵏ = 0 untuk suatu k ≥ 1, dan pangkat terkecil itu disebut indeks nilpotensi.
 - **Kedalaman:** Di ℤ₈, 4² = 16 = 0 sehingga 4 nilpoten dengan indeks 2.
-- **Istilah dan definisi:** Elemen nilpoten tidak dapat berupa unit, dan sering muncul sebagai bukti adanya struktur tidak tereduksi.
+- **Istilah dan definisi:** Dalam gelanggang bersatuan tak nol, elemen nilpoten tidak dapat berupa unit; pada gelanggang nol {0}, 0 = 1 sehingga 0 nilpoten sekaligus unit. Elemen nilpoten sering muncul sebagai bukti adanya struktur tidak tereduksi.
 - **Notasi:** k menyatakan bilangan bulat positif yang menjadi indeks nilpotensi.
 - **Persamaan atau metode:** Hitung a², a³, dan seterusnya sampai diperoleh nol.
 - **Asumsi dan batas:** R gelanggang dengan elemen a.
