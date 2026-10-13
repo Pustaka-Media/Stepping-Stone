@@ -34,10 +34,10 @@ class RoundTripTests(unittest.TestCase):
                 noncanonical.append(n)
                 continue
             (identical if R.render_book(book) == text[start:end] else drift).append(n)
-        # Buku 01-16 terbaca. Buku 03 dan 06-09 menyimpang spasi (dilaporkan sebagai WARN).
+        # Buku 01-16 terbaca. Buku 03 dan 06-08 menyimpang spasi (dilaporkan sebagai WARN).
         # Buku 16 sudah ditulis ulang dengan TOLS_BAGUN_BLUEPRINT (versi 1.0.1); 17-24 belum.
         self.assertEqual(sorted(identical + drift), list(range(1, 17)))
-        self.assertEqual(drift, [3, 6, 7, 8, 9], f"drift tidak sesuai: {drift}")
+        self.assertEqual(drift, [3, 6, 7, 8], f"drift tidak sesuai: {drift}")  # Buku 09 dinormalkan (1.0.2)
         self.assertEqual(noncanonical, list(range(17, 25)))
         for n in (1, 2, 4, 5, 10, 11, 12, 13, 14, 15, 16):
             self.assertIn(n, identical)
