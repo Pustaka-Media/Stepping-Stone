@@ -41,8 +41,11 @@
 - **Tujuan:** Pembaca memahami variabel sebagai lambang untuk nilai yang belum ditentukan atau dapat diganti dalam suatu himpunan nilai (domain).
 - **Cakupan:** Pengertian variabel; perbedaan variabel dengan bilangan tetap; domain umum (bilangan asli, bulat, rasional, dan real); contoh huruf yang sama dengan arti berbeda pada dua soal.
 - **Kedalaman:** Definisi dan contoh konseptual tanpa pembuktian formal. Setiap contoh wajib menyebut domain yang dipakai.
+- **Istilah dan definisi:** Variabel, domain, dan himpunan bilangan ℕ, ℤ, ℚ, ℝ.
 - **Notasi:** x, y, a, b sebagai variabel; ℕ, ℤ, ℚ, dan ℝ untuk himpunan bilangan asli, bulat, rasional, dan real.
+- **Persamaan atau metode:** Tetapkan domain lebih dulu, lalu nyatakan nilai variabel yang diizinkan.
 - **Asumsi dan batas:** Jika domain tidak disebut, bilangan real dipakai sebagai default dan asumsi itu dinyatakan.
+- **Contoh penerapan:** Pada 2x dengan x dalam {1, 2, 3}, nilai yang diizinkan hanya 2, 4, dan 6; jika domain ℝ, x = √2 juga diizinkan.
 - **Kesalahan umum:** Menganggap huruf selalu mewakili satu bilangan tertentu, atau menganggap x pada dua soal berbeda pasti bernilai sama.
 - **Keterkaitan:** Dasar seluruh buku. Subbab B memakai istilah lambang; Bab 2 menjadikan variabel sebagai bagian dari suku.
 
@@ -55,8 +58,11 @@
 - **Tujuan:** Pembaca dapat membaca setiap lambang operasi (+, −, ×, ÷, /, pangkat) dan memahami fungsi tanda kurung sebagai pengelompokan.
 - **Cakupan:** Perkalian implisit (ab, 2x); garis pecahan sebagai pembagian; tanda kurung; pangkat sebagai singkatan perkalian berulang.
 - **Kedalaman:** Penjelasan konvensi penulisan dengan pasangan contoh yang artinya berbeda, misalnya 2x dan 2 + x.
+- **Istilah dan definisi:** Lambang operasi, tanda kurung, dan pangkat.
 - **Notasi:** a·b, ab, a × b, dan a/b atau bentuk pecahan; aⁿ untuk pangkat bilangan asli n.
+- **Persamaan atau metode:** Baca ekspresi dari kurung terdalam ke luar, lalu terapkan konvensi perkalian implisit.
 - **Asumsi dan batas:** Konvensi perkalian implisit berlaku selama tidak ada ambiguitas. Urutan operasi dibahas di Bab 5.
+- **Contoh penerapan:** ab berarti a·b; a/(bc) dan a/b·c berbeda; 2³ = 2 · 2 · 2 = 8.
 - **Kesalahan umum:** Membaca 2x sebagai 2 + x; menulis a/bc tanpa kurung sehingga tidak jelas apakah yang dibagi adalah a/b atau a/(bc).
 - **Keterkaitan:** Subbab A sebagai dasar; Bab 5 untuk urutan operasi; Bab 2 untuk peran tiap bagian ekspresi.
 
@@ -69,8 +75,11 @@
 - **Tujuan:** Pembaca dapat membedakan ekspresi, yang memiliki nilai, dari pernyataan, yang bernilai benar atau salah.
 - **Cakupan:** Ekspresi tanpa tanda sama dengan (misalnya 3x + 2); pernyataan bersyarat (misalnya 3x + 2 = 8, yang belum tentu benar); pernyataan numerik yang sudah pasti benar atau salah (misalnya 2 + 2 = 4).
 - **Kedalaman:** Klasifikasi dengan contoh. Pengenalan istilah saja, tanpa analisis logika formal.
+- **Istilah dan definisi:** Ekspresi, pernyataan, nilai kebenaran, dan relasi kesamaan =.
 - **Notasi:** E(x) untuk ekspresi dalam variabel x; tanda = sebagai relasi kesamaan dalam pernyataan.
+- **Persamaan atau metode:** Tentukan apakah kalimat memiliki nilai atau memiliki nilai benar dan salah.
 - **Asumsi dan batas:** Kesetaraan dua ekspresi dibahas di Bab 13. Penyelesaian persamaan dibahas di Buku 02.
+- **Contoh penerapan:** 3x + 2 adalah ekspresi; 3x + 2 = 8 adalah pernyataan bersyarat; 2 + 2 = 4 adalah pernyataan benar.
 - **Kesalahan umum:** Menilai ekspresi seperti 3x + 2 sebagai benar atau salah; menulis tanda = di tengah deretan ekspresi tanpa pernyataan.
 - **Keterkaitan:** Dasar Bab 4 (nilai ekspresi) dan Bab 13 (identitas).
 
@@ -83,8 +92,11 @@
 - **Tujuan:** Pembaca dapat menentukan peran setiap huruf dalam ekspresi yang memuat lebih dari satu huruf.
 - **Cakupan:** Konstanta numerik; konstanta bernama yang nilainya tetap dalam satu soal; variabel yang bebas diganti; parameter yang dinyatakan tetap tetapi tidak ditentukan nilainya.
 - **Kedalaman:** Klasifikasi peran pada ekspresi seperti 2ax + b. Pada contoh ini a dan b diperlakukan sebagai parameter, dan x sebagai variabel.
+- **Istilah dan definisi:** Variabel bebas, parameter, dan konstanta.
 - **Notasi:** Huruf x dan y sebagai variabel; a, b, dan c sebagai parameter bila dinyatakan di awal soal.
+- **Persamaan atau metode:** Tentukan peran setiap huruf: variabel yang berubah, parameter yang tetap dalam satu soal, dan konstanta universal.
 - **Asumsi dan batas:** Peran setiap huruf wajib dinyatakan di awal. Jika tidak dinyatakan, huruf dianggap variabel.
+- **Contoh penerapan:** Dalam ax + b, x adalah variabel; a dan b adalah parameter jika soal menetapkannya; π adalah konstanta.
 - **Kesalahan umum:** Memperlakukan parameter sebagai variabel bebas lalu mengganti nilainya secara acak.
 - **Keterkaitan:** Bab 2 (koefisien dan konstanta) dan Bab 15 (model dengan parameter).
 
@@ -97,8 +109,11 @@
 - **Tujuan:** Pembaca dapat mendeteksi perubahan arti sebuah lambang ketika konteksnya berubah.
 - **Cakupan:** Tanda minus sebagai operasi biner (5 − x) dan sebagai tanda negatif (−5); huruf x sebagai variabel dan sebagai nama objek; lambang yang mirip secara visual, misalnya 0 dan O, serta 1 dan l.
 - **Kedalaman:** Diagnostik kesalahan baca dengan contoh. Tidak membahas notasi formal teori himpunan.
+- **Istilah dan definisi:** Homonim lambang dan konteks makna.
 - **Notasi:** −5 (bilangan negatif) berbeda dengan 5 − x (pengurangan); x sebagai variabel dibedakan dari x sebagai nama titik bila konteksnya berbeda.
+- **Persamaan atau metode:** Periksa konteks soal sebelum menentukan arti sebuah lambang.
 - **Asumsi dan batas:** Konvensi penulisan berlaku dalam satu dokumen. Setiap contoh wajib menyebut konteksnya.
+- **Contoh penerapan:** Huruf a sebagai koefisien pada soal pertama dan sebagai satuan luas pada soal kedua.
 - **Kesalahan umum:** Membaca 5 − x sebagai −5x; mengganti huruf l dengan angka 1 dalam hasil perhitungan.
 - **Keterkaitan:** Penutup Bab 1; dasar Bab 2 dan Bab 5.
 
@@ -122,8 +137,11 @@
 - **Tujuan:** Pembaca dapat memisahkan ekspresi menjadi suku berdasarkan tanda + dan − pada tingkat pengelompokan paling luar.
 - **Cakupan:** Suku sebagai bagian yang dipisahkan oleh + dan −; tanda ikut melekat pada suku; ekspresi dengan satu, dua, atau banyak suku.
 - **Kedalaman:** Identifikasi bertahap. Contoh 4x² − 3x + 9 memiliki tiga suku; pada 2(x + 1) − 5 terdapat dua suku di tingkat luar.
+- **Istilah dan definisi:** Suku, tanda suku, dan pemisah suku.
 - **Notasi:** Suku ditulis dengan tanda yang melekat, misalnya +3x dan −5.
+- **Persamaan atau metode:** Pisahkan ekspresi pada tanda + dan − di tingkat teratas.
 - **Asumsi dan batas:** Suku dihitung pada tingkat paling luar. Isi kurung belum dipecah sebelum kurung diuraikan (Bab 6 dan Bab 7).
+- **Contoh penerapan:** 3x² − 5x + 7 memiliki tiga suku: 3x², −5x, dan 7.
 - **Kesalahan umum:** Menghitung tanda kurung sebagai suku; memecah x² menjadi dua suku.
 - **Keterkaitan:** Dasar Subbab B (koefisien) dan Bab 6 (suku sejenis).
 
@@ -136,8 +154,11 @@
 - **Tujuan:** Pembaca dapat menyebut koefisien setiap suku, termasuk saat koefisien tidak tertulis, bernilai negatif, atau berupa pecahan.
 - **Cakupan:** Koefisien sebagai faktor numerik suku; koefisien 1 dan −1 yang tidak tertulis; koefisien pecahan, misalnya a/3 dan (1/3)a.
 - **Kedalaman:** Latihan identifikasi dengan sepuluh bentuk. Penjelasan mengapa a/3 dan (1/3)a bernilai sama.
+- **Istilah dan definisi:** Koefisien, bagian numerik, dan bagian variabel.
 - **Notasi:** Pada 7x²y, koefisiennya 7 dan bagian variabelnya x²y. Pada −x, koefisiennya −1.
+- **Persamaan atau metode:** Pisahkan suku menjadi bilangan di depan dan bagian huruf.
 - **Asumsi dan batas:** Koefisien didefinisikan untuk suku yang sudah berbentuk hasil kali.
+- **Contoh penerapan:** −4xy² memiliki koefisien −4 dan bagian variabel xy².
 - **Kesalahan umum:** Menyebut koefisien dari −x adalah x; menyebut koefisien dari a/3 adalah 3.
 - **Keterkaitan:** Subbab A; Bab 6 (penjumlahan koefisien suku sejenis).
 
@@ -150,8 +171,11 @@
 - **Tujuan:** Pembaca membedakan faktor, yang dikalikan, dari suku, yang dijumlahkan.
 - **Cakupan:** Faktor dari hasil kali: pada 2(x + 3), faktornya adalah 2 dan (x + 3); pada 6x, faktornya adalah 2, 3, dan x.
 - **Kedalaman:** Penjelasan dengan contoh bentuk hasil kali dan bentuk jumlah yang berdampingan.
+- **Istilah dan definisi:** Faktor, hasil kali, dan faktor bersama.
 - **Notasi:** a·b untuk faktor; a + b untuk suku.
+- **Persamaan atau metode:** Tulis suku sebagai hasil kali faktor-faktornya, lalu cari faktor yang muncul pada semua suku.
 - **Asumsi dan batas:** Yang dibahas di sini adalah faktor yang tampak langsung. Faktorisasi sederhana dengan faktor persekutuan dibahas di Bab 7 Subbab C, dan faktorisasi lanjut di Buku 03.
+- **Contoh penerapan:** 2x + 4x² = 2x(1 + 2x), dengan faktor bersama 2x.
 - **Kesalahan umum:** Menguraikan 2(x + 3) menjadi 2x + 3, atau menganggap 2 sebagai suku.
 - **Keterkaitan:** Dasar pembagian (Bab 10) dan penyederhanaan pecahan (Bab 12).
 
@@ -164,8 +188,11 @@
 - **Tujuan:** Pembaca dapat membedakan suku konstanta, yang tidak memuat variabel, dari suku yang memuat variabel.
 - **Cakupan:** Konstanta numerik; suku yang koefisiennya nol; konstanta bernama yang nilainya ditetapkan dalam soal.
 - **Kedalaman:** Klasifikasi lima suku berbeda, termasuk 0x dan 7.
+- **Istilah dan definisi:** Konstanta dan variabel dalam suku.
 - **Notasi:** Konstanta ditulis tanpa huruf variabel. Pangkat nol variabel dibahas di Bab 11.
+- **Persamaan atau metode:** Tentukan bagian yang tetap dan bagian yang berubah pada setiap suku.
 - **Asumsi dan batas:** Hanya klasifikasi suku. Pangkat nol dan notasi x⁰ dibahas di Bab 11.
+- **Contoh penerapan:** Pada 5x + 9, 9 adalah konstanta dan 5x memuat variabel x.
 - **Kesalahan umum:** Menganggap 0x sebagai suku yang hilang tanpa arti; menganggap konstanta 7 tidak memiliki nilai.
 - **Keterkaitan:** Subbab E Bab 1 (parameter) dan Bab 4 (substitusi).
 
@@ -178,8 +205,11 @@
 - **Tujuan:** Pembaca dapat menangani ekspresi yang hasilnya nol, termasuk suku yang saling meniadakan.
 - **Cakupan:** Ekspresi bernilai nol; suku dengan koefisien nol; suku yang saling meniadakan, misalnya 3x − 3x.
 - **Kedalaman:** Diagnostik kasus dengan pengamatan langsung. Tidak membahas aksioma nol formal.
+- **Istilah dan definisi:** Ekspresi nol dan suku yang saling meniadakan.
 - **Notasi:** 3x − 3x = 0 dan 0·x = 0.
+- **Persamaan atau metode:** Jumlahkan koefisien sejenis sampai hasilnya nol.
 - **Asumsi dan batas:** Bentuk nol dipakai sebagai hasil ekspresi. Pembagian dengan nol dibahas di Bab 10.
+- **Contoh penerapan:** 3x − 3x = 0 dan 5 − 5 = 0.
 - **Kesalahan umum:** Menganggap 3x − 3x sebagai ekspresi yang tidak valid; menghapus nol pada hasil akhir sehingga kehilangan informasi bahwa hasilnya nol.
 - **Keterkaitan:** Penutup Bab 2; dasar Bab 6 (penyederhanaan).
 
@@ -203,8 +233,11 @@
 - **Tujuan:** Pembaca memetakan kata “jumlah”, “selisih”, “hasil kali”, dan “hasil bagi” ke operasi yang tepat dengan urutan operand yang benar.
 - **Cakupan:** Pemetaan kata ke operator; “selisih a dan b” menjadi a − b, bukan b − a; “hasil bagi a oleh b” menjadi a/b.
 - **Kedalaman:** Latihan pemetaan dengan contoh bertahap.
+- **Istilah dan definisi:** Kata kunci operasi seperti tambah, kali, dan bagi.
 - **Notasi:** a + b, a − b, ab, dan a/b dengan a dan b sebagai variabel.
+- **Persamaan atau metode:** Tetapkan variabel, lalu terjemahkan setiap kata kunci menjadi lambang operasi.
 - **Asumsi dan batas:** Kalimat yang ambigu harus diklarifikasi, dan asumsi yang dipilih dinyatakan secara eksplisit.
+- **Contoh penerapan:** Tiga kali bilangan dikurangi 4 menjadi 3x − 4 dengan x sebagai bilangan tersebut.
 - **Kesalahan umum:** Menulis “selisih a dan b” sebagai b − a; menulis “a dibagi oleh b” sebagai b/a.
 - **Keterkaitan:** Subbab B (frasa berurutan) dan Bab 5 (urutan operasi).
 
@@ -217,8 +250,11 @@
 - **Tujuan:** Pembaca dapat menerjemahkan “x dikurangi 5”, “5 dikurangi x”, “a kurang dari b”, dan “3 lebih dari x” secara berbeda sesuai urutannya.
 - **Cakupan:** Tiga pola frasa berurutan dengan dua operand; setiap pola diberi pasangan contoh.
 - **Kedalaman:** Tabel pasangan kalimat dan ekspresinya, dibaca langsung sebagai contoh.
+- **Istilah dan definisi:** Dikurangi, kurang dari, dan lebih dari.
 - **Notasi:** “x dikurangi 5” menjadi x − 5; “5 dikurangi x” menjadi 5 − x; “a kurang dari b” menjadi b − a; “3 lebih dari x” menjadi x + 3.
+- **Persamaan atau metode:** Ingat urutan terbalik pada frasa kurang dari.
 - **Asumsi dan batas:** Hanya frasa dengan dua operand. Frasa bertingkat dibahas di Subbab E.
+- **Contoh penerapan:** 5 kurang dari x menjadi x − 5; x kurang dari 5 menjadi 5 − x.
 - **Kesalahan umum:** Menganggap “kurang dari” dan “dikurangi” memiliki urutan yang sama; menulis “3 lebih dari x” sebagai 3x.
 - **Keterkaitan:** Subbab A dan Subbab E.
 
@@ -231,8 +267,11 @@
 - **Tujuan:** Pembaca dapat menerjemahkan persentase sebagai pecahan dengan penyebut 100 dan perubahan relatif sebagai faktor pengali.
 - **Cakupan:** “p persen dari n” menjadi (p/100)·n; “naik p persen dari n” menjadi (1 + p/100)·n; “turun p persen dari n” menjadi (1 − p/100)·n.
 - **Kedalaman:** Penurunan singkat dari definisi persen, lalu contoh dengan 15 persen dan 20 persen.
+- **Istilah dan definisi:** Persentase, perubahan relatif, dan faktor pengali.
 - **Notasi:** p/100 untuk persen; a : b untuk perbandingan dengan penulisan pecahan a/b bila diperlukan.
+- **Persamaan atau metode:** Ubah persen menjadi desimal, lalu kalikan dengan basisnya.
 - **Asumsi dan batas:** Persentase selalu dihitung terhadap basis yang disebut dalam soal. Bunga majemuk tidak dibahas.
+- **Contoh penerapan:** Harga h naik 20% menjadi 1,2h; turun 15% menjadi 0,85h.
 - **Kesalahan umum:** Menganggap naik 20 persen lalu turun 20 persen kembali ke nilai awal (hasilnya 0,96 kali nilai awal); menulis 20 persen dari n sebagai 20n.
 - **Keterkaitan:** Bab 15 (model biaya dan diskon).
 
@@ -245,8 +284,11 @@
 - **Tujuan:** Pembaca dapat menerjemahkan uraian bangun datar sederhana menjadi ekspresi dengan satuan yang konsisten.
 - **Cakupan:** Keliling persegi panjang 2(p + l); luas persegi s²; luas persegi panjang p·l; kalimat “lebarnya setengah panjangnya” menjadi l = p/2.
 - **Kedalaman:** Penerjemahan dari uraian verbal. Rumus geometri tidak diturunkan.
+- **Istilah dan definisi:** Satuan dan besaran geometri sederhana.
 - **Notasi:** p untuk panjang, l untuk lebar, s untuk sisi; satuan (cm, m) ditulis bila diperlukan.
+- **Persamaan atau metode:** Tulis satuan di setiap besaran dan konversikan bila diperlukan.
 - **Asumsi dan batas:** Ukuran bernilai positif. Bangun lengkung tidak dibahas.
+- **Contoh penerapan:** Panjang p meter dan lebar l meter memberi luas pl meter persegi.
 - **Kesalahan umum:** Menulis keliling persegi panjang sebagai p + l; mencampur cm dan m dalam satu ekspresi tanpa konversi.
 - **Keterkaitan:** Bab 4 (substitusi) dan Bab 15 (model).
 
@@ -259,8 +301,11 @@
 - **Tujuan:** Pembaca dapat mengenali frasa yang harus dikelompokkan dengan tanda kurung dan menerjemahkannya tanpa mengubah arti.
 - **Cakupan:** “setengah dari jumlah a dan b” menjadi (a + b)/2; “jumlah setengah a dan b” menjadi a/2 + b; “dua kali selisih a dan b” menjadi 2(a − b).
 - **Kedalaman:** Diagnostik kesalahan dengan pasangan kalimat yang mirip tetapi artinya berbeda.
+- **Istilah dan definisi:** Kalimat berlapis dan tanda kurung yang wajib.
 - **Notasi:** (a + b)/2 dibandingkan dengan a/2 + b; 2(a − b) dibandingkan dengan 2a − b.
+- **Persamaan atau metode:** Pecah kalimat menjadi bagian kecil, lalu gabungkan dengan kurung.
 - **Asumsi dan batas:** Kalimat dianggap tidak ambigu. Jika ambigu, penafsiran dinyatakan secara tertulis.
+- **Contoh penerapan:** Tiga kali jumlah x dan 4 menjadi 3(x + 4), bukan 3x + 4.
 - **Kesalahan umum:** Menulis “setengah dari jumlah a dan b” sebagai a + b/2.
 - **Keterkaitan:** Bab 5 (tanda kurung) dan Bab 7 (distributif).
 
@@ -284,8 +329,11 @@
 - **Tujuan:** Pembaca dapat mengganti variabel dengan bilangan dan menulis hasilnya dengan tanda kurung yang benar.
 - **Cakupan:** Substitusi bilangan positif, negatif, dan pecahan. Contoh: untuk 3x² − x dengan x = −2, hasilnya 3(−2)² − (−2) = 12 + 2 = 14.
 - **Kedalaman:** Langkah demi langkah pada empat contoh, dengan setiap tanda kurung ditulis eksplisit.
+- **Istilah dan definisi:** Substitusi dan nilai numerik.
 - **Notasi:** E(−2) untuk nilai ekspresi E pada x = −2; (−2)² berbeda dengan −2².
+- **Persamaan atau metode:** Ganti variabel dengan tanda kurung, lalu hitung sesuai urutan operasi.
 - **Asumsi dan batas:** Nilai pengganti berasal dari domain yang disebut. Substitusi ke fungsi formal dibahas di Buku 04.
+- **Contoh penerapan:** 2x² − 1 dengan x = −3 menghasilkan 2(−3)² − 1 = 17.
 - **Kesalahan umum:** Menulis (−2)² sebagai −4; menghilangkan tanda kurung saat mengganti x dengan bilangan negatif.
 - **Keterkaitan:** Bab 5 (pangkat dan tanda negatif) dan Subbab B (ekspresi dengan banyak variabel).
 
@@ -298,8 +346,11 @@
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan beberapa variabel sekaligus tanpa melewatkan salah satu variabel.
 - **Cakupan:** Substitusi serentak. Contoh: 2a − 3b untuk a = 4 dan b = −1 menghasilkan 8 + 3 = 11. Contoh lain: a²b untuk a = −3 dan b = 2 menghasilkan 18.
 - **Kedalaman:** Enam kasus latihan, termasuk kasus ketika dua variabel memiliki nilai sama.
+- **Istilah dan definisi:** Ekspresi dengan dua variabel dan pasangan nilai.
 - **Notasi:** E(a, b) untuk ekspresi dengan dua variabel.
+- **Persamaan atau metode:** Substitusi setiap variabel secara terpisah.
 - **Asumsi dan batas:** Setiap variabel menerima tepat satu nilai. Ekspresi yang masih memuat variabel setelah substitusi belum dievaluasi.
+- **Contoh penerapan:** x² + 3y dengan x = 2 dan y = −1 menghasilkan 4 − 3 = 1.
 - **Kesalahan umum:** Mengganti hanya satu variabel; menukar nilai a dan b.
 - **Keterkaitan:** Subbab A dan Bab 15 (model dengan lebih dari satu besaran).
 
@@ -312,8 +363,11 @@
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi berpangkat dan berpecahan, serta memeriksa nilai penyebut sebelum menghitung.
 - **Cakupan:** (x + 1)/(x − 2) untuk x = 5 menghasilkan 6/3 = 2; untuk x = 2 penyebutnya nol sehingga ekspresi tidak terdefinisi.
 - **Kedalaman:** Contoh numerik dengan pemeriksaan penyebut sebelum penyederhanaan.
+- **Istilah dan definisi:** Pangkat dan pecahan dalam substitusi.
 - **Notasi:** “tidak terdefinisi” untuk penyebut nol; ≠ untuk tidak sama dengan.
+- **Persamaan atau metode:** Hitung pangkat sebelum pembagian, lalu cek penyebut.
 - **Asumsi dan batas:** Nilai yang membuat penyebut nol dikeluarkan dari domain. Perilaku mendekati nilai terlarang tidak dibahas.
+- **Contoh penerapan:** (x + 1)/(x − 2) dengan x = 2 tidak terdefinisi.
 - **Kesalahan umum:** Menganggap 3/0 bernilai 0; menghitung pecahan dengan penyebut nol tanpa memeriksanya lebih dulu.
 - **Keterkaitan:** Bab 10 (syarat penyebut) dan Bab 12 (pecahan aljabar).
 
@@ -326,8 +380,11 @@
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan kurung di dalam kurung secara berurutan dari bagian paling dalam.
 - **Cakupan:** Contoh 2(3x − 1) + x untuk x = 2 menghasilkan 2(5) + 2 = 12; penggunaan kurung siku [ ] sebagai tingkat luar.
 - **Kedalaman:** Evaluasi dari dalam ke luar dengan langkah tertulis.
+- **Istilah dan definisi:** Ekspresi bersarang dan urutan evaluasi.
 - **Notasi:** Kurung biasa ( ) dan kurung siku [ ] untuk tingkat bersarang.
+- **Persamaan atau metode:** Evaluasi dari kurung terdalam ke luar.
 - **Asumsi dan batas:** Hanya evaluasi numerik. Penyederhanaan simbolik dibahas di Bab 6 sampai Bab 9.
+- **Contoh penerapan:** 2(3 + (4 − 1)²) = 2(3 + 9) = 24.
 - **Kesalahan umum:** Mengalikan 2 hanya dengan 3 dan melewatkan −1 di dalam kurung.
 - **Keterkaitan:** Bab 5 (urutan operasi) dan Bab 7 (distributif).
 
@@ -340,8 +397,11 @@
 - **Tujuan:** Pembaca dapat menghindari kesalahan saat variabel bernilai negatif atau ketika nilainya membuat penyebut nol.
 - **Cakupan:** −x² untuk x = −3 menghasilkan −9, sedangkan (−x)² menghasilkan 9; 1/(x + 4) untuk x = −4 tidak terdefinisi.
 - **Kedalaman:** Diagnostik dengan kontras dua penulisan yang nilainya berbeda.
+- **Istilah dan definisi:** Tanda negatif dan penyebut nol.
 - **Notasi:** −x² berbeda dengan (−x)²; penyebut nol ditandai sebagai tidak terdefinisi.
+- **Persamaan atau metode:** Ganti dengan tanda kurung dan periksa penyebut sebelum menghitung.
 - **Asumsi dan batas:** Nilai pengganti ditetapkan sebelum evaluasi. Perilaku limit tidak dibahas.
+- **Contoh penerapan:** −x² dengan x = −2 menghasilkan −4, bukan 4; 1/(x − 3) dengan x = 3 tidak terdefinisi.
 - **Kesalahan umum:** Menganggap −x² dan (−x)² sama; menghitung 1/(x + 4) sebagai 0 pada x = −4.
 - **Keterkaitan:** Bab 5 (pangkat) dan Bab 12 (pecahan).
 
@@ -365,8 +425,11 @@
 - **Tujuan:** Pembaca menerapkan urutan standar: kurung, pangkat, lalu perkalian dan pembagian dari kiri ke kanan, lalu penjumlahan dan pengurangan dari kiri ke kanan.
 - **Cakupan:** Ekspresi campuran numerik dan ekspresi dengan variabel.
 - **Kedalaman:** Penjelasan aturan dengan latihan bertahap. Asal-usul konvensi tidak dibahas.
+- **Istilah dan definisi:** Urutan operasi: kurung, pangkat, kali dan bagi, tambah dan kurang.
 - **Notasi:** Langkah ditulis sebagai baris berurutan.
+- **Persamaan atau metode:** Kerjakan kurung, lalu pangkat, lalu kali dan bagi dari kiri, lalu tambah dan kurang dari kiri.
 - **Asumsi dan batas:** Konvensi ini berlaku untuk penulisan standar. Notasi khusus harus dinyatakan secara eksplisit.
+- **Contoh penerapan:** 3 + 4 · 2² = 3 + 4 · 4 = 19.
 - **Kesalahan umum:** Menganggap perkalian harus selalu dihitung sebelum pembagian. Keduanya setingkat dan dihitung dari kiri ke kanan, sehingga 12 ÷ 3 × 2 = 8, bukan 2.
 - **Keterkaitan:** Subbab B dan C; dasar Bab 4 dan Bab 6.
 
@@ -379,8 +442,11 @@
 - **Tujuan:** Pembaca dapat menunjukkan bagaimana tanda kurung mengubah hasil, dan memakainya dengan sengaja.
 - **Cakupan:** 2 + 3·4 = 14 dibandingkan (2 + 3)·4 = 20; 8 − (3 + 2) = 3 dibandingkan 8 − 3 + 2 = 7.
 - **Kedalaman:** Contoh berpasangan dengan hasil setiap langkah.
+- **Istilah dan definisi:** Kurung bersarang.
 - **Notasi:** Kurung biasa ( ) untuk pengelompokan; kurung siku [ ] hanya untuk tingkat bersarang.
+- **Persamaan atau metode:** Selesaikan kurung terdalam terlebih dahulu.
 - **Asumsi dan batas:** Kurung dihitung paling dulu. Penguraian kurung dibahas di Bab 6 dan Bab 7.
+- **Contoh penerapan:** 10 − (2 + (3 · 2)) = 10 − 8 = 2.
 - **Kesalahan umum:** Menganggap 8 − 3 + 2 sama dengan 8 − (3 + 2).
 - **Keterkaitan:** Subbab C dan Bab 7 (distributif).
 
@@ -393,8 +459,11 @@
 - **Tujuan:** Pembaca dapat membedakan −2² dari (−2)², serta menerapkan pangkat sebelum perkalian.
 - **Cakupan:** 3·2² = 12 dibandingkan (3·2)² = 36; −2² = −4 dibandingkan (−2)² = 4; 2 + 3² = 11.
 - **Kedalaman:** Kontras langsung pada lima pasangan contoh.
+- **Istilah dan definisi:** Pangkat dan tanda negatif.
 - **Notasi:** aⁿ sebagai pangkat dengan basis a; tanda kurung untuk basis negatif.
+- **Persamaan atau metode:** Pangkat dikerjakan sebelum tanda negatif kecuali ada kurung.
 - **Asumsi dan batas:** Pangkat bilangan asli. Pangkat nol dan negatif dibahas di Bab 11.
+- **Contoh penerapan:** −2² = −4, sedangkan (−2)² = 4.
 - **Kesalahan umum:** Menghitung −2² sebagai 4; menghitung (3·2)² sebagai 3·4 = 12.
 - **Keterkaitan:** Bab 4 Subbab E dan Bab 11.
 
@@ -407,8 +476,11 @@
 - **Tujuan:** Pembaca memahami bahwa garis pecahan berfungsi seperti tanda kurung bagi pembilang dan penyebut.
 - **Cakupan:** (a + b)/c berbeda dengan a + b/c; a/(bc) berbeda dengan (a/b)·c; penulisan pecahan yang benar pada penyebut majemuk.
 - **Kedalaman:** Kontras dengan contoh numerik a = 6, b = 3, c = 3: (6 + 3)/3 = 3, sedangkan 6 + 3/3 = 7.
+- **Istilah dan definisi:** Garis pecahan sebagai pengelompokan.
 - **Notasi:** Garis pecahan “/” dan bentuk pecahan; kurung wajib pada penyebut majemuk.
+- **Persamaan atau metode:** Hitung pembilang dan penyebut secara terpisah sebelum dibagi.
 - **Asumsi dan batas:** Pecahan dianggap sebagai pembagian dua ekspresi. Syarat penyebut nol dibahas di Bab 10 dan Bab 12.
+- **Contoh penerapan:** (3 + 5)/(2 · 4) = 8/8 = 1.
 - **Kesalahan umum:** Menulis a/bc sebagai (a/b)·c; membaca 1/2x tanpa kejelasan apakah yang dimaksud (1/2)x atau 1/(2x).
 - **Keterkaitan:** Bab 10 dan Bab 12.
 
@@ -421,8 +493,11 @@
 - **Tujuan:** Pembaca dapat mengenali ekspresi yang ambigu dan meminta penulisan yang jelas sebelum menghitung.
 - **Cakupan:** 1/2x; a/b c; kurung yang hilang pada penulisan tangan; penggunaan tanda sama dengan berulang; konvensi “ab” sebagai perkalian.
 - **Kedalaman:** Diagnostik dengan contoh dan langkah klarifikasi. Tidak ada formalisasi tata bahasa.
+- **Istilah dan definisi:** Penulisan yang ambigu.
 - **Notasi:** (1/2)x berbeda dengan 1/(2x); penulisan yang diklarifikasi ditandai dengan kurung.
+- **Persamaan atau metode:** Tambahkan kurung untuk menghapus ambiguitas dan tulis arah operasi secara eksplisit.
 - **Asumsi dan batas:** Jika penulisan ambigu, kedua penafsiran ditulis dan satu dipilih secara eksplisit di awal.
+- **Contoh penerapan:** 8 ÷ 2 · 4 ditulis (8 ÷ 2) · 4 = 16 bila dimaksudkan dari kiri ke kanan.
 - **Kesalahan umum:** Memilih satu penafsiran tanpa menyatakannya; menganggap satu konvensi berlaku untuk semua konteks.
 - **Keterkaitan:** Subbab D dan Bab 3 Subbab E (kalimat ambigu).
 
@@ -446,8 +521,11 @@
 - **Tujuan:** Pembaca dapat menentukan kapan dua suku sejenis, yaitu ketika bagian variabel dan pangkatnya sama.
 - **Cakupan:** 3x dan 5x sejenis; 3x dan 3x² tidak sejenis; 2xy dan 5yx sejenis; 4a dan 4b tidak sejenis.
 - **Kedalaman:** Klasifikasi pasangan suku. Urutan penulisan variabel dalam hasil kali tidak mengubah jenis suku.
+- **Istilah dan definisi:** Suku sejenis: variabel dan pangkat yang sama.
 - **Notasi:** Bagian variabel dibandingkan sebagai himpunan huruf beserta pangkatnya, misalnya x², xy.
+- **Persamaan atau metode:** Periksa variabel dan pangkat sebelum menggabungkan suku.
 - **Asumsi dan batas:** Dua konstanta selalu dianggap sejenis satu sama lain.
+- **Contoh penerapan:** 3x² dan 5x² sejenis; 3x² dan 3x tidak sejenis.
 - **Kesalahan umum:** Menganggap x dan x² sejenis; menganggap 2xy dan 5yx tidak sejenis karena urutan huruf berbeda.
 - **Keterkaitan:** Subbab B dan Bab 2 Subbab B.
 
@@ -460,8 +538,11 @@
 - **Tujuan:** Pembaca menjumlahkan koefisien suku sejenis dan mempertahankan bagian variabelnya.
 - **Cakupan:** 3x + 5x − 2x = 6x; 4a² − a² + 7 = 3a² + 7; (1/2)x + (3/4)x = (5/4)x.
 - **Kedalaman:** Latihan bertahap dengan koefisien bulat dan koefisien pecahan.
+- **Istilah dan definisi:** Koefisien suku sejenis.
 - **Notasi:** Koefisien digabung, sedangkan bagian variabel tetap.
+- **Persamaan atau metode:** Jumlahkan koefisien suku sejenis dan biarkan bagian huruf tetap.
 - **Asumsi dan batas:** Hanya suku sejenis yang digabung. Suku tidak sejenis dibiarkan terpisah.
+- **Contoh penerapan:** 7a − 3a + 2b = 4a + 2b.
 - **Kesalahan umum:** Menjumlahkan pangkat variabel, misalnya x² + x³ = x⁵; menjumlahkan konstanta dengan suku bervariabel.
 - **Keterkaitan:** Subbab A dan Subbab D; Bab 8 (penjumlahan bentuk aljabar).
 
@@ -474,8 +555,11 @@
 - **Tujuan:** Pembaca menguraikan kurung yang didahului tanda plus atau minus, lalu menyederhanakan hasilnya.
 - **Cakupan:** 2(x − 3) − (x + 1) = 2x − 6 − x − 1 = x − 7; −(a − b) = −a + b.
 - **Kedalaman:** Langkah tertulis pada empat contoh, dengan penekanan pada tanda.
+- **Istilah dan definisi:** Tanda kurung dalam penyederhanaan.
 - **Notasi:** Tanda di depan kurung dikalikan ke setiap suku di dalam kurung.
+- **Persamaan atau metode:** Distribusikan tanda, lalu gabungkan suku sejenis.
 - **Asumsi dan batas:** Kurung dibuka sebelum suku digabung. Kurung bersarang dibahas di Subbab D.
+- **Contoh penerapan:** 2(x + 3) − (x − 1) = 2x + 6 − x + 1 = x + 7.
 - **Kesalahan umum:** Menulis −(x − 3) sebagai −x − 3; lupa mengubah tanda suku kedua dalam kurung yang didahului minus.
 - **Keterkaitan:** Bab 5 (urutan operasi) dan Bab 7 (distributif).
 
@@ -488,8 +572,11 @@
 - **Tujuan:** Pembaca menyederhanakan ekspresi dengan kurung bersarang secara bertahap dari bagian paling dalam.
 - **Cakupan:** 3[2(x + 1) − (x − 4)] = 3[2x + 2 − x + 4] = 3(x + 6) = 3x + 18, dan contoh berlapis lain.
 - **Kedalaman:** Tiga kasus berlapis dengan setiap tahap ditulis.
+- **Istilah dan definisi:** Penyederhanaan ekspresi berlapis.
 - **Notasi:** Kurung siku [ ] sebagai tingkat luar; setiap tahap ditandai dengan tanda sama dengan.
+- **Persamaan atau metode:** Sederhanakan kurung terdalam, lalu gabungkan suku sejenis.
 - **Asumsi dan batas:** Setiap tahap harus setara dengan ekspresi sebelumnya.
+- **Contoh penerapan:** 3 + 2(x − (x − 4)) = 3 + 2 · 4 = 11.
 - **Kesalahan umum:** Mengalikan 3 hanya ke suku pertama di dalam kurung siku.
 - **Keterkaitan:** Subbab C dan Bab 7.
 
@@ -502,8 +589,11 @@
 - **Tujuan:** Pembaca dapat mengenali kesalahan penjumlahan yang umum dan menerima hasil nol sebagai hasil yang sah.
 - **Cakupan:** x + x² tidak dapat digabung; 5x − 5x = 0; pengecekan hasil setelah penggabungan.
 - **Kedalaman:** Diagnostik dengan pasangan penyederhanaan yang salah dan yang benar.
+- **Istilah dan definisi:** Penjumlahan keliru dan hasil nol.
 - **Notasi:** x + x² tetap dua suku; 0 sebagai hasil penjumlahan suku yang saling meniadakan.
+- **Persamaan atau metode:** Periksa tanda dan variabel sebelum menyatakan hasil nol.
 - **Asumsi dan batas:** Tidak ada suku yang digabung berdasarkan nilai variabel tertentu.
+- **Contoh penerapan:** 2x + 3x = 5x, bukan 5x²; 4x − 4x = 0.
 - **Kesalahan umum:** Menulis x + x² = 2x²; menganggap hasil nol berarti ekspresi telah hilang.
 - **Keterkaitan:** Subbab A dan Bab 2 Subbab E.
 
@@ -527,8 +617,11 @@
 - **Tujuan:** Pembaca dapat menata ulang suku dan faktor untuk mempermudah hitungan tanpa mengubah nilai.
 - **Cakupan:** a + b = b + a; ab = ba; (a + b) + c = a + (b + c); contoh hitungan 17 + 48 + 3 dengan pengelompokan yang tepat.
 - **Kedalaman:** Pernyataan sifat disertai empat contoh. Pembuktian dari aksioma tidak dibahas.
+- **Istilah dan definisi:** Sifat komutatif dan asosiatif.
 - **Notasi:** a, b, dan c sebagai bilangan real; tanda kurung menunjukkan pengelompokan.
+- **Persamaan atau metode:** Ubah urutan atau pengelompokan operasi yang sejenis.
 - **Asumsi dan batas:** Sifat ini berlaku pada penjumlahan dan perkalian. Pengurangan dan pembagian tidak memiliki sifat tersebut.
+- **Contoh penerapan:** a + b = b + a; (a + b) + c = a + (b + c); ab = ba.
 - **Kesalahan umum:** Menganggap a − b = b − a; menganggap (a − b) − c = a − (b − c).
 - **Keterkaitan:** Subbab B dan Bab 6.
 
@@ -541,8 +634,11 @@
 - **Tujuan:** Pembaca dapat menguraikan perkalian terhadap jumlah atau selisih.
 - **Cakupan:** a(b + c) = ab + ac; a(b − c) = ab − ac; penerapan pada hitungan 6 × 19 = 6(20 − 1) = 114.
 - **Kedalaman:** Penjelasan dengan persegi panjang yang dibagi dua bagian, lalu latihan numerik.
+- **Istilah dan definisi:** Sifat distributif.
 - **Notasi:** a(b + c) dan ab + ac.
+- **Persamaan atau metode:** a(b + c) = ab + ac.
 - **Asumsi dan batas:** Berlaku pada bilangan real. Sifat ini tidak berlaku bagi pemangkatan terhadap penjumlahan (Subbab E).
+- **Contoh penerapan:** 3(x + 4) = 3x + 12.
 - **Kesalahan umum:** Menulis a(b + c) sebagai ab + c; lupa mengalikan suku kedua dalam kurung.
 - **Keterkaitan:** Subbab C dan Bab 9 (perkalian bentuk aljabar).
 
@@ -555,8 +651,11 @@
 - **Tujuan:** Pembaca dapat menulis ab + ac sebagai a(b + c) dengan mengeluarkan faktor persekutuan dari semua suku.
 - **Cakupan:** 6x + 9 = 3(2x + 3); 4a²b − 2ab = 2ab(2a − 1); pemilihan faktor persekutuan terbesar pada koefisien dan variabel.
 - **Kedalaman:** Latihan dengan pemeriksaan hasil melalui distributif kembali.
+- **Istilah dan definisi:** Faktorisasi sebagai kebalikan distributif.
 - **Notasi:** a(b + c) sebagai bentuk hasil faktorisasi.
+- **Persamaan atau metode:** Ambil faktor persekutuan dari semua suku.
 - **Asumsi dan batas:** Hanya faktor persekutuan berbentuk monomial. Faktorisasi polinomial lanjut dibahas di Buku 03.
+- **Contoh penerapan:** 6x + 9 = 3(2x + 3).
 - **Kesalahan umum:** Mengeluarkan faktor dari suku pertama saja, misalnya menulis 6x + 9 = 3(2x) + 9.
 - **Keterkaitan:** Bab 10 (pembagian) dan Bab 12 (penyederhanaan pecahan).
 
@@ -569,8 +668,11 @@
 - **Tujuan:** Pembaca memakai distributif untuk menyederhanakan hitungan numerik dan ekspresi campuran.
 - **Cakupan:** 98 × 5 = (100 − 2) × 5 = 490; 3(x + 4) − 2(x − 1) = x + 14.
 - **Kedalaman:** Strategi hitungan dengan pemeriksaan hasil memakai cara kedua.
+- **Istilah dan definisi:** Perhitungan mental dengan distributif.
 - **Notasi:** Penguraian bertahap dengan tanda sama dengan pada setiap langkah.
+- **Persamaan atau metode:** Pecah angka menjadi bagian yang mudah dikalikan.
 - **Asumsi dan batas:** Metode dipakai untuk hitungan eksak. Pembulatan tidak dibahas.
+- **Contoh penerapan:** 7 × 98 = 7 × (100 − 2) = 700 − 14 = 686.
 - **Kesalahan umum:** Menguraikan 3(x + 4) menjadi 3x + 4; mengabaikan tanda minus saat menguraikan −2(x − 1).
 - **Keterkaitan:** Bab 6 Subbab C dan Bab 9.
 
@@ -583,8 +685,11 @@
 - **Tujuan:** Pembaca mengenali pasangan operasi yang tidak memenuhi sifat distributif.
 - **Cakupan:** (a + b)² ≠ a² + b²; a/(b + c) ≠ a/b + a/c; a − (b + c) ≠ a − b + c.
 - **Kedalaman:** Kontra contoh numerik. Dengan a = b = 1, (a + b)² = 4, sedangkan a² + b² = 2.
+- **Istilah dan definisi:** Distributif yang tidak berlaku.
 - **Notasi:** ≠ untuk tidak sama dengan.
+- **Persamaan atau metode:** Periksa jenis operasi; pangkat dan pembagian dari penjumlahan tidak mengikuti distributif.
 - **Asumsi dan batas:** Satu kontra contoh cukup untuk membantah sebuah kesamaan umum. Kesamaan yang benar dibahas di Bab 9 dan Bab 13.
+- **Contoh penerapan:** (a + b)² ≠ a² + b²; a/(b + c) ≠ a/b + a/c.
 - **Kesalahan umum:** Menganggap (a + b)² = a² + b²; menganggap 1/(a + b) = 1/a + 1/b.
 - **Keterkaitan:** Bab 9 (pola kuadrat), Bab 10 (pembagian), dan Bab 13 (identitas).
 
@@ -608,8 +713,11 @@
 - **Tujuan:** Pembaca dapat menjumlahkan dua atau tiga polinomial satu variabel dengan mengelompokkan suku sejenis.
 - **Cakupan:** (3x² + 2x − 1) + (x² − 5x + 4) = 4x² − 3x + 3; penulisan hasil dari pangkat tertinggi ke terendah.
 - **Kedalaman:** Latihan dengan penataan koefisien berurutan per pangkat.
+- **Istilah dan definisi:** Polinomial satu variabel dan derajat.
 - **Notasi:** Suku ditulis berurutan dari pangkat tertinggi ke terendah.
+- **Persamaan atau metode:** Susun suku berdasarkan pangkat menurun, lalu jumlahkan suku sejenis.
 - **Asumsi dan batas:** Pangkat bilangan bulat tak negatif saja.
+- **Contoh penerapan:** (3x² + x) + (2x² − 4) = 5x² + x − 4.
 - **Kesalahan umum:** Lupa mengubah tanda suku yang dikurangi; menjumlahkan koefisien dari pangkat yang berbeda.
 - **Keterkaitan:** Subbab B dan Bab 6.
 
@@ -622,8 +730,11 @@
 - **Tujuan:** Pembaca dapat mengurangi polinomial dengan mengubah tanda setiap suku pengurang.
 - **Cakupan:** (5a − 2b) − (3a − 4b) = 2a + 2b; −(x² − x + 1) = −x² + x − 1.
 - **Kedalaman:** Penjelasan bahwa tanda minus di depan kurung berarti pengalian dengan −1, dengan empat contoh.
+- **Istilah dan definisi:** Tanda pada pengurangan bentuk aljabar.
 - **Notasi:** Tanda negatif di depan kurung sebagai koefisien −1.
+- **Persamaan atau metode:** Ubah tanda setiap suku dalam bentuk yang dikurangi.
 - **Asumsi dan batas:** Hasil ditulis dalam bentuk tersederhana setelah penggabungan.
+- **Contoh penerapan:** (5x − 2) − (3x − 7) = 2x + 5.
 - **Kesalahan umum:** Mengubah tanda hanya pada suku pertama di dalam kurung yang dikurangi.
 - **Keterkaitan:** Bab 6 Subbab C dan Bab 7 Subbab B.
 
@@ -636,8 +747,11 @@
 - **Tujuan:** Pembaca dapat menggabungkan suku sejenis pada ekspresi dengan dua variabel.
 - **Cakupan:** (2a + 3b) + (a − 5b) = 3a − 2b; (4xy − x) − (xy + 2x) = 3xy − 3x.
 - **Kedalaman:** Latihan pengelompokan suku berdasarkan bagian variabelnya.
+- **Istilah dan definisi:** Dua variabel dan suku sejenis.
 - **Notasi:** Suku xy dan yx dianggap sejenis; suku x dan xy tidak sejenis.
+- **Persamaan atau metode:** Kelompokkan suku dengan variabel yang sama.
 - **Asumsi dan batas:** Tanpa substitusi nilai. Substitusi dibahas di Bab 4.
+- **Contoh penerapan:** (2x + 3y) + (x − y) = 3x + 2y.
 - **Kesalahan umum:** Menggabungkan xy dengan x sebagai satu suku.
 - **Keterkaitan:** Subbab A dan Bab 2 Subbab A.
 
@@ -650,8 +764,11 @@
 - **Tujuan:** Pembaca dapat menjumlahkan suku sejenis yang koefisiennya berupa pecahan.
 - **Cakupan:** (1/2)x + (3/4)x = (5/4)x; (2/3)a − (1/6)a = (1/2)a.
 - **Kedalaman:** Latihan dengan penyebut persekutuan terkecil yang ditentukan secara eksplisit.
+- **Istilah dan definisi:** Koefisien pecahan.
 - **Notasi:** Koefisien pecahan ditulis sebagai (p/q)·variabel.
+- **Persamaan atau metode:** Samakan penyebut sebelum menjumlahkan.
 - **Asumsi dan batas:** Pecahan hanya pada koefisien, bukan pada variabel. Pecahan aljabar dibahas di Bab 12.
+- **Contoh penerapan:** x/2 + x/3 = 5x/6.
 - **Kesalahan umum:** Menjumlahkan penyebut, misalnya menulis (1/2)x + (3/4)x = (4/6)x.
 - **Keterkaitan:** Bab 12 Subbab C (penjumlahan pecahan aljabar).
 
@@ -664,8 +781,11 @@
 - **Tujuan:** Pembaca dapat mengenali suku yang tampak bisa digabung tetapi tidak sejenis.
 - **Cakupan:** x + 1/x tidak dapat digabung; x² + x tidak dapat digabung; contoh dengan variabel yang berbeda.
 - **Kedalaman:** Diagnostik kesalahan dengan kontra contoh x = 2: 2 + 1/2 = 5/2, sedangkan 1/(2x) = 1/4.
+- **Istilah dan definisi:** Suku yang tampak mirip tetapi tidak sejenis.
 - **Notasi:** Ekspresi tetap dalam bentuk jumlah bila suku tidak sejenis.
+- **Persamaan atau metode:** Bedakan pangkat dan variabel sebelum menggabungkan.
 - **Asumsi dan batas:** Penggabungan hanya dilakukan untuk suku sejenis. Pecahan aljabar dibahas di Bab 12.
+- **Contoh penerapan:** 2x² + 2x ≠ 4x³, karena pangkat dan jenis suku berbeda.
 - **Kesalahan umum:** Menulis x + 1/x sebagai 1/(2x).
 - **Keterkaitan:** Bab 6 Subbab E dan Bab 12 Subbab C.
 
@@ -689,8 +809,11 @@
 - **Tujuan:** Pembaca dapat mengalikan koefisien dan menjumlahkan pangkat variabel yang sama.
 - **Cakupan:** (3x)(4x²) = 12x³; (−2a³b)(5ab²) = −10a⁴b³; perkalian dengan variabel yang berbeda, misalnya (2a)(3b) = 6ab.
 - **Kedalaman:** Aturan pangkat untuk basis sama, diturunkan dari definisi pangkat sebagai perkalian berulang, dengan latihan bertingkat.
+- **Istilah dan definisi:** Monomial.
 - **Notasi:** aᵐ · aⁿ = aᵐ⁺ⁿ untuk m dan n bilangan asli.
+- **Persamaan atau metode:** Kalikan koefisien, lalu jumlahkan pangkat variabel yang sama.
 - **Asumsi dan batas:** Hanya pangkat bilangan asli di subbab ini. Pangkat nol dan negatif dibahas di Bab 11.
+- **Contoh penerapan:** (3x²)(2x³) = 6x⁵.
 - **Kesalahan umum:** Menulis x² · x³ = x⁶; menulis (2a)(3b) sebagai 5ab.
 - **Keterkaitan:** Bab 11 (aturan pangkat) dan Bab 8 (penjumlahan).
 
@@ -703,8 +826,11 @@
 - **Tujuan:** Pembaca dapat menerapkan distributif untuk mengalikan monomial dengan polinomial.
 - **Cakupan:** 2x(3x² − x + 4) = 6x³ − 2x² + 8x; −3a(2a − 5b) = −6a² + 15ab.
 - **Kedalaman:** Latihan langkah demi langkah dengan pemeriksaan tanda pada setiap suku.
+- **Istilah dan definisi:** Monomial dengan polinomial.
 - **Notasi:** Hasil ditulis dalam urutan pangkat menurun.
+- **Persamaan atau metode:** Distribusikan monomial ke setiap suku polinomial.
 - **Asumsi dan batas:** Monomial dan polinomial pada bilangan real. Perkalian dua binomial dibahas di Subbab C.
+- **Contoh penerapan:** 2x(x² − 3x + 1) = 2x³ − 6x² + 2x.
 - **Kesalahan umum:** Hanya mengalikan suku pertama; salah tanda pada hasil kali dua suku negatif, misalnya menulis (−3a)(−5b) = −15ab; hasil yang benar adalah +15ab.
 - **Keterkaitan:** Bab 7 Subbab B.
 
@@ -717,8 +843,11 @@
 - **Tujuan:** Pembaca dapat mengalikan dua binomial dan menggabungkan suku sejenis hasilnya.
 - **Cakupan:** (x + 2)(x + 3) = x² + 5x + 6; (2x − 1)(x + 4) = 2x² + 7x − 4.
 - **Kedalaman:** Penguraian suku demi suku dengan distributif, dengan urutan pertama, luar, dalam, terakhir sebagai alat bantu ingatan.
+- **Istilah dan definisi:** Binomial dan metode FOIL.
 - **Notasi:** (p + q)(r + s) dan hasil dalam bentuk polinomial standar.
+- **Persamaan atau metode:** Kalikan setiap suku pertama dengan setiap suku kedua, lalu gabungkan.
 - **Asumsi dan batas:** Hanya binomial linear. Perkalian lebih dari dua faktor hanya muncul sebagai latihan lanjutan.
+- **Contoh penerapan:** (x + 2)(x + 5) = x² + 7x + 10.
 - **Kesalahan umum:** Menulis (x + 2)(x + 3) = x² + 6; melewatkan suku silang 2x dan 3x.
 - **Keterkaitan:** Subbab B dan Subbab D; Bab 12 (pecahan dengan penyebut binomial).
 
@@ -731,8 +860,11 @@
 - **Tujuan:** Pembaca mengenali dan memakai pola (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², dan (a + b)(a − b) = a² − b².
 - **Cakupan:** (x + 5)² = x² + 10x + 25; (2x − 3)² = 4x² − 12x + 9; (x + 4)(x − 4) = x² − 16.
 - **Kedalaman:** Penurunan pola dari distributif, disertai verifikasi numerik dan contoh hitungan cepat.
+- **Istilah dan definisi:** Kuadrat binomial dan selisih kuadrat.
 - **Notasi:** a², 2ab, dan b² sebagai komponen pola.
+- **Persamaan atau metode:** Gunakan pola (a ± b)² = a² ± 2ab + b² dan (a − b)(a + b) = a² − b².
 - **Asumsi dan batas:** Pola berlaku pada bilangan real. Pola pangkat tiga tidak dibahas dalam buku ini.
+- **Contoh penerapan:** (x + 3)² = x² + 6x + 9; (x − 4)(x + 4) = x² − 16.
 - **Kesalahan umum:** Menulis (a + b)² = a² + b²; melupakan suku 2ab atau salah tanda pada suku tengah.
 - **Keterkaitan:** Subbab C; Bab 7 Subbab E; Bab 10 Subbab D (pembalikan pola untuk penyederhanaan).
 
@@ -745,8 +877,11 @@
 - **Tujuan:** Pembaca dapat memeriksa hasil perkalian dengan substitusi nilai uji.
 - **Cakupan:** Substitusi x = 1 dan x = 0 ke ekspresi asal dan ke hasil; pemeriksaan tanda dan derajat hasil.
 - **Kedalaman:** Prosedur pemeriksaan lima langkah dengan contoh. Kontra contoh untuk pola yang salah diberikan.
+- **Istilah dan definisi:** Pemeriksaan hasil perkalian.
 - **Notasi:** Nilai uji ditulis eksplisit, misalnya x = 1.
+- **Persamaan atau metode:** Substitusikan nilai uji ke kedua bentuk.
 - **Asumsi dan batas:** Satu nilai uji tidak membuktikan identitas. Pembuktian memerlukan penjabaran atau minimal dua nilai uji yang dijelaskan (Bab 13).
+- **Contoh penerapan:** Untuk x = 2, (x + 1)(x − 3) = 3 · (−1) = −3 dan x² − 2x − 3 = −3.
 - **Kesalahan umum:** Menganggap satu uji yang cocok membuktikan hasil benar; lupa membandingkan derajat hasil dengan jumlah derajat kedua faktor.
 - **Keterkaitan:** Bab 13 Subbab B dan Bab 4.
 
@@ -770,8 +905,11 @@
 - **Tujuan:** Pembaca dapat membagi koefisien dan mengurangi pangkat variabel yang sama.
 - **Cakupan:** 12x³ ÷ 4x = 3x²; 18a²b ÷ (−6ab) = −3a; pembagian ketika pangkat pembilang tidak lebih kecil daripada penyebut.
 - **Kedalaman:** Aturan aᵐ ÷ aⁿ = aᵐ⁻ⁿ untuk m ≥ n dengan syarat a ≠ 0, diturunkan dari pembagian bilangan bulat.
+- **Istilah dan definisi:** Pembagian monomial oleh monomial.
 - **Notasi:** Pembagian ditulis sebagai pecahan, misalnya 12x³/(4x).
+- **Persamaan atau metode:** Bagi koefisien, lalu kurangi pangkat variabel yang sama.
 - **Asumsi dan batas:** Penyebut tidak nol. Pangkat negatif sebagai hasil pembagian diperkenalkan di Bab 11.
+- **Contoh penerapan:** 12x⁵ / 4x² = 3x³.
 - **Kesalahan umum:** Mengurangi koefisien (12 ÷ 4 dihitung sebagai 12 − 4); mengurangi pangkat dengan arah yang salah.
 - **Keterkaitan:** Bab 9 Subbab A dan Bab 11.
 
@@ -784,8 +922,11 @@
 - **Tujuan:** Pembaca membagi setiap suku polinomial dengan monomial penyebut, lalu memeriksa hasilnya.
 - **Cakupan:** (6x³ − 9x² + 3x) ÷ 3x = 2x² − 3x + 1 untuk x ≠ 0; (4a²b + 8ab²) ÷ 2ab = 2a + 4b untuk a ≠ 0 dan b ≠ 0.
 - **Kedalaman:** Pembagian suku demi suku dengan verifikasi melalui perkalian balik.
+- **Istilah dan definisi:** Pembagian polinomial oleh monomial.
 - **Notasi:** Hasil bagi ditulis suku demi suku.
+- **Persamaan atau metode:** Bagi setiap suku polinomial dengan monomial.
 - **Asumsi dan batas:** Penyebut monomial tidak nol. Pembagian polinomial dengan polinomial dibahas di Buku 03.
+- **Contoh penerapan:** (6x² − 9x)/(3x) = 2x − 3 untuk x ≠ 0.
 - **Kesalahan umum:** Membagi hanya suku pertama; menulis hasil tanpa memeriksa perkalian balik.
 - **Keterkaitan:** Subbab A dan Bab 7 Subbab C.
 
@@ -798,8 +939,11 @@
 - **Tujuan:** Pembaca dapat menentukan nilai yang dikecualikan dari sebuah pecahan aljabar.
 - **Cakupan:** (x + 2)/(x − 5) memiliki syarat x ≠ 5; 3/(x² + 1) tidak memiliki pengecualian pada bilangan real.
 - **Kedalaman:** Penentuan domain dari penyebut dengan penyelesaian sederhana untuk penyebut nol.
+- **Istilah dan definisi:** Syarat penyebut tidak nol.
 - **Notasi:** x ≠ 5; domain dinyatakan sebagai bilangan real kecuali 5.
+- **Persamaan atau metode:** Tulis syarat penyebut ≠ 0 sebelum pembagian.
 - **Asumsi dan batas:** Domain dalam bilangan real. Penentuan akar polinomial berderajat tinggi dibahas di Buku 03.
+- **Contoh penerapan:** (x + 1)/(x − 2) memerlukan x ≠ 2.
 - **Kesalahan umum:** Menganggap domain tidak berubah setelah pembatalan; menulis x ≠ 0 untuk penyebut (x − 5).
 - **Keterkaitan:** Bab 4 Subbab C, Subbab D, dan Bab 12.
 
@@ -812,8 +956,11 @@
 - **Tujuan:** Pembaca dapat memfaktorkan pembilang dan penyebut, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
 - **Cakupan:** (2x² + 4x)/(2x) = x + 2 untuk x ≠ 0; (x² − 9)/(x − 3) = x + 3 untuk x ≠ 3, dengan pola selisih kuadrat dari Bab 9 Subbab D.
 - **Kedalaman:** Penjelasan bahwa pembatalan hanya berlaku pada faktor perkalian, dengan contoh bertahap.
+- **Istilah dan definisi:** Faktor persekutuan dan penyederhanaan pecahan.
 - **Notasi:** Syarat domain ditulis bersama hasil akhir.
+- **Persamaan atau metode:** Faktorkan pembilang dan penyebut, lalu batalkan faktor sama dengan syarat tak nol.
 - **Asumsi dan batas:** Yang dibatalkan harus faktor, bukan suku. Nilai pengecualian tetap dicatat walaupun sudah hilang dari hasil.
+- **Contoh penerapan:** (x² − 4x)/(x − 4) = x untuk x ≠ 4.
 - **Kesalahan umum:** Membatalkan suku secara individual, misalnya (x + 2)/x menjadi 2.
 - **Keterkaitan:** Subbab C dan Bab 12 Subbab A.
 
@@ -826,8 +973,11 @@
 - **Tujuan:** Pembaca dapat mengenali pembatalan yang tidak sah dan menolaknya.
 - **Cakupan:** (x + 3)/(x + 5) ≠ 3/5; (a + b)/(a + c) ≠ b/c; (2 + x)/2 ≠ x.
 - **Kedalaman:** Kontra contoh numerik. Untuk x = 1, (1 + 3)/(1 + 5) = 2/3, sedangkan 3/5 bukan nilai itu.
+- **Istilah dan definisi:** Pembatalan yang tidak sah.
 - **Notasi:** ≠ untuk tidak sama dengan.
+- **Persamaan atau metode:** Hanya faktor perkalian yang boleh dibatalkan, bukan suku dalam penjumlahan.
 - **Asumsi dan batas:** Pembatalan hanya berlaku pada faktor. Pada suku, tidak ada pembatalan.
+- **Contoh penerapan:** (2x)/2 = x sah, sedangkan (x + 2)/2 tidak sama dengan x.
 - **Kesalahan umum:** Mencoret a pada (a + b)/(a + c) menjadi b/c; mencoret 2 pada (2 + x)/2 menjadi x.
 - **Keterkaitan:** Subbab D dan Bab 13 Subbab D.
 
@@ -851,8 +1001,11 @@
 - **Tujuan:** Pembaca dapat membaca aⁿ sebagai perkalian a sebanyak n kali, dan membedakan basis dari eksponen.
 - **Cakupan:** 2⁵ = 32; (−3)³ = −27; −3² = −9 karena pangkat dihitung sebelum tanda minus.
 - **Kedalaman:** Definisi dan contoh, dengan hubungan pada luas (sisi²) dan volume (sisi³) bangun sederhana.
+- **Istilah dan definisi:** Basis dan eksponen.
 - **Notasi:** aⁿ dengan a sebagai basis dan n sebagai eksponen; tanda kurung untuk basis negatif.
+- **Persamaan atau metode:** aⁿ berarti a dikalikan dengan dirinya sendiri sebanyak n kali.
 - **Asumsi dan batas:** n bilangan asli pada subbab ini.
+- **Contoh penerapan:** 2⁴ = 16; (−3)³ = −27.
 - **Kesalahan umum:** Menulis 2³ = 6; membaca (−3)² sebagai −9.
 - **Keterkaitan:** Bab 5 Subbab C dan Subbab B.
 
@@ -865,8 +1018,11 @@
 - **Tujuan:** Pembaca menerapkan aᵐ · aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ dengan a ≠ 0 untuk pembagian.
 - **Cakupan:** x⁴ · x³ = x⁷; y⁸ ÷ y³ = y⁵; 5⁶ ÷ 5² = 5⁴ = 625.
 - **Kedalaman:** Penjelasan aturan dengan perkalian berulang sebagai dasar pembuktian untuk bilangan asli.
+- **Istilah dan definisi:** Perkalian dan pembagian dengan basis sama.
 - **Notasi:** aᵐ⁺ⁿ dan aᵐ⁻ⁿ.
+- **Persamaan atau metode:** aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ / aⁿ = aᵐ⁻ⁿ untuk a ≠ 0.
 - **Asumsi dan batas:** Basis harus sama. Hasil pembagian dengan pangkat yang lebih kecil di penyebut dibahas di Subbab C.
+- **Contoh penerapan:** x³ · x⁴ = x⁷; x⁵ / x² = x³.
 - **Kesalahan umum:** Menjumlahkan eksponen pada basis berbeda, misalnya 2³ · 3² = 6⁵; mengalikan eksponen ketika seharusnya menjumlahkannya.
 - **Keterkaitan:** Bab 9 Subbab A dan Subbab C.
 
@@ -879,8 +1035,11 @@
 - **Tujuan:** Pembaca memahami a⁰ = 1 dan a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
 - **Cakupan:** 7⁰ = 1; x⁻² = 1/x²; 2⁻³ = 1/8; x³ ÷ x⁵ = x⁻².
 - **Kedalaman:** Penurunan dari aturan pembagian, yaitu aᵐ ÷ aᵐ = a⁰ dan a⁰ ÷ aⁿ = a⁻ⁿ.
+- **Istilah dan definisi:** Pangkat nol dan pangkat negatif.
 - **Notasi:** a ≠ 0 sebagai syarat; a⁻ⁿ sebagai pangkat negatif.
+- **Persamaan atau metode:** a⁰ = 1 untuk a ≠ 0; a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
 - **Asumsi dan batas:** Basis tidak nol. Kasus 0⁰ tidak dibahas dan tidak dibakukan dalam buku ini.
+- **Contoh penerapan:** 5⁰ = 1; 2⁻³ = 1/8.
 - **Kesalahan umum:** Menganggap x⁰ = 0; menulis x⁻² = −x².
 - **Keterkaitan:** Subbab B dan Bab 4 Subbab C (syarat penyebut nol).
 
@@ -893,8 +1052,11 @@
 - **Tujuan:** Pembaca menerapkan (ab)ⁿ = aⁿbⁿ, (a/b)ⁿ = aⁿ/bⁿ untuk b ≠ 0, dan (aᵐ)ⁿ = aᵐⁿ.
 - **Cakupan:** (2x)³ = 8x³; (x²)⁴ = x⁸; (3/y)² = 9/y² untuk y ≠ 0.
 - **Kedalaman:** Penurunan dengan contoh bilangan dan pembuktian satu kasus untuk pangkat bilangan asli.
+- **Istilah dan definisi:** Pangkat dari hasil kali dan pangkat dari pangkat.
 - **Notasi:** (ab)ⁿ, (aᵐ)ⁿ, dan (a/b)ⁿ.
+- **Persamaan atau metode:** (ab)ⁿ = aⁿbⁿ; (aᵐ)ⁿ = aᵐⁿ.
 - **Asumsi dan batas:** Pembagian memerlukan b ≠ 0.
+- **Contoh penerapan:** (2x)³ = 8x³; (x²)⁴ = x⁸.
 - **Kesalahan umum:** Menulis (2x)³ = 2x³; menulis (x²)³ = x⁵.
 - **Keterkaitan:** Subbab B dan Bab 9 Subbab A.
 
@@ -907,8 +1069,11 @@
 - **Tujuan:** Pembaca menolak penyederhanaan pangkat yang tidak sah pada penjumlahan dan memahami arti pangkat negatif.
 - **Cakupan:** (a + b)ⁿ ≠ aⁿ + bⁿ; 2³ + 2² = 12, sedangkan 2⁵ = 32; x² + x² = 2x², bukan x⁴; 2⁻¹ = 1/2.
 - **Kedalaman:** Kontra contoh numerik dan alasan berdasarkan definisi pangkat sebagai perkalian.
+- **Istilah dan definisi:** Penjumlahan pangkat yang tidak sah.
 - **Notasi:** 2⁻¹ = 1/2.
+- **Persamaan atau metode:** Pangkat hanya digabung melalui perkalian atau pembagian dengan basis sama, bukan penjumlahan.
 - **Asumsi dan batas:** Aturan pangkat hanya untuk perkalian, pembagian, dan pangkat dari pangkat.
+- **Contoh penerapan:** x³ + x³ = 2x³, tetapi x³ + x⁴ tidak menjadi x⁷.
 - **Kesalahan umum:** Menulis (a + b)² = a² + b²; menulis 2⁻¹ = −2.
 - **Keterkaitan:** Bab 9 Subbab D dan Bab 13.
 
@@ -932,8 +1097,11 @@
 - **Tujuan:** Pembaca memfaktorkan pembilang dan penyebut sederhana, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
 - **Cakupan:** (x² + 3x)/(x² − x) = (x + 3)/(x − 1) untuk x ≠ 0 dan x ≠ 1; (6a²b)/(9ab²) = 2a/(3b) untuk a ≠ 0 dan b ≠ 0.
 - **Kedalaman:** Langkah faktorisasi, pembatalan, dan pencatatan domain.
+- **Istilah dan definisi:** Pecahan aljabar dan faktor persekutuan.
 - **Notasi:** Syarat domain ditulis eksplisit bersama hasil.
+- **Persamaan atau metode:** Faktorkan, lalu batalkan faktor persekutuan dengan syarat penyebut tak nol.
 - **Asumsi dan batas:** Pembatalan hanya pada faktor. Domain asal tetap dicatat walaupun sudah hilang dari hasil.
+- **Contoh penerapan:** (2x + 6)/(x + 3) = 2 untuk x ≠ −3.
 - **Kesalahan umum:** Membatalkan x pada x² + 3x tanpa memfaktorkan; melupakan syarat x ≠ 0.
 - **Keterkaitan:** Bab 10 Subbab D.
 
@@ -946,8 +1114,11 @@
 - **Tujuan:** Pembaca mengalikan pembilang dengan pembilang dan penyebut dengan penyebut, serta membagi dengan mengalikan kebalikan pembagi.
 - **Cakupan:** (a/b)(c/d) = ac/(bd); (x/2) ÷ (y/3) = 3x/(2y); syarat b, d, dan y tidak nol.
 - **Kedalaman:** Penjelasan singkat bahwa pembagian pecahan adalah perkalian dengan kebalikannya, lalu latihan dengan pembatalan awal.
+- **Istilah dan definisi:** Perkalian dan pembagian pecahan.
 - **Notasi:** (a/b)·(c/d) dan kebalikan d/c.
+- **Persamaan atau metode:** a/b · c/d = ac/(bd); a/b ÷ c/d = a/b · d/c.
 - **Asumsi dan batas:** Setiap penyebut dan pembagi tidak nol.
+- **Contoh penerapan:** (x/2) · (4/x) = 2 untuk x ≠ 0.
 - **Kesalahan umum:** Mengalikan pembilang dengan penyebut; membagi tanpa membalik pembagi.
 - **Keterkaitan:** Subbab A dan Subbab C.
 
@@ -960,8 +1131,11 @@
 - **Tujuan:** Pembaca menyamakan penyebut dengan kelipatan persekutuan, lalu menjumlahkan pembilangnya.
 - **Cakupan:** 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) untuk x ≠ 0 dan x ≠ −1; 3/(2a) − 1/(3a) = 7/(6a) untuk a ≠ 0.
 - **Kedalaman:** Penentuan penyebut persekutuan terkecil dari faktor eksplisit, dengan latihan tiga kasus.
+- **Istilah dan definisi:** Kelipatan persekutuan terkecil dari penyebut aljabar.
 - **Notasi:** Penyebut persekutuan ditulis sebagai hasil kali faktor yang berbeda.
+- **Persamaan atau metode:** Samakan penyebut dengan kelipatan persekutuan, lalu jumlahkan pembilang.
 - **Asumsi dan batas:** Penyebut persekutuan harus tidak nol. Pecahan bertingkat dibahas di Subbab D.
+- **Contoh penerapan:** 1/x + 1/(2x) = 3/(2x) untuk x ≠ 0.
 - **Kesalahan umum:** Menjumlahkan penyebut, misalnya 1/x + 1/(x + 1) = 2/(2x + 1); hanya mengalikan pembilang sebagian.
 - **Keterkaitan:** Bab 8 Subbab D dan Subbab B.
 
@@ -974,8 +1148,11 @@
 - **Tujuan:** Pembaca menyederhanakan pecahan yang pembilang atau penyebutnya memuat pecahan lain.
 - **Cakupan:** (1/x) ÷ (1 + 1/x) = 1/(x + 1) untuk x ≠ 0 dan x ≠ −1.
 - **Kedalaman:** Penyederhanaan dengan mengubah penyebut dalam menjadi satu pecahan, lalu membagi, dengan penjelasan mengapa langkah itu sah pada nilai bukan nol.
+- **Istilah dan definisi:** Pecahan bertingkat.
 - **Notasi:** Pecahan bertingkat ditulis dengan kurung yang jelas.
+- **Persamaan atau metode:** Kalikan pembilang dan penyebut besar dengan penyebut kecil.
 - **Asumsi dan batas:** Penyebut dalam tidak nol. Pengalian dengan penyebut yang bernilai nol tidak sah.
+- **Contoh penerapan:** (1/x)/(1 + 1/x) = 1/(x + 1) untuk x ≠ 0 dan x ≠ −1.
 - **Kesalahan umum:** Mengalikan dengan penyebut tanpa memastikan nilainya tidak nol; menghapus pecahan dalam tanpa memeriksa domain.
 - **Keterkaitan:** Subbab C dan Bab 10 Subbab C.
 
@@ -988,8 +1165,11 @@
 - **Tujuan:** Pembaca mengenali nilai yang membuat penyebut nol dan menolak pembatalan suku.
 - **Cakupan:** (2x − 4)/(x − 2) = 2 untuk x ≠ 2, dan tidak terdefinisi pada x = 2; a/(b + c) ≠ a/b + a/c.
 - **Kedalaman:** Kontra contoh numerik pada dua kasus.
+- **Istilah dan definisi:** Penyebut nol dan pembatalan suku.
 - **Notasi:** ≠ dan tidak terdefinisi.
+- **Persamaan atau metode:** Catat penyebut nol sebelum menyederhanakan; batalkan faktor, bukan suku.
 - **Asumsi dan batas:** Nilai penyebut nol dikeluarkan dari domain pada hasil penyederhanaan apa pun.
+- **Contoh penerapan:** (x² − 1)/(x − 1) = x + 1 untuk x ≠ 1.
 - **Kesalahan umum:** Menganggap hasil 2 juga berlaku pada x = 2; menulis a/(b + c) = a/b + a/c.
 - **Keterkaitan:** Bab 10 Subbab E dan Bab 13 Subbab D.
 
@@ -1013,8 +1193,11 @@
 - **Tujuan:** Pembaca memahami identitas sebagai kesamaan yang berlaku untuk setiap nilai pada domain yang ditetapkan.
 - **Cakupan:** x² − 1 = (x − 1)(x + 1); (a + b)(a − b) = a² − b²; 2(x + 3) = 2x + 6.
 - **Kedalaman:** Penjelasan konsep, pengujian beberapa nilai, dan pembuktian melalui penjabaran.
+- **Istilah dan definisi:** Identitas sebagai kesamaan untuk setiap nilai dalam domain.
 - **Notasi:** Tanda = pada identitas. Tanda ≡ boleh dipakai sebagai penanda identitas bila perlu dibedakan dari persamaan.
+- **Persamaan atau metode:** Buktikan dengan menjabarkan salah satu ruas hingga sama dengan ruas lain untuk setiap nilai domain.
 - **Asumsi dan batas:** Kedua ruas memiliki domain yang sama. Pengujian banyak nilai tidak sama dengan bukti.
+- **Contoh penerapan:** (x + 1)² = x² + 2x + 1 adalah identitas.
 - **Kesalahan umum:** Menganggap pernyataan yang benar untuk satu nilai sebagai identitas; menganggap identitas sebagai persamaan yang harus diselesaikan.
 - **Keterkaitan:** Bab 1 Subbab C dan Bab 9 Subbab D.
 
@@ -1027,8 +1210,11 @@
 - **Tujuan:** Pembaca dapat membuktikan kesetaraan dua ekspresi dengan penjabaran, dan dapat membantahnya dengan satu kontra contoh.
 - **Cakupan:** (x + 1)² = x² + 2x + 1 dibuktikan dengan penjabaran; (x + 2)² ≠ x² + 4 dibantah dengan x = 1, karena 9 ≠ 5.
 - **Kedalaman:** Dua jenis argumen. Kontra contoh cukup untuk membantah; uji beberapa nilai tidak cukup untuk membuktikan.
+- **Istilah dan definisi:** Penjabaran dan kontra contoh.
 - **Notasi:** Langkah penjabaran ditulis sebagai rantai tanda sama dengan.
+- **Persamaan atau metode:** Jabarkan ruas kiri; gunakan satu kontra contoh untuk menolak kesamaan.
 - **Asumsi dan batas:** Pembuktian umum memerlukan penjabaran atau argumen logis, bukan hanya uji nilai.
+- **Contoh penerapan:** √(a + b) ≠ √a + √b dengan a = b = 1, karena √2 ≠ 2.
 - **Kesalahan umum:** Mengklaim kesetaraan setelah memeriksa tiga nilai; mengira bahwa perlu banyak kontra contoh untuk membantah.
 - **Keterkaitan:** Subbab A dan Subbab E; Bab 14 (pembuktian pola).
 
@@ -1041,8 +1227,11 @@
 - **Tujuan:** Pembaca memilih transformasi, yaitu penataan ulang suku, penggabungan suku sejenis, dan penjabaran kurung, yang mempertahankan nilai ekspresi.
 - **Cakupan:** Penataan ulang suku, penggabungan suku sejenis, penjabaran kurung, dan penyederhanaan pecahan dengan syarat domain.
 - **Kedalaman:** Daftar transformasi sah dengan alasan, lalu contoh rantai transformasi yang setiap langkahnya ditulis.
+- **Istilah dan definisi:** Transformasi sah yang mempertahankan nilai ekspresi.
 - **Notasi:** Setiap langkah ditulis sebagai kesamaan berurutan.
+- **Persamaan atau metode:** Terapkan operasi yang tidak mengubah nilai ekspresi pada domain yang sama.
 - **Asumsi dan batas:** Transformasi sah jika tidak mengubah nilai pada domain asal. Domain diperiksa setiap kali ada pembagian atau pembatalan.
+- **Contoh penerapan:** Menambah 0 atau mengalikan dengan 1 tidak mengubah nilai ekspresi.
 - **Kesalahan umum:** Membatalkan faktor tanpa memeriksa bahwa faktor tersebut tidak nol.
 - **Keterkaitan:** Bab 6 dan Bab 10 Subbab D.
 
@@ -1055,8 +1244,11 @@
 - **Tujuan:** Pembaca mengenali transformasi yang tampak sah tetapi mengubah domain.
 - **Cakupan:** (x − 2) · 1/(x − 2) = 1 untuk x ≠ 2; (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2.
 - **Kedalaman:** Analisis domain sebelum dan sesudah transformasi, dengan contoh.
+- **Istilah dan definisi:** Transformasi yang mengubah domain.
 - **Notasi:** Domain ditulis sebagai pengecualian, misalnya x ≠ 2.
+- **Persamaan atau metode:** Catat domain sebelum dan sesudah transformasi, lalu bandingkan.
 - **Asumsi dan batas:** Domain ekspresi asal menjadi batas. Hasil transformasi dapat memiliki domain yang lebih luas, sehingga syarat asal tetap dicatat.
+- **Contoh penerapan:** x²/x = x mengubah domain dari x ≠ 0 menjadi semua bilangan real jika tidak dicatat.
 - **Kesalahan umum:** Menganggap (x² − 4)/(x − 2) = x + 2 untuk semua x; menghilangkan syarat x ≠ 2 dari jawaban akhir.
 - **Keterkaitan:** Bab 10 Subbab C dan Bab 12 Subbab E.
 
@@ -1069,8 +1261,11 @@
 - **Tujuan:** Pembaca mengenali kesamaan semu yang tampak benar karena pola penulisan, lalu memverifikasinya.
 - **Cakupan:** (a + b)/c = a/c + b/c (benar); a/(b + c) = a/b + a/c (salah); (ab)/a = b hanya untuk a ≠ 0.
 - **Kedalaman:** Verifikasi dengan substitusi nilai dan penjabaran.
+- **Istilah dan definisi:** Kesamaan semu.
 - **Notasi:** ≠ dan syarat domain.
+- **Persamaan atau metode:** Uji banyak nilai, termasuk nilai batas domain, sebelum menyatakan identitas.
 - **Asumsi dan batas:** Verifikasi numerik adalah pemeriksaan awal. Pembuktian memerlukan penjabaran.
+- **Contoh penerapan:** x² = x tampak benar pada x = 0 dan x = 1, tetapi bukan identitas.
 - **Kesalahan umum:** Menganggap kesamaan karena penulisannya mirip; menganggap (ab)/a = b tanpa syarat a ≠ 0.
 - **Keterkaitan:** Subbab B dan Subbab D; Bab 10.
 
@@ -1094,8 +1289,11 @@
 - **Tujuan:** Pembaca dapat menulis suku ke-n sebagai ekspresi dalam n untuk barisan dengan beda tetap.
 - **Cakupan:** 3, 7, 11, 15, dan seterusnya dengan Uₙ = 4n − 1; 2, 4, 6, dan seterusnya dengan Uₙ = 2n; prosedur mencari beda dan suku awal.
 - **Kedalaman:** Penurunan dari beda tetap, lalu verifikasi dengan tiga suku pertama.
+- **Istilah dan definisi:** Barisan aritmetika, beda, dan suku ke-n.
 - **Notasi:** Uₙ untuk suku ke-n dengan n bilangan asli.
+- **Persamaan atau metode:** Un = a + (n − 1)b dengan a suku awal dan b beda.
 - **Asumsi dan batas:** Beda tetap. Barisan geometri dan barisan rekursif tidak dibahas.
+- **Contoh penerapan:** 3, 7, 11 memiliki Un = 3 + 4(n − 1) = 4n − 1.
 - **Kesalahan umum:** Menebak rumus dari dua suku saja; menulis Uₙ = 4n bukan 4n − 1 untuk barisan 3, 7, 11.
 - **Keterkaitan:** Bab 4 (substitusi) dan Subbab C.
 
@@ -1108,8 +1306,11 @@
 - **Tujuan:** Pembaca dapat menyatakan bilangan genap sebagai 2k dan bilangan ganjil sebagai 2k + 1, dengan k bilangan bulat.
 - **Cakupan:** Jumlah dua bilangan genap, jumlah bilangan genap dan ganjil, dan hasil kali bilangan ganjil.
 - **Kedalaman:** Pembuktian langsung dengan ekspresi bentuk umum, termasuk bilangan bulat negatif.
+- **Istilah dan definisi:** Bilangan genap dan ganjil.
 - **Notasi:** k ∈ ℤ; bilangan genap 2k dan ganjil 2k + 1.
+- **Persamaan atau metode:** Genap berbentuk 2k dan ganjil berbentuk 2k + 1 untuk bilangan bulat k.
 - **Asumsi dan batas:** Bilangan bulat. Setiap bilangan yang diuraikan memakai huruf k yang berbeda.
+- **Contoh penerapan:** (2k + 1) + 2m adalah bilangan ganjil.
 - **Kesalahan umum:** Memakai k yang sama untuk dua bilangan berbeda sehingga pembuktian tidak berlaku umum.
 - **Keterkaitan:** Subbab C dan Bab 13 Subbab B.
 
@@ -1122,8 +1323,11 @@
 - **Tujuan:** Pembaca membuktikan pernyataan bilangan untuk semua nilai, bukan hanya untuk contoh tertentu.
 - **Cakupan:** Hasil kali dua bilangan ganjil adalah ganjil; hasil kali dua bilangan konsekutif adalah genap.
 - **Kedalaman:** Penurunan dengan bentuk umum, disertai pemeriksaan kasus.
+- **Istilah dan definisi:** Generalisasi dan sifat aritmetika.
 - **Notasi:** Huruf n, m, dan k sebagai bilangan bulat.
+- **Persamaan atau metode:** Tulis bilangan umum dengan huruf, lalu jabarkan hingga sifat terlihat.
 - **Asumsi dan batas:** Contoh numerik tidak membuktikan pernyataan umum. Pernyataan hanya berlaku pada bilangan bulat.
+- **Contoh penerapan:** Jumlah dua bilangan genap 2a + 2b = 2(a + b), yang genap.
 - **Kesalahan umum:** Menganggap pernyataan benar karena benar pada beberapa contoh.
 - **Keterkaitan:** Subbab B dan Bab 15 (pemeriksaan hasil).
 
@@ -1136,8 +1340,11 @@
 - **Tujuan:** Pembaca dapat menemukan ekspresi dari pola susunan benda dan mengonfirmasinya dengan dua cara.
 - **Cakupan:** Jumlah bilangan ganjil berurutan 1 + 3 + 5 = 9 sebagai kuadrat; pola segitiga 1, 3, 6, 10 dengan Tₙ = n(n + 1)/2.
 - **Kedalaman:** Penyusunan pola dengan konfirmasi pada beberapa suku. Rumus segitiga dikonfirmasi dengan nilai uji. Bukti umum tidak dibahas di buku ini dan ditandai untuk verifikasi lanjutan.
+- **Istilah dan definisi:** Bilangan figuratif dan jumlah bertingkat.
 - **Notasi:** Tₙ untuk bilangan segitiga ke-n.
+- **Persamaan atau metode:** Cari pola selisih, lalu nyatakan rumus jumlahnya.
 - **Asumsi dan batas:** Pola dari beberapa nilai awal tidak dianggap terbukti untuk semua n.
+- **Contoh penerapan:** 1 + 2 + 3 dan seterusnya sampai n sama dengan n(n + 1)/2.
 - **Kesalahan umum:** Mengklaim rumus umum dari beberapa nilai awal tanpa verifikasi lanjutan.
 - **Keterkaitan:** Subbab A dan Bab 9 Subbab A.
 
@@ -1150,8 +1357,11 @@
 - **Tujuan:** Pembaca menilai kekuatan bukti sebuah pola dan mengenali pola yang gagal pada nilai di luar contoh.
 - **Cakupan:** f(n) = n² + n + 41 menghasilkan bilangan prima untuk n = 0 sampai 39, tetapi f(40) = 1681 = 41².
 - **Kedalaman:** Diskusi kontra contoh pada pola palsu, dengan perhitungan langsung.
+- **Istilah dan definisi:** Generalisasi dari sampel kecil.
 - **Notasi:** f(n) sebagai penanda ekspresi pola, bukan fungsi formal.
+- **Persamaan atau metode:** Verifikasi pola dengan contoh tambahan sebelum menyatakan rumus.
 - **Asumsi dan batas:** Pola dianggap sah hanya setelah dibuktikan secara umum atau diuji di luar kasus yang dipakai untuk menebak.
+- **Contoh penerapan:** Barisan 2, 4, 8 dapat diduga sebagai 2ⁿ, tetapi perlu diuji dengan suku berikutnya.
 - **Kesalahan umum:** Menganggap pola yang cocok untuk beberapa nilai pasti berlaku untuk semua nilai.
 - **Keterkaitan:** Subbab C dan Bab 13 Subbab B.
 
@@ -1175,8 +1385,11 @@
 - **Tujuan:** Pembaca menetapkan arti variabel, satuan, dan domain sebelum menulis ekspresi model.
 - **Cakupan:** Contoh x = jumlah kilogram beras dan p = panjang dalam meter; domain bilangan tak negatif bila besarnya tidak boleh negatif.
 - **Kedalaman:** Prosedur tiga langkah, yaitu definisi, satuan, dan domain, dengan contoh.
+- **Istilah dan definisi:** Variabel model, satuan, dan domain model.
 - **Notasi:** Keterangan variabel ditulis dalam kalimat “misalkan”.
+- **Persamaan atau metode:** Tulis definisi variabel lengkap dengan satuan dan domainnya.
 - **Asumsi dan batas:** Satuan harus konsisten. Konversi satuan dinyatakan secara eksplisit.
+- **Contoh penerapan:** t adalah waktu dalam jam dengan t ≥ 0.
 - **Kesalahan umum:** Menulis model tanpa menyatakan arti variabel; mencampur satuan cm dan m.
 - **Keterkaitan:** Bab 1 Subbab A dan Bab 3.
 
@@ -1189,8 +1402,11 @@
 - **Tujuan:** Pembaca menyusun ekspresi biaya total dari biaya tetap dan biaya per unit.
 - **Cakupan:** Biaya total C = 5.000x + 20.000 untuk x unit dengan biaya per unit Rp5.000 dan biaya tetap Rp20.000; pendapatan R = harga × jumlah unit.
 - **Kedalaman:** Penyusunan model dan interpretasi arti koefisien dan konstanta.
+- **Istilah dan definisi:** Biaya tetap, biaya variabel, dan pendapatan.
 - **Notasi:** C untuk biaya, R untuk pendapatan, x untuk jumlah unit.
+- **Persamaan atau metode:** Model linear C = a + bx, dengan a biaya tetap dan b biaya per unit.
 - **Asumsi dan batas:** Biaya per unit tetap. Diskon bertingkat tidak dibahas.
+- **Contoh penerapan:** C = 20.000 + 5.000x untuk x unit.
 - **Kesalahan umum:** Mengalikan biaya tetap dengan jumlah unit; menulis biaya total sebagai 5.000 + 20.000x.
 - **Keterkaitan:** Bab 2 Subbab D (konstanta) dan Bab 4 (evaluasi).
 
@@ -1203,8 +1419,11 @@
 - **Tujuan:** Pembaca menyusun ekspresi luas dan keliling dari ukuran yang saling bergantung.
 - **Cakupan:** Jika p = l + 4, luas L = l(l + 4) = l² + 4l dan keliling K = 2(l + p) = 4l + 8.
 - **Kedalaman:** Penerjemahan dari uraian ke model satu variabel, dengan pengecekan memakai nilai numerik.
+- **Istilah dan definisi:** Keliling dan luas bangun sederhana.
 - **Notasi:** L untuk luas, K untuk keliling, l untuk lebar, dan p untuk panjang.
+- **Persamaan atau metode:** Susun dua hubungan dari bangun, lalu selesaikan untuk satu variabel.
 - **Asumsi dan batas:** Ukuran bernilai positif. Hanya bangun datar sederhana.
+- **Contoh penerapan:** Persegi panjang dengan p = 2l dan keliling 36 menghasilkan l = 6 dan p = 12.
 - **Kesalahan umum:** Menulis luas sebagai l + p; lupa mengganti p dengan ekspresi dalam l.
 - **Keterkaitan:** Bab 3 Subbab D dan Bab 7 Subbab B.
 
@@ -1217,8 +1436,11 @@
 - **Tujuan:** Pembaca memeriksa model dengan nilai uji, satuan, dan tanda untuk menemukan kesalahan sebelum model dipakai.
 - **Cakupan:** Nilai uji seperti x = 0 atau x = 1; kesesuaian satuan, misalnya meter ditambah meter; tanda besaran yang tidak boleh negatif.
 - **Kedalaman:** Prosedur tiga langkah dengan contoh model biaya dan model luas.
+- **Istilah dan definisi:** Nilai uji, satuan, dan tanda hasil.
 - **Notasi:** Nilai uji dinyatakan eksplisit.
+- **Persamaan atau metode:** Substitusi nilai uji ke model, lalu cek satuan dan tanda.
 - **Asumsi dan batas:** Pemeriksaan ini tidak membuktikan model benar secara empiris. Validasi terhadap data nyata berada di luar buku ini.
+- **Contoh penerapan:** Model L = 2s² dengan s = 3 cm menghasilkan 18 cm².
 - **Kesalahan umum:** Menjumlahkan besaran berbeda satuan; menganggap model benar karena tampak rapi.
 - **Keterkaitan:** Bab 13 Subbab B dan Subbab E.
 
@@ -1231,8 +1453,11 @@
 - **Tujuan:** Pembaca mengenali model yang menghasilkan nilai di luar domain praktis, lalu membatasi domainnya.
 - **Cakupan:** Sisa stok S = 100 − 12x menjadi negatif untuk x > 8,33; karena x harus bilangan bulat tak negatif, domain praktisnya adalah bilangan bulat x dari 0 sampai 8.
 - **Kedalaman:** Analisis domain praktis dan interpretasi batas pada konteks.
+- **Istilah dan definisi:** Domain praktis dan hasil negatif.
 - **Notasi:** Domain dinyatakan sebagai himpunan bilangan bulat tak negatif yang memenuhi syarat.
+- **Persamaan atau metode:** Tolak nilai di luar domain praktis dan nyatakan alasannya.
 - **Asumsi dan batas:** Domain praktis ditetapkan oleh konteks, bukan oleh aljabar saja.
+- **Contoh penerapan:** Jumlah orang −3 ditolak; 2,5 orang ditolak jika jumlah harus bilangan bulat.
 - **Kesalahan umum:** Melaporkan nilai negatif sebagai hasil fisik; mengabaikan batas domain praktis.
 - **Keterkaitan:** Bab 4 Subbab E dan Bab 10 Subbab C.
 
