@@ -13518,7 +13518,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 4: Automorfisme lapangan dan aksi pada akar</strong></summary>
+<summary><strong>Bab 4: Automorfisme medan dan aksi pada akar</strong></summary>
 
 **Fokus bab:** Automorfisme medan yang membiarkan medan dasar tetap dan cara automorfisme memetakan akar polinomial.
 
@@ -13635,7 +13635,7 @@
 - **Asumsi dan batas:** K/F adalah ekstensi medan.
 - **Contoh penerapan:** Komposisi dua automorfisme pada Q(√2) dengan σ(√2) = −√2 memberi identitas.
 - **Kesalahan umum:** Menganggap Gal(K/F) mencakup semua automorfisme K tanpa syarat membiarkan F tetap.
-- **Keterkaitan:** Subbab A di bab ini untuk definisi automorfisme. Buku 11 Bab 4 untuk definisi subgrup.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk definisi automorfisme. Buku 11 Bab 4 untuk definisi subgrup.
 
 </details>
 
@@ -13883,10 +13883,10 @@
 </details>
 
 <details>
-<summary><strong>E. Kasus batas: polinomial yang sudah terpecah</strong></summary>
+<summary><strong>E. Kasus batas: polinomial terpecah dan grup Galois trivial</strong></summary>
 
 **Brief:**
-- **Tujuan:** Mengenali medan pemisah yang sama dengan medan dasar untuk polinomial yang sudah terpecah.
+- **Tujuan:** Mengenali grup Galois trivial ketika polinomial sudah terpecah atas medan dasar.
 - **Cakupan:** Jika f = (x − 2)(x + 2) atas Q, medan pemisahnya Q dengan derajat 1.
 - **Kedalaman:** Medan pemisah x² − 4 atas Q adalah Q karena akar 2 dan −2 sudah berada di Q.
 - **Istilah dan definisi:** Kasus ini menunjukkan bahwa ekstensi tidak diperlukan ketika semua akar rasional.
@@ -14019,7 +14019,7 @@
 - **Asumsi dan batas:** K/F Galois berhingga dan G = Gal(K/F).
 - **Contoh penerapan:** Subgrup {id}, tiga subgrup berorde dua, dan G sendiri memberi lima subgrup yang berkorespondensi dengan kelima medan antara.
 - **Kesalahan umum:** Menganggap korespondensi berlaku untuk setiap ekstensi berhingga tanpa syarat Galois.
-- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 6 buku ini untuk ekstensi inseparabel.
+- **Keterkaitan:** Bab 8 buku ini, Subbab B untuk medan tetap. Bab 6 buku ini untuk ekstensi inseparabel.
 
 </details>
 
@@ -14064,7 +14064,7 @@
 - **Tujuan:** Menjelaskan bahwa medan antara E atas F bersifat Galois jika dan hanya jika Gal(K/E) normal dalam G.
 - **Cakupan:** E/F Galois jika dan hanya jika Gal(K/E) ⊲ Gal(K/F); dalam kasus itu Gal(E/F) ≅ Gal(K/F) / Gal(K/E).
 - **Kedalaman:** Dalam S₃ dari x³ − 2, subgrup berorde dua tidak normal, dan medan tetapnya Q(∛2) tidak Galois atas Q.
-- **Istilah dan definisi:** Subgrup normal menentukan grup faktor yang sesuai dengan ekstensi medan antara.
+- **Istilah dan definisi:** Subgrup normal menentukan grup hasil bagi yang sesuai
 - **Notasi:** ⊲ menyatakan subgrup normal.
 - **Persamaan atau metode:** Periksa apakah gHg⁻¹ = H untuk setiap g dalam grup, lalu simpulkan normalitas medan antara.
 - **Asumsi dan batas:** K/F Galois dan E medan antara.
@@ -14082,7 +14082,7 @@
 - **Cakupan:** Jika Gal(K/F) = {id}, maka K = F dan korespondensi hanya memuat satu medan antara.
 - **Kedalaman:** Untuk K/F dengan [K : F] = 1, hanya F = K yang tersedia.
 - **Istilah dan definisi:** Kasus ini memperlihatkan bahwa korespondensi dapat tereduksi menjadi satu titik.
-- **Notasi:** {id} menyatakan grup trivial yang hanya berisi identitas.
+- **Notasi:** Gal(K/K) = {id} menyatakan grup Galois trivial dari ekstensi K/K.
 - **Persamaan atau metode:** Periksa derajat [K : F], lalu bandingkan dengan jumlah medan antara.
 - **Asumsi dan batas:** K/F Galois dengan derajat 1.
 - **Contoh penerapan:** Untuk K = Q, medan antara hanya Q dan subgrup hanya {id}.
@@ -14845,7 +14845,7 @@
 - **Istilah dan definisi:** Grup simetri adalah contoh utama grup nonabelian untuk n ≥ 3.
 - **Notasi:** Sₙ menyatakan grup semua permutasi pada n unsur.
 - **Persamaan atau metode:** Hitung semua bijeksi untuk n kecil, lalu periksa tertutup terhadap komposisi.
-- **Asumsi dan batas:** n bilangan bulat positif.
+- **Asumsi dan batas:** n ≥ 1 adalah bilangan asli yang menentukan banyak unsur himpunan {1, ⋯, n}.
 - **Contoh penerapan:** Pada S₃, komposisi transposisi (1 2) dan (2 3) menghasilkan 3-siklus.
 - **Kesalahan umum:** Menganggap Sₙ abelian karena himpunannya terbatas.
 - **Keterkaitan:** Bab 6 buku ini untuk notasi siklus. Buku 10 Bab 5 untuk grup Galois sebagai grup simetri.
@@ -15054,7 +15054,7 @@
 - **Istilah dan definisi:** Pusat mengukur seberapa jauh grup dari sifat abelian.
 - **Notasi:** Z(G) menyatakan pusat grup G.
 - **Persamaan atau metode:** Periksa setiap elemen terhadap semua elemen lain, lalu kumpulkan yang lolos.
-- **Asumsi dan batas:** G adalah grup dengan operasi ∗ yang sudah didefinisikan.
+- **Asumsi dan batas:** G adalah grup yang sudah terdefinisi, dan pusat Z(G) diambil dari elemen G tersebut.
 - **Contoh penerapan:** Untuk grup abelian, Z(G) = G karena semua elemen sudah saling komutatif.
 - **Kesalahan umum:** Menganggap pusat grup selalu berukuran lebih dari satu.
 - **Keterkaitan:** Bab 1 buku ini, Subbab C untuk grup abelian. Bab 9 buku ini untuk subgrup normal.
@@ -15165,7 +15165,7 @@
 - **Cakupan:** ord(e) = 1 dan ⟨e⟩ = {e}. Dalam V₄, setiap elemen nonidentitas berorde dua sehingga V₄ bukan siklik.
 - **Kedalaman:** Dalam V₄ = Z₂ × Z₂, subgrup siklik terbesar hanya berukuran dua.
 - **Istilah dan definisi:** Kasus ini menunjukkan bahwa tidak semua grup dapat dibangkitkan oleh satu elemen.
-- **Notasi:** V₄ menyatakan grup Klein berorde empat.
+- **Notasi:** V₄ dipakai sebagai contoh grup berorde empat yang tidak siklik.
 - **Persamaan atau metode:** Periksa orde setiap elemen, lalu bandingkan dengan ukuran grup.
 - **Asumsi dan batas:** G memiliki empat elemen dan tidak ada yang berorde empat.
 - **Contoh penerapan:** Untuk V₄ = {e, a, b, ab} dengan a² = b² = e, ukuran ⟨a⟩ adalah dua.
@@ -15323,7 +15323,7 @@
 - **Cakupan:** |aH| = |H| karena h ↦ a ∗ h adalah bijeksi dari H ke aH, dan [G : H] adalah jumlah koset kiri.
 - **Kedalaman:** Untuk H = 2Z dalam Z, [Z : 2Z] = 2 karena ada dua koset: 2Z dan 1 + 2Z.
 - **Istilah dan definisi:** Indeks membantu mengukur seberapa besar subgrup dibandingkan grup induknya.
-- **Notasi:** [G : H] menyatakan indeks subgrup H dalam G.
+- **Notasi:** [G : H] menyatakan banyaknya koset kiri yang berbeda dari H dalam G.
 - **Persamaan atau metode:** Hitung ukuran satu koset, lalu bagi ukuran grup dengan ukuran koset untuk memperoleh indeks.
 - **Asumsi dan batas:** G berhingga atau tak hingga dengan H subgrup.
 - **Contoh penerapan:** Untuk Z₈ dengan H = {0, 4}, |H| = 2 dan [Z₈ : H] = 4.
@@ -15402,7 +15402,7 @@
 - **Cakupan:** Untuk a ∈ G berhingga, ord(a) = |⟨a⟩| dan ⟨a⟩ subgrup G, sehingga ord(a) membagi |G|.
 - **Kedalaman:** Dalam S₄ berorde 24, elemen berorde 3 atau 4 mungkin ada, tetapi elemen berorde 5 tidak mungkin ada.
 - **Istilah dan definisi:** Konsekuensi ini sering dipakai untuk menolak kemungkinan struktur grup.
-- **Notasi:** ord(a) menyatakan orde elemen a.
+- **Notasi:** ord(a) menyatakan banyaknya pangkat berbeda dari a, yaitu |⟨a⟩|.
 - **Persamaan atau metode:** Hitung ord(a), lalu periksa apakah membagi |G|.
 - **Asumsi dan batas:** G adalah grup berhingga dengan operasi yang diberikan.
 - **Contoh penerapan:** Dalam grup berorde 15, elemen berorde 2 tidak mungkin ada karena 2 tidak membagi 15.
@@ -15458,7 +15458,7 @@
 - **Asumsi dan batas:** G = A₄ berhingga dengan |G| = 12.
 - **Contoh penerapan:** Subgrup A₄ yang diketahui berorde 1, 2, 3, 4, dan 12, tetapi tidak ada berorde 6.
 - **Kesalahan umum:** Menganggap setiap pembagi |G| selalu memiliki subgrup terkait.
-- **Keterkaitan:** Subbab A di bab ini untuk teorema. Subbab E di bab ini untuk kasus batas.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 9 buku ini, Subbab E untuk kasus batas subgrup nonnormal.
 
 </details>
 
@@ -15549,7 +15549,7 @@
 - **Cakupan:** Konjugasi (1 3)(1 2)(1 3)⁻¹ = (3 2) tidak berada dalam H, sehingga H tidak normal.
 - **Kedalaman:** Karena H tidak normal, koset kiri dan kanannya berbeda dan H tidak membentuk grup hasil bagi.
 - **Istilah dan definisi:** Kasus ini menunjukkan bahwa tidak semua subgrup dapat dipakai untuk membentuk grup hasil bagi.
-- **Notasi:** H menyatakan subgrup {e, (1 2)} dari S₃.
+- **Notasi:** H menyatakan subgrup {e, (1 2)} dari S₃ yang diperiksa normalitasnya.
 - **Persamaan atau metode:** Hitung konjugasi satu elemen H dengan elemen lain, lalu cek apakah hasilnya masih di H.
 - **Asumsi dan batas:** H subgrup S₃ dengan dua elemen.
 - **Contoh penerapan:** Hasil konjugasi (3 2) adalah transposisi lain sehingga berada di luar H.
@@ -15675,7 +15675,7 @@
 - **Istilah dan definisi:** Isomorfisme menyatakan bahwa dua grup memiliki struktur yang sama walaupun unsurnya berbeda.
 - **Notasi:** ≅ menyatakan relasi isomorfik antara dua grup.
 - **Persamaan atau metode:** Periksa homomorfisme, lalu periksa injektivitas dan surjektivitas.
-- **Asumsi dan batas:** G dan H grup dengan operasi masing-masing.
+- **Asumsi dan batas:** G dan H adalah grup yang ingin dibandingkan strukturnya.
 - **Contoh penerapan:** φ: ℤ₃ → ℤ₃ dengan φ(x) = 2x adalah homomorfisme dan bijektif, sehingga ℤ₃ ≅ ℤ₃ melalui φ.
 - **Kesalahan umum:** Menganggap setiap homomorfisme bijektif tidak memerlukan pemeriksaan homomorfisme.
 - **Keterkaitan:** Bab 10 buku ini, Subbab A untuk homomorfisme. Bab 12 buku ini untuk isomorfisme dari homomorfisme surjektif.
@@ -15779,7 +15779,7 @@
 </details>
 
 <details>
-<summary><strong>B. Contoh tanda permutasi</strong></summary>
+<summary><strong>B. Contoh tanda permutasi pada teorema isomorfisme</strong></summary>
 
 **Brief:**
 - **Tujuan:** Menerapkan teorema pada homomorfisme tanda sign: Sₙ → {1, −1} untuk n ≥ 2.
@@ -15842,7 +15842,7 @@
 - **Asumsi dan batas:** φ homomorfisme dari G ke H dengan semua hasilnya identitas.
 - **Contoh penerapan:** Untuk G = Z₃ dan φ trivial, ker φ = Z₃ dan Z₃/Z₃ memiliki satu elemen.
 - **Kesalahan umum:** Menganggap homomorfisme trivial tidak termasuk dalam teorema.
-- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 4 buku ini, Subbab E untuk kasus trivial.
+- **Keterkaitan:** Bab 9 buku ini, Subbab B untuk kernel sebagai subgrup normal. Bab 4 buku ini, Subbab E untuk grup trivial.
 
 </details>
 
@@ -15867,7 +15867,7 @@
 - **Istilah dan definisi:** Produk langsung menggabungkan dua struktur grup menjadi satu struktur baru.
 - **Notasi:** G × H menyatakan himpunan pasangan dari G dan H.
 - **Persamaan atau metode:** Operasikan setiap komponen secara terpisah, lalu gabungkan hasilnya sebagai pasangan.
-- **Asumsi dan batas:** G dan H grup dengan operasi masing-masing.
+- **Asumsi dan batas:** G dan H adalah grup, dan operasi produk dibentuk komponen demi komponen.
 - **Contoh penerapan:** Di Z₂ × Z₃, (1, 2) + (1, 2) = (0, 1).
 - **Kesalahan umum:** Menganggap produk langsung memerlukan kedua grup memiliki ukuran yang sama.
 - **Keterkaitan:** Subbab B di bab ini untuk contoh. Bab 1 buku ini, Subbab A untuk operasi komponen.
@@ -16057,7 +16057,7 @@
 - **Cakupan:** Jika grup G berorde empat memiliki elemen berorde empat, maka G ≅ Z₄; jika tidak, semua elemen nonidentitas berorde dua dan G ≅ V₄.
 - **Kedalaman:** Grup berorde empat selalu abelian, sehingga klasifikasi cukup membedakan Z₄ dan V₄.
 - **Istilah dan definisi:** Klasifikasi ini memperlihatkan bagaimana invarian orde elemen membagi grup ke dalam kelas.
-- **Notasi:** V₄ menyatakan grup Klein berorde empat.
+- **Notasi:** V₄ menyatakan kelas grup berorde empat yang setiap elemen nonidentitasnya berorde dua.
 - **Persamaan atau metode:** Periksa orde setiap elemen, lalu tentukan apakah ada elemen berorde empat.
 - **Asumsi dan batas:** G adalah grup dengan tepat empat elemen.
 - **Contoh penerapan:** Dalam Z₄, elemen 1 berorde empat; dalam V₄, setiap elemen nonidentitas berorde dua.
@@ -16074,7 +16074,7 @@
 - **Cakupan:** Jika G berorde enam dan memiliki elemen berorde enam, maka G ≅ Z₆; jika tidak, G ≅ S₃.
 - **Kedalaman:** Klasifikasi ini mengandalkan teorema Lagrange dan pemeriksaan keberadaan elemen berorde enam atau tiga dan dua.
 - **Istilah dan definisi:** Hasilnya memberi kelas lengkap untuk orde enam, sehingga pembaca dapat menguji grup kecil dengan cepat.
-- **Notasi:** S₃ menyatakan grup simetri pada tiga unsur.
+- **Notasi:** S₃ menyatakan kelas grup berorde enam yang nonabelian, dengan tiga transposisi dan dua 3-siklus.
 - **Persamaan atau metode:** Periksa orde elemen dan keberadaan subgrup berorde tiga atau dua, lalu bandingkan dengan Z₆ dan S₃.
 - **Asumsi dan batas:** G grup berhingga dengan |G| = 6.
 - **Contoh penerapan:** Dalam Z₆ ada elemen berorde enam, sedangkan S₃ tidak memiliki elemen berorde enam.
