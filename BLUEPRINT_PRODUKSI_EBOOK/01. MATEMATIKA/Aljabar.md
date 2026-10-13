@@ -32,7 +32,7 @@
 
 **Capaian bab:** Pembaca dapat menentukan peran setiap lambang dalam sebuah ekspresi, menyebut domain variabelnya, dan membedakan ekspresi dari pernyataan.
 
-**Batas bab:** Hanya ekspresi dan lambangnya. Persamaan (pernyataan dengan tanda sama dengan) dibahas di Buku 02, dan fungsi formal dibahas di Buku 04.
+**Batas bab:** Hanya lambang, ekspresi, dan domain variabelnya. Kalimat yang bernilai benar atau salah, termasuk persamaan, dibahas di Buku 02, dan fungsi formal dibahas di Buku 04.
 
 <details>
 <summary><strong>A. Variabel sebagai wakil bilangan dan domainnya</strong></summary>
@@ -41,7 +41,7 @@
 - **Tujuan:** Pembaca memahami variabel sebagai lambang untuk nilai yang belum ditentukan atau dapat diganti dalam suatu himpunan nilai (domain).
 - **Cakupan:** Pengertian variabel; perbedaan variabel dengan bilangan tetap; domain umum (bilangan asli, bulat, rasional, dan real); contoh huruf yang sama dengan arti berbeda pada dua soal.
 - **Kedalaman:** Definisi dan contoh konseptual tanpa pembuktian formal. Setiap contoh wajib menyebut domain yang dipakai.
-- **Istilah dan definisi:** Variabel, domain, dan himpunan bilangan ℕ, ℤ, ℚ, ℝ.
+- **Istilah dan definisi:** Variabel adalah lambang huruf yang mewakili bilangan dari suatu himpunan yang disebut domain. Domain yang umum dipakai adalah ℕ (bilangan asli), ℤ (bilangan bulat), ℚ (bilangan rasional), dan ℝ (bilangan real).
 - **Notasi:** x, y, a, b sebagai variabel; ℕ, ℤ, ℚ, dan ℝ untuk himpunan bilangan asli, bulat, rasional, dan real.
 - **Persamaan atau metode:** Tetapkan domain lebih dulu, lalu nyatakan nilai variabel yang diizinkan.
 - **Asumsi dan batas:** Jika domain tidak disebut, bilangan real dipakai sebagai default dan asumsi itu dinyatakan.
@@ -58,7 +58,7 @@
 - **Tujuan:** Pembaca dapat membaca setiap lambang operasi (+, −, ×, ÷, /, pangkat) dan memahami fungsi tanda kurung sebagai pengelompokan.
 - **Cakupan:** Perkalian implisit (ab, 2x); garis pecahan sebagai pembagian; tanda kurung; pangkat sebagai singkatan perkalian berulang.
 - **Kedalaman:** Penjelasan konvensi penulisan dengan pasangan contoh yang artinya berbeda, misalnya 2x dan 2 + x.
-- **Istilah dan definisi:** Lambang operasi, tanda kurung, dan pangkat.
+- **Istilah dan definisi:** Lambang operasi adalah simbol seperti +, −, ×, ÷, dan pangkat yang menyatakan tindakan pada bilangan. Tanda kurung adalah pasangan ( ) yang menentukan bagian ekspresi yang dihitung lebih dulu.
 - **Notasi:** a·b, ab, a × b, dan a/b atau bentuk pecahan; aⁿ untuk pangkat bilangan asli n.
 - **Persamaan atau metode:** Baca ekspresi dari kurung terdalam ke luar, lalu terapkan konvensi perkalian implisit.
 - **Asumsi dan batas:** Konvensi perkalian implisit berlaku selama tidak ada ambiguitas. Urutan operasi dibahas di Bab 5.
@@ -75,7 +75,7 @@
 - **Tujuan:** Pembaca dapat membedakan ekspresi, yang memiliki nilai, dari pernyataan, yang bernilai benar atau salah.
 - **Cakupan:** Ekspresi tanpa tanda sama dengan (misalnya 3x + 2); pernyataan bersyarat (misalnya 3x + 2 = 8, yang belum tentu benar); pernyataan numerik yang sudah pasti benar atau salah (misalnya 2 + 2 = 4).
 - **Kedalaman:** Klasifikasi dengan contoh. Pengenalan istilah saja, tanpa analisis logika formal.
-- **Istilah dan definisi:** Ekspresi, pernyataan, nilai kebenaran, dan relasi kesamaan =.
+- **Istilah dan definisi:** Ekspresi adalah rangkaian bilangan, variabel, dan operasi yang tidak memuat relasi benar atau salah. Pernyataan adalah kalimat matematika yang bernilai benar atau salah. Tanda = menghubungkan dua ekspresi dan menyatakan bahwa keduanya bernilai sama.
 - **Notasi:** E(x) untuk ekspresi dalam variabel x; tanda = sebagai relasi kesamaan dalam pernyataan.
 - **Persamaan atau metode:** Tentukan apakah kalimat memiliki nilai atau memiliki nilai benar dan salah.
 - **Asumsi dan batas:** Kesetaraan dua ekspresi dibahas di Bab 13. Penyelesaian persamaan dibahas di Buku 02.
@@ -92,7 +92,7 @@
 - **Tujuan:** Pembaca dapat menentukan peran setiap huruf dalam ekspresi yang memuat lebih dari satu huruf.
 - **Cakupan:** Konstanta numerik; konstanta bernama yang nilainya tetap dalam satu soal; variabel yang bebas diganti; parameter yang dinyatakan tetap tetapi tidak ditentukan nilainya.
 - **Kedalaman:** Klasifikasi peran pada ekspresi seperti 2ax + b. Pada contoh ini a dan b diperlakukan sebagai parameter, dan x sebagai variabel.
-- **Istilah dan definisi:** Variabel bebas, parameter, dan konstanta.
+- **Istilah dan definisi:** Variabel bebas adalah lambang yang nilainya dapat dipilih dari domain. Parameter adalah lambang yang nilainya tetap dalam satu soal tetapi dapat berbeda antar soal. Konstanta adalah lambang dengan nilai tetap yang sudah diketahui.
 - **Notasi:** Huruf x dan y sebagai variabel; a, b, dan c sebagai parameter bila dinyatakan di awal soal.
 - **Persamaan atau metode:** Tentukan peran setiap huruf: variabel yang berubah, parameter yang tetap dalam satu soal, dan konstanta universal.
 - **Asumsi dan batas:** Peran setiap huruf wajib dinyatakan di awal. Jika tidak dinyatakan, huruf dianggap variabel.
@@ -109,7 +109,7 @@
 - **Tujuan:** Pembaca dapat mendeteksi perubahan arti sebuah lambang ketika konteksnya berubah.
 - **Cakupan:** Tanda minus sebagai operasi biner (5 − x) dan sebagai tanda negatif (−5); huruf x sebagai variabel dan sebagai nama objek; lambang yang mirip secara visual, misalnya 0 dan O, serta 1 dan l.
 - **Kedalaman:** Diagnostik kesalahan baca dengan contoh. Tidak membahas notasi formal teori himpunan.
-- **Istilah dan definisi:** Homonim lambang dan konteks makna.
+- **Istilah dan definisi:** Homonim lambang adalah satu lambang yang dipakai untuk dua arti berbeda, sehingga arti yang benar harus ditentukan dari konteks kalimat atau soal.
 - **Notasi:** −5 (bilangan negatif) berbeda dengan 5 − x (pengurangan); x sebagai variabel dibedakan dari x sebagai nama titik bila konteksnya berbeda.
 - **Persamaan atau metode:** Periksa konteks soal sebelum menentukan arti sebuah lambang.
 - **Asumsi dan batas:** Konvensi penulisan berlaku dalam satu dokumen. Setiap contoh wajib menyebut konteksnya.
@@ -137,7 +137,7 @@
 - **Tujuan:** Pembaca dapat memisahkan ekspresi menjadi suku berdasarkan tanda + dan − pada tingkat pengelompokan paling luar.
 - **Cakupan:** Suku sebagai bagian yang dipisahkan oleh + dan −; tanda ikut melekat pada suku; ekspresi dengan satu, dua, atau banyak suku.
 - **Kedalaman:** Identifikasi bertahap. Contoh 4x² − 3x + 9 memiliki tiga suku; pada 2(x + 1) − 5 terdapat dua suku di tingkat luar.
-- **Istilah dan definisi:** Suku, tanda suku, dan pemisah suku.
+- **Istilah dan definisi:** Suku adalah bagian ekspresi yang dipisahkan oleh tanda tambah atau tanda kurang pada tingkat paling luar. Tanda suku adalah + atau − yang melekat di depan suku tersebut.
 - **Notasi:** Suku ditulis dengan tanda yang melekat, misalnya +3x dan −5.
 - **Persamaan atau metode:** Pisahkan ekspresi pada tanda + dan − di tingkat teratas.
 - **Asumsi dan batas:** Suku dihitung pada tingkat paling luar. Isi kurung belum dipecah sebelum kurung diuraikan (Bab 6 dan Bab 7).
@@ -154,7 +154,7 @@
 - **Tujuan:** Pembaca dapat menyebut koefisien setiap suku, termasuk saat koefisien tidak tertulis, bernilai negatif, atau berupa pecahan.
 - **Cakupan:** Koefisien sebagai faktor numerik suku; koefisien 1 dan −1 yang tidak tertulis; koefisien pecahan, misalnya a/3 dan (1/3)a.
 - **Kedalaman:** Latihan identifikasi dengan sepuluh bentuk. Penjelasan mengapa a/3 dan (1/3)a bernilai sama.
-- **Istilah dan definisi:** Koefisien, bagian numerik, dan bagian variabel.
+- **Istilah dan definisi:** Koefisien adalah bilangan yang dikalikan dengan bagian variabel dalam suku. Bagian numerik adalah bilangan pada suku, dan bagian variabel adalah variabel beserta pangkatnya.
 - **Notasi:** Pada 7x²y, koefisiennya 7 dan bagian variabelnya x²y. Pada −x, koefisiennya −1.
 - **Persamaan atau metode:** Pisahkan suku menjadi bilangan di depan dan bagian huruf.
 - **Asumsi dan batas:** Koefisien didefinisikan untuk suku yang sudah berbentuk hasil kali.
@@ -171,7 +171,7 @@
 - **Tujuan:** Pembaca membedakan faktor, yang dikalikan, dari suku, yang dijumlahkan.
 - **Cakupan:** Faktor dari hasil kali: pada 2(x + 3), faktornya adalah 2 dan (x + 3); pada 6x, faktornya adalah 2, 3, dan x.
 - **Kedalaman:** Penjelasan dengan contoh bentuk hasil kali dan bentuk jumlah yang berdampingan.
-- **Istilah dan definisi:** Faktor, hasil kali, dan faktor bersama.
+- **Istilah dan definisi:** Faktor adalah bilangan atau ekspresi yang dikalikan untuk membentuk hasil kali. Faktor bersama adalah faktor yang muncul pada setiap suku atau setiap bagian ekspresi.
 - **Notasi:** a·b untuk faktor; a + b untuk suku.
 - **Persamaan atau metode:** Tulis suku sebagai hasil kali faktor-faktornya, lalu cari faktor yang muncul pada semua suku.
 - **Asumsi dan batas:** Yang dibahas di sini adalah faktor yang tampak langsung. Faktorisasi sederhana dengan faktor persekutuan dibahas di Bab 7 Subbab C, dan faktorisasi lanjut di Buku 03.
@@ -188,7 +188,7 @@
 - **Tujuan:** Pembaca dapat membedakan suku konstanta, yang tidak memuat variabel, dari suku yang memuat variabel.
 - **Cakupan:** Konstanta numerik; suku yang koefisiennya nol; konstanta bernama yang nilainya ditetapkan dalam soal.
 - **Kedalaman:** Klasifikasi lima suku berbeda, termasuk 0x dan 7.
-- **Istilah dan definisi:** Konstanta dan variabel dalam suku.
+- **Istilah dan definisi:** Konstanta adalah suku yang tidak memuat variabel dan nilainya tetap. Variabel adalah lambang yang nilainya dapat berubah dalam domain.
 - **Notasi:** Konstanta ditulis tanpa huruf variabel. Pangkat nol variabel dibahas di Bab 11.
 - **Persamaan atau metode:** Tentukan bagian yang tetap dan bagian yang berubah pada setiap suku.
 - **Asumsi dan batas:** Hanya klasifikasi suku. Pangkat nol dan notasi x⁰ dibahas di Bab 11.
@@ -205,7 +205,7 @@
 - **Tujuan:** Pembaca dapat menangani ekspresi yang hasilnya nol, termasuk suku yang saling meniadakan.
 - **Cakupan:** Ekspresi bernilai nol; suku dengan koefisien nol; suku yang saling meniadakan, misalnya 3x − 3x.
 - **Kedalaman:** Diagnostik kasus dengan pengamatan langsung. Tidak membahas aksioma nol formal.
-- **Istilah dan definisi:** Ekspresi nol dan suku yang saling meniadakan.
+- **Istilah dan definisi:** Ekspresi nol adalah ekspresi yang bernilai nol untuk setiap nilai variabel dalam domain. Dua suku saling meniadakan jika jumlahnya nol, misalnya 3x dan −3x.
 - **Notasi:** 3x − 3x = 0 dan 0·x = 0.
 - **Persamaan atau metode:** Jumlahkan koefisien sejenis sampai hasilnya nol.
 - **Asumsi dan batas:** Bentuk nol dipakai sebagai hasil ekspresi. Pembagian dengan nol dibahas di Bab 10.
@@ -233,7 +233,7 @@
 - **Tujuan:** Pembaca memetakan kata “jumlah”, “selisih”, “hasil kali”, dan “hasil bagi” ke operasi yang tepat dengan urutan operand yang benar.
 - **Cakupan:** Pemetaan kata ke operator; “selisih a dan b” menjadi a − b, bukan b − a; “hasil bagi a oleh b” menjadi a/b.
 - **Kedalaman:** Latihan pemetaan dengan contoh bertahap.
-- **Istilah dan definisi:** Kata kunci operasi seperti tambah, kali, dan bagi.
+- **Istilah dan definisi:** Kata kunci operasi adalah kata dalam kalimat yang menunjukkan operasi. Misalnya “tambah” atau “jumlah” untuk +, “kali” atau “hasil kali” untuk ×, dan “bagi” atau “per” untuk ÷.
 - **Notasi:** a + b, a − b, ab, dan a/b dengan a dan b sebagai variabel.
 - **Persamaan atau metode:** Tetapkan variabel, lalu terjemahkan setiap kata kunci menjadi lambang operasi.
 - **Asumsi dan batas:** Kalimat yang ambigu harus diklarifikasi, dan asumsi yang dipilih dinyatakan secara eksplisit.
@@ -250,7 +250,7 @@
 - **Tujuan:** Pembaca dapat menerjemahkan “x dikurangi 5”, “5 dikurangi x”, “a kurang dari b”, dan “3 lebih dari x” secara berbeda sesuai urutannya.
 - **Cakupan:** Tiga pola frasa berurutan dengan dua operand; setiap pola diberi pasangan contoh.
 - **Kedalaman:** Tabel pasangan kalimat dan ekspresinya, dibaca langsung sebagai contoh.
-- **Istilah dan definisi:** Dikurangi, kurang dari, dan lebih dari.
+- **Istilah dan definisi:** Frasa “dikurangi” menulis a − b untuk “a dikurangi b”. Frasa “kurang dari” membalik urutan, sehingga “a kurang dari b” ditulis b − a. Frasa “lebih dari” mengikuti urutan biasa, yaitu “a lebih dari b” ditulis a − b.
 - **Notasi:** “x dikurangi 5” menjadi x − 5; “5 dikurangi x” menjadi 5 − x; “a kurang dari b” menjadi b − a; “3 lebih dari x” menjadi x + 3.
 - **Persamaan atau metode:** Ingat urutan terbalik pada frasa kurang dari.
 - **Asumsi dan batas:** Hanya frasa dengan dua operand. Frasa bertingkat dibahas di Subbab E.
@@ -267,7 +267,7 @@
 - **Tujuan:** Pembaca dapat menerjemahkan persentase sebagai pecahan dengan penyebut 100 dan perubahan relatif sebagai faktor pengali.
 - **Cakupan:** “p persen dari n” menjadi (p/100)·n; “naik p persen dari n” menjadi (1 + p/100)·n; “turun p persen dari n” menjadi (1 − p/100)·n.
 - **Kedalaman:** Penurunan singkat dari definisi persen, lalu contoh dengan 15 persen dan 20 persen.
-- **Istilah dan definisi:** Persentase, perubahan relatif, dan faktor pengali.
+- **Istilah dan definisi:** Persentase adalah bagian per seratus, ditulis p% = p/100. Perubahan relatif adalah selisih nilai baru dan nilai lama dibagi nilai lama. Faktor pengali adalah bilangan yang mengalikan nilai awal untuk memperoleh nilai baru.
 - **Notasi:** p/100 untuk persen; a : b untuk perbandingan dengan penulisan pecahan a/b bila diperlukan.
 - **Persamaan atau metode:** Ubah persen menjadi desimal, lalu kalikan dengan basisnya.
 - **Asumsi dan batas:** Persentase selalu dihitung terhadap basis yang disebut dalam soal. Bunga majemuk tidak dibahas.
@@ -284,7 +284,7 @@
 - **Tujuan:** Pembaca dapat menerjemahkan uraian bangun datar sederhana menjadi ekspresi dengan satuan yang konsisten.
 - **Cakupan:** Keliling persegi panjang 2(p + l); luas persegi s²; luas persegi panjang p·l; kalimat “lebarnya setengah panjangnya” menjadi l = p/2.
 - **Kedalaman:** Penerjemahan dari uraian verbal. Rumus geometri tidak diturunkan.
-- **Istilah dan definisi:** Satuan dan besaran geometri sederhana.
+- **Istilah dan definisi:** Satuan adalah ukuran standar yang menyertai bilangan, misalnya cm atau m². Besaran geometri sederhana adalah ukuran panjang, keliling, atau luas yang dinyatakan dengan variabel dan satuan.
 - **Notasi:** p untuk panjang, l untuk lebar, s untuk sisi; satuan (cm, m) ditulis bila diperlukan.
 - **Persamaan atau metode:** Tulis satuan di setiap besaran dan konversikan bila diperlukan.
 - **Asumsi dan batas:** Ukuran bernilai positif. Bangun lengkung tidak dibahas.
@@ -301,7 +301,7 @@
 - **Tujuan:** Pembaca dapat mengenali frasa yang harus dikelompokkan dengan tanda kurung dan menerjemahkannya tanpa mengubah arti.
 - **Cakupan:** “setengah dari jumlah a dan b” menjadi (a + b)/2; “jumlah setengah a dan b” menjadi a/2 + b; “dua kali selisih a dan b” menjadi 2(a − b).
 - **Kedalaman:** Diagnostik kesalahan dengan pasangan kalimat yang mirip tetapi artinya berbeda.
-- **Istilah dan definisi:** Kalimat berlapis dan tanda kurung yang wajib.
+- **Istilah dan definisi:** Kalimat berlapis adalah kalimat yang memuat beberapa operasi bertingkat. Tanda kurung wajib dipakai agar urutan yang dimaksud tidak berubah.
 - **Notasi:** (a + b)/2 dibandingkan dengan a/2 + b; 2(a − b) dibandingkan dengan 2a − b.
 - **Persamaan atau metode:** Pecah kalimat menjadi bagian kecil, lalu gabungkan dengan kurung.
 - **Asumsi dan batas:** Kalimat dianggap tidak ambigu. Jika ambigu, penafsiran dinyatakan secara tertulis.
@@ -329,7 +329,7 @@
 - **Tujuan:** Pembaca dapat mengganti variabel dengan bilangan dan menulis hasilnya dengan tanda kurung yang benar.
 - **Cakupan:** Substitusi bilangan positif, negatif, dan pecahan. Contoh: untuk 3x² − x dengan x = −2, hasilnya 3(−2)² − (−2) = 12 + 2 = 14.
 - **Kedalaman:** Langkah demi langkah pada empat contoh, dengan setiap tanda kurung ditulis eksplisit.
-- **Istilah dan definisi:** Substitusi dan nilai numerik.
+- **Istilah dan definisi:** Substitusi adalah penggantian variabel dengan nilai tertentu dari domain. Nilai numerik adalah hasil perhitungan ekspresi setelah semua variabel digantikan dengan bilangan.
 - **Notasi:** E(−2) untuk nilai ekspresi E pada x = −2; (−2)² berbeda dengan −2².
 - **Persamaan atau metode:** Ganti variabel dengan tanda kurung, lalu hitung sesuai urutan operasi.
 - **Asumsi dan batas:** Nilai pengganti berasal dari domain yang disebut. Substitusi ke fungsi formal dibahas di Buku 04.
@@ -346,7 +346,7 @@
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan beberapa variabel sekaligus tanpa melewatkan salah satu variabel.
 - **Cakupan:** Substitusi serentak. Contoh: 2a − 3b untuk a = 4 dan b = −1 menghasilkan 8 + 3 = 11. Contoh lain: a²b untuk a = −3 dan b = 2 menghasilkan 18.
 - **Kedalaman:** Enam kasus latihan, termasuk kasus ketika dua variabel memiliki nilai sama.
-- **Istilah dan definisi:** Ekspresi dengan dua variabel dan pasangan nilai.
+- **Istilah dan definisi:** Pasangan nilai adalah dua bilangan (x, y) yang dipakai untuk menggantikan dua variabel dalam satu ekspresi. Setiap pasangan nilai menghasilkan satu nilai numerik.
 - **Notasi:** E(a, b) untuk ekspresi dengan dua variabel.
 - **Persamaan atau metode:** Substitusi setiap variabel secara terpisah.
 - **Asumsi dan batas:** Setiap variabel menerima tepat satu nilai. Ekspresi yang masih memuat variabel setelah substitusi belum dievaluasi.
@@ -363,7 +363,7 @@
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi berpangkat dan berpecahan, serta memeriksa nilai penyebut sebelum menghitung.
 - **Cakupan:** (x + 1)/(x − 2) untuk x = 5 menghasilkan 6/3 = 2; untuk x = 2 penyebutnya nol sehingga ekspresi tidak terdefinisi.
 - **Kedalaman:** Contoh numerik dengan pemeriksaan penyebut sebelum penyederhanaan.
-- **Istilah dan definisi:** Pangkat dan pecahan dalam substitusi.
+- **Istilah dan definisi:** Pangkat adalah perkalian berulang dari satu basis. Substitusi ke pangkat dan pembilang pecahan harus memakai tanda kurung agar nilai yang dihitung tidak salah.
 - **Notasi:** “tidak terdefinisi” untuk penyebut nol; ≠ untuk tidak sama dengan.
 - **Persamaan atau metode:** Hitung pangkat sebelum pembagian, lalu cek penyebut.
 - **Asumsi dan batas:** Nilai yang membuat penyebut nol dikeluarkan dari domain. Perilaku mendekati nilai terlarang tidak dibahas.
@@ -380,7 +380,7 @@
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan kurung di dalam kurung secara berurutan dari bagian paling dalam.
 - **Cakupan:** Contoh 2(3x − 1) + x untuk x = 2 menghasilkan 2(5) + 2 = 12; penggunaan kurung siku [ ] sebagai tingkat luar.
 - **Kedalaman:** Evaluasi dari dalam ke luar dengan langkah tertulis.
-- **Istilah dan definisi:** Ekspresi bersarang dan urutan evaluasi.
+- **Istilah dan definisi:** Ekspresi bersarang adalah ekspresi yang memuat ekspresi lain di dalam tanda kurung. Urutan evaluasi adalah urutan dari bagian paling dalam ke bagian paling luar.
 - **Notasi:** Kurung biasa ( ) dan kurung siku [ ] untuk tingkat bersarang.
 - **Persamaan atau metode:** Evaluasi dari kurung terdalam ke luar.
 - **Asumsi dan batas:** Hanya evaluasi numerik. Penyederhanaan simbolik dibahas di Bab 6 sampai Bab 9.
@@ -397,7 +397,7 @@
 - **Tujuan:** Pembaca dapat menghindari kesalahan saat variabel bernilai negatif atau ketika nilainya membuat penyebut nol.
 - **Cakupan:** −x² untuk x = −3 menghasilkan −9, sedangkan (−x)² menghasilkan 9; 1/(x + 4) untuk x = −4 tidak terdefinisi.
 - **Kedalaman:** Diagnostik dengan kontras dua penulisan yang nilainya berbeda.
-- **Istilah dan definisi:** Tanda negatif dan penyebut nol.
+- **Istilah dan definisi:** Tanda negatif adalah lambang − di depan bilangan atau ekspresi. Penyebut nol adalah penyebut yang bernilai nol; pecahan dengan penyebut nol tidak terdefinisi.
 - **Notasi:** −x² berbeda dengan (−x)²; penyebut nol ditandai sebagai tidak terdefinisi.
 - **Persamaan atau metode:** Ganti dengan tanda kurung dan periksa penyebut sebelum menghitung.
 - **Asumsi dan batas:** Nilai pengganti ditetapkan sebelum evaluasi. Perilaku limit tidak dibahas.
@@ -425,7 +425,7 @@
 - **Tujuan:** Pembaca menerapkan urutan standar: kurung, pangkat, lalu perkalian dan pembagian dari kiri ke kanan, lalu penjumlahan dan pengurangan dari kiri ke kanan.
 - **Cakupan:** Ekspresi campuran numerik dan ekspresi dengan variabel.
 - **Kedalaman:** Penjelasan aturan dengan latihan bertahap. Asal-usul konvensi tidak dibahas.
-- **Istilah dan definisi:** Urutan operasi: kurung, pangkat, kali dan bagi, tambah dan kurang.
+- **Istilah dan definisi:** Urutan operasi adalah aturan yang menetapkan urutan kurung, pangkat, kali dan bagi dari kiri ke kanan, lalu tambah dan kurang dari kiri ke kanan.
 - **Notasi:** Langkah ditulis sebagai baris berurutan.
 - **Persamaan atau metode:** Kerjakan kurung, lalu pangkat, lalu kali dan bagi dari kiri, lalu tambah dan kurang dari kiri.
 - **Asumsi dan batas:** Konvensi ini berlaku untuk penulisan standar. Notasi khusus harus dinyatakan secara eksplisit.
@@ -442,7 +442,7 @@
 - **Tujuan:** Pembaca dapat menunjukkan bagaimana tanda kurung mengubah hasil, dan memakainya dengan sengaja.
 - **Cakupan:** 2 + 3·4 = 14 dibandingkan (2 + 3)·4 = 20; 8 − (3 + 2) = 3 dibandingkan 8 − 3 + 2 = 7.
 - **Kedalaman:** Contoh berpasangan dengan hasil setiap langkah.
-- **Istilah dan definisi:** Kurung bersarang.
+- **Istilah dan definisi:** Kurung bersarang adalah tanda kurung yang berada di dalam tanda kurung lain. Bagian paling dalam dihitung lebih dulu.
 - **Notasi:** Kurung biasa ( ) untuk pengelompokan; kurung siku [ ] hanya untuk tingkat bersarang.
 - **Persamaan atau metode:** Selesaikan kurung terdalam terlebih dahulu.
 - **Asumsi dan batas:** Kurung dihitung paling dulu. Penguraian kurung dibahas di Bab 6 dan Bab 7.
@@ -459,7 +459,7 @@
 - **Tujuan:** Pembaca dapat membedakan −2² dari (−2)², serta menerapkan pangkat sebelum perkalian.
 - **Cakupan:** 3·2² = 12 dibandingkan (3·2)² = 36; −2² = −4 dibandingkan (−2)² = 4; 2 + 3² = 11.
 - **Kedalaman:** Kontras langsung pada lima pasangan contoh.
-- **Istilah dan definisi:** Pangkat dan tanda negatif.
+- **Istilah dan definisi:** Pangkat berlaku sebelum tanda negatif kecuali ada tanda kurung, sehingga −x² berarti −(x²) dan tidak sama dengan (−x)².
 - **Notasi:** aⁿ sebagai pangkat dengan basis a; tanda kurung untuk basis negatif.
 - **Persamaan atau metode:** Pangkat dikerjakan sebelum tanda negatif kecuali ada kurung.
 - **Asumsi dan batas:** Pangkat bilangan asli. Pangkat nol dan negatif dibahas di Bab 11.
@@ -476,7 +476,7 @@
 - **Tujuan:** Pembaca memahami bahwa garis pecahan berfungsi seperti tanda kurung bagi pembilang dan penyebut.
 - **Cakupan:** (a + b)/c berbeda dengan a + b/c; a/(bc) berbeda dengan (a/b)·c; penulisan pecahan yang benar pada penyebut majemuk.
 - **Kedalaman:** Kontras dengan contoh numerik a = 6, b = 3, c = 3: (6 + 3)/3 = 3, sedangkan 6 + 3/3 = 7.
-- **Istilah dan definisi:** Garis pecahan sebagai pengelompokan.
+- **Istilah dan definisi:** Garis pecahan adalah lambang yang berfungsi sebagai pengelompokan. Pembilang dan penyebut dihitung sebagai satu kesatuan sebelum pembagian dilakukan.
 - **Notasi:** Garis pecahan “/” dan bentuk pecahan; kurung wajib pada penyebut majemuk.
 - **Persamaan atau metode:** Hitung pembilang dan penyebut secara terpisah sebelum dibagi.
 - **Asumsi dan batas:** Pecahan dianggap sebagai pembagian dua ekspresi. Syarat penyebut nol dibahas di Bab 10 dan Bab 12.
@@ -493,7 +493,7 @@
 - **Tujuan:** Pembaca dapat mengenali ekspresi yang ambigu dan meminta penulisan yang jelas sebelum menghitung.
 - **Cakupan:** 1/2x; a/b c; kurung yang hilang pada penulisan tangan; penggunaan tanda sama dengan berulang; konvensi “ab” sebagai perkalian.
 - **Kedalaman:** Diagnostik dengan contoh dan langkah klarifikasi. Tidak ada formalisasi tata bahasa.
-- **Istilah dan definisi:** Penulisan yang ambigu.
+- **Istilah dan definisi:** Penulisan yang ambigu adalah penulisan ekspresi yang dapat ditafsirkan lebih dari satu cara. Tanda kurung atau penjelasan diperlukan agar maknanya tunggal.
 - **Notasi:** (1/2)x berbeda dengan 1/(2x); penulisan yang diklarifikasi ditandai dengan kurung.
 - **Persamaan atau metode:** Tambahkan kurung untuk menghapus ambiguitas dan tulis arah operasi secara eksplisit.
 - **Asumsi dan batas:** Jika penulisan ambigu, kedua penafsiran ditulis dan satu dipilih secara eksplisit di awal.
@@ -521,7 +521,7 @@
 - **Tujuan:** Pembaca dapat menentukan kapan dua suku sejenis, yaitu ketika bagian variabel dan pangkatnya sama.
 - **Cakupan:** 3x dan 5x sejenis; 3x dan 3x² tidak sejenis; 2xy dan 5yx sejenis; 4a dan 4b tidak sejenis.
 - **Kedalaman:** Klasifikasi pasangan suku. Urutan penulisan variabel dalam hasil kali tidak mengubah jenis suku.
-- **Istilah dan definisi:** Suku sejenis: variabel dan pangkat yang sama.
+- **Istilah dan definisi:** Suku sejenis adalah dua suku yang memiliki bagian variabel yang sama, yaitu variabel dan pangkatnya sama.
 - **Notasi:** Bagian variabel dibandingkan sebagai himpunan huruf beserta pangkatnya, misalnya x², xy.
 - **Persamaan atau metode:** Periksa variabel dan pangkat sebelum menggabungkan suku.
 - **Asumsi dan batas:** Dua konstanta selalu dianggap sejenis satu sama lain.
@@ -538,7 +538,7 @@
 - **Tujuan:** Pembaca menjumlahkan koefisien suku sejenis dan mempertahankan bagian variabelnya.
 - **Cakupan:** 3x + 5x − 2x = 6x; 4a² − a² + 7 = 3a² + 7; (1/2)x + (3/4)x = (5/4)x.
 - **Kedalaman:** Latihan bertahap dengan koefisien bulat dan koefisien pecahan.
-- **Istilah dan definisi:** Koefisien suku sejenis.
+- **Istilah dan definisi:** Koefisien suku sejenis adalah bilangan pengali bagian variabel yang sama. Menjumlahkan suku sejenis berarti menjumlahkan koefisiennya dan mempertahankan bagian variabelnya.
 - **Notasi:** Koefisien digabung, sedangkan bagian variabel tetap.
 - **Persamaan atau metode:** Jumlahkan koefisien suku sejenis dan biarkan bagian huruf tetap.
 - **Asumsi dan batas:** Hanya suku sejenis yang digabung. Suku tidak sejenis dibiarkan terpisah.
@@ -555,7 +555,7 @@
 - **Tujuan:** Pembaca menguraikan kurung yang didahului tanda plus atau minus, lalu menyederhanakan hasilnya.
 - **Cakupan:** 2(x − 3) − (x + 1) = 2x − 6 − x − 1 = x − 7; −(a − b) = −a + b.
 - **Kedalaman:** Langkah tertulis pada empat contoh, dengan penekanan pada tanda.
-- **Istilah dan definisi:** Tanda kurung dalam penyederhanaan.
+- **Istilah dan definisi:** Tanda kurung dalam penyederhanaan adalah pasangan ( ) yang dibuka dengan mengalikan setiap suku di dalamnya dengan faktor di luar kurung, termasuk tandanya.
 - **Notasi:** Tanda di depan kurung dikalikan ke setiap suku di dalam kurung.
 - **Persamaan atau metode:** Distribusikan tanda, lalu gabungkan suku sejenis.
 - **Asumsi dan batas:** Kurung dibuka sebelum suku digabung. Kurung bersarang dibahas di Subbab D.
@@ -572,7 +572,7 @@
 - **Tujuan:** Pembaca menyederhanakan ekspresi dengan kurung bersarang secara bertahap dari bagian paling dalam.
 - **Cakupan:** 3[2(x + 1) − (x − 4)] = 3[2x + 2 − x + 4] = 3(x + 6) = 3x + 18, dan contoh berlapis lain.
 - **Kedalaman:** Tiga kasus berlapis dengan setiap tahap ditulis.
-- **Istilah dan definisi:** Penyederhanaan ekspresi berlapis.
+- **Istilah dan definisi:** Penyederhanaan ekspresi berlapis adalah proses mengubah ekspresi bertingkat menjadi bentuk paling sederhana dengan membuka kurung dari dalam ke luar dan menggabungkan suku sejenis.
 - **Notasi:** Kurung siku [ ] sebagai tingkat luar; setiap tahap ditandai dengan tanda sama dengan.
 - **Persamaan atau metode:** Sederhanakan kurung terdalam, lalu gabungkan suku sejenis.
 - **Asumsi dan batas:** Setiap tahap harus setara dengan ekspresi sebelumnya.
@@ -589,7 +589,7 @@
 - **Tujuan:** Pembaca dapat mengenali kesalahan penjumlahan yang umum dan menerima hasil nol sebagai hasil yang sah.
 - **Cakupan:** x + x² tidak dapat digabung; 5x − 5x = 0; pengecekan hasil setelah penggabungan.
 - **Kedalaman:** Diagnostik dengan pasangan penyederhanaan yang salah dan yang benar.
-- **Istilah dan definisi:** Penjumlahan keliru dan hasil nol.
+- **Istilah dan definisi:** Penjumlahan keliru adalah menggabungkan suku yang tidak sejenis sebagai satu suku. Hasil nol terjadi bila koefisien suku sejenis saling meniadakan.
 - **Notasi:** x + x² tetap dua suku; 0 sebagai hasil penjumlahan suku yang saling meniadakan.
 - **Persamaan atau metode:** Periksa tanda dan variabel sebelum menyatakan hasil nol.
 - **Asumsi dan batas:** Tidak ada suku yang digabung berdasarkan nilai variabel tertentu.
@@ -617,7 +617,7 @@
 - **Tujuan:** Pembaca dapat menata ulang suku dan faktor untuk mempermudah hitungan tanpa mengubah nilai.
 - **Cakupan:** a + b = b + a; ab = ba; (a + b) + c = a + (b + c); contoh hitungan 17 + 48 + 3 dengan pengelompokan yang tepat.
 - **Kedalaman:** Pernyataan sifat disertai empat contoh. Pembuktian dari aksioma tidak dibahas.
-- **Istilah dan definisi:** Sifat komutatif dan asosiatif.
+- **Istilah dan definisi:** Sifat komutatif adalah a + b = b + a dan a × b = b × a. Sifat asosiatif adalah (a + b) + c = a + (b + c) dan (ab)c = a(bc).
 - **Notasi:** a, b, dan c sebagai bilangan real; tanda kurung menunjukkan pengelompokan.
 - **Persamaan atau metode:** Ubah urutan atau pengelompokan operasi yang sejenis.
 - **Asumsi dan batas:** Sifat ini berlaku pada penjumlahan dan perkalian. Pengurangan dan pembagian tidak memiliki sifat tersebut.
@@ -634,7 +634,7 @@
 - **Tujuan:** Pembaca dapat menguraikan perkalian terhadap jumlah atau selisih.
 - **Cakupan:** a(b + c) = ab + ac; a(b − c) = ab − ac; penerapan pada hitungan 6 × 19 = 6(20 − 1) = 114.
 - **Kedalaman:** Penjelasan dengan persegi panjang yang dibagi dua bagian, lalu latihan numerik.
-- **Istilah dan definisi:** Sifat distributif.
+- **Istilah dan definisi:** Sifat distributif adalah aturan a(b + c) = ab + ac yang menghubungkan perkalian dan penjumlahan.
 - **Notasi:** a(b + c) dan ab + ac.
 - **Persamaan atau metode:** a(b + c) = ab + ac.
 - **Asumsi dan batas:** Berlaku pada bilangan real. Sifat ini tidak berlaku bagi pemangkatan terhadap penjumlahan (Subbab E).
@@ -651,7 +651,7 @@
 - **Tujuan:** Pembaca dapat menulis ab + ac sebagai a(b + c) dengan mengeluarkan faktor persekutuan dari semua suku.
 - **Cakupan:** 6x + 9 = 3(2x + 3); 4a²b − 2ab = 2ab(2a − 1); pemilihan faktor persekutuan terbesar pada koefisien dan variabel.
 - **Kedalaman:** Latihan dengan pemeriksaan hasil melalui distributif kembali.
-- **Istilah dan definisi:** Faktorisasi sebagai kebalikan distributif.
+- **Istilah dan definisi:** Faktorisasi adalah penulisan ekspresi sebagai hasil kali faktor-faktornya. Faktorisasi sederhana adalah kebalikan dari sifat distributif, karena ab + ac = a(b + c).
 - **Notasi:** a(b + c) sebagai bentuk hasil faktorisasi.
 - **Persamaan atau metode:** Ambil faktor persekutuan dari semua suku.
 - **Asumsi dan batas:** Hanya faktor persekutuan berbentuk monomial. Faktorisasi polinomial lanjut dibahas di Buku 03.
@@ -668,7 +668,7 @@
 - **Tujuan:** Pembaca memakai distributif untuk menyederhanakan hitungan numerik dan ekspresi campuran.
 - **Cakupan:** 98 × 5 = (100 − 2) × 5 = 490; 3(x + 4) − 2(x − 1) = x + 14.
 - **Kedalaman:** Strategi hitungan dengan pemeriksaan hasil memakai cara kedua.
-- **Istilah dan definisi:** Perhitungan mental dengan distributif.
+- **Istilah dan definisi:** Perhitungan mental adalah cara menghitung dengan memecah bilangan menjadi bagian yang mudah, memakai sifat distributif. Contohnya 7 × 98 = 7 × 100 − 7 × 2.
 - **Notasi:** Penguraian bertahap dengan tanda sama dengan pada setiap langkah.
 - **Persamaan atau metode:** Pecah angka menjadi bagian yang mudah dikalikan.
 - **Asumsi dan batas:** Metode dipakai untuk hitungan eksak. Pembulatan tidak dibahas.
@@ -685,7 +685,7 @@
 - **Tujuan:** Pembaca mengenali pasangan operasi yang tidak memenuhi sifat distributif.
 - **Cakupan:** (a + b)² ≠ a² + b²; a/(b + c) ≠ a/b + a/c; a − (b + c) ≠ a − b + c.
 - **Kedalaman:** Kontra contoh numerik. Dengan a = b = 1, (a + b)² = 4, sedangkan a² + b² = 2.
-- **Istilah dan definisi:** Distributif yang tidak berlaku.
+- **Istilah dan definisi:** Distributif yang tidak berlaku adalah kesalahan memakai sifat distributif pada bentuk yang tidak sesuai, misalnya (a + b)² = a² + b². Sifat distributif hanya berlaku untuk perkalian terhadap penjumlahan atau pengurangan.
 - **Notasi:** ≠ untuk tidak sama dengan.
 - **Persamaan atau metode:** Periksa jenis operasi; pangkat dan pembagian dari penjumlahan tidak mengikuti distributif.
 - **Asumsi dan batas:** Satu kontra contoh cukup untuk membantah sebuah kesamaan umum. Kesamaan yang benar dibahas di Bab 9 dan Bab 13.
@@ -713,7 +713,7 @@
 - **Tujuan:** Pembaca dapat menjumlahkan dua atau tiga polinomial satu variabel dengan mengelompokkan suku sejenis.
 - **Cakupan:** (3x² + 2x − 1) + (x² − 5x + 4) = 4x² − 3x + 3; penulisan hasil dari pangkat tertinggi ke terendah.
 - **Kedalaman:** Latihan dengan penataan koefisien berurutan per pangkat.
-- **Istilah dan definisi:** Polinomial satu variabel dan derajat.
+- **Istilah dan definisi:** Polinomial satu variabel adalah jumlah suku berbentuk koefisien dikali pangkat bilangan bulat tak negatif dari satu variabel. Derajat adalah pangkat tertinggi dengan koefisien tidak nol.
 - **Notasi:** Suku ditulis berurutan dari pangkat tertinggi ke terendah.
 - **Persamaan atau metode:** Susun suku berdasarkan pangkat menurun, lalu jumlahkan suku sejenis.
 - **Asumsi dan batas:** Pangkat bilangan bulat tak negatif saja.
@@ -730,7 +730,7 @@
 - **Tujuan:** Pembaca dapat mengurangi polinomial dengan mengubah tanda setiap suku pengurang.
 - **Cakupan:** (5a − 2b) − (3a − 4b) = 2a + 2b; −(x² − x + 1) = −x² + x − 1.
 - **Kedalaman:** Penjelasan bahwa tanda minus di depan kurung berarti pengalian dengan −1, dengan empat contoh.
-- **Istilah dan definisi:** Tanda pada pengurangan bentuk aljabar.
+- **Istilah dan definisi:** Pengurangan bentuk aljabar adalah penjumlahan dengan lawannya. Setiap suku yang dikurangkan diubah tandanya sebelum digabung dengan suku lain.
 - **Notasi:** Tanda negatif di depan kurung sebagai koefisien −1.
 - **Persamaan atau metode:** Ubah tanda setiap suku dalam bentuk yang dikurangi.
 - **Asumsi dan batas:** Hasil ditulis dalam bentuk tersederhana setelah penggabungan.
@@ -747,7 +747,7 @@
 - **Tujuan:** Pembaca dapat menggabungkan suku sejenis pada ekspresi dengan dua variabel.
 - **Cakupan:** (2a + 3b) + (a − 5b) = 3a − 2b; (4xy − x) − (xy + 2x) = 3xy − 3x.
 - **Kedalaman:** Latihan pengelompokan suku berdasarkan bagian variabelnya.
-- **Istilah dan definisi:** Dua variabel dan suku sejenis.
+- **Istilah dan definisi:** Suku sejenis pada ekspresi dua variabel harus memiliki variabel dan pangkat yang sama untuk kedua variabel, misalnya 3xy dan −xy.
 - **Notasi:** Suku xy dan yx dianggap sejenis; suku x dan xy tidak sejenis.
 - **Persamaan atau metode:** Kelompokkan suku dengan variabel yang sama.
 - **Asumsi dan batas:** Tanpa substitusi nilai. Substitusi dibahas di Bab 4.
@@ -764,7 +764,7 @@
 - **Tujuan:** Pembaca dapat menjumlahkan suku sejenis yang koefisiennya berupa pecahan.
 - **Cakupan:** (1/2)x + (3/4)x = (5/4)x; (2/3)a − (1/6)a = (1/2)a.
 - **Kedalaman:** Latihan dengan penyebut persekutuan terkecil yang ditentukan secara eksplisit.
-- **Istilah dan definisi:** Koefisien pecahan.
+- **Istilah dan definisi:** Koefisien pecahan adalah koefisien berbentuk bilangan pecahan, seperti ½x. Penjumlahannya mengikuti aturan penjumlahan pecahan biasa.
 - **Notasi:** Koefisien pecahan ditulis sebagai (p/q)·variabel.
 - **Persamaan atau metode:** Samakan penyebut sebelum menjumlahkan.
 - **Asumsi dan batas:** Pecahan hanya pada koefisien, bukan pada variabel. Pecahan aljabar dibahas di Bab 12.
@@ -781,7 +781,7 @@
 - **Tujuan:** Pembaca dapat mengenali suku yang tampak bisa digabung tetapi tidak sejenis.
 - **Cakupan:** x + 1/x tidak dapat digabung; x² + x tidak dapat digabung; contoh dengan variabel yang berbeda.
 - **Kedalaman:** Diagnostik kesalahan dengan kontra contoh x = 2: 2 + 1/2 = 5/2, sedangkan 1/(2x) = 1/4.
-- **Istilah dan definisi:** Suku yang tampak mirip tetapi tidak sejenis.
+- **Istilah dan definisi:** Dua suku tidak sejenis bila variabel atau pangkatnya berbeda, meskipun tampak mirip. Contohnya 2x² dan 2x.
 - **Notasi:** Ekspresi tetap dalam bentuk jumlah bila suku tidak sejenis.
 - **Persamaan atau metode:** Bedakan pangkat dan variabel sebelum menggabungkan.
 - **Asumsi dan batas:** Penggabungan hanya dilakukan untuk suku sejenis. Pecahan aljabar dibahas di Bab 12.
@@ -809,7 +809,7 @@
 - **Tujuan:** Pembaca dapat mengalikan koefisien dan menjumlahkan pangkat variabel yang sama.
 - **Cakupan:** (3x)(4x²) = 12x³; (−2a³b)(5ab²) = −10a⁴b³; perkalian dengan variabel yang berbeda, misalnya (2a)(3b) = 6ab.
 - **Kedalaman:** Aturan pangkat untuk basis sama, diturunkan dari definisi pangkat sebagai perkalian berulang, dengan latihan bertingkat.
-- **Istilah dan definisi:** Monomial.
+- **Istilah dan definisi:** Monomial adalah bentuk aljabar dengan satu suku, berupa hasil kali konstanta dan variabel berpangkat bilangan bulat tak negatif, misalnya 3x².
 - **Notasi:** aᵐ · aⁿ = aᵐ⁺ⁿ untuk m dan n bilangan asli.
 - **Persamaan atau metode:** Kalikan koefisien, lalu jumlahkan pangkat variabel yang sama.
 - **Asumsi dan batas:** Hanya pangkat bilangan asli di subbab ini. Pangkat nol dan negatif dibahas di Bab 11.
@@ -826,7 +826,7 @@
 - **Tujuan:** Pembaca dapat menerapkan distributif untuk mengalikan monomial dengan polinomial.
 - **Cakupan:** 2x(3x² − x + 4) = 6x³ − 2x² + 8x; −3a(2a − 5b) = −6a² + 15ab.
 - **Kedalaman:** Latihan langkah demi langkah dengan pemeriksaan tanda pada setiap suku.
-- **Istilah dan definisi:** Monomial dengan polinomial.
+- **Istilah dan definisi:** Perkalian monomial dengan polinomial memakai sifat distributif. Setiap suku polinomial dikalikan dengan monomial tersebut.
 - **Notasi:** Hasil ditulis dalam urutan pangkat menurun.
 - **Persamaan atau metode:** Distribusikan monomial ke setiap suku polinomial.
 - **Asumsi dan batas:** Monomial dan polinomial pada bilangan real. Perkalian dua binomial dibahas di Subbab C.
@@ -843,7 +843,7 @@
 - **Tujuan:** Pembaca dapat mengalikan dua binomial dan menggabungkan suku sejenis hasilnya.
 - **Cakupan:** (x + 2)(x + 3) = x² + 5x + 6; (2x − 1)(x + 4) = 2x² + 7x − 4.
 - **Kedalaman:** Penguraian suku demi suku dengan distributif, dengan urutan pertama, luar, dalam, terakhir sebagai alat bantu ingatan.
-- **Istilah dan definisi:** Binomial dan metode FOIL.
+- **Istilah dan definisi:** Binomial adalah bentuk aljabar dengan dua suku. Metode FOIL (First, Outer, Inner, Last) adalah cara mengalikan dua binomial dengan mengalikan suku pertama, luar, dalam, dan terakhir.
 - **Notasi:** (p + q)(r + s) dan hasil dalam bentuk polinomial standar.
 - **Persamaan atau metode:** Kalikan setiap suku pertama dengan setiap suku kedua, lalu gabungkan.
 - **Asumsi dan batas:** Hanya binomial linear. Perkalian lebih dari dua faktor hanya muncul sebagai latihan lanjutan.
@@ -860,7 +860,7 @@
 - **Tujuan:** Pembaca mengenali dan memakai pola (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², dan (a + b)(a − b) = a² − b².
 - **Cakupan:** (x + 5)² = x² + 10x + 25; (2x − 3)² = 4x² − 12x + 9; (x + 4)(x − 4) = x² − 16.
 - **Kedalaman:** Penurunan pola dari distributif, disertai verifikasi numerik dan contoh hitungan cepat.
-- **Istilah dan definisi:** Kuadrat binomial dan selisih kuadrat.
+- **Istilah dan definisi:** (a + b)² = a² + 2ab + b² adalah kuadrat binomial. (a − b)(a + b) = a² − b² adalah selisih kuadrat. Keduanya adalah pola perkalian yang dipakai untuk mempercepat hasil.
 - **Notasi:** a², 2ab, dan b² sebagai komponen pola.
 - **Persamaan atau metode:** Gunakan pola (a ± b)² = a² ± 2ab + b² dan (a − b)(a + b) = a² − b².
 - **Asumsi dan batas:** Pola berlaku pada bilangan real. Pola pangkat tiga tidak dibahas dalam buku ini.
@@ -877,7 +877,7 @@
 - **Tujuan:** Pembaca dapat memeriksa hasil perkalian dengan substitusi nilai uji.
 - **Cakupan:** Substitusi x = 1 dan x = 0 ke ekspresi asal dan ke hasil; pemeriksaan tanda dan derajat hasil.
 - **Kedalaman:** Prosedur pemeriksaan lima langkah dengan contoh. Kontra contoh untuk pola yang salah diberikan.
-- **Istilah dan definisi:** Pemeriksaan hasil perkalian.
+- **Istilah dan definisi:** Pemeriksaan hasil perkalian adalah pengecekan dengan mengganti variabel dengan nilai uji, lalu membandingkan hasil kedua ruas.
 - **Notasi:** Nilai uji ditulis eksplisit, misalnya x = 1.
 - **Persamaan atau metode:** Substitusikan nilai uji ke kedua bentuk.
 - **Asumsi dan batas:** Satu nilai uji tidak membuktikan identitas. Pembuktian memerlukan penjabaran atau minimal dua nilai uji yang dijelaskan (Bab 13).
@@ -905,7 +905,7 @@
 - **Tujuan:** Pembaca dapat membagi koefisien dan mengurangi pangkat variabel yang sama.
 - **Cakupan:** 12x³ ÷ 4x = 3x²; 18a²b ÷ (−6ab) = −3a; pembagian ketika pangkat pembilang tidak lebih kecil daripada penyebut.
 - **Kedalaman:** Aturan aᵐ ÷ aⁿ = aᵐ⁻ⁿ untuk m ≥ n dengan syarat a ≠ 0, diturunkan dari pembagian bilangan bulat.
-- **Istilah dan definisi:** Pembagian monomial oleh monomial.
+- **Istilah dan definisi:** Pembagian monomial oleh monomial adalah pembagian bagian koefisien dan bagian variabel. Bagian variabel dibagi dengan aturan pangkat untuk basis yang sama.
 - **Notasi:** Pembagian ditulis sebagai pecahan, misalnya 12x³/(4x).
 - **Persamaan atau metode:** Bagi koefisien, lalu kurangi pangkat variabel yang sama.
 - **Asumsi dan batas:** Penyebut tidak nol. Pangkat negatif sebagai hasil pembagian diperkenalkan di Bab 11.
@@ -922,7 +922,7 @@
 - **Tujuan:** Pembaca membagi setiap suku polinomial dengan monomial penyebut, lalu memeriksa hasilnya.
 - **Cakupan:** (6x³ − 9x² + 3x) ÷ 3x = 2x² − 3x + 1 untuk x ≠ 0; (4a²b + 8ab²) ÷ 2ab = 2a + 4b untuk a ≠ 0 dan b ≠ 0.
 - **Kedalaman:** Pembagian suku demi suku dengan verifikasi melalui perkalian balik.
-- **Istilah dan definisi:** Pembagian polinomial oleh monomial.
+- **Istilah dan definisi:** Pembagian polinomial oleh monomial dilakukan dengan membagi setiap suku polinomial dengan monomial pembagi.
 - **Notasi:** Hasil bagi ditulis suku demi suku.
 - **Persamaan atau metode:** Bagi setiap suku polinomial dengan monomial.
 - **Asumsi dan batas:** Penyebut monomial tidak nol. Pembagian polinomial dengan polinomial dibahas di Buku 03.
@@ -939,7 +939,7 @@
 - **Tujuan:** Pembaca dapat menentukan nilai yang dikecualikan dari sebuah pecahan aljabar.
 - **Cakupan:** (x + 2)/(x − 5) memiliki syarat x ≠ 5; 3/(x² + 1) tidak memiliki pengecualian pada bilangan real.
 - **Kedalaman:** Penentuan domain dari penyebut dengan penyelesaian sederhana untuk penyebut nol.
-- **Istilah dan definisi:** Syarat penyebut tidak nol.
+- **Istilah dan definisi:** Syarat penyebut tidak nol adalah pembatasan nilai variabel agar penyebut pecahan tidak bernilai nol. Himpunan nilai yang diperbolehkan disebut domain pecahan.
 - **Notasi:** x ≠ 5; domain dinyatakan sebagai bilangan real kecuali 5.
 - **Persamaan atau metode:** Tulis syarat penyebut ≠ 0 sebelum pembagian.
 - **Asumsi dan batas:** Domain dalam bilangan real. Penentuan akar polinomial berderajat tinggi dibahas di Buku 03.
@@ -956,7 +956,7 @@
 - **Tujuan:** Pembaca dapat memfaktorkan pembilang dan penyebut, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
 - **Cakupan:** (2x² + 4x)/(2x) = x + 2 untuk x ≠ 0; (x² − 9)/(x − 3) = x + 3 untuk x ≠ 3, dengan pola selisih kuadrat dari Bab 9 Subbab D.
 - **Kedalaman:** Penjelasan bahwa pembatalan hanya berlaku pada faktor perkalian, dengan contoh bertahap.
-- **Istilah dan definisi:** Faktor persekutuan dan penyederhanaan pecahan.
+- **Istilah dan definisi:** Faktor persekutuan adalah faktor yang sama pada pembilang dan penyebut. Penyederhanaan pecahan dilakukan dengan membagi keduanya oleh faktor itu, dengan syarat faktor tidak nol.
 - **Notasi:** Syarat domain ditulis bersama hasil akhir.
 - **Persamaan atau metode:** Faktorkan pembilang dan penyebut, lalu batalkan faktor sama dengan syarat tak nol.
 - **Asumsi dan batas:** Yang dibatalkan harus faktor, bukan suku. Nilai pengecualian tetap dicatat walaupun sudah hilang dari hasil.
@@ -973,7 +973,7 @@
 - **Tujuan:** Pembaca dapat mengenali pembatalan yang tidak sah dan menolaknya.
 - **Cakupan:** (x + 3)/(x + 5) ≠ 3/5; (a + b)/(a + c) ≠ b/c; (2 + x)/2 ≠ x.
 - **Kedalaman:** Kontra contoh numerik. Untuk x = 1, (1 + 3)/(1 + 5) = 2/3, sedangkan 3/5 bukan nilai itu.
-- **Istilah dan definisi:** Pembatalan yang tidak sah.
+- **Istilah dan definisi:** Pembatalan yang tidak sah adalah menghapus suku, bukan faktor, dari pembilang dan penyebut. Misalnya (x + 2)/(x + 3) tidak sama dengan 2/3.
 - **Notasi:** ≠ untuk tidak sama dengan.
 - **Persamaan atau metode:** Hanya faktor perkalian yang boleh dibatalkan, bukan suku dalam penjumlahan.
 - **Asumsi dan batas:** Pembatalan hanya berlaku pada faktor. Pada suku, tidak ada pembatalan.
@@ -1001,7 +1001,7 @@
 - **Tujuan:** Pembaca dapat membaca aⁿ sebagai perkalian a sebanyak n kali, dan membedakan basis dari eksponen.
 - **Cakupan:** 2⁵ = 32; (−3)³ = −27; −3² = −9 karena pangkat dihitung sebelum tanda minus.
 - **Kedalaman:** Definisi dan contoh, dengan hubungan pada luas (sisi²) dan volume (sisi³) bangun sederhana.
-- **Istilah dan definisi:** Basis dan eksponen.
+- **Istilah dan definisi:** Basis adalah bilangan atau ekspresi yang dipangkatkan. Eksponen adalah bilangan pangkat yang menunjukkan berapa kali basis dikalikan dengan dirinya sendiri.
 - **Notasi:** aⁿ dengan a sebagai basis dan n sebagai eksponen; tanda kurung untuk basis negatif.
 - **Persamaan atau metode:** aⁿ berarti a dikalikan dengan dirinya sendiri sebanyak n kali.
 - **Asumsi dan batas:** n bilangan asli pada subbab ini.
@@ -1018,7 +1018,7 @@
 - **Tujuan:** Pembaca menerapkan aᵐ · aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ dengan a ≠ 0 untuk pembagian.
 - **Cakupan:** x⁴ · x³ = x⁷; y⁸ ÷ y³ = y⁵; 5⁶ ÷ 5² = 5⁴ = 625.
 - **Kedalaman:** Penjelasan aturan dengan perkalian berulang sebagai dasar pembuktian untuk bilangan asli.
-- **Istilah dan definisi:** Perkalian dan pembagian dengan basis sama.
+- **Istilah dan definisi:** Untuk basis yang sama, aᵐ × aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ dengan a ≠ 0.
 - **Notasi:** aᵐ⁺ⁿ dan aᵐ⁻ⁿ.
 - **Persamaan atau metode:** aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ / aⁿ = aᵐ⁻ⁿ untuk a ≠ 0.
 - **Asumsi dan batas:** Basis harus sama. Hasil pembagian dengan pangkat yang lebih kecil di penyebut dibahas di Subbab C.
@@ -1035,7 +1035,7 @@
 - **Tujuan:** Pembaca memahami a⁰ = 1 dan a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
 - **Cakupan:** 7⁰ = 1; x⁻² = 1/x²; 2⁻³ = 1/8; x³ ÷ x⁵ = x⁻².
 - **Kedalaman:** Penurunan dari aturan pembagian, yaitu aᵐ ÷ aᵐ = a⁰ dan a⁰ ÷ aⁿ = a⁻ⁿ.
-- **Istilah dan definisi:** Pangkat nol dan pangkat negatif.
+- **Istilah dan definisi:** a⁰ = 1 untuk a ≠ 0, dan a⁻ⁿ = 1/aⁿ untuk a ≠ 0 dengan n bilangan asli.
 - **Notasi:** a ≠ 0 sebagai syarat; a⁻ⁿ sebagai pangkat negatif.
 - **Persamaan atau metode:** a⁰ = 1 untuk a ≠ 0; a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
 - **Asumsi dan batas:** Basis tidak nol. Kasus 0⁰ tidak dibahas dan tidak dibakukan dalam buku ini.
@@ -1052,7 +1052,7 @@
 - **Tujuan:** Pembaca menerapkan (ab)ⁿ = aⁿbⁿ, (a/b)ⁿ = aⁿ/bⁿ untuk b ≠ 0, dan (aᵐ)ⁿ = aᵐⁿ.
 - **Cakupan:** (2x)³ = 8x³; (x²)⁴ = x⁸; (3/y)² = 9/y² untuk y ≠ 0.
 - **Kedalaman:** Penurunan dengan contoh bilangan dan pembuktian satu kasus untuk pangkat bilangan asli.
-- **Istilah dan definisi:** Pangkat dari hasil kali dan pangkat dari pangkat.
+- **Istilah dan definisi:** (ab)ⁿ = aⁿbⁿ adalah pangkat dari hasil kali. (aᵐ)ⁿ = aᵐⁿ adalah pangkat dari pangkat.
 - **Notasi:** (ab)ⁿ, (aᵐ)ⁿ, dan (a/b)ⁿ.
 - **Persamaan atau metode:** (ab)ⁿ = aⁿbⁿ; (aᵐ)ⁿ = aᵐⁿ.
 - **Asumsi dan batas:** Pembagian memerlukan b ≠ 0.
@@ -1069,7 +1069,7 @@
 - **Tujuan:** Pembaca menolak penyederhanaan pangkat yang tidak sah pada penjumlahan dan memahami arti pangkat negatif.
 - **Cakupan:** (a + b)ⁿ ≠ aⁿ + bⁿ; 2³ + 2² = 12, sedangkan 2⁵ = 32; x² + x² = 2x², bukan x⁴; 2⁻¹ = 1/2.
 - **Kedalaman:** Kontra contoh numerik dan alasan berdasarkan definisi pangkat sebagai perkalian.
-- **Istilah dan definisi:** Penjumlahan pangkat yang tidak sah.
+- **Istilah dan definisi:** Penjumlahan pangkat yang tidak sah adalah menganggap aᵐ + aⁿ = aᵐ⁺ⁿ. Pangkat hanya digabung dengan aturan perkalian atau pembagian pada basis yang sama.
 - **Notasi:** 2⁻¹ = 1/2.
 - **Persamaan atau metode:** Pangkat hanya digabung melalui perkalian atau pembagian dengan basis sama, bukan penjumlahan.
 - **Asumsi dan batas:** Aturan pangkat hanya untuk perkalian, pembagian, dan pangkat dari pangkat.
@@ -1097,7 +1097,7 @@
 - **Tujuan:** Pembaca memfaktorkan pembilang dan penyebut sederhana, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
 - **Cakupan:** (x² + 3x)/(x² − x) = (x + 3)/(x − 1) untuk x ≠ 0 dan x ≠ 1; (6a²b)/(9ab²) = 2a/(3b) untuk a ≠ 0 dan b ≠ 0.
 - **Kedalaman:** Langkah faktorisasi, pembatalan, dan pencatatan domain.
-- **Istilah dan definisi:** Pecahan aljabar dan faktor persekutuan.
+- **Istilah dan definisi:** Pecahan aljabar adalah pecahan dengan pembilang atau penyebut berupa ekspresi aljabar. Faktor persekutuan adalah faktor yang sama pada pembilang dan penyebut.
 - **Notasi:** Syarat domain ditulis eksplisit bersama hasil.
 - **Persamaan atau metode:** Faktorkan, lalu batalkan faktor persekutuan dengan syarat penyebut tak nol.
 - **Asumsi dan batas:** Pembatalan hanya pada faktor. Domain asal tetap dicatat walaupun sudah hilang dari hasil.
@@ -1114,7 +1114,7 @@
 - **Tujuan:** Pembaca mengalikan pembilang dengan pembilang dan penyebut dengan penyebut, serta membagi dengan mengalikan kebalikan pembagi.
 - **Cakupan:** (a/b)(c/d) = ac/(bd); (x/2) ÷ (y/3) = 3x/(2y); syarat b, d, dan y tidak nol.
 - **Kedalaman:** Penjelasan singkat bahwa pembagian pecahan adalah perkalian dengan kebalikannya, lalu latihan dengan pembatalan awal.
-- **Istilah dan definisi:** Perkalian dan pembagian pecahan.
+- **Istilah dan definisi:** Perkalian pecahan mengalikan pembilang dengan pembilang dan penyebut dengan penyebut. Pembagian pecahan dilakukan dengan mengalikan dengan kebalikan pecahan kedua.
 - **Notasi:** (a/b)·(c/d) dan kebalikan d/c.
 - **Persamaan atau metode:** a/b · c/d = ac/(bd); a/b ÷ c/d = a/b · d/c.
 - **Asumsi dan batas:** Setiap penyebut dan pembagi tidak nol.
@@ -1131,7 +1131,7 @@
 - **Tujuan:** Pembaca menyamakan penyebut dengan kelipatan persekutuan, lalu menjumlahkan pembilangnya.
 - **Cakupan:** 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) untuk x ≠ 0 dan x ≠ −1; 3/(2a) − 1/(3a) = 7/(6a) untuk a ≠ 0.
 - **Kedalaman:** Penentuan penyebut persekutuan terkecil dari faktor eksplisit, dengan latihan tiga kasus.
-- **Istilah dan definisi:** Kelipatan persekutuan terkecil dari penyebut aljabar.
+- **Istilah dan definisi:** Kelipatan persekutuan terkecil dari penyebut aljabar adalah ekspresi terkecil yang habis dibagi setiap penyebut. KPK ini dipakai untuk menyamakan penyebut.
 - **Notasi:** Penyebut persekutuan ditulis sebagai hasil kali faktor yang berbeda.
 - **Persamaan atau metode:** Samakan penyebut dengan kelipatan persekutuan, lalu jumlahkan pembilang.
 - **Asumsi dan batas:** Penyebut persekutuan harus tidak nol. Pecahan bertingkat dibahas di Subbab D.
@@ -1148,7 +1148,7 @@
 - **Tujuan:** Pembaca menyederhanakan pecahan yang pembilang atau penyebutnya memuat pecahan lain.
 - **Cakupan:** (1/x) ÷ (1 + 1/x) = 1/(x + 1) untuk x ≠ 0 dan x ≠ −1.
 - **Kedalaman:** Penyederhanaan dengan mengubah penyebut dalam menjadi satu pecahan, lalu membagi, dengan penjelasan mengapa langkah itu sah pada nilai bukan nol.
-- **Istilah dan definisi:** Pecahan bertingkat.
+- **Istilah dan definisi:** Pecahan bertingkat adalah pecahan yang pembilang, penyebut, atau keduanya berupa pecahan. Penyederhanaan dilakukan dengan mengalikan pembilang dan penyebut dengan penyebut kecil.
 - **Notasi:** Pecahan bertingkat ditulis dengan kurung yang jelas.
 - **Persamaan atau metode:** Kalikan pembilang dan penyebut besar dengan penyebut kecil.
 - **Asumsi dan batas:** Penyebut dalam tidak nol. Pengalian dengan penyebut yang bernilai nol tidak sah.
@@ -1165,7 +1165,7 @@
 - **Tujuan:** Pembaca mengenali nilai yang membuat penyebut nol dan menolak pembatalan suku.
 - **Cakupan:** (2x − 4)/(x − 2) = 2 untuk x ≠ 2, dan tidak terdefinisi pada x = 2; a/(b + c) ≠ a/b + a/c.
 - **Kedalaman:** Kontra contoh numerik pada dua kasus.
-- **Istilah dan definisi:** Penyebut nol dan pembatalan suku.
+- **Istilah dan definisi:** Penyebut nol adalah nilai variabel yang membuat penyebut bernilai nol, sehingga pecahan tidak terdefinisi. Pembatalan suku tidak sah dalam pecahan aljabar.
 - **Notasi:** ≠ dan tidak terdefinisi.
 - **Persamaan atau metode:** Catat penyebut nol sebelum menyederhanakan; batalkan faktor, bukan suku.
 - **Asumsi dan batas:** Nilai penyebut nol dikeluarkan dari domain pada hasil penyederhanaan apa pun.
@@ -1193,7 +1193,7 @@
 - **Tujuan:** Pembaca memahami identitas sebagai kesamaan yang berlaku untuk setiap nilai pada domain yang ditetapkan.
 - **Cakupan:** x² − 1 = (x − 1)(x + 1); (a + b)(a − b) = a² − b²; 2(x + 3) = 2x + 6.
 - **Kedalaman:** Penjelasan konsep, pengujian beberapa nilai, dan pembuktian melalui penjabaran.
-- **Istilah dan definisi:** Identitas sebagai kesamaan untuk setiap nilai dalam domain.
+- **Istilah dan definisi:** Identitas adalah kesamaan dua ekspresi yang bernilai sama untuk setiap nilai variabel dalam domain yang ditetapkan.
 - **Notasi:** Tanda = pada identitas. Tanda ≡ boleh dipakai sebagai penanda identitas bila perlu dibedakan dari persamaan.
 - **Persamaan atau metode:** Buktikan dengan menjabarkan salah satu ruas hingga sama dengan ruas lain untuk setiap nilai domain.
 - **Asumsi dan batas:** Kedua ruas memiliki domain yang sama. Pengujian banyak nilai tidak sama dengan bukti.
@@ -1210,7 +1210,7 @@
 - **Tujuan:** Pembaca dapat membuktikan kesetaraan dua ekspresi dengan penjabaran, dan dapat membantahnya dengan satu kontra contoh.
 - **Cakupan:** (x + 1)² = x² + 2x + 1 dibuktikan dengan penjabaran; (x + 2)² ≠ x² + 4 dibantah dengan x = 1, karena 9 ≠ 5.
 - **Kedalaman:** Dua jenis argumen. Kontra contoh cukup untuk membantah; uji beberapa nilai tidak cukup untuk membuktikan.
-- **Istilah dan definisi:** Penjabaran dan kontra contoh.
+- **Istilah dan definisi:** Penjabaran adalah pembuktian kesamaan dengan menjabarkan kedua ruas. Kontra contoh adalah satu nilai yang membuktikan dua ekspresi tidak setara.
 - **Notasi:** Langkah penjabaran ditulis sebagai rantai tanda sama dengan.
 - **Persamaan atau metode:** Jabarkan ruas kiri; gunakan satu kontra contoh untuk menolak kesamaan.
 - **Asumsi dan batas:** Pembuktian umum memerlukan penjabaran atau argumen logis, bukan hanya uji nilai.
@@ -1227,7 +1227,7 @@
 - **Tujuan:** Pembaca memilih transformasi, yaitu penataan ulang suku, penggabungan suku sejenis, dan penjabaran kurung, yang mempertahankan nilai ekspresi.
 - **Cakupan:** Penataan ulang suku, penggabungan suku sejenis, penjabaran kurung, dan penyederhanaan pecahan dengan syarat domain.
 - **Kedalaman:** Daftar transformasi sah dengan alasan, lalu contoh rantai transformasi yang setiap langkahnya ditulis.
-- **Istilah dan definisi:** Transformasi sah yang mempertahankan nilai ekspresi.
+- **Istilah dan definisi:** Transformasi sah adalah perubahan bentuk ekspresi yang tidak mengubah nilainya untuk setiap nilai dalam domain.
 - **Notasi:** Setiap langkah ditulis sebagai kesamaan berurutan.
 - **Persamaan atau metode:** Terapkan operasi yang tidak mengubah nilai ekspresi pada domain yang sama.
 - **Asumsi dan batas:** Transformasi sah jika tidak mengubah nilai pada domain asal. Domain diperiksa setiap kali ada pembagian atau pembatalan.
@@ -1244,7 +1244,7 @@
 - **Tujuan:** Pembaca mengenali transformasi yang tampak sah tetapi mengubah domain.
 - **Cakupan:** (x − 2) · 1/(x − 2) = 1 untuk x ≠ 2; (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2.
 - **Kedalaman:** Analisis domain sebelum dan sesudah transformasi, dengan contoh.
-- **Istilah dan definisi:** Transformasi yang mengubah domain.
+- **Istilah dan definisi:** Transformasi yang mengubah domain adalah perubahan bentuk yang menambah atau menghilangkan nilai yang diperbolehkan, misalnya mencoret faktor (x − 1) dari pecahan.
 - **Notasi:** Domain ditulis sebagai pengecualian, misalnya x ≠ 2.
 - **Persamaan atau metode:** Catat domain sebelum dan sesudah transformasi, lalu bandingkan.
 - **Asumsi dan batas:** Domain ekspresi asal menjadi batas. Hasil transformasi dapat memiliki domain yang lebih luas, sehingga syarat asal tetap dicatat.
@@ -1261,7 +1261,7 @@
 - **Tujuan:** Pembaca mengenali kesamaan semu yang tampak benar karena pola penulisan, lalu memverifikasinya.
 - **Cakupan:** (a + b)/c = a/c + b/c (benar); a/(b + c) = a/b + a/c (salah); (ab)/a = b hanya untuk a ≠ 0.
 - **Kedalaman:** Verifikasi dengan substitusi nilai dan penjabaran.
-- **Istilah dan definisi:** Kesamaan semu.
+- **Istilah dan definisi:** Kesamaan semu adalah kesamaan yang tampak benar untuk beberapa nilai, tetapi tidak berlaku untuk setiap nilai dalam domain.
 - **Notasi:** ≠ dan syarat domain.
 - **Persamaan atau metode:** Uji banyak nilai, termasuk nilai batas domain, sebelum menyatakan identitas.
 - **Asumsi dan batas:** Verifikasi numerik adalah pemeriksaan awal. Pembuktian memerlukan penjabaran.
@@ -1289,7 +1289,7 @@
 - **Tujuan:** Pembaca dapat menulis suku ke-n sebagai ekspresi dalam n untuk barisan dengan beda tetap.
 - **Cakupan:** 3, 7, 11, 15, dan seterusnya dengan Uₙ = 4n − 1; 2, 4, 6, dan seterusnya dengan Uₙ = 2n; prosedur mencari beda dan suku awal.
 - **Kedalaman:** Penurunan dari beda tetap, lalu verifikasi dengan tiga suku pertama.
-- **Istilah dan definisi:** Barisan aritmetika, beda, dan suku ke-n.
+- **Istilah dan definisi:** Barisan aritmetika adalah barisan dengan selisih tetap antara dua suku berurutan. Beda adalah selisih tetap itu, dan suku ke-n dihitung dengan a + (n − 1)b.
 - **Notasi:** Uₙ untuk suku ke-n dengan n bilangan asli.
 - **Persamaan atau metode:** Un = a + (n − 1)b dengan a suku awal dan b beda.
 - **Asumsi dan batas:** Beda tetap. Barisan geometri dan barisan rekursif tidak dibahas.
@@ -1306,7 +1306,7 @@
 - **Tujuan:** Pembaca dapat menyatakan bilangan genap sebagai 2k dan bilangan ganjil sebagai 2k + 1, dengan k bilangan bulat.
 - **Cakupan:** Jumlah dua bilangan genap, jumlah bilangan genap dan ganjil, dan hasil kali bilangan ganjil.
 - **Kedalaman:** Pembuktian langsung dengan ekspresi bentuk umum, termasuk bilangan bulat negatif.
-- **Istilah dan definisi:** Bilangan genap dan ganjil.
+- **Istilah dan definisi:** Bilangan genap berbentuk 2k dan bilangan ganjil berbentuk 2k + 1 untuk bilangan bulat k.
 - **Notasi:** k ∈ ℤ; bilangan genap 2k dan ganjil 2k + 1.
 - **Persamaan atau metode:** Genap berbentuk 2k dan ganjil berbentuk 2k + 1 untuk bilangan bulat k.
 - **Asumsi dan batas:** Bilangan bulat. Setiap bilangan yang diuraikan memakai huruf k yang berbeda.
@@ -1323,7 +1323,7 @@
 - **Tujuan:** Pembaca membuktikan pernyataan bilangan untuk semua nilai, bukan hanya untuk contoh tertentu.
 - **Cakupan:** Hasil kali dua bilangan ganjil adalah ganjil; hasil kali dua bilangan konsekutif adalah genap.
 - **Kedalaman:** Penurunan dengan bentuk umum, disertai pemeriksaan kasus.
-- **Istilah dan definisi:** Generalisasi dan sifat aritmetika.
+- **Istilah dan definisi:** Generalisasi adalah penulisan pola dengan variabel yang berlaku untuk semua nilai dalam domain. Sifat aritmetika dapat dibuktikan dengan ekspresi umum.
 - **Notasi:** Huruf n, m, dan k sebagai bilangan bulat.
 - **Persamaan atau metode:** Tulis bilangan umum dengan huruf, lalu jabarkan hingga sifat terlihat.
 - **Asumsi dan batas:** Contoh numerik tidak membuktikan pernyataan umum. Pernyataan hanya berlaku pada bilangan bulat.
@@ -1340,7 +1340,7 @@
 - **Tujuan:** Pembaca dapat menemukan ekspresi dari pola susunan benda dan mengonfirmasinya dengan dua cara.
 - **Cakupan:** Jumlah bilangan ganjil berurutan 1 + 3 + 5 = 9 sebagai kuadrat; pola segitiga 1, 3, 6, 10 dengan Tₙ = n(n + 1)/2.
 - **Kedalaman:** Penyusunan pola dengan konfirmasi pada beberapa suku. Rumus segitiga dikonfirmasi dengan nilai uji. Bukti umum tidak dibahas di buku ini dan ditandai untuk verifikasi lanjutan.
-- **Istilah dan definisi:** Bilangan figuratif dan jumlah bertingkat.
+- **Istilah dan definisi:** Bilangan figuratif adalah bilangan yang dapat disusun menjadi bentuk geometri, seperti segitiga atau persegi. Jumlah bertingkat adalah jumlah bilangan dalam pola berurutan.
 - **Notasi:** Tₙ untuk bilangan segitiga ke-n.
 - **Persamaan atau metode:** Cari pola selisih, lalu nyatakan rumus jumlahnya.
 - **Asumsi dan batas:** Pola dari beberapa nilai awal tidak dianggap terbukti untuk semua n.
@@ -1357,7 +1357,7 @@
 - **Tujuan:** Pembaca menilai kekuatan bukti sebuah pola dan mengenali pola yang gagal pada nilai di luar contoh.
 - **Cakupan:** f(n) = n² + n + 41 menghasilkan bilangan prima untuk n = 0 sampai 39, tetapi f(40) = 1681 = 41².
 - **Kedalaman:** Diskusi kontra contoh pada pola palsu, dengan perhitungan langsung.
-- **Istilah dan definisi:** Generalisasi dari sampel kecil.
+- **Istilah dan definisi:** Generalisasi dari sampel kecil adalah penarikan pola umum dari beberapa contoh. Pola itu harus dibuktikan sebelum dianggap berlaku.
 - **Notasi:** f(n) sebagai penanda ekspresi pola, bukan fungsi formal.
 - **Persamaan atau metode:** Verifikasi pola dengan contoh tambahan sebelum menyatakan rumus.
 - **Asumsi dan batas:** Pola dianggap sah hanya setelah dibuktikan secara umum atau diuji di luar kasus yang dipakai untuk menebak.
@@ -1385,7 +1385,7 @@
 - **Tujuan:** Pembaca menetapkan arti variabel, satuan, dan domain sebelum menulis ekspresi model.
 - **Cakupan:** Contoh x = jumlah kilogram beras dan p = panjang dalam meter; domain bilangan tak negatif bila besarnya tidak boleh negatif.
 - **Kedalaman:** Prosedur tiga langkah, yaitu definisi, satuan, dan domain, dengan contoh.
-- **Istilah dan definisi:** Variabel model, satuan, dan domain model.
+- **Istilah dan definisi:** Variabel model adalah lambang yang mewakili besaran dalam soal. Domain model adalah himpunan nilai yang masuk akal dalam konteks soal, dan satuan menyertai setiap besaran.
 - **Notasi:** Keterangan variabel ditulis dalam kalimat “misalkan”.
 - **Persamaan atau metode:** Tulis definisi variabel lengkap dengan satuan dan domainnya.
 - **Asumsi dan batas:** Satuan harus konsisten. Konversi satuan dinyatakan secara eksplisit.
@@ -1402,7 +1402,7 @@
 - **Tujuan:** Pembaca menyusun ekspresi biaya total dari biaya tetap dan biaya per unit.
 - **Cakupan:** Biaya total C = 5.000x + 20.000 untuk x unit dengan biaya per unit Rp5.000 dan biaya tetap Rp20.000; pendapatan R = harga × jumlah unit.
 - **Kedalaman:** Penyusunan model dan interpretasi arti koefisien dan konstanta.
-- **Istilah dan definisi:** Biaya tetap, biaya variabel, dan pendapatan.
+- **Istilah dan definisi:** Biaya tetap adalah biaya yang tidak berubah menurut jumlah produksi. Biaya variabel berubah sebanding dengan jumlah. Pendapatan adalah harga jual dikali jumlah yang terjual.
 - **Notasi:** C untuk biaya, R untuk pendapatan, x untuk jumlah unit.
 - **Persamaan atau metode:** Model linear C = a + bx, dengan a biaya tetap dan b biaya per unit.
 - **Asumsi dan batas:** Biaya per unit tetap. Diskon bertingkat tidak dibahas.
@@ -1419,7 +1419,7 @@
 - **Tujuan:** Pembaca menyusun ekspresi luas dan keliling dari ukuran yang saling bergantung.
 - **Cakupan:** Jika p = l + 4, luas L = l(l + 4) = l² + 4l dan keliling K = 2(l + p) = 4l + 8.
 - **Kedalaman:** Penerjemahan dari uraian ke model satu variabel, dengan pengecekan memakai nilai numerik.
-- **Istilah dan definisi:** Keliling dan luas bangun sederhana.
+- **Istilah dan definisi:** Keliling adalah jumlah panjang sisi luar sebuah bangun. Luas adalah ukuran area yang dibatasi bangun, misalnya panjang × lebar untuk persegi panjang.
 - **Notasi:** L untuk luas, K untuk keliling, l untuk lebar, dan p untuk panjang.
 - **Persamaan atau metode:** Susun dua hubungan dari bangun, lalu selesaikan untuk satu variabel.
 - **Asumsi dan batas:** Ukuran bernilai positif. Hanya bangun datar sederhana.
@@ -1436,7 +1436,7 @@
 - **Tujuan:** Pembaca memeriksa model dengan nilai uji, satuan, dan tanda untuk menemukan kesalahan sebelum model dipakai.
 - **Cakupan:** Nilai uji seperti x = 0 atau x = 1; kesesuaian satuan, misalnya meter ditambah meter; tanda besaran yang tidak boleh negatif.
 - **Kedalaman:** Prosedur tiga langkah dengan contoh model biaya dan model luas.
-- **Istilah dan definisi:** Nilai uji, satuan, dan tanda hasil.
+- **Istilah dan definisi:** Nilai uji adalah nilai variabel yang dipilih untuk memeriksa hasil model. Pemeriksaan tanda memastikan hasil sesuai konteks, misalnya panjang tidak boleh negatif.
 - **Notasi:** Nilai uji dinyatakan eksplisit.
 - **Persamaan atau metode:** Substitusi nilai uji ke model, lalu cek satuan dan tanda.
 - **Asumsi dan batas:** Pemeriksaan ini tidak membuktikan model benar secara empiris. Validasi terhadap data nyata berada di luar buku ini.
@@ -1453,7 +1453,7 @@
 - **Tujuan:** Pembaca mengenali model yang menghasilkan nilai di luar domain praktis, lalu membatasi domainnya.
 - **Cakupan:** Sisa stok S = 100 − 12x menjadi negatif untuk x > 8,33; karena x harus bilangan bulat tak negatif, domain praktisnya adalah bilangan bulat x dari 0 sampai 8.
 - **Kedalaman:** Analisis domain praktis dan interpretasi batas pada konteks.
-- **Istilah dan definisi:** Domain praktis dan hasil negatif.
+- **Istilah dan definisi:** Domain praktis adalah himpunan nilai yang masuk akal dalam konteks nyata, misalnya jumlah barang bulat tak negatif. Hasil negatif dapat sah secara aljabar tetapi tidak sesuai bila besaran tidak boleh negatif.
 - **Notasi:** Domain dinyatakan sebagai himpunan bilangan bulat tak negatif yang memenuhi syarat.
 - **Persamaan atau metode:** Tolak nilai di luar domain praktis dan nyatakan alasannya.
 - **Asumsi dan batas:** Domain praktis ditetapkan oleh konteks, bukan oleh aljabar saja.
@@ -1476,7 +1476,7 @@
 
 **Level:** Menengah
 
-**Posisi dalam seri:** Buku kedua cabang Aljabar. Buku ini bergantung pada Buku 01 dan menjadi prasyarat langsung bagi Buku 05 (sistem persamaan). Konsep himpunan solusi dan interval dari buku ini juga dipakai pada Buku 04 saat membahas domain dan grafik fungsi.
+**Posisi dalam seri:** Buku kedua cabang Aljabar. Buku ini bergantung pada Buku 01 dan menjadi prasyarat langsung bagi Buku 03 (polinomial) dan Buku 05 (sistem persamaan). Konsep himpunan solusi dan interval dari buku ini juga dipakai pada Buku 04 saat membahas domain dan grafik fungsi.
 
 **Prasyarat:** Operasi aljabar elementer, pecahan, eksponen dasar, dan konsep variabel serta ekspresi dari Buku 01 (terutama Bab 1 tentang lambang, Bab 6 tentang suku sejenis, Bab 10 dan Bab 12 tentang syarat penyebut).
 
@@ -1508,7 +1508,7 @@
 - **Tujuan:** Pembaca dapat membedakan persamaan, yang benar pada nilai tertentu, dari identitas, yang benar pada setiap nilai dalam domain.
 - **Cakupan:** Persamaan x + 2 = 5 yang hanya benar pada x = 3; identitas 2(x + 1) = 2x + 2; persamaan x² + 1 = 0 yang tidak memiliki solusi real.
 - **Kedalaman:** Klasifikasi persamaan menurut jumlah solusinya dengan contoh pada tiap kelas. Pembuktian tidak diperlukan pada subbab ini.
-- **Istilah dan definisi:** Persamaan sebagai pernyataan terbuka yang memuat tanda sama dengan; identitas; solusi; himpunan solusi S.
+- **Istilah dan definisi:** Persamaan adalah pernyataan terbuka yang memuat tanda sama dengan dan bernilai benar untuk sebagian nilai variabel. Solusi adalah nilai yang membuat persamaan benar, dan himpunan solusi S memuat semua solusi itu.
 - **Notasi:** P(x) untuk pernyataan terbuka dalam x; S untuk himpunan solusi; ∅ untuk himpunan kosong; ℝ untuk bilangan real.
 - **Persamaan atau metode:** Uji P(x) untuk setiap x pada domain, lalu klasifikasikan S menjadi ∅, himpunan tunggal, atau ℝ.
 - **Asumsi dan batas:** Jika domain tidak disebut, bilangan real dipakai sebagai default dan asumsi itu dinyatakan. Identitas dibahas lebih dalam di Buku 01 Bab 13.
@@ -1525,7 +1525,7 @@
 - **Tujuan:** Pembaca dapat memeriksa apakah suatu nilai termasuk himpunan solusi dengan mensubstitusikannya ke persamaan.
 - **Cakupan:** Uji x = 3 pada 3x − 1 = 8; uji nilai pada persamaan yang memuat pecahan atau nilai mutlak; perbedaan antara "memenuhi" dan "tidak memenuhi".
 - **Kedalaman:** Prosedur uji tiga langkah: substitusi dengan tanda kurung, penghitungan kedua ruas, dan pembandingan hasil. Ditekankan bahwa uji hanya memverifikasi, tidak mencari semua solusi.
-- **Istilah dan definisi:** Nilai uji, substitusi, dan keanggotaan himpunan (∈).
+- **Istilah dan definisi:** Nilai uji adalah bilangan yang disubstitusikan ke variabel untuk memeriksa apakah suatu nilai memenuhi persamaan. Simbol ∈ berarti “anggota dari”, misalnya 3 ∈ {1, 2, 3}.
 - **Notasi:** x ∈ S untuk keanggotaan; S = {3} untuk himpunan satu anggota.
 - **Persamaan atau metode:** Ganti x dengan nilai uji dalam tanda kurung, hitung ruas kiri dan kanan, lalu bandingkan hasilnya.
 - **Asumsi dan batas:** Nilai uji harus berada dalam domain persamaan. Nilai di luar domain tidak dinyatakan memenuhi maupun tidak memenuhi, melainkan dikecualikan.
@@ -1542,7 +1542,7 @@
 - **Tujuan:** Pembaca dapat menuliskan himpunan solusi dengan notasi himpunan yang tepat, termasuk himpunan kosong dan himpunan semesta.
 - **Cakupan:** S = {−2, 5} untuk dua solusi; S = ∅ tanpa solusi; S = ℝ untuk identitas; notasi pembentuk himpunan {x ∈ ℝ | x > 0}.
 - **Kedalaman:** Konvensi penulisan dengan contoh tiap bentuk. Hubungan dengan penulisan interval diperkenalkan di Bab 11.
-- **Istilah dan definisi:** Himpunan, anggota, himpunan kosong ∅, dan himpunan bilangan real ℝ.
+- **Istilah dan definisi:** Himpunan adalah kumpulan objek yang terdefinisi jelas, dan anggota adalah objek di dalamnya. Himpunan kosong ∅ tidak memiliki anggota, sedangkan ℝ adalah himpunan semua bilangan real.
 - **Notasi:** Kurung kurawal untuk himpunan; ∈ untuk keanggotaan; ∅ untuk himpunan kosong; ℝ untuk himpunan bilangan real. Urutan anggota dalam kurung kurawal tidak berpengaruh pada isi himpunan.
 - **Persamaan atau metode:** Tulis himpunan dengan kurung kurawal {anggota} atau notasi pembentuk {x ∈ ℝ | syarat}.
 - **Asumsi dan batas:** Himpunan dinyatakan lengkap sesuai domain. Notasi interval dibahas penuh di Bab 11.
@@ -1559,7 +1559,7 @@
 - **Tujuan:** Pembaca dapat menentukan domain persamaan sebelum menyelesaikannya, lalu menyisihkan nilai yang tidak diizinkan dari himpunan solusi.
 - **Cakupan:** Syarat penyebut tidak nol (contoh 1/(x − 4) memerlukan x ≠ 4); syarat bilangan di bawah akar kuadrat tidak negatif (contoh √(x − 3) memerlukan x ≥ 3, dibahas lanjut di Bab 9).
 - **Kedalaman:** Penentuan domain dari setiap bagian ekspresi, lalu penggabungan syarat dari seluruh bagian menjadi satu domain.
-- **Istilah dan definisi:** Domain, syarat keberadaan ekspresi, dan penyebut nol.
+- **Istilah dan definisi:** Domain adalah himpunan nilai variabel yang boleh dipakai dalam ekspresi atau persamaan. Syarat keberadaan ekspresi adalah syarat agar ekspresi terdefinisi, dan penyebut nol tidak diperbolehkan.
 - **Notasi:** D untuk domain; x ≠ 4 atau x ≥ 3 sebagai syarat tertulis; irisan syarat ditulis dengan dan.
 - **Persamaan atau metode:** D adalah irisan syarat dari setiap bagian ekspresi, misalnya penyebut tak nol dan radikand tak negatif.
 - **Asumsi dan batas:** Domain dalam bilangan real. Keberadaan logaritma tidak dibahas dalam buku ini.
@@ -1576,7 +1576,7 @@
 - **Tujuan:** Pembaca dapat mendiagnosis kasus S = ∅ dan S = ℝ dari bentuk akhir persamaan.
 - **Cakupan:** x + 1 = x + 2 menghasilkan 1 = 2 yang selalu salah, sehingga S = ∅; 2x + 4 = 2(x + 2) selalu benar, sehingga S = ℝ; contoh 0·x = 5 dan 0·x = 0.
 - **Kedalaman:** Analisis bentuk akhir setelah transformasi. Dibahas pula mengapa pernyataan tanpa variabel yang salah berarti tidak ada solusi.
-- **Istilah dan definisi:** Persamaan kontradiksi dan identitas pada bentuk akhir.
+- **Istilah dan definisi:** Persamaan kontradiksi adalah persamaan yang tidak memiliki solusi, sedangkan identitas adalah persamaan yang benar untuk setiap nilai dalam domain. Keduanya dikenali dari bentuk akhir setelah penyederhanaan.
 - **Notasi:** Bentuk 0·x = b sebagai bentuk umum; b ≠ 0 untuk tanpa solusi dan b = 0 untuk semua nilai.
 - **Persamaan atau metode:** Reduksi persamaan ke bentuk 0·x = b; jika b ≠ 0 maka S = ∅, jika b = 0 maka S = ℝ.
 - **Asumsi dan batas:** Transformasi yang dipakai harus ekuivalen, sesuai Bab 2. Jika tidak, hasil akhir tidak dapat dibaca sebagai himpunan solusi asal.
@@ -1604,7 +1604,7 @@
 - **Tujuan:** Pembaca dapat menjelaskan mengapa menambah atau mengurangi bilangan yang sama pada kedua ruas mempertahankan solusi.
 - **Cakupan:** x − 4 = 7 menjadi x = 11; penambahan ekspresi pada kedua ruas, misalnya dari 2x = x + 3 menjadi x = 3.
 - **Kedalaman:** Argumen dua arah: jika P benar maka P ± c benar, dan sebaliknya. Ditunjukkan dengan contoh pembalikan langkah.
-- **Istilah dan definisi:** Transformasi ekuivalen, implikasi, dan simbol ⇔.
+- **Istilah dan definisi:** Transformasi ekuivalen adalah langkah yang tidak mengubah himpunan solusi. Simbol ⇔ menyatakan hubungan dua arah antara dua persamaan, sedangkan implikasi ⇒ hanya berlaku satu arah.
 - **Notasi:** ⇔ untuk ekuivalen; langkah ditulis sebagai baris berurutan dengan alasan di sisi kanan.
 - **Persamaan atau metode:** a = b ⇔ a + c = b + c untuk setiap bilangan real c.
 - **Asumsi dan batas:** Operasi dilakukan pada bilangan real. Operasi pada salah satu ruas saja tidak termasuk transformasi ekuivalen.
@@ -1621,7 +1621,7 @@
 - **Tujuan:** Pembaca dapat menerapkan perkalian dan pembagian pada kedua ruas dengan syarat bilangan pengali tidak nol.
 - **Cakupan:** 3x = 12 menjadi x = 4; (x/2) = 5 menjadi x = 10; pengali negatif yang tidak mengubah solusi, misalnya −x = 3 menjadi x = −3.
 - **Kedalaman:** Penjelasan mengapa syarat c ≠ 0 diperlukan, dengan contoh kasus c = 0 yang menghasilkan pernyataan tanpa variabel.
-- **Istilah dan definisi:** Pengali tak nol, pembagian, dan faktor.
+- **Istilah dan definisi:** Pengali tak nol adalah bilangan yang tidak sama dengan nol, sehingga mengalikan kedua ruas dengannya tidak mengubah solusi. Pembagian oleh faktor yang bisa bernilai nol perlu diperiksa secara khusus.
 - **Notasi:** c ≠ 0 sebagai syarat tertulis; c(x) untuk pengali yang bergantung pada variabel, dengan syarat diperiksa terpisah.
 - **Persamaan atau metode:** Untuk c ≠ 0, a = b ⇔ ca = cb.
 - **Asumsi dan batas:** Jika pengali bergantung pada variabel, nilai yang membuat pengali nol harus diuji secara terpisah (Subbab C dan E).
@@ -1638,7 +1638,7 @@
 - **Tujuan:** Pembaca dapat mengenali transformasi yang menambah solusi baru, seperti mengkuadratkan kedua ruas, serta transformasi yang menghilangkan solusi, seperti membagi dengan faktor yang mungkin nol.
 - **Cakupan:** x = 3 menjadi x² = 9 dengan solusi tambahan x = −3; x(x − 2) = 0 menjadi x − 2 = 0 dengan kehilangan solusi x = 0.
 - **Kedalaman:** Analisis arah implikasi: dari persamaan asal ke persamaan baru (implikasi satu arah), dan syarat agar sebaliknya juga berlaku.
-- **Istilah dan definisi:** Solusi semu, solusi yang hilang, dan implikasi satu arah ⇒.
+- **Istilah dan definisi:** Solusi semu adalah nilai yang lolos dari langkah transformasi tetapi tidak memenuhi persamaan asal. Solusi yang hilang adalah solusi yang terbuang karena pembagian atau pembatalan yang tidak sah.
 - **Notasi:** ⇒ untuk implikasi satu arah; ⇔ hanya bila transformasi benar-benar ekuivalen.
 - **Persamaan atau metode:** a = b ⇒ a² = b² lalu periksa setiap kandidat pada persamaan asal.
 - **Asumsi dan batas:** Setiap transformasi dicatat sebagai ekuivalen atau sebagai implikasi. Solusi dari implikasi wajib diperiksa ulang ke persamaan asal.
@@ -1655,7 +1655,7 @@
 - **Tujuan:** Pembaca dapat menyusun setiap langkah sebagai kesamaan berurutan yang diberi alasan, lalu memeriksa hasil akhir.
 - **Cakupan:** Format langkah dengan ruas kiri, ruas kanan, dan alasan transformasi; pemeriksaan akhir dengan substitusi ke persamaan asal.
 - **Kedalaman:** Penerapan format pada tiga contoh bertingkat, dari persamaan linear hingga persamaan dengan penyebut.
-- **Istilah dan definisi:** Format langkah berjustifikasi dan verifikasi hasil.
+- **Istilah dan definisi:** Format langkah berjustifikasi adalah penulisan penyelesaian yang menyertakan alasan setiap langkah. Verifikasi hasil adalah pengujian nilai solusi pada persamaan asal.
 - **Notasi:** Alasan ditulis dalam kurung di sisi kanan setiap langkah, misalnya (kurangi 4 pada kedua ruas).
 - **Persamaan atau metode:** Tulis setiap langkah sebagai kesamaan berurutan dengan alasan, lalu substitusi hasil ke persamaan asal.
 - **Asumsi dan batas:** Setiap alasan harus menyebut prinsip yang dipakai. Pemeriksaan akhir wajib dilakukan pada persamaan asal, bukan pada persamaan hasil antara.
@@ -1672,7 +1672,7 @@
 - **Tujuan:** Pembaca dapat menangani persamaan yang melibatkan faktor variabel yang bisa bernilai nol tanpa kehilangan solusi.
 - **Cakupan:** x² = 3x; membagi kedua ruas dengan x menghilangkan solusi x = 0, sehingga S = {0, 3}; bentuk dengan pemfaktoran x(x − 3) = 0.
 - **Kedalaman:** Analisis kasus: kasus faktor nol dan kasus faktor tak nol, lalu gabungan solusinya.
-- **Istilah dan definisi:** Faktor nol dan pembagian yang menghilangkan solusi.
+- **Istilah dan definisi:** Faktor nol adalah faktor yang bernilai nol sehingga hasil kali dapat bernilai nol. Pembagian oleh faktor semacam ini dapat menghilangkan solusi yang seharusnya diterima.
 - **Notasi:** Dua cabang kasus, x = 0 atau x ≠ 0, ditulis eksplisit sebelum digabung.
 - **Persamaan atau metode:** ab = 0 ⇔ a = 0 atau b = 0; periksa faktor nol sebelum membagi.
 - **Asumsi dan batas:** Nilai yang membuat faktor nol diperiksa secara terpisah. Pemfaktoran sistematis dibahas di Bab 7.
@@ -1700,7 +1700,7 @@
 - **Tujuan:** Pembaca dapat mengisolasi x dengan membalik urutan operasi pada persamaan ax + b = c.
 - **Cakupan:** 2x + 5 = 13 menjadi x = 4; −3x + 1 = 7 menjadi x = −2; bentuk umum x = (c − b)/a untuk a ≠ 0.
 - **Kedalaman:** Prosedur membalik urutan: kurangi b, lalu bagi a. Dibahas mengapa urutan ini benar dari sifat transformasi ekuivalen.
-- **Istilah dan definisi:** Koefisien, variabel, dan persamaan linear ax + b = c.
+- **Istilah dan definisi:** Persamaan linear ax + b = c memiliki koefisien a, variabel x, serta konstanta b dan c. Koefisien a harus tidak nol agar solusinya tunggal.
 - **Notasi:** a ≠ 0 untuk solusi tunggal; x = (c − b)/a untuk bentuk umum.
 - **Persamaan atau metode:** Kurangi b, lalu bagi dengan a ≠ 0 sehingga x = (c − b)/a.
 - **Asumsi dan batas:** a ≠ 0. Kasus a = 0 dibahas di Subbab D.
@@ -1717,7 +1717,7 @@
 - **Tujuan:** Pembaca dapat mengumpulkan suku bervariabel pada satu ruas dan suku konstanta pada ruas lain.
 - **Cakupan:** 5x + 3 = 2x + 12 menjadi x = 3; 7 − 4x = 3x − 14 menjadi x = 3; bentuk dengan variabel di kedua ruas dan koefisien negatif.
 - **Kedalaman:** Penerapan Bab 2 Subbab A untuk memindahkan suku, lalu pemeriksaan dengan substitusi.
-- **Istilah dan definisi:** Suku bervariabel dan suku konstanta pada kedua ruas.
+- **Istilah dan definisi:** Suku bervariabel adalah suku yang memuat variabel, sedangkan suku konstanta adalah suku tanpa variabel. Kedua jenis suku ini dikumpulkan secara terpisah pada tiap ruas.
 - **Notasi:** Suku bervariabel dikelompokkan terlebih dahulu sebelum konstanta, dengan urutan langkah tertulis.
 - **Persamaan atau metode:** Kumpulkan suku bervariabel di satu ruas, konstanta di ruas lain, lalu bagi dengan koefisien.
 - **Asumsi dan batas:** Hanya persamaan dengan pangkat satu. Bentuk kuadrat dibahas di Bab 7.
@@ -1734,7 +1734,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan dengan koefisien negatif dan pecahan konstanta dengan menghilangkan penyebut secara tepat.
 - **Cakupan:** −3x + 4 = 10 menjadi x = −2; (x/2) + (x/3) = 5 menjadi x = 6, dengan pemeriksaan 3 + 2 = 5.
 - **Kedalaman:** Penyebut persekutuan terkecil dipilih secara eksplisit, lalu semua suku dikalikan dengan penyebut tersebut.
-- **Istilah dan definisi:** Penyebut persekutuan terkecil (KPK) dan koefisien pecahan.
+- **Istilah dan definisi:** Penyebut persekutuan terkecil (KPK) adalah kelipatan persekutuan terkecil dari penyebut pecahan. Koefisien pecahan adalah koefisien berbentuk bilangan pecahan dalam persamaan.
 - **Notasi:** Kelipatan persekutuan terkecil ditulis sebelum perkalian; langkah penghilangan penyebut ditandai dengan alasan.
 - **Persamaan atau metode:** Kalikan semua suku dengan KPK penyebut konstanta, lalu selesaikan persamaan linear.
 - **Asumsi dan batas:** Penyebut berupa konstanta tak nol. Penyebut variabel dibahas di Bab 5.
@@ -1751,7 +1751,7 @@
 - **Tujuan:** Pembaca dapat menganalisis persamaan ax = b dengan parameter a dan b, dan menentukan kapan solusinya tunggal, kosong, atau semua bilangan real.
 - **Cakupan:** a ≠ 0 menghasilkan x = b/a; a = 0 dan b = 0 menghasilkan ℝ; a = 0 dan b ≠ 0 menghasilkan ∅.
 - **Kedalaman:** Klasifikasi tiga kasus berdasarkan nilai a, dengan contoh numerik untuk tiap kasus.
-- **Istilah dan definisi:** Parameter a dan b, serta klasifikasi solusi.
+- **Istilah dan definisi:** Parameter adalah lambang tetap dalam satu persamaan yang nilainya belum ditentukan. Klasifikasi solusi menentukan jenis solusi yang dihasilkan bergantung pada nilai parameter.
 - **Notasi:** a dan b sebagai parameter sesuai konvensi Buku 01 Bab 1 Subbab D; x sebagai variabel.
 - **Persamaan atau metode:** Untuk ax = b: a ≠ 0 memberi x = b/a; a = 0 dan b = 0 memberi ℝ; a = 0 dan b ≠ 0 memberi ∅.
 - **Asumsi dan batas:** Parameter dianggap tetap pada satu soal. Analisis kasus parameter di luar bentuk linear tidak dibahas.
@@ -1768,7 +1768,7 @@
 - **Tujuan:** Pembaca dapat mengenali persamaan linear yang variabelnya habis dan hanya menyisakan pernyataan konstan.
 - **Cakupan:** 2(x − 1) = 2x + 3 menjadi −2 = 3, sehingga S = ∅; 4x − 8 = 4(x − 2) menjadi 0 = 0, sehingga S = ℝ.
 - **Kedalaman:** Diagnostik pada dua persamaan dengan bentuk yang tampak serupa namun hasilnya berbeda.
-- **Istilah dan definisi:** Pernyataan konstan dan variabel yang habis.
+- **Istilah dan definisi:** Pernyataan konstan adalah kalimat tanpa variabel yang bernilai benar atau salah. Variabel yang habis terjadi ketika variabel saling meniadakan sehingga tidak tersisa dalam persamaan.
 - **Notasi:** S = ∅ dan S = ℝ sebagai hasil akhir.
 - **Persamaan atau metode:** Setelah variabel habis, pernyataan konstan benar berarti S = ℝ dan salah berarti S = ∅.
 - **Asumsi dan batas:** Hasil ditafsirkan berdasarkan pernyataan konstan yang tersisa, bukan dari tebakan nilai x.
@@ -1796,7 +1796,7 @@
 - **Tujuan:** Pembaca dapat menguraikan kurung dengan mengalikan setiap suku di dalamnya, lalu menyelesaikan persamaan linear hasilnya.
 - **Cakupan:** 3(x − 2) + 4 = 13 menjadi x = 5; 2(3x + 1) − x = 9 menjadi x = 7/5.
 - **Kedalaman:** Penguraian kurung sebagai langkah awal, lalu penerapan Bab 3 Subbab A dan B.
-- **Istilah dan definisi:** Sifat distributif dan tanda kurung.
+- **Istilah dan definisi:** Sifat distributif adalah aturan a(b + c) = ab + ac. Tanda kurung adalah pengelompokan yang dibuka dengan distributif sebelum persamaan diselesaikan.
 - **Notasi:** Langkah penguraian ditulis sebagai baris terpisah dengan alasan distributif.
 - **Persamaan atau metode:** a(b + c) = ab + ac untuk setiap suku di dalam kurung, lalu selesaikan bentuk linear.
 - **Asumsi dan batas:** Kurung hanya berisi bentuk linear. Kurung bersarang dibahas pada Subbab B.
@@ -1813,7 +1813,7 @@
 - **Tujuan:** Pembaca dapat menguraikan kurung yang didahului tanda minus dengan membalik tanda setiap suku di dalamnya.
 - **Cakupan:** −(2x − 5) = x + 1 menjadi x = 4/3; 5 − (x + 2) = 2x menjadi x = 1; kurung bersarang sederhana seperti −(x − (x + 1)) = 1.
 - **Kedalaman:** Penguraian dari dalam ke luar, dengan penulisan setiap langkah tanda.
-- **Istilah dan definisi:** Tanda minus di depan kurung sebagai pengali −1.
+- **Istilah dan definisi:** Tanda minus di depan kurung adalah pengali −1, sehingga −(a + b) = −a − b dan setiap suku di dalam kurung berubah tanda.
 - **Notasi:** Tanda minus di depan kurung diperlakukan sebagai pengali −1.
 - **Persamaan atau metode:** −(a − b) = −a + b, dengan tanda setiap suku di dalam kurung dibalik.
 - **Asumsi dan batas:** Kurung bersarang terbatas pada dua lapis.
@@ -1830,7 +1830,7 @@
 - **Tujuan:** Pembaca dapat menghapus pecahan konstanta dengan mengalikan semua suku dengan penyebut persekutuan terkecil.
 - **Cakupan:** (x + 1)/2 + (x − 1)/3 = 4 menjadi x = 23/5, dengan pemeriksaan 14/5 + 6/5 = 4; (x/4) − 1 = (x − 2)/6 menjadi x = 8.
 - **Kedalaman:** Penentuan penyebut persekutuan, pengalian setiap suku, dan penyederhanaan sebelum isolasi.
-- **Istilah dan definisi:** Penyebut persekutuan dan pengalian semua suku.
+- **Istilah dan definisi:** Penyebut persekutuan adalah penyebut yang sama untuk semua suku pecahan. Pengalian semua suku dengan penyebut itu menghilangkan pecahan dari persamaan.
 - **Notasi:** Kelipatan persekutuan terkecil ditulis eksplisit, misalnya KPK(2, 3) = 6.
 - **Persamaan atau metode:** Kalikan setiap suku, termasuk suku konstanta, dengan KPK penyebut.
 - **Asumsi dan batas:** Semua penyebut adalah konstanta tak nol. Penyebut variabel dibahas di Bab 5.
@@ -1847,7 +1847,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan yang memuat satu pecahan pada tiap ruas dengan perkalian silang yang sah.
 - **Cakupan:** x/3 = (x + 2)/5 menjadi x = 3; 2/3 = (x − 1)/6 menjadi x = 5.
 - **Kedalaman:** Penjelasan bahwa perkalian silang setara dengan mengalikan kedua ruas dengan kedua penyebut yang tak nol.
-- **Istilah dan definisi:** Perkalian silang dan kesetaraan dua pecahan.
+- **Istilah dan definisi:** Perkalian silang adalah kesetaraan a/b = c/d jika dan hanya jika ad = bc, dengan b dan d tidak nol. Aturan ini dipakai untuk menyamakan dua pecahan.
 - **Notasi:** a/b = c/d dengan b ≠ 0 dan d ≠ 0 menjadi ad = bc.
 - **Persamaan atau metode:** a/b = c/d ⇔ ad = bc untuk b ≠ 0 dan d ≠ 0.
 - **Asumsi dan batas:** Penyebut harus konstanta tak nol. Perkalian silang untuk penyebut variabel dibahas di Bab 5.
@@ -1864,7 +1864,7 @@
 - **Tujuan:** Pembaca dapat mengenali persamaan dengan kurung yang berakhir pada identitas atau kontradiksi setelah penguraian.
 - **Cakupan:** 2(x + 3) = 2x + 6 menjadi ℝ; 3(x − 1) = 3x + 1 menjadi ∅.
 - **Kedalaman:** Analisis bentuk akhir setelah penguraian dan pengumpulan suku, dengan dua contoh berdampingan.
-- **Istilah dan definisi:** Identitas dan kontradiksi pada persamaan berkurung.
+- **Istilah dan definisi:** Persamaan berkurung adalah persamaan yang memuat tanda kurung. Identitas dan kontradiksi pada persamaan semacam ini dikenali setelah kurung dibuka dan suku sejenis digabung.
 - **Notasi:** S = ℝ untuk identitas dan S = ∅ untuk kontradiksi.
 - **Persamaan atau metode:** Uraikan kurung, kumpulkan suku, lalu tentukan pernyataan konstan yang tersisa.
 - **Asumsi dan batas:** Hasil akhir ditentukan oleh pernyataan konstan yang tersisa, sesuai Bab 3 Subbab E.
@@ -1892,7 +1892,7 @@
 - **Tujuan:** Pembaca dapat menentukan syarat penyebut tidak nol sebelum menyentuh persamaannya.
 - **Cakupan:** 3/(x − 2) = 1 memerlukan x ≠ 2; 5/(2x + 4) = 1 memerlukan x ≠ −2.
 - **Kedalaman:** Penurunan syarat dari penyebut linear, lalu penulisan syarat sebagai bagian awal penyelesaian.
-- **Istilah dan definisi:** Syarat penyebut, domain, dan nilai terlarang.
+- **Istilah dan definisi:** Syarat penyebut adalah pembatasan nilai variabel agar penyebut tidak nol. Domain adalah himpunan nilai yang memenuhi syarat itu, dan nilai terlarang adalah nilai di luar domain.
 - **Notasi:** x ≠ c untuk syarat penyebut; D = ℝ \ {c} untuk domain.
 - **Persamaan atau metode:** Untuk penyebut f(x), tulis syarat f(x) ≠ 0 sebelum perkalian.
 - **Asumsi dan batas:** Penyebut berupa bentuk linear. Penyebut kuadrat dibahas di Bab 8.
@@ -1909,7 +1909,7 @@
 - **Tujuan:** Pembaca dapat menghapus penyebut variabel dengan mengalikan kedua ruas dengan penyebut yang sudah dijamin tak nol.
 - **Cakupan:** 3/(x − 2) = 1 menjadi 3 = x − 2 dan x = 5; 4/(x + 1) = 2 menjadi x = 1.
 - **Kedalaman:** Prosedur tiga langkah: tulis syarat, kalikan, selesaikan, lalu cocokkan hasil dengan syarat.
-- **Istilah dan definisi:** Pengali bernilai tak nol pada domain.
+- **Istilah dan definisi:** Pengali bernilai tak nol pada domain adalah ekspresi yang tidak sama dengan nol untuk setiap nilai variabel dalam domain, sehingga boleh dipakai untuk mengalikan atau membagi kedua ruas.
 - **Notasi:** Tanda (x − 2) ≠ 0 ditulis sebelum perkalian, dan langkah perkalian diberi alasan.
 - **Persamaan atau metode:** Kalikan kedua ruas dengan f(x) yang tak nol pada domain, lalu selesaikan.
 - **Asumsi dan batas:** Penyebut tak nol pada solusi yang diterima. Penyebut yang mungkin nol dibahas di Subbab E.
@@ -1926,7 +1926,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan dengan dua penyebut linear berbeda melalui perkalian silang dan pengecekan syarat.
 - **Cakupan:** 2/(x + 1) = 3/(x − 1) menjadi x = −5; pemeriksaan pada x = −5: 2/(−4) = −1/2 dan 3/(−6) = −1/2.
 - **Kedalaman:** Penurunan dua syarat (x ≠ −1 dan x ≠ 1), penyelesaian persamaan linear, lalu pemeriksaan terhadap persamaan asal.
-- **Istilah dan definisi:** Perkalian silang untuk penyebut linear.
+- **Istilah dan definisi:** Perkalian silang untuk penyebut linear adalah langkah mengalikan dua pecahan yang penyebutnya berbentuk linear sehingga menjadi persamaan tanpa pecahan.
 - **Notasi:** D = ℝ \ {−1, 1} sebagai domain.
 - **Persamaan atau metode:** a/f = b/g ⇒ a·g = b·f dengan f ≠ 0 dan g ≠ 0.
 - **Asumsi dan batas:** Dua penyebut linear tanpa faktor kuadrat. Bentuk yang lebih kompleks dibahas di Bab 8.
@@ -1943,7 +1943,7 @@
 - **Tujuan:** Pembaca dapat menerima atau menolak hasil persamaan rasional berdasarkan domain yang ditentukan sejak awal.
 - **Cakupan:** (x + 3)/(x − 3) = 0 menghasilkan x = −3 yang diterima; x/(x − 1) = 1 menghasilkan 0 = −1, sehingga S = ∅.
 - **Kedalaman:** Pembedaan antara hasil yang tidak memenuhi persamaan dan hasil yang berada di luar domain.
-- **Istilah dan definisi:** Solusi yang berada di dalam atau di luar domain.
+- **Istilah dan definisi:** Solusi yang berada di dalam atau di luar domain adalah hasil yang diperiksa terhadap syarat domain. Solusi di luar domain harus dibuang.
 - **Notasi:** S = ∅ ketika tidak ada nilai dalam domain yang memenuhi.
 - **Persamaan atau metode:** Periksa hasil terhadap syarat domain, lalu terhadap persamaan asal.
 - **Asumsi dan batas:** Persamaan dengan penyebut linear. Solusi semu pada persamaan kuadrat dibahas di Bab 8.
@@ -1960,7 +1960,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika hasil aljabar mengandung nilai yang justru dikecualikan oleh domain.
 - **Cakupan:** x/(x − 2) = 2/(x − 2) menghasilkan x = 2, tetapi x = 2 dikecualikan sehingga S = ∅; (x + 1)/(x + 1) = 1 menghasilkan S = ℝ \ {−1}.
 - **Kedalaman:** Perbandingan dua contoh yang tampak mirip namun hasil himpunannya berbeda karena domain.
-- **Istilah dan definisi:** Nilai terlarang yang muncul sebagai solusi aljabar.
+- **Istilah dan definisi:** Nilai terlarang adalah nilai variabel yang tidak diperbolehkan dalam ekspresi. Nilai terlarang yang muncul sebagai solusi aljabar harus ditolak.
 - **Notasi:** ℝ \ {−1} sebagai himpunan semua bilangan real kecuali −1.
 - **Persamaan atau metode:** Jika hasil perkalian silang memberi x = c dan c membuat penyebut nol, c dikecualikan.
 - **Asumsi dan batas:** Domain dihitung sebelum langkah perkalian, bukan setelahnya.
@@ -1988,7 +1988,7 @@
 - **Tujuan:** Pembaca dapat memaknai |x| sebagai jarak x ke 0 dan |x − p| sebagai jarak x ke p pada garis bilangan.
 - **Cakupan:** |−3| = 3; |x − 2| sebagai jarak dari x ke 2; perbandingan |3 + 5| dengan |3| + |5| yang tidak sama.
 - **Kedalaman:** Definisi bertahap: |x| = x untuk x ≥ 0 dan |x| = −x untuk x < 0, lalu tafsir geometris.
-- **Istilah dan definisi:** Nilai mutlak, jarak, dan definisi bertahap.
+- **Istilah dan definisi:** Nilai mutlak |x| adalah jarak bilangan x dari nol. Definisi bertahap menyatakan |x| = x untuk x ≥ 0 dan |x| = −x untuk x < 0.
 - **Notasi:** |·| untuk nilai mutlak; d(x, p) = |x − p| untuk jarak.
 - **Persamaan atau metode:** |x| = x jika x ≥ 0; |x| = −x jika x < 0; |x − p| adalah jarak x ke p.
 - **Asumsi dan batas:** Bilangan real saja. Sifat nilai mutlak pada bilangan kompleks tidak dibahas.
@@ -2005,7 +2005,7 @@
 - **Tujuan:** Pembaca dapat menentukan solusi |x| = c berdasarkan tanda c.
 - **Cakupan:** |x| = 5 menghasilkan x = 5 atau x = −5; |x| = 0 menghasilkan x = 0; |x| = −2 menghasilkan ∅.
 - **Kedalaman:** Analisis tiga kasus: c > 0, c = 0, dan c < 0, dengan alasan dari definisi jarak.
-- **Istilah dan definisi:** Konstanta c dan tandanya.
+- **Istilah dan definisi:** Konstanta c adalah bilangan pada ruas kanan persamaan |ax + b| = c. Tanda c menentukan apakah persamaan memiliki solusi.
 - **Notasi:** S = {−5, 5} untuk dua solusi; S = ∅ untuk tanpa solusi.
 - **Persamaan atau metode:** |x| = c: c > 0 memberi x = ±c; c = 0 memberi x = 0; c < 0 memberi ∅.
 - **Asumsi dan batas:** Nilai c sebagai konstanta. Persamaan dengan c bergantung pada variabel dibahas di Subbab D.
@@ -2022,7 +2022,7 @@
 - **Tujuan:** Pembaca dapat memisahkan |ax + b| = c menjadi dua persamaan linear dan memeriksa setiap solusi.
 - **Cakupan:** |2x − 1| = 5 menghasilkan x = 3 atau x = −2; pemeriksaan: |2·3 − 1| = 5 dan |2(−2) − 1| = 5.
 - **Kedalaman:** Penyusunan dua kasus ax + b = c dan ax + b = −c, lalu penyelesaian masing-masing secara linear.
-- **Istilah dan definisi:** Dua kasus untuk isi nilai mutlak ax + b.
+- **Istilah dan definisi:** Dua kasus untuk isi nilai mutlak ax + b adalah ax + b ≥ 0 dan ax + b < 0. Setiap kasus menghasilkan persamaan linear tanpa tanda mutlak.
 - **Notasi:** ax + b = c atau ax + b = −c sebagai dua cabang kasus.
 - **Persamaan atau metode:** |ax + b| = c ⇔ ax + b = c atau ax + b = −c untuk c ≥ 0.
 - **Asumsi dan batas:** c ≥ 0 agar kasus bermakna. Syarat untuk c negatif dibahas di Subbab B.
@@ -2039,7 +2039,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan |f(x)| = |g(x)| dengan menyamakan isi nilai mutlak atau menegasikan salah satu isi.
 - **Cakupan:** |x + 1| = |2x − 3| menghasilkan x = 4 dan x = 2/3; pemeriksaan x = 4: |5| = |5|, dan x = 2/3: |5/3| = |−5/3|.
 - **Kedalaman:** Dua kasus yang saling melengkapi, serta alasan mengapa kedua kasus harus diperiksa.
-- **Istilah dan definisi:** Isi nilai mutlak dan kasus negasi.
+- **Istilah dan definisi:** Isi nilai mutlak adalah ekspresi di dalam tanda |·|. Kasus negasi memecah |u| = c menjadi u = c atau u = −c.
 - **Notasi:** f(x) = g(x) atau f(x) = −g(x) sebagai dua cabang.
 - **Persamaan atau metode:** |f| = |g| ⇔ f = g atau f = −g.
 - **Asumsi dan batas:** Isi nilai mutlak berupa bentuk linear. Bentuk kuadrat dibahas di Bab 7.
@@ -2056,7 +2056,7 @@
 - **Tujuan:** Pembaca dapat menangani persamaan |f(x)| = g(x) dengan syarat g(x) ≥ 0 dan menolak hasil yang melanggar syarat.
 - **Cakupan:** |x − 1| = 2x menghasilkan x = 1/3 dan menolak x = −1 karena 2(−1) < 0; hasil akhir S = {1/3}.
 - **Kedalaman:** Penulisan syarat g(x) ≥ 0 sebelum kasus, lalu pengujian setiap kandidat solusi terhadap syarat tersebut.
-- **Istilah dan definisi:** Syarat nonnegatif pada ruas kanan.
+- **Istilah dan definisi:** Syarat nonnegatif pada ruas kanan adalah syarat c ≥ 0 agar persamaan |x| = c memiliki solusi, karena nilai mutlak tidak pernah negatif.
 - **Notasi:** S = {1/3} sebagai himpunan satu anggota.
 - **Persamaan atau metode:** |f| = g mensyaratkan g ≥ 0; setiap kandidat diuji terhadap syarat ini dan persamaan asal.
 - **Asumsi dan batas:** Hanya ruas kiri berupa nilai mutlak tunggal.
@@ -2084,7 +2084,7 @@
 - **Tujuan:** Pembaca dapat memfaktorkan persamaan kuadrat sederhana dan menggunakan sifat hasil kali nol untuk mencari solusinya.
 - **Cakupan:** x² − 5x + 6 = 0 menjadi (x − 2)(x − 3) = 0 sehingga x = 2 atau x = 3; x² − 9 = 0 menjadi x = ±3.
 - **Kedalaman:** Sifat hasil kali nol: jika ab = 0 maka a = 0 atau b = 0, dengan penjelasan mengapa sifat ini berlaku pada bilangan real.
-- **Istilah dan definisi:** Hasil kali nol dan faktorisasi.
+- **Istilah dan definisi:** Hasil kali nol adalah sifat bahwa jika pq = 0 maka p = 0 atau q = 0. Faktorisasi adalah penulisan persamaan sebagai hasil kali yang memanfaatkan sifat ini.
 - **Notasi:** Dua faktor dipisahkan dengan atau pada cabang solusi.
 - **Persamaan atau metode:** ab = 0 ⇔ a = 0 atau b = 0; faktorkan kuadrat lalu terapkan sifat ini.
 - **Asumsi dan batas:** Faktor dengan koefisien bilangan bulat sederhana. Pemfaktoran dengan koefisien pecahan tidak dibahas.
@@ -2101,7 +2101,7 @@
 - **Tujuan:** Pembaca dapat mengubah persamaan kuadrat menjadi bentuk kuadrat sempurna lalu menentukan solusinya.
 - **Cakupan:** x² + 6x + 5 = 0 menjadi (x + 3)² = 4 sehingga x = −1 atau x = −5; x² − 4x = 1 menjadi x = 2 ± √5.
 - **Kedalaman:** Prosedur: pindahkan konstanta, tambahkan kuadrat dari setengah koefisien x pada kedua ruas, lalu akarkan.
-- **Istilah dan definisi:** Kuadrat sempurna dan setengah koefisien x.
+- **Istilah dan definisi:** Kuadrat sempurna adalah bentuk (x + p)² = x² + 2px + p². Melengkapkan kuadrat menambahkan kuadrat dari setengah koefisien x.
 - **Notasi:** (x + p)² = q dengan q ≥ 0 untuk solusi real.
 - **Persamaan atau metode:** x² + bx = −c ⇒ (x + b/2)² = b²/4 − c, lalu akarkan kedua ruas.
 - **Asumsi dan batas:** Koefisien a = 1 pada contoh utama. Koefisien a lain dilakukan dengan membagi terlebih dahulu.
@@ -2118,7 +2118,7 @@
 - **Tujuan:** Pembaca dapat menggunakan rumus x = (−b ± √D)/(2a) dengan D = b² − 4ac untuk persamaan kuadrat umum.
 - **Cakupan:** 2x² − 3x − 2 = 0 dengan D = 25 menghasilkan x = 2 atau x = −1/2; persamaan dengan koefisien pecahan sederhana.
 - **Kedalaman:** Urutan penghitungan diskriminan, akar, dan penyederhanaan hasil, dengan asal rumus dari melengkapkan kuadrat.
-- **Istilah dan definisi:** Diskriminan D = b² − 4ac dan rumus akar.
+- **Istilah dan definisi:** Diskriminan D = b² − 4ac menentukan jumlah solusi real persamaan ax² + bx + c = 0. Rumus akar adalah x = (−b ± √D)/(2a).
 - **Notasi:** D sebagai diskriminan; √D untuk akar nonnegatif.
 - **Persamaan atau metode:** x = (−b ± √D)/(2a) untuk a ≠ 0.
 - **Asumsi dan batas:** a ≠ 0. Kasus a = 0 dibahas di Subbab E.
@@ -2135,7 +2135,7 @@
 - **Tujuan:** Pembaca dapat menentukan jumlah solusi real dari tanda diskriminan tanpa menghitung akarnya.
 - **Cakupan:** x² − 4x + 4 = 0 dengan D = 0 menghasilkan satu solusi x = 2; x² − 2x − 3 = 0 dengan D = 16 menghasilkan dua solusi; x² + 4 = 0 dengan D = −16 tidak memiliki solusi real.
 - **Kedalaman:** Tiga kelas berdasarkan tanda D, dengan interpretasi grafik sebagai pendahuluan Buku 04.
-- **Istilah dan definisi:** Jumlah solusi real berdasarkan tanda D.
+- **Istilah dan definisi:** Jumlah solusi real berdasarkan tanda D: D > 0 memberi dua solusi, D = 0 memberi satu solusi, dan D < 0 tidak memberi solusi real.
 - **Notasi:** S = ∅ untuk tanpa solusi real; S = {x₁, x₂} untuk dua solusi.
 - **Persamaan atau metode:** D > 0 memberi dua akar; D = 0 memberi satu akar ganda; D < 0 tidak memberi akar real.
 - **Asumsi dan batas:** Solusi dibatasi pada bilangan real. Solusi kompleks untuk D < 0 tidak dibahas di buku ini.
@@ -2152,7 +2152,7 @@
 - **Tujuan:** Pembaca dapat mengenali ketika persamaan tidak lagi kuadrat dan ketika akar terjadi dua kali pada nilai yang sama.
 - **Cakupan:** Jika a = 0, persamaan menjadi linear; x² = 0 menghasilkan akar ganda x = 0; x² − 6x + 9 = 0 menghasilkan x = 3 sebagai akar ganda.
 - **Kedalaman:** Pemisahan tiga kasus a = 0, D = 0, dan D > 0, dengan alasan tiap kasus.
-- **Istilah dan definisi:** Koefisien utama nol dan akar ganda.
+- **Istilah dan definisi:** Koefisien utama nol mengubah persamaan kuadrat menjadi linear. Akar ganda adalah akar yang muncul dua kali dalam pemfaktoran (x − r)² = 0.
 - **Notasi:** Akar ganda ditulis sebagai satu anggota himpunan solusi, misalnya S = {3}.
 - **Persamaan atau metode:** Jika a = 0, kembali ke persamaan linear; jika D = 0, akar ganda ditulis sekali.
 - **Asumsi dan batas:** Bentuk kuadrat dengan a ≠ 0 pada bagian utama. Kasus a = 0 dikembalikan ke Bab 3.
@@ -2180,7 +2180,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan rasional yang penyebutnya berbentuk selisih kuadrat dengan mengalikan dengan penyebut persekutuan.
 - **Cakupan:** 1/(x + 1) + 1/(x − 1) = 4/(x² − 1) menjadi x − 1 + x + 1 = 4, sehingga x = 2; pemeriksaan pada persamaan asal.
 - **Kedalaman:** Pemfaktoran x² − 1 = (x − 1)(x + 1) sebagai penyebut persekutuan, lalu penyederhanaan.
-- **Istilah dan definisi:** Penyebut selisih kuadrat dan faktorisasi x² − 1.
+- **Istilah dan definisi:** Penyebut selisih kuadrat adalah penyebut berbentuk x² − 1 = (x − 1)(x + 1). Faktorisasi ini membantu menentukan domain dan penyederhanaan pecahan.
 - **Notasi:** x² − 1 = (x − 1)(x + 1) sebagai identitas yang digunakan.
 - **Persamaan atau metode:** x² − 1 = (x − 1)(x + 1) dipakai sebagai penyebut persekutuan dengan syarat x ≠ ±1.
 - **Asumsi dan batas:** Domain x ≠ −1 dan x ≠ 1 ditentukan di awal.
@@ -2197,7 +2197,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan yang menghasilkan persamaan kuadrat dan menyisihkan akar yang dilarang domain.
 - **Cakupan:** x²/(x − 2) = 4/(x − 2) menghasilkan x² = 4, sehingga x = 2 atau x = −2; x = 2 dikecualikan sehingga S = {−2}.
 - **Kedalaman:** Analisis dua kandidat dari persamaan kuadrat hasil, lalu uji setiap kandidat terhadap domain.
-- **Istilah dan definisi:** Akar semu sebagai hasil yang dikecualikan domain.
+- **Istilah dan definisi:** Akar semu adalah nilai yang muncul dari proses aljabar tetapi dikecualikan oleh domain persamaan asal.
 - **Notasi:** S = {−2} sebagai hasil akhir dengan catatan x ≠ 2.
 - **Persamaan atau metode:** Selesaikan persamaan hasil, lalu buang kandidat yang melanggar syarat domain.
 - **Asumsi dan batas:** Penyebut linear tunggal. Pola ini diulang pada Subbab C.
@@ -2214,7 +2214,7 @@
 - **Tujuan:** Pembaca dapat mengubah persamaan rasional menjadi persamaan kuadrat, lalu memilih akar yang sah pada domain.
 - **Cakupan:** 3x/(x − 2) = 6/(x − 2) + x menghasilkan x² − 5x + 6 = 0 dengan akar x = 2 dan x = 3; x = 2 dikecualikan sehingga S = {3}.
 - **Kedalaman:** Penyederhanaan bertahap: kalikan dengan x − 2, susun menjadi kuadrat, faktorkan, lalu periksa domain.
-- **Istilah dan definisi:** Penyebut linear dan persamaan kuadrat hasil.
+- **Istilah dan definisi:** Penyebut linear adalah penyebut berbentuk ax + b. Persamaan kuadrat hasil muncul setelah dua pecahan dengan penyebut linear dikalikan silang.
 - **Notasi:** Domain x ≠ 2 dicatat sebelum langkah perkalian.
 - **Persamaan atau metode:** Kalikan dengan (x − c), susun menjadi kuadrat, faktorkan, lalu periksa domain.
 - **Asumsi dan batas:** Penyebut linear dengan satu syarat domain.
@@ -2231,7 +2231,7 @@
 - **Tujuan:** Pembaca dapat memeriksa hasil persamaan rasional dengan substitusi ke persamaan asal, bukan ke persamaan hasil antara.
 - **Cakupan:** Pada Subbab C, x = 3 disubstitusikan ke 3x/(x − 2) = 6/(x − 2) + x: ruas kiri 9/1 = 9 dan ruas kanan 6/1 + 3 = 9.
 - **Kedalaman:** Dua langkah pemeriksaan: periksa domain, lalu periksa kesamaan kedua ruas.
-- **Istilah dan definisi:** Pemeriksaan pada persamaan asal.
+- **Istilah dan definisi:** Pemeriksaan pada persamaan asal adalah langkah memasukkan kandidat solusi ke persamaan awal untuk memastikan kesamaan benar.
 - **Notasi:** Pemeriksaan ditulis sebagai dua ruas yang dibandingkan.
 - **Persamaan atau metode:** Substitusikan kandidat ke persamaan asal, bukan ke persamaan hasil antara.
 - **Asumsi dan batas:** Pemeriksaan dilakukan pada nilai yang sudah lolos domain.
@@ -2248,7 +2248,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika pembilang dan penyebut memiliki faktor yang sama.
 - **Cakupan:** (x + 1)/(x + 1) = 1 menghasilkan S = ℝ \ {−1}; (x − 2)/(x − 2) = 0 menghasilkan S = ∅ karena ruas kiri bernilai 1 pada setiap x ≠ 2.
 - **Kedalaman:** Pemisahan antara pernyataan yang benar pada domain dan nilai yang dikecualikan.
-- **Istilah dan definisi:** Identitas rasional dan pengecualian titik.
+- **Istilah dan definisi:** Identitas rasional adalah kesamaan pecahan yang benar untuk semua nilai dalam domain. Pengecualian titik adalah nilai yang tidak termasuk domain walaupun tampak memenuhi.
 - **Notasi:** ℝ \ {−1} untuk himpunan semua bilangan real kecuali −1.
 - **Persamaan atau metode:** Jika kedua ruas sama pada setiap x ≠ c, maka S = ℝ \ {c}.
 - **Asumsi dan batas:** Domain harus dicatat sebelum penyederhanaan. Penyederhanaan yang menghapus faktor tanpa syarat tidak sah.
@@ -2276,7 +2276,7 @@
 - **Tujuan:** Pembaca dapat menentukan syarat agar bilangan di bawah akar kuadrat tidak negatif.
 - **Cakupan:** √(x − 3) memerlukan x ≥ 3; √(4 − x) memerlukan x ≤ 4; √(x² − 4) memerlukan x ≤ −2 atau x ≥ 2.
 - **Kedalaman:** Penyelesaian pertidaksamaan radikand ≥ 0 dengan metode Bab 11 dan Bab 14 sebagai pengantar.
-- **Istilah dan definisi:** Radikand, akar kuadrat pokok, dan domain.
+- **Istilah dan definisi:** Radikand adalah bilangan atau ekspresi di bawah tanda akar. Akar kuadrat pokok bernilai nonnegatif, dan radikand harus nonnegatif agar terdefinisi.
 - **Notasi:** Domain ditulis sebagai interval, misalnya [3, ∞) untuk √(x − 3).
 - **Persamaan atau metode:** √f(x) terdefinisi jika f(x) ≥ 0.
 - **Asumsi dan batas:** Akar kuadrat dengan nilai nonnegatif sebagai hasil. Akar negatif tidak didefinisikan dalam bilangan real.
@@ -2293,7 +2293,7 @@
 - **Tujuan:** Pembaca dapat mengisolasi akar pada satu ruas, mengkuadratkan kedua ruas, dan menyelesaikan persamaan hasilnya.
 - **Cakupan:** √(x + 4) = x − 2 menghasilkan x = 0 atau x = 5; pemeriksaan x = 0 gagal karena √4 = 2 sedangkan 0 − 2 = −2; x = 5 diterima karena √9 = 3 dan 5 − 2 = 3.
 - **Kedalaman:** Penguraian kuadrat (x − 2)² dan syarat ruas kanan nonnegatif sebelum pengkuadratan dipahami sebagai pemeriksaan.
-- **Istilah dan definisi:** Isolasi akar dan pengkuadratan.
+- **Istilah dan definisi:** Isolasi akar adalah memisahkan akar ke satu ruas. Pengkuadratan adalah mengkuadratkan kedua ruas, yang dapat memunculkan solusi semu.
 - **Notasi:** S = {5} sebagai hasil akhir dengan catatan x ≥ 2 untuk ruas kanan.
 - **Persamaan atau metode:** Dari √f = g, bentuk f = g² dengan syarat g ≥ 0, lalu periksa setiap kandidat.
 - **Asumsi dan batas:** Akar diisolasi terlebih dahulu. Dua akar dibahas di Subbab C.
@@ -2310,7 +2310,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan dengan dua akar dengan mengisolasi satu akar, mengkuadratkan, dan mengulang langkah bila perlu.
 - **Cakupan:** √(x + 1) − √(x − 1) = 1 menghasilkan x = 5/4; pemeriksaan: √(9/4) − √(1/4) = 3/2 − 1/2 = 1.
 - **Kedalaman:** Dua kali pengkuadratan, dengan penyederhanaan tiap tahap dan pemeriksaan domain x ≥ 1 di awal.
-- **Istilah dan definisi:** Dua akar dalam satu persamaan.
+- **Istilah dan definisi:** Dua akar dalam satu persamaan adalah persamaan yang memuat dua tanda akar. Keduanya harus diisolasi satu per satu.
 - **Notasi:** √(x − 1) = 1/2 sebagai bentuk antara sebelum pengkuadratan kedua.
 - **Persamaan atau metode:** Isolasi satu akar, kuadratkan, isolasi sisa akar, lalu kuadratkan lagi.
 - **Asumsi dan batas:** Dua akar kuadrat dengan koefisien satu. Bentuk dengan koefisien lain dapat diselesaikan dengan prosedur yang sama.
@@ -2327,7 +2327,7 @@
 - **Tujuan:** Pembaca dapat mengenali persamaan akar yang tidak memiliki solusi karena ruas lain bernilai negatif.
 - **Cakupan:** √(2x + 1) = −3 menghasilkan 2x + 1 = 9 dan x = 4, tetapi karena akar kuadrat tidak negatif, S = ∅.
 - **Kedalaman:** Pemeriksaan tanda sebelum dan sesudah pengkuadratan, dengan alasan mengapa pengkuadratan dapat memunculkan solusi semu.
-- **Istilah dan definisi:** Tanda akar kuadrat pokok.
+- **Istilah dan definisi:** Tanda akar kuadrat pokok adalah sifat bahwa √x selalu bernilai nonnegatif. Sifat ini dipakai untuk menolak kandidat yang bertanda negatif.
 - **Notasi:** S = ∅ sebagai hasil ketika syarat tanda tidak terpenuhi.
 - **Persamaan atau metode:** √f(x) = g(x) mensyaratkan g(x) ≥ 0 sebelum pengkuadratan.
 - **Asumsi dan batas:** Akar kuadrat dalam bilangan real sebagai nilai nonnegatif.
@@ -2344,7 +2344,7 @@
 - **Tujuan:** Pembaca dapat menangani kasus ketika akar bernilai nol dan ketika radikand sama dengan nol.
 - **Cakupan:** √x = 0 menghasilkan x = 0; √(x − 2) = 0 menghasilkan x = 2; √(x − 2) + 1 = 1 menghasilkan x = 2.
 - **Kedalaman:** Analisis bentuk akar bernilai nol sebagai kasus khusus yang tetap sah.
-- **Istilah dan definisi:** Radikand nol dan akar bernilai nol.
+- **Istilah dan definisi:** Radikand nol adalah ekspresi di bawah akar yang bernilai nol. Akar dari radikand nol bernilai nol.
 - **Notasi:** √0 = 0 sebagai nilai akar pada radikand nol.
 - **Persamaan atau metode:** √0 = 0 adalah nilai yang sah dan tidak menimbulkan pembagian.
 - **Asumsi dan batas:** Akar kuadrat sederhana. Pengkuadratan tidak diperlukan untuk kasus nol.
@@ -2372,7 +2372,7 @@
 - **Tujuan:** Pembaca dapat membaca tanda ketidaksamaan sebagai perbandingan urutan antara dua bilangan.
 - **Cakupan:** 3 < 5; −2 ≥ −4; x ≤ 3 berarti x kurang dari atau sama dengan 3.
 - **Kedalaman:** Definisi a < b sebagai b − a > 0, dan hubungannya dengan tanda selisih.
-- **Istilah dan definisi:** Ketidaksamaan <, ≤, >, ≥ dan urutan bilangan real.
+- **Istilah dan definisi:** Lambang <, ≤, >, dan ≥ adalah lambang urutan bilangan real. Urutan dua bilangan real menyatakan mana yang lebih kecil atau lebih besar.
 - **Notasi:** <, ≤, >, dan ≥ dengan arti masing-masing.
 - **Persamaan atau metode:** a < b ⇔ b − a > 0.
 - **Asumsi dan batas:** Urutan bilangan real. Pembacaan tanda pada bentuk lain tidak dibahas.
@@ -2389,7 +2389,7 @@
 - **Tujuan:** Pembaca dapat menggambarkan himpunan solusi pertidaksamaan sederhana pada garis bilangan.
 - **Cakupan:** x ≥ 2 menghasilkan titik tertutup di 2 dengan sinar ke kanan; x < −1 menghasilkan titik terbuka di −1 dengan sinar ke kiri.
 - **Kedalaman:** Aturan titik tertutup untuk ≤ dan ≥, serta titik terbuka untuk < dan >.
-- **Istilah dan definisi:** Titik tertutup dan titik terbuka.
+- **Istilah dan definisi:** Titik tertutup adalah titik yang termasuk himpunan solusi, dipakai untuk ≤ dan ≥. Titik terbuka tidak termasuk, dipakai untuk < dan >.
 - **Notasi:** Titik terisi untuk tertutup dan titik kosong untuk terbuka.
 - **Persamaan atau metode:** Pada garis bilangan, ≤ dan ≥ memakai titik terisi; < dan > memakai titik kosong.
 - **Asumsi dan batas:** Garis bilangan satu dimensi. Penggambaran pada bidang koordinat dibahas di Buku 04.
@@ -2406,7 +2406,7 @@
 - **Tujuan:** Pembaca dapat memandang setiap pertidaksamaan sebagai himpunan bilangan real yang memenuhi syarat.
 - **Cakupan:** x > −1 sebagai himpunan semua bilangan real di kanan −1; S = {x ∈ ℝ | x > −1}.
 - **Kedalaman:** Hubungan antara pertidaksamaan, himpunan solusi, dan titik pada garis bilangan.
-- **Istilah dan definisi:** Himpunan solusi sebagai himpunan titik.
+- **Istilah dan definisi:** Himpunan solusi sebagai himpunan titik adalah kumpulan semua bilangan real yang memenuhi pertidaksamaan, ditulis dengan notasi himpunan.
 - **Notasi:** Notasi pembentuk himpunan {x ∈ ℝ | syarat}.
 - **Persamaan atau metode:** Tulis S = {x ∈ ℝ | syarat} untuk setiap pertidaksamaan.
 - **Asumsi dan batas:** Solusi yang berupa himpunan tak hingga dibahas lebih lanjut di Bab 11.
@@ -2423,7 +2423,7 @@
 - **Tujuan:** Pembaca dapat menerapkan sifat urutan saat menjumlahkan, mengalikan dengan bilangan positif, atau mengalikan dengan bilangan negatif.
 - **Cakupan:** a < b maka a + c < b + c; mengalikan dengan 2 mempertahankan arah; −2x > 6 menghasilkan x < −3.
 - **Kedalaman:** Penjelasan mengapa pengalian dengan bilangan negatif membalik arah ketidaksamaan.
-- **Istilah dan definisi:** Sifat urutan dan pembalikan tanda.
+- **Istilah dan definisi:** Sifat urutan dan pembalikan tanda adalah aturan bahwa mengalikan kedua ruas dengan bilangan negatif membalik arah ketidaksamaan.
 - **Notasi:** a < b dan c > 0 menghasilkan ac < bc; a < b dan c < 0 menghasilkan ac > bc.
 - **Persamaan atau metode:** c > 0: a < b ⇒ ac < bc; c < 0: a < b ⇒ ac > bc.
 - **Asumsi dan batas:** Pengalian dengan bilangan konstan. Pengalian dengan ekspresi bergantung variabel dibahas di Bab 14.
@@ -2440,7 +2440,7 @@
 - **Tujuan:** Pembaca dapat mengenali pertidaksamaan yang memiliki himpunan solusi ℝ atau ∅ tanpa bergantung pada pilihan variabel.
 - **Cakupan:** x² + 1 > 0 menghasilkan ℝ; x + 2 < x menghasilkan 2 < 0 sehingga ∅; 0·x < 3 menghasilkan ℝ karena 0 < 3 selalu benar.
 - **Kedalaman:** Analisis bentuk akhir setelah penyederhanaan, dengan alasan dari sifat bilangan real.
-- **Istilah dan definisi:** Pertidaksamaan yang selalu benar atau selalu salah.
+- **Istilah dan definisi:** Pertidaksamaan yang selalu benar berlaku untuk setiap bilangan real, sedangkan pertidaksamaan yang selalu salah tidak memiliki solusi.
 - **Notasi:** S = ℝ dan S = ∅ sebagai hasil akhir.
 - **Persamaan atau metode:** Setelah penyederhanaan, pernyataan konstan benar berarti S = ℝ dan salah berarti S = ∅.
 - **Asumsi dan batas:** Pernyataan konstan yang tersisa menentukan hasil akhir.
@@ -2468,7 +2468,7 @@
 - **Tujuan:** Pembaca dapat menulis himpunan solusi dalam notasi interval dengan kurung yang tepat.
 - **Cakupan:** (a, b) untuk terbuka; [a, b] untuk tertutup; (−∞, a] untuk sinar tertutup; ℝ sebagai (−∞, ∞).
 - **Kedalaman:** Hubungan antara titik ujung pada garis bilangan dan jenis kurung pada notasi interval.
-- **Istilah dan definisi:** Interval terbuka, tertutup, dan tak hingga.
+- **Istilah dan definisi:** Interval adalah himpunan bilangan real yang berurutan. Interval terbuka memakai kurung biasa, interval tertutup memakai kurung siku, dan ∞ selalu memakai kurung biasa.
 - **Notasi:** Kurung biasa untuk titik tidak termasuk dan kurung siku untuk titik termasuk; ∞ dan −∞ selalu memakai kurung biasa.
 - **Persamaan atau metode:** (a, b) untuk terbuka; [a, b] untuk tertutup; (−∞, a] untuk sinar tertutup.
 - **Asumsi dan batas:** Interval pada bilangan real. Interval gabungan dibahas di Bab 12.
@@ -2485,7 +2485,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan linear yang hanya memerlukan satu operasi dan menuliskan hasilnya sebagai interval.
 - **Cakupan:** 2x + 3 ≤ 9 menghasilkan x ≤ 3 atau (−∞, 3]; x + 5 > 2 menghasilkan x > −3 atau (−3, ∞).
 - **Kedalaman:** Penerapan Bab 2 Subbab A dan B pada pertidaksamaan, dengan catatan bahwa penjumlahan tidak mengubah arah.
-- **Istilah dan definisi:** Pertidaksamaan linear dan operasi konstan.
+- **Istilah dan definisi:** Pertidaksamaan linear adalah pertidaksamaan berderajat satu. Operasi konstan memindahkan suku atau mengalikan dengan bilangan positif tanpa membalik tanda.
 - **Notasi:** Hasil ditulis sebagai himpunan {x ∈ ℝ | x ≤ 3} dan sebagai interval (−∞, 3].
 - **Persamaan atau metode:** Lakukan operasi yang sama pada kedua ruas; penjumlahan tidak mengubah arah.
 - **Asumsi dan batas:** Operasi dengan bilangan positif atau penjumlahan. Pembalikan tanda dibahas di Subbab D.
@@ -2502,7 +2502,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan linear dengan kurung dan pecahan konstanta menggunakan urutan langkah yang sama dengan persamaan.
 - **Cakupan:** 3(x − 1) > 2x + 1 menghasilkan x > 4 atau (4, ∞); (x/2) − 1 ≥ 3 menghasilkan x ≥ 8 atau [8, ∞).
 - **Kedalaman:** Penguraian kurung dan penghilangan pecahan dengan penyebut persekutuan, lalu penyelesaian linear.
-- **Istilah dan definisi:** Kurung dan pecahan pada pertidaksamaan.
+- **Istilah dan definisi:** Kurung dan pecahan pada pertidaksamaan adalah bentuk yang diselesaikan dengan menguraikan kurung dan menghilangkan penyebut dengan pengali yang sesuai.
 - **Notasi:** Hasil akhir sebagai interval dengan jenis kurung yang sesuai.
 - **Persamaan atau metode:** Uraikan kurung, lalu kalikan dengan KPK penyebut konstan positif.
 - **Asumsi dan batas:** Penyebut konstanta tak nol. Penyebut variabel dibahas di Bab 14.
@@ -2519,7 +2519,7 @@
 - **Tujuan:** Pembaca dapat membalik arah pertidaksamaan ketika kedua ruas dikalikan atau dibagi dengan bilangan negatif.
 - **Cakupan:** −(x/3) < 2 menghasilkan x > −6 atau (−6, ∞); pemeriksaan x = 0: 0 < 2 benar dan 0 > −6 benar.
 - **Kedalaman:** Penjelasan pembalikan tanda dari sifat urutan dan contoh numerik yang memperlihatkan kesalahan jika tidak dibalik.
-- **Istilah dan definisi:** Pengali negatif dan pembalikan tanda.
+- **Istilah dan definisi:** Pengali negatif adalah bilangan kurang dari nol yang membalik tanda ketidaksamaan saat dikalikan dengan kedua ruas.
 - **Notasi:** Tanda yang dibalik ditulis eksplisit pada langkah pengalian.
 - **Persamaan atau metode:** Kalikan kedua ruas dengan c < 0, lalu balik tanda pertidaksamaan.
 - **Asumsi dan batas:** Pengali bernilai konstan negatif. Pengali bergantung variabel dibahas di Bab 14.
@@ -2536,7 +2536,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika variabel habis dan hanya menyisakan pernyataan konstan.
 - **Cakupan:** 2x + 1 < 2x menghasilkan 1 < 0 sehingga ∅; 2x + 1 > 2x menghasilkan 1 > 0 sehingga ℝ.
 - **Kedalaman:** Diagnostik dua pertidaksamaan yang tampak serupa namun memberi hasil berbeda.
-- **Istilah dan definisi:** Pernyataan konstan pada pertidaksamaan.
+- **Istilah dan definisi:** Pernyataan konstan pada pertidaksamaan adalah hasil berbentuk c < d tanpa variabel. Nilainya benar atau salah.
 - **Notasi:** S = ∅ dan S = ℝ atau (−∞, ∞).
 - **Persamaan atau metode:** Setelah variabel habis, sisa pernyataan konstan menentukan ∅ atau ℝ.
 - **Asumsi dan batas:** Hasil ditentukan oleh pernyataan konstan yang tersisa.
@@ -2564,7 +2564,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan yang memuat dua tanda sekaligus dengan mengubah semua bagian secara serentak.
 - **Cakupan:** −2 < 2x + 1 ≤ 7 menghasilkan −3/2 < x ≤ 3 atau (−3/2, 3]; pemeriksaan x = 0 menghasilkan −2 < 1 ≤ 7.
 - **Kedalaman:** Operasi yang sama diterapkan pada ketiga bagian, dengan pengecekan bahwa pengali konstan positif tidak membalik arah.
-- **Istilah dan definisi:** Pertidaksamaan ganda dan batas bawah serta atas.
+- **Istilah dan definisi:** Pertidaksamaan ganda adalah pertidaksamaan berbentuk a < f(x) ≤ b dengan batas bawah a dan batas atas b.
 - **Notasi:** Bentuk a < f(x) ≤ b sebagai satu pernyataan.
 - **Persamaan atau metode:** Untuk a < f(x) ≤ b, lakukan operasi yang sama pada ketiga bagian.
 - **Asumsi dan batas:** Operasi konstan pada tiga bagian. Pertidaksamaan ganda dengan variabel pada bagian tengah dan kanan sekaligus tidak dibahas.
@@ -2581,7 +2581,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi yang memenuhi dua syarat sekaligus.
 - **Cakupan:** x > 1 dan x ≤ 4 menghasilkan (1, 4]; x ≥ −2 dan x < 0 menghasilkan [−2, 0).
 - **Kedalaman:** Penggambaran dua interval pada garis bilangan, lalu pengambilan bagian yang beririsan.
-- **Istilah dan definisi:** Irisan (∩) dan kata dan.
+- **Istilah dan definisi:** Irisan (∩) adalah himpunan elemen yang berada di kedua himpunan. Kata “dan” pada syarat berarti irisan.
 - **Notasi:** Irisan ditulis dengan simbol ∩ atau kata dan.
 - **Persamaan atau metode:** S = S₁ ∩ S₂, yaitu bilangan yang memenuhi kedua syarat.
 - **Asumsi dan batas:** Dua interval. Irisan lebih dari dua syarat dapat dilakukan dengan prosedur yang sama.
@@ -2598,12 +2598,12 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi yang memenuhi salah satu dari dua syarat.
 - **Cakupan:** x < −1 atau x ≥ 3 menghasilkan (−∞, −1) ∪ [3, ∞); x ≤ 0 atau x ≥ 0 menghasilkan ℝ.
 - **Kedalaman:** Penggabungan interval pada garis bilangan, termasuk kasus ketika dua interval bersambung.
-- **Istilah dan definisi:** Gabungan (∪) dan kata atau.
+- **Istilah dan definisi:** Gabungan (∪) adalah himpunan elemen yang berada di salah satu atau kedua himpunan. Kata “atau” pada syarat berarti gabungan.
 - **Notasi:** Gabungan ditulis dengan simbol ∪ dan kata atau.
 - **Persamaan atau metode:** S = S₁ ∪ S₂, yaitu bilangan yang memenuhi salah satu syarat.
 - **Asumsi dan batas:** Dua interval. Gabungan tak hingga tidak dibahas.
 - **Contoh penerapan:** x < −1 atau x ≥ 3 ⇒ (−∞, −1) ∪ [3, ∞).
-- **Kesalahan umum:** Menganggap atau sebagai irisan dan menulis hasil kosong; menulis x ≤ 0 atau x ≥ 0 sebagai (−∞, 0) ∪ (0, ∞) dan kehilangan titik 0.
+- **Kesalahan umum:** Menulis x ≤ 0 atau x ≥ 0 sebagai (−∞, 0) ∪ (0, ∞) dan kehilangan titik 0.
 - **Keterkaitan:** Subbab B untuk irisan. Bab 13 untuk gabungan dari nilai mutlak.
 
 </details>
@@ -2615,7 +2615,7 @@
 - **Tujuan:** Pembaca dapat mengenali irisan yang kosong ketika dua syarat tidak memiliki bilangan yang sama.
 - **Cakupan:** x < 0 dan x > 2 menghasilkan ∅; x < 2 dan x > 2 menghasilkan ∅.
 - **Kedalaman:** Penentuan urutan batas kedua interval untuk melihat apakah keduanya bersinggungan.
-- **Istilah dan definisi:** Irisan kosong.
+- **Istilah dan definisi:** Irisan kosong adalah irisan dua himpunan yang tidak memiliki elemen bersama, dilambangkan ∅.
 - **Notasi:** S = ∅ sebagai hasil akhir.
 - **Persamaan atau metode:** S₁ ∩ S₂ = ∅ jika tidak ada bilangan yang memenuhi kedua syarat.
 - **Asumsi dan batas:** Dua interval linear. Pemeriksaan kasus bersinggungan dibahas di Subbab E.
@@ -2632,7 +2632,7 @@
 - **Tujuan:** Pembaca dapat menentukan irisan ketika dua interval bersinggungan pada satu titik ujung.
 - **Cakupan:** x ≤ 2 dan x ≥ 2 menghasilkan {2}; x < 2 dan x ≥ 2 menghasilkan ∅.
 - **Kedalaman:** Pemeriksaan jenis kurung di titik ujung, karena hanya titik tertutup di kedua syarat yang tersisa.
-- **Istilah dan definisi:** Titik singgung dua interval.
+- **Istilah dan definisi:** Titik singgung dua interval adalah titik ujung yang sama dari dua interval, dan menentukan apakah irisan memuat titik itu.
 - **Notasi:** {2} sebagai himpunan satu anggota, bukan interval.
 - **Persamaan atau metode:** Titik singgung masuk irisan hanya jika kedua syarat memuat titik tersebut.
 - **Asumsi dan batas:** Dua syarat dengan satu titik singgung.
@@ -2660,7 +2660,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan |x| < c dan |x| > c dengan memahami nilai mutlak sebagai jarak dari 0.
 - **Cakupan:** |x| < 3 menghasilkan (−3, 3); |x| > 3 menghasilkan (−∞, −3) ∪ (3, ∞).
 - **Kedalaman:** Perbandingan dua arah: jarak kurang dari c berarti di antara −c dan c, sedangkan jarak lebih dari c berarti di luar keduanya.
-- **Istilah dan definisi:** Nilai mutlak sebagai jarak.
+- **Istilah dan definisi:** Nilai mutlak sebagai jarak adalah |a − b| yang menyatakan jarak antara a dan b pada garis bilangan.
 - **Notasi:** Gabungan dua sinar dengan simbol ∪.
 - **Persamaan atau metode:** |x| < c ⇔ −c < x < c; |x| > c ⇔ x < −c atau x > c untuk c > 0.
 - **Asumsi dan batas:** c > 0. Kasus c ≤ 0 dibahas di Subbab E.
@@ -2677,7 +2677,7 @@
 - **Tujuan:** Pembaca dapat membaca |x − a| ≤ r sebagai interval berpusat di a dengan radius r.
 - **Cakupan:** |x − 2| ≤ 1 menghasilkan [1, 3]; |x + 4| < 2 menghasilkan (−6, −2).
 - **Kedalaman:** Penguraian menjadi −r ≤ x − a ≤ r, lalu penambahan a pada ketiga bagian.
-- **Istilah dan definisi:** Pusat dan radius interval.
+- **Istilah dan definisi:** Pusat dan radius interval: pada |x − p| < r, p adalah pusat dan r adalah radius yang bernilai positif.
 - **Notasi:** Pusat a dan radius r sebagai parameter interval.
 - **Persamaan atau metode:** |x − a| ≤ r ⇔ a − r ≤ x ≤ a + r untuk r ≥ 0.
 - **Asumsi dan batas:** r > 0. Pusat dan radius yang tidak standar dibahas melalui Subbab C.
@@ -2694,7 +2694,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan nilai mutlak dengan koefisien variabel selain satu.
 - **Cakupan:** |2x − 1| > 5 menghasilkan 2x − 1 > 5 atau 2x − 1 < −5, sehingga x > 3 atau x < −2.
 - **Kedalaman:** Pemecahan dua kasus lalu pembagian dengan koefisien positif yang tidak mengubah arah.
-- **Istilah dan definisi:** Koefisien a pada |ax + b|.
+- **Istilah dan definisi:** Koefisien a pada |ax + b| memengaruhi lebar interval solusi dan arah pembagian oleh a.
 - **Notasi:** Hasil ditulis sebagai (−∞, −2) ∪ (3, ∞).
 - **Persamaan atau metode:** Pecah menjadi dua pertidaksamaan linear, lalu bagi dengan a > 0.
 - **Asumsi dan batas:** a > 0 pada contoh utama. Koefisien negatif menambah pembalikan tanda seperti di Bab 11 Subbab D.
@@ -2711,7 +2711,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan |f(x)| < g(x) dengan syarat g(x) > 0 dan memeriksa irisan kedua kasus.
 - **Cakupan:** |x − 1| < x + 1 menghasilkan x > 0 atau (0, ∞); pemeriksaan x = 1 menghasilkan 0 < 2 benar; x = 0 menghasilkan 1 < 1 yang salah.
 - **Kedalaman:** Dua kasus pertidaksamaan linear dengan syarat tambahan dari ruas kanan, lalu irisan hasilnya.
-- **Istilah dan definisi:** Syarat ruas kanan positif.
+- **Istilah dan definisi:** Syarat ruas kanan positif adalah syarat c > 0 agar |x| < c atau |x| > c memiliki interval solusi yang tidak kosong.
 - **Notasi:** Syarat g(x) > 0 ditulis sebelum kasus, dan hasil akhir ditulis sebagai interval.
 - **Persamaan atau metode:** |f| < g ⇔ g > 0 dan −g < f < g.
 - **Asumsi dan batas:** Ruas kiri berupa nilai mutlak tunggal. Kasus dua nilai mutlak tidak dibahas.
@@ -2728,7 +2728,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika radius bernilai nol atau negatif.
 - **Cakupan:** |x| < 0 menghasilkan ∅; |x| ≤ 0 menghasilkan {0}; |x| > −1 menghasilkan ℝ karena nilai mutlak selalu nonnegatif.
 - **Kedalaman:** Alasan dari sifat nilai mutlak yang nonnegatif, sehingga pertidaksamaan dengan radius negatif dapat selalu benar atau selalu salah.
-- **Istilah dan definisi:** Radius nol dan negatif.
+- **Istilah dan definisi:** Radius nol dan negatif adalah kasus r ≤ 0 pada |x − p| < r yang menghasilkan himpunan kosong atau satu titik.
 - **Notasi:** S = ∅, S = {0}, dan S = ℝ.
 - **Persamaan atau metode:** |x| ≥ 0 selalu; jika r < 0, pertidaksamaan |x| < r kosong.
 - **Asumsi dan batas:** Radius konstan. Radius bergantung pada variabel tidak dibahas.
@@ -2756,7 +2756,7 @@
 - **Tujuan:** Pembaca dapat menggunakan akar persamaan kuadrat sebagai titik batas interval tanda.
 - **Cakupan:** x² − 5x + 6 > 0 menjadi (x − 2)(x − 3) > 0 sehingga x < 2 atau x > 3.
 - **Kedalaman:** Penjelasan bahwa tanda ekspresi hanya dapat berubah di akar, sehingga akar membatasi interval.
-- **Istilah dan definisi:** Akar, titik batas tanda, dan tanda nol.
+- **Istilah dan definisi:** Akar adalah nilai yang membuat ekspresi bernilai nol. Akar menjadi titik batas tanda, sehingga garis bilangan terbagi menjadi interval dengan tanda konstan.
 - **Notasi:** (−∞, 2) ∪ (3, ∞) sebagai hasil akhir.
 - **Persamaan atau metode:** Faktorkan ekspresi; akar membagi garis bilangan menjadi interval.
 - **Asumsi dan batas:** Akar real berbeda. Akar ganda dibahas di Subbab E.
@@ -2773,7 +2773,7 @@
 - **Tujuan:** Pembaca dapat menentukan tanda ekspresi pada tiap interval dengan menguji satu titik di dalamnya.
 - **Cakupan:** Untuk x² − 5x + 6: x = 0 memberi 6 (positif), x = 2,5 memberi −0,25 (negatif), x = 4 memberi 2 (positif).
 - **Kedalaman:** Pengujian tiap interval yang dibatasi akar, lalu penyusunan tabel tanda dalam bentuk kalimat.
-- **Istilah dan definisi:** Uji titik dan tanda tiap interval.
+- **Istilah dan definisi:** Uji titik adalah pemilihan satu nilai dalam setiap interval untuk menentukan tanda ekspresi pada interval itu.
 - **Notasi:** Tanda + dan − untuk setiap interval.
 - **Persamaan atau metode:** Pilih satu titik pada setiap interval dan hitung tanda ekspresinya.
 - **Asumsi dan batas:** Ekspresi kuadrat dengan dua akar real. Pengujian berulang dengan titik yang berbeda tidak diperlukan jika tanda sudah jelas.
@@ -2790,7 +2790,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan kuadrat yang koefisien x² negatif dengan membalik tanda terlebih dahulu.
 - **Cakupan:** −x² + 2x + 3 ≥ 0 menjadi x² − 2x − 3 ≤ 0, lalu (x − 3)(x + 1) ≤ 0 sehingga x ∈ [−1, 3].
 - **Kedalaman:** Pengalian dengan −1 yang membalik tanda, lalu analisis tanda pada faktor yang sudah dikenal.
-- **Istilah dan definisi:** Koefisien utama negatif.
+- **Istilah dan definisi:** Koefisien utama negatif adalah koefisien x² yang bernilai negatif, sehingga parabola membuka ke bawah dan tanda hasil berbalik.
 - **Notasi:** Hasil ditulis sebagai [−1, 3] dengan kurung siku karena titik ujung termasuk.
 - **Persamaan atau metode:** Kalikan dengan −1 dan balik tanda pertidaksamaan.
 - **Asumsi dan batas:** Akar real dan koefisien utama tidak nol.
@@ -2807,7 +2807,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi pertidaksamaan kuadrat ketika ekspresi tidak memiliki akar real.
 - **Cakupan:** x² + 2x + 5 > 0 menghasilkan ℝ karena D = −16 dan koefisien utama positif; x² + 2x + 5 < 0 menghasilkan ∅.
 - **Kedalaman:** Penggunaan diskriminan untuk menyimpulkan bahwa ekspresi selalu bertanda sama.
-- **Istilah dan definisi:** Diskriminan negatif dan tanda yang tetap.
+- **Istilah dan definisi:** Diskriminan negatif dan tanda yang tetap: D < 0 dengan a > 0 berarti ekspresi kuadrat selalu bernilai positif.
 - **Notasi:** S = ℝ dan S = ∅ sebagai hasil akhir.
 - **Persamaan atau metode:** Jika D < 0 dan koefisien utama positif, ekspresi selalu positif.
 - **Asumsi dan batas:** Koefisien utama positif. Kasus koefisien utama negatif dapat dibalik seperti Subbab C.
@@ -2824,7 +2824,7 @@
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika ekspresi kuadrat memiliki akar ganda dan tanda pertidaksamaan berbeda.
 - **Cakupan:** (x − 1)² ≥ 0 menghasilkan ℝ; (x − 1)² > 0 menghasilkan ℝ \ {1}; (x − 1)² ≤ 0 menghasilkan {1}.
 - **Kedalaman:** Analisis bahwa kuadrat bernilai nonnegatif dan hanya nol pada akar ganda.
-- **Istilah dan definisi:** Akar ganda dan pertidaksamaan tak ketat.
+- **Istilah dan definisi:** Akar ganda adalah akar dengan multiplisitas dua. Pada pertidaksamaan tak ketat, titik akar ikut menjadi solusi.
 - **Notasi:** ℝ \ {1} sebagai himpunan semua bilangan real kecuali 1.
 - **Persamaan atau metode:** (x − c)² ≥ 0 selalu benar dan bernilai nol hanya di c.
 - **Asumsi dan batas:** Akar ganda tunggal. Akar ganda pada polinomial berderajat lebih tinggi dibahas di Buku 03.
@@ -2852,7 +2852,7 @@
 - **Tujuan:** Pembaca dapat mengubah kalimat berbahasa Indonesia menjadi persamaan satu variabel.
 - **Cakupan:** "Dua kali umur ayah dikurangi 5 sama dengan 45" menjadi 2x − 5 = 45 sehingga x = 25; "Sebuah bilangan ditambah sepertiganya sama dengan 8" menjadi x + x/3 = 8 sehingga x = 6.
 - **Kedalaman:** Penentuan variabel, penerjemahan kata kunci seperti dua kali, dikurangi, dan sama dengan, lalu penyelesaian.
-- **Istilah dan definisi:** Variabel model dan kata kunci operasi.
+- **Istilah dan definisi:** Variabel model adalah lambang untuk besaran dalam soal. Kata kunci operasi adalah frasa dalam soal yang menunjukkan operasi matematis.
 - **Notasi:** Variabel didefinisikan sebelum persamaan ditulis, misalnya misalkan x adalah umur ayah.
 - **Persamaan atau metode:** Definisikan variabel, terjemahkan kalimat menjadi persamaan, lalu selesaikan.
 - **Asumsi dan batas:** Kalimat dengan satu besaran tak diketahui.
@@ -2869,7 +2869,7 @@
 - **Tujuan:** Pembaca dapat menyusun pertidaksamaan dari batas anggaran dan menentukan jumlah maksimum yang layak.
 - **Cakupan:** Biaya 5.000 per unit ditambah biaya tetap 20.000 tidak boleh melebihi 250.000 menghasilkan 5.000x ≤ 230.000 sehingga x ≤ 46; pemeriksaan x = 46: 230.000 + 20.000 = 250.000.
 - **Kedalaman:** Penyelesaian pertidaksamaan linear, lalu penafsiran bahwa jumlah unit harus bilangan bulat tidak negatif.
-- **Istilah dan definisi:** Batas anggaran dan syarat bilangan bulat.
+- **Istilah dan definisi:** Batas anggaran adalah jumlah dana maksimum yang tersedia. Syarat bilangan bulat berarti jumlah benda harus bilangan bulat nonnegatif.
 - **Notasi:** x bilangan bulat tidak negatif sebagai syarat konteks.
 - **Persamaan atau metode:** Biaya total ≤ anggaran dengan x bilangan bulat tak negatif.
 - **Asumsi dan batas:** Biaya konstan per unit dan tanpa diskon.
@@ -2886,8 +2886,8 @@
 - **Tujuan:** Pembaca dapat menyusun persamaan dari keliling dan hubungan antar sisi, lalu menghitung luas.
 - **Cakupan:** Persegi panjang dengan panjang sama dengan lebar ditambah 4 dan keliling 40: 2(l + l + 4) = 40 menghasilkan l = 8 dan panjang 12; luas 96.
 - **Kedalaman:** Penjabaran keliling, penyelesaian persamaan linear, lalu perhitungan luas dari hasil.
-- **Istilah dan definisi:** Keliling, luas, dan hubungan antar sisi.
-- **Notasi:** Lebar l dan panjang p = l + 4 sebagai variabel.
+- **Istilah dan definisi:** Keliling adalah jumlah panjang sisi luar sebuah bangun. Luas adalah ukuran area yang dibatasi bangun. Hubungan antar sisi adalah kesamaan yang menghubungkan panjang sisi-sisi bangun.
+- **Notasi:** l > 0 bersama persamaan l(l + 4) = 96.
 - **Persamaan atau metode:** K = 2(p + l) dan L = p·l dengan p = l + 4.
 - **Asumsi dan batas:** Bentuk persegi panjang dengan sisi positif.
 - **Contoh penerapan:** K = 40 ⇒ l = 8, p = 12, L = 96.
@@ -2903,8 +2903,8 @@
 - **Tujuan:** Pembaca dapat menolak solusi matematis yang tidak masuk akal pada konteks nyata.
 - **Cakupan:** Pada Subbab C, luas l(l + 4) = 96 menghasilkan l² + 4l − 96 = 0, sehingga l = 8 atau l = −12; l = −12 ditolak karena lebar harus positif, sedangkan l = 8 diterima.
 - **Kedalaman:** Pembedaan antara solusi aljabar yang benar dan solusi yang sah untuk konteks.
-- **Istilah dan definisi:** Solusi yang sah pada konteks.
-- **Notasi:** Syarat konteks ditulis sebagai l > 0 bersama persamaan l(l + 4) = 96.
+- **Istilah dan definisi:** Solusi yang sah pada konteks adalah solusi matematis yang juga memenuhi syarat konteks soal.
+- **Notasi:** S sebagai himpunan solusi; hanya nilai l yang memenuhi syarat konteks yang masuk ke S.
 - **Persamaan atau metode:** Tambahkan syarat konteks, misalnya panjang dan lebar positif, bersama persamaan model.
 - **Asumsi dan batas:** Konteks geometris. Model tanpa konteks fisik tidak memerlukan pemeriksaan ini.
 - **Contoh penerapan:** l(l + 4) = 96 ⇒ l = 8 atau l = −12; l = −12 ditolak.
@@ -2920,7 +2920,7 @@
 - **Tujuan:** Pembaca dapat menangani model yang menghasilkan nilai pecahan ketika konteks mensyaratkan bilangan bulat.
 - **Cakupan:** Membagi 25 orang ke dalam kelompok berisi 4 orang menghasilkan 6,25 kelompok; kesimpulan yang sah adalah 7 kelompok, dengan satu kelompok tidak penuh.
 - **Kedalaman:** Penafsiran hasil pecahan terhadap konteks: dibulatkan ke atas, ke bawah, atau ditolak, sesuai soal.
-- **Istilah dan definisi:** Pembulatan dan konteks hitung.
+- **Istilah dan definisi:** Pembulatan adalah penyesuaian nilai hasil ke bilangan bulat atau desimal tertentu sesuai konteks soal.
 - **Notasi:** Pembulatan ditulis eksplisit dengan alasan konteks.
 - **Persamaan atau metode:** Hitung hasil pecahan, lalu tentukan pembulatan sesuai konteks dan nyatakan alasannya.
 - **Asumsi dan batas:** Konteks menuntut jumlah utuh. Pembulatan tanpa alasan tidak dianggap sah.
@@ -2939,63 +2939,117 @@
 <details>
 <summary><strong>Buku 03: Polinomial: Operasi, Akar, Faktorisasi, dan Teorema Dasar</strong></summary>
 
-**Fokus:** Polinomial — Polinomial satu variabel, algoritma pembagian, akar dan multiplisitas, faktorisasi real/kompleks, teorema akar rasional, interpolasi, serta batas akar pengantar.
+**Fokus:** Polinomial satu variabel atas medan koefisien: bentuk dan derajat, operasi aritmetika, algoritma pembagian, teorema sisa dan faktor, akar dan multiplisitas, faktorisasi atas bilangan real dan kompleks, teorema akar rasional, hubungan koefisien dengan akar, interpolasi, serta batas akar.
 
 **Level:** Menengah
 
-**Prasyarat:** Operasi aljabar, persamaan dasar, eksponen, dan bilangan real; bilangan kompleks diperlukan untuk bagian faktorisasi kompleks.
+**Posisi dalam seri:** Buku ketiga cabang Aljabar. Bergantung pada Buku 01 dan Buku 02. Menjadi prasyarat langsung bagi Buku 04 (fungsi polinomial dan grafik), Buku 08 (polinomial karakteristik), Buku 10 (akar dan simetri), dan Buku 14 (ekstensi medan dan akar).
 
-**Tujuan buku:** Menyusun landasan teori polinomial dari operasi hingga analisis akar dan faktorisasi.
+**Prasyarat:** Operasi aljabar, persamaan dan pertidaksamaan satu variabel dari Buku 01 dan Buku 02, pangkat bilangan bulat, serta bilangan real. Bab 10 memakai bilangan kompleks secara ringkas, yaitu i² = −1 dan operasi dasarnya; penjelasan formal ada di Buku 09 dan sebaiknya dibaca sebelum Bab 10.
 
-**Cakupan:** Polinomial satu variabel, algoritma pembagian, akar dan multiplisitas, faktorisasi real/kompleks, teorema akar rasional, interpolasi, serta batas akar pengantar.
+**Jalur inti dan pengayaan:** Jalur inti adalah Bab 1 sampai Bab 12. Bab 13 sampai Bab 15 merupakan pengayaan: interpolasi, batas akar, dan studi kasus pembuktian identitas polinomial.
 
-**Batas cakupan:** Tidak membahas teori ideal polinomial multivariabel, basis Gröbner secara penuh, atau teori Galois.
+**Tujuan buku:** Menyusun landasan teori polinomial, dari operasi dasar sampai analisis akar dan faktorisasi, sebagai alat bagi fungsi, sistem, dan struktur aljabar pada buku-buku berikutnya.
 
-**Hasil belajar:** Menentukan derajat dan koefisien polinomial; melakukan operasi dan pembagian; menerapkan teorema sisa dan faktor; menganalisis akar, multiplisitas, faktorisasi, interpolasi, dan hubungan koefisien-akar.
+**Cakupan:** Polinomial satu variabel atas bilangan rasional, real, dan kompleks; derajat dan koefisien; penjumlahan, perkalian, dan pembagian; algoritma pembagian; teorema sisa dan faktor; akar dan multiplisitas; faktorisasi atas ℝ dan ℂ; teorema akar rasional; hubungan Vieta; interpolasi; batas akar.
 
-**Pola evaluasi:** Nilai pembagian polinomial, pembuktian teorema faktor/sisa, analisis multiplisitas, dan faktorisasi dengan medan dinyatakan.
+**Batas cakupan:** Tidak membahas teori ideal polinomial multivariabel, basis Gröbner secara penuh, teori Galois, atau algoritma faktorisasi berskala besar. Polinomial atas gelanggang umum dibahas di Buku 12.
+
+**Hasil belajar:** Menentukan derajat dan koefisien polinomial; melakukan operasi dan pembagian polinomial; menerapkan algoritma pembagian, teorema sisa, dan teorema faktor; menganalisis akar dan multiplisitasnya; memfaktorkan polinomial atas ℝ dan ℂ; memakai teorema akar rasional dan hubungan Vieta; menyusun polinomial dari data.
+
+**Pola evaluasi:** Perhitungan pembagian dan sisa, pembuktian teorema faktor dan sisa, analisis multiplisitas, faktorisasi dengan medan yang dinyatakan, dan pembandingan koefisien untuk membuktikan identitas.
 
 <details>
 <summary><strong>Bab 1: Definisi, derajat, dan representasi polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi, derajat, dan representasi polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Definisi, derajat, dan representasi polinomial”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Polinomial sebagai ekspresi f(x) = Σ aₖxᵏ atas suatu medan koefisien, dengan derajat sebagai ukuran utama strukturnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Definisi, derajat, dan representasi polinomial”.
+**Capaian bab:** Pembaca dapat menentukan derajat, koefisien, dan suku utama suatu polinomial; membedakan polinomial dari bentuk yang bukan polinomial; serta menyatakan konvensi untuk polinomial nol.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Definisi, derajat, dan representasi polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Polinomial satu variabel atas medan bilangan rasional, real, dan kompleks. Operasi aritmetika dibahas di Bab 3 dan Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Definisi, derajat, dan representasi polinomial</strong></summary>
+<summary><strong>A. Bentuk umum polinomial satu variabel</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Definisi, derajat, dan representasi polinomial” dalam Polinomial dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Pembaca dapat menuliskan polinomial satu variabel dalam bentuk umum dan menyebut setiap komponennya.
+- **Cakupan:** Bentuk f(x) = Σₖ₌₀ⁿ aₖxᵏ; koefisien; suku; contoh polinomial berderajat nol, satu, dua, dan tiga.
+- **Kedalaman:** Penjelasan bentuk umum dari contoh konkret ke notasi sigma. Pembuktian formal tidak diperlukan.
+- **Istilah dan definisi:** Polinomial atas medan K adalah ekspresi f(x) = Σₖ₌₀ⁿ aₖxᵏ dengan aₖ ∈ K untuk setiap k, dengan jumlah suku berhingga, dan x adalah variabel. Koefisien aₖ adalah bilangan pada pangkat ke-k.
+- **Notasi:** K untuk medan koefisien; x untuk variabel; K[x] untuk himpunan semua polinomial atas K; aₖ untuk koefisien ke-k.
+- **Persamaan atau metode:** Bentuk umum f(x) = Σₖ₌₀ⁿ aₖxᵏ dengan aₙ ≠ 0 untuk n ≥ 0. Koefisien yang bernilai nol tetap termasuk dalam bentuk umum.
+- **Asumsi dan batas:** Koefisien berasal dari medan yang ditetapkan; default bilangan real jika tidak disebut. Gelanggang polinomial umum dibahas di Buku 12.
+- **Contoh penerapan:** f(x) = 3x⁴ − x² + 7 memiliki a₄ = 3, a₃ = 0, a₂ = −1, a₁ = 0, dan a₀ = 7.
+- **Kesalahan umum:** Menganggap 3x⁴ − x² + 7 sebagai tiga polinomial terpisah; menghapus koefisien nol dari bentuk umum sehingga urutan pangkat hilang.
+- **Keterkaitan:** Buku 01 Bab 2 untuk suku dan koefisien. Subbab B untuk derajat. Buku 12 untuk gelanggang polinomial umum.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Definisi, derajat, dan representasi polinomial</strong></summary>
+<summary><strong>B. Derajat, koefisien utama, dan polinomial nol</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi, derajat, dan representasi polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Definisi, derajat, dan representasi polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Definisi, derajat, dan representasi polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Definisi, derajat, dan representasi polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Definisi, derajat, dan representasi polinomial” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan derajat dan koefisien utama polinomial, serta menyatakan derajat polinomial nol dengan konvensi yang benar.
+- **Cakupan:** Derajat deg f = n untuk aₙ ≠ 0; koefisien utama aₙ; polinomial nol; konstanta tak nol berderajat nol.
+- **Kedalaman:** Penentuan derajat dari bentuk akhir yang sudah disederhanakan, dengan alasan mengapa suku bernilai nol tidak dihitung.
+- **Istilah dan definisi:** Derajat polinomial tak nol f adalah pangkat tertinggi yang koefisiennya tidak nol. Koefisien utama adalah koefisien pada pangkat tertinggi tersebut. Polinomial nol adalah polinomial yang semua koefisiennya nol.
+- **Notasi:** deg f untuk derajat; lc(f) untuk koefisien utama; deg 0 didefinisikan sebagai −∞ sebagai konvensi.
+- **Persamaan atau metode:** Untuk f(x) = Σₖ aₖxᵏ, cari nilai terbesar k dengan aₖ ≠ 0; nilai itu adalah deg f dan aₖ adalah lc(f).
+- **Asumsi dan batas:** Konvensi deg 0 = −∞ dipakai agar rumus derajat hasil kali tetap berlaku. Konvensi ini tidak dipakai sebelum Bab 4.
+- **Contoh penerapan:** f(x) = (x² − 1)(x + 2) − x³ memiliki suku x³ yang saling meniadakan, sehingga f(x) = 2x² − x − 2 dengan deg f = 2 dan lc(f) = 2.
+- **Kesalahan umum:** Menentukan derajat sebelum menyederhanakan suku sejenis; menganggap konstanta 0 berderajat nol.
+- **Keterkaitan:** Subbab A untuk bentuk umum. Bab 4 Subbab A untuk derajat hasil kali. Buku 01 Bab 6 untuk penyederhanaan suku sejenis.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Definisi, derajat, dan representasi polinomial</strong></summary>
+<summary><strong>C. Membedakan polinomial dari bentuk yang bukan polinomial</strong></summary>
 
-**Brief:** Uji “Definisi, derajat, dan representasi polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa suatu ekspresi dan menentukan apakah ia polinomial atas medan yang ditetapkan.
+- **Cakupan:** Pangkat bulat tak negatif sebagai syarat; pangkat negatif, pangkat pecahan, akar variabel, dan variabel pada penyebut sebagai bukan polinomial; contoh 1/x, √x, dan x^(1/2).
+- **Kedalaman:** Klasifikasi berdasarkan syarat pangkat dan operasi yang diizinkan dalam pembentukan polinomial.
+- **Istilah dan definisi:** Monomial adalah polinomial dengan satu suku tak nol. Binomial dan trinomial masing-masing memiliki dua dan tiga suku tak nol. Ekspresi yang memuat pangkat negatif atau pecahan dalam variabel disebut fungsi rasional atau fungsi tak rasional, bukan polinomial.
+- **Notasi:** Monomial cxⁿ; binomial, trinomial sebagai sebutan jumlah suku tak nol.
+- **Persamaan atau metode:** Periksa setiap suku: pangkat variabel harus bilangan bulat tak negatif dan koefisien berasal dari medan yang ditetapkan.
+- **Asumsi dan batas:** Koefisien π atau √2 dapat dipakai sebagai koefisien jika berada dalam medan yang sesuai, misalnya ℝ.
+- **Contoh penerapan:** 2x³ − √2 x + 5 adalah polinomial atas ℝ; x⁻¹ + 3 dan √x + 1 bukan polinomial.
+- **Kesalahan umum:** Menganggap √2 sebagai variabel; menerima x² / (x + 1) sebagai polinomial karena pangkatnya bulat.
+- **Keterkaitan:** Subbab A untuk bentuk umum. Buku 02 Bab 5 untuk penyebut variabel. Bab 6 Subbab A untuk pembagian yang menghasilkan sisa.
+
+</details>
+
+<details>
+<summary><strong>D. Polinomial sebagai fungsi dan kesamaan dua polinomial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan polinomial sebagai ekspresi formal dari fungsi polinomial, lalu menentukan kapan dua polinomial dianggap sama.
+- **Cakupan:** Evaluasi f(c); kesamaan dua polinomial sebagai kesamaan koefisien; kasus medan terbatas yang berbeda dari medan tak terbatas.
+- **Kedalaman:** Argumen bahwa polinomial atas medan tak terbatas dengan nilai sama di tak hingga banyak titik harus identik. Pembuktian lengkap dibahas di Bab 7.
+- **Istilah dan definisi:** Fungsi polinomial adalah fungsi x ↦ f(x) yang dihasilkan dengan mengevaluasi polinomial f pada setiap elemen medan. Dua polinomial f dan g dikatakan sama jika koefisien yang bersesuaian sama, yaitu aₖ = bₖ untuk semua k.
+- **Notasi:** f(c) untuk nilai di c; f = g untuk kesamaan formal polinomial; ↦ untuk pemetaan.
+- **Persamaan atau metode:** Jika f = g sebagai polinomial, maka f(c) = g(c) untuk setiap c. Sebaliknya, pada medan tak terbatas, f(c) = g(c) untuk tak hingga banyak c mengakibatkan f = g.
+- **Asumsi dan batas:** Medan tak terbatas seperti ℝ dan ℂ. Pada medan hingga, dua polinomial berbeda dapat menghasilkan fungsi yang sama.
+- **Contoh penerapan:** x² dan x² + 0x + 0 sama sebagai polinomial. Pada medan ℤ₂, x² dan x menghasilkan fungsi yang sama, tetapi keduanya polinomial berbeda.
+- **Kesalahan umum:** Menganggap dua polinomial sama hanya karena nilainya sama di satu titik; mengabaikan syarat medan tak terbatas.
+- **Keterkaitan:** Subbab A untuk bentuk umum. Bab 7 untuk evaluasi dan teorema sisa. Buku 04 untuk fungsi polinomial dan grafik.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: derajat konstanta dan polinomial nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menangani kasus batas derajat ketika polinomial adalah konstanta tak nol atau polinomial nol.
+- **Cakupan:** f(x) = 5 berderajat nol; f(x) = 0 tanpa derajat yang didefinisikan secara standar; pengaruh kasus ini pada rumus derajat hasil kali dan jumlah.
+- **Kedalaman:** Pemisahan dua kasus dan penjelasan mengapa konvensi derajat nol harus dinyatakan eksplisit.
+- **Istilah dan definisi:** Polinomial konstan adalah polinomial berderajat nol atau polinomial nol. Konvensi deg 0 = −∞ menyatakan derajat polinomial nol secara formal agar aturan derajat tetap konsisten.
+- **Notasi:** f(x) = c untuk konstanta c; deg 0 = −∞ sebagai konvensi.
+- **Persamaan atau metode:** Untuk c ≠ 0, deg c = 0. Untuk polinomial nol, derajat tidak dihitung dengan definisi biasa dan konvensi dipakai untuk rumus.
+- **Asumsi dan batas:** Konvensi ini hanya untuk menyederhanakan rumus. Hasil yang bergantung pada derajat nol harus menyebut kasus ini secara eksplisit.
+- **Contoh penerapan:** Jika f = 5 dan g = x², maka deg(fg) = 2 = deg f + deg g. Jika g = 0, maka fg = 0 dan konvensi dipakai untuk memeriksa hasilnya.
+- **Kesalahan umum:** Menulis deg 0 = 0 tanpa penjelasan sehingga rumus hasil kali gagal pada polinomial nol; menganggap konstanta nol memiliki derajat nol.
+- **Keterkaitan:** Subbab B untuk definisi derajat. Bab 4 Subbab A untuk derajat hasil kali. Buku 01 Bab 2 Subbab E untuk ekspresi nol.
 
 </details>
 
@@ -3004,44 +3058,94 @@
 <details>
 <summary><strong>Bab 2: Koefisien, suku utama, dan bentuk standar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Koefisien, suku utama, dan bentuk standar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Koefisien, suku utama, dan bentuk standar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Penyusunan polinomial ke bentuk standar dengan pangkat menurun, agar koefisien, suku utama, dan derajat mudah dibaca.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Koefisien, suku utama, dan bentuk standar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menyusun polinomial ke bentuk standar, menentukan koefisien pada setiap pangkat termasuk yang nol, dan membuat polinomial monik dari polinomial tak nol.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Koefisien, suku utama, dan bentuk standar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bentuk standar atas satu variabel. Operasi antarpolinomial dibahas di Bab 3 dan Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Koefisien, suku utama, dan bentuk standar</strong></summary>
+<summary><strong>A. Penyusunan suku menurut pangkat menurun</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Koefisien, suku utama, dan bentuk standar” dalam Polinomial; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyusun polinomial dengan pangkat menurun dan menuliskan pangkat yang hilang sebagai suku nol.
+- **Cakupan:** 4 − x² + 3x³ menjadi 3x³ − x² + 4; 2x + x⁴ − 5 menjadi x⁴ + 0x³ + 0x² + 2x − 5.
+- **Kedalaman:** Urutan penyusunan dan alasan mengapa pangkat yang hilang harus dicatat ketika membaca koefisien.
+- **Istilah dan definisi:** Bentuk standar polinomial adalah penulisan dengan pangkat menurun dari kiri ke kanan, termasuk koefisien nol pada pangkat yang tidak muncul.
+- **Notasi:** f(x) = Σₖ aₖxᵏ ditulis dengan indeks k menurun dari n ke 0.
+- **Persamaan atau metode:** Kumpulkan suku sejenis, urutkan menurut pangkat, lalu isi setiap pangkat dari n sampai 0 dengan koefisien, termasuk nol.
+- **Asumsi dan batas:** Polinomial atas satu variabel. Urutan pangkat naik dipakai hanya bila dinyatakan.
+- **Contoh penerapan:** f(x) = 2x + x⁴ − 5 ditulis x⁴ + 0x³ + 0x² + 2x − 5 dengan koefisien berurutan 1, 0, 0, 2, −5.
+- **Kesalahan umum:** Menghapus pangkat yang koefisiennya nol sehingga koefisien bergeser; menyusun pangkat secara acak.
+- **Keterkaitan:** Bab 1 Subbab A untuk bentuk umum. Bab 3 Subbab A untuk penggabungan suku sejenis.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Koefisien, suku utama, dan bentuk standar</strong></summary>
+<summary><strong>B. Koefisien utama dan suku utama</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Koefisien, suku utama, dan bentuk standar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Koefisien, suku utama, dan bentuk standar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Koefisien, suku utama, dan bentuk standar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Koefisien, suku utama, dan bentuk standar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Koefisien, suku utama, dan bentuk standar” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengidentifikasi suku utama dan koefisien utama dari bentuk standar polinomial.
+- **Cakupan:** Suku utama aₙxⁿ; koefisien utama aₙ; contoh dengan koefisien utama positif, negatif, dan pecahan.
+- **Kedalaman:** Penjelasan bahwa suku utama menentukan perilaku polinomial untuk x besar, dengan pengantar tanpa pembuktian formal.
+- **Istilah dan definisi:** Suku utama adalah suku dengan pangkat tertinggi pada bentuk standar, yaitu aₙxⁿ. Koefisien utama adalah aₙ. Polinomial dengan koefisien utama 1 disebut monik.
+- **Notasi:** LT(f) untuk suku utama; lc(f) untuk koefisien utama; f monik jika lc(f) = 1.
+- **Persamaan atau metode:** Setelah bentuk standar, ambil suku pertama dari kiri. Koefisien utama adalah koefisien suku itu.
+- **Asumsi dan batas:** Polinomial tak nol. Suku utama polinomial nol tidak didefinisikan.
+- **Contoh penerapan:** Pada −3x⁴ + 2x − 1, LT(f) = −3x⁴ dan lc(f) = −3. Membagi dengan −3 menghasilkan polinomial monik x⁴ − (2/3)x + 1/3.
+- **Kesalahan umum:** Mengambil suku utama dari bentuk yang belum disusun; lupa tanda koefisien utama.
+- **Keterkaitan:** Subbab A untuk penyusunan. Bab 5 untuk pembagian dengan koefisien utama. Bab 14 untuk perilaku suku utama.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Koefisien, suku utama, dan bentuk standar</strong></summary>
+<summary><strong>C. Polinomial monik dan normalisasi</strong></summary>
 
-**Brief:** Uji “Koefisien, suku utama, dan bentuk standar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuat polinomial monik dengan membagi semua koefisien dengan koefisien utama, serta menjelaskan bahwa akar tidak berubah.
+- **Cakupan:** 2x² + 4x − 6 menjadi x² + 2x − 3; normalisasi dengan koefisien pecahan; kesamaan akar sebelum dan sesudah normalisasi.
+- **Kedalaman:** Penjelasan operasi pembagian dengan konstanta tak nol dan alasan akar tetap sama.
+- **Istilah dan definisi:** Normalisasi polinomial tak nol f adalah pembagian f dengan lc(f) sehingga hasilnya monik. Dua polinomial yang berbeda hanya oleh konstanta tak nol memiliki akar yang sama.
+- **Notasi:** f/c untuk pembagian semua koefisien dengan c ≠ 0; f_m untuk hasil normalisasi.
+- **Persamaan atau metode:** Hitung f_m(x) = f(x)/lc(f). Bandingkan f(c) = 0 dengan f_m(c) = 0 untuk memastikan akar sama.
+- **Asumsi dan batas:** Medan koefisien harus memuat invers lc(f), misalnya ℚ, ℝ, atau ℂ.
+- **Contoh penerapan:** 2x² + 4x − 6 = 2(x² + 2x − 3); kedua bentuk memiliki akar 1 dan −3.
+- **Kesalahan umum:** Membagi hanya suku utama, bukan seluruh polinomial; menganggap normalisasi mengubah akar.
+- **Keterkaitan:** Subbab B untuk koefisien utama. Bab 8 untuk akar dan Bab 11 untuk teorema akar rasional.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk standar dan kesamaan koefisien</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membaca kesamaan dua polinomial dari bentuk standar dengan membandingkan koefisien pada tiap pangkat.
+- **Cakupan:** 2x² + bx + 3 = cx² − 4x + d; kesamaan koefisien sebagai syarat; contoh menentukan b, c, dan d.
+- **Kedalaman:** Argumen kesamaan koefisien pada polinomial atas medan tak terbatas dan penerapannya sebagai metode penyelesaian.
+- **Istilah dan definisi:** Kesamaan koefisien adalah syarat bahwa dua polinomial dalam bentuk standar sama jika dan hanya jika koefisien pada setiap pangkat sama.
+- **Notasi:** [xᵏ]f untuk koefisien xᵏ pada f; kesamaan f = g berarti [xᵏ]f = [xᵏ]g untuk setiap k.
+- **Persamaan atau metode:** Susun kedua polinomial ke bentuk standar, samakan koefisien pangkat yang sama, lalu selesaikan sistem persamaan yang terbentuk.
+- **Asumsi dan batas:** Kesamaan sebagai polinomial, bukan sebagai fungsi pada satu nilai. Medan tak terbatas dipakai untuk pembuktiannya di Bab 7.
+- **Contoh penerapan:** Jika 2x² + bx + 3 = cx² − 4x + d untuk semua x, maka c = 2, b = −4, dan d = 3.
+- **Kesalahan umum:** Menyamakan koefisien tanpa menyusun ke bentuk standar; lupa pangkat yang hilang pada salah satu ruas.
+- **Keterkaitan:** Subbab A untuk bentuk standar. Bab 15 Subbab A untuk pembuktian identitas polinomial dengan koefisien.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: koefisien nol dan polinomial bersifat khusus</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menangani polinomial dengan banyak koefisien nol dan bentuk khusus seperti x^n dan a(x − c)^n.
+- **Cakupan:** x⁵ − 1 dengan empat koefisien nol di tengah; polinomial x^n dengan satu koefisien tak nol; bentuk a(x − c)^n yang koefisiennya perlu dijabarkan.
+- **Kedalaman:** Analisis bentuk khusus sebelum penjabaran dan pembacaan koefisien dengan cermat.
+- **Istilah dan definisi:** Binomial murni adalah polinomial xⁿ − c dengan koefisien selain suku utama dan suku konstanta nol. Polinomial xⁿ disebut monomial murni berderajat n.
+- **Notasi:** xⁿ − c untuk binomial murni; a(x − c)ⁿ untuk bentuk berpusat pada c.
+- **Persamaan atau metode:** Untuk x⁵ − 1, tulis koefisien 1, 0, 0, 0, 0, −1 pada pangkat 5 sampai 0. Untuk a(x − c)ⁿ, jabarkan dengan teorema binomial di Bab 4 Subbab C.
+- **Asumsi dan batas:** Koefisien di medan yang ditetapkan. Kasus n besar hanya disebut sebagai contoh, tanpa rumus umum tambahan.
+- **Contoh penerapan:** 2(x − 1)² = 2x² − 4x + 2 dengan koefisien 2, −4, dan 2.
+- **Kesalahan umum:** Melewatkan koefisien nol pada x⁵ − 1; menyimpulkan koefisien (x − 1)² tanpa penjabaran.
+- **Keterkaitan:** Subbab A untuk koefisien nol. Bab 4 Subbab C untuk penjabaran pangkat binomial.
 
 </details>
 
@@ -3050,44 +3154,94 @@
 <details>
 <summary><strong>Bab 3: Penjumlahan dan pengurangan polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penjumlahan dan pengurangan polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Penjumlahan dan pengurangan polinomial”.
+**Fokus bab:** Penjumlahan dan pengurangan polinomial melalui koefisien pada pangkat yang sama, termasuk perubahan derajat akibat pembatalan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Penjumlahan dan pengurangan polinomial”.
+**Capaian bab:** Pembaca dapat menghitung jumlah dan selisih polinomial, menentukan derajat hasilnya, dan mengenali kasus hasil nol.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Penjumlahan dan pengurangan polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Penjumlahan dan pengurangan. Perkalian dibahas di Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Penjumlahan dan pengurangan polinomial</strong></summary>
+<summary><strong>A. Penjumlahan koefisien pada pangkat yang sama</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Penjumlahan dan pengurangan polinomial” dalam Polinomial. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjumlahkan dua polinomial dengan menjumlahkan koefisien pada pangkat yang sama.
+- **Cakupan:** (2x³ − x + 4) + (x² + x − 4) = 2x³ + x²; penjumlahan dengan pangkat yang hilang.
+- **Kedalaman:** Penjumlahan koefisien sebagai operasi per pangkat, dengan penulisan bentuk standar sebelum dan sesudah.
+- **Istilah dan definisi:** Penjumlahan polinomial f + g adalah polinomial yang koefisien pada pangkat k sama dengan jumlah koefisien pangkat k dari f dan g.
+- **Notasi:** (f + g)(x) untuk jumlah sebagai polinomial; [xᵏ](f + g) = [xᵏ]f + [xᵏ]g.
+- **Persamaan atau metode:** Susun kedua polinomial ke bentuk standar, lalu jumlahkan koefisien tiap pangkat termasuk yang nol.
+- **Asumsi dan batas:** Koefisien berasal dari medan yang sama.
+- **Contoh penerapan:** (2x³ − x + 4) + (x² + x − 4) memberi koefisien 2, 1, 0, 0 sehingga hasilnya 2x³ + x².
+- **Kesalahan umum:** Menjumlahkan konstanta dan variabel yang tidak sejenis; lupa menjumlahkan koefisien nol pada pangkat yang hilang.
+- **Keterkaitan:** Bab 2 Subbab A untuk bentuk standar. Buku 01 Bab 8 untuk penjumlahan bentuk aljabar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Penjumlahan dan pengurangan polinomial</strong></summary>
+<summary><strong>B. Pengurangan dan perubahan tanda koefisien</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Penjumlahan dan pengurangan polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Penjumlahan dan pengurangan polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Penjumlahan dan pengurangan polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Penjumlahan dan pengurangan polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Penjumlahan dan pengurangan polinomial” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung selisih dua polinomial dengan mengubah tanda setiap koefisien pada polinomial pengurang.
+- **Cakupan:** (3x² + 2x − 1) − (3x² − 5) = 2x + 4; pengurangan yang menghasilkan pembatalan pangkat tertinggi.
+- **Kedalaman:** Penerapan f − g = f + (−g) dan alasan mengapa tanda seluruh suku pengurang harus diubah.
+- **Istilah dan definisi:** Lawan polinomial g adalah −g, yaitu polinomial dengan setiap koefisien dikalikan −1. Selisih f − g didefinisikan sebagai f + (−g).
+- **Notasi:** −g untuk lawan; f − g untuk selisih.
+- **Persamaan atau metode:** Ubah tanda semua koefisien g, lalu lakukan penjumlahan biasa.
+- **Asumsi dan batas:** Operasi pada medan koefisien yang memiliki lawan, yaitu setiap medan.
+- **Contoh penerapan:** (3x² + 2x − 1) − (3x² − 5) = 3x² + 2x − 1 − 3x² + 5 = 2x + 4.
+- **Kesalahan umum:** Hanya mengubah tanda suku pertama pengurang; lupa mengubah tanda konstanta.
+- **Keterkaitan:** Subbab A untuk penjumlahan. Buku 01 Bab 8 Subbab B untuk tanda distributif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Penjumlahan dan pengurangan polinomial</strong></summary>
+<summary><strong>C. Derajat hasil dan pembatalan suku utama</strong></summary>
 
-**Brief:** Uji “Penjumlahan dan pengurangan polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memprediksi derajat hasil penjumlahan atau pengurangan dan mengenali kapan derajat turun karena pembatalan.
+- **Cakupan:** (x³ + 2x) + (−x³ + x²) = x² + 2x dengan derajat turun dari 3 ke 2; penjumlahan dengan derajat sama tanpa pembatalan.
+- **Kedalaman:** Aturan deg(f + g) ≤ max(deg f, deg g) dan kondisi kesamaan saat koefisien utama tidak saling meniadakan.
+- **Istilah dan definisi:** Pembatalan suku utama terjadi jika dua polinomial memiliki derajat sama dan koefisien utama berlawanan tanda sehingga pangkat tertinggi hilang dari hasil.
+- **Notasi:** deg(f + g) ≤ max{deg f, deg g} sebagai aturan umum.
+- **Persamaan atau metode:** Jumlahkan koefisien pangkat tertinggi terlebih dahulu. Jika hasilnya nol, turunkan pemeriksaan ke pangkat berikutnya.
+- **Asumsi dan batas:** Derajat yang digunakan adalah derajat polinomial tak nol.
+- **Contoh penerapan:** Pada f = x³ + 2x dan g = −x³ + x², deg f = deg g = 3, tetapi deg(f + g) = 2.
+- **Kesalahan umum:** Menyatakan derajat hasil selalu sama dengan derajat terbesar; lupa kemungkinan pembatalan.
+- **Keterkaitan:** Bab 1 Subbab B untuk derajat. Bab 4 Subbab A untuk derajat hasil kali yang tidak mengalami pembatalan.
+
+</details>
+
+<details>
+<summary><strong>D. Penjumlahan polinomial konstan dan pangkat yang berbeda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjumlahkan polinomial berderajat berbeda, termasuk konstanta, tanpa menggabungkan suku yang tidak sejenis.
+- **Cakupan:** 5x⁴ + 3 + 2x² − 7 = 5x⁴ + 2x² − 4; penjumlahan dengan monomial tunggal.
+- **Kedalaman:** Penggabungan hanya dilakukan pada pangkat yang sama dan penjelasan penulisan bentuk standar hasil akhir.
+- **Istilah dan definisi:** Suku sejenis dalam polinomial adalah suku dengan pangkat variabel yang sama. Konstanta termasuk pangkat nol.
+- **Notasi:** Pangkat 0 ditulis sebagai konstanta; koefisien pada pangkat yang tidak muncul dianggap nol.
+- **Persamaan atau metode:** Kelompokkan suku dengan pangkat yang sama, lalu tulis hasil dalam bentuk standar.
+- **Asumsi dan batas:** Polinomial atas satu variabel. Penggabungan variabel berbeda dibahas di Buku 01 Bab 8.
+- **Contoh penerapan:** 5x⁴ + 3 + 2x² − 7 menjadi 5x⁴ + 2x² − 4, dengan koefisien x³ dan x nol.
+- **Kesalahan umum:** Menggabungkan konstanta dengan suku x²; menulis hasil tanpa menyusun ulang ke bentuk standar.
+- **Keterkaitan:** Bab 2 Subbab A untuk bentuk standar. Buku 01 Bab 6 untuk suku sejenis.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: jumlah menjadi polinomial nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali penjumlahan yang menghasilkan polinomial nol dan menjelaskan konsekuensinya pada derajat.
+- **Cakupan:** (x² − 3x + 2) + (−x² + 3x − 2) = 0; g = −f menghasilkan f + g = 0.
+- **Kedalaman:** Argumen bahwa semua koefisien hasil nol sehingga derajat tidak terdefinisi dalam arti biasa.
+- **Istilah dan definisi:** Lawan aditif f untuk polinomial f adalah −f sehingga f + (−f) = 0. Polinomial nol adalah identitas penjumlahan pada K[x].
+- **Notasi:** 0 untuk polinomial nol; −f untuk lawan aditif.
+- **Persamaan atau metode:** Jika setiap koefisien hasil sama dengan nol, hasilnya adalah polinomial nol. Periksa semua pangkat sebelum menyimpulkan.
+- **Asumsi dan batas:** Konvensi derajat polinomial nol dari Bab 1 Subbab E.
+- **Contoh penerapan:** (x² − 3x + 2) + (−x² + 3x − 2) = 0, dengan semua koefisien nol.
+- **Kesalahan umum:** Menyimpulkan hasil nol padahal hanya satu pangkat yang nol; menulis derajat polinomial nol sebagai nol.
+- **Keterkaitan:** Bab 1 Subbab E untuk polinomial nol. Subbab B untuk lawan.
 
 </details>
 
@@ -3096,44 +3250,94 @@
 <details>
 <summary><strong>Bab 4: Perkalian dan identitas polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian dan identitas polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian dan identitas polinomial”.
+**Fokus bab:** Perkalian polinomial dengan distributif, derajat hasil kali, dan identitas pangkat binomial sebagai pola perhitungan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian dan identitas polinomial”.
+**Capaian bab:** Pembaca dapat mengalikan dua polinomial, menentukan derajat dan koefisien utama hasil kali, dan menjabarkan (x + a)(x + b) serta (x + a)ⁿ untuk n kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian dan identitas polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Perkalian dan identitas pangkat. Pembagian dibahas di Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perkalian dan identitas polinomial</strong></summary>
+<summary><strong>A. Derajat dan koefisien utama hasil kali</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Perkalian dan identitas polinomial” dalam Polinomial, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan derajat dan koefisien utama hasil kali dua polinomial tak nol tanpa menjabarkan seluruh hasil.
+- **Cakupan:** (2x + 1)(x² − 3) berderajat 3 dengan koefisien utama 2; hasil kali dua polinomial berderajat m dan n.
+- **Kedalaman:** Alasan bahwa koefisien utama hasil kali adalah hasil kali koefisien utama kedua faktor, sehingga tidak nol pada medan.
+- **Istilah dan definisi:** Derajat hasil kali polinomial tak nol f dan g adalah deg(fg) = deg f + deg g. Koefisien utama hasil kali adalah lc(f) · lc(g).
+- **Notasi:** deg(fg) untuk derajat hasil kali; lc(fg) = lc(f)lc(g).
+- **Persamaan atau metode:** Kalikan suku utama kedua faktor untuk mendapatkan suku utama hasil, lalu jumlahkan pangkatnya.
+- **Asumsi dan batas:** Medan koefisien tanpa pembagi nol, misalnya ℚ, ℝ, atau ℂ. Pada gelanggang dengan pembagi nol, aturan ini tidak selalu berlaku.
+- **Contoh penerapan:** (2x + 1)(x² − 3) = 2x³ + x² − 6x − 3 dengan derajat 3 = 1 + 2 dan lc = 2 · 1.
+- **Kesalahan umum:** Menjumlahkan derajat hanya dari satu faktor; menganggap hasil kali selalu memiliki koefisien utama 1.
+- **Keterkaitan:** Bab 1 Subbab B untuk derajat. Bab 3 Subbab C untuk perbedaan dengan penjumlahan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perkalian dan identitas polinomial</strong></summary>
+<summary><strong>B. Perkalian dengan distributif dan pengumpulan koefisien</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perkalian dan identitas polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perkalian dan identitas polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perkalian dan identitas polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perkalian dan identitas polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perkalian dan identitas polinomial” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengalikan polinomial dengan distributif, lalu mengumpulkan suku sejenis hingga bentuk standar.
+- **Cakupan:** (x + 2)(x² − x + 3) = x³ + x² + x + 6; perkalian polinomial tiga suku dengan dua suku.
+- **Kedalaman:** Penjabaran sistematis setiap suku, dengan pengecekan bahwa jumlah koefisien hasil sesuai pola.
+- **Istilah dan definisi:** Koefisien hasil kali pada pangkat k adalah jumlah semua hasil kali aᵢbⱼ dengan i + j = k, yaitu konvolusi koefisien.
+- **Notasi:** [xᵏ](fg) = Σᵢ+ⱼ=ₖ aᵢbⱼ.
+- **Persamaan atau metode:** Kalikan setiap suku f dengan setiap suku g, kumpulkan suku sejenis, lalu susun dalam bentuk standar.
+- **Asumsi dan batas:** Perkalian polinomial bersifat komutatif dan asosiatif pada medan koefisien.
+- **Contoh penerapan:** Untuk (x + 2)(x² − x + 3): x·x² = x³, x·(−x) + 2·x² = x², x·3 + 2·(−x) = x, dan 2·3 = 6.
+- **Kesalahan umum:** Lupa mengalikan suku konstanta; salah tanda saat mengalikan suku negatif.
+- **Keterkaitan:** Buku 01 Bab 9 untuk perkalian bentuk aljabar sederhana. Subbab A untuk derajat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perkalian dan identitas polinomial</strong></summary>
+<summary><strong>C. Pangkat binomial untuk n kecil</strong></summary>
 
-**Brief:** Uji “Perkalian dan identitas polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjabarkan (x + a)ⁿ untuk n = 2 dan n = 3, serta mengenali koefisien binomial sebagai pola.
+- **Cakupan:** (x + 1)³ = x³ + 3x² + 3x + 1; (x − 2)² = x² − 4x + 4; penggunaan segitiga Pascal sebagai pemeriksaan.
+- **Kedalaman:** Penurunan dari perkalian berulang dan pengamatan pola koefisien, tanpa pembuktian umum teorema binomial.
+- **Istilah dan definisi:** Koefisien binomial C(n, k) adalah banyaknya cara memilih k objek dari n objek, dan dipakai sebagai koefisien pada penjabaran (x + a)ⁿ.
+- **Notasi:** C(n, k) = n! / (k!(n − k)!) untuk bilangan asli n dan 0 ≤ k ≤ n.
+- **Persamaan atau metode:** Kalikan (x + a) berulang kali, atau gunakan koefisien C(n, k) untuk suku xⁿ⁻ᵏaᵏ.
+- **Asumsi dan batas:** Hanya untuk n kecil. Teorema binomial umum dibahas di buku lanjutan.
+- **Contoh penerapan:** (x + 1)³ memiliki koefisien 1, 3, 3, 1 sesuai C(3, k).
+- **Kesalahan umum:** Menulis (x + a)² = x² + a²; lupa suku silang 2ax.
+- **Keterkaitan:** Subbab A untuk derajat hasil kali. Bab 2 Subbab E untuk penjabaran a(x − c)ⁿ.
+
+</details>
+
+<details>
+<summary><strong>D. Identitas (x + a)(x + b) dan kesamaan polinomial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menggunakan identitas (x + a)(x + b) = x² + (a + b)x + ab sebagai pola untuk menyusun polinomial kuadrat.
+- **Cakupan:** (x + 2)(x − 3) = x² − x − 6; penyusunan polinomial kuadrat dari dua akar yang diketahui.
+- **Kedalaman:** Penjelasan bahwa identitas berlaku sebagai kesamaan polinomial, sehingga koefisiennya sama pada setiap pangkat.
+- **Istilah dan definisi:** Identitas polinomial adalah kesamaan dua polinomial yang berlaku untuk setiap nilai pada medan tak terbatas, sehingga koefisiennya sama pada setiap pangkat.
+- **Notasi:** (x + a)(x + b) ≡ x² + (a + b)x + ab, dengan ≡ untuk kesamaan polinomial.
+- **Persamaan atau metode:** Jumlahkan dua konstanta untuk koefisien x, dan kalikan keduanya untuk konstanta.
+- **Asumsi dan batas:** Kesamaan dibuktikan sebagai polinomial dengan perkalian langsung.
+- **Contoh penerapan:** Polinomial monik dengan akar 2 dan −3 adalah (x − 2)(x + 3) = x² + x − 6, sesuai (x + a)(x + b) dengan a = −2 dan b = 3.
+- **Kesalahan umum:** Menulis (x + a)(x + b) = x² + ab; menukar tanda akar ketika menyusun faktor.
+- **Keterkaitan:** Subbab C untuk pangkat binomial. Bab 12 Subbab A untuk hubungan koefisien dengan akar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: hasil kali nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan kapan hasil kali dua polinomial sama dengan polinomial nol.
+- **Cakupan:** (x − 2)(x − 5) = 0 sebagai polinomial hanya jika salah satu faktor nol; pengaruh medan pada pernyataan ini.
+- **Kedalaman:** Argumen dengan derajat: jika fg = 0 dan kedua faktor tak nol, derajat hasil kali menjadi tidak terdefinisi, sehingga kontradiksi.
+- **Istilah dan definisi:** Pembagi nol adalah elemen tak nol a dengan ab = 0 untuk suatu b tak nol. Medan tidak memiliki pembagi nol.
+- **Notasi:** fg = 0 sebagai kesamaan polinomial.
+- **Persamaan atau metode:** Gunakan aturan derajat pada bagian A untuk memastikan bahwa hasil kali polinomial tak nol tidak nol.
+- **Asumsi dan batas:** Medan koefisien. Pada gelanggang dengan pembagi nol, kesimpulan ini tidak berlaku.
+- **Contoh penerapan:** Jika (x − 2)(x − 5) = 0 sebagai fungsi di ℝ, maka x = 2 atau x = 5. Sebagai polinomial, faktor yang lain harus nol.
+- **Kesalahan umum:** Menyatakan (x − 2)(x − 5) = 0 sebagai polinomial hanya karena nilainya nol di dua titik; mengabaikan syarat medan.
+- **Keterkaitan:** Subbab A untuk derajat. Bab 7 Subbab B untuk teorema faktor.
 
 </details>
 
@@ -3142,44 +3346,94 @@
 <details>
 <summary><strong>Bab 5: Pembagian panjang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembagian panjang polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian panjang polinomial”.
+**Fokus bab:** Algoritma pembagian panjang untuk polinomial dengan pembagi berderajat tidak nol, dengan hasil bagi dan sisa.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian panjang polinomial”.
+**Capaian bab:** Pembaca dapat menghitung hasil bagi dan sisa pembagian panjang, serta memeriksanya dengan f = gq + r.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pembagian panjang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembagian panjang atas medan dengan koefisien utama pembagi tak nol. Teori algoritma pembagian formal dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pembagian panjang polinomial</strong></summary>
+<summary><strong>A. Pembagian dengan pembagi linear</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Pembagian panjang polinomial” dalam Polinomial.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membagi polinomial dengan pembagi linear x − c menggunakan pembagian panjang.
+- **Cakupan:** (x³ − 2x² + 4x − 1) ÷ (x − 1) menghasilkan hasil bagi x² − x + 3 dan sisa 2.
+- **Kedalaman:** Langkah demi langkah: bagi suku utama, kalikan, kurangkan, dan ulangi hingga derajat sisa lebih kecil dari pembagi.
+- **Istilah dan definisi:** Hasil bagi q dan sisa r pada pembagian f oleh g adalah polinomial yang memenuhi f = gq + r dengan r = 0 atau deg r < deg g.
+- **Notasi:** f = gq + r; q untuk hasil bagi; r untuk sisa.
+- **Persamaan atau metode:** Bagi suku utama f dengan suku utama g, catat hasilnya, kalikan dengan g, kurangkan dari f, lalu ulangi dengan sisa.
+- **Asumsi dan batas:** Koefisien utama pembagi tak nol, sehingga pembagian suku utama selalu mungkin pada medan.
+- **Contoh penerapan:** x³ − 2x² + 4x − 1 = (x − 1)(x² − x + 3) + 2 dengan sisa 2.
+- **Kesalahan umum:** Salah tanda saat mengurangkan; lupa menuliskan suku nol pada pangkat yang hilang.
+- **Keterkaitan:** Bab 2 Subbab A untuk bentuk standar. Bab 6 untuk teori algoritma pembagian.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pembagian panjang polinomial</strong></summary>
+<summary><strong>B. Pembagian dengan pembagi berderajat dua</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pembagian panjang polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pembagian panjang polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pembagian panjang polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pembagian panjang polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pembagian panjang polinomial” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membagi polinomial dengan pembagi berderajat dua dan menentukan sisa berderajat satu atau kurang.
+- **Cakupan:** (x⁴ + 2x² − 3) ÷ (x² + 1) menghasilkan hasil bagi x² + 1 dan sisa −4; (x³ + 2x − 1) ÷ (x² − 1) menghasilkan hasil bagi x dan sisa 3x − 1.
+- **Kedalaman:** Penerapan pembagian panjang dengan pembagi berderajat dua, termasuk penulisan pangkat yang hilang.
+- **Istilah dan definisi:** Sisa berderajat kurang dari pembagi disebut sisa minimal. Untuk pembagi berderajat dua, sisa paling tinggi berderajat satu.
+- **Notasi:** r(x) = ax + b sebagai sisa linear.
+- **Persamaan atau metode:** Gunakan langkah yang sama dengan subbab A dan hentikan saat derajat sisa kurang dari derajat pembagi.
+- **Asumsi dan batas:** Pembagi berderajat dua dengan koefisien utama tak nol.
+- **Contoh penerapan:** x⁴ + 2x² − 3 = (x² + 1)² − 4, sehingga sisanya −4.
+- **Kesalahan umum:** Menghentikan pembagian terlalu awal; lupa bahwa sisa boleh berderajat satu.
+- **Keterkaitan:** Subbab A untuk langkah dasar. Bab 6 Subbab C untuk sisa linear.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pembagian panjang polinomial</strong></summary>
+<summary><strong>C. Pemeriksaan hasil dengan f = gq + r</strong></summary>
 
-**Brief:** Uji “Pembagian panjang polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa hasil pembagian dengan mengalikan kembali dan menjumlahkan sisa.
+- **Cakupan:** Memeriksa (x − 1)(x² − x + 3) + 2 = x³ − 2x² + 4x − 1; memeriksa hasil pembagian berderajat dua.
+- **Kedalaman:** Prosedur pemeriksaan dengan perkalian lengkap dan perbandingan koefisien.
+- **Istilah dan definisi:** Pemeriksaan pembagian adalah verifikasi bahwa gq + r sama dengan f sebagai polinomial.
+- **Notasi:** f = gq + r sebagai syarat pemeriksaan.
+- **Persamaan atau metode:** Kalikan g dengan q, tambahkan r, lalu bandingkan koefisien dengan f.
+- **Asumsi dan batas:** Kesamaan dibandingkan sebagai polinomial, bukan hanya pada satu nilai.
+- **Contoh penerapan:** Untuk f = x³ − 2x² + 4x − 1, g = x − 1, q = x² − x + 3, r = 2; gq + r memberi x³ − 2x² + 4x − 1.
+- **Kesalahan umum:** Memeriksa hanya dengan satu nilai x; lupa menambahkan sisa saat memeriksa.
+- **Keterkaitan:** Subbab A dan B untuk hasil pembagian. Bab 7 Subbab A untuk pemeriksaan dengan nilai.
+
+</details>
+
+<details>
+<summary><strong>D. Pembagian yang habis dan pembagi berbentuk pangkat tiga</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali pembagian yang habis, yaitu sisa nol, dan menerapkannya pada selisih kubus.
+- **Cakupan:** (x³ − 8) ÷ (x − 2) menghasilkan x² + 2x + 4 dengan sisa 0; (x³ + 1) ÷ (x + 1) menghasilkan x² − x + 1 dengan sisa 0.
+- **Kedalaman:** Penafsiran sisa nol sebagai pembagian habis dan penghubungannya dengan faktor.
+- **Istilah dan definisi:** Pembagian habis adalah pembagian dengan sisa nol, sehingga g adalah faktor dari f.
+- **Notasi:** g | f untuk g membagi f.
+- **Persamaan atau metode:** Lakukan pembagian panjang dan periksa bahwa sisa akhir nol.
+- **Asumsi dan batas:** Medan koefisien. Faktorisasi lanjut dibahas di Bab 9 dan Bab 10.
+- **Contoh penerapan:** x³ − 8 = (x − 2)(x² + 2x + 4), dengan x² + 2x + 4 tanpa akar real.
+- **Kesalahan umum:** Menyimpulkan habis dari sisa yang tampak kecil; menulis sisa nol tanpa menyelesaikan langkah terakhir.
+- **Keterkaitan:** Bab 7 Subbab B untuk teorema faktor. Bab 9 untuk faktorisasi atas ℝ.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: derajat pembagi lebih besar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menangani pembagian ketika derajat yang dibagi lebih kecil dari derajat pembagi.
+- **Cakupan:** (x + 1) ÷ (x² + 1) menghasilkan hasil bagi 0 dan sisa x + 1; pembagian dengan polinomial yang sama menghasilkan hasil bagi 1.
+- **Kedalaman:** Penjelasan bahwa tidak ada langkah pembagian ketika deg f < deg g dan sisa sama dengan f.
+- **Istilah dan definisi:** Jika deg f < deg g, maka hasil bagi nol dan sisa f.
+- **Notasi:** q = 0 dan r = f.
+- **Persamaan atau metode:** Bandingkan derajat terlebih dahulu. Jika deg f < deg g, tulis q = 0 dan r = f. Jika f = g, tulis q = 1 dan r = 0.
+- **Asumsi dan batas:** Polinomial tak nol. Untuk f = 0, hasil bagi dan sisanya nol.
+- **Contoh penerapan:** (x + 1) = (x² + 1) · 0 + (x + 1).
+- **Kesalahan umum:** Memaksa langkah pembagian ketika derajat yang dibagi sudah lebih kecil; menulis sisa nol.
+- **Keterkaitan:** Bab 6 Subbab A untuk syarat deg r < deg g.
 
 </details>
 
@@ -3188,90 +3442,189 @@
 <details>
 <summary><strong>Bab 6: Algoritma pembagian dan sisa</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian dan sisa” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian dan sisa”.
+**Fokus bab:** Teori algoritma pembagian polinomial: keberadaan dan ketunggalan hasil bagi serta sisa dengan derajat yang lebih kecil dari pembagi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian dan sisa”.
+**Capaian bab:** Pembaca dapat menyatakan algoritma pembagian, menjelaskan ketunggalan hasil bagi dan sisa, dan menentukan sisa untuk pembagi berbentuk tertentu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma pembagian dan sisa” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
-
-<details>
-<summary><strong>A. Definisi, notasi, dan objek: Algoritma pembagian dan sisa</strong></summary>
-
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Algoritma pembagian dan sisa” pada Polinomial.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
+**Batas bab:** Algoritma pembagian atas medan. Teorema sisa dan faktor dibahas di Bab 7.
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Algoritma pembagian dan sisa</strong></summary>
+<summary><strong>A. Pernyataan algoritma pembagian polinomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Algoritma pembagian dan sisa” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Algoritma pembagian dan sisa</strong></summary>
-
-**Brief:** Susun alur metode untuk “Algoritma pembagian dan sisa”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan algoritma pembagian untuk polinomial atas medan dan menggunakannya sebagai dasar pembagian panjang.
+- **Cakupan:** Untuk f dan g ≠ 0, ada q dan r sehingga f = gq + r dengan r = 0 atau deg r < deg g.
+- **Kedalaman:** Penjelasan keberadaan melalui induksi pada derajat f, dengan langkah pembagian suku utama.
+- **Istilah dan definisi:** Algoritma pembagian adalah pernyataan bahwa untuk setiap pasangan polinomial f dan g ≠ 0 atas medan K, terdapat q dan r unik di K[x] dengan f = gq + r dan r = 0 atau deg r < deg g.
+- **Notasi:** K[x] untuk himpunan polinomial atas K; q untuk hasil bagi; r untuk sisa.
+- **Persamaan atau metode:** Induksi pada deg f: jika deg f < deg g, ambil q = 0; jika tidak, kurangkan kelipatan g untuk menurunkan derajat.
+- **Asumsi dan batas:** Koefisien utama g berada di K dan tak nol, sehingga pembagian koefisien selalu terdefinisi.
+- **Contoh penerapan:** Untuk f = x⁴ + 2x² − 3 dan g = x² + 1, q = x² + 1 dan r = −4.
+- **Kesalahan umum:** Menganggap algoritma berlaku ketika koefisien utama pembagi nol; lupa syarat deg r < deg g.
+- **Keterkaitan:** Bab 5 untuk langkah pembagian panjang. Subbab B untuk ketunggalan.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Algoritma pembagian dan sisa</strong></summary>
+<summary><strong>B. Ketunggalan hasil bagi dan sisa</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Algoritma pembagian dan sisa” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa hasil bagi dan sisa dengan syarat derajat tersebut tunggal.
+- **Cakupan:** Jika f = gq₁ + r₁ = gq₂ + r₂, maka q₁ = q₂ dan r₁ = r₂; contoh dengan pembagi x − 1.
+- **Kedalaman:** Argumen selisih: g(q₁ − q₂) = r₂ − r₁, lalu perbandingan derajat.
+- **Istilah dan definisi:** Ketunggalan berarti hanya ada satu pasangan (q, r) yang memenuhi syarat algoritma pembagian.
+- **Notasi:** (q₁, r₁) dan (q₂, r₂) sebagai dua pasangan yang diuji.
+- **Persamaan atau metode:** Kurangkan kedua kesamaan, faktorkan g, lalu gunakan deg(g(q₁ − q₂)) = deg g + deg(q₁ − q₂) bila q₁ ≠ q₂.
+- **Asumsi dan batas:** Medan koefisien tanpa pembagi nol, sehingga derajat hasil kali dapat dihitung.
+- **Contoh penerapan:** Pada pembagian oleh x − 1, sisa r harus konstan karena deg r < 1.
+- **Kesalahan umum:** Menganggap pembagian yang berbeda tetap dapat menghasilkan sisa yang sama; lupa perbandingan derajat.
+- **Keterkaitan:** Subbab A untuk keberadaan. Bab 1 Subbab B untuk derajat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Algoritma pembagian dan sisa</strong></summary>
+<summary><strong>C. Sisa linear dan kuadrat pada pembagi berderajat dua</strong></summary>
 
-**Brief:** Uji “Algoritma pembagian dan sisa” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan sisa pembagian oleh pembagi berderajat dua sebagai polinomial linear.
+- **Cakupan:** (x³ + 2x − 1) ÷ (x² − 1) menghasilkan q = x dan r = 3x − 1; pemeriksaan dengan pengurangan.
+- **Kedalaman:** Penentuan bentuk sisa dari derajat pembagi, lalu perhitungan koefisiennya dengan pembagian panjang.
+- **Istilah dan definisi:** Sisa linear adalah sisa berbentuk ax + b dengan a dan b di medan K.
+- **Notasi:** r(x) = ax + b dengan deg r ≤ 1.
+- **Persamaan atau metode:** Bagi f oleh g hingga derajat sisa kurang dari 2, lalu ambil koefisien sisa.
+- **Asumsi dan batas:** Pembagi berderajat dua dengan koefisien utama tak nol.
+- **Contoh penerapan:** x³ + 2x − 1 = (x² − 1) · x + (3x − 1).
+- **Kesalahan umum:** Menulis sisa berderajat dua; salah menghitung koefisien x dari selisih.
+- **Keterkaitan:** Bab 5 Subbab B untuk pembagian dengan pembagi berderajat dua.
+
+</details>
+
+<details>
+<summary><strong>D. Pembagian dengan pembagi tidak monik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membagi polinomial dengan pembagi yang koefisien utamanya bukan 1 dan memperoleh hasil bagi pecahan bila perlu.
+- **Cakupan:** (2x³ + x − 1) ÷ (2x − 1) menghasilkan q = x² + x/2 + 3/4 dan r = −1/4 pada medan ℚ.
+- **Kedalaman:** Penggunaan koefisien pecahan dalam hasil bagi di medan ℚ dan hubungan sisa dengan nilai di x = 1/2.
+- **Istilah dan definisi:** Pembagian tidak monik adalah pembagian dengan pembagi yang koefisien utamanya bukan 1; koefisien hasil bagi dapat berupa pecahan di medan yang sesuai.
+- **Notasi:** 1/2 untuk nilai akar pembagi 2x − 1.
+- **Persamaan atau metode:** Bagi suku utama dengan 2x, lalu lanjutkan pembagian biasa. Sisa konstan dapat diperiksa dengan f(1/2).
+- **Asumsi dan batas:** Koefisien di ℚ atau medan yang memuat 1/2.
+- **Contoh penerapan:** f(1/2) = 2(1/8) + 1/2 − 1 = −1/4, sama dengan sisa.
+- **Kesalahan umum:** Menganggap hasil bagi harus berkoefisien bulat; salah menghitung sisa karena lupa pemeriksaan dengan f(1/2).
+- **Keterkaitan:** Bab 5 Subbab A untuk pembagian. Bab 7 Subbab A untuk teorema sisa.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: sisa nol dan pembagi konstanta</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menangani pembagian oleh konstanta tak nol dan pembagian yang menghasilkan sisa nol.
+- **Cakupan:** (5x² − 10x + 15) ÷ 5 menghasilkan q = x² − 2x + 3 dan r = 0; pembagian dengan konstanta tak nol selalu habis.
+- **Kedalaman:** Penjelasan bahwa konstanta tak nol adalah unit di medan, sehingga pembagian selalu habis.
+- **Istilah dan definisi:** Pembagi konstanta tak nol adalah polinomial berderajat nol yang tidak sama dengan nol. Setiap konstanta tak nol adalah unit.
+- **Notasi:** f/c untuk pembagian dengan konstanta tak nol c.
+- **Persamaan atau metode:** Bagi setiap koefisien dengan c; sisanya nol.
+- **Asumsi dan batas:** Medan koefisien yang memuat invers c.
+- **Contoh penerapan:** 5x² − 10x + 15 = 5(x² − 2x + 3), sehingga sisanya nol.
+- **Kesalahan umum:** Menganggap pembagian oleh konstanta menghasilkan sisa; lupa bahwa konstanta tak nol adalah unit.
+- **Keterkaitan:** Subbab A untuk syarat deg r < deg g. Bab 2 Subbab C untuk normalisasi.
 
 </details>
 
 </details>
-
 <details>
 <summary><strong>Bab 7: Teorema faktor dan evaluasi polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema faktor dan evaluasi polinomial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Teorema faktor dan evaluasi polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Hubungan antara nilai polinomial di suatu titik, sisa pembagian oleh x − c, dan faktor linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Teorema faktor dan evaluasi polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menghitung nilai polinomial dengan skema Horner, menerapkan teorema sisa dan teorema faktor, dan menentukan faktor linear dari akar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema faktor dan evaluasi polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Evaluasi dan faktor linear atas medan. Akar dan multiplisitas dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema faktor dan evaluasi polinomial</strong></summary>
+<summary><strong>A. Teorema sisa</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Teorema faktor dan evaluasi polinomial” dalam Polinomial dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa sisa pembagian f oleh x − c sama dengan f(c).
+- **Cakupan:** f(x) = x³ − 2x² + 4x − 1 dengan c = 1 menghasilkan f(1) = 2, sama dengan sisa pada Bab 5 Subbab A.
+- **Kedalaman:** Pembuktian dari algoritma pembagian: f = (x − c)q + r, lalu substitusi x = c.
+- **Istilah dan definisi:** Teorema sisa menyatakan bahwa sisa pembagian polinomial f(x) oleh x − c adalah konstanta f(c), yaitu nilai f di c.
+- **Notasi:** f(c) untuk evaluasi; r = f(c) untuk sisa konstan.
+- **Persamaan atau metode:** Dari f = (x − c)q + r, substitusi x = c menghasilkan f(c) = r karena (c − c)q(c) = 0.
+- **Asumsi dan batas:** c berada di medan koefisien.
+- **Contoh penerapan:** f(x) = x³ − 2x² + 4x − 1 dengan c = 1: f(1) = 1 − 2 + 4 − 1 = 2.
+- **Kesalahan umum:** Mengambil tanda yang salah pada c, misalnya menghitung f(−1) untuk pembagi x − 1; menyamakan sisa dengan hasil bagi.
+- **Keterkaitan:** Bab 6 Subbab A untuk algoritma pembagian. Subbab B untuk teorema faktor.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema faktor dan evaluasi polinomial</strong></summary>
+<summary><strong>B. Teorema faktor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema faktor dan evaluasi polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema faktor dan evaluasi polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema faktor dan evaluasi polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema faktor dan evaluasi polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema faktor dan evaluasi polinomial” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan dan menerapkan teorema faktor: x − c membagi f jika dan hanya jika f(c) = 0.
+- **Cakupan:** f(x) = x³ − 2x² − x + 2 dengan f(2) = 0 sehingga x − 2 faktor; f(x) = (x − 2)(x² − 1).
+- **Kedalaman:** Pembuktian dua arah dari teorema sisa, serta contoh tanpa faktor linear.
+- **Istilah dan definisi:** Faktor linear adalah polinomial berbentuk x − c. Teorema faktor menyatakan hubungan antara faktor linear dan akar.
+- **Notasi:** (x − c) | f untuk x − c membagi f.
+- **Persamaan atau metode:** Hitung f(c). Jika nol, lakukan pembagian dengan x − c, lalu faktorkan hasil bagi.
+- **Asumsi dan batas:** Medan koefisien. Faktorisasi lanjut dibahas di Bab 9.
+- **Contoh penerapan:** f(2) = 8 − 8 − 2 + 2 = 0, sehingga f(x) = (x − 2)(x² − 1) = (x − 2)(x − 1)(x + 1).
+- **Kesalahan umum:** Menyimpulkan bahwa f(c) = 0 tidak membawa faktor linear; menggunakan teorema faktor untuk pembagi yang bukan linear.
+- **Keterkaitan:** Subbab A untuk teorema sisa. Subbab C untuk evaluasi cepat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema faktor dan evaluasi polinomial</strong></summary>
+<summary><strong>C. Evaluasi dengan skema Horner</strong></summary>
 
-**Brief:** Uji “Teorema faktor dan evaluasi polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung f(c) dan hasil bagi oleh x − c dengan skema Horner sehingga perhitungan lebih sedikit.
+- **Cakupan:** f(x) = x³ − 2x² − x + 2 dengan c = 2 menghasilkan hasil bagi x² − 1 dan sisa 0.
+- **Kedalaman:** Penjelasan skema sebagai pembagian sintetik dengan langkah bertingkat, termasuk pembacaan hasil bagi.
+- **Istilah dan definisi:** Skema Horner adalah prosedur pembagian sintetik yang menghitung nilai polinomial dan koefisien hasil bagi oleh x − c dengan perkalian dan penjumlahan berulang.
+- **Notasi:** b_k untuk koefisien hasil antara pada langkah k.
+- **Persamaan atau metode:** Tulis koefisien dari pangkat tertinggi, bawa suku pertama, kalikan dengan c, jumlahkan ke koefisien berikutnya, dan ulangi. Suku terakhir adalah f(c).
+- **Asumsi dan batas:** Koefisien di medan dan c di medan yang sama.
+- **Contoh penerapan:** Koefisien 1, −2, −1, 2 dengan c = 2 memberi 1, 0, −1, dan sisa 0.
+- **Kesalahan umum:** Lupa mengalikan dengan c sebelum menjumlahkan; menulis koefisien dalam urutan terbalik.
+- **Keterkaitan:** Bab 2 Subbab A untuk urutan koefisien. Subbab A untuk makna sisa.
+
+</details>
+
+<details>
+<summary><strong>D. Banyak akar paling banyak sama dengan derajat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial tak nol berderajat n memiliki paling banyak n akar berbeda atas medan.
+- **Cakupan:** x³ − x memiliki tiga akar 0, 1, −1; polinomial berderajat dua dengan dua akar berbeda.
+- **Kedalaman:** Argumen induktif: setiap akar memberi faktor x − c, dan faktor berbeda tidak saling menghilangkan.
+- **Istilah dan definisi:** Akar polinomial f adalah nilai c di medan dengan f(c) = 0.
+- **Notasi:** Z(f) untuk himpunan akar f di medan yang ditetapkan.
+- **Persamaan atau metode:** Jika c₁, c₂, dan seterusnya adalah akar berbeda, maka (x − c₁)(x − c₂) membagi f; karena derajat membatasi jumlah faktor, jumlah akar paling banyak deg f.
+- **Asumsi dan batas:** Medan koefisien. Multiplisitas dibahas di Bab 8.
+- **Contoh penerapan:** x³ − x = x(x − 1)(x + 1) memiliki tiga akar berbeda, sama dengan derajatnya.
+- **Kesalahan umum:** Menganggap polinomial derajat n selalu memiliki n akar real; menghitung akar tanpa mengecualikan akar kembar.
+- **Keterkaitan:** Subbab B untuk faktor. Bab 8 Subbab D untuk jumlah akar dengan multiplisitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial tanpa faktor linear atas ℝ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali polinomial yang tidak memiliki faktor linear atas ℝ karena tidak memiliki akar real.
+- **Cakupan:** x² + 1 tidak memiliki faktor linear atas ℝ; x⁴ + 4 tanpa akar real.
+- **Kedalaman:** Pemeriksaan semua kandidat real melalui teorema faktor dan penjelasan bahwa akar kompleks tidak termasuk ℝ.
+- **Istilah dan definisi:** Polinomial tanpa akar real adalah polinomial atas ℝ yang tidak memiliki c ∈ ℝ dengan f(c) = 0.
+- **Notasi:** f(c) ≠ 0 untuk setiap c ∈ ℝ.
+- **Persamaan atau metode:** Periksa nilai f untuk semua c real secara analitis, misalnya dengan melihat bahwa f(c) > 0 untuk setiap c.
+- **Asumsi dan batas:** Medan ℝ. Pada ℂ, polinomial ini memiliki akar, dibahas di Bab 10.
+- **Contoh penerapan:** f(x) = x² + 1 bernilai positif untuk setiap x real, sehingga tidak memiliki faktor linear real.
+- **Kesalahan umum:** Menyimpulkan bahwa polinomial tidak memiliki akar sama sekali; lupa bahwa medan menentukan akar yang dicari.
+- **Keterkaitan:** Subbab B untuk teorema faktor. Bab 9 untuk faktorisasi atas ℝ.
 
 </details>
 
@@ -3280,90 +3633,189 @@
 <details>
 <summary><strong>Bab 8: Akar polinomial dan multiplisitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar polinomial dan multiplisitas” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Akar polinomial dan multiplisitas”.
+**Fokus bab:** Akar polinomial sebagai titik dengan nilai nol, dan multiplisitas sebagai pangkat tertinggi faktor linear yang membagi polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Akar polinomial dan multiplisitas”.
+**Capaian bab:** Pembaca dapat menentukan multiplisitas akar, membedakan akar sederhana dan akar ganda, dan menghitung jumlah akar dengan multiplisitas.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Akar polinomial dan multiplisitas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
-
-<details>
-<summary><strong>A. Definisi, notasi, dan objek: Akar polinomial dan multiplisitas</strong></summary>
-
-**Brief:** Sajikan definisi operasional “Akar polinomial dan multiplisitas” dalam Polinomial; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
+**Batas bab:** Akar atas medan yang ditetapkan. Faktorisasi atas ℝ dan ℂ dibahas di Bab 9 dan Bab 10.
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Akar polinomial dan multiplisitas</strong></summary>
+<summary><strong>A. Definisi akar dan hubungannya dengan faktor linear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Akar polinomial dan multiplisitas” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Akar polinomial dan multiplisitas</strong></summary>
-
-**Brief:** Susun alur metode untuk “Akar polinomial dan multiplisitas”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mendefinisikan akar polinomial dan menghubungkannya dengan faktor linear x − c.
+- **Cakupan:** Akar x = c dari f(x) = (x − 2)(x + 5); kesetaraan f(c) = 0 dengan (x − c) | f.
+- **Kedalaman:** Hubungan dua arah dari teorema faktor dan contoh dengan beberapa akar berbeda.
+- **Istilah dan definisi:** Akar polinomial f adalah nilai c di medan dengan f(c) = 0. Akar dapat berupa bilangan bulat, rasional, real, atau kompleks sesuai medan.
+- **Notasi:** f(c) = 0 sebagai syarat akar; x = c sebagai himpunan solusi persamaan f(x) = 0.
+- **Persamaan atau metode:** Selesaikan f(x) = 0 dengan memfaktorkan f atau dengan teorema faktor, lalu nyatakan akar sebagai nilai c.
+- **Asumsi dan batas:** Akar dihitung dalam medan yang ditetapkan pada soal.
+- **Contoh penerapan:** f(x) = (x − 2)(x + 5) memiliki akar 2 dan −5.
+- **Kesalahan umum:** Menulis akar sebagai x = −c untuk faktor x − c; menganggap akar hanya bilangan bulat.
+- **Keterkaitan:** Bab 7 Subbab B untuk teorema faktor. Buku 02 Bab 7 untuk persamaan kuadrat.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Akar polinomial dan multiplisitas</strong></summary>
+<summary><strong>B. Multiplisitas akar</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Akar polinomial dan multiplisitas” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan multiplisitas akar sebagai pangkat tertinggi faktor linear yang membagi polinomial.
+- **Cakupan:** f(x) = (x − 1)²(x + 3) dengan akar 1 berulang dua kali dan akar −3 sekali.
+- **Kedalaman:** Penghitungan multiplisitas dengan pembagian berulang dan penjelasan mengapa akar ganda dihitung sebagai satu nilai berbeda.
+- **Istilah dan definisi:** Multiplisitas akar c adalah bilangan bulat m ≥ 1 terbesar sehingga (x − c)ᵐ membagi f. Akar dengan multiplisitas 1 disebut akar sederhana.
+- **Notasi:** mult_c(f) = m untuk multiplisitas akar c.
+- **Persamaan atau metode:** Bagi f dengan (x − c) berulang kali selama sisanya nol. Banyaknya pembagian berhasil adalah multiplisitas.
+- **Asumsi dan batas:** Akar c di medan koefisien.
+- **Contoh penerapan:** Pada (x − 1)²(x + 3), mult₁(f) = 2 dan mult₋₃(f) = 1.
+- **Kesalahan umum:** Menganggap akar ganda hanya satu akar tanpa multiplisitas; menghitung multiplisitas dari jumlah suku, bukan faktor.
+- **Keterkaitan:** Subbab A untuk akar. Subbab D untuk jumlah akar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Akar polinomial dan multiplisitas</strong></summary>
+<summary><strong>C. Diagnosis akar ganda dengan pembagian berulang</strong></summary>
 
-**Brief:** Uji “Akar polinomial dan multiplisitas” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menemukan akar ganda dengan menerapkan teorema faktor dan membagi berulang.
+- **Cakupan:** f(x) = x³ − 3x + 2 dengan f(1) = 0 dan hasil bagi x² + x − 2 = (x − 1)(x + 2), sehingga f = (x − 1)²(x + 2).
+- **Kedalaman:** Prosedur diagnosis: uji akar kandidat, bagi, lalu uji lagi hasil bagi pada akar yang sama.
+- **Istilah dan definisi:** Akar ganda adalah akar dengan multiplisitas lebih dari 1.
+- **Notasi:** (x − c)² sebagai faktor akar ganda.
+- **Persamaan atau metode:** Setelah membagi dengan x − c, uji kembali f₁(c). Jika nol, multiplisitas bertambah satu.
+- **Asumsi dan batas:** Akar kandidat dicari dengan teorema sisa dan teorema akar rasional di Bab 11.
+- **Contoh penerapan:** (x² − 2x + 1)(x + 2) = x³ − 3x + 2.
+- **Kesalahan umum:** Berhenti setelah satu pembagian tanpa menguji akar yang sama lagi; menulis (x − 1)(x + 2) saja.
+- **Keterkaitan:** Bab 7 Subbab C untuk Horner. Bab 11 untuk memilih akar kandidat.
+
+</details>
+
+<details>
+<summary><strong>D. Jumlah akar dengan multiplisitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bahwa jumlah seluruh akar dengan multiplisitas tidak melebihi derajat polinomial.
+- **Cakupan:** Polinomial derajat empat dengan akar 1 (multiplisitas 2) dan −2 (multiplisitas 2) memiliki jumlah multiplisitas tepat empat.
+- **Kedalaman:** Penjelasan bahwa setiap pangkat faktor linear menghabiskan derajat, sehingga jumlah multiplisitas tidak melebihi derajat.
+- **Istilah dan definisi:** Jumlah akar dengan multiplisitas adalah jumlah semua mult_c(f) untuk akar c. Jumlah ini paling banyak deg f.
+- **Notasi:** Σ mult_c(f) ≤ deg f.
+- **Persamaan atau metode:** Tulis f sebagai hasil kali faktor linear dan sisa tanpa akar. Jumlahkan pangkat faktor linear.
+- **Asumsi dan batas:** Medan koefisien. Jika tidak semua akar berada di medan, jumlah akar dalam medan dapat lebih kecil.
+- **Contoh penerapan:** (x − 1)²(x + 2)² memiliki derajat 4 dan jumlah multiplisitas 4.
+- **Kesalahan umum:** Menganggap jumlah akar berbeda selalu sama dengan derajat; menghitung akar ganda sebagai satu akar tanpa multiplisitas.
+- **Keterkaitan:** Bab 7 Subbab D untuk banyak akar berbeda. Bab 10 untuk akar kompleks.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar yang tidak berada di medan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial dapat tidak memiliki akar dalam medan tertentu meskipun derajatnya positif.
+- **Cakupan:** x² − 2 tidak memiliki akar rasional, tetapi memiliki akar real ±√2; x² + 1 tidak memiliki akar real.
+- **Kedalaman:** Perbandingan medan ℚ, ℝ, dan ℂ dan pengaruhnya pada jumlah akar.
+- **Istilah dan definisi:** Akar yang tidak berada di medan K adalah nilai di luar K yang membuat f bernilai nol. Ini tidak dapat ditemukan sebagai akar dalam K.
+- **Notasi:** Q, R, dan C untuk medan rasional, real, dan kompleks.
+- **Persamaan atau metode:** Uji akar kandidat dalam medan yang ditetapkan. Jika tidak ada, periksa medan yang lebih besar.
+- **Asumsi dan batas:** Akar kompleks dibahas di Bab 10. Medan hingga tidak dibahas di buku ini.
+- **Contoh penerapan:** x² − 2 tidak memiliki akar dalam ℚ, tetapi memiliki akar ±√2 di ℝ.
+- **Kesalahan umum:** Menyimpulkan bahwa polinomial tidak memiliki akar padahal akarnya berada di medan yang lebih besar; mengira akar irasional tidak ada.
+- **Keterkaitan:** Bab 11 untuk teorema akar rasional. Buku 14 untuk ekstensi medan.
 
 </details>
 
 </details>
-
 <details>
 <summary><strong>Bab 9: Faktorisasi atas bilangan real</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi atas bilangan real” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi atas bilangan real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Faktorisasi polinomial atas ℝ menjadi faktor linear dan faktor kuadrat yang tidak memiliki akar real.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi atas bilangan real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan faktor linear real, mengenali kuadrat tak tereduksi melalui diskriminan, dan menulis faktorisasi real lengkap.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi atas bilangan real” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Medan bilangan real. Faktorisasi atas bilangan kompleks dibahas di Bab 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Faktorisasi atas bilangan real</strong></summary>
+<summary><strong>A. Polinomial tak tereduksi atas ℝ</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Faktorisasi atas bilangan real” dalam Polinomial. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan apa yang dimaksud polinomial tak tereduksi atas ℝ dan membedakannya dari polinomial yang dapat difaktorkan.
+- **Cakupan:** x² + 1 tak tereduksi atas ℝ; x² − 1 tidak tak tereduksi; polinomial linear selalu tak tereduksi.
+- **Kedalaman:** Definisi tak tereduksi dan contoh untuk derajat satu dan dua; pengantar bahwa derajat tiga atau lebih memerlukan pemeriksaan akar.
+- **Istilah dan definisi:** Polinomial tak tereduksi atas K adalah polinomial tak konstan yang tidak dapat ditulis sebagai hasil kali dua polinomial tak konstan atas K.
+- **Notasi:** Tidak ada simbol khusus; faktor tak tereduksi ditandai dengan kata tak tereduksi.
+- **Persamaan atau metode:** Periksa apakah f memiliki faktor berderajat lebih kecil. Untuk derajat dua, cukup periksa akar real.
+- **Asumsi dan batas:** Medan ℝ. Polinomial derajat tiga atau lebih diuji di Subbab B.
+- **Contoh penerapan:** x² + 1 tidak memiliki akar real, sehingga tidak dapat difaktorkan menjadi faktor linear real.
+- **Kesalahan umum:** Menganggap semua polinomial kuadrat dapat difaktorkan atas ℝ; menyatakan polinomial linear tidak tak tereduksi.
+- **Keterkaitan:** Bab 7 Subbab E untuk polinomial tanpa akar real. Subbab D untuk diskriminan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Faktorisasi atas bilangan real</strong></summary>
+<summary><strong>B. Faktorisasi atas ℝ menjadi faktor linear dan kuadrat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Faktorisasi atas bilangan real” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Faktorisasi atas bilangan real</strong></summary>
-
-**Brief:** Susun alur metode untuk “Faktorisasi atas bilangan real”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Faktorisasi atas bilangan real</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Faktorisasi atas bilangan real” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memfaktorkan polinomial atas ℝ menjadi hasil kali faktor linear dan faktor kuadrat tak tereduksi.
+- **Cakupan:** x⁴ − 1 = (x − 1)(x + 1)(x² + 1); faktorisasi dengan akar real dan kuadrat tanpa akar real.
+- **Kedalaman:** Teorema yang menyatakan bahwa setiap polinomial atas ℝ dapat ditulis sebagai hasil kali faktor linear dan kuadrat tak tereduksi, dengan contoh.
+- **Istilah dan definisi:** Faktorisasi real lengkap adalah penulisan f sebagai hasil kali koefisien utama dengan faktor linear real dan faktor kuadrat yang diskriminannya negatif.
+- **Notasi:** f = lc(f) · ∏ (x − rᵢ) · ∏ (x² + pⱼx + qⱼ) dengan pⱼ² − 4qⱼ < 0.
+- **Persamaan atau metode:** Cari akar real dengan teorema akar rasional dan teorema faktor. Bagi f dengan faktor yang ditemukan, lalu ulangi pada hasil bagi.
+- **Asumsi dan batas:** Akar kompleks tidak dicari di bab ini. Faktor kuadrat dibiarkan tak tereduksi.
+- **Contoh penerapan:** x⁴ − 1 = (x − 1)(x + 1)(x² + 1), dengan dua akar real dan satu faktor kuadrat tak tereduksi.
+- **Kesalahan umum:** Memfaktorkan x² + 1 menjadi bentuk dengan akar real; berhenti sebelum memeriksa hasil bagi.
+- **Keterkaitan:** Bab 7 Subbab B untuk faktor linear. Bab 11 untuk pencarian akar rasional.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Faktorisasi atas bilangan real</strong></summary>
+<summary><strong>C. Pemfaktoran selisih dan jumlah kubus</strong></summary>
 
-**Brief:** Uji “Faktorisasi atas bilangan real” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memfaktorkan selisih kubus dan jumlah kubus sebagai pola atas ℝ.
+- **Cakupan:** x³ − 8 = (x − 2)(x² + 2x + 4); x³ + 1 = (x + 1)(x² − x + 1); pemeriksaan bahwa faktor kuadrat tidak memiliki akar real.
+- **Kedalaman:** Penurunan pola dari pembagian dengan x − 2 atau x + 1 dan verifikasi diskriminan faktor kuadrat.
+- **Istilah dan definisi:** Selisih kubus adalah a³ − b³ dan jumlah kubus adalah a³ + b³, keduanya dapat difaktorkan dengan pola tertentu.
+- **Notasi:** a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)(a² − ab + b²).
+- **Persamaan atau metode:** Pakai pola jika ada, lalu periksa diskriminan faktor kuadrat dengan D = b² − 4ac.
+- **Asumsi dan batas:** Koefisien real. Pola ini tidak menggantikan teorema akar bila pola tidak tersedia.
+- **Contoh penerapan:** x² + 2x + 4 memiliki D = 4 − 16 = −12 < 0, sehingga tak tereduksi atas ℝ.
+- **Kesalahan umum:** Menulis x³ − 8 = (x − 2)³; salah tanda pada suku tengah pola jumlah kubus.
+- **Keterkaitan:** Buku 01 Bab 9 Subbab D untuk pola selisih kuadrat. Subbab D untuk diskriminan.
+
+</details>
+
+<details>
+<summary><strong>D. Kuadrat tak tereduksi melalui diskriminan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan apakah faktor kuadrat tak tereduksi atas ℝ dengan menghitung diskriminan.
+- **Cakupan:** x² + 2x + 5 dengan D = −16 tak tereduksi; x² − 3x + 2 dengan D = 1 dapat difaktorkan menjadi (x − 1)(x − 2).
+- **Kedalaman:** Hubungan antara diskriminan negatif, tidak adanya akar real, dan tidak adanya faktor linear real.
+- **Istilah dan definisi:** Kuadrat tak tereduksi atas ℝ adalah ax² + bx + c dengan a ≠ 0 dan D = b² − 4ac < 0.
+- **Notasi:** D untuk diskriminan.
+- **Persamaan atau metode:** Hitung D. Jika D < 0, faktor kuadrat tak tereduksi atas ℝ. Jika D ≥ 0, faktorkan dengan akar real.
+- **Asumsi dan batas:** Koefisien real. Akar kompleks untuk D < 0 dibahas di Bab 10.
+- **Contoh penerapan:** x² + 2x + 5 memiliki D = −16 dan tidak memiliki faktor linear real.
+- **Kesalahan umum:** Menghitung D dengan tanda yang salah; menganggap D ≥ 0 berarti tak tereduksi.
+- **Keterkaitan:** Buku 02 Bab 7 Subbab D untuk diskriminan persamaan kuadrat. Subbab A untuk definisi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: kuadrat sempurna dan faktor berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memfaktorkan polinomial yang memuat faktor kuadrat berulang atau kuadrat sempurna.
+- **Cakupan:** x⁴ + 2x² + 1 = (x² + 1)²; x³ − 2x² + x = x(x − 1)².
+- **Kedalaman:** Pengenalan pola kuadrat sempurna dan pengambilan faktor persekutuan sebelum pemfaktoran lanjut.
+- **Istilah dan definisi:** Faktor berulang adalah faktor yang muncul lebih dari satu kali dalam faktorisasi. Faktor kuadrat sempurna adalah (ax + b)² atau (ax² + bx + c)².
+- **Notasi:** (x² + 1)² untuk faktor berulang tak tereduksi.
+- **Persamaan atau metode:** Ambil faktor persekutuan lebih dulu, lalu cek apakah sisanya kuadrat sempurna.
+- **Asumsi dan batas:** Faktor tak tereduksi atas ℝ tetap dipertahankan.
+- **Contoh penerapan:** x³ − 2x² + x = x(x² − 2x + 1) = x(x − 1)².
+- **Kesalahan umum:** Menulis x⁴ + 2x² + 1 = (x² + 1)(x² + 1) tanpa menyebut bahwa faktor itu berulang; lupa faktor x pertama.
+- **Keterkaitan:** Bab 8 Subbab B untuk multiplisitas. Buku 01 Bab 9 Subbab D untuk pola kuadrat.
 
 </details>
 
@@ -3372,44 +3824,94 @@
 <details>
 <summary><strong>Bab 10: Faktorisasi atas bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi atas bilangan kompleks” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi atas bilangan kompleks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Faktorisasi polinomial atas ℂ, akar kompleks, dan pernyataan dasar bahwa setiap polinomial tak konstan atas ℂ memiliki akar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi atas bilangan kompleks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan akar kompleks kuadrat dengan diskriminan negatif, menulis faktorisasi kompleks lengkap, dan menjelaskan akar konjugat pada polinomial real.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi atas bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bilangan kompleks dasar sebagai pengantar, dengan operasi lengkap di Buku 09. Pembuktian teorema dasar aljabar tidak diberikan di buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Faktorisasi atas bilangan kompleks</strong></summary>
+<summary><strong>A. Akar kompleks kuadrat dengan diskriminan negatif</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Faktorisasi atas bilangan kompleks” dalam Polinomial, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan akar kompleks dari persamaan kuadrat yang diskriminannya negatif.
+- **Cakupan:** x² + 1 memiliki akar ±i; x² + 2x + 5 memiliki akar −1 ± 2i.
+- **Kedalaman:** Penurunan akar dari rumus kuadrat dengan √D = i√|D|, serta pemeriksaan hasil.
+- **Istilah dan definisi:** Satuan imajiner i adalah bilangan dengan i² = −1. Bilangan kompleks berbentuk a + bi dengan a, b real.
+- **Notasi:** i untuk satuan imajiner; a + bi untuk bilangan kompleks; ℂ untuk himpunan bilangan kompleks.
+- **Persamaan atau metode:** Hitung D < 0, tulis √D = i√(−D), lalu gunakan rumus kuadrat (−b ± √D)/(2a).
+- **Asumsi dan batas:** Operasi kompleks dasar dipakai secara ringkas. Penjelasan lengkap ada di Buku 09.
+- **Contoh penerapan:** x² + 2x + 5 dengan D = −16 memberi x = (−2 ± 4i)/2 = −1 ± 2i.
+- **Kesalahan umum:** Menulis √(−1) = −1; lupa bahwa akar kompleks datang berpasangan jika koefisien real.
+- **Keterkaitan:** Bab 9 Subbab D untuk kuadrat tak tereduksi atas ℝ. Buku 09 untuk operasi bilangan kompleks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Faktorisasi atas bilangan kompleks</strong></summary>
+<summary><strong>B. Teorema dasar aljabar sebagai pernyataan keberadaan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Faktorisasi atas bilangan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Faktorisasi atas bilangan kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Faktorisasi atas bilangan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Faktorisasi atas bilangan kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Faktorisasi atas bilangan kompleks” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan teorema dasar aljabar dan memakainya untuk menyimpulkan jumlah akar kompleks.
+- **Cakupan:** Setiap polinomial tak konstan atas ℂ memiliki akar kompleks; polinomial derajat n memiliki n akar dengan multiplisitas.
+- **Kedalaman:** Pernyataan dan maknanya, dengan contoh; pembuktiannya tidak diberikan di buku ini.
+- **Istilah dan definisi:** Teorema dasar aljabar menyatakan bahwa setiap polinomial tak konstan dengan koefisien kompleks memiliki paling sedikit satu akar kompleks.
+- **Notasi:** deg f = n sebagai jumlah akar kompleks dengan multiplisitas.
+- **Persamaan atau metode:** Dari keberadaan akar, pakai teorema faktor secara berulang untuk memperoleh n faktor linear.
+- **Asumsi dan batas:** Medan ℂ. Pada ℝ, pernyataan ini tidak berlaku.
+- **Contoh penerapan:** x³ − 1 memiliki tiga akar kompleks: 1, dan dua akar kompleks dengan bagian imajiner tak nol.
+- **Kesalahan umum:** Menyimpulkan bahwa polinomial real selalu memiliki n akar real; menganggap teorema ini memberi cara menghitung akar.
+- **Keterkaitan:** Bab 8 Subbab D untuk jumlah akar. Subbab A untuk akar kompleks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Faktorisasi atas bilangan kompleks</strong></summary>
+<summary><strong>C. Faktorisasi lengkap atas ℂ</strong></summary>
 
-**Brief:** Uji “Faktorisasi atas bilangan kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menuliskan polinomial sebagai hasil kali koefisien utama dan faktor linear atas ℂ.
+- **Cakupan:** x⁴ − 1 = (x − 1)(x + 1)(x − i)(x + i); x² + 4 = (x − 2i)(x + 2i).
+- **Kedalaman:** Penulisan faktorisasi dari akar yang sudah ditemukan, lalu pemeriksaan dengan perkalian kembali.
+- **Istilah dan definisi:** Faktorisasi lengkap atas ℂ adalah bentuk f = lc(f) · ∏ (x − rᵢ) dengan rᵢ akar kompleks dan pengulangan sesuai multiplisitas.
+- **Notasi:** f = lc(f) · ∏ᵢ₌₁ⁿ (x − rᵢ) dengan Π untuk hasil kali.
+- **Persamaan atau metode:** Cari semua akar kompleks dengan multiplisitas, lalu tulis faktor linear masing-masing.
+- **Asumsi dan batas:** Medan ℂ. Kuadrat tak tereduksi atas ℝ dipecah menjadi dua faktor linear.
+- **Contoh penerapan:** x² + 2x + 5 = (x + 1 − 2i)(x + 1 + 2i).
+- **Kesalahan umum:** Menulis faktor linear dengan akar yang salah tanda; melupakan koefisien utama lc(f).
+- **Keterkaitan:** Subbab A untuk akar kompleks. Bab 9 Subbab B untuk faktorisasi real.
+
+</details>
+
+<details>
+<summary><strong>D. Akar konjugat pada polinomial real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa jika polinomial real memiliki akar kompleks, konjugatnya juga akar.
+- **Cakupan:** x² + 2x + 5 dengan akar −1 + 2i dan −1 − 2i; pemeriksaan bahwa akar tak real berpasangan.
+- **Kedalaman:** Argumen dengan konjugasi: jika f memiliki koefisien real dan f(z) = 0, maka f(z̄) = 0.
+- **Istilah dan definisi:** Konjugat bilangan kompleks a + bi adalah a − bi. Dua akar kompleks yang saling konjugat disebut pasangan konjugat.
+- **Notasi:** z̄ untuk konjugat z.
+- **Persamaan atau metode:** Gunakan sifat konjugasi dari jumlah dan hasil kali untuk membuktikan f(z̄) = conj(f(z)) = 0.
+- **Asumsi dan batas:** Koefisien polinomial real. Untuk koefisien kompleks, pasangan konjugat tidak wajib.
+- **Contoh penerapan:** Polinomial real berderajat tiga dengan akar 2 + i harus memiliki akar 2 − i juga.
+- **Kesalahan umum:** Menganggap pasangan konjugat hanya berlaku pada kuadrat; lupa berlaku pada koefisien real.
+- **Keterkaitan:** Subbab A untuk akar kuadrat kompleks. Bab 12 untuk hubungan Vieta.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar ganda kompleks</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan multiplisitas akar kompleks pada polinomial dengan faktor berulang.
+- **Cakupan:** (x² + 1)² = (x − i)²(x + i)² dengan akar ±i masing-masing berulang dua kali; x³ + x = x(x − i)(x + i).
+- **Kedalaman:** Penerapan multiplisitas di ℂ dan pemeriksaan jumlah akar dengan derajat.
+- **Istilah dan definisi:** Akar kompleks ganda adalah akar kompleks dengan multiplisitas lebih dari satu.
+- **Notasi:** mult_i(f) untuk multiplisitas akar i.
+- **Persamaan atau metode:** Faktorkan atas ℂ, lalu hitung pangkat setiap faktor linear.
+- **Asumsi dan batas:** Medan ℂ.
+- **Contoh penerapan:** (x² + 1)² memiliki derajat 4 dengan akar i dan −i masing-masing multiplisitas 2.
+- **Kesalahan umum:** Menghitung akar ganda sebagai akar berbeda; lupa bahwa multiplisitas ikut dihitung dalam jumlah derajat.
+- **Keterkaitan:** Bab 8 Subbab B untuk multiplisitas. Subbab C untuk faktorisasi lengkap.
 
 </details>
 
@@ -3418,44 +3920,94 @@
 <details>
 <summary><strong>Bab 11: Teorema akar rasional dan strategi pencarian</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema akar rasional dan strategi pencarian” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Teorema akar rasional dan strategi pencarian”.
+**Fokus bab:** Teorema akar rasional sebagai alat menyempitkan kandidat akar rasional polinomial berkoefisien bulat, dan strategi pengujiannya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Teorema akar rasional dan strategi pencarian”.
+**Capaian bab:** Pembaca dapat menyusun daftar kandidat akar rasional, menguji kandidat dengan teorema sisa atau skema Horner, dan memfaktorkan polinomial setelah akar ditemukan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema akar rasional dan strategi pencarian” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Polinomial berkoefisien bulat. Teori faktorisasi dan kriteria irreduksibilitas lanjut dibahas di Buku 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema akar rasional dan strategi pencarian</strong></summary>
+<summary><strong>A. Pernyataan teorema akar rasional</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Teorema akar rasional dan strategi pencarian” dalam Polinomial.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan teorema akar rasional dan memakainya sebagai syarat perlu bagi akar rasional.
+- **Cakupan:** Jika p/q dalam bentuk paling sederhana adalah akar Σₖ aₖxᵏ dengan koefisien bulat, maka p | a₀ dan q | aₙ.
+- **Kedalaman:** Pembuktian dasar dari f(p/q) = 0 dengan mengalikan qⁿ, lalu argumen keterbagian.
+- **Istilah dan definisi:** Bentuk paling sederhana p/q berarti p dan q bilangan bulat dengan FPB(p, q) = 1 dan q > 0.
+- **Notasi:** p | a₀ berarti p membagi a₀; FPB untuk faktor persekutuan terbesar.
+- **Persamaan atau metode:** Kalikan f(p/q) = 0 dengan qⁿ dan periksa keterbagian suku konstanta dan suku utama.
+- **Asumsi dan batas:** Koefisien bulat. Teorema ini berupa syarat perlu, bukan syarat cukup.
+- **Contoh penerapan:** Untuk 2x³ − 3x² − 3x + 2, akar rasional yang mungkin adalah ±1, ±2, ±1/2.
+- **Kesalahan umum:** Menganggap setiap kandidat pasti akar; menggunakan a₀ dan aₙ terbalik.
+- **Keterkaitan:** Subbab B untuk daftar kandidat. Bab 7 Subbab A untuk teorema sisa.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema akar rasional dan strategi pencarian</strong></summary>
+<summary><strong>B. Menyusun daftar kandidat p/q</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema akar rasional dan strategi pencarian” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema akar rasional dan strategi pencarian</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema akar rasional dan strategi pencarian”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema akar rasional dan strategi pencarian</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema akar rasional dan strategi pencarian” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyusun daftar kandidat akar rasional secara sistematis dari pembagi a₀ dan aₙ.
+- **Cakupan:** Untuk 2x³ − 3x² − 3x + 2, p membagi a₀ = 2 sehingga p ∈ {±1, ±2}, dan q membagi aₙ = 2 sehingga q ∈ {1, 2}; setelah pecahan yang tidak paling sederhana dibuang, hasilnya ±1, ±2, ±1/2.
+- **Kedalaman:** Pendaftaran pembagi positif dan negatif, dan penghapusan bentuk yang tidak paling sederhana.
+- **Istilah dan definisi:** Kandidat akar rasional adalah pecahan p/q dengan p membagi a₀ dan q membagi aₙ, dengan p/q paling sederhana.
+- **Notasi:** Himpunan kandidat ditulis sebagai {p/q | p | a₀, q | aₙ}.
+- **Persamaan atau metode:** Tulis pembagi a₀ dan aₙ, bentuk semua pecahan p/q, lalu hapus duplikat.
+- **Asumsi dan batas:** Koefisien bulat dan aₙ ≠ 0.
+- **Contoh penerapan:** Untuk koefisien 2 dan 2, daftar kandidatnya ±1, ±2, ±1/2.
+- **Kesalahan umum:** Menulis 2/2 sebagai kandidat baru; lupa tanda negatif pada kandidat.
+- **Keterkaitan:** Subbab A untuk teorema. Subbab C untuk pengujian.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema akar rasional dan strategi pencarian</strong></summary>
+<summary><strong>C. Pengujian kandidat dengan teorema sisa dan Horner</strong></summary>
 
-**Brief:** Uji “Teorema akar rasional dan strategi pencarian” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menguji setiap kandidat dengan f(c) atau skema Horner untuk menemukan akar rasional.
+- **Cakupan:** Untuk 2x³ − 3x² − 3x + 2: f(1) = −2, f(2) = 0, f(−1) = 0, dan f(1/2) = 0.
+- **Kedalaman:** Urutan pengujian yang efisien dan penghentian setelah cukup akar ditemukan untuk derajat tertentu.
+- **Istilah dan definisi:** Pengujian kandidat adalah penghitungan f(c) untuk c kandidat; c adalah akar bila f(c) = 0.
+- **Notasi:** f(c) = 0 sebagai hasil uji positif.
+- **Persamaan atau metode:** Hitung f(c) langsung atau dengan Horner; jika nol, bagi f dengan x − c dan lanjutkan dengan hasil bagi.
+- **Asumsi dan batas:** Pengujian memberi akar yang sudah pasti; kandidat yang gagal dibuang.
+- **Contoh penerapan:** f(1/2) = 2(1/8) − 3(1/4) − 3(1/2) + 2 = 0.
+- **Kesalahan umum:** Menguji kandidat dengan pembulatan desimal; berhenti setelah satu akar ditemukan tanpa membagi.
+- **Keterkaitan:** Bab 7 Subbab C untuk Horner. Subbab D untuk pemfaktoran akhir.
+
+</details>
+
+<details>
+<summary><strong>D. Pemfaktoran lengkap setelah akar rasional</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menuliskan faktorisasi lengkap setelah semua akar rasional ditemukan.
+- **Cakupan:** 2x³ − 3x² − 3x + 2 = (x − 2)(x + 1)(2x − 1); verifikasi dengan perkalian kembali.
+- **Kedalaman:** Penulisan faktor dengan koefisien utama dan pemeriksaan bahwa faktor sisa tidak memiliki akar rasional lagi.
+- **Istilah dan definisi:** Faktorisasi lengkap rasional adalah penulisan polinomial sebagai hasil kali faktor linear dengan koefisien rasional dan faktor tak tereduksi.
+- **Notasi:** Faktor linear ax − b dengan a ≠ 0.
+- **Persamaan atau metode:** Dari akar p/q, tulis faktor (qx − p), lalu gabungkan koefisien utama.
+- **Asumsi dan batas:** Koefisien rasional. Faktor sisa kuadrat diuji dengan diskriminan.
+- **Contoh penerapan:** Dari akar 1/2 diperoleh faktor 2x − 1; akar 2 dan −1 memberi x − 2 dan x + 1.
+- **Kesalahan umum:** Menulis faktor x − 1/2 tanpa mengalikan koefisien; lupa mengalikan koefisien utama.
+- **Keterkaitan:** Subbab C untuk akar. Bab 9 Subbab B untuk faktorisasi real.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: tidak ada akar rasional</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyimpulkan bahwa polinomial tidak memiliki akar rasional setelah semua kandidat gagal.
+- **Cakupan:** x³ − 2 dengan kandidat ±1 dan ±2 tidak memberi nol: f(1) = −1, f(−1) = −3, f(2) = 6, dan f(−2) = −10.
+- **Kedalaman:** Penarikan kesimpulan negatif dari pengujian lengkap, dan pengaruhnya pada strategi selanjutnya.
+- **Istilah dan definisi:** Polinomial tanpa akar rasional adalah polinomial yang semua kandidat p/q gagal diuji.
+- **Notasi:** f(c) ≠ 0 untuk setiap kandidat c.
+- **Persamaan atau metode:** Uji seluruh kandidat dan catat hasilnya. Jika semua gagal, tidak ada akar rasional.
+- **Asumsi dan batas:** Teorema hanya memberi kandidat; kegagalan semua kandidat membuktikan tidak ada akar rasional.
+- **Contoh penerapan:** x³ − 2 tidak memiliki akar rasional, tetapi memiliki akar real ∛2.
+- **Kesalahan umum:** Menyimpulkan tidak ada akar sama sekali; menganggap akar irasional tidak ada.
+- **Keterkaitan:** Bab 8 Subbab E untuk akar yang tidak berada di medan. Buku 14 untuk ekstensi medan.
 
 </details>
 
@@ -3464,90 +4016,189 @@
 <details>
 <summary><strong>Bab 12: Hubungan koefisien dengan akar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hubungan koefisien dengan akar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Hubungan koefisien dengan akar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Hubungan Vieta antara jumlah dan hasil kali akar dengan koefisien polinomial, tanpa menyelesaikan persamaan secara langsung.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Hubungan koefisien dengan akar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menggunakan rumus Vieta untuk polinomial kuadrat dan kubik, menyusun polinomial dari akar, dan menghitung jumlah pangkat akar tertentu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Hubungan koefisien dengan akar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
-
-<details>
-<summary><strong>A. Definisi, notasi, dan objek: Hubungan koefisien dengan akar</strong></summary>
-
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Hubungan koefisien dengan akar” pada Polinomial.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
+**Batas bab:** Hubungan dasar untuk derajat dua dan tiga. Rumus umum untuk derajat yang lebih tinggi dinyatakan tanpa pembuktian rinci.
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Hubungan koefisien dengan akar</strong></summary>
+<summary><strong>A. Rumus Vieta untuk polinomial kuadrat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Hubungan koefisien dengan akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Hubungan koefisien dengan akar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Hubungan koefisien dengan akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan jumlah dan hasil kali akar kuadrat dari koefisiennya.
+- **Cakupan:** ax² + bx + c dengan akar r₁ dan r₂ memiliki r₁ + r₂ = −b/a dan r₁r₂ = c/a; contoh x² − 5x + 6.
+- **Kedalaman:** Penurunan dari bentuk faktor a(x − r₁)(x − r₂) dengan membandingkan koefisien.
+- **Istilah dan definisi:** Rumus Vieta adalah hubungan antara koefisien polinomial dan fungsi simetris pada akarnya.
+- **Notasi:** r₁ + r₂ dan r₁r₂ sebagai jumlah dan hasil kali akar.
+- **Persamaan atau metode:** Ubah ke bentuk a(x − r₁)(x − r₂), jabarkan, lalu bandingkan koefisien x dan konstanta.
+- **Asumsi dan batas:** Akar di medan koefisien atau medan yang memuat akar.
+- **Contoh penerapan:** x² − 5x + 6 memiliki r₁ + r₂ = 5 dan r₁r₂ = 6, sesuai akar 2 dan 3.
+- **Kesalahan umum:** Menulis jumlah akar = b/a tanpa tanda minus; lupa membagi dengan a.
+- **Keterkaitan:** Buku 02 Bab 7 Subbab C untuk rumus kuadrat. Bab 4 Subbab D untuk pola (x + a)(x + b).
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Hubungan koefisien dengan akar</strong></summary>
+<summary><strong>B. Rumus Vieta untuk polinomial kubik</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Hubungan koefisien dengan akar” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan tiga hubungan Vieta untuk polinomial kubik dan menggunakannya untuk memeriksa akar.
+- **Cakupan:** ax³ + bx² + cx + d dengan akar r₁, r₂, r₃: jumlah −b/a, jumlah hasil kali berpasangan c/a, dan hasil kali d/a dengan tanda negatif; contoh x³ − 6x² + 11x − 6.
+- **Kedalaman:** Penurunan dari a(x − r₁)(x − r₂)(x − r₃) dengan perbandingan koefisien.
+- **Istilah dan definisi:** Jumlah hasil kali berpasangan adalah r₁r₂ + r₁r₃ + r₂r₃.
+- **Notasi:** e₁, e₂, e₃ sebagai jumlah, jumlah hasil kali berpasangan, dan hasil kali akar.
+- **Persamaan atau metode:** Jabarkan a(x − r₁)(x − r₂)(x − r₃) dan bandingkan koefisien x², x, dan konstanta.
+- **Asumsi dan batas:** Koefisien utama tak nol dan akar di medan yang memuat semua akar.
+- **Contoh penerapan:** x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3), dengan jumlah 6, jumlah hasil kali berpasangan 11, dan hasil kali 6.
+- **Kesalahan umum:** Lupa tanda negatif pada hasil kali akar; menulis hubungan jumlah berpasangan dengan koefisien yang salah.
+- **Keterkaitan:** Subbab A untuk kuadrat. Subbab E untuk akar nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Hubungan koefisien dengan akar</strong></summary>
+<summary><strong>C. Menyusun polinomial dari akar</strong></summary>
 
-**Brief:** Uji “Hubungan koefisien dengan akar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyusun polinomial monik dengan akar yang diberikan.
+- **Cakupan:** Akar 1, −2, dan 3 menghasilkan polinomial monik (x − 1)(x + 2)(x − 3) = x³ − 2x² − 5x + 6; penyusunan dengan koefisien utama lain.
+- **Kedalaman:** Hubungan langsung dari faktor linear ke polinomial, lalu penjabaran dengan Vieta sebagai pemeriksaan.
+- **Istilah dan definisi:** Polinomial monik dengan akar r₁, r₂, dan seterusnya hingga rₙ adalah hasil kali ∏ (x − rᵢ).
+- **Notasi:** f(x) = ∏ (x − rᵢ) untuk polinomial monik.
+- **Persamaan atau metode:** Tulis faktor (x − rᵢ), jabarkan, lalu periksa jumlah dan hasil kali akar dengan rumus Vieta.
+- **Asumsi dan batas:** Koefisien utama 1 jika tidak disebut; untuk koefisien lain, kalikan dengan konstanta.
+- **Contoh penerapan:** Akar 1, −2, dan 3 memberi jumlah akar 2, sehingga koefisien x² adalah −2.
+- **Kesalahan umum:** Menulis faktor (x + r) untuk akar r; lupa mengalikan koefisien utama bila tidak monik.
+- **Keterkaitan:** Subbab A dan B untuk Vieta. Bab 9 Subbab B untuk faktor real.
+
+</details>
+
+<details>
+<summary><strong>D. Jumlah kuadrat akar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung jumlah kuadrat akar dari jumlah dan hasil kali akar tanpa mencari akarnya.
+- **Cakupan:** Untuk x² − 5x + 6, r₁² + r₂² = (r₁ + r₂)² − 2r₁r₂ = 25 − 12 = 13.
+- **Kedalaman:** Identitas aljabar yang menghubungkan jumlah kuadrat dengan jumlah dan hasil kali.
+- **Istilah dan definisi:** Jumlah pangkat akar adalah bentuk r₁ᵏ + r₂ᵏ untuk bilangan bulat k tertentu.
+- **Notasi:** p₂ = r₁² + r₂² sebagai jumlah kuadrat akar.
+- **Persamaan atau metode:** Gunakan (r₁ + r₂)² = r₁² + 2r₁r₂ + r₂², lalu substitusi nilai Vieta.
+- **Asumsi dan batas:** Kuadrat untuk polinomial derajat dua. Rumus untuk pangkat lebih tinggi tidak dibahas rinci.
+- **Contoh penerapan:** Dengan r₁ + r₂ = 5 dan r₁r₂ = 6, diperoleh r₁² + r₂² = 13, sesuai akar 2 dan 3.
+- **Kesalahan umum:** Menulis r₁² + r₂² = (r₁ + r₂)²; lupa mengurangi 2r₁r₂.
+- **Keterkaitan:** Subbab A untuk Vieta kuadrat. Buku 01 Bab 9 Subbab D untuk pola kuadrat.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar nol dan akar ganda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menerapkan Vieta pada polinomial dengan akar nol atau akar ganda.
+- **Cakupan:** x³ − 2x² = x²(x − 2) memiliki akar 0, 0, dan 2; jumlah akar 2 sesuai −b/a = 2; hasil kali akar 0 sesuai −d/a = 0.
+- **Kedalaman:** Penerapan rumus Vieta ketika konstanta nol atau akar berulang.
+- **Istilah dan definisi:** Akar ganda dihitung sesuai multiplisitas dalam rumus Vieta.
+- **Notasi:** Akar dihitung dengan multiplisitas dalam daftar r₁, r₂, r₃.
+- **Persamaan atau metode:** Tulis daftar akar dengan multiplisitas, lalu terapkan rumus Vieta sebagaimana biasa.
+- **Asumsi dan batas:** Koefisien utama tak nol.
+- **Contoh penerapan:** Untuk x³ − 2x² = 0, jumlah akar 0 + 0 + 2 = 2 dan hasil kali 0.
+- **Kesalahan umum:** Menghitung akar ganda sebagai satu akar; menganggap hasil kali akar nol tidak memiliki arti.
+- **Keterkaitan:** Subbab B untuk Vieta kubik. Bab 8 Subbab B untuk multiplisitas.
 
 </details>
 
 </details>
-
 <details>
 <summary><strong>Bab 13: Polinomial interpolasi dan penentuan koefisien</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial interpolasi dan penentuan koefisien” sebagai keterampilan terukur: pembaca harus menerjemahkan “Polinomial interpolasi dan penentuan koefisien” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Menentukan polinomial dari nilai-nilainya di sejumlah titik berbeda, dengan derajat yang dibatasi oleh jumlah titik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Polinomial interpolasi dan penentuan koefisien” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menyatakan keunikan polinomial interpolasi, menyusunnya dengan rumus Lagrange atau sistem koefisien, dan memakai syarat tambahan untuk memilih polinomial yang tepat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial interpolasi dan penentuan koefisien” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Titik-titik dengan absisa berbeda atas medan bilangan real. Interpolasi numerik, galat interpolasi, dan interpolasi spline berada di luar buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Polinomial interpolasi dan penentuan koefisien</strong></summary>
+<summary><strong>A. Keunikan polinomial interpolasi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Polinomial interpolasi dan penentuan koefisien” dalam Polinomial dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa untuk n titik dengan absisa berbeda, terdapat tepat satu polinomial berderajat paling tinggi n − 1 yang melalui semua titik tersebut.
+- **Cakupan:** Titik (0, 1), (1, 3), (2, 7) menentukan f(x) = x² + x + 1 sebagai satu-satunya polinomial berderajat paling tinggi 2.
+- **Kedalaman:** Argumen keunikan: selisih dua polinomial interpolasi memiliki n akar berbeda tetapi derajat paling tinggi n − 1, sehingga selisihnya nol.
+- **Istilah dan definisi:** Polinomial interpolasi untuk titik (xᵢ, yᵢ) dengan i = 1 sampai n dan xᵢ berbeda adalah polinomial p dengan p(xᵢ) = yᵢ untuk setiap i.
+- **Notasi:** p(xᵢ) = yᵢ untuk i = 1 sampai n; deg p ≤ n − 1.
+- **Persamaan atau metode:** Gunakan argumen selisih dan Teorema Faktor (Bab 7 Subbab B) untuk menyimpulkan keunikan.
+- **Asumsi dan batas:** Absisa xᵢ harus berbeda. Dua titik dengan absisa sama tidak dapat dipenuhi oleh fungsi.
+- **Contoh penerapan:** f(x) = x² + x + 1 melalui (0, 1), (1, 3), (2, 7) dan tidak ada polinomial lain berderajat paling tinggi 2 dengan sifat itu.
+- **Kesalahan umum:** Menyatakan bahwa polinomial interpolasi tidak unik; menggunakan titik dengan absisa sama.
+- **Keterkaitan:** Bab 6 Subbab B untuk ketunggalan. Bab 7 Subbab D untuk jumlah akar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Polinomial interpolasi dan penentuan koefisien</strong></summary>
+<summary><strong>B. Rumus interpolasi Lagrange</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial interpolasi dan penentuan koefisien” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Polinomial interpolasi dan penentuan koefisien</strong></summary>
-
-**Brief:** Susun alur metode untuk “Polinomial interpolasi dan penentuan koefisien”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Polinomial interpolasi dan penentuan koefisien</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Polinomial interpolasi dan penentuan koefisien” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyusun polinomial interpolasi dengan rumus Lagrange dari titik-titik yang diberikan.
+- **Cakupan:** Titik (0, 1), (1, 3), (2, 7) dengan basis Lagrange L₀ = (x − 1)(x − 2)/2, L₁ = −x(x − 2), dan L₂ = x(x − 1)/2 menghasilkan x² + x + 1.
+- **Kedalaman:** Penjelasan mengapa setiap basis bernilai 1 pada titik asalnya dan 0 pada titik lain, sehingga jumlah berbobot memenuhi semua syarat.
+- **Istilah dan definisi:** Basis Lagrange Lᵢ(x) adalah polinomial berderajat n − 1 dengan Lᵢ(xⱼ) = 1 jika i = j dan 0 jika i ≠ j.
+- **Notasi:** p(x) = Σᵢ yᵢ Lᵢ(x) untuk rumus Lagrange.
+- **Persamaan atau metode:** Bentuk setiap Lᵢ sebagai hasil kali (x − xⱼ) untuk j ≠ i dibagi dengan (xᵢ − xⱼ), lalu jumlahkan yᵢLᵢ.
+- **Asumsi dan batas:** Absisa berbeda, sehingga semua penyebut tidak nol.
+- **Contoh penerapan:** Untuk x = 3, L₀ = 1, L₁ = −3, L₂ = 3, dan p(3) = 1 − 9 + 21 = 13 = 3² + 3 + 1.
+- **Kesalahan umum:** Lupa menyertakan penyebut; menukar titik asal dan titik lain dalam Lᵢ.
+- **Keterkaitan:** Subbab A untuk keunikan. Bab 5 Subbab A untuk pembagian yang menghasilkan polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Polinomial interpolasi dan penentuan koefisien</strong></summary>
+<summary><strong>C. Penentuan koefisien dengan sistem linear</strong></summary>
 
-**Brief:** Uji “Polinomial interpolasi dan penentuan koefisien” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan koefisien polinomial interpolasi dengan menyelesaikan sistem linear dari nilai titik.
+- **Cakupan:** Untuk p(x) = c₀ + c₁x + c₂x² dan titik (0, 1), (1, 3), (2, 7), sistem menghasilkan c₀ = 1, c₁ = 1, c₂ = 1.
+- **Kedalaman:** Penulisan matriks Vandermonde dan penyelesaian sistem sebagai alternatif rumus Lagrange.
+- **Istilah dan definisi:** Matriks Vandermonde untuk absisa x₁ sampai xₙ adalah matriks dengan baris (1, xᵢ, xᵢ², dan seterusnya sampai xᵢⁿ⁻¹). Determinannya tak nol bila absisa berbeda.
+- **Notasi:** V c = y untuk vektor koefisien c dan nilai y.
+- **Persamaan atau metode:** Substitusi setiap titik ke bentuk umum p(x), lalu selesaikan sistem linear dengan eliminasi.
+- **Asumsi dan batas:** Absisa berbeda; sistem memiliki satu solusi.
+- **Contoh penerapan:** Dari p(0) = 1 diperoleh c₀ = 1; dari p(1) = 3 dan p(2) = 7 diperoleh c₁ + c₂ = 2 dan 2c₁ + 4c₂ = 6, sehingga c₁ = 1 dan c₂ = 1.
+- **Kesalahan umum:** Lupa memasukkan suku konstanta ke dalam sistem; salah menulis pangkat pada baris matriks.
+- **Keterkaitan:** Bab 3 Subbab A untuk penjumlahan koefisien. Subbab A untuk keunikan.
+
+</details>
+
+<details>
+<summary><strong>D. Interpolasi dengan titik tambahan dan derajat terbatas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan polinomial interpolasi ketika jumlah titik melebihi derajat yang dimaksud, lalu memeriksa apakah polinomial itu memenuhi batas derajat.
+- **Cakupan:** Titik (0, 0), (1, 1), (2, 8), (−1, −1) menghasilkan f(x) = x³ dengan derajat 3, yang sesuai batas derajat paling tinggi 3.
+- **Kedalaman:** Penjelasan bahwa jika jumlah titik melebihi derajat yang diizinkan, polinomial mungkin tidak ada, dan jika ada, ia unik.
+- **Istilah dan definisi:** Polinomial interpolasi berderajat terbatas adalah polinomial yang melalui semua titik dan memiliki derajat tidak lebih dari batas tertentu.
+- **Notasi:** deg p ≤ k untuk batas derajat k.
+- **Persamaan atau metode:** Bentuk polinomial umum berderajat k, substitusi titik, lalu periksa apakah sistem memiliki solusi.
+- **Asumsi dan batas:** Titik boleh berlebih; jika tidak konsisten, tidak ada polinomial yang memenuhi batas derajat.
+- **Contoh penerapan:** f(x) = x³ memenuhi keempat titik itu, sehingga tidak perlu menambah derajat.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap himpunan titik memiliki polinomial berderajat rendah; mengabaikan konsistensi titik tambahan.
+- **Keterkaitan:** Subbab A untuk keunikan. Bab 14 Subbab A untuk perilaku derajat tinggi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: titik segaris dan derajat yang turun</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali kapan polinomial interpolasi berderajat lebih rendah dari jumlah titik minus satu.
+- **Cakupan:** Titik (0, 1), (1, 3), (2, 5), (3, 7) terletak pada garis y = 2x + 1, sehingga polinomial interpolasi berderajat 1.
+- **Kedalaman:** Penjelasan bahwa derajat turun ketika koefisien pangkat tinggi nol, sesuai keunikan.
+- **Istilah dan definisi:** Titik segaris adalah titik yang terletak pada satu garis lurus. Untuk titik segaris, derajat interpolasi dapat kurang dari n − 1.
+- **Notasi:** y = mx + c untuk garis.
+- **Persamaan atau metode:** Selidiki beda nilai antara titik berurutan. Jika selisih konstan, polinomialnya linear.
+- **Asumsi dan batas:** Absisa berbeda dan titik dipilih dari satu garis.
+- **Contoh penerapan:** Selisih nilai y tetap 2 untuk setiap kenaikan x sebesar 1, sehingga p(x) = 2x + 1.
+- **Kesalahan umum:** Memaksa derajat tiga untuk empat titik; lupa memeriksa koefisien pangkat tinggi yang nol.
+- **Keterkaitan:** Subbab A untuk keunikan. Bab 1 Subbab C untuk bentuk polinomial derajat satu.
 
 </details>
 
@@ -3556,44 +4207,94 @@
 <details>
 <summary><strong>Bab 14: Batas akar dan perilaku derajat tinggi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Batas akar dan perilaku derajat tinggi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Batas akar dan perilaku derajat tinggi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Batas nilai absolut akar, uji batas atas dengan pembagian sintetik, dan perilaku polinomial untuk x besar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Batas akar dan perilaku derajat tinggi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menentukan perilaku ujung polinomial dari derajat dan koefisien utama, menghitung batas Cauchy untuk akar kompleks, dan memakai pembagian sintetik sebagai uji batas atas akar real.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Batas akar dan perilaku derajat tinggi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Batas akar dan perilaku ujung untuk polinomial atas ℝ atau ℂ. Grafik lengkap dibahas di Buku 04.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Batas akar dan perilaku derajat tinggi</strong></summary>
+<summary><strong>A. Perilaku ujung polinomial</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Batas akar dan perilaku derajat tinggi” dalam Polinomial; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan arah f(x) untuk x → ∞ dan x → −∞ dari suku utama polinomial.
+- **Cakupan:** x⁴ − 3x untuk x → ±∞ menuju +∞; −x³ + x untuk x → +∞ menuju −∞ dan untuk x → −∞ menuju +∞.
+- **Kedalaman:** Penjelasan bahwa untuk |x| besar, suku utama mendominasi suku lain.
+- **Istilah dan definisi:** Perilaku ujung polinomial adalah arah nilai f saat x membesar tanpa batas ke kanan atau ke kiri.
+- **Notasi:** x → ∞ dan x → −∞ sebagai arah ke kanan dan ke kiri.
+- **Persamaan atau metode:** Lihat derajat dan tanda koefisien utama. Derajat genap dengan koefisien utama positif memberi +∞ di kedua ujung.
+- **Asumsi dan batas:** Polinomial tak nol dengan derajat positif.
+- **Contoh penerapan:** Untuk x⁴ − 3x, pada x besar nilainya mendekati x⁴ sehingga menuju +∞ di kedua arah.
+- **Kesalahan umum:** Menyimpulkan perilaku dari suku konstanta; lupa tanda koefisien utama pada derajat ganjil.
+- **Keterkaitan:** Bab 1 Subbab B untuk derajat dan suku utama. Subbab B untuk batas akar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Batas akar dan perilaku derajat tinggi</strong></summary>
+<summary><strong>B. Batas akar Cauchy</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Batas akar dan perilaku derajat tinggi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Batas akar dan perilaku derajat tinggi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Batas akar dan perilaku derajat tinggi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Batas akar dan perilaku derajat tinggi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Batas akar dan perilaku derajat tinggi” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung batas Cauchy yang memuat semua akar kompleks polinomial.
+- **Cakupan:** x³ − 2x − 5 memiliki batas |z| < 1 + max{2/1, 5/1} = 6 untuk setiap akar kompleks z.
+- **Kedalaman:** Penjelasan singkat dari pertidaksamaan segitiga dan pengaruh koefisien pada batas.
+- **Istilah dan definisi:** Batas Cauchy untuk polinomial monik f(x) = xⁿ + Σ aₖxᵏ dengan k dari 0 sampai n − 1 adalah 1 + max{|aᵢ| : i < n}.
+- **Notasi:** M = max |aᵢ| untuk i dari 0 sampai n − 1 pada polinomial monik.
+- **Persamaan atau metode:** Ambil koefisien suku non-utama, bagi dengan koefisien utama bila perlu, ambil nilai mutlak terbesar, lalu tambahkan 1.
+- **Asumsi dan batas:** Batas ini sering longgar. Ia memberi daerah pencarian, bukan akar yang tepat.
+- **Contoh penerapan:** Untuk x³ − 2x − 5, batas Cauchy adalah 6, dan akar real sekitar 2,09 berada di dalam batas itu.
+- **Kesalahan umum:** Menganggap batas Cauchy adalah akar; lupa membagi dengan koefisien utama pada polinomial tidak monik.
+- **Keterkaitan:** Subbab A untuk perilaku ujung. Subbab C untuk batas atas real.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Batas akar dan perilaku derajat tinggi</strong></summary>
+<summary><strong>C. Batas atas akar real dengan pembagian sintetik</strong></summary>
 
-**Brief:** Uji “Batas akar dan perilaku derajat tinggi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menggunakan pembagian sintetik untuk membuktikan bahwa tidak ada akar real lebih besar dari c tertentu.
+- **Cakupan:** Untuk f(x) = x³ − 2x − 5 dan c = 3, koefisien hasil Horner 1, 3, 7, 16 semuanya positif, sehingga tidak ada akar real lebih besar dari 3.
+- **Kedalaman:** Penjelasan dasar: jika c > 0 dan semua baris Horner nonnegatif, maka f(x) > 0 untuk setiap x > c.
+- **Istilah dan definisi:** Batas atas akar real adalah bilangan c sehingga setiap akar real x memenuhi x ≤ c.
+- **Notasi:** Baris Horner dengan koefisien hasil dan sisa pada c.
+- **Persamaan atau metode:** Lakukan Horner dengan c positif. Jika semua angka pada baris hasil nonnegatif, c adalah batas atas.
+- **Asumsi dan batas:** Uji ini hanya memberi batas atas, bukan batas bawah. Untuk batas bawah, uji tanda pada f(−c) dengan c > 0 menggunakan pola tanda berselang-seling.
+- **Contoh penerapan:** Baris Horner 1, 3, 7, 16 untuk c = 3 menunjukkan batas atas 3 untuk akar real.
+- **Kesalahan umum:** Menyimpulkan batas atas dari satu koefisien positif; menggunakan c negatif untuk batas atas.
+- **Keterkaitan:** Bab 7 Subbab C untuk Horner. Bab 11 untuk pencarian akar kandidat.
+
+</details>
+
+<details>
+<summary><strong>D. Perilaku ujung untuk derajat ganjil dan genap</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membandingkan perilaku ujung polinomial berderajat ganjil dan genap.
+- **Cakupan:** x³ − x menuju −∞ untuk x → −∞ dan +∞ untuk x → +∞; x⁴ + 1 menuju +∞ di kedua arah.
+- **Kedalaman:** Penjelasan bahwa pangkat ganjil memberi arah berlawanan di kedua ujung, sedangkan pangkat genap memberi arah sama.
+- **Istilah dan definisi:** Polinomial berderajat ganjil dengan koefisien utama positif memiliki ujung kiri menuju −∞ dan ujung kanan menuju +∞.
+- **Notasi:** Tanda koefisien utama sebagai sgn(aₙ).
+- **Persamaan atau metode:** Gunakan derajat untuk arah, lalu tanda koefisien utama untuk pengaruh tanda.
+- **Asumsi dan batas:** Hanya berlaku untuk polinomial dengan derajat positif.
+- **Contoh penerapan:** x³ − x memiliki ujung berlawanan, sedangkan x⁴ + 1 memiliki ujung yang sama.
+- **Kesalahan umum:** Menganggap semua polinomial berujung sama; mengabaikan tanda koefisien utama.
+- **Keterkaitan:** Subbab A untuk perilaku ujung. Bab 1 Subbab B untuk derajat.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: koefisien utama negatif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan perilaku ujung polinomial dengan koefisien utama negatif.
+- **Cakupan:** −x⁴ + 2x menuju −∞ di kedua ujung; −x³ + x menuju +∞ di ujung kiri dan −∞ di ujung kanan.
+- **Kedalaman:** Pengaruh tanda koefisien utama pada hasil akhir, dengan perbandingan terhadap koefisien positif.
+- **Istilah dan definisi:** Polinomial dengan koefisien utama negatif memiliki arah ujung yang berlawanan dibanding polinomial dengan koefisien utama positif berderajat sama.
+- **Notasi:** lc(f) < 0.
+- **Persamaan atau metode:** Tentukan derajat dan tanda lc(f), lalu terapkan aturan pada Subbab D.
+- **Asumsi dan batas:** Koefisien utama tak nol.
+- **Contoh penerapan:** −x⁴ + 2x untuk x = 100 bernilai sangat negatif.
+- **Kesalahan umum:** Mengabaikan tanda minus pada koefisien utama; menyimpulkan perilaku dari suku terkecil.
+- **Keterkaitan:** Subbab D untuk aturan derajat. Bab 2 Subbab B untuk koefisien utama.
 
 </details>
 
@@ -3602,44 +4303,94 @@
 <details>
 <summary><strong>Bab 15: Studi kasus dan pembuktian identitas polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Studi kasus dan pembuktian identitas polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Studi kasus dan pembuktian identitas polinomial”.
+**Fokus bab:** Penerapan terpadu dari bab-bab sebelumnya: pembuktian identitas polinomial, pemodelan soal, dan pemeriksaan solusi terhadap batas domain.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Studi kasus dan pembuktian identitas polinomial”.
+**Capaian bab:** Pembaca dapat membuktikan identitas polinomial dengan membandingkan koefisien atau nilai, memodelkan soal dengan polinomial, dan menolak solusi yang tidak memenuhi syarat soal.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Studi kasus dan pembuktian identitas polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada polinomial satu variabel dan akar; ideal multivariabel, algoritma komputasi simbolik lengkap, serta korespondensi Galois tidak dikembangkan. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Studi kasus pada satu variabel atas bilangan real. Pembuktian identitas multivariabel dibahas di buku lanjutan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Studi kasus dan pembuktian identitas polinomial</strong></summary>
+<summary><strong>A. Pembuktian identitas dengan membandingkan koefisien</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Studi kasus dan pembuktian identitas polinomial” dalam Polinomial. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan identitas polinomial dengan menjabarkan kedua ruas dan membandingkan koefisien.
+- **Cakupan:** (x + 1)³ − (x − 1)³ = 6x² + 2 dibuktikan dengan menjabarkan kedua pangkat tiga.
+- **Kedalaman:** Penjelasan bahwa dua polinomial sama sebagai polinomial jika koefisien setiap pangkat sama.
+- **Istilah dan definisi:** Identitas polinomial adalah kesamaan yang berlaku sebagai polinomial, bukan sekadar pada beberapa nilai x.
+- **Notasi:** ≡ untuk kesamaan polinomial.
+- **Persamaan atau metode:** Jabarkan setiap ruas, kumpulkan suku sejenis, lalu bandingkan koefisien x², x, dan konstanta.
+- **Asumsi dan batas:** Koefisien di medan yang sama dan identitas diuji sebagai polinomial.
+- **Contoh penerapan:** (x³ + 3x² + 3x + 1) − (x³ − 3x² + 3x − 1) = 6x² + 2.
+- **Kesalahan umum:** Membuktikan identitas hanya dengan satu nilai x; salah tanda saat mengurangkan suku kedua.
+- **Keterkaitan:** Bab 4 Subbab C untuk pangkat binomial. Bab 3 Subbab B untuk pengurangan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Studi kasus dan pembuktian identitas polinomial</strong></summary>
+<summary><strong>B. Pembuktian dengan titik yang cukup banyak</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Studi kasus dan pembuktian identitas polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Studi kasus dan pembuktian identitas polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Studi kasus dan pembuktian identitas polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Studi kasus dan pembuktian identitas polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Studi kasus dan pembuktian identitas polinomial” dalam Polinomial; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan kesamaan dua polinomial berderajat terbatas dengan memeriksa cukup banyak titik.
+- **Cakupan:** f(x) = x² + 1 dan g(x) = (x + 1)² − 2x; keduanya sama sebagai polinomial karena g(x) = x² + 1.
+- **Kedalaman:** Argumen bahwa dua polinomial berderajat paling tinggi n yang sama di n + 1 titik berbeda adalah identik.
+- **Istilah dan definisi:** Dua polinomial berderajat paling tinggi n yang bertemu di n + 1 titik berbeda adalah sama.
+- **Notasi:** f(aᵢ) = g(aᵢ) untuk i = 0 sampai n.
+- **Persamaan atau metode:** Gunakan argumen selisih dari Bab 13 Subbab A: selisih memiliki terlalu banyak akar, sehingga nol.
+- **Asumsi dan batas:** Derajat terbatas dan titik berbeda. Titik yang kurang tidak cukup.
+- **Contoh penerapan:** Pada x = 0, 1, 2, nilai f dan g sama, dan karena derajat keduanya 2, identitas berlaku.
+- **Kesalahan umum:** Menyimpulkan identitas dari dua atau tiga titik saja untuk polinomial derajat tinggi.
+- **Keterkaitan:** Bab 13 Subbab A untuk argumen selisih. Bab 7 Subbab D untuk jumlah akar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Studi kasus dan pembuktian identitas polinomial</strong></summary>
+<summary><strong>C. Pemodelan soal dengan polinomial</strong></summary>
 
-**Brief:** Uji “Studi kasus dan pembuktian identitas polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menerjemahkan soal luas atau ukuran menjadi persamaan polinomial dengan variabel yang didefinisikan jelas.
+- **Cakupan:** Sebuah persegi panjang dengan lebar l dan panjang l + 4 memiliki luas 96; persamaan l(l + 4) = 96 dengan l > 0 bersama persamaan itu.
+- **Kedalaman:** Penjelasan tiga langkah: definisikan variabel, bentuk persamaan, dan selesaikan dengan pemfaktoran.
+- **Istilah dan definisi:** Pemodelan adalah penerjemahan kondisi soal ke dalam persamaan atau polinomial dengan variabel yang didefinisikan.
+- **Notasi:** l > 0 sebagai lebar; l(l + 4) = 96 sebagai model.
+- **Persamaan atau metode:** Tulis l(l + 4) = 96, pindahkan ke l² + 4l − 96 = 0, lalu faktorkan menjadi (l + 12)(l − 8) = 0.
+- **Asumsi dan batas:** Ukuran fisik harus positif. Solusi harus diperiksa terhadap syarat soal.
+- **Contoh penerapan:** Dari (l + 12)(l − 8) = 0 diperoleh l = 8 atau l = −12; syarat l > 0 dipakai pada Subbab D.
+- **Kesalahan umum:** Menulis model tanpa mendefinisikan variabel; mengabaikan syarat tanda ukuran.
+- **Keterkaitan:** Bab 9 Subbab C untuk pemfaktoran. Bab 8 Subbab A untuk akar.
+
+</details>
+
+<details>
+<summary><strong>D. Pemeriksaan solusi dan penolakan nilai di luar domain</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa setiap solusi model terhadap syarat domain dan menolak solusi yang tidak memenuhi syarat soal.
+- **Cakupan:** l(l + 4) = 96 menghasilkan l = 8 atau l = −12, dengan l = −12 ditolak karena lebar tidak boleh negatif.
+- **Kedalaman:** Penjelasan bahwa solusi matematis belum tentu solusi soal, sehingga harus dicek dengan konteks.
+- **Istilah dan definisi:** Solusi di luar domain adalah nilai yang memenuhi persamaan matematis tetapi melanggar syarat soal.
+- **Notasi:** Solusi diterima bila l > 0.
+- **Persamaan atau metode:** Substitusikan setiap solusi ke model dan ke syarat soal, lalu tandai solusi yang gagal.
+- **Asumsi dan batas:** Syarat soal harus dinyatakan sebelum pemeriksaan dilakukan.
+- **Contoh penerapan:** Untuk l = 8, luas 8 × 12 = 96. Untuk l = −12, lebar negatif sehingga ditolak.
+- **Kesalahan umum:** Menerima semua akar tanpa memeriksa konteks; menganggap nilai negatif selalu sah.
+- **Keterkaitan:** Subbab C untuk model. Bab 8 Subbab A untuk akar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: identitas yang salah dan contoh penyangkal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menunjukkan bahwa suatu kesamaan polinomial tidak berlaku dengan memberikan contoh penyangkal.
+- **Cakupan:** (x + 1)² = x² + 1 tidak berlaku karena pada x = 1 ruas kiri bernilai 4 dan ruas kanan bernilai 2.
+- **Kedalaman:** Penjelasan bahwa satu nilai yang tidak memenuhi sudah cukup untuk menyangkal identitas.
+- **Istilah dan definisi:** Contoh penyangkal adalah nilai atau kasus yang membuktikan suatu pernyataan salah.
+- **Notasi:** Ruas kiri dan kanan dibandingkan pada nilai tertentu.
+- **Persamaan atau metode:** Pilih nilai sederhana, hitung kedua ruas, lalu bandingkan.
+- **Asumsi dan batas:** Satu contoh penyangkal cukup untuk menolak identitas; untuk membuktikan identitas diperlukan argumen lain seperti Subbab A atau B.
+- **Contoh penerapan:** (x + 1)² − (x² + 1) = 2x, yang tidak nol untuk x ≠ 0.
+- **Kesalahan umum:** Menganggap identitas benar karena berlaku untuk x = 0; lupa menjabarkan suku silang 2x.
+- **Keterkaitan:** Subbab A untuk pembuktian. Bab 4 Subbab C untuk suku silang.
 
 </details>
 
