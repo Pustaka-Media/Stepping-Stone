@@ -19096,44 +19096,94 @@
 <details>
 <summary><strong>Bab 1: Lapangan dan sublapangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lapangan dan sublapangan” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Lapangan dan sublapangan” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Definisi lapangan sebagai gelanggang komutatif bersatuan tempat setiap elemen tak nol memiliki invers perkalian, serta uji sublapangan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Lapangan dan sublapangan” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan dengan dua operasi merupakan lapangan dan apakah suatu himpunan bagian merupakan sublapangan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Lapangan dan sublapangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi lapangan, contoh standar, dan sublapangan. Ekstensi dan derajatnya mulai dibahas di Bab 3 dan Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Lapangan dan sublapangan</strong></summary>
+<summary><strong>A. Definisi lapangan dan contoh</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Lapangan dan sublapangan” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan lapangan sebagai gelanggang komutatif dengan 1 ≠ 0 yang setiap elemen tak nolnya memiliki invers perkalian.
+- **Cakupan:** Aksioma lapangan: grup abelian terhadap penjumlahan, himpunan elemen tak nol sebagai grup abelian terhadap perkalian, serta distributivitas dan 1 ≠ 0.
+- **Kedalaman:** Pembaca menurunkan bahwa setiap lapangan adalah domain integral, lalu memeriksa bahwa ℤ gagal sebagai lapangan karena 2 tidak memiliki invers di ℤ.
+- **Istilah dan definisi:** Lapangan adalah gelanggang komutatif bersatuan yang setiap elemen tak nolnya adalah unit; ini memakai konsep unit dari Buku 12 Bab 5.
+- **Notasi:** F, K, dan L menyatakan lapangan; F* = F \ {0} menyatakan grup perkalian elemen tak nol dari F.
+- **Persamaan atau metode:** Periksa berurutan: komutativitas dan asosiativitas, keberadaan invers untuk setiap elemen tak nol, lalu syarat 1 ≠ 0.
+- **Asumsi dan batas:** Invers dicari di R sendiri, bukan di medan pecahan; karena itu ℤ dan ℤ[x] gagal menjadi lapangan.
+- **Contoh penerapan:** ℚ, ℝ, dan ℂ adalah lapangan; ℤₚ adalah lapangan jika dan hanya jika p prima, sedangkan ℤ₆ bukan karena 2 tidak memiliki invers.
+- **Kesalahan umum:** Menganggap setiap domain integral adalah lapangan; ℤ adalah domain integral tetapi bukan lapangan.
+- **Keterkaitan:** Buku 12 Bab 5 untuk unit dan grup unit. Bab 2 buku ini, Subbab B untuk karakteristik lapangan contoh ℤₚ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Lapangan dan sublapangan</strong></summary>
+<summary><strong>B. Sublapangan dan uji sublapangan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lapangan dan sublapangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Lapangan dan sublapangan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Lapangan dan sublapangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Lapangan dan sublapangan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Lapangan dan sublapangan” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan kapan himpunan bagian S dari lapangan F adalah sublapangan, yaitu lapangan dengan operasi yang sama.
+- **Cakupan:** Uji sublapangan: S memuat 0 dan 1, tertutup terhadap penjumlahan, perkalian, negatif, dan invers untuk elemen tak nol.
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ ⊆ ℝ adalah sublapangan, sedangkan ℤ ⊆ ℚ bukan sublapangan karena tidak tertutup terhadap invers.
+- **Istilah dan definisi:** Sublapangan adalah himpunan bagian yang juga lapangan terhadap operasi warisan; uji dapat diringkas menjadi tertutup terhadap operasi tertentu.
+- **Notasi:** S ⊆ F menyatakan S sublapangan dari F; F ⊇ S ditulis dengan arah sebaliknya bila membicarakan ekstensi.
+- **Persamaan atau metode:** Periksa elemen 0, 1, lalu tertutup terhadap a − b dan a·b⁻¹ untuk b ≠ 0, yang sudah mencakup semua operasi.
+- **Asumsi dan batas:** Uji hanya berlaku bila operasi F diwarisi ke S; himpunan dengan operasi berbeda harus diperiksa dari awal.
+- **Contoh penerapan:** ℚ(√2) = {a + b√2 : a, b ∈ ℚ} adalah sublapangan dari ℝ, karena inversnya (a + b√2)⁻¹ = (a − b√2)/(a² − 2b²) juga berbentuk sama.
+- **Kesalahan umum:** Mengira bahwa setiap himpunan bagian yang tertutup terhadap penjumlahan dan perkalian pasti sublapangan; invers juga harus dipenuhi.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk definisi karakteristik. Buku 12 Bab 4 untuk subgelanggang dan uji penutupan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Lapangan dan sublapangan</strong></summary>
+<summary><strong>C. Lapangan prima</strong></summary>
 
-**Brief:** Uji “Lapangan dan sublapangan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengidentifikasi lapangan prima sebagai sublapangan terkecil dari suatu lapangan, dan menunjukkan bahwa ia selalu ℚ atau ℤₚ.
+- **Cakupan:** Irisan semua sublapangan dari F adalah sublapangan; lapangan prima adalah irisan itu, dan karakteristiknya menentukan isomorfismenya.
+- **Kedalaman:** Pembaca menemukan lapangan prima dari ℂ, ℝ, dan ℤ₅ dengan menelusuri elemen 1 dan penjumlahannya berulang.
+- **Istilah dan definisi:** Lapangan prima adalah bagian paling kecil dari lapangan yang memuat identitas; istilah ini tidak bergantung pada pilihan sublapangan tertentu.
+- **Notasi:** P menyatakan lapangan prima dari F; elemen m·1 dengan m ∈ ℤ dipakai untuk mendeskripsikan P.
+- **Persamaan atau metode:** Bentuk himpunan {m·1 : m ∈ ℤ} dan tambahkan pembagian bila karakteristik nol; bila karakteristik p, cukup {0, 1, ⋯, p−1}.
+- **Asumsi dan batas:** Argumen berlaku untuk lapangan dengan 1 ≠ 0; pada gelanggang nol tidak ada lapangan prima.
+- **Contoh penerapan:** ℚ adalah lapangan prima dari ℝ, dan ℤ₇ adalah lapangan prima dari setiap lapangan karakteristik 7.
+- **Kesalahan umum:** Menganggap lapangan prima selalu sama dengan ℚ; untuk karakteristik p lapangan prima adalah ℤₚ.
+- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk lapangan prima sebagai ℚ atau ℤₚ. Buku 12 Bab 6 untuk karakteristik gelanggang.
+
+</details>
+
+<details>
+<summary><strong>D. Ekstensi lapangan dan notasi K/F</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan ekstensi lapangan K/F sebagai lapangan K yang memuat F sebagai sublapangan, dan memakai notasi itu secara konsisten.
+- **Cakupan:** Ekstensi K/F berarti F ⊆ K dengan operasi yang sama; K menjadi ruang vektor atas F seperti dibahas di Bab 3.
+- **Kedalaman:** Pembaca membedakan ℂ/ℝ, ℝ/ℚ, dan ℚ(√2)/ℚ, lalu memeriksa bahwa setiap pasangan ini memenuhi definisi.
+- **Istilah dan definisi:** Ekstensi lapangan adalah pasangan terurut lapangan yang terkait oleh inklusi; notasi ini memudahkan penulisan derajat [K:F].
+- **Notasi:** K/F menyatakan ekstensi; [K:F] menyatakan derajat ekstensi, yaitu dimensi K sebagai ruang vektor atas F.
+- **Persamaan atau metode:** Tentukan dahulu bahwa F ⊆ K dengan operasi sama, lalu lanjutkan dengan menghitung dimensi jika derajat diperlukan.
+- **Asumsi dan batas:** Ekstensi harus memakai operasi yang sama dari K; pemetaan injektif F → K tidak cukup bila citra bukan subfield dengan operasi yang diwarisi.
+- **Contoh penerapan:** ℂ/ℝ memiliki derajat 2 karena {1, i} adalah basis ℂ sebagai ruang vektor atas ℝ.
+- **Kesalahan umum:** Menulis K/F tetapi mengartikan F sebagai ekstensi dari K; arah inklusi selalu dari subfield ke lapangan yang lebih besar.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk K sebagai ruang vektor. Buku 03 Bab 9 untuk faktorisasi polinomial atas ℝ sebagai contoh lapangan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang yang hampir lapangan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji gelanggang yang nyaris lapangan untuk melihat syarat mana yang gagal, sehingga pembaca tidak mengira semuanya lapangan.
+- **Cakupan:** Gelanggang komutatif yang tidak memiliki invers untuk beberapa elemen tak nol tidak memenuhi definisi, meskipun tidak memiliki pembagi nol.
+- **Kedalaman:** Di ℤ, setiap elemen tak nol kecuali ±1 gagal punya invers, sehingga ℤ bukan lapangan meski domain integral.
+- **Istilah dan definisi:** Kasus batas menunjukkan bahwa satu aksioma yang gagal sudah cukup untuk menolak status lapangan.
+- **Notasi:** ℤ ⊂ ℚ menyatakan ℤ sebagai subring, bukan sublapangan; tidak ada simbol khusus tambahan yang diperlukan di subbab ini.
+- **Persamaan atau metode:** Periksa tiap elemen tak nol apakah memiliki invers di dalam himpunan; satu kegagalan sudah menolak status lapangan.
+- **Asumsi dan batas:** Berlaku untuk gelanggang komutatif bersatuan; gelanggang nol gagal karena 1 = 0 sehingga syarat 1 ≠ 0 tidak terpenuhi.
+- **Contoh penerapan:** ℤ₆ bukan lapangan: 2 · 3 = 0 dengan 2 dan 3 tak nol, sehingga ℤ₆ memiliki pembagi nol dan tidak mungkin lapangan.
+- **Kesalahan umum:** Mengira bahwa domain integral pasti lapangan; tanpa invers untuk setiap elemen tak nol, syarat lapangan tetap gagal.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk karakteristik nol dan prima. Buku 12 Bab 3 untuk pembagi nol dan gelanggang komutatif.
 
 </details>
 
@@ -19142,44 +19192,94 @@
 <details>
 <summary><strong>Bab 2: Karakteristik lapangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Karakteristik lapangan” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik lapangan” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Karakteristik lapangan sebagai bilangan nol atau prima yang menentukan lapangan prima, dengan homomorfisme Frobenius sebagai alat utama.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik lapangan” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat menentukan karakteristik suatu lapangan dan menjelaskan mengapa karakteristik selalu nol atau bilangan prima.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Karakteristik lapangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Karakteristik, lapangan prima, dan Frobenius. Ekstensi berkarakteristik p yang inseparabel dibahas di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Karakteristik lapangan</strong></summary>
+<summary><strong>A. Definisi karakteristik</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Karakteristik lapangan” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan karakteristik char F sebagai bilangan bulat positif terkecil n dengan n·1 = 0, dan 0 jika tidak ada n seperti itu.
+- **Cakupan:** Karakteristik bergantung pada penjumlahan berulang dari 1; ia tidak bergantung pada perkalian elemen lain dalam F.
+- **Kedalaman:** Pembaca menghitung karakteristik ℤ₅, ℚ, dan ℤ₆ (yang bukan lapangan), lalu menjelaskan mengapa jawabannya berbeda.
+- **Istilah dan definisi:** Karakteristik adalah invarian lapangan; istilah ini dipakai untuk membedakan lapangan dengan sifat penjumlahan yang berbeda.
+- **Notasi:** char F menyatakan karakteristik F; n·1 menyatakan penjumlahan 1 sebanyak n kali.
+- **Persamaan atau metode:** Hitung 1, 1 + 1, 1 + 1 + 1, dan seterusnya sampai diperoleh nol; nilai n pertama itu adalah karakteristik.
+- **Asumsi dan batas:** Definisi berlaku untuk lapangan dengan 1 ≠ 0; untuk gelanggang nol karakteristik dibahas sebagai kasus khusus di Subbab E.
+- **Contoh penerapan:** Di ℤ₇, 1 + 1 + ⋯ sampai tujuh suku memberi 0, sehingga char ℤ₇ = 7.
+- **Kesalahan umum:** Menganggap karakteristik selalu sama dengan jumlah elemen lapangan; ℚ tak berhingga tetapi karakteristiknya nol.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi lapangan. Buku 12 Bab 6 untuk karakteristik gelanggang secara umum.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Karakteristik lapangan</strong></summary>
+<summary><strong>B. Karakteristik nol dan karakteristik prima</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Karakteristik lapangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Karakteristik lapangan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Karakteristik lapangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Karakteristik lapangan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Karakteristik lapangan” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa karakteristik setiap lapangan adalah nol atau bilangan prima, dan menyatakan konsekuensinya untuk ekstensi.
+- **Cakupan:** Jika char F = n bukan prima, n = ab dengan 1 < a, b < n sehingga (a·1)(b·1) = 0 memberi pembagi nol, mustahil di lapangan.
+- **Kedalaman:** Pembaca menerapkan argumen ini pada n = 4 dan n = 6, lalu menyimpulkan bahwa lapangan berkarakteristik 4 dan 6 tidak ada.
+- **Istilah dan definisi:** Karakteristik prima p berarti lapangan memuat ℤₚ sebagai lapangan prima, sedangkan karakteristik nol berarti memuat ℚ.
+- **Notasi:** p menyatakan bilangan prima yang menjadi karakteristik; 0 menyatakan karakteristik nol.
+- **Persamaan atau metode:** Andaikan n·1 = 0 dengan n komposit, faktorkan n = ab, lalu gunakan sifat lapangan tanpa pembagi nol.
+- **Asumsi dan batas:** Argumen memakai bahwa lapangan adalah domain integral; untuk gelanggang umum seperti ℤ₆ bukti ini tidak berlaku sebagai lapangan.
+- **Contoh penerapan:** ℝ dan ℂ berkarakteristik nol, sedangkan ℤ₃ berkarakteristik 3 dan memuat ℤ₃ sebagai lapangan prima.
+- **Kesalahan umum:** Menyimpulkan dari n·1 = 0 bahwa F berkarakteristik n tanpa memeriksa bahwa n adalah yang terkecil.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk lapangan prima. Buku 12 Bab 3 untuk gelanggang tanpa pembagi nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Karakteristik lapangan</strong></summary>
+<summary><strong>C. Homomorfisme Frobenius</strong></summary>
 
-**Brief:** Uji “Karakteristik lapangan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan pemetaan x ↦ x^p pada lapangan berkarakteristik p dan membuktikan bahwa ia merupakan homomorfisme gelanggang.
+- **Cakupan:** Frobenius menghormati penjumlahan karena (a + b)^p = a^p + b^p, yang berlaku karena binomial koefisien C(p, k) habis dibagi p untuk 0 < k < p.
+- **Kedalaman:** Pembaca menunjukkan bahwa Frobenius adalah injektif pada lapangan, sehingga setiap lapangan berkarakteristik p memuat salinan citranya.
+- **Istilah dan definisi:** Frobenius adalah pemetaan pangkat-p; istilah ini penting untuk membedakan ekstensi separabel dan inseparabel pada Bab 14.
+- **Notasi:** φ(x) = x^p menyatakan pemetaan Frobenius; p adalah karakteristik lapangan.
+- **Persamaan atau metode:** Hitung (a + b)^p dengan teorema binomial, buang suku yang koefisiennya habis dibagi p, lalu periksa perkalian secara langsung.
+- **Asumsi dan batas:** Berlaku hanya pada karakteristik p; pada karakteristik nol Frobenius tidak didefinisikan sebagai homomorfisme aditif yang serupa.
+- **Contoh penerapan:** Di ℤ₃, (a + b)³ = a³ + b³ = a + b untuk setiap a, b, sehingga pangkat tiga tidak mengubah elemen.
+- **Kesalahan umum:** Mengira (a + b)^p = a^p + b^p berlaku di setiap gelanggang; syaratnya adalah karakteristik p dan komutativitas.
+- **Keterkaitan:** Bab 14 buku ini, Subbab A untuk ekstensi inseparabel dan Frobenius. Buku 12 Bab 10 untuk homomorfisme gelanggang.
+
+</details>
+
+<details>
+<summary><strong>D. Lapangan prima sebagai ℚ atau ℤₚ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa lapangan prima berkarakteristik nol isomorfik dengan ℚ dan berkarakteristik p isomorfik dengan ℤₚ.
+- **Cakupan:** Pemetaan ℤ → F, m ↦ m·1 memiliki kernel nℤ dengan n = char F; kernel ini menentukan citra ℤₙ atau ℤ.
+- **Kedalaman:** Pembaca membangun pemetaan dari ℚ ke F dengan pembagian a/b ↦ (a·1)(b·1)⁻¹ untuk karakteristik nol.
+- **Istilah dan definisi:** Lapangan prima adalah citra homomorfisme dari ℤ; untuk karakteristik nol, citra ini meluas menjadi ℚ melalui invers.
+- **Notasi:** Q menyatakan lapangan bilangan rasional, dan Fₚ menyatakan lapangan prima berkarakteristik p; ℤₚ dipakai sebagai nama yang sama.
+- **Persamaan atau metode:** Tentukan kernel pemetaan ℤ → F, lalu bila kernel nol gunakan pembagian untuk mencapai ℚ.
+- **Asumsi dan batas:** Pemetaan ℚ → F dengan pembagian hanya terdefinisi bila F berkarakteristik nol; untuk p prima, ℤₚ sudah lapangan.
+- **Contoh penerapan:** Di ℝ, lapangan prima adalah ℚ; di setiap lapangan karakteristik 2, lapangan prima adalah ℤ₂.
+- **Kesalahan umum:** Menganggap lapangan prima selalu terdiri atas bilangan bulat; lapangan prima dari ℝ memuat semua rasional.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk lapangan prima. Buku 12 Bab 10 untuk homomorfisme gelanggang dan kernelnya.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: Frobenius tidak surjektif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa homomorfisme Frobenius tidak selalu surjektif pada lapangan, meskipun ia injektif.
+- **Cakupan:** Frobenius pada lapangan berhingga adalah bijektif, tetapi pada lapangan tak berhingga seperti F_p(t) citranya bisa lebih kecil.
+- **Kedalaman:** Pembaca memeriksa bahwa t tidak memiliki akar-p di F_p(t), sehingga t berada di luar citra Frobenius.
+- **Istilah dan definisi:** Kasus batas ini membedakan lapangan perfek dari lapangan tak perfek; istilah itu dipakai pada Bab 14.
+- **Notasi:** F_p(t) menyatakan lapangan fungsi rasional atas F_p dengan variabel t.
+- **Persamaan atau metode:** Cari elemen f ∈ F_p(t) dengan f^p = t; jika tidak ada, Frobenius tidak surjektif.
+- **Asumsi dan batas:** Berlaku untuk lapangan tak perfek; lapangan berhingga dan ℚ tidak termasuk kasus ini karena Frobenius bijektif di sana.
+- **Contoh penerapan:** Di F_2(t), t tidak memiliki akar kuadrat dalam F_2(t), sehingga Frobenius tidak surjektif.
+- **Kesalahan umum:** Mengira setiap homomorfisme injektif pada lapangan pasti surjektif; ini benar untuk berhingga tetapi tidak umum.
+- **Keterkaitan:** Buku 12 Bab 6 untuk karakteristik gelanggang. Bab 14 buku ini, Subbab A untuk ekstensi inseparabel.
 
 </details>
 
@@ -19188,44 +19288,94 @@
 <details>
 <summary><strong>Bab 3: Ekstensi lapangan sebagai ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi lapangan sebagai ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ekstensi lapangan sebagai ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Ekstensi lapangan K/F dipandang sebagai ruang vektor atas F, sehingga basis dan dimensi dari Buku 07 dapat dipakai langsung.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ekstensi lapangan sebagai ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan basis dan derajat ekstensi untuk contoh sederhana serta menjelaskan mengapa K adalah ruang vektor atas F.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi lapangan sebagai ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Derajat ekstensi sebagai dimensi atas subfield. Hukum menara dan polinomial minimal dibahas di Bab 4 dan Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ekstensi lapangan sebagai ruang vektor</strong></summary>
+<summary><strong>A. Lapangan sebagai ruang vektor atas subfield</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ekstensi lapangan sebagai ruang vektor” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa ekstensi K/F membuat K ruang vektor atas F dengan penjumlahan dari K dan perkalian skalar dari F ke K.
+- **Cakupan:** Aksioma ruang vektor diwarisi dari lapangan K, dan perkalian skalar a·v = av untuk a ∈ F, v ∈ K memenuhi semua sifat distributif.
+- **Kedalaman:** Pembaca memeriksa bahwa ℂ adalah ruang vektor atas ℝ dengan skalar riil, lalu menghitung dimensinya.
+- **Istilah dan definisi:** Ruang vektor atas subfield adalah bentuk khusus dari ruang vektor di Buku 07 Bab 2 dengan skalar dari F.
+- **Notasi:** V_F(K) atau cukup K sebagai F-ruang vektor menyatakan struktur ini; skalar diambil dari F.
+- **Persamaan atau metode:** Periksa sifat ruang vektor satu per satu; perkalian K × K dibatasi pada skalar dari F sehingga sifat distributif berlaku.
+- **Asumsi dan batas:** Skalar harus berasal dari F, bukan dari K; jika skalar diambil dari K yang lebih besar, K tidak menjadi F-ruang vektor.
+- **Contoh penerapan:** ℝ sebagai ℚ-ruang vektor mempunyai dimensi tak hingga, sedangkan ℂ sebagai ℝ-ruang vektor berdimensi 2.
+- **Kesalahan umum:** Mengira K selalu berdimensi berhingga atas F; contoh ℝ atas ℚ menunjukkan bahwa tidak selalu.
+- **Keterkaitan:** Buku 07 Bab 2 untuk definisi ruang vektor. Bab 1 buku ini, Subbab D untuk notasi K/F.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi lapangan sebagai ruang vektor</strong></summary>
+<summary><strong>B. Basis dan dimensi ekstensi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi lapangan sebagai ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ekstensi lapangan sebagai ruang vektor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ekstensi lapangan sebagai ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ekstensi lapangan sebagai ruang vektor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ekstensi lapangan sebagai ruang vektor” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan derajat [K:F] sebagai dimensi K atas F, dan menentukan kapan derajat itu berhingga.
+- **Cakupan:** Basis K atas F adalah himpunan yang merentang K dan bebas linear atas F; dimensi adalah banyaknya elemen basis.
+- **Kedalaman:** Pembaca menentukan basis {1, i} untuk ℂ atas ℝ, lalu menyimpulkan [ℂ:ℝ] = 2.
+- **Istilah dan definisi:** Dimensi ruang vektor tidak bergantung pada pilihan basis, sesuai teorema dari Buku 07 Bab 8.
+- **Notasi:** [K:F] menyatakan derajat ekstensi; {e₁, ⋯, eₙ} menyatakan basis K atas F.
+- **Persamaan atau metode:** Cari dua elemen yang bebas linear atas F, lalu periksa apakah keduanya merentang K; jika ya, derajat dua.
+- **Asumsi dan batas:** Kebebasan linear dihitung atas F, bukan atas K; kombinasi dengan koefisien dari K tidak relevan.
+- **Contoh penerapan:** [ℚ(√2):ℚ] = 2 karena {1, √2} adalah basis ℚ(√2) atas ℚ.
+- **Kesalahan umum:** Menghitung dimensi sebagai banyaknya elemen K tanpa memperhatikan skalar; derajat diukur atas F.
+- **Keterkaitan:** Buku 07 Bab 7 untuk basis. Buku 07 Bab 8 untuk dimensi ruang vektor.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ekstensi lapangan sebagai ruang vektor</strong></summary>
+<summary><strong>C. Span dan generator F(α)</strong></summary>
 
-**Brief:** Uji “Ekstensi lapangan sebagai ruang vektor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa F(α) adalah lapangan terkecil yang memuat F dan α, serta bagaimana ia dibangun sebagai span.
+- **Cakupan:** Jika α aljabar atas F dengan derajat n, maka F(α) = span{1, α, ⋯, α^{n−1}} sebagai ruang vektor atas F.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℚ(√2) memuat semua a + b√2 dan tidak memuat elemen lain yang bukan kombinasi itu.
+- **Istilah dan definisi:** Lapangan F(α) adalah perluasan sederhana; span memberi bentuk eksplisit, sedangkan lapangan lengkap membutuhkan invers.
+- **Notasi:** F(α) menyatakan lapangan yang dibangkitkan oleh F dan α; α^k menyatakan pangkat ke-k.
+- **Persamaan atau metode:** Hitung α^n dengan polinomial minimal untuk menurunkan kombinasi linear atas F dari 1, α, ⋯, α^{n−1}.
+- **Asumsi dan batas:** Jika α transendental, span dari pangkat α tidak berhingga; keadaan ini dibahas pada Bab 6.
+- **Contoh penerapan:** ℚ(∛2) = span{1, ∛2, ∛4} atas ℚ, karena ∛2 memiliki polinomial minimal x³ − 2 berderajat 3.
+- **Kesalahan umum:** Mengira F(α) hanya memuat F dan α; invers dari kombinasi itu juga harus ada dalam lapangan.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk polinomial minimal. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℚ(√2) dan ℚ(√2, √3)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung derajat ℚ(√2) dan ℚ(√2, √3) atas ℚ dengan menentukan basis masing-masing secara eksplisit.
+- **Cakupan:** ℚ(√2) memiliki basis {1, √2}, sedangkan ℚ(√2, √3) memiliki basis {1, √2, √3, √6} sehingga derajatnya 4.
+- **Kedalaman:** Pembaca menunjukkan bahwa √3 ∉ ℚ(√2), lalu menggunakan argumen itu untuk menjamin bahwa basis kedua bebas linear.
+- **Istilah dan definisi:** Contoh ini memperlihatkan bahwa menambahkan akar kedua menambah dimensi sebesar faktor 2 jika akar baru tidak ada di perluasan lama.
+- **Notasi:** √6 = √2 · √3 menyatakan perkalian kedua akar; {1, √2, √3, √6} adalah basis yang diusulkan.
+- **Persamaan atau metode:** Buktikan √3 ∉ ℚ(√2) dengan asumsi √3 = a + b√2, kuadratkan, lalu bandingkan koefisien rasional dan irasional.
+- **Asumsi dan batas:** Argumen memerlukan bahwa 2 dan 3 tidak memiliki akar kuadrat rasional; jika salah satu punya, dimensinya berubah.
+- **Contoh penerapan:** ℚ(√2, √3) = ℚ(√2)(√3) dengan [ℚ(√2, √3):ℚ(√2)] = 2 dan [ℚ(√2):ℚ] = 2, sehingga derajat total 4.
+- **Kesalahan umum:** Menganggap ℚ(√2, √3) berdimensi 3 karena ada tiga akar; √6 sudah memberi dimensi tambahan.
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk hukum menara. Buku 03 Bab 9 untuk faktorisasi polinomial atas bilangan real.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ekstensi berdimensi tak hingga</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengidentifikasi ekstensi yang tidak berderajat berhingga dan mencatat bahwa teori basis berhingga tidak berlaku langsung.
+- **Cakupan:** [K:F] = ∞ berarti K tidak memiliki basis berhingga atas F; ℝ/ℚ adalah contoh karena ℝ tak terhitung dan ℚ-ruang vektor berhingga bersifat terhitung.
+- **Kedalaman:** Pembaca menjelaskan mengapa ℚ(π) memiliki derajat tak hingga atas ℚ, dan menyatakan pembuktiannya sebagai fakta yang dipakai di Bab 6.
+- **Istilah dan definisi:** Derajat tak hingga membuat banyak argumen dimensi tidak langsung; pembaca harus beralih ke polinomial minimal atau ekstensi berhingga.
+- **Notasi:** [ℝ:ℚ] = ∞ menyatakan derajat tak hingga; ℚ(π) menyatakan lapangan yang dibangkitkan π.
+- **Persamaan atau metode:** Gunakan argumen keterhitungan: ruang vektor berdimensi berhingga atas ℚ memiliki himpunan pembangkit terhitung hingga.
+- **Asumsi dan batas:** Argumen keterhitungan memerlukan F = ℚ; untuk F tak terhitung, ruang berhingga bisa juga tak terhitung.
+- **Contoh penerapan:** ℝ sebagai ℚ-ruang vektor tidak memiliki basis berhingga; dimensinya tak terhingga.
+- **Kesalahan umum:** Menganggap setiap lapangan yang lebih besar memiliki derajat berhingga; ℝ/ℚ membantah anggapan ini.
+- **Keterkaitan:** Bab 4 buku ini, Subbab E untuk derajat tak hingga pada rantai. Bab 6 buku ini, Subbab A untuk elemen transendental.
 
 </details>
 
@@ -19234,44 +19384,94 @@
 <details>
 <summary><strong>Bab 4: Derajat ekstensi dan hukum menara</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Derajat ekstensi dan hukum menara” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Derajat ekstensi dan hukum menara” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Hukum menara derajat untuk rantai F ⊆ K ⊆ L dan penggunaannya untuk menghitung derajat ekstensi komposit.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Derajat ekstensi dan hukum menara” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
+**Capaian bab:** Pembaca dapat menerapkan hukum menara untuk menghitung derajat dan menunjukkan bahwa suatu derajat tidak mungkin dicapai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Derajat ekstensi dan hukum menara” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Derajat berhingga dan hukum menara. Derajat elemen melalui polinomial minimal dibahas di Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Derajat ekstensi dan hukum menara</strong></summary>
+<summary><strong>A. Derajat ekstensi berhingga</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Derajat ekstensi dan hukum menara” dalam Teori Lapangan dan Ekstensi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan ekstensi berhingga sebagai K/F dengan [K:F] < ∞, dan menjelaskan bahwa ekstensi seperti itu dapat dianalisis dengan basis.
+- **Cakupan:** Ekstensi berhingga memiliki basis berhingga atas F; derajatnya adalah banyak elemen basis yang bebas linear dan merentang.
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ(√2)/ℚ, ℚ(∛2)/ℚ, dan ℂ/ℝ berhingga, sedangkan ℝ/ℚ tidak.
+- **Istilah dan definisi:** Ekstensi berhingga adalah bentuk paling mudah dianalisis dalam teori ini; sebagian besar teorema berlaku untuk kasus ini.
+- **Notasi:** [K:F] menyatakan derajat; K/F berhingga ditulis [K:F] < ∞.
+- **Persamaan atau metode:** Tentukan dahulu sebuah basis berhingga yang merentang K, lalu bandingkan banyaknya elemennya untuk mendapatkan derajat.
+- **Asumsi dan batas:** Derajat dihitung atas F, bukan atas ℚ atau atas lapangan prima; subfield perantara mengubah angka derajat.
+- **Contoh penerapan:** [ℚ(∛2):ℚ] = 3 karena basis {1, ∛2, ∛4} merentang ℚ(∛2) atas ℚ.
+- **Kesalahan umum:** Menganggap bahwa setiap perluasan dari ℚ berderajat 2; contoh ℚ(∛2) menunjukkan derajat 3.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi. Bab 3 buku ini, Subbab B untuk basis dan dimensi ekstensi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Derajat ekstensi dan hukum menara</strong></summary>
+<summary><strong>B. Hukum menara derajat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Derajat ekstensi dan hukum menara” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Derajat ekstensi dan hukum menara</strong></summary>
-
-**Brief:** Susun alur metode untuk “Derajat ekstensi dan hukum menara”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Derajat ekstensi dan hukum menara</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Derajat ekstensi dan hukum menara” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan hukum menara: jika F ⊆ K ⊆ L dan derajat berhingga, maka [L:F] = [L:K][K:F].
+- **Cakupan:** Jika {αᵢ} basis K atas F dan {βⱼ} basis L atas K, maka {αᵢβⱼ} adalah basis L atas F, sehingga jumlah elemennya adalah hasil kali derajat.
+- **Kedalaman:** Pembaca menerapkan hukum ini pada ℚ ⊆ ℚ(√2) ⊆ ℚ(√2, √3) untuk mendapatkan derajat 4 dari 2 × 2.
+- **Istilah dan definisi:** Hukum menara adalah alat utama untuk menghitung derajat komposit; ia tidak memerlukan rumus eksplisit dari polinomial minimal.
+- **Notasi:** F ⊆ K ⊆ L menyatakan rantai ekstensi; [L:K] menyatakan derajat relatif.
+- **Persamaan atau metode:** Tunjukkan bahwa setiap elemen L dapat ditulis sebagai kombinasi αᵢβⱼ, lalu periksa independensi linear atas F.
+- **Asumsi dan batas:** Pembuktian memakai derajat berhingga untuk kedua langkah; jika salah satu tak hingga, hasilnya tak hingga juga.
+- **Contoh penerapan:** [ℚ(√2, √3):ℚ] = [ℚ(√2, √3):ℚ(√2)][ℚ(√2):ℚ] = 2 × 2 = 4 sebagai penerapan langsung.
+- **Kesalahan umum:** Menganggap hukum menara berlaku sebagai penjumlahan derajat; yang benar adalah perkalian derajat.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk basis. Buku 07 Bab 12 untuk teorema dimensi dan rank.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Derajat ekstensi dan hukum menara</strong></summary>
+<summary><strong>C. Metode menghitung derajat lewat rantai</strong></summary>
 
-**Brief:** Uji “Derajat ekstensi dan hukum menara” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun rantai ekstensi bertahap untuk menghitung derajat ekstensi yang dibangun dari beberapa elemen sekaligus.
+- **Cakupan:** Jika L = F(α₁, ⋯, αₙ), tambahkan satu elemen per langkah dan hitung derajat tiap langkah; hasil akhirnya adalah hasil kali.
+- **Kedalaman:** Pembaca menghitung [ℚ(√2, ∛3):ℚ] dengan rantai ℚ ⊆ ℚ(√2) ⊆ ℚ(√2, ∛3), lalu memeriksa setiap derajat.
+- **Istilah dan definisi:** Metode rantai memanfaatkan derajat tiap elemen secara terpisah; untuk itu diperlukan polinomial minimal di setiap langkah.
+- **Notasi:** F(α₁, ⋯, αᵢ) menyatakan lapangan bertahap; setiap langkah ditulis sebagai ekstensi sederhana.
+- **Persamaan atau metode:** Urutkan elemen, hitung derajat tiap αᵢ atas lapangan sebelumnya, lalu kalikan derajat-derajat itu.
+- **Asumsi dan batas:** Urutan penambahan tidak mengubah hasil akhir, tetapi perhitungan tiap langkah harus memakai lapangan yang tepat.
+- **Contoh penerapan:** ℚ(√2, ∛3) berderajat 6 karena derajat langkah pertama 2 dan langkah kedua 3, dengan x³ − 3 tetap tak tereduksi.
+- **Kesalahan umum:** Mengalikan derajat tanpa memastikan bahwa elemen baru benar-benar memperluas lapangan sebelumnya.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal. Bab 15 buku ini, Subbab C untuk checklist derajat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℚ(∛2, ω) atas ℚ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung derajat ℚ(∛2, ω) atas ℚ, dengan ω = (−1 + √−3)/2 sebagai akar satuan primitif ketiga.
+- **Cakupan:** ℚ(∛2, ω) memuat ∛2 dan ω, sehingga derajatnya kelipatan 3 karena ∛2 dan kelipatan 2 karena ω; hasilnya 6.
+- **Kedalaman:** Pembaca memeriksa bahwa ω memiliki polinomial minimal x² + x + 1 dan bahwa √−3 ∉ ℚ(∛2) karena derajat ℚ(∛2) adalah 3.
+- **Istilah dan definisi:** Contoh ini memadukan dua ekstensi yang berderajat relatif prima, sehingga derajat hasil kali menjadi hasil kali derajat.
+- **Notasi:** ω = (−1 + √−3)/2 menyatakan akar primitif ketiga dari satu; ∛2 bilangan real positif dengan (∛2)³ = 2.
+- **Persamaan atau metode:** Gunakan hukum menara: [ℚ(∛2, ω):ℚ(∛2)] ≤ 2 dan [ℚ(∛2):ℚ] = 3, lalu tunjukkan bahwa ω tidak di ℚ(∛2).
+- **Asumsi dan batas:** Argumen 'tidak di ℚ(∛2)' memerlukan derajat 3 yang tidak membagi 2, sehingga √−3 tidak berada di sana.
+- **Contoh penerapan:** [ℚ(∛2, ω):ℚ] = 6 dan ekstensi ini adalah ekstensi splitting dari x³ − 2 atas ℚ; dibahas di Bab 8.
+- **Kesalahan umum:** Menganggap ℚ(∛2, ω) = ℚ(∛2) karena ∛2 sudah 'cukup'; ω menambah dimensi.
+- **Keterkaitan:** Bab 8 buku ini, Subbab D untuk ekstensi splitting x³ − 2. Buku 03 Bab 10 untuk akar kompleks polinomial.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: derajat tak hingga pada rantai</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa apa yang terjadi pada hukum menara bila salah satu ekstensi dalam rantai berderajat tak hingga.
+- **Cakupan:** Jika [K:F] = ∞ atau [L:K] = ∞, maka [L:F] = ∞, karena basis L atas F akan memuat tak berhingga elemen bebas linear.
+- **Kedalaman:** Pembaca memeriksa rantai ℚ ⊆ ℚ(π) ⊆ ℚ(π, √2) dan menyatakan bahwa derajat totalnya tak hingga.
+- **Istilah dan definisi:** Kasus ini menegaskan bahwa hukum menara hanya memberi informasi berguna bila setiap langkah berhingga.
+- **Notasi:** [L:F] = ∞ menyatakan derajat tak hingga untuk seluruh rantai; ℚ(π) memuat π yang transendental.
+- **Persamaan atau metode:** Jika [L:K] tak hingga, pilih basis K atas F yang berhingga dan lihat bahwa L tidak dapat dibangkitkan secara berhingga.
+- **Asumsi dan batas:** Pernyataan ini berlaku untuk rantai bagian, tetapi tidak menyatakan apa pun tentang derajat relatif ketika kedua langkah berhingga.
+- **Contoh penerapan:** ℚ(π, √2) atas ℚ berderajat tak hingga karena ℚ(π) sudah berderajat tak hingga atas ℚ.
+- **Kesalahan umum:** Mengira rantai berderajat tak hingga masih bisa berderajat berhingga; hukum perkalian tidak mengizinkan itu.
+- **Keterkaitan:** Bab 3 buku ini, Subbab E untuk ekstensi berdimensi tak hingga. Bab 6 buku ini, Subbab D untuk ekstensi rasional.
 
 </details>
 
@@ -19280,44 +19480,94 @@
 <details>
 <summary><strong>Bab 5: Elemen aljabar dan polinomial minimal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Elemen aljabar dan polinomial minimal” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Elemen aljabar dan polinomial minimal”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Elemen aljabar atas F dan polinomial minimalnya, termasuk sifat monik, tak tereduksi, dan kesamaan derajat dengan [F(α):F].
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Elemen aljabar dan polinomial minimal”.
+**Capaian bab:** Pembaca dapat menentukan polinomial minimal suatu bilangan aljabar dan memakainya untuk menghitung derajat ekstensi F(α).
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Elemen aljabar dan polinomial minimal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Polinomial minimal untuk elemen aljabar. Elemen transendental dibahas di Bab 6, konstruksi ekstensi dengan akar di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Elemen aljabar dan polinomial minimal</strong></summary>
+<summary><strong>A. Elemen aljabar dan definisi polinomial minimal</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Elemen aljabar dan polinomial minimal” dalam Teori Lapangan dan Ekstensi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan α ∈ K sebagai aljabar atas F bila α merupakan akar dari suatu polinomial taknol dengan koefisien di F.
+- **Cakupan:** Polinomial minimal m_α adalah polinomial monik tak tereduksi atas F dengan m_α(α) = 0, dan ia membagi setiap polinomial yang memiliki α sebagai akar.
+- **Kedalaman:** Pembaca menentukan polinomial minimal √2 atas ℚ, yaitu x² − 2, lalu memeriksa bahwa x² − 2 tak tereduksi atas ℚ.
+- **Istilah dan definisi:** Polinomial minimal merangkum semua hubungan aljabar α dengan F; istilah ini dipakai untuk menghitung derajat.
+- **Notasi:** m_α menyatakan polinomial minimal α atas F; deg m_α menyatakan derajatnya.
+- **Persamaan atau metode:** Cari polinomial monik berderajat terkecil yang memiliki α sebagai akar, lalu periksa bahwa ia tidak dapat difaktorkan atas F.
+- **Asumsi dan batas:** Definisi bergantung pada F; polinomial minimal yang sama bisa berbeda bila lapangan dasarnya diganti.
+- **Contoh penerapan:** Polinomial minimal ∛2 atas ℚ adalah x³ − 2, karena x³ − 2 tak tereduksi atas ℚ menurut kriteria Eisenstein.
+- **Kesalahan umum:** Mengira polinomial minimal selalu berderajat 2 atau lebih besar; untuk α ∈ F polinomial minimalnya adalah x − α.
+- **Keterkaitan:** Buku 13 Bab 10 untuk kriteria Eisenstein. Buku 03 Bab 7 untuk teorema faktor dan akar polinomial.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Elemen aljabar dan polinomial minimal</strong></summary>
+<summary><strong>B. Keunikan dan sifat polinomial minimal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Elemen aljabar dan polinomial minimal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Elemen aljabar dan polinomial minimal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Elemen aljabar dan polinomial minimal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Elemen aljabar dan polinomial minimal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Elemen aljabar dan polinomial minimal” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa polinomial minimal unik dan bahwa ia membagi setiap polinomial atas F yang memiliki α sebagai akar.
+- **Cakupan:** Jika f(α) = 0 dan m_α tak tereduksi, maka m_α | f karena pembagian dengan sisa menghasilkan sisa yang juga memiliki α sebagai akar.
+- **Kedalaman:** Pembaca menunjukkan bahwa dua polinomial monik tak tereduksi dengan akar sama harus sama, dengan membandingkan pembagiannya.
+- **Istilah dan definisi:** Sifat pembagian ini membuat polinomial minimal menjadi alat untuk menentukan semua relasi polinomial yang dipenuhi α.
+- **Notasi:** m_α | f menyatakan m_α membagi f; sisa pembagian dinyatakan dengan r.
+- **Persamaan atau metode:** Bagi f dengan m_α, sisa r memiliki derajat lebih kecil dan memenuhi r(α) = 0, sehingga r = 0.
+- **Asumsi dan batas:** Sifat ini memerlukan m_α tak tereduksi; jika tidak, pembagi yang memiliki α sebagai akar bisa lebih dari satu.
+- **Contoh penerapan:** Setiap polinomial atas ℚ yang memiliki √2 sebagai akar habis dibagi x² − 2, sehingga x² − 2 adalah polinomial minimal.
+- **Kesalahan umum:** Mengira polinomial minimal tidak harus tak tereduksi; sifat tak tereduksi justru yang membuatnya unik.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Buku 12 Bab 9 untuk hasil bagi gelanggang dan pembagian polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Elemen aljabar dan polinomial minimal</strong></summary>
+<summary><strong>C. Metode menentukan polinomial minimal</strong></summary>
 
-**Brief:** Uji “Elemen aljabar dan polinomial minimal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menentukan polinomial minimal α: cari polinomial monik dengan α sebagai akar, lalu periksa keterfaktoran.
+- **Cakupan:** Hitung pangkat α, cari kombinasi linear dari pangkat-pangkat itu yang sama dengan nol, lalu periksa apakah polinomial itu tak tereduksi.
+- **Kedalaman:** Pembaca menentukan polinomial minimal √2 + √3 dengan menguadratkan dua kali untuk menghilangkan akar, lalu memeriksa tak tereduksi.
+- **Istilah dan definisi:** Metode ini bergantung pada pemeriksaan tak tereduksi; kriteria akar rasional dan Eisenstein menjadi alat utama.
+- **Notasi:** α^k menyatakan pangkat ke-k dari α; m_α(x) menyatakan polinomial minimal sebagai fungsi x.
+- **Persamaan atau metode:** Eliminasi akar berulang: kuadratkan atau kubikkan ekspresi sampai diperoleh polinomial monik atas F, lalu uji tak tereduksi.
+- **Asumsi dan batas:** Metode eliminasi memberi polinomial yang memiliki α sebagai akar, tetapi belum tentu minimal; pemeriksaan keterfaktoran wajib.
+- **Contoh penerapan:** Untuk α = 1 + ∛2, eliminasi memberi x³ − 3x² + 3x − 3, yang tak tereduksi atas ℚ sehingga minimal.
+- **Kesalahan umum:** Menganggap polinomial monik yang dihasilkan eliminasi pasti minimal; ia bisa hasil kali dari polinomial lebih kecil.
+- **Keterkaitan:** Bab 15 buku ini, Subbab A untuk langkah komputasi derajat. Buku 13 Bab 9 untuk faktorisasi atas medan.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh polinomial minimal √2 + √3</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan polinomial minimal α = √2 + √3 atas ℚ dan menghitung derajat [ℚ(α):ℚ] dari polinomial itu.
+- **Cakupan:** Dari α = √2 + √3, kuadratkan: α² = 5 + 2√6, lalu (α² − 5)² = 24, sehingga α memenuhi x⁴ − 10x² + 1 = 0.
+- **Kedalaman:** Pembaca memeriksa bahwa x⁴ − 10x² + 1 tak tereduksi atas ℚ, sehingga polinomial itu adalah polinomial minimal dan derajatnya 4.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa satu elemen dapat membangkitkan lapangan berderajat 4 meskipun generatornya tampak sederhana.
+- **Notasi:** α = √2 + √3 menyatakan jumlah dua akar; ℚ(α) menyatakan lapangan yang dibangkitkan α.
+- **Persamaan atau metode:** Periksa tak tereduksi dengan memeriksa akar rasional dan kemungkinan faktorisasi kuadrat, atau dengan mencatat bahwa ℚ(α) memuat ℚ(√2, √3).
+- **Asumsi dan batas:** Argumen tak tereduksi memerlukan pemeriksaan kemungkinan faktor kuadrat; hanya menguji akar rasional tidak cukup.
+- **Contoh penerapan:** ℚ(√2 + √3) = ℚ(√2, √3) karena √2 dan √3 dapat dinyatakan sebagai polinomial dalam α; derajatnya 4.
+- **Kesalahan umum:** Menganggap derajat ℚ(√2 + √3) adalah 2 karena α terlihat seperti jumlah dua akar kuadrat.
+- **Keterkaitan:** Bab 15 buku ini, Subbab D untuk contoh derajat. Bab 3 buku ini, Subbab D untuk ℚ(√2, √3).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: elemen di dalam F</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan polinomial minimal untuk elemen yang sudah berada di F, dan memeriksa bahwa derajatnya adalah 1.
+- **Cakupan:** Jika α ∈ F, maka x − α memiliki α sebagai akar dan tak tereduksi atas F, sehingga m_α(x) = x − α.
+- **Kedalaman:** Pembaca menghitung m_0 = x, m_1 = x − 1, dan m_{1/2} = x − 1/2 atas ℚ, lalu mencatat bahwa derajatnya 1.
+- **Istilah dan definisi:** Kasus ini penting sebagai batas bawah: setiap elemen F memiliki derajat 1 atas F, sehingga F(α) = F.
+- **Notasi:** m_α(x) = x − α menyatakan polinomial minimal berderajat 1; F(α) = F menyatakan lapangan tidak berubah.
+- **Persamaan atau metode:** Bila α ∈ F, tulis x − α dan verifikasi bahwa tidak ada faktor tak trivial karena derajatnya 1.
+- **Asumsi dan batas:** Kasus ini tidak berlaku bila α hanya berada di lapangan yang lebih besar daripada F; itu memerlukan polinomial berderajat lebih tinggi.
+- **Contoh penerapan:** Untuk α = √2 di ℝ atas ℝ, polinomial minimal adalah x − √2, sehingga ℝ(√2) = ℝ.
+- **Kesalahan umum:** Mengira polinomial minimal selalu berderajat lebih dari 1; untuk elemen di F derajatnya 1.
+- **Keterkaitan:** Bab 3 buku ini, Subbab C untuk span F(α). Bab 4 buku ini, Subbab A untuk derajat ekstensi berhingga.
 
 </details>
 
@@ -19326,44 +19576,94 @@
 <details>
 <summary><strong>Bab 6: Elemen transendental dan ekstensi rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Elemen transendental dan ekstensi rasional” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Elemen transendental dan ekstensi rasional” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Elemen transendental atas F, yaitu elemen yang tidak akar dari polinomial taknol atas F, dan ekstensi rasional yang dibangkitkan olehnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Elemen transendental dan ekstensi rasional” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
+**Capaian bab:** Pembaca dapat membedakan elemen aljabar dan transendental, serta menjelaskan bahwa F(α) ≅ F(x) bila α transendental.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Elemen transendental dan ekstensi rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Elemen transendental dan lapangan fungsi rasional. Pembuktian transendensi konstanta tertentu hanya dikutip, bukan diturunkan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Elemen transendental dan ekstensi rasional</strong></summary>
+<summary><strong>A. Definisi elemen transendental</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Elemen transendental dan ekstensi rasional” dalam Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan α sebagai transendental atas F bila tidak ada polinomial taknol f ∈ F[x] dengan f(α) = 0.
+- **Cakupan:** Negasi dari aljabar: α transendental jika setiap polinomial atas F yang dievaluasi di α tidak nol, sehingga tidak ada polinomial minimal.
+- **Kedalaman:** Pembaca membedakan √2 yang aljabar dari π yang transendental atas ℚ, dengan menyatakan syarat masing-masing.
+- **Istilah dan definisi:** Elemen transendental berlawanan dengan elemen aljabar; keduanya membagi semua elemen ekstensi lapangan menjadi dua jenis.
+- **Notasi:** α transendental atas F ditulis dengan menyebut F; e dan π adalah contoh transendental atas ℚ.
+- **Persamaan atau metode:** Periksa apakah ada polinomial taknol atas F yang punya α sebagai akar; jika tidak ada, α transendental.
+- **Asumsi dan batas:** Definisi bergantung pada lapangan dasar; π aljabar atas ℝ karena π adalah akar x − π, sehingga transendensi selalu relatif terhadap F.
+- **Contoh penerapan:** π transendental atas ℚ; dengan demikian ℚ(π) memiliki derajat tak hingga atas ℚ, seperti dibahas di Bab 3.
+- **Kesalahan umum:** Mengira semua bilangan real irasional transendental; √2 irasional tetapi aljabar atas ℚ.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk elemen aljabar. Bab 3 buku ini, Subbab E untuk derajat tak hingga.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Elemen transendental dan ekstensi rasional</strong></summary>
+<summary><strong>B. F(α) ≅ F(x) untuk α transendental</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Elemen transendental dan ekstensi rasional” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Elemen transendental dan ekstensi rasional</strong></summary>
-
-**Brief:** Susun alur metode untuk “Elemen transendental dan ekstensi rasional”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Elemen transendental dan ekstensi rasional</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Elemen transendental dan ekstensi rasional” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa bila α transendental atas F, maka F(α) isomorfik dengan lapangan fungsi rasional F(x).
+- **Cakupan:** Pemetaan F[x] → F[α] yang mengirim x ke α injektif karena α transendental; ia meluas ke pembagian menjadi F(x) ≅ F(α).
+- **Kedalaman:** Pembaca menuliskan pemetaan itu dan memeriksa injektivitas dengan menyatakan bahwa kernelnya sama dengan nol.
+- **Istilah dan definisi:** Hasil ini menunjukkan bahwa ekstensi transendental adalah ekstensi lapangan fungsi, bukan sekadar perluasan dengan akar.
+- **Notasi:** F(x) menyatakan lapangan pecahan dari F[x]; φ: F(x) → F(α) menyatakan isomorfisme.
+- **Persamaan atau metode:** Tunjukkan bahwa φ(p/q) = p(α)/q(α) terdefinisi karena q(α) ≠ 0 untuk q ≠ 0, lalu periksa sifat homomorfisme.
+- **Asumsi dan batas:** Argumen memerlukan α transendental; jika α aljabar, F[α] sudah lapangan dan kernel tidak nol.
+- **Contoh penerapan:** ℚ(π) ≅ ℚ(x) sebagai lapangan, karena π transendental atas ℚ.
+- **Kesalahan umum:** Mengira F(α) selalu sama dengan F[α]; untuk transendental F[α] bukan lapangan karena 1/α tidak di F[α].
+- **Keterkaitan:** Buku 12 Bab 9 untuk lapangan hasil bagi gelanggang. Buku 12 Bab 12 untuk gelanggang polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Elemen transendental dan ekstensi rasional</strong></summary>
+<summary><strong>C. Metode membuktikan transendensi</strong></summary>
 
-**Brief:** Uji “Elemen transendental dan ekstensi rasional” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun cara memeriksa transendensi: anggap α aljabar, turunkan polinomial taknol, lalu cari kontradiksi.
+- **Cakupan:** Untuk menunjukkan α transendental, asumsikan f(α) = 0 dengan f ∈ F[x] taknol dan cari sifat yang dilanggar oleh f.
+- **Kedalaman:** Pembaca menerapkan metode ini pada contoh tipe sederhana seperti α = Σ 10^{−k!}, yang transendental atas ℚ menurut argumen aproksimasi.
+- **Istilah dan definisi:** Metode aproksimasi bergantung pada bukti khusus untuk setiap bilangan; buku ini hanya mengutip hasil transendensi standar.
+- **Notasi:** f ∈ F[x] menyatakan polinomial taknol; deg f menyatakan derajatnya.
+- **Persamaan atau metode:** Asumsikan f(α) = 0, lalu bandingkan dengan aproksimasi rasional untuk memperoleh kontradiksi dengan batas derajat.
+- **Asumsi dan batas:** Argumen aproksimasi hanya berlaku untuk F tertentu, misalnya ℚ; atas lapangan lain pembuktiannya berbeda.
+- **Contoh penerapan:** Transendensi e dan π dikutip sebagai fakta; buku tidak mengulang pembuktian Lindemann dan Hermite.
+- **Kesalahan umum:** Mengira pola angka tertentu membuktikan transendensi; pola belum tentu cukup tanpa argumen aproksimasi.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal. Buku 03 Bab 11 untuk teorema akar rasional.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ekstensi rasional F(t)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan ekstensi rasional F(t) atas F sebagai lapangan fungsi dalam satu variabel t yang transendental.
+- **Cakupan:** F(t) memuat semua p(t)/q(t) dengan q ≠ 0, dan derajatnya atas F tak hingga karena memuat F[t] yang tak berhingga dimensi.
+- **Kedalaman:** Pembaca memverifikasi bahwa 1/(t+1) ∈ F(t) tetapi bukan polinomial, sehingga F(t) lebih besar dari F[t].
+- **Istilah dan definisi:** Ekstensi rasional adalah contoh standar ekstensi transendental; banyak sifat diperoleh dengan menganalisis penyebut.
+- **Notasi:** F(t) menyatakan lapangan fungsi rasional; p, q ∈ F[t] dengan q ≠ 0.
+- **Persamaan atau metode:** Tulis setiap elemen sebagai pecahan dengan penyebut taknol, lalu bandingkan dengan representasi lain untuk melihat tidak ada kesamaan trivial.
+- **Asumsi dan batas:** Hasilnya berlaku bila t transendental; bila t aljabar, F(t) adalah ekstensi berhingga dan argumen ini tidak berlaku.
+- **Contoh penerapan:** ℚ(t) memuat 1/t, (t+1)/(t²+1), dan semua pecahan rasional dalam t; ia bukan ℚ[t].
+- **Kesalahan umum:** Mengira F(t) = F[t] karena keduanya memuat semua polinomial; F(t) juga memuat pecahan.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk elemen aljabar sebagai pembanding. Buku 12 Bab 9 untuk gelanggang hasil bagi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ekstensi rasional berderajat dua</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji subfield F(t²) di dalam F(t) untuk melihat bahwa derajatnya 2 meskipun keduanya rasional.
+- **Cakupan:** t memenuhi x² − t² = 0 atas F(t²), dan x² − t² tak tereduksi atas F(t²), sehingga [F(t):F(t²)] = 2.
+- **Kedalaman:** Pembaca menunjukkan bahwa t ∉ F(t²) dengan membandingkan derajat dalam variabel t, lalu menyimpulkan derajat 2.
+- **Istilah dan definisi:** Kasus ini memperlihatkan bahwa ekstensi transendental dapat tetap berderajat berhingga atas subfield tertentu.
+- **Notasi:** F(t²) menyatakan sublapangan rasional dengan variabel t²; [F(t):F(t²)] menyatakan derajatnya.
+- **Persamaan atau metode:** Gunakan pengamatan bahwa elemen F(t) ditulis sebagai p(t)/q(t) dan periksa keberadaan representasi dalam t².
+- **Asumsi dan batas:** Argumen memerlukan karakteristik tidak sama dengan dua; dalam karakteristik dua, x² − t² = (x − t)² tidak tak tereduksi.
+- **Contoh penerapan:** Dalam ℚ(t)/ℚ(t²), basis {1, t} merentang dan bebas linear, sehingga derajatnya 2.
+- **Kesalahan umum:** Mengira ekstensi transendental selalu berderajat tak hingga atas setiap subfield; contoh ini membantah.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk basis dan dimensi. Bab 3 buku ini, Subbab E untuk ekstensi berdimensi tak hingga.
 
 </details>
 
@@ -19372,44 +19672,94 @@
 <details>
 <summary><strong>Bab 7: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstruksi ekstensi dengan menambahkan akar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Konstruksi ekstensi dengan menambahkan akar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Konstruksi lapangan F[x]/(f) untuk polinomial f tak tereduksi, dan penggunaannya untuk menambahkan akar polinomial ke suatu lapangan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Konstruksi ekstensi dengan menambahkan akar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat membangun ekstensi yang memuat akar polinomial tak tereduksi dan menjelaskan mengapa hasilnya lapangan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Konstruksi ekstensi dengan menambahkan akar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konstruksi Kronecker untuk satu polinomial tak tereduksi. Lapangan pemisah untuk banyak polinomial dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
+<summary><strong>A. Konstruksi F[x]/(f) untuk f tak tereduksi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konstruksi ekstensi dengan menambahkan akar” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan lapangan K = F[x]/(f) untuk f ∈ F[x] tak tereduksi dan menjelaskan mengapa K adalah lapangan.
+- **Cakupan:** Karena f tak tereduksi, (f) adalah ideal maksimal di F[x] sehingga F[x]/(f) adalah lapangan, sesuai Buku 12 Bab 14.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap kelas tak nol g + (f) punya invers, dengan Bezout atas F[x] untuk gcd(g, f) = 1.
+- **Istilah dan definisi:** Konstruksi ini adalah cara paling langsung menambahkan akar; ia tidak memerlukan lapangan yang sudah memuat akar.
+- **Notasi:** F[x]/(f) menyatakan gelanggang hasil bagi; [g] menyatakan kelas g modulo f.
+- **Persamaan atau metode:** Periksa bahwa gcd(g, f) = 1 untuk g tak nol modulo f, lalu tulis 1 = ag + bf dan ambil [a] sebagai invers.
+- **Asumsi dan batas:** Konstruksi berlaku hanya bila f tak tereduksi; bila f = gh, hasil bagi memiliki pembagi nol dan bukan lapangan.
+- **Contoh penerapan:** ℚ[x]/(x² − 2) adalah lapangan berderajat 2 atas ℚ yang isomorfik dengan ℚ(√2).
+- **Kesalahan umum:** Mengira F[x]/(f) selalu lapangan; ℚ[x]/(x² − 1) memiliki pembagi nol karena (x − 1)(x + 1) = 0 di sana.
+- **Keterkaitan:** Buku 12 Bab 14 untuk ideal maksimal dan hasil bagi. Buku 13 Bab 9 untuk polinomial tak tereduksi atas medan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
+<summary><strong>B. Akar baru dalam F[x]/(f)</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konstruksi ekstensi dengan menambahkan akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Konstruksi ekstensi dengan menambahkan akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Konstruksi ekstensi dengan menambahkan akar” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa kelas x̄ = x + (f) adalah akar f di K, sehingga K memuat akar dari f.
+- **Cakupan:** Jika f(x) = Σ aᵢxⁱ, maka f(x̄) = Σ aᵢx̄ⁱ = [f] = 0 karena f ∈ (f), sehingga x̄ adalah akar.
+- **Kedalaman:** Pembaca memverifikasi bahwa F dapat diidentifikasi sebagai subfield K melalui konstanta, sehingga K = F(x̄).
+- **Istilah dan definisi:** Akar baru ini adalah elemen aljabar atas F dengan polinomial minimal f; ini menjelaskan mengapa derajat K adalah deg f.
+- **Notasi:** x̄ menyatakan kelas x modulo f; deg f menyatakan derajat polinomial f.
+- **Persamaan atau metode:** Substitusikan x̄ ke f, sederhanakan dengan aturan kelas, dan periksa bahwa hasilnya nol.
+- **Asumsi dan batas:** Identifikasi F dengan subfield konstanta memerlukan bahwa f berderajat positif; untuk f konstan konstruksi tidak menambah apa pun.
+- **Contoh penerapan:** Dalam ℚ[x]/(x³ − 2), kelas x̄ memenuhi x̄³ = 2 dan merupakan akar real dari x³ − 2.
+- **Kesalahan umum:** Mengira x̄ adalah akar real secara otomatis; itu tergantung pada f dan lapangan dasarnya.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk keunikan polinomial minimal. Buku 12 Bab 12 untuk gelanggang polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
+<summary><strong>C. Metode konstruksi Kronecker</strong></summary>
 
-**Brief:** Uji “Konstruksi ekstensi dengan menambahkan akar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun langkah konstruksi Kronecker: pilih f tak tereduksi dengan akar yang diinginkan, bentuk F[x]/(f), lalu identifikasi akar.
+- **Cakupan:** Setelah membentuk K = F[x]/(f), derajat [K:F] = deg f, dan setiap dua konstruksi untuk f yang sama isomorfik sebagai F-lapangan.
+- **Kedalaman:** Pembaca menerapkan metode ini untuk memperoleh lapangan dengan akar x² + x + 1 atas F_2 dan menghitung derajatnya.
+- **Istilah dan definisi:** Konstruksi Kronecker memberi cara membangun ekstensi tanpa menemukan akarnya terlebih dahulu di lapangan yang lebih besar.
+- **Notasi:** [K:F] = deg f menyatakan derajat konstruksi; F-isomorfisme menyatakan pemetaan yang tetap di F.
+- **Persamaan atau metode:** Hitung basis {1, x̄, ⋯, x̄^{d−1}} dengan d = deg f, lalu nyatakan setiap elemen dalam bentuk itu.
+- **Asumsi dan batas:** Metode ini memerlukan f tak tereduksi; untuk f tereduksi, pilih faktor tak tereduksi yang memuat akar yang dicari.
+- **Contoh penerapan:** Untuk f = x² + x + 1 atas F_2, K = F_2[x]/(f) berisi 4 elemen dan merupakan F_4.
+- **Kesalahan umum:** Mengira bahwa dua konstruksi untuk f yang sama berbeda sebagai lapangan; keduanya isomorfik sebagai F-lapangan.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk contoh F_4 dan F_8. Bab 5 buku ini, Subbab C untuk metode polinomial minimal.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℚ[x]/(x²+1) dan ℚ[x]/(x³−2)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan dua contoh konstruksi Kronecker: ℚ[x]/(x²+1) yang isomorfik dengan ℚ(i) dan ℚ[x]/(x³−2) yang isomorfik dengan ℚ(∛2).
+- **Cakupan:** ℚ[x]/(x²+1) memiliki basis {1, x̄} dengan x̄² = −1, sehingga ia isomorfik dengan ℚ(i); ℚ[x]/(x³−2) berbasis {1, x̄, x̄²}.
+- **Kedalaman:** Pembaca menghitung (x̄ + 1)(x̄ − 1) = −2 di ℚ[x]/(x²+1), lalu memeriksa bahwa invers 1 + x̄ juga ada.
+- **Istilah dan definisi:** Dua contoh ini memperlihatkan bahwa konstruksi aljabar dan ekstensi lapangan bertemu pada satu objek.
+- **Notasi:** i menyatakan akar x² + 1; ∛2 menyatakan akar real x³ − 2.
+- **Persamaan atau metode:** Gunakan basis dari derajat polinomial, lalu hitung perkalian dengan mereduksi pangkat tinggi sesuai polinomial.
+- **Asumsi dan batas:** Isomorfisme memerlukan pemetaan yang tetap atas ℚ; isomorfisme ke ℂ dari ℚ(i) tidak unik karena ada dua pilihan akar.
+- **Contoh penerapan:** Di ℚ[x]/(x³−2), (x̄)³ = 2 sehingga x̄⁻¹ = x̄²/2, dan invers ini ada karena f tak tereduksi.
+- **Kesalahan umum:** Mengira ℚ[x]/(x³−2) sama dengan ℚ(∛2) secara elemen; keduanya hanya isomorfik sebagai lapangan dengan pemetaan yang sesuai.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Bab 13 buku ini, Subbab A untuk ukuran konstruksi geometri.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial tereduksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa bila f tereduksi, hasil bagi F[x]/(f) bukan lapangan, sehingga konstruksi gagal.
+- **Cakupan:** Jika f = gh dengan deg g, deg h ≥ 1, maka ḡ ḣ = 0 dengan ḡ, ḣ ≠ 0 di F[x]/(f), jadi terdapat pembagi nol.
+- **Kedalaman:** Pembaca memeriksa ℚ[x]/(x⁴ − 1), yang memuat pembagi nol karena x⁴ − 1 = (x−1)(x+1)(x²+1).
+- **Istilah dan definisi:** Kasus ini menunjukkan mengapa ketakterdugaan polinomial diperlukan; tanpanya, konstruksi kehilangan sifat lapangan.
+- **Notasi:** ḡ menyatakan kelas g modulo f; pembagi nol berarti ḡ ḣ = 0 dengan ḡ, ḣ tidak nol.
+- **Persamaan atau metode:** Faktorkan f menjadi gh, lalu periksa bahwa kelas g dan h tidak nol tetapi hasil kalinya nol.
+- **Asumsi dan batas:** Konstruksi masih berguna sebagai gelanggang, tetapi tidak sebagai lapangan; untuk mendapatkan lapangan, ambil faktor tak tereduksi.
+- **Contoh penerapan:** Dalam ℚ[x]/(x²−1), kelas x̄ − 1 dan x̄ + 1 tak nol tetapi hasil kalinya nol.
+- **Kesalahan umum:** Mengira bahwa F[x]/(f) selalu lapangan karena F[x] adalah gelanggang yang baik; ketakterdugaan f adalah syarat penting.
+- **Keterkaitan:** Buku 13 Bab 2 untuk elemen prima dan irreduksibel. Buku 12 Bab 3 untuk pembagi nol.
 
 </details>
 
@@ -19418,44 +19768,94 @@
 <details>
 <summary><strong>Bab 8: Lapangan pemisah dan pemecahan polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lapangan pemisah dan pemecahan polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lapangan pemisah dan pemecahan polinomial”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Lapangan pemisah sebagai ekstensi terkecil yang memecah suatu polinomial menjadi faktor linear, beserta keunikannya sampai isomorfisme.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lapangan pemisah dan pemecahan polinomial”.
+**Capaian bab:** Pembaca dapat menentukan lapangan pemisah suatu polinomial berderajat kecil dan menghitung derajatnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Lapangan pemisah dan pemecahan polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Lapangan pemisah untuk polinomial tertentu. Korespondensi Galois dan grup Galois dibahas di Buku 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Lapangan pemisah dan pemecahan polinomial</strong></summary>
+<summary><strong>A. Definisi lapangan pemisah</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Lapangan pemisah dan pemecahan polinomial” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan lapangan pemisah f atas F sebagai ekstensi K/F tempat f terbagi menjadi faktor linear dan K dibangkitkan oleh akar-akarnya.
+- **Cakupan:** K = F(α₁, ⋯, αₙ) dengan f = c(x − α₁)⋯(x − αₙ) di K[x]; ketiadaan lapangan yang lebih kecil dengan sifat ini membuat K terkecil.
+- **Kedalaman:** Pembaca menentukan lapangan pemisah x² + 1 atas ℝ, yaitu ℂ, dan memeriksa bahwa ℝ tidak memuat kedua akarnya.
+- **Istilah dan definisi:** Lapangan pemisah adalah objek utama teori Galois; definisinya menggabungkan syarat keterpecahan dan pembangkitan akar.
+- **Notasi:** SF(f) atau K menyatakan lapangan pemisah f; α₁, ⋯, αₙ menyatakan akar f dalam K.
+- **Persamaan atau metode:** Tentukan akar f di lapangan penutup aljabar, lalu ambil F bersama akar-akar itu sebagai K.
+- **Asumsi dan batas:** Lapangan pemisah bergantung pada F; x² + 1 atas ℚ dan atas ℝ menghasilkan lapangan pemisah berbeda.
+- **Contoh penerapan:** Lapangan pemisah x³ − 2 atas ℚ adalah ℚ(∛2, ω) dengan derajat 6, sebagaimana dibahas di Bab 4.
+- **Kesalahan umum:** Mengira lapangan pemisah selalu sama dengan ℂ; itu hanya untuk polinomial tertentu atas ℝ.
+- **Keterkaitan:** Bab 4 buku ini, Subbab D untuk ℚ(∛2, ω). Buku 10 Bab 7 untuk medan pemisah dan konstruksi contoh.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Lapangan pemisah dan pemecahan polinomial</strong></summary>
+<summary><strong>B. Keunikan lapangan pemisah hingga isomorfisme</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lapangan pemisah dan pemecahan polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Lapangan pemisah dan pemecahan polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Lapangan pemisah dan pemecahan polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Lapangan pemisah dan pemecahan polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Lapangan pemisah dan pemecahan polinomial” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa dua lapangan pemisah suatu polinomial atas F isomorfik sebagai F-lapangan, sehingga istilah 'lapangan pemisah' tepat.
+- **Cakupan:** Pemetaan dari F(α) ke F(β) yang mengirim akar ke akar, diperluas tahap demi tahap dengan induksi pada derajat.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap akar f di satu lapangan pemisah dapat dipetakan ke akar di lapangan lain yang juga berderajat sama.
+- **Istilah dan definisi:** Keunikan hingga isomorfisme memungkinkan penyebutan satu lapangan pemisah tanpa menyebut konstruksinya secara spesifik.
+- **Notasi:** φ: K → K' menyatakan F-isomorfisme; αᵢ dan βⱼ menyatakan akar di masing-masing lapangan.
+- **Persamaan atau metode:** Induksi pada derajat: perluas φ dari F(α₁) ke F(α₁, α₂), lalu periksa pemetaan akar pada tiap langkah.
+- **Asumsi dan batas:** Keunikan berlaku hanya hingga isomorfisme; isomorfisme tidak selalu tunggal, dan jumlahnya bergantung pada urutan akar.
+- **Contoh penerapan:** Dua lapangan pemisah x³ − 2 atas ℚ, misalnya ℚ(∛2, ω) dan ℚ(ω∛2, ω) yang dibangun dari lapangan berbeda, isomorfik sebagai ℚ-lapangan.
+- **Kesalahan umum:** Mengira isomorfisme lapangan pemisah selalu tunggal; sebenarnya bergantung pada pilihan akar yang dipetakan.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk akar baru dalam konstruksi. Bab 9 buku ini, Subbab A untuk ekstensi normal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Lapangan pemisah dan pemecahan polinomial</strong></summary>
+<summary><strong>C. Metode menambah akar satu per satu</strong></summary>
 
-**Brief:** Uji “Lapangan pemisah dan pemecahan polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menemukan lapangan pemisah dengan menambahkan akar satu per satu dan memeriksa apakah polinomial sudah terbagi.
+- **Cakupan:** Faktorkan f atas F menjadi polinomial tak tereduksi; pilih satu faktor tak linear, tambahkan akarnya, lalu ulangi pada sisa faktor.
+- **Kedalaman:** Pembaca menerapkan prosedur ini pada x⁴ − 2 atas ℚ untuk mendapatkan derajat lapangan pemisah secara bertahap.
+- **Istilah dan definisi:** Metode ini memisahkan konstruksi dari perhitungan derajat, sehingga setiap langkah dapat dihitung dengan hukum menara.
+- **Notasi:** F_i menyatakan lapangan setelah langkah ke-i; f_i menyatakan faktor sisa setelah langkah ke-i.
+- **Persamaan atau metode:** Tambahkan akar satu faktor, bagi f dengan faktor linear yang didapat, lalu ulangi sampai sisa berderajat nol.
+- **Asumsi dan batas:** Metode berjalan dengan benar hanya jika faktor-faktor dipilih dari polinomial di lapangan sekarang, bukan lapangan awal.
+- **Contoh penerapan:** Untuk x⁴ − 2 atas ℚ, akar pertama ⁴√2 memberi faktor x² + √2 di ℚ(⁴√2), dan langkah berikutnya menambah i.
+- **Kesalahan umum:** Mengira satu langkah penambahan akar selalu cukup; sering dibutuhkan beberapa langkah berurutan.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk metode rantai derajat. Bab 15 buku ini, Subbab C untuk checklist derajat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh lapangan pemisah x³ − 2</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan lapangan pemisah x³ − 2 atas ℚ, derajat ekstensinya, dan basis atas ℚ.
+- **Cakupan:** Akar x³ − 2 adalah ∛2, ω∛2, dan ω²∛2; lapangan pemisahnya ℚ(∛2, ω) dengan derajat 6 dan basis {1, ∛2, ∛4, ω, ω∛2, ω∛4}.
+- **Kedalaman:** Pembaca memeriksa bahwa x³ − 2 tak tereduksi atas ℚ dan bahwa ℚ(∛2) tidak memuat ω, sehingga derajat lapangan pemisah 6.
+- **Istilah dan definisi:** Contoh ini menggabungkan derajat 3 dan 2 untuk menghasilkan derajat 6, dan menjadi contoh standar di seluruh bab.
+- **Notasi:** ω = (−1 + √−3)/2 menyatakan akar primitif ketiga; ∛2 menyatakan akar real x³ − 2.
+- **Persamaan atau metode:** Gunakan derajat 3 dari ℚ(∛2) dan derajat 2 dari ℚ(ω), lalu hukum menara memberi derajat 6 dengan periksa tidak ada irisan.
+- **Asumsi dan batas:** Derajat 6 mengandalkan bahwa ω ∉ ℚ(∛2); pembuktian ini memerlukan derajat ℚ(∛2) yang membagi 3.
+- **Contoh penerapan:** [ℚ(∛2, ω):ℚ] = 6 dan [ℚ(∛2, ω):ℚ(ω)] = 3 sebagai dua cara melihat lapangan yang sama.
+- **Kesalahan umum:** Menganggap lapangan pemisah x³ − 2 adalah ℚ(∛2) karena hanya satu akar real; akar kompleks juga harus ada.
+- **Keterkaitan:** Bab 4 buku ini, Subbab D untuk ℚ(∛2, ω). Bab 9 buku ini, Subbab D untuk ℚ(∛2) yang tidak normal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial yang sudah terpecah</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa lapangan pemisah suatu polinomial yang sudah memiliki semua akar di F, sehingga lapangan pemisahnya adalah F sendiri.
+- **Cakupan:** Jika f = c(x − α₁)⋯(x − αₙ) dengan semua αᵢ ∈ F, maka F(α₁, ⋯, αₙ) = F dan derajat lapangan pemisah 1.
+- **Kedalaman:** Pembaca memeriksa (x − 1)(x − 2) atas ℚ, yang lapangan pemisahnya ℚ, sehingga tidak ada ekstensi yang dibutuhkan.
+- **Istilah dan definisi:** Kasus ini menjadi batas bawah teori: derajat lapangan pemisah selalu 1 bila f sudah terpecah.
+- **Notasi:** SF(f) = F menyatakan lapangan pemisah yang sama dengan lapangan dasar.
+- **Persamaan atau metode:** Verifikasi bahwa semua akar sudah berada di F, lalu tidak perlu menambah elemen apa pun.
+- **Asumsi dan batas:** Kesimpulan berlaku untuk polinomial yang terpecah penuh; polinomial yang hanya sebagian terpecah tetap butuh ekstensi.
+- **Contoh penerapan:** x² − 5x + 6 = (x − 2)(x − 3) atas ℚ memiliki lapangan pemisah ℚ dengan derajat 1.
+- **Kesalahan umum:** Mengira lapangan pemisah selalu menambah dimensi; untuk polinomial yang sudah terpecah ia tidak menambah apa pun.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk derajat sama dengan 1. Bab 4 buku ini, Subbab A untuk derajat ekstensi berhingga.
 
 </details>
 
@@ -19464,44 +19864,94 @@
 <details>
 <summary><strong>Bab 9: Ekstensi normal dan separabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi normal dan separabel” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ekstensi normal dan separabel”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Ekstensi normal dan separabel sebagai dua syarat yang menentukan apakah polinomial minimal memiliki akar yang sesuai dan berbeda.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ekstensi normal dan separabel”.
+**Capaian bab:** Pembaca dapat menguji normalitas dan separabilitas suatu ekstensi berhingga pada contoh sederhana dan menjelaskan perbedaannya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi normal dan separabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi normal dan separabel untuk ekstensi berhingga. Ekstensi inseparabel dibahas lebih lanjut di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ekstensi normal dan separabel</strong></summary>
+<summary><strong>A. Definisi ekstensi normal</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ekstensi normal dan separabel” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan K/F normal bila setiap polinomial tak tereduksi atas F yang memiliki akar di K terbagi menjadi faktor linear di K.
+- **Cakupan:** Normalitas memastikan bahwa jika satu akar ada di K, semua akar polinomial minimalnya juga berada di K.
+- **Kedalaman:** Pembaca memeriksa ℚ(√2)/ℚ normal karena akar x² − 2 adalah ±√2 yang keduanya berada di ℚ(√2).
+- **Istilah dan definisi:** Normalitas adalah syarat yang menghubungkan ekstensi dengan lapangan pemisahnya; ia dipakai dalam teori Galois di Buku 10.
+- **Notasi:** K/F normal menyatakan ekstensi normal; f ∈ F[x] tak tereduksi dengan akar di K.
+- **Persamaan atau metode:** Ambil polinomial minimal dari satu elemen K, cek apakah semua akarnya ada di K, lalu ulangi untuk semua elemen.
+- **Asumsi dan batas:** Pemeriksaan harus mencakup semua elemen K; memeriksa beberapa elemen saja tidak cukup untuk menyimpulkan normalitas.
+- **Contoh penerapan:** ℚ(∛2)/ℚ tidak normal karena x³ − 2 memiliki akar ω∛2 yang tidak berada di ℚ(∛2), seperti dibahas di Subbab D.
+- **Kesalahan umum:** Mengira setiap ekstensi berderajat 2 normal; benar untuk berderajat 2, tetapi definisi normal memerlukan pemeriksaan semua polinomial.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk lapangan pemisah. Buku 10 Bab 9 untuk korespondensi dasar Galois.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi normal dan separabel</strong></summary>
+<summary><strong>B. Definisi separabel dan polinomial tanpa akar ganda</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi normal dan separabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ekstensi normal dan separabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ekstensi normal dan separabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ekstensi normal dan separabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ekstensi normal dan separabel” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen α separabel atas F bila polinomial minimalnya tidak memiliki akar berulang di lapangan penutup aljabar.
+- **Cakupan:** Polinomial f tak tereduksi separabel jika f dan turunannya f' tidak punya faktor persekutuan tak trivial, sehingga akarnya berbeda.
+- **Kedalaman:** Pembaca memeriksa bahwa x² − 2 separabel atas ℚ, karena turunannya 2x hanya memiliki akar 0 yang bukan akar polinomial.
+- **Istilah dan definisi:** Separabilitas menjamin bahwa akar polinomial minimal berbeda, sehingga teori Galois dapat menghitung jumlah automorfisme.
+- **Notasi:** f' menyatakan turunan formal dari f; gcd(f, f') menyatakan faktor persekutuan terbesar.
+- **Persamaan atau metode:** Hitung f' lalu gunakan algoritma Euclid untuk gcd(f, f'); jika gcd = 1 maka f separabel.
+- **Asumsi dan batas:** Kriteria turunan memerlukan pemakaian turunan formal, yang bekerja di sembarang karakteristik; hasilnya tetap berlaku sebagai ujian.
+- **Contoh penerapan:** Dalam karakteristik nol setiap polinomial tak tereduksi separabel, karena turunan tak nol tidak membagi f.
+- **Kesalahan umum:** Mengira separabel berarti 'berakar sederhana' dalam arti rasional; separabilitas bicara tentang akar kompleks yang berbeda.
+- **Keterkaitan:** Bab 14 buku ini, Subbab C untuk kriteria turunan pada inseparabilitas. Bab 2 buku ini, Subbab C untuk Frobenius.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ekstensi normal dan separabel</strong></summary>
+<summary><strong>C. Metode menguji normalitas</strong></summary>
 
-**Brief:** Uji “Ekstensi normal dan separabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun langkah menguji normalitas ekstensi berhingga K/F dengan menentukan lapangan pemisah atas F yang memuat K.
+- **Cakupan:** K/F normal jika dan hanya jika K adalah lapangan pemisah beberapa polinomial atas F, sehingga cukup memeriksa apakah K memuat semua akar.
+- **Kedalaman:** Pembaca menguji ℚ(∛2, ω)/ℚ dengan melihat bahwa ia lapangan pemisah x³ − 2, sehingga normal, lalu menguji ℚ(∛2)/ℚ yang gagal.
+- **Istilah dan definisi:** Metode ini memisahkan dua pertanyaan: apakah K lapangan pemisah, dan apakah semua akar polinomial minimal ada di K.
+- **Notasi:** K = SF(f) menyatakan K lapangan pemisah f; m_α(x) menyatakan polinomial minimal α.
+- **Persamaan atau metode:** Untuk setiap α ∈ K, tentukan m_α, periksa apakah semua akarnya di K, dan bila ada yang hilang, normalitas gagal.
+- **Asumsi dan batas:** Metode memerlukan daftar semua α; cukup periksa generator K jika K berbentuk F(α₁, ⋯, αₙ) dengan syarat tertentu.
+- **Contoh penerapan:** Untuk K = ℚ(√2 + √3), polinomial minimal x⁴ − 10x² + 1 memiliki akar ±√2 ± √3 yang semuanya ada di K, sehingga normal.
+- **Kesalahan umum:** Mengira memeriksa satu generator cukup untuk normalitas; syaratnya harus diperiksa untuk polinomial minimal semua elemen.
+- **Keterkaitan:** Bab 8 buku ini, Subbab B untuk keunikan lapangan pemisah. Bab 15 buku ini, Subbab B untuk bukti derajat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℚ(∛2) bukan normal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membuktikan bahwa ℚ(∛2)/ℚ tidak normal dengan menunjukkan bahwa x³ − 2 memiliki akar yang tidak berada di ℚ(∛2).
+- **Cakupan:** Akar x³ − 2 yang kompleks adalah ω∛2, dan karena ℚ(∛2) ⊆ ℝ sedangkan ω∛2 tidak real, ω∛2 tidak berada di ℚ(∛2).
+- **Kedalaman:** Pembaca menyimpulkan ketidaknormalan dari fakta ini, lalu mencatat bahwa ℚ(∛2, ω) adalah normalisasinya.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa ekstensi berderajat 3 dapat gagal normal, sehingga derajat saja tidak menentukan normalitas.
+- **Notasi:** ω∛2 menyatakan akar kompleks non-real dari x³ − 2; ℝ memuat ℚ(∛2) sebagai sublapangan.
+- **Persamaan atau metode:** Tunjukkan ω∛2 ∉ ℝ, lalu karena ℚ(∛2) ⊂ ℝ, disimpulkan ω∛2 ∉ ℚ(∛2).
+- **Asumsi dan batas:** Argumen memanfaatkan sifat real dari ℚ(∛2); dalam lapangan lain yang memuat ω, argumen ini tidak berlaku secara langsung.
+- **Contoh penerapan:** Normalisasi ℚ(∛2)/ℚ adalah ℚ(∛2, ω) dengan derajat 6 atas ℚ, dan ia adalah lapangan pemisah x³ − 2.
+- **Kesalahan umum:** Mengira ℚ(∛2) normal karena semua akar real polinomialnya ada di ℝ; akar kompleks juga harus diperiksa.
+- **Keterkaitan:** Bab 4 buku ini, Subbab D untuk ℚ(∛2, ω). Bab 8 buku ini, Subbab D untuk lapangan pemisah x³ − 2.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: karakteristik nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa setiap ekstensi berhingga atas lapangan berkarakteristik nol bersifat separabel.
+- **Cakupan:** Dalam karakteristik nol, turunan dari polinomial tak tereduksi tak nol dan derajatnya lebih kecil, sehingga gcd(f, f') = 1.
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ(∛2)/ℚ separabel meski tidak normal, sehingga kedua sifat adalah independen.
+- **Istilah dan definisi:** Kasus karakteristik nol membuat separabilitas otomatis, sehingga seluruh masalah inseparabilitas muncul hanya di karakteristik p.
+- **Notasi:** char F = 0 menyatakan karakteristik nol; gcd(f, f') menyatakan faktor persekutuan.
+- **Persamaan atau metode:** Tunjukkan deg f' < deg f dan f' ≠ 0 untuk polinomial tak tereduksi, lalu gcd tidak mungkin f karena f tak tereduksi.
+- **Asumsi dan batas:** Argumen berlaku khusus karakteristik nol; di karakteristik p, turunan polinomial x^p − t bisa nol.
+- **Contoh penerapan:** ℚ(∛2)/ℚ separabel meskipun tidak normal, karena x³ − 2 atas ℚ tidak memiliki akar ganda.
+- **Kesalahan umum:** Mengira separabel dan normal selalu bersamaan; contoh ℚ(∛2) membantah pernyataan itu.
+- **Keterkaitan:** Bab 14 buku ini, Subbab E untuk kasus lapangan perfek. Buku 10 Bab 6 untuk polinomial separabel dan inseparabel.
 
 </details>
 
@@ -19510,44 +19960,94 @@
 <details>
 <summary><strong>Bab 10: Medan berhingga dan polinomial irreduksibel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan berhingga dan polinomial irreduksibel” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Medan berhingga dan polinomial irreduksibel”.
+**Fokus bab:** Medan berhingga, keberadaan dan keunikan lapangan berorde p^n, grup perkalinya yang siklik, dan polinomial irreduksibel atas medan kecil.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Medan berhingga dan polinomial irreduksibel”.
+**Capaian bab:** Pembaca dapat membangun F_4 dan F_8, menghitung jumlah polinomial irreduksibel berderajat kecil, dan menjelaskan struktur grup perkali.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Medan berhingga dan polinomial irreduksibel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Medan berhingga dan polinomial irreduksibel atas F_p. Aplikasi kode dan kriptografi dibahas di Buku 22.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Medan berhingga dan polinomial irreduksibel</strong></summary>
+<summary><strong>A. Keberadaan dan orde medan berhingga</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Medan berhingga dan polinomial irreduksibel” dalam Teori Lapangan dan Ekstensi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa untuk setiap bilangan prima p dan n ≥ 1 terdapat lapangan dengan tepat p^n elemen, yang ditulis F_{p^n}.
+- **Cakupan:** Lapangan berorde q = p^n adalah lapangan pemisah x^q − x atas ℤₚ; akar-akarnya membentuk lapangan dengan q elemen.
+- **Kedalaman:** Pembaca memeriksa bahwa x⁴ − x memiliki 4 akar di F_4 dan bahwa himpunan akar itu tertutup terhadap operasi.
+- **Istilah dan definisi:** Orde medan berhingga selalu pangkat prima; ini menjadi fakta dasar untuk klasifikasi medan berhingga.
+- **Notasi:** F_q menyatakan lapangan dengan q elemen; p menyatakan karakteristiknya.
+- **Persamaan atau metode:** Gunakan bahwa turunan x^q − x adalah −1 sehingga tidak ada akar ganda, lalu gunakan Frobenius untuk membuktikan himpunan akar tertutup.
+- **Asumsi dan batas:** Keberadaan memerlukan q = p^n; untuk q bukan pangkat prima tidak ada lapangan berorde q.
+- **Contoh penerapan:** F_8 dapat dibangun sebagai lapangan pemisah x⁸ − x atas ℤ₂, dengan 8 akar berbeda.
+- **Kesalahan umum:** Mengira ada lapangan berorde 6; tidak ada, karena orde medan berhingga harus pangkat prima.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk lapangan pemisah. Bab 2 buku ini, Subbab C untuk Frobenius.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Medan berhingga dan polinomial irreduksibel</strong></summary>
+<summary><strong>B. Grup perkalian medan berhingga siklik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Medan berhingga dan polinomial irreduksibel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Medan berhingga dan polinomial irreduksibel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Medan berhingga dan polinomial irreduksibel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Medan berhingga dan polinomial irreduksibel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Medan berhingga dan polinomial irreduksibel” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa grup perkalian F_q* dari lapangan berhingga adalah siklik dengan orde q − 1.
+- **Cakupan:** Setiap subgrup berhingga dari grup perkalian lapangan adalah siklik; dengan jumlah elemen q − 1, F_q* siklik.
+- **Kedalaman:** Pembaca menentukan generator F_7* dengan memeriksa pangkat 3, yang memiliki orde 6 = 7 − 1.
+- **Istilah dan definisi:** Generator ini disebut elemen primitif; keberadaannya menjelaskan banyak sifat hitungan di lapangan berhingga.
+- **Notasi:** ζ menyatakan elemen primitif F_q*, yaitu elemen dengan orde q − 1.
+- **Persamaan atau metode:** Hitung orde setiap elemen, bandingkan dengan pembagi q − 1, lalu pilih elemen dengan orde tepat q − 1.
+- **Asumsi dan batas:** Argumen siklik memakai bahwa grup berhingga di lapangan tak memiliki elemen orde ganda; untuk gelanggang umum tidak selalu berlaku.
+- **Contoh penerapan:** Di F_5*, elemen 2 memiliki orde 4 sehingga F_5* = ⟨2⟩.
+- **Kesalahan umum:** Mengira F_q* selalu grup Klein; grup itu siklik, berbeda dengan grup Klein yang tidak siklik.
+- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik dan orde elemen. Buku 11 Bab 8 untuk teorema Lagrange.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Medan berhingga dan polinomial irreduksibel</strong></summary>
+<summary><strong>C. Metode menghitung polinomial irreduksibel</strong></summary>
 
-**Brief:** Uji “Medan berhingga dan polinomial irreduksibel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun cara menghitung banyaknya polinomial monik tak tereduksi berderajat n atas F_q, dengan rumus berbasis pembagi.
+- **Cakupan:** Jumlah total polinomial monik berderajat n adalah q^n = Σ_{d|n} d·I_d, sehingga I_n dapat dihitung dengan inversi Möbius.
+- **Kedalaman:** Pembaca menghitung I_2 atas F_2 dengan (4 − 2)/2 = 1, yaitu x² + x + 1, lalu memeriksa dengan mencoba faktor linear.
+- **Istilah dan definisi:** Rumus ini memberi cara memastikan bahwa semua polinomial tak tereduksi sudah ditemukan saat mencari dengan tangan.
+- **Notasi:** I_n(q) menyatakan banyak polinomial monik tak tereduksi berderajat n atas F_q.
+- **Persamaan atau metode:** Uji tak tereduksi dengan mencari faktor berderajat tidak lebih dari n/2, lalu hitung dengan rumus untuk memverifikasi jumlah.
+- **Asumsi dan batas:** Rumus memerlukan perhitungan Möbius; untuk n kecil cukup dengan pengujian langsung dan hitungan jumlah.
+- **Contoh penerapan:** Di F_2, polinomial monik tak tereduksi berderajat 3 ada dua: x³ + x + 1 dan x³ + x² + 1.
+- **Kesalahan umum:** Mengira semua polinomial berderajat 2 atas F_2 tak tereduksi; x² + 1 = (x+1)² tidak.
+- **Keterkaitan:** Bab 13 buku ini, Subbab C untuk metode pembuktian. Bab 9 buku ini, Subbab C untuk metode uji normalitas.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh F_4 dan F_8</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membangun F_4 dan F_8 sebagai F_2[x]/(f) dengan f tak tereduksi, lalu menyebut elemen dan operasinya.
+- **Cakupan:** F_4 = F_2[x]/(x² + x + 1) dengan elemen {0, 1, ω, ω²}; F_8 = F_2[x]/(x³ + x + 1) dengan 8 elemen.
+- **Kedalaman:** Pembaca menghitung ω² = ω + 1 di F_4 dan memeriksa bahwa ω³ = 1, sehingga ω adalah elemen primitif.
+- **Istilah dan definisi:** Contoh ini menunjukkan konstruksi Kronecker menghasilkan medan berhingga yang lengkap dengan tabel operasi.
+- **Notasi:** ω menyatakan kelas x̄ di F_4; α menyatakan kelas x̄ di F_8.
+- **Persamaan atau metode:** Gunakan aturan x³ = x + 1 di F_8 untuk menghitung semua pangkat, lalu periksa bahwa semua 7 pangkat tak nol berbeda.
+- **Asumsi dan batas:** Konstruksi memerlukan f tak tereduksi; x³ + x + 1 tak tereduksi karena tidak memiliki akar di F_2.
+- **Contoh penerapan:** Di F_8, α⁷ = 1 dan α memiliki orde 7 = 8 − 1, sehingga α generator F_8*.
+- **Kesalahan umum:** Mengira F_4 adalah ℤ₄; ℤ₄ bukan lapangan karena 2 · 2 = 0.
+- **Keterkaitan:** Bab 7 buku ini, Subbab C untuk metode konstruksi Kronecker. Bab 7 buku ini, Subbab D untuk contoh ℚ[x]/(x²+1).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: F_2[x]/(x²+1)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa F_2[x]/(x² + 1) bukan lapangan karena x² + 1 = (x + 1)² atas F_2 sehingga tereduksi.
+- **Cakupan:** Karena x² + 1 = (x+1)², kelas x̄ + 1 tak nol tetapi (x̄ + 1)² = 0, sehingga terdapat pembagi nol.
+- **Kedalaman:** Pembaca memeriksa bahwa F_2[x]/(x²+1) hanya berisi 4 elemen tetapi bukan F_4 karena memiliki pembagi nol.
+- **Istilah dan definisi:** Kasus ini memperlihatkan bahwa karakteristik 2 tidak menjamin lapangan; polinomial harus tak tereduksi.
+- **Notasi:** x̄ + 1 menyatakan kelas x + 1 modulo x² + 1.
+- **Persamaan atau metode:** Faktorkan polinomial terlebih dahulu; bila ada faktor berulang, gelanggang hasil bagi memiliki nilpoten dan bukan lapangan.
+- **Asumsi dan batas:** Berlaku khusus untuk polinomial dengan faktor kuadrat; faktor berulang lain juga menghasilkan pembagi nol.
+- **Contoh penerapan:** Di F_2[x]/(x²+1), (x̄+1)·(x̄+1) = x̄² + 1 = 0, jadi x̄ + 1 adalah pembagi nol dan nilpoten.
+- **Kesalahan umum:** Mengira setiap gelanggang dengan 4 elemen dan karakteristik 2 adalah F_4; F_2 × F_2 juga punya 4 elemen tetapi bukan lapangan.
+- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif dan pembagi nol. Buku 13 Bab 2 untuk elemen prima dan irreduksibel.
 
 </details>
 
@@ -19556,44 +20056,94 @@
 <details>
 <summary><strong>Bab 11: Akar satuan dan ekstensi siklotomik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar satuan dan ekstensi siklotomik” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Akar satuan dan ekstensi siklotomik”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Akar satuan dan polinomial siklotomik, dengan derajat ekstensi ℚ(ζₙ) atas ℚ yang dihitung melalui fungsi φ Euler.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Akar satuan dan ekstensi siklotomik”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menentukan polinomial siklotomik berderajat kecil dan menghitung derajat ℚ(ζₙ) atas ℚ.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Akar satuan dan ekstensi siklotomik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Akar satuan, polinomial siklotomik, dan derajat ℚ(ζₙ). Teori grup Galois siklotomik lengkap ada di Buku 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Akar satuan dan ekstensi siklotomik</strong></summary>
+<summary><strong>A. Akar satuan dan orde</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Akar satuan dan ekstensi siklotomik” dalam Teori Lapangan dan Ekstensi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan akar satuan ke-n sebagai ζ dengan ζⁿ = 1, dan akar primitif sebagai ζ yang berorde tepat n.
+- **Cakupan:** Himpunan akar satuan ke-n di lapangan K membentuk grup siklik orde n bila char K tidak membagi n.
+- **Kedalaman:** Pembaca mencari akar satuan ke-4 di ℂ, yaitu ±1 dan ±i, dan menandai ±i sebagai primitif.
+- **Istilah dan definisi:** Akar primitif adalah generator grup akar satuan; keberadaannya di ℂ dijamin oleh bentuk polar e^{2πi/n}.
+- **Notasi:** ζₙ = e^{2πi/n} menyatakan akar primitif ke-n standar; ord(ζ) menyatakan orde perkalian.
+- **Persamaan atau metode:** Tentukan orde elemen dengan memeriksa pangkat terkecil yang menghasilkan 1, lalu bandingkan dengan n.
+- **Asumsi dan batas:** Pernyataan grup siklik memerlukan karakteristik lapangan tidak membagi n; di ℤₚ dengan p | n, akar satuan berlipat ganda.
+- **Contoh penerapan:** Di ℂ, ζ₆ = (1 + √−3)/2 berorde 6 sehingga ζ₆ primitif dan memenuhi ζ₆² − ζ₆ + 1 = 0.
+- **Kesalahan umum:** Mengira semua akar satuan ke-n adalah primitif; misalnya −1 adalah akar satuan ke-2 yang bukan primitif untuk n = 4.
+- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik dan orde elemen. Buku 10 Bab 14 untuk akar satuan pada ketidakmungkinan radikal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Akar satuan dan ekstensi siklotomik</strong></summary>
+<summary><strong>B. Polinomial siklotomik Φₙ</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Akar satuan dan ekstensi siklotomik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Akar satuan dan ekstensi siklotomik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Akar satuan dan ekstensi siklotomik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Akar satuan dan ekstensi siklotomik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Akar satuan dan ekstensi siklotomik” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan polinomial siklotomik Φₙ sebagai hasil kali (x − ζ) untuk semua ζ akar primitif ke-n.
+- **Cakupan:** Derajat Φₙ adalah φ(n), dengan φ Euler; Φₙ monik dan koefisiennya bulat, dan Φₙ membagi xⁿ − 1.
+- **Kedalaman:** Pembaca menghitung Φ₁ = x − 1, Φ₂ = x + 1, Φ₃ = x² + x + 1, dan Φ₄ = x² + 1 dari akar primitifnya.
+- **Istilah dan definisi:** Polinomial siklotomik memisahkan akar-akar xⁿ − 1 menurut orde; setiap akar ke-n tepat muncul di satu Φ_d dengan d | n.
+- **Notasi:** Φₙ(x) menyatakan polinomial siklotomik ke-n; φ(n) menyatakan jumlah bilangan bulat 1 ≤ k ≤ n yang relatif prima dengan n.
+- **Persamaan atau metode:** Bagi xⁿ − 1 dengan Φ_d untuk setiap d | n; hasil kali semua Φ_d sama dengan xⁿ − 1.
+- **Asumsi dan batas:** Bagian 'koefisien bulat' memerlukan argumen tambahan yang tidak dibahas di sini; buku hanya memakai hasil itu.
+- **Contoh penerapan:** Φ₆ = x² − x + 1 karena akar primitif ke-6 adalah e^{±iπ/3}, dan keduanya memenuhi ζ² − ζ + 1 = 0.
+- **Kesalahan umum:** Mengira Φₙ = xⁿ − 1 untuk setiap n; Φₙ hanya memuat akar primitif, bukan semua akar.
+- **Keterkaitan:** Buku 03 Bab 11 untuk teorema akar rasional. Buku 13 Bab 10 untuk kriteria Eisenstein pada polinomial siklotomik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Akar satuan dan ekstensi siklotomik</strong></summary>
+<summary><strong>C. Metode derajat ℚ(ζₙ)</strong></summary>
 
-**Brief:** Uji “Akar satuan dan ekstensi siklotomik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun cara menghitung [ℚ(ζₙ):ℚ] dengan menunjukkan bahwa Φₙ tak tereduksi atas ℚ, lalu membaca derajatnya dari Φₙ.
+- **Cakupan:** Jika Φₙ tak tereduksi atas ℚ, maka [ℚ(ζₙ):ℚ] = deg Φₙ = φ(n) karena ζₙ memiliki polinomial minimal Φₙ.
+- **Kedalaman:** Pembaca menghitung [ℚ(ζ₅):ℚ] = φ(5) = 4 dan menyatakan bahwa Φ₅ = x⁴ + x³ + x² + x + 1 tak tereduksi.
+- **Istilah dan definisi:** Metode ini membutuhkan pembuktian ketakterdugaan Φₙ; buku ini menyatakan hasil standar itu tanpa membuktikan ulang.
+- **Notasi:** φ(n) menyatakan fungsi Euler; ζₙ menyatakan akar primitif ke-n.
+- **Persamaan atau metode:** Hitung φ(n) dari faktorisasi prima n, lalu bandingkan dengan derajat polinomial minimal yang didapat.
+- **Asumsi dan batas:** Derajat φ(n) berlaku atas ℚ; atas lapangan lain seperti F_p, Φₙ dapat terfaktor dan derajat berubah.
+- **Contoh penerapan:** [ℚ(ζ₈):ℚ] = φ(8) = 4, karena Φ₈ = x⁴ + 1 berderajat 4.
+- **Kesalahan umum:** Mengira derajat ℚ(ζₙ) selalu n − 1; yang benar adalah φ(n), yang lebih kecil untuk n komposit.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk keunikan polinomial minimal. Bab 4 buku ini, Subbab A untuk derajat ekstensi berhingga.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh Φ₃, Φ₄, dan Φ₆</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan Φ₃, Φ₄, dan Φ₆ atas ℚ, lalu menunjukkan bahwa setiap lapangan ℚ(ζₙ) yang dihasilkan berderajat 2.
+- **Cakupan:** Φ₃ = x² + x + 1 dan Φ₄ = x² + 1 memberi ℚ(ζ₃) = ℚ(√−3) dan ℚ(ζ₄) = ℚ(i); Φ₆ = x² − x + 1 memberi ℚ(ζ₆) = ℚ(√−3).
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ(ζ₃) = ℚ(ζ₆) karena ζ₆ = −ζ₃², dan menyimpulkan bahwa dua akar primitif berbeda bisa berbagi lapangan.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa ℚ(ζₙ) dapat sama untuk n berbeda, sehingga lapangan siklotomik tidak ditentukan oleh n saja.
+- **Notasi:** ζ₃ dan ζ₆ menyatakan akar primitif ketiga dan keenam; √−3 menyatakan akar kuadrat dari −3.
+- **Persamaan atau metode:** Tunjukkan ζ₆ = −ζ₃² melalui perkalian akar, lalu gunakan ζ₃ ∈ ℚ(ζ₆) untuk menutup kesamaan lapangan.
+- **Asumsi dan batas:** Kesamaan ℚ(ζ₃) = ℚ(ζ₆) tidak berarti Φ₃ = Φ₆; keduanya polinomial berbeda dengan akar yang berkaitan.
+- **Contoh penerapan:** ℚ(ζ₄) = ℚ(i) berderajat φ(4) = 2 atas ℚ, dan i adalah akar primitif keempat satuan.
+- **Kesalahan umum:** Menganggap Φ₆ = Φ₃ karena keduanya memberi lapangan sama; polinomialnya berbeda.
+- **Keterkaitan:** Buku 13 Bab 3 untuk ℤ[ω] dan ℤ[i] sebagai domain. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: n = 1</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji kasus n = 1 pada definisi Φₙ dan derajat ℚ(ζₙ), untuk melihat bahwa batas formula tetap konsisten.
+- **Cakupan:** Akar primitif pertama adalah 1, sehingga Φ₁ = x − 1 dan φ(1) = 1, dengan ℚ(ζ₁) = ℚ.
+- **Kedalaman:** Pembaca memeriksa bahwa x¹ − 1 = Φ₁ dan bahwa derajat ℚ(ζ₁)/ℚ adalah 1, sesuai rumus umum.
+- **Istilah dan definisi:** Kasus n = 1 menjadi batas bawah: formula φ(n) tetap berlaku dan tidak memerlukan ekstensi nontrivial.
+- **Notasi:** ζ₁ menyatakan akar satuan pertama, yaitu 1; φ(1) = 1 menyatakan nilai fungsi Euler.
+- **Persamaan atau metode:** Substitusikan n = 1 ke definisi: akar primitif ke-1 hanya 1, sehingga Φ₁ = x − 1 tanpa tambahan.
+- **Asumsi dan batas:** Kasus ini tidak melibatkan ekstensi; bila n ≥ 2, derajat ℚ(ζₙ) selalu minimal 1 dan dapat lebih besar.
+- **Contoh penerapan:** Untuk n = 1, xⁿ − 1 = x − 1 sehingga semua akar satuan ke-1 berada di ℚ.
+- **Kesalahan umum:** Mengira ℚ(ζ₁) memuat akar selain 1; akar satuan pertama hanya 1.
+- **Keterkaitan:** Bab 5 buku ini, Subbab E untuk elemen di dalam F. Bab 15 buku ini, Subbab E untuk kasus derajat tidak sesuai.
 
 </details>
 
@@ -19602,44 +20152,94 @@
 <details>
 <summary><strong>Bab 12: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi melalui polinomial kuadrat dan kubik” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ekstensi melalui polinomial kuadrat dan kubik”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Ekstensi derajat dua dan tiga yang dibangun dari akar polinomial kuadrat dan kubik, serta kriteria ketakterdugaan kubik melalui akar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ekstensi melalui polinomial kuadrat dan kubik”.
+**Capaian bab:** Pembaca dapat menentukan apakah kubik tak tereduksi atas suatu lapangan dan menghitung derajat ekstensi kuadrat dan kubik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi melalui polinomial kuadrat dan kubik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ekstensi derajat dua dan tiga. Derajat empat dan lebih tinggi hanya disinggung sebagai batas kriteria kubik.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
+<summary><strong>A. Ekstensi derajat dua dan bentuk F(√d)</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Ekstensi melalui polinomial kuadrat dan kubik” dalam Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa setiap ekstensi K/F berderajat 2 dan char F ≠ 2 dapat ditulis sebagai K = F(√d) untuk suatu d ∈ F.
+- **Cakupan:** Ambil α ∈ K \ F; polinomial minimalnya berderajat 2, sehingga ia berbentuk x² + bx + c dan dapat dilengkapi kuadratnya.
+- **Kedalaman:** Pembaca menulis x² + bx + c = (x + b/2)² − (b² − 4c)/4, sehingga √d = α + b/2 dengan d = (b² − 4c)/4.
+- **Istilah dan definisi:** Ekstensi derajat dua selalu normal; bentuk F(√d) memudahkan pengecekan normalitas dan perhitungan produk.
+- **Notasi:** d ∈ F menyatakan diskriminan yang dinormalisasi; √d menyatakan akar kuadrat di K.
+- **Persamaan atau metode:** Lengkapi kuadrat dari polinomial minimal α, lalu gunakan d = (b² − 4c)/4 sebagai radikand.
+- **Asumsi dan batas:** Bentuk ini mengandaikan char F ≠ 2 karena pembagian dengan 2; di karakteristik dua, pendekatan berbeda diperlukan.
+- **Contoh penerapan:** ℚ(√2) dan ℚ(√−5) adalah ekstensi derajat dua dengan d = 2 dan d = −5 masing-masing.
+- **Kesalahan umum:** Mengira setiap ekstensi derajat dua adalah F(√d) di semua karakteristik; syarat char F ≠ 2 wajib.
+- **Keterkaitan:** Bab 9 buku ini, Subbab A untuk ekstensi normal. Bab 5 buku ini, Subbab A untuk polinomial minimal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
+<summary><strong>B. Kriteria tak tereduksi untuk kubik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi melalui polinomial kuadrat dan kubik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ekstensi melalui polinomial kuadrat dan kubik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ekstensi melalui polinomial kuadrat dan kubik” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa polinomial kubik atas F tak tereduksi jika dan hanya jika tidak memiliki akar di F.
+- **Cakupan:** Jika f berderajat 3 dan tereduksi, ia memiliki faktor berderajat 1, yaitu akar di F; sebaliknya akar di F memberi faktor linear.
+- **Kedalaman:** Pembaca menguji x³ − 2 atas ℚ: tidak ada akar rasional karena kandidat ±1, ±2 tidak memenuhi, sehingga tak tereduksi.
+- **Istilah dan definisi:** Kriteria ini hanya berlaku untuk derajat 2 dan 3, karena faktor sisa berderajat 1 baru menjamin akar di F.
+- **Notasi:** f ∈ F[x] berderajat 3; akar di F menyatakan ada a ∈ F dengan f(a) = 0.
+- **Persamaan atau metode:** Cari kandidat akar rasional dari teorema akar rasional, lalu periksa semuanya; bila tidak ada, f tak tereduksi.
+- **Asumsi dan batas:** Untuk F bukan ℚ, kandidat akar harus dicari di F; akar di lapangan lain tidak menentukan keterfaktoran atas F.
+- **Contoh penerapan:** x³ − 2 atas ℚ(√2) juga tak tereduksi karena dapat dicek tidak ada akar di ℚ(√2), yang memerlukan argumen khusus.
+- **Kesalahan umum:** Mengira kubik selalu tereduksi karena tampak sederhana; kubik tak tereduksi cukup banyak dan tidak memiliki akar di F.
+- **Keterkaitan:** Buku 03 Bab 11 untuk teorema akar rasional. Buku 13 Bab 9 untuk faktorisasi polinomial atas medan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
+<summary><strong>C. Metode memeriksa derajat dua atau tiga</strong></summary>
 
-**Brief:** Uji “Ekstensi melalui polinomial kuadrat dan kubik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menentukan derajat ekstensi α berderajat kecil: cari polinomial minimal, periksa tak tereduksi, lalu baca derajat.
+- **Cakupan:** Untuk α dengan polinomial monik berderajat 2 atau 3 yang tak tereduksi, deg m_α menentukan [F(α):F] secara langsung.
+- **Kedalaman:** Pembaca menghitung derajat ∛3 + 1 atas ℚ dengan mengkubikkan (x − 1), mendapatkan x³ − 3x² + 3x − 4, lalu menguji tak tereduksi.
+- **Istilah dan definisi:** Metode ini cepat untuk derajat kecil, tetapi tidak menjamin hasil bila polinomial minimal berderajat 4 atau lebih.
+- **Notasi:** m_α(x) menyatakan polinomial minimal α; deg m_α menyatakan derajatnya.
+- **Persamaan atau metode:** Eliminasi akar hingga diperoleh polinomial monik atas F, lalu periksa tidak ada akar di F bila derajat 3, atau tidak ada faktor linear bila 2.
+- **Asumsi dan batas:** Langkah tak tereduksi harus diperiksa atas F yang tepat; polinomial bisa tereduksi atas lapangan lebih besar.
+- **Contoh penerapan:** Untuk α = ∛3 + 1, polinomial x³ − 3x² + 3x − 4 tak tereduksi atas ℚ, sehingga derajat 3.
+- **Kesalahan umum:** Mengira derajat α sama dengan derajat polinomial yang didapat dari eliminasi; eliminasi bisa memberi kelipatan.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk keunikan polinomial minimal. Bab 15 buku ini, Subbab C untuk checklist derajat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℚ(√2) dan ℚ(∛2)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan dua contoh: ℚ(√2) berderajat 2 atas ℚ dan ℚ(∛2) berderajat 3 atas ℚ, dan menyatakan basis masing-masing.
+- **Cakupan:** ℚ(√2) memiliki basis {1, √2} dan ℚ(∛2) memiliki basis {1, ∛2, ∛4}; keduanya didapat dari polinomial minimal masing-masing.
+- **Kedalaman:** Pembaca memperlihatkan bahwa ℚ(√2) normal dan ℚ(∛2) tidak normal atas ℚ, sehingga derajat saja tidak menentukan normalitas.
+- **Istilah dan definisi:** Perbandingan ini memperlihatkan bahwa derajat ekstensi kecil dapat menghasilkan sifat berbeda, terutama untuk derajat 2 dan 3.
+- **Notasi:** √2 dan ∛2 menyatakan akar real positif x² − 2 dan x³ − 2.
+- **Persamaan atau metode:** Hitung dimensi ruang vektor atas ℚ dengan basis yang disebut, lalu periksa normalitas dengan semua akar polinomial minimal.
+- **Asumsi dan batas:** Basis di atas berlaku atas ℚ; atas lapangan lain basis berbeda dan derajat bisa berubah.
+- **Contoh penerapan:** Di ℚ(√2), polinomial x² − 2 memiliki kedua akar ±√2, sedangkan di ℚ(∛2) akar kompleks ω∛2 tidak ada.
+- **Kesalahan umum:** Mengira ℚ(√2) dan ℚ(∛2) memiliki derajat sama karena keduanya berakar sederhana; derajatnya 2 dan 3.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk ℚ(√2). Bab 9 buku ini, Subbab D untuk ℚ(∛2) yang tidak normal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: kubik tereduksi di ekstensi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa kubik yang tak tereduksi atas F dapat menjadi tereduksi di ekstensi K, sehingga kriteria berlaku relatif terhadap lapangan.
+- **Cakupan:** x³ − 2 tak tereduksi atas ℚ, tetapi atas ℚ(∛2) ia memiliki akar ∛2 sehingga terfaktor menjadi (x − ∛2)(x² + ∛2 x + ∛4).
+- **Kedalaman:** Pembaca memeriksa faktorisasi itu dengan mengalikan kembali, lalu menyimpulkan derajat ∛2 atas ℚ(∛2) adalah 1.
+- **Istilah dan definisi:** Kasus ini memperlihatkan bahwa kriteria tak tereduksi berlaku hanya relatif terhadap lapangan dasar yang dipakai.
+- **Notasi:** ∛4 menyatakan (∛2)²; x² + ∛2 x + ∛4 menyatakan faktor kuadrat sisa.
+- **Persamaan atau metode:** Bagi x³ − 2 dengan x − ∛2 di K = ℚ(∛2), hasil baginya adalah kuadrat yang diperiksa keterfaktoran lanjutan.
+- **Asumsi dan batas:** Tidak semua kubik bereaksi sama; untuk derajat empat atau lebih kriteria akar tidak cukup dan perlu uji tambahan.
+- **Contoh penerapan:** Di ℚ(∛2), x³ − 2 memiliki akar sehingga tidak tak tereduksi, sementara di ℚ ia tak tereduksi.
+- **Kesalahan umum:** Mengira kubik tak tereduksi selalu tetap tak tereduksi di setiap lapangan yang lebih besar; contoh ini membantahnya.
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk hukum menara. Bab 8 buku ini, Subbab E untuk kasus polinomial terpecah.
 
 </details>
 
@@ -19648,44 +20248,94 @@
 <details>
 <summary><strong>Bab 13: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstruksi geometri dengan penggaris dan jangka” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Konstruksi geometri dengan penggaris dan jangka”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Konstruksi geometri dengan penggaris dan jangka sebagai ekstensi lapangan derajat pangkat dua, dan penggunaannya untuk menjawab tiga masalah klasik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Konstruksi geometri dengan penggaris dan jangka”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menentukan apakah bilangan tertentu dapat dikonstruksi dengan menghitung derajatnya atas ℚ.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Konstruksi geometri dengan penggaris dan jangka” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konstruksi dengan penggaris dan jangka dan kriteria derajat. Konstruksi dengan alat lain dan teori transendensi tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
+<summary><strong>A. Bilangan yang dapat dikonstruksi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konstruksi geometri dengan penggaris dan jangka” pada Teori Lapangan dan Ekstensi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan bilangan yang dapat dikonstruksi sebagai koordinat titik yang dapat dibuat dari titik awal dengan penggaris dan jangka.
+- **Cakupan:** Himpunan bilangan konstruksibel membentuk subfield dari ℝ yang tertutup terhadap akar kuadrat bilangan positifnya; setiap langkah menambah ekstensi derajat dua.
+- **Kedalaman:** Pembaca menunjukkan bahwa √2 dan √(2 + √2) dapat dikonstruksi karena keduanya diperoleh lewat langkah akar kuadrat berurutan.
+- **Istilah dan definisi:** Konstruksi berbasis penggaris dan jangka hanya memberi operasi dasar serta akar kuadrat, sehingga ekstensi yang dihasilkan bertahap.
+- **Notasi:** α konstruksibel menyatakan α dapat dibuat; ℚ_c menyatakan himpunan bilangan konstruksibel.
+- **Persamaan atau metode:** Tunjukkan bahwa setiap langkah konstruksi menghasilkan ekstensi derajat dua, lalu gabungkan dengan hukum menara.
+- **Asumsi dan batas:** Konstruksi mengandaikan titik awal diberikan; pemilihan satuan panjang mempengaruhi koordinat, sehingga bilangan dihitung relatif terhadap satuan itu.
+- **Contoh penerapan:** √2 konstruksibel karena diagonal persegi satuan memberi panjang √2 melalui teorema Pythagoras.
+- **Kesalahan umum:** Mengira bilangan yang dibangun dari akar kuadrat berulang pasti konstruksibel; setiap akar harus dimungkinkan pada langkah.
+- **Keterkaitan:** Bab 12 buku ini, Subbab A untuk ekstensi derajat dua. Bab 4 buku ini, Subbab B untuk hukum menara.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
+<summary><strong>B. Tiga masalah klasik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konstruksi geometri dengan penggaris dan jangka” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
-
-**Brief:** Susun alur metode untuk “Konstruksi geometri dengan penggaris dan jangka”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Konstruksi geometri dengan penggaris dan jangka” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membahas tiga masalah klasik: duplikasi kubus, trisection sudut, dan kuadratur lingkaran, serta menentukan mana yang mustahil.
+- **Cakupan:** Duplikasi kubus membutuhkan ∛2 yang berderajat 3; trisection sudut 60° membutuhkan cos 20° yang berderajat 3; kuadratur π mustahil karena π transendental.
+- **Kedalaman:** Pembaca menyatakan bahwa ketiga masalah ini dijawab negatif, dan menunjukkan pemeriksaan derajat untuk dua masalah pertama.
+- **Istilah dan definisi:** Ketiga masalah ini sejarah penting dalam teori ini; dua yang pertama dijawab melalui derajat, yang ketiga melalui transendensi.
+- **Notasi:** ∛2 menyatakan panjang sisi kubus berganda; cos 20° menyatakan kosinus sudut 20°.
+- **Persamaan atau metode:** Periksa derajat bilangan kunci atas ℚ, lalu bandingkan dengan pangkat dua yang harus dimiliki bilangan konstruksibel.
+- **Asumsi dan batas:** Pembuktian kuadratur lingkaran bergantung pada transendensi π, yang dikutip dari Bab 6 tanpa diturunkan ulang.
+- **Contoh penerapan:** cos 20° memiliki polinomial minimal 8x³ − 6x − 1 atas ℚ, sehingga derajat 3 dan tidak konstruksibel.
+- **Kesalahan umum:** Mengira duplikasi kubus mustahil karena tidak ada alat yang cukup; alasannya adalah derajat 3 bukan pangkat dua.
+- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk transendensi. Bab 5 buku ini, Subbab D untuk polinomial minimal contoh.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
+<summary><strong>C. Metode uji derajat pangkat dua</strong></summary>
 
-**Brief:** Uji “Konstruksi geometri dengan penggaris dan jangka” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun uji konstruksibilitas: hitung derajat [ℚ(α):ℚ], lalu tolak α bila derajatnya bukan pangkat dua.
+- **Cakupan:** Jika α konstruksibel, [ℚ(α):ℚ] = 2^k untuk suatu k, karena tiap langkah menambah faktor 2 pada derajat.
+- **Kedalaman:** Pembaca menerapkan uji ini pada ∛2 dan menemukan derajat 3, sehingga ∛2 tidak konstruksibel.
+- **Istilah dan definisi:** Uji derajat hanya menyatakan syarat perlu; ada bilangan dengan derajat pangkat dua yang tetap tidak konstruksibel.
+- **Notasi:** 2^k menyatakan pangkat dua; deg m_α menyatakan derajat polinomial minimal α.
+- **Persamaan atau metode:** Hitung polinomial minimal α, lalu periksa apakah deg m_α adalah pangkat dua; bila tidak, α tidak konstruksibel.
+- **Asumsi dan batas:** Syarat perlu ini tidak cukup untuk konstruksibilitas; untuk syarat cukup diperlukan rantai ekstensi derajat dua yang eksplisit.
+- **Contoh penerapan:** Untuk α = cos 20°, deg m_α = 3 bukan pangkat dua, sehingga α tidak konstruksibel.
+- **Kesalahan umum:** Mengira derajat pangkat dua selalu cukup untuk konstruksibilitas; syarat itu hanya perlu.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal. Bab 15 buku ini, Subbab B untuk bukti derajat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh √2 dan ∛2</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan √2 yang konstruksibel dengan ∛2 yang tidak, melalui derajat masing-masing atas ℚ.
+- **Cakupan:** √2 memiliki polinomial minimal x² − 2 berderajat 2 dan konstruksibel; ∛2 memiliki x³ − 2 berderajat 3 dan tidak konstruksibel.
+- **Kedalaman:** Pembaca menggambar konstruksi √2 sebagai diagonal persegi satuan, lalu memeriksa bahwa ∛2 tidak dapat dibuat dengan cara itu.
+- **Istilah dan definisi:** Contoh ini adalah ilustrasi standar: derajat yang sama dengan pangkat dua membedakan kedua kasus.
+- **Notasi:** √2 dan ∛2 menyatakan akar real dari x² − 2 dan x³ − 2 secara berurutan.
+- **Persamaan atau metode:** Konstruksi √2 dengan teorema Pythagoras; untuk ∛2 tunjukkan derajat 3 lalu tolak dengan uji derajat.
+- **Asumsi dan batas:** Argumen ∛2 tidak konstruksibel memerlukan derajat 3 atas ℚ; karena bilangan konstruksibel dimulai dari ℚ.
+- **Contoh penerapan:** Panjang sisi kubus dengan volume dua kali kubus satuan adalah ∛2, sehingga masalah ini tidak dapat diselesaikan dengan penggaris dan jangka.
+- **Kesalahan umum:** Mengira ∛2 dapat dikonstruksi dengan jangka karena ia bilangan aljabar sederhana; derajat 3 menolaknya.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk polinomial minimal √2 + √3. Bab 12 buku ini, Subbab D untuk ℚ(√2) dan ℚ(∛2).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: trisection sudut 60°</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji batas konstruksi dengan membedakan sudut 60° yang dapat dikonstruksi dari sudut 20° yang tidak dapat dikonstruksi.
+- **Cakupan:** Sudut 60° dapat dikonstruksi karena cos 60° = 1/2 rasional dan segitiga sama sisi dapat dibuat; sudut 20° membutuhkan cos 20° berderajat 3.
+- **Kedalaman:** Pembaca menunjukkan bahwa dari 60° tidak dapat dihasilkan trisection melalui konstruksi biasa karena trisection memerlukan cos 20°.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa konstruksibilitas bukan sifat sudut tertentu, melainkan sifat bilangan trigonometrinya.
+- **Notasi:** θ = 60° dan θ/3 = 20° menyatakan sudut yang dibandingkan; cos θ menyatakan kosinus.
+- **Persamaan atau metode:** Hitung cos 20° dari identitas cos 60° = 4cos³20° − 3cos 20°, lalu tunjukkan polinomial berderajat 3 tak tereduksi.
+- **Asumsi dan batas:** Identitas tripel kosinus berlaku untuk semua sudut; konstruksi tetap bergantung pada derajat bilangan trigonometri yang dihasilkan.
+- **Contoh penerapan:** cos 60° = 1/2 membuat persamaan 8x³ − 6x − 1 = 0 untuk x = cos 20°, dan tidak punya akar rasional.
+- **Kesalahan umum:** Mengira sudut yang dapat dikonstruksi selalu dapat dibagi tiga; 60° contoh yang sebaliknya.
+- **Keterkaitan:** Bab 12 buku ini, Subbab A untuk ekstensi derajat dua. Bab 12 buku ini, Subbab B untuk kriteria kubik.
 
 </details>
 
@@ -19694,44 +20344,94 @@
 <details>
 <summary><strong>Bab 14: Konsep dasar ekstensi inseparabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konsep dasar ekstensi inseparabel” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Konsep dasar ekstensi inseparabel”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Ekstensi inseparabel sebagai kegagalan separabilitas di karakteristik p, dengan contoh polinomial x^p − t dan uji turunan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Konsep dasar ekstensi inseparabel”.
+**Capaian bab:** Pembaca dapat menemukan ekstensi inseparabel pada karakteristik p dan menjelaskan mengapa karakteristik nol menghindari kasus ini.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Konsep dasar ekstensi inseparabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ekstensi inseparabel dan lapangan perfek sebagai pengantar. Teori inseparabilitas lanjutan tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Konsep dasar ekstensi inseparabel</strong></summary>
+<summary><strong>A. Definisi ekstensi inseparabel</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Konsep dasar ekstensi inseparabel” dalam Teori Lapangan dan Ekstensi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen α inseparabel atas F bila polinomial minimalnya memiliki akar berulang di lapangan penutup aljabar.
+- **Cakupan:** Di karakteristik p, polinomial tak tereduksi inseparabel memiliki bentuk f(x) = g(x^p), sehingga turunannya nol.
+- **Kedalaman:** Pembaca memeriksa bahwa x^p − t atas F_p(t) tak tereduksi dan inseparabel, karena di lapangan penutup x^p − t = (x − τ)^p sehingga semua akarnya sama.
+- **Istilah dan definisi:** Inseparabilitas hanya mungkin di karakteristik p; ia menghubungkan teori dengan Frobenius dari Bab 2.
+- **Notasi:** α^p ∈ F menyatakan pangkat-p dari α berada di F, keadaan yang tipikal untuk elemen inseparabel murni.
+- **Persamaan atau metode:** Periksa turunan polinomial minimal; bila turunannya nol, polinomial itu fungsi dari x^p dan inseparabel.
+- **Asumsi dan batas:** Pernyataan berlaku khusus karakteristik p; di karakteristik nol setiap elemen aljabar separabel.
+- **Contoh penerapan:** x^p − t atas F_p(t) memiliki turunan nol, sehingga akarnya berulang di lapangan penutup.
+- **Kesalahan umum:** Mengira semua ekstensi di karakteristik p inseparabel; banyak ekstensi tetap separabel.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk homomorfisme Frobenius. Bab 9 buku ini, Subbab B untuk definisi separabel.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Konsep dasar ekstensi inseparabel</strong></summary>
+<summary><strong>B. Contoh x^p − t atas F_p(t)</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konsep dasar ekstensi inseparabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Konsep dasar ekstensi inseparabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Konsep dasar ekstensi inseparabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Konsep dasar ekstensi inseparabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Konsep dasar ekstensi inseparabel” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa x^p − t tak tereduksi atas F_p(t) dan bahwa ekstensinya berderajat p dan inseparabel.
+- **Cakupan:** Dalam lapangan penutup, x^p − t = (x − τ)^p dengan τ^p = t, sehingga semua akar sama dan polinomial inseparabel.
+- **Kedalaman:** Pembaca menunjukkan ketakterdugaan dengan mengandaikan t tidak memiliki akar-p di F_p(t), sebab t bukan pangkat p dalam F_p(t).
+- **Istilah dan definisi:** Contoh ini memberi ekstensi inseparabel paling sederhana dan menjadi model untuk kasus lain di karakteristik p.
+- **Notasi:** τ = t^{1/p} menyatakan akar-p dari t di lapangan penutup; F_p(t) menyatakan lapangan fungsi rasional.
+- **Persamaan atau metode:** Tulis x^p − t = (x − τ)^p di lapangan penutup, lalu gunakan bahwa t ∉ F_p(t)^p untuk ketakterdugaan.
+- **Asumsi dan batas:** Ketakterdugaan memerlukan F_p(t) bukan lapangan sempurna; atas lapangan perfek seperti F_p, pola ini tidak muncul.
+- **Contoh penerapan:** F_p(τ) = F_p(t)(τ) berderajat p atas F_p(t) dan inseparabel, sehingga contoh ini memenuhi definisi.
+- **Kesalahan umum:** Mengira x^p − t selalu separabel; tanpa t sebagai pangkat-p dalam F, ia menjadi inseparabel.
+- **Keterkaitan:** Bab 2 buku ini, Subbab E untuk Frobenius yang tidak surjektif. Bab 7 buku ini, Subbab B untuk akar baru.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Konsep dasar ekstensi inseparabel</strong></summary>
+<summary><strong>C. Metode uji dengan turunan</strong></summary>
 
-**Brief:** Uji “Konsep dasar ekstensi inseparabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun uji inseparabilitas: polinomial tak tereduksi f separabel jika dan hanya jika gcd(f, f') = 1 atas F.
+- **Cakupan:** Jika f tak tereduksi dan f' ≠ 0, maka gcd(f, f') = 1 karena f tak tereduksi dan deg f' < deg f.
+- **Kedalaman:** Pembaca menghitung turunan x^p − t, yang nol, lalu menyimpulkan gcd(f, f') = f sehingga polinomial inseparabel.
+- **Istilah dan definisi:** Uji turunan adalah cara paling cepat untuk menyelidiki separabilitas, asal turunan formal dihitung dengan benar.
+- **Notasi:** f' menyatakan turunan formal; gcd menyatakan faktor persekutuan terbesar.
+- **Persamaan atau metode:** Hitung f', jika nol maka f inseparabel; jika tidak, hitung gcd(f, f') dengan Euclid.
+- **Asumsi dan batas:** Uji turunan tidak berlaku untuk polinomial yang bukan tak tereduksi; faktor berulang dapat menghasilkan gcd tak trivial.
+- **Contoh penerapan:** Untuk x^p − t atas F_p(t), f' = p x^{p−1} = 0 dalam karakteristik p, sehingga uji langsung menolak separabilitas.
+- **Kesalahan umum:** Mengira turunan nol selalu berarti separabel; sebaliknya turunan nol justru menandakan inseparabel.
+- **Keterkaitan:** Bab 9 buku ini, Subbab B untuk definisi separabel. Bab 15 buku ini, Subbab A untuk langkah komputasi.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh derajat inseparabel p atas F_p(t)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung derajat ekstensi F_p(t, τ)/F_p(t) untuk τ^p = t, dan menunjukkan derajatnya p.
+- **Cakupan:** Polinomial minimal τ atas F_p(t) adalah x^p − t, sehingga [F_p(τ):F_p(t)] = p dan ekstensi inseparabel.
+- **Kedalaman:** Pembaca menuliskan basis {1, τ, ⋯, τ^{p−1}} dan memeriksa independensi linearnya lewat polinomial minimal.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa derajat inseparabel dapat berupa pangkat prima yang tidak sama dengan derajat separabel.
+- **Notasi:** τ menyatakan akar-p dari t; [F_p(τ):F_p(t)] menyatakan derajatnya.
+- **Persamaan atau metode:** Gunakan ketakterdugaan x^p − t untuk menyatakan derajat p, lalu tulis basis monomial dari τ.
+- **Asumsi dan batas:** Basis monomial berlaku sebab derajatnya p; untuk polinomial inseparabel lain basis bisa berbeda.
+- **Contoh penerapan:** Untuk p = 2, F_2(√t) atas F_2(t) berderajat 2 dan inseparabel, karena x² − t = (x − √t)² di lapangan penutup.
+- **Kesalahan umum:** Mengira derajat ekstensi inseparabel selalu 1; derajat inseparabel dapat berupa pangkat p yang lebih besar dari 1.
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk hukum menara. Bab 3 buku ini, Subbab B untuk basis dan dimensi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: lapangan perfek</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan lapangan perfek sebagai lapangan tempat setiap ekstensi aljabar bersifat separabel, dan memeriksa contohnya.
+- **Cakupan:** Lapangan berkarakteristik nol dan lapangan berhingga adalah perfek; lapangan F_p(t) tidak perfek karena memuat t tanpa akar-p.
+- **Kedalaman:** Pembaca menunjukkan bahwa F_p(t) tidak perfek dengan memperlihatkan bahwa x^p − t inseparabel.
+- **Istilah dan definisi:** Kasus batas ini menjelaskan mengapa inseparabilitas hanya muncul di lapangan tertentu, dan mengapa Frobenius bijektif di lapangan perfek.
+- **Notasi:** Lapangan perfek dinyatakan dengan Frobenius surjektif; istilah ini tidak dipakai untuk lapangan karakteristik nol secara khusus.
+- **Persamaan atau metode:** Periksa apakah Frobenius surjektif; bila ya, lapangan perfek, dan semua ekstensi aljabar separabel.
+- **Asumsi dan batas:** Definisi perfek berlaku untuk lapangan karakteristik p; karakteristik nol perfek karena Frobenius tidak didefinisikan sama.
+- **Contoh penerapan:** ℚ, ℝ, F_p, dan lapangan berhingga adalah perfek; F_p(t) tidak.
+- **Kesalahan umum:** Mengira semua lapangan berkarakteristik p tidak perfek; lapangan berhingga justru perfek.
+- **Keterkaitan:** Bab 2 buku ini, Subbab E untuk kasus Frobenius tidak surjektif. Bab 10 buku ini, Subbab A untuk medan berhingga.
 
 </details>
 
@@ -19740,44 +20440,94 @@
 <details>
 <summary><strong>Bab 15: Contoh komputasi dan pembuktian derajat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh komputasi dan pembuktian derajat” sebagai keterampilan terukur: pembaca harus menjalankan atau mengevaluasi prosedur simbolik untuk “Contoh komputasi dan pembuktian derajat” dengan domain koefisien dan kriteria verifikasi yang eksplisit. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Komputasi derajat ekstensi sebagai rangkaian langkah: rantai ekstensi, polinomial minimal, dan pemeriksaan hipotesis teorema.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjalankan atau mengevaluasi prosedur simbolik untuk “Contoh komputasi dan pembuktian derajat” dengan domain koefisien dan kriteria verifikasi yang eksplisit.
+**Capaian bab:** Pembaca dapat menghitung dan membuktikan derajat ekstensi untuk contoh terpadu, serta menolak derajat yang tidak mungkin.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh komputasi dan pembuktian derajat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada lapangan dan ekstensi; korespondensi Galois merupakan fokus Buku 10, sedangkan penerapan aritmetika medan bilangan berada di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Contoh komputasi dan pembuktian derajat dari bab-bab sebelumnya. Teori baru tidak diperkenalkan di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh komputasi dan pembuktian derajat</strong></summary>
+<summary><strong>A. Langkah komputasi derajat</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Contoh komputasi dan pembuktian derajat” dalam Teori Lapangan dan Ekstensi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menyusun urutan langkah menghitung derajat: tentukan generator, cari polinomial minimal, bangun rantai, lalu kalikan derajat.
+- **Cakupan:** Rantai ekstensi dipilih agar setiap langkah punya polinomial minimal yang mudah diperiksa, sehingga hasil akhir berupa hasil kali derajat.
+- **Kedalaman:** Pembaca menghitung [ℚ(√2, √5):ℚ] dengan rantai ℚ ⊆ ℚ(√2) ⊆ ℚ(√2, √5) dan mengecek √5 ∉ ℚ(√2).
+- **Istilah dan definisi:** Urutan langkah ini mengikuti hukum menara; tiap langkah harus ditulis eksplisit agar pemeriksaannya dapat diulang.
+- **Notasi:** d_i menyatakan derajat langkah ke-i; [L:F] = Π d_i untuk rantai berhingga.
+- **Persamaan atau metode:** Tulis setiap langkah sebagai ekstensi sederhana, cari polinomial minimal, lalu hitung hasil kali derajat.
+- **Asumsi dan batas:** Langkah ini hanya valid bila setiap polinomial minimal dihitung atas lapangan sebelumnya, bukan atas ℚ.
+- **Contoh penerapan:** Untuk ℚ(√2, √5), langkah kedua memiliki polinomial minimal x² − 5 atas ℚ(√2), sehingga derajatnya 2 dan total 4.
+- **Kesalahan umum:** Mengira bahwa menambahkan dua akar kuadrat selalu memberi derajat 4; ini tergantung pada apakah akar kedua sudah ada.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk metode rantai derajat. Bab 5 buku ini, Subbab C untuk metode polinomial minimal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh komputasi dan pembuktian derajat</strong></summary>
+<summary><strong>B. Bukti derajat lewat polinomial minimal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh komputasi dan pembuktian derajat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh komputasi dan pembuktian derajat</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh komputasi dan pembuktian derajat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh komputasi dan pembuktian derajat</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh komputasi dan pembuktian derajat” dalam Teori Lapangan dan Ekstensi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa [F(α):F] sama dengan derajat polinomial minimal α, dengan menunjukkan basis {1, α, ⋯, α^{d−1}}.
+- **Cakupan:** Jika m_α berderajat d, maka {1, α, ⋯, α^{d−1}} merentang F(α) dan bebas linear atas F, sehingga derajatnya d.
+- **Kedalaman:** Pembaca memverifikasi bebas linear dengan mengandaikan kombinasi taknol yang nol, lalu mendapatkan polinomial berderajat lebih kecil dari m_α dengan α sebagai akar.
+- **Istilah dan definisi:** Bukti ini menjadi dasar semua perhitungan derajat di buku ini, karena ia menghubungkan derajat dengan polinomial minimal.
+- **Notasi:** d = deg m_α menyatakan derajat polinomial minimal; α^k menyatakan pangkat ke-k.
+- **Persamaan atau metode:** Tunjukkan bahwa setiap pangkat α^k dapat direduksi dengan m_α, lalu periksa independensi lewat derajat.
+- **Asumsi dan batas:** Bukti bergantung pada m_α tak tereduksi; jika bukan, polinomial minimal yang digunakan tidak tepat.
+- **Contoh penerapan:** Untuk α = ∛2 atas ℚ, basis {1, ∛2, ∛4} dihasilkan dari m_α = x³ − 2, sehingga derajat 3.
+- **Kesalahan umum:** Mengira basis {1, α, ⋯, α^{d−1}} selalu bebas linear tanpa memeriksa polinomial minimal; kebebasan bergantung pada derajat minimal.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk keunikan polinomial minimal. Bab 3 buku ini, Subbab C untuk span F(α).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh komputasi dan pembuktian derajat</strong></summary>
+<summary><strong>C. Checklist derajat ekstensi</strong></summary>
 
-**Brief:** Uji “Contoh komputasi dan pembuktian derajat” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyediakan daftar periksa berurutan untuk menyelesaikan soal derajat ekstensi dan menemukan kesalahan umum.
+- **Cakupan:** Periksa: apakah lapangan dasar jelas, apakah setiap generator aljabar, apakah polinomial minimal tak tereduksi, dan apakah rantai berhingga.
+- **Kedalaman:** Pembaca menggunakan daftar ini pada ℚ(∛2 + 1) dan mencatat setiap langkah sebagai keputusan yang dapat diperiksa ulang.
+- **Istilah dan definisi:** Checklist membantu mengurangi kesalahan pada pemilihan lapangan dasar dan tak tereduksi yang sering terlewat.
+- **Notasi:** F dan K menyatakan lapangan dasar dan ekstensi; m_α menyatakan polinomial minimal α.
+- **Persamaan atau metode:** Jalankan setiap butir secara berurutan; bila satu butir gagal, kembali ke langkah sebelumnya sebelum melanjutkan.
+- **Asumsi dan batas:** Checklist berlaku untuk ekstensi berhingga; untuk ekstensi tak hingga langkah pembuktiannya berbeda.
+- **Contoh penerapan:** Untuk ℚ(∛2 + 1), polinomial minimal adalah x³ − 3x² + 3x − 3, sehingga derajat 3 dan K = ℚ(∛2 + 1) = ℚ(∛2).
+- **Kesalahan umum:** Mengira ℚ(∛2 + 1) berbeda dari ℚ(∛2) karena generatornya berbeda; keduanya sama karena 1 ∈ ℚ.
+- **Keterkaitan:** Bab 12 buku ini, Subbab C untuk metode derajat dua atau tiga. Bab 11 buku ini, Subbab C untuk metode ℚ(ζₙ).
+
+</details>
+
+<details>
+<summary><strong>D. Contoh derajat ℚ(√2 + √3)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung derajat ℚ(√2 + √3) atas ℚ dengan langkah lengkap: polinomial minimal, pemeriksaan tak tereduksi, dan derajat.
+- **Cakupan:** Polinomial minimal √2 + √3 adalah x⁴ − 10x² + 1, sehingga [ℚ(√2 + √3):ℚ] = 4 dan lapangan itu sama dengan ℚ(√2, √3).
+- **Kedalaman:** Pembaca menunjukkan dua inklusi: ℚ(√2 + √3) ⊆ ℚ(√2, √3) dan sebaliknya, lalu menyimpulkan kesamaan lapangan dan derajat 4.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa satu generator dapat membangkitkan seluruh rantai derajat, yang berguna dalam pembuktian.
+- **Notasi:** α = √2 + √3 menyatakan generator; ℚ(α) menyatakan lapangan yang dibangkitkannya.
+- **Persamaan atau metode:** Dari α, hitung √2 dan √3 sebagai polinomial dalam α dengan bantuan x⁴ − 10x² + 1, lalu bandingkan kedua lapangan.
+- **Asumsi dan batas:** Kesamaan lapangan memerlukan √2 dan √3 dapat dinyatakan sebagai polinomial dalam α; tanpa itu hanya inklusi satu arah.
+- **Contoh penerapan:** Dari α³ = 11√2 + 9√3 diperoleh α³ − 9α = 2√2, sehingga √2 = (α³ − 9α)/2 dan √3 = α − √2 keduanya polinomial dalam α dengan koefisien rasional.
+- **Kesalahan umum:** Mengira ℚ(√2 + √3) hanya memuat bilangan bentuk a + b(√2 + √3); lapangan itu lebih besar daripada span linear sederhana.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk contoh polinomial minimal √2 + √3. Bab 3 buku ini, Subbab D untuk ℚ(√2, √3).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: derajat yang tidak sesuai</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji bagaimana menolak derajat yang tidak mungkin, misalnya derajat 2 untuk ℚ(∛2) yang sudah dipastikan berderajat 3.
+- **Cakupan:** Jika α memiliki polinomial minimal berderajat 3, maka derajat 2 mustahil karena deg m_α membagi [F(α):F] ketika F ⊆ F(α).
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ(∛2) tidak dapat berada dalam ekstensi berderajat 2 atas ℚ, karena 3 tidak membagi 2.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa pembagian derajat adalah alat penolakan yang kuat dalam teori ekstensi.
+- **Notasi:** deg m_α | [F(α):F] menyatakan derajat polinomial minimal membagi derajat ekstensi; F ⊆ F(α) ⊆ K.
+- **Persamaan atau metode:** Bila ℚ(∛2) ⊆ K dan [K:ℚ] = 2, hukum menara memberi 3 | 2, yang mustahil.
+- **Asumsi dan batas:** Penolakan memerlukan bahwa lapangan tengah ada dalam rantai; tanpa itu pembagian derajat tidak berlaku.
+- **Contoh penerapan:** Tidak ada ekstensi K atas ℚ berderajat 2 yang memuat ∛2, karena derajat 3 tidak membagi 2.
+- **Kesalahan umum:** Mengira ℚ(∛2) dapat termuat dalam ℚ(√2) karena keduanya bilangan real; derajat 3 dan 2 tidak kompatibel.
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk hukum menara. Bab 11 buku ini, Subbab E untuk kasus n = 1.
 
 </details>
 
@@ -19809,44 +20559,94 @@
 <details>
 <summary><strong>Bab 1: Definisi modul kiri dan kanan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi modul kiri dan kanan” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Definisi modul kiri dan kanan” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Definisi modul kiri dan kanan atas gelanggang bersatuan, sebagai perluasan gagasan ruang vektor dengan skalar dari gelanggang.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Definisi modul kiri dan kanan” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu grup abelian dengan aksi skalar merupakan modul kiri atau kanan, dan menyebut konvensi identitas yang dipakai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Definisi modul kiri dan kanan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi modul, konvensi identitas, dan contoh dasar. Submodul dan homomorfisme dibahas mulai Bab 3 dan Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Definisi modul kiri dan kanan</strong></summary>
+<summary><strong>A. Definisi modul kiri dan kanan</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Definisi modul kiri dan kanan” dalam Modul atas Gelanggang dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan modul kiri M atas gelanggang R sebagai grup abelian (M, +) dengan aksi r·m yang memenuhi aksioma distributif dan asosiatif.
+- **Cakupan:** Aksioma: r(m + n) = rm + rn, (r + s)m = rm + sm, (rs)m = r(sm), dan 1m = m bila R bersatuan.
+- **Kedalaman:** Pembaca memeriksa bahwa R sendiri adalah modul kiri atas dirinya dengan perkalian gelanggang sebagai aksi.
+- **Istilah dan definisi:** Modul adalah generalisasi ruang vektor: skalar berasal dari gelanggang, sehingga tidak semua sifat ruang vektor tetap berlaku.
+- **Notasi:** M menyatakan modul; rm menyatakan aksi r ∈ R pada m ∈ M.
+- **Persamaan atau metode:** Periksa empat aksioma satu per satu untuk aksi yang diusulkan; tiap aksioma dapat dikaitkan dengan satu sifat gelanggang.
+- **Asumsi dan batas:** Konvensi 1m = m memerlukan R bersatuan; tanpa identitas, aksioma ini dilepas dan hasilnya disebut modul unital tidak berlaku.
+- **Contoh penerapan:** ℤ sebagai gelanggang atas dirinya membentuk modul kiri; setiap grup abelian adalah modul atas ℤ dengan aksi n·a.
+- **Kesalahan umum:** Mengira modul kiri selalu sama dengan modul kanan; untuk gelanggang nonkomutatif keduanya dapat berbeda.
+- **Keterkaitan:** Buku 12 Bab 1 untuk definisi gelanggang dan konvensi identitas. Buku 07 Bab 2 untuk definisi ruang vektor.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Definisi modul kiri dan kanan</strong></summary>
+<summary><strong>B. Modul kanan dan perbedaannya</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi modul kiri dan kanan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Definisi modul kiri dan kanan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Definisi modul kiri dan kanan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Definisi modul kiri dan kanan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Definisi modul kiri dan kanan” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan modul kanan M atas R sebagai grup abelian dengan aksi m·r yang memenuhi (m·r)·s = m·(rs).
+- **Cakupan:** Modul kanan atas R sama dengan modul kiri atas gelanggang lawan R^op; untuk R komutatif kedua definisi bertepatan.
+- **Kedalaman:** Pembaca menuliskan aksioma modul kanan dan membandingkannya dengan urutan perkalian pada modul kiri.
+- **Istilah dan definisi:** Perbedaan kiri dan kanan penting hanya bila R nonkomutatif; pada gelanggang komutatif istilah itu sering dipakai bergantian.
+- **Notasi:** M_R menyatakan modul kanan; _R M menyatakan modul kiri dan dapat dibaca sebagai notasi pembeda.
+- **Persamaan atau metode:** Tulis aksioma dengan aksi di sisi kanan, lalu periksa asosiativitas m·(rs) = (m·r)·s.
+- **Asumsi dan batas:** Pada gelanggang nonkomutatif, modul kiri tidak otomatis menjadi modul kanan; keduanya harus didefinisikan terpisah.
+- **Contoh penerapan:** Matriks M₂(ℝ) bekerja pada ℝ² dari kiri sebagai modul kiri, dan pada vektor baris dari kanan sebagai modul kanan.
+- **Kesalahan umum:** Mengira modul kanan dan kiri selalu isomorfik; isomorfisme hanya ada pada kasus tertentu.
+- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif. Buku 12 Bab 13 untuk gelanggang matriks dan contoh nonkomutatif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Definisi modul kiri dan kanan</strong></summary>
+<summary><strong>C. Metode memeriksa aksioma modul</strong></summary>
 
-**Brief:** Uji “Definisi modul kiri dan kanan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur memeriksa apakah suatu struktur merupakan modul: pastikan grup abelian, lalu periksa tiga hukum aksi.
+- **Cakupan:** Periksa r(m + n) = rm + rn untuk penjumlahan di M, (r + s)m = rm + sm untuk penjumlahan di R, dan (rs)m = r(sm) untuk perkalian.
+- **Kedalaman:** Pembaca memeriksa bahwa pasangan (ℤ/6, aksi perkalian skalar) adalah modul atas ℤ, lalu menguji tiap aksioma dengan contoh kecil.
+- **Istilah dan definisi:** Metode ini mirip pemeriksaan ruang vektor, tetapi perlu ditekankan bahwa skalar diambil dari gelanggang, bukan dari lapangan.
+- **Notasi:** rm menyatakan aksi; r, s ∈ R dan m, n ∈ M menyatakan elemen generik.
+- **Persamaan atau metode:** Substitusikan elemen konkret ke setiap aksioma, lalu hitung kedua ruas untuk memastikan sama.
+- **Asumsi dan batas:** Pemeriksaan tidak boleh mengandaikan pembagian dengan skalar; modul tidak selalu memiliki invers untuk skalar.
+- **Contoh penerapan:** Pada ℤ/6, aksi 2·m tidak dapat dibalik karena 2 bukan unit di ℤ, sehingga aksi itu tidak membentuk aksi lapangan.
+- **Kesalahan umum:** Mengira semua aksi yang distributif otomatis asosiatif; asosiativitas harus diperiksa sendiri.
+- **Keterkaitan:** Buku 12 Bab 1 untuk aksioma gelanggang. Buku 07 Bab 2 untuk aksioma ruang vektor sebagai pembanding.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh R sebagai modul atas dirinya sendiri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa setiap gelanggang bersatuan R adalah modul kiri atas dirinya sendiri dengan aksi perkalian.
+- **Cakupan:** Aksioma modul untuk R atas R diwarisi langsung dari aksioma gelanggang, karena penjumlahan dan perkalian memenuhi semua hukum yang diperlukan.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ[x] sebagai modul atas dirinya sendiri memiliki submodul ideal, sehingga ideal adalah contoh submodul.
+- **Istilah dan definisi:** Contoh ini membuat teori ideal menjadi bagian teori modul: setiap ideal kiri adalah submodul dari R.
+- **Notasi:** _R R menyatakan R sebagai modul kiri atas dirinya; ideal kiri I ⊆ R adalah submodul.
+- **Persamaan atau metode:** Periksa bahwa aksi perkalian memenuhi aksioma, lalu tunjukkan bahwa ideal kiri tertutup terhadap penjumlahan dan aksi.
+- **Asumsi dan batas:** Identitas 1·r = r diperlukan untuk konvensi unital; tanpanya R tidak selalu memenuhi aksioma modul sebagai dirinya sendiri.
+- **Contoh penerapan:** ℤ sebagai ℤ-modul adalah grup abelian ℤ dengan perkalian biasa, dan 2ℤ adalah submodul sebagai ideal.
+- **Kesalahan umum:** Mengira setiap submodul dari R sebagai modul atas dirinya harus berupa subgelanggang; submodul hanya perlu ideal kiri.
+- **Keterkaitan:** Buku 12 Bab 7 untuk ideal kiri, kanan, dan dua sisi. Bab 3 buku ini, Subbab D untuk contoh submodul.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang tanpa identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji definisi modul pada gelanggang tanpa identitas, tempat aksioma 1m = m tidak dapat dituntut.
+- **Cakupan:** Tanpa identitas, modul kadang disebut tidak unital; aksioma 1m = m dilepas, sehingga 1m ≠ m bisa terjadi.
+- **Kedalaman:** Pembaca memeriksa 2ℤ sebagai gelanggang tanpa identitas, lalu mencari modul atasnya yang tidak unital.
+- **Istilah dan definisi:** Kasus ini memisahkan konvensi: buku ini selalu memakai gelanggang bersatuan dan modul unital kecuali dinyatakan lain.
+- **Notasi:** 2ℤ menyatakan gelanggang bilangan genap tanpa identitas; M_unital menyatakan modul dengan 1m = m.
+- **Persamaan atau metode:** Tentukan dahulu apakah gelanggang punya identitas; bila tidak, pastikan konvensi modul yang dipakai dinyatakan eksplisit.
+- **Asumsi dan batas:** Konvensi ini hanya relevan untuk gelanggang tanpa identitas; untuk gelanggang bersatuan konvensi unital selalu dipakai.
+- **Contoh penerapan:** Pada 2ℤ, grup abelian ℤ dengan aksi 2·m tidak memenuhi identitas karena tidak ada e dengan e·m = m untuk semua m.
+- **Kesalahan umum:** Mengira modul tanpa identitas tidak mungkin ada; modul itu ada, tetapi buku ini tidak memakainya.
+- **Keterkaitan:** Buku 12 Bab 1 untuk variasi konvensi identitas. Buku 12 Bab 5 untuk unit dan elemen nilpoten.
 
 </details>
 
@@ -19855,44 +20655,94 @@
 <details>
 <summary><strong>Bab 2: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh modul atas bilangan bulat dan gelanggang polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh modul atas bilangan bulat dan gelanggang polinomial”.
+**Fokus bab:** Contoh modul atas ℤ dan atas gelanggang polinomial, termasuk grup abelian, ideal, dan modul yang diinduksi oleh operator linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh modul atas bilangan bulat dan gelanggang polinomial”.
+**Capaian bab:** Pembaca dapat mengenali suatu struktur sebagai modul atas ℤ atau ℚ[x] dan menjelaskan aksi skalarnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh modul atas bilangan bulat dan gelanggang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Contoh modul atas ℤ dan ℚ[x]. Submodul dan homomorfisme dibahas di bab berikutnya.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
+<summary><strong>A. Grup abelian sebagai ℤ-modul</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Contoh modul atas bilangan bulat dan gelanggang polinomial” dalam Modul atas Gelanggang; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa setiap grup abelian (A, +) adalah modul atas ℤ dengan aksi n·a = a + ⋯ + a untuk n positif dan negasi untuk n negatif.
+- **Cakupan:** Aksioma ℤ-modul diperoleh dari hukum grup abelian, sehingga teori grup abelian dapat dibaca sebagai teori ℤ-modul.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ/12 sebagai grup abelian adalah ℤ-modul dengan aksi perkalian bilangan bulat yang biasa.
+- **Istilah dan definisi:** Sudut pandang modul memberi bahasa baru untuk grup abelian, termasuk konsep submodul sebagai subgrup dan homomorfisme sebagai homomorfisme grup.
+- **Notasi:** A menyatakan grup abelian; n·a menyatakan penjumlahan a sebanyak n kali.
+- **Persamaan atau metode:** Periksa bahwa aksi (m + n)a = ma + na dan m(na) = (mn)a sesuai hukum grup abelian yang berlaku.
+- **Asumsi dan batas:** Ekuivalensi ini hanya untuk gelanggang ℤ; modul atas gelanggang lain tidak selalu dapat dibaca sebagai grup abelian dengan aksi yang sama.
+- **Contoh penerapan:** ℤ/6 ≅ ℤ/2 ⊕ ℤ/3 sebagai grup abelian dan karena itu sebagai ℤ-modul; keduanya memiliki aksi yang sama.
+- **Kesalahan umum:** Mengira setiap ℤ-modul berbeda dari grup abelian; kedua istilah menyatakan objek yang sama.
+- **Keterkaitan:** Buku 11 Bab 2 untuk contoh grup numerik. Buku 11 Bab 13 untuk produk langsung grup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
+<summary><strong>B. Ideal sebagai modul dan modul bebas R^n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh modul atas bilangan bulat dan gelanggang polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh modul atas bilangan bulat dan gelanggang polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh modul atas bilangan bulat dan gelanggang polinomial” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ideal kiri I ⊆ R adalah modul kiri atas R, dan bahwa R^n = R ⊕ ⋯ ⊕ R adalah modul bebas berpangkat n.
+- **Cakupan:** R^n dengan penjumlahan komponen dan aksi r(a₁, ⋯, aₙ) = (ra₁, ⋯, raₙ) memenuhi aksioma modul karena R adalah gelanggang.
+- **Kedalaman:** Pembaca menunjukkan bahwa (2, x) ⊆ ℤ[x] sebagai ideal adalah modul atas ℤ[x] dan tidak isomorfik dengan ℤ[x] sendiri.
+- **Istilah dan definisi:** Ideal dan R^n adalah dua sumber utama contoh modul; keduanya terhubung dengan teori ideal di Buku 12.
+- **Notasi:** R^n menyatakan modul bebas; (a₁, ⋯, aₙ) menyatakan elemen vektor kolom atau baris.
+- **Persamaan atau metode:** Tulis komponen sebagai vektor, lalu verifikasi bahwa aksi komponenwise memenuhi aksioma modul.
+- **Asumsi dan batas:** Ideal kiri adalah modul kiri, tetapi tidak setiap modul adalah ideal; modul umum tidak perlu merupakan subset dari R.
+- **Contoh penerapan:** ℤ² adalah modul bebas atas ℤ dengan basis {(1,0), (0,1)}, sehingga setiap elemen ditulis unik sebagai kombinasi bilangan bulat.
+- **Kesalahan umum:** Mengira setiap ideal adalah modul bebas; ideal (2, x) ⊆ ℤ[x] tidak bebas.
+- **Keterkaitan:** Buku 12 Bab 7 untuk ideal. Bab 5 buku ini, Subbab A untuk definisi basis modul.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
+<summary><strong>C. Metode mengenali modul dari operator linear</strong></summary>
 
-**Brief:** Uji “Contoh modul atas bilangan bulat dan gelanggang polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur membaca ruang vektor V dengan operator linear T sebagai modul atas ℚ[x] dengan aksi x·v = T(v).
+- **Cakupan:** Untuk polinomial f = Σ aᵢxⁱ, aksi f·v = Σ aᵢTⁱ(v); aksioma modul diturunkan dari linearitas T dan aksioma ruang vektor.
+- **Kedalaman:** Pembaca mengambil T pada ℚ² yang diberikan matriks [0 1; 0 0] dan menghitung aksi x·(a, b) = (b, 0).
+- **Istilah dan definisi:** Metode ini menghubungkan teori operator dari Buku 07 dengan teori modul, dan menjadi dasar teorema struktur di Bab 12.
+- **Notasi:** T: V → V menyatakan operator linear; f(T) menyatakan polinomial dalam T.
+- **Persamaan atau metode:** Tentukan T, lalu definisikan f·v = f(T)v untuk setiap f ∈ ℚ[x] dan periksa aksioma.
+- **Asumsi dan batas:** Aksi ini hanya berlaku bila T linear; operator tidak linear tidak menghasilkan struktur modul.
+- **Contoh penerapan:** Dengan T = [0 1; 0 0], (x²)·v = T²v = 0, sehingga x² menghapus semua elemen V.
+- **Kesalahan umum:** Mengira setiap aksi polinomial pada V otomatis memberi modul; linearitas T harus diperiksa.
+- **Keterkaitan:** Buku 07 Bab 13 untuk transformasi linear. Buku 07 Bab 15 untuk representasi matriks.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ/nℤ dan ℚ[x]-modul</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan dua contoh: ℤ/nℤ sebagai ℤ-modul hingga, dan V dengan operator T sebagai ℚ[x]-modul.
+- **Cakupan:** ℤ/nℤ adalah ℤ-modul berorde n dengan aksi k·[a] = [ka]; ℚ[x]-modul V_T memiliki aksi f·v = f(T)v.
+- **Kedalaman:** Pembaca menghitung ℤ/6 sebagai ℤ-modul dan mencatat bahwa setiap elemen dihapus oleh 6, sehingga ia modul torsi.
+- **Istilah dan definisi:** Kedua contoh memperlihatkan bahwa modul dapat hingga atau memiliki struktur polinomial yang kaya.
+- **Notasi:** [a] menyatakan kelas a modulo n; V_T menyatakan ruang V dengan aksi operator T.
+- **Persamaan atau metode:** Untuk ℤ/n, periksa setiap aksi dengan representasi kelas; untuk V_T, periksa aksi polinomial lewat f(T).
+- **Asumsi dan batas:** Modul ℤ/n tidak bebas karena n·[1] = 0 dengan n ≠ 0; konsep bebas dibahas di Bab 5.
+- **Contoh penerapan:** Pada ℤ/6, 6·[1] = 0 sehingga [1] adalah elemen torsi dengan orde 6.
+- **Kesalahan umum:** Mengira ℤ/nℤ adalah modul bebas karena memiliki pembangkit tunggal; pembangkit tidak berarti bebas.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk modul bebas dan torsi. Bab 13 buku ini, Subbab C untuk metode torsi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ℚ sebagai ℤ-modul</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji ℚ sebagai ℤ-modul untuk melihat bahwa ia torsi-bebas tetapi tidak bebas, sehingga keduanya perlu dibedakan.
+- **Cakupan:** ℚ adalah ℤ-modul torsi-bebas, tetapi dua elemen apa pun a = p/q dan b = r/s memenuhi (qr)·a − (ps)·b = 0, sehingga tidak ada basis.
+- **Kedalaman:** Pembaca menunjukkan bahwa tidak ada dua elemen bebas linear atas ℤ di ℚ, karena setiap pasang bergantung dengan koefisien bulat.
+- **Istilah dan definisi:** Kasus ini membatasi intuisi: torsi-bebas belum tentu bebas, dan hal ini penting untuk teorema struktur di Bab 11 dan Bab 13.
+- **Notasi:** ℚ menyatakan lapangan bilangan rasional sebagai ℤ-modul; p/q dan r/s menyatakan elemen rasional.
+- **Persamaan atau metode:** Tulis dua elemen rasional, cari koefisien bulat tak nol yang membatalkan, lalu simpulkan ketergantungan linear.
+- **Asumsi dan batas:** Argumen ini berlaku untuk pasangan elemen; untuk ℤ-modul yang lebih besar, ketergantungan linear diperiksa secara terpisah.
+- **Contoh penerapan:** Untuk 1/2 dan 1/3 di ℚ, 2·(1/2) − 3·(1/3) = 0 adalah relasi dengan koefisien bulat taknol.
+- **Kesalahan umum:** Mengira ℚ bebas karena setiap elemen tak nol adalah pembagi di ℚ; pembagian di ℚ tidak sama dengan kombinasi bulat.
+- **Keterkaitan:** Bab 5 buku ini, Subbab E untuk kasus ini dari sisi basis. Bab 13 buku ini, Subbab E untuk ℚ torsi-bebas tetapi tidak bebas.
 
 </details>
 
@@ -19901,44 +20751,94 @@
 <details>
 <summary><strong>Bab 3: Submodul dan kriteria submodul</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Submodul dan kriteria submodul” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Submodul dan kriteria submodul” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Submodul sebagai himpunan bagian yang tertutup terhadap penjumlahan dan aksi skalar, serta kriteria praktis untuk mengujinya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Submodul dan kriteria submodul” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat membuktikan bahwa suatu himpunan bagian merupakan submodul dan menentukan submodul sederhana atas ℤ.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Submodul dan kriteria submodul” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Submodul dan kriteria submodul. Submodul yang dibangkitkan oleh himpunan dibahas di Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Submodul dan kriteria submodul</strong></summary>
+<summary><strong>A. Definisi submodul</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Submodul dan kriteria submodul” dalam Modul atas Gelanggang. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan N ⊆ M sebagai submodul bila N adalah subgrup dari (M, +) dan tertutup terhadap aksi r·n untuk setiap r ∈ R.
+- **Cakupan:** Submodul adalah modul dengan operasi yang diwarisi dari M; aksioma modul tidak perlu diperiksa ulang.
+- **Kedalaman:** Pembaca menunjukkan bahwa nℤ adalah submodul dari ℤ atas ℤ, karena nℤ subgrup dan tertutup terhadap perkalian bilangan bulat.
+- **Istilah dan definisi:** Submodul memberi struktur bagian dari modul; kumpulan submodul membentuk kisi di bawah inklusi.
+- **Notasi:** N ≤ M menyatakan N submodul dari M; r·n menyatakan aksi skalar pada n ∈ N.
+- **Persamaan atau metode:** Periksa tiga hal: N tidak kosong atau memuat 0, tertutup terhadap penjumlahan, dan tertutup terhadap aksi skalar.
+- **Asumsi dan batas:** Subgrup saja tidak cukup; N harus tertutup terhadap aksi gelanggang, bukan hanya terhadap penjumlahan.
+- **Contoh penerapan:** Di ℤ[x] sebagai modul atas dirinya, subgrup 2ℤ[x] adalah submodul, tetapi ℤ[x]-submodul harus tertutup terhadap perkalian dengan x.
+- **Kesalahan umum:** Mengira setiap subgrup dari M adalah submodul; contoh 2ℤ ⊆ ℤ[x] sebagai ℤ[x]-modul bukan submodul karena x·2 = 2x tidak di 2ℤ.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi modul. Buku 11 Bab 4 untuk kriteria subgrup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Submodul dan kriteria submodul</strong></summary>
+<summary><strong>B. Kriteria submodul</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Submodul dan kriteria submodul” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Submodul dan kriteria submodul</strong></summary>
-
-**Brief:** Susun alur metode untuk “Submodul dan kriteria submodul”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Submodul dan kriteria submodul</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Submodul dan kriteria submodul” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan kriteria: N ⊆ M submodul jika dan hanya jika N tidak kosong dan untuk setiap r ∈ R dan m, n ∈ N, rm − n ∈ N.
+- **Cakupan:** Dari rm − n ∈ N dengan r = 1 atau r = 0 diperoleh bahwa N tertutup terhadap negasi dan penjumlahan, sehingga N subgrup.
+- **Kedalaman:** Pembaca menggunakan kriteria ini pada N = {(a, b) ∈ ℤ² : a + b genap} dan memeriksa rm − n untuk r ∈ ℤ.
+- **Istilah dan definisi:** Kriteria satu baris ini mempercepat pembuktian submodul; ia menggabungkan tiga syarat menjadi satu.
+- **Notasi:** rm − n ∈ N menyatakan tertutup terhadap kombinasi satu langkah; r ∈ R skalar.
+- **Persamaan atau metode:** Ambil elemen sembarang dan skalar sembarang, hitung rm − n, lalu tunjukkan hasilnya tetap di N.
+- **Asumsi dan batas:** Kriteria ini memerlukan R bersatuan atau setidaknya aksi yang konsisten; pemeriksaan harus mempertimbangkan 0 dan negatif.
+- **Contoh penerapan:** Untuk N = {(a, b) ∈ ℤ² : a + b genap}, rm − n memiliki jumlah komponen genap karena semua operasi menjaga paritas.
+- **Kesalahan umum:** Mengira syarat tertutup terhadap penjumlahan saja cukup; negasi dan aksi skalar juga harus diperiksa.
+- **Keterkaitan:** Buku 11 Bab 4 untuk kriteria subgrup. Buku 12 Bab 4 untuk uji penutupan subgelanggang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Submodul dan kriteria submodul</strong></summary>
+<summary><strong>C. Metode menguji submodul</strong></summary>
 
-**Brief:** Uji “Submodul dan kriteria submodul” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menentukan apakah himpunan N ⊆ M adalah submodul dengan cara sistematis dan mudah diperiksa ulang.
+- **Cakupan:** Langkah: tunjukkan 0 ∈ N, ambil elemen sembarang, periksa rm − n ∈ N untuk semua r ∈ R, lalu simpulkan submodul.
+- **Kedalaman:** Pembaca menguji N = {f ∈ ℚ[x] : f(0) = 0} sebagai ℚ[x]-submodul dari ℚ[x] dengan langkah ini.
+- **Istilah dan definisi:** Metode ini berulang untuk setiap submodul; kesalahan umum adalah lupa memeriksa aksi skalar.
+- **Notasi:** f(0) menyatakan evaluasi polinomial di nol; N menyatakan himpunan polinomial yang bersisa nol.
+- **Persamaan atau metode:** Ambil f, g ∈ N dan r ∈ ℚ[x], hitung rf − g dan periksa (rf − g)(0) = 0.
+- **Asumsi dan batas:** Metode berlaku bila M adalah modul dan N ⊆ M; jika N tidak memuat 0, langsung gagal.
+- **Contoh penerapan:** Untuk N = {f ∈ ℚ[x] : f(0) = 0}, (rf − g)(0) = r(0)f(0) − g(0) = 0, sehingga N submodul.
+- **Kesalahan umum:** Mengira submodul harus berhingga; nℤ atau ideal tak hingga juga submodul.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ideal sebagai modul. Buku 12 Bab 7 untuk ideal sebagai submodul.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh submodul ℤ dan ℤ²</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan submodul ℤ atas ℤ dan beberapa submodul ℤ² atas ℤ, lalu membedakan yang berbentuk nℤ dan yang lebih kompleks.
+- **Cakupan:** Submodul ℤ atas ℤ adalah tepat nℤ untuk n ≥ 0, karena setiap subgrup ℤ berbentuk nℤ; ℤ² memiliki submodul seperti ℤ(1, 0) ⊕ ℤ(0, 2).
+- **Kedalaman:** Pembaca memeriksa bahwa {(a, b) ∈ ℤ² : a ≡ b mod 2} adalah submodul dan memiliki pembangkit (1, 1) dan (2, 0).
+- **Istilah dan definisi:** Contoh ini memperlihatkan bahwa submodul bisa berbentuk penjumlahan langsung atau tidak; struktur bergantung pada pembangkit.
+- **Notasi:** nℤ menyatakan himpunan kelipatan n; (a, b) menyatakan elemen ℤ².
+- **Persamaan atau metode:** Untuk submodul ℤ², cari himpunan pembangkit, lalu cek apakah pembangkit itu bebas linear atau membentuk jumlah langsung.
+- **Asumsi dan batas:** Kesimpulan 'submodul ℤ adalah nℤ' hanya berlaku untuk ℤ sebagai modul atas dirinya; ℤ² memerlukan analisis lain.
+- **Contoh penerapan:** Submodul {(a, b) : a ≡ b mod 2} ⊆ ℤ² memuat (1, 1) dan (2, 0), serta tidak memuat (1, 0).
+- **Kesalahan umum:** Mengira semua submodul ℤ² berbentuk ℤ(a, b) saja; banyak submodul berpangkat dua.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk ℤ² sebagai modul bebas. Bab 4 buku ini, Subbab D untuk contoh modul siklik.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: himpunan kosong dan submodul nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji bahwa himpunan kosong bukan submodul, dan submodul trivial {0} selalu ada di setiap modul.
+- **Cakupan:** ∅ tidak memuat 0, sehingga gagal menjadi submodul; {0} tertutup karena r·0 − 0 = 0 untuk semua r.
+- **Kedalaman:** Pembaca memeriksa bahwa {0} dan M adalah submodul trivial dari setiap M, dan mencatat bahwa keduanya selalu ada.
+- **Istilah dan definisi:** Kasus ini memberi dua batas kisi submodul: bawah {0} dan atas M, dan keduanya selalu termasuk.
+- **Notasi:** {0} menyatakan submodul nol; M menyatakan submodul penuh.
+- **Persamaan atau metode:** Periksa 0 ∈ N dan tertutup terhadap rm − n; untuk N = {0} syarat ini langsung terpenuhi.
+- **Asumsi dan batas:** Submodul trivial tidak menyatakan informasi tentang struktur M; untuk memahami M perlu submodul nontrivial.
+- **Contoh penerapan:** Di ℤ/6, submodul {0} dan ℤ/6 adalah trivial; submodul 2ℤ/6 ≅ ℤ/3 adalah nontrivial.
+- **Kesalahan umum:** Mengira ∅ adalah submodul karena tidak ada elemen yang dilanggar; syarat 0 ∈ N tetap harus dipenuhi.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk modul sederhana. Bab 4 buku ini, Subbab E untuk modul siklik nol.
 
 </details>
 
@@ -19947,44 +20847,94 @@
 <details>
 <summary><strong>Bab 4: Modul siklik dan modul yang dibangkitkan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul siklik dan modul yang dibangkitkan” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul siklik dan modul yang dibangkitkan” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Submodul yang dibangkitkan oleh himpunan, modul siklik, dan annihilator sebagai alat mengenali struktur modul kecil.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul siklik dan modul yang dibangkitkan” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat menentukan submodul yang dibangkitkan dan menunjukkan bahwa modul siklik isomorfik dengan R/ann(m).
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul siklik dan modul yang dibangkitkan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Submodul yang dibangkitkan dan modul siklik. Modul hingga dibangkitkan secara umum dibahas di Bab 9.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul siklik dan modul yang dibangkitkan</strong></summary>
+<summary><strong>A. Submodul yang dibangkitkan</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Modul siklik dan modul yang dibangkitkan” dalam Modul atas Gelanggang, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan submodul yang dibangkitkan oleh S ⊆ M sebagai irisan semua submodul yang memuat S, dan menyatakannya dengan ⟨S⟩.
+- **Cakupan:** Untuk S = {m₁, ⋯, mₙ} di modul bersatuan, ⟨S⟩ = Rm₁ + ⋯ + Rmₙ, yaitu semua kombinasi linear dengan koefisien di R.
+- **Kedalaman:** Pembaca menghitung ⟨(2, 0), (0, 3)⟩ dalam ℤ² sebagai 2ℤ ⊕ 3ℤ dan memeriksa bahwa ia memuat kedua pembangkit.
+- **Istilah dan definisi:** Submodul yang dibangkitkan adalah submodul terkecil yang memuat S; konsep ini analog dengan span pada ruang vektor.
+- **Notasi:** ⟨S⟩ menyatakan submodul yang dibangkitkan S; Rm = {rm : r ∈ R} menyatakan submodul siklik.
+- **Persamaan atau metode:** Tulis semua kombinasi r₁m₁ + ⋯ + rₙmₙ, lalu periksa bahwa himpunan itu tertutup dan memuat S.
+- **Asumsi dan batas:** Rumus Rm₁ + ⋯ + Rmₙ hanya berlaku bila R bersatuan; tanpa identitas, m ∈ Rm tidak selalu menjamin m ∈ ⟨m⟩.
+- **Contoh penerapan:** Di ℤ², ⟨(2,0), (0,3)⟩ = 2ℤ × 3ℤ, sehingga ℤ²/⟨(2,0),(0,3)⟩ ≅ ℤ/2 ⊕ ℤ/3.
+- **Kesalahan umum:** Mengira submodul yang dibangkitkan selalu sama dengan himpunan S; ia berisi semua kombinasi linear S.
+- **Keterkaitan:** Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan. Bab 3 buku ini, Subbab B untuk kriteria submodul.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul siklik dan modul yang dibangkitkan</strong></summary>
+<summary><strong>B. Modul siklik dan annihilator</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul siklik dan modul yang dibangkitkan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul siklik dan modul yang dibangkitkan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul siklik dan modul yang dibangkitkan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul siklik dan modul yang dibangkitkan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul siklik dan modul yang dibangkitkan” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan modul siklik sebagai modul yang dibangkitkan oleh satu elemen, dan annihilator ann(m) = {r ∈ R : rm = 0}.
+- **Cakupan:** Rm ≅ R/ann(m) sebagai R-modul, melalui pemetaan r + ann(m) ↦ rm yang injektif dan surjektif ke Rm.
+- **Kedalaman:** Pembaca menunjukkan bahwa ann(m) adalah ideal kiri dan Rm ≅ R/ann(m) untuk setiap m ∈ M.
+- **Istilah dan definisi:** Teorema ini menghubungkan modul siklik dengan gelanggang hasil bagi dari Buku 12 Bab 9; modul siklik adalah bentuk hasil bagi.
+- **Notasi:** ann(m) menyatakan annihilator m; R/ann(m) menyatakan gelanggang atau modul hasil bagi.
+- **Persamaan atau metode:** Definisikan φ(r) = rm, periksa kernelnya adalah ann(m), lalu gunakan teorema isomorfisme pertama.
+- **Asumsi dan batas:** Isomorfisme memerlukan R bersatuan agar m = 1·m berada di Rm; dalam kasus tanpa identitas, bentuk ini berubah.
+- **Contoh penerapan:** Dalam ℤ/12, ann(3̄) = 4ℤ karena 3̄ memiliki orde 4, sehingga ℤ·3̄ ≅ ℤ/4.
+- **Kesalahan umum:** Mengira ann(m) selalu {0}; untuk elemen torsi annihilator tidak nol.
+- **Keterkaitan:** Buku 12 Bab 9 untuk hasil bagi gelanggang. Buku 12 Bab 11 untuk teorema isomorfisme gelanggang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul siklik dan modul yang dibangkitkan</strong></summary>
+<summary><strong>C. Metode menghitung annihilator</strong></summary>
 
-**Brief:** Uji “Modul siklik dan modul yang dibangkitkan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menghitung ann(m): tentukan semua r ∈ R dengan rm = 0, lalu kenali ideal yang terbentuk.
+- **Cakupan:** Untuk M = ℤ/n dan m = [a], ann([a]) = {r ∈ ℤ : ra ≡ 0 mod n} = (n/gcd(a,n))ℤ.
+- **Kedalaman:** Pembaca menghitung ann([4]) dalam ℤ/10 sebagai {r : 4r ≡ 0 mod 10} = 5ℤ, lalu memeriksa dengan r = 5 dan r = 2.
+- **Istilah dan definisi:** Metode ini cepat untuk ℤ-modul; hasilnya langsung memberi orde elemen dalam grup siklik.
+- **Notasi:** gcd(a, n) menyatakan faktor persekutuan terbesar; ann([a]) menyatakan annihilator kelas a.
+- **Persamaan atau metode:** Hitung n/gcd(a, n) sebagai pembangkit ideal annihilator, lalu tuliskan ann([a]) dalam bentuk kelipatan.
+- **Asumsi dan batas:** Metode berlaku untuk ℤ/n; untuk modul lain annihilator harus dihitung dari definisi.
+- **Contoh penerapan:** Untuk [6] dalam ℤ/9, gcd(6, 9) = 3 sehingga ann([6]) = 3ℤ dan orde [6] adalah 3.
+- **Kesalahan umum:** Mengira annihilator dari elemen tak nol selalu nol; ann([4]) dalam ℤ/10 adalah 5ℤ, tidak nol.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk kriteria submodul yang menjamin ann(m) adalah ideal. Buku 11 Bab 5 untuk orde elemen dan subgrup siklik.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ/12 dan modul siklik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan semua submodul siklik dari ℤ/12 sebagai ℤ-modul, dan menyatakan isomorfismenya ke ℤ/d untuk setiap d.
+- **Cakupan:** Submodul siklik dari ℤ/12 adalah ⟨[d]⟩ untuk d | 12, dengan ⟨[d]⟩ ≅ ℤ/(12/d) karena orde [d] adalah 12/d.
+- **Kedalaman:** Pembaca menuliskan daftar: ⟨[1]⟩ = ℤ/12, ⟨[2]⟩ ≅ ℤ/6, ⟨[3]⟩ ≅ ℤ/4, ⟨[4]⟩ ≅ ℤ/3, dan ⟨[6]⟩ ≅ ℤ/2.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa modul siklik hingga selalu berbentuk ℤ/d, dan daftarnya memuat semua pembagi 12.
+- **Notasi:** ⟨[d]⟩ menyatakan submodul yang dibangkitkan [d]; orde elemen dinyatakan dengan ord.
+- **Persamaan atau metode:** Hitung orde [d] sebagai 12/gcd(d, 12), lalu gunakan isomorfisme modul siklik ke ℤ/orde.
+- **Asumsi dan batas:** Daftar ini berlaku untuk ℤ/12 saja; untuk modul lain submodul siklik tidak selalu berjumlah sama.
+- **Contoh penerapan:** Submodul ⟨[4]⟩ = {[0], [4], [8]} berbentuk ℤ/3 karena [4] memiliki orde 3.
+- **Kesalahan umum:** Mengira ⟨[2]⟩ sama dengan ⟨[4]⟩; yang pertama memuat 6 elemen, yang kedua hanya 3.
+- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik. Bab 2 buku ini, Subbab A untuk grup abelian sebagai ℤ-modul.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: annihilator bernilai R</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji kapan ann(m) = R, yaitu saat rm = 0 untuk semua r, dan menyimpulkan bahwa ini hanya terjadi bila m = 0.
+- **Cakupan:** Jika ann(m) = R, maka 1·m = 0, sehingga m = 0 karena R bersatuan dan modul unital.
+- **Kedalaman:** Pembaca memeriksa bahwa untuk m ≠ 0 dalam ℤ/12, ann(m) selalu sejati, dan Rm tidak sama dengan {0}.
+- **Istilah dan definisi:** Kasus ini memastikan bahwa annihilator penuh hanya dimiliki elemen nol, dan modul siklik ℤ/1 sebagai pengecualian.
+- **Notasi:** ann(m) = R menyatakan m dibunuh oleh seluruh gelanggang; 1 ∈ R menyatakan identitas.
+- **Persamaan atau metode:** Gunakan identitas 1 ∈ R untuk menurunkan m = 0 dari rm = 0 untuk semua r.
+- **Asumsi dan batas:** Argumen memerlukan identitas; pada gelanggang tanpa identitas, elemen tak nol bisa memiliki annihilator penuh.
+- **Contoh penerapan:** Di ℤ/1 = {0}, satu-satunya elemen adalah nol sehingga ann(0) = R, kasus degenerat yang sah.
+- **Kesalahan umum:** Mengira annihilator penuh berarti modul berukuran besar; ia justru menandakan elemen nol.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk konvensi unital. Bab 1 buku ini, Subbab A untuk definisi modul.
 
 </details>
 
@@ -19993,44 +20943,94 @@
 <details>
 <summary><strong>Bab 5: Modul bebas dan basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul bebas dan basis” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Modul bebas dan basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Modul bebas dan basis, sebagai modul yang dibangkitkan secara bebas linear, serta kontras dengan modul torsi yang tidak bebas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Modul bebas dan basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan apakah suatu modul bebas, menyebut basisnya, dan menunjukkan kegagalan kebebasan pada modul torsi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul bebas dan basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Basis dan modul bebas. Teori rank untuk gelanggang umum dibatasi pada pernyataan standar.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul bebas dan basis</strong></summary>
+<summary><strong>A. Definisi basis modul</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Modul bebas dan basis” dalam Modul atas Gelanggang.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan basis modul M sebagai himpunan B ⊆ M yang membangkitkan M dan bebas linear atas R.
+- **Cakupan:** Bebas linear berarti jika Σ rᵢbᵢ = 0 dengan bᵢ berbeda, maka semua rᵢ = 0; setiap elemen M memiliki representasi tunggal.
+- **Kedalaman:** Pembaca memeriksa bahwa {(1, 0), (0, 1)} adalah basis ℤ², sedangkan {(2, 0), (0, 3)} membangkitkan submodul sejati.
+- **Istilah dan definisi:** Basis memberi koordinat unik untuk setiap elemen modul, analog dengan basis ruang vektor di Buku 07 Bab 7.
+- **Notasi:** B menyatakan himpunan basis; Σ rᵢbᵢ menyatakan kombinasi linear dengan koefisien di R.
+- **Persamaan atau metode:** Periksa dua hal: B merentang M dan tidak ada kombinasi taknol yang menghasilkan nol.
+- **Asumsi dan batas:** Himpunan yang merentang belum tentu basis; bebas linear wajib dan sering gagal pada modul torsi.
+- **Contoh penerapan:** {(2, 0), (0, 3)} tidak merentang ℤ² karena (1, 0) tidak dapat ditulis sebagai kombinasi bilangan bulat dengan koefisien yang tepat.
+- **Kesalahan umum:** Mengira setiap himpunan pembangkit adalah basis; syarat bebas linear sering menentukan perbedaan itu.
+- **Keterkaitan:** Buku 07 Bab 7 untuk basis ruang vektor. Bab 2 buku ini, Subbab B untuk modul bebas R^n.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul bebas dan basis</strong></summary>
+<summary><strong>B. Modul bebas R^n dan rank</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul bebas dan basis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul bebas dan basis</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul bebas dan basis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul bebas dan basis</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul bebas dan basis” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa R^n memiliki basis standar {e₁, ⋯, eₙ} dan karena itu adalah modul bebas berpangkat n.
+- **Cakupan:** Setiap (a₁, ⋯, aₙ) ∈ R^n ditulis unik sebagai Σ aᵢeᵢ; ini menjelaskan bebasnya R^n.
+- **Kedalaman:** Pembaca menuliskan e₁ = (1, 0, 0) dan memeriksa bahwa koefisien dalam bentuk Σ aᵢeᵢ adalah unik.
+- **Istilah dan definisi:** Rank modul bebas adalah banyak elemen basis; untuk gelanggang komutatif tak nol rank didefinisikan dengan baik.
+- **Notasi:** eᵢ menyatakan vektor standar; rank R^n = n untuk gelanggang komutatif bersatuan tak nol.
+- **Persamaan atau metode:** Tulis setiap elemen dalam koordinat standar, lalu nyatakan bahwa koefisien itu tunggal.
+- **Asumsi dan batas:** Keunikan rank bergantung pada gelanggang; untuk beberapa gelanggang nonkomutatif rank modul bebas bisa tidak tunggal.
+- **Contoh penerapan:** ℤ³ memiliki rank 3 karena basis standarnya beranggota tiga elemen; ℤ³ tidak isomorfik dengan ℤ² sebagai ℤ-modul.
+- **Kesalahan umum:** Mengira semua modul bebas memiliki rank yang sama tanpa pemeriksaan; syaratnya gelanggang yang tepat.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Bab 15 buku ini, Subbab B untuk perbedaan rank dan dimensi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul bebas dan basis</strong></summary>
+<summary><strong>C. Metode memeriksa independensi</strong></summary>
 
-**Brief:** Uji “Modul bebas dan basis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur memeriksa apakah suatu himpunan elemen modul bebas linear, dengan menyelesaikan persamaan koefisien.
+- **Cakupan:** Tuliskan Σ rᵢbᵢ = 0 sebagai sistem atas R, cari semua solusi, dan periksa apakah satu-satunya solusi adalah nol.
+- **Kedalaman:** Pembaca memeriksa {(2, 3)} dalam ℤ²: 2·(2,3) = (4,6) ≠ 0 dan (2,3) bebas linear karena tidak ada r ≠ 0 dengan r(2,3) = 0.
+- **Istilah dan definisi:** Metode ini mirip Gauss pada ruang vektor, tetapi solusi bisa tidak unik jika R bukan lapangan.
+- **Notasi:** rᵢ ∈ R menyatakan koefisien; bᵢ menyatakan elemen basis calon.
+- **Persamaan atau metode:** Selesaikan sistem koefisien; jika ada solusi taknol, himpunan bergantung linear dan bukan basis.
+- **Asumsi dan batas:** Sistem di atas gelanggang tidak selalu dapat diselesaikan dengan eliminasi biasa; perlu kehati-hatian dengan pembagi.
+- **Contoh penerapan:** Untuk {(2, 0), (0, 2)} dalam ℤ², r₁(2, 0) + r₂(0, 2) = (2r₁, 2r₂) = 0 hanya jika r₁ = r₂ = 0, sehingga himpunan itu bebas linear tetapi tidak merentang ℤ².
+- **Kesalahan umum:** Mengira independensi linear sama dengan ketidaksamaan elemen; pemeriksaan harus mencakup semua kombinasi bilangan.
+- **Keterkaitan:** Buku 07 Bab 6 untuk kebebasan dan ketergantungan linear. Bab 4 buku ini, Subbab A untuk submodul yang dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ² dan ℤ/2 sebagai modul</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan ℤ² yang bebas dengan ℤ/2 yang tidak bebas, dan menjelaskan mengapa perbedaan itu muncul.
+- **Cakupan:** ℤ² memiliki basis {(1, 0), (0, 1)}, tetapi ℤ/2 tidak bebas karena 2·[1] = [0] dengan koefisien 2 ≠ 0.
+- **Kedalaman:** Pembaca memeriksa bahwa ℤ/2 bukan bebas dengan menunjukkan bahwa setiap pembangkit tunggal bergantung pada dirinya sendiri atas ℤ.
+- **Istilah dan definisi:** Perbedaan ini memperlihatkan bahwa modul torsi tidak bebas, sedangkan modul bebas tidak memiliki elemen torsi tak nol.
+- **Notasi:** [1] menyatakan kelas 1 dalam ℤ/2; 2·[1] = 0 menyatakan relasi torsi.
+- **Persamaan atau metode:** Cari koefisien taknol yang membuat kombinasi bernilai nol, lalu tunjukkan bahwa tidak ada basis.
+- **Asumsi dan batas:** Argumen memanfaatkan bahwa 2 ≠ 0 di ℤ; di ℤ/2 relasi ini memberi ketergantungan linear.
+- **Contoh penerapan:** Dalam ℤ/2, himpunan {[1]} membangkitkan modul tetapi bergantung linear karena 2·[1] = 0.
+- **Kesalahan umum:** Mengira ℤ/2 bebas karena hanya memiliki dua elemen; jumlah elemen tidak menentukan kebebasan.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk torsi. Bab 13 buku ini, Subbab D untuk ℤ ⊕ ℤ/4.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ℚ sebagai ℤ-modul tidak bebas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℚ sebagai ℤ-modul tidak memiliki basis, meskipun setiap elemen tak nol memiliki sifat tertentu.
+- **Cakupan:** Untuk a = p/q dan b = r/s di ℚ dengan p, r ≠ 0, berlaku (qr)·a − (ps)·b = pr − pr = 0 dengan koefisien bulat taknol.
+- **Kedalaman:** Pembaca menunjukkan bahwa dua elemen rasional selalu bergantung linear atas ℤ, sehingga basis berisi paling banyak satu elemen.
+- **Istilah dan definisi:** Jika basis tunggal {b} ada, maka ℚ = ℤb yang tidak mungkin karena ℤb hanya memuat kelipatan bulat dari b.
+- **Notasi:** a, b ∈ ℚ tak nol menyatakan elemen rasional sembarang; ℤb menyatakan submodul siklik yang dibangkitkan b.
+- **Persamaan atau metode:** Tunjukkan bahwa tidak ada basis dengan dua elemen dan tidak ada basis tunggal, karena setiap pembangkit ℤb terlalu kecil.
+- **Asumsi dan batas:** Argumen ini khusus untuk ℤ-modul ℚ; untuk ℚ sebagai ℚ-ruang vektor basis tunggal {1} sudah cukup.
+- **Contoh penerapan:** ℚ ≠ ℤ·(1/2) karena 1/3 ∉ ℤ·(1/2); pembangkit tunggal yang lebih besar juga tidak cukup.
+- **Kesalahan umum:** Mengira ℚ punya basis {1}; itu basis ℚ atas ℚ, bukan atas ℤ.
+- **Keterkaitan:** Bab 2 buku ini, Subbab E untuk ℚ sebagai ℤ-modul. Bab 13 buku ini, Subbab E untuk ℚ torsi-bebas tetapi tidak bebas.
 
 </details>
 
@@ -20039,44 +21039,94 @@
 <details>
 <summary><strong>Bab 6: Modul hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul hasil bagi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Modul hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Modul hasil bagi M/N, yaitu hasil bagi modul oleh submodul, dan teorema isomorfisme yang menghubungkannya dengan homomorfisme.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Modul hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat membentuk M/N, menghitung kelas koset, dan menerapkan teorema isomorfisme pertama untuk modul.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul hasil bagi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Modul hasil bagi dan isomorfisme pertama. Homomorfisme umum dibahas di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul hasil bagi</strong></summary>
+<summary><strong>A. Definisi modul hasil bagi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Modul hasil bagi” pada Modul atas Gelanggang.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M/N sebagai himpunan kelas koset m + N dengan penjumlahan (m + N) + (m' + N) = (m + m') + N dan aksi r(m + N) = rm + N.
+- **Cakupan:** Operasi pada M/N terdefinisi dengan baik karena N adalah submodul, sehingga perubahan wakil tidak mengubah hasil.
+- **Kedalaman:** Pembaca menghitung ℤ/12 / ⟨[3]⟩ dan menemukan tiga kelas, masing-masing berisi empat elemen.
+- **Istilah dan definisi:** Hasil bagi M/N mewarisi aksioma modul dari M; pemeriksaan utamanya adalah keterdefinisian operasi.
+- **Notasi:** m + N menyatakan kelas koset; M/N menyatakan modul hasil bagi.
+- **Persamaan atau metode:** Ambil dua wakil berbeda m + n dan m, periksa bahwa hasil penjumlahan dan aksi tidak berubah pada kelas.
+- **Asumsi dan batas:** Hasil bagi M/N hanya bermakna bila N submodul; jika N hanya subgrup, aksi skalar tidak terdefinisi dengan baik.
+- **Contoh penerapan:** Di ℤ², kelas (1,0) + ⟨(2,0)⟩ memiliki wakil (3,0), dan penjumlahan dengannya tidak mengubah kelas.
+- **Kesalahan umum:** Mengira M/N hanya ada untuk M berhingga; hasil bagi terdefinisi untuk setiap submodul N.
+- **Keterkaitan:** Buku 11 Bab 7 untuk koset grup. Buku 12 Bab 9 untuk hasil bagi gelanggang oleh ideal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul hasil bagi</strong></summary>
+<summary><strong>B. Teorema isomorfisme pertama untuk modul</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul hasil bagi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul hasil bagi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul hasil bagi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul hasil bagi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul hasil bagi” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa untuk homomorfisme φ: M → M', M/ker φ ≅ im φ sebagai R-modul.
+- **Cakupan:** Pemetaan φ̄(m + ker φ) = φ(m) terdefinisi dengan baik, injektif, dan surjektif ke im φ.
+- **Kedalaman:** Pembaca memeriksa bahwa φ̄ adalah homomorfisme modul dengan menunjukkan rφ̄(m + ker φ) = φ̄(r(m + ker φ)).
+- **Istilah dan definisi:** Teorema ini adalah alat utama untuk mengenali hasil bagi; ia dipakai berulang dalam pembuktian struktur di Bab 12.
+- **Notasi:** ker φ menyatakan kernel; im φ menyatakan citra; φ̄ menyatakan pemetaan terinduksi.
+- **Persamaan atau metode:** Tunjukkan keterdefinisian, injektivitas dari ker, surjektivitas dari citra, dan kompatibilitas dengan aksi skalar.
+- **Asumsi dan batas:** Teorema berlaku untuk R-modul; untuk grup atau gelanggang digunakan versi dengan struktur yang sesuai.
+- **Contoh penerapan:** Untuk φ: ℤ → ℤ/n, φ(a) = [a], kernel nℤ dan im φ = ℤ/n, sehingga ℤ/nℤ ≅ ℤ/n.
+- **Kesalahan umum:** Mengira teorema hanya memberi isomorfisme grup; isomorfisme modul juga harus mempertahankan aksi skalar.
+- **Keterkaitan:** Buku 11 Bab 12 untuk teorema isomorfisme pertama grup. Buku 12 Bab 11 untuk versi gelanggang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul hasil bagi</strong></summary>
+<summary><strong>C. Korespondensi submodul pada hasil bagi</strong></summary>
 
-**Brief:** Uji “Modul hasil bagi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa submodul M/N berkorespondensi satu-satu dengan submodul M yang memuat N.
+- **Cakupan:** Pemetaan L ↦ L/N dari submodul L ⊇ N ke submodul M/N adalah bijeksi dengan invers X ↦ π⁻¹(X).
+- **Kedalaman:** Pembaca menggunakan korespondensi ini untuk mencacah submodul ℤ/12 dengan memasangkan setiap pembagi 12 dengan satu submodul.
+- **Istilah dan definisi:** Korespondensi ini menghubungkan struktur hasil bagi dengan kisi submodul M, dan menjadi alat hitung yang kuat.
+- **Notasi:** π: M → M/N menyatakan proyeksi kanonik; L/N menyatakan kelas dari L.
+- **Persamaan atau metode:** Periksa π(L) = L/N, lalu tunjukkan π⁻¹(π(L)) = L karena L memuat N.
+- **Asumsi dan batas:** Korespondensi hanya untuk submodul yang memuat N; submodul yang tidak memuat N tidak tercakup.
+- **Contoh penerapan:** Submodul ℤ/12 berkorespondensi dengan submodul ℤ yang memuat 12ℤ, sehingga jumlahnya sama dengan banyak pembagi 12, yaitu 6.
+- **Kesalahan umum:** Mengira semua submodul M/N berasal dari submodul M yang sembarang; syarat memuat N wajib.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk definisi submodul. Bab 4 buku ini, Subbab E untuk ℤ/1.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ² dan hasil bagi dengan submodul</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung M = ℤ² dengan N = ⟨(2,0)⟩ dan menunjukkan ℤ²/N ≅ ℤ/2 ⊕ ℤ.
+- **Cakupan:** Pemetaan (a, b) ↦ (a mod 2, b) dari ℤ² ke ℤ/2 ⊕ ℤ memiliki kernel ⟨(2,0)⟩ dan surjektif, sehingga teorema isomorfisme berlaku.
+- **Kedalaman:** Pembaca menghitung (1, 0) + N dan menunjukkan bahwa kelas (1,0) memiliki orde 2 di ℤ²/N.
+- **Istilah dan definisi:** Contoh ini memperlihatkan hasil bagi modul bebas dapat mengandung torsi, sehingga hasil bagi tidak selalu bebas.
+- **Notasi:** (a mod 2, b) menyatakan pemetaan koordinat; ℤ/2 ⊕ ℤ menyatakan jumlah langsung.
+- **Persamaan atau metode:** Hitung kernel pemetaan, buktikan surjektivitas, lalu terapkan teorema isomorfisme pertama.
+- **Asumsi dan batas:** Pemetaan harus dicek sebagai homomorfisme modul; pemetaan yang hanya sebagai grup tidak selalu cukup.
+- **Contoh penerapan:** Untuk (3, 5), pemetaan memberi (1, 5); kelas (3, 5) + N = (1, 5) + N, sehingga kedua wakil berada di kelas yang sama.
+- **Kesalahan umum:** Mengira ℤ²/⟨(2,0)⟩ ≅ ℤ² karena hasil bagi mengecilkan hanya satu sumbu; torsi muncul di ℤ/2.
+- **Keterkaitan:** Bab 8 buku ini, Subbab D untuk ℤ/6 sebagai jumlah langsung. Bab 9 buku ini, Subbab D untuk hasil bagi dengan dua relasi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: N = 0 dan N = M</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji hasil bagi pada dua submodul ekstrem: N = {0} memberi M/{0} ≅ M, dan N = M memberi M/M = {0}.
+- **Cakupan:** Pemetaan m ↦ m + {0} adalah isomorfisme M → M/{0}, dan setiap m + M = M sehingga M/M hanya memuat satu kelas.
+- **Kedalaman:** Pembaca memeriksa dua kasus ekstrem pada ℤ/6 dan menyimpulkan bahwa M/{0} = ℤ/6 serta ℤ/6 / ℤ/6 = {0}.
+- **Istilah dan definisi:** Kasus ekstrem ini memberi batas pemeriksaan: setiap hasil bagi berada di antara M dan {0} dalam kisi submodul.
+- **Notasi:** {0} menyatakan submodul nol; M/M menyatakan hasil bagi trivial.
+- **Persamaan atau metode:** Substitusikan N = {0} atau N = M ke definisi kelas koset dan hitung jumlah kelas.
+- **Asumsi dan batas:** Pada M = {0}, hasil bagi dengan submodul apa pun juga {0}; kasus ini tidak memberi informasi baru.
+- **Contoh penerapan:** Untuk M = ℤ/6 dan N = {0}, M/N memuat enam kelas, sedangkan N = M memberi satu kelas.
+- **Kesalahan umum:** Mengira M/N selalu tidak nol bila N nontrivial; hasil bagi bisa nol bila N = M.
+- **Keterkaitan:** Bab 3 buku ini, Subbab E untuk kasus submodul trivial. Bab 5 buku ini, Subbab A untuk basis dan modul bebas.
 
 </details>
 
@@ -20085,44 +21135,94 @@
 <details>
 <summary><strong>Bab 7: Homomorfisme modul dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme modul dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme modul dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Homomorfisme modul sebagai pemetaan yang mempertahankan penjumlahan dan aksi skalar, serta kernel dan citra sebagai submodul.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme modul dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat membuktikan bahwa suatu pemetaan adalah homomorfisme modul, menghitung kernelnya, dan menentukan injektivitas atau surjektivitasnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme modul dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Homomorfisme modul, kernel, citra, dan sifat injektif serta surjektif. Teorema isomorfisme pertama dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Homomorfisme modul dan kernel</strong></summary>
+<summary><strong>A. Definisi homomorfisme modul</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Homomorfisme modul dan kernel” dalam Modul atas Gelanggang dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan φ: M → N sebagai homomorfisme R-modul bila φ(m + n) = φ(m) + φ(n) dan φ(rm) = rφ(m).
+- **Cakupan:** Syarat kedua mencakup aksi skalar; homomorfisme grup yang gagal mempertahankan aksi tidak termasuk homomorfisme modul.
+- **Kedalaman:** Pembaca memeriksa bahwa φ(a) = 3a dari ℤ ke ℤ adalah homomorfisme modul, karena 3(a + b) = 3a + 3b dan 3(ra) = r(3a).
+- **Istilah dan definisi:** Homomorfisme adalah pemetaan yang menyimpan struktur modul; ia menjadi bahasa utama untuk membandingkan modul.
+- **Notasi:** φ: M → N menyatakan pemetaan; rφ(m) menyatakan aksi r pada hasil pemetaan.
+- **Persamaan atau metode:** Periksa dua syarat secara terpisah: penjumlahan dan aksi skalar. Keduanya harus benar untuk semua elemen.
+- **Asumsi dan batas:** Pemetaan yang hanya memenuhi syarat penjumlahan tetapi tidak aksi skalar bukan homomorfisme modul.
+- **Contoh penerapan:** φ(a) = a² dari ℤ ke ℤ tidak homomorfisme karena φ(a + b) ≠ φ(a) + φ(b) untuk a = b = 1.
+- **Kesalahan umum:** Mengira setiap homomorfisme grup antara modul otomatis homomorfisme modul; aksi skalar harus dicek.
+- **Keterkaitan:** Buku 11 Bab 10 untuk homomorfisme grup. Buku 12 Bab 10 untuk homomorfisme gelanggang.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Homomorfisme modul dan kernel</strong></summary>
+<summary><strong>B. Kernel dan citra sebagai submodul</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Homomorfisme modul dan kernel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Homomorfisme modul dan kernel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Homomorfisme modul dan kernel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Homomorfisme modul dan kernel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Homomorfisme modul dan kernel” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa ker φ = {m ∈ M : φ(m) = 0} adalah submodul M, dan im φ = φ(M) adalah submodul N.
+- **Cakupan:** Untuk m, n ∈ ker φ dan r ∈ R, φ(rm − n) = rφ(m) − φ(n) = 0 sehingga ker φ adalah submodul.
+- **Kedalaman:** Pembaca menghitung kernel dan citra φ: ℤ² → ℤ, (a, b) ↦ a − b, dan menemukan ker φ = ℤ(1,1), im φ = ℤ.
+- **Istilah dan definisi:** Kedua himpunan ini adalah submodul, dan keduanya menentukan informasi tentang injektivitas serta surjektivitas.
+- **Notasi:** ker φ menyatakan kernel; im φ menyatakan citra; (a, b) menyatakan elemen ℤ².
+- **Persamaan atau metode:** Hitung φ(rm − n) untuk elemen sembarang dan gunakan linearitas untuk memperoleh nol.
+- **Asumsi dan batas:** Kernel tidak selalu sama dengan {0}; homomorfisme dengan kernel nontrivial tidak injektif.
+- **Contoh penerapan:** Untuk φ(a, b) = a − b, kernel memuat (1, 1) karena 1 − 1 = 0, dan citra adalah semua bilangan bulat.
+- **Kesalahan umum:** Mengira citra selalu sama dengan N; homomorfisme dapat tidak surjektif.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk definisi submodul. Bab 6 buku ini, Subbab B untuk teorema isomorfisme pertama.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Homomorfisme modul dan kernel</strong></summary>
+<summary><strong>C. Injektivitas dan surjektivitas</strong></summary>
 
-**Brief:** Uji “Homomorfisme modul dan kernel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa φ injektif jika dan hanya jika ker φ = {0}, dan φ surjektif jika dan hanya jika im φ = N.
+- **Cakupan:** Jika φ(m) = φ(n), maka φ(m − n) = 0, sehingga m − n ∈ ker φ dan kernel nol memberi m = n.
+- **Kedalaman:** Pembaca menggunakan kriteria ini pada φ: ℤ → ℤ, a ↦ 2a, yang injektif tetapi tidak surjektif karena 1 ∉ im φ.
+- **Istilah dan definisi:** Kriteria kernel nol mengurangi pemeriksaan injektivitas menjadi pemeriksaan satu himpunan, yaitu kernel.
+- **Notasi:** ker φ = {0} menyatakan injektivitas; im φ = N menyatakan surjektivitas.
+- **Persamaan atau metode:** Tulis φ(m) = φ(n) sebagai φ(m − n) = 0, lalu gunakan kernel untuk menyimpulkan m − n = 0.
+- **Asumsi dan batas:** Kriteria kernel nol hanya untuk homomorfisme; pemetaan umum bisa injektif tanpa kernel nol.
+- **Contoh penerapan:** Untuk φ(a) = 2a, kernel adalah {0} sehingga injektif; citra 2ℤ bukan ℤ sehingga tidak surjektif.
+- **Kesalahan umum:** Mengira injektif dan surjektif selalu bersamaan; keduanya independen untuk modul umum.
+- **Keterkaitan:** Buku 11 Bab 10 untuk kernel grup. Buku 07 Bab 14 untuk injektivitas transformasi linear.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh perkalian dengan n dan proyeksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menganalisis perkalian dengan n: ℤ → ℤ dan proyeksi ℤ → ℤ/n sebagai homomorfisme modul dengan kernel yang berbeda.
+- **Cakupan:** Perkalian m_n: a ↦ na injektif untuk n ≠ 0 dan tidak surjektif untuk |n| > 1; proyeksi π: ℤ → ℤ/n surjektif dengan kernel nℤ.
+- **Kedalaman:** Pembaca menghitung kernel dan citra kedua pemetaan untuk n = 6 dan memeriksa bahwa ℤ/ker π ≅ ℤ/6 melalui teorema isomorfisme pertama.
+- **Istilah dan definisi:** Kedua contoh ini menunjukkan mengapa kernel menjadi ukuran seberapa jauh homomorfisme tidak injektif.
+- **Notasi:** m_n menyatakan perkalian dengan n; π menyatakan proyeksi kanonik.
+- **Persamaan atau metode:** Hitung kernel dengan syarat na = 0 atau a ≡ 0 mod n, lalu cek surjektivitas dari citra.
+- **Asumsi dan batas:** Perkalian dengan 0 bukan injektif; ia memetakan semua elemen ke nol, sehingga kernel = ℤ.
+- **Contoh penerapan:** Untuk n = 6, kernel dari m_6 adalah {0} sedangkan kernel dari π adalah 6ℤ, sehingga keduanya berbeda.
+- **Kesalahan umum:** Mengira perkalian dengan n selalu surjektif karena n adalah bilangan bulat; hanya ±1 yang memberi surjektivitas.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk hasil bagi ℤ² dengan submodul. Bab 4 buku ini, Subbab D untuk modul siklik ℤ/12.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pemetaan nol dan identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji dua homomorfisme ekstrem: pemetaan nol dan identitas, untuk menyoroti kasus kernel dan citra paling sederhana.
+- **Cakupan:** Pemetaan nol memiliki kernel M dan citra {0}; identitas id_M memiliki kernel {0} dan citra M, sehingga keduanya bijektif hanya bila M = {0} atau M sendiri.
+- **Kedalaman:** Pembaca memeriksa bahwa pemetaan nol adalah homomorfisme untuk setiap pasangan M dan N, dan menghitung kernelnya.
+- **Istilah dan definisi:** Kasus ini memberi batas konseptual: homomorfisme nol selalu ada, tetapi hampir selalu tidak injektif.
+- **Notasi:** 0: M → N menyatakan pemetaan nol; id_M menyatakan identitas pada M.
+- **Persamaan atau metode:** Tulis kernel dan citra untuk setiap kasus, lalu bandingkan dengan syarat injektif dan surjektif.
+- **Asumsi dan batas:** Pemetaan nol injektif hanya bila M = {0}; kasus ini perlu dicatat sebagai pengecualian.
+- **Contoh penerapan:** Untuk M = ℤ/6, pemetaan nol ke ℤ memiliki kernel penuh ℤ/6 sehingga tidak injektif.
+- **Kesalahan umum:** Mengira identitas selalu bijektif tanpa pemeriksaan; identitas bijektif secara trivial, tetapi kernel dan citra tetap perlu ditulis.
+- **Keterkaitan:** Bab 3 buku ini, Subbab E untuk kasus submodul trivial. Bab 6 buku ini, Subbab E untuk kasus N = 0 dan N = M.
 
 </details>
 
@@ -20131,44 +21231,94 @@
 <details>
 <summary><strong>Bab 8: Produk langsung dan jumlah langsung</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Produk langsung dan jumlah langsung” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Produk langsung dan jumlah langsung” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Produk langsung dan jumlah langsung modul, yaitu cara memecah modul menjadi bagian yang saling bebas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Produk langsung dan jumlah langsung” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat membedakan jumlah langsung internal dan eksternal, serta membuktikan bahwa suatu modul adalah jumlah langsung dari dua submodul.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Produk langsung dan jumlah langsung” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Jumlah langsung dua atau berhingga submodul dan produk langsung eksternal. Jumlah langsung tak hingga disinggung sebagai batas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Produk langsung dan jumlah langsung</strong></summary>
+<summary><strong>A. Jumlah langsung internal</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Produk langsung dan jumlah langsung” dalam Modul atas Gelanggang; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M = N₁ ⊕ N₂ sebagai jumlah langsung internal bila N₁ + N₂ = M dan N₁ ∩ N₂ = {0}.
+- **Cakupan:** Syarat N₁ ∩ N₂ = {0} menjamin setiap elemen M ditulis secara unik sebagai n₁ + n₂ dengan n₁ ∈ N₁ dan n₂ ∈ N₂.
+- **Kedalaman:** Pembaca memeriksa bahwa ℤ² = ℤ(1,0) ⊕ ℤ(0,1), karena setiap (a, b) ditulis unik sebagai a(1,0) + b(0,1).
+- **Istilah dan definisi:** Jumlah langsung memberi dekomposisi modul yang paling bersih, mirip dekomposisi ruang vektor menjadi subruang yang saling lepas.
+- **Notasi:** N₁ ⊕ N₂ menyatakan jumlah langsung; N₁ + N₂ menyatakan himpunan jumlah elemen.
+- **Persamaan atau metode:** Periksa dua syarat: penjumlahan membangkitkan M dan irisan hanya memuat nol, lalu tulis representasi unik.
+- **Asumsi dan batas:** Jumlah N₁ + N₂ tanpa syarat irisan belum berarti jumlah langsung; irisan nol wajib.
+- **Contoh penerapan:** Di ℤ/6, ⟨[2]⟩ ∩ ⟨[3]⟩ = {0} dan ⟨[2]⟩ + ⟨[3]⟩ = ℤ/6, sehingga ℤ/6 = ⟨[2]⟩ ⊕ ⟨[3]⟩.
+- **Kesalahan umum:** Mengira jumlah langsung dapat dibentuk dari sembarang dua submodul; irisan harus nol.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk submodul. Bab 5 buku ini, Subbab A untuk basis dan representasi unik.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Produk langsung dan jumlah langsung</strong></summary>
+<summary><strong>B. Produk langsung eksternal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Produk langsung dan jumlah langsung” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Produk langsung dan jumlah langsung</strong></summary>
-
-**Brief:** Susun alur metode untuk “Produk langsung dan jumlah langsung”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Produk langsung dan jumlah langsung</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Produk langsung dan jumlah langsung” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan produk langsung eksternal M₁ × M₂ dengan penjumlahan dan aksi komponen demi komponen.
+- **Cakupan:** M₁ × M₂ adalah modul atas R dengan r(m₁, m₂) = (rm₁, rm₂), dan memuat submodul M₁ × {0} serta {0} × M₂.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ × ℤ/2 adalah modul atas ℤ dan memuat submodul ℤ × {0} yang isomorfik dengan ℤ.
+- **Istilah dan definisi:** Produk eksternal menghasilkan modul baru dari modul lama; jumlah langsung internal kemudian menjadi representasinya.
+- **Notasi:** M₁ × M₂ menyatakan produk eksternal; (m₁, m₂) menyatakan pasangan elemen.
+- **Persamaan atau metode:** Definisikan operasi komponen demi komponen, lalu periksa aksioma modul pada setiap komponen.
+- **Asumsi dan batas:** Produk eksternal bukan jumlah langsung internal kecuali kedua komponen dianggap submodul dari modul yang sama.
+- **Contoh penerapan:** Untuk ℤ × ℤ/2, unsur (0, 1) memiliki orde 2 dan memenuhi 2·(0,1) = (0, 0).
+- **Kesalahan umum:** Mengira produk langsung eksternal sama dengan irisan; ia adalah konstruksi himpunan pasangan.
+- **Keterkaitan:** Buku 11 Bab 13 untuk produk langsung grup. Bab 5 buku ini, Subbab B untuk R^n sebagai produk langsung modul bebas.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Produk langsung dan jumlah langsung</strong></summary>
+<summary><strong>C. Syarat jumlah langsung dua submodul</strong></summary>
 
-**Brief:** Uji “Produk langsung dan jumlah langsung” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa M = N₁ ⊕ N₂ jika dan hanya jika setiap m ∈ M ditulis unik sebagai n₁ + n₂.
+- **Cakupan:** Jika m = n₁ + n₂ = n₁' + n₂', maka n₁ − n₁' = n₂' − n₂ berada di N₁ ∩ N₂ = {0}, sehingga keduanya sama.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ(1,1) ⊕ ℤ(1,−1) adalah jumlah langsung dengan indeks 2 di ℤ², sehingga bukan seluruh ℤ².
+- **Istilah dan definisi:** Kriteria representasi unik sering lebih mudah diperiksa daripada syarat irisan, terutama pada modul hasil bagi.
+- **Notasi:** n₁, n₂ menyatakan komponen; representasi unik menyatakan tidak ada pilihan lain.
+- **Persamaan atau metode:** Ambil dua representasi dari m yang sama, kurangkan, dan tunjukkan bahwa selisihnya berada di irisan.
+- **Asumsi dan batas:** Pada ℤ(1,1) ⊕ ℤ(1,−1), indeks 2 berarti penjumlahan tidak mencakup seluruh ℤ²; kriteria jumlah langsung tidak memberi ℤ².
+- **Contoh penerapan:** Untuk ℤ(1,1) + ℤ(1,−1), (1, 0) = ½((1,1) + (1,−1)) tidak berada di ℤ-kombinasi bulat, sehingga bukan ℤ².
+- **Kesalahan umum:** Mengira representasi unik hanya perlu diperiksa untuk elemen nol; ia berlaku untuk seluruh modul.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk modul bebas R^n. Bab 3 buku ini, Subbab A untuk submodul.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ/6 sebagai jumlah langsung</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤ/6 ≅ ℤ/2 ⊕ ℤ/3 sebagai ℤ-modul, dan menyebut pemetaan isomorfisme eksplisit.
+- **Cakupan:** Pemetaan [a] ↦ ([a]₂, [a]₃) dari ℤ/6 ke ℤ/2 ⊕ ℤ/3 adalah homomorfisme bijektif karena 2 dan 3 saling prima.
+- **Kedalaman:** Pembaca menghitung [1] ↦ ([1], [1]), [2] ↦ ([0], [2]), dan [3] ↦ ([1], [0]) untuk memeriksa bijektivitas.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa dekomposisi jumlah langsung mengikuti faktorisasi prima orde modul.
+- **Notasi:** [a]₂ dan [a]₃ menyatakan kelas modulo 2 dan 3; ℤ/2 ⊕ ℤ/3 menyatakan jumlah langsung eksternal.
+- **Persamaan atau metode:** Periksa pemetaan homomorfisme, lalu tunjukkan kernel nol dan jumlah elemen kedua sisi sama.
+- **Asumsi dan batas:** Teorema Tiongkok sisa menjamin isomorfisme ini hanya bila faktor-faktornya saling prima.
+- **Contoh penerapan:** Untuk ℤ/4, dekomposisi serupa tidak ada karena 4 bukan produk bilangan prima berbeda.
+- **Kesalahan umum:** Mengira ℤ/6 ≅ ℤ/2 ⊕ ℤ/2 ⊕ ℤ/3; jumlah komponen hanya dua karena faktorisasi 6 = 2·3.
+- **Keterkaitan:** Buku 11 Bab 13 untuk produk langsung grup. Buku 13 Bab 4 untuk algoritma pembagian bilangan bulat.
+
+</details>
+
+<details>
+<summary><strong>E. Jumlah langsung tak hingga dan batas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan jumlah langsung ⊕ᵢ Mᵢ dari produk ∏ᵢ Mᵢ bila indeksnya tak hingga, dan menyebut batasnya.
+- **Cakupan:** Jumlah langsung ⊕ᵢ Mᵢ memuat elemen dengan hanya berhingga komponen tak nol; produk ∏ᵢ Mᵢ memuat semua barisan.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ^(ℕ) ⊊ ℤ^ℕ dengan memberi barisan (1, 1, 1, ⋯) yang tidak berada di jumlah langsung.
+- **Istilah dan definisi:** Batas ini penting karena banyak teorema pada bab ini berlaku hanya untuk jumlah berhingga.
+- **Notasi:** ℤ^(ℕ) menyatakan jumlah langsung; ℤ^ℕ menyatakan produk, yaitu semua barisan bilangan bulat.
+- **Persamaan atau metode:** Bandingkan supportnya: jumlah langsung memuat barisan berhingga-support, sedangkan produk memuat semua barisan.
+- **Asumsi dan batas:** Teorema jumlah langsung berhingga tidak otomatis berlaku untuk jumlah tak hingga; perlu asumsi tambahan.
+- **Contoh penerapan:** Barisan (1, 1, 1, ⋯) berada di ℤ^ℕ tetapi tidak di ℤ^(ℕ), karena komponen tak nolnya tak berhingga.
+- **Kesalahan umum:** Mengira jumlah langsung dan produk selalu sama untuk indeks tak hingga; perbedaan ini muncul tepat di sini.
+- **Keterkaitan:** Buku 11 Bab 13 untuk produk langsung hingga. Buku 18 Bab 6 untuk sifat universal sebagai pembanding konstruksi produk.
 
 </details>
 
@@ -20177,44 +21327,94 @@
 <details>
 <summary><strong>Bab 9: Modul hingga dibangkitkan dan relasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul hingga dibangkitkan dan relasi” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul hingga dibangkitkan dan relasi” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Modul hingga dibangkitkan, yaitu modul yang memiliki himpunan pembangkit berhingga, serta presentasi melalui relasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul hingga dibangkitkan dan relasi” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat menulis presentasi suatu modul hingga dibangkitkan dan menghitung hasil bagi R^n oleh relasi tertentu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul hingga dibangkitkan dan relasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Modul hingga dibangkitkan dan presentasi dengan relasi linear. Teorema struktur lengkap dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul hingga dibangkitkan dan relasi</strong></summary>
+<summary><strong>A. Definisi modul hingga dibangkitkan</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Modul hingga dibangkitkan dan relasi” dalam Modul atas Gelanggang. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M hingga dibangkitkan bila ada himpunan berhingga {m₁, ⋯, mₙ} sehingga M = Rm₁ + ⋯ + Rmₙ.
+- **Cakupan:** Setiap modul siklik adalah hingga dibangkitkan; sebaliknya, modul hingga dibangkitkan bisa memerlukan lebih dari satu pembangkit.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ² hingga dibangkitkan oleh {(1,0), (0,1)}, dan ℤ/6 ⊕ ℤ/10 hingga dibangkitkan oleh dua elemen.
+- **Istilah dan definisi:** Konsep ini membuat modul berhingga pembangkit dapat dianalisis secara komputasional.
+- **Notasi:** m₁, ⋯, mₙ menyatakan pembangkit; Rmᵢ menyatakan submodul siklik.
+- **Persamaan atau metode:** Tulis M sebagai jumlah submodul siklik, lalu cek bahwa jumlah itu sama dengan M.
+- **Asumsi dan batas:** Modul R^ℕ tidak hingga dibangkitkan atas ℤ; pembangkit berhingga tidak selalu tersedia.
+- **Contoh penerapan:** Untuk ℤ/6 ⊕ ℤ/10, pembangkit (1, 0) dan (0, 1) membangkitkan seluruh modul.
+- **Kesalahan umum:** Mengira modul tak hingga tidak pernah hingga dibangkitkan; ℤ² adalah contoh tak hingga yang hingga dibangkitkan.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk submodul yang dibangkitkan. Bab 4 buku ini, Subbab B untuk modul siklik.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul hingga dibangkitkan dan relasi</strong></summary>
+<summary><strong>B. Presentasi dan relasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul hingga dibangkitkan dan relasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul hingga dibangkitkan dan relasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul hingga dibangkitkan dan relasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul hingga dibangkitkan dan relasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul hingga dibangkitkan dan relasi” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan presentasi M ≅ R^n / K, dengan K submodul R^n yang dibangkitkan oleh relasi antar pembangkit.
+- **Cakupan:** Jika π: R^n → M memetakan basis standar ke pembangkit, maka ker π = K dan M ≅ R^n / K.
+- **Kedalaman:** Pembaca menulis ℤ/6 sebagai ℤ / ⟨6⟩ dengan satu pembangkit dan satu relasi 6e = 0.
+- **Istilah dan definisi:** Presentasi memberi cara kompak mengkodekan modul dengan pembangkit dan relasinya.
+- **Notasi:** K menyatakan submodul relasi; ⟨6⟩ menyatakan ideal yang dibangkitkan 6.
+- **Persamaan atau metode:** Tentukan pembangkit e₁, ⋯, eₙ, lalu cari semua relasi linear yang memetakan ke nol.
+- **Asumsi dan batas:** Presentasi tidak tunggal; dua presentasi berbeda bisa menghasilkan modul isomorfik yang sama.
+- **Contoh penerapan:** Untuk ℤ/6, pemetaan ℤ → ℤ/6 dengan kernel 6ℤ memberi presentasi ℤ/6 ≅ ℤ/⟨6⟩.
+- **Kesalahan umum:** Mengira presentasi selalu memuat jumlah relasi sama dengan jumlah pembangkit; banyak relasi dapat ada.
+- **Keterkaitan:** Buku 11 Bab 14 untuk presentasi grup dan generator-relasi. Bab 12 buku ini, Subbab C untuk matriks relasi dan faktor invarian.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul hingga dibangkitkan dan relasi</strong></summary>
+<summary><strong>C. Matriks relasi dan metode presentasi</strong></summary>
 
-**Brief:** Uji “Modul hingga dibangkitkan dan relasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur: tulis setiap relasi sebagai baris matriks atas R, sehingga M ≅ R^n / baris relasi.
+- **Cakupan:** Matriks relasi A dengan m baris dan n kolom memberi presentasi M ≅ R^n / rowspace(A) dengan R^n sebagai pembangkit.
+- **Kedalaman:** Pembaca mengubah relasi 2x + 3y = 0 dan 5y = 0 menjadi matriks [2 3; 0 5] sebagai presentasi modul.
+- **Istilah dan definisi:** Metode matriks ini menghubungkan teori modul dengan eliminasi dan operasi baris di gelanggang.
+- **Notasi:** A menyatakan matriks relasi; rowspace(A) menyatakan submodul yang dibangkitkan baris A.
+- **Persamaan atau metode:** Tulis setiap relasi sebagai baris, lalu gunakan operasi baris yang mempertahankan submodul relasi.
+- **Asumsi dan batas:** Operasi baris dengan pembagi nol atau unit non-trivial perlu dicek karena dapat mengubah submodul.
+- **Contoh penerapan:** Dari [2 3; 0 5], operasi baris dengan pengali 1 tidak mengubah submodul relasi, sehingga presentasi tetap ekuivalen.
+- **Kesalahan umum:** Mengira matriks relasi sama dengan matriks linear dari ruang vektor; bentuk ini mengandung relasi modul.
+- **Keterkaitan:** Buku 06 Bab 6 untuk matriks elementer. Bab 12 buku ini, Subbab B untuk bentuk normal Smith.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ²/⟨(2,0),(0,3)⟩</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung hasil bagi M = ℤ² oleh relasi (2,0) dan (0,3), dan menunjukkan bahwa hasilnya isomorfik dengan ℤ/2 ⊕ ℤ/3.
+- **Cakupan:** Karena relasi memisah komponen, ℤ²/⟨(2,0),(0,3)⟩ ≅ ℤ/2 ⊕ ℤ/3 ≅ ℤ/6, sebagai ℤ-modul siklik.
+- **Kedalaman:** Pembaca menghitung kelas (1,0) memiliki orde 2 dan (0,1) memiliki orde 3, sehingga pembangkit gabungan memiliki orde 6.
+- **Istilah dan definisi:** Contoh ini menunjukkan dua relasi sederhana dapat menghasilkan modul hingga yang tidak trivial.
+- **Notasi:** (1,0) dan (0,1) menyatakan pembangkit; orde menyatakan bilangan positif terkecil dengan kelipatan nol.
+- **Persamaan atau metode:** Hitung orde masing-masing pembangkit dari relasi, lalu gabungkan dengan teorema Tiongkok sisa.
+- **Asumsi dan batas:** Pembagian ini hanya berlaku karena relasi memisah komponen; relasi yang bercampur memerlukan matriks penuh.
+- **Contoh penerapan:** 2·(1,0) = (2,0) = 0 dan 3·(0,1) = (0,3) = 0, sehingga orde (1,0) dan (0,1) paling banyak 2 dan 3.
+- **Kesalahan umum:** Mengira hasil bagi ini bebas karena dibentuk dari ℤ²; relasi justru menghapus kebebasan.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk hasil bagi ℤ²/⟨(2,0)⟩. Bab 8 buku ini, Subbab D untuk ℤ/6 ≅ ℤ/2 ⊕ ℤ/3.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: tanpa relasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji modul yang dibangkitkan tanpa relasi, yaitu presentasi R^n / {0}, yang memberi modul bebas R^n.
+- **Cakupan:** Jika K = {0}, maka M ≅ R^n / {0} ≅ R^n, sehingga M bebas dengan basis pembangkit.
+- **Kedalaman:** Pembaca memeriksa bahwa ℤ² dapat disajikan sebagai ℤ² / {0}, dan tidak memiliki torsi karena tidak ada relasi.
+- **Istilah dan definisi:** Kasus ini menjadi batas: presentasi tanpa relasi menghasilkan modul bebas, dan setiap relasi tambahan dapat merusak kebebasan.
+- **Notasi:** {0} menyatakan submodul relasi trivial; R^n menyatakan modul bebas berpangkat n.
+- **Persamaan atau metode:** Periksa bahwa tidak ada relasi taknol, lalu nyatakan hasilnya sebagai modul bebas.
+- **Asumsi dan batas:** Tanpa relasi, setiap pembangkit tetap dapat berbagi nilai; kasus ini hanya bebas bila pembangkitnya saling lepas.
+- **Contoh penerapan:** Untuk ℤ, presentasi tanpa relasi memberi ℤ itu sendiri; untuk ℤ/6, relasi 6e = 0 wajib ada.
+- **Kesalahan umum:** Mengira modul yang dibangkitkan dua elemen selalu memiliki dua relasi; relasi bisa tidak ada.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk ℤ² dan ℤ/2. Bab 5 buku ini, Subbab A untuk definisi basis.
 
 </details>
 
@@ -20223,44 +21423,94 @@
 <details>
 <summary><strong>Bab 10: Modul sederhana dan semisederhana</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul sederhana dan semisederhana” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul sederhana dan semisederhana” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Modul sederhana sebagai modul tak nol tanpa submodul nontrivial, dan modul semisederhana sebagai jumlah langsung modul sederhana.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul sederhana dan semisederhana” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat menentukan apakah suatu modul sederhana, dan memeriksa apakah suatu modul adalah semisederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul sederhana dan semisederhana” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Modul sederhana, contoh atas ℤ dan lapangan, serta semisederhana berhingga. Teorema dekomposisi lengkap disinggung di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul sederhana dan semisederhana</strong></summary>
+<summary><strong>A. Definisi modul sederhana</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Modul sederhana dan semisederhana” dalam Modul atas Gelanggang, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M sederhana bila M ≠ {0} dan satu-satunya submodul M adalah {0} dan M sendiri.
+- **Cakupan:** Modul sederhana adalah bentuk paling kecil dari modul tak nol; ia berperan seperti ruang vektor berdimensi satu.
+- **Kedalaman:** Pembaca memeriksa bahwa ℤ/p sederhana untuk p prima, karena subgrup ℤ/p hanya {0} dan seluruhnya.
+- **Istilah dan definisi:** Konsep ini membawa intuisi ‘tidak bisa dibagi lagi’ dari grup ke modul.
+- **Notasi:** M ≠ {0} menyatakan syarat tak nol; submodul trivial menyatakan {0} dan M.
+- **Persamaan atau metode:** Periksa setiap submodul, dan tunjukkan bahwa hanya {0} dan M yang muncul.
+- **Asumsi dan batas:** Modul nol tidak sederhana karena tidak memenuhi syarat M ≠ {0}, meskipun submodulnya hanya {0}.
+- **Contoh penerapan:** Untuk ℤ/6, submodul 2ℤ/6 ≅ ℤ/3 nontrivial sehingga ℤ/6 tidak sederhana.
+- **Kesalahan umum:** Mengira semua modul berhingga sederhana; ℤ/4 berhingga tetapi memiliki submodul nontrivial.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk submodul yang dibangkitkan. Bab 3 buku ini, Subbab C untuk metode submodul.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul sederhana dan semisederhana</strong></summary>
+<summary><strong>B. Modul sederhana atas lapangan dan atas ℤ</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul sederhana dan semisederhana” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul sederhana dan semisederhana</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul sederhana dan semisederhana”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul sederhana dan semisederhana</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul sederhana dan semisederhana” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa modul sederhana atas lapangan F adalah ruang vektor berdimensi satu, dan atas ℤ adalah ℤ/p.
+- **Cakupan:** Setiap ruang vektor berdimensi satu tidak memiliki subruang nontrivial, sehingga sederhana; sebaliknya, modul sederhana atas F harus berdimensi satu.
+- **Kedalaman:** Pembaca menunjukkan bahwa modul sederhana atas ℤ hanya ℤ/p untuk p prima, dengan menganalisis orde elemen tak nol.
+- **Istilah dan definisi:** Klasifikasi ini memberi contoh konkret: modul sederhana atas ℤ adalah grup siklik orde prima.
+- **Notasi:** F menyatakan lapangan; p prima menyatakan bilangan prima.
+- **Persamaan atau metode:** Ambil elemen tak nol, bentuk submodul siklik yang dibangkitkannya, dan gunakan sifat sederhana untuk membatasi orde.
+- **Asumsi dan batas:** Argumen atas ℤ memerlukan bahwa setiap orde taktrivial dapat dipecah; hal ini berlaku karena orde prima.
+- **Contoh penerapan:** Untuk F = ℝ, modul sederhana adalah ℝ dengan aksi biasa, dan setiap ℝ-modul berdimensi dua memiliki submodul nontrivial.
+- **Kesalahan umum:** Mengira modul sederhana atas ℤ dapat berorde komposit; orde komposit selalu memiliki subgrup nontrivial.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Buku 11 Bab 5 untuk orde elemen dan subgrup siklik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul sederhana dan semisederhana</strong></summary>
+<summary><strong>C. Modul semisederhana sebagai jumlah langsung</strong></summary>
 
-**Brief:** Uji “Modul sederhana dan semisederhana” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M semisederhana bila M adalah jumlah langsung dari submodul-submodul sederhana.
+- **Cakupan:** Kelas modul semisederhana tertutup terhadap jumlah langsung berhingga dan submodul, dan setiap ruang vektor adalah semisederhana.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ/6 ≅ ℤ/2 ⊕ ℤ/3 adalah semisederhana karena kedua komponen sederhana.
+- **Istilah dan definisi:** Semisederhana memberi cara memecah modul menjadi bagian sederhana, dan dekomposisi ini menjadi kunci Bab 12.
+- **Notasi:** M = S₁ ⊕ ⋯ ⊕ Sₖ dengan Sᵢ sederhana menyatakan dekomposisi semisederhana.
+- **Persamaan atau metode:** Dekomposisikan M menjadi jumlah langsung submodul sederhana, lalu periksa bahwa tiap komponen memenuhi definisi.
+- **Asumsi dan batas:** Modul sederhana tidak otomatis semisederhana dalam sembarang gelanggang; syarat dekomposisi wajib diperiksa.
+- **Contoh penerapan:** ℤ/4 bukan semisederhana karena ia tidak dapat ditulis sebagai jumlah langsung modul sederhana.
+- **Kesalahan umum:** Mengira setiap modul berhingga semisederhana; ℤ/4 memberi kontra contoh.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk jumlah langsung internal. Bab 12 buku ini, Subbab A untuk teorema struktur.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ/p dan ℤ/4</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan ℤ/p yang sederhana dengan ℤ/4 yang tidak sederhana, dan menjelaskan submodul yang membedakannya.
+- **Cakupan:** ℤ/p tidak memiliki subgrup nontrivial karena orde p prima, sedangkan ℤ/4 memuat 2ℤ/4ℤ ≅ ℤ/2 sebagai submodul nontrivial.
+- **Kedalaman:** Pembaca menghitung semua submodul ℤ/4 dan menemukan {0}, {0, 2}, dan seluruhnya.
+- **Istilah dan definisi:** Perbedaan ini menjelaskan mengapa ℤ/4 tidak semisederhana: submodulnya tidak memiliki komplemen sederhana yang sesuai.
+- **Notasi:** {0, 2} menyatakan submodul ℤ/4 yang dibangkitkan [2]; ℤ/p menyatakan modul berorde prima.
+- **Persamaan atau metode:** Hitung submodul siklik untuk setiap elemen ℤ/4, lalu bandingkan dengan submodul ℤ/p.
+- **Asumsi dan batas:** Argumen ini memerlukan ℤ/4 dengan orde 4 komposit; untuk orde prima tidak ada pembagian nontrivial.
+- **Contoh penerapan:** Di ℤ/4, ⟨[2]⟩ = {[0], [2]} adalah submodul nontrivial, sehingga ℤ/4 tidak sederhana.
+- **Kesalahan umum:** Mengira ℤ/4 sederhana karena hanya memiliki empat elemen; jumlah elemen tidak menentukan kesederhanaan.
+- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik dan orde elemen. Bab 4 buku ini, Subbab D untuk ℤ/12 sebagai modul siklik.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: modul nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji modul nol: ia tidak sederhana dan tidak memberi contoh untuk dekomposisi semisederhana yang tidak trivial.
+- **Cakupan:** {0} tidak memenuhi syarat sederhana karena harus tak nol, tetapi ia adalah jumlah langsung kosong dari modul sederhana.
+- **Kedalaman:** Pembaca menyatakan bahwa {0} semisederhana dengan konvensi jumlah langsung kosong, dan mencatat konvensi itu dalam buku.
+- **Istilah dan definisi:** Kasus ini menjaga definisi konsisten: modul nol berbeda dari modul sederhana, tetapi tetap masuk kelas semisederhana.
+- **Notasi:** {0} menyatakan modul nol; jumlah langsung kosong menyatakan dekomposisi tanpa komponen.
+- **Persamaan atau metode:** Periksa syarat sederhana dan semisederhana secara terpisah; nol tidak lulus yang pertama tetapi lulus yang kedua.
+- **Asumsi dan batas:** Konvensi jumlah langsung kosong perlu dinyatakan eksplisit agar kasus nol tidak menimbulkan kebingungan.
+- **Contoh penerapan:** Untuk M = {0}, tidak ada submodul sederhana sebagai komponen, sehingga dekomposisi kosong sesuai definisi.
+- **Kesalahan umum:** Mengira modul nol adalah contoh modul sederhana; syarat tak nol secara eksplisit mengeluarkannya.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi modul. Bab 3 buku ini, Subbab E untuk kasus submodul trivial.
 
 </details>
 
@@ -20269,44 +21519,94 @@
 <details>
 <summary><strong>Bab 11: Modul atas domain ideal utama</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul atas domain ideal utama” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Modul atas domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Modul atas domain ideal utama (PID), tempat setiap ideal dibangkitkan oleh satu elemen dan submodul modul bebas tetap bebas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Modul atas domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat memakai sifat PID untuk menunjukkan bahwa submodul modul bebas berpangkat hingga juga bebas, dan menghitung pembangkit ideal dengan algoritma gcd.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul atas domain ideal utama” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sifat dasar PID dan submodul modul bebas. Teorema struktur lengkap dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul atas domain ideal utama</strong></summary>
+<summary><strong>A. Submodul modul bebas atas PID</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Modul atas domain ideal utama” dalam Modul atas Gelanggang.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa jika R adalah PID dan F = R^n, maka setiap submodul L ⊆ F adalah modul bebas dengan rank paling banyak n.
+- **Cakupan:** Bukti standar berinduksi pada n, dengan memakai bahwa proyeksi ke koordinat terakhir memiliki citra ideal utama.
+- **Kedalaman:** Pembaca menerapkan pernyataan ini pada L = {(a, b) ∈ ℤ² : 2a + 3b = 0} dan menemukan bahwa L adalah bebas berpangkat 1.
+- **Istilah dan definisi:** Hasil ini menjamin bahwa submodul bebas dari modul bebas di atas PID tidak kehilangan kebebasannya.
+- **Notasi:** R^n menyatakan modul bebas berpangkat n; L menyatakan submodul.
+- **Persamaan atau metode:** Gunakan induksi pada n, periksa citra proyeksi, dan gunakan bahwa ideal di PID dibangkitkan satu elemen.
+- **Asumsi dan batas:** Pernyataan ini gagal bila R bukan PID; contoh ideal (2, x) di ℤ[x] menunjukkan kegagalan kebebasan.
+- **Contoh penerapan:** Untuk L = {(a, b) : 2a + 3b = 0}, pembangkit (3, −2) memberi L = ℤ(3, −2), sehingga L bebas berpangkat 1.
+- **Kesalahan umum:** Mengira submodul ℤ^n selalu berpangkat n; pangkat submodul dapat lebih kecil dari n.
+- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Bab 5 buku ini, Subbab B untuk modul bebas R^n.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul atas domain ideal utama</strong></summary>
+<summary><strong>B. Ideal utama dan pembangkit tunggal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul atas domain ideal utama” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul atas domain ideal utama</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul atas domain ideal utama”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul atas domain ideal utama</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul atas domain ideal utama” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa setiap ideal di PID berbentuk (d) untuk suatu d, sehingga setiap submodul siklik dari R adalah ideal utama.
+- **Cakupan:** Pada ℤ, setiap ideal adalah nℤ untuk n ≥ 0, dan dua ideal (a) dan (b) sama bila a dan b berasosiasi.
+- **Kedalaman:** Pembaca menunjukkan bahwa 2ℤ + 3ℤ = ℤ, karena 1 = 3·1 − 2·1 dapat ditulis sebagai kombinasi dari 2 dan 3.
+- **Istilah dan definisi:** Sifat ini memberi pembangkit tunggal untuk setiap ideal dan menjadi dasar pemisahan modul di Bab 12.
+- **Notasi:** (d) menyatakan ideal utama yang dibangkitkan d; gcd menyatakan faktor persekutuan terbesar.
+- **Persamaan atau metode:** Ambil pembangkit terkecil d dari ideal, lalu periksa dua arah inklusi untuk membuktikan kesamaan.
+- **Asumsi dan batas:** Ideal utama tidak sama dengan ideal tak utama; ℤ[x] memiliki ideal (2, x) yang bukan utama.
+- **Contoh penerapan:** Untuk (4) + (6) di ℤ, pembangkit gcd(4,6) = 2 memberi (4) + (6) = (2).
+- **Kesalahan umum:** Mengira semua ideal di ℤ[x] utama karena ℤ adalah PID; ℤ[x] bukan PID.
+- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul atas domain ideal utama</strong></summary>
+<summary><strong>C. Metode gcd dan kombinasi Bezout</strong></summary>
 
-**Brief:** Uji “Modul atas domain ideal utama” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menentukan pembangkit ideal (a, b) di PID dengan algoritma Euclid dan kombinasi Bezout.
+- **Cakupan:** Jika d = gcd(a, b) = ra + sb, maka (a, b) = (d) dan d dapat dihitung dengan algoritma Euclid yang diperluas.
+- **Kedalaman:** Pembaca menghitung gcd(12, 18) = 6 dan menulis 6 = 18 − 12 dengan koefisien bulat.
+- **Istilah dan definisi:** Metode ini membuat pembangkit ideal dapat dihitung, bukan hanya diklaim ada.
+- **Notasi:** r, s menyatakan koefisien Bezout; d menyatakan pembangkit ideal.
+- **Persamaan atau metode:** Terapkan algoritma Euclid, catat koefisien, lalu periksa bahwa kombinasi menghasilkan d.
+- **Asumsi dan batas:** Algoritma Euclid memerlukan fungsi ukuran; di PID umum keberadaannya tidak selalu diberikan oleh algoritma.
+- **Contoh penerapan:** Dengan a = 12 dan b = 18, 18 − 12 = 6 memberi kombinasi 1·18 + (−1)·12 = 6.
+- **Kesalahan umum:** Mengira koefisien Bezout selalu positif; koefisien dapat negatif.
+- **Keterkaitan:** Buku 13 Bab 4 untuk algoritma pembagian di bilangan bulat. Buku 13 Bab 5 untuk domain Euclid.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh submodul ⟨(2,0),(0,3)⟩ ⊆ ℤ²</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa L = ⟨(2,0), (0,3)⟩ ⊆ ℤ² adalah modul bebas berpangkat 2 dengan basis {(2,0), (0,3)}.
+- **Cakupan:** Kedua vektor membangkitkan L dan bebas linear atas ℤ, karena a(2,0) + b(0,3) = (2a, 3b) = 0 hanya bila a = b = 0.
+- **Kedalaman:** Pembaca menghitung ℤ²/L ≅ ℤ/2 ⊕ ℤ/3 ≅ ℤ/6, sehingga L memiliki indeks 6 di ℤ².
+- **Istilah dan definisi:** Contoh ini menunjukkan submodul bebas dapat tidak sama dengan modul tempat ia berada, tetapi tetap bebas.
+- **Notasi:** L menyatakan submodul; indeks L di ℤ² adalah banyak kelas koset.
+- **Persamaan atau metode:** Periksa pembangkitan dan kebebasan, lalu hitung kelas koset melalui hasil bagi.
+- **Asumsi dan batas:** Indeks 6 hanya berlaku untuk L ini; submodul lain dengan pembangkit berbeda memiliki indeks berbeda.
+- **Contoh penerapan:** Karena 2·3 = 6, hasil bagi ℤ²/L memiliki 6 kelas, sesuai ℤ/2 ⊕ ℤ/3 ≅ ℤ/6.
+- **Kesalahan umum:** Mengira L tidak bebas karena dibangkitkan oleh dua vektor dengan koefisien tetap; kebebasan diperiksa dengan kombinasi nol.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk hasil bagi ℤ²/⟨(2,0)⟩. Bab 9 buku ini, Subbab D untuk hasil bagi dengan dua relasi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ℤ[x] bukan PID</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa sifat submodul bebas tidak berlaku di ℤ[x], karena ideal (2, x) ⊆ ℤ[x] tidak bebas.
+- **Cakupan:** Jika (2, x) bebas, rank-nya harus 1 dan ia isomorfik dengan ℤ[x], sehingga ia utama; tetapi (2, x) bukan ideal utama.
+- **Kedalaman:** Pembaca memeriksa bahwa tidak ada f ∈ ℤ[x] dengan (f) = (2, x), karena 2 ∈ (f) membatasi f ke ±1 atau ±2.
+- **Istilah dan definisi:** Kasus ini menunjukkan mengapa hipotesis PID tidak dapat diganti oleh domain integral umum.
+- **Notasi:** (2, x) menyatakan ideal yang dibangkitkan 2 dan x; (f) menyatakan ideal utama.
+- **Persamaan atau metode:** Tunjukkan bahwa ideal itu tidak utama, lalu gunakan fakta bahwa modul bebas rank 1 di domain adalah ideal utama.
+- **Asumsi dan batas:** Hasil ini tidak mengatakan (2, x) tidak pernah bebas; hanya tidak bebas di ℤ[x] sebagai ideal.
+- **Contoh penerapan:** x ∉ (2) dan 2 ∉ (x), sehingga tidak ada generator sederhana yang mencakup keduanya sekaligus.
+- **Kesalahan umum:** Mengira ℤ[x] adalah PID karena ℤ adalah PID; polinomial menambah struktur yang tidak dipertahankan.
+- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Buku 12 Bab 12 untuk gelanggang polinomial.
 
 </details>
 
@@ -20315,44 +21615,94 @@
 <details>
 <summary><strong>Bab 12: Teorema struktur modul hingga dibangkitkan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema struktur modul hingga dibangkitkan” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Teorema struktur modul hingga dibangkitkan” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Teorema struktur modul hingga dibangkitkan atas PID, yang menyatakan bahwa modul tersebut adalah jumlah langsung modul siklik dengan faktor invarian.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Teorema struktur modul hingga dibangkitkan” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat menuliskan bentuk faktor invarian suatu modul hingga dibangkitkan dan menghitungnya dari matriks relasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema struktur modul hingga dibangkitkan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema struktur atas PID dan faktor invarian. Bentuk primer dan generalisasi ke gelanggang non-PID tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema struktur modul hingga dibangkitkan</strong></summary>
+<summary><strong>A. Pernyataan teorema struktur</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Teorema struktur modul hingga dibangkitkan” pada Modul atas Gelanggang.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa modul M hingga dibangkitkan atas PID R isomorfik dengan R^r ⊕ R/(d₁) ⊕ ⋯ ⊕ R/(dₖ), dengan d₁ | d₂ | ⋯ | dₖ.
+- **Cakupan:** Bilangan r disebut rank bebas M, dan d₁, ⋯, dₖ adalah faktor invarian yang tak nol dan bukan unit.
+- **Kedalaman:** Pembaca membaca ℤ/12 ⊕ ℤ/18 dalam bentuk faktor invarian, dan memperoleh d₁ = 6 serta d₂ = 36.
+- **Istilah dan definisi:** Teorema ini memberi klasifikasi lengkap modul hingga dibangkitkan atas PID, dan menjadi puncak Bab 9 sampai Bab 11.
+- **Notasi:** R^r menyatakan bagian bebas; R/(dᵢ) menyatakan bagian torsi siklik.
+- **Persamaan atau metode:** Hitung faktor invarian dari struktur grup abelian hingga, lalu periksa pembagian berantai d₁ | d₂.
+- **Asumsi dan batas:** Teorema berlaku untuk modul hingga dibangkitkan; modul tak hingga dibangkitkan tidak tercakup.
+- **Contoh penerapan:** ℤ/12 ⊕ ℤ/18 ≅ ℤ/6 ⊕ ℤ/36, dengan 6 | 36 sebagai pembagian berantai yang benar.
+- **Kesalahan umum:** Mengira faktor invarian tidak perlu saling membagi; teorema menuntut pembagian berantai.
+- **Keterkaitan:** Bab 9 buku ini, Subbab A untuk modul hingga dibangkitkan. Buku 11 Bab 14 untuk generator-relasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema struktur modul hingga dibangkitkan</strong></summary>
+<summary><strong>B. Garis besar bukti dengan bentuk normal Smith</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema struktur modul hingga dibangkitkan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema struktur modul hingga dibangkitkan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema struktur modul hingga dibangkitkan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema struktur modul hingga dibangkitkan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema struktur modul hingga dibangkitkan” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa bukti menggunakan operasi baris dan kolom pada matriks relasi untuk memperoleh bentuk diagonal Smith.
+- **Cakupan:** Operasi baris dan kolom tidak mengubah modul hasil bagi yang diwakilinya, sehingga bentuk diagonal memberi presentasi yang setara.
+- **Kedalaman:** Pembaca menyederhanakan matriks [2 3; 0 5] menjadi diagonal dengan operasi baris dan kolom, lalu membaca faktor invariannya.
+- **Istilah dan definisi:** Bukti ini mengubah masalah modul menjadi masalah matriks atas PID, yang dapat diperiksa langkah demi langkah.
+- **Notasi:** A menyatakan matriks relasi; diag(d₁, ⋯, dₖ) menyatakan bentuk diagonal.
+- **Persamaan atau metode:** Pilih entri dengan pembagi minimum, bawa ke posisi pivot, lalu nolkan baris dan kolom di sekitarnya.
+- **Asumsi dan batas:** Langkah ini memerlukan algoritma pembagian di PID; untuk gelanggang tanpa algoritma tersebut bukti tidak berlaku.
+- **Contoh penerapan:** Untuk [2 3; 0 5], gcd entri pertama 1 memungkinkan pengurangan sehingga diagonal memberi faktor 1 dan 10, sesuai determinan 10.
+- **Kesalahan umum:** Mengira bentuk diagonal hanya berlaku untuk matriks persegi; matriks relasi bisa berbentuk persegi panjang.
+- **Keterkaitan:** Buku 06 Bab 6 untuk matriks elementer. Bab 9 buku ini, Subbab C untuk matriks relasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema struktur modul hingga dibangkitkan</strong></summary>
+<summary><strong>C. Matriks relasi dan faktor invarian</strong></summary>
 
-**Brief:** Uji “Teorema struktur modul hingga dibangkitkan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghubungkan matriks relasi dengan faktor invarian: diagonal Smith dari matriks relasi memberi d₁, ⋯, dₖ.
+- **Cakupan:** Jika bentuk Smith dari A adalah diag(d₁, ⋯, dₖ, 0, ⋯, 0), maka M ≅ R^(n−k) ⊕ R/(d₁) ⊕ ⋯ ⊕ R/(dₖ).
+- **Kedalaman:** Pembaca mencari faktor invarian dari A = [2 0; 0 3] dan memperoleh d₁ = 1, d₂ = 6, sehingga M ≅ ℤ/6.
+- **Istilah dan definisi:** Dengan matriks relasi, faktor invarian tidak bergantung pada presentasi yang dipilih.
+- **Notasi:** A menyatakan matriks relasi; d₁ | d₂ menyatakan pembagian berantai.
+- **Persamaan atau metode:** Reduksi A ke bentuk Smith, baca diagonal taknol, lalu tuliskan modul sebagai jumlah langsung.
+- **Asumsi dan batas:** Entri diagonal boleh nol; nol memberi bagian bebas, bukan faktor torsi.
+- **Contoh penerapan:** Untuk A = [2 0; 0 3], diagonal Smith adalah diag(1, 6), sehingga ℤ²/relasi ≅ ℤ/6.
+- **Kesalahan umum:** Mengira faktor invarian adalah entri diagonal matriks awal; bentuk Smith diperlukan.
+- **Keterkaitan:** Bab 9 buku ini, Subbab C untuk metode matriks relasi. Bab 5 buku ini, Subbab C untuk independensi.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ/12 ⊕ ℤ/18</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung faktor invarian dari ℤ/12 ⊕ ℤ/18 dengan memisahkan bagian prima, lalu menyusunnya kembali menjadi pembagian berantai.
+- **Cakupan:** Bagian 2 adalah ℤ/4 ⊕ ℤ/2 dan bagian 3 adalah ℤ/3 ⊕ ℤ/9; menyusun kembali memberi ℤ/6 ⊕ ℤ/36.
+- **Kedalaman:** Pembaca memeriksa bahwa 12 · 18 = 216 = 6 · 36, sehingga hasil kali faktor invarian sama dengan orde modul.
+- **Istilah dan definisi:** Contoh ini memperlihatkan bahwa dekomposisi prima dan bentuk invarian adalah dua cara yang setara menyatakan modul yang sama.
+- **Notasi:** ℤ/p^k menyatakan komponen primer; d₁ dan d₂ menyatakan faktor invarian.
+- **Persamaan atau metode:** Pisahkan setiap faktor menjadi pangkat prima, gabungkan pangkat terkecil untuk setiap prima, lalu periksa pembagian.
+- **Asumsi dan batas:** Penggabungan harus memakai pangkat terkecil dan terbesar dengan benar; pertukaran urutan merusak pembagian berantai.
+- **Contoh penerapan:** Untuk prima 2, pangkat 4 dan 2 memberi d₁ = 2 dan d₂ = 4; untuk prima 3, pangkat 3 dan 9 memberi 3 dan 9.
+- **Kesalahan umum:** Mengira ℤ/12 ⊕ ℤ/18 ≅ ℤ/216 karena orde sama; ℤ/216 bersiklik dan tidak isomorfik.
+- **Keterkaitan:** Bab 8 buku ini, Subbab D untuk ℤ/6 ≅ ℤ/2 ⊕ ℤ/3. Buku 11 Bab 2 untuk contoh grup numerik.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: hipotesis PID</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji bahwa teorema struktur gagal bila R bukan PID, dan menyebut mengapa hipotesis PID tidak dapat dihilangkan.
+- **Cakupan:** Pembagian berantai dan algoritma bentuk Smith bergantung pada PID; di ℤ[x] tidak semua modul hingga dibangkitkan memiliki bentuk tersebut.
+- **Kedalaman:** Pembaca memeriksa ideal (2, x) ⊆ ℤ[x] dan menunjukkan bahwa ia tidak isomorfik dengan R^r ⊕ R/(d₁) ⊕ ⋯ untuk R = ℤ[x].
+- **Istilah dan definisi:** Kasus ini membatasi klaim teorema: ia berlaku khusus untuk PID, bukan untuk gelanggang Noetherian umum.
+- **Notasi:** (2, x) menyatakan ideal yang disebut pada Bab 11; R menyatakan gelanggang dasar.
+- **Persamaan atau metode:** Periksa bahwa (2, x) tidak bebas dan tidak siklik dalam bentuk R/(d), lalu simpulkan kegagalan bentuk teorema.
+- **Asumsi dan batas:** Tidak semua modul di ℤ[x] gagal; kasus ini hanya menunjukkan bahwa bentuk teorema tidak dapat dijamin.
+- **Contoh penerapan:** Dengan R = ℤ[x], ideal (2, x) bukan bebas karena bukan utama, dan bukan siklik karena tidak dibangkitkan satu elemen.
+- **Kesalahan umum:** Mengira teorema struktur berlaku untuk semua gelanggang Noetherian; hipotesis PID lebih kuat dan wajib.
+- **Keterkaitan:** Bab 11 buku ini, Subbab E untuk ℤ[x] bukan PID. Buku 13 Bab 6 untuk domain ideal utama.
 
 </details>
 
@@ -20361,44 +21711,94 @@
 <details>
 <summary><strong>Bab 13: Torsi dan modul bebas-torsi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Torsi dan modul bebas-torsi” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Torsi dan modul bebas-torsi” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Torsi dalam modul atas domain integral, termasuk submodul torsi, modul torsi, dan modul bebas-torsi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Torsi dan modul bebas-torsi” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Pembaca dapat menghitung submodul torsi suatu modul dan membedakan modul torsi, torsi-bebas, serta bebas.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Torsi dan modul bebas-torsi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Torsi atas domain integral dan PID. Teorema struktur lengkap dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Torsi dan modul bebas-torsi</strong></summary>
+<summary><strong>A. Submodul torsi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Torsi dan modul bebas-torsi” dalam Modul atas Gelanggang dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen torsi m ∈ M sebagai m dengan rm = 0 untuk suatu r ≠ 0 di R, dan T(M) sebagai himpunan semua elemen torsi.
+- **Cakupan:** Pada domain integral R, T(M) adalah submodul M, karena jika rm = 0 dan sn = 0 maka rs(m − n) = 0 dengan rs ≠ 0.
+- **Kedalaman:** Pembaca menghitung T(ℤ ⊕ ℤ/4) = {0} ⊕ ℤ/4 dan memeriksa bahwa elemen (a, b) torsi jika dan hanya jika a = 0.
+- **Istilah dan definisi:** Submodul torsi memisahkan bagian yang 'tidak bebas' dari modul, dan menjadi kunci dekomposisi di Bab 12.
+- **Notasi:** T(M) menyatakan submodul torsi; rm = 0 dengan r ≠ 0 menyatakan torsi.
+- **Persamaan atau metode:** Periksa bahwa 0 ∈ T(M), lalu tunjukkan tertutup terhadap penjumlahan dan aksi skalar menggunakan r ≠ 0 dan s ≠ 0.
+- **Asumsi dan batas:** Di gelanggang yang bukan domain integral, T(M) tidak selalu submodul; pembagi nol membuat rs dapat sama dengan nol.
+- **Contoh penerapan:** Untuk m = (0, 1) ∈ ℤ ⊕ ℤ/4, 4m = 0 sehingga m adalah elemen torsi.
+- **Kesalahan umum:** Mengira T(M) selalu sama dengan {0} atau M; ia dapat berada di antara keduanya.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk annihilator. Bab 2 buku ini, Subbab A untuk grup abelian sebagai ℤ-modul.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Torsi dan modul bebas-torsi</strong></summary>
+<summary><strong>B. Modul torsi dan contohnya</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Torsi dan modul bebas-torsi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Torsi dan modul bebas-torsi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Torsi dan modul bebas-torsi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Torsi dan modul bebas-torsi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Torsi dan modul bebas-torsi” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M torsi bila T(M) = M, yaitu setiap elemen memiliki annihilator tak nol.
+- **Cakupan:** Setiap modul hingga adalah torsi atas ℤ, karena orde setiap elemen berhingga memberi kelipatan bilangan bulat yang membatalkan.
+- **Kedalaman:** Pembaca memeriksa bahwa ℤ/12 adalah modul torsi, dan ℤ/12 ≅ ℤ/4 ⊕ ℤ/3 sebagai modul torsi.
+- **Istilah dan definisi:** Modul torsi adalah lawan dari modul torsi-bebas, dan keduanya membentuk dua ujung klasifikasi.
+- **Notasi:** M torsi menyatakan T(M) = M; ℤ/12 menyatakan grup siklik orde 12.
+- **Persamaan atau metode:** Untuk setiap elemen, tuliskan kelipatan bilangan bulat yang membatalkannya, lalu simpulkan torsi.
+- **Asumsi dan batas:** Modul tak hingga juga dapat torsi, misalnya ⊕ᵢ ℤ/pᵢ dengan pᵢ prima berbeda.
+- **Contoh penerapan:** ℤ/12 torsi karena 12·[1] = 0, dan setiap elemen [a] dibatalkan oleh 12.
+- **Kesalahan umum:** Mengira modul torsi harus berhingga; modul torsi tak hingga seperti ⊕ ℤ/p ada.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk ℤ/2 yang tidak bebas. Bab 7 buku ini, Subbab D untuk perkalian dengan n.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Torsi dan modul bebas-torsi</strong></summary>
+<summary><strong>C. Metode menentukan torsi</strong></summary>
 
-**Brief:** Uji “Torsi dan modul bebas-torsi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun prosedur menghitung T(M): untuk setiap elemen m, cari r ≠ 0 dengan rm = 0, atau tunjukkan tidak ada.
+- **Cakupan:** Untuk ℤ-modul, T(M) adalah himpunan elemen berorde berhingga, sehingga cukup menghitung orde masing-masing elemen.
+- **Kedalaman:** Pembaca menghitung T(ℤ/6 ⊕ ℤ) dengan memeriksa tiap komponen, dan menemukan T = ℤ/6 ⊕ {0}.
+- **Istilah dan definisi:** Metode ini menghubungkan torsi dengan annihilator: m torsi jika dan hanya jika ann(m) ≠ {0}.
+- **Notasi:** ann(m) menyatakan annihilator; orde menyatakan bilangan positif terkecil dengan kelipatan nol.
+- **Persamaan atau metode:** Hitung annihilator masing-masing komponen, lalu gabungkan hasil pada jumlah langsung.
+- **Asumsi dan batas:** Metode ini hanya berlaku bila R domain integral; pada gelanggang umum annihilator tak nol tidak selalu sama dengan torsi.
+- **Contoh penerapan:** Untuk (3, 5) ∈ ℤ/6 ⊕ ℤ, orde elemen pertama 2 dan elemen kedua tak hingga, sehingga (3, 5) bukan torsi.
+- **Kesalahan umum:** Mengira elemen dengan annihilator tak nol selalu nol; ann(m) = nℤ dengan n ≠ 0 memberi torsi.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk metode annihilator. Buku 11 Bab 5 untuk orde elemen.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ ⊕ ℤ/4</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan torsi, bagian torsi-bebas, dan dekomposisi ℤ ⊕ ℤ/4 sebagai contoh lengkap modul campuran.
+- **Cakupan:** T(ℤ ⊕ ℤ/4) = {0} ⊕ ℤ/4, dan hasil bagi M/T(M) ≅ ℤ adalah torsi-bebas dan bebas.
+- **Kedalaman:** Pembaca memverifikasi bahwa M = ℤ × {0} ⊕ {0} × ℤ/4, dengan bagian pertama bebas dan kedua torsi.
+- **Istilah dan definisi:** Contoh ini adalah modul yang paling sering dipakai untuk mengilustrasikan teorema struktur atas ℤ.
+- **Notasi:** T(M) menyatakan submodul torsi; M/T(M) menyatakan hasil bagi torsi-bebas.
+- **Persamaan atau metode:** Hitung T(M), lalu tunjukkan bahwa hasil bagi M/T(M) tidak memiliki torsi sehingga bebas.
+- **Asumsi dan batas:** Dekomposisi M = bebas ⊕ torsi tidak selalu ada untuk modul umum; untuk modul hingga dibangkitkan atas PID ia berlaku.
+- **Contoh penerapan:** Untuk M = ℤ ⊕ ℤ/4, M/T(M) ≅ ℤ karena ℤ/4 dibuang oleh hasil bagi torsi.
+- **Kesalahan umum:** Mengira ℤ ⊕ ℤ/4 adalah modul bebas karena ℤ adalah bagian bebas; ℤ/4 membuatnya tidak bebas.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk jumlah langsung. Bab 12 buku ini, Subbab D untuk teorema struktur.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ℚ torsi-bebas tetapi tidak bebas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji ℚ sebagai ℤ-modul: ia torsi-bebas karena setiap elemen tak nol tidak dibatalkan oleh bilangan bulat tak nol, tetapi tidak bebas.
+- **Cakupan:** Jika r·q = 0 dengan r ≠ 0 dan q ∈ ℚ, maka q = 0, sehingga T(ℚ) = {0}.
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ tidak bebas, karena dua elemen selalu bergantung linear atas ℤ seperti ditunjukkan Bab 5.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa torsi-bebas tidak sama dengan bebas kecuali modul hingga dibangkitkan atas PID.
+- **Notasi:** ℚ menyatakan modul bilangan rasional; T(ℚ) = {0} menyatakan torsi-bebas.
+- **Persamaan atau metode:** Tunjukkan T(ℚ) = {0}, lalu gunakan ketergantungan linear dari Bab 5 untuk menyimpulkan bahwa ℚ tidak bebas.
+- **Asumsi dan batas:** Kesimpulan 'torsi-bebas berarti bebas' salah untuk ℚ; hipotesis hingga dibangkitkan wajib untuk teorema yang setara.
+- **Contoh penerapan:** Dua elemen 1/2 dan 1/3 memenuhi 2·(1/2) − 3·(1/3) = 0, sehingga keduanya bergantung linear atas ℤ.
+- **Kesalahan umum:** Mengira ℚ bebas karena setiap elemen tak nol memiliki invers di ℚ; invers rasional tidak sama dengan koefisien bulat.
+- **Keterkaitan:** Bab 5 buku ini, Subbab E untuk ℚ tidak bebas. Bab 2 buku ini, Subbab E untuk ℚ sebagai ℤ-modul.
 
 </details>
 
@@ -20407,44 +21807,94 @@
 <details>
 <summary><strong>Bab 14: Tensor produk sebagai pengantar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Tensor produk sebagai pengantar” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Tensor produk sebagai pengantar” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Produk tensor modul sebagai pengantar, dengan definisi melalui pemetaan bilinear dan contoh atas ℤ dan gelanggang bilangan bulat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Tensor produk sebagai pengantar” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Pembaca dapat menghitung produk tensor sederhana atas ℤ dan memeriksa sifat dasar pemetaan bilinear yang didefinisikannya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Tensor produk sebagai pengantar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pengantar produk tensor modul atas ℤ dan gelanggang komutatif sederhana. Produk tensor penuh dan sifat universalnya dibahas di Buku 18.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Tensor produk sebagai pengantar</strong></summary>
+<summary><strong>A. Pemetaan bilinear dan produk tensor</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Tensor produk sebagai pengantar” dalam Modul atas Gelanggang; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Mendefinisikan produk tensor M ⊗_R N sebagai hasil bagi grup abelian bebas atas M × N oleh relasi bilinearitas.
+- **Cakupan:** Pemetaan (m, n) ↦ m ⊗ n bersifat bilinear, dan setiap pemetaan bilinear dari M × N ke modul lain melalui M ⊗_R N secara unik.
+- **Kedalaman:** Pembaca menuliskan relasi (m + m') ⊗ n = m ⊗ n + m' ⊗ n dan m ⊗ (n + n') = m ⊗ n + m ⊗ n' sebagai syarat bilinearitas.
+- **Istilah dan definisi:** Produk tensor mengubah pemetaan bilinear menjadi pemetaan linear, sehingga menjadi alat utama untuk membangun modul baru.
+- **Notasi:** m ⊗ n menyatakan generator; ⊗_R menyatakan produk tensor atas R.
+- **Persamaan atau metode:** Tulis relasi bilinearitas untuk setiap argumen, lalu periksa bahwa hasil bagi membuat pemetaan menjadi bilinear.
+- **Asumsi dan batas:** Relasi bilinearitas tidak mengatur m ⊗ n secara bebas; banyak elemen berbeda dapat sama setelah hasil bagi.
+- **Contoh penerapan:** Untuk ℤ-modul ℤ × ℤ, pemetaan (a, b) ↦ ab adalah bilinear, dan melalui ℤ ⊗ ℤ menghasilkan ℤ dengan 1 ⊗ 1 ↦ 1.
+- **Kesalahan umum:** Mengira produk tensor sama dengan produk langsung M × N; produk tensor adalah hasil bagi dari grup bebas.
+- **Keterkaitan:** Bab 8 buku ini, Subbab B untuk produk langsung eksternal. Buku 18 Bab 5 untuk produk tensor ruang vektor.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Tensor produk sebagai pengantar</strong></summary>
+<summary><strong>B. Produk tensor ℤ/m ⊗ ℤ/n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Tensor produk sebagai pengantar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Tensor produk sebagai pengantar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Tensor produk sebagai pengantar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Tensor produk sebagai pengantar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Tensor produk sebagai pengantar” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤ/m ⊗_ℤ ℤ/n ≅ ℤ/gcd(m, n) dengan pemetaan generator [1] ⊗ [1] ↦ [1].
+- **Cakupan:** Karena m[1] = 0 dan n[1] = 0, maka gcd(m, n)([1] ⊗ [1]) = 0, dan kombinasi Bezout memberi bahwa produk tensor dibangkitkan oleh satu elemen.
+- **Kedalaman:** Pembaca menghitung ℤ/12 ⊗ ℤ/18 ≅ ℤ/6 sebagai contoh, lalu memeriksa dengan gcd(12, 18) = 6.
+- **Istilah dan definisi:** Hasil ini menjelaskan bahwa produk tensor dari dua modul torsi tetap torsi, dan orde hasilnya ditentukan gcd.
+- **Notasi:** gcd(m, n) menyatakan faktor persekutuan terbesar; [1] ⊗ [1] menyatakan generator produk tensor.
+- **Persamaan atau metode:** Gunakan Bezout untuk membangkitkan produk tensor, lalu buktikan bahwa orde tepat gcd dengan pemetaan bilinear.
+- **Asumsi dan batas:** Hasil ini hanya untuk ℤ-modul siklik; produk tensor antara modul umum memerlukan analisis yang lebih lengkap.
+- **Contoh penerapan:** Untuk ℤ/4 ⊗ ℤ/6, gcd(4, 6) = 2 memberi ℤ/4 ⊗ ℤ/6 ≅ ℤ/2.
+- **Kesalahan umum:** Mengira ℤ/m ⊗ ℤ/n ≅ ℤ/mn; gcd menentukan hasilnya, bukan hasil kali.
+- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif. Bab 8 buku ini, Subbab D untuk ℤ/6 sebagai jumlah langsung.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Tensor produk sebagai pengantar</strong></summary>
+<summary><strong>C. Produk tensor dengan gelanggang</strong></summary>
 
-**Brief:** Uji “Tensor produk sebagai pengantar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa R ⊗_R M ≅ M untuk setiap R-modul kiri M, dengan pemetaan r ⊗ m ↦ rm.
+- **Cakupan:** Pemetaan r ⊗ m ↦ rm terdefinisi dengan baik karena bilinearitas, dan inversnya m ↦ 1 ⊗ m.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ ⊗_ℤ M ≅ M untuk setiap ℤ-modul M, dengan memeriksa dua pemetaan saling invers.
+- **Istilah dan definisi:** Sifat ini menjadi dasar pemakaian produk tensor sebagai perubahan skalar.
+- **Notasi:** R ⊗_R M menyatakan produk tensor atas R sendiri; 1 ⊗ m menyatakan generator.
+- **Persamaan atau metode:** Periksa bahwa pemetaan balik didefinisikan dengan bilinearitas, lalu hitung komposisi kedua arah.
+- **Asumsi dan batas:** Isomorfisme ini berlaku untuk R bersatuan; tanpa identitas, sifat ini tidak selalu berlaku.
+- **Contoh penerapan:** Untuk M = ℤ/6, ℤ ⊗ ℤ/6 ≅ ℤ/6 karena 1 ⊗ [a] ↦ [a] adalah isomorfisme.
+- **Kesalahan umum:** Mengira R ⊗_R M selalu sama dengan R × M; ia adalah hasil bagi.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk kasus gelanggang tanpa identitas. Bab 2 buku ini, Subbab A untuk grup abelian sebagai ℤ-modul.
+
+</details>
+
+<details>
+<summary><strong>D. Produk tensor dengan modul torsi dan ℚ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung ℚ ⊗_ℤ ℤ/2 dan menunjukkan bahwa hasilnya nol, sedangkan ℤ ⊗_ℤ ℤ/2 ≅ ℤ/2.
+- **Cakupan:** Untuk q ∈ ℚ, q ⊗ [1] = (q/2)·2 ⊗ [1] = (q/2) ⊗ 2[1] = (q/2) ⊗ 0 = 0, sehingga ℚ ⊗ ℤ/2 = 0.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ ⊗ ℤ/2 ≅ ℤ/2 dengan teorema pada Subbab C, lalu membandingkan kedua hasil.
+- **Istilah dan definisi:** Kontras ini memperlihatkan bahwa produk tensor dengan ℚ 'membunuh' torsi, sedangkan ℤ tidak melakukannya.
+- **Notasi:** ℚ ⊗ ℤ/2 menyatakan hasil tensor; q/2 menyatakan elemen rasional setengah dari q.
+- **Persamaan atau metode:** Tulis q sebagai (q/2)·2, pindahkan 2 ke sisi kanan, lalu gunakan 2[1] = 0.
+- **Asumsi dan batas:** Argumen ini bergantung pada pembagian dengan 2 di ℚ, yang tidak tersedia di ℤ.
+- **Contoh penerapan:** Di ℤ ⊗ ℤ/2, elemen 1 ⊗ [1] tidak dapat dibagi dua di ℤ, sehingga ℤ ⊗ ℤ/2 tidak nol.
+- **Kesalahan umum:** Mengira ℚ ⊗ M sama dengan M untuk setiap M; hasil ini hanya berlaku bila M sudah berupa ℚ-modul.
+- **Keterkaitan:** Bab 13 buku ini, Subbab E untuk ℚ torsi-bebas. Bab 2 buku ini, Subbab E untuk ℚ sebagai ℤ-modul.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: batas pengantar produk tensor</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan batas bab: produk tensor di sini hanya pengantar, sedangkan konstruksi universal lengkap dan aljabar tensor dibahas di Buku 18.
+- **Cakupan:** Pembaca memahami bahwa definisi melalui hasil bagi bilinear sudah cukup untuk perhitungan ℤ-modul, tetapi tidak menjelaskan semua sifat universal.
+- **Kedalaman:** Contoh ℤ/m ⊗ ℤ/n dan ℚ ⊗ ℤ/2 cukup untuk pengantar; sifat umum dan produk tensor banyak modul diserahkan ke Buku 18.
+- **Istilah dan definisi:** Batas ini menjaga cakupan buku: pembaca belum perlu menguasai basis tensor atau kontraksi.
+- **Notasi:** Buku 18 memuat aljabar multilinear penuh; ⊗ di sini menyatakan produk tensor pengantar.
+- **Persamaan atau metode:** Periksa pertanyaan yang diajukan: jika menyangkut sifat universal atau basis tensor, rujuk ke Buku 18.
+- **Asumsi dan batas:** Batas ini tidak mengurangi kebenaran hasil di bab ini; ia hanya menentukan cakupan pembahasan.
+- **Contoh penerapan:** Pertanyaan tentang dimensi produk tensor ruang vektor bukan bagian buku ini; itu dibahas di Buku 18 Bab 8.
+- **Kesalahan umum:** Mengira produk tensor pengantar sudah memuat seluruh teori multilinear; ia hanya langkah awal.
+- **Keterkaitan:** Buku 18 Bab 5 untuk produk tensor ruang vektor. Buku 18 Bab 8 untuk basis tensor dan dimensi produk tensor.
 
 </details>
 
@@ -20453,44 +21903,94 @@
 <details>
 <summary><strong>Bab 15: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh pembuktian dan perbedaan dari ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh pembuktian dan perbedaan dari ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Contoh pembuktian dalam teori modul dan perbedaan penting antara modul atas gelanggang dan ruang vektor atas lapangan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh pembuktian dan perbedaan dari ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menyusun pembuktian sifat modul dengan langkah yang tertib, serta menjelaskan mengapa intuisi ruang vektor tidak selalu berlaku.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh pembuktian dan perbedaan dari ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada modul atas gelanggang dan teorema yang menyatakan hipotesisnya; kategori modul dan teori homologis tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembuktian dan perbedaan modul-ruang vektor dalam konteks buku ini. Konsep multilinear penuh dibahas di Buku 18.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
+<summary><strong>A. Checklist pembuktian modul</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Contoh pembuktian dan perbedaan dari ruang vektor” dalam Modul atas Gelanggang. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun daftar langkah untuk membuktikan suatu pernyataan modul: definisi, pemeriksaan aksioma, dan kesimpulan.
+- **Cakupan:** Langkah pertama adalah menulis definisi yang dipakai; langkah kedua memeriksa aksioma; langkah ketiga menyimpulkan.
+- **Kedalaman:** Pembaca memakai checklist pada pembuktian bahwa ℤ² ⊇ ⟨(2,0),(0,3)⟩ adalah submodul dengan langkah-langkah tertulis.
+- **Istilah dan definisi:** Checklist ini mencegah kesalahan umum, terutama lupa memeriksa aksi skalar atau keterdefinisian hasil bagi.
+- **Notasi:** Langkah-langkah bernomor menyatakan urutan pembuktian; aksioma menyatakan hukum modul.
+- **Persamaan atau metode:** Tulis setiap langkah dengan alasan, lalu tandai syarat yang sudah diperiksa.
+- **Asumsi dan batas:** Checklist tidak menggantikan pembuktian; ia hanya membantu memastikan tidak ada syarat yang terlewat.
+- **Contoh penerapan:** Pada pembuktian submodul, langkah pemeriksaan 0 ∈ N dan rm − n ∈ N menjadi bagian checklist.
+- **Kesalahan umum:** Mengira pembuktian modul cukup dengan contoh; contoh tidak membuktikan pernyataan umum.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk kriteria submodul. Bab 1 buku ini, Subbab C untuk metode aksioma.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
+<summary><strong>B. Perbedaan rank dan dimensi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh pembuktian dan perbedaan dari ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh pembuktian dan perbedaan dari ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh pembuktian dan perbedaan dari ruang vektor” dalam Modul atas Gelanggang; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan rank modul bebas atas gelanggang dengan dimensi ruang vektor atas lapangan, dan menjelaskan kapan keduanya sama.
+- **Cakupan:** Dimensi ruang vektor atas lapangan didefinisikan dengan baik untuk setiap ruang; rank modul bebas didefinisikan dengan baik untuk gelanggang komutatif bersatuan tak nol.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ² memiliki rank 2 sebagai ℤ-modul, tetapi ℤ/2 tidak memiliki rank karena tidak bebas.
+- **Istilah dan definisi:** Perbedaan ini penting: ℤ/2 adalah ruang vektor atas F₂, tetapi tidak bebas sebagai ℤ-modul.
+- **Notasi:** rank(M) menyatakan banyak basis; dim_F V menyatakan dimensi atas lapangan F.
+- **Persamaan atau metode:** Periksa apakah modul bebas dan apakah gelanggang dasar adalah lapangan sebelum menyebut dimensi.
+- **Asumsi dan batas:** Istilah 'dimensi' untuk modul atas gelanggang umum tidak tepat tanpa keterangan; gunakan rank.
+- **Contoh penerapan:** ℤ/2 sebagai F₂-ruang vektor berdimensi 1, tetapi sebagai ℤ-modul ia torsi dan tidak bebas.
+- **Kesalahan umum:** Mengira rank dan dimensi selalu sama untuk semua modul; keduanya berbeda untuk modul atas gelanggang.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Bab 5 buku ini, Subbab B untuk rank modul bebas.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
+<summary><strong>C. Kesalahan intuisi: ℤ bukan ruang vektor</strong></summary>
 
-**Brief:** Uji “Contoh pembuktian dan perbedaan dari ruang vektor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤ sebagai ℤ-modul bukan ruang vektor atas ℤ, karena ℤ bukan lapangan dan tidak semua skalar memiliki invers.
+- **Cakupan:** Dalam ruang vektor, setiap skalar tak nol memiliki invers; di ℤ, 2 ≠ 0 tetapi 1/2 ∉ ℤ, sehingga aksioma invers gagal.
+- **Kedalaman:** Pembaca memeriksa bahwa 2 · x = 1 tidak memiliki solusi x ∈ ℤ, meskipun 2 ≠ 0, sehingga ℤ bukan ruang vektor atas ℤ.
+- **Istilah dan definisi:** Kesalahan ini sering terjadi ketika pembaca membawa intuisi ruang vektor ke modul tanpa memeriksa skalar.
+- **Notasi:** 2 · x = 1 menyatakan persamaan dalam ℤ; 1/2 menyatakan invers yang diharapkan.
+- **Persamaan atau metode:** Tuliskan persamaan yang seharusnya dipecahkan oleh invers, lalu tunjukkan tidak ada solusi di gelanggang.
+- **Asumsi dan batas:** Kasus ℤ ini tidak membatalkan intuisi; ia hanya menyatakan batas pemakaian intuisi.
+- **Contoh penerapan:** Untuk ℤ ⊗ ℤ/2 yang dihitung di Bab 14, kesalahan serupa muncul bila pembaca membayangkan pembagian dengan 2.
+- **Kesalahan umum:** Mengira setiap modul atas gelanggang bersatuan adalah ruang vektor; ruang vektor memerlukan lapangan.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk perbedaan kiri dan kanan. Buku 07 Bab 2 untuk aksioma ruang vektor.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh pembuktian submodul ℤ²</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membuktikan bahwa L = {(a, b) ∈ ℤ² : a ≡ b mod 2} adalah submodul ℤ² dan menghitung pembangkitnya.
+- **Cakupan:** Untuk (a, b), (c, d) ∈ L dan r ∈ ℤ, r(a, b) − (c, d) = (ra − c, rb − d) dengan ra − c ≡ rb − d mod 2 sehingga berada di L.
+- **Kedalaman:** Pembaca menunjukkan bahwa L dibangkitkan oleh (1, 1) dan (2, 0), karena setiap (a, b) ∈ L dapat ditulis sebagai b(1, 1) + ((a − b)/2)(2, 0).
+- **Istilah dan definisi:** Contoh ini menunjukkan langkah lengkap: definisikan L, cek kriteria submodul, lalu tentukan pembangkit.
+- **Notasi:** L menyatakan himpunan; (a − b)/2 menyatakan bilangan bulat karena a ≡ b mod 2.
+- **Persamaan atau metode:** Tulis kriteria submodul, hitung r(a,b) − (c,d), periksa paritas, lalu cari pembangkit.
+- **Asumsi dan batas:** Pembuktian pembangkitan memerlukan bahwa a − b genap; tanpa syarat ini representasi bulat gagal.
+- **Contoh penerapan:** Untuk (3, 1) ∈ L, (3, 1) = 1·(1, 1) + 1·(2, 0), sesuai rumus b(1, 1) + ((a − b)/2)(2, 0).
+- **Kesalahan umum:** Mengira pembangkit L harus berjumlah dua vektor tepat; pembangkit dapat lebih banyak, tetapi di sini dua sudah cukup.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk contoh submodul ℤ². Bab 4 buku ini, Subbab A untuk submodul yang dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: modul atas lapangan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji bahwa bila gelanggang dasar adalah lapangan F, setiap F-modul adalah ruang vektor, dan teori rank menjadi dimensi.
+- **Cakupan:** Setiap elemen tak nol dalam lapangan memiliki invers, sehingga setiap F-modul adalah ruang vektor, dan rank setiap modul bebas sama dengan dimensi.
+- **Kedalaman:** Pembaca memeriksa bahwa ℚ sebagai ℚ-modul adalah ruang vektor berdimensi 1, sedangkan ℚ sebagai ℤ-modul bukan bebas.
+- **Istilah dan definisi:** Kasus ini menjadi pembatas: pada lapangan intuisi ruang vektor benar, sedangkan pada gelanggang umum harus dicek ulang.
+- **Notasi:** F menyatakan lapangan; dim_F V menyatakan dimensi atas F.
+- **Persamaan atau metode:** Periksa bahwa setiap skalar tak nol memiliki invers, lalu terapkan teori dimensi ruang vektor.
+- **Asumsi dan batas:** Pernyataan ini berlaku untuk lapangan; untuk gelanggang yang bukan lapangan, pernyataan serupa perlu bukti ulang.
+- **Contoh penerapan:** ℚ sebagai ℚ-modul berdimensi 1 dengan basis {1}; sebagai ℤ-modul tidak memiliki basis tunggal yang menghasilkan ℚ.
+- **Kesalahan umum:** Mengira ℚ memiliki dimensi 1 sebagai ℤ-modul; ℚ tidak bebas atas ℤ, sehingga dimensi tidak dapat didefinisikan dengan cara itu.
+- **Keterkaitan:** Buku 07 Bab 7 untuk basis ruang vektor. Bab 5 buku ini, Subbab E untuk ℚ sebagai ℤ-modul.
 
 </details>
 
