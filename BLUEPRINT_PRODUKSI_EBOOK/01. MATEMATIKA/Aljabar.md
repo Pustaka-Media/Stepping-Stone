@@ -26411,63 +26411,117 @@
 <details>
 <summary><strong>Buku 19: Aljabar Lie: Kurung, Subaljabar, dan Representasi</strong></summary>
 
-**Fokus:** Aljabar Lie — Kurung Lie, identitas Jacobi, aljabar Lie matriks, subaljabar/ideal, hasil bagi, homomorfisme, representasi, adjoint, deret turunan, contoh klasik, dan eksponensial matriks pengantar.
+**Fokus:** Aljabar Lie: kurung Lie sebagai operasi bilinear dan antisimetris, identitas Jacobi, subaljabar, ideal, homomorfisme, representasi, dan adjoint, dengan matriks sebagai contoh utama.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 06–07 untuk matriks dan transformasi linear; Buku 11 untuk homomorfisme grup membantu sebagai konteks tetapi bukan prasyarat formal bagi definisi Lie.
+**Posisi dalam seri:** Buku kesembilan belas cabang Aljabar, sesudah Buku 18. Buku 18 bukan prasyarat formal, sehingga buku ini dapat dibaca setelah Buku 06 dan Buku 07. Buku 06 Bab 3, Buku 07 Bab 13 dan Bab 15, Buku 11 Bab 10, dan Buku 12 Bab 10 dirujuk sebagai pembanding struktur.
 
-**Tujuan buku:** Memperkenalkan struktur Lie melalui kurung, identitas Jacobi, dan representasi.
+**Prasyarat:** Buku 06 untuk perkalian matriks, matriks identitas, transpos, dan determinan; Buku 07 untuk ruang vektor, subruang, basis, transformasi linear, dan representasi matriks.
 
-**Cakupan:** Kurung Lie, identitas Jacobi, aljabar Lie matriks, subaljabar/ideal, hasil bagi, homomorfisme, representasi, adjoint, deret turunan, contoh klasik, dan eksponensial matriks pengantar.
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (kurung Lie, identitas Jacobi, contoh matriks, subaljabar, ideal, turunan dan pusat, homomorfisme, dan representasi). Pengayaan: Bab 10 sampai Bab 15 (representasi adjoint, nilpoten dan solvabel, aljabar klasik, eksponensial matriks, dan sintesis).
 
-**Batas cakupan:** Klasifikasi lengkap aljabar Lie semisederhana dan teori representasi tingkat lanjut tidak dibahas.
+**Tujuan buku:** Membangun pemahaman aljabar Lie dari kurung matriks: memeriksa syarat kurung, menghitung subaljabar, ideal, dan representasi, serta membedakan homomorfisme dari pemetaan yang hanya linear.
 
-**Hasil belajar:** Memeriksa identitas Jacobi dan antisimetrik kurung Lie; membangun contoh dari komutator matriks; menguji subaljabar/ideal; menentukan representasi dan representasi adjoint; membedakan sifat nilpoten dan solvabel.
+**Cakupan:** Komutator matriks, kurung Lie, identitas Jacobi, contoh gl(n), sl(n), dan so(n), subaljabar dan kriteria penutupan, ideal dan aljabar hasil bagi, turunan dan pusat, homomorfisme dan isomorfisme, representasi dan adjoint, nilpoten dan solvabel, aljabar klasik, serta eksponensial matriks sebagai jembatan.
 
-**Pola evaluasi:** Nilai verifikasi Jacobi, konstruksi komutator, pembuktian subaljabar/ideal, dan contoh representasi.
+**Batas cakupan:** Pembahasan dibatasi pada aljabar Lie berdimensi hingga atas bilangan real atau kompleks. Grup Lie, geometri diferensial, klasifikasi lengkap aljabar sederhana, dan teori representasi lanjutan berada di luar cakupan. Kekonvergenan deret eksponensial tidak dibahas.
+
+**Hasil belajar:** Memeriksa syarat kurung Lie; memverifikasi identitas Jacobi pada contoh matriks; menghitung subaljabar, ideal, pusat, dan turunan; memeriksa homomorfisme dan representasi; menghitung matriks adjoint; menentukan sifat nilpoten atau solvabel pada aljabar kecil; dan menghitung eksponensial matriks nilpoten.
+
+**Pola evaluasi:** Pemeriksaan syarat kurung pada contoh, perhitungan tabel kurung basis, verifikasi identitas Jacobi, pemeriksaan penutupan subruang, perhitungan matriks adjoint, dan klasifikasi contoh kecil sebagai nilpoten, solvabel, atau keduanya.
 
 <details>
 <summary><strong>Bab 1: Motivasi aljabar Lie dari komutator matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi aljabar Lie dari komutator matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Motivasi aljabar Lie dari komutator matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Bab ini menjelaskan mengapa komutator matriks menjadi pintu masuk ke aljabar Lie.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Motivasi aljabar Lie dari komutator matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung komutator dua matriks dan menjelaskan sifat tak komutatifnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi aljabar Lie dari komutator matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas komutator pada matriks berukuran kecil dan belum memakai aksioma aljabar Lie.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Motivasi aljabar Lie dari komutator matriks</strong></summary>
+<summary><strong>A. Komutator dua matriks sebagai operasi biner</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Motivasi aljabar Lie dari komutator matriks” dalam Aljabar Lie.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan komutator [A, B] = AB − BA sebagai operasi biner pada himpunan matriks persegi berordo sama.
+- **Cakupan:** Definisi komutator, syarat ordo yang sama, dan contoh matriks 2 × 2 dengan entri bilangan real.
+- **Kedalaman:** Pembaca menghitung AB dan BA secara terpisah, lalu mengurangkannya entri demi entri.
+- **Istilah dan definisi:** Komutator dua matriks A dan B adalah matriks [A, B] = AB − BA yang berordo sama dengan A dan B.
+- **Notasi:** [A, B] menyatakan komutator. AB menyatakan hasil kali matriks, bukan hasil kali entri demi entri.
+- **Persamaan atau metode:** Hitung AB dan BA dengan aturan baris kali kolom, lalu kurangkan entri pada posisi yang sama.
+- **Asumsi dan batas:** Definisi ini hanya berlaku untuk matriks berordo sama, karena AB dan BA harus terdefinisi dan berukuran sama.
+- **Contoh penerapan:** Untuk A = [[0, 1], [0, 0]] dan B = [[0, 0], [1, 0]], AB = diag(1, 0), BA = diag(0, 1), sehingga [A, B] = diag(1, −1).
+- **Kesalahan umum:** Kesalahan umum adalah mengira [A, B] = AB saja, sehingga suku BA terlewat dalam perhitungan.
+- **Keterkaitan:** Perkalian matriks dibahas pada Buku 06 Bab 3. Entri matriks dan notasi ordo dibahas pada Buku 06 Bab 1.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Motivasi aljabar Lie dari komutator matriks</strong></summary>
+<summary><strong>B. Sifat tak komutatif dan antisimetri komutator</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Motivasi aljabar Lie dari komutator matriks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Motivasi aljabar Lie dari komutator matriks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Motivasi aljabar Lie dari komutator matriks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Motivasi aljabar Lie dari komutator matriks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Motivasi aljabar Lie dari komutator matriks” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa komutator bersifat antisimetris dan bernilai nol pada pasangan yang sama.
+- **Cakupan:** Antisimetri [A, B] = −[B, A], nilai [A, A] = 0, dan kasus matriks yang komut.
+- **Kedalaman:** Pembaca membandingkan [A, B] dengan [B, A] secara langsung, lalu melihat bahwa keduanya hanya berbeda tanda.
+- **Istilah dan definisi:** Antisimetri berarti [A, B] = −[B, A] untuk setiap A dan B. Matriks A dan B komut bila [A, B] = 0.
+- **Notasi:** Tanda negatif pada −[B, A] menyatakan kebalikan aditif. 0 menyatakan matriks nol berordo sama.
+- **Persamaan atau metode:** Tulis [B, A] = BA − AB, lalu bandingkan dengan [A, B] = AB − BA; keduanya berlawanan tanda.
+- **Asumsi dan batas:** Sifat antisimetri berlaku untuk matriks berordo sama dan tidak menyatakan bahwa [A, B] selalu nol.
+- **Contoh penerapan:** Untuk A = diag(1, 2) dan B = diag(3, 4), [A, B] = 0 karena matriks diagonal berordo sama selalu komut.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan [A, B] = 0 dari fakta [A, A] = 0, padahal pasangan A dan B yang berbeda belum tentu komut.
+- **Keterkaitan:** Sifat komutatif perkalian matriks dibahas di Buku 06 Bab 3 sebagai pembanding untuk komutator.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Motivasi aljabar Lie dari komutator matriks</strong></summary>
+<summary><strong>C. Ukuran ketidakkomutatifan matriks</strong></summary>
 
-**Brief:** Uji “Motivasi aljabar Lie dari komutator matriks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa [A, B] mengukur seberapa jauh A dan B gagal saling komut.
+- **Cakupan:** Hubungan nol komutator dengan komutatifitas, dan contoh matriks yang tidak komut.
+- **Kedalaman:** Pembaca memeriksa apakah [A, B] = 0; bila tidak, besar entri hasil memberi ukuran kegagalan komut.
+- **Istilah dan definisi:** Matriks A dan B komut bila AB = BA. Ukuran ketidakkomutatifan dibaca dari besar entri [A, B].
+- **Notasi:** |x| menyatakan nilai mutlak entri x. Notasi ini dipakai hanya untuk ukuran sederhana pada contoh.
+- **Persamaan atau metode:** Hitung [A, B], lalu hitung jumlah nilai mutlak entrinya sebagai ukuran sederhana ketidakkomutatifan.
+- **Asumsi dan batas:** Ukuran sederhana ini bergantung pada basis matriks dan bukan invarian terhadap perubahan basis.
+- **Contoh penerapan:** Untuk A = [[1, 1], [0, 1]] dan B = [[1, 0], [1, 1]], AB = [[2, 1], [1, 1]] dan BA = [[1, 1], [1, 2]], sehingga [A, B] = [[1, 0], [0, −1]].
+- **Kesalahan umum:** Kesalahan umum adalah menafsirkan satu entri nol sebagai bukti komut, padahal semua entri [A, B] harus nol.
+- **Keterkaitan:** Unsur yang komut dengan semua matriks dibahas di Bab 7 buku ini sebagai bagian dari pusat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh komutator matriks 2 × 2</strong></summary>
+
+**Brief:**
+- **Tujuan:** Melatih perhitungan komutator pada matriks 2 × 2 dengan entri berbeda untuk melihat pola hasilnya.
+- **Cakupan:** Perhitungan langkah demi langkah, pemeriksaan jejak, dan hubungan hasil dengan matriks nol.
+- **Kedalaman:** Pembaca menghitung dua perkalian, mengurangkan hasilnya, lalu memeriksa bahwa jejak [A, B] nol.
+- **Istilah dan definisi:** Jejak tr(M) adalah jumlah entri diagonal matriks M. Komutator matriks berordo dua selalu berjejak nol.
+- **Notasi:** tr(M) menyatakan jejak matriks M. 0₂ menyatakan matriks nol berordo dua.
+- **Persamaan atau metode:** Gunakan tr(AB) = tr(BA) untuk memeriksa hasil, lalu bandingkan dengan entri diagonal [A, B].
+- **Asumsi dan batas:** Pemeriksaan jejak hanya memberi syarat perlu; matriks berjejak nol belum tentu merupakan komutator.
+- **Contoh penerapan:** Untuk A = [[1, 2], [0, −1]] dan B = [[0, 1], [1, 0]], AB = [[2, 1], [−1, 0]] dan BA = [[0, −1], [1, 2]], sehingga [A, B] = [[2, 2], [−2, −2]].
+- **Kesalahan umum:** Kesalahan umum adalah membalik urutan pengurangan, sehingga tanda seluruh hasil terbalik tanpa disadari.
+- **Keterkaitan:** Perkalian matriks 2 × 2 mengikuti Buku 06 Bab 3, dan determinan dasar dibahas di Buku 06 Bab 10.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada komutator</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan yang paling sering muncul saat komutator dihitung untuk matriks yang tidak komut.
+- **Cakupan:** Kesalahan urutan perkalian, kesalahan menganggap komutator asosiatif, dan kesalahan ordo matriks.
+- **Kedalaman:** Pembaca memeriksa setiap langkah dengan membandingkan AB dan BA, lalu memeriksa ordo sebelum menghitung.
+- **Istilah dan definisi:** Ordo matriks menyatakan banyak baris dan kolom. Asosiatif berarti (XY)Z = X(YZ) untuk setiap X, Y, dan Z.
+- **Notasi:** XYZ tanpa tanda kurung hanya dipakai bila asosiatif berlaku. Ordo 2 × 3 ditulis dengan dua bilangan.
+- **Persamaan atau metode:** Periksa ordo, hitung kedua perkalian terpisah, lalu gunakan contoh kecil untuk menguji klaim umum.
+- **Asumsi dan batas:** Contoh kecil tidak membuktikan klaim umum, tetapi cukup untuk membantah klaim yang salah.
+- **Contoh penerapan:** Untuk [A, [B, C]] dengan A, B, dan C berordo 2, [B, C] harus dihitung lebih dulu sebelum dikomutasikan dengan A.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap [[A, B], C] sama dengan [A, [B, C]], padahal kedua bentuk umumnya berbeda.
+- **Keterkaitan:** Syarat yang memperbaiki urutan ini dibahas di Bab 3 buku ini melalui identitas Jacobi.
 
 </details>
 
@@ -26476,44 +26530,94 @@
 <details>
 <summary><strong>Bab 2: Definisi kurung Lie dan antisimetrinya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi kurung Lie dan antisimetrinya” sebagai keterampilan terukur: pembaca harus menghitung atau mengklasifikasikan orbit/stabilizer untuk “Definisi kurung Lie dan antisimetrinya” setelah memverifikasi aksi grup dan syarat hingga.
+**Fokus bab:** Bab ini merumuskan kurung Lie sebagai operasi bilinear dan antisimetris pada ruang vektor.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau mengklasifikasikan orbit/stabilizer untuk “Definisi kurung Lie dan antisimetrinya” setelah memverifikasi aksi grup dan syarat hingga.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa bilinearitas dan antisimetri suatu kurung serta membedakannya dari perkalian biasa.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Definisi kurung Lie dan antisimetrinya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas kurung pada ruang vektor berdimensi hingga atas bilangan real atau kompleks.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Definisi kurung Lie dan antisimetrinya</strong></summary>
+<summary><strong>A. Definisi kurung Lie</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Definisi kurung Lie dan antisimetrinya” pada Aljabar Lie.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan kurung Lie sebagai pemetaan dua argumen dari ruang vektor L ke L.
+- **Cakupan:** Definisi kurung Lie, syarat yang harus dipenuhi, dan contoh pada ruang matriks.
+- **Kedalaman:** Pembaca memeriksa tiga hal: hasil berada di ruang yang sama, linear di setiap argumen, dan antisimetris.
+- **Istilah dan definisi:** Kurung Lie pada ruang vektor L adalah pemetaan [·, ·]: L × L → L yang bilinear dan antisimetris.
+- **Notasi:** L menyatakan ruang vektor. [x, y] menyatakan kurung Lie dari x dan y.
+- **Persamaan atau metode:** Uji hasil kurung berada di L, uji linearitas pada setiap argumen, lalu uji [x, x] = 0.
+- **Asumsi dan batas:** Definisi ini tidak mensyaratkan asosiatif; sifat asosiatif bukan bagian dari definisi kurung Lie.
+- **Contoh penerapan:** Pada ruang matriks, [x, y] = xy − yx memenuhi semua syarat kurung Lie untuk x dan y berordo sama.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap perkalian pada ruang vektor adalah kurung Lie, padahal syarat antisimetri harus diuji.
+- **Keterkaitan:** Ruang vektor dan basis yang dipakai di sini dibahas di Buku 07 Bab 2 dan Bab 7.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Definisi kurung Lie dan antisimetrinya</strong></summary>
+<summary><strong>B. Bilinearitas kurung Lie</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi kurung Lie dan antisimetrinya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Definisi kurung Lie dan antisimetrinya</strong></summary>
-
-**Brief:** Susun alur metode untuk “Definisi kurung Lie dan antisimetrinya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Definisi kurung Lie dan antisimetrinya</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Definisi kurung Lie dan antisimetrinya” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa kurung Lie linear di argumen pertama dan kedua secara terpisah.
+- **Cakupan:** Syarat linearitas kiri dan kanan, serta contoh pengujian pada kombinasi linear.
+- **Kedalaman:** Pembaca menguji [ax + by, z] dan [z, ax + by] dengan menguraikan hasilnya menjadi kombinasi kurung.
+- **Istilah dan definisi:** Bilinear berarti [ax + by, z] = a[x, z] + b[y, z] dan [z, ax + by] = a[z, x] + b[z, y].
+- **Notasi:** a dan b menyatakan skalar dari medan. x, y, dan z menyatakan vektor dalam L.
+- **Persamaan atau metode:** Ekspansikan setiap argumen dengan linearitas, lalu kumpulkan koefisien skalar pada hasil akhir.
+- **Asumsi dan batas:** Linearitas diuji pada skalar dari medan yang sama; medan lain dapat menghasilkan struktur yang berbeda.
+- **Contoh penerapan:** Untuk kurung [x, y] = x1 y2 − x2 y1 pada R², linearitas di x dan y dapat diperiksa langsung dari rumus.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap [x + y, z] = [x, z] + [y, z] saja sudah cukup tanpa memeriksa skalar.
+- **Keterkaitan:** Pembuktian linearitas pada ruang matriks memakai sifat distributif perkalian matriks dari Buku 06 Bab 2.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Definisi kurung Lie dan antisimetrinya</strong></summary>
+<summary><strong>C. Antisimetri dan kurung nol</strong></summary>
 
-**Brief:** Uji “Definisi kurung Lie dan antisimetrinya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan antisimetri [x, y] = −[y, x] dan syarat [x, x] = 0 dalam definisi kurung Lie.
+- **Cakupan:** Hubungan antisimetri dengan kurung nol, serta contoh elemen yang komut dengan semua elemen.
+- **Kedalaman:** Pembaca menurunkan [x, y] = −[y, x] dari [x + y, x + y] = 0 dengan ekspansi bilinear.
+- **Istilah dan definisi:** Antisimetri berarti [x, y] = −[y, x]. Kurung nol berarti [x, y] = 0 untuk pasangan tertentu.
+- **Notasi:** Notasi 0 menyatakan vektor nol dalam L. Kurung nol tidak selalu berarti x = 0 atau y = 0.
+- **Persamaan atau metode:** Ekspansikan [x + y, x + y] = 0 menjadi [x, x] + [x, y] + [y, x] + [y, y], lalu sederhanakan.
+- **Asumsi dan batas:** Antisimetri diturunkan dari [x, x] = 0 hanya bila medan tidak berkarakteristik 2.
+- **Contoh penerapan:** Pada R³ dengan produk silang, [x, x] = 0 dan [e1, e2] = e3, sehingga kurung e1 dan e2 tidak nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap antisimetri selalu berlaku di medan karakteristik 2 tanpa pemeriksaan.
+- **Keterkaitan:** Kurung nol pada elemen pusat dibahas di Bab 7 buku ini sebagai bagian dari struktur aljabar Lie.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh kurung pada R³ dengan produk silang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa produk silang pada R³ adalah contoh kurung Lie yang bilinear dan antisimetris.
+- **Cakupan:** Definisi produk silang, basis baku, dan identitas e1 × e2 = e3 pada R³.
+- **Kedalaman:** Pembaca menghitung produk silang untuk pasangan basis, lalu menguji sifat antisimetri dan bilinearitas.
+- **Istilah dan definisi:** Produk silang x × y pada R³ adalah vektor yang tegak lurus x dan y dengan panjang sesuai aturan determinan.
+- **Notasi:** × menyatakan produk silang. e1, e2, dan e3 menyatakan basis baku R³.
+- **Persamaan atau metode:** Hitung x × y dengan determinan matriks 3 × 3 yang memuat e1, e2, e3 pada baris pertama.
+- **Asumsi dan batas:** Produk silang hanya didefinisikan pada R³ dan tidak diperluas langsung ke dimensi lain.
+- **Contoh penerapan:** Untuk x = (1, 2, 0) dan y = (0, 1, 3), x × y = (6, −3, 1).
+- **Kesalahan umum:** Kesalahan umum adalah menukar urutan produk silang tanpa mengubah tanda, padahal x × y = −(y × x).
+- **Keterkaitan:** Determinan 3 × 3 yang dipakai untuk produk silang dibahas di Buku 06 Bab 10.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada definisi kurung</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat sebuah operasi diklaim sebagai kurung Lie tanpa memeriksa semua syarat.
+- **Cakupan:** Kesalahan menganggap perkalian biasa sebagai kurung, kesalahan tidak menguji antisimetri, dan kesalahan ruang asal.
+- **Kedalaman:** Pembaca memeriksa satu syarat pada satu waktu, mulai dari ruang asal, lalu linearitas, lalu antisimetri.
+- **Istilah dan definisi:** Kurung Lie harus memetakan L × L ke L dan memenuhi tiga syarat utama. Pelanggaran satu syarat cukup untuk menolaknya.
+- **Notasi:** L × L menyatakan hasil kali Cartesius dua salinan L. Tanda → menyatakan pemetaan.
+- **Persamaan atau metode:** Tulis definisi, lalu centang setiap syarat dengan contoh kecil yang dihitung langsung.
+- **Asumsi dan batas:** Pemeriksaan contoh kecil membantah klaim yang salah, tetapi tidak membuktikan klaim benar secara umum.
+- **Contoh penerapan:** Perkalian x y pada bilangan real bukan kurung Lie karena tidak antisimetris, sebab x y = y x.
+- **Kesalahan umum:** Kesalahan umum adalah menerima operasi simetris sebagai kurung Lie, padahal kurung Lie harus antisimetris.
+- **Keterkaitan:** Batas penerapan definisi ini dibahas di Bab 15 buku ini sebagai bagian dari audit contoh.
 
 </details>
 
@@ -26522,44 +26626,94 @@
 <details>
 <summary><strong>Bab 3: Identitas Jacobi dan konsekuensinya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas Jacobi dan konsekuensinya” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Identitas Jacobi dan konsekuensinya” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Fokus bab:** Bab ini menurunkan identitas Jacobi sebagai syarat utama yang membuat aljabar Lie konsisten.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Identitas Jacobi dan konsekuensinya” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Jacobi pada contoh konkret dan menjelaskan konsekuensinya untuk operator ad.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Identitas Jacobi dan konsekuensinya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini tidak membahas kohomologi aljabar Lie dan tidak menurunkan identitas Jacobi untuk struktur non-Lie.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Identitas Jacobi dan konsekuensinya</strong></summary>
+<summary><strong>A. Pernyataan identitas Jacobi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Identitas Jacobi dan konsekuensinya” dalam Aljabar Lie dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan identitas Jacobi sebagai syarat ketiga dalam definisi aljabar Lie.
+- **Cakupan:** Bentuk identitas Jacobi, arti setiap suku, dan hubungannya dengan kurung ganda.
+- **Kedalaman:** Pembaca menulis tiga suku siklik, menjumlahkannya, lalu memeriksa bahwa jumlahnya nol.
+- **Istilah dan definisi:** Identitas Jacobi menyatakan [x, [y, z]] + [y, [z, x]] + [z, [x, y]] = 0 untuk setiap x, y, z.
+- **Notasi:** Notasi [x, [y, z]] menyatakan kurung ganda. Penjumlahan tiga suku siklik disebut jumlah siklik.
+- **Persamaan atau metode:** Tulis tiga suku dengan urutan siklik x → y → z, lalu sederhanakan dengan antisimetri kurung.
+- **Asumsi dan batas:** Identitas ini wajib untuk aljabar Lie; kurung yang tidak memenuhinya tidak termasuk aljabar Lie.
+- **Contoh penerapan:** Untuk kurung matriks, identitas Jacobi berlaku karena penjumlahan siklik suku xyz − xzy mereduksi menjadi nol.
+- **Kesalahan umum:** Kesalahan umum adalah menulis identitas Jacobi dengan urutan suku yang tidak siklik sehingga hasilnya tampak tidak nol.
+- **Keterkaitan:** Dasar kurung ganda pada matriks dibahas di Bab 1 buku ini melalui komutator.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Identitas Jacobi dan konsekuensinya</strong></summary>
+<summary><strong>B. Verifikasi identitas Jacobi pada matriks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Identitas Jacobi dan konsekuensinya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Identitas Jacobi dan konsekuensinya</strong></summary>
-
-**Brief:** Susun alur metode untuk “Identitas Jacobi dan konsekuensinya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Identitas Jacobi dan konsekuensinya</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Identitas Jacobi dan konsekuensinya” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan cara memverifikasi identitas Jacobi untuk kurung komutator pada matriks berordo kecil.
+- **Cakupan:** Perhitungan Jacobi pada matriks 2 × 2 dan pemeriksaan hasil nol melalui ekspansi.
+- **Kedalaman:** Pembaca menghitung kurung ganda satu per satu, lalu menjumlahkan tiga hasil tersebut.
+- **Istilah dan definisi:** Untuk komutator matriks, [X, [Y, Z]] berarti X(YZ − ZY) − (YZ − ZY)X.
+- **Notasi:** X, Y, dan Z menyatakan matriks persegi berordo sama. Notasi [·, ·] menyatakan komutator.
+- **Persamaan atau metode:** Ekspansikan setiap kurung menjadi jumlah perkalian, lalu gabungkan suku yang saling membatalkan.
+- **Asumsi dan batas:** Verifikasi pada contoh tidak menggantikan bukti umum, tetapi memeriksa konsistensi definisi.
+- **Contoh penerapan:** Untuk X = E12, Y = E21, dan Z = E11 pada M2(R), jumlah siklik kurung ganda menghasilkan matriks nol.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung hanya satu dari tiga suku lalu menyimpulkan identitas sudah terbukti.
+- **Keterkaitan:** Perkalian matriks yang dipakai dalam verifikasi dibahas di Buku 06 Bab 3.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Identitas Jacobi dan konsekuensinya</strong></summary>
+<summary><strong>C. Operator ad dan identitas Jacobi</strong></summary>
 
-**Brief:** Uji “Identitas Jacobi dan konsekuensinya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan operator ad_x yang memetakan y ke [x, y], dan bagaimana identitas Jacobi berbicara tentang ad.
+- **Cakupan:** Definisi ad_x sebagai pemetaan linear, serta bentuk ad_[x,y] = [ad_x, ad_y].
+- **Kedalaman:** Pembaca menurunkan ad_[x,y] dari identitas Jacobi dengan menguji pada vektor z.
+- **Istilah dan definisi:** ad_x(y) = [x, y] mendefinisikan operator linear pada L untuk setiap x. Operator ini dipakai di Bab 10.
+- **Notasi:** ad_x menyatakan operator adjoint kiri dari x. [ad_x, ad_y] = ad_x ad_y − ad_y ad_x adalah komutator operator.
+- **Persamaan atau metode:** Substitusi z ke identitas Jacobi, lalu baca hasilnya sebagai kesamaan dua operator linear.
+- **Asumsi dan batas:** Hubungan ini hanya berlaku bila kurung memenuhi identitas Jacobi; tanpa itu, ad tidak menjaga struktur.
+- **Contoh penerapan:** Untuk kurung cross product pada R³, ad_x adalah matriks skew-simetris yang sesuai dengan x.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ad_x adalah perkalian dengan x, padahal ad_x bekerja sebagai kurung dengan x.
+- **Keterkaitan:** Representasi adjoint yang memakai ad dibahas di Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh kegagalan Jacobi pada kurung salah</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa operasi yang tampak seperti kurung dapat gagal identitas Jacobi.
+- **Cakupan:** Contoh kurung [x, y] = x y pada bilangan real dan contoh kurung simetris yang gagal syarat.
+- **Kedalaman:** Pembaca menghitung jumlah siklik untuk operasi yang diberikan, lalu melihat apakah hasilnya nol.
+- **Istilah dan definisi:** Operasi [x, y] = xy pada bilangan real tidak antisimetris karena [x, y] = xy = yx = [y, x].
+- **Notasi:** Penjumlahan siklik adalah jumlah tiga suku dengan urutan x, y, z yang diputar. Nilai nol adalah syarat Jacobi.
+- **Persamaan atau metode:** Hitung jumlah siklik untuk operasi, lalu periksa dua syarat: antisimetri dan Jacobi.
+- **Asumsi dan batas:** Kegagalan satu syarat sudah cukup untuk menolak operasi sebagai kurung Lie.
+- **Contoh penerapan:** Kurung [x, y] = x y pada R gagal antisimetri karena [1, 2] = 2 sedangkan [2, 1] = 2, bukan −2.
+- **Kesalahan umum:** Kesalahan umum adalah menguji Jacobi tanpa lebih dulu memeriksa antisimetri, sehingga langkah pemeriksaan tidak efisien.
+- **Keterkaitan:** Pemeriksaan operasi biner ini mengikuti syarat kurung dari Bab 2 subbab C buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada identitas Jacobi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan tanda, urutan suku, dan pengelompokan saat identitas Jacobi dipakai.
+- **Cakupan:** Kesalahan urutan siklik, kesalahan tanda antisimetri, dan kesalahan mengira Jacobi selalu otomatis berlaku.
+- **Kedalaman:** Pembaca menuliskan tiga suku dengan indeks eksplisit, lalu memeriksa tanda setiap suku sebelum dijumlahkan.
+- **Istilah dan definisi:** Urutan siklik berarti (x, y, z), (y, z, x), dan (z, x, y). Urutan lain tidak memenuhi bentuk Jacobi.
+- **Notasi:** Tanda pada setiap suku menentukan hasil akhir. Pengelompokan kurung harus mengikuti definisi kurung ganda.
+- **Persamaan atau metode:** Tulis tiga suku siklik, tentukan tanda masing-masing, lalu jumlahkan dan sederhanakan langkah demi langkah.
+- **Asumsi dan batas:** Identitas Jacobi tidak otomatis berlaku pada setiap operasi biner; ia harus diperiksa atau dibuktikan.
+- **Contoh penerapan:** Pada kurung komutator, identitas Jacobi berlaku karena ekspansi siklik memberi nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap identitas Jacobi sama dengan asosiatif, padahal keduanya berbeda.
+- **Keterkaitan:** Perbedaan asosiatif dan Jacobi dibahas di Bab 15 buku ini sebagai bagian dari audit kesalahan.
 
 </details>
 
@@ -26568,44 +26722,94 @@
 <details>
 <summary><strong>Bab 4: Contoh aljabar Lie dari matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh aljabar Lie dari matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Contoh aljabar Lie dari matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Bab ini membangun contoh aljabar Lie dari ruang matriks yang tertutup terhadap komutator.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Contoh aljabar Lie dari matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan bahwa ruang matriks tertentu membentuk aljabar Lie dengan kurung komutator.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh aljabar Lie dari matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi contoh pada gl(n), sl(n), dan so(2) untuk n kecil.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh aljabar Lie dari matriks</strong></summary>
+<summary><strong>A. gl(n) sebagai aljabar Lie</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Contoh aljabar Lie dari matriks” dalam Aljabar Lie; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa gl(n) dengan komutator membentuk aljabar Lie.
+- **Cakupan:** Definisi gl(n) sebagai ruang semua matriks n × n, serta pemeriksaan tertutup dan syarat Lie.
+- **Kedalaman:** Pembaca memeriksa bahwa [X, Y] tetap matriks n × n, lalu memeriksa bilinearitas dan antisimetri.
+- **Istilah dan definisi:** gl(n) adalah ruang semua matriks n × n atas medan F dengan kurung [X, Y] = XY − YX.
+- **Notasi:** gl(n) menyatakan general linear. n menyatakan ordo matriks, dan F menyatakan medan skalar.
+- **Persamaan atau metode:** Uji tertutup dengan melihat ordo hasil kurung, lalu uji tiga syarat kurung Lie secara terpisah.
+- **Asumsi dan batas:** Pembuktian ini hanya berlaku untuk matriks berordo sama, sehingga semua komutator terdefinisi.
+- **Contoh penerapan:** Untuk n = 2, E12 dan E21 dalam gl(2) memberi [E12, E21] = diag(1, −1), yang tetap berada di gl(2).
+- **Kesalahan umum:** Kesalahan umum adalah mengira gl(n) hanya berisi matriks invertibel, padahal gl(n) memuat semua matriks n × n.
+- **Keterkaitan:** Definisi matriks invertibel dan basis E_ij dibahas di Buku 06 Bab 7 dan Buku 07 Bab 7.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh aljabar Lie dari matriks</strong></summary>
+<summary><strong>B. sl(2) dan matriks tak berjejak</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh aljabar Lie dari matriks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh aljabar Lie dari matriks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh aljabar Lie dari matriks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh aljabar Lie dari matriks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh aljabar Lie dari matriks” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan sl(2) sebagai subruang matriks 2 × 2 berjejak nol yang tertutup terhadap komutator.
+- **Cakupan:** Definisi sl(2), basis standar, dan pembuktian bahwa jejak komutator selalu nol.
+- **Kedalaman:** Pembaca memeriksa tr(X) = 0 dan tr(Y) = 0, lalu menunjukkan tr([X, Y]) = 0.
+- **Istilah dan definisi:** sl(2) adalah himpunan matriks 2 × 2 dengan jejak nol, dengan kurung komutator.
+- **Notasi:** sl(2) menyatakan special linear. Basis standar memuat e, f, dan h yang didefinisikan pada subbab berikut.
+- **Persamaan atau metode:** Gunakan tr(XY) = tr(YX) untuk menunjukkan tr([X, Y]) = 0, lalu konfirmasi dengan contoh.
+- **Asumsi dan batas:** Pembuktian ini bergantung pada jejak, sehingga hanya berlaku untuk matriks berordo dua pada bab ini.
+- **Contoh penerapan:** Untuk X = [[1, 0], [0, −1]] dan Y = [[0, 1], [0, 0]], [X, Y] = [[0, 2], [0, 0]] berjejak nol.
+- **Kesalahan umum:** Kesalahan umum adalah menyatakan sl(2) berisi semua matriks singular, padahal syaratnya hanya jejak nol.
+- **Keterkaitan:** Determinan dibahas di Buku 06 Bab 10 dan perkalian matriks di Buku 06 Bab 3.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh aljabar Lie dari matriks</strong></summary>
+<summary><strong>C. so(2) dan matriks skew-simetris</strong></summary>
 
-**Brief:** Uji “Contoh aljabar Lie dari matriks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa matriks skew-simetris 2 × 2 membentuk aljabar Lie yang tertutup terhadap komutator.
+- **Cakupan:** Definisi so(2) sebagai matriks A dengan Aᵀ = −A, dan pemeriksaan tertutup pada komutator.
+- **Kedalaman:** Pembaca memeriksa bahwa [A, B]ᵀ = −[A, B] untuk dua matriks skew-simetris A dan B.
+- **Istilah dan definisi:** so(2) adalah himpunan matriks 2 × 2 dengan Aᵀ = −A. Matriks ini memiliki bentuk [[0, a], [−a, 0]].
+- **Notasi:** ᵀ menyatakan transpos. a menyatakan skalar real yang menentukan matriks skew-simetris.
+- **Persamaan atau metode:** Hitung transpos [A, B], lalu gunakan sifat transpos hasil kali untuk memastikan tanda berlawanan.
+- **Asumsi dan batas:** Pada ordo dua, so(2) berdimensi satu sehingga kurungnya selalu nol.
+- **Contoh penerapan:** Untuk A = [[0, 1], [−1, 0]], [A, A] = 0 dan kurung dengan matriks skew lain pada so(2) juga nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap semua matriks skew-simetris membentuk subruang komutatif, padahal syarat itu hanya pada ordo dua.
+- **Keterkaitan:** Transpos dan matriks simetris dibahas di Buku 06 Bab 4.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh basis sl(2)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyusun basis sl(2) dan menghitung kurung antar basis untuk memperlihatkan struktur aljabar.
+- **Cakupan:** Basis e, f, h dengan e = E12, f = E21, dan h = diag(1, −1), serta hasil kurungnya.
+- **Kedalaman:** Pembaca menghitung [h, e], [h, f], dan [e, f] satu per satu, lalu mencatat hasilnya dalam tabel.
+- **Istilah dan definisi:** e = E12, f = E21, dan h = diag(1, −1) membentuk basis sl(2) atas bilangan real.
+- **Notasi:** E_ij menyatakan matriks satuan dengan 1 pada posisi (i, j). h menyatakan matriks diagonal.
+- **Persamaan atau metode:** Hitung setiap kurung dengan komutator, lalu nyatakan hasilnya sebagai kombinasi basis.
+- **Asumsi dan batas:** Tabel kurung ini berlaku untuk sl(2) dengan basis yang dipilih; basis lain memberi tabel berbeda.
+- **Contoh penerapan:** Dari hasil, [h, e] = 2e, [h, f] = −2f, dan [e, f] = h.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung [h, e] sebagai he − eh tanpa memperhatikan tanda hasil yang benar.
+- **Keterkaitan:** Basis matriks dan koordinat dibahas di Buku 07 Bab 7 dan Buku 07 Bab 9.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada contoh matriks</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat ruang matriks dianggap aljabar Lie tanpa memeriksa tertutup dan jejak.
+- **Cakupan:** Kesalahan ordo, kesalahan memasukkan matriks non-jejak nol ke sl(2), dan kesalahan tanda transpos.
+- **Kedalaman:** Pembaca memeriksa tiga hal berurutan: ordo, syarat subruang, dan hasil kurung terhadap syarat himpunan.
+- **Istilah dan definisi:** Ordo menentukan ruang asal. Subruang sl(2) dan so(2) didefinisikan oleh syarat jejak dan transpos.
+- **Notasi:** tr dan ᵀ menyatakan operator jejak dan transpos. Tanda ∈ menyatakan keanggotaan himpunan.
+- **Persamaan atau metode:** Periksa ordo, lalu syarat jejak atau transpos, lalu hitung kurung contoh untuk memastikan tertutup.
+- **Asumsi dan batas:** Contoh satu pasang matriks belum membuktikan tertutup umum; pembuktian harus memakai syarat secara aljabar.
+- **Contoh penerapan:** Matriks [[1, 0], [0, 0]] tidak termasuk sl(2) karena jejaknya satu, bukan nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap matriks skew-simetris dan matriks berjejak nol adalah himpunan yang sama.
+- **Keterkaitan:** Pemeriksaan subruang lebih lanjut dibahas di Bab 5 buku ini sebagai syarat penutupan.
 
 </details>
 
@@ -26614,44 +26818,94 @@
 <details>
 <summary><strong>Bab 5: Subaljabar Lie dan kriteria penutupan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subaljabar Lie dan kriteria penutupan” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Subaljabar Lie dan kriteria penutupan” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Fokus bab:** Bab ini memeriksa subruang yang tertutup terhadap kurung Lie sebagai subaljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Subaljabar Lie dan kriteria penutupan” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu subruang merupakan subaljabar Lie dengan menguji penutupan pada basis.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subaljabar Lie dan kriteria penutupan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas subaljabar pada ruang berdimensi hingga, dengan contoh matriks berordo kecil.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subaljabar Lie dan kriteria penutupan</strong></summary>
+<summary><strong>A. Definisi subaljabar Lie</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Subaljabar Lie dan kriteria penutupan” dalam Aljabar Lie. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan subaljabar Lie sebagai subruang yang tertutup terhadap kurung dari aljabar induknya.
+- **Cakupan:** Definisi subaljabar, subruang, dan contoh pada gl(2) serta sl(2).
+- **Kedalaman:** Pembaca memeriksa dua hal: subruang secara linear, dan [h, k] berada di subruang untuk h, k di subruang itu.
+- **Istilah dan definisi:** Subaljabar h dari aljabar Lie g adalah subruang h ⊆ g dengan [h, k] ⊆ h untuk setiap h, k ∈ h.
+- **Notasi:** ⊆ menyatakan inklusi himpunan. ∈ menyatakan keanggotaan. h dan g menyatakan dua aljabar Lie.
+- **Persamaan atau metode:** Uji subruang secara linear, lalu uji penutupan kurung pada pasangan elemen yang diberikan.
+- **Asumsi dan batas:** Subaljabar selalu merupakan aljabar Lie dengan kurung yang sama; ia tidak memerlukan syarat tambahan.
+- **Contoh penerapan:** Diagonal matriks 2 × 2 membentuk subaljabar dari gl(2) karena [diag, diag] = 0 berada di dalamnya.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap subruang adalah subaljabar, padahal penutupan kurung harus diuji.
+- **Keterkaitan:** Subruang dan syarat subruang dibahas di Buku 07 Bab 4.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subaljabar Lie dan kriteria penutupan</strong></summary>
+<summary><strong>B. Kriteria penutupan kurung</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subaljabar Lie dan kriteria penutupan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subaljabar Lie dan kriteria penutupan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subaljabar Lie dan kriteria penutupan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subaljabar Lie dan kriteria penutupan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subaljabar Lie dan kriteria penutupan” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa penutupan kurung cukup diuji pada basis subruang, bukan pada semua elemen.
+- **Cakupan:** Kriteria bilinearitas, pengujian pada basis, dan konsekuensi untuk dimensi.
+- **Kedalaman:** Pembaca menghitung kurung setiap pasangan basis subruang, lalu memeriksa apakah hasilnya dapat dinyatakan sebagai kombinasi basis.
+- **Istilah dan definisi:** Jika [b_i, b_j] berada di span{b_k} untuk setiap i, j, maka h = span{b_k} tertutup terhadap kurung.
+- **Notasi:** b_i menyatakan basis subruang h. span menyatakan himpunan kombinasi linear.
+- **Persamaan atau metode:** Hitung semua kurung pasangan basis, lalu nyatakan setiap hasil sebagai kombinasi basis subruang.
+- **Asumsi dan batas:** Kriteria ini hanya berlaku karena kurung bilinear; untuk operasi nonlinear, pemeriksaan basis tidak cukup.
+- **Contoh penerapan:** Pada sl(2), subruang span{e, h} tertutup karena [e, h] = −2e dan [h, e] = 2e berada di span.
+- **Kesalahan umum:** Kesalahan umum adalah menguji hanya satu pasang basis lalu menyimpulkan penutupan untuk semua pasangan.
+- **Keterkaitan:** Basis subruang dan koordinat terhadapnya dibahas di Buku 07 Bab 7 dan Buku 07 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subaljabar Lie dan kriteria penutupan</strong></summary>
+<summary><strong>C. Subaljabar dari matriks diagonal</strong></summary>
 
-**Brief:** Uji “Subaljabar Lie dan kriteria penutupan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa matriks diagonal membentuk subaljabar abelian dari gl(n).
+- **Cakupan:** Definisi himpunan matriks diagonal dan bukti bahwa kurungnya nol.
+- **Kedalaman:** Pembaca memeriksa dua matriks diagonal, menghitung hasil kali keduanya, lalu melihat bahwa hasil kali komut.
+- **Istilah dan definisi:** Matriks diagonal D memiliki entri nol di luar diagonal. Himpunan semua D berordo n membentuk subaljabar.
+- **Notasi:** Notasi diag(d1 sampai dn) menyatakan matriks diagonal dengan entri d1 hingga dn pada diagonal utama.
+- **Persamaan atau metode:** Hitung DE dan ED untuk diagonal D dan E, lalu tunjukkan keduanya sama sehingga kurung nol.
+- **Asumsi dan batas:** Kesimpulan abelian berlaku untuk matriks diagonal; ia tidak berlaku untuk seluruh gl(n).
+- **Contoh penerapan:** Untuk D = diag(1, 2) dan E = diag(3, −1), [D, E] = 0 dan hasilnya berada di subaljabar diagonal.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap subaljabar abelian sama dengan aljabar yang abelian seluruhnya.
+- **Keterkaitan:** Matriks diagonal dan operasinya dibahas di Buku 06 Bab 1 dan Buku 06 Bab 5.
+
+</details>
+
+<details>
+<summary><strong>D. Subaljabar segitiga atas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa matriks segitiga atas membentuk subaljabar dari gl(n) yang tidak abelian.
+- **Cakupan:** Definisi b(n) sebagai matriks segitiga atas, dan pembuktian penutupan melalui entri diagonal.
+- **Kedalaman:** Pembaca memeriksa bahwa entri di bawah diagonal hasil kali tetap nol, sehingga kurung tetap segitiga atas.
+- **Istilah dan definisi:** b(n) adalah himpunan matriks n × n dengan entri di bawah diagonal nol. Hasil kali dua segitiga atas tetap segitiga atas.
+- **Notasi:** b(n) menyatakan subaljabar Borel. Entri (i, j) dengan i > j dinyatakan nol.
+- **Persamaan atau metode:** Tulis entri (i, j) dari hasil kali sebagai jumlah entri segitiga atas, lalu cek entri di bawah diagonal.
+- **Asumsi dan batas:** Penutupan hanya menjaga bentuk segitiga atas; ia tidak menjamin hasil kurung selalu diagonal.
+- **Contoh penerapan:** Untuk b(2), [[1, 1], [0, 2]] dan [[0, 1], [0, 0]] memberi kurung yang tetap berbentuk segitiga atas.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kurung dua matriks segitiga atas harus nol, padahal kurung itu bisa tidak nol.
+- **Keterkaitan:** Sifat matriks segitiga dibahas di Buku 06 Bab 10 dalam konteks determinan.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada subaljabar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat subruang diklaim sebagai subaljabar tanpa memeriksa penutupan kurung.
+- **Cakupan:** Kesalahan menganggap subruang sebagai subaljabar, kesalahan memakai basis salah, dan kesalahan kurung hasil.
+- **Kedalaman:** Pembaca membuat daftar pasangan basis, menghitung setiap kurung, lalu memeriksa keanggotaan hasil.
+- **Istilah dan definisi:** Penutupan berarti setiap kurung dua elemen subaljabar tetap berada di subaljabar. Keanggotaan diuji secara linear.
+- **Notasi:** ∈ menyatakan keanggotaan. Notasi span menyatakan ruang yang dibangkitkan oleh basis.
+- **Persamaan atau metode:** Buat daftar pasangan basis, hitung setiap kurung, lalu cek apakah hasilnya merupakan kombinasi basis.
+- **Asumsi dan batas:** Pemeriksaan basis cukup hanya bila kurung bilinear; pemeriksaan elemen acak tidak menggantikan bukti.
+- **Contoh penerapan:** Subruang span{e} pada sl(2) tertutup, tetapi span{e, f} tidak tertutup karena [e, f] = h tidak berada di span{e, f}.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan penutupan dari keanggotaan nol saja, padahal nol selalu ada di subruang.
+- **Keterkaitan:** Pembahasan ideal sebagai subaljabar khusus dilanjutkan di Bab 6 buku ini.
 
 </details>
 
@@ -26660,44 +26914,94 @@
 <details>
 <summary><strong>Bab 6: Ideal Lie dan aljabar hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal Lie dan aljabar hasil bagi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal Lie dan aljabar hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini memperkenalkan ideal Lie sebagai subruang yang menyerap kurung dengan semua elemen aljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal Lie dan aljabar hasil bagi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu subruang adalah ideal dan membentuk aljabar hasil bagi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal Lie dan aljabar hasil bagi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas ideal pada aljabar berdimensi hingga dan hasil bagi yang didefinisikan secara langsung.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal Lie dan aljabar hasil bagi</strong></summary>
+<summary><strong>A. Definisi ideal Lie</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Ideal Lie dan aljabar hasil bagi” dalam Aljabar Lie, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan ideal Lie sebagai subruang yang menyerap kurung dengan setiap elemen aljabar induk.
+- **Cakupan:** Definisi ideal, perbedaan dengan subaljabar, dan contoh pada gl(2) serta sl(2).
+- **Kedalaman:** Pembaca memeriksa [g, i] ⊆ i untuk setiap g dalam aljabar dan i dalam ideal yang diuji.
+- **Istilah dan definisi:** Ideal i dari aljabar Lie g adalah subruang dengan [g, i] ⊆ i. Setiap ideal juga subaljabar.
+- **Notasi:** g menyatakan aljabar Lie induk. i menyatakan ideal. ⊆ menyatakan inklusi himpunan.
+- **Persamaan atau metode:** Uji subruang secara linear, lalu uji bahwa kurung elemen g dengan basis i tetap berada di i.
+- **Asumsi dan batas:** Tidak setiap subaljabar adalah ideal; perbedaan utama adalah kurung dengan seluruh g, bukan hanya dengan i.
+- **Contoh penerapan:** Pada sl(2), subruang span{e} bukan ideal karena [f, e] = −h tidak berada di span{e}.
+- **Kesalahan umum:** Kesalahan umum adalah menguji ideal hanya dengan elemen dari subruang itu sendiri, padahal syaratnya melibatkan seluruh g.
+- **Keterkaitan:** Subaljabar dan penutupan kurungnya dibahas di Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal Lie dan aljabar hasil bagi</strong></summary>
+<summary><strong>B. Ideal sebagai kernel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal Lie dan aljabar hasil bagi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal Lie dan aljabar hasil bagi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal Lie dan aljabar hasil bagi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal Lie dan aljabar hasil bagi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal Lie dan aljabar hasil bagi” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa kernel homomorfisme aljabar Lie selalu merupakan ideal.
+- **Cakupan:** Definisi kernel sebagai himpunan elemen yang dipetakan ke nol, serta pembuktian bahwa ia ideal.
+- **Kedalaman:** Pembaca memeriksa bahwa jika φ(i) = 0, maka φ([g, i]) = [φ(g), φ(i)] = 0.
+- **Istilah dan definisi:** ker φ = {x ∈ g | φ(x) = 0} untuk homomorfisme φ: g → h. Kernel ini adalah ideal dalam g.
+- **Notasi:** φ menyatakan homomorfisme aljabar Lie. ker menyatakan kernel. ∈ menyatakan keanggotaan.
+- **Persamaan atau metode:** Gunakan sifat homomorfisme φ([x, y]) = [φ(x), φ(y)] untuk memeriksa penyerapan kurung.
+- **Asumsi dan batas:** Bukti ini bergantung pada definisi homomorfisme; pemetaan linear saja belum cukup.
+- **Contoh penerapan:** Pada sl(2), pemetaan nol ke R adalah homomorfisme dan kernelnya seluruh sl(2), yang merupakan ideal.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap kernel pemetaan linear otomatis ideal tanpa memeriksa sifat homomorfisme.
+- **Keterkaitan:** Homomorfisme aljabar Lie dibahas di Bab 8 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal Lie dan aljabar hasil bagi</strong></summary>
+<summary><strong>C. Aljabar hasil bagi</strong></summary>
 
-**Brief:** Uji “Ideal Lie dan aljabar hasil bagi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan konstruksi aljabar hasil bagi g/i untuk ideal i dalam g.
+- **Cakupan:** Definisi ruang hasil bagi, kurung hasil bagi, dan syarat kurung terdefinisi dengan baik.
+- **Kedalaman:** Pembaca memeriksa bahwa [x + i, y + i] = [x, y] + i tidak bergantung pada wakil x dan y.
+- **Istilah dan definisi:** g/i adalah himpunan kelas x + i dengan x ∈ g. Kurung [x + i, y + i] = [x, y] + i.
+- **Notasi:** x + i menyatakan kelas ekuivalen. g/i menyatakan ruang hasil bagi.
+- **Persamaan atau metode:** Tunjukkan independensi wakil dengan mengganti x dengan x + j untuk j ∈ i, lalu periksa hasil kurung.
+- **Asumsi dan batas:** Konstruksi ini hanya valid jika i adalah ideal; untuk subaljabar biasa, kurung hasil bagi tidak terdefinisi dengan baik.
+- **Contoh penerapan:** Pada sl(2), span{h} bukan ideal karena [e, h] = −2e tidak berada di span{h}, sehingga hasil bagi tidak dibentuk darinya.
+- **Kesalahan umum:** Kesalahan umum adalah memakai kurung hasil bagi tanpa memeriksa independensi wakil.
+- **Keterkaitan:** Hasil bagi gelanggang yang analog dibahas di Buku 12 Bab 9.
+
+</details>
+
+<details>
+<summary><strong>D. Ideal maksimal dan sederhana</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memperkenalkan ideal sederhana sebagai ideal tak nol yang tidak memuat ideal lain selain nol dan dirinya.
+- **Cakupan:** Definisi ideal sederhana dan maksimal, serta hubungan dengan hasil bagi yang sederhana.
+- **Kedalaman:** Pembaca memeriksa ideal yang tidak memuat subideal tak trivial sebagai kandidat sederhana.
+- **Istilah dan definisi:** Ideal i sederhana bila i ≠ 0 dan satu-satunya ideal di dalam i adalah 0 dan i.
+- **Notasi:** 0 menyatakan ideal nol. Notasi ≠ menyatakan tidak sama dengan.
+- **Persamaan atau metode:** Periksa subideal satu per satu, lalu buktikan bahwa tidak ada ideal tengah selain nol dan i.
+- **Asumsi dan batas:** Konsep sederhana pada aljabar Lie tidak selalu sama dengan konsep pada gelanggang komutatif.
+- **Contoh penerapan:** Pada sl(2) dengan basis standar, sl(2) sendiri sederhana sebagai aljabar Lie atas R.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan ideal sederhana dengan ideal berdimensi satu.
+- **Keterkaitan:** Ideal dalam gelanggang dibahas di Buku 12 Bab 7.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada ideal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat ideal diklaim tanpa memeriksa seluruh elemen aljabar induk.
+- **Cakupan:** Kesalahan menguji ideal hanya dari subruang, kesalahan memakai hasil bagi tanpa ideal, dan kesalahan tanda kurung.
+- **Kedalaman:** Pembaca memilih elemen induk secara sistematis dan menghitung kurung dengan basis subruang.
+- **Istilah dan definisi:** Syarat ideal melibatkan semua g. Hasil bagi hanya terdefinisi dengan baik bila syarat ideal dipenuhi.
+- **Notasi:** g menyatakan aljabar induk. Notasi ⊆ menyatakan inklusi.
+- **Persamaan atau metode:** Hitung [e, i], [f, i], dan [h, i] untuk basis i, lalu periksa keanggotaan hasil di i.
+- **Asumsi dan batas:** Satu contoh gagal membatalkan ideal, tetapi satu contoh gagal sudah cukup untuk menolak klaim ideal.
+- **Contoh penerapan:** Pada gl(2), span{I} adalah ideal karena [X, I] = 0 untuk setiap X, sehingga kurung selalu berada di span{I}.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan ideal dari subaljabar tanpa memeriksa kurung dengan elemen di luar subruang.
+- **Keterkaitan:** Pembahasan ideal yang dikaitkan dengan representasi dilanjutkan di Bab 9 buku ini.
 
 </details>
 
@@ -26706,44 +27010,94 @@
 <details>
 <summary><strong>Bab 7: Aljabar Lie turunan dan pusat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Lie turunan dan pusat” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Aljabar Lie turunan dan pusat” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Fokus bab:** Bab ini memperkenalkan aljabar turunan dan pusat sebagai ukuran ketidakabelan dan elemen yang komut dengan semua.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Aljabar Lie turunan dan pusat” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung aljabar turunan dan pusat untuk contoh matriks berordo kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Lie turunan dan pusat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi perhitungan pada aljabar matriks berdimensi kecil dan belum memakai klasifikasi umum.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aljabar Lie turunan dan pusat</strong></summary>
+<summary><strong>A. Aljabar turunan [g, g]</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Aljabar Lie turunan dan pusat” dalam Aljabar Lie.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan aljabar turunan [g, g] sebagai subruang yang dibangkitkan oleh semua kurung.
+- **Cakupan:** Definisi [g, g], sifatnya sebagai ideal, dan contoh pada sl(2) dan gl(2).
+- **Kedalaman:** Pembaca menghitung semua kurung basis, lalu mengambil span dari hasil yang tidak nol.
+- **Istilah dan definisi:** [g, g] adalah span dari {[x, y] | x, y ∈ g}. Ia selalu merupakan ideal dalam g.
+- **Notasi:** [g, g] menyatakan aljabar turunan. span menyatakan ruang yang dibangkitkan.
+- **Persamaan atau metode:** Hitung kurung semua pasangan basis, lalu ambil span dari hasil itu sebagai [g, g].
+- **Asumsi dan batas:** Aljabar turunan dapat lebih kecil dari g; untuk aljabar sederhana biasanya sama dengan g.
+- **Contoh penerapan:** Pada sl(2), [e, f] = h, [h, e] = 2e, dan [h, f] = −2f, sehingga [sl(2), sl(2)] = sl(2).
+- **Kesalahan umum:** Kesalahan umum adalah menghitung hanya [e, f] lalu menyimpulkan [g, g] berdimensi satu.
+- **Keterkaitan:** Analogi aljabar turunan pada grup, yaitu subgrup komutator, berkaitan dengan subgrup normal yang dibahas di Buku 11 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aljabar Lie turunan dan pusat</strong></summary>
+<summary><strong>B. Aljabar Lie abelian dan nilpoten singkat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aljabar Lie turunan dan pusat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aljabar Lie turunan dan pusat</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aljabar Lie turunan dan pusat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar Lie turunan dan pusat</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aljabar Lie turunan dan pusat” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan aljabar abelian sebagai aljabar dengan semua kurung nol.
+- **Cakupan:** Definisi aljabar abelian, contoh pada diagonal matriks, dan hubungannya dengan [g, g] = 0.
+- **Kedalaman:** Pembaca memeriksa semua pasangan basis; bila semua kurung nol, aljabar itu abelian.
+- **Istilah dan definisi:** Aljabar abelian g memenuhi [x, y] = 0 untuk setiap x, y ∈ g. Ini setara dengan [g, g] = 0.
+- **Notasi:** Notasi abelian dipakai untuk aljabar dengan kurung nol. 0 menyatakan vektor nol.
+- **Persamaan atau metode:** Hitung kurung semua pasangan basis; jika semua hasil nol, [g, g] = 0 dan g abelian.
+- **Asumsi dan batas:** Aljabar abelian berdimensi berapa pun dapat dibentuk; keabelian tidak bergantung pada dimensi.
+- **Contoh penerapan:** Subaljabar diagonal dari gl(n) adalah abelian karena matriks diagonal selalu komut.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap aljabar tak abelian selalu memuat elemen yang tidak komut di setiap pasangan.
+- **Keterkaitan:** Konsep grup komutatif dibandingkan dengan grup tidak komutatif di Buku 11 Bab 2.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aljabar Lie turunan dan pusat</strong></summary>
+<summary><strong>C. Pusat aljabar Lie</strong></summary>
 
-**Brief:** Uji “Aljabar Lie turunan dan pusat” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan pusat z(g) sebagai himpunan elemen yang komut dengan semua elemen aljabar.
+- **Cakupan:** Definisi z(g), contoh pusat sederhana, dan hubungannya dengan ideal.
+- **Kedalaman:** Pembaca memeriksa setiap elemen z dengan menghitung [z, x] untuk basis x, lalu memastikan semuanya nol.
+- **Istilah dan definisi:** z(g) = {z ∈ g | [z, x] = 0 untuk setiap x ∈ g}. Pusat selalu merupakan ideal.
+- **Notasi:** z(g) menyatakan pusat. Notasi ∈ menyatakan keanggotaan himpunan.
+- **Persamaan atau metode:** Periksa [z, x] = 0 untuk setiap basis x; cukup uji basis karena kurung bilinear.
+- **Asumsi dan batas:** Pusat dapat nol; untuk sl(2), pusatnya adalah nol karena tidak ada elemen tak nol yang komut dengan seluruh sl(2).
+- **Contoh penerapan:** Pada sl(2), z(sl(2)) = {0}, sedangkan pada aljabar abelian z(g) = g.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap elemen diagonal berada di pusat sl(2), padahal h tidak komut dengan e.
+- **Keterkaitan:** Matriks identitas sebagai elemen netral dibahas di Buku 06 Bab 5.
+
+</details>
+
+<details>
+<summary><strong>D. Pusat dan kurung nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan hubungan pusat dengan kurung nol dan dengan dimensi aljabar.
+- **Cakupan:** Pusat sebagai himpunan kurung nol dan contoh bila pusat sama dengan seluruh aljabar.
+- **Kedalaman:** Pembaca membandingkan pusat dengan aljabar turunan untuk melihat apakah kurung memberi nol.
+- **Istilah dan definisi:** Kurung x dengan z nol untuk setiap x berarti z ∈ z(g). Pusat dan turunan saling terkait lewat dimensi.
+- **Notasi:** dim menyatakan dimensi ruang vektor. Tanda ⊆ menyatakan inklusi subruang.
+- **Persamaan atau metode:** Hitung dim z(g) dan dim [g, g] untuk aljabar kecil, lalu bandingkan keduanya dengan dimensi g.
+- **Asumsi dan batas:** Hubungan dimensi ini hanya memberi gambaran; tidak selalu menentukan struktur secara lengkap.
+- **Contoh penerapan:** Untuk aljabar abelian, dim z(g) = dim g dan [g, g] = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan pusat nol dari sifat turunan tanpa perhitungan langsung.
+- **Keterkaitan:** Batas perhitungan dimensi dibahas di Buku 07 Bab 8.
+
+</details>
+
+<details>
+<summary><strong>E. Contoh pusat pada aljabar matriks</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan perhitungan pusat untuk aljabar matriks sederhana dengan skalar sebagai kandidat.
+- **Cakupan:** Matriks skalar cI sebagai pusat gl(n) dan pembuktiannya melalui basis E_ij.
+- **Kedalaman:** Pembaca menghitung [cI, E_ij] = 0 dan menguji apakah matriks lain di pusat juga memenuhi syarat.
+- **Istilah dan definisi:** cI adalah matriks skalar dengan c pada diagonal utama dan nol di luar diagonal. I menyatakan identitas.
+- **Notasi:** c menyatakan skalar. E_ij menyatakan matriks satuan dengan 1 pada posisi (i, j).
+- **Persamaan atau metode:** Hitung kurung cI dengan E_ij; karena I komut dengan semua matriks, [cI, E_ij] = 0.
+- **Asumsi dan batas:** Pusat gl(n) memuat tepat matriks skalar; bukti lengkap membutuhkan argumen basis E_ij.
+- **Contoh penerapan:** Untuk gl(2), z(gl(2)) = span{I}, karena hanya matriks skalar yang komut dengan semua matriks 2 × 2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap matriks diagonal berada di pusat gl(n).
+- **Keterkaitan:** Matriks identitas dan elemen netral dibahas di Buku 06 Bab 5.
 
 </details>
 
@@ -26752,44 +27106,94 @@
 <details>
 <summary><strong>Bab 8: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme dan isomorfisme aljabar Lie” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan isomorfisme aljabar Lie” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Bab ini membahas pemetaan antar aljabar Lie yang menjaga kurung.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan isomorfisme aljabar Lie” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa homomorfisme dan isomorfisme aljabar Lie pada contoh matriks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme dan isomorfisme aljabar Lie” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas homomorfisme antar aljabar berdimensi hingga dan tidak membahas kategori aljabar Lie.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
+<summary><strong>A. Definisi homomorfisme aljabar Lie</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Homomorfisme dan isomorfisme aljabar Lie” pada Aljabar Lie.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan homomorfisme aljabar Lie sebagai pemetaan linear yang menjaga kurung.
+- **Cakupan:** Definisi homomorfisme, syarat φ([x, y]) = [φ(x), φ(y)], dan contoh pada matriks.
+- **Kedalaman:** Pembaca menguji linearitas φ, lalu memeriksa penjagaan kurung untuk pasangan basis.
+- **Istilah dan definisi:** φ: g → h adalah homomorfisme bila φ linear dan φ([x, y]) = [φ(x), φ(y)] untuk setiap x, y ∈ g.
+- **Notasi:** φ menyatakan pemetaan. g dan h menyatakan dua aljabar Lie.
+- **Persamaan atau metode:** Periksa linearitas, lalu periksa penjagaan kurung untuk pasangan basis; cukup bila semua basis lolos.
+- **Asumsi dan batas:** Pemetaan yang menjaga kurung tidak harus bijektif; homomorfisme dapat tidak injektif atau tidak surjektif.
+- **Contoh penerapan:** Pemetaan X ↦ tr(X) dari gl(2) ke R adalah homomorfisme karena tr([X, Y]) = 0 dan kurung di R selalu nol.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa linearitas saja tanpa memeriksa penjagaan kurung.
+- **Keterkaitan:** Homomorfisme struktur grup yang analog dibahas di Buku 11 Bab 10.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
+<summary><strong>B. Isomorfisme aljabar Lie</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Homomorfisme dan isomorfisme aljabar Lie” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
-
-**Brief:** Susun alur metode untuk “Homomorfisme dan isomorfisme aljabar Lie”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Homomorfisme dan isomorfisme aljabar Lie” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan isomorfisme sebagai homomorfisme bijektif yang inversnya juga homomorfisme.
+- **Cakupan:** Definisi isomorfisme, pembuktian invers homomorfisme, dan contoh dua basis yang berbeda.
+- **Kedalaman:** Pembaca memeriksa bijektivitas, lalu memeriksa bahwa invers juga menjaga kurung.
+- **Istilah dan definisi:** φ adalah isomorfisme bila φ homomorfisme bijektif. Invers φ⁻¹ juga homomorfisme.
+- **Notasi:** φ⁻¹ menyatakan invers pemetaan. Dua aljabar isomorfik ditulis g ≅ h.
+- **Persamaan atau metode:** Uji bijektivitas dengan injektivitas dan surjektivitas, lalu verifikasi kurung untuk invers.
+- **Asumsi dan batas:** Isomorfisme menjaga struktur aljabar, tetapi tidak selalu menjaga basis atau representasi tertentu.
+- **Contoh penerapan:** Pemetaan e ↦ 2e, f ↦ f/2, h ↦ h adalah isomorfisme sl(2) ke dirinya sendiri, sebab [2e, f/2] = h dipertahankan.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap dua aljabar berdimensi sama selalu isomorfik tanpa pemeriksaan kurung.
+- **Keterkaitan:** Konsep isomorfisme yang sama muncul di Buku 11 Bab 11 untuk grup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
+<summary><strong>C. Injektivitas dan kernel homomorfisme</strong></summary>
 
-**Brief:** Uji “Homomorfisme dan isomorfisme aljabar Lie” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa homomorfisme injektif bila dan hanya bila kernelnya nol.
+- **Cakupan:** Hubungan kernel nol dengan injektivitas dan contoh pada pemetaan linear.
+- **Kedalaman:** Pembaca menghitung kernel dan memeriksa apakah hanya vektor nol yang dipetakan ke nol.
+- **Istilah dan definisi:** φ injektif bila dan hanya bila ker φ = {0}. Syarat ini cukup untuk homomorfisme aljabar Lie.
+- **Notasi:** ker φ menyatakan kernel. {0} menyatakan himpunan berisi vektor nol.
+- **Persamaan atau metode:** Hitung ker φ dengan menyelesaikan φ(x) = 0, lalu lihat apakah solusinya hanya nol.
+- **Asumsi dan batas:** Sifat ini bergantung pada linearitas φ; pemetaan tak linear mungkin tidak memenuhinya.
+- **Contoh penerapan:** Pemetaan dari sl(2) ke gl(2) yang berupa inklusi adalah injektif karena kernelnya nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kernel nol selalu berarti surjektif, padahal itu hanya injektivitas.
+- **Keterkaitan:** Kernel dan citra pemetaan linear dibahas di Buku 07 Bab 14.
+
+</details>
+
+<details>
+<summary><strong>D. Citra homomorfisme sebagai subaljabar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa citra homomorfisme adalah subaljabar dari aljabar target.
+- **Cakupan:** Definisi citra, pembuktian penutupan, dan contoh citra pada matriks.
+- **Kedalaman:** Pembaca mengambil dua elemen citra, menghitung kurungnya, lalu memeriksa bahwa hasilnya juga citra.
+- **Istilah dan definisi:** im φ = {φ(x) | x ∈ g} adalah subaljabar dari h. Penutupan diperoleh dari φ([x, y]) = [φ(x), φ(y)].
+- **Notasi:** im φ menyatakan citra. Notasi {· | ·} menyatakan himpunan elemen yang memenuhi syarat.
+- **Persamaan atau metode:** Ambil φ(x) dan φ(y), hitung kurungnya sebagai φ([x, y]), lalu tunjukkan hasilnya ada di citra.
+- **Asumsi dan batas:** Citra selalu subaljabar; ia tidak perlu sama dengan seluruh h.
+- **Contoh penerapan:** Untuk φ dari sl(2) ke gl(2), citra adalah sl(2) jika pemetaan adalah inklusi.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap citra adalah ideal, padahal citra hanya subaljabar umumnya.
+- **Keterkaitan:** Subaljabar dan penutupan dibahas di Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada homomorfisme</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat pemetaan dinyatakan homomorfisme tanpa uji penjagaan kurung.
+- **Cakupan:** Kesalahan tidak menguji linearitas, kesalahan menyamakan injektif dengan surjektif, dan kesalahan memakai kernel salah.
+- **Kedalaman:** Pembaca membuat daftar tiga syarat dan memeriksanya berurutan: linearitas, penjagaan kurung, lalu bijektivitas bila diperlukan.
+- **Istilah dan definisi:** Homomorfisme wajib linear dan menjaga kurung. Isomorfisme tambahannya bijektif dan inversnya homomorfisme.
+- **Notasi:** φ menyatakan pemetaan. Notasi [·, ·] menyatakan kurung di aljabar yang sesuai.
+- **Persamaan atau metode:** Periksa syarat satu per satu dengan contoh kecil, lalu tulis hasil pemeriksaan.
+- **Asumsi dan batas:** Contoh yang lolos belum membuktikan homomorfisme umum; syarat harus diperiksa untuk semua elemen.
+- **Contoh penerapan:** Pemetaan X ↦ X^T pada gl(n) tidak menjaga kurung karena [X^T, Y^T] = −[X, Y]^T, sehingga bukan homomorfisme.
+- **Kesalahan umum:** Kesalahan umum adalah mengira transpos adalah homomorfisme aljabar Lie hanya karena linear.
+- **Keterkaitan:** Pembahasan transpos dan matriks simetris dilakukan di Buku 06 Bab 4.
 
 </details>
 
@@ -26798,44 +27202,94 @@
 <details>
 <summary><strong>Bab 9: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi sebagai homomorfisme ke endomorfisme” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Representasi sebagai homomorfisme ke endomorfisme” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Bab ini memperkenalkan representasi aljabar Lie sebagai homomorfisme ke aljabar endomorfisme ruang vektor.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Representasi sebagai homomorfisme ke endomorfisme” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Setelah bab ini, pembaca dapat menulis representasi sebagai matriks dan memeriksa syaratnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Representasi sebagai homomorfisme ke endomorfisme” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas representasi berdimensi hingga pada medan bilangan real atau kompleks.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
+<summary><strong>A. Definisi representasi aljabar Lie</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Representasi sebagai homomorfisme ke endomorfisme” dalam Aljabar Lie dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan representasi sebagai homomorfisme dari aljabar Lie ke aljabar endomorfisme ruang vektor.
+- **Cakupan:** Definisi representasi, ruang V, dan syarat ρ([x, y]) = [ρ(x), ρ(y)] dengan kurung komutator.
+- **Kedalaman:** Pembaca memeriksa setiap ρ(x) sebagai operator linear, lalu memeriksa penjagaan kurung.
+- **Istilah dan definisi:** Representasi ρ: g → gl(V) adalah homomorfisme aljabar Lie. gl(V) memuat semua operator linear pada V.
+- **Notasi:** gl(V) menyatakan aljabar endomorfisme V. ρ(x) menyatakan operator pada ruang V.
+- **Persamaan atau metode:** Tulis ρ(x) sebagai matriks terhadap basis V, lalu periksa ρ([x, y]) = ρ(x)ρ(y) − ρ(y)ρ(x).
+- **Asumsi dan batas:** Representasi bergantung pada pilihan ruang V dan basisnya; matriks berubah bila basis berubah.
+- **Contoh penerapan:** Aljabar gl(V) dengan kurung komutator adalah aljabar Lie yang memuat semua endomorfisme V.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap representasi harus injektif, padahal kernel representasi boleh tidak nol.
+- **Keterkaitan:** Perubahan basis dan matriks representasi dibahas di Buku 07 Bab 15.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
+<summary><strong>B. Representasi matriks dan perubahan basis</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Representasi sebagai homomorfisme ke endomorfisme” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
-
-**Brief:** Susun alur metode untuk “Representasi sebagai homomorfisme ke endomorfisme”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Representasi sebagai homomorfisme ke endomorfisme” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bagaimana representasi dinyatakan sebagai matriks pada basis tertentu dan bagaimana matriksnya berubah.
+- **Cakupan:** Matriks representasi, perubahan basis P, dan hubungan ρ'(x) = P⁻¹ρ(x)P.
+- **Kedalaman:** Pembaca menghitung matriks representasi pada dua basis, lalu memeriksa hubungan P⁻¹ρ(x)P.
+- **Istilah dan definisi:** Jika P adalah matriks transisi basis, maka ρ'(x) = P⁻¹ρ(x)P menyatakan representasi yang sama.
+- **Notasi:** P menyatakan matriks transisi. P⁻¹ menyatakan invers P.
+- **Persamaan atau metode:** Hitung P⁻¹ dengan eliminasi Gauss-Jordan, lalu kalikan dengan ρ(x) dan P.
+- **Asumsi dan batas:** Perubahan basis tidak mengubah nilai kurung karena kurung komutator bersifat kovarian terhadap konjugasi.
+- **Contoh penerapan:** Untuk ρ(x) = diag(1, 2) dan P = [[1, 1], [0, 1]], hasil P⁻¹ρ(x)P adalah [[1, −1], [0, 2]].
+- **Kesalahan umum:** Kesalahan umum adalah menulis P ρ(x) P⁻¹ tanpa memperhatikan arah transisi basis.
+- **Keterkaitan:** Invers matriks dibahas di Buku 06 Bab 7 dan Buku 06 Bab 8.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
+<summary><strong>C. Representasi sebagai aksi pada ruang vektor</strong></summary>
 
-**Brief:** Uji “Representasi sebagai homomorfisme ke endomorfisme” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan representasi sebagai aksi aljabar Lie pada ruang vektor V.
+- **Cakupan:** Definisi aksi x · v = ρ(x)v dan sifat [x, y] · v = x · (y · v) − y · (x · v).
+- **Kedalaman:** Pembaca memeriksa aksi pada vektor basis dan membandingkan hasil dengan kurung operator.
+- **Istilah dan definisi:** x · v menyatakan aksi x pada v. ρ(x)v menyatakan hasil operator pada vektor v.
+- **Notasi:** Vektor v ∈ V dan operator ρ(x) dinyatakan dalam matriks terhadap basis V.
+- **Persamaan atau metode:** Terapkan ρ(x) dan ρ(y) pada v secara berurutan, lalu bandingkan dengan ρ([x, y])v.
+- **Asumsi dan batas:** Aksi ini hanya didefinisikan lewat ρ; tidak ada aksi lain yang diasumsikan.
+- **Contoh penerapan:** Pada representasi standar sl(2) pada R², ρ(h)e1 = e1 dan ρ(h)e2 = −e2.
+- **Kesalahan umum:** Kesalahan umum adalah menukar urutan aksi, sehingga tanda kurung operator terbalik.
+- **Keterkaitan:** Ruang vektor dan operator linear dibahas di Buku 07 Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Representasi trivial dan representasi adjoint singkat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memperkenalkan representasi trivial dan memberi pengantar representasi adjoint yang dibahas lebih rinci nanti.
+- **Cakupan:** Representasi trivial ρ(x) = 0, dan representasi adjoint ad: g → gl(g) sebagai contoh penting.
+- **Kedalaman:** Pembaca memeriksa bahwa representasi trivial menjaga kurung karena semua hasilnya nol.
+- **Istilah dan definisi:** ρ(x) = 0 untuk setiap x adalah representasi trivial. ad_x(y) = [x, y] mendefinisikan representasi adjoint.
+- **Notasi:** ad menyatakan representasi adjoint. Notasi 0 menyatakan operator nol.
+- **Persamaan atau metode:** Untuk representasi trivial, cukup periksa 0 = [0, 0]; untuk ad, periksa identitas Jacobi dari Bab 3.
+- **Asumsi dan batas:** Representasi trivial tidak membawa informasi struktur; ia berguna sebagai kasus batas.
+- **Contoh penerapan:** Untuk sl(2), representasi adjoint berdimensi tiga dan dibahas lebih rinci di Bab 10.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap representasi trivial sebagai homomorfisme yang tidak menjaga kurung.
+- **Keterkaitan:** Representasi adjoint dibahas rinci di Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada representasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat representasi dibangun tanpa memeriksa penjagaan kurung atau bentuk matriks.
+- **Cakupan:** Kesalahan urutan perkalian, kesalahan basis, dan kesalahan menganggap representasi selalu injektif.
+- **Kedalaman:** Pembaca memeriksa urutan perkalian, basis yang dipakai, dan syarat homomorfisme secara terpisah.
+- **Istilah dan definisi:** Representasi wajib menjaga kurung terhadap komutator operator. Basis yang dipakai harus dinyatakan dengan jelas.
+- **Notasi:** ρ menyatakan representasi. Tanda gl(V) menyatakan aljabar operator linear pada V.
+- **Persamaan atau metode:** Tulis matriks representasi, lalu cek ρ([x, y]) terhadap ρ(x)ρ(y) − ρ(y)ρ(x) untuk pasangan basis.
+- **Asumsi dan batas:** Satu pasangan basis yang lolos tidak membuktikan representasi; syarat harus diperiksa untuk semua pasangan basis.
+- **Contoh penerapan:** Pada sl(2), pemetaan yang mengirim e, f, h ke matriks diagonal sembarang tidak menjaga kurung, karena [e, f] = h tidak nol sedangkan kurung dua matriks diagonal selalu nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap representasi selalu berdimensi sama dengan aljabar induknya.
+- **Keterkaitan:** Pemeriksaan representasi dalam kerangka kerja gelanggang dibahas di Buku 12 Bab 13.
 
 </details>
 
@@ -26844,44 +27298,94 @@
 <details>
 <summary><strong>Bab 10: Representasi adjoint</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Representasi adjoint” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Representasi adjoint” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Fokus bab:** Bab ini membahas representasi adjoint sebagai contoh representasi alami dari aljabar Lie pada dirinya sendiri.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Representasi adjoint” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung matriks adjoint untuk basis aljabar kecil dan memeriksa penjagaan kurung.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Representasi adjoint” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas adjoint pada aljabar berdimensi hingga dengan basis yang dinyatakan secara eksplisit.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Representasi adjoint</strong></summary>
+<summary><strong>A. Definisi representasi adjoint</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Representasi adjoint” dalam Aljabar Lie; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan representasi adjoint sebagai pemetaan dari aljabar Lie ke operator kurung terhadap dirinya sendiri.
+- **Cakupan:** Definisi ad_x(y) = [x, y] dan sifat bahwa ad_x adalah operator linear pada g.
+- **Kedalaman:** Pembaca menghitung ad_x untuk basis x, lalu menulis matriksnya terhadap basis g.
+- **Istilah dan definisi:** ad: g → gl(g) dengan ad(x) = ad_x adalah representasi adjoint. Setiap ad_x linear pada g.
+- **Notasi:** ad menyatakan representasi adjoint. gl(g) menyatakan aljabar operator linear pada g.
+- **Persamaan atau metode:** Hitung [x, b_j] untuk setiap basis b_j, lalu tulis koefisiennya sebagai kolom matriks ad_x.
+- **Asumsi dan batas:** Representasi adjoint selalu ada untuk setiap aljabar Lie; ia tidak memerlukan pilihan tambahan.
+- **Contoh penerapan:** Untuk sl(2) dengan basis e, f, h, matriks ad_e memuat koefisien [e, e], [e, f], dan [e, h].
+- **Kesalahan umum:** Kesalahan umum adalah menulis koefisien sebagai baris, padahal konvensi kolom diikuti pada bab ini.
+- **Keterkaitan:** Representasi umum dibahas di Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Representasi adjoint</strong></summary>
+<summary><strong>B. Matriks adjoint sl(2)</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Representasi adjoint” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Representasi adjoint</strong></summary>
-
-**Brief:** Susun alur metode untuk “Representasi adjoint”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Representasi adjoint</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Representasi adjoint” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung matriks adjoint sl(2) terhadap basis e, f, h untuk memperlihatkan representasi berdimensi tiga.
+- **Cakupan:** Perhitungan ad_e, ad_f, dan ad_h dengan tabel kurung basis sl(2).
+- **Kedalaman:** Pembaca memakai tabel [e, f] = h, [h, e] = 2e, [h, f] = −2f untuk menyusun tiga matriks.
+- **Istilah dan definisi:** ad_e memetakan f ke h, h ke −2e, dan e ke nol. Matriks ad_e memiliki dua entri non-nol di luar diagonal.
+- **Notasi:** ad_e, ad_f, dan ad_h menyatakan operator adjoint. Urutan basis adalah e, f, h.
+- **Persamaan atau metode:** Susun koefisien [x, b_j] sebagai kolom untuk setiap x, lalu periksa dengan tabel kurung basis.
+- **Asumsi dan batas:** Matriks yang dihasilkan bergantung pada urutan basis; urutan lain memberi matriks yang berkonjugasi.
+- **Contoh penerapan:** Dengan urutan (e, f, h), ad_h = diag(2, −2, 0) karena [h, e] = 2e, [h, f] = −2f, dan [h, h] = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menyusun ad_h dengan entri 2 dan −2 pada posisi yang keliru.
+- **Keterkaitan:** Matriks sebagai representasi dibahas di Buku 07 Bab 15.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Representasi adjoint</strong></summary>
+<summary><strong>C. Penjagaan kurung oleh adjoint</strong></summary>
 
-**Brief:** Uji “Representasi adjoint” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa representasi adjoint memenuhi ad_[x, y] = [ad_x, ad_y].
+- **Cakupan:** Pembuktian dari identitas Jacobi dan bentuk komutator operator ad_x ad_y − ad_y ad_x.
+- **Kedalaman:** Pembaca menguji identitas pada vektor z dan membandingkan dua sisi dengan Jacobi.
+- **Istilah dan definisi:** ad_[x, y] = [ad_x, ad_y] berarti ad_[x, y](z) = ad_x(ad_y z) − ad_y(ad_x z).
+- **Notasi:** [ad_x, ad_y] menyatakan komutator operator. z menyatakan vektor pada g.
+- **Persamaan atau metode:** Ekspansikan kedua sisi pada z, lalu gunakan identitas Jacobi untuk menyamakan suku.
+- **Asumsi dan batas:** Pembuktian ini bergantung pada identitas Jacobi; tanpa itu, ad tidak menjaga kurung.
+- **Contoh penerapan:** Pada sl(2), ad_h ad_e − ad_e ad_h = 2 ad_e, sesuai dengan [h, e] = 2e.
+- **Kesalahan umum:** Kesalahan umum adalah menulis ad_x ad_y tanpa tanda minus, sehingga komutator operator tidak tercapai.
+- **Keterkaitan:** Identitas Jacobi dibahas di Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Kernel adjoint dan pusat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa kernel representasi adjoint sama dengan pusat aljabar Lie.
+- **Cakupan:** Hubungan ker ad = z(g), dengan contoh pada sl(2) dan aljabar abelian.
+- **Kedalaman:** Pembaca memeriksa ad_x = 0 untuk setiap basis x dan melihat bahwa x berada di pusat.
+- **Istilah dan definisi:** ker ad = {x ∈ g | ad_x = 0} = z(g). Kernel adjoint adalah pusat.
+- **Notasi:** ker ad menyatakan kernel adjoint. z(g) menyatakan pusat g.
+- **Persamaan atau metode:** Hitung ad_x dan cek apakah ad_x memetakan semua y ke nol. Jika ya, x ∈ z(g).
+- **Asumsi dan batas:** Kesamaan ker ad = z(g) hanya berlaku untuk representasi adjoint, bukan representasi umum.
+- **Contoh penerapan:** Pada sl(2), ker ad = {0}, sehingga adjoint sl(2) injektif.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kernel adjoint selalu tidak nol, padahal untuk aljabar sederhana kernelnya nol.
+- **Keterkaitan:** Pusat aljabar Lie dibahas di Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada adjoint</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat matriks adjoint disusun dan saat sifat penjagaan kurung diuji.
+- **Cakupan:** Kesalahan orientasi kolom, kesalahan tanda, dan kesalahan urutan basis pada perhitungan.
+- **Kedalaman:** Pembaca menyusun matriks adjoint dengan langkah tetap: hitung kurung, tulis koefisien kolom, lalu periksa tanda.
+- **Istilah dan definisi:** Konvensi kolom berarti kolom ke-j berisi koefisien [x, b_j] terhadap basis. Tanda minus berasal dari urutan kurung.
+- **Notasi:** Koefisien menyatakan bilangan yang muncul di depan basis. Tanda minus menyatakan negatif.
+- **Persamaan atau metode:** Hitung ad_x pada tiap basis, susun sebagai kolom, lalu verifikasi dengan identitas kurung.
+- **Asumsi dan batas:** Contoh satu basis tidak cukup untuk membuktikan matriks adjoint secara umum.
+- **Contoh penerapan:** Untuk [h, f] = −2f, kolom kedua ad_h harus memuat −2 pada baris kedua, bukan 2.
+- **Kesalahan umum:** Kesalahan umum adalah membalik konvensi baris dan kolom sehingga matriks adjoint menjadi transpos yang salah.
+- **Keterkaitan:** Perbandingan representasi adjoint dengan representasi lain dibahas di Bab 15 buku ini.
 
 </details>
 
@@ -26890,44 +27394,94 @@
 <details>
 <summary><strong>Bab 11: Aljabar Lie nilpoten dan solvabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Lie nilpoten dan solvabel” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Aljabar Lie nilpoten dan solvabel” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini mengklasifikasikan aljabar Lie berdasarkan keterbatasan turunan dan pusat yang berulang.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Aljabar Lie nilpoten dan solvabel” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu aljabar Lie kecil nilpoten atau solvabel.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Lie nilpoten dan solvabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas deret pusat dan deret turunan untuk aljabar berdimensi kecil dan tidak membahas klasifikasi umum.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aljabar Lie nilpoten dan solvabel</strong></summary>
+<summary><strong>A. Deret turunan aljabar Lie</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Aljabar Lie nilpoten dan solvabel” dalam Aljabar Lie. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan deret turunan g ⊇ [g, g] ⊇ [[g, g], [g, g]] dan seterusnya sebagai alat klasifikasi aljabar.
+- **Cakupan:** Definisi deret turunan g^(0) = g dan g^(k+1) = [g^(k), g^(k)], serta contoh pada aljabar kecil.
+- **Kedalaman:** Pembaca menghitung g^(1) = [g, g], lalu g^(2) = [g^(1), g^(1)], hingga hasilnya nol atau stabil.
+- **Istilah dan definisi:** g^(k+1) = [g^(k), g^(k)] adalah deret turunan. g^(k) menyatakan turunan ke-k.
+- **Notasi:** g^(k) menyatakan turunan ke-k. Panah berulang menunjukkan urutan subruang yang mengecil.
+- **Persamaan atau metode:** Hitung turunan langkah demi langkah dengan span dari kurung elemen; hentikan bila hasilnya nol.
+- **Asumsi dan batas:** Deret turunan dapat stabil pada nilai bukan nol; pada kasus itu aljabar tidak solvabel.
+- **Contoh penerapan:** Untuk aljabar abelian, g^(1) = 0 sehingga deret turunan langsung mencapai nol.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung g^(2) sebagai [g, g] lagi tanpa memakai g^(1) sebagai argumen.
+- **Keterkaitan:** Analogi deret turunan pada grup dibahas di Buku 11 Bab 9 sebagai subgrup normal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aljabar Lie nilpoten dan solvabel</strong></summary>
+<summary><strong>B. Aljabar solvabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aljabar Lie nilpoten dan solvabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aljabar Lie nilpoten dan solvabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aljabar Lie nilpoten dan solvabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar Lie nilpoten dan solvabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aljabar Lie nilpoten dan solvabel” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan aljabar solvabel sebagai aljabar yang deret turunannya mencapai nol.
+- **Cakupan:** Definisi solvabel, contoh aljabar abelian, dan contoh aljabar segitiga atas.
+- **Kedalaman:** Pembaca memeriksa apakah ada k dengan g^(k) = 0, lalu menyimpulkan solvabilitas dari hasil itu.
+- **Istilah dan definisi:** g solvabel bila ada k sehingga g^(k) = 0. Setiap aljabar abelian solvabel.
+- **Notasi:** g^(k) = 0 menyatakan turunan ke-k nol. Notasi ini dipakai untuk semua aljabar pada bab ini.
+- **Persamaan atau metode:** Hitung g^(1), g^(2), dan seterusnya, lalu tentukan k terkecil dengan g^(k) = 0.
+- **Asumsi dan batas:** Solvabilitas tidak berarti setiap elemen komut; ia hanya menyatakan turunan berhingga mencapai nol.
+- **Contoh penerapan:** Aljabar b(2) segitiga atas berdimensi tiga adalah solvabel karena [b(2), b(2)] memiliki dimensi lebih kecil.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan solvabel dari dimensi kecil, padahal solvabilitas bergantung pada deret turunan.
+- **Keterkaitan:** Contoh grup kecil dengan struktur siklik dibahas di Buku 11 Bab 5.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aljabar Lie nilpoten dan solvabel</strong></summary>
+<summary><strong>C. Aljabar nilpoten dan deret pusat</strong></summary>
 
-**Brief:** Uji “Aljabar Lie nilpoten dan solvabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan deret pusat sebagai dasar aljabar nilpoten.
+- **Cakupan:** Definisi deret pusat C^0 = g dan C^(k+1) = [g, C^k], serta syarat C^k = 0 untuk nilpoten.
+- **Kedalaman:** Pembaca menghitung [g, g], [g, [g, g]], dan seterusnya sampai hasil nol.
+- **Istilah dan definisi:** g nilpoten bila ada k sehingga C^k = 0. Dalam buku ini deret pusat ditulis C^k.
+- **Notasi:** C^k menyatakan deret pusat ke-k. Setiap C^(k+1) dibentuk dari kurung dengan g dan C^k.
+- **Persamaan atau metode:** Hitung kurung berulang dengan g, lalu periksa apakah hasil ke-k nol.
+- **Asumsi dan batas:** Setiap aljabar nilpoten solvabel, tetapi sebaliknya tidak selalu benar.
+- **Contoh penerapan:** Aljabar n(3) dari matriks segitiga atas dengan diagonal nol adalah nilpoten.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap nilpoten dan solvabel sama, padahal nilpoten lebih kuat.
+- **Keterkaitan:** Konsep nilpoten pada gelanggang dibahas di Buku 12 Bab 5.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh n(3) sebagai aljabar Heisenberg</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa n(3) adalah contoh aljabar nilpoten yang tidak abelian.
+- **Cakupan:** Basis E12, E23, E13 pada matriks segitiga atas dengan diagonal nol dan tabel kurungnya.
+- **Kedalaman:** Pembaca menghitung [E12, E23] = E13 dan menunjukkan bahwa semua kurung lanjutan nol.
+- **Istilah dan definisi:** n(3) adalah himpunan matriks 3 × 3 segitiga atas dengan diagonal nol. Basisnya E12, E23, E13.
+- **Notasi:** n(3) menyatakan aljabar nilpoten. E_ij menyatakan matriks satuan pada posisi (i, j).
+- **Persamaan atau metode:** Hitung kurung antar basis, lalu periksa bahwa [E13, ·] = 0 untuk semua basis.
+- **Asumsi dan batas:** Contoh ini memberi aljabar nilpoten tak abelian; ia tidak mewakili semua aljabar nilpoten.
+- **Contoh penerapan:** Untuk n(3), [E12, E23] = E13, sedangkan [E12, E13] = 0 dan [E23, E13] = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung [E12, E23] = 0 karena keduanya segitiga atas.
+- **Keterkaitan:** Matriks segitiga atas dibahas di Bab 6 buku ini melalui subaljabar Borel.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada nilpoten dan solvabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat deret turunan atau pusat dihitung dengan urutan argumen yang keliru.
+- **Cakupan:** Kesalahan urutan kurung, kesalahan menyimpulkan solvabel tanpa k, dan kesalahan nilai pusat.
+- **Kedalaman:** Pembaca menuliskan setiap langkah deret, memberi nama subruang, lalu memeriksa hasil nol.
+- **Istilah dan definisi:** Deret turunan menggunakan kurung dari turunan sebelumnya. Deret pusat selalu kurung dengan g.
+- **Notasi:** C^k dan g^(k) berbeda. Keduanya diuji dengan cara yang berbeda, sehingga harus ditulis terpisah.
+- **Persamaan atau metode:** Tulis tiga langkah pertama dari setiap deret, lalu tentukan apakah hasil stabil atau nol.
+- **Asumsi dan batas:** Satu langkah nol tidak membuktikan nilpoten; hasil nol harus dicapai untuk k tertentu.
+- **Contoh penerapan:** Untuk aljabar nilpoten, C^k = 0 mengimplikasikan solvabel, tetapi tidak sebaliknya.
+- **Kesalahan umum:** Kesalahan umum adalah menyangka C^2 sama dengan g^(2), padahal argumen kurungnya berbeda sehingga nilainya dapat berbeda.
+- **Keterkaitan:** Batas penerapan kriteria dibahas di Bab 15 buku ini.
 
 </details>
 
@@ -26936,44 +27490,94 @@
 <details>
 <summary><strong>Bab 12: Komutator dan deret turunan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Komutator dan deret turunan” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Komutator dan deret turunan” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Fokus bab:** Bab ini menghubungkan komutator dengan deret turunan dan menunjukkan bagaimana turunan memperkecil aljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Komutator dan deret turunan” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung deret turunan untuk aljabar matriks kecil dan membedakan dari deret pusat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Komutator dan deret turunan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas turunan pada matriks berordo kecil dan tidak membahas hubungan umum dengan ruang modul.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Komutator dan deret turunan</strong></summary>
+<summary><strong>A. Turunan pertama sebagai span komutator</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Komutator dan deret turunan” dalam Aljabar Lie, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa turunan pertama adalah span dari semua komutator elemen aljabar.
+- **Cakupan:** Definisi [g, g] sebagai span komutator dan contoh pada sl(2) serta gl(2).
+- **Kedalaman:** Pembaca menghitung semua komutator basis, lalu mengambil span hasil untuk memperoleh [g, g].
+- **Istilah dan definisi:** [g, g] = span{[x, y] | x, y ∈ g}. Ia subaljabar dan bahkan ideal dalam g.
+- **Notasi:** span menyatakan ruang yang dibangkitkan. [g, g] menyatakan turunan pertama.
+- **Persamaan atau metode:** Hitung semua kurung basis, lalu cari dimensi span hasil itu.
+- **Asumsi dan batas:** [g, g] bisa lebih kecil dari g; untuk gl(n) ia sama dengan sl(n).
+- **Contoh penerapan:** Pada gl(2), [g, g] = sl(2) karena setiap matriks berjejak nol dapat dinyatakan sebagai komutator.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap [g, g] selalu sama dengan g.
+- **Keterkaitan:** Subruang dan span dibahas di Buku 07 Bab 5.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Komutator dan deret turunan</strong></summary>
+<summary><strong>B. Turunan kedua dan seterusnya</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Komutator dan deret turunan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Komutator dan deret turunan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Komutator dan deret turunan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Komutator dan deret turunan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Komutator dan deret turunan” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperluas turunan ke tingkat kedua dan seterusnya untuk aljabar yang mengecil.
+- **Cakupan:** Definisi g^(2) = [g^(1), g^(1)] dan contoh bagaimana dimensi turun.
+- **Kedalaman:** Pembaca menghitung g^(2) dari g^(1), lalu membandingkan dimensi setiap tingkat.
+- **Istilah dan definisi:** g^(2) adalah span dari kurung elemen g^(1). Dimensi turunan tidak naik dari tingkat ke tingkat.
+- **Notasi:** g^(k) menyatakan turunan ke-k. dim menyatakan dimensi ruang.
+- **Persamaan atau metode:** Hitung g^(2) dari basis g^(1) dan catat dimensi setiap tingkat dalam tabel kecil.
+- **Asumsi dan batas:** Deret dapat berhenti pada aljabar nol atau pada aljabar yang tidak berubah lagi.
+- **Contoh penerapan:** Untuk b(2) segitiga atas, g^(1) berdimensi satu dan g^(2) = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung g^(2) dari g, bukan dari g^(1).
+- **Keterkaitan:** Kriteria solvabel dibahas di Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Komutator dan deret turunan</strong></summary>
+<summary><strong>C. Perbedaan turunan dan deret pusat</strong></summary>
 
-**Brief:** Uji “Komutator dan deret turunan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa deret turunan dan deret pusat dapat memberi hasil berbeda pada aljabar yang sama.
+- **Cakupan:** Perbedaan argumen kurung: deret turunan memakai turunan sebelumnya, deret pusat memakai g.
+- **Kedalaman:** Pembaca menghitung kedua deret pada satu aljabar, lalu mencatat tingkat terakhir yang tidak nol.
+- **Istilah dan definisi:** Deret turunan memakai [g^(k), g^(k)]. Deret pusat memakai [g, C^k].
+- **Notasi:** C^k menyatakan deret pusat. g^(k) menyatakan deret turunan.
+- **Persamaan atau metode:** Tulis dua deret berdampingan untuk aljabar yang sama, lalu bandingkan tingkat nolnya.
+- **Asumsi dan batas:** Deret pusat yang nol selalu memberi deret turunan nol; kebalikannya tidak selalu benar.
+- **Contoh penerapan:** Pada n(3), turunan pertama adalah span{E13} dan turunan kedua nol.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan kedua deret karena keduanya menghasilkan kurung.
+- **Keterkaitan:** Batas perbandingan dibahas di Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh turunan pada gl(3)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung turunan gl(3) sebagai contoh ketika turunan pertama tetap besar.
+- **Cakupan:** Turunan [gl(3), gl(3)] = sl(3), dengan argumen pada basis matriks satuan.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap E_ij dengan i ≠ j adalah komutator, dan setiap E_ii − E_jj juga.
+- **Istilah dan definisi:** gl(3) menyatakan semua matriks 3 × 3. sl(3) menyatakan matriks berjejak nol berordo 3.
+- **Notasi:** E_ij menyatakan matriks satuan. Tanda ≠ menyatakan tidak sama dengan.
+- **Persamaan atau metode:** Tulis E_ij = [E_ik, E_kj] untuk k yang berbeda, lalu periksa hasil untuk E_ii − E_jj.
+- **Asumsi dan batas:** Untuk n = 1, gl(1) abelian sehingga turunannya nol.
+- **Contoh penerapan:** Untuk gl(3), dim [gl(3), gl(3)] = 8 dan dim gl(3) = 9.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap turunan gl(3) berisi semua matriks 3 × 3, padahal jejaknya nol.
+- **Keterkaitan:** Matriks satuan dan dimensi dibahas di Buku 07 Bab 8.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada turunan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat turunan dihitung dari argumen yang salah atau dari span yang tidak lengkap.
+- **Cakupan:** Kesalahan argumen kurung, kesalahan span tidak lengkap, dan kesalahan dimensi.
+- **Kedalaman:** Pembaca memeriksa setiap kurung dari basis, lalu memastikan span memuat semua hasil.
+- **Istilah dan definisi:** Span harus memuat semua kurung dari pasangan elemen. Kurung dari beberapa basis saja belum cukup.
+- **Notasi:** Span menyatakan ruang yang dibangkitkan. Dimensi menyatakan banyak basis.
+- **Persamaan atau metode:** Hitung semua pasangan basis, susun hasilnya, lalu cari rank untuk menentukan dimensi span.
+- **Asumsi dan batas:** Kurung beberapa pasang basis tidak membuktikan turunan lengkap; semua pasangan perlu dicek.
+- **Contoh penerapan:** Pada sl(2), [sl(2), sl(2)] = sl(2) berdimensi tiga, bukan satu, walaupun [e, f] = h hanya satu kurung basis.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung dimensi turunan dari hanya satu kurung tak nol.
+- **Keterkaitan:** Dimensi hasil kurung dihitung dengan rank pada Buku 07 Bab 12.
 
 </details>
 
@@ -26982,44 +27586,94 @@
 <details>
 <summary><strong>Bab 13: Aljabar Lie klasik sebagai contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Lie klasik sebagai contoh” sebagai keterampilan terukur: pembaca harus memverifikasi identitas Lie yang relevan untuk “Aljabar Lie klasik sebagai contoh” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Fokus bab:** Bab ini menyajikan aljabar Lie klasik gl(n), sl(n), so(n), dan sp(n) sebagai contoh standar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Lie yang relevan untuk “Aljabar Lie klasik sebagai contoh” dan membangun contoh melalui kurung atau representasi yang ditetapkan.
+**Capaian bab:** Setelah bab ini, pembaca dapat mengenali aljabar klasik kecil dan memeriksa syarat keanggotaannya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Lie klasik sebagai contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas aljabar klasik untuk n kecil dan tidak membahas klasifikasi lengkap aljabar sederhana.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aljabar Lie klasik sebagai contoh</strong></summary>
+<summary><strong>A. gl(n) dan sl(n) sebagai aljabar klasik</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Aljabar Lie klasik sebagai contoh” dalam Aljabar Lie.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengulang gl(n) dan sl(n) sebagai aljabar klasik pertama yang dipelajari.
+- **Cakupan:** Definisi gl(n) dan sl(n) serta syarat jejak nol untuk sl(n).
+- **Kedalaman:** Pembaca memeriksa jejak matriks untuk menentukan anggota sl(n), lalu menghitung dimensi sl(n).
+- **Istilah dan definisi:** gl(n) memuat semua matriks n × n. sl(n) memuat matriks dengan tr(X) = 0.
+- **Notasi:** tr menyatakan jejak. sl(n) menyatakan special linear dan dimensinya n² − 1.
+- **Persamaan atau metode:** Periksa tr(X) = 0 untuk X dalam gl(n), lalu hitung dimensi dengan mengurangi satu syarat linear.
+- **Asumsi dan batas:** Dimensi n² − 1 tetap berlaku pada setiap medan, tetapi pada karakteristik yang membagi n, sl(n) memuat pusat tak nol.
+- **Contoh penerapan:** Untuk n = 2, sl(2) berdimensi tiga dengan basis e, f, dan h.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap sl(n) memuat semua matriks dengan determinan satu, padahal syaratnya jejak nol.
+- **Keterkaitan:** Determinan matriks dibahas di Buku 06 Bab 10.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aljabar Lie klasik sebagai contoh</strong></summary>
+<summary><strong>B. so(n) sebagai matriks skew-simetris</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aljabar Lie klasik sebagai contoh” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aljabar Lie klasik sebagai contoh</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aljabar Lie klasik sebagai contoh”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar Lie klasik sebagai contoh</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aljabar Lie klasik sebagai contoh” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan so(n) sebagai aljabar matriks skew-simetris yang tertutup terhadap kurung.
+- **Cakupan:** Definisi so(n) sebagai X dengan Xᵀ = −X dan dimensi n(n − 1)/2.
+- **Kedalaman:** Pembaca memeriksa Xᵀ = −X, lalu menghitung dimensi dari entri di atas diagonal.
+- **Istilah dan definisi:** so(n) = {X ∈ gl(n) | Xᵀ = −X}. Dimensinya n(n − 1)/2.
+- **Notasi:** so(n) menyatakan aljabar ortogonal khusus. Xᵀ menyatakan transpos dari X.
+- **Persamaan atau metode:** Hitung dimensi dengan menghitung entri di atas diagonal, karena entri diagonal harus nol.
+- **Asumsi dan batas:** Dimensi n(n − 1)/2 tidak bergantung pada pilihan bilangan real atau kompleks pada perhitungan ini.
+- **Contoh penerapan:** Untuk n = 3, so(3) berdimensi tiga dan isomorfik dengan R³ dengan produk silang dari Bab 2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap diagonal matriks skew-simetris boleh tak nol.
+- **Keterkaitan:** Transpos dibahas di Buku 06 Bab 4.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aljabar Lie klasik sebagai contoh</strong></summary>
+<summary><strong>C. sp(2) dan matriks simplektik</strong></summary>
 
-**Brief:** Uji “Aljabar Lie klasik sebagai contoh” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan sp(2) sebagai aljabar matriks yang memenuhi syarat simplektik.
+- **Cakupan:** Definisi sp(2) sebagai matriks X yang memenuhi XᵀJ + JX = 0 dengan J tertentu.
+- **Kedalaman:** Pembaca memeriksa syarat matriks X pada J, lalu melihat bahwa sp(2) = sl(2) untuk ordo dua.
+- **Istilah dan definisi:** sp(2) = {X ∈ gl(2) | XᵀJ + JX = 0} dengan J = [[0, 1], [−1, 0]].
+- **Notasi:** J menyatakan matriks simplektik. sp(2) menyatakan aljabar simplektik.
+- **Persamaan atau metode:** Substitusi X ke syarat XᵀJ + JX = 0, lalu selesaikan sistem linear untuk entri X.
+- **Asumsi dan batas:** Untuk ordo dua, sp(2) dan sl(2) isomorfik; perbedaan muncul pada ordo yang lebih tinggi.
+- **Contoh penerapan:** Untuk X = [[a, b], [c, d]], syarat sp(2) memberi d = −a, sehingga jejaknya nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap sp(2) sama dengan so(2) karena keduanya berdimensi kecil.
+- **Keterkaitan:** Sistem linear dan syarat keanggotaan dibahas di Buku 07 Bab 10.
+
+</details>
+
+<details>
+<summary><strong>D. Dimensi aljabar klasik kecil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan dimensi gl(n), sl(n), so(n), dan sp(n) untuk n kecil dalam satu tabel.
+- **Cakupan:** Rumus dimensi untuk setiap aljabar dan contoh nilai pada n = 2 dan n = 3.
+- **Kedalaman:** Pembaca mengisi tabel dimensi dengan menghitung rumus untuk setiap n kecil.
+- **Istilah dan definisi:** dim gl(n) = n², dim sl(n) = n² − 1, dim so(n) = n(n − 1)/2, dim sp(2m) = m(2m + 1).
+- **Notasi:** m menyatakan bilangan asli dalam sp(2m). Notasi dim menyatakan dimensi ruang vektor.
+- **Persamaan atau metode:** Substitusi n atau m ke rumus, lalu tulis hasil dalam tabel tanpa mengulang perhitungan.
+- **Asumsi dan batas:** Rumus berlaku untuk bilangan real atau kompleks; medan lain dapat mengubah bentuk aljabar.
+- **Contoh penerapan:** Untuk n = 3: gl(3) = 9, sl(3) = 8, so(3) = 3, dan sp(4) = 10.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan dim sp(n) dengan dim so(n) tanpa memeriksa ordo.
+- **Keterkaitan:** Dimensi ruang vektor dibahas di Buku 07 Bab 8.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada aljabar klasik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat keanggotaan aljabar klasik diperiksa dengan syarat yang keliru.
+- **Cakupan:** Kesalahan syarat jejak, kesalahan transpos, dan kesalahan syarat simplektik.
+- **Kedalaman:** Pembaca menuliskan syarat keanggotaan secara eksplisit lalu menguji satu contoh.
+- **Istilah dan definisi:** Setiap aljabar klasik memiliki syarat keanggotaan sendiri. Syarat itu harus disebut sebelum perhitungan.
+- **Notasi:** Syarat keanggotaan adalah pernyataan yang harus dipenuhi oleh matriks X untuk berada di aljabar.
+- **Persamaan atau metode:** Tulis syarat untuk aljabar, uji contoh dengan entri sederhana, lalu hitung dimensi bila diminta.
+- **Asumsi dan batas:** Contoh sederhana tidak menggantikan bukti dimensi untuk seluruh n.
+- **Contoh penerapan:** Matriks [[1, 0], [0, 1]] bukan anggota sl(2) karena jejaknya dua, bukan nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap so(n) dan sl(n) sama untuk n kecil hanya karena dimensinya dekat.
+- **Keterkaitan:** Representasi adjoint dari aljabar klasik dibahas di Bab 10 buku ini.
 
 </details>
 
@@ -27028,44 +27682,94 @@
 <details>
 <summary><strong>Bab 14: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eksponensial matriks sebagai jembatan konseptual” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Eksponensial matriks sebagai jembatan konseptual” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Bab ini menjelaskan eksponensial matriks sebagai jembatan dari aljabar Lie ke grup matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Eksponensial matriks sebagai jembatan konseptual” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung eksponensial matriks sederhana dan menjelaskan mengapa exp(X + Y) tidak selalu sama dengan exp(X) exp(Y).
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Eksponensial matriks sebagai jembatan konseptual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi eksponensial pada matriks kecil dengan perhitungan langsung dan tidak membahas kekonvergenan umum.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
+<summary><strong>A. Definisi eksponensial matriks</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Eksponensial matriks sebagai jembatan konseptual” pada Aljabar Lie.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan eksponensial matriks exp(X) sebagai jumlah deret pangkat matriks.
+- **Cakupan:** Definisi exp(X) = I + X + X²/2! + X³/3! dan seterusnya, dengan contoh untuk matriks nilpoten.
+- **Kedalaman:** Pembaca menghitung beberapa suku pertama deret, lalu melihat bahwa suku berhenti untuk matriks nilpoten.
+- **Istilah dan definisi:** exp(X) = Σ X^k / k! untuk matriks persegi X. Notasi k! menyatakan faktorial.
+- **Notasi:** I menyatakan matriks identitas. X^k menyatakan pangkat matriks. k! menyatakan faktorial.
+- **Persamaan atau metode:** Hitung X^k untuk beberapa k, lalu jumlahkan dengan pembagi k!; untuk nilpoten deret berhenti.
+- **Asumsi dan batas:** Pembahasan kekonvergenan dilewati di buku ini; contoh di sini dipilih agar perhitungan berhingga.
+- **Contoh penerapan:** Untuk X = E12, X² = 0, sehingga exp(E12) = I + E12.
+- **Kesalahan umum:** Kesalahan umum adalah menulis exp(X) = e^X secara elemen demi elemen, padahal ini deret matriks.
+- **Keterkaitan:** Perkalian matriks dan pangkat matriks dibahas di Buku 06 Bab 3.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
+<summary><strong>B. Eksponensial matriks nilpoten</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Eksponensial matriks sebagai jembatan konseptual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
-
-**Brief:** Susun alur metode untuk “Eksponensial matriks sebagai jembatan konseptual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Eksponensial matriks sebagai jembatan konseptual” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung eksponensial matriks nilpoten berordo kecil sebagai contoh berhingga.
+- **Cakupan:** Matriks nilpoten X dengan X^k = 0, dan deret eksponensial yang berhenti setelah k suku.
+- **Kedalaman:** Pembaca menghitung X², X³, dan seterusnya hingga nol, lalu menjumlahkan suku yang tersisa.
+- **Istilah dan definisi:** Matriks X nilpoten jika X^m = 0 untuk suatu m. Eksponensial X menjadi polinomial berhingga dalam X.
+- **Notasi:** m menyatakan indeks nilpotensi. Polinomial berhingga berarti deret berhenti.
+- **Persamaan atau metode:** Hitung pangkat X sampai nol, lalu susun I + X + X²/2 sampai suku terakhir yang tidak nol.
+- **Asumsi dan batas:** Pembatasan ke matriks nilpoten membuat perhitungan langsung; matriks umum memerlukan metode lain.
+- **Contoh penerapan:** Untuk X = [[0, 1], [0, 0]], exp(X) = [[1, 1], [0, 1]].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap exp(X) = I + X untuk setiap nilpoten, padahal suku X²/2 dapat tidak nol untuk ordo lebih tinggi.
+- **Keterkaitan:** Matriks nilpoten pada aljabar Lie dibahas di Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
+<summary><strong>C. Eksponensial dan komutator</strong></summary>
 
-**Brief:** Uji “Eksponensial matriks sebagai jembatan konseptual” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa exp(X + Y) = exp(X) exp(Y) hanya dijamin bila X dan Y komut.
+- **Cakupan:** Contoh X = E12 dan Y = E21 yang tidak komut, dengan hasil exp(X) exp(Y) dan exp(X + Y) berbeda.
+- **Kedalaman:** Pembaca menghitung exp(X) exp(Y) = [[2, 1], [1, 1]], lalu membandingkan dengan exp(X + Y) dari bentuk eksplisit.
+- **Istilah dan definisi:** Jika XY = YX, maka exp(X + Y) = exp(X) exp(Y). Jika tidak, persamaan ini umumnya gagal.
+- **Notasi:** XY = YX menyatakan komutativitas. exp(X + Y) menyatakan eksponensial dari jumlah.
+- **Persamaan atau metode:** Hitung exp(X) dan exp(Y) untuk nilpoten, kalikan, lalu bandingkan dengan exp(X + Y).
+- **Asumsi dan batas:** Kegagalan ini bukan bukti umum, tetapi cukup untuk menolak klaim exp(X + Y) = exp(X) exp(Y).
+- **Contoh penerapan:** Untuk X = E12 dan Y = E21, exp(X)exp(Y) = [[2, 1], [1, 1]] dan exp(X + Y) ≈ [[1.543, 1.175], [1.175, 1.543]].
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan sifat eksponensial bilangan real langsung pada matriks tak komut.
+- **Keterkaitan:** Perkalian matriks tak komut dibahas di Buku 06 Bab 3.
+
+</details>
+
+<details>
+<summary><strong>D. Eksponensial dari matriks dalam aljabar Lie</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa eksponensial memetakan aljabar Lie ke grup matriks, sebagai jembatan konseptual.
+- **Cakupan:** Hubungan exp: g → G dan contoh pada sl(2) yang menghasilkan matriks berjejak satu.
+- **Kedalaman:** Pembaca memeriksa bahwa det exp(X) = exp(tr X) untuk matriks X, lalu menerapkannya pada sl(2).
+- **Istilah dan definisi:** exp memetakan aljabar Lie gl(n) ke grup linear umum GL(n). det menyatakan determinan.
+- **Notasi:** GL(n) menyatakan grup matriks invertibel. det(exp(X)) = exp(tr X) adalah identitas dasar.
+- **Persamaan atau metode:** Untuk X berjejak nol, det(exp(X)) = exp(0) = 1, sehingga exp(X) berada di SL(n).
+- **Asumsi dan batas:** Pembahasan lengkap grup Lie tidak disajikan di buku ini; bab ini hanya memberi jembatan.
+- **Contoh penerapan:** Untuk X = diag(1, −1) di sl(2), exp(X) = diag(e, e⁻¹) dengan determinan 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap exp dari aljabar Lie selalu surjektif ke grup, padahal tidak selalu benar.
+- **Keterkaitan:** Grup dan homomorfisme dibahas di Buku 11 Bab 10 dan Bab 11.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada eksponensial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat eksponensial matriks dihitung seperti bilangan real.
+- **Cakupan:** Kesalahan menulis exp elemen demi elemen, kesalahan komutativitas, dan kesalahan faktorial.
+- **Kedalaman:** Pembaca memeriksa definisi deret, lalu memeriksa apakah sifat yang dipakai memerlukan komutasi.
+- **Istilah dan definisi:** Deret matriks mengikuti perkalian matriks. Sifat exp(A + B) = exp(A) exp(B) memerlukan AB = BA.
+- **Notasi:** Komutasi menyatakan AB = BA. Faktorial menyatakan k! dalam deret eksponensial.
+- **Persamaan atau metode:** Sebelum memakai sifat eksponensial, tulis syaratnya dan cek apakah matriks yang dipakai memenuhinya.
+- **Asumsi dan batas:** Sifat eksponensial bilangan real tidak otomatis berlaku pada matriks tak komut.
+- **Contoh penerapan:** Untuk A dan B yang tidak komut, exp(A)exp(B) tidak sama dengan exp(A + B) secara umum.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap exp(2A) = 2 exp(A), padahal exp(2A) = exp(A)² dan hasilnya berbeda dari 2 exp(A).
+- **Keterkaitan:** Kekonvergenan deret tidak dibahas di buku ini dan dapat dirujuk ke materi kalkulus pada seri Matematika.
 
 </details>
 
@@ -27074,44 +27778,94 @@
 <details>
 <summary><strong>Bab 15: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Batas contoh, verifikasi identitas, dan sintesis” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Batas contoh, verifikasi identitas, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini menutup buku dengan sintesis contoh, batas penerapan, dan verifikasi identitas aljabar Lie.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Batas contoh, verifikasi identitas, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menyusun verifikasi lengkap untuk contoh aljabar Lie dan menyatakan batas kesimpulannya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Batas contoh, verifikasi identitas, dan sintesis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada definisi, contoh, dan representasi pengantar aljabar Lie; klasifikasi lengkap dan teori representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya menutup materi buku dan tidak memperkenalkan topik baru di luar aljabar Lie berdimensi hingga.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
+<summary><strong>A. Sintesis definisi dan syarat</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Batas contoh, verifikasi identitas, dan sintesis” dalam Aljabar Lie dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Merangkum definisi kurung, subaljabar, ideal, homomorfisme, dan representasi dalam satu tabel.
+- **Cakupan:** Ringkasan syarat utama beserta contoh untuk setiap definisi.
+- **Kedalaman:** Pembaca membuat tabel dua kolom: definisi dan syarat yang harus dicek, lalu mengisi contoh untuk setiap baris.
+- **Istilah dan definisi:** Syarat kurung Lie adalah bilinearitas, antisimetri, dan identitas Jacobi. Setiap konsep lain dibangun di atasnya.
+- **Notasi:** Istilah dalam tabel mengikuti bab sebelumnya. Notasi [·, ·] menyatakan kurung Lie.
+- **Persamaan atau metode:** Isi tabel dengan contoh sl(2) atau gl(2), lalu centang syarat yang dipenuhi untuk setiap konsep.
+- **Asumsi dan batas:** Tabel ringkasan tidak menggantikan pembuktian lengkap pada bab terkait.
+- **Contoh penerapan:** Untuk gl(2), definisi kurung, ideal sl(2), dan representasi standar dapat diisi dalam satu tabel.
+- **Kesalahan umum:** Kesalahan umum adalah menghafal definisi tanpa memeriksa syarat pada contoh konkret.
+- **Keterkaitan:** Materi dasar matriks yang dibutuhkan dirujuk ke Buku 06 Bab 3 dan Bab 4.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
+<summary><strong>B. Verifikasi identitas pada contoh</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Batas contoh, verifikasi identitas, dan sintesis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
-
-**Brief:** Susun alur metode untuk “Batas contoh, verifikasi identitas, dan sintesis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Batas contoh, verifikasi identitas, dan sintesis” dalam Aljabar Lie; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun langkah verifikasi identitas untuk kurung pada contoh matriks secara sistematis.
+- **Cakupan:** Langkah verifikasi: hitung kedua sisi, sederhanakan, lalu bandingkan entri demi entri.
+- **Kedalaman:** Pembaca menghitung sisi kiri dan kanan identitas, lalu memeriksa bahwa keduanya sama.
+- **Istilah dan definisi:** Identitas yang diverifikasi adalah [A, B] = −[B, A] dan identitas Jacobi untuk tiga matriks.
+- **Notasi:** Sisi kiri dan kanan menyatakan dua ruas persamaan. Entri menyatakan posisi dalam matriks.
+- **Persamaan atau metode:** Hitung setiap suku dengan perkalian matriks, lalu kumpulkan suku sejenis hingga sama.
+- **Asumsi dan batas:** Verifikasi contoh tidak menggantikan bukti umum; ia memberi keyakinan pada langkah yang benar.
+- **Contoh penerapan:** Untuk A = E12, B = E21, C = E11, jumlah siklik kurung ganda menghasilkan matriks nol.
+- **Kesalahan umum:** Kesalahan umum adalah berhenti setelah satu entri sama, padahal semua entri harus dibandingkan.
+- **Keterkaitan:** Verifikasi identitas Jacobi dibahas di Bab 3 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
+<summary><strong>C. Batas kesimpulan dari contoh</strong></summary>
 
-**Brief:** Uji “Batas contoh, verifikasi identitas, dan sintesis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan batas kesimpulan yang dapat diambil dari contoh kecil dalam aljabar Lie.
+- **Cakupan:** Perbedaan contoh, bukti umum, dan kontra contoh dalam pembuktian aljabar Lie.
+- **Kedalaman:** Pembaca menuliskan kesimpulan yang sah dari contoh, lalu menandai klaim yang masih memerlukan bukti.
+- **Istilah dan definisi:** Contoh membuktikan klaim negatif bila satu kontra contoh ditemukan. Bukti positif memerlukan argumen umum.
+- **Notasi:** Kontra contoh menyatakan contoh yang membantah klaim. Bukti umum menyatakan argumen untuk semua kasus.
+- **Persamaan atau metode:** Tulis klaim, periksa apakah ada contoh yang membantah, lalu tentukan apakah bukti umum diperlukan.
+- **Asumsi dan batas:** Pembatasan ke ordo kecil membuat kesimpulan hanya berlaku untuk kasus tersebut kecuali ada argumen umum.
+- **Contoh penerapan:** Klaim bahwa sl(n) selalu sederhana untuk setiap n memerlukan pembahasan lebih lanjut dan tidak dapat diambil dari n = 2 saja.
+- **Kesalahan umum:** Kesalahan umum adalah menggeneralisasi dari satu contoh tanpa menyebut batas dimensi.
+- **Keterkaitan:** Batas penerapan kriteria solvabel dibahas di Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Peta keterkaitan dengan buku lain</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memetakan keterkaitan aljabar Lie dengan matriks, transformasi linear, dan struktur grup serta gelanggang.
+- **Cakupan:** Peta keterkaitan dengan Buku 06, Buku 07, Buku 11, dan Buku 12 untuk pembaca lanjutan.
+- **Kedalaman:** Pembaca memeriksa setiap konsep Lie dan mencari bab rujukan yang sesuai dalam buku lain.
+- **Istilah dan definisi:** Komutator matriks terkait perkalian matriks di Buku 06. Representasi terkait transformasi linear di Buku 07.
+- **Notasi:** Buku 06 dan Buku 07 menyediakan dasar matriks dan ruang vektor untuk aljabar Lie.
+- **Persamaan atau metode:** Pilih konsep, lalu cocokkan dengan bab rujukan yang sudah disebut di bab sebelumnya.
+- **Asumsi dan batas:** Keterkaitan ini bersifat pedagogis; buku ini tidak membuktikan ulang hasil dari buku lain.
+- **Contoh penerapan:** Homomorfisme aljabar Lie dapat dibandingkan dengan homomorfisme grup di Buku 11 Bab 10.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap keterkaitan berarti kesamaan definisi, padahal struktur yang mirip belum tentu sama.
+- **Keterkaitan:** Rujukan ke Buku 11 dan Buku 12 memakai nomor dan judul bab pada seri yang sama.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum dan rencana latihan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Merangkum kesalahan umum sepanjang buku dan menyusun rencana latihan singkat untuk memperbaikinya.
+- **Cakupan:** Daftar kesalahan: urutan kurung, syarat antisimetri, syarat ideal, dan syarat matriks khusus.
+- **Kedalaman:** Pembaca memilih tiga kesalahan yang paling sering dilakukan, lalu mengerjakan satu contoh untuk tiap kesalahan.
+- **Istilah dan definisi:** Latihan berulang membantu memperbaiki pemeriksaan syarat. Setiap latihan wajib menyebut syarat yang diuji.
+- **Notasi:** Syarat dan contoh harus ditulis eksplisit. Latihan tidak boleh hanya berupa jawaban akhir.
+- **Persamaan atau metode:** Kerjakan satu contoh per kesalahan, periksa syarat sebelum perhitungan, lalu catat hasil pemeriksaan.
+- **Asumsi dan batas:** Daftar kesalahan ini tidak lengkap; pembaca perlu menambah kesalahan dari latihan sendiri.
+- **Contoh penerapan:** Untuk latihan, hitung komutator pada gl(3) dengan dua basis, lalu periksa apakah hasilnya di sl(3).
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa hasil akhir tanpa memeriksa langkah tengah yang menjadi sumber galat.
+- **Keterkaitan:** Latihan lanjutan tentang representasi dibahas di Bab 9 dan Bab 10 buku ini.
 
 </details>
 
@@ -27124,63 +27878,117 @@
 <details>
 <summary><strong>Buku 20: Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital</strong></summary>
 
-**Fokus:** Aljabar Boolean — Aljabar Boolean dua nilai, AND/OR/NOT, hukum dasar dan De Morgan, dualitas, tabel kebenaran, gerbang, SOP/POS, minterm/maxterm, peta Karnaugh, dan rangkaian kombinasi.
+**Fokus:** Aljabar Boolean dua nilai: operasi AND, OR, dan NOT, hukum-hukumnya, bentuk SOP dan POS, peta Karnaugh, serta penerapannya pada gerbang logika dan rangkaian kombinasi.
 
 **Level:** Dasar hingga menengah
 
-**Prasyarat:** Operasi logika dasar, himpunan, dan aritmetika biner elementer.
+**Posisi dalam seri:** Buku kedua puluh cabang Aljabar, sesudah Buku 19. Buku ini tidak bergantung pada Buku 18 atau Buku 19. Buku 01 Bab 5 dan Bab 7 serta Buku 02 Bab 1 dirujuk sebagai pembanding sifat operasi dan himpunan solusi.
 
-**Tujuan buku:** Menggunakan identitas Boolean untuk membuktikan ekuivalensi dan menyederhanakan rangkaian kombinasi.
+**Prasyarat:** Operasi logika dasar (benar dan salah, konjungsi, disjungsi, dan negasi), himpunan dasar (gabungan, irisan, dan komplemen), serta aritmetika biner elementer dengan bilangan 0 dan 1.
 
-**Cakupan:** Aljabar Boolean dua nilai, AND/OR/NOT, hukum dasar dan De Morgan, dualitas, tabel kebenaran, gerbang, SOP/POS, minterm/maxterm, peta Karnaugh, dan rangkaian kombinasi.
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 12 (aljabar Boolean, operasi, hukum, ekspresi, gerbang, SOP dan POS, bentuk kanonik, dan penyederhanaan aljabar). Pengayaan: Bab 13 sampai Bab 15 (peta Karnaugh, rangkaian kombinasi, dan verifikasi ekuivalensi).
 
-**Batas cakupan:** Rangkaian sekuensial, desain chip, optimasi perangkat keras tingkat lanjut, dan kriptografi formal tidak dicakup.
+**Tujuan buku:** Membangun pemahaman aljabar Boolean dua nilai sebagai dasar logika dan rangkaian digital, dari operasi dasar sampai penyederhanaan ekspresi dan analisis rangkaian kombinasi.
 
-**Hasil belajar:** Menyederhanakan ekspresi Boolean dengan identitas; membuktikan ekuivalensi melalui tabel kebenaran; mengubah ekspresi ke bentuk kanonik; meminimalkan fungsi dengan peta Karnaugh; memverifikasi rangkaian kombinasi.
+**Cakupan:** Himpunan {0, 1}, operasi AND, OR, dan NOT, hukum identitas, dominasi, idempoten, komplemen, involusi, komutatif, asosiatif, distributif, De Morgan, dan dualitas, ekspresi dan tabel kebenaran, gerbang logika, SOP dan POS, minterm dan maxterm, penyederhanaan aljabar, peta Karnaugh, rangkaian kombinasi, half adder, full adder, serta verifikasi ekuivalensi.
 
-**Pola evaluasi:** Nilai ekuivalensi melalui tabel kebenaran, bentuk SOP/POS, minimisasi Karnaugh, dan validasi semua masukan rangkaian.
+**Batas cakupan:** Pembahasan dibatasi pada aljabar Boolean dua nilai dengan variabel biner. Model gerbang ideal tanpa waktu tunda dipakai. Rangkaian sekuensial, memori, dan aljabar Boolean umum dengan elemen banyak berada di luar cakupan. Kondisi don't care hanya disinggung.
+
+**Hasil belajar:** Menghitung AND, OR, dan NOT untuk banyak masukan; membuktikan hukum Boolean dengan tabel dan aljabar; menerapkan De Morgan dan dualitas; menulis SOP, POS, dan bentuk kanonik; menyederhanakan ekspresi dengan hukum dan peta Karnaugh; menurunkan ekspresi dari rangkaian kombinasi; serta menganalisis half adder dan full adder.
+
+**Pola evaluasi:** Tabel kebenaran lengkap, pembuktian hukum dengan tabel dan aljabar, konversi SOP dan POS, penyederhanaan dengan peta, analisis keluaran rangkaian, dan kasus uji pada rangkaian penjumlah.
 
 <details>
 <summary><strong>Bab 1: Aljabar Boolean dan dua nilai logika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar Boolean dan dua nilai logika” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Aljabar Boolean dan dua nilai logika” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Fokus bab:** Bab ini memperkenalkan aljabar Boolean dua nilai sebagai dasar logika dan rangkaian digital.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Aljabar Boolean dan dua nilai logika” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Capaian bab:** Setelah bab ini, pembaca dapat mengubah pernyataan sederhana menjadi variabel Boolean dan memeriksa operasi dasarnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar Boolean dan dua nilai logika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi variabel pada nilai 0 dan 1 serta tidak membahas aljabar Boolean dengan elemen lebih banyak.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aljabar Boolean dan dua nilai logika</strong></summary>
+<summary><strong>A. Himpunan dua nilai 0 dan 1</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Aljabar Boolean dan dua nilai logika” pada Aljabar Boolean.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan himpunan {0, 1} sebagai dasar aljabar Boolean untuk pernyataan benar dan salah.
+- **Cakupan:** Makna nilai 0 dan 1, pemetaan benar dan salah, serta contoh sinyal pada rangkaian digital.
+- **Kedalaman:** Pembaca menerjemahkan pernyataan sehari-hari ke nilai 0 atau 1, lalu memeriksa apakah pemetaannya konsisten.
+- **Istilah dan definisi:** Aljabar Boolean dua nilai adalah sistem pada himpunan B = {0, 1} dengan operasi OR, AND, dan NOT.
+- **Notasi:** B menyatakan himpunan {0, 1}. Bit adalah satu digit biner yang bernilai 0 atau 1.
+- **Persamaan atau metode:** Tentukan nilai 1 untuk pernyataan yang benar dan 0 untuk pernyataan yang salah, lalu catat pemetaannya.
+- **Asumsi dan batas:** Variabel Boolean hanya boleh bernilai 0 atau 1; nilai lain tidak termasuk dalam aljabar ini.
+- **Contoh penerapan:** Pernyataan lampu menyala bernilai 1 bila lampu menyala dan bernilai 0 bila lampu padam.
+- **Kesalahan umum:** Kesalahan umum adalah memakai nilai 2 atau −1 pada variabel Boolean, padahal nilai itu tidak ada di B.
+- **Keterkaitan:** Pola bilangan biner dan generalisasi aritmetika dibahas di Buku 01 Bab 14 sebagai pembanding.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aljabar Boolean dan dua nilai logika</strong></summary>
+<summary><strong>B. Perbedaan aljabar Boolean dan aljabar biasa</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aljabar Boolean dan dua nilai logika” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aljabar Boolean dan dua nilai logika</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aljabar Boolean dan dua nilai logika”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar Boolean dan dua nilai logika</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aljabar Boolean dan dua nilai logika” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan aturan aljabar Boolean dari aturan aljabar bilangan real untuk ekspresi yang tampak sama.
+- **Cakupan:** Perbedaan operasi, sifat idempoten, dan contoh 1 + 1 pada Boolean dibandingkan bilangan real.
+- **Kedalaman:** Pembaca menghitung ekspresi yang sama dalam dua sistem, lalu mencatat hasil yang berbeda.
+- **Istilah dan definisi:** Idempoten berarti A·A = A dan A + A = A. Pada bilangan real, A·A tidak selalu sama dengan A.
+- **Notasi:** + pada Boolean adalah OR, bukan penjumlahan biasa. · pada Boolean adalah AND, bukan perkalian biasa.
+- **Persamaan atau metode:** Untuk A = 1, bandingkan A + A = 1 pada Boolean dengan 1 + 1 = 2 pada bilangan real.
+- **Asumsi dan batas:** Perbandingan ini hanya berlaku bila variabel bernilai 0 atau 1 pada aljabar Boolean.
+- **Contoh penerapan:** Untuk A = 1, A·A = 1 dan A + A = 1. Pada bilangan real, 1·1 = 1 tetapi 1 + 1 = 2.
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan aturan pengurangan biasa pada Boolean, padahal pengurangan bukan operasi dasar.
+- **Keterkaitan:** Operasi dasar bilangan real dan sifat komutatifnya dibahas di Buku 01 Bab 7.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aljabar Boolean dan dua nilai logika</strong></summary>
+<summary><strong>C. Struktur aljabar Boolean sebagai sistem</strong></summary>
 
-**Brief:** Uji “Aljabar Boolean dan dua nilai logika” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan aljabar Boolean sebagai sistem dengan operasi OR, AND, NOT, dan elemen 0 serta 1.
+- **Cakupan:** Tiga operasi dasar, elemen identitas, dan hukum yang dipakai sepanjang buku.
+- **Kedalaman:** Pembaca mendaftar operasi dan elemen identitas, lalu memeriksa hukum pada setiap contoh kecil.
+- **Istilah dan definisi:** Sistem (B, +, ·, ') dengan elemen 0 dan 1 disebut aljabar Boolean dua nilai. Setiap hukum diuji satu per satu.
+- **Notasi:** A + B menyatakan OR, A·B atau AB menyatakan AND, dan A' menyatakan NOT.
+- **Persamaan atau metode:** Susun tabel tiga operasi untuk semua kombinasi 0 dan 1 sebelum memakai hukum apa pun.
+- **Asumsi dan batas:** Pembahasan hanya pada aljabar dua nilai; aljabar Boolean umum dengan lebih banyak elemen tidak dibahas.
+- **Contoh penerapan:** Tabel A + B, A·B, dan A' untuk A, B ∈ {0, 1} sudah cukup untuk memeriksa semua kasus.
+- **Kesalahan umum:** Kesalahan umum adalah membaca A' sebagai turunan, padahal A' menyatakan komplemen.
+- **Keterkaitan:** Himpunan dan operasinya dibahas sebagai dasar untuk himpunan solusi pada Buku 02 Bab 1.
+
+</details>
+
+<details>
+<summary><strong>D. Aljabar himpunan sebagai contoh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa aljabar himpunan memiliki struktur Boolean dengan gabungan, irisan, dan komplemen.
+- **Cakupan:** Himpunan semesta U, himpunan kosong ∅, serta hubungan irisan, gabungan, dan komplemen.
+- **Kedalaman:** Pembaca memeriksa setiap elemen dalam U, lalu menentukan keanggotaan untuk gabungan dan irisan.
+- **Istilah dan definisi:** Gabungan A ∪ B dan irisan A ∩ B adalah operasi biner. Komplemen A^c adalah himpunan elemen U yang bukan anggota A.
+- **Notasi:** U menyatakan himpunan semesta dan ∅ menyatakan himpunan kosong. ^c menyatakan komplemen.
+- **Persamaan atau metode:** Ganti ∪ dengan +, ∩ dengan ·, dan ^c dengan ', lalu periksa hukum pada himpunan kecil.
+- **Asumsi dan batas:** Analogi ini memetakan ∅ ke 0 dan U ke 1, tetapi representasi himpunan tidak dibahas lebih lanjut di sini.
+- **Contoh penerapan:** Untuk U = {1, 2, 3}, A = {1, 2}, dan B = {2, 3}, A ∩ B = {2} dan A ∪ B = {1, 2, 3}.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan ∪ dengan penjumlahan bilangan, padahal ∪ menggabungkan himpunan.
+- **Keterkaitan:** Rumus tabel dan pembuktian kesamaan himpunan dibahas di Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Pernyataan logika dan variabel Boolean</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghubungkan pernyataan logika proposisional dengan variabel Boolean dan operasi AND, OR, dan NOT.
+- **Cakupan:** Pemetaan pernyataan ke variabel, konektif logika, dan contoh kalimat sehari-hari.
+- **Kedalaman:** Pembaca menuliskan pernyataan sebagai variabel, lalu membentuk ekspresi dengan konektif yang sesuai.
+- **Istilah dan definisi:** Proposisi adalah pernyataan yang bernilai benar atau salah. Konektif menghubungkan dua proposisi atau lebih.
+- **Notasi:** p ∧ q dibaca AND, p ∨ q dibaca OR, dan ¬p dibaca NOT. Dalam buku ini ditulis sebagai AB, A + B, dan A'.
+- **Persamaan atau metode:** Ubah setiap proposisi menjadi variabel tunggal, lalu ganti konektif dengan operasi Boolean yang sesuai.
+- **Asumsi dan batas:** Pemetaan ini mengabaikan urutan waktu; proposisi yang bergantung waktu tidak dibahas di bab ini.
+- **Contoh penerapan:** Pernyataan lampu menyala jika saklar A dan saklar B aktif menjadi Y = AB.
+- **Kesalahan umum:** Kesalahan umum adalah menerjemahkan kata atau selalu sebagai eksklusif, padahal OR Boolean bernilai 1 bila salah satu atau keduanya 1.
+- **Keterkaitan:** Gerbang yang mengimplementasikan konektif ini dibahas di Bab 8 buku ini.
 
 </details>
 
@@ -27189,44 +27997,94 @@
 <details>
 <summary><strong>Bab 2: Operasi AND, OR, dan NOT</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi AND, OR, dan NOT” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Operasi AND, OR, dan NOT”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membahas tiga operasi dasar aljabar Boolean secara terpisah dan dalam kombinasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Operasi AND, OR, dan NOT”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung AND, OR, dan NOT untuk banyak masukan serta menyusun tabel kebenarannya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Operasi AND, OR, dan NOT” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas operasi dengan masukan biner dan tidak membahas operasi pada nilai selain 0 dan 1.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Operasi AND, OR, dan NOT</strong></summary>
+<summary><strong>A. Operasi AND</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Operasi AND, OR, dan NOT” dalam Aljabar Boolean dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan AND sebagai operasi yang bernilai 1 hanya bila semua masukan bernilai 1.
+- **Cakupan:** Definisi AND, tabel nilai untuk dua masukan, dan perluasan ke banyak masukan.
+- **Kedalaman:** Pembaca mengisi tabel AND untuk dua variabel, lalu memperluas aturan ke tiga variabel.
+- **Istilah dan definisi:** AND dari A dan B ditulis AB dan bernilai 1 hanya bila A = 1 dan B = 1. AND banyak masukan bernilai 1 bila semua bernilai 1.
+- **Notasi:** AB atau A·B menyatakan AND. Tanda · sering dihilangkan seperti perkalian biasa.
+- **Persamaan atau metode:** Hitung AB dengan aturan: hasilnya 1 bila kedua masukan 1, selain itu 0.
+- **Asumsi dan batas:** AND pada bab ini hanya berlaku untuk masukan biner 0 dan 1.
+- **Contoh penerapan:** Untuk A = 1, B = 0, dan C = 1, maka ABC = 0 karena B = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap AB = 1 bila salah satu masukan bernilai 1, padahal itu aturan OR.
+- **Keterkaitan:** Perkalian bilangan biasa yang mirip dengan AND dibahas di Buku 01 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Operasi AND, OR, dan NOT</strong></summary>
+<summary><strong>B. Operasi OR</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Operasi AND, OR, dan NOT” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Operasi AND, OR, dan NOT</strong></summary>
-
-**Brief:** Susun alur metode untuk “Operasi AND, OR, dan NOT”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Operasi AND, OR, dan NOT</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Operasi AND, OR, dan NOT” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan OR sebagai operasi yang bernilai 1 bila salah satu atau kedua masukan bernilai 1.
+- **Cakupan:** Definisi OR, tabel nilai dua masukan, dan perluasan OR untuk banyak masukan.
+- **Kedalaman:** Pembaca mengisi tabel OR untuk dua variabel, lalu menghitung OR tiga masukan dengan urutan bebas.
+- **Istilah dan definisi:** OR dari A dan B ditulis A + B dan bernilai 0 hanya bila A = 0 dan B = 0.
+- **Notasi:** A + B menyatakan OR. Tanda + pada Boolean tidak berarti penjumlahan bilangan biasa.
+- **Persamaan atau metode:** Hitung A + B dengan tabel: hasilnya 0 hanya pada baris dengan kedua masukan bernilai 0.
+- **Asumsi dan batas:** OR banyak masukan bernilai 1 bila setidaknya satu masukan bernilai 1.
+- **Contoh penerapan:** Untuk A = 0, B = 1, dan C = 0, maka A + B + C = 1.
+- **Kesalahan umum:** Kesalahan umum adalah membaca A + B = 2 pada Boolean, padahal hasil OR tetap 0 atau 1.
+- **Keterkaitan:** Penjumlahan bilangan biasa dibahas di Buku 01 Bab 8 sebagai pembanding.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Operasi AND, OR, dan NOT</strong></summary>
+<summary><strong>C. Operasi NOT dan komplemen</strong></summary>
 
-**Brief:** Uji “Operasi AND, OR, dan NOT” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan NOT sebagai operasi yang membalik nilai satu variabel.
+- **Cakupan:** Definisi NOT, komplemen variabel, dan komplemen ekspresi sederhana.
+- **Kedalaman:** Pembaca membalik setiap nilai pada tabel, lalu memeriksa hubungannya dengan AND dan OR.
+- **Istilah dan definisi:** NOT dari A ditulis A' dan bernilai kebalikan A. A' = 1 bila dan hanya bila A = 0.
+- **Notasi:** A' menyatakan komplemen A. Tanda ' ditempatkan setelah variabel atau kurung.
+- **Persamaan atau metode:** Balik setiap nilai: 0 menjadi 1 dan 1 menjadi 0, lalu tulis hasilnya pada kolom komplemen.
+- **Asumsi dan batas:** Komplemen ekspresi majemuk harus dihitung dari hasil ekspresi, bukan dari setiap variabel terpisah.
+- **Contoh penerapan:** Untuk A = 1 dan B = 0, A' = 0, B' = 1, A'B' = 0, dan (A + B)' = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menulis (AB)' = A'B', padahal hukum De Morgan yang benar dibahas di Bab 6 buku ini.
+- **Keterkaitan:** Konsep komplemen diperluas dalam hukum komplemen pada Bab 4 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Tabel kebenaran dua masukan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyusun tabel kebenaran untuk AND, OR, NOT, dan kombinasinya sebagai alat verifikasi.
+- **Cakupan:** Susunan baris, pembanding kolom, dan contoh kombinasi tiga operasi.
+- **Kedalaman:** Pembaca membuat kolom bantu untuk setiap sub-ekspresi, lalu menghitung kolom keluaran baris demi baris.
+- **Istilah dan definisi:** Tabel kebenaran menyajikan nilai keluaran untuk setiap kombinasi masukan. Untuk dua variabel terdapat empat baris.
+- **Notasi:** Urutan baris standar untuk dua variabel adalah 00, 01, 10, dan 11 dengan A sebagai bit kiri.
+- **Persamaan atau metode:** Susun baris standar, isi kolom bantu, lalu hitung keluaran dengan urutan operator yang benar.
+- **Asumsi dan batas:** Tabel ini hanya memuat masukan biner dan tidak menangani nilai lain.
+- **Contoh penerapan:** Untuk F = A + A'B, tabel memberi F = 0, 1, 1, 1 untuk baris 00, 01, 10, dan 11, sama dengan A + B.
+- **Kesalahan umum:** Kesalahan umum adalah mengacak urutan baris sehingga perbandingan dua tabel menjadi salah.
+- **Keterkaitan:** Tabel dengan lebih banyak variabel dibahas di Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Operasi pada banyak masukan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memperluas AND dan OR ke banyak masukan serta menjelaskan urutan evaluasi yang sah.
+- **Cakupan:** Pengelompokan dengan tanda kurung, sifat asosiatif, dan contoh tiga atau empat masukan.
+- **Kedalaman:** Pembaca mengelompokkan masukan dengan kurung, menghitung kelompok lebih dulu, lalu menggabungkan hasilnya.
+- **Istilah dan definisi:** Ekspresi banyak masukan dibaca dengan kurung sebagai penentu urutan. AND banyak masukan bernilai 1 bila semua masukan 1.
+- **Notasi:** Notasi ABCD menyatakan AND empat masukan. Notasi A + B + C + D menyatakan OR empat masukan.
+- **Persamaan atau metode:** Hitung kelompok dalam kurung lebih dulu, lalu gabungkan hasilnya dengan operasi berikutnya.
+- **Asumsi dan batas:** AND dan OR bersifat asosiatif, sehingga pengelompokan tidak mengubah hasil, tetapi kurung tetap menjaga makna.
+- **Contoh penerapan:** Untuk A = 1, B = 1, C = 0, dan D = 1, hasil ABCD = 0 karena C = 0.
+- **Kesalahan umum:** Kesalahan umum adalah melupakan kurung pada komplemen majemuk, sehingga NOT hanya mengenai satu variabel.
+- **Keterkaitan:** Urutan operasi dan kurung pada aljabar biasa dibahas di Buku 01 Bab 5.
 
 </details>
 
@@ -27235,44 +28093,94 @@
 <details>
 <summary><strong>Bab 3: Hukum identitas, dominasi, dan idempoten</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum identitas, dominasi, dan idempoten” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Hukum identitas, dominasi, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini memperkenalkan hukum identitas, dominasi, dan idempoten sebagai alat penyederhanaan awal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Hukum identitas, dominasi, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan hukum identitas, dominasi, dan idempoten untuk menyederhanakan ekspresi kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Hukum identitas, dominasi, dan idempoten” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembuktian hukum pada tabel nilai dan tidak memakai aksioma abstrak dari aljabar Boolean umum.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Hukum identitas, dominasi, dan idempoten</strong></summary>
+<summary><strong>A. Hukum identitas</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Hukum identitas, dominasi, dan idempoten” dalam Aljabar Boolean; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan elemen 0 sebagai identitas OR dan elemen 1 sebagai identitas AND.
+- **Cakupan:** Hukum A + 0 = A dan A·1 = A, serta contoh pada ekspresi majemuk.
+- **Kedalaman:** Pembaca memeriksa kedua hukum dengan tabel dua baris untuk A = 0 dan A = 1.
+- **Istilah dan definisi:** Elemen identitas OR adalah 0 dan elemen identitas AND adalah 1. Hukum identitas menjaga nilai variabel.
+- **Notasi:** A + 0 = A menyatakan hukum identitas OR. A·1 = A menyatakan hukum identitas AND.
+- **Persamaan atau metode:** Untuk setiap A, hitung A + 0 dan A·1, lalu bandingkan dengan A pada kolom yang sama.
+- **Asumsi dan batas:** Hukum ini hanya mengubah bentuk ekspresi; ia tidak mengubah nilai ekspresi.
+- **Contoh penerapan:** Untuk A = 1, A·1 = 1 dan A + 0 = 1. Untuk A = 0, A·1 = 0 dan A + 0 = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menulis A + 1 = A, padahal elemen identitas OR adalah 0, bukan 1.
+- **Keterkaitan:** Penyederhanaan suku sejenis pada bilangan dibahas di Buku 01 Bab 6.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Hukum identitas, dominasi, dan idempoten</strong></summary>
+<summary><strong>B. Hukum dominasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Hukum identitas, dominasi, dan idempoten” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Hukum identitas, dominasi, dan idempoten</strong></summary>
-
-**Brief:** Susun alur metode untuk “Hukum identitas, dominasi, dan idempoten”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Hukum identitas, dominasi, dan idempoten</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Hukum identitas, dominasi, dan idempoten” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa 1 mendominasi OR dan 0 mendominasi AND sehingga hasilnya tetap konstan.
+- **Cakupan:** Hukum A + 1 = 1 dan A·0 = 0, serta cara memakainya untuk membatalkan suku.
+- **Kedalaman:** Pembaca melihat satu masukan konstan, lalu menentukan apakah hasil OR atau AND sudah pasti.
+- **Istilah dan definisi:** Dominasi berarti satu nilai menentukan hasil operasi tanpa melihat variabel lain.
+- **Notasi:** A + 1 menyatakan OR dengan konstanta 1. A·0 menyatakan AND dengan konstanta 0.
+- **Persamaan atau metode:** Jika salah satu masukan OR bernilai 1, hasil langsung 1. Jika salah satu masukan AND bernilai 0, hasil langsung 0.
+- **Asumsi dan batas:** Dominasi hanya berlaku untuk konstanta 0 dan 1, bukan untuk variabel biasa.
+- **Contoh penerapan:** Untuk F = AB + 1, hasilnya F = 1 untuk setiap A dan B karena suku 1 mendominasi OR.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap A·0 = A karena 0 terlihat seperti netral pada penjumlahan.
+- **Keterkaitan:** Konstanta nol dan satu pada pecahan aljabar dibahas di Buku 01 Bab 12.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Hukum identitas, dominasi, dan idempoten</strong></summary>
+<summary><strong>C. Hukum idempoten</strong></summary>
 
-**Brief:** Uji “Hukum identitas, dominasi, dan idempoten” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa mengulang variabel dengan operasi yang sama tidak mengubah hasil.
+- **Cakupan:** Hukum A + A = A dan A·A = A, serta pemakaiannya untuk menghapus suku ganda.
+- **Kedalaman:** Pembaca memeriksa A + A dan A·A untuk A = 0 dan A = 1, lalu menghapus duplikasi.
+- **Istilah dan definisi:** Idempoten berarti operasi pada elemen yang sama menghasilkan elemen itu sendiri.
+- **Notasi:** A + A = A menyatakan idempoten OR. A·A = A menyatakan idempoten AND.
+- **Persamaan atau metode:** Untuk setiap suku yang berulang, sisakan satu salinan dan hapus salinan lain.
+- **Asumsi dan batas:** Hukum idempoten tidak berlaku untuk penjumlahan bilangan biasa, sehingga tidak boleh disamakan.
+- **Contoh penerapan:** AA + B = A + B, karena A·A = A pada suku pertama.
+- **Kesalahan umum:** Kesalahan umum adalah menulis A + A = 2A pada Boolean, padahal hasilnya tetap A.
+- **Keterkaitan:** Perbedaan idempoten dan aljabar biasa dibahas di Bab 1 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Penerapan hukum identitas, dominasi, dan idempoten</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menerapkan tiga hukum sekaligus untuk menyederhanakan ekspresi yang memuat konstanta dan variabel berulang.
+- **Cakupan:** Urutan penerapan hukum dan contoh ekspresi yang disederhanakan menjadi satu variabel.
+- **Kedalaman:** Pembaca menulis langkah demi langkah, lalu memberi nama hukum yang dipakai pada setiap langkah.
+- **Istilah dan definisi:** Ekspresi F = (A + 0)·1 + B·0 memuat identitas dan dominasi yang dapat dihapus satu per satu.
+- **Notasi:** Setiap langkah harus menyebut hukum yang dipakai, misalnya identitas atau dominasi.
+- **Persamaan atau metode:** Terapkan dominasi pada suku dengan konstanta, lalu identitas pada sisanya, lalu idempoten bila ada duplikasi.
+- **Asumsi dan batas:** Penyederhanaan dengan tiga hukum ini tidak selalu menghasilkan bentuk paling sederhana untuk ekspresi besar.
+- **Contoh penerapan:** Untuk F = (A + 0)·1 + B·0, langkahnya A·1 + 0 = A + 0 = A, sehingga F = A.
+- **Kesalahan umum:** Kesalahan umum adalah menghapus konstanta tanpa memeriksa apakah konstanta itu sebenarnya mendominasi.
+- **Keterkaitan:** Penyederhanaan lanjutan dengan komplemen dibahas di Bab 4 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Verifikasi hukum dengan tabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memverifikasi setiap hukum dasar dengan tabel nilai agar kesamaan tidak hanya diterima dari hafalan.
+- **Cakupan:** Tabel untuk satu dan dua variabel, serta pembandingan kolom kiri dan kanan pada setiap baris.
+- **Kedalaman:** Pembaca menyusun tabel, menghitung kedua sisi, lalu memeriksa keduanya sama pada semua baris.
+- **Istilah dan definisi:** Dua ekspresi disebut sama bila memberi nilai yang sama pada setiap kombinasi masukan.
+- **Notasi:** Kolom kiri dan kanan menyatakan dua ruas hukum. Baris menyatakan satu kombinasi masukan.
+- **Persamaan atau metode:** Isi kolom kiri dan kanan, lalu tandai setiap baris yang sama sebelum menyimpulkan hukum berlaku.
+- **Asumsi dan batas:** Tabel lengkap membuktikan hukum untuk semua masukan biner karena jumlah baris terbatas.
+- **Contoh penerapan:** Untuk A + AA, tabel dua baris memberi 0 dan 1 untuk kedua sisi, sehingga A + AA = A.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa satu baris saja dan menganggap hukum berlaku untuk semua baris.
+- **Keterkaitan:** Metode tabel untuk pembuktian kesamaan dibahas di Bab 1 buku ini.
 
 </details>
 
@@ -27281,44 +28189,94 @@
 <details>
 <summary><strong>Bab 4: Hukum komplemen dan involusi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum komplemen dan involusi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Hukum komplemen dan involusi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membahas hukum komplemen, involusi, dan penyerapan sebagai alat untuk menghapus suku yang berlawanan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Hukum komplemen dan involusi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat memakai hukum komplemen dan involusi untuk menyederhanakan ekspresi Boolean.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Hukum komplemen dan involusi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas komplemen variabel tunggal dan ekspresi sederhana, tanpa bentuk penyederhanaan lanjutan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Hukum komplemen dan involusi</strong></summary>
+<summary><strong>A. Hukum komplemen</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Hukum komplemen dan involusi” dalam Aljabar Boolean. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa suatu variabel dijumlahkan atau dikalikan dengan komplemennya menghasilkan konstanta.
+- **Cakupan:** Hukum A + A' = 1 dan A·A' = 0, serta contoh pada variabel tunggal.
+- **Kedalaman:** Pembaca menghitung A + A' dan A·A' untuk A = 0 dan A = 1, lalu mencatat hasilnya.
+- **Istilah dan definisi:** Komplemen A' adalah elemen yang saling melengkapi A. Hasil OR dengan komplemen selalu 1.
+- **Notasi:** A + A' = 1 dan A·A' = 0 adalah dua hukum komplemen. Simbol 1 dan 0 menyatakan konstanta.
+- **Persamaan atau metode:** Untuk setiap A, isi kolom A' dan kolom A + A' serta A·A', lalu baca konstanta pada kolom hasil.
+- **Asumsi dan batas:** Hukum komplemen berlaku untuk variabel Boolean dan tidak berlaku untuk variabel bernilai selain 0 dan 1.
+- **Contoh penerapan:** Untuk F = AB + AB', hukum komplemen memberi F = A(B + B') = A·1 = A.
+- **Kesalahan umum:** Kesalahan umum adalah menulis A + A' = A, padahal hasil yang benar selalu 1.
+- **Keterkaitan:** Komplemen pada himpunan dibahas sebagai contoh aljabar himpunan di Bab 1 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Hukum komplemen dan involusi</strong></summary>
+<summary><strong>B. Komplemen konstanta</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Hukum komplemen dan involusi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Hukum komplemen dan involusi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Hukum komplemen dan involusi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Hukum komplemen dan involusi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Hukum komplemen dan involusi” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan komplemen konstanta 0 dan 1 sebagai kasus khusus hukum komplemen.
+- **Cakupan:** Hukum 0' = 1 dan 1' = 0 serta pemakaiannya dalam ekspresi yang memuat konstanta.
+- **Kedalaman:** Pembaca menghitung komplemen konstanta dan menggabungkannya dengan variabel pada ekspresi.
+- **Istilah dan definisi:** 0' adalah komplemen dari 0, yaitu 1. 1' adalah komplemen dari 1, yaitu 0.
+- **Notasi:** 0' dan 1' adalah simbol komplemen konstanta. Hasilnya selalu konstanta lain.
+- **Persamaan atau metode:** Balik konstanta 0 menjadi 1 dan konstanta 1 menjadi 0, lalu gunakan hasil pada ekspresi.
+- **Asumsi dan batas:** Aturan ini berlaku untuk konstanta biner; tidak ada konstanta lain dalam aljabar dua nilai.
+- **Contoh penerapan:** Untuk F = A + 0', hasilnya F = A + 1 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 0' = 0, padahal komplemen 0 adalah 1.
+- **Keterkaitan:** Konstanta pada bilangan dibahas di Buku 01 Bab 2.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Hukum komplemen dan involusi</strong></summary>
+<summary><strong>C. Hukum involusi</strong></summary>
 
-**Brief:** Uji “Hukum komplemen dan involusi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa komplemen dari komplemen mengembalikan variabel asalnya.
+- **Cakupan:** Hukum (A')' = A dan contoh pada ekspresi dengan komplemen ganda.
+- **Kedalaman:** Pembaca menghitung komplemen dua kali untuk A = 0 dan A = 1, lalu membandingkan dengan A.
+- **Istilah dan definisi:** Involusi berarti operasi yang diterapkan dua kali menghasilkan elemen awal.
+- **Notasi:** (A')' menyatakan komplemen dari komplemen A. Hasilnya sama dengan A.
+- **Persamaan atau metode:** Balik nilai dua kali pada tabel, lalu bandingkan dengan kolom A asli.
+- **Asumsi dan batas:** Hukum involusi hanya berlaku untuk NOT, bukan untuk operasi AND atau OR.
+- **Contoh penerapan:** Untuk F = ((A')' B), hasil F = AB karena (A')' = A.
+- **Kesalahan umum:** Kesalahan umum adalah menulis (A')' = A' karena dua tanda negasi dianggap sama dengan satu.
+- **Keterkaitan:** Pembalikan ganda pada logika proposisi dibahas di Bab 1 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Penyerapan sebagai konsekuensi hukum</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan hukum penyerapan A + AB = A dan A(A + B) = A dari hukum dasar.
+- **Cakupan:** Pembuktian penyerapan dengan hukum identitas, dominasi, dan distributif, serta contoh ekspresi.
+- **Kedalaman:** Pembaca memfaktorkan A dari A + AB, lalu menyederhanakan dengan identitas dan dominasi.
+- **Istilah dan definisi:** Penyerapan menyatakan bahwa suku yang memuat A dapat dihapus bila sudah ada A sebagai suku terpisah.
+- **Notasi:** A + AB dan A(A + B) adalah dua bentuk penyerapan. Tanda + dan · tetap menyatakan OR dan AND.
+- **Persamaan atau metode:** Faktorkan A dari A + AB menjadi A(1 + B), lalu gunakan 1 + B = 1 dan A·1 = A.
+- **Asumsi dan batas:** Penyerapan dapat dipakai setelah suku pembanding A muncul sebagai suku tersendiri atau sebagai faktor.
+- **Contoh penerapan:** Untuk F = A + AB, penyerapan memberi F = A, dan untuk G = A(A + B), hasilnya G = A.
+- **Kesalahan umum:** Kesalahan umum adalah menulis A + AB' = A, padahal suku AB' tidak hilang dan hasilnya A + B'.
+- **Keterkaitan:** Hukum distributif yang dipakai dalam pembuktian dibahas di Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Penyederhanaan dengan komplemen dan involusi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menerapkan hukum komplemen dan involusi untuk menyederhanakan ekspresi dengan NOT berulang.
+- **Cakupan:** Urutan penyederhanaan dari komplemen ganda, komplemen konstanta, lalu pasangan variabel yang saling melengkapi.
+- **Kedalaman:** Pembaca menulis setiap langkah dan menandai hukum yang dipakai untuk memastikan hasil tetap ekuivalen.
+- **Istilah dan definisi:** Penyederhanaan ekspresi adalah mengganti ekspresi dengan ekspresi lain yang bernilai sama pada semua masukan.
+- **Notasi:** Ekuivalen berarti dua ekspresi memberi nilai sama pada setiap kombinasi masukan.
+- **Persamaan atau metode:** Cari NOT berulang, terapkan involusi, lalu cari pasangan X + X' atau X·X' untuk disederhanakan.
+- **Asumsi dan batas:** Metode ini tidak selalu menemukan bentuk minimal; teknik lanjutan dibahas di Bab 12.
+- **Contoh penerapan:** Untuk F = (A')'B + AB' + AB, hasilnya F = A karena (A')'B = AB dan AB + AB' = A.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap langkah penyederhanaan boleh dilewati tanpa penulisan hukum yang dipakai.
+- **Keterkaitan:** Teknik penyederhanaan lanjutan dibahas di Bab 12 buku ini.
 
 </details>
 
@@ -27327,44 +28285,94 @@
 <details>
 <summary><strong>Bab 5: Hukum komutatif, asosiatif, dan distributif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum komutatif, asosiatif, dan distributif” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Hukum komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membahas hukum komutatif, asosiatif, dan distributif, termasuk bentuk distributif yang khas pada aljabar Boolean.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Hukum komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menata ulang dan mengelompokkan ekspresi Boolean serta memakai distributif dua arah dengan benar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Hukum komutatif, asosiatif, dan distributif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas hukum pada ekspresi dengan variabel biner dan tidak membahas bentuk aljabar Boolean abstrak yang lebih umum.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Hukum komutatif, asosiatif, dan distributif</strong></summary>
+<summary><strong>A. Hukum komutatif</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Hukum komutatif, asosiatif, dan distributif” dalam Aljabar Boolean, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa urutan masukan pada AND dan OR tidak mengubah hasil.
+- **Cakupan:** Hukum A + B = B + A dan AB = BA, serta contoh pada ekspresi dengan tiga variabel.
+- **Kedalaman:** Pembaca menukar urutan operand, lalu memeriksa dengan tabel bahwa hasilnya tidak berubah.
+- **Istilah dan definisi:** Komutatif berarti urutan operand dapat ditukar tanpa mengubah nilai operasi.
+- **Notasi:** A + B = B + A dan AB = BA adalah dua hukum komutatif. Urutan penulisan tidak mengubah makna.
+- **Persamaan atau metode:** Tukar urutan operand, hitung kedua bentuk, lalu bandingkan pada setiap baris tabel.
+- **Asumsi dan batas:** Hukum komutatif tidak berlaku untuk operasi lain seperti pengurangan atau pembagian pada bilangan.
+- **Contoh penerapan:** Untuk F = AB + C dan G = C + BA, keduanya sama karena AB = BA dan C + AB = AB + C.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap urutan kurung ikut dapat ditukar, padahal kurung tetap menentukan pengelompokan.
+- **Keterkaitan:** Hukum komutatif pada bilangan dibahas di Buku 01 Bab 7.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Hukum komutatif, asosiatif, dan distributif</strong></summary>
+<summary><strong>B. Hukum asosiatif</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Hukum komutatif, asosiatif, dan distributif” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Hukum komutatif, asosiatif, dan distributif</strong></summary>
-
-**Brief:** Susun alur metode untuk “Hukum komutatif, asosiatif, dan distributif”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Hukum komutatif, asosiatif, dan distributif</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Hukum komutatif, asosiatif, dan distributif” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa pengelompokan operand pada AND dan OR tidak mengubah hasil.
+- **Cakupan:** Hukum (A + B) + C = A + (B + C) dan (AB)C = A(BC), serta contoh pada empat variabel.
+- **Kedalaman:** Pembaca mengelompokkan operand dengan dua cara berbeda, lalu membandingkan hasil akhirnya.
+- **Istilah dan definisi:** Asosiatif berarti kurung pada operasi yang sama dapat dipindahkan tanpa mengubah hasil.
+- **Notasi:** (A + B) + C = A + (B + C) dan (AB)C = A(BC) adalah hukum asosiatif.
+- **Persamaan atau metode:** Hitung kelompok pertama, lalu kelompok kedua, dan bandingkan hasil pada semua kombinasi.
+- **Asumsi dan batas:** Asosiatif berlaku untuk operasi sejenis; campuran AND dan OR harus memakai kurung yang jelas.
+- **Contoh penerapan:** Untuk A = 1, B = 0, C = 1, (A + B) + C = 1 dan A + (B + C) = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap A + BC = (A + B)C, padahal hukum pengelompokan campuran tidak berlaku begitu.
+- **Keterkaitan:** Hukum asosiatif pada aljabar biasa dibahas di Buku 01 Bab 7.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Hukum komutatif, asosiatif, dan distributif</strong></summary>
+<summary><strong>C. Hukum distributif pertama</strong></summary>
 
-**Brief:** Uji “Hukum komutatif, asosiatif, dan distributif” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan distributif AND terhadap OR, yang mirip dengan distributif perkalian pada aljabar biasa.
+- **Cakupan:** Hukum A(B + C) = AB + AC dan contoh pemakaiannya untuk membuka kurung.
+- **Kedalaman:** Pembaca membuka kurung dengan mengalikan setiap suku di dalam kurung, lalu memeriksa dengan tabel.
+- **Istilah dan definisi:** Distributif AND atas OR berarti AND setiap suku di dalam kurung dengan faktor di luar kurung.
+- **Notasi:** A(B + C) = AB + AC menyatakan hukum distributif pertama. Faktor A dikalikan ke setiap suku.
+- **Persamaan atau metode:** Kalikan A dengan B, lalu A dengan C, kemudian jumlahkan hasilnya dengan OR.
+- **Asumsi dan batas:** Hukum ini berlaku sama seperti pada aljabar biasa dan tidak memerlukan syarat tambahan.
+- **Contoh penerapan:** Untuk F = A(B + C), hasilnya sama dengan AB + AC untuk setiap nilai A, B, dan C.
+- **Kesalahan umum:** Kesalahan umum adalah mengalikan A hanya dengan suku pertama di dalam kurung.
+- **Keterkaitan:** Pembukaan kurung pada aljabar biasa dibahas di Buku 01 Bab 9.
+
+</details>
+
+<details>
+<summary><strong>D. Hukum distributif kedua yang khas Boolean</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan distributif OR atas AND, yang tidak berlaku pada aljabar bilangan biasa.
+- **Cakupan:** Hukum A + BC = (A + B)(A + C) dan perbedaannya dengan aljabar biasa.
+- **Kedalaman:** Pembaca memeriksa A + BC dan (A + B)(A + C) dengan tabel untuk semua kombinasi A, B, C.
+- **Istilah dan definisi:** Distributif OR atas AND berarti OR setiap suku ke dalam hasil kali menghasilkan hasil kali yang sama.
+- **Notasi:** A + BC = (A + B)(A + C) adalah hukum distributif kedua. Bentuk ini tidak berlaku pada bilangan biasa.
+- **Persamaan atau metode:** Hitung ruas kiri dan kanan untuk setiap baris, lalu tandai baris yang sama.
+- **Asumsi dan batas:** Bentuk ini hanya berlaku dalam aljabar Boolean dan tidak dapat dipakai pada aljabar biasa.
+- **Contoh penerapan:** Untuk A = 0, B = 1, C = 1, A + BC = 1 dan (A + B)(A + C) = 1, sehingga keduanya sama.
+- **Kesalahan umum:** Kesalahan umum adalah memakai A + BC = (A + B)C dengan menghilangkan faktor OR pada kedua bagian.
+- **Keterkaitan:** Perbedaan bentuk ini dengan bilangan real dibahas di Bab 1 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Penerapan distributif pada penyederhanaan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menerapkan hukum distributif dua arah untuk menyederhanakan ekspresi Boolean yang memuat kurung.
+- **Cakupan:** Pemfaktoran, pembukaan kurung, dan pemilihan bentuk distributif yang menghasilkan suku paling sedikit.
+- **Kedalaman:** Pembaca memilih arah distributif yang lebih ringkas, lalu memeriksa hasil dengan tabel.
+- **Istilah dan definisi:** Pemfaktoran adalah menulis ekspresi sebagai hasil kali dengan faktor bersama. Pembukaan kurung adalah kebalikannya.
+- **Notasi:** Faktor bersama ditulis di luar kurung, misalnya AB + AC = A(B + C).
+- **Persamaan atau metode:** Cari faktor bersama pada suku, faktorkan, lalu gunakan B + B' = 1 untuk menyederhanakan kurung.
+- **Asumsi dan batas:** Pemfaktoran tidak selalu menghasilkan bentuk paling sederhana, sehingga hasil harus diperiksa kembali.
+- **Contoh penerapan:** Untuk F = AB + AC + AB', pemfaktoran A(B + C + B') = A(1 + C) = A.
+- **Kesalahan umum:** Kesalahan umum adalah memfaktorkan A dari AB + C, padahal C tidak memuat A sehingga pemfaktoran tidak sah.
+- **Keterkaitan:** Penyederhanaan dengan komplemen dibahas di Bab 4 buku ini.
 
 </details>
 
@@ -27373,44 +28381,94 @@
 <details>
 <summary><strong>Bab 6: Hukum De Morgan dan dualitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hukum De Morgan dan dualitas” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Hukum De Morgan dan dualitas” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Fokus bab:** Bab ini membahas hukum De Morgan dan prinsip dualitas, yang menjadi alat utama untuk mengubah bentuk ekspresi Boolean.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Hukum De Morgan dan dualitas” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan hukum De Morgan dan membentuk dual suatu ekspresi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Hukum De Morgan dan dualitas” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas dualitas untuk ekspresi dengan AND, OR, NOT, dan konstanta 0 serta 1, tanpa generalisasi ke struktur lain.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Hukum De Morgan dan dualitas</strong></summary>
+<summary><strong>A. Hukum De Morgan untuk dua variabel</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Hukum De Morgan dan dualitas” dalam Aljabar Boolean.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan dua bentuk hukum De Morgan yang menghubungkan komplemen hasil kali dan komplemen jumlah.
+- **Cakupan:** Hukum (AB)' = A' + B' dan (A + B)' = A'B', serta contoh penerapannya.
+- **Kedalaman:** Pembaca menghitung kedua ruas untuk setiap baris tabel, lalu memastikan keduanya sama.
+- **Istilah dan definisi:** (AB)' adalah komplemen dari AND. A' + B' adalah OR dari komplemen masing-masing variabel.
+- **Notasi:** (AB)' dan (A + B)' menyatakan komplemen hasil operasi. Tanda ' berlaku pada seluruh kurung.
+- **Persamaan atau metode:** Hitung AB dan A + B lebih dulu, lalu balik hasilnya, dan bandingkan dengan A' + B' serta A'B'.
+- **Asumsi dan batas:** Hukum ini berlaku untuk masukan biner dan tidak memerlukan syarat tambahan.
+- **Contoh penerapan:** Untuk A = 1 dan B = 0, (AB)' = 1 dan A' + B' = 1, sedangkan (A + B)' = 0 dan A'B' = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menulis (AB)' = A'B', padahal hasil yang benar adalah A' + B'.
+- **Keterkaitan:** Komplemen dan involusi dibahas di Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Hukum De Morgan dan dualitas</strong></summary>
+<summary><strong>B. Pembuktian De Morgan dengan tabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Hukum De Morgan dan dualitas” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Hukum De Morgan dan dualitas</strong></summary>
-
-**Brief:** Susun alur metode untuk “Hukum De Morgan dan dualitas”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Hukum De Morgan dan dualitas</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Hukum De Morgan dan dualitas” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan hukum De Morgan dengan tabel nilai yang lengkap untuk dua variabel.
+- **Cakupan:** Tabel empat baris dengan kolom AB, (AB)', A', B', dan A' + B'.
+- **Kedalaman:** Pembaca mengisi setiap kolom bantu, lalu membandingkan kolom (AB)' dengan A' + B'.
+- **Istilah dan definisi:** Tabel kebenaran memuat nilai setiap sub-ekspresi untuk semua kombinasi A dan B.
+- **Notasi:** Kolom (AB)' dan A' + B' disebut sama bila bernilai sama pada keempat baris.
+- **Persamaan atau metode:** Isi empat baris dengan urutan 00, 01, 10, dan 11, lalu centang setiap baris yang sama.
+- **Asumsi dan batas:** Tabel lengkap membuktikan hukum untuk semua kombinasi karena jumlah kombinasi terbatas.
+- **Contoh penerapan:** Pada baris A = 1, B = 1, nilai (AB)' = 0 dan A' + B' = 0, sehingga kedua kolom sama.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa hanya baris A = 1, B = 1 lalu menyimpulkan hukum berlaku umum.
+- **Keterkaitan:** Metode tabel untuk pembuktian kesamaan dibahas di Bab 2 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Hukum De Morgan dan dualitas</strong></summary>
+<summary><strong>C. Hukum De Morgan untuk banyak variabel</strong></summary>
 
-**Brief:** Uji “Hukum De Morgan dan dualitas” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperluas hukum De Morgan ke tiga atau lebih variabel dengan pola yang sama.
+- **Cakupan:** Bentuk (ABC)' = A' + B' + C' dan (A + B + C)' = A'B'C', serta contoh empat variabel.
+- **Kedalaman:** Pembaca memperlakukan kelompok dalam kurung sebagai satu variabel, lalu menerapkan hukum berulang.
+- **Istilah dan definisi:** Komplemen hasil kali banyak variabel sama dengan jumlah komplemen. Komplemen jumlah banyak variabel sama dengan hasil kali komplemen.
+- **Notasi:** ABC dan A + B + C masing-masing menyatakan AND dan OR tiga variabel.
+- **Persamaan atau metode:** Terapkan hukum pada pasangan pertama, lalu pada hasilnya dengan variabel berikutnya.
+- **Asumsi dan batas:** Penerapan berulang harus menjaga kurung agar tidak mengubah urutan operasi.
+- **Contoh penerapan:** Untuk A = 1, B = 1, C = 0, (ABC)' = 1 dan A' + B' + C' = 1.
+- **Kesalahan umum:** Kesalahan umum adalah membalik operator tetapi lupa mengubah setiap variabel menjadi komplemennya.
+- **Keterkaitan:** Penyusunan ekspresi berulang dibahas di Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Dualitas dan prinsip pertukaran</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan dual suatu ekspresi Boolean, yaitu ekspresi yang diperoleh dengan menukar 0 dan 1 serta AND dan OR.
+- **Cakupan:** Definisi dual dan contoh dual untuk ekspresi sederhana.
+- **Kedalaman:** Pembaca menukar setiap operator dan konstanta dalam ekspresi, lalu memeriksa dual yang dihasilkan.
+- **Istilah dan definisi:** Dual dari ekspresi E adalah E^d yang diperoleh dengan mengganti + dengan ·, · dengan +, 0 dengan 1, dan 1 dengan 0.
+- **Notasi:** E^d menyatakan dual dari E. Variabel tidak diubah, sedangkan komplemen tetap dipertahankan.
+- **Persamaan atau metode:** Tukar setiap operator dan konstanta, biarkan variabel dan tanda komplemen sama, lalu tulis hasilnya.
+- **Asumsi dan batas:** Dualitas hanya memetakan hukum yang benar ke hukum yang benar; ia tidak mengubah nilai ekspresi asal.
+- **Contoh penerapan:** Dual dari A + 0 = A adalah A·1 = A, dan dual dari A + A' = 1 adalah A·A' = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menukar operator tetapi melupakan konstanta, sehingga dual yang dihasilkan salah.
+- **Keterkaitan:** Pasangan hukum identitas dan dominasi pada Bab 3 buku ini dapat dibaca sebagai dual satu sama lain.
+
+</details>
+
+<details>
+<summary><strong>E. Penerapan De Morgan pada NAND dan NOR</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa gerbang NAND dan NOR dapat dibaca sebagai hasil kali atau jumlah yang dibalik.
+- **Cakupan:** Definisi NAND sebagai (AB)' dan NOR sebagai (A + B)', serta bentuk ekuivalennya dengan De Morgan.
+- **Kedalaman:** Pembaca mengubah NAND menjadi A' + B' dan NOR menjadi A'B' untuk melihat hubungan gerbang.
+- **Istilah dan definisi:** NAND dari A dan B ditulis (AB)' dan NOR ditulis (A + B)'. Keduanya merupakan komplemen operasi dasar.
+- **Notasi:** NAND dan NOR dinyatakan dengan tanda kurung dan komplemen di luar. Bentuk ekuivalen memakai A' dan B'.
+- **Persamaan atau metode:** Terapkan De Morgan pada tiap gerbang, lalu bandingkan tabel hasil dengan bentuk OR atau AND yang sesuai.
+- **Asumsi dan batas:** Bentuk ekuivalen ini hanya menjelaskan kesamaan nilai; ia tidak mengatur susunan rangkaian fisik.
+- **Contoh penerapan:** Untuk A = 0 dan B = 0, NAND memberi 1 dan A' + B' memberi 1, sehingga keduanya sama.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap NAND sama dengan AND karena hanya ada satu tanda komplemen yang terlihat.
+- **Keterkaitan:** Gerbang NAND dan NOR dibahas sebagai implementasi operasi di Bab 8 buku ini.
 
 </details>
 
@@ -27419,44 +28477,94 @@
 <details>
 <summary><strong>Bab 7: Ekspresi Boolean dan tabel kebenaran</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekspresi Boolean dan tabel kebenaran” sebagai keterampilan terukur: pembaca harus menerjemahkan “Ekspresi Boolean dan tabel kebenaran” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Bab ini membahas struktur ekspresi Boolean dan cara mengubahnya menjadi tabel kebenaran lengkap.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Ekspresi Boolean dan tabel kebenaran” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Setelah bab ini, pembaca dapat membaca ekspresi Boolean, menentukan urutan evaluasinya, dan menyusun tabel kebenaran untuk tiga variabel.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ekspresi Boolean dan tabel kebenaran” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas ekspresi dengan hingga empat variabel dan tidak membahas ekspresi dengan variabel tak hingga.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ekspresi Boolean dan tabel kebenaran</strong></summary>
+<summary><strong>A. Literal, suku, dan faktor</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Ekspresi Boolean dan tabel kebenaran” pada Aljabar Boolean.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan literal sebagai variabel atau komplemennya, serta suku sebagai hasil kali literal.
+- **Cakupan:** Definisi literal, suku hasil kali, dan faktor dalam ekspresi Boolean.
+- **Kedalaman:** Pembaca menguraikan ekspresi menjadi literal dan suku, lalu menghitung jumlah literal pada setiap suku.
+- **Istilah dan definisi:** Literal adalah A atau A'. Suku hasil kali adalah AND dari beberapa literal.
+- **Notasi:** Literal ditulis sebagai A atau A'. Suku ditulis sebagai AB' atau ABC.
+- **Persamaan atau metode:** Tandai setiap literal pada ekspresi, lalu kelompokkan literal yang berada dalam satu suku.
+- **Asumsi dan batas:** Pembagian ekspresi menjadi literal dan suku berlaku untuk bentuk yang sudah ditulis secara eksplisit.
+- **Contoh penerapan:** Pada F = AB' + C, terdapat dua suku: AB' dengan dua literal dan C dengan satu literal.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap A' sebagai variabel baru, padahal A' adalah literal dari variabel A.
+- **Keterkaitan:** Bentuk jumlah dari hasil kali dibahas di Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ekspresi Boolean dan tabel kebenaran</strong></summary>
+<summary><strong>B. Urutan evaluasi operator</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekspresi Boolean dan tabel kebenaran” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ekspresi Boolean dan tabel kebenaran</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ekspresi Boolean dan tabel kebenaran”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ekspresi Boolean dan tabel kebenaran</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ekspresi Boolean dan tabel kebenaran” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan urutan evaluasi NOT, AND, dan OR agar ekspresi tanpa kurung dapat dibaca dengan benar.
+- **Cakupan:** Prioritas NOT lebih tinggi daripada AND, dan AND lebih tinggi daripada OR, serta penggunaan kurung.
+- **Kedalaman:** Pembaca memberi tanda kurung pada hasil evaluasi sesuai prioritas, lalu menghitung nilai.
+- **Istilah dan definisi:** Prioritas operator menentukan urutan evaluasi. NOT diterapkan lebih dulu pada literal atau kurung.
+- **Notasi:** Kurung mengubah prioritas. Ekspresi tanpa kurung dibaca dengan NOT, AND, lalu OR.
+- **Persamaan atau metode:** Beri kurung sesuai prioritas, hitung kelompok dalam kurung, lalu gabungkan dengan OR.
+- **Asumsi dan batas:** Aturan prioritas ini berlaku untuk ekspresi standar yang dipakai dalam buku ini.
+- **Contoh penerapan:** Untuk F = A + BC', evaluasi dibaca sebagai A + (B(C')), sehingga C' dihitung lebih dulu.
+- **Kesalahan umum:** Kesalahan umum adalah membaca A + B C sebagai (A + B)C, padahal AND didahulukan sebelum OR.
+- **Keterkaitan:** Urutan operasi pada aljabar biasa dibahas di Buku 01 Bab 5.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ekspresi Boolean dan tabel kebenaran</strong></summary>
+<summary><strong>C. Tabel kebenaran dengan kolom bantu</strong></summary>
 
-**Brief:** Uji “Ekspresi Boolean dan tabel kebenaran” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun tabel kebenaran dengan kolom bantu untuk setiap sub-ekspresi agar perhitungan terkendali.
+- **Cakupan:** Kolom bantu untuk komplemen, suku, dan hasil akhir pada ekspresi tiga variabel.
+- **Kedalaman:** Pembaca mengisi kolom masukan terlebih dulu, lalu mengisi kolom bantu dari kiri ke kanan.
+- **Istilah dan definisi:** Kolom bantu menyimpan nilai sub-ekspresi. Kolom keluaran diambil dari kolom sub-ekspresi terakhir.
+- **Notasi:** Kolom bantu dapat diberi nama sesuai sub-ekspresi, misalnya B' atau AB'.
+- **Persamaan atau metode:** Hitung setiap sub-ekspresi di kolom sendiri, lalu gabungkan dengan operator yang sesuai.
+- **Asumsi dan batas:** Kolom bantu memperbesar tabel, tetapi mengurangi kesalahan hitung untuk ekspresi yang panjang.
+- **Contoh penerapan:** Untuk F = AB' + C, kolom bantu B' dan AB' lebih dulu, lalu F diperoleh dengan OR terhadap C.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung kolom keluaran langsung tanpa kolom bantu, sehingga urutan operator sering terlewat.
+- **Keterkaitan:** Pemeriksaan hasil tabel dengan aljabar dibahas di Bab 15 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Tabel kebenaran tiga variabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyusun tabel kebenaran lengkap untuk tiga variabel dengan delapan baris.
+- **Cakupan:** Urutan baris standar 000 sampai 111 dan contoh ekspresi F = AB + B'C.
+- **Kedalaman:** Pembaca menulis delapan baris, mengisi kolom bantu, lalu menghitung F untuk setiap baris.
+- **Istilah dan definisi:** Tiga variabel menghasilkan 2^3 = 8 baris. Setiap baris memuat satu kombinasi nilai A, B, dan C.
+- **Notasi:** 2^3 menyatakan jumlah baris. A, B, dan C menyatakan bit dengan A sebagai bit paling kiri.
+- **Persamaan atau metode:** Tulis 000 sampai 111, hitung B', lalu AB, B'C, dan terakhir F = AB + B'C.
+- **Asumsi dan batas:** Tabel tiga variabel masih manual; untuk variabel lebih banyak, jumlah baris meningkat dua kali setiap variabel.
+- **Contoh penerapan:** Untuk A = 1, B = 0, C = 1, F = AB + B'C = 0 + 1·1 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menulis urutan baris tidak lengkap, sehingga satu kombinasi terlewat.
+- **Keterkaitan:** Kombinasi tiga variabel ini dipakai kembali pada Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Ekspresi ekuivalen dan contoh pemeriksaan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa dua ekspresi yang tampak berbeda agar terbukti ekuivalen melalui tabel lengkap.
+- **Cakupan:** Pasangan ekspresi F1 = AB + AB' dan F2 = A, serta pemeriksaan dengan tabel dua variabel.
+- **Kedalaman:** Pembaca menghitung F1 dan F2 untuk empat baris, lalu membandingkan kolomnya.
+- **Istilah dan definisi:** Ekspresi ekuivalen memiliki kolom keluaran yang sama pada setiap baris tabel.
+- **Notasi:** F1 dan F2 ditulis sebagai ekspresi berbeda namun bernilai sama bila ekuivalen.
+- **Persamaan atau metode:** Susun tabel empat baris untuk A dan B, hitung F1 dan F2, lalu cek kesamaan setiap baris.
+- **Asumsi dan batas:** Pemeriksaan tabel memberi kepastian untuk jumlah variabel kecil; untuk variabel banyak, metode aljabar lebih efisien.
+- **Contoh penerapan:** Untuk F1 = AB + AB', baris A = 1 memberi F1 = 1 dan F2 = A = 1, sehingga keduanya cocok pada baris tersebut.
+- **Kesalahan umum:** Kesalahan umum adalah membandingkan hanya dua baris lalu menganggap ekspresi ekuivalen.
+- **Keterkaitan:** Penyederhanaan AB + AB' menjadi A dibahas di Bab 4 buku ini.
 
 </details>
 
@@ -27465,44 +28573,94 @@
 <details>
 <summary><strong>Bab 8: Gerbang logika sebagai implementasi operasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gerbang logika sebagai implementasi operasi” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Gerbang logika sebagai implementasi operasi” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Fokus bab:** Bab ini menghubungkan operasi Boolean dengan gerbang logika sebagai bentuk implementasi pada rangkaian digital.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Gerbang logika sebagai implementasi operasi” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Capaian bab:** Setelah bab ini, pembaca dapat menggambarkan gerbang untuk ekspresi Boolean sederhana dan menyusun ekspresi dari sebuah rangkaian.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gerbang logika sebagai implementasi operasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini memakai model gerbang ideal tanpa waktu tunda, daya, atau karakteristik listrik.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gerbang logika sebagai implementasi operasi</strong></summary>
+<summary><strong>A. Gerbang AND, OR, dan NOT</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Gerbang logika sebagai implementasi operasi” dalam Aljabar Boolean dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan simbol gerbang dasar sebagai implementasi operasi AND, OR, dan NOT.
+- **Cakupan:** Simbol gerbang, masukan, keluaran, dan tabel kebenaran untuk setiap gerbang.
+- **Kedalaman:** Pembaca menghubungkan setiap gerbang dengan tabel, lalu memeriksa keluaran untuk setiap kombinasi masukan.
+- **Istilah dan definisi:** Gerbang AND menghasilkan keluaran AB. Gerbang OR menghasilkan A + B. Gerbang NOT menghasilkan A'.
+- **Notasi:** Masukan diberi nama A dan B, keluaran diberi nama F. Simbol gerbang mengikuti konvensi dasar.
+- **Persamaan atau metode:** Pasangkan setiap simbol gerbang dengan ekspresi, lalu isi tabel dengan keluaran yang sesuai.
+- **Asumsi dan batas:** Model ini mengasumsikan gerbang ideal dan keluaran langsung mengikuti masukan.
+- **Contoh penerapan:** Untuk A = 1 dan B = 0, gerbang AND memberi 0 dan gerbang OR memberi 1.
+- **Kesalahan umum:** Kesalahan umum adalah menghubungkan simbol AND dengan ekspresi OR karena bentuk simbolnya mirip.
+- **Keterkaitan:** Tabel kebenaran dua masukan dibahas di Bab 2 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gerbang logika sebagai implementasi operasi</strong></summary>
+<summary><strong>B. Gerbang NAND dan NOR</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gerbang logika sebagai implementasi operasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gerbang logika sebagai implementasi operasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gerbang logika sebagai implementasi operasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gerbang logika sebagai implementasi operasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gerbang logika sebagai implementasi operasi” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan NAND dan NOR sebagai gerbang yang menghasilkan komplemen AND dan OR.
+- **Cakupan:** Simbol NAND dan NOR, ekspresi (AB)' dan (A + B)', serta tabel keluarannya.
+- **Kedalaman:** Pembaca menyusun tabel NAND dan NOR, lalu membandingkannya dengan AND dan OR.
+- **Istilah dan definisi:** NAND adalah AND yang keluarannya dibalik. NOR adalah OR yang keluarannya dibalik.
+- **Notasi:** NAND ditulis (AB)' dan NOR ditulis (A + B)'. Simbol gerbang diberi lingkaran pada keluaran.
+- **Persamaan atau metode:** Hitung AB atau A + B, lalu balik keluaran untuk memperoleh NAND atau NOR.
+- **Asumsi dan batas:** NAND dan NOR tidak memiliki sifat asosiatif sederhana seperti AND dan OR, sehingga pengelompokannya harus diperiksa.
+- **Contoh penerapan:** Untuk A = 1 dan B = 1, NAND memberi 0 dan NOR memberi 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap NAND dua masukan sama dengan NAND tiga masukan tanpa perubahan pengelompokan.
+- **Keterkaitan:** Hukum De Morgan untuk NAND dan NOR dibahas di Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gerbang logika sebagai implementasi operasi</strong></summary>
+<summary><strong>C. NAND dan NOR sebagai gerbang universal</strong></summary>
 
-**Brief:** Uji “Gerbang logika sebagai implementasi operasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa NAND saja dapat membentuk NOT, AND, dan OR sehingga disebut universal.
+- **Cakupan:** Konstruksi NOT dari NAND, AND dari NAND, dan OR dari NAND dengan De Morgan.
+- **Kedalaman:** Pembaca menggantikan setiap gerbang dengan kombinasi NAND, lalu memeriksa tabelnya.
+- **Istilah dan definisi:** Gerbang universal adalah gerbang yang cukup untuk membentuk semua operasi dasar Boolean.
+- **Notasi:** NOT dari A adalah (AA)'. AND dari A dan B adalah ((AB)')'. OR dari A dan B adalah (A'B')'.
+- **Persamaan atau metode:** Ganti setiap NOT dengan NAND yang masukannya sama, lalu ganti AND dan OR sesuai bentuk di atas.
+- **Asumsi dan batas:** Konstruksi ini mengukur jumlah gerbang, bukan kecepatan atau biaya fisik rangkaian.
+- **Contoh penerapan:** Untuk A = 1, (AA)' = 0 sehingga NAND dengan masukan sama berfungsi sebagai NOT.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap NOT dari NAND perlu dua masukan berbeda, padahal masukan boleh sama.
+- **Keterkaitan:** Bentuk SOP untuk implementasi dua tingkat dibahas di Bab 9 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Gerbang XOR dan XNOR</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memperkenalkan XOR sebagai keluaran 1 bila kedua masukan berbeda, serta XNOR sebagai komplemennya.
+- **Cakupan:** Definisi A ⊕ B = AB' + A'B dan A ⊙ B = AB + A'B', serta tabel keluarannya.
+- **Kedalaman:** Pembaca menghitung XOR dan XNOR untuk setiap pasangan masukan, lalu memeriksa hubungan keduanya.
+- **Istilah dan definisi:** A ⊕ B adalah XOR. A ⊙ B adalah XNOR. XNOR adalah komplemen dari XOR.
+- **Notasi:** ⊕ menyatakan XOR dan ⊙ menyatakan XNOR. Keduanya dibaca sebagai operasi biner.
+- **Persamaan atau metode:** Hitung AB' dan A'B untuk XOR, lalu tambahkan dengan OR. Untuk XNOR, hitung komplemen hasilnya.
+- **Asumsi dan batas:** XOR tidak termasuk operasi dasar AND, OR, dan NOR, tetapi dapat dinyatakan dengan operasi itu.
+- **Contoh penerapan:** Untuk A = 1 dan B = 0, A ⊕ B = 1 dan A ⊙ B = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap XOR sama dengan OR, padahal XOR bernilai 0 bila kedua masukan 1.
+- **Keterkaitan:** Penjumlahan modulo dua pada bilangan biner dibahas di Bab 14 buku ini melalui half adder.
+
+</details>
+
+<details>
+<summary><strong>E. Dari ekspresi ke rangkaian gerbang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menerjemahkan ekspresi Boolean menjadi rangkaian gerbang dengan urutan yang jelas dari masukan ke keluaran.
+- **Cakupan:** Pemetaan setiap operator ke gerbang dan penggunaan kembali sub-ekspresi yang sama.
+- **Kedalaman:** Pembaca menggambar gerbang sesuai urutan evaluasi, lalu memeriksa keluaran dengan tabel.
+- **Istilah dan definisi:** Rangkaian gerbang adalah susunan gerbang yang keluaran sebagian menjadi masukan bagian lain.
+- **Notasi:** Sub-ekspresi adalah bagian ekspresi di dalam kurung atau bagian yang dihitung sebagai satu nilai.
+- **Persamaan atau metode:** Gambar gerbang NOT untuk literal komplemen, gerbang AND untuk suku, lalu gerbang OR untuk penjumlahan suku.
+- **Asumsi dan batas:** Model ini tidak memperhitungkan waktu tunda gerbang, sehingga keluaran dianggap langsung berubah.
+- **Contoh penerapan:** Untuk F = AB + C', dipakai satu gerbang NOT, satu gerbang AND, dan satu gerbang OR.
+- **Kesalahan umum:** Kesalahan umum adalah menghubungkan NOT pada hasil OR padahal ekspresi hanya menuntut NOT pada C.
+- **Keterkaitan:** Penyederhanaan jumlah gerbang dibahas di Bab 12 buku ini.
 
 </details>
 
@@ -27511,44 +28669,94 @@
 <details>
 <summary><strong>Bab 9: Bentuk jumlah dari hasil kali</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk jumlah dari hasil kali” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Bentuk jumlah dari hasil kali”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membahas bentuk jumlah dari hasil kali (SOP) sebagai bentuk standar ekspresi Boolean untuk implementasi dua tingkat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Bentuk jumlah dari hasil kali”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat mengubah ekspresi ke bentuk SOP dan memeriksa ekuivalensinya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk jumlah dari hasil kali” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas SOP untuk hingga empat variabel dan tidak membahas bentuk SOP dengan ketergantungan waktu.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk jumlah dari hasil kali</strong></summary>
+<summary><strong>A. Definisi bentuk SOP</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Bentuk jumlah dari hasil kali” dalam Aljabar Boolean; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bentuk jumlah dari hasil kali sebagai OR dari beberapa suku AND.
+- **Cakupan:** Definisi SOP, contoh F = AB + A'C, dan perbedaannya dengan bentuk lain.
+- **Kedalaman:** Pembaca mengidentifikasi setiap suku AND dalam ekspresi, lalu memastikan semuanya digabung dengan OR.
+- **Istilah dan definisi:** Ekspresi SOP adalah jumlah dari satu atau lebih suku, dan setiap suku adalah hasil kali literal.
+- **Notasi:** SOP adalah singkatan dari sum of products. Suku tunggal seperti A juga termasuk bentuk SOP.
+- **Persamaan atau metode:** Periksa apakah ekspresi berbentuk jumlah suku, lalu pastikan setiap suku berisi AND literal.
+- **Asumsi dan batas:** Bentuk SOP tidak selalu unik; dua ekspresi SOP berbeda dapat tetap ekuivalen.
+- **Contoh penerapan:** F = AB + A'C adalah bentuk SOP dengan dua suku. F = A + B adalah bentuk SOP dengan dua suku tunggal.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ekspresi dengan kurung di luar tidak boleh SOP, padahal kurung dapat dibuka.
+- **Keterkaitan:** Bentuk hasil kali dari jumlah dibahas di Bab 10 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk jumlah dari hasil kali</strong></summary>
+<summary><strong>B. Mengubah ekspresi ke SOP dengan distributif</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk jumlah dari hasil kali” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bentuk jumlah dari hasil kali</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bentuk jumlah dari hasil kali”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk jumlah dari hasil kali</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk jumlah dari hasil kali” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengubah ekspresi dengan kurung menjadi SOP dengan hukum distributif dan komplemen.
+- **Cakupan:** Pembukaan kurung, penggunaan komplemen, dan penyederhanaan suku sejenis.
+- **Kedalaman:** Pembaca membuka setiap kurung satu per satu, lalu menggabungkan suku yang sama.
+- **Istilah dan definisi:** Hukum distributif A(B + C) = AB + AC membuka kurung menjadi SOP.
+- **Notasi:** Komplemen kurung diubah dengan De Morgan sebelum dibuka, misalnya (A + B)' = A'B'.
+- **Persamaan atau metode:** Buka kurung terdalam dulu, ubah komplemen menjadi literal, lalu hapus suku yang sama.
+- **Asumsi dan batas:** Hasil SOP harus diperiksa dengan tabel karena kesalahan tanda sering tidak terlihat.
+- **Contoh penerapan:** Untuk F = (A + B)C', membuka kurung memberi F = AC' + BC'.
+- **Kesalahan umum:** Kesalahan umum adalah membuka kurung tanpa mengalikan faktor di luar ke setiap suku.
+- **Keterkaitan:** Pembanding perkalian bentuk aljabar untuk kurung dibahas di Buku 01 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk jumlah dari hasil kali</strong></summary>
+<summary><strong>C. Contoh SOP tiga variabel</strong></summary>
 
-**Brief:** Uji “Bentuk jumlah dari hasil kali” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan pengubahan ekspresi tiga variabel ke SOP lengkap dan memeriksanya dengan tabel.
+- **Cakupan:** Contoh F = (A + B)(A' + C) dan bentuk SOP-nya dengan empat suku.
+- **Kedalaman:** Pembaca membuka kedua kurung, lalu menyederhanakan suku sejenis dengan hukum yang sudah dipelajari.
+- **Istilah dan definisi:** Ekspresi SOP hasil pembukaan memuat literal dari A, B, dan C dalam setiap suku.
+- **Notasi:** Pembukaan dua kurung menghasilkan empat suku sebelum penyederhanaan.
+- **Persamaan atau metode:** Kalikan setiap suku pertama dengan setiap suku kedua, lalu gabungkan dengan OR.
+- **Asumsi dan batas:** Pemeriksaan tabel tiga variabel diperlukan untuk memastikan hasil SOP ekuivalen dengan ekspresi asal.
+- **Contoh penerapan:** F = (A + B)(A' + C) = AC + A'B + BC, dan suku BC dapat dihapus karena konsensus.
+- **Kesalahan umum:** Kesalahan umum adalah menghapus suku BC tanpa membuktikan konsensus atau dengan tabel.
+- **Keterkaitan:** Konsensus dan penyederhanaan lanjutan dibahas di Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Suku yang tidak perlu dan implikan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali suku SOP yang dapat dihapus karena sudah tercakup suku lain.
+- **Cakupan:** Penyerapan pada SOP dan contoh suku AB yang sudah tercakup oleh A.
+- **Kedalaman:** Pembaca membandingkan setiap pasangan suku, lalu menghapus suku yang lebih kecil cakupannya.
+- **Istilah dan definisi:** Implikan adalah suku yang membuat keluaran bernilai 1 untuk sebagian baris tabel.
+- **Notasi:** Suku AB dan A adalah dua implikan; AB sudah tercakup oleh A sehingga tidak perlu ditulis.
+- **Persamaan atau metode:** Cari pasangan suku dengan literal sebagian sama, lalu periksa apakah satu suku mencakup suku lain.
+- **Asumsi dan batas:** Penghapusan suku harus memastikan keluaran tetap sama pada semua baris tabel.
+- **Contoh penerapan:** Untuk F = A + AB, suku AB tidak diperlukan karena A sudah mencakupnya, sehingga F = A.
+- **Kesalahan umum:** Kesalahan umum adalah menghapus suku yang mengandung literal berlawanan, padahal suku itu memberi cakupan berbeda.
+- **Keterkaitan:** Implikan prima pada peta Karnaugh dibahas di Bab 13 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada SOP</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat ekspresi diubah ke SOP, terutama pada tanda komplemen dan pembukaan kurung.
+- **Cakupan:** Kesalahan komplemen kurung, kesalahan suku hilang, dan kesalahan penulisan literal.
+- **Kedalaman:** Pembaca memeriksa setiap suku terhadap ekspresi asal, lalu mencocokkan dengan tabel kecil.
+- **Istilah dan definisi:** Komplemen dari kurung harus dibalik dengan De Morgan, bukan dengan membalik setiap literal dalam kurung saja.
+- **Notasi:** Literal adalah variabel atau komplemennya. Suku adalah hasil kali literal dalam bentuk SOP.
+- **Persamaan atau metode:** Tulis ulang ekspresi asal, buka kurung dengan teliti, lalu cocokkan setiap suku dengan tabel.
+- **Asumsi dan batas:** Pemeriksaan satu baris tidak cukup untuk menyatakan bentuk SOP benar.
+- **Contoh penerapan:** Untuk F = (AB)', bentuk SOP-nya adalah A' + B', bukan A'B'.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap bentuk SOP harus memuat semua variabel pada setiap suku.
+- **Keterkaitan:** Batas bentuk SOP dibahas di Bab 11 buku ini melalui bentuk kanonik.
 
 </details>
 
@@ -27557,44 +28765,94 @@
 <details>
 <summary><strong>Bab 10: Bentuk hasil kali dari jumlah</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk hasil kali dari jumlah” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Bentuk hasil kali dari jumlah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membahas bentuk hasil kali dari jumlah (POS) dan hubungannya dengan bentuk SOP.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Bentuk hasil kali dari jumlah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat mengubah ekspresi ke bentuk POS dan menghubungkan hasilnya dengan SOP melalui komplemen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk hasil kali dari jumlah” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas POS untuk hingga empat variabel dan tidak membahas bentuk POS dengan nilai selain 0 dan 1.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk hasil kali dari jumlah</strong></summary>
+<summary><strong>A. Definisi bentuk POS</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Bentuk hasil kali dari jumlah” dalam Aljabar Boolean. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bentuk hasil kali dari jumlah sebagai AND dari beberapa suku OR.
+- **Cakupan:** Definisi POS, contoh F = (A + B')(A' + C), dan perbedaannya dengan SOP.
+- **Kedalaman:** Pembaca mengidentifikasi setiap suku OR dalam ekspresi, lalu memastikan semuanya digabung dengan AND.
+- **Istilah dan definisi:** Ekspresi POS adalah hasil kali dari satu atau lebih faktor, dan setiap faktor adalah jumlah literal.
+- **Notasi:** POS adalah singkatan dari product of sums. Faktor tunggal seperti A juga termasuk bentuk POS.
+- **Persamaan atau metode:** Periksa apakah ekspresi berbentuk hasil kali faktor, lalu pastikan setiap faktor berisi OR literal.
+- **Asumsi dan batas:** Bentuk POS tidak selalu unik, sehingga perubahan bentuk harus diperiksa dengan tabel.
+- **Contoh penerapan:** F = (A + B)(A' + C) adalah bentuk POS dengan dua faktor. F = AB adalah POS dengan dua faktor tunggal.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan POS dengan SOP karena keduanya memuat dua operator.
+- **Keterkaitan:** Pembahasan SOP sebagai pasangan bentuk POS dilakukan di Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk hasil kali dari jumlah</strong></summary>
+<summary><strong>B. Mengubah ekspresi ke POS dengan distributif</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk hasil kali dari jumlah” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bentuk hasil kali dari jumlah</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bentuk hasil kali dari jumlah”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk hasil kali dari jumlah</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk hasil kali dari jumlah” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengubah ekspresi ke POS dengan hukum distributif OR atas AND yang khas aljabar Boolean.
+- **Cakupan:** Hukum A + BC = (A + B)(A + C) dan penerapannya pada suku SOP.
+- **Kedalaman:** Pembaca menerapkan distributif OR atas AND pada setiap suku, lalu menyederhanakan faktor sejenis.
+- **Istilah dan definisi:** Distributif OR atas AND menghasilkan hasil kali dari jumlah. Bentuk ini tidak berlaku pada aljabar biasa.
+- **Notasi:** Ekspresi A + BC diubah menjadi (A + B)(A + C) dengan hukum distributif kedua.
+- **Persamaan atau metode:** Terapkan hukum distributif kedua pada setiap suku yang memuat hasil kali, lalu periksa dengan tabel.
+- **Asumsi dan batas:** Pengubahan ini hanya mengubah bentuk; nilai ekspresi tetap sama pada setiap masukan.
+- **Contoh penerapan:** Untuk F = A + BC, bentuk POS-nya adalah (A + B)(A + C).
+- **Kesalahan umum:** Kesalahan umum adalah memakai A + BC = (A + B)C, padahal faktor kedua harus A + C.
+- **Keterkaitan:** Hukum distributif kedua dibahas di Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk hasil kali dari jumlah</strong></summary>
+<summary><strong>C. Hubungan POS dan SOP melalui komplemen</strong></summary>
 
-**Brief:** Uji “Bentuk hasil kali dari jumlah” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa POS dapat diperoleh dari SOP dengan mengambil komplemen dan menerapkan De Morgan.
+- **Cakupan:** Langkah dari SOP fungsi F ke POS dengan menghitung F' dan membalik hasilnya.
+- **Kedalaman:** Pembaca menghitung komplemen SOP untuk F', lalu menerapkan De Morgan untuk memperoleh POS F.
+- **Istilah dan definisi:** Jika F' = SOP, maka F = (SOP)' yang dapat dibentuk menjadi POS dengan De Morgan.
+- **Notasi:** F' menyatakan komplemen fungsi. Tanda ' di luar kurung menunjukkan pembalikan keseluruhan.
+- **Persamaan atau metode:** Tulis F' dalam SOP, lalu balik ekspresi itu dengan De Morgan untuk memperoleh bentuk POS.
+- **Asumsi dan batas:** Metode ini bergantung pada pengaturan komplemen yang benar; kesalahan kecil membuat hasil salah.
+- **Contoh penerapan:** Untuk F' = AB + A'C, F = (A' + B')(A + C') setelah De Morgan dan involusi.
+- **Kesalahan umum:** Kesalahan umum adalah membalik setiap suku tanpa mengubah operator, sehingga bentuk yang dihasilkan salah.
+- **Keterkaitan:** Komplemen dan De Morgan dibahas di Bab 6 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh POS tiga variabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan pengubahan ekspresi tiga variabel ke POS dan memeriksa hasilnya dengan tabel.
+- **Cakupan:** Contoh F = A + B'C dan bentuk POS-nya, serta pemeriksaan pada baris yang relevan.
+- **Kedalaman:** Pembaca menerapkan distributif, lalu memeriksa nilai F untuk beberapa baris tabel.
+- **Istilah dan definisi:** F = A + B'C menjadi (A + B')(A + C) setelah distributif kedua.
+- **Notasi:** Setiap faktor POS harus bernilai 1 agar hasil kali bernilai 1 pada baris yang sesuai.
+- **Persamaan atau metode:** Terapkan distributif, lalu cocokkan nilai faktor dengan nilai F pada tiga baris uji.
+- **Asumsi dan batas:** Pemeriksaan beberapa baris belum membuktikan ekuivalen; tabel lengkap tetap diperlukan.
+- **Contoh penerapan:** Untuk A = 0, B = 1, C = 1: F = 0 + 0·1 = 0 dan (A + B')(A + C) = (0 + 0)(0 + 1) = 0.
+- **Kesalahan umum:** Kesalahan umum adalah memakai faktor (A + B') tanpa memeriksa bahwa B' adalah komplemen B.
+- **Keterkaitan:** Tabel kebenaran tiga variabel dibahas di Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada POS</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat ekspresi diubah ke POS, terutama pada urutan operator dan tanda komplemen.
+- **Cakupan:** Kesalahan menukar AND dan OR, kesalahan faktor hilang, dan kesalahan komplemen dalam kurung.
+- **Kedalaman:** Pembaca memeriksa operator utama setiap langkah, lalu membandingkan hasil dengan tabel sederhana.
+- **Istilah dan definisi:** Bentuk POS memiliki AND di luar dan OR di dalam faktor. Kebalikannya adalah bentuk SOP.
+- **Notasi:** Operator utama menentukan bentuk. AND di luar dan OR di dalam menyatakan POS.
+- **Persamaan atau metode:** Periksa operator utama, lalu periksa setiap faktor OR, lalu cocokkan dengan tabel pada dua baris.
+- **Asumsi dan batas:** Dua baris belum cukup untuk menjamin POS benar; semua baris harus dicek untuk ekspresi kecil.
+- **Contoh penerapan:** Untuk F = A(B + C), bentuk POS sudah benar dan tidak perlu diubah lagi.
+- **Kesalahan umum:** Kesalahan umum adalah menukar A dan A' pada faktor POS tanpa memeriksa pengaruhnya pada keluaran.
+- **Keterkaitan:** Perbandingan SOP dan POS untuk ekspresi yang sama dibahas di Bab 11 buku ini.
 
 </details>
 
@@ -27603,44 +28861,94 @@
 <details>
 <summary><strong>Bab 11: Minterm, maxterm, dan bentuk kanonik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Minterm, maxterm, dan bentuk kanonik” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Minterm, maxterm, dan bentuk kanonik” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Fokus bab:** Bab ini memperkenalkan minterm dan maxterm sebagai dasar bentuk kanonik SOP dan POS.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Minterm, maxterm, dan bentuk kanonik” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Capaian bab:** Setelah bab ini, pembaca dapat menulis bentuk kanonik suatu fungsi dari tabel kebenarannya dan mengonversi antara SOP dan POS kanonik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Minterm, maxterm, dan bentuk kanonik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas bentuk kanonik untuk dua dan tiga variabel dengan indeks biner standar.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Minterm, maxterm, dan bentuk kanonik</strong></summary>
+<summary><strong>A. Minterm untuk dua variabel</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Minterm, maxterm, dan bentuk kanonik” dalam Aljabar Boolean, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan minterm sebagai suku AND yang bernilai 1 hanya pada satu baris tabel.
+- **Cakupan:** Daftar minterm m0 sampai m3 untuk dua variabel A dan B dengan indeks biner.
+- **Kedalaman:** Pembaca mengubah indeks baris menjadi bit, lalu menulis literal dengan A' bila bit 0 dan A bila bit 1.
+- **Istilah dan definisi:** m_i adalah minterm dengan indeks i. Bit A adalah bit kiri dan bit B adalah bit kanan pada indeks biner.
+- **Notasi:** m0 = A'B', m1 = A'B, m2 = AB', m3 = AB. Indeks i dibaca dari bit AB.
+- **Persamaan atau metode:** Ubah i ke biner dua bit, lalu setiap bit 1 menjadi literal positif dan bit 0 menjadi komplemen.
+- **Asumsi dan batas:** Penomoran ini bergantung pada urutan variabel; urutan lain memberi indeks berbeda untuk suku yang sama.
+- **Contoh penerapan:** Untuk i = 2 (biner 10), minterm adalah AB' karena A = 1 dan B = 0.
+- **Kesalahan umum:** Kesalahan umum adalah membaca indeks dengan bit terbalik, sehingga m1 tertukar dengan m2.
+- **Keterkaitan:** Bentuk SOP dasar dibahas di Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Minterm, maxterm, dan bentuk kanonik</strong></summary>
+<summary><strong>B. Maxterm untuk dua variabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Minterm, maxterm, dan bentuk kanonik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Minterm, maxterm, dan bentuk kanonik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Minterm, maxterm, dan bentuk kanonik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Minterm, maxterm, dan bentuk kanonik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Minterm, maxterm, dan bentuk kanonik” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan maxterm sebagai suku OR yang bernilai 0 hanya pada satu baris tabel.
+- **Cakupan:** Daftar maxterm M0 sampai M3 untuk dua variabel A dan B.
+- **Kedalaman:** Pembaca membalik setiap bit indeks, lalu menulis literal sesuai hasilnya dalam bentuk OR.
+- **Istilah dan definisi:** M_i adalah maxterm dengan indeks i. Maxterm M_i adalah komplemen dari minterm m_i.
+- **Notasi:** M0 = A + B, M1 = A + B', M2 = A' + B, M3 = A' + B'. Literal bit 1 menjadi komplemen dalam OR.
+- **Persamaan atau metode:** Untuk setiap bit indeks, bit 0 menjadi literal positif dan bit 1 menjadi komplemen.
+- **Asumsi dan batas:** Maxterm bernilai 0 hanya pada satu baris, sehingga bentuk POS mengandalkan nilai nol pada baris tertentu.
+- **Contoh penerapan:** Untuk i = 2 (biner 10), M2 = A' + B karena A = 1 menjadi A' dan B = 0 menjadi B.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan maxterm dengan minterm, padahal keduanya saling komplemen.
+- **Keterkaitan:** Bentuk POS dasar dibahas di Bab 10 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Minterm, maxterm, dan bentuk kanonik</strong></summary>
+<summary><strong>C. Bentuk SOP kanonik</strong></summary>
 
-**Brief:** Uji “Minterm, maxterm, dan bentuk kanonik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bentuk SOP kanonik sebagai jumlah minterm untuk setiap baris yang bernilai 1.
+- **Cakupan:** Notasi Σm dan contoh F = Σm(1, 2) dari tabel kebenaran dua variabel.
+- **Kedalaman:** Pembaca memilih baris yang keluarannya 1, mengambil indeks baris itu, lalu menulis minterm yang sesuai.
+- **Istilah dan definisi:** Σm(indeks) menyatakan jumlah minterm dengan indeks di dalam kurung. Setiap indeks berasal dari baris bernilai 1.
+- **Notasi:** Σ menyatakan OR minterm. Angka di dalam kurung adalah indeks baris keluaran 1.
+- **Persamaan atau metode:** Baca kolom F, catat baris yang bernilai 1, ubah baris menjadi indeks, lalu gabungkan dengan OR.
+- **Asumsi dan batas:** Bentuk kanonik memuat semua variabel pada setiap suku, sehingga bentuk ini belum tentu sederhana.
+- **Contoh penerapan:** Untuk F = Σm(1, 2), F = A'B + AB' karena baris 01 dan 10 bernilai 1.
+- **Kesalahan umum:** Kesalahan umum adalah menulis suku yang tidak memuat semua variabel dan menyebutnya kanonik.
+- **Keterkaitan:** Penyederhanaan bentuk kanonik dibahas di Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk POS kanonik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bentuk POS kanonik sebagai hasil kali maxterm untuk setiap baris yang bernilai 0.
+- **Cakupan:** Notasi ΠM dan contoh F = ΠM(0, 3) dari tabel kebenaran dua variabel.
+- **Kedalaman:** Pembaca memilih baris yang keluarannya 0, mengambil indeks baris itu, lalu menulis maxterm yang sesuai.
+- **Istilah dan definisi:** ΠM(indeks) menyatakan hasil kali maxterm. Setiap indeks berasal dari baris bernilai 0.
+- **Notasi:** Π menyatakan AND maxterm. Angka di dalam kurung adalah indeks baris keluaran 0.
+- **Persamaan atau metode:** Baca kolom F, catat baris yang bernilai 0, ubah baris menjadi indeks, lalu gabungkan dengan AND.
+- **Asumsi dan batas:** Bentuk POS kanonik juga memuat semua variabel pada setiap faktor OR.
+- **Contoh penerapan:** Untuk F = ΠM(0, 3) = (A + B)(A' + B') = AB' + A'B, yang setara dengan XOR.
+- **Kesalahan umum:** Kesalahan umum adalah memakai baris bernilai 1 untuk POS kanonik, padahal POS memakai baris bernilai 0.
+- **Keterkaitan:** Perbandingan POS dan SOP kanonik dibahas di Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Konversi antara SOP dan POS kanonik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengonversi fungsi antara SOP dan POS kanonik dengan memakai himpunan indeks yang saling melengkapi.
+- **Cakupan:** Hubungan Σm(i) dan ΠM(j) jika j adalah himpunan indeks yang tidak ada pada i.
+- **Kedalaman:** Pembaca mencari indeks yang tidak muncul pada daftar SOP, lalu menulis daftar itu sebagai POS.
+- **Istilah dan definisi:** Himpunan indeks SOP dan POS saling melengkapi dalam daftar 0 sampai 2^n − 1.
+- **Notasi:** n menyatakan jumlah variabel. 2^n − 1 adalah indeks terbesar pada tabel.
+- **Persamaan atau metode:** Tulis semua indeks 0 sampai 2^n − 1, pisahkan indeks yang bernilai 1, lalu ambil sisanya untuk POS.
+- **Asumsi dan batas:** Konversi ini hanya berlaku untuk fungsi yang sama dan tabel kebenaran lengkap.
+- **Contoh penerapan:** Untuk F = Σm(1, 2) pada dua variabel, F = ΠM(0, 3) karena indeks 0 dan 3 adalah sisanya.
+- **Kesalahan umum:** Kesalahan umum adalah memakai indeks yang sama pada SOP dan POS, padahal sisanya harus diambil.
+- **Keterkaitan:** Pemeriksaan hasil konversi dengan tabel dibahas di Bab 15 buku ini.
 
 </details>
 
@@ -27649,44 +28957,94 @@
 <details>
 <summary><strong>Bab 12: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penyederhanaan aljabar ekspresi Boolean” sebagai keterampilan terukur: pembaca harus menerjemahkan “Penyederhanaan aljabar ekspresi Boolean” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Bab ini membahas penyederhanaan ekspresi Boolean dengan hukum aljabar yang sudah dipelajari.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Penyederhanaan aljabar ekspresi Boolean” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan ekspresi Boolean dengan hukum komplemen, penyerapan, dan konsensus, lalu memeriksa hasilnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Penyederhanaan aljabar ekspresi Boolean” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini menggunakan penyederhanaan aljabar tanpa menjamin bentuk paling minimal untuk ekspresi besar.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
+<summary><strong>A. Penyederhanaan dengan hukum komplemen</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Penyederhanaan aljabar ekspresi Boolean” dalam Aljabar Boolean.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan hukum X + X' = 1 dan XX' = 0 untuk menghapus pasangan literal yang berlawanan.
+- **Cakupan:** Contoh AB + AB' = A dan pola pemakaiannya pada ekspresi lebih panjang.
+- **Kedalaman:** Pembaca mencari pasangan suku yang hanya berbeda pada satu literal, lalu menggabungkannya.
+- **Istilah dan definisi:** Penggabungan AB + AB' menjadi A disebut penghapusan literal. Literal B hilang karena B + B' = 1.
+- **Notasi:** X menyatakan sembarang literal atau ekspresi. X' menyatakan komplemennya.
+- **Persamaan atau metode:** Cari pasangan suku yang berbeda tepat satu literal, faktorkan literal yang sama, lalu gunakan X + X' = 1.
+- **Asumsi dan batas:** Metode ini hanya menggabungkan pasangan yang tepat berbeda satu literal.
+- **Contoh penerapan:** Untuk F = A'B + AB + AB', F = B + AB' lalu F = A + B setelah penggabungan dan penyerapan.
+- **Kesalahan umum:** Kesalahan umum adalah menggabungkan dua suku yang berbeda lebih dari satu literal.
+- **Keterkaitan:** Pasangan suku dan implikan dibahas di Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
+<summary><strong>B. Penyederhanaan dengan penyerapan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Penyederhanaan aljabar ekspresi Boolean” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
-
-**Brief:** Susun alur metode untuk “Penyederhanaan aljabar ekspresi Boolean”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Penyederhanaan aljabar ekspresi Boolean” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghapus suku yang sudah dicakup suku lain melalui hukum penyerapan.
+- **Cakupan:** Pola A + AB = A dan A(A + B) = A pada ekspresi yang lebih panjang.
+- **Kedalaman:** Pembaca memeriksa setiap pasangan suku, lalu menghapus suku yang mengandung suku lain.
+- **Istilah dan definisi:** Suku AB dicakup oleh A jika AB memuat semua literal A. Suku yang dicakup dapat dihapus.
+- **Notasi:** Penyerapan menghasilkan A + AB = A. Suku AB tidak mengubah nilai ekspresi.
+- **Persamaan atau metode:** Bandingkan literal setiap pasang suku, lalu hapus suku yang literalnya lebih banyak dan memuat suku lain.
+- **Asumsi dan batas:** Penyerapan tidak menghapus suku yang hanya mirip tetapi memuat literal berlawanan.
+- **Contoh penerapan:** Untuk F = A + AB + A'C, penyerapan menghapus AB sehingga F = A + A'C.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap A + A'B = A tanpa penyerapan yang benar, padahal hasilnya A + B.
+- **Keterkaitan:** Hukum penyerapan dasar dibahas di Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
+<summary><strong>C. Penyederhanaan dengan konsensus</strong></summary>
 
-**Brief:** Uji “Penyederhanaan aljabar ekspresi Boolean” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan teorema konsensus yang memungkinkan suku tertentu dihapus.
+- **Cakupan:** Teorema AB + A'C + BC = AB + A'C dan penerapannya pada ekspresi tiga variabel.
+- **Kedalaman:** Pembaca mencari dua suku yang memuat variabel berlawanan, lalu memeriksa suku ketiga sebagai konsensus.
+- **Istilah dan definisi:** Konsensus dari AB dan A'C adalah BC. Suku BC dapat dihapus bila kedua suku awal ada.
+- **Notasi:** Konsensus adalah suku yang dibentuk dari dua suku dengan satu variabel berlawanan.
+- **Persamaan atau metode:** Cari variabel yang muncul berlawanan pada dua suku, lalu bentuk konsensus dari sisa literal.
+- **Asumsi dan batas:** Teorema konsensus hanya dipakai bila dua suku asal memang ada dalam ekspresi.
+- **Contoh penerapan:** Untuk F = AB + A'C + BC, suku BC dihapus sehingga F = AB + A'C.
+- **Kesalahan umum:** Kesalahan umum adalah menghapus BC tanpa mengecek bahwa AB dan A'C benar-benar ada.
+- **Keterkaitan:** Penjelasan SOP dengan suku berulang dibahas di Bab 9 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Penyederhanaan bertahap</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggabungkan beberapa teknik penyederhanaan secara berurutan untuk ekspresi panjang.
+- **Cakupan:** Urutan langkah: distributif, komplemen, penyerapan, lalu konsensus bila perlu.
+- **Kedalaman:** Pembaca menulis setiap langkah dengan hukum yang dipakai, lalu memeriksa hasil dengan tabel.
+- **Istilah dan definisi:** Penyederhanaan bertahap adalah rangkaian ekuivalensi, setiap langkah mempertahankan nilai ekspresi.
+- **Notasi:** Tanda → dapat dibaca sebagai langkah ekuivalensi. Hasil akhir harus ekuivalen dengan ekspresi awal.
+- **Persamaan atau metode:** Setiap langkah ditulis sebagai ekspresi baru dengan hukum di sampingnya, lalu diperiksa dengan tabel.
+- **Asumsi dan batas:** Urutan langkah memengaruhi hasil antara, tetapi hasil akhir yang benar harus sama.
+- **Contoh penerapan:** Untuk F = AB + AB' + A'B, langkah AB + AB' = A memberi F = A + A'B, lalu F = A + B.
+- **Kesalahan umum:** Kesalahan umum adalah berhenti pada bentuk yang tampak sederhana tanpa memeriksa apakah masih bisa dikurangi.
+- **Keterkaitan:** Pemeriksaan tabel untuk hasil penyederhanaan dibahas di Bab 15 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Pemeriksaan hasil penyederhanaan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa bahwa ekspresi yang disederhanakan ekuivalen dengan ekspresi asal pada semua baris.
+- **Cakupan:** Tabel perbandingan kolom asal dan kolom sederhana untuk ekspresi dua atau tiga variabel.
+- **Kedalaman:** Pembaca mengisi kedua kolom keluaran dan membandingkannya baris demi baris.
+- **Istilah dan definisi:** Ekspresi sederhana ekuivalen bila kolom keluarannya sama pada semua kombinasi masukan.
+- **Notasi:** Kolom asal dan kolom sederhana menyatakan dua ekspresi yang dibandingkan.
+- **Persamaan atau metode:** Hitung kedua ekspresi untuk setiap baris, lalu tandai baris yang berbeda sebagai kesalahan.
+- **Asumsi dan batas:** Pemeriksaan tabel memberi kepastian untuk jumlah variabel kecil; untuk ekspresi besar, tabel dapat panjang.
+- **Contoh penerapan:** Untuk F = AB + A'C + BC dan G = AB + A'C, kedua kolom keluaran sama pada delapan baris.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa hasil hanya pada baris yang sederhana, lalu menyimpulkan ekuivalen.
+- **Keterkaitan:** Teknik peta untuk pemeriksaan visual dibahas di Bab 13 buku ini.
 
 </details>
 
@@ -27695,44 +29053,94 @@
 <details>
 <summary><strong>Bab 13: Peta Karnaugh dan pengelompokan sel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Peta Karnaugh dan pengelompokan sel” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Peta Karnaugh dan pengelompokan sel” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Fokus bab:** Bab ini memperkenalkan peta Karnaugh sebagai cara visual untuk menyederhanakan ekspresi Boolean.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Peta Karnaugh dan pengelompokan sel” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Capaian bab:** Setelah bab ini, pembaca dapat menyusun peta Karnaugh dua hingga empat variabel dan mengelompokkan sel bernilai 1 menjadi suku sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Peta Karnaugh dan pengelompokan sel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas peta hingga empat variabel dan tidak membahas kondisi don't care secara mendalam.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Peta Karnaugh dan pengelompokan sel</strong></summary>
+<summary><strong>A. Susunan peta dua variabel</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Peta Karnaugh dan pengelompokan sel” pada Aljabar Boolean.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan peta Karnaugh dua variabel sebagai tabel dengan urutan Gray code.
+- **Cakupan:** Susunan sel untuk A dan B dengan urutan 0, 1 pada baris dan kolom.
+- **Kedalaman:** Pembaca menempatkan nilai F dari tabel kebenaran ke sel yang sesuai dengan indeks minterm.
+- **Istilah dan definisi:** Peta Karnaugh adalah tabel sel yang setiap sel mewakili satu minterm. Urutan Gray berubah satu bit per langkah.
+- **Notasi:** Gray code adalah urutan biner yang bertetangga hanya berbeda satu bit, misalnya 00, 01, 11, 10.
+- **Persamaan atau metode:** Tulis label baris dan kolom dengan Gray code, lalu isi sel dari tabel kebenaran.
+- **Asumsi dan batas:** Peta ini memuat satu nilai per sel, sehingga jumlah sel sama dengan jumlah baris tabel kebenaran.
+- **Contoh penerapan:** Untuk F = Σm(1, 2), sel m1 dan m2 bernilai 1 pada peta dua variabel.
+- **Kesalahan umum:** Kesalahan umum adalah menulis urutan biasa 00, 01, 10, 11, sehingga sel bertetangga tidak lagi benar.
+- **Keterkaitan:** Urutan biner dan bit dibahas di Bab 1 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Peta Karnaugh dan pengelompokan sel</strong></summary>
+<summary><strong>B. Susunan peta tiga variabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Peta Karnaugh dan pengelompokan sel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Peta Karnaugh dan pengelompokan sel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Peta Karnaugh dan pengelompokan sel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Peta Karnaugh dan pengelompokan sel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Peta Karnaugh dan pengelompokan sel” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperluas peta ke tiga variabel dengan urutan Gray pada kolom untuk A dan BC.
+- **Cakupan:** Susunan delapan sel dengan label kolom 00, 01, 11, 10 dan label baris A.
+- **Kedalaman:** Pembaca memeriksa bahwa setiap sel bertetangga berbeda satu literal dari sel sebelahnya.
+- **Istilah dan definisi:** Peta tiga variabel memiliki dua baris dan empat kolom. Kolom diberi label BC dengan urutan 00, 01, 11, 10.
+- **Notasi:** BC menyatakan kolom dengan nilai B dan C. Baris A menyatakan nilai A.
+- **Persamaan atau metode:** Isi sel sesuai indeks minterm, lalu cek tetangga kiri-kanan dan atas-bawah.
+- **Asumsi dan batas:** Urutan kolom 00, 01, 11, 10 menjaga ketetanggaan; urutan biasa akan memutus pasangan sel.
+- **Contoh penerapan:** Untuk F = Σm(3, 5, 6, 7), sel bernilai 1 berada pada BC = 11, AC, dan AB pada peta tiga variabel.
+- **Kesalahan umum:** Kesalahan umum adalah menempatkan minterm pada sel yang salah karena lupa menukar urutan kolom.
+- **Keterkaitan:** Pemetaan bit ke sel dibahas di Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Peta Karnaugh dan pengelompokan sel</strong></summary>
+<summary><strong>C. Pengelompokan sel 1 dan 2</strong></summary>
 
-**Brief:** Uji “Peta Karnaugh dan pengelompokan sel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengelompokkan sel bernilai 1 yang bertetangga menjadi satu suku yang lebih sederhana.
+- **Cakupan:** Kelompok satu sel menghasilkan minterm penuh. Kelompok dua sel menghilangkan satu literal.
+- **Kedalaman:** Pembaca menggambar lingkaran di sekitar pasangan sel bertetangga, lalu membaca literal yang tetap.
+- **Istilah dan definisi:** Kelompok adalah himpunan sel bernilai 1 berbentuk persegi panjang dengan jumlah sel pangkat dua.
+- **Notasi:** Lingkaran menandai kelompok. Literal yang berubah di dalam kelompok dihapus.
+- **Persamaan atau metode:** Pilih pasangan sel bertetangga, tentukan variabel yang berubah, lalu tulis suku dari variabel yang tetap.
+- **Asumsi dan batas:** Kelompok harus berukuran 1, 2, 4, atau 8 sel agar sesuai dengan aturan peta.
+- **Contoh penerapan:** Pasangan sel m2 dan m3 membentuk A karena A tetap bernilai 1 sedangkan B berubah.
+- **Kesalahan umum:** Kesalahan umum adalah membuat kelompok berukuran tiga sel, padahal ukuran kelompok harus pangkat dua.
+- **Keterkaitan:** Penghapusan literal mirip dengan penyederhanaan di Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Pengelompokan sel 4 dan tepi peta</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengelompokkan empat sel dan kelompok yang melewati tepi peta agar suku lebih sederhana.
+- **Cakupan:** Kelompok empat sel menghilangkan dua literal. Tepi kiri dan kanan serta atas dan bawah dianggap bertetangga.
+- **Kedalaman:** Pembaca memeriksa sudut dan tepi peta, lalu menggabungkan sel yang terpisah secara visual.
+- **Istilah dan definisi:** Kelompok empat sel berbentuk persegi 2 × 2 atau baris penuh. Tepi peta membungkus ke sisi lain.
+- **Notasi:** Wrap-around berarti sel di tepi kiri bertetangga dengan sel di tepi kanan pada baris yang sama.
+- **Persamaan atau metode:** Gambar kelompok empat sel, lalu tentukan literal yang tetap dalam seluruh kelompok.
+- **Asumsi dan batas:** Kelompok terbesar yang mungkin harus dipilih lebih dulu agar jumlah suku minimal.
+- **Contoh penerapan:** Pada peta dua variabel, empat sel bernilai 1 membentuk F = 1, sehingga satu suku menggantikan semua minterm.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap sel di tepi tidak bertetangga, sehingga kelompok wrap-around terlewat.
+- **Keterkaitan:** Pemilihan kelompok terbesar dibahas di Bab 9 buku ini melalui implikan prima.
+
+</details>
+
+<details>
+<summary><strong>E. Menuliskan hasil dari kelompok</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengubah setiap kelompok sel menjadi suku Boolean dan menggabungkannya menjadi ekspresi akhir.
+- **Cakupan:** Aturan membaca kelompok: literal tetap menjadi bentuk positif jika bernilai 1 dan negatif jika bernilai 0.
+- **Kedalaman:** Pembaca menuliskan literal tetap untuk setiap kelompok, lalu menggabungkannya dengan OR.
+- **Istilah dan definisi:** Literal tetap adalah variabel yang tidak berubah dalam kelompok. Tetap 1 berarti literal positif, tetap 0 berarti komplemen.
+- **Notasi:** Setiap kelompok menjadi satu suku. Hasil akhir adalah OR dari semua suku kelompok.
+- **Persamaan atau metode:** Baca nilai tetap setiap variabel dalam kelompok, tulis suku, lalu lakukan OR untuk semua kelompok.
+- **Asumsi dan batas:** Pastikan setiap sel bernilai 1 tercakup minimal satu kelompok, tetapi kelompok boleh tumpang tindih.
+- **Contoh penerapan:** Untuk F = Σm(0, 1, 2), kelompok (0, 1) memberi A' dan kelompok (0, 2) memberi B', sehingga F = A' + B'.
+- **Kesalahan umum:** Kesalahan umum adalah menulis literal yang berubah dalam kelompok, padahal literal itu harus dihapus.
+- **Keterkaitan:** Pemeriksaan hasil peta dengan aljabar dibahas di Bab 12 buku ini.
 
 </details>
 
@@ -27741,44 +29149,94 @@
 <details>
 <summary><strong>Bab 14: Rangkaian kombinasi dan analisis keluaran</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Rangkaian kombinasi dan analisis keluaran” sebagai keterampilan terukur: pembaca harus menyederhanakan atau memverifikasi “Rangkaian kombinasi dan analisis keluaran” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Fokus bab:** Bab ini membahas rangkaian kombinasi dan cara menganalisis keluarannya dari gerbang dan ekspresi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan atau memverifikasi “Rangkaian kombinasi dan analisis keluaran” dengan identitas Boolean, tabel kebenaran, atau pengelompokan Karnaugh yang sah.
+**Capaian bab:** Setelah bab ini, pembaca dapat menurunkan ekspresi keluaran dari rangkaian gerbang dan menganalisis half adder serta full adder.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Rangkaian kombinasi dan analisis keluaran” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas rangkaian kombinasi tanpa elemen memori dan tanpa waktu tunda gerbang.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Rangkaian kombinasi dan analisis keluaran</strong></summary>
+<summary><strong>A. Pengertian rangkaian kombinasi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Rangkaian kombinasi dan analisis keluaran” dalam Aljabar Boolean dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan rangkaian kombinasi sebagai rangkaian yang keluarannya hanya bergantung pada masukan saat ini.
+- **Cakupan:** Ciri rangkaian kombinasi, perbedaan dengan rangkaian yang memiliki memori, dan contoh sederhana.
+- **Kedalaman:** Pembaca memeriksa apakah suatu rangkaian memiliki umpan balik atau memori; bila tidak, ia kombinasi.
+- **Istilah dan definisi:** Rangkaian kombinasi adalah rangkaian gerbang tanpa elemen penyimpan. Keluaran selalu fungsi dari masukan.
+- **Notasi:** Masukan dan keluaran diberi nama X, Y, dan F. Tidak ada variabel keadaan dalam rangkaian kombinasi.
+- **Persamaan atau metode:** Periksa jalur dari masukan ke keluaran; bila tidak ada jalur kembali, rangkaian termasuk kombinasi.
+- **Asumsi dan batas:** Model ini mengabaikan waktu tunda gerbang dan asumsi keluaran selalu stabil.
+- **Contoh penerapan:** Rangkaian dengan satu gerbang AND dan satu gerbang OR, tanpa umpan balik, termasuk rangkaian kombinasi.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap rangkaian dengan banyak gerbang pasti sekuensial.
+- **Keterkaitan:** Rangkaian sekuensial dan memori dibahas di luar buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Rangkaian kombinasi dan analisis keluaran</strong></summary>
+<summary><strong>B. Analisis keluaran dari diagram gerbang</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Rangkaian kombinasi dan analisis keluaran” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Rangkaian kombinasi dan analisis keluaran</strong></summary>
-
-**Brief:** Susun alur metode untuk “Rangkaian kombinasi dan analisis keluaran”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Rangkaian kombinasi dan analisis keluaran</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Rangkaian kombinasi dan analisis keluaran” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan ekspresi keluaran dari diagram gerbang dengan menelusuri setiap gerbang dari masukan.
+- **Cakupan:** Penelusuran gerbang dari kiri ke kanan, pemberian nama sub-keluaran, dan penulisan ekspresi akhir.
+- **Kedalaman:** Pembaca memberi nama keluaran setiap gerbang, lalu menggabungkannya hingga keluaran akhir.
+- **Istilah dan definisi:** Sub-keluaran adalah keluaran gerbang antara yang menjadi masukan gerbang berikutnya.
+- **Notasi:** G1, G2, dan seterusnya menyatakan keluaran gerbang antara. F menyatakan keluaran akhir.
+- **Persamaan atau metode:** Tulis ekspresi setiap gerbang dari masukan ke keluaran, lalu substitusi hingga tersisa variabel masukan.
+- **Asumsi dan batas:** Ekspresi yang diperoleh harus diperiksa dengan tabel karena kesalahan penelusuran sering terjadi.
+- **Contoh penerapan:** Untuk G1 = AB, G2 = G1', dan F = G2 + C, diperoleh F = (AB)' + C = A' + B' + C.
+- **Kesalahan umum:** Kesalahan umum adalah melewatkan komplemen pada keluaran gerbang NOT dalam penelusuran.
+- **Keterkaitan:** Penyederhanaan ekspresi keluaran dibahas di Bab 12 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Rangkaian kombinasi dan analisis keluaran</strong></summary>
+<summary><strong>C. Half adder</strong></summary>
 
-**Brief:** Uji “Rangkaian kombinasi dan analisis keluaran” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan half adder sebagai rangkaian yang menjumlahkan dua bit tanpa carry masuk.
+- **Cakupan:** Ekspresi jumlah S = A ⊕ B = AB' + A'B dan carry C = AB, serta tabel kebenarannya.
+- **Kedalaman:** Pembaca mengisi tabel empat baris untuk A dan B, lalu menghitung S dan C untuk setiap baris.
+- **Istilah dan definisi:** S adalah bit jumlah dan C adalah bit carry. Hasil penjumlahan dua bit adalah 2C + S.
+- **Notasi:** ⊕ menyatakan XOR. C menyatakan carry keluar dari penjumlahan dua bit.
+- **Persamaan atau metode:** Hitung XOR untuk S, lalu AND untuk C, dan bandingkan dengan penjumlahan biner dua bit.
+- **Asumsi dan batas:** Half adder tidak menerima carry masuk, sehingga hanya cocok untuk bit paling rendah.
+- **Contoh penerapan:** Untuk A = 1 dan B = 1, S = 0 dan C = 1, sesuai dengan 1 + 1 = 10 pada biner.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap S = A + B, padahal untuk A = B = 1, S harus 0 karena carry dipisahkan.
+- **Keterkaitan:** Operasi XOR dibahas di Bab 8 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Full adder</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan full adder sebagai rangkaian yang menjumlahkan tiga bit, yaitu A, B, dan carry masuk.
+- **Cakupan:** Ekspresi S = A ⊕ B ⊕ Cin dan Cout = AB + ACin + BCin, serta tabel delapan baris.
+- **Kedalaman:** Pembaca menghitung S dan Cout untuk delapan kombinasi A, B, dan Cin, lalu memeriksa hasil jumlah.
+- **Istilah dan definisi:** Cin adalah carry masuk. Cout adalah carry keluar. Hasil penjumlahan tiga bit adalah 2Cout + S.
+- **Notasi:** Cin menyatakan carry masuk dan Cout menyatakan carry keluar.
+- **Persamaan atau metode:** Hitung XOR tiga masukan untuk S, lalu hitung mayoritas dua dari tiga masukan untuk Cout.
+- **Asumsi dan batas:** Full adder dapat dibentuk dari dua half adder dan satu gerbang OR, tetapi konstruksi ini tidak dibahas detail di sini.
+- **Contoh penerapan:** Untuk A = 1, B = 1, Cin = 1, S = 1 dan Cout = 1, sesuai dengan 1 + 1 + 1 = 11 pada biner.
+- **Kesalahan umum:** Kesalahan umum adalah menulis Cout = AB saja, padahal carry masuk juga dapat menghasilkan carry keluar.
+- **Keterkaitan:** Pembentukan mayoritas tiga variabel dibahas di Bab 13 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas analisis rangkaian kombinasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membahas batas model rangkaian kombinasi yang dipakai dalam buku, yaitu gerbang ideal tanpa waktu tunda.
+- **Cakupan:** Asumsi gerbang ideal, keluaran langsung mengikuti masukan, dan rangkaian tanpa umpan balik.
+- **Kedalaman:** Pembaca menuliskan asumsi sebelum menganalisis, lalu menandai hasil yang bergantung pada asumsi.
+- **Istilah dan definisi:** Gerbang ideal adalah gerbang yang bekerja tanpa waktu tunda. Umpan balik adalah keluaran yang kembali ke masukan.
+- **Notasi:** Umpan balik tidak termasuk dalam model rangkaian kombinasi dan dibahas di luar buku ini.
+- **Persamaan atau metode:** Tulis asumsi di awal analisis, lalu cek apakah rangkaian memenuhi asumsi itu.
+- **Asumsi dan batas:** Hasil analisis gerbang ideal dapat berbeda dengan rangkaian nyata yang memiliki waktu tunda.
+- **Contoh penerapan:** Untuk rangkaian tanpa umpan balik, ekspresi keluaran tetap berlaku pada model gerbang ideal.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap hasil model ideal selalu berlaku pada rangkaian fisik tanpa pengujian.
+- **Keterkaitan:** Batas model fisik dibahas di luar Aljabar Boolean pada buku ini.
 
 </details>
 
@@ -27787,44 +29245,94 @@
 <details>
 <summary><strong>Bab 15: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Verifikasi ekuivalensi dan kesalahan desain logika” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Verifikasi ekuivalensi dan kesalahan desain logika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini membahas cara memverifikasi ekuivalensi ekspresi dan rangkaian serta mengenali kesalahan desain logika.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Verifikasi ekuivalensi dan kesalahan desain logika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa ekuivalensi dengan tabel dan aljabar, serta mengidentifikasi kesalahan desain yang umum.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Verifikasi ekuivalensi dan kesalahan desain logika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar Boolean dan rangkaian kombinasi; rangkaian sekuensial dan implementasi perangkat keras tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas verifikasi untuk ekspresi dan rangkaian kombinasi kecil, tanpa metode verifikasi formal berskala besar.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
+<summary><strong>A. Verifikasi ekuivalensi dengan tabel</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Verifikasi ekuivalensi dan kesalahan desain logika” dalam Aljabar Boolean; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memverifikasi ekuivalensi dua ekspresi dengan tabel kebenaran lengkap untuk semua kombinasi masukan.
+- **Cakupan:** Tabel dengan kolom untuk setiap ekspresi, lalu perbandingan kolom keluaran baris demi baris.
+- **Kedalaman:** Pembaca menyusun tabel lengkap, mengisi kedua kolom, dan menandai setiap baris yang sama.
+- **Istilah dan definisi:** Dua ekspresi ekuivalen bila kolom keluarannya identik pada semua baris tabel.
+- **Notasi:** E1 ≡ E2 menyatakan ekuivalensi. Kolom E1 dan E2 dibandingkan pada setiap baris.
+- **Persamaan atau metode:** Susun baris standar, hitung E1 dan E2, lalu cari baris yang keluarannya berbeda.
+- **Asumsi dan batas:** Tabel lengkap berlaku untuk jumlah variabel kecil; untuk variabel banyak, metode aljabar lebih efisien.
+- **Contoh penerapan:** Untuk E1 = A + A'B dan E2 = A + B, keempat baris memberi nilai yang sama.
+- **Kesalahan umum:** Kesalahan umum adalah membandingkan hanya baris dengan nilai 1, padahal baris bernilai 0 juga harus dicek.
+- **Keterkaitan:** Metode tabel dasar dibahas di Bab 2 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
+<summary><strong>B. Verifikasi ekuivalensi dengan aljabar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Verifikasi ekuivalensi dan kesalahan desain logika” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
-
-**Brief:** Susun alur metode untuk “Verifikasi ekuivalensi dan kesalahan desain logika”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Verifikasi ekuivalensi dan kesalahan desain logika” dalam Aljabar Boolean; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memverifikasi ekuivalensi dengan menerapkan hukum aljabar Boolean secara berurutan dari satu ruas ke ruas lain.
+- **Cakupan:** Urutan langkah dengan hukum yang dipakai pada setiap baris, mulai dari ekspresi awal sampai target.
+- **Kedalaman:** Pembaca menulis setiap langkah dengan nama hukum, lalu memastikan langkah terakhir sama dengan target.
+- **Istilah dan definisi:** Pembuktian aljabar adalah rangkaian kesamaan. Setiap langkah harus ekuivalen dengan langkah sebelumnya.
+- **Notasi:** Tanda = dalam pembuktian menyatakan ekuivalen secara Boolean. Target adalah ekspresi yang ingin dibuktikan.
+- **Persamaan atau metode:** Pilih ruas yang lebih kompleks, sederhanakan dengan hukum, lalu bandingkan dengan ruas lain.
+- **Asumsi dan batas:** Pembuktian aljabar lebih ringkas, tetapi mudah salah jika hukum yang dipakai tidak tepat.
+- **Contoh penerapan:** Untuk membuktikan AB + AB' + A'B = A + B, ubah AB + AB' menjadi A, lalu A + A'B = A + B.
+- **Kesalahan umum:** Kesalahan umum adalah memakai hukum yang berlaku pada bilangan biasa, seperti pengurangan, pada pembuktian Boolean.
+- **Keterkaitan:** Pembaca dapat meninjau ulang bentuk distributif kedua di Bab 5 buku ini sebelum pembuktian.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
+<summary><strong>C. Tautologi dan kontradiksi</strong></summary>
 
-**Brief:** Uji “Verifikasi ekuivalensi dan kesalahan desain logika” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali tautologi sebagai ekspresi yang bernilai 1 untuk semua masukan, dan kontradiksi yang bernilai 0.
+- **Cakupan:** Contoh A + A' = 1 sebagai tautologi dan AA' = 0 sebagai kontradiksi.
+- **Kedalaman:** Pembaca memeriksa semua baris tabel, lalu menentukan apakah keluaran selalu 1 atau selalu 0.
+- **Istilah dan definisi:** Tautologi selalu bernilai 1 dan kontradiksi selalu bernilai 0 pada setiap kombinasi masukan.
+- **Notasi:** Tautologi dan kontradiksi dapat dibaca sebagai konstanta 1 dan 0 pada aljabar Boolean.
+- **Persamaan atau metode:** Hitung kolom keluaran untuk seluruh baris, lalu lihat apakah semua bernilai sama.
+- **Asumsi dan batas:** Pemeriksaan semua baris diperlukan; satu baris tidak membuktikan tautologi.
+- **Contoh penerapan:** Untuk F = AB + A' + B', semua baris bernilai 1, sehingga F tautologi.
+- **Kesalahan umum:** Kesalahan umum adalah menyatakan ekspresi tautologi hanya karena terlihat kompleks.
+- **Keterkaitan:** Konstanta 0 dan 1 dan hukumnya dibahas di Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Kesalahan desain logika umum</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan desain yang sering muncul saat ekspresi dan rangkaian disusun dari spesifikasi.
+- **Cakupan:** Kesalahan urutan operator, kesalahan komplemen, kesalahan kondisi default, dan kesalahan penggunaan kata atau.
+- **Kedalaman:** Pembaca memeriksa spesifikasi kata demi kata, lalu mencocokkan setiap kondisi dengan ekspresi.
+- **Istilah dan definisi:** Kesalahan desain adalah ketidaksesuaian antara spesifikasi dan ekspresi atau rangkaian yang dibuat.
+- **Notasi:** Spesifikasi adalah daftar kondisi yang harus dipenuhi rangkaian untuk setiap kombinasi masukan.
+- **Persamaan atau metode:** Terjemahkan setiap kondisi ke ekspresi, lalu uji rangkaian dengan kombinasi yang sudah dipilih.
+- **Asumsi dan batas:** Pengujian dengan beberapa kombinasi belum menjamin desain benar; tabel lengkap tetap diperlukan untuk kecil.
+- **Contoh penerapan:** Untuk spesifikasi F bernilai 1 bila A = 1 atau B = 1, F = A + B; menulis F = AB adalah kesalahan.
+- **Kesalahan umum:** Kesalahan umum adalah membaca kata atau sebagai eksklusif, padahal OR Boolean tidak eksklusif.
+- **Keterkaitan:** Terjemahan kalimat ke konektif dibahas di Bab 1 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus uji dan rencana verifikasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyusun kasus uji yang mewakili kombinasi penting untuk memeriksa rangkaian atau ekspresi.
+- **Cakupan:** Kasus uji batas, kasus uji umum, dan kasus uji yang menguji setiap gerbang.
+- **Kedalaman:** Pembaca memilih kombinasi masukan, mencatat keluaran yang diharapkan, lalu membandingkan dengan hasil rangkaian.
+- **Istilah dan definisi:** Kasus uji adalah kombinasi masukan beserta keluaran yang diharapkan. Kasus batas adalah kombinasi di tepi spesifikasi.
+- **Notasi:** Keluaran yang diharapkan diambil dari spesifikasi atau tabel kebenaran, bukan dari perkiraan.
+- **Persamaan atau metode:** Pilih kombinasi semua 0, semua 1, dan kombinasi yang membedakan setiap suku, lalu catat hasilnya.
+- **Asumsi dan batas:** Kasus uji tidak menggantikan verifikasi lengkap; ia membantu menemukan kesalahan cepat.
+- **Contoh penerapan:** Untuk penjumlah penuh, kasus uji 111 dengan S = 1 dan Cout = 1 adalah salah satu kasus batas.
+- **Kesalahan umum:** Kesalahan umum adalah hanya menguji kasus yang sudah benar, sehingga kesalahan pada kasus lain tidak terdeteksi.
+- **Keterkaitan:** Verifikasi rangkaian kombinasi dicontohkan di Bab 14 buku ini.
 
 </details>
 
