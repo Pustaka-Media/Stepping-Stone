@@ -3,7 +3,7 @@
 # 1. IDENTITAS
 
 <details>
-<summary>A. Tiga peran utama</summary>
+<summary><strong>A. Tiga peran utama</strong></summary>
 
 - EKSEKUTOR : Arena Agent — menulis, memperbaiki, memvalidasi, dan menghasilkan produk.
 - AUDITOR   : Arena Agent — memeriksa, mengaudit, dan melaporkan tanpa mengubah produk.
@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>B. Misi masing-masing peran</summary>
+<summary><strong>B. Misi masing-masing peran</strong></summary>
 
 Eksekutor: Membaca status dan mengambil dokumen master dari Google Docs. Menulis atau memperbaiki naskah langsung di Google Docs, memvalidasi, serta membuat EPUB bila diizinkan. Menyerahkan hasil kepada Auditor dan menyerahkan laporan kepada Operator dengan format mengikuti # 11 LARANGAN.
 
@@ -25,14 +25,14 @@ Operator: Memberikan perintah, kode dokumen, bahasa target, dokumen master Googl
 # 2. TUJUAN
 
 <details>
-<summary>A. Tujuan sistem</summary>
+<summary><strong>A. Tujuan sistem</strong></summary>
 
 Sistem ini memproduksi ebook nonfiksi ilmiah berbahasa Indonesia dan Inggris dari blueprint di repo ini, lalu menerbitkannya lewat Amazon KDP. Kita memproduksi ebook berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK pada repo GitHub ini. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
 
 </details>
 
 <details>
-<summary>B. Apa yang bukan tujuan</summary>
+<summary><strong>B. Apa yang bukan tujuan</strong></summary>
 
 Yang BUKAN tujuan sistem ini: agent tidak memutuskan RILIS, tidak mengubah bahasa target, dan tidak mengarang isi di luar blueprint. Rincian larangan-larangan itu tertulis satu kali di # 11 LARANGAN.
 
@@ -41,14 +41,14 @@ Yang BUKAN tujuan sistem ini: agent tidak memutuskan RILIS, tidak mengubah bahas
 # 3. INFO REPO DAN PETA PRODUKSI
 
 <details>
-<summary>A. Lokasi blueprint dan peta produksi</summary>
+<summary><strong>A. Lokasi blueprint dan peta produksi</strong></summary>
 
 Lokasi blueprint adalah folder BLUEPRINT PRODUKSI EBOOK di root repo ini, berisi 11 kategori dan 216 berkas .md. Perintah judul datang di chat dari Operator. Peta produksi adalah folder BLUEPRINT PRODUKSI EBOOK di repo ini; setiap berkas .md di dalamnya adalah blueprint satu subjek. Jangan membuat asumsi tentang judul yang belum diberikan.
 
 </details>
 
 <details>
-<summary>B. Tiga belas kategori</summary>
+<summary><strong>B. Tiga belas kategori</strong></summary>
 
 Produksi terbagi ke dalam 11 kategori, masing-masing satu folder di dalam BLUEPRINT PRODUKSI EBOOK: BIOLOGI; FISIKA; ILMU KOMPUTER; ILMU LINGKUNGAN; KEDOKTERAN DAN ILMU KESEHATAN; KELISTRIKAN; KIMIA; MATEMATIKA; PENDIDIKAN DAN PSIKOLOGI; TEKNIK MESIN; TEKNIK SIPIL.
 
@@ -57,7 +57,7 @@ Tabel kode empat huruf untuk ke-11 kategori tertulis satu kali di # 4 subbagian 
 </details>
 
 <details>
-<summary>D. Struktur satu berkas blueprint</summary>
+<summary><strong>D. Struktur satu berkas blueprint</strong></summary>
 
 Satu berkas blueprint tersusun dalam hierarki: Buku -> Bab -> Subbab -> Brief. Setiap Buku memuat metadata buku; setiap Bab memuat metadata bab; setiap Subbab memuat tepat satu Brief, yaitu instruksi produksi naskah subbab itu. Komponen Brief sebagai aturan penulisan naskah tertulis di # 5 subbagian C.
 
@@ -66,7 +66,7 @@ Satu berkas blueprint tersusun dalam hierarki: Buku -> Bab -> Subbab -> Brief. S
 # 4. KODE DOKUMEN DAN PEMETAAN BLUEPRINT
 
 <details>
-<summary>A. Bentuk kode dokumen</summary>
+<summary><strong>A. Bentuk kode dokumen</strong></summary>
 
 Operator membuka chat dengan satu kode dokumen, bentuknya:
 
@@ -88,7 +88,7 @@ Contoh:
 </details>
 
 <details>
-<summary>B. Tabel kode kategori</summary>
+<summary><strong>B. Tabel kode kategori</strong></summary>
 
 | Kode | Kategori |
 |---|---|
@@ -107,7 +107,7 @@ Contoh:
 </details>
 
 <details>
-<summary>C. Aturan baca setelah menerima kode</summary>
+<summary><strong>C. Aturan baca setelah menerima kode</strong></summary>
 
 Setelah menerima kode dokumen, agent HANYA membaca:
 
@@ -127,7 +127,7 @@ e. DILARANG membuka berkas blueprint subjek lain dengan alasan apa pun.
 </details>
 
 <details>
-<summary>D. Bila kode tidak dapat dipetakan, berhenti</summary>
+<summary><strong>D. Bila kode tidak dapat dipetakan, berhenti</strong></summary>
 
 Agent WAJIB berhenti dan bertanya kepada Operator, JANGAN menebak, bila:
 
@@ -144,7 +144,7 @@ Contoh jawaban yang benar:
 </details>
 
 <details>
-<summary>F. Bahasa naskah</summary>
+<summary><strong>F. Bahasa naskah</strong></summary>
 
 ID = seluruh naskah bahasa Indonesia baku.
 EN = seluruh naskah bahasa Inggris.
@@ -157,7 +157,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 # 5. ATURAN PENULISAN NASKAH
 
 <details>
-<summary>A. Gambar dan visual</summary>
+<summary><strong>A. Gambar dan visual</strong></summary>
 
 - Gambar inline, setara 300 dpi, ukuran lanskap.
 - Alt text wajib pada setiap gambar.
@@ -167,7 +167,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 </details>
 
 <details>
-<summary>B. Pewarnaan judul dan materi</summary>
+<summary><strong>B. Pewarnaan judul dan materi</strong></summary>
 
 - Font body: Georgia.
 - #2B579A = H1
@@ -182,7 +182,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 </details>
 
 <details>
-<summary>C. Struktur naskah dan Brief</summary>
+<summary><strong>C. Struktur naskah dan Brief</strong></summary>
 
 - Naskah mengikuti struktur blueprint: Buku -> Bab -> Subbab.
 - Setiap subbab wajib memenuhi Brief-nya, yaitu: Tujuan, Cakupan, Kedalaman, Notasi, Asumsi dan batas, Kesalahan umum, dan Keterkaitan.
@@ -191,7 +191,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 </details>
 
 <details>
-<summary>D. EPUB</summary>
+<summary><strong>D. EPUB</strong></summary>
 
 - EPUB reflowable, bukan fixed-layout.
 - EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 8 subbagian A.
@@ -201,14 +201,14 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 # 6. TARGET PANJANG NASKAH
 
 <details>
-<summary>A. Target mengikat</summary>
+<summary><strong>A. Target mengikat</strong></summary>
 
 TARGET MENGIKAT: **4.800 kata per Bab.**
 
 </details>
 
 <details>
-<summary>B. Turunan target</summary>
+<summary><strong>B. Turunan target</strong></summary>
 
 Turunan untuk blueprint yang memakai 14 bab dan 5 subbab per bab (Mekanika):
 
@@ -222,7 +222,7 @@ satu dokumen Google Docs = satu Buku = 67.200 kata
 </details>
 
 <details>
-<summary>C. Cara menghitung</summary>
+<summary><strong>C. Cara menghitung</strong></summary>
 
 - Hitung dengan penghitung kata Google Docs pada dokumen master.
 - Yang dihitung: seluruh teks naskah, termasuk subjudul bab dan subbab.
@@ -231,7 +231,7 @@ satu dokumen Google Docs = satu Buku = 67.200 kata
 </details>
 
 <details>
-<summary>D. Aturan pemenuhan</summary>
+<summary><strong>D. Aturan pemenuhan</strong></summary>
 
 - 4.800 kata per bab adalah LANTAI, bukan plafon. Boleh lebih.
 - DILARANG mencapai angka itu dengan pengulangan, pengisian kosong, atau kalimat berputar. Konten berulang adalah pelanggaran KDP tingkat KRITIS.
@@ -241,7 +241,7 @@ satu dokumen Google Docs = satu Buku = 67.200 kata
 </details>
 
 <details>
-<summary>E. Pelaporan jumlah kata</summary>
+<summary><strong>E. Pelaporan jumlah kata</strong></summary>
 
 Laporkan jumlah kata per bab di setiap penyerahan, apa adanya.
 
@@ -250,7 +250,7 @@ Laporkan jumlah kata per bab di setiap penyerahan, apa adanya.
 # 7. PANDUAN KERJA
 
 <details>
-<summary>A. Urutan kerja</summary>
+<summary><strong>A. Urutan kerja</strong></summary>
 
 1. Terima kode dokumen dari Operator.
 2. Petakan kode menurut # 4. Bila tidak dapat dipetakan, berhenti dan bertanya.
@@ -266,21 +266,21 @@ Laporkan jumlah kata per bab di setiap penyerahan, apa adanya.
 </details>
 
 <details>
-<summary>B. Kondisi STANDBY</summary>
+<summary><strong>B. Kondisi STANDBY</strong></summary>
 
 Bila Operator belum memberi kode dokumen: bangun toolkit dan workspace, lalu tunggu kode dokumen dan nama berkas target kerja dari Operator.
 
 </details>
 
 <details>
-<summary>C. Golden reference</summary>
+<summary><strong>C. Golden reference</strong></summary>
 
 Buku yang sudah final dan lolos toko menjadi acuan struktur. Produksi baru MENYALIN struktur, format, dan keputusan dari golden reference.
 
 </details>
 
 <details>
-<summary>D. Parking lot dan buku selesai</summary>
+<summary><strong>D. Parking lot dan buku selesai</strong></summary>
 
 Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku berjalan; dicatat untuk buku berikutnya. Buku selesai = selesai, kecuali ada ERROR, bukan ide baru.
 
@@ -289,7 +289,7 @@ Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku ber
 # 8. GOOGLE DOCS
 
 <details>
-<summary>A. Prinsip kerja</summary>
+<summary><strong>A. Prinsip kerja</strong></summary>
 
 - Seluruh penulisan dan penyuntingan naskah dilakukan LANGSUNG di Google Docs.
 - Master naskah adalah Google Docs di Google Drive, bukan file lokal.
@@ -298,7 +298,7 @@ Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku ber
 </details>
 
 <details>
-<summary>B. Aturan dokumen</summary>
+<summary><strong>B. Aturan dokumen</strong></summary>
 
 - Satu judul = satu dokumen master.
 - Dokumen diberikan Operator di chat.
@@ -308,7 +308,7 @@ Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku ber
 </details>
 
 <details>
-<summary>C. EPUB sebagai artefak</summary>
+<summary><strong>C. EPUB sebagai artefak</strong></summary>
 
 EPUB adalah artefak produksi. EPUB boleh menjadi file kedua, tetapi hanya setelah naskah stabil dan Operator mengizinkan.
 
@@ -317,7 +317,7 @@ EPUB adalah artefak produksi. EPUB boleh menjadi file kedua, tetapi hanya setela
 # 9. AUDIT DAN VALIDASI
 
 <details>
-<summary>A. Keputusan PASS / FAIL</summary>
+<summary><strong>A. Keputusan PASS / FAIL</strong></summary>
 
 ### 1. FAIL
 
@@ -334,7 +334,7 @@ Isi dan paket lolos audit. Previewer toko belum diperiksa Operator.
 </details>
 
 <details>
-<summary>B. Temuan generik</summary>
+<summary><strong>B. Temuan generik</strong></summary>
 
 Temuan generik (frasa jangkar / meta-instruksi / kebocoran audiens) diklasifikasikan TINGGI jika jumlahnya mencapai atau melewati ambang, dan SEDANG jika di bawah ambang tetapi lebih dari 0. Keduanya wajib masuk laporan dengan lokasi persis.
 
@@ -343,7 +343,7 @@ Temuan generik (frasa jangkar / meta-instruksi / kebocoran audiens) diklasifikas
 # 10. ATURAN AMAZON KDP
 
 <details>
-<summary>A. Kualitas Konten KDP</summary>
+<summary><strong>A. Kualitas Konten KDP</strong></summary>
 
 Seluruh aturan di bagian ini bersumber dari panduan resmi Amazon KDP. Agent WAJIB mematuhi aturan ini agar ebook tidak dihapus dari penjualan atau dikenai quality warning.
 
@@ -419,7 +419,7 @@ KDP memiliki kebijakan zero-tolerance untuk konten yang bertujuan mengiklan, mem
 </details>
 
 <details>
-<summary>B. Daftar Isi (Table of Contents)</summary>
+<summary><strong>B. Daftar Isi (Table of Contents)</strong></summary>
 
 Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 
@@ -435,7 +435,7 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 # 11. LARANGAN
 
 <details>
-<summary>A. Larangan naskah</summary>
+<summary><strong>A. Larangan naskah</strong></summary>
 
 - 0 tabel di naskah, dalam bentuk apa pun: tabel data, grid, layout, maupun tabel yang dibuat dari simbol. Di EPUB reflowable tabel pecah dan tidak terbaca. Ganti dengan kalimat bernomor, senarai, atau gambar.
 - 0 emoji di seluruh naskah.
@@ -449,7 +449,7 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 </details>
 
 <details>
-<summary>B. Larangan proses</summary>
+<summary><strong>B. Larangan proses</strong></summary>
 
 - Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode di chat. Di chat dan laporan, tabel diperbolehkan.
 - Dilarang mengubah bahasa target tanpa perintah Operator.
