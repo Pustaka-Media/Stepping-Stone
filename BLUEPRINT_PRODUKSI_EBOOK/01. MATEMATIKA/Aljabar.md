@@ -26566,7 +26566,7 @@
 - **Asumsi dan batas:** Linearitas diuji pada skalar dari medan yang sama; medan lain dapat menghasilkan struktur yang berbeda.
 - **Contoh penerapan:** Pada R³, produk silang memberi kurung Lie. Untuk x = (x1, x2, x3) dan y = (y1, y2, y3), linearitas di x dan y dapat diperiksa langsung dari komponennya.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap [x + y, z] = [x, z] + [y, z] saja sudah cukup tanpa memeriksa skalar.
-- **Keterkaitan:** Pembuktian linearitas pada ruang matriks memakai sifat distributif perkalian matriks dari Buku 06 Bab 2.
+- **Keterkaitan:** Pembuktian linearitas pada ruang matriks memakai sifat distributif perkalian matriks dari Buku 06 Bab 3.
 
 </details>
 
@@ -27385,7 +27385,7 @@
 - **Asumsi dan batas:** Contoh satu basis tidak cukup untuk membuktikan matriks adjoint secara umum.
 - **Contoh penerapan:** Untuk [h, f] = −2f, kolom kedua ad_h harus memuat −2 pada baris kedua, bukan 2.
 - **Kesalahan umum:** Kesalahan umum adalah membalik konvensi baris dan kolom sehingga matriks adjoint menjadi transpos yang salah.
-- **Keterkaitan:** Verifikasi identitas pada contoh adjoint dibahas di Bab 15 buku ini.
+- **Keterkaitan:** Verifikasi antisimetri dan identitas Jacobi pada contoh matriks dibahas di Bab 15 buku ini.
 
 </details>
 
@@ -27572,7 +27572,7 @@
 - **Cakupan:** Kesalahan argumen kurung, kesalahan span tidak lengkap, dan kesalahan dimensi.
 - **Kedalaman:** Pembaca memeriksa setiap kurung dari basis, lalu memastikan span memuat semua hasil.
 - **Istilah dan definisi:** Span harus memuat semua kurung dari pasangan elemen. Kurung dari beberapa basis saja belum cukup.
-- **Notasi:** Span menyatakan ruang yang dibangkitkan. Dimensi menyatakan banyak basis.
+- **Notasi:** Span mengikuti pengertian Bab 7 buku ini. Dimensi menyatakan banyak unsur pada basis span tersebut.
 - **Persamaan atau metode:** Hitung semua pasangan basis, susun hasilnya, lalu cari rank untuk menentukan dimensi span.
 - **Asumsi dan batas:** Kurung beberapa pasang basis tidak membuktikan turunan lengkap; semua pasangan perlu dicek.
 - **Contoh penerapan:** Pada sl(2), [sl(2), sl(2)] = sl(2) berdimensi tiga, bukan satu, walaupun [e, f] = h hanya satu kurung basis.
@@ -29118,7 +29118,7 @@
 - **Cakupan:** Kelompok empat sel berbentuk persegi 2 × 2 atau baris penuh, serta kelompok sudut pada peta 4 × 4.
 - **Kedalaman:** Pembaca memeriksa tepi dan sudut peta, lalu menggabungkan sel yang terpisah secara visual.
 - **Istilah dan definisi:** Wrap-around adalah ketetanggaan melalui tepi peta: sel di tepi kiri bertetangga dengan sel di tepi kanan, dan sel atas bertetangga dengan sel bawah.
-- **Notasi:** Lingkaran pada peta menandai satu kelompok. Tidak ada notasi lain yang diperkenalkan di subbab ini.
+- **Notasi:** Angka desimal di setiap sel adalah indeks minterm. Lingkaran menandai satu kelompok, termasuk kelompok sudut yang melewati tepi peta.
 - **Persamaan atau metode:** Gambar kelompok empat sel, lalu tentukan literal yang tetap dalam seluruh kelompok.
 - **Asumsi dan batas:** Kelompok sudut pada peta 4 × 4 hanya sah bila wrap-around diterapkan; tanpa wrap-around kelompok itu tidak valid.
 - **Contoh penerapan:** Untuk F = Σm(0, 2, 8, 10) pada peta empat variabel, keempat sel sudut membentuk satu kelompok dengan literal tetap B' dan D', sehingga F = B'D'.
