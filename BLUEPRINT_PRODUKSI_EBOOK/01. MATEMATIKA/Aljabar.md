@@ -206,7 +206,7 @@
 - **Cakupan:** Ekspresi bernilai nol; suku dengan koefisien nol; suku yang saling meniadakan, misalnya 3x − 3x.
 - **Kedalaman:** Diagnostik kasus dengan pengamatan langsung. Tidak membahas aksioma nol formal.
 - **Istilah dan definisi:** Ekspresi nol adalah ekspresi yang bernilai nol untuk setiap nilai variabel dalam domain. Dua suku saling meniadakan jika jumlahnya nol, misalnya 3x dan −3x.
-- **Notasi:** 3x − 3x = 0 dan 0·x = 0.
+- **Notasi:** 3x − 3x = 0 dan 0·x = 0 sebagai dua bentuk yang bernilai nol.
 - **Persamaan atau metode:** Jumlahkan koefisien sejenis sampai hasilnya nol.
 - **Asumsi dan batas:** Bentuk nol dipakai sebagai hasil ekspresi. Pembagian dengan nol dibahas di Bab 10.
 - **Contoh penerapan:** 3x − 3x = 0 dan 5 − 5 = 0.
@@ -256,7 +256,7 @@
 - **Asumsi dan batas:** Hanya frasa dengan dua operand. Frasa bertingkat dibahas di Subbab E.
 - **Contoh penerapan:** 5 kurang dari x menjadi x − 5; x kurang dari 5 menjadi 5 − x.
 - **Kesalahan umum:** Menganggap “kurang dari” dan “dikurangi” memiliki urutan yang sama; menulis “3 lebih dari x” sebagai 3x.
-- **Keterkaitan:** Subbab A dan Subbab E.
+- **Keterkaitan:** Subbab A di bab ini untuk kata kunci operasi dan urutannya, dan Subbab E untuk kalimat berlapis dan tanda kurung yang wajib.
 
 </details>
 
@@ -482,7 +482,7 @@
 - **Asumsi dan batas:** Pecahan dianggap sebagai pembagian dua ekspresi. Syarat penyebut nol dibahas di Bab 10 dan Bab 12.
 - **Contoh penerapan:** (3 + 5)/(2 · 4) = 8/8 = 1.
 - **Kesalahan umum:** Menulis a/bc sebagai (a/b)·c; membaca 1/2x tanpa kejelasan apakah yang dimaksud (1/2)x atau 1/(2x).
-- **Keterkaitan:** Bab 10 dan Bab 12.
+- **Keterkaitan:** Bab 10 dan Bab 12 buku ini untuk penerapan garis pecahan pada pembagian dan pecahan aljabar.
 
 </details>
 
@@ -542,7 +542,7 @@
 - **Notasi:** Koefisien digabung, sedangkan bagian variabel tetap.
 - **Persamaan atau metode:** Jumlahkan koefisien suku sejenis dan biarkan bagian huruf tetap.
 - **Asumsi dan batas:** Hanya suku sejenis yang digabung. Suku tidak sejenis dibiarkan terpisah.
-- **Contoh penerapan:** 7a − 3a + 2b = 4a + 2b.
+- **Contoh penerapan:** 7a − 3a + 2b = 4a + 2b, dengan suku 2b tetap karena tidak sejenis dengan a.
 - **Kesalahan umum:** Menjumlahkan pangkat variabel, misalnya x² + x³ = x⁵; menjumlahkan konstanta dengan suku bervariabel.
 - **Keterkaitan:** Subbab A dan Subbab D; Bab 8 (penjumlahan bentuk aljabar).
 
@@ -561,7 +561,7 @@
 - **Asumsi dan batas:** Kurung dibuka sebelum suku digabung. Kurung bersarang dibahas di Subbab D.
 - **Contoh penerapan:** 2(x + 3) − (x − 1) = 2x + 6 − x + 1 = x + 7.
 - **Kesalahan umum:** Menulis −(x − 3) sebagai −x − 3; lupa mengubah tanda suku kedua dalam kurung yang didahului minus.
-- **Keterkaitan:** Bab 5 (urutan operasi) dan Bab 7 (distributif).
+- **Keterkaitan:** Bab 5 buku ini untuk urutan operasi pada tanda kurung, dan Bab 7 buku ini untuk distributif pada penguraian.
 
 </details>
 
@@ -578,7 +578,7 @@
 - **Asumsi dan batas:** Setiap tahap harus setara dengan ekspresi sebelumnya.
 - **Contoh penerapan:** 3 + 2(x − (x − 4)) = 3 + 2 · 4 = 11.
 - **Kesalahan umum:** Mengalikan 3 hanya ke suku pertama di dalam kurung siku.
-- **Keterkaitan:** Subbab C dan Bab 7.
+- **Keterkaitan:** Subbab C di bab ini untuk tanda kurung dalam penyederhanaan, dan Bab 7 buku ini untuk sifat distributif.
 
 </details>
 
@@ -623,7 +623,7 @@
 - **Asumsi dan batas:** Sifat ini berlaku pada penjumlahan dan perkalian. Pengurangan dan pembagian tidak memiliki sifat tersebut.
 - **Contoh penerapan:** a + b = b + a; (a + b) + c = a + (b + c); ab = ba.
 - **Kesalahan umum:** Menganggap a − b = b − a; menganggap (a − b) − c = a − (b − c).
-- **Keterkaitan:** Subbab B dan Bab 6.
+- **Keterkaitan:** Subbab B di bab ini untuk sifat distributif, dan Bab 6 buku ini untuk suku sejenis.
 
 </details>
 
@@ -635,10 +635,10 @@
 - **Cakupan:** a(b + c) = ab + ac; a(b − c) = ab − ac; penerapan pada hitungan 6 × 19 = 6(20 − 1) = 114.
 - **Kedalaman:** Penjelasan dengan persegi panjang yang dibagi dua bagian, lalu latihan numerik.
 - **Istilah dan definisi:** Sifat distributif adalah aturan a(b + c) = ab + ac yang menghubungkan perkalian dan penjumlahan.
-- **Notasi:** a(b + c) dan ab + ac.
-- **Persamaan atau metode:** a(b + c) = ab + ac.
+- **Notasi:** a(b + c) dan ab + ac sebagai dua bentuk yang dihubungkan oleh sifat distributif.
+- **Persamaan atau metode:** a(b + c) = ab + ac berlaku untuk semua bilangan real a, b, dan c.
 - **Asumsi dan batas:** Berlaku pada bilangan real. Sifat ini tidak berlaku bagi pemangkatan terhadap penjumlahan (Subbab E).
-- **Contoh penerapan:** 3(x + 4) = 3x + 12.
+- **Contoh penerapan:** 3(x + 4) = 3x + 12, dengan 3 dikalikan ke setiap suku di dalam kurung.
 - **Kesalahan umum:** Menulis a(b + c) sebagai ab + c; lupa mengalikan suku kedua dalam kurung.
 - **Keterkaitan:** Subbab C dan Bab 9 (perkalian bentuk aljabar).
 
@@ -655,7 +655,7 @@
 - **Notasi:** a(b + c) sebagai bentuk hasil faktorisasi.
 - **Persamaan atau metode:** Ambil faktor persekutuan dari semua suku.
 - **Asumsi dan batas:** Hanya faktor persekutuan berbentuk monomial. Faktorisasi polinomial lanjut dibahas di Buku 03.
-- **Contoh penerapan:** 6x + 9 = 3(2x + 3).
+- **Contoh penerapan:** 6x + 9 = 3(2x + 3), dengan faktor persekutuan 3 dikeluarkan dari kedua suku.
 - **Kesalahan umum:** Mengeluarkan faktor dari suku pertama saja, misalnya menulis 6x + 9 = 3(2x) + 9.
 - **Keterkaitan:** Bab 10 (pembagian) dan Bab 12 (penyederhanaan pecahan).
 
@@ -719,7 +719,7 @@
 - **Asumsi dan batas:** Pangkat bilangan bulat tak negatif saja.
 - **Contoh penerapan:** (3x² + x) + (2x² − 4) = 5x² + x − 4.
 - **Kesalahan umum:** Lupa mengubah tanda suku yang dikurangi; menjumlahkan koefisien dari pangkat yang berbeda.
-- **Keterkaitan:** Subbab B dan Bab 6.
+- **Keterkaitan:** Subbab B di bab ini untuk pengurangan dan tanda distributif, dan Bab 6 buku ini untuk suku sejenis.
 
 </details>
 
@@ -768,7 +768,7 @@
 - **Notasi:** Koefisien pecahan ditulis sebagai (p/q)·variabel.
 - **Persamaan atau metode:** Samakan penyebut sebelum menjumlahkan.
 - **Asumsi dan batas:** Pecahan hanya pada koefisien, bukan pada variabel. Pecahan aljabar dibahas di Bab 12.
-- **Contoh penerapan:** x/2 + x/3 = 5x/6.
+- **Contoh penerapan:** x/2 + x/3 = 5x/6, dengan menyamakan penyebut menjadi 6 terlebih dahulu.
 - **Kesalahan umum:** Menjumlahkan penyebut, misalnya menulis (1/2)x + (3/4)x = (4/6)x.
 - **Keterkaitan:** Bab 12 Subbab C (penjumlahan pecahan aljabar).
 
@@ -813,7 +813,7 @@
 - **Notasi:** aᵐ · aⁿ = aᵐ⁺ⁿ untuk m dan n bilangan asli.
 - **Persamaan atau metode:** Kalikan koefisien, lalu jumlahkan pangkat variabel yang sama.
 - **Asumsi dan batas:** Hanya pangkat bilangan asli di subbab ini. Pangkat nol dan negatif dibahas di Bab 11.
-- **Contoh penerapan:** (3x²)(2x³) = 6x⁵.
+- **Contoh penerapan:** (3x²)(2x³) = 6x⁵, dengan koefisien dikalikan dan pangkat x dijumlahkan.
 - **Kesalahan umum:** Menulis x² · x³ = x⁶; menulis (2a)(3b) sebagai 5ab.
 - **Keterkaitan:** Bab 11 (aturan pangkat) dan Bab 8 (penjumlahan).
 
@@ -832,7 +832,7 @@
 - **Asumsi dan batas:** Monomial dan polinomial pada bilangan real. Perkalian dua binomial dibahas di Subbab C.
 - **Contoh penerapan:** 2x(x² − 3x + 1) = 2x³ − 6x² + 2x.
 - **Kesalahan umum:** Hanya mengalikan suku pertama; salah tanda pada hasil kali dua suku negatif, misalnya menulis (−3a)(−5b) = −15ab; hasil yang benar adalah +15ab.
-- **Keterkaitan:** Bab 7 Subbab B.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B, untuk sifat distributif yang menjadi dasar perkalian monomial dengan polinomial.
 
 </details>
 
@@ -909,7 +909,7 @@
 - **Notasi:** Pembagian ditulis sebagai pecahan, misalnya 12x³/(4x).
 - **Persamaan atau metode:** Bagi koefisien, lalu kurangi pangkat variabel yang sama.
 - **Asumsi dan batas:** Penyebut tidak nol. Pangkat negatif sebagai hasil pembagian diperkenalkan di Bab 11.
-- **Contoh penerapan:** 12x⁵ / 4x² = 3x³.
+- **Contoh penerapan:** 12x⁵ / 4x² = 3x³, dengan 12 / 4 = 3 dan x⁵ / x² = x³.
 - **Kesalahan umum:** Mengurangi koefisien (12 ÷ 4 dihitung sebagai 12 − 4); mengurangi pangkat dengan arah yang salah.
 - **Keterkaitan:** Bab 9 Subbab A dan Bab 11.
 
@@ -1005,7 +1005,7 @@
 - **Notasi:** aⁿ dengan a sebagai basis dan n sebagai eksponen; tanda kurung untuk basis negatif.
 - **Persamaan atau metode:** aⁿ berarti a dikalikan dengan dirinya sendiri sebanyak n kali.
 - **Asumsi dan batas:** n bilangan asli pada subbab ini.
-- **Contoh penerapan:** 2⁴ = 16; (−3)³ = −27.
+- **Contoh penerapan:** 2⁴ = 16; (−3)³ = −27 sebagai pengulangan perkalian yang dibaca dengan benar.
 - **Kesalahan umum:** Menulis 2³ = 6; membaca (−3)² sebagai −9.
 - **Keterkaitan:** Bab 5 Subbab C dan Subbab B.
 
@@ -1019,7 +1019,7 @@
 - **Cakupan:** x⁴ · x³ = x⁷; y⁸ ÷ y³ = y⁵; 5⁶ ÷ 5² = 5⁴ = 625.
 - **Kedalaman:** Penjelasan aturan dengan perkalian berulang sebagai dasar pembuktian untuk bilangan asli.
 - **Istilah dan definisi:** Untuk basis yang sama, aᵐ × aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ dengan a ≠ 0.
-- **Notasi:** aᵐ⁺ⁿ dan aᵐ⁻ⁿ.
+- **Notasi:** aᵐ · aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ untuk basis a yang sama.
 - **Persamaan atau metode:** aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ / aⁿ = aᵐ⁻ⁿ untuk a ≠ 0.
 - **Asumsi dan batas:** Basis harus sama. Hasil pembagian dengan pangkat yang lebih kecil di penyebut dibahas di Subbab C.
 - **Contoh penerapan:** x³ · x⁴ = x⁷; x⁵ / x² = x³.
@@ -1039,7 +1039,7 @@
 - **Notasi:** a ≠ 0 sebagai syarat; a⁻ⁿ sebagai pangkat negatif.
 - **Persamaan atau metode:** a⁰ = 1 untuk a ≠ 0; a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
 - **Asumsi dan batas:** Basis tidak nol. Kasus 0⁰ tidak dibahas dan tidak dibakukan dalam buku ini.
-- **Contoh penerapan:** 5⁰ = 1; 2⁻³ = 1/8.
+- **Contoh penerapan:** 5⁰ = 1; 2⁻³ = 1/8 dengan basis a tidak nol.
 - **Kesalahan umum:** Menganggap x⁰ = 0; menulis x⁻² = −x².
 - **Keterkaitan:** Subbab B dan Bab 4 Subbab C (syarat penyebut nol).
 
@@ -1056,7 +1056,7 @@
 - **Notasi:** (ab)ⁿ, (aᵐ)ⁿ, dan (a/b)ⁿ.
 - **Persamaan atau metode:** (ab)ⁿ = aⁿbⁿ; (aᵐ)ⁿ = aᵐⁿ.
 - **Asumsi dan batas:** Pembagian memerlukan b ≠ 0.
-- **Contoh penerapan:** (2x)³ = 8x³; (x²)⁴ = x⁸.
+- **Contoh penerapan:** (2x)³ = 8x³; (x²)⁴ = x⁸ untuk pangkat dari perkalian dan pangkat.
 - **Kesalahan umum:** Menulis (2x)³ = 2x³; menulis (x²)³ = x⁵.
 - **Keterkaitan:** Subbab B dan Bab 9 Subbab A.
 
@@ -1070,7 +1070,7 @@
 - **Cakupan:** (a + b)ⁿ ≠ aⁿ + bⁿ; 2³ + 2² = 12, sedangkan 2⁵ = 32; x² + x² = 2x², bukan x⁴; 2⁻¹ = 1/2.
 - **Kedalaman:** Kontra contoh numerik dan alasan berdasarkan definisi pangkat sebagai perkalian.
 - **Istilah dan definisi:** Penjumlahan pangkat yang tidak sah adalah menganggap aᵐ + aⁿ = aᵐ⁺ⁿ. Pangkat hanya digabung dengan aturan perkalian atau pembagian pada basis yang sama.
-- **Notasi:** 2⁻¹ = 1/2.
+- **Notasi:** 2⁻¹ = 1/2, bukan −2, sebagai pembeda pangkat negatif dari tanda negatif.
 - **Persamaan atau metode:** Pangkat hanya digabung melalui perkalian atau pembagian dengan basis sama, bukan penjumlahan.
 - **Asumsi dan batas:** Aturan pangkat hanya untuk perkalian, pembagian, dan pangkat dari pangkat.
 - **Contoh penerapan:** x³ + x³ = 2x³, tetapi x³ + x⁴ tidak menjadi x⁷.
@@ -1103,7 +1103,7 @@
 - **Asumsi dan batas:** Pembatalan hanya pada faktor. Domain asal tetap dicatat walaupun sudah hilang dari hasil.
 - **Contoh penerapan:** (2x + 6)/(x + 3) = 2 untuk x ≠ −3.
 - **Kesalahan umum:** Membatalkan x pada x² + 3x tanpa memfaktorkan; melupakan syarat x ≠ 0.
-- **Keterkaitan:** Bab 10 Subbab D.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D, untuk dasar pembatalan faktor persekutuan pada pembagian.
 
 </details>
 
@@ -1120,7 +1120,7 @@
 - **Asumsi dan batas:** Setiap penyebut dan pembagi tidak nol.
 - **Contoh penerapan:** (x/2) · (4/x) = 2 untuk x ≠ 0.
 - **Kesalahan umum:** Mengalikan pembilang dengan penyebut; membagi tanpa membalik pembagi.
-- **Keterkaitan:** Subbab A dan Subbab C.
+- **Keterkaitan:** Subbab A di bab ini untuk penyederhanaan pecahan, dan Subbab C untuk penjumlahan pecahan berbeda penyebut.
 
 </details>
 
@@ -1166,7 +1166,7 @@
 - **Cakupan:** (2x − 4)/(x − 2) = 2 untuk x ≠ 2, dan tidak terdefinisi pada x = 2; a/(b + c) ≠ a/b + a/c.
 - **Kedalaman:** Kontra contoh numerik pada dua kasus.
 - **Istilah dan definisi:** Penyebut nol adalah nilai variabel yang membuat penyebut bernilai nol, sehingga pecahan tidak terdefinisi. Pembatalan suku tidak sah dalam pecahan aljabar.
-- **Notasi:** ≠ dan tidak terdefinisi.
+- **Notasi:** ≠ 0 untuk penyebut, sehingga nilai yang membuatnya nol tidak terdefinisi.
 - **Persamaan atau metode:** Catat penyebut nol sebelum menyederhanakan; batalkan faktor, bukan suku.
 - **Asumsi dan batas:** Nilai penyebut nol dikeluarkan dari domain pada hasil penyederhanaan apa pun.
 - **Contoh penerapan:** (x² − 1)/(x − 1) = x + 1 untuk x ≠ 1.
@@ -1262,7 +1262,7 @@
 - **Cakupan:** (a + b)/c = a/c + b/c (benar); a/(b + c) = a/b + a/c (salah); (ab)/a = b hanya untuk a ≠ 0.
 - **Kedalaman:** Verifikasi dengan substitusi nilai dan penjabaran.
 - **Istilah dan definisi:** Kesamaan semu adalah kesamaan yang tampak benar untuk beberapa nilai, tetapi tidak berlaku untuk setiap nilai dalam domain.
-- **Notasi:** ≠ dan syarat domain.
+- **Notasi:** ≠ dalam syarat domain menandai nilai yang harus dikecualikan dari kesamaan.
 - **Persamaan atau metode:** Uji banyak nilai, termasuk nilai batas domain, sebelum menyatakan identitas.
 - **Asumsi dan batas:** Verifikasi numerik adalah pemeriksaan awal. Pembuktian memerlukan penjabaran.
 - **Contoh penerapan:** x² = x tampak benar pada x = 0 dan x = 1, tetapi bukan identitas.
@@ -2374,7 +2374,7 @@
 - **Kedalaman:** Definisi a < b sebagai b − a > 0, dan hubungannya dengan tanda selisih.
 - **Istilah dan definisi:** Lambang <, ≤, >, dan ≥ adalah lambang urutan bilangan real. Urutan dua bilangan real menyatakan mana yang lebih kecil atau lebih besar.
 - **Notasi:** <, ≤, >, dan ≥ dengan arti masing-masing.
-- **Persamaan atau metode:** a < b ⇔ b − a > 0.
+- **Persamaan atau metode:** a < b ⇔ b − a > 0, yaitu selisih b dan a bernilai positif.
 - **Asumsi dan batas:** Urutan bilangan real. Pembacaan tanda pada bentuk lain tidak dibahas.
 - **Contoh penerapan:** 3 < 5 karena 5 − 3 = 2 > 0; x ≤ 3 berarti x < 3 atau x = 3.
 - **Kesalahan umum:** Membaca x ≤ 3 sebagai x < 3; menganggap a < b dan b > a memiliki arti yang berbeda.
@@ -2427,7 +2427,7 @@
 - **Notasi:** a < b dan c > 0 menghasilkan ac < bc; a < b dan c < 0 menghasilkan ac > bc.
 - **Persamaan atau metode:** c > 0: a < b ⇒ ac < bc; c < 0: a < b ⇒ ac > bc.
 - **Asumsi dan batas:** Pengalian dengan bilangan konstan. Pengalian dengan ekspresi bergantung variabel dibahas di Bab 14.
-- **Contoh penerapan:** −2x > 6 ⇒ x < −3.
+- **Contoh penerapan:** −2x > 6 ⇒ x < −3, dengan tanda dibalik karena dibagi bilangan negatif.
 - **Kesalahan umum:** Lupa membalik tanda saat membagi dengan bilangan negatif.
 - **Keterkaitan:** Bab 11 Subbab D untuk penerapan pada pertidaksamaan linear. Bab 14 untuk pengalian bergantung variabel.
 
@@ -2619,7 +2619,7 @@
 - **Notasi:** S = ∅ sebagai hasil akhir.
 - **Persamaan atau metode:** S₁ ∩ S₂ = ∅ jika tidak ada bilangan yang memenuhi kedua syarat.
 - **Asumsi dan batas:** Dua interval linear. Pemeriksaan kasus bersinggungan dibahas di Subbab E.
-- **Contoh penerapan:** x < 0 dan x > 2 ⇒ S = ∅.
+- **Contoh penerapan:** x < 0 dan x > 2 ⇒ S = ∅ karena tidak ada bilangan yang memenuhi keduanya.
 - **Kesalahan umum:** Menganggap irisan selalu tidak kosong; menulis hasil sebagai (2, 0) atau bentuk interval terbalik.
 - **Keterkaitan:** Subbab B untuk irisan. Subbab E untuk titik singgung.
 
@@ -2681,7 +2681,7 @@
 - **Notasi:** Pusat a dan radius r sebagai parameter interval.
 - **Persamaan atau metode:** |x − a| ≤ r ⇔ a − r ≤ x ≤ a + r untuk r ≥ 0.
 - **Asumsi dan batas:** r > 0. Pusat dan radius yang tidak standar dibahas melalui Subbab C.
-- **Contoh penerapan:** |x − 2| ≤ 1 ⇒ [1, 3].
+- **Contoh penerapan:** |x − 2| ≤ 1 ⇒ [1, 3] sebagai interval berpusat di 2 dengan radius 1.
 - **Kesalahan umum:** Menukar tanda ± sehingga pusat dan radius terbalik; memakai kurung terbuka pada ≤.
 - **Keterkaitan:** Subbab A untuk arti jarak. Bab 11 Subbab A untuk notasi interval.
 
@@ -2808,7 +2808,7 @@
 - **Cakupan:** x² + 2x + 5 > 0 menghasilkan ℝ karena D = −16 dan koefisien utama positif; x² + 2x + 5 < 0 menghasilkan ∅.
 - **Kedalaman:** Penggunaan diskriminan untuk menyimpulkan bahwa ekspresi selalu bertanda sama.
 - **Istilah dan definisi:** Diskriminan negatif dan tanda yang tetap: D < 0 dengan a > 0 berarti ekspresi kuadrat selalu bernilai positif.
-- **Notasi:** S = ℝ dan S = ∅ sebagai hasil akhir.
+- **Notasi:** D < 0 dengan a > 0 membuat ax² + bx + c > 0 berlaku untuk semua x, sehingga S = ℝ.
 - **Persamaan atau metode:** Jika D < 0 dan koefisien utama positif, ekspresi selalu positif.
 - **Asumsi dan batas:** Koefisien utama positif. Kasus koefisien utama negatif dapat dibalik seperti Subbab C.
 - **Contoh penerapan:** x² + 2x + 5 > 0 ⇒ ℝ; x² + 2x + 5 < 0 ⇒ ∅.
@@ -3281,7 +3281,7 @@
 - **Cakupan:** (x + 2)(x² − x + 3) = x³ + x² + x + 6; perkalian polinomial tiga suku dengan dua suku.
 - **Kedalaman:** Penjabaran sistematis setiap suku, dengan pengecekan bahwa jumlah koefisien hasil sesuai pola.
 - **Istilah dan definisi:** Koefisien hasil kali pada pangkat k adalah jumlah semua hasil kali aᵢbⱼ dengan i + j = k, yaitu konvolusi koefisien.
-- **Notasi:** [xᵏ](fg) = Σᵢ+ⱼ=ₖ aᵢbⱼ.
+- **Notasi:** [xᵏ](fg) = Σᵢ+ⱼ=ₖ aᵢbⱼ sebagai koefisien xᵏ pada hasil kali f dan g.
 - **Persamaan atau metode:** Kalikan setiap suku f dengan setiap suku g, kumpulkan suku sejenis, lalu susun dalam bentuk standar.
 - **Asumsi dan batas:** Perkalian polinomial bersifat komutatif dan asosiatif pada medan koefisien.
 - **Contoh penerapan:** Untuk (x + 2)(x² − x + 3): x·x² = x³, x·(−x) + 2·x² = x², x·3 + 2·(−x) = x, dan 2·3 = 6.
@@ -3411,7 +3411,7 @@
 - **Cakupan:** (x³ − 8) ÷ (x − 2) menghasilkan x² + 2x + 4 dengan sisa 0; (x³ + 1) ÷ (x + 1) menghasilkan x² − x + 1 dengan sisa 0.
 - **Kedalaman:** Penafsiran sisa nol sebagai pembagian habis dan penghubungannya dengan faktor.
 - **Istilah dan definisi:** Pembagian habis adalah pembagian dengan sisa nol, sehingga g adalah faktor dari f.
-- **Notasi:** g | f untuk g membagi f.
+- **Notasi:** g | f untuk g membagi f dengan sisa nol, sebagai syarat pembagian habis.
 - **Persamaan atau metode:** Lakukan pembagian panjang dan periksa bahwa sisa akhir nol.
 - **Asumsi dan batas:** Medan koefisien. Faktorisasi lanjut dibahas di Bab 9 dan Bab 10.
 - **Contoh penerapan:** x³ − 8 = (x − 2)(x² + 2x + 4), dengan x² + 2x + 4 tanpa akar real.
@@ -3428,7 +3428,7 @@
 - **Cakupan:** (x + 1) ÷ (x² + 1) menghasilkan hasil bagi 0 dan sisa x + 1; pembagian dengan polinomial yang sama menghasilkan hasil bagi 1.
 - **Kedalaman:** Penjelasan bahwa tidak ada langkah pembagian ketika deg f < deg g dan sisa sama dengan f.
 - **Istilah dan definisi:** Jika deg f < deg g, maka hasil bagi nol dan sisa f.
-- **Notasi:** q = 0 dan r = f.
+- **Notasi:** q = 0 dan r = f saat derajat f lebih kecil dari derajat pembagi g.
 - **Persamaan atau metode:** Bandingkan derajat terlebih dahulu. Jika deg f < deg g, tulis q = 0 dan r = f. Jika f = g, tulis q = 1 dan r = 0.
 - **Asumsi dan batas:** Polinomial tak nol. Untuk f = 0, hasil bagi dan sisanya nol.
 - **Contoh penerapan:** (x + 1) = (x² + 1) · 0 + (x + 1).
@@ -3492,7 +3492,7 @@
 - **Istilah dan definisi:** Sisa linear adalah sisa berbentuk ax + b dengan a dan b di medan K.
 - **Notasi:** r(x) = ax + b dengan deg r ≤ 1.
 - **Persamaan atau metode:** Bagi f oleh g hingga derajat sisa kurang dari 2, lalu ambil koefisien sisa.
-- **Asumsi dan batas:** Pembagi berderajat dua dengan koefisien utama tak nol.
+- **Asumsi dan batas:** Koefisien utama pembagi tak nol agar sisa berderajat satu atau kurang dapat ditentukan secara unik.
 - **Contoh penerapan:** x³ + 2x − 1 = (x² − 1) · x + (3x − 1).
 - **Kesalahan umum:** Menulis sisa berderajat dua; salah menghitung koefisien x dari selisih.
 - **Keterkaitan:** Bab 5 Subbab B untuk pembagian dengan pembagi berderajat dua.
@@ -3698,7 +3698,7 @@
 - **Cakupan:** Polinomial derajat empat dengan akar 1 (multiplisitas 2) dan −2 (multiplisitas 2) memiliki jumlah multiplisitas tepat empat.
 - **Kedalaman:** Penjelasan bahwa setiap pangkat faktor linear menghabiskan derajat, sehingga jumlah multiplisitas tidak melebihi derajat.
 - **Istilah dan definisi:** Jumlah akar dengan multiplisitas adalah jumlah semua mult_c(f) untuk akar c. Jumlah ini paling banyak deg f.
-- **Notasi:** Σ mult_c(f) ≤ deg f.
+- **Notasi:** Σ mult_c(f) ≤ deg f, dengan penjumlahan atas setiap akar c berbeda dari f.
 - **Persamaan atau metode:** Tulis f sebagai hasil kali faktor linear dan sisa tanpa akar. Jumlahkan pangkat faktor linear.
 - **Asumsi dan batas:** Medan koefisien. Jika tidak semua akar berada di medan, jumlah akar dalam medan dapat lebih kecil.
 - **Contoh penerapan:** (x − 1)²(x + 2)² memiliki derajat 4 dan jumlah multiplisitas 4.
@@ -3793,7 +3793,7 @@
 - **Cakupan:** x² + 2x + 5 dengan D = −16 tak tereduksi; x² − 3x + 2 dengan D = 1 dapat difaktorkan menjadi (x − 1)(x − 2).
 - **Kedalaman:** Hubungan antara diskriminan negatif, tidak adanya akar real, dan tidak adanya faktor linear real.
 - **Istilah dan definisi:** Kuadrat tak tereduksi atas ℝ adalah ax² + bx + c dengan a ≠ 0 dan D = b² − 4ac < 0.
-- **Notasi:** D untuk diskriminan.
+- **Notasi:** D = b² − 4ac untuk diskriminan kuadrat tak tereduksi atas ℝ.
 - **Persamaan atau metode:** Hitung D. Jika D < 0, faktor kuadrat tak tereduksi atas ℝ. Jika D ≥ 0, faktorkan dengan akar real.
 - **Asumsi dan batas:** Koefisien real. Akar kompleks untuk D < 0 dibahas di Bab 10.
 - **Contoh penerapan:** x² + 2x + 5 memiliki D = −16 dan tidak memiliki faktor linear real.
@@ -3889,7 +3889,7 @@
 - **Cakupan:** x² + 2x + 5 dengan akar −1 + 2i dan −1 − 2i; pemeriksaan bahwa akar tak real berpasangan.
 - **Kedalaman:** Argumen dengan konjugasi: jika f memiliki koefisien real dan f(z) = 0, maka f(z̄) = 0.
 - **Istilah dan definisi:** Konjugat bilangan kompleks a + bi adalah a − bi. Dua akar kompleks yang saling konjugat disebut pasangan konjugat.
-- **Notasi:** z̄ untuk konjugat z.
+- **Notasi:** z̄ untuk konjugat z, dengan a + bi menjadi a − bi bila koefisien real.
 - **Persamaan atau metode:** Gunakan sifat konjugasi dari jumlah dan hasil kali untuk membuktikan f(z̄) = conj(f(z)) = 0.
 - **Asumsi dan batas:** Koefisien polinomial real. Untuk koefisien kompleks, pasangan konjugat tidak wajib.
 - **Contoh penerapan:** Polinomial real berderajat tiga dengan akar 2 + i harus memiliki akar 2 − i juga.
@@ -3908,7 +3908,7 @@
 - **Istilah dan definisi:** Akar kompleks ganda adalah akar kompleks dengan multiplisitas lebih dari satu.
 - **Notasi:** mult_i(f) untuk multiplisitas akar i.
 - **Persamaan atau metode:** Faktorkan atas ℂ, lalu hitung pangkat setiap faktor linear.
-- **Asumsi dan batas:** Medan ℂ.
+- **Asumsi dan batas:** Medan ℂ sebagai tempat akar kompleks dihitung dengan multiplisitasnya.
 - **Contoh penerapan:** (x² + 1)² memiliki derajat 4 dengan akar i dan −i masing-masing multiplisitas 2.
 - **Kesalahan umum:** Menghitung akar ganda sebagai akar berbeda; lupa bahwa multiplisitas ikut dihitung dalam jumlah derajat.
 - **Keterkaitan:** Bab 8 Subbab B untuk multiplisitas. Subbab C untuk faktorisasi lengkap.
@@ -4100,7 +4100,7 @@
 - **Istilah dan definisi:** Akar ganda dihitung sesuai multiplisitas dalam rumus Vieta.
 - **Notasi:** Akar dihitung dengan multiplisitas dalam daftar r₁, r₂, r₃.
 - **Persamaan atau metode:** Tulis daftar akar dengan multiplisitas, lalu terapkan rumus Vieta sebagaimana biasa.
-- **Asumsi dan batas:** Koefisien utama tak nol.
+- **Asumsi dan batas:** Koefisien utama tak nol agar rumus Vieta memiliki derajat yang tetap.
 - **Contoh penerapan:** Untuk x³ − 2x² = 0, jumlah akar 0 + 0 + 2 = 2 dan hasil kali 0.
 - **Kesalahan umum:** Menghitung akar ganda sebagai satu akar; menganggap hasil kali akar nol tidak memiliki arti.
 - **Keterkaitan:** Subbab B untuk Vieta kubik. Bab 8 Subbab B untuk multiplisitas.
@@ -4193,7 +4193,7 @@
 - **Cakupan:** Titik (0, 1), (1, 3), (2, 5), (3, 7) terletak pada garis y = 2x + 1, sehingga polinomial interpolasi berderajat 1.
 - **Kedalaman:** Penjelasan bahwa derajat turun ketika koefisien pangkat tinggi nol, sesuai keunikan.
 - **Istilah dan definisi:** Titik segaris adalah titik yang terletak pada satu garis lurus. Untuk titik segaris, derajat interpolasi dapat kurang dari n − 1.
-- **Notasi:** y = mx + c untuk garis.
+- **Notasi:** y = mx + c untuk garis, sebagai pembanding pada titik segaris.
 - **Persamaan atau metode:** Selidiki beda nilai antara titik berurutan. Jika selisih konstan, polinomialnya linear.
 - **Asumsi dan batas:** Absisa berbeda dan titik dipilih dari satu garis.
 - **Contoh penerapan:** Selisih nilai y tetap 2 untuk setiap kenaikan x sebesar 1, sehingga p(x) = 2x + 1.
@@ -4289,9 +4289,9 @@
 - **Cakupan:** −x⁴ + 2x menuju −∞ di kedua ujung; −x³ + x menuju +∞ di ujung kiri dan −∞ di ujung kanan.
 - **Kedalaman:** Pengaruh tanda koefisien utama pada hasil akhir, dengan perbandingan terhadap koefisien positif.
 - **Istilah dan definisi:** Polinomial dengan koefisien utama negatif memiliki arah ujung yang berlawanan dibanding polinomial dengan koefisien utama positif berderajat sama.
-- **Notasi:** lc(f) < 0.
+- **Notasi:** lc(f) < 0 menandai koefisien utama negatif pada polinomial f.
 - **Persamaan atau metode:** Tentukan derajat dan tanda lc(f), lalu terapkan aturan pada Subbab D.
-- **Asumsi dan batas:** Koefisien utama tak nol.
+- **Asumsi dan batas:** Koefisien utama tak nol agar derajat polinomial terdefinisi dengan jelas.
 - **Contoh penerapan:** −x⁴ + 2x untuk x = 100 bernilai sangat negatif.
 - **Kesalahan umum:** Mengabaikan tanda minus pada koefisien utama; menyimpulkan perilaku dari suku terkecil.
 - **Keterkaitan:** Subbab D untuk aturan derajat. Bab 2 Subbab B untuk koefisien utama.
@@ -5225,7 +5225,7 @@
 - **Cakupan:** Evaluasi berantai pada bilangan; perbedaan (f∘g)(a) dan (g∘f)(a).
 - **Kedalaman:** Hitungan dua langkah pada bilangan konkret dengan urutan dicatat.
 - **Istilah dan definisi:** Untuk (f∘g)(a), keluaran g(a) menjadi masukan f.
-- **Notasi:** (f∘g)(a) = f(g(a)).
+- **Notasi:** (f∘g)(a) = f(g(a)), dengan g dievaluasi lebih dulu pada a.
 - **Persamaan atau metode:** Hitung g(a), masukkan ke f, lalu hitung hasil akhirnya.
 - **Asumsi dan batas:** Rumus f dan g diketahui dan domain setiap langkah dipenuhi.
 - **Contoh penerapan:** Untuk f(x) = x² dan g(x) = x + 3: (f∘g)(2) = f(5) = 25, sedangkan (g∘f)(2) = g(4) = 7.
@@ -7379,7 +7379,7 @@
 - **Asumsi dan batas:** Entri bernilai real. Matriks kosong dan matriks dengan entri kompleks tidak dibahas.
 - **Contoh penerapan:** A = [1 0 −2; 3 5 4] berordo 2×3, dengan a₁₃ = −2 dan a₂₁ = 3.
 - **Kesalahan umum:** Menukar urutan ordo sehingga 2×3 dibaca sebagai 3×2, atau menulis indeks entri dengan urutan kolom lalu baris.
-- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk vektor baris dan kolom. Buku 05 Bab 6 untuk matriks augmentasi.
+- **Keterkaitan:** Subbab B di bab ini untuk vektor baris dan kolom. Buku 05 Bab 6 untuk matriks augmentasi.
 
 </details>
 
@@ -7396,7 +7396,7 @@
 - **Asumsi dan batas:** Vektor dengan entri real. Operasi vektor sebagai ruang vektor dibahas di Buku 07.
 - **Contoh penerapan:** Sistem 2x + 3y = 8 dan x − y = −1 ditulis sebagai [2 3; 1 −1][x; y] = [8; −1].
 - **Kesalahan umum:** Menganggap vektor baris dan vektor kolom sama bentuknya, padahal keduanya berbeda ordo.
-- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk ordo. Buku 07 Bab 1 untuk vektor di ruang berdimensi n.
+- **Keterkaitan:** Subbab A di bab ini untuk ordo. Buku 07 Bab 1 untuk vektor di ruang berdimensi n.
 
 </details>
 
@@ -7413,7 +7413,7 @@
 - **Asumsi dan batas:** Kesamaan hanya dibandingkan pada matriks dengan ordo yang sama; matriks berordo berbeda tidak pernah sama.
 - **Contoh penerapan:** [a+1 2; 0 b] = [4 2; 0 −3] memberi a = 3 dan b = −3.
 - **Kesalahan umum:** Membandingkan dua matriks dengan entri yang sama tetapi ordo berbeda, lalu menyatakan keduanya sama.
-- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk ordo dan indeks. Bab 2 buku ini untuk operasi yang menghasilkan matriks baru.
+- **Keterkaitan:** Subbab A di bab ini untuk ordo dan indeks. Bab 2 buku ini untuk operasi yang menghasilkan matriks baru.
 
 </details>
 
@@ -7605,7 +7605,7 @@
 - **Asumsi dan batas:** Ordo harus kompatibel untuk setiap perkalian yang ditulis.
 - **Contoh penerapan:** A = [1 2], B = [0; 1], C = [3 1]: A(BC) = [6 2] dan (AB)C = 2·[3 1] = [6 2].
 - **Kesalahan umum:** Mengubah urutan faktor saat mengelompokkan ulang, padahal asosiatif hanya mengubah pengelompokan.
-- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 7 buku ini, Subbab C untuk invers hasil kali.
+- **Keterkaitan:** Subbab A dan Subbab B di bab ini untuk definisi perkalian dan ketidakkomutatifan.
 
 </details>
 
@@ -8114,12 +8114,12 @@
 - **Cakupan:** Pertukaran baris pada [A | I] dan kasus ketika sebuah kolom tidak memiliki pivot.
 - **Kedalaman:** Contoh matriks 2×2 dengan a₁₁ = 0 yang tetap memiliki invers.
 - **Istilah dan definisi:** Pivot nol adalah entri pada posisi pivot yang bernilai nol sebelum pertukaran baris.
-- **Notasi:** R₁ ↔ R₂ menyatakan pertukaran baris pertama dan kedua.
+- **Notasi:** Jika entri pivot nol, cari baris bawah yang tak nol lalu tukar, misalnya R₂ ↔ R₃.
 - **Persamaan atau metode:** Jika pivot nol, cari baris di bawahnya dengan entri tak nol pada kolom itu lalu tukar; jika tidak ada, matriks tidak memiliki invers.
 - **Asumsi dan batas:** Pertukaran baris adalah operasi elementer yang sah.
 - **Contoh penerapan:** A = [0 1; 1 0]: tukar R₁ ↔ R₂ pada [A | I] menghasilkan [1 0 | 0 1; 0 1 | 1 0], sehingga A⁻¹ = [0 1; 1 0].
 - **Kesalahan umum:** Membagi dengan pivot nol karena dianggap tidak mungkin terjadi.
-- **Keterkaitan:** Bab 8 buku ini, Subbab B untuk pivot tak nol pada matriks 3×3. Buku 05 Bab 8 Subbab C untuk pertukaran baris pada eliminasi Gauss.
+- **Keterkaitan:** Subbab B di bab ini untuk pivot tak nol pada matriks 3×3. Buku 05 Bab 8 Subbab C untuk pertukaran baris pada eliminasi Gauss.
 
 </details>
 
@@ -8305,7 +8305,7 @@
 - **Tujuan:** Menghitung determinan matriks diagonal dan segitiga tanpa aturan Sarrus.
 - **Cakupan:** Determinan sama dengan hasil kali entri diagonal untuk matriks segitiga dan matriks diagonal.
 - **Kedalaman:** Penerapan sifat ini pada dua contoh 3×3.
-- **Istilah dan definisi:** Entri diagonal adalah entri aᵢᵢ pada diagonal utama matriks persegi.
+- **Istilah dan definisi:** Determinan matriks segitiga adalah hasil kali entri-entri diagonal utamanya.
 - **Notasi:** det(D) = d₁d₂d₃ untuk D = diag(d₁, d₂, d₃).
 - **Persamaan atau metode:** Kalikan entri diagonal utama; sifat ini dibuktikan dengan ekspansi di Bab 12 dan sifat operasi baris di Bab 11.
 - **Asumsi dan batas:** Berlaku untuk matriks segitiga atau diagonal persegi.
@@ -8368,7 +8368,7 @@
 - **Cakupan:** det(AB) = det(A)·det(B) untuk matriks persegi berordo sama.
 - **Kedalaman:** Verifikasi pada dua contoh 2×2 dan penjelasan tanpa pembuktian umum.
 - **Istilah dan definisi:** Determinan hasil kali adalah determinan dari matriks AB.
-- **Notasi:** det(AB) = det(A)·det(B).
+- **Notasi:** det(AB) = det(A)·det(B) untuk matriks persegi A dan B berordo sama.
 - **Persamaan atau metode:** Hitung det(A) dan det(B), lalu kalikan; bandingkan dengan det(AB) yang dihitung langsung.
 - **Asumsi dan batas:** A dan B persegi dan berordo sama; pembuktian umum tidak dibahas.
 - **Contoh penerapan:** A = [1 2; 3 4] (det −2) dan B = [0 1; 1 0] (det −1): AB = [2 1; 4 3] dengan det = 2 = (−2)(−1).
@@ -8543,7 +8543,7 @@
 - **Cakupan:** A⁻¹ = (1/det A) adj(A) dan penggunaannya untuk ordo tiga.
 - **Kedalaman:** Penerapan pada contoh 3×3 yang sama dengan Bab 8 Subbab B, lalu pemeriksaan hasil.
 - **Istilah dan definisi:** Rumus adjugat untuk invers menyatakan bahwa A⁻¹ sama dengan adjugat dibagi determinan.
-- **Notasi:** A⁻¹ = adj(A) / det(A).
+- **Notasi:** A⁻¹ = adj(A) / det(A) untuk matriks 3×3 dengan det(A) tidak nol.
 - **Persamaan atau metode:** Hitung det(A) = 3, hitung adj(A) dari kofaktor, lalu kalikan dengan 1/3.
 - **Asumsi dan batas:** Determinan harus tak nol; untuk ordo besar, rumus ini tidak dipakai sebagai metode komputasi.
 - **Contoh penerapan:** Untuk A = [1 2 0; 0 1 1; 1 0 1]: adj(A) = [1 −2 2; 1 1 −1; −1 2 1], sehingga A⁻¹ = (1/3)[1 −2 2; 1 1 −1; −1 2 1].
@@ -8673,9 +8673,9 @@
 - **Cakupan:** Kesetaraan Dₖ/D dan entri adj(A)b / det(A) melalui adjugat.
 - **Kedalaman:** Penurunan singkat dari x = adj(A)b / det(A).
 - **Istilah dan definisi:** Aturan Cramer dan rumus invers memberi solusi yang sama bila D ≠ 0.
-- **Notasi:** x = adj(A)b / det(A).
+- **Notasi:** x = adj(A)b / det(A) sebagai bentuk invers yang setara dengan A⁻¹b.
 - **Persamaan atau metode:** Hitung adj(A)b, lalu bagi setiap entrinya dengan det(A); hasil ini sama dengan Dₖ/D.
-- **Asumsi dan batas:** Determinan koefisien D harus tidak nol agar pembagian dengan D terdefinisi.
+- **Asumsi dan batas:** Matriks koefisien A harus persegi dan det(A) tidak nol agar invers dan aturan Cramer berlaku.
 - **Contoh penerapan:** A = [2 1; 1 1], b = [5; 3]: adj(A) = [1 −1; −1 2], adj(A)b = [2; 1], det = 1, sehingga x = 2 dan y = 1.
 - **Kesalahan umum:** Mengalikan b dengan adj(A) dari kiri, sehingga ordo tidak cocok.
 - **Keterkaitan:** Bab 13 buku ini, Subbab B untuk adjugat. Bab 8 buku ini, Subbab D untuk x = A⁻¹b.
@@ -9804,7 +9804,7 @@
 - **Istilah dan definisi:** Ruang kolom memuat semua vektor yang dapat dinyatakan sebagai Ax untuk suatu x.
 - **Notasi:** Col(A) menyatakan ruang kolom A; Col(A) adalah subruang Rᵐ.
 - **Persamaan atau metode:** Tulis kolom-kolom A, lalu periksa apakah b merupakan kombinasi linearnya.
-- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Asumsi dan batas:** A berordo m×n dengan kolom-kolom bervektor di ℝᵐ, sehingga ruang kolom berada dalam ℝᵐ.
 - **Contoh penerapan:** Col([1 0; 0 1; 1 1]) adalah bidang di R³ yang memuat (1, 0, 1) dan (0, 1, 1).
 - **Kesalahan umum:** Menganggap Col(A) berada di Rⁿ, padahal ruang kolom berada di Rᵐ.
 - **Keterkaitan:** Bab 5 buku ini, Subbab B untuk rentang. Buku 06 Bab 3 Subbab D untuk perkalian matriks dan sistem linear.
@@ -9838,10 +9838,10 @@
 - **Istilah dan definisi:** Ruang baris adalah subruang Rⁿ yang dibentuk oleh vektor baris A.
 - **Notasi:** Row(A) menyatakan ruang baris A; vektor baris dipandang sebagai vektor di Rⁿ.
 - **Persamaan atau metode:** Tulis setiap baris sebagai vektor di Rⁿ, lalu periksa rentangnya.
-- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Asumsi dan batas:** A berordo m×n dengan baris-baris bervektor di ℝⁿ, sehingga ruang baris berada dalam ℝⁿ.
 - **Contoh penerapan:** Row([1 2 3; 0 1 1]) = span{(1, 2, 3), (0, 1, 1)} ⊆ R³.
 - **Kesalahan umum:** Menganggap ruang baris dan ruang kolom selalu berdimensi sama tanpa memeriksa rank.
-- **Keterkaitan:** Buku 06 Bab 1 Subbab B untuk vektor baris. Bab 11 buku ini, Subbab D untuk basis ruang baris.
+- **Keterkaitan:** Buku 06 Bab 1 Subbab B untuk vektor baris. Subbab D di bab ini untuk basis ruang baris.
 
 </details>
 
@@ -9855,7 +9855,7 @@
 - **Istilah dan definisi:** Operasi baris tidak mengubah ruang baris, sehingga baris tidak nol RREF merentang ruang baris asal.
 - **Notasi:** Basis Row(A) berisi baris RREF yang tidak nol.
 - **Persamaan atau metode:** Reduksi A ke RREF, lalu ambil semua baris tidak nol.
-- **Asumsi dan batas:** Matriks A berordo m×n dengan rank r.
+- **Asumsi dan batas:** A berordo m×n dengan rank r, sehingga basis ruang baris memuat r vektor baris bebas linear.
 - **Contoh penerapan:** Dari RREF A pada Subbab B, basis Row(A) adalah {(1, 2, 0), (0, 0, 1)}.
 - **Kesalahan umum:** Mengambil baris asal A sebagai basis ruang baris tanpa melakukan reduksi.
 - **Keterkaitan:** Subbab C di bab ini untuk definisi. Subbab B di bab ini untuk basis ruang kolom dengan kolom pivot.
@@ -9900,7 +9900,7 @@
 - **Istilah dan definisi:** Teorema ini menghubungkan banyaknya kolom dengan kolom pivot dan variabel bebas.
 - **Notasi:** rank(A) menyatakan rank A; nulitas(A) = dim Nul(A).
 - **Persamaan atau metode:** Hitung rank dari jumlah pivot, lalu hitung nulitas dengan n − rank(A).
-- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Asumsi dan batas:** A berordo m×n dengan entri real, dan rank A tidak melebihi min(m, n).
 - **Contoh penerapan:** A berordo 4×5 dengan rank 3 memiliki nulitas 5 − 3 = 2.
 - **Kesalahan umum:** Menganggap rank(A) sama dengan jumlah baris m tanpa memeriksa pivot.
 - **Keterkaitan:** Bab 10 buku ini, Subbab D untuk nulitas. Buku 06 Bab 9 untuk rank matriks.
@@ -9934,7 +9934,7 @@
 - **Istilah dan definisi:** Kesamaan rank transpos muncul dari kesamaan dimensi ruang baris dan ruang kolom.
 - **Notasi:** Aᵀ menyatakan transpos matriks A.
 - **Persamaan atau metode:** Bandingkan rank A dengan rank Aᵀ menggunakan teorema pada Subbab B.
-- **Asumsi dan batas:** A adalah matriks dengan entri real.
+- **Asumsi dan batas:** Transpos Aᵀ berordo n×m dengan entri real sama seperti A.
 - **Contoh penerapan:** A = [1 2 3; 2 4 6] memiliki rank 1, dan Aᵀ juga memiliki rank 1.
 - **Kesalahan umum:** Menganggap rank(Aᵀ) selalu sama dengan m atau n tanpa menghitung pivot.
 - **Keterkaitan:** Buku 06 Bab 4 untuk transpos. Bab 11 buku ini, Subbab C untuk ruang baris.
@@ -10013,7 +10013,7 @@
 - **Istilah dan definisi:** Sifat distributif dan homogenitas perkalian matriks menjamin linearitas.
 - **Notasi:** T_A menyatakan transformasi matriks yang didefinisikan oleh A.
 - **Persamaan atau metode:** Hitung A(u + v) = Au + Av dan A(cu) = cAu dari sifat perkalian matriks.
-- **Asumsi dan batas:** A adalah matriks dengan entri real.
+- **Asumsi dan batas:** Transformasi T dari ℝⁿ ke ℝᵐ dengan matriks A berordo m×n.
 - **Contoh penerapan:** A = [1 0; 2 1] memberi T(3, 4) = (3, 10).
 - **Kesalahan umum:** Menganggap T(x) = Ax + b dengan b ≠ 0 adalah transformasi linear.
 - **Keterkaitan:** Buku 06 Bab 3 Subbab D untuk perkalian matriks dan sistem linear. Bab 15 buku ini untuk representasi matriks.
@@ -10654,7 +10654,7 @@
 - **Asumsi dan batas:** Ruang eigen dibentuk untuk matriks dan nilai eigen yang sama.
 - **Contoh penerapan:** Untuk u = (1, −1) dan v = (2, −2) di E₁, u + v = (3, −3) juga berada di E₁.
 - **Kesalahan umum:** Menganggap gabungan E₁ dan E₃ juga ruang eigen untuk A.
-- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk definisi ruang eigen. Buku 07 Bab 4 untuk uji subruang.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi ruang eigen. Buku 07 Bab 4 untuk uji subruang.
 
 </details>
 
@@ -10750,7 +10750,7 @@
 - **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real.
 - **Contoh penerapan:** Untuk A = [0 1; 0 0], Σ mg = 1 < 2 = n, sehingga A tidak dapat didiagonalkan.
 - **Kesalahan umum:** Menyimpulkan bahwa setiap matriks dengan akar real dapat didiagonalkan.
-- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk kriteria n vektor eigen bebas. Bab 5 buku ini, Subbab B untuk ketaksamaan.
+- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk kriteria n vektor eigen bebas. Subbab B di bab ini untuk ketaksamaan.
 
 </details>
 
@@ -12066,7 +12066,7 @@
 - **Cakupan:** z̄ = a − bi, yaitu bagian imajiner dibalik tandanya.
 - **Kedalaman:** Untuk z = 3 + 4i, z̄ = 3 − 4i.
 - **Istilah dan definisi:** Konjugat dipakai untuk menghilangkan bagian imajiner dari penyebut.
-- **Notasi:** z̄ menyatakan konjugat bilangan kompleks z.
+- **Notasi:** z̄ = a − bi untuk z = a + bi dengan a dan b real.
 - **Persamaan atau metode:** Ubah tanda bagian imajiner, lalu biarkan bagian real tetap.
 - **Asumsi dan batas:** a dan b bilangan real dengan z = a + bi sebagai bilangan kompleks sembarang.
 - **Contoh penerapan:** Untuk z = −2 + i, z̄ = −2 − i.
@@ -12467,7 +12467,7 @@
 - **Cakupan:** r₁e^{iθ₁} / (r₂e^{iθ₂}) = (r₁/r₂) e^{i(θ₁ − θ₂)} untuk r₂ > 0.
 - **Kedalaman:** 6e^{iπ/2} / (3e^{iπ/2}) = 2.
 - **Istilah dan definisi:** Pembagian mengikuti pola perkalian dengan kebalikan penyebut.
-- **Notasi:** r₂ > 0 dan θ₂ real.
+- **Notasi:** r₂ > 0 dan θ₂ real sebagai syarat pembagian bentuk polar.
 - **Persamaan atau metode:** Bagi modulus, kurangkan argumen, lalu sederhanakan sudut modulo 2π.
 - **Asumsi dan batas:** Penyebut tidak boleh nol.
 - **Contoh penerapan:** (6i) / (3i) = 2 dan 6e^{iπ/2} / 3e^{iπ/2} = 2e^{i0} = 2.
@@ -12563,7 +12563,7 @@
 - **Cakupan:** (re^{iθ})ⁿ = rⁿ e^{inθ} untuk n bilangan bulat dan r > 0.
 - **Kedalaman:** (1 + i)⁸ = (√2)⁸ e^{i8π/4} = 16e^{i2π} = 16.
 - **Istilah dan definisi:** Modulus dipangkatkan, sedangkan argumen dikalikan dengan n.
-- **Notasi:** r > 0 dan n ∈ Z.
+- **Notasi:** r > 0 dan n ∈ Z untuk pangkat bulat bilangan kompleks dalam bentuk polar.
 - **Persamaan atau metode:** Ubah ke bentuk polar, pangkatkan modulus dan kalikan argumen, lalu sederhanakan.
 - **Asumsi dan batas:** r positif agar pangkat negatif terdefinisi.
 - **Contoh penerapan:** (1 + i)⁸ = ((1 + i)²)⁴ = (2i)⁴ = 16.
@@ -12642,7 +12642,7 @@
 - **Cakupan:** w adalah akar ke-n dari z jika wⁿ = z untuk n bilangan asli.
 - **Kedalaman:** Akar ketiga dari 1 adalah 1, ω, dan ω², dengan ω = −1/2 + (√3/2)i.
 - **Istilah dan definisi:** Setiap bilangan kompleks tak nol memiliki tepat n akar ke-n yang berbeda.
-- **Notasi:** n bilangan asli dan z bilangan kompleks.
+- **Notasi:** wⁿ = z dengan n ≥ 1 dan z ≠ 0 sebagai bentuk akar ke-n.
 - **Persamaan atau metode:** Tulis z dalam bentuk polar, lalu cari w dengan modulus dan argumen yang sesuai.
 - **Asumsi dan batas:** n bilangan asli dengan n ≥ 1, dan z bilangan kompleks yang akan dicari akarnya.
 - **Contoh penerapan:** Untuk z = 1, wⁿ = 1 memiliki n akar satuan.
@@ -13094,7 +13094,7 @@
 - **Cakupan:** Untuk θ = kπ, sin θ = 0 dan identitas sudut ganda memberi sin 2θ = 0.
 - **Kedalaman:** Untuk θ = π/2, cos π = cos²(π/2) − sin²(π/2) = 0 − 1 = −1.
 - **Istilah dan definisi:** Identitas tetap berlaku untuk setiap sudut real, termasuk sudut khusus.
-- **Notasi:** k bilangan bulat.
+- **Notasi:** k bilangan bulat yang menunjukkan kelipatan π pada sudut khusus.
 - **Persamaan atau metode:** Substitusikan nilai khusus ke rumus, lalu bandingkan dengan nilai langsung.
 - **Asumsi dan batas:** θ bilangan real, termasuk kelipatan π yang menghasilkan nilai sin nol.
 - **Contoh penerapan:** Untuk θ = π, sin 2π = 2 sin π cos π = 0.
@@ -13359,7 +13359,7 @@
 - **Cakupan:** x² + 1 tidak memiliki akar dalam Q, tetapi memiliki akar i di Q(i).
 - **Kedalaman:** Untuk x² − 2, akar √2 berada di Q(√2) tetapi tidak berada di Q.
 - **Istilah dan definisi:** Ekstensi memperluas medan dasar agar polinomial mendapat akar yang sebelumnya tidak ada.
-- **Notasi:** i menyatakan satuan imajiner dengan i² = −1.
+- **Notasi:** x² + 1 = 0 tidak memiliki akar di ℝ, tetapi memiliki akar ±i di ℂ.
 - **Persamaan atau metode:** Periksa apakah f(α) = 0 untuk α di ekstensi, lalu bandingkan dengan medan dasar.
 - **Asumsi dan batas:** Polinomial f berada di F[x] dan α berada di ekstensi K.
 - **Contoh penerapan:** Untuk f(x) = x² + 1 dan α = i, f(i) = −1 + 1 = 0.
@@ -14149,7 +14149,7 @@
 - **Asumsi dan batas:** f = x³ − 3x + 1 tak tereduksi atas Q dan memiliki tiga akar real.
 - **Contoh penerapan:** Untuk x = 2cos(2π/9), x³ − 3x = 2cos(2π/3) = −1, sehingga x³ − 3x + 1 = 0.
 - **Kesalahan umum:** Menganggap medan pemisah kubik selalu berderajat enam.
-- **Keterkaitan:** Bab 10 buku ini, Subbab B untuk diskriminan. Buku 14 Bab 11 untuk ekstensi siklotomik.
+- **Keterkaitan:** Subbab B di bab ini untuk diskriminan. Buku 14 Bab 11 untuk ekstensi siklotomik.
 
 </details>
 
