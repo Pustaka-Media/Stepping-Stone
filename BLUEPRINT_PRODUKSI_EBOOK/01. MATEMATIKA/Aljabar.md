@@ -24944,63 +24944,117 @@
 <details>
 <summary><strong>Buku 18: Aljabar Multilinear dan Tensor: Pemetaan Banyak Argumen</strong></summary>
 
-**Fokus:** Aljabar Multilinear dan Tensor — Pemetaan multilinear, bentuk bilinear/kuadratik, produk tensor, sifat universal, basis tensor, transformasi terinduksi, kontraksi, ruang dual, aljabar eksterior, aljabar simetris, dan koordinat tensor.
+**Fokus:** Aljabar Multilinear dan Tensor: memakai pemetaan banyak argumen untuk menyatakan bentuk bilinear, produk tensor, dan transformasi komponennya antar basis.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 07 untuk ruang vektor, basis, transformasi, dan ruang dual dasar. Produk tensor diperkenalkan melalui sifat universal sebelum konstruksi lanjut.
+**Posisi dalam seri:** Buku kedelapan belas cabang Aljabar, sesudah Buku 17. Dibangun di atas Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar. Buku 06 dipakai untuk matriks dan determinan, dan Buku 08 Bab 10 sebagai contoh matriks simetris.
 
-**Tujuan buku:** Mengembangkan konstruksi multilinear, tensor, eksterior, dan simetris beserta sifat universalnya.
+**Prasyarat:** Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar; Buku 06 untuk perkalian matriks, matriks identitas, dan determinan 2 × 2 dan 3 × 3.
 
-**Cakupan:** Pemetaan multilinear, bentuk bilinear/kuadratik, produk tensor, sifat universal, basis tensor, transformasi terinduksi, kontraksi, ruang dual, aljabar eksterior, aljabar simetris, dan koordinat tensor.
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 11 (pemetaan bilinear dan multilinear, bentuk bilinear dan kuadratik, matriks bentuk, produk tensor, sifat universal, rank, dimensi, transformasi terinduksi, kontraksi, dan ruang dual). Pengayaan: Bab 12 sampai Bab 14 (aljabar eksterior, aljabar simetris, dan koordinat tensor). Bab 15 untuk contoh pembuktian dan audit indeks.
 
-**Batas cakupan:** Geometri diferensial, tensor analitik, dan teori representasi lanjutan berada di luar cakupan.
+**Tujuan buku:** Menerapkan pemetaan multilinear dan produk tensor untuk menyatakan objek aljabar, menghitung dimensinya, dan mengubah komponennya antar basis.
 
-**Hasil belajar:** Membedakan pemetaan multilinear dan bentuk bilinear; merepresentasikan bentuk dengan matriks; menggunakan sifat universal produk tensor; menghitung dimensi tensor; membedakan konstruksi tensor, eksterior, dan simetris serta menerapkan perubahan basis.
+**Cakupan:** Pemetaan bilinear dan multilinear, bentuk bilinear dan kuadratik, matriks bentuk dan kongruensi, produk tensor dan sifat universalnya, rank tensor, dimensi dan basis produk tensor, transformasi terinduksi, kontraksi, ruang dual, aljabar eksterior dan simetris dasar, serta transformasi komponen tensor.
 
-**Pola evaluasi:** Nilai definisi multilinear, konstruksi tensor, contoh wedge/simetris, perubahan basis, dan pemeriksaan dimensi.
+**Batas cakupan:** Geometri diferensial, tensor analitik, dan teori representasi lanjutan berada di luar cakupan. Pembahasan dibatasi pada ruang vektor berdimensi hingga atas bilangan real atau kompleks.
+
+**Hasil belajar:** Membedakan pemetaan multilinear dan bentuk bilinear; merepresentasikan bentuk dengan matriks; menggunakan sifat universal produk tensor; menghitung rank dan dimensi tensor; membedakan konstruksi tensor, eksterior, dan simetris; serta menerapkan perubahan basis pada komponen tensor.
+
+**Pola evaluasi:** Nilai definisi multilinear, matriks bentuk dan kongruensinya, pembuktian sifat universal pada contoh konkret, perhitungan dimensi dan basis tensor, transformasi komponen, serta audit kesalahan indeks.
 
 <details>
 <summary><strong>Bab 1: Pemetaan bilinear dan multilinear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemetaan bilinear dan multilinear” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Pemetaan bilinear dan multilinear” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Fokus bab:** Bab ini memperkenalkan pemetaan yang linear di setiap argumen secara terpisah, dan membedakannya dari pemetaan linear biasa.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Pemetaan bilinear dan multilinear” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu pemetaan bilinear atau multilinear dan menjelaskan mengapa linearitas diuji per argumen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemetaan bilinear dan multilinear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas pemetaan dari ruang vektor atas medan F. Pemetaan bilinear pada ruang berdimensi hingga dengan matriks dibahas pada Bab 3 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemetaan bilinear dan multilinear</strong></summary>
+<summary><strong>A. Pemetaan linear di setiap argumen</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Pemetaan bilinear dan multilinear” dalam Aljabar Multilinear dan Tensor, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan pemetaan bilinear sebagai pemetaan yang linear di setiap dua argumen ketika argumen lain dijaga tetap.
+- **Cakupan:** Syarat linearitas pada argumen pertama dan kedua, contoh hasil kali skalar, dan contoh hasil kali titik pada R².
+- **Kedalaman:** Pembaca memeriksa dua aturan secara terpisah: f(u + v, w) = f(u, w) + f(v, w) dan f(cu, w) = c f(u, w), lalu aturan yang sama untuk argumen kedua.
+- **Istilah dan definisi:** Pemetaan f: V × W → U disebut bilinear bila f(·, w) linear untuk setiap w di W dan f(v, ·) linear untuk setiap v di V.
+- **Notasi:** V, W, dan U adalah ruang vektor atas medan F. f(v, w) menyatakan nilai pemetaan pada pasangan (v, w).
+- **Persamaan atau metode:** Periksa aturan penjumlahan dan perkalian skalar pada setiap argumen, dengan argumen lainnya dibiarkan tetap.
+- **Asumsi dan batas:** Pemetaan yang linear hanya pada satu argumen dan tidak pada argumen lain belum tentu bilinear.
+- **Contoh penerapan:** Pada R², f((x1, x2), (y1, y2)) = x1·y1 + x2·y2 adalah bilinear, karena linear di x dan di y ketika salah satunya tetap.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap f(v, w) = v·w + 1 bilinear, padahal konstanta 1 melanggar syarat f(0, w) = 0.
+- **Keterkaitan:** Konsep ini memakai aksioma ruang vektor dari Buku 07 Bab 2. Pemetaan linear satu argumen dibahas pada Buku 07 Bab 13.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemetaan bilinear dan multilinear</strong></summary>
+<summary><strong>B. Pemetaan multilinear dengan banyak argumen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemetaan bilinear dan multilinear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pemetaan bilinear dan multilinear</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pemetaan bilinear dan multilinear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemetaan bilinear dan multilinear</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemetaan bilinear dan multilinear” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperluas gagasan bilinear ke pemetaan dengan k argumen yang linear di setiap argumen secara terpisah.
+- **Cakupan:** Pemetaan k-linear, contoh determinan sebagai fungsi pada kolom matriks, dan contoh hasil kali tiga argumen.
+- **Kedalaman:** Pembaca melihat bahwa setiap argumen ditangani seperti pada kasus bilinear, sehingga pemeriksaan dilakukan satu per satu untuk setiap posisi.
+- **Istilah dan definisi:** Pemetaan k-linear f dari hasil kali Cartesius V1 × V2 × V3 sampai Vk ke U adalah linear di setiap Vi bila argumen lain tetap. Untuk k = 2 ini sama dengan bilinear.
+- **Notasi:** k menyatakan banyak argumen. Notasi V1 × V2 × V3 menyatakan hasil kali Cartesius dari tiga ruang vektor.
+- **Persamaan atau metode:** Untuk memeriksa k-linear, pilih posisi i, lalu periksa linearitas pada posisi itu dengan argumen lain dibiarkan tetap.
+- **Asumsi dan batas:** Ruang asal dapat berbeda untuk setiap argumen; ini berbeda dari pemetaan simetris yang memerlukan kesamaan antarargumen.
+- **Contoh penerapan:** Determinan matriks n × n dipandang sebagai fungsi n-linear pada kolomnya, sehingga kelinearan per kolom dapat diuji satu per satu.
+- **Kesalahan umum:** Kesalahan umum adalah menguji linearitas hanya pada argumen pertama, lalu menyimpulkan multilinearitas tanpa memeriksa posisi lain.
+- **Keterkaitan:** Penerapan ke determinan dibahas lagi pada Bab 12 buku ini, karena determinan adalah contoh alternan. Determinan matriks dipelajari di Buku 06 Bab 10.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemetaan bilinear dan multilinear</strong></summary>
+<summary><strong>C. Syarat nol dan sifat dasar pemetaan multilinear</strong></summary>
 
-**Brief:** Uji “Pemetaan bilinear dan multilinear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan sifat dasar pemetaan bilinear, seperti nilai nol bila salah satu argumen nol, dan kelinearan pada kombinasi linear.
+- **Cakupan:** Syarat f(0, w) = 0, f(v, 0) = 0, serta perluasan penjumlahan berhingga pada setiap argumen.
+- **Kedalaman:** Pembaca menurunkan f(0, w) = 0 dari f(0 + 0, w) = f(0, w) + f(0, w), lalu mengurangkan kedua ruas dengan f(0, w).
+- **Istilah dan definisi:** Nol vektor 0 pada V adalah elemen identitas penjumlahan. Akibatnya setiap pemetaan bilinear memetakan pasangan dengan nol ke nol.
+- **Notasi:** 0 menyatakan vektor nol pada ruang yang sesuai. Notasi ini tidak dibedakan dengan skalar nol kecuali dari konteks.
+- **Persamaan atau metode:** Gunakan aturan penjumlahan dan perkalian skalar untuk menurunkan sifat nol, lalu gunakan hasil itu pada perhitungan lanjut.
+- **Asumsi dan batas:** Sifat nol ini hanya memakai linearitas pada setiap argumen; ia tidak membuktikan bahwa pemetaan itu tidak nol.
+- **Contoh penerapan:** Pada pemetaan f(x, y) = x·y pada R, f(0, y) = 0 dan f(x, 0) = 0 terpenuhi, sesuai sifat dasar ini.
+- **Kesalahan umum:** Pembaca menyimpulkan bahwa f(0, w) = 1 untuk setiap w bila f(0, w) bernilai konstan, padahal sifat bilinear memaksa nilainya nol.
+- **Keterkaitan:** Sifat nol dipakai di Bab 4 buku ini ketika bentuk kuadratik ditentukan dari nilai pada satu vektor.
+
+</details>
+
+<details>
+<summary><strong>D. Pemetaan dari ruang tensor dan hubungan dengan bentuk</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa pemetaan bilinear dapat dipandang sebagai pemetaan linear dari ruang tensor, sebagai persiapan untuk Bab 6 buku ini.
+- **Cakupan:** Hubungan antara bilinear dan linear pada produk tensor, serta contoh pemetaan bilinear yang sama dengan satu pemetaan linear.
+- **Kedalaman:** Pembaca belum membangun produk tensor pada subbab ini; yang diperkenalkan hanya gagasan bahwa bilinear dapat diangkat menjadi linear.
+- **Istilah dan definisi:** Pemetaan bilinear b: V × W → U bersesuaian dengan pemetaan linear pada ruang tensor V ⊗ W, bila ruang itu tersedia.
+- **Notasi:** V ⊗ W menyatakan produk tensor V dan W. Notasi ini diperkenalkan lebih rinci pada Bab 5 buku ini.
+- **Persamaan atau metode:** Periksa bahwa setiap bilinear b menghasilkan satu pemetaan linear pada himpunan simple tensor, lalu perluas pada kombinasi berhingga.
+- **Asumsi dan batas:** Pengangkatan ini membutuhkan ruang tensor yang sudah didefinisikan dengan sifat universal; tanpa itu hubungan tersebut belum bermakna.
+- **Contoh penerapan:** Pada R² × R², pemetaan bilinear yang memberi nilai x·y dapat dinyatakan sebagai pemetaan linear dari R² ⊗ R² ke R.
+- **Kesalahan umum:** Kesalahan umum adalah menyebut setiap pemetaan dari V × W ke U sebagai linear, padahal linear mensyaratkan aditivitas pada pasangan.
+- **Keterkaitan:** Hubungan ini dibuktikan secara resmi pada Bab 6 buku ini melalui sifat universal produk tensor.
+
+</details>
+
+<details>
+<summary><strong>E. Contoh pemetaan multilinear pada ruang kecil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa beberapa contoh pemetaan multilinear pada ruang kecil, agar pembaca terbiasa dengan langkah pemeriksaan sebelum teori lanjut.
+- **Cakupan:** Contoh bilinear pada R², trilinear pada R³, dan pemetaan yang gagal multilinear karena memuat suku tidak homogen.
+- **Kedalaman:** Pembaca menguji setiap contoh pada setiap argumen, lalu mencatat apakah kelinearan berlaku untuk seluruh posisi.
+- **Istilah dan definisi:** Pemetaan trilinear f: V × V × V → U adalah linear di tiap argumen. Contoh tipikal adalah hasil kali tiga koordinat.
+- **Notasi:** Notasi f(x, y, z) menyatakan nilai pemetaan trilinear pada tiga argumen. Koordinat x1 menyatakan komponen pertama vektor x.
+- **Persamaan atau metode:** Untuk setiap contoh, hitung f(cx + dx', y, z) dan periksa bahwa hasilnya c f(x, y, z) + d f(x', y, z).
+- **Asumsi dan batas:** Contoh yang memuat konstanta tidak nol atau suku berderajat campuran tidak memenuhi definisi multilinear.
+- **Contoh penerapan:** Pada R³, f(x, y, z) = x1·y2·z3 adalah trilinear, sedangkan f(x, y, z) = x1·y2·z3 + 1 bukan trilinear.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa hanya contoh bernilai bilangan bulat, padahal pemeriksaan harus berlaku untuk skalar sembarang.
+- **Keterkaitan:** Contoh ini dipakai ulang di Bab 3 buku ini ketika bentuk bilinear dinyatakan dalam matriks.
 
 </details>
 
@@ -25009,44 +25063,94 @@
 <details>
 <summary><strong>Bab 2: Contoh bentuk bilinear pada ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh bentuk bilinear pada ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh bentuk bilinear pada ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Bab ini menyajikan bentuk bilinear pada ruang vektor berdimensi kecil, lalu menguji sifat simetri dan nondegenerasi pada contoh konkret.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Contoh bentuk bilinear pada ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat mengenali bentuk bilinear simetris, alternan, dan nondegenerat dari rumus atau matriksnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh bentuk bilinear pada ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi contoh pada R² dan R³. Matriks umum dan perubahan basis dibahas pada Bab 3 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh bentuk bilinear pada ruang vektor</strong></summary>
+<summary><strong>A. Bentuk bilinear pada R²</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Contoh bentuk bilinear pada ruang vektor” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyajikan bentuk bilinear pada R² melalui rumus koordinat, lalu memeriksa bahwa rumus itu linear di setiap argumen.
+- **Cakupan:** Rumus f(x, y) = x1 y1 + 2 x1 y2 − x2 y1 + 3 x2 y2 dan pemeriksaan syarat bilinear pada R².
+- **Kedalaman:** Pembaca memisahkan rumus menjadi suku-suku berderajat satu di x dan satu di y, lalu memastikan tiap suku linear.
+- **Istilah dan definisi:** Bentuk bilinear pada R² adalah pemetaan f: R² × R² → R yang linear di kedua argumen. Rumusnya selalu berbentuk jumlah hasil kali koordinat.
+- **Notasi:** x = (x1, x2) dan y = (y1, y2) menyatakan dua vektor di R². Koefisien pada rumus dapat dibaca sebagai entri matriks bentuk.
+- **Persamaan atau metode:** Kumpulkan koefisien setiap pasangan (xi, yj), lalu verifikasi dengan substitusi vektor sederhana seperti e1 dan e2.
+- **Asumsi dan batas:** Bentuk ini tidak simetris, karena koefisien pada x1 y2 dan x2 y1 berbeda; sifat simetri harus diperiksa terpisah.
+- **Contoh penerapan:** Untuk f di atas, f(e1, e2) = 2 dan f(e2, e1) = −1, sehingga f(e1, e2) ≠ f(e2, e1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap rumus polinomial derajat dua di x dan y adalah bilinear, padahal suku x1² tidak bilinear.
+- **Keterkaitan:** Rumus ini dinyatakan dalam matriks pada Bab 3 buku ini. Konsep vektor koordinat dari Buku 07 Bab 9 dipakai di sini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh bentuk bilinear pada ruang vektor</strong></summary>
+<summary><strong>B. Bentuk bilinear simetris</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh bentuk bilinear pada ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh bentuk bilinear pada ruang vektor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh bentuk bilinear pada ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh bentuk bilinear pada ruang vektor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh bentuk bilinear pada ruang vektor” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan bentuk bilinear simetris sebagai bentuk dengan f(x, y) = f(y, x) untuk setiap x dan y.
+- **Cakupan:** Syarat simetri, contoh hasil kali titik pada R³, dan pemeriksaan bentuk simetris dari matriksnya.
+- **Kedalaman:** Pembaca memeriksa f(x, y) dan f(y, x) untuk pasangan umum, lalu menyamakan koefisien pada suku x_i y_j dan x_j y_i.
+- **Istilah dan definisi:** Bentuk f simetris bila f(x, y) = f(y, x). Matriks A dari bentuk simetris memenuhi Aᵀ = A.
+- **Notasi:** Aᵀ menyatakan transpos matriks A. Simetri bentuk diuji dari kesamaan entri aij = aji.
+- **Persamaan atau metode:** Hitung entri matriks, lalu periksa apakah aij = aji untuk setiap pasangan i dan j.
+- **Asumsi dan batas:** Simetri bergantung pada pilihan basis; namun sifat simetri tetap dipertahankan oleh perubahan basis, seperti dibahas di Bab 3 buku ini.
+- **Contoh penerapan:** Hasil kali titik x·y = x1 y1 + x2 y2 pada R² simetris, karena x1 y1 = y1 x1 dan x2 y2 = y2 x2.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan simetri hanya dari bentuk matriks yang tampak rapi, tanpa memeriksa entri di luar diagonal.
+- **Keterkaitan:** Bentuk simetris dipakai ulang pada Bab 4 buku ini untuk bentuk kuadratik dan polarisasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh bentuk bilinear pada ruang vektor</strong></summary>
+<summary><strong>C. Bentuk bilinear alternan</strong></summary>
 
-**Brief:** Uji “Contoh bentuk bilinear pada ruang vektor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan bentuk alternan sebagai bentuk yang bernilai nol pada pasangan sama, dan menurunkan sifat antisimetrinya.
+- **Cakupan:** Syarat f(v, v) = 0, akibat f(x, y) = −f(y, x), dan contoh determinan dua vektor di R².
+- **Kedalaman:** Pembaca menurunkan antisimetri dari f(v + w, v + w) = 0, lalu menguraikan hasilnya menjadi f(v, w) + f(w, v) = 0.
+- **Istilah dan definisi:** Bentuk f alternan bila f(v, v) = 0 untuk setiap v. Dari sini diperoleh f(v, w) = −f(w, v).
+- **Notasi:** Bentuk alternan selalu antisimetris. Pada R², det(x, y) = x1 y2 − x2 y1 adalah contoh alternan.
+- **Persamaan atau metode:** Periksa f(v, v) = 0 untuk setiap v dengan substitusi langsung, lalu gunakan ekspansi f(v + w, v + w) untuk antisimetri.
+- **Asumsi dan batas:** Syarat f(v, v) = 0 lebih kuat daripada antisimetri pada medan karakteristik 2; pada subbab ini medan diasumsikan karakteristik nol.
+- **Contoh penerapan:** Pada R², det((1, 0), (0, 1)) = 1 dan det((0, 1), (1, 0)) = −1, sesuai sifat antisimetri.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan antisimetri dengan alternan, padahal antisimetri tidak selalu menjamin f(v, v) = 0 pada karakteristik 2.
+- **Keterkaitan:** Bentuk alternan dibahas lebih luas di Bab 12 buku ini sebagai dasar aljabar eksterior.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk nondegenerat dan radikal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan radikal bentuk bilinear dan menentukan kapan bentuk disebut nondegenerat.
+- **Cakupan:** Radikal {v : f(v, w) = 0 untuk setiap w}, kriteria nondegenerat, dan contoh pada R² dengan matriks singular.
+- **Kedalaman:** Pembaca memeriksa apakah ada v tak nol yang membuat f(v, ·) nol; bila ada, radikal tidak trivial dan bentuk degenerat.
+- **Istilah dan definisi:** Radikal bentuk f adalah {v ∈ V : f(v, w) = 0 untuk semua w ∈ V}. Bentuk nondegenerat bila radikalnya {0}.
+- **Notasi:** rad(f) menyatakan radikal bentuk f. Dalam matriks, bentuk nondegenerat bila determinan matriksnya tidak nol.
+- **Persamaan atau metode:** Hitung determinan matriks bentuk; bila nol, cari vektor tak nol di ruang null matriks sebagai anggota radikal.
+- **Asumsi dan batas:** Kriteria determinan hanya berlaku untuk ruang berdimensi hingga; pada ruang tak hingga, definisi radikal yang dipakai.
+- **Contoh penerapan:** Untuk matriks [[1, 2], [2, 4]], determinannya nol, dan vektor (2, −1) berada di radikal bentuk.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan nondegenerat hanya dari adanya entri tak nol, padahal determinan atau radikal yang menentukan.
+- **Keterkaitan:** Konsep radikal dihubungkan dengan ruang null pada Buku 07 Bab 10. Kriteria ini dipakai di Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada bentuk bilinear</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat bentuk bilinear diperiksa hanya dari rumusnya, tanpa menguji linearitas dan sifat simetri.
+- **Cakupan:** Kesalahan menganggap polinomial sebagai bilinear, kesalahan menyimpulkan simetri, dan kesalahan menyimpulkan nondegenerasi.
+- **Kedalaman:** Pembaca menguji rumus pada vektor sederhana untuk melihat apakah linear di setiap argumen, lalu menguji simetri pada pasangan yang sama.
+- **Istilah dan definisi:** Kontra contoh linearitas adalah pasangan vektor dan skalar yang melanggar aturan linear. Kontra contoh simetri adalah pasangan dengan nilai berbeda.
+- **Notasi:** f(x, y) menyatakan nilai bentuk. Tanda ≠ dipakai bila dua nilai berbeda, dan 0 menyatakan nilai nol.
+- **Persamaan atau metode:** Periksa tiga hal berurutan: linearitas argumen pertama, linearitas argumen kedua, lalu simetri atau alternan bila diminta.
+- **Asumsi dan batas:** Pemeriksaan ini tidak membuktikan nondegenerasi; untuk itu diperlukan determinan atau radikal dari subbab D bab ini.
+- **Contoh penerapan:** Rumus f(x, y) = x1 y1 + 1 gagal bilinear karena f(0, y) = 1 ≠ 0, sehingga rumus ini bukan bentuk bilinear.
+- **Kesalahan umum:** Kesalahan umum adalah menyebut bentuk tak simetris sebagai tidak bilinear, padahal simetri bukan syarat bilinear.
+- **Keterkaitan:** Kesalahan linearitas ini juga dibahas di Bab 1 buku ini. Matriks bentuk untuk memeriksa simetri dibahas di Bab 3 buku ini.
 
 </details>
 
@@ -25055,44 +25159,94 @@
 <details>
 <summary><strong>Bab 3: Matriks bentuk bilinear dan perubahan basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks bentuk bilinear dan perubahan basis” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks bentuk bilinear dan perubahan basis” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Bab ini menyatakan bentuk bilinear dalam matriks terhadap basis, lalu menunjukkan bagaimana matriks itu berubah ketika basis diganti.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks bentuk bilinear dan perubahan basis” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Setelah bab ini, pembaca dapat menulis matriks bentuk bilinear dari rumus, menghitung matriks baru setelah perubahan basis, dan memeriksa invariansi rank.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Matriks bentuk bilinear dan perubahan basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas ruang berdimensi hingga dengan basis terurut. Kongruensi bentuk dalam kasus medan khusus dibahas pada bab lanjut.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Matriks bentuk bilinear dan perubahan basis</strong></summary>
+<summary><strong>A. Matriks bentuk terhadap basis</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Matriks bentuk bilinear dan perubahan basis” pada Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan matriks A dengan entri aij = f(ei, ej) terhadap basis tertentu, lalu menyatakan f(x, y) = xᵀ A y.
+- **Cakupan:** Definisi matriks bentuk, pemeriksaan rumus f(x, y) = xᵀ A y, dan contoh pada R² dengan basis standar.
+- **Kedalaman:** Pembaca menghitung nilai f pada pasangan basis, menyusunnya menjadi matriks, lalu menguji hasilnya pada vektor umum.
+- **Istilah dan definisi:** Jika [x]_B dan [y]_B adalah koordinat vektor terhadap basis B, maka f(x, y) = [x]_Bᵀ A [y]_B dengan A = [f(bi, bj)].
+- **Notasi:** [x]_B menyatakan vektor koordinat x terhadap basis B. A menyatakan matriks bentuk f terhadap B.
+- **Persamaan atau metode:** Hitung aij = f(bi, bj) untuk setiap pasangan basis, lalu tulis x dan y dalam koordinat dan kalikan matriks.
+- **Asumsi dan batas:** Matriks A bergantung pada basis yang dipilih; untuk basis berbeda, matriksnya berubah seperti dijelaskan pada subbab B.
+- **Contoh penerapan:** Untuk f(x, y) = x1 y1 + 2 x1 y2 − x2 y1 + 3 x2 y2 dan basis standar, A = [[1, 2], [−1, 3]].
+- **Kesalahan umum:** Kesalahan umum adalah menulis aij = f(bj, bi), sehingga matriksnya menjadi transpos dari matriks yang benar.
+- **Keterkaitan:** Koordinat vektor terhadap basis dibahas pada Buku 07 Bab 9. Bentuk matriks ini dipakai pada Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Matriks bentuk bilinear dan perubahan basis</strong></summary>
+<summary><strong>B. Perubahan basis dan kongruensi matriks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks bentuk bilinear dan perubahan basis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Matriks bentuk bilinear dan perubahan basis</strong></summary>
-
-**Brief:** Susun alur metode untuk “Matriks bentuk bilinear dan perubahan basis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Matriks bentuk bilinear dan perubahan basis</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Matriks bentuk bilinear dan perubahan basis” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan rumus matriks baru A′ = PᵀAP ketika basis diganti dengan matriks transisi P.
+- **Cakupan:** Matriks transisi P, rumus kongruensi A′ = PᵀAP, dan contoh dengan basis baru pada R².
+- **Kedalaman:** Pembaca menulis [x]_B = P [x]_B′, lalu menggantikannya ke rumus f(x, y) = [x]_Bᵀ A [y]_B untuk memperoleh A′.
+- **Istilah dan definisi:** P adalah matriks transisi dari basis B′ ke basis B, sehingga [x]_B = P [x]_B′. A′ = PᵀAP adalah matriks f terhadap B′.
+- **Notasi:** P menyatakan matriks transisi antarbasis. Pᵀ menyatakan transpos P, dan kongruensi berarti A′ = PᵀAP untuk P invertibel.
+- **Persamaan atau metode:** Substitusi [x]_B = P [x]_B′ dan [y]_B = P [y]_B′ ke dalam f(x, y), lalu kelompokkan menjadi bentuk [x]_B′ᵀ (PᵀAP) [y]_B′.
+- **Asumsi dan batas:** Rumus kongruensi hanya berlaku bila P invertibel; basis baru harus memiliki jumlah vektor yang sama dengan basis lama.
+- **Contoh penerapan:** Dengan P = [[1, 1], [0, 1]], matriks A = [[1, 2], [−1, 3]] berubah menjadi A′ = [[1, 3], [0, 5]] sesuai hitungan kongruensi.
+- **Kesalahan umum:** Kesalahan umum adalah menulis A′ = P⁻¹AP, rumus untuk operator linear, padahal bentuk bilinear memakai PᵀAP.
+- **Keterkaitan:** Matriks transisi dibahas pada Buku 07 Bab 15. Kongruensi ini menjadi dasar klasifikasi bentuk pada Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Matriks bentuk bilinear dan perubahan basis</strong></summary>
+<summary><strong>C. Rank bentuk bilinear sebagai invarian</strong></summary>
 
-**Brief:** Uji “Matriks bentuk bilinear dan perubahan basis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa rank matriks bentuk bilinear tidak berubah ketika basis diganti, sehingga rank adalah invarian bentuk.
+- **Cakupan:** Rank A dan rank A′ = PᵀAP sama, karena P invertibel, serta akibatnya untuk nondegenerasi.
+- **Kedalaman:** Pembaca memakai fakta bahwa perkalian dengan matriks invertibel mempertahankan rank, sehingga rank PᵀAP sama dengan rank A.
+- **Istilah dan definisi:** Rank bentuk f didefinisikan sebagai rank matriks A terhadap sebarang basis. Nilai ini tidak bergantung pada basis.
+- **Notasi:** rank(A) menyatakan rank matriks A. Sifat nondegenerat setara dengan rank A sama dengan dimensi ruang.
+- **Persamaan atau metode:** Tunjukkan rank PᵀAP ≥ rank(A) dan rank A ≥ rank(PᵀAP) dengan mengalikan dengan P dan P⁻¹, lalu simpulkan kesamaan.
+- **Asumsi dan batas:** Invarian ini hanya mengukur derajat degenerasi; ia tidak menentukan sepenuhnya kelas kongruensi bentuk.
+- **Contoh penerapan:** Untuk bentuk dengan matriks [[1, 2], [2, 4]], rank adalah 1 pada basis standar dan tetap 1 pada setiap basis lain.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap rank dua bentuk sama berarti bentuk itu kongruen, padahal rank hanya invarian parsial.
+- **Keterkaitan:** Invarian rank dipakai pada Bab 4 buku ini untuk membandingkan bentuk kuadratik. Rank matriks dibahas di Buku 07 Bab 12.
+
+</details>
+
+<details>
+<summary><strong>D. Matriks bentuk pada ruang dengan basis baku</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyajikan matriks bentuk untuk basis baku di R^n, sebagai kasus paling sering dipakai dalam perhitungan.
+- **Cakupan:** Basis baku e1 sampai en, entri aij = f(ei, ej), dan contoh hasil kali titik dan bentuk bukan simetris.
+- **Kedalaman:** Pembaca membaca matriks langsung dari koefisien rumus, karena entri aij adalah koefisien suku xi yj.
+- **Istilah dan definisi:** Basis baku R^n adalah himpunan {ei : i = 1 sampai n}, dengan ei memiliki 1 pada posisi i dan 0 di tempat lain.
+- **Notasi:** ei menyatakan vektor baku ke-i. Entri aij menyatakan koefisien suku xi yj dalam rumus bentuk.
+- **Persamaan atau metode:** Tulis rumus f sebagai jumlah aij xi yj, lalu baca aij sebagai matriks n × n dengan indeks baris i dan kolom j.
+- **Asumsi dan batas:** Cara membaca matriks dari koefisien hanya berlaku bila rumus sudah dinyatakan dalam bentuk xi yj, tanpa suku lain.
+- **Contoh penerapan:** Hasil kali titik pada R³ memiliki matriks identitas 3 × 3 terhadap basis baku.
+- **Kesalahan umum:** Kesalahan umum adalah membaca koefisien suku xi yj sebagai aji, padahal indeks baris harus mengikuti x dan kolom mengikuti y.
+- **Keterkaitan:** Matriks identitas dibahas pada Buku 06 Bab 5. Penerapannya pada bentuk bilinear dijelaskan di Bab 2 subbab B buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada matriks bentuk</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan indeks dan urutan basis saat matriks bentuk dihitung atau dipakai dalam kongruensi.
+- **Cakupan:** Kesalahan urutan indeks aij, kesalahan memakai P⁻¹AP alih-alih PᵀAP, dan kesalahan urutan basis.
+- **Kedalaman:** Pembaca menguji f(e1, e2) dan f(e2, e1) pada rumus untuk memastikan urutan indeks, lalu menyesuaikan entri matriks.
+- **Istilah dan definisi:** Urutan basis adalah susunan vektor basis yang menentukan urutan baris dan kolom matriks bentuk.
+- **Notasi:** aij menyatakan entri baris i kolom j. PᵀAP menyatakan kongruensi dengan P sebagai matriks transisi yang invertibel.
+- **Persamaan atau metode:** Hitung Pᵀ terlebih dahulu, lalu kalikan dengan A dan P berurutan, dan periksa hasil dengan substitusi vektor sederhana.
+- **Asumsi dan batas:** Rumus kongruensi PᵀAP berlaku untuk bentuk bilinear; rumus operator P⁻¹AP tidak dapat dipakai untuk bentuk ini.
+- **Contoh penerapan:** Dengan P = [[1, 1], [0, 1]] dan A = [[1, 2], [−1, 3]], hasil PᵀAP = [[1, 3], [0, 5]], bukan P⁻¹AP.
+- **Kesalahan umum:** Kesalahan umum adalah menukar baris dan kolom matriks bentuk tanpa mengubah urutan basis, sehingga matriks menjadi transpos yang keliru.
+- **Keterkaitan:** Rumus kongruensi ini dibedakan dari rumus operator pada Buku 07 Bab 15. Dasar matriks bentuk dipakai di Bab 4 buku ini.
 
 </details>
 
@@ -25101,44 +25255,94 @@
 <details>
 <summary><strong>Bab 4: Bentuk kuadratik dan polarisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk kuadratik dan polarisasi” sebagai keterampilan terukur: pembaca harus menghitung “Bentuk kuadratik dan polarisasi” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Bab ini mengaitkan bentuk kuadratik q(x) = f(x, x) dengan bentuk bilinear simetris, dan menunjukkan bagaimana bentuk bilinear dipulihkan dari q.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Bentuk kuadratik dan polarisasi” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung bentuk kuadratik dari matriks, memulihkan bentuk bilinear simetris dengan identitas polarisasi, dan menjelaskan syarat karakteristik medan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk kuadratik dan polarisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini mengasumsikan karakteristik medan bukan 2 saat memakai identitas polarisasi. Kasus karakteristik 2 hanya disebut sebagai peringatan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk kuadratik dan polarisasi</strong></summary>
+<summary><strong>A. Bentuk kuadratik dari bentuk bilinear</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Bentuk kuadratik dan polarisasi” dalam Aljabar Multilinear dan Tensor dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan bentuk kuadratik q(x) = f(x, x) dari bentuk bilinear f, dan menunjukkan bahwa q(cx) = c² q(x).
+- **Cakupan:** Definisi q, pemeriksaan homogenitas derajat dua, dan contoh q(x1, x2) = x1² − 4 x1 x2 + x2².
+- **Kedalaman:** Pembaca menghitung q dengan substitusi y = x ke dalam rumus f, lalu menyederhanakan suku sejenis menjadi polinomial homogen derajat dua.
+- **Istilah dan definisi:** Bentuk kuadratik q: V → F adalah fungsi dengan q(x) = f(x, x) untuk bentuk bilinear f. Ia homogen derajat dua.
+- **Notasi:** q(x) menyatakan nilai bentuk kuadratik pada x. Homogen derajat dua berarti q(cx) = c² q(x) untuk setiap skalar c.
+- **Persamaan atau metode:** Substitusi x untuk kedua argumen f, kumpulkan suku sejenis, lalu periksa bahwa hasilnya polinomial homogen derajat dua.
+- **Asumsi dan batas:** Bentuk kuadratik hanya menyimpan informasi simetris dari f; bagian alternan tidak tampak dalam q.
+- **Contoh penerapan:** Untuk f(x, y) = x1 y1 + 2 x1 y2 − x2 y1 + 3 x2 y2, bentuk kuadratiknya q(x) = x1² + x1 x2 + 3 x2².
+- **Kesalahan umum:** Kesalahan umum adalah menganggap q(x) = f(x, x) selalu menentukan f sepenuhnya, padahal bentuk bilinear tak simetris tidak dipulihkan dari q.
+- **Keterkaitan:** Rumus homogenitas dipakai ulang di Bab 13 buku ini untuk polinomial homogen.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk kuadratik dan polarisasi</strong></summary>
+<summary><strong>B. Identitas polarisasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk kuadratik dan polarisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bentuk kuadratik dan polarisasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bentuk kuadratik dan polarisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk kuadratik dan polarisasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk kuadratik dan polarisasi” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan identitas polarisasi yang memulihkan bentuk bilinear simetris dari bentuk kuadratiknya.
+- **Cakupan:** Rumus f(x, y) = (q(x + y) − q(x) − q(y)) / 2, pembuktiannya, dan contoh pada R².
+- **Kedalaman:** Pembaca menghitung q(x + y) dengan ekspansi bilinear, lalu melihat bahwa suku f(x, y) dan f(y, x) muncul bersama.
+- **Istilah dan definisi:** Untuk bentuk bilinear simetris f dan karakteristik medan tidak 2, f(x, y) = (q(x + y) − q(x) − q(y)) / 2 berlaku untuk setiap x dan y.
+- **Notasi:** Identitas ini disebut polarisasi. Notasi q(x + y) menyatakan nilai bentuk kuadratik pada jumlah dua vektor.
+- **Persamaan atau metode:** Ekspansi q(x + y) = f(x, x) + f(x, y) + f(y, x) + f(y, y), lalu gunakan simetri untuk menyederhanakan hasilnya.
+- **Asumsi dan batas:** Pembagian dengan 2 membutuhkan 2 ≠ 0 di medan; pada medan karakteristik 2 identitas ini tidak berlaku.
+- **Contoh penerapan:** Pada R², q(x) = x1² − 4 x1 x2 + x2² menghasilkan bentuk simetris dengan entri −2 di luar diagonal.
+- **Kesalahan umum:** Kesalahan umum adalah lupa membagi dengan 2, sehingga bentuk yang dipulihkan menjadi dua kali bentuk yang benar.
+- **Keterkaitan:** Identitas polarisasi memakai bentuk simetris dari subbab B Bab 2 buku ini sebagai asumsi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk kuadratik dan polarisasi</strong></summary>
+<summary><strong>C. Bentuk kuadratik dari matriks simetris</strong></summary>
 
-**Brief:** Uji “Bentuk kuadratik dan polarisasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bentuk kuadratik dengan matriks simetris A sebagai q(x) = xᵀ A x, dan menurunkan entri-entrinya.
+- **Cakupan:** Rumus q(x) = xᵀ A x, entri diagonal dan entri luar diagonal, serta contoh matriks simetris 2 × 2.
+- **Kedalaman:** Pembaca mengalikan xᵀ A x dan mengumpulkan koefisien: entri aii menjadi koefisien xi², dan 2 aij menjadi koefisien xi xj.
+- **Istilah dan definisi:** Jika A simetris, maka q(x) = Σ aii xi² + 2 Σ_{i<j} aij xi xj. A disebut matriks bentuk kuadratik.
+- **Notasi:** xᵀ A x menyatakan hasil perkalian baris-matriks-kolom. Σ menyatakan penjumlahan atas indeks.
+- **Persamaan atau metode:** Hitung xᵀ A x untuk x umum, lalu cocokkan koefisien setiap suku dengan entri matriks.
+- **Asumsi dan batas:** Matriks A pada rumus ini harus simetris; untuk matriks tak simetris, hanya bagian simetrisnya yang menentukan q.
+- **Contoh penerapan:** Untuk A = [[1, −2], [−2, 1]], q(x) = x1² − 4 x1 x2 + x2², sesuai koefisien suku silang −4 = 2·(−2).
+- **Kesalahan umum:** Kesalahan umum adalah menulis koefisien suku silang sebagai aij, bukan 2 aij, sehingga koefisien campuran menjadi setengah.
+- **Keterkaitan:** Matriks simetris dan diagonalisasinya dibahas lebih lanjut di Buku 08 Bab 10, dengan konsep nilai eigen.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk kuadratik definit dan semidefinit</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengklasifikasikan bentuk kuadratik sebagai positif definit, negatif definit, atau tak definit menurut tanda nilainya.
+- **Cakupan:** Syarat positif definit q(x) > 0 untuk x ≠ 0, syarat negatif definit, dan contoh bentuk tak definit pada R².
+- **Kedalaman:** Pembaca memeriksa tanda q pada beberapa vektor, lalu menyimpulkan apakah tanda itu sama untuk semua x tak nol.
+- **Istilah dan definisi:** q positif definit bila q(x) > 0 untuk setiap x ≠ 0. q tak definit bila q mengambil nilai positif dan negatif.
+- **Notasi:** Tanda q(x) menyatakan kelas nilai bentuk pada vektor tertentu. Definit menyatakan tanda konstan pada semua x tak nol.
+- **Persamaan atau metode:** Uji beberapa vektor sederhana untuk melihat tanda; bila ada pasangan dengan tanda berbeda, bentuk itu tak definit.
+- **Asumsi dan batas:** Klasifikasi definit membutuhkan pembuktian untuk semua x, bukan hanya beberapa contoh; contoh negatif cukup untuk menolak definit.
+- **Contoh penerapan:** Untuk q(x) = x1² − 4 x1 x2 + x2², q(1, 0) = 1 dan q(0, 1) = 1, tetapi q(2, 1) = −3, sehingga q tak definit.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan definit dari beberapa contoh positif saja, padahal satu nilai negatif sudah cukup untuk menolaknya.
+- **Keterkaitan:** Klasifikasi ini dihubungkan dengan rank pada Bab 3 subbab C buku ini. Tanda nilai eigen dibahas di Buku 08 Bab 10.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada bentuk kuadratik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat bentuk kuadratik dihitung dari matriks tak simetris atau saat koefisien suku silang dibaca salah.
+- **Cakupan:** Kesalahan koefisien silang, kesalahan memakai matriks tak simetris, dan kesalahan tanda pada klasifikasi definit.
+- **Kedalaman:** Pembaca menghitung xᵀAx untuk vektor umum dan membandingkan koefisien suku silang dengan 2 aij, lalu menguji tanda pada beberapa vektor.
+- **Istilah dan definisi:** Matriks tak simetris memberi bentuk kuadratik yang sama dengan matriks simetris (A + Aᵀ)/2, karena xᵀAx = xᵀ((A + Aᵀ)/2)x.
+- **Notasi:** (A + Aᵀ)/2 menyatakan bagian simetris dari A. q(x) menyatakan nilai bentuk kuadratik pada x.
+- **Persamaan atau metode:** Ganti A dengan (A + Aᵀ)/2 sebelum membaca koefisien silang, lalu cocokkan koefisien xi xj dengan 2 aij.
+- **Asumsi dan batas:** Kesimpulan tanda definit hanya sah bila semua vektor tak nol diperiksa, atau bila tanda sudah dibuktikan secara umum.
+- **Contoh penerapan:** Untuk A = [[1, 2], [−1, 3]], bagian simetrisnya [[1, 1/2], [1/2, 3]] memberi q(x) = x1² + x1 x2 + 3 x2², sama dengan subbab A.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung q dari matriks tak simetris tanpa mengganti dengan bagian simetrisnya, lalu membaca koefisien silang keliru.
+- **Keterkaitan:** Bagian simetris dan nilai eigen dibahas pada Buku 08 Bab 10. Bentuk kuadratik ini dipakai ulang di Bab 14 buku ini.
 
 </details>
 
@@ -25147,44 +25351,94 @@
 <details>
 <summary><strong>Bab 5: Produk tensor ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Produk tensor ruang vektor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Produk tensor ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini membangun produk tensor V ⊗ W sebagai ruang vektor yang memuat hasil kali v ⊗ w, dengan pembagian ruang bilinear menjadi pemetaan linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Produk tensor ruang vektor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat membangun produk tensor dengan basis dan menjelaskan mengapa v ⊗ w bersifat bilinear.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Produk tensor ruang vektor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas produk tensor dua ruang vektor. Sifat universal dibahas pada Bab 6 buku ini, dan produk lebih dari dua ruang diperkenalkan pada Bab 8 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Produk tensor ruang vektor</strong></summary>
+<summary><strong>A. Konstruksi produk tensor melalui basis</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Produk tensor ruang vektor” dalam Aljabar Multilinear dan Tensor; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Mendefinisikan V ⊗ W sebagai ruang vektor dengan basis {ei ⊗ fj}, untuk basis {ei} pada V dan {fj} pada W.
+- **Cakupan:** Basis produk tensor, penamaan simbol ei ⊗ fj, dan contoh dimensi untuk R² ⊗ R³.
+- **Kedalaman:** Pembaca menyusun pasangan basis (ei, fj), lalu menganggapnya basis ruang baru tanpa bergantung pada pilihan basis awal.
+- **Istilah dan definisi:** Produk tensor V ⊗ W adalah ruang vektor dengan basis {ei ⊗ fj : i, j}. Simbol ⊗ menyatakan pasangan basis yang diberi indeks ganda.
+- **Notasi:** ⊗ menyatakan operasi produk tensor. ei ⊗ fj menyatakan elemen basis yang dibentuk dari pasangan ei dan fj.
+- **Persamaan atau metode:** Hitung banyak pasangan (i, j), yaitu dim V × dim W, lalu tuliskan setiap pasangan sebagai elemen basis.
+- **Asumsi dan batas:** Konstruksi berdasarkan basis ini hanya memberi definisi resmi setelah dibuktikan bahwa ia tidak bergantung pada basis; pembuktian itu ada di Bab 6 buku ini.
+- **Contoh penerapan:** Untuk R² ⊗ R³, basisnya terdiri atas enam elemen e_i ⊗ f_j, sehingga dimensinya 6.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap elemen V ⊗ W berbentuk v ⊗ w, padahal jumlah berhingga dari simple tensor juga termasuk.
+- **Keterkaitan:** Dimensi produk tensor dibahas lagi di Bab 8 buku ini. Basis ruang vektor dari Buku 07 Bab 7 menjadi dasar konstruksi ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Produk tensor ruang vektor</strong></summary>
+<summary><strong>B. Hasil kali sederhana v ⊗ w</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Produk tensor ruang vektor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Produk tensor ruang vektor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Produk tensor ruang vektor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Produk tensor ruang vektor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Produk tensor ruang vektor” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan v ⊗ w sebagai elemen V ⊗ W dan menunjukkan bahwa pemetaan (v, w) ↦ v ⊗ w bilinear.
+- **Cakupan:** Definisi simple tensor v ⊗ w, linearitas pada setiap argumen, dan contoh v = e1 + e2, w = f1.
+- **Kedalaman:** Pembaca menguraikan v dan w ke dalam basis, lalu menghitung v ⊗ w sebagai jumlah hasil kali pasangan basis yang sesuai.
+- **Istilah dan definisi:** Untuk v ∈ V dan w ∈ W, simple tensor v ⊗ w adalah elemen V ⊗ W. Pemetaan (v, w) ↦ v ⊗ w bilinear.
+- **Notasi:** v ⊗ w menyatakan hasil kali sederhana dua vektor. Simple tensor tidak selalu sama dengan jumlah tensor lain.
+- **Persamaan atau metode:** Uraikan v = Σ ai ei dan w = Σ bj fj, lalu tulis v ⊗ w = Σ ai bj (ei ⊗ fj).
+- **Asumsi dan batas:** Simple tensor nol bila salah satu argumennya nol; tidak setiap elemen V ⊗ W berbentuk simple tensor.
+- **Contoh penerapan:** Untuk v = e1 + e2 dan w = f1, v ⊗ w = e1 ⊗ f1 + e2 ⊗ f1, dengan dua suku pada basis.
+- **Kesalahan umum:** Kesalahan umum adalah menulis v ⊗ w sebagai v·w, padahal hasil produk tensor bukan skalar kecuali V atau W berdimensi nol.
+- **Keterkaitan:** Sifat bilinear simple tensor dipakai di Bab 6 buku ini untuk membuktikan sifat universal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Produk tensor ruang vektor</strong></summary>
+<summary><strong>C. Ruang tensor sebagai ruang vektor</strong></summary>
 
-**Brief:** Uji “Produk tensor ruang vektor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa V ⊗ W memiliki struktur ruang vektor, dengan penjumlahan dan perkalian skalar dari basis.
+- **Cakupan:** Penjumlahan elemen tensor, perkalian skalar, dan pemeriksaan aksioma ruang vektor pada koordinat basis.
+- **Kedalaman:** Pembaca menyamakan koordinat terhadap basis {ei ⊗ fj}, lalu memakai operasi koordinat untuk memeriksa aksioma.
+- **Istilah dan definisi:** Elemen V ⊗ W adalah kombinasi linear berhingga dari basis ei ⊗ fj. Penjumlahan dan skalar bekerja pada koefisien.
+- **Notasi:** Koefisien tensor t = Σ tij (ei ⊗ fj) dibaca sebagai matriks tij berukuran dim V × dim W.
+- **Persamaan atau metode:** Periksa aksioma penjumlahan dan skalar pada koefisien tij, karena operasi pada tensor adalah operasi pada matriks koefisien.
+- **Asumsi dan batas:** Struktur vektor ini bergantung pada pilihan basis; ketidakbergantungan pada basis dibuktikan di Bab 6 buku ini.
+- **Contoh penerapan:** Dua tensor e1 ⊗ f1 dan e2 ⊗ f2 dijumlahkan menjadi elemen dengan koefisien 1 di dua posisi diagonal.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan simple tensor dengan menjumlahkan vektor pertamanya saja, padahal penjumlahan tensor tidak demikian.
+- **Keterkaitan:** Ruang koefisien ini dipakai ulang pada Bab 8 buku ini untuk basis tensor dan dimensinya.
+
+</details>
+
+<details>
+<summary><strong>D. Produk tensor dan matriks koefisien</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghubungkan tensor di V ⊗ W dengan matriks koefisien terhadap basis, sebagai cara praktis menghitung tensor.
+- **Cakupan:** Matriks T = [tij], hubungan antara tensor dan matriks, serta contoh pada R² ⊗ R².
+- **Kedalaman:** Pembaca menyusun koefisien tensor dalam matriks, lalu melihat bahwa simple tensor v ⊗ w menghasilkan matriks rank satu.
+- **Istilah dan definisi:** Matriks koefisien T dari tensor t = Σ tij (ei ⊗ fj) berukuran m × n bila dim V = m dan dim W = n.
+- **Notasi:** T menyatakan matriks koefisien tensor. Rank T didefinisikan sebagai rank matriks T.
+- **Persamaan atau metode:** Tulis koefisien tij dalam matriks, lalu periksa rank-nya untuk menentukan apakah tensor itu simple.
+- **Asumsi dan batas:** Hubungan rank matriks dengan tensor hanya memberi cara perhitungan terhadap satu basis; sifat itu tidak bergantung pada pilihan basis.
+- **Contoh penerapan:** Simple tensor v ⊗ w memiliki matriks koefisien ai bj, yaitu hasil kali kolom dan baris, dengan rank satu.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap matriks koefisien merepresentasikan simple tensor, padahal rank lebih besar dari satu menunjukkan bukan simple.
+- **Keterkaitan:** Rank tensor dibahas di Bab 7 buku ini. Matriks rank dari Buku 07 Bab 12 menjadi pembanding.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada produk tensor</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan yang sering terjadi saat produk tensor dihitung, seperti menyamakannya dengan produk langsung atau dengan hasil kali skalar.
+- **Cakupan:** Kesalahan menyamakan V ⊗ W dengan V × W, kesalahan dimensi, dan kesalahan menulis v ⊗ w sebagai skalar.
+- **Kedalaman:** Pembaca membedakan produk Cartesius V × W, yang berdimensi jumlah, dari produk tensor, yang berdimensi hasil kali.
+- **Istilah dan definisi:** Produk Cartesius V × W memiliki dimensi dim V + dim W, sedangkan produk tensor V ⊗ W memiliki dimensi dim V · dim W.
+- **Notasi:** × menyatakan produk Cartesius. ⊗ menyatakan produk tensor. Kedua simbol ini tidak boleh tertukar dalam perhitungan dimensi.
+- **Persamaan atau metode:** Sebelum menghitung dimensi, tentukan apakah objeknya produk Cartesius atau produk tensor, lalu gunakan rumus yang sesuai.
+- **Asumsi dan batas:** Pemeriksaan dimensi ini hanya untuk ruang berdimensi hingga; untuk ruang tak hingga, dimensi berubah sesuai basis yang dipilih.
+- **Contoh penerapan:** Untuk R² dan R³, dim(R² × R³) = 5, sedangkan dim(R² ⊗ R³) = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap R² ⊗ R³ berdimensi lima, padahal produk tensor memberi enam basis.
+- **Keterkaitan:** Pembedaan ini menjadi dasar Bab 6 buku ini tentang sifat universal, yang membedakan produk tensor dari produk Cartesius.
 
 </details>
 
@@ -25193,44 +25447,94 @@
 <details>
 <summary><strong>Bab 6: Sifat universal produk tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sifat universal produk tensor” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Sifat universal produk tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini menyatakan produk tensor lewat sifat universalnya: setiap pemetaan bilinear dari V × W melewati satu pemetaan linear tunggal dari V ⊗ W.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Sifat universal produk tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan keberadaan dan ketunggalan pemetaan linear yang diinduksi oleh pemetaan bilinear, serta menjelaskan mengapa sifat itu menentukan produk tensor.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sifat universal produk tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas ruang berdimensi hingga untuk pembuktian dengan basis. Sifat universal dalam kategori umum tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sifat universal produk tensor</strong></summary>
+<summary><strong>A. Pernyataan sifat universal</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Sifat universal produk tensor” dalam Aljabar Multilinear dan Tensor. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Menyatakan sifat universal produk tensor: untuk setiap bilinear b: V × W → U terdapat tepat satu linear T: V ⊗ W → U dengan T(v ⊗ w) = b(v, w).
+- **Cakupan:** Pernyataan keberadaan dan ketunggalan T, hubungan T dengan b pada simple tensor, dan ruang U sebagai target bebas.
+- **Kedalaman:** Pembaca melihat bahwa T cukup ditentukan pada simple tensor, karena simple tensor membangkitkan V ⊗ W sebagai ruang vektor.
+- **Istilah dan definisi:** Sifat universal menyatakan bahwa pemetaan (v, w) ↦ v ⊗ w adalah bilinear, dan setiap bilinear lain melewatinya secara unik.
+- **Notasi:** U menyatakan ruang vektor target sembarang. T: V ⊗ W → U menyatakan pemetaan linear yang dicari.
+- **Persamaan atau metode:** Periksa bahwa b melewati ⊗ dengan menunjukkan T(v ⊗ w) = b(v, w), lalu periksa bahwa T terdefinisi baik pada kombinasi linear.
+- **Asumsi dan batas:** Sifat ini hanya berlaku untuk pemetaan bilinear ke ruang vektor U; pemetaan non-bilinear tidak melewati ⊗.
+- **Contoh penerapan:** Untuk b(v, w) = v·w pada R², T(e1 ⊗ f1) = 1 dan T(e2 ⊗ f2) = 1, sedangkan T(e1 ⊗ f2) = 0 sesuai b.
+- **Kesalahan umum:** Kesalahan umum adalah mengira T ditentukan oleh b saja tanpa memeriksa bahwa T linear pada V ⊗ W.
+- **Keterkaitan:** Pembuktian ini memakai definisi produk tensor dari Bab 5 buku ini. Bentuk bilinear dari Bab 1 buku ini menjadi input sifat universal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sifat universal produk tensor</strong></summary>
+<summary><strong>B. Pembuktian keberadaan melalui basis</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sifat universal produk tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Sifat universal produk tensor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Sifat universal produk tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sifat universal produk tensor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Sifat universal produk tensor” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membangun T pada basis {ei ⊗ fj}, dengan mendefinisikan T(ei ⊗ fj) = b(ei, fj), lalu memperluasnya secara linear.
+- **Cakupan:** Definisi T pada basis, perluasan linear ke seluruh V ⊗ W, dan pemeriksaan bahwa T(v ⊗ w) = b(v, w) untuk setiap v dan w.
+- **Kedalaman:** Pembaca menulis v = Σ ai ei dan w = Σ bj fj, lalu menghitung T(v ⊗ w) = Σ ai bj b(ei, fj) = b(v, w) dengan linearitas b.
+- **Istilah dan definisi:** Perluasan linear berarti T(Σ tij ei ⊗ fj) = Σ tij b(ei, fj). Nilai pada basis menentukan T seluruhnya.
+- **Notasi:** tij menyatakan koefisien tensor pada basis. b(ei, fj) menyatakan nilai bilinear pada pasangan basis.
+- **Persamaan atau metode:** Tentukan T pada basis, perluas secara linear, lalu cocokkan T(v ⊗ w) dengan b(v, w) melalui ekspansi kedua argumen.
+- **Asumsi dan batas:** Pembuktian ini bergantung pada pilihan basis; untuk menunjukkan bahwa T tidak bergantung basis, gunakan ketunggalan pada subbab B.
+- **Contoh penerapan:** Untuk V = W = R² dan b(x, y) = x1 y2, T(e1 ⊗ f2) = 1 dan nilai di basis lain nol, sesuai b(e1, f2) = 1.
+- **Kesalahan umum:** Kesalahan umum adalah mendefinisikan T(ei ⊗ fj) = b(fj, ei), padahal urutan argumen harus sesuai dengan b(ei, fj).
+- **Keterkaitan:** Teknik ekspansi basis dipakai ulang dari Buku 07 Bab 9 tentang koordinat terhadap basis.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sifat universal produk tensor</strong></summary>
+<summary><strong>C. Ketunggalan pemetaan linear</strong></summary>
 
-**Brief:** Uji “Sifat universal produk tensor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa jika dua pemetaan linear T dan T′ memenuhi T(v ⊗ w) = T′(v ⊗ w) untuk semua v dan w, maka T = T′.
+- **Cakupan:** Argumen ketunggalan melalui simple tensor yang membangkitkan V ⊗ W, dan contoh dengan dua pemetaan yang sama pada basis.
+- **Kedalaman:** Pembaca menyatakan selisih S = T − T′, lalu menunjukkan bahwa S nol pada setiap simple tensor sehingga S nol di seluruh V ⊗ W.
+- **Istilah dan definisi:** Simple tensor membangkitkan V ⊗ W, artinya setiap elemen V ⊗ W adalah kombinasi linear berhingga dari simple tensor.
+- **Notasi:** S = T − T′ menyatakan selisih dua pemetaan linear. Pembangkit menyatakan himpunan yang kombinasi linearnya memuat seluruh ruang.
+- **Persamaan atau metode:** Tunjukkan S(v ⊗ w) = 0 untuk semua v, w, lalu gunakan linearitas S untuk menyimpulkan S(t) = 0 pada setiap t ∈ V ⊗ W.
+- **Asumsi dan batas:** Argumen ini hanya memakai linearitas dan pembangkitan; ia tidak bergantung pada dimensi ruang.
+- **Contoh penerapan:** Dua pemetaan linear pada R² ⊗ R² yang sama pada e1 ⊗ f1 dan e2 ⊗ f2 belum tentu sama; perlu juga nilai pada e1 ⊗ f2 dan e2 ⊗ f1.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan ketunggalan dari kesamaan pada beberapa simple tensor saja, padahal semua pasangan harus dicek.
+- **Keterkaitan:** Ketunggalan ini mengikuti pola kesamaan transformasi linear dari Buku 07 Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Hom(V ⊗ W, U) dan bilinear</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa pemetaan linear dari V ⊗ W ke U berkorespondensi satu-satu dengan pemetaan bilinear dari V × W ke U.
+- **Cakupan:** Korespondensi φ ↦ φ ∘ ⊗ dan inversnya, serta contoh pada R² dan R.
+- **Kedalaman:** Pembaca memeriksa bahwa komposisi pemetaan linear dengan ⊗ menghasilkan bilinear, dan sebaliknya sifat universal memberi linear unik.
+- **Istilah dan definisi:** Hom(V ⊗ W, U) adalah himpunan pemetaan linear dari V ⊗ W ke U. Bil(V × W, U) adalah himpunan pemetaan bilinear.
+- **Notasi:** Hom(·, ·) menyatakan ruang pemetaan linear. Bil(·, ·) menyatakan ruang pemetaan bilinear dari dua argumen.
+- **Persamaan atau metode:** Tunjukkan dua arah pemetaan: T ↦ T ∘ ⊗ menghasilkan bilinear, dan sifat universal memberi invers yang unik.
+- **Asumsi dan batas:** Korespondensi ini bersifat linear terhadap skalar, sehingga juga isomorfisme ruang vektor, bukan hanya himpunan.
+- **Contoh penerapan:** Pada R² dan U = R, pemetaan bilinear x1 y2 sesuai dengan satu pemetaan linear dari R² ⊗ R² ke R.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap korespondensi ini hanya untuk U berdimensi satu, padahal berlaku untuk U sembarang.
+- **Keterkaitan:** Korespondensi ini dipakai ulang di Bab 9 buku ini untuk pemetaan yang diinduksi tensor.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada sifat universal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat sifat universal dipakai tanpa memeriksa bilinearitas atau ketunggalan.
+- **Cakupan:** Kesalahan menyamakan pemetaan dari V × W dengan pemetaan linear, kesalahan ketunggalan, dan kesalahan urutan argumen.
+- **Kedalaman:** Pembaca memeriksa dulu apakah pemetaan awal bilinear, lalu baru menerapkan sifat universal untuk memperoleh pemetaan linear.
+- **Istilah dan definisi:** Pemetaan dari V × W dikatakan melewati ⊗ bila ada pemetaan linear T dengan b = T ∘ ⊗. Tidak setiap pemetaan dari V × W melewatinya.
+- **Notasi:** ⊗ menyatakan pemetaan (v, w) ↦ v ⊗ w. ∘ menyatakan komposisi pemetaan.
+- **Persamaan atau metode:** Sebelum memakai sifat universal, periksa bilinearitas pemetaan awal, lalu tentukan T pada simple tensor.
+- **Asumsi dan batas:** Pemeriksaan ini tidak menggantikan pembuktian; untuk setiap kasus konkret, T perlu dihitung ulang dari nilai pada basis.
+- **Contoh penerapan:** Pemetaan (x, y) ↦ x1 y1 + 1 dari R² × R² ke R tidak melewati ⊗, karena tidak bilinear.
+- **Kesalahan umum:** Kesalahan umum adalah menulis T(v ⊗ w) = b(w, v) untuk pemetaan yang tidak simetris, sehingga urutan argumen terbalik.
+- **Keterkaitan:** Batas penerapan sifat universal dibahas di Bab 15 buku ini sebagai contoh kesalahan indeks.
 
 </details>
 
@@ -25239,44 +25543,94 @@
 <details>
 <summary><strong>Bab 7: Tensor sederhana dan jumlah tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Tensor sederhana dan jumlah tensor” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Tensor sederhana dan jumlah tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini membedakan tensor sederhana dari jumlah tensor, dan menjelaskan rank tensor sebagai jumlah minimum tensor sederhana yang diperlukan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Tensor sederhana dan jumlah tensor” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu tensor sederhana, menghitung rank tensor dua indeks dengan matriks, dan menjelaskan mengapa rank tensor dapat berbeda dari dimensi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Tensor sederhana dan jumlah tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas rank tensor dua indeks dengan matriks. Rank tensor dengan tiga indeks atau lebih memerlukan konsep yang tidak dibahas pada buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Tensor sederhana dan jumlah tensor</strong></summary>
+<summary><strong>A. Kriteria tensor sederhana</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Tensor sederhana dan jumlah tensor” dalam Aljabar Multilinear dan Tensor, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Menentukan apakah suatu tensor t ∈ V ⊗ W sederhana, yaitu berbentuk v ⊗ w untuk suatu v dan w.
+- **Cakupan:** Kriteria matriks koefisien berrank satu, dan contoh tensor yang sederhana serta yang tidak sederhana.
+- **Kedalaman:** Pembaca menyusun koefisien tensor dalam matriks T, lalu memeriksa apakah rank T sama dengan satu.
+- **Istilah dan definisi:** Tensor t sederhana bila ada v ∈ V dan w ∈ W dengan t = v ⊗ w. Matriks koefisiennya memiliki rank paling banyak satu.
+- **Notasi:** rank(T) menyatakan rank matriks koefisien T. Rank nol hanya terjadi pada tensor nol.
+- **Persamaan atau metode:** Hitung matriks T, lalu periksa apakah semua minor 2 × 2 nol. Bila ya dan T tak nol, T berbentuk v ⊗ w.
+- **Asumsi dan batas:** Kriteria ini memakai koefisien terhadap basis; sifat sederhana sendiri tidak bergantung pada basis.
+- **Contoh penerapan:** Tensor e1 ⊗ f1 + e2 ⊗ f2 tidak sederhana, karena matriks koefisiennya identitas 2 × 2 yang berrank dua.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap tensor dengan koefisien tunggal sederhana, padahal koefisien itu harus berstruktur rank satu.
+- **Keterkaitan:** Matriks rank dibahas pada Buku 07 Bab 12. Konsep ini menjadi dasar Bab 5 subbab D buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Tensor sederhana dan jumlah tensor</strong></summary>
+<summary><strong>B. Jumlah tensor dan rank tensor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Tensor sederhana dan jumlah tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Tensor sederhana dan jumlah tensor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Tensor sederhana dan jumlah tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Tensor sederhana dan jumlah tensor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Tensor sederhana dan jumlah tensor” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan rank tensor sebagai jumlah minimum tensor sederhana yang diperlukan untuk menyusun tensor itu.
+- **Cakupan:** Definisi rank tensor, jumlah simple tensor, dan contoh tensor berrank dua.
+- **Kedalaman:** Pembaca mencari dekomposisi tensor sebagai jumlah simple tensor, lalu membuktikan bahwa tidak ada dekomposisi dengan suku lebih sedikit.
+- **Istilah dan definisi:** Rank tensor t adalah bilangan bulat r terkecil sehingga t = Σ_{k=1}^{r} v_k ⊗ w_k untuk suatu v_k dan w_k.
+- **Notasi:** r menyatakan rank tensor. Σ menyatakan penjumlahan berhingga atas simple tensor.
+- **Persamaan atau metode:** Tulis tensor sebagai jumlah simple tensor sebanyak mungkin yang sesuai, lalu cari batas bawah dengan rank matriks koefisien.
+- **Asumsi dan batas:** Rank tensor dua indeks sama dengan rank matriks koefisiennya; untuk indeks lebih banyak, hubungan itu tidak berlaku.
+- **Contoh penerapan:** Tensor e1 ⊗ f1 + e2 ⊗ f2 memiliki rank 2, karena matriks identitas 2 × 2 berrank 2.
+- **Kesalahan umum:** Kesalahan umum adalah mengira rank tensor sama dengan dimensi ruang V ⊗ W, padahal rank adalah banyak suku minimum.
+- **Keterkaitan:** Pembuktian batas bawah memakai rank matriks dari Bab 3 subbab C buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Tensor sederhana dan jumlah tensor</strong></summary>
+<summary><strong>C. Rank tensor dan rank matriks</strong></summary>
 
-**Brief:** Uji “Tensor sederhana dan jumlah tensor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa rank tensor dua indeks sama dengan rank matriks koefisiennya.
+- **Cakupan:** Pembuktian rank tensor = rank matriks, dekomposisi melalui kolom dan baris, dan contoh pada matriks 2 × 2.
+- **Kedalaman:** Pembaca menulis matriks koefisien sebagai jumlah hasil kali kolom dan baris, lalu menghitung banyaknya suku yang tidak nol.
+- **Istilah dan definisi:** Matriks T berukuran m × n dengan rank r dapat ditulis sebagai jumlah r matriks rank satu, dan tidak lebih sedikit.
+- **Notasi:** Matriks rank satu adalah hasil kali kolom dan baris, yang bersesuaian dengan simple tensor.
+- **Persamaan atau metode:** Pilih basis kolom dari T, nyatakan setiap kolom sebagai kombinasi, lalu susun ulang menjadi jumlah simple tensor.
+- **Asumsi dan batas:** Hubungan rank tensor dengan rank matriks berlaku untuk dua indeks; untuk tiga indeks, rank tensor dapat lebih besar dari rank matricisasi.
+- **Contoh penerapan:** Matriks [[1, 2], [2, 4]] berrank satu, sehingga tensornya sederhana: ia sama dengan (e1 + 2 e2) ⊗ (f1 + 2 f2), karena (1, 2)ᵀ(1, 2) = [[1, 2], [2, 4]].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap rank matriks sama dengan banyaknya baris tak nol, padahal rank mengukur kebebasan linear.
+- **Keterkaitan:** Rank matriks dibahas pada Buku 07 Bab 12. Hubungan rank dan dimensi dikaji ulang di Bab 8 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh rank tensor pada R² dan R³</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung rank beberapa tensor pada R² ⊗ R² dan R² ⊗ R³, sebagai latihan menentukan rank.
+- **Cakupan:** Tensor identitas, tensor rank satu, dan tensor berrank dua pada R² ⊗ R³.
+- **Kedalaman:** Pembaca menghitung rank matriks koefisien setiap tensor, lalu menentukan apakah tensor itu sederhana.
+- **Istilah dan definisi:** Tensor identitas pada R² ⊗ R² memiliki matriks koefisien I₂, berrank dua. Tensor sederhana memiliki rank satu.
+- **Notasi:** I₂ menyatakan matriks identitas 2 × 2. Rank diberi notasi rank(·) pada matriks koefisien.
+- **Persamaan atau metode:** Hitung determinan atau minor dari matriks koefisien; bila rank dua, tensor bukan sederhana dan rank tensornya dua.
+- **Asumsi dan batas:** Contoh ini berlaku untuk dua indeks; untuk tensor tiga indeks, perhitungan rank harus dilakukan dengan cara lain.
+- **Contoh penerapan:** Pada R² ⊗ R³, tensor e1 ⊗ f1 + e2 ⊗ f2 memiliki rank dua, sedangkan (e1 + e2) ⊗ f1 memiliki rank satu.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap tensor e1 ⊗ f1 + e2 ⊗ f1 berrank dua, padahal keduanya memiliki kolom f1 yang sama dan rank satu.
+- **Keterkaitan:** Contoh ini menguatkan Bab 1 buku ini tentang pemetaan bilinear dan representasi matriksnya.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada tensor sederhana dan rank</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat tensor sederhana dan rank tensor dicampur dengan dimensi atau dengan jumlah koefisien nol.
+- **Cakupan:** Kesalahan menyamakan rank dengan dimensi, kesalahan menghitung koefisien nol, dan kesalahan memakai rank satu tanpa bukti.
+- **Kedalaman:** Pembaca memeriksa rank dari matriks koefisien, bukan dari banyaknya koefisien, lalu membandingkannya dengan syarat simple tensor.
+- **Istilah dan definisi:** Dimensi V ⊗ W adalah dim V · dim W, sedangkan rank tensor adalah bilangan bulat yang jauh lebih kecil dalam kebanyakan kasus.
+- **Notasi:** dim menyatakan dimensi ruang vektor. rank(t) menyatakan rank tensor t.
+- **Persamaan atau metode:** Sebelum menyebut tensor sederhana, hitung matriks koefisien, lalu periksa rank-nya, dan bila rank satu tuliskan bentuk v ⊗ w.
+- **Asumsi dan batas:** Pemeriksaan ini hanya berlaku untuk dua indeks; untuk tiga indeks, kriteria matriks tidak cukup.
+- **Contoh penerapan:** Tensor e1 ⊗ f1 memiliki satu koefisien tak nol, tetapi tetap sederhana; jumlah koefisien tak nol tidak menentukan rank.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap jumlah koefisien tak nol sama dengan rank tensor, padahal rank adalah sifat struktur matriks.
+- **Keterkaitan:** Batas kriteria dua indeks ini dibahas kembali di Bab 15 buku ini sebagai bagian dari audit contoh.
 
 </details>
 
@@ -25285,44 +25639,94 @@
 <details>
 <summary><strong>Bab 8: Basis tensor dan dimensi produk tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Basis tensor dan dimensi produk tensor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis tensor dan dimensi produk tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini menurunkan basis dan dimensi produk tensor lebih dari dua ruang, serta mengaitkannya dengan ruang matriks sebagai contoh produk tensor.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis tensor dan dimensi produk tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan basis dan dimensi V ⊗ W ⊗ U serta V^{⊗k}, dan mengenali ruang matriks sebagai produk tensor.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Basis tensor dan dimensi produk tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas produk tensor berhingga dengan ruang berdimensi hingga. Produk tensor tak hingga tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Basis tensor dan dimensi produk tensor</strong></summary>
+<summary><strong>A. Basis produk tensor dua ruang</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Basis tensor dan dimensi produk tensor” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Menyatakan kembali basis {ei ⊗ fj} sebagai basis V ⊗ W, dan menurunkan dimensinya dari hasil kali dimensi.
+- **Cakupan:** Dimensi V ⊗ W = dim V · dim W, bukti dari basis, dan contoh untuk R² ⊗ R³.
+- **Kedalaman:** Pembaca menunjukkan bahwa {ei ⊗ fj} membangkitkan V ⊗ W dan bebas linear, sehingga banyaknya elemen basis adalah hasil kali dimensi.
+- **Istilah dan definisi:** Basis produk tensor adalah {ei ⊗ fj : 1 ≤ i ≤ m, 1 ≤ j ≤ n} untuk dim V = m dan dim W = n.
+- **Notasi:** m dan n menyatakan dimensi V dan W. Notasi 1 ≤ i ≤ m menyatakan rentang indeks.
+- **Persamaan atau metode:** Tunjukkan pembangkitan dengan menguraikan simple tensor v ⊗ w, lalu tunjukkan kebebasan linear dengan koefisien tunggal.
+- **Asumsi dan batas:** Pembuktian kebebasan linear memakai basis masing-masing ruang; ia tidak berlaku bila salah satu basis belum berhingga.
+- **Contoh penerapan:** Untuk R² ⊗ R³, basisnya terdiri atas enam elemen, sehingga dim(R² ⊗ R³) = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap dimensi produk tensor sama dengan jumlah dimensi, padahal jumlah itu berlaku untuk produk Cartesius.
+- **Keterkaitan:** Basis ini adalah versi terurut dari konstruksi di Bab 5 subbab A buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Basis tensor dan dimensi produk tensor</strong></summary>
+<summary><strong>B. Produk tiga ruang vektor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Basis tensor dan dimensi produk tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Basis tensor dan dimensi produk tensor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Basis tensor dan dimensi produk tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Basis tensor dan dimensi produk tensor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Basis tensor dan dimensi produk tensor” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperluas produk tensor ke tiga ruang V ⊗ W ⊗ U dengan basis ei ⊗ fj ⊗ gk.
+- **Cakupan:** Basis produk tiga ruang, dimensinya sebagai hasil kali tiga dimensi, dan contoh untuk R² ⊗ R² ⊗ R³.
+- **Kedalaman:** Pembaca menghitung dimensi dengan mengalikan tiga banyak basis, lalu memeriksa dengan mengurutkan tripel indeks.
+- **Istilah dan definisi:** V ⊗ W ⊗ U memiliki basis {ei ⊗ fj ⊗ gk}, dengan dim = dim V · dim W · dim U.
+- **Notasi:** gk menyatakan basis ke-k dari U. Simbol ⊗ berantai dibaca dari kiri ke kanan dan menghasilkan indeks tiga.
+- **Persamaan atau metode:** Kalikan jumlah basis masing-masing ruang, lalu verifikasi dengan menghitung banyak tripel indeks yang mungkin.
+- **Asumsi dan batas:** Asosiatif (V ⊗ W) ⊗ U ≅ V ⊗ (W ⊗ U) berlaku, sehingga urutan pengelompokan tidak mengubah dimensi.
+- **Contoh penerapan:** Untuk R² ⊗ R² ⊗ R³, dimensinya 2 · 2 · 3 = 12.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung dimensi tiga ruang sebagai penjumlahan, padahal produk tensor selalu mengalikan dimensi.
+- **Keterkaitan:** Asosiatifitas ini dipakai kembali pada Bab 9 subbab C buku ini untuk komposisi transformasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Basis tensor dan dimensi produk tensor</strong></summary>
+<summary><strong>C. Pangkat tensor V^{⊗k}</strong></summary>
 
-**Brief:** Uji “Basis tensor dan dimensi produk tensor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan V^{⊗k} sebagai produk tensor k salinan V, dan menyatakan dimensinya sebagai n^k.
+- **Cakupan:** Definisi V^{⊗k}, basis berindeks tupel (i1 sampai ik), dan contoh untuk k = 2 dan k = 3 pada R².
+- **Kedalaman:** Pembaca menghitung banyaknya tupel indeks (i1 sampai ik) dengan setiap ij dari 1 sampai n, lalu menyimpulkan dimensinya.
+- **Istilah dan definisi:** V^{⊗k} adalah V ⊗ V dan seterusnya sampai k faktor V. Dimensinya dim(V^{⊗k}) = (dim V)^k.
+- **Notasi:** k menyatakan pangkat tensor. Notasi (dim V)^k menyatakan pangkat bilangan dimensi.
+- **Persamaan atau metode:** Hitung banyak kombinasi indeks dengan memilih ij dari {1 sampai n} untuk setiap posisi, lalu kalikan banyak pilihan.
+- **Asumsi dan batas:** Rumus dimensi hanya berlaku untuk V berdimensi hingga; untuk V tak hingga, ruang tensor memiliki basis takhingga.
+- **Contoh penerapan:** Untuk R² dan k = 3, dimensi R^2 ⊗ R^2 ⊗ R^2 adalah 2³ = 8.
+- **Kesalahan umum:** Kesalahan umum adalah menulis dim V^{⊗k} = k · dim V, padahal produk tensor memberi pangkat, bukan kelipatan.
+- **Keterkaitan:** Pangkat tensor ini dipakai pada Bab 12 dan Bab 13 buku ini untuk ruang eksterior dan simetris sebagai bagian dari V^{⊗k}.
+
+</details>
+
+<details>
+<summary><strong>D. Ruang matriks sebagai produk tensor</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ruang matriks M_{m×n}(F) isomorfik dengan F^m ⊗ F^n, sebagai contoh konkret dimensi produk tensor.
+- **Cakupan:** Pemetaan e_i ⊗ f_j ↦ matriks satuan E_ij, dimensi mn, dan contoh untuk M_{2×3}(F).
+- **Kedalaman:** Pembaca memeriksa bahwa pemetaan ini membawa basis ke basis matriks satuan, sehingga bijektif dan linear.
+- **Istilah dan definisi:** E_ij adalah matriks m × n dengan 1 pada posisi (i, j) dan 0 di tempat lain. M_{m×n}(F) adalah ruang semua matriks m × n.
+- **Notasi:** E_ij menyatakan matriks satuan posisi (i, j). Isomorfisme ruang matriks dengan produk tensor memetakan e_i ⊗ f_j ke E_ij.
+- **Persamaan atau metode:** Tunjukkan bahwa e_i ⊗ f_j ↦ E_ij membawa basis ke basis, lalu gunakan linearitas untuk memperluas isomorfisme.
+- **Asumsi dan batas:** Isomorfisme ini hanya memetakan simple tensor v ⊗ w ke matriks rank satu v wᵀ; ia tidak mengubah rank tensor.
+- **Contoh penerapan:** Untuk M_{2×3}(F), dimensi ruang matriks 6 sama dengan dim F² · dim F³ = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan v ⊗ w dengan matriks v + w, padahal hasil produk tensor dibentuk dari perkalian kolom dan baris.
+- **Keterkaitan:** Hubungan ruang matriks dan produk tensor dipakai ulang pada Bab 9 buku ini untuk transformasi terinduksi.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada dimensi produk tensor</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan dimensi saat produk tensor tiga ruang atau pangkat tensor dihitung.
+- **Cakupan:** Kesalahan penjumlahan dimensi, kesalahan pangkat, dan kesalahan menghitung basis tanpa memperhatikan urutan indeks.
+- **Kedalaman:** Pembaca memeriksa setiap langkah perhitungan dimensi dengan menulis basis secara eksplisit untuk ruang kecil.
+- **Istilah dan definisi:** Dimensi produk tensor adalah hasil kali dimensi faktor-faktornya. Dimensi produk Cartesius adalah jumlahnya.
+- **Notasi:** Hasil kali dimensi dan jumlah dimensi harus dibedakan, karena keduanya memberi hasil berbeda untuk dimensi lebih besar dari satu.
+- **Persamaan atau metode:** Sebelum menghitung dimensi, tentukan apakah operasi itu tensor atau Cartesius, lalu gunakan rumus yang sesuai.
+- **Asumsi dan batas:** Rumus dimensi ini tidak memberi basis secara langsung; untuk menyusun basis eksplisit, gunakan indeks gabungan.
+- **Contoh penerapan:** Untuk R² ⊗ R² ⊗ R², dimensinya 8, sedangkan penjumlahan 2 + 2 + 2 = 6 jelas tidak sesuai.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap dimensi V ⊗ W sama dengan max(dim V, dim W), padahal dimensi tensor mengalikan keduanya.
+- **Keterkaitan:** Pembedaan ini sejalan dengan Bab 5 subbab E buku ini tentang kesalahan produk tensor dan produk Cartesius.
 
 </details>
 
@@ -25331,44 +25735,94 @@
 <details>
 <summary><strong>Bab 9: Transformasi linear yang diinduksi tensor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transformasi linear yang diinduksi tensor” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Transformasi linear yang diinduksi tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini menunjukkan bagaimana dua transformasi linear pada V dan W menginduksi transformasi linear pada V ⊗ W, dengan matriks Kronecker sebagai representasinya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Transformasi linear yang diinduksi tensor” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung transformasi S ⊗ T pada simple tensor dan matriks, memeriksa sifat komposisi, dan menghitung jejaknya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Transformasi linear yang diinduksi tensor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada transformasi linear antara ruang berdimensi hingga. Determinan transformasi terinduksi hanya disebut sebagai hasil dasar.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Transformasi linear yang diinduksi tensor</strong></summary>
+<summary><strong>A. Definisi transformasi terinduksi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Transformasi linear yang diinduksi tensor” pada Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Mendefinisikan S ⊗ T: V ⊗ W → V′ ⊗ W′ sebagai pemetaan linear dengan (S ⊗ T)(v ⊗ w) = Sv ⊗ Tw.
+- **Cakupan:** Syarat S dan T linear, keberadaan pemetaan melalui sifat universal, dan contoh pada R².
+- **Kedalaman:** Pembaca memeriksa bahwa pemetaan (v, w) ↦ Sv ⊗ Tw bilinear, lalu menerapkan sifat universal untuk memperoleh S ⊗ T.
+- **Istilah dan definisi:** S: V → V′ dan T: W → W′ adalah transformasi linear. S ⊗ T adalah transformasi linear yang bekerja pada simple tensor sesuai rumus.
+- **Notasi:** Sv dan Tw menyatakan citra vektor oleh S dan T. Simbol ⊗ pada ruas kanan menyatakan produk tensor di V′ ⊗ W′.
+- **Persamaan atau metode:** Periksa bilinearitas (v, w) ↦ Sv ⊗ Tw dengan linearitas S dan T, lalu terapkan sifat universal dari Bab 6 buku ini.
+- **Asumsi dan batas:** Definisi ini hanya menentukan S ⊗ T pada simple tensor; nilainya pada kombinasi linear diperluas secara linear.
+- **Contoh penerapan:** Untuk S = 2 I pada R² dan T = I pada R², (S ⊗ T)(e1 ⊗ f1) = 2 e1 ⊗ f1.
+- **Kesalahan umum:** Kesalahan umum adalah menulis (S ⊗ T)(v ⊗ w) = Sv · Tw, padahal hasilnya berada di ruang tensor, bukan skalar.
+- **Keterkaitan:** Pemetaan ini memakai sifat universal dari Bab 6 subbab A buku ini. Konsep transformasi linear dari Buku 07 Bab 13 dipakai di sini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Transformasi linear yang diinduksi tensor</strong></summary>
+<summary><strong>B. Matriks Kronecker sebagai representasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Transformasi linear yang diinduksi tensor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Transformasi linear yang diinduksi tensor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Transformasi linear yang diinduksi tensor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Transformasi linear yang diinduksi tensor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Transformasi linear yang diinduksi tensor” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan S ⊗ T dalam matriks Kronecker, dengan blok-blok hasil kali entri S dan matriks T.
+- **Cakupan:** Definisi matriks Kronecker A ⊗ B, pembentukan blok, dan contoh untuk matriks 2 × 2.
+- **Kedalaman:** Pembaca menyusun blok aij B untuk setiap entri aij, lalu menyusun blok itu menjadi matriks besar.
+- **Istilah dan definisi:** A ⊗ B adalah matriks blok dengan blok ke-(i, j) berupa aij B. Ukurannya (m p) × (n q) untuk A berukuran m × n dan B berukuran p × q.
+- **Notasi:** aij menyatakan entri A, dan B menyatakan matriks kedua. Notasi blok menjelaskan susunan matriks besar.
+- **Persamaan atau metode:** Hitung blok aij B untuk setiap pasangan (i, j), lalu tulis blok itu sesuai posisinya pada matriks besar.
+- **Asumsi dan batas:** Matriks Kronecker mewakili S ⊗ T terhadap basis produk, dengan urutan indeks yang sama dengan basis ei ⊗ fj.
+- **Contoh penerapan:** Untuk A = [[1, 2], [3, 4]] dan B = I₂, A ⊗ I₂ adalah matriks 4 × 4 dengan blok aij I₂.
+- **Kesalahan umum:** Kesalahan umum adalah menukar urutan blok, sehingga matriks Kronecker menjadi B ⊗ A yang berbeda.
+- **Keterkaitan:** Urutan indeks basis mengikuti aturan dari Bab 8 subbab A buku ini. Perkalian matriks dari Buku 06 Bab 3 dipakai di sini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Transformasi linear yang diinduksi tensor</strong></summary>
+<summary><strong>C. Komposisi dan sifat campuran</strong></summary>
 
-**Brief:** Uji “Transformasi linear yang diinduksi tensor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan sifat campuran (S ⊗ T)(S′ ⊗ T′) = (S S′) ⊗ (T T′) untuk transformasi yang dapat dikomposisikan.
+- **Cakupan:** Rumus campuran, syarat komposisi, dan contoh dengan dua transformasi pada R².
+- **Kedalaman:** Pembaca menghitung kedua ruas pada simple tensor v ⊗ w, lalu melihat bahwa keduanya memberi (SS′v) ⊗ (TT′w).
+- **Istilah dan definisi:** Sifat campuran menyatakan bahwa komposisi transformasi produk sama dengan produk komposisi masing-masing faktor.
+- **Notasi:** SS′ dan TT′ menyatakan komposisi pemetaan. Komposisi S ∘ S′ ditulis sebagai SS′ untuk singkatnya.
+- **Persamaan atau metode:** Terapkan kedua transformasi pada v ⊗ w, sederhanakan dengan definisi S ⊗ T, lalu bandingkan hasil dengan (SS′) ⊗ (TT′).
+- **Asumsi dan batas:** Sifat ini membutuhkan komposisi yang terdefinisi, sehingga dimensi ruang antara harus cocok.
+- **Contoh penerapan:** Untuk S = S′ = I dan T = T′ = diag(2, 1), hasil kedua ruas sama dengan I ⊗ diag(4, 1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap (S ⊗ T)(S′ ⊗ T′) = (S′ S) ⊗ (T′ T) tanpa memeriksa urutan komposisi.
+- **Keterkaitan:** Sifat campuran ini menjadi dasar kontraksi pada Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Jejak transformasi terinduksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan jejak tr(S ⊗ T) = tr(S) tr(T), dengan memakai basis produk dan jumlah diagonal.
+- **Cakupan:** Definisi jejak, pembuktian dari basis, dan contoh pada matriks diagonal.
+- **Kedalaman:** Pembaca menjumlahkan entri diagonal S ⊗ T pada basis ei ⊗ fj, lalu memisahkan penjumlahan menjadi perkalian dua jumlah.
+- **Istilah dan definisi:** Jejak tr(A) adalah jumlah entri diagonal matriks A. tr(S ⊗ T) adalah jumlah koefisien (ei ⊗ fi) ⊗ diagonal.
+- **Notasi:** tr(·) menyatakan jejak matriks atau transformasi linear. Jejak tidak bergantung pada basis.
+- **Persamaan atau metode:** Tulis entri diagonal S ⊗ T sebagai sii tjj, lalu jumlahkan semua indeks untuk memperoleh (Σ sii)(Σ tjj).
+- **Asumsi dan batas:** Rumus ini hanya berlaku untuk produk tensor dua transformasi; untuk jumlah transformasi lain, aturannya berbeda.
+- **Contoh penerapan:** Untuk S = diag(2, 3) dan T = I₂, tr(S ⊗ T) = 5 · 2 = 10.
+- **Kesalahan umum:** Kesalahan umum adalah menulis tr(S ⊗ T) = tr(S) + tr(T), padahal jejak produk tensor adalah hasil kali jejak.
+- **Keterkaitan:** Jejak transformasi dihitung ulang pada Bab 10 buku ini dengan konsep kontraksi.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada transformasi terinduksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat transformasi terinduksi dihitung dari matriks biasa, bukan dari matriks Kronecker.
+- **Cakupan:** Kesalahan menukar urutan blok, kesalahan ukuran matriks Kronecker, dan kesalahan menganggap S ⊗ T sama dengan S + T.
+- **Kedalaman:** Pembaca memeriksa dulu ukuran S dan T, lalu menghitung ukuran matriks Kronecker sebagai hasil kali ukuran.
+- **Istilah dan definisi:** Matriks Kronecker A ⊗ B untuk A berukuran m × n dan B berukuran p × q berukuran (mp) × (nq).
+- **Notasi:** mp dan nq menyatakan ukuran hasil. ⊕ menyatakan jumlah langsung matriks blok diagonal, yang berbeda dari S ⊗ T.
+- **Persamaan atau metode:** Hitung S ⊗ T pada satu simple tensor terlebih dahulu, lalu cocokkan dengan kolom matriks Kronecker yang bersesuaian.
+- **Asumsi dan batas:** Sifat ini berlaku untuk transformasi linear; penjumlahan S + T tidak menghasilkan transformasi terinduksi pada V ⊗ W.
+- **Contoh penerapan:** Untuk S = I₂ dan T = diag(1, 2), S ⊗ T adalah matriks 4 × 4 diagonal dengan entri 1, 2, 1, 2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ukuran matriks Kronecker sama dengan ukuran S atau T, padahal ukurannya hasil kali ukuran keduanya.
+- **Keterkaitan:** Ketentuan ukuran ini sejalan dengan dimensi produk tensor pada Bab 8 subbab A buku ini.
 
 </details>
 
@@ -25377,44 +25831,94 @@
 <details>
 <summary><strong>Bab 10: Kontraksi tensor dan evaluasi dual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kontraksi tensor dan evaluasi dual” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Kontraksi tensor dan evaluasi dual” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini memperkenalkan kontraksi, yaitu pemetaan yang memasangkan vektor dan kovektor dalam produk tensor, dan menunjukkan bahwa jejak matriks adalah contoh kontraksi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Kontraksi tensor dan evaluasi dual” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung kontraksi pada tensor sederhana dan berindeks dua, serta menjelaskan hubungannya dengan jejak.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kontraksi tensor dan evaluasi dual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas kontraksi pada ruang berdimensi hingga. Kontraksi pada tensor dengan lebih dari dua indeks hanya disebut sebagai perluasan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kontraksi tensor dan evaluasi dual</strong></summary>
+<summary><strong>A. Evaluasi dual sebagai kontraksi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Kontraksi tensor dan evaluasi dual” dalam Aljabar Multilinear dan Tensor dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Mendefinisikan evaluasi dual C: V* ⊗ V → F dengan C(φ ⊗ v) = φ(v), dan menunjukkan bahwa C linear.
+- **Cakupan:** Definisi C pada simple tensor, perluasan linear, dan contoh pada R² dengan φ berupa koordinat pertama.
+- **Kedalaman:** Pembaca memeriksa bahwa (φ, v) ↦ φ(v) bilinear, lalu sifat universal memberi C yang linear.
+- **Istilah dan definisi:** V* adalah ruang dual, yaitu himpunan semua fungsional linear pada V. C menyatakan evaluasi dual.
+- **Notasi:** φ(v) menyatakan nilai fungsional φ pada vektor v. Fungsional linear adalah pemetaan linear dari V ke F.
+- **Persamaan atau metode:** Periksa bilinearitas evaluasi, lalu gunakan sifat universal untuk menyimpulkan keberadaan C yang linear.
+- **Asumsi dan batas:** Evaluasi dual tidak bergantung pada basis, sehingga dapat digunakan tanpa memilih basis terlebih dahulu.
+- **Contoh penerapan:** Untuk φ(x) = x1 pada R² dan v = e1, C(φ ⊗ e1) = φ(e1) = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menulis C(φ ⊗ v) = v(φ), padahal argumen fungsional adalah vektor, bukan sebaliknya.
+- **Keterkaitan:** Ruang dual dan basis dual dibahas di Bab 11 buku ini. Sifat universal dari Bab 6 buku ini dipakai untuk membangun C.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kontraksi tensor dan evaluasi dual</strong></summary>
+<summary><strong>B. Kontraksi pada tensor berindeks dua</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kontraksi tensor dan evaluasi dual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kontraksi tensor dan evaluasi dual</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kontraksi tensor dan evaluasi dual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kontraksi tensor dan evaluasi dual</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kontraksi tensor dan evaluasi dual” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan kontraksi pada tensor di V* ⊗ V sebagai jumlah entri diagonal koefisien terhadap basis dan dual.
+- **Cakupan:** Rumus C(t) = Σ tii untuk t = Σ tij (e^i ⊗ e_j), dengan e^i basis dual.
+- **Kedalaman:** Pembaca menghitung C(e^i ⊗ e_j) = e^i(e_j) = δij, lalu menjumlahkan koefisien tensor terhadap indeks yang sama.
+- **Istilah dan definisi:** Basis dual {e^i} memenuhi e^i(e_j) = δij. Kontraksi C(t) adalah Σ_i t_ii untuk koefisien t_ij terhadap basis dual.
+- **Notasi:** δij menyatakan delta Kronecker, yaitu 1 bila i = j dan 0 bila tidak. e^i menyatakan basis dual ke-i.
+- **Persamaan atau metode:** Hitung C pada setiap elemen basis, lalu gunakan linearitas untuk menjumlahkan hasilnya.
+- **Asumsi dan batas:** Hasil C(t) tidak bergantung pada pilihan basis, karena kontraksi didefinisikan tanpa basis.
+- **Contoh penerapan:** Untuk t = e^1 ⊗ e_1 + e^2 ⊗ e_2 pada R², C(t) = 2, yaitu dimensi ruang.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan semua koefisien tensor, padahal kontraksi hanya menjumlahkan indeks yang sama.
+- **Keterkaitan:** Hubungan dengan jejak dijelaskan pada subbab C bab ini. Basis dual dibahas di Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kontraksi tensor dan evaluasi dual</strong></summary>
+<summary><strong>C. Jejak matriks sebagai kontraksi</strong></summary>
 
-**Brief:** Uji “Kontraksi tensor dan evaluasi dual” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa jejak matriks transformasi linear sama dengan kontraksi pada V* ⊗ V.
+- **Cakupan:** Identifikasi End(V) ≅ V* ⊗ V, pemetaan simple tensor φ ⊗ v ke transformasi x ↦ φ(x) v, dan jejak sebagai kontraksi.
+- **Kedalaman:** Pembaca menghitung jejak transformasi φ ⊗ v, yaitu φ(v), lalu menggunakan linearitas untuk kombinasi lain.
+- **Istilah dan definisi:** Transformasi x ↦ φ(x) v adalah simple tensor di End(V). Jejaknya sama dengan φ(v), yaitu evaluasi dual.
+- **Notasi:** End(V) menyatakan ruang transformasi linear V ke V. Notasi tr menyatakan jejak transformasi.
+- **Persamaan atau metode:** Tulis transformasi sebagai matriks rank satu v φᵀ, lalu hitung jejaknya sebagai φᵀ v.
+- **Asumsi dan batas:** Identifikasi ini berlaku untuk V berdimensi hingga; untuk V tak hingga, pemetaan jejak hanya didefinisikan pada subruang tertentu.
+- **Contoh penerapan:** Pada R², transformasi x ↦ x1 e1 mempunyai jejak 1, sesuai dengan φ(e1) = 1 untuk φ(x) = x1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap jejak setiap transformasi selalu nol, padahal jejak identitas bernilai dimensinya.
+- **Keterkaitan:** Jejak identitas dan dimensi dibahas di Buku 07 Bab 8. Transformasi linear dibahas di Buku 07 Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh kontraksi pada tensor identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung kontraksi tensor identitas pada V ⊗ V*, yang menghasilkan dimensi ruang sebagai nilai skalar.
+- **Cakupan:** Tensor identitas Σ e_i ⊗ e^i, kontraksinya, dan contoh pada R³.
+- **Kedalaman:** Pembaca menghitung setiap suku e^i(e_i) = 1, lalu menjumlahkan n suku untuk memperoleh n.
+- **Istilah dan definisi:** Tensor identitas I = Σ_i e_i ⊗ e^i tidak bergantung pada basis. Kontraksinya adalah jumlah n nilai satu.
+- **Notasi:** I menyatakan tensor identitas. n menyatakan dimensi ruang V.
+- **Persamaan atau metode:** Hitung e^i(e_i) untuk setiap i, lalu jumlahkan. Hasilnya dimensi n dan tidak bergantung pada basis yang dipilih.
+- **Asumsi dan batas:** Hasil ini berlaku untuk V berdimensi hingga, karena penjumlahan n suku harus berhingga.
+- **Contoh penerapan:** Pada R³, kontraksi tensor identitas adalah 3, karena ada tiga suku e^i(e_i) = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kontraksi tensor identitas sama dengan 1, padahal ia sama dengan dimensi.
+- **Keterkaitan:** Hasil ini dicocokkan dengan jejak identitas pada Bab 9 subbab D buku ini sebagai pemeriksaan silang.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada kontraksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat kontraksi dihitung dengan urutan argumen yang terbalik atau dengan indeks yang salah.
+- **Cakupan:** Kesalahan urutan argumen, kesalahan indeks, dan kesalahan menjumlahkan koefisien yang tidak sejenis.
+- **Kedalaman:** Pembaca memeriksa bahwa argumen pertama adalah kovektor dan argumen kedua vektor, lalu memasangkan indeks yang sama.
+- **Istilah dan definisi:** Kontraksi memasangkan kovektor dengan vektor. Pasangan terbalik tidak terdefinisi kecuali melalui identifikasi tambahan.
+- **Notasi:** Indeks atas menyatakan komponen kontravarian dan indeks bawah menyatakan komponen kovarian pada basis.
+- **Persamaan atau metode:** Sebelum menghitung, tulis tensor dengan indeks eksplisit, lalu jumlahkan hanya pasangan indeks yang sama.
+- **Asumsi dan batas:** Pemeriksaan ini mengandalkan konvensi indeks; konvensi lain dapat memerlukan penyesuaian tanda atau urutan.
+- **Contoh penerapan:** Untuk t = e^1 ⊗ e_1 pada R², C(t) = 1, sedangkan tensor e_1 ⊗ e^1 berada di V ⊗ V*, bukan di V* ⊗ V, sehingga C tidak didefinisikan langsung padanya.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan indeks yang berbeda hanya karena nilainya sama, sehingga kontraksi keliru.
+- **Keterkaitan:** Kesalahan indeks ini dibahas lebih lanjut di Bab 15 buku ini sebagai bagian dari contoh audit.
 
 </details>
 
@@ -25423,44 +25927,94 @@
 <details>
 <summary><strong>Bab 11: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang dual dan tensor kovarian-kontravarian” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Ruang dual dan tensor kovarian-kontravarian” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini memperkenalkan ruang dual dan basis dual, lalu menunjukkan bahwa komponen vektor dan kovektor berubah dengan cara yang berbeda saat basis diganti.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Ruang dual dan tensor kovarian-kontravarian” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung basis dual, menentukan komponen kontravarian dan kovarian, serta menurunkan rumus transformasinya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ruang dual dan tensor kovarian-kontravarian” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas ruang vektor berdimensi hingga. Tensor pada manifold dan koordinat lengkung berada di luar cakupan buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
+<summary><strong>A. Ruang dual dan fungsional linear</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ruang dual dan tensor kovarian-kontravarian” dalam Aljabar Multilinear dan Tensor; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Mendefinisikan ruang dual V* sebagai himpunan semua fungsional linear pada ruang vektor V atas medan F.
+- **Cakupan:** Definisi fungsional linear, ruang dual, dan contoh pada R² seperti φ(x) = x1 + 2 x2.
+- **Kedalaman:** Pembaca memeriksa bahwa penjumlahan dan perkalian skalar fungsional tetap menghasilkan fungsional linear.
+- **Istilah dan definisi:** Fungsional linear adalah pemetaan φ: V → F dengan φ(u + v) = φ(u) + φ(v) dan φ(cv) = cφ(v).
+- **Notasi:** V* menyatakan ruang dual. φ(v) menyatakan nilai fungsional φ pada vektor v.
+- **Persamaan atau metode:** Periksa dua aksioma linearitas untuk φ, lalu periksa bahwa V* tertutup terhadap penjumlahan dan perkalian skalar.
+- **Asumsi dan batas:** Ruang dual selalu ada untuk setiap V; dimensinya sama dengan dimensi V bila V berdimensi hingga.
+- **Contoh penerapan:** Untuk φ(x) = x1 + 2 x2 pada R², φ(1, 1) = 3 dan φ(0, 1) = 2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap fungsi bernilai real pada V sebagai fungsional linear tanpa memeriksa aksioma linearitas.
+- **Keterkaitan:** Ruang dual dasar sudah dibahas di Buku 07. Fungsional ini menjadi dasar kovektor pada subbab B bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
+<summary><strong>B. Basis dual</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang dual dan tensor kovarian-kontravarian” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ruang dual dan tensor kovarian-kontravarian”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ruang dual dan tensor kovarian-kontravarian” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun basis dual {e^1 sampai e^n} dari basis {e_1 sampai e_n} sehingga e^i(e_j) = δij.
+- **Cakupan:** Definisi basis dual, pembuktian bahwa ia basis V*, dan contoh pada R².
+- **Kedalaman:** Pembaca menyusun e^i sebagai fungsional yang menghasilkan 1 pada e_i dan 0 pada basis lain, lalu memeriksa bahwa hasilnya bebas linear.
+- **Istilah dan definisi:** Basis dual {e^i} memenuhi e^i(e_j) = δij. Dimensi V* sama dengan dimensi V.
+- **Notasi:** δij menyatakan delta Kronecker. e^i menyatakan fungsional koordinat ke-i terhadap basis e.
+- **Persamaan atau metode:** Hitung e^i pada setiap elemen basis, lalu gunakan linearitas untuk menentukan e^i pada vektor umum.
+- **Asumsi dan batas:** Basis dual bergantung pada basis asal; mengganti basis asal juga mengganti basis dualnya.
+- **Contoh penerapan:** Untuk basis e1 = (1, 0) dan e2 = (0, 1) pada R², basis dualnya adalah e^1(x) = x1 dan e^2(x) = x2.
+- **Kesalahan umum:** Kesalahan umum adalah menyusun basis dual tanpa memeriksa e^i(e_j) = δij, sehingga fungsional yang diperoleh tidak sesuai dengan basis.
+- **Keterkaitan:** Basis dual ini dipakai pada Bab 10 buku ini untuk evaluasi dual dan kontraksi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
+<summary><strong>C. Komponen kontravarian dan kovarian</strong></summary>
 
-**Brief:** Uji “Ruang dual dan tensor kovarian-kontravarian” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan komponen vektor kontravarian dari komponen kovektor kovarian terhadap basis yang sama.
+- **Cakupan:** Komponen vektor v = Σ x^i e_i dan komponen kovektor a_i = φ(e_i), serta perbedaan letak indeks atas dan bawah.
+- **Kedalaman:** Pembaca menghitung x^i dari koordinat vektor dan a_i dari nilai fungsional pada basis, lalu membandingkan keduanya.
+- **Istilah dan definisi:** Komponen kontravarian x^i memenuhi v = Σ x^i e_i. Komponen kovarian a_i memenuhi φ = Σ a_i e^i.
+- **Notasi:** x^i menyatakan komponen vektor dengan indeks atas. a_i menyatakan komponen kovektor dengan indeks bawah.
+- **Persamaan atau metode:** Hitung x^i dengan menyelesaikan kombinasi linear basis, lalu hitung a_i = φ(e_i) untuk setiap indeks.
+- **Asumsi dan batas:** Pembedaan indeks ini bermakna setelah basis diganti; tanpa itu, kedua jenis komponen tampak sama.
+- **Contoh penerapan:** Untuk v = (2, 3) dan φ(x) = x1 + 2 x2 pada basis baku, x^1 = 2, x^2 = 3, dan a_1 = 1, a_2 = 2.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan komponen kontravarian dan kovarian seolah berada dalam ruang yang sama.
+- **Keterkaitan:** Konsep koordinat vektor terhadap basis berasal dari Buku 07 Bab 9. Penerapannya pada kovektor diperkenalkan di sini.
+
+</details>
+
+<details>
+<summary><strong>D. Perubahan basis dan transformasi komponen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan rumus transformasi komponen vektor dan kovektor saat basis berubah dengan matriks P.
+- **Cakupan:** Transformasi x′ = P⁻¹ x untuk vektor dan a′ = Pᵀ a untuk kovektor, dengan contoh pada R².
+- **Kedalaman:** Pembaca menyatakan basis baru sebagai kombinasi basis lama, lalu menurunkan rumus komponen dengan substitusi.
+- **Istilah dan definisi:** Basis baru f_j = Σ_i P_ij e_i. Komponen baru x′ dan a′ dihitung dari matriks P.
+- **Notasi:** P menyatakan matriks transisi dengan kolom berupa basis baru. x′ dan a′ menyatakan komponen baru vektor dan kovektor.
+- **Persamaan atau metode:** Substitusi v = P x′ ke dalam v = x, lalu bandingkan koefisiennya; untuk kovektor, hitung φ(f_j) = Σ_i P_ij a_i.
+- **Asumsi dan batas:** Rumus ini berlaku untuk basis berhingga dengan P invertibel; P tanpa invers tidak memberi basis baru.
+- **Contoh penerapan:** Untuk f1 = (1, 1) dan f2 = (0, 1), P = [[1, 0], [1, 1]]. Vektor v = (2, 3) memiliki x′ = (2, 1), dan kovektor a = (1, 2) memiliki a′ = (3, 2).
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan P pada komponen kovektor, padahal komponen kovektor berubah dengan transpos P.
+- **Keterkaitan:** Transformasi matriks linear dengan P⁻¹ MP dibahas pada Bab 14 buku ini sebagai bagian dari transformasi tensor.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada indeks dan dual</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat indeks atas dan bawah tertukar, atau saat basis dual dihitung dari basis yang salah.
+- **Cakupan:** Kesalahan menukar P dan Pᵀ, kesalahan letak indeks, dan kesalahan menganggap basis dual sama dengan basis asal.
+- **Kedalaman:** Pembaca memeriksa setiap komponen dengan menguji dua pasangan vektor dan kovektor, lalu menghitung nilai φ(v) langsung.
+- **Istilah dan definisi:** Nilai φ(v) harus sama dengan jumlah a_i x^i, apa pun basis yang dipakai, asalkan komponen dihitung di basis yang sama.
+- **Notasi:** φ(v) menyatakan nilai fungsional pada vektor. Jumlah a_i x^i disebut kontraksi komponen.
+- **Persamaan atau metode:** Sebelum transformasi, tulis dua hasil φ(v) dengan basis lama dan basis baru, lalu periksa bahwa keduanya sama.
+- **Asumsi dan batas:** Pemeriksaan ini tidak membuktikan rumus secara umum; ia hanya memverifikasi hasil pada contoh konkret.
+- **Contoh penerapan:** Untuk φ(x) = x1 + 2 x2 dan v = (2, 3), φ(v) = 8 di basis baku dan juga 8 di basis dengan x′ = (2, 1) dan a′ = (3, 2).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap indeks atas dan bawah hanya notasi, sehingga rumus transformasi keliru tidak terdeteksi.
+- **Keterkaitan:** Pemeriksaan silang ini dipakai ulang pada Bab 15 buku ini sebagai bagian dari audit kesalahan indeks.
 
 </details>
 
@@ -25469,44 +26023,94 @@
 <details>
 <summary><strong>Bab 12: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar eksterior, produk wedge, dan bentuk alternan” sebagai keterampilan terukur: pembaca harus menganalisis konstruksi multilinear/tensor untuk “Aljabar eksterior, produk wedge, dan bentuk alternan” melalui relasi atau sifat universal dan memeriksa perubahan basis. Gunakan produk wedge v∧v=0 dan relasi antikomutatif pada karakteristik yang sesuai; hubungkan basis wedge dengan indeks menaik dan bentuk alternan.
+**Fokus bab:** Bab ini memperkenalkan bentuk alternan dan produk wedge, lalu menunjukkan bahwa aljabar eksterior dua vektor berhubungan langsung dengan determinan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis konstruksi multilinear/tensor untuk “Aljabar eksterior, produk wedge, dan bentuk alternan” melalui relasi atau sifat universal dan memeriksa perubahan basis.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung produk wedge dua vektor dalam R², memeriksa sifat antisimetri, dan menghubungkan produk wedge dengan determinan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar eksterior, produk wedge, dan bentuk alternan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada aljabar eksterior ruang berdimensi hingga atas bilangan real atau kompleks. Bentuk diferensial dan integrasi di luar cakupan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
+<summary><strong>A. Bentuk alternan pada ruang vektor</strong></summary>
 
-**Brief:** Definisikan Λ(V) sebagai hasil bagi aljabar tensor oleh relasi yang menghasilkan v∧v=0. Tetapkan medan dasar dan jelaskan bahwa Λᵏ(V) dibangun oleh wedge k-vektor.
+**Brief:**
+- **Tujuan:** Mendefinisikan bentuk alternan sebagai pemetaan multilinear yang bernilai nol bila dua argumennya sama.
+- **Cakupan:** Definisi bentuk alternan dua argumen, contoh pada R², dan perbedaan dengan bentuk bilinear biasa.
+- **Kedalaman:** Pembaca menguji linearitas pemetaan di setiap argumen, lalu menguji bahwa nilainya nol bila argumen pertama dan kedua sama.
+- **Istilah dan definisi:** Bentuk alternan ω: V × V → F memenuhi ω(v, v) = 0 untuk setiap v dan karena itu ω(v, w) = −ω(w, v).
+- **Notasi:** ω menyatakan bentuk alternan. ω(v, w) = −ω(w, v) menyatakan antisimetri.
+- **Persamaan atau metode:** Uji linearitas di setiap argumen, lalu uji ω(v, v) = 0; dari keduanya antisimetri mengikuti dengan memperluas ω(v + w, v + w).
+- **Asumsi dan batas:** Setiap bentuk alternan adalah bilinear, tetapi tidak sebaliknya; bentuk simetris tak nol tidak alternan.
+- **Contoh penerapan:** Untuk ω(x, y) = x1 y2 − x2 y1 pada R², ω(e1, e1) = 0 dan ω(e1, e2) = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ω(v, w) = 0 untuk semua v, w sebagai satu-satunya syarat, padahal syarat dasarnya ω(v, v) = 0.
+- **Keterkaitan:** Bentuk bilinear dan matriks bentuknya dibahas di Bab 2 dan Bab 3 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
+<summary><strong>B. Produk wedge dua vektor</strong></summary>
 
-**Brief:** Turunkan relasi v∧w=−w∧v ketika konteks karakteristik mengizinkannya; bedakan relasi antikomutatif dari definisi alternasi dan nyatakan apa yang berubah pada karakteristik 2.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
-
-**Brief:** Untuk basis e₁,…,eₙ, jelaskan mengapa eᵢ₁∧…∧eᵢₖ dengan i₁<…<iₖ membentuk basis Λᵏ(V), lalu simpulkan dim Λᵏ(V)=binom(n,k) untuk dimensi hingga n.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
-
-**Brief:** Kerjakan contoh di V berdimensi tiga: hitung (e₁+e₂)∧(e₂+e₃), uraikan dengan bilinearitas, dan verifikasi tanda setelah menukar urutan faktor.
+**Brief:**
+- **Tujuan:** Mendefinisikan produk wedge v ∧ w sebagai elemen ruang Λ²V yang bersifat antisimetris dan bilinear.
+- **Cakupan:** Definisi v ∧ w, sifat v ∧ v = 0, dan rumus koordinat pada R² dan R³.
+- **Kedalaman:** Pembaca menguraikan v ∧ w dengan kombinasi basis e_i ∧ e_j, lalu menggunakan e_i ∧ e_i = 0 dan e_j ∧ e_i = −e_i ∧ e_j.
+- **Istilah dan definisi:** Λ²V adalah ruang vektor tempat v ∧ w hidup. v ∧ w = Σ_{i<j} (v_i w_j − v_j w_i) e_i ∧ e_j.
+- **Notasi:** ∧ menyatakan produk wedge. Indeks i < j dipakai agar setiap pasangan basis dihitung sekali.
+- **Persamaan atau metode:** Uraikan v dan w dalam basis, gunakan aturan bilinear dan antisimetri, lalu kumpulkan koefisien e_i ∧ e_j.
+- **Asumsi dan batas:** Produk wedge dua vektor di R² hanya memiliki satu koordinat bebas karena dim Λ²(R²) = 1.
+- **Contoh penerapan:** Untuk v = (1, 2) dan w = (3, 4) pada R², v ∧ w = (1·4 − 2·3) e1 ∧ e2 = −2 e1 ∧ e2.
+- **Kesalahan umum:** Kesalahan umum adalah menulis e1 ∧ e1 sebagai satu, padahal produk wedge elemen basis yang sama selalu nol.
+- **Keterkaitan:** Konstruksi ini memakai bentuk bilinear dari Bab 2 buku ini dan kombinasi linear dari Buku 05.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
+<summary><strong>C. Produk wedge dan determinan</strong></summary>
 
-**Brief:** Uji kasus v∧v dan dua vektor yang bergantung linear; jelaskan mengapa hasil wedge lenyap dan bedakan Λᵏ(V) dari produk tensor V⊗…⊗V.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa koefisien produk wedge dua vektor di R² adalah determinan matriks yang tersusun dari keduanya.
+- **Cakupan:** Hubungan v ∧ w dengan det[v w], dan contoh perhitungan pada R².
+- **Kedalaman:** Pembaca menyusun matriks dengan kolom v dan w, lalu membandingkan determinannya dengan koefisien e1 ∧ e2.
+- **Istilah dan definisi:** det[v w] = v1 w2 − v2 w1 untuk v, w ∈ R². Koefisien v ∧ w terhadap e1 ∧ e2 sama dengan nilai determinan ini.
+- **Notasi:** det menyatakan determinan matriks 2 × 2. [v w] menyatakan matriks dengan kolom v dan w.
+- **Persamaan atau metode:** Tulis matriks [v w], hitung determinannya dengan rumus 2 × 2, lalu bandingkan dengan koefisien produk wedge.
+- **Asumsi dan batas:** Hubungan ini berlaku untuk R² dengan basis baku; untuk dimensi lebih besar, produk wedge memuat banyak koefisien minor.
+- **Contoh penerapan:** Untuk v = (1, 2) dan w = (3, 4), det[v w] = 1·4 − 2·3 = −2, sama dengan koefisien produk wedge.
+- **Kesalahan umum:** Kesalahan umum adalah menukar urutan v dan w tanpa mengubah tanda, padahal v ∧ w = −w ∧ v.
+- **Keterkaitan:** Determinan 2 × 2 dibahas di Buku 06 Bab 10. Hubungan ini juga menjelaskan mengapa koefisien produk wedge bisa negatif.
+
+</details>
+
+<details>
+<summary><strong>D. Basis dan dimensi aljabar eksterior</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan basis Λ^k V dari pasangan indeks terurut, dan menurunkan dimensinya sebagai koefisien binomial.
+- **Cakupan:** Basis e_i1 ∧ e_i2 ∧ e_i3 dan seterusnya untuk i1 < i2 < i3, dimensi C(n, k), dan contoh untuk R³.
+- **Kedalaman:** Pembaca menghitung banyaknya subset k elemen dari n indeks, lalu menyatakan itu sebagai dimensi Λ^k V.
+- **Istilah dan definisi:** Λ^k V berdimensi C(n, k) = n! / (k! (n − k)!) untuk dim V = n. Λ^n V berdimensi 1.
+- **Notasi:** C(n, k) menyatakan koefisien binomial. n! menyatakan faktorial n.
+- **Persamaan atau metode:** Hitung banyak subset k indeks dari {1 sampai n} tanpa urutan, karena setiap urutan lain hanya mengubah tanda.
+- **Asumsi dan batas:** Rumus dimensi berlaku untuk V berdimensi hingga; untuk k > n, ruang Λ^k V bernilai nol.
+- **Contoh penerapan:** Untuk R³, dim Λ² = C(3, 2) = 3 dengan basis e1 ∧ e2, e1 ∧ e3, dan e2 ∧ e3.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung dim Λ^k V sebagai n^k, padahal aljabar eksterior hanya memuat pasangan indeks berbeda.
+- **Keterkaitan:** Dimensi ini dibandingkan dengan dimensi ruang simetris pada Bab 13 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada produk wedge</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan tanda dan kesalahan elemen nol saat produk wedge dihitung.
+- **Cakupan:** Kesalahan tanda antisimetri, kesalahan menganggap v ∧ v tak nol, dan kesalahan menukar urutan faktor.
+- **Kedalaman:** Pembaca menghitung produk wedge dua kali dengan urutan terbalik, lalu memeriksa bahwa hasilnya tepat berlawanan tanda.
+- **Istilah dan definisi:** Antisimetri berarti v ∧ w = −w ∧ v. Akibatnya v ∧ v = 0 untuk setiap v.
+- **Notasi:** v ∧ w menyatakan produk wedge. Tanda negatif menyatakan pertukaran urutan faktor.
+- **Persamaan atau metode:** Sebelum menyederhanakan, urutkan faktor sesuai indeks, lalu hapus faktor yang berulang.
+- **Asumsi dan batas:** Aturan ini hanya mengubah tanda; besar koefisien tidak berubah oleh pertukaran urutan.
+- **Contoh penerapan:** Untuk v = (1, 2) dan w = (3, 4), w ∧ v = 2 e1 ∧ e2, sehingga v ∧ w + w ∧ v = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap produk wedge komutatif, padahal sifat antisimetri berlaku sebaliknya.
+- **Keterkaitan:** Kesalahan tanda ini dibahas kembali sebagai contoh di Bab 15 buku ini.
 
 </details>
 
@@ -25515,44 +26119,94 @@
 <details>
 <summary><strong>Bab 13: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aljabar simetris, pangkat simetris, dan polinomial homogen” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen”. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
+**Fokus bab:** Bab ini memperkenalkan tensor simetris dan pangkat simetris, lalu menunjukkan hubungannya dengan polinomial homogen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Aljabar simetris, pangkat simetris, dan polinomial homogen”.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan basis dan dimensi pangkat simetris dua ruang kecil, serta menghubungkannya dengan polinomial homogen berderajat tertentu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aljabar simetris, pangkat simetris, dan polinomial homogen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada karakteristik nol, yaitu medan bilangan real atau kompleks. Aljabar simetris atas gelanggang umum tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
+<summary><strong>A. Tensor simetris dan antisimetris</strong></summary>
 
-**Brief:** Definisikan Sym(V) sebagai hasil bagi aljabar tensor oleh relasi v⊗w−w⊗v; jelaskan bahwa produk menjadi komutatif dan tetapkan medan dasar.
+**Brief:**
+- **Tujuan:** Mendefinisikan tensor simetris sebagai tensor yang tidak berubah bila dua indeksnya ditukar, dan tensor antisimetris yang berubah tanda.
+- **Cakupan:** Definisi tensor simetris pada V ⊗ V, contoh v ⊗ w + w ⊗ v, dan perbedaan dengan tensor antisimetris.
+- **Kedalaman:** Pembaca menukar kedua faktor simple tensor, lalu menjumlahkan atau mengurangkan hasilnya untuk memperoleh bagian simetris dan antisimetris.
+- **Istilah dan definisi:** Tensor t simetris bila τ(t) = t, dengan τ menukar dua faktor. Tensor antisimetris memenuhi τ(t) = −t.
+- **Notasi:** τ menyatakan operator pertukaran faktor. Bagian simetris dan antisimetris menyatakan hasil proyeksi t terhadap τ.
+- **Persamaan atau metode:** Tulis t dalam basis, lalu periksa koefisien t_ij = t_ji untuk simetris dan t_ij = −t_ji untuk antisimetris.
+- **Asumsi dan batas:** Tensor simetris tidak sama dengan tensor nol; setiap tensor dapat diuraikan menjadi bagian simetris dan antisimetris karena karakteristik bukan dua.
+- **Contoh penerapan:** Untuk v = e1 dan w = e2 pada R², v ⊗ w + w ⊗ v memiliki koefisien 1 pada posisi (1, 2) dan (2, 1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap v ⊗ w sendiri simetris, padahal simetri membutuhkan kombinasi dengan pertukaran.
+- **Keterkaitan:** Pertukaran faktor ini dikaitkan dengan bentuk bilinear simetris dari Bab 2 subbab B buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
+<summary><strong>B. Pangkat simetris S^k V</strong></summary>
 
-**Brief:** Hubungkan komponen derajat d, Symᵈ(V), dengan monomial homogen derajat d; bedakan konstruksi ini dari Λᵈ(V), yang menggunakan relasi alternan.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
-
-**Brief:** Untuk dimensi V=n, jelaskan basis monomial simetris dan rumus dim Symᵈ(V)=binom(n+d−1,d); nyatakan asumsi dimensi hingga.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
-
-**Brief:** Pada V dengan basis e₁,e₂, tulis contoh basis derajat dua e₁², e₁e₂, e₂²; tunjukkan bagaimana pertukaran faktor memberi kelas yang sama dalam hasil bagi.
+**Brief:**
+- **Tujuan:** Mendefinisikan pangkat simetris S^k V sebagai ruang tensor simetris berderajat k dengan perbandingan terhadap V^{⊗k}.
+- **Cakupan:** Definisi S^k V sebagai subruang simetris, dan contoh untuk k = 2 pada R².
+- **Kedalaman:** Pembaca menghitung S^2 V sebagai subruang V ⊗ V yang invarian terhadap pertukaran faktor, lalu menentukan basisnya.
+- **Istilah dan definisi:** S^k V adalah subruang V^{⊗k} yang tetap bila faktor dipertukarkan. Dimensinya kurang dari atau sama dengan (dim V)^k.
+- **Notasi:** S^k V menyatakan pangkat simetris ke-k. Notasi V^{⊗k} menyatakan produk tensor k salinan V.
+- **Persamaan atau metode:** Tentukan basis subruang simetris dengan menjumlahkan simple tensor yang dipertukarkan, lalu hitung dimensinya.
+- **Asumsi dan batas:** Konstruksi ini berbeda dari Λ^k V pada Bab 12 buku ini, karena pertukaran faktor tidak mengubah tanda.
+- **Contoh penerapan:** Untuk R² dan k = 2, S²(R²) memiliki basis e1 ⊗ e1, e1 ⊗ e2 + e2 ⊗ e1, dan e2 ⊗ e2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap S^k V sama dengan V^{⊗k}, padahal S^k V hanya subruang simetrisnya.
+- **Keterkaitan:** Hubungan dimensi S^k V dibahas di subbab D bab ini. Ruang V^{⊗k} dibahas di Bab 8 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
+<summary><strong>C. Polinomial homogen sebagai ruang simetris</strong></summary>
 
-**Brief:** Bandingkan hasil kali simetris dengan produk tensor dan wedge: berikan contoh relasi yang berlaku pada satu konstruksi tetapi tidak pada konstruksi lain, lalu identifikasi kekeliruan menyamakan istilah simetris dengan matriks simetris.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa polinomial homogen berderajat k dalam n variabel dapat dipandang sebagai bagian dari ruang simetris.
+- **Cakupan:** Polinomial homogen derajat k, identifikasi dengan S^k(V*), dan contoh x1² + x1 x2 pada R².
+- **Kedalaman:** Pembaca menulis polinomial homogen sebagai kombinasi monomial berderajat sama, lalu mencocokkan setiap monomial dengan simple tensor simetris.
+- **Istilah dan definisi:** Polinomial homogen p(x) = Σ c_α x^α dengan |α| = k. Identifikasi ini menghubungkan p dengan tensor simetris berderajat k.
+- **Notasi:** x^α menyatakan monomial dengan multi-indeks α. |α| menyatakan jumlah eksponen.
+- **Persamaan atau metode:** Tulis semua monomial derajat k, bentuk koefisien tensor simetris dengan membagi koefisien campuran, lalu cek simetrinya.
+- **Asumsi dan batas:** Identifikasi ini memerlukan karakteristik nol agar pembagian koefisien tidak bermasalah.
+- **Contoh penerapan:** Polinomial x1² + x1 x2 pada R² berderajat dua; koefisien campuran tensor simetrisnya adalah setengah dari 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap polinomial adalah homogen, padahal polinomial homogen harus memiliki semua suku berderajat sama.
+- **Keterkaitan:** Konsep polinomial dan derajat dibahas pada Buku 03. Identifikasi ini dibandingkan dengan bentuk kuadratik di Bab 4 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Dimensi ruang simetris</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan dimensi S^k(F^n) sebagai banyaknya monomial berderajat k dalam n variabel.
+- **Cakupan:** Rumus dimensi C(n + k − 1, k), dan contoh untuk n = 2, k = 2 serta n = 3, k = 2.
+- **Kedalaman:** Pembaca menghitung banyaknya multi-indeks α dengan |α| = k, lalu menyamakannya dengan rumus koefisien binomial.
+- **Istilah dan definisi:** dim S^k(F^n) = C(n + k − 1, k). Setiap monomial berderajat k menjadi satu elemen basis.
+- **Notasi:** C(n + k − 1, k) menyatakan koefisien binomial. Monomial x^α menjadi elemen basis tensor simetris.
+- **Persamaan atau metode:** Hitung banyaknya tupel (α1 sampai αn) dengan jumlah k, lalu gunakan teknik bintang dan batang untuk menurunkan rumus.
+- **Asumsi dan batas:** Rumus dimensi ini tidak berlaku untuk V berdimensi tak hingga; hanya ruang berdimensi hingga yang dibahas di buku ini.
+- **Contoh penerapan:** Untuk n = 2 dan k = 2, dim = C(3, 2) = 3, sesuai basis x², xy, dan y². Untuk n = 3 dan k = 2, dim = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan dimensi S^k(F^n) dengan n^k, padahal monomial dengan urutan berbeda dianggap sama.
+- **Keterkaitan:** Perbandingan dengan dimensi ruang eksterior pada Bab 12 subbab D buku ini memperlihatkan perbedaan kedua konstruksi.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada simetris dan eksterior</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat ruang simetris dan ruang eksterior dicampur, terutama pada tanda dan dimensi.
+- **Cakupan:** Kesalahan menyamakan tanda simetri dengan tanda antisimetri, kesalahan dimensi, dan kesalahan menerapkan rumus pada urutan terbalik.
+- **Kedalaman:** Pembaca memeriksa setiap tensor dengan uji pertukaran faktor, lalu memilih rumus dimensi yang sesuai dengan jenis konstruksi.
+- **Istilah dan definisi:** Tensor simetris tidak berubah saat faktor dipertukarkan, sedangkan tensor antisimetris berubah tanda. Keduanya berbeda.
+- **Notasi:** Uji pertukaran menentukan jenis tensor. Rumus dimensi C(n, k) dipakai untuk eksterior, dan C(n + k − 1, k) untuk simetris.
+- **Persamaan atau metode:** Sebelum menghitung dimensi, tentukan apakah konstruksi simetris atau antisimetris, lalu pilih rumus yang sesuai.
+- **Asumsi dan batas:** Pemeriksaan ini mengandalkan karakteristik nol; untuk karakteristik lain, perbedaan kedua konstruksi bisa berubah.
+- **Contoh penerapan:** Untuk n = 3 dan k = 2, S² berdimensi 6, sedangkan Λ² berdimensi 3; keduanya berbeda.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap bentuk alternan dan bentuk simetris memiliki dimensi yang sama hanya karena jumlah basisnya tampak serupa.
+- **Keterkaitan:** Perbedaan ini menjadi pelajaran kunci untuk audit kesalahan pada Bab 15 buku ini.
 
 </details>
 
@@ -25561,44 +26215,94 @@
 <details>
 <summary><strong>Bab 14: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Fokus bab:** Bab ini menurunkan rumus transformasi komponen tensor dua indeks ketika basis diganti, lalu menerapkannya pada bentuk bilinear dan matriks linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung komponen tensor dua indeks setelah perubahan basis, membedakan transformasi kovarian, kontravarian, dan campuran, serta menerapkannya pada contoh konkret.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada transformasi antara dua basis ruang berdimensi hingga. Transformasi tensor pada koordinat lengkung di luar cakupan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
+<summary><strong>A. Komponen tensor terhadap basis</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dalam Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
+**Brief:**
+- **Tujuan:** Menjelaskan komponen tensor dua indeks terhadap basis, sebagai koefisien pada kombinasi basis produk.
+- **Cakupan:** Komponen t^{ij} untuk tensor t = Σ t^{ij} e_i ⊗ e_j, dengan contoh tensor e1 ⊗ e1 pada R².
+- **Kedalaman:** Pembaca menuliskan tensor sebagai matriks komponen, lalu membaca koefisiennya terhadap basis produk.
+- **Istilah dan definisi:** Komponen tensor dua indeks membentuk matriks T dengan entri t^{ij}. Basis produk {e_i ⊗ e_j} memberi koordinat untuk setiap tensor.
+- **Notasi:** t^{ij} menyatakan komponen tensor pada posisi (i, j). Matriks T menyatakan kumpulan komponen itu.
+- **Persamaan atau metode:** Hitung koefisien tensor dengan membandingkan t dengan kombinasi basis produk, lalu susun koefisien menjadi matriks.
+- **Asumsi dan batas:** Komponen ini bergantung pada basis yang dipilih, sedangkan tensor sebagai objek tidak bergantung pada basis.
+- **Contoh penerapan:** Tensor e1 ⊗ e1 pada R² memiliki matriks komponen [[1, 0], [0, 0]].
+- **Kesalahan umum:** Kesalahan umum adalah membaca baris dan kolom matriks komponen tertukar, padahal urutan indeks menentukan arah tensor.
+- **Keterkaitan:** Koordinat terhadap basis dibahas di Buku 07 Bab 9. Matriks komponen tensor dipakai di Bab 7 buku ini untuk memeriksa rank.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
+<summary><strong>B. Transformasi tensor kontravarian dua indeks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
-
-**Brief:** Susun alur metode untuk “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan sifat universal produk tensor: pemetaan bilinear V×W→U berkorespondensi dengan pemetaan linear V⊗W→U.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan rumus transformasi komponen tensor kontravarian dua indeks, yaitu T′ = P⁻¹ T (P⁻¹)ᵀ.
+- **Cakupan:** Hubungan basis lama e dan basis baru f, rumus transformasi komponen, dan contoh pada R².
+- **Kedalaman:** Pembaca menyatakan e_i dalam basis f memakai P⁻¹, lalu mensubstitusi ke dalam t = Σ t^{ij} e_i ⊗ e_j.
+- **Istilah dan definisi:** Karena e_i = Σ_k (P⁻¹)_{ki} f_k, komponen baru memenuhi t′^{kl} = Σ (P⁻¹)_{ki} t^{ij} (P⁻¹)_{lj}.
+- **Notasi:** P⁻¹ menyatakan invers matriks transisi. (P⁻¹)ᵀ menyatakan transpos invers tersebut.
+- **Persamaan atau metode:** Substitusi e_i ke dalam tensor, kumpulkan koefisien f_k ⊗ f_l, lalu tulis hasilnya sebagai perkalian matriks.
+- **Asumsi dan batas:** Rumus ini hanya berlaku untuk tensor kontravarian dua indeks; untuk tensor kovarian, digunakan P dan Pᵀ.
+- **Contoh penerapan:** Untuk P = [[1, 0], [1, 1]] dan T = E11 = [[1, 0], [0, 0]], hasil T′ = [[1, −1], [−1, 1]].
+- **Kesalahan umum:** Kesalahan umum adalah memakai P sebagai pengganti P⁻¹ pada tensor kontravarian, sehingga arah transformasi terbalik.
+- **Keterkaitan:** Kontravarian pada vektor dibahas di Bab 11 subbab C buku ini. Transformasi ini dipakai ulang untuk tensor dua indeks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
+<summary><strong>C. Transformasi bentuk bilinear sebagai tensor kovarian</strong></summary>
 
-**Brief:** Uji “Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa matriks bentuk bilinear A berubah menurut A′ = PᵀAP, sebagai kasus tensor kovarian dua indeks.
+- **Cakupan:** Hubungan nilai bentuk pada basis baru dan rumus kongruensi, dengan contoh pada matriks A dari Bab 3 buku ini.
+- **Kedalaman:** Pembaca menghitung b(f_k, f_l) = Σ P_ik A_ij P_jl, lalu menyatakan hasil sebagai PᵀAP.
+- **Istilah dan definisi:** A′_kl = b(f_k, f_l). Karena f_k = Σ_i P_ik e_i, hasilnya adalah (PᵀAP)_{kl}.
+- **Notasi:** A menyatakan matriks bentuk terhadap basis lama. A′ menyatakan matriks bentuk terhadap basis baru.
+- **Persamaan atau metode:** Substitusi f_k dan f_l ke dalam bentuk bilinear, lalu susun koefisien menjadi perkalian Pᵀ, A, dan P.
+- **Asumsi dan batas:** Transformasi ini berbeda dari rumus P⁻¹AP untuk operator linear; bentuk bilinear memakai kongruensi.
+- **Contoh penerapan:** Untuk A = [[1, 2], [−1, 3]] dan P = [[1, 1], [0, 1]], A′ = [[1, 3], [0, 5]], sesuai hasil di Bab 3 subbab B buku ini.
+- **Kesalahan umum:** Kesalahan umum adalah memakai P⁻¹AP untuk bentuk bilinear, padahal rumus itu hanya berlaku untuk matriks operator.
+- **Keterkaitan:** Matriks A sebagai bentuk bilinear dibahas pada Bab 3 buku ini. Rumus kongruensi di sini menjadi dasar Bab 4 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Transformasi campuran dan matriks linear</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan transformasi tensor campuran V* ⊗ V, yang berkorespondensi dengan matriks transformasi linear.
+- **Cakupan:** Rumus M′ = P⁻¹ M P untuk matriks transformasi linear M, dan contoh dengan M = diag(2, 3).
+- **Kedalaman:** Pembaca menghitung M f_j dalam basis f, lalu menyusun kolom matriks baru dari koefisien itu.
+- **Istilah dan definisi:** Jika M menyatakan transformasi linear V → V, maka M′ = P⁻¹MP adalah matriksnya terhadap basis f.
+- **Notasi:** M′ menyatakan matriks baru. P⁻¹MP menyatakan konjugasi M oleh P.
+- **Persamaan atau metode:** Hitung M f_j, nyatakan hasilnya sebagai kombinasi f, lalu baca koefisien sebagai kolom M′.
+- **Asumsi dan batas:** Transformasi ini berbeda dari kongruensi PᵀAP pada bentuk bilinear. Kedua rumus tidak boleh dipertukarkan.
+- **Contoh penerapan:** Untuk M = diag(2, 3) dan P = [[1, 1], [0, 1]], M′ = [[2, −1], [0, 3]].
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan konjugasi P⁻¹MP dengan kongruensi PᵀMP, padahal keduanya memberi hasil berbeda.
+- **Keterkaitan:** Konjugasi matriks dibahas di Buku 07 Bab 15. Hubungan dengan nilai eigen dibahas di Buku 08 Bab 2.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum pada transformasi komponen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kesalahan saat komponen tensor ditransformasi dengan rumus yang salah atau dengan arah basis yang terbalik.
+- **Cakupan:** Kesalahan memakai P dan P⁻¹ bergantian, kesalahan menukar transpos, dan kesalahan menerapkan rumus vektor pada tensor dua indeks.
+- **Kedalaman:** Pembaca memeriksa transformasi dengan menghitung satu contoh konkret langsung dari definisi, lalu membandingkan dengan rumus.
+- **Istilah dan definisi:** Setiap rumus transformasi harus sesuai dengan jenis objeknya: vektor, kovektor, bentuk bilinear, atau matriks linear.
+- **Notasi:** Jenis objek menentukan letak P, P⁻¹, dan transposnya. Pemeriksaan dengan contoh konkret menguji ketepatan rumus.
+- **Persamaan atau metode:** Sebelum transformasi, catat jenis objek dan arah basis baru, lalu pilih rumus yang sesuai dan verifikasi dengan satu contoh.
+- **Asumsi dan batas:** Verifikasi contoh konkret tidak membuktikan rumus umum, tetapi cukup untuk menangkap kesalahan letak indeks.
+- **Contoh penerapan:** Untuk A = [[1, 2], [−1, 3]], rumus P⁻¹AP tidak sama dengan PᵀAP pada P = [[1, 1], [0, 1]], sehingga salah pilih rumus terlihat jelas.
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan rumus transformasi matriks linear pada bentuk bilinear, sehingga hasilnya tidak memenuhi definisi.
+- **Keterkaitan:** Pemeriksaan ini dipakai ulang pada Bab 15 buku ini untuk audit kesalahan transformasi.
 
 </details>
 
@@ -25607,44 +26311,94 @@
 <details>
 <summary><strong>Bab 15: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh pembuktian sifat universal dan kesalahan indeks” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh pembuktian sifat universal dan kesalahan indeks”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini menyusun contoh pembuktian lengkap dari sifat universal dan dimensi produk tensor, lalu mengaudit kesalahan indeks yang paling sering muncul.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh pembuktian sifat universal dan kesalahan indeks”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menulis pembuktian sifat universal pada contoh konkret, menghitung dimensi dan basis tensor dengan benar, dan mengenali kesalahan indeks dalam perhitungan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh pembuktian sifat universal dan kesalahan indeks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada multilinear, tensor, aljabar eksterior, dan aljabar simetris; geometri diferensial dan teori representasi lanjutan tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya memuat contoh berdimensi kecil dan audit berbasis perhitungan. Pembuktian umum untuk dimensi tak hingga tidak dibahas di sini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
+<summary><strong>A. Pembuktian sifat universal pada contoh konkret</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Contoh pembuktian sifat universal dan kesalahan indeks” pada Aljabar Multilinear dan Tensor.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan sifat universal produk tensor untuk pemetaan bilinear konkret pada R² × R², sebagai contoh lengkap.
+- **Cakupan:** Pemetaan b(x, y) = x1 y2 pada R² × R², pembentukan T pada basis produk, dan pemeriksaan T(v ⊗ w) = b(v, w).
+- **Kedalaman:** Pembaca menentukan T(e_i ⊗ f_j) = b(e_i, f_j), memperluasnya secara linear, lalu menguji nilainya pada vektor umum.
+- **Istilah dan definisi:** Untuk setiap v dan w, berlaku T(v ⊗ w) = Σ v_i w_j b(e_i, f_j) = b(v, w) karena b bilinear.
+- **Notasi:** v_i dan w_j menyatakan koordinat vektor. b(e_i, f_j) menyatakan nilai bilinear pada pasangan basis.
+- **Persamaan atau metode:** Tulis hasil b(e_i, f_j) dalam tabel, bentuk T, lalu periksa bahwa T(v ⊗ w) sama dengan b(v, w) untuk v dan w umum.
+- **Asumsi dan batas:** Pembuktian ini bergantung pada bilinearitas b; jika b tidak bilinear, T tidak dapat didefinisikan dengan cara ini.
+- **Contoh penerapan:** Untuk v = (1, 2) dan w = (3, 4), b(v, w) = v1 · w2 = 1 · 4 = 4, dan T(v ⊗ w) = 4, sesuai.
+- **Kesalahan umum:** Kesalahan umum adalah memeriksa sifat universal hanya pada satu pasangan v, w dan menyimpulkan bahwa T sudah tepat.
+- **Keterkaitan:** Pembuktian umum sifat universal ada di Bab 6 buku ini. Bab ini memberi contoh konkret untuk pemeriksaan itu.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
+<summary><strong>B. Pembuktian dimensi dan basis tensor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh pembuktian sifat universal dan kesalahan indeks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh pembuktian sifat universal dan kesalahan indeks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh pembuktian sifat universal dan kesalahan indeks” dalam Aljabar Multilinear dan Tensor; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa R² ⊗ R³ berdimensi 6 dan menyusun basisnya dari hasil kali basis masing-masing ruang.
+- **Cakupan:** Basis {e_i ⊗ f_j} untuk i = 1, 2 dan j = 1, 2, 3, serta pembuktian kebebasan linearnya.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap simple tensor dapat diuraikan dalam basis, lalu menunjukkan bahwa koefisien tunggal.
+- **Istilah dan definisi:** Setiap t ∈ R² ⊗ R³ dapat ditulis sebagai Σ t_ij e_i ⊗ f_j, dan koefisien t_ij unik.
+- **Notasi:** t_ij menyatakan koefisien tensor pada basis produk. Dimensi ditentukan oleh banyaknya pasangan (i, j).
+- **Persamaan atau metode:** Tunjukkan pembangkitan dengan uraian simple tensor, lalu tunjukkan kebebasan linear dengan koefisien nol.
+- **Asumsi dan batas:** Dimensi produk tensor tidak sama dengan dimensi produk Cartesius R² × R³, yang berdimensi 5.
+- **Contoh penerapan:** Untuk R² ⊗ R³, banyaknya basis adalah 2 · 3 = 6, sedangkan R² × R³ berdimensi 2 + 3 = 5.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan dimensi produk tensor dengan dimensi produk Cartesius, padahal keduanya berbeda.
+- **Keterkaitan:** Rumus dimensi ini sudah dibahas di Bab 8 subbab A buku ini. Contoh ini memberi perhitungan konkret untuk rumus itu.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
+<summary><strong>C. Perhitungan tensor dan kontraksi konkret</strong></summary>
 
-**Brief:** Uji “Contoh pembuktian sifat universal dan kesalahan indeks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung tensor konkret dan kontraksinya pada R², sebagai latihan menggabungkan konsep dasar.
+- **Cakupan:** Tensor t = e^1 ⊗ e_1 + 2 e^2 ⊗ e_2 pada R² dan kontraksinya dengan evaluasi dual, serta cek dengan jejak.
+- **Kedalaman:** Pembaca menyusun matriks koefisien t, menghitung kontraksi sebagai jumlah entri diagonal, lalu membandingkan dengan jejak.
+- **Istilah dan definisi:** Kontraksi C(t) = Σ t_ii untuk t ∈ V* ⊗ V. Untuk matriks koefisien, C(t) sama dengan jejak matriks itu.
+- **Notasi:** C(t) menyatakan kontraksi. tr(T) menyatakan jejak matriks koefisien T.
+- **Persamaan atau metode:** Susun matriks T, jumlahkan entri diagonal, lalu bandingkan dengan jejak untuk memastikan hasil.
+- **Asumsi dan batas:** Hasil ini berlaku untuk tensor dalam V* ⊗ V; untuk tensor dalam V ⊗ W dengan W ≠ V*, kontraksi perlu didefinisikan ulang.
+- **Contoh penerapan:** Untuk T = [[1, 0], [0, 2]], C(t) = 1 + 2 = 3, sesuai jejak matriks itu.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan semua entri matriks sebagai kontraksi, padahal kontraksi hanya menjumlahkan entri diagonal.
+- **Keterkaitan:** Kontraksi dibahas lebih lanjut di Bab 10 buku ini. Jejak transformasi terinduksi dibahas di Bab 9 subbab D buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Audit kesalahan indeks pada tensor</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengaudit kesalahan indeks yang paling sering muncul pada perhitungan tensor, transformasi, dan kontraksi.
+- **Cakupan:** Kesalahan indeks atas dan bawah, urutan P dan Pᵀ, dan pemasangan indeks yang tidak sejenis.
+- **Kedalaman:** Pembaca menulis setiap langkah dengan indeks eksplisit, lalu memeriksa setiap jumlah apakah indeksnya saling berpasangan.
+- **Istilah dan definisi:** Indeks yang dijumlahkan harus muncul sekali di atas dan sekali di bawah. Hasil akhir hanya memuat indeks bebas.
+- **Notasi:** Indeks bebas menyatakan indeks yang tidak dijumlahkan. Indeks yang dijumlahkan disebut indeks bisu.
+- **Persamaan atau metode:** Tulis ulang setiap rumus dengan indeks eksplisit, hitung ulang dengan contoh kecil, lalu bandingkan hasilnya.
+- **Asumsi dan batas:** Audit ini hanya menangkap kesalahan struktural; kebenaran rumus tetap perlu dibuktikan dengan definisi.
+- **Contoh penerapan:** Pada rumus t′ = P⁻¹ T (P⁻¹)ᵀ, indeks bebas hanya k dan l, sedangkan i dan j dijumlahkan.
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan dua indeks yang keduanya berada di bawah, padahal pasangan yang benar selalu satu atas dan satu bawah.
+- **Keterkaitan:** Aturan pemasangan indeks ini berakar pada definisi kontraksi di Bab 10 buku ini dan konvensi di Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Ringkasan audit dan batas penerapan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Merangkum hasil audit dan menyatakan batas penerapan konsep tensor untuk pembaca buku ini.
+- **Cakupan:** Daftar pemeriksaan ringkas: bilinearitas, sifat universal, dimensi, transformasi, dan kontraksi.
+- **Kedalaman:** Pembaca mengulang setiap pemeriksaan dengan contoh konkret, lalu mencatat setiap kegagalan sebagai kesalahan yang perlu diperbaiki.
+- **Istilah dan definisi:** Pemeriksaan audit mencakup empat hal: bilinearitas, pembangkitan basis, rumus dimensi, dan letak indeks dalam transformasi.
+- **Notasi:** Audit adalah pemeriksaan terhadap definisi dan rumus yang sudah dibuktikan. Ia tidak menggantikan pembuktian.
+- **Persamaan atau metode:** Gunakan daftar ini setelah setiap perhitungan, lalu tandai langkah yang belum diuji dengan contoh konkret.
+- **Asumsi dan batas:** Konsep multilinear penuh di luar cakupan buku ini, seperti tensor pada geometri diferensial dan teori representasi lanjutan.
+- **Contoh penerapan:** Untuk contoh pada R², daftar pemeriksaan ini memberi hasil yang sama dengan perhitungan langsung pada basis baku.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap audit yang lolos sebagai bukti umum, padahal audit hanya menguji contoh yang dipilih.
+- **Keterkaitan:** Ringkasan ini menutup Buku 18. Produk tensor atas modul dirujuk kembali ke Buku 15 tentang modul.
 
 </details>
 
