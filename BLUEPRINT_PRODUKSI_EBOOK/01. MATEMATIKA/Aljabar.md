@@ -250,7 +250,7 @@
 - **Tujuan:** Pembaca dapat menerjemahkan “x dikurangi 5”, “5 dikurangi x”, “a kurang dari b”, dan “3 lebih dari x” secara berbeda sesuai urutannya.
 - **Cakupan:** Tiga pola frasa berurutan dengan dua operand; setiap pola diberi pasangan contoh.
 - **Kedalaman:** Tabel pasangan kalimat dan ekspresinya, dibaca langsung sebagai contoh.
-- **Istilah dan definisi:** Frasa “dikurangi” menulis a − b untuk “a dikurangi b”. Frasa “kurang dari” membalik urutan, sehingga “a kurang dari b” ditulis b − a. Frasa “lebih dari” mengikuti urutan biasa, yaitu “a lebih dari b” ditulis a − b.
+- **Istilah dan definisi:** Frasa “dikurangi” menulis a − b untuk “a dikurangi b”. Frasa “kurang dari” membalik urutan, sehingga “a kurang dari b” ditulis b − a. Frasa “lebih dari” mengikuti urutan biasa dan menambahkan, yaitu “a lebih dari b” ditulis b + a.
 - **Notasi:** “x dikurangi 5” menjadi x − 5; “5 dikurangi x” menjadi 5 − x; “a kurang dari b” menjadi b − a; “3 lebih dari x” menjadi x + 3.
 - **Persamaan atau metode:** Ingat urutan terbalik pada frasa kurang dari.
 - **Asumsi dan batas:** Hanya frasa dengan dua operand. Frasa bertingkat dibahas di Subbab E.
@@ -1852,7 +1852,7 @@
 - **Persamaan atau metode:** a/b = c/d ⇔ ad = bc untuk b ≠ 0 dan d ≠ 0.
 - **Asumsi dan batas:** Penyebut harus konstanta tak nol. Perkalian silang untuk penyebut variabel dibahas di Bab 5.
 - **Contoh penerapan:** x/3 = (x + 2)/5 ⇒ 5x = 3x + 6 ⇒ x = 3.
-- **Kesalahan umum:** Menyilangkan bentuk yang berupa penjumlahan, misalnya (a + b)/c = d/e tidak sama dengan a + b = cd/e.
+- **Kesalahan umum:** Menyilangkan a + b/c = d/e menjadi (a + b)e = cd. Dengan a = 1, b = 2, c = 2, d = 2, e = 1, ruas kiri bernilai 2 dan (ac + b)e = cd = 4 benar, sedangkan (a + b)e = 3 salah.
 - **Keterkaitan:** Subbab C untuk penghilangan pecahan. Bab 5 Subbab B untuk perkalian dengan penyebut bernilai tak nol.
 
 </details>
@@ -2696,7 +2696,7 @@
 - **Kedalaman:** Pemecahan dua kasus lalu pembagian dengan koefisien positif yang tidak mengubah arah.
 - **Istilah dan definisi:** Koefisien a pada |ax + b| memengaruhi lebar interval solusi dan arah pembagian oleh a.
 - **Notasi:** Hasil ditulis sebagai (−∞, −2) ∪ (3, ∞).
-- **Persamaan atau metode:** Pecah menjadi dua pertidaksamaan linear, lalu bagi dengan a > 0.
+- **Persamaan atau metode:** Pecah menjadi dua pertidaksamaan linear, lalu bagi dengan a; bila a < 0, balik arah pertidaksamaan.
 - **Asumsi dan batas:** a > 0 pada contoh utama. Koefisien negatif menambah pembalikan tanda seperti di Bab 11 Subbab D.
 - **Contoh penerapan:** |2x − 1| > 5 ⇒ x > 3 atau x < −2.
 - **Kesalahan umum:** Lupa membagi konstanta dengan 2 saat menyelesaikan kasus; menulis x > 3 dan x < −2 sebagai irisan.
@@ -3335,7 +3335,7 @@
 - **Notasi:** fg = 0 sebagai kesamaan polinomial.
 - **Persamaan atau metode:** Gunakan aturan derajat pada bagian A untuk memastikan bahwa hasil kali polinomial tak nol tidak nol.
 - **Asumsi dan batas:** Medan koefisien. Pada gelanggang dengan pembagi nol, kesimpulan ini tidak berlaku.
-- **Contoh penerapan:** Jika (x − 2)(x − 5) = 0 sebagai fungsi di ℝ, maka x = 2 atau x = 5. Sebagai polinomial, faktor yang lain harus nol.
+- **Contoh penerapan:** Jika (x − 2)(x − 5) = 0 sebagai fungsi di ℝ, maka x = 2 atau x = 5. Sebagai polinomial, (x − 2)(x − 5) bukan polinomial nol karena derajatnya 2; hasil kali dua polinomial tak nol tidak pernah nol, karena deg(fg) = deg f + deg g.
 - **Kesalahan umum:** Menyatakan (x − 2)(x − 5) = 0 sebagai polinomial hanya karena nilainya nol di dua titik; mengabaikan syarat medan.
 - **Keterkaitan:** Subbab A untuk derajat. Bab 7 Subbab B untuk teorema faktor.
 
