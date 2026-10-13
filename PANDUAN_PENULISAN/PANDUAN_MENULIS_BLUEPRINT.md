@@ -57,6 +57,9 @@ AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Age
 
 </details>
 </details>
+
+___
+
 <details>
 <summary><strong>2. HIERARKI ATURAN DAN OTORITAS</strong></summary>
 
