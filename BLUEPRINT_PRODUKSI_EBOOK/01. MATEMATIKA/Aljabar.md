@@ -23491,7 +23491,7 @@
 
 **Cakupan:** Aksi kiri dan kanan, orbit, stabilizer, aksi transitif dan bebas, aksi pada koset, graf, dan himpunan bagian, konjugasi, kelas konjugasi, lemma Burnside, pewarnaan poligon, dan kernel aksi.
 
-**Batas cakupan:** Teori graf umum dan kombinatorika aljabar yang lebih luas tidak dianggap tercakup hanya oleh contoh aksi pada graf. Pewarnaan dibatasi pada poligon dan simetrinya (Bab 12).
+**Batas cakupan:** Teori graf umum dan kombinatorika aljabar yang lebih luas tidak dianggap tercakup hanya oleh contoh aksi pada graf. Pewarnaan dibatasi pada poligon dan simetrinya (Bab 12). Aksi grup dalam buku ini bukan teori representasi atau teori invarian, dan buku ini tidak mengklaim kedua teori itu tercakup hanya karena aksi grup dibahas.
 
 **Hasil belajar:** Memverifikasi definisi aksi grup; menentukan orbit dan stabilizer; menerapkan teorema orbit-stabilizer dan lemma Burnside; menghitung simetri konfigurasi; mengidentifikasi kernel dan faithfulness aksi.
 
@@ -24374,7 +24374,7 @@
 <summary><strong>A. Automorfisme graf sebagai aksi</strong></summary>
 
 **Brief:**
-- **Tujuan:** Mendefinisikan automorfisme graf sebagai permutasi titik yang mengawetkan keadilan sisi, dan membuktikan bahwa automorfisme membentuk grup.
+- **Tujuan:** Mendefinisikan automorfisme graf sebagai permutasi titik yang mengawetkan ketetanggaan sisi, dan membuktikan bahwa automorfisme membentuk grup.
 - **Cakupan:** Definisi graf sederhana, automorfisme sebagai bijeksi titik yang mengawetkan sisi, dan grup automorfisme Aut(Γ).
 - **Kedalaman:** Pembaca menunjukkan bahwa komposisi dan invers automorfisme tetap automorfisme, sehingga Aut(Γ) merupakan subgrup dari Sym(V).
 - **Istilah dan definisi:** Graf sederhana Γ = (V, E) memiliki himpunan titik V dan himpunan sisi E. Automorfisme adalah bijeksi σ: V → V dengan {u, v} ∈ E jika dan hanya jika {σ(u), σ(v)} ∈ E.
@@ -24545,7 +24545,7 @@
 - **Notasi:** |X/G| menyatakan banyak orbit, bukan banyak elemen X; kedua hasil ini sering keliru ketika grup berukuran besar.
 - **Persamaan atau metode:** Sebelum menghitung, tulis daftar grup dan syarat aksinya, lalu hitung Fix(g) untuk setiap g dan periksa jumlah total.
 - **Asumsi dan batas:** Pemeriksaan bilangan bulat tidak membuktikan hasil benar, tetapi pecahan selalu menunjukkan bahwa ada elemen grup yang terlewat.
-- **Contoh penerapan:** Pada S₃ pada {1, 2, 3}, jika hanya e dan transposisi yang dihitung, hasilnya (3 + 3)/3 = 2 dan jelas salah karena siklus tiga juga ada.
+- **Contoh penerapan:** Pada S₃ yang bekerja pada {1, 2, 3}, identitas memiliki 3 titik tetap dan setiap transposisi memiliki 1 titik tetap. Jika hanya e dan ketiga transposisi dihitung, jumlah titik tetap adalah 3 + 3·1 = 6. Membagi 6 dengan 4 elemen yang terhitung menghasilkan 3/2, bukan bilangan bulat, yang menandakan ada elemen yang terlewat. Membagi dengan |S₃| = 6 menghasilkan 1, yaitu satu orbit.
 - **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa lemma Burnside selalu memberi hasil yang sama dengan daftar orbit tanpa memeriksa grup kerja.
 - **Keterkaitan:** Audit penghitungan simetri lebih luas dibahas di Bab 15 buku ini. Kesalahan grup kerja juga dibahas di Bab 14 buku ini.
 
@@ -24950,7 +24950,7 @@
 
 **Posisi dalam seri:** Buku kedelapan belas cabang Aljabar, sesudah Buku 17. Dibangun di atas Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar. Buku 06 dipakai untuk matriks dan determinan, dan Buku 08 Bab 10 sebagai contoh matriks simetris.
 
-**Prasyarat:** Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar; Buku 06 untuk perkalian matriks, matriks identitas, dan determinan 2 × 2 dan 3 × 3.
+**Prasyarat:** Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar; Buku 06 untuk perkalian matriks, matriks identitas, dan determinan 2 × 2 dan 3 × 3; Buku 08 Bab 10 untuk matriks simetris, diagonalisasi, dan tanda nilai eigen yang dipakai di Bab 4.
 
 **Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 11 (pemetaan bilinear dan multilinear, bentuk bilinear dan kuadratik, matriks bentuk, produk tensor, sifat universal, rank, dimensi, transformasi terinduksi, kontraksi, dan ruang dual). Pengayaan: Bab 12 sampai Bab 14 (aljabar eksterior, aljabar simetris, dan koordinat tensor). Bab 15 untuk contoh pembuktian dan audit indeks.
 
@@ -24958,7 +24958,7 @@
 
 **Cakupan:** Pemetaan bilinear dan multilinear, bentuk bilinear dan kuadratik, matriks bentuk dan kongruensi, produk tensor dan sifat universalnya, rank tensor, dimensi dan basis produk tensor, transformasi terinduksi, kontraksi, ruang dual, aljabar eksterior dan simetris dasar, serta transformasi komponen tensor.
 
-**Batas cakupan:** Geometri diferensial, tensor analitik, dan teori representasi lanjutan berada di luar cakupan. Pembahasan dibatasi pada ruang vektor berdimensi hingga atas bilangan real atau kompleks.
+**Batas cakupan:** Geometri diferensial, tensor analitik, dan teori representasi lanjutan berada di luar cakupan. Pembahasan dibatasi pada ruang vektor berdimensi hingga atas bilangan real atau kompleks. Bab 4 membahas bentuk kuadratik dan polarisasi, bukan konstruksi Aljabar Clifford.
 
 **Hasil belajar:** Membedakan pemetaan multilinear dan bentuk bilinear; merepresentasikan bentuk dengan matriks; menggunakan sifat universal produk tensor; menghitung rank dan dimensi tensor; membedakan konstruksi tensor, eksterior, dan simetris; serta menerapkan perubahan basis pada komponen tensor.
 
@@ -25244,7 +25244,7 @@
 - **Notasi:** aij menyatakan entri baris i kolom j. PᵀAP menyatakan kongruensi dengan P sebagai matriks transisi yang invertibel.
 - **Persamaan atau metode:** Hitung Pᵀ terlebih dahulu, lalu kalikan dengan A dan P berurutan, dan periksa hasil dengan substitusi vektor sederhana.
 - **Asumsi dan batas:** Rumus kongruensi PᵀAP berlaku untuk bentuk bilinear; rumus operator P⁻¹AP tidak dapat dipakai untuk bentuk ini.
-- **Contoh penerapan:** Dengan P = [[1, 1], [0, 1]] dan A = [[1, 2], [−1, 3]], hasil PᵀAP = [[1, 3], [0, 5]], bukan P⁻¹AP.
+- **Contoh penerapan:** Dengan P = [[1, 0], [2, 1]] dan A = [[2, 1], [1, −1]], hasil PᵀAP = [[2, −1], [−1, −1]], bukan P⁻¹AP = [[4, 1], [−9, −3]].
 - **Kesalahan umum:** Kesalahan umum adalah menukar baris dan kolom matriks bentuk tanpa mengubah urutan basis, sehingga matriks menjadi transpos yang keliru.
 - **Keterkaitan:** Rumus kongruensi ini dibedakan dari rumus operator pada Buku 07 Bab 15. Dasar matriks bentuk dipakai di Bab 4 buku ini.
 
@@ -25318,7 +25318,7 @@
 **Brief:**
 - **Tujuan:** Mengklasifikasikan bentuk kuadratik sebagai positif definit, negatif definit, atau tak definit menurut tanda nilainya.
 - **Cakupan:** Syarat positif definit q(x) > 0 untuk x ≠ 0, syarat negatif definit, dan contoh bentuk tak definit pada R².
-- **Kedalaman:** Pembaca memeriksa tanda q pada beberapa vektor, lalu menyimpulkan apakah tanda itu sama untuk semua x tak nol.
+- **Kedalaman:** Pembaca memakai beberapa vektor hanya untuk menolak definit: satu nilai positif dan satu nilai negatif sudah membuktikan tak definit. Klaim definit tetap memerlukan pembuktian umum.
 - **Istilah dan definisi:** q positif definit bila q(x) > 0 untuk setiap x ≠ 0. q tak definit bila q mengambil nilai positif dan negatif.
 - **Notasi:** Tanda q(x) menyatakan kelas nilai bentuk pada vektor tertentu. Definit menyatakan tanda konstan pada semua x tak nol.
 - **Persamaan atau metode:** Uji beberapa vektor sederhana untuk melihat tanda; bila ada pasangan dengan tanda berbeda, bentuk itu tak definit.
@@ -25335,7 +25335,7 @@
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat bentuk kuadratik dihitung dari matriks tak simetris atau saat koefisien suku silang dibaca salah.
 - **Cakupan:** Kesalahan koefisien silang, kesalahan memakai matriks tak simetris, dan kesalahan tanda pada klasifikasi definit.
-- **Kedalaman:** Pembaca menghitung xᵀAx untuk vektor umum dan membandingkan koefisien suku silang dengan 2 aij, lalu menguji tanda pada beberapa vektor.
+- **Kedalaman:** Pembaca menghitung xᵀAx untuk vektor umum dan membandingkan koefisien suku silang dengan 2 aij, lalu memakai beberapa vektor hanya untuk mencari kontra contoh.
 - **Istilah dan definisi:** Matriks tak simetris memberi bentuk kuadratik yang sama dengan matriks simetris (A + Aᵀ)/2, karena xᵀAx = xᵀ((A + Aᵀ)/2)x.
 - **Notasi:** (A + Aᵀ)/2 menyatakan bagian simetris dari A. q(x) menyatakan nilai bentuk kuadratik pada x.
 - **Persamaan atau metode:** Ganti A dengan (A + Aᵀ)/2 sebelum membaca koefisien silang, lalu cocokkan koefisien xi xj dengan 2 aij.
@@ -25796,13 +25796,13 @@
 <summary><strong>D. Jejak transformasi terinduksi</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menurunkan jejak tr(S ⊗ T) = tr(S) tr(T), dengan memakai basis produk dan jumlah diagonal.
+- **Tujuan:** Menurunkan jejak tr(S ⊗ T) = tr(S) tr(T) untuk S ∈ End(V) dan T ∈ End(W), dengan memakai basis produk dan jumlah diagonal.
 - **Cakupan:** Definisi jejak, pembuktian dari basis, dan contoh pada matriks diagonal.
 - **Kedalaman:** Pembaca menjumlahkan entri diagonal S ⊗ T pada basis ei ⊗ fj, lalu memisahkan penjumlahan menjadi perkalian dua jumlah.
-- **Istilah dan definisi:** Jejak tr(A) adalah jumlah entri diagonal matriks A. tr(S ⊗ T) adalah jumlah koefisien (ei ⊗ fi) ⊗ diagonal.
-- **Notasi:** tr(·) menyatakan jejak matriks atau transformasi linear. Jejak tidak bergantung pada basis.
+- **Istilah dan definisi:** Jejak tr(A) adalah jumlah entri diagonal matriks A. tr(S ⊗ T) adalah jumlah entri diagonal S ⊗ T terhadap basis e_i ⊗ f_j, dengan S ∈ End(V) dan T ∈ End(W).
+- **Notasi:** tr(·) menyatakan jejak matriks atau endomorfisme. Jejak tidak bergantung pada basis.
 - **Persamaan atau metode:** Tulis entri diagonal S ⊗ T sebagai sii tjj, lalu jumlahkan semua indeks untuk memperoleh (Σ sii)(Σ tjj).
-- **Asumsi dan batas:** Rumus ini hanya berlaku untuk produk tensor dua transformasi; untuk jumlah transformasi lain, aturannya berbeda.
+- **Asumsi dan batas:** Rumus ini hanya berlaku untuk endomorfisme S ∈ End(V) dan T ∈ End(W); jejak tidak terdefinisi untuk transformasi antarruang yang berbeda.
 - **Contoh penerapan:** Untuk S = diag(2, 3) dan T = I₂, tr(S ⊗ T) = 5 · 2 = 10.
 - **Kesalahan umum:** Kesalahan umum adalah menulis tr(S ⊗ T) = tr(S) + tr(T), padahal jejak produk tensor adalah hasil kali jejak.
 - **Keterkaitan:** Jejak transformasi dihitung ulang pada Bab 10 buku ini dengan konsep kontraksi.
@@ -25844,13 +25844,13 @@
 - **Tujuan:** Mendefinisikan evaluasi dual C: V* ⊗ V → F dengan C(φ ⊗ v) = φ(v), dan menunjukkan bahwa C linear.
 - **Cakupan:** Definisi C pada simple tensor, perluasan linear, dan contoh pada R² dengan φ berupa koordinat pertama.
 - **Kedalaman:** Pembaca memeriksa bahwa (φ, v) ↦ φ(v) bilinear, lalu sifat universal memberi C yang linear.
-- **Istilah dan definisi:** V* adalah ruang dual, yaitu himpunan semua fungsional linear pada V. C menyatakan evaluasi dual.
+- **Istilah dan definisi:** V* adalah ruang dual, yaitu himpunan semua fungsional linear pada V. C menyatakan evaluasi dual. Definisi kerja V* ini lengkap untuk kebutuhan kontraksi di bab ini.
 - **Notasi:** φ(v) menyatakan nilai fungsional φ pada vektor v. Fungsional linear adalah pemetaan linear dari V ke F.
 - **Persamaan atau metode:** Periksa bilinearitas evaluasi, lalu gunakan sifat universal untuk menyimpulkan keberadaan C yang linear.
 - **Asumsi dan batas:** Evaluasi dual tidak bergantung pada basis, sehingga dapat digunakan tanpa memilih basis terlebih dahulu.
 - **Contoh penerapan:** Untuk φ(x) = x1 pada R² dan v = e1, C(φ ⊗ e1) = φ(e1) = 1.
 - **Kesalahan umum:** Kesalahan umum adalah menulis C(φ ⊗ v) = v(φ), padahal argumen fungsional adalah vektor, bukan sebaliknya.
-- **Keterkaitan:** Ruang dual dan basis dual dibahas di Bab 11 buku ini. Sifat universal dari Bab 6 buku ini dipakai untuk membangun C.
+- **Keterkaitan:** Definisi kerja ruang dual di subbab ini cukup untuk kontraksi; pendalaman ruang dual dan pembuktian basis dual ada di Bab 11 buku ini. Sifat universal dari Bab 6 buku ini dipakai untuk membangun C.
 
 </details>
 
@@ -25862,12 +25862,12 @@
 - **Cakupan:** Rumus C(t) = Σ tii untuk t = Σ tij (e^i ⊗ e_j), dengan e^i basis dual.
 - **Kedalaman:** Pembaca menghitung C(e^i ⊗ e_j) = e^i(e_j) = δij, lalu menjumlahkan koefisien tensor terhadap indeks yang sama.
 - **Istilah dan definisi:** Basis dual {e^i} memenuhi e^i(e_j) = δij. Kontraksi C(t) adalah Σ_i t_ii untuk koefisien t_ij terhadap basis dual.
-- **Notasi:** δij menyatakan delta Kronecker, yaitu 1 bila i = j dan 0 bila tidak. e^i menyatakan basis dual ke-i.
+- **Notasi:** δij menyatakan delta Kronecker, yaitu 1 bila i = j dan 0 bila tidak. e^i menyatakan basis dual ke-i. Definisi kerja basis dual ini lengkap untuk kontraksi di bab ini.
 - **Persamaan atau metode:** Hitung C pada setiap elemen basis, lalu gunakan linearitas untuk menjumlahkan hasilnya.
 - **Asumsi dan batas:** Hasil C(t) tidak bergantung pada pilihan basis, karena kontraksi didefinisikan tanpa basis.
 - **Contoh penerapan:** Untuk t = e^1 ⊗ e_1 + e^2 ⊗ e_2 pada R², C(t) = 2, yaitu dimensi ruang.
 - **Kesalahan umum:** Kesalahan umum adalah menjumlahkan semua koefisien tensor, padahal kontraksi hanya menjumlahkan indeks yang sama.
-- **Keterkaitan:** Hubungan dengan jejak dijelaskan pada subbab C bab ini. Basis dual dibahas di Bab 11 buku ini.
+- **Keterkaitan:** Hubungan dengan jejak dijelaskan pada subbab C bab ini. Status basis dual sebagai basis dibuktikan di Bab 11 buku ini.
 
 </details>
 
@@ -25892,10 +25892,10 @@
 <summary><strong>D. Contoh kontraksi pada tensor identitas</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menghitung kontraksi tensor identitas pada V ⊗ V*, yang menghasilkan dimensi ruang sebagai nilai skalar.
-- **Cakupan:** Tensor identitas Σ e_i ⊗ e^i, kontraksinya, dan contoh pada R³.
+- **Tujuan:** Menghitung kontraksi tensor identitas pada V* ⊗ V, yang menghasilkan dimensi ruang sebagai nilai skalar.
+- **Cakupan:** Tensor identitas Σ e^i ⊗ e_i, kontraksinya, dan contoh pada R³.
 - **Kedalaman:** Pembaca menghitung setiap suku e^i(e_i) = 1, lalu menjumlahkan n suku untuk memperoleh n.
-- **Istilah dan definisi:** Tensor identitas I = Σ_i e_i ⊗ e^i tidak bergantung pada basis. Kontraksinya adalah jumlah n nilai satu.
+- **Istilah dan definisi:** Tensor identitas I = Σ_i e^i ⊗ e_i tidak bergantung pada basis. Kontraksinya adalah jumlah n nilai satu.
 - **Notasi:** I menyatakan tensor identitas. n menyatakan dimensi ruang V.
 - **Persamaan atau metode:** Hitung e^i(e_i) untuk setiap i, lalu jumlahkan. Hasilnya dimensi n dan tidak bergantung pada basis yang dipilih.
 - **Asumsi dan batas:** Hasil ini berlaku untuk V berdimensi hingga, karena penjumlahan n suku harus berhingga.
@@ -25916,7 +25916,7 @@
 - **Notasi:** Indeks atas menyatakan komponen kontravarian dan indeks bawah menyatakan komponen kovarian pada basis.
 - **Persamaan atau metode:** Sebelum menghitung, tulis tensor dengan indeks eksplisit, lalu jumlahkan hanya pasangan indeks yang sama.
 - **Asumsi dan batas:** Pemeriksaan ini mengandalkan konvensi indeks; konvensi lain dapat memerlukan penyesuaian tanda atau urutan.
-- **Contoh penerapan:** Untuk t = e^1 ⊗ e_1 pada R², C(t) = 1, sedangkan tensor e_1 ⊗ e^1 berada di V ⊗ V*, bukan di V* ⊗ V, sehingga C tidak didefinisikan langsung padanya.
+- **Contoh penerapan:** Untuk t = e^1 ⊗ e_1 pada R², C(t) = 1. Tensor e_1 ⊗ e^1 berada di V ⊗ V*, di luar domain C; buku ini tidak mendefinisikan kontraksi kedua untuk urutan itu.
 - **Kesalahan umum:** Kesalahan umum adalah menjumlahkan indeks yang berbeda hanya karena nilainya sama, sehingga kontraksi keliru.
 - **Keterkaitan:** Kesalahan indeks ini dibahas lebih lanjut di Bab 15 buku ini sebagai bagian dari contoh audit.
 
@@ -25927,7 +25927,7 @@
 <details>
 <summary><strong>Bab 11: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan ruang dual dan basis dual, lalu menunjukkan bahwa komponen vektor dan kovektor berubah dengan cara yang berbeda saat basis diganti.
+**Fokus bab:** Bab ini mendalami ruang dual dan basis dual yang dipakai sebagai definisi kerja di Bab 10, membuktikan statusnya sebagai basis, lalu menunjukkan bahwa komponen vektor dan kovektor berubah dengan cara berbeda saat basis diganti.
 
 **Capaian bab:** Setelah bab ini, pembaca dapat menghitung basis dual, menentukan komponen kontravarian dan kovarian, serta menurunkan rumus transformasinya.
 
@@ -25963,7 +25963,7 @@
 - **Asumsi dan batas:** Basis dual bergantung pada basis asal; mengganti basis asal juga mengganti basis dualnya.
 - **Contoh penerapan:** Untuk basis e1 = (1, 0) dan e2 = (0, 1) pada R², basis dualnya adalah e^1(x) = x1 dan e^2(x) = x2.
 - **Kesalahan umum:** Kesalahan umum adalah menyusun basis dual tanpa memeriksa e^i(e_j) = δij, sehingga fungsional yang diperoleh tidak sesuai dengan basis.
-- **Keterkaitan:** Basis dual ini dipakai pada Bab 10 buku ini untuk evaluasi dual dan kontraksi.
+- **Keterkaitan:** Bab 10 buku ini memakai basis dual sebagai definisi kerja untuk kontraksi, dan subbab ini membuktikan statusnya sebagai basis.
 
 </details>
 
@@ -26266,7 +26266,7 @@
 - **Notasi:** A menyatakan matriks bentuk terhadap basis lama. A′ menyatakan matriks bentuk terhadap basis baru.
 - **Persamaan atau metode:** Substitusi f_k dan f_l ke dalam bentuk bilinear, lalu susun koefisien menjadi perkalian Pᵀ, A, dan P.
 - **Asumsi dan batas:** Transformasi ini berbeda dari rumus P⁻¹AP untuk operator linear; bentuk bilinear memakai kongruensi.
-- **Contoh penerapan:** Untuk A = [[1, 2], [−1, 3]] dan P = [[1, 1], [0, 1]], A′ = [[1, 3], [0, 5]], sesuai hasil di Bab 3 subbab B buku ini.
+- **Contoh penerapan:** Pemakaian ulang contoh Bab 3 subbab B di sini adalah pemeriksaan silang, bukan contoh baru: A′ = [[1, 3], [0, 5]] untuk A = [[1, 2], [−1, 3]] dan P = [[1, 1], [0, 1]].
 - **Kesalahan umum:** Kesalahan umum adalah memakai P⁻¹AP untuk bentuk bilinear, padahal rumus itu hanya berlaku untuk matriks operator.
 - **Keterkaitan:** Matriks A sebagai bentuk bilinear dibahas pada Bab 3 buku ini. Rumus kongruensi di sini menjadi dasar Bab 4 buku ini.
 
@@ -26300,7 +26300,7 @@
 - **Notasi:** Jenis objek menentukan letak P, P⁻¹, dan transposnya. Pemeriksaan dengan contoh konkret menguji ketepatan rumus.
 - **Persamaan atau metode:** Sebelum transformasi, catat jenis objek dan arah basis baru, lalu pilih rumus yang sesuai dan verifikasi dengan satu contoh.
 - **Asumsi dan batas:** Verifikasi contoh konkret tidak membuktikan rumus umum, tetapi cukup untuk menangkap kesalahan letak indeks.
-- **Contoh penerapan:** Untuk A = [[1, 2], [−1, 3]], rumus P⁻¹AP tidak sama dengan PᵀAP pada P = [[1, 1], [0, 1]], sehingga salah pilih rumus terlihat jelas.
+- **Contoh penerapan:** Untuk P = [[1, 0], [2, 1]] dan A = [[2, 1], [1, −1]], rumus P⁻¹AP = [[4, 1], [−9, −3]] tidak sama dengan PᵀAP = [[2, −1], [−1, −1]], sehingga salah pilih rumus terlihat jelas.
 - **Kesalahan umum:** Kesalahan umum adalah menerapkan rumus transformasi matriks linear pada bentuk bilinear, sehingga hasilnya tidak memenuhi definisi.
 - **Keterkaitan:** Pemeriksaan ini dipakai ulang pada Bab 15 buku ini untuk audit kesalahan transformasi.
 
