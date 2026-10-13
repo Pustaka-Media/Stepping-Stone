@@ -22022,44 +22022,94 @@
 <details>
 <summary><strong>Bab 1: Motivasi dan bahasa aljabar komutatif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi dan bahasa aljabar komutatif” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Motivasi dan bahasa aljabar komutatif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini menjelaskan mengapa aljabar komutatif memakai gelanggang komutatif bersatuan dan ideal sebagai objek utama, serta hubungannya dengan himpunan solusi persamaan polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Motivasi dan bahasa aljabar komutatif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan himpunan solusi sistem polinomial menjadi ideal dan menjelaskan arti hipotesis komutativitas serta keberadaan satuan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi dan bahasa aljabar komutatif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya memperkenalkan bahasa dan contoh motivasi. Teorema lanjutan dibahas pada bab berikutnya, dan geometri skema tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Motivasi dan bahasa aljabar komutatif</strong></summary>
+<summary><strong>A. Gelanggang komutatif bersatuan dan contoh</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Motivasi dan bahasa aljabar komutatif” dalam Aljabar Komutatif; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan gelanggang komutatif bersatuan sebagai objek dasar yang dipakai sepanjang Buku 16.
+- **Cakupan:** Aksioma gelanggang ditambah komutativitas perkalian dan elemen satuan 1, dengan contoh ℤ, ℚ, ℤ[x], dan ℤ/nℤ.
+- **Kedalaman:** Pembaca memeriksa setiap aksioma pada contoh konkret, lalu menunjukkan bahwa ℤ/nℤ memenuhi semuanya untuk setiap n ≥ 1.
+- **Istilah dan definisi:** Gelanggang komutatif bersatuan adalah gelanggang R dengan ab = ba untuk semua a, b di R dan memiliki elemen satuan 1 sehingga 1·a = a untuk setiap a.
+- **Notasi:** R menyatakan gelanggang komutatif bersatuan, dan 1 menyatakan elemen satuannya.
+- **Persamaan atau metode:** Periksa berurutan: grup abelian terhadap penjumlahan, asosiatif dan komutatif terhadap perkalian, distributivitas, lalu keberadaan 1.
+- **Asumsi dan batas:** Komutativitas dan keberadaan satuan dinyatakan eksplisit; gelanggang nonkomutatif seperti M₂(ℝ) berada di luar objek utama buku ini.
+- **Contoh penerapan:** ℤ[x] adalah gelanggang komutatif bersatuan, sedangkan M₂(ℝ) bukan karena AB dan BA dapat berbeda untuk matriks tertentu.
+- **Kesalahan umum:** Menganggap subhimpunan 2ℤ dari ℤ adalah gelanggang bersatuan; 2ℤ tidak memuat 1 sehingga tidak bersatuan.
+- **Keterkaitan:** Buku 12 Bab 1 untuk definisi gelanggang dan Buku 12 Bab 3 untuk gelanggang komutatif. Bab 2 buku ini, Subbab A untuk definisi ideal prima.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Motivasi dan bahasa aljabar komutatif</strong></summary>
+<summary><strong>B. Himpunan solusi polinomial sebagai ideal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Motivasi dan bahasa aljabar komutatif” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Motivasi dan bahasa aljabar komutatif</strong></summary>
-
-**Brief:** Susun alur metode untuk “Motivasi dan bahasa aljabar komutatif”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Motivasi dan bahasa aljabar komutatif</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Motivasi dan bahasa aljabar komutatif” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa himpunan polinomial yang dihasilkan oleh suatu kumpulan persamaan membentuk ideal, sehingga persamaan dapat dibaca melalui ideal itu.
+- **Cakupan:** Himpunan {f ∈ R[x] : f(a) = 0 untuk setiap a di himpunan solusi}, serta hubungan antara persamaan dan kombinasi polinomial yang menghasilkannya.
+- **Kedalaman:** Pembaca membuktikan bahwa jika f dan g menghilang pada suatu titik maka f + g juga menghilang, dan perkalian dengan polinomial sembarang tetap menghilang.
+- **Istilah dan definisi:** Untuk F = {fᵢ : 1 ≤ i ≤ k}, himpunan solusi V(F) adalah himpunan titik tempat semua fᵢ bernilai nol; ideal ⟨F⟩ memuat semua kombinasi polinomial dari fᵢ.
+- **Notasi:** V(I) menyatakan himpunan titik tempat setiap polinomial dalam ideal I bernilai nol, dan ⟨F⟩ menyatakan ideal yang dibangkitkan oleh F.
+- **Persamaan atau metode:** Tulis gᵢ = Σ hᵢⱼfⱼ, lalu periksa bahwa setiap nilai titik yang menjadi nol pada fⱼ juga membuat gᵢ nol.
+- **Asumsi dan batas:** Pembahasan memakai polinomial atas medan K dan titik di K̄; hasil ini tidak berlaku untuk koefisien dalam gelanggang sembarang tanpa hipotesis tambahan.
+- **Contoh penerapan:** Untuk f = x² − 1 dan g = x − 1, ideal ⟨f, g⟩ = ⟨x − 1⟩ dan himpunan solusinya tetap {1} karena f = (x + 1)g.
+- **Kesalahan umum:** Menyamakan ideal dengan himpunan solusinya; dua ideal berbeda dapat memiliki himpunan solusi yang sama di atas medan tertentu.
+- **Keterkaitan:** Subbab A di bab ini untuk gelanggang polinomial dasar. Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Motivasi dan bahasa aljabar komutatif</strong></summary>
+<summary><strong>C. Ideal dan kombinasi linear dengan koefisien gelanggang</strong></summary>
 
-**Brief:** Uji “Motivasi dan bahasa aljabar komutatif” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal sebagai himpunan yang tertutup terhadap penjumlahan dan perkalian dengan elemen gelanggang.
+- **Cakupan:** Syarat ideal, contoh ideal nol dan ideal R, serta ideal yang dibangkitkan oleh satu elemen atau beberapa elemen.
+- **Kedalaman:** Pembaca membuktikan bahwa irisan dua ideal kembali menjadi ideal dan bahwa jumlah dua ideal juga ideal.
+- **Istilah dan definisi:** Ideal I dari R adalah subgrup aditif dengan sifat r·i ∈ I untuk setiap r di R dan i di I.
+- **Notasi:** I ⊴ R menyatakan bahwa I adalah ideal dari R, dan (a) menyatakan ideal utama yang dibangkitkan oleh a.
+- **Persamaan atau metode:** Periksa tiga hal: 0 ∈ I, I tertutup terhadap pengurangan, dan I tertutup terhadap perkalian dengan elemen R.
+- **Asumsi dan batas:** Kata ideal di buku ini berarti ideal dua sisi, yang sama dengan ideal satu sisi karena R komutatif.
+- **Contoh penerapan:** Ideal (6) di ℤ memuat 6, 12, dan −6; ideal ini tidak memuat 2 karena 2 tidak habis dibagi 6.
+- **Kesalahan umum:** Menganggap himpunan kelipatan 2 dan 3 bersama-sama membentuk ideal tanpa memeriksa perkalian oleh elemen seperti 5.
+- **Keterkaitan:** Buku 12 Bab 7 untuk ideal kiri, kanan, dan dua sisi. Subbab B di bab ini untuk ideal yang muncul dari himpunan solusi.
+
+</details>
+
+<details>
+<summary><strong>D. Membedakan sifat komutatif dari sifat bersatuan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan dua hipotesis yang sering tertukar, yaitu komutativitas perkalian dan keberadaan elemen satuan.
+- **Cakupan:** Empat kombinasi: komutatif dan bersatuan, komutatif tanpa satuan, bersatuan tanpa komutatif, dan tanpa keduanya.
+- **Kedalaman:** Pembaca menyusun contoh untuk setiap kombinasi dan menunjukkan mengapa hasil teorema tertentu bergantung pada salah satu hipotesis.
+- **Istilah dan definisi:** Gelanggang tanpa satuan adalah gelanggang yang tidak memiliki elemen e dengan ea = ae = a untuk setiap a di gelanggang tersebut.
+- **Notasi:** 2ℤ menyatakan himpunan bilangan genap, dan M₂(K) menyatakan gelanggang matriks 2×2 atas K.
+- **Persamaan atau metode:** Untuk setiap contoh, periksa komutativitas dengan hasil kali dua elemen tertentu, lalu cari elemen satuan secara eksplisit.
+- **Asumsi dan batas:** Hasil yang memerlukan satuan tidak diklaim berlaku pada 2ℤ; contoh tanpa satuan dipakai hanya untuk menguji batas teorema.
+- **Contoh penerapan:** 2ℤ komutatif tetapi tidak bersatuan, sedangkan M₂(ℝ) bersatuan tetapi tidak komutatif karena matriks tertentu tidak berkomutasi.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap gelanggang komutatif memiliki satuan; ℤ dengan perkalian biasa memiliki satuan, tetapi 2ℤ tidak.
+- **Keterkaitan:** Buku 12 Bab 13 untuk gelanggang matriks dan contoh nonkomutatif. Subbab A di bab ini untuk definisi formal gelanggang komutatif bersatuan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: subgelanggang tanpa satuan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa subgelanggang dapat memiliki satuan yang berbeda dari satuan gelanggang induknya, atau tidak memilikinya sama sekali.
+- **Cakupan:** Subgelanggang ℤ dan 2ℤ, serta subgelanggang ℤ[x] yang tidak memuat konstanta tertentu.
+- **Kedalaman:** Pembaca menguji apakah elemen satuan induk tetap menjadi satuan subgelanggang, dan menjelaskan mengapa jawabannya bergantung pada himpunan bagian.
+- **Istilah dan definisi:** Subgelanggang S dari R memenuhi S ⊆ R dan tertutup terhadap penjumlahan, pengurangan, serta perkalian; satuan S dapat berbeda dari satuan R.
+- **Notasi:** S ⊆ R menyatakan bahwa S adalah subgelanggang dari R, dan 1_S menyatakan satuan S bila ada.
+- **Persamaan atau metode:** Bandingkan 1_S dengan 1_R; jika keduanya sama, S mewarisi satuan, dan jika tidak, periksa apakah S memuat 1_R sama sekali.
+- **Asumsi dan batas:** Pembahasan membatasi S pada subgelanggang yang memuat 0 dan tertutup terhadap operasi; himpunan kosong bukan subgelanggang.
+- **Contoh penerapan:** 2ℤ adalah subgelanggang ℤ yang tidak bersatuan, dan 1 ∈ ℤ tidak berada di 2ℤ sehingga tidak ada satuan induk yang diwarisi.
+- **Kesalahan umum:** Menganggap setiap subgelanggang bersatuan memiliki satuan yang sama dengan induknya; di ℤ × ℤ, subgelanggang {(a, 0)} memiliki satuan (1, 0) yang berbeda dari (1, 1).
+- **Keterkaitan:** Buku 12 Bab 4 untuk uji penutupan subgelanggang. Subbab D di bab ini untuk perbedaan sifat komutatif dan bersatuan.
 
 </details>
 
@@ -22068,44 +22118,94 @@
 <details>
 <summary><strong>Bab 2: Ideal prima dan ideal maksimal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal prima dan ideal maksimal” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan ideal maksimal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini membedakan ideal prima dan ideal maksimal, lalu menguji kedua konsep itu pada gelanggang bilangan bulat dan gelanggang polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan ideal maksimal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu ideal prima atau maksimal dan menjelaskan hubungan kedua konsep tersebut.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal prima dan ideal maksimal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan. Spektrum prima dibahas pada Bab 3 dan lokalisasi pada Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal prima dan ideal maksimal</strong></summary>
+<summary><strong>A. Definisi ideal prima</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Ideal prima dan ideal maksimal” dalam Aljabar Komutatif. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal prima P sebagai ideal sejati yang memenuhi sifat bahwa ab ∈ P hanya jika a ∈ P atau b ∈ P.
+- **Cakupan:** Syarat ideal sejati, sifat hasil kali, dan pengujian pada ideal utama dari elemen prima atau irreduksibel.
+- **Kedalaman:** Pembaca menurunkan bahwa dalam ℤ, ideal (p) prima untuk setiap bilangan prima p dan bahwa (0) juga prima karena ℤ adalah domain.
+- **Istilah dan definisi:** Ideal P ⊊ R disebut prima jika ab ∈ P menyiratkan a ∈ P atau b ∈ P untuk setiap a, b di R.
+- **Notasi:** P ⊊ R menyatakan bahwa P adalah ideal sejati, dan P ⊲ R menyatakan bahwa P adalah ideal prima.
+- **Persamaan atau metode:** Ambil a, b dengan ab di P, lalu periksa apakah a atau b pasti berada di P; cari kontra contoh bila tidak.
+- **Asumsi dan batas:** Ideal R sendiri tidak prima menurut definisi ini, karena syarat ketidaksamaan dengan R ditetapkan secara eksplisit.
+- **Contoh penerapan:** Ideal (x) di ℤ[x] adalah prima karena ℤ[x]/(x) ≅ ℤ adalah domain integral.
+- **Kesalahan umum:** Menganggap ideal yang memuat hasil kali dua elemen selalu prima; ideal (6) di ℤ memuat 2·3 tetapi tidak memuat 2 atau 3.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk gelanggang komutatif bersatuan. Buku 13 Bab 2 untuk elemen prima dan irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal prima dan ideal maksimal</strong></summary>
+<summary><strong>B. Definisi ideal maksimal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal prima dan ideal maksimal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal prima dan ideal maksimal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal prima dan ideal maksimal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal prima dan ideal maksimal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal prima dan ideal maksimal” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal maksimal M sebagai ideal sejati yang tidak termuat dalam ideal sejati lain.
+- **Cakupan:** Ideal sejati terbesar, korespondensi dengan ideal R/M yang merupakan medan, dan sifat keberadaan ideal maksimal yang memuat ideal sejati.
+- **Kedalaman:** Pembaca memeriksa bahwa dalam ℤ ideal (p) maksimal untuk setiap bilangan prima p, sedangkan (0) tidak maksimal.
+- **Istilah dan definisi:** Ideal M ⊊ R disebut maksimal jika tidak ada ideal J dengan M ⊊ J ⊊ R.
+- **Notasi:** M ⊲⊲ R menyatakan bahwa M adalah ideal maksimal dari R.
+- **Persamaan atau metode:** Cari ideal J dengan M ⊊ J ⊊ R; jika tidak ada, M maksimal. Untuk gelanggang hasil bagi, periksa apakah R/M tidak memiliki ideal sejati selain nol.
+- **Asumsi dan batas:** Keberadaan ideal maksimal yang memuat ideal sejati memerlukan lema Zorn; pembahasan buku ini hanya memakai kasus yang dapat dihitung langsung.
+- **Contoh penerapan:** Di ℚ[x], ideal (x² + 1) maksimal karena x² + 1 irreduksibel atas ℚ, sehingga hasil bagi ℚ[x]/(x² + 1) adalah medan.
+- **Kesalahan umum:** Menganggap setiap ideal yang tidak sama dengan R adalah maksimal; di ℤ, ideal (2) maksimal tetapi (4) tidak maksimal karena (4) ⊊ (2).
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk ideal maksimal pada gelanggang hasil bagi. Buku 12 Bab 14 untuk pengantar ideal prima dan maksimal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal prima dan ideal maksimal</strong></summary>
+<summary><strong>C. Ideal maksimal selalu prima</strong></summary>
 
-**Brief:** Uji “Ideal prima dan ideal maksimal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa setiap ideal maksimal adalah ideal prima, sehingga kelas ideal maksimal terkandung dalam kelas ideal prima.
+- **Cakupan:** Bukti melalui gelanggang hasil bagi R/M, dan syarat bahwa R/M adalah medan sehingga memiliki sifat domain.
+- **Kedalaman:** Pembaca menurunkan bahwa jika R/M adalah medan maka hasil kali dua elemen nol di R/M hanya terjadi jika salah satunya nol.
+- **Istilah dan definisi:** Ideal M maksimal jika dan hanya jika R/M adalah medan; ini menjadi jembatan antara ideal maksimal dan ideal prima.
+- **Notasi:** R/M menyatakan gelanggang hasil bagi R terhadap ideal M, dan [a] menyatakan kelas ekuivalen a + M.
+- **Persamaan atau metode:** Ambil ab ∈ M, lalu bawa ke R/M: [a][b] = 0, sehingga [a] = 0 atau [b] = 0 karena R/M medan; terjemahkan kembali ke M.
+- **Asumsi dan batas:** Pembuktian memerlukan R komutatif bersatuan agar R/M adalah gelanggang komutatif bersatuan yang sesuai dengan definisi medan.
+- **Contoh penerapan:** Di ℤ, ideal (5) maksimal dan prima; jika ab ∈ (5), maka 5 membagi a atau b karena 5 prima, sehingga a atau b berada di (5).
+- **Kesalahan umum:** Menyimpulkan kebalikannya, yaitu bahwa setiap ideal prima adalah maksimal; ideal (0) di ℤ prima tetapi tidak maksimal.
+- **Keterkaitan:** Subbab B di bab ini untuk definisi ideal maksimal. Bab 5 buku ini, Subbab B untuk proyeksi ke gelanggang hasil bagi.
+
+</details>
+
+<details>
+<summary><strong>D. Ideal prima pada gelanggang polinomial atas medan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan ideal prima dan maksimal di gelanggang polinomial K[x] atas medan K menggunakan sifat faktorisasi.
+- **Cakupan:** Ideal utama (f) di K[x], dengan kasus f irreduksibel, f konstanta tak nol, dan f = 0.
+- **Kedalaman:** Pembaca menunjukkan bahwa K[x] adalah domain ideal utama sehingga (f) prima jika dan hanya jika f irreduksibel atau nol.
+- **Istilah dan definisi:** Polinomial f di K[x] disebut irreduksibel jika f tidak konstanta dan tidak dapat ditulis sebagai hasil kali dua polinomial berderajat lebih kecil.
+- **Notasi:** K[x] menyatakan gelanggang polinomial atas medan K, dan (f) menyatakan ideal utama yang dibangkitkan oleh f.
+- **Persamaan atau metode:** Faktorkan f menjadi polinomial irreduksibel, lalu periksa apakah (f) prima atau maksimal berdasarkan jumlah faktor tak trivial.
+- **Asumsi dan batas:** Hasil ini berlaku atas medan K; di ℤ[x] ideal (2) prima tetapi bukan maksimal, sehingga pola ini tidak langsung berlaku.
+- **Contoh penerapan:** Di ℝ[x], ideal (x² + 1) maksimal karena x² + 1 irreduksibel, sedangkan (x² − 1) bukan prima karena x² − 1 = (x − 1)(x + 1).
+- **Kesalahan umum:** Menyimpulkan bahwa setiap polinomial tanpa akar di ℚ irreduksibel; x⁴ + 4 tidak berakar di ℚ tetapi dapat difaktorkan atas ℚ.
+- **Keterkaitan:** Buku 13 Bab 9 untuk faktorisasi polinomial di atas medan. Buku 12 Bab 12 untuk gelanggang polinomial dasar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal nol dan gelanggang bukan domain</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus ideal nol dan kasus gelanggang bukan domain yang sering menyebabkan kesalahan klasifikasi ideal prima.
+- **Cakupan:** Ideal (0) pada domain dan pada gelanggang bukan domain, serta ideal prima pada gelanggang ℤ/6ℤ.
+- **Kedalaman:** Pembaca memeriksa bahwa (0) prima tepat ketika gelanggang adalah domain, lalu menguji ideal (2) dan (3) pada ℤ/6ℤ.
+- **Istilah dan definisi:** Domain integral adalah gelanggang komutatif bersatuan dengan 1 ≠ 0 dan tanpa pembagi nol, sehingga (0) prima di sana.
+- **Notasi:** a | b menyatakan bahwa a membagi b, dan ℤ/6ℤ menyatakan gelanggang residu modulo 6.
+- **Persamaan atau metode:** Untuk setiap ideal, cari pasangan a, b dengan ab di ideal tetapi a dan b tidak; jika tidak ditemukan, ideal itu prima.
+- **Asumsi dan batas:** Definisi prima di sini mengasumsikan ideal sejati; gelanggang nol tidak memiliki ideal prima karena tidak ada ideal sejati.
+- **Contoh penerapan:** Di ℤ/6ℤ, ideal (2) bukan prima karena 2·3 = 0 berada di (2) sedangkan 3 tidak berada di (2).
+- **Kesalahan umum:** Menganggap (0) selalu prima; di ℤ/6ℤ, (0) tidak prima karena 2·3 = 0 sedangkan 2 dan 3 tidak nol.
+- **Keterkaitan:** Buku 13 Bab 3 untuk domain integral dan pembagi nol. Subbab C di bab ini untuk hubungan ideal maksimal dan prima.
 
 </details>
 
@@ -22114,44 +22214,94 @@
 <details>
 <summary><strong>Bab 3: Spektrum prima sebagai himpunan terstruktur</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Spektrum prima sebagai himpunan terstruktur” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Spektrum prima sebagai himpunan terstruktur” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Fokus bab:** Bab ini memperkenalkan spektrum prima Spec R sebagai himpunan semua ideal prima, lengkap dengan topologi yang dibentuk oleh himpunan V(I).
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Spektrum prima sebagai himpunan terstruktur” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan himpunan tertutup V(I) pada Spec R dan menjelaskan hubungan inklusi ideal dengan inklusi himpunan tertutup.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Spektrum prima sebagai himpunan terstruktur” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini hanya membahas topologi Zariski pada spektrum prima. Konsep skema dan kohomologi tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Spektrum prima sebagai himpunan terstruktur</strong></summary>
+<summary><strong>A. Spektrum prima dan contohnya</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Spektrum prima sebagai himpunan terstruktur” dalam Aljabar Komutatif, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan Spec R sebagai himpunan semua ideal prima R, dan menunjukkan contoh sederhana untuk bilangan bulat dan polinomial.
+- **Cakupan:** Himpunan ideal prima sebagai titik, contoh Spec ℤ dan Spec K[x], serta peran ideal nol sebagai titik generik.
+- **Kedalaman:** Pembaca menghitung Spec ℤ sebagai titik-titik (p) dan (0), lalu menjelaskan mengapa (0) berada dalam penutupan setiap titik lain.
+- **Istilah dan definisi:** Spec R adalah himpunan semua ideal prima dari R; setiap ideal prima dipandang sebagai satu titik spektrum.
+- **Notasi:** Spec R menyatakan spektrum prima dari R, dan 𝔭 menyatakan satu titik spektrum yang merupakan ideal prima.
+- **Persamaan atau metode:** Daftar ideal prima dengan memeriksa setiap ideal utama dan menandai yang memenuhi syarat prima; ideal nol selalu diperiksa secara terpisah.
+- **Asumsi dan batas:** Spektrum yang dihitung di sini memakai ideal prima sebagai titik; spektrum maksimal yang berbeda tidak dibahas dalam bab ini.
+- **Contoh penerapan:** Spec ℤ = {(0)} ∪ {(p) : p bilangan prima}, sehingga himpunan ini memuat tak hingga banyak titik tertutup dan satu titik generik.
+- **Kesalahan umum:** Menganggap Spec ℤ hanya memuat bilangan prima; ideal nol juga merupakan titik spektrum karena ℤ adalah domain.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk definisi ideal prima. Buku 13 Bab 6 untuk domain ideal utama dan ideal prima di ℤ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Spektrum prima sebagai himpunan terstruktur</strong></summary>
+<summary><strong>B. Himpunan tertutup V(I)</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Spektrum prima sebagai himpunan terstruktur” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Spektrum prima sebagai himpunan terstruktur</strong></summary>
-
-**Brief:** Susun alur metode untuk “Spektrum prima sebagai himpunan terstruktur”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Spektrum prima sebagai himpunan terstruktur</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Spektrum prima sebagai himpunan terstruktur” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan V(I) sebagai himpunan semua ideal prima yang memuat ideal I, dan menunjukkan bahwa himpunan ini tertutup dalam topologi Zariski.
+- **Cakupan:** Definisi V(I), hubungan V(I) dengan V(J) bila I ⊆ J, serta contoh V(0) dan V(R).
+- **Kedalaman:** Pembaca membuktikan bahwa V(I) ∪ V(J) = V(IJ) dan bahwa irisan keluarga V(Iᵢ) sama dengan V(Σ Iᵢ).
+- **Istilah dan definisi:** Untuk ideal I, V(I) = {𝔭 ∈ Spec R : I ⊆ 𝔭}, dan himpunan bagian Y ⊆ Spec R disebut tertutup jika Y = V(I) untuk suatu I.
+- **Notasi:** V(I) menyatakan himpunan ideal prima yang memuat I, sedangkan V(f) menyatakan V((f)) untuk satu elemen f.
+- **Persamaan atau metode:** Untuk menentukan V(I), periksa setiap ideal prima 𝔭 dan tanyakan apakah setiap generator I berada di 𝔭; jika ya, 𝔭 termasuk V(I).
+- **Asumsi dan batas:** Pembuktian sifat tertutup memerlukan definisi topologi Zariski dengan V(I) sebagai himpunan tertutup dasar; bukan topologi lain.
+- **Contoh penerapan:** Di ℤ, V(6) = {(2), (3)} karena 6 berada di prima (p) hanya jika p = 2 atau p = 3.
+- **Kesalahan umum:** Menyamakan V(I) dengan himpunan ideal yang memuat I; V(I) hanya memuat ideal prima yang memuat I.
+- **Keterkaitan:** Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan. Subbab C di bab ini untuk topologi yang dibentuk oleh himpunan tertutup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Spektrum prima sebagai himpunan terstruktur</strong></summary>
+<summary><strong>C. Topologi Zariski pada spektrum</strong></summary>
 
-**Brief:** Uji “Spektrum prima sebagai himpunan terstruktur” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun topologi Zariski pada Spec R dari himpunan tertutup V(I), dan menjelaskan bahwa himpunan ini memenuhi aksioma topologi.
+- **Cakupan:** Aksioma himpunan tertutup, penutupan, dan himpunan terbuka D(f) = Spec R \ V(f) sebagai basis.
+- **Kedalaman:** Pembaca membuktikan bahwa D(fg) = D(f) ∩ D(g) dan bahwa {D(f)} membentuk basis topologi Spec R.
+- **Istilah dan definisi:** Himpunan terbuka dasar D(f) adalah komplemen dari V(f), yaitu himpunan ideal prima yang tidak memuat f.
+- **Notasi:** D(f) menyatakan himpunan terbuka dasar Spec R \ V(f), dan 𝒯 menyatakan topologi Zariski pada Spec R.
+- **Persamaan atau metode:** Periksa aksioma dengan menunjukkan bahwa irisan himpunan tertutup dan gabungan berhingga himpunan tertutup tetap berbentuk V(I).
+- **Asumsi dan batas:** Topologi ini mengasumsikan R komutatif bersatuan; untuk gelanggang nonkomutatif definisi ini tidak dipakai dalam buku ini.
+- **Contoh penerapan:** Di Spec ℤ, D(6) = Spec ℤ \ {(2), (3)} sehingga memuat (0) dan semua prima selain 2 dan 3.
+- **Kesalahan umum:** Menganggap titik tertutup selalu bermakna nol; titik (p) di Spec ℤ tertutup karena V((p)) = {(p)}.
+- **Keterkaitan:** Subbab B di bab ini untuk himpunan tertutup V(I). Buku 15 Bab 4 untuk modul yang dibangkitkan sebagai pengantar pembangkit.
+
+</details>
+
+<details>
+<summary><strong>D. Spektrum bilangan bulat dan polinomial satu variabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan Spec ℤ dan Spec K[x] secara lengkap, lalu membandingkan keduanya sebagai contoh kurva satu dimensi.
+- **Cakupan:** Ideal prima pada ℤ, ideal prima pada K[x] untuk medan K, dan hubungan keduanya dengan faktorisasi unik.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap ideal prima tak nol di K[x] adalah maksimal, sehingga Spec K[x] memuat titik tertutup dan satu titik generik.
+- **Istilah dan definisi:** Dimensi Krull pengantar mengukur panjang rantai ideal prima; pada ℤ dan K[x] panjang maksimal rantai ideal prima bernilai satu.
+- **Notasi:** K[x] menyatakan polinomial atas medan K, dan ℤ menyatakan bilangan bulat dengan ideal prima (p) dan (0).
+- **Persamaan atau metode:** Pisahkan kasus ideal nol dan kasus ideal tak nol, lalu gunakan faktorisasi unik untuk menentukan semua ideal prima.
+- **Asumsi dan batas:** Spec ℤ dan Spec K[x] dibahas sebagai contoh konkret; hasil umum tentang dimensi dibahas pada Bab 11 dengan hipotesis yang lebih ketat.
+- **Contoh penerapan:** Untuk K = ℝ, Spec ℝ[x] = {(0)} ∪ {(x − a) : a di ℝ} ∪ {(x² + bx + c) : tak terfaktorkan atas ℝ}.
+- **Kesalahan umum:** Menganggap setiap titik di Spec ℝ[x] berbentuk (x − a) saja; polinomial kuadrat tak terfaktorkan juga memberi ideal prima.
+- **Keterkaitan:** Buku 13 Bab 9 untuk faktorisasi polinomial di atas medan. Bab 11 buku ini, Subbab A untuk dimensi Krull pengantar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: spektrum gelanggang nol dan medan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali spektrum pada dua kasus ekstrem, yaitu gelanggang nol yang tidak punya ideal prima dan medan yang hanya punya ideal nol sebagai titik.
+- **Cakupan:** Spec 0 yang kosong, Spec K untuk medan K, dan perbedaan keduanya terhadap topologi Zariski.
+- **Kedalaman:** Pembaca menunjukkan bahwa Spec K hanya memuat (0), sehingga topologi hanya memiliki dua himpunan terbuka: kosong dan seluruh spektrum.
+- **Istilah dan definisi:** Gelanggang nol adalah gelanggang dengan 1 = 0, dan pada gelanggang ini tidak ada ideal sejati sehingga tidak ada ideal prima.
+- **Notasi:** Spec 0 menyatakan spektrum gelanggang nol, dan Spec K menyatakan spektrum medan K.
+- **Persamaan atau metode:** Periksa daftar ideal sejati; jika kosong maka spektrum kosong, dan jika hanya (0) maka spektrum berisi satu titik.
+- **Asumsi dan batas:** Gelanggang nol dikecualikan dari teori utama karena banyak teorema membutuhkan 1 ≠ 0 atau keberadaan ideal sejati.
+- **Contoh penerapan:** Spec ℚ terdiri dari satu titik (0), dan setiap himpunan terbuka tak kosong dari Spec ℚ adalah seluruh spektrum.
+- **Kesalahan umum:** Menyimpulkan bahwa Spec K memuat banyak titik karena K memiliki banyak elemen; spektrum tidak memandang elemen tetapi ideal prima.
+- **Keterkaitan:** Bab 2 buku ini, Subbab E untuk kasus batas ideal nol. Buku 12 Bab 5 untuk unit pada medan dan gelanggang nol.
 
 </details>
 
@@ -22160,44 +22310,94 @@
 <details>
 <summary><strong>Bab 4: Radikal ideal dan nilradikal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Radikal ideal dan nilradikal” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Radikal ideal dan nilradikal”.
+**Fokus bab:** Bab ini membahas radikal ideal sebagai himpunan elemen yang memiliki pangkat di dalam ideal, serta nilradikal sebagai radikal ideal nol.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Radikal ideal dan nilradikal”.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung radikal ideal sederhana dan menjelaskan mengapa radikal suatu ideal prima adalah ideal itu sendiri.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Radikal ideal dan nilradikal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini tidak membahas dekomposisi primer lengkap. Hasil radikal dipakai kembali pada Bab 7 dan Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Radikal ideal dan nilradikal</strong></summary>
+<summary><strong>A. Definisi radikal ideal</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Radikal ideal dan nilradikal” dalam Aljabar Komutatif.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan radikal √I dari ideal I sebagai himpunan semua elemen yang memiliki pangkat positif di dalam I.
+- **Cakupan:** Definisi √I, syarat I ⊆ √I, dan contoh radikal ideal utama di ℤ.
+- **Kedalaman:** Pembaca membuktikan bahwa √I adalah ideal dan bahwa √I = R jika dan hanya jika I = R.
+- **Istilah dan definisi:** Radikal √I = {r ∈ R : rⁿ ∈ I untuk suatu n ≥ 1}; ideal I disebut radikal jika √I = I.
+- **Notasi:** √I menyatakan radikal ideal I, dan √(a) menyatakan radikal ideal utama yang dibangkitkan oleh a.
+- **Persamaan atau metode:** Untuk menghitung √I, cari pangkat terkecil yang masuk ke dalam I untuk setiap elemen, lalu periksa apakah himpunan itu tertutup terhadap penjumlahan.
+- **Asumsi dan batas:** Definisi di atas memakai R komutatif; tanpa komutativitas, penjumlahan dalam radikal memerlukan argumen tambahan yang tidak dibahas.
+- **Contoh penerapan:** Di ℤ, √(12) = (6) karena 6² = 36 berada di (12), sedangkan 2 dan 3 tidak memiliki pangkat yang masuk ke (12).
+- **Kesalahan umum:** Menyimpulkan √(12) = (12); radikal memuat 6 karena 6² = 36 berada di (12), tetapi 6 tidak berada di (12).
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ideal maksimal. Buku 12 Bab 7 untuk ideal dua sisi dan operasi ideal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Radikal ideal dan nilradikal</strong></summary>
+<summary><strong>B. Sifat dasar radikal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Radikal ideal dan nilradikal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Radikal ideal dan nilradikal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Radikal ideal dan nilradikal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Radikal ideal dan nilradikal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Radikal ideal dan nilradikal” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan sifat-sifat dasar radikal yang dipakai untuk menghitung dan membandingkan ideal, seperti monotonisitas dan idempotensi.
+- **Cakupan:** Monotonisitas I ⊆ J ⇒ √I ⊆ √J, idempotensi √(√I) = √I, dan sifat perkalian √(IJ) = √(I ∩ J).
+- **Kedalaman:** Pembaca membuktikan bahwa √(IJ) = √(I ∩ J) dengan memperhatikan pangkat elemen yang berada di kedua ideal.
+- **Istilah dan definisi:** Ideal I disebut radikal jika I = √I; setiap ideal prima adalah radikal karena jika rⁿ ∈ P maka r ∈ P.
+- **Notasi:** I ∩ J menyatakan irisan ideal, dan IJ menyatakan hasil kali ideal sebagai himpunan jumlah berhingga ab.
+- **Persamaan atau metode:** Gunakan induksi pada n untuk menunjukkan bahwa jika rⁿ ∈ I maka r berada di √I, lalu terapkan definisi radikal pada hasil kali.
+- **Asumsi dan batas:** Sifat √(IJ) = √(I ∩ J) berlaku pada gelanggang komutatif bersatuan; pembahasan tidak mengklaim hasil ini untuk gelanggang umum.
+- **Contoh penerapan:** Di ℤ, √((4) ∩ (6)) = √((12)) = (6) dan √((4)(6)) = √((24)) = (6), sehingga kedua hasil sama sesuai sifat tersebut.
+- **Kesalahan umum:** Menyamakan √(I ∩ J) dengan √I ∩ √J dalam semua kasus; pada umumnya kesamaan itu benar, tetapi buktinya perlu diperiksa untuk setiap pasangan ideal.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi radikal ideal. Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Radikal ideal dan nilradikal</strong></summary>
+<summary><strong>C. Nilradikal sebagai irisan ideal prima</strong></summary>
 
-**Brief:** Uji “Radikal ideal dan nilradikal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan nilradikal sebagai radikal ideal nol, dan menunjukkan bahwa nilradikal sama dengan irisan semua ideal prima.
+- **Cakupan:** Himpunan elemen nilpoten, hubungannya dengan ideal prima, dan contoh gelanggang dengan elemen nilpoten tak nol.
+- **Kedalaman:** Pembaca membuktikan bahwa setiap elemen nilpoten berada di setiap ideal prima, dan sebaliknya setiap elemen tak nilpoten berada di luar suatu ideal prima.
+- **Istilah dan definisi:** Elemen r disebut nilpoten jika rⁿ = 0 untuk suatu n ≥ 1; nilradikal Nil(R) adalah himpunan semua elemen nilpoten R.
+- **Notasi:** Nil(R) menyatakan nilradikal gelanggang R, dan √(0) menyatakan radikal ideal nol.
+- **Persamaan atau metode:** Untuk menentukan nilradikal, periksa apakah pangkat elemen menjadi nol, lalu bandingkan dengan irisan semua ideal prima.
+- **Asumsi dan batas:** Kesamaan Nil(R) = irisan ideal prima memerlukan R komutatif bersatuan dan dikaitkan dengan lema yang tidak dibahas di sini secara penuh.
+- **Contoh penerapan:** Di ℤ/12ℤ, elemen 6 nilpoten karena 6² = 36 ≡ 0, sehingga 6 berada dalam nilradikal dan juga dalam setiap ideal prima.
+- **Kesalahan umum:** Menganggap hanya nol yang nilpoten; di ℤ/12ℤ, elemen 6 tidak nol tetapi tetap nilpoten karena pangkat keduanya nol.
+- **Keterkaitan:** Buku 12 Bab 5 untuk elemen nilpoten dan idempoten. Subbab E di bab ini untuk kasus batas elemen nilpoten.
+
+</details>
+
+<details>
+<summary><strong>D. Radikal pada ideal polinomial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung radikal ideal polinomial sederhana, dan menjelaskan bahwa radikal ideal yang dibangkitkan oleh polinomial kuadrat dapat dibaca dari faktor tereduksinya.
+- **Cakupan:** Ideal (x²) dan (x²(x − 1)) di K[x], radikal ideal dari polinomial yang memiliki faktor berulang, dan bentuk tereduksi polinomial.
+- **Kedalaman:** Pembaca menunjukkan bahwa √(f) = (g) dengan g adalah hasil kali faktor-faktor tak berulang dari f, lalu menguji dengan contoh konkret.
+- **Istilah dan definisi:** Polinomial tereduksi adalah polinomial yang tidak memiliki faktor berulang, yaitu semua faktor irreduksibelnya berpangkat satu.
+- **Notasi:** rad(f) menyatakan hasil kali faktor irreduksibel distinct dari f, sehingga √(f) = (rad(f)) di K[x].
+- **Persamaan atau metode:** Faktorkan f menjadi faktor irreduksibel, buang pangkat berlebih, lalu kalikan faktor yang tersisa untuk memperoleh generator radikal.
+- **Asumsi dan batas:** Rumus rad(f) berlaku di K[x] untuk medan K; faktorisasi dihitung di atas K dan tidak mengubah faktor yang tidak terfaktorkan lebih lanjut.
+- **Contoh penerapan:** Untuk f = x²(x − 1)³ di ℚ[x], √(f) = (x(x − 1)) karena faktor distinct dari f adalah x dan x − 1.
+- **Kesalahan umum:** Menyimpulkan √(x²(x − 1)³) = (x²(x − 1)³); radikal hanya menyimpan setiap faktor sekali, sehingga hasilnya (x(x − 1)).
+- **Keterkaitan:** Buku 13 Bab 9 untuk faktorisasi polinomial atas medan. Subbab A di bab ini untuk definisi radikal ideal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: elemen nilpoten dan ideal radikal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus ideal yang tampak radikal tetapi bukan radikal, serta elemen nilpoten yang tidak nol pada gelanggang komutatif.
+- **Cakupan:** Ideal (4) di ℤ yang bukan radikal, ideal (0) di ℤ/12ℤ, dan hubungan ideal radikal dengan gelanggang hasil bagi tereduksi.
+- **Kedalaman:** Pembaca membandingkan √(4) = (2) dengan (4) untuk melihat bahwa ideal tidak sama dengan radikalnya, lalu menguji ideal radikal lain.
+- **Istilah dan definisi:** Gelanggang tereduksi adalah gelanggang tanpa elemen nilpoten tak nol, yaitu nilradikal sama dengan nol.
+- **Notasi:** R_red menyatakan gelanggang tereduksi R/Nil(R), dan Nil(R) menyatakan nilradikal R.
+- **Persamaan atau metode:** Untuk mengecek apakah I radikal, hitung √I dan bandingkan dengan I; jika berbeda, I bukan radikal dan gelanggang hasil bagi memuat nilpoten.
+- **Asumsi dan batas:** Istilah tereduksi berlaku untuk gelanggang komutatif bersatuan; hubungan dengan nilradikal tidak diperluas ke gelanggang nonkomutatif dalam bab ini.
+- **Contoh penerapan:** Di ℤ/12ℤ, ideal (0) tidak radikal karena √(0) = (6) ≠ (0), sehingga gelanggang ℤ/12ℤ tidak tereduksi.
+- **Kesalahan umum:** Menganggap setiap ideal prima bukan radikal; ideal prima selalu radikal, sehingga kesalahan ini sering muncul ketika pangkat diabaikan.
+- **Keterkaitan:** Subbab C di bab ini untuk nilradikal sebagai irisan ideal prima. Buku 12 Bab 9 untuk gelanggang hasil bagi oleh ideal.
 
 </details>
 
@@ -22206,44 +22406,94 @@
 <details>
 <summary><strong>Bab 5: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang hasil bagi dan korespondensi ideal” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi dan korespondensi ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini menjelaskan gelanggang hasil bagi R/I dan korespondensi antara ideal R/I dengan ideal R yang memuat I.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi dan korespondensi ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan ideal gelanggang hasil bagi dan memakai korespondensi untuk mencari ideal yang memuat I.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang hasil bagi dan korespondensi ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan. Teorema isomorfisme gelanggang sudah dibahas di Buku 12 Bab 11 dan dipakai di sini tanpa pembuktian ulang.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
+<summary><strong>A. Gelanggang hasil bagi R/I</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Gelanggang hasil bagi dan korespondensi ideal” pada Aljabar Komutatif.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membangun gelanggang hasil bagi R/I dari gelanggang R dan ideal I, dengan operasi yang didefinisikan pada kelas ekuivalen.
+- **Cakupan:** Relasi ekuivalen a ~ b jika a − b ∈ I, operasi pada kelas, dan contoh ℤ/nℤ sebagai hasil bagi ℤ oleh (n).
+- **Kedalaman:** Pembaca memeriksa bahwa operasi pada kelas tidak bergantung pada wakil yang dipilih, lalu menunjukkan bahwa R/I komutatif bersatuan.
+- **Istilah dan definisi:** Kelas ekuivalen [a] = a + I; R/I adalah himpunan semua kelas dengan penjumlahan [a] + [b] = [a + b] dan perkalian [a][b] = [ab].
+- **Notasi:** [a] atau a + I menyatakan kelas ekuivalen a modulo I, dan R/I menyatakan gelanggang hasil bagi.
+- **Persamaan atau metode:** Tunjukkan bahwa perubahan wakil a + i atau b + j tidak mengubah [a + b] atau [ab] dengan memakai bahwa ai + bj ∈ I.
+- **Asumsi dan batas:** Pembangunan ini memerlukan I sebagai ideal dua sisi; karena R komutatif, cukup memeriksa satu sisi dan hasilnya berlaku untuk kedua sisi.
+- **Contoh penerapan:** ℤ/6ℤ adalah R/I untuk R = ℤ dan I = (6); di sana [4] + [5] = [3] karena 9 − 3 = 6 berada di I.
+- **Kesalahan umum:** Menganggap hasil bagi R/I selalu merupakan subgelanggang R; R/I adalah himpunan kelas, bukan himpunan elemen R.
+- **Keterkaitan:** Buku 12 Bab 9 untuk gelanggang hasil bagi oleh ideal. Subbab B di bab ini untuk proyeksi kanonik ke R/I.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
+<summary><strong>B. Proyeksi kanonik dan sifat universal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang hasil bagi dan korespondensi ideal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang hasil bagi dan korespondensi ideal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang hasil bagi dan korespondensi ideal” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan proyeksi kanonik π: R → R/I dan menunjukkan sifat universal yang menentukan pemetaan dari R/I.
+- **Cakupan:** Homomorfisme π(a) = [a], inti π yang sama dengan I, dan pemetaan dari R yang mengecil pada I.
+- **Kedalaman:** Pembaca membuktikan bahwa setiap homomorfisme φ: R → S dengan I ⊆ ker φ terfaktor secara tunggal melalui R/I.
+- **Istilah dan definisi:** Proyeksi kanonik π adalah homomorfisme surjektif dengan ker π = I; sifat universal menyatakan bahwa φ̄([a]) = φ(a) terdefinisi dengan baik.
+- **Notasi:** π: R → R/I menyatakan proyeksi kanonik, dan φ̄ menyatakan pemetaan terinduksi dari R/I ke S.
+- **Persamaan atau metode:** Periksa bahwa φ̄ terdefinisi dengan baik dengan menunjukkan bahwa a − b ∈ I menyiratkan φ(a) = φ(b), lalu periksa sifat homomorfisme.
+- **Asumsi dan batas:** Sifat universal memerlukan syarat I ⊆ ker φ; tanpa syarat ini, φ̄ tidak terdefinisi pada R/I.
+- **Contoh penerapan:** Pemetaan ℤ → ℤ/6ℤ, a ↦ [a], dan pemetaan ℤ → ℤ/2ℤ, a ↦ [a mod 2], keduanya melalui ℤ/6ℤ karena (6) ⊆ (2).
+- **Kesalahan umum:** Menyimpulkan bahwa setiap homomorfisme dari R dapat melewati R/I; syarat I ⊆ ker φ wajib dipenuhi.
+- **Keterkaitan:** Buku 12 Bab 10 untuk homomorfisme gelanggang dan kernel. Subbab A di bab ini untuk definisi R/I.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
+<summary><strong>C. Korespondensi ideal</strong></summary>
 
-**Brief:** Uji “Gelanggang hasil bagi dan korespondensi ideal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan korespondensi satu-satu antara ideal dari R/I dan ideal dari R yang memuat I.
+- **Cakupan:** Pemetaan J ↦ π(J) dan pemetaan inversnya J̄ ↦ π⁻¹(J̄), serta sifat yang mempertahankan inklusi.
+- **Kedalaman:** Pembaca membuktikan bahwa π(π⁻¹(J̄)) = J̄ dan π⁻¹(π(J)) = J untuk setiap J yang memuat I.
+- **Istilah dan definisi:** Korespondensi ideal memetakan ideal J dengan I ⊆ J ke ideal π(J) = J/I di R/I, dan sebaliknya.
+- **Notasi:** J/I menyatakan ideal π(J) di R/I, dan π⁻¹(K) menyatakan prapeta ideal K di R.
+- **Persamaan atau metode:** Untuk mencari ideal R/I, cari ideal R yang memuat I, lalu terjemahkan melalui π; inklusi dan irisan dipertahankan pada korespondensi.
+- **Asumsi dan batas:** Korespondensi hanya memetakan ideal yang memuat I; ideal R yang tidak memuat I tidak masuk korespondensi ini.
+- **Contoh penerapan:** Ideal R/(6) di ℤ/6ℤ berkorespondensi dengan ideal (2) dan (3) di ℤ yang memuat (6), sehingga ideal hasil bagi adalah (2)/(6) dan (3)/(6).
+- **Kesalahan umum:** Menganggap ideal di R/I selalu sesuai dengan ideal R yang bukan memuat I; korespondensi hanya melibatkan ideal yang memuat I.
+- **Keterkaitan:** Subbab B di bab ini untuk sifat universal proyeksi. Bab 2 buku ini, Subbab C untuk ideal maksimal dan hasil bagi.
+
+</details>
+
+<details>
+<summary><strong>D. Ideal prima dan maksimal pada hasil bagi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ideal prima dan maksimal pada R/I bersesuaian dengan ideal prima dan maksimal R yang memuat I.
+- **Cakupan:** Syarat J/I prima jika dan hanya jika J prima, dan J/I maksimal jika dan hanya jika J maksimal, untuk I ⊆ J.
+- **Kedalaman:** Pembaca membuktikan bahwa R/J adalah hasil bagi (R/I)/(J/I), lalu memakai sifat domain atau medan pada gelanggang hasil bagi itu.
+- **Istilah dan definisi:** Ideal prima di R/I adalah J/I dengan J prima dan I ⊆ J; ideal maksimal adalah J/I dengan R/J medan.
+- **Notasi:** (R/I)/(J/I) menyatakan gelanggang hasil bagi berlapis, dan ≅ menyatakan isomorfisme gelanggang.
+- **Persamaan atau metode:** Gunakan teorema isomorfisme ketiga untuk gelanggang: (R/I)/(J/I) ≅ R/J, lalu periksa sifat domain atau medan pada R/J.
+- **Asumsi dan batas:** Pernyataan ini memerlukan I ⊆ J dan gelanggang komutatif bersatuan; tanpa dua hipotesis itu korespondensi tidak menjamin sifat prima.
+- **Contoh penerapan:** Di ℤ/12ℤ, ideal J/I = (2)/(12) prima karena (2) adalah ideal prima di ℤ yang memuat (12).
+- **Kesalahan umum:** Menyimpulkan bahwa setiap ideal prima pada R/I bersesuaian dengan ideal prima dari R yang tidak memuat I; korespondensi hanya mengambil ideal yang memuat I.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk ideal prima. Buku 12 Bab 11 untuk teorema isomorfisme gelanggang.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: hasil bagi oleh ideal nol dan oleh R</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali dua kasus ekstrem hasil bagi, yaitu R/(0) yang sama dengan R dan R/R yang merupakan gelanggang nol.
+- **Cakupan:** Hasil bagi oleh ideal nol, hasil bagi oleh seluruh R, dan akibatnya untuk ideal prima dan maksimal.
+- **Kedalaman:** Pembaca menunjukkan bahwa R/(0) ≅ R sehingga sifat prima di R langsung berpindah, dan R/R = 0 tidak memiliki ideal sejati.
+- **Istilah dan definisi:** Gelanggang nol adalah gelanggang 0 dengan satu elemen, dan pada gelanggang ini tidak ada ideal sejati sehingga tidak ada ideal prima atau maksimal.
+- **Notasi:** R/(0) menyatakan hasil bagi oleh ideal nol, dan R/R menyatakan gelanggang nol.
+- **Persamaan atau metode:** Periksa apakah I = (0) atau I = R, lalu terapkan korespondensi: pada kasus pertama korespondensi identitas, pada kasus kedua tidak ada ideal sejati.
+- **Asumsi dan batas:** Gelanggang nol dikecualikan dari klasifikasi ideal prima; korespondensi di atas hanya berlaku ketika I sejati atau nol secara eksplisit.
+- **Contoh penerapan:** ℤ/(0) ≅ ℤ, dan ideal prima (p) di ℤ bersesuaian dengan ideal prima (p)/(0) di ℤ/(0), sehingga sifat prima tetap.
+- **Kesalahan umum:** Menganggap R/R adalah medan atau domain; R/R hanya memuat satu elemen 0 dan tidak memenuhi syarat 1 ≠ 0.
+- **Keterkaitan:** Subbab C di bab ini untuk korespondensi ideal. Buku 12 Bab 9 untuk gelanggang hasil bagi oleh ideal.
 
 </details>
 
@@ -22252,44 +22502,94 @@
 <details>
 <summary><strong>Bab 6: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lokalisasi terhadap himpunan multiplikatif” sebagai keterampilan terukur: pembaca harus menerapkan definisi/teorema aljabar komutatif pada “Lokalisasi terhadap himpunan multiplikatif” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar.
+**Fokus bab:** Bab ini memperkenalkan lokalisasi S⁻¹R sebagai cara membalik elemen-elemen tertentu dari gelanggang, lalu menguji akibatnya pada ideal dan pembagi nol.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan definisi/teorema aljabar komutatif pada “Lokalisasi terhadap himpunan multiplikatif” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar.
+**Capaian bab:** Setelah bab ini, pembaca dapat membangun S⁻¹R untuk himpunan multiplikatif sederhana dan menentukan ideal yang dihasilkan oleh lokalisasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Lokalisasi terhadap himpunan multiplikatif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada himpunan multiplikatif di gelanggang komutatif bersatuan. Lokalisasi modul dibahas pada Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
+<summary><strong>A. Himpunan multiplikatif dan contohnya</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Lokalisasi terhadap himpunan multiplikatif” dalam Aljabar Komutatif dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan himpunan multiplikatif S sebagai himpunan yang memuat 1, tidak memuat 0, dan tertutup terhadap perkalian.
+- **Cakupan:** Syarat S multiplikatif, contoh S = {aⁿ : n ≥ 0} untuk satu elemen a, dan complement ideal prima sebagai himpunan multiplikatif.
+- **Kedalaman:** Pembaca menunjukkan bahwa komplemen ideal prima P adalah multiplikatif, lalu menguji bahwa himpunan {2ⁿ : n ≥ 0} di ℤ juga multiplikatif.
+- **Istilah dan definisi:** Himpunan S ⊆ R disebut multiplikatif jika 1 ∈ S, 0 ∉ S, dan ab ∈ S untuk setiap a, b di S.
+- **Notasi:** S menyatakan himpunan multiplikatif, dan R \ P menyatakan komplemen ideal P dalam R.
+- **Persamaan atau metode:** Periksa berurutan: keberadaan 1, tidak adanya 0, dan tertutup terhadap perkalian; jika salah satu gagal, himpunan itu tidak multiplikatif.
+- **Asumsi dan batas:** Syarat 0 ∉ S penting karena jika 0 di S maka S⁻¹R menjadi gelanggang nol; hasil itu dikecualikan dari klasifikasi utama bab ini.
+- **Contoh penerapan:** Untuk P = (p) di ℤ, komplemen ℤ \ (p) multiplikatif, dan {1, 3, 9, 27} adalah contoh himpunan multiplikatif berhingga di ℤ.
+- **Kesalahan umum:** Menganggap himpunan {2n : n ≥ 1} multiplikatif karena tertutup terhadap perkalian; himpunan itu tidak memuat 1.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ideal maksimal dan komplemennya. Buku 13 Bab 3 untuk pembagi nol dan syarat domain integral.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
+<summary><strong>B. Konstruksi lokalisasi S⁻¹R</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lokalisasi terhadap himpunan multiplikatif” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
-
-**Brief:** Susun alur metode untuk “Lokalisasi terhadap himpunan multiplikatif”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Lokalisasi terhadap himpunan multiplikatif” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membangun gelanggang lokalisasi S⁻¹R dari pasangan (a, s) dengan s di S, dengan relasi kesetaraan yang menjamin pembagian oleh s.
+- **Cakupan:** Relasi (a, s) ~ (b, t) jika u(at − bs) = 0 untuk suatu u di S, operasi penjumlahan dan perkalian pada kelas, serta pemetaan R → S⁻¹R.
+- **Kedalaman:** Pembaca memeriksa bahwa relasi itu refleksif, simetris, dan transitif, lalu memeriksa bahwa operasi pada kelas tidak bergantung pada wakil.
+- **Istilah dan definisi:** S⁻¹R adalah himpunan kelas ekuivalen pecahan a/s dengan a di R dan s di S, dengan penjumlahan a/s + b/t = (at + bs)/(st).
+- **Notasi:** a/s menyatakan kelas ekuivalen dari pasangan (a, s), dan S⁻¹R menyatakan gelanggang lokalisasi R terhadap S.
+- **Persamaan atau metode:** Periksa relasi ekuivalen dan operasi terdefinisi dengan baik, lalu tunjukkan bahwa s/s = 1/1 dan bahwa s/1 berbalik di S⁻¹R.
+- **Asumsi dan batas:** Relasi memerlukan keberadaan u di S untuk menghapus pembagi nol; di domain integral, syarat ini sederhana menjadi at = bs.
+- **Contoh penerapan:** ℤ dengan S = {2ⁿ} menghasilkan ℤ[1/2], karena 1/2 dan elemen 2ⁿ dapat dibalik di S⁻¹ℤ.
+- **Kesalahan umum:** Menganggap a/s hanya sama dengan b/t jika a = b dan s = t; kesetaraan memakai hasil kali silang yang sah.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk konstruksi hasil bagi R/I. Buku 12 Bab 9 untuk gelanggang hasil bagi oleh ideal sebagai pembanding.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
+<summary><strong>C. Sifat universal lokalisasi</strong></summary>
 
-**Brief:** Uji “Lokalisasi terhadap himpunan multiplikatif” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa lokalisasi S⁻¹R adalah gelanggang terkecil yang membuat semua elemen S dapat dibalik, dengan pemetaan universal yang unik.
+- **Cakupan:** Pemetaan φ: R → T dengan φ(s) unit untuk setiap s di S, dan faktorisasi melalui S⁻¹R secara tunggal.
+- **Kedalaman:** Pembaca membuktikan bahwa pemetaan φ̄(a/s) = φ(a)φ(s)⁻¹ terdefinisi dengan baik dan homomorfisme gelanggang.
+- **Istilah dan definisi:** Pemetaan universal lokalisasi adalah homomorfisme gelanggang yang membalik S, dan faktorisasinya disebut sifat universal S⁻¹R.
+- **Notasi:** φ̄ menyatakan pemetaan terinduksi dari S⁻¹R ke T, dan T× menyatakan himpunan unit gelanggang T.
+- **Persamaan atau metode:** Tentukan φ̄ dengan rumus φ̄(a/s) = φ(a)φ(s)⁻¹, lalu periksa bahwa definisi ini tidak bergantung pada pilihan pecahan.
+- **Asumsi dan batas:** Sifat universal berlaku untuk homomorfisme gelanggang yang membuat s dapat dibalik; pemetaan lain tidak memenuhi syarat ini.
+- **Contoh penerapan:** Pemetaan ℤ → ℚ, a ↦ a, mengecil melalui ℤ[1/2] ke ℚ, karena setiap 2ⁿ di S dibalik di ℚ.
+- **Kesalahan umum:** Menganggap pemetaan dari R ke T selalu melewati S⁻¹R; syarat bahwa semua s di S dibalik di T wajib dipenuhi.
+- **Keterkaitan:** Buku 12 Bab 11 untuk teorema isomorfisme gelanggang. Bab 5 buku ini, Subbab B untuk sifat universal proyeksi.
+
+</details>
+
+<details>
+<summary><strong>D. Ideal pada lokalisasi dan korespondensi prima</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ideal prima dari S⁻¹R bersesuaian dengan ideal prima dari R yang tidak memotong S.
+- **Cakupan:** Pemetaan P ↦ S⁻¹P dan prapeta ke R, serta syarat P ∩ S = ∅ untuk ideal prima yang dipertahankan.
+- **Kedalaman:** Pembaca membuktikan bahwa jika Q prima di S⁻¹R maka prapetanya di R adalah prima dan tidak memotong S.
+- **Istilah dan definisi:** Himpunan ideal prima P dari R dengan P ∩ S = ∅ bersesuaian satu-satu dengan ideal prima dari S⁻¹R melalui S⁻¹P dan prapeta.
+- **Notasi:** S⁻¹P menyatakan ideal lokalisasi {a/s : a di P, s di S}, dan P ∩ S menyatakan himpunan elemen yang berada di kedua himpunan.
+- **Persamaan atau metode:** Periksa dua arah korespondensi: dari P ke S⁻¹P, lalu dari Q ke prapetanya, dan tunjukkan bahwa keduanya saling invers.
+- **Asumsi dan batas:** Korespondensi hanya mencakup ideal prima yang tidak memotong S; ideal prima yang memotong S lenyap setelah lokalisasi.
+- **Contoh penerapan:** Di ℤ dengan S = ℤ \ (3), ideal (3) tidak memotong S karena 3 berada di (3) tetapi tidak di S, sehingga (3) bertahan sebagai ideal prima di ℤ₍₃₎.
+- **Kesalahan umum:** Menganggap semua ideal prima dari R tetap prima di S⁻¹R; ideal prima yang memotong S berubah menjadi seluruh S⁻¹R.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk definisi ideal prima. Bab 3 buku ini, Subbab A untuk spektrum prima dan contohnya.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: lokalisasi pada pembagi nol dan himpunan memuat nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus lokalisasi yang gagal ketika himpunan multiplikatif memuat nol atau ketika gelanggang memiliki pembagi nol.
+- **Cakupan:** S yang memuat 0 sehingga S⁻¹R = 0, dan R dengan pembagi nol yang dibalik oleh lokalisasi.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika 0 ∈ S maka 1/1 = 0/1 di S⁻¹R, sehingga gelanggang lokalisasi adalah nol.
+- **Istilah dan definisi:** Pembagi nol a di R adalah elemen tak nol dengan ab = 0 untuk suatu b tak nol; lokalisasi dapat membalik pembagi nol jika ia berada di S.
+- **Notasi:** S⁻¹R = 0 menyatakan gelanggang lokalisasi adalah gelanggang nol, dan Z(R) menyatakan himpunan pembagi nol R.
+- **Persamaan atau metode:** Periksa apakah 0 berada di S; jika ya, hasilnya nol, dan jika tidak, periksa apakah pembagi nol berada di S sebelum menghitung ulang.
+- **Asumsi dan batas:** Kasus S yang memuat nol dikecualikan dari teori utama; hasil nol diperiksa secara eksplisit dan tidak dianggap lokalisasi bermakna.
+- **Contoh penerapan:** Di ℤ/6ℤ dengan S = {1, 2, 4}, 2 dibalik sehingga 2·3 = 0 memaksa 3 = 0 di S⁻¹(ℤ/6ℤ).
+- **Kesalahan umum:** Menyimpulkan bahwa lokalisasi selalu menghapus semua pembagi nol; hanya pembagi nol yang kebetulan berada di S yang dibalik.
+- **Keterkaitan:** Buku 13 Bab 3 untuk domain integral dan pembagi nol. Subbab B di bab ini untuk konstruksi lokalisasi.
 
 </details>
 
@@ -22298,44 +22598,94 @@
 <details>
 <summary><strong>Bab 7: Gelanggang lokal dan ideal maksimal unik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang lokal dan ideal maksimal unik” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang lokal dan ideal maksimal unik” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini memperkenalkan gelanggang lokal sebagai gelanggang dengan tepat satu ideal maksimal, dan menguji cara mengenali kelas gelanggang ini.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang lokal dan ideal maksimal unik” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu gelanggang lokal dan menghitung ideal maksimalnya dari lokalisasi pada ideal prima.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang lokal dan ideal maksimal unik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas gelanggang lokal dalam gelanggang komutatif bersatuan. Hubungan lokal dengan modul dibahas pada Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang lokal dan ideal maksimal unik</strong></summary>
+<summary><strong>A. Definisi gelanggang lokal</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Gelanggang lokal dan ideal maksimal unik” dalam Aljabar Komutatif; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan gelanggang lokal sebagai gelanggang komutatif bersatuan yang memiliki tepat satu ideal maksimal.
+- **Cakupan:** Syarat tepat satu ideal maksimal, contoh ℤ₍ₚ₎ dan K[[x]], serta hubungan dengan unit dan nonunit.
+- **Kedalaman:** Pembaca menunjukkan bahwa dalam gelanggang lokal, himpunan nonunit adalah ideal maksimal tunggal.
+- **Istilah dan definisi:** Gelanggang lokal R adalah gelanggang komutatif bersatuan dengan tepat satu ideal maksimal m; medan residu adalah R/m.
+- **Notasi:** (R, m) menyatakan gelanggang lokal R dengan ideal maksimal m, dan k = R/m menyatakan medan residu.
+- **Persamaan atau metode:** Tentukan semua ideal maksimal, lalu periksa apakah tepat satu; untuk gelanggang lokal, cukup menunjukkan bahwa setiap elemen luar m adalah unit.
+- **Asumsi dan batas:** Definisi memerlukan R komutatif bersatuan; gelanggang nol tidak lokal karena tidak memiliki ideal maksimal.
+- **Contoh penerapan:** ℤ₍₂₎ = {a/b : b tidak habis dibagi 2} adalah gelanggang lokal dengan ideal maksimal (2) dan medan residu ℤ/2ℤ.
+- **Kesalahan umum:** Menganggap gelanggang dengan banyak ideal prima tidak mungkin lokal; ℤ₍₂₎ memiliki ideal prima (0) dan (2) tetapi hanya satu ideal maksimal.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk definisi ideal maksimal. Bab 6 buku ini, Subbab B untuk konstruksi lokalisasi yang menghasilkan gelanggang lokal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang lokal dan ideal maksimal unik</strong></summary>
+<summary><strong>B. Lokalisasi pada ideal prima menghasilkan gelanggang lokal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang lokal dan ideal maksimal unik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang lokal dan ideal maksimal unik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang lokal dan ideal maksimal unik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang lokal dan ideal maksimal unik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang lokal dan ideal maksimal unik” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa lokalisasi R_P = S⁻¹R dengan S = R \ P adalah gelanggang lokal dengan ideal maksimal PR_P.
+- **Cakupan:** Pembentukan R_P untuk ideal prima P, hubungan ideal maksimal dengan P, dan contoh pada ℤ dan K[x].
+- **Kedalaman:** Pembaca membuktikan bahwa setiap elemen di luar PR_P adalah unit, sehingga PR_P adalah satu-satunya ideal maksimal.
+- **Istilah dan definisi:** Lokalisasi pada ideal prima P adalah R_P = S⁻¹R dengan S = R \ P, dan ideal maksimalnya adalah PR_P.
+- **Notasi:** R_P menyatakan lokalisasi R pada P, dan PR_P menyatakan ideal maksimal R_P yang dibangkitkan oleh P.
+- **Persamaan atau metode:** Ambil elemen a/s di R_P yang tidak berada di PR_P, lalu tunjukkan bahwa a berada di S sehingga s/a adalah invers.
+- **Asumsi dan batas:** Hasil ini bergantung pada P prima; untuk ideal sembarang yang tidak prima, komplemennya tidak menjamin gelanggang lokal.
+- **Contoh penerapan:** ℤ_(p) untuk P = (p) adalah gelanggang lokal dengan ideal maksimal (p)ℤ_(p) dan medan residu ℤ/pℤ.
+- **Kesalahan umum:** Menyimpulkan bahwa R_P selalu memiliki ideal maksimal sama dengan P; ideal maksimal R_P adalah PR_P, yang bersesuaian dengan P tetapi berada di gelanggang lokal.
+- **Keterkaitan:** Bab 6 buku ini, Subbab C untuk korespondensi ideal prima. Subbab A di bab ini untuk definisi gelanggang lokal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang lokal dan ideal maksimal unik</strong></summary>
+<summary><strong>C. Unit dan nonunit dalam gelanggang lokal</strong></summary>
 
-**Brief:** Uji “Gelanggang lokal dan ideal maksimal unik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa dalam gelanggang lokal, elemen tepat di luar ideal maksimal adalah unit dan elemen di dalamnya adalah nonunit.
+- **Cakupan:** Hubungan elemen unit dengan ideal maksimal, dan contoh elemen nonunit yang tidak nol.
+- **Kedalaman:** Pembaca membuktikan bahwa jika a tidak berada di m maka a memiliki invers, lalu menyimpulkan bahwa setiap nonunit berada di m.
+- **Istilah dan definisi:** Nonunit a adalah elemen yang tidak memiliki invers perkalian; dalam gelanggang lokal, himpunan semua nonunit membentuk ideal maksimal m.
+- **Notasi:** R× menyatakan himpunan unit R, dan R \ R× menyatakan himpunan nonunit R.
+- **Persamaan atau metode:** Untuk elemen a di R, tentukan apakah a berada di m; jika tidak, cari invers dengan memakai bahwa ideal (a) tidak berada dalam m.
+- **Asumsi dan batas:** Karakterisasi nonunit sebagai m berlaku hanya untuk gelanggang lokal; pada gelanggang umum nonunit dapat membentuk himpunan yang bukan ideal.
+- **Contoh penerapan:** Di ℤ₍₂₎, elemen 3 adalah unit karena 1/3 berada di ℤ₍₂₎, sedangkan 2 adalah nonunit karena 1/2 tidak berada di ℤ₍₂₎.
+- **Kesalahan umum:** Menganggap setiap elemen bukan nol adalah unit; di ℤ₍₂₎, elemen 2 bukan nol namun bukan unit.
+- **Keterkaitan:** Buku 12 Bab 5 untuk unit dan elemen nilpoten. Subbab A di bab ini untuk definisi gelanggang lokal.
+
+</details>
+
+<details>
+<summary><strong>D. Gelanggang lokal dan lemma Nakayama pengantar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memperkenalkan lemma Nakayama pengantar sebagai alat untuk menunjukkan bahwa suatu modul kecil dalam gelanggang lokal bernilai nol.
+- **Cakupan:** Pernyataan lemma Nakayama untuk ideal hingga dibangkitkan pada gelanggang lokal, dan akibatnya untuk ideal maksimal.
+- **Kedalaman:** Pembaca menurunkan bahwa jika M = mM dan M dibangkitkan secara hingga, maka M = 0 dengan memakai determinan atau argumen sistem persamaan.
+- **Istilah dan definisi:** Lemma Nakayama menyatakan bahwa jika M modul hingga dibangkitkan atas gelanggang lokal R dan mM = M, maka M = 0.
+- **Notasi:** mM menyatakan himpunan hasil kali elemen m dengan elemen M, dan M/mM menyatakan ruang vektor atas medan residu.
+- **Persamaan atau metode:** Ambil generator {mᵢ : 1 ≤ i ≤ k} dari M, tulis mᵢ dalam kombinasi dengan elemen m, lalu gunakan determinan atas R untuk menunjukkan nol.
+- **Asumsi dan batas:** Lemma memerlukan M hingga dibangkitkan; tanpa asumsi ini kesimpulan M = 0 tidak berlaku, misalnya pada modul ℚ atas ℤ₍₂₎.
+- **Contoh penerapan:** Di ℤ₍₂₎, jika J = (2)J untuk ideal J yang dibangkitkan secara hingga, maka J = 0 menurut lemma Nakayama.
+- **Kesalahan umum:** Menganggap lemma Nakayama berlaku untuk semua modul; hipotesis hingga dibangkitkan wajib ada.
+- **Keterkaitan:** Bab 8 buku ini, Subbab B untuk modul terlokalisasi dan hingga dibangkitkan. Buku 15 Bab 9 untuk modul hingga dibangkitkan dan relasi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang nol dan gelanggang dengan banyak maksimal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus gelanggang yang tidak lokal, yaitu gelanggang nol dan gelanggang dengan dua ideal maksimal berbeda.
+- **Cakupan:** R = ℤ/6ℤ dengan ideal maksimal (2) dan (3), gelanggang nol, dan perbedaan dengan gelanggang lokal ℤ/4ℤ.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ/6ℤ memiliki dua ideal maksimal sehingga tidak lokal, lalu menunjukkan bahwa ℤ/4ℤ lokal.
+- **Istilah dan definisi:** Gelanggang dengan tepat satu ideal maksimal adalah lokal; gelanggang dengan lebih dari satu ideal maksimal tidak lokal.
+- **Notasi:** ℤ/6ℤ menyatakan gelanggang residu modulo 6, dan ℤ/4ℤ menyatakan gelanggang residu modulo 4.
+- **Persamaan atau metode:** Hitung semua ideal maksimal; jika jumlahnya lebih dari satu, gelanggang bukan lokal, dan jika tepat satu, gelanggang itu lokal.
+- **Asumsi dan batas:** Klasifikasi lokal diuji hanya untuk gelanggang komutatif bersatuan; gelanggang nol dikecualikan dari kelas lokal.
+- **Contoh penerapan:** ℤ/4ℤ lokal dengan ideal maksimal (2) karena elemen 1 dan 3 adalah unit dan elemen 0 dan 2 berada di (2).
+- **Kesalahan umum:** Menganggap ℤ/6ℤ lokal karena memiliki banyak elemen; ℤ/6ℤ ≅ ℤ/2ℤ × ℤ/3ℤ dan memiliki dua ideal maksimal.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi gelanggang lokal. Buku 13 Bab 2 untuk elemen prima dan irreduksibel.
 
 </details>
 
@@ -22344,44 +22694,94 @@
 <details>
 <summary><strong>Bab 8: Modul terlokalisasi dan perilaku lokal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modul terlokalisasi dan perilaku lokal” sebagai keterampilan terukur: pembaca harus menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul terlokalisasi dan perilaku lokal” dengan gelanggang skalar yang dinyatakan.
+**Fokus bab:** Bab ini mendefinisikan lokalisasi modul M_S atas gelanggang komutatif dan menguji bagaimana sifat lokal modul diwariskan dari lokalisasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji submodul, homomorfisme, generator/relasi, atau struktur modul untuk “Modul terlokalisasi dan perilaku lokal” dengan gelanggang skalar yang dinyatakan.
+**Capaian bab:** Setelah bab ini, pembaca dapat membangun M_S untuk modul sederhana dan menentukan apakah suatu modul nol dengan memeriksa semua lokalisasinya pada ideal maksimal.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modul terlokalisasi dan perilaku lokal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada modul atas gelanggang komutatif bersatuan. Teori homologi dan modul proyektif lanjut tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modul terlokalisasi dan perilaku lokal</strong></summary>
+<summary><strong>A. Lokalisasi modul M_S</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Modul terlokalisasi dan perilaku lokal” dalam Aljabar Komutatif. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan lokalisasi M_S dari modul M atas R terhadap himpunan multiplikatif S, dengan operasi yang berasal dari S⁻¹R.
+- **Cakupan:** Pasangan (m, s) dengan m di M dan s di S, relasi kesetaraan, dan struktur modul atas S⁻¹R.
+- **Kedalaman:** Pembaca memeriksa bahwa M_S adalah S⁻¹R-modul dan bahwa pemetaan M → M_S adalah homomorfisme modul.
+- **Istilah dan definisi:** M_S adalah himpunan kelas m/s dengan relasi (m, s) ~ (n, t) jika u(tm − sn) = 0 untuk suatu u di S.
+- **Notasi:** M_S menyatakan lokalisasi modul M terhadap S, dan m/s menyatakan kelas ekuivalen dari pasangan (m, s).
+- **Persamaan atau metode:** Periksa relasi ekuivalen, lalu tentukan penjumlahan m/s + n/t = (tm + sn)/(st) dan perkalian skalar (a/u)(m/s) = (am)/(us).
+- **Asumsi dan batas:** Definisi memerlukan M sebagai R-modul; untuk modul atas gelanggang nonkomutatif konstruksi ini tidak dipakai dalam buku ini.
+- **Contoh penerapan:** Untuk M = ℤ dan S = ℤ \ (p), M_S ≅ ℤ₍ₚ₎ sebagai modul atas ℤ₍ₚ₎, karena pecahan dengan penyebut tidak habis dibagi p adalah dasar lokalisasi.
+- **Kesalahan umum:** Menganggap M_S selalu sama dengan M; lokalisasi dapat membuat elemen torsi lenyap dan mengubah struktur modul.
+- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk konstruksi lokalisasi cincin. Buku 15 Bab 6 untuk modul hasil bagi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modul terlokalisasi dan perilaku lokal</strong></summary>
+<summary><strong>B. Lokalisasi sebagai fungtor pada modul</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modul terlokalisasi dan perilaku lokal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modul terlokalisasi dan perilaku lokal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modul terlokalisasi dan perilaku lokal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modul terlokalisasi dan perilaku lokal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modul terlokalisasi dan perilaku lokal” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa lokalisasi bersifat fungtorial, sehingga homomorfisme modul f: M → N menginduksi homomorfisme f_S: M_S → N_S.
+- **Cakupan:** Pemetaan f_S(m/s) = f(m)/s, syarat kompatibilitas dengan komposisi, dan identitas pada modul.
+- **Kedalaman:** Pembaca memeriksa bahwa f_S terdefinisi dengan baik dan bahwa (g ∘ f)_S = g_S ∘ f_S untuk homomorfisme yang dapat dikomposisi.
+- **Istilah dan definisi:** Fungtor lokalisasi adalah pemetaan yang mengirim modul M ke M_S dan homomorfisme f ke f_S, dengan mempertahankan komposisi dan identitas.
+- **Notasi:** f_S menyatakan homomorfisme terinduksi dari f pada lokalisasi, dan Hom_R(M, N) menyatakan himpunan homomorfisme modul.
+- **Persamaan atau metode:** Tentukan f_S dengan rumus f(m)/s, periksa bahwa hasilnya tidak bergantung pada wakil m/s, lalu periksa komposisi pada generator.
+- **Asumsi dan batas:** Sifat fungtorial berlaku pada modul atas R yang sama; pemetaan antara modul atas gelanggang berbeda tidak dibahas di sini.
+- **Contoh penerapan:** Untuk f: ℤ → ℤ, f(x) = 2x dan S = {1, 3, 9}, f_S adalah pengalian dengan 2 pada ℤ_S, sehingga f_S tetap injektif.
+- **Kesalahan umum:** Menganggap f_S selalu injektif atau surjektif bila f demikian; sifat ini diwariskan ke lokalisasi, tetapi kesimpulan harus diperiksa untuk setiap f.
+- **Keterkaitan:** Buku 15 Bab 7 untuk homomorfisme modul dan kernel. Subbab A di bab ini untuk konstruksi lokalisasi modul.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modul terlokalisasi dan perilaku lokal</strong></summary>
+<summary><strong>C. Modul nol dan lokalisasi pada ideal maksimal</strong></summary>
 
-**Brief:** Uji “Modul terlokalisasi dan perilaku lokal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa modul M adalah nol jika dan hanya jika lokalisasi M_m pada setiap ideal maksimal m adalah nol.
+- **Cakupan:** Pernyataan prinsip lokal-global untuk nol, bukti dengan elemen dalam M, dan syarat ideal maksimal yang dipakai.
+- **Kedalaman:** Pembaca membuktikan bahwa jika x di M tidak nol, maka anihilator Ann(x) berada di suatu ideal maksimal m sehingga x/1 tidak nol di M_m.
+- **Istilah dan definisi:** Anihilator Ann(x) = {r ∈ R : rx = 0} adalah ideal dari R; prinsip lokal-global menghubungkan nol modul dengan nol lokal pada setiap ideal maksimal.
+- **Notasi:** M_m menyatakan lokalisasi M pada ideal maksimal m, dan Ann(x) menyatakan anihilator elemen x di M.
+- **Persamaan atau metode:** Ambil x tidak nol, tunjukkan Ann(x) ≠ R, pilih ideal maksimal m yang memuat Ann(x), lalu periksa bahwa x/1 tidak sama dengan nol di M_m.
+- **Asumsi dan batas:** Prinsip ini berlaku untuk modul atas gelanggang komutatif bersatuan; hasil yang sama tidak dijamin untuk gelanggang nonkomutatif.
+- **Contoh penerapan:** Untuk M = ℤ/6ℤ, lokalisasi pada (2) dan (3) memberi hasil tak nol, sehingga M tidak nol karena ada lokal tak nol pada salah satu ideal maksimal.
+- **Kesalahan umum:** Menyimpulkan bahwa M nol cukup dengan memeriksa satu lokalisasi; semua ideal maksimal harus diperiksa atau dibuktikan melalui anihilator.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk gelanggang lokal. Buku 15 Bab 3 untuk submodul dan kriteria submodul.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat lokal sebagai kriteria kesamaan modul</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggunakan lokalisasi sebagai kriteria untuk menentukan apakah dua homomorfisme modul sama, dengan memeriksa semua lokal pada ideal maksimal.
+- **Cakupan:** Homomorfisme f, g: M → N dengan f_m = g_m untuk setiap m, dan akibatnya f = g.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika f − g menjadi nol di setiap lokal pada ideal maksimal, maka f − g = 0 karena menggunakan hasil nol modul.
+- **Istilah dan definisi:** Dua homomorfisme f, g: M → N sama secara lokal jika f_m = g_m untuk setiap ideal maksimal m, dan kriteria lokal menyatakan bahwa ini berarti f = g.
+- **Notasi:** f_m menyatakan lokalisasi f pada ideal maksimal m, dan (f − g)_m menyatakan lokalisasi selisih dua homomorfisme.
+- **Persamaan atau metode:** Terapkan prinsip nol modul pada homomorfisme h = f − g: jika h_m = 0 untuk setiap m, maka h = 0 karena modul hasil selisih nol.
+- **Asumsi dan batas:** Kriteria ini memerlukan gelanggang komutatif bersatuan dan modul yang dipakai secara utuh; kriteria lokal tidak dijamin untuk sistem persamaan non-hingga.
+- **Contoh penerapan:** Dua pemetaan ℤ → ℤ/6ℤ yang sama pada setiap lokal (2) dan (3) juga sama sebagai pemetaan global, sehingga kriteria lokal memastikan kesamaannya.
+- **Kesalahan umum:** Menganggap kesamaan lokal hanya pada satu ideal maksimal cukup untuk kesamaan global; kriteria ini memerlukan semua ideal maksimal.
+- **Keterkaitan:** Subbab C di bab ini untuk modul nol pada ideal maksimal. Buku 15 Bab 7 untuk homomorfisme modul dan kernel.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: modul torsi dan lokalisasi nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus modul torsi yang lenyap setelah lokalisasi, serta modul bebas yang tidak lenyap.
+- **Cakupan:** M = ℤ/nℤ sebagai modul torsi atas ℤ, dan M = ℤ sebagai modul bebas, serta perbedaan lokalisasi keduanya.
+- **Kedalaman:** Pembaca menghitung ℤ/6ℤ pada S = ℤ \ (2) dan menunjukkan bahwa hasilnya adalah ℤ/2ℤ, sehingga sebagian torsi tetap.
+- **Istilah dan definisi:** Elemen torsi m dari M adalah elemen dengan rm = 0 untuk suatu r tak nol; modul torsi memuat hanya elemen torsi.
+- **Notasi:** M_(p) menyatakan lokalisasi M pada ideal (p), dan M_tor menyatakan submodul torsi M.
+- **Persamaan atau metode:** Hitung lokalisasi pada S dengan memisahkan faktor yang berada di S; untuk ℤ/nℤ, faktor prima yang tidak berada di S tetap menjadi lokal tak nol.
+- **Asumsi dan batas:** Perhitungan memakai ℤ sebagai gelanggang dasar dan S sebagai himpunan multiplikatif tertentu; hasil tidak diperluas ke gelanggang lain.
+- **Contoh penerapan:** Untuk M = ℤ/6ℤ dan S = ℤ \ (2), M_S ≅ ℤ/2ℤ karena S memuat 3 yang mematikan komponen ℤ/3ℤ, sedangkan komponen ℤ/2ℤ tetap.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap modul torsi lenyap pada setiap lokalisasi; hanya lokal pada ideal yang tidak memuat faktor torsinya yang lenyap.
+- **Keterkaitan:** Buku 15 Bab 13 untuk torsi dan modul bebas-torsi. Subbab B di bab ini untuk fungtorialitas lokalisasi.
 
 </details>
 
@@ -22390,44 +22790,94 @@
 <details>
 <summary><strong>Bab 9: Gelanggang Noetherian dan kondisi rantai</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang Noetherian dan kondisi rantai” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang Noetherian dan kondisi rantai” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bab ini membahas kondisi rantai naik pada ideal sebagai syarat Noetherian, dan menguji bagaimana kondisi ini diwariskan pada subgelanggang dan hasil bagi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang Noetherian dan kondisi rantai” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu gelanggang Noetherian dengan kondisi rantai naik dan menerapkan syarat ideal hingga dibangkitkan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang Noetherian dan kondisi rantai” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas kondisi rantai pada gelanggang komutatif bersatuan. Teorema basis Hilbert dibahas pada Bab 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang Noetherian dan kondisi rantai</strong></summary>
+<summary><strong>A. Kondisi rantai naik pada ideal</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Gelanggang Noetherian dan kondisi rantai” dalam Aljabar Komutatif, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan gelanggang Noetherian sebagai gelanggang yang setiap rantai naik ideal akhirnya menjadi stasioner.
+- **Cakupan:** Rantai {Iₙ : n ≥ 1} dengan Iₙ ⊆ Iₙ₊₁, stabilitas akhir, dan contoh gelanggang Noetherian seperti ℤ dan K[x].
+- **Kedalaman:** Pembaca menunjukkan bahwa dalam ℤ setiap rantai ideal naik stabil, lalu membandingkan dengan rantai tak stabil pada K[xᵢ : i ≥ 1].
+- **Istilah dan definisi:** Gelanggang Noetherian adalah gelanggang di mana setiap rantai naik ideal {Iₙ : n ≥ 1} dengan Iₙ ⊆ Iₙ₊₁ berhenti pada indeks tertentu.
+- **Notasi:** {Iₙ : n ≥ 1} dengan Iₙ ⊆ Iₙ₊₁ menyatakan rantai naik ideal, dan R Noetherian menyatakan kondisi rantai naik pada R.
+- **Persamaan atau metode:** Ambil rantai naik dan tunjukkan bahwa gabungannya adalah ideal, lalu periksa apakah rantai itu harus stabil setelah indeks berhingga.
+- **Asumsi dan batas:** Kondisi Noetherian hanya diuji untuk gelanggang komutatif bersatuan; pada gelanggang nonkomutatif definisi serupa memerlukan kehati-hatian tambahan.
+- **Contoh penerapan:** ℤ adalah Noetherian karena setiap ideal berbentuk (n), sehingga rantai naik (6) ⊆ (2) ⊆ (1) berhenti karena (1) = ℤ memuat semua ideal.
+- **Kesalahan umum:** Menganggap setiap gelanggang dengan banyak ideal bersifat Noetherian; kondisi ini membutuhkan stabilitas rantai, bukan hanya jumlah ideal.
+- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama sebagai contoh Noetherian. Subbab B di bab ini untuk ekuivalensi ideal hingga dibangkitkan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang Noetherian dan kondisi rantai</strong></summary>
+<summary><strong>B. Ekuivalensi ideal hingga dibangkitkan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang Noetherian dan kondisi rantai” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang Noetherian dan kondisi rantai</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang Noetherian dan kondisi rantai”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang Noetherian dan kondisi rantai</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang Noetherian dan kondisi rantai” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa gelanggang Noetherian sama dengan gelanggang yang setiap idealnya hingga dibangkitkan.
+- **Cakupan:** Pembuktian dua arah: rantai naik ke ideal hingga, dan ideal hingga ke rantai naik stabil.
+- **Kedalaman:** Pembaca membuktikan bahwa jika ada ideal tak hingga dibangkitkan maka dapat dibuat rantai naik tak stabil dengan menambahkan generator satu per satu.
+- **Istilah dan definisi:** Ideal I hingga dibangkitkan jika terdapat himpunan berhingga F di R dengan I = (F).
+- **Notasi:** (F) menyatakan ideal yang dibangkitkan oleh himpunan berhingga F.
+- **Persamaan atau metode:** Untuk membuktikan, ambil ideal I, bentuk rantai dengan menambah generator, lalu periksa bahwa kondisi rantai memaksa I hingga dibangkitkan.
+- **Asumsi dan batas:** Ekuivalensi memerlukan pilihan generator yang dapat dihitung; untuk gelanggang umum argumen ini memerlukan aksioma pilihan yang tidak dibahas penuh.
+- **Contoh penerapan:** Di ℤ[x], ideal (x, 2) hingga dibangkitkan oleh x dan 2, sehingga kondisi Noetherian pada ℤ[x] bergantung pada teorema basis Hilbert.
+- **Kesalahan umum:** Menganggap setiap ideal dari gelanggang Noetherian harus berbentuk ideal utama; ideal dapat dibangkitkan oleh beberapa elemen tanpa menjadi utama.
+- **Keterkaitan:** Subbab A di bab ini untuk kondisi rantai naik. Bab 10 buku ini, Subbab A untuk teorema basis Hilbert.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang Noetherian dan kondisi rantai</strong></summary>
+<summary><strong>C. Kondisi rantai turun dan perbedaannya</strong></summary>
 
-**Brief:** Uji “Gelanggang Noetherian dan kondisi rantai” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan kondisi rantai turun Artinian dari kondisi rantai naik Noetherian, dan menunjukkan bahwa keduanya tidak sama.
+- **Cakupan:** Rantai turun ideal, stabilitas akhir, dan contoh ℤ yang Noetherian tetapi tidak Artinian.
+- **Kedalaman:** Pembaca menunjukkan bahwa rantai turun (2) ⊋ (4) ⊋ (8) ⊋ (16) dan seterusnya di ℤ tidak stabil, sehingga ℤ tidak Artinian.
+- **Istilah dan definisi:** Gelanggang Artinian adalah gelanggang di mana setiap rantai turun ideal berhenti pada indeks tertentu.
+- **Notasi:** {Iₙ : n ≥ 1} dengan Iₙ ⊇ Iₙ₊₁ menyatakan rantai turun ideal, dan R Artinian menyatakan kondisi rantai turun pada R.
+- **Persamaan atau metode:** Untuk menguji Artinian, cari rantai turun yang tidak stabil; jika ada, gelanggang tidak Artinian, dan jika setiap rantai stabil, gelanggang Artinian.
+- **Asumsi dan batas:** Kondisi Artinian tidak diasumsikan dari Noetherian; pembahasan ini hanya membandingkan keduanya tanpa membuktikan hubungan lebih lanjut.
+- **Contoh penerapan:** ℤ tidak Artinian karena rantai turun (2) ⊋ (4) ⊋ (8) ⊋ (16) dan seterusnya tidak berhenti, sedangkan ℤ/nℤ adalah Artinian karena hanya memuat hingga ideal.
+- **Kesalahan umum:** Menganggap setiap gelanggang Noetherian juga Artinian; ℤ adalah Noetherian namun bukan Artinian.
+- **Keterkaitan:** Subbab A di bab ini untuk kondisi rantai naik. Bab 11 buku ini, Subbab B untuk rantai ideal prima dan dimensi.
+
+</details>
+
+<details>
+<summary><strong>D. Noetherian pada subgelanggang dan hasil bagi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa hasil bagi gelanggang Noetherian oleh ideal tetap Noetherian, dan subgelanggang hingga dibangkitkan atas gelanggang Noetherian juga Noetherian.
+- **Cakupan:** Hasil bagi R/I dari R Noetherian, dan pewarisan kondisi Noetherian pada subgelanggang yang hingga dibangkitkan sebagai modul.
+- **Kedalaman:** Pembaca menunjukkan bahwa ideal dari R/I berkorespondensi dengan ideal R yang memuat I, lalu memakai kondisi rantai pada R.
+- **Istilah dan definisi:** Subgelanggang S ⊆ R hingga sebagai modul atas R Noetherian jika S dibangkitkan secara hingga sebagai R-modul; kondisi ini menjamin S Noetherian.
+- **Notasi:** R/I menyatakan gelanggang hasil bagi, dan S ⊆ R menyatakan subgelanggang dengan S sebagai R-modul hingga.
+- **Persamaan atau metode:** Gunakan korespondensi ideal untuk mengalihkan rantai naik dari R/I ke R, lalu periksa stabilitas pada R.
+- **Asumsi dan batas:** Pewarisan ke subgelanggang memerlukan hipotesis modul hingga; subgelanggang umum dari gelanggang Noetherian tidak selalu Noetherian.
+- **Contoh penerapan:** ℤ/6ℤ adalah hasil bagi ℤ oleh (6) dan karenanya Noetherian; ideal-idealnya berkorespondensi dengan ideal ℤ yang memuat (6).
+- **Kesalahan umum:** Menganggap setiap subgelanggang gelanggang Noetherian Noetherian; contoh umum memerlukan subgelanggang yang tidak hingga sebagai modul.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk korespondensi ideal. Buku 12 Bab 4 untuk subgelanggang dan uji penutupan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang tak Noetherian dan rantai tak stabil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali contoh gelanggang yang gagal Noetherian, dan rantai ideal tak stabil yang menjadi bukti kegagalan.
+- **Cakupan:** Gelanggang K[xᵢ : i ≥ 1] dengan tak hingga variabel, dan rantai (x₁) ⊊ (x₁, x₂) dan seterusnya yang tidak stabil.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap langkah rantai menambah variabel baru, sehingga rantai tidak berhenti dan gelanggang tidak Noetherian.
+- **Istilah dan definisi:** Rantai naik tak stabil adalah rantai ideal {Iₙ : n ≥ 1} dengan Iₙ ⊊ Iₙ₊₁ yang tidak pernah menjadi konstan pada indeks berhingga.
+- **Notasi:** K[xᵢ : i ≥ 1] menyatakan gelanggang polinomial dengan tak hingga banyak variabel, dan I ⊊ J menyatakan inklusi sejati.
+- **Persamaan atau metode:** Tunjukkan bahwa setiap ideal dalam rantai memuat elemen baru yang tidak berada di ideal sebelumnya, sehingga rantai tidak berhenti.
+- **Asumsi dan batas:** Contoh ini memakai tak hingga banyak variabel; gelanggang dengan banyak variabel berhingga tetap Noetherian menurut teorema basis Hilbert.
+- **Contoh penerapan:** Dalam K[xᵢ : i ≥ 1], rantai (x₁) ⊊ (x₁, x₂) ⊊ (x₁, x₂, x₃) dan seterusnya tidak stabil sehingga gelanggang tidak Noetherian.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap gelanggang polinomial tak Noetherian; K[xᵢ : 1 ≤ i ≤ n] dengan n berhingga tetap Noetherian.
+- **Keterkaitan:** Bab 10 buku ini, Subbab C untuk basis Hilbert pada banyak variabel. Subbab A di bab ini untuk kondisi rantai naik.
 
 </details>
 
@@ -22436,44 +22886,94 @@
 <details>
 <summary><strong>Bab 10: Teorema basis Hilbert</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema basis Hilbert” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema basis Hilbert” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Bab ini membuktikan bahwa jika R Noetherian maka gelanggang polinomial R[x] juga Noetherian, dan menerapkannya pada polinomial atas medan dan bilangan bulat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema basis Hilbert” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan dan menerapkan teorema basis Hilbert untuk menyimpulkan kondisi Noetherian pada gelanggang polinomial berhingga variabel.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema basis Hilbert” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan. Akibat geometris teorema dibahas pada Buku 23 dan tidak dibahas di sini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema basis Hilbert</strong></summary>
+<summary><strong>A. Pernyataan teorema basis Hilbert</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Teorema basis Hilbert” dalam Aljabar Komutatif.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema basis Hilbert: jika R Noetherian maka R[x] Noetherian.
+- **Cakupan:** Pernyataan teorema, syarat R komutatif bersatuan Noetherian, dan konsekuensi untuk polinomial berhingga variabel.
+- **Kedalaman:** Pembaca menjelaskan mengapa teorema tidak cukup dibuktikan dengan rantai naik sederhana dan memerlukan koefisien utama dari ideal.
+- **Istilah dan definisi:** Basis Hilbert adalah sifat bahwa setiap ideal I dari R[x] hingga dibangkitkan, yang dicapai dari kondisi Noetherian pada R.
+- **Notasi:** R[x] menyatakan gelanggang polinomial atas R, dan R[xᵢ : 1 ≤ i ≤ n] menyatakan gelanggang polinomial berhingga variabel.
+- **Persamaan atau metode:** Gunakan induksi pada banyak variabel: dari R Noetherian diperoleh R[x] Noetherian, lalu R[xᵢ : 1 ≤ i ≤ n] Noetherian dengan mengulang langkah itu.
+- **Asumsi dan batas:** Teorema memerlukan R Noetherian; untuk R tak Noetherian, R[x] juga tidak Noetherian karena kegagalan itu diwarisi.
+- **Contoh penerapan:** Karena ℤ Noetherian, ℤ[x] Noetherian, dan karena K Noetherian untuk medan K, K[xᵢ : 1 ≤ i ≤ n] Noetherian untuk setiap n berhingga.
+- **Kesalahan umum:** Menganggap bahwa R[x] Noetherian untuk semua R; teorema hanya menjamin kesimpulan ketika R sudah Noetherian.
+- **Keterkaitan:** Buku 12 Bab 12 untuk gelanggang polinomial. Bab 9 buku ini, Subbab A untuk kondisi rantai naik pada gelanggang.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema basis Hilbert</strong></summary>
+<summary><strong>B. Koefisien utama dan ideal polinomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema basis Hilbert” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema basis Hilbert</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema basis Hilbert”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema basis Hilbert</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema basis Hilbert” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal koefisien utama dari ideal I di R[x], dan menggunakannya untuk membandingkan derajat polinomial dalam ideal.
+- **Cakupan:** Himpunan koefisien utama L_k(I) = {koefisien utama polinomial berderajat k di I}, dan rantai naik ideal L_k(I).
+- **Kedalaman:** Pembaca menunjukkan bahwa L_k(I) adalah ideal R dan bahwa L_k(I) ⊆ L_{k+1}(I) ketika I memuat x·f untuk f di I.
+- **Istilah dan definisi:** Koefisien utama polinomial f ≠ 0 adalah koefisien pada pangkat tertingginya; L_k(I) adalah ideal R dari koefisien utama polinomial berderajat k di I bersama nol.
+- **Notasi:** lc(f) menyatakan koefisien utama polinomial f, dan L_k(I) menyatakan ideal koefisien utama derajat k dari I.
+- **Persamaan atau metode:** Untuk setiap polinomial di I, ambil koefisien utamanya; periksa tertutup terhadap penjumlahan dan perkalian dengan R untuk membuktikan L_k(I) ideal.
+- **Asumsi dan batas:** Definisi lc(f) memerlukan f tak nol; polinomial nol tidak memiliki koefisien utama dan dikecualikan dari L_k.
+- **Contoh penerapan:** Untuk I = (x² + 1, x) di ℤ[x], koefisien utama polinomial derajat satu di I mencakup 1 dan 2, sehingga L₁(I) = ℤ.
+- **Kesalahan umum:** Menganggap koefisien utama dari ideal sama dengan ideal yang dibangkitkan oleh semua koefisien; L_k(I) hanya mengambil koefisien pangkat tertinggi.
+- **Keterkaitan:** Subbab A di bab ini untuk pernyataan teorema basis Hilbert. Buku 12 Bab 12 untuk gelanggang polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema basis Hilbert</strong></summary>
+<summary><strong>C. Bukti teorema basis Hilbert</strong></summary>
 
-**Brief:** Uji “Teorema basis Hilbert” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan teorema basis Hilbert dengan membangun generator ideal I dari koefisien utama dan menurunkan derajatnya.
+- **Cakupan:** Pemilihan generator untuk setiap L_k(I), argumen derajat minimal, dan kesimpulan bahwa I dibangkitkan secara hingga.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap polinomial f ∈ I dapat direduksi oleh generator derajat terendah sampai sisanya berderajat lebih kecil, lalu menggunakan induksi.
+- **Istilah dan definisi:** Generator derajat terendah dari I adalah polinomial g di I dengan derajat minimal pada L_k(I); reduksi f − cxᵐg mengurangi derajat f.
+- **Notasi:** deg f menyatakan derajat polinomial f, dan cxᵐg menyatakan kelipatan polinomial g dengan koefisien c dan pangkat xᵐ.
+- **Persamaan atau metode:** Untuk setiap derajat k, ambil generator pada L_k(I), lalu reduksi polinomial dengan generator derajat yang lebih rendah sampai sisa habis.
+- **Asumsi dan batas:** Bukti memerlukan R Noetherian untuk memastikan L_k(I) hingga dibangkitkan; tanpa itu generator yang dipilih tidak berhingga.
+- **Contoh penerapan:** Untuk I = (x² − 2, x³ − 2x) di ℚ[x], reduksi x³ − 2x dengan x² − 2 menghasilkan sisa nol, sehingga I = (x² − 2).
+- **Kesalahan umum:** Melupakan bahwa reduksi polinomial memerlukan koefisien utama yang dapat dibagi; di ℤ[x], pembagian oleh koefisien utama tidak selalu mungkin sehingga bukti memerlukan perhatian.
+- **Keterkaitan:** Subbab B di bab ini untuk koefisien utama dan ideal polinomial. Buku 13 Bab 11 untuk lemma Gauss pada polinomial.
+
+</details>
+
+<details>
+<summary><strong>D. Penerapan pada polinomial berhingga variabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menerapkan teorema basis Hilbert untuk menyimpulkan bahwa gelanggang polinomial dengan banyak variabel berhingga adalah Noetherian.
+- **Cakupan:** Induksi pada jumlah variabel, dan contoh ℤ[x, y], K[xᵢ : 1 ≤ i ≤ n], dan ℤ[x] dengan hasil bagi oleh ideal.
+- **Kedalaman:** Pembaca menunjukkan bahwa K[xᵢ : 1 ≤ i ≤ n] ≅ K[xᵢ : 1 ≤ i ≤ n−1][xₙ] dan menerapkan teorema secara berulang.
+- **Istilah dan definisi:** Gelanggang polinomial berhingga variabel R[xᵢ : 1 ≤ i ≤ n] dibangun berulang sebagai R[xᵢ : 1 ≤ i ≤ n−1][xₙ] untuk menerapkan teorema basis Hilbert.
+- **Notasi:** K[xᵢ : 1 ≤ i ≤ n] menyatakan gelanggang polinomial n variabel atas medan K.
+- **Persamaan atau metode:** Gunakan induksi pada n: jika K[xᵢ : 1 ≤ i ≤ n−1] Noetherian, maka K[xᵢ : 1 ≤ i ≤ n] Noetherian menurut teorema basis Hilbert.
+- **Asumsi dan batas:** Penerapan memerlukan jumlah variabel berhingga; untuk tak hingga variabel kesimpulan ini tidak berlaku sebagaimana ditunjukkan pada Bab 9.
+- **Contoh penerapan:** ℤ[x, y] Noetherian karena ℤ Noetherian dan dua kali penerapan teorema basis Hilbert, sehingga setiap ideal di ℤ[x, y] hingga dibangkitkan.
+- **Kesalahan umum:** Menyimpulkan bahwa gelanggang polinomial atas gelanggang Noetherian dengan tak hingga variabel tetap Noetherian; kesimpulan itu gagal.
+- **Keterkaitan:** Bab 9 buku ini, Subbab E untuk kasus tak Noetherian dengan tak hingga variabel. Bab 14 buku ini untuk ideal polinomial komputasional.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang deret pangkat dan polinomial dengan koefisien tak Noetherian</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali batas penerapan teorema basis Hilbert, yaitu gelanggang deret pangkat dan polinomial dengan koefisien dari gelanggang tak Noetherian.
+- **Cakupan:** Gelanggang deret pangkat K[[x]] yang Noetherian, dan R[x] dengan R tak Noetherian yang juga tak Noetherian.
+- **Kedalaman:** Pembaca menunjukkan bahwa K[[x]] Noetherian meski argumen teorema basis Hilbert tidak langsung berlaku, lalu menguji R[x] dengan R tak Noetherian.
+- **Istilah dan definisi:** Gelanggang deret pangkat K[[x]] adalah himpunan deret formal atas K dengan operasi yang didefinisikan koefisien demi koefisien.
+- **Notasi:** K[[x]] menyatakan gelanggang deret pangkat formal atas medan K.
+- **Persamaan atau metode:** Untuk K[[x]], gunakan pembagian dengan xᵏ untuk menurunkan ideal ke bentuk tertentu, lalu periksa kondisi rantai pada orde ideal.
+- **Asumsi dan batas:** Kesimpulan untuk K[[x]] berbeda dari K[x] dan memerlukan argumen tambahan; hasil ini tidak dianggap bagian langsung dari teorema basis Hilbert.
+- **Contoh penerapan:** Pada K[[x]], ideal (x^k) membentuk rantai turun, dan setiap ideal tak nol berbentuk (xᵐ), sehingga K[[x]] adalah domain ideal utama.
+- **Kesalahan umum:** Menganggap setiap gelanggang deret pangkat tidak Noetherian; K[[x]] adalah domain ideal utama dan karenanya Noetherian.
+- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Subbab A di bab ini untuk pernyataan teorema basis Hilbert.
 
 </details>
 
@@ -22482,44 +22982,94 @@
 <details>
 <summary><strong>Bab 11: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Dimensi Krull sebagai ukuran rantai ideal” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi Krull sebagai ukuran rantai ideal” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Bab ini mendefinisikan dimensi Krull sebagai panjang maksimal rantai ideal prima, lalu menghitungnya pada contoh bilangan bulat, polinomial, dan gelanggang lokal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi Krull sebagai ukuran rantai ideal” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung dimensi Krull contoh sederhana dan menjelaskan mengapa dimensi tidak berubah oleh perubahan ideal nol.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Dimensi Krull sebagai ukuran rantai ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas dimensi Krull pada gelanggang komutatif bersatuan dengan contoh berhingga. Teorema dimensi lanjutan dan dimensi Krull pada skema tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
+<summary><strong>A. Dimensi Krull pengantar sebagai panjang rantai</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Dimensi Krull sebagai ukuran rantai ideal” pada Aljabar Komutatif.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan dimensi Krull dim R sebagai supremum panjang rantai ideal prima dalam R.
+- **Cakupan:** Rantai {Pᵢ : 0 ≤ i ≤ n} dengan Pᵢ ⊊ Pᵢ₊₁ dari ideal prima, panjang rantai, dan kasus dimensi tak hingga.
+- **Kedalaman:** Pembaca menghitung panjang rantai maksimal pada contoh sederhana, lalu menunjukkan bahwa dimensi dapat bernilai nol atau satu pada gelanggang kecil.
+- **Istilah dan definisi:** Dimensi Krull dim R adalah supremum panjang n dari rantai {Pᵢ : 0 ≤ i ≤ n} dengan Pᵢ ⊊ Pᵢ₊₁ ideal prima di R; panjang rantai adalah n.
+- **Notasi:** dim R menyatakan dimensi Krull gelanggang R, dan ht P menyatakan tinggi ideal prima P sebagai supremum panjang rantai yang berakhir di P.
+- **Persamaan atau metode:** Cari rantai ideal prima terpanjang, lalu buktikan bahwa tidak ada rantai yang lebih panjang; untuk gelanggang kecil, daftar ideal prima sudah cukup.
+- **Asumsi dan batas:** Definisi memakai ideal prima sejati; gelanggang nol tidak memiliki ideal prima sehingga dimensinya didefinisikan sebagai nilai khusus yang diberi tanda eksplisit.
+- **Contoh penerapan:** Di ℤ, rantai (0) ⊊ (p) memiliki panjang satu, dan tidak ada rantai lebih panjang, sehingga dim ℤ = 1.
+- **Kesalahan umum:** Menganggap dimensi Krull sama dengan jumlah variabel; dimensi ditentukan oleh panjang rantai ideal prima, bukan banyaknya generator.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk spektrum bilangan bulat dan polinomial. Subbab B di bab ini untuk rantai ideal prima yang lebih rinci.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
+<summary><strong>B. Rantai ideal prima dan panjangnya</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Dimensi Krull sebagai ukuran rantai ideal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Dimensi Krull sebagai ukuran rantai ideal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Dimensi Krull sebagai ukuran rantai ideal” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa rantai ideal prima dengan panjang tertentu dan menentukan kapan rantai itu maksimal.
+- **Cakupan:** Rantai tak dapat diperpanjang, rantai jenuh, dan perbedaan antara rantai maksimal dan rantai terpanjang.
+- **Kedalaman:** Pembaca menunjukkan bahwa suatu rantai ideal prima jenuh tidak dapat diperpanjang, dan menguji apakah semua rantai jenuh berpanjang sama.
+- **Istilah dan definisi:** Rantai ideal prima {Pᵢ : 0 ≤ i ≤ n} dengan Pᵢ ⊊ Pᵢ₊₁ disebut jenuh jika tidak ada ideal prima Q yang dapat disisipkan di antara dua anggota berurutan.
+- **Notasi:** P ⊊ Q menyatakan inklusi sejati ideal prima, dan dim_P R menyatakan dimensi lokal pada P.
+- **Persamaan atau metode:** Periksa apakah ada ideal prima di antara setiap pasangan berurutan; jika tidak ada, rantai jenuh, dan panjangnya dibandingkan dengan dimensi.
+- **Asumsi dan batas:** Perbandingan panjang rantai jenuh tidak selalu sama pada gelanggang umum; pembahasan ini memakai contoh di mana panjang jenuh konstan.
+- **Contoh penerapan:** Di ℤ[x], rantai (0) ⊊ (x) ⊊ (x, 2) adalah rantai ideal prima panjang dua yang jenuh karena tidak ada ideal prima di antaranya.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap rantai ideal prima yang tidak dapat diperpanjang berpanjang terpanjang; rantai jenuh dan rantai terpanjang dapat berbeda.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi dimensi Krull. Bab 2 buku ini, Subbab A untuk definisi ideal prima.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
+<summary><strong>C. Dimensi Krull pada bilangan bulat dan polinomial</strong></summary>
 
-**Brief:** Uji “Dimensi Krull sebagai ukuran rantai ideal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan dimensi Krull dari ℤ dan K[x] untuk medan K, lalu membandingkan keduanya.
+- **Cakupan:** Rantai ideal prima di ℤ dan K[x], serta dimensi dua gelanggang yang sama-sama bernilai satu.
+- **Kedalaman:** Pembaca menunjukkan bahwa setiap rantai ideal prima di K[x] paling panjang satu, lalu menyimpulkan dim K[x] = 1.
+- **Istilah dan definisi:** Gelanggang dengan dimensi satu memiliki rantai ideal prima terpanjang berpanjang satu, yaitu dari (0) ke ideal prima tak nol.
+- **Notasi:** dim ℤ dan dim K[x] menyatakan dimensi Krull masing-masing gelanggang.
+- **Persamaan atau metode:** Untuk gelanggang Dedekind atau polinomial atas medan, daftar ideal prima dan tunjukkan bahwa ideal prima tak nol selalu maksimal.
+- **Asumsi dan batas:** Perhitungan dimensi satu memakai bahwa ideal prima tak nol di ℤ dan K[x] maksimal; untuk gelanggang lebih umum hasil ini tidak diperluas.
+- **Contoh penerapan:** dim K[x] = 1 karena rantai (0) ⊊ (x) memiliki panjang satu dan tidak ada rantai lebih panjang di K[x].
+- **Kesalahan umum:** Menganggap dim K[x, y] = 1 karena K[x, y] memuat K[x]; dimensi K[x, y] adalah dua karena rantai (0) ⊊ (x) ⊊ (x, y) berpanjang dua.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk spektrum bilangan bulat dan polinomial. Buku 13 Bab 9 untuk faktorisasi polinomial di atas medan.
+
+</details>
+
+<details>
+<summary><strong>D. Dimensi pada gelanggang lokal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan dimensi gelanggang lokal R sebagai tinggi ideal maksimalnya, dan memeriksa hubungannya dengan ideal prima pada lokalisasi.
+- **Cakupan:** Dimensi R_P sebagai tinggi P, hubungan dimensi lokal dengan dimensi global, dan contoh gelanggang lokal dimensi satu.
+- **Kedalaman:** Pembaca menunjukkan bahwa dim R_P = ht P dan memeriksa bahwa lokalisasi mengurangi dimensi ke rantai di bawah P.
+- **Istilah dan definisi:** Tinggi ideal prima P adalah supremum panjang rantai ideal prima yang berakhir di P, dan dim R_P sama dengan tinggi P.
+- **Notasi:** R_P menyatakan lokalisasi R pada P, dan ht P menyatakan tinggi P.
+- **Persamaan atau metode:** Gunakan korespondensi ideal prima dari lokalisasi untuk mengalihkan rantai ke ideal prima di bawah P, lalu hitung panjangnya.
+- **Asumsi dan batas:** Hubungan dim R_P = ht P menggunakan korespondensi dari Bab 6 dan berlaku untuk ideal prima P di gelanggang komutatif bersatuan.
+- **Contoh penerapan:** Untuk R = ℤ dan P = (p), ht P = 1 dan dim ℤ₍ₚ₎ = 1 karena rantai (0) ⊊ (p) adalah rantai terpanjang di bawah (p).
+- **Kesalahan umum:** Menyimpulkan bahwa dimensi lokal selalu sama dengan dimensi global; dimensi global dapat lebih besar daripada tinggi suatu ideal prima.
+- **Keterkaitan:** Bab 6 buku ini, Subbab C untuk korespondensi ideal prima pada lokalisasi. Bab 7 buku ini, Subbab B untuk lokalisasi pada ideal prima.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang dimensi nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali gelanggang dimensi nol, yaitu gelanggang yang setiap ideal primanya maksimal, dan menguji contoh medan dan gelanggang artinian.
+- **Cakupan:** Medan sebagai gelanggang dimensi nol, gelanggang ℤ/nℤ, dan ideal prima yang tidak mengandung rantai lebih panjang.
+- **Kedalaman:** Pembaca menunjukkan bahwa medan memiliki dimensi nol karena satu-satunya ideal prima adalah (0), lalu menguji ℤ/6ℤ yang juga berdimensi nol.
+- **Istilah dan definisi:** Gelanggang dimensi nol adalah gelanggang yang setiap ideal primanya maksimal, sehingga tidak ada rantai ideal prima dengan panjang satu.
+- **Notasi:** dim R = 0 menyatakan gelanggang R berdimensi nol, dan K menyatakan medan.
+- **Persamaan atau metode:** Periksa setiap ideal prima apakah maksimal; jika semuanya maksimal, tidak ada rantai dua tingkat dan dimensinya nol.
+- **Asumsi dan batas:** Kesimpulan dimensi nol hanya berlaku untuk gelanggang dengan ideal prima yang dapat didaftar; gelanggang nol tidak dimasukkan.
+- **Contoh penerapan:** ℤ/6ℤ memiliki ideal prima (2) dan (3), keduanya maksimal, sehingga dim ℤ/6ℤ = 0.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap gelanggang dengan banyak elemen berdimensi tinggi; ℤ/6ℤ memiliki banyak elemen tetapi dimensi nol.
+- **Keterkaitan:** Subbab B di bab ini untuk rantai ideal prima dan panjangnya. Bab 7 buku ini, Subbab E untuk kasus batas gelanggang lokal.
 
 </details>
 
@@ -22528,44 +23078,94 @@
 <details>
 <summary><strong>Bab 12: Integralitas dan ekstensi integral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Integralitas dan ekstensi integral” sebagai keterampilan terukur: pembaca harus menerapkan definisi/teorema aljabar komutatif pada “Integralitas dan ekstensi integral” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Bab ini mendefinisikan elemen integral atas subgelanggang, lalu menguji ekstensi integral dan penutupannya sebagai alat untuk membandingkan gelanggang.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan definisi/teorema aljabar komutatif pada “Integralitas dan ekstensi integral” dengan hipotesis gelanggang dan kondisi Noetherian/integral yang benar.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu elemen integral atas subgelanggang dan menjelaskan sifat penutupan integral.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Integralitas dan ekstensi integral” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan dan ekstensi integral berhingga. Normalitas domain dibahas pada Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Integralitas dan ekstensi integral</strong></summary>
+<summary><strong>A. Elemen integral atas subgelanggang</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Integralitas dan ekstensi integral” dalam Aljabar Komutatif dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen integral b atas subgelanggang A sebagai elemen yang memenuhi persamaan polinomial monik dengan koefisien di A.
+- **Cakupan:** Polinomial monik, contoh √2 atas ℤ, dan elemen tidak integral seperti 1/2 atas ℤ.
+- **Kedalaman:** Pembaca menunjukkan bahwa √2 integral atas ℤ dengan polinomial x² − 2, dan bahwa 1/2 tidak integral atas ℤ.
+- **Istilah dan definisi:** Elemen b dari gelanggang B yang memuat A disebut integral atas A jika ada polinomial monik f dengan koefisien di A dan f(b) = 0.
+- **Notasi:** b integral atas A menyatakan bahwa b memenuhi suatu polinomial monik atas A.
+- **Persamaan atau metode:** Cari polinomial monik dengan koefisien di A yang memiliki b sebagai akar; jika tidak ada, buktikan bahwa b tidak integral dengan pendekatan derajat.
+- **Asumsi dan batas:** Integralitas dinilai terhadap subgelanggang A tertentu; elemen yang integral atas ℚ belum tentu integral atas ℤ.
+- **Contoh penerapan:** i integral atas ℤ karena x² + 1 monik dengan koefisien di ℤ, sedangkan 1/2 tidak integral atas ℤ karena penyebutnya tidak dapat dihilangkan.
+- **Kesalahan umum:** Menganggap setiap elemen akar dari polinomial dengan koefisien rasional integral atas ℤ; polinomial harus monik dengan koefisien di A.
+- **Keterkaitan:** Subbab B di bab ini untuk polinomial monik dan syarat integralitas. Buku 12 Bab 4 untuk subgelanggang dan uji penutupan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Integralitas dan ekstensi integral</strong></summary>
+<summary><strong>B. Polinomial monik dan syarat integralitas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Integralitas dan ekstensi integral” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Integralitas dan ekstensi integral</strong></summary>
-
-**Brief:** Susun alur metode untuk “Integralitas dan ekstensi integral”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Integralitas dan ekstensi integral</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Integralitas dan ekstensi integral” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan syarat ekuivalen integralitas melalui polinomial monik dan melalui modul hingga dibangkitkan.
+- **Cakupan:** Hubungan elemen integral dengan A[b] yang hingga sebagai modul atas A, dan syarat sebaliknya.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika b integral berderajat n, maka A[b] dibangkitkan sebagai A-modul oleh {bⁱ : 0 ≤ i ≤ n−1}.
+- **Istilah dan definisi:** Modul hingga dibangkitkan atas A berarti terdapat generator berhingga; A[b] hingga sebagai A-modul jika b integral atas A.
+- **Notasi:** A[b] menyatakan subgelanggang B yang dibangkitkan oleh A dan b, dan ⟨bⁱ : 0 ≤ i ≤ n−1⟩ menyatakan generator modul.
+- **Persamaan atau metode:** Dari persamaan monik bⁿ = −Σᵢ₌₀ⁿ⁻¹ aᵢbⁱ, bagi elemen berderajat tinggi menjadi kombinasi berderajat lebih kecil.
+- **Asumsi dan batas:** Pembuktian memerlukan persamaan monik; tanpa koefisien utama yang satu, reduksi derajat tidak dapat dilakukan dengan cara yang sama.
+- **Contoh penerapan:** Untuk b = √2 dengan b² = 2, A[b] = ℤ[√2] dibangkitkan sebagai ℤ-modul oleh 1 dan √2.
+- **Kesalahan umum:** Menyimpulkan bahwa A[b] selalu hingga sebagai A-modul; hasil ini hanya berlaku jika b integral atas A.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi elemen integral. Buku 15 Bab 9 untuk modul hingga dibangkitkan dan relasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Integralitas dan ekstensi integral</strong></summary>
+<summary><strong>C. Subgelanggang integral dan ekstensi</strong></summary>
 
-**Brief:** Uji “Integralitas dan ekstensi integral” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ekstensi integral A ⊆ B sebagai ekstensi di mana setiap elemen B integral atas A, dan menunjukkan sifat dasarnya.
+- **Cakupan:** Ekstensi integral B = A[bᵢ : 1 ≤ i ≤ k] dengan setiap bᵢ integral, dan hasil bahwa ekstensi berhingga sebagai modul adalah integral.
+- **Kedalaman:** Pembaca membuktikan bahwa jika B hingga sebagai A-modul maka setiap elemen B integral atas A, dengan memakai determinan.
+- **Istilah dan definisi:** Ekstensi A ⊆ B disebut integral jika setiap b di B integral atas A; ekstensi ini disebut berhingga jika B hingga sebagai A-modul.
+- **Notasi:** A ⊆ B menyatakan ekstensi gelanggang, dan B integral atas A menyatakan setiap elemen B integral atas A.
+- **Persamaan atau metode:** Untuk ekstensi berhingga, ambil elemen b di B dan terapkan determinan pada perkalian dengan b pada generator modul untuk memperoleh persamaan monik.
+- **Asumsi dan batas:** Pembuktian memerlukan B hingga sebagai A-modul; sebaliknya, ekstensi integral tidak selalu berhingga sebagai modul.
+- **Contoh penerapan:** ℤ[i] adalah ekstensi integral berhingga dari ℤ karena hingga dibangkitkan oleh 1 dan i sebagai ℤ-modul.
+- **Kesalahan umum:** Menganggap setiap ekstensi integral berhingga; ada ekstensi integral tak hingga yang tidak hingga sebagai modul.
+- **Keterkaitan:** Subbab B di bab ini untuk polinomial monik dan syarat integralitas. Buku 15 Bab 9 untuk modul hingga dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>D. Penutupan integral</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan penutupan integral A' dari A dalam B sebagai himpunan semua elemen B yang integral atas A.
+- **Cakupan:** Penutupan integral sebagai subgelanggang, dan contoh ℤ di dalam ℚ(i) dengan penutupan integral ℤ[i].
+- **Kedalaman:** Pembaca menunjukkan bahwa penutupan integral adalah subgelanggang B, lalu menentukannya untuk ℤ di ℚ(i).
+- **Istilah dan definisi:** Penutupan integral A' dari A dalam B adalah himpunan {b ∈ B : b integral atas A}, yang merupakan subgelanggang B.
+- **Notasi:** A' menyatakan penutupan integral A dalam B, dan ℚ(i) menyatakan medan bilangan kompleks dengan bagian rasional.
+- **Persamaan atau metode:** Untuk menghitung penutupan, periksa setiap elemen B apakah memenuhi persamaan monik atas A, lalu buktikan bahwa jumlah dan hasil kali juga integral.
+- **Asumsi dan batas:** Penutupan integral bergantung pada B yang dipilih; penutupan ℤ di ℚ dan di ℚ(i) berbeda karena B berbeda.
+- **Contoh penerapan:** Penutupan integral ℤ dalam ℚ(i) adalah ℤ[i], karena a + bi dengan a, b bulat memenuhi x² − 2ax + (a² + b²) = 0.
+- **Kesalahan umum:** Menyimpulkan bahwa penutupan integral sama dengan A; penutupan integral dapat lebih besar, seperti ℤ[i] yang memuat ℤ.
+- **Keterkaitan:** Subbab C di bab ini untuk ekstensi integral. Bab 13 buku ini, Subbab C untuk penutupan integral dalam medan hasil bagi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: elemen tak integral dan ekstensi bukan integral</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali elemen yang tidak integral dan ekstensi yang gagal integral, sehingga batas teori dapat diuji secara eksplisit.
+- **Cakupan:** Elemen 1/2 atas ℤ dan elemen ∛2 atas ℚ yang integral, serta ekstensi ℤ ⊆ ℚ yang tidak integral.
+- **Kedalaman:** Pembaca menunjukkan bahwa 1/2 tidak integral atas ℤ dengan memeriksa bahwa persamaan monik akan mengharuskan 1/2 bulat, lalu membandingkan dengan ∛2.
+- **Istilah dan definisi:** Elemen tak integral adalah elemen yang tidak memenuhi persamaan monik apa pun atas subgelanggang tertentu.
+- **Notasi:** ℤ ⊆ ℚ menyatakan ekstensi bilangan bulat ke bilangan rasional, dan ∛2 menyatakan akar real x³ − 2.
+- **Persamaan atau metode:** Untuk membuktikan ketidakintegralan, asumsikan persamaan monik, lalu periksa penyebut dan koefisien untuk menemukan kontradiksi.
+- **Asumsi dan batas:** Ketidakintegralan 1/2 atas ℤ berlaku terhadap ℤ sebagai subgelanggang; atas ℚ, elemen ini tentu integral.
+- **Contoh penerapan:** 1/2 tidak integral atas ℤ, sedangkan 1/2 integral atas ℚ karena x − 1/2 monik dengan koefisien di ℚ.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap bilangan rasional integral atas ℤ karena rasional terdiri atas pecahan bilangan bulat.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi elemen integral. Buku 13 Bab 14 untuk faktorisasi dalam konteks bilangan aljabar.
 
 </details>
 
@@ -22574,44 +23174,94 @@
 <details>
 <summary><strong>Bab 13: Normalitas domain dan penutupan integral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Normalitas domain dan penutupan integral” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Normalitas domain dan penutupan integral”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Bab ini membahas domain integral normal, yaitu domain yang tertutup integral dalam medan hasil baginya, dan menguji hubungan normalitas dengan faktorisasi ideal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Normalitas domain dan penutupan integral”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu domain normal dan memakai normalitas untuk membandingkan penutupan integral.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Normalitas domain dan penutupan integral” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membatasi pembahasan pada domain integral dengan medan hasil bagi. Dedekind domain penuh dan teori ideal fraksional dibahas pada Buku 24.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Normalitas domain dan penutupan integral</strong></summary>
+<summary><strong>A. Domain integral normal</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Normalitas domain dan penutupan integral” dalam Aljabar Komutatif; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan domain integral normal sebagai domain yang sama dengan penutupan integralnya dalam medan hasil baginya.
+- **Cakupan:** Medan hasil bagi K dari domain R, penutupan integral R̃ dari R dalam K, dan syarat R = R̃.
+- **Kedalaman:** Pembaca menunjukkan bahwa ℤ adalah normal karena setiap elemen rasional yang integral atas ℤ bersifat bulat.
+- **Istilah dan definisi:** Domain integral R dengan medan hasil bagi K disebut normal jika setiap elemen K yang integral atas R sudah berada di R.
+- **Notasi:** Frac(R) menyatakan medan hasil bagi R, dan R̃ menyatakan penutupan integral R dalam Frac(R).
+- **Persamaan atau metode:** Ambil x di Frac(R) yang integral atas R, tulis x = a/b dalam bentuk tereduksi, lalu periksa apakah b membagi a untuk menunjukkan x di R.
+- **Asumsi dan batas:** Normalitas memerlukan R domain; untuk gelanggang dengan pembagi nol, medan hasil bagi tidak terdefinisi dengan cara yang sama.
+- **Contoh penerapan:** ℤ normal karena rasional yang integral atas ℤ harus bilangan bulat, sehingga penutupan integral ℤ dalam ℚ adalah ℤ sendiri.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap domain integral normal; ℤ[√−3] adalah domain integral tetapi tidak normal.
+- **Keterkaitan:** Buku 13 Bab 3 untuk domain integral dan pembagi nol. Bab 12 buku ini, Subbab D untuk penutupan integral.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Normalitas domain dan penutupan integral</strong></summary>
+<summary><strong>B. Normalitas dan faktorisasi ideal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Normalitas domain dan penutupan integral” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Normalitas domain dan penutupan integral</strong></summary>
-
-**Brief:** Susun alur metode untuk “Normalitas domain dan penutupan integral”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Normalitas domain dan penutupan integral</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Normalitas domain dan penutupan integral” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa domain faktorisasi unik adalah normal, sehingga normalitas menjadi syarat yang diperlukan untuk faktorisasi unik.
+- **Cakupan:** Argumen dengan faktorisasi unik untuk menutup elemen integral, dan contoh domain normal yang tidak selalu faktorisasi unik.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika x = a/b integral maka faktor prima b membagi a, sehingga x berada di domain faktorisasi unik.
+- **Istilah dan definisi:** Domain faktorisasi unik adalah domain di mana setiap elemen tak nol tak unit dapat ditulis sebagai hasil kali elemen irreduksibel secara tunggal sampai asosiasi.
+- **Notasi:** UFD menyatakan domain faktorisasi unik, dan a ~ b menyatakan bahwa a dan b berasosiasi.
+- **Persamaan atau metode:** Untuk membuktikan normalitas dari UFD, tulis x dalam bentuk tereduksi dan gunakan persamaan monik untuk menunjukkan setiap faktor prima pada penyebut hilang.
+- **Asumsi dan batas:** Hasil ini hanya menyatakan UFD normal, bukan sebaliknya; normal tidak selalu menjamin faktorisasi unik.
+- **Contoh penerapan:** ℤ[x] adalah UFD sehingga normal, dan ℤ[x] tidak memiliki elemen integral di luar dirinya sendiri dalam medan hasil bagi ℚ(x).
+- **Kesalahan umum:** Menyimpulkan bahwa setiap domain normal adalah UFD; normal dan faktorisasi unik adalah dua sifat yang berbeda.
+- **Keterkaitan:** Buku 13 Bab 7 untuk domain faktorisasi unik. Subbab A di bab ini untuk definisi domain normal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Normalitas domain dan penutupan integral</strong></summary>
+<summary><strong>C. Penutupan integral dalam medan hasil bagi</strong></summary>
 
-**Brief:** Uji “Normalitas domain dan penutupan integral” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan penutupan integral domain R dalam medan hasil baginya, dan menggunakannya untuk mengukur seberapa jauh R dari normal.
+- **Cakupan:** Penutupan integral R̃ sebagai subgelanggang Frac(R), dan contoh ℤ[√−3] yang penutupannya memuat ℤ[ω].
+- **Kedalaman:** Pembaca menunjukkan bahwa ω = (1 + √−3)/2 integral atas ℤ karena memenuhi x² − x + 1 = 0, sehingga ω berada di penutupan integral.
+- **Istilah dan definisi:** Penutupan integral R̃ adalah himpunan semua elemen Frac(R) yang integral atas R; R̃ adalah subgelanggang Frac(R).
+- **Notasi:** ω menyatakan (1 + √−3)/2, dan R̃ menyatakan penutupan integral R dalam medan hasil baginya.
+- **Persamaan atau metode:** Untuk R = ℤ[√−3], hitung elemen integral di Frac(R) dengan memeriksa persamaan monik, lalu bandingkan dengan R untuk menentukan selisihnya.
+- **Asumsi dan batas:** Penutupan integral di sini diambil dalam Frac(R) dan bukan dalam medan lain; penutupan dalam medan lebih besar tidak dibahas.
+- **Contoh penerapan:** Penutupan integral ℤ[√−3] dalam ℚ(√−3) adalah ℤ[ω], yang memuat ℤ[√−3] dan juga ω = (1 + √−3)/2.
+- **Kesalahan umum:** Menyimpulkan bahwa ℤ[√−3] adalah penutupan integralnya sendiri; ω integral tetapi tidak termasuk dalam ℤ[√−3].
+- **Keterkaitan:** Subbab A di bab ini untuk definisi domain normal. Bab 12 buku ini, Subbab E untuk kasus elemen tak integral.
+
+</details>
+
+<details>
+<summary><strong>D. Normalitas ℤ dan gelanggang bilangan bulat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤ normal dan menentukan penutupan integral dari gelanggang bilangan bulat ℤ[√d] untuk d bebas kuadrat.
+- **Cakupan:** Normalitas ℤ, syarat d ≡ 2 atau 3 mod 4 untuk ℤ[√d] sebagai penutupan integral, dan contoh d = −3.
+- **Kedalaman:** Pembaca menurunkan bahwa jika d ≡ 2 atau 3 mod 4, maka penutupan integral ℤ[√d] adalah ℤ[√d] sendiri, dan jika d ≡ 1 mod 4, penutupan memuat setengah jumlahan.
+- **Istilah dan definisi:** Bilangan bebas kuadrat d adalah bilangan bulat yang tidak habis dibagi kuadrat bilangan prima; ℤ[√d] adalah himpunan bilangan a + b√d dengan a, b bulat.
+- **Notasi:** ℤ[√d] menyatakan gelanggang bilangan bulat berbentuk a + b√d, dan 𝒪_d menyatakan penutupan integral ℤ dalam ℚ(√d).
+- **Persamaan atau metode:** Tentukan elemen integral atas ℤ dalam ℚ(√d) dengan memeriksa persamaan kuadrat monik, lalu bandingkan dengan ℤ[√d] berdasarkan d mod 4.
+- **Asumsi dan batas:** Klasifikasi ini berlaku untuk d bebas kuadrat dan d ≠ 1; kasus d = 1 bukan medan kuadratik yang dibahas di sini.
+- **Contoh penerapan:** Untuk d = −3, d ≡ 1 mod 4, sehingga penutupan integral memuat ω = (1 + √−3)/2 dan tidak sama dengan ℤ[√−3].
+- **Kesalahan umum:** Menganggap penutupan integral ℤ[√d] selalu ℤ[√d] sendiri; untuk d ≡ 1 mod 4, penutupan lebih besar.
+- **Keterkaitan:** Subbab C di bab ini untuk penutupan integral. Buku 24 untuk bilangan aljabar dan gelanggang bilangan bulat yang lebih umum.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: domain non-normal dan medan hasil bagi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali domain integral non-normal, yaitu domain yang tidak sama dengan penutupan integralnya, serta menguji batas kriteria normalitas.
+- **Cakupan:** ℤ[√−3] sebagai contoh non-normal, medan hasil bagi ℚ(√−3), dan perbedaan dengan ℤ[ω].
+- **Kedalaman:** Pembaca menunjukkan bahwa ω integral atas ℤ[√−3] dan berada di medan hasil bagi, tetapi tidak berada di ℤ[√−3], sehingga domain tidak normal.
+- **Istilah dan definisi:** Domain non-normal adalah domain R yang memiliki elemen di Frac(R) integral atas R tetapi tidak berada di R.
+- **Notasi:** Frac(ℤ[√−3]) = ℚ(√−3) menyatakan medan hasil bagi, dan ω = (1 + √−3)/2 menyatakan elemen integral di luar ℤ[√−3].
+- **Persamaan atau metode:** Periksa apakah elemen tertentu di medan hasil bagi memenuhi persamaan monik dan apakah elemen itu berada di R; jika tidak, R non-normal.
+- **Asumsi dan batas:** Contoh ini memakai ℤ[√−3] sebagai domain; hasil tidak dipakai untuk menyimpulkan normalitas gelanggang yang lebih besar.
+- **Contoh penerapan:** Di ℤ[√−3], ω memenuhi x² − x + 1 = 0 tetapi ω = (1 + √−3)/2 tidak berada di ℤ[√−3], sehingga ℤ[√−3] tidak normal.
+- **Kesalahan umum:** Menganggap ω berada di ℤ[√−3] karena tampak seperti kombinasi √−3; koefisien setengah membuat ω di luar ℤ[√−3].
+- **Keterkaitan:** Subbab B di bab ini untuk normalitas dan faktorisasi ideal. Buku 13 Bab 14 untuk faktorisasi dalam konteks bilangan aljabar.
 
 </details>
 
@@ -22620,44 +23270,94 @@
 <details>
 <summary><strong>Bab 14: Contoh komputasional ideal polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh komputasional ideal polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh komputasional ideal polinomial”.
+**Fokus bab:** Bab ini memperkenalkan urutan monomial, pembagian multivariat, dan basis Gröbner sebagai alat untuk menentukan keanggotaan ideal polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Contoh komputasional ideal polinomial”.
+**Capaian bab:** Setelah bab ini, pembaca dapat menghitung sisa pembagian multivariat dan memeriksa apakah suatu polinomial berada dalam ideal yang diberikan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh komputasional ideal polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini membahas contoh kecil dengan perhitungan tangan. Algoritma efisien dan implementasi komputer tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh komputasional ideal polinomial</strong></summary>
+<summary><strong>A. Urutan monomial dan pembagian multivariat</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Contoh komputasional ideal polinomial” dalam Aljabar Komutatif. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan urutan monomial yang tetap, dan memakainya untuk membagi polinomial multivariat secara sistematis.
+- **Cakupan:** Urutan leksikografik, urutan derajat, dan suku utama polinomial terhadap urutan tersebut.
+- **Kedalaman:** Pembaca membagi polinomial f = x²y + xy² + y dengan dua polinomial dan memeriksa bahwa sisa bergantung pada urutan yang dipakai.
+- **Istilah dan definisi:** Urutan monomial adalah urutan total pada monomial yang kompatibel dengan perkalian dan terurut baik; suku utama adalah suku tertinggi terhadap urutan itu.
+- **Notasi:** LT(f) menyatakan suku utama f, dan LM(f) menyatakan monomial utama f.
+- **Persamaan atau metode:** Urutkan monomial dengan urutan yang dipilih, lalu bagi suku utama f dengan suku utama generator yang dapat membagi, sampai tidak ada lagi pembagian.
+- **Asumsi dan batas:** Hasil sisa bergantung pada urutan monomial yang dipilih; sisa dari urutan berbeda dapat tidak sama walaupun ideal yang dibangkitkan sama.
+- **Contoh penerapan:** Untuk f = x²y + xy² + y dan g₁ = xy − 1, g₂ = y² − 1 dengan urutan leksikografik, pembagian menghasilkan sisa tertentu yang dapat diperiksa langkah demi langkah.
+- **Kesalahan umum:** Menganggap sisa pembagian multivariat selalu unik untuk semua urutan; urutan monomial yang berbeda dapat memberi sisa yang berbeda.
+- **Keterkaitan:** Buku 12 Bab 12 untuk gelanggang polinomial. Subbab B di bab ini untuk basis Gröbner sebagai generator tereduksi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh komputasional ideal polinomial</strong></summary>
+<summary><strong>B. Basis Gröbner sebagai generator tereduksi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh komputasional ideal polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh komputasional ideal polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh komputasional ideal polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh komputasional ideal polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh komputasional ideal polinomial” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan basis Gröbner dari ideal sebagai himpunan generator dengan sifat bahwa suku utama ideal dibangkitkan oleh suku utama generator.
+- **Cakupan:** Syarat basis Gröbner, ideal suku utama LT(I), dan basis Gröbner tereduksi dengan normalisasi koefisien utama.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika G adalah basis Gröbner, maka pembagian oleh G memberi sisa unik untuk setiap polinomial.
+- **Istilah dan definisi:** Himpunan G ⊆ I adalah basis Gröbner jika ideal suku utama ⟨LT(I)⟩ dibangkitkan oleh LT(g) untuk g di G.
+- **Notasi:** G menyatakan basis Gröbner, dan ⟨LT(I)⟩ menyatakan ideal yang dibangkitkan oleh suku utama semua elemen I.
+- **Persamaan atau metode:** Periksa setiap pasangan dalam G dengan pasangan-S, lalu pastikan sisa pembagian nol agar G menjadi basis Gröbner.
+- **Asumsi dan batas:** Definisi memerlukan urutan monomial yang terurut baik; tanpa urutan itu, rantai suku utama dapat tidak berhenti.
+- **Contoh penerapan:** Himpunan {x − y², y³ − 1} di ℚ[x, y] dengan urutan leksikografik adalah basis Gröbner karena pasangan-S menghasilkan sisa nol.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap generator ideal adalah basis Gröbner; syarat suku utama harus diperiksa setelah urutan ditetapkan.
+- **Keterkaitan:** Subbab A di bab ini untuk urutan monomial. Bab 10 buku ini, Subbab D untuk penerapan teorema basis Hilbert pada polinomial berhingga variabel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh komputasional ideal polinomial</strong></summary>
+<summary><strong>C. Algoritma Buchberger untuk contoh kecil</strong></summary>
 
-**Brief:** Uji “Contoh komputasional ideal polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan algoritma Buchberger pada contoh kecil untuk mengubah generator sebarang menjadi basis Gröbner.
+- **Cakupan:** Pasangan-S, reduksi sisa, dan penambahan generator baru sampai semua pasangan-S tereduksi menjadi nol.
+- **Kedalaman:** Pembaca menjalankan satu iterasi algoritma pada dua generator, lalu memeriksa bahwa tidak ada sisa baru yang muncul.
+- **Istilah dan definisi:** Pasangan-S dari f dan g adalah kombinasi lcm(LM(f), LM(g))/LT(f) · f − lcm(LM(f), LM(g))/LT(g) · g.
+- **Notasi:** S(f, g) menyatakan pasangan-S dari f dan g, dan lcm menyatakan kelipatan persekutuan terkecil monomial.
+- **Persamaan atau metode:** Hitung setiap pasangan-S, reduksi terhadap generator yang ada, tambahkan sisa tak nol ke himpunan, dan ulangi sampai stabil.
+- **Asumsi dan batas:** Algoritma berhenti karena kondisi Noetherian pada gelanggang polinomial; contoh di sini sengaja dipilih kecil agar perhitungan dapat diikuti manual.
+- **Contoh penerapan:** Untuk f = x² − y dan g = x y − 1 dengan urutan leksikografik, pasangan-S menghasilkan generator baru y² − x yang dimasukkan ke himpunan.
+- **Kesalahan umum:** Menghentikan algoritma setelah satu pasangan-S tanpa memeriksa semua pasangan baru; basis Gröbner baru dianggap lengkap bila semua pasangan tereduksi nol.
+- **Keterkaitan:** Subbab B di bab ini untuk basis Gröbner. Buku 13 Bab 15 untuk strategi pembuktian dan batas teorema faktorisasi.
+
+</details>
+
+<details>
+<summary><strong>D. Keanggotaan ideal dengan basis Gröbner</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan apakah suatu polinomial f berada dalam ideal I dengan memeriksa sisa pembagian f oleh basis Gröbner dari I.
+- **Cakupan:** Pembagian f oleh basis Gröbner G, sisa nol sebagai keanggotaan, dan contoh dengan sisa tak nol.
+- **Kedalaman:** Pembaca menunjukkan bahwa f ∈ I jika dan hanya jika sisa pembagian f oleh G adalah nol, lalu menguji kedua arah pada contoh konkret.
+- **Istilah dan definisi:** Keanggotaan ideal adalah pertanyaan apakah f termasuk dalam I; sisa normal dari pembagian oleh basis Gröbner dipakai sebagai uji keanggotaan.
+- **Notasi:** NF(f, G) menyatakan sisa normal f terhadap G, dan f ∈ I menyatakan keanggotaan f dalam ideal I.
+- **Persamaan atau metode:** Bagi f oleh G sampai tidak ada suku yang dapat direduksi, lalu periksa apakah sisanya nol; sisa tak nol menyatakan f tidak berada di I.
+- **Asumsi dan batas:** Uji ini memerlukan G basis Gröbner; dengan generator biasa, sisa nol tidak menjamin keanggotaan.
+- **Contoh penerapan:** Untuk I = ⟨x − y², y³ − 1⟩ di ℚ[x, y], polinomial x − y² berada di I, sedangkan y − 1 tidak berada di I karena sisanya tak nol.
+- **Kesalahan umum:** Menganggap sisa nol dari generator sembarang cukup untuk keanggotaan; tanpa basis Gröbner, pembagian dapat memberi sisa nol secara keliru.
+- **Keterkaitan:** Subbab B di bab ini untuk basis Gröbner. Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal yang memuat konstanta tak nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali ideal yang memuat konstanta tak nol, yang sama dengan seluruh gelanggang, dan menguji bagaimana basis Gröbner mengenalinya.
+- **Cakupan:** Ideal I dengan konstanta tak nol di basis Gröbner, dan kesimpulan bahwa I = R.
+- **Kedalaman:** Pembaca menunjukkan bahwa jika basis Gröbner memuat konstanta c ≠ 0, maka 1 ∈ I sehingga I = R.
+- **Istilah dan definisi:** Ideal sejati tidak memuat 1; jika suatu basis Gröbner memuat konstanta tak nol, ideal tersebut adalah seluruh gelanggang.
+- **Notasi:** I = R menyatakan bahwa ideal I sama dengan seluruh gelanggang R.
+- **Persamaan atau metode:** Periksa apakah basis Gröbner memuat konstanta tak nol; jika ya, bagi dengan konstanta untuk memperoleh 1 dan simpulkan I = R.
+- **Asumsi dan batas:** Kesimpulan I = R berlaku di gelanggang komutatif bersatuan; pada medan konstanta tak nol adalah unit.
+- **Contoh penerapan:** Ideal ⟨x², x − 1⟩ di ℚ[x] memuat x² − x·(x − 1) − (x − 1) = 1, sehingga basis Gröbner-nya adalah {1} dan I = ℚ[x].
+- **Kesalahan umum:** Menganggap bahwa ideal tampak tidak trivial selalu sejati; ideal dapat memuat 1 melalui kombinasi generator yang tidak langsung terlihat.
+- **Keterkaitan:** Subbab D di bab ini untuk keanggotaan ideal. Buku 12 Bab 3 untuk gelanggang komutatif dan syarat identitas.
 
 </details>
 
@@ -22666,44 +23366,94 @@
 <details>
 <summary><strong>Bab 15: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sintesis sifat lokal-global dan asumsi teorema” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Sintesis sifat lokal-global dan asumsi teorema”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Bab ini menyatukan lokalisasi, ideal prima, dan dimensi untuk memeriksa hipotesis teorema sebelum menerapkannya pada gelanggang dan modul.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Sintesis sifat lokal-global dan asumsi teorema”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Setelah bab ini, pembaca dapat menyusun daftar hipotesis sebuah teorema dan memeriksa apakah setiap hipotesis dipenuhi oleh contoh yang diberikan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sintesis sifat lokal-global dan asumsi teorema” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aljabar komutatif klasik, lokalisasi, dan sifat Noetherian; skema dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini merangkum hasil dari bab-bab sebelumnya dan tidak memperkenalkan teorema baru. Pembuktian lengkap dirujuk ke bab asal masing-masing hasil.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
+<summary><strong>A. Hipotesis teorema dalam gelanggang komutatif</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Sintesis sifat lokal-global dan asumsi teorema” dalam Aljabar Komutatif, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun daftar hipotesis teorema tentang ideal dan lokalisasi, agar setiap penerapan dapat diperiksa terhadap syarat yang tepat.
+- **Cakupan:** Hipotesis komutativitas, keberadaan satuan, Noetherian, dan domain integral yang dipakai pada bab-bab Buku 16.
+- **Kedalaman:** Pembaca mengurutkan hipotesis dari yang paling umum ke yang paling khusus dan menunjukkan mana yang diperlukan untuk setiap hasil.
+- **Istilah dan definisi:** Hipotesis teorema adalah syarat yang harus dipenuhi gelanggang atau modul agar kesimpulan teorema berlaku.
+- **Notasi:** H menyatakan himpunan hipotesis teorema, dan T(R) menyatakan kesimpulan teorema untuk gelanggang R.
+- **Persamaan atau metode:** Tulis daftar hipotesis, periksa setiap item pada contoh, lalu tandai hipotesis yang tidak dipenuhi sebelum menyimpulkan teorema.
+- **Asumsi dan batas:** Daftar hipotesis hanya mencakup teorema yang dibahas di Buku 16; teorema dari buku lain dirujuk tanpa membuktikan ulang.
+- **Contoh penerapan:** Teorema basis Hilbert memerlukan R Noetherian; untuk R = ℤ, hipotesis ini dipenuhi sehingga ℤ[x] Noetherian dapat disimpulkan.
+- **Kesalahan umum:** Menerapkan teorema tanpa memeriksa satu hipotesis, misalnya memakai dimensi Krull pada gelanggang yang tidak Noetherian tanpa pemeriksaan tambahan.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk pernyataan teorema basis Hilbert. Bab 9 buku ini, Subbab A untuk kondisi rantai naik.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
+<summary><strong>B. Lokal-global untuk ideal dan modul</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sintesis sifat lokal-global dan asumsi teorema” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
-
-**Brief:** Susun alur metode untuk “Sintesis sifat lokal-global dan asumsi teorema”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Sintesis sifat lokal-global dan asumsi teorema” dalam Aljabar Komutatif; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Merangkum prinsip lokal-global untuk ideal dan modul, yaitu bahwa sifat global dapat diuji melalui semua lokalisasi pada ideal maksimal.
+- **Cakupan:** Kesamaan ideal secara lokal, nol modul secara lokal, dan kesamaan homomorfisme secara lokal.
+- **Kedalaman:** Pembaca menunjukkan bahwa dua ideal sama jika lokalisasinya sama pada setiap ideal maksimal, memakai prinsip nol modul.
+- **Istilah dan definisi:** Sifat lokal adalah sifat yang berlaku pada setiap lokalisasi R_m untuk ideal maksimal m; prinsip lokal-global menyatakan sifat ini mengimplikasikan sifat global.
+- **Notasi:** R_m menyatakan lokalisasi R pada ideal maksimal m, dan I_m menyatakan lokalisasi ideal I pada m.
+- **Persamaan atau metode:** Untuk membuktikan I = J secara global, periksa I_m = J_m untuk setiap m maksimal, lalu gunakan prinsip nol untuk modul selisih.
+- **Asumsi dan batas:** Prinsip lokal-global memerlukan R komutatif bersatuan dan kesimpulan hanya untuk sifat yang diuji pada semua lokalisasi maksimal.
+- **Contoh penerapan:** Dua ideal ℤ dengan lokalisasi sama pada setiap (p) berarti ideal-ideal itu sama secara global, karena ℤ memiliki ideal maksimal (p).
+- **Kesalahan umum:** Menyimpulkan bahwa kesamaan lokal pada beberapa ideal maksimal cukup; kesamaan harus diperiksa pada semua ideal maksimal.
+- **Keterkaitan:** Bab 8 buku ini, Subbab C untuk modul nol pada ideal maksimal. Bab 8 buku ini, Subbab D untuk kriteria kesamaan modul.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
+<summary><strong>C. Peta prasyarat dari Buku 12 dan 13</strong></summary>
 
-**Brief:** Uji “Sintesis sifat lokal-global dan asumsi teorema” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memetakan prasyarat dari Buku 12 dan Buku 13 yang dipakai pada Buku 16, sehingga pembaca tahu konsep mana yang perlu dibaca lebih dulu.
+- **Cakupan:** Gelanggang dan ideal dari Buku 12, serta domain integral, faktorisasi unik, dan domain ideal utama dari Buku 13.
+- **Kedalaman:** Pembaca menghubungkan setiap bab Buku 16 dengan prasyarat langsungnya dan menandai bab yang bergantung pada lebih dari satu buku.
+- **Istilah dan definisi:** Prasyarat langsung adalah konsep dari buku sebelumnya yang harus dikuasai sebelum bab tertentu dapat dibaca tanpa hambatan.
+- **Notasi:** Buku 12 → Buku 16 menyatakan bahwa konsep Buku 12 menjadi prasyarat Buku 16, dan Buku 13 → Buku 16 menyatakan hal serupa.
+- **Persamaan atau metode:** Untuk setiap bab Buku 16, tulis prasyarat dari buku sebelumnya, lalu periksa bahwa tidak ada bab yang memakai konsep yang belum diperkenalkan.
+- **Asumsi dan batas:** Peta ini hanya mencakup prasyarat dari Buku 12 dan 13; prasyarat dari Buku 15 dibahas di Bab 8 dan tidak diulang di sini.
+- **Contoh penerapan:** Bab 6 tentang lokalisasi memakai ideal dari Buku 12 dan pembagi nol dari Buku 13, sehingga prasyarat itu diperiksa sebelum lokalisasi diperkenalkan.
+- **Kesalahan umum:** Menganggap prasyarat hanya ideal dan gelanggang; Buku 16 juga memakai domain integral dan faktorisasi dari Buku 13 pada bab normalitas.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk gelanggang komutatif bersatuan. Buku 13 Bab 3 untuk domain integral dan pembagi nol.
+
+</details>
+
+<details>
+<summary><strong>D. Memeriksa hipotesis sebelum menerapkan teorema</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menetapkan langkah pemeriksaan hipotesis sebelum menerapkan teorema pada contoh tertentu, agar kesimpulan tidak diambil dari syarat yang tidak terpenuhi.
+- **Cakupan:** Pemeriksaan komutativitas, satuan, Noetherian, dimensi, dan integralitas pada satu contoh.
+- **Kedalaman:** Pembaca menerapkan langkah pemeriksaan pada dua contoh, satu yang memenuhi semua hipotesis dan satu yang gagal pada satu hipotesis.
+- **Istilah dan definisi:** Pemeriksaan hipotesis adalah langkah eksplisit yang menguji setiap syarat teorema terhadap gelanggang atau modul yang dipelajari.
+- **Notasi:** ✓ menyatakan hipotesis terpenuhi, dan ✗ menyatakan hipotesis gagal pada contoh yang diperiksa.
+- **Persamaan atau metode:** Tulis hipotesis dalam urutan, tandai terpenuhi atau gagal untuk contoh, lalu tentukan apakah kesimpulan boleh diambil.
+- **Asumsi dan batas:** Langkah ini tidak menggantikan pembuktian; ia hanya memastikan teorema diterapkan pada kondisi yang sesuai.
+- **Contoh penerapan:** Untuk ℤ[√−3] dan teorema normalitas, hipotesis domain integral terpenuhi tetapi syarat normal gagal, sehingga kesimpulan bahwa setiap elemen integral ada di dalamnya tidak boleh diambil.
+- **Kesalahan umum:** Menerapkan teorema hanya dengan memeriksa satu hipotesis yang tampak penting; setiap hipotesis harus dicek, termasuk yang tampak trivial.
+- **Keterkaitan:** Subbab A di bab ini untuk hipotesis teorema. Bab 12 buku ini, Subbab B untuk polinomial monik dan syarat integralitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: teorema gagal tanpa satu hipotesis</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali contoh yang menunjukkan bahwa kesimpulan teorema gagal ketika satu hipotesis dihapus, sehingga batas teorema menjadi jelas.
+- **Cakupan:** Gelanggang tanpa Noetherian dengan rantai tak stabil, gelanggang tanpa satuan, dan domain non-normal.
+- **Kedalaman:** Pembaca menunjukkan bahwa K[xᵢ : i ≥ 1] gagal Noetherian, dan 2ℤ gagal memiliki satuan, sehingga kesimpulan terkait tidak berlaku.
+- **Istilah dan definisi:** Kontra contoh terhadap teorema adalah contoh yang memenuhi semua hipotesis kecuali satu dan melanggar kesimpulan teorema.
+- **Notasi:** K[xᵢ : i ≥ 1] menyatakan gelanggang polinomial tak hingga variabel, dan 2ℤ menyatakan gelanggang bilangan genap.
+- **Persamaan atau metode:** Hapus satu hipotesis, cari contoh yang tetap valid pada hipotesis lain, lalu tunjukkan bahwa kesimpulan teorema gagal pada contoh itu.
+- **Asumsi dan batas:** Kontra contoh ini hanya membuktikan bahwa hipotesis diperlukan pada contoh tersebut, bukan bahwa setiap teorema gagal tanpa hipotesis itu.
+- **Contoh penerapan:** Teorema basis Hilbert gagal tanpa hipotesis Noetherian karena K[xᵢ : i ≥ 1] tidak Noetherian meskipun K adalah medan.
+- **Kesalahan umum:** Menganggap hipotesis yang dihapus selalu membuat teorema gagal; untuk beberapa contoh kesimpulan masih benar, sehingga kontra contoh harus dipilih dengan tepat.
+- **Keterkaitan:** Bab 9 buku ini, Subbab E untuk kasus gelanggang tak Noetherian. Bab 13 buku ini, Subbab E untuk kasus domain non-normal.
 
 </details>
 
