@@ -1,176 +1,106 @@
-# BLUEPRINT ALJABAR
+# Aljabar
 
-Dokumen ini adalah blueprint produksi untuk katalog Aljabar yang dikurasi dari 36 calon judul menjadi 24 buku dengan cakupan dan urutan prasyarat yang dibedakan. Struktur setiap buku menetapkan tujuan, pembaca, prasyarat, batas materi, hasil belajar, lalu merinci 15 bab dengan 5 subbab dan Brief khusus per subbab. Jumlah struktur tidak menggantikan penilaian mutu substansi.
-
-## Peta Portofolio dan Batas Cakupan
-
-Katalog bergerak dari bahasa aljabar dan teknik penyelesaian menuju struktur abstrak, kemudian ke bidang khusus dan aplikasi. Persamaan, polinomial, fungsi, serta sistem ditempatkan pada tingkat fondasi; matriks, ruang vektor, dan nilai eigen membentuk jalur aljabar linear; grup, gelanggang, faktorisasi, lapangan, modul, dan aljabar komutatif membentuk jalur struktur abstrak; teori Galois, Lie, multilinear, geometri aljabar, teori bilangan aljabar, Boolean, algoritma simbolik, dan kode/kriptografi menjadi pendalaman terarah.
-
-Kurasi mempertahankan satu buku hanya jika objek, metode, atau capaian belajarnya berbeda. Judul tentang simetri/permutasi dan grup hingga tidak dijadikan buku tersendiri karena contoh dan struktur intinya sudah ditempatkan pada teori grup serta aksi grup; topik kategori turunan dan aljabar homologis tidak diprioritaskan dalam 24 buku ini karena prasyaratnya sangat tinggi dan portofolio awal perlu menyediakan jalur fondasi lebih lengkap. Teori universal, invarian, Clifford, nonkomutatif, serta representasi tingkat lanjut dicatat sebagai calon ekspansi berikutnya, bukan dianggap tercakup penuh oleh buku lain.
-
-**Urutan prasyarat utama:** Buku 01 → 02/03/04 → 05/06 → 07 → 08; Buku 03/09 → 10; Buku 11 → 12/17 → 14/15/16; Buku 12/14 → 13/24; Buku 07 → 18/19; Buku 01/03/12 → 20/21/22/23 sesuai jalur yang dipilih. Hubungan ini bukan berarti seluruh buku harus dibaca linear; prasyarat khusus tercantum pada metadata tiap buku.
-
-
-## Matriks Kurasi 36 Judul Asal
-
-Keputusan di bawah membedakan penggabungan yang benar-benar memiliki lokasi materi dari topik yang hanya memiliki hubungan umum. “Ditunda” berarti katalog ini tidak mengklaim mengajarkannya secara memadai.
-
-| Judul asal (36 calon) | Keputusan | Lokasi tujuan | Alasan akademik/editorial | Risiko tumpang tindih atau kehilangan | Tindakan pengendalian |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| Aljabar dari Nol: Memahami Simbol dan Aturan Operasi | Dipertahankan | Buku 01; seluruh bab fondasi ekspresi | Objek dan capaian fondasional yang tidak digantikan buku lain. | Risiko tumpang tindih pada persamaan/polinomial. | Batasi pada ekspresi dan operasi; persamaan sistematis dialihkan ke Buku 02. |
-| Persamaan dan Pertidaksamaan: Metode Penyelesaian dan Analisis Solusi | Dipertahankan | Buku 02; Bab 01–15 | Himpunan solusi, transformasi ekuivalen, interval dan domain merupakan satu jalur belajar. | Irisan dengan polinomial dan fungsi. | Fokus pada penyelesaian satu variabel; teori polinomial ke Buku 03. |
-| Polinomial: Operasi, Faktorisasi, dan Teorema Dasar | Dipertahankan | Buku 03; Bab 01–15 | Dasar operasi, akar, sisa, faktorisasi, dan koefisien-akar. | Irisan dengan komputasi simbolik dan geometri aljabar. | Buku 03 fokus teori polinomial satu variabel; algoritma ke 21, ideal multivariabel ke 23. |
-| Memahami Fungsi Aljabar: Domain, Grafik, Komposisi, dan Invers | Dipertahankan | Buku 04; Bab 01–15 | Pemetaan dan sifat fungsi berbeda dari teknik penyelesaian persamaan. | Irisan domain dengan Buku 02. | Buku 04 membahas fungsi; Buku 02 menyelesaikan persamaan/pertidaksamaan. |
-| Sistem Persamaan: Strategi Eliminasi dan Metode Penyelesaian | Dipertahankan | Buku 05; Bab 01–15 | Sistem simultan dan klasifikasi solusi. | Irisan eliminasi matriks. | Buku 05 ajarkan strategi sistem; teori matriks umum ke Buku 06. |
-| Matriks dan Determinan: Operasi, Sifat, dan Aplikasi Aljabar Linear | Dipertahankan | Buku 06; Bab 01–15 | Operasi matriks, determinan, invers, rank. | Irisan sistem linear dan eigen. | Sistem dasar dirujuk ke Buku 05; spektrum ke Buku 08. |
-| Ruang Vektor dan Transformasi: Panduan Aljabar Linear | Dipertahankan | Buku 07; Bab 01–15 | Struktur ruang dan pemetaan linear menjadi fondasi abstrak. | Irisan matriks dan tensor. | Matriks sebagai koordinat di 06; produk tensor di 18. |
-| Nilai Eigen dan Diagonalisasi: Membaca Struktur di Balik Matriks | Dipertahankan | Buku 08; Bab 01–15 | Spektrum, ruang eigen, dan diagonalisasi memiliki prasyarat tersendiri. | Irisan transformasi linear. | Gunakan Buku 07 sebagai fondasi, tidak mengulang teori basis secara penuh. |
-| Menjelajahi Bilangan Kompleks: Dari Operasi hingga Strukturnya | Dipertahankan | Buku 09; Bab 01–15 | Geometri dan operasi kompleks menyiapkan faktorisasi kompleks. | Irisan akar polinomial dan ekstensi lapangan. | Buku 09 fokus representasi kompleks; ekstensi abstrak di 14. |
-| Dari Polinomial ke Galois: Memahami Akar dan Penyelesaian Persamaan | Dipertahankan dengan judul disesuaikan | Buku 10; Bab 01–15; prasyarat Buku 03, 11, 14 | Keterpecahan oleh radikal dijelaskan melalui grup automorfisme. | Tumpang tindih dengan grup dan ekstensi. | Buku 10 menggunakan teori grup/lapangan; tidak menggantikan Buku 11/14. |
-| Memahami Teori Grup: Operasi, Subgrup, dan Pemetaan Struktur | Dipertahankan | Buku 11; Bab 01–15 | Teori umum grup menjadi dasar formal bagi aksi dan Galois. | Irisan contoh simetri dengan Buku 17. | Buku 11 fokus aksioma dan homomorfisme; orbit/simetri kombinatorial ke 17. |
-| Simetri dan Permutasi: Cara Kerja Aksi Grup | Digabungkan | Buku 11 Bab 06; Buku 17 Bab 01–14 | Aksi grup adalah kerangka umum yang lebih tepat daripada buku simetri terpisah. | Risiko contoh permutasi tersebar. | Sediakan bab permutasi dan aksi; tidak mengklaim semua kombinatorika tercakup. |
-| Menyelami Grup Hingga: Struktur dan Sifat Lanjutan | Digabungkan sebagian | Buku 11 Bab 02, 05–09, 15; Buku 17 | Contoh grup hingga memperkaya teori grup dan aksi. | Topik klasifikasi grup hingga lanjut dapat hilang. | Batasi pada contoh, Lagrange, koset, dan aksi; klasifikasi lanjutan ditunda. |
-| Mengenal Gelanggang: Idealisme, Pemetaan, dan Faktorisasi | Dipertahankan dengan judul disesuaikan | Buku 12; Bab 01–15 | Definisi gelanggang dan ideal adalah prasyarat bagi cabang lain. | Irisan faktorisasi dengan Buku 13. | Buku 12 fokus struktur gelanggang/ideal; domain faktorisasi ke 13. |
-| Faktorisasi dalam Aljabar: Domain Integral hingga Faktorisasi Unik | Dipertahankan | Buku 13; Bab 01–15 | Domain Euclid, PID, UFD dan syarat faktorisasi membentuk tujuan khusus. | Irisan gelanggang dan bilangan aljabar. | Buku 13 fokus faktorisasi elemen; faktorisasi ideal dalam bilangan aljabar ke 24. |
-| Memahami Lapangan: Ekstensi, Derajat, dan Konstruksi | Dipertahankan dengan judul disesuaikan | Buku 14; Bab 01–15 | Ekstensi, polinomial minimal, normalitas dan separabilitas menopang Galois. | Irisan dengan Buku 10 dan 24. | Buku 14 membahas teori lapangan umum; penerapan Galois di 10, bilangan di 24. |
-| Modul dalam Aljabar: Struktur dan Operasi atas Gelanggang | Dipertahankan | Buku 15; Bab 01–15 | Modul memperluas ruang vektor ke gelanggang skalar. | Irisan produk tensor dengan Buku 18. | Buku 15 memberi pengantar; sifat universal dan tensor rinci di 18. |
-| Idealisme Prima dan Maksimal: Pintu Masuk ke Aljabar Komutatif | Digabungkan | Buku 12 Bab 14; Buku 16 Bab 02–07 | Ideal prima/maksimal lebih bermakna bersama radikal, spektrum, dan lokalisasi. | Risiko pembahasan ideal dasar berulang. | Buku 12 hanya pengantar; definisi, sifat, dan penerapan utama di 16. |
-| Homologi dan Kohomologi: Memahami Metode Aljabar Homologis | Ditunda | Tidak ada buku tujuan dalam katalog 24 | Memerlukan modul, kategori, kompleks, funktor, dan hasil eksak yang belum menjadi jalur fondasi. | Jika dianggap terserap modul, cakupan akan hilang secara keliru. | Catat sebagai ekspansi tersendiri; jangan mengklaim tercakup. |
-| Aksi Grup pada Himpunan: Orbit, Stabilizer, dan Simetri | Dipertahankan | Buku 17; Bab 01–15 | Capaian orbit, stabilizer, Burnside, dan aksi faithful berbeda dari teori grup dasar. | Irisan simetri/permutasi. | Buku 17 menjadi rumah utama aksi grup dan hitungan orbit. |
-| Aljabar Universal: Pola Operasi, Identitas, dan Varietas | Ditunda | Tidak ada buku tujuan dalam katalog 24 | Memerlukan bahasa signature, aljabar, kongruensi, dan varietas universal secara sistematis. | Jangan menganggap identitas Boolean/grup sebagai cakupan penuh. | Catat sebagai ekspansi; contoh identitas pada buku lain hanya aplikasi parsial. |
-| Aljabar Multilinear: Tensor dan Operasi Banyak Variabel | Dipertahankan dan digabungkan | Buku 18; Bab 01–15 | Pemetaan multilinear dan tensor merupakan inti buku. | Irisan dengan modul dan aljabar eksterior. | Pengantar tensor di Buku 15; teori multilinear/tensor utama di 18. |
-| Bentuk Multilinear, Aljabar Eksterior, dan Aljabar Simetris | Digabungkan dengan cakupan wajib eksplisit | Buku 18 Bab 02–04, 12–14 | Bentuk bilinear, produk wedge, bentuk alternan, dan aljabar simetris harus punya bab yang eksplisit. | Risiko kehilangan eksterior/simetris jika hanya tensor disebut. | Bab 12–13 diubah menjadi aljabar eksterior dan simetris; Bab 14 memuat koordinat tensor. |
-| Aljabar Lie: Struktur, Subaljabar, dan Representasi | Dipertahankan | Buku 19; Bab 01–15 | Kurung Lie dan identitas Jacobi membentuk struktur khusus. | Irisan representasi lanjutan. | Buku 19 hanya representasi pengantar; teori lanjutan ditunda. |
-| Aljabar Clifford: Menghubungkan Aljabar dan Geometri | Ditunda | Tidak ada buku tujuan; hanya konteks geometri di Buku 18/19 | Clifford memerlukan bentuk kuadratik dan konstruksi aljabar khusus. | Risiko menganggap tensor/bentuk kuadratik setara dengan Clifford. | Jelaskan bahwa tidak tercakup penuh; buat buku terpisah bila prioritas naik. |
-| Aljabar Boolean: Dasar Matematika di Balik Logika Digital | Dipertahankan | Buku 20; Bab 01–15 | Hukum Boolean, bentuk kanonik, dan implementasi logika memiliki hasil terukur. | Irisan logika dasar. | Fokus aljabar Boolean dan rangkaian kombinasi; logika formal umum di luar. |
-| Algoritma Simbolik dalam Aljabar: Manipulasi Polinomial dan Komputasi Eksak | Dipertahankan dengan judul disesuaikan | Buku 21; Bab 01–15 | Algoritma eksak, normalisasi, gcd, eliminasi, dan Gröbner berbeda dari teori objek dasarnya. | Irisan polinomial dan resultan. | Buku 03/23 membahas teori; Buku 21 fokus prosedur komputasi. |
-| Aljabar untuk Kode dan Kriptografi: Prinsip serta Penerapannya | Dipertahankan | Buku 22; Bab 01–15 | Medan hingga, kode, dan struktur modular menghubungkan aljabar dengan aplikasi. | Irisan grup/medan hingga. | Prasyarat dijelaskan lokal; klaim keamanan dibatasi dan tidak dianggap audit kriptografi. |
-| Pola dan Jaringan: Peran Aljabar dalam Kombinatorika dan Teori Graf | Digabungkan sebagian; cakupan luas ditunda | Buku 17 Bab 10 dan 12 hanya untuk aksi/simetri graf; bagian lain belum tercakup | Aksi grup pada graf tidak setara dengan aljabar kombinatorial atau teori graf secara umum. | Risiko besar hilangnya graf spektral, aljabar adjacency, dan kombinatorika aljabar. | Catat eksplisit sebagai cakupan yang belum ditangani; jangan menyatakan MECE penuh untuk graf. |
-| Cincin Koordinat dan Varietas Aljabar: Hubungan Aljabar-Komutatif | Dipertahankan dan digabungkan | Buku 23; Bab 02–14; prasyarat Buku 12/16 | Cincin koordinat dan varietas afin menyatukan ideal polinomial dengan geometri. | Irisan aljabar komutatif. | Buku 16 fokus struktur gelanggang; Buku 23 fokus himpunan nol dan geometri afin. |
-| Teori Kategori: Memahami Hubungan Antarstruktur Aljabar | Ditunda | Tidak ada buku tujuan dalam katalog 24 | Bahasa objek, morfisme, funktor, dan transformasi alami belum dijadikan jalur tersendiri. | Risiko salah klaim karena homomorfisme ada di beberapa buku. | Homomorfisme yang muncul tidak dianggap mencakup teori kategori. |
-| Teori Invarian: Mengenali Pola yang Bertahan di Bawah Aksi Grup | Ditunda | Tidak ada buku tujuan dalam katalog 24; hanya aksi grup di Buku 17 | Invarian polinomial membutuhkan teori representasi/aksi pada aljabar yang lebih khusus. | Risiko menganggap orbit atau kelas konjugasi sebagai teori invarian. | Catat sebagai ekspansi terpisah; tidak diklaim tercakup. |
-| Aljabar Nonkomutatif: Gelanggang dan Modul Tingkat Lanjut | Ditunda sebagian | Buku 12 Bab 13 memberi contoh gelanggang matriks nonkomutatif; Buku 15 memberi modul umum | Contoh nonkomutatif dasar tidak sama dengan teori gelanggang/modul nonkomutatif lanjutan. | Risiko cakupan lanjut hilang. | Hanya contoh pengantar tercakup; teori nonkomutatif khusus ditunda. |
-| Melangkah Lebih Jauh dalam Aljabar Homologis: Kategori Turunan | Ditunda | Tidak ada buku tujuan dalam katalog 24 | Kategori turunan menuntut kategori, kompleks, dan homologi yang belum diajarkan sistematis. | Tidak dapat diserap oleh modul atau tensor dasar. | Catat sebagai ekspansi lanjutan; tidak ada klaim cakupan. |
-| Representasi Tingkat Lanjut: Aljabar Enveloping dan Struktur Grup | Ditunda sebagian | Buku 19 Bab 09–13 hanya pengantar representasi Lie; Buku 11 menyediakan struktur grup dasar | Representasi lanjut dan aljabar enveloping membutuhkan fondasi tambahan. | Risiko menyamakan representasi pengantar dengan teori penuh. | Tandai sebagai cakupan lanjutan yang tidak diselesaikan katalog ini. |
-| Teori Bilangan Aljabar: Memahami Lapangan Bilangan | Dipertahankan dengan judul disesuaikan | Buku 24; Bab 01–15 | Medan bilangan, bilangan bulat, ideal, norma/jejak, diskriminan dan grup kelas membentuk fokus khusus. | Irisan ekstensi lapangan dan faktorisasi. | Buku 14 memberi ekstensi umum; Buku 24 menerapkan pada medan bilangan dan ideal. |
-
-## Matriks Batas Cakupan Antarbuku (MECE)
-
-Matriks berikut menetapkan rumah utama konsep yang berpotensi berulang, materi pengantar yang boleh muncul di buku lain, dan batas pengulangan.
-
-| Pasangan/kelompok buku | Konsep berpotensi tumpang tindih | Lokasi pembahasan utama | Pengenalan singkat / materi tidak diulang | Batas dan tindakan |
-| :-- | :-- | :-- | :-- | :-- |
-| Buku 03 ↔ 09 ↔ 10 ↔ 14 | Akar polinomial, akar kompleks, ekstensi, medan pemisah | 03: akar/faktorisasi polinomial; 09: representasi dan geometri bilangan kompleks; 14: teori ekstensi umum; 10: grup Galois dan korespondensi | 09 hanya memberi dasar kompleks; 03 membahas polinomial satu variabel; 14 membahas ekstensi tanpa teori Galois penuh; 10 menggunakan prasyarat keduanya | Jangan menyajikan medan pemisah atau korespondensi Galois sebelum teori ekstensi dan grup didefinisikan. |
-| Buku 11 ↔ 12 ↔ 13 ↔ 15 ↔ 16 | Grup, gelanggang, ideal, domain integral, modul | 11: grup; 12: gelanggang/ideal dasar; 13: faktorisasi elemen dan domain; 15: modul; 16: ideal prima/lokalisasi/Noetherian | Definisi dasar boleh dirujuk ulang singkat; teorema utama tetap pada buku yang ditetapkan | Setiap buku menyatakan hipotesis gelanggang/komutativitas dan tidak mengulang bab teori dasar secara penuh. |
-| Buku 12 ↔ 16 ↔ 23 ↔ 24 | Ideal, radikal, cincin koordinat, ideal bilangan | 12: definisi ideal dan hasil bagi; 16: spektrum/radikal/lokalisasi; 23: ideal polinomial dan cincin koordinat; 24: ideal dalam gelanggang bilangan | 23 menggunakan struktur ideal untuk geometri afin; 24 menggunakan ideal untuk faktorisasi bilangan; 16 memberi teori komutatif umum | Cakupan dibagi menurut objek dan aplikasi; teorema dipakai ulang hanya dengan asumsi disebutkan. |
-| Buku 15 ↔ 18 | Modul dan produk tensor | 15 Bab 14: pengantar tensor; 18 Bab 05–10: sifat universal, basis, transformasi dan kontraksi tensor | 15 menjelaskan motivasi/istilah dasar; 18 mengembangkan konstruksi dan sifat universal | Jangan menempatkan pembuktian sifat universal lengkap di Buku 15. |
-| Buku 03 ↔ 21 ↔ 23 | Polinomial, pembagian, eliminasi, resultan | 03: teori polinomial satu variabel; 21: algoritma eksak dan biaya komputasi; 23: eliminasi sebagai metode geometri afin | 21 berfokus prosedur algoritmik; 23 berfokus makna geometri dan asumsi aljabar | Pembagian dan resultan boleh diperkenalkan silang, tetapi tujuan pembelajaran dan contoh utama berbeda. |
-| Buku 06 ↔ 07 ↔ 08 ↔ 18 | Matriks, transformasi, eigen, tensor | 06: komputasi matriks/determinan; 07: struktur transformasi linear; 08: spektrum/diagonalisasi; 18: multilinearitas/tensor | Matriks adalah alat koordinat; teori ruang vektor di 07; spektrum di 08; produk tensor di 18 | Buku 06 tidak mengklaim mengajarkan seluruh teori transformasi. |
-| Buku 11 ↔ 17 | Grup, permutasi, aksi, orbit, simetri | 11: struktur grup, subgrup, homomorfisme; 17: aksi, orbit-stabilizer, Burnside | Contoh permutasi dasar boleh muncul di 11; analisis orbit lengkap hanya di 17 | Hindari menggandakan pembuktian orbit-stabilizer di Buku 11. |
-| Buku 14 ↔ 24 | Ekstensi lapangan, medan bilangan, integralitas | 14: teori ekstensi umum; 24: ekstensi hingga atas Q, bilangan bulat, norma/jejak dan ideal | 24 menggunakan hasil dasar dari 14 tetapi memberi konteks aritmetika baru | Jangan mengasumsikan O_K adalah semua elemen dengan representasi rasional; definisikan penutupan integral. |
-| Buku 12 ↔ 13 ↔ 24 | Faktorisasi elemen dan faktorisasi ideal | 12: gelanggang dan ideal dasar; 13: faktorisasi elemen dalam domain; 24: faktorisasi ideal dalam domain Dedekind | Teori UFD tidak identik dengan faktorisasi unik ideal pada O_K | Setiap teorema menyebut objek yang difaktorkan dan syarat domain. |
-| Buku 18 ↔ 19 | Bentuk bilinear, tensor, dan aljabar Lie | 18: bentuk multilinear/tensor; 19: kurung Lie dan representasi | Bentuk bilinear memberi konteks, tetapi tidak mendefinisikan kurung Lie atau representasi | Jangan menganggap semua aljabar Lie berasal dari bentuk bilinear. |
-| Buku 20 ↔ 22 | Aljabar Boolean, logika, dan kriptografi | 20: operasi Boolean dan rangkaian kombinasi; 22: medan hingga, kode, prinsip kriptografi | Boolean bukan pengganti teori medan hingga atau analisis keamanan | Rangkaian logika tetap terpisah dari pembuktian keamanan kriptografi. |
-| Buku 21 ↔ 23 | Basis Gröbner, eliminasi, dan geometri polinomial | 21: prosedur komputasi simbolik dan pengantar Gröbner; 23: eliminasi/resultan dalam konteks geometri afin | 21 membahas algoritma dan representasi; 23 membahas makna himpunan nol dan asumsi medan | Tandai materi Gröbner sebagai pengantar jika tidak disertai algoritma/pembuktian lengkap. |
-| Buku 16 ↔ 23 | Aljabar komutatif dan cincin koordinat | 16: teori ideal, lokalisasi, Noetherian, integralitas; 23: cincin koordinat varietas afin | 23 hanya menggunakan bagian yang relevan untuk geometri afin | Setiap penggunaan radikal/ideal prima dirujuk ke definisi Buku 16. |
-| Buku 13 ↔ 14 | Faktorisasi polinomial dan ekstensi lapangan | 13: sifat domain dan faktorisasi; 14: polinomial minimal dan ekstensi yang dibangun dengan akar | 13 menekankan keunikan faktorisasi; 14 menekankan struktur lapangan yang diperoleh | Bedakan irreduksibilitas dalam F[x] dari perilaku akar pada ekstensi. |
-| Buku 07 ↔ 15 | Ruang vektor dan modul | 07: skalar dari medan dan basis berdimensi hingga; 15: skalar dari gelanggang dan kemungkinan tidak adanya basis | Buku 07 menjadi intuisi, bukan pengganti definisi modul | Jangan menyatakan teorema basis ruang vektor berlaku pada semua modul. |
-
-## Audit Prasyarat dan Urutan Kurikulum
-
-Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kombinasi linear pada Buku 07 dan domain integral pada Buku 13 diperlakukan sebagai konsep internal yang harus diperkenalkan sebelum digunakan, bukan sebagai pengetahuan yang diasumsikan tanpa penjelasan. Teori Galois memiliki jalur prasyarat eksplisit dari polinomial, teori grup, dan teori lapangan.
-
-| Buku | Prasyarat eksternal minimum | Jalur utama | Jalur alternatif dan pengendalian |
-| :-- | :-- | :-- | :-- |
-| 01 — Aljabar dari Nol | Operasi bilangan bulat, pecahan, desimal, prioritas operasi, dan pemahaman dasar tanda negatif. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 02 — Persamaan dan Pertidaksamaan | Operasi aljabar elementer, pecahan, eksponen dasar, dan konsep variabel serta ekspresi dari Buku 01. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 03 — Polinomial | Operasi aljabar, persamaan dasar, eksponen, dan bilangan real; bilangan kompleks diperlukan untuk bagian faktorisasi kompleks. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 04 — Fungsi Aljabar | Operasi aljabar dan persamaan elementer; pembacaan grafik Kartesius dasar. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 05 — Sistem Persamaan | Persamaan linear satu variabel, operasi aljabar, grafik garis, dan manipulasi persamaan. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 06 — Matriks dan Determinan | Sistem persamaan linear, aritmetika, dan operasi simbolik elementer. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 07 — Ruang Vektor dan Transformasi Linear | Sistem linear dan operasi matriks dasar. Kombinasi linear diperkenalkan pada awal buku sebelum digunakan sebagai prasyarat internal bab berikutnya. | Buku 06 sebagai prasyarat; kombinasi linear diperkenalkan internal sebelum Bab 04 | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 08 — Nilai Eigen dan Diagonalisasi | Matriks, determinan, polinomial, basis, dimensi, dan transformasi linear dari Buku 06–07. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 09 — Bilangan Kompleks | Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 10 — Teori Galois | Buku 03 (polinomial), Buku 11 (grup, subgrup, homomorfisme), dan Buku 14 (lapangan, ekstensi, derajat, polinomial minimal, normalitas, separabilitas). Bagian awal hanya memberi orientasi bagi pembaca yang belum menguasai teori tersebut. | Buku 03 → Buku 11 dan 14 → Buku 10 | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 11 — Teori Grup | Operasi himpunan, fungsi, relasi, dan pembuktian elementer. Contoh permutasi dan simetri diperkenalkan di buku ini. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 12 — Gelanggang dan Ideal | Aritmetika bilangan bulat, operasi himpunan, fungsi, dan dasar pembuktian abstrak. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 13 — Faktorisasi Aljabar | Buku 12 untuk gelanggang dan ideal, serta Buku 14 untuk medan dan polinomial di atas medan. Domain integral harus didefinisikan pada Bab 03 sebelum digunakan dalam teorema berikutnya. | Buku 12 dan 14; definisi domain integral diajarkan di Bab 03 sebelum teorema UFD | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 14 — Teori Lapangan dan Ekstensi | Polinomial dan faktorisasi dasar dari Buku 03; dasar gelanggang dari Buku 12 membantu tetapi istilah lapangan dan ekstensi diperkenalkan dari definisi. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 15 — Modul atas Gelanggang | Buku 12 untuk gelanggang/ideal; Buku 07 membantu intuisi ruang vektor, tetapi modul bukan ruang vektor kecuali skalar berasal dari medan. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 16 — Aljabar Komutatif | Buku 12 untuk gelanggang dan ideal; Buku 13 untuk domain integral dan faktorisasi; dasar modul dari Buku 15 diperlukan pada bab modul terlokalisasi. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 17 — Aksi Grup | Buku 11 untuk grup, subgrup, koset, dan homomorfisme; dasar himpunan dan permutasi. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 18 — Aljabar Multilinear dan Tensor | Buku 07 untuk ruang vektor, basis, transformasi, dan ruang dual dasar. Produk tensor diperkenalkan melalui sifat universal sebelum konstruksi lanjut. | Buku 07 → Buku 18 | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 19 — Aljabar Lie | Buku 06–07 untuk matriks dan transformasi linear; Buku 11 untuk homomorfisme grup membantu sebagai konteks tetapi bukan prasyarat formal bagi definisi Lie. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 20 — Aljabar Boolean | Operasi logika dasar, himpunan, dan aritmetika biner elementer. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 21 — Algoritma Simbolik | Buku 03 untuk polinomial, Buku 12 untuk gelanggang, dan algoritma elementer. Bagian basis Gröbner bersifat pengantar konseptual. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 22 — Aljabar untuk Kode dan Kriptografi | Aritmetika modular, aljabar linear, polinomial, grup dasar, dan medan hingga yang diperkenalkan bertahap sebelum aplikasi yang memerlukannya. | Ikuti prasyarat yang tercantum; bab awal memberi pengantar bila konsep bukan prasyarat formal. | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 23 — Geometri Aljabar | Buku 03 untuk polinomial, Buku 12 untuk gelanggang/ideal, dan Buku 16 untuk ideal prima, radikal, serta lokalisasi. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan. | Buku 03, 12, 16 → Buku 23 | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-| 24 — Teori Bilangan Aljabar | Buku 03 untuk polinomial, Buku 12 untuk gelanggang/ideal, Buku 13 untuk domain integral/faktorisasi, dan Buku 14 untuk ekstensi lapangan serta derajat. | Buku 03, 12, 13, 14 → Buku 24 | Jalur alternatif: pembaca yang telah menguasai prasyarat boleh memakai uji diagnostik; pembaca yang belum menguasainya harus mempelajari bagian pengantar/prasyarat terkait terlebih dahulu. |
-
-**Catatan batas kurasi:** katalog ini belum mencakup secara penuh aljabar universal, teori invarian, aljabar Clifford, teori kategori, aljabar homologis/kategori turunan, representasi tingkat lanjut, aljabar nonkomutatif tingkat lanjut, serta teori graf/aljabar kombinatorial secara luas. Contoh yang muncul di buku lain bukan pengganti cakupan sistematis. Topik-topik tersebut ditandai untuk ekspansi, bukan diklaim telah selesai.
-
----
+## DAFTAR JUDUL EBOOK
 
 <details>
 <summary><strong>Buku 01: Aljabar dari Nol: Simbol, Ekspresi, dan Aturan Operasi</strong></summary>
 
-**Fokus:** Aljabar dari Nol — Bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen elementer, pecahan aljabar sederhana, dan pemodelan satu variabel.
+**Fokus:** Aljabar dari Nol: bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen elementer, pecahan aljabar sederhana, dan pemodelan satu variabel.
 
 **Level:** Dasar
 
-**Prasyarat:** Operasi bilangan bulat, pecahan, desimal, prioritas operasi, dan pemahaman dasar tanda negatif.
+**Posisi dalam seri:** Buku pertama cabang Aljabar. Buku ini menjadi prasyarat langsung bagi Buku 02, 03, dan 04.
 
-**Tujuan buku:** Membangun transisi dari aritmetika ke bahasa simbol dan kebiasaan memeriksa transformasi aljabar.
+**Prasyarat:** Operasi bilangan bulat, pecahan, desimal, prioritas operasi, dan pemahaman dasar tanda negatif. Buku ini tidak memerlukan buku lain dalam seri sebagai prasyarat.
 
-**Cakupan:** Bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen elementer, pecahan aljabar sederhana, dan pemodelan satu variabel.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 15 merupakan jalur inti. Tidak ada bab pengayaan terpisah; subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
 
-**Batas cakupan:** Tidak membahas penyelesaian persamaan secara sistematis, faktorisasi polinomial lanjut, fungsi sebagai pemetaan formal, atau struktur aljabar abstrak.
+**Tujuan buku:** Membangun transisi dari aritmetika ke bahasa simbol, serta kebiasaan memeriksa setiap transformasi aljabar dengan substitusi nilai.
 
-**Hasil belajar:** Menerjemahkan pernyataan aritmetika menjadi ekspresi; mengidentifikasi variabel, koefisien, suku, dan faktor; menyederhanakan ekspresi dengan sifat operasi; memeriksa transformasi melalui substitusi numerik.
+**Cakupan:** Bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen bilangan bulat, pecahan aljabar sederhana, identitas, dan pemodelan satu variabel.
 
-**Pola evaluasi:** Nilai terjemahan kalimat-ekspresi, penyederhanaan dengan hukum operasi, penjelasan langkah, dan diagnosis ekspresi yang tidak terdefinisi.
+**Batas cakupan:** Tidak membahas penyelesaian persamaan secara sistematis (Buku 02), faktorisasi polinomial lanjut (Buku 03), fungsi sebagai pemetaan formal (Buku 04), atau struktur aljabar abstrak.
+
+**Hasil belajar:** Menerjemahkan pernyataan aritmetika dan kalimat sehari-hari menjadi ekspresi; mengidentifikasi variabel, koefisien, suku, dan faktor; menyederhanakan ekspresi dengan sifat operasi dan pangkat bilangan bulat; memeriksa setiap transformasi melalui substitusi numerik dan pengecekan domain.
+
+**Pola evaluasi:** Nilai terjemahan kalimat ke ekspresi, penyederhanaan dengan hukum operasi, penjelasan langkah tertulis, dan diagnosis ekspresi yang tidak terdefinisi.
 
 <details>
 <summary><strong>Bab 1: Bahasa simbol dan makna variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bahasa simbol dan makna variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Bahasa simbol dan makna variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
+**Fokus bab:** Membaca dan menulis lambang aljabar dengan benar, yaitu variabel, bilangan tetap, operator, pengelompokan, dan domain nilai.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Bahasa simbol dan makna variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan peran setiap lambang dalam sebuah ekspresi, menyebut domain variabelnya, dan membedakan ekspresi dari pernyataan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bahasa simbol dan makna variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hanya ekspresi dan lambangnya. Persamaan (pernyataan dengan tanda sama dengan) dibahas di Buku 02, dan fungsi formal dibahas di Buku 04.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bahasa simbol dan makna variabel</strong></summary>
+<summary><strong>A. Variabel sebagai wakil bilangan dan domainnya</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Bahasa simbol dan makna variabel” dalam Aljabar dari Nol.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca memahami variabel sebagai lambang untuk nilai yang belum ditentukan atau dapat diganti dalam suatu himpunan nilai (domain).
+- **Cakupan:** Pengertian variabel; perbedaan variabel dengan bilangan tetap; domain umum (bilangan asli, bulat, rasional, dan real); contoh huruf yang sama dengan arti berbeda pada dua soal.
+- **Kedalaman:** Definisi dan contoh konseptual tanpa pembuktian formal. Setiap contoh wajib menyebut domain yang dipakai.
+- **Notasi:** x, y, a, b sebagai variabel; ℕ, ℤ, ℚ, dan ℝ untuk himpunan bilangan asli, bulat, rasional, dan real.
+- **Asumsi dan batas:** Jika domain tidak disebut, bilangan real dipakai sebagai default dan asumsi itu dinyatakan.
+- **Kesalahan umum:** Menganggap huruf selalu mewakili satu bilangan tertentu, atau menganggap x pada dua soal berbeda pasti bernilai sama.
+- **Keterkaitan:** Dasar seluruh buku. Subbab B memakai istilah lambang; Bab 2 menjadikan variabel sebagai bagian dari suku.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bahasa simbol dan makna variabel</strong></summary>
+<summary><strong>B. Lambang operasi dan tanda pengelompokan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bahasa simbol dan makna variabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bahasa simbol dan makna variabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bahasa simbol dan makna variabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bahasa simbol dan makna variabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bahasa simbol dan makna variabel” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat membaca setiap lambang operasi (+, −, ×, ÷, /, pangkat) dan memahami fungsi tanda kurung sebagai pengelompokan.
+- **Cakupan:** Perkalian implisit (ab, 2x); garis pecahan sebagai pembagian; tanda kurung; pangkat sebagai singkatan perkalian berulang.
+- **Kedalaman:** Penjelasan konvensi penulisan dengan pasangan contoh yang artinya berbeda, misalnya 2x dan 2 + x.
+- **Notasi:** a·b, ab, a × b, dan a/b atau bentuk pecahan; aⁿ untuk pangkat bilangan asli n.
+- **Asumsi dan batas:** Konvensi perkalian implisit berlaku selama tidak ada ambiguitas. Urutan operasi dibahas di Bab 5.
+- **Kesalahan umum:** Membaca 2x sebagai 2 + x; menulis a/bc tanpa kurung sehingga tidak jelas apakah yang dibagi adalah a/b atau a/(bc).
+- **Keterkaitan:** Subbab A sebagai dasar; Bab 5 untuk urutan operasi; Bab 2 untuk peran tiap bagian ekspresi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bahasa simbol dan makna variabel</strong></summary>
+<summary><strong>C. Ekspresi dan pernyataan: membedakan nilai dari kebenaran</strong></summary>
 
-**Brief:** Uji “Bahasa simbol dan makna variabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan ekspresi, yang memiliki nilai, dari pernyataan, yang bernilai benar atau salah.
+- **Cakupan:** Ekspresi tanpa tanda sama dengan (misalnya 3x + 2); pernyataan bersyarat (misalnya 3x + 2 = 8, yang belum tentu benar); pernyataan numerik yang sudah pasti benar atau salah (misalnya 2 + 2 = 4).
+- **Kedalaman:** Klasifikasi dengan contoh. Pengenalan istilah saja, tanpa analisis logika formal.
+- **Notasi:** E(x) untuk ekspresi dalam variabel x; tanda = sebagai relasi kesamaan dalam pernyataan.
+- **Asumsi dan batas:** Kesetaraan dua ekspresi dibahas di Bab 13. Penyelesaian persamaan dibahas di Buku 02.
+- **Kesalahan umum:** Menilai ekspresi seperti 3x + 2 sebagai benar atau salah; menulis tanda = di tengah deretan ekspresi tanpa pernyataan.
+- **Keterkaitan:** Dasar Bab 4 (nilai ekspresi) dan Bab 13 (identitas).
+
+</details>
+
+<details>
+<summary><strong>D. Variabel, parameter, dan konstanta dalam satu ekspresi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan peran setiap huruf dalam ekspresi yang memuat lebih dari satu huruf.
+- **Cakupan:** Konstanta numerik; konstanta bernama yang nilainya tetap dalam satu soal; variabel yang bebas diganti; parameter yang dinyatakan tetap tetapi tidak ditentukan nilainya.
+- **Kedalaman:** Klasifikasi peran pada ekspresi seperti 2ax + b. Pada contoh ini a dan b diperlakukan sebagai parameter, dan x sebagai variabel.
+- **Notasi:** Huruf x dan y sebagai variabel; a, b, dan c sebagai parameter bila dinyatakan di awal soal.
+- **Asumsi dan batas:** Peran setiap huruf wajib dinyatakan di awal. Jika tidak dinyatakan, huruf dianggap variabel.
+- **Kesalahan umum:** Memperlakukan parameter sebagai variabel bebas lalu mengganti nilainya secara acak.
+- **Keterkaitan:** Bab 2 (koefisien dan konstanta) dan Bab 15 (model dengan parameter).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: lambang yang sama dengan arti berbeda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mendeteksi perubahan arti sebuah lambang ketika konteksnya berubah.
+- **Cakupan:** Tanda minus sebagai operasi biner (5 − x) dan sebagai tanda negatif (−5); huruf x sebagai variabel dan sebagai nama objek; lambang yang mirip secara visual, misalnya 0 dan O, serta 1 dan l.
+- **Kedalaman:** Diagnostik kesalahan baca dengan contoh. Tidak membahas notasi formal teori himpunan.
+- **Notasi:** −5 (bilangan negatif) berbeda dengan 5 − x (pengurangan); x sebagai variabel dibedakan dari x sebagai nama titik bila konteksnya berbeda.
+- **Asumsi dan batas:** Konvensi penulisan berlaku dalam satu dokumen. Setiap contoh wajib menyebut konteksnya.
+- **Kesalahan umum:** Membaca 5 − x sebagai −5x; mengganti huruf l dengan angka 1 dalam hasil perhitungan.
+- **Keterkaitan:** Penutup Bab 1; dasar Bab 2 dan Bab 5.
 
 </details>
 
@@ -179,44 +109,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 2: Konstanta, koefisien, suku, dan faktor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konstanta, koefisien, suku, dan faktor” sebagai keterampilan terukur: pembaca harus menerjemahkan “Konstanta, koefisien, suku, dan faktor” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
+**Fokus bab:** Mengurai ekspresi menjadi suku, koefisien, faktor, dan konstanta sebagai dasar penjumlahan dan perkalian bentuk aljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Konstanta, koefisien, suku, dan faktor” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menghitung jumlah suku, menyebut koefisien setiap suku, membedakan faktor dari suku, dan mengenali konstanta dalam sebuah ekspresi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Konstanta, koefisien, suku, dan faktor” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hanya penguraian bentuk. Penjumlahan suku sejenis dibahas di Bab 6, dan faktorisasi lanjut dibahas di Buku 03.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Konstanta, koefisien, suku, dan faktor</strong></summary>
+<summary><strong>A. Mengenali suku dalam ekspresi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konstanta, koefisien, suku, dan faktor” pada Aljabar dari Nol.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat memisahkan ekspresi menjadi suku berdasarkan tanda + dan − pada tingkat pengelompokan paling luar.
+- **Cakupan:** Suku sebagai bagian yang dipisahkan oleh + dan −; tanda ikut melekat pada suku; ekspresi dengan satu, dua, atau banyak suku.
+- **Kedalaman:** Identifikasi bertahap. Contoh 4x² − 3x + 9 memiliki tiga suku; pada 2(x + 1) − 5 terdapat dua suku di tingkat luar.
+- **Notasi:** Suku ditulis dengan tanda yang melekat, misalnya +3x dan −5.
+- **Asumsi dan batas:** Suku dihitung pada tingkat paling luar. Isi kurung belum dipecah sebelum kurung diuraikan (Bab 6 dan Bab 7).
+- **Kesalahan umum:** Menghitung tanda kurung sebagai suku; memecah x² menjadi dua suku.
+- **Keterkaitan:** Dasar Subbab B (koefisien) dan Bab 6 (suku sejenis).
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Konstanta, koefisien, suku, dan faktor</strong></summary>
+<summary><strong>B. Koefisien dan bagian numerik suku</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konstanta, koefisien, suku, dan faktor” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Konstanta, koefisien, suku, dan faktor</strong></summary>
-
-**Brief:** Susun alur metode untuk “Konstanta, koefisien, suku, dan faktor”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Konstanta, koefisien, suku, dan faktor</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Konstanta, koefisien, suku, dan faktor” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menyebut koefisien setiap suku, termasuk saat koefisien tidak tertulis, bernilai negatif, atau berupa pecahan.
+- **Cakupan:** Koefisien sebagai faktor numerik suku; koefisien 1 dan −1 yang tidak tertulis; koefisien pecahan, misalnya a/3 dan (1/3)a.
+- **Kedalaman:** Latihan identifikasi dengan sepuluh bentuk. Penjelasan mengapa a/3 dan (1/3)a bernilai sama.
+- **Notasi:** Pada 7x²y, koefisiennya 7 dan bagian variabelnya x²y. Pada −x, koefisiennya −1.
+- **Asumsi dan batas:** Koefisien didefinisikan untuk suku yang sudah berbentuk hasil kali.
+- **Kesalahan umum:** Menyebut koefisien dari −x adalah x; menyebut koefisien dari a/3 adalah 3.
+- **Keterkaitan:** Subbab A; Bab 6 (penjumlahan koefisien suku sejenis).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Konstanta, koefisien, suku, dan faktor</strong></summary>
+<summary><strong>C. Faktor sebagai hasil kali dan bedanya dengan suku</strong></summary>
 
-**Brief:** Uji “Konstanta, koefisien, suku, dan faktor” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca membedakan faktor, yang dikalikan, dari suku, yang dijumlahkan.
+- **Cakupan:** Faktor dari hasil kali: pada 2(x + 3), faktornya adalah 2 dan (x + 3); pada 6x, faktornya adalah 2, 3, dan x.
+- **Kedalaman:** Penjelasan dengan contoh bentuk hasil kali dan bentuk jumlah yang berdampingan.
+- **Notasi:** a·b untuk faktor; a + b untuk suku.
+- **Asumsi dan batas:** Yang dibahas di sini adalah faktor yang tampak langsung. Faktorisasi sederhana dengan faktor persekutuan dibahas di Bab 7 Subbab C, dan faktorisasi lanjut di Buku 03.
+- **Kesalahan umum:** Menguraikan 2(x + 3) menjadi 2x + 3, atau menganggap 2 sebagai suku.
+- **Keterkaitan:** Dasar pembagian (Bab 10) dan penyederhanaan pecahan (Bab 12).
+
+</details>
+
+<details>
+<summary><strong>D. Konstanta dan variabel dalam suku</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan suku konstanta, yang tidak memuat variabel, dari suku yang memuat variabel.
+- **Cakupan:** Konstanta numerik; suku yang koefisiennya nol; konstanta bernama yang nilainya ditetapkan dalam soal.
+- **Kedalaman:** Klasifikasi lima suku berbeda, termasuk 0x dan 7.
+- **Notasi:** Konstanta ditulis tanpa huruf variabel. Pangkat nol variabel dibahas di Bab 11.
+- **Asumsi dan batas:** Hanya klasifikasi suku. Pangkat nol dan notasi x⁰ dibahas di Bab 11.
+- **Kesalahan umum:** Menganggap 0x sebagai suku yang hilang tanpa arti; menganggap konstanta 7 tidak memiliki nilai.
+- **Keterkaitan:** Subbab E Bab 1 (parameter) dan Bab 4 (substitusi).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ekspresi nol dan suku yang saling meniadakan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menangani ekspresi yang hasilnya nol, termasuk suku yang saling meniadakan.
+- **Cakupan:** Ekspresi bernilai nol; suku dengan koefisien nol; suku yang saling meniadakan, misalnya 3x − 3x.
+- **Kedalaman:** Diagnostik kasus dengan pengamatan langsung. Tidak membahas aksioma nol formal.
+- **Notasi:** 3x − 3x = 0 dan 0·x = 0.
+- **Asumsi dan batas:** Bentuk nol dipakai sebagai hasil ekspresi. Pembagian dengan nol dibahas di Bab 10.
+- **Kesalahan umum:** Menganggap 3x − 3x sebagai ekspresi yang tidak valid; menghapus nol pada hasil akhir sehingga kehilangan informasi bahwa hasilnya nol.
+- **Keterkaitan:** Penutup Bab 2; dasar Bab 6 (penyederhanaan).
 
 </details>
 
@@ -225,44 +190,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 3: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Menerjemahkan kalimat ke ekspresi aljabar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Menerjemahkan kalimat ke ekspresi aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
+**Fokus bab:** Mengubah frasa berbahasa Indonesia menjadi ekspresi aljabar dengan urutan operand yang tepat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Menerjemahkan kalimat ke ekspresi aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menerjemahkan frasa operasi, frasa perbandingan, persentase, dan kalimat berlapis ke ekspresi dengan satu atau dua variabel.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Menerjemahkan kalimat ke ekspresi aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hanya menerjemahkan ke ekspresi. Kalimat yang memuat tanda kesamaan, misalnya “jumlahnya 20”, diubah menjadi persamaan dan diselesaikan di Buku 02.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
+<summary><strong>A. Kata kunci operasi dan urutannya</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Menerjemahkan kalimat ke ekspresi aljabar” dalam Aljabar dari Nol dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca memetakan kata “jumlah”, “selisih”, “hasil kali”, dan “hasil bagi” ke operasi yang tepat dengan urutan operand yang benar.
+- **Cakupan:** Pemetaan kata ke operator; “selisih a dan b” menjadi a − b, bukan b − a; “hasil bagi a oleh b” menjadi a/b.
+- **Kedalaman:** Latihan pemetaan dengan contoh bertahap.
+- **Notasi:** a + b, a − b, ab, dan a/b dengan a dan b sebagai variabel.
+- **Asumsi dan batas:** Kalimat yang ambigu harus diklarifikasi, dan asumsi yang dipilih dinyatakan secara eksplisit.
+- **Kesalahan umum:** Menulis “selisih a dan b” sebagai b − a; menulis “a dibagi oleh b” sebagai b/a.
+- **Keterkaitan:** Subbab B (frasa berurutan) dan Bab 5 (urutan operasi).
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
+<summary><strong>B. Frasa berurutan: “dikurangi”, “kurang dari”, dan “lebih dari”</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Menerjemahkan kalimat ke ekspresi aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Menerjemahkan kalimat ke ekspresi aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Menerjemahkan kalimat ke ekspresi aljabar” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menerjemahkan “x dikurangi 5”, “5 dikurangi x”, “a kurang dari b”, dan “3 lebih dari x” secara berbeda sesuai urutannya.
+- **Cakupan:** Tiga pola frasa berurutan dengan dua operand; setiap pola diberi pasangan contoh.
+- **Kedalaman:** Tabel pasangan kalimat dan ekspresinya, dibaca langsung sebagai contoh.
+- **Notasi:** “x dikurangi 5” menjadi x − 5; “5 dikurangi x” menjadi 5 − x; “a kurang dari b” menjadi b − a; “3 lebih dari x” menjadi x + 3.
+- **Asumsi dan batas:** Hanya frasa dengan dua operand. Frasa bertingkat dibahas di Subbab E.
+- **Kesalahan umum:** Menganggap “kurang dari” dan “dikurangi” memiliki urutan yang sama; menulis “3 lebih dari x” sebagai 3x.
+- **Keterkaitan:** Subbab A dan Subbab E.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
+<summary><strong>C. Persentase dan perubahan relatif</strong></summary>
 
-**Brief:** Uji “Menerjemahkan kalimat ke ekspresi aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menerjemahkan persentase sebagai pecahan dengan penyebut 100 dan perubahan relatif sebagai faktor pengali.
+- **Cakupan:** “p persen dari n” menjadi (p/100)·n; “naik p persen dari n” menjadi (1 + p/100)·n; “turun p persen dari n” menjadi (1 − p/100)·n.
+- **Kedalaman:** Penurunan singkat dari definisi persen, lalu contoh dengan 15 persen dan 20 persen.
+- **Notasi:** p/100 untuk persen; a : b untuk perbandingan dengan penulisan pecahan a/b bila diperlukan.
+- **Asumsi dan batas:** Persentase selalu dihitung terhadap basis yang disebut dalam soal. Bunga majemuk tidak dibahas.
+- **Kesalahan umum:** Menganggap naik 20 persen lalu turun 20 persen kembali ke nilai awal (hasilnya 0,96 kali nilai awal); menulis 20 persen dari n sebagai 20n.
+- **Keterkaitan:** Bab 15 (model biaya dan diskon).
+
+</details>
+
+<details>
+<summary><strong>D. Kalimat geometri sederhana dan satuan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menerjemahkan uraian bangun datar sederhana menjadi ekspresi dengan satuan yang konsisten.
+- **Cakupan:** Keliling persegi panjang 2(p + l); luas persegi s²; luas persegi panjang p·l; kalimat “lebarnya setengah panjangnya” menjadi l = p/2.
+- **Kedalaman:** Penerjemahan dari uraian verbal. Rumus geometri tidak diturunkan.
+- **Notasi:** p untuk panjang, l untuk lebar, s untuk sisi; satuan (cm, m) ditulis bila diperlukan.
+- **Asumsi dan batas:** Ukuran bernilai positif. Bangun lengkung tidak dibahas.
+- **Kesalahan umum:** Menulis keliling persegi panjang sebagai p + l; mencampur cm dan m dalam satu ekspresi tanpa konversi.
+- **Keterkaitan:** Bab 4 (substitusi) dan Bab 15 (model).
+
+</details>
+
+<details>
+<summary><strong>E. Kalimat berlapis dan tanda kurung yang wajib</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali frasa yang harus dikelompokkan dengan tanda kurung dan menerjemahkannya tanpa mengubah arti.
+- **Cakupan:** “setengah dari jumlah a dan b” menjadi (a + b)/2; “jumlah setengah a dan b” menjadi a/2 + b; “dua kali selisih a dan b” menjadi 2(a − b).
+- **Kedalaman:** Diagnostik kesalahan dengan pasangan kalimat yang mirip tetapi artinya berbeda.
+- **Notasi:** (a + b)/2 dibandingkan dengan a/2 + b; 2(a − b) dibandingkan dengan 2a − b.
+- **Asumsi dan batas:** Kalimat dianggap tidak ambigu. Jika ambigu, penafsiran dinyatakan secara tertulis.
+- **Kesalahan umum:** Menulis “setengah dari jumlah a dan b” sebagai a + b/2.
+- **Keterkaitan:** Bab 5 (tanda kurung) dan Bab 7 (distributif).
 
 </details>
 
@@ -271,44 +271,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 4: Nilai ekspresi dan substitusi variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Nilai ekspresi dan substitusi variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Nilai ekspresi dan substitusi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
+**Fokus bab:** Menghitung nilai ekspresi ketika variabel diganti dengan bilangan, termasuk ekspresi dengan lebih dari satu variabel.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Nilai ekspresi dan substitusi variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menghitung nilai ekspresi, memakai tanda kurung saat substitusi, dan mendeteksi nilai yang membuat ekspresi tidak terdefinisi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Nilai ekspresi dan substitusi variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hanya substitusi dan evaluasi. Mencari nilai variabel dari suatu nilai ekspresi dibahas di Buku 02.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Nilai ekspresi dan substitusi variabel</strong></summary>
+<summary><strong>A. Prosedur substitusi dengan tanda kurung</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Nilai ekspresi dan substitusi variabel” dalam Aljabar dari Nol; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat mengganti variabel dengan bilangan dan menulis hasilnya dengan tanda kurung yang benar.
+- **Cakupan:** Substitusi bilangan positif, negatif, dan pecahan. Contoh: untuk 3x² − x dengan x = −2, hasilnya 3(−2)² − (−2) = 12 + 2 = 14.
+- **Kedalaman:** Langkah demi langkah pada empat contoh, dengan setiap tanda kurung ditulis eksplisit.
+- **Notasi:** E(−2) untuk nilai ekspresi E pada x = −2; (−2)² berbeda dengan −2².
+- **Asumsi dan batas:** Nilai pengganti berasal dari domain yang disebut. Substitusi ke fungsi formal dibahas di Buku 04.
+- **Kesalahan umum:** Menulis (−2)² sebagai −4; menghilangkan tanda kurung saat mengganti x dengan bilangan negatif.
+- **Keterkaitan:** Bab 5 (pangkat dan tanda negatif) dan Subbab B (ekspresi dengan banyak variabel).
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Nilai ekspresi dan substitusi variabel</strong></summary>
+<summary><strong>B. Ekspresi dengan dua atau lebih variabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Nilai ekspresi dan substitusi variabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Nilai ekspresi dan substitusi variabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Nilai ekspresi dan substitusi variabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Nilai ekspresi dan substitusi variabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Nilai ekspresi dan substitusi variabel” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan beberapa variabel sekaligus tanpa melewatkan salah satu variabel.
+- **Cakupan:** Substitusi serentak. Contoh: 2a − 3b untuk a = 4 dan b = −1 menghasilkan 8 + 3 = 11. Contoh lain: a²b untuk a = −3 dan b = 2 menghasilkan 18.
+- **Kedalaman:** Enam kasus latihan, termasuk kasus ketika dua variabel memiliki nilai sama.
+- **Notasi:** E(a, b) untuk ekspresi dengan dua variabel.
+- **Asumsi dan batas:** Setiap variabel menerima tepat satu nilai. Ekspresi yang masih memuat variabel setelah substitusi belum dievaluasi.
+- **Kesalahan umum:** Mengganti hanya satu variabel; menukar nilai a dan b.
+- **Keterkaitan:** Subbab A dan Bab 15 (model dengan lebih dari satu besaran).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Nilai ekspresi dan substitusi variabel</strong></summary>
+<summary><strong>C. Substitusi pada pecahan dan pangkat</strong></summary>
 
-**Brief:** Uji “Nilai ekspresi dan substitusi variabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat mengevaluasi ekspresi berpangkat dan berpecahan, serta memeriksa nilai penyebut sebelum menghitung.
+- **Cakupan:** (x + 1)/(x − 2) untuk x = 5 menghasilkan 6/3 = 2; untuk x = 2 penyebutnya nol sehingga ekspresi tidak terdefinisi.
+- **Kedalaman:** Contoh numerik dengan pemeriksaan penyebut sebelum penyederhanaan.
+- **Notasi:** “tidak terdefinisi” untuk penyebut nol; ≠ untuk tidak sama dengan.
+- **Asumsi dan batas:** Nilai yang membuat penyebut nol dikeluarkan dari domain. Perilaku mendekati nilai terlarang tidak dibahas.
+- **Kesalahan umum:** Menganggap 3/0 bernilai 0; menghitung pecahan dengan penyebut nol tanpa memeriksanya lebih dulu.
+- **Keterkaitan:** Bab 10 (syarat penyebut) dan Bab 12 (pecahan aljabar).
+
+</details>
+
+<details>
+<summary><strong>D. Ekspresi bersarang dan urutan evaluasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan kurung di dalam kurung secara berurutan dari bagian paling dalam.
+- **Cakupan:** Contoh 2(3x − 1) + x untuk x = 2 menghasilkan 2(5) + 2 = 12; penggunaan kurung siku [ ] sebagai tingkat luar.
+- **Kedalaman:** Evaluasi dari dalam ke luar dengan langkah tertulis.
+- **Notasi:** Kurung biasa ( ) dan kurung siku [ ] untuk tingkat bersarang.
+- **Asumsi dan batas:** Hanya evaluasi numerik. Penyederhanaan simbolik dibahas di Bab 6 sampai Bab 9.
+- **Kesalahan umum:** Mengalikan 2 hanya dengan 3 dan melewatkan −1 di dalam kurung.
+- **Keterkaitan:** Bab 5 (urutan operasi) dan Bab 7 (distributif).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: tanda negatif dan penyebut nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menghindari kesalahan saat variabel bernilai negatif atau ketika nilainya membuat penyebut nol.
+- **Cakupan:** −x² untuk x = −3 menghasilkan −9, sedangkan (−x)² menghasilkan 9; 1/(x + 4) untuk x = −4 tidak terdefinisi.
+- **Kedalaman:** Diagnostik dengan kontras dua penulisan yang nilainya berbeda.
+- **Notasi:** −x² berbeda dengan (−x)²; penyebut nol ditandai sebagai tidak terdefinisi.
+- **Asumsi dan batas:** Nilai pengganti ditetapkan sebelum evaluasi. Perilaku limit tidak dibahas.
+- **Kesalahan umum:** Menganggap −x² dan (−x)² sama; menghitung 1/(x + 4) sebagai 0 pada x = −4.
+- **Keterkaitan:** Bab 5 (pangkat) dan Bab 12 (pecahan).
 
 </details>
 
@@ -317,44 +352,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 5: Urutan operasi dan tanda kurung</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Urutan operasi dan tanda kurung” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Urutan operasi dan tanda kurung”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Menentukan urutan evaluasi yang benar dan memakai tanda kurung untuk mengubah urutan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Urutan operasi dan tanda kurung”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat mengevaluasi ekspresi campuran dengan urutan yang benar, menjelaskan fungsi tanda kurung, dan mendeteksi penulisan yang ambigu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Urutan operasi dan tanda kurung” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hanya urutan dan pengelompokan. Penggabungan suku sejenis dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Urutan operasi dan tanda kurung</strong></summary>
+<summary><strong>A. Aturan urutan operasi</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Urutan operasi dan tanda kurung” dalam Aljabar dari Nol. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menerapkan urutan standar: kurung, pangkat, lalu perkalian dan pembagian dari kiri ke kanan, lalu penjumlahan dan pengurangan dari kiri ke kanan.
+- **Cakupan:** Ekspresi campuran numerik dan ekspresi dengan variabel.
+- **Kedalaman:** Penjelasan aturan dengan latihan bertahap. Asal-usul konvensi tidak dibahas.
+- **Notasi:** Langkah ditulis sebagai baris berurutan.
+- **Asumsi dan batas:** Konvensi ini berlaku untuk penulisan standar. Notasi khusus harus dinyatakan secara eksplisit.
+- **Kesalahan umum:** Menganggap perkalian harus selalu dihitung sebelum pembagian. Keduanya setingkat dan dihitung dari kiri ke kanan, sehingga 12 ÷ 3 × 2 = 8, bukan 2.
+- **Keterkaitan:** Subbab B dan C; dasar Bab 4 dan Bab 6.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Urutan operasi dan tanda kurung</strong></summary>
+<summary><strong>B. Mengubah urutan dengan tanda kurung</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Urutan operasi dan tanda kurung” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Urutan operasi dan tanda kurung</strong></summary>
-
-**Brief:** Susun alur metode untuk “Urutan operasi dan tanda kurung”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Urutan operasi dan tanda kurung</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Urutan operasi dan tanda kurung” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menunjukkan bagaimana tanda kurung mengubah hasil, dan memakainya dengan sengaja.
+- **Cakupan:** 2 + 3·4 = 14 dibandingkan (2 + 3)·4 = 20; 8 − (3 + 2) = 3 dibandingkan 8 − 3 + 2 = 7.
+- **Kedalaman:** Contoh berpasangan dengan hasil setiap langkah.
+- **Notasi:** Kurung biasa ( ) untuk pengelompokan; kurung siku [ ] hanya untuk tingkat bersarang.
+- **Asumsi dan batas:** Kurung dihitung paling dulu. Penguraian kurung dibahas di Bab 6 dan Bab 7.
+- **Kesalahan umum:** Menganggap 8 − 3 + 2 sama dengan 8 − (3 + 2).
+- **Keterkaitan:** Subbab C dan Bab 7 (distributif).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Urutan operasi dan tanda kurung</strong></summary>
+<summary><strong>C. Pangkat, tanda negatif, dan urutan</strong></summary>
 
-**Brief:** Uji “Urutan operasi dan tanda kurung” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan −2² dari (−2)², serta menerapkan pangkat sebelum perkalian.
+- **Cakupan:** 3·2² = 12 dibandingkan (3·2)² = 36; −2² = −4 dibandingkan (−2)² = 4; 2 + 3² = 11.
+- **Kedalaman:** Kontras langsung pada lima pasangan contoh.
+- **Notasi:** aⁿ sebagai pangkat dengan basis a; tanda kurung untuk basis negatif.
+- **Asumsi dan batas:** Pangkat bilangan asli. Pangkat nol dan negatif dibahas di Bab 11.
+- **Kesalahan umum:** Menghitung −2² sebagai 4; menghitung (3·2)² sebagai 3·4 = 12.
+- **Keterkaitan:** Bab 4 Subbab E dan Bab 11.
+
+</details>
+
+<details>
+<summary><strong>D. Garis pecahan sebagai pengelompokan pembilang dan penyebut</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca memahami bahwa garis pecahan berfungsi seperti tanda kurung bagi pembilang dan penyebut.
+- **Cakupan:** (a + b)/c berbeda dengan a + b/c; a/(bc) berbeda dengan (a/b)·c; penulisan pecahan yang benar pada penyebut majemuk.
+- **Kedalaman:** Kontras dengan contoh numerik a = 6, b = 3, c = 3: (6 + 3)/3 = 3, sedangkan 6 + 3/3 = 7.
+- **Notasi:** Garis pecahan “/” dan bentuk pecahan; kurung wajib pada penyebut majemuk.
+- **Asumsi dan batas:** Pecahan dianggap sebagai pembagian dua ekspresi. Syarat penyebut nol dibahas di Bab 10 dan Bab 12.
+- **Kesalahan umum:** Menulis a/bc sebagai (a/b)·c; membaca 1/2x tanpa kejelasan apakah yang dimaksud (1/2)x atau 1/(2x).
+- **Keterkaitan:** Bab 10 dan Bab 12.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: penulisan yang ambigu dan klarifikasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali ekspresi yang ambigu dan meminta penulisan yang jelas sebelum menghitung.
+- **Cakupan:** 1/2x; a/b c; kurung yang hilang pada penulisan tangan; penggunaan tanda sama dengan berulang; konvensi “ab” sebagai perkalian.
+- **Kedalaman:** Diagnostik dengan contoh dan langkah klarifikasi. Tidak ada formalisasi tata bahasa.
+- **Notasi:** (1/2)x berbeda dengan 1/(2x); penulisan yang diklarifikasi ditandai dengan kurung.
+- **Asumsi dan batas:** Jika penulisan ambigu, kedua penafsiran ditulis dan satu dipilih secara eksplisit di awal.
+- **Kesalahan umum:** Memilih satu penafsiran tanpa menyatakannya; menganggap satu konvensi berlaku untuk semua konteks.
+- **Keterkaitan:** Subbab D dan Bab 3 Subbab E (kalimat ambigu).
 
 </details>
 
@@ -363,44 +433,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 6: Suku sejenis dan penyederhanaan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Suku sejenis dan penyederhanaan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Suku sejenis dan penyederhanaan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. 
+**Fokus bab:** Menyederhanakan ekspresi dengan menggabungkan suku sejenis dan menguraikan tanda kurung.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Suku sejenis dan penyederhanaan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menggabungkan suku sejenis, menguraikan kurung dengan tanda yang benar, dan menulis hasil dalam bentuk paling sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Suku sejenis dan penyederhanaan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Penyederhanaan ekspresi polinomial satu atau dua variabel. Faktorisasi sistematis dibahas di Buku 03.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Suku sejenis dan penyederhanaan</strong></summary>
+<summary><strong>A. Syarat suku sejenis</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Suku sejenis dan penyederhanaan” dalam Aljabar dari Nol, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan kapan dua suku sejenis, yaitu ketika bagian variabel dan pangkatnya sama.
+- **Cakupan:** 3x dan 5x sejenis; 3x dan 3x² tidak sejenis; 2xy dan 5yx sejenis; 4a dan 4b tidak sejenis.
+- **Kedalaman:** Klasifikasi pasangan suku. Urutan penulisan variabel dalam hasil kali tidak mengubah jenis suku.
+- **Notasi:** Bagian variabel dibandingkan sebagai himpunan huruf beserta pangkatnya, misalnya x², xy.
+- **Asumsi dan batas:** Dua konstanta selalu dianggap sejenis satu sama lain.
+- **Kesalahan umum:** Menganggap x dan x² sejenis; menganggap 2xy dan 5yx tidak sejenis karena urutan huruf berbeda.
+- **Keterkaitan:** Subbab B dan Bab 2 Subbab B.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Suku sejenis dan penyederhanaan</strong></summary>
+<summary><strong>B. Menggabungkan koefisien suku sejenis</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Suku sejenis dan penyederhanaan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Suku sejenis dan penyederhanaan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Suku sejenis dan penyederhanaan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Suku sejenis dan penyederhanaan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Suku sejenis dan penyederhanaan” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menjumlahkan koefisien suku sejenis dan mempertahankan bagian variabelnya.
+- **Cakupan:** 3x + 5x − 2x = 6x; 4a² − a² + 7 = 3a² + 7; (1/2)x + (3/4)x = (5/4)x.
+- **Kedalaman:** Latihan bertahap dengan koefisien bulat dan koefisien pecahan.
+- **Notasi:** Koefisien digabung, sedangkan bagian variabel tetap.
+- **Asumsi dan batas:** Hanya suku sejenis yang digabung. Suku tidak sejenis dibiarkan terpisah.
+- **Kesalahan umum:** Menjumlahkan pangkat variabel, misalnya x² + x³ = x⁵; menjumlahkan konstanta dengan suku bervariabel.
+- **Keterkaitan:** Subbab A dan Subbab D; Bab 8 (penjumlahan bentuk aljabar).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Suku sejenis dan penyederhanaan</strong></summary>
+<summary><strong>C. Menguraikan tanda kurung dalam penyederhanaan</strong></summary>
 
-**Brief:** Uji “Suku sejenis dan penyederhanaan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menguraikan kurung yang didahului tanda plus atau minus, lalu menyederhanakan hasilnya.
+- **Cakupan:** 2(x − 3) − (x + 1) = 2x − 6 − x − 1 = x − 7; −(a − b) = −a + b.
+- **Kedalaman:** Langkah tertulis pada empat contoh, dengan penekanan pada tanda.
+- **Notasi:** Tanda di depan kurung dikalikan ke setiap suku di dalam kurung.
+- **Asumsi dan batas:** Kurung dibuka sebelum suku digabung. Kurung bersarang dibahas di Subbab D.
+- **Kesalahan umum:** Menulis −(x − 3) sebagai −x − 3; lupa mengubah tanda suku kedua dalam kurung yang didahului minus.
+- **Keterkaitan:** Bab 5 (urutan operasi) dan Bab 7 (distributif).
+
+</details>
+
+<details>
+<summary><strong>D. Penyederhanaan ekspresi berlapis</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan ekspresi dengan kurung bersarang secara bertahap dari bagian paling dalam.
+- **Cakupan:** 3[2(x + 1) − (x − 4)] = 3[2x + 2 − x + 4] = 3(x + 6) = 3x + 18, dan contoh berlapis lain.
+- **Kedalaman:** Tiga kasus berlapis dengan setiap tahap ditulis.
+- **Notasi:** Kurung siku [ ] sebagai tingkat luar; setiap tahap ditandai dengan tanda sama dengan.
+- **Asumsi dan batas:** Setiap tahap harus setara dengan ekspresi sebelumnya.
+- **Kesalahan umum:** Mengalikan 3 hanya ke suku pertama di dalam kurung siku.
+- **Keterkaitan:** Subbab C dan Bab 7.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: penjumlahan keliru dan hasil nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali kesalahan penjumlahan yang umum dan menerima hasil nol sebagai hasil yang sah.
+- **Cakupan:** x + x² tidak dapat digabung; 5x − 5x = 0; pengecekan hasil setelah penggabungan.
+- **Kedalaman:** Diagnostik dengan pasangan penyederhanaan yang salah dan yang benar.
+- **Notasi:** x + x² tetap dua suku; 0 sebagai hasil penjumlahan suku yang saling meniadakan.
+- **Asumsi dan batas:** Tidak ada suku yang digabung berdasarkan nilai variabel tertentu.
+- **Kesalahan umum:** Menulis x + x² = 2x²; menganggap hasil nol berarti ekspresi telah hilang.
+- **Keterkaitan:** Subbab A dan Bab 2 Subbab E.
 
 </details>
 
@@ -409,90 +514,160 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 7: Sifat komutatif, asosiatif, dan distributif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sifat komutatif, asosiatif, dan distributif” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Sifat komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Sifat operasi yang mengizinkan penyusunan ulang, pengelompokan, dan penguraian ekspresi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Sifat komutatif, asosiatif, dan distributif”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menerapkan sifat komutatif, asosiatif, dan distributif dengan benar, serta mengenali operasi yang tidak memiliki sifat tersebut.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sifat komutatif, asosiatif, dan distributif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sifat operasi pada bilangan real. Struktur abstrak (grup dan gelanggang) dibahas di Buku 11 dan Buku 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sifat komutatif, asosiatif, dan distributif</strong></summary>
+<summary><strong>A. Komutatif dan asosiatif pada penjumlahan dan perkalian</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Sifat komutatif, asosiatif, dan distributif” dalam Aljabar dari Nol.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menata ulang suku dan faktor untuk mempermudah hitungan tanpa mengubah nilai.
+- **Cakupan:** a + b = b + a; ab = ba; (a + b) + c = a + (b + c); contoh hitungan 17 + 48 + 3 dengan pengelompokan yang tepat.
+- **Kedalaman:** Pernyataan sifat disertai empat contoh. Pembuktian dari aksioma tidak dibahas.
+- **Notasi:** a, b, dan c sebagai bilangan real; tanda kurung menunjukkan pengelompokan.
+- **Asumsi dan batas:** Sifat ini berlaku pada penjumlahan dan perkalian. Pengurangan dan pembagian tidak memiliki sifat tersebut.
+- **Kesalahan umum:** Menganggap a − b = b − a; menganggap (a − b) − c = a − (b − c).
+- **Keterkaitan:** Subbab B dan Bab 6.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sifat komutatif, asosiatif, dan distributif</strong></summary>
+<summary><strong>B. Sifat distributif perkalian terhadap penjumlahan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sifat komutatif, asosiatif, dan distributif” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Sifat komutatif, asosiatif, dan distributif</strong></summary>
-
-**Brief:** Susun alur metode untuk “Sifat komutatif, asosiatif, dan distributif”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sifat komutatif, asosiatif, dan distributif</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Sifat komutatif, asosiatif, dan distributif” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menguraikan perkalian terhadap jumlah atau selisih.
+- **Cakupan:** a(b + c) = ab + ac; a(b − c) = ab − ac; penerapan pada hitungan 6 × 19 = 6(20 − 1) = 114.
+- **Kedalaman:** Penjelasan dengan persegi panjang yang dibagi dua bagian, lalu latihan numerik.
+- **Notasi:** a(b + c) dan ab + ac.
+- **Asumsi dan batas:** Berlaku pada bilangan real. Sifat ini tidak berlaku bagi pemangkatan terhadap penjumlahan (Subbab E).
+- **Kesalahan umum:** Menulis a(b + c) sebagai ab + c; lupa mengalikan suku kedua dalam kurung.
+- **Keterkaitan:** Subbab C dan Bab 9 (perkalian bentuk aljabar).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sifat komutatif, asosiatif, dan distributif</strong></summary>
+<summary><strong>C. Faktorisasi sederhana sebagai kebalikan distributif</strong></summary>
 
-**Brief:** Uji “Sifat komutatif, asosiatif, dan distributif” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis ab + ac sebagai a(b + c) dengan mengeluarkan faktor persekutuan dari semua suku.
+- **Cakupan:** 6x + 9 = 3(2x + 3); 4a²b − 2ab = 2ab(2a − 1); pemilihan faktor persekutuan terbesar pada koefisien dan variabel.
+- **Kedalaman:** Latihan dengan pemeriksaan hasil melalui distributif kembali.
+- **Notasi:** a(b + c) sebagai bentuk hasil faktorisasi.
+- **Asumsi dan batas:** Hanya faktor persekutuan berbentuk monomial. Faktorisasi polinomial lanjut dibahas di Buku 03.
+- **Kesalahan umum:** Mengeluarkan faktor dari suku pertama saja, misalnya menulis 6x + 9 = 3(2x) + 9.
+- **Keterkaitan:** Bab 10 (pembagian) dan Bab 12 (penyederhanaan pecahan).
+
+</details>
+
+<details>
+<summary><strong>D. Distributif untuk perhitungan dan penyederhanaan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca memakai distributif untuk menyederhanakan hitungan numerik dan ekspresi campuran.
+- **Cakupan:** 98 × 5 = (100 − 2) × 5 = 490; 3(x + 4) − 2(x − 1) = x + 14.
+- **Kedalaman:** Strategi hitungan dengan pemeriksaan hasil memakai cara kedua.
+- **Notasi:** Penguraian bertahap dengan tanda sama dengan pada setiap langkah.
+- **Asumsi dan batas:** Metode dipakai untuk hitungan eksak. Pembulatan tidak dibahas.
+- **Kesalahan umum:** Menguraikan 3(x + 4) menjadi 3x + 4; mengabaikan tanda minus saat menguraikan −2(x − 1).
+- **Keterkaitan:** Bab 6 Subbab C dan Bab 9.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: distributif yang tidak berlaku</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali pasangan operasi yang tidak memenuhi sifat distributif.
+- **Cakupan:** (a + b)² ≠ a² + b²; a/(b + c) ≠ a/b + a/c; a − (b + c) ≠ a − b + c.
+- **Kedalaman:** Kontra contoh numerik. Dengan a = b = 1, (a + b)² = 4, sedangkan a² + b² = 2.
+- **Notasi:** ≠ untuk tidak sama dengan.
+- **Asumsi dan batas:** Satu kontra contoh cukup untuk membantah sebuah kesamaan umum. Kesamaan yang benar dibahas di Bab 9 dan Bab 13.
+- **Kesalahan umum:** Menganggap (a + b)² = a² + b²; menganggap 1/(a + b) = 1/a + 1/b.
+- **Keterkaitan:** Bab 9 (pola kuadrat), Bab 10 (pembagian), dan Bab 13 (identitas).
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
+<summary><strong>Bab 8: Penjumlahan dan pengurangan bentuk aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi penjumlahan dan pengurangan bentuk aljabar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Operasi penjumlahan dan pengurangan bentuk aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Menjumlahkan dan mengurangi polinomial sederhana, termasuk ekspresi dengan dua variabel dan koefisien pecahan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Operasi penjumlahan dan pengurangan bentuk aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menulis hasil penjumlahan dan pengurangan dalam bentuk suku sejenis yang sudah digabung, dengan tanda yang benar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Operasi penjumlahan dan pengurangan bentuk aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Penjumlahan dan pengurangan saja. Perkalian polinomial dibahas di Bab 9.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
+<summary><strong>A. Penjumlahan polinomial satu variabel</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Operasi penjumlahan dan pengurangan bentuk aljabar” pada Aljabar dari Nol.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menjumlahkan dua atau tiga polinomial satu variabel dengan mengelompokkan suku sejenis.
+- **Cakupan:** (3x² + 2x − 1) + (x² − 5x + 4) = 4x² − 3x + 3; penulisan hasil dari pangkat tertinggi ke terendah.
+- **Kedalaman:** Latihan dengan penataan koefisien berurutan per pangkat.
+- **Notasi:** Suku ditulis berurutan dari pangkat tertinggi ke terendah.
+- **Asumsi dan batas:** Pangkat bilangan bulat tak negatif saja.
+- **Kesalahan umum:** Lupa mengubah tanda suku yang dikurangi; menjumlahkan koefisien dari pangkat yang berbeda.
+- **Keterkaitan:** Subbab B dan Bab 6.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
+<summary><strong>B. Pengurangan dan tanda distributif</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Operasi penjumlahan dan pengurangan bentuk aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Operasi penjumlahan dan pengurangan bentuk aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Operasi penjumlahan dan pengurangan bentuk aljabar” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat mengurangi polinomial dengan mengubah tanda setiap suku pengurang.
+- **Cakupan:** (5a − 2b) − (3a − 4b) = 2a + 2b; −(x² − x + 1) = −x² + x − 1.
+- **Kedalaman:** Penjelasan bahwa tanda minus di depan kurung berarti pengalian dengan −1, dengan empat contoh.
+- **Notasi:** Tanda negatif di depan kurung sebagai koefisien −1.
+- **Asumsi dan batas:** Hasil ditulis dalam bentuk tersederhana setelah penggabungan.
+- **Kesalahan umum:** Mengubah tanda hanya pada suku pertama di dalam kurung yang dikurangi.
+- **Keterkaitan:** Bab 6 Subbab C dan Bab 7 Subbab B.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Operasi penjumlahan dan pengurangan bentuk aljabar</strong></summary>
+<summary><strong>C. Penjumlahan dan pengurangan dengan dua variabel</strong></summary>
 
-**Brief:** Uji “Operasi penjumlahan dan pengurangan bentuk aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menggabungkan suku sejenis pada ekspresi dengan dua variabel.
+- **Cakupan:** (2a + 3b) + (a − 5b) = 3a − 2b; (4xy − x) − (xy + 2x) = 3xy − 3x.
+- **Kedalaman:** Latihan pengelompokan suku berdasarkan bagian variabelnya.
+- **Notasi:** Suku xy dan yx dianggap sejenis; suku x dan xy tidak sejenis.
+- **Asumsi dan batas:** Tanpa substitusi nilai. Substitusi dibahas di Bab 4.
+- **Kesalahan umum:** Menggabungkan xy dengan x sebagai satu suku.
+- **Keterkaitan:** Subbab A dan Bab 2 Subbab A.
+
+</details>
+
+<details>
+<summary><strong>D. Kombinasi suku dengan koefisien pecahan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjumlahkan suku sejenis yang koefisiennya berupa pecahan.
+- **Cakupan:** (1/2)x + (3/4)x = (5/4)x; (2/3)a − (1/6)a = (1/2)a.
+- **Kedalaman:** Latihan dengan penyebut persekutuan terkecil yang ditentukan secara eksplisit.
+- **Notasi:** Koefisien pecahan ditulis sebagai (p/q)·variabel.
+- **Asumsi dan batas:** Pecahan hanya pada koefisien, bukan pada variabel. Pecahan aljabar dibahas di Bab 12.
+- **Kesalahan umum:** Menjumlahkan penyebut, misalnya menulis (1/2)x + (3/4)x = (4/6)x.
+- **Keterkaitan:** Bab 12 Subbab C (penjumlahan pecahan aljabar).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: suku tidak sejenis yang tampak mirip</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali suku yang tampak bisa digabung tetapi tidak sejenis.
+- **Cakupan:** x + 1/x tidak dapat digabung; x² + x tidak dapat digabung; contoh dengan variabel yang berbeda.
+- **Kedalaman:** Diagnostik kesalahan dengan kontra contoh x = 2: 2 + 1/2 = 5/2, sedangkan 1/(2x) = 1/4.
+- **Notasi:** Ekspresi tetap dalam bentuk jumlah bila suku tidak sejenis.
+- **Asumsi dan batas:** Penggabungan hanya dilakukan untuk suku sejenis. Pecahan aljabar dibahas di Bab 12.
+- **Kesalahan umum:** Menulis x + 1/x sebagai 1/(2x).
+- **Keterkaitan:** Bab 6 Subbab E dan Bab 12 Subbab C.
 
 </details>
 
@@ -501,44 +676,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 9: Perkalian bentuk aljabar sederhana</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian bentuk aljabar sederhana” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Perkalian bentuk aljabar sederhana”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Mengalikan monomial, binomial, dan pola kuadrat serta selisih kuadrat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Perkalian bentuk aljabar sederhana”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat mengalikan monomial dengan monomial, binomial dengan binomial, dan mengenali pola (a + b)², (a − b)², dan (a + b)(a − b) dengan benar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian bentuk aljabar sederhana” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Perkalian polinomial berderajat rendah. Pembagian dibahas di Bab 10, dan faktorisasi lanjut di Buku 03.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perkalian bentuk aljabar sederhana</strong></summary>
+<summary><strong>A. Perkalian monomial dengan monomial</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Perkalian bentuk aljabar sederhana” dalam Aljabar dari Nol dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat mengalikan koefisien dan menjumlahkan pangkat variabel yang sama.
+- **Cakupan:** (3x)(4x²) = 12x³; (−2a³b)(5ab²) = −10a⁴b³; perkalian dengan variabel yang berbeda, misalnya (2a)(3b) = 6ab.
+- **Kedalaman:** Aturan pangkat untuk basis sama, diturunkan dari definisi pangkat sebagai perkalian berulang, dengan latihan bertingkat.
+- **Notasi:** aᵐ · aⁿ = aᵐ⁺ⁿ untuk m dan n bilangan asli.
+- **Asumsi dan batas:** Hanya pangkat bilangan asli di subbab ini. Pangkat nol dan negatif dibahas di Bab 11.
+- **Kesalahan umum:** Menulis x² · x³ = x⁶; menulis (2a)(3b) sebagai 5ab.
+- **Keterkaitan:** Bab 11 (aturan pangkat) dan Bab 8 (penjumlahan).
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perkalian bentuk aljabar sederhana</strong></summary>
+<summary><strong>B. Perkalian monomial dengan polinomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perkalian bentuk aljabar sederhana” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perkalian bentuk aljabar sederhana</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perkalian bentuk aljabar sederhana”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perkalian bentuk aljabar sederhana</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perkalian bentuk aljabar sederhana” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menerapkan distributif untuk mengalikan monomial dengan polinomial.
+- **Cakupan:** 2x(3x² − x + 4) = 6x³ − 2x² + 8x; −3a(2a − 5b) = −6a² + 15ab.
+- **Kedalaman:** Latihan langkah demi langkah dengan pemeriksaan tanda pada setiap suku.
+- **Notasi:** Hasil ditulis dalam urutan pangkat menurun.
+- **Asumsi dan batas:** Monomial dan polinomial pada bilangan real. Perkalian dua binomial dibahas di Subbab C.
+- **Kesalahan umum:** Hanya mengalikan suku pertama; salah tanda pada hasil kali dua suku negatif, misalnya menulis (−3a)(−5b) = −15ab; hasil yang benar adalah +15ab.
+- **Keterkaitan:** Bab 7 Subbab B.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perkalian bentuk aljabar sederhana</strong></summary>
+<summary><strong>C. Perkalian dua binomial</strong></summary>
 
-**Brief:** Uji “Perkalian bentuk aljabar sederhana” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat mengalikan dua binomial dan menggabungkan suku sejenis hasilnya.
+- **Cakupan:** (x + 2)(x + 3) = x² + 5x + 6; (2x − 1)(x + 4) = 2x² + 7x − 4.
+- **Kedalaman:** Penguraian suku demi suku dengan distributif, dengan urutan pertama, luar, dalam, terakhir sebagai alat bantu ingatan.
+- **Notasi:** (p + q)(r + s) dan hasil dalam bentuk polinomial standar.
+- **Asumsi dan batas:** Hanya binomial linear. Perkalian lebih dari dua faktor hanya muncul sebagai latihan lanjutan.
+- **Kesalahan umum:** Menulis (x + 2)(x + 3) = x² + 6; melewatkan suku silang 2x dan 3x.
+- **Keterkaitan:** Subbab B dan Subbab D; Bab 12 (pecahan dengan penyebut binomial).
+
+</details>
+
+<details>
+<summary><strong>D. Pola kuadrat dan selisih kuadrat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dan memakai pola (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², dan (a + b)(a − b) = a² − b².
+- **Cakupan:** (x + 5)² = x² + 10x + 25; (2x − 3)² = 4x² − 12x + 9; (x + 4)(x − 4) = x² − 16.
+- **Kedalaman:** Penurunan pola dari distributif, disertai verifikasi numerik dan contoh hitungan cepat.
+- **Notasi:** a², 2ab, dan b² sebagai komponen pola.
+- **Asumsi dan batas:** Pola berlaku pada bilangan real. Pola pangkat tiga tidak dibahas dalam buku ini.
+- **Kesalahan umum:** Menulis (a + b)² = a² + b²; melupakan suku 2ab atau salah tanda pada suku tengah.
+- **Keterkaitan:** Subbab C; Bab 7 Subbab E; Bab 10 Subbab D (pembalikan pola untuk penyederhanaan).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pemeriksaan hasil perkalian</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa hasil perkalian dengan substitusi nilai uji.
+- **Cakupan:** Substitusi x = 1 dan x = 0 ke ekspresi asal dan ke hasil; pemeriksaan tanda dan derajat hasil.
+- **Kedalaman:** Prosedur pemeriksaan lima langkah dengan contoh. Kontra contoh untuk pola yang salah diberikan.
+- **Notasi:** Nilai uji ditulis eksplisit, misalnya x = 1.
+- **Asumsi dan batas:** Satu nilai uji tidak membuktikan identitas. Pembuktian memerlukan penjabaran atau minimal dua nilai uji yang dijelaskan (Bab 13).
+- **Kesalahan umum:** Menganggap satu uji yang cocok membuktikan hasil benar; lupa membandingkan derajat hasil dengan jumlah derajat kedua faktor.
+- **Keterkaitan:** Bab 13 Subbab B dan Bab 4.
 
 </details>
 
@@ -547,90 +757,160 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 10: Pembagian bentuk aljabar dan syaratnya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembagian bentuk aljabar dan syaratnya” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian bentuk aljabar dan syaratnya”. 
+**Fokus bab:** Membagi monomial dan polinomial sederhana serta menyederhanakan pecahan dengan faktor persekutuan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian bentuk aljabar dan syaratnya”.
+**Capaian bab:** Pembaca dapat membagi monomial dengan monomial, polinomial dengan monomial, menulis syarat penyebut tidak nol, dan membatalkan faktor dengan benar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pembagian bentuk aljabar dan syaratnya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembagian polinomial dengan polinomial berderajat lebih tinggi dibahas di Buku 03.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pembagian bentuk aljabar dan syaratnya</strong></summary>
+<summary><strong>A. Pembagian monomial oleh monomial</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Pembagian bentuk aljabar dan syaratnya” dalam Aljabar dari Nol; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat membagi koefisien dan mengurangi pangkat variabel yang sama.
+- **Cakupan:** 12x³ ÷ 4x = 3x²; 18a²b ÷ (−6ab) = −3a; pembagian ketika pangkat pembilang tidak lebih kecil daripada penyebut.
+- **Kedalaman:** Aturan aᵐ ÷ aⁿ = aᵐ⁻ⁿ untuk m ≥ n dengan syarat a ≠ 0, diturunkan dari pembagian bilangan bulat.
+- **Notasi:** Pembagian ditulis sebagai pecahan, misalnya 12x³/(4x).
+- **Asumsi dan batas:** Penyebut tidak nol. Pangkat negatif sebagai hasil pembagian diperkenalkan di Bab 11.
+- **Kesalahan umum:** Mengurangi koefisien (12 ÷ 4 dihitung sebagai 12 − 4); mengurangi pangkat dengan arah yang salah.
+- **Keterkaitan:** Bab 9 Subbab A dan Bab 11.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pembagian bentuk aljabar dan syaratnya</strong></summary>
+<summary><strong>B. Pembagian polinomial oleh monomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pembagian bentuk aljabar dan syaratnya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pembagian bentuk aljabar dan syaratnya</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pembagian bentuk aljabar dan syaratnya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pembagian bentuk aljabar dan syaratnya</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pembagian bentuk aljabar dan syaratnya” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca membagi setiap suku polinomial dengan monomial penyebut, lalu memeriksa hasilnya.
+- **Cakupan:** (6x³ − 9x² + 3x) ÷ 3x = 2x² − 3x + 1 untuk x ≠ 0; (4a²b + 8ab²) ÷ 2ab = 2a + 4b untuk a ≠ 0 dan b ≠ 0.
+- **Kedalaman:** Pembagian suku demi suku dengan verifikasi melalui perkalian balik.
+- **Notasi:** Hasil bagi ditulis suku demi suku.
+- **Asumsi dan batas:** Penyebut monomial tidak nol. Pembagian polinomial dengan polinomial dibahas di Buku 03.
+- **Kesalahan umum:** Membagi hanya suku pertama; menulis hasil tanpa memeriksa perkalian balik.
+- **Keterkaitan:** Subbab A dan Bab 7 Subbab C.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pembagian bentuk aljabar dan syaratnya</strong></summary>
+<summary><strong>C. Syarat penyebut tidak nol dan domain pecahan</strong></summary>
 
-**Brief:** Uji “Pembagian bentuk aljabar dan syaratnya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan nilai yang dikecualikan dari sebuah pecahan aljabar.
+- **Cakupan:** (x + 2)/(x − 5) memiliki syarat x ≠ 5; 3/(x² + 1) tidak memiliki pengecualian pada bilangan real.
+- **Kedalaman:** Penentuan domain dari penyebut dengan penyelesaian sederhana untuk penyebut nol.
+- **Notasi:** x ≠ 5; domain dinyatakan sebagai bilangan real kecuali 5.
+- **Asumsi dan batas:** Domain dalam bilangan real. Penentuan akar polinomial berderajat tinggi dibahas di Buku 03.
+- **Kesalahan umum:** Menganggap domain tidak berubah setelah pembatalan; menulis x ≠ 0 untuk penyebut (x − 5).
+- **Keterkaitan:** Bab 4 Subbab C, Subbab D, dan Bab 12.
+
+</details>
+
+<details>
+<summary><strong>D. Penyederhanaan pecahan dengan faktor persekutuan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memfaktorkan pembilang dan penyebut, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
+- **Cakupan:** (2x² + 4x)/(2x) = x + 2 untuk x ≠ 0; (x² − 9)/(x − 3) = x + 3 untuk x ≠ 3, dengan pola selisih kuadrat dari Bab 9 Subbab D.
+- **Kedalaman:** Penjelasan bahwa pembatalan hanya berlaku pada faktor perkalian, dengan contoh bertahap.
+- **Notasi:** Syarat domain ditulis bersama hasil akhir.
+- **Asumsi dan batas:** Yang dibatalkan harus faktor, bukan suku. Nilai pengecualian tetap dicatat walaupun sudah hilang dari hasil.
+- **Kesalahan umum:** Membatalkan suku secara individual, misalnya (x + 2)/x menjadi 2.
+- **Keterkaitan:** Subbab C dan Bab 12 Subbab A.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pembatalan yang tidak sah</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali pembatalan yang tidak sah dan menolaknya.
+- **Cakupan:** (x + 3)/(x + 5) ≠ 3/5; (a + b)/(a + c) ≠ b/c; (2 + x)/2 ≠ x.
+- **Kedalaman:** Kontra contoh numerik. Untuk x = 1, (1 + 3)/(1 + 5) = 2/3, sedangkan 3/5 bukan nilai itu.
+- **Notasi:** ≠ untuk tidak sama dengan.
+- **Asumsi dan batas:** Pembatalan hanya berlaku pada faktor. Pada suku, tidak ada pembatalan.
+- **Kesalahan umum:** Mencoret a pada (a + b)/(a + c) menjadi b/c; mencoret 2 pada (2 + x)/2 menjadi x.
+- **Keterkaitan:** Subbab D dan Bab 13 Subbab D.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
+<summary><strong>Bab 11: Pangkat bilangan bulat dan aturan eksponen dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pangkat bilangan dan aturan eksponen dasar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pangkat bilangan dan aturan eksponen dasar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Eksponen bilangan bulat dengan aturan perkalian, pembagian, pangkat dari pangkat, serta pangkat nol dan negatif.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pangkat bilangan dan aturan eksponen dasar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menyederhanakan ekspresi berpangkat bilangan bulat dengan basis sama atau berbeda, dan menghindari kesalahan umum pada penjumlahan pangkat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pangkat bilangan dan aturan eksponen dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pangkat bilangan bulat. Pangkat pecahan dan akar tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
+<summary><strong>A. Pangkat sebagai perkalian berulang</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Pangkat bilangan dan aturan eksponen dasar” dalam Aljabar dari Nol. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat membaca aⁿ sebagai perkalian a sebanyak n kali, dan membedakan basis dari eksponen.
+- **Cakupan:** 2⁵ = 32; (−3)³ = −27; −3² = −9 karena pangkat dihitung sebelum tanda minus.
+- **Kedalaman:** Definisi dan contoh, dengan hubungan pada luas (sisi²) dan volume (sisi³) bangun sederhana.
+- **Notasi:** aⁿ dengan a sebagai basis dan n sebagai eksponen; tanda kurung untuk basis negatif.
+- **Asumsi dan batas:** n bilangan asli pada subbab ini.
+- **Kesalahan umum:** Menulis 2³ = 6; membaca (−3)² sebagai −9.
+- **Keterkaitan:** Bab 5 Subbab C dan Subbab B.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
+<summary><strong>B. Perkalian dan pembagian dengan basis sama</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pangkat bilangan dan aturan eksponen dasar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pangkat bilangan dan aturan eksponen dasar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pangkat bilangan dan aturan eksponen dasar” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menerapkan aᵐ · aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ dengan a ≠ 0 untuk pembagian.
+- **Cakupan:** x⁴ · x³ = x⁷; y⁸ ÷ y³ = y⁵; 5⁶ ÷ 5² = 5⁴ = 625.
+- **Kedalaman:** Penjelasan aturan dengan perkalian berulang sebagai dasar pembuktian untuk bilangan asli.
+- **Notasi:** aᵐ⁺ⁿ dan aᵐ⁻ⁿ.
+- **Asumsi dan batas:** Basis harus sama. Hasil pembagian dengan pangkat yang lebih kecil di penyebut dibahas di Subbab C.
+- **Kesalahan umum:** Menjumlahkan eksponen pada basis berbeda, misalnya 2³ · 3² = 6⁵; mengalikan eksponen ketika seharusnya menjumlahkannya.
+- **Keterkaitan:** Bab 9 Subbab A dan Subbab C.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pangkat bilangan dan aturan eksponen dasar</strong></summary>
+<summary><strong>C. Pangkat nol dan pangkat negatif</strong></summary>
 
-**Brief:** Uji “Pangkat bilangan dan aturan eksponen dasar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca memahami a⁰ = 1 dan a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
+- **Cakupan:** 7⁰ = 1; x⁻² = 1/x²; 2⁻³ = 1/8; x³ ÷ x⁵ = x⁻².
+- **Kedalaman:** Penurunan dari aturan pembagian, yaitu aᵐ ÷ aᵐ = a⁰ dan a⁰ ÷ aⁿ = a⁻ⁿ.
+- **Notasi:** a ≠ 0 sebagai syarat; a⁻ⁿ sebagai pangkat negatif.
+- **Asumsi dan batas:** Basis tidak nol. Kasus 0⁰ tidak dibahas dan tidak dibakukan dalam buku ini.
+- **Kesalahan umum:** Menganggap x⁰ = 0; menulis x⁻² = −x².
+- **Keterkaitan:** Subbab B dan Bab 4 Subbab C (syarat penyebut nol).
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat dari perkalian, pembagian, dan pangkat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan (ab)ⁿ = aⁿbⁿ, (a/b)ⁿ = aⁿ/bⁿ untuk b ≠ 0, dan (aᵐ)ⁿ = aᵐⁿ.
+- **Cakupan:** (2x)³ = 8x³; (x²)⁴ = x⁸; (3/y)² = 9/y² untuk y ≠ 0.
+- **Kedalaman:** Penurunan dengan contoh bilangan dan pembuktian satu kasus untuk pangkat bilangan asli.
+- **Notasi:** (ab)ⁿ, (aᵐ)ⁿ, dan (a/b)ⁿ.
+- **Asumsi dan batas:** Pembagian memerlukan b ≠ 0.
+- **Kesalahan umum:** Menulis (2x)³ = 2x³; menulis (x²)³ = x⁵.
+- **Keterkaitan:** Subbab B dan Bab 9 Subbab A.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: penjumlahan pangkat yang tidak sah</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca menolak penyederhanaan pangkat yang tidak sah pada penjumlahan dan memahami arti pangkat negatif.
+- **Cakupan:** (a + b)ⁿ ≠ aⁿ + bⁿ; 2³ + 2² = 12, sedangkan 2⁵ = 32; x² + x² = 2x², bukan x⁴; 2⁻¹ = 1/2.
+- **Kedalaman:** Kontra contoh numerik dan alasan berdasarkan definisi pangkat sebagai perkalian.
+- **Notasi:** 2⁻¹ = 1/2.
+- **Asumsi dan batas:** Aturan pangkat hanya untuk perkalian, pembagian, dan pangkat dari pangkat.
+- **Kesalahan umum:** Menulis (a + b)² = a² + b²; menulis 2⁻¹ = −2.
+- **Keterkaitan:** Bab 9 Subbab D dan Bab 13.
 
 </details>
 
@@ -639,44 +919,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 12: Pecahan aljabar elementer</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pecahan aljabar elementer” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pecahan aljabar elementer”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Menyederhanakan dan mengoperasikan pecahan aljabar dengan syarat domain yang jelas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pecahan aljabar elementer”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat mengalikan, membagi, menjumlahkan, dan menyederhanakan pecahan aljabar sederhana, serta menyebut syarat setiap penyebut.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pecahan aljabar elementer” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pecahan dengan penyebut polinomial berderajat tinggi dan dekomposisi pecahan parsial dibahas di Buku 03.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pecahan aljabar elementer</strong></summary>
+<summary><strong>A. Menyederhanakan pecahan dengan faktor persekutuan</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Pecahan aljabar elementer” dalam Aljabar dari Nol, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan pembilang dan penyebut sederhana, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
+- **Cakupan:** (x² + 3x)/(x² − x) = (x + 3)/(x − 1) untuk x ≠ 0 dan x ≠ 1; (6a²b)/(9ab²) = 2a/(3b) untuk a ≠ 0 dan b ≠ 0.
+- **Kedalaman:** Langkah faktorisasi, pembatalan, dan pencatatan domain.
+- **Notasi:** Syarat domain ditulis eksplisit bersama hasil.
+- **Asumsi dan batas:** Pembatalan hanya pada faktor. Domain asal tetap dicatat walaupun sudah hilang dari hasil.
+- **Kesalahan umum:** Membatalkan x pada x² + 3x tanpa memfaktorkan; melupakan syarat x ≠ 0.
+- **Keterkaitan:** Bab 10 Subbab D.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pecahan aljabar elementer</strong></summary>
+<summary><strong>B. Perkalian dan pembagian pecahan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pecahan aljabar elementer” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pecahan aljabar elementer</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pecahan aljabar elementer”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pecahan aljabar elementer</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pecahan aljabar elementer” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca mengalikan pembilang dengan pembilang dan penyebut dengan penyebut, serta membagi dengan mengalikan kebalikan pembagi.
+- **Cakupan:** (a/b)(c/d) = ac/(bd); (x/2) ÷ (y/3) = 3x/(2y); syarat b, d, dan y tidak nol.
+- **Kedalaman:** Penjelasan singkat bahwa pembagian pecahan adalah perkalian dengan kebalikannya, lalu latihan dengan pembatalan awal.
+- **Notasi:** (a/b)·(c/d) dan kebalikan d/c.
+- **Asumsi dan batas:** Setiap penyebut dan pembagi tidak nol.
+- **Kesalahan umum:** Mengalikan pembilang dengan penyebut; membagi tanpa membalik pembagi.
+- **Keterkaitan:** Subbab A dan Subbab C.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pecahan aljabar elementer</strong></summary>
+<summary><strong>C. Penjumlahan dan pengurangan pecahan dengan penyebut berbeda</strong></summary>
 
-**Brief:** Uji “Pecahan aljabar elementer” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menyamakan penyebut dengan kelipatan persekutuan, lalu menjumlahkan pembilangnya.
+- **Cakupan:** 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) untuk x ≠ 0 dan x ≠ −1; 3/(2a) − 1/(3a) = 7/(6a) untuk a ≠ 0.
+- **Kedalaman:** Penentuan penyebut persekutuan terkecil dari faktor eksplisit, dengan latihan tiga kasus.
+- **Notasi:** Penyebut persekutuan ditulis sebagai hasil kali faktor yang berbeda.
+- **Asumsi dan batas:** Penyebut persekutuan harus tidak nol. Pecahan bertingkat dibahas di Subbab D.
+- **Kesalahan umum:** Menjumlahkan penyebut, misalnya 1/x + 1/(x + 1) = 2/(2x + 1); hanya mengalikan pembilang sebagian.
+- **Keterkaitan:** Bab 8 Subbab D dan Subbab B.
+
+</details>
+
+<details>
+<summary><strong>D. Pecahan bertingkat sederhana</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan pecahan yang pembilang atau penyebutnya memuat pecahan lain.
+- **Cakupan:** (1/x) ÷ (1 + 1/x) = 1/(x + 1) untuk x ≠ 0 dan x ≠ −1.
+- **Kedalaman:** Penyederhanaan dengan mengubah penyebut dalam menjadi satu pecahan, lalu membagi, dengan penjelasan mengapa langkah itu sah pada nilai bukan nol.
+- **Notasi:** Pecahan bertingkat ditulis dengan kurung yang jelas.
+- **Asumsi dan batas:** Penyebut dalam tidak nol. Pengalian dengan penyebut yang bernilai nol tidak sah.
+- **Kesalahan umum:** Mengalikan dengan penyebut tanpa memastikan nilainya tidak nol; menghapus pecahan dalam tanpa memeriksa domain.
+- **Keterkaitan:** Subbab C dan Bab 10 Subbab C.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: penyebut nol dan pembatalan suku</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali nilai yang membuat penyebut nol dan menolak pembatalan suku.
+- **Cakupan:** (2x − 4)/(x − 2) = 2 untuk x ≠ 2, dan tidak terdefinisi pada x = 2; a/(b + c) ≠ a/b + a/c.
+- **Kedalaman:** Kontra contoh numerik pada dua kasus.
+- **Notasi:** ≠ dan tidak terdefinisi.
+- **Asumsi dan batas:** Nilai penyebut nol dikeluarkan dari domain pada hasil penyederhanaan apa pun.
+- **Kesalahan umum:** Menganggap hasil 2 juga berlaku pada x = 2; menulis a/(b + c) = a/b + a/c.
+- **Keterkaitan:** Bab 10 Subbab E dan Bab 13 Subbab D.
 
 </details>
 
@@ -685,44 +1000,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 13: Identitas, kesetaraan, dan transformasi sah</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas, kesetaraan, dan transformasi sah” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Identitas, kesetaraan, dan transformasi sah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Membedakan identitas dari pernyataan yang hanya benar pada sebagian nilai, serta transformasi yang mempertahankan nilai ekspresi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Identitas, kesetaraan, dan transformasi sah”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menguji kesetaraan dua ekspresi, membuktikan identitas dengan penjabaran, dan menilai apakah suatu transformasi mengubah domain.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Identitas, kesetaraan, dan transformasi sah” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Identitas aljabar dasar. Identitas trigonometri dibahas pada cabang Trigonometri. Penyelesaian persamaan dibahas di Buku 02.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Identitas, kesetaraan, dan transformasi sah</strong></summary>
+<summary><strong>A. Identitas sebagai kesamaan untuk setiap nilai dalam domain</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Identitas, kesetaraan, dan transformasi sah” dalam Aljabar dari Nol.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca memahami identitas sebagai kesamaan yang berlaku untuk setiap nilai pada domain yang ditetapkan.
+- **Cakupan:** x² − 1 = (x − 1)(x + 1); (a + b)(a − b) = a² − b²; 2(x + 3) = 2x + 6.
+- **Kedalaman:** Penjelasan konsep, pengujian beberapa nilai, dan pembuktian melalui penjabaran.
+- **Notasi:** Tanda = pada identitas. Tanda ≡ boleh dipakai sebagai penanda identitas bila perlu dibedakan dari persamaan.
+- **Asumsi dan batas:** Kedua ruas memiliki domain yang sama. Pengujian banyak nilai tidak sama dengan bukti.
+- **Kesalahan umum:** Menganggap pernyataan yang benar untuk satu nilai sebagai identitas; menganggap identitas sebagai persamaan yang harus diselesaikan.
+- **Keterkaitan:** Bab 1 Subbab C dan Bab 9 Subbab D.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Identitas, kesetaraan, dan transformasi sah</strong></summary>
+<summary><strong>B. Membuktikan kesetaraan dengan penjabaran dan kontra contoh</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Identitas, kesetaraan, dan transformasi sah” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Identitas, kesetaraan, dan transformasi sah</strong></summary>
-
-**Brief:** Susun alur metode untuk “Identitas, kesetaraan, dan transformasi sah”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Identitas, kesetaraan, dan transformasi sah</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Identitas, kesetaraan, dan transformasi sah” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan kesetaraan dua ekspresi dengan penjabaran, dan dapat membantahnya dengan satu kontra contoh.
+- **Cakupan:** (x + 1)² = x² + 2x + 1 dibuktikan dengan penjabaran; (x + 2)² ≠ x² + 4 dibantah dengan x = 1, karena 9 ≠ 5.
+- **Kedalaman:** Dua jenis argumen. Kontra contoh cukup untuk membantah; uji beberapa nilai tidak cukup untuk membuktikan.
+- **Notasi:** Langkah penjabaran ditulis sebagai rantai tanda sama dengan.
+- **Asumsi dan batas:** Pembuktian umum memerlukan penjabaran atau argumen logis, bukan hanya uji nilai.
+- **Kesalahan umum:** Mengklaim kesetaraan setelah memeriksa tiga nilai; mengira bahwa perlu banyak kontra contoh untuk membantah.
+- **Keterkaitan:** Subbab A dan Subbab E; Bab 14 (pembuktian pola).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Identitas, kesetaraan, dan transformasi sah</strong></summary>
+<summary><strong>C. Transformasi sah yang mempertahankan nilai ekspresi</strong></summary>
 
-**Brief:** Uji “Identitas, kesetaraan, dan transformasi sah” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca memilih transformasi, yaitu penataan ulang suku, penggabungan suku sejenis, dan penjabaran kurung, yang mempertahankan nilai ekspresi.
+- **Cakupan:** Penataan ulang suku, penggabungan suku sejenis, penjabaran kurung, dan penyederhanaan pecahan dengan syarat domain.
+- **Kedalaman:** Daftar transformasi sah dengan alasan, lalu contoh rantai transformasi yang setiap langkahnya ditulis.
+- **Notasi:** Setiap langkah ditulis sebagai kesamaan berurutan.
+- **Asumsi dan batas:** Transformasi sah jika tidak mengubah nilai pada domain asal. Domain diperiksa setiap kali ada pembagian atau pembatalan.
+- **Kesalahan umum:** Membatalkan faktor tanpa memeriksa bahwa faktor tersebut tidak nol.
+- **Keterkaitan:** Bab 6 dan Bab 10 Subbab D.
+
+</details>
+
+<details>
+<summary><strong>D. Transformasi yang mengubah domain</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali transformasi yang tampak sah tetapi mengubah domain.
+- **Cakupan:** (x − 2) · 1/(x − 2) = 1 untuk x ≠ 2; (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2.
+- **Kedalaman:** Analisis domain sebelum dan sesudah transformasi, dengan contoh.
+- **Notasi:** Domain ditulis sebagai pengecualian, misalnya x ≠ 2.
+- **Asumsi dan batas:** Domain ekspresi asal menjadi batas. Hasil transformasi dapat memiliki domain yang lebih luas, sehingga syarat asal tetap dicatat.
+- **Kesalahan umum:** Menganggap (x² − 4)/(x − 2) = x + 2 untuk semua x; menghilangkan syarat x ≠ 2 dari jawaban akhir.
+- **Keterkaitan:** Bab 10 Subbab C dan Bab 12 Subbab E.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: kesamaan semu dan verifikasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali kesamaan semu yang tampak benar karena pola penulisan, lalu memverifikasinya.
+- **Cakupan:** (a + b)/c = a/c + b/c (benar); a/(b + c) = a/b + a/c (salah); (ab)/a = b hanya untuk a ≠ 0.
+- **Kedalaman:** Verifikasi dengan substitusi nilai dan penjabaran.
+- **Notasi:** ≠ dan syarat domain.
+- **Asumsi dan batas:** Verifikasi numerik adalah pemeriksaan awal. Pembuktian memerlukan penjabaran.
+- **Kesalahan umum:** Menganggap kesamaan karena penulisannya mirip; menganggap (ab)/a = b tanpa syarat a ≠ 0.
+- **Keterkaitan:** Subbab B dan Subbab D; Bab 10.
 
 </details>
 
@@ -731,44 +1081,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 14: Pola aljabar dan generalisasi aritmetika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pola aljabar dan generalisasi aritmetika” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pola aljabar dan generalisasi aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Merumuskan pola bilangan dengan ekspresi umum serta membuktikan sifat bilangan genap dan ganjil secara aljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pola aljabar dan generalisasi aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menulis rumus suku ke-n dari barisan sederhana, menyatakan bilangan genap dan ganjil dalam bentuk aljabar, dan membuktikan sifat sederhana dengan ekspresi umum.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pola aljabar dan generalisasi aritmetika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Barisan rekursif dan induksi matematika tidak dibahas dalam buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pola aljabar dan generalisasi aritmetika</strong></summary>
+<summary><strong>A. Rumus suku ke-n barisan dengan beda tetap</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Pola aljabar dan generalisasi aritmetika” pada Aljabar dari Nol.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis suku ke-n sebagai ekspresi dalam n untuk barisan dengan beda tetap.
+- **Cakupan:** 3, 7, 11, 15, … dengan Uₙ = 4n − 1; 2, 4, 6, … dengan Uₙ = 2n; prosedur mencari beda dan suku awal.
+- **Kedalaman:** Penurunan dari beda tetap, lalu verifikasi dengan tiga suku pertama.
+- **Notasi:** Uₙ untuk suku ke-n dengan n bilangan asli.
+- **Asumsi dan batas:** Beda tetap. Barisan geometri dan barisan rekursif tidak dibahas.
+- **Kesalahan umum:** Menebak rumus dari dua suku saja; menulis Uₙ = 4n bukan 4n − 1 untuk barisan 3, 7, 11.
+- **Keterkaitan:** Bab 4 (substitusi) dan Subbab C.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pola aljabar dan generalisasi aritmetika</strong></summary>
+<summary><strong>B. Bilangan genap dan ganjil dalam bentuk aljabar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pola aljabar dan generalisasi aritmetika” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pola aljabar dan generalisasi aritmetika</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pola aljabar dan generalisasi aritmetika”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pola aljabar dan generalisasi aritmetika</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pola aljabar dan generalisasi aritmetika” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bilangan genap sebagai 2k dan bilangan ganjil sebagai 2k + 1, dengan k bilangan bulat.
+- **Cakupan:** Jumlah dua bilangan genap, jumlah bilangan genap dan ganjil, dan hasil kali bilangan ganjil.
+- **Kedalaman:** Pembuktian langsung dengan ekspresi bentuk umum, termasuk bilangan bulat negatif.
+- **Notasi:** k ∈ ℤ; bilangan genap 2k dan ganjil 2k + 1.
+- **Asumsi dan batas:** Bilangan bulat. Setiap bilangan yang diuraikan memakai huruf k yang berbeda.
+- **Kesalahan umum:** Memakai k yang sama untuk dua bilangan berbeda sehingga pembuktian tidak berlaku umum.
+- **Keterkaitan:** Subbab C dan Bab 13 Subbab B.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pola aljabar dan generalisasi aritmetika</strong></summary>
+<summary><strong>C. Membuktikan sifat aritmetika dengan ekspresi umum</strong></summary>
 
-**Brief:** Uji “Pola aljabar dan generalisasi aritmetika” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca membuktikan pernyataan bilangan untuk semua nilai, bukan hanya untuk contoh tertentu.
+- **Cakupan:** Hasil kali dua bilangan ganjil adalah ganjil; hasil kali dua bilangan konsekutif adalah genap.
+- **Kedalaman:** Penurunan dengan bentuk umum, disertai pemeriksaan kasus.
+- **Notasi:** Huruf n, m, dan k sebagai bilangan bulat.
+- **Asumsi dan batas:** Contoh numerik tidak membuktikan pernyataan umum. Pernyataan hanya berlaku pada bilangan bulat.
+- **Kesalahan umum:** Menganggap pernyataan benar karena benar pada beberapa contoh.
+- **Keterkaitan:** Subbab B dan Bab 15 (pemeriksaan hasil).
+
+</details>
+
+<details>
+<summary><strong>D. Pola bilangan figuratif dan jumlah bertingkat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menemukan ekspresi dari pola susunan benda dan mengonfirmasinya dengan dua cara.
+- **Cakupan:** Jumlah bilangan ganjil berurutan 1 + 3 + 5 = 9 sebagai kuadrat; pola segitiga 1, 3, 6, 10 dengan Tₙ = n(n + 1)/2.
+- **Kedalaman:** Penyusunan pola dengan konfirmasi pada beberapa suku. Rumus segitiga dikonfirmasi dengan nilai uji. Bukti umum tidak dibahas di buku ini dan ditandai untuk verifikasi lanjutan.
+- **Notasi:** Tₙ untuk bilangan segitiga ke-n.
+- **Asumsi dan batas:** Pola dari beberapa nilai awal tidak dianggap terbukti untuk semua n.
+- **Kesalahan umum:** Mengklaim rumus umum dari beberapa nilai awal tanpa verifikasi lanjutan.
+- **Keterkaitan:** Subbab A dan Bab 9 Subbab A.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: menebak pola dari sedikit contoh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca menilai kekuatan bukti sebuah pola dan mengenali pola yang gagal pada nilai di luar contoh.
+- **Cakupan:** f(n) = n² + n + 41 menghasilkan bilangan prima untuk n = 0 sampai 39, tetapi f(40) = 1681 = 41².
+- **Kedalaman:** Diskusi kontra contoh pada pola palsu, dengan perhitungan langsung.
+- **Notasi:** f(n) sebagai penanda ekspresi pola, bukan fungsi formal.
+- **Asumsi dan batas:** Pola dianggap sah hanya setelah dibuktikan secara umum atau diuji di luar kasus yang dipakai untuk menebak.
+- **Kesalahan umum:** Menganggap pola yang cocok untuk beberapa nilai pasti berlaku untuk semua nilai.
+- **Keterkaitan:** Subbab C dan Bab 13 Subbab B.
 
 </details>
 
@@ -777,44 +1162,79 @@ Prasyarat eksternal dipisahkan dari konsep yang diperkenalkan di dalam buku. Kom
 <details>
 <summary><strong>Bab 15: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemodelan sederhana dan pemeriksaan hasil” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pemodelan sederhana dan pemeriksaan hasil”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. 
+**Fokus bab:** Menyusun model ekspresi dari situasi sederhana dan memeriksa kewajaran hasilnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pemodelan sederhana dan pemeriksaan hasil”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat mendefinisikan variabel dan satuan, menyusun ekspresi biaya atau luas, dan memeriksa model melalui nilai uji, satuan, serta tanda.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemodelan sederhana dan pemeriksaan hasil” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Berhenti pada ekspresi dan transformasi aljabar elementer; persamaan sebagai masalah himpunan solusi, faktorisasi lanjut, dan struktur abstrak berada di buku lain. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Model berbasis satu variabel. Penyelesaian model dibahas di Buku 02, dan model dengan beberapa persamaan dibahas di Buku 05.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
+<summary><strong>A. Mendefinisikan variabel, satuan, dan domain model</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Pemodelan sederhana dan pemeriksaan hasil” dalam Aljabar dari Nol dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menetapkan arti variabel, satuan, dan domain sebelum menulis ekspresi model.
+- **Cakupan:** Contoh x = jumlah kilogram beras dan p = panjang dalam meter; domain bilangan tak negatif bila besarnya tidak boleh negatif.
+- **Kedalaman:** Prosedur tiga langkah, yaitu definisi, satuan, dan domain, dengan contoh.
+- **Notasi:** Keterangan variabel ditulis dalam kalimat “misalkan”.
+- **Asumsi dan batas:** Satuan harus konsisten. Konversi satuan dinyatakan secara eksplisit.
+- **Kesalahan umum:** Menulis model tanpa menyatakan arti variabel; mencampur satuan cm dan m.
+- **Keterkaitan:** Bab 1 Subbab A dan Bab 3.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
+<summary><strong>B. Model biaya dan pendapatan linear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemodelan sederhana dan pemeriksaan hasil” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pemodelan sederhana dan pemeriksaan hasil”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemodelan sederhana dan pemeriksaan hasil” dalam Aljabar dari Nol; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menyusun ekspresi biaya total dari biaya tetap dan biaya per unit.
+- **Cakupan:** Biaya total C = 5.000x + 20.000 untuk x unit dengan biaya per unit Rp5.000 dan biaya tetap Rp20.000; pendapatan R = harga × jumlah unit.
+- **Kedalaman:** Penyusunan model dan interpretasi arti koefisien dan konstanta.
+- **Notasi:** C untuk biaya, R untuk pendapatan, x untuk jumlah unit.
+- **Asumsi dan batas:** Biaya per unit tetap. Diskon bertingkat tidak dibahas.
+- **Kesalahan umum:** Mengalikan biaya tetap dengan jumlah unit; menulis biaya total sebagai 5.000 + 20.000x.
+- **Keterkaitan:** Bab 2 Subbab D (konstanta) dan Bab 4 (evaluasi).
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
+<summary><strong>C. Model luas dan keliling bangun sederhana</strong></summary>
 
-**Brief:** Uji “Pemodelan sederhana dan pemeriksaan hasil” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. 
+**Brief:**
+- **Tujuan:** Pembaca menyusun ekspresi luas dan keliling dari ukuran yang saling bergantung.
+- **Cakupan:** Jika p = l + 4, luas L = l(l + 4) = l² + 4l dan keliling K = 2(l + p) = 4l + 8.
+- **Kedalaman:** Penerjemahan dari uraian ke model satu variabel, dengan pengecekan memakai nilai numerik.
+- **Notasi:** L untuk luas, K untuk keliling, l untuk lebar, dan p untuk panjang.
+- **Asumsi dan batas:** Ukuran bernilai positif. Hanya bangun datar sederhana.
+- **Kesalahan umum:** Menulis luas sebagai l + p; lupa mengganti p dengan ekspresi dalam l.
+- **Keterkaitan:** Bab 3 Subbab D dan Bab 7 Subbab B.
+
+</details>
+
+<details>
+<summary><strong>D. Pemeriksaan hasil model dengan nilai uji, satuan, dan tanda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca memeriksa model dengan nilai uji, satuan, dan tanda untuk menemukan kesalahan sebelum model dipakai.
+- **Cakupan:** Nilai uji seperti x = 0 atau x = 1; kesesuaian satuan, misalnya meter ditambah meter; tanda besaran yang tidak boleh negatif.
+- **Kedalaman:** Prosedur tiga langkah dengan contoh model biaya dan model luas.
+- **Notasi:** Nilai uji dinyatakan eksplisit.
+- **Asumsi dan batas:** Pemeriksaan ini tidak membuktikan model benar secara empiris. Validasi terhadap data nyata berada di luar buku ini.
+- **Kesalahan umum:** Menjumlahkan besaran berbeda satuan; menganggap model benar karena tampak rapi.
+- **Keterkaitan:** Bab 13 Subbab B dan Subbab E.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: hasil negatif dan domain praktis</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali model yang menghasilkan nilai di luar domain praktis, lalu membatasi domainnya.
+- **Cakupan:** Sisa stok S = 100 − 12x menjadi negatif untuk x > 8,33; karena x harus bilangan bulat tak negatif, domain praktisnya x = 0, 1, …, 8.
+- **Kedalaman:** Analisis domain praktis dan interpretasi batas pada konteks.
+- **Notasi:** Domain dinyatakan sebagai himpunan bilangan bulat tak negatif yang memenuhi syarat.
+- **Asumsi dan batas:** Domain praktis ditetapkan oleh konteks, bukan oleh aljabar saja.
+- **Kesalahan umum:** Melaporkan nilai negatif sebagai hasil fisik; mengabaikan batas domain praktis.
+- **Keterkaitan:** Bab 4 Subbab E dan Bab 10 Subbab C.
 
 </details>
 
