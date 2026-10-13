@@ -10279,7 +10279,7 @@
 
 **Posisi dalam seri:** Buku kedelapan cabang Aljabar. Buku ini bergantung pada Buku 06 (determinan, invers, dan rank) dan Buku 07 (basis, dimensi, ruang null, dan transformasi linear). Buku ini menjadi tujuan lanjutan langsung bagi Buku 06 dan Buku 07, yang keduanya mengecualikan nilai eigen dari cakupannya.
 
-**Prasyarat:** Operasi matriks, invers, rank, dan determinan dari Buku 06 (Bab 1 sampai Bab 13, dengan Bab 15 untuk pemeriksaan hasil); bentuk eselon dan sistem homogen dari Buku 05 (Bab 7 dan Bab 11); ruang null, basis, dimensi, koordinat, dan transformasi linear dari Buku 07; polinomial, akar, dan multiplisitas dari Buku 03 Bab 7 sampai Bab 10; bilangan kompleks dasar dari Buku 09 Bab 2 sampai Bab 4 untuk Bab 14 (pengenalan minimum sudah diberikan di Bab 14 sendiri).
+**Prasyarat:** Operasi matriks, invers, rank, dan determinan dari Buku 06 (Bab 1 sampai Bab 13, dengan Bab 15 untuk pemeriksaan hasil); bentuk eselon dan sistem homogen dari Buku 05 (Bab 7 dan Bab 11); ruang null, basis, dimensi, koordinat, dan transformasi linear dari Buku 07; polinomial, akar, dan multiplisitas dari Buku 03 Bab 7 sampai Bab 10; bilangan kompleks dasar dari Buku 09 Bab 2 sampai Bab 4, serta konjugasi dan pasangan akar pada Bab 12, untuk Bab 14 (pengenalan minimum sudah diberikan di Bab 14 sendiri).
 
 **Jalur inti dan pengayaan:** Bab 1 sampai Bab 6 merupakan jalur inti: nilai eigen, ruang eigen, multiplisitas, dan kriteria diagonalisasi. Bab 7 sampai Bab 9 menerapkan diagonalisasi pada konstruksi matriks, pangkat, dan sistem diskret. Bab 10 sampai Bab 14 membahas kasus khusus dan perluasan. Bab 15 merangkum interpretasi dan verifikasi.
 
@@ -10792,7 +10792,7 @@
 - **Istilah dan definisi:** Diagonalisasi mengubah A menjadi bentuk diagonal melalui perubahan basis.
 - **Notasi:** P menyatakan matriks basis vektor eigen, dan D menyatakan matriks diagonal nilai eigen.
 - **Persamaan atau metode:** Susun P dari vektor eigen bebas, lalu periksa apakah AP = PD.
-- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan entri real yang diuji apakah dapat didiagonalkan.
+- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan entri real; A diuji apakah dapat didiagonalkan.
 - **Contoh penerapan:** AP = [3 1; 3 −1] = PD, sehingga A = PDP⁻¹ dengan P invertibel.
 - **Kesalahan umum:** Menganggap setiap matriks yang memiliki nilai eigen real dapat didiagonalkan.
 - **Keterkaitan:** Bab 7 buku ini, Subbab A untuk menyusun P. Buku 06 Bab 6 untuk matriks elementer dan Bab 7 untuk invers.
@@ -11052,7 +11052,7 @@
 - **Istilah dan definisi:** Pangkat nol mengikuti konvensi dan tidak memerlukan diagonalisasi.
 - **Notasi:** I menyatakan matriks identitas dengan ordo sama dengan A.
 - **Persamaan atau metode:** Untuk k = 0, gunakan A⁰ = I; untuk matriks defektif, gunakan metode lain pada Bab 13.
-- **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real yang tidak dapat didiagonalkan, sehingga pangkatnya tidak dihitung dengan P Dᵏ P⁻¹.
+- **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real; A⁰ = I berlaku untuk setiap A persegi, sedangkan untuk matriks defektif pangkatnya tidak dihitung dengan PDᵏP⁻¹.
 - **Contoh penerapan:** A⁰ = I₂ untuk setiap A, sedangkan A² = [1 2; 0 1] untuk A = [1 1; 0 1].
 - **Kesalahan umum:** Memakai rumus PD^kP⁻¹ untuk matriks defektif dengan P yang dipaksakan.
 - **Keterkaitan:** Subbab A di bab ini untuk rumus. Bab 13 buku ini, Subbab C untuk bentuk Jordan pengantar.
@@ -13061,7 +13061,7 @@
 - **Kedalaman:** Untuk n = 2, 1 + e^{iθ} = (e^{i2θ} − 1)/(e^{iθ} − 1).
 - **Istilah dan definisi:** Bagian real dan imajiner jumlah ini memberi jumlah cos dan sin berurutan.
 - **Notasi:** n bilangan asli dan θ real dengan e^{iθ} ≠ 1.
-- **Persamaan atau metode:** Kalikan jumlah dengan (e^{iθ} − 1) lalu gunakan selisih berurutan, sehingga (e^{iθ} − 1)Σ e^{ikθ} = e^{inθ} − 1; pisahkan bagian real dan imajiner.
+- **Persamaan atau metode:** Kalikan jumlah dengan (e^{iθ} − 1) lalu gunakan suku yang saling meniadakan (teleskopik), sehingga (e^{iθ} − 1)Σ e^{ikθ} = e^{inθ} − 1; pisahkan bagian real dan imajiner.
 - **Asumsi dan batas:** θ tidak berupa kelipatan 2π.
 - **Contoh penerapan:** Untuk n = 2, 1 + e^{iθ} = 1 + cos θ + i sin θ.
 - **Kesalahan umum:** Menganggap jumlah eksponensial selalu sama dengan n tanpa syarat θ.
@@ -13170,7 +13170,7 @@
 
 **Brief:**
 - **Tujuan:** Memeriksa hasil perkalian atau pembagian dengan modulus sebagai kontrol cepat.
-- **Cakupan:** pemeriksaan besar hasil dengan |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
+- **Cakupan:** Pemeriksaan besaran hasil dengan |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
 - **Kedalaman:** Untuk z = 3 + 4i dan w = 1 − i, |zw| = 5 · √2 = 5√2.
 - **Istilah dan definisi:** Kontrol modulus membantu mendeteksi kesalahan perhitungan besar.
 - **Notasi:** |z| menyatakan modulus z.
