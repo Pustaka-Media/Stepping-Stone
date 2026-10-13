@@ -13209,63 +13209,117 @@
 <details>
 <summary><strong>Buku 10: Teori Galois: Simetri Akar dan Keterpecahan Persamaan</strong></summary>
 
-**Fokus:** Teori Galois — Ekstensi hingga yang relevan, medan pemisah, automorfisme, grup Galois, separabilitas, medan antara, korespondensi Galois, solvabilitas dengan radikal, dan studi kasus.
+**Fokus:** Medan pemisah, automorfisme, grup Galois, separabilitas, medan antara, korespondensi Galois, solvabilitas dengan radikal, dan studi kasus.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 03 (polinomial), Buku 11 (grup, subgrup, homomorfisme), dan Buku 14 (lapangan, ekstensi, derajat, polinomial minimal, normalitas, separabilitas). Bagian awal hanya memberi orientasi bagi pembaca yang belum menguasai teori tersebut.
+**Posisi dalam seri:** Buku kesepuluh cabang Aljabar. Buku ini menggabungkan polinomial dari Buku 03, teori grup dari Buku 11, dan teori lapangan dari Buku 14. Buku 17 membahas aksi grup lanjutan yang tidak diperlukan di sini.
+
+**Prasyarat:** Buku 03 (polinomial, akar, dan faktorisasi), Buku 11 (grup, subgrup, homomorfisme, dan koset), dan Buku 14 (lapangan, ekstensi, derajat, polinomial minimal, normalitas, dan separabilitas). Bagian awal Bab 1 hanya memberi orientasi bagi pembaca yang belum menguasai teori tersebut.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 memberi masalah dan bahasa ekstensi. Bab 4 sampai Bab 9 membangun grup Galois dan korespondensi. Bab 10 sampai Bab 12 memakai teori untuk kuadrat, kubik, dan solvabilitas. Bab 13 sampai Bab 15 membahas grup solvabel dan batas rumus radikal.
 
 **Tujuan buku:** Menjelaskan hubungan antara simetri akar, ekstensi lapangan, dan keterpecahan polinomial oleh radikal.
 
-**Cakupan:** Ekstensi hingga yang relevan, medan pemisah, automorfisme, grup Galois, separabilitas, medan antara, korespondensi Galois, solvabilitas dengan radikal, dan studi kasus.
+**Cakupan:** Masalah klasik penyelesaian polinomial; medan dasar, medan pemisah, dan ekstensi aljabar; derajat ekstensi; automorfisme; grup Galois; separabilitas; medan antara; korespondensi Galois; kriteria solvabilitas; grup solvabel; studi kasus kuadrat dan kubik; ketidakmungkinan rumus radikal derajat lima.
 
-**Batas cakupan:** Tidak menggantikan pembelajaran teori grup atau ekstensi lapangan; teori skema, kohomologi Galois, dan generalisasi lanjutan di luar cakupan.
+**Batas cakupan:** Tidak menggantikan pembelajaran teori grup atau ekstensi lapangan. Teori skema, kohomologi Galois, dan generalisasi lanjutan di luar cakupan.
 
-**Hasil belajar:** Menjelaskan medan pemisah dan grup Galois; menghitung derajat ekstensi pada contoh terbatas; menghubungkan automorfisme dengan akar; menggunakan korespondensi Galois pada ekstensi yang memenuhi syarat; menjelaskan kriteria keterpecahan dengan radikal.
+**Hasil belajar:** Menjelaskan medan pemisah dan grup Galois; menghitung derajat ekstensi pada contoh terbatas; menghubungkan automorfisme dengan akar; menggunakan korespondensi Galois pada ekstensi yang memenuhi syarat; menilai solvabilitas dengan radikal untuk contoh kuadrat, kubik, dan kuintik.
 
-**Pola evaluasi:** Nilai identifikasi medan/ekstensi, pemeriksaan normalitas-separabilitas, dan analisis korespondensi pada contoh yang memenuhi syarat.
+**Pola evaluasi:** Nilai identifikasi medan dan ekstensi, pemeriksaan normalitas dan separabilitas, serta analisis korespondensi pada contoh yang memenuhi syarat.
 
 <details>
 <summary><strong>Bab 1: Masalah klasik penyelesaian polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Masalah klasik penyelesaian polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Masalah klasik penyelesaian polinomial”.
+**Fokus bab:** Rumus radikal untuk persamaan derajat rendah dan pertanyaan apakah rumus serupa ada untuk setiap derajat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Masalah klasik penyelesaian polinomial”.
+**Capaian bab:** Pembaca dapat menuliskan rumus kuadrat, rumus kubik dalam bentuk umum, dan menjelaskan mengapa pertanyaan derajat lima berbeda.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Masalah klasik penyelesaian polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rumus radikal sebagai latar sejarah. Bukti ketidakmungkinan untuk derajat lima dibahas di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Masalah klasik penyelesaian polinomial</strong></summary>
+<summary><strong>A. Rumus kuadrat sebagai model radikal</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Masalah klasik penyelesaian polinomial” dalam Teori Galois; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali rumus kuadrat sebagai penyelesaian polinomial derajat dua dengan operasi akar.
+- **Cakupan:** Akar ax² + bx + c = 0 dengan a ≠ 0 adalah x = (−b ± √(b² − 4ac)) / (2a).
+- **Kedalaman:** Untuk x² − 2 = 0, akarnya x = ±√2 karena a = 1, b = 0, dan c = −2.
+- **Istilah dan definisi:** Rumus ini memakai hanya operasi tambah, kurang, kali, bagi, dan akar kuadrat terhadap koefisien.
+- **Notasi:** Radikal menyatakan akar ke-n dari suatu ekspresi koefisien.
+- **Persamaan atau metode:** Substitusi koefisien ke rumus, hitung diskriminan, lalu ambil akar kuadratnya.
+- **Asumsi dan batas:** Koefisien a, b, c berada di bidang bilangan tertentu dengan a ≠ 0.
+- **Contoh penerapan:** Untuk x² − 4x + 1 = 0, akarnya 2 ± √3 karena diskriminannya 12.
+- **Kesalahan umum:** Menganggap rumus kuadrat berlaku tanpa memeriksa a ≠ 0.
+- **Keterkaitan:** Buku 02 Bab 7 untuk persamaan kuadrat. Buku 03 Bab 8 untuk akar polinomial.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Masalah klasik penyelesaian polinomial</strong></summary>
+<summary><strong>B. Rumus Cardano untuk kubik tereduksi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Masalah klasik penyelesaian polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Masalah klasik penyelesaian polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Masalah klasik penyelesaian polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Masalah klasik penyelesaian polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Masalah klasik penyelesaian polinomial” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bentuk umum penyelesaian kubik setelah substitusi yang menghilangkan suku kuadrat.
+- **Cakupan:** Untuk t³ + pt + q = 0, salah satu akar dapat ditulis dengan akar kubik dari ekspresi yang memuat p dan q.
+- **Kedalaman:** Untuk t³ − 2 = 0, akar real adalah ∛2 dan ruas kiri memiliki p = 0 serta q = −2.
+- **Istilah dan definisi:** Rumus ini memerlukan akar kubik dan akar kuadrat bertingkat.
+- **Notasi:** p dan q menyatakan koefisien kubik tereduksi.
+- **Persamaan atau metode:** Substitusi x = t − b/(3a) untuk menghilangkan suku kuadrat, lalu terapkan rumus Cardano.
+- **Asumsi dan batas:** Koefisien kubik real atau kompleks dengan leading coefficient satu.
+- **Contoh penerapan:** Untuk t³ − 2, akar real adalah ∛2 dan dua akar lain adalah ω∛2 serta ω²∛2.
+- **Kesalahan umum:** Menganggap akar kubik selalu menghasilkan bilangan real tunggal.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus kuadrat. Buku 03 Bab 12 untuk hubungan koefisien dengan akar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Masalah klasik penyelesaian polinomial</strong></summary>
+<summary><strong>C. Rumus Ferrari untuk kuartik</strong></summary>
 
-**Brief:** Uji “Masalah klasik penyelesaian polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan gagasan rumus Ferrari yang mereduksi kuartik menjadi kubik resolven.
+- **Cakupan:** Kuartik dapat ditulis sebagai selisih kuadrat dengan parameter tambahan yang memenuhi kubik resolven.
+- **Kedalaman:** Kuartik x⁴ − 2 = 0 memiliki akar ⁴√2 dan i⁴√2, yang dapat ditulis dengan radikal sederhana.
+- **Istilah dan definisi:** Rumus ini menunjukkan bahwa derajat empat masih dapat diselesaikan dengan radikal.
+- **Notasi:** Kubik resolven menyatakan persamaan kubik bantu yang dibentuk dari koefisien kuartik.
+- **Persamaan atau metode:** Tulis kuartik sebagai selisih dua kuadrat, pilih parameter yang memenuhi kubik resolven, lalu selesaikan dua kuadrat.
+- **Asumsi dan batas:** Koefisien kuartik berada di bidang bilangan dengan karakteristik nol.
+- **Contoh penerapan:** x⁴ − 2 = (x² − √2)(x² + √2) memberi akar ±⁴√2 dan ±i⁴√2 secara langsung.
+- **Kesalahan umum:** Menganggap kubik resolven selalu identik dengan kubik asli.
+- **Keterkaitan:** Subbab B di bab ini untuk kubik. Buku 03 Bab 9 untuk faktorisasi atas bilangan real.
+
+</details>
+
+<details>
+<summary><strong>D. Pertanyaan tentang derajat lima</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan pertanyaan terbuka apakah ada rumus radikal umum untuk semua persamaan berderajat lima.
+- **Cakupan:** Jika rumus radikal umum ada, setiap polinomial derajat lima dengan koefisien rasional memiliki akar dalam ekstensi radikal.
+- **Kedalaman:** Persamaan x⁵ − 4x + 2 = 0 adalah contoh polinomial derajat lima yang akan dibahas di Bab 14.
+- **Istilah dan definisi:** Pertanyaan ini dijawab negatif dengan teori Galois, bukan dengan mencari rumus yang lebih cerdas.
+- **Notasi:** Rumus radikal umum berarti rumus dengan koefisien sebagai variabel yang hanya memakai operasi dan akar.
+- **Persamaan atau metode:** Bandingkan struktur derajat dua, tiga, dan empat dengan derajat lima untuk melihat pola simetri akar.
+- **Asumsi dan batas:** Koefisien diambil dari bidang karakteristik nol.
+- **Contoh penerapan:** Untuk derajat dua, tiga, dan empat terdapat rumus radikal umum; untuk derajat lima jawabannya negatif.
+- **Kesalahan umum:** Menganggap kegagalan rumus derajat lima berarti setiap polinomial derajat lima tidak punya akar.
+- **Keterkaitan:** Subbab C di bab ini untuk derajat empat. Bab 14 buku ini untuk pembuktian ketidakmungkinan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial yang bersifat radikal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali polinomial derajat lima yang tetap dapat diselesaikan dengan radikal.
+- **Cakupan:** x⁵ − 1 = 0 memiliki akar pangkat lima satuan yang dapat ditulis dengan radikal.
+- **Kedalaman:** Akar-akar x⁵ − 1 adalah 1 dan ω^k untuk ω = e^{2πi/5} dengan k = 1, 2, 3, 4.
+- **Istilah dan definisi:** Keberadaan rumus radikal untuk satu polinomial tidak berarti ada rumus umum untuk semua polinomial derajat tersebut.
+- **Notasi:** ω menyatakan akar pangkat lima primitif dari satu.
+- **Persamaan atau metode:** Gunakan struktur akar satuan untuk menulis akar dalam bentuk radikal bertingkat.
+- **Asumsi dan batas:** Koefisien x⁵ − 1 berada di bidang rasional.
+- **Contoh penerapan:** Akar real x⁵ − 1 adalah 1 saja, sedangkan empat akar lain adalah kompleks.
+- **Kesalahan umum:** Menganggap setiap polinomial derajat lima sama sulitnya dengan x⁵ − 4x + 2.
+- **Keterkaitan:** Subbab D di bab ini untuk pertanyaan umum. Bab 14 buku ini untuk contoh yang gagal.
 
 </details>
 
@@ -13274,44 +13328,94 @@
 <details>
 <summary><strong>Bab 2: Akar, medan pemisah, dan medan dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar, medan pemisah, dan medan dasar” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Akar, medan pemisah, dan medan dasar”.
+**Fokus bab:** Medan dasar, akar polinomial di ekstensi medan, dan medan pemisah sebagai ekstensi terkecil yang memuat semua akar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Akar, medan pemisah, dan medan dasar”.
+**Capaian bab:** Pembaca dapat menentukan medan dasar, menuliskan ekstensi sederhana, dan menyebutkan medan pemisah untuk polinomial kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Akar, medan pemisah, dan medan dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Medan dasar, ekstensi, dan medan pemisah pada polinomial dengan koefisien rasional. Derajat ekstensi dibahas di Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Akar, medan pemisah, dan medan dasar</strong></summary>
+<summary><strong>A. Medan dasar dan koefisien</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Akar, medan pemisah, dan medan dasar” dalam Teori Galois. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan medan dasar tempat koefisien polinomial berada.
+- **Cakupan:** Q adalah medan bilangan rasional, dan Q(√2) = {a + b√2 : a, b ∈ Q} adalah ekstensi sederhana dari Q.
+- **Kedalaman:** Polinomial x² − 2 memiliki koefisien dalam Q, sehingga Q menjadi medan dasarnya.
+- **Istilah dan definisi:** Medan dasar menentukan elemen mana yang dianggap konstanta selama analisis berlangsung.
+- **Notasi:** F menyatakan medan dasar dan K menyatakan medan yang lebih besar.
+- **Persamaan atau metode:** Tulis koefisien polinomial, periksa apakah semua berada dalam medan yang dipilih.
+- **Asumsi dan batas:** Koefisien polinomial berada di F dan F adalah medan.
+- **Contoh penerapan:** x² − 2 memiliki koefisien rasional sehingga medan dasar Q dipakai.
+- **Kesalahan umum:** Menganggap medan dasar selalu sama dengan bilangan real.
+- **Keterkaitan:** Buku 14 Bab 1 untuk definisi lapangan. Buku 03 Bab 1 untuk definisi polinomial.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Akar, medan pemisah, dan medan dasar</strong></summary>
+<summary><strong>B. Akar polinomial di ekstensi medan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Akar, medan pemisah, dan medan dasar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Akar, medan pemisah, dan medan dasar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Akar, medan pemisah, dan medan dasar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Akar, medan pemisah, dan medan dasar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Akar, medan pemisah, dan medan dasar” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa polinomial yang tidak punya akar di medan dasar dapat punya akar di ekstensi.
+- **Cakupan:** x² + 1 tidak memiliki akar dalam Q, tetapi memiliki akar i di Q(i).
+- **Kedalaman:** Untuk x² − 2, akar √2 berada di Q(√2) tetapi tidak berada di Q.
+- **Istilah dan definisi:** Ekstensi memperluas medan dasar agar polinomial mendapat akar yang sebelumnya tidak ada.
+- **Notasi:** i menyatakan satuan imajiner dengan i² = −1.
+- **Persamaan atau metode:** Periksa apakah f(α) = 0 untuk α di ekstensi, lalu bandingkan dengan medan dasar.
+- **Asumsi dan batas:** Polinomial f berada di F[x] dan α berada di ekstensi K.
+- **Contoh penerapan:** Untuk f(x) = x² + 1 dan α = i, f(i) = −1 + 1 = 0.
+- **Kesalahan umum:** Menganggap bahwa akar kompleks selalu berada di Q.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk akar kompleks x⁵ − 1. Buku 09 Bab 2 untuk bentuk a + bi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Akar, medan pemisah, dan medan dasar</strong></summary>
+<summary><strong>C. Medan pemisah</strong></summary>
 
-**Brief:** Uji “Akar, medan pemisah, dan medan dasar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan medan pemisah sebagai ekstensi terkecil yang memuat semua akar polinomial.
+- **Cakupan:** Medan pemisah dari f atas F adalah F(α₁, ⋯, αₙ) dengan α₁, ⋯, αₙ semua akar f di ekstensi tertentu.
+- **Kedalaman:** Medan pemisah dari x³ − 2 atas Q adalah Q(∛2, ω) dengan ω = (−1 + √−3)/2.
+- **Istilah dan definisi:** Medan pemisah adalah ekstensi tunggal yang memuat semua akar tanpa menambahkan elemen yang tidak diperlukan.
+- **Notasi:** F(α₁, ⋯, αₙ) menyatakan medan terkecil yang memuat F dan semua αᵢ.
+- **Persamaan atau metode:** Cari semua akar f, lalu tambahkan akar-akar tersebut satu per satu ke medan dasar.
+- **Asumsi dan batas:** f memiliki koefisien di F dan semua akarnya berada dalam suatu ekstensi.
+- **Contoh penerapan:** Medan pemisah x² − 2 atas Q adalah Q(√2) karena akarnya ±√2.
+- **Kesalahan umum:** Menganggap medan pemisah selalu sama dengan medan yang memuat satu akar saja.
+- **Keterkaitan:** Subbab B di bab ini untuk akar di ekstensi. Bab 3 buku ini untuk derajat ekstensi.
+
+</details>
+
+<details>
+<summary><strong>D. Notasi ekstensi K/F</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memakai notasi K/F untuk menyatakan bahwa F adalah subbidang dari K.
+- **Cakupan:** K/F menyatakan ekstensi medan dengan F ⊆ K, dan derajat [K : F] adalah dimensi K sebagai ruang vektor atas F.
+- **Kedalaman:** Untuk Q ⊆ Q(√2), [Q(√2) : Q] = 2 karena basisnya {1, √2}.
+- **Istilah dan definisi:** Notasi ini memudahkan pembacaan hubungan antara medan dasar dan medan yang lebih besar.
+- **Notasi:** [K : F] menyatakan derajat ekstensi K atas F.
+- **Persamaan atau metode:** Tentukan basis K sebagai ruang vektor atas F, lalu hitung banyak anggotanya.
+- **Asumsi dan batas:** F ⊆ K dan K merupakan ruang vektor atas F.
+- **Contoh penerapan:** Untuk Q(i) atas Q, basis {1, i} memberi [Q(i) : Q] = 2.
+- **Kesalahan umum:** Menulis [K : F] untuk himpunan elemen K, bukan dimensi.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Bab 3 buku ini, Subbab C untuk derajat sederhana.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial yang sudah terpecah</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali medan pemisah yang sama dengan medan dasar ketika polinomial sudah terpecah.
+- **Cakupan:** Jika f memiliki semua akarnya dalam F, medan pemisahnya adalah F sendiri.
+- **Kedalaman:** x² − 1 = (x − 1)(x + 1) memiliki akar ±1 dalam Q, sehingga medan pemisahnya Q.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa ekstensi tidak selalu diperlukan untuk menyelesaikan polinomial.
+- **Notasi:** F menyatakan medan dasar yang memuat semua akar polinomial.
+- **Persamaan atau metode:** Faktorkan polinomial di F, lalu periksa apakah setiap faktor linear.
+- **Asumsi dan batas:** Koefisien polinomial berada di F.
+- **Contoh penerapan:** Untuk x − 3, medan pemisahnya adalah Q karena akarnya 3 sudah berada di Q.
+- **Kesalahan umum:** Menganggap setiap polinomial memerlukan ekstensi untuk mendapatkan medan pemisah.
+- **Keterkaitan:** Subbab C di bab ini untuk medan pemisah. Buku 03 Bab 9 untuk faktorisasi atas bilangan real.
 
 </details>
 
@@ -13320,44 +13424,94 @@
 <details>
 <summary><strong>Bab 3: Ekstensi aljabar dan derajat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekstensi aljabar dan derajat” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Ekstensi aljabar dan derajat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Elemen aljabar atas suatu medan, polinomial minimal, dan derajat ekstensi sederhana.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Ekstensi aljabar dan derajat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menentukan polinomial minimal sebuah elemen aljabar dan menghitung derajat ekstensi dengan hukum menara.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ekstensi aljabar dan derajat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Elemen aljabar dan derajat ekstensi terbatas. Teori elemen transendental umum dibahas di Buku 14 Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ekstensi aljabar dan derajat</strong></summary>
+<summary><strong>A. Elemen aljabar</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Ekstensi aljabar dan derajat” dalam Teori Galois, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menyebut elemen α dari K sebagai aljabar atas F jika α adalah akar polinomial tak nol di F[x].
+- **Cakupan:** α aljabar atas F jika terdapat f ∈ F[x], f ≠ 0, dengan f(α) = 0.
+- **Kedalaman:** √2 aljabar atas Q karena x² − 2 memiliki akar √2.
+- **Istilah dan definisi:** Elemen aljabar memungkinkan penghitungan derajat ekstensi melalui polinomial minimalnya.
+- **Notasi:** F[x] menyatakan himpunan polinomial dengan koefisien di F.
+- **Persamaan atau metode:** Cari polinomial dengan koefisien di F yang memiliki α sebagai akar, lalu periksa apakah tidak nol.
+- **Asumsi dan batas:** α berada di ekstensi K dari F.
+- **Contoh penerapan:** π tidak aljabar atas Q karena tidak memenuhi polinomial rasional tak nol; ini dibahas dalam teori transendental.
+- **Kesalahan umum:** Menganggap setiap bilangan real adalah aljabar atas Q.
+- **Keterkaitan:** Buku 14 Bab 5 untuk elemen aljabar dan polinomial minimal. Buku 14 Bab 6 untuk elemen transendental.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ekstensi aljabar dan derajat</strong></summary>
+<summary><strong>B. Polinomial minimal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekstensi aljabar dan derajat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ekstensi aljabar dan derajat</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ekstensi aljabar dan derajat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ekstensi aljabar dan derajat</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ekstensi aljabar dan derajat” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan polinomial minimal sebagai polinomial monik tak tereduksi terkecil yang memiliki α sebagai akar.
+- **Cakupan:** Polinomial minimal m_α atas F memiliki derajat terkecil di antara polinomial tak nol dengan α sebagai akar.
+- **Kedalaman:** Polinomial minimal √2 atas Q adalah x² − 2.
+- **Istilah dan definisi:** Polinomial minimal bersifat tak tereduksi dan unik untuk α tertentu.
+- **Notasi:** m_α menyatakan polinomial minimal α atas F.
+- **Persamaan atau metode:** Cari polinomial monik dengan α sebagai akar, lalu periksa ketakterurainya atas F.
+- **Asumsi dan batas:** F medan dan α elemen aljabar atas F.
+- **Contoh penerapan:** Polinomial minimal ∛2 atas Q adalah x³ − 2 karena tidak ada faktor rasional.
+- **Kesalahan umum:** Menganggap polinomial minimal selalu berderajat dua.
+- **Keterkaitan:** Subbab A di bab ini untuk elemen aljabar. Buku 03 Bab 9 untuk ketakterurainya polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ekstensi aljabar dan derajat</strong></summary>
+<summary><strong>C. Derajat ekstensi sederhana</strong></summary>
 
-**Brief:** Uji “Ekstensi aljabar dan derajat” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung derajat ekstensi F(α) atas F sama dengan derajat polinomial minimal α.
+- **Cakupan:** [F(α) : F] = deg m_α untuk α aljabar atas F.
+- **Kedalaman:** [Q(∛2) : Q] = 3 karena polinomial minimal ∛2 berderajat tiga.
+- **Istilah dan definisi:** Derajat ekstensi menentukan dimensi ruang vektor F(α) atas F dengan basis 1, α, ⋯, α^(d−1).
+- **Notasi:** d menyatakan derajat polinomial minimal α.
+- **Persamaan atau metode:** Cari polinomial minimal α, lalu ambil derajatnya sebagai derajat ekstensi.
+- **Asumsi dan batas:** α aljabar atas F dan F(α) adalah ekstensi sederhana.
+- **Contoh penerapan:** Untuk Q(√2), basis {1, √2} memberi [Q(√2) : Q] = 2.
+- **Kesalahan umum:** Menganggap derajat ekstensi Q(∛2) atas Q sama dengan 2 karena ∛2 real.
+- **Keterkaitan:** Subbab B di bab ini untuk polinomial minimal. Bab 4 buku ini untuk hukum menara.
+
+</details>
+
+<details>
+<summary><strong>D. Hukum menara</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan hukum menara untuk ekstensi bertingkat F ⊆ E ⊆ K.
+- **Cakupan:** [K : F] = [K : E] · [E : F] untuk ekstensi berhingga.
+- **Kedalaman:** Untuk Q ⊆ Q(√2) ⊆ Q(√2, √3), derajatnya 2 · 2 = 4.
+- **Istilah dan definisi:** Hukum menara memungkinkan penghitungan derajat total dari derajat bagian-bagiannya.
+- **Notasi:** E menyatakan medan antara F dan K.
+- **Persamaan atau metode:** Hitung [E : F] dan [K : E] secara terpisah, lalu kalikan.
+- **Asumsi dan batas:** F ⊆ E ⊆ K dan semua derajat berhingga.
+- **Contoh penerapan:** Untuk Q(∛2, ω), [Q(∛2, ω) : Q(∛2)] = 2 dan [Q(∛2) : Q] = 3, sehingga totalnya 6.
+- **Kesalahan umum:** Menjumlahkan derajat [E : F] dan [K : E] alih-alih mengalikannya.
+- **Keterkaitan:** Subbab C di bab ini untuk derajat sederhana. Buku 14 Bab 4 untuk derajat ekstensi dan hukum menara.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: elemen dalam medan dasar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali derajat ekstensi bernilai satu ketika elemen sudah berada di medan dasar.
+- **Cakupan:** Jika α ∈ F, polinomial minimalnya adalah x − α dan [F(α) : F] = 1.
+- **Kedalaman:** Untuk α = 5 di Q, polinomial minimalnya x − 5 dan [Q(5) : Q] = 1.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa ekstensi trivial tidak menambah elemen baru.
+- **Notasi:** α ∈ F berarti α sudah ada di medan dasar tanpa perluasan.
+- **Persamaan atau metode:** Periksa apakah α memenuhi polinomial linear di F, lalu nyatakan derajatnya satu.
+- **Asumsi dan batas:** α berada di medan dasar F sehingga tidak diperlukan ekstensi tambahan.
+- **Contoh penerapan:** Untuk i ∈ Q(i), derajatnya [Q(i) : Q(i)] = 1 karena i sudah berada di medan itu.
+- **Kesalahan umum:** Menganggap α ∈ F selalu memberi derajat dua karena bentuknya kuadrat.
+- **Keterkaitan:** Subbab B di bab ini untuk polinomial minimal. Bab 2 buku ini, Subbab B untuk akar di ekstensi.
 
 </details>
 
@@ -13366,44 +13520,94 @@
 <details>
 <summary><strong>Bab 4: Automorfisme lapangan dan aksi pada akar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Automorfisme lapangan dan aksi pada akar” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Automorfisme lapangan dan aksi pada akar”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Automorfisme medan yang membiarkan medan dasar tetap dan cara automorfisme memetakan akar polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Automorfisme lapangan dan aksi pada akar”.
+**Capaian bab:** Pembaca dapat menentukan automorfisme sederhana dan menjelaskan bahwa automorfisme memetakan akar ke akar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Automorfisme lapangan dan aksi pada akar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Automorfisme medan dengan medan dasar tetap. Grup Galois sebagai kumpulan automorfisme dibahas di Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Automorfisme lapangan dan aksi pada akar</strong></summary>
+<summary><strong>A. Definisi automorfisme medan</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Automorfisme lapangan dan aksi pada akar” dalam Teori Galois.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menjelaskan automorfisme medan sebagai pemetaan bijektif yang mempertahankan penjumlahan dan perkalian.
+- **Cakupan:** σ : K → K adalah automorfisme jika σ(a + b) = σ(a) + σ(b), σ(ab) = σ(a)σ(b), dan σ bijektif.
+- **Kedalaman:** Pemetaan σ(a + bi) = a − bi pada Q(i) adalah automorfisme yang disebut konjugasi kompleks.
+- **Istilah dan definisi:** Automorfisme mempertahankan struktur aljabar medan tetapi dapat mengubah posisi elemen.
+- **Notasi:** σ menyatakan pemetaan dari K ke K.
+- **Persamaan atau metode:** Periksa empat sifat: aditif, multiplikatif, bijektif, dan memetakan 1 ke 1.
+- **Asumsi dan batas:** K adalah medan dan σ pemetaan dari K ke dirinya sendiri.
+- **Contoh penerapan:** Untuk σ(a + bi) = a − bi, σ(i · i) = σ(−1) = −1 = σ(i)σ(i).
+- **Kesalahan umum:** Menganggap setiap pemetaan yang aditif pasti automorfisme medan.
+- **Keterkaitan:** Buku 14 Bab 1 untuk definisi lapangan. Bab 2 buku ini, Subbab B untuk bentuk a + bi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Automorfisme lapangan dan aksi pada akar</strong></summary>
+<summary><strong>B. Automorfisme memetakan akar ke akar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Automorfisme lapangan dan aksi pada akar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Automorfisme lapangan dan aksi pada akar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Automorfisme lapangan dan aksi pada akar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Automorfisme lapangan dan aksi pada akar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Automorfisme lapangan dan aksi pada akar” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa automorfisme yang membiarkan koefisien tetap memetakan akar polinomial ke akar polinomial.
+- **Cakupan:** Jika f ∈ F[x], σ fixes F, dan f(α) = 0, maka f(σ(α)) = 0.
+- **Kedalaman:** Untuk f = x² − 2 dan σ(√2) = −√2, f(−√2) = 2 − 2 = 0.
+- **Istilah dan definisi:** Sifat ini membuat automorfisme dapat dibaca sebagai permutasi akar.
+- **Notasi:** σ fixes F berarti σ(a) = a untuk setiap a ∈ F.
+- **Persamaan atau metode:** Substitusi σ(α) ke f, lalu gunakan sifat automorfisme untuk memindahkan σ ke luar polinomial.
+- **Asumsi dan batas:** σ membiarkan F tetap dan f memiliki koefisien di F.
+- **Contoh penerapan:** Untuk f = x³ − 2, jika ∛2 adalah akar, maka σ(∛2) juga akar x³ − 2.
+- **Kesalahan umum:** Menganggap σ harus memetakan α ke α agar f(σ(α)) = 0.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi automorfisme. Bab 5 buku ini, Subbab A untuk grup automorfisme.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Automorfisme lapangan dan aksi pada akar</strong></summary>
+<summary><strong>C. Automorfisme pada ekstensi kuadrat</strong></summary>
 
-**Brief:** Uji “Automorfisme lapangan dan aksi pada akar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan automorfisme Q(√2) atas Q melalui pemetaan akarnya.
+- **Cakupan:** Automorfisme σ dari Q(√2) atas Q ditentukan oleh σ(√2), yang harus berupa akar dari x² − 2.
+- **Kedalaman:** Ada tepat dua automorfisme: identitas dengan σ(√2) = √2 dan σ(√2) = −√2.
+- **Istilah dan definisi:** Pemetaan akar membatasi automorfisme ke pilihan yang sangat terbatas.
+- **Notasi:** σ(√2) menyatakan bayangan √2 di bawah automorfisme.
+- **Persamaan atau metode:** Cari akar polinomial minimal √2, lalu tentukan pemetaan untuk setiap pilihan akar.
+- **Asumsi dan batas:** σ membiarkan Q tetap dan K = Q(√2).
+- **Contoh penerapan:** Untuk σ(√2) = −√2, σ(1 + √2) = 1 − √2.
+- **Kesalahan umum:** Menganggap σ(√2) dapat bernilai 3 karena bilangan itu rasional.
+- **Keterkaitan:** Subbab B di bab ini untuk akar. Bab 5 buku ini, Subbab B untuk ukuran grup.
+
+</details>
+
+<details>
+<summary><strong>D. Aksi automorfisme pada akar ∛2</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bagaimana automorfisme dari Q(∛2, ω) memetakan tiga akar x³ − 2.
+- **Cakupan:** Setiap automorfisme σ atas Q memetakan ∛2 ke salah satu akar x³ − 2 dan ω ke akar x² + x + 1.
+- **Kedalaman:** Untuk σ(∛2) = ω∛2 dan σ(ω) = ω, automorfisme tersebut mengirim akar ∛2 ke ω∛2.
+- **Istilah dan definisi:** Aksi pada akar menentukan automorfisme sepenuhnya karena medan pemisah dibangkitkan oleh akar-akar itu.
+- **Notasi:** ω = (−1 + √−3)/2 menyatakan akar kubik primitif dari satu.
+- **Persamaan atau metode:** Pilih bayangan ∛2 dari tiga kemungkinan, dan bayangan ω dari dua kemungkinan.
+- **Asumsi dan batas:** Medan pemisah dibangkitkan oleh ∛2 dan ω.
+- **Contoh penerapan:** Enam kombinasi pilihan bayangan memberi enam automorfisme yang berbeda.
+- **Kesalahan umum:** Menganggap bayangan ω harus selalu sama dengan ω.
+- **Keterkaitan:** Subbab C di bab ini untuk ekstensi kuadrat. Bab 5 buku ini, Subbab D untuk grup x³ − 2.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: identitas dan medan tanpa perluasan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali identitas sebagai automorfisme dan medan dasar sebagai kasus paling sederhana.
+- **Cakupan:** Pemetaan identitas selalu automorfisme, dan untuk F, hanya identitas yang membiarkan F tetap bila F = K.
+- **Kedalaman:** Untuk K = Q, satu-satunya automorfisme adalah identitas karena 1 dan 0 harus tetap.
+- **Istilah dan definisi:** Kasus ini memberi titik awal untuk menghitung grup automorfisme pada ekstensi yang lebih besar.
+- **Notasi:** id menyatakan pemetaan identitas pada K.
+- **Persamaan atau metode:** Periksa bahwa pemetaan membiarkan semua elemen medan dasar tetap.
+- **Asumsi dan batas:** K = F dan σ membiarkan F tetap.
+- **Contoh penerapan:** Gal(Q/Q) hanya berisi identitas sehingga ukurannya satu.
+- **Kesalahan umum:** Menganggap setiap medan memiliki automorfisme nontrivial.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 5 buku ini, Subbab E untuk grup trivial.
 
 </details>
 
@@ -13412,44 +13616,94 @@
 <details>
 <summary><strong>Bab 5: Grup Galois sebagai grup simetri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup Galois sebagai grup simetri” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Grup Galois sebagai grup simetri”.
+**Fokus bab:** Grup Galois sebagai himpunan automorfisme yang membiarkan medan dasar tetap dan operasi komposisinya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Grup Galois sebagai grup simetri”.
+**Capaian bab:** Pembaca dapat menentukan grup Galois untuk ekstensi kecil dan mengidentifikasinya dengan grup simetri atau grup Klein.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Grup Galois sebagai grup simetri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Grup Galois untuk ekstensi kecil dan identifikasi grupnya. Korespondensi dengan subgrup dibahas di Bab 8 dan Bab 9.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Grup Galois sebagai grup simetri</strong></summary>
+<summary><strong>A. Definisi grup Galois</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Grup Galois sebagai grup simetri” pada Teori Galois.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup Galois Gal(K/F) sebagai himpunan automorfisme K yang membiarkan F tetap.
+- **Cakupan:** Gal(K/F) = {σ : K → K automorfisme dengan σ(a) = a untuk setiap a ∈ F} dengan operasi komposisi.
+- **Kedalaman:** Untuk K = Q(√2) dan F = Q, Gal(K/F) berisi identitas dan σ dengan σ(√2) = −√2.
+- **Istilah dan definisi:** Komposisi automorfisme tetap automorfisme dan invers automorfisme juga automorfisme, sehingga himpunan ini membentuk grup.
+- **Notasi:** Gal(K/F) menyatakan grup Galois dari K atas F.
+- **Persamaan atau metode:** Tulis himpunan automorfisme yang membiarkan F tetap, lalu periksa tertutup terhadap komposisi dan invers.
+- **Asumsi dan batas:** K/F adalah ekstensi medan.
+- **Contoh penerapan:** Komposisi dua automorfisme pada Q(√2) dengan σ(√2) = −√2 memberi identitas.
+- **Kesalahan umum:** Menganggap Gal(K/F) mencakup semua automorfisme K tanpa syarat membiarkan F tetap.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi automorfisme. Buku 11 Bab 4 untuk definisi subgrup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Grup Galois sebagai grup simetri</strong></summary>
+<summary><strong>B. Grup Galois dari ekstensi kuadrat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Grup Galois sebagai grup simetri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Grup Galois sebagai grup simetri</strong></summary>
-
-**Brief:** Susun alur metode untuk “Grup Galois sebagai grup simetri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Grup Galois sebagai grup simetri</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Grup Galois sebagai grup simetri” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan grup Galois dari ekstensi derajat dua sebagai grup berorde dua.
+- **Cakupan:** Jika [K : F] = 2, maka Gal(K/F) memiliki tepat dua elemen dan isomorfik dengan grup siklik C₂.
+- **Kedalaman:** Gal(Q(√2)/Q) ≅ C₂ karena ada dua automorfisme.
+- **Istilah dan definisi:** Grup berorde dua selalu siklik dan abelian, sehingga hanya ada satu struktur grup yang mungkin.
+- **Notasi:** C₂ menyatakan grup siklik berorde dua.
+- **Persamaan atau metode:** Hitung jumlah automorfisme dengan memeriksa pilihan akar polinomial minimal.
+- **Asumsi dan batas:** K/F ekstensi dengan [K : F] = 2 dan K/F Galois.
+- **Contoh penerapan:** Untuk Q(i)/Q, σ(i) = −i memberi automorfisme kedua dan grupnya berorde dua.
+- **Kesalahan umum:** Menganggap setiap ekstensi derajat dua memiliki grup Galois trivial.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Buku 11 Bab 5 untuk subgrup siklik dan orde elemen.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Grup Galois sebagai grup simetri</strong></summary>
+<summary><strong>C. Grup Klein dari dua akar kuadrat</strong></summary>
 
-**Brief:** Uji “Grup Galois sebagai grup simetri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan grup Galois Q(√2, √3) atas Q sebagai grup Klein berorde empat.
+- **Cakupan:** Gal(Q(√2, √3)/Q) memiliki empat elemen, dan setiap elemen berorde dua atau identitas.
+- **Kedalaman:** Empat automorfisme adalah identitas, σ: √2 ↦ −√2 dengan √3 tetap, τ: √3 ↦ −√3 dengan √2 tetap, dan στ.
+- **Istilah dan definisi:** Grup ini isomorfik dengan grup Klein V₄ karena setiap elemen nonidentitas berorde dua dan grupnya abelian.
+- **Notasi:** V₄ menyatakan grup Klein berorde empat.
+- **Persamaan atau metode:** Tentukan bayangan √2 dan √3 secara independen, lalu hitung empat kombinasi pilihan.
+- **Asumsi dan batas:** K = Q(√2, √3) dan derajatnya 4 atas Q.
+- **Contoh penerapan:** Untuk σ dan τ, στ(√6) = √6 karena √6 = √2√3 dan kedua tanda berubah bersama.
+- **Kesalahan umum:** Menganggap grup ini siklik karena ukurannya empat.
+- **Keterkaitan:** Subbab B di bab ini untuk ekstensi kuadrat. Buku 11 Bab 2 untuk contoh grup numerik.
+
+</details>
+
+<details>
+<summary><strong>D. Grup Galois dari x³ − 2</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan grup Galois medan pemisah x³ − 2 atas Q sebagai grup simetri S₃.
+- **Cakupan:** Gal(Q(∛2, ω)/Q) memiliki enam elemen dan isomorfik dengan grup simetri S₃.
+- **Kedalaman:** Setiap automorfisme memetakan tiga akar ∛2, ω∛2, dan ω²∛2 menjadi permutasi berbeda.
+- **Istilah dan definisi:** Aksi pada tiga akar membuat grup ini isomorfik dengan S₃ karena pemetaan akar bersifat injektif.
+- **Notasi:** S₃ menyatakan grup simetri pada tiga unsur.
+- **Persamaan atau metode:** Hitung semua pemetaan akar yang mungkin, lalu periksa bahwa setiap permutasi terjadi tepat sekali.
+- **Asumsi dan batas:** Medan pemisah x³ − 2 atas Q adalah Q(∛2, ω) dengan derajat 6.
+- **Contoh penerapan:** Pemetaan yang mengirim ∛2 ke ω∛2 dan ω ke ω memberi permutasi siklik tiga akar.
+- **Kesalahan umum:** Menganggap grup Galois x³ − 2 berorde tiga karena ada tiga akar.
+- **Keterkaitan:** Subbab C di bab ini untuk grup Klein. Bab 7 buku ini, Subbab B untuk contoh kubik lengkap.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: grup Galois trivial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus grup Galois trivial ketika medan pemisah sama dengan medan dasar.
+- **Cakupan:** Jika K = F, maka Gal(K/F) hanya berisi identitas.
+- **Kedalaman:** Gal(Q/Q) = {id}, dan Gal(Q(√2)/Q(√2)) = {id}.
+- **Istilah dan definisi:** Kasus trivial menunjukkan bahwa grup Galois mengukur perluasan medan dasar.
+- **Notasi:** {id} menyatakan grup trivial yang hanya berisi identitas.
+- **Persamaan atau metode:** Periksa apakah K = F sebelum menghitung automorfisme.
+- **Asumsi dan batas:** F = K sehingga tidak ada elemen baru yang dapat dipetakan secara berbeda.
+- **Contoh penerapan:** Untuk K = Q(i) dan F = Q(i), Gal(K/F) = {id}.
+- **Kesalahan umum:** Menganggap grup Galois selalu nontrivial untuk setiap medan.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 8 buku ini, Subbab E untuk subgrup trivial.
 
 </details>
 
@@ -13458,44 +13712,94 @@
 <details>
 <summary><strong>Bab 6: Polinomial separabel dan inseparabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial separabel dan inseparabel” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial separabel dan inseparabel”.
+**Fokus bab:** Akar berulang, turunan formal polinomial, dan syarat separabilitas yang menentukan apakah grup Galois bekerja dengan baik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial separabel dan inseparabel”.
+**Capaian bab:** Pembaca dapat memeriksa separabilitas dengan turunan formal dan memberi contoh polinomial inseparabel dalam karakteristik positif.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial separabel dan inseparabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pemeriksaan separabilitas untuk polinomial kecil. Teori karakteristik lanjutan dan medan sempurna tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Polinomial separabel dan inseparabel</strong></summary>
+<summary><strong>A. Akar berulang dan turunan formal</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Polinomial separabel dan inseparabel” dalam Teori Galois dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan polinomial separabel sebagai polinomial tanpa akar berulang di medan pemisahnya.
+- **Cakupan:** f separabel jika setiap akarnya bermultiplisitas satu di medan pemisah, yang setara dengan gcd(f, f′) = 1 bila karakteristik medan nol.
+- **Kedalaman:** f(x) = (x − 1)² memiliki akar berulang 1, sehingga f tidak separabel.
+- **Istilah dan definisi:** Turunan formal memberi cara mekanis untuk mendeteksi akar berulang tanpa mencari semua akar.
+- **Notasi:** f′ menyatakan turunan formal f terhadap x.
+- **Persamaan atau metode:** Hitung f′, lalu cari faktor persekutuan terbesar antara f dan f′ dengan algoritma Euclid.
+- **Asumsi dan batas:** f berada di F[x] dan F adalah medan yang menjadi medan dasar analisis.
+- **Contoh penerapan:** Untuk f(x) = x³ − 2, f′(x) = 3x², dan gcd(f, f′) = 1 sehingga f separabel.
+- **Kesalahan umum:** Menganggap setiap polinomial dengan koefisien bulat tidak mungkin memiliki akar berulang.
+- **Keterkaitan:** Buku 03 Bab 8 untuk multiplisitas akar. Buku 14 Bab 9 untuk ekstensi separabel.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Polinomial separabel dan inseparabel</strong></summary>
+<summary><strong>B. Separabilitas dalam karakteristik nol</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial separabel dan inseparabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Polinomial separabel dan inseparabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Polinomial separabel dan inseparabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Polinomial separabel dan inseparabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Polinomial separabel dan inseparabel” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa semua polinomial tak tereduksi atas medan karakteristik nol bersifat separabel.
+- **Cakupan:** Jika f tak tereduksi atas F dengan karakteristik 0, maka f dan f′ tidak memiliki faktor persekutuan nontrivial.
+- **Kedalaman:** x² − 2 tak tereduksi atas Q dan separabel karena turunannya 2x tidak berbagi faktor dengannya.
+- **Istilah dan definisi:** Dalam karakteristik nol, pembagi persekutuan selalu konstanta untuk polinomial tak tereduksi.
+- **Notasi:** Karakteristik medan F menyatakan bilangan bulat positif terkecil p dengan p · 1 = 0, atau nol bila tidak ada.
+- **Persamaan atau metode:** Untuk polinomial tak tereduksi, hitung turunan dan tunjukkan gcd bernilai konstanta.
+- **Asumsi dan batas:** F adalah medan berkarakteristik nol dan semua polinomial diperiksa di atas F.
+- **Contoh penerapan:** Untuk f(x) = x⁵ − 4x + 2 atas Q, f tak tereduksi dan karenanya separabel.
+- **Kesalahan umum:** Menganggap bahwa separabilitas dapat gagal atas Q karena adanya akar kompleks.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Buku 14 Bab 2 untuk karakteristik lapangan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Polinomial separabel dan inseparabel</strong></summary>
+<summary><strong>C. Contoh inseparabel dalam karakteristik dua</strong></summary>
 
-**Brief:** Uji “Polinomial separabel dan inseparabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengidentifikasi polinomial inseparabel atas medan karakteristik dua.
+- **Cakupan:** Atas F₂(t), polinomial x² − t tak tereduksi dan turunannya 2x = 0, sehingga turunannya tidak membantu memisahkan akar.
+- **Kedalaman:** x² − t memiliki akar √t dengan multiplisitas dua di medan pemisahnya, sehingga x² − t tidak separabel.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa separabilitas bergantung pada karakteristik medan.
+- **Notasi:** F₂(t) menyatakan medan pecahan rasional atas F₂ dengan variabel t.
+- **Persamaan atau metode:** Hitung turunan formal x² − t, periksa bahwa hasilnya nol, lalu simpulkan inseparabilitas.
+- **Asumsi dan batas:** F = F₂(t) berkarakteristik dua dan f = x² − t tak tereduksi atas F.
+- **Contoh penerapan:** Dalam F₂(t)(√t), polinomial x² − t = (x − √t)² karena (x − √t)² = x² − 2√t x + t = x² + t.
+- **Kesalahan umum:** Menganggap x² − t tidak tak tereduksi atas F₂(t) hanya karena t tampak sederhana.
+- **Keterkaitan:** Buku 14 Bab 14 untuk konsep dasar inseparabel. Subbab B di bab ini untuk perbandingan karakteristik nol.
+
+</details>
+
+<details>
+<summary><strong>D. Pengaruh karakteristik pada turunan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa turunan dari x^p dalam karakteristik p menjadi nol.
+- **Cakupan:** Jika karakteristik medan adalah p, maka d/dx(x^p) = p x^(p−1) = 0.
+- **Kedalaman:** Atas F₃, turunan x³ adalah 3x² = 0, sehingga x³ − a memiliki turunan nol.
+- **Istilah dan definisi:** Penurunan ini menjelaskan mengapa polinomial bentuk x^p − a sering menjadi contoh inseparabel.
+- **Notasi:** p menyatakan karakteristik medan yang berupa bilangan prima.
+- **Persamaan atau metode:** Hitung turunan formal, kalikan koefisien dengan bilangan bulat, lalu reduksi modulo p.
+- **Asumsi dan batas:** F berkarakteristik p dan p bilangan prima.
+- **Contoh penerapan:** Untuk F₃, turunan x⁶ − 2 adalah 6x⁵ = 0 karena 6 ≡ 0 mod 3.
+- **Kesalahan umum:** Menganggap turunan selalu nol untuk setiap polinomial dalam karakteristik p.
+- **Keterkaitan:** Subbab C di bab ini untuk contoh dua. Buku 14 Bab 14 untuk konsep inseparabel.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar berulang atas medan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus polinomial dengan akar berulang atas Q yang tetap tidak separabel.
+- **Cakupan:** f = (x − 2)² memiliki akar 2 dengan multiplisitas dua, sehingga tidak separabel.
+- **Kedalaman:** Dalam karakteristik nol, polinomial tak tereduksi selalu separabel, tetapi polinomial tereduksi dengan faktor kuadrat dapat gagal.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa pemeriksaan separabilitas perlu dilakukan sebelum menerapkan teori Galois.
+- **Notasi:** Multiplisitas akar menyatakan banyaknya kemunculan akar sebagai faktor linear.
+- **Persamaan atau metode:** Faktorkan polinomial, lalu periksa apakah ada faktor linear yang berulang.
+- **Asumsi dan batas:** f tidak tak tereduksi atas Q.
+- **Contoh penerapan:** Untuk f = (x − 2)²(x + 1), gcd(f, f′) = x − 2 ≠ 1 sehingga f tidak separabel.
+- **Kesalahan umum:** Menganggap polinomial tereduksi selalu separabel dalam karakteristik nol.
+- **Keterkaitan:** Subbab B di bab ini untuk polinomial tak tereduksi. Buku 03 Bab 8 untuk multiplisitas akar.
 
 </details>
 
@@ -13504,44 +13808,94 @@
 <details>
 <summary><strong>Bab 7: Medan pemisah dan konstruksi contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan pemisah dan konstruksi contoh” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Medan pemisah dan konstruksi contoh”.
+**Fokus bab:** Konstruksi medan pemisah untuk polinomial kecil dan penghitungan derajatnya dengan hukum menara.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Medan pemisah dan konstruksi contoh”.
+**Capaian bab:** Pembaca dapat menentukan medan pemisah dari x² + 1, x³ − 2, x⁴ − 2, dan polinomial siklotomik, lalu menghitung derajatnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Medan pemisah dan konstruksi contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konstruksi contoh dengan derajat rendah. Medan pemisah umum untuk derajat tinggi tidak dihitung secara eksplisit.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Medan pemisah dan konstruksi contoh</strong></summary>
+<summary><strong>A. Medan pemisah x² + 1</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Medan pemisah dan konstruksi contoh” dalam Teori Galois; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan medan pemisah x² + 1 atas Q sebagai Q(i).
+- **Cakupan:** Akar x² + 1 adalah i dan −i, sehingga medan pemisahnya Q(i) dengan [Q(i) : Q] = 2.
+- **Kedalaman:** Q(i) memuat kedua akar karena −i = −1 · i berada di Q(i).
+- **Istilah dan definisi:** Contoh ini adalah ekstensi kuadrat paling sederhana yang menghasilkan grup Galois C₂.
+- **Notasi:** Q(i) = {a + bi : a, b ∈ Q} menyatakan medan bilangan Gauss rasional.
+- **Persamaan atau metode:** Tentukan akar polinomial, lalu bentuk ekstensi yang memuat semuanya.
+- **Asumsi dan batas:** f = x² + 1 ∈ Q[x] dengan karakteristik nol.
+- **Contoh penerapan:** Gal(Q(i)/Q) ≅ C₂ dengan σ(i) = −i sebagai elemen nonidentitas.
+- **Kesalahan umum:** Menganggap medan pemisah x² + 1 adalah R karena akarnya kompleks.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk grup berorde dua. Buku 09 Bab 2 untuk bentuk a + bi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Medan pemisah dan konstruksi contoh</strong></summary>
+<summary><strong>B. Medan pemisah x³ − 2</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Medan pemisah dan konstruksi contoh” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Medan pemisah dan konstruksi contoh</strong></summary>
-
-**Brief:** Susun alur metode untuk “Medan pemisah dan konstruksi contoh”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Medan pemisah dan konstruksi contoh</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Medan pemisah dan konstruksi contoh” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan medan pemisah x³ − 2 atas Q dan derajatnya.
+- **Cakupan:** Medan pemisah x³ − 2 atas Q adalah Q(∛2, ω) dengan [Q(∛2, ω) : Q] = 6.
+- **Kedalaman:** Q(∛2) memiliki derajat 3, dan Q(∛2, ω) = Q(∛2)(ω) memiliki derajat 2 atas Q(∛2) karena x² + x + 1 tak tereduksi atas Q(∛2).
+- **Istilah dan definisi:** Derajat total 6 diperoleh dengan hukum menara dan menjelaskan bahwa grup Galois berorde enam.
+- **Notasi:** ω = (−1 + √−3)/2 memenuhi ω² + ω + 1 = 0.
+- **Persamaan atau metode:** Tentukan derajat Q(∛2), lalu tentukan derajat ekstensi dengan ω, lalu kalikan.
+- **Asumsi dan batas:** f = x³ − 2 tak tereduksi atas Q karena tidak punya akar rasional.
+- **Contoh penerapan:** Gal(Q(∛2, ω)/Q) ≅ S₃ dari Bab 5, Subbab D.
+- **Kesalahan umum:** Menganggap medan pemisah x³ − 2 adalah Q(∛2) saja.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk grup x³ − 2. Buku 14 Bab 12 untuk ekstensi kubik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Medan pemisah dan konstruksi contoh</strong></summary>
+<summary><strong>C. Medan pemisah x⁴ − 2</strong></summary>
 
-**Brief:** Uji “Medan pemisah dan konstruksi contoh” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan medan pemisah x⁴ − 2 atas Q dan derajatnya sebagai delapan.
+- **Cakupan:** Medan pemisah x⁴ − 2 atas Q adalah Q(⁴√2, i) dengan derajat 8.
+- **Kedalaman:** [Q(⁴√2) : Q] = 4 karena x⁴ − 2 tak tereduksi atas Q, dan [Q(⁴√2, i) : Q(⁴√2)] = 2 karena i ∉ Q(⁴√2) yang real.
+- **Istilah dan definisi:** Hukum menara memberi 4 · 2 = 8 sebagai derajat total.
+- **Notasi:** ⁴√2 menyatakan akar real positif dari x⁴ − 2.
+- **Persamaan atau metode:** Tentukan derajat Q(⁴√2), periksa apakah i berada dalam medan itu, lalu hitung derajat ekstensi kedua.
+- **Asumsi dan batas:** f = x⁴ − 2 tak tereduksi atas Q menurut kriteria Eisenstein dengan p = 2.
+- **Contoh penerapan:** Grup Galois berorde 8 adalah grup dihedral D₄ dengan delapan elemen.
+- **Kesalahan umum:** Menganggap Q(⁴√2) memuat i karena ⁴√2 bernilai real.
+- **Keterkaitan:** Buku 03 Bab 9 untuk faktorisasi atas bilangan real. Bab 12 buku ini untuk kriteria dengan radikal.
+
+</details>
+
+<details>
+<summary><strong>D. Medan siklotomik Q(ζₚ)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan medan pemisah x^p − 1 atas Q sebagai Q(ζₚ) dengan derajat p − 1.
+- **Cakupan:** Untuk bilangan prima p, Q(ζₚ) memiliki derajat p − 1 atas Q dengan ζₚ = e^(2πi/p).
+- **Kedalaman:** Untuk p = 5, Q(ζ₅) memiliki derajat 4 dan grup Galois isomorfik dengan (ℤ/5ℤ)^× berorde empat.
+- **Istilah dan definisi:** Hasil ini menunjukkan bahwa grup Galois medan siklotomik dapat dihitung dari aritmetika modulo p.
+- **Notasi:** ζₚ menyatakan akar primitif pangkat p dari satu.
+- **Persamaan atau metode:** Gunakan polinomial siklotomik Φₚ(x) = 1 + x + ⋯ + x^(p−1) dan tunjukkan bahwa tak tereduksi.
+- **Asumsi dan batas:** p bilangan prima dan Φₚ tak tereduksi atas Q.
+- **Contoh penerapan:** Automorfisme ζₚ ↦ ζₚ^k untuk k ∈ {1, ⋯, p − 1} memberi grup berorde p − 1.
+- **Kesalahan umum:** Menganggap Q(ζₚ) selalu sama dengan Q(i) untuk setiap prima p.
+- **Keterkaitan:** Buku 14 Bab 11 untuk akar satuan dan siklotomik. Bab 10 buku ini, Subbab C untuk contoh siklik C₃.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial yang sudah terpecah</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali medan pemisah yang sama dengan medan dasar untuk polinomial yang sudah terpecah.
+- **Cakupan:** Jika f = (x − 2)(x + 2) atas Q, medan pemisahnya Q dengan derajat 1.
+- **Kedalaman:** Medan pemisah x² − 4 atas Q adalah Q karena akar 2 dan −2 sudah berada di Q.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa ekstensi tidak diperlukan ketika semua akar rasional.
+- **Notasi:** Medan pemisah menyatakan ekstensi terkecil yang memuat semua akar.
+- **Persamaan atau metode:** Faktorkan polinomial di medan dasar, lalu periksa apakah semua faktor linear.
+- **Asumsi dan batas:** f memiliki semua akarnya di Q.
+- **Contoh penerapan:** Gal(Q/Q) = {id} sehingga grup Galois trivial.
+- **Kesalahan umum:** Menganggap setiap polinomial kuadrat memerlukan ekstensi kuadrat untuk medan pemisahnya.
+- **Keterkaitan:** Subbab A di bab ini untuk perbandingan. Bab 2 buku ini, Subbab C untuk definisi medan pemisah.
 
 </details>
 
@@ -13550,44 +13904,94 @@
 <details>
 <summary><strong>Bab 8: Subgrup dan medan antara</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup dan medan antara” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Subgrup dan medan antara”.
+**Fokus bab:** Medan antara sebagai objek di antara medan dasar dan medan yang lebih besar, serta hubungannya dengan subgrup grup Galois.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Subgrup dan medan antara”.
+**Capaian bab:** Pembaca dapat menentukan medan antara dan subgrup yang sesuai untuk ekstensi kecil, serta menghitung ukuran medan tetap.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup dan medan antara” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Penentuan medan antara untuk ekstensi kecil. Korespondensi penuh dibahas di Bab 9.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subgrup dan medan antara</strong></summary>
+<summary><strong>A. Medan antara</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Subgrup dan medan antara” dalam Teori Galois. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan medan antara E sebagai medan dengan F ⊆ E ⊆ K.
+- **Cakupan:** Untuk Q ⊆ Q(√2, √3), medan antara meliputi Q(√2), Q(√3), dan Q(√6).
+- **Kedalaman:** Q(√6) adalah medan antara karena √6 = √2 · √3 berada dalam Q(√2, √3).
+- **Istilah dan definisi:** Medan antara menyusun struktur bertingkat dari ekstensi besar.
+- **Notasi:** E menyatakan medan antara yang berada di antara F dan K.
+- **Persamaan atau metode:** Tulis semua elemen tunggal atau pasangan akar yang membentuk medan, lalu periksa tertutup terhadap operasi.
+- **Asumsi dan batas:** F ⊆ E ⊆ K dan E adalah medan.
+- **Contoh penerapan:** Q(√2) memiliki derajat 2 atas Q dan Q(√2, √3) memiliki derajat 4 atas Q.
+- **Kesalahan umum:** Menganggap setiap himpunan bilangan yang memuat Q adalah medan antara.
+- **Keterkaitan:** Bab 4 buku ini, Subbab D untuk hukum menara. Buku 14 Bab 4 untuk derajat ekstensi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subgrup dan medan antara</strong></summary>
+<summary><strong>B. Dari subgrup ke medan tetap</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgrup dan medan antara” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subgrup dan medan antara</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subgrup dan medan antara”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subgrup dan medan antara</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subgrup dan medan antara” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan medan tetap K^H sebagai himpunan elemen K yang tetap di bawah setiap anggota H.
+- **Cakupan:** Untuk subgrup H dari Gal(K/F), K^H = {a ∈ K : σ(a) = a untuk setiap σ ∈ H} adalah medan antara F dan K.
+- **Kedalaman:** Untuk V₄ dari Bab 5, subgrup {id, σ} memiliki medan tetap Q(√3).
+- **Istilah dan definisi:** Subgrup membangun medan antara secara sistematis.
+- **Notasi:** K^H menyatakan medan tetap dari subgrup H.
+- **Persamaan atau metode:** Cari elemen yang tetap oleh semua σ di H, lalu tunjukkan himpunan itu medan dan memuat F.
+- **Asumsi dan batas:** H adalah subgrup dari Gal(K/F) yang dipilih untuk analisis medan tetap.
+- **Contoh penerapan:** Untuk H = {id, σ} dengan σ(√2) = −√2 dan σ(√3) = √3, medan tetap memuat √3 tetapi bukan √2.
+- **Kesalahan umum:** Menganggap K^H selalu sama dengan F untuk setiap subgrup.
+- **Keterkaitan:** Bab 9 buku ini untuk korespondensi penuh. Buku 11 Bab 4 untuk definisi subgrup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subgrup dan medan antara</strong></summary>
+<summary><strong>C. Derajat medan tetap</strong></summary>
 
-**Brief:** Uji “Subgrup dan medan antara” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan hubungan antara ukuran subgrup dan derajat ekstensi K atas medan tetapnya.
+- **Cakupan:** Untuk grup berhingga H dari automorfisme K, [K : K^H] = |H|.
+- **Kedalaman:** Untuk H = Gal(K/F) dengan K/F Galois, K^H = F dan [K : F] = |Gal(K/F)|.
+- **Istilah dan definisi:** Derajat ekstensi terhubung langsung dengan jumlah automorfisme yang dapat dibedakan.
+- **Notasi:** |H| menyatakan banyaknya elemen dalam H.
+- **Persamaan atau metode:** Hitung |H|, lalu bandingkan dengan derajat [K : K^H] yang ditentukan oleh struktur medan.
+- **Asumsi dan batas:** K/F ekstensi berhingga dan H ⊆ Aut(K).
+- **Contoh penerapan:** Untuk V₄ = Gal(Q(√2, √3)/Q), subgrup {id, σ} berorde 2 memberi [K : K^H] = 2.
+- **Kesalahan umum:** Menganggap [K : K^H] selalu sama dengan [K : F] tanpa memeriksa H.
+- **Keterkaitan:** Subbab B di bab ini untuk medan tetap. Bab 5 buku ini, Subbab C untuk grup Klein.
+
+</details>
+
+<details>
+<summary><strong>D. Subgrup yang sesuai dengan medan antara</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan subgrup Gal(K/E) yang sesuai dengan medan antara E.
+- **Cakupan:** Gal(K/E) = {σ ∈ Gal(K/F) : σ(a) = a untuk setiap a ∈ E} adalah subgrup Gal(K/F).
+- **Kedalaman:** Untuk E = Q(√2) dalam Q(√2, √3), Gal(K/E) berisi identitas dan τ dengan τ(√3) = −√3.
+- **Istilah dan definisi:** Subgrup ini menjembatani medan antara ke grup automorfisme dari ekstensi yang lebih besar.
+- **Notasi:** Gal(K/E) menyatakan subgrup automorfisme K yang membiarkan E tetap.
+- **Persamaan atau metode:** Tentukan automorfisme yang membiarkan E tetap, lalu periksa tertutup terhadap komposisi.
+- **Asumsi dan batas:** E ⊆ K dan Gal(K/E) ⊆ Gal(K/F).
+- **Contoh penerapan:** Untuk E = Q(√6), elemen σ dan τ keduanya memetakan √6 ke −√6 sehingga hanya στ dan identitas yang membiarkannya tetap.
+- **Kesalahan umum:** Menganggap Gal(K/E) selalu sama dengan Gal(K/F).
+- **Keterkaitan:** Bab 9 buku ini untuk hubungan E dan Gal(K/E). Buku 11 Bab 4 untuk subgrup.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: subgrup trivial dan grup penuh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali medan tetap untuk subgrup trivial dan subgrup penuh.
+- **Cakupan:** Untuk H = {id}, K^H = K. Untuk H = Gal(K/F) dengan K/F Galois, K^H = F.
+- **Kedalaman:** Untuk Q(√2)/Q, subgrup penuh C₂ memberi medan tetap Q.
+- **Istilah dan definisi:** Kasus ini memberi batas atas dan bawah dalam korespondensi.
+- **Notasi:** H = {id} menyatakan subgrup trivial dari Gal(K/F).
+- **Persamaan atau metode:** Periksa elemen yang tetap oleh semua anggota H, lalu bandingkan dengan K dan F.
+- **Asumsi dan batas:** K/F adalah ekstensi Galois berhingga dengan grup Gal(K/F).
+- **Contoh penerapan:** Untuk Q(i)/Q, subgrup {id} memberi medan tetap Q(i) dan subgrup penuh memberi Q.
+- **Kesalahan umum:** Menganggap medan tetap subgrup trivial selalu sama dengan F.
+- **Keterkaitan:** Subbab B di bab ini untuk medan tetap. Bab 9 buku ini, Subbab A untuk korespondensi.
 
 </details>
 
@@ -13596,44 +14000,94 @@
 <details>
 <summary><strong>Bab 9: Korespondensi dasar Galois</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Korespondensi dasar Galois” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Korespondensi dasar Galois”.
+**Fokus bab:** Korespondensi antara medan antara dan subgrup grup Galois untuk ekstensi Galois berhingga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Korespondensi dasar Galois”.
+**Capaian bab:** Pembaca dapat menggunakan korespondensi Galois untuk memeriksa normalitas medan antara dan menghitung indeks yang sesuai dengan derajat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Korespondensi dasar Galois” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Korespondensi untuk ekstensi Galois berhingga. Bukti penuh diberikan secara terbatas pada langkah yang menjadi inti contoh.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Korespondensi dasar Galois</strong></summary>
+<summary><strong>A. Teorema dasar korespondensi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Korespondensi dasar Galois” dalam Teori Galois, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema dasar korespondensi Galois untuk ekstensi Galois berhingga K/F.
+- **Cakupan:** Pemetaan E ↦ Gal(K/E) dari medan antara ke subgrup adalah bijeksi, dengan invers H ↦ K^H.
+- **Kedalaman:** Untuk V₄ dari Q(√2, √3), ada lima medan antara dan lima subgrup yang berkorespondensi.
+- **Istilah dan definisi:** Teorema ini memungkinkan penghitungan medan antara lewat penghitungan subgrup.
+- **Notasi:** K/F Galois berarti K/F normal dan separabel.
+- **Persamaan atau metode:** Tulis semua subgrup, hitung medan tetapnya, lalu periksa bahwa pemetaan itu saling invers.
+- **Asumsi dan batas:** K/F Galois berhingga dan G = Gal(K/F).
+- **Contoh penerapan:** Subgrup {id}, tiga subgrup berorde dua, dan G sendiri memberi lima subgrup yang berkorespondensi dengan kelima medan antara.
+- **Kesalahan umum:** Menganggap korespondensi berlaku untuk setiap ekstensi berhingga tanpa syarat Galois.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 6 buku ini untuk ekstensi inseparabel.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Korespondensi dasar Galois</strong></summary>
+<summary><strong>B. Urutan terbalik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Korespondensi dasar Galois” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Korespondensi dasar Galois</strong></summary>
-
-**Brief:** Susun alur metode untuk “Korespondensi dasar Galois”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Korespondensi dasar Galois</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Korespondensi dasar Galois” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa inklusi antara medan antara dibalik menjadi inklusi antara subgrup.
+- **Cakupan:** E₁ ⊆ E₂ jika dan hanya jika Gal(K/E₂) ⊆ Gal(K/E₁).
+- **Kedalaman:** Untuk E₁ = Q dan E₂ = Q(√2), Gal(K/Q(√2)) ⊆ Gal(K/Q) dalam Q(√2, √3).
+- **Istilah dan definisi:** Urutan terbalik membantu memeriksa inklusi tanpa menghitung semua elemen.
+- **Notasi:** ⊆ menyatakan inklusi himpunan atau subgrup.
+- **Persamaan atau metode:** Bandingkan dua medan antara, lalu bandingkan subgrup yang sesuai dengannya.
+- **Asumsi dan batas:** E₁ dan E₂ medan antara dari K/F.
+- **Contoh penerapan:** Untuk E₁ = Q(√2) dan E₂ = Q(√2, √3) = K, Gal(K/K) = {id} ⊆ Gal(K/Q(√2)).
+- **Kesalahan umum:** Menganggap inklusi medan antara selalu berbalik menjadi kesamaan subgrup.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Subbab C di bab ini untuk derajat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Korespondensi dasar Galois</strong></summary>
+<summary><strong>C. Derajat dan indeks</strong></summary>
 
-**Brief:** Uji “Korespondensi dasar Galois” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghubungkan derajat medan antara dengan indeks subgrup yang sesuai.
+- **Cakupan:** Untuk E antara F dan K, [E : F] = [G : Gal(K/E)] dengan G = Gal(K/F).
+- **Kedalaman:** Untuk E = Q(√2) dalam Q(√2, √3), [E : Q] = 2 dan indeks Gal(K/E) dalam V₄ adalah 2.
+- **Istilah dan definisi:** Hubungan ini menjadikan derajat dan indeks dua sisi dari satu korespondensi.
+- **Notasi:** [G : H] menyatakan indeks subgrup H dalam G.
+- **Persamaan atau metode:** Hitung |G| dan |H|, lalu bagi untuk memperoleh indeks dan bandingkan dengan derajat medan antara.
+- **Asumsi dan batas:** K/F Galois dan E antara F dan K.
+- **Contoh penerapan:** Untuk G = S₃ dan H = ⟨τ⟩ berorde 2, indeks H adalah 3 dan derajat medan tetapnya atas Q adalah 3.
+- **Kesalahan umum:** Menganggap [E : F] selalu sama dengan |G| untuk setiap medan antara.
+- **Keterkaitan:** Subbab A di bab ini untuk korespondensi. Buku 11 Bab 8 untuk indeks dan teorema Lagrange.
+
+</details>
+
+<details>
+<summary><strong>D. Subgrup normal dan ekstensi normal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa medan antara E atas F bersifat Galois jika dan hanya jika Gal(K/E) normal dalam G.
+- **Cakupan:** E/F Galois jika dan hanya jika Gal(K/E) ⊲ Gal(K/F); dalam kasus itu Gal(E/F) ≅ Gal(K/F) / Gal(K/E).
+- **Kedalaman:** Dalam S₃ dari x³ − 2, subgrup berorde dua tidak normal, dan medan tetapnya Q(∛2) tidak Galois atas Q.
+- **Istilah dan definisi:** Subgrup normal menentukan grup faktor yang sesuai dengan ekstensi medan antara.
+- **Notasi:** ⊲ menyatakan subgrup normal.
+- **Persamaan atau metode:** Periksa apakah gHg⁻¹ = H untuk setiap g dalam grup, lalu simpulkan normalitas medan antara.
+- **Asumsi dan batas:** K/F Galois dan E medan antara.
+- **Contoh penerapan:** Untuk H = ⟨τ⟩ dalam S₃, gHg⁻¹ menghasilkan subgrup berorde dua lain sehingga H tidak normal.
+- **Kesalahan umum:** Menganggap setiap medan antara dari ekstensi Galois adalah ekstensi Galois.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk x³ − 2. Buku 11 Bab 9 untuk subgrup normal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ekstensi tanpa subgrup nontrivial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus ekstensi Galois dengan grup trivial sebagai korespondensi tunggal.
+- **Cakupan:** Jika Gal(K/F) = {id}, maka K = F dan korespondensi hanya memuat satu medan antara.
+- **Kedalaman:** Untuk K/F dengan [K : F] = 1, hanya F = K yang tersedia.
+- **Istilah dan definisi:** Kasus ini memperlihatkan bahwa korespondensi dapat tereduksi menjadi satu titik.
+- **Notasi:** {id} menyatakan grup trivial yang hanya berisi identitas.
+- **Persamaan atau metode:** Periksa derajat [K : F], lalu bandingkan dengan jumlah medan antara.
+- **Asumsi dan batas:** K/F Galois dengan derajat 1.
+- **Contoh penerapan:** Untuk K = Q, medan antara hanya Q dan subgrup hanya {id}.
+- **Kesalahan umum:** Menganggap setiap ekstensi Galois memiliki medan antara nontrivial.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 4 buku ini, Subbab E untuk kasus trivial.
 
 </details>
 
@@ -13642,44 +14096,94 @@
 <details>
 <summary><strong>Bab 10: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial kuadrat dan kubik sebagai studi kasus” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial kuadrat dan kubik sebagai studi kasus”.
+**Fokus bab:** Grup Galois polinomial kuadrat dan kubik yang dihitung dari diskriminan dan sifat tereduksi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial kuadrat dan kubik sebagai studi kasus”.
+**Capaian bab:** Pembaca dapat menentukan grup Galois kuadrat dan kubik dengan diskriminan, lalu membedakan kasus tereduksi dan tak tereduksi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial kuadrat dan kubik sebagai studi kasus” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kuadrat dan kubik atas Q atau medan karakteristik nol. Kuartik dan kuintik dibahas di Bab 12 sampai Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
+<summary><strong>A. Grup Galois kuadrat</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Polinomial kuadrat dan kubik sebagai studi kasus” dalam Teori Galois.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan grup Galois polinomial kuadrat tak tereduksi atas F dengan karakteristik bukan dua.
+- **Cakupan:** Untuk f = x² + bx + c tak tereduksi, Gal(f) ≅ C₂ jika diskriminan b² − 4c bukan kuadrat di F.
+- **Kedalaman:** Untuk x² − 2, diskriminannya 8 bukan kuadrat di Q, sehingga grupnya C₂.
+- **Istilah dan definisi:** Grup kuadrat hanya memiliki dua kemungkinan, yaitu C₂ atau trivial, sehingga pemeriksaan diskriminan cukup.
+- **Notasi:** Diskriminan Δ = b² − 4c menentukan apakah akar berada di F.
+- **Persamaan atau metode:** Hitung Δ, periksa apakah kuadrat sempurna di F, lalu tentukan grupnya.
+- **Asumsi dan batas:** F berkarakteristik bukan dua dan f tak tereduksi atas F.
+- **Contoh penerapan:** Untuk x² − 4, Δ = 16 = 4², sehingga akarnya ±2 berada di Q dan grupnya trivial.
+- **Kesalahan umum:** Menganggap setiap polinomial kuadrat memiliki grup Galois C₂.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk Q(i). Buku 03 Bab 8 untuk akar polinomial kuadrat.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
+<summary><strong>B. Grup Galois kubik tak tereduksi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial kuadrat dan kubik sebagai studi kasus” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
-
-**Brief:** Susun alur metode untuk “Polinomial kuadrat dan kubik sebagai studi kasus”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Polinomial kuadrat dan kubik sebagai studi kasus” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan grup Galois kubik tak tereduksi x³ + px + q atas Q dengan diskriminan Δ = −4p³ − 27q².
+- **Cakupan:** Gal(f) ≅ C₃ jika Δ kuadrat di Q, dan Gal(f) ≅ S₃ jika Δ bukan kuadrat di Q.
+- **Kedalaman:** Untuk x³ − 2, Δ = −27 · 4 = −108 bukan kuadrat sehingga grupnya S₃.
+- **Istilah dan definisi:** Diskriminan kubik membedakan dua kemungkinan grup tanpa menghitung medan pemisah secara penuh.
+- **Notasi:** Δ menyatakan diskriminan kubik tereduksi.
+- **Persamaan atau metode:** Substitusi p dan q ke rumus Δ, lalu periksa apakah Δ kuadrat sempurna atas Q.
+- **Asumsi dan batas:** f = x³ + px + q tak tereduksi atas Q dan karakteristik nol.
+- **Contoh penerapan:** Untuk x³ − 3x + 1, Δ = −4(−3)³ − 27 = 108 − 27 = 81 = 9², sehingga grupnya C₃.
+- **Kesalahan umum:** Menganggap semua kubik tak tereduksi memiliki grup S₃.
+- **Keterkaitan:** Subbab A di bab ini untuk kuadrat. Bab 11 buku ini, Subbab A untuk grup permutasi akar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
+<summary><strong>C. Medan pemisah x³ − 3x + 1</strong></summary>
 
-**Brief:** Uji “Polinomial kuadrat dan kubik sebagai studi kasus” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan medan pemisah x³ − 3x + 1 atas Q sebagai medan siklotomik real berderajat tiga.
+- **Cakupan:** Akar-akar x³ − 3x + 1 adalah 2cos(2π/9), 2cos(4π/9), dan 2cos(8π/9).
+- **Kedalaman:** Medan pemisahnya Q(cos(2π/9)) dengan derajat 3 atas Q, dan grup Galois C₃.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa kubik tak tereduksi dapat memiliki grup siklik dengan akar bernilai real.
+- **Notasi:** cos menyatakan fungsi kosinus.
+- **Persamaan atau metode:** Substitusi x = 2cos θ ke persamaan, gunakan identitas cos 3θ, lalu cari θ yang memenuhi.
+- **Asumsi dan batas:** f = x³ − 3x + 1 tak tereduksi atas Q dan memiliki tiga akar real.
+- **Contoh penerapan:** Untuk x = 2cos(2π/9), x³ − 3x = 2cos(2π/3) = −1, sehingga x³ − 3x + 1 = 0.
+- **Kesalahan umum:** Menganggap medan pemisah kubik selalu berderajat enam.
+- **Keterkaitan:** Bab 10 buku ini, Subbab B untuk diskriminan. Buku 14 Bab 11 untuk ekstensi siklotomik.
+
+</details>
+
+<details>
+<summary><strong>D. Diskriminan dan grup bilangan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa diskriminan kuadrat sempurna bersesuaian dengan grup Galois yang berada di A_n.
+- **Cakupan:** Grup Galois dari polinomial terletak dalam A_n jika dan hanya jika diskriminannya kuadrat sempurna di medan dasar.
+- **Kedalaman:** Untuk kubik, grup C₃ berada dalam A₃ dan grup S₃ tidak berada dalam A₃.
+- **Istilah dan definisi:** Hubungan ini menjelaskan mengapa diskriminan menjadi alat cepat untuk menentukan grup.
+- **Notasi:** A_n menyatakan grup permutasi genap pada n unsur.
+- **Persamaan atau metode:** Hitung diskriminan, lalu periksa apakah grup Galois hanya memuat permutasi genap.
+- **Asumsi dan batas:** f polinomial separabel atas F dengan akar-akar yang dipermutasi oleh grup Galois.
+- **Contoh penerapan:** Konjugasi kompleks σ dengan σ(∛2) = ∛2 dan σ(ω) = ω² menukar ω∛2 dan ω²∛2, yaitu permutasi ganjil, sehingga grupnya tidak berada di A₃.
+- **Kesalahan umum:** Menganggap diskriminan kuadrat selalu berarti grup Galois trivial.
+- **Keterkaitan:** Bab 11 buku ini, Subbab A untuk aksi permutasi. Buku 11 Bab 6 untuk notasi siklus.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: kubik yang tereduksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa kubik yang memiliki akar rasional tereduksi menjadi kuadrat dan grupnya ikut berubah.
+- **Cakupan:** Untuk x³ − 1 = (x − 1)(x² + x + 1), medan pemisahnya Q(ω) dengan grup Galois C₂.
+- **Kedalaman:** Diskriminan x³ − 1 adalah −27 yang bukan kuadrat, tetapi grupnya C₂ karena polinomialnya tereduksi.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa rumus diskriminan kubik hanya berlaku untuk kubik tak tereduksi.
+- **Notasi:** ω menyatakan akar primitif pangkat tiga dari satu.
+- **Persamaan atau metode:** Faktorkan kubik sebagai linear kali kuadrat, lalu tentukan grup dari faktor kuadrat.
+- **Asumsi dan batas:** f = x³ − 1 tereduksi atas Q.
+- **Contoh penerapan:** Akar x³ − 1 adalah 1, ω, dan ω², dan medan pemisahnya Q(ω) berderajat dua.
+- **Kesalahan umum:** Menganggap setiap kubik dengan diskriminan negatif memiliki grup S₃.
+- **Keterkaitan:** Subbab B di bab ini untuk kubik tak tereduksi. Bab 7 buku ini, Subbab A untuk Q(i).
 
 </details>
 
@@ -13688,44 +14192,94 @@
 <details>
 <summary><strong>Bab 11: Grup permutasi akar dan polinomial umum</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup permutasi akar dan polinomial umum” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Grup permutasi akar dan polinomial umum”.
+**Fokus bab:** Grup Galois sebagai grup permutasi pada akar-akar polinomial dan hubungannya dengan koefisien melalui fungsi simetris.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Grup permutasi akar dan polinomial umum”.
+**Capaian bab:** Pembaca dapat menyatakan grup Galois sebagai subgrup grup simetri pada akar, serta menjelaskan peran koefisien sebagai invarian.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Grup permutasi akar dan polinomial umum” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Permutasi akar untuk polinomial berderajat kecil. Klasifikasi lengkap subgrup simetri tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Grup permutasi akar dan polinomial umum</strong></summary>
+<summary><strong>A. Grup Galois sebagai grup permutasi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Grup permutasi akar dan polinomial umum” pada Teori Galois.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa grup Galois bekerja sebagai grup permutasi pada himpunan akar polinomial.
+- **Cakupan:** Jika f separabel dengan n akar berbeda, maka Gal(f) ↪ Sₙ dengan setiap automorfisme memetakan akar ke akar.
+- **Kedalaman:** Untuk x³ − 2 dengan tiga akar, grup Galois terbenam di S₃, dan karena ukurannya enam, Gal(f) ≅ S₃.
+- **Istilah dan definisi:** Pandangan permutasi membuat grup Galois dapat dibandingkan langsung dengan grup simetri.
+- **Notasi:** Sₙ menyatakan grup permutasi pada n unsur.
+- **Persamaan atau metode:** Tulis akar-akar f, lalu tentukan permutasi yang dihasilkan setiap automorfisme.
+- **Asumsi dan batas:** f separabel atas F dan memiliki n akar berbeda di medan pemisah.
+- **Contoh penerapan:** Untuk x⁴ − 2, grup Galois D₄ terbenam di S₄ dan memuat delapan permutasi.
+- **Kesalahan umum:** Menganggap setiap elemen Sₙ muncul sebagai grup Galois dari polinomial berderajat n.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk grup x³ − 2. Buku 11 Bab 6 untuk grup permutasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Grup permutasi akar dan polinomial umum</strong></summary>
+<summary><strong>B. Polinomial umum berderajat n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Grup permutasi akar dan polinomial umum” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Grup permutasi akar dan polinomial umum</strong></summary>
-
-**Brief:** Susun alur metode untuk “Grup permutasi akar dan polinomial umum”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Grup permutasi akar dan polinomial umum</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Grup permutasi akar dan polinomial umum” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan polinomial umum dengan koefisien sebagai variabel bebas dan grup Galois yang diperoleh darinya.
+- **Cakupan:** Atas Q(a₀, ⋯, aₙ₋₁), polinomial umum f = xⁿ + aₙ₋₁xⁿ⁻¹ + ⋯ + a₀ memiliki grup Galois Sₙ.
+- **Kedalaman:** Untuk n = 2, polinomial umum x² + bx + c memiliki grup Galois S₂ ≅ C₂.
+- **Istilah dan definisi:** Grup Sₙ adalah grup terbesar yang mungkin dan menjadi acuan untuk polinomial tertentu.
+- **Notasi:** a₀, ⋯, aₙ₋₁ menyatakan koefisien bebas yang dianggap indeterminat.
+- **Persamaan atau metode:** Bentuk polinomial umum, lalu bandingkan dengan polinomial khusus melalui substitusi koefisien.
+- **Asumsi dan batas:** Koefisien dianggap variabel bebas atas Q.
+- **Contoh penerapan:** Polinomial khusus x³ − 2 diperoleh dari polinomial umum dengan memilih a₂ = 0, a₁ = 0, a₀ = −2.
+- **Kesalahan umum:** Menganggap semua polinomial dengan koefisien rasional memiliki grup Sₙ.
+- **Keterkaitan:** Subbab A di bab ini untuk grup permutasi. Bab 5 buku ini, Subbab C untuk grup Klein.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Grup permutasi akar dan polinomial umum</strong></summary>
+<summary><strong>C. Fungsi simetris akar</strong></summary>
 
-**Brief:** Uji “Grup permutasi akar dan polinomial umum” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa fungsi simetris dasar dari akar adalah koefisien polinomial, sehingga tetap di bawah grup Galois.
+- **Cakupan:** Untuk f = (x − α)(x − β), α + β = −b dan αβ = c adalah invarian di bawah setiap permutasi akar.
+- **Kedalaman:** Untuk x² − 2 dengan akar ±√2, jumlah akarnya 0 dan hasil kalinya −2, keduanya rasional.
+- **Istilah dan definisi:** Karena koefisien berada di medan dasar, setiap automorfisme membiarkannya tetap.
+- **Notasi:** α + β dan αβ menyatakan fungsi simetris dua akar.
+- **Persamaan atau metode:** Tulis hubungan Vieta, lalu periksa bahwa ekspresi itu tetap di bawah permutasi akar.
+- **Asumsi dan batas:** f ∈ F[x] dan α, β akar f di medan pemisah.
+- **Contoh penerapan:** Untuk x³ − 2, jumlah ketiga akar adalah 0 dan hasil kali ketiga akar adalah 2.
+- **Kesalahan umum:** Menganggap jumlah dua akar selalu memberi fungsi yang berubah di bawah grup Galois.
+- **Keterkaitan:** Buku 03 Bab 12 untuk hubungan koefisien dengan akar. Subbab B di bab ini untuk polinomial umum.
+
+</details>
+
+<details>
+<summary><strong>D. Subgrup sebagai grup akar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa grup Galois suatu polinomial dapat dibaca sebagai subgrup dari grup simetri pada akar.
+- **Cakupan:** Gal(f) adalah subgrup Sₙ, sehingga hanya perlu menentukan permutasi yang muncul dari automorfisme.
+- **Kedalaman:** Gal(x⁴ − 2) ≅ D₄ sebagai subgrup S₄ yang berorde delapan dan dibangun oleh dua permutasi.
+- **Istilah dan definisi:** Subgrup ini menjelaskan dengan tepat permutasi akar yang diizinkan oleh struktur medan.
+- **Notasi:** D₄ menyatakan grup dihedral berorde delapan.
+- **Persamaan atau metode:** Cari dua generator permutasi, periksa orde masing-masing, lalu tentukan ukuran grup yang dibangkitkan.
+- **Asumsi dan batas:** Gal(f) ⊆ Sₙ untuk f separabel dengan n akar berbeda.
+- **Contoh penerapan:** Permutasi yang mengirim ⁴√2 ↦ i⁴√2 dan i ↦ −i membentuk bagian dari D₄.
+- **Kesalahan umum:** Menganggap subgrup S₄ yang berorde delapan selalu sama dengan D₄.
+- **Keterkaitan:** Bab 7 buku ini, Subbab C untuk x⁴ − 2. Buku 11 Bab 2 untuk contoh grup simetri.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa grup Galois bekerja pada himpunan akar berbeda ketika polinomial memiliki akar berulang.
+- **Cakupan:** Untuk f = (x² − 2)², grup Galois bekerja pada dua akar berbeda ±√2 dan grupnya C₂.
+- **Kedalaman:** Akar berulang dihitung sekali dalam himpunan akar, sehingga ukuran himpunan tidak sama dengan derajat f.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa analisis permutasi sering dilakukan pada faktor tak tereduksi yang separabel.
+- **Notasi:** Himpunan akar berbeda menyatakan kumpulan semua akar tanpa pengulangan.
+- **Persamaan atau metode:** Faktorkan f menjadi faktor tak tereduksi, lalu analisis permutasi untuk setiap faktor separabel.
+- **Asumsi dan batas:** f memiliki akar berulang di medan pemisah.
+- **Contoh penerapan:** Akar berbeda dari (x² − 2)² adalah √2 dan −√2, sehingga dua unsur saja yang dipermutasi.
+- **Kesalahan umum:** Menganggap akar berulang menambah jumlah unsur permutasi sesuai derajat f.
+- **Keterkaitan:** Subbab A di bab ini untuk permutasi. Bab 6 buku ini, Subbab B untuk polinomial separabel.
 
 </details>
 
@@ -13734,44 +14288,94 @@
 <details>
 <summary><strong>Bab 12: Kriteria keterpecahan dengan radikal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria keterpecahan dengan radikal” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Kriteria keterpecahan dengan radikal”.
+**Fokus bab:** Ekstensi radikal dan kriteria bahwa polinomial dapat diselesaikan dengan radikal jika grup Galois solvabel.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Kriteria keterpecahan dengan radikal”.
+**Capaian bab:** Pembaca dapat menyatakan kriteria solvabilitas dengan radikal dan menerapkannya pada contoh derajat empat dan lima.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria keterpecahan dengan radikal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kriteria dinyatakan untuk karakteristik nol. Bukti penuh diberikan secara terbatas pada langkah yang mendukung contoh.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kriteria keterpecahan dengan radikal</strong></summary>
+<summary><strong>A. Ekstensi radikal</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Kriteria keterpecahan dengan radikal” dalam Teori Galois dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ekstensi radikal sebagai rantai ekstensi yang setiap langkahnya menambahkan akar ke-n dari elemen sebelumnya.
+- **Cakupan:** F = K₀ ⊆ K₁ ⊆ ⋯ ⊆ Kᵣ dengan Kᵢ = Kᵢ₋₁(αᵢ) dan αᵢ^(nᵢ) ∈ Kᵢ₋₁ untuk suatu bilangan bulat nᵢ ≥ 1.
+- **Kedalaman:** Q(∛2) adalah ekstensi radikal atas Q karena ∛2 adalah akar pangkat tiga dari 2 ∈ Q.
+- **Istilah dan definisi:** Ekstensi radikal menangkap gagasan penyelesaian dengan operasi akar bertingkat.
+- **Notasi:** Kᵢ menyatakan langkah ke-i dalam rantai ekstensi.
+- **Persamaan atau metode:** Tulis setiap akar sebagai akar ke-n dari elemen medan sebelumnya, lalu susun rantai langkah demi langkah.
+- **Asumsi dan batas:** F medan dan setiap langkah menambahkan satu akar ke-n.
+- **Contoh penerapan:** Q(⁴√2, i) adalah ekstensi radikal atas Q karena i = √−1 dan ⁴√2 memenuhi syarat.
+- **Kesalahan umum:** Menganggap setiap ekstensi berhingga adalah ekstensi radikal.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk hukum menara. Buku 14 Bab 7 untuk konstruksi dengan akar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kriteria keterpecahan dengan radikal</strong></summary>
+<summary><strong>B. Polinomial yang dapat diselesaikan dengan radikal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kriteria keterpecahan dengan radikal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kriteria keterpecahan dengan radikal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kriteria keterpecahan dengan radikal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kriteria keterpecahan dengan radikal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kriteria keterpecahan dengan radikal” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan polinomial solvabel dengan radikal jika semua akarnya berada dalam ekstensi radikal atas F.
+- **Cakupan:** f solvabel dengan radikal jika medan pemisah f terkandung dalam suatu ekstensi radikal atas F.
+- **Kedalaman:** x⁴ − 2 solvabel dengan radikal karena medan pemisahnya Q(⁴√2, i) berada dalam ekstensi radikal.
+- **Istilah dan definisi:** Definisi ini memisahkan keberadaan akar dari cara penulisannya.
+- **Notasi:** F menyatakan medan dasar polinomial.
+- **Persamaan atau metode:** Cari rantai ekstensi radikal yang memuat medan pemisah, lalu periksa setiap langkah.
+- **Asumsi dan batas:** f ∈ F[x] dan F karakteristik nol.
+- **Contoh penerapan:** Untuk x⁵ − 1, akar-akarnya termasuk dalam ekstensi radikal karena akar satuan dapat ditulis dengan radikal.
+- **Kesalahan umum:** Menganggap polinomial solvabel dengan radikal harus memiliki akar real semua.
+- **Keterkaitan:** Subbab A di bab ini untuk ekstensi radikal. Bab 15 buku ini, Subbab A untuk contoh terpandu.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kriteria keterpecahan dengan radikal</strong></summary>
+<summary><strong>C. Teorema kriteria solvabilitas</strong></summary>
 
-**Brief:** Uji “Kriteria keterpecahan dengan radikal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema bahwa polinomial solvabel dengan radikal jika dan hanya jika grup Galois solvabel, untuk karakteristik nol.
+- **Cakupan:** f solvabel dengan radikal jika dan hanya jika Gal(f) solvabel.
+- **Kedalaman:** Untuk x⁴ − 2, Gal(f) ≅ D₄ solvabel sehingga f solvabel dengan radikal.
+- **Istilah dan definisi:** Teorema ini mengubah pertanyaan radikal menjadi pertanyaan struktur grup.
+- **Notasi:** Solvabel merujuk pada adanya rantai subgrup normal dengan faktor abelian.
+- **Persamaan atau metode:** Hitung grup Galois, periksa solvabilitasnya dengan rantai subgrup normal, lalu simpulkan.
+- **Asumsi dan batas:** f polinomial atas F dengan karakteristik nol.
+- **Contoh penerapan:** Untuk x³ − 2, Gal(f) ≅ S₃ solvabel, sehingga akar-akarnya dapat dinyatakan dengan radikal.
+- **Kesalahan umum:** Menganggap setiap grup Galois harus abelian agar polinomial dapat diselesaikan dengan radikal.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk grup solvabel. Bab 9 buku ini, Subbab D untuk subgrup normal.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh derajat empat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menerapkan kriteria solvabilitas pada polinomial derajat empat x⁴ − 2.
+- **Cakupan:** Medan pemisah x⁴ − 2 memiliki grup Galois D₄ yang solvabel, sehingga akar-akarnya dapat ditulis dengan radikal.
+- **Kedalaman:** Akar x⁴ − 2 adalah ⁴√2, i⁴√2, −⁴√2, dan −i⁴√2, yang semuanya radikal.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa derajat empat tidak menghalangi penyelesaian dengan radikal.
+- **Notasi:** D₄ solvabel karena memiliki rantai subgrup normal dengan faktor abelian.
+- **Persamaan atau metode:** Tentukan grup Galois, tunjukkan solvabilitasnya, lalu tulis akar-akar secara eksplisit.
+- **Asumsi dan batas:** f = x⁴ − 2 tak tereduksi atas Q dan separabel.
+- **Contoh penerapan:** Rantai 1 ⊲ C₂ ⊲ V₄ ⊲ D₄ menunjukkan solvabilitas D₄ dengan faktor abelian.
+- **Kesalahan umum:** Menganggap D₄ tidak solvabel karena bukan grup abelian.
+- **Keterkaitan:** Subbab C di bab ini untuk teorema. Bab 7 buku ini, Subbab C untuk medan pemisah x⁴ − 2.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar satuan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali x⁵ − 1 sebagai contoh polinomial derajat lima yang tetap solvabel dengan radikal.
+- **Cakupan:** Grup Galois x⁵ − 1 atas Q adalah C₄ yang solvabel, sehingga akar-akarnya dapat dinyatakan dengan radikal.
+- **Kedalaman:** Akar-akar x⁵ − 1 berbentuk ω^k dan dapat ditulis dengan akar kuadrat dan radikal bertingkat.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa derajat lima tidak otomatis gagal, tetapi grup Galois tetap menentukan hasilnya.
+- **Notasi:** C₄ menyatakan grup siklik berorde empat.
+- **Persamaan atau metode:** Hitung grup Galois dari medan siklotomik, lalu periksa solvabilitasnya.
+- **Asumsi dan batas:** f = x⁵ − 1 tereduksi menjadi (x − 1)Φ₅(x) dengan Φ₅ tak tereduksi.
+- **Contoh penerapan:** Gal(Q(ζ₅)/Q) ≅ C₄ sehingga polinomial Φ₅ solvabel dengan radikal.
+- **Kesalahan umum:** Menganggap setiap polinomial derajat lima tidak solvabel dengan radikal.
+- **Keterkaitan:** Bab 7 buku ini, Subbab D untuk medan siklotomik. Bab 14 buku ini untuk kontras derajat lima.
 
 </details>
 
@@ -13780,44 +14384,94 @@
 <details>
 <summary><strong>Bab 13: Grup solvabel dan rantai komposisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup solvabel dan rantai komposisi” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Grup solvabel dan rantai komposisi”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Grup solvabel sebagai grup dengan rantai subgrup normal berfaktor abelian, serta rantai komposisi sebagai alat pemeriksaan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Grup solvabel dan rantai komposisi”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat memeriksa solvabilitas grup kecil dengan rantai normal dan menjelaskan mengapa A₅ tidak solvabel.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Grup solvabel dan rantai komposisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Grup hingga kecil dan contoh standar. Teorema Jordan–Hölder dinyatakan tanpa bukti lengkap.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Grup solvabel dan rantai komposisi</strong></summary>
+<summary><strong>A. Definisi grup solvabel</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Grup solvabel dan rantai komposisi” dalam Teori Galois; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup solvabel sebagai grup yang memiliki rantai subgrup normal dengan faktor-faktor abelian.
+- **Cakupan:** G solvabel jika ada rantai 1 = G₀ ⊲ G₁ ⊲ ⋯ ⊲ Gₖ = G dengan setiap Gᵢ₊₁/Gᵢ abelian.
+- **Kedalaman:** S₃ solvabel karena 1 ⊲ A₃ ⊲ S₃ memiliki faktor A₃ ≅ C₃ dan S₃/A₃ ≅ C₂.
+- **Istilah dan definisi:** Solvabilitas mengukur seberapa dekat grup dengan grup abelian melalui faktor-faktornya.
+- **Notasi:** Gᵢ menyatakan anggota ke-i dalam rantai subgrup normal.
+- **Persamaan atau metode:** Cari rantai subgrup normal, lalu periksa bahwa setiap faktor hasil bagi abelian.
+- **Asumsi dan batas:** G grup hingga dan rantai normal diperiksa satu per satu.
+- **Contoh penerapan:** Untuk S₃, faktor pertama C₃ dan faktor kedua C₂ keduanya abelian.
+- **Kesalahan umum:** Menganggap grup solvabel harus abelian.
+- **Keterkaitan:** Buku 11 Bab 9 untuk subgrup normal dan grup hasil bagi. Bab 12 buku ini, Subbab C untuk konteks solvabilitas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Grup solvabel dan rantai komposisi</strong></summary>
+<summary><strong>B. Rantai komposisi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Grup solvabel dan rantai komposisi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Grup solvabel dan rantai komposisi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Grup solvabel dan rantai komposisi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Grup solvabel dan rantai komposisi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Grup solvabel dan rantai komposisi” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan rantai komposisi sebagai rantai subgrup normal yang faktor-faktornya sederhana.
+- **Cakupan:** Rantai 1 ⊲ A₃ ⊲ S₃ dengan faktor C₃ dan C₂ adalah rantai komposisi S₃.
+- **Kedalaman:** Faktor-faktor dalam rantai komposisi adalah grup sederhana, dan teorema Jordan–Hölder menyatakan faktor itu unik sampai urutan dan isomorfisme.
+- **Istilah dan definisi:** Rantai komposisi membantu melihat struktur grup tanpa mengandalkan rantai tertentu.
+- **Notasi:** Grup sederhana tidak memiliki subgrup normal sejati yang nontrivial.
+- **Persamaan atau metode:** Pilih subgrup normal maksimal, ulangi pada grup hasil bagi, lalu periksa faktor-faktornya.
+- **Asumsi dan batas:** G grup hingga dan rantai komposisi selalu ada.
+- **Contoh penerapan:** Untuk S₃, faktor komposisi C₃ dan C₂ memberi dua grup sederhana.
+- **Kesalahan umum:** Menganggap rantai komposisi selalu berbeda untuk setiap pemilihan subgrup.
+- **Keterkaitan:** Subbab A di bab ini untuk solvabilitas. Buku 11 Bab 9 untuk subgrup normal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Grup solvabel dan rantai komposisi</strong></summary>
+<summary><strong>C. Solvabilitas S₄</strong></summary>
 
-**Brief:** Uji “Grup solvabel dan rantai komposisi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa S₄ solvabel melalui rantai normal yang memuat V₄ dan A₄.
+- **Cakupan:** 1 ⊲ V₄ ⊲ A₄ ⊲ S₄ memiliki faktor V₄, A₄/V₄ ≅ C₃, dan S₄/A₄ ≅ C₂ yang semuanya abelian.
+- **Kedalaman:** Faktor V₄ ≅ C₂ × C₂ adalah abelian sehingga rantai ini memenuhi definisi solvabel.
+- **Istilah dan definisi:** S₄ menjadi contoh grup nonabelian yang tetap solvabel.
+- **Notasi:** V₄ menyatakan grup Klein berorde empat dalam S₄.
+- **Persamaan atau metode:** Periksa normalitas setiap subgrup dalam rantai, lalu hitung hasil bagi.
+- **Asumsi dan batas:** A₄ dan V₄ adalah subgrup normal dalam S₄.
+- **Contoh penerapan:** Hasil bagi S₄/A₄ memiliki dua elemen sehingga isomorfik dengan C₂.
+- **Kesalahan umum:** Menganggap S₄ tidak solvabel karena memuat S₃ yang nonabelian.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 5 buku ini, Subbab C untuk V₄ sebagai grup Klein.
+
+</details>
+
+<details>
+<summary><strong>D. Grup sederhana A₅</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa A₅ adalah grup sederhana nonabelian sehingga tidak solvabel.
+- **Cakupan:** A₅ tidak memiliki subgrup normal sejati nontrivial, dan A₅ bukan abelian.
+- **Kedalaman:** Karena A₅ sederhana dan nonabelian, rantai normal dari A₅ hanya memiliki 1 dan A₅, dengan faktor A₅ yang tidak abelian.
+- **Istilah dan definisi:** Fakta ini menjadi inti ketidakmungkinan rumus radikal derajat lima di Bab 14.
+- **Notasi:** A₅ menyatakan grup genap pada lima unsur.
+- **Persamaan atau metode:** Periksa subgrup normal yang mungkin, lalu tunjukkan tidak ada yang nontrivial.
+- **Asumsi dan batas:** A₅ adalah subgrup dari S₅ berorde enam puluh.
+- **Contoh penerapan:** Subgrup normal sejati A₅ hanya 1, sehingga faktornya tidak dapat abelian.
+- **Kesalahan umum:** Menganggap A₅ solvabel karena ordenya kecil.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 14 buku ini untuk penggunaan A₅ pada derajat lima.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: grup abelian dan trivial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali grup abelian dan grup trivial sebagai contoh solvabel paling sederhana.
+- **Cakupan:** Setiap grup abelian solvabel dengan rantai 1 ⊲ G, dan grup trivial juga solvabel.
+- **Kedalaman:** Grup C₃ solvabel karena dirinya sendiri adalah faktor abelian.
+- **Istilah dan definisi:** Kasus ini memberi batas bawah bahwa solvabilitas tidak menuntut struktur rumit.
+- **Notasi:** C₃ menyatakan grup siklik berorde tiga.
+- **Persamaan atau metode:** Periksa apakah grup abelian, lalu gunakan rantai sederhana yang hanya memuat grup itu.
+- **Asumsi dan batas:** G grup abelian atau trivial.
+- **Contoh penerapan:** Grup trivial {id} solvabel dengan rantai {id} ⊲ {id}.
+- **Kesalahan umum:** Menganggap grup abelian tidak solvabel karena tidak memiliki rantai nontrivial.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Buku 11 Bab 2 untuk contoh grup numerik.
 
 </details>
 
@@ -13826,44 +14480,94 @@
 <details>
 <summary><strong>Bab 14: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ketidakmungkinan rumus radikal umum derajat lima” sebagai keterampilan terukur: pembaca harus menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ketidakmungkinan rumus radikal umum derajat lima”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Ketidakmungkinan rumus radikal umum untuk derajat lima melalui grup simetri S₅ dan sifat grup sederhana A₅.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan medan dasar, ekstensi, derajat, dan asumsi normal/separabel yang diperlukan untuk “Ketidakmungkinan rumus radikal umum derajat lima”.
+**Capaian bab:** Pembaca dapat menjelaskan mengapa rumus radikal umum derajat lima tidak ada, serta memeriksa contoh x⁵ − 4x + 2.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ketidakmungkinan rumus radikal umum derajat lima” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembuktian ditulis pada tingkat pengantar dengan langkah utama. Pembuktian lengkap membutuhkan teori yang lebih lanjut.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
+<summary><strong>A. Pernyataan ketidakmungkinan</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Ketidakmungkinan rumus radikal umum derajat lima” dalam Teori Galois. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa tidak ada rumus radikal umum untuk polinomial derajat lima dengan koefisien bebas.
+- **Cakupan:** Polinomial umum derajat lima atas Q(a₀, ⋯, a₄) tidak solvabel dengan radikal karena grup Galois S₅ tidak solvabel.
+- **Kedalaman:** Untuk derajat lima, tidak ada rumus dengan operasi dan akar yang berlaku untuk semua koefisien.
+- **Istilah dan definisi:** Pernyataan ini bersifat umum dan tidak berarti setiap polinomial derajat lima gagal.
+- **Notasi:** S₅ menyatakan grup simetri pada lima unsur.
+- **Persamaan atau metode:** Periksa grup Galois polinomial umum, lalu gunakan teorema kriteria dari Bab 12.
+- **Asumsi dan batas:** Koefisien dianggap bebas dan karakteristik nol.
+- **Contoh penerapan:** Polinomial umum derajat lima memiliki grup Galois S₅ sehingga tidak dapat diselesaikan dengan radikal.
+- **Kesalahan umum:** Menganggap ketidakmungkinan berarti setiap polinomial derajat lima tidak punya akar.
+- **Keterkaitan:** Bab 12 buku ini, Subbab C untuk kriteria solvabilitas. Subbab C di bab ini untuk contoh konkret.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
+<summary><strong>B. S₅ tidak solvabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ketidakmungkinan rumus radikal umum derajat lima” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ketidakmungkinan rumus radikal umum derajat lima”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ketidakmungkinan rumus radikal umum derajat lima” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa S₅ tidak solvabel karena memuat A₅ sebagai subgrup normal sejati yang sederhana dan nonabelian.
+- **Cakupan:** A₅ adalah subgrup normal dari S₅ dengan indeks dua, dan A₅ tidak solvabel sehingga S₅ tidak solvabel karena subgrup dari grup solvabel juga solvabel.
+- **Kedalaman:** Rantai 1 ⊲ A₅ ⊲ S₅ memiliki faktor A₅ yang tidak abelian, sehingga rantai ini tidak memenuhi definisi solvabel.
+- **Istilah dan definisi:** Argumen ini menggabungkan normalitas A₅ dan sifat sederhana A₅ dalam Bab 13.
+- **Notasi:** A₅ menyatakan subgrup permutasi genap dari S₅.
+- **Persamaan atau metode:** Tunjukkan A₅ normal di S₅ karena indeksnya dua, lalu terapkan sifat sederhana A₅.
+- **Asumsi dan batas:** A₅ ⊲ S₅ dengan [S₅ : A₅] = 2.
+- **Contoh penerapan:** Mencoba rantai normal lain untuk S₅ tidak membantu karena A₅ tetap muncul sebagai subgrup tak solvabel.
+- **Kesalahan umum:** Menganggap S₅ solvabel karena S₄ solvabel.
+- **Keterkaitan:** Bab 13 buku ini, Subbab D untuk A₅. Buku 11 Bab 9 untuk subgrup normal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
+<summary><strong>C. Contoh x⁵ − 4x + 2</strong></summary>
 
-**Brief:** Uji “Ketidakmungkinan rumus radikal umum derajat lima” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan grup Galois x⁵ − 4x + 2 atas Q sebagai S₅.
+- **Cakupan:** f = x⁵ − 4x + 2 tak tereduksi menurut kriteria Eisenstein dengan p = 2, memiliki tepat tiga akar real, dan grupnya memuat 5-siklus.
+- **Kedalaman:** Karena grup transitif dengan orde habis dibagi lima memuat 5-siklus, dan transposisi dari konjugasi kompleks bersama 5-siklus membangkitkan S₅.
+- **Istilah dan definisi:** Contoh ini menunjukkan secara konkret bahwa derajat lima dapat memiliki grup Galois S₅ yang tidak solvabel.
+- **Notasi:** Eisenstein menyatakan kriteria tak tereduksi dengan bilangan prima yang membagi koefisien tertentu.
+- **Persamaan atau metode:** Periksa kriteria Eisenstein, hitung akar real dengan turunan, lalu tentukan transposisi dan 5-siklus.
+- **Asumsi dan batas:** f ∈ Q[x] dengan koefisien utama satu.
+- **Contoh penerapan:** Pada x⁵ − 4x + 2, turunan 5x⁴ − 4 memberi dua titik kritis, dan nilai fungsi di titik itu menunjukkan tiga akar real.
+- **Kesalahan umum:** Menganggap tiga akar real berarti grup Galois S₃ untuk derajat lima.
+- **Keterkaitan:** Subbab B di bab ini untuk S₅. Bab 10 buku ini, Subbab B untuk contoh kubik sebagai perbandingan.
+
+</details>
+
+<details>
+<summary><strong>D. Mengapa rumus umum tidak ada</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa rumus umum harus berlaku untuk semua koefisien, sehingga setiap polinomial umum harus solvabel.
+- **Cakupan:** Jika rumus radikal umum ada, maka setiap polinomial derajat lima atas karakteristik nol akan solvabel dengan radikal.
+- **Kedalaman:** Karena polinomial umum memiliki grup S₅ yang tidak solvabel, rumus tersebut tidak mungkin ada.
+- **Istilah dan definisi:** Argumen ini menunjukkan bahwa kegagalan terletak pada struktur grup, bukan pada kecerdikan rumus.
+- **Notasi:** Rumus umum menyatakan fungsi akar atas koefisien yang hanya memakai operasi dan akar.
+- **Persamaan atau metode:** Anggap rumus ada, turunkan bahwa grup Galois harus solvabel, lalu tunjukkan kontradiksi dengan S₅.
+- **Asumsi dan batas:** Koefisien polinomial umum dibebaskan dan karakteristik nol.
+- **Contoh penerapan:** Kontradiksi muncul karena S₅ tidak solvabel.
+- **Kesalahan umum:** Menganggap ketidakmungkinan berarti kita belum menemukan rumus yang cukup baik.
+- **Keterkaitan:** Subbab A di bab ini untuk pernyataan. Bab 12 buku ini, Subbab C untuk teorema kriteria.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: derajat empat tetap solvabel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa derajat empat memiliki rumus radikal umum sehingga kegagalan dimulai pada derajat lima.
+- **Cakupan:** Polinomial umum derajat empat memiliki grup Galois S₄ yang solvabel, sehingga rumus radikal umum ada.
+- **Kedalaman:** Rumus Ferrari dari Bab 1 adalah contoh konkret untuk derajat empat.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa batas derajat lima bersifat tajam dalam kerangka grup simetri.
+- **Notasi:** S₄ menyatakan grup simetri pada empat unsur.
+- **Persamaan atau metode:** Bandingkan grup Galois polinomial umum derajat empat dan lima, lalu periksa solvabilitasnya.
+- **Asumsi dan batas:** Koefisien polinomial dibebaskan atas karakteristik nol.
+- **Contoh penerapan:** S₄ solvabel dengan rantai 1 ⊲ V₄ ⊲ A₄ ⊲ S₄ dari Bab 13.
+- **Kesalahan umum:** Menganggap rumus Ferrari berlaku untuk derajat lima.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk rumus Ferrari. Bab 13 buku ini, Subbab C untuk S₄.
 
 </details>
 
@@ -13872,44 +14576,94 @@
 <details>
 <summary><strong>Bab 15: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh terpandu, batas teorema, dan sintesis” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh terpandu, batas teorema, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Penerapan lengkap teori Galois pada contoh x³ − 2, batas hipotesis teorema, dan sintesis seluruh buku.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh terpandu, batas teorema, dan sintesis”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menjalankan seluruh alur analisis Galois pada contoh baru dan memeriksa hipotesis yang diperlukan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh terpandu, batas teorema, dan sintesis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ekstensi hingga dan contoh teori Galois; teori grup serta ekstensi lapangan menjadi prasyarat, sedangkan kohomologi Galois tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sintesis terbatas pada contoh berderajat rendah dan teorema yang dinyatakan di buku ini. Teori skema dan kohomologi Galois di luar cakupan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
+<summary><strong>A. Contoh terpandu x³ − 2</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Contoh terpandu, batas teorema, dan sintesis” dalam Teori Galois, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjalankan alur lengkap dari polinomial x³ − 2 sampai grup Galois, medan antara, dan solvabilitas.
+- **Cakupan:** Medan pemisah Q(∛2, ω) berderajat 6, grup Galois S₃, medan antara meliputi Q(∛2) dan Q(ω), dan grup solvabel.
+- **Kedalaman:** Akar-akar x³ − 2 dinyatakan dengan radikal, sehingga polinomial solvabel dengan radikal.
+- **Istilah dan definisi:** Contoh ini menghubungkan Bab 2, Bab 5, Bab 8, Bab 9, dan Bab 12 dalam satu alur.
+- **Notasi:** Gal(K/Q) adalah grup Galois dari medan pemisah K.
+- **Persamaan atau metode:** Urutkan langkah: cari akar, tentukan medan pemisah, hitung derajat, bentuk grup, lalu tentukan medan antara.
+- **Asumsi dan batas:** f = x³ − 2 tak tereduksi dan separabel atas Q.
+- **Contoh penerapan:** Medan antara Q(∛2) tidak Galois sedangkan Q(ω) Galois atas Q dengan grup C₂.
+- **Kesalahan umum:** Menganggap alur ini tetap sama untuk setiap polinomial derajat tiga.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk konstruksi medan pemisah. Bab 9 buku ini, Subbab D untuk normalitas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
+<summary><strong>B. Batas hipotesis teorema</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh terpandu, batas teorema, dan sintesis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh terpandu, batas teorema, dan sintesis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh terpandu, batas teorema, dan sintesis” dalam Teori Galois; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa korespondensi Galois dan rumus |Gal| = [K : F] memerlukan ekstensi Galois berhingga.
+- **Cakupan:** Untuk E = Q(∛2), Aut(E/Q) hanya berisi identitas sehingga ukurannya 1, sedangkan [E : Q] = 3.
+- **Kedalaman:** Q(∛2) tidak Galois atas Q karena memuat hanya satu dari tiga akar x³ − 2.
+- **Istilah dan definisi:** Batas ini menunjukkan bahwa hipotesis normalitas tidak boleh diabaikan.
+- **Notasi:** Aut(E/Q) menyatakan grup automorfisme E yang membiarkan Q tetap.
+- **Persamaan atau metode:** Periksa normalitas dengan menghitung akar polinomial minimal di E, lalu hitung automorfisme.
+- **Asumsi dan batas:** E = Q(∛2) dan Q ⊆ E berhingga.
+- **Contoh penerapan:** Hanya identitas yang membiarkan ∛2 tetap di E, sehingga Aut(E/Q) trivial.
+- **Kesalahan umum:** Menganggap setiap ekstensi berhingga memiliki |Aut| sama dengan derajatnya.
+- **Keterkaitan:** Bab 9 buku ini, Subbab D untuk normalitas. Bab 3 buku ini, Subbab C untuk derajat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
+<summary><strong>C. Sintesis pemetaan dari polinomial ke struktur</strong></summary>
 
-**Brief:** Uji “Contoh terpandu, batas teorema, dan sintesis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Merangkum pemetaan dari polinomial ke medan pemisah, grup Galois, medan antara, dan solvabilitas.
+- **Cakupan:** Polinomial f menentukan medan pemisah K, grup Gal(K/F), korespondensi subgrup dengan medan antara, dan kriteria solvabilitas.
+- **Kedalaman:** Dari x⁴ − 2, diperoleh grup D₄, sepuluh subgrup yang sesuai dengan medan antara, dan solvabilitas.
+- **Istilah dan definisi:** Sintesis ini menunjukkan bahwa struktur grup dapat menggantikan pencarian akar secara langsung.
+- **Notasi:** F → K → Gal(K/F) menyatakan rantai pemetaan dari medan dasar ke grup.
+- **Persamaan atau metode:** Susun tabel berisi polinomial, medan pemisah, grup, dan status solvabilitas, lalu periksa konsistensinya.
+- **Asumsi dan batas:** f separabel atas F dengan karakteristik nol.
+- **Contoh penerapan:** Untuk x⁵ − 4x + 2, tabel memuat grup S₅ dan status tidak solvabel.
+- **Kesalahan umum:** Menganggap sintesis ini berlaku tanpa hipotesis karakteristik atau separabilitas.
+- **Keterkaitan:** Bab 11 buku ini, Subbab A untuk permutasi akar. Bab 14 buku ini, Subbab C untuk contoh derajat lima.
+
+</details>
+
+<details>
+<summary><strong>D. Pemeriksaan hasil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa hasil dengan membandingkan orde grup Galois dan derajat medan pemisah untuk ekstensi Galois.
+- **Cakupan:** Untuk ekstensi Galois berhingga K/F, |Gal(K/F)| = [K : F].
+- **Kedalaman:** Untuk x³ − 2, |S₃| = 6 = [Q(∛2, ω) : Q]; untuk x⁴ − 2, |D₄| = 8 = [Q(⁴√2, i) : Q]; untuk x³ − 3x + 1, |C₃| = 3 = [Q(cos(2π/9)) : Q].
+- **Istilah dan definisi:** Pemeriksaan ini memberi cara cepat menemukan kesalahan perhitungan derajat atau grup.
+- **Notasi:** |G| menyatakan orde grup G, yaitu banyaknya elemen.
+- **Persamaan atau metode:** Hitung derajat medan pemisah dengan hukum menara, lalu bandingkan dengan orde grup.
+- **Asumsi dan batas:** K/F ekstensi Galois berhingga.
+- **Contoh penerapan:** Jika hasilnya tidak sama, periksa kembali separabilitas dan normalitas medan pemisah.
+- **Kesalahan umum:** Menganggap orde grup dan derajat selalu sama untuk ekstensi yang bukan Galois.
+- **Keterkaitan:** Bab 8 buku ini, Subbab C untuk derajat medan tetap. Bab 10 buku ini, Subbab C untuk x³ − 3x + 1.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ekstensi nonnormal sebagai peringatan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa medan antara nonnormal tidak memiliki grup Galois yang sesuai dengan derajatnya.
+- **Cakupan:** Q(∛2) memiliki derajat 3 atas Q, tetapi grup automorfismenya trivial sehingga tidak mencerminkan derajat itu.
+- **Kedalaman:** Peringatan ini sejalan dengan Bab 9 Subbab D: medan antara nonnormal tidak diberi grup Galois penuh.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa pembaca harus memeriksa normalitas sebelum menerapkan korespondensi.
+- **Notasi:** Aut(E/Q) menyatakan grup automorfisme E atas Q.
+- **Persamaan atau metode:** Hitung automorfisme E atas Q, bandingkan dengan derajat, lalu periksa apakah E/Q normal.
+- **Asumsi dan batas:** E = Q(∛2) bukan ekstensi Galois atas Q.
+- **Contoh penerapan:** Aut(Q(∛2)/Q) = {id} sehingga |Aut| = 1 ≠ 3 = [Q(∛2) : Q].
+- **Kesalahan umum:** Menganggap setiap medan antara memiliki grup Galois berorde sama dengan derajatnya.
+- **Keterkaitan:** Bab 9 buku ini, Subbab D untuk ekstensi normal. Subbab B di bab ini untuk batas hipotesis.
 
 </details>
 
@@ -13922,63 +14676,117 @@
 <details>
 <summary><strong>Buku 11: Teori Grup: Operasi, Subgrup, Homomorfisme, dan Struktur</strong></summary>
 
-**Fokus:** Teori Grup — Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal/hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
+**Fokus:** Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal dan hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
 
 **Level:** Lanjut
 
-**Prasyarat:** Operasi himpunan, fungsi, relasi, dan pembuktian elementer. Contoh permutasi dan simetri diperkenalkan di buku ini.
+**Posisi dalam seri:** Buku kesebelas cabang Aljabar. Buku ini menyediakan bahasa grup yang dipakai Buku 10 untuk grup Galois dan Buku 17 untuk aksi grup.
+
+**Prasyarat:** Operasi himpunan, fungsi, relasi ekuivalensi, dan pembuktian elementer. Sifat asosiatif dan komutatif bilangan dari Buku 01 Bab 7 membantu, tetapi contoh permutasi dan simetri diperkenalkan di buku ini.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 membangun definisi dan aksioma. Bab 4 sampai Bab 8 membahas subgrup, koset, dan teorema Lagrange. Bab 9 sampai Bab 13 membahas normalitas, homomorfisme, dan struktur. Bab 14 dan Bab 15 membahas presentasi dan strategi klasifikasi.
 
 **Tujuan buku:** Memberi dasar formal untuk menguji dan membandingkan struktur grup serta pemetaan yang mempertahankannya.
 
-**Cakupan:** Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal/hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
+**Cakupan:** Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal dan hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
 
-**Batas cakupan:** Aksi grup pada objek selain contoh dasar dibahas lebih terarah di Buku 17; teori representasi lanjutan tidak dicakup.
+**Batas cakupan:** Aksi grup pada objek selain contoh dasar dibahas lebih terarah di Buku 17. Teori representasi lanjutan tidak dicakup.
 
-**Hasil belajar:** Memeriksa aksioma grup; menguji subgrup; menentukan orde elemen dan koset; menerapkan teorema Lagrange; menguji normalitas; menentukan kernel homomorfisme dan menggunakan teorema isomorfisme pertama.
+**Hasil belajar:** Memeriksa aksioma grup pada contoh; menentukan subgrup, orde elemen, dan koset; menerapkan teorema Lagrange; membangun grup hasil bagi dan homomorfisme; membedakan grup dengan isomorfisme; membaca presentasi generator-relasi pada contoh kecil.
 
-**Pola evaluasi:** Nilai pemeriksaan aksioma, pembuktian subgrup, hitungan koset, dan kernel/hasil bagi homomorfisme.
+**Pola evaluasi:** Nilai pemeriksaan aksioma, identifikasi subgrup dan normalitas, serta pembuktian isomorfisme pada contoh berhingga kecil.
 
 <details>
 <summary><strong>Bab 1: Operasi biner dan definisi grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Operasi biner dan definisi grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Operasi biner dan definisi grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Operasi biner pada himpunan dan empat aksioma yang membentuk grup.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Operasi biner dan definisi grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan dengan operasi merupakan grup dan menyebutkan aksioma yang gagal bila tidak.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Operasi biner dan definisi grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi dan pemeriksaan aksioma pada contoh sederhana. Sifat lanjutan grup dibahas mulai Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Operasi biner dan definisi grup</strong></summary>
+<summary><strong>A. Operasi biner pada himpunan</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Operasi biner dan definisi grup” dalam Teori Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan operasi biner sebagai fungsi yang mengambil dua elemen himpunan dan menghasilkan satu elemen himpunan yang sama.
+- **Cakupan:** Operasi ∗ pada G adalah fungsi G × G → G, sehingga a ∗ b ∈ G untuk setiap a, b ∈ G.
+- **Kedalaman:** Penjumlahan pada Z adalah operasi biner, sedangkan pengurangan pada N bukan karena 2 − 5 ∉ N.
+- **Istilah dan definisi:** Sifat tertutup menjadi syarat pertama sebelum aksioma lain diperiksa.
+- **Notasi:** G menyatakan himpunan tempat operasi didefinisikan.
+- **Persamaan atau metode:** Untuk setiap pasangan elemen, hitung hasil operasi dan periksa apakah hasilnya berada di G.
+- **Asumsi dan batas:** ∗ didefinisikan untuk semua pasangan elemen G.
+- **Contoh penerapan:** Perkalian pada Z₅ modulo 5 adalah operasi biner karena hasilnya selalu berada dalam {0, 1, 2, 3, 4}.
+- **Kesalahan umum:** Menganggap setiap operasi pada himpunan bilangan otomatis tertutup.
+- **Keterkaitan:** Buku 01 Bab 7 untuk sifat komutatif dan asosiatif bilangan. Bab 2 buku ini untuk contoh modulo.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Operasi biner dan definisi grup</strong></summary>
+<summary><strong>B. Aksioma grup</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Operasi biner dan definisi grup” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Operasi biner dan definisi grup</strong></summary>
-
-**Brief:** Susun alur metode untuk “Operasi biner dan definisi grup”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Operasi biner dan definisi grup</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Operasi biner dan definisi grup” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyebut empat aksioma grup: tertutup, asosiatif, memiliki identitas, dan memiliki invers.
+- **Cakupan:** (G, ∗) adalah grup jika ∗ asosiatif, ada e ∈ G dengan e ∗ a = a ∗ e = a, dan untuk setiap a ada a⁻¹ dengan a ∗ a⁻¹ = e.
+- **Kedalaman:** (Z, +) adalah grup dengan identitas 0 dan invers −a untuk setiap a.
+- **Istilah dan definisi:** Dengan empat aksioma ini, banyak sifat aljabar dapat diturunkan tanpa mengacu pada bilangan tertentu.
+- **Notasi:** e menyatakan elemen identitas, dan a⁻¹ menyatakan invers dari a.
+- **Persamaan atau metode:** Periksa empat aksioma satu per satu, lalu catat aksioma yang gagal bila ada.
+- **Asumsi dan batas:** ∗ adalah operasi biner pada G yang tertutup.
+- **Contoh penerapan:** (Z, ·) bukan grup karena 2 tidak memiliki invers dalam Z.
+- **Kesalahan umum:** Menganggap identitas harus selalu sama dengan 1.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk keunikan identitas. Bab 2 buku ini, Subbab A untuk contoh numerik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Operasi biner dan definisi grup</strong></summary>
+<summary><strong>C. Grup abelian dan nonabelian</strong></summary>
 
-**Brief:** Uji “Operasi biner dan definisi grup” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan grup abelian dari grup nonabelian berdasarkan sifat komutatif operasinya.
+- **Cakupan:** Grup G disebut abelian jika a ∗ b = b ∗ a untuk setiap a, b ∈ G.
+- **Kedalaman:** (Z₆, +) abelian, sedangkan grup simetri S₃ nonabelian karena ada permutasi yang tidak saling komutatif.
+- **Istilah dan definisi:** Perbedaan ini menentukan banyak sifat struktural yang dapat dipakai dalam pembuktian.
+- **Notasi:** Grup abelian sering ditulis dengan notasi aditif a + b.
+- **Persamaan atau metode:** Cari pasangan a dan b, lalu bandingkan a ∗ b dengan b ∗ a.
+- **Asumsi dan batas:** G adalah grup dengan operasi ∗ yang sudah didefinisikan.
+- **Contoh penerapan:** Di S₃, (1 2)(1 3) ≠ (1 3)(1 2) sehingga S₃ nonabelian.
+- **Kesalahan umum:** Menganggap semua grup berhingga bersifat abelian.
+- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk komposisi permutasi. Bab 2 buku ini, Subbab C untuk simetri.
+
+</details>
+
+<details>
+<summary><strong>D. Notasi multiplikatif dan aditif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memakai notasi multiplikatif atau aditif secara konsisten selama pembuktian.
+- **Cakupan:** Dalam notasi multiplikatif, aⁿ menyatakan a ∗ a ∗ ⋯ ∗ a sebanyak n kali, dan dalam notasi aditif ditulis na.
+- **Kedalaman:** Untuk (Z, +), 3a berarti a + a + a dan (−2)a berarti −2a.
+- **Istilah dan definisi:** Notasi yang tepat membuat pembuktian lebih pendek dan mengurangi salah hitung.
+- **Notasi:** aⁿ dan na menyatakan pangkat dan kelipatan dalam notasi masing-masing.
+- **Persamaan atau metode:** Tentukan notasi yang dipakai, lalu terjemahkan aturan pangkat sesuai operasi grup.
+- **Asumsi dan batas:** G grup dengan operasi yang ditulis sebagai perkalian atau penjumlahan.
+- **Contoh penerapan:** Untuk n = 0, a⁰ = e dan 0a = 0 dalam notasi aditif.
+- **Kesalahan umum:** Menganggap a² selalu sama dengan 2a dalam semua grup.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk orde elemen. Bab 3 buku ini, Subbab C untuk invers.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: himpunan yang gagal menjadi grup</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali himpunan yang gagal memenuhi aksioma invers atau identitas.
+- **Cakupan:** (N, +) memiliki identitas 0 bila 0 ∈ N, tetapi tidak setiap elemen punya invers dalam N.
+- **Kedalaman:** (Z, ·) memiliki identitas 1, tetapi 2 tidak memiliki invers dalam Z.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa satu aksioma yang gagal sudah cukup untuk menolak struktur grup.
+- **Notasi:** N menyatakan himpunan bilangan asli.
+- **Persamaan atau metode:** Periksa identitas dahulu, lalu periksa invers untuk setiap elemen.
+- **Asumsi dan batas:** Operasi pada himpunan dianggap sudah didefinisikan dengan benar.
+- **Contoh penerapan:** Untuk (N, +), invers 3 adalah −3 yang tidak berada di N.
+- **Kesalahan umum:** Menganggap himpunan dengan operasi yang asosiatif pasti grup.
+- **Keterkaitan:** Subbab B di bab ini untuk aksioma. Bab 3 buku ini, Subbab C untuk pembatalan.
 
 </details>
 
@@ -13987,44 +14795,94 @@
 <details>
 <summary><strong>Bab 2: Contoh grup numerik dan simetri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh grup numerik dan simetri” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Contoh grup numerik dan simetri” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Contoh grup dari bilangan modulo, grup perkalian satuan, grup simetri, dan grup dihedral.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Contoh grup numerik dan simetri” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat mengenali grup numerik dan grup simetri, serta menghitung ukurannya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh grup numerik dan simetri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Contoh berhingga kecil dan contoh standar. Klasifikasi grup berhingga umum tidak dibahas di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh grup numerik dan simetri</strong></summary>
+<summary><strong>A. Grup bilangan bulat modulo n</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Contoh grup numerik dan simetri” dalam Teori Grup, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup (Zₙ, +) dengan elemen {0, 1, ⋯, n − 1} dan penjumlahan modulo n.
+- **Cakupan:** Zₙ = {0, 1, ⋯, n − 1} dengan a + b dihitung modulo n, sehingga memiliki identitas 0 dan invers −a mod n.
+- **Kedalaman:** Dalam Z₅, 3 + 4 = 2 karena 7 ≡ 2 mod 5, dan invers 3 adalah 2.
+- **Istilah dan definisi:** Grup ini adalah contoh paling sederhana yang sering dijadikan model siklik.
+- **Notasi:** Zₙ menyatakan himpunan sisa modulo n.
+- **Persamaan atau metode:** Hitung hasil penjumlahan lalu ambil sisanya modulo n.
+- **Asumsi dan batas:** n bilangan bulat positif.
+- **Contoh penerapan:** Untuk Z₆, invers 4 adalah 2 karena 4 + 2 = 6 ≡ 0.
+- **Kesalahan umum:** Menganggap Zₙ tetap grup untuk perkalian modulo n.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk grup siklik. Bab 9 buku ini, Subbab D untuk hasil bagi Z/nZ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh grup numerik dan simetri</strong></summary>
+<summary><strong>B. Grup satuan modulo n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh grup numerik dan simetri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh grup numerik dan simetri</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh grup numerik dan simetri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh grup numerik dan simetri</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh grup numerik dan simetri” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup satuan (Zₙ^×, ·) sebagai himpunan elemen yang memiliki invers perkalian modulo n.
+- **Cakupan:** Zₙ^× = {a ∈ Zₙ : gcd(a, n) = 1} dengan perkalian modulo n membentuk grup.
+- **Kedalaman:** Z₈^× = {1, 3, 5, 7} dan setiap elemennya adalah invers dirinya sendiri, sehingga grupnya isomorfik dengan V₄.
+- **Istilah dan definisi:** Grup ini menunjukkan bahwa tidak semua elemen modulo n memiliki invers.
+- **Notasi:** Zₙ^× menyatakan grup satuan modulo n.
+- **Persamaan atau metode:** Tentukan elemen a dengan gcd(a, n) = 1, lalu periksa invers perkaliannya.
+- **Asumsi dan batas:** n ≥ 2 dan Zₙ^× diambil dari elemen yang koprima dengan n.
+- **Contoh penerapan:** Untuk Z₆^×, elemennya {1, 5} dan 5 · 5 = 25 ≡ 1 mod 6.
+- **Kesalahan umum:** Menganggap setiap elemen Zₙ punya invers perkalian.
+- **Keterkaitan:** Subbab A di bab ini untuk Zₙ. Bab 1 buku ini, Subbab B untuk aksioma invers.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh grup numerik dan simetri</strong></summary>
+<summary><strong>C. Grup simetri Sₙ</strong></summary>
 
-**Brief:** Uji “Contoh grup numerik dan simetri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup simetri Sₙ sebagai himpunan semua bijeksi dari {1, ⋯, n} ke dirinya sendiri dengan komposisi.
+- **Cakupan:** |Sₙ| = n! dan komposisi dua bijeksi menghasilkan bijeksi lagi.
+- **Kedalaman:** S₃ memiliki 3! = 6 elemen, yaitu identitas, tiga transposisi, dan dua 3-siklus.
+- **Istilah dan definisi:** Grup simetri adalah contoh utama grup nonabelian untuk n ≥ 3.
+- **Notasi:** Sₙ menyatakan grup semua permutasi pada n unsur.
+- **Persamaan atau metode:** Hitung semua bijeksi untuk n kecil, lalu periksa tertutup terhadap komposisi.
+- **Asumsi dan batas:** n bilangan bulat positif.
+- **Contoh penerapan:** Pada S₃, komposisi transposisi (1 2) dan (2 3) menghasilkan 3-siklus.
+- **Kesalahan umum:** Menganggap Sₙ abelian karena himpunannya terbatas.
+- **Keterkaitan:** Bab 6 buku ini untuk notasi siklus. Buku 10 Bab 5 untuk grup Galois sebagai grup simetri.
+
+</details>
+
+<details>
+<summary><strong>D. Grup dihedral Dₙ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan grup dihedral Dₙ sebagai grup simetri segi-n beraturan dengan 2n elemen.
+- **Cakupan:** Dₙ berisi n rotasi dan n refleksi, sehingga |Dₙ| = 2n.
+- **Kedalaman:** D₄ adalah grup simetri persegi yang berorde delapan, dengan empat rotasi dan empat refleksi.
+- **Istilah dan definisi:** Dihedral memberi model geometris untuk grup nonabelian yang kecil.
+- **Notasi:** Dₙ menyatakan grup simetri segi-n beraturan.
+- **Persamaan atau metode:** Hitung rotasi dan refleksi yang menjaga bentuk segi-n, lalu jumlahkan.
+- **Asumsi dan batas:** n ≥ 3 untuk segi-n beraturan.
+- **Contoh penerapan:** Dalam D₄, rotasi 90 derajat dan refleksi terhadap sumbu diagonal adalah elemen grup.
+- **Kesalahan umum:** Menganggap D₃ abelian karena segitiga simetris.
+- **Keterkaitan:** Subbab C di bab ini untuk S₃. Buku 10 Bab 7 untuk D₄ sebagai grup Galois x⁴ − 2.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: grup trivial dan grup kecil</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali grup trivial sebagai grup berorde satu dan contoh paling sederhana.
+- **Cakupan:** ({e}, ∗) dengan e ∗ e = e adalah grup karena memenuhi semua aksioma.
+- **Kedalaman:** Grup berorde dua hanya ada satu bentuk, yaitu Z₂, sehingga tidak ada grup nonisomorfik lain berorde dua.
+- **Istilah dan definisi:** Kasus kecil ini membantu menguji definisi sebelum melihat contoh besar.
+- **Notasi:** {e} menyatakan himpunan yang hanya berisi identitas.
+- **Persamaan atau metode:** Periksa setiap aksioma pada himpunan berhingga kecil dengan tabel operasi.
+- **Asumsi dan batas:** Tabel operasi himpunan berukuran satu atau dua sudah lengkap.
+- **Contoh penerapan:** Tabel Z₂ berisi 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, dan 1 + 1 = 0.
+- **Kesalahan umum:** Menganggap setiap grup berorde dua memiliki operasi perkalian biasa.
+- **Keterkaitan:** Subbab A di bab ini untuk Zₙ. Bab 1 buku ini, Subbab B untuk aksioma.
 
 </details>
 
@@ -14033,44 +14891,94 @@
 <details>
 <summary><strong>Bab 3: Identitas, invers, dan hukum pembatalan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas, invers, dan hukum pembatalan” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Identitas, invers, dan hukum pembatalan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Sifat dasar grup: keunikan identitas dan invers, aturan invers hasil kali, dan hukum pembatalan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Identitas, invers, dan hukum pembatalan”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat membuktikan keunikan identitas dan invers, lalu menyelesaikan persamaan linear dalam grup.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Identitas, invers, dan hukum pembatalan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sifat dasar yang berlaku untuk setiap grup, tanpa asumsi komutatif. Sifat khusus grup abelian tidak dibahas di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Identitas, invers, dan hukum pembatalan</strong></summary>
+<summary><strong>A. Keunikan identitas</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Identitas, invers, dan hukum pembatalan” dalam Teori Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa identitas dalam grup bersifat tunggal.
+- **Cakupan:** Jika e dan e′ keduanya identitas, maka e = e ∗ e′ = e′.
+- **Kedalaman:** Dalam Z₆, satu-satunya elemen yang berperan sebagai identitas adalah 0.
+- **Istilah dan definisi:** Sifat ini menjamin bahwa notasi e tidak menimbulkan kebingungan.
+- **Notasi:** e′ menyatakan identitas kedua yang diandaikan ada.
+- **Persamaan atau metode:** Terapkan definisi identitas pada e′ dan e secara bergantian, lalu gabungkan hasilnya.
+- **Asumsi dan batas:** G grup dengan dua identitas yang diandaikan.
+- **Contoh penerapan:** Jika e′ identitas, e′ ∗ e = e dan e ∗ e′ = e′, sehingga kedua hasil sama.
+- **Kesalahan umum:** Menganggap identitas boleh berbeda di setiap pemakaian dalam satu pembuktian.
+- **Keterkaitan:** Subbab B di bab ini untuk invers. Bab 1 buku ini, Subbab B untuk definisi identitas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Identitas, invers, dan hukum pembatalan</strong></summary>
+<summary><strong>B. Keunikan invers dan aturan hasil kali</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Identitas, invers, dan hukum pembatalan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Identitas, invers, dan hukum pembatalan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Identitas, invers, dan hukum pembatalan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Identitas, invers, dan hukum pembatalan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Identitas, invers, dan hukum pembatalan” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa invers setiap elemen tunggal dan aturan (a ∗ b)⁻¹ = b⁻¹ ∗ a⁻¹ berlaku.
+- **Cakupan:** Jika b dan c keduanya invers dari a, maka b = b ∗ e = b ∗ (a ∗ c) = (b ∗ a) ∗ c = c.
+- **Kedalaman:** Untuk a = (1 2) dan b = (2 3) di S₃, (a ∗ b)⁻¹ = b⁻¹ ∗ a⁻¹ sesuai aturan.
+- **Istilah dan definisi:** Urutan terbalik pada invers hasil kali penting karena grup mungkin nonabelian.
+- **Notasi:** a⁻¹ menyatakan invers dari a.
+- **Persamaan atau metode:** Kalikan hasil dengan invers yang diusulkan, lalu sederhanakan dengan aksioma asosiatif.
+- **Asumsi dan batas:** G adalah grup dan a, b ∈ G dipilih secara sembarang.
+- **Contoh penerapan:** Untuk (a ∗ b) ∗ (b⁻¹ ∗ a⁻¹) = a ∗ (b ∗ b⁻¹) ∗ a⁻¹ = e.
+- **Kesalahan umum:** Menganggap (a ∗ b)⁻¹ = a⁻¹ ∗ b⁻¹ selalu benar dalam grup apa pun.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk S₃ yang nonabelian. Bab 1 buku ini, Subbab C untuk grup abelian.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Identitas, invers, dan hukum pembatalan</strong></summary>
+<summary><strong>C. Hukum pembatalan</strong></summary>
 
-**Brief:** Uji “Identitas, invers, dan hukum pembatalan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan hukum pembatalan kiri dan kanan dalam grup.
+- **Cakupan:** Jika a ∗ b = a ∗ c, maka b = a⁻¹ ∗ (a ∗ b) = a⁻¹ ∗ (a ∗ c) = c.
+- **Kedalaman:** Dalam Z₅, jika 2 + x = 2 + y, maka menambahkan invers 3 di kedua ruas memberi x = y.
+- **Istilah dan definisi:** Hukum ini menjadi alat utama untuk menyederhanakan persamaan dalam grup.
+- **Notasi:** a⁻¹ menyatakan invers kiri yang dipakai untuk membatalkan.
+- **Persamaan atau metode:** Kalikan kedua ruas dengan invers a dari kiri atau kanan sesuai posisinya.
+- **Asumsi dan batas:** a, b, c ∈ G dan operasi grup diasumsikan.
+- **Contoh penerapan:** Jika x ∗ a = b, maka x = b ∗ a⁻¹ karena persamaan diselesaikan dengan invers kanan.
+- **Kesalahan umum:** Menganggap hukum pembatalan selalu berlaku untuk semigrup yang bukan grup.
+- **Keterkaitan:** Subbab B di bab ini untuk aturan invers. Bab 1 buku ini, Subbab E untuk kasus gagal.
+
+</details>
+
+<details>
+<summary><strong>D. Persamaan linear dalam grup</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyelesaikan persamaan a ∗ x = b dan x ∗ a = b dalam grup dengan solusi tunggal.
+- **Cakupan:** Solusi a ∗ x = b adalah x = a⁻¹ ∗ b, dan solusi x ∗ a = b adalah x = b ∗ a⁻¹.
+- **Kedalaman:** Dalam S₃, persamaan (1 2) ∗ x = (1 3) memiliki solusi x = (1 2)⁻¹ ∗ (1 3) = (1 2) ∗ (1 3).
+- **Istilah dan definisi:** Solusi tunggal menjelaskan mengapa grup bersifat lebih terstruktur daripada himpunan dengan operasi biasa.
+- **Notasi:** x menyatakan elemen yang dicari dalam grup.
+- **Persamaan atau metode:** Kalikan persamaan dengan invers yang sesuai, lalu sederhanakan dengan identitas.
+- **Asumsi dan batas:** G grup dan a, b ∈ G diketahui.
+- **Contoh penerapan:** Dalam Z₇, 3x = 5 memiliki solusi x = 3⁻¹ ∗ 5 = 5 ∗ 5 = 4 karena 3⁻¹ = 5.
+- **Kesalahan umum:** Menganggap persamaan dalam grup selalu memiliki dua solusi.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk invers. Bab 9 buku ini untuk grup hasil bagi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pembatalan gagal tanpa invers</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa pembatalan dapat gagal pada struktur yang bukan grup.
+- **Cakupan:** Dalam (Z₆, ·), 2 · 1 = 2 dan 2 · 4 = 2, tetapi 1 ≠ 4, sehingga pembatalan gagal.
+- **Kedalaman:** Elemen 2 tidak memiliki invers perkalian dalam Z₆, sehingga hukum pembatalan tidak dapat diterapkan.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa keberadaan invers merupakan syarat yang menentukan pembatalan.
+- **Notasi:** Z₆ dengan perkalian adalah monoid, bukan grup.
+- **Persamaan atau metode:** Cari elemen yang tidak memiliki invers, lalu tunjukkan dua hasil yang sama dari masukan berbeda.
+- **Asumsi dan batas:** Operasi perkalian pada Z₆ diambil sebagai operasi tunggal.
+- **Contoh penerapan:** Untuk a = 2, b = 1, c = 4, berlaku a · b = a · c tetapi b ≠ c.
+- **Kesalahan umum:** Menganggap pembatalan gagal hanya karena operasinya tidak komutatif.
+- **Keterkaitan:** Subbab C di bab ini untuk hukum pembatalan. Bab 2 buku ini, Subbab B untuk grup satuan.
 
 </details>
 
@@ -14079,44 +14987,94 @@
 <details>
 <summary><strong>Bab 4: Subgrup dan kriteria subgrup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup dan kriteria subgrup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup dan kriteria subgrup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Subgrup sebagai himpunan bagian yang tertutup terhadap operasi dan invers, serta kriteria satu langkah untuk memeriksanya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup dan kriteria subgrup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan bagian adalah subgrup dan menentukan subgrup trivial serta subgrup pusat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup dan kriteria subgrup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kriteria subgrup untuk grup umum dan contoh berhingga kecil. Subgrup siklik dibahas di Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subgrup dan kriteria subgrup</strong></summary>
+<summary><strong>A. Definisi subgrup</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Subgrup dan kriteria subgrup” pada Teori Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan subgrup H dari G sebagai himpunan bagian H ⊆ G yang juga grup dengan operasi yang sama.
+- **Cakupan:** H ≤ G berarti H ⊆ G, e ∈ H, H tertutup terhadap operasi, dan H tertutup terhadap invers.
+- **Kedalaman:** 2Z adalah subgrup dari (Z, +) karena jumlah dan invers bilangan genap tetap genap.
+- **Istilah dan definisi:** Subgrup mewarisi operasi dari grup induk, sehingga pemeriksaannya lebih ringkas.
+- **Notasi:** H ≤ G menyatakan H adalah subgrup dari G.
+- **Persamaan atau metode:** Periksa identitas, tertutup, dan invers untuk H menggunakan operasi G.
+- **Asumsi dan batas:** G adalah grup dan H ⊆ G sebagai himpunan bagian.
+- **Contoh penerapan:** {0, 3} adalah subgrup Z₆ karena 3 + 3 = 0 dan 0 + 3 = 3.
+- **Kesalahan umum:** Menganggap setiap himpunan bagian yang berukuran dua adalah subgrup.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk aksioma grup. Bab 5 buku ini untuk subgrup siklik.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subgrup dan kriteria subgrup</strong></summary>
+<summary><strong>B. Kriteria satu langkah</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgrup dan kriteria subgrup” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subgrup dan kriteria subgrup</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subgrup dan kriteria subgrup”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subgrup dan kriteria subgrup</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subgrup dan kriteria subgrup” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan kriteria subgrup: H tidak kosong dan a ∗ b⁻¹ ∈ H untuk setiap a, b ∈ H.
+- **Cakupan:** H ≤ G jika dan hanya jika H ≠ ∅ dan a ∗ b⁻¹ ∈ H untuk setiap a, b ∈ H.
+- **Kedalaman:** Untuk H = 2Z dalam Z, a − b ∈ 2Z setiap kali a, b genap, sehingga H subgrup.
+- **Istilah dan definisi:** Kriteria ini mengurangi pemeriksaan menjadi satu operasi tunggal.
+- **Notasi:** b⁻¹ menyatakan invers dari b dalam G.
+- **Persamaan atau metode:** Pilih a dan b dalam H, hitung a ∗ b⁻¹, lalu periksa apakah berada di H.
+- **Asumsi dan batas:** G grup dan H himpunan bagian tak kosong.
+- **Contoh penerapan:** Untuk H = {1, 3} dalam Z₈^×, 3 · 3⁻¹ = 1 ∈ H dan 1 · 3⁻¹ = 3 ∈ H, sehingga H subgrup.
+- **Kesalahan umum:** Menganggap cukup memeriksa a ∗ b saja tanpa invers.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Subbab C di bab ini untuk contoh.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subgrup dan kriteria subgrup</strong></summary>
+<summary><strong>C. Contoh dan bukan contoh subgrup</strong></summary>
 
-**Brief:** Uji “Subgrup dan kriteria subgrup” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan contoh subgrup dari himpunan bagian yang gagal memenuhi aksioma.
+- **Cakupan:** {1, 3} bukan subgrup dari (Z₆, +) karena 1 + 3 = 4 ∉ {1, 3} dan identitas 0 tidak berada di dalamnya.
+- **Kedalaman:** A₃ adalah subgrup S₃ berorde tiga, sedangkan {e, (1 2)} juga subgrup S₃ berorde dua.
+- **Istilah dan definisi:** Contoh gagal membantu mengingat aksioma mana yang paling sering terlewat.
+- **Notasi:** A₃ menyatakan grup genap pada tiga unsur.
+- **Persamaan atau metode:** Periksa apakah himpunan memuat identitas, tertutup, dan memuat invers.
+- **Asumsi dan batas:** H himpunan bagian dari grup berhingga.
+- **Contoh penerapan:** Dalam S₃, himpunan {(1 2), (1 3)} tidak tertutup karena hasil kalinya memuat 3-siklus.
+- **Kesalahan umum:** Menganggap setiap himpunan bagian yang memuat identitas adalah subgrup.
+- **Keterkaitan:** Subbab B di bab ini untuk kriteria. Bab 6 buku ini, Subbab C untuk permutasi genap.
+
+</details>
+
+<details>
+<summary><strong>D. Pusat grup</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan pusat Z(G) sebagai himpunan elemen yang komutatif dengan semua elemen G.
+- **Cakupan:** Z(G) = {g ∈ G : g ∗ x = x ∗ g untuk setiap x ∈ G} adalah subgrup G.
+- **Kedalaman:** Untuk S₃, Z(S₃) = {e} karena tidak ada elemen selain identitas yang komutatif dengan semua elemen.
+- **Istilah dan definisi:** Pusat mengukur seberapa jauh grup dari sifat abelian.
+- **Notasi:** Z(G) menyatakan pusat grup G.
+- **Persamaan atau metode:** Periksa setiap elemen terhadap semua elemen lain, lalu kumpulkan yang lolos.
+- **Asumsi dan batas:** G adalah grup dengan operasi ∗ yang sudah didefinisikan.
+- **Contoh penerapan:** Untuk grup abelian, Z(G) = G karena semua elemen sudah saling komutatif.
+- **Kesalahan umum:** Menganggap pusat grup selalu berukuran lebih dari satu.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk grup abelian. Bab 9 buku ini untuk subgrup normal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: subgrup trivial dan himpunan kosong</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa {e} dan G selalu subgrup, sedangkan himpunan kosong bukan subgrup.
+- **Cakupan:** {e} dan G adalah subgrup G, tetapi ∅ tidak memuat identitas sehingga bukan subgrup.
+- **Kedalaman:** Dalam Z₇, subgrup yang mungkin hanya {0} dan Z₇ karena 7 bilangan prima.
+- **Istilah dan definisi:** Kasus batas ini memberi dua subgrup trivial untuk setiap grup.
+- **Notasi:** ∅ menyatakan himpunan kosong.
+- **Persamaan atau metode:** Periksa apakah himpunan memuat identitas sebelum memeriksa aksioma lain.
+- **Asumsi dan batas:** G grup dengan dua subgrup trivial.
+- **Contoh penerapan:** Untuk Z₇, himpunan {1, 2} bukan subgrup karena tidak memuat 0.
+- **Kesalahan umum:** Menganggap setiap grup memiliki subgrup nontrivial.
+- **Keterkaitan:** Subbab B di bab ini untuk kriteria. Bab 5 buku ini, Subbab C untuk orde dan subgrup siklik.
 
 </details>
 
@@ -14125,44 +15083,94 @@
 <details>
 <summary><strong>Bab 5: Subgrup siklik dan orde elemen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup siklik dan orde elemen” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup siklik dan orde elemen” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Subgrup yang dibangkitkan oleh satu elemen dan orde elemen sebagai ukuran panjang siklusnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup siklik dan orde elemen” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat menentukan orde elemen dan subgrup siklik, lalu menentukan generator grup siklik kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup siklik dan orde elemen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Subgrup siklik dan orde untuk grup kecil dan contoh standar. Klasifikasi grup siklik tak hingga dibatasi pada contoh.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subgrup siklik dan orde elemen</strong></summary>
+<summary><strong>A. Subgrup siklik ⟨a⟩</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Subgrup siklik dan orde elemen” dalam Teori Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan subgrup siklik ⟨a⟩ sebagai himpunan semua pangkat dari satu elemen a.
+- **Cakupan:** ⟨a⟩ = {aᵏ : k ∈ ℤ} adalah subgrup terkecil yang memuat a.
+- **Kedalaman:** Dalam (Z, +), ⟨3⟩ = {⋯, −3, 0, 3, 6, ⋯} adalah himpunan semua kelipatan 3.
+- **Istilah dan definisi:** Subgrup siklik adalah cara paling sederhana untuk membangkitkan subgrup dari satu elemen.
+- **Notasi:** aᵏ dalam notasi aditif menyatakan k·a.
+- **Persamaan atau metode:** Hitung pangkat a untuk beberapa nilai k, lalu kumpulkan semua hasil dalam satu himpunan.
+- **Asumsi dan batas:** G adalah grup dan a ∈ G dipilih secara sembarang.
+- **Contoh penerapan:** Dalam Z₁₂, ⟨4⟩ = {0, 4, 8} karena 4 + 4 + 4 = 12 ≡ 0.
+- **Kesalahan umum:** Menganggap ⟨a⟩ selalu berhingga untuk setiap a dalam grup.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk definisi subgrup. Bab 2 buku ini, Subbab A untuk Zₙ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subgrup siklik dan orde elemen</strong></summary>
+<summary><strong>B. Orde elemen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgrup siklik dan orde elemen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subgrup siklik dan orde elemen</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subgrup siklik dan orde elemen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subgrup siklik dan orde elemen</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subgrup siklik dan orde elemen” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan orde elemen a sebagai bilangan bulat positif n terkecil dengan aⁿ = e.
+- **Cakupan:** ord(a) = min{n ≥ 1 : aⁿ = e}, dan jika tidak ada n seperti itu, orde a dikatakan tak hingga.
+- **Kedalaman:** Dalam Z₁₂, ord(4) = 3 karena 3 · 4 = 12 ≡ 0 dan tidak ada k < 3 yang memenuhi.
+- **Istilah dan definisi:** Orde elemen memberi ukuran siklus yang dihasilkan elemen tersebut.
+- **Notasi:** ord(a) menyatakan orde elemen a.
+- **Persamaan atau metode:** Hitung aⁿ untuk n = 1, 2, dan seterusnya sampai kembali ke e.
+- **Asumsi dan batas:** a ∈ G dan G adalah grup dengan operasi yang diberikan.
+- **Contoh penerapan:** Dalam (Z, +), ord(0) = 1 dan ord(1) tak hingga karena tidak ada n > 0 dengan n·1 = 0.
+- **Kesalahan umum:** Menganggap orde elemen selalu sama dengan ukuran grup.
+- **Keterkaitan:** Subbab A di bab ini untuk subgrup siklik. Bab 8 buku ini, Subbab B untuk orde dan teorema Lagrange.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subgrup siklik dan orde elemen</strong></summary>
+<summary><strong>C. Orde dan ukuran subgrup siklik</strong></summary>
 
-**Brief:** Uji “Subgrup siklik dan orde elemen” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa ukuran subgrup siklik sama dengan orde generatornya ketika orde berhingga.
+- **Cakupan:** Jika ord(a) = n, maka |⟨a⟩| = n, karena aⁱ = aʲ jika dan hanya jika n membagi i − j.
+- **Kedalaman:** Untuk a = 4 dalam Z₁₂, |⟨4⟩| = 3 sama dengan ord(4).
+- **Istilah dan definisi:** Hasil ini menghubungkan struktur subgrup dengan aritmetika bilangan bulat.
+- **Notasi:** | ⋅ | menyatakan banyaknya elemen himpunan.
+- **Persamaan atau metode:** Bandingkan aⁱ dan aʲ, lalu gunakan pembagian bilangan bulat untuk menurunkan kesetaraan.
+- **Asumsi dan batas:** a ∈ G dengan ord(a) = n berhingga.
+- **Contoh penerapan:** Untuk a = 2 dalam Z₈, ord(2) = 4 dan ⟨2⟩ = {0, 2, 4, 6} berukuran empat.
+- **Kesalahan umum:** Menganggap |⟨a⟩| selalu sama dengan |G| untuk setiap a.
+- **Keterkaitan:** Subbab B di bab ini untuk orde. Bab 8 buku ini, Subbab A untuk teorema Lagrange.
+
+</details>
+
+<details>
+<summary><strong>D. Grup siklik dan generator</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan grup siklik sebagai grup G = ⟨a⟩ yang dibangkitkan oleh satu elemen a.
+- **Cakupan:** Zₙ = ⟨1⟩ adalah grup siklik, dan elemen k merupakan generator Zₙ jika dan hanya jika gcd(k, n) = 1.
+- **Kedalaman:** Generator Z₆ adalah 1 dan 5, sedangkan 2 dan 4 bukan generator karena ⟨2⟩ = {0, 2, 4}.
+- **Istilah dan definisi:** Grup siklik sangat sederhana tetapi menjadi pembangun penting untuk struktur grup lain.
+- **Notasi:** Generator menyatakan elemen yang membangkitkan seluruh grup.
+- **Persamaan atau metode:** Hitung ⟨k⟩ untuk setiap k, lalu periksa apakah ukurannya sama dengan n.
+- **Asumsi dan batas:** Zₙ dengan penjumlahan modulo n.
+- **Contoh penerapan:** Untuk Z₈, ⟨3⟩ = {0, 3, 6, 1, 4, 7, 2, 5} berukuran delapan sehingga 3 generator.
+- **Kesalahan umum:** Menganggap setiap grup berhingga memiliki generator tunggal.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk Zₙ. Bab 4 buku ini, Subbab A untuk subgrup Z₆.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: grup nonsiklik dan identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali identitas sebagai elemen berorde satu dan grup Klein V₄ sebagai grup nonsiklik.
+- **Cakupan:** ord(e) = 1 dan ⟨e⟩ = {e}. Dalam V₄, setiap elemen nonidentitas berorde dua sehingga V₄ bukan siklik.
+- **Kedalaman:** Dalam V₄ = Z₂ × Z₂, subgrup siklik terbesar hanya berukuran dua.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa tidak semua grup dapat dibangkitkan oleh satu elemen.
+- **Notasi:** V₄ menyatakan grup Klein berorde empat.
+- **Persamaan atau metode:** Periksa orde setiap elemen, lalu bandingkan dengan ukuran grup.
+- **Asumsi dan batas:** G memiliki empat elemen dan tidak ada yang berorde empat.
+- **Contoh penerapan:** Untuk V₄ = {e, a, b, ab} dengan a² = b² = e, ukuran ⟨a⟩ adalah dua.
+- **Kesalahan umum:** Menganggap setiap grup berorde empat adalah siklik.
+- **Keterkaitan:** Subbab D di bab ini untuk grup siklik. Bab 15 buku ini untuk klasifikasi grup berorde empat.
 
 </details>
 
@@ -14171,44 +15179,94 @@
 <details>
 <summary><strong>Bab 6: Grup permutasi dan notasi siklus</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup permutasi dan notasi siklus” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup permutasi dan notasi siklus” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Permutasi sebagai bijeksi, komposisi permutasi, notasi siklus, paritas, dan orde permutasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup permutasi dan notasi siklus” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat menulis permutasi dalam notasi siklus, menghitung komposisinya, dan menentukan paritas serta orde.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Grup permutasi dan notasi siklus” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Permutasi pada himpunan berhingga kecil. Klasifikasi konjugasi permutasi dibahas di Buku 17 bersama aksi grup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Grup permutasi dan notasi siklus</strong></summary>
+<summary><strong>A. Permutasi sebagai bijeksi</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Grup permutasi dan notasi siklus” dalam Teori Grup; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan permutasi pada {1, ⋯, n} sebagai bijeksi dari himpunan itu ke dirinya sendiri.
+- **Cakupan:** Permutasi σ memetakan setiap i ke σ(i) dengan σ bijektif, sehingga setiap nilai muncul tepat sekali.
+- **Kedalaman:** Permutasi σ dengan σ(1) = 2, σ(2) = 3, σ(3) = 1 adalah bijeksi pada {1, 2, 3}.
+- **Istilah dan definisi:** Permutasi menjadi bahasa dasar untuk menyatakan simetri himpunan berhingga.
+- **Notasi:** σ(i) menyatakan bayangan i di bawah permutasi σ.
+- **Persamaan atau metode:** Tulis pasangan i ↦ σ(i) untuk setiap i, lalu periksa bahwa tidak ada nilai yang berulang.
+- **Asumsi dan batas:** {1, ⋯, n} adalah himpunan berhingga dengan n unsur.
+- **Contoh penerapan:** Pemetaan i ↦ 1 untuk semua i tidak bijektif sehingga bukan permutasi.
+- **Kesalahan umum:** Menganggap setiap fungsi dari {1, ⋯, n} ke dirinya sendiri adalah permutasi.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk grup simetri Sₙ. Bab 1 buku ini, Subbab A untuk operasi biner.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Grup permutasi dan notasi siklus</strong></summary>
+<summary><strong>B. Komposisi permutasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Grup permutasi dan notasi siklus” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Grup permutasi dan notasi siklus</strong></summary>
-
-**Brief:** Susun alur metode untuk “Grup permutasi dan notasi siklus”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Grup permutasi dan notasi siklus</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Grup permutasi dan notasi siklus” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan komposisi στ dengan konvensi kanan ke kiri, yaitu (στ)(i) = σ(τ(i)).
+- **Cakupan:** (στ)(i) = σ(τ(i)) untuk setiap i, dan komposisi dua permutasi tetap permutasi.
+- **Kedalaman:** Untuk σ = (1 2) dan τ = (2 3), diperoleh στ = (1 2 3) karena 1 ↦ 1 ↦ 2, 2 ↦ 3 ↦ 3, dan 3 ↦ 2 ↦ 1.
+- **Istilah dan definisi:** Urutan komposisi memengaruhi hasil, sehingga S₃ nonabelian.
+- **Notasi:** στ menyatakan hasil komposisi σ setelah τ.
+- **Persamaan atau metode:** Terapkan τ terlebih dahulu pada setiap i, lalu terapkan σ pada hasilnya.
+- **Asumsi dan batas:** σ dan τ adalah permutasi pada himpunan yang sama.
+- **Contoh penerapan:** Untuk σ = (1 2) dan τ = (2 3), τσ = (1 3 2), berbeda dari στ = (1 2 3).
+- **Kesalahan umum:** Menganggap urutan komposisi tidak penting untuk hasil akhir.
+- **Keterkaitan:** Subbab A di bab ini untuk bijeksi. Bab 2 buku ini, Subbab C untuk S₃.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Grup permutasi dan notasi siklus</strong></summary>
+<summary><strong>C. Transposisi dan paritas</strong></summary>
 
-**Brief:** Uji “Grup permutasi dan notasi siklus” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan transposisi sebagai permutasi yang menukar dua elemen dan menghitung paritasnya.
+- **Cakupan:** Setiap permutasi dapat ditulis sebagai hasil kali transposisi, dan paritas jumlah transposisi tidak berubah.
+- **Kedalaman:** (1 2 3) = (1 3)(1 2) sehingga 3-siklus adalah permutasi genap.
+- **Istilah dan definisi:** Paritas membagi Sₙ menjadi permutasi genap dan ganjil yang masing-masing berukuran sama untuk n ≥ 2.
+- **Notasi:** Transposisi adalah siklus dengan dua elemen.
+- **Persamaan atau metode:** Tulis permutasi sebagai hasil kali transposisi, lalu hitung jumlahnya untuk menentukan paritas.
+- **Asumsi dan batas:** n ≥ 2 dan σ adalah elemen dari grup simetri Sₙ.
+- **Contoh penerapan:** (1 2) adalah permutasi ganjil, sedangkan (1 2)(3 4) adalah permutasi genap.
+- **Kesalahan umum:** Menganggap setiap permutasi tiga elemen adalah ganjil.
+- **Keterkaitan:** Subbab B di bab ini untuk komposisi. Bab 10 buku ini untuk tanda permutasi sebagai homomorfisme.
+
+</details>
+
+<details>
+<summary><strong>D. Notasi siklus dan dekomposisi disjoint</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menulis permutasi sebagai produk siklus disjoint yang saling komutatif.
+- **Cakupan:** Siklus (a₁ a₂ ⋯ aₖ) memetakan a₁ ↦ a₂ ↦ ⋯ ↦ aₖ ↦ a₁; siklus disjoint saling komutatif.
+- **Kedalaman:** Permutasi (1 2)(3 4 5) memiliki dua siklus disjoint dengan panjang dua dan tiga.
+- **Istilah dan definisi:** Notasi siklus membuat perhitungan komposisi dan orde lebih ringkas.
+- **Notasi:** Panjang siklus menyatakan banyaknya elemen dalam siklus itu.
+- **Persamaan atau metode:** Telusuri setiap elemen sampai kembali ke titik awal untuk membentuk siklus.
+- **Asumsi dan batas:** Permutasi σ pada himpunan berhingga.
+- **Contoh penerapan:** Permutasi σ dengan σ(1) = 3, σ(3) = 1, σ(2) = 2 ditulis sebagai (1 3).
+- **Kesalahan umum:** Menganggap siklus yang berpotongan tetap saling komutatif.
+- **Keterkaitan:** Subbab A di bab ini untuk bijeksi. Bab 5 buku ini, Subbab B untuk orde elemen.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: orde permutasi dan identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali orde permutasi sebagai kelipatan persekutuan terkecil dari panjang siklusnya.
+- **Cakupan:** Orde (1 2 3)(4 5) adalah KPK(3, 2) = 6, dan permutasi identitas memiliki orde satu.
+- **Kedalaman:** Dalam S₅, (1 2 3)(4 5) dikembalikan ke identitas setelah enam kali penerapan.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa orde permutasi tidak sama dengan jumlah siklusnya.
+- **Notasi:** KPK menyatakan kelipatan persekutuan terkecil.
+- **Persamaan atau metode:** Hitung panjang setiap siklus, lalu ambil KPK-nya.
+- **Asumsi dan batas:** σ ∈ Sₙ dengan siklus disjoint yang diketahui.
+- **Contoh penerapan:** Permutasi (1 2)(3 4) memiliki orde dua, bukan empat, karena KPK(2, 2) = 2.
+- **Kesalahan umum:** Menganggap orde permutasi sama dengan jumlah elemen yang digeser.
+- **Keterkaitan:** Subbab D di bab ini untuk dekomposisi. Bab 5 buku ini, Subbab B untuk orde elemen.
 
 </details>
 
@@ -14217,44 +15275,94 @@
 <details>
 <summary><strong>Bab 7: Koset kiri dan kanan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Koset kiri dan kanan” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Koset kiri dan kanan” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Koset sebagai pembagian grup oleh subgrup, dengan perbedaan antara koset kiri dan koset kanan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Koset kiri dan kanan” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat menentukan koset kiri dan kanan suatu subgrup kecil serta menghitung jumlah koset.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Koset kiri dan kanan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Koset untuk subgrup dalam grup berhingga kecil dan grup bilangan. Teorema Lagrange dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Koset kiri dan kanan</strong></summary>
+<summary><strong>A. Definisi koset</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Koset kiri dan kanan” dalam Teori Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan koset kiri aH dan koset kanan Ha untuk subgrup H dan elemen a dari G.
+- **Cakupan:** aH = {a ∗ h : h ∈ H} dan Ha = {h ∗ a : h ∈ H}.
+- **Kedalaman:** Dalam (Z, +), 1 + 2Z adalah himpunan semua bilangan ganjil.
+- **Istilah dan definisi:** Koset memecah grup menjadi bagian-bagian yang berukuran sama dengan H.
+- **Notasi:** aH menyatakan koset kiri dari H yang memuat a.
+- **Persamaan atau metode:** Ambil setiap h ∈ H, hitung a ∗ h, lalu kumpulkan semua hasil.
+- **Asumsi dan batas:** H ≤ G adalah subgrup dan a ∈ G dipilih secara sembarang.
+- **Contoh penerapan:** Untuk H = 3Z dalam Z, 1 + 3Z = {⋯, −2, 1, 4, ⋯}.
+- **Kesalahan umum:** Menganggap koset selalu merupakan subgrup.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk subgrup. Bab 1 buku ini, Subbab A untuk operasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Koset kiri dan kanan</strong></summary>
+<summary><strong>B. Koset membentuk partisi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Koset kiri dan kanan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Koset kiri dan kanan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Koset kiri dan kanan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Koset kiri dan kanan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Koset kiri dan kanan” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa koset kiri dari H membentuk partisi G, yaitu saling lepas dan gabungannya G.
+- **Cakupan:** Relasi a ∼ b jika a⁻¹ ∗ b ∈ H adalah relasi ekuivalensi, dan kelas ekuivalensinya adalah koset kiri aH.
+- **Kedalaman:** Dalam Z₆ dengan H = {0, 3}, koset 0 + H, 1 + H, dan 2 + H membentuk partisi Z₆.
+- **Istilah dan definisi:** Partisi ini menjelaskan mengapa grup dapat dihitung dengan jumlah koset.
+- **Notasi:** ∼ menyatakan relasi ekuivalensi pada G.
+- **Persamaan atau metode:** Periksa refleksif, simetris, dan transitif untuk relasi a ∼ b, lalu identifikasi kelasnya.
+- **Asumsi dan batas:** H adalah subgrup dari grup G yang sedang dianalisis.
+- **Contoh penerapan:** Untuk Z₆ dengan H = {0, 3}, 1 + H = {1, 4} dan tidak beririsan dengan 0 + H.
+- **Kesalahan umum:** Menganggap dua koset kiri yang berbeda boleh beririsan.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi koset. Bab 4 buku ini untuk subgrup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Koset kiri dan kanan</strong></summary>
+<summary><strong>C. Ukuran koset dan indeks</strong></summary>
 
-**Brief:** Uji “Koset kiri dan kanan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa setiap koset kiri memiliki ukuran sama dengan H, dan jumlah koset kiri disebut indeks.
+- **Cakupan:** |aH| = |H| karena h ↦ a ∗ h adalah bijeksi dari H ke aH, dan [G : H] adalah jumlah koset kiri.
+- **Kedalaman:** Untuk H = 2Z dalam Z, [Z : 2Z] = 2 karena ada dua koset: 2Z dan 1 + 2Z.
+- **Istilah dan definisi:** Indeks membantu mengukur seberapa besar subgrup dibandingkan grup induknya.
+- **Notasi:** [G : H] menyatakan indeks subgrup H dalam G.
+- **Persamaan atau metode:** Hitung ukuran satu koset, lalu bagi ukuran grup dengan ukuran koset untuk memperoleh indeks.
+- **Asumsi dan batas:** G berhingga atau tak hingga dengan H subgrup.
+- **Contoh penerapan:** Untuk Z₈ dengan H = {0, 4}, |H| = 2 dan [Z₈ : H] = 4.
+- **Kesalahan umum:** Menganggap indeks selalu lebih besar dari dua.
+- **Keterkaitan:** Subbab B di bab ini untuk partisi. Bab 8 buku ini, Subbab A untuk teorema Lagrange.
+
+</details>
+
+<details>
+<summary><strong>D. Koset kiri dan kanan dalam S₃</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan koset kiri dan kanan dalam S₃ untuk subgrup yang tidak normal.
+- **Cakupan:** Untuk H = {e, (1 2)}, koset kiri (1 3)H = {(1 3), (1 2 3)} dan koset kanan H(1 3) = {(1 3), (1 3 2)} berbeda.
+- **Kedalaman:** Ada tiga koset kiri H, (1 3)H, dan (2 3)H yang saling lepas dan masing-masing berukuran dua.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa koset kiri dan kanan tidak selalu sama.
+- **Notasi:** H menyatakan subgrup {e, (1 2)} dari S₃.
+- **Persamaan atau metode:** Hitung hasil kali setiap elemen dengan H dari kiri dan dari kanan, lalu bandingkan.
+- **Asumsi dan batas:** H adalah subgrup S₃ yang bukan subgrup normal.
+- **Contoh penerapan:** Koset kiri dan kanan memiliki jumlah yang sama, yaitu tiga, karena indeks subgrup tetap.
+- **Kesalahan umum:** Menganggap koset kiri selalu sama dengan koset kanan dalam grup nonabelian.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 9 buku ini, Subbab A untuk normalitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: subgrup penuh dan subgrup trivial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus H = G dan H = {e} sebagai dua batas ekstrem koset.
+- **Cakupan:** Jika H = G, maka G hanya memiliki satu koset. Jika H = {e}, maka koset berbentuk singleton {a}.
+- **Kedalaman:** Untuk Z₅, H = Z₅ memberi satu koset, sedangkan H = {0} memberi lima koset berukuran satu.
+- **Istilah dan definisi:** Batas ini menunjukkan bahwa indeks berada di antara 1 dan |G|.
+- **Notasi:** {a} menyatakan koset singleton.
+- **Persamaan atau metode:** Periksa ukuran H, lalu tentukan jumlah koset sebagai |G| dibagi |H|.
+- **Asumsi dan batas:** G berhingga dengan |G| = 5.
+- **Contoh penerapan:** Pada Z₅ dengan H = {0}, koset 1 + H = {1} dan seterusnya membentuk lima koset.
+- **Kesalahan umum:** Menganggap H = {e} selalu memberi satu koset.
+- **Keterkaitan:** Subbab C di bab ini untuk indeks. Bab 4 buku ini, Subbab E untuk subgrup trivial.
 
 </details>
 
@@ -14263,44 +15371,94 @@
 <details>
 <summary><strong>Bab 8: Teorema Lagrange dan konsekuensinya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema Lagrange dan konsekuensinya” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Teorema Lagrange dan konsekuensinya”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Teorema Lagrange sebagai pembagi ukuran grup, serta konsekuensinya untuk orde elemen dan grup berorde prima.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Teorema Lagrange dan konsekuensinya”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menerapkan teorema Lagrange untuk membatasi kemungkinan ukuran subgrup dan orde elemen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema Lagrange dan konsekuensinya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema Lagrange untuk grup berhingga. Kebalikan teorema tidak berlaku umum dan dibahas sebagai kasus batas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema Lagrange dan konsekuensinya</strong></summary>
+<summary><strong>A. Teorema Lagrange</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Teorema Lagrange dan konsekuensinya” dalam Teori Grup, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema Lagrange: untuk grup berhingga G dan subgrup H, |H| membagi |G|.
+- **Cakupan:** |G| = [G : H] · |H| sehingga |H| membagi |G| untuk setiap subgrup H berhingga.
+- **Kedalaman:** Untuk S₃ berorde enam, subgrup yang mungkin hanya berorde 1, 2, 3, atau 6.
+- **Istilah dan definisi:** Teorema ini membatasi ukuran subgrup sebelum subgrup itu dicari secara eksplisit.
+- **Notasi:** [G : H] menyatakan jumlah koset kiri H dalam G.
+- **Persamaan atau metode:** Hitung |G|, cari pembagi-pembagiannya, lalu periksa apakah subgrup tertentu mungkin ada.
+- **Asumsi dan batas:** G grup berhingga dan H subgrup.
+- **Contoh penerapan:** Jika |G| = 10, subgrup yang berukuran 4 tidak mungkin ada karena 4 tidak membagi 10.
+- **Kesalahan umum:** Menganggap teorema Lagrange menjamin keberadaan subgrup untuk setiap pembagi |G|.
+- **Keterkaitan:** Bab 7 buku ini, Subbab C untuk indeks. Bab 4 buku ini, Subbab A untuk definisi subgrup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema Lagrange dan konsekuensinya</strong></summary>
+<summary><strong>B. Orde elemen membagi orde grup</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema Lagrange dan konsekuensinya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema Lagrange dan konsekuensinya</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema Lagrange dan konsekuensinya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema Lagrange dan konsekuensinya</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema Lagrange dan konsekuensinya” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa orde setiap elemen grup berhingga membagi ukuran grup.
+- **Cakupan:** Untuk a ∈ G berhingga, ord(a) = |⟨a⟩| dan ⟨a⟩ subgrup G, sehingga ord(a) membagi |G|.
+- **Kedalaman:** Dalam S₄ berorde 24, elemen berorde 3 atau 4 mungkin ada, tetapi elemen berorde 5 tidak mungkin ada.
+- **Istilah dan definisi:** Konsekuensi ini sering dipakai untuk menolak kemungkinan struktur grup.
+- **Notasi:** ord(a) menyatakan orde elemen a.
+- **Persamaan atau metode:** Hitung ord(a), lalu periksa apakah membagi |G|.
+- **Asumsi dan batas:** G adalah grup berhingga dengan operasi yang diberikan.
+- **Contoh penerapan:** Dalam grup berorde 15, elemen berorde 2 tidak mungkin ada karena 2 tidak membagi 15.
+- **Kesalahan umum:** Menganggap setiap pembagi |G| pasti merupakan orde elemen.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 5 buku ini, Subbab B untuk orde elemen.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema Lagrange dan konsekuensinya</strong></summary>
+<summary><strong>C. Grup berorde prima</strong></summary>
 
-**Brief:** Uji “Teorema Lagrange dan konsekuensinya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa setiap grup berorde prima p adalah siklik dan isomorfik dengan Zₚ.
+- **Cakupan:** Jika |G| = p prima dan a ≠ e, maka ord(a) membagi p dan lebih besar dari satu sehingga ord(a) = p.
+- **Kedalaman:** Setiap grup berorde 5 atau 7 isomorfik dengan Z₅ atau Z₇ masing-masing.
+- **Istilah dan definisi:** Akibat ini memberi klasifikasi lengkap untuk orde prima.
+- **Notasi:** p menyatakan bilangan prima.
+- **Persamaan atau metode:** Pilih elemen tak identitas, hitung ordenya, lalu tunjukkan ukurannya p.
+- **Asumsi dan batas:** G adalah grup dengan orde p, dengan p bilangan prima.
+- **Contoh penerapan:** Dalam grup berorde 7, setiap elemen nonidentitas membangkitkan seluruh grup.
+- **Kesalahan umum:** Menganggap ada grup nonsiklik berorde prima.
+- **Keterkaitan:** Subbab B di bab ini untuk orde elemen. Bab 15 buku ini untuk klasifikasi contoh kecil.
+
+</details>
+
+<details>
+<summary><strong>D. Teorema Fermat dari Lagrange</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan teorema kecil Fermat dari teorema Lagrange pada grup satuan Zₚ^×.
+- **Cakupan:** Untuk prima p dan p ∤ a, a^(p−1) ≡ 1 mod p karena ord(a) membagi |Zₚ^×| = p − 1.
+- **Kedalaman:** Untuk p = 7 dan a = 2, 2⁶ = 64 ≡ 1 mod 7.
+- **Istilah dan definisi:** Hasil ini menunjukkan bagaimana teorema bilangan dapat diturunkan dari struktur grup.
+- **Notasi:** Zₚ^× menyatakan grup satuan modulo p.
+- **Persamaan atau metode:** Gunakan teorema Lagrange pada subgrup siklik ⟨a⟩, lalu ubah ke bentuk kongruensi.
+- **Asumsi dan batas:** p prima dan a bilangan bulat tidak habis dibagi p.
+- **Contoh penerapan:** Untuk p = 5, a = 3, 3⁴ = 81 ≡ 1 mod 5.
+- **Kesalahan umum:** Menganggap teorema Fermat berlaku untuk modulus bukan prima.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk grup satuan modulo n. Bab 5 buku ini, Subbab A untuk subgrup siklik.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: kebalikan Lagrange tidak berlaku</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa ada grup yang memiliki pembagi ukuran tanpa subgrup dengan ukuran itu.
+- **Cakupan:** A₄ berorde 12 dan 6 membagi 12, tetapi A₄ tidak memiliki subgrup berorde 6.
+- **Kedalaman:** Dengan demikian, pembagi ukuran grup tidak menjamin keberadaan subgrup dengan ukuran tersebut.
+- **Istilah dan definisi:** Kasus ini membedakan teorema Lagrange dari teorema Sylow yang memberi keberadaan dalam kasus tertentu.
+- **Notasi:** A₄ menyatakan grup genap pada empat unsur.
+- **Persamaan atau metode:** Periksa semua kemungkinan subgrup berorde 6 dan tunjukkan tidak ada yang memenuhi.
+- **Asumsi dan batas:** G = A₄ berhingga dengan |G| = 12.
+- **Contoh penerapan:** Subgrup A₄ yang diketahui berorde 1, 2, 3, 4, dan 12, tetapi tidak ada berorde 6.
+- **Kesalahan umum:** Menganggap setiap pembagi |G| selalu memiliki subgrup terkait.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Subbab E di bab ini untuk kasus batas.
 
 </details>
 
@@ -14309,44 +15467,94 @@
 <details>
 <summary><strong>Bab 9: Subgrup normal dan grup hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgrup normal dan grup hasil bagi” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup normal dan grup hasil bagi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Subgrup normal sebagai syarat agar koset membentuk grup, dan grup hasil bagi sebagai struktur baru.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Subgrup normal dan grup hasil bagi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat menguji normalitas subgrup dan membentuk grup hasil bagi untuk contoh kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subgrup normal dan grup hasil bagi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Normalitas dan grup hasil bagi pada grup berhingga kecil dan contoh bilangan. Teorema isomorfisme pertama dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subgrup normal dan grup hasil bagi</strong></summary>
+<summary><strong>A. Definisi subgrup normal</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Subgrup normal dan grup hasil bagi” dalam Teori Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan subgrup normal N ⊲ G jika gNg⁻¹ = N untuk setiap g ∈ G.
+- **Cakupan:** N ⊲ G jika dan hanya jika gN = Ng untuk setiap g ∈ G, yaitu koset kiri dan kanan sama.
+- **Kedalaman:** Setiap subgrup dalam grup abelian adalah normal karena gh = hg untuk semua g dan h.
+- **Istilah dan definisi:** Normalitas menjadi syarat agar hasil bagi G/N memiliki operasi yang terdefinisi dengan baik.
+- **Notasi:** gNg⁻¹ menyatakan himpunan {gng⁻¹ : n ∈ N}.
+- **Persamaan atau metode:** Hitung gng⁻¹ untuk setiap g dan n, lalu periksa apakah tetap di N.
+- **Asumsi dan batas:** N adalah subgrup dari G yang diperiksa normalitasnya.
+- **Contoh penerapan:** Dalam S₃, A₃ = {e, (1 2 3), (1 3 2)} normal karena hasil konjugasinya tetap di A₃.
+- **Kesalahan umum:** Menganggap setiap subgrup dari grup nonabelian tidak normal.
+- **Keterkaitan:** Bab 7 buku ini, Subbab D untuk koset yang berbeda. Bab 4 buku ini, Subbab A untuk subgrup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subgrup normal dan grup hasil bagi</strong></summary>
+<summary><strong>B. Kernel dan subgrup indeks dua</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgrup normal dan grup hasil bagi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subgrup normal dan grup hasil bagi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subgrup normal dan grup hasil bagi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subgrup normal dan grup hasil bagi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subgrup normal dan grup hasil bagi” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan dua sumber subgrup normal: kernel homomorfisme dan subgrup berindeks dua.
+- **Cakupan:** Subgrup H dengan [G : H] = 2 normal dalam G karena koset kiri dan kanan masing-masing hanya ada dua.
+- **Kedalaman:** A₃ berindeks dua dalam S₃, sehingga A₃ normal dalam S₃.
+- **Istilah dan definisi:** Dua sumber ini menjelaskan banyak contoh subgrup normal tanpa menguji definisi satu per satu.
+- **Notasi:** Indeks menyatakan jumlah koset kiri atau kanan.
+- **Persamaan atau metode:** Hitung indeks subgrup, lalu gunakan fakta bahwa dua koset selalu sama dengan H dan komplemennya.
+- **Asumsi dan batas:** H subgrup berindeks dua dalam grup G.
+- **Contoh penerapan:** Kernel dari homomorfisme sign: S₃ → {1, −1} adalah A₃, sehingga A₃ normal.
+- **Kesalahan umum:** Menganggap setiap subgrup berindeks dua hanya ada dalam grup abelian.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 10 buku ini, Subbab C untuk kernel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subgrup normal dan grup hasil bagi</strong></summary>
+<summary><strong>C. Grup hasil bagi</strong></summary>
 
-**Brief:** Uji “Subgrup normal dan grup hasil bagi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan grup hasil bagi G/N sebagai himpunan koset N dengan operasi (aN)(bN) = (ab)N.
+- **Cakupan:** Operasi pada G/N terdefinisi dengan baik jika dan hanya jika N normal, dan identitasnya adalah N.
+- **Kedalaman:** Untuk N = 2Z dalam Z, Z/2Z memiliki dua elemen: 0 + 2Z dan 1 + 2Z.
+- **Istilah dan definisi:** Grup hasil bagi memperkecil grup asli dengan menggabungkan elemen yang berperilaku sama terhadap N.
+- **Notasi:** G/N menyatakan himpunan koset N dalam G.
+- **Persamaan atau metode:** Pilih representan a dan b, hitung (ab)N, lalu periksa hasilnya tidak bergantung pada pilihan.
+- **Asumsi dan batas:** N adalah subgrup normal dari G yang sudah diketahui.
+- **Contoh penerapan:** Invers aN dalam G/N adalah a⁻¹N, yang memenuhi (aN)(a⁻¹N) = N.
+- **Kesalahan umum:** Menganggap G/N selalu berisi elemen dari G secara langsung.
+- **Keterkaitan:** Subbab A di bab ini untuk normalitas. Bab 12 buku ini untuk teorema isomorfisme pertama.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh grup hasil bagi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung beberapa grup hasil bagi yang sering dipakai sebagai contoh.
+- **Cakupan:** Z/nZ ≅ Zₙ, Sₙ/Aₙ ≅ Z₂ untuk n ≥ 2, dan G/G adalah grup trivial.
+- **Kedalaman:** Dalam S₃, S₃/A₃ memiliki dua elemen, yaitu A₃ dan (1 2)A₃, sehingga isomorfik dengan Z₂.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa grup hasil bagi dapat dikenali dari struktur ukurannya.
+- **Notasi:** Zₙ menyatakan grup bilangan bulat modulo n.
+- **Persamaan atau metode:** Hitung jumlah koset N, lalu periksa operasi hasil kali antar-koset.
+- **Asumsi dan batas:** N normal dalam G dan G berhingga.
+- **Contoh penerapan:** Untuk G/G, hanya ada satu koset sehingga grupnya trivial.
+- **Kesalahan umum:** Menganggap G/N selalu abelian karena dibentuk dari koset.
+- **Keterkaitan:** Subbab C di bab ini untuk operasi hasil bagi. Bab 12 buku ini, Subbab B untuk Sₙ/Aₙ.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: subgrup nonnormal dalam S₃</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa H = {e, (1 2)} bukan subgrup normal dalam S₃.
+- **Cakupan:** Konjugasi (1 3)(1 2)(1 3)⁻¹ = (3 2) tidak berada dalam H, sehingga H tidak normal.
+- **Kedalaman:** Karena H tidak normal, koset kiri dan kanannya berbeda dan H tidak membentuk grup hasil bagi.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa tidak semua subgrup dapat dipakai untuk membentuk grup hasil bagi.
+- **Notasi:** H menyatakan subgrup {e, (1 2)} dari S₃.
+- **Persamaan atau metode:** Hitung konjugasi satu elemen H dengan elemen lain, lalu cek apakah hasilnya masih di H.
+- **Asumsi dan batas:** H subgrup S₃ dengan dua elemen.
+- **Contoh penerapan:** Hasil konjugasi (3 2) adalah transposisi lain sehingga berada di luar H.
+- **Kesalahan umum:** Menganggap setiap subgrup berindeks tiga dalam S₃ pasti normal.
+- **Keterkaitan:** Subbab B di bab ini untuk kernel dan indeks dua. Bab 7 buku ini, Subbab D untuk koset S₃.
 
 </details>
 
@@ -14355,44 +15563,94 @@
 <details>
 <summary><strong>Bab 10: Homomorfisme dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Pemetaan antargrup yang mempertahankan operasi, serta kernel sebagai subgrup normal yang mengukur kegagalan injektivitas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menguji apakah suatu pemetaan adalah homomorfisme dan menentukan kernelnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Homomorfisme antara grup kecil dan contoh standar. Teorema isomorfisme pertama dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Homomorfisme dan kernel</strong></summary>
+<summary><strong>A. Definisi homomorfisme</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Homomorfisme dan kernel” pada Teori Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan homomorfisme φ: G → H sebagai pemetaan dengan φ(ab) = φ(a)φ(b) untuk semua a, b ∈ G.
+- **Cakupan:** φ: G → H homomorfisme jika operasi G dan H dipertahankan oleh φ, yaitu hasil φ dari hasil kali sama dengan hasil kali bayangannya.
+- **Kedalaman:** φ: (ℝ, +) → (ℝ₊, ·) dengan φ(x) = eˣ adalah homomorfisme karena e^(x+y) = eˣeʸ.
+- **Istilah dan definisi:** Homomorfisme menghubungkan dua struktur grup tanpa harus sama persis.
+- **Notasi:** φ menyatakan pemetaan dari G ke H.
+- **Persamaan atau metode:** Periksa apakah φ(ab) sama dengan φ(a)φ(b) untuk semua pasangan a, b.
+- **Asumsi dan batas:** G dan H grup dengan operasi masing-masing.
+- **Contoh penerapan:** φ: ℤ → ℤₙ dengan φ(x) = x mod n adalah homomorfisme dari Z ke Zₙ.
+- **Kesalahan umum:** Menganggap setiap pemetaan yang mengirim identitas ke identitas adalah homomorfisme.
+- **Keterkaitan:** Subbab B di bab ini untuk sifat dasar. Bab 2 buku ini, Subbab A untuk Zₙ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Homomorfisme dan kernel</strong></summary>
+<summary><strong>B. Sifat dasar homomorfisme</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Homomorfisme dan kernel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Homomorfisme dan kernel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Homomorfisme dan kernel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Homomorfisme dan kernel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Homomorfisme dan kernel” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa homomorfisme memetakan identitas ke identitas dan invers ke invers.
+- **Cakupan:** φ(e) = e karena φ(e) = φ(e ∗ e) = φ(e)φ(e), lalu hukum pembatalan memberi φ(e) = e; φ(a⁻¹) = φ(a)⁻¹.
+- **Kedalaman:** Untuk exp, e⁰ = 1 dan e^(−x) = (eˣ)⁻¹, sesuai sifat homomorfisme.
+- **Istilah dan definisi:** Sifat ini membuat pemeriksaan homomorfisme lebih mudah karena identitas dan invers otomatis terjaga.
+- **Notasi:** e menyatakan identitas dari grup asal atau tujuan sesuai konteks.
+- **Persamaan atau metode:** Gunakan definisi homomorfisme pada e ∗ e, lalu gunakan pembatalan.
+- **Asumsi dan batas:** φ homomorfisme dari G ke H.
+- **Contoh penerapan:** Untuk φ(x) = x mod n pada Z, φ(−x) = −φ(x) mod n.
+- **Kesalahan umum:** Menganggap φ(a⁻¹) selalu sama dengan φ(a) tanpa invers.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 3 buku ini, Subbab B untuk invers.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Homomorfisme dan kernel</strong></summary>
+<summary><strong>C. Kernel homomorfisme</strong></summary>
 
-**Brief:** Uji “Homomorfisme dan kernel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan kernel ker φ sebagai himpunan elemen G yang dipetakan ke identitas H.
+- **Cakupan:** ker φ = {g ∈ G : φ(g) = e} adalah subgrup normal G, dan φ injektif jika dan hanya jika ker φ = {e}.
+- **Kedalaman:** Untuk φ: ℤ → ℤₙ, ker φ = nℤ, yaitu semua kelipatan n.
+- **Istilah dan definisi:** Kernel mengukur sejauh mana homomorfisme kehilangan informasi.
+- **Notasi:** ker φ menyatakan kernel homomorfisme φ.
+- **Persamaan atau metode:** Cari semua g yang memenuhi φ(g) = e, lalu periksa normalitasnya.
+- **Asumsi dan batas:** φ homomorfisme dengan identitas e di H.
+- **Contoh penerapan:** Jika φ(a) = φ(b), maka φ(a b⁻¹) = e sehingga a b⁻¹ berada di kernel.
+- **Kesalahan umum:** Menganggap setiap homomorfisme injektif karena memetakan identitas ke identitas.
+- **Keterkaitan:** Subbab B di bab ini untuk sifat dasar. Bab 9 buku ini, Subbab B untuk kernel sebagai subgrup normal.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh tanda permutasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan homomorfisme tanda sign: Sₙ → {1, −1} dan kernelnya Aₙ.
+- **Cakupan:** sign(στ) = sign(σ)sign(τ), dan kernelnya adalah himpunan permutasi genap Aₙ.
+- **Kedalaman:** Untuk S₃, sign((1 2)) = −1 dan sign((1 2 3)) = 1, sehingga A₃ = ker(sign).
+- **Istilah dan definisi:** Contoh ini menghubungkan paritas permutasi dengan struktur homomorfisme.
+- **Notasi:** sign menyatakan pemetaan tanda permutasi.
+- **Persamaan atau metode:** Hitung tanda setiap generator, lalu periksa sifat multiplikatif pada hasil kali.
+- **Asumsi dan batas:** n ≥ 2 dan Sₙ grup permutasi.
+- **Contoh penerapan:** Untuk S₄, kernel sign adalah A₄ yang berorde dua belas.
+- **Kesalahan umum:** Menganggap tanda permutasi selalu bernilai satu.
+- **Keterkaitan:** Bab 6 buku ini, Subbab C untuk paritas. Bab 9 buku ini, Subbab B untuk kernel normal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pemetaan yang gagal sebagai homomorfisme</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali pemetaan yang gagal mempertahankan operasi walaupun tampak sederhana.
+- **Cakupan:** φ(x) = x + 1 pada Z bukan homomorfisme karena φ(0) = 1 ≠ 0.
+- **Kedalaman:** Pemetaan yang menggeser setiap elemen dengan konstanta nonnol tidak mempertahankan identitas.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa pemeriksaan identitas perlu dilakukan sebelum memeriksa sifat lain.
+- **Notasi:** φ(0) menyatakan bayangan identitas penjumlahan.
+- **Persamaan atau metode:** Hitung φ(0) lalu bandingkan dengan identitas grup tujuan.
+- **Asumsi dan batas:** φ didefinisikan pada (Z, +) ke (Z, +).
+- **Contoh penerapan:** Untuk φ(x) = x + 1, φ(a + b) = a + b + 1 sedangkan φ(a) + φ(b) = a + b + 2.
+- **Kesalahan umum:** Menganggap setiap fungsi linear tambah konstanta adalah homomorfisme.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Subbab B di bab ini untuk sifat identitas.
 
 </details>
 
@@ -14401,44 +15659,94 @@
 <details>
 <summary><strong>Bab 11: Isomorfisme dan invariansi struktur</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Isomorfisme dan invariansi struktur” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme dan invariansi struktur” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Isomorfisme sebagai homomorfisme bijektif dan sifat-sifat grup yang tetap sama di bawah isomorfisme.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme dan invariansi struktur” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat membuktikan dua grup isomorfik dengan bijeksi homomorfik, atau membuktikan tidak isomorfik dengan invarian.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Isomorfisme dan invariansi struktur” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Invarian sederhana seperti orde, keabelan, dan orde elemen. Invarian yang lebih lanjut tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Isomorfisme dan invariansi struktur</strong></summary>
+<summary><strong>A. Definisi isomorfisme</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Isomorfisme dan invariansi struktur” dalam Teori Grup dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan isomorfisme sebagai homomorfisme yang bijektif, dan menuliskan G ≅ H jika ada isomorfisme antara keduanya.
+- **Cakupan:** φ: G → H adalah isomorfisme jika φ homomorfisme dan φ bijektif; relasi ≅ adalah relasi ekuivalensi pada kelas grup.
+- **Kedalaman:** φ: (ℝ, +) → (ℝ₊, ·) dengan φ(x) = eˣ adalah isomorfisme karena bijektif dengan invers ln.
+- **Istilah dan definisi:** Isomorfisme menyatakan bahwa dua grup memiliki struktur yang sama walaupun unsurnya berbeda.
+- **Notasi:** ≅ menyatakan relasi isomorfik antara dua grup.
+- **Persamaan atau metode:** Periksa homomorfisme, lalu periksa injektivitas dan surjektivitas.
+- **Asumsi dan batas:** G dan H grup dengan operasi masing-masing.
+- **Contoh penerapan:** φ: ℤ₃ → ℤ₃ dengan φ(x) = 2x adalah homomorfisme dan bijektif, sehingga ℤ₃ ≅ ℤ₃ melalui φ.
+- **Kesalahan umum:** Menganggap setiap homomorfisme bijektif tidak memerlukan pemeriksaan homomorfisme.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk homomorfisme. Bab 12 buku ini untuk isomorfisme dari homomorfisme surjektif.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Isomorfisme dan invariansi struktur</strong></summary>
+<summary><strong>B. Invarian isomorfisme</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Isomorfisme dan invariansi struktur” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Isomorfisme dan invariansi struktur</strong></summary>
-
-**Brief:** Susun alur metode untuk “Isomorfisme dan invariansi struktur”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Isomorfisme dan invariansi struktur</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Isomorfisme dan invariansi struktur” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan invarian yang dipertahankan isomorfisme: orde grup, keabelan, dan banyak elemen dengan orde tertentu.
+- **Cakupan:** Jika G ≅ H, maka |G| = |H|, G abelian jika dan hanya jika H abelian, dan untuk setiap k banyaknya elemen berorde k sama.
+- **Kedalaman:** Z₆ dan S₃ berorde enam, tetapi Z₆ abelian sedangkan S₃ tidak, sehingga keduanya tidak isomorfik.
+- **Istilah dan definisi:** Invarian digunakan untuk menolak isomorfisme tanpa perlu menyusun bijeksi.
+- **Notasi:** Invarian menyatakan sifat yang sama pada grup yang isomorfik.
+- **Persamaan atau metode:** Hitung sifat sederhana dari masing-masing grup, lalu bandingkan.
+- **Asumsi dan batas:** G dan H adalah grup berhingga dengan operasi masing-masing.
+- **Contoh penerapan:** Jika G memiliki elemen berorde empat dan H tidak, maka G tidak isomorfik dengan H.
+- **Kesalahan umum:** Menganggap dua grup dengan orde sama selalu isomorfik.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 6 buku ini untuk permutasi S₃.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Isomorfisme dan invariansi struktur</strong></summary>
+<summary><strong>C. Z₄ dan V₄ tidak isomorfik</strong></summary>
 
-**Brief:** Uji “Isomorfisme dan invariansi struktur” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa Z₄ dan V₄ tidak isomorfik meskipun keduanya berorde empat.
+- **Cakupan:** Z₄ memiliki elemen berorde empat, yaitu 1, sedangkan setiap elemen nonidentitas V₄ berorde dua.
+- **Kedalaman:** Karena elemen berorde empat hanya ada di Z₄, tidak ada isomorfisme antara keduanya.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa orde grup saja tidak cukup untuk menentukan struktur.
+- **Notasi:** V₄ = {e, a, b, ab} dengan a² = b² = e.
+- **Persamaan atau metode:** Hitung orde setiap elemen pada kedua grup, lalu bandingkan distribusinya.
+- **Asumsi dan batas:** Z₄ dengan penjumlahan modulo 4 dan V₄ grup Klein.
+- **Contoh penerapan:** Di Z₄, 1 + 1 + 1 + 1 = 0 dan ord(1) = 4, sedangkan di V₄ setiap elemen tidak identitas memiliki orde 2.
+- **Kesalahan umum:** Menganggap Z₄ ≅ V₄ karena keduanya abelian dan berorde empat.
+- **Keterkaitan:** Bab 5 buku ini, Subbab E untuk V₄ nonsiklik. Bab 3 buku ini, Subbab A untuk identitas.
+
+</details>
+
+<details>
+<summary><strong>D. S₃ dan Z₆ tidak isomorfik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membuktikan bahwa S₃ dan Z₆ tidak isomorfik karena salah satunya abelian dan yang lain tidak.
+- **Cakupan:** S₃ nonabelian karena (1 2)(1 3) ≠ (1 3)(1 2), sedangkan Z₆ abelian sehingga keduanya tidak isomorfik.
+- **Kedalaman:** Kedua grup berorde enam, jadi ukuran saja tidak cukup untuk menyimpulkan isomorfisme.
+- **Istilah dan definisi:** Contoh ini menggabungkan dua invarian: ukuran sama tetapi keabelan berbeda.
+- **Notasi:** Abelian menyatakan grup yang operasinya komutatif.
+- **Persamaan atau metode:** Periksa komutativitas pada pasangan elemen tertentu, lalu tunjukkan ketidaksamaan.
+- **Asumsi dan batas:** S₃ dan Z₆ adalah grup berorde enam.
+- **Contoh penerapan:** Di Z₆, elemen berorde tiga adalah 2 dan 4 yang membentuk subgrup {0, 2, 4}; di S₃, subgrup berorde tiga {e, (1 2 3), (1 3 2)} juga ada, sehingga perbedaan harus dicari pada keabelan.
+- **Kesalahan umum:** Menganggap semua grup berorde enam pasti isomorfik.
+- **Keterkaitan:** Subbab B di bab ini untuk invarian. Bab 2 buku ini, Subbab C untuk S₃.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: orde sama tetapi tidak isomorfik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa dua grup berorde sama bisa tidak isomorfik walaupun keduanya terkesan mirip.
+- **Cakupan:** Z₆ dan S₃ memiliki orde sama, tetapi perbedaan keabelan menunjukkan bahwa keduanya tidak isomorfik.
+- **Kedalaman:** Kasus ini menjelaskan mengapa klasifikasi grup membutuhkan lebih dari sekadar ukuran.
+- **Istilah dan definisi:** Pembaca perlu menguji invarian sebelum mencoba membangun isomorfisme.
+- **Notasi:** Orde grup adalah banyaknya elemen grup.
+- **Persamaan atau metode:** Bandingkan ukuran, keabelan, dan orde elemen secara berurutan.
+- **Asumsi dan batas:** G dan H adalah dua grup berhingga yang memiliki orde sama.
+- **Contoh penerapan:** Untuk Z₆ dan S₃, ukuran sama dan jumlah elemen berorde dua berbeda: Z₆ memiliki satu elemen berorde dua, S₃ memiliki tiga.
+- **Kesalahan umum:** Menganggap keabelan selalu sama untuk grup dengan orde sama.
+- **Keterkaitan:** Subbab B di bab ini untuk invarian. Subbab C di bab ini untuk contoh Z₄.
 
 </details>
 
@@ -14447,44 +15755,94 @@
 <details>
 <summary><strong>Bab 12: Teorema isomorfisme pertama</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema isomorfisme pertama” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme pertama” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Teorema isomorfisme pertama yang menghubungkan grup hasil bagi terhadap kernel dan citra homomorfisme.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme pertama” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menerapkan teorema isomorfisme pertama untuk mengidentifikasi grup hasil bagi dengan grup citra.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema isomorfisme pertama” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema untuk homomorfisme grup umum. Bukti penuh diberikan secara terbatas pada langkah yang mendukung contoh.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema isomorfisme pertama</strong></summary>
+<summary><strong>A. Pernyataan teorema</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Teorema isomorfisme pertama” dalam Teori Grup; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema isomorfisme pertama: untuk homomorfisme φ: G → H, G/ker φ ≅ im φ.
+- **Cakupan:** Pemetaan g ker φ ↦ φ(g) adalah isomorfisme dari G/ker φ ke im φ yang terdefinisi dengan baik dan bijektif.
+- **Kedalaman:** Untuk φ: ℤ → ℤₙ dengan φ(x) = x mod n, ℤ/nℤ ≅ ℤₙ karena φ surjektif dan kernelnya nℤ.
+- **Istilah dan definisi:** Teorema ini mengubah pertanyaan tentang grup hasil bagi menjadi pertanyaan tentang citra homomorfisme.
+- **Notasi:** im φ menyatakan citra φ, yaitu {φ(g) : g ∈ G}.
+- **Persamaan atau metode:** Cari kernel dan citra φ, lalu bentuk pemetaan dari koset kernel ke citra.
+- **Asumsi dan batas:** φ homomorfisme dari grup G ke grup H.
+- **Contoh penerapan:** Untuk setiap h ∈ im φ, ada tepat satu koset g ker φ yang dipetakan ke h, sehingga pemetaan bijektif.
+- **Kesalahan umum:** Menganggap G/ker φ selalu sama dengan G.
+- **Keterkaitan:** Bab 9 buku ini, Subbab C untuk grup hasil bagi. Bab 10 buku ini, Subbab C untuk kernel.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema isomorfisme pertama</strong></summary>
+<summary><strong>B. Contoh tanda permutasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema isomorfisme pertama” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema isomorfisme pertama</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema isomorfisme pertama”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema isomorfisme pertama</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema isomorfisme pertama” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan teorema pada homomorfisme tanda sign: Sₙ → {1, −1} untuk n ≥ 2.
+- **Cakupan:** sign adalah surjektif untuk n ≥ 2 dan kernelnya Aₙ, sehingga Sₙ/Aₙ ≅ {1, −1} ≅ Z₂.
+- **Kedalaman:** Untuk S₄, |S₄/A₄| = 24/12 = 2, sesuai dengan Z₂.
+- **Istilah dan definisi:** Contoh ini menjelaskan mengapa Aₙ selalu berindeks dua dalam Sₙ.
+- **Notasi:** sign(σ) = 1 untuk permutasi genap dan −1 untuk permutasi ganjil.
+- **Persamaan atau metode:** Tunjukkan surjektivitas dengan transposisi, lalu hitung kernelnya.
+- **Asumsi dan batas:** n ≥ 2 dan sign homomorfisme.
+- **Contoh penerapan:** Transposisi (1 2) memiliki tanda −1, sehingga sign surjektif ke {1, −1}.
+- **Kesalahan umum:** Menganggap setiap homomorfisme dari Sₙ harus surjektif.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 9 buku ini, Subbab D untuk Sₙ/Aₙ.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema isomorfisme pertama</strong></summary>
+<summary><strong>C. Contoh modulo</strong></summary>
 
-**Brief:** Uji “Teorema isomorfisme pertama” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan teorema pada pemetaan modulo n dari bilangan bulat ke grup Zₙ.
+- **Cakupan:** φ: ℤ → ℤₙ dengan φ(x) = x mod n adalah surjektif, dengan kernel nℤ, sehingga ℤ/nℤ ≅ ℤₙ.
+- **Kedalaman:** Untuk n = 6, ℤ/6ℤ memiliki enam elemen dan isomorfik dengan Z₆.
+- **Istilah dan definisi:** Contoh ini menghubungkan grup hasil bagi yang abstrak dengan grup modulo yang konkret.
+- **Notasi:** nℤ menyatakan himpunan kelipatan n.
+- **Persamaan atau metode:** Hitung kernel φ, tunjukkan surjektivitas, lalu terapkan teorema.
+- **Asumsi dan batas:** φ homomorfisme dari Z ke Zₙ.
+- **Contoh penerapan:** Untuk n = 6, φ(7) = 1 dan φ(1) = 1, sehingga nilai 1 tercapai.
+- **Kesalahan umum:** Menganggap ℤ/nℤ berisi bilangan bulat biasa.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 2 buku ini, Subbab A untuk Zₙ.
+
+</details>
+
+<details>
+<summary><strong>D. Menghitung ukuran dengan teorema</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung ukuran grup hasil bagi dari ukuran grup dan kernel homomorfisme.
+- **Cakupan:** Jika φ: G → H surjektif, maka |G/ker φ| = |H| dan |G| = |ker φ| · |H| untuk G berhingga.
+- **Kedalaman:** Untuk φ: S₄ → {1, −1} dengan kernel A₄, |S₄| = 24 dan |A₄| = 12, sehingga |S₄/A₄| = 2.
+- **Istilah dan definisi:** Penghitungan ini sering lebih cepat daripada membangun grup hasil bagi secara eksplisit.
+- **Notasi:** |ker φ| menyatakan banyaknya elemen kernel.
+- **Persamaan atau metode:** Tentukan ukuran G dan kernel, lalu bagi untuk memperoleh ukuran grup hasil bagi.
+- **Asumsi dan batas:** G berhingga dan φ homomorfisme surjektif ke H.
+- **Contoh penerapan:** Untuk φ: Z₁₂ → Z₄ dengan φ(x) = x mod 4, kernelnya {0, 4, 8} berukuran tiga, sehingga Z₁₂/ker φ berukuran empat.
+- **Kesalahan umum:** Menganggap ukuran hasil bagi selalu sama dengan ukuran G.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 8 buku ini, Subbab A untuk teorema Lagrange.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: homomorfisme trivial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali homomorfisme trivial sebagai kasus dengan kernel seluruh G dan citra satu elemen.
+- **Cakupan:** Jika φ(g) = e untuk setiap g, maka ker φ = G dan im φ = {e}, sehingga G/G ≅ {e}.
+- **Kedalaman:** Teorema tetap berlaku dan memberi hasil yang benar: grup hasil bagi G/G adalah trivial.
+- **Istilah dan definisi:** Kasus ini menjelaskan bahwa kernel penuh mengakibatkan grup hasil bagi berukuran satu.
+- **Notasi:** G/G menyatakan grup hasil bagi terhadap dirinya sendiri.
+- **Persamaan atau metode:** Periksa kernel dan citra, lalu bandingkan dengan grup hasil bagi.
+- **Asumsi dan batas:** φ homomorfisme dari G ke H dengan semua hasilnya identitas.
+- **Contoh penerapan:** Untuk G = Z₃ dan φ trivial, ker φ = Z₃ dan Z₃/Z₃ memiliki satu elemen.
+- **Kesalahan umum:** Menganggap homomorfisme trivial tidak termasuk dalam teorema.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 4 buku ini, Subbab E untuk kasus trivial.
 
 </details>
 
@@ -14493,44 +15851,94 @@
 <details>
 <summary><strong>Bab 13: Produk langsung grup</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Produk langsung grup” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Produk langsung grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Produk langsung dua grup sebagai grup pasangan dengan operasi komponen demi komponen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Produk langsung grup” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat membentuk produk langsung dua grup kecil dan menentukan kapan produk itu siklik atau abelian.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Produk langsung grup” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Produk langsung dua grup dan proyeksi standar. Produk tak hingga dan produk semidirect tidak dibahas di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Produk langsung grup</strong></summary>
+<summary><strong>A. Definisi produk langsung</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Produk langsung grup” dalam Teori Grup. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan produk langsung G × H sebagai himpunan pasangan terurut dengan operasi komponen demi komponen.
+- **Cakupan:** (g₁, h₁)(g₂, h₂) = (g₁g₂, h₁h₂), dengan identitas (e, e) dan invers (g⁻¹, h⁻¹).
+- **Kedalaman:** Z₂ × Z₃ memiliki enam elemen, dengan operasi penjumlahan komponen demi komponen.
+- **Istilah dan definisi:** Produk langsung menggabungkan dua struktur grup menjadi satu struktur baru.
+- **Notasi:** G × H menyatakan himpunan pasangan dari G dan H.
+- **Persamaan atau metode:** Operasikan setiap komponen secara terpisah, lalu gabungkan hasilnya sebagai pasangan.
+- **Asumsi dan batas:** G dan H grup dengan operasi masing-masing.
+- **Contoh penerapan:** Di Z₂ × Z₃, (1, 2) + (1, 2) = (0, 1).
+- **Kesalahan umum:** Menganggap produk langsung memerlukan kedua grup memiliki ukuran yang sama.
+- **Keterkaitan:** Subbab B di bab ini untuk contoh. Bab 1 buku ini, Subbab A untuk operasi komponen.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Produk langsung grup</strong></summary>
+<summary><strong>B. Produk langsung dan siklik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Produk langsung grup” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Produk langsung grup</strong></summary>
-
-**Brief:** Susun alur metode untuk “Produk langsung grup”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Produk langsung grup</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Produk langsung grup” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa Z_m × Z_n siklik jika dan hanya jika gcd(m, n) = 1, dan dalam kasus itu isomorfik dengan Z_(mn).
+- **Cakupan:** Z₂ × Z₃ ≅ Z₆ karena gcd(2, 3) = 1, dengan generator (1, 1).
+- **Kedalaman:** Z₂ × Z₂ tidak siklik karena setiap elemen nonidentitas berorde dua, sehingga bukan isomorfik dengan Z₄.
+- **Istilah dan definisi:** Syarat koprima menentukan kapan produk dua grup siklik tetap siklik.
+- **Notasi:** gcd menyatakan faktor persekutuan terbesar.
+- **Persamaan atau metode:** Hitung orde elemen (a, b) sebagai KPK dari ord(a) dan ord(b), lalu periksa apakah ada elemen berorde mn.
+- **Asumsi dan batas:** m, n bilangan bulat positif.
+- **Contoh penerapan:** Untuk Z₂ × Z₄, ord(1, 1) = KPK(2, 4) = 4, tetapi tidak ada elemen berorde delapan.
+- **Kesalahan umum:** Menganggap Z_m × Z_n selalu siklik.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 5 buku ini, Subbab C untuk orde dan subgrup siklik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Produk langsung grup</strong></summary>
+<summary><strong>C. Keabelan produk langsung</strong></summary>
 
-**Brief:** Uji “Produk langsung grup” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa G × H abelian jika dan hanya jika G dan H keduanya abelian.
+- **Cakupan:** (g₁, h₁)(g₂, h₂) = (g₂, h₂)(g₁, h₁) untuk semua pasangan jika dan hanya jika g₁g₂ = g₂g₁ dan h₁h₂ = h₂h₁.
+- **Kedalaman:** S₃ × Z₂ tidak abelian karena S₃ tidak abelian, meskipun Z₂ abelian.
+- **Istilah dan definisi:** Sifat ini memudahkan pemeriksaan keabelan pada produk yang besar.
+- **Notasi:** Abelian menyatakan komutativitas operasi.
+- **Persamaan atau metode:** Periksa komponen pertama dan komponen kedua secara terpisah.
+- **Asumsi dan batas:** G dan H adalah grup dengan operasi masing-masing.
+- **Contoh penerapan:** Di S₃ × Z₂, ((1 2), 0) dan ((1 3), 0) tidak saling komutatif, sehingga produk tidak abelian.
+- **Kesalahan umum:** Menganggap produk dua grup nonabelian selalu abelian.
+- **Keterkaitan:** Subbab B di bab ini untuk contoh. Bab 1 buku ini, Subbab C untuk grup abelian.
+
+</details>
+
+<details>
+<summary><strong>D. Proyeksi dan injeksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan proyeksi π₁: G × H → G dan injeksi ι₁: G → G × H sebagai homomorfisme standar.
+- **Cakupan:** π₁(g, h) = g adalah homomorfisme surjektif dan ι₁(g) = (g, e) adalah homomorfisme injektif.
+- **Kedalaman:** Pada Z₂ × Z₃, π₁((1, 2)) = 1 dan ι₁(1) = (1, 0).
+- **Istilah dan definisi:** Proyeksi dan injeksi menjelaskan bagaimana setiap faktor tertanam dalam produk.
+- **Notasi:** π₁ dan ι₁ menyatakan proyeksi pertama dan injeksi pertama.
+- **Persamaan atau metode:** Periksa bahwa operasi dipertahankan pada komponen pertama, lalu periksa injektivitas.
+- **Asumsi dan batas:** G × H adalah produk langsung dari dua faktor grup.
+- **Contoh penerapan:** ker π₁ = {e} × H, yang normal dalam G × H.
+- **Kesalahan umum:** Menganggap proyeksi selalu injektif.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk homomorfisme. Bab 12 buku ini untuk teorema isomorfisme.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: produk dengan grup trivial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali produk langsung dengan grup trivial sebagai grup yang isomorfik dengan faktor lain.
+- **Cakupan:** G × {e} ≅ G, karena pasangan (g, e) hanya ditentukan oleh g, sehingga pemetaan g ↦ (g, e) adalah isomorfisme.
+- **Kedalaman:** Z₅ × {e} ≅ Z₅ sebagai grup, dan ukuran produk tetap lima.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa produk langsung memperluas grup tanpa mengubah strukturnya jika faktor kedua trivial.
+- **Notasi:** {e} menyatakan grup trivial.
+- **Persamaan atau metode:** Periksa bahwa pemetaan g ↦ (g, e) adalah isomorfisme ke G × {e}.
+- **Asumsi dan batas:** G adalah grup dan H = {e} adalah subgrup trivial.
+- **Contoh penerapan:** Pemetaan g ↦ (g, e) bijektif dan mempertahankan operasi.
+- **Kesalahan umum:** Menganggap produk dengan grup trivial membuat ukuran grup berubah.
+- **Keterkaitan:** Subbab D di bab ini untuk injeksi. Bab 4 buku ini, Subbab E untuk grup trivial.
 
 </details>
 
@@ -14539,44 +15947,94 @@
 <details>
 <summary><strong>Bab 14: Aksioma presentasi grup dan generator-relasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksioma presentasi grup dan generator-relasi” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksioma presentasi grup dan generator-relasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Presentasi grup melalui generator dan relasi, serta cara membaca grup dari presentasinya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Aksioma presentasi grup dan generator-relasi” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat membaca presentasi grup kecil, menjelaskan generator dan relasinya, dan membandingkan dua presentasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksioma presentasi grup dan generator-relasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Presentasi grup kecil dan pemeriksaan sederhana. Masalah kata dan masalah isomorfisme umum di luar cakupan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksioma presentasi grup dan generator-relasi</strong></summary>
+<summary><strong>A. Generator dan relasi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Aksioma presentasi grup dan generator-relasi” dalam Teori Grup, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan presentasi ⟨S | R⟩ sebagai grup yang dibangkitkan oleh himpunan generator S dengan relasi R.
+- **Cakupan:** ⟨S | R⟩ adalah hasil bagi grup bebas atas S terhadap subgrup normal terkecil yang memuat R, sehingga setiap relasi menjadi identitas.
+- **Kedalaman:** ⟨a | a³ = e⟩ adalah presentasi grup siklik berorde tiga, sebab relasi a³ = e membatasi generator.
+- **Istilah dan definisi:** Presentasi memberi cara ringkas untuk mendeskripsikan grup tanpa menuliskan semua elemennya.
+- **Notasi:** S dan R menyatakan himpunan generator dan himpunan relasi.
+- **Persamaan atau metode:** Tulis generator, tulis relasi, lalu tentukan elemen yang dihasilkan.
+- **Asumsi dan batas:** S himpunan berhingga dan R himpunan kata atas S.
+- **Contoh penerapan:** ⟨a, b | a² = b² = e, (ab)² = e⟩ adalah presentasi V₄ sesuai pembacaan relasinya.
+- **Kesalahan umum:** Menganggap setiap presentasi dengan generator dan relasi pasti berhingga.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk grup siklik. Bab 6 buku ini untuk permutasi sebagai generator S₃.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksioma presentasi grup dan generator-relasi</strong></summary>
+<summary><strong>B. Presentasi grup siklik dan bebas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksioma presentasi grup dan generator-relasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Aksioma presentasi grup dan generator-relasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Aksioma presentasi grup dan generator-relasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksioma presentasi grup dan generator-relasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksioma presentasi grup dan generator-relasi” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menuliskan presentasi untuk Zₙ dan Z sebagai contoh dasar.
+- **Cakupan:** Zₙ ≅ ⟨a | aⁿ = e⟩, dan Z ≅ ⟨a | ⟩ karena tanpa relasi generator tunggal menghasilkan bilangan bulat.
+- **Kedalaman:** Untuk n = 6, ⟨a | a⁶ = e⟩ memiliki enam elemen a⁰, a¹, ⋯, a⁵.
+- **Istilah dan definisi:** Dua contoh ini membandingkan grup berhingga dan grup tak hingga dari presentasi yang mirip.
+- **Notasi:** aⁿ = e menyatakan relasi pangkat n menghasilkan identitas.
+- **Persamaan atau metode:** Tentukan relasi yang membatasi orde generator, lalu hitung elemen yang dihasilkan.
+- **Asumsi dan batas:** S = {a} dan R himpunan kosong untuk presentasi Z.
+- **Contoh penerapan:** Untuk ⟨a | a⁶ = e⟩, a⁶ = e sehingga a⁷ = a, dan elemen berbeda hanya enam.
+- **Kesalahan umum:** Menganggap setiap presentasi dengan satu generator menghasilkan grup berhingga.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 5 buku ini, Subbab D untuk Zₙ sebagai grup siklik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksioma presentasi grup dan generator-relasi</strong></summary>
+<summary><strong>C. Presentasi S₃</strong></summary>
 
-**Brief:** Uji “Aksioma presentasi grup dan generator-relasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menuliskan presentasi S₃ dengan dua generator dan tiga relasi standar.
+- **Cakupan:** S₃ ≅ ⟨r, s | r³ = s² = e, srs⁻¹ = r⁻¹⟩, dengan r sebagai 3-siklus dan s sebagai transposisi.
+- **Kedalaman:** Dengan relasi ini, setiap elemen dapat ditulis sebagai rᵃsᵇ dengan a ∈ {0, 1, 2} dan b ∈ {0, 1}, sehingga ada enam elemen.
+- **Istilah dan definisi:** Presentasi ini menunjukkan bahwa S₃ dapat dibaca dari perilaku dua generator.
+- **Notasi:** r dan s menyatakan generator presentasi S₃.
+- **Persamaan atau metode:** Pilih generator, tulis relasi, lalu hitung bentuk rᵃsᵇ yang mungkin.
+- **Asumsi dan batas:** S₃ dengan r = (1 2 3) dan s = (1 2).
+- **Contoh penerapan:** srs⁻¹ = r⁻¹ berlaku karena konjugasi transposisi membalik arah 3-siklus.
+- **Kesalahan umum:** Menganggap presentasi S₃ hanya memuat satu relasi.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk notasi siklus. Subbab B di bab ini untuk presentasi siklik.
+
+</details>
+
+<details>
+<summary><strong>D. Membuktikan isomorfisme dengan presentasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan cara membuktikan dua grup isomorfik dengan menunjukkan bahwa kedua presentasinya sama melalui transformasi Tietze.
+- **Cakupan:** Transformasi Tietze menambah atau menghapus generator dan relasi tanpa mengubah grup yang dihasilkan.
+- **Kedalaman:** Dengan transformasi Tietze, ⟨a, b | a³ = e, b = a⟩ dapat direduksi menjadi ⟨a | a³ = e⟩.
+- **Istilah dan definisi:** Teknik ini memudahkan pembuktian isomorfisme tanpa menuliskan seluruh elemen.
+- **Notasi:** Transformasi Tietze menyatakan operasi aljabar pada presentasi.
+- **Persamaan atau metode:** Ubah presentasi langkah demi langkah dengan operasi yang menjaga grup, lalu bandingkan hasil akhir.
+- **Asumsi dan batas:** Dua presentasi diberikan untuk grup yang sama.
+- **Contoh penerapan:** Hapus generator b setelah menambahkan relasi b = a, dan hasilnya tetap ⟨a | a³ = e⟩.
+- **Kesalahan umum:** Menganggap setiap perubahan pada presentasi mempertahankan grup.
+- **Keterkaitan:** Subbab B di bab ini untuk presentasi siklik. Bab 11 buku ini, Subbab A untuk isomorfisme.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: masalah yang tidak memiliki algoritma umum</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa tidak ada algoritma umum yang dapat memutuskan apakah dua presentasi berhingga menghasilkan grup yang sama.
+- **Cakupan:** Masalah isomorfisme untuk presentasi berhingga tidak terpecahkan secara algoritmik, sehingga setiap kasus perlu dianalisis secara manual.
+- **Kedalaman:** Untuk presentasi kecil seperti S₃, teknik Tietze dan pemeriksaan orde sering cukup.
+- **Istilah dan definisi:** Kasus ini membatasi harapan bahwa presentasi selalu dapat diperiksa secara mekanis.
+- **Notasi:** Masalah isomorfisme menyatakan pertanyaan apakah dua presentasi menghasilkan grup yang sama.
+- **Persamaan atau metode:** Gunakan invarian sederhana terlebih dahulu sebelum mencoba transformasi yang lebih panjang.
+- **Asumsi dan batas:** Presentasi berhingga dengan generator dan relasi berhingga.
+- **Contoh penerapan:** Dua presentasi berbeda dapat menghasilkan grup yang sama, tetapi tidak ada prosedur umum yang selalu memutuskannya.
+- **Kesalahan umum:** Menganggap setiap presentasi dapat diperiksa dengan program komputer dalam waktu terbatas.
+- **Keterkaitan:** Subbab D di bab ini untuk transformasi. Bab 15 buku ini untuk strategi pembuktian.
 
 </details>
 
@@ -14585,44 +16043,94 @@
 <details>
 <summary><strong>Bab 15: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Strategi pembuktian dan klasifikasi contoh hingga” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Strategi pembuktian dan klasifikasi contoh hingga”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Strategi pembuktian untuk grup berhingga kecil, termasuk klasifikasi berdasarkan orde dan keabelan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Strategi pembuktian dan klasifikasi contoh hingga”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat mengklasifikasikan grup berorde empat dan enam, serta membuktikan sifat grup dari syarat sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Strategi pembuktian dan klasifikasi contoh hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada aksioma grup, homomorfisme, dan contoh; analisis orbit/Burnside yang sistematis berada di Buku 17 dan representasi tingkat lanjut tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Klasifikasi untuk orde kecil dan contoh yang eksplisit. Klasifikasi grup berhingga umum tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
+<summary><strong>A. Klasifikasi grup berorde empat</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Strategi pembuktian dan klasifikasi contoh hingga” dalam Teori Grup.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengklasifikasikan grup berorde empat menjadi dua kelas isomorfik: Z₄ dan V₄.
+- **Cakupan:** Jika grup G berorde empat memiliki elemen berorde empat, maka G ≅ Z₄; jika tidak, semua elemen nonidentitas berorde dua dan G ≅ V₄.
+- **Kedalaman:** Grup berorde empat selalu abelian, sehingga klasifikasi cukup membedakan Z₄ dan V₄.
+- **Istilah dan definisi:** Klasifikasi ini memperlihatkan bagaimana invarian orde elemen membagi grup ke dalam kelas.
+- **Notasi:** V₄ menyatakan grup Klein berorde empat.
+- **Persamaan atau metode:** Periksa orde setiap elemen, lalu tentukan apakah ada elemen berorde empat.
+- **Asumsi dan batas:** G adalah grup dengan tepat empat elemen.
+- **Contoh penerapan:** Dalam Z₄, elemen 1 berorde empat; dalam V₄, setiap elemen nonidentitas berorde dua.
+- **Kesalahan umum:** Menganggap ada kelas ketiga untuk grup berorde empat.
+- **Keterkaitan:** Bab 5 buku ini, Subbab E untuk V₄. Bab 11 buku ini, Subbab C untuk perbedaan Z₄ dan V₄.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
+<summary><strong>B. Klasifikasi grup berorde enam</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Strategi pembuktian dan klasifikasi contoh hingga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
-
-**Brief:** Susun alur metode untuk “Strategi pembuktian dan klasifikasi contoh hingga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Strategi pembuktian dan klasifikasi contoh hingga” dalam Teori Grup; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengklasifikasikan grup berorde enam menjadi dua kelas isomorfik: Z₆ dan S₃.
+- **Cakupan:** Jika G berorde enam dan memiliki elemen berorde enam, maka G ≅ Z₆; jika tidak, G ≅ S₃.
+- **Kedalaman:** Klasifikasi ini mengandalkan teorema Lagrange dan pemeriksaan keberadaan elemen berorde enam atau tiga dan dua.
+- **Istilah dan definisi:** Hasilnya memberi kelas lengkap untuk orde enam, sehingga pembaca dapat menguji grup kecil dengan cepat.
+- **Notasi:** S₃ menyatakan grup simetri pada tiga unsur.
+- **Persamaan atau metode:** Periksa orde elemen dan keberadaan subgrup berorde tiga atau dua, lalu bandingkan dengan Z₆ dan S₃.
+- **Asumsi dan batas:** G grup berhingga dengan |G| = 6.
+- **Contoh penerapan:** Dalam Z₆ ada elemen berorde enam, sedangkan S₃ tidak memiliki elemen berorde enam.
+- **Kesalahan umum:** Menganggap setiap grup berorde enam abelian.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk pembagi orde. Bab 11 buku ini, Subbab D untuk S₃ dan Z₆.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
+<summary><strong>C. Strategi pemeriksaan grup kecil</strong></summary>
 
-**Brief:** Uji “Strategi pembuktian dan klasifikasi contoh hingga” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun strategi sistematis untuk menentukan jenis grup berhingga kecil.
+- **Cakupan:** Langkah utama: hitung orde grup, hitung orde setiap elemen, periksa keabelan, lalu cari subgrup normal atau kernel yang sesuai.
+- **Kedalaman:** Untuk grup berorde delapan, pemeriksaan orde elemen dan jumlah elemen berorde dua membantu membedakan Z₈, Z₄ × Z₂, D₄, dan Q₈.
+- **Istilah dan definisi:** Strategi ini mengurangi perhitungan dan menyediakan alasan yang dapat diperiksa ulang.
+- **Notasi:** Q₈ menyatakan grup kuaternion berorde delapan.
+- **Persamaan atau metode:** Catat setiap langkah pemeriksaan dalam tabel, lalu bandingkan hasilnya dengan daftar grup yang mungkin.
+- **Asumsi dan batas:** G grup berhingga kecil dengan orde yang diketahui.
+- **Contoh penerapan:** Jika G berorde delapan dan memiliki elemen berorde delapan, maka G ≅ Z₈.
+- **Kesalahan umum:** Menganggap satu pemeriksaan orde elemen selalu cukup untuk klasifikasi.
+- **Keterkaitan:** Subbab A dan B di bab ini untuk contoh klasifikasi. Bab 13 buku ini untuk produk langsung.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh pembuktian keabelan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membuktikan bahwa setiap grup dengan a² = e untuk semua a adalah abelian.
+- **Cakupan:** Jika a² = e untuk setiap a, maka ab = (ab)⁻¹ = b⁻¹a⁻¹ = ba, sehingga G abelian.
+- **Kedalaman:** Contoh: V₄ memenuhi syarat ini dan memang abelian, sedangkan S₃ tidak memenuhi karena memiliki elemen berorde tiga.
+- **Istilah dan definisi:** Pembuktian ini memakai aturan invers hasil kali dari Bab 3.
+- **Notasi:** a² = e menyatakan setiap elemen berorde paling besar dua.
+- **Persamaan atau metode:** Gunakan invers hasil kali untuk menulis ab sama dengan ba.
+- **Asumsi dan batas:** G grup dengan a² = e untuk semua a ∈ G.
+- **Contoh penerapan:** Untuk a, b ∈ G, (ab)² = e karena ab ∈ G, sehingga abab = e, dan dengan a⁻¹ = a serta b⁻¹ = b diperoleh ab = b⁻¹a⁻¹ = ba.
+- **Kesalahan umum:** Menganggap a² = e untuk setiap a tidak memengaruhi keabelan.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk aturan invers hasil kali. Bab 2 buku ini, Subbab C untuk S₃.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: keterbatasan klasifikasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa metode klasifikasi sederhana tidak cukup untuk grup dengan orde besar atau berstruktur kompleks.
+- **Cakupan:** Untuk orde seperti 60, daftar grup yang mungkin tidak dapat diperoleh hanya dengan orde elemen dan teorema Lagrange.
+- **Kedalaman:** Metode yang dipakai di bab ini cocok untuk orde kecil dan memberi dasar untuk teorema lanjutan.
+- **Istilah dan definisi:** Kasus ini memberi batas pada teknik klasifikasi dasar.
+- **Notasi:** Orde 60 menyatakan ukuran grup yang dipertimbangkan.
+- **Persamaan atau metode:** Tentukan orde grup, lalu periksa apakah teknik sederhana masih memadai.
+- **Asumsi dan batas:** G berhingga dengan orde besar.
+- **Contoh penerapan:** A₅ berorde 60 dan merupakan grup sederhana nonabelian, sehingga tidak termasuk kelas grup kecil yang diklasifikasikan di bab ini.
+- **Kesalahan umum:** Menganggap semua grup berorde 60 dapat dibedakan dengan teorema Lagrange saja.
+- **Keterkaitan:** Subbab C di bab ini untuk strategi. Bab 13 buku ini untuk produk langsung sebagai contoh grup gabungan.
 
 </details>
 
