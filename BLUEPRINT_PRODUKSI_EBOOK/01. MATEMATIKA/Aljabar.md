@@ -20259,11 +20259,11 @@
 
 **Brief:**
 - **Tujuan:** Mendefinisikan bilangan yang dapat dikonstruksi sebagai koordinat titik yang dapat dibuat dari titik awal dengan penggaris dan jangka.
-- **Cakupan:** Himpunan bilangan konstruksibel membentuk subfield dari ℝ yang tertutup terhadap akar kuadrat bilangan positifnya; setiap langkah menambah ekstensi derajat dua.
+- **Cakupan:** Himpunan bilangan konstruksibel membentuk subfield dari ℝ yang tertutup terhadap akar kuadrat bilangan positifnya; setiap langkah memberi ekstensi berderajat paling banyak dua (1 atau 2); setiap langkah yang benar-benar memperluas lapangan berderajat 2.
 - **Kedalaman:** Pembaca menunjukkan bahwa √2 dan √(2 + √2) dapat dikonstruksi karena keduanya diperoleh lewat langkah akar kuadrat berurutan.
 - **Istilah dan definisi:** Konstruksi berbasis penggaris dan jangka hanya memberi operasi dasar serta akar kuadrat, sehingga ekstensi yang dihasilkan bertahap.
 - **Notasi:** α konstruksibel menyatakan α dapat dibuat; ℚ_c menyatakan himpunan bilangan konstruksibel.
-- **Persamaan atau metode:** Tunjukkan bahwa setiap langkah konstruksi menghasilkan ekstensi derajat dua, lalu gabungkan dengan hukum menara.
+- **Persamaan atau metode:** Tunjukkan bahwa setiap langkah konstruksi memberi ekstensi berderajat paling banyak dua, lalu gabungkan dengan hukum menara.
 - **Asumsi dan batas:** Konstruksi mengandaikan titik awal diberikan; pemilihan satuan panjang mempengaruhi koordinat, sehingga bilangan dihitung relatif terhadap satuan itu.
 - **Contoh penerapan:** √2 konstruksibel karena diagonal persegi satuan memberi panjang √2 melalui teorema Pythagoras.
 - **Kesalahan umum:** Mengira bilangan yang dibangun dari akar kuadrat berulang pasti konstruksibel; setiap akar harus dimungkinkan pada langkah.
@@ -20394,7 +20394,7 @@
 - **Istilah dan definisi:** Uji turunan adalah cara paling cepat untuk menyelidiki separabilitas, asal turunan formal dihitung dengan benar.
 - **Notasi:** f' menyatakan turunan formal; gcd menyatakan faktor persekutuan terbesar.
 - **Persamaan atau metode:** Hitung f', jika nol maka f inseparabel; jika tidak, hitung gcd(f, f') dengan Euclid.
-- **Asumsi dan batas:** Uji turunan tidak berlaku untuk polinomial yang bukan tak tereduksi; faktor berulang dapat menghasilkan gcd tak trivial.
+- **Asumsi dan batas:** Untuk elemen aljabar, terapkan uji pada polinomial minimalnya. Untuk polinomial umum, gcd(f, f′) = 1 jika dan hanya jika f tidak memiliki akar berulang dalam penutup aljabarnya; faktor berulang dapat menghasilkan gcd tak trivial.
 - **Contoh penerapan:** Untuk x^p − t atas F_p(t), f' = p x^{p−1} = 0 dalam karakteristik p, sehingga uji langsung menolak separabilitas.
 - **Kesalahan umum:** Mengira turunan nol selalu berarti separabel; sebaliknya turunan nol justru menandakan inseparabel.
 - **Keterkaitan:** Bab 9 buku ini, Subbab B untuk definisi separabel. Bab 15 buku ini, Subbab A untuk langkah komputasi.
@@ -20427,8 +20427,8 @@
 - **Kedalaman:** Pembaca menunjukkan bahwa F_p(t) tidak perfek dengan memperlihatkan bahwa x^p − t inseparabel.
 - **Istilah dan definisi:** Kasus batas ini menjelaskan mengapa inseparabilitas hanya muncul di lapangan tertentu, dan mengapa Frobenius bijektif di lapangan perfek.
 - **Notasi:** Lapangan perfek dinyatakan dengan Frobenius surjektif; istilah ini tidak dipakai untuk lapangan karakteristik nol secara khusus.
-- **Persamaan atau metode:** Periksa apakah Frobenius surjektif; bila ya, lapangan perfek, dan semua ekstensi aljabar separabel.
-- **Asumsi dan batas:** Definisi perfek berlaku untuk lapangan karakteristik p; karakteristik nol perfek karena Frobenius tidak didefinisikan sama.
+- **Persamaan atau metode:** Untuk karakteristik p, periksa apakah Frobenius surjektif; bila ya, lapangan perfek, dan semua ekstensi aljabar separabel.
+- **Asumsi dan batas:** Dalam karakteristik p, lapangan perfek ekuivalen dengan Frobenius surjektif; dalam karakteristik nol, setiap lapangan perfek karena setiap polinomial tak tereduksi separabel.
 - **Contoh penerapan:** ℚ, ℝ, F_p, dan lapangan berhingga adalah perfek; F_p(t) tidak.
 - **Kesalahan umum:** Mengira semua lapangan berkarakteristik p tidak perfek; lapangan berhingga justru perfek.
 - **Keterkaitan:** Bab 2 buku ini, Subbab E untuk kasus Frobenius tidak surjektif. Bab 10 buku ini, Subbab A untuk medan berhingga.
@@ -20910,7 +20910,7 @@
 **Brief:**
 - **Tujuan:** Menentukan semua submodul siklik dari ℤ/12 sebagai ℤ-modul, dan menyatakan isomorfismenya ke ℤ/d untuk setiap d.
 - **Cakupan:** Submodul siklik dari ℤ/12 adalah ⟨[d]⟩ untuk d | 12, dengan ⟨[d]⟩ ≅ ℤ/(12/d) karena orde [d] adalah 12/d.
-- **Kedalaman:** Pembaca menuliskan daftar: ⟨[1]⟩ = ℤ/12, ⟨[2]⟩ ≅ ℤ/6, ⟨[3]⟩ ≅ ℤ/4, ⟨[4]⟩ ≅ ℤ/3, dan ⟨[6]⟩ ≅ ℤ/2.
+- **Kedalaman:** Pembaca menuliskan daftar: ⟨[1]⟩ = ℤ/12, ⟨[2]⟩ ≅ ℤ/6, ⟨[3]⟩ ≅ ℤ/4, ⟨[4]⟩ ≅ ℤ/3, ⟨[6]⟩ ≅ ℤ/2, dan ⟨[12]⟩ = {0} ≅ ℤ/1ℤ.
 - **Istilah dan definisi:** Contoh ini menunjukkan bahwa modul siklik hingga selalu berbentuk ℤ/d, dan daftarnya memuat semua pembagi 12.
 - **Notasi:** ⟨[d]⟩ menyatakan submodul yang dibangkitkan [d]; orde elemen dinyatakan dengan ord.
 - **Persamaan atau metode:** Hitung orde [d] sebagai 12/gcd(d, 12), lalu gunakan isomorfisme modul siklik ke ℤ/orde.
@@ -21318,7 +21318,7 @@
 - **Asumsi dan batas:** Teorema jumlah langsung berhingga tidak otomatis berlaku untuk jumlah tak hingga; perlu asumsi tambahan.
 - **Contoh penerapan:** Barisan (1, 1, 1, ⋯) berada di ℤ^ℕ tetapi tidak di ℤ^(ℕ), karena komponen tak nolnya tak berhingga.
 - **Kesalahan umum:** Mengira jumlah langsung dan produk selalu sama untuk indeks tak hingga; perbedaan ini muncul tepat di sini.
-- **Keterkaitan:** Buku 11 Bab 13 untuk produk langsung hingga. Buku 18 Bab 6 untuk sifat universal sebagai pembanding konstruksi produk.
+- **Keterkaitan:** Buku 11 Bab 13 untuk produk langsung hingga. Buku 18 Bab 6 untuk sifat universal produk tensor, hanya sebagai analogi, bukan sebagai sifat universal produk langsung.
 
 </details>
 
@@ -21599,12 +21599,12 @@
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa sifat submodul bebas tidak berlaku di ℤ[x], karena ideal (2, x) ⊆ ℤ[x] tidak bebas.
 - **Cakupan:** Jika (2, x) bebas, rank-nya harus 1 dan ia isomorfik dengan ℤ[x], sehingga ia utama; tetapi (2, x) bukan ideal utama.
-- **Kedalaman:** Pembaca memeriksa bahwa tidak ada f ∈ ℤ[x] dengan (f) = (2, x), karena 2 ∈ (f) membatasi f ke ±1 atau ±2.
+- **Kedalaman:** Pembaca memeriksa dahulu bahwa (2, x) proper, yaitu 1 ∉ (2, x) karena setiap 2g + xh memiliki suku konstanta genap. Jika (2, x) = (f), maka f membagi 2, sehingga f = ±1 atau ±2; ±1 membuat ideal memuat 1, sedangkan ±2 tidak memuat x.
 - **Istilah dan definisi:** Kasus ini menunjukkan mengapa hipotesis PID tidak dapat diganti oleh domain integral umum.
 - **Notasi:** (2, x) menyatakan ideal yang dibangkitkan 2 dan x; (f) menyatakan ideal utama.
 - **Persamaan atau metode:** Tunjukkan bahwa ideal itu tidak utama, lalu gunakan fakta bahwa modul bebas rank 1 di domain adalah ideal utama.
 - **Asumsi dan batas:** Hasil ini tidak mengatakan (2, x) tidak pernah bebas; hanya tidak bebas di ℤ[x] sebagai ideal.
-- **Contoh penerapan:** x ∉ (2) dan 2 ∉ (x), sehingga tidak ada generator sederhana yang mencakup keduanya sekaligus.
+- **Contoh penerapan:** x ∉ (2) dan 2 ∉ (x), sehingga 2 maupun x tidak dapat menjadi generator tunggal dari (2, x).
 - **Kesalahan umum:** Mengira ℤ[x] adalah PID karena ℤ adalah PID; polinomial menambah struktur yang tidak dipertahankan.
 - **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Buku 12 Bab 12 untuk gelanggang polinomial.
 
