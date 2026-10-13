@@ -19149,7 +19149,7 @@
 - **Asumsi dan batas:** Argumen berlaku untuk lapangan dengan 1 ≠ 0; pada gelanggang nol tidak ada lapangan prima.
 - **Contoh penerapan:** ℚ adalah lapangan prima dari ℝ, dan ℤ₇ adalah lapangan prima dari setiap lapangan karakteristik 7.
 - **Kesalahan umum:** Menganggap lapangan prima selalu sama dengan ℚ; untuk karakteristik p lapangan prima adalah ℤₚ.
-- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk lapangan prima sebagai ℚ atau ℤₚ. Buku 12 Bab 6 untuk karakteristik gelanggang.
+- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk lapangan prima sebagai ℚ atau ℤₚ. Buku 12 Bab 6 untuk karakteristik yang membedakan ℚ dari ℤₚ.
 
 </details>
 
@@ -19279,7 +19279,7 @@
 - **Asumsi dan batas:** Berlaku untuk lapangan tak perfek; lapangan berhingga dan ℚ tidak termasuk kasus ini karena Frobenius bijektif di sana.
 - **Contoh penerapan:** Di F_2(t), t tidak memiliki akar kuadrat dalam F_2(t), sehingga Frobenius tidak surjektif.
 - **Kesalahan umum:** Mengira setiap homomorfisme injektif pada lapangan pasti surjektif; ini benar untuk berhingga tetapi tidak umum.
-- **Keterkaitan:** Buku 12 Bab 6 untuk karakteristik gelanggang. Bab 14 buku ini, Subbab A untuk ekstensi inseparabel.
+- **Keterkaitan:** Buku 12 Bab 6 untuk karakteristik p yang membuat Frobenius injektif. Bab 14 buku ini, Subbab A untuk ekstensi inseparabel.
 
 </details>
 
@@ -19324,7 +19324,7 @@
 - **Asumsi dan batas:** Kebebasan linear dihitung atas F, bukan atas K; kombinasi dengan koefisien dari K tidak relevan.
 - **Contoh penerapan:** [ℚ(√2):ℚ] = 2 karena {1, √2} adalah basis ℚ(√2) atas ℚ.
 - **Kesalahan umum:** Menghitung dimensi sebagai banyaknya elemen K tanpa memperhatikan skalar; derajat diukur atas F.
-- **Keterkaitan:** Buku 07 Bab 7 untuk basis. Buku 07 Bab 8 untuk dimensi ruang vektor.
+- **Keterkaitan:** Buku 07 Bab 7 untuk basis. Buku 07 Bab 8 untuk dimensi sebagai jumlah anggota basis atas medan skalar.
 
 </details>
 
@@ -19341,7 +19341,7 @@
 - **Asumsi dan batas:** Jika α transendental, span dari pangkat α tidak berhingga; keadaan ini dibahas pada Bab 6.
 - **Contoh penerapan:** ℚ(∛2) = span{1, ∛2, ∛4} atas ℚ, karena ∛2 memiliki polinomial minimal x³ − 2 berderajat 3.
 - **Kesalahan umum:** Mengira F(α) hanya memuat F dan α; invers dari kombinasi itu juga harus ada dalam lapangan.
-- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk polinomial minimal. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk polinomial minimal. Buku 12 Bab 8 untuk ideal yang dibangkitkan sebagai pembanding bagi span F[α] di dalam K.
 
 </details>
 
@@ -19516,7 +19516,7 @@
 - **Asumsi dan batas:** Sifat ini memerlukan m_α tak tereduksi; jika tidak, pembagi yang memiliki α sebagai akar bisa lebih dari satu.
 - **Contoh penerapan:** Setiap polinomial atas ℚ yang memiliki √2 sebagai akar habis dibagi x² − 2, sehingga x² − 2 adalah polinomial minimal.
 - **Kesalahan umum:** Mengira polinomial minimal tidak harus tak tereduksi; sifat tak tereduksi justru yang membuatnya unik.
-- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Buku 12 Bab 9 untuk hasil bagi gelanggang dan pembagian polinomial.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor yang menjamin polinomial minimal membagi polinomial berakar α. Buku 12 Bab 9 untuk hasil bagi gelanggang dan pembagian polinomial.
 
 </details>
 
@@ -19612,7 +19612,7 @@
 - **Asumsi dan batas:** Argumen memerlukan α transendental; jika α aljabar, F[α] sudah lapangan dan kernel tidak nol.
 - **Contoh penerapan:** ℚ(π) ≅ ℚ(x) sebagai lapangan, karena π transendental atas ℚ.
 - **Kesalahan umum:** Mengira F(α) selalu sama dengan F[α]; untuk transendental F[α] bukan lapangan karena 1/α tidak di F[α].
-- **Keterkaitan:** Buku 12 Bab 9 untuk lapangan hasil bagi gelanggang. Buku 12 Bab 12 untuk gelanggang polinomial.
+- **Keterkaitan:** Buku 12 Bab 9 untuk lapangan hasil bagi gelanggang. Buku 12 Bab 12 untuk gelanggang F[x] yang lapangan hasil baginya memuat F(x).
 
 </details>
 
@@ -19629,7 +19629,7 @@
 - **Asumsi dan batas:** Argumen aproksimasi hanya berlaku untuk F tertentu, misalnya ℚ; atas lapangan lain pembuktiannya berbeda.
 - **Contoh penerapan:** Transendensi e dan π dikutip sebagai fakta; buku tidak mengulang pembuktian Lindemann dan Hermite.
 - **Kesalahan umum:** Mengira pola angka tertentu membuktikan transendensi; pola belum tentu cukup tanpa argumen aproksimasi.
-- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal. Buku 03 Bab 11 untuk teorema akar rasional.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk metode polinomial minimal. Buku 03 Bab 11 untuk kandidat akar rasional yang dipakai menguji kontradiksi pada polinomial bulat.
 
 </details>
 
@@ -19708,7 +19708,7 @@
 - **Asumsi dan batas:** Identifikasi F dengan subfield konstanta memerlukan bahwa f berderajat positif; untuk f konstan konstruksi tidak menambah apa pun.
 - **Contoh penerapan:** Dalam ℚ[x]/(x³ − 2), kelas x̄ memenuhi x̄³ = 2 dan merupakan akar real dari x³ − 2.
 - **Kesalahan umum:** Mengira x̄ adalah akar real secara otomatis; itu tergantung pada f dan lapangan dasarnya.
-- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk keunikan polinomial minimal. Buku 12 Bab 12 untuk gelanggang polinomial.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk keunikan polinomial minimal. Buku 12 Bab 12 untuk gelanggang F[x] tempat kelas x + (f) dibentuk.
 
 </details>
 
@@ -19742,7 +19742,7 @@
 - **Asumsi dan batas:** Isomorfisme memerlukan pemetaan yang tetap atas ℚ; isomorfisme ke ℂ dari ℚ(i) tidak unik karena ada dua pilihan akar.
 - **Contoh penerapan:** Di ℚ[x]/(x³−2), (x̄)³ = 2 sehingga x̄⁻¹ = x̄²/2, dan invers ini ada karena f tak tereduksi.
 - **Kesalahan umum:** Mengira ℚ[x]/(x³−2) sama dengan ℚ(∛2) secara elemen; keduanya hanya isomorfik sebagai lapangan dengan pemetaan yang sesuai.
-- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Bab 13 buku ini, Subbab A untuk ukuran konstruksi geometri.
+- **Keterkaitan:** Buku 03 Bab 7 untuk menguji akar x³ − 2 dan x² + 1 pada lapangan asalnya. Bab 13 buku ini, Subbab A untuk ukuran konstruksi geometri.
 
 </details>
 
@@ -19759,7 +19759,7 @@
 - **Asumsi dan batas:** Konstruksi masih berguna sebagai gelanggang, tetapi tidak sebagai lapangan; untuk mendapatkan lapangan, ambil faktor tak tereduksi.
 - **Contoh penerapan:** Dalam ℚ[x]/(x²−1), kelas x̄ − 1 dan x̄ + 1 tak nol tetapi hasil kalinya nol.
 - **Kesalahan umum:** Mengira bahwa F[x]/(f) selalu lapangan karena F[x] adalah gelanggang yang baik; ketakterdugaan f adalah syarat penting.
-- **Keterkaitan:** Buku 13 Bab 2 untuk elemen prima dan irreduksibel. Buku 12 Bab 3 untuk pembagi nol.
+- **Keterkaitan:** Buku 13 Bab 2 untuk membedakan elemen irreduksibel dari elemen prima, yang menjelaskan kegagalan ini. Buku 12 Bab 3 untuk pembagi nol.
 
 </details>
 
@@ -19996,7 +19996,7 @@
 - **Asumsi dan batas:** Argumen siklik memakai bahwa grup berhingga di lapangan tak memiliki elemen orde ganda; untuk gelanggang umum tidak selalu berlaku.
 - **Contoh penerapan:** Di F_5*, elemen 2 memiliki orde 4 sehingga F_5* = ⟨2⟩.
 - **Kesalahan umum:** Mengira F_q* selalu grup Klein; grup itu siklik, berbeda dengan grup Klein yang tidak siklik.
-- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik dan orde elemen. Buku 11 Bab 8 untuk teorema Lagrange.
+- **Keterkaitan:** Buku 11 Bab 5 untuk orde elemen dalam grup siklik, yang dipakai membuktikan F_q* siklik. Buku 11 Bab 8 untuk teorema Lagrange.
 
 </details>
 
@@ -20047,7 +20047,7 @@
 - **Asumsi dan batas:** Berlaku khusus untuk polinomial dengan faktor kuadrat; faktor berulang lain juga menghasilkan pembagi nol.
 - **Contoh penerapan:** Di F_2[x]/(x²+1), (x̄+1)·(x̄+1) = x̄² + 1 = 0, jadi x̄ + 1 adalah pembagi nol dan nilpoten.
 - **Kesalahan umum:** Mengira setiap gelanggang dengan 4 elemen dan karakteristik 2 adalah F_4; F_2 × F_2 juga punya 4 elemen tetapi bukan lapangan.
-- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif dan pembagi nol. Buku 13 Bab 2 untuk elemen prima dan irreduksibel.
+- **Keterkaitan:** Buku 12 Bab 3 untuk pembagi nol (x + 1) pada gelanggang F₂[x]/(x² + 1). Buku 13 Bab 2 untuk mengenali (x + 1)² sebagai elemen yang bukan prima.
 
 </details>
 
@@ -20075,7 +20075,7 @@
 - **Asumsi dan batas:** Pernyataan grup siklik memerlukan karakteristik lapangan tidak membagi n; di ℤₚ dengan p | n, akar satuan berlipat ganda.
 - **Contoh penerapan:** Di ℂ, ζ₆ = (1 + √−3)/2 berorde 6 sehingga ζ₆ primitif dan memenuhi ζ₆² − ζ₆ + 1 = 0.
 - **Kesalahan umum:** Mengira semua akar satuan ke-n adalah primitif; misalnya −1 adalah akar satuan ke-2 yang bukan primitif untuk n = 4.
-- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik dan orde elemen. Buku 10 Bab 14 untuk akar satuan pada ketidakmungkinan radikal.
+- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik yang dibentuk oleh satu akar satuan ζ. Buku 10 Bab 14 untuk akar satuan pada ketidakmungkinan radikal.
 
 </details>
 
@@ -20092,7 +20092,7 @@
 - **Asumsi dan batas:** Bagian 'koefisien bulat' memerlukan argumen tambahan yang tidak dibahas di sini; buku hanya memakai hasil itu.
 - **Contoh penerapan:** Φ₆ = x² − x + 1 karena akar primitif ke-6 adalah e^{±iπ/3}, dan keduanya memenuhi ζ² − ζ + 1 = 0.
 - **Kesalahan umum:** Mengira Φₙ = xⁿ − 1 untuk setiap n; Φₙ hanya memuat akar primitif, bukan semua akar.
-- **Keterkaitan:** Buku 03 Bab 11 untuk teorema akar rasional. Buku 13 Bab 10 untuk kriteria Eisenstein pada polinomial siklotomik.
+- **Keterkaitan:** Buku 03 Bab 11 untuk memeriksa akar rasional pada polinomial siklotomik kecil. Buku 13 Bab 10 untuk kriteria Eisenstein pada polinomial siklotomik.
 
 </details>
 
@@ -20126,7 +20126,7 @@
 - **Asumsi dan batas:** Kesamaan ℚ(ζ₃) = ℚ(ζ₆) tidak berarti Φ₃ = Φ₆; keduanya polinomial berbeda dengan akar yang berkaitan.
 - **Contoh penerapan:** ℚ(ζ₄) = ℚ(i) berderajat φ(4) = 2 atas ℚ, dan i adalah akar primitif keempat satuan.
 - **Kesalahan umum:** Menganggap Φ₆ = Φ₃ karena keduanya memberi lapangan sama; polinomialnya berbeda.
-- **Keterkaitan:** Buku 13 Bab 3 untuk ℤ[ω] dan ℤ[i] sebagai domain. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
+- **Keterkaitan:** Buku 13 Bab 3 untuk ℤ[ω] dan ℤ[i] sebagai domain. Buku 12 Bab 2 untuk gelanggang bilangan ℤ yang memuat koefisien bulat Φ₃, Φ₄, dan Φ₆.
 
 </details>
 
@@ -20188,7 +20188,7 @@
 - **Asumsi dan batas:** Untuk F bukan ℚ, kandidat akar harus dicari di F; akar di lapangan lain tidak menentukan keterfaktoran atas F.
 - **Contoh penerapan:** x³ − 2 atas ℚ(√2) juga tak tereduksi karena dapat dicek tidak ada akar di ℚ(√2), yang memerlukan argumen khusus.
 - **Kesalahan umum:** Mengira kubik selalu tereduksi karena tampak sederhana; kubik tak tereduksi cukup banyak dan tidak memiliki akar di F.
-- **Keterkaitan:** Buku 03 Bab 11 untuk teorema akar rasional. Buku 13 Bab 9 untuk faktorisasi polinomial atas medan.
+- **Keterkaitan:** Buku 03 Bab 11 untuk memeriksa akar rasional pada kubik sebagai dasar kriteria tak tereduksi. Buku 13 Bab 9 untuk faktorisasi polinomial atas medan.
 
 </details>
 
@@ -20595,7 +20595,7 @@
 - **Asumsi dan batas:** Pada gelanggang nonkomutatif, modul kiri tidak otomatis menjadi modul kanan; keduanya harus didefinisikan terpisah.
 - **Contoh penerapan:** Matriks M₂(ℝ) bekerja pada ℝ² dari kiri sebagai modul kiri, dan pada vektor baris dari kanan sebagai modul kanan.
 - **Kesalahan umum:** Mengira modul kanan dan kiri selalu isomorfik; isomorfisme hanya ada pada kasus tertentu.
-- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif. Buku 12 Bab 13 untuk gelanggang matriks dan contoh nonkomutatif.
+- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif sebagai kasus ketika modul kiri dan kanan sama. Buku 12 Bab 13 untuk gelanggang matriks dan contoh nonkomutatif.
 
 </details>
 
@@ -20674,7 +20674,7 @@
 - **Asumsi dan batas:** Ekuivalensi ini hanya untuk gelanggang ℤ; modul atas gelanggang lain tidak selalu dapat dibaca sebagai grup abelian dengan aksi yang sama.
 - **Contoh penerapan:** ℤ/6 ≅ ℤ/2 ⊕ ℤ/3 sebagai grup abelian dan karena itu sebagai ℤ-modul; keduanya memiliki aksi yang sama.
 - **Kesalahan umum:** Mengira setiap ℤ-modul berbeda dari grup abelian; kedua istilah menyatakan objek yang sama.
-- **Keterkaitan:** Buku 11 Bab 2 untuk contoh grup numerik. Buku 11 Bab 13 untuk produk langsung grup.
+- **Keterkaitan:** Buku 11 Bab 2 untuk grup abelian numerik seperti (ℤ, +) sebagai contoh awal. Buku 11 Bab 13 untuk produk langsung grup.
 
 </details>
 
@@ -20979,7 +20979,7 @@
 - **Asumsi dan batas:** Keunikan rank bergantung pada gelanggang; untuk beberapa gelanggang nonkomutatif rank modul bebas bisa tidak tunggal.
 - **Contoh penerapan:** ℤ³ memiliki rank 3 karena basis standarnya beranggota tiga elemen; ℤ³ tidak isomorfik dengan ℤ² sebagai ℤ-modul.
 - **Kesalahan umum:** Mengira semua modul bebas memiliki rank yang sama tanpa pemeriksaan; syaratnya gelanggang yang tepat.
-- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Bab 15 buku ini, Subbab B untuk perbedaan rank dan dimensi.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi sebagai jumlah vektor basis standar e₁ hingga eₙ. Bab 15 buku ini, Subbab B untuk perbedaan rank dan dimensi.
 
 </details>
 
@@ -21075,7 +21075,7 @@
 - **Asumsi dan batas:** Teorema berlaku untuk R-modul; untuk grup atau gelanggang digunakan versi dengan struktur yang sesuai.
 - **Contoh penerapan:** Untuk φ: ℤ → ℤ/n, φ(a) = [a], kernel nℤ dan im φ = ℤ/n, sehingga ℤ/nℤ ≅ ℤ/n.
 - **Kesalahan umum:** Mengira teorema hanya memberi isomorfisme grup; isomorfisme modul juga harus mempertahankan aksi skalar.
-- **Keterkaitan:** Buku 11 Bab 12 untuk teorema isomorfisme pertama grup. Buku 12 Bab 11 untuk versi gelanggang.
+- **Keterkaitan:** Buku 11 Bab 12 untuk bukti teorema isomorfisme pertama grup yang diadaptasi ke modul. Buku 12 Bab 11 untuk versi gelanggang.
 
 </details>
 
@@ -21154,7 +21154,7 @@
 - **Asumsi dan batas:** Pemetaan yang hanya memenuhi syarat penjumlahan tetapi tidak aksi skalar bukan homomorfisme modul.
 - **Contoh penerapan:** φ(a) = a² dari ℤ ke ℤ tidak homomorfisme karena φ(a + b) ≠ φ(a) + φ(b) untuk a = b = 1.
 - **Kesalahan umum:** Mengira setiap homomorfisme grup antara modul otomatis homomorfisme modul; aksi skalar harus dicek.
-- **Keterkaitan:** Buku 11 Bab 10 untuk homomorfisme grup. Buku 12 Bab 10 untuk homomorfisme gelanggang.
+- **Keterkaitan:** Buku 11 Bab 10 untuk homomorfisme grup yang syarat aditifnya menjadi bagian definisi. Buku 12 Bab 10 untuk homomorfisme gelanggang.
 
 </details>
 
@@ -21188,7 +21188,7 @@
 - **Asumsi dan batas:** Kriteria kernel nol hanya untuk homomorfisme; pemetaan umum bisa injektif tanpa kernel nol.
 - **Contoh penerapan:** Untuk φ(a) = 2a, kernel adalah {0} sehingga injektif; citra 2ℤ bukan ℤ sehingga tidak surjektif.
 - **Kesalahan umum:** Mengira injektif dan surjektif selalu bersamaan; keduanya independen untuk modul umum.
-- **Keterkaitan:** Buku 11 Bab 10 untuk kernel grup. Buku 07 Bab 14 untuk injektivitas transformasi linear.
+- **Keterkaitan:** Buku 11 Bab 10 untuk kernel grup sebagai pembanding bagi ker φ pada modul. Buku 07 Bab 14 untuk injektivitas transformasi linear.
 
 </details>
 
@@ -21459,7 +21459,7 @@
 - **Asumsi dan batas:** Argumen atas ℤ memerlukan bahwa setiap orde taktrivial dapat dipecah; hal ini berlaku karena orde prima.
 - **Contoh penerapan:** Untuk F = ℝ, modul sederhana adalah ℝ dengan aksi biasa, dan setiap ℝ-modul berdimensi dua memiliki submodul nontrivial.
 - **Kesalahan umum:** Mengira modul sederhana atas ℤ dapat berorde komposit; orde komposit selalu memiliki subgrup nontrivial.
-- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Buku 11 Bab 5 untuk orde elemen dan subgrup siklik.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi satu pada ruang vektor atas lapangan tempat modul sederhana berpijak. Buku 11 Bab 5 untuk orde elemen dan subgrup siklik.
 
 </details>
 
@@ -21493,7 +21493,7 @@
 - **Asumsi dan batas:** Argumen ini memerlukan ℤ/4 dengan orde 4 komposit; untuk orde prima tidak ada pembagian nontrivial.
 - **Contoh penerapan:** Di ℤ/4, ⟨[2]⟩ = {[0], [2]} adalah submodul nontrivial, sehingga ℤ/4 tidak sederhana.
 - **Kesalahan umum:** Mengira ℤ/4 sederhana karena hanya memiliki empat elemen; jumlah elemen tidak menentukan kesederhanaan.
-- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik dan orde elemen. Bab 4 buku ini, Subbab D untuk ℤ/12 sebagai modul siklik.
+- **Keterkaitan:** Buku 11 Bab 5 untuk subgrup siklik ⟨[2]⟩ ≅ ℤ/2 dalam ℤ/4. Bab 4 buku ini, Subbab D untuk ℤ/12 sebagai modul siklik.
 
 </details>
 
@@ -21538,7 +21538,7 @@
 - **Asumsi dan batas:** Pernyataan ini gagal bila R bukan PID; contoh ideal (2, x) di ℤ[x] menunjukkan kegagalan kebebasan.
 - **Contoh penerapan:** Untuk L = {(a, b) : 2a + 3b = 0}, pembangkit (3, −2) memberi L = ℤ(3, −2), sehingga L bebas berpangkat 1.
 - **Kesalahan umum:** Mengira submodul ℤ^n selalu berpangkat n; pangkat submodul dapat lebih kecil dari n.
-- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Bab 5 buku ini, Subbab B untuk modul bebas R^n.
+- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama yang menjamin submodul bebas pada R^n. Bab 5 buku ini, Subbab B untuk modul bebas R^n.
 
 </details>
 
@@ -21555,7 +21555,7 @@
 - **Asumsi dan batas:** Ideal utama tidak sama dengan ideal tak utama; ℤ[x] memiliki ideal (2, x) yang bukan utama.
 - **Contoh penerapan:** Untuk (4) + (6) di ℤ, pembangkit gcd(4,6) = 2 memberi (4) + (6) = (2).
 - **Kesalahan umum:** Mengira semua ideal di ℤ[x] utama karena ℤ adalah PID; ℤ[x] bukan PID.
-- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan.
+- **Keterkaitan:** Buku 13 Bab 6 untuk sifat ideal utama yang memberi pembangkit tunggal (d). Buku 12 Bab 8 untuk ideal yang dibangkitkan oleh himpunan.
 
 </details>
 
@@ -21606,7 +21606,7 @@
 - **Asumsi dan batas:** Hasil ini tidak mengatakan (2, x) tidak pernah bebas; hanya tidak bebas di ℤ[x] sebagai ideal.
 - **Contoh penerapan:** x ∉ (2) dan 2 ∉ (x), sehingga 2 maupun x tidak dapat menjadi generator tunggal dari (2, x).
 - **Kesalahan umum:** Mengira ℤ[x] adalah PID karena ℤ adalah PID; polinomial menambah struktur yang tidak dipertahankan.
-- **Keterkaitan:** Buku 13 Bab 6 untuk domain ideal utama. Buku 12 Bab 12 untuk gelanggang polinomial.
+- **Keterkaitan:** Buku 13 Bab 6 untuk syarat PID yang gagal pada ℤ[x]. Buku 12 Bab 12 untuk gelanggang ℤ[x] tempat ideal (2, x) dibentuk.
 
 </details>
 
@@ -21685,7 +21685,7 @@
 - **Asumsi dan batas:** Penggabungan harus memakai pangkat terkecil dan terbesar dengan benar; pertukaran urutan merusak pembagian berantai.
 - **Contoh penerapan:** Untuk prima 2, pangkat 4 dan 2 memberi d₁ = 2 dan d₂ = 4; untuk prima 3, pangkat 3 dan 9 memberi 3 dan 9.
 - **Kesalahan umum:** Mengira ℤ/12 ⊕ ℤ/18 ≅ ℤ/216 karena orde sama; ℤ/216 bersiklik dan tidak isomorfik.
-- **Keterkaitan:** Bab 8 buku ini, Subbab D untuk ℤ/6 ≅ ℤ/2 ⊕ ℤ/3. Buku 11 Bab 2 untuk contoh grup numerik.
+- **Keterkaitan:** Bab 8 buku ini, Subbab D untuk ℤ/6 ≅ ℤ/2 ⊕ ℤ/3. Buku 11 Bab 2 untuk contoh grup numerik ℤ/12 dan ℤ/18 dalam hitungan orde.
 
 </details>
 
@@ -21702,7 +21702,7 @@
 - **Asumsi dan batas:** Tidak semua modul di ℤ[x] gagal; kasus ini hanya menunjukkan bahwa bentuk teorema tidak dapat dijamin.
 - **Contoh penerapan:** Dengan R = ℤ[x], ideal (2, x) bukan bebas karena bukan utama, dan bukan siklik karena tidak dibangkitkan satu elemen.
 - **Kesalahan umum:** Mengira teorema struktur berlaku untuk semua gelanggang Noetherian; hipotesis PID lebih kuat dan wajib.
-- **Keterkaitan:** Bab 11 buku ini, Subbab E untuk ℤ[x] bukan PID. Buku 13 Bab 6 untuk domain ideal utama.
+- **Keterkaitan:** Bab 11 buku ini, Subbab E untuk ℤ[x] bukan PID. Buku 13 Bab 6 untuk hipotesis PID yang membuat teorema struktur berlaku.
 
 </details>
 
@@ -21764,7 +21764,7 @@
 - **Asumsi dan batas:** Metode ini hanya berlaku bila R domain integral; pada gelanggang umum annihilator tak nol tidak selalu sama dengan torsi.
 - **Contoh penerapan:** Untuk (3, 5) ∈ ℤ/6 ⊕ ℤ, orde elemen pertama 2 dan elemen kedua tak hingga, sehingga (3, 5) bukan torsi.
 - **Kesalahan umum:** Mengira elemen dengan annihilator tak nol selalu nol; ann(m) = nℤ dengan n ≠ 0 memberi torsi.
-- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk metode annihilator. Buku 11 Bab 5 untuk orde elemen.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk metode annihilator. Buku 11 Bab 5 untuk orde elemen yang menjadi batas pencarian r pada torsi.
 
 </details>
 
@@ -21843,7 +21843,7 @@
 - **Asumsi dan batas:** Hasil ini hanya untuk ℤ-modul siklik; produk tensor antara modul umum memerlukan analisis yang lebih lengkap.
 - **Contoh penerapan:** Untuk ℤ/4 ⊗ ℤ/6, gcd(4, 6) = 2 memberi ℤ/4 ⊗ ℤ/6 ≅ ℤ/2.
 - **Kesalahan umum:** Mengira ℤ/m ⊗ ℤ/n ≅ ℤ/mn; gcd menentukan hasilnya, bukan hasil kali.
-- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif. Bab 8 buku ini, Subbab D untuk ℤ/6 sebagai jumlah langsung.
+- **Keterkaitan:** Buku 12 Bab 3 untuk ℤ sebagai gelanggang komutatif yang menyederhanakan produk tensor di atasnya. Bab 8 buku ini, Subbab D untuk ℤ/6 sebagai jumlah langsung.
 
 </details>
 
@@ -21939,7 +21939,7 @@
 - **Asumsi dan batas:** Istilah 'dimensi' untuk modul atas gelanggang umum tidak tepat tanpa keterangan; gunakan rank.
 - **Contoh penerapan:** ℤ/2 sebagai F₂-ruang vektor berdimensi 1, tetapi sebagai ℤ-modul ia torsi dan tidak bebas.
 - **Kesalahan umum:** Mengira rank dan dimensi selalu sama untuk semua modul; keduanya berbeda untuk modul atas gelanggang.
-- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor. Bab 5 buku ini, Subbab B untuk rank modul bebas.
+- **Keterkaitan:** Buku 07 Bab 8 untuk dimensi ruang vektor sebagai pembanding yang tidak selalu sama dengan rank. Bab 5 buku ini, Subbab B untuk rank modul bebas.
 
 </details>
 
