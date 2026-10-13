@@ -6,6 +6,38 @@ Paket ini **tidak menulis isi materi**. Isi Brief (Tujuan, Cakupan, dan seterusn
 
 Dasar aturan: `PANDUAN_MENULIS_BLUEPRINT.md` di folder induk. Konstanta di `blueprint_tools/rules.py` diambil dari panduan itu.
 
+## Perintah untuk Executor
+
+Bagian ini wajib dibaca dan dijalankan oleh Executor sebelum membangun buku apa pun.
+
+1. **Pemanfaatan paket.** Seluruh pembangunan buku Blueprint wajib melalui `TOLS_BAGUN_BLUEPRINT`. Jangan menulis Markdown Blueprint dengan tangan, dan jangan membuat skrip pembangun lain.
+2. **Alur baku per buku.**
+   1. `scaffold` untuk membuat kerangka spec.
+   2. Isi spec. Simpan spec dan berkas kerja di luar repo, misalnya `~/kerja_blueprint/`, sesuai Pasal 38.5.
+   3. `validate` sampai tidak ada ERROR.
+   4. `run --dry-run`, periksa WARN dan INFO, lalu `run`.
+   5. `commit` dan `push` ke branch sesi. Jangan menyatakan buku selesai sebelum push (Pasal 38.2 dan 38.7).
+3. **Minimum wajib.** 12 buku per berkas, 15 bab per buku, 5 subbab per bab, dan 10 label Brief per subbab. Jumlah yang lebih besar boleh.
+4. **Dilarang.**
+   - Membuat berkas kerangka, ekspor, skrip, atau berkas kerja di repo.
+   - Memaksa ERROR baru lolos dengan mengubah baseline, mengubah kode pemeriksa, atau menghapus pemeriksaan.
+   - Menulis placeholder, teks `...`, atau kalimat Larangan Brief.
+5. **Pengecualian Pasal 38.4–38.5.** Paket ini dan seluruh isinya (`blueprint_tools/`, `tests/`, `README.md`) sah berada di repo atas instruksi Operator. Pengecualian ini hanya berlaku untuk paket ini. Skrip lain tetap dilarang di repo.
+
+## Hak Executor memperbarui paket
+
+Executor berhak memperbarui `TOLS_BAGUN_BLUEPRINT` (kode, uji, dan README) tanpa persetujuan Operator bila perubahan diperlukan agar pembangunan lancar. Syarat:
+
+1. Pembaruan tetap satu jalur, yaitu `python -m blueprint_tools`. Jangan menambah skrip pembangun paralel.
+2. Uji lolos sebelum commit, termasuk uji roundtrip Aljabar.md dan Buku 14–15.
+3. Standar tidak diturunkan. Minimum Pasal 5–7, 10 label Brief (Pasal 8), dan Larangan Brief tidak boleh dilonggarkan. Penambahan larangan atau pemeriksaan boleh.
+4. Setiap perubahan dicatat di bagian Riwayat perubahan di bawah, dan `__version__` dinaikkan.
+5. Perubahan dikerjakan dan di-push hanya ke branch sesi `arena/67ca756a-panduan-kerja-arena-agent`.
+
+## Riwayat perubahan
+
+- 1.0.0: rilis awal. Spec JSON, validasi, render, parse, run (jalur tulis tunggal), export, scaffold, dan 34 uji.
+
 ## Persyaratan
 
 - Python 3 (diuji dengan Python 3.11). Tanpa dependensi luar.
@@ -165,7 +197,6 @@ Catatan: paket hanya mengganti buku dengan nomor yang sama. Ia tidak pernah meng
 - Paket tidak menulis isi. Kualitas substansi (kebenaran, kedalaman, kesesuaian dengan kurikulum) tetap perlu diaudit manusia atau agent auditor. Pemeriksaan mekanis hanya menangkap struktur dan pola yang dilarang.
 - Pemeriksaan duplikat dan larangan berbasis string persis. Parafrase tidak tertangkap.
 - Rujukan lintas buku tidak bisa diverifikasi jika buku target tidak ada di berkas tersebut (INFO).
-- Pasal 38.4–38.5 `PANDUAN_MENULIS_BLUEPRINT.md` melarang skrip di dalam repo. Paket ini ditempatkan di repo atas instruksi Operator. Konflik itu dicatat di laporan.
 - `run` ke buku yang sudah ada dengan layout menyimpang akan menormalkan layout buku itu ke kanonik. Ini sengaja, tetapi perubahan diff-nya bisa cukup besar. Gunakan `--dry-run` dan baca hasilnya.
 
 ## Uji
