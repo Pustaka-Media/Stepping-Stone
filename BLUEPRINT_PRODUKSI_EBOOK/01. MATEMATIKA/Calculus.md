@@ -1,8 +1,6 @@
 # Katalog Produksi Ebook: Calculus
 
-Dokumen ini memuat 36 judul unik untuk katalog awal cabang ilmu Calculus. Setiap judul merupakan entri katalog; rincian bab, subbab, dan brief produksi dikembangkan pada tahap penulisan masing-masing buku.
-
-## Fondasi dan Kalkulus Diferensial
+## 1. Fondasi dan Kalkulus Diferensial
 
 <details>
 <summary><strong>Buku 01: Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik</strong></summary>
