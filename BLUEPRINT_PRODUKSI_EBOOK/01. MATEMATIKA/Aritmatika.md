@@ -1,6 +1,4 @@
-# BLUEPRINT PRODUKSI EBOOK — ARITMATIKA
-
-Tahap produksi saat ini: daftar judul buku. Bab, subbab, dan Brief akan ditulis pada tahap berikutnya sesuai standar blueprint proyek.
+# DAFTAR JUDUL EBOOK — ARITMATIKA
 
 <details>
 <summary>BUKU 01 — Memahami Dasar Aritmatika: Dari Bilangan hingga Operasi Hitung</summary>
