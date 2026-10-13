@@ -10273,63 +10273,117 @@
 <details>
 <summary><strong>Buku 08: Nilai Eigen dan Diagonalisasi: Spektrum dan Dinamika Linear</strong></summary>
 
-**Fokus:** Nilai Eigen dan Diagonalisasi — Nilai/vektor eigen, multiplisitas, kriteria diagonalisasi, matriks simetris, teorema spektral berdimensi hingga, sistem diskret, dan pengantar bentuk Jordan.
+**Fokus:** Nilai eigen dan vektor eigen, polinomial karakteristik, ruang eigen dan multiplisitas, kriteria diagonalisasi, pangkat matriks, sistem dinamik diskret, matriks simetris, dan teorema spektral dalam dimensi hingga.
 
 **Level:** Menengah hingga lanjut
 
-**Prasyarat:** Matriks, determinan, polinomial, basis, dimensi, dan transformasi linear dari Buku 06–07.
+**Posisi dalam seri:** Buku kedelapan cabang Aljabar. Buku ini bergantung pada Buku 06 (determinan, invers, dan rank) dan Buku 07 (basis, dimensi, ruang null, dan transformasi linear). Buku ini menjadi tujuan lanjutan langsung bagi Buku 06 dan Buku 07, yang keduanya mengecualikan nilai eigen dari cakupannya.
 
-**Tujuan buku:** Menjelaskan bagaimana spektrum dan basis eigen menyederhanakan transformasi serta dinamika linear.
+**Prasyarat:** Operasi matriks, invers, rank, dan determinan dari Buku 06 (Bab 1 sampai Bab 10 dan Bab 13); ruang null, basis, dimensi, koordinat, dan transformasi linear dari Buku 07; polinomial, akar, dan multiplisitas dari Buku 03 Bab 7 sampai Bab 10.
 
-**Cakupan:** Nilai/vektor eigen, multiplisitas, kriteria diagonalisasi, matriks simetris, teorema spektral berdimensi hingga, sistem diskret, dan pengantar bentuk Jordan.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 6 merupakan jalur inti: nilai eigen, ruang eigen, multiplisitas, dan kriteria diagonalisasi. Bab 7 sampai Bab 9 menerapkan diagonalisasi pada konstruksi matriks, pangkat, dan sistem diskret. Bab 10 sampai Bab 14 membahas kasus khusus dan perluasan. Bab 15 merangkum interpretasi dan verifikasi.
 
-**Batas cakupan:** Tidak membahas teori spektral operator berdimensi tak hingga atau teori Jordan lengkap.
+**Tujuan buku:** Membangun kemampuan menghitung spektrum matriks, menentukan apakah matriks dapat didiagonalkan, dan memakai basis eigen untuk menyederhanakan pangkat matriks serta sistem dinamik linear.
+
+**Cakupan:** Nilai dan vektor eigen; polinomial karakteristik; ruang eigen dan multiplisitas; kriteria diagonalisasi dan konstruksi A = PDP⁻¹; pangkat matriks; sistem diskret x_{k+1} = Ax_k; matriks simetris dan ortogonalitas vektor eigen; teorema spektral dalam dimensi hingga; nilai eigen matriks segitiga dan blok; pengantar bentuk Jordan; nilai eigen atas medan real dan kompleks; verifikasi numerik.
+
+**Batas cakupan:** Tidak membahas teori spektral operator berdimensi tak hingga atau teori Jordan lengkap. Hasil kali dalam dan ortonormalitas hanya diperkenalkan seperlunya pada Bab 10 dan Bab 11.
 
 **Hasil belajar:** Menghitung polinomial karakteristik dan nilai eigen; menentukan ruang eigen dan multiplisitas; menguji diagonalisasi; menggunakan basis eigen untuk menghitung pangkat matriks; menerapkan teorema spektral pada matriks simetris real.
 
-**Pola evaluasi:** Nilai karakteristik, ruang eigen, pemeriksaan diagonalisasi, dan verifikasi A=PDP⁻¹.
+**Pola evaluasi:** Nilai karakteristik, ruang eigen, pemeriksaan diagonalisasi, dan verifikasi A = PDP⁻¹.
 
 <details>
 <summary><strong>Bab 1: Motivasi nilai eigen melalui transformasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi nilai eigen melalui transformasi” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Motivasi nilai eigen melalui transformasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Arah yang tidak berubah arah di bawah transformasi linear, serta peran skala sebagai nilai eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Motivasi nilai eigen melalui transformasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat mengenali vektor yang hanya diskalakan oleh suatu transformasi dan menjelaskan mengapa arah tersebut berguna.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi nilai eigen melalui transformasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Motivasi geometris pada R² dan R³ dengan matriks berdimensi kecil. Persamaan nilai eigen secara formal dibahas di Bab 2.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Motivasi nilai eigen melalui transformasi</strong></summary>
+<summary><strong>A. Arah yang tetap di bawah transformasi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Motivasi nilai eigen melalui transformasi” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Mengidentifikasi vektor yang arahnya tidak berubah ketika dikenai matriks A.
+- **Cakupan:** Vektor v tak nol dengan Av sejajar v; arah v dipertahankan oleh transformasi.
+- **Kedalaman:** Pemeriksaan A = [2 0; 0 3] dengan v = (1, 0) dan v = (0, 1) di R².
+- **Istilah dan definisi:** Transformasi linear mengubah banyak vektor, tetapi sebagian vektor hanya diregangkan atau dibalik.
+- **Notasi:** A menyatakan matriks transformasi; v menyatakan vektor tak nol di Rⁿ.
+- **Persamaan atau metode:** Hitung Av untuk vektor kandidat, lalu periksa apakah Av merupakan kelipatan v.
+- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan entri real.
+- **Contoh penerapan:** Untuk A = [2 0; 0 3], A(1, 0) = (2, 0) = 2(1, 0), sehingga arah (1, 0) dipertahankan.
+- **Kesalahan umum:** Menganggap setiap vektor arahnya tetap karena matriksnya memiliki entri positif.
+- **Keterkaitan:** Buku 06 Bab 3 untuk perkalian matriks dengan vektor. Bab 2 buku ini, Subbab A untuk definisi formal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Motivasi nilai eigen melalui transformasi</strong></summary>
+<summary><strong>B. Skala vektor yang tetap arah</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Motivasi nilai eigen melalui transformasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Motivasi nilai eigen melalui transformasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Motivasi nilai eigen melalui transformasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Motivasi nilai eigen melalui transformasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Motivasi nilai eigen melalui transformasi” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca faktor skala pada vektor yang hanya diregangkan oleh transformasi.
+- **Cakupan:** Jika Av = λv, maka λ menjadi faktor skala pada arah v.
+- **Kedalaman:** Untuk A = [2 1; 1 2], vektor (1, 1) diskalakan dengan faktor 3.
+- **Istilah dan definisi:** Faktor skala menentukan apakah vektor diperpanjang, dipendekkan, atau dibalik arahnya.
+- **Notasi:** λ menyatakan faktor skala; λ bernilai real pada kasus pada bab ini.
+- **Persamaan atau metode:** Hitung hasil Av, bandingkan komponennya dengan v, dan tentukan rasio yang sama.
+- **Asumsi dan batas:** Vektor dan skalar berada di bidang real.
+- **Contoh penerapan:** A(1, 1) = (3, 3) = 3(1, 1), sehingga λ = 3 untuk v = (1, 1).
+- **Kesalahan umum:** Menghitung rasio komponen pertama saja tanpa memeriksa komponen kedua.
+- **Keterkaitan:** Subbab A di bab ini untuk arah. Buku 07 Bab 5 untuk kombinasi linear vektor yang tidak sejajar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Motivasi nilai eigen melalui transformasi</strong></summary>
+<summary><strong>C. Sumbu transformasi dan vektor yang tidak tetap</strong></summary>
 
-**Brief:** Uji “Motivasi nilai eigen melalui transformasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan vektor yang tetap arah dari vektor yang berubah arah di bawah transformasi.
+- **Cakupan:** Sumbu transformasi adalah himpunan arah yang dipertahankan oleh matriks.
+- **Kedalaman:** Pemeriksaan geser A = [1 1; 0 1] pada e₁ dan (1, 1).
+- **Istilah dan definisi:** Geser horizontal mempertahankan sumbu x, tetapi mengubah arah vektor diagonal.
+- **Notasi:** e₁ dan e₂ menyatakan vektor basis standar R².
+- **Persamaan atau metode:** Bandingkan Av dengan v untuk beberapa vektor, lalu cari arah yang sejajar.
+- **Asumsi dan batas:** Transformasi geser dipandang pada bidang R².
+- **Contoh penerapan:** A e₁ = e₁, tetapi A(1, 1) = (2, 1) tidak sejajar dengan (1, 1).
+- **Kesalahan umum:** Menganggap sumbu koordinat selalu menjadi arah tetap untuk setiap matriks.
+- **Keterkaitan:** Buku 07 Bab 13 untuk transformasi linear dan contoh geser. Bab 6 buku ini untuk kebebasan arah.
+
+</details>
+
+<details>
+<summary><strong>D. Mengapa arah tetap menyederhanakan perhitungan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa arah tetap memudahkan perhitungan pangkat dan transformasi berulang.
+- **Cakupan:** Jika Av = λv, maka Aᵏv = λᵏv untuk setiap bilangan asli k.
+- **Kedalaman:** Penerapan pada A = [2 1; 1 2] dengan v = (1, 1) untuk k = 3.
+- **Istilah dan definisi:** Vektor yang cukup banyak dari arah tetap membentuk basis yang membuat perhitungan langsung.
+- **Notasi:** k menyatakan banyaknya penerapan matriks.
+- **Persamaan atau metode:** Ganti Aᵏv dengan λᵏv saat v merupakan arah tetap, lalu hitung faktor skalanya.
+- **Asumsi dan batas:** Vektor v tak nol dan λ bilangan real.
+- **Contoh penerapan:** A³(1, 1) = 3³(1, 1) = (27, 27) untuk A = [2 1; 1 2].
+- **Kesalahan umum:** Menghitung Aᵏ untuk setiap k secara manual padahal cukup mengalikan faktor skala.
+- **Keterkaitan:** Subbab B di bab ini untuk faktor skala. Bab 8 buku ini, Subbab A untuk pangkat melalui diagonalisasi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: vektor nol dan transformasi identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa vektor nol tidak dihitung sebagai vektor eigen.
+- **Cakupan:** Vektor nol memenuhi A0 = λ0 untuk setiap λ, sehingga tidak memberi informasi tentang arah.
+- **Kedalaman:** Pemeriksaan transformasi identitas I₂, yang membuat setiap vektor tak nol menjadi vektor eigen.
+- **Istilah dan definisi:** Vektor eigen harus tak nol, sedangkan nilai eigen boleh bernilai sembarang bilangan real yang sesuai.
+- **Notasi:** I menyatakan matriks identitas berordo n.
+- **Persamaan atau metode:** Periksa apakah v = 0 dikecualikan dari definisi, lalu periksa semua v tak nol untuk I.
+- **Asumsi dan batas:** Matriks berordo n × n atas bilangan real.
+- **Contoh penerapan:** I₂(1, 2) = (1, 2) = 1(1, 2), sehingga setiap vektor tak nol adalah vektor eigen dengan λ = 1.
+- **Kesalahan umum:** Menyatakan vektor nol sebagai vektor eigen dengan λ = 0 karena hasilnya juga nol.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi arah. Bab 2 buku ini, Subbab B untuk syarat vektor tak nol.
 
 </details>
 
@@ -10338,44 +10392,94 @@
 <details>
 <summary><strong>Bab 2: Persamaan nilai eigen dan vektor eigen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan nilai eigen dan vektor eigen” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan nilai eigen dan vektor eigen” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Definisi formal nilai eigen dan vektor eigen melalui persamaan Av = λv, serta penulisannya sebagai sistem homogen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan nilai eigen dan vektor eigen” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu skalar dan vektor memenuhi persamaan nilai eigen, dan menulis syaratnya sebagai sistem homogen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan nilai eigen dan vektor eigen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Persamaan nilai eigen pada matriks persegi atas bilangan real. Polinomial karakteristik sebagai alat perhitungan dibahas di Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Persamaan nilai eigen dan vektor eigen</strong></summary>
+<summary><strong>A. Definisi nilai dan vektor eigen</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Persamaan nilai eigen dan vektor eigen” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menyatakan definisi nilai eigen λ dan vektor eigen v untuk matriks persegi A.
+- **Cakupan:** λ adalah nilai eigen A jika ada v ≠ 0 dengan Av = λv; v disebut vektor eigen yang bersesuaian dengan λ.
+- **Kedalaman:** Pemeriksaan (1, 1) sebagai vektor eigen A = [2 1; 1 2] dengan λ = 3.
+- **Istilah dan definisi:** Definisi ini menuntut dua hal: vektor v tak nol dan Av sama dengan kelipatan λ dari v.
+- **Notasi:** A ∈ Rⁿˣⁿ menyatakan matriks persegi; λ ∈ R dan v ∈ Rⁿ.
+- **Persamaan atau metode:** Substitusi v dan λ ke Av = λv, lalu periksa kesamaan setiap komponen.
+- **Asumsi dan batas:** Matriks A berordo n × n dengan entri real.
+- **Contoh penerapan:** A(1, 1) = (3, 3) = 3(1, 1), sehingga 3 adalah nilai eigen dan (1, 1) adalah vektor eigen.
+- **Kesalahan umum:** Menganggap λ eigen dari A cukup dengan melihat satu komponen Av yang sama dengan λv.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk faktor skala. Buku 07 Bab 6 untuk kebebasan vektor.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Persamaan nilai eigen dan vektor eigen</strong></summary>
+<summary><strong>B. Syarat vektor eigen tidak nol</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Persamaan nilai eigen dan vektor eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Persamaan nilai eigen dan vektor eigen</strong></summary>
-
-**Brief:** Susun alur metode untuk “Persamaan nilai eigen dan vektor eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Persamaan nilai eigen dan vektor eigen</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Persamaan nilai eigen dan vektor eigen” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa vektor eigen harus tak nol dan menerapkan syarat tersebut.
+- **Cakupan:** Vektor nol memenuhi Av = λ0 untuk setiap λ, sehingga syarat v ≠ 0 wajib dinyatakan.
+- **Kedalaman:** Untuk A = [1 0; 0 2], vektor (0, 0) tidak dihitung, sedangkan (1, 0) dan (0, 1) dihitung.
+- **Istilah dan definisi:** Setiap kelipatan nonnol dari vektor eigen juga merupakan vektor eigen dengan nilai eigen yang sama.
+- **Notasi:** v ≠ 0 menyatakan vektor tak nol.
+- **Persamaan atau metode:** Setelah memperoleh kandidat v, cek bahwa v tidak nol sebelum menyatakannya sebagai vektor eigen.
+- **Asumsi dan batas:** Pembahasan tetap pada ruang R^n dengan operasi standar.
+- **Contoh penerapan:** Jika v = (1, 1) adalah vektor eigen, maka 2v = (2, 2) juga vektor eigen dengan nilai eigen yang sama.
+- **Kesalahan umum:** Menyebut vektor nol sebagai vektor eigen karena persamaan Av = λv tetap benar.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 1 buku ini, Subbab E untuk kasus vektor nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Persamaan nilai eigen dan vektor eigen</strong></summary>
+<summary><strong>C. Penulisan sebagai sistem homogen</strong></summary>
 
-**Brief:** Uji “Persamaan nilai eigen dan vektor eigen” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengubah persamaan Av = λv menjadi sistem homogen (A − λI)v = 0.
+- **Cakupan:** Av = λv setara dengan (A − λI)v = 0 karena λv = λIv.
+- **Kedalaman:** Penulisan untuk A = [2 1; 1 2] dengan λ = 1 menghasilkan matriks A − I = [1 1; 1 1].
+- **Istilah dan definisi:** Sistem homogen ini memiliki solusi tak nol jika dan hanya jika A − λI tidak invertibel.
+- **Notasi:** I menyatakan matriks identitas berordo sama dengan A.
+- **Persamaan atau metode:** Kurangkan λ dari diagonal A, lalu selesaikan sistem homogen yang dihasilkan.
+- **Asumsi dan batas:** λ dipilih dari bilangan real yang diuji.
+- **Contoh penerapan:** A − I = [1 1; 1 1] memiliki solusi tak nol (1, −1), sehingga λ = 1 adalah nilai eigen dengan v = (1, −1).
+- **Kesalahan umum:** Mengurangi λ hanya dari satu entri diagonal, sehingga matriks yang diperoleh salah.
+- **Keterkaitan:** Buku 05 Bab 11 untuk sistem homogen. Buku 06 Bab 7 untuk invers sebagai syarat invertibilitas.
+
+</details>
+
+<details>
+<summary><strong>D. Nilai eigen sebagai syarat solusi tak nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa λ adalah nilai eigen jika dan hanya jika sistem (A − λI)v = 0 memiliki solusi tak nol.
+- **Cakupan:** λ nilai eigen A ⇔ ker(A − λI) ≠ {0} ⇔ det(A − λI) = 0.
+- **Kedalaman:** Pemeriksaan λ = 2 untuk A = [2 1; 1 2] dengan A − 2I = [0 1; 1 0] yang invertibel.
+- **Istilah dan definisi:** Kebalikan dari solusi tak nol adalah matriks invertibel, sehingga hanya solusi nol yang tersisa.
+- **Notasi:** ker(B) menyatakan himpunan solusi Bv = 0.
+- **Persamaan atau metode:** Hitung rank A − λI; jika rank kurang dari n, maka terdapat solusi tak nol.
+- **Asumsi dan batas:** A berordo n × n atas bilangan real.
+- **Contoh penerapan:** A − 2I = [0 1; 1 0] memiliki rank 2, sehingga 2 bukan nilai eigen A.
+- **Kesalahan umum:** Menganggap λ adalah nilai eigen hanya karena A − λI memiliki satu entri nol.
+- **Keterkaitan:** Buku 06 Bab 9 untuk rank matriks. Bab 3 buku ini, Subbab D untuk determinan sebagai uji.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: matriks nol dan matriks identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali nilai eigen dan vektor eigen pada matriks nol dan matriks identitas.
+- **Cakupan:** Untuk matriks nol 2×2, λ = 0 adalah satu-satunya nilai eigen dan setiap v tak nol adalah vektor eigen.
+- **Kedalaman:** Pemeriksaan I₂ dengan λ = 1 dan 0 sebagai nilai eigen matriks nol.
+- **Istilah dan definisi:** Matriks skalar cI memiliki satu nilai eigen c dengan semua vektor tak nol sebagai vektor eigen.
+- **Notasi:** 0 menyatakan matriks nol dan I menyatakan matriks identitas.
+- **Persamaan atau metode:** Bandingkan A − λI dengan matriks nol atau identitas, lalu tentukan ruang solusinya.
+- **Asumsi dan batas:** Matriks yang diuji berukuran sama dengan vektor.
+- **Contoh penerapan:** Untuk A = 0, Av = 0 = 0v; untuk A = I₂, Iv = v = 1v.
+- **Kesalahan umum:** Menganggap matriks skalar memiliki beberapa nilai eigen yang berbeda.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Buku 06 Bab 5 untuk matriks identitas dan elemen netral.
 
 </details>
 
@@ -10384,44 +10488,94 @@
 <details>
 <summary><strong>Bab 3: Polinomial karakteristik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial karakteristik” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial karakteristik”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Polinomial karakteristik det(A − λI) sebagai alat untuk menghitung seluruh nilai eigen matriks berordo kecil.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial karakteristik”.
+**Capaian bab:** Pembaca dapat menyusun dan memfaktorkan polinomial karakteristik matriks 2×2 dan 3×3, lalu membaca nilai eigen dari akarnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial karakteristik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Polinomial karakteristik untuk matriks berordo 2 dan 3 dengan entri real. Ruang eigen dan multiplisitasnya dibahas di Bab 4 dan Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Polinomial karakteristik</strong></summary>
+<summary><strong>A. Definisi polinomial karakteristik</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Polinomial karakteristik” dalam Nilai Eigen dan Diagonalisasi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Menyatakan polinomial karakteristik p_A(λ) = det(A − λI).
+- **Cakupan:** p_A(λ) adalah determinan matriks A − λI, berupa polinomial berderajat n dalam λ.
+- **Kedalaman:** Penyusunan p_A(λ) untuk A = [2 1; 1 2] sebagai determinan (2 − λ)² − 1.
+- **Istilah dan definisi:** Polinomial karakteristik menggabungkan syarat det(A − λI) = 0 menjadi satu persamaan polinomial.
+- **Notasi:** p_A(λ) menyatakan polinomial karakteristik A; λ adalah variabel.
+- **Persamaan atau metode:** Kurangkan λ dari diagonal A, lalu hitung determinannya dengan rumus Buku 06 Bab 10.
+- **Asumsi dan batas:** A adalah matriks persegi dengan entri real.
+- **Contoh penerapan:** p_A(λ) = (2 − λ)(2 − λ) − 1·1 = λ² − 4λ + 3 untuk A = [2 1; 1 2].
+- **Kesalahan umum:** Menghitung det(A + λI) alih-alih det(A − λI), sehingga tanda nilai eigen terbalik.
+- **Keterkaitan:** Buku 06 Bab 10 untuk determinan 2×2. Buku 03 Bab 1 untuk derajat polinomial.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Polinomial karakteristik</strong></summary>
+<summary><strong>B. Polinomial karakteristik matriks 2×2</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial karakteristik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Polinomial karakteristik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Polinomial karakteristik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Polinomial karakteristik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Polinomial karakteristik” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung polinomial karakteristik matriks 2×2 dengan rumus λ² − (tr A)λ + det A.
+- **Cakupan:** Untuk A = [a b; c d], p_A(λ) = λ² − (a + d)λ + (ad − bc).
+- **Kedalaman:** Penerapan rumus pada A = [2 1; 1 2] menghasilkan λ² − 4λ + 3.
+- **Istilah dan definisi:** Koefisien λ adalah negatif jejak matriks, dan konstanta adalah determinan matriks.
+- **Notasi:** tr A = a + d menyatakan jejak matriks.
+- **Persamaan atau metode:** Hitung jejak dan determinan A, lalu susun polinomial kuadrat dengan rumus tersebut.
+- **Asumsi dan batas:** Matriks A berordo 2 × 2 dengan entri real.
+- **Contoh penerapan:** Untuk A = [4 2; 1 3], tr A = 7 dan det A = 10, sehingga p_A(λ) = λ² − 7λ + 10 = (λ − 2)(λ − 5).
+- **Kesalahan umum:** Menulis koefisien λ sebagai jumlah entri diagonal tanpa tanda negatif.
+- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk syarat determinan nol. Bab 4 buku ini, Subbab A untuk ruang eigen.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Polinomial karakteristik</strong></summary>
+<summary><strong>C. Polinomial karakteristik matriks 3×3</strong></summary>
 
-**Brief:** Uji “Polinomial karakteristik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung polinomial karakteristik matriks 3×3 dengan ekspansi determinan.
+- **Cakupan:** Untuk matriks segitiga atas atau bawah, p_A(λ) = (a₁₁ − λ)(a₂₂ − λ)(a₃₃ − λ).
+- **Kedalaman:** Penerapan pada A = [2 0 0; 1 3 0; 0 0 3] menghasilkan (2 − λ)(3 − λ)².
+- **Istilah dan definisi:** Untuk matriks umum, determinan 3×3 diekspansi menurut baris pertama atau dengan aturan Sarrus.
+- **Notasi:** a_{ij} menyatakan entri baris ke-i dan kolom ke-j matriks A.
+- **Persamaan atau metode:** Kurangkan λ dari diagonal, lalu hitung determinan 3×3 dengan ekspansi kofaktor.
+- **Asumsi dan batas:** Matriks A berordo 3 × 3 atas bilangan real.
+- **Contoh penerapan:** Untuk A tersebut, nilai eigen adalah 2 dan 3, dengan 3 muncul dua kali pada polinomial.
+- **Kesalahan umum:** Menjumlahkan entri diagonal sebagai pengganti determinan 3×3 pada matriks umum.
+- **Keterkaitan:** Buku 06 Bab 10 untuk aturan Sarrus. Buku 06 Bab 12 untuk ekspansi kofaktor.
+
+</details>
+
+<details>
+<summary><strong>D. Akar polinomial karakteristik sebagai nilai eigen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa akar real dari polinomial karakteristik tepat merupakan nilai eigen.
+- **Cakupan:** λ adalah nilai eigen A jika dan hanya jika p_A(λ) = 0.
+- **Kedalaman:** Pembacaan akar λ = 1 dan λ = 3 dari p_A(λ) = (λ − 1)(λ − 3).
+- **Istilah dan definisi:** Akar polinomial karakteristik diperoleh dengan pemfaktoran atau rumus kuadrat.
+- **Notasi:** Akar real p_A(λ) = 0 dinyatakan sebagai himpunan σ(A) ⊆ R.
+- **Persamaan atau metode:** Faktorkan p_A(λ), lalu tulis setiap akar sebagai nilai eigen.
+- **Asumsi dan batas:** Akar yang dibahas adalah akar real.
+- **Contoh penerapan:** p_A(λ) = λ² − 4λ + 3 = (λ − 1)(λ − 3), sehingga σ(A) = {1, 3}.
+- **Kesalahan umum:** Menganggap setiap akar p_A(λ) adalah vektor eigen, bukan nilai eigen.
+- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk syarat solusi tak nol. Buku 03 Bab 8 untuk akar polinomial dan multiplisitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: matriks nilpoten dan akar ganda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membaca polinomial karakteristik pada matriks dengan akar ganda.
+- **Cakupan:** Untuk A = [0 1; 0 0], p_A(λ) = λ², sehingga λ = 0 adalah akar berganda dua.
+- **Kedalaman:** Pemeriksaan matriks nilpoten 2×2 sebagai contoh akar ganda yang belum tentu memberi dua vektor eigen bebas.
+- **Istilah dan definisi:** Akar ganda menghasilkan satu nilai eigen dengan multiplisitas lebih dari satu.
+- **Notasi:** Multiplisitas akar λ₀ adalah pangkat tertinggi (λ − λ₀) yang membagi p_A(λ).
+- **Persamaan atau metode:** Faktorkan p_A(λ) dan hitung pangkat tertinggi setiap faktor linear.
+- **Asumsi dan batas:** Matriks yang diuji adalah matriks nilpoten berordo 2.
+- **Contoh penerapan:** p_A(λ) = λ² dengan A ≠ 0 berarti λ = 0 memiliki multiplisitas 2.
+- **Kesalahan umum:** Menyimpulkan bahwa akar ganda selalu memberi dua vektor eigen yang bebas linear.
+- **Keterkaitan:** Subbab D di bab ini untuk akar sebagai nilai eigen. Bab 5 buku ini, Subbab A untuk multiplisitas aljabar.
 
 </details>
 
@@ -10430,44 +10584,94 @@
 <details>
 <summary><strong>Bab 4: Ruang eigen dan multiplisitas geometrik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang eigen dan multiplisitas geometrik” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Ruang eigen dan multiplisitas geometrik” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Ruang eigen sebagai himpunan semua vektor eigen bersama vektor nol untuk satu nilai eigen, serta dimensinya sebagai multiplisitas geometrik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Ruang eigen dan multiplisitas geometrik” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat menentukan basis ruang eigen untuk setiap nilai eigen dan menghitung multiplisitas geometriknya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ruang eigen dan multiplisitas geometrik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ruang eigen pada matriks berordo kecil dengan nilai eigen real. Perbandingan dengan multiplisitas aljabar dibahas di Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ruang eigen dan multiplisitas geometrik</strong></summary>
+<summary><strong>A. Definisi ruang eigen</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Ruang eigen dan multiplisitas geometrik” dalam Nilai Eigen dan Diagonalisasi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menyatakan ruang eigen E_λ sebagai himpunan semua vektor v dengan Av = λv.
+- **Cakupan:** E_λ = {v ∈ Rⁿ : Av = λv} = N(A − λI), termasuk vektor nol.
+- **Kedalaman:** Pemeriksaan E₃ untuk A = [2 1; 1 2] sebagai himpunan kelipatan (1, 1).
+- **Istilah dan definisi:** Ruang eigen adalah subruang Rⁿ karena merupakan ruang null A − λI.
+- **Notasi:** E_λ menyatakan ruang eigen untuk nilai eigen λ; N(B) menyatakan ruang null B.
+- **Persamaan atau metode:** Tulis A − λI, lalu selesaikan sistem homogen (A − λI)v = 0 untuk memperoleh E_λ.
+- **Asumsi dan batas:** λ adalah nilai eigen matriks A berordo n × n.
+- **Contoh penerapan:** E₃ = N([−1 1; 1 −1]) = span{(1, 1)} untuk A = [2 1; 1 2].
+- **Kesalahan umum:** Menganggap ruang eigen hanya berisi vektor tak nol, sehingga lupa menyertakan vektor nol.
+- **Keterkaitan:** Buku 07 Bab 4 untuk subruang. Buku 07 Bab 10 untuk ruang null matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ruang eigen dan multiplisitas geometrik</strong></summary>
+<summary><strong>B. Menentukan basis ruang eigen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang eigen dan multiplisitas geometrik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ruang eigen dan multiplisitas geometrik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ruang eigen dan multiplisitas geometrik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ruang eigen dan multiplisitas geometrik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ruang eigen dan multiplisitas geometrik” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan basis ruang eigen dengan menyelesaikan (A − λI)v = 0 lewat reduksi baris.
+- **Cakupan:** Setiap variabel bebas menghasilkan satu vektor basis pada E_λ.
+- **Kedalaman:** Basis E₁ untuk A = [2 1; 1 2] adalah {(1, −1)}.
+- **Istilah dan definisi:** Reduksi A − λI ke bentuk eselon, lalu baca kolom bebas dan tulis solusi umumnya.
+- **Notasi:** Basis E_λ dinyatakan sebagai himpunan vektor yang bebas linear dan merentang E_λ.
+- **Persamaan atau metode:** Hitung A − λI, reduksi, lalu atur setiap variabel bebas menjadi 1 secara bergantian.
+- **Asumsi dan batas:** Matriks A berordo n × n dengan nilai eigen λ yang sudah diketahui.
+- **Contoh penerapan:** A − I = [1 1; 1 1] memberi x + y = 0, sehingga E₁ = span{(−1, 1)} atau span{(1, −1)}.
+- **Kesalahan umum:** Memakai nilai eigen yang salah dalam A − λI, sehingga basis yang diperoleh tidak sesuai.
+- **Keterkaitan:** Buku 05 Bab 7 untuk bentuk eselon. Buku 07 Bab 7 untuk basis sebagai himpunan bebas linear merentang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ruang eigen dan multiplisitas geometrik</strong></summary>
+<summary><strong>C. Multiplisitas geometrik sebagai dimensi</strong></summary>
 
-**Brief:** Uji “Ruang eigen dan multiplisitas geometrik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan multiplisitas geometrik nilai eigen sebagai dimensi ruang eigennya.
+- **Cakupan:** mg(λ) = dim E_λ = n − rank(A − λI) untuk matriks A berordo n × n.
+- **Kedalaman:** Untuk A = [2 1; 1 2], mg(1) = 1 dan mg(3) = 1.
+- **Istilah dan definisi:** Dimensi ruang eigen menghitung banyaknya vektor eigen bebas linear untuk nilai eigen tersebut.
+- **Notasi:** mg(λ) menyatakan multiplisitas geometrik λ.
+- **Persamaan atau metode:** Hitung rank A − λI dengan reduksi, lalu gunakan rumus n − rank.
+- **Asumsi dan batas:** Nilai eigen λ sudah diketahui dan matriks berordo n.
+- **Contoh penerapan:** Untuk A = I₂ dan λ = 1, rank(I₂ − I₂) = 0, sehingga mg(1) = 2.
+- **Kesalahan umum:** Menganggap mg(λ) selalu bernilai satu untuk setiap nilai eigen.
+- **Keterkaitan:** Buku 06 Bab 9 untuk rank matriks. Buku 07 Bab 8 untuk dimensi.
+
+</details>
+
+<details>
+<summary><strong>D. Ruang eigen sebagai subruang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggunakan uji subruang untuk memeriksa bahwa ruang eigen tertutup terhadap penjumlahan dan skalar.
+- **Cakupan:** Jika u, v ∈ E_λ dan c ∈ R, maka A(u + v) = λ(u + v) dan A(cv) = λ(cv).
+- **Kedalaman:** Pemeriksaan jumlah dua vektor pada E₁ untuk A = [2 1; 1 2].
+- **Istilah dan definisi:** Gabungan dua ruang eigen berbeda tidak perlu menjadi subruang, tetapi setiap ruang eigen sendiri adalah subruang.
+- **Notasi:** u, v menyatakan vektor di E_λ.
+- **Persamaan atau metode:** Periksa vektor nol, penjumlahan, dan perkalian skalar sesuai uji subruang.
+- **Asumsi dan batas:** Ruang eigen dibentuk untuk matriks dan nilai eigen yang sama.
+- **Contoh penerapan:** Untuk u = (1, −1) dan v = (2, −2) di E₁, u + v = (3, −3) juga berada di E₁.
+- **Kesalahan umum:** Menganggap gabungan E₁ dan E₃ juga ruang eigen untuk A.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk definisi ruang eigen. Buku 07 Bab 4 untuk uji subruang.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nilai yang bukan nilai eigen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ruang eigen untuk nilai yang bukan nilai eigen hanya memuat vektor nol.
+- **Cakupan:** Jika λ bukan nilai eigen, maka E_λ = {0}.
+- **Kedalaman:** Pemeriksaan E₅ untuk A = [2 1; 1 2] yang hanya memuat vektor nol.
+- **Istilah dan definisi:** Matriks A − λI invertibel untuk λ bukan nilai eigen, sehingga satu-satunya solusi adalah nol.
+- **Notasi:** {0} menyatakan ruang nol dengan dimensi nol.
+- **Persamaan atau metode:** Hitung rank A − λI; jika rank sama dengan n, maka E_λ = {0}.
+- **Asumsi dan batas:** Nilai λ yang diuji tidak berada dalam himpunan nilai eigen A.
+- **Contoh penerapan:** A − 5I = [−3 1; 1 −3] memiliki rank 2, sehingga E₅ = {(0, 0)}.
+- **Kesalahan umum:** Menyatakan E_λ kosong untuk nilai bukan eigen, padahal ruang eigen selalu memuat vektor nol.
+- **Keterkaitan:** Subbab C di bab ini untuk dimensi nol. Buku 07 Bab 8 untuk dimensi ruang nol.
 
 </details>
 
@@ -10476,44 +10680,94 @@
 <details>
 <summary><strong>Bab 5: Multiplisitas aljabar dan perbandingannya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Multiplisitas aljabar dan perbandingannya” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Multiplisitas aljabar dan perbandingannya”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Multiplisitas aljabar sebagai pangkat akar dalam polinomial karakteristik, dan perbandingannya dengan multiplisitas geometrik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Multiplisitas aljabar dan perbandingannya”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menghitung multiplisitas aljabar dan geometrik, lalu menyatakan hubungan keduanya pada contoh matriks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Multiplisitas aljabar dan perbandingannya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Multiplisitas pada matriks berordo kecil dengan akar real. Kriteria diagonalisasi lengkap dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Multiplisitas aljabar dan perbandingannya</strong></summary>
+<summary><strong>A. Definisi multiplisitas aljabar</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Multiplisitas aljabar dan perbandingannya” dalam Nilai Eigen dan Diagonalisasi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan multiplisitas aljabar am(λ) sebagai pangkat faktor (λ − λ₀) dalam p_A(λ).
+- **Cakupan:** am(λ₀) = k jika p_A(λ) = (λ − λ₀)ᵏ q(λ) dengan q(λ₀) ≠ 0.
+- **Kedalaman:** Pembacaan am(1) = 1 dan am(3) = 1 untuk A = [2 1; 1 2].
+- **Istilah dan definisi:** Jumlah multiplisitas aljabar semua nilai eigen real sama dengan derajat p_A(λ) bila semua akarnya real.
+- **Notasi:** am(λ) menyatakan multiplisitas aljabar nilai eigen λ.
+- **Persamaan atau metode:** Faktorkan p_A(λ) sepenuhnya, lalu hitung pangkat setiap faktor linear.
+- **Asumsi dan batas:** A berordo n × n dengan akar karakteristik real.
+- **Contoh penerapan:** Untuk p_A(λ) = (λ − 2)(λ − 3)², am(2) = 1 dan am(3) = 2.
+- **Kesalahan umum:** Menghitung jumlah faktor, bukan pangkatnya, sebagai multiplisitas aljabar.
+- **Keterkaitan:** Bab 3 buku ini, Subbab D untuk akar polinomial. Buku 03 Bab 8 untuk multiplisitas akar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Multiplisitas aljabar dan perbandingannya</strong></summary>
+<summary><strong>B. Hubungan multiplisitas geometrik dan aljabar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Multiplisitas aljabar dan perbandingannya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Multiplisitas aljabar dan perbandingannya</strong></summary>
-
-**Brief:** Susun alur metode untuk “Multiplisitas aljabar dan perbandingannya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Multiplisitas aljabar dan perbandingannya</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Multiplisitas aljabar dan perbandingannya” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan dan menerapkan ketaksamaan 1 ≤ mg(λ) ≤ am(λ) untuk setiap nilai eigen.
+- **Cakupan:** mg(λ) ≤ am(λ) untuk setiap nilai eigen λ dari matriks persegi.
+- **Kedalaman:** Pemeriksaan pada A = [2 1; 1 2] dengan mg(1) = am(1) = 1.
+- **Istilah dan definisi:** Ruang eigen tidak dapat memiliki dimensi lebih besar daripada banyaknya kemunculan akar dalam polinomial karakteristik.
+- **Notasi:** mg(λ) menyatakan multiplisitas geometrik dan am(λ) multiplisitas aljabar.
+- **Persamaan atau metode:** Hitung mg(λ) dari rank A − λI, lalu bandingkan dengan am(λ) dari faktorisasi p_A(λ).
+- **Asumsi dan batas:** Nilai eigen λ berada dalam bidang real.
+- **Contoh penerapan:** Untuk A = [0 1; 0 0], am(0) = 2 tetapi mg(0) = 1, sehingga mg < am.
+- **Kesalahan umum:** Menganggap mg(λ) selalu sama dengan am(λ) untuk setiap matriks.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 4 buku ini, Subbab C untuk multiplisitas geometrik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Multiplisitas aljabar dan perbandingannya</strong></summary>
+<summary><strong>C. Contoh akar ganda dengan ruang eigen penuh</strong></summary>
 
-**Brief:** Uji “Multiplisitas aljabar dan perbandingannya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung akar ganda yang memiliki ruang eigen dengan dimensi sama dengan multiplisitas aljabar.
+- **Cakupan:** Jika A = λ₀I dan ordonya n, maka am(λ₀) = mg(λ₀) = n.
+- **Kedalaman:** Pemeriksaan A = 2I₂ dengan λ = 2 yang memiliki am = 2 dan mg = 2.
+- **Istilah dan definisi:** Matriks skalar memberi kesamaan penuh antara multiplisitas aljabar dan geometrik.
+- **Notasi:** λ₀ menyatakan nilai skalar yang dikalikan identitas.
+- **Persamaan atau metode:** Faktorkan p_A(λ) = (2 − λ)², lalu hitung rank A − 2I untuk mendapatkan dimensi E₂.
+- **Asumsi dan batas:** Matriks A berordo 2 × 2 dengan satu nilai eigen berganda.
+- **Contoh penerapan:** A − 2I = 0 memiliki rank 0, sehingga mg(2) = 2 = am(2).
+- **Kesalahan umum:** Menganggap setiap akar ganda selalu memiliki ruang eigen berdimensi satu.
+- **Keterkaitan:** Subbab B di bab ini untuk hubungan kedua multiplisitas. Bab 6 buku ini, Subbab C untuk kriteria diagonalisasi.
+
+</details>
+
+<details>
+<summary><strong>D. Akibat untuk diagonalisasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa jumlah dimensi ruang eigen harus mencapai n agar matriks dapat didiagonalkan.
+- **Cakupan:** Jika jumlah mg(λ) atas semua nilai eigen sama dengan n, maka diperoleh n vektor eigen bebas linear.
+- **Kedalaman:** Pemeriksaan pada A = [0 1; 0 0] yang hanya memiliki satu vektor eigen bebas, sehingga tidak dapat didiagonalkan.
+- **Istilah dan definisi:** Syarat mg(λ) = am(λ) untuk setiap λ menjadi inti kriteria diagonalisasi.
+- **Notasi:** Σ mg(λ) menyatakan jumlah dimensi semua ruang eigen.
+- **Persamaan atau metode:** Hitung am dan mg untuk setiap nilai eigen, lalu jumlahkan mg dan bandingkan dengan n.
+- **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real.
+- **Contoh penerapan:** Untuk A = [0 1; 0 0], Σ mg = 1 < 2 = n, sehingga A tidak dapat didiagonalkan.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap matriks dengan akar real dapat didiagonalkan.
+- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk kriteria n vektor eigen bebas. Bab 5 buku ini, Subbab B untuk ketaksamaan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar ganda tanpa ruang eigen penuh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus akar ganda yang ruang eigennya lebih kecil daripada multiplisitas aljabarnya.
+- **Cakupan:** Pada matriks A = [1 1; 0 1], λ = 1 memiliki am = 2 tetapi mg = 1.
+- **Kedalaman:** Pemeriksaan A − I = [0 1; 0 0] yang memiliki rank 1 dan ruang eigen berdimensi satu.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa diagonalisasi dapat gagal walaupun nilai eigen bernilai real.
+- **Notasi:** A − I menyatakan matriks dengan λ = 1 dikurangkan dari diagonal.
+- **Persamaan atau metode:** Bandingkan am dan mg, lalu tentukan apakah jumlah vektor eigen bebas mencapai n.
+- **Asumsi dan batas:** Matriks berordo 2 × 2 atas bilangan real.
+- **Contoh penerapan:** E₁ = span{(1, 0)} untuk A = [1 1; 0 1], sehingga hanya satu vektor eigen bebas.
+- **Kesalahan umum:** Menganggap akar ganda selalu diikuti oleh dimensi ruang eigen yang sama dengan multiplisitasnya.
+- **Keterkaitan:** Subbab C di bab ini untuk kasus penuh. Bab 13 buku ini, Subbab A untuk contoh matriks defektif.
 
 </details>
 
@@ -10522,44 +10776,94 @@
 <details>
 <summary><strong>Bab 6: Kriteria diagonalisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria diagonalisasi” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Kriteria diagonalisasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Definisi matriks yang dapat didiagonalkan dan kriteria berbasis jumlah vektor eigen yang bebas linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Kriteria diagonalisasi” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat memutuskan apakah suatu matriks dapat didiagonalkan dengan memeriksa multiplisitas dan dimensi ruang eigen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria diagonalisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kriteria untuk matriks berordo kecil dengan nilai eigen real. Pembentukan matriks P dan D diuraikan di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kriteria diagonalisasi</strong></summary>
+<summary><strong>A. Definisi matriks yang dapat didiagonalkan</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Kriteria diagonalisasi” dalam Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menyatakan definisi matriks yang dapat didiagonalkan melalui A = PDP⁻¹.
+- **Cakupan:** A dapat didiagonalkan jika ada matriks invertibel P dan matriks diagonal D dengan A = PDP⁻¹.
+- **Kedalaman:** Pemeriksaan A = [2 1; 1 2] dengan P = [1 1; 1 −1] dan D = diag(3, 1).
+- **Istilah dan definisi:** Diagonalisasi mengubah A menjadi bentuk diagonal melalui perubahan basis.
+- **Notasi:** P menyatakan matriks basis vektor eigen, dan D menyatakan matriks diagonal nilai eigen.
+- **Persamaan atau metode:** Susun P dari vektor eigen bebas, lalu periksa apakah AP = PD.
+- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan entri real.
+- **Contoh penerapan:** AP = [3 1; 3 −1] = PD, sehingga A = PDP⁻¹ dengan P invertibel.
+- **Kesalahan umum:** Menganggap setiap matriks yang memiliki nilai eigen real dapat didiagonalkan.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk menyusun P. Buku 06 Bab 6 untuk matriks elementer dan Bab 7 untuk invers.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kriteria diagonalisasi</strong></summary>
+<summary><strong>B. Kriteria n vektor eigen bebas linear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kriteria diagonalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kriteria diagonalisasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kriteria diagonalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kriteria diagonalisasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kriteria diagonalisasi” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa A dapat didiagonalkan jika dan hanya jika Rⁿ memiliki basis dari vektor eigen A.
+- **Cakupan:** A dapat didiagonalkan ⇔ terdapat n vektor eigen yang bebas linear.
+- **Kedalaman:** Untuk A = [2 1; 1 2], vektor (1, 1) dan (1, −1) membentuk basis R² dari vektor eigen.
+- **Istilah dan definisi:** Vektor eigen dari nilai eigen berbeda selalu bebas linear, sehingga n nilai eigen berbeda cukup untuk n vektor eigen.
+- **Notasi:** n menyatakan ordo matriks A.
+- **Persamaan atau metode:** Kumpulkan vektor eigen dari setiap nilai eigen, lalu periksa kebebasan linear gabungannya.
+- **Asumsi dan batas:** Matriks A berordo n dan ruang vektor yang diamati adalah Rⁿ.
+- **Contoh penerapan:** Karena (1, 1) dan (1, −1) bebas linear dan membentuk basis R², A dapat didiagonalkan.
+- **Kesalahan umum:** Menghitung hanya satu vektor eigen per nilai eigen dan menyatakannya cukup.
+- **Keterkaitan:** Buku 07 Bab 7 untuk basis. Bab 4 buku ini, Subbab B untuk basis ruang eigen.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kriteria diagonalisasi</strong></summary>
+<summary><strong>C. Kriteria multiplisitas dan dimensi ruang eigen</strong></summary>
 
-**Brief:** Uji “Kriteria diagonalisasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan kriteria dengan membandingkan multiplisitas geometrik dan aljabar untuk setiap nilai eigen.
+- **Cakupan:** A dapat didiagonalkan ⇔ mg(λ) = am(λ) untuk setiap nilai eigen λ, dan p_A terfaktor sepenuhnya atas R.
+- **Kedalaman:** Untuk A = [2 1; 1 2], mg(1) = am(1) = 1 dan mg(3) = am(3) = 1.
+- **Istilah dan definisi:** Jika jumlah semua mg(λ) sama dengan n, maka diperoleh n vektor eigen bebas linear.
+- **Notasi:** mg(λ) dan am(λ) menyatakan dimensi ruang eigen dan pangkat akar karakteristik.
+- **Persamaan atau metode:** Hitung am dari faktorisasi p_A, lalu hitung mg dari rank A − λI dan bandingkan.
+- **Asumsi dan batas:** Polinomial karakteristik terfaktor sempurna atas bilangan real.
+- **Contoh penerapan:** Untuk A = diag(2, 2, 3), mg(2) = 2 = am(2) dan mg(3) = 1 = am(3), sehingga A dapat didiagonalkan.
+- **Kesalahan umum:** Membandingkan jumlah nilai eigen berbeda dengan n, bukan jumlah multiplisitas.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk hubungan kedua multiplisitas. Bab 4 buku ini, Subbab C untuk mg.
+
+</details>
+
+<details>
+<summary><strong>D. Menguji diagonalisasi pada matriks 3×3</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menguji apakah matriks 3×3 dapat didiagonalkan dengan langkah sistematis.
+- **Cakupan:** Urutannya: hitung p_A, tentukan nilai eigen dan am, hitung mg, lalu bandingkan mg dengan am.
+- **Kedalaman:** Pemeriksaan A = [2 0 0; 0 2 0; 0 0 3] dengan nilai eigen 2 dan 3.
+- **Istilah dan definisi:** Matriks diagonal sudah dalam bentuk D, sehingga setiap matriks diagonal dapat didiagonalkan dengan P = I.
+- **Notasi:** p_A menyatakan polinomial karakteristik dan σ(A) himpunan nilai eigen.
+- **Persamaan atau metode:** Pilih nilai eigen, hitung rank A − λI, lalu cek jumlah mg terhadap n = 3.
+- **Asumsi dan batas:** Matriks A berordo 3 × 3 atas bilangan real.
+- **Contoh penerapan:** p_A = (2 − λ)²(3 − λ); rank(A − 2I) = 1 memberi mg(2) = 2, dan mg(3) = 1; jumlahnya 3 = n.
+- **Kesalahan umum:** Menguji diagonalisasi hanya dengan memeriksa apakah p_A memiliki tiga akar berbeda.
+- **Keterkaitan:** Bab 3 buku ini, Subbab C untuk polinomial 3×3. Buku 06 Bab 9 untuk rank matriks.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: matriks defektif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali matriks defektif yang tidak dapat didiagonalkan walaupun nilai eigennya real.
+- **Cakupan:** Matriks defektif memiliki nilai eigen dengan mg(λ) < am(λ) untuk paling sedikit satu λ.
+- **Kedalaman:** Pemeriksaan A = [1 1; 0 1] yang memiliki λ = 1 dengan am = 2 dan mg = 1.
+- **Istilah dan definisi:** Matriks defektif tidak memiliki basis dari vektor eigen, walaupun polinomial karakteristiknya terfaktor.
+- **Notasi:** Matriks defektif dinyatakan dengan syarat mg(λ) < am(λ) untuk suatu λ.
+- **Persamaan atau metode:** Hitung dimensi ruang eigen untuk akar ganda, lalu bandingkan dengan am.
+- **Asumsi dan batas:** Matriks berordo 2 × 2 atas bilangan real.
+- **Contoh penerapan:** E₁ = span{(1, 0)} untuk A = [1 1; 0 1], sehingga hanya ada satu vektor eigen bebas.
+- **Kesalahan umum:** Menyimpulkan bahwa akar ganda selalu menyebabkan matriks tidak dapat didiagonalkan.
+- **Keterkaitan:** Bab 5 buku ini, Subbab E untuk akar ganda defektif. Bab 13 buku ini, Subbab A untuk contoh lanjut.
 
 </details>
 
@@ -10568,44 +10872,94 @@
 <details>
 <summary><strong>Bab 7: Membangun matriks diagonal dan basis eigen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Membangun matriks diagonal dan basis eigen” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Membangun matriks diagonal dan basis eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Konstruksi matriks P dan D dari basis vektor eigen, termasuk urutan kolom dan perhitungan P⁻¹.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Membangun matriks diagonal dan basis eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menyusun P dan D untuk matriks yang dapat didiagonalkan, memverifikasi AP = PD, dan menghitung P⁻¹ untuk ordo 2.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Membangun matriks diagonal dan basis eigen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konstruksi untuk matriks berordo 2 dan 3 yang dapat didiagonalkan. Kriteria keterdiagonalan dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Membangun matriks diagonal dan basis eigen</strong></summary>
+<summary><strong>A. Menyusun P dari vektor eigen</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Membangun matriks diagonal dan basis eigen” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menyusun matriks P yang kolomnya merupakan basis vektor eigen.
+- **Cakupan:** Jika v₁, ⋯, vₙ adalah basis vektor eigen, maka P = [v₁ ⋯ vₙ].
+- **Kedalaman:** Untuk A = [2 1; 1 2], P = [1 1; 1 −1] dari vektor eigen (1, 1) dan (1, −1).
+- **Istilah dan definisi:** Kolom P menyatakan vektor eigen, sehingga setiap kolom harus sesuai dengan nilai eigen pada D.
+- **Notasi:** P = [v₁ ⋯ vₙ] menyatakan matriks dengan kolom ke-i adalah vᵢ.
+- **Persamaan atau metode:** Tulis vektor eigen sebagai kolom, lalu gabungkan sesuai urutan yang dipilih.
+- **Asumsi dan batas:** Vektor eigen dipilih dari setiap ruang eigen dan bebas linear secara keseluruhan.
+- **Contoh penerapan:** Pada A = [2 1; 1 2], kolom pertama (1, 1) untuk λ = 3 dan kolom kedua (1, −1) untuk λ = 1.
+- **Kesalahan umum:** Mengambil dua vektor eigen dari ruang yang sama tanpa memeriksa kebebasan linearnya.
+- **Keterkaitan:** Bab 6 buku ini, Subbab B untuk basis vektor eigen. Buku 07 Bab 7 untuk basis.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Membangun matriks diagonal dan basis eigen</strong></summary>
+<summary><strong>B. Menyusun D dari nilai eigen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Membangun matriks diagonal dan basis eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Membangun matriks diagonal dan basis eigen</strong></summary>
-
-**Brief:** Susun alur metode untuk “Membangun matriks diagonal dan basis eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Membangun matriks diagonal dan basis eigen</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Membangun matriks diagonal dan basis eigen” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun matriks diagonal D yang entri diagonalnya merupakan nilai eigen sesuai urutan P.
+- **Cakupan:** Jika Pᵢ adalah kolom ke-i dan Pᵢ merupakan vektor eigen untuk λᵢ, maka D = diag(λ₁, ⋯, λₙ).
+- **Kedalaman:** Untuk P = [1 1; 1 −1], D = diag(3, 1) karena kolom pertama bersesuaian dengan λ = 3.
+- **Istilah dan definisi:** Urutan nilai pada D harus sama dengan urutan kolom pada P.
+- **Notasi:** diag(λ₁, ⋯, λₙ) menyatakan matriks diagonal dengan entri λᵢ pada diagonal.
+- **Persamaan atau metode:** Catat nilai eigen untuk setiap kolom P, lalu tulis nilai tersebut pada diagonal D.
+- **Asumsi dan batas:** Nilai eigen yang dipakai berasal dari polinomial karakteristik A.
+- **Contoh penerapan:** Dengan P yang sama, D = diag(3, 1) menghasilkan AP = PD.
+- **Kesalahan umum:** Menulis nilai eigen dalam urutan naik tanpa mengubah urutan kolom P.
+- **Keterkaitan:** Subbab A di bab ini untuk P. Bab 3 buku ini, Subbab D untuk nilai eigen sebagai akar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Membangun matriks diagonal dan basis eigen</strong></summary>
+<summary><strong>C. Verifikasi AP = PD</strong></summary>
 
-**Brief:** Uji “Membangun matriks diagonal dan basis eigen” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa hasil konstruksi dengan memverifikasi AP = PD.
+- **Cakupan:** Jika P dan D benar, maka AP = PD dan A = PDP⁻¹ dengan P invertibel.
+- **Kedalaman:** Pemeriksaan AP dan PD untuk A = [2 1; 1 2], P = [1 1; 1 −1], dan D = diag(3, 1).
+- **Istilah dan definisi:** Verifikasi ini tidak memerlukan P⁻¹, sehingga dapat dilakukan lebih dulu.
+- **Notasi:** AP dan PD menyatakan dua matriks berordo sama yang harus identik.
+- **Persamaan atau metode:** Hitung kolom demi kolom: A vᵢ dan λᵢ vᵢ harus memberi hasil yang sama.
+- **Asumsi dan batas:** Matriks A dan P berordo 2 × 2 atas bilangan real.
+- **Contoh penerapan:** AP = [3 1; 3 −1] dan PD = [3 1; 3 −1] sama, sehingga konstruksi tepat.
+- **Kesalahan umum:** Menghitung hanya satu kolom lalu menyatakan seluruh matriks benar.
+- **Keterkaitan:** Subbab A dan B di bab ini untuk konstruksi. Bab 6 buku ini, Subbab A untuk definisi A = PDP⁻¹.
+
+</details>
+
+<details>
+<summary><strong>D. Menghitung P⁻¹ untuk matriks 2×2</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung invers P untuk ordo 2 agar dapat menulis A = PDP⁻¹.
+- **Cakupan:** Untuk P = [a b; c d] dengan ad − bc ≠ 0, P⁻¹ = (1/(ad − bc)) [d −b; −c a].
+- **Kedalaman:** Untuk P = [1 1; 1 −1], det P = −2 dan P⁻¹ = [1/2 1/2; 1/2 −1/2].
+- **Istilah dan definisi:** Invers ini dipakai untuk memperoleh A = PDP⁻¹ dan perhitungan pangkat pada Bab 8.
+- **Notasi:** adj(P) menyatakan matriks adjugat untuk ordo 2.
+- **Persamaan atau metode:** Hitung determinan P, lalu tukar entri diagonal dan negasikan entri di luar diagonal.
+- **Asumsi dan batas:** Matriks P invertibel karena determinannya tidak nol.
+- **Contoh penerapan:** P P⁻¹ = I₂, sehingga invers yang dihitung benar.
+- **Kesalahan umum:** Menukar posisi entri diagonal tanpa menegasikan entri di luar diagonal.
+- **Keterkaitan:** Buku 06 Bab 7 untuk invers matriks. Buku 06 Bab 13 untuk rumus invers 2×2 dengan determinan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: urutan kolom tidak sesuai</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa menukar kolom P harus disertai penukaran entri D.
+- **Cakupan:** Jika P′ = PΠ dengan matriks permutasi Π, maka D′ = Π⁻¹DΠ.
+- **Kedalaman:** Untuk P′ = [1 1; −1 1], kolom pertama (1, −1) sesuai λ = 1, sehingga D′ = diag(1, 3).
+- **Istilah dan definisi:** Pemeriksaan AP′ = P′D′ untuk memastikan pasangan kolom dan nilai benar.
+- **Notasi:** Π menyatakan matriks permutasi yang menukar kolom.
+- **Persamaan atau metode:** Tukar kolom P dan tukar entri D secara bersamaan, lalu verifikasi AP′ = P′D′.
+- **Asumsi dan batas:** Matriks P dan D berordo 2 × 2.
+- **Contoh penerapan:** AP′ = [1 3; −1 3] dan P′D′ = [1 3; −1 3], sehingga pasangan baru tepat.
+- **Kesalahan umum:** Menukar kolom P tanpa menukar D, sehingga AP ≠ PD terjadi.
+- **Keterkaitan:** Subbab B di bab ini untuk urutan D. Bab 6 buku ini, Subbab C untuk kriteria matriks yang didiagonalkan.
 
 </details>
 
@@ -10614,44 +10968,94 @@
 <details>
 <summary><strong>Bab 8: Pangkat matriks melalui diagonalisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pangkat matriks melalui diagonalisasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Pangkat matriks melalui diagonalisasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Perhitungan Aᵏ melalui A = PDP⁻¹ sehingga Aᵏ = PDᵏP⁻¹, dengan Dᵏ mudah dihitung.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Pangkat matriks melalui diagonalisasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menghitung pangkat matriks yang dapat didiagonalkan dengan rumus PDᵏP⁻¹ dan memeriksa hasilnya terhadap perkalian langsung.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pangkat matriks melalui diagonalisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pangkat bilangan asli dan nol untuk matriks yang dapat didiagonalkan. Matriks defektif memakai bentuk Jordan dan hanya diperkenalkan pada Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pangkat matriks melalui diagonalisasi</strong></summary>
+<summary><strong>A. Rumus A^k = PD^kP⁻¹</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Pangkat matriks melalui diagonalisasi” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menurunkan rumus pangkat Aᵏ dari diagonalisasi A = PDP⁻¹.
+- **Cakupan:** Aᵏ = PDᵏP⁻¹ untuk setiap bilangan asli k, karena P⁻¹P = I berulang kali.
+- **Kedalaman:** Untuk A = [2 1; 1 2], A² = PD²P⁻¹ dengan D² = diag(9, 1).
+- **Istilah dan definisi:** Rumus ini mengubah pangkat matriks menjadi pangkat entri diagonal.
+- **Notasi:** Dᵏ menyatakan matriks diagonal dengan setiap entri dipangkatkan k.
+- **Persamaan atau metode:** Diagonalkan A, pangkatkan D, lalu kembalikan dengan P dan P⁻¹.
+- **Asumsi dan batas:** A dapat didiagonalkan dan k bilangan asli.
+- **Contoh penerapan:** PD²P⁻¹ = [5 4; 4 5] = A², sesuai dengan perhitungan langsung.
+- **Kesalahan umum:** Memangkatkan P dan P⁻¹ satu per satu, padahal yang dipangkatkan hanya D.
+- **Keterkaitan:** Bab 6 buku ini, Subbab A untuk A = PDP⁻¹. Buku 06 Bab 3 untuk perkalian matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pangkat matriks melalui diagonalisasi</strong></summary>
+<summary><strong>B. Pangkat matriks diagonal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pangkat matriks melalui diagonalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pangkat matriks melalui diagonalisasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pangkat matriks melalui diagonalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pangkat matriks melalui diagonalisasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pangkat matriks melalui diagonalisasi” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung pangkat matriks diagonal dengan memangkatkan setiap entri diagonal.
+- **Cakupan:** diag(d₁, ⋯, dₙ)ᵏ = diag(d₁ᵏ, ⋯, dₙᵏ) untuk setiap k bilangan asli.
+- **Kedalaman:** Untuk D = diag(3, 1), D³ = diag(27, 1).
+- **Istilah dan definisi:** Sifat ini langsung dari perkalian matriks diagonal yang hanya mengalikan entri pada posisi yang sama.
+- **Notasi:** dᵢ menyatakan entri diagonal ke-i matriks D.
+- **Persamaan atau metode:** Pangkatkan setiap dᵢ dengan k, lalu susun kembali sebagai diagonal.
+- **Asumsi dan batas:** D adalah matriks diagonal berordo n × n.
+- **Contoh penerapan:** D² = diag(9, 1) dan D³ = diag(27, 1) untuk D = diag(3, 1).
+- **Kesalahan umum:** Memangkatkan entri luar diagonal yang bernilai nol sehingga hasilnya tidak nol.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus umum. Buku 06 Bab 5 untuk identitas sebagai pangkat nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pangkat matriks melalui diagonalisasi</strong></summary>
+<summary><strong>C. Contoh pangkat 2×2</strong></summary>
 
-**Brief:** Uji “Pangkat matriks melalui diagonalisasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung A³ untuk matriks 2×2 yang dapat didiagonalkan.
+- **Cakupan:** A³ = PD³P⁻¹ dengan D³ = diag(27, 1) untuk A = [2 1; 1 2].
+- **Kedalaman:** Hitung PD³ = [27 1; 27 −1], lalu kalikan dengan P⁻¹ = [1/2 1/2; 1/2 −1/2].
+- **Istilah dan definisi:** Hasil pangkat tiga dapat dicek dengan perkalian A² dan A berulang.
+- **Notasi:** A³ menyatakan hasil kali tiga salinan A.
+- **Persamaan atau metode:** Bentuk PD³ lebih dulu, kemudian kalikan dengan P⁻¹ dari kanan.
+- **Asumsi dan batas:** P dan D sama dengan konstruksi pada Bab 7.
+- **Contoh penerapan:** PD³P⁻¹ = [14 13; 13 14], dan A³ = A²·A = [5 4; 4 5][2 1; 1 2] = [14 13; 13 14].
+- **Kesalahan umum:** Mengalikan D³ dengan P⁻¹ dari kiri, yang memberi hasil berbeda.
+- **Keterkaitan:** Bab 7 buku ini, Subbab C untuk verifikasi konstruksi. Bab 9 buku ini, Subbab B untuk x_k = Aᵏx₀.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat dengan nilai eigen nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung pangkat matriks yang memiliki nilai eigen nol dengan rumus diagonalisasi.
+- **Cakupan:** Untuk nilai eigen 0 dan k ≥ 1, 0ᵏ = 0, sehingga entri diagonal yang bersesuaian menjadi nol.
+- **Kedalaman:** Untuk A = [0 1; 0 1] dengan nilai eigen 0 dan 1, diperoleh A² = A.
+- **Istilah dan definisi:** Hasil ini menunjukkan matriks idempoten, yaitu matriks dengan A² = A.
+- **Notasi:** Idempoten menyatakan matriks yang sama dengan pangkat duanya.
+- **Persamaan atau metode:** Diagonalkan A dengan P = [1 1; 0 1] dan D = diag(0, 1), lalu pangkatkan D.
+- **Asumsi dan batas:** Matriks A dapat didiagonalkan dengan P invertibel.
+- **Contoh penerapan:** P D² P⁻¹ = P D P⁻¹ = A, sehingga A² = A.
+- **Kesalahan umum:** Menganggap nilai eigen nol selalu menghasilkan matriks nol pada setiap pangkat.
+- **Keterkaitan:** Subbab B di bab ini untuk pangkat diagonal. Bab 5 buku ini, Subbab A untuk multiplisitas nol.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pangkat nol dan matriks tidak dapat didiagonalkan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan A⁰ dan menjelaskan bahwa rumus diagonalisasi tidak berlaku untuk matriks defektif.
+- **Cakupan:** A⁰ = I untuk setiap matriks persegi A, sesuai konvensi pangkat nol.
+- **Kedalaman:** Untuk A = [1 1; 0 1] yang defektif, rumus PDᵏP⁻¹ tidak tersedia karena tidak ada P.
+- **Istilah dan definisi:** Pangkat nol mengikuti konvensi dan tidak memerlukan diagonalisasi.
+- **Notasi:** I menyatakan matriks identitas dengan ordo sama dengan A.
+- **Persamaan atau metode:** Untuk k = 0, gunakan A⁰ = I; untuk matriks defektif, gunakan metode lain pada Bab 13.
+- **Asumsi dan batas:** Matriks A berordo n × n atas bilangan real.
+- **Contoh penerapan:** A⁰ = I₂ untuk setiap A, sedangkan A² = [1 2; 0 1] untuk A = [1 1; 0 1].
+- **Kesalahan umum:** Memakai rumus PD^kP⁻¹ untuk matriks defektif dengan P yang dipaksakan.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus. Bab 13 buku ini, Subbab C untuk bentuk Jordan pengantar.
 
 </details>
 
@@ -10660,44 +11064,94 @@
 <details>
 <summary><strong>Bab 9: Sistem dinamik diskret linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sistem dinamik diskret linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Sistem dinamik diskret linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Model sistem linear diskret x_{k+1} = Ax_k dan solusinya melalui nilai eigen serta vektor eigen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Sistem dinamik diskret linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat menulis solusi sistem diskret dengan nilai eigen, menafsirkan kestabilan, dan memeriksa solusi pada langkah awal.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sistem dinamik diskret linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem diskret linear dengan matriks yang dapat didiagonalkan. Sistem kontinu dan kestabilan nonlinear tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sistem dinamik diskret linear</strong></summary>
+<summary><strong>A. Model x_{k+1} = Ax_k</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Sistem dinamik diskret linear” dalam Nilai Eigen dan Diagonalisasi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan sistem diskret linear dan arti setiap komponennya.
+- **Cakupan:** x_{k+1} = Ax_k menyatakan keadaan pada langkah k + 1 sebagai hasil transformasi keadaan langkah k.
+- **Kedalaman:** Untuk A = [2 1; 1 2] dan x₀ = (1, 0), diperoleh x₁ = (2, 1).
+- **Istilah dan definisi:** Model ini dipakai untuk proses yang bergerak per langkah waktu diskret.
+- **Notasi:** xₖ ∈ Rⁿ menyatakan keadaan sistem pada langkah k.
+- **Persamaan atau metode:** Kalikan keadaan saat ini dengan A untuk memperoleh keadaan berikutnya.
+- **Asumsi dan batas:** A adalah matriks tetap berordo n × n dengan entri real.
+- **Contoh penerapan:** x₁ = A x₀ = [2 1; 1 2](1, 0) = (2, 1).
+- **Kesalahan umum:** Menganggap x_{k+1} = Ax_k berlaku dengan A yang berubah tiap langkah.
+- **Keterkaitan:** Buku 06 Bab 3 untuk perkalian matriks dengan vektor. Bab 8 buku ini, Subbab A untuk pangkat matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sistem dinamik diskret linear</strong></summary>
+<summary><strong>B. Solusi x_k = A^k x₀</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sistem dinamik diskret linear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Sistem dinamik diskret linear</strong></summary>
-
-**Brief:** Susun alur metode untuk “Sistem dinamik diskret linear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sistem dinamik diskret linear</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Sistem dinamik diskret linear” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan solusi sistem diskret dengan pangkat matriks dan keadaan awal.
+- **Cakupan:** xₖ = Aᵏx₀ untuk setiap k ≥ 0.
+- **Kedalaman:** Untuk A = [2 1; 1 2] dan x₀ = (1, 0), xₖ = ((3ᵏ + 1)/2, (3ᵏ − 1)/2).
+- **Istilah dan definisi:** Solusi tertutup diperoleh dengan menguraikan x₀ dalam vektor eigen lalu memangkatkan nilai eigen.
+- **Notasi:** x₀ menyatakan keadaan awal sistem.
+- **Persamaan atau metode:** Uraikan x₀ = c₁v₁ + c₂v₂ dengan vektor eigen, lalu hitung xₖ = c₁λ₁ᵏv₁ + c₂λ₂ᵏv₂.
+- **Asumsi dan batas:** A dapat didiagonalkan dengan vektor eigen v₁ dan v₂.
+- **Contoh penerapan:** x₀ = (1, 0) = ½(1, 1) + ½(1, −1), sehingga x_k = ½·3ᵏ(1, 1) + ½(1, −1).
+- **Kesalahan umum:** Menggunakan λᵏ pada seluruh komponen tanpa menguraikan x₀ terlebih dahulu.
+- **Keterkaitan:** Subbab A di bab ini untuk model. Bab 8 buku ini, Subbab A untuk rumus Aᵏ.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sistem dinamik diskret linear</strong></summary>
+<summary><strong>C. Kestabilan berdasarkan nilai eigen</strong></summary>
 
-**Brief:** Uji “Sistem dinamik diskret linear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menafsirkan perilaku jangka panjang sistem dari besar nilai eigennya.
+- **Cakupan:** Jika |λ| < 1 untuk semua nilai eigen, maka xₖ → 0 untuk setiap x₀.
+- **Kedalaman:** Pada A = [2 1; 1 2], λ = 3 membuat komponen menuju tak hingga, sehingga sistem tidak stabil.
+- **Istilah dan definisi:** Nilai eigen dengan |λ| > 1 menyebabkan pertumbuhan tak terbatas pada arah vektor eigen tersebut.
+- **Notasi:** |λ| menyatakan besar nilai eigen λ.
+- **Persamaan atau metode:** Periksa nilai absolut setiap nilai eigen, lalu nyatakan kestabilan dari yang terbesar.
+- **Asumsi dan batas:** Sistem diskret dengan matriks A yang dapat didiagonalkan.
+- **Contoh penerapan:** Untuk x₀ = (1, 0), x_k tumbuh seperti 3ᵏ/2 karena |3| > 1.
+- **Kesalahan umum:** Menyimpulkan kestabilan dari determinan saja tanpa memeriksa nilai eigen.
+- **Keterkaitan:** Bab 6 buku ini, Subbab A untuk diagonalisasi. Bab 14 buku ini, Subbab A untuk nilai eigen kompleks.
+
+</details>
+
+<details>
+<summary><strong>D. Model populasi dua kelompok</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggunakan sistem diskret untuk memodelkan dua kelompok dengan aturan transisi tetap.
+- **Cakupan:** Jika xₖ = (uₖ, vₖ) menyatakan jumlah kelompok pada langkah k, maka x_{k+1} = Ax_k.
+- **Kedalaman:** Untuk A = [1 1; 0 2] dan x₀ = (0, 1), x₁ = (1, 2).
+- **Istilah dan definisi:** Nilai eigen 1 menjaga komponen yang bersesuaian tetap, sedangkan nilai eigen 2 melipatgandakan komponen lainnya setiap langkah.
+- **Notasi:** uₖ dan vₖ menyatakan jumlah pada kelompok pertama dan kedua.
+- **Persamaan atau metode:** Hitung vektor eigen A, uraikan x₀, lalu hitung solusi tertutup.
+- **Asumsi dan batas:** Matriks transisi A dan keadaan awal x₀ diberikan.
+- **Contoh penerapan:** xₖ = −(1, 0) + 2ᵏ(1, 1), sehingga x₁ = (1, 2) sesuai dengan A x₀.
+- **Kesalahan umum:** Mengabaikan transisi antarkelompok sehingga entri luar diagonal A dihapus.
+- **Keterkaitan:** Subbab B di bab ini untuk solusi tertutup. Buku 06 Bab 15 untuk model matriks dengan transaksi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nilai eigen 1 dan −1</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menganalisis sistem dengan nilai eigen 1 dan −1 yang tidak meluruh atau tumbuh.
+- **Cakupan:** Untuk A = [0 1; 1 0], nilai eigen 1 dan −1 dengan vektor eigen (1, 1) dan (1, −1).
+- **Kedalaman:** Untuk x₀ = (1, 0), keadaan berganti antara (1, 0) dan (0, 1) secara periodik.
+- **Istilah dan definisi:** Sistem dengan |λ| = 1 tidak menuju nol dan tidak tumbuh tak terbatas, tetapi dapat berosilasi.
+- **Notasi:** Periode menyatakan jumlah langkah sampai keadaan kembali ke keadaan awal.
+- **Persamaan atau metode:** Hitung x₁ dan x₂ dari x₀, lalu bandingkan dengan x₀.
+- **Asumsi dan batas:** Matriks A berordo 2 × 2 dengan nilai eigen real.
+- **Contoh penerapan:** A² = I₂ sehingga x₂ = x₀ untuk setiap x₀.
+- **Kesalahan umum:** Menyimpulkan bahwa setiap sistem dengan |λ| = 1 pasti konvergen ke nol.
+- **Keterkaitan:** Subbab C di bab ini untuk kestabilan. Bab 8 buku ini, Subbab D untuk nilai eigen nol.
 
 </details>
 
@@ -10706,44 +11160,94 @@
 <details>
 <summary><strong>Bab 10: Matriks simetris dan ortogonalitas eigen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks simetris dan ortogonalitas eigen” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks simetris dan ortogonalitas eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
+**Fokus bab:** Sifat khusus matriks simetris real, yaitu nilai eigen real dan vektor eigen dari nilai berbeda yang saling ortogonal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks simetris dan ortogonalitas eigen” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat memeriksa kesimetrisan, menghitung vektor eigen ortogonal, dan menjelaskan mengapa sifat ini memudahkan diagonalisasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Matriks simetris dan ortogonalitas eigen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Matriks simetris real berordo kecil. Hasil kali dalam Euclides dan ortonormalitas diperkenalkan seperlunya di bab ini dan Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Matriks simetris dan ortogonalitas eigen</strong></summary>
+<summary><strong>A. Matriks simetris dan nilai eigen real</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Matriks simetris dan ortogonalitas eigen” dalam Nilai Eigen dan Diagonalisasi. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
+**Brief:**
+- **Tujuan:** Mengidentifikasi matriks simetris dan menjelaskan bahwa nilai eigennya real.
+- **Cakupan:** A simetris jika Aᵀ = A; untuk matriks simetris real, setiap nilai eigen bernilai real.
+- **Kedalaman:** Pemeriksaan A = [4 2; 2 1] yang simetris dan memiliki nilai eigen 0 dan 5.
+- **Istilah dan definisi:** Sifat ini memastikan bahwa polinomial karakteristik matriks simetris real memiliki akar real.
+- **Notasi:** Aᵀ menyatakan transpos A; entri aᵢⱼ = aⱼᵢ untuk matriks simetris.
+- **Persamaan atau metode:** Periksa Aᵀ = A dari entri, lalu hitung polinomial karakteristiknya.
+- **Asumsi dan batas:** A adalah matriks persegi dengan entri real.
+- **Contoh penerapan:** p_A(λ) = λ² − 5λ dan akar real λ = 0 dan λ = 5 untuk A = [4 2; 2 1].
+- **Kesalahan umum:** Menganggap setiap matriks dengan entri real selalu memiliki nilai eigen real.
+- **Keterkaitan:** Buku 06 Bab 4 untuk transpos dan matriks simetris. Bab 3 buku ini, Subbab B untuk polinomial 2×2.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Matriks simetris dan ortogonalitas eigen</strong></summary>
+<summary><strong>B. Vektor eigen dari nilai berbeda saling ortogonal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks simetris dan ortogonalitas eigen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Matriks simetris dan ortogonalitas eigen</strong></summary>
-
-**Brief:** Susun alur metode untuk “Matriks simetris dan ortogonalitas eigen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Jelaskan aljabar simetris sebagai konstruksi dari aljabar tensor dengan relasi pertukaran faktor; hubungkan komponen berderajat d dengan polinomial homogen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Matriks simetris dan ortogonalitas eigen</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Matriks simetris dan ortogonalitas eigen” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa vektor eigen untuk nilai eigen berbeda pada matriks simetris saling ortogonal.
+- **Cakupan:** Jika Av = λv, Aw = μw, dan λ ≠ μ, maka v·w = 0 untuk A simetris.
+- **Kedalaman:** Untuk A = [2 1; 1 2], vektor (1, 1) dan (1, −1) saling ortogonal.
+- **Istilah dan definisi:** Ortogonalitas ini memudahkan pembentukan basis ortonormal dari vektor eigen.
+- **Notasi:** v·w menyatakan hasil kali dalam Euclides dua vektor.
+- **Persamaan atau metode:** Hitung hasil kali dalam kedua vektor, lalu periksa nilainya sama dengan nol.
+- **Asumsi dan batas:** A simetris real dan nilai eigen λ ≠ μ.
+- **Contoh penerapan:** (1, 1)·(1, −1) = 1 − 1 = 0 untuk A = [2 1; 1 2].
+- **Kesalahan umum:** Menganggap vektor eigen dari nilai yang sama juga harus ortogonal, padahal itu perlu dipilih dengan Gram-Schmidt.
+- **Keterkaitan:** Subbab A di bab ini untuk sifat simetris. Bab 11 buku ini, Subbab C untuk penyusunan basis ortonormal.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Matriks simetris dan ortogonalitas eigen</strong></summary>
+<summary><strong>C. Contoh simetris 2×2 dengan vektor eigen ortogonal</strong></summary>
 
-**Brief:** Uji “Matriks simetris dan ortogonalitas eigen” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung nilai dan vektor eigen matriks simetris 2×2 lalu memeriksa ortogonalitasnya.
+- **Cakupan:** Untuk A = [4 2; 2 1], nilai eigen 0 dan 5 dengan vektor eigen (1, −2) dan (2, 1).
+- **Kedalaman:** Pemeriksaan A(1, −2) = (0, 0) dan A(2, 1) = (10, 5) = 5(2, 1).
+- **Istilah dan definisi:** Kedua vektor eigen saling ortogonal karena hasil kali dalamnya nol.
+- **Notasi:** E₀ dan E₅ menyatakan ruang eigen untuk λ = 0 dan λ = 5.
+- **Persamaan atau metode:** Selesaikan (A − λI)v = 0 untuk setiap λ, lalu periksa hasil kali dalam kedua vektor.
+- **Asumsi dan batas:** A simetris berordo 2 × 2.
+- **Contoh penerapan:** (1, −2)·(2, 1) = 2 − 2 = 0, sehingga kedua vektor ortogonal.
+- **Kesalahan umum:** Menganggap vektor eigen (2, 1) untuk λ = 0, padahal A(2, 1) ≠ 0.
+- **Keterkaitan:** Bab 8 buku ini, Subbab D untuk pangkat dengan nilai eigen nol. Subbab B di bab ini untuk ortogonalitas.
+
+</details>
+
+<details>
+<summary><strong>D. Diagonalisasi ortogonal sebagai ulasan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengulas bahwa matriks simetris real selalu dapat didiagonalkan dengan basis ortonormal.
+- **Cakupan:** Jika A simetris real, maka terdapat matriks ortogonal Q dengan A = QDQᵀ.
+- **Kedalaman:** Untuk A = [4 2; 2 1], normalisasi (1, −2) dan (2, 1) memberi Q dengan kolom ortonormal.
+- **Istilah dan definisi:** Matriks ortogonal Q memiliki invers sama dengan transposnya, sehingga P⁻¹ = Pᵀ.
+- **Notasi:** Q menyatakan matriks dengan kolom ortonormal dan QᵀQ = I.
+- **Persamaan atau metode:** Normalkan setiap vektor eigen, susun sebagai kolom Q, lalu hitung QᵀQ = I.
+- **Asumsi dan batas:** A simetris real berordo n × n.
+- **Contoh penerapan:** Q = (1/√5)[1 2; −2 1] memenuhi QᵀQ = I₂, dengan kolom pertama bersesuaian dengan λ = 0 dan kolom kedua dengan λ = 5.
+- **Kesalahan umum:** Menganggap Q dapat dipilih tanpa normalisasi vektor eigen.
+- **Keterkaitan:** Bab 11 buku ini, Subbab A untuk teorema spektral lengkap. Bab 7 buku ini, Subbab A untuk penyusunan P.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nilai eigen berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali matriks simetris dengan nilai eigen berulang dan memilih basis ortogonal pada ruang eigennya.
+- **Cakupan:** Jika nilai eigen berulang, ruang eigennya berdimensi lebih dari satu dan memiliki basis ortogonal.
+- **Kedalaman:** Untuk A = I₂, ruang eigen λ = 1 adalah R², sehingga basis standar (1, 0) dan (0, 1) ortogonal.
+- **Istilah dan definisi:** Pada kasus ini, basis ortogonal tidak unik, tetapi setiap pilihan basis tetap menghasilkan diagonalisasi ortogonal.
+- **Notasi:** E₁ menyatakan ruang eigen untuk λ = 1.
+- **Persamaan atau metode:** Pilih basis ortogonal pada setiap ruang eigen, lalu normalkan setiap vektor.
+- **Asumsi dan batas:** A simetris real dengan nilai eigen berulang.
+- **Contoh penerapan:** I₂ = Q I₂ Qᵀ untuk setiap matriks ortogonal Q, sehingga pilihan basis tidak memengaruhi hasil.
+- **Kesalahan umum:** Menganggap basis ortogonal pada ruang eigen berulang harus unik seperti pada nilai berbeda.
+- **Keterkaitan:** Subbab B di bab ini untuk ortogonalitas. Bab 4 buku ini, Subbab C untuk dimensi ruang eigen.
 
 </details>
 
@@ -10752,44 +11256,94 @@
 <details>
 <summary><strong>Bab 11: Teorema spektral dalam dimensi hingga</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema spektral dalam dimensi hingga” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema spektral dalam dimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Teorema spektral untuk matriks simetris real, yaitu A = QDQᵀ dengan Q ortogonal dan D diagonal bernilai real.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema spektral dalam dimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menyatakan dekomposisi spektral suatu matriks simetris 2×2 dan memverifikasinya dengan perkalian langsung.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema spektral dalam dimensi hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema spektral pada R^n berhingga dimensi dengan matriks simetris real. Operator berdimensi tak hingga tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema spektral dalam dimensi hingga</strong></summary>
+<summary><strong>A. Pernyataan teorema spektral</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Teorema spektral dalam dimensi hingga” dalam Nilai Eigen dan Diagonalisasi, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menyatakan teorema spektral untuk matriks simetris real berordo n.
+- **Cakupan:** Jika A simetris real, maka terdapat Q ortogonal dan D diagonal real dengan A = QDQᵀ.
+- **Kedalaman:** Untuk A = [4 2; 2 1], berlaku A = QDQᵀ dengan Q = (1/√5)[1 2; −2 1] dan D = diag(0, 5).
+- **Istilah dan definisi:** Teorema ini menyatakan bahwa setiap matriks simetris real dapat didiagonalkan dengan basis ortonormal.
+- **Notasi:** Q menyatakan matriks ortogonal dan D menyatakan matriks diagonal berisi nilai eigen real.
+- **Persamaan atau metode:** Susun kolom Q dari vektor eigen ortonormal, lalu periksa QDQᵀ = A.
+- **Asumsi dan batas:** A adalah matriks simetris real berordo n × n.
+- **Contoh penerapan:** QD = (1/√5)[0 10; 0 5], lalu QDQᵀ = (1/5)[20 10; 10 5] = [4 2; 2 1].
+- **Kesalahan umum:** Menganggap bahwa setiap matriks yang dapat didiagonalkan juga dapat ditulis sebagai QDQᵀ.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk ulasan diagonalisasi ortogonal. Bab 6 buku ini, Subbab A untuk definisi A = PDP⁻¹.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema spektral dalam dimensi hingga</strong></summary>
+<summary><strong>B. Matriks ortogonal dan inversnya</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema spektral dalam dimensi hingga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema spektral dalam dimensi hingga</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema spektral dalam dimensi hingga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema spektral dalam dimensi hingga</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema spektral dalam dimensi hingga” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan sifat matriks ortogonal yang dipakai pada teorema spektral.
+- **Cakupan:** Q ortogonal jika QᵀQ = QQᵀ = I, sehingga Q⁻¹ = Qᵀ.
+- **Kedalaman:** Untuk Q = (1/√5)[1 2; −2 1], QᵀQ = I₂ sehingga Q⁻¹ = Qᵀ.
+- **Istilah dan definisi:** Matriks ortogonal mempertahankan panjang vektor dan hasil kali dalam.
+- **Notasi:** Qᵀ menyatakan transpos Q, dan I menyatakan matriks identitas.
+- **Persamaan atau metode:** Periksa kolom Q berpasangan saling ortogonal dan masing-masing bernorma satu.
+- **Asumsi dan batas:** Q adalah matriks persegi dengan entri real.
+- **Contoh penerapan:** (1/5)[1 −2; 2 1][1 2; −2 1] = I₂, sehingga Q ortogonal.
+- **Kesalahan umum:** Menganggap setiap matriks dengan determinan ±1 pasti ortogonal.
+- **Keterkaitan:** Bab 10 buku ini, Subbab B untuk ortogonalitas vektor eigen. Buku 06 Bab 7 untuk invers matriks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema spektral dalam dimensi hingga</strong></summary>
+<summary><strong>C. Menyusun Q dari vektor eigen ortonormal</strong></summary>
 
-**Brief:** Uji “Teorema spektral dalam dimensi hingga” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membentuk basis ortonormal dari vektor eigen, termasuk pada ruang eigen berdimensi lebih dari satu.
+- **Cakupan:** Setiap ruang eigen dipilih basis ortogonal dengan Gram-Schmidt, lalu setiap vektor dinormalkan.
+- **Kedalaman:** Untuk ruang eigen dengan basis (1, 1) dan (1, 0), Gram-Schmidt memberi vektor kedua (1, −1) setelah normalisasi.
+- **Istilah dan definisi:** Vektor eigen dari nilai berbeda sudah ortogonal untuk matriks simetris, sehingga hanya perlu normalisasi.
+- **Notasi:** uᵢ menyatakan vektor ortonormal ke-i yang dipilih dari ruang eigen.
+- **Persamaan atau metode:** Pilih basis tiap ruang eigen, ortogonalkan jika perlu, lalu bagi setiap vektor dengan normanya.
+- **Asumsi dan batas:** A simetris real dengan ruang eigen yang diketahui.
+- **Contoh penerapan:** Dari (1, 1) dan (1, 0), w = (1, 0) − ½(1, 1) = (½, −½), sehingga arah ortogonal (1, −1) dipakai.
+- **Kesalahan umum:** Menormalkan vektor tanpa memeriksa ortogonalitas antarvektor pada ruang yang sama.
+- **Keterkaitan:** Subbab A di bab ini untuk pernyataan teorema. Bab 10 buku ini, Subbab B untuk ortogonalitas nilai berbeda.
+
+</details>
+
+<details>
+<summary><strong>D. Dekomposisi spektral A = Σ λᵢ uᵢuᵢᵀ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menulis A sebagai jumlah proyeksi bernilai nilai eigen dikalikan dengan vektor satuan.
+- **Cakupan:** A = Σ λᵢ uᵢuᵢᵀ dengan uᵢ vektor eigen ortonormal untuk λᵢ.
+- **Kedalaman:** Untuk A = [4 2; 2 1], A = 0·u₁u₁ᵀ + 5·u₂u₂ᵀ dengan u₂ = (2, 1)/√5.
+- **Istilah dan definisi:** Setiap uᵢuᵢᵀ adalah matriks proyeksi ortogonal pada garis yang dibentuk oleh uᵢ.
+- **Notasi:** uᵢuᵢᵀ menyatakan hasil kali luar vektor kolom uᵢ dengan dirinya sendiri.
+- **Persamaan atau metode:** Hitung setiap uᵢuᵢᵀ, kalikan dengan λᵢ, lalu jumlahkan.
+- **Asumsi dan batas:** Vektor uᵢ ortonormal dan nilai eigen λᵢ real.
+- **Contoh penerapan:** 5·u₂u₂ᵀ = 5·(1/5)[4 2; 2 1] = [4 2; 2 1] = A.
+- **Kesalahan umum:** Menjumlahkan λᵢuᵢ tanpa mengalikan dengan uᵢᵀ.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 15 buku ini, Subbab A untuk interpretasi faktor skala.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nilai eigen berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan dekomposisi spektral pada matriks dengan nilai eigen berulang.
+- **Cakupan:** Jika λ berulang, kontribusi λ dalam dekomposisi adalah jumlah proyeksi pada basis ortonormal ruang eigennya.
+- **Kedalaman:** Untuk A = I₂, A = 1·e₁e₁ᵀ + 1·e₂e₂ᵀ dengan basis standar.
+- **Istilah dan definisi:** Dekomposisi tidak unik jika nilai eigen berulang, tetapi hasil penjumlahannya tetap A.
+- **Notasi:** eᵢ menyatakan vektor basis standar ke-i.
+- **Persamaan atau metode:** Pilih basis ortonormal pada ruang eigen, lalu jumlahkan proyeksinya.
+- **Asumsi dan batas:** A simetris real dengan nilai eigen berulang.
+- **Contoh penerapan:** e₁e₁ᵀ + e₂e₂ᵀ = I₂ = A, dan basis lain juga memberi jumlah yang sama.
+- **Kesalahan umum:** Menyimpulkan bahwa dekomposisi spektral selalu unik untuk setiap matriks simetris.
+- **Keterkaitan:** Subbab C di bab ini untuk basis ortonormal. Bab 4 buku ini, Subbab C untuk dimensi ruang eigen.
 
 </details>
 
@@ -10798,44 +11352,94 @@
 <details>
 <summary><strong>Bab 12: Nilai eigen matriks segitiga dan blok</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Nilai eigen matriks segitiga dan blok” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Nilai eigen matriks segitiga dan blok” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Nilai eigen matriks segitiga dan blok diagonal dibaca langsung dari entri diagonal atau dari blok-bloknya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Nilai eigen matriks segitiga dan blok” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menentukan nilai eigen matriks segitiga dan blok diagonal tanpa menyusun seluruh polinomial karakteristik secara manual.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Nilai eigen matriks segitiga dan blok” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Matriks segitiga dan blok diagonal berordo kecil dengan entri real. Pola yang lebih umum untuk bentuk Jordan dibahas di Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Nilai eigen matriks segitiga dan blok</strong></summary>
+<summary><strong>A. Nilai eigen matriks segitiga</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Nilai eigen matriks segitiga dan blok” dalam Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa nilai eigen matriks segitiga adalah entri pada diagonal utamanya.
+- **Cakupan:** Jika A segitiga atas atau bawah, maka p_A(λ) = Π(aᵢᵢ − λ) dan σ(A) = {a₁₁, ⋯, aₙₙ}.
+- **Kedalaman:** Untuk A = [2 5; 0 3], nilai eigennya 2 dan 3.
+- **Istilah dan definisi:** Entri di atas diagonal tidak memengaruhi nilai eigen, tetapi dapat memengaruhi vektor eigen.
+- **Notasi:** aᵢᵢ menyatakan entri diagonal ke-i matriks A.
+- **Persamaan atau metode:** Baca entri diagonal, lalu verifikasi dengan det(A − λI) = Π(aᵢᵢ − λ).
+- **Asumsi dan batas:** A segitiga atas atau bawah berordo n × n dengan entri real.
+- **Contoh penerapan:** A − λI untuk A = [2 5; 0 3] memiliki determinan (2 − λ)(3 − λ).
+- **Kesalahan umum:** Menghitung jumlah entri diagonal sebagai nilai eigen, bukan entri diagonalnya sendiri.
+- **Keterkaitan:** Buku 06 Bab 10 Subbab E untuk determinan matriks segitiga. Bab 3 buku ini, Subbab C untuk polinomial 3×3.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Nilai eigen matriks segitiga dan blok</strong></summary>
+<summary><strong>B. Contoh segitiga 3×3</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Nilai eigen matriks segitiga dan blok” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Nilai eigen matriks segitiga dan blok</strong></summary>
-
-**Brief:** Susun alur metode untuk “Nilai eigen matriks segitiga dan blok”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Nilai eigen matriks segitiga dan blok</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Nilai eigen matriks segitiga dan blok” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan nilai eigen matriks segitiga 3×3 dengan membaca diagonal.
+- **Cakupan:** Nilai eigen matriks segitiga 3×3 adalah a₁₁, a₂₂, dan a₃₃.
+- **Kedalaman:** Untuk A = [1 4 2; 0 2 7; 0 0 −3], nilai eigennya 1, 2, dan −3.
+- **Istilah dan definisi:** Multiplisitas aljabar setiap nilai eigen sama dengan banyaknya kemunculan pada diagonal.
+- **Notasi:** am(λ) menyatakan banyaknya kemunculan λ pada diagonal segitiga.
+- **Persamaan atau metode:** Hitung entri diagonal, lalu kelompokkan nilai yang sama untuk multiplisitas.
+- **Asumsi dan batas:** A segitiga atas berordo 3 × 3 dengan entri real.
+- **Contoh penerapan:** Diagonal A adalah (1, 2, −3), sehingga σ(A) = {1, 2, −3}.
+- **Kesalahan umum:** Menganggap entri 4, 2, 7 di atas diagonal juga nilai eigen.
+- **Keterkaitan:** Subbab A di bab ini untuk aturan umum. Bab 5 buku ini, Subbab A untuk multiplisitas aljabar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Nilai eigen matriks segitiga dan blok</strong></summary>
+<summary><strong>C. Matriks blok diagonal</strong></summary>
 
-**Brief:** Uji “Nilai eigen matriks segitiga dan blok” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan nilai eigen matriks blok diagonal dari nilai eigen tiap blok.
+- **Cakupan:** Untuk M = diag(B, C), σ(M) = σ(B) ∪ σ(C).
+- **Kedalaman:** Untuk M = [2 1 0; 1 2 0; 0 0 5], blok B = [2 1; 1 2] dan C = [5] memberi nilai eigen 1, 3, dan 5.
+- **Istilah dan definisi:** Blok di luar diagonal yang bernilai nol memisahkan persoalan nilai eigen menjadi sub-persoalan.
+- **Notasi:** B dan C menyatakan blok diagonal M.
+- **Persamaan atau metode:** Hitung nilai eigen setiap blok secara terpisah, lalu gabungkan hasilnya.
+- **Asumsi dan batas:** M berbentuk blok diagonal dengan blok persegi.
+- **Contoh penerapan:** σ(B) = {1, 3} dan σ(C) = {5}, sehingga σ(M) = {1, 3, 5}.
+- **Kesalahan umum:** Menggabungkan blok dengan entri tidak nol di posisi luar blok seolah-olah masih berbentuk diagonal.
+- **Keterkaitan:** Subbab B di bab ini untuk segitiga 3×3. Bab 3 buku ini, Subbab B untuk polinomial 2×2.
+
+</details>
+
+<details>
+<summary><strong>D. Polinomial karakteristik blok</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa polinomial karakteristik blok diagonal adalah hasil kali polinomial karakteristik blok-bloknya.
+- **Cakupan:** p_M(λ) = det(M − λI) = p_B(λ) · p_C(λ) untuk M = diag(B, C).
+- **Kedalaman:** Untuk M di Subbab C, p_B(λ) = λ² − 4λ + 3 dan p_C(λ) = 5 − λ, sehingga p_M(λ) = (λ − 1)(λ − 3)(5 − λ).
+- **Istilah dan definisi:** Sifat ini berasal dari determinan matriks blok diagonal.
+- **Notasi:** p_B dan p_C menyatakan polinomial karakteristik blok B dan C.
+- **Persamaan atau metode:** Hitung p_B dan p_C, lalu kalikan keduanya.
+- **Asumsi dan batas:** Blok B dan C berukuran persegi.
+- **Contoh penerapan:** p_M(λ) = (λ − 1)(λ − 3)(5 − λ), dengan akar 1, 3, dan 5.
+- **Kesalahan umum:** Menjumlahkan p_B dan p_C sebagai pengganti perkalian.
+- **Keterkaitan:** Buku 06 Bab 11 untuk determinan hasil kali. Bab 3 buku ini, Subbab A untuk definisi polinomial karakteristik.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: entri diagonal berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali matriks segitiga dengan entri diagonal berulang yang belum tentu dapat didiagonalkan.
+- **Cakupan:** Untuk A = [2 1; 0 2], λ = 2 memiliki am = 2 tetapi mg = 1.
+- **Kedalaman:** Pemeriksaan A − 2I = [0 1; 0 0] yang memiliki rank 1.
+- **Istilah dan definisi:** Nilai eigen berulang pada matriks segitiga dapat menyebabkan diagonalisasi gagal.
+- **Notasi:** mg(2) menyatakan dimensi ruang eigen untuk λ = 2.
+- **Persamaan atau metode:** Hitung rank A − 2I dan bandingkan mg dengan am.
+- **Asumsi dan batas:** Matriks A berordo 2 × 2 segitiga atas.
+- **Contoh penerapan:** E₂ = span{(1, 0)}, sehingga mg(2) = 1 < 2 = am(2).
+- **Kesalahan umum:** Menyimpulkan bahwa setiap matriks segitiga dengan diagonal berulang dapat didiagonalkan.
+- **Keterkaitan:** Subbab E di Bab 5 buku ini untuk kasus serupa. Bab 13 buku ini, Subbab A untuk contoh defektif.
 
 </details>
 
@@ -10844,44 +11448,94 @@
 <details>
 <summary><strong>Bab 13: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kegagalan diagonalitas dan bentuk Jordan pengantar” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Kegagalan diagonalitas dan bentuk Jordan pengantar” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Fokus bab:** Kasus matriks yang gagal didiagonalkan dan pengantar bentuk Jordan sebagai representasi pengganti.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Kegagalan diagonalitas dan bentuk Jordan pengantar” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat mengenali matriks defektif, menjelaskan mengapa diagonalisasi gagal, dan membaca bentuk Jordan 2×2 sebagai pengganti.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kegagalan diagonalitas dan bentuk Jordan pengantar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bentuk Jordan 2×2 sebagai pengantar. Teori Jordan lengkap dan bentuk Jordan untuk ordo yang lebih besar tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
+<summary><strong>A. Contoh matriks defektif</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Kegagalan diagonalitas dan bentuk Jordan pengantar” pada Nilai Eigen dan Diagonalisasi.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan matriks yang tidak dapat didiagonalkan walaupun nilai eigennya real.
+- **Cakupan:** A = [1 1; 0 1] memiliki σ(A) = {1} dengan am(1) = 2 dan mg(1) = 1.
+- **Kedalaman:** Pemeriksaan A − I = [0 1; 0 0] yang hanya memberi satu arah vektor eigen.
+- **Istilah dan definisi:** Karena jumlah vektor eigen bebas kurang dari 2, A tidak dapat didiagonalkan.
+- **Notasi:** σ(A) menyatakan himpunan nilai eigen A.
+- **Persamaan atau metode:** Hitung p_A, lalu hitung mg untuk setiap nilai eigen dan bandingkan dengan am.
+- **Asumsi dan batas:** A adalah matriks 2 × 2 atas bilangan real.
+- **Contoh penerapan:** p_A(λ) = (1 − λ)², sedangkan rank(A − I) = 1 sehingga mg(1) = 1.
+- **Kesalahan umum:** Menganggap matriks dengan nilai eigen berulang selalu tidak dapat didiagonalkan.
+- **Keterkaitan:** Bab 6 buku ini, Subbab E untuk matriks defektif. Bab 5 buku ini, Subbab E untuk akar ganda defektif.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
+<summary><strong>B. Ruang eigen berdimensi satu</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kegagalan diagonalitas dan bentuk Jordan pengantar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kegagalan diagonalitas dan bentuk Jordan pengantar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kegagalan diagonalitas dan bentuk Jordan pengantar” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan ruang eigen pada matriks defektif yang berdimensi lebih kecil dari multiplisitas aljabar.
+- **Cakupan:** E₁ = N(A − I) = span{(1, 0)} untuk A = [1 1; 0 1].
+- **Kedalaman:** Ruang eigen tunggal ini menjadi satu-satunya arah yang dipertahankan oleh A.
+- **Istilah dan definisi:** Dimensi ruang eigen menjadi batas jumlah vektor eigen bebas untuk nilai tersebut.
+- **Notasi:** E₁ menyatakan ruang eigen untuk nilai eigen 1.
+- **Persamaan atau metode:** Selesaikan (A − I)v = 0 dengan reduksi, lalu tulis solusi umumnya.
+- **Asumsi dan batas:** A berukuran 2 × 2 dengan nilai eigen 1 berulang.
+- **Contoh penerapan:** (A − I)(x, y) = (y, 0) = (0, 0) memberi y = 0, sehingga E₁ = {(x, 0)}.
+- **Kesalahan umum:** Menganggap E₁ berdimensi dua karena nilai eigennya berulang.
+- **Keterkaitan:** Subbab A di bab ini untuk contoh. Bab 4 buku ini, Subbab B untuk basis ruang eigen.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
+<summary><strong>C. Blok Jordan 2×2 sebagai pengantar</strong></summary>
 
-**Brief:** Uji “Kegagalan diagonalitas dan bentuk Jordan pengantar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperkenalkan blok Jordan J = [λ 1; 0 λ] sebagai bentuk pengganti diagonal.
+- **Cakupan:** Jika (A − λI)v₁ = 0 dan (A − λI)v₂ = v₁, maka A[v₁ v₂] = [v₁ v₂][λ 1; 0 λ].
+- **Kedalaman:** Untuk A = [1 1; 0 1], v₁ = (1, 0) dan v₂ = (0, 1) memberi bentuk J = [1 1; 0 1].
+- **Istilah dan definisi:** Vektor v₂ disebut vektor rantai karena tidak berada di ruang eigen tetapi dipetakan ke v₁.
+- **Notasi:** J menyatakan blok Jordan berukuran 2 × 2 dengan nilai eigen λ.
+- **Persamaan atau metode:** Cari v₁ dari ruang eigen, lalu cari v₂ yang memenuhi (A − λI)v₂ = v₁.
+- **Asumsi dan batas:** Matriks A berordo 2 × 2 dengan nilai eigen λ berulang.
+- **Contoh penerapan:** (A − I)(0, 1) = (1, 0) = v₁, sehingga v₂ = (0, 1) dipilih.
+- **Kesalahan umum:** Menganggap blok Jordan selalu berbentuk diagonal dengan entri nol di luar diagonal.
+- **Keterkaitan:** Subbab A di bab ini untuk contoh. Bab 7 buku ini, Subbab A untuk menyusun matriks dari basis.
+
+</details>
+
+<details>
+<summary><strong>D. Diagonalisasi sebagai kasus khusus</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan hubungan diagonalisasi dan bentuk Jordan, yaitu diagonal adalah bentuk Jordan tanpa entri 1.
+- **Cakupan:** Jika semua blok Jordan berukuran 1 × 1, maka matriks dapat didiagonalkan.
+- **Kedalaman:** Untuk A = [1 1; 0 1], blok 2 × 2 dengan entri 1 di atas diagonal menunjukkan kegagalan diagonalisasi.
+- **Istilah dan definisi:** Bentuk Jordan menunjukkan struktur yang tersisa ketika vektor eigen tidak cukup.
+- **Notasi:** Blok 1 × 1 menyatakan nilai eigen yang tidak memiliki vektor rantai.
+- **Persamaan atau metode:** Periksa apakah setiap nilai eigen memiliki mg sama dengan am, lalu tentukan struktur bloknya.
+- **Asumsi dan batas:** Matriks yang dibahas adalah matriks berordo 2 × 2 atas bilangan real.
+- **Contoh penerapan:** Jika mg(λ) = am(λ) untuk setiap λ, maka bentuk Jordan menjadi diagonal.
+- **Kesalahan umum:** Menganggap bentuk Jordan dan diagonalisasi adalah dua hal yang tidak berkaitan.
+- **Keterkaitan:** Subbab B di bab ini untuk ruang eigen. Bab 6 buku ini, Subbab C untuk kriteria multiplisitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: matriks nilpoten</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali matriks nilpoten yang memiliki nilai eigen nol berulang dan tidak dapat didiagonalkan.
+- **Cakupan:** N = [0 1; 0 0] memenuhi N² = 0 dan memiliki σ(N) = {0}.
+- **Kedalaman:** Untuk N, am(0) = 2 tetapi mg(0) = 1, sehingga N tidak dapat didiagonalkan.
+- **Istilah dan definisi:** Matriks nilpoten adalah kasus ekstrem pada bentuk Jordan dengan nilai eigen nol.
+- **Notasi:** N menyatakan matriks nilpoten berordo 2.
+- **Persamaan atau metode:** Hitung N², lalu periksa ruang eigen nol.
+- **Asumsi dan batas:** Matriks N berordo 2 × 2 atas bilangan real.
+- **Contoh penerapan:** N² = 0 dan E₀ = span{(1, 0)}, sehingga satu vektor eigen bebas saja.
+- **Kesalahan umum:** Menganggap N = 0 karena N² = 0.
+- **Keterkaitan:** Subbab C di bab ini untuk blok Jordan. Bab 8 buku ini, Subbab E untuk pangkat matriks yang tidak dapat didiagonalkan.
 
 </details>
 
@@ -10890,44 +11544,94 @@
 <details>
 <summary><strong>Bab 14: Nilai eigen atas medan real dan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Nilai eigen atas medan real dan kompleks” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Nilai eigen atas medan real dan kompleks” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Fokus bab:** Nilai eigen kompleks dari matriks real, vektor eigen kompleks, dan perbedaan diagonalisasi atas bilangan real dan kompleks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Nilai eigen atas medan real dan kompleks” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat menemukan nilai eigen kompleks dari matriks real, menulis vektor eigen kompleks, dan menjelaskan mengapa diagonalisasi real dapat gagal.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Nilai eigen atas medan real dan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Nilai eigen kompleks untuk matriks berordo 2 dengan entri real. Penggunaan bilangan kompleks secara umum dijelaskan di Buku 09.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Nilai eigen atas medan real dan kompleks</strong></summary>
+<summary><strong>A. Akar kompleks polinomial karakteristik</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Nilai eigen atas medan real dan kompleks” dalam Nilai Eigen dan Diagonalisasi dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
+**Brief:**
+- **Tujuan:** Menghitung nilai eigen kompleks dari matriks real ketika polinomial karakteristik tidak memiliki akar real.
+- **Cakupan:** Akar kompleks λ = a ± bi dari p_A(λ) juga merupakan nilai eigen A atas bilangan kompleks.
+- **Kedalaman:** Untuk A = [0 −1; 1 0], p_A(λ) = λ² + 1 dengan akar λ = i dan λ = −i.
+- **Istilah dan definisi:** Matriks real dapat memiliki nilai eigen kompleks tanpa mengubah entri real pada A.
+- **Notasi:** i menyatakan satuan imajiner dengan i² = −1.
+- **Persamaan atau metode:** Faktorkan p_A(λ) atas bilangan kompleks, lalu baca akar-akarnya.
+- **Asumsi dan batas:** A adalah matriks real 2 × 2.
+- **Contoh penerapan:** det([−λ −1; 1 −λ]) = λ² + 1, sehingga σ(A) = {i, −i}.
+- **Kesalahan umum:** Menyatakan bahwa matriks dengan akar kompleks tidak memiliki nilai eigen.
+- **Keterkaitan:** Buku 09 Bab 2 untuk bentuk a+bi. Bab 3 buku ini, Subbab D untuk akar sebagai nilai eigen.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Nilai eigen atas medan real dan kompleks</strong></summary>
+<summary><strong>B. Rotasi tanpa nilai eigen real</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Nilai eigen atas medan real dan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Nilai eigen atas medan real dan kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Nilai eigen atas medan real dan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Hubungkan det(A−λI)=0 dengan ruang ker(A−λI), multiplisitas, dan syarat keberadaan basis eigen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Nilai eigen atas medan real dan kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Nilai eigen atas medan real dan kompleks” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa rotasi bidang tidak memiliki vektor eigen real untuk sudut yang bukan kelipatan π.
+- **Cakupan:** Rotasi 90° berlawanan arah jarum jam memiliki matriks [0 −1; 1 0].
+- **Kedalaman:** Rotasi ini mengubah setiap arah real, sehingga tidak ada arah yang dipertahankan.
+- **Istilah dan definisi:** Nilai eigen kompleks menangkap perilaku rotasi yang tidak terlihat pada bilangan real.
+- **Notasi:** R₉₀ menyatakan rotasi 90° berlawanan arah jarum jam.
+- **Persamaan atau metode:** Periksa apakah ada vektor real v dengan R₉₀v = λv untuk λ real.
+- **Asumsi dan batas:** Transformasi dipandang pada R².
+- **Contoh penerapan:** R₉₀(1, 0) = (0, 1), yang tidak sejajar dengan (1, 0), sehingga tidak ada nilai eigen real.
+- **Kesalahan umum:** Menganggap rotasi memiliki nilai eigen real karena determinannya bernilai satu.
+- **Keterkaitan:** Subbab A di bab ini untuk nilai eigen kompleks. Bab 13 buku ini, Subbab B untuk ruang eigen.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Nilai eigen atas medan real dan kompleks</strong></summary>
+<summary><strong>C. Vektor eigen kompleks</strong></summary>
 
-**Brief:** Uji “Nilai eigen atas medan real dan kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung vektor eigen kompleks untuk nilai eigen kompleks dari matriks real.
+- **Cakupan:** Untuk λ = i, vektor eigen memenuhi (A − iI)v = 0.
+- **Kedalaman:** Untuk A = [0 −1; 1 0] dan λ = i, vektor eigen (1, −i).
+- **Istilah dan definisi:** Vektor eigen kompleks dapat dikalikan skalar kompleks tak nol dan tetap merupakan vektor eigen.
+- **Notasi:** v ∈ Cⁿ menyatakan vektor kolom dengan entri kompleks.
+- **Persamaan atau metode:** Selesaikan (A − iI)v = 0 dengan eliminasi atas bilangan kompleks.
+- **Asumsi dan batas:** A adalah matriks real dan λ = i.
+- **Contoh penerapan:** A(1, −i) = (i, 1) = i(1, −i), sehingga (1, −i) vektor eigen untuk λ = i.
+- **Kesalahan umum:** Menganggap vektor eigen kompleks harus bernilai real.
+- **Keterkaitan:** Buku 09 Bab 3 untuk operasi bilangan kompleks. Bab 2 buku ini, Subbab C untuk penulisan sistem homogen.
+
+</details>
+
+<details>
+<summary><strong>D. Diagonalisasi atas kompleks dan atas real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan diagonalisasi atas bilangan kompleks dan atas bilangan real.
+- **Cakupan:** Atas C, A = [0 −1; 1 0] dapat didiagonalkan sebagai PDP⁻¹ dengan D = diag(i, −i).
+- **Kedalaman:** Untuk P = [1 1; −i i], AP = PD sehingga A = PDP⁻¹ atas bilangan kompleks.
+- **Istilah dan definisi:** Atas R, A tidak dapat didiagonalkan karena tidak memiliki nilai eigen real.
+- **Notasi:** P dan D berentri kompleks pada diagonalisasi atas C.
+- **Persamaan atau metode:** Hitung nilai eigen kompleks, lalu periksa AP = PD dengan P dari vektor eigen kompleks.
+- **Asumsi dan batas:** Matriks A real dengan dua nilai eigen kompleks berbeda.
+- **Contoh penerapan:** AP = [i −i; 1 1] = PD untuk P dan D yang diberikan.
+- **Kesalahan umum:** Menyimpulkan bahwa matriks real yang tidak memiliki nilai eigen real tidak pernah dapat didiagonalkan atas C.
+- **Keterkaitan:** Subbab C di bab ini untuk vektor kompleks. Bab 6 buku ini, Subbab A untuk definisi diagonalisasi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar kompleks berpasangan pada matriks real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa akar kompleks dari matriks real selalu datang berpasangan konjugat.
+- **Cakupan:** Jika a ± bi adalah nilai eigen matriks real, maka keduanya muncul sebagai akar konjugat pada p_A(λ).
+- **Kedalaman:** Untuk A = [1 −2; 2 1], p_A(λ) = λ² − 2λ + 5 dengan akar 1 ± 2i.
+- **Istilah dan definisi:** Pasangan konjugat menjamin koefisien p_A tetap real.
+- **Notasi:** z̄ menyatakan konjugat bilangan kompleks z.
+- **Persamaan atau metode:** Hitung jumlah dan hasil kali akar untuk memastikan koefisien real.
+- **Asumsi dan batas:** A adalah matriks real 2 × 2 dengan akar kompleks.
+- **Contoh penerapan:** Jumlah akar 2 = tr A dan hasil kali 5 = det A, sehingga p_A(λ) = λ² − 2λ + 5.
+- **Kesalahan umum:** Menganggap satu akar kompleks cukup untuk menentukan seluruh nilai eigen matriks real.
+- **Keterkaitan:** Buku 09 Bab 12 untuk konjugasi dan akar berpasangan. Bab 15 buku ini, Subbab B untuk jejak dan determinan.
 
 </details>
 
@@ -10936,44 +11640,94 @@
 <details>
 <summary><strong>Bab 15: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Interpretasi, verifikasi numerik, dan batas metode” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Interpretasi, verifikasi numerik, dan batas metode”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Interpretasi nilai eigen, pemeriksaan hasil melalui jejak dan determinan, serta batas metode perhitungan manual.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Interpretasi, verifikasi numerik, dan batas metode”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat memeriksa hasil nilai eigen dengan dua cara, menafsirkan faktor skala, dan menjelaskan batas metode pada matriks besar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Interpretasi, verifikasi numerik, dan batas metode” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada matriks berdimensi hingga; bentuk Jordan hanya pengantar dan operator berdimensi tak hingga tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pemeriksaan untuk matriks berordo kecil. Metode numerik untuk matriks berordo besar dan analisis galat tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
+<summary><strong>A. Interpretasi nilai eigen sebagai faktor skala</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Interpretasi, verifikasi numerik, dan batas metode” dalam Nilai Eigen dan Diagonalisasi; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menafsirkan nilai eigen sebagai faktor pemanjangan atau pemendekan arah tertentu.
+- **Cakupan:** Jika Av = λv, maka λ menyatakan berapa kali v diregangkan oleh A.
+- **Kedalaman:** Untuk A = [2 1; 1 2], arah (1, 1) diregangkan tiga kali dan arah (1, −1) tetap dengan faktor satu.
+- **Istilah dan definisi:** Nilai eigen negatif membalik arah vektor eigen, dan nilai eigen nol memampatkan arah tersebut menjadi titik.
+- **Notasi:** λ menyatakan faktor skala pada arah vektor eigen v.
+- **Persamaan atau metode:** Baca λ dari hasil Av dibanding v, lalu tafsirkan tandanya.
+- **Asumsi dan batas:** Vektor eigen dipandang sebagai arah tetap transformasi.
+- **Contoh penerapan:** A(1, 1) = 3(1, 1) dan A(1, −1) = 1(1, −1) untuk A = [2 1; 1 2].
+- **Kesalahan umum:** Menafsirkan semua vektor di R² diregangkan dengan faktor yang sama.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk faktor skala. Subbab A di bab ini untuk interpretasi formal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
+<summary><strong>B. Pemeriksaan jejak dan determinan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Interpretasi, verifikasi numerik, dan batas metode” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
-
-**Brief:** Susun alur metode untuk “Interpretasi, verifikasi numerik, dan batas metode”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Interpretasi, verifikasi numerik, dan batas metode” dalam Nilai Eigen dan Diagonalisasi; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan jumlah nilai eigen dan hasil kali nilai eigen untuk memeriksa hasil.
+- **Cakupan:** Jumlah nilai eigen sama dengan jejak matriks, dan hasil kali nilai eigen sama dengan determinan.
+- **Kedalaman:** Untuk A = [2 1; 1 2], 1 + 3 = 4 = tr A dan 1 · 3 = 3 = det A.
+- **Istilah dan definisi:** Pemeriksaan ini mendeteksi banyak kesalahan perhitungan dengan cepat.
+- **Notasi:** tr A menyatakan jejak A dan det A menyatakan determinan A.
+- **Persamaan atau metode:** Jumlahkan nilai eigen dan bandingkan dengan tr A; kalikan nilai eigen dan bandingkan dengan det A.
+- **Asumsi dan batas:** A adalah matriks persegi berordo n dengan nilai eigen dihitung sebagai akar p_A.
+- **Contoh penerapan:** Untuk A = [4 2; 2 1], 0 + 5 = 5 = tr A dan 0 · 5 = 0 = det A.
+- **Kesalahan umum:** Menganggap pemeriksaan ini cukup untuk membuktikan bahwa setiap nilai eigen benar.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk jejak dan determinan 2×2. Buku 06 Bab 10 untuk determinan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
+<summary><strong>C. Verifikasi Av = λv</strong></summary>
 
-**Brief:** Uji “Interpretasi, verifikasi numerik, dan batas metode” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa setiap pasangan nilai dan vektor eigen dengan menghitung Av dan λv.
+- **Cakupan:** Pasangan (λ, v) benar jika Av − λv = 0.
+- **Kedalaman:** Untuk A = [2 1; 1 2] dan λ = 1, vektor (1, −1) memenuhi Av = v.
+- **Istilah dan definisi:** Verifikasi per pasangan wajib dilakukan sebelum hasil dipakai pada diagonalisasi.
+- **Notasi:** Residu r = Av − λv menyatakan ukuran ketidaksesuaian pasangan (λ, v).
+- **Persamaan atau metode:** Hitung Av, hitung λv, lalu kurangkan untuk memperoleh residu.
+- **Asumsi dan batas:** Vektor v tak nol dan λ bilangan yang diuji.
+- **Contoh penerapan:** A(1, −1) − 1·(1, −1) = (1, −1) − (1, −1) = (0, 0).
+- **Kesalahan umum:** Memeriksa hanya satu komponen residu lalu menyatakan pasangan benar.
+- **Keterkaitan:** Subbab B di bab ini untuk pemeriksaan jejak. Bab 2 buku ini, Subbab A untuk definisi.
+
+</details>
+
+<details>
+<summary><strong>D. Batas metode untuk matriks berordo besar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa perhitungan akar polinomial karakteristik manual terbatas pada ordo kecil.
+- **Cakupan:** Untuk ordo besar, akar polinomial karakteristik sulit dihitung eksak dan biasanya memakai metode numerik.
+- **Kedalaman:** Matriks 2 × 2 dan 3 × 3 dapat dihitung eksak dengan rumus atau faktorisasi, tetapi ordo yang lebih besar tidak.
+- **Istilah dan definisi:** Metode numerik dan analisis galatnya berada di luar cakupan buku ini.
+- **Notasi:** Ordo matriks dinyatakan sebagai n dalam pembahasan ini.
+- **Persamaan atau metode:** Gunakan pemeriksaan jejak dan determinan sebagai uji awal sebelum mengandalkan hasil numerik.
+- **Asumsi dan batas:** Pembahasan manual dibatasi pada matriks berordo kecil dengan entri real.
+- **Contoh penerapan:** Polinomial karakteristik 2×2 dapat diselesaikan dengan rumus kuadrat, sedangkan ordo lima tidak memiliki rumus umum yang sederhana.
+- **Kesalahan umum:** Menganggap hasil numerik selalu benar tanpa memeriksa jejak, determinan, atau residu.
+- **Keterkaitan:** Bab 8 buku ini, Subbab E untuk batas pangkat matriks. Buku 06 Bab 15 untuk pemeriksaan hasil model matriks.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: skala vektor eigen tidak unik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa vektor eigen hanya unik sampai kelipatan nonnol dan mengapa normalisasi perlu disebut.
+- **Cakupan:** Jika v adalah vektor eigen, maka cv dengan c ≠ 0 juga vektor eigen dengan nilai eigen sama.
+- **Kedalaman:** Untuk A = [2 1; 1 2], (1, 1) dan (2, 2) keduanya vektor eigen dengan λ = 3.
+- **Istilah dan definisi:** Normalisasi memilih satu representasi dengan panjang satu, sehingga hasil dapat dibandingkan.
+- **Notasi:** c menyatakan skalar tak nol yang mengalikan vektor eigen.
+- **Persamaan atau metode:** Bagi vektor eigen dengan normanya jika diperlukan representasi standar.
+- **Asumsi dan batas:** Nilai eigen λ tetap pada setiap kelipatan vektor eigen.
+- **Contoh penerapan:** (2, 2)/‖(2, 2)‖ = (1/√2, 1/√2) adalah vektor eigen ternormalisasi untuk λ = 3.
+- **Kesalahan umum:** Menganggap vektor eigen yang dinormalisasi berbeda nilai eigennya dari versi yang tidak dinormalisasi.
+- **Keterkaitan:** Subbab A di bab ini untuk interpretasi. Subbab C di bab ini untuk verifikasi pasangan.
 
 </details>
 
@@ -10983,66 +11737,121 @@
 
 ---
 
+
 <details>
 <summary><strong>Buku 09: Bilangan Kompleks: Operasi, Geometri, dan Polinomial</strong></summary>
 
-**Fokus:** Bilangan Kompleks — Bentuk a+bi, operasi, konjugat, modulus, argumen, bentuk polar/eksponensial, De Moivre, akar ke-n, dan geometri bidang kompleks.
+**Fokus:** Bentuk a+bi, operasi aljabar, konjugat, modulus, argumen, bentuk polar dan eksponensial, rumus De Moivre, akar ke-n, dan geometri bidang kompleks.
 
 **Level:** Dasar hingga menengah
 
-**Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen.
+**Posisi dalam seri:** Buku kesembilan cabang Aljabar. Buku ini memberi penjelasan formal bilangan kompleks yang dirujuk oleh Buku 02 Bab 7 (solusi kompleks persamaan kuadrat) dan Buku 03 Bab 10 (faktorisasi atas bilangan kompleks). Buku 08 Bab 14 membahas nilai eigen atas medan kompleks dan bergantung pada buku ini.
+
+**Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen. Untuk Bab 10 sampai Bab 12, polinomial dasar dari Buku 03 Bab 1 sampai Bab 4 sangat membantu.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 5 merupakan jalur inti aljabar kompleks. Bab 6 sampai Bab 10 membahas argumen, bentuk polar, dan akar. Bab 11 sampai Bab 14 membahas polinomial, konjugasi, transformasi, dan identitas. Bab 15 merangkum pemodelan dan pemeriksaan.
 
 **Tujuan buku:** Menghubungkan operasi bilangan kompleks dengan geometri bidang dan akar polinomial.
 
-**Cakupan:** Bentuk a+bi, operasi, konjugat, modulus, argumen, bentuk polar/eksponensial, De Moivre, akar ke-n, dan geometri bidang kompleks.
+**Cakupan:** Bentuk a+bi; kesamaan bilangan kompleks; penjumlahan, perkalian, dan pembagian; konjugat; modulus dan jarak; argumen; bentuk polar dan eksponensial; rumus De Moivre; akar ke-n; akar polinomial dan konjugasi; transformasi geometris sederhana; identitas trigonometri; pemodelan osilasi.
 
-**Batas cakupan:** Tidak membahas analisis kompleks, integral kontur, atau teori medan kompleks abstrak.
+**Batas cakupan:** Tidak membahas analisis kompleks, integral kontur, atau teori medan kompleks abstrak. Bilangan kompleks dibahas sebagai pasangan bilangan real dengan operasi aljabar, tanpa konstruksi aksiomatik.
 
 **Hasil belajar:** Menghitung operasi kompleks dalam bentuk kartesius dan polar; menggunakan konjugat, modulus, dan argumen; menerapkan rumus De Moivre untuk pangkat dan akar; menafsirkan akar kompleks polinomial.
 
-**Pola evaluasi:** Nilai operasi kartesius/polar, perhitungan akar, argumen modulo 2π, dan interpretasi geometris.
+**Pola evaluasi:** Nilai operasi kartesius dan polar, perhitungan akar, argumen modulo 2π, dan interpretasi geometris.
 
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan real</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi perluasan bilangan real” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Motivasi perluasan bilangan real”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Alasan bilangan real tidak memuat akar setiap persamaan kuadrat, dan munculnya satuan imajiner i.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Motivasi perluasan bilangan real”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menjelaskan mengapa x² + 1 = 0 tidak memiliki solusi real dan menyatakan i sebagai salah satu solusinya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi perluasan bilangan real” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Motivasi dan notasi awal bilangan kompleks. Operasi formal dibahas mulai Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Motivasi perluasan bilangan real</strong></summary>
+<summary><strong>A. Persamaan x² + 1 = 0</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Motivasi perluasan bilangan real” dalam Bilangan Kompleks dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa persamaan x² + 1 = 0 tidak memiliki solusi dalam bilangan real.
+- **Cakupan:** Kuadrat bilangan real selalu nonnegatif, sehingga x² = −1 tidak dipenuhi oleh x real.
+- **Kedalaman:** Pembandingan x² = 4 yang memiliki solusi ±2 dengan x² = −4 yang memerlukan satuan imajiner.
+- **Istilah dan definisi:** Bilangan real tidak cukup untuk menyatakan akar setiap persamaan kuadrat dengan koefisien real.
+- **Notasi:** x ∈ R menyatakan variabel bilangan real; i menyatakan satuan imajiner.
+- **Persamaan atau metode:** Tulis x² = −1 sebagai x² = i², lalu ambil akar dengan memperkenalkan i.
+- **Asumsi dan batas:** Koefisien dan variabel berada di bidang bilangan real pada awal pembahasan.
+- **Contoh penerapan:** x² = −4 memberi x = ±2i, dengan (2i)² = 4i² = −4.
+- **Kesalahan umum:** Menganggap x² + 1 = 0 memiliki solusi real karena bentuknya sederhana.
+- **Keterkaitan:** Buku 01 Bab 1 untuk notasi variabel. Bab 2 buku ini, Subbab A untuk bentuk a+bi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Motivasi perluasan bilangan real</strong></summary>
+<summary><strong>B. Bidang kompleks sebagai pasangan bilangan real</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Motivasi perluasan bilangan real” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Motivasi perluasan bilangan real</strong></summary>
-
-**Brief:** Susun alur metode untuk “Motivasi perluasan bilangan real”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Motivasi perluasan bilangan real</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Motivasi perluasan bilangan real” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bilangan kompleks sebagai pasangan terurut bilangan real pada bidang.
+- **Cakupan:** Setiap bilangan kompleks a + bi berpadanan dengan titik (a, b) pada bidang koordinat.
+- **Kedalaman:** Titik 3 + 4i berpadanan dengan (3, 4) pada bidang kompleks.
+- **Istilah dan definisi:** Sumbu horizontal disebut sumbu real dan sumbu vertikal disebut sumbu imajiner.
+- **Notasi:** a dan b menyatakan bilangan real; bidang kompleks dinyatakan sebagai C.
+- **Persamaan atau metode:** Gambar titik (a, b) dengan a sebagai koordinat horizontal dan b sebagai vertikal.
+- **Asumsi dan batas:** Bilangan kompleks dibahas dalam bidang koordinat yang sama dengan R².
+- **Contoh penerapan:** Bilangan −2 + 5i berada di kuadran II, karena a < 0 dan b > 0.
+- **Kesalahan umum:** Menyamakan titik (a, b) dengan bilangan a + bi tanpa memperhatikan urutan komponen.
+- **Keterkaitan:** Buku 07 Bab 1 untuk vektor di R². Bab 5 buku ini untuk jarak pada bidang kompleks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Motivasi perluasan bilangan real</strong></summary>
+<summary><strong>C. Mengapa bilangan real tidak cukup</strong></summary>
 
-**Brief:** Uji “Motivasi perluasan bilangan real” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa persamaan kuadrat dengan diskriminan negatif memerlukan bilangan kompleks.
+- **Cakupan:** Persamaan ax² + bx + c = 0 dengan D = b² − 4ac < 0 memiliki akar kompleks konjugat.
+- **Kedalaman:** Persamaan x² − 2x + 5 = 0 memiliki akar 1 ± 2i.
+- **Istilah dan definisi:** Akar kompleks selalu datang berpasangan untuk koefisien real, seperti dibahas di Bab 12.
+- **Notasi:** D menyatakan diskriminan persamaan kuadrat.
+- **Persamaan atau metode:** Hitung D, lalu jika D < 0 tulis akar sebagai (−b ± i√(−D)) / (2a).
+- **Asumsi dan batas:** Koefisien a, b, dan c adalah bilangan real dengan a ≠ 0.
+- **Contoh penerapan:** Untuk x² − 2x + 5 = 0, D = 4 − 20 = −16 dan akarnya 1 ± 2i.
+- **Kesalahan umum:** Menyimpulkan bahwa persamaan kuadrat tanpa akar real tidak memiliki solusi sama sekali.
+- **Keterkaitan:** Buku 02 Bab 7 untuk persamaan kuadrat. Bab 11 buku ini untuk akar polinomial.
+
+</details>
+
+<details>
+<summary><strong>D. Hubungan dengan faktorisasi polinomial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa faktorisasi polinomial atas bilangan kompleks lebih lengkap daripada atas bilangan real.
+- **Cakupan:** x² + 1 = (x − i)(x + i) atas bilangan kompleks, tetapi tidak dapat difaktorkan atas R menjadi faktor linear.
+- **Kedalaman:** Pemeriksaan (x − i)(x + i) = x² − i² = x² + 1.
+- **Istilah dan definisi:** Faktorisasi atas C memberi akar polinomial yang tidak tampak pada faktorisasi real.
+- **Notasi:** x ∈ C menyatakan variabel pada polinomial atas bilangan kompleks.
+- **Persamaan atau metode:** Ganti x dengan i dan −i untuk memeriksa akar, lalu tulis faktor linear.
+- **Asumsi dan batas:** Koefisien polinomial berada di R.
+- **Contoh penerapan:** x² + 1 memiliki akar i dan −i, sehingga x² + 1 = (x − i)(x + i).
+- **Kesalahan umum:** Menganggap x² + 1 tidak memiliki faktorisasi apa pun dalam bilangan kompleks.
+- **Keterkaitan:** Buku 03 Bab 9 untuk faktorisasi atas bilangan real. Buku 03 Bab 10 untuk faktorisasi atas bilangan kompleks.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: akar real berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus diskriminan nol, yaitu akar real berulang yang tidak memerlukan bilangan kompleks.
+- **Cakupan:** Jika D = 0, persamaan kuadrat memiliki satu akar real berulang −b/(2a).
+- **Kedalaman:** Untuk x² − 2x + 1 = 0, D = 0 dan akarnya x = 1 dengan multiplisitas dua.
+- **Istilah dan definisi:** Akar real berulang tetap merupakan bilangan kompleks dengan bagian imajiner nol.
+- **Notasi:** D = b² − 4ac menyatakan diskriminan persamaan kuadrat.
+- **Persamaan atau metode:** Hitung D, lalu jika D = 0 tulis satu akar berulang sebagai −b/(2a).
+- **Asumsi dan batas:** Koefisien real dan a ≠ 0.
+- **Contoh penerapan:** x² − 2x + 1 = (x − 1)², sehingga akar 1 muncul dua kali.
+- **Kesalahan umum:** Menganggap setiap akar ganda harus berupa bilangan kompleks yang tidak real.
+- **Keterkaitan:** Subbab C di bab ini untuk diskriminan negatif. Buku 03 Bab 8 untuk akar polinomial dan multiplisitas.
 
 </details>
 
@@ -11051,44 +11860,94 @@
 <details>
 <summary><strong>Bab 2: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk a+bi dan kesamaan bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Bentuk a+bi dan kesamaan bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Penulisan bilangan kompleks dalam bentuk z = a + bi, bagian real dan imajiner, serta syarat kesamaan dua bilangan kompleks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Bentuk a+bi dan kesamaan bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat membaca bagian real dan imajiner suatu bilangan kompleks, mengenali bilangan real dan imajiner murni, serta memeriksa kesamaan dua bilangan kompleks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk a+bi dan kesamaan bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bentuk a+bi dan kesamaan bilangan kompleks. Operasi aljabar dibahas di Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
+<summary><strong>A. Bentuk a+bi dan bagian-bagiannya</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Bentuk a+bi dan kesamaan bilangan kompleks” dalam Bilangan Kompleks; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bilangan kompleks z dalam bentuk a + bi dan membaca bagian real serta imajinernya.
+- **Cakupan:** Untuk z = a + bi, Re z = a dan Im z = b, dengan a dan b bilangan real.
+- **Kedalaman:** Untuk z = 3 − 4i, Re z = 3 dan Im z = −4.
+- **Istilah dan definisi:** Bagian imajiner adalah bilangan real b, bukan bilangan b·i.
+- **Notasi:** Re z dan Im z menyatakan bagian real dan bagian imajiner z.
+- **Persamaan atau metode:** Tulis z dalam bentuk a + bi, lalu baca a sebagai Re z dan b sebagai Im z.
+- **Asumsi dan batas:** a dan b berada di R, dan i² = −1.
+- **Contoh penerapan:** z = −5 + 0i memiliki Im z = 0, sehingga z adalah bilangan real.
+- **Kesalahan umum:** Menganggap Im z = bi, padahal Im z sudah berupa bilangan real.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk pasangan bilangan real. Buku 01 Bab 1 untuk notasi simbol.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
+<summary><strong>B. Syarat kesamaan dua bilangan kompleks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk a+bi dan kesamaan bilangan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bentuk a+bi dan kesamaan bilangan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk a+bi dan kesamaan bilangan kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan syarat dua bilangan kompleks sama dalam bentuk bagian real dan imajinernya.
+- **Cakupan:** a + bi = c + di jika dan hanya jika a = c dan b = d.
+- **Kedalaman:** Dari 2x + 3i = 4 − yi, diperoleh 2x = 4 dan 3 = −y, sehingga x = 2 dan y = −3.
+- **Istilah dan definisi:** Kesamaan bilangan kompleks dibaca sebagai dua persamaan real terpisah.
+- **Notasi:** x dan y dalam pemeriksaan kesamaan adalah bilangan real.
+- **Persamaan atau metode:** Samakan bagian real kedua ruas, lalu samakan bagian imajinernya.
+- **Asumsi dan batas:** Variabel dalam persamaan bernilai real.
+- **Contoh penerapan:** Dari 2x + 3i = 4 − yi, diperoleh x = 2 dan y = −3.
+- **Kesalahan umum:** Menyamakan 2x dengan 4 sekaligus menyamakan 3 dengan 4.
+- **Keterkaitan:** Buku 02 Bab 2 untuk prinsip kesetaraan pada kedua ruas. Bab 1 buku ini, Subbab A untuk persamaan x² + 1 = 0.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
+<summary><strong>C. Bilangan real dan imajiner murni</strong></summary>
 
-**Brief:** Uji “Bentuk a+bi dan kesamaan bilangan kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali bilangan real dan bilangan imajiner murni sebagai kasus khusus bentuk a + bi.
+- **Cakupan:** z real jika Im z = 0, dan z imajiner murni jika Re z = 0 dengan z ≠ 0.
+- **Kedalaman:** Untuk z = 7, Im z = 0 dan z real; untuk z = −2i, Re z = 0 dan z imajiner murni.
+- **Istilah dan definisi:** Bilangan real adalah bagian dari bilangan kompleks dengan bagian imajiner nol.
+- **Notasi:** Istilah imajiner murni dipakai untuk z yang bagian realnya nol.
+- **Persamaan atau metode:** Periksa Im z untuk menentukan bilangan real, dan Re z untuk imajiner murni.
+- **Asumsi dan batas:** z berada di C dengan a dan b real.
+- **Contoh penerapan:** z = 0 memiliki Re z = 0 dan Im z = 0, sehingga z dianggap bilangan real.
+- **Kesalahan umum:** Menganggap bilangan imajiner murni tidak termasuk bilangan kompleks.
+- **Keterkaitan:** Subbab A di bab ini untuk bagian real dan imajiner. Bab 4 buku ini, Subbab B untuk konjugat bilangan real.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat satuan imajiner</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung pangkat i dengan memakai i² = −1 secara berulang.
+- **Cakupan:** i² = −1, i³ = −i, i⁴ = 1, dan pola berulang setiap empat pangkat.
+- **Kedalaman:** Pemeriksaan i⁵ = i dan i⁶ = −1 mengikuti pola yang sama.
+- **Istilah dan definisi:** Pangkat bilangan bulat k dari i hanya bergantung pada sisa pembagian k dengan 4.
+- **Notasi:** iᵏ menyatakan satuan imajiner dipangkatkan k dengan k bilangan asli.
+- **Persamaan atau metode:** Bagi k dengan 4, lalu pakai sisa untuk memilih salah satu nilai i⁰, i¹, i², atau i³.
+- **Asumsi dan batas:** k bilangan asli dan i² = −1.
+- **Contoh penerapan:** i¹⁰ = i² = −1, karena 10 dibagi 4 bersisa 2.
+- **Kesalahan umum:** Menganggap i³ = i karena pola i¹ dan i³ dianggap sama.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi i. Buku 03 Bab 4 untuk perkalian pangkat polinomial.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nol dan bilangan real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bentuk a + bi untuk nol dan bilangan real sebagai kasus batas.
+- **Cakupan:** 0 = 0 + 0i dan setiap bilangan real a = a + 0i.
+- **Kedalaman:** Pemeriksaan z = 0 dan z = 5 pada bentuk a + bi.
+- **Istilah dan definisi:** Bentuk a + bi berlaku untuk seluruh bilangan kompleks, termasuk nol dan bilangan real.
+- **Notasi:** 0 menyatakan bilangan kompleks dengan a = 0 dan b = 0.
+- **Persamaan atau metode:** Tulis setiap bilangan dalam bentuk a + bi, lalu cek apakah b = 0 atau a = 0.
+- **Asumsi dan batas:** a dan b bilangan real, sehingga 0 = 0 + 0i dan 5 = 5 + 0i berada di bidang kompleks.
+- **Contoh penerapan:** 5 = 5 + 0i, dan 0 = 0 + 0i.
+- **Kesalahan umum:** Menganggap bilangan kompleks dapat diurutkan seperti bilangan real pada seluruh bidang.
+- **Keterkaitan:** Subbab B di bab ini untuk kesamaan. Bab 5 buku ini, Subbab B untuk jarak ke nol.
 
 </details>
 
@@ -11097,44 +11956,94 @@
 <details>
 <summary><strong>Bab 3: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penjumlahan, pengurangan, dan perkalian kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Penjumlahan, pengurangan, dan perkalian kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Operasi penjumlahan, pengurangan, dan perkalian bilangan kompleks dengan aturan i² = −1.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Penjumlahan, pengurangan, dan perkalian kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menghitung jumlah, selisih, dan hasil kali dua bilangan kompleks serta memangkatkannya dengan perkalian berulang.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Penjumlahan, pengurangan, dan perkalian kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Operasi dasar penjumlahan, pengurangan, dan perkalian. Pembagian dan konjugat dibahas di Bab 4.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
+<summary><strong>A. Penjumlahan dan pengurangan</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Penjumlahan, pengurangan, dan perkalian kompleks” dalam Bilangan Kompleks. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjumlahkan dan mengurangkan bilangan kompleks dengan memisahkan bagian real dan imajiner.
+- **Cakupan:** (a + bi) + (c + di) = (a + c) + (b + d)i dan (a + bi) − (c + di) = (a − c) + (b − d)i.
+- **Kedalaman:** Untuk (2 + 3i) + (1 − 5i) = 3 − 2i.
+- **Istilah dan definisi:** Penjumlahan bilangan kompleks sama dengan penjumlahan vektor pada R².
+- **Notasi:** Bagian real dijumlahkan dengan bagian real, dan bagian imajiner dengan bagian imajiner.
+- **Persamaan atau metode:** Jumlahkan atau kurangkan bagian real, lalu bagian imajiner secara terpisah.
+- **Asumsi dan batas:** Semua bilangan berada di bidang kompleks C.
+- **Contoh penerapan:** (4 + i) − (1 + 3i) = 3 − 2i.
+- **Kesalahan umum:** Menjumlahkan bagian imajiner dengan bagian real sehingga bentuk a + bi rusak.
+- **Keterkaitan:** Buku 07 Bab 2 untuk aksioma penjumlahan vektor. Bab 1 buku ini, Subbab B untuk pasangan bilangan real.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
+<summary><strong>B. Perkalian bilangan kompleks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Penjumlahan, pengurangan, dan perkalian kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Penjumlahan, pengurangan, dan perkalian kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Penjumlahan, pengurangan, dan perkalian kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung hasil kali dua bilangan kompleks dengan distribusi dan i² = −1.
+- **Cakupan:** (a + bi)(c + di) = (ac − bd) + (ad + bc)i.
+- **Kedalaman:** Hasil kali (2 + 3i)(1 − i) dihitung dengan distribusi lalu i² = −1, sehingga hasilnya 5 + i.
+- **Istilah dan definisi:** Perkalian dilakukan seperti perkalian dua binomial, lalu i² diganti dengan −1.
+- **Notasi:** Hasil kali menghasilkan bagian real ac − bd dan bagian imajiner ad + bc.
+- **Persamaan atau metode:** Kalikan setiap suku, kumpulkan suku real dan imajiner, lalu sederhanakan i².
+- **Asumsi dan batas:** a, b, c, dan d adalah bilangan real.
+- **Contoh penerapan:** (2 + 3i)(1 − i) = 2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i.
+- **Kesalahan umum:** Membiarkan i² tidak diganti dengan −1 sehingga hasilnya tidak sederhana.
+- **Keterkaitan:** Buku 03 Bab 4 untuk perkalian polinomial. Bab 2 buku ini, Subbab D untuk pangkat i.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
+<summary><strong>C. Sifat komutatif, asosiatif, dan distributif</strong></summary>
 
-**Brief:** Uji “Penjumlahan, pengurangan, dan perkalian kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan sifat dasar operasi bilangan kompleks yang sama dengan operasi bilangan real.
+- **Cakupan:** z + w = w + z, zw = wz, (zw)u = z(wu), dan z(w + u) = zw + zu.
+- **Kedalaman:** Pemeriksaan (2 + i)(3 − i) = (3 − i)(2 + i) = 7 + i.
+- **Istilah dan definisi:** Sifat ini membuat manipulasi aljabar bilangan kompleks sama seperti pada bilangan real.
+- **Notasi:** z, w, dan u menyatakan bilangan kompleks sembarang.
+- **Persamaan atau metode:** Gunakan definisi perkalian dan sifat bilangan real pada bagian real serta imajiner.
+- **Asumsi dan batas:** Operasi dilakukan di C tanpa batas tambahan.
+- **Contoh penerapan:** (2 + i)(3 − i) = 6 − 2i + 3i − i² = 7 + i, dan urutannya tidak mengubah hasil.
+- **Kesalahan umum:** Menganggap perkalian bilangan kompleks tidak komutatif seperti perkalian matriks.
+- **Keterkaitan:** Buku 06 Bab 3 untuk ketidakkomutatifan perkalian matriks. Bab 2 buku ini, Subbab B untuk kesamaan bilangan kompleks.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat melalui perkalian berulang</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung pangkat bilangan kompleks dengan perkalian berulang.
+- **Cakupan:** zⁿ = z · z ⋯ z (n faktor) untuk bilangan asli n.
+- **Kedalaman:** (1 + i)² = 2i dan (1 + i)⁴ = (2i)² = −4.
+- **Istilah dan definisi:** Perkalian berulang cocok untuk pangkat kecil, sedangkan pangkat besar dibahas dengan bentuk polar di Bab 9.
+- **Notasi:** zⁿ menyatakan z dipangkatkan n dengan n bilangan asli.
+- **Persamaan atau metode:** Hitung z², lalu pangkatkan hasilnya sesuai nilai n.
+- **Asumsi dan batas:** n bilangan asli dan z bilangan kompleks.
+- **Contoh penerapan:** (1 + i)³ = (1 + i)(2i) = 2i + 2i² = −2 + 2i.
+- **Kesalahan umum:** Menghitung (1 + i)² sebagai 1 + i², lalu tidak mengalikan hasilnya dengan i.
+- **Keterkaitan:** Subbab B di bab ini untuk perkalian. Bab 9 buku ini, Subbab A untuk rumus De Moivre.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: hasil kali bernilai real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali hasil kali dua bilangan kompleks yang berupa bilangan real.
+- **Cakupan:** (a + bi)(a − bi) = a² + b², yang bernilai real dan nonnegatif.
+- **Kedalaman:** Hasil kali (2 + 3i)(2 − 3i) memakai selisih kuadrat dan memberi 4 + 9 = 13 sebagai bilangan real.
+- **Istilah dan definisi:** Pasangan konjugat menghasilkan bilangan real karena bagian imajinernya saling meniadakan.
+- **Notasi:** a − bi disebut konjugat dari a + bi, dibahas lebih lanjut di Bab 4.
+- **Persamaan atau metode:** Kalikan bilangan dengan konjugatnya, lalu sederhanakan bagian imajiner.
+- **Asumsi dan batas:** a dan b bilangan real, sehingga a + bi dan a − bi adalah pasangan konjugat di bidang kompleks.
+- **Contoh penerapan:** (2 + 3i)(2 − 3i) = 4 − 6i + 6i − 9i² = 4 + 9 = 13.
+- **Kesalahan umum:** Menganggap hasil kali dua bilangan kompleks selalu bernilai real.
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk z z̄. Bab 5 buku ini, Subbab A untuk modulus.
 
 </details>
 
@@ -11143,44 +12052,94 @@
 <details>
 <summary><strong>Bab 4: Pembagian dan penggunaan konjugat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembagian dan penggunaan konjugat” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian dan penggunaan konjugat”.
+**Fokus bab:** Konjugat bilangan kompleks dan pembagian dengan mengalikan pembilang serta penyebut dengan konjugat penyebut.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pembagian dan penggunaan konjugat”.
+**Capaian bab:** Pembaca dapat menghitung konjugat, menghitung z z̄, dan membagi dua bilangan kompleks dalam bentuk a + bi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pembagian dan penggunaan konjugat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konjugat dan pembagian bilangan kompleks dengan penyebut tak nol. Bentuk polar pembagian dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pembagian dan penggunaan konjugat</strong></summary>
+<summary><strong>A. Definisi konjugat</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Pembagian dan penggunaan konjugat” dalam Bilangan Kompleks, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan konjugat z̄ dari bilangan kompleks z = a + bi.
+- **Cakupan:** z̄ = a − bi, yaitu bagian imajiner dibalik tandanya.
+- **Kedalaman:** Untuk z = 3 + 4i, z̄ = 3 − 4i.
+- **Istilah dan definisi:** Konjugat dipakai untuk menghilangkan bagian imajiner dari penyebut.
+- **Notasi:** z̄ menyatakan konjugat bilangan kompleks z.
+- **Persamaan atau metode:** Ubah tanda bagian imajiner, lalu biarkan bagian real tetap.
+- **Asumsi dan batas:** a dan b bilangan real dengan z = a + bi sebagai bilangan kompleks sembarang.
+- **Contoh penerapan:** Untuk z = −2 + i, z̄ = −2 − i.
+- **Kesalahan umum:** Mengubah tanda bagian real, padahal konjugat hanya mengubah tanda bagian imajiner.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk bagian real dan imajiner. Bab 1 buku ini, Subbab B untuk bidang kompleks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pembagian dan penggunaan konjugat</strong></summary>
+<summary><strong>B. Hasil kali z z̄ dan modulus</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pembagian dan penggunaan konjugat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pembagian dan penggunaan konjugat</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pembagian dan penggunaan konjugat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pembagian dan penggunaan konjugat</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pembagian dan penggunaan konjugat” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa z z̄ selalu bernilai real nonnegatif.
+- **Cakupan:** Hasil kali z z̄ menyatakan kuadrat modulus z sebagai bilangan real nonnegatif.
+- **Kedalaman:** Untuk z = 3 + 4i, z z̄ = 25.
+- **Istilah dan definisi:** Hasil kali dengan konjugat menghubungkan konjugat dengan modulus.
+- **Notasi:** |z|² menyatakan kuadrat modulus z.
+- **Persamaan atau metode:** Kalikan z dengan z̄, lalu sederhanakan dengan i² = −1.
+- **Asumsi dan batas:** z adalah bilangan kompleks dengan a dan b real.
+- **Contoh penerapan:** (3 + 4i)(3 − 4i) = 9 + 16 = 25 = |3 + 4i|².
+- **Kesalahan umum:** Menganggap z z̄ sama dengan z² karena keduanya memuat z.
+- **Keterkaitan:** Subbab A di bab ini untuk konjugat. Bab 5 buku ini, Subbab A untuk modulus.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pembagian dan penggunaan konjugat</strong></summary>
+<summary><strong>C. Pembagian dengan mengalikan konjugat</strong></summary>
 
-**Brief:** Uji “Pembagian dan penggunaan konjugat” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung hasil bagi dua bilangan kompleks dengan mengalikan pembilang dan penyebut dengan konjugat penyebut.
+- **Cakupan:** z/w = z w̄ / (w w̄) dengan w ≠ 0.
+- **Kedalaman:** 1/(1 + 2i) = (1 − 2i)/5 = 1/5 − (2/5)i.
+- **Istilah dan definisi:** Penyebut setelah dikalikan selalu bilangan real positif, sehingga bentuk a + bi dapat dibaca langsung.
+- **Notasi:** w̄ menyatakan konjugat w yang dipakai sebagai pengali.
+- **Persamaan atau metode:** Kalikan pembilang dan penyebut dengan w̄, lalu bagi bagian real dan imajiner dengan w w̄.
+- **Asumsi dan batas:** w ≠ 0 dan z, w bilangan kompleks.
+- **Contoh penerapan:** (3 + i)/(1 − i) = (3 + i)(1 + i)/2 = (2 + 4i)/2 = 1 + 2i.
+- **Kesalahan umum:** Mengalikan penyebut dengan konjugat tetapi tidak mengalikan pembilang yang sama.
+- **Keterkaitan:** Subbab B di bab ini untuk penyebut real. Bab 8 buku ini untuk pembagian bentuk polar.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat konjugat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan sifat dasar konjugat yang sering dipakai dalam perhitungan.
+- **Cakupan:** conj(z + w) = z̄ + w̄, conj(zw) = z̄ w̄, dan conj(z̄) = z.
+- **Kedalaman:** z real jika dan hanya jika z = z̄.
+- **Istilah dan definisi:** Sifat ini memudahkan pembuktian kesamaan bilangan kompleks dan akar polinomial real.
+- **Notasi:** conj(z) menyatakan konjugat z dan sama dengan z̄.
+- **Persamaan atau metode:** Terapkan sifat konjugat pada setiap suku, lalu bandingkan kedua ruas.
+- **Asumsi dan batas:** z dan w bilangan kompleks sembarang.
+- **Contoh penerapan:** Untuk z = 2 + i dan w = 1 − 3i, conj(zw) = conj(5 − 5i) = 5 + 5i = z̄ w̄.
+- **Kesalahan umum:** Menganggap conj(z + w) = z̄ w̄, padahal yang benar adalah z̄ + w̄.
+- **Keterkaitan:** Bab 12 buku ini, Subbab A untuk konjugasi akar polinomial real.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pembagian dengan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa pembagian dengan nol tidak terdefinisi pada bilangan kompleks.
+- **Cakupan:** z/w tidak terdefinisi untuk w = 0 = 0 + 0i.
+- **Kedalaman:** Pemeriksaan z/0 dan z/w dengan w ≠ 0 untuk membedakan kasus.
+- **Istilah dan definisi:** Pembagian dengan nol tidak memiliki arti sama seperti pada bilangan real.
+- **Notasi:** 0 menyatakan bilangan kompleks nol.
+- **Persamaan atau metode:** Periksa penyebut sebelum mengalikan dengan konjugat, lalu hentikan jika penyebut nol.
+- **Asumsi dan batas:** Pembagi w bilangan kompleks.
+- **Contoh penerapan:** 1/(0 + 0i) tidak memiliki nilai, sedangkan 1/(1 + i) = (1 − i)/2.
+- **Kesalahan umum:** Menyederhanakan z/0 menjadi nol karena pembilangnya kecil.
+- **Keterkaitan:** Subbab C di bab ini untuk prosedur pembagian. Bab 3 buku ini, Subbab E untuk kasus hasil kali nol.
 
 </details>
 
@@ -11189,44 +12148,94 @@
 <details>
 <summary><strong>Bab 5: Modulus dan jarak pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Modulus dan jarak pada bidang kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Modulus dan jarak pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Modulus sebagai panjang vektor pada bidang kompleks dan jarak antara dua bilangan kompleks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Modulus dan jarak pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menghitung modulus, menghitung jarak antara dua titik kompleks, dan memakai sifat perkalian modulus.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Modulus dan jarak pada bidang kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Modulus dan jarak pada bidang kompleks dengan bilangan berhingga. Argumen sudut dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Modulus dan jarak pada bidang kompleks</strong></summary>
+<summary><strong>A. Definisi modulus</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Modulus dan jarak pada bidang kompleks” dalam Bilangan Kompleks.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan modulus |z| sebagai panjang vektor dari nol ke titik z.
+- **Cakupan:** |a + bi| = √(a² + b²) untuk a, b bilangan real.
+- **Kedalaman:** Untuk z = 3 + 4i, |z| = 5.
+- **Istilah dan definisi:** Modulus selalu nonnegatif dan bernilai nol hanya untuk z = 0.
+- **Notasi:** |z| menyatakan modulus bilangan kompleks z.
+- **Persamaan atau metode:** Kuadratkan bagian real dan imajiner, jumlahkan, lalu ambil akar nonnegatif.
+- **Asumsi dan batas:** a dan b bilangan real dengan modulus dihitung sebagai akar nonnegatif dari a² + b².
+- **Contoh penerapan:** |−1 + i| = √(1 + 1) = √2.
+- **Kesalahan umum:** Menghitung |a| + |b| sebagai pengganti √(a² + b²).
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk hubungan z z̄ = |z|². Bab 6 buku ini untuk argumen.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Modulus dan jarak pada bidang kompleks</strong></summary>
+<summary><strong>B. Jarak antara dua bilangan kompleks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Modulus dan jarak pada bidang kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Modulus dan jarak pada bidang kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Modulus dan jarak pada bidang kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Modulus dan jarak pada bidang kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Modulus dan jarak pada bidang kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung jarak antara dua titik kompleks z dan w sebagai |z − w|.
+- **Cakupan:** Jarak antara z dan w adalah |z − w|.
+- **Kedalaman:** Untuk z = 1 + i dan w = 4 + 5i, jarak adalah |−3 − 4i| = 5.
+- **Istilah dan definisi:** Jarak pada bidang kompleks sama dengan jarak Euclides pada R².
+- **Notasi:** |z − w| menyatakan jarak antara titik z dan titik w.
+- **Persamaan atau metode:** Hitung selisih z − w, lalu ambil modulusnya.
+- **Asumsi dan batas:** z dan w berada di bidang kompleks C.
+- **Contoh penerapan:** |(1 + i) − (4 + 5i)| = |−3 − 4i| = 5.
+- **Kesalahan umum:** Menghitung |z| − |w| sebagai jarak antara z dan w.
+- **Keterkaitan:** Buku 07 Bab 1 Subbab D untuk norma Euklides. Bab 1 buku ini, Subbab B untuk bidang kompleks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Modulus dan jarak pada bidang kompleks</strong></summary>
+<summary><strong>C. Sifat perkalian modulus</strong></summary>
 
-**Brief:** Uji “Modulus dan jarak pada bidang kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan sifat |zw| = |z||w| untuk menghitung modulus hasil kali.
+- **Cakupan:** |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
+- **Kedalaman:** Untuk z = 1 + i dan w = 1 − i, |zw| = |2| = 2.
+- **Istilah dan definisi:** Sifat ini berasal dari z z̄ = |z|² dan sifat konjugat.
+- **Notasi:** |z| dan |w| menyatakan modulus kedua bilangan.
+- **Persamaan atau metode:** Hitung modulus masing-masing faktor, lalu kalikan atau bagi.
+- **Asumsi dan batas:** w ≠ 0 untuk bentuk pembagian.
+- **Contoh penerapan:** |1 + i| |1 − i| = √2 · √2 = 2 = |2|.
+- **Kesalahan umum:** Menganggap |z + w| = |z| + |w| untuk setiap z dan w.
+- **Keterkaitan:** Subbab A di bab ini untuk modulus. Bab 8 buku ini, Subbab A untuk perkalian bentuk polar.
+
+</details>
+
+<details>
+<summary><strong>D. Ketaksamaan segitiga</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan ketaksamaan segitiga |z + w| ≤ |z| + |w| pada bidang kompleks.
+- **Cakupan:** |z + w| ≤ |z| + |w| untuk setiap z, w ∈ C.
+- **Kedalaman:** Untuk z = 3 dan w = 4i, |z + w| = 5 ≤ 3 + 4 = 7.
+- **Istilah dan definisi:** Kesamaan terjadi jika z dan w menunjuk ke arah yang sama.
+- **Notasi:** Ketaksamaan ini memiliki interpretasi panjang sisi segitiga pada bidang.
+- **Persamaan atau metode:** Hitung |z + w| dan bandingkan dengan jumlah modulus.
+- **Asumsi dan batas:** z dan w bilangan kompleks sembarang.
+- **Contoh penerapan:** Untuk z = 1 + i dan w = 1 − i, |z + w| = 2 ≤ √2 + √2 ≈ 2,83.
+- **Kesalahan umum:** Membalik ketaksamaan menjadi |z + w| ≥ |z| + |w| tanpa syarat.
+- **Keterkaitan:** Subbab C di bab ini untuk sifat perkalian. Buku 07 Bab 1 untuk jarak vektor.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: modulus nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali modulus nol dan syaratnya pada bilangan kompleks.
+- **Cakupan:** |z| = 0 jika dan hanya jika z = 0.
+- **Kedalaman:** Untuk z = 0 + 0i, |z| = 0; untuk z = 2i, |z| = 2.
+- **Istilah dan definisi:** Modulus nol menandakan titik z berimpit dengan titik nol.
+- **Notasi:** 0 menyatakan bilangan kompleks dengan kedua bagian nol.
+- **Persamaan atau metode:** Periksa apakah a² + b² = 0, lalu simpulkan a = b = 0.
+- **Asumsi dan batas:** a dan b bilangan real, dan modulus nol hanya dicapai jika kedua bagian bernilai nol.
+- **Contoh penerapan:** |0 + 0i| = 0 dan |3i| = 3 ≠ 0.
+- **Kesalahan umum:** Menganggap |z| = 0 untuk setiap z dengan bagian real nol.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi modulus. Bab 4 buku ini, Subbab C untuk pembagian dengan nol.
 
 </details>
 
@@ -11235,44 +12244,94 @@
 <details>
 <summary><strong>Bab 6: Argumen dan sudut bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Argumen dan sudut bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Argumen dan sudut bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Argumen bilangan kompleks tak nol sebagai sudut terhadap sumbu real positif, termasuk argumen utama dan argumen umum.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Argumen dan sudut bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menentukan argumen utama dan argumen umum suatu bilangan kompleks tak nol dengan memperhatikan kuadran.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Argumen dan sudut bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Argumen dan sudut bilangan kompleks tak nol. Bentuk polar lengkap dibahas di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Argumen dan sudut bilangan kompleks</strong></summary>
+<summary><strong>A. Definisi argumen</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Argumen dan sudut bilangan kompleks” pada Bilangan Kompleks.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan argumen arg z sebagai sudut θ dari sumbu real positif ke vektor z.
+- **Cakupan:** cos θ = a / |z| dan sin θ = b / |z| untuk z = a + bi ≠ 0.
+- **Kedalaman:** Untuk z = 1 + i, arg z = π/4 karena cos θ = sin θ = √2/2.
+- **Istilah dan definisi:** Setiap bilangan kompleks tak nol memiliki tak hingga banyak argumen yang berbeda dengan kelipatan 2π.
+- **Notasi:** θ menyatakan sudut dalam radian; π/4 sama dengan 45 derajat.
+- **Persamaan atau metode:** Hitung |z|, lalu cari θ yang memenuhi kedua perbandingan cos dan sin.
+- **Asumsi dan batas:** z ≠ 0 agar argumen terdefinisi.
+- **Contoh penerapan:** Untuk z = √3 + i, |z| = 2, cos θ = √3/2, sin θ = 1/2, sehingga θ = π/6.
+- **Kesalahan umum:** Menganggap argumen z sama dengan arctan(b/a) untuk semua z.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk modulus. Bab 7 buku ini untuk bentuk polar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Argumen dan sudut bilangan kompleks</strong></summary>
+<summary><strong>B. Argumen utama</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Argumen dan sudut bilangan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Argumen dan sudut bilangan kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Argumen dan sudut bilangan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Argumen dan sudut bilangan kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Argumen dan sudut bilangan kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memilih argumen utama Arg z dalam interval (−π, π].
+- **Cakupan:** Arg z adalah argumen z yang terletak pada interval (−π, π].
+- **Kedalaman:** Untuk z = −1, Arg z = π dan argumen umumnya adalah π + 2kπ.
+- **Istilah dan definisi:** Argumen utama memberi satu nilai standar untuk setiap bilangan kompleks tak nol.
+- **Notasi:** k bilangan bulat yang menentukan argumen umum.
+- **Persamaan atau metode:** Cari θ yang memenuhi cos dan sin, lalu pilih nilai dalam interval (−π, π].
+- **Asumsi dan batas:** k bilangan bulat untuk menyatakan argumen umum, dengan z ≠ 0 agar argumen terdefinisi.
+- **Contoh penerapan:** Untuk z = −i, Arg z = −π/2 karena −π/2 berada dalam (−π, π].
+- **Kesalahan umum:** Memilih interval [0, 2π) sebagai interval argumen utama tanpa menyebutkannya.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi argumen. Bab 9 buku ini untuk pangkat dengan argumen umum.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Argumen dan sudut bilangan kompleks</strong></summary>
+<summary><strong>C. Menentukan kuadran</strong></summary>
 
-**Brief:** Uji “Argumen dan sudut bilangan kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan argumen dengan memperhatikan kuadran agar tidak salah oleh fungsi arctan.
+- **Cakupan:** Jika a < 0, maka Arg z = arctan(b/a) + π untuk b ≥ 0, dan arctan(b/a) − π untuk b < 0.
+- **Kedalaman:** Untuk z = −1 + i, arctan(−1) = −π/4, sehingga Arg z = −π/4 + π = 3π/4.
+- **Istilah dan definisi:** Kuadran menentukan tanda cos θ dan sin θ, sehingga menentukan letak θ.
+- **Notasi:** arctan menyatakan fungsi invers tangen dengan nilai dalam (−π/2, π/2).
+- **Persamaan atau metode:** Gambar titik z, tentukan kuadran, lalu pilih θ yang sesuai dengan tanda cos dan sin.
+- **Asumsi dan batas:** a dan b bilangan real dengan z tak nol.
+- **Contoh penerapan:** Untuk z = −1 + i, cos θ = −√2/2 dan sin θ = √2/2 sehingga θ = 3π/4.
+- **Kesalahan umum:** Menggunakan arctan(b/a) langsung untuk z = −1 + i dan menghasilkan −π/4.
+- **Keterkaitan:** Subbab B di bab ini untuk argumen utama. Buku 07 Bab 1 untuk vektor di R^n.
+
+</details>
+
+<details>
+<summary><strong>D. Argumen hasil kali</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggunakan sifat arg(zw) = arg z + arg w modulo 2π.
+- **Cakupan:** arg(zw) ≡ arg z + arg w (mod 2π) untuk z, w ≠ 0.
+- **Kedalaman:** Untuk z = i dan w = i, arg z = arg w = π/2 dan arg(zw) = arg(−1) = π.
+- **Istilah dan definisi:** Perkalian dua bilangan kompleks memutar titik dengan sudut argumennya.
+- **Notasi:** mod 2π berarti selisih kedua ruas adalah kelipatan 2π.
+- **Persamaan atau metode:** Jumlahkan argumen kedua faktor, lalu sederhanakan modulo 2π.
+- **Asumsi dan batas:** z dan w keduanya tak nol agar argumen masing-masing terdefinisi.
+- **Contoh penerapan:** Untuk z = 1 + i dan w = 1 − i, arg z + arg w = π/4 − π/4 = 0 dan zw = 2 memiliki argumen 0.
+- **Kesalahan umum:** Menganggap arg(z + w) = arg z + arg w, padahal sifat ini hanya berlaku untuk perkalian.
+- **Keterkaitan:** Subbab C di bab ini untuk menentukan kuadran. Bab 8 buku ini untuk pembagian dalam bentuk polar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: sumbu dan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan argumen untuk bilangan yang terletak pada sumbu koordinat, serta mengenali nol yang tidak memiliki argumen.
+- **Cakupan:** Bilangan positif real memiliki argumen 0; bilangan negatif real memiliki argumen π; bilangan imajiner positif memiliki argumen π/2.
+- **Kedalaman:** Untuk z = 2i, arg z = π/2; untuk z = −3, arg z = π.
+- **Istilah dan definisi:** Argumen pada sumbu sering diperoleh tanpa perhitungan arctan.
+- **Notasi:** Sumbu real dan sumbu imajiner membentuk sudut 0, π/2, π, dan 3π/2.
+- **Persamaan atau metode:** Periksa apakah bagian real atau imajiner nol, lalu pilih sudut sumbu yang sesuai.
+- **Asumsi dan batas:** z ≠ 0 pada bagian ini karena argumen dari nol tidak terdefinisi.
+- **Contoh penerapan:** Untuk z = −2i, arg z = −π/2 atau 3π/2 secara umum.
+- **Kesalahan umum:** Menganggap z = 0 memiliki argumen nol karena modulusnya nol.
+- **Keterkaitan:** Subbab B di bab ini untuk interval utama. Bab 5 buku ini, Subbab E untuk modulus nol.
 
 </details>
 
@@ -11281,44 +12340,94 @@
 <details>
 <summary><strong>Bab 7: Bentuk polar dan bentuk eksponensial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bentuk polar dan bentuk eksponensial” sebagai keterampilan terukur: pembaca harus menghitung “Bentuk polar dan bentuk eksponensial” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Penulisan z = r(cos θ + i sin θ) dan z = r e^{iθ} dengan rumus Euler.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Bentuk polar dan bentuk eksponensial” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat mengubah bentuk kartesius ke polar dan sebaliknya, serta menulis bilangan kompleks dalam bentuk eksponensial.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bentuk polar dan bentuk eksponensial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bentuk polar dan eksponensial bilangan kompleks. Operasi perkalian dan pembagian dalam bentuk polar dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bentuk polar dan bentuk eksponensial</strong></summary>
+<summary><strong>A. Bentuk polar</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Bentuk polar dan bentuk eksponensial” dalam Bilangan Kompleks dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bilangan kompleks dalam bentuk polar z = r(cos θ + i sin θ).
+- **Cakupan:** z = r(cos θ + i sin θ) dengan r = |z| dan θ = arg z.
+- **Kedalaman:** 1 + i = √2(cos π/4 + i sin π/4).
+- **Istilah dan definisi:** Bentuk polar menampilkan panjang dan arah vektor secara langsung.
+- **Notasi:** r menyatakan modulus, dan θ menyatakan argumen dalam radian.
+- **Persamaan atau metode:** Hitung r = |z|, lalu tentukan θ dari argumen yang sesuai dengan kuadran.
+- **Asumsi dan batas:** r ≥ 0 dan θ bilangan real.
+- **Contoh penerapan:** 2(cos π/3 + i sin π/3) = 1 + √3 i.
+- **Kesalahan umum:** Menulis r = a + b dalam bentuk polar, padahal r harus berupa modulus.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk modulus. Bab 6 buku ini, Subbab A untuk argumen.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bentuk polar dan bentuk eksponensial</strong></summary>
+<summary><strong>B. Rumus Euler</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bentuk polar dan bentuk eksponensial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bentuk polar dan bentuk eksponensial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bentuk polar dan bentuk eksponensial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bentuk polar dan bentuk eksponensial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bentuk polar dan bentuk eksponensial” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan rumus Euler e^{iθ} = cos θ + i sin θ sebagai notasi bentuk eksponensial.
+- **Cakupan:** e^{iθ} = cos θ + i sin θ untuk setiap θ real.
+- **Kedalaman:** e^{iπ} = −1 dan e^{iπ/2} = i.
+- **Istilah dan definisi:** Bentuk eksponensial membuat perkalian dan pangkat lebih mudah ditulis.
+- **Notasi:** e menyatakan bilangan Euler, dan i satuan imajiner.
+- **Persamaan atau metode:** Gunakan nilai cos dan sin standar untuk sudut khusus, lalu tulis hasilnya.
+- **Asumsi dan batas:** θ real dengan satuan radian.
+- **Contoh penerapan:** e^{iπ} = cos π + i sin π = −1 + 0i = −1.
+- **Kesalahan umum:** Menganggap e^{iθ} = e^θ (cos θ + i sin θ), dengan faktor e pada sudut.
+- **Keterkaitan:** Subbab A di bab ini untuk bentuk polar. Bab 9 buku ini untuk pangkat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bentuk polar dan bentuk eksponensial</strong></summary>
+<summary><strong>C. Dari kartesius ke polar</strong></summary>
 
-**Brief:** Uji “Bentuk polar dan bentuk eksponensial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengubah bilangan kompleks a + bi ke bentuk r e^{iθ}.
+- **Cakupan:** r = √(a² + b²) dan θ = Arg(a + bi) sesuai kuadran.
+- **Kedalaman:** 1 + √3 i memiliki r = 2 dan θ = π/3, sehingga 1 + √3 i = 2e^{iπ/3}.
+- **Istilah dan definisi:** Langkah ini sama dengan menghitung modulus dan argumen.
+- **Notasi:** e^{iθ} menyatakan bentuk eksponensial dengan modulus satu.
+- **Persamaan atau metode:** Hitung r, cari θ dari cos θ = a/r dan sin θ = b/r, lalu tulis bentuk eksponensial.
+- **Asumsi dan batas:** a dan b bilangan real dengan r > 0.
+- **Contoh penerapan:** Untuk −√3 + i, r = 2 dan θ = 5π/6, sehingga −√3 + i = 2e^{i5π/6}.
+- **Kesalahan umum:** Menentukan θ hanya dari arctan(b/a) tanpa memperhatikan kuadran.
+- **Keterkaitan:** Subbab A di bab ini untuk bentuk polar. Bab 6 buku ini, Subbab C untuk penentuan kuadran.
+
+</details>
+
+<details>
+<summary><strong>D. Dari polar ke kartesius</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengubah bentuk r e^{iθ} kembali ke bentuk a + bi.
+- **Cakupan:** r e^{iθ} = r cos θ + i r sin θ.
+- **Kedalaman:** 4e^{iπ/6} = 4(√3/2 + i/2) = 2√3 + 2i.
+- **Istilah dan definisi:** Nilai cos dan sin sudut khusus membuat konversi ini cepat.
+- **Notasi:** a = r cos θ dan b = r sin θ menyatakan bagian real dan imajiner.
+- **Persamaan atau metode:** Hitung cos θ dan sin θ, lalu kalikan dengan r.
+- **Asumsi dan batas:** r dan θ bilangan real dengan r sebagai faktor skala pada bentuk eksponensial.
+- **Contoh penerapan:** Untuk 3e^{iπ/2}, cos π/2 = 0 dan sin π/2 = 1 sehingga hasilnya 3i.
+- **Kesalahan umum:** Menulis 4e^{iπ/6} = 4 + 4i tanpa menghitung cos dan sin.
+- **Keterkaitan:** Subbab C di bab ini untuk arah konversi sebaliknya. Bab 2 buku ini, Subbab A untuk bagian real dan imajiner.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: representasi berulang dan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa sudut yang berbeda kelipatan 2π menghasilkan bilangan kompleks yang sama.
+- **Cakupan:** re^{iθ} = re^{i(θ + 2kπ)} untuk setiap k bilangan bulat.
+- **Kedalaman:** 2e^{iπ/4} = 2e^{i9π/4}, karena 9π/4 − π/4 = 2π.
+- **Istilah dan definisi:** Argumen umum boleh dipilih sesuai kebutuhan perhitungan.
+- **Notasi:** k bilangan bulat dan θ bilangan real.
+- **Persamaan atau metode:** Tambahkan atau kurangkan kelipatan 2π untuk mencari nilai θ yang diinginkan.
+- **Asumsi dan batas:** r > 0 pada representasi polar standar.
+- **Contoh penerapan:** 0 = 0 · e^{iθ} untuk setiap θ, sehingga argumen nol tidak tunggal.
+- **Kesalahan umum:** Menganggap r e^{iθ} dengan r negatif dapat diterima sebagai bentuk polar standar.
+- **Keterkaitan:** Subbab E di bab ini untuk ketunggalan argumen. Bab 6 buku ini, Subbab B untuk argumen utama.
 
 </details>
 
@@ -11327,44 +12436,94 @@
 <details>
 <summary><strong>Bab 8: Perkalian serta pembagian dalam bentuk polar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian serta pembagian dalam bentuk polar” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian serta pembagian dalam bentuk polar”.
+**Fokus bab:** Perkalian dan pembagian dalam bentuk polar yang mengalikan modulus dan menjumlahkan atau mengurangkan argumen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Perkalian serta pembagian dalam bentuk polar”.
+**Capaian bab:** Pembaca dapat menghitung hasil kali dan hasil bagi bilangan kompleks dalam bentuk polar dan mengubahnya kembali ke bentuk kartesius.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian serta pembagian dalam bentuk polar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Perkalian dan pembagian dalam bentuk polar. Pangkat umum dibahas di Bab 9.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perkalian serta pembagian dalam bentuk polar</strong></summary>
+<summary><strong>A. Perkalian bentuk polar</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Perkalian serta pembagian dalam bentuk polar” dalam Bilangan Kompleks; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengalikan dua bilangan kompleks dalam bentuk polar dengan mengalikan modulus dan menjumlahkan argumen.
+- **Cakupan:** r₁e^{iθ₁} · r₂e^{iθ₂} = r₁r₂ e^{i(θ₁ + θ₂)}.
+- **Kedalaman:** (2e^{iπ/3})(3e^{iπ/6}) = 6e^{iπ/2} = 6i.
+- **Istilah dan definisi:** Sifat ini adalah cara paling ringkas menghitung perkalian dengan argumen.
+- **Notasi:** r₁, r₂ menyatakan modulus, dan θ₁, θ₂ menyatakan argumen.
+- **Persamaan atau metode:** Kalikan modulus, jumlahkan sudut, lalu ubah kembali ke kartesius bila diperlukan.
+- **Asumsi dan batas:** r₁, r₂ ≥ 0 dan θ₁, θ₂ real.
+- **Contoh penerapan:** (2e^{iπ/3})(3e^{iπ/6}) = 6(cos π/2 + i sin π/2) = 6i.
+- **Kesalahan umum:** Menjumlahkan modulus, misalnya 2 + 3 = 5, sebagai pengganti perkalian modulus.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk sifat modulus. Bab 6 buku ini, Subbab D untuk argumen hasil kali.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perkalian serta pembagian dalam bentuk polar</strong></summary>
+<summary><strong>B. Pembagian bentuk polar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perkalian serta pembagian dalam bentuk polar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perkalian serta pembagian dalam bentuk polar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perkalian serta pembagian dalam bentuk polar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perkalian serta pembagian dalam bentuk polar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perkalian serta pembagian dalam bentuk polar” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membagi dua bilangan kompleks dalam bentuk polar dengan membagi modulus dan mengurangkan argumen.
+- **Cakupan:** r₁e^{iθ₁} / (r₂e^{iθ₂}) = (r₁/r₂) e^{i(θ₁ − θ₂)} untuk r₂ > 0.
+- **Kedalaman:** 6e^{iπ/2} / (3e^{iπ/2}) = 2.
+- **Istilah dan definisi:** Pembagian mengikuti pola perkalian dengan kebalikan penyebut.
+- **Notasi:** r₂ > 0 dan θ₂ real.
+- **Persamaan atau metode:** Bagi modulus, kurangkan argumen, lalu sederhanakan sudut modulo 2π.
+- **Asumsi dan batas:** Penyebut tidak boleh nol.
+- **Contoh penerapan:** (6i) / (3i) = 2 dan 6e^{iπ/2} / 3e^{iπ/2} = 2e^{i0} = 2.
+- **Kesalahan umum:** Mengurangkan modulus, misalnya 6 − 3 = 3, sebagai pengganti pembagian modulus.
+- **Keterkaitan:** Subbab A di bab ini untuk perkalian. Bab 4 buku ini, Subbab C untuk pembagian kartesius.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perkalian serta pembagian dalam bentuk polar</strong></summary>
+<summary><strong>C. Contoh pangkat tiga</strong></summary>
 
-**Brief:** Uji “Perkalian serta pembagian dalam bentuk polar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa hasil perkalian berulang dengan bentuk polar.
+- **Cakupan:** (1 + i)³ dalam bentuk polar adalah 2√2 e^{i3π/4}.
+- **Kedalaman:** 2√2 e^{i3π/4} = 2√2(−√2/2 + i√2/2) = −2 + 2i.
+- **Istilah dan definisi:** Hasil ini sama dengan perhitungan langsung (1 + i)³ = −2 + 2i.
+- **Notasi:** Pangkat tiga memerlukan tiga kali perkalian modulus dan argumen.
+- **Persamaan atau metode:** Ubah 1 + i ke bentuk polar, pangkatkan, lalu ubah kembali.
+- **Asumsi dan batas:** n bilangan asli untuk pangkat tiga pada contoh (1 + i)³ dan bentuk polarnya.
+- **Contoh penerapan:** (1 + i)² = 2i, lalu (1 + i)³ = 2i(1 + i) = 2i − 2 = −2 + 2i.
+- **Kesalahan umum:** Menganggap (1 + i)³ = 1 + i³ sehingga hasilnya 1 − i.
+- **Keterkaitan:** Subbab A di bab ini untuk perkalian. Bab 9 buku ini, Subbab A untuk rumus pangkat.
+
+</details>
+
+<details>
+<summary><strong>D. Kebalikan bilangan kompleks</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung kebalikan 1/z dalam bentuk polar.
+- **Cakupan:** Jika z = re^{iθ} dengan r > 0, maka 1/z = (1/r) e^{−iθ}.
+- **Kedalaman:** Jika z = 2e^{iπ/3}, maka 1/z = (1/2) e^{−iπ/3}.
+- **Istilah dan definisi:** Kebalikan membalik arah sudut dan membalik modulus.
+- **Notasi:** z⁻¹ menyatakan kebalikan z terhadap perkalian.
+- **Persamaan atau metode:** Ambil modulus kebalikan sebagai 1/r dan argumen sebagai −θ.
+- **Asumsi dan batas:** z ≠ 0 agar kebalikan terdefinisi.
+- **Contoh penerapan:** (1/2)e^{−iπ/3} · 2e^{iπ/3} = e^{0} = 1.
+- **Kesalahan umum:** Menulis 1/z sebagai (1/r) e^{iθ} tanpa membalik tanda argumen.
+- **Keterkaitan:** Subbab B di bab ini untuk pembagian. Bab 4 buku ini, Subbab C untuk kebalikan kartesius.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: sudut besar dan pembagian nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali sudut lebih dari 2π dan pembagian dengan nol pada bentuk polar.
+- **Cakupan:** Sudut θ dapat direduksi ke interval standar dengan menambah atau mengurangi kelipatan 2π.
+- **Kedalaman:** e^{i9π/4} = e^{iπ/4} karena 9π/4 − 2π = π/4.
+- **Istilah dan definisi:** Pereduksian sudut mempermudah perbandingan hasil dengan bentuk standar.
+- **Notasi:** k bilangan bulat untuk pereduksian sudut.
+- **Persamaan atau metode:** Kurangi sudut dengan 2π sampai berada di interval yang diinginkan.
+- **Asumsi dan batas:** Modulus pada pembagian harus tak nol.
+- **Contoh penerapan:** 0 · e^{iθ} dan pembagian dengan r₂ = 0 tidak terdefinisi.
+- **Kesalahan umum:** Menganggap pembagian bentuk polar dapat dilakukan dengan r₂ = 0 jika θ₂ tertentu.
+- **Keterkaitan:** Subbab B di bab ini untuk pembagian. Bab 7 buku ini, Subbab E untuk representasi berulang.
 
 </details>
 
@@ -11373,44 +12532,94 @@
 <details>
 <summary><strong>Bab 9: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Rumus De Moivre dan pangkat bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Rumus De Moivre dan pangkat bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Rumus De Moivre untuk pangkat bilangan kompleks dalam bentuk polar dan penerapannya pada identitas trigonometri sederhana.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Rumus De Moivre dan pangkat bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menghitung pangkat bilangan kompleks dengan rumus De Moivre dan menurunkan identitas cos nθ serta sin nθ sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Rumus De Moivre dan pangkat bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rumus De Moivre untuk pangkat bilangan bulat. Akar ke-n dibahas di Bab 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
+<summary><strong>A. Rumus De Moivre</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Rumus De Moivre dan pangkat bilangan kompleks” dalam Bilangan Kompleks. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan rumus De Moivre untuk pangkat bilangan kompleks dengan modulus satu.
+- **Cakupan:** (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ untuk n bilangan bulat.
+- **Kedalaman:** (cos θ + i sin θ)³ = cos 3θ + i sin 3θ.
+- **Istilah dan definisi:** Rumus ini berasal dari sifat perkalian bentuk polar dengan modulus satu.
+- **Notasi:** n bilangan bulat dan θ bilangan real.
+- **Persamaan atau metode:** Ubah ke bentuk e^{iθ}, pangkatkan dengan aturan (e^{iθ})ⁿ = e^{inθ}, lalu ubah kembali.
+- **Asumsi dan batas:** θ bilangan real dan n bilangan bulat, sehingga rumus De Moivre berlaku untuk seluruh n ∈ Z.
+- **Contoh penerapan:** Untuk θ = π/2 dan n = 2, (i)² = cos π + i sin π = −1.
+- **Kesalahan umum:** Menganggap (cos θ + i sin θ)ⁿ = cos θⁿ + i sin θⁿ.
+- **Keterkaitan:** Subbab B di bab ini untuk penerapan. Bab 7 buku ini, Subbab B untuk rumus Euler.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
+<summary><strong>B. Pangkat bentuk polar umum</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Rumus De Moivre dan pangkat bilangan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Rumus De Moivre dan pangkat bilangan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Rumus De Moivre dan pangkat bilangan kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memangkatkan bilangan kompleks dengan modulus tidak satu dalam bentuk polar.
+- **Cakupan:** (re^{iθ})ⁿ = rⁿ e^{inθ} untuk n bilangan bulat dan r > 0.
+- **Kedalaman:** (1 + i)⁸ = (√2)⁸ e^{i8π/4} = 16e^{i2π} = 16.
+- **Istilah dan definisi:** Modulus dipangkatkan, sedangkan argumen dikalikan dengan n.
+- **Notasi:** r > 0 dan n ∈ Z.
+- **Persamaan atau metode:** Ubah ke bentuk polar, pangkatkan modulus dan kalikan argumen, lalu sederhanakan.
+- **Asumsi dan batas:** r positif agar pangkat negatif terdefinisi.
+- **Contoh penerapan:** (1 + i)⁸ = ((1 + i)²)⁴ = (2i)⁴ = 16.
+- **Kesalahan umum:** Memangkatkan argumen dengan n sebagai pengganti perkalian, misalnya θⁿ.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus De Moivre. Bab 8 buku ini, Subbab A untuk perkalian polar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
+<summary><strong>C. Identitas cos 3θ</strong></summary>
 
-**Brief:** Uji “Rumus De Moivre dan pangkat bilangan kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan identitas cos 3θ dari rumus De Moivre dan pemangkatan binomial.
+- **Cakupan:** cos 3θ = cos³θ − 3 cos θ sin²θ dan sin 3θ = 3 cos²θ sin θ − sin³θ.
+- **Kedalaman:** Dengan sin²θ = 1 − cos²θ, diperoleh cos 3θ = 4cos³θ − 3cos θ.
+- **Istilah dan definisi:** Identitas ini memungkinkan penulisan cos 3θ hanya dengan cos θ.
+- **Notasi:** Bagian real dari (cos θ + i sin θ)³ menyatakan cos 3θ.
+- **Persamaan atau metode:** Ekspansikan (cos θ + i sin θ)³, pisahkan bagian real, lalu gunakan sin²θ = 1 − cos²θ.
+- **Asumsi dan batas:** θ real dengan identitas sin² + cos² = 1.
+- **Contoh penerapan:** Untuk θ = 0, 4cos³0 − 3cos0 = 4 − 3 = 1 = cos 0.
+- **Kesalahan umum:** Menganggap cos 3θ = 3 cos θ, yaitu menggandakan sudut seperti perkalian biasa.
+- **Keterkaitan:** Subbab D di bab ini untuk pangkat bentuk polar. Buku 03 Bab 4 untuk ekspansi perkalian suku.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat dengan notasi eksponensial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggunakan notasi eksponensial untuk menulis pangkat bilangan kompleks dengan singkat.
+- **Cakupan:** (re^{iθ})ⁿ = rⁿe^{inθ} dan (e^{iθ})ⁿ = e^{inθ} untuk n ∈ Z.
+- **Kedalaman:** (e^{iπ/3})⁶ = e^{i2π} = 1.
+- **Istilah dan definisi:** Notasi eksponensial mengikuti aturan pangkat bilangan real.
+- **Notasi:** e^{inθ} menyatakan e dipangkatkan dengan inθ.
+- **Persamaan atau metode:** Kalikan sudut dengan n, lalu sederhanakan modulo 2π.
+- **Asumsi dan batas:** n bilangan bulat, termasuk nol dan bilangan negatif, sehingga pangkat eksponensial terdefinisi.
+- **Contoh penerapan:** (e^{iπ/2})⁴ = e^{i2π} = 1.
+- **Kesalahan umum:** Menulis (e^{iθ})ⁿ = e^{iθⁿ}, padahal argumen dikalikan dengan n.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus De Moivre. Bab 7 buku ini, Subbab B untuk notasi eksponensial.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pangkat negatif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung pangkat negatif dengan rumus De Moivre dan sifat kebalikan.
+- **Cakupan:** (cos θ + i sin θ)⁻ⁿ = cos nθ − i sin nθ untuk n bilangan asli.
+- **Kedalaman:** (cos θ + i sin θ)⁻¹ = cos θ − i sin θ.
+- **Istilah dan definisi:** Pangkat negatif memakai kebalikan, dan kebalikan bentuk polar membalik sudut.
+- **Notasi:** n bilangan asli dan θ real.
+- **Persamaan atau metode:** Gunakan rumus De Moivre dengan n negatif, atau gunakan kebalikan bentuk polar.
+- **Asumsi dan batas:** Modulus satu agar rumus berlaku langsung.
+- **Contoh penerapan:** (cos π/4 + i sin π/4)⁻² = cos π/2 − i sin π/2 = −i.
+- **Kesalahan umum:** Menganggap (cos θ + i sin θ)⁻¹ = cos θ + i sin θ, padahal tanda sudut berubah.
+- **Keterkaitan:** Subbab D di bab ini untuk notasi eksponensial. Bab 8 buku ini, Subbab D untuk kebalikan bentuk polar.
 
 </details>
 
@@ -11419,44 +12628,94 @@
 <details>
 <summary><strong>Bab 10: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Akar ke-n dan susunan akar pada bidang kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Akar ke-n dan susunan akar pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Akar ke-n bilangan kompleks dan susunannya sebagai titik-titik sama jarak pada lingkaran.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Akar ke-n dan susunan akar pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menghitung n akar ke-n suatu bilangan kompleks tak nol dan menempatkannya pada bidang kompleks.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Akar ke-n dan susunan akar pada bidang kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Akar ke-n bilangan kompleks dengan n bilangan asli. Akar polinomial dibahas di Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
+<summary><strong>A. Definisi akar ke-n</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Akar ke-n dan susunan akar pada bidang kompleks” dalam Bilangan Kompleks, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan akar ke-n dari z sebagai bilangan kompleks w yang memenuhi wⁿ = z.
+- **Cakupan:** w adalah akar ke-n dari z jika wⁿ = z untuk n bilangan asli.
+- **Kedalaman:** Akar ketiga dari 1 adalah 1, ω, dan ω², dengan ω = −1/2 + (√3/2)i.
+- **Istilah dan definisi:** Setiap bilangan kompleks tak nol memiliki tepat n akar ke-n yang berbeda.
+- **Notasi:** n bilangan asli dan z bilangan kompleks.
+- **Persamaan atau metode:** Tulis z dalam bentuk polar, lalu cari w dengan modulus dan argumen yang sesuai.
+- **Asumsi dan batas:** n bilangan asli dengan n ≥ 1, dan z bilangan kompleks yang akan dicari akarnya.
+- **Contoh penerapan:** Untuk z = 1, wⁿ = 1 memiliki n akar satuan.
+- **Kesalahan umum:** Menganggap akar ke-n dari bilangan kompleks hanya ada satu, seperti akar pangkat dua bilangan real nonnegatif.
+- **Keterkaitan:** Bab 9 buku ini, Subbab A untuk pangkat. Bab 11 buku ini untuk akar polinomial.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
+<summary><strong>B. Rumus akar ke-n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Akar ke-n dan susunan akar pada bidang kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Akar ke-n dan susunan akar pada bidang kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Akar ke-n dan susunan akar pada bidang kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan rumus akar ke-n dari z = re^{iθ} tak nol.
+- **Cakupan:** wₖ = r^{1/n} e^{i(θ + 2kπ)/n} untuk k = 0, 1, 2, hingga n − 1.
+- **Kedalaman:** Untuk z = 8, akar ketiganya adalah 2, 2e^{i2π/3}, dan 2e^{i4π/3}.
+- **Istilah dan definisi:** Rumus ini memberi tepat n akar berbeda, sesuai jumlah akar polinomial.
+- **Notasi:** r^{1/n} menyatakan akar nonnegatif dari modulus.
+- **Persamaan atau metode:** Hitung r^{1/n}, lalu hitung sudut (θ + 2kπ)/n untuk k dari 0 sampai n − 1.
+- **Asumsi dan batas:** r > 0 sebagai modulus dan θ real sebagai argumen z yang tak nol.
+- **Contoh penerapan:** (2e^{i2π/3})³ = 8e^{i2π} = 8.
+- **Kesalahan umum:** Menggunakan sudut θ/n untuk k = 0 saja, sehingga kehilangan akar yang lain.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi akar. Bab 7 buku ini untuk bentuk polar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
+<summary><strong>C. Susunan akar pada lingkaran</strong></summary>
 
-**Brief:** Uji “Akar ke-n dan susunan akar pada bidang kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa akar ke-n dari bilangan tak nol terletak pada lingkaran dan berjarak sudut sama.
+- **Cakupan:** Semua wₖ berada pada lingkaran berjari-jari r^{1/n}, dengan selisih sudut berurutan 2π/n.
+- **Kedalaman:** Akar keempat dari 16 terletak pada lingkaran berjari-jari 2 dengan sudut 0, π/2, π, dan 3π/2.
+- **Istilah dan definisi:** Susunan ini membentuk segi-n beraturan pada bidang kompleks.
+- **Notasi:** r^{1/n} menyatakan jari-jari lingkaran tempat akar berada.
+- **Persamaan atau metode:** Gambar lingkaran dengan jari-jari r^{1/n}, lalu tempatkan akar pada sudut yang berjarak sama.
+- **Asumsi dan batas:** n ≥ 2 agar susunan lebih dari satu titik.
+- **Contoh penerapan:** Akar keempat dari 16 adalah 2, 2i, −2, dan −2i.
+- **Kesalahan umum:** Menempatkan akar ke-n pada sudut yang tidak berjarak sama.
+- **Keterkaitan:** Subbab B di bab ini untuk rumus akar. Bab 5 buku ini, Subbab A untuk modulus.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh akar kuadrat dan akar ketiga</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung akar kuadrat dan akar ketiga dengan rumus akar ke-n.
+- **Cakupan:** Akar kuadrat i adalah e^{iπ/4} dan e^{i5π/4}; akar ketiga dari 1 adalah 1, e^{i2π/3}, dan e^{i4π/3}.
+- **Kedalaman:** (e^{iπ/4})² = e^{iπ/2} = i dan (e^{i2π/3})³ = e^{i2π} = 1.
+- **Istilah dan definisi:** Contoh ini menunjukkan jumlah akar sesuai dengan derajat n.
+- **Notasi:** e^{iφ} menyatakan titik pada lingkaran satuan dengan argumen φ.
+- **Persamaan atau metode:** Tulis z dalam bentuk polar, lalu gunakan rumus akar untuk memperoleh semua nilai k.
+- **Asumsi dan batas:** z = i atau z = 1 dengan modulus satu.
+- **Contoh penerapan:** Untuk z = i, θ = π/2, dan akar kuadratnya adalah e^{iπ/4} dan e^{i5π/4}.
+- **Kesalahan umum:** Menganggap akar kuadrat i hanya e^{iπ/4}, padahal ada dua akar kuadrat.
+- **Keterkaitan:** Subbab C di bab ini untuk susunan akar. Bab 12 buku ini, Subbab B untuk akar pada polinomial real.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nol dan akar satuan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali akar dari nol dan jumlah akar satuan sebagai kasus batas.
+- **Cakupan:** Satu-satunya akar ke-n dari 0 adalah 0, dan jumlah seluruh akar ke-n satuan adalah 0 untuk n ≥ 2.
+- **Kedalaman:** 1 + ω + ω² = 0 untuk ω = −1/2 + (√3/2)i.
+- **Istilah dan definisi:** Kasus nol berbeda dengan z tak nol karena modulusnya nol.
+- **Notasi:** ω menyatakan salah satu akar ketiga satuan.
+- **Persamaan atau metode:** Periksa jumlah akar dengan menjumlahkan bagian real dan imajinernya.
+- **Asumsi dan batas:** n ≥ 2 untuk jumlah akar satuan nol.
+- **Contoh penerapan:** 1 + ω + ω² = 1 + (−1/2 + (√3/2)i) + (−1/2 − (√3/2)i) = 0.
+- **Kesalahan umum:** Menganggap akar ke-n dari 0 memiliki n nilai yang berbeda.
+- **Keterkaitan:** Subbab D di bab ini untuk contoh akar satuan. Bab 6 buku ini, Subbab E untuk kasus nol.
 
 </details>
 
@@ -11465,44 +12724,94 @@
 <details>
 <summary><strong>Bab 11: Persamaan polinomial dan akar kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan polinomial dan akar kompleks” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan polinomial dan akar kompleks” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Akar kompleks polinomial, teorema dasar aljabar, dan faktorisasi polinomial atas bilangan kompleks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan polinomial dan akar kompleks” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menyelesaikan persamaan kuadrat dengan diskriminan negatif, menulis faktorisasi linear atas C, dan menyatakan jumlah akar dengan multiplisitas.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan polinomial dan akar kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Akar kompleks polinomial dan faktorisasi linear. Sifat konjugasi akar dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Persamaan polinomial dan akar kompleks</strong></summary>
+<summary><strong>A. Teorema dasar aljabar</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Persamaan polinomial dan akar kompleks” dalam Bilangan Kompleks.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema dasar aljabar untuk polinomial atas bilangan kompleks.
+- **Cakupan:** Setiap polinomial berderajat n ≥ 1 dengan koefisien kompleks memiliki paling sedikit satu akar kompleks.
+- **Kedalaman:** x² + 1 memiliki dua akar, yaitu i dan −i, sesuai derajat dua.
+- **Istilah dan definisi:** Teorema ini menjamin keberadaan akar, tetapi tidak selalu memberi rumus akar yang sederhana.
+- **Notasi:** n menyatakan derajat polinomial dan akar dihitung dengan multiplisitas.
+- **Persamaan atau metode:** Periksa derajat polinomial, lalu cari akar kompleksnya dengan faktorisasi atau rumus.
+- **Asumsi dan batas:** Koefisien polinomial berada di C dan derajat n ≥ 1.
+- **Contoh penerapan:** x³ − 1 memiliki tiga akar kompleks: 1, ω, dan ω².
+- **Kesalahan umum:** Menganggap teorema ini berarti setiap polinomial real memiliki akar real.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk akar satuan. Buku 03 Bab 8 untuk akar polinomial atas bilangan real.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Persamaan polinomial dan akar kompleks</strong></summary>
+<summary><strong>B. Persamaan kuadrat dengan diskriminan negatif</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Persamaan polinomial dan akar kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Persamaan polinomial dan akar kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Persamaan polinomial dan akar kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Persamaan polinomial dan akar kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Persamaan polinomial dan akar kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan persamaan kuadrat dengan D < 0 memakai bilangan kompleks.
+- **Cakupan:** Jika D < 0, akar persamaan ax² + bx + c = 0 adalah (−b ± i√(−D)) / (2a).
+- **Kedalaman:** Untuk x² − 2x + 5 = 0, D = −16 dan akarnya 1 ± 2i.
+- **Istilah dan definisi:** Dua akar tersebut merupakan pasangan konjugat jika koefisiennya real.
+- **Notasi:** D = b² − 4ac menyatakan diskriminan persamaan kuadrat.
+- **Persamaan atau metode:** Hitung D, lalu tulis √D sebagai i√(−D), kemudian bagi dengan 2a.
+- **Asumsi dan batas:** a, b, c real dengan a ≠ 0.
+- **Contoh penerapan:** Untuk x² + 2x + 2 = 0, D = −4 dan akarnya (−2 ± 2i)/2 = −1 ± i.
+- **Kesalahan umum:** Menulis akar sebagai ±√(−D) tanpa satuan imajiner i.
+- **Keterkaitan:** Subbab C di bab ini untuk faktorisasi. Bab 1 buku ini, Subbab C untuk diskriminan negatif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Persamaan polinomial dan akar kompleks</strong></summary>
+<summary><strong>C. Faktorisasi dari akar kompleks</strong></summary>
 
-**Brief:** Uji “Persamaan polinomial dan akar kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis faktor linear dari polinomial kuadrat dengan akar kompleks.
+- **Cakupan:** Jika r₁ dan r₂ akar polinomial kuadrat monik, maka x² − (r₁ + r₂)x + r₁r₂ = (x − r₁)(x − r₂).
+- **Kedalaman:** x² − 2x + 5 = (x − (1 + 2i))(x − (1 − 2i)).
+- **Istilah dan definisi:** Faktorisasi ini sah atas bilangan kompleks, meskipun tidak tampak atas bilangan real.
+- **Notasi:** r₁ dan r₂ menyatakan akar polinomial.
+- **Persamaan atau metode:** Jumlahkan akar untuk koefisien x, kalikan akar untuk konstanta, lalu periksa hasilnya.
+- **Asumsi dan batas:** Polinomial monik, yaitu koefisien kuadrat sama dengan 1.
+- **Contoh penerapan:** (1 + 2i)(1 − 2i) = 1 + 4 = 5, sehingga konstanta benar.
+- **Kesalahan umum:** Menulis x² − 2x + 5 = (x − 1 − 2i)(x − 1 + 2i) dengan tanda yang salah pada salah satu faktor.
+- **Keterkaitan:** Subbab B di bab ini untuk akar. Bab 12 buku ini, Subbab C untuk faktor kuadrat real.
+
+</details>
+
+<details>
+<summary><strong>D. Jumlah akar dan multiplisitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung jumlah akar dengan multiplisitas yang sama dengan derajat polinomial.
+- **Cakupan:** Polinomial berderajat n memiliki n akar kompleks dengan multiplisitas.
+- **Kedalaman:** (x − 2)²(x + i) memiliki tiga akar: 2 dengan multiplisitas dua dan −i dengan multiplisitas satu.
+- **Istilah dan definisi:** Multiplisitas menghitung akar yang berulang sebagai akar yang berbeda.
+- **Notasi:** Multiplisitas suatu akar menyatakan banyaknya faktor linear yang sama.
+- **Persamaan atau metode:** Hitung derajat, lalu jumlahkan multiplisitas seluruh akar.
+- **Asumsi dan batas:** Polinomial tidak nol dengan derajat n.
+- **Contoh penerapan:** (x − 2)²(x + i) memiliki derajat 2 + 1 = 3.
+- **Kesalahan umum:** Menganggap akar berulang hanya dihitung sekali sehingga jumlahnya lebih kecil daripada derajat.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema dasar. Buku 03 Bab 8 untuk multiplisitas akar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: polinomial konstan dan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali polinomial konstan dan polinomial nol sebagai kasus batas.
+- **Cakupan:** Polinomial konstan tak nol tidak memiliki akar, sedangkan polinomial nol memiliki setiap bilangan kompleks sebagai akar.
+- **Kedalaman:** p(x) = 3 tidak memiliki akar, dan p(x) = 0 memiliki semua x ∈ C sebagai akar.
+- **Istilah dan definisi:** Kasus batas ini tidak memenuhi teorema dasar aljabar yang mensyaratkan derajat n ≥ 1.
+- **Notasi:** Derajat polinomial adalah pangkat tertinggi koefisien tak nol.
+- **Persamaan atau metode:** Periksa derajat polinomial sebelum menerapkan teorema dasar aljabar.
+- **Asumsi dan batas:** Koefisien polinomial berada di C.
+- **Contoh penerapan:** x − i memiliki akar i, dan polinomial x − i tidak memiliki akar −i.
+- **Kesalahan umum:** Menganggap polinomial konstan 3 memiliki akar 3.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema. Bab 12 buku ini, Subbab E untuk koefisien kompleks.
 
 </details>
 
@@ -11511,44 +12820,94 @@
 <details>
 <summary><strong>Bab 12: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Konjugasi, akar berpasangan, dan koefisien real” sebagai keterampilan terukur: pembaca harus menerjemahkan “Konjugasi, akar berpasangan, dan koefisien real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Konjugasi akar polinomial dengan koefisien real dan faktor kuadrat real.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Konjugasi, akar berpasangan, dan koefisien real” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menjelaskan mengapa akar kompleks polinomial real datang berpasangan dan menulis faktorisasi real dari pasangan konjugat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Konjugasi, akar berpasangan, dan koefisien real” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konjugasi akar untuk koefisien real. Faktorisasi lengkap dengan koefisien kompleks dibahas di Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
+<summary><strong>A. Akar berpasangan</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Konjugasi, akar berpasangan, dan koefisien real” pada Bilangan Kompleks.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa jika p memiliki koefisien real dan p(z) = 0, maka p(z̄) = 0.
+- **Cakupan:** Jika p(x) memiliki koefisien real dan p(z) = 0, maka p(z̄) = 0.
+- **Kedalaman:** x² + 4 memiliki akar 2i dan −2i = conj(2i).
+- **Istilah dan definisi:** Sifat ini hanya berlaku untuk koefisien real; untuk koefisien kompleks tidak selalu berlaku.
+- **Notasi:** z̄ menyatakan konjugat z, yaitu a − bi untuk z = a + bi.
+- **Persamaan atau metode:** Substitusikan z ke polinomial, konjugasikan kedua ruas, lalu gunakan sifat konjugat pada jumlah dan perkalian.
+- **Asumsi dan batas:** Koefisien polinomial p berada di R.
+- **Contoh penerapan:** Untuk p(x) = x² + 4, p(2i) = −4 + 4 = 0, dan p(−2i) = 0.
+- **Kesalahan umum:** Menganggap bahwa akar kompleks polinomial real dapat tunggal tanpa pasangan.
+- **Keterkaitan:** Subbab D di bab ini untuk pasangan dengan multiplisitas. Bab 4 buku ini, Subbab D untuk sifat konjugat.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
+<summary><strong>B. Contoh akar satuan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Konjugasi, akar berpasangan, dan koefisien real” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
-
-**Brief:** Susun alur metode untuk “Konjugasi, akar berpasangan, dan koefisien real”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Konjugasi, akar berpasangan, dan koefisien real” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa akar polinomial x³ − 1 yang memiliki koefisien real.
+- **Cakupan:** Akar x³ − 1 adalah 1, ω = −1/2 + (√3/2)i, dan ω̄ = −1/2 − (√3/2)i.
+- **Kedalaman:** Jumlah ketiga akar adalah 1 + (−1/2)·2 = 0, sesuai koefisien x² yang nol.
+- **Istilah dan definisi:** Akar kompleks ω dan ω̄ berpasangan konjugat, sedangkan 1 real.
+- **Notasi:** ω menyatakan akar kompleks tak real dari x³ = 1.
+- **Persamaan atau metode:** Hitung akar dengan bentuk polar, lalu periksa jumlah dan hasil kalinya.
+- **Asumsi dan batas:** Koefisien x³ − 1 adalah bilangan real.
+- **Contoh penerapan:** ω³ = 1 karena ω = e^{i2π/3}, dan 1 · ω · ω̄ = 1.
+- **Kesalahan umum:** Menganggap ω dan ω̄ bukan akar karena keduanya kompleks.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk akar satuan. Subbab A di bab ini untuk pasangan konjugat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
+<summary><strong>C. Faktor kuadrat real</strong></summary>
 
-**Brief:** Uji “Konjugasi, akar berpasangan, dan koefisien real” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis faktor kuadrat real dari pasangan konjugat z dan z̄.
+- **Cakupan:** (x − z)(x − z̄) = x² − 2 Re(z) x + |z|² adalah polinomial dengan koefisien real.
+- **Kedalaman:** Untuk z = 1 + 2i, (x − z)(x − z̄) = x² − 2x + 5.
+- **Istilah dan definisi:** Faktor kuadrat real memungkinkan faktorisasi polinomial real tanpa bilangan kompleks.
+- **Notasi:** Re(z) menyatakan bagian real z, dan |z|² menyatakan kuadrat modulus z.
+- **Persamaan atau metode:** Hitung jumlah z + z̄ = 2 Re(z) dan hasil kali z z̄ = |z|², lalu tulis kuadratnya.
+- **Asumsi dan batas:** z bilangan kompleks dengan z ∉ R.
+- **Contoh penerapan:** Untuk z = 2 − 3i, jumlah 4 dan hasil kali 13, sehingga faktornya x² − 4x + 13.
+- **Kesalahan umum:** Menulis faktor kuadrat sebagai x² − 2Im(z)x + |z|², padahal yang dipakai adalah Re(z).
+- **Keterkaitan:** Subbab B di bab ini untuk contoh. Bab 11 buku ini, Subbab C untuk faktorisasi kompleks.
+
+</details>
+
+<details>
+<summary><strong>D. Multiplisitas pada pasangan konjugat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menentukan multiplisitas akar kompleks pada polinomial real.
+- **Cakupan:** Jika z akar berulang dengan multiplisitas m, maka z̄ juga akar berulang dengan multiplisitas m.
+- **Kedalaman:** (x² + 1)² memiliki akar i dan −i, masing-masing dengan multiplisitas dua.
+- **Istilah dan definisi:** Pasangan konjugat menjaga koefisien tetap real saat faktor dikalikan.
+- **Notasi:** m menyatakan multiplisitas akar.
+- **Persamaan atau metode:** Tentukan akar dan multiplisitasnya, lalu pasangkan setiap akar tak real dengan konjugatnya.
+- **Asumsi dan batas:** Koefisien polinomial real.
+- **Contoh penerapan:** (x² + 1)² = (x − i)²(x + i)², dengan kedua akar memiliki multiplisitas dua.
+- **Kesalahan umum:** Menganggap akar tak real dapat memiliki multiplisitas berbeda dari konjugatnya.
+- **Keterkaitan:** Subbab D di bab ini sebagai contoh lanjutan. Bab 11 buku ini, Subbab D untuk jumlah multiplisitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: koefisien kompleks</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa sifat konjugasi akar tidak berlaku jika koefisien tidak real.
+- **Cakupan:** Jika koefisien polinomial kompleks, akar z tidak menjamin z̄ juga akar.
+- **Kedalaman:** p(x) = x − i memiliki akar i, tetapi p(−i) = −2i ≠ 0.
+- **Istilah dan definisi:** Kasus ini menunjukkan perlunya syarat koefisien real dalam pasangan konjugat.
+- **Notasi:** Koefisien kompleks dinyatakan dengan a + bi dengan b ≠ 0 untuk minimal satu koefisien.
+- **Persamaan atau metode:** Periksa koefisien polinomial terlebih dahulu sebelum menerapkan sifat pasangan konjugat.
+- **Asumsi dan batas:** Polinomial p memiliki koefisien kompleks.
+- **Contoh penerapan:** p(x) = x − i memiliki akar i, sedangkan p(−i) = −i − i = −2i.
+- **Kesalahan umum:** Menganggap sifat pasangan konjugat berlaku untuk semua polinomial tanpa syarat.
+- **Keterkaitan:** Subbab A di bab ini untuk syarat koefisien real. Bab 11 buku ini, Subbab A untuk teorema dasar.
 
 </details>
 
@@ -11557,44 +12916,94 @@
 <details>
 <summary><strong>Bab 13: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transformasi geometris sederhana pada bidang kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Transformasi geometris sederhana pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Perkalian dengan i, perkalian dengan bilangan kompleks, translasi, dan konjugasi sebagai transformasi bidang.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Transformasi geometris sederhana pada bidang kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menafsirkan z ↦ iz, z ↦ az, z ↦ z + c, dan z ↦ z̄ sebagai rotasi, skala, translasi, atau pencerminan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Transformasi geometris sederhana pada bidang kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Transformasi bidang kompleks yang berupa rotasi, skala, translasi, dan pencerminan. Transformasi linear umum dibahas di Buku 06 dan Buku 07.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
+<summary><strong>A. Perkalian dengan i sebagai rotasi</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Transformasi geometris sederhana pada bidang kompleks” dalam Bilangan Kompleks dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menafsirkan perkalian dengan i sebagai rotasi 90 derajat berlawanan arah jarum jam.
+- **Cakupan:** z ↦ iz memutar setiap titik z sebesar π/2 terhadap titik nol.
+- **Kedalaman:** 1 ↦ i dan i ↦ −1, sehingga titik-titik bergeser ke arah berikutnya.
+- **Istilah dan definisi:** Rotasi ini tidak mengubah modulus z, karena |iz| = |z|.
+- **Notasi:** i menyatakan satuan imajiner dan z menyatakan titik pada bidang.
+- **Persamaan atau metode:** Kalikan koordinat titik dengan i, lalu baca hasilnya sebagai titik baru.
+- **Asumsi dan batas:** z bilangan kompleks sembarang yang dipetakan oleh perkalian dengan i.
+- **Contoh penerapan:** Untuk z = 2 + i, iz = −1 + 2i.
+- **Kesalahan umum:** Menganggap z ↦ iz mencerminkan titik terhadap sumbu real.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk notasi eksponensial. Bab 8 buku ini, Subbab A untuk perkalian bentuk polar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
+<summary><strong>B. Perkalian dengan bilangan kompleks umum</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Transformasi geometris sederhana pada bidang kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Transformasi geometris sederhana pada bidang kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Transformasi geometris sederhana pada bidang kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menafsirkan z ↦ re^{iθ}z sebagai rotasi sebesar θ dan skala sebesar r.
+- **Cakupan:** z ↦ re^{iθ}z mengubah modulus menjadi r|z| dan argumen menjadi arg z + θ.
+- **Kedalaman:** Titik 1 dipetakan ke 2e^{iπ/3} = 1 + √3 i.
+- **Istilah dan definisi:** Transformasi ini menggabungkan rotasi dan pembesaran dalam satu operasi.
+- **Notasi:** r > 0 menyatakan faktor skala dan θ menyatakan sudut rotasi.
+- **Persamaan atau metode:** Ubah pengali ke bentuk polar, lalu kalikan modulus dan tambahkan argumen.
+- **Asumsi dan batas:** r > 0 sebagai faktor skala dan θ real sebagai sudut rotasi pada bidang kompleks.
+- **Contoh penerapan:** Untuk z = 1 + i dengan pengali 2e^{iπ/3}, hasilnya 2e^{iπ/3}(1 + i).
+- **Kesalahan umum:** Menganggap r e^{iθ} hanya memutar tanpa mengubah modulus.
+- **Keterkaitan:** Subbab A di bab ini untuk rotasi dasar. Bab 8 buku ini, Subbab A untuk perkalian bentuk polar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
+<summary><strong>C. Translasi</strong></summary>
 
-**Brief:** Uji “Transformasi geometris sederhana pada bidang kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menafsirkan z ↦ z + c sebagai translasi sebesar c pada bidang kompleks.
+- **Cakupan:** Setiap titik z digeser sejauh vektor c, sehingga jaraknya tetap.
+- **Kedalaman:** Untuk c = 2 + i, titik 0 dipetakan ke 2 + i dan titik i dipetakan ke 2 + 2i.
+- **Istilah dan definisi:** Translasi tidak memutar atau mengubah ukuran bentuk pada bidang.
+- **Notasi:** c menyatakan vektor translasi dalam bentuk bilangan kompleks.
+- **Persamaan atau metode:** Tambahkan c ke setiap titik, lalu baca bagian real dan imajiner hasilnya.
+- **Asumsi dan batas:** c bilangan kompleks tetap.
+- **Contoh penerapan:** Jarak |(z + c) − (w + c)| = |z − w| untuk setiap z dan w.
+- **Kesalahan umum:** Menganggap translasi z ↦ z + c mengubah jarak antara dua titik.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk jarak. Subbab A di bab ini untuk rotasi.
+
+</details>
+
+<details>
+<summary><strong>D. Pencerminan terhadap sumbu real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menafsirkan konjugasi z ↦ z̄ sebagai pencerminan terhadap sumbu real.
+- **Cakupan:** z ↦ z̄ mengubah a + bi menjadi a − bi, sehingga bagian imajiner berbalik tanda.
+- **Kedalaman:** 3 + 4i dipetakan ke 3 − 4i.
+- **Istilah dan definisi:** Pencerminan mempertahankan modulus dan membalik argumen.
+- **Notasi:** z̄ menyatakan konjugat z.
+- **Persamaan atau metode:** Ubah tanda bagian imajiner, lalu gambar titik hasilnya terhadap sumbu real.
+- **Asumsi dan batas:** z bilangan kompleks sembarang yang dipetakan ke bayangan cerminnya terhadap sumbu real.
+- **Contoh penerapan:** |3 + 4i| = |3 − 4i| = 5 dan arg(3 − 4i) = −arg(3 + 4i).
+- **Kesalahan umum:** Menganggap konjugasi mencerminkan titik terhadap sumbu imajiner.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk definisi konjugat. Bab 6 buku ini, Subbab A untuk argumen.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pengali nol dan periodisitas rotasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali pengali nol dan rotasi sebesar 2π sebagai kasus batas.
+- **Cakupan:** Jika pengali 0, semua titik dipetakan ke 0, dan jika θ = 2π, rotasi kembali ke titik semula.
+- **Kedalaman:** 0 · z = 0 untuk setiap z, dan e^{i2π}z = z untuk setiap z.
+- **Istilah dan definisi:** Kasus batas ini menunjukkan bahwa transformasi dengan skala nol tidak dapat dibalik.
+- **Notasi:** θ dalam radian dan r menyatakan skala.
+- **Persamaan atau metode:** Periksa nilai r dan θ, lalu hitung hasil transformasi untuk titik sederhana.
+- **Asumsi dan batas:** r ≥ 0 sebagai pengali skala dan θ real sebagai sudut, dengan kasus r = 0 sebagai batas.
+- **Contoh penerapan:** Untuk z = 1 + i, (0)(1 + i) = 0 dan e^{i2π}(1 + i) = 1 + i.
+- **Kesalahan umum:** Menganggap transformasi dengan r = 0 tetap memetakan titik secara satu-satu.
+- **Keterkaitan:** Subbab B di bab ini untuk skala dan rotasi. Bab 9 buku ini, Subbab B untuk pangkat bentuk polar.
 
 </details>
 
@@ -11603,44 +13012,94 @@
 <details>
 <summary><strong>Bab 14: Identitas trigonometri melalui bilangan kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Identitas trigonometri melalui bilangan kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Identitas trigonometri melalui bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Menurunkan identitas trigonometri dari sifat pangkat bilangan kompleks dan bagian real atau imajinernya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Identitas trigonometri melalui bilangan kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat menurunkan cos 2θ, sin 2θ, dan identitas penjumlahan sudut dengan membandingkan bagian real dan imajiner.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Identitas trigonometri melalui bilangan kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Identitas trigonometri sudut ganda, penjumlahan sudut, dan pangkat tiga. Identitas yang lebih lanjut berada di luar buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Identitas trigonometri melalui bilangan kompleks</strong></summary>
+<summary><strong>A. Sudut ganda</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Identitas trigonometri melalui bilangan kompleks” dalam Bilangan Kompleks; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan identitas sudut ganda dengan mengkuadratkan bentuk polar.
+- **Cakupan:** (cos θ + i sin θ)² = cos 2θ + i sin 2θ, dan ekspansinya memberi cos 2θ = cos²θ − sin²θ serta sin 2θ = 2 sin θ cos θ.
+- **Kedalaman:** Untuk θ = π/4, cos π/2 = cos²(π/4) − sin²(π/4) = 0.
+- **Istilah dan definisi:** Identitas ini mengikuti dari membandingkan bagian real dan imajiner kedua ruas.
+- **Notasi:** cos 2θ dan sin 2θ adalah fungsi trigonometri sudut ganda.
+- **Persamaan atau metode:** Kuadratkan bentuk polar, ekspansikan, lalu pisahkan bagian real dan imajiner.
+- **Asumsi dan batas:** θ bilangan real sebagai sudut dalam radian, sehingga identitas berlaku untuk semua sudut.
+- **Contoh penerapan:** Untuk θ = π/6, sin π/3 = 2 · (1/2) · (√3/2) = √3/2.
+- **Kesalahan umum:** Menganggap cos 2θ = 2 cos θ, padahal dari ekspansi diperoleh cos²θ − sin²θ.
+- **Keterkaitan:** Bab 9 buku ini, Subbab A untuk rumus De Moivre. Bab 9 buku ini, Subbab C untuk cos 3θ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Identitas trigonometri melalui bilangan kompleks</strong></summary>
+<summary><strong>B. Penjumlahan sudut</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Identitas trigonometri melalui bilangan kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Identitas trigonometri melalui bilangan kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Identitas trigonometri melalui bilangan kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Identitas trigonometri melalui bilangan kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Identitas trigonometri melalui bilangan kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan rumus penjumlahan sudut dari sifat e^{i(α+β)} = e^{iα}e^{iβ}.
+- **Cakupan:** cos(α + β) = cos α cos β − sin α sin β dan sin(α + β) = sin α cos β + cos α sin β.
+- **Kedalaman:** Untuk α = β = π/4, cos(π/2) = (√2/2)² − (√2/2)² = 0.
+- **Istilah dan definisi:** Penjumlahan sudut dibaca dari bagian real dan imajiner perkalian dua bentuk eksponensial.
+- **Notasi:** α dan β menyatakan dua sudut real.
+- **Persamaan atau metode:** Kalikan dua bentuk eksponensial, ekspansikan, lalu pisahkan bagian real dan imajiner.
+- **Asumsi dan batas:** α dan β bilangan real sebagai dua sudut yang dijumlahkan pada identitas.
+- **Contoh penerapan:** Untuk α = π/3 dan β = π/6, sin(π/2) = 1 = sin(π/3) cos(π/6) + cos(π/3) sin(π/6).
+- **Kesalahan umum:** Menganggap cos(α + β) = cos α + cos β sebagai rumus penjumlahan sudut.
+- **Keterkaitan:** Subbab A di bab ini untuk sudut ganda. Bab 7 buku ini, Subbab B untuk rumus Euler.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Identitas trigonometri melalui bilangan kompleks</strong></summary>
+<summary><strong>C. Jumlah deret geometri eksponensial</strong></summary>
 
-**Brief:** Uji “Identitas trigonometri melalui bilangan kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung jumlah deret geometri eksponensial untuk menurunkan jumlah cos atau sin.
+- **Cakupan:** Σ_{k=0}^{n−1} e^{ikθ} = (e^{inθ} − 1)/(e^{iθ} − 1) untuk e^{iθ} ≠ 1.
+- **Kedalaman:** Untuk n = 2, 1 + e^{iθ} = (e^{i2θ} − 1)/(e^{iθ} − 1).
+- **Istilah dan definisi:** Bagian real dan imajiner jumlah ini memberi jumlah cos dan sin berurutan.
+- **Notasi:** n bilangan asli dan θ real dengan e^{iθ} ≠ 1.
+- **Persamaan atau metode:** Gunakan rumus deret geometri dengan rasio e^{iθ}, lalu pisahkan bagian real dan imajiner.
+- **Asumsi dan batas:** θ tidak berupa kelipatan 2π.
+- **Contoh penerapan:** Untuk n = 2, 1 + e^{iθ} = 1 + cos θ + i sin θ.
+- **Kesalahan umum:** Menganggap jumlah eksponensial selalu sama dengan n tanpa syarat θ.
+- **Keterkaitan:** Buku 01 Bab 11 untuk aturan pangkat bilangan bulat. Subbab A di bab ini untuk sudut ganda.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat tiga dan reduksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menggunakan identitas cos 3θ untuk menulis cos³θ sebagai kombinasi cos θ dan cos 3θ.
+- **Cakupan:** cos³θ = (3 cos θ + cos 3θ)/4.
+- **Kedalaman:** Untuk θ = 0, (3 + 1)/4 = 1 = cos³0.
+- **Istilah dan definisi:** Reduksi ini berguna saat mengintegralkan atau menyederhanakan pangkat fungsi trigonometri.
+- **Notasi:** cos 3θ diperoleh dari Bab 9 Subbab C.
+- **Persamaan atau metode:** Gunakan identitas cos 3θ = 4cos³θ − 3cos θ, lalu selesaikan untuk cos³θ.
+- **Asumsi dan batas:** θ bilangan real sebagai sudut, dengan rumus cos³θ berlaku untuk seluruh nilai real.
+- **Contoh penerapan:** Untuk θ = π/2, (3·0 + cos(3π/2))/4 = 0 = cos³(π/2).
+- **Kesalahan umum:** Menulis cos³θ = (3 cos θ − cos 3θ)/4 dengan tanda salah.
+- **Keterkaitan:** Subbab C di bab ini untuk deret. Bab 9 buku ini, Subbab C untuk identitas cos 3θ.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: sudut kelipatan π</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali identitas pada sudut khusus seperti kelipatan π.
+- **Cakupan:** Untuk θ = kπ, sin θ = 0 dan identitas sudut ganda memberi sin 2θ = 0.
+- **Kedalaman:** Untuk θ = π/2, cos π = cos²(π/2) − sin²(π/2) = 0 − 1 = −1.
+- **Istilah dan definisi:** Identitas tetap berlaku untuk setiap sudut real, termasuk sudut khusus.
+- **Notasi:** k bilangan bulat.
+- **Persamaan atau metode:** Substitusikan nilai khusus ke rumus, lalu bandingkan dengan nilai langsung.
+- **Asumsi dan batas:** θ bilangan real, termasuk kelipatan π yang menghasilkan nilai sin nol.
+- **Contoh penerapan:** Untuk θ = π, sin 2π = 2 sin π cos π = 0.
+- **Kesalahan umum:** Menganggap sin 2θ = 2 sin θ untuk setiap θ karena rumusnya mirip.
+- **Keterkaitan:** Subbab A di bab ini untuk sudut ganda. Bab 6 buku ini, Subbab E untuk kasus nol dan sumbu.
 
 </details>
 
@@ -11649,44 +13108,94 @@
 <details>
 <summary><strong>Bab 15: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemodelan dan pemeriksaan hasil kompleks” sebagai keterampilan terukur: pembaca harus menghitung “Pemodelan dan pemeriksaan hasil kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Fokus bab:** Pemodelan osilasi dan rangkaian sinusoidal dengan bilangan kompleks, serta pemeriksaan hasil.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung “Pemodelan dan pemeriksaan hasil kompleks” dalam bentuk kartesius/polar dan memeriksa hasil melalui operasi kompleks atau interpretasi geometris.
+**Capaian bab:** Pembaca dapat memodelkan amplitudo dan fase sinusoidal dengan e^{iωt}, dan memeriksa hasil akar atau operasi melalui substitusi dan modulus.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemodelan dan pemeriksaan hasil kompleks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi dan geometri aljabar bilangan kompleks; analisis kompleks dan integral kontur tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pemodelan sinusoidal dengan satu frekuensi dan pemeriksaan hasil. Analisis sinyal lanjut dan deret Fourier tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
+<summary><strong>A. Sinusoida sebagai bagian real</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Pemodelan dan pemeriksaan hasil kompleks” dalam Bilangan Kompleks. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan sinusoida sebagai bagian real dari bilangan kompleks yang berputar.
+- **Cakupan:** cos(ωt + φ) = Re(e^{i(ωt+φ)}) untuk ω, t, dan φ real.
+- **Kedalaman:** cos t = Re(e^{it}) dan sin t = Im(e^{it}).
+- **Istilah dan definisi:** Bentuk eksponensial membuat perkalian dan penjumlahan sinusoida lebih mudah.
+- **Notasi:** ω menyatakan frekuensi sudut dan φ menyatakan fase awal.
+- **Persamaan atau metode:** Tulis argumen sinusoida sebagai bagian dalam e^{i(ωt+φ)}, lalu ambil bagian real.
+- **Asumsi dan batas:** ω, φ, dan t bilangan real.
+- **Contoh penerapan:** Untuk ω = 2 dan φ = π/2, cos(2t + π/2) = Re(e^{i(2t+π/2)}) = −sin 2t.
+- **Kesalahan umum:** Menganggap cos(ωt) = e^{iωt} tanpa mengambil bagian real.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk rumus Euler. Bab 13 buku ini, Subbab B untuk rotasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
+<summary><strong>B. Penjumlahan sinusoida frekuensi sama</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemodelan dan pemeriksaan hasil kompleks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pemodelan dan pemeriksaan hasil kompleks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemodelan dan pemeriksaan hasil kompleks” dalam Bilangan Kompleks; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggabungkan dua sinusoida dengan frekuensi sama menjadi satu sinusoida.
+- **Cakupan:** A cos ωt + B sin ωt = Re((A − iB) e^{iωt}), dengan amplitudo √(A² + B²).
+- **Kedalaman:** Untuk A = 3 dan B = 4, 3 cos t + 4 sin t memiliki amplitudo 5.
+- **Istilah dan definisi:** Penjumlahan ini memberi amplitudo dan fase gabungan dari dua komponen.
+- **Notasi:** A dan B menyatakan amplitudo komponen cos dan sin.
+- **Persamaan atau metode:** Hitung A − iB, ambil modulusnya untuk amplitudo, lalu argumennya untuk fase.
+- **Asumsi dan batas:** A, B, ω, dan t bilangan real, dengan amplitudo gabungan dihitung dari A dan B saja.
+- **Contoh penerapan:** Re((3 − 4i)(cos t + i sin t)) = 3 cos t + 4 sin t.
+- **Kesalahan umum:** Menjumlahkan amplitudo A + B sebagai amplitudo gabungan.
+- **Keterkaitan:** Bab 6 buku ini, Subbab A untuk argumen. Bab 5 buku ini, Subbab A untuk modulus.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
+<summary><strong>C. Pemeriksaan akar dengan substitusi</strong></summary>
 
-**Brief:** Uji “Pemodelan dan pemeriksaan hasil kompleks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah suatu bilangan kompleks merupakan akar polinomial dengan substitusi langsung.
+- **Cakupan:** z adalah akar polinomial p jika dan hanya jika p(z) = 0.
+- **Kedalaman:** Untuk p(z) = z² − 2z + 2, z = 1 + i memenuhi p(1 + i) = 0.
+- **Istilah dan definisi:** Substitusi langsung adalah cara paling sederhana untuk memeriksa hasil akar.
+- **Notasi:** p(z) menyatakan nilai polinomial di titik z.
+- **Persamaan atau metode:** Substitusikan z ke polinomial, hitung dengan i² = −1, lalu periksa hasil nol.
+- **Asumsi dan batas:** Koefisien polinomial real.
+- **Contoh penerapan:** (1 + i)² − 2(1 + i) + 2 = 2i − 2 − 2i + 2 = 0.
+- **Kesalahan umum:** Menganggap akar yang diperiksa dengan substitusi cukup dilihat dari bagian real saja.
+- **Keterkaitan:** Bab 11 buku ini, Subbab B untuk penyelesaian kuadrat. Bab 12 buku ini, Subbab A untuk akar berpasangan.
+
+</details>
+
+<details>
+<summary><strong>D. Pemeriksaan dengan modulus</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa hasil perkalian atau pembagian dengan modulus sebagai kontrol cepat.
+- **Cakupan:** |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
+- **Kedalaman:** Untuk z = 3 + 4i dan w = 1 − i, |zw| = 5 · √2 = 5√2.
+- **Istilah dan definisi:** Kontrol modulus membantu mendeteksi kesalahan perhitungan besar.
+- **Notasi:** |z| menyatakan modulus z.
+- **Persamaan atau metode:** Hitung modulus masing-masing bilangan, lalu bandingkan dengan modulus hasilnya.
+- **Asumsi dan batas:** w ≠ 0 untuk pembagian, dan modulus pembagi harus tak nol agar hasil terdefinisi.
+- **Contoh penerapan:** (3 + 4i)(1 − i) = 3 − 3i + 4i + 4 = 7 + i, dengan |7 + i| = √50 = 5√2.
+- **Kesalahan umum:** Menganggap |zw| = |z| + |w| sebagai aturan kontrol.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk sifat perkalian modulus. Bab 4 buku ini, Subbab C untuk pembagian.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: amplitudo nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus amplitudo nol sebagai sinusoida yang selalu bernilai nol.
+- **Cakupan:** Jika A = B = 0, maka A cos ωt + B sin ωt = 0 untuk setiap t.
+- **Kedalaman:** Untuk A = 0 dan B = 0, Re((A − iB)e^{iωt}) = 0.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa amplitudo gabungan nol berarti tidak ada osilasi.
+- **Notasi:** A dan B menyatakan amplitudo komponen.
+- **Persamaan atau metode:** Periksa apakah √(A² + B²) = 0, lalu simpulkan A = B = 0.
+- **Asumsi dan batas:** A dan B bilangan real sebagai amplitudo komponen cos dan sin dari sinusoida.
+- **Contoh penerapan:** Untuk A = 0 dan B = 5, amplitudo gabungan adalah 5 dan tidak nol.
+- **Kesalahan umum:** Menganggap A = 0 saja cukup untuk membuat seluruh sinusoida nol.
+- **Keterkaitan:** Subbab B di bab ini untuk amplitudo gabungan. Bab 5 buku ini, Subbab E untuk modulus nol.
 
 </details>
 
@@ -11695,6 +13204,7 @@
 </details>
 
 ---
+
 
 <details>
 <summary><strong>Buku 10: Teori Galois: Simetri Akar dan Keterpecahan Persamaan</strong></summary>
