@@ -25,6 +25,8 @@ Operator: Memberikan perintah, kode dokumen, bahasa target, dokumen master Googl
 
 </details>
 
+___
+
 <details>
 <summary><strong>2. TUJUAN</strong></summary>
 
@@ -43,6 +45,8 @@ Yang BUKAN tujuan sistem ini: agent tidak memutuskan RILIS, tidak mengubah bahas
 </details>
 
 </details>
+
+___
 
 <details>
 <summary><strong>3. INFO REPO DAN PETA PRODUKSI</strong></summary>
@@ -71,6 +75,8 @@ Satu berkas blueprint tersusun dalam hierarki: Buku -> Bab -> Subbab -> Brief. S
 </details>
 
 </details>
+
+___
 
 <details>
 <summary><strong>4. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
@@ -166,6 +172,8 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 
 </details>
 
+___
+
 <details>
 <summary><strong>5. ATURAN PENULISAN NASKAH</strong></summary>
 
@@ -212,6 +220,8 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 </details>
 
 </details>
+
+___
 
 <details>
 <summary><strong>6. TARGET PANJANG NASKAH</strong></summary>
@@ -265,6 +275,8 @@ Laporkan jumlah kata per bab di setiap penyerahan, apa adanya.
 
 </details>
 
+___
+
 <details>
 <summary><strong>7. PANDUAN KERJA</strong></summary>
 
@@ -307,6 +319,8 @@ Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku ber
 
 </details>
 
+___
+
 <details>
 <summary><strong>8. GOOGLE DOCS</strong></summary>
 
@@ -338,6 +352,8 @@ EPUB adalah artefak produksi. EPUB boleh menjadi file kedua, tetapi hanya setela
 
 </details>
 
+___
+
 <details>
 <summary><strong>9. AUDIT DAN VALIDASI</strong></summary>
 
@@ -366,6 +382,8 @@ Temuan generik (frasa jangkar / meta-instruksi / kebocoran audiens) diklasifikas
 </details>
 
 </details>
+
+___
 
 <details>
 <summary><strong>10. ATURAN AMAZON KDP</strong></summary>
@@ -461,6 +479,8 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 </details>
 
 </details>
+
+___
 
 <details>
 <summary><strong>11. LARANGAN</strong></summary>
