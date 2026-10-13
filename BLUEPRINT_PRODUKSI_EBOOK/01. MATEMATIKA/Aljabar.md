@@ -7337,707 +7337,1461 @@
 <details>
 <summary><strong>Buku 06: Matriks dan Determinan: Operasi, Invers, dan Sistem Linear</strong></summary>
 
-**Fokus:** Matriks dan Determinan — Matriks, operasi, transpose, matriks elementer, eliminasi Gauss-Jordan, determinan, invertibilitas, rank, Cramer, dan representasi sistem.
+**Fokus:** Matriks sebagai objek aljabar: ordo dan entri, penjumlahan, perkalian, transpos, matriks elementer, invers, rank, determinan, dan aturan Cramer untuk sistem linear.
 
 **Level:** Menengah
 
-**Prasyarat:** Sistem persamaan linear, aritmetika, dan operasi simbolik elementer.
+**Posisi dalam seri:** Buku keenam cabang Aljabar. Buku ini bergantung pada Buku 05 (sistem linear, matriks augmentasi, bentuk eselon, dan RREF) dan pada Buku 01 untuk operasi pada ekspresi aljabar. Buku ini menjadi prasyarat langsung bagi Buku 07 (ruang vektor dan transformasi linear) dan Buku 08 (nilai eigen dan diagonalisasi). Buku 05 merujuk ke buku ini untuk invers, rank, dan determinan.
 
-**Tujuan buku:** Menjadikan matriks dan determinan sebagai alat hitung serta representasi sistem linear.
+**Prasyarat:** Sistem linear, operasi baris, matriks augmentasi, bentuk eselon, dan RREF dari Buku 05 (terutama Bab 5, Bab 6, Bab 8, dan Bab 9); operasi aljabar pada bilangan real dan ekspresi dari Buku 01.
 
-**Cakupan:** Matriks, operasi, transpose, matriks elementer, eliminasi Gauss-Jordan, determinan, invertibilitas, rank, Cramer, dan representasi sistem.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 9 merupakan jalur inti operasi matriks, invers, dan rank. Bab 10 sampai Bab 14 membahas determinan dan penggunaannya. Bab 15 merupakan studi kasus pengayaan terarah.
 
-**Batas cakupan:** Tidak mengembangkan teori ruang vektor abstrak secara penuh, nilai eigen, atau komputasi numerik skala besar.
+**Tujuan buku:** Membangun kemampuan mengoperasikan matriks, mencari invers dan rank, serta menghitung dan menafsirkan determinan untuk menyelesaikan sistem linear.
 
-**Hasil belajar:** Melakukan operasi matriks dengan dimensi yang cocok; menghitung determinan dan invers; menggunakan operasi baris, rank, dan aturan Cramer dengan syarat yang benar; menghubungkan matriks dengan sistem linear.
+**Cakupan:** Ordo dan entri matriks; penjumlahan, perkalian skalar, dan perkalian matriks; transpos; matriks identitas dan matriks elementer; invers matriks dan metode Gauss-Jordan; rank; determinan dan sifatnya; ekspansi kofaktor; adjugat; aturan Cramer; studi kasus.
 
-**Pola evaluasi:** Nilai operasi matriks dengan ordo benar, determinan/invers, dan alasan memilih Gauss atau Cramer.
+**Batas cakupan:** Tidak membahas ruang vektor abstrak, basis, dan dimensi secara formal (Buku 07); nilai eigen dan diagonalisasi (Buku 08); dekomposisi LU dan metode iteratif numerik; serta matriks atas bilangan kompleks.
 
+**Hasil belajar:** Melakukan operasi matriks dengan ordo yang benar; mencari invers dengan eliminasi atau rumus; menghitung rank dan determinan; menerapkan aturan Cramer untuk sistem persegi dengan determinan tak nol; memeriksa syarat keberadaan invers.
+
+**Pola evaluasi:** Tulis ordo sebelum operasi, periksa syarat invers atau determinan tak nol sebelum memakainya, dan verifikasi hasil dengan perkalian balik.
+
 <details>
-<summary><strong>Bab 1: Notasi matriks, ordo, dan entri</strong></summary>
+<summary><strong>Bab 1: Matriks, ordo, dan notasi entri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Notasi matriks, ordo, dan entri” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Notasi matriks, ordo, dan entri” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Definisi matriks, ordo, entri, vektor baris dan kolom, serta kesamaan dua matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Notasi matriks, ordo, dan entri” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat membaca ordo dan entri suatu matriks, menyatakan sistem linear dalam bentuk matriks, dan menentukan apakah dua matriks sama.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Notasi matriks, ordo, dan entri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Notasi dan kesamaan matriks atas bilangan real. Operasi antarmatriks dibahas di Bab 2 dan Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Notasi matriks, ordo, dan entri</strong></summary>
+<summary><strong>A. Definisi matriks dan ordo</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Notasi matriks, ordo, dan entri” dalam Matriks dan Determinan, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca ordo dan entri suatu matriks dari notasinya.
+- **Cakupan:** Definisi matriks sebagai susunan bilangan dalam baris dan kolom, notasi ordo m×n, dan indeks entri.
+- **Kedalaman:** Pengenalan notasi dengan contoh matriks kecil, tanpa operasi antarmatriks.
+- **Istilah dan definisi:** Matriks adalah susunan bilangan real dalam baris dan kolom yang diapit tanda kurung. Ordo m×n menyatakan banyak baris m dan banyak kolom n.
+- **Notasi:** A = [aᵢⱼ] dengan aᵢⱼ adalah entri pada baris i dan kolom j; matriks berordo m×n memiliki m·n entri.
+- **Persamaan atau metode:** Ordo dibaca baris lebih dulu, lalu kolom: A berordo 2×3 jika memiliki 2 baris dan 3 kolom.
+- **Asumsi dan batas:** Entri bernilai real. Matriks kosong dan matriks dengan entri kompleks tidak dibahas.
+- **Contoh penerapan:** A = [1 0 −2; 3 5 4] berordo 2×3, dengan a₁₃ = −2 dan a₂₁ = 3.
+- **Kesalahan umum:** Menukar urutan ordo sehingga 2×3 dibaca sebagai 3×2, atau menulis indeks entri dengan urutan kolom lalu baris.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk vektor baris dan kolom. Buku 05 Bab 6 untuk matriks augmentasi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Notasi matriks, ordo, dan entri</strong></summary>
+<summary><strong>B. Vektor baris dan vektor kolom</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Notasi matriks, ordo, dan entri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan vektor baris dan vektor kolom sebagai matriks berordo khusus.
+- **Cakupan:** Vektor baris berordo 1×n, vektor kolom berordo m×1, dan representasi vektor dalam bentuk matriks.
+- **Kedalaman:** Pemakaian vektor kolom untuk menyatakan variabel dan konstanta sistem linear.
+- **Istilah dan definisi:** Vektor kolom adalah matriks berordo m×1; vektor baris adalah matriks berordo 1×n.
+- **Notasi:** x = [x₁; x₂; x₃] untuk vektor kolom; r = [r₁ r₂ r₃] untuk vektor baris.
+- **Persamaan atau metode:** Sistem dengan koefisien A, variabel x, dan konstanta b ditulis sebagai Ax = b; setiap baris A dikalikan x menghasilkan satu persamaan.
+- **Asumsi dan batas:** Vektor dengan entri real. Operasi vektor sebagai ruang vektor dibahas di Buku 07.
+- **Contoh penerapan:** Sistem 2x + 3y = 8 dan x − y = −1 ditulis sebagai [2 3; 1 −1][x; y] = [8; −1].
+- **Kesalahan umum:** Menganggap vektor baris dan vektor kolom sama bentuknya, padahal keduanya berbeda ordo.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk ordo. Buku 07 Bab 1 untuk vektor di ruang berdimensi n.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Notasi matriks, ordo, dan entri</strong></summary>
+<summary><strong>C. Kesamaan dua matriks</strong></summary>
 
-**Brief:** Susun alur metode untuk “Notasi matriks, ordo, dan entri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan apakah dua matriks sama dengan memeriksa ordo dan setiap entrinya.
+- **Cakupan:** Syarat dua matriks sama: ordo sama dan entri pada posisi yang sama bernilai sama.
+- **Kedalaman:** Pemeriksaan kesamaan untuk matriks kecil dan penggunaan kesamaan untuk mencari variabel tak diketahui.
+- **Istilah dan definisi:** Dua matriks sama jika keduanya berordo sama dan aᵢⱼ = bᵢⱼ untuk setiap i dan j.
+- **Notasi:** A = B menyatakan aᵢⱼ = bᵢⱼ untuk seluruh indeks; A ≠ B jika ada entri yang berbeda atau ordonya berbeda.
+- **Persamaan atau metode:** Samakan entri yang berpasangan: [x 2; 3 y] = [4 2; 3 −1] memberi x = 4 dan y = −1.
+- **Asumsi dan batas:** Kesamaan hanya dibandingkan pada matriks dengan ordo yang sama; matriks berordo berbeda tidak pernah sama.
+- **Contoh penerapan:** [a+1 2; 0 b] = [4 2; 0 −3] memberi a = 3 dan b = −3.
+- **Kesalahan umum:** Membandingkan dua matriks dengan entri yang sama tetapi ordo berbeda, lalu menyatakan keduanya sama.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk ordo dan indeks. Bab 2 buku ini untuk operasi yang menghasilkan matriks baru.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Notasi matriks, ordo, dan entri</strong></summary>
+<summary><strong>D. Matriks persegi, diagonal, dan segitiga</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Notasi matriks, ordo, dan entri” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali matriks persegi, diagonal utama, dan bentuk segitiga atas atau bawah.
+- **Cakupan:** Matriks persegi, diagonal utama, matriks diagonal, matriks segitiga atas, dan matriks segitiga bawah.
+- **Kedalaman:** Klasifikasi bentuk matriks dan penggunaannya pada invers dan determinan pada bab berikutnya.
+- **Istilah dan definisi:** Matriks persegi memiliki banyak baris sama dengan banyak kolom. Matriks diagonal adalah matriks persegi yang entri di luar diagonal utamanya nol.
+- **Notasi:** A berordo n×n dengan diagonal utama a₁₁, a₂₂, ⋯, aₙₙ.
+- **Persamaan atau metode:** Klasifikasi dilakukan dengan memeriksa entri di atas atau di bawah diagonal utama: jika seluruhnya nol, matriks termasuk segitiga bawah atau atas.
+- **Asumsi dan batas:** Definisi berlaku pada matriks persegi; matriks persegi panjang tidak termasuk.
+- **Contoh penerapan:** [2 0 0; 0 −1 0; 0 0 5] adalah matriks diagonal, sedangkan [1 4; 0 3] adalah matriks segitiga atas.
+- **Kesalahan umum:** Menyebut matriks diagonal untuk matriks yang tidak persegi, atau menganggap entri diagonal harus tak nol.
+- **Keterkaitan:** Subbab C di bab ini untuk kesamaan matriks. Bab 11 buku ini, Subbab A untuk determinan matriks segitiga.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Notasi matriks, ordo, dan entri</strong></summary>
+<summary><strong>E. Kasus batas: matriks nol dan matriks berordo 1×1</strong></summary>
 
-**Brief:** Uji “Notasi matriks, ordo, dan entri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan perilaku matriks nol dan matriks 1×1 dalam operasi dasar.
+- **Cakupan:** Matriks nol sebagai matriks seluruh entri nol, dan matriks 1×1 yang berperilaku seperti skalar dalam perkalian.
+- **Kedalaman:** Pemeriksaan kasus khusus ordo terkecil sebelum operasi umum.
+- **Istilah dan definisi:** Matriks nol adalah matriks yang seluruh entrinya nol. Matriks 1×1 hanya memuat satu entri.
+- **Notasi:** 0 menyatakan matriks nol dengan ordo sesuai konteks.
+- **Persamaan atau metode:** Untuk matriks 1×1, [a][b] = [ab]; untuk matriks nol berordo sama, A + 0 = A.
+- **Asumsi dan batas:** Ordo ditentukan oleh konteks; perbedaan antara skalar dan matriks 1×1 dicatat secara eksplisit.
+- **Contoh penerapan:** [3][−2] = [−6], sedangkan [0 0; 0 0] + [1 2; 3 4] = [1 2; 3 4].
+- **Kesalahan umum:** Menganggap matriks 1×1 selalu identik dengan skalar tanpa memeriksa operasi yang dipakai.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk matriks identitas. Bab 2 buku ini, Subbab B untuk perkalian skalar.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Kesamaan matriks dan interpretasi indeks</strong></summary>
+<summary><strong>Bab 2: Penjumlahan dan perkalian skalar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kesamaan matriks dan interpretasi indeks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Kesamaan matriks dan interpretasi indeks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Penjumlahan matriks berordo sama dan perkalian matriks dengan skalar, beserta sifat-sifatnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Kesamaan matriks dan interpretasi indeks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menjumlahkan dan mengalikan matriks dengan skalar, serta menerapkan sifat komutatif, asosiatif, dan distributif.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kesamaan matriks dan interpretasi indeks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Operasi pada matriks berordo sama. Perkalian dua matriks berordo berbeda dibahas di Bab 3.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kesamaan matriks dan interpretasi indeks</strong></summary>
+<summary><strong>A. Penjumlahan matriks berordo sama</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Kesamaan matriks dan interpretasi indeks” dalam Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjumlahkan dua matriks berordo sama entri demi entri.
+- **Cakupan:** Definisi penjumlahan matriks, syarat ordo, dan sifat komutatif serta asosiatif.
+- **Kedalaman:** Penjumlahan pada matriks 2×2 dan 2×3 dengan pemeriksaan ordo.
+- **Istilah dan definisi:** Jumlah dua matriks berordo sama adalah matriks yang entrinya merupakan jumlah entri pada posisi yang berpasangan.
+- **Notasi:** C = A + B berarti cᵢⱼ = aᵢⱼ + bᵢⱼ untuk setiap i dan j.
+- **Persamaan atau metode:** Pastikan ordo kedua matriks sama, lalu jumlahkan setiap pasangan entri pada posisi yang sama.
+- **Asumsi dan batas:** Penjumlahan hanya didefinisikan untuk matriks berordo sama.
+- **Contoh penerapan:** [1 2; 3 4] + [5 −1; 0 2] = [6 1; 3 6].
+- **Kesalahan umum:** Menjumlahkan matriks berordo berbeda, atau menjumlahkan entri pada posisi yang tidak sama.
+- **Keterkaitan:** Subbab B di bab ini untuk perkalian skalar. Buku 05 Bab 5 Subbab B untuk kombinasi linear persamaan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kesamaan matriks dan interpretasi indeks</strong></summary>
+<summary><strong>B. Perkalian matriks dengan skalar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kesamaan matriks dan interpretasi indeks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengalikan setiap entri matriks dengan skalar yang sama.
+- **Cakupan:** Definisi perkalian skalar dan sifat distributif terhadap penjumlahan matriks.
+- **Kedalaman:** Penerapan pada matriks 2×2 dengan skalar bilangan bulat dan pecahan.
+- **Istilah dan definisi:** Skalar adalah bilangan real yang mengalikan setiap entri suatu matriks.
+- **Notasi:** cA adalah matriks dengan entri c·aᵢⱼ.
+- **Persamaan atau metode:** Kalikan setiap entri dengan c; ordo matriks tidak berubah.
+- **Asumsi dan batas:** Skalar yang dipakai bernilai real, sehingga hasil perkalian tetap berada di himpunan bilangan real.
+- **Contoh penerapan:** 3·[2 −1; 0 4] = [6 −3; 0 12].
+- **Kesalahan umum:** Mengalikan hanya sebagian entri dengan skalar, atau mengubah ordo hasilnya.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk kesamaan matriks. Bab 6 buku ini, Subbab A untuk operasi baris sebagai perkalian.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Kesamaan matriks dan interpretasi indeks</strong></summary>
+<summary><strong>C. Kombinasi linear matriks</strong></summary>
 
-**Brief:** Susun alur metode untuk “Kesamaan matriks dan interpretasi indeks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun kombinasi linear beberapa matriks berordo sama dengan koefisien skalar.
+- **Cakupan:** Kombinasi linear matriks, sifat distributif, dan penggunaannya untuk menyatakan matriks baru.
+- **Kedalaman:** Penyusunan kombinasi dari dua atau tiga matriks kecil.
+- **Istilah dan definisi:** Kombinasi linear matriks A₁, ⋯, Aₖ dengan skalar c₁, ⋯, cₖ adalah c₁A₁ + ⋯ + cₖAₖ.
+- **Notasi:** Σ cᵢAᵢ untuk penjumlahan beberapa matriks berordo sama.
+- **Persamaan atau metode:** Kalikan setiap matriks dengan koefisiennya, lalu jumlahkan entri demi entri.
+- **Asumsi dan batas:** Semua matriks harus berordo sama; koefisien bernilai real.
+- **Contoh penerapan:** 2[1 0; 0 1] − [3 1; 2 0] = [−1 −1; −2 2].
+- **Kesalahan umum:** Menjumlahkan matriks sebelum mengalikan koefisiennya ketika koefisien berbeda.
+- **Keterkaitan:** Subbab A dan B di bab ini untuk operasi dasar. Buku 05 Bab 5 untuk kombinasi linear persamaan.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kesamaan matriks dan interpretasi indeks</strong></summary>
+<summary><strong>D. Sifat-sifat penjumlahan dan perkalian skalar</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Kesamaan matriks dan interpretasi indeks” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memakai sifat komutatif, asosiatif, dan distributif untuk menyederhanakan operasi matriks.
+- **Cakupan:** Sifat A + B = B + A, sifat asosiatif, keberadaan matriks nol, invers aditif, dan distributif skalar.
+- **Kedalaman:** Pembuktian sifat dari definisi entri demi entri untuk matriks umum.
+- **Istilah dan definisi:** Invers aditif matriks A adalah matriks −A sehingga A + (−A) = 0.
+- **Notasi:** −A berarti (−1)A; A − B berarti A + (−1)B.
+- **Persamaan atau metode:** Buktikan setiap sifat dengan menunjukkan bahwa entri ke-(i, j) kedua ruas sama.
+- **Asumsi dan batas:** Operasi dilakukan pada matriks berordo sama dan skalar real.
+- **Contoh penerapan:** (c + d)A = cA + dA; untuk c = 2, d = 3, dan A = [1 −1], kedua ruas menghasilkan [5 −5].
+- **Kesalahan umum:** Menganggap A − B sama dengan B − A; sifat itu tidak berlaku umum.
+- **Keterkaitan:** Subbab A dan C di bab ini untuk penerapan. Bab 3 buku ini, Subbab B untuk sifat yang tidak berlaku pada perkalian matriks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kesamaan matriks dan interpretasi indeks</strong></summary>
+<summary><strong>E. Kasus batas: matriks berordo berbeda dan skalar nol</strong></summary>
 
-**Brief:** Uji “Kesamaan matriks dan interpretasi indeks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali kapan penjumlahan tidak terdefinisi dan apa hasil perkalian dengan nol.
+- **Cakupan:** Penjumlahan matriks berordo berbeda sebagai operasi yang tidak sah, dan perkalian dengan nol yang menghasilkan matriks nol.
+- **Kedalaman:** Pemeriksaan ordo sebagai syarat awal sebelum setiap penjumlahan.
+- **Istilah dan definisi:** Operasi tidak terdefinisi berarti hasilnya tidak ada menurut definisi operasi tersebut.
+- **Notasi:** A + B terdefinisi hanya jika ordo A dan B sama.
+- **Persamaan atau metode:** Periksa ordo; jika berbeda, hentikan operasi. Untuk c = 0, 0·A adalah matriks nol berordo sama dengan A.
+- **Asumsi dan batas:** Konteks ordo harus jelas sebelum operasi dimulai.
+- **Contoh penerapan:** [1 2] + [1; 2] tidak terdefinisi karena ordo 1×2 dan 2×1 berbeda; 0·[4 −3] = [0 0].
+- **Kesalahan umum:** Menjumlahkan matriks berordo berbeda dengan memperlakukan entri yang tidak ada sebagai nol.
+- **Keterkaitan:** Subbab A di bab ini untuk ordo. Bab 5 buku ini, Subbab E untuk matriks nol pada perkalian.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
+<summary><strong>Bab 3: Perkalian matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Penjumlahan, pengurangan, dan perkalian skalar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Penjumlahan, pengurangan, dan perkalian skalar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Perkalian dua matriks, syarat ordo, dan sifat-sifatnya, termasuk ketidakkomutatifan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Penjumlahan, pengurangan, dan perkalian skalar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat mengalikan dua matriks yang kompatibel, memeriksa syarat ordo, dan menjelaskan mengapa AB belum tentu sama dengan BA.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Penjumlahan, pengurangan, dan perkalian skalar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Perkalian matriks atas bilangan real. Perkalian matriks sebagai komposisi transformasi dibahas di Buku 07 Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
+<summary><strong>A. Definisi perkalian dua matriks</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Penjumlahan, pengurangan, dan perkalian skalar” pada Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung hasil kali dua matriks dengan aturan baris kali kolom.
+- **Cakupan:** Syarat kompatibilitas ordo, definisi entri hasil kali, dan ordo hasilnya.
+- **Kedalaman:** Perhitungan entri demi entri untuk matriks 2×2 dan matriks 2×3 dikali 3×2.
+- **Istilah dan definisi:** Hasil kali AB terdefinisi jika banyak kolom A sama dengan banyak baris B; ordo AB adalah banyak baris A kali banyak kolom B.
+- **Notasi:** (AB)ᵢⱼ = Σₖ aᵢₖ bₖⱼ untuk k dari 1 sampai n.
+- **Persamaan atau metode:** Entri (i, j) adalah jumlah hasil kali baris ke-i matriks A dengan kolom ke-j matriks B.
+- **Asumsi dan batas:** Entri bernilai real; hasil kali dihitung dengan A di kiri dan B di kanan.
+- **Contoh penerapan:** [1 2; 0 3][4; −1] = [1·4 + 2·(−1); 0·4 + 3·(−1)] = [2; −3].
+- **Kesalahan umum:** Mengalikan entri pada posisi yang sama, yaitu aᵢⱼ·bᵢⱼ, dan menyebutnya hasil kali matriks.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk ordo. Subbab B di bab ini untuk ketidakkomutatifan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
+<summary><strong>B. Ketidakkomutatifan perkalian matriks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Penjumlahan, pengurangan, dan perkalian skalar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan mengapa urutan perkalian matriks biasanya menentukan hasilnya.
+- **Cakupan:** Contoh AB ≠ BA, kasus AB terdefinisi tetapi BA tidak, dan kasus komutatif khusus.
+- **Kedalaman:** Penelusuran dua contoh kecil dan syarat kesamaan AB = BA.
+- **Istilah dan definisi:** Matriks A dan B komutatif jika AB = BA.
+- **Notasi:** AB dan BA ditulis terpisah; AB = BA menyatakan kesamaan keduanya.
+- **Persamaan atau metode:** Hitung AB dan BA, lalu bandingkan entri demi entri; satu contoh yang berbeda sudah membuktikan AB ≠ BA.
+- **Asumsi dan batas:** Pembuktian ketidaksamaan cukup dengan satu contoh; kesamaan umum tidak dapat dibuktikan dengan contoh.
+- **Contoh penerapan:** A = [0 1; 0 0] dan B = [0 0; 1 0]: AB = [1 0; 0 0], sedangkan BA = [0 0; 0 1].
+- **Kesalahan umum:** Menyimpulkan AB = BA hanya karena satu contoh memberi hasil sama.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 7 buku ini, Subbab C untuk invers hasil kali.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
+<summary><strong>C. Sifat asosiatif dan distributif perkalian</strong></summary>
 
-**Brief:** Susun alur metode untuk “Penjumlahan, pengurangan, dan perkalian skalar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memakai sifat asosiatif dan distributif pada perkalian matriks dengan ordo yang kompatibel.
+- **Cakupan:** A(BC) = (AB)C, A(B + C) = AB + AC, dan (A + B)C = AC + BC.
+- **Kedalaman:** Pembuktian melalui entri, dengan contoh numerik kecil untuk pemeriksaan.
+- **Istilah dan definisi:** Sifat asosiatif berarti pengelompokan faktor dalam perkalian tidak mengubah hasil.
+- **Notasi:** A(BC) menyatakan perkalian A dengan hasil BC.
+- **Persamaan atau metode:** Entri (A(BC))ᵢⱼ = Σₖ Σₗ aᵢₖ bₖₗ cₗⱼ, dan (AB)C memberi entri yang sama.
+- **Asumsi dan batas:** Ordo harus kompatibel untuk setiap perkalian yang ditulis.
+- **Contoh penerapan:** A = [1 2], B = [0; 1], C = [3 1]: A(BC) = [6 2] dan (AB)C = 2·[3 1] = [6 2].
+- **Kesalahan umum:** Mengubah urutan faktor saat mengelompokkan ulang, padahal asosiatif hanya mengubah pengelompokan.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 7 buku ini, Subbab C untuk invers hasil kali.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
+<summary><strong>D. Perkalian matriks dan sistem linear</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Penjumlahan, pengurangan, dan perkalian skalar” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan sistem linear sebagai perkalian matriks dan memeriksa solusi dengan perkalian.
+- **Cakupan:** Bentuk Ax = b, hubungan kolom A dengan kombinasi linear, dan pemeriksaan solusi dengan perkalian.
+- **Kedalaman:** Penerapan pada sistem dua persamaan dan pemeriksaan solusi yang diberikan.
+- **Istilah dan definisi:** Bentuk Ax = b disebut bentuk matriks sistem linear dengan koefisien A, variabel x, dan konstanta b.
+- **Notasi:** A koefisien, x vektor variabel, dan b vektor konstanta.
+- **Persamaan atau metode:** Hitung Ax untuk nilai x yang diuji, lalu bandingkan hasilnya dengan b.
+- **Asumsi dan batas:** Sistem linear atas bilangan real; A berordo m×n dan x berordo n×1.
+- **Contoh penerapan:** [2 1; 1 −1][3; 1] = [7; 2], yang memenuhi 2x + y = 7 dan x − y = 2.
+- **Kesalahan umum:** Memeriksa solusi hanya pada satu baris matriks, sehingga persamaan lain tidak diuji.
+- **Keterkaitan:** Subbab A di bab ini untuk perkalian. Buku 05 Bab 1 Subbab A untuk makna geometris sistem dua persamaan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Penjumlahan, pengurangan, dan perkalian skalar</strong></summary>
+<summary><strong>E. Kasus batas: hasil kali nol dan pembatalan</strong></summary>
 
-**Brief:** Uji “Penjumlahan, pengurangan, dan perkalian skalar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali bahwa AB = 0 dapat terjadi walaupun A dan B tidak nol, dan bahwa pembatalan tidak selalu berlaku.
+- **Cakupan:** Pembagi nol matriks, hasil kali nol, dan kegagalan hukum pembatalan AB = AC mengakibatkan B = C.
+- **Kedalaman:** Contoh penyangkal dua matriks 2×2 dan analisis syarat invers.
+- **Istilah dan definisi:** Pembagi nol matriks adalah matriks tak nol A dan B dengan AB = 0.
+- **Notasi:** AB = 0 menyatakan hasil kali nol; tanda ⇒ menyatakan implikasi.
+- **Persamaan atau metode:** Cari satu pasangan penyangkal untuk membuktikan bahwa hukum pembatalan tidak berlaku secara umum.
+- **Asumsi dan batas:** Pembatalan berlaku bila A memiliki invers, yang dibahas di Bab 7.
+- **Contoh penerapan:** A = [1 0; 0 0] dan B = [0 0; 0 1]: AB = 0 walaupun A ≠ 0 dan B ≠ 0.
+- **Kesalahan umum:** Menyimpulkan B = C dari AB = AC tanpa memeriksa apakah A memiliki invers.
+- **Keterkaitan:** Subbab B di bab ini untuk ketidakkomutatifan. Bab 7 buku ini, Subbab A untuk syarat invers.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Perkalian matriks dan ketergantungan urutan</strong></summary>
+<summary><strong>Bab 4: Transpos dan matriks simetris</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perkalian matriks dan ketergantungan urutan” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Perkalian matriks dan ketergantungan urutan” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Transpos matriks, sifat-sifatnya, serta matriks simetris dan miring-simetris.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Perkalian matriks dan ketergantungan urutan” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menghitung transpos hasil operasi matriks, mengenali matriks simetris dan miring-simetris, dan membuktikan sifat dasarnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perkalian matriks dan ketergantungan urutan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Transpos dan simetri atas bilangan real. Matriks Hermitian atas bilangan kompleks tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perkalian matriks dan ketergantungan urutan</strong></summary>
+<summary><strong>A. Definisi transpos</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Perkalian matriks dan ketergantungan urutan” dalam Matriks dan Determinan dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun transpos matriks dengan menukar baris dan kolom.
+- **Cakupan:** Definisi transpos, ordo hasil transpos, dan posisi entri setelah ditukar.
+- **Kedalaman:** Transpos matriks persegi dan matriks persegi panjang secara langsung.
+- **Istilah dan definisi:** Transpos matriks A berordo m×n adalah matriks Aᵀ berordo n×m dengan (Aᵀ)ᵢⱼ = aⱼᵢ.
+- **Notasi:** Aᵀ menyatakan transpos; (Aᵀ)ᵢⱼ menyatakan entri baris i kolom j dari Aᵀ.
+- **Persamaan atau metode:** Baris pertama A menjadi kolom pertama Aᵀ, baris kedua menjadi kolom kedua, dan seterusnya.
+- **Asumsi dan batas:** Transpos didefinisikan untuk setiap matriks berordo berhingga.
+- **Contoh penerapan:** Jika A = [1 2 3; 4 5 6], maka Aᵀ = [1 4; 2 5; 3 6].
+- **Kesalahan umum:** Menukar entri secara diagonal saja sehingga ordo hasil tidak berubah.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk ordo. Subbab B di bab ini untuk sifat transpos.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perkalian matriks dan ketergantungan urutan</strong></summary>
+<summary><strong>B. Sifat-sifat transpos</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perkalian matriks dan ketergantungan urutan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memakai sifat transpos pada jumlah, skalar, dan hasil kali matriks.
+- **Cakupan:** (Aᵀ)ᵀ = A, (A + B)ᵀ = Aᵀ + Bᵀ, (cA)ᵀ = cAᵀ, dan (AB)ᵀ = BᵀAᵀ.
+- **Kedalaman:** Pembuktian sifat hasil kali melalui entri dan contoh numerik.
+- **Istilah dan definisi:** Sifat (AB)ᵀ = BᵀAᵀ disebut aturan urutan terbalik transpos.
+- **Notasi:** BᵀAᵀ menyatakan hasil kali transpos B dengan transpos A.
+- **Persamaan atau metode:** Periksa ordo hasil, lalu bandingkan entri (i, j) kedua ruas.
+- **Asumsi dan batas:** Ordo harus kompatibel untuk setiap perkalian; skalar bernilai real.
+- **Contoh penerapan:** A = [1 2] dan B = [3; 4]: AB = [11] dan (AB)ᵀ = [11]; BᵀAᵀ = [3 4]·[1; 2] = [11].
+- **Kesalahan umum:** Menulis (AB)ᵀ = AᵀBᵀ, padahal aturan urutan terbalik wajib dipakai.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 3 buku ini, Subbab B untuk ketidakkomutatifan perkalian.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Perkalian matriks dan ketergantungan urutan</strong></summary>
+<summary><strong>C. Matriks simetris dan miring-simetris</strong></summary>
 
-**Brief:** Susun alur metode untuk “Perkalian matriks dan ketergantungan urutan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali matriks simetris dan miring-simetris dari hubungan transposnya.
+- **Cakupan:** Syarat A = Aᵀ dan A = −Aᵀ, diagonal utama pada matriks miring-simetris, dan contoh kedua jenis.
+- **Kedalaman:** Klasifikasi matriks persegi kecil dan pembuktian bahwa diagonal matriks miring-simetris bernilai nol.
+- **Istilah dan definisi:** Matriks simetris memenuhi A = Aᵀ; matriks miring-simetris memenuhi A = −Aᵀ.
+- **Notasi:** A = Aᵀ dan A = −Aᵀ menyatakan dua syarat yang berbeda.
+- **Persamaan atau metode:** Bandingkan aᵢⱼ dengan aⱼᵢ; untuk miring-simetris, diagonal memenuhi aᵢᵢ = −aᵢᵢ sehingga bernilai nol.
+- **Asumsi dan batas:** Matriks persegi atas bilangan real.
+- **Contoh penerapan:** [2 −1; −1 3] simetris; [0 4; −4 0] miring-simetris.
+- **Kesalahan umum:** Menganggap matriks miring-simetris boleh memiliki diagonal tak nol.
+- **Keterkaitan:** Subbab B di bab ini untuk sifat transpos. Bab 11 buku ini, Subbab B untuk determinan transpos.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perkalian matriks dan ketergantungan urutan</strong></summary>
+<summary><strong>D. Hasil kali A Aᵀ dan AᵀA</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Perkalian matriks dan ketergantungan urutan” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung AAᵀ dan AᵀA serta menyatakan bahwa keduanya simetris.
+- **Cakupan:** Ordo AAᵀ dan AᵀA, kesimetrisan keduanya, dan penggunaannya pada pemeriksaan data.
+- **Kedalaman:** Perhitungan untuk matriks 2×3 dan pembuktian kesimetrisan.
+- **Istilah dan definisi:** Hasil kali AAᵀ dan AᵀA adalah matriks persegi hasil perkalian matriks dengan transposnya.
+- **Notasi:** AAᵀ berordo m×m dan AᵀA berordo n×n untuk A berordo m×n.
+- **Persamaan atau metode:** (AAᵀ)ᵀ = (Aᵀ)ᵀAᵀ = AAᵀ, sehingga AAᵀ simetris; argumen yang sama berlaku untuk AᵀA.
+- **Asumsi dan batas:** Berlaku untuk matriks real.
+- **Contoh penerapan:** A = [1 0 2; 0 1 1]: AAᵀ = [5 2; 2 2].
+- **Kesalahan umum:** Mengira AAᵀ dan AᵀA berordo sama walaupun A berbentuk persegi panjang.
+- **Keterkaitan:** Subbab C di bab ini untuk kesimetrisan. Bab 3 buku ini, Subbab C untuk sifat asosiatif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perkalian matriks dan ketergantungan urutan</strong></summary>
+<summary><strong>E. Kasus batas: transpos vektor dan transpos ganda</strong></summary>
 
-**Brief:** Uji “Perkalian matriks dan ketergantungan urutan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan transpos vektor baris dan vektor kolom serta mengenali bentuk awal setelah transpos dua kali.
+- **Cakupan:** Transpos vektor kolom menjadi vektor baris, transpos ganda, dan skalar sebagai matriks 1×1.
+- **Kedalaman:** Pemeriksaan ordo pada vektor kecil dan transpos berganda.
+- **Istilah dan definisi:** Transpos ganda adalah hasil menerapkan transpos dua kali.
+- **Notasi:** (Aᵀ)ᵀ = A menyatakan bahwa transpos ganda mengembalikan matriks semula.
+- **Persamaan atau metode:** Tukar baris dan kolom; ulangi untuk memperoleh kembali bentuk awal.
+- **Asumsi dan batas:** Berlaku untuk matriks berordo berapa pun.
+- **Contoh penerapan:** x = [2; −1; 4] memberi xᵀ = [2 −1 4], dan (xᵀ)ᵀ = x.
+- **Kesalahan umum:** Menganggap transpos vektor kolom tetap berupa vektor kolom.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 1 buku ini, Subbab B untuk vektor baris dan kolom.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
+<summary><strong>Bab 5: Matriks identitas dan elemen netral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks identitas, nol, diagonal, dan segitiga” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks identitas, nol, diagonal, dan segitiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Matriks identitas, matriks nol, dan peran keduanya sebagai elemen netral dalam operasi matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks identitas, nol, diagonal, dan segitiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat memakai matriks identitas dan matriks nol sebagai elemen netral, serta memverifikasi sifatnya pada perkalian dan penjumlahan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Matriks identitas, nol, diagonal, dan segitiga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Matriks identitas dan matriks nol untuk ordo tertentu. Invers matriks dibahas di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
+<summary><strong>A. Matriks identitas</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Matriks identitas, nol, diagonal, dan segitiga” dalam Matriks dan Determinan; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membentuk matriks identitas berordo n dan menjelaskan sifat elemen satuannya.
+- **Cakupan:** Definisi I_n, entri diagonal satu dan entri lain nol, serta sifat AI = IA = A.
+- **Kedalaman:** Pembentukan I_2 dan I_3 dan pemeriksaan sifat pada matriks kecil.
+- **Istilah dan definisi:** Matriks identitas I_n adalah matriks persegi berordo n dengan entri diagonal utama satu dan entri lain nol.
+- **Notasi:** I_n menyatakan matriks identitas berordo n; I tanpa indeks menyatakan ordo sesuai konteks.
+- **Persamaan atau metode:** Untuk A berordo m×n, I_m A = A dan A I_n = A.
+- **Asumsi dan batas:** Ordo I harus sesuai dengan ukuran A pada perkalian.
+- **Contoh penerapan:** I_2 = [1 0; 0 1], dan [3 −2; 1 4] I_2 = [3 −2; 1 4].
+- **Kesalahan umum:** Memakai I_3 untuk mengalikan matriks berordo 2×2 tanpa memeriksa ordo.
+- **Keterkaitan:** Subbab B di bab ini untuk perkalian dengan identitas dan nol. Bab 7 buku ini, Subbab A untuk invers yang memakai identitas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
+<summary><strong>B. Perkalian dengan identitas dan matriks nol</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks identitas, nol, diagonal, dan segitiga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung hasil kali matriks dengan identitas dan dengan matriks nol.
+- **Cakupan:** A I = A, A 0 = 0, dan sifat identitas pada operasi penjumlahan.
+- **Kedalaman:** Verifikasi sifat identitas pada matriks berordo 2×3 dan 3×2.
+- **Istilah dan definisi:** Matriks nol berordo m×n adalah matriks berordo m×n yang seluruh entrinya nol.
+- **Notasi:** 0 menyatakan matriks nol; I_n menyatakan identitas.
+- **Persamaan atau metode:** Kalikan baris dengan kolom; identitas mengembalikan setiap kolom asal, dan matriks nol menghasilkan entri nol.
+- **Asumsi dan batas:** Sifat ini berlaku bila ordo perkalian kompatibel.
+- **Contoh penerapan:** [1 2 3; 4 5 6] I_3 = [1 2 3; 4 5 6]; [1 2] [0 0; 0 0] = [0 0].
+- **Kesalahan umum:** Menganggap A·0 dapat bernilai tak nol karena A memiliki entri besar.
+- **Keterkaitan:** Subbab A di bab ini untuk identitas. Bab 2 buku ini, Subbab D untuk sifat penjumlahan matriks.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
+<summary><strong>C. Elemen netral penjumlahan dan elemen satuan perkalian</strong></summary>
 
-**Brief:** Susun alur metode untuk “Matriks identitas, nol, diagonal, dan segitiga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan peran matriks nol sebagai elemen netral penjumlahan dari peran identitas pada perkalian.
+- **Cakupan:** Sifat A + 0 = A dan perbedaan antara elemen netral penjumlahan dan elemen satuan perkalian.
+- **Kedalaman:** Perbandingan kedua peran pada contoh matriks 2×2.
+- **Istilah dan definisi:** Elemen netral penjumlahan adalah matriks yang jika dijumlahkan tidak mengubah matriks lain.
+- **Notasi:** 0 untuk elemen netral penjumlahan; I untuk elemen satuan perkalian.
+- **Persamaan atau metode:** Uji A + 0 = A untuk elemen netral, dan uji A I = A untuk elemen satuan.
+- **Asumsi dan batas:** Elemen netral ditentukan dalam ordo yang sama dengan A.
+- **Contoh penerapan:** [2 1; 0 3] + 0 = [2 1; 0 3] dan [2 1; 0 3] I = [2 1; 0 3]; keduanya tidak mengubah A melalui operasi yang berbeda.
+- **Kesalahan umum:** Memakai I sebagai elemen netral penjumlahan.
+- **Keterkaitan:** Subbab A dan B di bab ini untuk elemen netral. Bab 2 buku ini, Subbab D untuk sifat penjumlahan.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
+<summary><strong>D. Kebalikan operasi dan peran identitas</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Matriks identitas, nol, diagonal, dan segitiga” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa operasi tertentu dapat dibalik dan bahwa identitas menjadi hasil akhir pembalikan.
+- **Cakupan:** Hubungan antara operasi, pembalikannya, dan identitas, tanpa invers matriks umum.
+- **Kedalaman:** Contoh konseptual pada perkalian skalar tak nol dan operasi baris.
+- **Istilah dan definisi:** Operasi yang dapat dibalik adalah operasi yang memiliki operasi kebalikan yang mengembalikan keadaan semula.
+- **Notasi:** Jika operasi O diikuti O⁻¹, hasil akhirnya adalah keadaan awal.
+- **Persamaan atau metode:** Untuk perkalian skalar c ≠ 0, pembalikannya adalah perkalian dengan 1/c; kombinasi keduanya mengembalikan matriks semula.
+- **Asumsi dan batas:** Skalar tidak nol agar pembalikan ada.
+- **Contoh penerapan:** Mengalikan matriks dengan 4, lalu dengan 1/4, mengembalikan matriks semula: (1/4)(4A) = A.
+- **Kesalahan umum:** Menganggap setiap skalar memiliki kebalikan, termasuk nol.
+- **Keterkaitan:** Subbab C di bab ini untuk elemen netral. Bab 6 buku ini, Subbab A untuk operasi baris sebagai matriks elementer.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Matriks identitas, nol, diagonal, dan segitiga</strong></summary>
+<summary><strong>E. Kasus batas: identitas dengan ordo yang tidak cocok</strong></summary>
 
-**Brief:** Uji “Matriks identitas, nol, diagonal, dan segitiga” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa ordo identitas kiri dan kanan pada matriks persegi panjang.
+- **Cakupan:** Syarat I_m A = A dan A I_n = A untuk A berordo m×n, serta ketidakcocokan ordo.
+- **Kedalaman:** Pemeriksaan ordo pada matriks 2×3 dengan identitas 2×2 dan 3×3.
+- **Istilah dan definisi:** Identitas kiri untuk A berordo m×n adalah I_m; identitas kanan adalah I_n.
+- **Notasi:** I_m A dan A I_n menyatakan dua perkalian yang berbeda.
+- **Persamaan atau metode:** Pilih ordo identitas sesuai sisi perkalian: banyak baris A menentukan I di kiri, dan banyak kolom A menentukan I di kanan.
+- **Asumsi dan batas:** Matriks A berordo m×n tidak persegi.
+- **Contoh penerapan:** Untuk A berordo 2×3, I_2 A = A dan A I_3 = A, tetapi A I_2 tidak terdefinisi.
+- **Kesalahan umum:** Memakai I_2 di sisi kanan A berordo 2×3, padahal ordo tidak cocok.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi identitas. Bab 3 buku ini, Subbab A untuk syarat kompatibilitas ordo.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Transpose dan simetri matriks</strong></summary>
+<summary><strong>Bab 6: Matriks elementer</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Transpose dan simetri matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Transpose dan simetri matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Matriks elementer sebagai hasil satu operasi baris pada matriks identitas, dan hubungannya dengan operasi baris.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Transpose dan simetri matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat membentuk matriks elementer dari operasi baris, dan menjelaskan bahwa perkalian kiri dengan matriks elementer melakukan operasi baris yang sama.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Transpose dan simetri matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Matriks elementer untuk ordo dua dan tiga. Penggunaan matriks elementer untuk membentuk invers dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Transpose dan simetri matriks</strong></summary>
+<summary><strong>A. Matriks elementer dari operasi baris</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Transpose dan simetri matriks” dalam Matriks dan Determinan. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membentuk matriks elementer dengan menerapkan satu operasi baris pada matriks identitas.
+- **Cakupan:** Tiga jenis matriks elementer sesuai tiga operasi baris elementer.
+- **Kedalaman:** Pembentukan matriks elementer untuk ordo dua dan tiga.
+- **Istilah dan definisi:** Matriks elementer adalah matriks persegi yang diperoleh dari I dengan satu operasi baris elementer.
+- **Notasi:** E menyatakan matriks elementer; E₁ dan E₂ menyatakan dua matriks elementer berurutan.
+- **Persamaan atau metode:** Terapkan operasi baris yang sama pada I_n untuk memperoleh E.
+- **Asumsi dan batas:** Operasi dilakukan pada matriks identitas berordo sama; skalar pada cRᵢ tidak nol.
+- **Contoh penerapan:** Dari I_2 dengan operasi R₂ + 3R₁, diperoleh E = [1 0; 3 1].
+- **Kesalahan umum:** Membentuk matriks elementer dengan skalar nol pada operasi perkalian baris.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk identitas. Buku 05 Bab 5 Subbab B untuk tiga operasi baris elementer.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Transpose dan simetri matriks</strong></summary>
+<summary><strong>B. Perkalian kiri dengan matriks elementer</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Transpose dan simetri matriks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa perkalian kiri dengan matriks elementer melakukan operasi baris yang sama pada matriks lain.
+- **Cakupan:** Hubungan EA dengan operasi baris pada A dan contoh untuk tiga jenis operasi.
+- **Kedalaman:** Pembuktian untuk satu jenis operasi dan verifikasi dua jenis lainnya.
+- **Istilah dan definisi:** Perkalian kiri berarti matriks elementer diletakkan di sebelah kiri matriks yang dioperasikan.
+- **Notasi:** EA menyatakan hasil perkalian E dengan A dari sisi kiri.
+- **Persamaan atau metode:** Hitung EA; hasilnya sama dengan menerapkan operasi baris yang membentuk E pada A.
+- **Asumsi dan batas:** Ordo E sama dengan banyak baris A.
+- **Contoh penerapan:** E = [1 0; 3 1] dan A = [2 1; 1 4]: EA = [2 1; 7 7], yaitu R₂ + 3R₁ pada A.
+- **Kesalahan umum:** Meletakkan matriks elementer di sisi kanan lalu mengharapkan operasi baris pada A, padahal sisi kanan melakukan operasi kolom.
+- **Keterkaitan:** Subbab A di bab ini untuk pembentukan. Bab 8 buku ini, Subbab A untuk eliminasi dengan matriks elementer.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Transpose dan simetri matriks</strong></summary>
+<summary><strong>C. Invers matriks elementer</strong></summary>
 
-**Brief:** Susun alur metode untuk “Transpose dan simetri matriks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan invers matriks elementer dan menjelaskan pembalikan operasi baris.
+- **Cakupan:** Invers untuk ketiga jenis matriks elementer dan hubungannya dengan operasi kebalikan.
+- **Kedalaman:** Penurunan invers dari operasi kebalikan dan verifikasi perkalian.
+- **Istilah dan definisi:** Operasi kebalikan adalah operasi baris yang membatalkan operasi asal.
+- **Notasi:** E⁻¹ menyatakan invers matriks elementer E.
+- **Persamaan atau metode:** Invers Rᵢ↔Rⱼ adalah dirinya sendiri; invers cRᵢ adalah (1/c)Rᵢ; invers Rᵢ + cRⱼ adalah Rᵢ − cRⱼ.
+- **Asumsi dan batas:** Konstanta c tidak nol pada operasi perkalian baris.
+- **Contoh penerapan:** E = [1 0; 3 1] memiliki E⁻¹ = [1 0; −3 1], karena E E⁻¹ = I.
+- **Kesalahan umum:** Menulis invers Rᵢ + cRⱼ sebagai Rᵢ + cRⱼ tanpa mengubah tanda.
+- **Keterkaitan:** Subbab B di bab ini untuk perkalian kiri. Bab 7 buku ini, Subbab A untuk definisi invers.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Transpose dan simetri matriks</strong></summary>
+<summary><strong>D. Urutan operasi baris sebagai hasil kali</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Transpose dan simetri matriks” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan urutan beberapa operasi baris sebagai hasil kali matriks elementer.
+- **Cakupan:** Hasil kali E₂E₁A sebagai hasil dua operasi baris berurutan.
+- **Kedalaman:** Penerapan urutan dua operasi pada matriks 2×2.
+- **Istilah dan definisi:** Urutan operasi baris adalah daftar operasi yang diterapkan satu per satu dari awal sampai akhir.
+- **Notasi:** E₂E₁A berarti E₁ diterapkan lebih dulu, lalu E₂.
+- **Persamaan atau metode:** Terapkan operasi pertama pada A, lalu operasi kedua pada hasilnya; matriks paling kanan adalah yang pertama dikerjakan.
+- **Asumsi dan batas:** Ordo semua matriks elementer sama dengan banyak baris A.
+- **Contoh penerapan:** Untuk A = [1 2; 3 4], E₁ = [1 0; −3 1] menghasilkan [1 2; 0 −2], lalu E₂ = [1 0; 0 −1/2] menghasilkan [1 2; 0 1].
+- **Kesalahan umum:** Membalik urutan perkalian matriks elementer sehingga hasilnya tidak sama dengan urutan operasi.
+- **Keterkaitan:** Subbab B di bab ini untuk perkalian kiri. Bab 8 buku ini, Subbab B untuk urutan operasi pada eliminasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Transpose dan simetri matriks</strong></summary>
+<summary><strong>E. Kasus batas: perkalian baris dengan nol</strong></summary>
 
-**Brief:** Uji “Transpose dan simetri matriks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali operasi yang tidak menghasilkan matriks elementer yang dapat dibalik.
+- **Cakupan:** Perkalian baris dengan nol dan akibatnya pada informasi sistem.
+- **Kedalaman:** Pemeriksaan bahwa perkalian dengan nol tidak memiliki kebalikan.
+- **Istilah dan definisi:** Operasi tak dapat dibalik adalah operasi yang tidak memiliki operasi kebalikan dalam kelas operasi baris elementer.
+- **Notasi:** cRᵢ dengan c = 0 tidak termasuk operasi baris elementer.
+- **Persamaan atau metode:** Jika c = 0, baris ke-i menjadi nol dan informasinya hilang; operasi itu ditolak.
+- **Asumsi dan batas:** Operasi baris elementer mensyaratkan c ≠ 0.
+- **Contoh penerapan:** Pada [1 2; 3 4], operasi 0·R₂ menghasilkan [1 2; 0 0] yang kehilangan informasi baris kedua.
+- **Kesalahan umum:** Menganggap operasi 0·R₂ sebagai operasi elementer yang sah.
+- **Keterkaitan:** Subbab C di bab ini untuk invers. Buku 05 Bab 5 Subbab B untuk syarat c ≠ 0.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Matriks elementer dan operasi baris</strong></summary>
+<summary><strong>Bab 7: Invers matriks dan syarat keberadaannya</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks elementer dan operasi baris” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks elementer dan operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Definisi invers matriks persegi, sifat-sifatnya, dan syarat matriks memiliki invers.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks elementer dan operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat memeriksa apakah matriks persegi memiliki invers, membuktikan bahwa invers bersifat tunggal, dan memakai sifat invers hasil kali.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Matriks elementer dan operasi baris” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Invers matriks persegi atas bilangan real. Metode pencarian invers dibahas di Bab 8, sedangkan rumus invers dengan determinan dibahas di Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Matriks elementer dan operasi baris</strong></summary>
+<summary><strong>A. Definisi invers matriks persegi</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Matriks elementer dan operasi baris” dalam Matriks dan Determinan, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan apakah B adalah invers A dengan memeriksa AB = BA = I.
+- **Cakupan:** Definisi invers, syarat matriks persegi, dan hubungannya dengan identitas.
+- **Kedalaman:** Verifikasi invers untuk matriks 2×2 dan contoh matriks yang tidak memiliki invers.
+- **Istilah dan definisi:** Invers matriks persegi A adalah matriks B berordo sama dengan AB = BA = I.
+- **Notasi:** A⁻¹ menyatakan invers A jika ada.
+- **Persamaan atau metode:** Hitung AB dan BA; jika keduanya sama dengan I, maka B = A⁻¹.
+- **Asumsi dan batas:** Invers hanya didefinisikan untuk matriks persegi; A dan B berordo sama.
+- **Contoh penerapan:** A = [2 1; 1 1] dan B = [1 −1; −1 2]: AB = BA = I, sehingga A⁻¹ = B.
+- **Kesalahan umum:** Menganggap matriks persegi selalu memiliki invers karena ordonya sudah persegi.
+- **Keterkaitan:** Subbab B di bab ini untuk ketunggalan. Bab 6 buku ini, Subbab C untuk operasi yang dapat dibalik.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Matriks elementer dan operasi baris</strong></summary>
+<summary><strong>B. Ketunggalan invers</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks elementer dan operasi baris” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa invers suatu matriks, jika ada, hanya satu.
+- **Cakupan:** Bukti ketunggalan invers dan konsekuensinya untuk notasi A⁻¹.
+- **Kedalaman:** Pembuktian langkah demi langkah dengan sifat asosiatif dan identitas.
+- **Istilah dan definisi:** Ketunggalan berarti tidak ada dua matriks berbeda yang keduanya merupakan invers A.
+- **Notasi:** Jika B dan C adalah invers A, maka B = C.
+- **Persamaan atau metode:** B = BI = B(AC) = (BA)C = IC = C.
+- **Asumsi dan batas:** Invers berlaku dalam bentuk AB = BA = I; bukti memakai sifat asosiatif.
+- **Contoh penerapan:** Jika B dan C sama-sama invers A, maka B = C, sehingga notasi A⁻¹ aman dipakai.
+- **Kesalahan umum:** Menyebut dua matriks berbeda sebagai invers untuk matriks yang sama tanpa bukti ketunggalan.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 3 buku ini, Subbab C untuk sifat asosiatif.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Matriks elementer dan operasi baris</strong></summary>
+<summary><strong>C. Invers hasil kali dan invers transpos</strong></summary>
 
-**Brief:** Susun alur metode untuk “Matriks elementer dan operasi baris”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung invers hasil kali dan invers transpos matriks yang memiliki invers.
+- **Cakupan:** (AB)⁻¹ = B⁻¹A⁻¹, (Aᵀ)⁻¹ = (A⁻¹)ᵀ, dan syarat yang dibutuhkan.
+- **Kedalaman:** Pembuktian sifat dan verifikasi dengan contoh 2×2.
+- **Istilah dan definisi:** Invers transpos adalah transpos dari invers matriks, yaitu (A⁻¹)ᵀ.
+- **Notasi:** (A⁻¹)ᵀ menyatakan transpos dari invers A.
+- **Persamaan atau metode:** Periksa (AB)(B⁻¹A⁻¹) = I dan (B⁻¹A⁻¹)(AB) = I; untuk transpos, periksa Aᵀ(A⁻¹)ᵀ = (A⁻¹A)ᵀ = I.
+- **Asumsi dan batas:** A dan B berordo sama dan keduanya memiliki invers.
+- **Contoh penerapan:** A = [2 1; 1 1] simetris, sehingga (Aᵀ)⁻¹ = (A⁻¹)ᵀ = [1 −1; −1 2].
+- **Kesalahan umum:** Menulis (AB)⁻¹ = A⁻¹B⁻¹, padahal urutannya harus dibalik.
+- **Keterkaitan:** Subbab B di bab ini untuk ketunggalan. Bab 3 buku ini, Subbab B untuk ketidakkomutatifan perkalian.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Matriks elementer dan operasi baris</strong></summary>
+<summary><strong>D. Invers matriks diagonal dan segitiga</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Matriks elementer dan operasi baris” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan invers matriks diagonal tak nol dan mengenali kapan matriks segitiga memiliki invers.
+- **Cakupan:** Invers matriks diagonal dan syarat entri diagonal tak nol pada matriks segitiga.
+- **Kedalaman:** Penurunan untuk matriks diagonal dan contoh segitiga dengan entri diagonal nol.
+- **Istilah dan definisi:** Entri diagonal adalah entri aᵢᵢ pada diagonal utama matriks persegi.
+- **Notasi:** diag(d₁, ⋯, dₙ) menyatakan matriks diagonal dengan entri diagonal d₁ sampai dₙ.
+- **Persamaan atau metode:** Untuk diagonal tak nol, invers diagonal memiliki entri 1/dᵢ pada posisi yang sama.
+- **Asumsi dan batas:** Syarat invers untuk matriks segitiga dinyatakan tanpa pembuktian pada buku ini; pembuktiannya memakai determinan di Bab 11.
+- **Contoh penerapan:** diag(2, −4)⁻¹ = diag(1/2, −1/4).
+- **Kesalahan umum:** Mencari invers diagonal dengan mengambil negatif setiap entri diagonal.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 1 buku ini, Subbab D untuk bentuk diagonal dan segitiga.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Matriks elementer dan operasi baris</strong></summary>
+<summary><strong>E. Kasus batas: matriks tanpa invers</strong></summary>
 
-**Brief:** Uji “Matriks elementer dan operasi baris” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memberikan contoh matriks persegi tak nol yang tidak memiliki invers.
+- **Cakupan:** Contoh matriks persegi yang baris atau kolomnya bergantung linear, dan cara kegagalan itu tampak pada pencarian invers.
+- **Kedalaman:** Penunjukan satu contoh 2×2 dan satu contoh yang kolomnya berkelipatan.
+- **Istilah dan definisi:** Matriks singular adalah matriks persegi yang tidak memiliki invers.
+- **Notasi:** Pernyataan A⁻¹ tidak ada menyatakan bahwa A singular.
+- **Persamaan atau metode:** Jika satu baris menjadi nol pada bentuk eselon, matriks tidak memiliki invers.
+- **Asumsi dan batas:** Definisi singular berlaku untuk matriks persegi atas bilangan real.
+- **Contoh penerapan:** [1 2; 2 4] tidak memiliki invers, karena R₂ − 2R₁ menghasilkan baris nol [0 0].
+- **Kesalahan umum:** Menganggap matriks dengan semua entri tak nol selalu memiliki invers.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 9 buku ini, Subbab C untuk rank matriks singular.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Eliminasi Gauss-Jordan dan invers</strong></summary>
+<summary><strong>Bab 8: Mencari invers dengan eliminasi Gauss-Jordan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi Gauss-Jordan dan invers” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Eliminasi Gauss-Jordan dan invers”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Metode menentukan invers dengan mereduksi matriks augmentasi [A | I] menjadi [I | A⁻¹].
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Eliminasi Gauss-Jordan dan invers”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat mencari invers matriks berordo dua dan tiga dengan eliminasi, dan memeriksa hasilnya dengan perkalian balik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi Gauss-Jordan dan invers” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Matriks berordo dua dan tiga dalam contoh utama. Pembulatan numerik dan ketelitian komputasi tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Eliminasi Gauss-Jordan dan invers</strong></summary>
+<summary><strong>A. Metode [A | I] menuju [I | A⁻¹]</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Eliminasi Gauss-Jordan dan invers” dalam Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mencari invers matriks dengan mereduksi [A | I] menjadi [I | A⁻¹].
+- **Cakupan:** Prosedur augmentasi dengan identitas, operasi baris, dan pembacaan hasil.
+- **Kedalaman:** Penerapan prosedur pada matriks 2×2 dengan langkah tertulis.
+- **Istilah dan definisi:** Matriks augmentasi [A | I] adalah gabungan A dan identitas yang berordo sama.
+- **Notasi:** [A | I] menyatakan matriks augmentasi dengan garis pemisah antara A dan I.
+- **Persamaan atau metode:** Terapkan operasi baris yang mengubah A menjadi I; sisi kanan kemudian menjadi A⁻¹.
+- **Asumsi dan batas:** Metode berhasil jika A dapat direduksi menjadi I; jika tidak, A tidak memiliki invers.
+- **Contoh penerapan:** A = [2 1; 1 1]: [2 1 | 1 0; 1 1 | 0 1] → R₁ ← R₁ − R₂ → [1 0 | 1 −1; 1 1 | 0 1] → R₂ ← R₂ − R₁ → [1 0 | 1 −1; 0 1 | −1 2], sehingga A⁻¹ = [1 −1; −1 2].
+- **Kesalahan umum:** Mengubah sisi kanan tanpa mengubah sisi kiri menjadi identitas.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk definisi invers. Buku 05 Bab 9 untuk eliminasi Gauss-Jordan dan RREF.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Eliminasi Gauss-Jordan dan invers</strong></summary>
+<summary><strong>B. Invers matriks 3×3 dengan eliminasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Eliminasi Gauss-Jordan dan invers” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung invers matriks 3×3 dengan reduksi Gauss-Jordan.
+- **Cakupan:** Pemilihan pivot, pembuatan nol di atas dan di bawah pivot, dan pemeriksaan hasil.
+- **Kedalaman:** Satu contoh 3×3 lengkap dengan pemeriksaan perkalian balik.
+- **Istilah dan definisi:** Pemeriksaan perkalian balik adalah pengujian A A⁻¹ = I sebagai verifikasi hasil invers.
+- **Notasi:** R_i menyatakan baris ke-i; langkah ditulis berurutan.
+- **Persamaan atau metode:** Reduksi [A | I] ke bentuk RREF; bagian kanan adalah A⁻¹.
+- **Asumsi dan batas:** Pivot tak nol pada setiap kolom; jika tidak, pertukaran baris dilakukan lebih dulu.
+- **Contoh penerapan:** A = [1 2 0; 0 1 1; 1 0 1] memiliki A⁻¹ = (1/3)[1 −2 2; 1 1 −1; −1 2 1]; pemeriksaan: baris 1 A kali kolom 1 hasil menghasilkan 1, dan baris 1 A kali kolom 2 menghasilkan 0.
+- **Kesalahan umum:** Membulatkan pecahan 1/3 menjadi desimal sebelum pemeriksaan, lalu menyatakan hasil kali tepat I.
+- **Keterkaitan:** Subbab A di bab ini untuk metode. Bab 13 buku ini, Subbab B untuk invers 3×3 dengan adjugat pada contoh yang sama.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Eliminasi Gauss-Jordan dan invers</strong></summary>
+<summary><strong>C. Pemeriksaan invers dan kesalahan umum reduksi</strong></summary>
 
-**Brief:** Susun alur metode untuk “Eliminasi Gauss-Jordan dan invers”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa hasil invers dengan perkalian balik dan menemukan langkah reduksi yang keliru.
+- **Cakupan:** Verifikasi A A⁻¹ = I dan A⁻¹A = I, serta kesalahan umum pada operasi baris.
+- **Kedalaman:** Penelusuran satu kesalahan tipikal pada langkah ketiga reduksi.
+- **Istilah dan definisi:** Kesalahan tipikal adalah kekeliruan operasi yang muncul berulang pada eliminasi invers.
+- **Notasi:** A A⁻¹ = I ditulis sebagai pemeriksaan dua arah.
+- **Persamaan atau metode:** Kalikan A dengan hasil; jika bukan I, cari langkah reduksi yang keliru dari langkah terakhir.
+- **Asumsi dan batas:** Pemeriksaan berlaku untuk invers yang diperoleh dari eliminasi.
+- **Contoh penerapan:** A = [2 1; 1 1] dengan hasil keliru [1 −1; −1 1]: A·hasil = [1 −1; 0 0] ≠ I, sehingga hasil ditolak.
+- **Kesalahan umum:** Memeriksa hanya satu entri, misalnya entri (1, 1), lalu menyimpulkan seluruh hasil benar.
+- **Keterkaitan:** Subbab A di bab ini untuk metode. Bab 7 buku ini, Subbab A untuk definisi invers.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Eliminasi Gauss-Jordan dan invers</strong></summary>
+<summary><strong>D. Invers dan sistem linear persegi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Eliminasi Gauss-Jordan dan invers” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan Ax = b dengan x = A⁻¹b bila A memiliki invers.
+- **Cakupan:** Hubungan invers dengan sistem persegi dan batasan penggunaan rumus itu.
+- **Kedalaman:** Penyelesaian sistem 2×2 dengan invers dan pemeriksaan solusi.
+- **Istilah dan definisi:** Solusi sistem persegi dengan invers adalah x = A⁻¹b yang tunggal.
+- **Notasi:** x = A⁻¹b menyatakan vektor solusi.
+- **Persamaan atau metode:** Kalikan Ax = b dari kiri dengan A⁻¹ sehingga diperoleh x = A⁻¹b; periksa dengan Ax = b.
+- **Asumsi dan batas:** A persegi dan memiliki invers.
+- **Contoh penerapan:** [2 1; 1 1][x; y] = [5; 3] dengan A⁻¹ = [1 −1; −1 2]: x = 2 dan y = 1, karena 2·2 + 1 = 5 dan 2 + 1 = 3.
+- **Kesalahan umum:** Menghitung b A⁻¹ alih-alih A⁻¹ b, padahal urutan perkalian berbeda.
+- **Keterkaitan:** Subbab A di bab ini untuk metode. Bab 14 buku ini, Subbab A untuk aturan Cramer sebagai alternatif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Eliminasi Gauss-Jordan dan invers</strong></summary>
+<summary><strong>E. Kasus batas: pivot nol pada reduksi invers</strong></summary>
 
-**Brief:** Uji “Eliminasi Gauss-Jordan dan invers” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan langkah pertukaran baris ketika pivot nol muncul pada reduksi invers, dan mengenali kasus tanpa invers.
+- **Cakupan:** Pertukaran baris pada [A | I] dan kasus ketika sebuah kolom tidak memiliki pivot.
+- **Kedalaman:** Contoh matriks 2×2 dengan a₁₁ = 0 yang tetap memiliki invers.
+- **Istilah dan definisi:** Pivot nol adalah entri pada posisi pivot yang bernilai nol sebelum pertukaran baris.
+- **Notasi:** R₁ ↔ R₂ menyatakan pertukaran baris pertama dan kedua.
+- **Persamaan atau metode:** Jika pivot nol, cari baris di bawahnya dengan entri tak nol pada kolom itu lalu tukar; jika tidak ada, matriks tidak memiliki invers.
+- **Asumsi dan batas:** Pertukaran baris adalah operasi elementer yang sah.
+- **Contoh penerapan:** A = [0 1; 1 0]: tukar R₁ ↔ R₂ pada [A | I] menghasilkan [1 0 | 0 1; 0 1 | 1 0], sehingga A⁻¹ = [0 1; 1 0].
+- **Kesalahan umum:** Membagi dengan pivot nol karena dianggap tidak mungkin terjadi.
+- **Keterkaitan:** Bab 8 buku ini, Subbab B untuk pivot tak nol pada matriks 3×3. Buku 05 Bab 8 Subbab C untuk pertukaran baris pada eliminasi Gauss.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 9: Determinan berordo dua dan tiga</strong></summary>
+<summary><strong>Bab 9: Rank matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Determinan berordo dua dan tiga” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Determinan berordo dua dan tiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Fokus bab:** Rank matriks sebagai jumlah pivot, hubungan rank dengan invers, dan rank pada sistem linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Determinan berordo dua dan tiga” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menghitung rank dari bentuk eselon, menentukan rank matriks persegi yang memiliki invers, dan menghubungkan rank dengan jumlah solusi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Determinan berordo dua dan tiga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rank dihitung melalui pivot dan kolom bebas linear. Definisi dimensi ruang kolom dibahas di Buku 07 Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Determinan berordo dua dan tiga</strong></summary>
+<summary><strong>A. Rank sebagai jumlah pivot</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Determinan berordo dua dan tiga” pada Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menghitung rank matriks dari jumlah pivot pada bentuk eselon baris.
+- **Cakupan:** Definisi rank sebagai jumlah pivot dan hubungannya dengan jumlah baris tak nol.
+- **Kedalaman:** Penghitungan rank untuk matriks 2×3 dan 3×3 dengan reduksi.
+- **Istilah dan definisi:** Rank matriks adalah banyaknya pivot pada bentuk eselon baris matriks tersebut.
+- **Notasi:** rank(A) menyatakan rank matriks A.
+- **Persamaan atau metode:** Reduksi A ke bentuk eselon, lalu hitung banyaknya kolom yang memuat pivot.
+- **Asumsi dan batas:** Rank tidak bergantung pada urutan operasi baris yang dipakai; alasannya dibahas di Subbab D.
+- **Contoh penerapan:** A = [1 2 3; 2 4 7]: R₂ − 2R₁ memberi [1 2 3; 0 0 1] dengan dua pivot, sehingga rank(A) = 2.
+- **Kesalahan umum:** Menghitung baris nol sebagai pivot, atau menganggap jumlah kolom sama dengan rank.
+- **Keterkaitan:** Buku 05 Bab 10 Subbab B untuk rank pada sistem linear. Subbab B di bab ini untuk kolom bebas linear.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Determinan berordo dua dan tiga</strong></summary>
+<summary><strong>B. Rank sebagai banyaknya kolom bebas linear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Determinan berordo dua dan tiga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menentukan rank sebagai banyaknya kolom yang bebas linear.
+- **Cakupan:** Kolom bebas linear, hubungan kolom pivot dengan kolom bebas linear, dan kesetaraannya dengan definisi pivot.
+- **Kedalaman:** Pengujian kebergantungan kolom pada matriks kecil dengan bentuk eselon.
+- **Istilah dan definisi:** Kolom bebas linear adalah kolom yang tidak dapat dinyatakan sebagai kombinasi linear kolom lain; definisi formalnya dibahas di Buku 07 Bab 6.
+- **Notasi:** Kolom ke-j dari A ditulis aⱼ.
+- **Persamaan atau metode:** Kolom pivot pada bentuk eselon sesuai dengan kolom asal yang bebas linear; jumlahnya sama dengan rank.
+- **Asumsi dan batas:** Ketergantungan kolom diukur pada matriks asal, bukan pada bentuk eselon.
+- **Contoh penerapan:** Pada A = [1 2 3; 2 4 7], kolom ke-2 sama dengan 2 kali kolom ke-1, sedangkan kolom ke-1 dan ke-3 bebas linear, sehingga rank 2.
+- **Kesalahan umum:** Memilih kolom pivot dari bentuk eselon lalu menyatakannya sebagai kolom bebas linear pada matriks asal tanpa pemeriksaan.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi rank. Buku 07 Bab 6 untuk definisi formal kebebasan linear.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Determinan berordo dua dan tiga</strong></summary>
+<summary><strong>C. Rank matriks persegi dan invers</strong></summary>
 
-**Brief:** Susun alur metode untuk “Determinan berordo dua dan tiga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menghubungkan rank matriks persegi dengan keberadaan invers.
+- **Cakupan:** Matriks persegi berordo n memiliki invers jika dan hanya jika rank-nya sama dengan n.
+- **Kedalaman:** Penurunan dari bentuk eselon: n pivot berarti RREF berbentuk I.
+- **Istilah dan definisi:** Matriks berrank penuh adalah matriks persegi berordo n yang memiliki rank n.
+- **Notasi:** rank(A) = n menyatakan rank penuh untuk matriks persegi berordo n.
+- **Persamaan atau metode:** Reduksi A; jika rank n, RREF sama dengan I dan A dapat dibalik; jika rank kurang dari n, ada baris nol dan tidak ada invers.
+- **Asumsi dan batas:** Kesetaraan di atas berlaku untuk matriks persegi atas bilangan real.
+- **Contoh penerapan:** A = [1 2; 3 4] memiliki rank 2 sehingga invers ada; B = [1 2; 2 4] memiliki rank 1 sehingga tidak memiliki invers.
+- **Kesalahan umum:** Menyimpulkan rank penuh dari banyaknya entri tak nol tanpa reduksi.
+- **Keterkaitan:** Subbab B di bab ini untuk kolom bebas linear. Bab 7 buku ini, Subbab E untuk matriks singular.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Determinan berordo dua dan tiga</strong></summary>
+<summary><strong>D. Rank tidak berubah oleh operasi baris dan transpos</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Determinan berordo dua dan tiga” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa rank tidak berubah oleh operasi baris dan bahwa rank transpos sama dengan rank asal.
+- **Cakupan:** Rank tidak berubah oleh operasi baris elementer, dan rank(Aᵀ) = rank(A).
+- **Kedalaman:** Argumen singkat untuk operasi baris dan contoh transpos.
+- **Istilah dan definisi:** Operasi baris elementer adalah operasi yang mempertahankan rank matriks.
+- **Notasi:** rank(EA) = rank(A) untuk E matriks elementer.
+- **Persamaan atau metode:** Karena E memiliki invers, EA dan A memiliki bentuk eselon dengan jumlah pivot yang sama; untuk transpos, rank kolom dan rank baris dari A sama.
+- **Asumsi dan batas:** Pembuktian lengkap rank(Aᵀ) = rank(A) membutuhkan ruang baris dari Buku 07 Bab 11 dan dinyatakan tanpa pembuktian penuh di sini.
+- **Contoh penerapan:** A = [1 2 3; 2 4 7] memiliki rank 2; Aᵀ berordo 3×2 dengan rank(Aᵀ) = 2.
+- **Kesalahan umum:** Mengira operasi baris mengubah rank karena entri matriks berubah.
+- **Keterkaitan:** Subbab A di bab ini untuk pivot. Bab 4 buku ini, Subbab A untuk definisi transpos.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Determinan berordo dua dan tiga</strong></summary>
+<summary><strong>E. Kasus batas: rank nol dan rank satu</strong></summary>
 
-**Brief:** Uji “Determinan berordo dua dan tiga” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan rank matriks nol dan matriks yang seluruh barisnya berkelipatan satu baris.
+- **Cakupan:** Rank nol, rank matriks berbentuk satu baris tak nol atau satu kolom tak nol, dan hubungannya dengan jumlah pivot.
+- **Kedalaman:** Kasus ekstrem rank nol dan rank satu pada matriks kecil.
+- **Istilah dan definisi:** Rank nol adalah rank matriks yang seluruh entrinya nol, yaitu matriks tanpa pivot.
+- **Notasi:** rank(0) = 0 untuk matriks nol berordo berapa pun.
+- **Persamaan atau metode:** Reduksi matriks ke bentuk eselon; jika tidak ada pivot, rankya nol.
+- **Asumsi dan batas:** Ordo matriks tidak membatasi rank selama entri bernilai real.
+- **Contoh penerapan:** [1 2; 2 4] direduksi menjadi [1 2; 0 0] dengan satu pivot, sehingga rank 1; matriks nol berordo 2×2 memiliki rank 0.
+- **Kesalahan umum:** Menganggap matriks nol memiliki rank sama dengan ordonya.
+- **Keterkaitan:** Subbab A di bab ini untuk pivot. Bab 5 buku ini, Subbab E untuk matriks nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 10: Ekspansi kofaktor dan tanda permutasi</strong></summary>
+<summary><strong>Bab 10: Determinan matriks 2×2 dan 3×3</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ekspansi kofaktor dan tanda permutasi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Ekspansi kofaktor dan tanda permutasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Fokus bab:** Definisi determinan untuk matriks berordo dua dan tiga, dan makna geometrisnya sebagai faktor luas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Ekspansi kofaktor dan tanda permutasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menghitung determinan matriks 2×2 dan 3×3, serta menjelaskan hubungan determinan dengan luas parallelogram pada bidang.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ekspansi kofaktor dan tanda permutasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Determinan untuk ordo dua dan tiga secara eksplisit. Determinan ordo umum dibahas di Bab 12 melalui ekspansi kofaktor.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ekspansi kofaktor dan tanda permutasi</strong></summary>
+<summary><strong>A. Determinan matriks 2×2</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Ekspansi kofaktor dan tanda permutasi” dalam Matriks dan Determinan dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menghitung determinan matriks 2×2 dengan rumus ad − bc.
+- **Cakupan:** Definisi determinan ordo dua, notasi, dan peran tanda pengurangan.
+- **Kedalaman:** Perhitungan beberapa matriks 2×2 dengan entri negatif.
+- **Istilah dan definisi:** Determinan matriks persegi adalah bilangan real yang dihitung dari entri matriks dan dinotasikan det(A) atau |A|.
+- **Notasi:** det([a b; c d]) = ad − bc; notasi |A| juga dipakai untuk determinan.
+- **Persamaan atau metode:** Kalikan entri diagonal utama, lalu kurangkan hasil kali entri diagonal sekunder.
+- **Asumsi dan batas:** Entri bernilai real dan matriks berordo dua.
+- **Contoh penerapan:** det([3 −1; 2 5]) = 3·5 − (−1)·2 = 17.
+- **Kesalahan umum:** Menukar tanda pengurangan sehingga hasilnya menjadi bc − ad.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk rumus invers 2×2 dengan determinan. Subbab B di bab ini untuk makna geometris.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ekspansi kofaktor dan tanda permutasi</strong></summary>
+<summary><strong>B. Makna geometris determinan 2×2</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ekspansi kofaktor dan tanda permutasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menafsirkan |det(A)| sebagai faktor perubahan luas oleh transformasi matriks.
+- **Cakupan:** Luas parallelogram yang dibentuk oleh kolom matriks, dan tanda determinan sebagai orientasi.
+- **Kedalaman:** Penafsiran intuitif dengan dua vektor kolom pada bidang.
+- **Istilah dan definisi:** Parallelogram yang dibentuk oleh dua kolom adalah daerah yang dibatasi oleh kedua kolom itu sebagai sisi berdekatan.
+- **Notasi:** |det(A)| menyatakan luas parallelogram dengan sisi-sisi kolom A pada bidang.
+- **Persamaan atau metode:** Luas = |ad − bc| untuk kolom (a, c) dan (b, d).
+- **Asumsi dan batas:** Penafsiran berlaku untuk matriks real 2×2; tanda dibahas sebagai orientasi tanpa bukti formal.
+- **Contoh penerapan:** Kolom (2, 0) dan (1, 3) membentuk luas |2·3 − 1·0| = 6.
+- **Kesalahan umum:** Menyebut luas negatif ketika determinan negatif, padahal luas selalu bernilai |det|.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus. Buku 07 Bab 15 untuk representasi transformasi terhadap basis yang berbeda.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Ekspansi kofaktor dan tanda permutasi</strong></summary>
+<summary><strong>C. Determinan matriks 3×3 dengan aturan Sarrus</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ekspansi kofaktor dan tanda permutasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menghitung determinan matriks 3×3 dengan aturan Sarrus.
+- **Cakupan:** Aturan Sarrus untuk ordo tiga, jumlah enam hasil kali, dan cara menyusunnya.
+- **Kedalaman:** Penerapan Sarrus pada matriks 3×3 dengan entri bilangan bulat.
+- **Istilah dan definisi:** Aturan Sarrus menghitung determinan ordo tiga dengan menjumlahkan tiga hasil kali diagonal utama dan mengurangkan tiga hasil kali diagonal sekunder setelah menyalin dua kolom pertama.
+- **Notasi:** Enam hasil kali ditulis sebagai a₁₁a₂₂a₃₃, a₁₂a₂₃a₃₁, dan seterusnya.
+- **Persamaan atau metode:** det(A) = a₁₁a₂₂a₃₃ + a₁₂a₂₃a₃₁ + a₁₃a₂₁a₃₂ − a₁₃a₂₂a₃₁ − a₁₁a₂₃a₃₂ − a₁₂a₂₁a₃₃.
+- **Asumsi dan batas:** Aturan Sarrus hanya berlaku untuk ordo tiga dan tidak dipakai untuk ordo empat.
+- **Contoh penerapan:** Untuk A = [1 2 0; 0 1 1; 1 0 1]: 1·1·1 + 2·1·1 + 0·0·0 − 0·1·1 − 1·1·0 − 2·0·1 = 3.
+- **Kesalahan umum:** Memakai aturan Sarrus pada matriks berordo empat sehingga hasilnya tidak benar.
+- **Keterkaitan:** Subbab A di bab ini untuk ordo dua. Bab 12 buku ini, Subbab A untuk ekspansi kofaktor pada ordo lebih tinggi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ekspansi kofaktor dan tanda permutasi</strong></summary>
+<summary><strong>D. Determinan nol dan matriks singular</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Ekspansi kofaktor dan tanda permutasi” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghubungkan determinan nol dengan matriks yang tidak memiliki invers.
+- **Cakupan:** Syarat det(A) = 0 dan implikasinya terhadap rank dan invers.
+- **Kedalaman:** Contoh matriks ordo dua dengan determinan nol dan penjelasannya.
+- **Istilah dan definisi:** Matriks singular adalah matriks persegi yang tidak memiliki invers; untuk ordo dua dan tiga, singular setara dengan det = 0.
+- **Notasi:** det(A) = 0 menyatakan determinan nol.
+- **Persamaan atau metode:** Hitung determinan; jika nol, matriks singular dan rank kurang dari ordonya.
+- **Asumsi dan batas:** Pernyataan ekuivalen dibatasi pada matriks persegi atas bilangan real; pembuktian umumnya di Bab 13.
+- **Contoh penerapan:** [1 2; 2 4] memiliki det = 1·4 − 2·2 = 0 dan rank 1, sehingga tidak memiliki invers.
+- **Kesalahan umum:** Menyimpulkan determinan nol hanya dari satu entri nol yang kebetulan muncul.
+- **Keterkaitan:** Bab 9 buku ini, Subbab C untuk rank matriks persegi dan invers. Bab 13 buku ini, Subbab C untuk determinan nol dan invers.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ekspansi kofaktor dan tanda permutasi</strong></summary>
+<summary><strong>E. Kasus batas: determinan matriks diagonal dan segitiga 3×3</strong></summary>
 
-**Brief:** Uji “Ekspansi kofaktor dan tanda permutasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung determinan matriks diagonal dan segitiga tanpa aturan Sarrus.
+- **Cakupan:** Determinan sama dengan hasil kali entri diagonal untuk matriks segitiga dan matriks diagonal.
+- **Kedalaman:** Penerapan sifat ini pada dua contoh 3×3.
+- **Istilah dan definisi:** Entri diagonal adalah entri aᵢᵢ pada diagonal utama matriks persegi.
+- **Notasi:** det(D) = d₁d₂d₃ untuk D = diag(d₁, d₂, d₃).
+- **Persamaan atau metode:** Kalikan entri diagonal utama; sifat ini dibuktikan dengan ekspansi di Bab 12 dan sifat operasi baris di Bab 11.
+- **Asumsi dan batas:** Berlaku untuk matriks segitiga atau diagonal persegi.
+- **Contoh penerapan:** det([2 5 −1; 0 3 4; 0 0 −2]) = 2·3·(−2) = −12.
+- **Kesalahan umum:** Mengalikan semua entri matriks, termasuk entri di luar diagonal.
+- **Keterkaitan:** Subbab C di bab ini untuk ordo tiga. Bab 1 buku ini, Subbab D untuk bentuk segitiga dan diagonal.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Sifat determinan terhadap operasi baris</strong></summary>
+<summary><strong>Bab 11: Sifat-sifat determinan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Sifat determinan terhadap operasi baris” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Sifat determinan terhadap operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Fokus bab:** Pengaruh operasi baris, transpos, hasil kali, dan perkalian skalar terhadap determinan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Sifat determinan terhadap operasi baris” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat memakai pengaruh operasi baris pada determinan untuk menghitung determinan tanpa ekspansi penuh, serta memakai sifat hasil kali dan transpos.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Sifat determinan terhadap operasi baris” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sifat determinan atas bilangan real. Penurunan sifat dari definisi permutasi tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Sifat determinan terhadap operasi baris</strong></summary>
+<summary><strong>A. Pengaruh operasi baris pada determinan</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Sifat determinan terhadap operasi baris” dalam Matriks dan Determinan; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menentukan perubahan determinan setelah setiap jenis operasi baris elementer.
+- **Cakupan:** Pertukaran baris membalik tanda, perkalian baris dengan c mengalikan determinan dengan c, dan penambahan kelipatan baris lain tidak mengubah determinan.
+- **Kedalaman:** Penerapan ketiga aturan pada matriks 2×2 dan 3×3.
+- **Istilah dan definisi:** Penambahan kelipatan satu baris pada baris lain tidak mengubah determinan, sehingga operasi ini berguna untuk menyederhanakan perhitungan.
+- **Notasi:** det(B) = −det(A) jika B diperoleh dari A dengan satu pertukaran baris.
+- **Persamaan atau metode:** Catat setiap operasi beserta faktor perubahannya; hasil akhir dikalikan kembali dengan faktor tersebut.
+- **Asumsi dan batas:** Aturan berlaku untuk matriks persegi; faktor c pada perkalian baris tidak nol.
+- **Contoh penerapan:** A = [1 2; 3 4] memiliki det −2; B = [3 4; 1 2] hasil pertukaran baris memiliki det 2 = −(−2).
+- **Kesalahan umum:** Menganggap penambahan kelipatan baris mengubah determinan seperti perkalian baris.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk tiga operasi baris. Bab 6 buku ini, Subbab A untuk matriks elementer.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Sifat determinan terhadap operasi baris</strong></summary>
+<summary><strong>B. Determinan transpos</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Sifat determinan terhadap operasi baris” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Memakai kesamaan det(Aᵀ) = det(A) dalam perhitungan.
+- **Cakupan:** Kesamaan determinan transpos dan konsekuensinya untuk ekspansi menurut kolom.
+- **Kedalaman:** Pemeriksaan pada matriks 2×2 dan transposnya.
+- **Istilah dan definisi:** Determinan transpos adalah determinan matriks Aᵀ.
+- **Notasi:** det(Aᵀ) = det(A) menyatakan kesamaan keduanya.
+- **Persamaan atau metode:** Karena transpos menukar baris dan kolom, perhitungan dengan kolom dapat menggantikan perhitungan dengan baris.
+- **Asumsi dan batas:** Kesamaan berlaku pada matriks persegi real.
+- **Contoh penerapan:** A = [1 2; 3 4]: Aᵀ = [1 3; 2 4] dengan det = 4 − 6 = −2 = det(A).
+- **Kesalahan umum:** Menganggap det(Aᵀ) = −det(A) karena transposisi tampak seperti pertukaran.
+- **Keterkaitan:** Bab 4 buku ini, Subbab B untuk sifat transpos. Subbab A di bab ini untuk operasi baris.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Sifat determinan terhadap operasi baris</strong></summary>
+<summary><strong>C. Determinan hasil kali matriks</strong></summary>
 
-**Brief:** Susun alur metode untuk “Sifat determinan terhadap operasi baris”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Gunakan determinan 2×2 ad−bc atau ekspansi kofaktor dengan tanda (−1)^(i+j), sesuai ukuran matriks.
+**Brief:**
+- **Tujuan:** Menghitung determinan hasil kali dua matriks persegi dari determinan masing-masing.
+- **Cakupan:** det(AB) = det(A)·det(B) untuk matriks persegi berordo sama.
+- **Kedalaman:** Verifikasi pada dua contoh 2×2 dan penjelasan tanpa pembuktian umum.
+- **Istilah dan definisi:** Determinan hasil kali adalah determinan dari matriks AB.
+- **Notasi:** det(AB) = det(A)·det(B).
+- **Persamaan atau metode:** Hitung det(A) dan det(B), lalu kalikan; bandingkan dengan det(AB) yang dihitung langsung.
+- **Asumsi dan batas:** A dan B persegi dan berordo sama; pembuktian umum tidak dibahas.
+- **Contoh penerapan:** A = [1 2; 3 4] (det −2) dan B = [0 1; 1 0] (det −1): AB = [2 1; 4 3] dengan det = 2 = (−2)(−1).
+- **Kesalahan umum:** Menyimpulkan det(A + B) = det(A) + det(B) dari sifat perkalian.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk perkalian matriks. Bab 13 buku ini, Subbab C untuk determinan dan invers.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Sifat determinan terhadap operasi baris</strong></summary>
+<summary><strong>D. Determinan perkalian skalar</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Sifat determinan terhadap operasi baris” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung determinan dari matriks yang dikalikan skalar dan membedakannya dari penjumlahan.
+- **Cakupan:** det(cA) = cⁿ det(A) untuk matriks berordo n; det(A + B) tidak selalu sama dengan det(A) + det(B).
+- **Kedalaman:** Penghitungan pada matriks 2×2 untuk memeriksa rumus perkalian skalar.
+- **Istilah dan definisi:** Ordo n matriks persegi adalah banyaknya baris atau kolom yang sama.
+- **Notasi:** det(cA) = cⁿ det(A) dengan n adalah ordo matriks.
+- **Persamaan atau metode:** Setiap baris dikalikan c, sehingga determinan dikalikan c sebanyak n kali.
+- **Asumsi dan batas:** Rumus berlaku untuk skalar real dan matriks persegi berordo n.
+- **Contoh penerapan:** A = [1 2; 3 4]: det(2A) = 2²·(−2) = −8; langsung, det([2 4; 6 8]) = 16 − 24 = −8.
+- **Kesalahan umum:** Menulis det(2A) = 2det(A), lupa bahwa setiap dari n baris dikalikan 2.
+- **Keterkaitan:** Subbab A di bab ini untuk operasi baris. Bab 5 buku ini, Subbab A untuk matriks identitas dengan det(I) = 1.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Sifat determinan terhadap operasi baris</strong></summary>
+<summary><strong>E. Kasus batas: baris berkelipatan dan baris nol</strong></summary>
 
-**Brief:** Uji “Sifat determinan terhadap operasi baris” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali determinan nol dari baris yang berkelipatan atau baris nol.
+- **Cakupan:** Baris nol dan baris berkelipatan menghasilkan determinan nol.
+- **Kedalaman:** Penerapan operasi baris untuk menunjukkan determinan nol tanpa rumus panjang.
+- **Istilah dan definisi:** Baris berkelipatan adalah dua baris yang salah satunya merupakan kelipatan skalar dari baris lainnya.
+- **Notasi:** det = 0 untuk matriks dengan dua baris berkelipatan atau satu baris nol.
+- **Persamaan atau metode:** Kurangkan kelipatan baris dari baris lain sampai muncul baris nol; determinan menjadi nol.
+- **Asumsi dan batas:** Pernyataan berlaku pada matriks persegi real.
+- **Contoh penerapan:** [1 2 3; 2 4 6; 0 1 5]: R₂ − 2R₁ menghasilkan baris nol, sehingga det = 0.
+- **Kesalahan umum:** Menyimpulkan determinan tak nol hanya karena tidak ada dua entri yang sama.
+- **Keterkaitan:** Subbab A di bab ini untuk operasi baris. Bab 9 buku ini, Subbab C untuk rank matriks persegi dan invers.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 12: Kriteria invertibilitas dan rank</strong></summary>
+<summary><strong>Bab 12: Ekspansi kofaktor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria invertibilitas dan rank” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Kriteria invertibilitas dan rank” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Minor, kofaktor, dan ekspansi determinan menurut baris atau kolom untuk matriks berordo lebih dari tiga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Kriteria invertibilitas dan rank” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menghitung minor dan kofaktor, memilih baris atau kolom yang efisien untuk ekspansi, dan menghitung determinan matriks berordo empat.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria invertibilitas dan rank” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ekspansi kofaktor untuk ordo berapa pun secara prosedural. Pembuktian umum ekspansi tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kriteria invertibilitas dan rank</strong></summary>
+<summary><strong>A. Minor dan kofaktor</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Kriteria invertibilitas dan rank” dalam Matriks dan Determinan. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan minor dan kofaktor entri matriks berordo tiga.
+- **Cakupan:** Minor Mᵢⱼ sebagai determinan submatriks, dan kofaktor Cᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ.
+- **Kedalaman:** Pembentukan submatriks dan penentuan tanda pada posisi berselang-seling.
+- **Istilah dan definisi:** Minor entri aᵢⱼ adalah determinan submatriks yang diperoleh dengan menghapus baris ke-i dan kolom ke-j.
+- **Notasi:** Mᵢⱼ menyatakan minor dan Cᵢⱼ menyatakan kofaktor entri aᵢⱼ.
+- **Persamaan atau metode:** Tanda kofaktor mengikuti pola catur, yaitu (+, −, +) pada baris pertama.
+- **Asumsi dan batas:** Minor dihitung untuk matriks persegi berordo minimal dua.
+- **Contoh penerapan:** Untuk A = [1 2 0; 0 1 1; 1 0 1], M₁₂ = det([0 1; 1 1]) = −1 dan C₁₂ = −(−1) = 1.
+- **Kesalahan umum:** Mengabaikan tanda (−1)ⁱ⁺ʲ sehingga kofaktor dianggap sama dengan minor.
+- **Keterkaitan:** Subbab B di bab ini untuk ekspansi. Bab 10 buku ini, Subbab C untuk determinan ordo tiga dengan Sarrus.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kriteria invertibilitas dan rank</strong></summary>
+<summary><strong>B. Ekspansi menurut baris dan kolom</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kriteria invertibilitas dan rank” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung determinan dengan ekspansi kofaktor sepanjang baris atau kolom mana pun.
+- **Cakupan:** det(A) = Σⱼ aᵢⱼCᵢⱼ untuk baris i tetap, dan ekspansi menurut kolom.
+- **Kedalaman:** Penerapan pada matriks 3×3 dengan dua pilihan baris yang memberi hasil sama.
+- **Istilah dan definisi:** Ekspansi kofaktor adalah penjumlahan hasil kali entri dengan kofaktornya sepanjang satu baris atau satu kolom.
+- **Notasi:** det(A) = Σⱼ aᵢⱼCᵢⱼ untuk baris i tetap.
+- **Persamaan atau metode:** Pilih baris atau kolom yang paling banyak memuat nol untuk mengurangi perhitungan.
+- **Asumsi dan batas:** Ekspansi berlaku untuk matriks persegi berordo berapa pun; pembuktiannya dilewati.
+- **Contoh penerapan:** A = [1 2 0; 0 1 1; 1 0 1]: ekspansi baris 2 memberi det = 1·C₂₂ + 1·C₂₃ = 1 + 2 = 3.
+- **Kesalahan umum:** Mengekspansi baris dengan minor dari baris lain tanpa mengubah posisi entri.
+- **Keterkaitan:** Subbab A di bab ini untuk kofaktor. Bab 11 buku ini, Subbab A untuk operasi baris yang memperpendek ekspansi.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Kriteria invertibilitas dan rank</strong></summary>
+<summary><strong>C. Determinan matriks berordo empat</strong></summary>
 
-**Brief:** Susun alur metode untuk “Kriteria invertibilitas dan rank”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung determinan matriks 4×4 dengan ekspansi dan reduksi.
+- **Cakupan:** Kombinasi ekspansi dan pemanfaatan nol untuk mengurangi jumlah suku.
+- **Kedalaman:** Penerapan pada satu matriks 4×4 yang banyak memuat nol.
+- **Istilah dan definisi:** Reduksi determinan adalah pemanfaatan operasi baris dengan faktor perubahan yang diketahui.
+- **Notasi:** Setiap perubahan determinan dicatat dengan faktor pengalinya.
+- **Persamaan atau metode:** Buat nol pada satu baris atau kolom, lalu ekspansi sepanjang baris atau kolom itu.
+- **Asumsi dan batas:** Pilihan baris atau kolom tidak mengubah hasil; faktor operasi dicatat.
+- **Contoh penerapan:** A = [2 0 1 0; 1 3 0 0; 0 1 4 0; 0 0 2 5]: ekspansi kolom 4 memberi det = 5 · det([2 0 1; 1 3 0; 0 1 4]) = 5 · 25 = 125.
+- **Kesalahan umum:** Mengekspansi tanpa memanfaatkan nol, sehingga perhitungan menjadi panjang atau salah tanda.
+- **Keterkaitan:** Subbab B di bab ini untuk ekspansi. Bab 10 buku ini, Subbab C untuk Sarrus pada ordo tiga.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kriteria invertibilitas dan rank</strong></summary>
+<summary><strong>D. Matriks kofaktor dan adjugat</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Kriteria invertibilitas dan rank” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun matriks kofaktor dan adjugat dari suatu matriks persegi.
+- **Cakupan:** Matriks kofaktor, adjugat sebagai transpos matriks kofaktor, dan hubungannya dengan determinan.
+- **Kedalaman:** Penyusunan matriks kofaktor untuk matriks 2×2 dan penggunaannya pada invers di Bab 13.
+- **Istilah dan definisi:** Adjugat matriks A adalah transpos matriks kofaktornya, dinotasikan adj(A).
+- **Notasi:** adj(A) memuat kofaktor Cⱼᵢ pada posisi (i, j).
+- **Persamaan atau metode:** Hitung seluruh kofaktor, susun sebagai matriks, lalu transposkan.
+- **Asumsi dan batas:** Adjugat didefinisikan untuk matriks persegi berordo dua atau lebih.
+- **Contoh penerapan:** Untuk A = [1 2; 3 4], C₁₁ = 4, C₁₂ = −3, C₂₁ = −2, C₂₂ = 1, sehingga adj(A) = [4 −2; −3 1].
+- **Kesalahan umum:** Menulis adjugat sebagai matriks kofaktor tanpa transpos.
+- **Keterkaitan:** Subbab A di bab ini untuk kofaktor. Bab 13 buku ini, Subbab A untuk rumus invers dengan adjugat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kriteria invertibilitas dan rank</strong></summary>
+<summary><strong>E. Kasus batas: ekspansi pada matriks jarang</strong></summary>
 
-**Brief:** Uji “Kriteria invertibilitas dan rank” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan determinan matriks yang sebagian besar entrinya nol melalui satu ekspansi.
+- **Cakupan:** Pemilihan baris atau kolom yang hanya memuat satu entri tak nol.
+- **Kedalaman:** Penerapan pada matriks dengan satu entri tak nol di kolom terakhir.
+- **Istilah dan definisi:** Matriks jarang adalah matriks yang sebagian besar entrinya nol.
+- **Notasi:** det(A) = aᵢⱼCᵢⱼ jika seluruh entri lain pada baris i bernilai nol.
+- **Persamaan atau metode:** Pilih baris atau kolom yang hanya memuat satu entri tak nol; determinan sama dengan entri itu kali kofaktornya.
+- **Asumsi dan batas:** Pilihan ekspansi tidak mengubah hasil.
+- **Contoh penerapan:** [0 0 3; 1 2 0; 4 5 0]: ekspansi baris 1 memberi det = 3 · C₁₃ = 3 · det([1 2; 4 5]) = 3 · (−3) = −9.
+- **Kesalahan umum:** Menulis tanda kofaktor tanpa memperhitungkan posisi entri.
+- **Keterkaitan:** Subbab B di bab ini untuk ekspansi umum. Bab 1 buku ini, Subbab C untuk kesamaan matriks.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 13: Aturan Cramer dan batas kegunaannya</strong></summary>
+<summary><strong>Bab 13: Determinan, invers, dan adjugat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aturan Cramer dan batas kegunaannya” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Aturan Cramer dan batas kegunaannya” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Hubungan determinan dengan keberadaan invers, dan rumus invers melalui adjugat untuk matriks 2×2 dan 3×3.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Aturan Cramer dan batas kegunaannya” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menentukan invers dengan rumus adjugat untuk ordo kecil dan memeriksa bahwa matriks dengan determinan nol tidak memiliki invers.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aturan Cramer dan batas kegunaannya” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rumus adjugat untuk ordo dua dan tiga sebagai contoh utama. Rumus umum untuk ordo besar tidak efisien dan tidak dibahas sebagai metode komputasi.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aturan Cramer dan batas kegunaannya</strong></summary>
+<summary><strong>A. Rumus invers 2×2 dengan determinan</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Aturan Cramer dan batas kegunaannya” dalam Matriks dan Determinan, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan invers matriks 2×2 dengan rumus determinan dan memeriksa hasilnya.
+- **Cakupan:** Rumus A⁻¹ = (1/det A) [d −b; −c a] untuk det(A) ≠ 0.
+- **Kedalaman:** Penerapan rumus pada dua matriks 2×2 dan pemeriksaan dengan perkalian.
+- **Istilah dan definisi:** Rumus invers 2×2 adalah rumus A⁻¹ yang memakai determinan dan pertukaran entri diagonal.
+- **Notasi:** A⁻¹ = (1/(ad − bc)) [d −b; −c a].
+- **Persamaan atau metode:** Hitung ad − bc; jika nol, berhenti. Jika tidak, tukar a dan d, beri tanda negatif pada b dan c, lalu bagi dengan determinan.
+- **Asumsi dan batas:** Berlaku untuk matriks 2×2 real dengan determinan tak nol.
+- **Contoh penerapan:** A = [2 1; 1 1]: det = 1, sehingga A⁻¹ = [1 −1; −1 2], sama dengan hasil Bab 7 Subbab A.
+- **Kesalahan umum:** Membagi dengan determinan tanpa memeriksa apakah determinan bernilai nol.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk contoh invers yang sama. Bab 10 buku ini, Subbab A untuk determinan 2×2.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aturan Cramer dan batas kegunaannya</strong></summary>
+<summary><strong>B. Rumus adjugat untuk matriks 3×3</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aturan Cramer dan batas kegunaannya” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung invers matriks 3×3 dengan adjugat dan determinan.
+- **Cakupan:** A⁻¹ = (1/det A) adj(A) dan penggunaannya untuk ordo tiga.
+- **Kedalaman:** Penerapan pada contoh 3×3 yang sama dengan Bab 8 Subbab B, lalu pemeriksaan hasil.
+- **Istilah dan definisi:** Rumus adjugat untuk invers menyatakan bahwa A⁻¹ sama dengan adjugat dibagi determinan.
+- **Notasi:** A⁻¹ = adj(A) / det(A).
+- **Persamaan atau metode:** Hitung det(A) = 3, hitung adj(A) dari kofaktor, lalu kalikan dengan 1/3.
+- **Asumsi dan batas:** Determinan harus tak nol; untuk ordo besar, rumus ini tidak dipakai sebagai metode komputasi.
+- **Contoh penerapan:** Untuk A = [1 2 0; 0 1 1; 1 0 1]: adj(A) = [1 −2 2; 1 1 −1; −1 2 1], sehingga A⁻¹ = (1/3)[1 −2 2; 1 1 −1; −1 2 1].
+- **Kesalahan umum:** Menulis adj(A) sebagai matriks kofaktor tanpa transpos, sehingga invers yang dihasilkan salah.
+- **Keterkaitan:** Subbab A di bab ini untuk rumus 2×2. Bab 8 buku ini, Subbab B untuk invers 3×3 dengan eliminasi.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Aturan Cramer dan batas kegunaannya</strong></summary>
+<summary><strong>C. Determinan nol dan keberadaan invers</strong></summary>
 
-**Brief:** Susun alur metode untuk “Aturan Cramer dan batas kegunaannya”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa matriks persegi tidak memiliki invers jika determinannya nol.
+- **Cakupan:** Implikasi det(A) = 0 terhadap keberadaan invers melalui sifat determinan hasil kali.
+- **Kedalaman:** Argumen ringkas memakai det(AB) = det(A)det(B) dari Bab 11 Subbab C.
+- **Istilah dan definisi:** Identitas adjugat adalah pernyataan A adj(A) = det(A) I untuk matriks persegi.
+- **Notasi:** det(A)·det(A⁻¹) = det(I) = 1 jika A⁻¹ ada.
+- **Persamaan atau metode:** Jika A memiliki invers dan det(A) = 0, maka det(A)det(A⁻¹) = 0, padahal det(I) = 1; kontradiksi.
+- **Asumsi dan batas:** Argumen memakai sifat det(AB) = det(A)det(B) dari Bab 11.
+- **Contoh penerapan:** A = [1 2; 2 4] memiliki det 0; jika A⁻¹ ada, maka 0 · det(A⁻¹) = 1, yang mustahil.
+- **Kesalahan umum:** Menggunakan rumus invers saat determinan nol, sehingga terjadi pembagian dengan nol.
+- **Keterkaitan:** Bab 11 buku ini, Subbab C untuk determinan hasil kali. Bab 9 buku ini, Subbab C untuk rank dan invers.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aturan Cramer dan batas kegunaannya</strong></summary>
+<summary><strong>D. Pemeriksaan invers dengan adjugat</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Aturan Cramer dan batas kegunaannya” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa hasil invers dengan A adj(A) = det(A) I pada matriks 3×3.
+- **Cakupan:** Verifikasi cepat invers dengan satu hasil kali dan konsistensi determinan.
+- **Kedalaman:** Pemeriksaan satu baris dan satu kolom sebagai uji cepat.
+- **Istilah dan definisi:** Uji cepat adalah pemeriksaan sebagian entri yang cukup untuk mendeteksi kesalahan umum.
+- **Notasi:** A adj(A) = det(A) I menjadi acuan uji.
+- **Persamaan atau metode:** Kalikan satu baris A dengan satu kolom adj(A); hasil pada posisi diagonal harus det(A) dan hasil di luar diagonal harus nol.
+- **Asumsi dan batas:** Uji cepat tidak menggantikan pemeriksaan penuh; uji ini hanya mendeteksi kesalahan umum.
+- **Contoh penerapan:** Untuk A = [1 2 0; 0 1 1; 1 0 1], baris 1 A kali kolom 1 adj(A), yaitu [1; 1; −1], menghasilkan 1 + 2 + 0 = 3 = det(A).
+- **Kesalahan umum:** Mengalikan baris A dengan baris adj(A), bukan kolom, sehingga hasil uji tidak sesuai.
+- **Keterkaitan:** Subbab B di bab ini untuk adjugat. Bab 8 buku ini, Subbab C untuk pemeriksaan perkalian balik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aturan Cramer dan batas kegunaannya</strong></summary>
+<summary><strong>E. Kasus batas: invers matriks segitiga atas 2×2</strong></summary>
 
-**Brief:** Uji “Aturan Cramer dan batas kegunaannya” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan invers matriks segitiga atas 2×2 dan mengenali syarat diagonal tak nol.
+- **Cakupan:** Rumus invers segitiga atas 2×2 dan kegagalan invers ketika salah satu entri diagonal bernilai nol.
+- **Kedalaman:** Satu contoh yang memiliki invers dan satu contoh yang tidak memilikinya.
+- **Istilah dan definisi:** Matriks segitiga atas memiliki entri nol di bawah diagonal utama.
+- **Notasi:** [a b; 0 d]⁻¹ = (1/(ad)) [d −b; 0 a] untuk ad ≠ 0.
+- **Persamaan atau metode:** Terapkan rumus 2×2 dengan c = 0; syaratnya det = ad ≠ 0.
+- **Asumsi dan batas:** Entri matriks dibatasi pada bilangan real, sehingga determinan dan hasil kali selalu bernilai real.
+- **Contoh penerapan:** [2 3; 0 4]⁻¹ = [1/2 −3/8; 0 1/4], sedangkan [2 3; 0 0] tidak memiliki invers karena det = 0.
+- **Kesalahan umum:** Menulis invers segitiga atas dengan mengubah posisi b dan c tanpa memeriksa determinan.
+- **Keterkaitan:** Bab 7 buku ini, Subbab D untuk invers matriks segitiga. Bab 10 buku ini, Subbab E untuk determinan segitiga.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 14: Matriks sebagai representasi sistem linear</strong></summary>
+<summary><strong>Bab 14: Aturan Cramer untuk sistem linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks sebagai representasi sistem linear” sebagai keterampilan terukur: pembaca harus menyelesaikan atau mengklasifikasikan “Matriks sebagai representasi sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Fokus bab:** Penyelesaian sistem persegi dengan determinan koefisien tak nol memakai aturan Cramer.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan atau mengklasifikasikan “Matriks sebagai representasi sistem linear” melalui substitusi/eliminasi serta memeriksa solusi pada semua kendala awal.
+**Capaian bab:** Pembaca dapat menerapkan aturan Cramer untuk sistem dua dan tiga variabel, dan membandingkan hasilnya dengan eliminasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Matriks sebagai representasi sistem linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sistem persegi dengan determinan koefisien tak nol. Sistem dengan determinan nol dan parameter dibahas di Buku 05 Bab 10 sampai Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Matriks sebagai representasi sistem linear</strong></summary>
+<summary><strong>A. Aturan Cramer untuk sistem 2×2</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Matriks sebagai representasi sistem linear” dalam Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem dua persamaan dua variabel dengan aturan Cramer.
+- **Cakupan:** Determinan koefisien, determinan pengganti kolom, dan rumus x = Dx/D serta y = Dy/D.
+- **Kedalaman:** Penerapan pada sistem 2×2 dan pemeriksaan hasil dengan substitusi.
+- **Istilah dan definisi:** Determinan utama D adalah determinan matriks koefisien; Dx adalah determinan saat kolom pertama diganti konstanta.
+- **Notasi:** x = Dx/D dan y = Dy/D dengan D = det(A).
+- **Persamaan atau metode:** Hitung D, lalu ganti kolom pertama dengan b untuk memperoleh Dx dan kolom kedua dengan b untuk memperoleh Dy.
+- **Asumsi dan batas:** D ≠ 0; sistem persegi dengan koefisien real.
+- **Contoh penerapan:** 2x + y = 5 dan x + y = 3: D = 1, Dx = 2, Dy = 1, sehingga x = 2 dan y = 1.
+- **Kesalahan umum:** Mengganti kolom yang salah pada Dx atau Dy sehingga pembilang tertukar.
+- **Keterkaitan:** Bab 7 buku ini, Subbab D untuk invers sebagai alternatif. Buku 05 Bab 2 untuk substitusi pada sistem serupa.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Matriks sebagai representasi sistem linear</strong></summary>
+<summary><strong>B. Aturan Cramer untuk sistem 3×3</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks sebagai representasi sistem linear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyelesaikan sistem tiga persamaan dengan aturan Cramer dan determinan ordo tiga.
+- **Cakupan:** Tiga determinan pengganti kolom dan penerapan Sarrus untuk setiap determinan.
+- **Kedalaman:** Penyelesaian satu sistem 3×3 lengkap dengan pemeriksaan.
+- **Istilah dan definisi:** Determinan pengganti kolom ke-k adalah determinan matriks A dengan kolom ke-k diganti vektor konstanta b.
+- **Notasi:** xₖ = Dₖ / D untuk k = 1, 2, 3.
+- **Persamaan atau metode:** Hitung D, lalu tiga determinan pengganti; bagi masing-masing dengan D.
+- **Asumsi dan batas:** Determinan koefisien D harus tidak nol agar pembagian dengan D terdefinisi.
+- **Contoh penerapan:** Untuk A = [1 2 0; 0 1 1; 1 0 1] dan b = [4; 3; 3]: D = 3, D₁ = 4, D₂ = 4, D₃ = 5, sehingga x = 4/3, y = 4/3, z = 5/3.
+- **Kesalahan umum:** Membagi determinan pengganti dengan determinan yang salah, misalnya D₁ dibagi D₂.
+- **Keterkaitan:** Subbab A di bab ini untuk pola Cramer. Bab 10 buku ini, Subbab C untuk Sarrus pada ordo tiga.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Matriks sebagai representasi sistem linear</strong></summary>
+<summary><strong>C. Aturan Cramer dan determinan koefisien nol</strong></summary>
 
-**Brief:** Susun alur metode untuk “Matriks sebagai representasi sistem linear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan kapan aturan Cramer tidak dapat dipakai dan memeriksa jenis solusinya.
+- **Cakupan:** D = 0 sebagai syarat yang menghalangi pemakaian Cramer; perbedaan kasus tanpa solusi dan tak hingga solusi.
+- **Kedalaman:** Dua sistem dengan D = 0: satu tanpa solusi, satu dengan tak hingga solusi.
+- **Istilah dan definisi:** Kasus D = 0 adalah sistem persegi dengan determinan koefisien nol, yang dapat tidak memiliki solusi atau memiliki tak hingga solusi.
+- **Notasi:** D = 0 menyatakan determinan koefisien nol.
+- **Persamaan atau metode:** Periksa rank koefisien dan rank augmentasi seperti pada Buku 05 Bab 10; aturan Cramer tidak memberi solusi tunggal.
+- **Asumsi dan batas:** Aturan Cramer hanya berlaku untuk D ≠ 0.
+- **Contoh penerapan:** x + y = 2 dan 2x + 2y = 5 memiliki D = 0 dan tidak konsisten; x + y = 2 dan 2x + 2y = 4 memiliki tak hingga solusi.
+- **Kesalahan umum:** Membagi dengan D = 0 dan menyatakan hasilnya sebagai solusi tunggal.
+- **Keterkaitan:** Subbab A di bab ini untuk syarat D ≠ 0. Buku 05 Bab 10 Subbab C untuk kriteria konsistensi sistem.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Matriks sebagai representasi sistem linear</strong></summary>
+<summary><strong>D. Aturan Cramer dan rumus invers sistem</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Matriks sebagai representasi sistem linear” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghubungkan aturan Cramer dengan rumus x = A⁻¹b untuk sistem persegi.
+- **Cakupan:** Kesetaraan Dₖ/D dan entri adj(A)b / det(A) melalui adjugat.
+- **Kedalaman:** Penurunan singkat dari x = adj(A)b / det(A).
+- **Istilah dan definisi:** Aturan Cramer dan rumus invers memberi solusi yang sama bila D ≠ 0.
+- **Notasi:** x = adj(A)b / det(A).
+- **Persamaan atau metode:** Hitung adj(A)b, lalu bagi setiap entrinya dengan det(A); hasil ini sama dengan Dₖ/D.
+- **Asumsi dan batas:** Determinan koefisien D harus tidak nol agar pembagian dengan D terdefinisi.
+- **Contoh penerapan:** A = [2 1; 1 1], b = [5; 3]: adj(A) = [1 −1; −1 2], adj(A)b = [2; 1], det = 1, sehingga x = 2 dan y = 1.
+- **Kesalahan umum:** Mengalikan b dengan adj(A) dari kiri, sehingga ordo tidak cocok.
+- **Keterkaitan:** Bab 13 buku ini, Subbab B untuk adjugat. Bab 7 buku ini, Subbab D untuk x = A⁻¹b.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Matriks sebagai representasi sistem linear</strong></summary>
+<summary><strong>E. Kasus batas: koefisien berkelipatan pada Cramer</strong></summary>
 
-**Brief:** Uji “Matriks sebagai representasi sistem linear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali sistem persegi yang tampak dapat diselesaikan dengan Cramer, tetapi determinan koefisiennya nol.
+- **Cakupan:** Koefisien berkelipatan membuat D nol dan membatasi pemakaian Cramer.
+- **Kedalaman:** Pemeriksaan satu sistem 2×2 yang koefisiennya berkelipatan.
+- **Istilah dan definisi:** Koefisien berkelipatan adalah baris koefisien yang salah satunya merupakan kelipatan baris lain.
+- **Notasi:** D = 0 untuk sistem dengan koefisien berkelipatan.
+- **Persamaan atau metode:** Hitung D terlebih dulu; jika nol, hentikan penerapan Cramer dan gunakan metode eliminasi pada Buku 05.
+- **Asumsi dan batas:** Sistem hanya dipertimbangkan jika jumlah persamaan sama dengan jumlah variabel, sehingga matriks koefisien berbentuk persegi.
+- **Contoh penerapan:** 2x + 4y = 6 dan x + 2y = 3 memiliki D = 0 dan kedua persamaan identik, sehingga solusinya tak hingga.
+- **Kesalahan umum:** Menghitung Dx dan Dy tanpa memeriksa D lebih dahulu.
+- **Keterkaitan:** Subbab C di bab ini untuk kasus D nol. Buku 05 Bab 3 Subbab E untuk eliminasi dengan kelipatan persamaan.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 15: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
+<summary><strong>Bab 15: Studi kasus model matriks dan pemeriksaan hasil</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aplikasi matriks dan audit kesalahan komputasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Aplikasi matriks dan audit kesalahan komputasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Pemodelan dengan matriks dan vektor kolom untuk data sederhana, dengan pemeriksaan ordo, invers, dan residu.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Aplikasi matriks dan audit kesalahan komputasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menyusun model matriks dari data kecil, memilih metode penyelesaian yang sesuai, dan memeriksa hasil dengan perkalian balik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aplikasi matriks dan audit kesalahan komputasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada operasi matriks, determinan, invers, dan sistem linear; nilai eigen serta teori ruang vektor abstrak tidak dibuktikan penuh di sini. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Model dengan dua atau tiga variabel dan data kecil. Analisis numerik untuk data besar dan matriks jarang tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
+<summary><strong>A. Model harga dengan dua transaksi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Aplikasi matriks dan audit kesalahan komputasi” pada Matriks dan Determinan.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun model harga dua produk dengan matriks dan memeriksa total belanja.
+- **Cakupan:** Matriks jumlah barang dikali vektor harga untuk dua transaksi, dan penyelesaian harga satuan.
+- **Kedalaman:** Pemodelan dengan dua transaksi dan pemeriksaan total.
+- **Istilah dan definisi:** Vektor harga adalah vektor kolom yang berisi harga satuan setiap produk.
+- **Notasi:** Q adalah matriks jumlah barang, p vektor harga, dan t vektor total belanja.
+- **Persamaan atau metode:** Susun Qp = t, lalu selesaikan p dengan invers Q atau aturan Cramer bila det(Q) ≠ 0.
+- **Asumsi dan batas:** Harga satuan tetap dan bernilai positif; data jumlah barang dianggap cukup untuk model.
+- **Contoh penerapan:** Q = [2 1; 1 3] dan t = [20000; 30000] memberi det(Q) = 5 dan p = [6000; 8000].
+- **Kesalahan umum:** Menukar urutan baris dan kolom sehingga harga tertukar dengan total.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk invers 2×2. Buku 05 Bab 14 Subbab D untuk model harga dua produk.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
+<summary><strong>B. Model konversi antar satuan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aplikasi matriks dan audit kesalahan komputasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membaca matriks koefisien sebagai pemetaan dari satuan awal ke satuan baru dan membalikkan pemetaan itu.
+- **Cakupan:** Matriks konversi dua satuan, pembalikan dengan invers, dan pemeriksaan satuan.
+- **Kedalaman:** Konversi dua besaran sederhana dengan invers matriks diagonal 2×2.
+- **Istilah dan definisi:** Matriks konversi adalah matriks yang mengubah vektor ukuran dari satu satuan ke satuan lain.
+- **Notasi:** u = Mx menyatakan konversi dari x ke u; x = M⁻¹u menyatakan pembalikannya.
+- **Persamaan atau metode:** Hitung M⁻¹ dengan rumus invers untuk matriks diagonal, lalu kalikan dengan vektor hasil.
+- **Asumsi dan batas:** Konversi bersifat linear dan dapat dibalik.
+- **Contoh penerapan:** M = [2 0; 0 3] mengubah (x, y) menjadi (2x, 3y); M⁻¹ = [1/2 0; 0 1/3], sehingga (4, 6) menjadi (2, 2).
+- **Kesalahan umum:** Membalik konversi dengan mengalikan M, bukan M⁻¹.
+- **Keterkaitan:** Subbab A di bab ini untuk invers sebagai pembalikan. Bab 7 buku ini, Subbab A untuk definisi invers.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
+<summary><strong>C. Model jaringan dengan matriks ketetanggaan</strong></summary>
 
-**Brief:** Susun alur metode untuk “Aplikasi matriks dan audit kesalahan komputasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan matriks untuk menghitung jumlah jalur dua langkah dalam jaringan kecil.
+- **Cakupan:** Matriks ketetanggaan, hasil kali dengan dirinya sendiri, dan pemeriksaan jumlah jalur.
+- **Kedalaman:** Matriks ketetanggaan tiga titik dan kuadratnya untuk jalur dua langkah.
+- **Istilah dan definisi:** Matriks ketetanggaan adalah matriks yang entri (i, j) menyatakan banyak sisi langsung dari titik i ke titik j.
+- **Notasi:** A menyatakan matriks ketetanggaan; (A²)ᵢⱼ menyatakan banyak jalur dua langkah dari i ke j.
+- **Persamaan atau metode:** Hitung A², lalu baca entri sesuai pasangan titik yang diminati.
+- **Asumsi dan batas:** Jaringan berarah sederhana dengan jumlah sisi berhingga.
+- **Contoh penerapan:** A = [0 1 1; 0 0 1; 0 0 0] memberi A² = [0 0 1; 0 0 0; 0 0 0], sehingga hanya ada satu jalur dua langkah dari titik 1 ke titik 3.
+- **Kesalahan umum:** Menganggap A² menghitung sisi langsung, padahal entrinya menghitung jalur dua langkah.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk perkalian matriks. Bab 4 buku ini, Subbab A untuk transpos sebagai arah balik.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
+<summary><strong>D. Pemeriksaan solusi dengan residu</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Aplikasi matriks dan audit kesalahan komputasi” dalam Matriks dan Determinan; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa solusi model matriks dengan residu dan perkalian balik.
+- **Cakupan:** Residu r = b − Ax, syarat r = 0, dan penilaian kewajaran hasil dalam konteks model.
+- **Kedalaman:** Pemeriksaan residu pada sistem 2×2 dengan kandidat solusi yang salah.
+- **Istilah dan definisi:** Residu adalah selisih vektor konstanta dengan hasil kali A dan solusi kandidat.
+- **Notasi:** r = b − Ax menyatakan residu.
+- **Persamaan atau metode:** Hitung Ax, lalu kurangkan dari b; jika r = 0, solusi memenuhi seluruh persamaan.
+- **Asumsi dan batas:** Berlaku untuk sistem linear yang dituliskan sebagai Ax = b.
+- **Contoh penerapan:** A = [2 1; 1 3], b = [5; 7], kandidat x = (2, 1): Ax = (5, 5) dan r = (0, 2) ≠ 0, sehingga kandidat ditolak.
+- **Kesalahan umum:** Memeriksa hanya satu baris residu lalu menyatakan solusi benar.
+- **Keterkaitan:** Subbab D di bab ini untuk pemeriksaan. Buku 05 Bab 15 Subbab A untuk pemeriksaan solusi pada semua persamaan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aplikasi matriks dan audit kesalahan komputasi</strong></summary>
+<summary><strong>E. Kasus batas: model tanpa invers</strong></summary>
 
-**Brief:** Uji “Aplikasi matriks dan audit kesalahan komputasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan langkah yang tepat ketika model matriks tidak dapat dibalik.
+- **Cakupan:** Matriks singular dalam model, pemeriksaan rank, dan pembatasan hasil.
+- **Kedalaman:** Contoh model dengan dua persamaan yang bergantung linear dan perbaikan koefisien dari konteks.
+- **Istilah dan definisi:** Data tambahan adalah informasi yang menambah persamaan bebas sehingga rank model naik.
+- **Notasi:** rank(A) < n menandai model yang tidak memiliki invers.
+- **Persamaan atau metode:** Periksa rank; jika kurang dari n, periksa kembali sumber data untuk memperoleh persamaan yang bebas linear, lalu hitung ulang rank.
+- **Asumsi dan batas:** Persamaan tambahan berasal dari konteks dan tidak bertentangan dengan model.
+- **Contoh penerapan:** A = [1 2; 2 4] tidak memiliki invers; jika konteks memberi koefisien baru A′ = [1 2; 2 5], maka det(A′) = 1 ≠ 0 sehingga invers ada.
+- **Kesalahan umum:** Memakai invers semu pada model yang sebenarnya tidak memiliki invers.
+- **Keterkaitan:** Subbab D di bab ini untuk pemeriksaan. Bab 9 buku ini, Subbab C untuk rank matriks persegi.
 
 </details>
 
@@ -8046,711 +8800,1466 @@
 </details>
 
 ---
+
 
 <details>
 <summary><strong>Buku 07: Ruang Vektor dan Transformasi Linear: Struktur dan Representasi</strong></summary>
 
-**Fokus:** Ruang Vektor dan Transformasi Linear — Ruang vektor atas medan, subruang, kombinasi linear, basis, dimensi, ruang fundamental, hasil kali dalam dasar, pemetaan linear, dan isomorfisme berdimensi hingga.
+**Fokus:** Ruang vektor atas bilangan real, subruang, kombinasi linear, kebebasan linear, basis, dimensi, koordinat, ruang null, ruang kolom, ruang baris, serta transformasi linear dengan representasi matriks.
 
-**Level:** Menengah hingga lanjut
+**Level:** Menengah
 
-**Prasyarat:** Sistem linear dan operasi matriks dasar. Kombinasi linear diperkenalkan pada awal buku sebelum digunakan sebagai prasyarat internal bab berikutnya.
+**Posisi dalam seri:** Buku ketujuh cabang Aljabar. Buku ini bergantung pada Buku 05 (kombinasi linear, sistem homogen, dan solusi umum) dan Buku 06 (operasi matriks, invers, rank, dan determinan). Buku ini menjadi prasyarat langsung bagi Buku 08 (nilai eigen dan diagonalisasi), Buku 18 (aljabar multilinear dan tensor, termasuk ruang dual dasar), dan Buku 19 (aljabar Lie).
 
-**Tujuan buku:** Membangun pemahaman struktural tentang ruang vektor dan transformasi linear berdimensi hingga.
+**Prasyarat:** Kombinasi linear, sistem homogen, dan solusi umum dari Buku 05 (terutama Bab 5, Bab 9, dan Bab 11); operasi matriks, rank, dan invers dari Buku 06 (Bab 1 sampai Bab 9); determinan dari Buku 06 Bab 10 untuk memeriksa kebebasan linear pada ordo tiga.
 
-**Cakupan:** Ruang vektor atas medan, subruang, kombinasi linear, basis, dimensi, ruang fundamental, hasil kali dalam dasar, pemetaan linear, dan isomorfisme berdimensi hingga.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 9 merupakan jalur inti ruang vektor: struktur, subruang, kebebasan linear, basis, dimensi, dan koordinat. Bab 10 sampai Bab 12 menghubungkan ruang null, ruang kolom, dan rank. Bab 13 sampai Bab 15 membahas transformasi linear dan representasi matriks.
 
-**Batas cakupan:** Nilai eigen dan diagonalisasi menjadi fokus Buku 08; teori modul abstrak menjadi fokus Buku 15.
+**Tujuan buku:** Membangun pemahaman struktur ruang vektor serta kemampuan menentukan basis, dimensi, dan representasi transformasi linear dalam bentuk matriks.
 
-**Hasil belajar:** Memeriksa aksioma ruang vektor dan uji subruang; menentukan rentang, kebebasan, basis, dan dimensi; menghitung kernel, citra, rank, dan nullity; membangun matriks representasi dan perubahan basis.
+**Cakupan:** Vektor di R^n; aksioma ruang vektor; contoh ruang matriks, polinomial, dan fungsi; subruang dan uji subruang; kombinasi linear dan rentang; kebebasan linear; basis dan dimensi; koordinat dan matriks transisi; ruang null, ruang kolom, ruang baris, dan teorema rank-nullitas; transformasi linear, kernel, citra, injektivitas, dan surjektivitas; matriks representasi dan perubahan basis.
 
-**Pola evaluasi:** Nilai pembuktian subruang, analisis bebas linear, penentuan basis/dimensi, dan perhitungan kernel/citra.
+**Batas cakupan:** Tidak membahas ruang hasil kali dalam, proyeksi ortogonal, dan proses Gram-Schmidt secara mendalam; nilai eigen dan diagonalisasi (Buku 08); ruang berdimensi tak hingga; serta ruang vektor atas medan selain bilangan real.
 
+**Hasil belajar:** Menentukan apakah himpunan vektor bebas linear, merentang, atau membentuk basis; menghitung dimensi, koordinat, serta basis ruang null, ruang kolom, dan ruang baris; memeriksa linearitas transformasi; menyusun matriks representasi dan matriks transisi.
+
+**Pola evaluasi:** Periksa syarat ruang atau subruang sebelum menghitung, nyatakan basis dengan alasan kebebasan linear dan rentang, lalu verifikasi koordinat atau representasi dengan mengembalikannya ke vektor asal.
+
 <details>
-<summary><strong>Bab 1: Ruang vektor dan medan skalar</strong></summary>
+<summary><strong>Bab 1: Vektor di R^n dan operasi dasar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang vektor dan medan skalar” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang vektor dan medan skalar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Vektor di R^n sebagai tupel bilangan real, notasi komponen, operasi penjumlahan dan perkalian skalar, serta norma Euklides.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang vektor dan medan skalar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menghitung penjumlahan, perkalian skalar, dan norma vektor di R^n, serta membedakan kesamaan vektor dari kemiripan komponen.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ruang vektor dan medan skalar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Operasi vektor pada R^n dengan norma Euklides. Ruang vektor abstrak dibahas di Bab 2.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ruang vektor dan medan skalar</strong></summary>
+<summary><strong>A. Vektor di R^n sebagai tupel</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Ruang vektor dan medan skalar” dalam Ruang Vektor dan Transformasi Linear.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan vektor di R^n sebagai tupel bilangan real dan membaca komponennya.
+- **Cakupan:** Notasi R^n, komponen vektor, dan kesamaan dua vektor.
+- **Kedalaman:** Pengenalan vektor di R², R³, dan R^n dengan contoh konkret.
+- **Istilah dan definisi:** Vektor di R^n adalah susunan terurut n bilangan real yang dapat ditulis sebagai kolom atau baris.
+- **Notasi:** R^n menyatakan himpunan semua vektor berkomponen n bilangan real; v = (v₁, v₂, ⋯, vₙ).
+- **Persamaan atau metode:** Dua vektor sama jika ordonya sama dan setiap komponen pada posisi yang sama bernilai sama.
+- **Asumsi dan batas:** Komponen bernilai real dan n adalah bilangan asli. Vektor kompleks tidak dibahas.
+- **Contoh penerapan:** v = (3, −1) di R² dan w = (1, 0, 4) di R³; (3, −1) ≠ (−1, 3).
+- **Kesalahan umum:** Menganggap (1, 2) dan (2, 1) sama karena memuat bilangan yang sama.
+- **Keterkaitan:** Buku 06 Bab 1 Subbab B untuk vektor kolom dan baris. Subbab B di bab ini untuk operasi vektor.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ruang vektor dan medan skalar</strong></summary>
+<summary><strong>B. Penjumlahan dan perkalian skalar pada R^n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang vektor dan medan skalar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjumlahkan vektor dan mengalikannya dengan skalar komponen demi komponen.
+- **Cakupan:** Definisi u + v dan cv, serta makna geometris penjumlahan pada R².
+- **Kedalaman:** Penghitungan pada R² dan R³ dengan skalar bulat dan negatif.
+- **Istilah dan definisi:** Penjumlahan vektor adalah penjumlahan komponen pada posisi yang sama; perkalian skalar mengalikan setiap komponen dengan skalar yang sama.
+- **Notasi:** (u + v)ᵢ = uᵢ + vᵢ dan (cv)ᵢ = c·vᵢ untuk setiap komponen ke-i.
+- **Persamaan atau metode:** Samakan ordo vektor, lalu hitung setiap komponen secara terpisah.
+- **Asumsi dan batas:** Operasi hanya didefinisikan untuk vektor di R^n yang sama.
+- **Contoh penerapan:** (1, 2) + (3, −5) = (4, −3) dan −2(1, 2) = (−2, −4).
+- **Kesalahan umum:** Menjumlahkan vektor berdimensi berbeda, misalnya (1, 2) dan (1, 2, 3).
+- **Keterkaitan:** Subbab A di bab ini untuk notasi. Bab 5 buku ini, Subbab A untuk kombinasi linear vektor.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Ruang vektor dan medan skalar</strong></summary>
+<summary><strong>C. Sifat-sifat operasi vektor</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ruang vektor dan medan skalar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan sifat komutatif, asosiatif, dan distributif serta keberadaan vektor nol dan invers aditif.
+- **Cakupan:** Sifat dasar penjumlahan dan perkalian skalar pada R^n, termasuk pengelompokan kombinasi vektor.
+- **Kedalaman:** Pembuktian sifat dari komponen dan penerapannya pada kombinasi vektor sederhana.
+- **Istilah dan definisi:** Vektor nol di R^n adalah (0, 0, ⋯, 0), dan invers aditif −v adalah vektor dengan setiap komponen bertanda berlawanan dari v.
+- **Notasi:** 0 menyatakan vektor nol; −v = (−1)v.
+- **Persamaan atau metode:** Buktikan sifat dengan komponen: (u + v)ᵢ = uᵢ + vᵢ = vᵢ + uᵢ = (v + u)ᵢ.
+- **Asumsi dan batas:** Skalar bernilai real dan vektor berada di R^n.
+- **Contoh penerapan:** c(u + v) = cu + cv; untuk c = 2, u = (1, 0), dan v = (0, 3), kedua ruas bernilai (2, 6).
+- **Kesalahan umum:** Menganggap c(u + v) = cu + v, sehingga lupa mengalikan v dengan c.
+- **Keterkaitan:** Subbab B di bab ini untuk operasi dasar. Buku 06 Bab 2 Subbab D untuk sifat yang sama pada matriks.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ruang vektor dan medan skalar</strong></summary>
+<summary><strong>D. Norma Euklides dan jarak vektor</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Ruang vektor dan medan skalar” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung panjang vektor di R^n dengan norma Euklides dan jarak antara dua vektor.
+- **Cakupan:** Norma ‖v‖ = √(v₁² + ⋯ + vₙ²) dan jarak ‖u − v‖ antara dua titik.
+- **Kedalaman:** Penghitungan pada R² dan R³ dengan contoh bilangan bulat.
+- **Istilah dan definisi:** Norma Euklides adalah akar nonnegatif dari jumlah kuadrat komponen vektor.
+- **Notasi:** ‖v‖ menyatakan panjang vektor v; ‖u − v‖ menyatakan jarak antara u dan v.
+- **Persamaan atau metode:** Kuadratkan setiap komponen, jumlahkan, lalu ambil akar nonnegatifnya.
+- **Asumsi dan batas:** Norma Euklides adalah satu pilihan norma; norma lain tidak dibahas.
+- **Contoh penerapan:** ‖(3, −4)‖ = √(9 + 16) = 5, dan jarak antara (1, 1) dan (4, 5) adalah √(9 + 16) = 5.
+- **Kesalahan umum:** Menjumlahkan komponen tanpa mengkuadratkannya sebelum mengambil akar.
+- **Keterkaitan:** Subbab B di bab ini untuk operasi vektor. Buku 06 Bab 4 Subbab A untuk transpos dan bentuk kolom vektor.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ruang vektor dan medan skalar</strong></summary>
+<summary><strong>E. Kasus batas: vektor nol dan dimensi tidak cocok</strong></summary>
 
-**Brief:** Uji “Ruang vektor dan medan skalar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali vektor nol dan kasus dimensi yang tidak cocok pada operasi vektor.
+- **Cakupan:** Norma vektor nol dan syarat operasi vektor hanya pada ruang yang sama.
+- **Kedalaman:** Pemeriksaan kasus khusus pada R¹, yaitu bilangan real sebagai vektor berkomponen satu.
+- **Istilah dan definisi:** Vektor nol adalah vektor yang seluruh komponennya bernilai nol.
+- **Notasi:** ‖0‖ = 0 untuk vektor nol di R^n.
+- **Persamaan atau metode:** Periksa dimensi sebelum operasi; untuk vektor nol, norma dihitung dari komponen nol.
+- **Asumsi dan batas:** Bilangan asli n tidak nol dalam definisi R^n.
+- **Contoh penerapan:** Di R¹, (5) + (−5) = (0), dan ‖(0, 0, 0)‖ = 0.
+- **Kesalahan umum:** Menganggap bilangan nol sebagai vektor nol di R^n tanpa menuliskan dimensinya.
+- **Keterkaitan:** Subbab C di bab ini untuk vektor nol. Bab 2 buku ini, Subbab B untuk aksioma elemen netral penjumlahan.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
+<summary><strong>Bab 2: Definisi ruang vektor dan aksioma</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Aksioma ruang vektor melalui contoh dan kontra contoh” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Aksioma ruang vektor melalui contoh dan kontra contoh” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Definisi ruang vektor atas bilangan real melalui himpunan, dua operasi, dan delapan aksioma.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Aksioma ruang vektor melalui contoh dan kontra contoh” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat memeriksa aksioma ruang vektor pada himpunan yang diberikan dan menurunkan sifat dasar dari aksioma tersebut.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Aksioma ruang vektor melalui contoh dan kontra contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ruang vektor atas bilangan real. Ruang atas medan lain dibahas di Buku 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
+<summary><strong>A. Definisi ruang vektor atas bilangan real</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Aksioma ruang vektor melalui contoh dan kontra contoh” pada Ruang Vektor dan Transformasi Linear.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan definisi ruang vektor atas bilangan real melalui himpunan, operasi, dan aksioma.
+- **Cakupan:** Himpunan V dengan penjumlahan dan perkalian skalar yang tertutup dan memenuhi aksioma.
+- **Kedalaman:** Pengenalan aksioma dan penerapannya pada R^n sebagai contoh standar.
+- **Istilah dan definisi:** Ruang vektor atas R adalah himpunan V dengan dua operasi yang memenuhi delapan aksioma ruang vektor.
+- **Notasi:** (V, +, ·) menyatakan ruang vektor; u, v, w ∈ V dan c, d ∈ R.
+- **Persamaan atau metode:** Periksa tertutup terhadap penjumlahan dan perkalian skalar, lalu periksa delapan aksioma.
+- **Asumsi dan batas:** Skalar diambil dari R; medan lain dibahas di Buku 14.
+- **Contoh penerapan:** R² dengan operasi komponen adalah ruang vektor atas R.
+- **Kesalahan umum:** Menganggap setiap himpunan yang memiliki dua operasi sebagai ruang vektor tanpa memeriksa aksioma.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk sifat operasi pada R^n. Buku 14 untuk ruang vektor atas medan lain.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
+<summary><strong>B. Aksioma penjumlahan vektor</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Aksioma ruang vektor melalui contoh dan kontra contoh” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa aksioma penjumlahan: komutatif, asosiatif, elemen nol, dan invers aditif.
+- **Cakupan:** Empat aksioma penjumlahan dalam definisi ruang vektor.
+- **Kedalaman:** Pemeriksaan aksioma pada R² dan pada himpunan contoh yang gagal.
+- **Istilah dan definisi:** Aksioma penjumlahan menyatakan bahwa (V, +) adalah grup abelian, yaitu asosiatif, komutatif, memiliki elemen nol, dan setiap elemen memiliki invers.
+- **Notasi:** u + v = v + u; (u + v) + w = u + (v + w); v + 0 = v; v + (−v) = 0.
+- **Persamaan atau metode:** Periksa setiap aksioma secara terpisah dengan elemen generik, bukan dengan contoh tertentu.
+- **Asumsi dan batas:** Aksioma diperiksa untuk seluruh elemen himpunan, bukan hanya untuk beberapa contoh.
+- **Contoh penerapan:** Pada R², (1, 2) + (0, 0) = (1, 2) dan (1, 2) + (−1, −2) = (0, 0).
+- **Kesalahan umum:** Memeriksa aksioma dengan satu contoh lalu menyatakannya berlaku untuk semua elemen.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk sifat operasi R^n. Buku 11 untuk konsep grup abelian secara formal.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
+<summary><strong>C. Aksioma perkalian skalar</strong></summary>
 
-**Brief:** Susun alur metode untuk “Aksioma ruang vektor melalui contoh dan kontra contoh”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa empat aksioma perkalian skalar: kompatibilitas, identitas, dan dua hukum distributif.
+- **Cakupan:** Aksioma c(dv) = (cd)v, 1v = v, (c + d)v = cv + dv, dan c(u + v) = cu + cv.
+- **Kedalaman:** Pembuktian pada R^n dan penerapannya pada contoh kecil.
+- **Istilah dan definisi:** Aksioma distributif menghubungkan perkalian skalar dengan penjumlahan vektor dan penjumlahan skalar.
+- **Notasi:** c, d ∈ R dan u, v ∈ V; cv menyatakan perkalian skalar c dengan vektor v.
+- **Persamaan atau metode:** Periksa setiap identitas dengan komponen atau dengan definisi operasi.
+- **Asumsi dan batas:** Skalar real dan operasi didefinisikan pada seluruh V.
+- **Contoh penerapan:** Pada R², 2((1, 0) + (0, 1)) = (2, 2) = 2(1, 0) + 2(0, 1).
+- **Kesalahan umum:** Menganggap 1v = v tidak perlu diperiksa karena terlihat jelas.
+- **Keterkaitan:** Subbab B di bab ini untuk penjumlahan. Bab 1 buku ini, Subbab C untuk sifat operasi R^n.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
+<summary><strong>D. Sifat turunan dari aksioma</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Aksioma ruang vektor melalui contoh dan kontra contoh” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa sifat yang diturunkan dari aksioma berlaku pada setiap ruang vektor.
+- **Cakupan:** Keunikan vektor nol, 0v = 0, (−1)v = −v, dan c0 = 0.
+- **Kedalaman:** Penurunan sifat dari aksioma dengan pembuktian singkat.
+- **Istilah dan definisi:** Sifat turunan adalah pernyataan yang dapat dibuktikan langsung dari aksioma tanpa menambah asumsi baru.
+- **Notasi:** 0v = 0 untuk setiap v ∈ V; c0 = 0 untuk setiap skalar c.
+- **Persamaan atau metode:** 0v = (0 + 0)v = 0v + 0v; kurangkan 0v dari kedua ruas untuk memperoleh 0v = 0.
+- **Asumsi dan batas:** Pembuktian memakai aksioma yang disebut di Subbab B dan C.
+- **Contoh penerapan:** Dari 0v = 0v + 0v, diperoleh 0v = 0 setelah mengurangkan 0v di kedua ruas.
+- **Kesalahan umum:** Menganggap 0v sama dengan skalar nol tanpa membuktikan bahwa hasilnya adalah vektor nol.
+- **Keterkaitan:** Subbab B dan C di bab ini untuk aksioma. Bab 1 buku ini, Subbab E untuk vektor nol di R^n.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Aksioma ruang vektor melalui contoh dan kontra contoh</strong></summary>
+<summary><strong>E. Kasus batas: himpunan yang gagal sebagai ruang vektor</strong></summary>
 
-**Brief:** Uji “Aksioma ruang vektor melalui contoh dan kontra contoh” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa himpunan dengan operasi tertentu gagal memenuhi aksioma ruang vektor.
+- **Cakupan:** Contoh gagal, yaitu himpunan bilangan real positif dengan penjumlahan dan perkalian skalar biasa.
+- **Kedalaman:** Pemeriksaan satu aksioma yang gagal, yaitu keberadaan elemen nol.
+- **Istilah dan definisi:** Himpunan bilangan real positif tidak memuat elemen nol sehingga aksioma elemen nol tidak terpenuhi.
+- **Notasi:** R⁺ menyatakan himpunan bilangan real positif.
+- **Persamaan atau metode:** Cari aksioma yang gagal dengan memeriksa tertutup terhadap operasi, elemen nol, dan invers.
+- **Asumsi dan batas:** Operasi penjumlahan dan perkalian skalar biasa pada R⁺ dengan skalar real.
+- **Contoh penerapan:** R⁺ tertutup terhadap penjumlahan, tetapi tidak memuat 0, dan perkalian dengan −1 mengeluarkan hasilnya dari R⁺.
+- **Kesalahan umum:** Menyimpulkan bahwa R⁺ adalah ruang vektor hanya karena tertutup terhadap penjumlahan.
+- **Keterkaitan:** Subbab D di bab ini untuk sifat turunan. Bab 4 buku ini, Subbab A untuk definisi subruang.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Subruang dan uji penutupan</strong></summary>
+<summary><strong>Bab 3: Contoh ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subruang dan uji penutupan” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Subruang dan uji penutupan” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Contoh ruang vektor standar: R^n, matriks berordo tetap, polinomial berderajat terbatas, dan fungsi real.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Subruang dan uji penutupan” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menunjukkan bahwa suatu himpunan contoh adalah ruang vektor dan mengenali himpunan yang bukan ruang vektor.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subruang dan uji penutupan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Contoh konkret dengan operasi standar. Dimensi setiap contoh dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subruang dan uji penutupan</strong></summary>
+<summary><strong>A. Ruang R^n sebagai contoh utama</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Subruang dan uji penutupan” dalam Ruang Vektor dan Transformasi Linear dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memverifikasi bahwa R^n adalah ruang vektor dengan operasi komponen.
+- **Cakupan:** Verifikasi aksioma pada R^n dan penggunaannya sebagai model standar.
+- **Kedalaman:** Verifikasi ringkas dengan komponen.
+- **Istilah dan definisi:** R^n dengan operasi komponen adalah ruang vektor standar berdimensi n.
+- **Notasi:** R^n menyatakan ruang vektor standar dengan n komponen real.
+- **Persamaan atau metode:** Periksa tertutup dan aksioma dengan memakai sifat bilangan real pada setiap komponen.
+- **Asumsi dan batas:** Operasi standar pada R^n.
+- **Contoh penerapan:** R³ memuat (1, −2, 4), dan 3(1, −2, 4) = (3, −6, 12) juga berada di R³.
+- **Kesalahan umum:** Menganggap R^n hanya ruang vektor untuk nilai n yang kecil.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk notasi R^n. Bab 2 buku ini, Subbab B untuk aksioma penjumlahan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subruang dan uji penutupan</strong></summary>
+<summary><strong>B. Ruang matriks berordo m×n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subruang dan uji penutupan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa himpunan matriks berordo m×n membentuk ruang vektor.
+- **Cakupan:** Ruang M_{m×n} dengan penjumlahan matriks dan perkalian skalar.
+- **Kedalaman:** Penerapan pada M_{2×2} dengan contoh konkret.
+- **Istilah dan definisi:** M_{m×n}(R) adalah himpunan semua matriks berordo m×n atas bilangan real.
+- **Notasi:** M_{m×n} menyatakan ruang matriks berordo m×n.
+- **Persamaan atau metode:** Operasi matriks memenuhi aksioma karena penjumlahan dan perkalian skalar bekerja entri demi entri.
+- **Asumsi dan batas:** Ordo matriks tetap pada setiap ruang.
+- **Contoh penerapan:** [1 0; 2 3] + [0 −1; 1 1] = [1 −1; 3 4], dan 2[1 0; 2 3] = [2 0; 4 6] keduanya berada di M_{2×2}.
+- **Kesalahan umum:** Mengira M_{2×2} dan M_{2×3} adalah ruang yang sama karena keduanya berisi matriks.
+- **Keterkaitan:** Buku 06 Bab 2 untuk penjumlahan dan perkalian skalar matriks. Bab 8 buku ini, Subbab B untuk dimensi M_{m×n}.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Subruang dan uji penutupan</strong></summary>
+<summary><strong>C. Ruang polinomial berderajat paling banyak n</strong></summary>
 
-**Brief:** Susun alur metode untuk “Subruang dan uji penutupan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa himpunan polinomial berderajat paling banyak n membentuk ruang vektor.
+- **Cakupan:** P_n sebagai ruang vektor atas R dengan operasi polinomial biasa.
+- **Kedalaman:** Verifikasi aksioma pada P₂ dan contoh penjumlahan polinomial.
+- **Istilah dan definisi:** P_n adalah himpunan polinomial dalam x atas R dengan derajat paling banyak n, termasuk polinomial nol.
+- **Notasi:** P_n menyatakan ruang polinomial berderajat paling banyak n.
+- **Persamaan atau metode:** Periksa bahwa penjumlahan dan perkalian skalar tetap menghasilkan derajat paling banyak n.
+- **Asumsi dan batas:** Koefisien real dan x diperlakukan sebagai simbol formal, bukan sebagai variabel fungsi.
+- **Contoh penerapan:** (1 + 2x) + (3 − x + x²) = 4 + x + x² di P₂, dan 2(1 + 2x) = 2 + 4x di P₂.
+- **Kesalahan umum:** Menganggap polinomial berderajat tepat n membentuk ruang vektor, padahal penjumlahan dua polinomial itu dapat menurunkan derajat.
+- **Keterkaitan:** Buku 03 untuk operasi dan derajat polinomial. Bab 4 buku ini, Subbab A untuk subruang dalam polinomial.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subruang dan uji penutupan</strong></summary>
+<summary><strong>D. Ruang fungsi real</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Subruang dan uji penutupan” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali himpunan fungsi real sebagai ruang vektor dengan penjumlahan titik demi titik.
+- **Cakupan:** Ruang fungsi real pada himpunan S dan contoh himpunan fungsi kontinu.
+- **Kedalaman:** Pengenalan tanpa pembuktian kekontinuan, dengan fokus pada operasi.
+- **Istilah dan definisi:** Ruang fungsi real pada S adalah himpunan semua fungsi dari S ke R dengan operasi titik demi titik.
+- **Notasi:** (f + g)(x) = f(x) + g(x) dan (cf)(x) = c·f(x).
+- **Persamaan atau metode:** Operasi dilakukan di setiap titik x; aksioma diperiksa titik demi titik.
+- **Asumsi dan batas:** Himpunan fungsi kontinu menjadi ruang vektor karena jumlah dan kelipatan fungsi kontinu tetap kontinu.
+- **Contoh penerapan:** f(x) = x dan g(x) = 1 memberi (f + g)(x) = x + 1 dan (2f)(x) = 2x.
+- **Kesalahan umum:** Menganggap setiap himpunan fungsi tertentu otomatis menjadi ruang vektor tanpa memeriksa ketertutupan.
+- **Keterkaitan:** Buku 04 untuk konsep fungsi dan komposisi. Bab 4 buku ini, Subbab B untuk uji tertutup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subruang dan uji penutupan</strong></summary>
+<summary><strong>E. Kasus batas: ruang nol</strong></summary>
 
-**Brief:** Uji “Subruang dan uji penutupan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali ruang vektor paling kecil yang hanya memuat vektor nol.
+- **Cakupan:** Ruang {0} sebagai ruang vektor dan peran vektor nol sebagai satu-satunya elemen.
+- **Kedalaman:** Pemeriksaan aksioma pada himpunan yang hanya memiliki satu elemen.
+- **Istilah dan definisi:** Ruang nol adalah ruang vektor {0} yang hanya memuat vektor nol.
+- **Notasi:** {0} menyatakan ruang nol dengan 0 + 0 = 0 dan c0 = 0.
+- **Persamaan atau metode:** Periksa tertutup: 0 + 0 = 0 dan c·0 = 0; aksioma lain menjadi sepele.
+- **Asumsi dan batas:** Himpunan hanya memiliki satu elemen dan tidak ada elemen tak nol.
+- **Contoh penerapan:** {(0, 0)} ⊆ R² adalah ruang vektor yang berdimensi nol, dibahas lebih lanjut di Bab 8.
+- **Kesalahan umum:** Menganggap himpunan kosong sebagai ruang vektor karena tidak melanggar aksioma apa pun.
+- **Keterkaitan:** Subbab A di bab ini untuk R^n. Bab 8 buku ini, Subbab C untuk dimensi nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Kombinasi linear dan rentang</strong></summary>
+<summary><strong>Bab 4: Subruang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kombinasi linear dan rentang” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Kombinasi linear dan rentang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Subruang, uji subruang, dan subruang yang diperoleh dari solusi sistem homogen, irisan, serta jumlah.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Kombinasi linear dan rentang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menguji subruang dengan tiga syarat, menentukan subruang dari sistem homogen, dan menjelaskan mengapa gabungan dua subruang umumnya bukan subruang.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kombinasi linear dan rentang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Subruang di R^n dan ruang yang diberikan secara eksplisit. Basis subruang dibahas di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kombinasi linear dan rentang</strong></summary>
+<summary><strong>A. Definisi subruang</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Kombinasi linear dan rentang” dalam Ruang Vektor dan Transformasi Linear; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan apakah himpunan bagian suatu ruang vektor merupakan subruang.
+- **Cakupan:** Definisi subruang sebagai himpunan bagian yang juga ruang vektor dengan operasi yang sama.
+- **Kedalaman:** Pemakaian definisi pada R² dan R³.
+- **Istilah dan definisi:** Subruang W dari V adalah himpunan bagian W ⊆ V yang juga ruang vektor atas R dengan operasi yang sama.
+- **Notasi:** W ≤ V dipakai untuk menyatakan W subruang dari V.
+- **Persamaan atau metode:** Gunakan uji subruang pada Subbab B untuk menghindari pemeriksaan seluruh aksioma.
+- **Asumsi dan batas:** Subruang selalu memuat vektor nol dan memakai operasi dari V.
+- **Contoh penerapan:** Garis {(t, 2t) : t ∈ R} adalah subruang R².
+- **Kesalahan umum:** Menganggap setiap garis di R² adalah subruang tanpa memeriksa apakah garis itu melalui titik asal.
+- **Keterkaitan:** Subbab B di bab ini untuk uji subruang. Bab 2 buku ini, Subbab A untuk definisi ruang vektor.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kombinasi linear dan rentang</strong></summary>
+<summary><strong>B. Uji subruang</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kombinasi linear dan rentang” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memakai uji tiga syarat untuk memeriksa subruang dengan cepat.
+- **Cakupan:** Syarat tidak kosong atau 0 ∈ W, tertutup terhadap penjumlahan, dan tertutup terhadap perkalian skalar.
+- **Kedalaman:** Penerapan uji pada himpunan berbentuk garis dan pada himpunan yang gagal.
+- **Istilah dan definisi:** Uji subruang menyatakan bahwa W adalah subruang jika W tidak kosong, u + v ∈ W, dan cu ∈ W untuk setiap u, v ∈ W dan c ∈ R.
+- **Notasi:** 0 ∈ W menyatakan vektor nol termasuk di W.
+- **Persamaan atau metode:** Periksa 0 ∈ W; ambil u dan v di W, lalu buktikan u + v dan cu juga berada di W.
+- **Asumsi dan batas:** W ⊆ V dan V adalah ruang vektor.
+- **Contoh penerapan:** W = {(x, y) ∈ R² : x + y = 0} memuat (0, 0), (1, −1), dan (2, −2); jumlah dan kelipatannya tetap memenuhi x + y = 0.
+- **Kesalahan umum:** Hanya memeriksa ketertutupan terhadap penjumlahan tanpa memeriksa perkalian skalar.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 2 buku ini, Subbab D untuk sifat turunan vektor nol.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Kombinasi linear dan rentang</strong></summary>
+<summary><strong>C. Subruang sebagai himpunan solusi homogen</strong></summary>
 
-**Brief:** Susun alur metode untuk “Kombinasi linear dan rentang”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali himpunan solusi sistem homogen sebagai subruang.
+- **Cakupan:** Himpunan {x : Ax = 0} tertutup terhadap penjumlahan dan perkalian skalar.
+- **Kedalaman:** Pembuktian melalui sifat A(u + v) = Au + Av dan A(cu) = cAu.
+- **Istilah dan definisi:** Himpunan solusi homogen adalah himpunan semua x dengan Ax = 0.
+- **Notasi:** N(A) menyatakan himpunan solusi Ax = 0; N(A) ⊆ Rⁿ.
+- **Persamaan atau metode:** Jika Au = 0 dan Av = 0, maka A(u + v) = 0 dan A(cu) = 0.
+- **Asumsi dan batas:** Sistem homogen dengan koefisien real.
+- **Contoh penerapan:** Untuk A = [1 2], N(A) = {(x, y) : x + 2y = 0} adalah garis melalui titik asal di R².
+- **Kesalahan umum:** Menganggap himpunan solusi sistem tak homogen juga subruang, padahal b ≠ 0 membuang vektor nol.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk ruang null. Buku 05 Bab 11 untuk sistem homogen dan solusi dengan parameter.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kombinasi linear dan rentang</strong></summary>
+<summary><strong>D. Irisan dan jumlah subruang</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Kombinasi linear dan rentang” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah irisan dan jumlah dua subruang tetap merupakan subruang.
+- **Cakupan:** Irisan dua subruang selalu subruang; gabungan dua subruang umumnya bukan subruang.
+- **Kedalaman:** Contoh di R² untuk menunjukkan bahwa gabungan dua subruang dapat gagal.
+- **Istilah dan definisi:** Irisan U ∩ W adalah himpunan vektor yang berada di U dan sekaligus di W.
+- **Notasi:** U ∩ W dan U + W = {u + w : u ∈ U, w ∈ W}.
+- **Persamaan atau metode:** Irisan diperiksa dengan uji subruang; gabungan diuji dengan mencari penjumlahan yang keluar dari himpunan.
+- **Asumsi dan batas:** U dan W adalah subruang dari V yang sama.
+- **Contoh penerapan:** Sumbu-x dan sumbu-y di R²: gabungannya memuat (1, 0) dan (0, 1), tetapi (1, 0) + (0, 1) = (1, 1) tidak berada di gabungan.
+- **Kesalahan umum:** Menganggap gabungan dua subruang juga selalu subruang.
+- **Keterkaitan:** Subbab B di bab ini untuk uji subruang. Bab 5 buku ini, Subbab B untuk rentang sebagai jumlah subruang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kombinasi linear dan rentang</strong></summary>
+<summary><strong>E. Kasus batas: garis tergeser</strong></summary>
 
-**Brief:** Uji “Kombinasi linear dan rentang” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa garis yang tidak melalui titik asal bukan subruang.
+- **Cakupan:** Pemeriksaan vektor nol dan kegagalan ketertutupan pada garis tergeser.
+- **Kedalaman:** Satu contoh garis tergeser dan satu contoh subruang yang benar.
+- **Istilah dan definisi:** Garis tergeser adalah garis yang tidak melalui titik asal.
+- **Notasi:** {(x, y) : y = x + 1} menyatakan garis tergeser di R².
+- **Persamaan atau metode:** Periksa apakah 0 berada di himpunan; jika tidak, himpunan tersebut bukan subruang.
+- **Asumsi dan batas:** Himpunan bagian R² atau R³.
+- **Contoh penerapan:** y = x + 1 tidak memuat (0, 0), sehingga bukan subruang R².
+- **Kesalahan umum:** Hanya memeriksa vektor nol, lalu menyimpulkan himpunan tersebut subruang tanpa memeriksa ketertutupan.
+- **Keterkaitan:** Subbab B di bab ini untuk uji subruang. Bab 1 buku ini, Subbab E untuk vektor nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Ketergantungan dan kebebasan linear</strong></summary>
+<summary><strong>Bab 5: Kombinasi linear dan rentang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ketergantungan dan kebebasan linear” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ketergantungan dan kebebasan linear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Kombinasi linear vektor, rentang sebagai subruang yang dibangkitkan, dan pemeriksaan apakah suatu vektor berada di rentang.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ketergantungan dan kebebasan linear” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menyatakan vektor sebagai kombinasi linear, menentukan rentang himpunan vektor, dan memeriksa keanggotaan rentang melalui sistem linear.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ketergantungan dan kebebasan linear” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kombinasi linear dan rentang pada ruang R^n. Kebebasan linear dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ketergantungan dan kebebasan linear</strong></summary>
+<summary><strong>A. Kombinasi linear vektor</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Ketergantungan dan kebebasan linear” dalam Ruang Vektor dan Transformasi Linear. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan vektor sebagai kombinasi linear dari vektor lain dengan skalar tertentu.
+- **Cakupan:** Kombinasi linear c₁v₁ + ⋯ + cₖvₖ dengan skalar real c₁, ⋯, cₖ.
+- **Kedalaman:** Penulisan (5, 4) sebagai kombinasi linear (1, 2) dan (1, 0) di R².
+- **Istilah dan definisi:** Kombinasi linear adalah jumlah berbobot vektor dengan skalar real sebagai bobot.
+- **Notasi:** cᵢ menyatakan skalar atau bobot untuk vektor vᵢ.
+- **Persamaan atau metode:** Tulis persamaan komponen c₁v₁ + ⋯ + cₖvₖ = w, lalu selesaikan untuk cᵢ.
+- **Asumsi dan batas:** Skalar dipilih dari R dan vektor berada di ruang yang sama.
+- **Contoh penerapan:** (5, 4) = 3(1, 0) + 2(1, 2), karena 3(1, 0) + 2(1, 2) = (3 + 2, 0 + 4) = (5, 4).
+- **Kesalahan umum:** Menyatakan vektor sebagai kombinasi linear tanpa memeriksa kembali komponen hasilnya.
+- **Keterkaitan:** Bab 1 buku ini, Subbab D untuk operasi vektor. Buku 05 Bab 5 Subbab A untuk kombinasi linear dua persamaan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ketergantungan dan kebebasan linear</strong></summary>
+<summary><strong>B. Rentang sebagai subruang</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ketergantungan dan kebebasan linear” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan rentang dari himpunan vektor sebagai subruang yang dibangkitkan.
+- **Cakupan:** Rentang span(S) adalah himpunan semua kombinasi linear vektor di S.
+- **Kedalaman:** Rentang dua vektor tak sejajar di R² yang memuat seluruh R².
+- **Istilah dan definisi:** span(S) memuat 0 dan tertutup terhadap penjumlahan serta perkalian skalar.
+- **Notasi:** span(S) menyatakan rentang himpunan S; untuk S kosong, span(∅) = {0}.
+- **Persamaan atau metode:** Periksa bahwa setiap kombinasi linear dari S berada di span(S), lalu tulis bentuk umumnya.
+- **Asumsi dan batas:** S adalah himpunan berhingga vektor di ruang vektor V.
+- **Contoh penerapan:** span{(1, 0), (0, 1)} = R², sedangkan span{(1, 2)} adalah garis melalui titik asal.
+- **Kesalahan umum:** Menganggap span dua vektor selalu berupa bidang di R³, padahal dua vektor sejajar hanya menghasilkan garis.
+- **Keterkaitan:** Bab 4 buku ini, Subbab D untuk jumlah subruang. Bab 10 buku ini, Subbab A untuk ruang null.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Ketergantungan dan kebebasan linear</strong></summary>
+<summary><strong>C. Himpunan merentang</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ketergantungan dan kebebasan linear”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah suatu himpunan vektor merentang seluruh ruang.
+- **Cakupan:** Himpunan S merentang V jika span(S) = V.
+- **Kedalaman:** Pemeriksaan bahwa tiga vektor di R² merentang R² dengan menyelesaikan sistem.
+- **Istilah dan definisi:** Himpunan merentang adalah himpunan yang setiap vektor di V dapat ditulis sebagai kombinasi linear vektor di S.
+- **Notasi:** span(S) = V menyatakan S merentang V.
+- **Persamaan atau metode:** Susun matriks dengan vektor sebagai kolom, lalu periksa apakah setiap sistem Ax = b konsisten.
+- **Asumsi dan batas:** V adalah ruang vektor yang diberikan, misalnya R^n.
+- **Contoh penerapan:** {(1, 0), (0, 1), (1, 1)} merentang R², tetapi dua vektor pertama saja sudah cukup.
+- **Kesalahan umum:** Menganggap himpunan dengan banyak vektor pasti merentang ruang yang lebih besar.
+- **Keterkaitan:** Subbab B di bab ini untuk rentang. Bab 7 buku ini, Subbab A untuk definisi basis.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ketergantungan dan kebebasan linear</strong></summary>
+<summary><strong>D. Menguji keanggotaan rentang melalui sistem</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Ketergantungan dan kebebasan linear” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan apakah vektor b berada di rentang vektor v₁, ⋯, vₖ.
+- **Cakupan:** b ∈ span{v₁, ⋯, vₖ} jika dan hanya jika sistem dengan kolom v₁, ⋯, vₖ konsisten untuk b.
+- **Kedalaman:** Uji keanggotaan pada R³ dengan eliminasi Gauss.
+- **Istilah dan definisi:** Keanggotaan rentang diubah menjadi pertanyaan keberadaan solusi sistem linear.
+- **Notasi:** Matriks A dengan kolom v₁, ⋯, vₖ dan vektor b sebagai kolom konstanta.
+- **Persamaan atau metode:** Susun matriks augmentasi [A | b], reduksi menjadi bentuk eselon, lalu periksa baris yang tidak konsisten.
+- **Asumsi dan batas:** Komponen vektor berada di R^n dan koefisien sistem adalah bilangan real.
+- **Contoh penerapan:** b = (1, 2, 4) berada di span{(1, 0, 1), (0, 1, 1)} jika sistem konsisten; sistem ini tidak konsisten (c₁ + c₂ = 3 dan 4 sekaligus) sehingga b tidak berada di rentang.
+- **Kesalahan umum:** Menyimpulkan keanggotaan dari satu kombinasi yang kebetulan cocok tanpa memeriksa seluruh komponen.
+- **Keterkaitan:** Buku 05 Bab 10 untuk konsistensi sistem linear. Buku 06 Bab 9 untuk rank matriks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ketergantungan dan kebebasan linear</strong></summary>
+<summary><strong>E. Kasus batas: rentang himpunan kosong dan vektor nol</strong></summary>
 
-**Brief:** Uji “Ketergantungan dan kebebasan linear” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali rentang himpunan kosong dan rentang yang hanya memuat vektor nol.
+- **Cakupan:** span(∅) = {0} sebagai konvensi pada kombinasi linear kosong.
+- **Kedalaman:** Rentang dari himpunan {0} dan dari vektor nol di R^n.
+- **Istilah dan definisi:** Kombinasi linear kosong dipakai sebagai jumlah kosong yang bernilai vektor nol.
+- **Notasi:** Konvensi span(∅) = {0} menjaga agar rentang selalu berupa subruang.
+- **Persamaan atau metode:** Periksa apakah himpunan berisi vektor tak nol; jika tidak, rentangnya hanya {0}.
+- **Asumsi dan batas:** Konvensi untuk kombinasi linear kosong diterima dalam definisi rentang.
+- **Contoh penerapan:** span{0} = {0}, karena setiap kombinasi linear dari vektor nol adalah 0.
+- **Kesalahan umum:** Menganggap span(∅) adalah himpunan kosong, padahal rentang selalu memuat vektor nol.
+- **Keterkaitan:** Subbab B di bab ini untuk rentang. Bab 2 buku ini, Subbab D untuk sifat vektor nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Basis dan koordinat relatif basis</strong></summary>
+<summary><strong>Bab 6: Kebebasan dan ketergantungan linear</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Basis dan koordinat relatif basis” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis dan koordinat relatif basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Definisi kebebasan linear dan ketergantungan linear, pemeriksaannya dengan sistem homogen, serta sifat-sifat dasarnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Basis dan koordinat relatif basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan apakah himpunan vektor bebas linear, menjelaskan ketergantungan melalui kombinasi nontrivial, dan memakai determinan atau rank untuk pemeriksaan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Basis dan koordinat relatif basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kebebasan linear pada himpunan berhingga vektor di R^n dan ruang vektor umum. Basis dibahas di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Basis dan koordinat relatif basis</strong></summary>
+<summary><strong>A. Definisi kebebasan linear</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Basis dan koordinat relatif basis” dalam Ruang Vektor dan Transformasi Linear, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan definisi kebebasan linear dan ketergantungan linear secara formal.
+- **Cakupan:** Himpunan {v₁, ⋯, vₖ} bebas linear jika c₁v₁ + ⋯ + cₖvₖ = 0 hanya untuk c₁ = ⋯ = cₖ = 0.
+- **Kedalaman:** Pengujian pada dua vektor di R² yang sejajar dan yang tidak sejajar.
+- **Istilah dan definisi:** Ketergantungan linear berarti ada kombinasi nontrivial yang menghasilkan vektor nol.
+- **Notasi:** Kombinasi nontrivial adalah kombinasi dengan setidaknya satu skalar tidak nol.
+- **Persamaan atau metode:** Susun persamaan c₁v₁ + ⋯ + cₖvₖ = 0, lalu periksa apakah hanya solusi trivial.
+- **Asumsi dan batas:** Skalar c₁, ⋯, cₖ diambil dari R dan vektor berada di ruang vektor yang sama.
+- **Contoh penerapan:** (1, 2) dan (2, 4) bergantung linear karena 2(1, 2) − (2, 4) = 0.
+- **Kesalahan umum:** Menganggap himpunan bebas linear hanya karena vektor-vektornya berbeda.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk kombinasi linear. Bab 1 buku ini, Subbab E untuk vektor nol.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Basis dan koordinat relatif basis</strong></summary>
+<summary><strong>B. Pemeriksaan melalui sistem homogen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Basis dan koordinat relatif basis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan sistem homogen untuk memeriksa kebebasan linear.
+- **Cakupan:** Kolom matriks A bebas linear jika dan hanya jika Ax = 0 hanya memiliki solusi trivial.
+- **Kedalaman:** Pemeriksaan tiga vektor di R³ melalui reduksi matriks.
+- **Istilah dan definisi:** Setiap kolom A merupakan vektor yang diuji; x adalah vektor koefisien.
+- **Notasi:** Ax = 0 dengan kolom A sebagai vektor yang diuji dan x sebagai skalar.
+- **Persamaan atau metode:** Susun vektor sebagai kolom, reduksi A, lalu periksa apakah semua kolom memiliki pivot.
+- **Asumsi dan batas:** Vektor di R^n dengan komponen real.
+- **Contoh penerapan:** Untuk kolom (1, 0, 1), (0, 1, 1), dan (1, 1, 2), pivot tidak mencakup semua kolom sehingga himpunan bergantung linear.
+- **Kesalahan umum:** Menganggap kolom tanpa pivot sebagai bebas linear karena tidak ada pivot yang hilang.
+- **Keterkaitan:** Buku 05 Bab 11 untuk sistem homogen. Bab 7 buku ini, Subbab B untuk basis dari kolom pivot. Buku 06 Bab 9 untuk rank sebagai jumlah pivot.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Basis dan koordinat relatif basis</strong></summary>
+<summary><strong>C. Sifat dasar kebebasan linear</strong></summary>
 
-**Brief:** Susun alur metode untuk “Basis dan koordinat relatif basis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menurunkan sifat kebebasan linear yang sering dipakai dalam pembuktian.
+- **Cakupan:** Himpunan yang memuat vektor nol selalu bergantung linear.
+- **Kedalaman:** Himpunan bagian dari himpunan bebas linear tetap bebas linear.
+- **Istilah dan definisi:** Jika satu vektor dapat ditulis sebagai kombinasi linear vektor lain, himpunan tersebut bergantung linear.
+- **Notasi:** Sifat ini dipakai untuk menentukan apakah penambahan vektor baru merusak kebebasan.
+- **Persamaan atau metode:** Ambil kombinasi nol, lalu tunjukkan koefisien tertentu harus nol atau tidak nol.
+- **Asumsi dan batas:** Himpunan berhingga vektor dalam ruang vektor yang sama.
+- **Contoh penerapan:** Jika {v₁, v₂} bebas linear, maka {v₁} juga bebas linear karena setiap himpunan bagiannya bebas.
+- **Kesalahan umum:** Menganggap jika satu himpunan bagian bergantung maka himpunan induknya bebas linear.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 7 buku ini, Subbab B untuk basis sebagai himpunan bebas linear yang merentang.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Basis dan koordinat relatif basis</strong></summary>
+<summary><strong>D. Ketergantungan linear dan vektor berlebih</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Basis dan koordinat relatif basis” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengidentifikasi vektor yang dapat dibuang tanpa mengubah rentang.
+- **Cakupan:** Jika v_j merupakan kombinasi linear vektor lain, maka span tanpa v_j sama dengan span seluruh himpunan.
+- **Kedalaman:** Penghapusan vektor kedua pada himpunan {(1, 0), (2, 0), (0, 1)}.
+- **Istilah dan definisi:** Vektor berlebih adalah vektor yang sudah berada dalam rentang vektor lainnya.
+- **Notasi:** span(S \ {v_j}) = span(S) jika v_j ∈ span(S \ {v_j}).
+- **Persamaan atau metode:** Tulis v_j sebagai kombinasi linear vektor lain, lalu periksa apakah koefisiennya ada.
+- **Asumsi dan batas:** Himpunan vektor berada dalam ruang vektor yang sama.
+- **Contoh penerapan:** (2, 0) = 2(1, 0), sehingga (2, 0) dapat dihapus tanpa mengubah rentang {(1, 0), (2, 0), (0, 1)}.
+- **Kesalahan umum:** Menghapus vektor yang tidak bergantung pada vektor lain, sehingga rentang berubah.
+- **Keterkaitan:** Subbab C di bab ini untuk sifat dasar. Bab 7 buku ini, Subbab C untuk penghapusan vektor pada pembentukan basis.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Basis dan koordinat relatif basis</strong></summary>
+<summary><strong>E. Kasus batas: himpunan kosong dan himpunan satu vektor</strong></summary>
 
-**Brief:** Uji “Basis dan koordinat relatif basis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali kebebasan linear pada himpunan kosong dan himpunan dengan satu vektor.
+- **Cakupan:** Himpunan kosong dianggap bebas linear, dan himpunan {v} bebas linear jika v ≠ 0.
+- **Kedalaman:** Pemeriksaan {0} yang bergantung linear dan {(3, 1)} yang bebas linear.
+- **Istilah dan definisi:** Himpunan kosong tidak memuat kombinasi nontrivial sehingga memenuhi definisi.
+- **Notasi:** {v} bergantung linear jika dan hanya jika v = 0.
+- **Persamaan atau metode:** Untuk satu vektor, cek apakah c v = 0 memiliki c ≠ 0.
+- **Asumsi dan batas:** Vektor berada di ruang vektor tetap.
+- **Contoh penerapan:** {(3, 1)} bebas linear karena 3c = 0 dan c = 0 hanya bila c = 0.
+- **Kesalahan umum:** Menyatakan {0} bebas linear karena tampak sederhana, padahal 1·0 = 0 adalah kombinasi nontrivial.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 1 buku ini, Subbab E untuk vektor nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Dimensi dan teorema basis</strong></summary>
+<summary><strong>Bab 7: Basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Dimensi dan teorema basis” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi dan teorema basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Definisi basis sebagai himpunan yang bebas linear dan merentang, cara memperoleh basis dari himpunan merentang, serta basis standar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Dimensi dan teorema basis” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan adalah basis, membentuk basis dari himpunan merentang, dan menyebutkan basis standar R^n.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Dimensi dan teorema basis” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Basis pada ruang berdimensi hingga. Dimensi sebagai jumlah unsur basis dibahas di Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Dimensi dan teorema basis</strong></summary>
+<summary><strong>A. Definisi basis</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Dimensi dan teorema basis” dalam Ruang Vektor dan Transformasi Linear.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan basis sebagai himpunan yang bebas linear dan merentang ruang.
+- **Cakupan:** B adalah basis V jika B bebas linear dan span(B) = V.
+- **Kedalaman:** Pemeriksaan dua himpunan di R² untuk menentukan basis atau bukan basis.
+- **Istilah dan definisi:** Basis memberikan representasi tunggal setiap vektor sebagai kombinasi linear.
+- **Notasi:** B menyatakan basis; V menyatakan ruang vektor yang dibasiskan.
+- **Persamaan atau metode:** Periksa kebebasan linear dan rentang secara terpisah, lalu gabungkan hasilnya.
+- **Asumsi dan batas:** Ruang V berdimensi hingga dan memiliki basis.
+- **Contoh penerapan:** {(1, 0), (0, 1)} adalah basis R², sedangkan {(1, 0), (2, 0)} bukan basis karena tidak merentang R².
+- **Kesalahan umum:** Menganggap setiap himpunan merentang adalah basis, padahal boleh memuat vektor berlebih.
+- **Keterkaitan:** Bab 6 buku ini, Subbab A untuk kebebasan linear. Bab 5 buku ini, Subbab C untuk himpunan merentang.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Dimensi dan teorema basis</strong></summary>
+<summary><strong>B. Basis dari himpunan merentang</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Dimensi dan teorema basis” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membentuk basis dari himpunan merentang dengan membuang vektor berlebih.
+- **Cakupan:** Setiap himpunan merentang yang tidak bebas linear mengandung himpunan bagian yang merupakan basis.
+- **Kedalaman:** Pemilihan basis dari himpunan lima vektor di R³ dengan reduksi.
+- **Istilah dan definisi:** Vektor berlebih dibuang satu per satu sampai himpunan menjadi bebas linear.
+- **Notasi:** Pivot pada matriks dengan kolom vektor menentukan kolom yang dipertahankan.
+- **Persamaan atau metode:** Susun vektor sebagai kolom, reduksi, lalu pilih kolom yang memuat pivot.
+- **Asumsi dan batas:** Himpunan merentang berhingga dalam ruang vektor V.
+- **Contoh penerapan:** Dari {(1, 0), (0, 1), (1, 1)} dapat dipilih basis {(1, 0), (0, 1)}.
+- **Kesalahan umum:** Memilih kolom sembarang tanpa memeriksa pivot, sehingga hasilnya belum tentu merentang.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 9 buku ini, Subbab A untuk koordinat pada basis hasil pemilihan.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Dimensi dan teorema basis</strong></summary>
+<summary><strong>C. Basis dari himpunan bebas linear</strong></summary>
 
-**Brief:** Susun alur metode untuk “Dimensi dan teorema basis”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memperluas himpunan bebas linear menjadi basis dengan menambah vektor.
+- **Cakupan:** Setiap himpunan bebas linear dapat diperluas menjadi basis ruang berdimensi hingga.
+- **Kedalaman:** Penambahan e₂ pada himpunan {(1, 1)} di R² menghasilkan basis.
+- **Istilah dan definisi:** Vektor ditambahkan selama himpunan tetap bebas linear, sampai tercapai rentang penuh.
+- **Notasi:** B₀ menyatakan himpunan bebas linear awal dan B menyatakan hasil perluasan.
+- **Persamaan atau metode:** Tambahkan vektor yang tidak berada di rentang himpunan saat ini, lalu ulangi.
+- **Asumsi dan batas:** Ruang V berdimensi hingga sehingga proses perluasan berhenti.
+- **Contoh penerapan:** {(1, 1)} diperluas dengan (0, 1) menjadi {(1, 1), (0, 1)}, yang merupakan basis R².
+- **Kesalahan umum:** Menambah vektor yang sudah berada dalam rentang, sehingga kebebasan linear hilang.
+- **Keterkaitan:** Subbab B di bab ini untuk pembentukan basis. Bab 8 buku ini, Subbab A untuk jumlah unsur basis.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Dimensi dan teorema basis</strong></summary>
+<summary><strong>D. Basis standar R^n</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Dimensi dan teorema basis” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyebutkan basis standar R^n dan memeriksa bahwa himpunan tersebut adalah basis.
+- **Cakupan:** Basis standar e₁, ⋯, eₙ dengan eᵢ memiliki 1 pada posisi ke-i dan 0 di tempat lain.
+- **Kedalaman:** Basis standar R³ dan representasi vektor (2, −1, 4) sebagai kombinasi linear.
+- **Istilah dan definisi:** Setiap vektor (x₁, ⋯, xₙ) dapat ditulis sebagai x₁e₁ + ⋯ + xₙeₙ.
+- **Notasi:** eᵢ menyatakan vektor standar ke-i di R^n.
+- **Persamaan atau metode:** Periksa kebebasan linear dari matriks identitas, lalu tunjukkan bahwa setiap vektor merupakan kombinasi linear.
+- **Asumsi dan batas:** Ruang yang dipakai adalah R^n dengan komponen real.
+- **Contoh penerapan:** (2, −1, 4) = 2e₁ − e₂ + 4e₃ di R³.
+- **Kesalahan umum:** Menganggap setiap himpunan vektor ortogonal otomatis menjadi basis tanpa memeriksa rentang.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk notasi R^n. Bab 9 buku ini, Subbab A untuk koordinat standar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Dimensi dan teorema basis</strong></summary>
+<summary><strong>E. Kasus batas: basis dari ruang nol</strong></summary>
 
-**Brief:** Uji “Dimensi dan teorema basis” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali basis ruang nol dan peran himpunan kosong sebagai basis.
+- **Cakupan:** Himpunan kosong adalah basis ruang nol {0}.
+- **Kedalaman:** Pemeriksaan bahwa {0} bukan basis dan ∅ adalah basis ruang nol.
+- **Istilah dan definisi:** Himpunan kosong bebas linear dan merentang {0} menurut konvensi span(∅) = {0}.
+- **Notasi:** Basis ruang nol adalah himpunan kosong.
+- **Persamaan atau metode:** Periksa bahwa ∅ bebas linear, lalu periksa span(∅) = {0}.
+- **Asumsi dan batas:** Konvensi span(∅) = {0} berlaku pada definisi basis.
+- **Contoh penerapan:** {0} bukan basis ruang nol karena bergantung linear, sedangkan ∅ merupakan basis.
+- **Kesalahan umum:** Menyatakan {0} sebagai basis ruang nol tanpa memeriksa kebebasan linear.
+- **Keterkaitan:** Subbab B di bab ini untuk rentang. Bab 8 buku ini, Subbab C untuk dimensi nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
+<summary><strong>Bab 8: Dimensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang baris, ruang kolom, dan ruang nol” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang baris, ruang kolom, dan ruang nol” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Dimensi ruang vektor sebagai banyaknya unsur basis, kesamaan dimensi pada semua basis, dan dimensi ruang standar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang baris, ruang kolom, dan ruang nol” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan dimensi ruang vektor dari basisnya, memakai dimensi untuk menilai kebebasan dan rentang, serta menghitung dimensi ruang matriks dan polinomial.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ruang baris, ruang kolom, dan ruang nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Dimensi pada ruang berdimensi hingga. Ruang berdimensi tak hingga tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
+<summary><strong>A. Definisi dimensi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Ruang baris, ruang kolom, dan ruang nol” pada Ruang Vektor dan Transformasi Linear.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan dimensi ruang vektor sebagai banyaknya unsur sebuah basis.
+- **Cakupan:** dim V = n jika V memiliki basis dengan n unsur.
+- **Kedalaman:** Penentuan dimensi R² dari basis standar yang berisi dua vektor.
+- **Istilah dan definisi:** Dimensi tidak bergantung pada pilihan basis, karena semua basis V memiliki banyak unsur yang sama.
+- **Notasi:** dim V menyatakan dimensi ruang vektor V.
+- **Persamaan atau metode:** Tentukan satu basis V, lalu hitung banyak unsurnya.
+- **Asumsi dan batas:** V adalah ruang vektor berdimensi hingga.
+- **Contoh penerapan:** dim R³ = 3 karena basis standar R³ memiliki tiga unsur.
+- **Kesalahan umum:** Menghitung banyak vektor pada himpunan merentang, bukan banyak unsur basis.
+- **Keterkaitan:** Bab 7 buku ini, Subbab D untuk basis standar. Bab 6 buku ini, Subbab A untuk kebebasan linear.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
+<summary><strong>B. Dimensi ruang standar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang baris, ruang kolom, dan ruang nol” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan dimensi R^n, M_{m×n}, dan P_n dari basis standarnya.
+- **Cakupan:** dim R^n = n, dim M_{m×n} = mn, dan dim P_n = n + 1.
+- **Kedalaman:** Penentuan dimensi M_{2×3} dan P₃ dengan basis standar.
+- **Istilah dan definisi:** Basis standar M_{m×n} terdiri atas matriks dengan satu entri 1 dan entri lain 0.
+- **Notasi:** M_{m×n} menyatakan ruang matriks berordo m×n dan P_n ruang polinomial derajat paling banyak n.
+- **Persamaan atau metode:** Hitung banyak matriks atau polinomial dalam basis standar yang bebas linear dan merentang.
+- **Asumsi dan batas:** Ruang yang diperiksa adalah ruang standar dengan operasi biasa.
+- **Contoh penerapan:** dim M_{2×3} = 6 dan dim P₃ = 4 dengan basis {1, x, x², x³}.
+- **Kesalahan umum:** Menganggap dim M_{m×n} = m + n karena menjumlahkan jumlah baris dan kolom.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B dan C untuk contoh ruang matriks dan polinomial. Buku 06 Bab 1 Subbab A untuk ordo matriks.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
+<summary><strong>C. Dimensi ruang nol</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ruang baris, ruang kolom, dan ruang nol”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan dimensi ruang nol dan memahami peran basis kosong.
+- **Cakupan:** dim {0} = 0 karena basis ruang nol adalah himpunan kosong.
+- **Kedalaman:** Penentuan dimensi {(0, 0)} di R² sebagai nol.
+- **Istilah dan definisi:** Dimensi nol berarti ruang hanya memuat vektor nol dan tidak memiliki vektor tak nol bebas linear.
+- **Notasi:** dim{0} menyatakan dimensi ruang nol.
+- **Persamaan atau metode:** Periksa apakah ruang hanya berisi vektor nol, lalu nyatakan dimensinya nol.
+- **Asumsi dan batas:** Ruang yang dibahas adalah subruang {0} dari ruang vektor.
+- **Contoh penerapan:** Subruang {(0, 0)} dari R² memiliki dimensi nol.
+- **Kesalahan umum:** Menyatakan dimensi ruang nol sebagai satu, karena ada satu vektor di dalamnya.
+- **Keterkaitan:** Bab 3 buku ini, Subbab E untuk ruang nol. Bab 7 buku ini, Subbab E untuk basis ruang nol.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
+<summary><strong>D. Dimensi subruang dan perbandingan</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Ruang baris, ruang kolom, dan ruang nol” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membandingkan dimensi dua ruang dan dimensi subruangnya.
+- **Cakupan:** Jika W subruang dari V berdimensi hingga, maka dim W ≤ dim V.
+- **Kedalaman:** Subruang bidang di R³ memiliki dimensi dua dan garis melalui titik asal memiliki dimensi satu.
+- **Istilah dan definisi:** Subruang tidak dapat memiliki lebih banyak vektor bebas linear daripada ruang induknya.
+- **Notasi:** dim W ≤ dim V menyatakan dimensi W tidak melebihi dimensi V.
+- **Persamaan atau metode:** Bandingkan banyak unsur basis W dengan banyak unsur basis V.
+- **Asumsi dan batas:** V dan W adalah ruang vektor berdimensi hingga dengan W ⊆ V.
+- **Contoh penerapan:** Bidang x + y + z = 0 di R³ memiliki dimensi dua, sedangkan R³ memiliki dimensi tiga.
+- **Kesalahan umum:** Menganggap dua subruang berdimensi sama selalu sama sebagai himpunan.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 4 buku ini, Subbab A untuk subruang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ruang baris, ruang kolom, dan ruang nol</strong></summary>
+<summary><strong>E. Kasus batas: dimensi tidak berubah oleh pilihan basis</strong></summary>
 
-**Brief:** Uji “Ruang baris, ruang kolom, dan ruang nol” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa bahwa dimensi tetap sama walaupun basis yang dipilih berbeda.
+- **Cakupan:** Dua basis berbeda dari R² memiliki jumlah unsur yang sama.
+- **Kedalaman:** Pemeriksaan basis {(1, 0), (0, 1)} dan {(1, 1), (1, −1)} di R².
+- **Istilah dan definisi:** Setiap himpunan bebas linear dengan jumlah unsur melebihi dimensi tidak mungkin ada.
+- **Notasi:** Himpunan dengan jumlah unsur sama dengan dimensi dapat menjadi basis.
+- **Persamaan atau metode:** Hitung banyak unsur kedua basis dan bandingkan.
+- **Asumsi dan batas:** Dimensi dihitung pada ruang vektor yang sama.
+- **Contoh penerapan:** {(1, 1), (1, −1)} adalah basis R² karena bebas linear dan memiliki dua unsur.
+- **Kesalahan umum:** Menganggap dua himpunan dengan jumlah unsur sama selalu basis dari ruang yang sama.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi dimensi. Bab 7 buku ini, Subbab B untuk basis dari himpunan merentang.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 9: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
+<summary><strong>Bab 9: Koordinat terhadap basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ruang hasil kali dalam dan ortogonalitas dasar” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang hasil kali dalam dan ortogonalitas dasar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Koordinat vektor terhadap basis terurut, penentuan koordinat dengan sistem linear, dan penggunaan koordinat untuk mewakili vektor.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Ruang hasil kali dalam dan ortogonalitas dasar” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan koordinat vektor terhadap basis terurut, memeriksa hasilnya, dan menjelaskan perbedaan antara vektor dan koordinatnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ruang hasil kali dalam dan ortogonalitas dasar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Koordinat terhadap basis terurut pada ruang berdimensi hingga. Matriks transisi dibahas di Bab 15.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
+<summary><strong>A. Basis terurut dan koordinat</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Ruang hasil kali dalam dan ortogonalitas dasar” dalam Ruang Vektor dan Transformasi Linear dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan basis terurut dan koordinat vektor terhadap basis tersebut.
+- **Cakupan:** Jika B = (b₁, ⋯, bₙ) basis terurut, maka [v]_B adalah vektor koordinat c dengan v = c₁b₁ + ⋯ + cₙbₙ.
+- **Kedalaman:** Koordinat (2, −1) terhadap basis standar R² adalah dirinya sendiri.
+- **Istilah dan definisi:** Urutan unsur basis menentukan urutan koordinat sehingga basis terurut perlu dicatat.
+- **Notasi:** [v]_B menyatakan vektor koordinat v terhadap basis B.
+- **Persamaan atau metode:** Tulis v sebagai kombinasi linear unsur basis, lalu baca koefisiennya sesuai urutan.
+- **Asumsi dan batas:** B adalah basis terurut dari ruang V berdimensi hingga.
+- **Contoh penerapan:** Dengan B = ((1, 1), (0, 1)), v = (3, 2) memiliki [v]_B = (3, −1), karena 3(1, 1) + (−1)(0, 1) = (3, 2).
+- **Kesalahan umum:** Menukar urutan basis tanpa mengubah urutan koordinat, sehingga koordinat yang diperoleh salah.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk definisi basis. Bab 8 buku ini, Subbab A untuk dimensi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
+<summary><strong>B. Menentukan koordinat dengan sistem linear</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ruang hasil kali dalam dan ortogonalitas dasar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan koordinat vektor terhadap basis dengan menyelesaikan sistem linear.
+- **Cakupan:** Koordinat c memenuhi Bc = v, dengan kolom B adalah unsur basis.
+- **Kedalaman:** Penentuan koordinat v = (4, 5) terhadap basis ((1, 0), (1, 2)) di R².
+- **Istilah dan definisi:** Kolom matriks B adalah unsur basis, sehingga sistem memiliki solusi tunggal karena basis.
+- **Notasi:** B menyatakan matriks dengan unsur basis sebagai kolom; c menyatakan vektor koordinat.
+- **Persamaan atau metode:** Susun matriks B, lalu selesaikan Bc = v dengan eliminasi Gauss-Jordan.
+- **Asumsi dan batas:** Vektor v berada di ruang yang dibasiskan oleh B.
+- **Contoh penerapan:** Bc = (4, 5) memberi c₁ + c₂ = 4 dan 2c₂ = 5, sehingga c = (3/2, 5/2).
+- **Kesalahan umum:** Menghitung c sebagai v · B, bukan menyelesaikan Bc = v.
+- **Keterkaitan:** Buku 05 Bab 9 untuk eliminasi Gauss-Jordan. Buku 06 Bab 8 untuk invers sebagai alat penyelesaian.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
+<summary><strong>C. Koordinat dalam ruang polinomial dan matriks</strong></summary>
 
-**Brief:** Susun alur metode untuk “Ruang hasil kali dalam dan ortogonalitas dasar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan koordinat polinomial dan matriks terhadap basis standar ruang tersebut.
+- **Cakupan:** Koordinat polinomial a₀ + a₁x + a₂x² terhadap basis {1, x, x²} adalah (a₀, a₁, a₂).
+- **Kedalaman:** Koordinat matriks [1 2; 3 4] terhadap basis standar M_{2×2}.
+- **Istilah dan definisi:** Basis standar memberi koordinat yang sama dengan entri atau koefisien vektor tersebut.
+- **Notasi:** [p]_B menyatakan koordinat polinomial p terhadap basis B.
+- **Persamaan atau metode:** Baca koefisien polinomial atau entri matriks dalam urutan basis.
+- **Asumsi dan batas:** Ruang P₂ dan M_{2×2} dengan basis standar.
+- **Contoh penerapan:** p(x) = 2 − x + 3x² memiliki koordinat (2, −1, 3) terhadap {1, x, x²}.
+- **Kesalahan umum:** Mengubah urutan koefisien tanpa mengikuti urutan basis.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B dan C untuk ruang matriks dan polinomial. Bab 8 buku ini, Subbab B untuk dimensi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
+<summary><strong>D. Koordinat sebagai pemetaan linear</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Ruang hasil kali dalam dan ortogonalitas dasar” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memahami bahwa pemetaan v ↦ [v]_B bersifat linear dan bijektif.
+- **Cakupan:** [u + v]_B = [u]_B + [v]_B dan [cv]_B = c[v]_B.
+- **Kedalaman:** Penggunaan sifat linearitas untuk menghitung koordinat jumlah dua vektor.
+- **Istilah dan definisi:** Pemetaan koordinat menjaga kombinasi linear vektor.
+- **Notasi:** Pemetaan v ↦ [v]_B dari V ke R^n.
+- **Persamaan atau metode:** Hitung koordinat masing-masing vektor, lalu jumlahkan atau kalikan dengan skalar.
+- **Asumsi dan batas:** Basis B dan ruang V berdimensi n.
+- **Contoh penerapan:** Jika [u]_B = (1, 0) dan [v]_B = (0, 2), maka [u + v]_B = (1, 2).
+- **Kesalahan umum:** Menganggap koordinat hasil penjumlahan sama dengan jumlah vektor asal.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi koordinat. Bab 13 buku ini, Subbab A untuk sifat linearitas transformasi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ruang hasil kali dalam dan ortogonalitas dasar</strong></summary>
+<summary><strong>E. Kasus batas: vektor nol dan basis tidak lengkap</strong></summary>
 
-**Brief:** Uji “Ruang hasil kali dalam dan ortogonalitas dasar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali koordinat vektor nol dan akibat jika himpunan bukan basis.
+- **Cakupan:** Koordinat vektor nol terhadap basis apa pun adalah vektor nol.
+- **Kedalaman:** Pemeriksaan koordinat untuk himpunan yang bukan basis.
+- **Istilah dan definisi:** Koordinat hanya terdefinisi dengan tunggal jika himpunan adalah basis.
+- **Notasi:** [0]_B = 0 untuk setiap basis terurut B.
+- **Persamaan atau metode:** Sebelum menghitung koordinat, pastikan himpunan adalah basis.
+- **Asumsi dan batas:** Koordinat diambil dari himpunan basis dengan urutan tetap.
+- **Contoh penerapan:** Dua vektor (1, 0) dan (2, 0) bukan basis R², sehingga vektor (0, 1) tidak memiliki koordinat terhadap himpunan tersebut.
+- **Kesalahan umum:** Menghitung koordinat dari himpunan yang bergantung linear, lalu menganggap jawabannya tunggal.
+- **Keterkaitan:** Subbab B di bab ini untuk penentuan koordinat. Bab 7 buku ini, Subbab A untuk definisi basis.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 10: Pemetaan linear dan kernel</strong></summary>
+<summary><strong>Bab 10: Ruang null matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemetaan linear dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Pemetaan linear dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Ruang null sebagai himpunan solusi Ax = 0, cara menentukan basisnya dari bentuk RREF, dan hubungannya dengan sistem homogen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Pemetaan linear dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan ruang null suatu matriks, menyatakan solusinya sebagai kombinasi linear vektor basis, dan menghitung nulitas.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemetaan linear dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ruang null matriks atas bilangan real. Ruang kolom dan ruang baris dibahas di Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemetaan linear dan kernel</strong></summary>
+<summary><strong>A. Definisi ruang null</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Pemetaan linear dan kernel” dalam Ruang Vektor dan Transformasi Linear; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan ruang null matriks sebagai himpunan semua solusi Ax = 0.
+- **Cakupan:** Nul(A) = {x ∈ Rⁿ : Ax = 0} untuk matriks A berordo m×n.
+- **Kedalaman:** Pemeriksaan vektor (2, −1) pada A = [1 2] untuk menentukan anggota Nul(A).
+- **Istilah dan definisi:** Ruang null adalah subruang R^n yang dibentuk oleh solusi sistem homogen Ax = 0.
+- **Notasi:** Nul(A) menyatakan ruang null matriks A; dim Nul(A) disebut nulitas.
+- **Persamaan atau metode:** Substitusi x ke Ax dan periksa apakah hasilnya vektor nol di R^m.
+- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Contoh penerapan:** Nul([1 2]) = {(x, y) : x + 2y = 0}, sehingga (2, −1) ∈ Nul([1 2]).
+- **Kesalahan umum:** Menganggap Nul(A) berisi semua vektor x yang membuat entri Ax bernilai nol secara sebagian.
+- **Keterkaitan:** Bab 4 buku ini, Subbab C untuk himpunan solusi homogen. Buku 05 Bab 11 untuk solusi sistem homogen.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemetaan linear dan kernel</strong></summary>
+<summary><strong>B. Menentukan basis ruang null</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemetaan linear dan kernel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan basis ruang null dari bentuk eselon tereduksi.
+- **Cakupan:** Setiap variabel bebas menghasilkan satu vektor basis dalam solusi umum Ax = 0.
+- **Kedalaman:** Penentuan basis Nul(A) untuk A = [1 2 3; 2 4 6] dengan reduksi baris.
+- **Istilah dan definisi:** Solusi umum dinyatakan sebagai kombinasi linear vektor yang diperoleh dari setiap variabel bebas.
+- **Notasi:** Vektor basis dinotasikan v₁, ⋯, vₖ dengan k sama dengan banyaknya variabel bebas.
+- **Persamaan atau metode:** Reduksi A ke RREF, tentukan variabel bebas, lalu atur masing-masing variabel bebas bernilai 1 secara bergantian.
+- **Asumsi dan batas:** Matriks A berordo m×n dengan rank r, sehingga terdapat n − r variabel bebas.
+- **Contoh penerapan:** RREF [1 2 3; 0 0 0] memberi x₁ = −2x₂ − 3x₃ dengan x₂ dan x₃ bebas; basis Nul(A) adalah {(−2, 1, 0), (−3, 0, 1)}.
+- **Kesalahan umum:** Menganggap setiap kolom bebas menghasilkan vektor basis tanpa memeriksa bentuk RREF.
+- **Keterkaitan:** Buku 05 Bab 9 untuk RREF. Bab 7 buku ini, Subbab A untuk definisi basis.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Pemetaan linear dan kernel</strong></summary>
+<summary><strong>C. Solusi umum dan kombinasi linear vektor basis</strong></summary>
 
-**Brief:** Susun alur metode untuk “Pemetaan linear dan kernel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menulis solusi umum Ax = 0 sebagai kombinasi linear vektor basis ruang null.
+- **Cakupan:** Setiap x ∈ Nul(A) dapat ditulis sebagai t₁v₁ + ⋯ + tₖvₖ dengan tᵢ ∈ R.
+- **Kedalaman:** Penulisan solusi umum untuk matriks A dengan dua variabel bebas.
+- **Istilah dan definisi:** Vektor basis dari Nul(A) bebas linear dan merentang ruang null.
+- **Notasi:** tᵢ menyatakan parameter bebas yang dapat bernilai sembarang bilangan real.
+- **Persamaan atau metode:** Ambil parameter sebagai variabel bebas, lalu substitusi balik ke variabel utama.
+- **Asumsi dan batas:** Matriks A sama dengan matriks pada Subbab B.
+- **Contoh penerapan:** Dari Subbab B, x = s(−2, 1, 0) + t(−3, 0, 1) untuk s, t ∈ R.
+- **Kesalahan umum:** Menulis solusi tanpa parameter, sehingga kehilangan informasi bahwa variabel bebas dapat berubah.
+- **Keterkaitan:** Subbab B di bab ini untuk basis ruang null. Bab 6 buku ini, Subbab A untuk kebebasan linear vektor basis.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemetaan linear dan kernel</strong></summary>
+<summary><strong>D. Nulitas dan hubungan dengan rank</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemetaan linear dan kernel” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung nulitas matriks dan mengaitkannya dengan jumlah kolom serta rank.
+- **Cakupan:** Nulitas(A) = dim Nul(A) = n − rank(A).
+- **Kedalaman:** Nulitas matriks 3×4 dengan rank 2 adalah dua.
+- **Istilah dan definisi:** Jumlah variabel bebas sama dengan nulitas karena setiap variabel bebas menghasilkan satu vektor basis.
+- **Notasi:** Nulitas(A) menyatakan dimensi ruang null A.
+- **Persamaan atau metode:** Hitung rank dengan jumlah pivot, lalu kurangkan dari jumlah kolom.
+- **Asumsi dan batas:** Rank dihitung dari RREF A.
+- **Contoh penerapan:** A = [1 2 0 1; 0 0 1 2; 0 0 0 0] memiliki rank 2 dan nulitas 4 − 2 = 2.
+- **Kesalahan umum:** Menganggap nulitas sama dengan jumlah baris matriks.
+- **Keterkaitan:** Bab 12 buku ini, Subbab A untuk teorema rank-nulitas. Buku 06 Bab 9 untuk rank sebagai jumlah pivot.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemetaan linear dan kernel</strong></summary>
+<summary><strong>E. Kasus batas: matriks nol dan matriks invertibel</strong></summary>
 
-**Brief:** Uji “Pemetaan linear dan kernel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan ruang null pada kasus matriks nol dan matriks berinvers.
+- **Cakupan:** Nul(0) = Rⁿ untuk matriks nol berordo m×n.
+- **Kedalaman:** Ruang null matriks invertibel 2×2 hanya memuat vektor nol.
+- **Istilah dan definisi:** Pada matriks nol, setiap vektor memenuhi Ax = 0 sehingga ruang null adalah seluruh ruang domain.
+- **Notasi:** 0 pada Nul(0) menyatakan matriks nol berordo m×n.
+- **Persamaan atau metode:** Periksa apakah A memiliki pivot pada setiap kolom; jika ya, ruang null hanya {0}.
+- **Asumsi dan batas:** Matriks A berordo n×n dengan invers.
+- **Contoh penerapan:** Untuk A = I₂, Nul(I₂) = {(0, 0)} karena I₂x = 0 hanya untuk x = 0.
+- **Kesalahan umum:** Menganggap matriks invertibel memiliki ruang null tak nol karena elemen-elemennya tidak nol.
+- **Keterkaitan:** Bab 7 buku ini, Subbab B untuk basis dari ruang null. Buku 06 Bab 7 untuk syarat invers matriks.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Citra, rank, dan nullity</strong></summary>
+<summary><strong>Bab 11: Ruang kolom dan ruang baris</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Citra, rank, dan nullity” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Citra, rank, dan nullity” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Ruang kolom dan ruang baris matriks sebagai ruang yang dibentuk oleh kolom dan baris, serta cara menentukan basisnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Citra, rank, dan nullity” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menentukan basis ruang kolom dan ruang baris, menjelaskan hubungannya dengan sistem Ax = b, dan membandingkan dimensinya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Citra, rank, dan nullity” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ruang kolom dan ruang baris pada matriks atas bilangan real. Teorema dimensi lengkap dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Citra, rank, dan nullity</strong></summary>
+<summary><strong>A. Definisi ruang kolom</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Citra, rank, dan nullity” dalam Ruang Vektor dan Transformasi Linear. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan ruang kolom sebagai rentang kolom-kolom matriks.
+- **Cakupan:** Col(A) = span{kolom ke-1 dari A, ⋯, kolom ke-n dari A} ⊆ Rᵐ.
+- **Kedalaman:** Pemeriksaan vektor b ∈ Col(A) untuk A berordo 3×2.
+- **Istilah dan definisi:** Ruang kolom memuat semua vektor yang dapat dinyatakan sebagai Ax untuk suatu x.
+- **Notasi:** Col(A) menyatakan ruang kolom A; Col(A) adalah subruang Rᵐ.
+- **Persamaan atau metode:** Tulis kolom-kolom A, lalu periksa apakah b merupakan kombinasi linearnya.
+- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Contoh penerapan:** Col([1 0; 0 1; 1 1]) adalah bidang di R³ yang memuat (1, 0, 1) dan (0, 1, 1).
+- **Kesalahan umum:** Menganggap Col(A) berada di Rⁿ, padahal ruang kolom berada di Rᵐ.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk rentang. Buku 06 Bab 3 Subbab D untuk perkalian matriks dan sistem linear.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Citra, rank, dan nullity</strong></summary>
+<summary><strong>B. Basis ruang kolom</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Citra, rank, dan nullity” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan basis ruang kolom dengan memilih kolom asal yang bersesuaian dengan kolom pivot.
+- **Cakupan:** Kolom asal A yang bersesuaian dengan kolom pivot RREF membentuk basis Col(A).
+- **Kedalaman:** Penentuan basis ruang kolom dari matriks 3×3 dengan reduksi.
+- **Istilah dan definisi:** Operasi baris mengubah kombinasi linear kolom, tetapi kolom pivot pada RREF menunjukkan kolom asal yang bebas linear.
+- **Notasi:** Basis Col(A) dinyatakan dengan kolom asli A, bukan kolom hasil reduksi.
+- **Persamaan atau metode:** Reduksi A ke RREF, catat posisi pivot, lalu ambil kolom asli pada posisi tersebut.
+- **Asumsi dan batas:** Matriks A berordo m×n dengan rank r.
+- **Contoh penerapan:** A = [1 2 3; 2 4 7; 1 2 4] memiliki kolom pivot 1 dan 3, sehingga basis Col(A) adalah {(1, 2, 1), (3, 7, 4)}.
+- **Kesalahan umum:** Mengambil kolom hasil RREF sebagai basis ruang kolom A.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 6 buku ini, Subbab A untuk kebebasan linear. Buku 06 Bab 9 untuk rank.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Citra, rank, dan nullity</strong></summary>
+<summary><strong>C. Definisi ruang baris</strong></summary>
 
-**Brief:** Susun alur metode untuk “Citra, rank, dan nullity”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan ruang baris sebagai rentang baris-baris matriks.
+- **Cakupan:** Row(A) = span{baris ke-1 dari A, ⋯, baris ke-m dari A} ⊆ Rⁿ.
+- **Kedalaman:** Penentuan ruang baris dari matriks 2×3 dan penulisan vektor barisnya.
+- **Istilah dan definisi:** Ruang baris adalah subruang Rⁿ yang dibentuk oleh vektor baris A.
+- **Notasi:** Row(A) menyatakan ruang baris A; vektor baris dipandang sebagai vektor di Rⁿ.
+- **Persamaan atau metode:** Tulis setiap baris sebagai vektor di Rⁿ, lalu periksa rentangnya.
+- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Contoh penerapan:** Row([1 2 3; 0 1 1]) = span{(1, 2, 3), (0, 1, 1)} ⊆ R³.
+- **Kesalahan umum:** Menganggap ruang baris dan ruang kolom selalu berdimensi sama tanpa memeriksa rank.
+- **Keterkaitan:** Buku 06 Bab 1 Subbab B untuk vektor baris. Bab 11 buku ini, Subbab D untuk basis ruang baris.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Citra, rank, dan nullity</strong></summary>
+<summary><strong>D. Basis ruang baris</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Citra, rank, dan nullity” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan basis ruang baris melalui bentuk eselon baris.
+- **Cakupan:** Baris tidak nol dari RREF A membentuk basis Row(A).
+- **Kedalaman:** Penentuan basis ruang baris dari matriks yang sama dengan Subbab B.
+- **Istilah dan definisi:** Operasi baris tidak mengubah ruang baris, sehingga baris tidak nol RREF merentang ruang baris asal.
+- **Notasi:** Basis Row(A) berisi baris RREF yang tidak nol.
+- **Persamaan atau metode:** Reduksi A ke RREF, lalu ambil semua baris tidak nol.
+- **Asumsi dan batas:** Matriks A berordo m×n dengan rank r.
+- **Contoh penerapan:** Dari RREF A pada Subbab B, basis Row(A) adalah {(1, 2, 0), (0, 0, 1)}.
+- **Kesalahan umum:** Mengambil baris asal A sebagai basis ruang baris tanpa melakukan reduksi.
+- **Keterkaitan:** Subbab C di bab ini untuk definisi. Bab 11 buku ini, Subbab B untuk basis ruang kolom dengan kolom pivot.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Citra, rank, dan nullity</strong></summary>
+<summary><strong>E. Kasus batas: ruang kolom dan ruang baris matriks nol</strong></summary>
 
-**Brief:** Uji “Citra, rank, dan nullity” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan ruang kolom dan ruang baris pada matriks nol.
+- **Cakupan:** Col(0) = {0} ⊆ Rᵐ dan Row(0) = {0} ⊆ Rⁿ.
+- **Kedalaman:** Pemeriksaan matriks nol berordo 2×3 dan vektor nol pada kedua ruang.
+- **Istilah dan definisi:** Matriks nol tidak memiliki baris atau kolom pivot sehingga kedua ruang hanya memuat vektor nol.
+- **Notasi:** 0 menyatakan matriks nol dan vektor nol pada ruang yang sesuai.
+- **Persamaan atau metode:** Periksa rank; jika rank nol, ruang kolom dan ruang baris berdimensi nol.
+- **Asumsi dan batas:** Matriks nol berordo m×n dengan semua entri bernilai nol.
+- **Contoh penerapan:** Untuk matriks nol 2×3, dim Col = 0 dan dim Row = 0.
+- **Kesalahan umum:** Menganggap ruang kolom matriks nol berisi semua vektor di Rᵐ.
+- **Keterkaitan:** Subbab B dan D di bab ini untuk basis. Bab 12 buku ini, Subbab A untuk rank.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 12: Matriks representasi transformasi</strong></summary>
+<summary><strong>Bab 12: Rank dan teorema dimensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Matriks representasi transformasi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Matriks representasi transformasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Rank sebagai dimensi ruang kolom dan ruang baris, kesamaan keduanya, serta teorema rank-nulitas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Matriks representasi transformasi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menghitung rank dengan dua cara, menjelaskan mengapa rank baris sama dengan rank kolom, dan memakai teorema rank-nulitas.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Matriks representasi transformasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rank dan teorema dimensi pada matriks atas bilangan real. Penerapan pada transformasi linear dibahas di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Matriks representasi transformasi</strong></summary>
+<summary><strong>A. Rank dan teorema rank-nulitas</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Matriks representasi transformasi” dalam Ruang Vektor dan Transformasi Linear, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan rank matriks sebagai dimensi ruang kolom dan teorema rank-nulitas.
+- **Cakupan:** rank(A) = dim Col(A) dan rank(A) + nulitas(A) = n untuk A berordo m×n.
+- **Kedalaman:** Penerapan teorema pada matriks 4×5 dengan rank 3.
+- **Istilah dan definisi:** Teorema ini menghubungkan banyaknya kolom dengan kolom pivot dan variabel bebas.
+- **Notasi:** rank(A) menyatakan rank A; nulitas(A) = dim Nul(A).
+- **Persamaan atau metode:** Hitung rank dari jumlah pivot, lalu hitung nulitas dengan n − rank(A).
+- **Asumsi dan batas:** A adalah matriks berordo m×n dengan entri real.
+- **Contoh penerapan:** A berordo 4×5 dengan rank 3 memiliki nulitas 5 − 3 = 2.
+- **Kesalahan umum:** Menganggap rank(A) sama dengan jumlah baris m tanpa memeriksa pivot.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk nulitas. Buku 06 Bab 9 untuk rank matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Matriks representasi transformasi</strong></summary>
+<summary><strong>B. Rank baris sama dengan rank kolom</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Matriks representasi transformasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan atau menggunakan fakta bahwa dimensi ruang baris sama dengan dimensi ruang kolom.
+- **Cakupan:** dim Row(A) = dim Col(A) = rank(A) untuk setiap matriks A.
+- **Kedalaman:** Pemeriksaan pada matriks 3×3 dengan RREF yang sama untuk ruang baris dan kolom.
+- **Istilah dan definisi:** Banyaknya baris tidak nol RREF sama dengan banyaknya kolom pivot.
+- **Notasi:** rank(Aᵀ) menyatakan rank transpos A.
+- **Persamaan atau metode:** Hitung jumlah pivot pada RREF A, lalu bandingkan dengan jumlah baris tidak nol.
+- **Asumsi dan batas:** A adalah matriks dengan entri real.
+- **Contoh penerapan:** Pada matriks dengan RREF memiliki dua pivot, dim Row(A) = dim Col(A) = 2.
+- **Kesalahan umum:** Menganggap ruang baris dan ruang kolom sama sebagai himpunan vektor.
+- **Keterkaitan:** Subbab A di bab ini untuk rank. Bab 11 buku ini, Subbab B dan D untuk basis ruang kolom dan baris.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Matriks representasi transformasi</strong></summary>
+<summary><strong>C. Rank transpos</strong></summary>
 
-**Brief:** Susun alur metode untuk “Matriks representasi transformasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa rank transpos sama dengan rank matriks asal.
+- **Cakupan:** rank(Aᵀ) = rank(A) untuk setiap matriks A.
+- **Kedalaman:** Penerapan pada matriks 2×3 dengan transposenya yang berordo 3×2.
+- **Istilah dan definisi:** Kesamaan rank transpos muncul dari kesamaan dimensi ruang baris dan ruang kolom.
+- **Notasi:** Aᵀ menyatakan transpos matriks A.
+- **Persamaan atau metode:** Bandingkan rank A dengan rank Aᵀ menggunakan teorema pada Subbab B.
+- **Asumsi dan batas:** A adalah matriks dengan entri real.
+- **Contoh penerapan:** A = [1 2 3; 2 4 6] memiliki rank 1, dan Aᵀ juga memiliki rank 1.
+- **Kesalahan umum:** Menganggap rank(Aᵀ) selalu sama dengan m atau n tanpa menghitung pivot.
+- **Keterkaitan:** Buku 06 Bab 4 untuk transpos. Bab 11 buku ini, Subbab C untuk ruang baris.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Matriks representasi transformasi</strong></summary>
+<summary><strong>D. Rank dan sistem linear</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Matriks representasi transformasi” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan rank untuk menilai konsistensi dan jumlah solusi sistem Ax = b.
+- **Cakupan:** Sistem Ax = b konsisten jika dan hanya jika rank[A | b] = rank(A).
+- **Kedalaman:** Penilaian konsistensi sistem dengan rank koefisien dan rank matriks augmentasi.
+- **Istilah dan definisi:** Jika konsisten dan rank(A) = n, solusi tunggal; jika rank(A) < n, solusi tak hingga.
+- **Notasi:** [A | b] menyatakan matriks augmentasi.
+- **Persamaan atau metode:** Hitung rank A dan rank [A | b], lalu bandingkan dengan jumlah variabel n.
+- **Asumsi dan batas:** Sistem linear atas bilangan real dengan n variabel.
+- **Contoh penerapan:** Sistem dengan rank(A) = 2, rank[A | b] = 2, dan n = 3 memiliki tak hingga solusi.
+- **Kesalahan umum:** Menilai konsistensi dari rank A saja tanpa memeriksa rank matriks augmentasi.
+- **Keterkaitan:** Buku 05 Bab 10 untuk tiga kelas solusi. Bab 10 buku ini, Subbab C untuk solusi umum.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Matriks representasi transformasi</strong></summary>
+<summary><strong>E. Kasus batas: rank nol dan rank penuh</strong></summary>
 
-**Brief:** Uji “Matriks representasi transformasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali rank nol dan rank penuh pada matriks berordo m×n.
+- **Cakupan:** rank(A) = 0 hanya jika A adalah matriks nol.
+- **Kedalaman:** Pemeriksaan matriks nol dan matriks I₃ untuk rank nol dan rank penuh.
+- **Istilah dan definisi:** Rank penuh berarti rank(A) = min(m, n).
+- **Notasi:** rank penuh adalah nilai maksimum rank untuk ordo m×n.
+- **Persamaan atau metode:** Periksa apakah semua entri nol untuk rank nol, atau apakah pivot mencapai min(m, n).
+- **Asumsi dan batas:** Matriks berordo m×n dengan entri real.
+- **Contoh penerapan:** I₃ memiliki rank 3, sedangkan matriks nol 3×3 memiliki rank 0.
+- **Kesalahan umum:** Menganggap rank matriks selalu sama dengan jumlah entri tak nol.
+- **Keterkaitan:** Subbab A di bab ini untuk teorema rank-nulitas. Bab 10 buku ini, Subbab E untuk matriks nol.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 13: Perubahan basis dan matriks transisi</strong></summary>
+<summary><strong>Bab 13: Transformasi linear: definisi dan contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perubahan basis dan matriks transisi” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Perubahan basis dan matriks transisi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Transformasi linear sebagai pemetaan antar ruang vektor yang mempertahankan penjumlahan dan perkalian skalar, serta contoh standarnya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Perubahan basis dan matriks transisi” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat memeriksa linearitas suatu pemetaan, menyatakan transformasi matriks, dan membedakan pemetaan linear dari pemetaan tak linear.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perubahan basis dan matriks transisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Transformasi linear antara ruang vektor atas R. Kernel dan citra dibahas di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perubahan basis dan matriks transisi</strong></summary>
+<summary><strong>A. Definisi transformasi linear</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Perubahan basis dan matriks transisi” dalam Ruang Vektor dan Transformasi Linear.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan definisi transformasi linear antara dua ruang vektor.
+- **Cakupan:** T: V → W linear jika T(u + v) = T(u) + T(v) dan T(cu) = cT(u).
+- **Kedalaman:** Pemeriksaan T(x, y) = (x + y, x − y) sebagai transformasi linear dari R² ke R².
+- **Istilah dan definisi:** Transformasi linear mempertahankan kombinasi linear vektor.
+- **Notasi:** T: V → W menyatakan pemetaan dari V ke W; V dan W adalah ruang vektor atas R.
+- **Persamaan atau metode:** Periksa kedua sifat dengan vektor umum u, v dan skalar c.
+- **Asumsi dan batas:** V dan W adalah ruang vektor atas R yang sama.
+- **Contoh penerapan:** T(x, y) = (x + y, x − y): T(u + v) = T(u) + T(v) dan T(cu) = cT(u) dapat diperiksa langsung.
+- **Kesalahan umum:** Menganggap setiap pemetaan yang menghasilkan vektor dengan komponen linear adalah transformasi linear tanpa memeriksa kedua sifat.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk definisi ruang vektor. Bab 3 buku ini, Subbab B untuk ruang matriks sebagai contoh.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perubahan basis dan matriks transisi</strong></summary>
+<summary><strong>B. Transformasi matriks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perubahan basis dan matriks transisi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan transformasi T(x) = Ax sebagai transformasi linear.
+- **Cakupan:** Setiap matriks A berordo m×n mendefinisikan T: Rⁿ → Rᵐ dengan T(x) = Ax.
+- **Kedalaman:** Penentuan T(x) untuk A = [1 0; 2 1] dan x = (3, 4).
+- **Istilah dan definisi:** Sifat distributif dan homogenitas perkalian matriks menjamin linearitas.
+- **Notasi:** T_A menyatakan transformasi matriks yang didefinisikan oleh A.
+- **Persamaan atau metode:** Hitung A(u + v) = Au + Av dan A(cu) = cAu dari sifat perkalian matriks.
+- **Asumsi dan batas:** A adalah matriks dengan entri real.
+- **Contoh penerapan:** A = [1 0; 2 1] memberi T(3, 4) = (3, 10).
+- **Kesalahan umum:** Menganggap T(x) = Ax + b dengan b ≠ 0 adalah transformasi linear.
+- **Keterkaitan:** Buku 06 Bab 3 untuk perkalian matriks dan Subbab D untuk sistem linear. Bab 15 buku ini untuk representasi matriks.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Perubahan basis dan matriks transisi</strong></summary>
+<summary><strong>C. Contoh transformasi linear geometris</strong></summary>
 
-**Brief:** Susun alur metode untuk “Perubahan basis dan matriks transisi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali rotasi, refleksi, dan penskalaan sebagai transformasi linear di R².
+- **Cakupan:** Rotasi, refleksi, dan penskalaan pada R² memiliki representasi matriks.
+- **Kedalaman:** Penentuan matriks rotasi sebesar 90 derajat berlawanan arah jarum jam.
+- **Istilah dan definisi:** Transformasi geometris ini mempertahankan titik asal dan kombinasi linear.
+- **Notasi:** R_θ menyatakan rotasi dengan sudut θ berlawanan arah jarum jam.
+- **Persamaan atau metode:** Tentukan bayangan vektor basis standar, lalu susun kolom matriks dari bayangan tersebut.
+- **Asumsi dan batas:** Transformasi dipandang pada bidang R².
+- **Contoh penerapan:** Rotasi 90 derajat memiliki matriks [0 −1; 1 0] karena e₁ ↦ e₂ dan e₂ ↦ −e₁.
+- **Kesalahan umum:** Menganggap translasi di bidang sebagai transformasi linear, padahal translasi tidak mempertahankan titik asal.
+- **Keterkaitan:** Subbab B di bab ini untuk transformasi matriks. Bab 1 buku ini, Subbab A untuk notasi R^n.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perubahan basis dan matriks transisi</strong></summary>
+<summary><strong>D. Contoh pemetaan yang bukan transformasi linear</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Perubahan basis dan matriks transisi” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa kegagalan linearitas pada pemetaan yang tampak sederhana.
+- **Cakupan:** T(x) = x + 1 gagal karena T(0) = 1 ≠ 0.
+- **Kedalaman:** Pemeriksaan T(x) = x² dan T(x) = x + 1 pada bilangan real.
+- **Istilah dan definisi:** Setiap transformasi linear harus memetakan vektor nol ke vektor nol.
+- **Notasi:** T(0) menyatakan bayangan vektor nol di bawah T.
+- **Persamaan atau metode:** Hitung T(0) dan periksa apakah T(u + v) = T(u) + T(v).
+- **Asumsi dan batas:** Pemetaan dari R ke R dengan operasi bilangan real biasa.
+- **Contoh penerapan:** T(x) = x² memberi T(1 + 1) = 4 ≠ 2 = T(1) + T(1), sehingga tidak linear.
+- **Kesalahan umum:** Menganggap pemetaan yang mempertahankan penjumlahan secara sebagian sudah pasti linear.
+- **Keterkaitan:** Subbab A di bab ini untuk definisi. Bab 2 buku ini, Subbab D untuk sifat turunan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perubahan basis dan matriks transisi</strong></summary>
+<summary><strong>E. Kasus batas: transformasi nol dan identitas</strong></summary>
 
-**Brief:** Uji “Perubahan basis dan matriks transisi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali transformasi nol dan transformasi identitas sebagai contoh linear.
+- **Cakupan:** T(v) = 0 untuk semua v adalah transformasi nol, dan T(v) = v adalah transformasi identitas.
+- **Kedalaman:** Pemeriksaan transformasi nol dan identitas pada R³.
+- **Istilah dan definisi:** Transformasi nol dan identitas keduanya memenuhi definisi linearitas.
+- **Notasi:** 0 menyatakan transformasi nol dan I menyatakan transformasi identitas.
+- **Persamaan atau metode:** Periksa bahwa bayangan setiap vektor memenuhi sifat penjumlahan dan skalar.
+- **Asumsi dan batas:** Transformasi didefinisikan pada ruang vektor yang sama.
+- **Contoh penerapan:** Transformasi identitas pada R³ memiliki matriks I₃ dan transformasi nol memiliki matriks nol.
+- **Kesalahan umum:** Menganggap transformasi nol bukan transformasi linear karena hasilnya tidak memuat informasi.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk aksioma elemen netral. Buku 06 Bab 5 untuk matriks identitas.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 14: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
+<summary><strong>Bab 14: Kernel, citra, injektivitas, dan surjektivitas</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Isomorfisme ruang vektor berdimensi hingga” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme ruang vektor berdimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Kernel dan citra transformasi linear, syarat injektif dan surjektif, serta teorema dimensi untuk transformasi linear.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Isomorfisme ruang vektor berdimensi hingga” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menentukan kernel dan citra suatu transformasi, memeriksa injektivitas dan surjektivitas, dan memakai dimensi untuk menilai hasilnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Isomorfisme ruang vektor berdimensi hingga” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kernel dan citra pada transformasi linear berhingga dimensi. Representasi matriks dibahas di Bab 15.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
+<summary><strong>A. Kernel dan citra</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Isomorfisme ruang vektor berdimensi hingga” pada Ruang Vektor dan Transformasi Linear.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan kernel dan citra suatu transformasi linear.
+- **Cakupan:** ker(T) = {v ∈ V : T(v) = 0} dan R(T) = {T(v) : v ∈ V}.
+- **Kedalaman:** Penentuan kernel dan citra untuk A = [1 1 0; 0 0 1] yang mewakili transformasi dari R³ ke R².
+- **Istilah dan definisi:** Kernel adalah subruang V dan citra adalah subruang W.
+- **Notasi:** ker(T) menyatakan kernel T; R(T) menyatakan citra T.
+- **Persamaan atau metode:** Untuk kernel, selesaikan T(v) = 0; untuk citra, tentukan rentang kolom matriks transformasi.
+- **Asumsi dan batas:** T: V → W linear dengan V dan W berhingga dimensi.
+- **Contoh penerapan:** ker(T) = span{(−1, 1, 0)} dan R(T) = R², karena kolom-kolom A merentang R².
+- **Kesalahan umum:** Menganggap citra T sama dengan W, padahal citra hanya sebagian W jika T tidak surjektif.
+- **Keterkaitan:** Bab 10 buku ini, Subbab A untuk ruang null. Bab 11 buku ini, Subbab A untuk ruang kolom.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
+<summary><strong>B. Injektivitas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Isomorfisme ruang vektor berdimensi hingga” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah transformasi linear bersifat injektif melalui kernelnya.
+- **Cakupan:** T injektif jika dan hanya jika ker(T) = {0}.
+- **Kedalaman:** Pemeriksaan T(x, y) = (x + y, x − y) untuk injektivitas.
+- **Istilah dan definisi:** Transformasi linear injektif tidak menggabungkan dua vektor berbeda menjadi bayangan yang sama.
+- **Notasi:** Injektif berarti T(u) = T(v) hanya jika u = v.
+- **Persamaan atau metode:** Selesaikan T(v) = 0; jika hanya solusi nol, transformasi injektif.
+- **Asumsi dan batas:** T adalah transformasi linear antara ruang vektor atas R.
+- **Contoh penerapan:** x + y = 0 dan x − y = 0 hanya dipenuhi (0, 0), sehingga T injektif.
+- **Kesalahan umum:** Menyimpulkan injektivitas dari dimensi ruang asal yang kecil tanpa memeriksa kernel.
+- **Keterkaitan:** Subbab A di bab ini untuk kernel. Bab 12 buku ini, Subbab A untuk teorema rank-nulitas.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
+<summary><strong>C. Surjektivitas</strong></summary>
 
-**Brief:** Susun alur metode untuk “Isomorfisme ruang vektor berdimensi hingga”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa apakah transformasi linear bersifat surjektif melalui citranya.
+- **Cakupan:** T surjektif jika dan hanya jika R(T) = W.
+- **Kedalaman:** Pemeriksaan T(x, y) = (x, y, 0) sebagai pemetaan dari R² ke R³.
+- **Istilah dan definisi:** Transformasi surjektif mencapai setiap vektor di kodomain.
+- **Notasi:** Surjektif berarti untuk setiap w ∈ W terdapat v ∈ V dengan T(v) = w.
+- **Persamaan atau metode:** Bandingkan rentang kolom matriks dengan kodomain W.
+- **Asumsi dan batas:** W adalah kodomain transformasi.
+- **Contoh penerapan:** R(T) = {(x, y, 0)} adalah bidang di R³, sehingga T tidak surjektif ke R³.
+- **Kesalahan umum:** Menganggap setiap transformasi dari R² ke R³ surjektif karena domainnya lebih kecil.
+- **Keterkaitan:** Subbab A di bab ini untuk citra. Bab 13 buku ini, Subbab A untuk definisi transformasi linear.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
+<summary><strong>D. Teorema dimensi untuk transformasi linear</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Isomorfisme ruang vektor berdimensi hingga” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menggunakan teorema dimensi untuk menghubungkan dimensi domain, kernel, dan citra.
+- **Cakupan:** dim V = dim ker(T) + dim R(T) untuk V berhingga dimensi.
+- **Kedalaman:** Penerapan teorema pada transformasi dari R³ ke R² dengan kernel satu dimensi.
+- **Istilah dan definisi:** Teorema ini sama dengan teorema rank-nulitas untuk matriks yang mewakili T.
+- **Notasi:** dim ker(T) menyatakan nulitas T dan dim R(T) menyatakan rank T.
+- **Persamaan atau metode:** Hitung dimensi kernel, lalu kurangkan dari dimensi domain untuk memperoleh dimensi citra.
+- **Asumsi dan batas:** V berdimensi hingga dan T: V → W linear.
+- **Contoh penerapan:** Untuk A = [1 1 0; 0 0 1], 3 = 1 + 2 sehingga dim R(T) = 2.
+- **Kesalahan umum:** Menganggap dim R(T) selalu sama dengan dim V tanpa memeriksa kernel.
+- **Keterkaitan:** Bab 12 buku ini, Subbab A untuk rank dan nulitas matriks. Bab 8 buku ini, Subbab A untuk definisi dimensi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Isomorfisme ruang vektor berdimensi hingga</strong></summary>
+<summary><strong>E. Kasus batas: transformasi nol dan identitas</strong></summary>
 
-**Brief:** Uji “Isomorfisme ruang vektor berdimensi hingga” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan kernel dan citra pada transformasi nol dan transformasi identitas.
+- **Cakupan:** Untuk transformasi nol, ker(T) = V dan R(T) = {0}.
+- **Kedalaman:** Pemeriksaan transformasi identitas pada R³ sebagai transformasi injektif dan surjektif.
+- **Istilah dan definisi:** Transformasi identitas memiliki kernel {0} dan citra V sehingga bijektif.
+- **Notasi:** I menyatakan transformasi identitas pada V.
+- **Persamaan atau metode:** Periksa kernel dan citra secara langsung dari definisi transformasi.
+- **Asumsi dan batas:** Transformasi didefinisikan pada ruang vektor V yang sama.
+- **Contoh penerapan:** Untuk transformasi identitas pada R³, ker(I) = {0} dan R(I) = R³.
+- **Kesalahan umum:** Menganggap transformasi nol injektif karena domainnya tidak kosong.
+- **Keterkaitan:** Subbab A di bab ini untuk kernel dan citra. Bab 13 buku ini, Subbab E untuk transformasi nol dan identitas.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 15: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
+<summary><strong>Bab 15: Representasi matriks dan perubahan basis</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pembuktian teorema dan pemecahan masalah struktural” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Pembuktian teorema dan pemecahan masalah struktural”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Matriks representasi transformasi linear terhadap basis, matriks transisi antarbasis, dan hubungan antarrepresentasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Pembuktian teorema dan pemecahan masalah struktural”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menyusun matriks representasi transformasi terhadap basis yang diberikan, menghitung matriks transisi, dan memeriksa hasil representasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pembuktian teorema dan pemecahan masalah struktural” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada ruang vektor dan transformasi linear berdimensi hingga; nilai eigen dibahas di Buku 08 dan modul atas gelanggang di Buku 15. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Representasi transformasi linear pada ruang berdimensi hingga atas R. Nilai eigen dan diagonalisasi dibahas di Buku 08.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
+<summary><strong>A. Matriks representasi terhadap basis</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Pembuktian teorema dan pemecahan masalah struktural” dalam Ruang Vektor dan Transformasi Linear dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun matriks representasi transformasi linear terhadap basis domain dan kodomain.
+- **Cakupan:** Kolom ke-j dari [T]_{C←B} adalah koordinat T(bⱼ) terhadap basis C.
+- **Kedalaman:** Penyusunan [T]_{C←B} untuk T(x, y) = (2x, y) dengan B = ((1, 1), (0, 1)) dan C basis standar.
+- **Istilah dan definisi:** Matriks representasi merekam bayangan setiap unsur basis domain dalam koordinat basis kodomain.
+- **Notasi:** [T]_{C←B} menyatakan matriks representasi dari basis B ke basis C.
+- **Persamaan atau metode:** Hitung T(bⱼ) untuk setiap unsur basis, lalu tulis koordinatnya sebagai kolom.
+- **Asumsi dan batas:** T: R² → R² dengan T linear dan basis B serta C diberikan.
+- **Contoh penerapan:** T(1, 1) = (2, 1) dan T(0, 1) = (0, 1), sehingga [T]_{C←B} = [2 0; 1 1].
+- **Kesalahan umum:** Menyusun kolom dari bayangan T(bⱼ) tanpa mengubahnya ke koordinat basis C.
+- **Keterkaitan:** Bab 9 buku ini, Subbab A untuk koordinat. Bab 13 buku ini, Subbab B untuk transformasi matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
+<summary><strong>B. Matriks transisi antarbasis</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pembuktian teorema dan pemecahan masalah struktural” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung matriks transisi yang mengubah koordinat dari satu basis ke basis lain.
+- **Cakupan:** Jika P adalah matriks dengan kolom unsur basis B terhadap basis standar, maka [v]_E = P[v]_B.
+- **Kedalaman:** Penentuan P untuk basis B = ((1, 1), (0, 1)) di R² dan pemeriksaan v = (3, 2).
+- **Istilah dan definisi:** Matriks transisi P berisi unsur basis asal sebagai kolom.
+- **Notasi:** P menyatakan matriks transisi dari basis B ke basis standar E.
+- **Persamaan atau metode:** Susun unsur basis sebagai kolom P, lalu hitung [v]_E sebagai P[v]_B.
+- **Asumsi dan batas:** E adalah basis standar R^n dan B adalah basis lain.
+- **Contoh penerapan:** P = [1 0; 1 1] dan [v]_B = (3, −1) memberi P(3, −1) = (3, 2).
+- **Kesalahan umum:** Menulis P sebagai baris unsur basis, bukan sebagai kolom.
+- **Keterkaitan:** Subbab B dan C di Bab 9 untuk koordinat. Buku 06 Bab 7 untuk invers matriks transisi.
 
 </details>
 
 <details>
-<summary><strong>C. Metode dan penalaran: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
+<summary><strong>C. Representasi transformasi terhadap basis yang sama</strong></summary>
 
-**Brief:** Susun alur metode untuk “Pembuktian teorema dan pemecahan masalah struktural”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung matriks representasi suatu transformasi terhadap satu basis dengan rumus P⁻¹AP.
+- **Cakupan:** Jika A adalah matriks standar T dan P memuat basis B sebagai kolom, maka [T]_B = P⁻¹AP.
+- **Kedalaman:** Penentuan [T]_B untuk A = [2 0; 0 1] dan basis B pada Subbab B.
+- **Istilah dan definisi:** Rumus ini berasal dari perubahan koordinat pada domain dan kodomain yang sama.
+- **Notasi:** [T]_B menyatakan matriks representasi T terhadap basis B pada domain dan kodomain.
+- **Persamaan atau metode:** Hitung AP, lalu kalikan dengan P⁻¹ dari kiri.
+- **Asumsi dan batas:** A adalah matriks standar T dan P invertibel.
+- **Contoh penerapan:** P⁻¹AP = [1 0; −1 1][2 0; 1 1] = [2 0; −1 1] = [T]_B.
+- **Kesalahan umum:** Menggunakan P AP⁻¹ alih-alih P⁻¹AP sehingga urutan perkalian terbalik.
+- **Keterkaitan:** Buku 06 Bab 7 untuk invers matriks. Subbab B di bab ini untuk matriks transisi.
 
 </details>
 
 <details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
+<summary><strong>D. Pemeriksaan representasi</strong></summary>
 
-**Brief:** Berikan contoh kerja nontrivial tentang “Pembuktian teorema dan pemecahan masalah struktural” dalam Ruang Vektor dan Transformasi Linear; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memeriksa matriks representasi dengan membandingkan T(v) dan hasil kali matriks dengan koordinat.
+- **Cakupan:** [T(v)]_C = [T]_{C←B}[v]_B untuk setiap v ∈ V.
+- **Kedalaman:** Pemeriksaan untuk v = (3, 2) dengan representasi [T]_B.
+- **Istilah dan definisi:** Pemeriksaan ini memastikan konvensi kolom dan urutan basis sudah benar.
+- **Notasi:** [T(v)]_B menyatakan koordinat T(v) terhadap basis B.
+- **Persamaan atau metode:** Hitung [v]_B, kalikan dengan matriks representasi, lalu bandingkan dengan koordinat T(v).
+- **Asumsi dan batas:** Pemeriksaan dilakukan dengan basis B pada domain dan kodomain yang sama.
+- **Contoh penerapan:** [T]_B(3, −1) = (6, −4), dan T(v) = (6, 2) memiliki koordinat (6, −4) terhadap B.
+- **Kesalahan umum:** Menganggap cukup memeriksa satu kolom matriks tanpa memeriksa vektor umum.
+- **Keterkaitan:** Subbab C di bab ini untuk rumus representasi. Bab 9 buku ini, Subbab B untuk penentuan koordinat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pembuktian teorema dan pemecahan masalah struktural</strong></summary>
+<summary><strong>E. Kasus batas: representasi dan rank</strong></summary>
 
-**Brief:** Uji “Pembuktian teorema dan pemecahan masalah struktural” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengenali bahwa representasi berbeda untuk basis berbeda tetapi rank transformasi tetap.
+- **Cakupan:** Matriks representasi terhadap basis berbeda bersifat serupa, dan rank tetap sama.
+- **Kedalaman:** Pemeriksaan rank A dan [T]_B untuk contoh pada subbab C.
+- **Istilah dan definisi:** Rank adalah dimensi citra, sehingga tidak bergantung pada pilihan basis.
+- **Notasi:** rank([T]_B) = rank(A) = dim R(T).
+- **Persamaan atau metode:** Hitung rank kedua matriks dan bandingkan dengan dimensi citra T.
+- **Asumsi dan batas:** T: R² → R² memiliki citra berdimensi dua.
+- **Contoh penerapan:** rank(A) = 2 dan rank([T]_B) = 2 karena kedua matriks invertibel.
+- **Kesalahan umum:** Menyimpulkan bahwa matriks representasi selalu sama dengan matriks standar tanpa memeriksa basis.
+- **Keterkaitan:** Subbab C di bab ini untuk rumus representasi. Bab 14 buku ini, Subbab D untuk teorema dimensi transformasi.
 
 </details>
 
@@ -8759,6 +10268,7 @@
 </details>
 
 ---
+
 
 <details>
 <summary><strong>Buku 08: Nilai Eigen dan Diagonalisasi: Spektrum dan Dinamika Linear</strong></summary>
