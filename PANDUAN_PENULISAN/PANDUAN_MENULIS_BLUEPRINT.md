@@ -54,7 +54,7 @@ Jangan mencampur kedua peran tersebut tanpa kejelasan. Jika pekerjaan membutuhka
 AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Agent menyatakan berhasil. Verifikasi harus didasarkan pada hasil aktual yang dapat diperiksa.
 
 </details>
-
+---
 </details>
 </details>
 <details>
