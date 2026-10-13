@@ -32279,63 +32279,117 @@
 <details>
 <summary><strong>Buku 23: Geometri Aljabar: Polinomial, Himpunan Aljabar, dan Cincin Koordinat</strong></summary>
 
-**Fokus:** Geometri Aljabar — Himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz, komponen irreduksibel, kurva, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, dan resultan.
+**Fokus:** Geometri Aljabar: himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz sebagai penghubung, komponen irreduksibel, kurva dan konik, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, resultan, dan parametrisasi.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 03 untuk polinomial, Buku 12 untuk gelanggang/ideal, dan Buku 16 untuk ideal prima, radikal, serta lokalisasi. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan.
+**Posisi dalam seri:** Buku kedua puluh tiga cabang Aljabar, sesudah Buku 22. Buku 03 Bab 7 dan Bab 10, Buku 12 Bab 8 dan Bab 11, serta Buku 16 Bab 2 dan Bab 4 dirujuk sebagai prasyarat dan pembanding.
 
-**Tujuan buku:** Menghubungkan ideal polinomial dengan himpunan geometri afin di bawah asumsi medan yang dinyatakan.
+**Prasyarat:** Buku 03 untuk polinomial dan teorema faktor, Buku 12 untuk ideal dan teorema isomorfisme gelanggang, dan Buku 16 untuk ideal prima, radikal, dan lokalisasi. Eliminasi dan resultan merujuk Buku 21 Bab 9 dan Bab 12. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan.
 
-**Cakupan:** Himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz, komponen irreduksibel, kurva, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, dan resultan.
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (persamaan, himpunan aljabar, polinomial multivariabel, ideal, cincin koordinat, Nullstellensatz, komponen irreduksibel, kurva, singularitas, dan pemetaan). Pengayaan: Bab 11 sampai Bab 15 (perpotongan, eliminasi dan resultan, parametrisasi, invarian, dan contoh analisis).
 
-**Batas cakupan:** Varietas projektif, skema, kohomologi, dan generalisasi Nullstellensatz di luar asumsi yang disebutkan tidak dibahas.
+**Tujuan buku:** Menghubungkan ideal polinomial dengan himpunan geometri afin di bawah asumsi medan yang dinyatakan secara eksplisit.
 
-**Hasil belajar:** Membangun himpunan nol dan cincin koordinat; membedakan ideal dari varietas afin; menerapkan versi Nullstellensatz dengan medan dasar dan asumsi eksplisit; menggunakan eliminasi/resultan pada contoh; mengidentifikasi batas analisis singularitas dasar.
+**Cakupan:** Himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz versi dasar, komponen irreduksibel, kurva dan konik, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, resultan, dan parametrisasi rasional.
 
-**Pola evaluasi:** Nilai penentuan medan dasar, himpunan nol/cincin koordinat, penerapan Nullstellensatz, dan pemeriksaan hasil eliminasi.
+**Batas cakupan:** Varietas projektif, skema, kohomologi, dan generalisasi Nullstellensatz di luar medan aljabar tertutup tidak dibahas. Ideal prima, radikal, dan lokalisasi dibahas di Buku 16 sebagai rumah utama dan hanya dirujuk di sini. Teorema Chevalley dan klasifikasi singularitas tingkat tinggi ditunda ke pembahasan lanjutan.
+
+**Hasil belajar:** Membangun himpunan nol dan cincin koordinat; membedakan ideal dari himpunan nol; menerapkan Nullstellensatz dengan medan dasar dan asumsi eksplisit; menggunakan eliminasi dan resultan pada contoh; mengidentifikasi titik singular dengan gradien nol; menjelaskan batas analisis singularitas dasar.
+
+**Pola evaluasi:** Nilai penentuan medan dasar, himpunan nol dan cincin koordinat, penerapan Nullstellensatz, pemeriksaan hasil eliminasi, dan identifikasi titik singular.
 
 <details>
 <summary><strong>Bab 1: Persamaan polinomial dan lokus geometri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Persamaan polinomial dan lokus geometri” sebagai keterampilan terukur: pembaca harus menyelesaikan “Persamaan polinomial dan lokus geometri” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Persamaan polinomial sebagai cara menyatakan lokus geometri, dengan perhatian pada domain bilangan yang dipakai untuk mencari solusi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Persamaan polinomial dan lokus geometri” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menentukan himpunan solusi persamaan polinomial pada R dan C, lalu menjelaskan perbedaan keduanya untuk lingkaran dan parabola.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Persamaan polinomial dan lokus geometri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bab ini belum memakai ideal atau cincin koordinat; penyelesaian sistem dengan metode umum dibahas pada Bab 11 buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Persamaan polinomial dan lokus geometri</strong></summary>
+<summary><strong>A. Persamaan polinomial sebagai himpunan nol</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Persamaan polinomial dan lokus geometri” dalam Geometri Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan suatu lokus geometri sebagai himpunan nol dari satu polinomial dengan koefisien yang diketahui.
+- **Cakupan:** Persamaan f(x, y) = 0 dengan f polinomial dua variabel, termasuk lingkaran, parabola, dan garis sebagai contoh dasar.
+- **Kedalaman:** Setiap persamaan diperiksa pada domain yang dinyatakan, lalu titik-titik yang memenuhi dibandingkan dengan gambaran geometrinya.
+- **Istilah dan definisi:** Himpunan nol V(f) dari polinomial f adalah himpunan titik (a, b) dengan f(a, b) = 0. Lokus adalah himpunan titik yang memenuhi suatu kondisi geometri.
+- **Notasi:** Notasi V(f) untuk himpunan nol f pada bidang yang dipilih. Notasi K^2 untuk bidang koordinat dengan K sebagai medan dasar.
+- **Persamaan atau metode:** Untuk f(x, y) = x^2 + y^2 - 1, himpunan V(f) atas R adalah lingkaran satuan; titik diperiksa dengan substitusi langsung ke f.
+- **Asumsi dan batas:** Domain solusi harus dinyatakan karena pada R dan C himpunan nol dapat berbeda akibat akar kompleks tambahan.
+- **Contoh penerapan:** Untuk x^2 + y^2 = 0, solusi real hanya (0, 0), sedangkan atas C solusi mencakup (1, i) dan (1, -i) karena 1 + i^2 = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap gambar grafik pada R sebagai seluruh himpunan nol atas C; bagian kompleks tidak tampak pada bidang real.
+- **Keterkaitan:** Konsep fungsi sebagai pemetaan dari Buku 04 Bab 1 menjadi latar untuk membaca himpunan nol sebagai lokus geometri.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Persamaan polinomial dan lokus geometri</strong></summary>
+<summary><strong>B. Lokus geometri dari persamaan tunggal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Persamaan polinomial dan lokus geometri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Persamaan polinomial dan lokus geometri</strong></summary>
-
-**Brief:** Susun alur metode untuk “Persamaan polinomial dan lokus geometri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Persamaan polinomial dan lokus geometri</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Persamaan polinomial dan lokus geometri” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali bentuk lokus dari satu persamaan polinomial dengan melengkapi kuadrat dan menguji titik khusus.
+- **Cakupan:** Lingkaran, elips, hiperbola, dan parabola sebagai lokus persamaan derajat dua dengan koefisien real.
+- **Kedalaman:** Pelengkapan kuadrat diubah menjadi bentuk standar, lalu pusat dan jari-jari atau sumbu simetri dibaca dari bentuk itu.
+- **Istilah dan definisi:** Lokus persamaan derajat dua tanpa suku silang disebut konik sumbu sejajar. Titik pusat adalah titik simetri lokus.
+- **Notasi:** Notasi (x - h)^2 / a^2 + (y - k)^2 / b^2 = 1 untuk elips dengan pusat (h, k) dan setengah sumbu a dan b.
+- **Persamaan atau metode:** Dari x^2 + y^2 - 4x + 2y = 0, pelengkapan kuadrat menghasilkan (x - 2)^2 + (y + 1)^2 = 5, jadi lokusnya lingkaran berpusat (2, -1).
+- **Asumsi dan batas:** Pelengkapan kuadrat hanya valid bila pengubahan bentuk dilakukan sebagai kesetaraan persamaan, bukan dengan menghapus suku.
+- **Contoh penerapan:** Untuk x^2 - y^2 = 1, lokusnya hiperbola dengan titik puncak (1, 0) dan (-1, 0), dan tidak ada titik dengan x di antara -1 dan 1.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan tipe lokus dari tanda koefisien saja tanpa memeriksa apakah suku silang xy muncul.
+- **Keterkaitan:** Pelengkapan kuadrat pada persamaan derajat dua dipakai lagi pada klasifikasi konik di Bab 8 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Persamaan polinomial dan lokus geometri</strong></summary>
+<summary><strong>C. Sistem persamaan dan irisan lokus</strong></summary>
 
-**Brief:** Uji “Persamaan polinomial dan lokus geometri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan solusi bersama dua persamaan sebagai irisan dua lokus dan memeriksa jumlah titiknya.
+- **Cakupan:** Dua persamaan polinomial dua variabel dan hubungan antara irisan lokus dengan himpunan nol gabungan persamaan.
+- **Kedalaman:** Titik irisan dicari dengan substitusi atau eliminasi, lalu setiap kandidat diuji pada kedua persamaan asal.
+- **Istilah dan definisi:** Irisan V(f) dan V(g) adalah himpunan titik yang memenuhi f = 0 dan g = 0 secara serentak.
+- **Notasi:** Notasi V(f) ∩ V(g) untuk irisan dua lokus, yang sama dengan V(f, g) pada Bab 2 buku ini.
+- **Persamaan atau metode:** Untuk x^2 + y^2 = 1 dan y = x, substitusi menghasilkan 2x^2 = 1, sehingga titik irisannya (1/√2, 1/√2) dan (-1/√2, -1/√2).
+- **Asumsi dan batas:** Analisis ini mengasumsikan medan bilangan yang dinyatakan; pada medan lain jumlah titik irisan dapat berubah.
+- **Contoh penerapan:** Garis y = 2x dan lingkaran x^2 + y^2 = 1 memiliki irisan x^2 + 4x^2 = 1, sehingga x = ±1/√5 dan dua titik diperoleh.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap irisan dua lokus selalu sama dengan produk himpunan nolnya tanpa memeriksa setiap persamaan.
+- **Keterkaitan:** Metode eliminasi untuk sistem seperti ini dibahas lebih luas pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Parametrisasi sebagai alternatif persamaan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan titik suatu kurva dengan parameter dan memeriksa bahwa setiap nilai parameter menghasilkan titik pada lokus.
+- **Cakupan:** Parametrisasi lingkaran dan parabola sebagai pemetaan dari garis bilangan ke bidang.
+- **Kedalaman:** Parameter dipilih dari kondisi geometri, lalu persamaan kurva diverifikasi dengan substitusi parameter ke persamaan asal.
+- **Istilah dan definisi:** Parametrisasi adalah pemetaan polinomial atau rasional dari satu parameter ke titik pada lokus.
+- **Notasi:** Notasi t untuk parameter dan (x(t), y(t)) untuk titik kurva yang dinyatakan oleh parameter itu.
+- **Persamaan atau metode:** Untuk x = t, y = t^2, substitusi ke y = x^2 memberi t^2 = t^2 sehingga setiap t menghasilkan titik parabola.
+- **Asumsi dan batas:** Parametrisasi tidak selalu mencakup seluruh lokus; sebuah titik mungkin tidak dicapai oleh parameter apa pun.
+- **Contoh penerapan:** Untuk parametrisasi (t^2 - 1, t(t^2 - 1)) pada kurva tertentu, nilai t = 0 memberi titik (-1, 0) dan titik itu tercakup.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap parametrisasi sebagai bukti bahwa lokus tidak memiliki titik lain yang tidak tercakup.
+- **Keterkaitan:** Parametrisasi rasional dari konik dibahas lagi pada Bab 8 buku ini sebagai contoh konkret.
+
+</details>
+
+<details>
+<summary><strong>E. Batas domain: solusi real, kompleks, dan rasional</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bahwa himpunan solusi bergantung pada domain dan menghitung solusi pada domain yang berbeda.
+- **Cakupan:** Perbandingan solusi atas Q, R, dan C untuk persamaan polinomial sederhana.
+- **Kedalaman:** Setiap domain diuji dengan memeriksa apakah akar yang ditemukan memiliki bagian imajiner atau penyebut nol.
+- **Istilah dan definisi:** Solusi rasional adalah titik dengan kedua koordinat berada di Q. Solusi kompleks adalah titik dengan koordinat di C.
+- **Notasi:** Notasi V_Q(f), V_R(f), dan V_C(f) untuk himpunan nol f atas domain Q, R, dan C secara berturut-turut.
+- **Persamaan atau metode:** Untuk x^2 + 1 = 0, V_R(f) kosong sedangkan V_C(f) berisi dua titik (i) dan (-i) pada garis bilangan kompleks.
+- **Asumsi dan batas:** Pembahasan memakai asumsi bahwa domain persamaan adalah bagian dari C, sehingga R dan Q diperlakukan sebagai subhimpunan.
+- **Contoh penerapan:** Persamaan x^2 - 2 = 0 tidak memiliki akar di Q tetapi memiliki dua akar di R, yaitu plus dan minus √2.
+- **Kesalahan umum:** Kesalahan umum adalah membandingkan jumlah solusi real dan kompleks seolah keduanya memakai domain yang sama.
+- **Keterkaitan:** Perbandingan domain ini menjadi dasar Nullstellensatz pada Bab 6 buku ini, karena hasilnya bergantung pada medan tertutup.
 
 </details>
 
@@ -32344,44 +32398,94 @@
 <details>
 <summary><strong>Bab 2: Himpunan aljabar di bidang afin</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Himpunan aljabar di bidang afin” sebagai keterampilan terukur: pembaca harus menganalisis “Himpunan aljabar di bidang afin” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Fokus bab:** Himpunan aljabar afin sebagai himpunan nol keluarga polinomial dan sifat dasarnya sebagai himpunan tertutup dalam topologi Zariski.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Himpunan aljabar di bidang afin” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Capaian bab:** Pembaca dapat menentukan V(S) untuk keluarga polinomial tertentu dan memeriksa apakah suatu himpunan merupakan himpunan aljabar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Himpunan aljabar di bidang afin” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Topologi Zariski dibahas hanya sampai sifat dasar pada ruang afin; topologi umum dan kekompakan tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Himpunan aljabar di bidang afin</strong></summary>
+<summary><strong>A. Definisi V(S) untuk keluarga polinomial</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Himpunan aljabar di bidang afin” dalam Geometri Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis himpunan nol V(S) dari keluarga polinomial S dan menentukan titik-titik yang termasuk di dalamnya.
+- **Cakupan:** Himpunan V(S) untuk keluarga polinomial berhingga atau tak hingga, dengan S di dalam K[x_1, x_2, dan seterusnya sampai x_n].
+- **Kedalaman:** Setiap V(S) diperiksa dengan menguji semua anggota S; menambah persamaan baru hanya memperkecil himpunan atau membiarkannya sama.
+- **Istilah dan definisi:** Himpunan aljabar afin adalah himpunan berbentuk V(S) untuk suatu himpunan polinomial S di K[x_1, x_2, dan seterusnya sampai x_n].
+- **Notasi:** Notasi V(S) untuk himpunan nol keluarga S di K^n. Notasi A^n untuk ruang afin K^n.
+- **Persamaan atau metode:** V(f_1, f_2) = V({f_1, f_2}) untuk dua polinomial; irisan kondisi menghasilkan himpunan nol keluarga gabungan.
+- **Asumsi dan batas:** Dasar medan K harus dinyatakan karena titik pada V(S) bergantung pada K; atas medan berhingga, fungsi dan polinomial dapat berbeda.
+- **Contoh penerapan:** Untuk S = {x^2 + y^2 - 1, y - x} atas R, V(S) berisi dua titik (1/√2, 1/√2) dan (-1/√2, -1/√2).
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan V(S) dengan himpunan nol satu polinomial saja; setiap anggota S harus bernilai nol secara serentak.
+- **Keterkaitan:** Konsep himpunan nol dari Bab 1 buku ini diperluas menjadi keluarga polinomial pada bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Himpunan aljabar di bidang afin</strong></summary>
+<summary><strong>B. Sifat himpunan aljabar: gabungan dan irisan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Himpunan aljabar di bidang afin” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Himpunan aljabar di bidang afin</strong></summary>
-
-**Brief:** Susun alur metode untuk “Himpunan aljabar di bidang afin”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Himpunan aljabar di bidang afin</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Himpunan aljabar di bidang afin” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa irisan dan gabungan dua himpunan aljabar kembali menjadi himpunan aljabar.
+- **Cakupan:** Irisan keluarga himpunan aljabar dan gabungan dua himpunan aljabar sebagai sifat dasar penutupan.
+- **Kedalaman:** Bukti dilakukan dengan menuliskan kedua himpunan sebagai V(S) dan V(T), lalu menggabungkan persamaannya secara tepat.
+- **Istilah dan definisi:** Penutupan terhadap irisan berarti irisan sejumlah himpunan aljabar kembali berbentuk V(S) untuk suatu S.
+- **Notasi:** Notasi V(S) ∪ V(T) = V(ST) dengan ST = {fg : f dalam S, g dalam T} sebagai hasil kali anggota kedua keluarga.
+- **Persamaan atau metode:** Untuk V(xy) = V(x) ∪ V(y), titik (a, b) memenuhi ab = 0 jika dan hanya jika a = 0 atau b = 0.
+- **Asumsi dan batas:** Pembuktian gabungan memakai bahwa K adalah medan, sehingga hasil kali nilai sama dengan nol hanya bila salah satu faktornya nol.
+- **Contoh penerapan:** Garis x = 0 dan garis y = 0 bergabung menjadi V(xy) dengan titik (0, 0) sebagai irisan kedua garis.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap gabungan dua himpunan aljabar selalu didefinisikan oleh jumlah polinomial, bukan hasil kali.
+- **Keterkaitan:** Sifat penutupan ini dipakai lagi pada komponen irreduksibel di Bab 7 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Himpunan aljabar di bidang afin</strong></summary>
+<summary><strong>C. Topologi Zariski pada ruang afin</strong></summary>
 
-**Brief:** Uji “Himpunan aljabar di bidang afin” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyebutkan himpunan terbuka dan tertutup Zariski pada A^n serta membedakannya dari topologi standar.
+- **Cakupan:** Himpunan tertutup Zariski sebagai himpunan aljabar dan himpunan terbuka sebagai komplemennya.
+- **Kedalaman:** Setiap himpunan tertutup diuji dengan mencari keluarga polinomial yang nol tepat di himpunan itu.
+- **Istilah dan definisi:** Topologi Zariski pada A^n adalah topologi yang himpunan tertutupnya tepat himpunan aljabar afin.
+- **Notasi:** Notasi D(f) = {p dalam A^n : f(p) ≠ 0} untuk himpunan terbuka dasar yang dibentuk oleh polinomial f.
+- **Persamaan atau metode:** Pada A^1 atas R, himpunan tertutup Zariski tak hingga hanya A^1 sendiri, karena polinomial tak nol hanya punya banyak akar berhingga.
+- **Asumsi dan batas:** Asumsi bahwa K tak hingga dipakai untuk kesimpulan ini; atas medan berhingga, topologi Zariski pada A^1 adalah topologi kofinit.
+- **Contoh penerapan:** Pada A^1 atas R, V(x^2 - 1) = {1, -1} tertutup, sedangkan himpunan (0, 1) bukan himpunan tertutup Zariski.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap himpunan tertutup dalam topologi biasa juga tertutup Zariski.
+- **Keterkaitan:** Topologi ini menjadi kerangka untuk pembahasan dimensi dan komponen pada Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh himpunan aljabar: garis, bidang, dan hiperbola</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan garis, bidang, dan hiperbola sebagai himpunan aljabar dan menguji titik keanggotaannya.
+- **Cakupan:** Garis dan bidang dalam A^2 dan A^3 serta hiperbola xy = 1 sebagai contoh dasar.
+- **Kedalaman:** Setiap bentuk diperiksa dengan menyatakan persamaan linier atau polinomial sederhana, lalu substitusi titik uji.
+- **Istilah dan definisi:** Garis adalah himpunan aljabar derajat satu; hiperbola adalah himpunan aljabar derajat dua dengan dua komponen.
+- **Notasi:** Notasi H = V(xy - 1) untuk hiperbola, dan L = V(x - y) untuk garis diagonal.
+- **Persamaan atau metode:** V(xy - 1) atas R terdiri atas dua cabang di kuadran pertama dan ketiga, karena titik (2, 1/2) dan (-2, -1/2) memenuhi persamaan.
+- **Asumsi dan batas:** Pembahasan memakai R atau C sebagai medan dasar; penggunaan Q memberi himpunan titik rasional yang berbeda.
+- **Contoh penerapan:** Titik (1, 1) memenuhi V(x - y) tetapi bukan anggota V(xy - 1) karena 1 · 1 - 1 = 0 tidak sama dengan nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap hiperbola xy = 1 sebagai persamaan yang tidak punya titik pada sumbu, padahal ia tidak memotong sumbu.
+- **Keterkaitan:** Contoh ini dipakai untuk memeriksa cincin koordinat pada Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Titik dan himpunan terhingga sebagai himpunan aljabar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menunjukkan bahwa satu titik dan himpunan terhingga titik adalah himpunan aljabar pada A^n.
+- **Cakupan:** Titik tunggal sebagai himpunan nol sejumlah fungsi linier dan himpunan terhingga sebagai gabungan titik.
+- **Kedalaman:** Setiap titik dinyatakan oleh n persamaan linier yang independen; gabungan dibentuk dengan hasil kali polinomial.
+- **Istilah dan definisi:** Himpunan terhingga adalah himpunan aljabar afin karena setiap titiknya dapat dinyatakan sebagai himpunan nol.
+- **Notasi:** Notasi {p} = V(x_1 - p_1, dan seterusnya sampai x_n - p_n) untuk titik p dalam A^n.
+- **Persamaan atau metode:** Titik (1, 2) dalam A^2 adalah V(x - 1, y - 2), dan himpunan {(0, 0), (1, 2)} adalah V(y - 2x, x(x - 1)) karena garis y = 2x memotong x(x - 1) = 0 pada kedua titik itu.
+- **Asumsi dan batas:** Argumen ini memakai bahwa K adalah medan, sehingga polinomial linier memiliki akar tunggal di K.
+- **Contoh penerapan:** Himpunan {(0, 0), (1, 1)} dinyatakan sebagai V(x - y, x(x - 1)), karena garis y = x memotong x(x - 1) = 0 pada kedua titik itu.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap titik tunggal bukan himpunan aljabar karena ia tidak memiliki dimensi positif.
+- **Keterkaitan:** Titik sebagai himpunan aljabar dipakai pada pembahasan perpotongan di Bab 11 buku ini.
 
 </details>
 
@@ -32390,44 +32494,94 @@
 <details>
 <summary><strong>Bab 3: Polinomial multivariabel dan notasi multiindeks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial multivariabel dan notasi multiindeks” sebagai keterampilan terukur: pembaca harus menerjemahkan “Polinomial multivariabel dan notasi multiindeks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Notasi multiindeks dan operasi pada polinomial banyak variabel sebagai bahasa dasar untuk geometri afin.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Polinomial multivariabel dan notasi multiindeks” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menulis polinomial banyak variabel dengan notasi multiindeks, menghitung derajat, dan mengurutkan suku dengan aturan yang dinyatakan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial multivariabel dan notasi multiindeks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembahasan urutan monomial dan algoritma pembagian multivariat diringkas di sini dan dibahas lebih lanjut pada Buku 21 Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Polinomial multivariabel dan notasi multiindeks</strong></summary>
+<summary><strong>A. Monomial dan notasi multiindeks</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Polinomial multivariabel dan notasi multiindeks” dalam Geometri Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis suatu monomial dengan multiindeks dan mengubah dua penulisan itu satu sama lain.
+- **Cakupan:** Monomial x_1^a_1 sampai x_n^a_n dengan a sebagai vektor bilangan bulat tak negatif.
+- **Kedalaman:** Setiap monomial diubah menjadi pasangan vektor eksponen; hasil kali dua monomial dihitung dengan menjumlahkan eksponennya.
+- **Istilah dan definisi:** Multiindeks α = (α_1, dan seterusnya sampai α_n) adalah vektor bilangan bulat tak negatif; x^α = x_1^α_1 · dan seterusnya sampai x_n^α_n.
+- **Notasi:** Notasi x^α untuk monomial dengan multiindeks α, dan |α| untuk jumlah komponen α.
+- **Persamaan atau metode:** Untuk α = (2, 0, 1), x^α = x_1^2 x_3; hasil kali x^α dan x^β adalah x^(α + β).
+- **Asumsi dan batas:** Notasi ini hanya dipakai untuk eksponen bilangan bulat tak negatif; pangkat negatif tidak termasuk dalam polinomial.
+- **Contoh penerapan:** Monomial x^(2,1) dan x^(1,2) berbeda dalam K[x, y] walaupun keduanya memiliki derajat total tiga.
+- **Kesalahan umum:** Kesalahan umum adalah mencampur eksponen dan koefisien ketika menulis suku pada notasi multiindeks.
+- **Keterkaitan:** Notasi ini dipakai juga untuk polinomial pada cincin koordinat di Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Polinomial multivariabel dan notasi multiindeks</strong></summary>
+<summary><strong>B. Derajat total dan derajat pada tiap variabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial multivariabel dan notasi multiindeks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Polinomial multivariabel dan notasi multiindeks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Polinomial multivariabel dan notasi multiindeks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Polinomial multivariabel dan notasi multiindeks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Polinomial multivariabel dan notasi multiindeks” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan derajat total dan derajat terhadap setiap variabel dari suatu polinomial.
+- **Cakupan:** Derajat total deg(f) dan derajat terhadap variabel x_i dalam polinomial banyak variabel.
+- **Kedalaman:** Derajat total dihitung sebagai maksimum |α| pada suku tak nol; derajat per variabel diambil dari komponen α_i.
+- **Istilah dan definisi:** Derajat total dari polinomial tak nol adalah maksimum |α| di antara semua α dengan koefisien tak nol.
+- **Notasi:** Notasi deg(f) untuk derajat total dan deg_x_i(f) untuk derajat terhadap x_i.
+- **Persamaan atau metode:** Untuk f = x^2 y + x y^3, deg(f) = 4 dan deg_x(f) = 2, sedangkan deg_y(f) = 3.
+- **Asumsi dan batas:** Derajat didefinisikan hanya untuk polinomial tak nol; polinomial nol tidak memiliki derajat yang didefinisikan.
+- **Contoh penerapan:** Untuk f = x^2 + y^2, derajat terhadap x adalah 2 dan derajat total juga 2, jadi tidak selalu berbeda.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan derajat total dengan derajat terbesar pada satu variabel.
+- **Keterkaitan:** Derajat total berguna untuk membandingkan kompleksitas persamaan pada konik di Bab 8 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Polinomial multivariabel dan notasi multiindeks</strong></summary>
+<summary><strong>C. Urutan monomial sebagai alat pengurutan suku</strong></summary>
 
-**Brief:** Uji “Polinomial multivariabel dan notasi multiindeks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengurutkan suku polinomial dengan urutan lexicographic dan memilih suku utama.
+- **Cakupan:** Urutan lexicographic dan urutan derajat sebagai dua cara mengurutkan monomial dalam K[x, y].
+- **Kedalaman:** Pengurutan dilakukan dengan membandingkan multiindeks komponen demi komponen sampai ditemukan selisih pertama.
+- **Istilah dan definisi:** Suku utama LT(f) adalah monomial terbesar menurut urutan tertentu yang memiliki koefisien tak nol di f.
+- **Notasi:** Notasi x^α ≻ x^β untuk urutan monomial, dan LT(f) untuk suku utama f.
+- **Persamaan atau metode:** Pada urutan lex dengan x ≻ y, suku utama x^2 y + x y^2 adalah x^2 y karena eksponen x lebih besar.
+- **Asumsi dan batas:** Urutan harus berupa urutan total yang memenuhi sifat kompatibel dengan perkalian monomial.
+- **Contoh penerapan:** Pada urutan lex, x y^5 lebih besar daripada x^0 y^10 karena eksponen x pertama lebih besar.
+- **Kesalahan umum:** Kesalahan umum adalah mengganti urutan di tengah langkah pembagian sehingga suku utama berubah tanpa disadari.
+- **Keterkaitan:** Konsep suku utama ini dipakai lagi pada eliminasi variabel di Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Pembagian multivariat sebagai alat geometri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjalankan pembagian polinomial multivariat oleh beberapa pembagi dan membaca sisanya.
+- **Cakupan:** Pembagian f oleh g_1, g_2, dan seterusnya sampai g_s dengan sisa r, serta hubungan sisa dengan keanggotaan ideal.
+- **Kedalaman:** Setiap langkah mengurangi suku utama f yang habis dibagi suku utama g_i, lalu proses dilanjutkan pada sisa.
+- **Istilah dan definisi:** Sisa r adalah polinomial yang tidak memiliki suku yang habis dibagi LT(g_i) untuk setiap i.
+- **Notasi:** Notasi f = q_1 g_1 + q_2 g_2 + r untuk pembagian dengan dua pembagi; pola yang sama dipakai untuk pembagi lain dengan indeks eksplisit.
+- **Persamaan atau metode:** Untuk f = x^2 y + x y^2 + y^2 dan pembagi g_1 = xy - 1, pembagian pada urutan lex menghasilkan sisa yang dapat dihitung langkah demi langkah.
+- **Asumsi dan batas:** Sisa pembagian multivariat tidak selalu unik kecuali pembagi membentuk basis Gröbner; asumsi ini dinyatakan di Buku 21 Bab 10.
+- **Contoh penerapan:** Pada f = x^2 - 1 dan g = x - 1, pembagian memberi q = x + 1 dan sisa 0 karena x^2 - 1 = (x + 1)(x - 1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap sisa nol berarti f pasti habis dibagi setiap pembagi secara terpisah.
+- **Keterkaitan:** Pembagian ini menjadi dasar untuk eliminasi di Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Ruang polinomial berderajat terbatas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial berderajat total paling banyak d membentuk ruang vektor berdimensi hingga atas K.
+- **Cakupan:** Himpunan polinomial berderajat total paling banyak d dalam K[x, y] beserta basis monomialnya.
+- **Kedalaman:** Dimensi dihitung dengan menghitung multiindeks alpha yang memenuhi |alpha| <= d, lalu hasilnya dipakai untuk membatasi jumlah koefisien.
+- **Istilah dan definisi:** Ruang P_d(n) adalah himpunan polinomial dalam n variabel dengan derajat total paling banyak d. Basis monomialnya adalah x^alpha dengan |alpha| <= d.
+- **Notasi:** Notasi P_d untuk ruang polinomial berderajat total paling banyak d, dan dim P_d untuk dimensinya.
+- **Persamaan atau metode:** Jumlah monomial dalam n variabel dengan derajat paling banyak d adalah C(n + d, n), karena setiap monomial dipetakan ke multiindeks dengan n + 1 komponen.
+- **Asumsi dan batas:** Dimensi ini berlaku atas medan K apa pun, karena monomial yang berbeda bebas linier atas K.
+- **Contoh penerapan:** Untuk n = 2 dan d = 2, monomial yang memenuhi adalah 1, x, y, x^2, xy, dan y^2, sehingga dimensinya 6 = C(4, 2).
+- **Kesalahan umum:** Kesalahan umum adalah menghitung hanya monomial dengan derajat tepat d dan melupakan derajat yang lebih kecil.
+- **Keterkaitan:** Ruang berdimensi hingga ini menjadi latar untuk ekstensi lapangan sebagai ruang vektor pada Buku 14 Bab 3.
 
 </details>
 
@@ -32436,44 +32590,94 @@
 <details>
 <summary><strong>Bab 4: Ideal polinomial dan himpunan nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal polinomial dan himpunan nol” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ideal polinomial dan himpunan nol”.
+**Fokus bab:** Ideal polinomial I(X) dari suatu himpunan titik dan hubungannya dengan himpunan nol keluarga polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Ideal polinomial dan himpunan nol”.
+**Capaian bab:** Pembaca dapat menentukan I(X) untuk himpunan titik kecil, memeriksa inklusi I(V(J)) dan J, dan menjelaskan mengapa ideal dan himpunan nol tidak saling tunggal.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal polinomial dan himpunan nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema basis Hilbert dan teori ideal umum dirujuk dari Buku 16 dan tidak dibuktikan ulang di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal polinomial dan himpunan nol</strong></summary>
+<summary><strong>A. Ideal polinomial I(X) dari himpunan titik</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Ideal polinomial dan himpunan nol” pada Geometri Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan ideal I(X) yang terdiri atas semua polinomial bernilai nol pada setiap titik X.
+- **Cakupan:** Ideal I(X) untuk himpunan titik X di A^n, termasuk titik tunggal dan himpunan terhingga.
+- **Kedalaman:** Setiap polinomial dalam kandidat diuji pada semua titik X; syarat kelipatan dan jumlah suku dipakai untuk memeriksa keanggotaan.
+- **Istilah dan definisi:** Ideal I(X) adalah himpunan semua f dalam K[x_1, dan seterusnya sampai x_n] dengan f(p) = 0 untuk setiap p dalam X.
+- **Notasi:** Notasi I(X) untuk ideal polinomial dari himpunan X, dan K[x] untuk gelanggang polinomial atas K.
+- **Persamaan atau metode:** Untuk X = {(1, 0), (0, 1)} dalam A^2, polinomial x + y - 1 termasuk I(X) karena nilainya nol di kedua titik.
+- **Asumsi dan batas:** Hasil ini mengasumsikan bahwa K adalah medan, sehingga I(X) adalah ideal dalam gelanggang polinomial atas K.
+- **Contoh penerapan:** Untuk X = {(0, 0)}, ideal I(X) memuat x dan y dan semua polinomial yang habis dibagi keduanya.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap I(X) hanya memuat satu polinomial pembangkit, padahal ia dapat membutuhkan banyak generator.
+- **Keterkaitan:** Ideal ini dipakai untuk menghubungkan himpunan aljabar dengan Nullstellensatz pada Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal polinomial dan himpunan nol</strong></summary>
+<summary><strong>B. Hubungan I dan V: inklusi yang tidak selalu kesamaan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal polinomial dan himpunan nol” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal polinomial dan himpunan nol</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal polinomial dan himpunan nol”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal polinomial dan himpunan nol</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal polinomial dan himpunan nol” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa J di dalam I(V(J)) dan menunjukkan kasus ketika inklusi itu tegas.
+- **Cakupan:** Inklusi J ⊆ I(V(J)) untuk setiap keluarga polinomial J, serta inklusi V(I(X)) ⊇ X untuk setiap himpunan X.
+- **Kedalaman:** Bukti memakai definisi: setiap f dalam J bernilai nol pada setiap titik V(J) sehingga termasuk I(V(J)).
+- **Istilah dan definisi:** Inklusi J ⊆ I(V(J)) berlaku untuk setiap J, sedangkan kesamaan memerlukan syarat tambahan pada J.
+- **Notasi:** Notasi I(V(J)) untuk ideal polinomial dari himpunan nol J, dan V(I(X)) untuk himpunan nol ideal yang dibentuk dari X.
+- **Persamaan atau metode:** Untuk J = (x^2), V(J) = V(x) = {(0, y) : y dalam K}, dan I(V(J)) = (x) yang tidak sama dengan (x^2).
+- **Asumsi dan batas:** Kesamaan I(V(J)) = J memerlukan J radikal dan K tertutup aljabar; kedua syarat ini dibahas pada Bab 6 buku ini.
+- **Contoh penerapan:** Pada K = R dengan J = (x^2 + 1), V(J) kosong sehingga I(V(J)) = K[x, y] tetapi J tidak sama dengan K[x, y].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap I(V(J)) selalu sama dengan J karena keduanya terlihat memuat polinomial yang sama.
+- **Keterkaitan:** Hubungan inklusi ini menjadi dasar korespondensi radikal pada Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal polinomial dan himpunan nol</strong></summary>
+<summary><strong>C. Ideal yang dibangkitkan dan basis hingga</strong></summary>
 
-**Brief:** Uji “Ideal polinomial dan himpunan nol” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan ideal yang dibangkitkan oleh keluarga polinomial dan menjelaskan mengapa setiap ideal pada K[x_1, dan seterusnya sampai x_n] memiliki generator hingga.
+- **Cakupan:** Ideal (f_1, f_2) sebagai himpunan kombinasi polinomial dengan koefisien pada gelanggang polinomial.
+- **Kedalaman:** Setiap anggota ideal ditulis sebagai g_1 f_1 + g_2 f_2 untuk suatu g_1 dan g_2; keanggotaan diuji dengan pembagian atau basis Gröbner.
+- **Istilah dan definisi:** Ideal yang dibangkitkan oleh S adalah irisan semua ideal yang memuat S, sama dengan himpunan kombinasi linear anggota S dengan koefisien polinomial.
+- **Notasi:** Notasi (f_1, f_2) untuk ideal yang dibangkitkan oleh f_1 dan f_2, dan I = (S) untuk ideal dari himpunan S.
+- **Persamaan atau metode:** Ideal (x, y) dalam K[x, y] memuat x dan y, tetapi tidak memuat 1 karena titik (0, 0) membuat semua anggotanya bernilai nol.
+- **Asumsi dan batas:** Teorema basis Hilbert menjamin ideal pada gelanggang Noetherian memiliki generator hingga; bukti dirujuk dari Buku 16 Bab 10.
+- **Contoh penerapan:** Ideal (x^2, x y) dalam K[x, y] memuat x^2 dan x y, dan x (x + y) termasuk anggota karena x (x + y) = x^2 + x y.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ideal yang dibangkitkan oleh dua polinomial sama dengan himpunan kedua polinomial itu saja.
+- **Keterkaitan:** Ideal yang dibangkitkan ini dipakai lagi pada Bab 11 buku ini untuk membandingkan sistem dan ideal.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh: I(V(x^2)) dan akar berganda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan ideal dari himpunan nol polinomial dengan akar berganda dan menjelaskan mengapa ia tidak sama dengan ideal asal.
+- **Cakupan:** Hubungan antara multiplisitas akar pada polinomial satu variabel dan ideal dari himpunan nolnya.
+- **Kedalaman:** Himpunan nol V(x^2) dihitung dulu, lalu ideal I(V(x^2)) ditentukan dari polinomial yang bernilai nol pada titik itu.
+- **Istilah dan definisi:** Akar berganda dalam K[x] tidak tampak sebagai titik ganda pada himpunan nol, sehingga informasi multiplisitas hilang pada V.
+- **Notasi:** Notasi I(V(x^2)) untuk ideal polinomial dari himpunan nol x^2 pada A^1.
+- **Persamaan atau metode:** V(x^2) = {0} dalam A^1, dan I({0}) = (x) karena hanya polinomial yang habis dibagi x bernilai nol di 0.
+- **Asumsi dan batas:** Pembahasan mengasumsikan K adalah medan; pada gelanggang tanpa sifat medan, relasi ini perlu dicek ulang.
+- **Contoh penerapan:** Ideal (x^2) tidak sama dengan I(V(x^2)) = (x) karena x termasuk I tetapi tidak termasuk (x^2).
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa dua polinomial dengan himpunan nol sama harus menghasilkan ideal yang sama.
+- **Keterkaitan:** Contoh ini menunjukkan mengapa radikal ideal dibahas pada Bab 6 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Perbedaan ideal dan himpunan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa V(I) = V(J) tidak mengimplikasikan I = J, dan memberi contoh pembandingnya.
+- **Cakupan:** Pemetaan I ke V dan V ke I sebagai pasangan antara ideal dan himpunan aljabar.
+- **Kedalaman:** Perbandingan dilakukan dengan membandingkan ideal, bukan himpunan nol, sehingga kesamaan ideal membutuhkan pembuktian tambahan.
+- **Istilah dan definisi:** Dua ideal berbeda dapat memiliki himpunan nol yang sama bila selisihnya memuat polinomial tak nol yang bernilai nol di setiap titik himpunan itu.
+- **Notasi:** Notasi V(I) = V(J) untuk himpunan nol yang sama dan I ≠ J untuk ideal yang berbeda.
+- **Persamaan atau metode:** V(x^2) = V(x) = {0} dalam A^1, tetapi (x^2) ≠ (x) sebagai ideal, sehingga kedua ideal itu berbeda.
+- **Asumsi dan batas:** Pembahasan bergantung pada K, sebab pada medan berhingga F_q polinomial x^q - x tidak nol tetapi bernilai nol di setiap titik F_q.
+- **Contoh penerapan:** Pada A^1 atas medan tak hingga, V(x^3) = V(x) tetapi (x^3) tidak sama dengan (x) sehingga kesamaan himpunan tidak menentukan ideal.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap himpunan nol yang sama selalu menunjukkan ideal yang sama, padahal multiplisitas hilang.
+- **Keterkaitan:** Perbedaan ini menjadi motivasi utama Nullstellensatz pada Bab 6 buku ini.
 
 </details>
 
@@ -32482,44 +32686,94 @@
 <details>
 <summary><strong>Bab 5: Cincin koordinat dan fungsi polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Cincin koordinat dan fungsi polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Cincin koordinat dan fungsi polinomial”.
+**Fokus bab:** Cincin koordinat sebagai gelanggang fungsi polinomial pada himpunan aljabar, dan hubungannya dengan ideal polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Cincin koordinat dan fungsi polinomial”.
+**Capaian bab:** Pembaca dapat membentuk cincin koordinat A(X) = K[x]/I(X) dan menjelaskan mengapa elemennya adalah fungsi polinomial pada X.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Cincin koordinat dan fungsi polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembahasan lokalisasi dan modul atas cincin koordinat dirujuk dari Buku 16 dan tidak dibahas penuh di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Cincin koordinat dan fungsi polinomial</strong></summary>
+<summary><strong>A. Cincin koordinat A(X) = K[x]/I(X)</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Cincin koordinat dan fungsi polinomial” dalam Geometri Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membentuk cincin koordinat untuk himpunan aljabar dan menjelaskan elemennya sebagai kelas residu polinomial.
+- **Cakupan:** Cincin koordinat A(X) sebagai gelanggang hasil bagi K[x_1, dan seterusnya sampai x_n] oleh ideal I(X).
+- **Kedalaman:** Setiap elemen A(X) adalah kelas f + I(X); operasi dilakukan pada representan polinomial lalu diambil kelasnya.
+- **Istilah dan definisi:** Cincin koordinat A(X) adalah gelanggang hasil bagi K[x_1, dan seterusnya sampai x_n] / I(X), dengan I(X) sebagai ideal polinomial X.
+- **Notasi:** Notasi K[X] atau A(X) untuk cincin koordinat, dan [f] untuk kelas polinomial f modulo I(X).
+- **Persamaan atau metode:** Untuk X = V(x y - 1) dalam A^2, cincin koordinat K[x, y] / (x y - 1) memuat kelas [x] yang memiliki invers [y].
+- **Asumsi dan batas:** Cincin koordinat dibentuk dengan I(X) yang sudah dihitung benar; jika I(X) salah, seluruh cincin ikut salah.
+- **Contoh penerapan:** Untuk X = {0} dalam A^1, A(X) = K[x] / (x) yang isomorfik dengan K karena setiap polinomial kongruen ke konstanta.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap cincin koordinat sama dengan K[x] saja, padahal pembagian oleh I(X) mengubah strukturnya.
+- **Keterkaitan:** Cincin koordinat ini dipakai pada pembahasan singularitas di Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Cincin koordinat dan fungsi polinomial</strong></summary>
+<summary><strong>B. Fungsi polinomial pada himpunan aljabar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Cincin koordinat dan fungsi polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Cincin koordinat dan fungsi polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Cincin koordinat dan fungsi polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Cincin koordinat dan fungsi polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Cincin koordinat dan fungsi polinomial” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan fungsi polinomial pada X sebagai fungsi yang diperoleh dari polinomial dengan evaluasi titik.
+- **Cakupan:** Fungsi polinomial X → K yang diinduksi oleh polinomial f, dan kesamaan dua fungsi pada X.
+- **Kedalaman:** Setiap fungsi dihitung dengan mengevaluasi polinomial pada setiap titik X, lalu dua fungsi dibandingkan titik demi titik.
+- **Istilah dan definisi:** Fungsi polinomial pada X adalah fungsi f|X: X → K dengan f|X(p) = f(p) untuk setiap p dalam X.
+- **Notasi:** Notasi f|X untuk pembatasan fungsi polinomial f pada himpunan X.
+- **Persamaan atau metode:** Pada X = V(y - x^2) dalam A^2, fungsi y dan x^2 bernilai sama di setiap titik X karena y - x^2 bernilai nol pada X.
+- **Asumsi dan batas:** Asumsi bahwa K adalah medan tak hingga dipakai agar fungsi polinomial dapat membedakan polinomial berbeda.
+- **Contoh penerapan:** Untuk X = {(0, 0), (1, 0)}, fungsi x dan x^2 bernilai sama pada X karena nilainya nol dan satu di kedua titik.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap dua polinomial berbeda selalu memberi dua fungsi berbeda pada setiap himpunan X.
+- **Keterkaitan:** Hubungan ini dibandingkan dengan cincin koordinat pada Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Cincin koordinat dan fungsi polinomial</strong></summary>
+<summary><strong>C. Kesetaraan cincin koordinat dan fungsi pada medan tak hingga</strong></summary>
 
-**Brief:** Uji “Cincin koordinat dan fungsi polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa elemen A(X) untuk K tak hingga sama dengan fungsi polinomial pada X.
+- **Cakupan:** Pemetaan dari A(X) ke fungsi polinomial pada X, dan injektivitasnya ketika K tak hingga.
+- **Kedalaman:** Injektivitas dibuktikan dengan menunjukkan bahwa polinomial yang bernilai nol pada X termasuk I(X) bila K tak hingga.
+- **Istilah dan definisi:** Pemetaan A(X) → Map(X, K) yang mengirim [f] ke fungsi f|X adalah injektif untuk K tak hingga.
+- **Notasi:** Notasi Map(X, K) untuk himpunan fungsi dari X ke K, dan ϕ untuk pemetaan dari cincin koordinat ke fungsi.
+- **Persamaan atau metode:** Untuk K tak hingga dan X = A^1, polinomial tak nol hanya memiliki akar berhingga, sehingga tidak ada fungsi nol selain nol polinomial.
+- **Asumsi dan batas:** Pembuktian memakai bahwa K tak hingga; pada medan berhingga, polinomial x^q - x bernilai nol di semua titik K dan bukan polinomial nol.
+- **Contoh penerapan:** Atas F_2, polinomial x^2 - x bernilai nol untuk setiap x di F_2, sehingga fungsinya nol tetapi polinomialnya tidak nol.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kesetaraan fungsi selalu cukup untuk kesetaraan polinomial pada medan berhingga.
+- **Keterkaitan:** Batas medan berhingga ini dicatat lagi pada Bab 15 buku ini sebagai bagian asumsi.
+
+</details>
+
+<details>
+<summary><strong>D. Homomorfisme titik dan evaluasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan evaluasi di titik p sebagai homomorfisme gelanggang dari K[x] ke K dengan kernel ideal titik.
+- **Cakupan:** Evaluasi ev_p: K[x] → K dan hubungannya dengan ideal maksimal dari titik p.
+- **Kedalaman:** Evaluasi dihitung dengan substitusi koordinat titik ke setiap variabel; sifat homomorfisme diperiksa pada jumlah dan hasil kali.
+- **Istilah dan definisi:** Homomorfisme evaluasi adalah pemetaan ev_p(f) = f(p) yang mempertahankan jumlah dan perkalian polinomial.
+- **Notasi:** Notasi ev_p atau f ↦ f(p) untuk evaluasi pada titik p, dan ker ev_p untuk ideal titik.
+- **Persamaan atau metode:** Untuk p = (1, 2), ev_p(x^2 + y) = 1^2 + 2 = 3, dan ev_p(x y) = 2.
+- **Asumsi dan batas:** Pembahasan memakai asumsi bahwa p adalah titik dalam K^n dengan K sebagai medan yang sama.
+- **Contoh penerapan:** Untuk p = (1, 2), kernel ev_p memuat x - 1 dan y - 2, sehingga I({p}) = (x - 1, y - 2).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap evaluasi di titik membuat cincin koordinat menjadi K, padahal hanya kernelnya yang menentukan titik itu.
+- **Keterkaitan:** Homomorfisme ini dipakai lagi pada pemetaan polinomial di Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Contoh: cincin koordinat parabola</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan cincin koordinat parabola y = x^2 dan menunjukkan bahwa ia isomorfik dengan K[x].
+- **Cakupan:** Parabola X = V(y - x^2) dalam A^2 dan pemetaan K[x, y] / (y - x^2) ke K[x].
+- **Kedalaman:** Pemetaan y ↦ x^2 menghasilkan isomorfisme karena setiap polinomial dalam x dan y dapat direduksi modulo y - x^2.
+- **Istilah dan definisi:** Cincin koordinat parabola adalah K[x, y] / (y - x^2) yang isomorfik dengan K[x] melalui pengisian y dengan x^2.
+- **Notasi:** Notasi K[parabola] untuk cincin koordinat K[x, y] / (y - x^2), dan iso untuk isomorfisme gelanggang.
+- **Persamaan atau metode:** Setiap polinomial f(x, y) direduksi menjadi f(x, x^2), sehingga K[x, y] / (y - x^2) dan K[x] memiliki elemen yang sama.
+- **Asumsi dan batas:** Isomorfisme ini hanya berlaku untuk parabola yang dinyatakan sebagai grafik fungsi, bukan untuk setiap kurva derajat dua.
+- **Contoh penerapan:** Dalam cincin koordinat parabola, kelas [y - x^2] sama dengan nol, sehingga y dan x^2 memiliki kelas yang sama.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap cincin koordinat semua kurva derajat dua sama dengan K[x] tanpa memeriksa bentuknya.
+- **Keterkaitan:** Contoh parabola ini menjadi acuan untuk cincin koordinat lingkaran pada Bab 8 buku ini.
 
 </details>
 
@@ -32528,44 +32782,94 @@
 <details>
 <summary><strong>Bab 6: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema Nullstellensatz sebagai penghubung konseptual” sebagai keterampilan terukur: pembaca harus menganalisis “Teorema Nullstellensatz sebagai penghubung konseptual” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
+**Fokus bab:** Teorema Nullstellensatz sebagai jembatan antara ideal radikal dan himpunan nol pada medan aljabar tertutup.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Teorema Nullstellensatz sebagai penghubung konseptual” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Capaian bab:** Pembaca dapat menyatakan Nullstellensatz Hilbert dengan hipotesisnya, memberi contoh kegagalan atas R, dan menerapkannya pada ideal radikal sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema Nullstellensatz sebagai penghubung konseptual” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembuktian lengkap Nullstellensatz tidak diberikan di bab ini; generalisasi pada gelanggang umum dan skema berada di luar bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
+<summary><strong>A. Pernyataan Nullstellensatz Hilbert</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Teorema Nullstellensatz sebagai penghubung konseptual” dalam Geometri Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bentuk I(V(J)) = √J untuk medan K yang tertutup aljabar.
+- **Cakupan:** Hubungan antara ideal J, radikalnya √J, dan himpunan nol V(J) pada A^n atas K yang tertutup aljabar.
+- **Kedalaman:** Teorema dipakai sebagai alat untuk menghitung ideal dari himpunan nol, sedangkan pembuktiannya tidak diberikan secara lengkap.
+- **Istilah dan definisi:** Radikal ideal J adalah √J = {f : f^m dalam J untuk suatu bilangan asli m}. Medan K tertutup aljabar jika setiap polinomial tak konstan atas K memiliki akar di K.
+- **Notasi:** Notasi √J untuk radikal J, dan K-bar untuk penutupan aljabar medan K.
+- **Persamaan atau metode:** Untuk J ideal dalam K[x_1, x_2, dan seterusnya sampai x_n], berlaku I(V(J)) = √J; untuk J = (f) menjadi I(V(f)) = √(f).
+- **Asumsi dan batas:** Hipotesis K tertutup aljabar wajib dipenuhi; tanpa itu rumus I(V(J)) = √J dapat gagal sebagaimana ditunjukkan pada subbab berikut.
+- **Contoh penerapan:** Untuk J = (x^2), √J = (x) sehingga I(V(x^2)) = (x), sesuai contoh pada Bab 4 buku ini.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap teorema ini berlaku untuk semua medan tanpa memeriksa penutupan aljabar.
+- **Keterkaitan:** Pernyataan ini menjadi tujuan hubungan ideal dan himpunan nol yang dimulai pada Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
+<summary><strong>B. Hipotesis medan tertutup dan kegagalan atas R</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema Nullstellensatz sebagai penghubung konseptual” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema Nullstellensatz sebagai penghubung konseptual”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan aljabar tertutup k dan k[x₁,…,xₙ]; bedakan bentuk lemah dari bentuk kuat I(V(I))=√I.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema Nullstellensatz sebagai penghubung konseptual” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menunjukkan contoh ketika Nullstellensatz gagal karena medan dasar tidak tertutup aljabar.
+- **Cakupan:** Polinomial x^2 + 1 atas R dan himpunan nolnya yang kosong, dibandingkan dengan keadaan atas C.
+- **Kedalaman:** Kegagalan diperiksa dengan menghitung himpunan nol atas R dan atas C, lalu membandingkan radikal idealnya.
+- **Istilah dan definisi:** Medan K disebut tertutup aljabar bila setiap polinomial tak konstan atas K memiliki akar di K. Himpunan nol atas medan yang tidak tertutup dapat kosong walaupun ideal tidak trivial.
+- **Notasi:** Notasi R[x] untuk gelanggang polinomial atas R, dan (x^2 + 1) untuk ideal yang dibangkitkan oleh x^2 + 1.
+- **Persamaan atau metode:** Atas R, V(x^2 + 1) di A^1 adalah kosong; atas C, V(x^2 + 1) = {i, -i} karena akar kuadrat dari -1 ada di C.
+- **Asumsi dan batas:** Contoh ini hanya menunjukkan bahwa syarat tertutup aljabar tidak boleh dihapus, bukan bahwa setiap ideal atas R kosong himpunan nolnya.
+- **Contoh penerapan:** Untuk J = (x^2 + 1) atas R: V(J) kosong sehingga I(V(J)) = R[x], tetapi √J = J ≠ R[x].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap himpunan nol kosong selalu berarti ideal adalah seluruh gelanggang, padahal hal ini gagal pada R.
+- **Keterkaitan:** Syarat medan ini dibandingkan dengan medan berhingga pada Buku 14 Bab 10 sebagai contoh medan yang tidak tertutup aljabar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
+<summary><strong>C. Versi lemah: himpunan nol kosong dan ideal trivial</strong></summary>
 
-**Brief:** Uji “Teorema Nullstellensatz sebagai penghubung konseptual” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan Nullstellensatz lemah dan menjelaskan hubungannya dengan teorema yang lebih kuat.
+- **Cakupan:** Pernyataan bahwa V(J) kosong jika dan hanya jika J sama dengan seluruh gelanggang K[x_1, x_2, dan seterusnya sampai x_n] untuk K tertutup aljabar.
+- **Kedalaman:** Pembuktian versi lemah dirujuk tanpa pembuktian penuh; bagian ini hanya memakai hasilnya untuk memeriksa ideal trivial.
+- **Istilah dan definisi:** Ideal trivial adalah seluruh gelanggang K[x_1, x_2, dan seterusnya sampai x_n] yang memuat konstanta tak nol. Versi lemah menyatakan bahwa J trivial tepat bila V(J) kosong.
+- **Notasi:** Notasi (1) untuk ideal seluruh gelanggang, sehingga J = (1) berarti J memuat konstanta tak nol.
+- **Persamaan atau metode:** Jika J ≠ (1), J termuat dalam ideal maksimal m, dan K[x]/m adalah K sehingga ada titik p dengan f(p) = 0 untuk setiap f dalam J.
+- **Asumsi dan batas:** Versi lemah memerlukan K tertutup aljabar dan jumlah variabel berhingga; bentuk ini tidak berlaku umum untuk variabel tak hingga.
+- **Contoh penerapan:** Untuk J = (x, y) atas C, V(J) = {(0, 0)} tidak kosong sehingga J bukan (1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap V(J) kosong hanya dapat terjadi jika J memuat konstanta eksplisit, padahal konstanta itu dapat tersembunyi dalam kombinasi polinomial.
+- **Keterkaitan:** Ideal maksimal yang dipakai dalam pembuktian ini dibahas pada Buku 16 Bab 2 sebagai prasyarat.
+
+</details>
+
+<details>
+<summary><strong>D. Radikal ideal dan korespondensi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan apakah suatu ideal radikal dan menghitung radikalnya untuk polinomial sederhana.
+- **Cakupan:** Radikal √J dari ideal J, sifat bahwa √J adalah ideal radikal, dan korespondensi antara ideal radikal dan himpunan aljabar.
+- **Kedalaman:** Radikal dihitung dengan memfaktorkan generator polinomial lalu mengambil faktor tereduksi, dengan pangkat diturunkan menjadi satu.
+- **Istilah dan definisi:** Ideal J disebut radikal jika f^m dalam J selalu berakibat f dalam J. Radikal √J adalah himpunan semua f dengan f^m dalam J untuk suatu m.
+- **Notasi:** Notasi √J untuk radikal J, dan J = √J sebagai tanda bahwa J adalah ideal radikal.
+- **Persamaan atau metode:** Untuk f = x^2 y, √(f) = (x y) karena faktor x berpangkat dua dan faktor y berpangkat satu menjadi satu pada radikal.
+- **Asumsi dan batas:** Perhitungan radikal dengan faktorisasi dibatasi pada ideal utama atas K[x, y] yang generatornya dapat difaktorkan; ideal umum memerlukan metode lain.
+- **Contoh penerapan:** Untuk J = (x^2 y), √J = (x y), karena (x y)^2 = x^2 y^2 termuat dalam J dan setiap f dengan f^m dalam J habis dibagi x y.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan √J dengan {f : f^2 dalam J} sehingga pangkat yang lebih tinggi tidak ikut diperiksa.
+- **Keterkaitan:** Konsep radikal ini dibahas umum pada Buku 16 Bab 4 sebagai konsep gelanggang komutatif.
+
+</details>
+
+<details>
+<summary><strong>E. Contoh penerapan: lingkaran tanpa titik real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memakai Nullstellensatz untuk menentukan ideal dari himpunan nol sederhana dan memeriksa radikalnya.
+- **Cakupan:** Himpunan nol x^2 + y^2 = 0 atas C dan atas R, serta ideal yang dibangkitkan oleh polinomial itu.
+- **Kedalaman:** Penerapan dilakukan dengan menghitung I(V(J)) lalu membandingkannya dengan √J untuk J yang diberikan.
+- **Istilah dan definisi:** Himpunan nol x^2 + y^2 = 0 atas C adalah dua garis y = i x dan y = -i x. Kedua garis ini membentuk himpunan aljabar dengan dua komponen.
+- **Notasi:** Notasi (y - i x)(y + i x) untuk faktorisasi x^2 + y^2 atas C, dengan i^2 = -1.
+- **Persamaan atau metode:** Untuk J = (x^2 + y^2), I(V(J)) = (x^2 + y^2) atas C, karena polinomial itu bebas kuadrat dan radikal.
+- **Asumsi dan batas:** Hasil ini berlaku atas C; atas R, himpunan nol x^2 + y^2 = 0 hanya memuat titik asal sehingga ideal berubah.
+- **Contoh penerapan:** Atas R, V(x^2 + y^2) = {(0, 0)} dan I((0, 0)) = (x, y), yang lebih besar daripada (x^2 + y^2).
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa persamaan tanpa solusi real tidak memiliki titik sama sekali, padahal atas C persamaan itu memiliki banyak titik.
+- **Keterkaitan:** Dua garis atas C ini dipakai lagi sebagai contoh komponen irreduksibel pada Bab 7 buku ini.
 
 </details>
 
@@ -32574,44 +32878,94 @@
 <details>
 <summary><strong>Bab 7: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Komponen irreduksibel dan faktorisasi geometri” sebagai keterampilan terukur: pembaca harus menerjemahkan “Komponen irreduksibel dan faktorisasi geometri” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Komponen irreduksibel himpunan aljabar sebagai analog faktorisasi polinomial pada tingkat geometri.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Komponen irreduksibel dan faktorisasi geometri” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan komponen irreduksibel dari himpunan aljabar sederhana dan menghubungkannya dengan faktorisasi polinomial.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Komponen irreduksibel dan faktorisasi geometri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Dimensi dan teori dimensi umum tidak dibahas penuh; pembahasan dibatasi pada himpunan aljabar afin dengan contoh konkret.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
+<summary><strong>A. Himpunan aljabar tereduksi dan irreduksibel</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Komponen irreduksibel dan faktorisasi geometri” dalam Geometri Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan apakah suatu himpunan aljabar dapat dinyatakan sebagai gabungan dua himpunan aljabar yang lebih kecil.
+- **Cakupan:** Definisi irreduksibel untuk himpunan aljabar, termasuk titik dan garis sebagai contoh dasar.
+- **Kedalaman:** Uji irreduksibilitas dilakukan dengan memeriksa apakah ada dekomposisi menjadi dua himpunan aljabar proper.
+- **Istilah dan definisi:** Himpunan aljabar X yang tak kosong disebut irreduksibel jika X tidak dapat ditulis sebagai gabungan dua himpunan aljabar proper dari X.
+- **Notasi:** Notasi X = X_1 ∪ X_2 untuk dekomposisi, dengan X_1 dan X_2 proper dalam X.
+- **Persamaan atau metode:** Untuk V(xy) = V(x) ∪ V(y), dekomposisinya proper sehingga V(xy) tereduksi, sedangkan V(x) saja tidak memiliki dekomposisi proper.
+- **Asumsi dan batas:** Irreduksibilitas diuji atas medan dasar yang dinyatakan; keputusannya dapat berubah bila medan diganti.
+- **Contoh penerapan:** V(x^2 + y^2) atas C tereduksi karena sama dengan V(y - i x) ∪ V(y + i x), tetapi atas R himpunan itu hanya titik (0, 0).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap himpunan aljabar irreduksibel hanya karena persamaannya tunggal.
+- **Keterkaitan:** Konsep ini sejalan dengan irreduksibilitas polinomial pada Buku 13 Bab 2 sebagai analog di tingkat geometri.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
+<summary><strong>B. Dekomposisi komponen irreduksibel untuk ideal radikal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Komponen irreduksibel dan faktorisasi geometri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
-
-**Brief:** Susun alur metode untuk “Komponen irreduksibel dan faktorisasi geometri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Komponen irreduksibel dan faktorisasi geometri” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mendekomposisi himpunan aljabar menjadi komponen irreduksibel dengan memfaktorkan polinomial pendefinisinya.
+- **Cakupan:** Hubungan antara komponen irreduksibel, ideal prima yang sesuai, dan faktor tereduksi dari polinomial pendefinisi.
+- **Kedalaman:** Langkah kerjanya: faktorkan polinomial, kumpulkan faktor tereduksi berbeda, lalu tentukan himpunan nol setiap faktor.
+- **Istilah dan definisi:** Komponen irreduksibel adalah himpunan aljabar irreduksibel yang maksimal di dalam X. Setiap himpunan aljabar berhingga merupakan gabungan komponen irreduksibelnya.
+- **Notasi:** Notasi X = X_1 ∪ X_2 ∪ X_3 untuk tiga komponen, dan X_i untuk komponen ke-i.
+- **Persamaan atau metode:** Untuk f = g_1 g_2 g_3 dengan faktor tereduksi berbeda, V(f) = V(g_1) ∪ V(g_2) ∪ V(g_3) adalah dekomposisi komponennya.
+- **Asumsi dan batas:** Dekomposisi ini hanya berlaku bila faktor tereduksi atas medan dasar; faktor yang tak tereduksi atas R dapat tetap menjadi satu komponen.
+- **Contoh penerapan:** Untuk f = (x - y)(x + y) atas R, V(f) adalah dua garis yang berpotongan di (0, 0), dan keduanya merupakan komponen irreduksibel.
+- **Kesalahan umum:** Kesalahan umum adalah memecah himpunan nol berdasarkan faktor berpangkat dua, padahal pangkat tidak menambah komponen baru.
+- **Keterkaitan:** Dasar faktorisasi polinomial atas medan dibahas pada Buku 13 Bab 9 sebagai latar langkah ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
+<summary><strong>C. Ideal prima dan irreduksibilitas</strong></summary>
 
-**Brief:** Uji “Komponen irreduksibel dan faktorisasi geometri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan hubungan X irreduksibel dengan I(X) prima dan memeriksa syaratnya.
+- **Cakupan:** Kesetaraan bahwa X irreduksibel jika dan hanya jika I(X) prima, untuk X himpunan aljabar afin yang tak kosong.
+- **Kedalaman:** Pemeriksaan dilakukan dengan menunjukkan bahwa hasil kali f g dalam I(X) mengakibatkan f atau g dalam I(X).
+- **Istilah dan definisi:** Ideal P disebut prima jika P bukan seluruh gelanggang dan f g dalam P berakibat f dalam P atau g dalam P.
+- **Notasi:** Notasi P untuk ideal prima, dan I(X) untuk ideal polinomial dari X.
+- **Persamaan atau metode:** Jika X = V(P) dengan P prima, maka X irreduksibel, karena dekomposisi X = X_1 ∪ X_2 memberi I(X_1) atau I(X_2) yang memuat P.
+- **Asumsi dan batas:** Kesetaraan memerlukan bahwa X tidak kosong dan I(X) dihitung atas K tertutup aljabar agar korespondensi V dan I berlaku.
+- **Contoh penerapan:** Untuk P = (y - x^2) dalam K[x, y], P prima karena K[x, y] / P isomorfik dengan K[x] yang merupakan domain, sehingga V(P) irreduksibel.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap ideal yang tidak maksimal pasti prima, padahal ideal prima tidak harus maksimal.
+- **Keterkaitan:** Ideal prima dalam gelanggang umum dibahas pada Buku 16 Bab 2 sebagai prasyarat.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh: V(xy) dan dua sumbu koordinat</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menguraikan V(xy) menjadi komponennya dan memeriksa titik persekutuannya.
+- **Cakupan:** Himpunan nol V(xy) = V(x) ∪ V(y), komponen-komponennya, dan titik persekutuan di (0, 0).
+- **Kedalaman:** Setiap sumbu dihitung terpisah, lalu titik irisannya ditentukan dari persamaan kedua sumbu.
+- **Istilah dan definisi:** Sumbu koordinat adalah V(x) dan V(y). Titik persekutuan dua komponen adalah titik yang memenuhi persamaan kedua komponen itu.
+- **Notasi:** Notasi L_x = V(x) dan L_y = V(y) untuk sumbu koordinat dalam A^2.
+- **Persamaan atau metode:** V(xy) = L_x ∪ L_y, dengan I(L_x) = (x), I(L_y) = (y), dan I(V(xy)) = (xy) karena xy bebas kuadrat.
+- **Asumsi dan batas:** Pembahasan memakai medan K sebagai dasar; titik (0, 0) termuat pada kedua komponen sehingga tidak dihitung dua kali.
+- **Contoh penerapan:** Titik (3, 0) termasuk V(y), dan titik (0, 5) termasuk V(x), sedangkan titik (0, 0) termasuk keduanya.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap V(xy) hanya memiliki satu komponen karena persamaannya ditulis sebagai satu hasil kali.
+- **Keterkaitan:** Hasil kali polinomial ini sejalan dengan gabungan dan irisan himpunan aljabar pada Bab 2 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Faktorisasi polinomial dan komponen geometri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membaca faktorisasi polinomial sebagai dekomposisi geometri dan menyebutkan komponennya untuk contoh sederhana.
+- **Cakupan:** Hubungan antara faktorisasi f = g h dan V(f) = V(g) ∪ V(h) untuk polinomial atas K.
+- **Kedalaman:** Faktor tak tereduksi menghasilkan komponen, sedangkan faktor berpangkat tidak menambah komponen baru.
+- **Istilah dan definisi:** Faktor tereduksi f atas K adalah polinomial tak konstan yang tidak dapat difaktorkan menjadi hasil kali dua polinomial tak konstan atas K.
+- **Notasi:** Notasi f = g h untuk faktorisasi dengan g dan h polinomial atas K.
+- **Persamaan atau metode:** Untuk f = x^2 - y^2 = (x - y)(x + y), berlaku V(f) = V(x - y) ∪ V(x + y).
+- **Asumsi dan batas:** Dekomposisi geometri mengikuti faktorisasi atas K; faktor yang tereduksi atas medan yang lebih besar dapat memberi komponen berbeda.
+- **Contoh penerapan:** Untuk f = x^2 - 2 atas R, V(f) adalah dua garis vertikal x = √2 dan x = -√2.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan faktor tak tereduksi dengan faktor linear, padahal faktor kuadrat dapat tetap irreduksibel.
+- **Keterkaitan:** Prosedur faktorisasi konkret untuk polinomial dibahas pada Buku 21 Bab 7 sebagai pendukung langkah ini.
 
 </details>
 
@@ -32620,44 +32974,94 @@
 <details>
 <summary><strong>Bab 8: Kurva aljabar dan contoh konik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kurva aljabar dan contoh konik” sebagai keterampilan terukur: pembaca harus menganalisis “Kurva aljabar dan contoh konik” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Fokus bab:** Kurva aljabar afin sebagai himpunan aljabar berdimensi satu, dengan konik sebagai kelas contoh utama.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Kurva aljabar dan contoh konik” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Capaian bab:** Pembaca dapat mengklasifikasikan konik sederhana, menentukan titik rasional, dan membuat parametrisasi rasional bila tersedia.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kurva aljabar dan contoh konik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Klasifikasi konik proyektif dan kurva derajat tinggi tidak dibahas; hanya kasus afin atas R dan C yang diberikan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kurva aljabar dan contoh konik</strong></summary>
+<summary><strong>A. Kurva afin sebagai himpunan aljabar dimensi satu</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Kurva aljabar dan contoh konik” dalam Geometri Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan kurva afin sebagai V(f) dengan f polinomial tak konstan dan menjelaskan maksud dimensi satu secara intuitif.
+- **Cakupan:** Kurva afin sebagai himpunan nol satu polinomial tak konstan dan komponen irreduksibelnya.
+- **Kedalaman:** Dimensi satu diperiksa secara intuitif dengan melihat bahwa kurva dalam kasus sederhana dapat diparameterisasi oleh satu bilangan.
+- **Istilah dan definisi:** Kurva afin adalah himpunan aljabar V(f) dengan f polinomial tak konstan dalam dua variabel. Kurva disebut tereduksi jika f tereduksi.
+- **Notasi:** Notasi C = V(f) untuk kurva afin dan f untuk polinomial pendefinisinya.
+- **Persamaan atau metode:** Untuk f = y - x^2, kurva C = V(f) adalah parabola dengan derajat 2.
+- **Asumsi dan batas:** Dimensi satu di sini bersifat intuitif; definisi dimensi Krull dan teorinya dibahas di Buku 16 Bab 11.
+- **Contoh penerapan:** Kurva V(x^2 + y^2 - 1) adalah lingkaran satuan dan merupakan kurva irreduksibel atas R.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap titik tunggal atau himpunan terhingga titik sebagai kurva, padahal keduanya tidak berdimensi satu.
+- **Keterkaitan:** Dimensi kurva dihubungkan dengan parameter lokal pada Bab 13 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kurva aljabar dan contoh konik</strong></summary>
+<summary><strong>B. Konik sebagai kelas persamaan derajat dua</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kurva aljabar dan contoh konik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kurva aljabar dan contoh konik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kurva aljabar dan contoh konik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kurva aljabar dan contoh konik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kurva aljabar dan contoh konik” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali konik dari persamaan derajat dua dan membedakan lingkaran, elips, hiperbola, parabola, dan kasus degenerasi.
+- **Cakupan:** Persamaan umum a x^2 + b x y + c y^2 + d x + e y + f = 0 dan jenis kurvanya atas R.
+- **Kedalaman:** Jenis konik ditentukan dari bagian kuadratiknya dengan diskriminan b^2 - 4 a c, lalu posisi diperoleh dengan pelengkapan kuadrat.
+- **Istilah dan definisi:** Konik adalah himpunan nol persamaan derajat dua dalam dua variabel. Diskriminan konik adalah b^2 - 4 a c pada bagian kuadratiknya.
+- **Notasi:** Notasi Δ = b^2 - 4 a c untuk diskriminan bagian kuadrat konik.
+- **Persamaan atau metode:** Jika Δ < 0, konik berupa elips atau lingkaran; Δ = 0 berupa parabola; Δ > 0 berupa hiperbola, untuk kasus non-degenerasi atas R.
+- **Asumsi dan batas:** Klasifikasi ini mengasumsikan bentuk non-degenerasi dan medan R; kasus degenerasi memerlukan pemeriksaan tambahan.
+- **Contoh penerapan:** Untuk x^2 + y^2 - 1 = 0, Δ = 0 - 4 = -4 < 0 sehingga kurva termasuk elips, dalam kasus ini lingkaran.
+- **Kesalahan umum:** Kesalahan umum adalah menentukan jenis konik hanya dari koefisien x^2 dan y^2 tanpa memeriksa suku silang x y.
+- **Keterkaitan:** Diagonalisasi bentuk kuadrat untuk memutar suku silang dibahas pada Buku 08 Bab 10 sebagai latar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kurva aljabar dan contoh konik</strong></summary>
+<summary><strong>C. Kurva irreduksibel dan titik rasional</strong></summary>
 
-**Brief:** Uji “Kurva aljabar dan contoh konik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mencari titik rasional pada kurva sederhana dan memeriksa apakah kurva tersebut irreduksibel atas Q.
+- **Cakupan:** Titik dengan koordinat dalam Q pada kurva yang diberikan, dan kaitannya dengan irreduksibilitas atas Q.
+- **Kedalaman:** Titik rasional dicari dengan menebak titik awal lalu membentuk garis rasional yang memotong kurva.
+- **Istilah dan definisi:** Titik rasional kurva adalah titik (a, b) dengan a dan b dalam Q serta f(a, b) = 0.
+- **Notasi:** Notasi C(Q) untuk himpunan titik rasional kurva C.
+- **Persamaan atau metode:** Jika (a, b) rasional pada C dan garis y - b = m (x - a) dengan m rasional, perpotongan sisanya memberi titik rasional lain bila persamaannya berderajat dua.
+- **Asumsi dan batas:** Pencarian titik rasional tidak selalu memberi semua titik, sehingga pembahasan ini tidak mengklaim kelengkapan himpunan rasional.
+- **Contoh penerapan:** Untuk lingkaran x^2 + y^2 = 1, titik (1, 0) rasional; garis y = (x - 1)/2 memberi 5x^2 - 2x - 3 = 0 dan titik rasional kedua (-3/5, -4/5).
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa kurva tidak memiliki titik rasional dari kegagalan menemukan titik kecil dengan percobaan.
+- **Keterkaitan:** Motivasi perluasan bilangan rasional dibahas pada Buku 24 Bab 1 sebagai latar.
+
+</details>
+
+<details>
+<summary><strong>D. Parametrisasi rasional lingkaran</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menurunkan parametrisasi rasional lingkaran satuan dari titik awal dan memeriksa bahwa setiap parameter menghasilkan titik lingkaran.
+- **Cakupan:** Parametrisasi lingkaran x^2 + y^2 = 1 dengan parameter t melalui garis yang berpusat pada titik (-1, 0).
+- **Kedalaman:** Garis y = t(x + 1) dipotongkan dengan lingkaran; substitusi menghasilkan persamaan kuadrat yang salah satu akarnya sudah diketahui.
+- **Istilah dan definisi:** Parametrisasi rasional adalah pemetaan t ↦ (x(t), y(t)) dengan x dan y fungsi rasional pada t yang mencakup hampir semua titik kurva.
+- **Notasi:** Notasi t = y / (x + 1) untuk kemiringan garis dari titik (-1, 0).
+- **Persamaan atau metode:** x(t) = (1 - t^2) / (1 + t^2) dan y(t) = 2t / (1 + t^2), dengan t = y / (x + 1) pada setiap titik selain (-1, 0).
+- **Asumsi dan batas:** Parametrisasi ini mencakup semua titik lingkaran kecuali (-1, 0), dan jika t rasional maka titik yang dihasilkan juga rasional.
+- **Contoh penerapan:** Untuk t = 1/2 diperoleh x = 3/5 dan y = 4/5, sehingga (3/5, 4/5) berada pada lingkaran karena 9/25 + 16/25 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap parametrisasi tanpa titik (-1, 0) sebagai bukti bahwa lingkaran tidak memiliki titik itu; titik itu diperoleh sebagai limit t tak hingga.
+- **Keterkaitan:** Parametrisasi rasional ini dibandingkan dengan parametrisasi kurva yang lebih umum pada Bab 13 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Perpotongan garis dengan konik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan jumlah titik garis dengan konik dan menjelaskan kasus garis yang termuat seluruhnya dalam konik.
+- **Cakupan:** Substitusi garis ke persamaan konik yang menghasilkan persamaan berderajat paling banyak dua dalam satu variabel.
+- **Kedalaman:** Jika koefisien kuadrat tak nol, dua akar memberi paling banyak dua titik; jika semua koefisien nol, garis termuat seluruhnya.
+- **Istilah dan definisi:** Garis yang tidak termuat pada konik memotong konik pada paling banyak dua titik atas medan dasar.
+- **Notasi:** Notasi L: a x + b y = c untuk garis, dan f = 0 untuk konik.
+- **Persamaan atau metode:** Substitusi y = m x + k ke f(x, y) memberi polinomial satu variabel; derajatnya paling banyak 2 bila koefisien x^2 tidak nol.
+- **Asumsi dan batas:** Hitungan ini berlaku untuk titik afin atas K; akar kembar dihitung sebagai satu titik sehingga jumlah titik dapat kurang dari dua.
+- **Contoh penerapan:** Garis y = x memotong x^2 + y^2 = 1 pada dua titik (1/√2, 1/√2) dan (-1/√2, -1/√2), sesuai substitusi 2x^2 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap garis selalu memotong konik pada dua titik berbeda, padahal garis singgung memberi titik kembar.
+- **Keterkaitan:** Garis singgung dan titik kembar dibahas kembali pada Bab 9 buku ini.
 
 </details>
 
@@ -32666,44 +33070,94 @@
 <details>
 <summary><strong>Bab 9: Singularitas dasar pada kurva</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Singularitas dasar pada kurva” sebagai keterampilan terukur: pembaca harus menganalisis “Singularitas dasar pada kurva” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Fokus bab:** Titik singular pada kurva afin melalui gradien dan multiplisitas dasar, sebagai pengantar analisis lokal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menganalisis “Singularitas dasar pada kurva” dalam kasus afin dengan medan dasar dan hipotesis teorema yang dinyatakan.
+**Capaian bab:** Pembaca dapat menentukan titik singular kurva sederhana, menghitung garis singgung pada titik nonsingular, dan membedakan node dan cusp.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Singularitas dasar pada kurva” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Resolusi singularitas, klasifikasi lanjut, dan analisis singularitas di luar kurva rata tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Singularitas dasar pada kurva</strong></summary>
+<summary><strong>A. Titik singular dan gradien nol</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Singularitas dasar pada kurva” dalam Geometri Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan titik singular kurva f = 0 dengan mencari titik yang memenuhi f = 0 dan kedua turunan parsial bernilai nol.
+- **Cakupan:** Turunan parsial f_x dan f_y serta kondisi gradien nol pada titik kurva.
+- **Kedalaman:** Titik singular diperiksa dengan menyelesaikan sistem f = 0, f_x = 0, dan f_y = 0 secara serentak.
+- **Istilah dan definisi:** Titik p pada kurva V(f) disebut singular jika f(p) = 0 dan gradien (f_x(p), f_y(p)) = (0, 0). Titik lain disebut nonsingular.
+- **Notasi:** Notasi f_x dan f_y untuk turunan parsial terhadap x dan y, serta ∇f untuk gradien.
+- **Persamaan atau metode:** Untuk f = y^2 - x^3, f_x = -3 x^2 dan f_y = 2 y; titik singular memenuhi x = 0 dan y = 0.
+- **Asumsi dan batas:** Penentuan titik singular dengan gradien berlaku untuk f yang tidak memiliki faktor berulang; faktor berulang membuat setiap titik kurvanya singular.
+- **Contoh penerapan:** Untuk f = x^2 - y^2, titik (0, 0) memenuhi f = 0, f_x = 2x = 0, dan f_y = -2y = 0, sehingga (0, 0) singular.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap titik dengan gradien nol berada di luar kurva, padahal titik singular justru berada pada kurva.
+- **Keterkaitan:** Turunan parsial diasumsikan dikenal dari pembahasan kalkulus dan tidak diturunkan ulang di bab ini; ideal yang membangkitkan titik singular dibahas di Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Singularitas dasar pada kurva</strong></summary>
+<summary><strong>B. Titik nonsingular dan garis singgung</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Singularitas dasar pada kurva” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Singularitas dasar pada kurva</strong></summary>
-
-**Brief:** Susun alur metode untuk “Singularitas dasar pada kurva”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Singularitas dasar pada kurva</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Singularitas dasar pada kurva” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis garis singgung pada titik nonsingular kurva dan memeriksa bahwa garis itu memotong kurva secara kembar di titik tersebut.
+- **Cakupan:** Persamaan garis singgung f_x(p) (x - p_1) + f_y(p) (y - p_2) = 0 pada titik nonsingular p.
+- **Kedalaman:** Garis singgung dihitung dari gradien, lalu titik p diperiksa agar tidak singular.
+- **Istilah dan definisi:** Garis singgung di titik nonsingular p adalah garis yang tegak lurus gradien ∇f(p). Titik p nonsingular jika ∇f(p) tidak nol.
+- **Notasi:** Notasi T_p(C) untuk garis singgung kurva C di titik p.
+- **Persamaan atau metode:** T_p(C): f_x(p) (x - p_1) + f_y(p) (y - p_2) = 0, dengan p = (p_1, p_2) dan f(p) = 0.
+- **Asumsi dan batas:** Persamaan garis singgung hanya berlaku di titik nonsingular; di titik singular garis singgung tidak tunggal.
+- **Contoh penerapan:** Untuk lingkaran x^2 + y^2 = 1 di p = (3/5, 4/5), gradien (6/5, 8/5) memberi garis 3x + 4y = 5.
+- **Kesalahan umum:** Kesalahan umum adalah menulis garis singgung tanpa memeriksa bahwa titik sentuhnya memenuhi persamaan kurva.
+- **Keterkaitan:** Garis singgung ini merupakan kasus perpotongan kembar yang dibahas pada Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Singularitas dasar pada kurva</strong></summary>
+<summary><strong>C. Contoh node dan cusp</strong></summary>
 
-**Brief:** Uji “Singularitas dasar pada kurva” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan node dan cusp dari bentuk lokal di titik singular asal.
+- **Cakupan:** Node xy = 0 dan cusp y^2 = x^3 sebagai dua contoh titik singular dengan bentuk berbeda.
+- **Kedalaman:** Bentuk lokal diperiksa dengan melihat suku berderajat terendah pada titik singular.
+- **Istilah dan definisi:** Node adalah titik singular dengan dua garis singgung berbeda. Cusp adalah titik singular dengan satu garis singgung rangkap.
+- **Notasi:** Notasi (0, 0) untuk titik asal, dan T_0 untuk himpunan garis singgung di asal.
+- **Persamaan atau metode:** Untuk f = xy, bentuk derajat terendah adalah xy yang memfaktorkan dua garis berbeda; untuk f = y^2 - x^3, bentuk derajat terendahnya y^2.
+- **Asumsi dan batas:** Klasifikasi ini mengasumsikan bentuk derajat terendah tidak nol; jika suku itu hilang, analisis memerlukan derajat yang lebih tinggi.
+- **Contoh penerapan:** Kurva xy = 0 memiliki asal sebagai titik singular dengan garis singgung x = 0 dan y = 0, sedangkan y^2 = x^3 memiliki garis singgung y = 0 rangkap.
+- **Kesalahan umum:** Kesalahan umum adalah menyebut setiap titik singular sebagai node, padahal cusp memiliki satu garis singgung rangkap.
+- **Keterkaitan:** Bentuk lokal ini dipakai lagi untuk perpotongan kembar pada Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Multiplisitas titik pada kurva</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan multiplisitas titik kurva sebagai derajat terendah bentuk lokal di titik itu.
+- **Cakupan:** Multiplisitas m_p(f) sebagai orde terendah suku tak nol pada ekspansi f di titik p.
+- **Kedalaman:** Ekspansi dilakukan dengan menggeser titik p ke asal, lalu derajat suku terendah dibaca.
+- **Istilah dan definisi:** Multiplisitas titik p pada kurva V(f) adalah derajat terendah suku tak nol dalam ekspansi f di sekitar p. Titik nonsingular memiliki multiplisitas satu.
+- **Notasi:** Notasi m_p(f) untuk multiplisitas f di titik p.
+- **Persamaan atau metode:** Setelah pergeseran ke asal, f = f_m + f_(m+1) + f_(m+2), dengan f_m bentuk homogen derajat m yang tak nol, sehingga m_p(f) = m.
+- **Asumsi dan batas:** Multiplisitas ini memakai ekspansi polinomial atas K; ekspansi dengan variabel lain menghasilkan nilai yang sama.
+- **Contoh penerapan:** Untuk f = y^2 - x^3 di asal, multiplisitasnya 2 karena suku derajat terendah adalah y^2.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan multiplisitas dengan derajat total f, padahal multiplisitas diukur di titik tertentu.
+- **Keterkaitan:** Derajat dan multiplisitas akar polinomial satu variabel pada Buku 03 Bab 8 menjadi analog langsung di sini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas analisis singularitas dasar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan apa yang tercakup dan tidak tercakup dalam analisis singularitas dasar pada kurva rata.
+- **Cakupan:** Batasan pada kurva rata atas R atau C dan metode lokal yang dipakai pada bab ini.
+- **Kedalaman:** Batas dinyatakan sebagai daftar kondisi: kurva rata, titik afin, dan multiplisitas dasar tanpa resolusi.
+- **Istilah dan definisi:** Singularitas dasar mencakup titik singular, garis singgung, dan multiplisitas dalam kurva rata; resolusi dan klasifikasi lengkap berada di luar cakupan.
+- **Notasi:** Notasi m_p untuk multiplisitas pada titik p.
+- **Persamaan atau metode:** Metode lokal memakai ekspansi di satu titik dan tidak memakai informasi global kurva.
+- **Asumsi dan batas:** Analisis ini mengasumsikan kurva rata tanpa komponen berulang; kurva dengan faktor berpangkat dua memerlukan pemeriksaan terpisah.
+- **Contoh penerapan:** Untuk f = (y - x^2)^2, setiap titik kurva adalah singular, sehingga analisis dasar hanya menunjukkan bahwa kurva itu berulang.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap titik singular dasar sebagai klasifikasi lengkap; ia hanya langkah awal.
+- **Keterkaitan:** Resolusi singularitas tidak dibahas dalam buku ini dan dirujuk ke pembahasan lanjutan di luar buku ini; ideal yang mendefinisikan himpunan singular dibahas di Bab 4 buku ini.
 
 </details>
 
@@ -32712,44 +33166,94 @@
 <details>
 <summary><strong>Bab 10: Pemetaan polinomial dan citra geometri</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Pemetaan polinomial dan citra geometri” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pemetaan polinomial dan citra geometri”.
+**Fokus bab:** Pemetaan polinomial antar ruang afin, pullback fungsi, dan sifat citra yang tidak selalu berupa himpunan aljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Pemetaan polinomial dan citra geometri”.
+**Capaian bab:** Pembaca dapat menghitung pullback fungsi pada pemetaan polinomial, menentukan citra sederhana, dan membedakan isomorfisme dari bijeksi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Pemetaan polinomial dan citra geometri” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembahasan teorema Chevalley dan sifat pemetaan dominan dibatasi; pembuktiannya tidak diberikan di buku ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Pemetaan polinomial dan citra geometri</strong></summary>
+<summary><strong>A. Pemetaan polinomial dari ruang afin ke ruang afin</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Pemetaan polinomial dan citra geometri” pada Geometri Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis pemetaan polinomial antar ruang afin dan memeriksa bahwa setiap komponennya polinomial.
+- **Cakupan:** Pemetaan φ: A^m → A^n dengan komponen φ_1 sampai φ_n yang masing-masing polinomial dalam m variabel.
+- **Kedalaman:** Pemetaan dievaluasi komponen demi komponen; komposisi dua pemetaan polinomial juga polinomial.
+- **Istilah dan definisi:** Pemetaan polinomial φ: A^m → A^n adalah pemetaan yang setiap komponennya merupakan polinomial dalam m variabel.
+- **Notasi:** Notasi φ = (φ_1, φ_2) untuk pemetaan ke bidang, dengan φ_1 dan φ_2 polinomial.
+- **Persamaan atau metode:** Untuk φ(s, t) = (s + t, s t), komponen dievaluasi pada (s, t) untuk menghasilkan titik di A^2.
+- **Asumsi dan batas:** Pemetaan ini memakai K sebagai medan dasar untuk semua koordinat; koordinat rasional dan real diperlakukan terpisah.
+- **Contoh penerapan:** Pemetaan φ(t) = (t^2, t^3) memetakan t = 2 ke (4, 8) dan t = -1 ke (1, -1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap pemetaan polinomial selalu bijektif karena komponennya sederhana.
+- **Keterkaitan:** Pemetaan dan komposisinya dikenal dari konsep fungsi komposisi pada Buku 04 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Pemetaan polinomial dan citra geometri</strong></summary>
+<summary><strong>B. Pullback fungsi dan homomorfisme cincin koordinat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Pemetaan polinomial dan citra geometri” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Pemetaan polinomial dan citra geometri</strong></summary>
-
-**Brief:** Susun alur metode untuk “Pemetaan polinomial dan citra geometri”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Pemetaan polinomial dan citra geometri</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Pemetaan polinomial dan citra geometri” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung pullback φ^*(f) = f ∘ φ untuk fungsi polinomial f dan menjelaskan bahwa pullback itu homomorfisme gelanggang.
+- **Cakupan:** Pullback φ^* dari K[y_1, y_2, dan seterusnya sampai y_n] ke gelanggang polinomial dalam variabel asal pemetaan.
+- **Kedalaman:** Pullback dihitung dengan substitusi komponen φ ke f, lalu hasilnya diperiksa sebagai polinomial dalam variabel asal.
+- **Istilah dan definisi:** Pullback φ^*(f) = f(φ_1, φ_2, dan seterusnya sampai φ_n) adalah polinomial yang diperoleh dengan mengganti setiap variabel dengan komponen φ. Pemetaan φ^* mempertahankan jumlah dan perkalian.
+- **Notasi:** Notasi φ^* untuk pullback, dan f ∘ φ untuk komposisi fungsi yang sama.
+- **Persamaan atau metode:** Untuk φ(t) = (t^2, t^3) dan f(x, y) = y^2 - x^3, φ^*(f) = t^6 - t^6 = 0.
+- **Asumsi dan batas:** Pullback menjaga ideal hanya bila komponen φ dipilih secara eksplisit; pemetaan dengan komponen berbeda dapat menghasilkan homomorfisme berbeda.
+- **Contoh penerapan:** Untuk φ(t) = (t^2, t^3), φ^*(x + y) = t^2 + t^3.
+- **Kesalahan umum:** Kesalahan umum adalah menukar arah pullback sehingga f ∘ φ ditulis sebagai φ ∘ f yang tidak terdefinisi.
+- **Keterkaitan:** Homomorfisme gelanggang dan kernelnya dibahas pada Buku 12 Bab 10 sebagai prasyarat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Pemetaan polinomial dan citra geometri</strong></summary>
+<summary><strong>C. Citra pemetaan polinomial</strong></summary>
 
-**Brief:** Uji “Pemetaan polinomial dan citra geometri” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan citra pemetaan polinomial sederhana dan memeriksa apakah citranya merupakan himpunan aljabar.
+- **Cakupan:** Citra φ(A^m) dan contoh citra yang merupakan himpunan aljabar, serta contoh citra yang tidak tertutup.
+- **Kedalaman:** Citra dicari dengan mengeliminasi parameter dari persamaan komponen.
+- **Istilah dan definisi:** Citra pemetaan φ: A^m → A^n adalah himpunan semua φ(p) untuk p dalam A^m.
+- **Notasi:** Notasi φ(A^m) untuk citra pemetaan φ.
+- **Persamaan atau metode:** Untuk φ(t) = (t^2, t^3), eliminasi t dari x = t^2 dan y = t^3 memberi y^2 = x^3, sehingga citra berada pada kurva ini.
+- **Asumsi dan batas:** Pembahasan memakai K tertutup aljabar; atas medan lain citra dapat lebih kecil daripada himpunan nol hasil eliminasi.
+- **Contoh penerapan:** Citra φ(t) = (t^2, t^3) atas C adalah seluruh kurva y^2 = x^3: untuk titik dengan x ≠ 0, parameter t = y / x memenuhi t^2 = x dan t^3 = y, sedangkan titik asal dicapai oleh t = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap citra selalu berupa himpunan aljabar; contoh tak tertutup dibahas pada Bab 13 buku ini.
+- **Keterkaitan:** Eliminasi parameter dengan resultan dibahas pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Pemetaan dominan dan kepadatan citra</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan pemetaan dominan dari pemetaan yang citranya tidak padat dalam kodomain.
+- **Cakupan:** Pemetaan dominan sebagai pemetaan yang citranya padat dalam topologi Zariski pada kodomain.
+- **Kedalaman:** Pemeriksaan dilakukan dengan menunjukkan bahwa citra tidak termuat dalam himpunan aljabar proper.
+- **Istilah dan definisi:** Pemetaan φ: X → Y dominan jika citra φ(X) rapat dalam Y dalam topologi Zariski, yaitu tidak termuat dalam himpunan tertutup proper.
+- **Notasi:** Notasi cl(φ(X)) untuk penutupan Zariski citra φ(X).
+- **Persamaan atau metode:** Jika citra φ(X) termuat dalam V(g) dengan g tak nol, pemetaan tidak dominan; sebaliknya jika tidak ada g seperti itu, pemetaan dominan.
+- **Asumsi dan batas:** Kepadatan dinyatakan terhadap topologi Zariski; pengertian kepadatan dalam topologi standar tidak sama.
+- **Contoh penerapan:** Pemetaan φ(x) = (x, x^2) dari A^1 ke A^2 tidak dominan karena citranya termuat dalam parabola y = x^2 yang merupakan himpunan aljabar proper.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan dominan dengan surjektif; pemetaan dominan tidak harus mengenai setiap titik kodomain.
+- **Keterkaitan:** Penutupan Zariski diperkenalkan pada Bab 2 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Isomorfisme afin dan bijeksi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan isomorfisme afin dari pemetaan bijektif yang inversnya tidak polinomial.
+- **Cakupan:** Isomorfisme afin φ dengan invers polinomial, dan contoh x ↦ x^3 yang bijektif atas C tetapi bukan isomorfisme.
+- **Kedalaman:** Syarat diperiksa dengan menguji invers: jika invers tidak polinomial, pemetaan itu bukan isomorfisme.
+- **Istilah dan definisi:** Pemetaan φ: A^n → A^n adalah isomorfisme afin bila ada pemetaan polinomial ψ dengan φ ∘ ψ dan ψ ∘ φ sama dengan identitas.
+- **Notasi:** Notasi φ^(-1) untuk invers pemetaan, dan ψ untuk pemetaan polinomial invers.
+- **Persamaan atau metode:** Untuk φ(x, y) = (x + y, x - y) dengan invers ψ(u, v) = ((u + v) / 2, (u - v) / 2), keduanya polinomial bila karakteristik medan bukan 2.
+- **Asumsi dan batas:** Contoh isomorfisme ini mengasumsikan karakteristik medan bukan 2 karena pembagian dengan 2 dipakai.
+- **Contoh penerapan:** Pemetaan x ↦ x^3 pada A^1 atas C bijektif tetapi bukan isomorfisme afin, karena inversnya x ↦ x^(1/3) tidak polinomial.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan bijeksi dengan isomorfisme afin, padahal inversnya harus berupa pemetaan polinomial.
+- **Keterkaitan:** Invarian isomorfisme dibahas pada Bab 14 buku ini.
 
 </details>
 
@@ -32758,44 +33262,94 @@
 <details>
 <summary><strong>Bab 11: Perpotongan varietas dan sistem persamaan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perpotongan varietas dan sistem persamaan” sebagai keterampilan terukur: pembaca harus menyelesaikan “Perpotongan varietas dan sistem persamaan” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Perpotongan himpunan aljabar dan penyelesaian sistem polinomial, termasuk titik kembar dan perpotongan tidak transversal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Perpotongan varietas dan sistem persamaan” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menentukan titik perpotongan dua kurva, menjelaskan multiplisitas kembar, dan memilih metode eliminasi yang sesuai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perpotongan varietas dan sistem persamaan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema Bezout pada bidang proyektif dan perhitungan jumlah perpotongan global tidak dibahas dalam bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perpotongan varietas dan sistem persamaan</strong></summary>
+<summary><strong>A. Perpotongan dua himpunan aljabar</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Perpotongan varietas dan sistem persamaan” dalam Geometri Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan perpotongan dua himpunan aljabar sebagai himpunan nol gabungan persamaan dan menghitung titik-titiknya.
+- **Cakupan:** Hubungan V(f) ∩ V(g) = V(f, g) dan contoh perpotongan kurva afin.
+- **Kedalaman:** Perpotongan dicari dengan menyelesaikan sistem f = 0 dan g = 0 secara bersamaan.
+- **Istilah dan definisi:** Perpotongan V(f) ∩ V(g) adalah himpunan titik yang memenuhi kedua persamaan. Himpunan ini sama dengan V(f, g).
+- **Notasi:** Notasi V(f) ∩ V(g) = V(f, g) untuk perpotongan dua kurva.
+- **Persamaan atau metode:** Untuk f = y - x^2 dan g = x - y, substitusi memberi x - x^2 = 0 sehingga x = 0 atau x = 1, dengan titik (0, 0) dan (1, 1).
+- **Asumsi dan batas:** Perpotongan dihitung atas K; titik kompleks dapat ada walaupun tidak tampak pada gambar real.
+- **Contoh penerapan:** Parabola y = x^2 dan garis y = x berpotongan di (0, 0) dan (1, 1), sesuai substitusi x^2 = x.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap V(f) ∩ V(g) selalu memiliki titik karena kedua himpunannya tidak kosong.
+- **Keterkaitan:** Perpotongan ini diringkas kembali sebagai ideal (f, g) pada Bab 4 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perpotongan varietas dan sistem persamaan</strong></summary>
+<summary><strong>B. Sistem persamaan dan ideal yang dibangkitkan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perpotongan varietas dan sistem persamaan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perpotongan varietas dan sistem persamaan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perpotongan varietas dan sistem persamaan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perpotongan varietas dan sistem persamaan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perpotongan varietas dan sistem persamaan” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengganti sistem persamaan dengan ideal yang dibangkitkan tanpa mengubah himpunan solusinya.
+- **Cakupan:** Kesetaraan sistem f_1 = 0, f_2 = 0, dan seterusnya sampai f_r = 0 dengan ideal (f_1, f_2, dan seterusnya sampai f_r).
+- **Kedalaman:** Himpunan solusi ideal sama dengan himpunan solusi sistem, sehingga ideal dapat dipakai sebagai pengganti sistem.
+- **Istilah dan definisi:** Ideal yang dibangkitkan oleh sistem adalah ideal (f_1, f_2) yang berisi semua kombinasi polinomial dari f_1 dan f_2.
+- **Notasi:** Notasi J = (f_1, f_2) untuk ideal sistem, dan V(J) untuk himpunan solusi sistem.
+- **Persamaan atau metode:** Jika g = a f_1 + b f_2 dengan a dan b polinomial, maka g bernilai nol pada setiap solusi sistem karena f_1 dan f_2 bernilai nol di sana.
+- **Asumsi dan batas:** Kesetaraan sistem dan ideal berlaku pada titik K^n; solusi di luar K^n tidak termasuk.
+- **Contoh penerapan:** Sistem x^2 = 1 dan x y = 1 setara dengan ideal (x^2 - 1, x y - 1), dengan solusi (1, 1) dan (-1, -1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap sistem tidak konsisten hanya karena salah satu persamaan tampak berbeda bentuk.
+- **Keterkaitan:** Himpunan generator ideal ini dibahas pada Buku 12 Bab 8 sebagai ideal yang dibangkitkan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perpotongan varietas dan sistem persamaan</strong></summary>
+<summary><strong>C. Garis dan lingkaran: perpotongan konkret</strong></summary>
 
-**Brief:** Uji “Perpotongan varietas dan sistem persamaan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung perpotongan garis dan lingkaran dan membedakan dua titik, satu titik, atau tidak ada titik.
+- **Cakupan:** Perpotongan garis y = m x + k dan lingkaran x^2 + y^2 = r^2 melalui diskriminan persamaan kuadrat.
+- **Kedalaman:** Substitusi menghasilkan persamaan kuadrat dalam x; diskriminannya menentukan jumlah titik atas R.
+- **Istilah dan definisi:** Diskriminan persamaan kuadrat a x^2 + b x + c adalah b^2 - 4 a c. Nilai positif berarti dua akar real berbeda.
+- **Notasi:** Notasi D untuk diskriminan persamaan kuadrat pada perpotongan.
+- **Persamaan atau metode:** Substitusi y = m x + k ke x^2 + y^2 = r^2 memberi (1 + m^2) x^2 + 2 m k x + (k^2 - r^2) = 0.
+- **Asumsi dan batas:** Jumlah titik atas R bergantung pada tanda diskriminan; atas C, dua akar kompleks tetap dihitung.
+- **Contoh penerapan:** Untuk garis y = 1 dan lingkaran x^2 + y^2 = 2, substitusi memberi x^2 = 1 sehingga titiknya (1, 1) dan (-1, 1).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap diskriminan negatif berarti tidak ada titik atas C, padahal atas C tetap ada dua akar.
+- **Keterkaitan:** Persamaan kuadrat dan diskriminannya dibahas pada Buku 02 Bab 7 sebagai prasyarat.
+
+</details>
+
+<details>
+<summary><strong>D. Perpotongan tidak transversal dan multiplisitas kembar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mengenali garis singgung sebagai perpotongan kembar dan menghitung multiplisitas titik persekutuan.
+- **Cakupan:** Perpotongan kurva yang bersinggungan dan perbedaannya dengan perpotongan transversal.
+- **Kedalaman:** Multiplisitas diperiksa dengan melihat akar kembar pada persamaan satu variabel hasil substitusi.
+- **Istilah dan definisi:** Perpotongan dua kurva di titik p disebut kembar jika persamaan hasil substitusi memiliki akar berulang di p. Perpotongan transversal memiliki akar sederhana.
+- **Notasi:** Notasi m_p(f, g) untuk multiplisitas perpotongan f dan g di titik p.
+- **Persamaan atau metode:** Untuk garis y = 0 dan parabola y = x^2, substitusi menghasilkan x^2 = 0 sehingga akar x = 0 berulang dan m_(0,0)(f, g) = 2.
+- **Asumsi dan batas:** Hitungan multiplisitas ini memakai substitusi satu variabel; kasus kurva dengan garis singgung ganda memerlukan analisis lokal.
+- **Contoh penerapan:** Lingkaran x^2 + y^2 = 1 dan garis x = 1 bersinggungan di (1, 0) karena substitusi menghasilkan y^2 = 0 dengan akar kembar.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap garis singgung selalu memotong kurva pada satu titik tanpa memeriksa multiplisitas.
+- **Keterkaitan:** Garis singgung pada titik nonsingular dibahas pada Bab 9 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Penyelesaian sistem dengan substitusi dan eliminasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memilih antara substitusi langsung dan eliminasi variabel untuk sistem polinomial dua persamaan.
+- **Cakupan:** Strategi substitusi jika satu persamaan linier dalam satu variabel, dan eliminasi resultan jika tidak.
+- **Kedalaman:** Strategi dipilih dengan memeriksa derajat setiap variabel; substitusi dipakai bila variabel tampil secara linier.
+- **Istilah dan definisi:** Substitusi mengganti satu variabel dengan ekspresi dari persamaan lain. Eliminasi menghasilkan persamaan satu variabel yang memuat koordinat titik solusi.
+- **Notasi:** Notasi Res_x(f, g) untuk resultan terhadap x, dibahas pada Bab 12 buku ini.
+- **Persamaan atau metode:** Jika f = y - p(x) dengan p polinomial, substitusi ke g memberi persamaan satu variabel x; akar-akarnya memberi titik perpotongan.
+- **Asumsi dan batas:** Eliminasi pada bab ini memakai K tertutup aljabar untuk kesimpulan lengkap; pada K lain hanya titik yang dikenali secara langsung.
+- **Contoh penerapan:** Untuk y = x + 1 dan x^2 + y^2 = 1, substitusi memberi 2x^2 + 2x = 0 dengan akar x = 0 dan x = -1.
+- **Kesalahan umum:** Kesalahan umum adalah membagi kedua ruas persamaan dengan variabel tanpa memeriksa kasus variabel bernilai nol.
+- **Keterkaitan:** Resultan dan eliminasi dibahas dalam Bab 12 buku ini serta Buku 21 Bab 9 sebagai latar komputasi.
 
 </details>
 
@@ -32804,44 +33358,94 @@
 <details>
 <summary><strong>Bab 12: Eliminasi variabel dan resultan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Eliminasi variabel dan resultan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Eliminasi variabel dan resultan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Eliminasi variabel dengan ideal eliminasi dan resultan, serta penggunaannya untuk memproyeksikan himpunan aljabar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Eliminasi variabel dan resultan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menghitung resultan dua polinomial satu variabel dalam parameter, menafsirkan nolnya, dan membaca proyeksi himpunan aljabar.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Eliminasi variabel dan resultan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Basis Gröbner lengkap dan algoritma eliminasi umum tidak dibahas; perhitungan subresultan lanjut dirujuk pada Buku 21 Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Eliminasi variabel dan resultan</strong></summary>
+<summary><strong>A. Ideal eliminasi dan proyeksi</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Eliminasi variabel dan resultan” dalam Geometri Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan ideal eliminasi I ∩ K[y] dan menjelaskan bahwa proyeksi himpunan nol termuat dalam himpunan nol ideal eliminasi.
+- **Cakupan:** Ideal eliminasi untuk membuang variabel x, dan hubungannya dengan proyeksi himpunan aljabar pada sumbu y.
+- **Kedalaman:** Ideal eliminasi dihitung dengan urutan monomial yang mendahulukan x; anggota yang tidak memuat x membentuk ideal eliminasi.
+- **Istilah dan definisi:** Ideal eliminasi I ∩ K[y] berisi polinomial dalam y saja yang termasuk I. Proyeksi π(V(I)) termuat dalam V(I ∩ K[y]).
+- **Notasi:** Notasi π untuk proyeksi ke sumbu y, dan I ∩ K[y] untuk ideal eliminasi.
+- **Persamaan atau metode:** Untuk I = (x - y^2, x - y), selisih generator memberi y - y^2 di I, sehingga y^2 - y termuat dalam I ∩ K[y].
+- **Asumsi dan batas:** Kesamaan proyeksi dengan V(I ∩ K[y]) memerlukan K tertutup aljabar; tanpa itu hanya inklusi yang dijamin.
+- **Contoh penerapan:** Dari x = y^2 dan x = y, eliminasi x memberi y^2 - y = 0, sehingga y = 0 atau y = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap proyeksi himpunan aljabar selalu sama dengan V(I ∩ K[y]), padahal kesamaan bisa gagal.
+- **Keterkaitan:** Urutan monomial untuk eliminasi dibahas pada Buku 21 Bab 11.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Eliminasi variabel dan resultan</strong></summary>
+<summary><strong>B. Resultan dua polinomial satu variabel</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Eliminasi variabel dan resultan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Eliminasi variabel dan resultan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Eliminasi variabel dan resultan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Eliminasi variabel dan resultan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Eliminasi variabel dan resultan” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung resultan dua polinomial dalam satu variabel yang koefisiennya memuat parameter.
+- **Cakupan:** Resultan Res_x(f, g) sebagai determinan matriks Sylvester dari f dan g terhadap x.
+- **Kedalaman:** Resultan dihitung dari determinan matriks Sylvester; ukuran matriks bergantung pada derajat f dan g.
+- **Istilah dan definisi:** Resultan Res_x(f, g) adalah determinan matriks Sylvester dari f dan g dalam x. Hasilnya adalah polinomial dalam koefisien f dan g.
+- **Notasi:** Notasi Res_x(f, g) untuk resultan terhadap x, dan Syl(f, g) untuk matriks Sylvester yang bersesuaian.
+- **Persamaan atau metode:** Untuk f = a x^2 + b x + c dan g = d x + e, resultannya adalah determinan matriks 3 x 3 yang tersusun dari koefisien keduanya.
+- **Asumsi dan batas:** Resultan hanya dinyatakan untuk polinomial yang koefisien utamanya tidak nol pada derajat yang digunakan.
+- **Contoh penerapan:** Res_x(x^2 - 1, x - 2) = 3, sama dengan f(2) = 4 - 1 = 3.
+- **Kesalahan umum:** Kesalahan umum adalah menyusun matriks Sylvester dengan jumlah baris yang salah, sehingga resultan dihitung dari ukuran yang tidak sesuai.
+- **Keterkaitan:** Definisi matriks Sylvester dan subresultan dibahas pada Buku 21 Bab 12.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Eliminasi variabel dan resultan</strong></summary>
+<summary><strong>C. Resultan nol dan akar bersama</strong></summary>
 
-**Brief:** Uji “Eliminasi variabel dan resultan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan hubungan resultan nol dengan akar bersama dan menguji syaratnya.
+- **Cakupan:** Kesetaraan resultan nol dengan adanya akar bersama di penutup aljabar, atau dengan gcd berderajat positif.
+- **Kedalaman:** Syarat diuji dengan menghitung gcd f dan g, atau dengan menentukan akar bersama di penutup aljabar medan.
+- **Istilah dan definisi:** Penutup aljabar K-bar adalah medan yang memuat K dan tertutup aljabar. Akar bersama f dan g adalah titik di K-bar yang menjadi nol keduanya.
+- **Notasi:** Notasi K-bar untuk penutup aljabar K.
+- **Persamaan atau metode:** Res_x(f, g) = 0 jika dan hanya jika f dan g memiliki akar bersama di K-bar, dengan koefisien utama tidak nol.
+- **Asumsi dan batas:** Kesetaraan ini memerlukan syarat koefisien utama tidak nol atau pengecualian derajat; tanpa syarat itu hasil resultan dapat menyesatkan.
+- **Contoh penerapan:** Untuk f = x^2 - 1 dan g = (x - 1)^2, gcd(f, g) = x - 1 berderajat positif sehingga resultannya nol.
+- **Kesalahan umum:** Kesalahan umum adalah menyatakan resultan nol sebagai akar bersama atas K saja, padahal akar dapat berada di K-bar.
+- **Keterkaitan:** Algoritma Euclid untuk polinomial dibahas pada Buku 21 Bab 6 sebagai pembanding gcd.
+
+</details>
+
+<details>
+<summary><strong>D. Proyeksi irisan lingkaran dan garis</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memakai resultan untuk memproyeksikan perpotongan lingkaran dan garis ke sumbu x.
+- **Cakupan:** Eliminasi y dari x^2 + y^2 = 1 dan y = x + c yang menghasilkan polinomial dalam x dan c.
+- **Kedalaman:** Substitusi y = x + c ke persamaan lingkaran menghasilkan persamaan dalam x; resultan terhadap y memberi polinomial yang sama dalam x dan c.
+- **Istilah dan definisi:** Proyeksi irisan memuat hasil eliminasi y; polinomial hasil proyeksi bernilai nol untuk setiap x yang memiliki titik irisan.
+- **Notasi:** Notasi R(x) = Res_y(f, g) untuk hasil eliminasi y dari dua persamaan.
+- **Persamaan atau metode:** Res_y(x^2 + y^2 - 1, y - x - c) = 2 x^2 + 2 c x + c^2 - 1, karena koefisien y pada persamaan garis adalah 1.
+- **Asumsi dan batas:** Hasil ini berlaku sebagai polinomial dalam x dan c; koefisien utama dalam y pada persamaan garis bernilai satu sehingga resultan sama dengan substitusi langsung.
+- **Contoh penerapan:** Untuk c = 0, R(x) = 2 x^2 - 1 dengan akar x = ±1/√2, dan titik irisan y = x memberi (1/√2, 1/√2) serta (-1/√2, -1/√2).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap akar R(x) memberi titik irisan, padahal setiap akar harus diperiksa kembali pada y.
+- **Keterkaitan:** Contoh ini melanjutkan sistem lingkaran dan garis pada Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas proyeksi dan kasus tak tertutup</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa proyeksi himpunan aljabar tidak selalu tertutup dan memberi contoh xy = 1.
+- **Cakupan:** Proyeksi kurva xy = 1 ke sumbu x yang menghasilkan semua x tak nol, dan penutupan Zariski-nya.
+- **Kedalaman:** Proyeksi dihitung titik demi titik, lalu dibandingkan dengan penutupannya.
+- **Istilah dan definisi:** Proyeksi himpunan aljabar pada sumbu x dapat berupa himpunan yang bukan himpunan aljabar; penutupannya adalah himpunan aljabar terkecil yang memuatnya.
+- **Notasi:** Notasi cl(S) untuk penutupan Zariski himpunan S.
+- **Persamaan atau metode:** Untuk S = {x : x ≠ 0} dalam A^1 atas K tak hingga, cl(S) = A^1 karena polinomial yang nol pada S harus nol.
+- **Asumsi dan batas:** Kesimpulan cl(S) = A^1 memakai K tak hingga; atas medan berhingga penutupan dapat berbeda.
+- **Contoh penerapan:** Proyeksi xy = 1 ke sumbu x adalah {x : x ≠ 0}, yang bukan himpunan aljabar, dan penutupannya adalah A^1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap proyeksi kurva selalu kurva; proyeksi dapat kehilangan sifat tertutup.
+- **Keterkaitan:** Pemetaan dan citra yang tidak tertutup dibahas pada Bab 10 buku ini.
 
 </details>
 
@@ -32850,44 +33454,94 @@
 <details>
 <summary><strong>Bab 13: Parametrisasi dan penutupan aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Parametrisasi dan penutupan aljabar” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Parametrisasi dan penutupan aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Parametrisasi rasional kurva dan penutupan aljabar citra pemetaan polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Parametrisasi dan penutupan aljabar”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat membuat parametrisasi rasional kurva konik sederhana dan menentukan penutupan aljabar citra pemetaan sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Parametrisasi dan penutupan aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema Lüroth, medan fungsi umum, dan teorema Chevalley tidak dibuktikan; hanya kasus sederhana dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Parametrisasi dan penutupan aljabar</strong></summary>
+<summary><strong>A. Parametrisasi rasional kurva</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Parametrisasi dan penutupan aljabar” dalam Geometri Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan kurva rasional, yaitu kurva dengan parametrisasi rasional, dari kurva yang tidak memilikinya dalam kasus sederhana.
+- **Cakupan:** Parametrisasi rasional x(t) dan y(t) dengan fungsi rasional dalam t, serta contoh kurva rasional.
+- **Kedalaman:** Parametrisasi dicari dengan garis melalui titik rasional, lalu parameter kemiringan dipakai untuk menyatakan titik lain.
+- **Istilah dan definisi:** Kurva rasional adalah kurva yang memiliki parametrisasi t ↦ (x(t), y(t)) dengan x dan y fungsi rasional dalam t, yang mencakup hampir semua titik kurva.
+- **Notasi:** Notasi (x(t), y(t)) untuk parametrisasi rasional, dengan x(t) = p(t) / q(t).
+- **Persamaan atau metode:** Untuk parametrisasi lingkaran dari Bab 8 buku ini, x(t)^2 + y(t)^2 = 1 dapat diverifikasi langsung.
+- **Asumsi dan batas:** Parametrisasi rasional berlaku pada medan dasar yang dinyatakan; kurva yang tidak memiliki bentuk ini tidak tercakup.
+- **Contoh penerapan:** Parabola y = x^2 diparameterisasi oleh x = t dan y = t^2, dengan t sebagai parameter polinomial.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa semua kurva berderajat dua memiliki parametrisasi rasional atas setiap medan; keberadaannya bergantung pada titik rasional.
+- **Keterkaitan:** Titik rasional pada kurva dibahas pada Bab 8 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Parametrisasi dan penutupan aljabar</strong></summary>
+<summary><strong>B. Penutupan aljabar citra pemetaan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Parametrisasi dan penutupan aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Parametrisasi dan penutupan aljabar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Parametrisasi dan penutupan aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Parametrisasi dan penutupan aljabar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Parametrisasi dan penutupan aljabar” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan penutupan aljabar citra pemetaan polinomial sederhana sebagai himpunan aljabar terkecil yang memuatnya.
+- **Cakupan:** Penutupan Zariski cl(φ(A^m)) dan hubungannya dengan ideal kernel pullback.
+- **Kedalaman:** Penutupan dihitung dengan mengambil ideal semua polinomial yang bernilai nol pada citra, lalu mengambil himpunan nolnya.
+- **Istilah dan definisi:** Penutupan aljabar dari himpunan S adalah V(I(S)), yaitu himpunan aljabar terkecil yang memuat S.
+- **Notasi:** Notasi cl(S) = V(I(S)) untuk penutupan aljabar himpunan S.
+- **Persamaan atau metode:** Untuk φ(t) = (t^2, t^3), I(φ(A^1)) memuat y^2 - x^3, sehingga cl(φ(A^1)) termuat dalam V(y^2 - x^3).
+- **Asumsi dan batas:** Penutupan ini bergantung pada K; pembahasan K berhingga memerlukan kehati-hatian karena fungsi dan polinomial dapat berbeda.
+- **Contoh penerapan:** Untuk citra t ↦ (t^2, t^3) atas C, penutupannya adalah kurva y^2 = x^3 seluruhnya, sesuai pembahasan citra pada Bab 10 buku ini.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan citra dengan penutupannya; citra dapat lebih kecil daripada penutupan.
+- **Keterkaitan:** Ideal kernel pullback dibahas pada Bab 10 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Parametrisasi dan penutupan aljabar</strong></summary>
+<summary><strong>C. Contoh citra tidak tertutup</strong></summary>
 
-**Brief:** Uji “Parametrisasi dan penutupan aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menunjukkan bahwa citra pemetaan polinomial dapat berupa himpunan yang tidak tertutup, dan menghitung penutupannya.
+- **Cakupan:** Pemetaan (x, y) ↦ (x, x y) dan citranya sebagai A^2 yang tidak memuat sumbu vertikal kecuali titik asal.
+- **Kedalaman:** Citra dicari dengan menulis titik keluaran (a, b) dan memeriksa syarat a ≠ 0, atau a = 0 dengan b = 0.
+- **Istilah dan definisi:** Himpunan tak tertutup adalah himpunan yang bukan himpunan aljabar. Citra tak tertutup memiliki penutupan Zariski yang lebih besar daripada dirinya sendiri.
+- **Notasi:** Notasi Im(φ) untuk citra pemetaan φ.
+- **Persamaan atau metode:** Im(φ) = {(a, b) : a ≠ 0} ∪ {(0, 0)}, karena untuk a ≠ 0 nilai y = b / a, dan untuk a = 0 hanya b = 0 yang dicapai.
+- **Asumsi dan batas:** Penutupan citra ini adalah A^2 karena citra memuat himpunan terbuka padat dalam topologi Zariski yaitu semua titik dengan a ≠ 0.
+- **Contoh penerapan:** Titik (0, 1) tidak termasuk citra karena x = 0 memberi x y = 0, sehingga (0, 1) tidak dicapai.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap citra polinomial selalu tertutup dalam topologi Zariski, padahal contoh ini membantah klaim itu.
+- **Keterkaitan:** Pemetaan dan citra dibahas pada Bab 10 buku ini sebagai latar.
+
+</details>
+
+<details>
+<summary><strong>D. Fungsi rasional pada kurva</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan fungsi rasional pada kurva sebagai hasil bagi dua fungsi polinomial dengan penyebut tidak identik nol pada kurva.
+- **Cakupan:** Medan fungsi K(C) sebagai hasil bagi cincin koordinat untuk kurva irreduksibel, dan contoh pada lingkaran.
+- **Kedalaman:** Fungsi rasional dievaluasi pada titik tempat penyebutnya tidak nol; titik penyebut nol dikecualikan.
+- **Istilah dan definisi:** Fungsi rasional pada kurva irreduksibel C adalah f / g dengan f dan g dalam A(C) dan g tidak nol pada C. Himpunan semua fungsi rasional membentuk medan.
+- **Notasi:** Notasi K(C) untuk medan fungsi kurva C.
+- **Persamaan atau metode:** Pada lingkaran x^2 + y^2 = 1, fungsi x / (y + 1) tidak terdefinisi hanya di (0, -1).
+- **Asumsi dan batas:** Medan fungsi memerlukan kurva irreduksibel; pada kurva tereduksi definisi fungsi rasional lebih rumit.
+- **Contoh penerapan:** Fungsi x / (y + 1) pada lingkaran setara dengan fungsi rasional dalam parameter t dari parametrisasi lingkaran.
+- **Kesalahan umum:** Kesalahan umum adalah mengevaluasi fungsi rasional di titik penyebut nol dan menganggap hasilnya nol.
+- **Keterkaitan:** Parametrisasi lingkaran dibahas pada Bab 8 buku ini sebagai contoh konkret.
+
+</details>
+
+<details>
+<summary><strong>E. Batas parametrisasi dan penutupan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas hasil parametrisasi dan penutupan yang dibahas dalam bab ini.
+- **Cakupan:** Daftar hal yang dibuktikan dan yang tidak, yaitu parametrisasi konkret, penutupan citra, dan teorema umum yang hanya disebut.
+- **Kedalaman:** Batas dinyatakan sebagai syarat medan, syarat kurva rasional, dan jenis pemetaan yang diperiksa.
+- **Istilah dan definisi:** Penutupan citra adalah V(I(S)), sedangkan citra asli dapat lebih kecil. Teorema Chevalley menyatakan citra konstruktibel dan tidak dibuktikan di sini.
+- **Notasi:** Notasi Im(φ) untuk citra dan cl(Im(φ)) untuk penutupannya.
+- **Persamaan atau metode:** Parametrisasi rasional dihitung dengan substitusi langsung, tanpa metode geometri yang lebih umum.
+- **Asumsi dan batas:** Pembahasan hanya berlaku sepenuhnya untuk K yang tertutup aljabar bila kesimpulan penutupan diperlukan secara penuh.
+- **Contoh penerapan:** Untuk citra (x, x y), penutupannya A^2 dan citra itu kehilangan sumbu x = 0 kecuali titik asal.
+- **Kesalahan umum:** Kesalahan umum adalah membaca Teorema Chevalley sebagai jaminan bahwa citra selalu tertutup.
+- **Keterkaitan:** Batas teorema ini dibandingkan dengan batas Nullstellensatz pada Bab 6 buku ini.
 
 </details>
 
@@ -32896,44 +33550,94 @@
 <details>
 <summary><strong>Bab 14: Invarian dasar serta perubahan koordinat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Invarian dasar serta perubahan koordinat” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Invarian dasar serta perubahan koordinat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Invarian dasar himpunan aljabar di bawah perubahan koordinat afin, dan pengaruhnya pada persamaan yang mewakili himpunan yang sama.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Invarian dasar serta perubahan koordinat”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menerapkan translasi dan rotasi pada persamaan, memeriksa invarian derajat dan jumlah komponen, dan menjelaskan mengapa persamaan berbeda dapat mewakili himpunan yang sama.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Invarian dasar serta perubahan koordinat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Invarian lanjut seperti genus dan invarian kohomologi tidak dibahas; daftar invarian dibatasi pada yang mudah diperiksa.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Invarian dasar serta perubahan koordinat</strong></summary>
+<summary><strong>A. Translasi dan rotasi sebagai isomorfisme afin</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Invarian dasar serta perubahan koordinat” dalam Geometri Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis translasi dan rotasi koordinat sebagai pemetaan afin dan menghitung persamaan barunya.
+- **Cakupan:** Translasi x ↦ x + a dan rotasi dengan matriks ortogonal sebagai contoh isomorfisme afin.
+- **Kedalaman:** Substitusi koordinat baru ke persamaan lama lalu dibandingkan dengan bentuk standar.
+- **Istilah dan definisi:** Transformasi afin adalah pemetaan x ↦ A x + b dengan A matriks tak singular dan b vektor tetap. Transformasi ini membentuk isomorfisme afin pada A^n.
+- **Notasi:** Notasi T(x) = A x + b untuk transformasi afin dengan A tak singular.
+- **Persamaan atau metode:** Untuk rotasi 90 derajat (x, y) ↦ (-y, x), persamaan x^2 + y^2 = 1 tetap sama karena (-y)^2 + x^2 = x^2 + y^2.
+- **Asumsi dan batas:** Rotasi dengan sudut tak rasional tidak mempertahankan koordinat rasional; pembahasan ini memakai rotasi 90 derajat atau translasi bilangan rasional.
+- **Contoh penerapan:** Translasi sejauh (1, 0) mengubah lingkaran x^2 + y^2 = 1 menjadi (x - 1)^2 + y^2 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap rotasi selalu mengubah derajat persamaan, padahal rotasi tidak menaikkan derajat.
+- **Keterkaitan:** Matriks transformasi dan inversnya dibahas pada Buku 06 Bab 7 dan Buku 07 Bab 13 sebagai latar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Invarian dasar serta perubahan koordinat</strong></summary>
+<summary><strong>B. Derajat sebagai invarian di bawah transformasi afin</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Invarian dasar serta perubahan koordinat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Invarian dasar serta perubahan koordinat</strong></summary>
-
-**Brief:** Susun alur metode untuk “Invarian dasar serta perubahan koordinat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Invarian dasar serta perubahan koordinat</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Invarian dasar serta perubahan koordinat” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa derajat total polinomial tetap sama di bawah transformasi afin tak singular.
+- **Cakupan:** Derajat f ∘ T dan f untuk transformasi afin tak singular T.
+- **Kedalaman:** Pembuktian memakai bahwa T dan invers T^(-1) sama-sama afin, sehingga derajat tidak naik di kedua arah.
+- **Istilah dan definisi:** Derajat total deg(f) adalah derajat maksimum suku tak nol dari f. Invarian adalah besaran yang sama untuk persamaan yang saling bertransformasi.
+- **Notasi:** Notasi f ∘ T untuk polinomial hasil substitusi koordinat baru, dan deg untuk derajat total.
+- **Persamaan atau metode:** Jika T affine bijektif, deg(f ∘ T) = deg(f) karena deg(f ∘ T) tidak melebihi deg(f) dan hal yang sama berlaku untuk T^(-1).
+- **Asumsi dan batas:** Pembahasan ini memakai transformasi afin tak singular; transformasi non-afin dapat menaikkan derajat.
+- **Contoh penerapan:** Untuk f = y - x^2 dan T(x, y) = (x + 1, y), f ∘ T = y - (x + 1)^2 yang tetap berderajat dua.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap derajat persamaan selalu berubah setelah translasi, padahal derajat total tetap.
+- **Keterkaitan:** Derajat total dibahas pada Bab 3 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Invarian dasar serta perubahan koordinat</strong></summary>
+<summary><strong>C. Konik di bawah transformasi afin</strong></summary>
 
-**Brief:** Uji “Invarian dasar serta perubahan koordinat” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan apakah dua persamaan konik mewakili jenis konik yang sama setelah transformasi afin.
+- **Cakupan:** Kelas ekuivalensi konik dan jenis konik sebagai invarian afin, dengan contoh lingkaran dan elips.
+- **Kedalaman:** Jenis dibandingkan dengan diskriminan bagian kuadrat yang tetap di bawah transformasi afin.
+- **Istilah dan definisi:** Dua konik disebut afin ekuivalen jika ada transformasi afin tak singular yang memetakan satu ke yang lain. Diskriminan bagian kuadrat adalah invarian jenis.
+- **Notasi:** Notasi Δ untuk diskriminan bagian kuadrat konik, sebagaimana didefinisikan pada Bab 8 buku ini.
+- **Persamaan atau metode:** Setelah translasi, bagian kuadrat konik tidak berubah sehingga Δ tetap sama dan jenis konik non-degenerasi tidak berubah.
+- **Asumsi dan batas:** Invarian ini berlaku untuk konik non-degenerasi atas R; kasus degenerasi dapat berbeda tanpa pemeriksaan tambahan.
+- **Contoh penerapan:** Lingkaran x^2 + y^2 = 1 dan elips 4 x^2 + y^2 = 1 keduanya memiliki Δ negatif sehingga termasuk jenis elips.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan dua konik hanya karena persamaannya tampak berbeda; kesamaan jenis memerlukan transformasi yang sesuai.
+- **Keterkaitan:** Klasifikasi konik dan diskriminan dibahas pada Bab 8 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Jumlah komponen irreduksibel sebagai invarian</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa jumlah komponen irreduksibel tidak berubah di bawah isomorfisme afin.
+- **Cakupan:** Isomorfisme afin memetakan komponen irreduksibel ke komponen irreduksibel dan mengawetkan jumlahnya.
+- **Kedalaman:** Argumen memakai bahwa isomorfisme mempertahankan dekomposisi himpunan aljabar menjadi gabungan komponen.
+- **Istilah dan definisi:** Invarian adalah besaran yang tetap di bawah isomorfisme. Jumlah komponen irreduksibel adalah invarian karena isomorfisme memetakan komponen ke komponen.
+- **Notasi:** Notasi comp(X) untuk jumlah komponen irreduksibel himpunan aljabar X.
+- **Persamaan atau metode:** Jika φ: X → Y isomorfisme, maka φ(X_1) dan φ(X_2) memberi dekomposisi Y, sehingga comp(X) = comp(Y).
+- **Asumsi dan batas:** Pernyataan ini berlaku untuk isomorfisme; pemetaan bijektif yang bukan isomorfisme tidak menjamin hal yang sama.
+- **Contoh penerapan:** V(xy) memiliki dua komponen, sedangkan V(y - x^2) memiliki satu, sehingga keduanya tidak isomorfik.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa dua himpunan dengan jumlah komponen sama pasti isomorfik; invarian ini hanya syarat perlu.
+- **Keterkaitan:** Komponen irreduksibel dibahas pada Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Perubahan koordinat dan persamaan yang mewakili himpunan sama</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan persamaan yang berbeda tetapi mewakili himpunan sama dari persamaan yang mewakili himpunan berbeda.
+- **Cakupan:** Mengalikan persamaan dengan konstanta tak nol dan mengkuadratkan persamaan sebagai contoh himpunan sama tetapi polinomial berbeda.
+- **Kedalaman:** Pemeriksaan dilakukan dengan membandingkan himpunan nol, bukan koefisien persamaan.
+- **Istilah dan definisi:** Dua polinomial f dan g dengan V(f) = V(g) disebut mewakili himpunan yang sama. Persamaan yang diskalakan dengan konstanta tak nol mewakili himpunan yang sama.
+- **Notasi:** Notasi V(f) = V(c f) untuk konstanta c tak nol.
+- **Persamaan atau metode:** Untuk f = x^2 + y^2 - 1 dan g = 2 x^2 + 2 y^2 - 2, V(f) = V(g) karena g = 2 f.
+- **Asumsi dan batas:** Kesamaan ini berlaku untuk polinomial sebagai himpunan nol, tidak sebagai polinomial; ideal yang dibangkitkan dapat berbeda.
+- **Contoh penerapan:** V(x^2) dan V(x) sama sebagai himpunan {0} dalam A^1, tetapi x^2 dan x berbeda sebagai polinomial.
+- **Kesalahan umum:** Kesalahan umum adalah menilai dua persamaan berbeda sebagai himpunan berbeda hanya karena koefisiennya berbeda.
+- **Keterkaitan:** Perbedaan ideal dan himpunan nol dibahas pada Bab 4 buku ini.
 
 </details>
 
@@ -32942,44 +33646,94 @@
 <details>
 <summary><strong>Bab 15: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh analisis geometri-aljabar dan batas generalisasi” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh analisis geometri-aljabar dan batas generalisasi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Contoh terintegrasi yang menggabungkan persamaan, ideal, cincin koordinat, eliminasi, dan singularitas, serta batas generalisasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh analisis geometri-aljabar dan batas generalisasi”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menyusun analisis lengkap sebuah himpunan aljabar konkret dan menyatakan batas generalisasi yang berlaku.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh analisis geometri-aljabar dan batas generalisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada geometri aljabar afin dan asumsi teorema yang disebutkan; varietas projektif, skema, dan kohomologi tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Varietas projektif, skema, dan kohomologi tidak dibahas; generalisasi di luar medan tertutup aljabar hanya disebut sebagai batas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
+<summary><strong>A. Contoh terintegrasi: lingkaran dan garis singgung</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Contoh analisis geometri-aljabar dan batas generalisasi” dalam Geometri Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menganalisis lingkaran bersama garis singgungnya, cincin koordinatnya, dan perpotongannya dengan garis.
+- **Cakupan:** Lingkaran x^2 + y^2 = 1, garis singgung di (1, 0), dan perpotongan dengan garis y = m x + k sebagai satu contoh kerja.
+- **Kedalaman:** Analisis berurutan: persamaan, ideal, cincin koordinat, perpotongan, lalu verifikasi titik.
+- **Istilah dan definisi:** Cincin koordinat lingkaran adalah K[x, y] / (x^2 + y^2 - 1). Garis singgung di (1, 0) adalah x = 1.
+- **Notasi:** Notasi A(C) untuk cincin koordinat lingkaran C = V(x^2 + y^2 - 1).
+- **Persamaan atau metode:** Garis singgung di (1, 0) diperoleh dari gradien (2, 0) sehingga 2 (x - 1) = 0, yaitu x = 1.
+- **Asumsi dan batas:** Analisis ini memakai R atau C sebagai medan dasar dan mengasumsikan lingkaran itu kurva irreduksibel.
+- **Contoh penerapan:** Garis x = 1 memotong lingkaran pada titik kembar (1, 0), karena substitusi memberi y^2 = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan garis singgung dari titik lain tanpa menghitung gradien pada titik tersebut.
+- **Keterkaitan:** Garis singgung dan perpotongan kembar dibahas pada Bab 9 dan Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
+<summary><strong>B. Contoh kurva kubik dengan node</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh analisis geometri-aljabar dan batas generalisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh analisis geometri-aljabar dan batas generalisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh analisis geometri-aljabar dan batas generalisasi” dalam Geometri Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan titik singular kubik sederhana dan mengidentifikasi jenis singularitasnya.
+- **Cakupan:** Kubik y^2 = x^2 (x + 1) yang memiliki node di titik asal.
+- **Kedalaman:** Titik singular dicari dari gradien, lalu bentuk lokal pada asal dibaca dari suku derajat terendah.
+- **Istilah dan definisi:** Node adalah titik singular dengan dua garis singgung berbeda. Kubik dengan node memiliki bentuk lokal berupa hasil kali dua garis.
+- **Notasi:** Notasi f(x, y) = y^2 - x^2 (x + 1) untuk kubik tersebut.
+- **Persamaan atau metode:** Suku derajat terendah di asal adalah y^2 - x^2 yang memfaktorkan (y - x)(y + x), sehingga ada dua garis singgung.
+- **Asumsi dan batas:** Klasifikasi node berlaku bila bentuk derajat terendah tak nol dan faktornya berbeda; kasus lain memerlukan analisis tambahan.
+- **Contoh penerapan:** Kubik y^2 = x^2 (x + 1) memiliki titik singular (0, 0) dengan garis singgung y = x dan y = -x, serta titik (-1, 0) yang nonsingular.
+- **Kesalahan umum:** Kesalahan umum adalah menyebut setiap titik kubik dengan persamaan rumit sebagai singular tanpa memeriksa gradien.
+- **Keterkaitan:** Node dan cusp dibahas pada Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
+<summary><strong>C. Batas generalisasi: projektif, skema, dan kohomologi</strong></summary>
 
-**Brief:** Uji “Contoh analisis geometri-aljabar dan batas generalisasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan secara eksplisit perluasan yang berada di luar buku ini: varietas projektif, skema, dan kohomologi.
+- **Cakupan:** Daftar generalisasi yang ditunda beserta alasan pembatasannya dalam kerangka afin.
+- **Kedalaman:** Setiap generalisasi dinyatakan sebagai batas, tanpa klaim hasil yang belum dibuktikan dalam buku ini.
+- **Istilah dan definisi:** Varietas projektif adalah himpunan nol polinomial homogen dalam ruang projektif. Skema menggeneralisasi himpunan aljabar ke gelanggang umum.
+- **Notasi:** Notasi P^n untuk ruang projektif berdimensi n atas K.
+- **Persamaan atau metode:** Polinomial homogen memberi himpunan nol yang terdefinisi dengan baik pada P^n, tetapi pembahasan di buku ini tetap afin.
+- **Asumsi dan batas:** Batas ini mengikat seluruh bab; klaim di luar medan tertutup aljabar tidak diambil dari bab ini.
+- **Contoh penerapan:** Persamaan x^2 + y^2 = z^2 adalah polinomial homogen, sehingga himpunan nolnya bermakna pada P^2 yang tidak dibahas di sini.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap hasil afin langsung berlaku untuk varietas projektif tanpa pemeriksaan titik di tak hingga.
+- **Keterkaitan:** Ideal radikal dan lokalisasi untuk generalisasi skema dirujuk pada Buku 16 Bab 4 dan Bab 6.
+
+</details>
+
+<details>
+<summary><strong>D. Verifikasi titik dan pemeriksaan ideal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memverifikasi bahwa titik yang diklaim berada pada himpunan nol dan bahwa polinomial yang diklaim berada dalam ideal.
+- **Cakupan:** Prosedur audit: substitusi titik ke persamaan, pemeriksaan keanggotaan ideal melalui pembagian, dan pengecekan radikal.
+- **Kedalaman:** Verifikasi dilakukan dalam dua arah: titik memenuhi persamaan, dan polinomial hasil eliminasi bernilai nol pada setiap titik.
+- **Istilah dan definisi:** Audit himpunan aljabar adalah pemeriksaan bahwa setiap klaim titik, ideal, dan radikal dapat ditelusuri ke definisinya.
+- **Notasi:** Notasi f ∈ I untuk keanggotaan polinomial f dalam ideal I.
+- **Persamaan atau metode:** Untuk klaim (1, 0) ∈ V(x^2 + y^2 - 1), substitusi menghasilkan 1 + 0 - 1 = 0 sehingga klaim benar.
+- **Asumsi dan batas:** Verifikasi titik hanya membuktikan keanggotaan titik; kelengkapan himpunan nol memerlukan argumen eliminasi.
+- **Contoh penerapan:** Klaim bahwa (2, 4) termasuk V(x^2 - y) benar karena 4 - 4 = 0, sedangkan (2, 5) tidak termasuk karena 4 - 5 ≠ 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap verifikasi beberapa titik membuktikan kelengkapan himpunan nol.
+- **Keterkaitan:** Pemeriksaan hasil eliminasi dibahas pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Sintesis dan jembatan ke teori bilangan aljabar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat merangkum hubungan antara ideal, himpunan nol, dan cincin koordinat, serta menjelaskan analoginya dengan gelanggang bilangan.
+- **Cakupan:** Analogi antara himpunan aljabar afin dan spektrum gelanggang bilangan bulat, sebagai jembatan ke Buku 24.
+- **Kedalaman:** Sintesis disusun sebagai tabel konsep: titik berkorespondensi dengan ideal maksimal, himpunan nol dengan ideal prima, dan cincin koordinat dengan gelanggang.
+- **Istilah dan definisi:** Spektrum prima Spec(R) adalah himpunan ideal prima gelanggang R. Analogi geometri menyebut ideal maksimal sebagai titik.
+- **Notasi:** Notasi Spec(R) untuk spektrum prima gelanggang R, dibahas pada Buku 16 Bab 3.
+- **Persamaan atau metode:** Untuk R = Z, ideal maksimal (p) berkorespondensi dengan bilangan prima p; analogi ini tidak berarti Z adalah cincin koordinat atas medan.
+- **Asumsi dan batas:** Analogi ini bersifat pedagogis; korespondensi formal memerlukan syarat yang dibahas di Buku 16 dan Buku 24.
+- **Contoh penerapan:** Ideal (5) dalam Z sesuai dengan titik 5 pada Spec(Z) secara analogi, sedangkan ideal (0) berkorespondensi dengan titik generik.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap analogi geometri dan bilangan sebagai kesetaraan formal tanpa syarat.
+- **Keterkaitan:** Teori bilangan aljabar dibahas pada Buku 24 sebagai lanjutan, dengan cincin koordinat pada Bab 5 buku ini sebagai analogi.
 
 </details>
 
@@ -32992,63 +33746,117 @@
 <details>
 <summary><strong>Buku 24: Teori Bilangan Aljabar: Bilangan, Ideal, dan Faktorisasi dalam Ekstensi</strong></summary>
 
-**Fokus:** Teori Bilangan Aljabar — Medan bilangan, bilangan bulat aljabar, basis integral, jejak, norma, unit, ideal pecahan, faktorisasi ideal, ideal prima, diskriminan, pemecahan prima rasional, domain Dedekind, dan grup kelas.
+**Fokus:** Teori bilangan aljabar: bilangan aljabar, polinomial minimal, medan bilangan, gelanggang bilangan bulat, norma dan jejak, unit, faktorisasi, ideal pecahan, ideal prima, diskriminan, dan grup kelas.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 03 untuk polinomial, Buku 12 untuk gelanggang/ideal, Buku 13 untuk domain integral/faktorisasi, dan Buku 14 untuk ekstensi lapangan serta derajat.
+**Posisi dalam seri:** Buku kedua puluh empat cabang Aljabar, sesudah Buku 23. Buku 12 Bab 8 dan Bab 9, Buku 13 Bab 5 sampai Bab 7, Buku 14 Bab 4 dan Bab 5, serta Buku 16 Bab 6 dan Bab 13 dirujuk sebagai prasyarat dan pembanding.
 
-**Tujuan buku:** Menjelaskan bagaimana struktur ideal dan ekstensi medan bilangan mengatasi kegagalan faktorisasi elemen yang unik.
+**Prasyarat:** Buku 12 untuk ideal, hasil bagi, dan homomorfisme gelanggang; Buku 13 untuk domain Euclid, domain ideal utama, domain faktorisasi unik, dan kriteria Eisenstein; Buku 14 untuk derajat ekstensi, elemen aljabar, dan polinomial minimal; Buku 16 untuk ideal prima, lokalisasi, dan normalitas. Bahasa yang dipakai konsisten dengan Buku 21 dan Buku 22, yaitu medan.
 
-**Cakupan:** Medan bilangan, bilangan bulat aljabar, basis integral, jejak, norma, unit, ideal pecahan, faktorisasi ideal, ideal prima, diskriminan, pemecahan prima rasional, domain Dedekind, dan grup kelas.
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (motivasi, bilangan aljabar, polinomial minimal, medan bilangan, gelanggang bilangan bulat, jejak dan norma, unit, faktorisasi elemen, kegagalan faktorisasi unik, dan ideal pecahan). Pengayaan: Bab 11 sampai Bab 15 (ideal prima, diskriminan, perilaku prima rasional, grup kelas, dan contoh hitungan).
 
-**Batas cakupan:** Teori medan kelas dan hasil analitik tentang distribusi prima tidak dibahas; setiap teorema faktorisasi ideal harus menyebutkan syarat domain Dedekind atau asumsi ekuivalen yang sedang digunakan.
+**Tujuan buku:** Menjelaskan bagaimana sifat aritmetika bilangan bulat diperluas ke medan bilangan, dan mengapa faktorisasi elemen dapat gagal namun dipulihkan pada tingkat ideal.
 
-**Hasil belajar:** Menentukan elemen aljabar dan polinomial minimal; membangun contoh medan bilangan dan gelanggang bilangan bulat; menghitung jejak/norma/diskriminan; membedakan faktorisasi elemen dari faktorisasi ideal; menjelaskan peran domain Dedekind dan grup kelas.
+**Cakupan:** Bilangan aljabar dan transendental, polinomial minimal dan derajat, medan bilangan kuadratik dan kubik sederhana, gelanggang bilangan bulat, jejak dan norma, unit dan persamaan Pell, faktorisasi elemen, Z[√-5] sebagai contoh kegagalan, ideal pecahan dan ideal prima, dekomposisi prima rasional, diskriminan, dan grup kelas Q(√-5).
 
-**Pola evaluasi:** Nilai perhitungan norma/jejak/diskriminan, pembedaan faktorisasi elemen-ideal, dan pernyataan syarat domain Dedekind.
+**Batas cakupan:** Bukti lengkap bahwa gelanggang bilangan bulat medan bilangan adalah domain Dedekind tidak diberikan; teorema unit Dirichlet, teorema Chebotarev, dan rumus analitik untuk jumlah kelas dirujuk. Ideal prima, lokalisasi, dan normalitas dibahas di Buku 16 sebagai rumah utama dan hanya dirujuk di sini.
+
+**Hasil belajar:** Menentukan polinomial minimal dan derajat bilangan aljabar; menghitung gelanggang bilangan bulat medan kuadratik; menghitung norma, jejak, dan unit; memfaktorkan elemen dan ideal sederhana; menghitung diskriminan dan dekomposisi prima; menentukan grup kelas Q(√-5) dengan batas Minkowski.
+
+**Pola evaluasi:** Penentuan polinomial minimal, perhitungan norma dan jejak, pemeriksaan unit, faktorisasi elemen dan ideal, perhitungan diskriminan, dan penentuan jumlah kelas pada contoh yang diberikan.
 
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Motivasi perluasan bilangan rasional” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Motivasi perluasan bilangan rasional”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Alasan memperluas bilangan rasional ketika persamaan polinomial sederhana tidak memiliki solusi rasional.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Motivasi perluasan bilangan rasional”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menunjukkan bahwa x^2 = 2 tidak memiliki solusi rasional, lalu membangun Q(√2) sebagai perluasan yang memuat akar itu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Motivasi perluasan bilangan rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konstruksi bilangan real dan pembahasan himpunan bilangan secara aksiomatik tidak dibahas; bab ini hanya memakai sifat medan Q.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Motivasi perluasan bilangan rasional</strong></summary>
+<summary><strong>A. Kegagalan solusi rasional</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Motivasi perluasan bilangan rasional” dalam Teori Bilangan Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa x^2 = 2 tidak memiliki solusi dalam Q dengan argumen paritas pada pecahan tereduksi.
+- **Cakupan:** Persamaan kuadrat sederhana x^2 = a dengan a bilangan bulat yang bukan kuadrat sempurna, serta alasan mengapa solusi rasional tidak ada.
+- **Kedalaman:** Argumen dilakukan dengan menulis x = p/q tereduksi, lalu memeriksa paritas p dan q.
+- **Istilah dan definisi:** Pecahan tereduksi adalah p/q dengan q > 0 dan gcd(p, q) = 1. Bilangan rasional adalah bilangan yang dapat ditulis sebagai pecahan dua bilangan bulat dengan penyebut tidak nol.
+- **Notasi:** Notasi Q untuk himpunan bilangan rasional dan √2 untuk bilangan real positif yang kuadratnya 2.
+- **Persamaan atau metode:** Jika (p/q)^2 = 2, maka p^2 = 2 q^2 sehingga p genap. Substitusi p = 2k memberi q^2 = 2k^2, sehingga q juga genap.
+- **Asumsi dan batas:** Argumen ini memakai sifat bilangan genap dan ganjil serta ketereduksian pecahan; ia tidak bergantung pada konstruksi bilangan real.
+- **Contoh penerapan:** Untuk a = 4, persamaan x^2 = 4 memiliki solusi rasional x = 2, sehingga kegagalan rasional bergantung pada nilai a.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap √2 tidak ada hanya karena kalkulator menampilkan pendekatan desimal berhingga.
+- **Keterkaitan:** Konsep medan dan ekstensi medan dibahas pada Buku 14 Bab 1 sebagai latar konseptual bab ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Motivasi perluasan bilangan rasional</strong></summary>
+<summary><strong>B. Himpunan Q(√2) sebagai perluasan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Motivasi perluasan bilangan rasional” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Motivasi perluasan bilangan rasional</strong></summary>
-
-**Brief:** Susun alur metode untuk “Motivasi perluasan bilangan rasional”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Motivasi perluasan bilangan rasional</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Motivasi perluasan bilangan rasional” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan Q(√2) sebagai himpunan a + b√2 dengan a dan b rasional, lalu memeriksa bahwa himpunan itu tertutup terhadap operasi.
+- **Cakupan:** Penjumlahan, perkalian, dan invers pada Q(√2), serta syarat penutupannya.
+- **Kedalaman:** Kebenaran tertutup diperiksa dengan (a + b√2)(c + d√2) = (ac + 2bd) + (ad + bc)√2.
+- **Istilah dan definisi:** Q(√2) adalah himpunan {a + b√2 : a, b ∈ Q}. Himpunan ini disebut perluasan sederhana dari Q karena memuat Q dan √2.
+- **Notasi:** Notasi Q(√2) untuk perluasan sederhana, dan a + b√2 untuk elemennya.
+- **Persamaan atau metode:** Invers elemen tak nol dihitung dengan 1/(a + b√2) = (a − b√2)/(a^2 − 2b^2), dengan a^2 − 2b^2 tidak nol.
+- **Asumsi dan batas:** Pembagian hanya dilakukan untuk a + b√2 tak nol; syarat a^2 − 2b^2 ≠ 0 diperoleh dari ketakrasionalan √2.
+- **Contoh penerapan:** Untuk 3 + √2, invers adalah (3 − √2)/7 karena 9 − 2 = 7.
+- **Kesalahan umum:** Kesalahan umum adalah mengira invers 1/(a + b√2) harus ditulis dengan penyebut rasional tanpa mengalikan konjugat.
+- **Keterkaitan:** Operasi pada bilangan berbentuk a + b√2 dibandingkan dengan aljabar ekstensi derajat dua pada Buku 14 Bab 4.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Motivasi perluasan bilangan rasional</strong></summary>
+<summary><strong>C. Dari persamaan ke perluasan medan</strong></summary>
 
-**Brief:** Uji “Motivasi perluasan bilangan rasional” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa perluasan medan dibangun dengan menambahkan akar polinomial yang tidak memiliki akar di medan asal.
+- **Cakupan:** Hubungan antara polinomial tak tereduksi, akar baru, dan perluasan medan.
+- **Kedalaman:** Akar baru α dari polinomial tak tereduksi f ditambahkan ke Q, lalu medan Q(α) dibentuk sebagai himpunan hasil operasi rasional pada α.
+- **Istilah dan definisi:** Perluasan sederhana Q(α) adalah medan terkecil yang memuat Q dan α. Adjoin α berarti menambahkan α ke medan dasar.
+- **Notasi:** Notasi Q(α) untuk medan yang dihasilkan oleh Q dan α.
+- **Persamaan atau metode:** Jika f(α) = 0 dengan f tak tereduksi atas Q, maka Q(α) isomorfik dengan Q[x]/(f).
+- **Asumsi dan batas:** Pernyataan Q(α) isomorfik dengan Q[x]/(f) memerlukan f tak tereduksi atas Q dan α sebagai akar f.
+- **Contoh penerapan:** Untuk f = x^2 − 2, Q[x]/(x^2 − 2) memiliki basis {1, x} dan memetakan x ke √2.
+- **Kesalahan umum:** Kesalahan umum adalah memakai akar dari faktor tereduksi sebagai dasar konstruksi, padahal faktor tak tereduksi yang seharusnya dipilih.
+- **Keterkaitan:** Konstruksi ekstensi dengan menambahkan akar dibahas pada Buku 14 Bab 7 sebagai pembanding umum.
+
+</details>
+
+<details>
+<summary><strong>D. Pola perluasan dari Q(√d)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membentuk Q(√d) untuk bilangan bulat d bebas kuadrat dan menentukan kapan dua nilai d menghasilkan medan yang sama.
+- **Cakupan:** Keluarga medan kuadratik Q(√d) untuk d = −1, 2, 3, −5, dan 5, serta kasus umum d bebas kuadrat yang tidak sama dengan 1.
+- **Kedalaman:** Dua nilai d menghasilkan medan yang sama jika dan hanya jika hasil kali keduanya merupakan kuadrat dalam Q.
+- **Istilah dan definisi:** Bilangan bulat d disebut bebas kuadrat jika tidak habis dibagi p^2 untuk prima p. Medan kuadratik adalah perluasan berderajat dua dari Q.
+- **Notasi:** Notasi K = Q(√d) untuk medan kuadratik dengan parameter d.
+- **Persamaan atau metode:** Q(√d) = Q(√d′) jika dan hanya jika d·d′ adalah kuadrat dalam Q; bukti kesetaraan ini tidak diberikan secara lengkap.
+- **Asumsi dan batas:** Pembahasan membatasi d pada bilangan bulat bebas kuadrat yang tidak nol dan tidak sama dengan 1; untuk d = 1 medan kembali menjadi Q.
+- **Contoh penerapan:** Q(√−1) dan Q(√−5) berbeda karena (−1)(−5) = 5 bukan kuadrat dalam Q.
+- **Kesalahan umum:** Kesalahan umum adalah menulis Q(√8) sebagai medan baru tanpa mengurangi faktor kuadrat, padahal √8 = 2√2 sehingga Q(√8) = Q(√2).
+- **Keterkaitan:** Medan kuadratik ini menjadi contoh utama pada Bab 4 buku ini dan dibandingkan dengan medan bilangan umum.
+
+</details>
+
+<details>
+<summary><strong>E. Batas motivasi dan rencana bab</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan mengapa bab-bab berikutnya membutuhkan struktur gelanggang bilangan bulat, bukan hanya medan.
+- **Cakupan:** Pertanyaan keterbagian dalam perluasan medan dan kebutuhan akan faktorisasi yang andal.
+- **Kedalaman:** Motivasi disusun dari contoh keterbagian pada Z, lalu diperluas ke gelanggang bilangan bulat aljabar pada Bab 5 buku ini.
+- **Istilah dan definisi:** Keterbagian dalam gelanggang R berarti a membagi b jika ada c dalam R dengan b = a c.
+- **Notasi:** Notasi a | b untuk keterbagian dalam gelanggang yang sedang dibahas.
+- **Persamaan atau metode:** Jika a | b dan a | c, maka a | (b + c) berlaku di setiap gelanggang.
+- **Asumsi dan batas:** Bab ini tidak mengklaim bahwa setiap perluasan medan memiliki faktorisasi unik; klaim itu dibahas pada Bab 9 buku ini.
+- **Contoh penerapan:** Di Z, 6 = 2 · 3 dengan faktor prima yang unik; pertanyaan serupa di Z[√−5] dibahas pada Bab 9 buku ini.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap semua gelanggang bilangan memiliki sifat faktorisasi seperti Z, padahal sifat itu harus dibuktikan.
+- **Keterkaitan:** Konsep faktorisasi dalam domain integral dibahas pada Buku 13 Bab 7 sebagai pembanding.
 
 </details>
 
@@ -33057,44 +33865,94 @@
 <details>
 <summary><strong>Bab 2: Bilangan aljabar dan bilangan transendental</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Bilangan aljabar dan bilangan transendental” sebagai keterampilan terukur: pembaca harus menentukan derajat atau polinomial minimal pada “Bilangan aljabar dan bilangan transendental” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
+**Fokus bab:** Pembagian bilangan kompleks menjadi bilangan aljabar, yaitu akar polinomial dengan koefisien rasional, dan bilangan transendental.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan derajat atau polinomial minimal pada “Bilangan aljabar dan bilangan transendental” dan menyatakan apakah ekstensi memerlukan syarat normalitas/separabilitas.
+**Capaian bab:** Pembaca dapat menentukan apakah suatu bilangan aljabar, mencari polinomial pembangkitnya, dan menjelaskan contoh bilangan transendental.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Bilangan aljabar dan bilangan transendental” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Bukti transendensi e dan π serta teorema Lindemann–Weierstrass tidak diberikan; bab ini hanya menyatakan contoh.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Bilangan aljabar dan bilangan transendental</strong></summary>
+<summary><strong>A. Definisi bilangan aljabar</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Bilangan aljabar dan bilangan transendental” dalam Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bilangan aljabar sebagai akar polinomial tak nol dengan koefisien rasional.
+- **Cakupan:** Bilangan real dan kompleks yang memenuhi suatu polinomial, termasuk √2, i, dan akar satuan.
+- **Kedalaman:** Setiap bilangan rasional r adalah aljabar karena memenuhi x − r = 0; pengujian dilakukan dengan mencari polinomial pembangkit.
+- **Istilah dan definisi:** Bilangan α disebut aljabar atas Q jika ada polinomial tak nol f dalam Q[x] dengan f(α) = 0. Jika tidak ada, α disebut transendental.
+- **Notasi:** Notasi Q-bar untuk himpunan semua bilangan aljabar atas Q.
+- **Persamaan atau metode:** Jika α memenuhi f(α) = 0 dengan f berderajat n, maka polinomial minimal α memiliki derajat tidak melebihi n.
+- **Asumsi dan batas:** Definisi ini memakai koefisien rasional; jika koefisien diizinkan dari medan lain, kelas bilangan aljabar berubah.
+- **Contoh penerapan:** √2 aljabar karena memenuhi x^2 − 2 = 0, dan i aljabar karena memenuhi x^2 + 1 = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap bilangan irasional selalu transendental, padahal √2 irasional sekaligus aljabar.
+- **Keterkaitan:** Elemen aljabar atas medan dibahas pada Buku 14 Bab 5 sebagai versi umum definisi ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Bilangan aljabar dan bilangan transendental</strong></summary>
+<summary><strong>B. Himpunan bilangan aljabar sebagai medan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Bilangan aljabar dan bilangan transendental” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Bilangan aljabar dan bilangan transendental</strong></summary>
-
-**Brief:** Susun alur metode untuk “Bilangan aljabar dan bilangan transendental”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Bilangan aljabar dan bilangan transendental</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Bilangan aljabar dan bilangan transendental” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa jumlah dan hasil kali bilangan aljabar tetap aljabar, dan mengapa Q-bar membentuk medan.
+- **Cakupan:** Penutupan Q-bar terhadap jumlah, hasil kali, dan invers.
+- **Kedalaman:** Penutupan dibuktikan dengan ekstensi hingga: jika α dan β aljabar, Q(α, β) berderajat hingga atas Q.
+- **Istilah dan definisi:** Ekstensi hingga adalah perluasan medan yang berdimensi hingga sebagai ruang vektor atas medan dasar.
+- **Notasi:** Notasi Q(α, β) untuk medan yang dihasilkan oleh Q, α, dan β.
+- **Persamaan atau metode:** Jika [Q(α, β) : Q] = n hingga, setiap elemen Q(α, β) adalah aljabar atas Q.
+- **Asumsi dan batas:** Pembuktian ini memerlukan teori ekstensi hingga yang dirujuk dari Buku 14 Bab 4; bab ini tidak mengulangnya.
+- **Contoh penerapan:** √2 + √3 adalah aljabar karena terletak dalam Q(√2, √3) yang berderajat 4 atas Q.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa jumlah dua bilangan transendental selalu transendental, padahal π + (−π) = 0 adalah aljabar.
+- **Keterkaitan:** Derajat ekstensi dan hukum menara dibahas pada Buku 14 Bab 4 sebagai prasyarat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Bilangan aljabar dan bilangan transendental</strong></summary>
+<summary><strong>C. Bilangan transendental dan contoh klasik</strong></summary>
 
-**Brief:** Uji “Bilangan aljabar dan bilangan transendental” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyebutkan contoh bilangan transendental klasik dan membedakan bukti keberadaan dari konstruksi eksplisit.
+- **Cakupan:** Contoh e dan π serta gagasan bilangan Liouville sebagai bilangan yang didekati sangat baik oleh rasional.
+- **Kedalaman:** Pembahasan bersifat deskriptif; bukti transendensi tidak diberikan secara lengkap.
+- **Istilah dan definisi:** Bilangan transendental adalah bilangan kompleks yang bukan aljabar atas Q. Bilangan Liouville adalah bilangan yang dapat didekati oleh rasional dengan galat yang sangat kecil.
+- **Notasi:** Notasi e untuk bilangan Euler dan π untuk rasio keliling terhadap diameter lingkaran.
+- **Persamaan atau metode:** Teorema Liouville menyatakan bahwa untuk bilangan aljabar irasional α berderajat n terdapat konstanta c > 0 dengan |α − p/q| > c / q^n untuk setiap pecahan p/q.
+- **Asumsi dan batas:** Teorema Liouville menyediakan kriteria cukup untuk transendensi, bukan kriteria perlu.
+- **Contoh penerapan:** Contoh Liouville dibangun dengan deret berbentuk jumlah 10^(−n!); bukti transendensinya tidak diberikan di bab ini.
+- **Kesalahan umum:** Kesalahan umum adalah mengira suatu bilangan transendental hanya karena tampak rumit, tanpa bukti atau rujukan teorema.
+- **Keterkaitan:** Konsep bilangan transendental dibandingkan dengan bilangan aljabar pada Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Akar satuan sebagai bilangan aljabar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menunjukkan bahwa akar satuan adalah bilangan aljabar dan menuliskan polinomial pembangkitnya.
+- **Cakupan:** Akar ke-n dari satu, termasuk −1, i, dan (−1 + √−3)/2.
+- **Kedalaman:** Akar ke-n dari satu memenuhi x^n − 1 = 0, sehingga polinomial itu menjadi bukti aljabarnya.
+- **Istilah dan definisi:** Akar satuan ke-n adalah bilangan kompleks z dengan z^n = 1. Akar satuan primitif adalah akar yang tidak memenuhi z^m = 1 untuk m < n.
+- **Notasi:** Notasi ζ_n untuk akar satuan primitif ke-n.
+- **Persamaan atau metode:** Persamaan z^n − 1 = 0 memberi polinomial dengan koefisien bulat untuk setiap akar satuan z.
+- **Asumsi dan batas:** Akar satuan dipertimbangkan di bidang kompleks; konstruksi akar secara eksplisit tidak dibahas di bab ini.
+- **Contoh penerapan:** Untuk ω = (−1 + √−3)/2, berlaku ω^2 + ω + 1 = 0 sehingga ω adalah akar satuan ke-3 primitif.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ζ_n berada di Q hanya karena pangkat n-nya bernilai satu.
+- **Keterkaitan:** Akar satuan dan ekstensi siklotomik dibahas pada Buku 14 Bab 11 sebagai contoh medan.
+
+</details>
+
+<details>
+<summary><strong>E. Batas kelas bilangan aljabar dan transendental</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas bab ini: apa yang dibuktikan, apa yang dirujuk, dan apa yang dibahas lanjut pada bab berikutnya.
+- **Cakupan:** Hubungan antara bilangan aljabar, polinomial pembangkit, dan batas pengetahuan transendensi.
+- **Kedalaman:** Batas dinyatakan sebagai daftar: definisi, contoh, dan teorema yang hanya dirujuk.
+- **Istilah dan definisi:** Polinomial pembangkit adalah polinomial monik tak tereduksi dengan koefisien rasional yang memiliki α sebagai akar.
+- **Notasi:** Notasi m_α(x) untuk polinomial minimal α atas Q.
+- **Persamaan atau metode:** Polinomial minimal m_α(x) adalah polinomial monik berderajat terkecil dengan koefisien rasional yang memiliki α sebagai akar.
+- **Asumsi dan batas:** Konsep polinomial minimal memerlukan α aljabar; untuk bilangan transendental polinomial minimal tidak ada.
+- **Contoh penerapan:** Polinomial minimal √2 adalah x^2 − 2, dan polinomial minimal i adalah x^2 + 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap polinomial yang memiliki α sebagai akar pasti merupakan polinomial minimal.
+- **Keterkaitan:** Polinomial minimal dibahas lebih lanjut pada Bab 3 buku ini.
 
 </details>
 
@@ -33103,44 +33961,94 @@
 <details>
 <summary><strong>Bab 3: Polinomial minimal dan derajat aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Polinomial minimal dan derajat aljabar” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial minimal dan derajat aljabar”. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Polinomial minimal sebagai alat untuk menentukan derajat bilangan aljabar dan struktur perluasan sederhana.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Polinomial minimal dan derajat aljabar”.
+**Capaian bab:** Pembaca dapat menghitung polinomial minimal bilangan aljabar sederhana, menentukan derajatnya, dan menjelaskan hubungannya dengan dimensi medan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Polinomial minimal dan derajat aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema dasar teori Galois dan pembahasan polinomial siklotomik umum tidak dibahas; pemakaiannya hanya pada contoh derajat dua dan tiga.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Polinomial minimal dan derajat aljabar</strong></summary>
+<summary><strong>A. Polinomial monik tak tereduksi sebagai pembangkit</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Polinomial minimal dan derajat aljabar” pada Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan polinomial monik tak tereduksi dengan akar α atas Q.
+- **Cakupan:** Polinomial monik, tak tereduksi atas Q, dan akar α yang diberikan.
+- **Kedalaman:** Polinomial dicari dengan membentuk persamaan dari α, lalu mengeliminasi bagian irasional.
+- **Istilah dan definisi:** Polinomial monik adalah polinomial dengan koefisien utama 1. Polinomial tak tereduksi atas Q tidak dapat ditulis sebagai hasil kali dua polinomial tak konstan dengan koefisien rasional.
+- **Notasi:** Notasi f ∈ Q[x] untuk polinomial dengan koefisien rasional.
+- **Persamaan atau metode:** Jika α = a + √d dengan a rasional, maka (x − a)^2 − d adalah polinomial monik dengan akar α.
+- **Asumsi dan batas:** Bentuk ini mengasumsikan a dan d rasional; untuk akar dengan bagian tak rasional yang lebih kompleks diperlukan pemeriksaan tambahan.
+- **Contoh penerapan:** Untuk α = 1 + √3, (x − 1)^2 − 3 = x^2 − 2x − 2 adalah polinomial monik dengan akar α.
+- **Kesalahan umum:** Kesalahan umum adalah lupa membagi dengan koefisien utama sehingga polinomial yang dihasilkan tidak monik.
+- **Keterkaitan:** Faktorisasi polinomial atas medan dibahas pada Buku 13 Bab 9 sebagai dasar keterirreduksian.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Polinomial minimal dan derajat aljabar</strong></summary>
+<summary><strong>B. Derajat bilangan aljabar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Polinomial minimal dan derajat aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Polinomial minimal dan derajat aljabar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Polinomial minimal dan derajat aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Polinomial minimal dan derajat aljabar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Polinomial minimal dan derajat aljabar” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan derajat bilangan aljabar sebagai derajat polinomial minimalnya.
+- **Cakupan:** Derajat [Q(α) : Q] dan hubungannya dengan polinomial minimal.
+- **Kedalaman:** Derajat dibaca langsung dari polinomial minimal monik yang sudah tak tereduksi.
+- **Istilah dan definisi:** Derajat bilangan aljabar α adalah derajat polinomial minimal α atas Q, yang sama dengan [Q(α) : Q].
+- **Notasi:** Notasi deg α untuk derajat bilangan aljabar α, dan [K : Q] untuk derajat ekstensi.
+- **Persamaan atau metode:** [Q(α) : Q] = deg m_α(x), dengan m_α polinomial minimal α.
+- **Asumsi dan batas:** Kesamaan ini berlaku untuk α aljabar atas Q; untuk bilangan transendental derajat tidak terdefinisi sebagai derajat polinomial.
+- **Contoh penerapan:** Untuk α akar pangkat tiga real dari 2, polinomial minimal x^3 − 2 berderajat 3 sehingga [Q(α) : Q] = 3.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap derajat α sama dengan derajat polinomial apa pun yang memiliki α sebagai akar.
+- **Keterkaitan:** Derajat ekstensi dan hukum menara dibahas pada Buku 14 Bab 4.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Polinomial minimal dan derajat aljabar</strong></summary>
+<summary><strong>C. Keunikan polinomial minimal</strong></summary>
 
-**Brief:** Uji “Polinomial minimal dan derajat aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial minimal unik untuk bilangan aljabar tertentu.
+- **Cakupan:** Argumen keunikan: dua polinomial monik tak tereduksi dengan akar yang sama harus sama.
+- **Kedalaman:** Dengan pembagian, jika dua polinomial tak tereduksi memiliki akar yang sama, keduanya saling membagi sehingga sama.
+- **Istilah dan definisi:** Polinomial minimal α atas Q adalah polinomial monik tak tereduksi berderajat terkecil yang memiliki α sebagai akar.
+- **Notasi:** Notasi m_α untuk polinomial minimal bilangan aljabar α.
+- **Persamaan atau metode:** Jika f(α) = 0, maka m_α membagi f dalam Q[x].
+- **Asumsi dan batas:** Keunikan dan pembagian ini memakai bahwa Q[x] adalah domain ideal utama, sebagaimana dibahas pada Buku 13 Bab 6.
+- **Contoh penerapan:** Untuk α = √2, polinomial f = x^4 − 4 memiliki α sebagai akar, dan m_α = x^2 − 2 membagi f karena x^4 − 4 = (x^2 − 2)(x^2 + 2).
+- **Kesalahan umum:** Kesalahan umum adalah menyebut sebuah polinomial sebagai minimal hanya karena koefisiennya bulat, tanpa memeriksa ketakterreduksiannya.
+- **Keterkaitan:** Ideal yang dibangkitkan oleh polinomial minimal dibahas pada Buku 12 Bab 8.
+
+</details>
+
+<details>
+<summary><strong>D. Pembagian oleh polinomial minimal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mereduksi polinomial dalam α dengan membagi polinomial minimal, dan menulis hasilnya dalam bentuk derajat lebih rendah.
+- **Cakupan:** Pembagian f oleh m_α untuk menyatakan f(α) sebagai polinomial berderajat kurang dari deg α.
+- **Kedalaman:** Sisa pembagian f oleh m_α memiliki derajat kurang dari derajat m_α dan memberikan nilai yang sama di α.
+- **Istilah dan definisi:** Sisa pembagian polinomial adalah polinomial r dengan derajat kurang dari pembagi sehingga f = q m + r untuk suatu q.
+- **Notasi:** Notasi f = q m_α + r untuk pembagian dengan sisa r.
+- **Persamaan atau metode:** f(α) = r(α) karena m_α(α) = 0, sehingga setiap polinomial dalam α dapat diturunkan ke derajat kurang dari deg α.
+- **Asumsi dan batas:** Reduksi ini berlaku untuk α aljabar; untuk bilangan transendental tidak ada polinomial minimal yang dapat dibagi.
+- **Contoh penerapan:** Untuk α = √2, α^5 = 4α, karena α^4 = 4 dan sisa pembagian x^5 oleh x^2 − 2 adalah 4x.
+- **Kesalahan umum:** Kesalahan umum adalah membandingkan dua sisa dengan pembagi yang berbeda, padahal sisa hanya sebanding ketika pembagi sama.
+- **Keterkaitan:** Algoritma pembagian polinomial dibahas pada Buku 03 Bab 6 dan Buku 21 Bab 5.
+
+</details>
+
+<details>
+<summary><strong>E. Batas derajat dan contoh derajat tiga</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa bahwa polinomial derajat tiga tanpa akar rasional tidak tereduksi atas Q, dan menyimpulkan derajat bilangan aljabar terkait.
+- **Cakupan:** Kriteria derajat dua dan tiga untuk ketakterreduksian atas Q.
+- **Kedalaman:** Polinomial berderajat dua atau tiga tak tereduksi jika dan hanya jika tidak memiliki akar rasional.
+- **Istilah dan definisi:** Akar rasional polinomial bulat dicari dari pembagi konstanta dibagi pembagi koefisien utama.
+- **Notasi:** Notasi Q(α) untuk perluasan sederhana, dengan derajat dibaca dari polinomial minimal.
+- **Persamaan atau metode:** Jika f berderajat tiga atas Q dan tidak memiliki akar rasional, maka f tak tereduksi atas Q.
+- **Asumsi dan batas:** Kriteria ini hanya berlaku untuk derajat dua dan tiga; untuk derajat empat kriteria akar rasional tidak cukup.
+- **Contoh penerapan:** x^3 − 2 tidak memiliki akar rasional karena kandidat akar rasional ±1 dan ±2 tidak memenuhi, sehingga x^3 − 2 tak tereduksi.
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan kriteria akar rasional pada polinomial derajat empat, padahal polinomial itu dapat tereduksi menjadi dua kuadrat tanpa akar rasional.
+- **Keterkaitan:** Teorema akar rasional dibahas pada Buku 03 Bab 11.
 
 </details>
 
@@ -33149,44 +34057,94 @@
 <details>
 <summary><strong>Bab 4: Medan bilangan dan basis atas rasional</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Medan bilangan dan basis atas rasional” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Medan bilangan dan basis atas rasional” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Medan bilangan sebagai perluasan berhingga dari Q, dengan basis sebagai ruang vektor atas Q.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Medan bilangan dan basis atas rasional” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menyatakan medan bilangan berderajat dua dan tiga dalam basis rasional, serta menghitung koordinat elemen terhadap basis itu.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Medan bilangan dan basis atas rasional” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema basis normal dan teori ekstensi siklotomik umum tidak dibahas; hanya kasus sederhana dengan basis eksplisit yang diberikan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Medan bilangan dan basis atas rasional</strong></summary>
+<summary><strong>A. Definisi medan bilangan</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Medan bilangan dan basis atas rasional” dalam Teori Bilangan Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan medan bilangan sebagai perluasan berhingga dari Q yang berada dalam bilangan kompleks.
+- **Cakupan:** Medan bilangan K sebagai subhimpunan kompleks yang berdimensi hingga atas Q.
+- **Kedalaman:** Dimensi dihitung sebagai derajat ekstensi [K : Q] yang menjadi ukuran basis.
+- **Istilah dan definisi:** Medan bilangan adalah subhimpunan C yang merupakan medan dan berdimensi hingga sebagai ruang vektor atas Q.
+- **Notasi:** Notasi K untuk medan bilangan dan [K : Q] untuk derajatnya.
+- **Persamaan atau metode:** Jika K = Q(α) dengan α aljabar berderajat n, maka [K : Q] = n.
+- **Asumsi dan batas:** Pembahasan memakai bilangan kompleks sebagai semesta agar setiap perluasan berhingga dapat disematkan secara konkret.
+- **Contoh penerapan:** Q(√2) adalah medan bilangan berderajat dua dengan basis {1, √2}.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap Q(π) sebagai medan bilangan berhingga, padahal π transendental sehingga derajatnya tak hingga.
+- **Keterkaitan:** Bilangan aljabar yang menghasilkan medan bilangan dibahas pada Bab 2 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Medan bilangan dan basis atas rasional</strong></summary>
+<summary><strong>B. Basis rasional dan koordinat elemen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Medan bilangan dan basis atas rasional” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Medan bilangan dan basis atas rasional</strong></summary>
-
-**Brief:** Susun alur metode untuk “Medan bilangan dan basis atas rasional”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Medan bilangan dan basis atas rasional</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Medan bilangan dan basis atas rasional” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis elemen medan bilangan sebagai kombinasi rasional dari basis dan menentukan koordinatnya.
+- **Cakupan:** Basis {1, α} untuk medan kuadratik dan {1, α, α^2} untuk medan kubik, dengan koordinat rasional.
+- **Kedalaman:** Koordinat diperoleh dari penyelesaian sistem linear atas Q pada basis yang dipilih.
+- **Istilah dan definisi:** Basis medan bilangan K atas Q adalah himpunan elemen yang bebas linear atas Q dan merentang K.
+- **Notasi:** Notasi K = Q·1 ⊕ Q·α untuk basis dua elemen, dengan α bukan rasional.
+- **Persamaan atau metode:** Jika K = Q(α) dan deg α = n, maka {1, α, α^2, dan seterusnya sampai α^(n−1)} adalah basis K atas Q.
+- **Asumsi dan batas:** Basis ini berasal dari polinomial minimal α; jika α memiliki polinomial minimal berderajat n, dimensi K atas Q adalah n.
+- **Contoh penerapan:** Dalam Q(√2), elemen 3 + 4√2 memiliki koordinat (3, 4) terhadap basis {1, √2}.
+- **Kesalahan umum:** Kesalahan umum adalah menulis koordinat terhadap basis dengan urutan yang salah, sehingga pasangan (3, 4) dibaca terbalik.
+- **Keterkaitan:** Ruang vektor dan basis dibahas pada Buku 07 Bab 7 sebagai latar.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Medan bilangan dan basis atas rasional</strong></summary>
+<summary><strong>C. Ekstensi kuadratik dan contoh-contohnya</strong></summary>
 
-**Brief:** Uji “Medan bilangan dan basis atas rasional” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan basis dan derajat medan kuadratik Q(√d) untuk beberapa nilai d.
+- **Cakupan:** Medan Q(√−1), Q(√2), Q(√−5), dan Q(√5) sebagai ekstensi berderajat dua.
+- **Kedalaman:** Basis selalu {1, √d} untuk d bebas kuadrat; perbedaan utama muncul pada gelanggang bilangan bulatnya.
+- **Istilah dan definisi:** Medan kuadratik adalah medan bilangan berderajat dua atas Q. Setiap medan kuadratik memiliki bentuk Q(√d) dengan d bebas kuadrat.
+- **Notasi:** Notasi K = Q(√d) untuk medan kuadratik dengan parameter bebas kuadrat d.
+- **Persamaan atau metode:** Untuk K = Q(√d), setiap elemen ditulis secara tunggal sebagai a + b√d dengan a dan b rasional.
+- **Asumsi dan batas:** Ketunggalan representasi memerlukan d bukan kuadrat dalam Q; ini dipenuhi untuk d bebas kuadrat yang tidak sama dengan 1.
+- **Contoh penerapan:** Q(√5) memiliki basis {1, √5}, dan elemen (1 + √5)/2 memiliki koordinat (1/2, 1/2) terhadap basis itu.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap Q(√−5) sama dengan Q(√5) karena kedua angkanya sama, padahal tanda d membedakan medannya.
+- **Keterkaitan:** Gelanggang bilangan bulat untuk masing-masing medan kuadratik ini dihitung pada Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Medan kubik dan basis tiga elemen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan basis Q(α) atas Q untuk α akar real dari x^3 − 2, dan menghitung koordinat elemen dalam basis itu.
+- **Cakupan:** Medan Q(α) dengan α akar real dari x^3 − 2, berderajat tiga atas Q.
+- **Kedalaman:** Basis {1, α, α^2} diperoleh dari polinomial minimal x^3 − 2 dan hasil kali rasional elemen.
+- **Istilah dan definisi:** Medan kubik adalah medan bilangan berderajat tiga atas Q.
+- **Notasi:** Notasi α = 2^(1/3) untuk akar real dari 2, dan K = Q(α).
+- **Persamaan atau metode:** Dari α^3 = 2 diperoleh α^4 = 2α, sehingga setiap pangkat α dapat diturunkan ke basis {1, α, α^2}.
+- **Asumsi dan batas:** Bab ini memakai akar real α; medan Q(α) tidak memuat seluruh akar kubik kompleks dari 2.
+- **Contoh penerapan:** Hasil kali (1 + α)(1 + α^2) = 1 + α + α^2 + α^3 = 3 + α + α^2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap basis {1, α} sudah cukup untuk Q(α), padahal derajatnya tiga dan basisnya harus memuat α^2.
+- **Keterkaitan:** Perluasan berderajat tiga dibahas pada Bab 3 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas basis rasional dan generator medan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas basis rasional: apa yang dihitung dengan mudah dan apa yang memerlukan teori lebih lanjut.
+- **Cakupan:** Batas pada medan berderajat kecil, serta syarat basis berbentuk potensi dari suatu generator.
+- **Kedalaman:** Batas dinyatakan sebagai syarat derajat dan keberadaan polinomial minimal; struktur umum dirujuk.
+- **Istilah dan definisi:** Basis berbentuk potensi dari generator α adalah B_α = {1, α, dan seterusnya sampai α^(n−1)} dengan n = deg α.
+- **Notasi:** Notasi B_α untuk basis potensi generator α.
+- **Persamaan atau metode:** Jika K = Q(α) dan deg α = n, maka B_α membentuk basis K atas Q.
+- **Asumsi dan batas:** Setiap medan bilangan atas Q memiliki generator tunggal, tetapi bukti teorema elemen primitif tidak diberikan di bab ini.
+- **Contoh penerapan:** Q(√2 + √3) = Q(√2, √3) dengan derajat 4 dan generator √2 + √3, sehingga satu generator cukup untuk medan ini.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap generator berbeda selalu menghasilkan basis potensi dengan derajat yang sama, padahal derajatnya bergantung pada polinomial minimal generator.
+- **Keterkaitan:** Perluasan sederhana dan generator medan dibahas pada Buku 14 Bab 6 sebagai latar.
 
 </details>
 
@@ -33195,44 +34153,94 @@
 <details>
 <summary><strong>Bab 5: Gelanggang bilangan bulat aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang bilangan bulat aljabar” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang bilangan bulat aljabar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Bilangan bulat aljabar sebagai elemen integral atas Z dan gelanggang bilangan bulat dari medan bilangan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang bilangan bulat aljabar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu bilangan aljabar merupakan bilangan bulat aljabar, menentukan gelanggang bilangan bulat medan kuadratik, dan membedakannya dari Z[α] umum.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang bilangan bulat aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pembuktian umum bahwa gelanggang bilangan bulat medan bilangan adalah domain Dedekind tidak diberikan di bab ini; sifat itu dipakai pada Bab 10 dan Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang bilangan bulat aljabar</strong></summary>
+<summary><strong>A. Bilangan bulat aljabar</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Gelanggang bilangan bulat aljabar” dalam Teori Bilangan Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bilangan bulat aljabar sebagai akar polinomial monik dengan koefisien bulat.
+- **Cakupan:** Hubungan antara bilangan bulat aljabar, bilangan bulat biasa, dan akar polinomial monik.
+- **Kedalaman:** Pemeriksaan dilakukan dengan mencari polinomial monik bulat yang memiliki bilangan itu sebagai akar.
+- **Istilah dan definisi:** Bilangan bulat aljabar adalah bilangan kompleks yang merupakan akar polinomial monik dengan koefisien di Z. Himpunan semuanya dinotasikan Z-bar.
+- **Notasi:** Notasi Z-bar untuk himpunan semua bilangan bulat aljabar.
+- **Persamaan atau metode:** Bilangan α adalah bilangan bulat aljabar jika ada polinomial monik f dengan koefisien bulat yang memenuhi f(α) = 0.
+- **Asumsi dan batas:** Definisi ini memakai polinomial monik; polinomial dengan koefisien utama bukan satu tidak cukup untuk menyebut bilangan bulat aljabar.
+- **Contoh penerapan:** √2 adalah bilangan bulat aljabar karena akar x^2 − 2; (1 + √5)/2 juga karena akar x^2 − x − 1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap bilangan rasional tak bulat seperti 1/2 sebagai bilangan bulat aljabar hanya karena ia aljabar.
+- **Keterkaitan:** Bilangan aljabar dan definisinya dibahas pada Bab 2 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang bilangan bulat aljabar</strong></summary>
+<summary><strong>B. Keterintegralan dan kestabilan penjumlahan dan perkalian</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang bilangan bulat aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang bilangan bulat aljabar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang bilangan bulat aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang bilangan bulat aljabar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang bilangan bulat aljabar” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa bilangan bulat aljabar membentuk gelanggang, sehingga jumlah dan hasil kali tetap bilangan bulat aljabar.
+- **Cakupan:** Penutupan Z-bar terhadap penjumlahan dan perkalian, dengan argumen modul hingga.
+- **Kedalaman:** Argumen memakai bahwa Z[α, β] adalah modul hingga atas Z, sehingga setiap elemennya integral.
+- **Istilah dan definisi:** Modul hingga atas Z adalah grup abelian yang dibangkitkan oleh himpunan berhingga; konsep ini dipakai untuk membuktikan keterintegralan.
+- **Notasi:** Notasi Z[α, β] untuk gelanggang yang dibangkitkan oleh α dan β atas Z.
+- **Persamaan atau metode:** Jika Z[α, β] adalah modul hingga atas Z, maka α + β dan αβ adalah bilangan bulat aljabar.
+- **Asumsi dan batas:** Argumen ini memerlukan α dan β bilangan bulat aljabar; untuk bilangan aljabar umum penjumlahan tetap aljabar tetapi tidak selalu bulat.
+- **Contoh penerapan:** √2 + √3 adalah bilangan bulat aljabar karena memenuhi x^4 − 10x^2 + 1 = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap jumlah dua bilangan bulat aljabar selalu memenuhi polinomial kuadrat monik, padahal derajatnya dapat naik.
+- **Keterkaitan:** Modul hingga dan sifat modul atas gelanggang dibahas pada Buku 15 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang bilangan bulat aljabar</strong></summary>
+<summary><strong>C. Gelanggang bilangan bulat medan kuadratik</strong></summary>
 
-**Brief:** Uji “Gelanggang bilangan bulat aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan gelanggang bilangan bulat O_K untuk K = Q(√d) dengan d bebas kuadrat.
+- **Cakupan:** Kasus d ≡ 2 atau 3 mod 4 dan kasus d ≡ 1 mod 4 untuk medan kuadratik.
+- **Kedalaman:** Untuk d ≡ 2 atau 3 mod 4, O_K = Z[√d]; untuk d ≡ 1 mod 4, O_K = Z[(1 + √d)/2].
+- **Istilah dan definisi:** Gelanggang bilangan bulat O_K adalah himpunan bilangan bulat aljabar di dalam K. Nilai d bebas kuadrat menentukan bentuk basisnya.
+- **Notasi:** Notasi O_K untuk gelanggang bilangan bulat medan K.
+- **Persamaan atau metode:** O_K = Z[√d] jika d ≡ 2 atau 3 mod 4, dan O_K = Z[(1 + √d)/2] jika d ≡ 1 mod 4.
+- **Asumsi dan batas:** Pernyataan ini berlaku untuk d bebas kuadrat yang tidak sama dengan 0 atau 1; kasus d = 1 bukan medan kuadratik.
+- **Contoh penerapan:** Untuk d = −5 (≡ 3 mod 4), O_K = Z[√−5]; untuk d = 5 (≡ 1 mod 4), O_K = Z[(1 + √5)/2].
+- **Kesalahan umum:** Kesalahan umum adalah memakai Z[√d] untuk semua d, padahal untuk d ≡ 1 mod 4 gelanggang bilangan bulatnya lebih besar.
+- **Keterkaitan:** Gelanggang bilangan bulat ini dihitung ulang dengan diskriminan pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Memeriksa elemen integral pada medan kuadratik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa apakah suatu elemen (a + b√d)/2 merupakan bilangan bulat aljabar menggunakan jejak dan norma.
+- **Cakupan:** Syarat elemen (a + b√d)/2 menjadi integral pada d ≡ 1 mod 4 dan kegagalannya pada d ≡ 2 atau 3 mod 4.
+- **Kedalaman:** Jika (a + b√d)/2 integral, jejak a dan norma (a^2 − d b^2)/4 harus bulat.
+- **Istilah dan definisi:** Jejak Tr(α) = α + ᾱ dan norma N(α) = α ᾱ untuk α di K, dengan ᾱ sebagai konjugat α.
+- **Notasi:** Notasi ᾱ untuk konjugat α atas Q.
+- **Persamaan atau metode:** Untuk α = (a + b√d)/2, Tr(α) = a dan N(α) = (a^2 − d b^2)/4.
+- **Asumsi dan batas:** Pemeriksaan ini hanya untuk d bebas kuadrat dan memerlukan a, b bulat; kesimpulan integralitas diperiksa pada setiap kasus d.
+- **Contoh penerapan:** Untuk d = −1, α = (1 + √−1)/2 memiliki norma (1 + 1)/4 = 1/2, bukan bulat, sehingga α bukan bilangan bulat aljabar.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung norma sebagai a^2 + b^2 untuk semua d, padahal tanda d menentukan bentuknya.
+- **Keterkaitan:** Jejak dan norma diperdalam pada Bab 6 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas gelanggang bilangan bulat dan Z[α]</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa Z[α] bisa lebih kecil daripada gelanggang bilangan bulat dan menyebut akibatnya.
+- **Cakupan:** Hubungan Z[α] ⊆ O_K untuk bilangan bulat aljabar α, dengan contoh ketidaksamaan.
+- **Kedalaman:** Pemeriksaan dilakukan dengan membandingkan diskriminan Z[α] dan diskriminan O_K.
+- **Istilah dan definisi:** Gelanggang Z[α] adalah himpunan polinomial dalam α dengan koefisien bulat. Ia selalu termuat dalam gelanggang bilangan bulat medan yang memuat α.
+- **Notasi:** Notasi Z[α] untuk gelanggang bilangan dari α atas Z.
+- **Persamaan atau metode:** Z[α] ⊆ O_K untuk setiap bilangan bulat aljabar α di K.
+- **Asumsi dan batas:** Kesamaan Z[α] = O_K tidak selalu berlaku; syaratnya dibahas pada Bab 12 buku ini melalui diskriminan.
+- **Contoh penerapan:** Untuk K = Q(√5) dengan α = (1 + √5)/2, Z[α] = O_K; sebaliknya Z[√5] tidak memuat (1 + √5)/2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap Z[α] selalu sama dengan gelanggang bilangan bulat medan, padahal indeksnya dapat lebih dari satu.
+- **Keterkaitan:** Indeks dan diskriminan gelanggang dibahas pada Bab 12 buku ini.
 
 </details>
 
@@ -33241,44 +34249,111 @@
 <details>
 <summary><strong>Bab 6: Jejak dan norma elemen</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Jejak dan norma elemen” sebagai keterampilan terukur: pembaca harus menghitung atau menafsirkan “Jejak dan norma elemen” pada medan bilangan dan membedakan sifat elemen dari sifat ideal.
+**Fokus bab:** Jejak dan norma sebagai fungsi dari medan bilangan ke Q, dengan sifat multiplikatif dan hubungannya dengan unit.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung atau menafsirkan “Jejak dan norma elemen” pada medan bilangan dan membedakan sifat elemen dari sifat ideal.
+**Capaian bab:** Pembaca dapat menghitung jejak dan norma elemen medan kuadratik, memeriksa integralitas nilai itu, dan menentukan unit dengan norma ±1.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Jejak dan norma elemen” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Jejak dan norma untuk ekstensi umum berderajat tinggi tidak dibahas; hanya medan kuadratik dan kubik sederhana.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Jejak dan norma elemen</strong></summary>
+<summary><strong>A. Konjugat dan pemetaan konjugasi</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Jejak dan norma elemen” dalam Teori Bilangan Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan konjugat elemen medan kuadratik dengan mengganti tanda √d.
+- **Cakupan:** Konjugasi pada Q(√d) sebagai automorfisme yang mengirim √d ke −√d.
+- **Kedalaman:** Konjugat dihitung dari bentuk a + b√d menjadi a − b√d, lalu diperiksa bahwa pemetaan itu mempertahankan operasi.
+- **Istilah dan definisi:** Konjugat ᾱ dari α = a + b√d adalah a − b√d. Pemetaan α ↦ ᾱ disebut konjugasi.
+- **Notasi:** Notasi σ untuk konjugasi pada Q(√d), dengan σ(α) = ᾱ.
+- **Persamaan atau metode:** σ(α + β) = σ(α) + σ(β) dan σ(αβ) = σ(α) σ(β) untuk setiap α, β di Q(√d).
+- **Asumsi dan batas:** Pemetaan ini adalah automorfisme hanya untuk medan Q(√d), karena √d dan −√d memenuhi polinomial yang sama.
+- **Contoh penerapan:** Konjugat dari 3 + 4√2 adalah 3 − 4√2, dan hasil kali keduanya 9 − 32 = −23.
+- **Kesalahan umum:** Kesalahan umum adalah mengganti √d dengan −√d hanya di satu tempat dalam ekspresi, sehingga konjugat tidak konsisten.
+- **Keterkaitan:** Automorfisme medan dibahas pada Buku 10 Bab 4 sebagai latar umum.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Jejak dan norma elemen</strong></summary>
+<summary><strong>B. Jejak elemen</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Jejak dan norma elemen” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Jejak dan norma elemen</strong></summary>
-
-**Brief:** Susun alur metode untuk “Jejak dan norma elemen”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Jejak dan norma elemen</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Jejak dan norma elemen” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung jejak elemen medan kuadratik sebagai jumlah elemen dan konjugatnya.
+- **Cakupan:** Tr(α) = α + ᾱ untuk medan kuadratik, dengan nilai selalu rasional.
+- **Kedalaman:** Jejak dihitung dengan menjumlahkan α dan konjugatnya, sehingga hasilnya rasional.
+- **Istilah dan definisi:** Jejak Tr(α) adalah jumlah semua konjugat α dalam perluasan. Untuk medan kuadratik, jejak adalah α + ᾱ.
+- **Notasi:** Notasi Tr untuk jejak, dengan Tr: K → Q.
+- **Persamaan atau metode:** Untuk α = a + b√d, Tr(α) = 2a.
+- **Asumsi dan batas:** Rumus 2a berlaku untuk medan kuadratik dengan basis {1, √d}; untuk basis lain, rumus memerlukan perhitungan tambahan.
+- **Contoh penerapan:** Untuk α = 3 + 4√2, Tr(α) = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap jejak sama dengan α saja, padahal jejak melibatkan konjugat.
+- **Keterkaitan:** Jejak dipakai pada perhitungan diskriminan di Bab 12 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Jejak dan norma elemen</strong></summary>
+<summary><strong>C. Norma elemen</strong></summary>
 
-**Brief:** Uji “Jejak dan norma elemen” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung norma elemen medan kuadratik sebagai hasil kali α dan konjugatnya.
+- **Cakupan:** N(α) = α ᾱ untuk medan kuadratik, dengan hasil yang rasional.
+- **Kedalaman:** Hasil kali (a + b√d)(a − b√d) = a^2 − d b^2 langsung memberi norma.
+- **Istilah dan definisi:** Norma N(α) adalah hasil kali semua konjugat α. Untuk medan kuadratik, N(α) = α ᾱ.
+- **Notasi:** Notasi N untuk norma, dengan N: K → Q.
+- **Persamaan atau metode:** N(a + b√d) = a^2 − d b^2.
+- **Asumsi dan batas:** Norma nol hanya untuk α = 0, karena a^2 − d b^2 = 0 dengan d bukan kuadrat dalam Q hanya jika a = b = 0.
+- **Contoh penerapan:** N(3 + 4√2) = 9 − 2 · 16 = −23.
+- **Kesalahan umum:** Kesalahan umum adalah menulis N(a + b√d) = a^2 + d b^2, lupa tanda minus pada perkalian konjugat.
+- **Keterkaitan:** Norma unit dipakai pada persamaan Pell di Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat multiplikatif norma dan jejak</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa norma bersifat multiplikatif dan jejak bersifat aditif.
+- **Cakupan:** N(αβ) = N(α) N(β) dan Tr(α + β) = Tr(α) + Tr(β).
+- **Kedalaman:** Sifat dibuktikan dari konjugasi sebagai homomorfisme: σ(αβ) = σ(α) σ(β).
+- **Istilah dan definisi:** Aditif berarti Tr(α + β) = Tr(α) + Tr(β). Multiplikatif berarti N(αβ) = N(α) N(β).
+- **Notasi:** Notasi N(αβ) = N(α) N(β) untuk sifat multiplikatif norma.
+- **Persamaan atau metode:** N(α) = α σ(α), sehingga N(αβ) = αβ σ(α) σ(β) = N(α) N(β).
+- **Asumsi dan batas:** Pembuktian ini bergantung pada konjugasi yang merupakan automorfisme; untuk medan dengan lebih dari dua konjugat argumennya perlu diperluas.
+- **Contoh penerapan:** N(1 + √2) = −1 dan N((1 + √2)^2) = (−1)^2 = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan N(α + β) = N(α) + N(β), padahal norma tidak aditif.
+- **Keterkaitan:** Sifat multiplikatif ini dipakai pada faktorisasi di Bab 8 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Integralitas jejak dan norma</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa jejak dan norma dari bilangan bulat aljabar adalah bilangan bulat.
+- **Cakupan:** Jejak dan norma dari elemen gelanggang bilangan bulat medan kuadratik.
+- **Kedalaman:** Pembuktian memakai bahwa α dan ᾱ memenuhi polinomial monik bulat, sehingga jumlah dan hasil kalinya bulat.
+- **Istilah dan definisi:** Nilai integral berarti bilangan bulat; elemen integral atas Z menghasilkan jejak dan norma yang bulat.
+- **Notasi:** Notasi Tr(O_K) ⊆ Z untuk jejak elemen gelanggang bilangan bulat.
+- **Persamaan atau metode:** Jika α ∈ O_K, maka Tr(α) ∈ Z dan N(α) ∈ Z.
+- **Asumsi dan batas:** Integralitas ini dibuktikan untuk α dalam O_K; untuk elemen K yang tidak integral, jejak atau norma dapat berupa pecahan.
+- **Contoh penerapan:** Untuk α = (1 + √5)/2 dalam O_K, Tr(α) = 1 dan N(α) = −1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap jejak dan norma dari elemen tak integral pasti pecahan; beberapa elemen tak integral masih memberi jejak bulat.
+- **Keterkaitan:** Elemen integral dan gelanggang bilangan bulat dibahas pada Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>F. Batas jejak dan norma pada medan kubik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan bagaimana jejak dan norma dihitung pada medan kubik secara lebih umum, tanpa membuktikan rumus semua kasus.
+- **Cakupan:** Jejak dan norma untuk Q(∛2) sebagai contoh medan berderajat tiga.
+- **Kedalaman:** Konjugat kompleks dipakai untuk menghitung jejak dan norma; pembahasan ini mengandalkan dua konjugat kompleks tambahan.
+- **Istilah dan definisi:** Konjugat α dalam perluasan adalah akar lain dari polinomial minimal α. Untuk α = ∛2, konjugatnya memuat dua akar kompleks dari x^3 − 2.
+- **Notasi:** Notasi ζ_3 untuk akar satuan primitif ke-3, sehingga akar kompleks x^3 − 2 adalah ζ_3 α dan ζ_3^2 α.
+- **Persamaan atau metode:** N(α) = α · ζ_3 α · ζ_3^2 α = α^3 = 2 dan Tr(α) = α (1 + ζ_3 + ζ_3^2) = 0 atas Q.
+- **Asumsi dan batas:** Konjugat dihitung sebagai hasil embedding ke C; ini tidak sama dengan konjugasi tunggal pada medan kuadratik.
+- **Contoh penerapan:** Untuk α = ∛2, N(α) = 2 dan Tr(α) = 0.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap medan kubik hanya memiliki satu konjugat nyata, padahal dua akar kompleks ikut menentukan jejak.
+- **Keterkaitan:** Akar satuan dan ekstensi siklotomik dibahas pada Bab 2 buku ini dan Buku 14 Bab 11.
 
 </details>
 
@@ -33287,44 +34362,94 @@
 <details>
 <summary><strong>Bab 7: Unit dan persamaan Pell sebagai contoh</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Unit dan persamaan Pell sebagai contoh” sebagai keterampilan terukur: pembaca harus menyelesaikan “Unit dan persamaan Pell sebagai contoh” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Fokus bab:** Unit gelanggang bilangan bulat medan kuadratik, dengan persamaan Pell sebagai contoh konkret untuk menentukan unit tak trivial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menyelesaikan “Unit dan persamaan Pell sebagai contoh” dengan transformasi ekuivalen, mencatat syarat domain, dan menguji kandidat pada persamaan asal.
+**Capaian bab:** Pembaca dapat menentukan unit Z[√2] dan Z[√3], mengenali unit dengan norma −1, dan menjelaskan hubungan persamaan Pell dengan unit.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Unit dan persamaan Pell sebagai contoh” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema unit Dirichlet secara umum tidak dibuktikan; algoritma pencarian unit fundamental untuk diskriminan besar tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Unit dan persamaan Pell sebagai contoh</strong></summary>
+<summary><strong>A. Unit dan kelompok unit</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Unit dan persamaan Pell sebagai contoh” dalam Teori Bilangan Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan unit gelanggang bilangan bulat sebagai elemen yang memiliki invers dalam gelanggang itu.
+- **Cakupan:** Unit O_K^× sebagai grup perkalian dari O_K.
+- **Kedalaman:** Unit diperiksa dengan norma: jika u unit, maka N(u) N(u^(−1)) = 1 dengan kedua norma bulat.
+- **Istilah dan definisi:** Unit gelanggang R adalah elemen u yang memiliki invers u^(−1) dalam R. Himpunan unit membentuk grup perkalian.
+- **Notasi:** Notasi O_K^× untuk grup unit gelanggang bilangan bulat K.
+- **Persamaan atau metode:** u adalah unit di O_K jika dan hanya jika N(u) = ±1 untuk medan kuadratik.
+- **Asumsi dan batas:** Kesetaraan unit dan norma ±1 berlaku untuk gelanggang bilangan bulat medan kuadratik; konteks medan berderajat tinggi berbeda.
+- **Contoh penerapan:** Dalam Z[√2], 1 + √2 adalah unit karena N(1 + √2) = −1.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap unit hanya ±1, padahal Z[√2] memiliki unit tak trivial.
+- **Keterkaitan:** Peran unit dalam ketunggalan faktorisasi dibahas pada Buku 13 Bab 1 sebagai latar.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Unit dan persamaan Pell sebagai contoh</strong></summary>
+<summary><strong>B. Persamaan Pell sebagai pencarian unit</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Unit dan persamaan Pell sebagai contoh” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Unit dan persamaan Pell sebagai contoh</strong></summary>
-
-**Brief:** Susun alur metode untuk “Unit dan persamaan Pell sebagai contoh”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Unit dan persamaan Pell sebagai contoh</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Unit dan persamaan Pell sebagai contoh” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghubungkan persamaan x^2 − d y^2 = ±1 dengan unit dalam Z[√d].
+- **Cakupan:** Persamaan Pell x^2 − d y^2 = 1 dan varian norma −1 untuk d tertentu.
+- **Kedalaman:** Solusi (x, y) memberi unit x + y√d dalam Z[√d] karena norma unit itu adalah 1 atau −1.
+- **Istilah dan definisi:** Persamaan Pell adalah persamaan bentuk x^2 − d y^2 = 1 dengan d bukan kuadrat sempurna. Solusi tak trivialnya berkaitan dengan unit.
+- **Notasi:** Notasi (x, y) untuk solusi bulat, dan x + y√d untuk unit yang bersesuaian.
+- **Persamaan atau metode:** x^2 − d y^2 = 1 jika dan hanya jika x + y√d adalah unit dengan norma 1 di Z[√d].
+- **Asumsi dan batas:** Hubungan ini hanya untuk d > 1 bebas kuadrat; untuk d negatif, persamaan Pell hanya memiliki solusi terbatas.
+- **Contoh penerapan:** Pasangan (3, 2) memenuhi 9 − 2 · 4 = 1 sehingga 3 + 2√2 adalah unit dalam Z[√2].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 3 + 2√2 sebagai unit fundamental Z[√2], padahal 1 + √2 berada di bawahnya.
+- **Keterkaitan:** Bentuk norma yang dipakai pada persamaan ini dibahas pada Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Unit dan persamaan Pell sebagai contoh</strong></summary>
+<summary><strong>C. Unit fundamental Z[√2]</strong></summary>
 
-**Brief:** Uji “Unit dan persamaan Pell sebagai contoh” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan unit fundamental Z[√2] dan menjelaskan bahwa semua unit berbentuk ±(1 + √2)^n.
+- **Cakupan:** Unit fundamental 1 + √2 dengan norma −1 dan grup unit Z[√2]^× = {±(1 + √2)^n : n ∈ Z}.
+- **Kedalaman:** Bab ini memberi argumen bahwa 1 + √2 menghasilkan unit; kelengkapan daftar unit dirujuk dari teori yang lebih umum.
+- **Istilah dan definisi:** Unit fundamental adalah generator grup unit tak trivial modulo tanda ±.
+- **Notasi:** Notasi ε = 1 + √2 untuk unit fundamental Z[√2].
+- **Persamaan atau metode:** Z[√2]^× = {±ε^n : n ∈ Z}, dengan N(ε) = −1.
+- **Asumsi dan batas:** Kelengkapan daftar unit dirujuk dari teorema unit Dirichlet atau argumen pendekatan; bukti tidak diberikan secara lengkap.
+- **Contoh penerapan:** ε^2 = 3 + 2√2 dan ε^(−1) = √2 − 1, keduanya unit dalam Z[√2].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap unit positif hanya ε^n dengan n positif, padahal ε^(−1) = √2 − 1 juga unit.
+- **Keterkaitan:** Peran unit dalam faktorisasi dibahas pada Buku 13 Bab 7 sebagai latar domain faktorisasi unik.
+
+</details>
+
+<details>
+<summary><strong>D. Unit pada medan imajiner</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan unit Z[i], Z[√−2], dan Z[√−5], serta menjelaskan mengapa unit pada medan imajiner terbatas.
+- **Cakupan:** Unit gelanggang Z[i] = {±1, ±i}, Z[√−2] = {±1}, dan Z[√−5] = {±1}.
+- **Kedalaman:** Untuk d negatif, N(a + b√d) = a^2 + |d| b^2 ≥ 0, sehingga norma ±1 hanya memberi norma 1 dan unit terbatas.
+- **Istilah dan definisi:** Unit torsi adalah unit yang memiliki orde hingga dalam grup unit.
+- **Notasi:** Notasi μ_K untuk grup akar satuan dalam K.
+- **Persamaan atau metode:** Jika N(a + b√d) = a^2 − d b^2 = 1 dengan d < 0, maka a^2 + |d| b^2 = 1, sehingga solusinya terbatas.
+- **Asumsi dan batas:** Kesimpulan terbatas hanya berlaku untuk medan imajiner kuadratik; medan real kuadratik dapat memiliki unit tak hingga.
+- **Contoh penerapan:** Pada Z[i], unit adalah 1, −1, i, dan −i, sehingga grup unit berorde 4.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap Z[√−2] memiliki unit i, padahal i tidak berada di Q(√−2).
+- **Keterkaitan:** Akar satuan dalam Q(i) dan Q(√−3) ditulis pada Bab 2 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas contoh unit</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas contoh unit: apa yang dihitung dan apa yang dirujuk tanpa bukti.
+- **Cakupan:** Batas teorema unit Dirichlet dan persamaan Pell umum.
+- **Kedalaman:** Batas dinyatakan sebagai jenis medan: real atau imajiner, serta nilai d yang dipakai.
+- **Istilah dan definisi:** Teorema unit Dirichlet menyatakan struktur grup unit gelanggang bilangan bulat medan bilangan.
+- **Notasi:** Notasi r untuk rank grup unit, sesuai teorema Dirichlet.
+- **Persamaan atau metode:** Untuk medan kuadratik real, rank grup unit adalah 1; untuk medan imajiner kuadratik, rank adalah 0.
+- **Asumsi dan batas:** Rumus rank ini dirujuk dan tidak dibuktikan di bab ini.
+- **Contoh penerapan:** Untuk Q(√2), rank 1 dan grup unit dibangkitkan oleh −1 dan ε.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap medan kuadratik real memiliki unit fundamental berbentuk sama, padahal setiap d menghasilkan unit yang berbeda.
+- **Keterkaitan:** Unit dalam gelanggang bilangan bulat dibandingkan dengan grup kelas pada Bab 14 buku ini.
 
 </details>
 
@@ -33333,44 +34458,94 @@
 <details>
 <summary><strong>Bab 8: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi elemen dalam gelanggang bilangan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi elemen dalam gelanggang bilangan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Faktorisasi elemen gelanggang bilangan bulat ke dalam elemen irreduksibel, dengan perhatian pada kasus yang unik dan kasus yang belum tentu unik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi elemen dalam gelanggang bilangan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan elemen irreduksibel dan prima di Z[i] dan Z[√2], serta memeriksa apakah faktorisasi suatu elemen unik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi elemen dalam gelanggang bilangan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema bahwa setiap gelanggang bilangan bulat adalah domain faktorisasi unik tidak berlaku dan tidak dibuktikan; kasus Euclid hanya diperiksa untuk contoh.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
+<summary><strong>A. Elemen irreduksibel dalam gelanggang bilangan</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Faktorisasi elemen dalam gelanggang bilangan” dalam Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memeriksa apakah elemen gelanggang bilangan bulat irreduksibel dengan bantuan norma.
+- **Cakupan:** Elemen tak nol dan bukan unit yang tidak dapat difaktorkan menjadi dua elemen bukan unit.
+- **Kedalaman:** Jika α = βγ dengan β dan γ bukan unit, maka N(α) = N(β) N(γ) dengan norma bukan unit bernilai mutlak lebih besar dari satu.
+- **Istilah dan definisi:** Elemen irreduksibel adalah elemen tak nol, bukan unit, yang setiap faktorisasinya memuat unit pada salah satu faktornya. Elemen prima adalah elemen yang membagi hasil kali hanya jika membagi salah satu faktor.
+- **Notasi:** Notasi α | β untuk keterbagian dalam gelanggang bilangan bulat.
+- **Persamaan atau metode:** Jika |N(α)| adalah bilangan prima, maka α irreduksibel di O_K.
+- **Asumsi dan batas:** Kriteria norma prima hanya memberi syarat cukup; elemen dengan norma komposit dapat tetap irreduksibel.
+- **Contoh penerapan:** Dalam Z[√−5], 2 irreduksibel karena jika 2 = αβ dengan α dan β bukan unit, maka N(α) N(β) = 4 sehingga N(α) = 2; namun a^2 + 5b^2 = 2 tidak memiliki solusi bulat.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap elemen irreduksibel pasti prima; dalam Z[√−5], 2 irreduksibel tetapi bukan prima.
+- **Keterkaitan:** Hubungan elemen prima dan irreduksibel dibahas pada Buku 13 Bab 8.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
+<summary><strong>B. Gelanggang Z[i] sebagai domain Euclid</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Faktorisasi elemen dalam gelanggang bilangan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Faktorisasi elemen dalam gelanggang bilangan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Faktorisasi elemen dalam gelanggang bilangan” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan mengapa Z[i] adalah domain Euclid dengan fungsi ukuran norma.
+- **Cakupan:** Algoritma pembagian pada Z[i] dengan pembulatan ke bilangan Gaussian terdekat.
+- **Kedalaman:** Untuk setiap z dalam Q(i) ada q dalam Z[i] dengan |z − q| < 1, sehingga sisa memiliki norma lebih kecil dari norma pembagi.
+- **Istilah dan definisi:** Domain Euclid adalah domain integral dengan fungsi ukuran yang memungkinkan algoritma pembagian dengan sisa yang lebih kecil.
+- **Notasi:** Notasi Z[i] = {a + bi : a, b ∈ Z} untuk bilangan Gaussian.
+- **Persamaan atau metode:** Untuk a, b dalam Z[i] dengan b ≠ 0, ada q dan r dengan a = qb + r dan N(r) < N(b).
+- **Asumsi dan batas:** Argumen ini memakai fungsi ukuran N dan sifat bahwa N(x) adalah bilangan bulat non-negatif.
+- **Contoh penerapan:** Pada pembagian 7 + 3i oleh 2 − i, hasil bagi kompleks 2,2 + 2,6i dibulatkan menjadi 2 + 3i, dengan sisa −i dan norma 1 < 5.
+- **Kesalahan umum:** Kesalahan umum adalah membulatkan hasil bagi ke bilangan bulat biasa, padahal pembulatan harus dilakukan pada kedua komponen Gaussian.
+- **Keterkaitan:** Domain Euclid dan fungsi ukuran dibahas pada Buku 13 Bab 5.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
+<summary><strong>C. Faktorisasi unik di Z[i]</strong></summary>
 
-**Brief:** Uji “Faktorisasi elemen dalam gelanggang bilangan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memfaktorkan bilangan Gaussian menjadi elemen prima dan menjelaskan bahwa faktorisasinya unik sampai unit.
+- **Cakupan:** Faktorisasi 5 = (2 + i)(2 − i), 2 = −i(1 + i)^2, dan prima Gaussian 3.
+- **Kedalaman:** Faktorisasi dibaca dari norma: N(5) = 25 dan N(2 + i) = 5 mengarahkan pemecahan menjadi dua faktor prima.
+- **Istilah dan definisi:** Faktorisasi unik sampai unit berarti setiap dua faktorisasi hanya berbeda pada urutan dan pengali unit.
+- **Notasi:** Notasi 1 + i untuk prima Gaussian yang membagi 2.
+- **Persamaan atau metode:** 5 = (2 + i)(2 − i) dan 2 = −i (1 + i)^2.
+- **Asumsi dan batas:** Keunikan faktorisasi berlaku karena Z[i] adalah domain Euclid; hasil ini tidak berlaku otomatis untuk gelanggang bilangan bulat medan lain.
+- **Contoh penerapan:** 3 tetap prima di Z[i] karena N(3) = 9 dan tidak ada bilangan Gaussian dengan norma 3.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 2 prima di Z[i] karena 2 prima di Z, padahal 2 = −i (1 + i)^2 memiliki faktor bukan unit.
+- **Keterkaitan:** Perbandingan dengan faktorisasi di Z dibahas pada Buku 13 Bab 7.
+
+</details>
+
+<details>
+<summary><strong>D. Faktorisasi di Z[√2]</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat memfaktorkan elemen Z[√2] dengan bantuan norma dan menemukan prima dengan norma kecil.
+- **Cakupan:** Faktorisasi √2 sebagai elemen prima, 7 = (3 + √2)(3 − √2), dan elemen dengan norma kecil.
+- **Kedalaman:** Norma digunakan untuk mengecek irreduksibilitas; faktor unit diserap ke dalam asosiasi.
+- **Istilah dan definisi:** Dua elemen disebut asosiasi jika hasil bagi keduanya adalah unit. Pada Z[√2], elemen asosiasi dari 1 adalah ±ε^n.
+- **Notasi:** Notasi (√2) untuk ideal utama yang dibangkitkan oleh √2.
+- **Persamaan atau metode:** N(√2) = −2 dan 7 = (3 + √2)(3 − √2) dengan N(3 + √2) = 9 − 2 = 7.
+- **Asumsi dan batas:** Pemeriksaan norma prima memberi irreduksibel; untuk elemen dengan norma komposit diperlukan pemeriksaan pembagi lebih lanjut.
+- **Contoh penerapan:** 3 + √2 irreduksibel karena norma 7 prima, dan 7 = (3 + √2)(3 − √2) memiliki dua faktor bukan unit.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 3 + √2 dan 3 − √2 asosiasi, padahal hasil bagi keduanya bukan unit.
+- **Keterkaitan:** Gelanggang Z[√2] juga dipakai sebagai contoh unit pada Bab 7 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas faktorisasi elemen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan apa yang dibuktikan di bab ini tentang faktorisasi elemen, dan apa yang tidak.
+- **Cakupan:** Faktorisasi unik untuk gelanggang Euclid, serta syarat yang belum tentu berlaku pada Z[√−5].
+- **Kedalaman:** Batas dinyatakan sebagai contoh dan syarat: Euclid berlaku untuk Z[i] dan Z[√2], tetapi tidak berlaku umum.
+- **Istilah dan definisi:** Domain faktorisasi unik adalah domain integral yang setiap elemen tak nol dan bukan unit dapat difaktorkan menjadi irreduksibel secara unik sampai unit dan urutan.
+- **Notasi:** Notasi UFD untuk domain faktorisasi unik.
+- **Persamaan atau metode:** Setiap domain Euclid adalah domain ideal utama, dan setiap domain ideal utama adalah domain faktorisasi unik.
+- **Asumsi dan batas:** Rantai implikasi ini tidak dapat dibalik; ada domain ideal utama yang bukan Euclid.
+- **Contoh penerapan:** Z[√−5] bukan UFD, sehingga 6 memiliki dua faktorisasi irreduksibel yang berbeda.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa semua gelanggang bilangan bulat adalah UFD hanya karena Z[i] adalah UFD.
+- **Keterkaitan:** Kegagalan faktorisasi unik dibahas lebih lanjut pada Bab 9 buku ini.
 
 </details>
 
@@ -33379,44 +34554,94 @@
 <details>
 <summary><strong>Bab 9: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kegagalan faktorisasi unik dan contoh klasik” sebagai keterampilan terukur: pembaca harus menerjemahkan “Kegagalan faktorisasi unik dan contoh klasik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Kegagalan faktorisasi unik dalam gelanggang bilangan bulat yang bukan domain faktorisasi unik, dengan contoh klasik Z[√−5].
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Kegagalan faktorisasi unik dan contoh klasik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menemukan dua faktorisasi berbeda dari suatu elemen, membuktikan irreduksibilitas dengan norma, dan menjelaskan mengapa kegagalan itu tidak selalu tampak.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kegagalan faktorisasi unik dan contoh klasik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Klasifikasi lengkap gelanggang bilangan bulat yang merupakan domain faktorisasi unik tidak dibahas; daftar lengkap medan dengan jumlah kelas satu juga tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
+<summary><strong>A. Dua faktorisasi dari 6</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Kegagalan faktorisasi unik dan contoh klasik” pada Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menulis 6 sebagai dua hasil kali elemen irreduksibel yang berbeda di Z[√−5].
+- **Cakupan:** Faktorisasi 6 = 2 · 3 = (1 + √−5)(1 − √−5) dan perbandingan keduanya.
+- **Kedalaman:** Pemeriksaan dilakukan dengan menghitung norma setiap faktor dan membuktikan irreduksibilitasnya.
+- **Istilah dan definisi:** Dua faktorisasi dianggap sama jika faktor-faktornya sama sampai urutan dan asosiasi.
+- **Notasi:** Notasi 6 = 2 · 3 = (1 + √−5)(1 − √−5) untuk dua faktorisasi.
+- **Persamaan atau metode:** 2 · 3 = 6 = (1 + √−5)(1 − √−5), karena (1 + √−5)(1 − √−5) = 1 + 5 = 6.
+- **Asumsi dan batas:** Kedua faktorisasi bermakna di O_K = Z[√−5]; unit gelanggang hanya ±1, sehingga pembagian oleh unit tidak mengubah kesimpulan.
+- **Contoh penerapan:** Norma faktor 2 dan 3 adalah 4 dan 9, sedangkan norma 1 + √−5 dan 1 − √−5 adalah 6; keduanya memberi hasil kali 36.
+- **Kesalahan umum:** Kesalahan umum adalah mencari pembagi 6 hanya di Z, sehingga kegagalan faktorisasi unik tidak terlihat.
+- **Keterkaitan:** Norma sebagai alat pembuktian irreduksibilitas dibahas pada Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
+<summary><strong>B. Irreduksibilitas 2 dan 3 di Z[√−5]</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kegagalan faktorisasi unik dan contoh klasik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kegagalan faktorisasi unik dan contoh klasik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kegagalan faktorisasi unik dan contoh klasik” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa 2 dan 3 irreduksibel di Z[√−5] dengan argumen norma.
+- **Cakupan:** Keberadaan atau ketiadaan elemen dengan norma 2 atau 3 dalam Z[√−5].
+- **Kedalaman:** Jika 2 = αβ dengan α dan β bukan unit, maka N(α) N(β) = 4, sehingga N(α) = 2; namun a^2 + 5b^2 = 2 tidak memiliki solusi bulat.
+- **Istilah dan definisi:** Elemen irreduksibel dalam O_K adalah elemen bukan unit yang tidak dapat ditulis sebagai hasil kali dua elemen bukan unit.
+- **Notasi:** Notasi N(a + b√−5) = a^2 + 5 b^2 untuk norma di Z[√−5].
+- **Persamaan atau metode:** Jika N(α) = 2 atau N(β) = 3 untuk faktor non-unit, maka a^2 + 5 b^2 = 2 atau 3 harus memiliki solusi bulat.
+- **Asumsi dan batas:** Argumen ini bergantung pada N(x) ≥ 0 dan pada fakta bahwa norma 1 hanya dimiliki unit ±1.
+- **Contoh penerapan:** Untuk 3, persamaan a^2 + 5b^2 = 3 tidak memiliki solusi bulat, karena b = 0 memberi a^2 = 3 dan |b| ≥ 1 memberi nilai minimal 5.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 2 dan 3 sudah prima karena keduanya bilangan prima biasa, tanpa memeriksa norma di gelanggang baru.
+- **Keterkaitan:** Bentuk norma ini dipakai juga pada pembahasan ideal prima di Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
+<summary><strong>C. Elemen tak irreduksibel dan asosiasi</strong></summary>
 
-**Brief:** Uji “Kegagalan faktorisasi unik dan contoh klasik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membedakan elemen irreduksibel dari elemen prima dalam Z[√−5], khususnya pada 2.
+- **Cakupan:** 2 irreduksibel tetapi bukan prima, karena 2 membagi 6 namun tidak membagi 1 + √−5 maupun 1 − √−5.
+- **Kedalaman:** Bukti bahwa 2 bukan prima: jika 2 membagi 1 + √−5, maka (1 + √−5)/2 harus berada dalam Z[√−5], dan itu tidak mungkin.
+- **Istilah dan definisi:** Elemen prima p dalam gelanggang R adalah elemen bukan unit yang jika membagi ab maka membagi a atau b.
+- **Notasi:** Notasi p | a untuk p membagi a.
+- **Persamaan atau metode:** 2 | 6 = (1 + √−5)(1 − √−5), tetapi 2 tidak membagi 1 + √−5 dan tidak membagi 1 − √−5, sehingga 2 bukan prima.
+- **Asumsi dan batas:** Kesimpulan ini berlaku di Z[√−5] dan tidak perlu berlaku di gelanggang lain seperti Z.
+- **Contoh penerapan:** Di Z, 2 irreduksibel dan juga prima; di Z[√−5], 2 hanya irreduksibel.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa setiap elemen irreduksibel adalah prima, padahal dalam Z[√−5] hal ini gagal pada 2.
+- **Keterkaitan:** Hubungan prima dan irreduksibel umum dibahas pada Buku 13 Bab 8.
+
+</details>
+
+<details>
+<summary><strong>D. Ideal sebagai pengganti elemen</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa kegagalan pada level elemen dapat diatasi dengan memandang ideal, bukan elemen tunggal.
+- **Cakupan:** Ideal (2), (3), dan (1 + √−5) serta kaitannya dengan faktorisasi ideal.
+- **Kedalaman:** Pada level ideal, (6) = (2)(3) dan (6) = (1 + √−5)(1 − √−5) menjadi dua pengelompokan yang memuat faktor ideal yang sama.
+- **Istilah dan definisi:** Ideal prima adalah ideal P dengan sifat: jika ab ∈ P maka a ∈ P atau b ∈ P. Faktorisasi ideal adalah penulisan ideal sebagai hasil kali ideal prima.
+- **Notasi:** Notasi (α) untuk ideal utama yang dibangkitkan oleh α.
+- **Persamaan atau metode:** (6) = (2)(3) = (1 + √−5)(1 − √−5) sebagai kesamaan ideal.
+- **Asumsi dan batas:** Kesamaan ideal ini tidak berarti elemen irreduksibel terkait sebagai prima; dekomposisi ideal dibahas lebih lanjut pada Bab 10 dan Bab 11 buku ini.
+- **Contoh penerapan:** Ideal (2) bukan ideal prima di Z[√−5] karena 2 bukan elemen prima, sehingga (2) harus difaktorkan sebagai kuadrat ideal prima.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ideal (2) sama dengan ideal prima, padahal ia dapat difaktorkan sebagai kuadrat ideal prima.
+- **Keterkaitan:** Dekomposisi ideal ini dibahas pada Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas contoh klasik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas kesimpulan tentang kegagalan faktorisasi unik dari contoh Z[√−5].
+- **Cakupan:** Batas: contoh ini membantah keunikan, tetapi tidak menentukan semua gelanggang yang gagal.
+- **Kedalaman:** Batas dinyatakan sebagai daftar: contoh konkret, teorema yang dirujuk, dan bagian yang tidak dibuktikan.
+- **Istilah dan definisi:** Kelas gelanggang bilangan bulat dengan faktorisasi unik adalah kelas dengan jumlah kelas ideal sama dengan satu.
+- **Notasi:** Notasi h_K untuk jumlah kelas ideal medan K.
+- **Persamaan atau metode:** O_K adalah domain faktorisasi unik jika dan hanya jika h_K = 1.
+- **Asumsi dan batas:** Pernyataan h_K = 1 jika dan hanya jika O_K domain faktorisasi unik dirujuk dan tidak dibuktikan di bab ini.
+- **Contoh penerapan:** Untuk Q(√−5), h_K = 2, sehingga O_K bukan domain faktorisasi unik.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap contoh satu medan membuktikan bahwa semua medan kuadratik gagal faktorisasi unik.
+- **Keterkaitan:** Grup kelas dan ukuran kegagalan dibahas pada Bab 14 buku ini.
 
 </details>
 
@@ -33425,44 +34650,94 @@
 <details>
 <summary><strong>Bab 10: Ideal pecahan dan faktorisasi ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal pecahan dan faktorisasi ideal” sebagai keterampilan terukur: pembaca harus menerjemahkan “Ideal pecahan dan faktorisasi ideal” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
+**Fokus bab:** Ideal dalam gelanggang bilangan bulat medan sebagai pengganti elemen, dengan ideal pecahan untuk membentuk invers ideal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Ideal pecahan dan faktorisasi ideal” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menghitung hasil kali ideal, menentukan ideal pecahan, dan memfaktorkan ideal sederhana di Z[√−5].
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal pecahan dan faktorisasi ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema ideal pecahan invertibel dalam gelanggang Dedekind umum dirujuk; pembuktiannya tidak diberikan di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal pecahan dan faktorisasi ideal</strong></summary>
+<summary><strong>A. Ideal dan hasil kali ideal</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Ideal pecahan dan faktorisasi ideal” dalam Teori Bilangan Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung hasil kali dua ideal dan menjelaskan bahwa hasil kali itu tetap merupakan ideal.
+- **Cakupan:** Hasil kali ideal IJ dan ideal yang dibangkitkan oleh hasil kali generatornya.
+- **Kedalaman:** IJ adalah himpunan jumlah berhingga a_i b_i dengan a_i ∈ I dan b_i ∈ J.
+- **Istilah dan definisi:** Hasil kali ideal IJ adalah ideal yang dibangkitkan oleh semua hasil kali a b dengan a ∈ I dan b ∈ J.
+- **Notasi:** Notasi IJ untuk hasil kali ideal I dan J.
+- **Persamaan atau metode:** (a)(b) = (ab) untuk elemen a dan b dalam gelanggang.
+- **Asumsi dan batas:** Hasil kali ideal bersifat komutatif dan asosiatif dalam gelanggang komutatif, sesuai Buku 12 Bab 8.
+- **Contoh penerapan:** (2)(3) = (6) dalam Z[√−5].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap IJ hanya berisi hasil kali a b untuk satu pasangan, padahal IJ memuat jumlah berhingga dari semua pasangan.
+- **Keterkaitan:** Operasi ideal ini berkaitan dengan gelanggang hasil bagi oleh ideal pada Buku 12 Bab 9.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal pecahan dan faktorisasi ideal</strong></summary>
+<summary><strong>B. Ideal pecahan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal pecahan dan faktorisasi ideal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal pecahan dan faktorisasi ideal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal pecahan dan faktorisasi ideal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Nyatakan domain Dedekind atau hipotesis setara sebelum menyatakan faktorisasi unik ideal tak nol; bedakan faktorisasi ideal dari faktorisasi elemen.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal pecahan dan faktorisasi ideal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal pecahan dan faktorisasi ideal” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan ideal pecahan sebagai subhimpunan K yang dikalikan dengan suatu elemen tak nol menjadi ideal bulat.
+- **Cakupan:** Ideal pecahan I dengan d I ⊆ O_K untuk suatu d tak nol dalam O_K.
+- **Kedalaman:** Ideal pecahan dapat ditulis sebagai (1/d) J untuk ideal bulat J dan elemen tak nol d.
+- **Istilah dan definisi:** Ideal pecahan dari O_K adalah subhimpunan I ⊆ K sehingga ada d ∈ O_K tak nol dengan dI ⊆ O_K.
+- **Notasi:** Notasi I^(−1) untuk invers ideal pecahan.
+- **Persamaan atau metode:** Jika I = (1/d) J dengan J ideal bulat, maka I adalah ideal pecahan.
+- **Asumsi dan batas:** Definisi ini memakai pembagi d dalam O_K; ideal pecahan tidak harus berada dalam O_K.
+- **Contoh penerapan:** Himpunan (1/2) O_K = {x/2 : x ∈ O_K} adalah ideal pecahan karena 2 · (1/2) O_K ⊆ O_K.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ideal pecahan selalu berada dalam O_K, padahal ideal pecahan dapat memuat elemen di luar O_K.
+- **Keterkaitan:** Lokalisasi sebagai pengantar ideal pecahan dibahas pada Buku 16 Bab 6.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal pecahan dan faktorisasi ideal</strong></summary>
+<summary><strong>C. Invers ideal pada gelanggang bilangan bulat</strong></summary>
 
-**Brief:** Uji “Ideal pecahan dan faktorisasi ideal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung invers sebuah ideal sederhana dengan memeriksa syarat x I ⊆ O_K.
+- **Cakupan:** Invers ideal utama dan contohnya di Z[√−5].
+- **Kedalaman:** Untuk ideal utama (α), invers adalah (1/α) karena (α)(1/α) = O_K.
+- **Istilah dan definisi:** Invers I^(−1) dari I didefinisikan sebagai himpunan x ∈ K dengan x I ⊆ O_K.
+- **Notasi:** Notasi I^(−1) = {x ∈ K : x I ⊆ O_K} untuk invers ideal.
+- **Persamaan atau metode:** (α)^(−1) = (1/α) untuk α tak nol dalam K.
+- **Asumsi dan batas:** Pada bab ini rumus invers hanya diperiksa untuk ideal utama; invers untuk ideal non-utama dibahas pada Bab 11 dan Bab 14 buku ini.
+- **Contoh penerapan:** (2)^(−1) = (1/2) O_K karena (2) · (1/2) O_K = O_K.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan I^(−1) dengan himpunan {1/x : x ∈ I}, padahal invers ideal bukan himpunan kebalikan elemennya.
+- **Keterkaitan:** Kelas ideal dan invers ideal non-utama dibahas pada Bab 14 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Faktorisasi ideal (2) dan (3) dalam Z[√−5]</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menemukan ideal prima p_2 dan p_3 yang memfaktorkan (2) dan (3).
+- **Cakupan:** p_2 = (2, 1 + √−5), p_3 = (3, 1 + √−5), dan p_3′ = (3, 1 − √−5).
+- **Kedalaman:** Faktorisasi diperiksa dengan membandingkan norma ideal: N(p_2) = 2, N(p_3) = 3, dan N((2)) = 4 = N(p_2)^2.
+- **Istilah dan definisi:** Norma ideal N(I) adalah banyaknya elemen gelanggang hasil bagi O_K / I untuk ideal bulat I tak nol.
+- **Notasi:** Notasi p_2 = (2, 1 + √−5), p_3 = (3, 1 + √−5), dan p_3′ = (3, 1 − √−5).
+- **Persamaan atau metode:** (2) = p_2^2 dan (3) = p_3 p_3′.
+- **Asumsi dan batas:** Kesamaan ideal dihitung dalam O_K = Z[√−5]; ideal p_2 tidak utama, sebagaimana dibahas pada Bab 14 buku ini.
+- **Contoh penerapan:** p_2 · p_3 = (1 + √−5), sehingga hasil kali ini adalah ideal utama dengan norma 2 · 3 = 6.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap (2) prima karena 2 prima dalam Z, padahal (2) = p_2^2 di Z[√−5].
+- **Keterkaitan:** Faktorisasi ideal dengan norma dibahas pada Bab 11 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas ideal pecahan dan faktorisasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas ideal pecahan dan faktorisasi ideal, termasuk syarat yang tidak dibuktikan.
+- **Cakupan:** Pernyataan bahwa ideal pecahan tak nol invertibel dan faktorisasi ideal unik dirujuk tanpa bukti.
+- **Kedalaman:** Batas dinyatakan sebagai daftar: definisi, contoh, dan teorema rujukan.
+- **Istilah dan definisi:** Invertibel berarti ada ideal pecahan J dengan I J = O_K.
+- **Notasi:** Notasi I J = O_K untuk ideal invertibel.
+- **Persamaan atau metode:** Setiap ideal bulat tak nol dalam O_K memiliki faktorisasi unik sebagai hasil kali ideal prima.
+- **Asumsi dan batas:** Pernyataan faktorisasi ideal unik memerlukan gelanggang Dedekind; sifat ini dirujuk dari teori Dedekind dan tidak dibuktikan di sini.
+- **Contoh penerapan:** Untuk (6) di Z[√−5], faktorisasi ideal (6) = p_2^2 p_3 p_3′ bersifat unik.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap faktorisasi ideal unik berarti setiap ideal adalah utama.
+- **Keterkaitan:** Teorema dasar faktorisasi ideal berkaitan dengan normalitas gelanggang yang dibahas pada Buku 16 Bab 13.
 
 </details>
 
@@ -33471,44 +34746,94 @@
 <details>
 <summary><strong>Bab 11: Ideal prima dan dekomposisi prima</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal prima dan dekomposisi prima” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Ideal prima dan dekomposisi prima”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Ideal prima sebagai unit dasar faktorisasi di gelanggang bilangan bulat, dan dekomposisi bilangan prima rasional ke dalam ideal prima.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Ideal prima dan dekomposisi prima”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menentukan ideal prima di atas bilangan prima rasional, menghitung norma ideal, dan menulis dekomposisi p O_K.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal prima dan dekomposisi prima” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema Chebotarev dan distribusi ideal prima tidak dibahas; pembahasan dibatasi pada medan kuadratik dan contoh kecil.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal prima dan dekomposisi prima</strong></summary>
+<summary><strong>A. Ideal prima dalam gelanggang bilangan bulat</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Ideal prima dan dekomposisi prima” dalam Teori Bilangan Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan ideal prima P dalam O_K dan memeriksa bahwa P bukan seluruh gelanggang.
+- **Cakupan:** Ideal prima tak nol dalam O_K sebagai ideal maksimal.
+- **Kedalaman:** Pemeriksaan memakai O_K / P yang merupakan domain hingga, sehingga berupa medan.
+- **Istilah dan definisi:** Ideal P dalam O_K disebut prima jika P ≠ O_K dan ab ∈ P berakibat a ∈ P atau b ∈ P.
+- **Notasi:** Notasi P untuk ideal prima, dan O_K / P untuk gelanggang hasil bagi.
+- **Persamaan atau metode:** Setiap ideal prima tak nol P dalam O_K adalah maksimal, sehingga O_K / P adalah medan hingga.
+- **Asumsi dan batas:** Pernyataan ini memakai bahwa O_K adalah gelanggang bilangan bulat medan bilangan; bukti dirujuk dari Buku 16 Bab 2.
+- **Contoh penerapan:** (2, 1 + √−5) adalah ideal prima di Z[√−5], dan hasil bagi O_K / P memiliki dua elemen.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ideal (2) prima, padahal (2) tidak prima sebagaimana terlihat dari faktorisasi p_2^2.
+- **Keterkaitan:** Ideal prima dan maksimal sebagai pengantar dibahas pada Buku 12 Bab 14.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal prima dan dekomposisi prima</strong></summary>
+<summary><strong>B. Norma ideal prima</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal prima dan dekomposisi prima” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal prima dan dekomposisi prima</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal prima dan dekomposisi prima”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal prima dan dekomposisi prima</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal prima dan dekomposisi prima” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung norma ideal prima sebagai banyaknya elemen gelanggang hasil bagi.
+- **Cakupan:** N(P) = |O_K / P| untuk ideal prima P.
+- **Kedalaman:** Untuk ideal utama (α), norma dihitung dari determinan transformasi perkalian oleh α.
+- **Istilah dan definisi:** Norma ideal N(I) = |O_K / I| untuk ideal bulat I tak nol.
+- **Notasi:** Notasi N(I) untuk norma ideal dan N(α) untuk norma elemen.
+- **Persamaan atau metode:** N((α)) = |N_(K/Q)(α)| untuk ideal utama (α) dengan α tak nol.
+- **Asumsi dan batas:** Rumus ini berlaku untuk ideal utama dan diperluas dengan perkalian untuk ideal lain; bukti lengkap dirujuk.
+- **Contoh penerapan:** Untuk (1 + √−5), N((1 + √−5)) = |N(1 + √−5)| = 6, sehingga O_K / (1 + √−5) memiliki 6 elemen.
+- **Kesalahan umum:** Kesalahan umum adalah menyamakan norma ideal dengan norma elemen tanpa tanda nilai mutlak, padahal ideal tidak memiliki tanda.
+- **Keterkaitan:** Norma elemen dibahas pada Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal prima dan dekomposisi prima</strong></summary>
+<summary><strong>C. Dekomposisi bilangan prima rasional</strong></summary>
 
-**Brief:** Uji “Ideal prima dan dekomposisi prima” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan bagaimana bilangan prima rasional p terurai dalam O_K: terpisah, inert, atau bercabang.
+- **Cakupan:** Tiga kemungkinan dekomposisi untuk medan kuadratik: p = P1 P2, p O_K tetap prima, atau p O_K = P^2.
+- **Kedalaman:** Kasus ditentukan dari apakah p membagi diskriminan dan dari uji residu kuadrat pada d.
+- **Istilah dan definisi:** Prima p terpisah jika p O_K = P1 P2; inert jika p O_K tetap prima; bercabang jika p O_K = P^2.
+- **Notasi:** Notasi p O_K untuk ideal yang dibangkitkan oleh p dalam O_K.
+- **Persamaan atau metode:** Untuk p bercabang, p O_K = P^2 dengan N(P) = p; untuk p terpisah, p O_K = P1 P2 dengan N(P1) = N(P2) = p.
+- **Asumsi dan batas:** Klasifikasi ini memakai medan kuadratik; untuk derajat yang lebih tinggi, pola dekomposisi lebih kaya dan dibahas pada Bab 13 buku ini.
+- **Contoh penerapan:** Pada Z[√−5], 2 bercabang karena (2) = p_2^2, dan 3 terpisah karena (3) = p_3 p_3′.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap prima rasional terpisah dalam medan kuadratik, padahal p dapat bercabang atau inert.
+- **Keterkaitan:** Perilaku prima rasional dibahas lebih lanjut pada Bab 13 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Dekomposisi prima pada Z[i]</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat membandingkan dekomposisi prima pada Z[i] dengan Z[√−5] dan menjelaskan mengapa 3 inert di Z[i].
+- **Cakupan:** Dekomposisi 2, 3, dan 5 pada Z[i].
+- **Kedalaman:** Pada Z[i], prima p ≡ 1 mod 4 terpisah, p ≡ 3 mod 4 inert, dan p = 2 bercabang.
+- **Istilah dan definisi:** Ideal prima inert adalah p O_K yang tetap prima dengan norma p^2.
+- **Notasi:** Notasi (p) untuk ideal yang dibangkitkan oleh p dalam Z[i].
+- **Persamaan atau metode:** (5) = (2 + i)(2 − i), (3) tetap prima dengan N((3)) = 9, dan (2) = (1 + i)^2.
+- **Asumsi dan batas:** Klasifikasi mod 4 ini khusus untuk Q(i) dan tidak berlaku umum untuk medan lain.
+- **Contoh penerapan:** Karena N(3) = 9 = 3^2, ideal (3) berfungsi sebagai ideal prima inert di Z[i].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 3 terpisah di Z[i] karena 3 terpisah di Z[√−5], padahal kedua medan berbeda.
+- **Keterkaitan:** Faktorisasi elemen Z[i] sudah dibahas pada Bab 8 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas dekomposisi prima</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas pembahasan dekomposisi prima pada bab ini.
+- **Cakupan:** Batas: medan kuadratik dan contoh kecil; distribusi prima dan teorema Chebotarev tidak dibahas.
+- **Kedalaman:** Batas dinyatakan sebagai daftar yang membedakan hasil yang dibuktikan dan hasil yang dirujuk.
+- **Istilah dan definisi:** Teorema Chebotarev adalah hasil tentang distribusi ideal prima dalam ekstensi Galois; ia tidak dibuktikan di bab ini.
+- **Notasi:** Notasi f_p untuk derajat inersia ideal prima di atas p.
+- **Persamaan atau metode:** Untuk medan kuadratik, jumlah e_i f_i atas semua ideal prima yang membagi p sama dengan 2.
+- **Asumsi dan batas:** Rumus jumlah e_i f_i ini bergantung pada medan kuadratik dan tidak diperluas di bab ini.
+- **Contoh penerapan:** Untuk 3 di Z[√−5], e = 1 dan f = 1 untuk kedua ideal prima, sehingga 1 · 1 + 1 · 1 = 2.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan distribusi prima dari beberapa contoh kecil saja.
+- **Keterkaitan:** Konsep derajat inersia dihubungkan dengan derajat ekstensi pada Buku 14 Bab 4.
 
 </details>
 
@@ -33517,44 +34842,94 @@
 <details>
 <summary><strong>Bab 12: Diskriminan dan basis integral</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Diskriminan dan basis integral” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Diskriminan dan basis integral” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Diskriminan medan bilangan sebagai alat untuk membedakan gelanggang bilangan bulat dan menentukan basis integral.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Diskriminan dan basis integral” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menghitung diskriminan basis dan medan kuadratik, menentukan indeks Z[α] dalam O_K, dan memakai diskriminan untuk memeriksa ramifikasi.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Diskriminan dan basis integral” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rumus diskriminan umum untuk medan berderajat tinggi dan algoritma pencarian basis integral lanjut tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Diskriminan dan basis integral</strong></summary>
+<summary><strong>A. Diskriminan dua elemen</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Diskriminan dan basis integral” dalam Teori Bilangan Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung diskriminan dua elemen α1 dan α2 sebagai determinan matriks jejak.
+- **Cakupan:** Diskriminan basis (α1, α2) sebagai det [Tr(α_i α_j)].
+- **Kedalaman:** Matriks dibentuk dengan entri Tr(α_i α_j), lalu determinannya dihitung.
+- **Istilah dan definisi:** Diskriminan basis (α1, α2) adalah det(Tr(α_i α_j)) untuk i, j = 1, 2.
+- **Notasi:** Notasi disc(α1, α2) untuk diskriminan basis.
+- **Persamaan atau metode:** disc(α1, α2) = Tr(α1^2) Tr(α2^2) − Tr(α1 α2)^2.
+- **Asumsi dan batas:** Diskriminan basis hanya terdefinisi untuk basis medan; untuk himpunan yang bergantung linear, nilainya nol.
+- **Contoh penerapan:** Untuk basis {1, √2}, Tr(1) = 2, Tr(√2) = 0, dan Tr(2) = 4, sehingga disc = 2 · 4 − 0 = 8.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung diskriminan dengan elemen basis langsung, bukan jejak hasil kali elemen basis.
+- **Keterkaitan:** Jejak dan norma yang dipakai di sini dibahas pada Bab 6 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Diskriminan dan basis integral</strong></summary>
+<summary><strong>B. Diskriminan medan kuadratik</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Diskriminan dan basis integral” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Diskriminan dan basis integral</strong></summary>
-
-**Brief:** Susun alur metode untuk “Diskriminan dan basis integral”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Diskriminan dan basis integral</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Diskriminan dan basis integral” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan diskriminan medan kuadratik K = Q(√d) dari bentuk gelanggang bilangan bulatnya.
+- **Cakupan:** d_K = 4d untuk d ≡ 2 atau 3 mod 4, dan d_K = d untuk d ≡ 1 mod 4.
+- **Kedalaman:** Diskriminan basis {1, √d} adalah 4d, dan basis {1, (1 + √d)/2} memberi d.
+- **Istilah dan definisi:** Diskriminan medan d_K adalah diskriminan basis integral O_K.
+- **Notasi:** Notasi d_K untuk diskriminan medan K.
+- **Persamaan atau metode:** d_K = 4d jika d ≡ 2 atau 3 mod 4; d_K = d jika d ≡ 1 mod 4.
+- **Asumsi dan batas:** Rumus berlaku untuk d bebas kuadrat dan d ≠ 1; kasus d = 1 bukan medan kuadratik.
+- **Contoh penerapan:** Untuk d = −5, d_K = −20; untuk d = 5, d_K = 5.
+- **Kesalahan umum:** Kesalahan umum adalah memakai rumus 4d untuk semua d, sehingga diskriminan Q(√5) keliru menjadi 20.
+- **Keterkaitan:** Gelanggang bilangan bulat dari setiap d dibahas pada Bab 5 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Diskriminan dan basis integral</strong></summary>
+<summary><strong>C. Indeks Z[α] dalam O_K</strong></summary>
 
-**Brief:** Uji “Diskriminan dan basis integral” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung indeks [O_K : Z[α]] dari perbandingan diskriminan.
+- **Cakupan:** Hubungan d(Z[α]) = [O_K : Z[α]]^2 · d_K.
+- **Kedalaman:** Indeks dihitung dari akar kuadrat rasio diskriminan Z[α] terhadap diskriminan medan.
+- **Istilah dan definisi:** Indeks [O_K : Z[α]] adalah banyaknya kelas dalam O_K / Z[α] sebagai grup abelian.
+- **Notasi:** Notasi d(Z[α]) untuk diskriminan gelanggang Z[α].
+- **Persamaan atau metode:** d(Z[α]) = [O_K : Z[α]]^2 · d_K.
+- **Asumsi dan batas:** Rumus indeks memerlukan Z[α] yang memiliki basis bulat dengan rank yang sama dengan O_K.
+- **Contoh penerapan:** Untuk K = Q(√5), Z[√5] memiliki diskriminan 20 dan d_K = 5, sehingga indeksnya 2.
+- **Kesalahan umum:** Kesalahan umum adalah menghitung indeks sebagai selisih diskriminan, padahal rumusnya berbentuk kuadrat rasio.
+- **Keterkaitan:** Contoh Z[√5] yang bukan gelanggang bilangan bulat penuh dibahas pada Bab 5 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Diskriminan dan ramifikasi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan bahwa prima yang membagi d_K adalah prima bercabang dalam medan kuadratik.
+- **Cakupan:** Hubungan bercabang dan diskriminan untuk medan kuadratik.
+- **Kedalaman:** Dengan d_K, prima p bercabang jika p membagi d_K; sebagai contoh, pada Q(√−5) prima 2 dan 5 bercabang, sedangkan pada Q(√5) prima 5 bercabang.
+- **Istilah dan definisi:** Prima bercabang adalah prima p dengan p O_K = P^2 atau pangkat yang lebih tinggi.
+- **Notasi:** Notasi p | d_K untuk p membagi diskriminan.
+- **Persamaan atau metode:** Untuk medan kuadratik, p bercabang jika dan hanya jika p | d_K.
+- **Asumsi dan batas:** Kesetaraan ini berlaku untuk medan kuadratik; pangkat ramifikasi dan kasus medan umum tidak dibahas di sini.
+- **Contoh penerapan:** Untuk Q(√−5), d_K = −20 sehingga 2 dan 5 bercabang; sesuai itu, (5) = (√−5)^2.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 3 bercabang di Q(√−5) karena 3 membagi 6, padahal 3 tidak membagi d_K = −20.
+- **Keterkaitan:** Dekomposisi prima pada Bab 11 buku ini dibandingkan dengan hasil diskriminan ini.
+
+</details>
+
+<details>
+<summary><strong>E. Batas diskriminan dan basis integral</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas perhitungan diskriminan dan basis integral di bab ini.
+- **Cakupan:** Batas: medan kuadratik dibahas lengkap; medan berderajat tinggi hanya dirujuk.
+- **Kedalaman:** Batas dinyatakan sebagai daftar rumus yang diverifikasi dan teorema yang dirujuk.
+- **Istilah dan definisi:** Basis integral adalah basis dari O_K sebagai grup abelian bebas atas Z.
+- **Notasi:** Notasi O_K = Z α1 ⊕ Z α2 untuk basis integral dua elemen.
+- **Persamaan atau metode:** Diskriminan setiap basis integral O_K sama dengan d_K.
+- **Asumsi dan batas:** Pernyataan bahwa setiap basis integral memberi diskriminan yang sama dirujuk dari teori dasar dan tidak dibuktikan.
+- **Contoh penerapan:** Basis {1, (1 + √5)/2} untuk O_K pada Q(√5) memberi diskriminan 5.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap basis dari K memberi diskriminan gelanggang bilangan bulat, padahal basisnya harus integral.
+- **Keterkaitan:** Batas gelanggang bilangan bulat dibahas pada Bab 5 buku ini.
 
 </details>
 
@@ -33563,44 +34938,94 @@
 <details>
 <summary><strong>Bab 13: Perilaku prima rasional dalam ekstensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perilaku prima rasional dalam ekstensi” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Perilaku prima rasional dalam ekstensi” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Perilaku bilangan prima rasional dalam ekstensi medan, dengan pembagian ke ideal terpisah, inert, dan bercabang serta hukum derajat.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Perilaku prima rasional dalam ekstensi” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Capaian bab:** Pembaca dapat menentukan e dan f untuk prima dalam medan kuadratik dan medan kubik sederhana, serta memeriksa hukum Σ e_i f_i = n.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perilaku prima rasional dalam ekstensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hukum timbal balik kuadratik lanjut dan teorema Chebotarev tidak dibuktikan di bab ini.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perilaku prima rasional dalam ekstensi</strong></summary>
+<summary><strong>A. Hukum derajat pembagian prima</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Perilaku prima rasional dalam ekstensi” dalam Teori Bilangan Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan hukum Σ e_i f_i = [K : Q] untuk dekomposisi prima rasional.
+- **Cakupan:** Indeks ramifikasi e_i dan derajat inersia f_i untuk setiap ideal prima P_i di atas p.
+- **Kedalaman:** Hukum dibaca sebagai penjumlahan kontribusi setiap ideal prima ke pangkat [K : Q].
+- **Istilah dan definisi:** Indeks ramifikasi e adalah pangkat P dalam p O_K. Derajat inersia f adalah [O_K / P : F_p].
+- **Notasi:** Notasi e_i untuk ramifikasi dan f_i untuk derajat inersia pada P_i.
+- **Persamaan atau metode:** Σ_i e_i f_i = [K : Q] untuk setiap prima rasional p.
+- **Asumsi dan batas:** Hukum ini dirujuk untuk medan bilangan dan diperiksa untuk medan kuadratik sebagai contoh.
+- **Contoh penerapan:** Untuk p = 2 di Z[√−5], 2 O_K = P^2 sehingga e = 2 dan f = 1, memenuhi 2 · 1 = 2 = [K : Q].
+- **Kesalahan umum:** Kesalahan umum adalah menjumlahkan e_i tanpa mengalikan f_i, padahal kontribusi setiap ideal adalah hasil kali e dan f.
+- **Keterkaitan:** Ukuran O_K / P sebagai derajat inersia dihubungkan dengan norma ideal pada Bab 11 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perilaku prima rasional dalam ekstensi</strong></summary>
+<summary><strong>B. Prima terpisah, inert, dan bercabang</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perilaku prima rasional dalam ekstensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perilaku prima rasional dalam ekstensi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perilaku prima rasional dalam ekstensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perilaku prima rasional dalam ekstensi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perilaku prima rasional dalam ekstensi” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mengklasifikasikan prima rasional dalam medan kuadratik ke dalam tiga jenis.
+- **Cakupan:** Pemetaan prima p ke jenis: terpisah (dua ideal, e = f = 1), inert (satu ideal, f = 2), dan bercabang (satu ideal, e = 2).
+- **Kedalaman:** Jenis ditentukan dari diskriminan dan dari apakah d_K merupakan residu kuadrat modulo p.
+- **Istilah dan definisi:** Prima terpisah: p O_K = P1 P2; inert: p O_K = P dengan f = 2; bercabang: p O_K = P^2.
+- **Notasi:** Notasi (d_K / p) untuk simbol Kronecker yang menentukan jenis p.
+- **Persamaan atau metode:** Untuk p yang tidak membagi d_K, p terpisah jika (d_K / p) = 1 dan inert jika (d_K / p) = −1.
+- **Asumsi dan batas:** Simbol ini hanya dipakai untuk p yang tidak membagi d_K; prima yang membagi d_K selalu bercabang.
+- **Contoh penerapan:** Untuk Q(i), d_K = −4: p = 3 inert karena (−4 / 3) = −1, sedangkan p = 5 terpisah karena (−4 / 5) = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan simbol Kronecker untuk p yang membagi d_K, padahal prima itu bercabang.
+- **Keterkaitan:** Residu kuadrat modulo bilangan prima dipakai di sini; konstruksi medan hingga prima dibahas pada Buku 22 Bab 3.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perilaku prima rasional dalam ekstensi</strong></summary>
+<summary><strong>C. Contoh terpisah dan inert pada Q(√−5)</strong></summary>
 
-**Brief:** Uji “Perilaku prima rasional dalam ekstensi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menentukan jenis beberapa prima dalam Q(√−5) dengan memeriksa apakah −5 merupakan residu kuadrat modulo p.
+- **Cakupan:** Prima 3, 7, dan 11 pada Q(√−5).
+- **Kedalaman:** Untuk p yang tidak membagi 20, p terpisah jika −5 adalah residu kuadrat modulo p, dan inert jika tidak.
+- **Istilah dan definisi:** Residu kuadrat modulo p adalah bilangan a yang memiliki akar kuadrat modulo p, yaitu x^2 ≡ a (mod p) mempunyai solusi.
+- **Notasi:** Notasi (−5 / p) untuk simbol Legendre −5 terhadap p.
+- **Persamaan atau metode:** (−5 / 3) = 1 sehingga 3 terpisah; (−5 / 7) = 1 sehingga 7 terpisah; (−5 / 11) = −1 sehingga 11 inert.
+- **Asumsi dan batas:** Pemeriksaan ini memakai d_K = −20 dan hanya berlaku untuk prima yang tidak membagi 20.
+- **Contoh penerapan:** Hasil ini konsisten dengan (3) = p_3 p_3′ yang dihitung pada Bab 10 buku ini.
+- **Kesalahan umum:** Kesalahan umum adalah memakai −5 mod p tanpa mereduksinya terlebih dahulu, sehingga residu yang benar terlewat.
+- **Keterkaitan:** Faktorisasi (3) = p_3 p_3′ dibahas pada Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Prima dalam medan kubik sederhana</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan pola dekomposisi prima pada medan kubik Q(α) dengan α = 2^(1/3), untuk prima p = 2 dan p = 3.
+- **Cakupan:** Ramifikasi 2 dan 3 pada Q(α) dengan polinomial x^3 − 2.
+- **Kedalaman:** Kriteria Eisenstein pada p = 2 menunjukkan bahwa 2 bercabang sepenuhnya di Q(α).
+- **Istilah dan definisi:** Prima bercabang sepenuhnya adalah prima dengan p O_K = P^n untuk n sama dengan derajat medan.
+- **Notasi:** Notasi d_K = −108 untuk diskriminan Q(α).
+- **Persamaan atau metode:** x^3 − 2 memenuhi kriteria Eisenstein pada p = 2 sehingga 2 O_K = P^3 dengan N(P) = 2.
+- **Asumsi dan batas:** Pembahasan memakai α real; medan Q(α) tidak memuat seluruh akar kubik kompleks dari 2 sehingga pola ini tidak sama dengan medan pemisah.
+- **Contoh penerapan:** Karena 2 membagi diskriminan −108 dan kriteria Eisenstein berlaku, 2 bercabang sepenuhnya di Q(α).
+- **Kesalahan umum:** Kesalahan umum adalah menganggap prima yang membagi diskriminan selalu terpisah menjadi tiga ideal, padahal ramifikasi dapat menyatukannya.
+- **Keterkaitan:** Kriteria Eisenstein dibahas pada Buku 13 Bab 10.
+
+</details>
+
+<details>
+<summary><strong>E. Batas hukum prima rasional</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyatakan batas hukum dekomposisi prima pada bab ini.
+- **Cakupan:** Batas: medan kuadratik dan medan kubik contoh; medan Galois umum dan teorema Chebotarev dirujuk.
+- **Kedalaman:** Batas dinyatakan sebagai daftar: hukum derajat diperiksa untuk contoh, dan hukum umum dirujuk.
+- **Istilah dan definisi:** Ekstensi Galois adalah ekstensi yang normal dan separabel; hubungan prima dalam ekstensi Galois dibahas tanpa pembuktian penuh.
+- **Notasi:** Notasi Gal(K/Q) untuk grup Galois ekstensi K/Q.
+- **Persamaan atau metode:** Untuk ekstensi Galois K/Q, semua ideal prima di atas p memiliki indeks ramifikasi dan derajat inersia yang sama.
+- **Asumsi dan batas:** Kesamaan e dan f hanya berlaku untuk ekstensi Galois; medan kubik Q(∛2) bukan ekstensi Galois atas Q.
+- **Contoh penerapan:** Q(√−5) adalah Galois atas Q dengan grup Z/2; prima 3 terpisah menjadi dua ideal dengan e = f = 1.
+- **Kesalahan umum:** Kesalahan umum adalah menerapkan kesamaan e dan f untuk semua prima pada medan kubik non-Galois.
+- **Keterkaitan:** Grup Galois dan ekstensi normal dibahas pada Buku 10 Bab 5 dan Buku 14 Bab 9.
 
 </details>
 
@@ -33609,44 +35034,111 @@
 <details>
 <summary><strong>Bab 14: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Grup kelas dan ukuran kegagalan prinsipal” sebagai keterampilan terukur: pembaca harus memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup kelas dan ukuran kegagalan prinsipal” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Fokus bab:** Grup kelas ideal sebagai ukuran seberapa jauh gelanggang bilangan bulat dari memiliki faktorisasi unik.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa aksioma grup atau kriteria struktur yang mendasari “Grup kelas dan ukuran kegagalan prinsipal” dan menyebutkan syarat grup hingga bila memakai hitungan orde.
+**Capaian bab:** Pembaca dapat menentukan kelas ideal dari ideal non-utama, menghitung jumlah kelas untuk Q(√−5), dan menjelaskan hubungannya dengan faktorisasi unik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Grup kelas dan ukuran kegagalan prinsipal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Rumus analitik untuk jumlah kelas dan algoritma komputasi grup kelas umum tidak dibahas; hanya kasus sederhana dengan batas Minkowski.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
+<summary><strong>A. Ideal utama dan kelas ideal</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Grup kelas dan ukuran kegagalan prinsipal” dalam Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat mendefinisikan kelas ideal sebagai ideal modulo ideal utama.
+- **Cakupan:** Relasi I ~ J jika ada α tak nol dengan I = (α) J.
+- **Kedalaman:** Kelas dibentuk dengan membagi grup ideal pecahan oleh subgrup ideal pecahan utama.
+- **Istilah dan definisi:** Grup kelas Cl(K) adalah grup ideal pecahan modulo ideal pecahan utama. Kelas ideal adalah elemen dalam grup itu.
+- **Notasi:** Notasi Cl(K) untuk grup kelas, dan [I] untuk kelas ideal I.
+- **Persamaan atau metode:** [I] = [J] jika dan hanya jika I = (α) J untuk suatu α tak nol di K.
+- **Asumsi dan batas:** Grup kelas bergantung pada gelanggang bilangan bulat K; pengertian ideal utama berbeda dari ideal bulat.
+- **Contoh penerapan:** Kelas ideal (2) sama dengan kelas trivial karena (2) adalah ideal utama.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap setiap ideal dalam gelanggang bilangan bulat utama, padahal ada ideal yang tidak utama.
+- **Keterkaitan:** Ideal utama dibandingkan dengan ideal pecahan pada Bab 10 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
+<summary><strong>B. Jumlah kelas h</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Grup kelas dan ukuran kegagalan prinsipal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Grup kelas dan ukuran kegagalan prinsipal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Grup kelas dan ukuran kegagalan prinsipal” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan h = |Cl(K)| dan menghubungkannya dengan faktorisasi unik.
+- **Cakupan:** h = 1 jika dan hanya jika O_K adalah domain ideal utama, yang juga berarti domain faktorisasi unik.
+- **Kedalaman:** Jumlah kelas dibaca sebagai banyaknya kelas, sehingga h = 1 berarti setiap ideal bulat utama.
+- **Istilah dan definisi:** Jumlah kelas h_K adalah orde grup kelas Cl(K). Ia berhingga untuk medan bilangan.
+- **Notasi:** Notasi h_K untuk jumlah kelas medan K.
+- **Persamaan atau metode:** h_K = 1 jika dan hanya jika O_K adalah domain ideal utama; dalam kasus ini O_K juga domain faktorisasi unik.
+- **Asumsi dan batas:** Pernyataan finitas h dirujuk; pembuktiannya tidak diberikan di bab ini.
+- **Contoh penerapan:** Untuk Q(i), Q(√2), dan Q(√−3), h = 1; untuk Q(√−5), h = 2.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan h = 1 untuk semua medan kuadratik kecil, padahal Q(√−5) memiliki h = 2.
+- **Keterkaitan:** Contoh domain faktorisasi unik dan non-unik dibahas pada Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
+<summary><strong>C. Ideal non-utama pada Z[√−5]</strong></summary>
 
-**Brief:** Uji “Grup kelas dan ukuran kegagalan prinsipal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat membuktikan bahwa p_2 bukan ideal utama dalam Z[√−5].
+- **Cakupan:** Argumen norma: jika p_2 = (α), maka N(α) = 2, tetapi a^2 + 5b^2 = 2 tidak memiliki solusi bulat.
+- **Kedalaman:** Norma ideal N(p_2) = 2 dan nilai mutlak norma elemen N(α) harus sama jika p_2 = (α).
+- **Istilah dan definisi:** Ideal utama adalah ideal yang dibangkitkan oleh satu elemen.
+- **Notasi:** Notasi p_2 untuk ideal (2, 1 + √−5).
+- **Persamaan atau metode:** Jika p_2 = (α), maka |N(α)| = N(p_2) = 2, tetapi a^2 + 5 b^2 ≠ 2 untuk semua bilangan bulat a dan b.
+- **Asumsi dan batas:** Argumen ini memakai N((α)) = |N(α)| dari Bab 11 buku ini dan fakta bahwa unit gelanggang hanya ±1.
+- **Contoh penerapan:** Karena p_2 bukan utama, kelas [p_2] tidak trivial sehingga Cl(Q(√−5)) memiliki elemen tak trivial.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap ideal yang dibangkitkan oleh dua elemen selalu utama, padahal ideal dua generator dapat tetap non-utama.
+- **Keterkaitan:** Peran p_2 dalam faktorisasi ideal dibahas pada Bab 10 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Batas Minkowski untuk Q(√−5)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menghitung batas Minkowski untuk Q(√−5) dan menyimpulkan bahwa setiap kelas memuat ideal bernorma kecil.
+- **Cakupan:** Batas M_K = (n!/n^n)(4/π)^(r_2) √|d_K| dengan n = 2, r_2 = 1, dan d_K = −20.
+- **Kedalaman:** Hitungan menghasilkan M_K sekitar 2,85, sehingga cukup memeriksa ideal bernorma tidak lebih dari 2.
+- **Istilah dan definisi:** Batas Minkowski adalah batas atas norma ideal bulat yang harus diperiksa untuk mencakup semua kelas.
+- **Notasi:** Notasi M_K untuk batas Minkowski dan r_2 untuk jumlah pasangan bilangan kompleks konjugat.
+- **Persamaan atau metode:** M_K = (2/4)(4/π)√20 ≈ 2,85.
+- **Asumsi dan batas:** Batas ini adalah rumusan standar dan pembuktiannya dirujuk; ia hanya memberi batas atas norma.
+- **Contoh penerapan:** Karena M_K < 3, setiap kelas memuat ideal bulat bernorma 1 atau 2; norma 2 hanya dicapai oleh p_2, yang tidak utama.
+- **Kesalahan umum:** Kesalahan umum adalah memakai batas Minkowski tanpa mengambil nilai mutlak d_K, sehingga akar kuadratnya tidak terdefinisi.
+- **Keterkaitan:** Diskriminan d_K dihitung pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Kelas ideal Q(√−5) berorde dua</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menyimpulkan bahwa Cl(Q(√−5)) berorde 2 dari batas Minkowski dan argumen norma.
+- **Cakupan:** Setiap kelas diwakili oleh ideal bernorma 1 atau 2, dan norma 2 hanya oleh p_2.
+- **Kedalaman:** Karena p_2 tidak utama, kelas [p_2] tidak trivial; karena (p_2)^2 = (2) utama, kelas itu berorde dua.
+- **Istilah dan definisi:** Orde elemen grup kelas adalah bilangan bulat positif terkecil m dengan [I]^m = 1.
+- **Notasi:** Notasi [p_2]^2 = [1] untuk kesamaan kelas kuadrat.
+- **Persamaan atau metode:** [p_2]^2 = [(2)] = [1], sehingga orde [p_2] adalah 2 dan h = 2.
+- **Asumsi dan batas:** Kesimpulan h = 2 memerlukan batas Minkowski dan pemeriksaan semua ideal bernorma tidak lebih dari 2.
+- **Contoh penerapan:** Karena [p_2] ≠ [1] dan [p_2]^2 = [1], grup kelas adalah grup siklik berorde 2.
+- **Kesalahan umum:** Kesalahan umum adalah menyimpulkan orde grup kelas dari satu contoh ideal saja, tanpa batas bahwa semua kelas sudah tercakup.
+- **Keterkaitan:** Konsekuensi kelas dua untuk faktorisasi 6 dibahas pada Bab 9 buku ini.
+
+</details>
+
+<details>
+<summary><strong>F. Batas grup kelas dan rumus analitik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat menjelaskan batas teori grup kelas dan menghubungkannya dengan kegagalan faktorisasi unik.
+- **Cakupan:** Hubungan h dan faktorisasi unik, serta batas rumus analitik dan algoritma umum.
+- **Kedalaman:** Batas dinyatakan sebagai daftar: argumen Minkowski lengkap, rumus analitik, dan algoritma komputasi tidak dibahas.
+- **Istilah dan definisi:** Rumus analitik untuk h menghubungkan jumlah kelas dengan nilai residu fungsi zeta medan bilangan.
+- **Notasi:** Notasi L(s, χ) untuk fungsi L yang dipakai pada rumus analitik.
+- **Persamaan atau metode:** Rumus analitik menghubungkan h dengan residu fungsi zeta; detailnya dirujuk dan tidak diturunkan.
+- **Asumsi dan batas:** Rumus analitik tidak diturunkan di bab ini dan hanya disebut sebagai batas.
+- **Contoh penerapan:** Untuk Q(√−5), grup kelas dihitung berorde dua dengan argumen norma, tanpa rumus analitik.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap grup kelas selalu kecil untuk medan kuadratik kecil, sehingga tidak perlu diperiksa.
+- **Keterkaitan:** Perbandingan kelas ideal dan faktorisasi unik dibahas pada Bab 15 buku ini.
 
 </details>
 
@@ -33655,44 +35147,94 @@
 <details>
 <summary><strong>Bab 15: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh hitungan, asumsi, dan sintesis aritmetika” sebagai keterampilan terukur: pembaca harus menjelaskan konsep “Contoh hitungan, asumsi, dan sintesis aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Fokus bab:** Contoh hitungan terpadu di Z[√−5] dan Z[i] yang menggabungkan norma, ideal, diskriminan, dan grup kelas, dengan asumsi yang dinyatakan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan konsep “Contoh hitungan, asumsi, dan sintesis aritmetika”, memilih definisi atau metode yang relevan, dan memeriksa hipotesis serta hasil pada contoh baru.
+**Capaian bab:** Pembaca dapat menyusun analisis aritmetika lengkap untuk medan kuadratik kecil, dan menyatakan asumsi serta batas setiap kesimpulan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh hitungan, asumsi, dan sintesis aritmetika” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada medan bilangan dan faktorisasi ideal di bawah hipotesis yang dinyatakan; teori medan kelas dan hasil analitik distribusi prima tidak dibahas. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Medan berderajat tinggi, teorema kelas umum, dan sintesis lintas medan tidak dibahas; hanya medan kuadratik kecil.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
+<summary><strong>A. Contoh hitungan terpadu di Z[√−5]</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Contoh hitungan, asumsi, dan sintesis aritmetika” pada Teori Bilangan Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyusun langkah hitungan terpadu untuk menemukan faktorisasi dan kegagalan keunikan di Z[√−5].
+- **Cakupan:** Norma, irreduksibilitas, ideal, dan kelas dalam satu contoh.
+- **Kedalaman:** Langkah disusun berurutan: menghitung norma, memeriksa elemen dengan norma kecil, lalu menghitung ideal.
+- **Istilah dan definisi:** Analisis aritmetika terpadu adalah pemeriksaan langkah demi langkah dari norma ke faktorisasi ideal dan kelas.
+- **Notasi:** Notasi 21 = (4 + √−5)(4 − √−5) untuk faktorisasi lain di Z[√−5].
+- **Persamaan atau metode:** 21 = 3 · 7 = (4 + √−5)(4 − √−5), dan kedua faktorisasi memakai elemen irreduksibel.
+- **Asumsi dan batas:** Irreduksibilitas 4 ± √−5 dibuktikan dengan norma 21 = 3 · 7 dan tidak adanya norma 3 atau 7 dari a^2 + 5b^2.
+- **Contoh penerapan:** Karena norma 4 + √−5 adalah 21 dan tidak ada elemen dengan norma 3 atau 7, 4 + √−5 irreduksibel.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap faktorisasi 21 = 3 · 7 satu-satunya di Z[√−5], padahal (4 + √−5)(4 − √−5) juga memberi faktorisasi irreduksibel lain.
+- **Keterkaitan:** Kegagalan keunikan dijelaskan lagi pada Bab 9 buku ini.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
+<summary><strong>B. Contoh terpadu di Z[i]</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh hitungan, asumsi, dan sintesis aritmetika” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh hitungan, asumsi, dan sintesis aritmetika”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh hitungan, asumsi, dan sintesis aritmetika” dalam Teori Bilangan Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat menyusun langkah hitungan serupa di Z[i] dan membandingkan hasilnya dengan Z[√−5].
+- **Cakupan:** Faktorisasi 5, 2, dan 3 di Z[i], serta klaim faktorisasi unik.
+- **Kedalaman:** Langkah sama: norma, prima Gaussian, lalu pemeriksaan keunikan sampai unit.
+- **Istilah dan definisi:** Prima Gaussian adalah elemen prima dalam Z[i].
+- **Notasi:** Notasi (2 + i) dan (2 − i) untuk faktor prima Gaussian dari 5.
+- **Persamaan atau metode:** 25 = N(5) = N(2 + i) N(2 − i) = 5 · 5, dan 5 = (2 + i)(2 − i).
+- **Asumsi dan batas:** Keunikan dipakai karena Z[i] adalah domain Euclid; hasil ini tidak dipindahkan ke Z[√−5].
+- **Contoh penerapan:** Faktorisasi 5 = (2 + i)(2 − i) unik sampai unit dan urutan, berbeda dengan 6 di Z[√−5].
+- **Kesalahan umum:** Kesalahan umum adalah menganggap hasil keunikan di Z[i] berlaku untuk setiap medan kuadratik imajiner.
+- **Keterkaitan:** Faktorisasi di Z[i] dibahas lebih rinci pada Bab 8 buku ini.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
+<summary><strong>C. Diskriminan dan dekomposisi sebagai pemeriksaan</strong></summary>
 
-**Brief:** Uji “Contoh hitungan, asumsi, dan sintesis aritmetika” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Pembaca dapat memakai diskriminan untuk mengecek ramifikasi pada contoh hitungan.
+- **Cakupan:** Prima yang membagi d_K dan hasil dekomposisi (2) dan (5).
+- **Kedalaman:** Diskriminan −20 dibagi oleh 2 dan 5, sehingga kedua prima itu bercabang.
+- **Istilah dan definisi:** Pemeriksaan silang adalah membandingkan dua cara menghitung hal yang sama, misalnya diskriminan dan dekomposisi ideal.
+- **Notasi:** Notasi d_K = −20 untuk diskriminan Z[√−5].
+- **Persamaan atau metode:** Jika p | d_K, maka p O_K = P^2 untuk suatu ideal prima P pada medan kuadratik.
+- **Asumsi dan batas:** Pemeriksaan silang ini memakai teorema yang dirujuk pada Bab 12 dan Bab 13 buku ini, bukan bukti baru.
+- **Contoh penerapan:** Untuk 5, (5) = (√−5)^2 dan 5 | −20, sehingga pemeriksaan konsisten dengan dekomposisi ramifikasi.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap 5 terpisah karena 5 = 2^2 + 1^2 di Z[i], padahal hal itu tidak berlaku di Z[√−5].
+- **Keterkaitan:** Diskriminan medan dan ramifikasi dibahas pada Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>D. Asumsi yang dipakai dalam analisis aritmetika</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat mendaftar asumsi yang dipakai dalam analisis aritmetika bab ini dan menyatakan mengapa setiap asumsi diperlukan.
+- **Cakupan:** Asumsi: medan kuadratik, gelanggang bilangan bulat, sifat Dedekind, dan batas Minkowski.
+- **Kedalaman:** Setiap asumsi dinyatakan sebagai syarat eksplisit, lalu diperiksa pada contoh.
+- **Istilah dan definisi:** Asumsi aritmetika adalah syarat yang diterima tanpa bukti di bab ini agar hasil dapat diverifikasi.
+- **Notasi:** Notasi K untuk medan kuadratik yang dipakai pada seluruh contoh bab ini.
+- **Persamaan atau metode:** Kesimpulan h = 2 bergantung pada batas Minkowski dan perhitungan norma; jika salah satunya gagal, kesimpulan itu tidak berlaku.
+- **Asumsi dan batas:** Bab ini tidak membuktikan ulang bahwa O_K adalah domain Dedekind; asumsi itu dipakai dari teori yang dirujuk.
+- **Contoh penerapan:** Untuk Q(i), h = 1 mengikuti dari sifat Euclid; untuk Q(√−5), h = 2 mengikuti dari argumen norma dan batas Minkowski.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap kesimpulan h = 2 berlaku tanpa mengecek bahwa batas Minkowski dihitung dengan d_K yang benar.
+- **Keterkaitan:** Batas Minkowski dan diskriminan dibahas pada Bab 14 dan Bab 12 buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Sintesis aritmetika dan jembatan ke geometri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Pembaca dapat merangkum hubungan antara norma, ideal prima, faktorisasi, dan kelas, serta menjelaskan analoginya dengan geometri Buku 23.
+- **Cakupan:** Ringkasan rantai: gelanggang bilangan bulat, ideal, norma, prima, dan grup kelas, dengan analogi ke Buku 23.
+- **Kedalaman:** Sintesis disusun sebagai rangkaian pertanyaan: apakah faktorisasi unik, jika tidak apa penyebabnya, dan bagaimana grup kelas menjelaskannya.
+- **Istilah dan definisi:** Analogi geometri-aritmetika menyamakan titik pada himpunan aljabar dengan ideal prima dalam gelanggang bilangan bulat.
+- **Notasi:** Notasi Spec(O_K) untuk himpunan ideal prima dalam O_K.
+- **Persamaan atau metode:** O_K adalah domain faktorisasi unik jika dan hanya jika h_K = 1; untuk Z[√−5], h = 2 sehingga faktorisasi unik gagal.
+- **Asumsi dan batas:** Analogi ini bersifat pedagogis; korespondensi formal dengan himpunan aljabar memerlukan syarat yang dibahas di Buku 23 Bab 15 dan Buku 16.
+- **Contoh penerapan:** Pada Z[√−5], p_2 berfungsi sebagai ideal prima yang tidak utama, sejalan dengan pembahasan kelas ideal pada Bab 14 buku ini.
+- **Kesalahan umum:** Kesalahan umum adalah menganggap analogi geometri-aritmetika sebagai kesetaraan formal tanpa syarat yang dinyatakan.
+- **Keterkaitan:** Analogi ke geometri afin dinyatakan pada Buku 23 Bab 15 sebagai jembatan.
 
 </details>
 
