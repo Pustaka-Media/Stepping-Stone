@@ -2711,7 +2711,7 @@
 - **Tujuan:** Pembaca dapat menyelesaikan |f(x)| < g(x) dengan syarat g(x) > 0 dan memeriksa irisan kedua kasus.
 - **Cakupan:** |x − 1| < x + 1 menghasilkan x > 0 atau (0, ∞); pemeriksaan x = 1 menghasilkan 0 < 2 benar; x = 0 menghasilkan 1 < 1 yang salah.
 - **Kedalaman:** Dua kasus pertidaksamaan linear dengan syarat tambahan dari ruas kanan, lalu irisan hasilnya.
-- **Istilah dan definisi:** Syarat ruas kanan positif adalah syarat c > 0 agar |x| < c atau |x| > c memiliki interval solusi yang tidak kosong.
+- **Istilah dan definisi:** Syarat g(x) > 0 adalah syarat perlu agar |f(x)| < g(x) memiliki solusi, sebab |f(x)| ≥ 0 untuk setiap x.
 - **Notasi:** Syarat g(x) > 0 ditulis sebelum kasus, dan hasil akhir ditulis sebagai interval.
 - **Persamaan atau metode:** |f| < g ⇔ g > 0 dan −g < f < g.
 - **Asumsi dan batas:** Ruas kiri berupa nilai mutlak tunggal. Kasus dua nilai mutlak tidak dibahas.
@@ -6781,10 +6781,10 @@
 </details>
 
 <details>
-<summary><strong>B. Rank sebagai jumlah pivot</strong></summary>
+<summary><strong>B. Klasifikasi solusi dengan jumlah pivot</strong></summary>
 
 **Brief:**
-- **Tujuan:** Menghitung rank matriks dari bentuk eselonnya dengan menghitung jumlah pivot.
+- **Tujuan:** Memakai jumlah pivot untuk menentukan kelas solusi sistem; definisi rank umum dibahas di Buku 06 Bab 9 A.
 - **Cakupan:** Rank matriks koefisien dan rank matriks augmentasi, serta hubungannya dengan pivot.
 - **Kedalaman:** Penghitungan rank untuk matriks 2×2 dan 2×3 dengan reduksi sederhana.
 - **Istilah dan definisi:** Rank suatu matriks adalah jumlah pivot pada bentuk eselon barisnya.
@@ -11745,7 +11745,7 @@
 
 **Level:** Dasar hingga menengah
 
-**Posisi dalam seri:** Buku kesembilan cabang Aljabar. Buku ini memberi penjelasan formal bilangan kompleks yang dirujuk oleh Buku 02 Bab 7 (solusi kompleks persamaan kuadrat) dan Buku 03 Bab 10 (faktorisasi atas bilangan kompleks). Buku 08 Bab 14 membahas nilai eigen atas medan kompleks dan bergantung pada buku ini.
+**Posisi dalam seri:** Buku kesembilan cabang Aljabar. Buku ini memberi penjelasan formal bilangan kompleks yang dirujuk oleh Buku 02 Bab 7 (solusi kompleks persamaan kuadrat) dan Buku 03 Bab 10 (faktorisasi atas bilangan kompleks). Buku 08 Bab 14 membahas nilai eigen atas medan kompleks dan bergantung pada buku ini. Buku ini fondasi rujukan, bukan kelanjutan linier dari Buku 08. Level Dasar hingga menengah menyatakan tingkat materi, bukan urutan sesudah Buku 08.
 
 **Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen. Polinomial dan akar dari Buku 03 (terutama Bab 1 sampai Bab 4, serta Bab 8 sampai Bab 10 untuk Bab 1, Bab 11, dan Bab 12) sangat membantu.
 
@@ -13205,7 +13205,6 @@
 
 ---
 
-
 <details>
 <summary><strong>Buku 10: Teori Galois: Simetri Akar dan Keterpecahan Persamaan</strong></summary>
 
@@ -13213,11 +13212,11 @@
 
 **Level:** Lanjut
 
-**Posisi dalam seri:** Buku kesepuluh cabang Aljabar. Buku ini menggabungkan polinomial dari Buku 03, teori grup dari Buku 11, dan teori lapangan dari Buku 14. Buku 17 membahas aksi grup lanjutan yang tidak diperlukan di sini.
+**Posisi dalam seri:** Buku kesepuluh cabang Aljabar. Buku ini menggabungkan polinomial dari Buku 03, teori grup dari Buku 11, dan teori lapangan dari Buku 14. Buku 17 membahas aksi grup lanjutan yang tidak diperlukan di sini. Nomor katalog bukan urutan baca dan bukan urutan produksi: Buku 10 dibaca dan diproduksi setelah penguasaan Buku 11 untuk teori grup dan Buku 14 untuk lapangan, ekstensi, derajat, polinomial minimal, normalitas, dan separabilitas. Bab 1 hanya memberi orientasi masalah klasik, bukan pengganti Buku 11 atau Buku 14.
 
 **Prasyarat:** Buku 03 (polinomial, akar, dan faktorisasi), Buku 11 (grup, subgrup, homomorfisme, dan koset), dan Buku 14 (lapangan, ekstensi, derajat, polinomial minimal, normalitas, dan separabilitas). Bagian awal Bab 1 hanya memberi orientasi bagi pembaca yang belum menguasai teori tersebut.
 
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 memberi masalah dan bahasa ekstensi. Bab 4 sampai Bab 9 membangun grup Galois dan korespondensi. Bab 10 sampai Bab 12 memakai teori untuk kuadrat, kubik, dan solvabilitas. Bab 13 sampai Bab 15 membahas grup solvabel dan batas rumus radikal.
+**Jalur inti dan pengayaan:** Urutan prasyarat: Buku 11 dan Buku 14 dibaca sebelum seluruh jalur inti Buku 10. Bab 1 sampai Bab 3 memberi masalah dan bahasa ekstensi. Bab 4 sampai Bab 9 membangun grup Galois dan korespondensi. Bab 10 sampai Bab 12 memakai teori untuk kuadrat, kubik, dan solvabilitas. Bab 13 sampai Bab 15 membahas grup solvabel dan batas rumus radikal.
 
 **Tujuan buku:** Menjelaskan hubungan antara simetri akar, ekstensi lapangan, dan keterpecahan polinomial oleh radikal.
 
@@ -19077,11 +19076,15 @@
 <details>
 <summary><strong>Buku 14: Teori Lapangan dan Ekstensi: Derajat, Akar, dan Konstruksi</strong></summary>
 
-**Fokus:** Teori Lapangan dan Ekstensi — Lapangan, karakteristik, ekstensi sebagai ruang vektor, derajat, hukum menara, polinomial minimal, ekstensi aljabar/transendental, medan pemisah, normal/separabel, medan berhingga, dan konstruksi geometri.
+**Fokus:** Arah buku: membangun lapangan dan ekstensi dari ruang vektor dan polinomial, lalu memakai derajat, polinomial minimal, dan normalitas untuk menentukan kapan akar dan lapangan pemisah dapat dicapai.
 
 **Level:** Lanjut
 
+**Posisi dalam seri:** Buku keempat belas cabang Aljabar. Prasyarat langsung bagi Buku 10 (Teori Galois) dan Buku 13 Bab 1 (sublapangan dan contoh medan), serta rujukan Buku 24 untuk ekstensi bilangan. Nomor katalog 14 tidak berarti dibaca setelah Buku 10: Buku 10 bergantung padanya, sehingga Buku 14 dibaca lebih dulu.
+
 **Prasyarat:** Polinomial dan faktorisasi dasar dari Buku 03; dasar gelanggang dari Buku 12 membantu tetapi istilah lapangan dan ekstensi diperkenalkan dari definisi.
+
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (lapangan, ekstensi, derajat, polinomial minimal, lapangan pemisah, normalitas, dan separabilitas). Pengayaan: Bab 10 sampai Bab 15 (medan berhingga, siklotomik, konstruksi geometri, dan inseparabilitas), kecuali bila Buku 10 atau Buku 24 memerlukan bab tertentu dari rentang itu.
 
 **Tujuan buku:** Memberi alat untuk membangun dan membandingkan ekstensi lapangan melalui derajat dan polinomial minimal.
 
@@ -20540,11 +20543,15 @@
 <details>
 <summary><strong>Buku 15: Modul atas Gelanggang: Generator, Relasi, dan Struktur</strong></summary>
 
-**Fokus:** Modul atas Gelanggang — Modul kiri/kanan, submodul, modul siklik/bebas/hasil bagi, homomorfisme, jumlah langsung, generator-relasi, modul sederhana, modul atas PID, torsi, dan pengantar produk tensor.
+**Fokus:** Arah buku: memperluas intuisi ruang vektor ke modul atas gelanggang, tempat basis dan dimensi dapat gagal; pembaca belajar membaca struktur modul lewat generator, relasi, dan homomorfisme.
 
 **Level:** Lanjut
 
+**Posisi dalam seri:** Buku kelima belas cabang Aljabar. Menjembatani ruang vektor (Buku 07) dan grup/gelanggang (Buku 12) menuju modul. Dipakai langsung oleh Buku 16 (modul terlokalisasi) dan Buku 18 (produk tensor, dirujuk dari Bab 14).
+
 **Prasyarat:** Buku 12 untuk gelanggang/ideal; Buku 07 membantu intuisi ruang vektor, tetapi modul bukan ruang vektor kecuali skalar berasal dari medan.
+
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (definisi modul, submodul, modul siklik, basis, modul hasil bagi, homomorfisme, jumlah langsung, dan relasi). Pengayaan: Bab 10 sampai Bab 15, dengan Bab 11 sampai Bab 12 sebagai jembatan ke modul atas PID dan Bab 13 sampai Bab 14 sebagai jembatan ke Buku 16 dan Buku 18.
 
 **Tujuan buku:** Memperluas intuisi ruang vektor ke modul yang skalar-skalarnya berasal dari gelanggang.
 
@@ -22003,11 +22010,15 @@
 <details>
 <summary><strong>Buku 16: Aljabar Komutatif: Ideal, Lokalisasi, dan Struktur Lokal</strong></summary>
 
-**Fokus:** Aljabar Komutatif — Gelanggang komutatif, spektrum prima, radikal, lokalisasi, gelanggang lokal, modul terlokalisasi, kondisi Noetherian, teorema basis Hilbert, dimensi Krull pengantar, integralitas, normalitas, dan contoh ideal polinomial.
+**Fokus:** Arah buku: menerjemahkan geometri himpunan solusi polinomial ke aljabar ideal, lalu mempelajari struktur lokal lewat lokalisasi, kondisi Noetherian, dan integralitas.
 
 **Level:** Lanjut
 
+**Posisi dalam seri:** Buku keenam belas cabang Aljabar. Dibangun di atas Buku 12 (ideal), Buku 13 (domain integral), dan Buku 15 (modul pada Bab 8). Dipakai sebagai landasan Buku 23 (geometri aljabar) dan Buku 24 (bilangan aljabar).
+
 **Prasyarat:** Buku 12 untuk gelanggang dan ideal; Buku 13 untuk domain integral dan faktorisasi; dasar modul dari Buku 15 diperlukan pada bab modul terlokalisasi.
+
+**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (ideal prima dan maksimal, spektrum, radikal, lokalisasi, gelanggang lokal, dan kondisi Noetherian). Pengayaan: Bab 10 sampai Bab 13 (teorema basis Hilbert, dimensi Krull, integralitas, dan normalitas), serta Bab 14 sampai Bab 15 untuk contoh dan sintesis.
 
 **Tujuan buku:** Menggunakan ideal, lokalisasi, dan kondisi rantai untuk menganalisis gelanggang komutatif.
 
@@ -22132,7 +22143,7 @@
 - **Cakupan:** Syarat ideal sejati, sifat hasil kali, dan pengujian pada ideal utama dari elemen prima atau irreduksibel.
 - **Kedalaman:** Pembaca menurunkan bahwa dalam ℤ, ideal (p) prima untuk setiap bilangan prima p dan bahwa (0) juga prima karena ℤ adalah domain.
 - **Istilah dan definisi:** Ideal P ⊊ R disebut prima jika ab ∈ P menyiratkan a ∈ P atau b ∈ P untuk setiap a, b di R.
-- **Notasi:** P ⊊ R menyatakan bahwa P adalah ideal sejati, dan P ⊲ R menyatakan bahwa P adalah ideal prima.
+- **Notasi:** P ⊊ R menyatakan bahwa P adalah ideal sejati dari R. Kata prima ditulis penuh; tidak ada simbol khusus untuk ideal prima.
 - **Persamaan atau metode:** Ambil a, b dengan ab di P, lalu periksa apakah a atau b pasti berada di P; cari kontra contoh bila tidak.
 - **Asumsi dan batas:** Ideal R sendiri tidak prima menurut definisi ini, karena syarat ketidaksamaan dengan R ditetapkan secara eksplisit.
 - **Contoh penerapan:** Ideal (x) di ℤ[x] adalah prima karena ℤ[x]/(x) ≅ ℤ adalah domain integral.
@@ -22149,7 +22160,7 @@
 - **Cakupan:** Ideal sejati terbesar, korespondensi dengan ideal R/M yang merupakan medan, dan sifat keberadaan ideal maksimal yang memuat ideal sejati.
 - **Kedalaman:** Pembaca memeriksa bahwa dalam ℤ ideal (p) maksimal untuk setiap bilangan prima p, sedangkan (0) tidak maksimal.
 - **Istilah dan definisi:** Ideal M ⊊ R disebut maksimal jika tidak ada ideal J dengan M ⊊ J ⊊ R.
-- **Notasi:** M ⊲⊲ R menyatakan bahwa M adalah ideal maksimal dari R.
+- **Notasi:** M ⊊ R menyatakan bahwa M adalah ideal sejati dari R. Kata maksimal ditulis penuh; tidak ada simbol khusus untuk ideal maksimal.
 - **Persamaan atau metode:** Cari ideal J dengan M ⊊ J ⊊ R; jika tidak ada, M maksimal. Untuk gelanggang hasil bagi, periksa apakah R/M tidak memiliki ideal sejati selain nol.
 - **Asumsi dan batas:** Keberadaan ideal maksimal yang memuat ideal sejati memerlukan lema Zorn; pembahasan buku ini hanya memakai kasus yang dapat dihitung langsung.
 - **Contoh penerapan:** Di ℚ[x], ideal (x² + 1) maksimal karena x² + 1 irreduksibel atas ℚ, sehingga hasil bagi ℚ[x]/(x² + 1) adalah medan.
@@ -22184,7 +22195,7 @@
 - **Kedalaman:** Pembaca menunjukkan bahwa K[x] adalah domain ideal utama sehingga (f) prima jika dan hanya jika f irreduksibel atau nol.
 - **Istilah dan definisi:** Polinomial f di K[x] disebut irreduksibel jika f tidak konstanta dan tidak dapat ditulis sebagai hasil kali dua polinomial berderajat lebih kecil.
 - **Notasi:** K[x] menyatakan gelanggang polinomial atas medan K, dan (f) menyatakan ideal utama yang dibangkitkan oleh f.
-- **Persamaan atau metode:** Faktorkan f menjadi polinomial irreduksibel, lalu periksa apakah (f) prima atau maksimal berdasarkan jumlah faktor tak trivial.
+- **Persamaan atau metode:** Faktorkan f atas K. Jika f = 0, (f) = (0) prima tetapi tidak maksimal. Jika f konstanta tak nol, (f) = K[x] bukan prima. Jika f irreduksibel, (f) prima dan maksimal. Jika f hasil kali dua polinomial tak konstan, (f) bukan prima.
 - **Asumsi dan batas:** Hasil ini berlaku atas medan K; di ℤ[x] ideal (2) prima tetapi bukan maksimal, sehingga pola ini tidak langsung berlaku.
 - **Contoh penerapan:** Di ℝ[x], ideal (x² + 1) maksimal karena x² + 1 irreduksibel, sedangkan (x² − 1) bukan prima karena x² − 1 = (x − 1)(x + 1).
 - **Kesalahan umum:** Menyimpulkan bahwa setiap polinomial tanpa akar di ℚ irreduksibel; x⁴ + 4 tidak berakar di ℚ tetapi dapat difaktorkan atas ℚ.
