@@ -16143,63 +16143,117 @@
 <details>
 <summary><strong>Buku 12: Gelanggang dan Ideal: Struktur Penjumlahan serta Perkalian</strong></summary>
 
-**Fokus:** Gelanggang dan Ideal — Gelanggang dengan variasi konvensi yang eksplisit, subgelanggang, unit, ideal kiri/kanan/dua sisi, ideal dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial/matriks, dan pengantar ideal prima/maksimal.
+**Fokus:** Gelanggang dengan konvensi identitas yang eksplisit, subgelanggang, unit, ideal kiri, kanan, dan dua sisi, ideal yang dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial dan matriks, serta pengantar ideal prima dan maksimal.
 
 **Level:** Lanjut
 
-**Prasyarat:** Aritmetika bilangan bulat, operasi himpunan, fungsi, dan dasar pembuktian abstrak.
+**Posisi dalam seri:** Buku keduabelas cabang Aljabar. Buku ini membangun bahasa gelanggang yang dipakai Buku 13 untuk faktorisasi dan Buku 14 untuk medan.
 
-**Tujuan buku:** Membangun bahasa gelanggang dan ideal untuk mempelajari struktur penjumlahan-perkalian yang lebih umum.
+**Prasyarat:** Aritmetika bilangan bulat, operasi himpunan, fungsi, relasi ekuivalensi, dan dasar pembuktian abstrak. Pengetahuan grup dan homomorfisme dari Buku 11 membantu, tetapi bahasa grup hanya diulas ringkas bila diperlukan.
 
-**Cakupan:** Gelanggang dengan variasi konvensi yang eksplisit, subgelanggang, unit, ideal kiri/kanan/dua sisi, ideal dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial/matriks, dan pengantar ideal prima/maksimal.
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 membangun definisi, konvensi, dan contoh dasar. Bab 4 sampai Bab 9 membahas subgelanggang, unit, ideal, dan hasil bagi. Bab 10 sampai Bab 12 membahas homomorfisme, teorema isomorfisme, dan gelanggang polinomial. Bab 13 sampai Bab 15 membahas matriks, ideal prima dan maksimal, serta perbandingan kontra contoh.
 
-**Batas cakupan:** Domain Euclid/UFD diperdalam di Buku 13; lokalisasi, spektrum prima, dan sifat Noetherian diperdalam di Buku 16.
+**Tujuan buku:** Membangun bahasa gelanggang dan ideal untuk mempelajari struktur penjumlahan dan perkalian yang lebih umum.
 
-**Hasil belajar:** Menguji aksioma gelanggang sesuai konvensi yang dinyatakan; mengidentifikasi unit, pembagi nol, elemen nilpoten, dan idempoten; membangun ideal dan gelanggang hasil bagi; menentukan kernel homomorfisme.
+**Cakupan:** Gelanggang dengan konvensi identitas yang eksplisit, subgelanggang, unit, ideal kiri, kanan, dan dua sisi, ideal yang dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial dan matriks, serta pengantar ideal prima dan maksimal.
 
-**Pola evaluasi:** Nilai uji aksioma gelanggang, contoh ideal, operasi hasil bagi, dan klasifikasi unit/pembagi nol.
+**Batas cakupan:** Teori modul dan teori representasi tidak dicakup. Gelanggang tanpa identitas hanya dibahas sebagai variasi konvensi dan contoh kontras.
+
+**Hasil belajar:** Memeriksa aksioma gelanggang dan konvensi identitas; menentukan subgelanggang, unit, dan ideal; membentuk gelanggang hasil bagi dan menerapkan teorema isomorfisme; membedakan sifat komutatif, pembagi nol, dan karakteristik pada contoh kecil.
+
+**Pola evaluasi:** Nilai pemeriksaan aksioma dan konvensi, identifikasi ideal dan unit, serta kontra contoh untuk gelanggang yang tidak memenuhi sifat tertentu.
 
 <details>
 <summary><strong>Bab 1: Definisi gelanggang dan variasi konvensi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Definisi gelanggang dan variasi konvensi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Definisi gelanggang dan variasi konvensi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Definisi gelanggang sebagai struktur dengan dua operasi, serta perbedaan konvensi tentang keberadaan identitas perkalian.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Definisi gelanggang dan variasi konvensi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan dengan dua operasi merupakan gelanggang dan menyebutkan konvensi yang dipakai.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Definisi gelanggang dan variasi konvensi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi dan konvensi gelanggang. Sifat lanjutan seperti ideal dan hasil bagi dibahas mulai Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Definisi gelanggang dan variasi konvensi</strong></summary>
+<summary><strong>A. Definisi gelanggang</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Definisi gelanggang dan variasi konvensi” dalam Gelanggang dan Ideal, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan gelanggang sebagai himpunan R dengan dua operasi, penjumlahan dan perkalian, yang memenuhi aksioma tertentu.
+- **Cakupan:** (R, +, ·) adalah gelanggang jika (R, +) grup abelian, perkalian asosiatif, dan perkalian distributif terhadap penjumlahan dari kedua sisi.
+- **Kedalaman:** (ℤ, +, ·) adalah gelanggang, dan (ℤₙ, +, ·) juga gelanggang untuk n ≥ 1.
+- **Istilah dan definisi:** Dengan dua operasi yang saling terkait, sifat aljabar penjumlahan dan perkalian dapat diperiksa dalam satu struktur.
+- **Notasi:** R menyatakan himpunan elemen gelanggang.
+- **Persamaan atau metode:** Periksa grup abelian terhadap penjumlahan, asosiatif perkalian, dan kedua hukum distributif.
+- **Asumsi dan batas:** R himpunan tidak kosong dengan dua operasi biner.
+- **Contoh penerapan:** Untuk ℤ₄, 2 · (1 + 3) = 2 · 0 = 0 dan 2 · 1 + 2 · 3 = 2 + 2 = 0, sesuai hukum distributif.
+- **Kesalahan umum:** Menganggap setiap himpunan dengan dua operasi otomatis merupakan gelanggang.
+- **Keterkaitan:** Buku 11 Bab 1 untuk definisi grup. Buku 01 Bab 7 untuk sifat komutatif dan asosiatif bilangan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Definisi gelanggang dan variasi konvensi</strong></summary>
+<summary><strong>B. Konvensi identitas perkalian</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Definisi gelanggang dan variasi konvensi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Definisi gelanggang dan variasi konvensi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Definisi gelanggang dan variasi konvensi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Definisi gelanggang dan variasi konvensi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Definisi gelanggang dan variasi konvensi” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan gelanggang dengan identitas perkalian dari gelanggang tanpa identitas, dan menyatakan konvensi yang dipakai buku ini.
+- **Cakupan:** Buku ini memakai konvensi gelanggang bersatuan: ada 1 ∈ R sehingga 1 · a = a · 1 = a untuk setiap a ∈ R.
+- **Kedalaman:** 2ℤ adalah gelanggang tanpa identitas perkalian, sedangkan ℤ adalah gelanggang bersatuan.
+- **Istilah dan definisi:** Konvensi harus dinyatakan eksplisit karena hasil teorema tertentu bergantung pada keberadaan identitas.
+- **Notasi:** 1 menyatakan identitas perkalian gelanggang bila ada.
+- **Persamaan atau metode:** Cari elemen e sehingga e · a = a dan a · e = a untuk setiap a, lalu periksa keberadaannya.
+- **Asumsi dan batas:** R gelanggang dengan operasi yang didefinisikan pada Subbab A.
+- **Contoh penerapan:** Dalam 2ℤ, tidak ada e dengan e · 2 = 2 dan e ∈ 2ℤ, sehingga 2ℤ tidak bersatuan.
+- **Kesalahan umum:** Menganggap setiap gelanggang pasti memiliki identitas perkalian.
+- **Keterkaitan:** Bab 3 buku ini, Subbab B untuk keunikan identitas. Bab 2 buku ini, Subbab C untuk contoh matriks.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Definisi gelanggang dan variasi konvensi</strong></summary>
+<summary><strong>C. Gelanggang komutatif dan nonkomutatif</strong></summary>
 
-**Brief:** Uji “Definisi gelanggang dan variasi konvensi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membedakan gelanggang komutatif, yaitu perkaliannya komutatif, dari gelanggang nonkomutatif.
+- **Cakupan:** R disebut komutatif jika a · b = b · a untuk setiap a, b ∈ R.
+- **Kedalaman:** ℤ dan ℤₙ komutatif, sedangkan M₂(ℝ) nonkomutatif karena hasil kali dua matriks tidak selalu sama dengan urutan sebaliknya.
+- **Istilah dan definisi:** Sifat komutatif memengaruhi definisi ideal dan banyak teorema faktorisasi.
+- **Notasi:** M₂(ℝ) menyatakan himpunan matriks 2 × 2 dengan entri real.
+- **Persamaan atau metode:** Hitung a · b dan b · a untuk pasangan tertentu, lalu bandingkan hasilnya.
+- **Asumsi dan batas:** R adalah gelanggang dengan dua operasi yang memenuhi aksioma definisi, tanpa asumsi identitas.
+- **Contoh penerapan:** Untuk A = [0 1; 0 0] dan B = [0 0; 1 0], AB = [1 0; 0 0] dan BA = [0 0; 0 1] berbeda.
+- **Kesalahan umum:** Menganggap setiap gelanggang dengan identitas bersifat komutatif.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk matriks nonkomutatif. Bab 3 buku ini, Subbab A untuk gelanggang komutatif.
+
+</details>
+
+<details>
+<summary><strong>D. Aturan dasar perhitungan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menurunkan aturan dasar seperti 0 · a = 0 dan (−a)b = −(ab) langsung dari aksioma.
+- **Cakupan:** 0 · a = (0 + 0)a = 0a + 0a, sehingga 0a = 0; juga (−a)b + ab = (−a + a)b = 0.
+- **Kedalaman:** Di ℤ₆, 0 · 5 = 0 dan (−2)·3 = −(2·3) = −0 = 0.
+- **Istilah dan definisi:** Aturan ini memastikan perhitungan dengan tanda dan nol konsisten.
+- **Notasi:** −a menyatakan invers aditif dari a.
+- **Persamaan atau metode:** Gunakan hukum distributif pada penjumlahan dengan nol atau dengan invers aditif.
+- **Asumsi dan batas:** a, b ∈ R dalam gelanggang R.
+- **Contoh penerapan:** Untuk a = 3 dan b = 4 di ℤ₁₂, (−3)·4 = −12 = 0.
+- **Kesalahan umum:** Menganggap (−a)(−b) = −(ab) untuk setiap gelanggang.
+- **Keterkaitan:** Buku 01 Bab 7 untuk sifat distributif bilangan. Buku 11 Bab 3 untuk aturan identitas dan invers.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: himpunan dengan operasi gagal distributif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus himpunan dengan dua operasi yang tampak mirip tetapi tidak membentuk gelanggang.
+- **Cakupan:** Pada ℤ dengan a ⊙ b = a + b sebagai perkalian baru, a ⊙ (b + c) = a + b + c sedangkan (a ⊙ b) + (a ⊙ c) = 2a + b + c, sehingga distributif gagal.
+- **Kedalaman:** Kasus ini menunjukkan bahwa penjumlahan dan perkalian harus berinteraksi melalui hukum distributif.
+- **Istilah dan definisi:** Kegagalan satu aksioma sudah cukup untuk menolak struktur gelanggang.
+- **Notasi:** ⊙ menyatakan operasi perkalian yang diusulkan untuk diuji.
+- **Persamaan atau metode:** Periksa hukum distributif kiri dan kanan dengan tiga elemen sembarang.
+- **Asumsi dan batas:** Penjumlahan biasa diambil sebagai operasi pertama.
+- **Contoh penerapan:** Untuk a = 1, b = 2, c = 3, a ⊙ (b + c) = 6 dan (a ⊙ b) + (a ⊙ c) = 3 + 4 = 7.
+- **Kesalahan umum:** Menganggap setiap operasi biner yang asosiatif otomatis memenuhi distributif.
+- **Keterkaitan:** Buku 11 Bab 1 untuk operasi biner dan syarat tertutup. Bab 2 buku ini, Subbab A untuk bilangan standar.
 
 </details>
 
@@ -16208,44 +16262,94 @@
 <details>
 <summary><strong>Bab 2: Contoh gelanggang bilangan dan matriks</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh gelanggang bilangan dan matriks” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Contoh gelanggang bilangan dan matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Contoh gelanggang dari bilangan bulat, bilangan rasional, sisa modulo, fungsi bernilai real, dan matriks.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Contoh gelanggang bilangan dan matriks” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat mengenali gelanggang standar, menentukan sifatnya, dan memeriksa aksioma pada contoh baru.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh gelanggang bilangan dan matriks” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Contoh gelanggang berhingga kecil dan gelanggang bilangan standar. Konstruksi gelanggang yang lebih abstrak dibahas di bab berikutnya.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh gelanggang bilangan dan matriks</strong></summary>
+<summary><strong>A. Bilangan bulat, rasional, real, dan kompleks</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Contoh gelanggang bilangan dan matriks” dalam Gelanggang dan Ideal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyebut ℤ, ℚ, ℝ, dan ℂ sebagai gelanggang komutatif bersatuan dengan operasi standar.
+- **Cakupan:** ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ masing-masing adalah gelanggang komutatif bersatuan dengan 1 sebagai identitas.
+- **Kedalaman:** Di ℚ, setiap elemen tak nol memiliki invers perkalian, sehingga ℚ merupakan medan dan juga gelanggang.
+- **Istilah dan definisi:** Contoh standar ini menjadi acuan untuk membandingkan sifat gelanggang lain.
+- **Notasi:** ℚ, ℝ, dan ℂ menyatakan himpunan bilangan rasional, real, dan kompleks.
+- **Persamaan atau metode:** Periksa aksioma gelanggang untuk operasi standar, lalu catat sifat tambahan yang dimiliki.
+- **Asumsi dan batas:** Operasi penjumlahan dan perkalian standar diambil pada masing-masing himpunan.
+- **Contoh penerapan:** Di ℤ, 2 tidak memiliki invers perkalian dalam ℤ, sehingga ℤ bukan medan.
+- **Kesalahan umum:** Menganggap ℤ adalah medan karena semua elemennya bilangan.
+- **Keterkaitan:** Buku 14 Bab 1 untuk definisi lapangan. Bab 1 buku ini, Subbab A untuk definisi gelanggang.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh gelanggang bilangan dan matriks</strong></summary>
+<summary><strong>B. Gelanggang sisa modulo n</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh gelanggang bilangan dan matriks” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh gelanggang bilangan dan matriks</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh gelanggang bilangan dan matriks”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh gelanggang bilangan dan matriks</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh gelanggang bilangan dan matriks” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan (ℤₙ, +, ·) sebagai gelanggang sisa modulo n dengan operasi yang dihitung lalu diambil sisanya.
+- **Cakupan:** ℤₙ = {0, 1, ⋯, n − 1} adalah gelanggang komutatif bersatuan dengan operasi modulo n.
+- **Kedalaman:** Di ℤ₆, 4 + 5 = 3 dan 4 · 5 = 2 karena 9 ≡ 3 dan 20 ≡ 2 mod 6.
+- **Istilah dan definisi:** Gelanggang ini memberi contoh gelanggang berhingga yang tidak selalu medan.
+- **Notasi:** ℤₙ menyatakan himpunan sisa modulo n.
+- **Persamaan atau metode:** Hitung hasil operasi lalu ambil sisa pembagian dengan n.
+- **Asumsi dan batas:** n ≥ 2 bilangan bulat tetap, sehingga ℤₙ memiliki tepat n elemen.
+- **Contoh penerapan:** Di ℤ₆, 2 · 3 = 0, sehingga ℤ₆ memiliki pembagi nol.
+- **Kesalahan umum:** Menganggap ℤₙ adalah medan untuk setiap n.
+- **Keterkaitan:** Bab 3 buku ini, Subbab C untuk pembagi nol. Buku 11 Bab 2 untuk contoh numerik dan simetri.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh gelanggang bilangan dan matriks</strong></summary>
+<summary><strong>C. Matriks berukuran dua</strong></summary>
 
-**Brief:** Uji “Contoh gelanggang bilangan dan matriks” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan M₂(ℝ) sebagai gelanggang matriks 2 × 2 dengan penjumlahan dan perkalian matriks.
+- **Cakupan:** M₂(ℝ) adalah gelanggang bersatuan dengan identitas I = [1 0; 0 1] dan nonkomutatif.
+- **Kedalaman:** Untuk A = [1 2; 0 1] dan B = [0 1; 1 0], AB = [2 1; 1 0] dan BA = [0 1; 1 2].
+- **Istilah dan definisi:** Gelanggang matriks memberi contoh nonkomutatif yang paling sering dipakai.
+- **Notasi:** I menyatakan matriks identitas 2 × 2.
+- **Persamaan atau metode:** Kalikan baris dengan kolom sesuai aturan perkalian matriks, lalu bandingkan dua urutan.
+- **Asumsi dan batas:** Entri matriks berada di ℝ.
+- **Contoh penerapan:** Matriks [1 0; 0 0] merupakan elemen tak nol yang bukan identitas dan bukan nol.
+- **Kesalahan umum:** Menganggap M₂(ℝ) komutatif karena entrinya real.
+- **Keterkaitan:** Bab 13 buku ini untuk gelanggang matriks. Bab 1 buku ini, Subbab C untuk perbandingan komutatif.
+
+</details>
+
+<details>
+<summary><strong>D. Gelanggang fungsi bernilai real</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan gelanggang fungsi ℝ^ℝ dengan operasi titik demi titik.
+- **Cakupan:** Untuk f, g: ℝ → ℝ, (f + g)(x) = f(x) + g(x) dan (fg)(x) = f(x)g(x) membentuk gelanggang komutatif bersatuan.
+- **Kedalaman:** Fungsi f(x) = x dan g(x) = x² memberi (fg)(x) = x³.
+- **Istilah dan definisi:** Gelanggang fungsi memperlihatkan bahwa elemen gelanggang tidak harus bilangan.
+- **Notasi:** ℝ^ℝ menyatakan himpunan semua fungsi dari ℝ ke ℝ.
+- **Persamaan atau metode:** Terapkan operasi pada setiap titik x, lalu periksa aksioma dengan hasil titik demi titik.
+- **Asumsi dan batas:** f dan g adalah fungsi real dengan operasi titik demi titik, tanpa syarat kontinuitas.
+- **Contoh penerapan:** Fungsi nol dan fungsi konstan 1 adalah identitas penjumlahan dan perkalian pada ℝ^ℝ.
+- **Kesalahan umum:** Menganggap fungsi konstan selalu identitas perkalian.
+- **Keterkaitan:** Bab 10 buku ini untuk homomorfisme antara gelanggang. Bab 1 buku ini, Subbab A untuk definisi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali gelanggang nol, yaitu gelanggang dengan satu elemen, sebagai kasus batas.
+- **Cakupan:** Himpunan {0} dengan operasi 0 + 0 = 0 dan 0 · 0 = 0 adalah gelanggang, dan 0 = 1 di dalamnya.
+- **Kedalaman:** Gelanggang nol memenuhi semua aksioma gelanggang bersatuan dan menjadi kasus pengecualian pada beberapa teorema.
+- **Istilah dan definisi:** Kasus ini penting untuk menentukan apakah suatu teorema berlaku pada gelanggang trivial.
+- **Notasi:** {0} menyatakan gelanggang yang hanya berisi nol.
+- **Persamaan atau metode:** Periksa aksioma dengan satu elemen, lalu catat bahwa identitas dan nol sama.
+- **Asumsi dan batas:** Himpunan R berisi tepat satu elemen.
+- **Contoh penerapan:** Pada ℤ₁ = {0}, 0 + 0 = 0 dan 0 · 0 = 0.
+- **Kesalahan umum:** Menganggap gelanggang nol adalah medan.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi gelanggang. Bab 3 buku ini, Subbab B untuk keunikan identitas.
 
 </details>
 
@@ -16254,44 +16358,94 @@
 <details>
 <summary><strong>Bab 3: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang komutatif, identitas, dan pembagi nol” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang komutatif, identitas, dan pembagi nol” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Sifat identitas, komutatif, dan pembagi nol sebagai karakteristik gelanggang yang menentukan perilaku pembagian.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang komutatif, identitas, dan pembagi nol” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat membuktikan keunikan identitas dan menentukan pembagi nol pada gelanggang berhingga kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang komutatif, identitas, dan pembagi nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Sifat dasar gelanggang bersatuan dan pembagi nol. Domain integral sebagai kelas khusus dibahas lebih lanjut di Buku 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
+<summary><strong>A. Gelanggang komutatif</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Gelanggang komutatif, identitas, dan pembagi nol” pada Gelanggang dan Ideal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mengidentifikasi gelanggang komutatif dan menyatakan bahwa banyak teorema hanya berlaku dalam kasus ini.
+- **Cakupan:** Gelanggang R komutatif jika setiap pasang elemen berlaku ab = ba, dan sifat ini diuji pada pasangan tertentu.
+- **Kedalaman:** ℤ dan ℤₙ komutatif, sedangkan M₂(ℝ) tidak komutatif.
+- **Istilah dan definisi:** Komutatif menyederhanakan definisi ideal dan faktorisasi.
+- **Notasi:** ab = ba menyatakan kesamaan hasil kali dalam dua urutan.
+- **Persamaan atau metode:** Cari satu pasangan yang gagal komutatif jika ingin membuktikan nonkomutatif, atau buktikan untuk semua pasangan jika ingin komutatif.
+- **Asumsi dan batas:** R gelanggang dengan operasi ditentukan.
+- **Contoh penerapan:** Untuk M₂(ℝ), pasangan matriks pada Bab 2 Subbab C sudah cukup untuk menolak komutatif.
+- **Kesalahan umum:** Menganggap satu pasangan yang komutatif sudah membuktikan komutatif.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk matriks. Bab 13 buku ini untuk gelanggang matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
+<summary><strong>B. Keunikan identitas</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang komutatif, identitas, dan pembagi nol” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang komutatif, identitas, dan pembagi nol”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang komutatif, identitas, dan pembagi nol” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa identitas perkalian gelanggang bersatuan bersifat tunggal.
+- **Cakupan:** Jika 1 dan 1′ keduanya identitas, maka 1 = 1 · 1′ = 1′.
+- **Kedalaman:** Di ℤ₆, satu-satunya identitas perkalian adalah 1.
+- **Istilah dan definisi:** Keunikan ini menjamin bahwa lambang 1 tidak menimbulkan kebingungan.
+- **Notasi:** 1′ menyatakan identitas kedua yang diandaikan ada.
+- **Persamaan atau metode:** Terapkan definisi identitas pada 1 dan 1′ secara bergantian.
+- **Asumsi dan batas:** R adalah gelanggang bersatuan, sehingga identitas 1 selalu tersedia dalam perhitungan.
+- **Contoh penerapan:** Jika 1′ adalah identitas, maka 1 · 1′ = 1 dan 1 · 1′ = 1′ sehingga keduanya sama.
+- **Kesalahan umum:** Menganggap identitas bisa berbeda untuk setiap elemen gelanggang.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk konvensi identitas. Buku 11 Bab 3 untuk keunikan identitas grup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
+<summary><strong>C. Pembagi nol</strong></summary>
 
-**Brief:** Uji “Gelanggang komutatif, identitas, dan pembagi nol” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan pembagi nol sebagai elemen tak nol a yang memiliki b ≠ 0 dengan ab = 0.
+- **Cakupan:** a ≠ 0 adalah pembagi nol kiri jika ada b ≠ 0 sehingga ab = 0, dan pembagi nol kanan jika ba = 0.
+- **Kedalaman:** Di ℤ₆, 2 dan 3 adalah pembagi nol karena 2 · 3 = 0.
+- **Istilah dan definisi:** Keberadaan pembagi nol membatasi kemampuan membatalkan faktor dalam persamaan.
+- **Notasi:** ab = 0 menyatakan hasil kali nol dari dua elemen.
+- **Persamaan atau metode:** Cari pasangan tak nol yang hasil kalinya nol, lalu periksa keduanya tidak nol.
+- **Asumsi dan batas:** R gelanggang dengan elemen tak nol.
+- **Contoh penerapan:** Dalam M₂(ℝ), [1 0; 0 0] · [0 0; 0 1] = [0 0; 0 0] sehingga keduanya pembagi nol.
+- **Kesalahan umum:** Menganggap setiap gelanggang berhingga memiliki pembagi nol.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ℤₙ. Bab 13 buku ini, Subbab C untuk pembagi nol matriks.
+
+</details>
+
+<details>
+<summary><strong>D. Gelanggang tanpa pembagi nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan gelanggang tanpa pembagi nol sebagai syarat untuk membatalkan faktor tak nol.
+- **Cakupan:** Jika R tidak memiliki pembagi nol dan ab = ac dengan a ≠ 0, maka b = c.
+- **Kedalaman:** ℤ tidak memiliki pembagi nol, sedangkan ℤ₆ memilikinya; ℤ₇ tidak memiliki pembagi nol.
+- **Istilah dan definisi:** Gelanggang tanpa pembagi nol menjadi dasar untuk konsep domain integral.
+- **Notasi:** Tanpa pembagi nol berarti ab = 0 hanya jika a = 0 atau b = 0.
+- **Persamaan atau metode:** Periksa ab = 0 untuk pasangan tak nol, lalu simpulkan tidak ada.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan dengan pembatalan elemen tak nol yang diperiksa pada contoh.
+- **Contoh penerapan:** Di ℤ₇, jika 3b = 3c, maka b = c karena 3 memiliki invers 5.
+- **Kesalahan umum:** Menganggap ℤ₆ adalah domain karena memiliki elemen tak nol yang banyak.
+- **Keterkaitan:** Buku 13 Bab 3 untuk domain integral. Bab 2 buku ini, Subbab B untuk ℤₙ.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pembagi nol dan nol sendiri</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa nol tidak pernah dihitung sebagai pembagi nol menurut definisi.
+- **Cakupan:** Definisi pembagi nol mensyaratkan a ≠ 0 dan b ≠ 0, sehingga 0 · b = 0 tidak membuat 0 menjadi pembagi nol.
+- **Kedalaman:** Di gelanggang nol {0}, tidak ada elemen tak nol sehingga tidak ada pembagi nol.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa definisi pembagi nol harus memuat syarat tak nol.
+- **Notasi:** Pembagi nol adalah elemen tak nol yang memiliki pasangan tak nol.
+- **Persamaan atau metode:** Periksa syarat a ≠ 0 dan b ≠ 0 secara eksplisit sebelum menyimpulkan.
+- **Asumsi dan batas:** R gelanggang dengan satu atau lebih elemen.
+- **Contoh penerapan:** Di ℤ₆, 0 tidak dianggap pembagi nol walaupun 0 · 1 = 0.
+- **Kesalahan umum:** Menganggap setiap elemen yang hasil kalinya nol adalah pembagi nol.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ℤₙ. Bab 6 buku ini untuk karakteristik gelanggang.
 
 </details>
 
@@ -16300,44 +16454,94 @@
 <details>
 <summary><strong>Bab 4: Subgelanggang dan uji penutupan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Subgelanggang dan uji penutupan” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Subgelanggang dan uji penutupan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Subgelanggang sebagai himpunan bagian yang tertutup terhadap penjumlahan, negatif, dan perkalian.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Subgelanggang dan uji penutupan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan bagian merupakan subgelanggang dan membedakan identitas subgelanggang dari identitas gelanggang induk.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Subgelanggang dan uji penutupan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Uji subgelanggang pada gelanggang bilangan dan gelanggang sisa kecil. Ideal dibahas sebagai kasus khusus di Bab 7.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Subgelanggang dan uji penutupan</strong></summary>
+<summary><strong>A. Definisi subgelanggang</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Subgelanggang dan uji penutupan” dalam Gelanggang dan Ideal dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan subgelanggang S ⊆ R sebagai himpunan bagian yang juga gelanggang dengan operasi R.
+- **Cakupan:** S ⊆ R adalah subgelanggang jika S tertutup terhadap +, pengambilan negatif, dan ·, serta memuat 0.
+- **Kedalaman:** ℤ adalah subgelanggang ℚ dan ℚ adalah subgelanggang ℝ.
+- **Istilah dan definisi:** Subgelanggang mewarisi operasi gelanggang induk sehingga pemeriksaannya lebih ringkas.
+- **Notasi:** S ⊆ R menyatakan S adalah himpunan bagian dari R.
+- **Persamaan atau metode:** Periksa tertutup terhadap penjumlahan, negatif, dan perkalian untuk pasangan elemen S.
+- **Asumsi dan batas:** R gelanggang dan S himpunan bagian tidak kosong.
+- **Contoh penerapan:** Himpunan 2ℤ tertutup terhadap penjumlahan, negatif, dan perkalian sehingga subgelanggang ℤ.
+- **Kesalahan umum:** Menganggap setiap himpunan bagian yang memuat 0 adalah subgelanggang.
+- **Keterkaitan:** Buku 11 Bab 4 untuk definisi subgrup. Bab 1 buku ini, Subbab A untuk definisi gelanggang.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Subgelanggang dan uji penutupan</strong></summary>
+<summary><strong>B. Uji satu langkah</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Subgelanggang dan uji penutupan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Subgelanggang dan uji penutupan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Subgelanggang dan uji penutupan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Subgelanggang dan uji penutupan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Subgelanggang dan uji penutupan” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan uji satu langkah untuk subgelanggang: S tidak kosong, a − b ∈ S, dan ab ∈ S untuk setiap a, b ∈ S.
+- **Cakupan:** S ⊆ R adalah subgelanggang jika dan hanya jika S ≠ ∅, a − b ∈ S, dan ab ∈ S untuk setiap a, b ∈ S.
+- **Kedalaman:** Untuk S = {0, 2, 4} ⊆ ℤ₆, 2 − 4 = −2 = 4 ∈ S dan 2 · 4 = 8 = 2 ∈ S.
+- **Istilah dan definisi:** Uji satu langkah menggabungkan tiga pemeriksaan menjadi satu bentuk yang lebih ringkas.
+- **Notasi:** a − b menyatakan a + (−b).
+- **Persamaan atau metode:** Ambil dua elemen sembarang dari S, hitung selisih dan hasil kalinya, lalu periksa keanggotaan.
+- **Asumsi dan batas:** S himpunan bagian gelanggang R.
+- **Contoh penerapan:** Untuk S = {0, 1} ⊆ ℤ₂, 1 − 1 = 0 ∈ S dan 1 · 1 = 1 ∈ S, sehingga S subgelanggang.
+- **Kesalahan umum:** Menganggap uji satu langkah tetap benar tanpa memeriksa perkalian.
+- **Keterkaitan:** Buku 11 Bab 4 untuk uji satu langkah subgrup. Bab 1 buku ini, Subbab D untuk aturan negatif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Subgelanggang dan uji penutupan</strong></summary>
+<summary><strong>C. Contoh subgelanggang</strong></summary>
 
-**Brief:** Uji “Subgelanggang dan uji penutupan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memberi contoh subgelanggang dari gelanggang bilangan dan gelanggang matriks.
+- **Cakupan:** ℤ[√2] = {a + b√2 : a, b ∈ ℤ} adalah subgelanggang ℝ yang memuat ℤ.
+- **Kedalaman:** Himpunan matriks segitiga atas dalam M₂(ℝ) adalah subgelanggang, karena hasil kali dan jumlah matriks segitiga atas tetap segitiga atas.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa subgelanggang dapat nonkomutatif jika gelanggang induknya nonkomutatif.
+- **Notasi:** ℤ[√2] menyatakan himpunan bilangan berbentuk a + b√2.
+- **Persamaan atau metode:** Periksa bentuk umum jumlah, negatif, dan hasil kali pada elemen himpunan.
+- **Asumsi dan batas:** Elemen ℤ[√2] berbentuk a + b√2 dengan a, b bulat.
+- **Contoh penerapan:** (1 + √2)(1 − √2) = −1 ∈ ℤ[√2] menunjukkan tertutup terhadap perkalian.
+- **Kesalahan umum:** Menganggap ℤ[√2] adalah ℚ karena memuat √2.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk contoh matriks. Bab 13 buku ini, Subbab A untuk matriks nonkomutatif.
+
+</details>
+
+<details>
+<summary><strong>D. Identitas subgelanggang yang berbeda</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa subgelanggang dapat memiliki identitas perkalian yang berbeda dari identitas gelanggang induk.
+- **Cakupan:** Untuk S = {0, 2, 4} ⊆ ℤ₆, identitas perkalian S adalah 4, bukan 1, karena 4 · 2 = 2, 4 · 4 = 4, dan 4 · 0 = 0.
+- **Kedalaman:** Identitas 4 memenuhi sifat identitas di dalam S, meskipun 4 ≠ 1 di ℤ₆.
+- **Istilah dan definisi:** Contoh ini membatasi asumsi bahwa subgelanggang selalu mewarisi identitas gelanggang induk.
+- **Notasi:** e_S menyatakan identitas perkalian subgelanggang S.
+- **Persamaan atau metode:** Cari elemen yang bertindak sebagai identitas hanya pada elemen S, lalu bandingkan dengan 1 gelanggang induk.
+- **Asumsi dan batas:** S = {0, 2, 4} subgelanggang dari ℤ₆.
+- **Contoh penerapan:** Di ℤ₆, 1 tidak berada dalam S, sehingga identitas S tidak sama dengan identitas ℤ₆.
+- **Kesalahan umum:** Menganggap identitas subgelanggang selalu sama dengan identitas gelanggang induk.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk idempoten. Buku 11 Bab 3 untuk identitas.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: subgelanggang tanpa identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali 2ℤ sebagai subgelanggang ℤ yang tidak memiliki identitas perkalian.
+- **Cakupan:** 2ℤ tertutup terhadap penjumlahan, negatif, dan perkalian, tetapi tidak memuat e dengan e · 2 = 2 dan e ∈ 2ℤ.
+- **Kedalaman:** Dalam kasus ini, subgelanggang bukan gelanggang bersatuan walaupun induknya bersatuan.
+- **Istilah dan definisi:** Kasus ini memperlihatkan pentingnya konvensi identitas yang sudah dinyatakan di Bab 1.
+- **Notasi:** 2ℤ menyatakan himpunan bilangan genap.
+- **Persamaan atau metode:** Periksa keberadaan identitas pada subgelanggang, lalu bandingkan dengan gelanggang induk.
+- **Asumsi dan batas:** 2ℤ diambil sebagai subgelanggang ℤ.
+- **Contoh penerapan:** Untuk 2ℤ, tidak ada e ∈ 2ℤ dengan e · 2 = 2 karena e = 1 tidak genap.
+- **Kesalahan umum:** Menganggap setiap subgelanggang bersatuan bila induknya bersatuan.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk konvensi identitas. Bab 2 buku ini, Subbab A untuk bilangan standar.
 
 </details>
 
@@ -16346,44 +16550,94 @@
 <details>
 <summary><strong>Bab 5: Unit, elemen nilpoten, dan idempoten</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Unit, elemen nilpoten, dan idempoten” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Unit, elemen nilpoten, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Elemen khusus gelanggang: unit yang memiliki invers, elemen nilpoten yang pangkatnya nol, dan elemen idempoten yang kuadratnya dirinya sendiri.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Unit, elemen nilpoten, dan idempoten” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat menentukan unit, nilpoten, dan idempoten pada gelanggang kecil, serta membentuk grup unit.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Unit, elemen nilpoten, dan idempoten” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Elemen khusus pada gelanggang bersatuan. Unit pada gelanggang tanpa identitas tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Unit, elemen nilpoten, dan idempoten</strong></summary>
+<summary><strong>A. Unit gelanggang</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Unit, elemen nilpoten, dan idempoten” dalam Gelanggang dan Ideal; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan unit sebagai elemen a yang memiliki invers perkalian b dengan ab = ba = 1.
+- **Cakupan:** a ∈ R adalah unit jika ada b ∈ R sehingga ab = ba = 1, dan invers b ditulis a⁻¹.
+- **Kedalaman:** Unit dari ℤ adalah 1 dan −1, sedangkan unit dari ℤ₆ adalah 1 dan 5.
+- **Istilah dan definisi:** Unit menentukan elemen yang dapat dibatalkan dalam perkalian.
+- **Notasi:** a⁻¹ menyatakan invers perkalian dari a.
+- **Persamaan atau metode:** Cari b sehingga ab = 1, lalu periksa juga ba = 1 bila gelanggangnya nonkomutatif.
+- **Asumsi dan batas:** R adalah gelanggang bersatuan, dan elemen unit diperiksa dengan keberadaan invers perkalian.
+- **Contoh penerapan:** Di ℤ₆, 5 · 5 = 25 = 1 sehingga 5 adalah unit dengan invers 5.
+- **Kesalahan umum:** Menganggap setiap elemen tak nol adalah unit.
+- **Keterkaitan:** Bab 3 buku ini, Subbab C untuk pembagi nol. Buku 11 Bab 3 untuk invers.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Unit, elemen nilpoten, dan idempoten</strong></summary>
+<summary><strong>B. Grup unit</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Unit, elemen nilpoten, dan idempoten” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Unit, elemen nilpoten, dan idempoten</strong></summary>
-
-**Brief:** Susun alur metode untuk “Unit, elemen nilpoten, dan idempoten”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Unit, elemen nilpoten, dan idempoten</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Unit, elemen nilpoten, dan idempoten” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa himpunan unit membentuk grup terhadap perkalian, yang disebut grup unit R^×.
+- **Cakupan:** R^× = {a ∈ R : a unit} adalah grup terhadap perkalian gelanggang.
+- **Kedalaman:** ℤ₈^× = {1, 3, 5, 7} adalah grup yang setiap elemennya berorde dua, sehingga isomorfik dengan V₄.
+- **Istilah dan definisi:** Grup unit menghubungkan teori gelanggang dengan teori grup dari Buku 11.
+- **Notasi:** R^× menyatakan himpunan unit R.
+- **Persamaan atau metode:** Periksa tertutup terhadap perkalian, memuat 1, dan memuat invers setiap unit.
+- **Asumsi dan batas:** R adalah gelanggang bersatuan; grup unit hanya memuat elemen yang memiliki invers.
+- **Contoh penerapan:** Untuk ℤ, ℤ^× = {1, −1} adalah grup berorde dua.
+- **Kesalahan umum:** Menganggap R^× selalu memuat 0.
+- **Keterkaitan:** Buku 11 Bab 5 untuk orde elemen. Bab 2 buku ini, Subbab B untuk ℤₙ.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Unit, elemen nilpoten, dan idempoten</strong></summary>
+<summary><strong>C. Elemen nilpoten</strong></summary>
 
-**Brief:** Uji “Unit, elemen nilpoten, dan idempoten” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen nilpoten sebagai a ≠ 0 yang memiliki pangkat bulat positif k dengan aᵏ = 0.
+- **Cakupan:** a adalah nilpoten jika aᵏ = 0 untuk suatu k ≥ 1, dan pangkat terkecil itu disebut indeks nilpotensi.
+- **Kedalaman:** Di ℤ₈, 4² = 16 = 0 sehingga 4 nilpoten dengan indeks 2.
+- **Istilah dan definisi:** Elemen nilpoten tidak dapat berupa unit, dan sering muncul sebagai bukti adanya struktur tidak tereduksi.
+- **Notasi:** k menyatakan bilangan bulat positif yang menjadi indeks nilpotensi.
+- **Persamaan atau metode:** Hitung a², a³, dan seterusnya sampai diperoleh nol.
+- **Asumsi dan batas:** R gelanggang dengan elemen a.
+- **Contoh penerapan:** Dalam M₂(ℝ), [0 1; 0 0]² = [0 0; 0 0] sehingga matriks itu nilpoten.
+- **Kesalahan umum:** Menganggap nol adalah nilpoten dengan indeks nol.
+- **Keterkaitan:** Bab 13 buku ini untuk gelanggang matriks. Bab 3 buku ini, Subbab C untuk pembagi nol.
+
+</details>
+
+<details>
+<summary><strong>D. Elemen idempoten</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen idempoten sebagai e dengan e² = e.
+- **Cakupan:** e ∈ R idempoten jika e · e = e; contoh trivial adalah 0 dan 1 pada gelanggang bersatuan.
+- **Kedalaman:** Di ℤ₆, 3² = 9 = 3 dan 4² = 16 = 4 sehingga 3 dan 4 idempoten.
+- **Istilah dan definisi:** Idempoten membantu memisahkan gelanggang menjadi bagian yang lebih kecil.
+- **Notasi:** e menyatakan elemen idempoten.
+- **Persamaan atau metode:** Hitung e · e dan bandingkan dengan e.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan, dan idempoten dihitung dari kuadrat elemen.
+- **Contoh penerapan:** [1 0; 0 0] dalam M₂(ℝ) memenuhi [1 0; 0 0]² = [1 0; 0 0] sehingga idempoten.
+- **Kesalahan umum:** Menganggap idempoten selalu sama dengan 1.
+- **Keterkaitan:** Bab 13 buku ini untuk gelanggang matriks. Bab 3 buku ini, Subbab A untuk gelanggang komutatif.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: elemen yang bukan unit, nilpoten, maupun idempoten</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali elemen yang tidak termasuk ketiga kategori sekaligus pada gelanggang kecil.
+- **Cakupan:** Di ℤ₆, 2 bukan unit, bukan nilpoten karena 2³ = 8 = 2 ≠ 0, dan bukan idempoten karena 2² = 4 ≠ 2.
+- **Kedalaman:** Contoh ini menunjukkan bahwa ketiga kategori tidak mencakup semua elemen gelanggang.
+- **Istilah dan definisi:** Kasus ini menjadi pengingat untuk memeriksa setiap kategori secara terpisah.
+- **Notasi:** 2³ menyatakan hasil kali 2 dengan dirinya sendiri tiga kali.
+- **Persamaan atau metode:** Hitung pangkat, cari invers, dan periksa kuadrat sebelum menyimpulkan kategori.
+- **Asumsi dan batas:** R = ℤ₆ dengan elemen 2 dipilih sebagai contoh yang bukan unit, nilpoten, maupun idempoten.
+- **Contoh penerapan:** Dari 2 · 2 = 4 ≠ 2, elemen 2 tidak idempoten; dari 2 · 3 = 0, 2 bukan unit.
+- **Kesalahan umum:** Menganggap setiap elemen gelanggang berhingga termasuk unit atau nilpoten.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi gelanggang. Bab 6 buku ini untuk karakteristik gelanggang.
 
 </details>
 
@@ -16392,44 +16646,94 @@
 <details>
 <summary><strong>Bab 6: Karakteristik gelanggang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Karakteristik gelanggang” sebagai keterampilan terukur: pembaca harus menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik gelanggang” dan memeriksa apakah basis eigen cukup untuk diagonalisasi. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Fokus bab:** Karakteristik gelanggang sebagai bilangan bulat positif terkecil yang mengalikan elemen satuan menjadi nol.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung spektrum atau ruang eigen yang relevan untuk “Karakteristik gelanggang” dan memeriksa apakah basis eigen cukup untuk diagonalisasi.
+**Capaian bab:** Pembaca dapat menentukan karakteristik gelanggang kecil dan menggunakan sifat khusus pada karakteristik prima.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Karakteristik gelanggang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Karakteristik pada gelanggang bersatuan. Karakteristik medan dibahas lanjut di Buku 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Karakteristik gelanggang</strong></summary>
+<summary><strong>A. Definisi karakteristik</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Karakteristik gelanggang” dalam Gelanggang dan Ideal. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
+**Brief:**
+- **Tujuan:** Mendefinisikan karakteristik gelanggang bersatuan sebagai bilangan bulat positif n terkecil dengan n · 1 = 0.
+- **Cakupan:** char R = n jika n ≥ 1 terkecil dengan n · 1 = 0; jika tidak ada n seperti itu, char R = 0.
+- **Kedalaman:** Di ℤ₆, 6 · 1 = 0 dan tidak ada n < 6 dengan n · 1 = 0, sehingga char ℤ₆ = 6.
+- **Istilah dan definisi:** Karakteristik memberi informasi tentang bagian bilangan bulat di dalam gelanggang.
+- **Notasi:** n · 1 menyatakan 1 + 1 + ⋯ + 1 sebanyak n suku.
+- **Persamaan atau metode:** Hitung n · 1 untuk n = 1, 2, 3, dan seterusnya sampai diperoleh nol.
+- **Asumsi dan batas:** R adalah gelanggang bersatuan dengan 1 sebagai identitas perkalian; konvensi ini wajib dipakai.
+- **Contoh penerapan:** Di M₂(ℝ), n · I = [n 0; 0 n] tidak nol untuk setiap n ≥ 1, sehingga char M₂(ℝ) = 0.
+- **Kesalahan umum:** Menganggap karakteristik selalu sama dengan jumlah elemen gelanggang.
+- **Keterkaitan:** Buku 14 Bab 2 untuk karakteristik lapangan. Bab 1 buku ini, Subbab B untuk konvensi identitas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Karakteristik gelanggang</strong></summary>
+<summary><strong>B. Karakteristik gelanggang sisa</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Karakteristik gelanggang” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Karakteristik gelanggang</strong></summary>
-
-**Brief:** Susun alur metode untuk “Karakteristik gelanggang”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya. Tetapkan medan dasar, derajat ekstensi, dan syarat normalitas/separabilitas sebelum memakai teorema ekstensi.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Karakteristik gelanggang</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Karakteristik gelanggang” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa karakteristik ℤₙ sama dengan n.
+- **Cakupan:** Untuk setiap n ≥ 1, char ℤₙ = n karena k · 1 = k mod n, dan nilai itu nol hanya jika n membagi k.
+- **Kedalaman:** Di ℤ₈, k · 1 = 0 hanya jika 8 membagi k, sehingga char ℤ₈ = 8.
+- **Istilah dan definisi:** Sifat ini membuat ℤₙ menjadi contoh standar gelanggang berkarakteristik n.
+- **Notasi:** n | k menyatakan n membagi k tanpa sisa.
+- **Persamaan atau metode:** Periksa k · 1 mod n untuk k terkecil yang memberi nol.
+- **Asumsi dan batas:** n ≥ 1 bilangan bulat tetap; karakteristik nol berarti tidak ada n positif dengan n · 1 = 0.
+- **Contoh penerapan:** Untuk ℤ₁, 1 = 0 sehingga char ℤ₁ = 1 sesuai definisi.
+- **Kesalahan umum:** Menganggap char ℤₙ = n − 1.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ℤₙ. Bab 1 buku ini, Subbab A untuk definisi gelanggang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Karakteristik gelanggang</strong></summary>
+<summary><strong>C. Subgelanggang prima</strong></summary>
 
-**Brief:** Uji “Karakteristik gelanggang” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa setiap gelanggang bersatuan memuat salinan ℤ/char R sebagai subgelanggang prima.
+- **Cakupan:** Pemetaan φ: ℤ → R dengan φ(n) = n · 1 adalah homomorfisme gelanggang, dan kernelnya adalah (char R) = char R · ℤ.
+- **Kedalaman:** Pada ℤ₆, φ: ℤ → ℤ₆ memiliki kernel 6ℤ dan bayangan seluruh ℤ₆.
+- **Istilah dan definisi:** Subgelanggang prima menunjukkan bahwa karakteristik dapat dibaca dari bagian bilangan bulat gelanggang.
+- **Notasi:** φ menyatakan pemetaan dari bilangan bulat ke gelanggang R.
+- **Persamaan atau metode:** Periksa φ(m + n) = φ(m) + φ(n) dan φ(mn) = φ(m)φ(n) dengan sifat distributif.
+- **Asumsi dan batas:** R gelanggang bersatuan dengan karakteristik n.
+- **Contoh penerapan:** Di ℤ, φ: ℤ → ℤ adalah identitas, dengan kernel 0 karena karakteristik ℤ adalah 0.
+- **Kesalahan umum:** Menganggap φ selalu injektif.
+- **Keterkaitan:** Bab 10 buku ini untuk homomorfisme dan kernel. Bab 9 buku ini untuk hasil bagi oleh ideal.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat pangkat pada karakteristik prima</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membuktikan bahwa pada gelanggang komutatif berkarakteristik p prima, (a + b)ᵖ = aᵖ + bᵖ.
+- **Cakupan:** Koefisien binomial C(p, k) habis dibagi p untuk 0 < k < p, sehingga suku silang hilang.
+- **Kedalaman:** Di ℤ₃, (1 + 1)³ = 2³ = 8 = 2 dan 1³ + 1³ = 2, sehingga kedua ruas sama.
+- **Istilah dan definisi:** Sifat ini menjadi alat penting dalam teori medan berhingga dan bilangan aljabar.
+- **Notasi:** C(p, k) menyatakan koefisien binomial p terhadap k.
+- **Persamaan atau metode:** Gunakan fakta bahwa p membagi C(p, k) untuk setiap 0 < k < p, lalu sederhanakan ekspansi.
+- **Asumsi dan batas:** R gelanggang komutatif dengan char R = p.
+- **Contoh penerapan:** Untuk p = 2, (a + b)² = a² + 2ab + b² = a² + b² karena 2ab = 0.
+- **Kesalahan umum:** Menganggap rumus ini berlaku pada setiap gelanggang tanpa komutatif.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk gelanggang komutatif. Buku 14 Bab 2 untuk karakteristik lapangan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali karakteristik gelanggang nol sebagai satu, bukan nol.
+- **Cakupan:** Pada gelanggang nol {0}, 1 = 0 sehingga char {0} = 1.
+- **Kedalaman:** Kasus ini menjadi pengecualian yang harus diperhatikan dalam pernyataan tentang karakteristik prima.
+- **Istilah dan definisi:** Pernyataan karakteristik dan pembagi nol memerlukan konvensi gelanggang tidak nol.
+- **Notasi:** {0} menyatakan gelanggang nol.
+- **Persamaan atau metode:** Periksa definisi dengan n = 1 terlebih dahulu sebelum mencari n lebih besar.
+- **Asumsi dan batas:** R = {0} dengan 1 = 0 adalah gelanggang nol yang dipakai sebagai kasus batas.
+- **Contoh penerapan:** Karena 1 · 1 = 0 dan 1 adalah bilangan bulat positif terkecil, char {0} = 1.
+- **Kesalahan umum:** Menganggap karakteristik gelanggang nol adalah nol.
+- **Keterkaitan:** Bab 2 buku ini, Subbab E untuk gelanggang nol. Bab 1 buku ini, Subbab B untuk konvensi identitas.
 
 </details>
 
@@ -16438,44 +16742,94 @@
 <details>
 <summary><strong>Bab 7: Ideal kiri, kanan, dan dua sisi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal kiri, kanan, dan dua sisi” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal kiri, kanan, dan dua sisi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Ideal sebagai subgrup aditif yang menyerap perkalian dari kiri, dari kanan, atau dari kedua sisi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal kiri, kanan, dan dua sisi” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat membedakan ideal kiri, kanan, dan dua sisi, serta memeriksa sifat ideal pada contoh kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal kiri, kanan, dan dua sisi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi dan contoh ideal. Ideal yang dibangkitkan dan hasil bagi dibahas di bab berikutnya.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal kiri, kanan, dan dua sisi</strong></summary>
+<summary><strong>A. Definisi ideal</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Ideal kiri, kanan, dan dua sisi” dalam Gelanggang dan Ideal, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal kiri, kanan, dan dua sisi dari gelanggang R.
+- **Cakupan:** I ⊆ R adalah ideal kiri jika (I, +) subgrup dan rI ⊆ I untuk setiap r ∈ R; ideal kanan jika Ir ⊆ I; ideal dua sisi jika keduanya berlaku.
+- **Kedalaman:** Dalam ℤ, himpunan 6ℤ adalah ideal dua sisi karena 6ℤ subgrup dan r · 6k = 6(rk) ∈ 6ℤ.
+- **Istilah dan definisi:** Ideal menjadi objek utama untuk membentuk gelanggang hasil bagi.
+- **Notasi:** rI = {ra : a ∈ I} menyatakan hasil kali himpunan.
+- **Persamaan atau metode:** Periksa tiga hal: subgrup aditif, serapan dari kiri, dan serapan dari kanan.
+- **Asumsi dan batas:** R gelanggang dan I himpunan bagian tidak kosong.
+- **Contoh penerapan:** Untuk 2ℤ, 3 · 4 = 12 ∈ 2ℤ dan 4 · 3 = 12 ∈ 2ℤ, sehingga serapan berlaku.
+- **Kesalahan umum:** Menganggap setiap subgelanggang adalah ideal.
+- **Keterkaitan:** Buku 11 Bab 9 untuk subgrup normal dan hasil bagi. Bab 4 buku ini, Subbab B untuk uji satu langkah.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal kiri, kanan, dan dua sisi</strong></summary>
+<summary><strong>B. Ideal kiri pada matriks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal kiri, kanan, dan dua sisi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal kiri, kanan, dan dua sisi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal kiri, kanan, dan dua sisi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal kiri, kanan, dan dua sisi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal kiri, kanan, dan dua sisi” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa matriks dengan kolom kedua nol membentuk ideal kiri, tetapi bukan ideal kanan, di M₂(ℝ).
+- **Cakupan:** I = {[a 0; c 0] : a, c ∈ ℝ} adalah ideal kiri M₂(ℝ), karena R · I ⊆ I, tetapi I · R tidak ⊆ I.
+- **Kedalaman:** [1 0; 0 0] ∈ I dan [1 0; 0 0]·[0 1; 0 0] = [0 1; 0 0] ∉ I, sehingga I bukan ideal kanan.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa ideal kiri dan kanan dapat berbeda pada gelanggang nonkomutatif.
+- **Notasi:** I menyatakan himpunan matriks dengan entri kolom kedua nol.
+- **Persamaan atau metode:** Periksa R · I dan I · R untuk matriks umum dari R dan I.
+- **Asumsi dan batas:** R = M₂(ℝ) dengan identitas I, dan sifat ideal diuji pada matriks umum.
+- **Contoh penerapan:** [0 1; 0 0] · [1 0; 0 0] = [0 0; 0 0] ∈ I, tetapi [1 0; 0 0] · [0 1; 0 0] ∉ I.
+- **Kesalahan umum:** Menganggap setiap ideal kiri dari gelanggang nonkomutatif juga ideal kanan.
+- **Keterkaitan:** Bab 13 buku ini, Subbab B untuk unit matriks. Bab 3 buku ini, Subbab A untuk gelanggang komutatif.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal kiri, kanan, dan dua sisi</strong></summary>
+<summary><strong>C. Ideal dua sisi pada bilangan bulat</strong></summary>
 
-**Brief:** Uji “Ideal kiri, kanan, dan dua sisi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa nℤ adalah ideal dua sisi dari ℤ untuk setiap n ≥ 1.
+- **Cakupan:** nℤ subgrup aditif ℤ, dan untuk r ∈ ℤ, r · nk = n(rk) ∈ nℤ, sehingga nℤ ideal dua sisi.
+- **Kedalaman:** Untuk n = 6, 6ℤ memuat 0, 6, −6, 12, dan setiap kelipatannya; r · 6k selalu kelipatan 6.
+- **Istilah dan definisi:** Di ℤ, ideal dua sisi berbentuk nℤ, yang dibahas pada Bab 8 sebagai ideal utama.
+- **Notasi:** nℤ = {nk : k ∈ ℤ} menyatakan himpunan kelipatan n.
+- **Persamaan atau metode:** Periksa tertutup terhadap penjumlahan dan negatif, lalu periksa serapan oleh bilangan bulat sembarang.
+- **Asumsi dan batas:** n ≥ 1 bilangan bulat tetap.
+- **Contoh penerapan:** Untuk n = 3 dan r = 5, 5 · 3k = 3(5k) ∈ 3ℤ.
+- **Kesalahan umum:** Menganggap nℤ tetap ideal jika n bukan bilangan bulat.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk ideal yang dibangkitkan. Bab 2 buku ini, Subbab A untuk bilangan standar.
+
+</details>
+
+<details>
+<summary><strong>D. Subgelanggang yang bukan ideal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan subgelanggang dari ideal dengan contoh ℤ ⊆ ℚ.
+- **Cakupan:** ℤ adalah subgelanggang ℚ, tetapi bukan ideal dua sisi karena (1/2) · 1 = 1/2 ∉ ℤ.
+- **Kedalaman:** Ideal memerlukan serapan terhadap perkalian dengan semua elemen gelanggang, bukan hanya dengan elemen himpunan itu sendiri.
+- **Istilah dan definisi:** Perbedaan ini menjelaskan mengapa uji subgelanggang tidak cukup untuk ideal.
+- **Notasi:** ℚ menyatakan lapangan bilangan rasional.
+- **Persamaan atau metode:** Cari elemen r ∈ R sehingga r · a ∉ I untuk suatu a ∈ I.
+- **Asumsi dan batas:** ℤ ⊆ ℚ dengan ℚ sebagai gelanggang induk.
+- **Contoh penerapan:** Dengan a = 1 ∈ ℤ dan r = 1/2 ∈ ℚ, hasil kali 1/2 tidak berada di ℤ.
+- **Kesalahan umum:** Menganggap ℤ ⊆ ℚ berarti ℤ adalah ideal dari ℚ karena keduanya merupakan gelanggang.
+- **Keterkaitan:** Bab 4 buku ini, Subbab A untuk definisi subgelanggang. Bab 2 buku ini, Subbab A untuk bilangan rasional.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal nol dan ideal penuh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali {0} dan R sebagai ideal dua sisi dari setiap gelanggang.
+- **Cakupan:** {0} tertutup terhadap penjumlahan dan r · 0 = 0 ∈ {0}; R jelas tertutup dan menyerap semua elemen.
+- **Kedalaman:** Ideal yang memuat unit sama dengan R, karena a unit dan a ∈ I memberi 1 = a⁻¹a ∈ I.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa ideal sejati harus tidak memuat unit.
+- **Notasi:** I = R dan I = {0} disebut ideal trivial.
+- **Persamaan atau metode:** Periksa apakah I memuat 1 atau unit lain; bila ya, I = R.
+- **Asumsi dan batas:** R gelanggang bersatuan dan I ideal dua sisi, sehingga gelanggang hasil bagi memiliki identitas.
+- **Contoh penerapan:** Dalam ℤ₆, ideal {0, 2, 4} tidak memuat unit 1 atau 5, sehingga sejati.
+- **Kesalahan umum:** Menganggap setiap ideal memuat 0 saja.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi gelanggang. Bab 14 buku ini untuk ideal prima dan maksimal.
 
 </details>
 
@@ -16484,44 +16838,94 @@
 <details>
 <summary><strong>Bab 8: Ideal yang dibangkitkan oleh himpunan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal yang dibangkitkan oleh himpunan” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal yang dibangkitkan oleh himpunan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Ideal terkecil yang memuat himpunan tertentu, ideal utama, serta penjumlahan dan irisan ideal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal yang dibangkitkan oleh himpunan” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat menentukan ideal yang dibangkitkan oleh satu atau beberapa elemen pada ℤ dan gelanggang kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal yang dibangkitkan oleh himpunan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Ideal yang dibangkitkan pada gelanggang bersatuan komutatif. Bentuk umum pada gelanggang nonkomutatif hanya disebut sebagai catatan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal yang dibangkitkan oleh himpunan</strong></summary>
+<summary><strong>A. Definisi ideal yang dibangkitkan</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Ideal yang dibangkitkan oleh himpunan” dalam Gelanggang dan Ideal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ⟨S⟩ sebagai irisan semua ideal yang memuat S, yaitu ideal terkecil yang memuat S.
+- **Cakupan:** ⟨S⟩ adalah ideal dengan S ⊆ ⟨S⟩ dan ⟨S⟩ ⊆ I untuk setiap ideal I yang memuat S.
+- **Kedalaman:** Dalam ℤ, ⟨6⟩ = 6ℤ karena 6ℤ adalah ideal terkecil yang memuat 6.
+- **Istilah dan definisi:** Ideal yang dibangkitkan menyediakan cara sistematis untuk menyebut ideal melalui generator.
+- **Notasi:** ⟨S⟩ menyatakan ideal yang dibangkitkan oleh S.
+- **Persamaan atau metode:** Cari ideal yang memuat S, lalu periksa bahwa tidak ada yang lebih kecil.
+- **Asumsi dan batas:** S sebarang himpunan bagian R, dan ⟨S⟩ dicari sebagai ideal terkecil yang memuatnya.
+- **Contoh penerapan:** Untuk S = ∅, ⟨∅⟩ = {0} karena {0} adalah ideal terkecil.
+- **Kesalahan umum:** Menganggap ⟨S⟩ selalu sama dengan S.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk definisi ideal. Buku 11 Bab 4 untuk subgrup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal yang dibangkitkan oleh himpunan</strong></summary>
+<summary><strong>B. Ideal yang dibangkitkan oleh dua bilangan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal yang dibangkitkan oleh himpunan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal yang dibangkitkan oleh himpunan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal yang dibangkitkan oleh himpunan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal yang dibangkitkan oleh himpunan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal yang dibangkitkan oleh himpunan” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan ⟨a, b⟩ di ℤ melalui pembagi persekutuan terbesar.
+- **Cakupan:** Di ℤ, ⟨2, 3⟩ = ℤ karena 3 − 2 = 1 ∈ ⟨2, 3⟩, dan ⟨4, 6⟩ = 2ℤ.
+- **Kedalaman:** Untuk ⟨4, 6⟩, 6 − 4 = 2 ∈ ideal, sehingga 2ℤ ⊆ ⟨4, 6⟩; sebaliknya 4, 6 ∈ 2ℤ memberi ⟨4, 6⟩ ⊆ 2ℤ.
+- **Istilah dan definisi:** Pendekatan ini menghubungkan ideal bilangan dengan pembagi persekutuan terbesar.
+- **Notasi:** ⟨a, b⟩ menyatakan ideal yang dibangkitkan oleh a dan b.
+- **Persamaan atau metode:** Cari kombinasi selisih atau penjumlahan untuk memperoleh generator yang lebih kecil.
+- **Asumsi dan batas:** a, b ∈ ℤ dianggap sebagai bilangan bulat sembarang, tanpa asumsi bilangan positif.
+- **Contoh penerapan:** Dari 2 = 6 − 4 ∈ ⟨4, 6⟩, diperoleh 2ℤ ⊆ ⟨4, 6⟩.
+- **Kesalahan umum:** Menganggap ⟨4, 6⟩ = 4ℤ karena 4 muncul pertama.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk bilangan standar. Buku 01 Bab 7 untuk sifat bilangan bulat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal yang dibangkitkan oleh himpunan</strong></summary>
+<summary><strong>C. Ideal utama</strong></summary>
 
-**Brief:** Uji “Ideal yang dibangkitkan oleh himpunan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal utama sebagai ideal yang dibangkitkan oleh satu elemen.
+- **Cakupan:** Dalam gelanggang komutatif bersatuan, ⟨a⟩ = aR = {ar : r ∈ R}.
+- **Kedalaman:** Di ℤ, ⟨6⟩ = 6ℤ, dan ⟨−6⟩ = 6ℤ karena −6 dan 6 saling asosiasi.
+- **Istilah dan definisi:** Ideal utama menjadi bentuk paling sederhana dan sering dipakai pada domain ideal utama di Buku 13.
+- **Notasi:** aR menyatakan himpunan kelipatan a oleh elemen gelanggang.
+- **Persamaan atau metode:** Hitung semua hasil kali a · r untuk r ∈ R, lalu periksa keanggotaannya.
+- **Asumsi dan batas:** R komutatif dan bersatuan.
+- **Contoh penerapan:** Di ℤ₆, ⟨2⟩ = {0, 2, 4} karena 2 · 1 = 2, 2 · 2 = 4, dan 2 · 3 = 0.
+- **Kesalahan umum:** Menganggap ⟨a⟩ selalu sama dengan {a}.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk gelanggang komutatif. Buku 13 Bab 6 untuk domain ideal utama.
+
+</details>
+
+<details>
+<summary><strong>D. Penjumlahan dan irisan ideal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa I + J dan I ∩ J kembali merupakan ideal jika I dan J ideal.
+- **Cakupan:** I + J = {i + j : i ∈ I, j ∈ J} dan I ∩ J keduanya ideal dari R.
+- **Kedalaman:** Di ℤ, 2ℤ + 3ℤ = ℤ dan 2ℤ ∩ 3ℤ = 6ℤ.
+- **Istilah dan definisi:** Operasi ini memungkinkan pembentukan ideal baru dari ideal yang sudah diketahui.
+- **Notasi:** I + J dan I ∩ J menyatakan jumlah dan irisan himpunan ideal.
+- **Persamaan atau metode:** Periksa tertutup terhadap penjumlahan dan serapan oleh R untuk setiap ideal.
+- **Asumsi dan batas:** I dan J ideal dua sisi di R.
+- **Contoh penerapan:** Untuk 2 + 3 = 5 ∈ 2ℤ + 3ℤ, dan 2ℤ + 3ℤ memuat 1 = 3 − 2.
+- **Kesalahan umum:** Menganggap I ∪ J selalu ideal.
+- **Keterkaitan:** Bab 7 buku ini, Subbab A untuk definisi ideal. Bab 2 buku ini, Subbab A untuk bilangan standar.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: himpunan kosong</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali ⟨∅⟩ = {0} sebagai kasus batas dalam setiap gelanggang.
+- **Cakupan:** Ideal terkecil yang memuat himpunan kosong adalah {0}, karena {0} selalu ideal.
+- **Kedalaman:** Dalam ℤ₆, ⟨∅⟩ = {0} dan bukan ℤ₆.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa ideal yang dibangkitkan harus didefinisikan sebagai irisan semua ideal.
+- **Notasi:** ∅ menyatakan himpunan kosong.
+- **Persamaan atau metode:** Periksa bahwa {0} memenuhi definisi ideal dan tidak memuat elemen lain.
+- **Asumsi dan batas:** R gelanggang sembarang, termasuk R = {0} sebagai kasus yang diperiksa terpisah.
+- **Contoh penerapan:** Di ℤ₆, {0} adalah ideal, sehingga ⟨∅⟩ = {0}.
+- **Kesalahan umum:** Menganggap ⟨∅⟩ = R, padahal ⟨∅⟩ adalah {0} karena {0} sudah merupakan ideal.
+- **Keterkaitan:** Bab 7 buku ini, Subbab E untuk ideal nol. Bab 1 buku ini, Subbab A untuk definisi gelanggang.
 
 </details>
 
@@ -16530,44 +16934,94 @@
 <details>
 <summary><strong>Bab 9: Gelanggang hasil bagi oleh ideal</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang hasil bagi oleh ideal” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi oleh ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Konstruksi gelanggang R/I dari ideal dua sisi I dengan operasi pada koset, dan syarat keterdefinisian operasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Gelanggang hasil bagi oleh ideal” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat membentuk gelanggang hasil bagi, memeriksa keterdefinisian operasi, dan menghitung ukuran hasil bagi pada contoh kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang hasil bagi oleh ideal” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konstruksi R/I untuk ideal dua sisi. Teorema isomorfisme dibahas di Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang hasil bagi oleh ideal</strong></summary>
+<summary><strong>A. Definisi gelanggang hasil bagi</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Gelanggang hasil bagi oleh ideal” pada Gelanggang dan Ideal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan R/I sebagai himpunan koset a + I dengan operasi (a + I) + (b + I) = (a + b) + I dan (a + I)(b + I) = ab + I.
+- **Cakupan:** Jika I ideal dua sisi, R/I adalah gelanggang dengan operasi koset di atas dan elemen nol I.
+- **Kedalaman:** ℤ/6ℤ memiliki enam koset: 0 + 6ℤ, 1 + 6ℤ, sampai 5 + 6ℤ.
+- **Istilah dan definisi:** Gelanggang hasil bagi memperkecil gelanggang dengan menyatukan elemen yang berselisih di I.
+- **Notasi:** a + I menyatakan koset yang memuat a.
+- **Persamaan atau metode:** Hitung operasi pada wakil koset, lalu periksa hasilnya tidak bergantung pada pilihan wakil.
+- **Asumsi dan batas:** I adalah ideal dua sisi dari R, sehingga operasi koset pada R/I terdefinisi dengan baik.
+- **Contoh penerapan:** Di ℤ/6ℤ, (2 + 6ℤ)(4 + 6ℤ) = 8 + 6ℤ = 2 + 6ℤ.
+- **Kesalahan umum:** Menganggap R/I memiliki operasi yang sama untuk setiap ideal I tanpa syarat.
+- **Keterkaitan:** Buku 11 Bab 9 untuk grup hasil bagi. Bab 7 buku ini, Subbab A untuk ideal dua sisi.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang hasil bagi oleh ideal</strong></summary>
+<summary><strong>B. Syarat keterdefinisian</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang hasil bagi oleh ideal” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang hasil bagi oleh ideal</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang hasil bagi oleh ideal”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang hasil bagi oleh ideal</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang hasil bagi oleh ideal” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa perkalian koset terdefinisi dengan baik bila I ideal dua sisi.
+- **Cakupan:** Jika a + I = a′ + I dan b + I = b′ + I, maka ab − a′b′ = a(b − b′) + (a − a′)b′ ∈ I, karena I menyerap perkalian.
+- **Kedalaman:** Di ℤ/6ℤ, 2 + 6ℤ = 8 + 6ℤ dan 3 + 6ℤ = 9 + 6ℤ, sehingga 2 · 3 + 6ℤ = 8 · 9 + 6ℤ = 0 + 6ℤ.
+- **Istilah dan definisi:** Syarat ini adalah alasan utama ideal dua sisi, bukan sekadar subgrup, dibutuhkan untuk hasil bagi gelanggang.
+- **Notasi:** a′ dan b′ menyatakan wakil lain dari koset yang sama.
+- **Persamaan atau metode:** Tulis selisih ab − a′b′ dengan sisipan a b′, lalu gunakan serapan I.
+- **Asumsi dan batas:** a − a′ ∈ I dan b − b′ ∈ I.
+- **Contoh penerapan:** Jika I hanya subgrup aditif, serapan perkalian dapat gagal dan operasi koset tidak terdefinisi.
+- **Kesalahan umum:** Menganggap setiap subgrup aditif I menghasilkan operasi koset yang valid.
+- **Keterkaitan:** Buku 11 Bab 9 untuk syarat keterdefinisian pada grup hasil bagi. Bab 1 buku ini, Subbab D untuk aturan perhitungan.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang hasil bagi oleh ideal</strong></summary>
+<summary><strong>C. Contoh ℤ/nℤ</strong></summary>
 
-**Brief:** Uji “Gelanggang hasil bagi oleh ideal” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤ/nℤ ≅ ℤₙ sebagai gelanggang hasil bagi standar.
+- **Cakupan:** Koset k + nℤ dipetakan ke sisa k mod n, dan pemetaan itu adalah isomorfisme gelanggang.
+- **Kedalaman:** ℤ/6ℤ memiliki 6 elemen, dan ℤ₁₂/⟨4⟩ memiliki 4 elemen karena ⟨4⟩ = {0, 4, 8} berukuran 3.
+- **Istilah dan definisi:** Contoh ini menghubungkan gelanggang sisa bilangan bulat dengan konstruksi hasil bagi umum.
+- **Notasi:** ℤ/nℤ menyatakan gelanggang koset kelipatan n dalam ℤ.
+- **Persamaan atau metode:** Hitung ukuran hasil bagi dengan membagi ukuran gelanggang oleh ukuran ideal bila keduanya berhingga.
+- **Asumsi dan batas:** n ≥ 1 bilangan bulat tetap, dan ℤ/nℤ dibahas sebagai gelanggang hasil bagi standar.
+- **Contoh penerapan:** Dalam ℤ₁₂/⟨4⟩, 1 + ⟨4⟩ = 5 + ⟨4⟩ karena 5 − 1 = 4 ∈ ⟨4⟩, sedangkan 1 + ⟨4⟩ ≠ 2 + ⟨4⟩ karena 2 − 1 = 1 ∉ ⟨4⟩.
+- **Kesalahan umum:** Menganggap ℤ/nℤ selalu sama dengan ℤ untuk setiap n.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ℤₙ. Bab 11 buku ini, Subbab D untuk isomorfisme ℤ/nℤ.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℝ[x]/(x² + 1)</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan koset pada ℝ[x]/(x² + 1) dan bentuk wakil tunggal a + bx.
+- **Cakupan:** Karena x² ≡ −1 modulo (x² + 1), setiap koset ditulis tunggal sebagai a + bx dengan a, b ∈ ℝ.
+- **Kedalaman:** Koset x + (x² + 1) adalah akar kuadrat dari −1 dalam hasil bagi, karena x · x = x² ≡ −1.
+- **Istilah dan definisi:** Contoh ini menjadi jembatan menuju ℂ, yang dibuktikan pada Bab 11.
+- **Notasi:** (x² + 1) menyatakan ideal utama yang dibangkitkan oleh x² + 1.
+- **Persamaan atau metode:** Gunakan pembagian polinomial oleh x² + 1 untuk mereduksi derajat wakil.
+- **Asumsi dan batas:** R = ℝ[x] dengan ideal (x² + 1).
+- **Contoh penerapan:** Polinomial x³ direduksi menjadi −x, karena x³ = x(x² + 1) − x.
+- **Kesalahan umum:** Menganggap ℝ[x]/(x² + 1) sama dengan ℝ.
+- **Keterkaitan:** Bab 12 buku ini untuk gelanggang polinomial. Bab 11 buku ini, Subbab C untuk contoh ℝ[x]/(x² + 1).
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal nol dan ideal penuh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali dua kasus ekstrem hasil bagi: I = {0} dan I = R.
+- **Cakupan:** R/{0} ≅ R, sedangkan R/R adalah gelanggang nol {0} karena semua koset sama dengan R.
+- **Kedalaman:** Dalam ℤ, ℤ/{0} ≅ ℤ dan ℤ/ℤ = {0}.
+- **Istilah dan definisi:** Kedua kasus ini menunjukkan bahwa ukuran hasil bagi berkaitan langsung dengan ukuran ideal.
+- **Notasi:** R/I menyatakan gelanggang hasil bagi.
+- **Persamaan atau metode:** Periksa apakah koset-koset berbeda atau semuanya sama dengan I.
+- **Asumsi dan batas:** I adalah salah satu dari dua ideal trivial, yaitu {0} atau R.
+- **Contoh penerapan:** Di ℤ₆/ℤ₆, semua elemen berada dalam koset nol, sehingga hasilnya gelanggang nol.
+- **Kesalahan umum:** Menganggap R/{0} selalu berhingga.
+- **Keterkaitan:** Bab 7 buku ini, Subbab E untuk ideal nol dan penuh. Bab 2 buku ini, Subbab E untuk gelanggang nol.
 
 </details>
 
@@ -16576,44 +17030,94 @@
 <details>
 <summary><strong>Bab 10: Homomorfisme gelanggang dan kernel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Homomorfisme gelanggang dan kernel” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme gelanggang dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Pemetaan antargelanggang yang mempertahankan penjumlahan dan perkalian, serta kernel sebagai ideal.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Homomorfisme gelanggang dan kernel” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu pemetaan merupakan homomorfisme gelanggang dan menentukan kernelnya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Homomorfisme gelanggang dan kernel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Homomorfisme gelanggang bersatuan. Teorema isomorfisme dibahas di Bab 11.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Homomorfisme gelanggang dan kernel</strong></summary>
+<summary><strong>A. Definisi homomorfisme gelanggang</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Homomorfisme gelanggang dan kernel” dalam Gelanggang dan Ideal dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan homomorfisme gelanggang sebagai pemetaan φ: R → S yang mempertahankan penjumlahan, perkalian, dan identitas.
+- **Cakupan:** φ(a + b) = φ(a) + φ(b), φ(ab) = φ(a)φ(b), dan φ(1) = 1 untuk gelanggang bersatuan.
+- **Kedalaman:** Pemetaan ℤ → ℤₙ dengan a ↦ a mod n adalah homomorfisme gelanggang.
+- **Istilah dan definisi:** Homomorfisme menjaga struktur gelanggang saat berpindah dari R ke S.
+- **Notasi:** φ menyatakan pemetaan antargelanggang.
+- **Persamaan atau metode:** Periksa tiga sifat secara berurutan: penjumlahan, perkalian, dan identitas.
+- **Asumsi dan batas:** R dan S gelanggang bersatuan.
+- **Contoh penerapan:** Untuk a = 7 dan b = 5 pada ℤ → ℤ₆, φ(7 · 5) = 35 mod 6 = 5 dan φ(7)φ(5) = 1 · 5 = 5.
+- **Kesalahan umum:** Menganggap setiap pemetaan yang mempertahankan penjumlahan otomatis mempertahankan perkalian.
+- **Keterkaitan:** Buku 11 Bab 10 untuk homomorfisme grup. Bab 1 buku ini, Subbab B untuk konvensi identitas.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Homomorfisme gelanggang dan kernel</strong></summary>
+<summary><strong>B. Kernel sebagai ideal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Homomorfisme gelanggang dan kernel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Homomorfisme gelanggang dan kernel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Homomorfisme gelanggang dan kernel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Homomorfisme gelanggang dan kernel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Homomorfisme gelanggang dan kernel” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ker φ = {r ∈ R : φ(r) = 0} adalah ideal dua sisi dari R.
+- **Cakupan:** Jika φ(r) = 0 dan s ∈ R, maka φ(sr) = φ(s)φ(r) = 0 dan φ(rs) = 0, sehingga ker φ menyerap perkalian.
+- **Kedalaman:** Kernel dari reduksi ℤ → ℤₙ adalah nℤ, yang merupakan ideal dua sisi dari ℤ.
+- **Istilah dan definisi:** Sifat ini menghubungkan homomorfisme dengan konstruksi hasil bagi pada Bab 9.
+- **Notasi:** ker φ menyatakan kernel homomorfisme φ.
+- **Persamaan atau metode:** Periksa tertutup terhadap penjumlahan, negatif, dan serapan dari kiri serta kanan.
+- **Asumsi dan batas:** φ: R → S homomorfisme gelanggang.
+- **Contoh penerapan:** Untuk ℤ → ℤ₆, 6 ∈ ker φ dan kelipatan 6 juga berada di kernel.
+- **Kesalahan umum:** Menganggap kernel selalu memuat 1.
+- **Keterkaitan:** Buku 11 Bab 10 untuk kernel grup. Bab 7 buku ini, Subbab A untuk ideal dua sisi.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Homomorfisme gelanggang dan kernel</strong></summary>
+<summary><strong>C. Contoh homomorfisme dan bukan homomorfisme</strong></summary>
 
-**Brief:** Uji “Homomorfisme gelanggang dan kernel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Memberi contoh homomorfisme dan pemetaan yang gagal sebagai homomorfisme gelanggang.
+- **Cakupan:** Reduksi ℤ → ℤₙ adalah homomorfisme, sedangkan φ(a) = 2a pada ℤ bukan karena φ(1) = 2 ≠ 1.
+- **Kedalaman:** Untuk φ(a) = 2a, φ(1 · 1) = 2 tetapi φ(1)φ(1) = 4, sehingga perkalian gagal.
+- **Istilah dan definisi:** Contoh gagal menunjukkan bahwa penjumlahan saja tidak cukup untuk menjadi homomorfisme gelanggang.
+- **Notasi:** 2a menyatakan hasil kali bilangan bulat a dengan 2.
+- **Persamaan atau metode:** Periksa φ(1), φ(a + b), dan φ(ab) secara terpisah.
+- **Asumsi dan batas:** φ didefinisikan pada ℤ dengan rumus φ(a) = 2a, dan hanya sifat penjumlahan dan perkalian yang diuji.
+- **Contoh penerapan:** φ(a + b) = 2a + 2b memang benar, tetapi φ(ab) = 2ab sedangkan φ(a)φ(b) = 4ab.
+- **Kesalahan umum:** Menganggap setiap pemetaan linear dari ℤ ke ℤ adalah homomorfisme gelanggang.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk definisi gelanggang. Bab 2 buku ini, Subbab A untuk bilangan standar.
+
+</details>
+
+<details>
+<summary><strong>D. Injektivitas dan kernel</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membuktikan bahwa homomorfisme gelanggang injektif jika dan hanya jika ker φ = {0}.
+- **Cakupan:** Jika φ(a) = φ(b), maka φ(a − b) = 0, sehingga a − b ∈ ker φ; bila ker φ = {0}, maka a = b.
+- **Kedalaman:** Reduksi ℤ → ℤₙ tidak injektif karena kernelnya nℤ ≠ {0} untuk n ≥ 2.
+- **Istilah dan definisi:** Injektivitas memudahkan identifikasi R sebagai subgelanggang dari S.
+- **Notasi:** a − b ∈ ker φ menyatakan selisih kedua elemen berada di kernel.
+- **Persamaan atau metode:** Gunakan sifat aditif φ(a − b) = φ(a) − φ(b), lalu manfaatkan kernel.
+- **Asumsi dan batas:** φ homomorfisme gelanggang.
+- **Contoh penerapan:** Untuk inklusi ℤ ⊆ ℚ, kernelnya {0} sehingga injektif.
+- **Kesalahan umum:** Menganggap setiap homomorfisme yang surjektif juga injektif.
+- **Keterkaitan:** Buku 11 Bab 11 untuk isomorfisme dan invarian. Bab 11 buku ini untuk teorema isomorfisme gelanggang.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pemetaan nol dan identitas</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa pemetaan nol bukan homomorfisme gelanggang bersatuan, kecuali target adalah gelanggang nol.
+- **Cakupan:** Untuk φ(a) = 0, φ(1) = 0 ≠ 1 bila S bukan gelanggang nol, sehingga φ gagal mempertahankan identitas.
+- **Kedalaman:** Pada S = {0}, pemetaan nol menjadi homomorfisme karena 0 = 1 di S.
+- **Istilah dan definisi:** Kasus ini menunjukkan perlunya syarat φ(1) = 1 dalam konvensi bersatuan.
+- **Notasi:** 0 menyatakan elemen nol gelanggang target.
+- **Persamaan atau metode:** Periksa φ(1) dan bandingkan dengan identitas gelanggang target.
+- **Asumsi dan batas:** S gelanggang bersatuan, sehingga syarat φ(1) = 1 dapat diuji dengan jelas.
+- **Contoh penerapan:** Di ℤ → ℤ₆, pemetaan nol gagal karena φ(1) = 0 ≠ 1 dalam ℤ₆.
+- **Kesalahan umum:** Menganggap setiap pemetaan konstan adalah homomorfisme.
+- **Keterkaitan:** Bab 1 buku ini, Subbab B untuk konvensi identitas. Bab 3 buku ini, Subbab B untuk keunikan identitas.
 
 </details>
 
@@ -16622,44 +17126,94 @@
 <details>
 <summary><strong>Bab 11: Teorema isomorfisme gelanggang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Teorema isomorfisme gelanggang” sebagai keterampilan terukur: pembaca harus membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme gelanggang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Fokus bab:** Teorema isomorfisme gelanggang: homomorfisme surjektif menginduksi isomorfisme dari hasil bagi oleh kernel.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan sifat ruang atau transformasi yang terlibat dalam “Teorema isomorfisme gelanggang” dan menghubungkannya dengan basis, dimensi, kernel, atau citra bila relevan.
+**Capaian bab:** Pembaca dapat menerapkan teorema isomorfisme gelanggang untuk mengenali hasil bagi yang setara dengan gelanggang lain.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Teorema isomorfisme gelanggang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Teorema isomorfisme untuk homomorfisme surjektif. Kasus nonsurjektif hanya dibahas sebagai catatan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Teorema isomorfisme gelanggang</strong></summary>
+<summary><strong>A. Pernyataan teorema</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Teorema isomorfisme gelanggang” dalam Gelanggang dan Ideal; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema isomorfisme pertama untuk gelanggang.
+- **Cakupan:** Jika φ: R → S homomorfisme surjektif dengan kernel I, maka R/I ≅ S melalui r + I ↦ φ(r).
+- **Kedalaman:** Untuk φ: ℤ → ℤₙ, kernelnya nℤ dan φ surjektif, sehingga ℤ/nℤ ≅ ℤₙ.
+- **Istilah dan definisi:** Teorema ini memberi cara mengenali hasil bagi tanpa menghitung koset satu per satu.
+- **Notasi:** R/I ≅ S menyatakan kedua gelanggang isomorfik.
+- **Persamaan atau metode:** Periksa tiga syarat: φ homomorfisme, φ surjektif, dan kernelnya I.
+- **Asumsi dan batas:** φ: R → S dengan ker φ = I.
+- **Contoh penerapan:** Untuk φ(a) = a mod 6 dari ℤ ke ℤ₆, ker φ = 6ℤ dan ℤ/6ℤ ≅ ℤ₆.
+- **Kesalahan umum:** Menganggap teorema berlaku tanpa syarat surjektif.
+- **Keterkaitan:** Bab 10 buku ini, Subbab B untuk kernel sebagai ideal. Buku 11 Bab 12 untuk teorema isomorfisme pertama grup.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Teorema isomorfisme gelanggang</strong></summary>
+<summary><strong>B. Bukti singkat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Teorema isomorfisme gelanggang” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Teorema isomorfisme gelanggang</strong></summary>
-
-**Brief:** Susun alur metode untuk “Teorema isomorfisme gelanggang”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Teorema isomorfisme gelanggang</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Teorema isomorfisme gelanggang” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa pemetaan ψ(r + I) = φ(r) terdefinisi baik, homomorfisme, injektif, dan surjektif.
+- **Cakupan:** Jika r + I = r′ + I, maka r − r′ ∈ I = ker φ, sehingga φ(r) = φ(r′); hal ini membuat ψ terdefinisi baik.
+- **Kedalaman:** Untuk ℤ → ℤₙ, ψ(k + nℤ) = k mod n, dan ψ jelas bijektif.
+- **Istilah dan definisi:** Bukti menggabungkan sifat keterdefinisian hasil bagi dan sifat homomorfisme.
+- **Notasi:** ψ menyatakan pemetaan dari R/I ke S.
+- **Persamaan atau metode:** Periksa keterdefinisian, sifat aditif dan perkalian, injektivitas dari kernel, lalu surjektivitas dari φ.
+- **Asumsi dan batas:** φ surjektif dan I = ker φ.
+- **Contoh penerapan:** Bila ψ(r + I) = ψ(r′ + I), maka φ(r − r′) = 0 sehingga r − r′ ∈ I.
+- **Kesalahan umum:** Menganggap ψ hanya perlu terdefinisi baik tanpa injektif.
+- **Keterkaitan:** Buku 11 Bab 12 untuk bukti teorema isomorfisme grup. Bab 9 buku ini, Subbab B untuk keterdefinisian.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Teorema isomorfisme gelanggang</strong></summary>
+<summary><strong>C. Contoh ℝ[x]/(x² + 1) ≅ ℂ</strong></summary>
 
-**Brief:** Uji “Teorema isomorfisme gelanggang” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℝ[x]/(x² + 1) isomorfik dengan ℂ melalui evaluasi di i.
+- **Cakupan:** φ: ℝ[x] → ℂ dengan φ(p) = p(i) adalah homomorfisme surjektif, dan kernelnya adalah (x² + 1).
+- **Kedalaman:** Surjektif karena φ(a + bx) = a + bi memuat setiap bilangan kompleks a + bi; kernel karena p(i) = 0 jika dan hanya jika x² + 1 membagi p.
+- **Istilah dan definisi:** Contoh ini menjelaskan mengapa ℂ dapat dikonstruksi dari ℝ tanpa menyebut akar kompleks sebelumnya.
+- **Notasi:** p(i) menyatakan nilai polinomial p dengan x diganti i.
+- **Persamaan atau metode:** Gunakan pembagian polinomial oleh x² + 1, lalu evaluasi di i untuk sisa linear.
+- **Asumsi dan batas:** R = ℝ[x] dan S = ℂ dengan evaluasi di i sebagai homomorfisme surjektif.
+- **Contoh penerapan:** Untuk p = x³ + 1, p(i) = −i + 1, dan sisa pembagian oleh x² + 1 adalah −x + 1.
+- **Kesalahan umum:** Menganggap φ injektif karena ℝ[x] memuat banyak polinomial.
+- **Keterkaitan:** Buku 14 Bab 7 untuk konstruksi ekstensi dengan menambahkan akar. Bab 9 buku ini, Subbab D untuk hasil bagi ℝ[x]/(x² + 1).
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ/nℤ ≅ ℤₙ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghitung ukuran hasil bagi ℤ/nℤ melalui teorema isomorfisme.
+- **Cakupan:** Dari φ: ℤ → ℤₙ surjektif dengan kernel nℤ, diperoleh |ℤ/nℤ| = |ℤₙ| = n.
+- **Kedalaman:** ℤ/12ℤ ≅ ℤ₁₂, sehingga ukurannya 12.
+- **Istilah dan definisi:** Pendekatan ini membuat pengecekan ukuran lebih cepat daripada membuat daftar koset.
+- **Notasi:** |R/I| menyatakan banyak elemen hasil bagi.
+- **Persamaan atau metode:** Cari kernel homomorfisme surjektif, lalu baca ukuran gelanggang target.
+- **Asumsi dan batas:** n ≥ 1 bilangan bulat; teorema diterapkan pada homomorfisme reduksi modulo n.
+- **Contoh penerapan:** Untuk n = 7, ℤ/7ℤ ≅ ℤ₇ sehingga hasil bagi berukuran 7.
+- **Kesalahan umum:** Menganggap ukuran hasil bagi selalu sama dengan ukuran gelanggang asal.
+- **Keterkaitan:** Bab 2 buku ini, Subbab B untuk ℤₙ. Bab 9 buku ini, Subbab C untuk contoh ℤ/nℤ.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: homomorfisme tidak surjektif</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa tanpa surjektivitas, teorema hanya memberi R/ker φ ≅ im φ.
+- **Cakupan:** Untuk inklusi ι: ℤ → ℚ, ker ι = {0} dan im ι = ℤ, sehingga ℤ/{0} ≅ ℤ, tetapi bukan ℚ.
+- **Kedalaman:** Kasus ini menunjukkan bahwa target S dapat lebih besar daripada bayangan φ.
+- **Istilah dan definisi:** Versi umum teorema selalu memakai bayangan, bukan target.
+- **Notasi:** im φ menyatakan bayangan homomorfisme φ.
+- **Persamaan atau metode:** Bandingkan bayangan dengan target; bila sama, teorema menghasilkan isomorfisme ke target.
+- **Asumsi dan batas:** φ: R → S homomorfisme sembarang.
+- **Contoh penerapan:** Untuk ι di atas, im ι = ℤ ≠ ℚ sehingga tidak ada isomorfisme R/I ≅ ℚ.
+- **Kesalahan umum:** Menganggap setiap homomorfisme gelanggang menghasilkan isomorfisme ke target.
+- **Keterkaitan:** Bab 10 buku ini, Subbab D untuk injektivitas. Bab 9 buku ini, Subbab A untuk hasil bagi oleh ideal.
 
 </details>
 
@@ -16668,44 +17222,94 @@
 <details>
 <summary><strong>Bab 12: Gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Gelanggang polinomial”.
+**Fokus bab:** Gelanggang polinomial R[x] dengan koefisien di R, derajat, evaluasi, dan perilaku pembagi nol pada polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Gelanggang polinomial”.
+**Capaian bab:** Pembaca dapat menjumlahkan dan mengalikan polinomial, menentukan derajat, dan menghitung nilai polinomial pada elemen gelanggang.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Gelanggang polinomial dalam satu peubah dengan koefisien di gelanggang. Polinomial banyak peubah tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang polinomial</strong></summary>
+<summary><strong>A. Definisi gelanggang polinomial</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Gelanggang polinomial” dalam Gelanggang dan Ideal. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan R[x] sebagai himpunan ekspresi Σ aᵢxⁱ dengan hanya berhingga koefisien tak nol.
+- **Cakupan:** R[x] adalah gelanggang dengan penjumlahan koefisien demi koefisien dan perkalian konvolusi, yaitu (Σ aᵢxⁱ)(Σ bⱼxʲ) = Σ(Σ aᵢbⱼ)xᵏ.
+- **Kedalaman:** (x + 1)(x − 1) = x² − 1 di ℤ[x], dengan koefisien x¹ muncul dari 1 · x + x · (−1) = 0.
+- **Istilah dan definisi:** Gelanggang polinomial memperluas gelanggang koefisien dengan elemen baru x.
+- **Notasi:** x menyatakan peubah yang tidak berada di R.
+- **Persamaan atau metode:** Kalikan setiap suku dan kumpulkan koefisien pada pangkat yang sama.
+- **Asumsi dan batas:** R gelanggang, dan x peubah baru.
+- **Contoh penerapan:** Di ℤ₂[x], (x + 1)² = x² + 2x + 1 = x² + 1 karena 2 = 0.
+- **Kesalahan umum:** Menganggap x adalah elemen dari R.
+- **Keterkaitan:** Buku 03 Bab 1 untuk definisi derajat dan representasi polinomial. Bab 1 buku ini, Subbab A untuk definisi gelanggang.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang polinomial</strong></summary>
+<summary><strong>B. Derajat polinomial</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang polinomial” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan derajat polinomial tak nol sebagai pangkat tertinggi dengan koefisien tak nol.
+- **Cakupan:** Jika f = Σ aᵢxⁱ dengan suku utama aₙ ≠ 0, maka deg f = n; polinomial nol tidak memiliki derajat dalam konvensi standar.
+- **Kedalaman:** Di ℤ[x], deg((x + 1)(x² − x + 1)) = deg(x³ + 1) = 3.
+- **Istilah dan definisi:** Derajat membantu menilai ukuran dan kompleksitas polinomial.
+- **Notasi:** deg f menyatakan derajat polinomial f.
+- **Persamaan atau metode:** Cari pangkat tertinggi dengan koefisien tak nol, lalu periksa hasil kali.
+- **Asumsi dan batas:** f, g ∈ R[x] tak nol, sehingga derajat keduanya terdefinisi dengan konvensi standar.
+- **Contoh penerapan:** Jika f = 3x² + 1 dan g = 2x, deg(fg) = deg f + deg g = 3 karena koefisien x³ adalah 6.
+- **Kesalahan umum:** Menganggap deg(fg) = deg f + deg g selalu berlaku di sembarang R.
+- **Keterkaitan:** Buku 03 Bab 2 untuk koefisien dan suku utama. Bab 3 buku ini, Subbab C untuk pembagi nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang polinomial</strong></summary>
+<summary><strong>C. Evaluasi polinomial</strong></summary>
 
-**Brief:** Uji “Gelanggang polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan evaluasi f(a) untuk a ∈ R pada gelanggang komutatif R, dan menunjukkan bahwa evaluasi mempertahankan operasi.
+- **Cakupan:** Pemetaan f ↦ f(a) dari R[x] ke R adalah homomorfisme gelanggang jika R komutatif dan bersatuan.
+- **Kedalaman:** Untuk f = x² + 1 dan a = 2 di ℤ[x], f(2) = 5, dan untuk g = x, (fg)(2) = 10 = f(2)g(2).
+- **Istilah dan definisi:** Evaluasi menghubungkan polinomial dengan nilainya, dan menjadi dasar teorema isomorfisme pada Bab 11.
+- **Notasi:** f(a) menyatakan hasil substitusi a ke dalam f.
+- **Persamaan atau metode:** Ganti x dengan a, lalu hitung hasilnya dalam R.
+- **Asumsi dan batas:** R komutatif bersatuan dan a ∈ R.
+- **Contoh penerapan:** Untuk f = x² + x dan a = −1 di ℤ, f(−1) = 0 sehingga −1 adalah akar.
+- **Kesalahan umum:** Menganggap f(a) selalu didefinisikan pada gelanggang nonkomutatif tanpa syarat.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor dan evaluasi polinomial. Bab 11 buku ini untuk teorema isomorfisme gelanggang.
+
+</details>
+
+<details>
+<summary><strong>D. Pembagi nol di polinomial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa polinomial di atas gelanggang dengan pembagi nol dapat memiliki pembagi nol tak nol.
+- **Cakupan:** Di ℤ₄[x], (2x)(2x) = 4x² = 0, sehingga 2x adalah pembagi nol tak nol.
+- **Kedalaman:** Di ℤ₄[x], 2x ≠ 0 tetapi kuadratnya nol, sesuai karakteristik 4 pada koefisien.
+- **Istilah dan definisi:** Contoh ini menjelaskan bahwa gelanggang polinomial mewarisi pembagi nol dari koefisiennya.
+- **Notasi:** 2x menyatakan polinomial dengan koefisien 2 pada x.
+- **Persamaan atau metode:** Kalikan koefisien dengan konvolusi, lalu reduksi koefisien modulo 4.
+- **Asumsi dan batas:** Koefisien di ℤ₄, sehingga perhitungan koefisien dilakukan modulo 4.
+- **Contoh penerapan:** Di ℤ₄[x], (2 + x)(2 + x) = 4 + 4x + x² = x², bukan nol, sehingga bukan contoh pembagi nol.
+- **Kesalahan umum:** Menganggap R[x] selalu tanpa pembagi nol jika R tanpa pembagi nol.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk nilpoten. Bab 3 buku ini, Subbab C untuk pembagi nol.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: konstanta dan polinomial nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali konstanta sebagai polinomial derajat nol dan R sebagai himpunan bagian R[x].
+- **Cakupan:** Setiap a ∈ R dipandang sebagai polinomial konstan a, dan polinomial konstan tak nol memiliki derajat 0.
+- **Kedalaman:** Di ℤ[x], polinomial 5 memiliki derajat 0, sedangkan polinomial nol tidak memiliki derajat.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa derajat polinomial nol diberi konvensi tersendiri.
+- **Notasi:** a ∈ R menyatakan konstanta.
+- **Persamaan atau metode:** Periksa derajat polinomial tak nol, lalu tandai polinomial nol secara terpisah.
+- **Asumsi dan batas:** f ∈ R[x] dengan R komutatif, sehingga evaluasi f(a) terdefinisi tanpa ambiguitas urutan.
+- **Contoh penerapan:** Di ℤ₂[x], polinomial 1 memiliki derajat 0; polinomial 0 tidak memiliki derajat.
+- **Kesalahan umum:** Menganggap polinomial nol memiliki derajat nol.
+- **Keterkaitan:** Buku 03 Bab 1 untuk representasi polinomial. Bab 2 buku ini, Subbab E untuk gelanggang nol.
 
 </details>
 
@@ -16714,44 +17318,94 @@
 <details>
 <summary><strong>Bab 13: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Gelanggang matriks dan contoh nonkomutatif” sebagai keterampilan terukur: pembaca harus melakukan perhitungan matriks terkait “Gelanggang matriks dan contoh nonkomutatif” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Fokus bab:** Gelanggang matriks Mₙ(R) sebagai contoh utama gelanggang nonkomutatif, dengan unit, pembagi nol, dan elemen idempoten.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan perhitungan matriks terkait “Gelanggang matriks dan contoh nonkomutatif” dengan memeriksa ordo, syarat invertibilitas, dan validasi hasil.
+**Capaian bab:** Pembaca dapat menunjukkan nonkomutatif, menemukan invers, pembagi nol, dan idempoten pada matriks 2 × 2.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Gelanggang matriks dan contoh nonkomutatif” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Gelanggang matriks dengan entri di gelanggang komutatif sederhana. Gelanggang matriks umum dan representasi modul tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
+<summary><strong>A. Nonkomutatif pada matriks</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Gelanggang matriks dan contoh nonkomutatif” dalam Gelanggang dan Ideal, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa Mₙ(R) gelanggang nonkomutatif untuk n ≥ 2 dan R tidak nol.
+- **Cakupan:** Untuk A = [0 1; 0 0] dan B = [0 0; 1 0], AB = [1 0; 0 0] dan BA = [0 0; 0 1], sehingga AB ≠ BA.
+- **Kedalaman:** Contoh ini menunjukkan bahwa perkalian matriks tidak komutatif secara umum.
+- **Istilah dan definisi:** Sifat nonkomutatif memengaruhi definisi ideal kiri dan kanan.
+- **Notasi:** Mₙ(R) menyatakan himpunan matriks n × n dengan entri di R.
+- **Persamaan atau metode:** Hitung AB dan BA dengan aturan baris kali kolom, lalu bandingkan.
+- **Asumsi dan batas:** R gelanggang bersatuan dan n ≥ 2.
+- **Contoh penerapan:** Untuk n = 1, M₁(R) = R sehingga komutatif; nonkomutatif hanya muncul untuk n ≥ 2.
+- **Kesalahan umum:** Menganggap M₂(R) komutatif karena entrinya komutatif.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk contoh M₂(ℝ). Bab 3 buku ini, Subbab A untuk gelanggang komutatif.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
+<summary><strong>B. Unit dan invers matriks</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Gelanggang matriks dan contoh nonkomutatif” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
-
-**Brief:** Susun alur metode untuk “Gelanggang matriks dan contoh nonkomutatif”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Gelanggang matriks dan contoh nonkomutatif” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan unit M₂(ℝ), yaitu matriks dengan invers dalam M₂(ℝ).
+- **Cakupan:** A ∈ M₂(ℝ) adalah unit jika dan hanya jika det A ≠ 0, dan invers dihitung dari adjugat dibagi determinan.
+- **Kedalaman:** Untuk A = [1 1; 0 1], det A = 1 dan A⁻¹ = [1 −1; 0 1], sehingga A · A⁻¹ = I.
+- **Istilah dan definisi:** Unit matriks membentuk grup GL₂(ℝ) terhadap perkalian.
+- **Notasi:** GL₂(ℝ) menyatakan grup unit M₂(ℝ).
+- **Persamaan atau metode:** Hitung determinan, lalu jika tak nol, bentuk invers dengan rumus adjugat.
+- **Asumsi dan batas:** A ∈ M₂(ℝ) dengan entri real, dan keberadaan invers dilihat dari determinan.
+- **Contoh penerapan:** Untuk A = [1 2; 2 4], det A = 0 sehingga A bukan unit.
+- **Kesalahan umum:** Menganggap setiap matriks tak nol adalah unit.
+- **Keterkaitan:** Buku 06 Bab 7 untuk invers matriks dan syarat keberadaannya. Buku 06 Bab 13 untuk determinan, invers, dan adjugat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
+<summary><strong>C. Pembagi nol matriks</strong></summary>
 
-**Brief:** Uji “Gelanggang matriks dan contoh nonkomutatif” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa M₂(ℝ) memiliki pembagi nol tak nol.
+- **Cakupan:** Untuk A = [1 0; 0 0] dan B = [0 0; 0 1], AB = [0 0; 0 0] walaupun A ≠ 0 dan B ≠ 0.
+- **Kedalaman:** Gelanggang matriks tidak memiliki sifat domain, sehingga pembatalan perkalian tidak selalu berlaku.
+- **Istilah dan definisi:** Contoh ini menegaskan perbedaan antara gelanggang matriks dan gelanggang bilangan bulat.
+- **Notasi:** AB = 0 menyatakan hasil kali dua matriks tak nol adalah matriks nol.
+- **Persamaan atau metode:** Cari dua matriks tak nol dengan kolom dan baris yang saling tegak lurus pada entri nol.
+- **Asumsi dan batas:** A, B ∈ M₂(ℝ) tak nol, dan perkalian dihitung dengan aturan baris kali kolom.
+- **Contoh penerapan:** Dari AB = 0 dan A tak nol, B tidak dapat dibatalkan dari persamaan AX = AY.
+- **Kesalahan umum:** Menganggap M₂(ℝ) adalah domain karena entrinya adalah bilangan real.
+- **Keterkaitan:** Bab 3 buku ini, Subbab C untuk pembagi nol. Buku 07 Bab 14 untuk kernel dan citra.
+
+</details>
+
+<details>
+<summary><strong>D. Elemen idempoten matriks</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mendefinisikan matriks idempoten sebagai P dengan P² = P.
+- **Cakupan:** Matriks P = [1 0; 0 0] memenuhi P² = P, sehingga idempoten; sifat ini sama dengan proyeksi pada sumbu pertama.
+- **Kedalaman:** Untuk Q = [1 1; 0 0], Q² = [1 1; 0 0] = Q, sehingga Q juga idempoten.
+- **Istilah dan definisi:** Idempoten matriks berkaitan dengan proyeksi linear pada ruang vektor.
+- **Notasi:** P² menyatakan hasil kali P dengan dirinya sendiri.
+- **Persamaan atau metode:** Hitung P², lalu bandingkan dengan P.
+- **Asumsi dan batas:** P ∈ M₂(ℝ) dengan P² dihitung langsung dari definisi perkalian matriks.
+- **Contoh penerapan:** Untuk R = [2 0; 0 0], R² = [4 0; 0 0] ≠ R, sehingga R bukan idempoten.
+- **Kesalahan umum:** Menganggap setiap matriks dengan banyak nol adalah idempoten.
+- **Keterkaitan:** Bab 5 buku ini, Subbab D untuk idempoten. Buku 07 Bab 14 untuk kernel dan citra proyeksi.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: n = 1</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali M₁(R) sebagai gelanggang yang sama dengan R.
+- **Cakupan:** Karena setiap matriks 1 × 1 adalah skalar, M₁(R) ≅ R dan M₁(R) komutatif.
+- **Kedalaman:** Kasus ini menunjukkan bahwa sifat nonkomutatif hanya muncul untuk n ≥ 2.
+- **Istilah dan definisi:** Batas n = 1 membantu memisahkan contoh nonkomutatif dari yang komutatif.
+- **Notasi:** M₁(R) menyatakan gelanggang matriks 1 × 1.
+- **Persamaan atau metode:** Periksa hasil kali dua matriks 1 × 1, yaitu hasil kali skalar.
+- **Asumsi dan batas:** R komutatif, sehingga kasus M₁(R) dapat dibandingkan langsung dengan R.
+- **Contoh penerapan:** Untuk [a][b] = [ab] = [b][a], sehingga M₁(ℤ) komutatif.
+- **Kesalahan umum:** Menganggap M₁(R) berbeda dari R.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk perbandingan komutatif. Bab 3 buku ini, Subbab A untuk gelanggang komutatif.
 
 </details>
 
@@ -16760,44 +17414,94 @@
 <details>
 <summary><strong>Bab 14: Ideal prima dan maksimal sebagai pengantar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Ideal prima dan maksimal sebagai pengantar” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan maksimal sebagai pengantar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Ideal prima dan ideal maksimal sebagai dua kelas ideal penting, dengan hubungan antara keduanya pada gelanggang komutatif bersatuan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Ideal prima dan maksimal sebagai pengantar” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat menentukan apakah suatu ideal prima atau maksimal pada ℤ, ℤₙ, dan ℤ[x] kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Ideal prima dan maksimal sebagai pengantar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pengantar ideal prima dan maksimal pada gelanggang komutatif bersatuan. Teori lokalisasi dan spektrum tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Ideal prima dan maksimal sebagai pengantar</strong></summary>
+<summary><strong>A. Definisi ideal prima</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Ideal prima dan maksimal sebagai pengantar” dalam Gelanggang dan Ideal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal prima P sebagai ideal sejati dengan sifat ab ∈ P hanya jika a ∈ P atau b ∈ P.
+- **Cakupan:** P ≠ R adalah ideal prima jika ab ∈ P menyiratkan a ∈ P atau b ∈ P, pada gelanggang komutatif.
+- **Kedalaman:** Dalam ℤ, pℤ prima untuk p prima, dan (0) juga prima karena ℤ tanpa pembagi nol.
+- **Istilah dan definisi:** Ideal prima mengukur sejauh mana gelanggang hasil bagi berperilaku seperti domain.
+- **Notasi:** P menyatakan ideal prima.
+- **Persamaan atau metode:** Ambil a, b dengan ab ∈ P, lalu periksa apakah salah satu berada di P.
+- **Asumsi dan batas:** R komutatif bersatuan, dengan ideal prima dan maksimal dibahas pada gelanggang tersebut.
+- **Contoh penerapan:** Di ℤ, 6ℤ bukan prima karena 2 · 3 = 6 ∈ 6ℤ, tetapi 2 ∉ 6ℤ dan 3 ∉ 6ℤ.
+- **Kesalahan umum:** Menganggap setiap ideal sejati adalah prima.
+- **Keterkaitan:** Buku 13 Bab 2 untuk elemen prima dan irreduksibel. Bab 7 buku ini, Subbab A untuk definisi ideal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Ideal prima dan maksimal sebagai pengantar</strong></summary>
+<summary><strong>B. Definisi ideal maksimal</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Ideal prima dan maksimal sebagai pengantar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Ideal prima dan maksimal sebagai pengantar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Ideal prima dan maksimal sebagai pengantar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Ideal prima dan maksimal sebagai pengantar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Ideal prima dan maksimal sebagai pengantar” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan ideal maksimal M sebagai ideal sejati yang tidak termuat secara sejati dalam ideal sejati lain.
+- **Cakupan:** M ≠ R adalah maksimal jika tidak ada ideal J dengan M ⊊ J ⊊ R.
+- **Kedalaman:** Dalam ℤ, pℤ maksimal untuk p prima karena tidak ada bilangan bulat di antara pℤ dan ℤ.
+- **Istilah dan definisi:** Ideal maksimal memberi bentuk hasil bagi yang menjadi medan.
+- **Notasi:** M menyatakan ideal maksimal.
+- **Persamaan atau metode:** Periksa apakah ada ideal di antara M dan R; bila tidak ada, M maksimal.
+- **Asumsi dan batas:** R gelanggang bersatuan, dan ideal maksimal dibahas melalui hasil bagi R/M.
+- **Contoh penerapan:** Di ℤ, 4ℤ bukan maksimal karena 4ℤ ⊊ 2ℤ ⊊ ℤ.
+- **Kesalahan umum:** Menganggap setiap ideal prima juga maksimal.
+- **Keterkaitan:** Bab 8 buku ini, Subbab A untuk ideal yang dibangkitkan. Buku 13 Bab 8 untuk hubungan prima dan irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Ideal prima dan maksimal sebagai pengantar</strong></summary>
+<summary><strong>C. Maksimal menyiratkan prima</strong></summary>
 
-**Brief:** Uji “Ideal prima dan maksimal sebagai pengantar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa pada gelanggang komutatif bersatuan, setiap ideal maksimal adalah prima.
+- **Cakupan:** Jika M maksimal, maka R/M adalah medan; medan tanpa pembagi nol, sehingga M prima.
+- **Kedalaman:** Di ℤ, pℤ maksimal dan prima untuk p prima, sesuai ℤ/pℤ ≅ ℤₚ yang berupa medan.
+- **Istilah dan definisi:** Hubungan ini menjelaskan mengapa ideal maksimal lebih kuat daripada ideal prima.
+- **Notasi:** R/M menyatakan gelanggang hasil bagi oleh ideal maksimal.
+- **Persamaan atau metode:** Tunjukkan R/M adalah medan dengan mencari invers setiap elemen tak nol.
+- **Asumsi dan batas:** M maksimal dalam R komutatif bersatuan.
+- **Contoh penerapan:** Di ℤ₆, ideal (2) dan (3) maksimal, dan keduanya prima karena hasil bagi ℤ₂ dan ℤ₃ adalah medan.
+- **Kesalahan umum:** Menganggap ideal maksimal dan ideal prima selalu sama pada setiap gelanggang.
+- **Keterkaitan:** Bab 9 buku ini, Subbab A untuk hasil bagi oleh ideal. Buku 14 Bab 1 untuk definisi lapangan.
+
+</details>
+
+<details>
+<summary><strong>D. Contoh ℤ[x]</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membedakan ideal prima dan maksimal pada gelanggang polinomial ℤ[x].
+- **Cakupan:** (x) adalah prima di ℤ[x] karena ℤ[x]/(x) ≅ ℤ adalah domain, tetapi tidak maksimal karena ℤ bukan medan.
+- **Kedalaman:** (2, x) adalah maksimal di ℤ[x] karena ℤ[x]/(2, x) ≅ ℤ/2ℤ, yaitu medan dua elemen.
+- **Istilah dan definisi:** Contoh ini memperlihatkan bahwa ideal prima belum tentu maksimal pada gelanggang komutatif bersatuan.
+- **Notasi:** (x) dan (2, x) menyatakan ideal yang dibangkitkan oleh elemen tertulis.
+- **Persamaan atau metode:** Hitung hasil bagi oleh ideal, lalu periksa apakah domain atau medan.
+- **Asumsi dan batas:** ℤ[x] komutatif bersatuan.
+- **Contoh penerapan:** ℤ[x]/(x) ≅ ℤ melalui evaluasi f ↦ f(0), dengan kernel (x).
+- **Kesalahan umum:** Menganggap ℤ[x]/(x) adalah medan.
+- **Keterkaitan:** Bab 12 buku ini untuk gelanggang polinomial. Bab 9 buku ini, Subbab A untuk hasil bagi oleh ideal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal nol dan ℤ₆</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali (0) sebagai prima tetapi tidak maksimal pada ℤ, dan membandingkan dengan ideal di ℤ₆.
+- **Cakupan:** (0) prima di ℤ karena ℤ tanpa pembagi nol, tetapi tidak maksimal karena ℤ/(0) ≅ ℤ bukan medan.
+- **Kedalaman:** Di ℤ₆, (0) bukan prima karena 2 · 3 = 0 ∈ (0), sedangkan 2 ∉ (0) dan 3 ∉ (0).
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa ideal nol prima tergantung pada tidak adanya pembagi nol.
+- **Notasi:** (0) menyatakan ideal nol.
+- **Persamaan atau metode:** Periksa apakah gelanggang hasil bagi adalah domain atau medan.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan, dan ideal prima serta maksimal diperiksa pada contoh kecil.
+- **Contoh penerapan:** Di ℤ₆, (2) = {0, 2, 4} dan (3) = {0, 3} maksimal karena ℤ₆/(2) ≅ ℤ₂ dan ℤ₆/(3) ≅ ℤ₃.
+- **Kesalahan umum:** Menganggap ideal nol selalu prima di setiap gelanggang.
+- **Keterkaitan:** Bab 3 buku ini, Subbab C untuk pembagi nol. Bab 2 buku ini, Subbab B untuk ℤₙ.
 
 </details>
 
@@ -16806,44 +17510,94 @@
 <details>
 <summary><strong>Bab 15: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perbandingan contoh dan kontra contoh gelanggang” sebagai keterampilan terukur: pembaca harus menguji struktur gelanggang/ideal yang terkait dengan “Perbandingan contoh dan kontra contoh gelanggang” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Fokus bab:** Perbandingan contoh gelanggang standar dan penggunaan kontra contoh untuk menguji klaim tentang komutatif, identitas, pembagi nol, dan hasil bagi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menguji struktur gelanggang/ideal yang terkait dengan “Perbandingan contoh dan kontra contoh gelanggang” sambil menyatakan komutativitas, identitas, dan syarat hasil bagi.
+**Capaian bab:** Pembaca dapat memilih satu kontra contoh untuk menolak klaim umum, dan memeriksa hasil hasil bagi pada contoh kecil.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perbandingan contoh dan kontra contoh gelanggang” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada gelanggang dan ideal dasar; lokalisasi, spektrum prima secara penuh, dan kondisi Noetherian menjadi fokus Buku 16. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Perbandingan contoh pada tingkat dasar. Teorema klasifikasi gelanggang tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
+<summary><strong>A. Tabel perbandingan contoh</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Perbandingan contoh dan kontra contoh gelanggang” pada Gelanggang dan Ideal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membandingkan ℤ, ℤ₆, M₂(ℝ), 2ℤ, dan ℝ[x] menurut sifat komutatif, identitas, pembagi nol, dan medan.
+- **Cakupan:** ℤ komutatif, bersatuan, tanpa pembagi nol, bukan medan; ℤ₆ komutatif, bersatuan, dengan pembagi nol; M₂(ℝ) nonkomutatif dengan pembagi nol.
+- **Kedalaman:** 2ℤ tidak bersatuan; ℝ[x] komutatif, bersatuan, tanpa pembagi nol, dan bukan medan.
+- **Istilah dan definisi:** Tabel membantu memilih contoh yang tepat ketika menguji klaim gelanggang.
+- **Notasi:** Tabel menyatakan ringkasan sifat berbagai gelanggang.
+- **Persamaan atau metode:** Periksa setiap sifat pada setiap gelanggang secara terpisah.
+- **Asumsi dan batas:** Gelanggang yang dibandingkan adalah contoh standar Bab 2.
+- **Contoh penerapan:** Di antara contoh bersatuan itu, hanya ℤ dan ℝ[x] yang tanpa pembagi nol.
+- **Kesalahan umum:** Menganggap sebuah sifat berlaku pada seluruh keluarga gelanggang hanya karena berlaku pada satu contoh.
+- **Keterkaitan:** Bab 2 buku ini untuk contoh gelanggang. Bab 13 buku ini untuk gelanggang matriks.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
+<summary><strong>B. Kontra contoh standar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perbandingan contoh dan kontra contoh gelanggang” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perbandingan contoh dan kontra contoh gelanggang”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perbandingan contoh dan kontra contoh gelanggang” dalam Gelanggang dan Ideal; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun kontra contoh untuk klaim umum yang sering salah.
+- **Cakupan:** 2ℤ menolak klaim bahwa setiap gelanggang memiliki identitas; M₂(ℝ) menolak klaim bahwa setiap gelanggang komutatif; ℤ₆ menolak klaim bahwa setiap gelanggang berhingga bersatuan tidak memiliki pembagi nol.
+- **Kedalaman:** Satu kontra contoh cukup untuk menolak klaim umum, sedangkan contoh pendukung tidak membuktikan klaim umum.
+- **Istilah dan definisi:** Kontra contoh membuat argumen lebih ringkas daripada pembuktian panjang.
+- **Notasi:** Kontra contoh menyatakan elemen atau gelanggang yang memenuhi syarat tetapi melanggar kesimpulan.
+- **Persamaan atau metode:** Tentukan syarat klaim, lalu cari contoh yang memenuhi syarat dan melanggar kesimpulan.
+- **Asumsi dan batas:** Klaim tentang gelanggang R.
+- **Contoh penerapan:** Klaim 'setiap gelanggang komutatif tanpa pembagi nol adalah medan' ditolak oleh ℤ, yang tanpa pembagi nol tetapi bukan medan.
+- **Kesalahan umum:** Menganggap bukti untuk beberapa contoh cukup untuk klaim umum.
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk perbandingan komutatif. Bab 3 buku ini, Subbab C untuk pembagi nol.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
+<summary><strong>C. Strategi penentuan sifat yang gagal</strong></summary>
 
-**Brief:** Uji “Perbandingan contoh dan kontra contoh gelanggang” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menentukan aksioma atau sifat yang gagal dengan menguji elemen yang dipilih secara sistematis.
+- **Cakupan:** Untuk memeriksa komutatif, cari pasangan a, b dengan ab ≠ ba; untuk memeriksa pembagi nol, cari a, b ≠ 0 dengan ab = 0.
+- **Kedalaman:** Di M₂(ℝ), pasangan [0 1; 0 0] dan [0 0; 1 0] menolak komutatif, sedangkan [1 0; 0 0] dan [0 0; 0 1] menolak tanpa pembagi nol.
+- **Istilah dan definisi:** Strategi ini mengubah pertanyaan abstrak menjadi perhitungan konkret.
+- **Notasi:** a, b menyatakan elemen gelanggang yang dipilih.
+- **Persamaan atau metode:** Hitung hasil kali dalam dua urutan, lalu bandingkan atau periksa nol.
+- **Asumsi dan batas:** R gelanggang sembarang dengan konvensi bersatuan; kasus gelanggang nol dibahas sebagai batas.
+- **Contoh penerapan:** Di ℤ₆, 2 · 3 = 0 dengan 2, 3 ≠ 0, sehingga ℤ₆ memiliki pembagi nol.
+- **Kesalahan umum:** Menganggap hanya satu pasangan yang harus diuji untuk klaim universal.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk gelanggang komutatif. Bab 13 buku ini, Subbab A untuk matriks nonkomutatif.
+
+</details>
+
+<details>
+<summary><strong>D. Pemeriksaan hasil hasil bagi</strong></summary>
+
+**Brief:**
+- **Tujuan:** Memeriksa hasil hasil bagi dengan membandingkan ukuran dan sifatnya dengan konstruksi lain.
+- **Cakupan:** ℤ₁₂/⟨4⟩ berukuran 4 dan isomorfik dengan ℤ₄, sehingga hasilnya dapat diperiksa dengan dua cara.
+- **Kedalaman:** Dengan menghitung ukuran ideal dan ukuran gelanggang, diperoleh 12 / 3 = 4 yang sesuai dengan ℤ₄.
+- **Istilah dan definisi:** Pemeriksaan ganda ini mengurangi kesalahan dalam pembentukan koset.
+- **Notasi:** Ukuran hasil bagi R/I, yaitu banyak koset berbeda dari I dalam R.
+- **Persamaan atau metode:** Bandingkan hasil perhitungan ukuran dengan gelanggang isomorfik yang diketahui.
+- **Asumsi dan batas:** R = ℤ₁₂ dan I = ⟨4⟩ = {0, 4, 8}, dengan ukuran hasil bagi dihitung dari ukuran ideal.
+- **Contoh penerapan:** ℤ₁₂/⟨4⟩ ≅ ℤ₄ melalui teorema isomorfisme pada Bab 11.
+- **Kesalahan umum:** Menganggap |R/I| selalu sama dengan |I|.
+- **Keterkaitan:** Bab 9 buku ini untuk hasil bagi oleh ideal. Bab 11 buku ini untuk teorema isomorfisme gelanggang.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang nol dan klaim universal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali gelanggang nol sebagai kasus yang sering menjadi pengecualian pada klaim umum.
+- **Cakupan:** Pada {0}, setiap klaim tentang pembagi nol atau karakteristik prima bergantung pada konvensi yang dipakai.
+- **Kedalaman:** Dalam ℤ₁, 1 = 0 sehingga tidak ada unit tak nol dan tidak ada pembagi nol.
+- **Istilah dan definisi:** Kasus ini mengingatkan bahwa klaim universal harus menyebut syarat gelanggang tak nol.
+- **Notasi:** {0} dan ℤ₁ menyatakan gelanggang nol.
+- **Persamaan atau metode:** Periksa apakah klaim memerlukan elemen tak nol; bila ya, gelanggang nol tidak memenuhinya.
+- **Asumsi dan batas:** R gelanggang bersatuan dan komutatif, dengan klaim universal diuji pada elemen yang dipilih.
+- **Contoh penerapan:** Klaim 'setiap gelanggang memiliki pembagi nol' gagal pada ℤ₁ dan ℤ₃ karena ℤ₃ tanpa pembagi nol.
+- **Kesalahan umum:** Menganggap gelanggang nol selalu menjadi kontra contoh bagi setiap klaim.
+- **Keterkaitan:** Bab 2 buku ini, Subbab E untuk gelanggang nol. Bab 3 buku ini, Subbab D untuk gelanggang tanpa pembagi nol.
 
 </details>
 
@@ -16856,63 +17610,117 @@
 <details>
 <summary><strong>Buku 13: Faktorisasi Aljabar: Domain Integral dan Faktorisasi Unik</strong></summary>
 
-**Fokus:** Faktorisasi Aljabar — Domain integral, unit/asosiasi, prima/irreduksibel, domain Euclid, PID, UFD, faktorisasi polinomial, lemma Gauss, Eisenstein, dan contoh kegagalan UFD.
+**Fokus:** Domain integral, unit dan asosiasi, prima dan irreduksibel, domain Euclid, domain ideal utama, domain faktorisasi unik, faktorisasi polinomial, kriteria Eisenstein, lemma Gauss, dan contoh kegagalan faktorisasi unik.
 
 **Level:** Lanjut
 
-**Prasyarat:** Buku 12 untuk gelanggang dan ideal, serta Buku 14 untuk medan dan polinomial di atas medan. Domain integral harus didefinisikan pada Bab 03 sebelum digunakan dalam teorema berikutnya.
+**Posisi dalam seri:** Buku ketigabelas cabang Aljabar. Buku ini memakai gelanggang dan ideal dari Buku 12 untuk memisahkan domain yang memiliki faktorisasi unik dari yang tidak.
+
+**Prasyarat:** Buku 12 (gelanggang, ideal, dan hasil bagi), Buku 03 Bab 6 (algoritma pembagian dan sisa), dan Buku 14 Bab 1 (lapangan dan sublapangan) untuk contoh medan dan polinomial atas medan. Konsep domain integral dibangun dari awal pada Bab 3.
+
+**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 membangun unit, prima, irreduksibel, dan domain integral. Bab 4 sampai Bab 8 membahas algoritma pembagian, domain Euclid, domain ideal utama, dan domain faktorisasi unik. Bab 9 sampai Bab 12 membahas faktorisasi polinomial, kriteria Eisenstein, lemma Gauss, dan perluasan ke gelanggang polinomial. Bab 13 sampai Bab 15 membahas kegagalan, bilangan aljabar, dan strategi pembuktian.
 
 **Tujuan buku:** Membedakan kelas domain dan menjelaskan kapan faktorisasi elemen bersifat unik.
 
-**Cakupan:** Domain integral, unit/asosiasi, prima/irreduksibel, domain Euclid, PID, UFD, faktorisasi polinomial, lemma Gauss, Eisenstein, dan contoh kegagalan UFD.
+**Cakupan:** Domain integral, unit dan asosiasi, prima dan irreduksibel, domain Euclid, domain ideal utama, domain faktorisasi unik, faktorisasi polinomial, lemma Gauss, kriteria Eisenstein, dan contoh kegagalan faktorisasi unik.
 
-**Batas cakupan:** Teori ideal dan lokalisasi secara umum tidak diulang; faktorisasi ideal di gelanggang bilangan dibahas di Buku 24.
+**Batas cakupan:** Teori bilangan aljabar lanjutan, seperti teori ideal Dedekind dan kelas ideal, tidak dicakup. Bilangan aljabar hanya dibahas sebagai contoh pada Bab 14.
 
-**Hasil belajar:** Membedakan unit, asosiasi, elemen prima, dan irreduksibel; menguji domain Euclid, PID, dan UFD; menerapkan lemma Gauss dan kriteria Eisenstein; membangun contoh kegagalan faktorisasi unik.
+**Hasil belajar:** Menentukan unit dan asosiasi; menguji irreduksibilitas dan primalitas; membedakan domain Euclid, domain ideal utama, dan domain faktorisasi unik; menerapkan kriteria Eisenstein dan lemma Gauss; menunjukkan kegagalan faktorisasi unik pada contoh.
 
-**Pola evaluasi:** Nilai pembuktian kriteria domain, penerapan Eisenstein/lemma Gauss, dan kontra contoh faktorisasi unik.
+**Pola evaluasi:** Nilai identifikasi kelas domain, pemeriksaan irreduksibilitas dengan norma atau derajat, dan kontra contoh untuk faktorisasi yang tidak unik.
 
 <details>
 <summary><strong>Bab 1: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Unit, asosiasi, dan faktorisasi trivial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Unit, asosiasi, dan faktorisasi trivial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Unit, asosiasi, dan faktorisasi trivial pada gelanggang komutatif bersatuan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Unit, asosiasi, dan faktorisasi trivial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan unit, memeriksa asosiasi dua elemen, dan menulis faktorisasi trivial.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Unit, asosiasi, dan faktorisasi trivial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Konsep dasar pada gelanggang komutatif bersatuan. Faktorisasi tak trivial dibahas mulai Bab 2.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
+<summary><strong>A. Unit pada gelanggang komutatif</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Unit, asosiasi, dan faktorisasi trivial” dalam Faktorisasi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan unit sebagai elemen yang memiliki invers perkalian dalam gelanggang komutatif bersatuan.
+- **Cakupan:** a ∈ R adalah unit jika ada b ∈ R dengan ab = 1; himpunan unit R× membentuk grup terhadap perkalian.
+- **Kedalaman:** Di ℤ unit hanya 1 dan −1, sedangkan di ℤ[i] unit adalah 1, −1, i, dan −i.
+- **Istilah dan definisi:** Unit menentukan elemen yang boleh dibagi tanpa mengubah keterbagian suatu faktorisasi.
+- **Notasi:** R× menyatakan himpunan unit gelanggang R.
+- **Persamaan atau metode:** Cari b sehingga ab = 1, atau gunakan norma N(a + bi) = a² + b² untuk membatasi kandidat di ℤ[i].
+- **Asumsi dan batas:** R komutatif bersatuan dan a ∈ R tak nol.
+- **Contoh penerapan:** Di ℤ[i], N(u) = 1 untuk u = i sehingga i merupakan unit dengan invers −i.
+- **Kesalahan umum:** Menganggap setiap elemen tak nol di ℤ[i] adalah unit karena memiliki bagian real dan imajiner.
+- **Keterkaitan:** Buku 12 Bab 5 untuk unit gelanggang. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
+<summary><strong>B. Asosiasi</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Unit, asosiasi, dan faktorisasi trivial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Unit, asosiasi, dan faktorisasi trivial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Unit, asosiasi, dan faktorisasi trivial” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan asosiasi: a dan b berasosiasi jika a = ub untuk suatu unit u.
+- **Cakupan:** a ~ b jika ada unit u dengan a = ub; relasi ini adalah relasi ekuivalensi pada elemen tak nol.
+- **Kedalaman:** Di ℤ, 6 dan −6 berasosiasi karena 6 = (−1)(−6); di ℤ[i], 2 dan 2i berasosiasi karena 2i = i · 2.
+- **Istilah dan definisi:** Asosiasi memungkinkan faktorisasi ditulis hanya sampai unit, sehingga bentuknya tunggal.
+- **Notasi:** a ~ b menyatakan a dan b berasosiasi.
+- **Persamaan atau metode:** Periksa apakah rasio a/b merupakan unit; jika ya, a dan b berasosiasi.
+- **Asumsi dan batas:** a, b tak nol dalam gelanggang komutatif bersatuan.
+- **Contoh penerapan:** Di ℤ[i], 3 dan 3 − 3i tidak berasosiasi karena (3 − 3i)/3 = 1 − i bukan unit.
+- **Kesalahan umum:** Menganggap a dan b berasosiasi hanya jika a = b secara harfiah.
+- **Keterkaitan:** Bab 7 buku ini untuk domain faktorisasi unik. Buku 12 Bab 5 untuk grup unit.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
+<summary><strong>C. Faktorisasi trivial</strong></summary>
 
-**Brief:** Uji “Unit, asosiasi, dan faktorisasi trivial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan faktorisasi trivial sebagai faktorisasi yang hanya memuat satu faktor, atau faktor unit.
+- **Cakupan:** Jika a tak nol dan bukan unit, faktorisasi a = a · 1 disebut trivial; faktorisasi a = bc dengan b dan c bukan unit disebut tak trivial.
+- **Kedalaman:** Di ℤ, 6 = 6 · 1 trivial, sedangkan 6 = 2 · 3 tak trivial.
+- **Istilah dan definisi:** Pemisahan antara faktorisasi trivial dan tak trivial menjadi dasar definisi irreduksibel.
+- **Notasi:** Faktorisasi trivial menyatakan penulisan dengan satu faktor non unit.
+- **Persamaan atau metode:** Tulis a sebagai hasil kali dua elemen, lalu periksa apakah salah satunya unit.
+- **Asumsi dan batas:** a nonnol dan bukan unit dalam gelanggang R.
+- **Contoh penerapan:** Di ℤ[i], 5 = (2 + i)(2 − i) adalah faktorisasi tak trivial, karena kedua faktor bukan unit.
+- **Kesalahan umum:** Menganggap setiap faktorisasi dengan dua faktor adalah tak trivial.
+- **Keterkaitan:** Bab 2 buku ini, Subbab A untuk irreduksibel. Buku 03 Bab 9 untuk faktorisasi atas bilangan real.
+
+</details>
+
+<details>
+<summary><strong>D. Unit dan ideal utama</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menghubungkan unit dengan ideal utama: a adalah unit jika dan hanya jika (a) = R.
+- **Cakupan:** Jika a unit, maka 1 = a⁻¹a ∈ (a), sehingga (a) memuat 1 dan karenanya (a) = R; sebaliknya, 1 ∈ (a) memberi unit a.
+- **Kedalaman:** Di ℤ, (6) = 6ℤ ≠ ℤ sehingga 6 bukan unit, sedangkan (−1) = ℤ.
+- **Istilah dan definisi:** Hubungan ini menjembatani teori unit dengan teori ideal dari Buku 12.
+- **Notasi:** (a) menyatakan ideal utama yang dibangkitkan oleh a.
+- **Persamaan atau metode:** Periksa apakah 1 berada dalam (a); bila ya, a unit.
+- **Asumsi dan batas:** R komutatif bersatuan dan a ∈ R.
+- **Contoh penerapan:** Di ℤ[i], (1 + i) ≠ ℤ[i] karena norma 2 bukan 1, sehingga 1 + i bukan unit.
+- **Kesalahan umum:** Menganggap (a) = {a} untuk setiap elemen a.
+- **Keterkaitan:** Buku 12 Bab 8 untuk ideal yang dibangkitkan. Bab 6 buku ini untuk domain ideal utama.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: nol dan unit</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus nol dan unit, yang tidak dianggap prima atau irreduksibel.
+- **Cakupan:** 0 tidak berasosiasi dengan elemen tak nol mana pun, dan unit tidak memiliki faktorisasi tak trivial.
+- **Kedalaman:** Di ℤ, 0 tidak berasosiasi dengan 1 atau −1, dan 1 tidak dapat ditulis sebagai hasil kali dua non unit.
+- **Istilah dan definisi:** Kasus ini penting karena definisi prima dan irreduksibel selalu mensyaratkan elemen nonnol dan bukan unit.
+- **Notasi:** 0 menyatakan elemen nol gelanggang.
+- **Persamaan atau metode:** Periksa nonnol dan bukan unit sebelum menerapkan definisi irreduksibel atau prima.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan, dan kasus nol diperiksa secara terpisah dari unit.
+- **Contoh penerapan:** Di ℤ[i], elemen i termasuk unit sehingga bukan irreduksibel walaupun norma-nya 1.
+- **Kesalahan umum:** Menganggap 1 adalah irreduksibel karena tidak dapat dibagi oleh bilangan lain.
+- **Keterkaitan:** Buku 12 Bab 5 untuk unit gelanggang. Bab 2 buku ini, Subbab E untuk kasus unit dan nol.
 
 </details>
 
@@ -16921,44 +17729,94 @@
 <details>
 <summary><strong>Bab 2: Elemen prima dan irreduksibel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Elemen prima dan irreduksibel” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Elemen prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Fokus bab:** Elemen irreduksibel dan elemen prima sebagai dua konsep pengganti pembagian dalam gelanggang komutatif.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Elemen prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Capaian bab:** Pembaca dapat menguji irreduksibilitas dan primalitas pada bilangan bulat dan gelanggang bilangan sederhana.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Elemen prima dan irreduksibel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi dan hubungan dasar dalam domain integral. Hubungan lanjutan dibahas pada Bab 8.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Elemen prima dan irreduksibel</strong></summary>
+<summary><strong>A. Elemen irreduksibel</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Elemen prima dan irreduksibel” pada Faktorisasi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen irreduksibel sebagai elemen nonnol dan bukan unit yang tidak dapat ditulis sebagai hasil kali dua non unit.
+- **Cakupan:** p nonnol dan bukan unit adalah irreduksibel jika p = ab selalu mengakibatkan a unit atau b unit.
+- **Kedalaman:** Di ℤ, 2, 3, dan 5 irreduksibel, sedangkan 6 tidak karena 6 = 2 · 3.
+- **Istilah dan definisi:** Irreduksibel adalah versi untuk faktorisasi dari bilangan prima pada bilangan bulat.
+- **Notasi:** p menyatakan elemen yang diuji.
+- **Persamaan atau metode:** Tulis p = ab dan periksa apakah salah satu faktor merupakan unit.
+- **Asumsi dan batas:** R domain integral dan p ∈ R.
+- **Contoh penerapan:** Di ℤ[i], norma 3 adalah 9; faktorisasi tak trivial membutuhkan dua elemen bernorma 3, dan a² + b² = 3 tidak memiliki solusi bulat, sehingga 3 irreduksibel.
+- **Kesalahan umum:** Menganggap bilangan prima di ℤ selalu irreduksibel di ℤ[i].
+- **Keterkaitan:** Bab 1 buku ini, Subbab C untuk faktorisasi trivial. Buku 03 Bab 9 untuk faktorisasi atas bilangan real.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Elemen prima dan irreduksibel</strong></summary>
+<summary><strong>B. Elemen prima</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Elemen prima dan irreduksibel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Elemen prima dan irreduksibel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Elemen prima dan irreduksibel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Elemen prima dan irreduksibel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Elemen prima dan irreduksibel” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan elemen prima p sebagai elemen nonnol dan bukan unit dengan p | ab selalu berarti p | a atau p | b.
+- **Cakupan:** p prima jika p | ab menyiratkan p | a atau p | b, dengan p nonnol dan bukan unit.
+- **Kedalaman:** Di ℤ, p prima jika dan hanya jika |p| bilangan prima.
+- **Istilah dan definisi:** Prima adalah sifat pembagian, sedangkan irreduksibel adalah sifat faktorisasi; keduanya dihubungkan pada Subbab C.
+- **Notasi:** p | a menyatakan p membagi a dalam R.
+- **Persamaan atau metode:** Periksa apakah p membagi hasil kali ab, lalu tentukan faktor mana yang dibagi p.
+- **Asumsi dan batas:** R komutatif bersatuan dan p tak nol bukan unit.
+- **Contoh penerapan:** Di ℤ[i], 5 bukan prima karena 5 | (2 + i)(2 − i) tetapi 5 tidak membagi 2 + i maupun 2 − i.
+- **Kesalahan umum:** Menganggap setiap bilangan bulat tak nol adalah prima.
+- **Keterkaitan:** Buku 12 Bab 14 untuk ideal prima. Bab 8 buku ini untuk hubungan prima dan irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Elemen prima dan irreduksibel</strong></summary>
+<summary><strong>C. Prima menyiratkan irreduksibel</strong></summary>
 
-**Brief:** Uji “Elemen prima dan irreduksibel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa dalam domain integral setiap elemen prima adalah irreduksibel.
+- **Cakupan:** Jika p prima dan p = ab, maka p | ab sehingga p | a atau p | b; misalnya p | a, maka a = pc dan p = pcb, sehingga cb = 1 dan b unit.
+- **Kedalaman:** Di ℤ, 7 prima dan irreduksibel; dari 7 = ab, salah satu faktornya ±1.
+- **Istilah dan definisi:** Arah ini selalu berlaku dalam domain integral, sehingga tidak perlu syarat tambahan.
+- **Notasi:** c dan b menyatakan faktor pada pembuktian.
+- **Persamaan atau metode:** Gunakan sifat pembatalan dalam domain untuk menyimpulkan cb = 1.
+- **Asumsi dan batas:** R domain integral dan p prima.
+- **Contoh penerapan:** Dalam ℤ[i], elemen 3 prima dan karenanya irreduksibel.
+- **Kesalahan umum:** Menganggap arah sebaliknya, yaitu irreduksibel menyiratkan prima, selalu benar.
+- **Keterkaitan:** Bab 3 buku ini untuk domain integral. Bab 8 buku ini untuk hubungan prima dan irreduksibel.
+
+</details>
+
+<details>
+<summary><strong>D. Irreduksibel tidak selalu prima</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa dalam ℤ[√−5], elemen 2 irreduksibel tetapi tidak prima.
+- **Cakupan:** Norma N(a + b√−5) = a² + 5b² bersifat multiplikatif; 2 tidak memiliki faktor non unit karena a² + 5b² = 2 tidak memiliki solusi bulat.
+- **Kedalaman:** Dari 6 = 2 · 3 = (1 + √−5)(1 − √−5), elemen 2 membagi hasil kali tetapi tidak membagi 1 ± √−5.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa dalam gelanggang umum irreduksibel dan prima dapat berbeda.
+- **Notasi:** N menyatakan fungsi norma pada ℤ[√−5].
+- **Persamaan atau metode:** Hitung norma setiap faktor dan periksa apakah norma tersebut dapat sama dengan 2.
+- **Asumsi dan batas:** R = ℤ[√−5] dengan norma N(a + b√−5) = a² + 5b² sebagai alat pemeriksaan.
+- **Contoh penerapan:** Karena N(1 + √−5) = 6 dan N(2) = 4, elemen 1 + √−5 tidak dapat membagi 2 dalam ℤ[√−5].
+- **Kesalahan umum:** Menganggap setiap irreduksibel dalam gelanggang bilangan adalah prima.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk ℤ[√−5]. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: unit dan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa unit dan nol tidak dihitung sebagai prima maupun irreduksibel.
+- **Cakupan:** Unit tidak memenuhi syarat irreduksibel karena memiliki faktorisasi trivial; nol tidak memenuhi syarat karena 0 = 0 · 0.
+- **Kedalaman:** Di ℤ, 1 dan −1 bukan irreduksibel, dan 0 bukan prima walaupun 0 membagi 0.
+- **Istilah dan definisi:** Kasus batas ini menjelaskan syarat nonnol dan bukan unit dalam definisi.
+- **Notasi:** p menyatakan elemen gelanggang.
+- **Persamaan atau metode:** Periksa p nonnol dan bukan unit terlebih dahulu sebelum menerapkan definisi.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan; kasus gelanggang nol dibahas terpisah.
+- **Contoh penerapan:** Di ℤ[i], 1 + i bukan unit dan tidak memiliki faktor non unit selain dirinya dan asosiasinya.
+- **Kesalahan umum:** Menganggap 1 adalah prima karena tidak memiliki pembagi selain 1.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit. Bab 1 buku ini, Subbab B untuk asosiasi.
 
 </details>
 
@@ -16967,44 +17825,94 @@
 <details>
 <summary><strong>Bab 3: Domain integral dan pembagi nol</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain integral dan pembagi nol” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain integral dan pembagi nol”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Domain integral sebagai gelanggang komutatif bersatuan tanpa pembagi nol, dan hubungannya dengan pembatalan.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain integral dan pembagi nol”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat menguji apakah suatu gelanggang sederhana merupakan domain integral dan menerapkan sifat pembatalan.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Domain integral dan pembagi nol” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Domain integral pada gelanggang komutatif bersatuan. Domain Euclid dan domain ideal utama dibahas mulai Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Domain integral dan pembagi nol</strong></summary>
+<summary><strong>A. Definisi domain integral</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Domain integral dan pembagi nol” dalam Faktorisasi Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan domain integral sebagai gelanggang komutatif bersatuan dengan 1 ≠ 0 dan tanpa pembagi nol.
+- **Cakupan:** R adalah domain integral jika R komutatif, memiliki 1 ≠ 0, dan ab = 0 hanya jika a = 0 atau b = 0.
+- **Kedalaman:** ℤ, ℤ[i], dan ℚ[x] adalah domain integral, sedangkan ℤ₆ bukan karena 2 · 3 = 0.
+- **Istilah dan definisi:** Domain integral menjadi kelas gelanggang tempat konsep faktorisasi dapat dibicarakan dengan baik.
+- **Notasi:** R menyatakan gelanggang komutatif bersatuan.
+- **Persamaan atau metode:** Periksa komutatif, keberadaan 1 ≠ 0, dan syarat pembagi nol untuk pasangan tak nol.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan dengan 1 ≠ 0.
+- **Contoh penerapan:** Di ℤ[i], (1 + i)(1 − i) = 2 ≠ 0, dan norma yang multiplikatif menjamin hasil kali dua elemen tak nol tetap tak nol.
+- **Kesalahan umum:** Menganggap setiap gelanggang komutatif bersatuan otomatis merupakan domain integral.
+- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif dan pembagi nol. Buku 12 Bab 13 untuk gelanggang matriks nonkomutatif.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Domain integral dan pembagi nol</strong></summary>
+<summary><strong>B. Pembatalan dalam domain</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Domain integral dan pembagi nol” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Domain integral dan pembagi nol</strong></summary>
-
-**Brief:** Susun alur metode untuk “Domain integral dan pembagi nol”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Domain integral dan pembagi nol</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Domain integral dan pembagi nol” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa dalam domain integral faktor tak nol dapat dibatalkan dari kedua sisi persamaan.
+- **Cakupan:** Jika ab = ac dan a ≠ 0 dalam domain integral, maka a(b − c) = 0 sehingga b = c.
+- **Kedalaman:** Di ℤ, dari 5b = 5c diperoleh b = c karena 5 ≠ 0.
+- **Istilah dan definisi:** Pembatalan memungkinkan argumen faktorisasi yang tunggal dalam domain.
+- **Notasi:** b − c menyatakan selisih dua elemen.
+- **Persamaan atau metode:** Kalikan persamaan dengan selisih dan gunakan tidak adanya pembagi nol.
+- **Asumsi dan batas:** a ≠ 0 dan R domain integral.
+- **Contoh penerapan:** Dalam ℤ₆, 2 · 1 = 2 · 4 tetapi 1 ≠ 4, sehingga pembatalan gagal karena ℤ₆ bukan domain.
+- **Kesalahan umum:** Menganggap pembatalan selalu berlaku di gelanggang komutatif bersatuan.
+- **Keterkaitan:** Buku 12 Bab 2 untuk ℤₙ sebagai gelanggang sisa. Buku 11 Bab 3 untuk pembatalan pada grup.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Domain integral dan pembagi nol</strong></summary>
+<summary><strong>C. Domain dan bilangan prima modulo</strong></summary>
 
-**Brief:** Uji “Domain integral dan pembagi nol” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤₙ merupakan domain integral jika dan hanya jika n prima.
+- **Cakupan:** Jika n prima, ab ≡ 0 mod n menyiratkan n | a atau n | b, sehingga ℤₙ domain; jika n = st dengan 1 < s, t < n, maka s dan t adalah pembagi nol.
+- **Kedalaman:** ℤ₇ adalah domain integral, sedangkan ℤ₈ dan ℤ₆ tidak.
+- **Istilah dan definisi:** Hubungan ini menunjukkan bahwa sifat domain bergantung pada keprimaan modulus.
+- **Notasi:** n prima menyatakan bilangan prima n.
+- **Persamaan atau metode:** Faktorkan n, lalu cari pasangan s, t yang hasil kalinya n.
+- **Asumsi dan batas:** n ≥ 2 bilangan bulat tetap, dan ℤₙ dibahas sebagai gelanggang sisa.
+- **Contoh penerapan:** Di ℤ₉, 3 · 3 = 0 sehingga 3 pembagi nol dan ℤ₉ bukan domain.
+- **Kesalahan umum:** Menganggap ℤₙ adalah domain untuk setiap n yang ganjil.
+- **Keterkaitan:** Buku 12 Bab 2 untuk ℤₙ sebagai gelanggang sisa. Buku 12 Bab 6 untuk karakteristik gelanggang.
+
+</details>
+
+<details>
+<summary><strong>D. Subgelanggang dari domain</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa subgelanggang bersatuan dari domain integral juga merupakan domain integral.
+- **Cakupan:** Jika S subgelanggang R dengan 1 ∈ S, maka S tidak memiliki pembagi nol karena setiap hasil kali dalam S juga dihitung dalam R.
+- **Kedalaman:** ℤ ⊆ ℚ dan ℤ[√2] ⊆ ℝ merupakan domain integral karena induknya domain.
+- **Istilah dan definisi:** Sifat ini memudahkan pengujian domain pada gelanggang bilangan yang dibangun dari domain lain.
+- **Notasi:** S menyatakan subgelanggang R.
+- **Persamaan atau metode:** Periksa bahwa hasil kali dua elemen tak nol di S tetap tak nol di R.
+- **Asumsi dan batas:** R domain integral dan S subgelanggang bersatuan.
+- **Contoh penerapan:** ℤ[√2] ⊆ ℝ, dan (1 + √2)(1 − √2) = −1 ≠ 0 di ℝ, sehingga hasil kali yang tak nol tetap tak nol.
+- **Kesalahan umum:** Menganggap setiap subgelanggang dari domain pasti memiliki pembagi nol.
+- **Keterkaitan:** Buku 12 Bab 4 untuk subgelanggang. Buku 14 Bab 1 untuk lapangan dan sublapangan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: gelanggang nol dan syarat 1 ≠ 0</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa gelanggang nol bukan domain integral karena syarat 1 ≠ 0 tidak terpenuhi.
+- **Cakupan:** Pada {0}, 1 = 0 sehingga syarat 1 ≠ 0 gagal, dan gelanggang nol tidak diterima sebagai domain.
+- **Kedalaman:** Di ℤ₁ = {0}, tidak ada elemen tak nol, tetapi ℤ₁ tetap bukan domain integral menurut definisi ini.
+- **Istilah dan definisi:** Syarat 1 ≠ 0 menjaga agar definisi domain tidak mencakup gelanggang trivial.
+- **Notasi:** 1 ≠ 0 menyatakan identitas dan nol berbeda.
+- **Persamaan atau metode:** Periksa 1 ≠ 0 terlebih dahulu sebelum memeriksa pembagi nol.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan, dengan pembagi nol yang dibahas pada subbab sebelumnya.
+- **Contoh penerapan:** Dalam ℤ₁, 1 = 0 sehingga ℤ₁ gagal menjadi domain walaupun tidak memiliki pembagi nol tak nol.
+- **Kesalahan umum:** Menganggap gelanggang nol adalah domain karena tidak memiliki pembagi nol tak nol.
+- **Keterkaitan:** Buku 12 Bab 2 untuk gelanggang nol. Bab 1 buku ini, Subbab A untuk unit.
 
 </details>
 
@@ -17013,44 +17921,94 @@
 <details>
 <summary><strong>Bab 4: Algoritma pembagian di bilangan bulat</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Algoritma pembagian di bilangan bulat” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian di bilangan bulat”.
+**Fokus bab:** Algoritma pembagian di bilangan bulat, yang menghasilkan hasil bagi dan sisa, serta penerapannya pada pembagi persekutuan terbesar.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Algoritma pembagian di bilangan bulat”.
+**Capaian bab:** Pembaca dapat menghitung hasil bagi dan sisa, serta menentukan pembagi persekutuan terbesar dengan algoritma Euclid.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Algoritma pembagian di bilangan bulat” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Algoritma pembagian pada bilangan bulat. Generalisasi ke domain lain dibahas pada Bab 5.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Algoritma pembagian di bilangan bulat</strong></summary>
+<summary><strong>A. Teorema algoritma pembagian</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Algoritma pembagian di bilangan bulat” dalam Faktorisasi Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan teorema algoritma pembagian: untuk a, b ∈ ℤ dengan b ≠ 0 terdapat q, r ∈ ℤ dengan a = bq + r dan 0 ≤ r < |b|.
+- **Cakupan:** Untuk setiap a dan b ≠ 0, ada tepat satu pasangan q dan r dengan a = bq + r dan 0 ≤ r < |b|.
+- **Kedalaman:** Untuk a = 17 dan b = 5, diperoleh 17 = 5 · 3 + 2 dengan 0 ≤ 2 < 5.
+- **Istilah dan definisi:** Teorema ini menjadi dasar pembagian dengan sisa yang dipakai pada algoritma Euclid.
+- **Notasi:** q dan r menyatakan hasil bagi dan sisa.
+- **Persamaan atau metode:** Cari q sebagai bilangan bulat terbesar dengan bq ≤ a untuk b > 0, lalu hitung r = a − bq.
+- **Asumsi dan batas:** a, b ∈ ℤ dengan b ≠ 0, dan teorema berlaku untuk setiap pasangan seperti itu.
+- **Contoh penerapan:** Untuk a = −17 dan b = 5, diperoleh −17 = 5 · (−4) + 3 dengan 0 ≤ 3 < 5.
+- **Kesalahan umum:** Menganggap sisa r selalu bernilai negatif jika a negatif.
+- **Keterkaitan:** Buku 03 Bab 6 untuk algoritma pembagian polinomial. Bab 5 buku ini untuk domain Euclid.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Algoritma pembagian di bilangan bulat</strong></summary>
+<summary><strong>B. Bukti singkat</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Algoritma pembagian di bilangan bulat” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Algoritma pembagian di bilangan bulat</strong></summary>
-
-**Brief:** Susun alur metode untuk “Algoritma pembagian di bilangan bulat”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Algoritma pembagian di bilangan bulat</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Algoritma pembagian di bilangan bulat” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan keberadaan q dan r dengan prinsip urutan terkecil pada himpunan sisa nonnegatif.
+- **Cakupan:** Himpunan {a − bq : q ∈ ℤ, a − bq ≥ 0} tidak kosong, sehingga memiliki elemen terkecil r; maka r < |b| karena jika r ≥ |b| dapat dikurangi lagi.
+- **Kedalaman:** Untuk a = 23 dan b = 7, himpunan {23 − 7q ≥ 0} memiliki elemen terkecil 2 pada q = 3.
+- **Istilah dan definisi:** Bukti ini memakai prinsip urutan terkecil yang berlaku pada bilangan asli.
+- **Notasi:** q menyatakan bilangan bulat yang dipilih untuk bukti.
+- **Persamaan atau metode:** Ambil elemen terkecil nonnegatif dari bentuk a − bq, lalu tunjukkan bahwa ia lebih kecil dari |b|.
+- **Asumsi dan batas:** a, b ∈ ℤ dengan b ≠ 0, dan sisa nonnegatif terkecil dipilih dari himpunan sisa.
+- **Contoh penerapan:** Jika r ≥ |b| maka r − |b| juga nonnegatif dan lebih kecil, kontradiksi dengan pemilihan r.
+- **Kesalahan umum:** Menganggap bukti hanya berlaku untuk b positif.
+- **Keterkaitan:** Buku 01 Bab 7 untuk sifat aritmetika bilangan. Bab 1 buku ini, Subbab A untuk unit ±1.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Algoritma pembagian di bilangan bulat</strong></summary>
+<summary><strong>C. Pembagian dengan pembagi negatif</strong></summary>
 
-**Brief:** Uji “Algoritma pembagian di bilangan bulat” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa algoritma pembagian tetap berlaku untuk pembagi negatif dengan sisa nonnegatif.
+- **Cakupan:** Jika b < 0, teorema tetap menghasilkan a = bq + r dengan 0 ≤ r < |b|, dengan q dapat negatif atau positif.
+- **Kedalaman:** Untuk a = 7 dan b = −3, diperoleh 7 = (−3)(−2) + 1 dengan 0 ≤ 1 < 3.
+- **Istilah dan definisi:** Hasil ini menyatukan pembagian bilangan positif dan negatif dalam satu bentuk.
+- **Notasi:** |b| menyatakan nilai mutlak pembagi.
+- **Persamaan atau metode:** Gunakan nilai mutlak b untuk batas sisa, lalu sesuaikan tanda q.
+- **Asumsi dan batas:** b ≠ 0 bilangan bulat positif atau negatif, dengan |b| sebagai batas sisa.
+- **Contoh penerapan:** Untuk a = −8 dan b = −3, diperoleh −8 = (−3)(3) + 1 dengan sisa 1.
+- **Kesalahan umum:** Menganggap sisa r sama dengan a mod b dalam semua konvensi bahasa pemrograman.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit. Buku 01 Bab 7 untuk sifat aritmetika bilangan bulat.
+
+</details>
+
+<details>
+<summary><strong>D. Algoritma Euclid untuk pembagi persekutuan terbesar</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan algoritma Euclid untuk menentukan pembagi persekutuan terbesar dengan pembagian berulang.
+- **Cakupan:** gcd(a, b) = gcd(b, r) jika a = bq + r, dan proses berhenti ketika sisanya nol; nilai terakhir yang tak nol adalah gcd.
+- **Kedalaman:** gcd(252, 105): 252 = 2 · 105 + 42, 105 = 2 · 42 + 21, 42 = 2 · 21 + 0, sehingga gcd = 21.
+- **Istilah dan definisi:** Algoritma Euclid menunjukkan bahwa pembagi persekutuan terbesar dapat dihitung tanpa daftar faktor.
+- **Notasi:** gcd menyatakan pembagi persekutuan terbesar.
+- **Persamaan atau metode:** Ulangi pembagian dengan sisa sampai sisa nol, lalu ambil pembagi terakhir.
+- **Asumsi dan batas:** a, b bilangan bulat positif.
+- **Contoh penerapan:** Algoritma Euclid untuk 17 dan 5 menghasilkan 17 = 3 · 5 + 2, 5 = 2 · 2 + 1, sehingga gcd = 1.
+- **Kesalahan umum:** Menganggap gcd selalu sama dengan sisa pertama.
+- **Keterkaitan:** Bab 5 buku ini untuk domain Euclid. Bab 6 buku ini untuk domain ideal utama.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: pembagi satuan dan nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali kasus b = ±1 dan a = 0 sebagai batas algoritma pembagian.
+- **Cakupan:** Jika b = ±1, maka r = 0 dan q = ±a; jika a = 0, maka q = 0 dan r = 0.
+- **Kedalaman:** Untuk a = 9 dan b = 1, diperoleh 9 = 1 · 9 + 0; untuk a = 0 dan b = 4, diperoleh 0 = 4 · 0 + 0.
+- **Istilah dan definisi:** Kasus batas ini memastikan bahwa algoritma tetap berlaku pada pembagi yang paling sederhana.
+- **Notasi:** q dan r pada kasus batas.
+- **Persamaan atau metode:** Periksa nilai b = ±1 dan a = 0 secara langsung dari persamaan.
+- **Asumsi dan batas:** a, b ∈ ℤ dengan b ≠ 0, dan kasus b = ±1 serta a = 0 diperlakukan sebagai batas.
+- **Contoh penerapan:** Untuk b = −1 dan a = 6, diperoleh 6 = (−1)(−6) + 0.
+- **Kesalahan umum:** Menganggap a = 0 tidak memiliki hasil bagi unik.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit ±1. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
 
 </details>
 
@@ -17059,44 +18017,94 @@
 <details>
 <summary><strong>Bab 5: Domain Euclid dan fungsi ukuran</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain Euclid dan fungsi ukuran” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain Euclid dan fungsi ukuran”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Domain Euclid sebagai domain integral yang dilengkapi fungsi ukuran dengan algoritma pembagian, dengan contoh bilangan bulat Gauss dan polinomial.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain Euclid dan fungsi ukuran”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat memeriksa apakah suatu fungsi ukuran membentuk domain Euclid dan menghitung hasil bagi serta sisa pada ℤ[i].
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Domain Euclid dan fungsi ukuran” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Domain Euclid dengan fungsi ukuran yang eksplisit. Hubungan ke domain ideal utama dibahas di Bab 6.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Domain Euclid dan fungsi ukuran</strong></summary>
+<summary><strong>A. Definisi domain Euclid</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Domain Euclid dan fungsi ukuran” dalam Faktorisasi Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan domain Euclid sebagai domain integral R dengan fungsi ukuran N: R \ {0} → ℕ yang memenuhi algoritma pembagian.
+- **Cakupan:** Untuk setiap a, b ∈ R dengan b ≠ 0, ada q, r ∈ R sehingga a = bq + r dengan r = 0 atau N(r) < N(b).
+- **Kedalaman:** ℤ dengan N(a) = |a| dan ℤ[i] dengan N(a + bi) = a² + b² adalah domain Euclid.
+- **Istilah dan definisi:** Domain Euclid memberi cara pembagian yang mirip algoritma Euclid untuk bilangan bulat.
+- **Notasi:** N menyatakan fungsi ukuran pada elemen tak nol.
+- **Persamaan atau metode:** Cari q yang mendekati a/b, lalu periksa apakah sisa r memenuhi N(r) < N(b).
+- **Asumsi dan batas:** R domain integral dan N fungsi ukuran.
+- **Contoh penerapan:** Di ℤ[i], untuk a = 3 dan b = 1 + i, sisa r dapat dipilih sehingga N(r) < N(1 + i) = 2.
+- **Kesalahan umum:** Menganggap setiap domain integral dapat diberi fungsi ukuran Euclid.
+- **Keterkaitan:** Buku 12 Bab 2 untuk contoh gelanggang bilangan. Bab 4 buku ini untuk algoritma pembagian di ℤ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Domain Euclid dan fungsi ukuran</strong></summary>
+<summary><strong>B. Fungsi ukuran multiplikatif</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Domain Euclid dan fungsi ukuran” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Domain Euclid dan fungsi ukuran</strong></summary>
-
-**Brief:** Susun alur metode untuk “Domain Euclid dan fungsi ukuran”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Domain Euclid dan fungsi ukuran</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Domain Euclid dan fungsi ukuran” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa norma N(a + bi) = a² + b² pada ℤ[i] bersifat multiplikatif.
+- **Cakupan:** N(zw) = N(z)N(w) untuk setiap z, w ∈ ℤ[i], dan z adalah unit jika dan hanya jika N(z) = 1.
+- **Kedalaman:** N(2 + i) = 5, dan 5 = (2 + i)(2 − i) dengan N(2 − i) = 5 juga.
+- **Istilah dan definisi:** Sifat multiplikatif membatasi kemungkinan faktor dan memudahkan pencarian unit.
+- **Notasi:** N(z) menyatakan norma bilangan Gauss z.
+- **Persamaan atau metode:** Hitung norma kedua ruas dan bandingkan dengan hasil kali norma faktor.
+- **Asumsi dan batas:** z, w ∈ ℤ[i] dengan norma yang dihitung dari bagian real dan imajiner.
+- **Contoh penerapan:** Untuk z = 1 + 2i dan w = 3 − i, N(z) = 5, N(w) = 10, dan N(zw) = N(5 + 5i) = 50.
+- **Kesalahan umum:** Menganggap N(z + w) = N(z) + N(w) untuk setiap z dan w.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit ±1 dan ±i. Buku 12 Bab 10 untuk pemetaan antargelanggang.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Domain Euclid dan fungsi ukuran</strong></summary>
+<summary><strong>C. Pembagian di ℤ[i]</strong></summary>
 
-**Brief:** Uji “Domain Euclid dan fungsi ukuran” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menghitung hasil bagi dan sisa pada ℤ[i] dengan membagi dalam bilangan kompleks lalu membulatkan ke bilangan Gauss terdekat.
+- **Cakupan:** Jika z/w = x + yi, pilih q dengan bagian real dan imajiner bilangan bulat terdekat; maka N(z − wq) < N(w).
+- **Kedalaman:** 7 + i = (2 + i)(3 − i) membagi habis, dan 3 = (1 + i)(1 − i) + 1 dengan N(1) = 1 < N(1 + i) = 2.
+- **Istilah dan definisi:** Pembagian dengan sisa menunjukkan bahwa ℤ[i] memenuhi definisi domain Euclid.
+- **Notasi:** z/w menyatakan hasil bagi bilangan kompleks.
+- **Persamaan atau metode:** Hitung z·w̄/N(w), lalu bulatkan bagian real dan imajiner.
+- **Asumsi dan batas:** z, w ∈ ℤ[i] dengan w ≠ 0.
+- **Contoh penerapan:** Untuk z = 3 dan w = 1 + i, z·w̄/N(w) = 3(1 − i)/2 = 1.5 − 1.5i, sehingga q = 1 − i dan r = 1.
+- **Kesalahan umum:** Menganggap sisa selalu nol dalam ℤ[i].
+- **Keterkaitan:** Bab 4 buku ini untuk algoritma pembagian. Buku 01 Bab 7 untuk aritmetika bilangan.
+
+</details>
+
+<details>
+<summary><strong>D. Domain Euclid pada polinomial atas medan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa F[x] dengan F medan adalah domain Euclid dengan fungsi ukuran derajat.
+- **Cakupan:** Untuk f, g ∈ F[x] dengan g ≠ 0, algoritma pembagian polinomial memberi f = gq + r dengan r = 0 atau deg r < deg g.
+- **Kedalaman:** Di ℚ[x], x³ = (x² + 1)·x + (−x) dengan deg(−x) = 1 < 2 = deg(x² + 1).
+- **Istilah dan definisi:** Contoh ini menghubungkan teori pembagian polinomial dengan kelas domain Euclid.
+- **Notasi:** deg menyatakan derajat polinomial.
+- **Persamaan atau metode:** Bagi polinomial dengan suku utama pembagi, lalu ulangi sampai derajat sisa lebih kecil.
+- **Asumsi dan batas:** F medan dan f, g ∈ F[x] dengan g ≠ 0, sehingga pembagian polinomial tersedia.
+- **Contoh penerapan:** Di ℚ[x], x² + 3x + 2 = (x + 1)(x + 2) menunjukkan pembagian tanpa sisa.
+- **Kesalahan umum:** Menganggap F[x] adalah domain Euclid untuk setiap gelanggang koefisien R.
+- **Keterkaitan:** Buku 03 Bab 6 untuk algoritma pembagian dan sisa. Buku 03 Bab 5 untuk pembagian panjang polinomial.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ℤ[x] bukan domain Euclid</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa ℤ[x] bukan domain Euclid karena pembagian oleh koefisien selain ±1 tidak selalu menghasilkan sisa berukuran lebih kecil.
+- **Cakupan:** Untuk pembagi 2 dalam ℤ[x], persamaan x = 2q + r tidak dapat dipenuhi dengan r memiliki derajat lebih kecil dari 0.
+- **Kedalaman:** Di ℤ[x], x tidak dapat dibagi oleh 2 dengan sisa berderajat kurang dari 0, sehingga algoritma pembagian gagal.
+- **Istilah dan definisi:** Kasus ini menunjukkan bahwa koefisien gelanggang harus memungkinkan pembagian yang cukup.
+- **Notasi:** x = 2q + r menyatakan persamaan pembagian dalam ℤ[x].
+- **Persamaan atau metode:** Periksa koefisien konstan dan derajat sisa untuk pembagi konstan.
+- **Asumsi dan batas:** R = ℤ[x] dengan pembagi 2.
+- **Contoh penerapan:** Dengan q = q₀ + q₁x + ⋯, koefisien x pada 2q adalah 2q₁, yang tidak dapat sama dengan 1.
+- **Kesalahan umum:** Menganggap ℤ[x] adalah domain Euclid karena ℤ adalah domain Euclid.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk ℤ[x] bukan domain ideal utama. Buku 12 Bab 12 untuk gelanggang polinomial.
 
 </details>
 
@@ -17105,44 +18113,94 @@
 <details>
 <summary><strong>Bab 6: Domain ideal utama</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain ideal utama” sebagai keterampilan terukur: pembaca harus menentukan domain/range dan sifat pemetaan untuk “Domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Fokus bab:** Domain ideal utama sebagai domain integral yang setiap idealnya dibangkitkan oleh satu elemen.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan domain/range dan sifat pemetaan untuk “Domain ideal utama”, lalu menghubungkan rumus dengan representasi grafik atau invers.
+**Capaian bab:** Pembaca dapat membuktikan bahwa domain Euclid adalah domain ideal utama, dan mengenali ideal yang bukan utama.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Domain ideal utama” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Domain ideal utama dan contoh ideal pada ℤ, ℚ[x], dan ℤ[x]. Teori ideal lanjutan tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Domain ideal utama</strong></summary>
+<summary><strong>A. Definisi domain ideal utama</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Domain ideal utama” dalam Faktorisasi Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan domain ideal utama atau PID sebagai domain integral yang setiap idealnya berbentuk (a) untuk suatu a.
+- **Cakupan:** R adalah PID jika untuk setiap ideal I ⊆ R terdapat a ∈ R dengan I = (a) = aR.
+- **Kedalaman:** ℤ, ℚ[x], dan ℤ[i] adalah PID, sedangkan ℤ[x] bukan PID.
+- **Istilah dan definisi:** PID adalah kelas domain yang berada di antara domain Euclid dan domain faktorisasi unik.
+- **Notasi:** (a) menyatakan himpunan kelipatan a dalam R, yaitu aR pada gelanggang komutatif.
+- **Persamaan atau metode:** Untuk ideal I, cari generator a sehingga setiap elemen I adalah kelipatan a.
+- **Asumsi dan batas:** R domain integral, dan ideal diperiksa sebagai himpunan bagian dari R.
+- **Contoh penerapan:** Di ℤ, ideal 4ℤ + 6ℤ = 2ℤ sehingga dibangkitkan oleh 2.
+- **Kesalahan umum:** Menganggap setiap domain integral adalah PID.
+- **Keterkaitan:** Buku 12 Bab 8 untuk ideal yang dibangkitkan. Bab 5 buku ini untuk domain Euclid.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Domain ideal utama</strong></summary>
+<summary><strong>B. Domain Euclid menyiratkan PID</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Domain ideal utama” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Domain ideal utama</strong></summary>
-
-**Brief:** Susun alur metode untuk “Domain ideal utama”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Domain ideal utama</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Domain ideal utama” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa setiap domain Euclid adalah PID dengan memilih elemen tak nol berukuran minimum dalam ideal.
+- **Cakupan:** Jika I ≠ {0}, pilih d ∈ I tak nol dengan N(d) minimum; untuk a ∈ I, a = dq + r dengan r = 0 atau N(r) < N(d), dan r = a − dq ∈ I sehingga r = 0.
+- **Kedalaman:** Di ℤ, ideal 12ℤ + 18ℤ berisi elemen 6 sebagai elemen berukuran minimum, sehingga ideal itu sama dengan 6ℤ.
+- **Istilah dan definisi:** Bukti ini menjelaskan mengapa algoritma pembagian menjamin ideal utama.
+- **Notasi:** d menyatakan elemen minimum dalam ideal.
+- **Persamaan atau metode:** Bandingkan ukuran elemen ideal, lalu gunakan algoritma pembagian untuk membuktikan r = 0.
+- **Asumsi dan batas:** R domain Euclid dengan fungsi ukuran N.
+- **Contoh penerapan:** Untuk ideal yang dibangkitkan oleh 12 dan 18 di ℤ, elemen minimum adalah 6 dan semua elemen kelipatan 6.
+- **Kesalahan umum:** Menganggap elemen berukuran minimum selalu unik dalam setiap domain Euclid.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk definisi domain Euclid. Buku 01 Bab 7 untuk aritmetika bilangan bulat.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Domain ideal utama</strong></summary>
+<summary><strong>C. Contoh ideal utama di ℚ[x]</strong></summary>
 
-**Brief:** Uji “Domain ideal utama” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ideal (x − 1, x² − 2) di ℚ[x] sama dengan seluruh ℚ[x].
+- **Cakupan:** Dari 1 = (x + 1)(x − 1) − (x² − 2), diperoleh 1 ∈ (x − 1, x² − 2), sehingga ideal itu sama dengan ℚ[x] = (1).
+- **Kedalaman:** Hasil ini sesuai dengan fakta bahwa setiap ideal ℚ[x] berbentuk (f) untuk suatu polinomial f.
+- **Istilah dan definisi:** Contoh ini memperlihatkan bagaimana ideal dapat dikecilkan menjadi ideal utama.
+- **Notasi:** (x − 1, x² − 2) menyatakan ideal yang dibangkitkan oleh dua polinomial.
+- **Persamaan atau metode:** Cari kombinasi polinomial yang menghasilkan konstanta tak nol.
+- **Asumsi dan batas:** ℚ[x] sebagai PID dengan generator ideal berupa polinomial monik.
+- **Contoh penerapan:** Dengan (x + 1)(x − 1) = x² − 1 dan x² − 1 − (x² − 2) = 1, kombinasi itu menghasilkan 1.
+- **Kesalahan umum:** Menganggap (x − 1, x² − 2) sama dengan (x² − 3x + 2).
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>D. Ideal yang tidak utama di ℤ[x]</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ideal (2, x) di ℤ[x] tidak utama, sehingga ℤ[x] bukan PID.
+- **Cakupan:** Jika (2, x) = (f), maka f membagi 2 dan x; karena f membagi x dan 2, f konstan dan memenuhi f | 1, sehingga f = ±1.
+- **Kedalaman:** Namun 1 ∉ (2, x) karena setiap elemen (2, x) memiliki suku konstan genap, sehingga (f) = ℤ[x] tidak mungkin.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa tidak setiap domain integral adalah PID.
+- **Notasi:** f menyatakan generator yang diandaikan ada.
+- **Persamaan atau metode:** Bandingkan suku konstan semua elemen ideal dengan suku konstan dari generator.
+- **Asumsi dan batas:** ℤ[x] dengan ideal (2, x).
+- **Contoh penerapan:** Elemen 2 dan x berada di (2, x), tetapi 1 tidak berada di sana karena suku konstanta semua elemen genap.
+- **Kesalahan umum:** Menganggap (2, x) = ℤ[x] karena 2 dan x membangkitkan semua koefisien.
+- **Keterkaitan:** Buku 12 Bab 12 untuk gelanggang polinomial. Buku 12 Bab 14 untuk ideal prima dan maksimal.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal nol dan ideal penuh</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali (0) dan (1) sebagai ideal utama trivial dalam setiap PID.
+- **Cakupan:** (0) adalah ideal yang dibangkitkan oleh 0, dan (1) = R karena 1 adalah unit.
+- **Kedalaman:** Di ℤ, (0) = {0} dan (1) = ℤ, keduanya ideal utama.
+- **Istilah dan definisi:** Kasus ini memastikan definisi PID mencakup ideal nol maupun ideal penuh.
+- **Notasi:** (0) dan (1) menyatakan ideal nol dan ideal penuh.
+- **Persamaan atau metode:** Periksa apakah ideal memuat unit; bila ya, ideal itu adalah R.
+- **Asumsi dan batas:** R domain ideal utama, sehingga (0) dan (1) termasuk ideal utama.
+- **Contoh penerapan:** Di ℚ[x], (0) = {0} dan (1) = ℚ[x], keduanya dibangkitkan satu elemen.
+- **Kesalahan umum:** Menganggap ideal nol bukan ideal utama karena tidak memiliki generator tak nol.
+- **Keterkaitan:** Bab 1 buku ini, Subbab D untuk unit dan ideal penuh. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
 
 </details>
 
@@ -17151,44 +18209,94 @@
 <details>
 <summary><strong>Bab 7: Domain faktorisasi unik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Domain faktorisasi unik” sebagai keterampilan terukur: pembaca harus menerjemahkan “Domain faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Domain faktorisasi unik sebagai domain integral tempat setiap elemen tak nol bukan unit memiliki faktorisasi menjadi irreduksibel yang tunggal sampai urutan dan asosiasi.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Domain faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan apakah suatu faktorisasi unik dalam domain sederhana dan menyebutkan syarat yang membuatnya berlaku.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Domain faktorisasi unik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Definisi dan sifat dasar domain faktorisasi unik. Kegagalan ketunggalan dibahas pada Bab 13.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Domain faktorisasi unik</strong></summary>
+<summary><strong>A. Definisi domain faktorisasi unik</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Domain faktorisasi unik” dalam Faktorisasi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan domain faktorisasi unik atau UFD sebagai domain integral dengan eksistensi dan ketunggalan faktorisasi irreduksibel.
+- **Cakupan:** R adalah UFD jika setiap a ∈ R nonnol bukan unit adalah hasil kali elemen irreduksibel, dan dua faktorisasi hanya berbeda oleh urutan dan asosiasi.
+- **Kedalaman:** ℤ dan ℚ[x] adalah UFD; ℤ[x] juga UFD sebagaimana dibahas pada Bab 11.
+- **Istilah dan definisi:** Kelas UFD menjelaskan mengapa faktorisasi bilangan bulat ke prima dapat dipakai secara umum.
+- **Notasi:** UFD menyatakan domain faktorisasi unik.
+- **Persamaan atau metode:** Tulis a sebagai hasil kali irreduksibel, lalu periksa apakah faktorisasi lain berbeda hanya oleh urutan dan unit.
+- **Asumsi dan batas:** R domain integral dengan 1 ≠ 0, dan faktor diperiksa dengan unit serta asosiasi.
+- **Contoh penerapan:** Di ℤ, 60 = 2 · 2 · 3 · 5, dan faktorisasi lain hanya berbeda oleh urutan atau tanda.
+- **Kesalahan umum:** Menganggap setiap domain integral adalah UFD.
+- **Keterkaitan:** Buku 12 Bab 3 untuk gelanggang komutatif. Bab 2 buku ini untuk elemen prima dan irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Domain faktorisasi unik</strong></summary>
+<summary><strong>B. Irreduksibel menjadi prima dalam UFD</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Domain faktorisasi unik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Domain faktorisasi unik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Domain faktorisasi unik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Domain faktorisasi unik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Domain faktorisasi unik” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa dalam UFD setiap elemen irreduksibel adalah prima.
+- **Cakupan:** Jika p irreduksibel dan p | ab dengan ab = pc, faktorisasi a dan b ke irreduksibel dan ketunggalan menjamin p sama dengan salah satu faktor dari a atau b sampai asosiasi.
+- **Kedalaman:** Di ℤ, 3 irreduksibel dan 3 | 15 = 3 · 5, sehingga 3 membagi salah satu faktor pada faktorisasi 15.
+- **Istilah dan definisi:** Hasil ini menunjukkan bahwa dalam UFD konsep irreduksibel dan prima berimpit.
+- **Notasi:** p | ab menyatakan p membagi hasil kali ab.
+- **Persamaan atau metode:** Gunakan faktorisasi a dan b, lalu bandingkan dengan faktorisasi ab yang mengandung p.
+- **Asumsi dan batas:** p irreduksibel dan R UFD.
+- **Contoh penerapan:** Di ℤ, 2 membagi 6 = 2 · 3 melalui faktor 2 pada faktorisasi 6, sesuai dengan sifat prima.
+- **Kesalahan umum:** Menganggap ketunggalan tidak diperlukan untuk membuktikan bahwa irreduksibel menjadi prima.
+- **Keterkaitan:** Bab 2 buku ini, Subbab C untuk arah prima menuju irreduksibel. Bab 8 buku ini untuk hubungan prima dan irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Domain faktorisasi unik</strong></summary>
+<summary><strong>C. Contoh faktorisasi unik di ℤ</strong></summary>
 
-**Brief:** Uji “Domain faktorisasi unik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa faktorisasi 12 ke elemen irreduksibel tunggal sampai urutan dan asosiasi.
+- **Cakupan:** 12 = 2 · 2 · 3 = (−2)(−2)3 = 2 · (−2) · (−3), dan semuanya sama sampai unit dan urutan.
+- **Kedalaman:** Faktorisasi 12 dengan pasangan (−2, −2, 3) dan (2, 2, 3) dianggap sama karena −2 = (−1) · 2.
+- **Istilah dan definisi:** Contoh sederhana ini memperlihatkan bagaimana ketunggalan bekerja pada bilangan bulat.
+- **Notasi:** Faktor irreduksibel ditulis tanpa memperhatikan tanda.
+- **Persamaan atau metode:** Ubah tanda setiap faktor dengan unit, lalu bandingkan bentuknya.
+- **Asumsi dan batas:** n = 12 ∈ ℤ dengan pembagi 2, 3, 4, dan 6 sebagai contoh faktorisasi.
+- **Contoh penerapan:** Faktorisasi 12 = 2 · 6 tidak irreduksibel karena 6 bukan irreduksibel; faktorisasi prima tetap 2 · 2 · 3.
+- **Kesalahan umum:** Menganggap perbedaan tanda membuat dua faktorisasi berbeda.
+- **Keterkaitan:** Buku 01 Bab 7 untuk sifat aritmetika bilangan. Bab 1 buku ini, Subbab C untuk faktorisasi trivial.
+
+</details>
+
+<details>
+<summary><strong>D. Hubungan PID dan UFD</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan bahwa setiap PID adalah UFD, yang dibuktikan dengan rantai ideal yang menaik.
+- **Cakupan:** Jika R PID, maka setiap rantai ideal yang menaik berhenti, sehingga eksistensi faktorisasi dapat dijamin.
+- **Kedalaman:** ℤ adalah PID dan UFD; ℚ[x] juga memenuhi kedua sifat itu.
+- **Istilah dan definisi:** Pernyataan ini mengurangi pemeriksaan UFD menjadi pemeriksaan PID pada banyak contoh.
+- **Notasi:** Rantai ideal menyatakan barisan ideal I₁ ⊆ I₂ ⊆ ⋯.
+- **Persamaan atau metode:** Periksa apakah R PID, lalu gunakan teorema untuk menyimpulkan UFD.
+- **Asumsi dan batas:** R domain integral, dan syarat ideal utama dikaitkan dengan algoritma Euclid.
+- **Contoh penerapan:** Dari Bab 6, ℚ[x] adalah PID sehingga juga UFD.
+- **Kesalahan umum:** Menganggap setiap UFD adalah PID.
+- **Keterkaitan:** Bab 6 buku ini, Subbab A untuk domain ideal utama. Bab 4 buku ini untuk algoritma pembagian di ℤ.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: unit dan faktorisasi kosong</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali unit sebagai elemen yang tidak memerlukan faktorisasi irreduksibel.
+- **Cakupan:** Unit dipandang sebagai hasil kali kosong atau hanya dikalikan dengan unit, sehingga tidak memiliki faktor irreduksibel.
+- **Kedalaman:** Di ℤ, 1 dan −1 tidak memiliki faktorisasi irreduksibel selain konvensi unit.
+- **Istilah dan definisi:** Kasus ini menjelaskan mengapa definisi UFD hanya mencakup elemen nonnol bukan unit.
+- **Notasi:** Faktorisasi kosong menyatakan tidak ada faktor irreduksibel.
+- **Persamaan atau metode:** Periksa apakah elemen itu unit sebelum mencari faktorisasi.
+- **Asumsi dan batas:** R UFD dengan elemen unit.
+- **Contoh penerapan:** Di ℤ[i], elemen i termasuk unit dan tidak diuraikan menjadi irreduksibel.
+- **Kesalahan umum:** Menganggap 1 perlu ditulis sebagai hasil kali irreduksibel.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit. Bab 13 buku ini untuk contoh kegagalan faktorisasi unik.
 
 </details>
 
@@ -17197,44 +18305,94 @@
 <details>
 <summary><strong>Bab 8: Hubungan prima dan irreduksibel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Hubungan prima dan irreduksibel” sebagai keterampilan terukur: pembaca harus membedakan prima, irreduksibel, dan sifat domain pada “Hubungan prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Fokus bab:** Hubungan antara elemen prima, elemen irreduksibel, dan ideal prima atau maksimal dalam domain integral.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat membedakan prima, irreduksibel, dan sifat domain pada “Hubungan prima dan irreduksibel” serta menerapkan kriteria faktorisasi dengan hipotesis eksplisit.
+**Capaian bab:** Pembaca dapat menjelaskan kapan irreduksibel menjadi prima, dan mengenali contoh ketika kedua konsep berbeda.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Hubungan prima dan irreduksibel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Hubungan prima dan irreduksibel pada domain integral sederhana. Kasus ideal bilangan aljabar dibahas di Bab 14.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Hubungan prima dan irreduksibel</strong></summary>
+<summary><strong>A. Dalam UFD irreduksibel sama dengan prima</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Hubungan prima dan irreduksibel” pada Faktorisasi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa dalam UFD, suatu elemen adalah irreduksibel jika dan hanya jika ia prima.
+- **Cakupan:** Dalam UFD, irreduksibel menyiratkan prima dan sebaliknya prima dalam domain integral selalu irreduksibel.
+- **Kedalaman:** Di ℤ, 7 adalah irreduksibel dan prima; demikian juga 11.
+- **Istilah dan definisi:** Ekuivalensi ini memberi dua cara untuk menguji sifat elemen yang sama.
+- **Notasi:** Irreduksibel dan prima menyatakan dua sifat elemen yang diuji pada Bab 2.
+- **Persamaan atau metode:** Uji apakah elemen irreduksibel, lalu gunakan pembagian oleh faktor untuk mencari prima.
+- **Asumsi dan batas:** R UFD dan p ∈ R tak nol bukan unit.
+- **Contoh penerapan:** Di ℤ[x], elemen x adalah prima karena ℤ[x]/(x) ≅ ℤ adalah domain.
+- **Kesalahan umum:** Menganggap ekuivalensi ini berlaku pada setiap domain integral.
+- **Keterkaitan:** Bab 7 buku ini untuk domain faktorisasi unik. Buku 12 Bab 14 untuk ideal prima dan maksimal.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Hubungan prima dan irreduksibel</strong></summary>
+<summary><strong>B. Irreduksibel tidak selalu prima</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Hubungan prima dan irreduksibel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Hubungan prima dan irreduksibel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Hubungan prima dan irreduksibel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Hubungan prima dan irreduksibel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Hubungan prima dan irreduksibel” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa 3 di ℤ[√−5] irreduksibel tetapi tidak prima, sehingga ekuivalensi gagal ketika UFD tidak berlaku.
+- **Cakupan:** N(3) = 9, dan a² + 5b² = 3 tidak memiliki solusi bulat, sehingga 3 irreduksibel; namun 3 | 6 = (1 + √−5)(1 − √−5) dan 3 tidak membagi 1 ± √−5.
+- **Kedalaman:** Di ℤ[√−5], elemen 3 membagi 6 tetapi tidak membagi kedua faktor 1 + √−5 dan 1 − √−5.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa irreduksibel tanpa ketunggalan faktorisasi dapat gagal menjadi prima.
+- **Notasi:** N menyatakan norma a + b√−5 sebagai a² + 5b².
+- **Persamaan atau metode:** Hitung norma elemen, lalu periksa apakah 3 membagi masing-masing faktor.
+- **Asumsi dan batas:** R = ℤ[√−5] dengan elemen 2, 3, dan 1 ± √−5 sebagai objek pemeriksaan.
+- **Contoh penerapan:** Karena 6 = 2 · 3 = (1 + √−5)(1 − √−5), elemen 3 membagi 6 tetapi bukan pembagi faktor-faktor 1 ± √−5.
+- **Kesalahan umum:** Menganggap 3 prima di ℤ[√−5] hanya karena prima di ℤ.
+- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk ℤ[√−5]. Bab 13 buku ini untuk contoh kegagalan faktorisasi unik.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Hubungan prima dan irreduksibel</strong></summary>
+<summary><strong>C. Ideal prima dan elemen prima</strong></summary>
 
-**Brief:** Uji “Hubungan prima dan irreduksibel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa p prima dalam gelanggang komutatif bersatuan jika dan hanya jika (p) adalah ideal prima.
+- **Cakupan:** (p) ideal prima berarti ab ∈ (p) hanya jika a ∈ (p) atau b ∈ (p), yang setara dengan definisi elemen prima.
+- **Kedalaman:** Di ℤ, (7) = 7ℤ adalah ideal prima karena 7 adalah prima.
+- **Istilah dan definisi:** Hubungan ini memungkinkan penggunaan teori ideal pada teori faktorisasi.
+- **Notasi:** (p) menyatakan ideal utama yang dibangkitkan oleh p.
+- **Persamaan atau metode:** Periksa definisi ideal prima untuk ideal (p), lalu bandingkan dengan definisi elemen prima.
+- **Asumsi dan batas:** R komutatif bersatuan dan p bukan unit.
+- **Contoh penerapan:** Di ℤ, (6) = 6ℤ bukan ideal prima karena 2 · 3 ∈ 6ℤ tetapi 2, 3 ∉ 6ℤ.
+- **Kesalahan umum:** Menganggap setiap ideal utama adalah ideal prima.
+- **Keterkaitan:** Buku 12 Bab 14 untuk ideal prima. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>D. Irreduksibel dan ideal maksimal dalam PID</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan bahwa dalam PID, jika p irreduksibel maka (p) adalah ideal maksimal.
+- **Cakupan:** Jika (p) ⊆ I ⊆ R dengan I = (a), maka p = ab; irreduksibilitas memberi b unit atau a unit, sehingga I = (p) atau I = R.
+- **Kedalaman:** Di ℤ, (5) maksimal karena 5 irreduksibel; ℤ/5ℤ adalah medan dengan lima elemen.
+- **Istilah dan definisi:** Pernyataan ini menghubungkan irreduksibel pada domain dengan medan hasil bagi.
+- **Notasi:** (p) ⊆ I menyatakan ideal I memuat (p).
+- **Persamaan atau metode:** Gunakan generator I dan sifat irreduksibel untuk memastikan I sama dengan (p) atau R.
+- **Asumsi dan batas:** R PID dan p irreduksibel.
+- **Contoh penerapan:** Di ℤ[x], (x) tidak maksimal karena ℤ[x]/(x) ≅ ℤ bukan medan, sehingga syarat PID tidak dapat dihilangkan.
+- **Kesalahan umum:** Menganggap setiap elemen irreduksibel di domain menghasilkan ideal maksimal.
+- **Keterkaitan:** Buku 14 Bab 1 untuk lapangan. Bab 6 buku ini, Subbab A untuk domain ideal utama.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ideal nol dan elemen nol</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa (0) adalah ideal prima dalam domain integral, tetapi 0 bukan elemen prima menurut definisi.
+- **Cakupan:** (0) prima karena ab = 0 hanya jika a = 0 atau b = 0 dalam domain; namun definisi elemen prima mensyaratkan p nonnol.
+- **Kedalaman:** Di ℤ, (0) = {0} prima, sedangkan 0 tidak dihitung sebagai elemen prima.
+- **Istilah dan definisi:** Perbedaan ini menunjukkan bahwa ideal prima dan elemen prima tidak selalu identik pada kasus nol.
+- **Notasi:** (0) menyatakan ideal nol.
+- **Persamaan atau metode:** Periksa apakah syarat nonnol dipenuhi sebelum menyebut elemen prima.
+- **Asumsi dan batas:** R domain integral yang memuat elemen 1 sebagai identitas perkalian.
+- **Contoh penerapan:** Di ℤ, 0 · 3 = 0 tetapi 0 tidak memenuhi definisi elemen prima karena tidak nonnol.
+- **Kesalahan umum:** Menganggap 0 adalah elemen prima karena membagi hasil kali nol.
+- **Keterkaitan:** Bab 1 buku ini, Subbab E untuk kasus nol dan unit. Buku 12 Bab 14 untuk ideal nol dan prima.
 
 </details>
 
@@ -17243,44 +18401,94 @@
 <details>
 <summary><strong>Bab 9: Faktorisasi polinomial di atas medan</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi polinomial di atas medan” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi polinomial di atas medan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Faktorisasi polinomial atas medan, dengan irreduksibilitas ditentukan oleh akar pada derajat dua dan tiga.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi polinomial di atas medan” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menentukan apakah polinomial berderajat kecil atas medan tertentu irreduksibel, dan menulis faktorisasinya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi polinomial di atas medan” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Faktorisasi polinomial atas medan. Kriteria Eisenstein untuk ℤ[x] dibahas pada Bab 10.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Faktorisasi polinomial di atas medan</strong></summary>
+<summary><strong>A. F[x] sebagai domain faktorisasi unik</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Faktorisasi polinomial di atas medan” dalam Faktorisasi Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa untuk medan F, gelanggang F[x] adalah domain ideal utama dan karenanya domain faktorisasi unik.
+- **Cakupan:** Setiap polinomial tak nol di F[x] dapat ditulis sebagai hasil kali polinomial irreduksibel secara tunggal sampai unit dan urutan.
+- **Kedalaman:** Di ℚ[x], x² − 4 = (x − 2)(x + 2), dengan kedua faktor irreduksibel.
+- **Istilah dan definisi:** Sifat ini membuat faktorisasi polinomial di atas medan memiliki struktur yang sama dengan faktorisasi bilangan bulat.
+- **Notasi:** F[x] menyatakan gelanggang polinomial atas medan F.
+- **Persamaan atau metode:** Faktorkan polinomial menjadi irreduksibel, lalu periksa keunikan dengan membandingkan faktor sampai unit.
+- **Asumsi dan batas:** F medan dan f ∈ F[x] tak nol.
+- **Contoh penerapan:** Di ℚ[x], x³ − x = x(x − 1)(x + 1) dengan tiga faktor linear irreduksibel.
+- **Kesalahan umum:** Menganggap setiap polinomial atas medan memiliki faktor linear.
+- **Keterkaitan:** Buku 14 Bab 1 untuk lapangan dan sublapangan. Bab 6 buku ini, Subbab A untuk domain ideal utama.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Faktorisasi polinomial di atas medan</strong></summary>
+<summary><strong>B. Derajat dua dan tiga tanpa akar</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Faktorisasi polinomial di atas medan” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Faktorisasi polinomial di atas medan</strong></summary>
-
-**Brief:** Susun alur metode untuk “Faktorisasi polinomial di atas medan”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Faktorisasi polinomial di atas medan</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Faktorisasi polinomial di atas medan” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa polinomial berderajat dua atau tiga atas medan irreduksibel jika dan hanya jika tidak memiliki akar di medan itu.
+- **Cakupan:** Jika f ∈ F[x] berderajat 2 atau 3 dan f tidak memiliki akar dalam F, maka f irreduksibel atas F.
+- **Kedalaman:** x³ − 2 tidak memiliki akar rasional, sehingga x³ − 2 irreduksibel atas ℚ.
+- **Istilah dan definisi:** Pernyataan ini mengubah pertanyaan irreduksibilitas menjadi pencarian akar pada derajat kecil.
+- **Notasi:** Akar dalam F berarti nilai f(a) = 0 untuk suatu a ∈ F.
+- **Persamaan atau metode:** Uji semua kandidat akar rasional, misalnya pembagi suku tetap dibagi koefisien utama, lalu periksa f(a).
+- **Asumsi dan batas:** F = ℚ dan f berderajat 2 atau 3.
+- **Contoh penerapan:** Kandidat akar rasional x³ − 2 adalah ±1 dan ±2; f(1) = −1, f(−1) = −3, f(2) = 6, dan f(−2) = −10, sehingga tidak ada akar.
+- **Kesalahan umum:** Menganggap polinomial derajat tiga selalu reducible atas ℚ.
+- **Keterkaitan:** Buku 03 Bab 8 untuk akar polinomial dan multiplisitas. Buku 03 Bab 11 untuk teorema akar rasional.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Faktorisasi polinomial di atas medan</strong></summary>
+<summary><strong>C. Faktor linear dan akar</strong></summary>
 
-**Brief:** Uji “Faktorisasi polinomial di atas medan” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa a adalah akar f jika dan hanya jika (x − a) membagi f.
+- **Cakupan:** Jika f(a) = 0, maka f(x) = (x − a)g(x) untuk suatu g ∈ F[x] dengan derajat satu lebih rendah.
+- **Kedalaman:** x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3), karena 1, 2, dan 3 adalah akarnya.
+- **Istilah dan definisi:** Teorema faktor menghubungkan akar dengan faktor linear dan menjadi alat pembagian cepat.
+- **Notasi:** g(x) menyatakan hasil bagi f oleh x − a.
+- **Persamaan atau metode:** Bagi f dengan x − a menggunakan pembagian sintetis, lalu periksa sisa sama dengan nol.
+- **Asumsi dan batas:** f ∈ F[x] dan a ∈ F, dengan a diuji sebagai akar melalui nilai f(a).
+- **Contoh penerapan:** Untuk f = x² − 5x + 6, f(2) = 0 sehingga f = (x − 2)(x − 3).
+- **Kesalahan umum:** Menganggap f(a) = 0 hanya jika a bilangan bulat.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Bab 1 buku ini, Subbab C untuk faktorisasi trivial.
+
+</details>
+
+<details>
+<summary><strong>D. Faktorisasi atas ℝ dan ℂ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Membandingkan irreduksibilitas x² + 1 atas ℝ dan ℂ.
+- **Cakupan:** x² + 1 irreduksibel atas ℝ karena tidak memiliki akar real, tetapi atas ℂ berfaktor menjadi (x − i)(x + i).
+- **Kedalaman:** Dengan cara yang sama, x² − 2 irreduksibel atas ℚ tetapi berfaktor atas ℝ menjadi (x − √2)(x + √2).
+- **Istilah dan definisi:** Perbandingan ini menunjukkan bahwa irreduksibilitas bergantung pada medan dasar.
+- **Notasi:** ℝ dan ℂ menyatakan medan bilangan real dan kompleks.
+- **Persamaan atau metode:** Cari akar pada medan yang diberikan; bila tidak ada, polinomial derajat dua irreduksibel.
+- **Asumsi dan batas:** Medan dasar F menentukan faktorisasi.
+- **Contoh penerapan:** Atas ℂ, polinomial x² + 1 memiliki akar i dan −i sehingga faktorisasinya linear.
+- **Kesalahan umum:** Menganggap polinomial irreduksibel atas ℝ juga irreduksibel atas ℂ.
+- **Keterkaitan:** Buku 03 Bab 10 untuk faktorisasi atas bilangan kompleks. Bab 14 buku ini untuk bilangan aljabar sebagai perluasan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: derajat empat tanpa akar rasional</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa polinomial berderajat empat dapat tetap reducible walaupun tidak memiliki akar rasional.
+- **Cakupan:** x⁴ + 1 irreduksibel atas ℚ, sedangkan x⁴ + x² + 1 = (x² + x + 1)(x² − x + 1) reducible atas ℚ tanpa akar rasional.
+- **Kedalaman:** Kasus ini menunjukkan bahwa uji akar saja tidak cukup untuk derajat empat.
+- **Istilah dan definisi:** Batas ini menjelaskan mengapa Bab 10 memperkenalkan kriteria tambahan.
+- **Notasi:** Faktor kuadrat menyatakan polinomial derajat dua di dalam faktorisasi.
+- **Persamaan atau metode:** Periksa kemungkinan faktorisasi menjadi dua faktor kuadrat dengan koefisien rasional.
+- **Asumsi dan batas:** f ∈ ℚ[x] berderajat empat.
+- **Contoh penerapan:** Perkalian (x² + x + 1)(x² − x + 1) menghasilkan x⁴ + x² + 1, yang mengonfirmasi faktorisasi tersebut.
+- **Kesalahan umum:** Menganggap polinomial derajat empat tanpa akar rasional selalu irreduksibel.
+- **Keterkaitan:** Bab 10 buku ini, Subbab E untuk batas kriteria Eisenstein. Buku 03 Bab 9 untuk faktorisasi atas bilangan real.
 
 </details>
 
@@ -17289,44 +18497,94 @@
 <details>
 <summary><strong>Bab 10: Kriteria Eisenstein dan perubahan variabel</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Kriteria Eisenstein dan perubahan variabel” sebagai keterampilan terukur: pembaca harus menerjemahkan “Kriteria Eisenstein dan perubahan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Kriteria Eisenstein sebagai syarat cukup irreduksibilitas polinomial atas bilangan rasional, dan penerapannya setelah perubahan variabel.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Kriteria Eisenstein dan perubahan variabel” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menerapkan kriteria Eisenstein dengan memilih bilangan prima yang sesuai, termasuk setelah pergeseran x menjadi x + c.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Kriteria Eisenstein dan perubahan variabel” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Kriteria Eisenstein sebagai syarat cukup. Kegagalannya tidak membuktikan reducibility.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Kriteria Eisenstein dan perubahan variabel</strong></summary>
+<summary><strong>A. Pernyataan kriteria Eisenstein</strong></summary>
 
-**Brief:** Sajikan definisi operasional “Kriteria Eisenstein dan perubahan variabel” dalam Faktorisasi Aljabar; nyatakan contoh yang memenuhi definisi dan kontra contoh yang menguji batasnya.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan kriteria Eisenstein: jika ada bilangan prima p yang membagi semua koefisien kecuali koefisien utama, tidak membagi koefisien utama, dan p² tidak membagi suku tetap, maka polinomial irreduksibel atas ℚ.
+- **Cakupan:** f = aₙxⁿ + ⋯ + a₀ ∈ ℤ[x] dengan p ∤ aₙ, p | aᵢ untuk i < n, dan p² ∤ a₀ berakibat f irreduksibel atas ℚ.
+- **Kedalaman:** Untuk x³ − 2 dengan p = 2, koefisien x² dan x adalah nol, p ∤ 1, dan 4 ∤ −2, sehingga x³ − 2 irreduksibel atas ℚ.
+- **Istilah dan definisi:** Kriteria ini memberi cara cepat untuk membuktikan irreduksibilitas tanpa menguji akar.
+- **Notasi:** p menyatakan bilangan prima yang dipilih untuk kriteria.
+- **Persamaan atau metode:** Pilih p yang membagi semua koefisien selain koefisien utama, lalu periksa dua syarat sisanya.
+- **Asumsi dan batas:** f ∈ ℤ[x] dengan koefisien utama tidak nol.
+- **Contoh penerapan:** Untuk x² − 2 dengan p = 2, p ∤ 1, 2 | 0, dan 4 ∤ 2 sehingga irreduksibel.
+- **Kesalahan umum:** Menganggap kriteria Eisenstein menyatakan bahwa setiap polinomial dengan koefisien genap irreduksibel.
+- **Keterkaitan:** Bab 11 buku ini untuk lemma Gauss. Bab 9 buku ini untuk faktorisasi polinomial di atas medan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Kriteria Eisenstein dan perubahan variabel</strong></summary>
+<summary><strong>B. Contoh langsung</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Kriteria Eisenstein dan perubahan variabel” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Kriteria Eisenstein dan perubahan variabel</strong></summary>
-
-**Brief:** Susun alur metode untuk “Kriteria Eisenstein dan perubahan variabel”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Kriteria Eisenstein dan perubahan variabel</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Kriteria Eisenstein dan perubahan variabel” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan kriteria Eisenstein pada polinomial yang memenuhi syarat secara langsung.
+- **Cakupan:** x⁴ + 2x + 2 memenuhi kriteria Eisenstein dengan p = 2 karena 2 membagi koefisien x dan konstanta, 2 tidak membagi 1, dan 4 tidak membagi 2.
+- **Kedalaman:** Dengan kriteria ini, x⁴ + 2x + 2 irreduksibel atas ℚ tanpa perlu mencari akar.
+- **Istilah dan definisi:** Contoh langsung ini menunjukkan bahwa kriteria cocok untuk polinomial berderajat tinggi.
+- **Notasi:** Koefisien utama adalah 1 pada contoh ini.
+- **Persamaan atau metode:** Periksa koefisien satu per satu terhadap bilangan prima yang dipilih.
+- **Asumsi dan batas:** f = x⁴ + 2x + 2 dengan p = 2.
+- **Contoh penerapan:** Koefisien x³ dan x² adalah nol, dan keduanya habis dibagi 2.
+- **Kesalahan umum:** Menganggap p harus selalu sama dengan 2 pada setiap polinomial.
+- **Keterkaitan:** Buku 03 Bab 7 untuk teorema faktor. Bab 2 buku ini, Subbab A untuk elemen irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Kriteria Eisenstein dan perubahan variabel</strong></summary>
+<summary><strong>C. Perubahan variabel</strong></summary>
 
-**Brief:** Uji “Kriteria Eisenstein dan perubahan variabel” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa jika f(x + c) memenuhi kriteria Eisenstein, maka f irreduksibel karena pergeseran tidak mengubah irreduksibilitas.
+- **Cakupan:** (x + 2)³ − 2 = x³ + 6x² + 12x + 6 memenuhi Eisenstein dengan p = 2, sehingga irreduksibel atas ℚ.
+- **Kedalaman:** Pergeseran x ke x + c memetakan faktorisasi ke faktorisasi, sehingga irreduksibilitas dipertahankan.
+- **Istilah dan definisi:** Teknik ini memperluas jangkauan kriteria Eisenstein ke polinomial yang belum berbentuk Eisenstein.
+- **Notasi:** c menyatakan bilangan bulat pergeseran.
+- **Persamaan atau metode:** Ekspansi f(x + c), lalu periksa koefisien hasilnya terhadap kriteria.
+- **Asumsi dan batas:** f ∈ ℤ[x] dan c ∈ ℤ sebagai pergeseran variabel yang dipilih.
+- **Contoh penerapan:** Dari (x + 2)³ − 2 = x³ + 6x² + 12x + 8 − 2, diperoleh konstanta 6 yang habis dibagi 2 tetapi tidak dibagi 4.
+- **Kesalahan umum:** Menganggap setiap polinomial dapat dibuat Eisenstein dengan pergeseran yang tepat.
+- **Keterkaitan:** Buku 03 Bab 4 untuk perkalian polinomial. Buku 12 Bab 12 untuk gelanggang polinomial.
+
+</details>
+
+<details>
+<summary><strong>D. Kegagalan kriteria</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa kriteria Eisenstein dapat gagal walaupun polinomial itu reducible.
+- **Cakupan:** Untuk x² − 4 dengan p = 2, 4 membagi suku tetap −4, sehingga kriteria gagal; memang x² − 4 = (x − 2)(x + 2).
+- **Kedalaman:** Kegagalan ini tidak membuktikan reducibility, karena kriteria hanya syarat cukup.
+- **Istilah dan definisi:** Contoh ini mengingatkan bahwa kriteria Eisenstein perlu dilengkapi uji lain.
+- **Notasi:** a₀ menyatakan suku tetap polinomial.
+- **Persamaan atau metode:** Periksa apakah p² membagi a₀, lalu cari faktorisasi langsung jika kriteria gagal.
+- **Asumsi dan batas:** f = x² − 4 ∈ ℤ[x] dengan p = 2 sebagai kandidat yang diuji.
+- **Contoh penerapan:** Dengan p = 3, 3 tidak membagi −4, sehingga kriteria tidak dapat dipakai dengan p = 3.
+- **Kesalahan umum:** Menganggap kegagalan kriteria Eisenstein membuktikan bahwa polinomial irreduksibel.
+- **Keterkaitan:** Bab 4 buku ini untuk algoritma pembagian di ℤ. Buku 03 Bab 11 untuk teorema akar rasional.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: kriteria tidak dapat diterapkan</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali polinomial yang irreduksibel tetapi tidak memenuhi kriteria Eisenstein untuk prima mana pun.
+- **Cakupan:** x⁴ + 1 irreduksibel atas ℚ, tetapi suku tetapnya 1 tidak habis dibagi bilangan prima mana pun, sehingga kriteria tidak dapat diterapkan.
+- **Kedalaman:** Kasus ini membatasi kekuatan kriteria Eisenstein sebagai syarat cukup.
+- **Istilah dan definisi:** Metode lain seperti perubahan variabel atau pemfaktoran modulo prima diperlukan pada kasus ini.
+- **Notasi:** p | 1 tidak mungkin untuk bilangan prima p.
+- **Persamaan atau metode:** Periksa suku tetap, lalu cari bilangan prima yang membaginya.
+- **Asumsi dan batas:** f = x⁴ + 1 sebagai polinomial yang tidak memenuhi kriteria Eisenstein.
+- **Contoh penerapan:** Karena suku tetap 1 tidak memiliki faktor prima, kriteria tidak memberi informasi.
+- **Kesalahan umum:** Menganggap setiap polinomial irreduksibel memenuhi kriteria Eisenstein.
+- **Keterkaitan:** Bab 9 buku ini, Subbab E untuk x⁴ + 1 sebagai batas. Buku 03 Bab 10 untuk faktorisasi atas bilangan kompleks.
 
 </details>
 
@@ -17335,44 +18593,94 @@
 <details>
 <summary><strong>Bab 11: Lemma Gauss untuk polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Lemma Gauss untuk polinomial” sebagai keterampilan terukur: pembaca harus melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lemma Gauss untuk polinomial”.
+**Fokus bab:** Konten dan polinomial primitif, lemma Gauss, dan hubungan antara faktorisasi atas ℚ dan atas ℤ.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat melakukan operasi atau pembagian polinomial dalam medan koefisien yang ditetapkan dan menerapkan teorema akar/sisa yang sesuai untuk “Lemma Gauss untuk polinomial”.
+**Capaian bab:** Pembaca dapat menentukan konten polinomial, memeriksa primitivitas, dan menerapkan lemma Gauss untuk memindahkan faktorisasi dari ℚ ke ℤ.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Lemma Gauss untuk polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Lemma Gauss untuk polinomial atas ℤ. Perluasan ke gelanggang polinomial umum dibahas di Bab 12.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Lemma Gauss untuk polinomial</strong></summary>
+<summary><strong>A. Konten dan polinomial primitif</strong></summary>
 
-**Brief:** Definisikan objek yang dibutuhkan untuk “Lemma Gauss untuk polinomial” dalam Faktorisasi Aljabar. Tetapkan domain, notasi, dan syarat awal.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan konten c(f) sebagai FPB koefisien f, dan polinomial primitif sebagai polinomial dengan konten 1.
+- **Cakupan:** Untuk f ∈ ℤ[x] tak nol, c(f) adalah bilangan bulat positif terbesar yang membagi semua koefisien; f primitif jika c(f) = 1.
+- **Kedalaman:** Konten 6x² + 4x + 2 adalah 2, sedangkan 3x + 2 primitif karena FPB(3, 2) = 1.
+- **Istilah dan definisi:** Konten memisahkan faktor bilangan dari bagian polinomial yang tidak dapat dibagi lagi.
+- **Notasi:** c(f) menyatakan konten polinomial f.
+- **Persamaan atau metode:** Hitung FPB semua koefisien, lalu bagi setiap koefisien dengan hasil itu.
+- **Asumsi dan batas:** f ∈ ℤ[x] tak nol dengan koefisien utama yang tidak nol.
+- **Contoh penerapan:** Untuk f = 6x² + 4x + 2 = 2(3x² + 2x + 1), polinomial 3x² + 2x + 1 primitif.
+- **Kesalahan umum:** Menganggap setiap polinomial dengan koefisien bulat adalah primitif.
+- **Keterkaitan:** Buku 12 Bab 12 untuk gelanggang polinomial. Bab 1 buku ini, Subbab A untuk unit ℤ.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Lemma Gauss untuk polinomial</strong></summary>
+<summary><strong>B. Lemma Gauss</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Lemma Gauss untuk polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Lemma Gauss untuk polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Lemma Gauss untuk polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Lemma Gauss untuk polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Lemma Gauss untuk polinomial” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan lemma Gauss: hasil kali dua polinomial primitif di ℤ[x] juga primitif.
+- **Cakupan:** Jika f, g ∈ ℤ[x] primitif, maka fg primitif, yaitu tidak ada bilangan prima yang membagi semua koefisien fg.
+- **Kedalaman:** (2x + 1)(3x + 1) = 6x² + 5x + 1 primitif karena FPB(6, 5, 1) = 1.
+- **Istilah dan definisi:** Lemma ini menjadi jembatan antara faktorisasi atas ℚ dan atas ℤ.
+- **Notasi:** fg menyatakan hasil kali polinomial f dan g.
+- **Persamaan atau metode:** Andaikan prima p membagi semua koefisien fg, lalu gunakan gelanggang ℤ/pℤ[x] yang merupakan domain.
+- **Asumsi dan batas:** f, g primitif di ℤ[x], sehingga hasil kalinya diuji dengan lemma Gauss.
+- **Contoh penerapan:** Untuk f = x + 1 dan g = x − 1, fg = x² − 1 primitif karena koefisien 1 tidak habis dibagi bilangan prima.
+- **Kesalahan umum:** Menganggap hasil kali dua polinomial dengan konten 2 tetap primitif.
+- **Keterkaitan:** Buku 03 Bab 4 untuk perkalian polinomial. Bab 10 buku ini untuk kriteria Eisenstein.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Lemma Gauss untuk polinomial</strong></summary>
+<summary><strong>C. Faktorisasi ℚ ke ℤ</strong></summary>
 
-**Brief:** Uji “Lemma Gauss untuk polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa jika f ∈ ℤ[x] primitif dan memiliki faktorisasi atas ℚ, maka ada faktorisasi atas ℤ dengan derajat yang sama.
+- **Cakupan:** Jika f = gh dengan g, h ∈ ℚ[x] dan f primitif di ℤ[x], dapat dipilih g, h ∈ ℤ[x] dengan f = g′h′.
+- **Kedalaman:** 2x² + 3x + 1 = (2x + 1)(x + 1) atas ℤ, sehingga polinomial itu reducible atas ℤ dan ℚ.
+- **Istilah dan definisi:** Konsekuensi ini memudahkan pengecekan irreduksibilitas atas ℚ dengan bekerja di ℤ[x].
+- **Notasi:** g′ dan h′ menyatakan faktor bulat yang diperoleh dari g dan h.
+- **Persamaan atau metode:** Skalakan faktor rasional dengan penyebut sehingga koefisiennya bulat, lalu gunakan lemma Gauss.
+- **Asumsi dan batas:** f ∈ ℤ[x] primitif yang dapat difaktorkan atas ℚ dengan konstanta rasional.
+- **Contoh penerapan:** Untuk f = 2x² + 3x + 1, faktor atas ℤ adalah (2x + 1) dan (x + 1), keduanya berkoefisien bulat.
+- **Kesalahan umum:** Menganggap setiap faktorisasi atas ℚ dapat dipindahkan ke ℤ tanpa syarat primitif.
+- **Keterkaitan:** Bab 9 buku ini untuk faktorisasi polinomial di atas medan. Bab 10 buku ini, Subbab A untuk kriteria Eisenstein.
+
+</details>
+
+<details>
+<summary><strong>D. ℤ[x] sebagai domain faktorisasi unik</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan bahwa ℤ[x] adalah UFD karena ℤ adalah UFD dan lemma Gauss berlaku.
+- **Cakupan:** Setiap polinomial tak nol di ℤ[x] difaktorkan menjadi konten dikali polinomial primitif, dan keduanya memiliki faktorisasi tunggal.
+- **Kedalaman:** 6(x + 1)² = 2 · 3 · (x + 1) · (x + 1) di ℤ[x], dengan 2, 3, dan x + 1 irreduksibel.
+- **Istilah dan definisi:** Akibatnya faktorisasi polinomial bulat dapat dianalisis dengan konten dan primitifnya.
+- **Notasi:** Konten dan polinomial primitif menjadi komponen faktorisasi.
+- **Persamaan atau metode:** Pisahkan konten bilangan bulat, lalu faktorkan bagian primitif secara terpisah.
+- **Asumsi dan batas:** f ∈ ℤ[x] tak nol dengan konten c(f) yang dihitung dari koefisien.
+- **Contoh penerapan:** Untuk f = 6x² + 12x + 6, konten 6 dan bagian primitif x² + 2x + 1 = (x + 1)².
+- **Kesalahan umum:** Menganggap ℤ[x] adalah PID karena ℤ adalah PID.
+- **Keterkaitan:** Bab 7 buku ini untuk domain faktorisasi unik. Bab 12 buku ini untuk perluasan faktorisasi ke gelanggang polinomial.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: konten dan irreduksibel atas ℚ</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa polinomial tak primitif dapat irreduksibel atas ℚ tetapi reducible atas ℤ.
+- **Cakupan:** 2x + 4 irreduksibel atas ℚ karena 2 adalah unit di ℚ, tetapi 2x + 4 = 2(x + 2) reducible atas ℤ.
+- **Kedalaman:** Kasus ini menunjukkan bahwa lemma Gauss hanya berlaku dengan asumsi primitif.
+- **Istilah dan definisi:** Perbedaan ini penting ketika memindahkan hasil dari ℚ[x] ke ℤ[x].
+- **Notasi:** Unit menyatakan elemen yang memiliki invers perkalian.
+- **Persamaan atau metode:** Periksa apakah konten polinomial bukan unit di ℤ sebelum menyimpulkan.
+- **Asumsi dan batas:** f = 2x + 4 ∈ ℤ[x] dengan konten 2 sebagai contoh polinomial tak primitif.
+- **Contoh penerapan:** Di ℚ[x], 2 memiliki invers 1/2 sehingga faktor 2 tidak dihitung sebagai faktor tak trivial.
+- **Kesalahan umum:** Menganggap irreduksibilitas atas ℚ sama dengan irreduksibilitas atas ℤ.
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit. Buku 12 Bab 1 untuk definisi gelanggang.
 
 </details>
 
@@ -17381,44 +18689,94 @@
 <details>
 <summary><strong>Bab 12: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Perluasan faktorisasi ke gelanggang polinomial” sebagai keterampilan terukur: pembaca harus menerjemahkan “Perluasan faktorisasi ke gelanggang polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Perluasan sifat faktorisasi dari gelanggang koefisien ke gelanggang polinomial, termasuk unit, elemen prima, dan batas kebalikannya.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Perluasan faktorisasi ke gelanggang polinomial” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menjelaskan bagaimana sifat UFD berpindah dari R ke R[x], dan mengenali batas arah sebaliknya.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Perluasan faktorisasi ke gelanggang polinomial” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Perluasan faktorisasi ke gelanggang polinomial satu peubah. Gelanggang polinomial banyak peubah tidak dibahas.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
+<summary><strong>A. Teorema UFD ke gelanggang polinomial</strong></summary>
 
-**Brief:** Mulailah dari contoh konkret untuk “Perluasan faktorisasi ke gelanggang polinomial” dalam Faktorisasi Aljabar, lalu nyatakan definisi umum yang menjelaskan contoh tersebut.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyatakan bahwa jika R adalah UFD, maka R[x] juga UFD.
+- **Cakupan:** Jika R UFD, setiap polinomial tak nol di R[x] dapat difaktorkan secara tunggal, dengan faktor konstan dan faktor primitif.
+- **Kedalaman:** Karena ℤ adalah UFD, ℤ[x] adalah UFD; misalnya x² − 4 = (x − 2)(x + 2).
+- **Istilah dan definisi:** Teorema ini memperluas hasil dari Bab 11 ke gelanggang koefisien umum yang UFD.
+- **Notasi:** R[x] menyatakan gelanggang polinomial atas R.
+- **Persamaan atau metode:** Pisahkan faktor konstan dari bagian primitif, lalu faktorkan setiap bagian.
+- **Asumsi dan batas:** R UFD dan f ∈ R[x] tak nol.
+- **Contoh penerapan:** Di ℤ[x], 6x² − 24 = 6(x − 2)(x + 2) memiliki faktorisasi tunggal sampai unit dan urutan.
+- **Kesalahan umum:** Menganggap R[x] UFD hanya bila R adalah medan.
+- **Keterkaitan:** Buku 12 Bab 12 untuk gelanggang polinomial. Bab 7 buku ini, Subbab A untuk definisi UFD.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
+<summary><strong>B. Dari ℚ[x] ke ℤ[x]</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Perluasan faktorisasi ke gelanggang polinomial” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
-
-**Brief:** Susun alur metode untuk “Perluasan faktorisasi ke gelanggang polinomial”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Perluasan faktorisasi ke gelanggang polinomial” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa setiap polinomial di ℚ[x] dapat diskalakan menjadi konten dikali polinomial primitif di ℤ[x].
+- **Cakupan:** Untuk f ∈ ℚ[x] tak nol, ada c ∈ ℚ dan g ∈ ℤ[x] primitif dengan f = c · g.
+- **Kedalaman:** (1/2)x + 1/3 = (1/6)(3x + 2), dengan 3x + 2 primitif di ℤ[x].
+- **Istilah dan definisi:** Hasil ini memungkinkan pemakaian lemma Gauss untuk polinomial atas ℚ.
+- **Notasi:** c menyatakan konstanta rasional.
+- **Persamaan atau metode:** Kalikan dengan penyebut persekutuan, lalu keluarkan FPB koefisien.
+- **Asumsi dan batas:** f ∈ ℚ[x] tak nol yang akan diskalakan menjadi polinomial bulat.
+- **Contoh penerapan:** Untuk f = (2/3)x² + 4/3, f = (2/3)(x² + 2), dengan x² + 2 primitif.
+- **Kesalahan umum:** Menganggap konstanta c selalu bulat.
+- **Keterkaitan:** Bab 11 buku ini, Subbab B untuk lemma Gauss. Buku 12 Bab 12 untuk gelanggang polinomial.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
+<summary><strong>C. Elemen prima konstan di ℤ[x]</strong></summary>
 
-**Brief:** Uji “Perluasan faktorisasi ke gelanggang polinomial” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa bilangan prima p di ℤ tetap prima di ℤ[x].
+- **Cakupan:** ℤ[x]/(p) ≅ (ℤ/pℤ)[x], dan (ℤ/pℤ)[x] adalah domain karena ℤ/pℤ adalah medan; maka (p) adalah ideal prima di ℤ[x].
+- **Kedalaman:** Di ℤ[x], 2 adalah prima, karena ℤ[x]/(2) ≅ 𝔽₂[x] adalah domain.
+- **Istilah dan definisi:** Fakta ini menjelaskan mengapa faktor konstan prima tetap berperan dalam faktorisasi polinomial.
+- **Notasi:** (p) menyatakan ideal yang dibangkitkan oleh p di ℤ[x].
+- **Persamaan atau metode:** Gunakan isomorfisme reduksi koefisien modulo p, lalu periksa apakah hasilnya domain.
+- **Asumsi dan batas:** p bilangan prima yang membagi koefisien tertentu pada pembuktian Eisenstein.
+- **Contoh penerapan:** Di ℤ[x], 2 tidak membagi x + 1 karena koefisien x tidak genap, tetapi 2 membagi 2(x + 1).
+- **Kesalahan umum:** Menganggap setiap konstanta di ℤ[x] adalah prima.
+- **Keterkaitan:** Bab 2 buku ini untuk elemen prima dan irreduksibel. Buku 12 Bab 14 untuk ideal prima.
+
+</details>
+
+<details>
+<summary><strong>D. Unit di gelanggang polinomial</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa unit R[x] untuk R domain integral hanya berupa unit konstan dari R.
+- **Cakupan:** Jika fg = 1 di R[x] untuk R domain, derajat f dan g nol karena deg(fg) = deg f + deg g.
+- **Kedalaman:** Unit ℤ[x] adalah ±1, sedangkan unit ℚ[x] adalah konstanta tak nol.
+- **Istilah dan definisi:** Hasil ini menjelaskan mengapa unit ℤ[x] lebih terbatas dibanding ℚ[x].
+- **Notasi:** deg f menyatakan derajat polinomial f yang tak nol.
+- **Persamaan atau metode:** Gunakan sifat derajat hasil kali dalam domain untuk membatasi derajat faktor.
+- **Asumsi dan batas:** R domain integral sebagai koefisien polinomial, sehingga perkalian dalam R[x] diperiksa.
+- **Contoh penerapan:** Di ℤ[x], 2x tidak memiliki invers karena tidak ada g dengan 2xg = 1.
+- **Kesalahan umum:** Menganggap x + 1 adalah unit di ℤ[x].
+- **Keterkaitan:** Bab 1 buku ini, Subbab A untuk unit. Bab 5 buku ini, Subbab A untuk unit gelanggang.
+
+</details>
+
+<details>
+<summary><strong>E. Batas arah sebaliknya</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa R[x] UFD mengimplikasikan R UFD, sehingga jika R bukan UFD maka R[x] juga bukan UFD.
+- **Cakupan:** Konstanta R ⊆ R[x] mewarisi faktorisasi dari R[x] karena faktor polinomial konstan harus konstan dalam faktorisasi.
+- **Kedalaman:** ℤ[√−5] bukan UFD, sehingga ℤ[√−5][x] juga bukan UFD.
+- **Istilah dan definisi:** Batas ini memperlihatkan bahwa sifat UFD pada gelanggang polinomial bergantung sepenuhnya pada koefisiennya.
+- **Notasi:** R[x] UFD menyatakan gelanggang polinomial atas R adalah UFD.
+- **Persamaan atau metode:** Periksa apakah faktor konstan dapat ditulis tunggal dalam R[x], lalu kembali ke R.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan, dengan polinomial primitif sebagai objek utama.
+- **Contoh penerapan:** ℤ[√−5] tidak memiliki faktorisasi tunggal karena 6 = 2 · 3 = (1 + √−5)(1 − √−5).
+- **Kesalahan umum:** Menganggap ℤ[x] bukan UFD karena ℤ bukan medan.
+- **Keterkaitan:** Bab 13 buku ini untuk contoh kegagalan faktorisasi unik. Bab 7 buku ini, Subbab C untuk faktorisasi unik.
 
 </details>
 
@@ -17427,44 +18785,94 @@
 <details>
 <summary><strong>Bab 13: Contoh kegagalan faktorisasi unik</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Contoh kegagalan faktorisasi unik” sebagai keterampilan terukur: pembaca harus menerjemahkan “Contoh kegagalan faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Contoh gelanggang bilangan yang bukan UFD, termasuk ℤ[√−5] dan ℤ[√−3], dengan argumen norma untuk memeriksa irreduksibilitas.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Contoh kegagalan faktorisasi unik” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menunjukkan dua faktorisasi berbeda dari elemen yang sama dan membuktikan irreduksibilitas faktor dengan norma.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Contoh kegagalan faktorisasi unik” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Contoh kegagalan pada gelanggang bilangan kuadratik sederhana. Teori umum kelas ideal tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Contoh kegagalan faktorisasi unik</strong></summary>
+<summary><strong>A. Faktorisasi ganda di ℤ[√−5]</strong></summary>
 
-**Brief:** Pisahkan definisi, intuisi, dan klaim yang perlu dibuktikan ketika membahas “Contoh kegagalan faktorisasi unik” dalam Faktorisasi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa 6 memiliki dua faktorisasi irreduksibel yang berbeda di ℤ[√−5].
+- **Cakupan:** 6 = 2 · 3 = (1 + √−5)(1 − √−5), dan keempat faktor 2, 3, 1 + √−5, 1 − √−5 irreduksibel.
+- **Kedalaman:** Dua faktorisasi ini tidak sama sampai unit dan urutan, karena 2 tidak berasosiasi dengan 1 ± √−5.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa ℤ[√−5] bukan UFD.
+- **Notasi:** √−5 menyatakan akar kuadrat dari −5 yang dipilih secara tetap.
+- **Persamaan atau metode:** Hitung hasil kali kedua pasangan faktor, lalu bandingkan faktor yang tidak berasosiasi.
+- **Asumsi dan batas:** R = ℤ[√−5] dengan faktorisasi 6 = 2 · 3 sebagai objek pemeriksaan.
+- **Contoh penerapan:** (1 + √−5)(1 − √−5) = 1 + 5 = 6, sesuai dengan 2 · 3 = 6.
+- **Kesalahan umum:** Menganggap 2 dan 1 + √−5 berasosiasi karena keduanya bukan bilangan bulat.
+- **Keterkaitan:** Bab 2 buku ini, Subbab D untuk ℤ[√−5]. Bab 8 buku ini, Subbab B untuk irreduksibel tanpa prima.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Contoh kegagalan faktorisasi unik</strong></summary>
+<summary><strong>B. Argumen norma</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Contoh kegagalan faktorisasi unik” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Contoh kegagalan faktorisasi unik</strong></summary>
-
-**Brief:** Susun alur metode untuk “Contoh kegagalan faktorisasi unik”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Contoh kegagalan faktorisasi unik</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Contoh kegagalan faktorisasi unik” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa faktor di ℤ[√−5] irreduksibel dengan norma N(a + b√−5) = a² + 5b².
+- **Cakupan:** N multiplikatif; unit hanya memiliki norma 1; faktorisasi tak trivial dari 2 atau 3 memerlukan elemen bernorma 2 atau 3, dan a² + 5b² tidak bernilai 2 atau 3.
+- **Kedalaman:** N(1 + √−5) = 6, dan faktor non unit dari 1 + √−5 harus bernorma 2 atau 3; keduanya tidak dicapai, sehingga 1 + √−5 irreduksibel.
+- **Istilah dan definisi:** Argumen norma mengubah pertanyaan keterfaktoran menjadi persamaan bilangan bulat yang mudah diuji.
+- **Notasi:** N(z) menyatakan norma z dalam ℤ[√−5].
+- **Persamaan atau metode:** Cari semua kemungkinan norma faktor, lalu periksa apakah persamaan a² + 5b² = nilai itu punya solusi.
+- **Asumsi dan batas:** z ∈ ℤ[√−5] dengan norma N(z) = a² + 5b² untuk z = a + b√−5.
+- **Contoh penerapan:** a² + 5b² = 2 tidak memiliki solusi bulat karena 5b² ≥ 5 untuk b ≠ 0 dan a² ≠ 2.
+- **Kesalahan umum:** Menganggap norma selalu sama dengan kuadrat bagian real.
+- **Keterkaitan:** Bab 5 buku ini, Subbab B untuk fungsi ukuran multiplikatif. Bab 2 buku ini, Subbab D untuk ℤ[√−5].
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Contoh kegagalan faktorisasi unik</strong></summary>
+<summary><strong>C. Faktorisasi ganda di ℤ[√−3]</strong></summary>
 
-**Brief:** Uji “Contoh kegagalan faktorisasi unik” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa ℤ[√−3] juga bukan UFD, dengan 4 = 2 · 2 = (1 + √−3)(1 − √−3).
+- **Cakupan:** N(a + b√−3) = a² + 3b²; norma 2 tidak tercapai sehingga 2 dan 1 ± √−3 irreduksibel, dan 2 tidak membagi 1 ± √−3.
+- **Kedalaman:** (1 + √−3)(1 − √−3) = 4 = 2 · 2, dengan 2 tidak berasosiasi dengan 1 ± √−3.
+- **Istilah dan definisi:** Contoh kedua ini memperlihatkan pola yang sama pada gelanggang bilangan kuadratik yang berbeda.
+- **Notasi:** √−3 menyatakan akar kuadrat dari −3 yang dipilih secara tetap.
+- **Persamaan atau metode:** Bandingkan norma faktor dengan norma hasil kali, lalu periksa persamaan bulat.
+- **Asumsi dan batas:** R = ℤ[√−3] dengan 4 = 2 · 2 sebagai contoh faktorisasi ganda.
+- **Contoh penerapan:** Norma 2 pada ℤ[√−3] memerlukan a² + 3b² = 2, yang tidak memiliki solusi bulat.
+- **Kesalahan umum:** Menganggap ℤ[√−3] adalah UFD karena ℤ[√−5] tidak UFD.
+- **Keterkaitan:** Bab 5 buku ini, Subbab C untuk pembagian di ℤ[i]. Buku 12 Bab 4 untuk subgelanggang bilangan kuadratik.
+
+</details>
+
+<details>
+<summary><strong>D. Konsekuensi: bukan PID</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menyatakan bahwa ℤ[√−5] bukan PID, karena setiap PID adalah UFD.
+- **Cakupan:** Ideal 𝔭 = (2, 1 + √−5) tidak utama, sebab generator yang dimiliki norma 2 tidak mungkin ada.
+- **Kedalaman:** Karena ℤ[√−5] tidak UFD, ia juga tidak mungkin PID.
+- **Istilah dan definisi:** Konsekuensi ini memperlihatkan hubungan antara UFD dan PID yang dibahas pada Bab 7.
+- **Notasi:** 𝔭 menyatakan ideal yang tidak utama.
+- **Persamaan atau metode:** Periksa apakah generator ideal dapat memiliki norma yang sesuai, lalu simpulkan ketidakmungkinan.
+- **Asumsi dan batas:** R = ℤ[√−5] sebagai gelanggang yang bukan PID, dengan ideal 𝔭 sebagai contoh.
+- **Contoh penerapan:** Jika 𝔭 = (α), maka N(α) membagi gcd(4, 6) = 2; N(α) = 1 membuat 𝔭 = ℤ[√−5], dan N(α) = 2 tidak mungkin.
+- **Kesalahan umum:** Menganggap setiap ideal dua generator di ℤ[√−5] adalah utama.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk ideal yang tidak utama. Buku 12 Bab 8 untuk ideal yang dibangkitkan.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus batas: ℤ[ω] sebagai UFD</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa ℤ[ω], dengan ω = (−1 + √−3)/2, adalah domain Euclid dan karenanya UFD, berbeda dari ℤ[√−3].
+- **Cakupan:** Untuk ℤ[ω], pembagian dengan sisa dapat dilakukan dengan norma a² − ab + b², sehingga ℤ[ω] adalah UFD.
+- **Kedalaman:** Perbedaan ini menunjukkan bahwa struktur gelanggang cincin bulat menentukan faktorisasi, bukan hanya bentuk akar.
+- **Istilah dan definisi:** Batas ini menyatakan bahwa kegagalan UFD tidak berlaku untuk setiap gelanggang bilangan kuadratik.
+- **Notasi:** ω menyatakan akar satuan primitif ketiga.
+- **Persamaan atau metode:** Periksa keberadaan algoritma pembagian dengan fungsi norma yang sesuai.
+- **Asumsi dan batas:** R = ℤ[ω] dengan ω = (−1 + √−3)/2 sebagai pembanding dari ℤ[√−3].
+- **Contoh penerapan:** Di ℤ[ω], 2 tetap irreduksibel dan faktorisasi 4 = 2 · 2 adalah satu-satunya sampai unit.
+- **Kesalahan umum:** Menganggap ℤ[√−3] dan ℤ[ω] memiliki sifat faktorisasi yang sama.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk definisi domain Euclid. Bab 14 buku ini untuk bilangan aljabar.
 
 </details>
 
@@ -17473,44 +18881,94 @@
 <details>
 <summary><strong>Bab 14: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Faktorisasi dalam konteks bilangan aljabar” sebagai keterampilan terukur: pembaca harus menerjemahkan “Faktorisasi dalam konteks bilangan aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Faktorisasi dalam bilangan aljabar melalui gelanggang bilangan bulat, ideal, dan contoh ℤ[√−5] dan ℤ[ω].
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Faktorisasi dalam konteks bilangan aljabar” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat menjelaskan mengapa faktorisasi elemen dapat gagal, dan menunjukkan ideal yang tidak utama pada gelanggang bilangan kuadratik.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Faktorisasi dalam konteks bilangan aljabar” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Pengantar faktorisasi dalam gelanggang bilangan kuadratik. Faktorisasi ideal umum dan teori kelas ideal hanya disebut sebagai arah lanjutan.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
+<summary><strong>A. Bilangan aljabar dan gelanggang bilangan bulat</strong></summary>
 
-**Brief:** Tentukan terlebih dahulu apa yang diketahui dan apa yang hendak dibuktikan dalam “Faktorisasi dalam konteks bilangan aljabar” pada Faktorisasi Aljabar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Mendefinisikan bilangan aljabar sebagai akar polinomial dengan koefisien bulat dan koefisien utama 1, serta gelanggang bilangan bulatnya.
+- **Cakupan:** Gelanggang bilangan bulat dari medan ℚ(√d) dengan d bebas kuadrat adalah ℤ[√d] jika d ≡ 2 atau 3 mod 4.
+- **Kedalaman:** Untuk ℚ(√−5), gelanggang bilangan bulatnya adalah ℤ[√−5], karena −5 ≡ 3 mod 4.
+- **Istilah dan definisi:** Gelanggang bilangan bulat menjadi tempat faktorisasi elemen dibicarakan dalam konteks bilangan aljabar.
+- **Notasi:** ℤ[√−5] menyatakan gelanggang bilangan bulat dari ℚ(√−5).
+- **Persamaan atau metode:** Tentukan d dari medan kuadratik, lalu hitung residu d mod 4 untuk memilih bentuk gelanggang.
+- **Asumsi dan batas:** d bebas kuadrat dan ℚ(√d) medan kuadratik.
+- **Contoh penerapan:** Untuk ℚ(i), d = −1 ≡ 3 mod 4 sehingga gelanggang bilangan bulatnya adalah ℤ[i].
+- **Kesalahan umum:** Menganggap gelanggang bilangan bulat selalu sama dengan ℤ[√d] untuk setiap d.
+- **Keterkaitan:** Buku 14 Bab 5 untuk elemen aljabar dan polinomial minimal. Buku 12 Bab 2 untuk contoh gelanggang bilangan.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
+<summary><strong>B. Ideal yang tidak utama di ℤ[√−5]</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Faktorisasi dalam konteks bilangan aljabar” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
-
-**Brief:** Susun alur metode untuk “Faktorisasi dalam konteks bilangan aljabar”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Faktorisasi dalam konteks bilangan aljabar” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menunjukkan bahwa 2 membangkitkan kuadrat ideal 𝔭 = (2, 1 + √−5) di ℤ[√−5].
+- **Cakupan:** Dengan 𝔭² = (2) di ℤ[√−5], ideal (2) dapat ditulis sebagai kuadrat dari 𝔭 yang tidak utama.
+- **Kedalaman:** Generator 𝔭² = (4, 2 + 2√−5, −4 + 2√−5) memuat selisih (2 + 2√−5) − (−4 + 2√−5) = 6 dan 4, sehingga memuat 2.
+- **Istilah dan definisi:** Contoh ini menunjukkan bahwa ideal dapat memiliki faktorisasi yang tidak tercermin pada elemen.
+- **Notasi:** 𝔭 menyatakan ideal (2, 1 + √−5).
+- **Persamaan atau metode:** Hitung hasil kali generator 𝔭 dengan dirinya sendiri, lalu sederhanakan generator yang diperoleh.
+- **Asumsi dan batas:** R = ℤ[√−5] dengan norma sebagai alat untuk membuktikan irreduksibilitas.
+- **Contoh penerapan:** Dari 2(1 + √−5) ∈ (2) dan 2(−2 + √−5) ∈ (2), diperoleh 𝔭² ⊆ (2).
+- **Kesalahan umum:** Menganggap 𝔭 = (2) karena keduanya memuat 2.
+- **Keterkaitan:** Buku 12 Bab 14 untuk ideal prima dan maksimal. Bab 8 buku ini untuk hubungan prima dan irreduksibel.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
+<summary><strong>C. Ideal 𝔭 tidak utama</strong></summary>
 
-**Brief:** Uji “Faktorisasi dalam konteks bilangan aljabar” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Membuktikan bahwa ideal 𝔭 = (2, 1 + √−5) tidak utama di ℤ[√−5].
+- **Cakupan:** Jika 𝔭 = (α), maka N(α) membagi gcd(N(2), N(1 + √−5)) = gcd(4, 6) = 2, sehingga N(α) ∈ {1, 2}.
+- **Kedalaman:** N(α) = 1 berarti α unit dan 𝔭 = ℤ[√−5], yang bertentangan dengan 1 ∉ 𝔭; N(α) = 2 mustahil karena a² + 5b² = 2 tidak memiliki solusi bulat.
+- **Istilah dan definisi:** Bukti ini menunjukkan bahwa ℤ[√−5] tidak PID, sejalan dengan Bab 13.
+- **Notasi:** α menyatakan generator yang diandaikan ada.
+- **Persamaan atau metode:** Gunakan sifat norma pembagi dan periksa setiap kemungkinan nilai norma.
+- **Asumsi dan batas:** Andaikan 𝔭 = (α) untuk suatu α ∈ ℤ[√−5].
+- **Contoh penerapan:** Karena 1 ∉ 𝔭, 𝔭 bukan ideal penuh; dan karena tidak ada α dengan N(α) = 2, pengandaian salah.
+- **Kesalahan umum:** Menganggap ideal 𝔭 utama karena dibangkitkan dua elemen.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk ideal yang tidak utama. Bab 13 buku ini, Subbab D untuk konsekuensi bukan PID.
+
+</details>
+
+<details>
+<summary><strong>D. Gelanggang bilangan Euclid</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa ℤ[i] dan ℤ[ω] adalah domain Euclid sehingga menjadi UFD dan PID.
+- **Cakupan:** Dengan norma a² + b² untuk ℤ[i] dan a² − ab + b² untuk ℤ[ω], algoritma pembagian menghasilkan sisa berukuran lebih kecil.
+- **Kedalaman:** ℤ[i] dan ℤ[ω] adalah UFD, sedangkan ℤ[√−5] dan ℤ[√−3] bukan.
+- **Istilah dan definisi:** Perbandingan ini menunjukkan bahwa kelas gelanggang bilangan dapat berbeda pada sifat faktorisasinya.
+- **Notasi:** ω menyatakan (−1 + √−3)/2.
+- **Persamaan atau metode:** Periksa apakah fungsi norma yang dipilih membuat algoritma pembagian berjalan.
+- **Asumsi dan batas:** R = ℤ[i] atau ℤ[ω] sebagai domain Euclid yang dibandingkan.
+- **Contoh penerapan:** Di ℤ[i], 7 + i = (2 + i)(3 − i) membagi habis, dan contoh pembagian dengan sisa sudah dibahas di Bab 5.
+- **Kesalahan umum:** Menganggap setiap gelanggang bilangan kuadratik adalah domain Euclid.
+- **Keterkaitan:** Bab 5 buku ini, Subbab A untuk definisi domain Euclid. Buku 14 Bab 11 untuk akar satuan dan ekstensi siklotomik.
+
+</details>
+
+<details>
+<summary><strong>E. Batas teori faktorisasi ideal</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa faktorisasi unik dalam bentuk ideal lebih umum daripada faktorisasi elemen, dan tidak dibuktikan penuh di buku ini.
+- **Cakupan:** Dalam gelanggang bilangan bulat, ideal nol dan ideal sejati memiliki faktorisasi ideal yang tunggal, tetapi pembuktiannya memerlukan teori yang tidak dibahas di sini.
+- **Kedalaman:** Batas ini membuat pembaca tahu bahwa contoh ℤ[√−5] hanya menunjukkan kegagalan faktorisasi elemen.
+- **Istilah dan definisi:** Pembahasan lanjutan dapat dilanjutkan dengan teori bilangan aljabar pada buku berikutnya.
+- **Notasi:** Faktorisasi ideal menyatakan penulisan ideal sebagai hasil kali ideal prima.
+- **Persamaan atau metode:** Periksa apakah pernyataan yang dipakai berbicara tentang elemen atau tentang ideal.
+- **Asumsi dan batas:** R gelanggang bilangan bulat dari medan bilangan.
+- **Contoh penerapan:** Di ℤ[√−5], (2) = 𝔭² menunjukkan faktorisasi ideal, sementara elemen 2 tetap irreduksibel.
+- **Kesalahan umum:** Menganggap faktorisasi unik elemen dan faktorisasi unik ideal selalu setara.
+- **Keterkaitan:** Bab 15 buku ini untuk strategi dan batas teorema faktorisasi. Buku 14 Bab 15 untuk contoh komputasi.
 
 </details>
 
@@ -17519,44 +18977,94 @@
 <details>
 <summary><strong>Bab 15: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengembangkan “Strategi pembuktian dan batas teorema faktorisasi” sebagai keterampilan terukur: pembaca harus menerjemahkan “Strategi pembuktian dan batas teorema faktorisasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Fokus bab:** Strategi pembuktian untuk domain, unit, irreduksibilitas, dan faktorisasi, serta batas teorema yang menghubungkan kelas domain.
 
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan “Strategi pembuktian dan batas teorema faktorisasi” ke notasi yang benar, menyederhanakan atau mengevaluasi ekspresi, dan memeriksa transformasi dengan substitusi.
+**Capaian bab:** Pembaca dapat memilih urutan pemeriksaan yang tepat untuk menentukan kelas sebuah domain dan menyebutkan batas teorema yang berlaku.
 
-**Batas bab:** Bab ini membatasi pembahasan pada “Strategi pembuktian dan batas teorema faktorisasi” dan metode yang diperlukan untuk mempelajarinya. Batas spesifik: Fokus pada faktorisasi elemen dan domain; faktorisasi ideal pada gelanggang bilangan dibahas di Buku 24. Bab ini tidak mengulang pembuktian lengkap dari buku lain; hanya definisi prasyarat yang diperlukan boleh diringkas.
+**Batas bab:** Strategi dan batas teorema faktorisasi pada contoh yang dibahas di buku ini. Teorema klasifikasi domain umum tidak dicakup.
 
 <details>
-<summary><strong>A. Definisi, notasi, dan objek: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
+<summary><strong>A. Urutan pemeriksaan domain</strong></summary>
 
-**Brief:** Bangun notasi kerja untuk “Strategi pembuktian dan batas teorema faktorisasi” dalam Faktorisasi Aljabar dan jelaskan perbedaan istilah terdekat yang mudah tertukar.  Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun urutan pemeriksaan: domain integral, unit, irreduksibilitas, lalu keberadaan dan ketunggalan faktorisasi.
+- **Cakupan:** Langkah pertama memastikan gelanggang komutatif bersatuan tanpa pembagi nol; langkah berikutnya memeriksa unit dan faktor irreduksibel.
+- **Kedalaman:** Untuk ℤ[√−5], langkah domain dan unit lolos, tetapi langkah ketunggalan gagal karena 6 = 2 · 3 = (1 + √−5)(1 − √−5).
+- **Istilah dan definisi:** Urutan ini mencegah kesimpulan dibuat sebelum syarat dasar diperiksa.
+- **Notasi:** Langkah pemeriksaan menyatakan tahap yang dilalui satu per satu.
+- **Persamaan atau metode:** Periksa setiap syarat sesuai urutan dan berhenti bila ada syarat yang gagal.
+- **Asumsi dan batas:** R gelanggang komutatif bersatuan, dan urutan pemeriksaan diterapkan pada contoh kecil.
+- **Contoh penerapan:** Untuk ℤ₆, langkah domain gagal karena 2 · 3 = 0, sehingga pemeriksaan faktorisasi tidak diperlukan.
+- **Kesalahan umum:** Menganggap urutan pemeriksaan boleh dibalik tanpa memengaruhi kesimpulan.
+- **Keterkaitan:** Bab 3 buku ini, Subbab A untuk domain integral. Bab 13 buku ini untuk contoh kegagalan faktorisasi unik.
 
 </details>
 
 <details>
-<summary><strong>B. Teorema/identitas dan hipotesis: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
+<summary><strong>B. Derajat untuk polinomial atas medan</strong></summary>
 
-**Brief:** Pernyataan teknis untuk “Strategi pembuktian dan batas teorema faktorisasi” harus mencantumkan hipotesis, kesimpulan, dan ruang lingkupnya. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>C. Metode dan penalaran: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
-
-**Brief:** Susun alur metode untuk “Strategi pembuktian dan batas teorema faktorisasi”: pemeriksaan syarat, transformasi atau inferensi, keputusan alternatif, lalu verifikasi. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
-
-</details>
-
-<details>
-<summary><strong>D. Contoh kerja dan pemeriksaan: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
-
-**Brief:** Berikan contoh kerja nontrivial tentang “Strategi pembuktian dan batas teorema faktorisasi” dalam Faktorisasi Aljabar; tampilkan tiap langkah dan periksa hasil dengan definisi atau metode independen. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menerapkan derajat untuk menguji irreduksibilitas polinomial atas medan kecil.
+- **Cakupan:** Polinomial berderajat dua atau tiga irreduksibel atas medan jika dan hanya jika tidak memiliki akar di medan itu.
+- **Kedalaman:** x³ − 2 tidak memiliki akar rasional, sehingga irreduksibel atas ℚ.
+- **Istilah dan definisi:** Strategi derajat sering lebih cepat daripada mencari faktorisasi secara langsung.
+- **Notasi:** deg g menyatakan derajat g dalam pembagian polinomial.
+- **Persamaan atau metode:** Periksa akar rasional dengan kandidat pembagi, lalu simpulkan irreduksibilitas.
+- **Asumsi dan batas:** f ∈ ℚ[x] berderajat 2 atau 3.
+- **Contoh penerapan:** Untuk f = x² + x + 1 atas ℚ, nilai f(0) = 1, f(1) = 3, f(−1) = 1 tidak nol, sehingga irreduksibel.
+- **Kesalahan umum:** Menganggap polinomial berderajat empat selalu reducible jika tidak memiliki akar rasional.
+- **Keterkaitan:** Buku 03 Bab 11 untuk teorema akar rasional. Bab 9 buku ini, Subbab B untuk derajat dua dan tiga.
 
 </details>
 
 <details>
-<summary><strong>E. Kasus batas dan diagnosis: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
+<summary><strong>C. Kontra contoh dengan dua faktorisasi</strong></summary>
 
-**Brief:** Uji “Strategi pembuktian dan batas teorema faktorisasi” terhadap perubahan satu hipotesis, kasus degenerat, atau kontra contoh. Jelaskan kesalahan nalar yang muncul dan apa yang tetap benar. Definisikan objek dan domain yang benar-benar digunakan pada subtopik ini, pilih hasil atau metode yang relevan, dan nyatakan hipotesis yang membatasi penggunaannya.
+**Brief:**
+- **Tujuan:** Menyusun kontra contoh untuk klaim bahwa setiap domain integral memiliki faktorisasi unik.
+- **Cakupan:** Cukup menemukan satu elemen dengan dua faktorisasi irreduksibel yang tidak berasosiasi, seperti 6 di ℤ[√−5].
+- **Kedalaman:** Setelah dua faktorisasi ditemukan, periksa irreduksibilitas faktor dengan norma sebelum menyimpulkan.
+- **Istilah dan definisi:** Kontra contoh ini lebih efisien daripada membuktikan klaim tersebut untuk semua elemen.
+- **Notasi:** Dua faktorisasi menyatakan dua penulisan berbeda dari elemen yang sama.
+- **Persamaan atau metode:** Hitung hasil kali dua pasangan faktor, lalu periksa asosiasi antarfaktor.
+- **Asumsi dan batas:** R = ℤ[√−5] dengan ideal 𝔭 = (2, 1 + √−5) sebagai objek pembuktian.
+- **Contoh penerapan:** Untuk 6, faktor 2 dan 1 + √−5 tidak berasosiasi karena (1 + √−5)/2 bukan elemen ℤ[√−5].
+- **Kesalahan umum:** Menganggap satu contoh yang sesuai tidak cukup untuk menolak klaim umum.
+- **Keterkaitan:** Bab 13 buku ini, Subbab A untuk ℤ[√−5]. Bab 2 buku ini, Subbab C untuk prima menyiratkan irreduksibel.
+
+</details>
+
+<details>
+<summary><strong>D. Batas: UFD tidak selalu PID</strong></summary>
+
+**Brief:**
+- **Tujuan:** Menjelaskan bahwa setiap PID adalah UFD, tetapi kebalikannya tidak benar, sebagaimana ditunjukkan oleh ℤ[x].
+- **Cakupan:** ℤ[x] adalah UFD karena ℤ adalah UFD dan lemma Gauss berlaku, tetapi ideal (2, x) tidak utama.
+- **Kedalaman:** Hal ini menunjukkan bahwa pengujian UFD tidak cukup untuk menyimpulkan bahwa setiap ideal bersifat utama.
+- **Istilah dan definisi:** Batas ini penting ketika teorema UFD diterapkan pada gelanggang polinomial.
+- **Notasi:** UFD dan PID menyatakan dua kelas domain yang berbeda.
+- **Persamaan atau metode:** Periksa apakah ideal yang diberikan memiliki generator tunggal sebelum menyimpulkan PID.
+- **Asumsi dan batas:** R = ℤ[x] dengan ideal (2, x) sebagai contoh bukan PID.
+- **Contoh penerapan:** Ideal (2, x) tidak utama karena 1 ∉ (2, x) dan tidak ada generator yang sesuai.
+- **Kesalahan umum:** Menganggap ℤ[x] adalah PID karena ℤ[x] merupakan UFD.
+- **Keterkaitan:** Bab 6 buku ini, Subbab D untuk ℤ[x] bukan PID. Buku 12 Bab 12 untuk gelanggang polinomial.
+
+</details>
+
+<details>
+<summary><strong>E. Batas kriteria Eisenstein</strong></summary>
+
+**Brief:**
+- **Tujuan:** Mengenali bahwa kriteria Eisenstein hanya syarat cukup, sehingga polinomial irreduksibel dapat tetap gagal memenuhinya.
+- **Cakupan:** x⁴ + 1 irreduksibel atas ℚ, tetapi tidak memenuhi kriteria Eisenstein untuk prima mana pun.
+- **Kedalaman:** Batas ini mengharuskan pembaca menggabungkan beberapa metode saat menentukan irreduksibilitas.
+- **Istilah dan definisi:** Strategi gabungan ini menjadi kebiasaan penting pada pembuktian faktorisasi.
+- **Notasi:** Kriteria Eisenstein menyatakan syarat koefisien tertentu.
+- **Persamaan atau metode:** Jika kriteria gagal, coba perubahan variabel, lalu periksa akar atau faktorisasi langsung.
+- **Asumsi dan batas:** f = x⁴ + 1 atas ℚ sebagai contoh irreduksibel tanpa akar rasional.
+- **Contoh penerapan:** Setelah kriteria gagal, faktorisasi tidak dapat diperoleh dari akar rasional karena polinomial tidak memiliki akar rasional.
+- **Kesalahan umum:** Menganggap kriteria Eisenstein menentukan semua polinomial irreduksibel.
+- **Keterkaitan:** Bab 10 buku ini, Subbab E untuk batas kriteria Eisenstein. Buku 14 Bab 15 untuk contoh komputasi.
 
 </details>
 
