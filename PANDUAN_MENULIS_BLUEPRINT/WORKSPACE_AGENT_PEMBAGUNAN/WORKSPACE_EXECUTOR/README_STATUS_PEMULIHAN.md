@@ -17,8 +17,8 @@ Perkakas tetap: `PANDUAN_MENULIS_BLUEPRINT/TOLS_BAGUN_BLUEPRINT/` (dipanggil den
 | `b03_brief_01_02.py` | PULIH BYTE-EXACT | 100 field Bab 1–2 |
 | `b03_brief_03.py` | PULIH BYTE-EXACT | 50 field Bab 3 |
 | `b03_brief_04_06.py` | PULIH BYTE-EXACT | 150 field Bab 4–6 |
-| `cek_sendiri.py` | BELUM DIPULIHKAN | penegak Q8 a–k + R1 + R3; isi lengkap masih ada di konteks percakapan |
-| `suntik.py` | BELUM DIPULIHKAN | penyuntik idempoten `b03_brief_*.py` ke `calc_b3.json` |
+| `cek_sendiri.py` | PULIH, TERUJI IDENTIK | penegak Q8 a–k + R1 + R3; direproduksi pada `calc_b1.json` dan menghasilkan 9 kelas temuan yang sama persis dengan baseline (59, 1, 2, 96, 120, 77, 5, 43) serta `48 memblokir` |
+| `suntik.py` | PULIH + PENGAMAN BARU | penyuntik idempoten `b03_brief_*.py` ke `calc_b3.json`; kini menolak berjalan bila indeks masih memuat penanda `PENDING_INDEKS_DARI_AUDITOR` |
 | `rehitung_b03.py` | BELUM DIPULIHKAN | daftar rehitung 116 angka Bab 1–6 |
 | `angka_acuan_b03.md` | BELUM DIPULIHKAN | tabel angka acuan §1–§14; §1–§10 ada di konteks, §11–§14 dapat dihitung ulang |
 | `indeks_b03.py` | HILANG SEBAGIAN | Bab 1–7 dan seluruh META ada di konteks; **fokus/capaian/batas Bab 8–17 dan 50 judul subbab Bab 8–17 HILANG** |
@@ -56,3 +56,33 @@ dikirim ulang oleh Auditor, atau perintah eksplisit Operator untuk menyusunnya s
 Buku 01: 24 bab selesai, ter-`run` ke `Calculus.md`, sha256 `59218501afbb20226723191311e6904746f8efb2b792adfcb364123496e0262b`.
 Buku 03: 300 dari 850 field (35,3 %), Bab 1–6, belum di-`run` karena spec belum lengkap.
 Buku 02: tertahan, menunggu tanda tangan Operator atas Q2 (judul buku).
+
+## Pembaruan 2026-10-15 (ronde yang sama)
+
+**Re-clone kedua pada hari yang sama.** Setelah commit `028e2f5` di-push, sandbox di-re-clone
+lagi di tengah ronde: HEAD mundur ke `c04d78b` dan folder ini menjadi untracked. Kali ini
+**nol kehilangan**: seluruh 243 berkas pada `028e2f5` diverifikasi identik blob-per-blob
+(`git hash-object` vs `git rev-parse 028e2f5:<path>`) sebelum `git reset --hard 028e2f5`.
+Catatan prosedur: `git diff --stat <commit>` **tidak** dapat dipakai untuk verifikasi ini
+karena berkas untracked tidak terlihat olehnya dan hasilnya menipu (menampilkan 5.250 baris
+penghapusan padahal isi disk utuh). Verifikasi wajib dilakukan per blob.
+
+**Ejaan folder diperbaiki dari cabang ini** (commit `3dfc131`, perintah Operator: "Perbaiki
+dari Cabang anda saja, jangan Commit ke main dulu!"): `WROKSPACE_EXECUTOR` -> `WORKSPACE_EXECUTOR`
+dan `WROKSPACE_AUDITOR` -> `WORKSPACE_AUDITOR`, memakai `git mv` agar riwayat tersambung.
+Path kerja Executor sekarang:
+
+    PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/
+
+**Ralat atas catatan Executor sendiri.** Baseline `cek_sendiri.py` pada Buku 01 sebelumnya
+saya catat sebagai "401 temuan / 48 memblokir". Angka 401 itu **salah hitung**: daftar per
+kelas yang saya catat sendiri (59 + 1 + 2 + 96 + 120 + 77 + 5 + 43) berjumlah **403**.
+Reproduksi setelah pemulihan memberi `403 temuan, 48 memblokir` dengan sembilan kelas yang
+cocok satu per satu, jadi perkakasnya identik dan yang keliru adalah catatan jumlahnya.
+Kelas `Q8b Persamaan <90 karakter` bernilai 0 dan memang tidak dicetak, karena `defaultdict`
+hanya memuat kelas yang punya temuan.
+
+**Keputusan Operator atas indeks yang hilang: TUNDA.** Pemulihan perkakas dan pengerjaan
+Bab 7 dilanjutkan; Bab 8-17 dihentikan sampai Auditor mengirim ulang indeks final Bagian 3
+(fokus/capaian/batas Bab 8-17 dan 50 judul subbabnya). `suntik.py` diberi pengaman penanda
+`PENDING_INDEKS_DARI_AUDITOR` agar spec setengah jadi tidak pernah tersuntik diam-diam.
