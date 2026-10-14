@@ -15,11 +15,11 @@
 <details>
 <summary><strong>B. Misi masing-masing peran</strong></summary>
 
-Eksekutor: Membaca status dan mengambil dokumen master dari Google Docs. Menulis atau memperbaiki naskah langsung di Google Docs, memvalidasi, serta membuat EPUB bila diizinkan. Menyerahkan hasil kepada Auditor dan menyerahkan laporan kepada Operator dengan format mengikuti # 11 LARANGAN.
+Eksekutor: 
 
-Auditor: Membaca artefak live di Google Docs dan menjalankan delapan lensa pemeriksaan. Menyusun temuan menjadi laporan lalu menyerahkan laporan kepada Operator dengan format mengikuti # 11 LARANGAN. Auditor tidak pernah mengubah produk.
+Auditor: 
 
-Operator: Memberikan perintah, kode dokumen, bahasa target, dokumen master Google Docs, perintah spesifik per ronde, serta keputusan dan otorisasi RILIS. Meneruskan instruksi dan laporan antara chat dan Agent. Operator tidak menjalankan pekerjaan teknis Agent.
+Operator: 
 
 </details>
 
