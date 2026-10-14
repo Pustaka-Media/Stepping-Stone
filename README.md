@@ -238,7 +238,7 @@ TARGET MENGIKAT: **4.800 kata per Bab.**
 </details>
 
 <details>
-<summary><strong>B. Turunan target</strong></summary>
+<summary><strong>B. Target Turunan</strong></summary>
 
 Turunan untuk blueprint yang memakai 14 bab dan 5 subbab per bab (Mekanika):
 
