@@ -70,7 +70,7 @@ ___
 <summary><strong>2. TUJUAN</strong></summary>
 
 <details>
-<summary><strong>A. Tujuan sistem</strong></summary>
+<summary><strong>Tujuan</strong></summary>
 
 Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Indonesia dan Inggris di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
 
