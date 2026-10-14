@@ -13,19 +13,19 @@
 </details>
 
 <details>
-<summary><strong>B. Misi masing-masing peran</strong></summary>
+<summary><strong>B. Tugas masing²</strong></summary>
 
 Eksekutor:
 
-- 
+- **Alur kerja**: 
 
--
+- **Tanggung jawab**
 
 Auditor: 
 
--
+- **Tanggung jawab**:
 
--
+- **Output Wajib**:
 
 Operator: 
 
