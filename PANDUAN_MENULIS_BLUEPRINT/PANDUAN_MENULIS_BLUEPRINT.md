@@ -1002,6 +1002,9 @@ ___
 - [ ] Status akhir sesuai hasil verifikasi.
 - [ ] Branch dan hash commit tempat keluaran di-push dicantumkan.
 - [ ] Keluaran terverifikasi tersedia di remote, bukan hanya di workspace lokal.
+- [ ] Berkas kerja, skrip, dan perkakas tersimpan di folder `WORKSPACE_AGENT_PEMBAGUNAN` milik Agent itu sendiri dan sudah di-push sesuai Pasal 39.
+- [ ] Tidak ada keluaran yang hanya hidup di workspace lokal atau hanya di chat.
+- [ ] Setiap angka baseline pada laporan disertai rumus dan metode pembulatannya.
 
 </details>
 
@@ -1145,11 +1148,97 @@ Ketentuan:
 1. Dilarang menjadikan workspace lokal sebagai tempat penyimpanan akhir keluaran.
 2. Dilarang menyatakan pekerjaan selesai selama keluaran hanya ada di workspace lokal.
 3. Dilarang menyimpan arsip atau cadangan keluaran di workspace lokal sebagai pengganti push.
-4. Dilarang membuat berkas keluaran tambahan di dalam repository, seperti berkas laporan, berkas kerangka, berkas ekspor, atau berkas skrip.
-5. Skrip pemeriksaan dan berkas kerja sementara ditempatkan di luar repository dan tidak di-commit.
-6. Laporan dan instruksi tetap disajikan di chat dalam satu blok kode, bukan sebagai berkas di repository.
+4. DIUBAH oleh Perintah Operator 2026-10-15. Berkas laporan, berkas kerangka, berkas ekspor, dan berkas skrip WAJIB dibuat di dalam repository pada folder kerja Agent yang ditetapkan Pasal 39. Larangan lama pada ayat ini dicabut.
+5. DIUBAH oleh Perintah Operator 2026-10-15. Skrip pemeriksaan dan perkakas bantu ditempatkan di dalam repository pada folder kerja Agent, lalu di-commit dan di-push bersama keluaran yang memakainya. Ketentuan lama yang menempatkannya di luar repository dicabut karena terbukti menyebabkan kehilangan permanen.
+6. DIUBAH oleh Perintah Operator 2026-10-15. Laporan dan instruksi tetap disajikan di chat dalam satu blok kode, dan salinannya WAJIB disimpan sebagai berkas di folder kerja Agent. Chat bukan tempat penyimpanan: bila sesi berakhir, Agent tidak dapat mengambil kembali isi chat, dan konteks percakapan dapat diringkas atau terpotong oleh platform.
 7. Bila workspace lokal hilang sebelum push, pekerjaan dianggap belum dikerjakan dan harus diulang.
 8. Menulis berkas di workspace lokal sebagai langkah sebelum commit dan push tetap diperlukan dan diizinkan; yang dilarang adalah berhenti sampai di situ.
+
+Ayat 4, 5, dan 6 diubah atas dasar peristiwa nyata yang diuraikan pada Pasal 39. Substansi Pasal 38 tidak berubah: workspace lokal tetap dilarang menjadi tempat penyimpanan akhir. Yang berubah adalah lokasi penyimpanan yang benar, yaitu di dalam repository pada folder kerja Agent masing-masing.
+
+</details>
+
+<details>
+<summary>
+
+</details>
+<details>
+<summary><strong>D. Kewajiban Menyimpan Berkas Kerja, Skrip, dan Perkakas di Dalam Repository (Pasal 39)</strong></summary>
+
+</summary>
+
+Pasal ini ditambahkan atas Perintah Operator 2026-10-15 dan berlaku untuk seluruh Agent, Auditor maupun Eksekutor. Tujuannya satu: agar peristiwa kehilangan berkas yang sudah terjadi tidak terulang pada Agent lain.
+
+D.1 Peristiwa yang melatarbelakangi
+
+1. Workspace Agent Arena yang dikoneksikan ke GitHub bersifat sementara. Platform dapat membangun ulang sandbox (re-clone) kapan saja tanpa pemberitahuan kepada Agent.
+2. Pada 2026-10-15, sandbox Eksekutor dibangun ulang tiga kali dalam satu hari kerja.
+3. Setiap pembangunan ulang menimbulkan tiga akibat sekaligus:
+   a. Seluruh berkas di luar repository terhapus permanen. Folder kerja dan folder arsip Eksekutor di direktori home lenyap tanpa dapat dipulihkan.
+   b. Penunjuk cabang dapat mundur ke commit dasar, sehingga pekerjaan yang sudah di-push tampak hilang dari disk padahal utuh di remote.
+   c. Clone dapat bersifat shallow, yaitu riwayat terpotong sampai beberapa commit saja.
+4. Berkas yang sudah di-commit dan di-push selalu selamat. Berkas yang belum di-push selalu hilang. Tidak ada pengecualian pada ketiga peristiwa itu.
+
+D.2 Kerugian nyata yang sudah terjadi
+
+1. Hilang permanen: baris indeks Bagian 3 untuk Bab 8 sampai 17 Buku 03, yaitu fokus, capaian, dan batas, beserta 50 judul subbabnya. Bahan ini tidak dapat direkonstruksi dan harus diminta ulang kepada Auditor, sehingga pengerjaan 500 field berikutnya tertunda.
+2. Hilang permanen: tiga laporan ronde yang sudah diserahkan.
+3. Hilang dari disk dan hanya tersisa di konteks percakapan: tabel angka acuan, skrip penghitung ulang, dan berkas instruksi audit. Bahan semacam ini rawan hilang untuk kedua kalinya, karena konteks dapat diringkas platform dan sesi dapat berakhir.
+4. Dua kali diperlukan pemulihan manual penunjuk cabang dengan verifikasi blob per blob.
+
+D.3 Ketentuan wajib
+
+1. Setiap Agent mempunyai satu folder kerja sendiri di dalam repository, di bawah `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/`.
+2. Seluruh berkas kerja disimpan di folder itu: skrip, perkakas bantu, berkas ekspor, spec JSON, tabel acuan, laporan ronde, instruksi audit, dan daftar tunggu temuan.
+3. Berkas disimpan, di-commit, dan di-push pada ronde yang sama saat berkas itu dibuat. Menunda push sampai akhir ronde dilarang, karena pembangunan ulang dapat terjadi di tengah ronde dan memang terjadi.
+4. Dilarang bergantung pada chat atau pada konteks percakapan sebagai tempat penyimpanan. Keduanya bukan penyimpanan.
+5. Dilarang membuat folder kerja di luar repository, termasuk di direktori home Agent, di `/tmp`, atau sebagai folder arsip tersendiri.
+6. Agent hanya menulis di foldernya sendiri. Folder Agent lain tidak boleh diubah, dipindahkan, atau dihapus.
+7. Folder kerja bukan tempat berkas blueprint. Berkas target tetap pada jalurnya di `BLUEPRINT_PRODUKSI_EBOOK/`.
+8. Berkas hasil bangun seperti cache dan bytecode dikeluarkan lewat `.gitignore` di dalam folder kerja masing-masing, contohnya `__pycache__/` dan `*.pyc`.
+9. Batas artefak per ronde sekitar 128 MB atau 10.000 berkas. Bahan berukuran besar dan dataset tidak dimasukkan ke Git.
+
+D.4 Struktur folder
+
+    PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/
+    ├── WORKSPACE_EXECUTOR/     <- seluruh berkas kerja Eksekutor
+    ├── WORKSPACE_AUDITOR/      <- seluruh berkas kerja Auditor
+    └── <folder Agent lain bila diperlukan>
+
+Ejaan yang benar adalah WORKSPACE. Folder ini sempat dibuat dengan ejaan WROKSPACE dan sudah diperbaiki dari cabang Eksekutor pada commit `3dfc131` atas perintah Operator, tanpa menyentuh main. Agent yang masih menemukan ejaan lama pada salinannya wajib mengikuti ejaan yang berlaku di remote.
+
+D.5 Isi minimum folder kerja Eksekutor
+
+1. Spec JSON hasil `export`, untuk setiap buku yang sudah dibangun.
+2. Berkas sumber field Brief, satu berkas per kelompok bab, sebagai sumber kebenaran isi.
+3. Skrip penyuntik yang menggabungkan berkas sumber ke dalam spec, dan harus idempoten.
+4. Skrip penegak mutu yang menjalankan seluruh kriteria audit secara lokal sebelum hasil diserahkan.
+5. Skrip penghitung ulang setiap angka pada contoh numerik, yang mencetak jumlah angka dan jumlah yang meleset.
+6. Tabel angka acuan yang menjadi sumber setiap angka yang dipakai pada field.
+7. Salinan instruksi audit dan laporan ronde.
+8. Daftar tunggu temuan yang belum diputuskan, dilampirkan setiap ronde.
+9. Berkas README status yang mencatat apa yang sudah dipulihkan, apa yang masih hilang, dan bukti pemulihannya.
+
+D.6 Prosedur pemulihan bila workspace hilang atau cabang mundur
+
+1. Periksa cabang dan HEAD dengan `git rev-parse --abbrev-ref HEAD` dan `git log --oneline -3`, lalu bandingkan dengan hash terakhir yang tercatat pada laporan Agent sendiri.
+2. Bila clone bersifat shallow, jalankan `git fetch --unshallow origin`.
+3. DILARANG menyimpulkan kehilangan dari `git diff --stat <commit>`. Berkas untracked tidak terlihat oleh perintah itu sehingga ia melaporkan penghapusan massal yang tidak pernah terjadi. Pada 2026-10-15 perintah ini menampilkan 5.250 baris penghapusan palsu padahal isi disk utuh.
+4. Verifikasi per blob: bandingkan `git hash-object <path>` dengan `git rev-parse <commit>:<path>` untuk seluruh berkas.
+5. Hanya setelah seluruh blob terbukti identik, jalankan `git reset --hard <commit>`.
+6. Bangun ulang spec dengan `python3 -m blueprint_tools export <target> --buku N --keluar <json>`.
+7. Verifikasi isi yang dipulihkan memakai checksum yang tercatat pada laporan sebelumnya, bukan memakai perkiraan.
+8. Catat peristiwa itu pada berkas README status di folder kerja, lalu commit dan push.
+
+D.7 Kewajiban pencatatan angka pada laporan
+
+1. Setiap angka baseline ditulis bersama rumus dan metode pembulatannya. Contoh yang benar: `rata-rata = int(57157/300) = 190` dan `total = 59+1+2+96+120+77+5+43 = 403`.
+2. Ketentuan ini dibuat karena dua alarm palsu beruntun pada 2026-10-15: baseline tercatat 401 padahal daftar kelas temuannya berjumlah 403, dan rata-rata tercatat 190 padahal pembulatan standar menghasilkan 191. Keduanya bukan kerusakan data, melainkan catatan yang tidak menyebut cara menghitungnya.
+3. Angka pada laporan wajib berasal dari keluaran perkakas, bukan perkiraan, dan tidak boleh dirangkum dari keluaran yang dibaca melalui `tail` atau `head`.
+
+D.8 Larangan yang tetap berlaku
+
+Pasal ini tidak melonggarkan satu larangan pun. Yang tetap berlaku antara lain: dilarang push ke main, force push, merge, dan menutup Pull Request tanpa perintah Operator; dilarang menulis Markdown tangan ke berkas target; dilarang melonggarkan kode validator maupun skrip penegak mutu; dilarang menghapus rujukan INFO; dan dilarang menyimpan kredensial di dalam repository.
 
 </details>
 
