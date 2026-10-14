@@ -75,12 +75,7 @@ Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRI
 
 ___
 
-<details>
-<summary><strong>3. PANDUAN MEMBACA BLUEPRINT</strong></summary>
 
-</details>
-
-___
 
 <details>
 <summary><strong>4. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
@@ -265,25 +260,7 @@ satu dokumen Google Docs = satu Buku = 67.200 kata
 
 ___
 
-<details>
-<summary><strong>7. PANDUAN KERJA</strong></summary>
 
-**A. Urutan kerja**
-
-1. Terima kode dokumen dari Operator.
-2. Petakan kode menurut # 4. Bila tidak dapat dipetakan, berhenti dan bertanya.
-3. Baca README.md.
-4. Baca SATU berkas blueprint dan SATU Buku yang ditunjuk.
-5. Ambil dokumen master Google Docs dari Operator.
-6. Tulis naskah langsung di Google Docs, bab demi bab, memenuhi Brief tiap subbab.
-7. Periksa jumlah kata per bab terhadap 4.800.
-8. Periksa mandiri terhadap # 11 LARANGAN.
-9. Serahkan kepada Auditor untuk diaudit.
-10. Perbaiki bila ada temuan, lalu serahkan kembali.
-
-</details>
-
-___
 
 <details>
 <summary><strong>8. GOOGLE DOCS</strong></summary>
@@ -292,36 +269,7 @@ ___
 
 ___
 
-<details>
-<summary><strong>9. AUDIT DAN VALIDASI</strong></summary>
 
-<details>
-<summary><strong>A. Keputusan PASS / FAIL</strong></summary>
-
-### 1. FAIL
-
-Ada KRITIS atau TINGGI, atau artifact tidak terverifikasi.
-
-### 2. PASS TEKNIS — MENUNGGU KDP PRINT PREVIEWER DAN PLAY BOOKS PREVIEW
-
-Isi dan paket lolos audit. Previewer toko belum diperiksa Operator.
-
-### 3. RILIS
-
-0 KRITIS/TINGGI, Previewer lolos, Operator approve. Agent tidak memutuskan RILIS sendiri.
-
-</details>
-
-<details>
-<summary><strong>B. Temuan generik</strong></summary>
-
-Temuan generik (frasa jangkar / meta-instruksi / kebocoran audiens) diklasifikasikan TINGGI jika jumlahnya mencapai atau melewati ambang, dan SEDANG jika di bawah ambang tetapi lebih dari 0. Keduanya wajib masuk laporan dengan lokasi persis.
-
-</details>
-
-</details>
-
-___
 
 <details>
 <summary><strong>10. ATURAN AMAZON KDP</strong></summary>
