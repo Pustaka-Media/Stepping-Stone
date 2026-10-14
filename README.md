@@ -252,7 +252,7 @@ satu dokumen Google Docs = satu Buku = 67.200 kata
 </details>
 
 <details>
-<summary><strong>D. Aturan pemenuhan</strong></summary>
+<summary><strong>C. Aturan pemenuhan</strong></summary>
 
 - 4.800 kata per bab adalah LANTAI, bukan plafon. Boleh lebih.
 - DILARANG mencapai angka itu dengan pengulangan, pengisian kosong, atau kalimat berputar. Konten berulang adalah pelanggaran KDP tingkat KRITIS.
