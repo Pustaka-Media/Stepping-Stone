@@ -18,7 +18,7 @@
 **Eksekutor:**
 
 **Siklus 1: Produksi dan pemeriksaan mandiri**
-1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 4. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
+1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
 2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab selesai, dengan mengikuti Blueprint dan semua ketentuan panduan.
 3. Setelah 2 bab selesai, periksa keduanya menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, target panjang, format, serta larangan dalam panduan.
 4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, siapkan instruksi audit untuk Auditor di chat dalam satu blok kode. Cantumkan dokumen Google Docs, dua bab yang diperiksa, Blueprint rujukan, dan aspek pemeriksaan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
@@ -78,7 +78,7 @@ ___
 
 
 <details>
-<summary><strong>4. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
+<summary><strong>3. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
 
 <details>
 <summary><strong>A. Bentuk kode dokumen</strong></summary>
@@ -174,7 +174,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 ___
 
 <details>
-<summary><strong>5. ATURAN PENULISAN NASKAH</strong></summary>
+<summary><strong>4. ATURAN PENULISAN NASKAH</strong></summary>
 
 <details>
 <summary><strong>A. Gambar dan visual</strong></summary>
@@ -214,7 +214,7 @@ ___
 <summary><strong>D. EPUB</strong></summary>
 
 - EPUB reflowable, bukan fixed-layout.
-- EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 8 subbagian A.
+- EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 6 subbagian A.
 
 </details>
 
@@ -223,7 +223,7 @@ ___
 ___
 
 <details>
-<summary><strong>6. TARGET PANJANG NASKAH</strong></summary>
+<summary><strong>5. TARGET PANJANG NASKAH</strong></summary>
 
 <details>
 <summary><strong>A. Target mengikat</strong></summary>
@@ -263,7 +263,7 @@ ___
 
 
 <details>
-<summary><strong>8. GOOGLE DOCS</strong></summary>
+<summary><strong>6. GOOGLE DOCS</strong></summary>
 
 </details>
 
@@ -272,7 +272,7 @@ ___
 
 
 <details>
-<summary><strong>10. ATURAN AMAZON KDP</strong></summary>
+<summary><strong>7. ATURAN AMAZON KDP</strong></summary>
 
 <details>
 <summary><strong>A. Kualitas Konten KDP</strong></summary>
@@ -369,7 +369,7 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 ___
 
 <details>
-<summary><strong>11. LARANGAN</strong></summary>
+<summary><strong>8. LARANGAN</strong></summary>
 
 <details>
 <summary><strong>A. Larangan naskah</strong></summary>
