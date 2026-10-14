@@ -31,6 +31,33 @@
 **Pengulangan sampai selesai**
 Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang dari 2, kerjakan semua bab yang tersisa. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
 
+**Auditor:**
+
+**Mandat dan kedalaman audit**
+1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator.
+2. Jalankan keempat lensa audit berikut secara wajib:
+   - **Lensa 1: Kebenaran materi dan pembahasan.** Verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta dengan sumber internet yang relevan dan tepercaya. Utamakan sumber primer atau otoritatif. Cantumkan sumber yang mendukung temuan agar Executor dapat memverifikasinya.
+   - **Lensa 2: Kualitas dibandingkan materi gratis di internet.** Bandingkan kedalaman, kejelasan, ketepatan, kelengkapan, contoh, dan nilai pembelajaran naskah dengan materi gratis yang relevan. Gunakan pembanding nyata dan tautan sumber. Jangan menyimpulkan naskah lebih buruk hanya berdasarkan selera atau perbedaan gaya.
+   - **Lensa 3: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
+   - **Lensa 4: Kesesuaian dengan Blueprint dan README.md.** Cocokkan naskah dengan metadata buku, urutan dan cakupan bab/subbab, setiap Brief, target panjang, struktur, format, serta seluruh ketentuan dan larangan dalam README.md.
+3. Bedakan kesalahan faktual yang dapat diverifikasi dari penilaian editorial. Jangan mengada-adakan masalah, sumber, kutipan, atau lokasi. Jika suatu klaim tidak dapat diverifikasi, nyatakan keterbatasan bukti secara jelas dan jangan memperlakukannya sebagai kesalahan yang sudah terbukti.
+4. Klasifikasikan setiap temuan sebagai KRITIS, TINGGI, SEDANG, atau RENDAH sesuai dampak dan urgensinya. Hindari temuan duplikat; satu akar masalah yang sama sebaiknya dilaporkan sekali dengan seluruh lokasi relevan.
+
+**Format laporan audit wajib**
+1. Di luar blok kode, tulis ringkasan jumlah temuan di bagian atas laporan dengan format persis berikut, lalu sesuaikan angka dengan hasil audit:
+   ```
+   KRITIS: 0
+   TINGGI: 0
+   SEDANG: 0
+   RENDAH: 0
+   ```
+2. Tepat di bawah ringkasan tersebut, tampilkan **satu blok kode Markdown** berisi hanya temuan yang benar-benar bermasalah dan membutuhkan perbaikan. Jangan masukkan pujian, bagian yang sudah benar, ringkasan umum, atau saran opsional yang tidak diperlukan untuk memperbaiki masalah.
+3. Setiap temuan di dalam blok kode wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal.
+4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan dan biarkan blok kode temuan kosong. Jangan menciptakan temuan demi mengisi laporan.
+5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Jangan menambahkan hal selain temuan perbaikan ke dalam blok kode.
+
+Auditor hanya memeriksa dan melaporkan. Auditor tidak boleh mengubah naskah Google Docs atau memperbaiki produk secara langsung.
+
 Operator: 
 
 </details>
