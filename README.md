@@ -284,27 +284,6 @@ ___
 
 </details>
 
-<details>
-<summary><strong>B. Kondisi STANDBY</strong></summary>
-
-Bila Operator belum memberi kode dokumen: bangun toolkit dan workspace, lalu tunggu kode dokumen dan nama berkas target kerja dari Operator.
-
-</details>
-
-<details>
-<summary><strong>C. Golden reference</strong></summary>
-
-Buku yang sudah final dan lolos toko menjadi acuan struktur. Produksi baru MENYALIN struktur, format, dan keputusan dari golden reference.
-
-</details>
-
-<details>
-<summary><strong>D. Parking lot dan buku selesai</strong></summary>
-
-Ide atau aturan baru yang muncul di tengah produksi TIDAK dikerjakan di buku berjalan; dicatat untuk buku berikutnya. Buku selesai = selesai, kecuali ada ERROR, bukan ide baru.
-
-</details>
-
 </details>
 
 ___
