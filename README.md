@@ -268,8 +268,7 @@ ___
 <details>
 <summary><strong>7. PANDUAN KERJA</strong></summary>
 
-<details>
-<summary><strong>A. Urutan kerja</strong></summary>
+**A. Urutan kerja**
 
 1. Terima kode dokumen dari Operator.
 2. Petakan kode menurut # 4. Bila tidak dapat dipetakan, berhenti dan bertanya.
@@ -281,8 +280,6 @@ ___
 8. Periksa mandiri terhadap # 11 LARANGAN.
 9. Serahkan kepada Auditor untuk diaudit.
 10. Perbaiki bila ada temuan, lalu serahkan kembali.
-
-</details>
 
 </details>
 
