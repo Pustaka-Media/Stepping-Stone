@@ -76,13 +76,6 @@ Sistem ini memproduksi ebook nonfiksi ilmiah berbahasa Indonesia dan Inggris dar
 
 </details>
 
-<details>
-<summary><strong>B. Apa yang bukan tujuan</strong></summary>
-
-Yang BUKAN tujuan sistem ini: agent tidak memutuskan RILIS, tidak mengubah bahasa target, dan tidak mengarang isi di luar blueprint. Rincian larangan-larangan itu tertulis satu kali di # 11 LARANGAN.
-
-</details>
-
 </details>
 
 ___
