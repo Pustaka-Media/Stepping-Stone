@@ -288,32 +288,6 @@ ___
 <details>
 <summary><strong>8. GOOGLE DOCS</strong></summary>
 
-<details>
-<summary><strong>A. Prinsip kerja</strong></summary>
-
-- Seluruh penulisan dan penyuntingan naskah dilakukan LANGSUNG di Google Docs.
-- Master naskah adalah Google Docs di Google Drive, bukan file lokal.
-- Akses ke Google Docs dan Google Drive sudah tersedia secara native melalui integrasi Arena Agent.
-
-</details>
-
-<details>
-<summary><strong>B. Aturan dokumen</strong></summary>
-
-- Satu judul = satu dokumen master.
-- Dokumen diberikan Operator di chat.
-- Dokumen tidak boleh diganti tanpa perintah Operator.
-- Jangan membuat dokumen baru hanya karena ronde berbeda.
-
-</details>
-
-<details>
-<summary><strong>C. EPUB sebagai artefak</strong></summary>
-
-EPUB adalah artefak produksi. EPUB boleh menjadi file kedua, tetapi hanya setelah naskah stabil dan Operator mengizinkan.
-
-</details>
-
 </details>
 
 ___
