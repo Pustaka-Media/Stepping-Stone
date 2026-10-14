@@ -178,20 +178,22 @@ Jika file memiliki kurang dari 12 buku, susun rencana perluasan yang substantif 
 
 </summary>
 
-Setiap buku wajib mempunyai minimal 15 bab.
+Setiap buku wajib mempunyai jumlah bab ideal untuk membahas cakupannya secara lengkap, mendalam, dan tuntas. Jumlah bab ditentukan oleh kebutuhan substansi dan urutan pembelajaran, bukan oleh kuota bab yang seragam untuk semua buku.
 
 Ketentuan:
 
-1. Setiap buku harus memiliki sekurang-kurangnya 15 bab yang substantif.
-2. Jumlah bab dapat melebihi 15 apabila kebutuhan materi mengharuskannya.
-3. Bab harus memiliki tujuan pembelajaran dan ruang lingkup yang jelas.
-4. Bab tidak boleh memuat terlalu banyak konsep yang seharusnya dibahas secara terpisah.
-5. Bab tidak boleh dipecah hanya dengan mengganti judul sementara isi dan tujuannya tetap sama.
-6. Setiap bab harus memiliki batas pembahasan agar tidak mengambil alih fungsi bab lain.
-7. Penambahan bab harus memperbaiki kedalaman, urutan, atau keterbacaan kurikulum.
-8. Bab yang terlalu luas harus dianalisis dan dipecah berdasarkan kelompok konsep yang memiliki hubungan logis.
+1. Tentukan jumlah bab berdasarkan peta cakupan buku, prasyarat, tingkat pembaca, tujuan pembelajaran, dan kedalaman pembahasan yang dijanjikan. Tidak ada angka minimum atau target bab universal.
+2. Sebelum membangun buku, petakan seluruh kelompok konsep, metode, penurunan yang relevan, penerapan, kasus batas, dan evaluasi yang diperlukan. Alokasikan setiap kelompok ke bab yang tepat agar tidak ada cakupan wajib yang terlewat.
+3. Catat target jumlah bab beserta alasan pembagiannya dalam metadata buku. Target boleh direvisi apabila audit rincian bab dan subbab menunjukkan kebutuhan pemisahan atau penggabungan yang substantif.
+4. Setiap bab harus mempunyai tujuan pembelajaran, capaian, ruang lingkup, dan kontribusi yang berbeda. Sediakan ruang yang memadai untuk penjelasan konseptual, penurunan atau prosedur, contoh bertahap, kesalahan umum, dan evaluasi sesuai kebutuhan topiknya.
+5. Bab tidak boleh memuat terlalu banyak konsep yang seharusnya dibahas secara terpisah. Pecah bab yang terlalu luas berdasarkan kelompok konsep yang memiliki hubungan logis dan capaian tersendiri.
+6. Bab tidak boleh dipecah hanya dengan mengganti judul sementara isi dan tujuannya tetap sama. Jangan menambah bab secara kosmetik atau mengulang materi demi mengejar jumlah tertentu.
+7. Setiap bab harus memiliki batas pembahasan agar tidak mengambil alih fungsi bab atau buku lain. Lengkap berarti tuntas dalam cakupan buku yang ditetapkan, bukan memasukkan seluruh materi bidang terkait.
+8. Penambahan, penggabungan, atau pemisahan bab harus memperbaiki kelengkapan, kedalaman, urutan, atau keterbacaan kurikulum. Jumlah bab yang lebih besar tidak otomatis menunjukkan mutu yang lebih tinggi.
+9. Buku dinyatakan memenuhi ketentuan jumlah bab setelah seluruh cakupan wajib terpetakan, kedalaman pembahasan memadai, prasyarat tersusun logis, dan tidak ada bab yang terlalu padat, kosong, atau berulang tanpa fungsi pedagogis.
+10. Minimum buku per file dan minimum subbab per bab tetap mengikuti Pasal 5 dan Pasal 7; perubahan ketentuan jumlah bab tidak mengubah kedua standar tersebut.
 
-Jika sebuah buku sudah memiliki 15 bab atau lebih, periksa kualitas dan distribusinya sebelum menambahkan bab.
+Untuk buku yang sudah mempunyai susunan bab, audit kelengkapan cakupan dan distribusi kedalamannya sebelum menentukan apakah jumlah bab perlu diubah. Jangan mempertahankan atau memperluas susunan hanya karena jumlahnya telah mencapai angka tertentu.
 
 </details>
 
@@ -927,7 +929,7 @@ ___
 </summary>
 
 - [ ] File mempunyai minimal 12 buku.
-- [ ] Setiap buku mempunyai minimal 15 bab.
+- [ ] Setiap buku mempunyai jumlah bab ideal berdasarkan peta cakupan dan kedalaman pembahasan; target jumlah serta alasan pembagiannya tercatat dalam metadata buku.
 - [ ] Setiap bab mempunyai minimal 5 subbab.
 - [ ] Setiap subbab mempunyai Brief tersendiri.
 - [ ] Setiap buku menggunakan toggle yang benar.
@@ -1018,7 +1020,7 @@ ___
 
 </summary>
 
-Blueprint tidak boleh dinyatakan layak hanya karena jumlah buku dan bab telah memenuhi minimum.
+Blueprint tidak boleh dinyatakan layak hanya karena jumlah buku telah memenuhi minimum atau jumlah bab telah mencapai target perancangan. Kelayakan jumlah bab harus dibuktikan melalui kelengkapan cakupan, kedalaman, dan distribusi materi sesuai Pasal 6.
 
 Gunakan penilaian berikut:
 
@@ -1052,7 +1054,7 @@ Untuk setiap tugas blueprint:
 1. Pahami file aktual sebelum menyusun instruksi.
 2. Tetapkan target file secara eksplisit.
 3. Ikuti aturan khusus proyek dan file referensi yang disetujui.
-4. Terapkan standar minimum 12 buku, 15 bab per buku, dan 5 subbab per bab.
+4. Terapkan standar minimum 12 buku per file dan 5 subbab per bab; tentukan jumlah bab ideal untuk setiap buku berdasarkan kelengkapan cakupan, kedalaman, dan urutan pembelajaran sesuai Pasal 6.
 5. Berikan setiap subbab Brief yang spesifik, teknis, dan berguna.
 6. Gunakan judul yang unik, jelas, dan profesional.
 7. Terapkan toggle bersarang secara konsisten.
