@@ -72,7 +72,7 @@ ___
 <details>
 <summary><strong>A. Tujuan sistem</strong></summary>
 
-Sistem ini memproduksi ebook nonfiksi ilmiah berbahasa Indonesia dan Inggris dari blueprint di repo ini, lalu menerbitkannya lewat Amazon KDP. Kita memproduksi ebook berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK pada repo GitHub ini. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
+Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Indonesia dan Inggris di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
 
 </details>
 
