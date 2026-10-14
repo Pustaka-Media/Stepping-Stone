@@ -76,7 +76,7 @@ Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRI
 ___
 
 <details>
-<summary><strong>3. INFO REPO DAN PETA PRODUKSI</strong></summary>
+<summary><strong>3. PANDUAN MEMBACA BLUEPRINT</strong></summary>
 
 </details>
 
