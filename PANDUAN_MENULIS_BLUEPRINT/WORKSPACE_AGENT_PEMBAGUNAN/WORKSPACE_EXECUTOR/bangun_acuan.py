@@ -66,6 +66,46 @@ RIWAYAT_GALAT = [
 ]
 
 
+# Bagian ini INPUT MANUAL penulis, bukan hasil ekstraksi. Setiap baris memenuhi syarat
+# ketertelusuran Auditor (amar 4.3): rumus, input, keluaran, dan dipakai di Bab N Subbab X.
+# §15 ditambahkan LEBIH DAHULU sebelum field 5E ditulis ulang, sesuai amar N-1.
+BAGIAN_PENULIS = [
+    ("§15", "Pengganti contoh Bab 5 Subbab E sesuai amar N-1", [
+        ("P(x) = ((x² − 1)(x + 2))/((x² − 1)(x − 3))",
+         "penyebut difaktorkan menjadi (x − 1)(x + 1)(x − 3)",
+         "domain P adalah ℝ tanpa {−1, 1, 3}, yaitu tiga titik",
+         "dipakai di Bab 5 Subbab E"),
+        ("Q(x) = (x + 2)/(x − 3)",
+         "faktor sekutu (x² − 1) dibatalkan",
+         "domain Q adalah ℝ tanpa {3}, yaitu satu titik",
+         "dipakai di Bab 5 Subbab E"),
+        ("titik berbeda = domain Q dikurangi domain P",
+         "{−1, 1, 3} dibandingkan dengan {3}",
+         "{−1, 1} sehingga ada 2 titik terhapus, bukan 1",
+         "dipakai di Bab 5 Subbab E"),
+        ("Q(1) = (1 + 2)/(1 − 3)", "x = 1", "3/(−2) = −1,5", "dipakai di Bab 5 Subbab E"),
+        ("Q(−1) = (−1 + 2)/(−1 − 3)", "x = −1", "1/(−4) = −0,25", "dipakai di Bab 5 Subbab E"),
+        ("Q(1,01) = 3,01/(−1,99)", "x = 1,01 mendekati 1 dari kanan",
+         "−1,512563", "dipakai di Bab 5 Subbab E"),
+        ("Q(0,99) = 2,99/(−2,01)", "x = 0,99 mendekati 1 dari kiri",
+         "−1,487562", "dipakai di Bab 5 Subbab E"),
+        ("Q(−1,01) = 0,99/(−4,01)", "x = −1,01 mendekati −1 dari kiri",
+         "−0,246883", "dipakai di Bab 5 Subbab E"),
+        ("Q(−0,99) = 1,01/(−3,99)", "x = −0,99 mendekati −1 dari kanan",
+         "−0,253133", "dipakai di Bab 5 Subbab E"),
+        ("limit P di x = 1", "P tidak terdefinisi di 1 tetapi Q terdefinisi",
+         "−1,5", "dipakai di Bab 5 Subbab E"),
+        ("limit P di x = −1", "P tidak terdefinisi di −1 tetapi Q terdefinisi",
+         "−0,25", "dipakai di Bab 5 Subbab E"),
+    ]),
+]
+
+RALAT_AMAR = [
+    "Amar N-1 menulis Q(0,99) = 2,99/(−4,01). Penyebut yang benar adalah −2,01 karena "
+    "0,99 − 3 = −2,01. Nilai akhirnya −1,487562 tetap benar, jadi yang keliru hanya "
+    "langkah antaranya. Baris di atas memakai penyebut yang benar.",
+]
+
 def ke_float(s):
     return float(s.replace(",", "."))
 
@@ -231,6 +271,26 @@ def tulis_md(per_bab, kandidat):
               f"{pusat} | {k['lebar_txt'] or '-'} | ({k['ujung_txt'][0]}; {k['ujung_txt'][1]}) | "
               f"{k['jenis']} | {k['asal_lebar']} |")
     A("")
+    A("## Bagian penulis: masukan manual yang bukan hasil ekstraksi")
+    A("")
+    A("Bagian ini ditulis tangan oleh Executor dan menjadi sumber angka bagi field yang")
+    A("memakainya. Setiap baris memuat rumus, input, keluaran, dan tempat pemakaiannya,")
+    A("sesuai syarat ketertelusuran Auditor pada amar 4.3.")
+    A("")
+    for nomor, judul, baris in BAGIAN_PENULIS:
+        A(f"### {nomor} - {judul}")
+        A("")
+        A("| Rumus | Input | Keluaran | Dipakai di |")
+        A("| --- | --- | --- | --- |")
+        for r, i, k, d in baris:
+            A(f"| {r} | {i} | {k} | {d} |")
+        A("")
+    if RALAT_AMAR:
+        A("### Ralat atas amar Auditor yang dipakai pada bagian ini")
+        A("")
+        for i, r in enumerate(RALAT_AMAR, 1):
+            A(f"{i}. {r}")
+        A("")
     A("## Lokasi tiap angka: label dan konteksnya")
     A("")
     for nb, baris in per_bab.items():

@@ -183,3 +183,91 @@ pusat dan sebuah lebar, serta kebalikan `1/x` yang hasilnya tertulis. Ini **buka
 `rehitung_b03.py` asli yang memuat 116 pernyataan, dan 10 tidak boleh dibandingkan dengan
 116. Angka cakupan dicetak pada setiap keluaran supaya tidak ada yang membacanya sebagai
 "seluruh angka sudah diuji".
+
+## Ronde amar Auditor 2026-10-15 (Buku 03 Bab 1-6)
+
+Lembar amar Auditor disimpan verbatim sebagai `AMAR_AUDITOR_B03_RONDE1.md`,
+sha256 `8d2c330696e440ab592d8da8f050a33d1aa964e91e8e9603763934a4bae99199`. Amar itu sendiri ditulis Auditor SEBELUM Pasal 39 disahkan, sehingga
+pada §0 Auditor menyatakan tidak dapat membuka berkas Executor dan mencari di
+`~/kerja_blueprint/` yang sudah tidak ada. Sejak commit `69a7c0e` seluruh artefak dapat
+diambil Auditor dari branch ini di remote.
+
+### Yang dikerjakan
+
+1. **§15 ditambahkan LEBIH DAHULU** ke `angka_acuan_b03.md` sebelum field 5E ditulis ulang,
+   sesuai syarat amar N-1. §15 berupa masukan manual penulis dengan format ketertelusuran
+   amar 4.3: rumus, input, keluaran, dipakai di Bab N Subbab X.
+2. **59 suntingan diterapkan** lewat `terapkan_amar_ronde1.py`, setiap satunya dijaga
+   `assert count(lama) == 1`; bila teks sasaran tidak ditemukan persis sekali, skrip gagal
+   dan tidak menulis berkas mana pun.
+3. **`cek_field_b03.py` dibuat** untuk menutup celah: `cek_sendiri.py` membutuhkan spec,
+   sedangkan `calc_b3.json` tidak dapat dibangun dan `suntik.py` sengaja menolak berjalan.
+   Tanpa berkas ini, 300 field tidak terperiksa sama sekali sesudah disunting.
+
+### Baseline BARU (baseline lama 300/57.157 sudah tidak berlaku)
+
+    field     = 300
+    karakter  = 58.882        (sebelumnya 57.157)
+    min/maks  = 87/466        (sebelumnya 87/444)
+    rata-rata = int(58882/300) = 196   (sebelumnya 190)
+    per bab   = {1: 9728, 2: 10045, 3: 9728, 4: 10168, 5: 9812, 6: 9401}
+
+### Hasil verifikasi sesudah amar diterapkan
+
+| Pemeriksaan | Hasil |
+| --- | --- |
+| `cek_field_b03.py` | TIDAK ADA TEMUAN, keluar 0; 429 klausul diuji terhadap 2.249 klausul Buku 01 |
+| `rehitung_b03.py` | 10 pernyataan diuji, 0 meleset, 0 tak dapat diputuskan; 1.161 kejadian angka |
+| `bangun_daftar_tunggu.py` | 403 temuan, 48 memblokir, 8 kelas pada Buku 01 |
+| `validate Calculus.md` | 0 ERROR, 35 WARN, 125 INFO; sha256 tetap `59218501afbb20...` |
+| `terapkan_amar_ronde1.py` | idempoten: tiga kali dijalankan berturut-turut memberi 0 diterapkan, 59 SUDAH |
+
+### Tiga belas amar yang TIDAK diterapkan persis seperti tertulis
+
+Alasan lengkapnya dicetak oleh `terapkan_amar_ronde1.py` pada bagian akhir keluarannya dan
+dilaporkan kepada Auditor, bukan diperbaiki diam-diam, sesuai Bagian 6.3. Ringkasnya:
+
+1. **3.3 tidak diterapkan.** Amar memerintahkan mengganti `Buku 01 Bab 6` menjadi
+   `Buku 01 Bab 5` pada 6B. Buktinya dari `calc_b1.json`: 6B `Keterkaitan` sudah menunjuk
+   `Buku 01 Bab 5`, dan satu-satunya `Buku 01 Bab 6` ada di 5C untuk topik pola selisih dan
+   jumlah pangkat tinggi. Buku 01 Bab 6 berjudul "Faktorisasi lanjut dan akar kompleks
+   konjugat" dengan fokus memuat "selisih dan jumlah pangkat", jadi R3 sudah benar dan
+   menggantinya justru merusak rujukan sah.
+2. **2.6 lokasinya keliru.** `Trigonometri buku 04 sampai 07` ada di 6C, bukan 5D.
+3. **N-2 teks verbatimnya gagal Q8j** pada ambang §2 Auditor sendiri, karena tidak memuat
+   `tidak dibahas di sini karena tuntas di:`. Substansinya diterapkan utuh.
+4. **1.3 tidak dapat diterapkan pada `Capaian` dan `Keterkaitan` seperti diperintahkan.**
+   `Capaian` adalah field tingkat bab pada baris indeks yang hilang. `Keterkaitan` 1E sudah
+   memuat tepat dua rujukan sesuai Q8i, sehingga menambah `Bab 4 buku ini` di sana akan
+   melanggarnya. Ditempatkan di `Kedalaman` dan `Persamaan atau metode`.
+5. **N-1 dan 1.2(d): dua angka amar keliru.** Q(0,99) = 2,99/(−2,01) dan bukan 2,99/(−4,01);
+   galat x = 2,00195 adalah 0,0078038 dan bukan 0,0078003, serta supremumnya mendekati
+   4δ = 0,008 dan bukan 2δ = 0,004. Nilai akhir amar tetap dipakai, langkah antaranya
+   dikoreksi.
+6. **1.2(n) dibatasi pada 6C dan 6D.** Tidak diterapkan pada penjepit
+   −x² ≤ x² sin(1/x) ≤ x² di 6A, 6B, 6E karena sin(1/x) dapat mencapai tepat ±1 sehingga
+   kesamaan memang mungkin dan tanda ≤ wajib dipertahankan.
+7. **3.1 diselesaikan dengan mengubah URUTAN klausa, bukan katanya**, agar frasa wajib amar
+   N-4 dan 1.7 tetap verbatim sekaligus memenuhi syarat frasa delegasi amar 3.1.
+8. **6.6, 6.5, 1.7 sisi 12E, 2.5, 6.2, 6.1 ditunda** karena memerlukan baris indeks yang
+   hilang atau bab yang belum ditulis.
+
+### Galat Executor pada ronde ini, semuanya ditangkap oleh pengaman buatan sendiri
+
+1. **Cacat idempotensi yang merusak berkas.** Entri amar 1.2(c) mempunyai `baru` yang
+   memuat `lama`, sehingga pada jalan kedua klausa itu diterapkan lagi dan menjadi ganda
+   (+74 karakter pada Bab 2). Diperbaiki dengan memberi entri semacam itu penanda
+   idempotensi yang terpisah dari `baru`, dan duplikatnya dihapus dari berkas.
+2. **Dua entri kehilangan penanda sesudah pengurutan 3.1.** N-4 dan N-2/1.7 menghasilkan teks
+   yang kemudian diubah lagi oleh entri pengurutan, sehingga keduanya gagal pada jalan
+   berikutnya. Diberi penanda yang bertahan di kedua keadaan.
+3. **Galat F-A terulang.** Daftar suntingan N-3 disusun dari keluaran grep yang terpotong pada
+   sembilan butir, sehingga lima kemunculan `lintasan` di 4C, 4D, dan 4E terlewat. Tertangkap
+   oleh verifier larangan pasca-suntingan. Pelajarannya sama seperti dulu: jangan menyusun
+   pekerjaan dari keluaran yang dibaca lewat pemotongan.
+4. **Jendela pemeriksa terlalu sempit.** `cek_field_b03.py` versi pertama memakai jendela 60
+   karakter untuk mencari frasa delegasi dan menghasilkan 7 positif palsu, padahal amar 3.2
+   mengesahkan pola gabungan dengan frasa penjelas di antaranya. Diperlebar ke seluruh awalan
+   field.
+5. **`[` sempat dimasukkan ke daftar fragmen terlarang**, padahal notasi selang tutup
+   `[1; 3]` memang memakainya. Dikeluarkan.
