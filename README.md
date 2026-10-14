@@ -381,7 +381,6 @@ ___
 - Dilarang menaruh nomor halaman inline di dalam berkas buku.
 - Dilarang memaksa bold, italic, underline, atau hyperlink pada teks utama.
 - Dilarang memakai teks putih paksa atau latar hitam paksa.
-- Dilarang menyisipkan sampul ke dalam berkas naskah.
 
 </details>
 
@@ -390,10 +389,7 @@ ___
 
 - Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode di chat. Di chat dan laporan, tabel diperbolehkan.
 - Dilarang mengubah bahasa target tanpa perintah Operator.
-- Dilarang memutuskan RILIS sendiri.
 - Dilarang membaca berkas blueprint di luar yang ditunjuk kode dokumen.
-- Dilarang mengarang judul, bab, subbab, atau isi yang tidak ada di blueprint.
-- Dilarang memutuskan sendiri hal yang membingungkan; wajib eskalasi ke Operator.
 
 </details>
 
