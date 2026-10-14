@@ -78,13 +78,6 @@ ___
 <details>
 <summary><strong>3. INFO REPO DAN PETA PRODUKSI</strong></summary>
 
-<details>
-<summary><strong>A. Lokasi blueprint dan peta produksi</strong></summary>
-
-Lokasi blueprint adalah folder BLUEPRINT PRODUKSI EBOOK di root repo ini, berisi 11 kategori dan 216 berkas .md. Perintah judul datang di chat dari Operator. Peta produksi adalah folder BLUEPRINT PRODUKSI EBOOK di repo ini; setiap berkas .md di dalamnya adalah blueprint satu subjek. Jangan membuat asumsi tentang judul yang belum diberikan.
-
-</details>
-
 </details>
 
 ___
