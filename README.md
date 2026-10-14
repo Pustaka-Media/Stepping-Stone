@@ -15,11 +15,23 @@
 <details>
 <summary><strong>B. Misi masing-masing peran</strong></summary>
 
-Eksekutor: 
+Eksekutor:
+
+- 
+
+-
 
 Auditor: 
 
+-
+
+-
+
 Operator: 
+
+-
+
+-
 
 </details>
 
