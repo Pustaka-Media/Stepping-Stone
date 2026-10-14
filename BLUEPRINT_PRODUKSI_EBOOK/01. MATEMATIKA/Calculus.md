@@ -1,6 +1,8 @@
-# Daftar Judul Ebook: Calculus
+# Calculus
 
-## 1. Fondasi dan Kalkulus Diferensial
+## DAFTAR JUDUL EBOOK
+
+<!-- Peta kluster katalog 36 judul: Kluster 1 Fondasi dan Kalkulus Diferensial = Buku 01-08; Kluster 2 Kalkulus Integral = Buku 09-14; Kluster 3 Kalkulus Multivariabel = Buku 15-21; Kluster 4 Kalkulus Vektor = Buku 22-25; Kluster 5 Barisan, Deret, dan Aproksimasi = Buku 26-29; Kluster 6 Kalkulus Terapan dan Lanjutan = Buku 30-36. Peta ini dipindahkan dari heading tingkat-2 ke komentar sesuai Pasal 3A; rincian per buku dicatat pada metadata Posisi dalam seri. -->
 
 <details>
 <summary><strong>Buku 01: Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik</strong></summary>
@@ -58,8 +60,6 @@
 
 </details>
 
-## Kalkulus Integral
-
 <details>
 <summary><strong>Buku 09: Integral Tak Tentu dan Antiturunan</strong></summary>
 
@@ -101,8 +101,6 @@
 **Fokus:** aplikasi integral pada kerja, massa, dan nilai rata-rata.
 
 </details>
-
-## Kalkulus Multivariabel
 
 <details>
 <summary><strong>Buku 15: Fungsi Multivariabel dan Geometri Ruang</strong></summary>
@@ -153,8 +151,6 @@
 
 </details>
 
-## Kalkulus Vektor
-
 <details>
 <summary><strong>Buku 22: Medan Vektor, Divergensi, dan Curl</strong></summary>
 
@@ -183,8 +179,6 @@
 
 </details>
 
-## Barisan, Deret, dan Aproksimasi
-
 <details>
 <summary><strong>Buku 26: Barisan dan Kekonvergenan</strong></summary>
 
@@ -212,8 +206,6 @@
 **Fokus:** metode numerik untuk menghampiri nilai dan integral.
 
 </details>
-
-## Kalkulus Terapan dan Lanjutan
 
 <details>
 <summary><strong>Buku 30: Pengantar Persamaan Diferensial Biasa: Formulasi dan Model Dasar</strong></summary>
@@ -263,7 +255,3 @@
 **Fokus:** penerjemahan masalah nyata menjadi model matematis berbasis kalkulus.
 
 </details>
-
----
-
-**Status:** Katalog 36 judul telah diterapkan. Entri ini adalah kerangka katalog, bukan naskah buku lengkap.
