@@ -9,6 +9,7 @@ terpotong. Auditor hanya menulis di folder ini; berkas target dan folder Agent l
 | Berkas | Kegunaan |
 | --- | --- |
 | `INDEKS_B03_PENETAPAN_ULANG_2.md` | Indeks Buku 03 (10 label META + 17 judul bab + 51 baris fokus/capaian/batas + 85 judul subbab), ditetapkan ulang sesudah indeks lama hilang bersama `calc_b3.json`. Blok di antara penanda `=== MULAI INDEKS ===` dan `=== AKHIR INDEKS ===` adalah bagian yang disuntik ke spec |
+| `JUMLAH_BAB_36_BUKU.md` | Penetapan jumlah bab 36 buku Cabang Calculus beserta turunan subbab dan field, diterbitkan ulang karena angka 223 bab yang beredar di surat Eksekutor terbukti tidak mungkin (lihat bagian Ralat berkas itu) |
 | `periksa_indeks_b03.py` | Pemeriksa mekanik blok indeks itu; menyalin ambang `cek_sendiri.py` dan `validate.py` milik Eksekutor (commit `58e3a8e`) sehingga baris indeks tidak menambah temuan |
 | `README_STATUS_AUDITOR.md` | berkas ini |
 
