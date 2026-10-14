@@ -49,7 +49,7 @@
 - **Asumsi dan batas:** Pembicaraan dibatasi pada bilangan real satu dimensi; bilangan kompleks belum diperkenalkan di bab ini dan baru muncul sebagai akar polinomial pada Bab 6.
 - **Contoh penerapan:** Klasifikasikan −7, 0, 3/4, 0,3 berulang, √5, dan π: didapat −7 ∈ ℤ, sedangkan 3/4 dan 0,3 berulang ∈ ℚ karena 0,3 berulang sama dengan 1/3, sementara √5 dan π ∈ ℝ tetapi bukan ℚ.
 - **Kesalahan umum:** Menganggap ℚ dan ℝ himpunan yang sama sehingga √2 dikira rasional; menyebut nol bukan bilangan bulat; menulis rantai keanggotaan secara terbalik menjadi ℝ ⊂ ℚ.
-- **Keterkaitan:** Bab 2 buku ini memakai garis bilangan untuk menafsirkan jarak dua titik, dan perluasan konsep himpunan ke pemetaan dibahas di Buku 02 Bab 1.
+- **Keterkaitan:** Bab 2 buku ini memakai garis bilangan untuk menafsirkan jarak dua titik, dan penafsiran pemetaan sebagai kurva bidang dibahas di Buku 02 Bab 1.
 
 </details>
 
@@ -1121,7 +1121,7 @@
 - **Persamaan atau metode:** Bayangkan garis x = a digeser melintasi grafik, hitung titik potongnya pada setiap kedudukan, lalu simpulkan bukan fungsi bila ada satu kedudukan dengan dua titik potong atau lebih.
 - **Asumsi dan batas:** Uji ini berlaku untuk grafik pada bidang dengan sumbu tegak sebagai sumbu y; untuk kurva parametrik pengujian dilakukan setelah bentuk Kartesiusnya diperoleh pada Bab 22.
 - **Contoh penerapan:** Grafik y = x² lulus uji karena garis x = a memotong tepat satu titik, sedangkan grafik x = y² gagal karena garis x = 4 memotong di (4, 2) dan (4, −2).
-- **Kesalahan umum:** Memakai garis mendatar sebagai pengganti garis tegak; menyimpulkan grafik gagal hanya karena dua titik potongnya sangat berdekatan; menganggap uji ini sekaligus menentukan domain fungsi.
+- **Kesalahan umum:** Menolak kurva sebagai fungsi hanya karena dua titiknya berdekatan; memakai uji garis tegak pada sumbu vertikal; menganggap uji ini sekaligus menentukan domain fungsi.
 - **Keterkaitan:** Bab 8 buku ini menyediakan pengertian garis tegak yang menjadi alat uji ini, Bab 11 memberikan definisi yang setara dengannya, dan garis singgung tegak yang tidak melanggar uji dibahas di Buku 07 Bab 3.
 
 </details>
@@ -1777,7 +1777,7 @@
 - **Asumsi dan batas:** Pengujian berlaku pada seluruh domain; fungsi yang tidak konek pada domain penuh masih dapat memiliki invers setelah domainnya dibatasi pada subbab C.
 - **Contoh penerapan:** Uji f(x) = 2x + 3: dari 2a + 3 = 2b + 3 diperoleh 2a = 2b sehingga a = b dan fungsi ini satu-ke-satu, sedangkan f(x) = x² gagal karena f(2) = f(−2) = 4.
 - **Kesalahan umum:** Menguji kekonekan hanya pada dua nilai yang kebetulan berbeda; menganggap setiap fungsi yang grafiknya naik pasti satu-ke-satu tanpa memeriksa seluruh domainnya; menyamakan satu-ke-satu dengan sifat genap.
-- **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan kriteria grafik berupa uji garis mendatar dibahas di Buku 02 Bab 5.
+- **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pasangan grafik fungsi dengan inversnya dibaca di Bab 14 buku ini, sedangkan kriterianya menjadi milik Aljabar buku 04 Bab 10.
 
 </details>
 
