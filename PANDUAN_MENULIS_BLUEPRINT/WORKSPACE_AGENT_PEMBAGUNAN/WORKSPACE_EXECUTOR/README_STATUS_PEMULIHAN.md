@@ -116,3 +116,70 @@ fokus/capaian/batas pada indeks itu.
 Catatan prosedural: temuan ini adalah alasan Pasal 39 huruf D.5 angka 1 mewajibkan spec JSON
 hasil `export` disimpan di folder kerja. `calc_b3.json` tidak pernah di-commit, jadi ia
 hilang bersama scratch.
+
+## Pemulihan perkakas ronde ini (sesudah Pasal 39 disahkan)
+
+Operator memutuskan dua hal: riwayat percakapan sudah tidak terlihat lagi di sisi Operator,
+sehingga indeks harus diminta ulang kepada Auditor; dan sementara itu Executor hanya
+memulihkan perkakas tanpa menulis field baru.
+
+Empat perkakas dibangun ulang. Semuanya diturunkan dari berkas yang ada di repo, bukan
+ditranskripsi dari ingatan, sehingga setiap klaimnya dapat diperiksa ulang.
+
+| Berkas | Cara dibangun | Hasil |
+| --- | --- | --- |
+| `bangun_acuan.py` -> `angka_acuan_b03.md`, `kandidat_angka_b03.json` | Ekstraksi dari 300 field | 1.123 kejadian angka, 142 nilai berbeda, 10 ruas dapat diuji, tabel 1.340 baris |
+| `rehitung_b03.py` | Menguji ruas dari `kandidat_angka_b03.json` | 10 diuji, 0 meleset, 0 tak dapat diputuskan; desimal titik 0, CJK 0, fragmen terlarang 0; keluar 0 |
+| `bangun_daftar_tunggu.py` -> `daftar_tunggu_kluster1.md`, `ringkasan_tunggu_b1.json` | Menjalankan `cek_sendiri.py` pada `calc_b1.json` | 403 temuan, 48 memblokir, 8 kelas |
+| `indeks_b03.py` -> `indeks_b03_inventaris.json` | Ekstraksi rujukan dari 300 field, dipisah tiga golongan | lihat di bawah |
+
+### Tiga koreksi atas catatan Executor sendiri
+
+1. **Baseline 403, bukan 401.** `daftar_tunggu_kluster1.md` menurunkan angkanya langsung dari
+   `calc_b1.json` dan memberi 403 temuan / 48 memblokir / 8 kelas. Ini mengonfirmasi ralat
+   pada pembaruan sebelumnya secara bebas, bukan sekadar mengulang hitungan saya.
+
+2. **Anggaran R1 yang tercatat tidak dapat diverifikasi, dan bagian yang terverifikasi beda.**
+   Catatan lama menyatakan R1 per bab = 2/1/2/3/2/3 dengan Bab 4 dan Bab 6 sudah 3/3.
+   Ekstraksi atas 300 field memberi **1 kemunculan rujukan maju per bab untuk keenam bab**,
+   seluruhnya memakai frasa "didefinisikan pada", tidak ada yang melebihi tiga. Selisihnya
+   adalah rujukan tingkat baris indeks, dan baris indeks itu hilang. Kesimpulan "Bab 4 dan
+   Bab 6 sudah 3/3, tidak boleh menambah rujukan maju" karena itu **bergantung pada ingatan
+   yang tidak dapat diuji** dan harus dihitung ulang begitu indeks diterima.
+
+3. **Peta §3.3 pada memori tidak sama dengan rujukan pada field.** Contohnya Bab 4: peta
+   menyebut Bab 6 dan 14, sedangkan field menyebut Bab 2, 3, dan 12. Ini belum tentu cacat,
+   karena peta itu milik baris indeks dan field Brief tidak wajib mengulanginya; ia baru
+   dapat diputuskan setelah indeks diterima.
+
+### Galat pada perkakas yang saya buat ronde ini, dan perbaikannya
+
+Dicatat di sini dan di dalam docstring berkasnya, karena semuanya galat saya sendiri dan
+semuanya sempat menghasilkan keluaran yang tampak masuk akal.
+
+1. `bangun_acuan.py` versi 1: pemenggalan kalimat pada titik koma memotong notasi selang
+   `(1,9; 2)` di tengah, sehingga 0 dari 1.123 kejadian angka tertangkap.
+2. Versi 2: jendela tetap 200 karakter memasangkan delta dengan selang milik delta
+   berikutnya; delta 0,1 dipasangkan dengan selang `(1,95; 2)` milik delta 0,05, menghasilkan
+   14 pasangan palsu. Diganti pencarian bersegmen.
+3. Versi 2: pola delta hanya menangkap `δ = 0,05` padahal field menulis `perkecil δ menjadi
+   0,05`, sehingga batas segmen tidak terdeteksi.
+4. Versi 3: pusat dicari dari `a =` dan `L =` tanpa membedakan sumbu, sehingga pita keluaran
+   `(4,9; 5,1)` di sekitar `L = 5` dipasangkan dengan `a = 1` dari contoh sebelumnya.
+5. Versi 3: batas pada `min(0,5; ε/2)` diabaikan, sehingga selang `(0,5; 1,5)` dipasangkan
+   dengan delta 0,05 padahal lebarnya dikuasai 0,5.
+6. `indeks_b03.py` versi 1: anggaran R1 dihitung sebagai jumlah bab tujuan berbeda, bukan
+   jumlah kemunculan, sehingga Bab yang merujuk satu bab tiga kali terbaca memakai 1 slot.
+
+Setelah keenamnya diperbaiki: 10 ruas diuji, 0 meleset, 0 tidak dapat diputuskan. Kedua ruas
+yang sebelumnya berstatus "perlu ditelaah" terbukti **bukan cacat field**; teksnya sendiri
+menunjukkan angkanya benar.
+
+### Cakupan yang harus dinyatakan jujur
+
+`rehitung_b03.py` menguji **10 pernyataan dari 1.123 kejadian angka**. Ia hanya menguji ruas
+yang putusannya dapat diturunkan mesin dari teks field: selang yang dibangun dari sebuah
+pusat dan sebuah lebar, serta kebalikan `1/x` yang hasilnya tertulis. Ini **bukan** pemulihan
+`rehitung_b03.py` asli yang memuat 116 pernyataan, dan 10 tidak boleh dibandingkan dengan
+116. Angka cakupan dicetak pada setiap keluaran supaya tidak ada yang membacanya sebagai
+"seluruh angka sudah diuji".

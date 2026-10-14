@@ -1,0 +1,14 @@
+{
+  "total": 403,
+  "memblokir": 48,
+  "kelas": {
+    "Q8b tanpa relasi matematis": 59,
+    "Q8c butir Kesalahan umum <2": 1,
+    "Q8d contoh berangka kurang": 2,
+    "Q8e final: relasi <3 dan penanda langkah <3": 96,
+    "Q8j tanpa kalimat delegasi": 120,
+    "Q8k contoh tanpa domain keberlakuan": 77,
+    "R1 rujukan internal maju melebihi tiga per bab": 5,
+    "R1 rujukan maju tanpa frasa 'didefinisikan pada'": 43
+  }
+}

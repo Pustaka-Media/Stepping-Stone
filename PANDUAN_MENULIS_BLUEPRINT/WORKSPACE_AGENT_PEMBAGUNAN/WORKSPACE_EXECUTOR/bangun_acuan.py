@@ -1,0 +1,288 @@
+# -*- coding: utf-8 -*-
+"""bangun_acuan.py - membangun angka_acuan_b03.md dengan EKSTRAKSI dari berkas brief.
+
+Dipakai: python3 bangun_acuan.py
+
+MENGAPA DIEKSTRAKSI, BUKAN DITRANSKRIPSI
+    angka_acuan_b03.md yang asli (§1-§14, 278 baris) hilang bersama scratch di luar repo
+    pada 2026-10-15 dan tidak pernah di-commit. Menulisnya ulang dari ingatan berisiko
+    menghasilkan angka yang berbeda dari angka yang benar-benar terpakai pada 300 field.
+    Karena itu berkas ini membangun tabel acuan dengan MENGEMBARI 300 field yang keutuhannya
+    sudah terbukti lewat checksum, sehingga setiap angka pada tabel pasti sama dengan angka
+    yang tertulis pada field. Tabel ini REKONSTRUKSI, bukan pemulihan byte-per-byte, dan
+    jumlah barisnya tidak sama dengan §1-§14 yang hilang.
+
+ATURAN SUMBU YANG DIPAKAI MENCARI PASANGAN
+    delta berpasangan dengan pusat pada sumbu MASUKAN, yaitu 'a ='.
+    epsilon berpasangan dengan pusat pada sumbu KELUARAN, yaitu 'L ='.
+    Sebuah selang juga dapat dikuasai oleh batas pada 'min(<angka>; ...)', bukan oleh
+    delta atau epsilon yang disebut lebih dahulu.
+    Ketiga aturan ini diperoleh dengan membaca teks fieldnya sendiri; dua versi pertama
+    pengekstrak ini melanggar ketiganya dan menghasilkan pasangan palsu. Lihat
+    riwayat_galat di bawah.
+
+KELUARAN
+    angka_acuan_b03.md        tabel acuan; jangan disunting tangan, jalankan ulang skrip
+    kandidat_angka_b03.json   ruas yang diuji ulang oleh rehitung_b03.py
+"""
+import glob
+import importlib.util
+import json
+import os
+import re
+from collections import OrderedDict
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+KELUAR_MD = os.path.join(HERE, "angka_acuan_b03.md")
+KELUAR_JSON = os.path.join(HERE, "kandidat_angka_b03.json")
+
+ANGKA = re.compile(r"-?\d+(?:,\d+)?")
+N = r"(-?\d+(?:,\d+)?)"
+KATA_LEBAR = r"(?:=|menjadi|sebesar|sekecil|diperkecil menjadi|mengecil menjadi)"
+DELTA = re.compile(r"[δΔ]\s*" + KATA_LEBAR + r"\s*" + N)
+EPSILON = re.compile(r"[ε]\s*" + KATA_LEBAR + r"\s*" + N)
+SELANG = re.compile(r"\(" + N + r";\s*" + N + r"\)")
+PUSAT_A = re.compile(r"\ba\s*=\s*" + N)
+PUSAT_L = re.compile(r"\bL\s*=\s*" + N)
+CAP = re.compile(r"min\(" + N + r"\s*;")
+# x = 1,09 menghasilkan 0,917431  ->  uji 1/x pada field yang memuat 1/x
+HASILKAN = re.compile(r"x\s*=\s*" + N + r"\s*menghasilkan\s*" + N)
+
+RIWAYAT_GALAT = [
+    "Versi 1: pemenggalan kalimat pada titik koma memotong notasi selang (1,9; 2) tepat di "
+    "tengahnya, sehingga tidak ada satu pun kandidat yang tertangkap (0 dari 1123 kejadian "
+    "angka). Diganti pencarian berbasis ruas.",
+    "Versi 2: jendela tetap 200 karakter memasangkan delta dengan selang milik delta "
+    "berikutnya. Pada Bab 3 Subbab A, delta 0,1 dipasangkan dengan selang (1,95; 2) yang "
+    "sebenarnya milik delta 0,05. Menghasilkan 14 pasangan palsu. Diganti pencarian "
+    "bersegmen: ruas dibatasi dari satu kemunculan delta sampai kemunculan berikutnya.",
+    "Versi 2: pola delta hanya menangkap 'delta = <angka>' padahal field menulis 'perkecil "
+    "delta menjadi 0,05'. Batas segmen tidak terdeteksi. Pola diperluas.",
+    "Versi 3: pusat dicari dari 'a =' dan 'L =' tanpa membedakan sumbu, sehingga pita "
+    "keluaran (4,9; 5,1) di sekitar L = 5 dipasangkan dengan a = 1 dari contoh sebelumnya. "
+    "Sekarang delta hanya berpasangan dengan 'a =' dan epsilon hanya dengan 'L ='.",
+    "Versi 3: batas pada 'min(0,5; epsilon/2)' diabaikan, sehingga selang (0,5; 1,5) "
+    "dipasangkan dengan delta 0,05 padahal lebarnya dikuasai 0,5. Batas min kini ikut diuji.",
+]
+
+
+def ke_float(s):
+    return float(s.replace(",", "."))
+
+
+def muat_brief():
+    gabung = OrderedDict()
+    for p in sorted(glob.glob(os.path.join(HERE, "b03_brief_*.py"))):
+        spec = importlib.util.spec_from_file_location(os.path.basename(p)[:-3], p)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for nb, sm in mod.BRIEF.items():
+            gabung.setdefault(nb, OrderedDict())
+            for huruf in sorted(sm):
+                gabung[nb][huruf] = sm[huruf]
+    return gabung
+
+
+def jendela(teks, i, j, lebar=34):
+    a = max(0, teks.rfind(" ", 0, max(0, i - lebar)))
+    b = teks.find(" ", min(len(teks), j + lebar))
+    if b == -1:
+        b = min(len(teks), j + lebar)
+    return teks[a:b].strip()
+
+
+def cari_kandidat(nb, huruf, label, teks):
+    """Kembalikan daftar ruas aritmetika yang dapat diuji ulang dari satu field."""
+    hasil = []
+    semua = sorted([(m.start(), m.end(), m, "delta") for m in DELTA.finditer(teks)]
+                   + [(m.start(), m.end(), m, "epsilon") for m in EPSILON.finditer(teks)])
+    for i, (awal, akhir, d, macam) in enumerate(semua):
+        lebar = ke_float(d.group(1))
+        batas = semua[i + 1][0] if i + 1 < len(semua) else len(teks)
+        ruas = teks[akhir:batas]
+        pola = PUSAT_A if macam == "delta" else PUSAT_L
+        sumbu = "masukan" if macam == "delta" else "keluaran"
+        pusat = pusat_txt = None
+        for pm in pola.finditer(teks[:awal]):
+            pusat, pusat_txt = ke_float(pm.group(1)), pm.group(1)
+        if pusat is None:
+            continue
+        cap = [(ke_float(c.group(1)), c.group(1)) for c in CAP.finditer(teks[:batas])]
+        for s in SELANG.finditer(ruas):
+            ujung = [ke_float(s.group(1)), ke_float(s.group(2))]
+            if abs(ujung[1] - ujung[0]) < 1e-12:
+                continue
+            pilihan = [(lebar, d.group(1), "delta atau epsilon yang disebut")]
+            pilihan += [(w, wt, f"batas min {wt}") for w, wt in cap]
+            cocok = None
+            for w, wt, asal in pilihan:
+                if abs(ujung[0] - (pusat - w)) < 1e-9 and abs(ujung[1] - pusat) < 1e-9:
+                    cocok = ("kiri", w, wt, asal)
+                elif abs(ujung[0] - pusat) < 1e-9 and abs(ujung[1] - (pusat + w)) < 1e-9:
+                    cocok = ("kanan", w, wt, asal)
+                elif (abs(ujung[0] - (pusat - w)) < 1e-9
+                      and abs(ujung[1] - (pusat + w)) < 1e-9):
+                    cocok = ("dua sisi", w, wt, asal)
+                if cocok:
+                    break
+            if cocok:
+                jenis, w, wt, asal = cocok
+            else:
+                jenis, w, wt, asal = "perlu ditelaah", lebar, d.group(1), "-"
+            hasil.append({
+                "bab": nb, "subbab": huruf, "label": label, "macam": macam,
+                "sumbu": sumbu, "pusat": pusat, "pusat_txt": pusat_txt,
+                "lebar": w, "lebar_txt": wt, "asal_lebar": asal,
+                "ujung": ujung, "ujung_txt": [s.group(1), s.group(2)],
+                "jenis": jenis,
+                "konteks": ruas[max(0, s.start() - 70):s.end() + 24].strip(),
+            })
+    for m in HASILKAN.finditer(teks):
+        if "1/x" in teks:
+            hasil.append({
+                "bab": nb, "subbab": huruf, "label": label, "macam": "hasil bagi",
+                "sumbu": "keluaran", "pusat": None, "pusat_txt": None,
+                "lebar": None, "lebar_txt": None,
+                "asal_lebar": "kebalikan 1/x",
+                "ujung": [ke_float(m.group(1)), ke_float(m.group(2))],
+                "ujung_txt": [m.group(1), m.group(2)],
+                "jenis": "kebalikan",
+                "konteks": teks[max(0, m.start() - 50):m.end() + 10].strip(),
+            })
+    seen, unik = set(), []
+    for h in hasil:
+        k = (h["bab"], h["subbab"], h["macam"], h["pusat"], h["lebar"],
+             tuple(h["ujung"]), h["jenis"])
+        if k not in seen:
+            seen.add(k)
+            unik.append(h)
+    return unik
+
+
+def kumpulkan(brief):
+    per_bab = OrderedDict()
+    kandidat = []
+    for nb, sm in brief.items():
+        baris = OrderedDict()
+        for huruf, field in sm.items():
+            angka_unik, lokasi = [], []
+            for label, teks in field.items():
+                for m in ANGKA.finditer(teks):
+                    if m.group(0) not in angka_unik:
+                        angka_unik.append(m.group(0))
+                    lokasi.append((label, m.group(0), jendela(teks, m.start(), m.end())))
+                kandidat.extend(cari_kandidat(nb, huruf, label, teks))
+            baris[huruf] = {"unik": angka_unik, "lokasi": lokasi, "jumlah": len(lokasi)}
+        per_bab[nb] = baris
+    return per_bab, kandidat
+
+
+def tulis_md(per_bab, kandidat):
+    total_kejadian = sum(v["jumlah"] for b in per_bab.values() for v in b.values())
+    total_unik = len({x for b in per_bab.values() for v in b.values() for x in v["unik"]})
+    out = []
+    A = out.append
+    A("# ANGKA ACUAN BUKU 03 - REKONSTRUKSI DENGAN EKSTRAKSI")
+    A("")
+    A("Dihasilkan oleh `bangun_acuan.py`. **Jangan disunting tangan**; jalankan ulang skripnya.")
+    A("")
+    A("## Status berkas ini")
+    A("")
+    A("Berkas `angka_acuan_b03.md` yang asli (§1-§14, 278 baris) **hilang permanen** bersama")
+    A("scratch di luar repo pada 2026-10-15 dan tidak pernah di-commit. Berkas ini **bukan**")
+    A("pemulihan byte-per-byte, melainkan rekonstruksi: isinya dikumpulkan dengan mengembari")
+    A("300 field Brief yang keutuhannya sudah terbukti lewat checksum, sehingga setiap angka")
+    A("di sini pasti sama dengan angka yang benar-benar tertulis pada field. Konsekuensinya:")
+    A("penomoran §1-§14 yang lama tidak dipakai lagi dan jumlah barisnya berbeda.")
+    A("")
+    A("## Ringkasan")
+    A("")
+    A(f"- Bab yang tercakup: {len(per_bab)} (Bab {min(per_bab)} sampai {max(per_bab)})")
+    A(f"- Subbab yang tercakup: {sum(len(b) for b in per_bab.values())}")
+    A(f"- Kejadian angka pada field: {total_kejadian}")
+    A(f"- Nilai angka berbeda: {total_unik}")
+    A(f"- Ruas yang dapat diuji ulang otomatis: {len(kandidat)}")
+    A("")
+    A("## Tabel per bab")
+    A("")
+    for nb, baris in per_bab.items():
+        A(f"### Bab {nb}")
+        A("")
+        A("| Subbab | Kejadian angka | Nilai berbeda, urutan kemunculan |")
+        A("| --- | ---: | --- |")
+        for huruf, v in baris.items():
+            unik = ", ".join(v["unik"]) if v["unik"] else "(tidak ada angka)"
+            A(f"| {huruf} | {v['jumlah']} | {unik} |")
+        A("")
+    A("## Kandidat uji ulang aritmetika")
+    A("")
+    A("Kolom `Asal lebar` menyatakan angka mana yang menguasai selang itu: delta atau epsilon")
+    A("yang disebut lebih dahulu, atau batas pada `min(...)`. Kolom `Sumbu` membedakan pusat")
+    A("masukan `a` dari pusat keluaran `L`.")
+    A("")
+    if not kandidat:
+        A("(tidak ada ruas yang memenuhi pola)")
+    else:
+        A("| Bab | Sub | Label | Macam | Sumbu | Pusat | Lebar | Ujung | Jenis | Asal lebar |")
+        A("| ---: | --- | --- | --- | --- | ---: | ---: | --- | --- | --- |")
+        for k in kandidat:
+            pusat = k["pusat_txt"] if k["pusat_txt"] else "-"
+            A(f"| {k['bab']} | {k['subbab']} | {k['label']} | {k['macam']} | {k['sumbu']} | "
+              f"{pusat} | {k['lebar_txt'] or '-'} | ({k['ujung_txt'][0]}; {k['ujung_txt'][1]}) | "
+              f"{k['jenis']} | {k['asal_lebar']} |")
+    A("")
+    A("## Lokasi tiap angka: label dan konteksnya")
+    A("")
+    for nb, baris in per_bab.items():
+        A(f"### Bab {nb}")
+        A("")
+        for huruf, v in baris.items():
+            if not v["lokasi"]:
+                continue
+            A(f"**Subbab {huruf}** - {v['jumlah']} kejadian")
+            A("")
+            for label, val, ctx in v["lokasi"]:
+                A(f"- `{val}` [{label}] … {ctx} …")
+            A("")
+    A("## Riwayat galat pengekstrak")
+    A("")
+    A("Dicatat supaya Agent lain tidak mengulangi dan supaya hasil `perlu ditelaah` dibaca")
+    A("sebagai dugaan galat pengekstrak lebih dahulu, sebelum dicurigai fieldnya.")
+    A("")
+    for i, g in enumerate(RIWAYAT_GALAT, 1):
+        A(f"{i}. {g}")
+    A("")
+    A("## Yang TIDAK dapat direkonstruksi oleh skrip ini")
+    A("")
+    A("1. Penurunan angka yang tidak tertulis pada field, misalnya alasan memilih delta 0,1.")
+    A("2. Angka pada baris indeks Bagian 3, fokus dan capaian serta batas, karena baris")
+    A("   indeksnya hilang dan belum dikirim ulang oleh Auditor.")
+    A("3. Angka untuk Bab 7 sampai 17 karena fieldnya belum ditulis.")
+    A("4. Rumus umum per subbab yang dulu menjadi isi §1 sampai §12.")
+    A("")
+    A("Butir 1 dan 4 hanya dapat diisi ulang oleh penulisnya. Butir 2 dan 3 menunggu indeks")
+    A("dari Auditor. Sesuai Pasal 39 huruf D.3 angka 3, berkas ini di-commit pada ronde yang")
+    A("sama saat ia dibuat agar tidak hilang untuk ketiga kalinya.")
+    A("")
+    open(KELUAR_MD, "w", encoding="utf-8").write("\n".join(out))
+    json.dump(kandidat, open(KELUAR_JSON, "w", encoding="utf-8"),
+              ensure_ascii=False, indent=2)
+    return total_kejadian, total_unik, len(out)
+
+
+def main():
+    brief = muat_brief()
+    per_bab, kandidat = kumpulkan(brief)
+    kj, un, baris = tulis_md(per_bab, kandidat)
+    jenis = {}
+    for k in kandidat:
+        jenis[k["jenis"]] = jenis.get(k["jenis"], 0) + 1
+    print(f"bab={len(per_bab)} subbab={sum(len(b) for b in per_bab.values())} "
+          f"kejadian_angka={kj} nilai_berbeda={un} kandidat_uji={len(kandidat)}")
+    print("rincian jenis:", jenis or "(kosong)")
+    print(f"angka_acuan_b03.md ditulis: {baris} baris")
+    print(f"kandidat_angka_b03.json ditulis: {len(kandidat)} ruas")
+
+
+if __name__ == "__main__":
+    main()
