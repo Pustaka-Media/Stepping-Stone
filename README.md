@@ -51,10 +51,10 @@ Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang da
    SEDANG: 0
    RENDAH: 0
    ```
-2. Tepat di bawah ringkasan tersebut, tampilkan **satu blok kode Markdown** berisi hanya temuan yang benar-benar bermasalah dan membutuhkan perbaikan. Jangan masukkan pujian, bagian yang sudah benar, ringkasan umum, atau saran opsional yang tidak diperlukan untuk memperbaiki masalah.
-3. Setiap temuan di dalam blok kode wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal.
-4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan dan biarkan blok kode temuan kosong. Jangan menciptakan temuan demi mengisi laporan.
-5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Jangan menambahkan hal selain temuan perbaikan ke dalam blok kode.
+2. Tepat di bawah ringkasan tersebut, tampilkan **satu blok kode Markdown** yang memuat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
+3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
+4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
+5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Saran opsional Auditor merupakan pengecualian: saran tersebut wajib berada di dalam blok kode pada bagian khusus saran opsional.
 
 Auditor hanya memeriksa dan melaporkan. Auditor tidak boleh mengubah naskah Google Docs atau memperbaiki produk secara langsung.
 
