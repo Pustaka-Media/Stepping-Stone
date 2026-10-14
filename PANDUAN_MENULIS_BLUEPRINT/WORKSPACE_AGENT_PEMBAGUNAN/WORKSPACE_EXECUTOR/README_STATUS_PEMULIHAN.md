@@ -86,3 +86,33 @@ hanya memuat kelas yang punya temuan.
 Bab 7 dilanjutkan; Bab 8-17 dihentikan sampai Auditor mengirim ulang indeks final Bagian 3
 (fokus/capaian/batas Bab 8-17 dan 50 judul subbabnya). `suntik.py` diberi pengaman penanda
 `PENDING_INDEKS_DARI_AUDITOR` agar spec setengah jadi tidak pernah tersuntik diam-diam.
+
+## Pemeriksaan jejak indeks Buku 03 (2026-10-15, sesudah Pasal 39 disahkan)
+
+Dicari di seluruh repo, bukan hanya di folder ini:
+
+| Yang dicari | Perintah | Hasil |
+| --- | --- | --- |
+| `calc_b3.json` / `gabung_13.json` di riwayat | `git log --all --diff-filter=A -- '*calc_b3*' '*gabung_13*'` | kosong: tidak pernah di-commit |
+| Blob menggantung | `git fsck --lost-found` | kosong |
+| Reflog | `git reflog` | 5 entri, memperlihatkan `clone: from ...` lalu `checkout: moving from main to arena/...` lalu `reset: moving to 028e2f5` |
+| Judul subbab di dalam berkas brief | `grep` pada `b03_brief_*.py` | tidak ada: berkas brief hanya memuat 10 label Brief, tidak memuat judul subbab |
+
+**Kesimpulan: indeks Buku 03 tidak tersimpan di mana pun dalam repo.** Baris indeks Bagian 3
+(fokus/capaian/batas per bab dan judul subbab) hanya pernah hidup di `calc_b3.json` pada
+scratch di luar repo dan di dalam konteks percakapan.
+
+Yang **masih dapat direproduksi** dari memori sesi: 17 judul bab Buku 03, seluruh 10 label
+META, dan peta rujukan internal §3.3 (1->2; 4->6&14; 5->11; 6->7&8; 7->13; 8->9&16;
+9->16&13; 10->9&12; 11->5&4; 12->4; 13->8,3&16; 14->Buku 27 & Buku 35; 15->14, Buku 26,
+Buku 32 Bab 8; 16->Buku 35 Bab 3-7 & 8; 17->Buku 02 Bab 17).
+
+Yang **tidak dapat direproduksi** dan tidak boleh dikarang: baris fokus/capaian/batas untuk
+Bab 1 sampai 17, judul 35 subbab Bab 1-7, dan judul 50 subbab Bab 8-17. Tiga ratus field
+Bab 1-6 yang sudah ditulis tetap sah sebagai isi, tetapi `calc_b3.json` tidak dapat
+dibangun ulang secara setia tanpa baris indeksnya, dan `cek_sendiri.py` memeriksa panjang
+fokus/capaian/batas pada indeks itu.
+
+Catatan prosedural: temuan ini adalah alasan Pasal 39 huruf D.5 angka 1 mewajibkan spec JSON
+hasil `export` disimpan di folder kerja. `calc_b3.json` tidak pernah di-commit, jadi ia
+hilang bersama scratch.
