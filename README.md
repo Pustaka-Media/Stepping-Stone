@@ -252,28 +252,12 @@ satu dokumen Google Docs = satu Buku = 67.200 kata
 </details>
 
 <details>
-<summary><strong>C. Cara menghitung</strong></summary>
-
-- Hitung dengan penghitung kata Google Docs pada dokumen master.
-- Yang dihitung: seluruh teks naskah, termasuk subjudul bab dan subbab.
-- Yang TIDAK dihitung: judul dokumen, catatan internal agent, komentar.
-
-</details>
-
-<details>
 <summary><strong>D. Aturan pemenuhan</strong></summary>
 
 - 4.800 kata per bab adalah LANTAI, bukan plafon. Boleh lebih.
 - DILARANG mencapai angka itu dengan pengulangan, pengisian kosong, atau kalimat berputar. Konten berulang adalah pelanggaran KDP tingkat KRITIS.
 - Panjang tambahan harus berasal dari pemenuhan Cakupan dan Kedalaman pada Brief subbab, contoh berangka, dan pembahasan kesalahan umum.
 - Selisih di bawah 4.800 kata per bab = temuan dan wajib dilaporkan, bukan disembunyikan.
-
-</details>
-
-<details>
-<summary><strong>E. Pelaporan jumlah kata</strong></summary>
-
-Laporkan jumlah kata per bab di setiap penyerahan, apa adanya.
 
 </details>
 
