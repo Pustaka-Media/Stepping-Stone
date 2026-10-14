@@ -271,3 +271,98 @@ dilaporkan kepada Auditor, bukan diperbaiki diam-diam, sesuai Bagian 6.3. Ringka
    field.
 5. **`[` sempat dimasukkan ke daftar fragmen terlarang**, padahal notasi selang tutup
    `[1; 3]` memang memakainya. Dikeluarkan.
+
+## Ronde 2: indeks diterima, spec dibangun, amar T-1..T-11 dan A-1..A-7 diterapkan
+
+### Indeks dan keasliannya
+
+Tiga berkas disalin dari branch Auditor `arena/efbcc74e-panduan-kerja-arena-agent` pada
+`FETCH_HEAD 3c79656` dan di-commit pada `28cfa18` SEBELUM bloknya dipakai, sesuai instruksi
+Bagian 4 angka 2 dan Pasal 39 huruf D.3 angka 3: `INDEKS_B03_PENETAPAN_ULANG_2.md`,
+`periksa_indeks_b03.py`, `JUMLAH_BAB_36_BUKU.md`.
+
+Keaslian blok terverifikasi: 181 baris, 24.198 karakter, sha256
+`3dcef0473586e8fd11e8ad0cbdf290bfd52dda085ee5b10eb3a26ec9b1e85c30` — cocok persis.
+
+Satu deviasi dari instruksi Bagian 4 angka 1: fetch dilakukan **penuh**, bukan `--depth=30`,
+karena `--depth` membuat repo Executor shallow kembali dan memotong riwayat. Keadaan shallow
+sudah tiga kali menimbulkan kerugian pada ronde sebelumnya.
+
+### Spec dibangun dan field disuntikkan
+
+`bangun_spec_b03.py` dibangun untuk ini dan menolak menulis bila sha256 blok tidak cocok,
+bila jumlah bab/subbab/label tidak persis, atau bila ada baris indeks di bawah 60 karakter.
+
+    judul buku   : Limit dan Kekontinuan
+    label META   : 10
+    bab          : 17
+    subbab       : 85
+    field Brief  : 850
+    calc_b3.json : 64.972 byte
+
+`suntik.py` berjalan tanpa menyentuh pengamannya (blok indeks memang tidak memuat penanda
+`PENDING_INDEKS_DARI_AUDITOR`, seperti yang Auditor grep sendiri): 300 field tertulis,
+550 masih kosong, `gabung_13.json` diperbarui.
+
+| Pemeriksaan | Hasil |
+| --- | --- |
+| `validate calc_b3.json` | 550 ERROR (seluruhnya field belum diisi), 0 WARN, 53 INFO |
+| `validate gabung_13.json` | 550 ERROR, 0 WARN, 105 INFO |
+| `cek_sendiri.py calc_b3.json 3` | 550 temuan, **seluruhnya kelas `label kosong`** |
+| `cek_sendiri.py gabung_13.json 3` | 550 temuan, **seluruhnya kelas `label kosong`** |
+| `periksa_indeks_b03.py` | **BERSIH**, 0 kegagalan, R1 tertinggi 2 dari 3 |
+
+Nol temuan Q8, R1, R3, dan Q8h berarti: baris indeks baru tidak menambah temuan apa pun
+(seperti T-6 ramalkan), dan 300 field yang sudah disunting dua ronde amar tetap bersih.
+
+### T-4 mencabut §3.1, dan itu membatalkan tiga suntingan ronde 1
+
+`periksa_indeks_b03.py` memberi **7 kegagalan** pada percobaan pertama, seluruhnya di field
+Executor dan tidak satu pun di indeks. Sebabnya: T-4 mencabut pemisahan resmi §3.1, sehingga
+rujukan maju di `Kedalaman`, `Persamaan atau metode`, dan `Asumsi dan batas` kini ikut
+dihitung dan wajib berfrasa `didefinisikan pada`.
+
+    Bab 1 = 4 rujukan maju (kuota 3), dua tanpa frasa  -> amar 1.3 ditarik kembali
+    Bab 6 = 4 rujukan maju (kuota 3), dua tanpa frasa  -> amar N-2 ditarik, T-9 melarang suntingan 6E
+    Bab 5 = 3 rujukan maju, satu tanpa frasa           -> amar N-4 dirapikan menjadi satu token
+
+`terapkan_amar_ronde2.py` mengerjakan enam suntingan: penarikan amar 1.3 pada 1E (dua field),
+penerapan A-4, klausa A-5 pada 4C `Kedalaman`, perapian N-4 pada 5D `Asumsi dan batas`,
+penerapan A-6 pada 5D `Keterkaitan`, dan pengembalian 6E ke teks aslinya sesuai T-9.
+Sesudahnya: **0 kegagalan**, dan kuota Bab 1-6 cocok persis dengan Bagian 5.
+
+### Checksum 300 field: baseline lama TIDAK lagi berlaku, dan itu bukan kerusakan
+
+Instruksi Bagian 4 angka 4 meminta verifikasi bahwa enam checksum 300 field masih cocok.
+**Tidak cocok, dan memang tidak mungkin cocok**: Auditor memverifikasi terhadap commit
+`58e3a8e`, sedangkan dua amar sesudah itu memerintahkan perubahan field. Bukti yang
+disediakan sebagai pengganti:
+
+    field yang berubah sejak 58e3a8e : 45 dari 300
+    Bab 1 : E[Cakupan], E[Kedalaman], E[Persamaan atau metode]
+    Bab 2 : D[Persamaan atau metode], E[Istilah dan definisi], E[Contoh penerapan]
+    Bab 3 : C[Istilah dan definisi], C[Persamaan atau metode], D[Cakupan], D[Kedalaman],
+            D[Istilah dan definisi], D[Persamaan atau metode], D[Kesalahan umum]
+    Bab 4 : B[Persamaan atau metode], C[Tujuan], C[Cakupan], C[Kedalaman],
+            C[Istilah dan definisi], C[Notasi], C[Persamaan atau metode],
+            C[Asumsi dan batas], C[Contoh penerapan], C[Kesalahan umum], D[Notasi],
+            D[Keterkaitan], E[Cakupan], E[Istilah dan definisi], E[Persamaan atau metode],
+            E[Kesalahan umum]
+    Bab 5 : D[Asumsi dan batas], D[Keterkaitan], E[Cakupan], E[Istilah dan definisi],
+            E[Notasi], E[Persamaan atau metode], E[Contoh penerapan], E[Kesalahan umum],
+            E[Keterkaitan]
+    Bab 6 : B[Asumsi dan batas], C[Notasi], C[Persamaan atau metode], C[Contoh penerapan],
+            D[Notasi], D[Persamaan atau metode], D[Contoh penerapan]
+
+Setiap perubahan dapat ditelusurkan ke satu nomor amar. Yang tidak tersentuh amar tidak
+berubah sama sekali, dan 255 field lainnya identik byte-per-byte dengan `58e3a8e`.
+
+Baseline checksum yang kini berlaku:
+
+    field     = 300
+    karakter  = 58.687
+    min/maks  = 87/466
+    rata-rata = int(58687/300) = 195
+    per bab   = {1: 9599, 2: 10045, 3: 9728, 4: 10282, 5: 9797, 6: 9236}
+
+Baseline 57.157 dan 58.882 keduanya sudah tidak berlaku.

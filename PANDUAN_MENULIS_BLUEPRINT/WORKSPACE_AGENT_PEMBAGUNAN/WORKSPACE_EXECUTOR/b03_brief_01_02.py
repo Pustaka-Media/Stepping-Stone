@@ -68,10 +68,10 @@ BRIEF = {
 "E": {
  "Tujuan": "Menguji pemahaman bahwa limit hanya merekam perilaku sekitar titik dengan membandingkan dua fungsi yang berbeda rumus dan berbeda nilai di titik tetapi berbagi limit yang sama",
  "Cakupan": "Dua fungsi pembanding di sekitar x = 2, perhitungan nilai keduanya tepat di titik itu, dan tabel nilai sekitar yang memperlihatkan kesamaan nilai limit dua fungsi",
- "Kedalaman": "Perbandingan dilakukan pada tingkat nilai dan tabel dan bukan pada tingkat pembuktian, sehingga pembaca diminta memperkirakan sendiri bahwa rumus berbeda tidak menghalangi limit yang sama dan kepastiannya diberikan oleh pembuktian pada Bab 4 buku ini",
+ "Kedalaman": "Perbandingan dilakukan pada tingkat nilai dan tabel dan bukan pada tingkat pembuktian, sehingga pembaca diminta memperkirakan sendiri bahwa rumus berbeda tidak menghalangi limit yang sama",
  "Istilah dan definisi": "Limit bersama adalah nilai L yang dituju oleh dua fungsi berbeda ketika x mendekati titik yang sama, dan kesamaan limit tidak menyiratkan kesamaan fungsi maupun kesamaan nilai di titik",
  "Notasi": "f(x) = x + 2 dengan domain seluruh bilangan real, g(x) = (x² − 4)/(x − 2) dengan domain x ≠ 2, dan keduanya dibandingkan di sekitar a = 2",
- "Persamaan atau metode": "pertama hitung f(2) = 4, lalu perhatikan bahwa g(2) tidak ada, kemudian bandingkan nilai sekitarnya yaitu g(1,9) = 3,9 sama dengan f(1,9) = 3,9 dan g(2,1) = 4,1 sama dengan f(2,1) = 4,1, selanjutnya perkirakan kedua fungsi menuju 4 = f(2) karena kepastiannya diberikan oleh pembuktian pada Bab 4 buku ini",
+ "Persamaan atau metode": "pertama hitung f(2) = 4, lalu perhatikan bahwa g(2) tidak ada, kemudian bandingkan nilai sekitarnya yaitu g(1,9) = 3,9 sama dengan f(1,9) = 3,9 dan g(2,1) = 4,1 sama dengan f(2,1) = 4,1, selanjutnya perkirakan kedua fungsi menuju 4 = f(2)",
  "Asumsi dan batas": "Kedua fungsi dibandingkan hanya di sekitar x = 2, sedangkan fungsi sepotong yang nilainya diatur berbeda pada tiap wilayah tidak dibahas di sini karena tuntas di: Buku 01 Bab 18 pada notasi kurung kurawal",
  "Contoh penerapan": "Contoh pertama memakai f(x) = x + 2 yang berlaku untuk semua x real dengan f(2) = 4 dan f(1,99) = 3,99, sedangkan contoh kedua memakai g(x) = (x² − 4)/(x − 2) yang berlaku untuk x ≠ 2 dengan g(1,99) = 3,99 lalu g(2,01) = 4,01",
  "Kesalahan umum": "menyimpulkan dua fungsi identik hanya karena limit keduanya sama di satu titik; memasukkan g(2) ke dalam tabel padahal nilai itu tidak terdefinisi; memakai kesamaan limit sebagai bukti kesamaan nilai di titik",
