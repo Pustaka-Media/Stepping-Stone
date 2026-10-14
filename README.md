@@ -85,22 +85,6 @@ Lokasi blueprint adalah folder BLUEPRINT PRODUKSI EBOOK di root repo ini, berisi
 
 </details>
 
-<details>
-<summary><strong>B. Tiga belas kategori</strong></summary>
-
-Produksi terbagi ke dalam 11 kategori, masing-masing satu folder di dalam BLUEPRINT PRODUKSI EBOOK: BIOLOGI; FISIKA; ILMU KOMPUTER; ILMU LINGKUNGAN; KEDOKTERAN DAN ILMU KESEHATAN; KELISTRIKAN; KIMIA; MATEMATIKA; PENDIDIKAN DAN PSIKOLOGI; TEKNIK MESIN; TEKNIK SIPIL.
-
-Tabel kode empat huruf untuk ke-11 kategori tertulis satu kali di # 4 subbagian B.
-
-</details>
-
-<details>
-<summary><strong>D. Struktur satu berkas blueprint</strong></summary>
-
-Satu berkas blueprint tersusun dalam hierarki: Buku -> Bab -> Subbab -> Brief. Setiap Buku memuat metadata buku; setiap Bab memuat metadata bab; setiap Subbab memuat tepat satu Brief, yaitu instruksi produksi naskah subbab itu. Komponen Brief sebagai aturan penulisan naskah tertulis di # 5 subbagian C.
-
-</details>
-
 </details>
 
 ___
