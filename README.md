@@ -15,9 +15,21 @@
 <details>
 <summary><strong>B. Tugas masing²</strong></summary>
 
-Eksekutor:
+**Eksekutor:**
 
-Auditor: 
+**Siklus 1: Produksi dan pemeriksaan mandiri**
+1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 4. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
+2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab selesai, dengan mengikuti Blueprint dan semua ketentuan panduan.
+3. Setelah 2 bab selesai, periksa keduanya menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, target panjang, format, serta larangan dalam panduan.
+4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, siapkan instruksi audit untuk Auditor di chat dalam satu blok kode. Cantumkan dokumen Google Docs, dua bab yang diperiksa, Blueprint rujukan, dan aspek pemeriksaan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
+
+**Siklus 2: Tindak lanjut audit**
+1. Jika Operator membawa laporan audit berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
+2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait agar tidak menimbulkan masalah baru. Sampaikan status perbaikan kepada Operator.
+3. Jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 2 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk kelompok bab tersebut.
+
+**Pengulangan sampai selesai**
+Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang dari 2, kerjakan semua bab yang tersisa. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
 
 Operator: 
 
