@@ -1,0 +1,58 @@
+# WORKSPACE EXECUTOR — Status dan Inventaris
+
+Folder ini adalah workspace Agent Executor yang membangun Blueprint, dipindahkan ke dalam repo
+sesuai **aturan baru Operator (2026-10-15)**: workspace tidak lagi berada di direktori scratch
+di luar repo. Alasan pemindahan terbukti pada hari yang sama: sandbox di-re-clone dan seluruh
+direktori scratch (`~/kerja_blueprint/` dan `~/arsip_blueprint/`) lenyap.
+
+Target produksi tetap: `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md`
+Perkakas tetap: `PANDUAN_MENULIS_BLUEPRINT/TOLS_BAGUN_BLUEPRINT/` (dipanggil dengan
+`python3 -m blueprint_tools`, dijalankan dari direktori perkakas itu)
+
+## Inventaris
+
+| Berkas | Status | Keterangan |
+|---|---|---|
+| `calc_b1.json` | PULIH PENUH | spec Buku 01 (24 bab, 120 subbab, 1200 Brief), hasil `export --buku 1`; `validate` = 0 ERROR, 0 WARN, 125 INFO |
+| `b03_brief_01_02.py` | PULIH BYTE-EXACT | 100 field Bab 1–2 |
+| `b03_brief_03.py` | PULIH BYTE-EXACT | 50 field Bab 3 |
+| `b03_brief_04_06.py` | PULIH BYTE-EXACT | 150 field Bab 4–6 |
+| `cek_sendiri.py` | BELUM DIPULIHKAN | penegak Q8 a–k + R1 + R3; isi lengkap masih ada di konteks percakapan |
+| `suntik.py` | BELUM DIPULIHKAN | penyuntik idempoten `b03_brief_*.py` ke `calc_b3.json` |
+| `rehitung_b03.py` | BELUM DIPULIHKAN | daftar rehitung 116 angka Bab 1–6 |
+| `angka_acuan_b03.md` | BELUM DIPULIHKAN | tabel angka acuan §1–§14; §1–§10 ada di konteks, §11–§14 dapat dihitung ulang |
+| `indeks_b03.py` | HILANG SEBAGIAN | Bab 1–7 dan seluruh META ada di konteks; **fokus/capaian/batas Bab 8–17 dan 50 judul subbab Bab 8–17 HILANG** |
+| `calc_b3.json` | BELUM DIBANGUN ULANG | memerlukan `indeks_b03.py` lengkap lebih dulu |
+| `daftar_tunggu_kluster1.md` | DAPAT DIBANGKITKAN ULANG | artefak M-4, diturunkan dari `calc_b1.json` + `cek_sendiri.py` |
+| `INSTRUKSI_AUDIT_6_LENSA_B03.md` | BELUM DIPULIHKAN | isi lengkap ada di konteks percakapan dan sudah disampaikan ke Operator |
+| `LAPORAN_RONDE_F-e5821b.md` | HILANG PERMANEN | sudah diserahkan ke Auditor lewat Operator pada rondenya |
+| `PERMOHONAN_INSTRUKSI_AUDITOR_CALCULUS.md` | HILANG PERMANEN | sudah diserahkan |
+| `LAPORAN_DAN_PERMOHONAN_INDEKS_BUKU03.md` | HILANG PERMANEN | sudah diserahkan |
+
+## Bukti pemulihan 300 field
+
+Transkripsi ulang dari konteks percakapan diverifikasi terhadap statistik yang tercatat sebelum
+kehilangan. Keenam checksum cocok, sehingga isi field dinyatakan byte-exact:
+
+    field dipulihkan : 300        (tercatat 300)
+    total karakter   : 57157      (tercatat 57157)
+    min / maks       : 87 / 444   (tercatat 87 / 444)
+    rata-rata        : 190        (tercatat 190)
+    karakter per bab : {1: 9586, 2: 9898, 3: 9460, 4: 9737, 5: 9308, 6: 9168}  (tercatat sama persis)
+
+Docstring tiap berkas `b03_brief_*.py` ditambah catatan pemulihan, jadi hash berkas tidak sama
+dengan hash sebelum kehilangan; yang terbukti identik adalah **isi 300 field**-nya.
+
+## Yang menghambat kelanjutan Buku 03
+
+Indeks final 17 bab Bagian 3 dari Auditor adalah bahan yang tidak dapat saya karang ulang.
+Yang masih saya pegang: 17 judul bab, seluruh 10 label META, serta fokus/capaian/batas dan
+35 judul subbab untuk Bab 1–7. Yang hilang: **fokus/capaian/batas Bab 8–17 dan 50 judul subbab
+Bab 8–17**. Pembangunan Bab 7 ke bawah dapat diteruskan; Bab 8–17 memerlukan indeks itu
+dikirim ulang oleh Auditor, atau perintah eksplisit Operator untuk menyusunnya sendiri.
+
+## Kemajuan produksi
+
+Buku 01: 24 bab selesai, ter-`run` ke `Calculus.md`, sha256 `59218501afbb20226723191311e6904746f8efb2b792adfcb364123496e0262b`.
+Buku 03: 300 dari 850 field (35,3 %), Bab 1–6, belum di-`run` karena spec belum lengkap.
+Buku 02: tertahan, menunggu tanda tangan Operator atas Q2 (judul buku).
