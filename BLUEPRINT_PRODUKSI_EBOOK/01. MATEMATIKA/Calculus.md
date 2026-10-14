@@ -117,7 +117,7 @@
 - **Asumsi dan batas:** Pemeriksaan tanda wajib setiap kali akar kuadrat muncul dari ekspresi yang tandanya belum diketahui; bila x dijamin nonnegatif, tanda nilai mutlak boleh dilepas.
 - **Contoh penerapan:** Persamaan √(x²) = −5 tidak memiliki solusi karena ruas kiri selalu ≥ 0; bila nilai mutlak dilepas begitu saja menjadi x = −5, muncul solusi palsu yang tidak memenuhi persamaan asal.
 - **Kesalahan umum:** Menulis √(x²) = x tanpa syarat tanda; menyebut ℚ dan ℝ secara bergantian; menyimpulkan persamaan √(x²) = −5 berakar x = −5.
-- **Keterkaitan:** Bab 4 buku ini mengulang syarat tanda saat menyederhanakan radikal dan Bab 18 buku ini menulis ulang |x| sebagai fungsi sepotong, sedangkan sifat |x| pada grafik dibahas di Buku 02 Bab 4.
+- **Keterkaitan:** Bab 4 buku ini mengulang syarat tanda saat menyederhanakan radikal dan Bab 18 buku ini menulis ulang |x| sebagai fungsi sepotong, sedangkan sifat |x| pada grafik dibahas di Buku 02 Bab 13.
 
 </details>
 
@@ -1105,7 +1105,7 @@
 - **Asumsi dan batas:** Penolakan cukup dengan satu masukan yang menghasilkan dua keluaran, tetapi pembenaran bahwa suatu relasi adalah fungsi menuntut pemeriksaan berlaku untuk seluruh domain.
 - **Contoh penerapan:** Pada x² + y² = 25, masukan x = 3 memberi y² = 16 sehingga y = 4 dan y = −4; karena dua keluaran muncul dari satu masukan, relasi itu bukan fungsi.
 - **Kesalahan umum:** Menganggap setiap persamaan yang dapat digambar merupakan fungsi; menolak relasi hanya karena grafiknya tidak mulus; menyimpulkan y² = x bukan relasi sama sekali.
-- **Keterkaitan:** Bab 11 buku ini memberi definisi pemetaan yang dilanggar contoh-contoh tersebut, dan kriteria geometris untuk menolaknya dikerjakan pada subbab B serta dipakai di Buku 02 Bab 2.
+- **Keterkaitan:** Bab 11 buku ini memberi definisi pemetaan yang dilanggar contoh-contoh tersebut, dan kriteria geometris untuk menolaknya dikerjakan pada Subbab B di bab ini dan digunakan kembali pada kalibrasi baca grafik di Buku 02 Bab 2.
 
 </details>
 
@@ -1297,7 +1297,7 @@
 - **Asumsi dan batas:** Domain harus simetris terhadap titik asal; bila domainnya [0, ∞) maka pengujian tidak dapat dilakukan karena f(−x) tidak terdefinisi.
 - **Contoh penerapan:** f(x) = x³ − x memenuhi f(−x) = −x³ + x = −(x³ − x) = −f(x) sehingga ganjil, sedangkan g(x) = x³ + x² tidak genap dan tidak ganjil karena suku berpangkat genap dan ganjil bercampur.
 - **Kesalahan umum:** Menguji hanya pada satu nilai x lalu menyimpulkan sifat berlaku umum; menganggap f(x) = x² + x genap karena memuat pangkat genap; melupakan syarat domain yang simetris.
-- **Keterkaitan:** Bab 11 buku ini menetapkan notasi evaluasi yang dipakai pengujian tersebut, dan simetri grafik sebagai alat bantu melukis kurva dibahas di Buku 02 Bab 5.
+- **Keterkaitan:** Bab 11 buku ini menetapkan notasi evaluasi yang dipakai pengujian tersebut, dan simetri grafik sebagai alat bantu melukis kurva dibahas di Buku 02 Bab 6.
 
 </details>
 
@@ -1331,7 +1331,7 @@
 - **Asumsi dan batas:** Simetri hanya membantu ketika sifatnya sudah terbukti secara aljabar; dugaan berdasarkan gambar semata tidak cukup dan dapat menyesatkan pada skala sempit.
 - **Contoh penerapan:** Untuk f(x) = x² cukup dihitung f(0) = 0, f(1) = 1, dan f(2) = 4; pencerminan terhadap sumbu y langsung memberi f(−1) = 1 dan f(−2) = 4 tanpa perhitungan ulang.
 - **Kesalahan umum:** Mencerminankan grafik fungsi ganjil terhadap sumbu y; menghitung seluruh tabel nilai padahal simetri sudah terbukti; menyimpulkan simetri hanya dari dua titik yang dicoba.
-- **Keterkaitan:** Bab 20 buku ini memakai tabel nilai serupa untuk memperkirakan bentuk grafik, dan transformasi pencerminan sebagai operasi grafik dibahas di Buku 02 Bab 3.
+- **Keterkaitan:** Bab 20 buku ini memakai tabel nilai serupa untuk memperkirakan bentuk grafik, dan transformasi pencerminan sebagai operasi grafik dibahas di Buku 02 Bab 13.
 
 </details>
 
@@ -1365,7 +1365,7 @@
 - **Asumsi dan batas:** Pemeriksaan satu titik hanya sanggup menyangkal kesamaan; untuk memastikan keganjilan, kesamaan f(−x) = −f(x) harus ditunjukkan berlaku untuk setiap x di domain.
 - **Contoh penerapan:** Untuk f(x) = x² + x diperoleh f(−x) = x² − x sedangkan −f(x) = −x² − x; kedua hasil berbeda satu sama lain dan berbeda dari f(x), sehingga fungsi ini tidak genap dan tidak ganjil.
 - **Kesalahan umum:** Menulis −f(x) = f(−x) untuk setiap fungsi; menguji keganjilan dengan membandingkan f(−x) terhadap f(x); menyimpulkan fungsi ganjil hanya karena grafiknya melalui titik asal.
-- **Keterkaitan:** Bab 20 buku ini memakai hasil pencerminan untuk memperkirakan bentuk grafik, dan transformasi grafik secara sistematis dibahas di Buku 02 Bab 2.
+- **Keterkaitan:** Bab 20 buku ini memakai hasil pencerminan untuk memperkirakan bentuk grafik, dan penelusuran efek transformasi secara sistematis dibahas di Buku 02 Bab 13.
 
 </details>
 
@@ -1732,7 +1732,7 @@
 - **Asumsi dan batas:** Bentuk sepotong hanya memudahkan manipulasi aljabar; nilainya tetap sama dengan bentuk mutlak asal sehingga tidak ada informasi yang hilang maupun bertambah.
 - **Contoh penerapan:** Fungsi f(x) = |2x − 3| ditulis sebagai 2x − 3 untuk x ≥ 3/2 dan 3 − 2x untuk x < 3/2 sehingga f(2) = 1, f(1) = 1, dan f(3/2) = 0.
 - **Kesalahan umum:** Menulis |2x − 3| = 2x − 3 tanpa syarat wilayah; menetapkan titik percabangan dari persamaan 2x − 3 = 3; menggambar grafik V dengan puncak di titik asal tanpa memeriksa pergeserannya.
-- **Keterkaitan:** Bab 2 buku ini menafsirkan |u| sebagai jarak dan Bab 4 menetapkan syarat tanda ketika melepas akar, sedangkan grafik berbentuk V sebagai hasil transformasi dibahas di Buku 02 Bab 4.
+- **Keterkaitan:** Bab 2 buku ini menafsirkan |u| sebagai jarak dan Bab 4 menetapkan syarat tanda ketika melepas akar, sedangkan grafik berbentuk V dan titik sudut tajamnya dibahas di Buku 02 Bab 13.
 
 </details>
 
@@ -1777,7 +1777,7 @@
 - **Asumsi dan batas:** Pengujian berlaku pada seluruh domain; fungsi yang tidak konek pada domain penuh masih dapat memiliki invers setelah domainnya dibatasi pada subbab C.
 - **Contoh penerapan:** Uji f(x) = 2x + 3: dari 2a + 3 = 2b + 3 diperoleh 2a = 2b sehingga a = b dan fungsi ini satu-ke-satu, sedangkan f(x) = x² gagal karena f(2) = f(−2) = 4.
 - **Kesalahan umum:** Menguji kekonekan hanya pada dua nilai yang kebetulan berbeda; menganggap setiap fungsi yang grafiknya naik pasti satu-ke-satu tanpa memeriksa seluruh domainnya; menyamakan satu-ke-satu dengan sifat genap.
-- **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pasangan grafik fungsi dengan inversnya dibaca di Bab 14 buku ini, sedangkan kriterianya menjadi milik Aljabar buku 04 Bab 10.
+- **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pencerminan grafik sebagai operasi pelukisan dibaca di Bab 14 buku ini, sedangkan kriteria injektivitas menjadi milik Aljabar buku 04 Bab 10.
 
 </details>
 
