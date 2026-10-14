@@ -17,21 +17,9 @@
 
 Eksekutor:
 
-- **Alur kerja**: 
-
-- **Tanggung jawab**
-
 Auditor: 
 
-- **Tanggung jawab**:
-
-- **Output Wajib**:
-
 Operator: 
-
--
-
--
 
 </details>
 
