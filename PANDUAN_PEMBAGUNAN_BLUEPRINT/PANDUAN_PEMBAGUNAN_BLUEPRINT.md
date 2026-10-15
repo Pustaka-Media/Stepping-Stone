@@ -6,6 +6,8 @@ Status: Instruksi operasional lintas peran (berlaku untuk Auditor dan Eksekutor)
 Peran pengguna dokumen: Seluruh AI Agent dalam proyek ini. Auditor memakainya untuk analisis, penyusunan instruksi, dan verifikasi; Eksekutor memakainya sebagai standar struktur, substansi, dan batas kerja saat mengedit file target. Peran yang aktif ditentukan oleh instruksi tugas, bukan oleh dokumen ini.
 Tujuan: Menjaga seluruh file blueprint dalam repository tetap konsisten, mendalam, spesifik, terstruktur, dapat diaudit, dan siap digunakan sebagai dasar produksi buku materi pembelajaran berskala besar.
 
+Catatan penamaan 2026-10-16: folder `PANDUAN_MENULIS_BLUEPRINT/` beserta berkas standar di dalamnya diganti namanya menjadi `PANDUAN_PEMBAGUNAN_BLUEPRINT/` dan `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` atas Perintah Operator. Penggantian itu tercatat di git sebagai rename murni tanpa perubahan isi. Seluruh dokumen, skrip, laporan, dan catatan lama yang menyebut nama lama menunjuk folder dan berkas yang sama dengan yang baru.
+
 <details>
 <summary><strong>1. IDENTITAS PERAN DAN TANGGUNG JAWAB</strong></summary>
 
@@ -1188,7 +1190,7 @@ D.2 Kerugian nyata yang sudah terjadi
 
 D.3 Ketentuan wajib
 
-1. Setiap Agent mempunyai satu folder kerja sendiri di dalam repository, di bawah `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/`.
+1. Setiap Agent mempunyai satu folder kerja sendiri di dalam repository, di bawah `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/`.
 2. Seluruh berkas kerja disimpan di folder itu: skrip, perkakas bantu, berkas ekspor, spec JSON, tabel acuan, laporan ronde, instruksi audit, dan daftar tunggu temuan.
 3. Berkas disimpan, di-commit, dan di-push pada ronde yang sama saat berkas itu dibuat. Menunda push sampai akhir ronde dilarang, karena pembangunan ulang dapat terjadi di tengah ronde dan memang terjadi.
 4. Dilarang bergantung pada chat atau pada konteks percakapan sebagai tempat penyimpanan. Keduanya bukan penyimpanan.
@@ -1200,7 +1202,7 @@ D.3 Ketentuan wajib
 
 D.4 Struktur folder
 
-    PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/
+    PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/
     ├── WORKSPACE_EXECUTOR/     <- seluruh berkas kerja Eksekutor
     ├── WORKSPACE_AUDITOR/      <- seluruh berkas kerja Auditor
     └── <folder Agent lain bila diperlukan>
@@ -1239,6 +1241,71 @@ D.7 Kewajiban pencatatan angka pada laporan
 D.8 Larangan yang tetap berlaku
 
 Pasal ini tidak melonggarkan satu larangan pun. Yang tetap berlaku antara lain: dilarang push ke main, force push, merge, dan menutup Pull Request tanpa perintah Operator; dilarang menulis Markdown tangan ke berkas target; dilarang melonggarkan kode validator maupun skrip penegak mutu; dilarang menghapus rujukan INFO; dan dilarang menyimpan kredensial di dalam repository.
+
+</details>
+
+<details>
+<summary>
+
+</details>
+<details>
+<summary><strong>E. Larangan Menyalin Ulang Isi Berkas Repository ke Dalam Chat (Pasal 40)</strong></summary>
+
+</summary>
+
+Pasal ini ditambahkan atas Perintah Operator 2026-10-16 dan berlaku untuk seluruh Agent tanpa kecuali, Auditor maupun Eksekutor, pada setiap branch dan pada setiap ronde kerja. Isinya satu larangan dan satu kewajiban pengganti. Bila sebuah berkas sudah tersedia di dalam repository, isinya dilarang ditulis ulang di chat, dan Agent wajib menunjuk lokasinya secara spesifik beserta branch tempat berkas itu berada, lalu membiarkan Agent lain membacanya sendiri.
+
+E.1 Ketentuan pokok
+
+1. Bila sebuah berkas sudah tersedia di dalam repository pada branch Agent, DILARANG menulis ulang, menyalin, menempel, melampirkan, atau mengutip kembali isi berkas itu di dalam chat, baik seluruhnya maupun sebagian.
+2. Yang wajib dilakukan sebagai gantinya adalah menunjuk lokasi berkas itu secara spesifik dan menyebut branch tempat berkas itu berada.
+3. Sesudah rujukan diberikan, Agent berhenti di situ dan membiarkan Agent lain atau Operator membaca berkasnya sendiri. Menyediakan salinan demi kemudahan bukan bentuk bantuan, melainkan pelanggaran pasal ini.
+4. Larangan ini tidak mengenal pengecualian atas alasan apa pun, termasuk alasan ringkasan, perbandingan, kelengkapan laporan, konteks percakapan yang diringkas platform, atau anggapan bahwa lawan bicara tidak dapat mengakses repository.
+5. Repository adalah satu-satunya tempat isi berkas disimpan. Chat adalah tempat menunjuk berkas itu, bukan tempat menampung isinya.
+
+E.2 Isi rujukan yang wajib
+
+1. Path lengkap berkas dihitung dari root repository, ditulis apa adanya termasuk spasi dan penomoran pada nama folder.
+2. Nama branch tempat berkas itu berada, ditulis lengkap, misalnya `arena/b937de1c-panduan-kerja-arena-agent`.
+3. Hash commit pendek tempat berkas itu terakhir di-commit, supaya keadaan yang dirujuk tidak ambigu.
+4. Penunjuk lokasi di dalam berkas, yaitu nomor Bagian, huruf sub-bagian, nomor Pasal, nomor ayat, atau nomor baris.
+5. Bila berkas itu dibangkitkan oleh skrip, sebut pula nama skrip dan perintah menjalankannya, supaya pembaca dapat membangkitkannya ulang sendiri.
+6. Rujukan yang tidak memuat butir 1 sampai 4 belum memenuhi pasal ini dan wajib dilengkapi.
+
+E.3 Bentuk pelanggaran yang dilarang
+
+1. Menempel seluruh isi berkas ke chat.
+2. Menempel sebagian isi berkas, termasuk dengan alasan hanya bagian yang relevan.
+3. Mencetak ulang ke chat sebuah tabel, manifes, indeks, daftar tunggu, laporan ronde, pratinjau, atau artefak lain yang sudah tersimpan sebagai berkas di repository.
+4. Menempel ulang isi berkas karena konteks chat diringkas platform. Cara yang benar adalah membaca ulang berkasnya dari repository, bukan menyimpan salinannya di chat.
+5. Menulis isi sebuah berkas ke chat lebih dulu lalu menyimpannya ke repository kemudian. Urutannya wajib dibalik: simpan, commit, push, baru rujuk.
+6. Menyertakan isi berkas sebagai lampiran, kutipan panjang, atau blok kode dengan alasan kelengkapan laporan.
+7. Menyajikan ulang isi berkas dalam bentuk lain, misalnya diringkas baris demi baris atau disusun ulang sebagai tabel, bila bentuk lain itu tetap memindahkan isi berkas ke chat.
+
+E.4 Angka, keluaran perkakas, dan hubungannya dengan D.7
+
+1. Angka hasil pengukuran yang belum tersimpan di berkas mana pun boleh disebut sekali di chat, lalu wajib segera disimpan ke folder kerja sesuai Pasal 39.
+2. Sesudah angka itu tersimpan sebagai berkas, laporan berikutnya menunjuk berkasnya dan tidak mencetak ulang angkanya.
+3. Bila sebuah angka dapat dihasilkan ulang oleh perkakas, yang disebut adalah perintah yang menghasilkannya, supaya siapa pun dapat menjalankannya sendiri dan memperoleh angka yang sama.
+4. Pasal ini tidak melonggarkan D.7. Angka tetap wajib berasal dari keluaran perkakas, bukan perkiraan, dan tetap wajib terlacak. Yang berubah hanyalah cara menyampaikannya, yaitu rujukan dan perintah, bukan salinan.
+
+E.5 Batas pengertian
+
+1. Yang dilarang adalah menyalin ISI berkas. Menyebut path, nama berkas, nama branch, hash commit, judul Bagian atau Pasal, dan nomor baris adalah RUJUKAN, bukan salinan, dan justru diwajibkan oleh E.2.
+2. Membahas, menilai, menyimpulkan, dan mengkritik isi sebuah berkas di chat tetap diperbolehkan. Yang dilarang adalah memindahkan isi itu ke chat.
+3. Berkas yang belum di-commit dan belum di-push tidak termasuk pengertian sudah tersedia di repository. Berkas semacam itu wajib disimpan, di-commit, dan di-push lebih dulu sesuai Pasal 39, lalu dirujuk. Pasal ini tidak boleh dipakai sebagai alasan menunda push.
+
+E.6 Bila pelanggaran terlanjur terjadi
+
+1. Salinan isi berkas yang terlanjur ada di chat tidak boleh dijadikan sumber. Agent wajib membaca berkasnya dari repository, dan bila keduanya berbeda, yang benar adalah berkasnya.
+2. Bila ringkasan konteks platform memuat salinan isi berkas, salinan itu diperlakukan sebagai tidak otoritatif. Berkas di repository selalu menang.
+3. Peristiwa itu dicatat pada berkas README status di folder kerja Agent, lalu di-commit dan di-push, mengikuti kebiasaan pencatatan pada Pasal 39.
+
+E.7 Alasan penetapan
+
+1. Menyalin isi berkas ke chat menciptakan sumber kebenaran kedua. Ketika salinan dan berkasnya berbeda, tidak ada cara memutuskan mana yang benar tanpa menggali riwayat git.
+2. Chat dapat diringkas, sesi dapat berakhir, dan sandbox dapat dibangun ulang kapan saja sebagaimana diuraikan pada D.1. Repository adalah satu-satunya tempat yang selamat dari ketiga hal itu.
+3. Ketentuan ini ditetapkan Operator pada 2026-10-16 sesudah laporan Agent memuat ulang isi berkas yang sudah tersimpan di repository, sehingga pembaca terpaksa menelusuri dua sumber untuk satu hal yang sama.
 
 </details>
 

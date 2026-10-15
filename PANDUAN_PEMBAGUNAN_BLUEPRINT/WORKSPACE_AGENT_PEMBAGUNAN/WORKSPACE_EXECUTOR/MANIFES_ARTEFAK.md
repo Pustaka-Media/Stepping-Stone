@@ -4,10 +4,10 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 ## Tempat dan keadaan
 
-- Folder: `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
+- Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `6e251d557d9a97b3728e9870e2cbb89f0d8c600b`
-- Remote: `6e251d557d9a97b3728e9870e2cbb89f0d8c600b`
+- HEAD saat manifes dibuat: `686ed599c9a7c54942be71b2d549fa0d6977889f`
+- Remote: `686ed599c9a7c54942be71b2d549fa0d6977889f`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -41,7 +41,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `PERMINTAAN_INDEKS_BUKU_03.md` | 155 | 8158 | `5c0e4d4ab0d1fd948f6d6ec8db2bfb8d9aab7677492b273c4deb2036e6b5a22d` | ASLI |
 | `PETA_KATALOG_CALCULUS.md` | 135 | 11663 | `24f104daf4e0a93038124efdb530c3b159c80c68a51d540db001f4c680ac456e` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7.md` | 711 | 95944 | `463d6e48bcb22fbe24034dd294f2de95ec23c61a07ca9889a4e962b2402f7395` | REKONSTRUKSI |
-| `README_STATUS_PEMULIHAN.md` | 902 | 51362 | `5f8d068e350a8484bf5dbba67539e0651e856bdc96a8124d75b340494dcfe844` | ASLI |
+| `README_STATUS_PEMULIHAN.md` | 971 | 55894 | `30363c7e8ed3c60200acc388e4d9acae1e44bcb4aff15287ae516ad961f7be2f` | ASLI |
 | `SAMPEL_ACAK_RONDE3.md` | 153 | 8930 | `d105d61b7953564eb0d80c979f6bb9e9e65d47aca82de8dacbfd9e7f607057e5` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 1635 | 154799 | `40f5d1c9d4ef721064b4bae0350a7e147288520db20ce746cb587f589d8fd85d` | REKONSTRUKSI |
 | `b03_brief_01_02.py` | 143 | 23071 | `4add4f827cf6a06b2ae76a63064190980ff2801df618a637d95a0917eb54a3d8` | BERSUMBER |
@@ -51,7 +51,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_acuan.py` | 396 | 19393 | `8133f9ae4216ed95f4a830f0fb6fb724d2d2d83ecae0174d2356bb30db1ac897` | REKONSTRUKSI |
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
 | `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 219 | 20826 | `a2e62cd824d68352bcf3f38d50411a3e2b8f9ea239d3b4d82dde213e5415e436` | ASLI |
+| `bangun_manifes.py` | 219 | 20829 | `dabab554c26bd5a7891062c78ab001271f61b5d7129c7238878dc0be7cf1aaf0` | ASLI |
 | `bangun_pratinjau.py` | 158 | 7698 | `6b7d0ba3efab80df6069a237a3ae174b9d68b597ab625cca8ba1812924512828` | ASLI |
 | `bangun_spec_b03.py` | 162 | 7027 | `8b402df2f22483560254d36f35612017716ebdd985d10c0879c7edc5478da952` | ASLI |
 | `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
@@ -65,11 +65,11 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `indeks_b03_inventaris.json` | 250 | 5098 | `7de14052068eb3ed5e548c3018111ce131affb9cf2cdf5fcdcc8f75fdb45191d` | REKONSTRUKSI |
 | `kandidat_angka_b03.json` | 221 | 4660 | `b95778a051a6400e1800186f765abab6a3f7c09981dc28e5e2a5426839361aaf` | REKONSTRUKSI |
 | `migrasi_buku01.py` | 235 | 10802 | `9655c32447535ad5384fe5af690a17a016f803dcec8ba0ba8fab3011ea802c6e` | ASLI |
-| `pasang_header_katalog.py` | 224 | 8889 | `82db42aca3c7d78e5ede6958ae36e11ab68375f2c99b49fb6d589617ce8f666b` | ASLI |
+| `pasang_header_katalog.py` | 224 | 8892 | `24e0c6c141a973ffcda5370a74e59bedeac1fe02383b98e49424eb89580cafa8` | ASLI |
 | `periksa_indeks_b03.py` | 329 | 13928 | `12511defc75f649401bdf7df1a74394b95e066fcb07d9153fe1bf89ce116fc54` | ASLI |
-| `periksa_sebelum_hapus.py` | 161 | 6357 | `ef7bf0390c7352b8c1fdfd8bd87a46e92266a195a916a69d597017d91077e1fe` | ASLI |
+| `periksa_sebelum_hapus.py` | 161 | 6360 | `4ae789e549ecfa2c9163fec9bbf914a117abd53e63033d3d39541f05f9e465b5` | ASLI |
 | `rehitung_b03.py` | 185 | 7571 | `996359be48f8304f0f5c0a0462d9a70321a115bc9ffffeab8831456271aa2f0f` | REKONSTRUKSI |
-| `rekam_peta_katalog.py` | 226 | 9002 | `ac758022c86db66f6b2c087e6fd4546cea58ae66af85e4d2fd0ab0464e7bad25` | ASLI |
+| `rekam_peta_katalog.py` | 226 | 9005 | `e06a0efcd5013498ded980f5cd7217e5283c25afd9fe174608699e578d1f2da5` | ASLI |
 | `ringkasan_tunggu_b1.json` | 13 | 425 | `054d8292f2d3f2eb1f76fd853c6041e729ae37e415d85882f50c749c6253d9b2` | REKONSTRUKSI |
 | `siapkan_target_b03.py` | 137 | 5845 | `f12444ef79fe1dd2dfa658b2f153d386bd09eb685f0936b69ab9a1ab85b665fa` | ASLI |
 | `suntik.py` | 96 | 4074 | `096de3b0fb832768f43b708589eaff35c9b3c120e6e4baf36f99f3ca098a41d7` | PULIH |

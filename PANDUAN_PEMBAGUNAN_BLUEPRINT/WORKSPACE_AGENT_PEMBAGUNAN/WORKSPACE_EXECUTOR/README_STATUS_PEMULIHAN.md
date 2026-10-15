@@ -5,8 +5,9 @@ sesuai **aturan baru Operator (2026-10-15)**: workspace tidak lagi berada di dir
 di luar repo. Alasan pemindahan terbukti pada hari yang sama: sandbox di-re-clone dan seluruh
 direktori scratch (`~/kerja_blueprint/` dan `~/arsip_blueprint/`) lenyap.
 
-Target produksi tetap: `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md`
-Perkakas tetap: `PANDUAN_MENULIS_BLUEPRINT/TOLS_BAGUN_BLUEPRINT/` (dipanggil dengan
+Target produksi: berkas per-buku `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/<kluster>/Blueprint Buku NN.md`.
+`Calculus.md` sudah DIHAPUS atas perintah Operator 2026-10-16 (lihat bagian ronde 5).
+Perkakas tetap: `PANDUAN_PEMBAGUNAN_BLUEPRINT/TOLS_BAGUN_BLUEPRINT/` (dipanggil dengan
 `python3 -m blueprint_tools`, dijalankan dari direktori perkakas itu)
 
 ## Inventaris
@@ -72,7 +73,7 @@ dari Cabang anda saja, jangan Commit ke main dulu!"): `WROKSPACE_EXECUTOR` -> `W
 dan `WROKSPACE_AUDITOR` -> `WORKSPACE_AUDITOR`, memakai `git mv` agar riwayat tersambung.
 Path kerja Executor sekarang:
 
-    PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/
+    PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/
 
 **Ralat atas catatan Executor sendiri.** Baseline `cek_sendiri.py` pada Buku 01 sebelumnya
 saya catat sebagai "401 temuan / 48 memblokir". Angka 401 itu **salah hitung**: daftar per
@@ -900,3 +901,71 @@ tidak boleh disentuh (T-5).
   `hapus_sekarang` dan bukan pilihan pembersihan rujukan. Rujukan di standar bersifat
   contoh ilustratif, bukan dependensi keras, jadi tidak ada yang rusak; pembersihannya
   tetap tercatat sebagai perkara terbuka.
+
+## Ronde 6: folder standar diganti namanya, dan Pasal 40 ditetapkan
+
+Perintah Operator 2026-10-16: tulis dengan tegas dan jelas di `PANDUAN_PEMBAGUNAN_BLUEPRINT.md`
+bahwa bila sebuah berkas sudah tersedia di repo branch Agent, dilarang mengulang menulisnya
+lagi di chat; cukup tunjukkan lokasinya secara spesifik beserta branch mereka, dan biarkan
+Agent lain membacanya sendiri. Ketika ditanya, Operator mengklarifikasi bahwa berkas yang
+dimaksud adalah `PANDUAN_MENULIS_BLUEPRINT/PANDUAN_MENULIS_BLUEPRINT.md`, dan memerintahkan
+folder serta berkas itu di-rename. Putusan cakupan yang dipilih Operator adalah `semua_agent`,
+yaitu berlaku untuk seluruh Agent tanpa pengecualian.
+
+### Rename
+
+`git mv` atas folder lalu atas berkasnya. Git mencatat **63 rename murni** dengan status `R`,
+artinya tidak ada satu pun isi yang berubah karena pemindahan itu. `__pycache__` tidak
+terlacak (0 berkas) dan memang diabaikan oleh `.gitignore` di folder perkakas, jadi tidak ada
+cache basi yang ikut ter-commit.
+
+Rujukan path yang **operasional** diperbarui: docstring baris 1 `blueprint_tools/rules.py`;
+baris 7 `TOLS_BAGUN_BLUEPRINT/README.md`; dua rujukan diri di dalam dokumen standar, yaitu
+D.3.1 dan diagram pohonnya; konstanta `TOOLS` pada `periksa_sebelum_hapus.py`,
+`rekam_peta_katalog.py`, dan `pasang_header_katalog.py`; `bangun_manifes.py`; serta tiga
+baris kepala berkas ini, yaitu baris perkakas, baris path kerja, dan baris target produksi
+yang sekaligus sudah basi karena masih menunjuk `Calculus.md` yang kini terhapus.
+
+Rujukan yang **sengaja dibiarkan** memakai nama lama karena bersifat historis dan mengubahnya
+berarti memalsukan catatan: `AMAR_AUDITOR_B03_RONDE1.md` (surat Auditor, wajib verbatim
+menurut T-10), `PERMINTAAN_INDEKS_BUKU_03.md` (korespondensi lama), baris 594 dan 621 berkas
+ini (narasi rename sebelumnya dan hasil diff merge-base ke main), dan baris 899 (catatan
+ronde 5). Supaya tidak menyesatkan, kepala dokumen standar kini memuat "Catatan penamaan
+2026-10-16" yang menyatakan bahwa nama lama menunjuk folder dan berkas yang sama.
+
+### Pasal 40
+
+Ditulis sebagai **Bagian 13 huruf E**, mengikuti konvensi preamble sub-bagian yang sudah
+dipakai A sampai D, sehingga jumlah `<details>` dan `</details>` tetap seimbang, 98 dan 98.
+Dokumen standar tumbuh dari 1.247 menjadi 1.314 baris dan 59.371 byte.
+
+Tujuh ayat: E.1 ketentuan pokok; E.2 isi rujukan yang wajib, yaitu path lengkap dari root
+repo, nama branch, hash commit pendek, penunjuk lokasi di dalam berkas, dan bila berkasnya
+dibangkitkan skrip maka nama skrip beserta perintahnya; E.3 tujuh bentuk pelanggaran yang
+dilarang, termasuk mencetak ulang manifes atau daftar tunggu yang sudah menjadi berkas, dan
+termasuk menyajikan ulang isi berkas dalam bentuk lain seperti ringkasan baris demi baris;
+E.4 angka dan keluaran perkakas beserta hubungannya dengan D.7; E.5 batas pengertian, bahwa
+rujukan bukan salinan, dan bahwa berkas yang belum di-push tidak termasuk pengertian sudah
+tersedia di repository sehingga pasal ini tidak boleh dipakai sebagai alasan menunda push;
+E.6 bila pelanggaran terlanjur terjadi, berkas di repository selalu menang atas salinan di
+chat maupun atas ringkasan konteks platform; E.7 alasan penetapan.
+
+E.4 ditulis supaya Pasal 40 tidak bertabrakan dengan D.7 yang mewajibkan angka laporan
+berasal dari keluaran perkakas. Jalan keluarnya bukan melonggarkan larangan, melainkan
+mengubah cara menyampaikan: angka yang belum tersimpan di berkas disebut sekali lalu segera
+disimpan sesuai Pasal 39, dan sesudah tersimpan yang dirujuk adalah berkasnya atau perintah
+yang membangkitkannya ulang, bukan angkanya dicetak ulang.
+
+### Verifikasi sesudah rename
+
+`Aljabar.md` tetap 0 ERROR 0 WARN 0 INFO; `Blueprint Buku 01.md` tetap 0 ERROR 1 WARN 125
+INFO; `calc_b3.json` tetap 500 ERROR 0 WARN 60 INFO; `pasang_header_katalog.py` melaporkan
+36 dilewati dan 0 ditulis dengan `Aljabar.md` tidak berubah; `periksa_sebelum_hapus.py`
+keluar dengan kode 1 karena sumbernya memang sudah dihapus. Tidak ada regresi.
+
+### Akibat pasal ini pada cara Executor melapor
+
+Mulai ronde ini laporan Executor di chat tidak lagi memuat isi berkas yang sudah tersimpan
+di repository. Yang disebut adalah path lengkap, branch, commit, dan lokasi di dalam berkas,
+beserta perintah yang membangkitkan ulang angkanya. Rincian pengukuran ronde ini karenanya
+ada di berkas ini dan di `MANIFES_ARTEFAK.md`, bukan di chat.

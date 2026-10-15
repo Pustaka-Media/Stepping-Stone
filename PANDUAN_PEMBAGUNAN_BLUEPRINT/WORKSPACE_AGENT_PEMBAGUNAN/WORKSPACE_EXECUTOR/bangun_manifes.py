@@ -119,7 +119,7 @@ def main():
     A("")
     A("## Tempat dan keadaan")
     A("")
-    A(f"- Folder: `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`")
+    A(f"- Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`")
     A(f"- Branch: `{repo['branch']}`")
     A(f"- HEAD saat manifes dibuat: `{repo['head']}`")
     A(f"- Remote: `{repo['remote']}`")

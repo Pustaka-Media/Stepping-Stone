@@ -1,4 +1,4 @@
-"""Aturan dan konstanta yang diambil dari PANDUAN_MENULIS_BLUEPRINT.md.
+"""Aturan dan konstanta yang diambil dari PANDUAN_PEMBAGUNAN_BLUEPRINT.md.
 
 Batas minimum mengikuti Pasal 5 (buku per file), Pasal 6 (bab per buku),
 dan Pasal 7 (subbab per bab). Jumlah yang lebih besar selalu diterima.

@@ -4,7 +4,7 @@ Paket Python untuk membangun Blueprint dengan satu jalur: agent menulis **spec J
 
 Paket ini **tidak menulis isi materi**. Isi Brief (Tujuan, Cakupan, dan seterusnya) tetap ditulis agent. Paket hanya memeriksa struktur, jumlah, format, dan kualitas minimum yang bisa diperiksa secara mekanis (panjang, duplikat, larangan, rujukan). Templat isi tidak disediakan karena dilarang oleh standar Brief.
 
-Dasar aturan: `PANDUAN_MENULIS_BLUEPRINT.md` di folder induk. Konstanta di `blueprint_tools/rules.py` diambil dari panduan itu.
+Dasar aturan: `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` di folder induk. Konstanta di `blueprint_tools/rules.py` diambil dari panduan itu.
 
 ## Perintah untuk Executor
 
