@@ -61,6 +61,7 @@ STATUS = {
     "buat_sampel_acak.py": ("ASLI", "Pengambil sampel acak 10 persen field untuk spot-check Q8 Auditor yang diwajibkan laporan per ronde. Benihnya dicetak pada keluaran supaya Auditor dapat mereproduksi sampel yang sama persis."),
     "SAMPEL_ACAK_RONDE3.md": ("REKONSTRUKSI", "Sampel ronde 3: 35 field dari populasi 350, benih 20261018, tersebar di Bab 1 sampai Bab 7. Isi fieldnya disalin apa adanya, bukan diringkas."),
     "bangun_pratinjau.py": ("ASLI", "Perender field yang sudah ditulis menjadi Markdown memakai blueprint_tools.render, yaitu mesin yang sama dengan perintah run. Dibuat karena berkas target tidak dapat ditulis sebelum seluruh 850 field ada. Keluarannya ditaruh di folder kerja, bukan di BLUEPRINT_PRODUKSI_EBOOK/, dan diuji round-trip: hasil render diekspor balik lalu dibandingkan byte-per-byte dengan calc_b3.json."),
+    "migrasi_buku01.py": ("ASLI", "Pemindah Buku 01 dari Calculus.md ke berkas per-buku atas perintah Operator 2026-10-16. Penulisan isi dilakukan oleh blueprint_tools run, bukan oleh skrip ini; skrip hanya memasang header kanonik lewat render_header. Intinya adalah uji kesetiaan: segmen Buku 01 dipotong dari Calculus.md memakai parse.split_file sebelum migrasi lalu dibandingkan byte-per-byte dengan segmen pada target sesudahnya. Idempoten: run kedua beralih ke mode verifikasi dan tidak menulis apa pun."),
     "siapkan_target_b03.py": ("ASLI", "Pemasang header kanonik pada berkas target per-buku Blueprint Buku 03.md yang ditetapkan Operator 2026-10-16. Header dibangun oleh blueprint_tools.render.render_header, bukan ditulis tangan, dan judulnya dibaca dari baris JUDUL BUKU pada blok indeks Auditor lalu dicocokkan dengan baris pertama berkas; bila tidak sama persis skrip menolak menulis. Idempoten: run kedua melaporkan SUDAH SIAP dan tidak menulis apa pun."),
     "PRATINJAU_RENDER_B03_BAB1_7.md": ("REKONSTRUKSI", "Pratinjau Buku 03 Bab 1-7, 350 field, 711 baris. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py."),
 }
@@ -80,6 +81,7 @@ PERINTAH = {
     "uji_trig_b07.py": "python3 uji_trig_b07.py",
     "buat_sampel_acak.py": "python3 buat_sampel_acak.py 3",
     "siapkan_target_b03.py": "python3 siapkan_target_b03.py   (--batalkan untuk melihat tanpa menulis)",
+    "migrasi_buku01.py": "python3 migrasi_buku01.py   (--batalkan untuk melihat tanpa menulis)",
     "bangun_pratinjau.py": "python3 bangun_pratinjau.py 7",
     "terapkan_amar_ronde2.py": "python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada commit 4840e4c)",
 }
@@ -172,9 +174,15 @@ def main():
     A("   berada di tangan Auditor; enam lensanya adalah Lensa 1 kebenaran materi, Lensa 2 Q8")
     A("   a-k, Lensa 3 R1-R4 dan Q12, Lensa 4 angka dan keterlacakan S-3, Lensa 5 keunikan dan")
     A("   anti duplikasi, Lensa 6 kesetiaan indeks dan struktur.")
-    A("2. Berkas target. `Calculus.md` berada di `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/`,")
-    A("   bukan di folder kerja, dan tidak boleh disunting tangan. Sampai ronde 3 berkas itu")
-    A("   belum disentuh sama sekali: belum ada satu pun field yang ditulis ke sana.")
+    A("2. Berkas target, semuanya di luar folder kerja dan tidak boleh disunting tangan.")
+    A("   `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md` memuat 36 segmen buku:")
+    A("   Buku 01 lengkap 24 bab dan 1.200 field, sedangkan Buku 02 sampai 36 masih rintisan")
+    A("   berisi judul dan satu baris Fokus, sehingga bervalidasi 0 ERROR, 35 WARN, 125 INFO")
+    A("   dan 35 WARN itu berasal dari 35 segmen rintisan yang layoutnya tidak kanonik.")
+    A("   Sejak keputusan Operator 2026-10-16 keluaran diarahkan ke berkas per-buku pada")
+    A("   `Calculus/01. Fondasi dan Kalkulus Diferensial/Blueprint Buku NN.md`. Buku 01 sudah")
+    A("   dimigrasikan ke sana dengan segmen yang terbukti identik byte-per-byte, dan Buku 03")
+    A("   sudah dipasang header kanoniknya tetapi isinya menunggu 500 field Bab 8-17.")
     A("3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3")
     A("   angka 8.")
     A("")

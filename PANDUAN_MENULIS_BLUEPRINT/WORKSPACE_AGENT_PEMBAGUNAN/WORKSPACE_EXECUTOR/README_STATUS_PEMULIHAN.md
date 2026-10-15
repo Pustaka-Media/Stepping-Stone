@@ -701,3 +701,71 @@ struktur katalog baru menyediakan `Blueprint Buku 01.md` yang masih satu baris. 
 isi itu, dan memutuskan nasib `Calculus.md` sesudahnya, adalah tindakan yang mengubah
 artefak bervalidasi `0 ERROR / 0 WARN / 125 INFO`, jadi tidak dikerjakan tanpa perintah
 eksplisit Operator.
+
+## Ronde 4 lanjutan: Buku 01 dimigrasikan ke berkas per-buku, dan satu koreksi atas catatan saya sendiri
+
+Operator memerintahkan Buku 01 ikut dipindahkan ke berkas per-buku, dengan tegas memilih
+membiarkan `Calculus.md` apa adanya sampai nasibnya diputuskan terpisah. Jadi ronde ini
+hanya menulis `Blueprint Buku 01.md` dan tidak menyentuh `Calculus.md`.
+
+### Koreksi atas pernyataan saya sendiri pada dua ronde sebelumnya
+
+Pada bagian ronde 3 dan pada manifes saya menulis bahwa `Calculus.md` "belum disentuh
+sama sekali" dan "belum ada satu pun field yang ditulis ke sana". **Pernyataan itu
+keliru** dan saya tarik. Yang benar, diukur dengan `parse.split_file` dan `validate`:
+
+    Calculus.md : 36 segmen buku
+      Buku 01   : 252.958 karakter, lengkap 24 bab dan 1.200 field
+      Buku 02-36: 142 sampai 214 karakter, rintisan judul dan satu baris Fokus
+    validate    : 0 ERROR, 35 WARN, 125 INFO
+
+Buku 01 sudah ditulis ke `Calculus.md` oleh `run` pada commit `809efc9` ketika buku itu
+dibangun. Yang benar adalah bahwa **field Buku 03** belum pernah ditulis ke berkas mana
+pun. 35 WARN itu berasal dari 35 segmen rintisan Buku 02-36 dengan pesan "layout tidak
+kanonik, isi tidak diperiksa (metadata buku tidak dikenali)", dan karena berkas itu
+memuat 36 buku maka Pasal 5 terpenuhi sehingga tidak ada WARN jumlah buku.
+
+Manifes sudah diperbaiki pada bagian "Yang TIDAK ada di folder ini" butir 2.
+
+### Migrasi dan bukti kesetiaannya
+
+`migrasi_buku01.py` memasang header kanonik lewat `render_header`, lalu penulisan isinya
+dilakukan oleh `python3 -m blueprint_tools run`, satu-satunya jalur tulis yang diakui.
+Skrip itu tidak menyusun Markdown sendiri.
+
+Inti pengamanannya adalah uji kesetiaan: segmen Buku 01 dipotong dari `Calculus.md`
+SEBELUM migrasi, lalu dibandingkan byte-per-byte dengan segmen pada target SESUDAHnya.
+
+    Isi yang dipindahkan          : 24 bab, 120 subbab, 1.200 field Brief, 10 label META
+    Keluaran run                  : Buku 01: 24 bab, 120 subbab, 1200 Brief
+                                    Temuan ERROR lama: 0
+                                    DITULIS: .../Blueprint Buku 01.md
+    Segmen Buku 01 di Calculus.md : 252.958 karakter
+    Segmen Buku 01 di target      : 252.958 karakter
+    Identik byte-per-byte         : YA
+    validate target               : 0 ERROR, 1 WARN, 125 INFO
+    sha256 Calculus.md            : 59218501afbb20... sebelum dan sesudah, TIDAK tersentuh
+    sha256 target                 : 91388849... -> d6e2219e9682a748f5adba34148160c1bfc53184da9867d02312f17cd2a9bdbb
+    Ukuran target                 : 2.335 baris, 257.226 byte
+
+Angka 125 INFO pada target sama persis dengan baseline `calc_b1.json`, yaitu bukti bahwa
+seluruh rujukan ikut berpindah utuh. Satu-satunya WARN adalah Pasal 5 yang sudah
+dilaporkan pada bagian sebelumnya.
+
+Skripnya idempoten: dijalankan kedua kali ia melaporkan "SUDAH TERMIGRASI", beralih ke
+mode verifikasi, menguji ulang kesetiaan, dan tidak menulis apa pun. sha256 target tetap
+`d6e2219e...` pada kedua run.
+
+### Keadaan tiga berkas target sekarang
+
+| Berkas | Isi | validate |
+| --- | --- | --- |
+| `Calculus.md` | 36 segmen: Buku 01 lengkap, Buku 02-36 rintisan. Tidak diubah ronde ini | 0 ERROR, 35 WARN, 125 INFO |
+| `Calculus/01. Fondasi.../Blueprint Buku 01.md` | Buku 01 lengkap, hasil migrasi | 0 ERROR, 1 WARN, 125 INFO |
+| `Calculus/01. Fondasi.../Blueprint Buku 03.md` | Header kanonik saja, isi menunggu 850 field | 0 ERROR, 1 WARN, 0 INFO |
+
+Isi Buku 01 kini ada di dua tempat sekaligus. Itu akibat langsung dari perintah
+membiarkan `Calculus.md` apa adanya, dan bukan duplikasi yang saya putuskan sendiri.
+Menghapus Buku 01 dari `Calculus.md`, atau mengembalikannya ke bentuk katalog 269 baris
+seperti di main, adalah tindakan yang mengurangi isi sebuah artefak bervalidasi, jadi
+tetap menunggu perintah eksplisit Operator.

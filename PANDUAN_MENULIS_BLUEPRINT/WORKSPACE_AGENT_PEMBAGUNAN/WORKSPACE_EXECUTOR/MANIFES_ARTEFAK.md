@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `ca77b74b89edf25b62ad58f7114a46ce5089bbd5`
-- Remote: `c4c4bd8b0410c1666ce5cb6804c93201883fc2f5`
+- HEAD saat manifes dibuat: `f1d823c686aa61ebc99c8d1a1f169a93199f0a51`
+- Remote: `f1d823c686aa61ebc99c8d1a1f169a93199f0a51`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -50,7 +50,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_acuan.py` | 396 | 19393 | `8133f9ae4216ed95f4a830f0fb6fb724d2d2d83ecae0174d2356bb30db1ac897` | REKONSTRUKSI |
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
 | `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 198 | 16715 | `30dcb059ff5376c5d4581b3265ce4a391e9865a26175a2b29b428a1a67f70835` | ASLI |
+| `bangun_manifes.py` | 206 | 17878 | `4861bb9d9646d1e3a764ad411ab4e21629d22f9f90fdf8133ebd7cc61b26e365` | ASLI |
 | `bangun_pratinjau.py` | 158 | 7698 | `6b7d0ba3efab80df6069a237a3ae174b9d68b597ab625cca8ba1812924512828` | ASLI |
 | `bangun_spec_b03.py` | 162 | 7027 | `8b402df2f22483560254d36f35612017716ebdd985d10c0879c7edc5478da952` | ASLI |
 | `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
@@ -63,6 +63,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `indeks_b03.py` | 267 | 12785 | `9a6620eecf4435fe558455cbd5a245b4999528fd820ebe9b3e8a6b3c3d702b00` | REKONSTRUKSI |
 | `indeks_b03_inventaris.json` | 250 | 5098 | `7de14052068eb3ed5e548c3018111ce131affb9cf2cdf5fcdcc8f75fdb45191d` | REKONSTRUKSI |
 | `kandidat_angka_b03.json` | 221 | 4660 | `b95778a051a6400e1800186f765abab6a3f7c09981dc28e5e2a5426839361aaf` | REKONSTRUKSI |
+| `migrasi_buku01.py` | 216 | 9552 | `cda06ea12bae35034282c87e6623a40d0309cb5beb921cfa51de58a8c83f064f` | ASLI |
 | `periksa_indeks_b03.py` | 329 | 13928 | `12511defc75f649401bdf7df1a74394b95e066fcb07d9153fe1bf89ce116fc54` | ASLI |
 | `rehitung_b03.py` | 185 | 7571 | `996359be48f8304f0f5c0a0462d9a70321a115bc9ffffeab8831456271aa2f0f` | REKONSTRUKSI |
 | `ringkasan_tunggu_b1.json` | 13 | 425 | `054d8292f2d3f2eb1f76fd853c6041e729ae37e415d85882f50c749c6253d9b2` | REKONSTRUKSI |
@@ -217,6 +218,12 @@ Keluaran mesin indeks_b03.py, termasuk daftar 20 alamat lintas buku yang benar-b
 
 10 ruas aritmetika yang dapat diuji mesin, masukan bagi rehitung_b03.py.
 
+### `migrasi_buku01.py` - ASLI
+
+Pemindah Buku 01 dari Calculus.md ke berkas per-buku atas perintah Operator 2026-10-16. Penulisan isi dilakukan oleh blueprint_tools run, bukan oleh skrip ini; skrip hanya memasang header kanonik lewat render_header. Intinya adalah uji kesetiaan: segmen Buku 01 dipotong dari Calculus.md memakai parse.split_file sebelum migrasi lalu dibandingkan byte-per-byte dengan segmen pada target sesudahnya. Idempoten: run kedua beralih ke mode verifikasi dan tidak menulis apa pun.
+
+Menjalankan: `python3 migrasi_buku01.py   (--batalkan untuk melihat tanpa menulis)`
+
 ### `periksa_indeks_b03.py` - ASLI
 
 Pemeriksa mekanik Auditor atas blok indeks dan field. Mencetak tabel kuota R1 pada bagian 7 dan R3 pada bagian 8, dan keluar dengan kode 1 bila ada kegagalan. Disalin apa adanya; Executor tidak boleh menyuntingnya.
@@ -267,9 +274,15 @@ Menjalankan: `python3 uji_trig_b07.py`
    berada di tangan Auditor; enam lensanya adalah Lensa 1 kebenaran materi, Lensa 2 Q8
    a-k, Lensa 3 R1-R4 dan Q12, Lensa 4 angka dan keterlacakan S-3, Lensa 5 keunikan dan
    anti duplikasi, Lensa 6 kesetiaan indeks dan struktur.
-2. Berkas target. `Calculus.md` berada di `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/`,
-   bukan di folder kerja, dan tidak boleh disunting tangan. Sampai ronde 3 berkas itu
-   belum disentuh sama sekali: belum ada satu pun field yang ditulis ke sana.
+2. Berkas target, semuanya di luar folder kerja dan tidak boleh disunting tangan.
+   `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md` memuat 36 segmen buku:
+   Buku 01 lengkap 24 bab dan 1.200 field, sedangkan Buku 02 sampai 36 masih rintisan
+   berisi judul dan satu baris Fokus, sehingga bervalidasi 0 ERROR, 35 WARN, 125 INFO
+   dan 35 WARN itu berasal dari 35 segmen rintisan yang layoutnya tidak kanonik.
+   Sejak keputusan Operator 2026-10-16 keluaran diarahkan ke berkas per-buku pada
+   `Calculus/01. Fondasi dan Kalkulus Diferensial/Blueprint Buku NN.md`. Buku 01 sudah
+   dimigrasikan ke sana dengan segmen yang terbukti identik byte-per-byte, dan Buku 03
+   sudah dipasang header kanoniknya tetapi isinya menunggu 500 field Bab 8-17.
 3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3
    angka 8.
 
