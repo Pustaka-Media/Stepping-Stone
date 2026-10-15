@@ -577,3 +577,127 @@ Dua hal yang perlu dicatat tentang pembangunnya:
    adalah di antara keduanya, jadi hanya di situ catatan itu disesapkan. Percobaan pertama
    yang menaruhnya di kepala gagal dengan `ParseError` dan itulah sebabnya letaknya kini
    demikian.
+
+## Ronde 4: sandbox di-re-clone, origin/main digabungkan, dan target pindah ke berkas per-buku
+
+### Insiden re-clone dan pemulihannya
+
+Sesaat sesudah Operator memperbarui `main`, sandbox di-re-clone lagi. Gejalanya persis
+seperti yang sudah tercatat pada ronde-ronde sebelumnya:
+
+    HEAD lokal    : c04d78b  (titik cabang paling awal, bukan pekerjaan Executor)
+    .git/shallow  : ADA      (riwayat terpotong)
+    branch remote : c4c4bd8  (pekerjaan Executor utuh di remote)
+    git status    : 29 baris, termasuk 'D PANDUAN_PENULISAN/...' dan 'M Calculus.md'
+
+Status itu **menyesatkan**: `PANDUAN_PENULISAN/` adalah nama folder standar SEBELUM
+diubah menjadi `PANDUAN_MENULIS_BLUEPRINT/`, dan `Calculus.md` tampak "berubah" hanya
+karena HEAD mundur ke versi lama. Tidak ada kerusakan isi.
+
+Pemulihan mengikuti prosedur yang sudah ditetapkan, dengan verifikasi sebelum reset:
+
+1. `git fetch --unshallow origin` - `.git/shallow` hilang, 18 commit terbaca kembali.
+2. Verifikasi **sebelum** menyentuh apa pun: 275 path pada `c4c4bd8` dibandingkan dengan
+   disk memakai `git hash-object` melawan `git rev-parse c4c4bd8:<path>`.
+   Hasil: **0 hilang, 0 berbeda isi**.
+3. Baru kemudian `git reset --hard c4c4bd8`.
+
+Sesudah pemulihan: HEAD = remote = `c4c4bd8`, pohon kerja 0 perubahan, tidak shallow.
+
+### Kedudukan branch terhadap main, diukur bukan diperkirakan
+
+    origin/main : d84c7c92  -> 148 commit di depan merge-base
+    branch      : c4c4bd8   -> 18 commit tidak ada di main
+    merge-base  : af9a8e6
+
+Jawaban atas pertanyaan Operator: **branch belum mengikuti main**. Namun gabungan
+terbukti bersih sebelum dijalankan, lewat dua bukti yang saling bebas:
+
+    irisan berkas yang diubah kedua pihak : 0   (saya 42 berkas, main 422 berkas)
+    git merge-tree --write-tree HEAD origin/main : kode keluar 0, tanpa baris konflik
+
+Yang penting untuk pekerjaan Executor:
+
+- Folder standar `PANDUAN_MENULIS_BLUEPRINT/` **tidak diubah main** (diff merge-base ke
+  main untuk path itu kosong), sehingga Pasal 1-39 dan seluruh perkakas tetap sah.
+- `Calculus.md` **tidak diubah main**: 269 baris / 6.583 byte baik di merge-base maupun
+  di main. Yang memperluasnya menjadi 2.581 baris / 263.686 byte adalah branch ini.
+  Sesudah gabungan, sha256-nya tetap `59218501afbb20...`, tidak berubah.
+- Main **menambahkan 36 berkas per-buku** `Calculus/<kluster>/Blueprint Buku NN.md`,
+  masing-masing masih satu baris judul, dan merestruktur katalog (422 berkas, 65
+  penambahan, 23.402 penghapusan).
+
+Operator memerintahkan penggabungan, jadi `origin/main` digabungkan ke branch ini
+(bukan ke `main`) dan menghasilkan commit gabungan `ca77b74` dengan **0 konflik**.
+
+### Keputusan Operator: target pindah ke berkas per-buku
+
+Target Buku 03 kini
+
+    BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/
+        01. Fondasi dan Kalkulus Diferensial/Blueprint Buku 03.md
+
+menggantikan `Calculus.md` monolitik. Dua hal harus dikerjakan lebih dulu karena
+berkas itu dari main hanya memuat `# Limit dan Kekontinuan`:
+
+1. `parse.py` baris 20 menuntut header kanonik `# Judul` lalu `## DAFTAR JUDUL EBOOK`.
+   Tanpa itu `validate` memberi `[ERROR] header` dan `run` keluar kode 2. Header dipasang
+   oleh `siapkan_target_b03.py` memakai `blueprint_tools.render.render_header`, yaitu
+   fungsi yang sama yang dipakai `pipeline.run` ketika membuat target baru, sehingga
+   tidak ada Markdown yang ditulis tangan. Judulnya dibaca dari baris `JUDUL BUKU:` pada
+   blok indeks Auditor lalu dicocokkan dengan baris pertama berkas; bila tidak sama
+   persis skrip menolak menulis.
+
+       sha256 sebelum : 7411c16a458985a225f3a78a06ddae65209fe245b3320c7e390634c2fbd64e7e
+       sha256 sesudah : c32d3dfb72cc933051e289d977083eb5b80323e081065860694903ac863a877e
+       validate       : 0 ERROR, 1 WARN, 0 INFO   (sebelumnya 1 ERROR header)
+       run kedua      : "SUDAH SIAP", tidak menulis apa pun (idempoten)
+
+2. `file_title` pada `bangun_spec_b03.py` disamakan menjadi `Limit dan Kekontinuan`,
+   karena `pipeline.run` memakainya bila target harus dibuat ulang dan H1 yang benar
+   bagi berkas per-buku adalah judul buku, bukan judul katalog. Spec dibangun ulang lalu
+   disuntik kembali, dan **350 field terbukti identik byte-per-byte** dengan sebelumnya.
+
+       calc_b3.json  : 64.985 byte, sha256 7829d565d7402adf5c479bc2b3e5022d9d78ef903fb20b770ff992038bd84840
+       validate      : 500 ERROR, 0 WARN, 60 INFO   (tidak berubah)
+       gabung_13.json: file_title tetap "Calculus", validate 500 ERROR, 0 WARN, 105 INFO
+
+`gabung_13.json` sengaja tetap berjudul `Calculus` karena berkas itu harness uji
+keunikan lintas buku, bukan berkas target; `suntik.py` baris 88 memang menetapkannya
+terpisah dari `calc_b3.json`.
+
+### Temuan yang perlu keputusan: Pasal 5 melawan struktur per-buku
+
+`validate` atas berkas target yang sudah berheader memberi satu WARN yang tidak hilang:
+
+    [WARN] berkas: 0 buku, di bawah minimum 12 per file (Pasal 5)
+
+Sumbernya `rules.py` baris 24, `MIN_BUKU_PER_FILE = 12`, ditegakkan `validate.py` baris
+240-241 sebagai **WARN**, bukan ERROR. `pipeline.run` baris 123-128 hanya menolak
+**ERROR baru**, sedangkan WARN sekadar dicetak. Konsekuensinya:
+
+- Berkas per-buku **tetap dapat ditulis** sesudah 850 field lengkap, karena satu buku
+  tidak menghasilkan ERROR.
+- Tetapi berkas itu akan **selalu** membawa WARN "1 buku, di bawah minimum 12 per file",
+  dan itu berlaku bagi seluruh 36 berkas per-buku yang dibuat main.
+
+Ini bukan sesuatu yang Executor putuskan atau perbaiki sendiri: `validate.py` tidak boleh
+disentuh (T-5), dan memilih antara struktur katalog satu berkas per buku dengan Pasal 5
+adalah wewenang Operator bersama Auditor. Dilaporkan apa adanya.
+
+### Penghalang yang tersisa
+
+`run --dry-run` ke target baru kini berhenti pada satu sebab saja:
+
+    DITOLAK: spec memiliki 500 kesalahan. Berkas tidak ditulis.
+
+Penghalang header sudah hilang. Yang tersisa adalah 500 field Bab 8-17 yang belum ditulis,
+dan itu memang tidak dapat dijangkau: `run` menulis seluruh spec atau tidak sama sekali.
+
+### Yang belum diputuskan
+
+Isi Buku 01 (24 bab, 1.200 field) masih berada di `Calculus.md` pada branch ini, sedangkan
+struktur katalog baru menyediakan `Blueprint Buku 01.md` yang masih satu baris. Memindahkan
+isi itu, dan memutuskan nasib `Calculus.md` sesudahnya, adalah tindakan yang mengubah
+artefak bervalidasi `0 ERROR / 0 WARN / 125 INFO`, jadi tidak dikerjakan tanpa perintah
+eksplisit Operator.

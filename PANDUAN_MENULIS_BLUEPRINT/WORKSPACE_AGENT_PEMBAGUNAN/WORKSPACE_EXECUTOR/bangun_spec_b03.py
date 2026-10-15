@@ -30,7 +30,14 @@ KELUAR = os.path.join(HERE, "calc_b3.json")
 SHA256_AMAN = "3dcef0473586e8fd11e8ad0cbdf290bfd52dda085ee5b10eb3a26ec9b1e85c30"
 MULAI = "=== MULAI INDEKS ==="
 AKHIR = "=== AKHIR INDEKS ==="
-FILE_TITLE = "Calculus"
+# Operator menetapkan 2026-10-16 bahwa keluaran Buku 03 diarahkan ke berkas per-buku
+# dari struktur katalog baru di main, yaitu Calculus/01. Fondasi dan Kalkulus Diferensial/
+# Blueprint Buku 03.md, bukan lagi ke Calculus.md monolitik. Karena itu file_title spec
+# disamakan dengan judul bukunya: pipeline.run memakai file_title hanya ketika berkas
+# target belum ada, dan bila target itu kelak harus dibuat ulang maka H1 yang benar
+# adalah judul buku, bukan judul katalog. Judulnya dibaca dari baris JUDUL BUKU pada
+# blok indeks, jadi sama dengan yang dipasang siapkan_target_b03.py pada berkas target.
+FILE_TITLE = "Limit dan Kekontinuan"
 NOMOR_BUKU = 3
 JUMLAH_BAB = 17
 SUBBAB_PER_BAB = 5

@@ -10,8 +10,15 @@ MENGAPA BERKAS INI ADA
     membangun spec parsial berisi Bab 1-7 saja, juga ditolak: validate.py baris 82-83
     menegakkan rules.MIN_BAB_PER_BUKU 15 sebagai ERROR (Pasal 6), dan lima rujukan maju
     pada Bab 3, 4, 6, dan 7 menjadi menggantung karena bab tujuannya tidak ikut terbawa.
-    Jadi berkas target Calculus.md memang TIDAK DAPAT ditulis sebelum seluruh 850 field
-    ada. Itu sifat perkakasnya, bukan kelalaian, dan keduanya dibuktikan dengan --dry-run.
+    Jadi berkas target memang TIDAK DAPAT ditulis sebelum seluruh 850 field ada. Itu sifat
+    perkakasnya, bukan kelalaian, dan keduanya dibuktikan dengan --dry-run.
+
+    PEMBARUAN 2026-10-16: Operator memutuskan keluaran Buku 03 diarahkan ke berkas
+    per-buku dari struktur katalog baru di main, yaitu TARGET di bawah, bukan Calculus.md
+    monolitik. Berkas per-buku itu dari main hanya memuat satu baris judul sehingga
+    ditolak parse.py; header kanoniknya dipasang oleh siapkan_target_b03.py. Sesudah itu
+    validate atas berkas target memberi 0 ERROR, jadi satu-satunya penghalang yang tersisa
+    adalah 500 field Bab 8-17 yang masih kosong.
 
     Sementara itu field Bab 1-7 sudah lengkap dan perlu dapat dibaca. Berkas ini
     merendernya memakai mesin render yang sama dengan yang dipakai `run`, yaitu
@@ -36,6 +43,9 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.normpath(os.path.join(HERE, "..", "..", "TOLS_BAGUN_BLUEPRINT"))
 SPEC = os.path.join(HERE, "calc_b3.json")
+# Target yang ditetapkan Operator 2026-10-16, relatif terhadap root repo.
+TARGET = ("BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/"
+          "01. Fondasi dan Kalkulus Diferensial/Blueprint Buku 03.md")
 LAB = ("Tujuan", "Cakupan", "Kedalaman", "Istilah dan definisi", "Notasi",
        "Persamaan atau metode", "Asumsi dan batas", "Contoh penerapan",
        "Kesalahan umum", "Keterkaitan")
@@ -99,7 +109,7 @@ def main():
             f"> Dibangun oleh `bangun_pratinjau.py` dari `calc_b3.json` memakai mesin render\n"
             f"> `blueprint_tools` yang sama dengan perintah `run`. Memuat Buku 03 Bab 1 sampai\n"
             f"> Bab {akhir}, yaitu {len(terpilih)} field dari {len(asal)} field terisi seluruh buku.\n"
-            f"> Berkas target `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md` belum boleh\n"
+            f"> Berkas target `{TARGET}` belum boleh\n"
             f"> ditulis sebelum seluruh 850 field ada; buktinya pada docstring pembangun ini.\n"
             f"> Jangan disunting tangan; jalankan ulang `python3 bangun_pratinjau.py {akhir}`.\n\n"
         )
