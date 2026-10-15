@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `6efbb76cb0bf307cb980aa7c1c0ae9b19f4153a1`
-- Remote: `6efbb76cb0bf307cb980aa7c1c0ae9b19f4153a1`
+- HEAD saat manifes dibuat: `4f4f8e384f49af07e5e2c9c85019ad5ed8a965ee`
+- Remote: `4f4f8e384f49af07e5e2c9c85019ad5ed8a965ee`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -44,8 +44,9 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `PRATINJAU_RENDER_B03_BAB1_10_CATATAN.md` | 10 | 502 | `f7ebfa5e9517bcdfa62360ac2f4f51b8997c2d455e288da5a345c088b820b16b` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7.md` | 716 | 87876 | `06817f545549386121554e4b8a64339d502127ceea6800a22597ffac476f1130` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md` | 10 | 498 | `b5b9f24364fe7d532ee346eee7f0b4a1bdd7e458319dcd3ea2411d7e3911db7f` | REKONSTRUKSI |
-| `README_STATUS_PEMULIHAN.md` | 1312 | 75992 | `7d9bc9e5a90de9ff7656496d08d25332b642a7853cde909fb252f984129d5a48` | ASLI |
+| `README_STATUS_PEMULIHAN.md` | 1333 | 77190 | `f4d64a46d68e771a88236f443abc7c669bad9bbd7d59fa6240bbc9d62a8dce63` | ASLI |
 | `SAMPEL_ACAK_RONDE3.md` | 153 | 8930 | `d105d61b7953564eb0d80c979f6bb9e9e65d47aca82de8dacbfd9e7f607057e5` | REKONSTRUKSI |
+| `STATUS_FIELD_KATALOG_CALCULUS.md` | 81 | 6748 | `723e039d994f4e497f49c108c395921aca1c9613d36d84244eb38a9fb1c9698f` | REKONSTRUKSI |
 | `aljabar_layout_lama.json` | 32869 | 2873093 | `9884b99a51419f41672e9d2e039859698d0283987f72dd17c6479b15adaf2caf` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 2053 | 190331 | `a267567e2473bdc0f4ec7519bf288074a4ef5e8cbc9723d9e93176038c9a1fb8` | REKONSTRUKSI |
 | `b03_brief_01_02.py` | 143 | 23071 | `4add4f827cf6a06b2ae76a63064190980ff2801df618a637d95a0917eb54a3d8` | BERSUMBER |
@@ -59,7 +60,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
 | `bangun_catatan_bab.py` | 284 | 30028 | `2f807da56927892f95b76c8f9369d1f40ce850cce864d527044664a4a11a779e` | ASLI |
 | `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 238 | 26257 | `a0f51ccf3a512441b16a2dc3832ee1acb122ccd3dc46e0ad89ece9fdfb0b5fa7` | ASLI |
+| `bangun_manifes.py` | 241 | 27618 | `a5b78ee838320852ed286b5b503d63f64c3860d9d46d9c246ed5a7ec2b5d45df` | ASLI |
 | `bangun_pratinjau.py` | 167 | 8250 | `681aade51fb34e2576d38b079333e58f9f71b6223b520bd7a81c2e8bd6523e30` | ASLI |
 | `bangun_spec_b03.py` | 162 | 7027 | `8b402df2f22483560254d36f35612017716ebdd985d10c0879c7edc5478da952` | ASLI |
 | `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
@@ -85,6 +86,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `terapkan_amar_ronde1.py` | 413 | 25609 | `57a288d9b8433583ac1914c46f89b9d103edf1c763516dcfdb1956f0b4473574` | ASLI |
 | `terapkan_amar_ronde2.py` | 193 | 9059 | `b162e75344eb879a7e3f309a3c432fbfd1c4755175c1a26c9fd981b3b7a277a4` | ASLI |
 | `uji_trig_b07.py` | 181 | 8760 | `38115cb014b27fba34067d905b62850478b047f0d6f98edbbdb9551389e3a391` | ASLI |
+| `ukur_status_katalog.py` | 270 | 11196 | `2b2650cc707839d2726fc1e35fbaf8345303d3708c1c0c3a86d76c48d97245e0` | ASLI |
 
 `MANIFES_ARTEFAK.md` sendiri tidak ikut didaftar, karena hash sebuah berkas tidak dapat
 memuat hash dirinya sendiri: berkas ini ditulis sesudah tabelnya selesai.
@@ -142,6 +144,10 @@ Catatan status pemulihan, koreksi atas catatan Executor sendiri, dan riwayat ena
 ### `SAMPEL_ACAK_RONDE3.md` - REKONSTRUKSI
 
 Sampel ronde 3: 35 field dari populasi 350, benih 20261018, tersebar di Bab 1 sampai Bab 7. Isi fieldnya disalin apa adanya, bukan diringkas.
+
+### `STATUS_FIELD_KATALOG_CALCULUS.md` - REKONSTRUKSI
+
+Keluaran ukur_status_katalog.py: tabel 36 berkas per-buku beserta status field masing-masing, dua blok jumlah yang dipisah antara yang sudah dibangun dan yang benar-benar ada pada berkas target, serta baris Aljabar.md dan keterangan bahwa Calculus.md sudah dihapus. Jangan disunting tangan; bangkitkan ulang dengan python3 ukur_status_katalog.py.
 
 ### `aljabar_layout_lama.json` - REKONSTRUKSI
 
@@ -342,6 +348,12 @@ Menjalankan: `python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada
 Penghitung ulang angka trigonometri Bab 7 langsung dari math.sin, math.cos, math.tan, dan math.pi. Menguji dua arah: nilainya dihitung lalu stringnya dicari pada field yang disebut, sehingga suntingan angka tanpa hitung ulang akan gagal. Dibuat karena rehitung_b03.py tidak menjangkau Bab 7 yang tidak memuat delta maupun epsilon.
 
 Menjalankan: `python3 uji_trig_b07.py`
+
+### `ukur_status_katalog.py` - ASLI
+
+Pengukur status field seluruh Blueprint Buku di folder Calculus plus Aljabar.md, dibangun pada ronde 10 atas permintaan Operator. Melaporkan dua sumber secara terpisah dan tidak mencampurnya, yaitu berkas target yang dilihat pembaca katalog dan spec yang menjadi sumber kebenaran bagi perintah run, sebab sebuah buku dapat sudah dibangun di spec tetapi belum terrender ke target selama run masih menolak karena ERROR. Mengukur judul, bab, subbab, field Brief terisi, Catatan bab dan subbab terisi, hasil validasi, jumlah baris, dan sha256 tiap berkas. Pemetaan spec ke nomor buku ditulis tegas dan bukan dipindai otomatis, karena aljabar_layout_lama.json memuat buku bernomor 1 sampai 24 milik Aljabar.md yang nomornya bertabrakan dengan katalog Calculus. Hanya membaca, tidak menulis berkas target.
+
+Menjalankan: `python3 ukur_status_katalog.py   (dukung --cetak untuk tidak menulis berkas)`
 
 ## Yang TIDAK ada di folder ini
 

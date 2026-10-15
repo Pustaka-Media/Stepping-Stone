@@ -1310,3 +1310,24 @@ pratinjau, dan ke-10 Catatan babnya sudah ada di spec sejak ronde 8.
 Sisa pekerjaan Buku 03: **350 field** pada Bab 11-13, 14-16, dan 17, sesuai urutan yang
 ditetapkan Operator. Sesudah itu `run` dapat menulis berkas target dan 85 Catatan subbab
 menjadi satu-satunya WARN yang tersisa pada berkas itu.
+
+## Ronde 10: pengukur status field katalog
+
+Operator meminta daftar seluruh Blueprint Buku di folder `Calculus/` beserta status field
+masing-masing. Jawabannya dibangun sebagai perkakas, bukan ditulis tangan, supaya dapat
+dibangkitkan ulang: `ukur_status_katalog.py` dan keluarannya
+`STATUS_FIELD_KATALOG_CALCULUS.md`.
+
+Satu keputusan pelaporan yang penting: pengukur ini memisahkan **dua sumber** dan tidak
+mencampurnya. Berkas target adalah yang dilihat pembaca katalog, sedangkan spec adalah
+sumber kebenaran bagi perintah `run`. Keduanya dapat berbeda, dan sekarang memang berbeda
+untuk Buku 03: spec-nya memuat 500 field terisi dan 17 Catatan bab, tetapi berkas targetnya
+masih dua baris karena `run` menolak menulis selama 350 field Bab 11 sampai 17 masih kosong.
+Melaporkan satu angka saja akan menyesatkan ke salah satu arah.
+
+Pemetaan spec ke nomor buku ditulis tegas di dalam skrip dan bukan dipindai otomatis, sebab
+`aljabar_layout_lama.json` memuat buku bernomor 1 sampai 24 milik `Aljabar.md` yang
+nomornya bertabrakan dengan katalog Calculus. Pemindaian otomatis akan melaporkan isi
+Aljabar sebagai isi buku Calculus.
+
+Skrip ini hanya membaca. Tidak ada berkas target yang disentuh.
