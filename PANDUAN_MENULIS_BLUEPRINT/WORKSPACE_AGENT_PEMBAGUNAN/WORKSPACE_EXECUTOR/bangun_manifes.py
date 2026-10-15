@@ -29,10 +29,10 @@ STATUS = {
     "calc_b1.json": ("PULIH", "Spec Buku 01, dibangun ulang dengan export --buku 1. validate memberi 0 ERROR, 0 WARN, 125 INFO, persis baseline."),
     "cek_sendiri.py": ("PULIH", "Penegak Q8 a-k, R1, R3, dan panjang baris indeks. Teruji identik: mereproduksi sembilan kelas temuan Buku 01 dengan angka yang sama persis."),
     "suntik.py": ("PULIH", "Penyuntik idempoten b03_brief_*.py ke calc_b3.json. Ditambah pengaman: menolak berjalan selama penanda PENDING_INDEKS_DARI_AUDITOR masih ada."),
-    "bangun_acuan.py": ("REKONSTRUKSI", "Pengekstrak angka dari 300 field. Enam galat versi awal dicatat pada RIWAYAT_GALAT di dalam berkasnya."),
-    "angka_acuan_b03.md": ("REKONSTRUKSI", "Tabel acuan hasil ekstraksi, 1123 kejadian angka dan 142 nilai berbeda. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan."),
+    "bangun_acuan.py": ("REKONSTRUKSI", "Pengekstrak angka dari seluruh field yang ada (kini 350 field Bab 1-7). Enam galat versi awal dicatat pada RIWAYAT_GALAT di dalam berkasnya. Bagian input manual penulis kini memuat §15 untuk Bab 5 Subbab E dan §16 untuk angka trigonometri Bab 7."),
+    "angka_acuan_b03.md": ("REKONSTRUKSI", "Tabel acuan hasil ekstraksi, 1327 kejadian angka dan 167 nilai berbeda. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py."),
     "kandidat_angka_b03.json": ("REKONSTRUKSI", "10 ruas aritmetika yang dapat diuji mesin, masukan bagi rehitung_b03.py."),
-    "rehitung_b03.py": ("REKONSTRUKSI", "Penguji ulang angka. Cakupan 10 pernyataan dari 1123 kejadian angka, BUKAN pemulihan 116 pernyataan yang hilang."),
+    "rehitung_b03.py": ("REKONSTRUKSI", "Penguji ulang angka. Cakupan 10 pernyataan dari 1327 kejadian angka, BUKAN pemulihan 116 pernyataan yang hilang. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py."),
     "bangun_daftar_tunggu.py": ("REKONSTRUKSI", "Penurun daftar tunggu dari calc_b1.json lewat cek_sendiri.py."),
     "daftar_tunggu_kluster1.md": ("REKONSTRUKSI", "Artefak wajib tiap ronde (M-4). 403 temuan, 48 memblokir, 8 kelas pada Buku 01. Jangan disunting tangan."),
     "ringkasan_tunggu_b1.json": ("REKONSTRUKSI", "Ringkasan mesin dari daftar tunggu, untuk pembandingan cepat antar ronde."),
@@ -41,6 +41,25 @@ STATUS = {
     "PERMINTAAN_INDEKS_BUKU_03.md": ("ASLI", "Permintaan pengiriman ulang indeks kepada Auditor, disusun ronde ini."),
     "README_STATUS_PEMULIHAN.md": ("ASLI", "Catatan status pemulihan, koreksi atas catatan Executor sendiri, dan riwayat enam galat perkakas."),
     "MANIFES_ARTEFAK.md": ("REKONSTRUKSI", "Berkas ini. Dihasilkan oleh bangun_manifes.py, jangan disunting tangan."),
+    "bangun_manifes.py": ("ASLI", "Pembangun berkas ini. Mencatat ukuran, sha256 penuh, jumlah baris, status keaslian, dan perintah menjalankan tiap berkas. Berkas keluarannya tidak ikut didaftar karena hash sebuah berkas tidak dapat memuat hash dirinya sendiri."),
+    # --- Berkas Auditor yang disalin apa adanya pada commit 28cfa18 (jangan disunting Executor)
+    "INDEKS_B03_PENETAPAN_ULANG_2.md": ("ASLI", "Berkas Auditor dari branch arena/efbcc74e commit 3c79656, disalin apa adanya pada commit 28cfa18. Sejak T-1 ini satu-satunya sumber indeks Buku 03 yang berlaku. Blok indeksnya 181 baris, 24198 karakter, sha256 3dcef0473586e8fd11e8ad0cbdf290bfd52dda085ee5b10eb3a26ec9b1e85c30, sudah diverifikasi cocok sebelum dipakai."),
+    "periksa_indeks_b03.py": ("ASLI", "Pemeriksa mekanik Auditor atas blok indeks dan field. Mencetak tabel kuota R1 pada bagian 7 dan R3 pada bagian 8, dan keluar dengan kode 1 bila ada kegagalan. Disalin apa adanya; Executor tidak boleh menyuntingnya."),
+    "JUMLAH_BAB_36_BUKU.md": ("ASLI", "Tabel Auditor yang menetapkan 624 bab untuk 36 buku. Menggantikan hitungan 223 bab yang dinyatakan TIDAK SAH oleh T-2 karena rules.MIN_BAB_PER_BUKU 15 ditegakkan sebagai ERROR."),
+    "AMAR_AUDITOR_B03_RONDE1.md": ("ASLI", "Rekaman amar Auditor atas Bab 1-6 yang Executor tulis dari suratnya. Sebagian butirnya kemudian dicabut oleh surat 2026-10-15: T-4 mencabut pemisahan resmi §3.1, dan T-7 menyatakan 6B, 5D, 4B, serta 2E sudah diterapkan sehingga tidak boleh diulang."),
+    # --- Perkakas dan artefak yang dibangun Executor pada ronde 2 dan ronde 3
+    "bangun_spec_b03.py": ("ASLI", "Pembangun calc_b3.json dari blok indeks penetapan ulang. Menolak menulis bila sha256 blok tidak cocok, bila jumlah butir tidak persis 17 bab dan 85 subbab dan 850 field, atau bila ada baris indeks di bawah 60 karakter."),
+    "calc_b3.json": ("REKONSTRUKSI", "Spec Buku 03. Dibangun oleh bangun_spec_b03.py lalu diisi suntik.py dari b03_brief_*.py. Sejak T-11a spec wajib di-commit pada ronde yang sama ketika ia dibangun. validate memberi 500 ERROR belum diisi, 0 WARN, 60 INFO."),
+    "gabung_13.json": ("REKONSTRUKSI", "Gabungan Buku 01 dan Buku 03, dibangun ulang oleh suntik.py supaya uji keunikan Q8h dan uji R3 berjalan lintas buku. validate memberi 500 ERROR, 0 WARN, 105 INFO."),
+    "cek_field_b03.py": ("ASLI", "Penegak mutu tingkat field yang bekerja tanpa spec, membaca b03_brief_*.py langsung: Q8 a sampai Q8 k, R1, dan larangan karakter. Ambangnya dipetik dari amar §2; menurunkan ambang adalah temuan terhadap audit. Saat ini melaporkan tepat satu temuan, yaitu Q8i pada B5/D akibat amar A-6."),
+    "terapkan_amar_ronde1.py": ("ASLI", "Penerap suntingan amar ronde 1 dengan pengaman idempotensi. Kini historis: tiga suntingannya ditarik kembali pada ronde 2 karena T-4 mencabut §3.1, dan menjalankannya ulang gagal secara aman tanpa menulis apa pun."),
+    "terapkan_amar_ronde2.py": ("ASLI", "Penerap enam suntingan amar ronde 2: A-4, penarikan 1.3 dua kali, A-5, perapian N-4, A-6, dan pengembalian 6E sesuai T-9. Memuat daftar LARANGAN dan klausul PENGECUALIAN_BARISAN yang menyelamatkan frasa barisan Cauchy pada 2D."),
+    "ANGGARAN_R1_B03.md": ("REKONSTRUKSI", "Tabel kuota rujukan maju R1 per bab beserta aturan T-4 dan perkara terbuka A-6 melawan Q8i. Jangan disunting tangan."),
+    "bangun_anggaran_r1.py": ("ASLI", "Pembangun ANGGARAN_R1_B03.md yang menjalankan periksa_indeks_b03.py lalu menyalin tabel kuota bagian 7 apa adanya. Dibuat karena T-3 melarang kuota diingat, dan karena tabel salinan tangan terbukti basi sesudah Bab 7 ditulis."),
+    "b03_brief_07.py": ("ASLI", "50 field Brief Bab 7, ditulis pada ronde 3 dari indeks penetapan ulang. Belum pernah ada sebelumnya sehingga tidak mungkin hilang. Seluruh angkanya dihitung ulang oleh uji_trig_b07.py, dan 300 field Bab 1-6 terbukti tetap byte-identik sesudah berkas ini masuk."),
+    "uji_trig_b07.py": ("ASLI", "Penghitung ulang angka trigonometri Bab 7 langsung dari math.sin, math.cos, math.tan, dan math.pi. Menguji dua arah: nilainya dihitung lalu stringnya dicari pada field yang disebut, sehingga suntingan angka tanpa hitung ulang akan gagal. Dibuat karena rehitung_b03.py tidak menjangkau Bab 7 yang tidak memuat delta maupun epsilon."),
+    "buat_sampel_acak.py": ("ASLI", "Pengambil sampel acak 10 persen field untuk spot-check Q8 Auditor yang diwajibkan laporan per ronde. Benihnya dicetak pada keluaran supaya Auditor dapat mereproduksi sampel yang sama persis."),
+    "SAMPEL_ACAK_RONDE3.md": ("REKONSTRUKSI", "Sampel ronde 3: 35 field dari populasi 350, benih 20261018, tersebar di Bab 1 sampai Bab 7. Isi fieldnya disalin apa adanya, bukan diringkas."),
 }
 
 PERINTAH = {
@@ -49,8 +68,15 @@ PERINTAH = {
     "rehitung_b03.py": "python3 rehitung_b03.py",
     "bangun_daftar_tunggu.py": "python3 bangun_daftar_tunggu.py",
     "indeks_b03.py": "python3 indeks_b03.py",
-    "suntik.py": "python3 suntik.py   (ditolak selama indeks belum lengkap)",
+    "suntik.py": "python3 suntik.py   (pengamannya sudah lepas sejak indeks penetapan ulang diterima)",
     "bangun_manifes.py": "python3 bangun_manifes.py",
+    "bangun_spec_b03.py": "python3 bangun_spec_b03.py",
+    "periksa_indeks_b03.py": "python3 periksa_indeks_b03.py --brief . --b1 ./calc_b1.json",
+    "cek_field_b03.py": "python3 cek_field_b03.py",
+    "bangun_anggaran_r1.py": "python3 bangun_anggaran_r1.py",
+    "uji_trig_b07.py": "python3 uji_trig_b07.py",
+    "buat_sampel_acak.py": "python3 buat_sampel_acak.py 3",
+    "terapkan_amar_ronde2.py": "python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada commit 4840e4c)",
 }
 
 
@@ -137,16 +163,26 @@ def main():
             A("")
     A("## Yang TIDAK ada di folder ini")
     A("")
-    A("1. `calc_b3.json` dan `gabung_13.json`. Tidak dapat dibangun karena baris indeks Buku 03")
-    A("   hilang. Lihat `PERMINTAAN_INDEKS_BUKU_03.md`.")
-    A("2. `INSTRUKSI_AUDIT_6_LENSA_B03.md`. Hilang dan belum disusun ulang karena isinya sudah")
+    A("1. `INSTRUKSI_AUDIT_6_LENSA_B03.md`. Hilang dan belum disusun ulang karena isinya sudah")
     A("   berada di tangan Auditor; enam lensanya adalah Lensa 1 kebenaran materi, Lensa 2 Q8")
     A("   a-k, Lensa 3 R1-R4 dan Q12, Lensa 4 angka dan keterlacakan S-3, Lensa 5 keunikan dan")
     A("   anti duplikasi, Lensa 6 kesetiaan indeks dan struktur.")
-    A("3. Berkas target. `Calculus.md` berada di `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/`,")
-    A("   bukan di folder kerja, dan tidak boleh disunting tangan.")
-    A("4. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3")
+    A("2. Berkas target. `Calculus.md` berada di `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/`,")
+    A("   bukan di folder kerja, dan tidak boleh disunting tangan. Sampai ronde 3 berkas itu")
+    A("   belum disentuh sama sekali: belum ada satu pun field yang ditulis ke sana.")
+    A("3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3")
     A("   angka 8.")
+    A("")
+    A("## Yang dahulu tidak ada dan kini sudah ada")
+    A("")
+    A("`calc_b3.json` dan `gabung_13.json` pernah tercatat pada bagian di atas sebagai tidak")
+    A("dapat dibangun karena baris indeks Buku 03 hilang. Sejak Auditor menerbitkan")
+    A("`INDEKS_B03_PENETAPAN_ULANG_2.md` dan Executor menyalinnya apa adanya pada commit")
+    A("`28cfa18`, keduanya dibangun oleh `bangun_spec_b03.py` lalu diisi `suntik.py`, dan")
+    A("sejak T-11a wajib di-commit pada ronde yang sama ketika dibangun. Bagian ini ditulis")
+    A("supaya manifes ronde lama tidak lagi dibaca sebagai keadaan yang berlaku.")
+    A("`PERMINTAAN_INDEKS_BUKU_03.md` tetap disimpan sebagai rekaman bahwa permintaan itu")
+    A("pernah diajukan dan sudah dijawab Auditor.")
     A("")
     open(KELUAR, "w", encoding="utf-8").write("\n".join(out))
     print(f"MANIFES_ARTEFAK.md ditulis: {len(out)} baris, {len(berkas)} berkas terdaftar")

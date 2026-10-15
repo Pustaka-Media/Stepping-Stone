@@ -1,7 +1,12 @@
 # ANGGARAN R1 BUKU 03 - DIHITUNG MESIN, BUKAN DIINGAT
 
-Dihasilkan dari keluaran `periksa_indeks_b03.py` (berkas Auditor, disalin apa adanya ke
-folder ini pada commit `28cfa18`). Jangan disunting tangan; jalankan ulang skripnya:
+Dibangun oleh `bangun_anggaran_r1.py`, yang menjalankan `periksa_indeks_b03.py` (berkas
+Auditor, disalin apa adanya ke folder ini pada commit `28cfa18`) lalu menyalin tabel
+kuota bagian 7 dari keluarannya. Jangan disunting tangan; jalankan ulang:
+
+    python3 bangun_anggaran_r1.py
+
+yang di dalamnya memanggil perintah ini:
 
     python3 periksa_indeks_b03.py --brief . --b1 ./calc_b1.json
 
@@ -25,8 +30,17 @@ Status pemeriksaan saat berkas ini dibuat: **BERSIH - blok indeks lolos seluruh 
 ## Kuota per bab
 
 Kolom `tersedia untuk field` adalah sisa kuota yang boleh dipakai saat menulis field bab
-itu. Untuk Bab 7 seluruh tiga slot masih tersedia.
+itu. Bab yang kolom fieldnya masih 0 dan belum disebut di bawah berarti fieldnya belum
+ditulis, jadi kuotanya belum terpakai sama sekali.
 
+Field sudah ditulis untuk Bab 1, 2, 3, 4, 5, 6, 7. Rincian pemakaian kuota pada bab-bab itu:
+- Bab 1: memakai 2 dari 3 (indeks 1 + field 1), sisa 1; frasa OK
+- Bab 2: memakai 2 dari 3 (indeks 1 + field 1), sisa 1; frasa OK
+- Bab 3: memakai 2 dari 3 (indeks 1 + field 1), sisa 1; frasa OK
+- Bab 4: memakai 2 dari 3 (indeks 1 + field 1), sisa 1; frasa OK
+- Bab 5: memakai 2 dari 3 (indeks 0 + field 2), sisa 1; frasa OK
+- Bab 6: memakai 2 dari 3 (indeks 1 + field 1), sisa 1; frasa OK
+- Bab 7: memakai 2 dari 3 (indeks 0 + field 2), sisa 1; frasa OK
 ```
      Bab | indeks | field | total | tersedia untuk field | catatan frasa
      ----+--------+-------+-------+----------------------+-------------
@@ -36,7 +50,7 @@ itu. Untuk Bab 7 seluruh tiga slot masih tersedia.
        4 |      1 |     1 |     2 |                    1 | OK
        5 |      0 |     2 |     2 |                    1 | OK
        6 |      1 |     1 |     2 |                    1 | OK
-       7 |      0 |     0 |     0 |                    3 | OK
+       7 |      0 |     2 |     2 |                    1 | OK
        8 |      1 |     0 |     1 |                    2 | OK
        9 |      1 |     0 |     1 |                    2 | OK
       10 |      0 |     0 |     0 |                    3 | OK
@@ -56,10 +70,14 @@ Bagian 5 mencatat Bab 5 sebagai `0/1/1/2`. Setelah amar A-6 diterapkan, Bab 5 me
 buku ini` pada 5D `Keterkaitan`, dan surat itu sendiri menyatakan "Bab 5 masih punya 2
 slot". Jadi selisih satu itu adalah akibat langsung dari amar, bukan penyimpangan.
 
-Seluruh bab lain cocok persis dengan Bagian 5. Kecocokan ini juga menjadi bukti bahwa
-kuota Bagian 5 dihitung Auditor dari field pada commit `58e3a8e`, yaitu sebelum suntingan
-amar ronde 1, dan bahwa penarikan kembali tiga suntingan ronde 1 pada ronde 2 sudah
-mengembalikan keadaan yang Auditor hitung.
+Seluruh bab lain cocok persis dengan Bagian 5 pada ronde penerimaan indeks. Kecocokan itu
+juga menjadi bukti bahwa kuota Bagian 5 dihitung Auditor dari field pada commit `58e3a8e`,
+yaitu sebelum suntingan amar ronde 1, dan bahwa penarikan kembali tiga suntingan ronde 1
+pada ronde 2 sudah mengembalikan keadaan yang Auditor hitung.
+
+Perubahan sesudah Bagian 5 diterbitkan, semuanya akibat field baru dan bukan akibat
+penyimpangan: Bab 7 menjadi `0/2/2/1` ketika 50 fieldnya ditulis pada ronde 3, memakai
+dua dari tiga slot yang tersedia.
 
 ## Perkara terbuka yang menyangkut anggaran ini
 
@@ -76,4 +94,3 @@ Yang Executor lakukan: A-6 diterapkan apa adanya karena lebih akhir dan lebih kh
 `cek_field_b03.py` dibiarkan MELAPORKAN satu temuan `Q8i jumlah rujukan != 2` pada B5/D.
 Temuan itu tidak disembunyikan dan pemeriksanya tidak dilonggarkan; putusannya diserahkan
 kepada Auditor, yaitu apakah `Subbab X di bab ini` ikut dihitung sebagai rujukan Q8i.
-

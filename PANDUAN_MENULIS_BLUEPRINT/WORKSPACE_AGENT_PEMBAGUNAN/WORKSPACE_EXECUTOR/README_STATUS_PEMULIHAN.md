@@ -366,3 +366,140 @@ Baseline checksum yang kini berlaku:
     per bab   = {1: 9599, 2: 10045, 3: 9728, 4: 10282, 5: 9797, 6: 9236}
 
 Baseline 57.157 dan 58.882 keduanya sudah tidak berlaku.
+
+## Ronde 3: 50 field Bab 7 ditulis (Limit trigonometri khusus dan syarat radian)
+
+### Sumber yang dipakai
+
+Bab 7 ditulis dari `INDEKS_B03_PENETAPAN_ULANG_2.md` baris 114-122. Judul bab dan kelima
+judul subbab disalin apa adanya, termasuk Subbab E yang judulnya sudah berawalan
+`Kasus batas:` dari indeks sehingga Q8f terpenuhi tanpa suntingan.
+
+Berkas baru: `b03_brief_07.py` berisi 50 field. Tidak ada satu pun field Bab 1-6 yang
+disunting pada ronde ini, dan tidak ada perkakas penegak yang dilonggarkan.
+
+### Bukti 300 field lama tidak tersentuh
+
+Perbandingan byte-per-byte antara `b03_brief_01_02.py`, `b03_brief_03.py`, dan
+`b03_brief_04_06.py` pada HEAD `4840e4c` melawan pohon kerja:
+
+    field dibandingkan : 300
+    field berbeda      : 0
+    karakter per bab   : {1: 9599, 2: 10045, 3: 9728, 4: 10282, 5: 9797, 6: 9236}
+
+Angka per bab cocok persis dengan baseline ronde 2, sehingga baseline itu tetap berlaku
+untuk Bab 1-6 dan hanya bertambah satu entri untuk Bab 7.
+
+### Anggaran R1 Bab 7: 2 dari 3 dipakai, 1 disisakan
+
+Bab 7 masuk ronde ini dengan 0 rujukan maju pada indeks, karena baris BATAS-nya merujuk
+`Bab 6 buku ini` yang merupakan rujukan meninggal. Seluruh 3 slot tersedia untuk field.
+
+| Rujukan maju | Tempat | Frasa pengapit |
+| --- | --- | --- |
+| `Bab 11 buku ini` | 7D `Asumsi dan batas` | `didefinisikan pada`, 24 karakter sebelum rujukan |
+| `Bab 9 buku ini` | 7E `Asumsi dan batas` | `didefinisikan pada`, 24 karakter sebelum rujukan |
+
+Satu slot sengaja disisakan agar amar susulan tidak langsung melanggar kuota. Rujukan ke
+`Bab 5 buku ini` (7D) dan `Bab 6 buku ini` (7A) adalah rujukan meninggal, dan tujuh
+rujukan `Buku 01 Bab NN` adalah rujukan lintas buku; keduanya tidak dihitung R1.
+
+Kuota Bab 7 sesudah ronde ini, dicetak mesin: `0 | 2 | 2 | 1`.
+
+### Hasil pemeriksaan
+
+| Pemeriksaan | Hasil |
+| --- | --- |
+| `cek_field_b03.py` | 35 subbab pada 7 bab, 350 field, 503 klausul diuji terhadap 2249 klausul Buku 01. **1 temuan**, yaitu Q8i pada B5/D yang merupakan perkara terbuka A-6 |
+| `periksa_indeks_b03.py` | **BERSIH**, 0 kegagalan. 164 baris isi, 0 baris di bawah 60 karakter, Q8h 0 kalimat bertabrakan terhadap 2323 kalimat pembanding, R3 seluruhnya dalam rentang |
+| `suntik.py` (dua kali) | 350 field tertulis, 500 kosong, sha256 identik pada kedua run sehingga idempoten |
+| `validate calc_b3.json` | **500 ERROR** (seluruhnya field belum diisi), **0 WARN**, **60 INFO** |
+| `validate gabung_13.json` | **500 ERROR**, **0 WARN**, **105 INFO** |
+| `cek_sendiri.py calc_b3.json 3` | 500 temuan, **seluruhnya kelas `label kosong`** |
+| `cek_sendiri.py gabung_13.json 3` | 500 temuan, **seluruhnya kelas `label kosong`** |
+| `cek_sendiri.py gabung_13.json` tanpa saring | 903 temuan, 548 memblokir. Rinciannya 403 temuan Buku 01 dengan 48 memblokir, ditambah 500 `label kosong` Buku 03; 403 + 500 = 903 dan 48 + 500 = 548 |
+
+Dua catatan agar tidak salah dibaca:
+
+1. INFO `calc_b3.json` naik dari 53 ke 60 karena tujuh rujukan baru Bab 7 menunjuk Buku 01,
+   yang tidak ada di dalam spec satu buku sehingga tidak dapat diselesaikan. Pada
+   `gabung_13.json` INFO tetap 105 karena ketujuh rujukan itu justru dapat diselesaikan
+   di sana. Kedua angka itu saling menguatkan, bukan bertentangan.
+2. Temuan R1 pada Buku 01 di `gabung_13.json` tanpa saring **bukan** akibat ronde ini.
+   `cek_sendiri.py calc_b1.json 1` sendirian memberi 403 temuan dan 48 memblokir, persis
+   baseline Buku 01, dan D-12 menetapkan R1 tidak berlaku surut bagi Buku 01 pada `fe5821b`.
+
+### Angka Bab 7: cakupan jujur dan celah yang ditutup
+
+`bangun_acuan.py` lalu `rehitung_b03.py` dijalankan ulang sesuai A-2, tanpa menyentuh
+`angka_acuan_b03.md` dengan tangan:
+
+    bab=7  subbab=35  kejadian_angka=1327  nilai_berbeda=167  kandidat_uji=10
+    angka_acuan_b03.md : 1636 baris (dari 1416), sha256 stabil pada dua run
+    cakupan rehitung   : 10 pernyataan dari 1327 kejadian angka, 0 meleset
+
+Cakupan itu **10 dari 1327**, bukan "seluruh angka sudah diuji". Penyebabnya struktural:
+pengekstrak hanya menjangkau selang dari sebuah pusat dan sebuah lebar serta kebalikan
+`1/x`, sedangkan Bab 7 tidak memuat delta maupun epsilon, sehingga **tidak ada satu pun
+angka Bab 7 yang terjangkau `rehitung_b03.py`**.
+
+Celah itu ditutup perkakas baru `uji_trig_b07.py`, yang menghitung ulang setiap nilai
+langsung dari `math.sin`, `math.cos`, `math.tan`, dan `math.pi`, lalu mencari string
+hasilnya di dalam field yang disebut. Uji ini dua arah: angka yang benar tetapi tidak
+tertulis, atau tertulis tetapi salah, sama-sama menggagalkan.
+
+    pernyataan angka dihitung ulang : 29, cocok dan tertulis 29, tidak tertulis 0
+    kesamaan identitas diuji        : 14 pada 5 identitas, gagal 0
+    cakupan                         : 43 pernyataan dari 169 kejadian angka di Bab 7
+
+Sebanyak 22 baris ketertelusuran ditambahkan ke bagian input manual `bangun_acuan.py`
+sebagai §16, sehingga setiap angka Bab 7 memuat rumus, input, keluaran, dan tempat
+pemakaiannya sesuai amar 4.3.
+
+### Baseline checksum yang kini berlaku
+
+    field     = 350
+    karakter  = 69.692
+    min/maks  = 87/466
+    rata-rata = int(69692/350) = 199
+    per bab   = {1: 9599, 2: 10045, 3: 9728, 4: 10282, 5: 9797, 6: 9236, 7: 11005}
+
+Khusus Bab 7: 50 field, 11.005 karakter, min 121, maks 427, int(11005/50) = 220.
+Baseline 300 field (58.687) tetap berlaku untuk Bab 1-6 dan tidak diganti, hanya
+dilengkapi.
+
+### Sampel acak 10 persen untuk spot-check Q8 Auditor
+
+`buat_sampel_acak.py 3` menghasilkan `SAMPEL_ACAK_RONDE3.md`:
+
+    populasi 350 field | benih 20261018 | terpilih 35 field
+    sebaran  B1=7, B2=6, B3=6, B4=1, B5=2, B6=8, B7=5
+
+Benih dicetak pada berkas keluaran dan ditetapkan dari tanggal serta nomor ronde, bukan
+dari jam, supaya Auditor dapat mereproduksi sampel yang sama persis. Isi field disalin
+apa adanya, bukan diringkas.
+
+### Perkakas baru dan perbaikan perkakas lama
+
+1. `uji_trig_b07.py` — alasan dan cakupannya di atas.
+2. `bangun_anggaran_r1.py` — dibangun karena `ANGGARAN_R1_B03.md` hasil salinan tangan
+   terbukti basi: sesudah 50 field Bab 7 ditulis, tabelnya masih menyebut Bab 7 sebagai
+   `0 | 0 | 0 | 3`. Berkas itu kini menyalin tabel kuota apa adanya dari bagian 7 keluaran
+   `periksa_indeks_b03.py` dan menurunkan kalimat ringkasannya dari tabel yang sama,
+   sesuai T-3 yang melarang kuota diingat.
+3. `buat_sampel_acak.py` — memenuhi kewajiban laporan per ronde yang sebelumnya dikerjakan
+   dengan pemilihan yang tidak dapat direproduksi pihak lain.
+4. `bangun_manifes.py` — 16 entri baru ditambahkan (manifes lama hanya mendaftar 19 dari
+   35 berkas), empat deskripsi basi dikoreksi (1123 menjadi 1327 kejadian angka, 142
+   menjadi 167 nilai berbeda, cakupan `rehitung_b03.py`, dan catatan pengaman `suntik.py`),
+   serta butir yang menyatakan `calc_b3.json` dan `gabung_13.json` tidak dapat dibangun
+   diganti karena pernyataan itu kini salah. Bagian baru "Yang dahulu tidak ada dan kini
+   sudah ada" menjelaskan perubahannya supaya manifes ronde lama tidak dibaca sebagai
+   keadaan yang berlaku.
+
+### Yang belum dikerjakan
+
+Bab 8 sampai Bab 17 (500 field), tiga perkara yang menunggu putusan Auditor (A-6 melawan
+Q8i, premis T-7 atas 4B yang sudah basi, dan saksi 2E pada 2,00195), serta pekerjaan
+perkakas amar 2.2, 4.1, dan 4.2. `Calculus.md` masih belum disentuh: belum ada satu pun
+field yang ditulis ke berkas target.
