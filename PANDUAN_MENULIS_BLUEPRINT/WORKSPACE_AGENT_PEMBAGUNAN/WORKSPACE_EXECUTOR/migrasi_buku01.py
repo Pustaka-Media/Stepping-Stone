@@ -10,6 +10,13 @@ PERINTAH YANG MELATARBELAKANGI
     Calculus.md apa adanya sampai nasibnya diputuskan terpisah. Jadi skrip ini hanya
     menulis Blueprint Buku 01.md dan tidak menyentuh Calculus.md sama sekali.
 
+KABAR LANJUTAN (masih 2026-10-16, ronde berikutnya)
+    Nasib yang ditunda itu sudah diputuskan: Operator memerintahkan Calculus.md
+    DIHAPUS sesudah isi uniknya direkam lebih dulu ke PETA_KATALOG_CALCULUS.md.
+    Berkas sumber skrip ini karena itu tidak ada lagi, dan uji kesetiaan tidak
+    dapat diulang. Menjalankan skrip ini sekarang mencetak penjelasan tersebut
+    lalu keluar dengan kode 3 tanpa menulis apa pun; itu bukan kegagalan.
+
 YANG DIPINDAHKAN
     Buku 01: 24 bab, 120 subbab, 1.200 field Brief, 10 label META. Sumbernya
     calc_b1.json, yaitu spec yang bervalidasi 0 ERROR, 0 WARN, 125 INFO.
@@ -73,7 +80,19 @@ def segmen_buku(path, nomor, split_file):
 
 def main():
     batalkan = "--batalkan" in sys.argv
-    for p, nama in ((SPEC_B1, "calc_b1.json"), (KATALOG, "Calculus.md"), (TARGET, "target")):
+    if not os.path.exists(KATALOG):
+        print("Calculus.md SUDAH DIHAPUS atas perintah Operator 2026-10-16.")
+        print("Migrasi Buku 01 ke berkas per-buku sudah selesai dan di-commit pada")
+        print("commit 0f09831, dengan segmen terbukti identik byte-per-byte sepanjang")
+        print("252.958 karakter. Uji kesetiaan skrip ini membandingkan segmen di")
+        print("Calculus.md dengan segmen pada target, jadi tanpa berkas sumber itu")
+        print("perbandingannya tidak dapat diulang.")
+        print("Rekaman isi unik katalog ada di PETA_KATALOG_CALCULUS.md, dan keadaan")
+        print("sebelum penghapusan dapat dipulihkan dari riwayat git.")
+        print(f"Target migrasi tetap ada: {os.path.relpath(TARGET, ROOT)}")
+        print("Tidak ada yang ditulis. Ini BUKAN kegagalan migrasi.")
+        return 3
+    for p, nama in ((SPEC_B1, "calc_b1.json"), (TARGET, "target")):
         if not os.path.exists(p):
             print(f"{nama} TIDAK ADA: {p}")
             return 2

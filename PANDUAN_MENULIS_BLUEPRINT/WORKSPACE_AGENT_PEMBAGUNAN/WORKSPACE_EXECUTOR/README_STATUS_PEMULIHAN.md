@@ -769,3 +769,134 @@ membiarkan `Calculus.md` apa adanya, dan bukan duplikasi yang saya putuskan send
 Menghapus Buku 01 dari `Calculus.md`, atau mengembalikannya ke bentuk katalog 269 baris
 seperti di main, adalah tindakan yang mengurangi isi sebuah artefak bervalidasi, jadi
 tetap menunggu perintah eksplisit Operator.
+
+## Ronde 5: Calculus.md dihapus atas perintah Operator, sesudah syaratnya diuji dan isinya direkam
+
+Perintah Operator 2026-10-16: "Hapus file `Calculus.md` dulu jika semua sudah Anda
+pindahkan. tapi jangan di hapus file `Aljabar.md`." Perintahnya bersyarat, jadi syaratnya
+saya uji lebih dulu, dan hasilnya syarat itu **belum terpenuhi serta tidak dapat dipenuhi
+hari ini**. Saya tidak menghapus apa pun sebelum mengukur, lalu melapor dan meminta
+putusan.
+
+### Apa yang diukur sebelum penghapusan
+
+`periksa_sebelum_hapus.py` membandingkan tiap segmen `Calculus.md` dengan berkas per-buku
+yang sepadan:
+
+```
+segmen LENGKAP : 1    (Buku 01, byte-per-byte identik di target)
+segmen HILANG  : 35   (Buku 02-36)
+baris Fokus yang hanya ada di Calculus.md : 35, total 1.884 karakter
+```
+
+Temuan ketiga yang tidak saya duga: di celah antara header dan segmen pertama ada
+komentar HTML **468 karakter** berisi peta kluster 36 judul, Kluster 1 Fondasi dan
+Kalkulus Diferensial = Buku 01-08 sampai Kluster 6 Kalkulus Terapan dan Lanjutan = Buku
+30-36. Ia dipindahkan ke sana dari heading tingkat-2 sesuai Pasal 3A, bukan bagian
+segmen buku mana pun, dan hanya ada di berkas itu.
+
+Sekaligus satu dugaan saya sendiri dikoreksi: saya mengira header `Calculus.md` memuat
+tabel 36 judul. Ternyata headernya **hanya empat baris**, `# Calculus` lalu
+`## DAFTAR JUDUL EBOOK` yang kosong. Tidak ada tabel yang hilang.
+
+### Mengapa rintisan tidak dapat dipindahkan lewat jalur resmi
+
+Diukur dengan `run --dry-run` atas spec uji di `/tmp` (1 buku, 0 bab, meta kosong), tidak
+pernah di dalam repo:
+
+```
+[ERROR] Buku 02 META Fokus: belum diisi
+[ERROR] Buku 02 META Tujuan buku: belum diisi
+[ERROR] Buku 02 META Cakupan: belum diisi
+[ERROR] Buku 02 META Batas cakupan: belum diisi
+[ERROR] Buku 02: jumlah bab 0 di bawah minimum 15 (Pasal 6)
+DITOLAK: spec memiliki 5 kesalahan. Berkas tidak ditulis.
+```
+
+Menulis Markdown tangan ke berkas target terlarang. Jadi baris Fokus Buku 02 sampai 36
+tidak mungkin berpindah ke berkas per-buku sebelum buku yang bersangkutan dibangun
+sungguh-sungguh dengan minimum 15 bab. Syarat "semua sudah dipindahkan" karena itu
+mustahil dipenuhi hari ini, dan itu saya laporkan, bukan saya akali.
+
+### Asal-usul rintisan itu diluruskan
+
+`pipeline.run` tidak menimpa target, ia **melebur**: membaca berkas yang ada lalu
+memanggil `splice_book` untuk tiap buku di spec, sehingga segmen buku lain dibiarkan
+utuh. Pada merge-base `af9a8e6` dan pada `origin/main`, `Calculus.md` berukuran 269 baris
+dengan sha256 `51204ad1f6ef9c16...` dan header lama `# Daftar Judul Ebook: Calculus`.
+Jadi 35 rintisan itu **data katalog warisan main**, bukan tulisan Executor; yang Executor
+tulis di berkas itu hanyalah segmen Buku 01 pada commit `809efc9`.
+
+### Pelestarian mendahului penghapusan
+
+`rekam_peta_katalog.py` merekam seluruh isi unik itu ke `PETA_KATALOG_CALCULUS.md`
+(136 baris, 11.663 karakter, sha256 `24f104daf4e0a930...`, idempoten). Commit pelestarian
+ini **sengaja didahulukan** dari commit penghapusan, supaya rekamannya sudah ada di
+riwayat lebih dulu: commit `6e251d5`.
+
+### Insiden: sandbox di-re-clone untuk keempat kali, dan pemulihan riwayatnya
+
+Saat commit pelestarian dibuat, induknya ternyata `c04d78b`, bukan `0f09831`. Penyebabnya
+sandbox di-re-clone lagi: `.git/shallow` muncul kembali, objek `0f09831` dan `f1d823c`
+tidak ada di lokal, sementara remote tetap aman di `0f09831` dan pohon kerja utuh. Commit
+`2478e36` yang terlanjur dibuat itu **tidak di-push**, karena mendorongnya akan menuntut
+force-push dan membuang riwayat penggabungan main.
+
+Pemulihannya: `git fetch --unshallow origin` sehingga `.git/shallow` hilang dan 577 commit
+terbaca, lalu dibuktikan dulu bahwa selisih pohon `0f09831` terhadap `2478e36` **tepat 3
+berkas baru, 522 sisipan, 0 penghapusan**, artinya tidak ada isi yang hilang. Baru
+kemudian `git reset --soft 0f09831` dan `git commit -C 2478e36`, menghasilkan `6e251d5`
+yang induknya sah dan pohonnya identik dengan `2478e36`. Push berlangsung fast-forward
+`0f09831..6e251d5`, tanpa force-push.
+
+### Putusan Operator dan pelaksanaannya
+
+Dua pertanyaan diajukan. Putusannya `hapus_sekarang` dan `pasang_semua`.
+
+`pasang_header_katalog.py` memasang header kanonik Pasal 3A pada 34 berkas per-buku
+rintisan. Header dibangun `render_header`, bukan ditulis tangan, dan tidak ada satu pun
+field Brief yang ditulis. Sebelum menulis, judul pada baris pertama tiap berkas
+dicocokkan dengan judul segmen yang sepadan di `Calculus.md`: **36 dari 36 cocok**, 0
+berbeda, jadi tidak ada ambiguitas.
+
+```
+dry-run  : 34 pasang header, 2 dilewati (Buku 01 dan 03), 0 ditolak
+run      : 34 ditulis, hasil tiap berkas 0 ERROR / 1 WARN / 0 INFO
+run kedua: 0 ditulis, 36 dilewati -> idempoten
+```
+
+Sesudah itu `Calculus.md` dihapus dengan `git rm`. Yang dilindungi Operator dijaga:
+`Aljabar.md` sha256 `e97f80693588113e...` dan 35.246 baris, **tidak berubah**, dan
+berkas katalog kategori lain seperti `Geometri`, `Trigonometri`, serta `Aljabar` tidak
+disentuh sama sekali. Hanya `Calculus.md` yang dihapus.
+
+### Keadaan katalog sesudah ronde ini
+
+| Berkas | Isi | validate |
+| --- | --- | --- |
+| `Calculus.md` | DIHAPUS atas perintah Operator; sha256 terakhir `59218501afbb2022...`, 2.581 baris, dapat dipulihkan dari commit `0f09831` | tidak berlaku |
+| 36 berkas `Calculus/<kluster>/Blueprint Buku NN.md` | semuanya berheader kanonik dan terbaca perkakas | total **0 ERROR, 36 WARN, 125 INFO** |
+| `.../Blueprint Buku 01.md` | Buku 01 lengkap 24 bab, 1.200 field, sha256 `d6e2219e...` tidak berubah | 0 ERROR, 1 WARN, 125 INFO |
+| `.../Blueprint Buku 03.md` | header kanonik, sha256 `c32d3dfb...` tidak berubah, isi menunggu 500 field Bab 8-17 | 0 ERROR, 1 WARN, 0 INFO |
+| 34 berkas lainnya | header kanonik saja, belum ada segmen buku | masing-masing 0 ERROR, 1 WARN, 0 INFO |
+| `Aljabar.md` | DILINDUNGI Operator, tidak diubah | baseline emas 0 ERROR, 0 WARN, 0 INFO |
+
+Tiap berkas per-buku membawa tepat satu WARN Pasal 5, yaitu 1 buku di bawah minimum 12
+per file. Sekarang WARN itu berjumlah 36 dan melekat pada seluruh katalog. Ia tidak
+memblokir `run` karena `pipeline.run` hanya menolak ERROR baru, tetapi ia perkara struktur
+yang sudah dilaporkan dan bukan wewenang Executor untuk menghapus, sebab `validate.py`
+tidak boleh disentuh (T-5).
+
+### Akibat pada perkakas, dicatat supaya tidak dibaca sebagai kerusakan
+
+- `migrasi_buku01.py` kini mencetak penjelasan bahwa sumbernya sudah dihapus lalu keluar
+  dengan kode 3 tanpa menulis apa pun. Uji kesetiaannya tidak dapat diulang.
+- `periksa_sebelum_hapus.py` dan `rekam_peta_katalog.py` mencetak `TIDAK ADA` dan keluar
+  dengan kode 1. Keduanya disimpan sebagai rekaman cara syarat itu diuji.
+- `PETA_KATALOG_CALCULUS.md` menjadi **rekaman beku**: tidak dapat dibangkitkan ulang dan
+  tidak boleh disunting tangan.
+- Rujukan lama ke `Calculus.md` di dokumen workspace, di `README.md` root, dan di
+  `PANDUAN_MENULIS_BLUEPRINT.md` sengaja **tidak** dibersihkan, karena Operator memilih
+  `hapus_sekarang` dan bukan pilihan pembersihan rujukan. Rujukan di standar bersifat
+  contoh ilustratif, bukan dependensi keras, jadi tidak ada yang rusak; pembersihannya
+  tetap tercatat sebagai perkara terbuka.

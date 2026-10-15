@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `f1d823c686aa61ebc99c8d1a1f169a93199f0a51`
-- Remote: `f1d823c686aa61ebc99c8d1a1f169a93199f0a51`
+- HEAD saat manifes dibuat: `6e251d557d9a97b3728e9870e2cbb89f0d8c600b`
+- Remote: `6e251d557d9a97b3728e9870e2cbb89f0d8c600b`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -39,8 +39,9 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `INDEKS_B03_PENETAPAN_ULANG_2.md` | 302 | 31577 | `65791e8400c78fd1a818ef0b8757f7612df4dd6f32606a34e575b7b3f8b3cf45` | ASLI |
 | `JUMLAH_BAB_36_BUKU.md` | 78 | 3518 | `4b07b866999d855887580e1cb824e6dce996dad628e0aaadfefaeb74396cece6` | ASLI |
 | `PERMINTAAN_INDEKS_BUKU_03.md` | 155 | 8158 | `5c0e4d4ab0d1fd948f6d6ec8db2bfb8d9aab7677492b273c4deb2036e6b5a22d` | ASLI |
+| `PETA_KATALOG_CALCULUS.md` | 135 | 11663 | `24f104daf4e0a93038124efdb530c3b159c80c68a51d540db001f4c680ac456e` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7.md` | 711 | 95944 | `463d6e48bcb22fbe24034dd294f2de95ec23c61a07ca9889a4e962b2402f7395` | REKONSTRUKSI |
-| `README_STATUS_PEMULIHAN.md` | 703 | 40326 | `69034d540059d39ca0bf96addfdabddf4a84e95ed8c31237753ce9fc80793fb4` | ASLI |
+| `README_STATUS_PEMULIHAN.md` | 902 | 51362 | `5f8d068e350a8484bf5dbba67539e0651e856bdc96a8124d75b340494dcfe844` | ASLI |
 | `SAMPEL_ACAK_RONDE3.md` | 153 | 8930 | `d105d61b7953564eb0d80c979f6bb9e9e65d47aca82de8dacbfd9e7f607057e5` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 1635 | 154799 | `40f5d1c9d4ef721064b4bae0350a7e147288520db20ce746cb587f589d8fd85d` | REKONSTRUKSI |
 | `b03_brief_01_02.py` | 143 | 23071 | `4add4f827cf6a06b2ae76a63064190980ff2801df618a637d95a0917eb54a3d8` | BERSUMBER |
@@ -50,7 +51,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_acuan.py` | 396 | 19393 | `8133f9ae4216ed95f4a830f0fb6fb724d2d2d83ecae0174d2356bb30db1ac897` | REKONSTRUKSI |
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
 | `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 206 | 17878 | `4861bb9d9646d1e3a764ad411ab4e21629d22f9f90fdf8133ebd7cc61b26e365` | ASLI |
+| `bangun_manifes.py` | 219 | 20826 | `a2e62cd824d68352bcf3f38d50411a3e2b8f9ea239d3b4d82dde213e5415e436` | ASLI |
 | `bangun_pratinjau.py` | 158 | 7698 | `6b7d0ba3efab80df6069a237a3ae174b9d68b597ab625cca8ba1812924512828` | ASLI |
 | `bangun_spec_b03.py` | 162 | 7027 | `8b402df2f22483560254d36f35612017716ebdd985d10c0879c7edc5478da952` | ASLI |
 | `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
@@ -63,9 +64,12 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `indeks_b03.py` | 267 | 12785 | `9a6620eecf4435fe558455cbd5a245b4999528fd820ebe9b3e8a6b3c3d702b00` | REKONSTRUKSI |
 | `indeks_b03_inventaris.json` | 250 | 5098 | `7de14052068eb3ed5e548c3018111ce131affb9cf2cdf5fcdcc8f75fdb45191d` | REKONSTRUKSI |
 | `kandidat_angka_b03.json` | 221 | 4660 | `b95778a051a6400e1800186f765abab6a3f7c09981dc28e5e2a5426839361aaf` | REKONSTRUKSI |
-| `migrasi_buku01.py` | 216 | 9552 | `cda06ea12bae35034282c87e6623a40d0309cb5beb921cfa51de58a8c83f064f` | ASLI |
+| `migrasi_buku01.py` | 235 | 10802 | `9655c32447535ad5384fe5af690a17a016f803dcec8ba0ba8fab3011ea802c6e` | ASLI |
+| `pasang_header_katalog.py` | 224 | 8889 | `82db42aca3c7d78e5ede6958ae36e11ab68375f2c99b49fb6d589617ce8f666b` | ASLI |
 | `periksa_indeks_b03.py` | 329 | 13928 | `12511defc75f649401bdf7df1a74394b95e066fcb07d9153fe1bf89ce116fc54` | ASLI |
+| `periksa_sebelum_hapus.py` | 161 | 6357 | `ef7bf0390c7352b8c1fdfd8bd87a46e92266a195a916a69d597017d91077e1fe` | ASLI |
 | `rehitung_b03.py` | 185 | 7571 | `996359be48f8304f0f5c0a0462d9a70321a115bc9ffffeab8831456271aa2f0f` | REKONSTRUKSI |
+| `rekam_peta_katalog.py` | 226 | 9002 | `ac758022c86db66f6b2c087e6fd4546cea58ae66af85e4d2fd0ab0464e7bad25` | ASLI |
 | `ringkasan_tunggu_b1.json` | 13 | 425 | `054d8292f2d3f2eb1f76fd853c6041e729ae37e415d85882f50c749c6253d9b2` | REKONSTRUKSI |
 | `siapkan_target_b03.py` | 137 | 5845 | `f12444ef79fe1dd2dfa658b2f153d386bd09eb685f0936b69ab9a1ab85b665fa` | ASLI |
 | `suntik.py` | 96 | 4074 | `096de3b0fb832768f43b708589eaff35c9b3c120e6e4baf36f99f3ca098a41d7` | PULIH |
@@ -101,6 +105,10 @@ Berkas ini. Dihasilkan oleh bangun_manifes.py, jangan disunting tangan.
 ### `PERMINTAAN_INDEKS_BUKU_03.md` - ASLI
 
 Permintaan pengiriman ulang indeks kepada Auditor, disusun ronde ini.
+
+### `PETA_KATALOG_CALCULUS.md` - REKONSTRUKSI
+
+Rekaman beku inventaris Calculus.md sebelum dihapus: 136 baris, 11.663 karakter, sha256 24f104daf4e0a930.... Memuat header empat baris, komentar peta kluster 468 karakter, kluster pada disk, dan 36 baris inventaris dengan judul serta baris Fokus tiap buku. 35 baris Fokus itu TIDAK dapat dipindahkan ke berkas per-buku karena run menolak buku rintisan dengan 5 ERROR, jadi rekaman ini satu-satunya salinannya di pohon kerja selain riwayat git. TIDAK dapat dibangkitkan ulang sesudah penghapusan; jangan disunting tangan.
 
 ### `PRATINJAU_RENDER_B03_BAB1_7.md` - REKONSTRUKSI
 
@@ -224,17 +232,35 @@ Pemindah Buku 01 dari Calculus.md ke berkas per-buku atas perintah Operator 2026
 
 Menjalankan: `python3 migrasi_buku01.py   (--batalkan untuk melihat tanpa menulis)`
 
+### `pasang_header_katalog.py` - ASLI
+
+Pemasang header kanonik Pasal 3A pada 34 berkas per-buku rintisan warisan origin/main, atas putusan Operator pasang_semua 2026-10-16. Header dibangun render_header, bukan ditulis tangan; tidak ada field Brief yang ditulis. Pengamannya: lewati yang sudah kanonik, tolak berkas yang isinya bukan tepat satu baris judul, cocokkan judul dengan segmen Calculus.md selagi berkas itu masih ada, dan wajib 0 ERROR sesudah ditulis. Idempoten: run kedua melewati 36 berkas. Aljabar.md dan Calculus.md dicetak sha256-nya sebelum dan sesudah untuk membuktikan keduanya tidak tersentuh.
+
+Menjalankan: `python3 pasang_header_katalog.py   (--dry-run melihat tanpa menulis; --batalkan mengembalikan ke rintisan satu baris)`
+
 ### `periksa_indeks_b03.py` - ASLI
 
 Pemeriksa mekanik Auditor atas blok indeks dan field. Mencetak tabel kuota R1 pada bagian 7 dan R3 pada bagian 8, dan keluar dengan kode 1 bila ada kegagalan. Disalin apa adanya; Executor tidak boleh menyuntingnya.
 
 Menjalankan: `python3 periksa_indeks_b03.py --brief . --b1 ./calc_b1.json`
 
+### `periksa_sebelum_hapus.py` - ASLI
+
+Penguji syarat sebelum penghapusan Calculus.md. Membandingkan tiap segmen katalog dengan berkas per-buku yang sepadan dan melaporkan LENGKAP, SEBAGIAN, atau HILANG, plus header dan celah sebelum segmen pertama. Hasil terakhirnya 1 LENGKAP dan 35 HILANG, yaitu 35 baris Fokus sepanjang 1.884 karakter serta komentar peta kluster 468 karakter yang hanya ada di katalog. Sejak Calculus.md dihapus skrip ini mencetak TIDAK ADA dan keluar dengan kode 1; ia disimpan sebagai rekaman cara syarat itu diuji.
+
+Menjalankan: `python3 periksa_sebelum_hapus.py   (kini mencetak TIDAK ADA; sumbernya sudah dihapus)`
+
 ### `rehitung_b03.py` - REKONSTRUKSI
 
 Penguji ulang angka. Cakupan 10 pernyataan dari 1327 kejadian angka, BUKAN pemulihan 116 pernyataan yang hilang. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py.
 
 Menjalankan: `python3 rehitung_b03.py`
+
+### `rekam_peta_katalog.py` - ASLI
+
+Perekam isi katalog yang hanya ada di Calculus.md sebelum penghapusan. Membaca 36 segmen, judul, baris Fokus, header, komentar peta kluster, dan kluster pada disk, lalu menulis PETA_KATALOG_CALCULUS.md. Tidak menghapus dan tidak mengubah berkas target mana pun. Sejak Calculus.md dihapus skrip ini tidak dapat dibangkitkan ulang.
+
+Menjalankan: `python3 rekam_peta_katalog.py   (kini mencetak TIDAK ADA; sumbernya sudah dihapus)`
 
 ### `ringkasan_tunggu_b1.json` - REKONSTRUKSI
 
@@ -275,14 +301,20 @@ Menjalankan: `python3 uji_trig_b07.py`
    a-k, Lensa 3 R1-R4 dan Q12, Lensa 4 angka dan keterlacakan S-3, Lensa 5 keunikan dan
    anti duplikasi, Lensa 6 kesetiaan indeks dan struktur.
 2. Berkas target, semuanya di luar folder kerja dan tidak boleh disunting tangan.
-   `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md` memuat 36 segmen buku:
-   Buku 01 lengkap 24 bab dan 1.200 field, sedangkan Buku 02 sampai 36 masih rintisan
-   berisi judul dan satu baris Fokus, sehingga bervalidasi 0 ERROR, 35 WARN, 125 INFO
-   dan 35 WARN itu berasal dari 35 segmen rintisan yang layoutnya tidak kanonik.
-   Sejak keputusan Operator 2026-10-16 keluaran diarahkan ke berkas per-buku pada
-   `Calculus/01. Fondasi dan Kalkulus Diferensial/Blueprint Buku NN.md`. Buku 01 sudah
-   dimigrasikan ke sana dengan segmen yang terbukti identik byte-per-byte, dan Buku 03
-   sudah dipasang header kanoniknya tetapi isinya menunggu 500 field Bab 8-17.
+   `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus.md` SUDAH DIHAPUS atas perintah
+   Operator 2026-10-16, sesudah isi uniknya direkam ke `PETA_KATALOG_CALCULUS.md`.
+   Sebelum dihapus berkas itu memuat 36 segmen: Buku 01 lengkap 24 bab dan 1.200 field,
+   Buku 02 sampai 36 berupa rintisan judul dan satu baris Fokus, serta komentar peta
+   kluster 468 karakter. Sha256 terakhirnya 59218501afbb2022... dan keadaannya dapat
+   dipulihkan dari riwayat git commit 0f09831.
+   Katalog kini seluruhnya berupa 36 berkas per-buku pada
+   `Calculus/<kluster>/Blueprint Buku NN.md`, semuanya bervalidasi 0 ERROR dengan total
+   36 WARN dan 125 INFO. Tiap berkas membawa tepat satu WARN Pasal 5, yaitu 1 buku di
+   bawah minimum 12 per file, dan itu sudah dilaporkan sebagai perkara struktur.
+   Buku 01 terisi penuh 1.200 field, Buku 03 berheader kanonik dengan isi menunggu 500
+   field Bab 8-17, dan 34 sisanya baru berheader kanonik tanpa segmen buku.
+   `Aljabar.md` dilindungi Operator dari penghapusan dan tetap utuh, sha256
+   e97f80693588113e..., 35.246 baris.
 3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3
    angka 8.
 
