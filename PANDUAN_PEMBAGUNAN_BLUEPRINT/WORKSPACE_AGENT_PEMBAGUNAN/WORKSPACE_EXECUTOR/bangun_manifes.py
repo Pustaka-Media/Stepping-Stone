@@ -29,8 +29,8 @@ STATUS = {
     "calc_b1.json": ("PULIH", "Spec Buku 01, dibangun ulang dengan export --buku 1. validate memberi 0 ERROR, 0 WARN, 125 INFO, persis baseline."),
     "cek_sendiri.py": ("PULIH", "Penegak Q8 a-k, R1, R3, dan panjang baris indeks. Teruji identik: mereproduksi sembilan kelas temuan Buku 01 dengan angka yang sama persis."),
     "suntik.py": ("PULIH", "Penyuntik idempoten b03_brief_*.py ke calc_b3.json. Ditambah pengaman: menolak berjalan selama penanda PENDING_INDEKS_DARI_AUDITOR masih ada."),
-    "bangun_acuan.py": ("REKONSTRUKSI", "Pengekstrak angka dari seluruh field yang ada (kini 350 field Bab 1-7). Enam galat versi awal dicatat pada RIWAYAT_GALAT di dalam berkasnya. Bagian input manual penulis kini memuat §15 untuk Bab 5 Subbab E dan §16 untuk angka trigonometri Bab 7."),
-    "angka_acuan_b03.md": ("REKONSTRUKSI", "Tabel acuan hasil ekstraksi, 1327 kejadian angka dan 167 nilai berbeda. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py."),
+    "bangun_acuan.py": ("REKONSTRUKSI", "Pengekstrak angka dari seluruh field yang ada (kini 500 field Bab 1-10). Enam galat versi awal dicatat pada RIWAYAT_GALAT di dalam berkasnya. Bagian input manual penulis kini memuat §15 untuk Bab 5 Subbab E dan §16 untuk angka trigonometri Bab 7."),
+    "angka_acuan_b03.md": ("REKONSTRUKSI", "Tabel acuan hasil ekstraksi, 2.054 baris, 1.664 kejadian angka dan 182 nilai berbeda. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py."),
     "kandidat_angka_b03.json": ("REKONSTRUKSI", "10 ruas aritmetika yang dapat diuji mesin, masukan bagi rehitung_b03.py."),
     "rehitung_b03.py": ("REKONSTRUKSI", "Penguji ulang angka. Cakupan 10 pernyataan dari 1327 kejadian angka, BUKAN pemulihan 116 pernyataan yang hilang. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py."),
     "bangun_daftar_tunggu.py": ("REKONSTRUKSI", "Penurun daftar tunggu dari calc_b1.json lewat cek_sendiri.py."),
@@ -56,6 +56,11 @@ STATUS = {
     "terapkan_amar_ronde2.py": ("ASLI", "Penerap enam suntingan amar ronde 2: A-4, penarikan 1.3 dua kali, A-5, perapian N-4, A-6, dan pengembalian 6E sesuai T-9. Memuat daftar LARANGAN dan klausul PENGECUALIAN_BARISAN yang menyelamatkan frasa barisan Cauchy pada 2D."),
     "ANGGARAN_R1_B03.md": ("REKONSTRUKSI", "Tabel kuota rujukan maju R1 per bab beserta aturan T-4 dan perkara terbuka A-6 melawan Q8i. Jangan disunting tangan."),
     "bangun_anggaran_r1.py": ("ASLI", "Pembangun ANGGARAN_R1_B03.md yang menjalankan periksa_indeks_b03.py lalu menyalin tabel kuota bagian 7 apa adanya. Dibuat karena T-3 melarang kuota diingat, dan karena tabel salinan tangan terbukti basi sesudah Bab 7 ditulis."),
+    "b03_brief_08.py": ("ASLI", "50 field Brief Bab 8 Teorema nilai antara dan keberadaan akar, dibangun pada ronde 9 dari indeks penetapan ulang baris 124-133. Seluruh angkanya dihitung ulang dengan python3 sebelum ditulis: f(x) = x² − 2 beserta lima langkah bagi dua, p(x) = x³ + 2x + 1, q(x) = x³ − 3x + 1, g(x) = 1/x, dan h(x) = (x − 1)². Memakai nol rujukan maju sehingga kuota R1 Bab 8 tetap 1 dari 3."),
+    "b03_brief_09.py": ("ASLI", "50 field Brief Bab 9 Kekontinuan satu titik dan klasifikasi diskontinuitas, dibangun pada ronde 9 dari indeks penetapan ulang baris 135-144. Nilai fungsi Thomae dihitung dengan fractions.Fraction supaya pecahannya disederhanakan lebih dulu, karena nilainya satu dibagi penyebut dan bukan p dibagi q; satu galat penulisan 3/4 sebagai 0,75 ditemukan dan dibetulkan menjadi 0,25 sebelum berkas ini ditulis. Memakai nol rujukan maju sehingga kuota R1 Bab 9 tetap 1 dari 3."),
+    "b03_brief_10.py": ("ASLI", "50 field Brief Bab 10 Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak, dibangun pada ronde 9 dari indeks penetapan ulang baris 146-155. Fungsi lantai dihitung dengan math.floor. Memakai nol rujukan maju sehingga kuota R1 Bab 10 tetap 0 dari 3."),
+    "PRATINJAU_RENDER_B03_BAB1_10.md": ("REKONSTRUKSI", "Pratinjau Buku 03 Bab 1-10, 500 field, 1.022 baris dan 127.828 byte pada layout Operator 2026-10-16, memuat 10 Catatan bab yang sudah dibangun. Menggantikan PRATINJAU_RENDER_B03_BAB1_7.md sebagai pratinjau terbaru. Uji round-trip memberi 0 field berbeda sehingga isinya terbukti setia pada spec. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py 10."),
+    "PRATINJAU_RENDER_B03_BAB1_10_CATATAN.md": ("REKONSTRUKSI", "Berkas pendamping pratinjau Bab 1-10, berisi keterangan bahwa pratinjau bukan berkas target. Dipisahkan karena layout Operator 2026-10-16 tidak menyisakan wilayah yang diabaikan parser."),
     "b03_brief_07.py": ("ASLI", "50 field Brief Bab 7, ditulis pada ronde 3 dari indeks penetapan ulang. Belum pernah ada sebelumnya sehingga tidak mungkin hilang. Seluruh angkanya dihitung ulang oleh uji_trig_b07.py, dan 300 field Bab 1-6 terbukti tetap byte-identik sesudah berkas ini masuk."),
     "uji_trig_b07.py": ("ASLI", "Penghitung ulang angka trigonometri Bab 7 langsung dari math.sin, math.cos, math.tan, dan math.pi. Menguji dua arah: nilainya dihitung lalu stringnya dicari pada field yang disebut, sehingga suntingan angka tanpa hitung ulang akan gagal. Dibuat karena rehitung_b03.py tidak menjangkau Bab 7 yang tidak memuat delta maupun epsilon."),
     "buat_sampel_acak.py": ("ASLI", "Pengambil sampel acak 10 persen field untuk spot-check Q8 Auditor yang diwajibkan laporan per ronde. Benihnya dicetak pada keluaran supaya Auditor dapat mereproduksi sampel yang sama persis."),
@@ -90,7 +95,7 @@ PERINTAH = {
     "buat_sampel_acak.py": "python3 buat_sampel_acak.py 3",
     "siapkan_target_b03.py": "python3 siapkan_target_b03.py   (--batalkan untuk melihat tanpa menulis)",
     "migrasi_buku01.py": "python3 migrasi_buku01.py   (--batalkan untuk melihat tanpa menulis)",
-    "bangun_pratinjau.py": "python3 bangun_pratinjau.py 7",
+    "bangun_pratinjau.py": "python3 bangun_pratinjau.py 10   (argumennya nomor bab terakhir; 7 untuk pratinjau lama)",
     "terapkan_amar_ronde2.py": "python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada commit 4840e4c)",
     "bangun_catatan_bab.py": "python3 bangun_catatan_bab.py   (dukung --dry-run; sudah dijalankan pada ronde 8)",
     "migrasi_spec_catatan.py": "python3 migrasi_spec_catatan.py   (idempoten; sudah dijalankan pada ronde 7)",
@@ -202,7 +207,7 @@ def main():
     A("   pada berkas yang belum punya bab. Ke-24 Catatan bab Buku 01 sudah dibangun, jadi tidak")
     A("   lagi menyumbang WARN.")
     A("   Buku 01 terisi penuh 1.200 field Brief dan 24 Catatan bab, Buku 03 berheader kanonik")
-    A("   dengan isi menunggu 500 field Bab 8-17, dan 34 sisanya kerangka kosong satu baris judul.")
+    A("   dengan 500 field Bab 1-10 terisi dan isi menunggu 350 field Bab 11-17, dan 34 sisanya kerangka kosong satu baris judul.")
     A("   `Aljabar.md` dilindungi Operator dari penghapusan, tetapi ikut dikonversi ke layout")
     A("   baru sesuai putusan `semua_berkas`. Isinya terbukti tidak berkurang: 24 buku, 360 bab,")
     A("   1.802 subbab, dan 18.020 field Brief sama persis seperti sebelumnya. Sha256 berubah")

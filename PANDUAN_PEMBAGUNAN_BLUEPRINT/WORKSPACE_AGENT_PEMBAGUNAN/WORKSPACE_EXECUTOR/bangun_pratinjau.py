@@ -6,7 +6,8 @@ Keluaran: PRATINJAU_RENDER_B03_BAB1_<N>.md di folder ini.
 
 MENGAPA BERKAS INI ADA
     Perintah `run` menolak menulis berkas target selama spec masih memuat ERROR, dan
-    `calc_b3.json` memuat 500 ERROR karena Bab 8-17 belum ditulis. Jalur lain, yaitu
+    `calc_b3.json` memuat ERROR sebanyak field Brief yang masih kosong, yaitu 350 ERROR
+    untuk Bab 11-17 sesudah Bab 1-10 selesai dibangun. Jalur lain, yaitu
     membangun spec parsial berisi Bab 1-7 saja, juga ditolak: validate.py baris 82-83
     menegakkan rules.MIN_BAB_PER_BUKU 15 sebagai ERROR (Pasal 6), dan lima rujukan maju
     pada Bab 3, 4, 6, dan 7 menjadi menggantung karena bab tujuannya tidak ikut terbawa.
@@ -84,6 +85,10 @@ def main():
 
     asal = petakan_field(buku)
     total_bab = len(buku["bab"])
+    # Dihitung sebelum pemotongan, karena buku["bab"] dipangkas di tempat pada
+    # baris berikutnya dan daftar bab yang belum ditulis akan ikut hilang.
+    belum = [c["number"] for c in buku["bab"]
+             if not any(str(v).strip() for s in c["subbab"] for v in s["brief"].values())]
     buku["bab"] = [c for c in buku["bab"] if c["number"] <= akhir]
     if not buku["bab"]:
         print("tidak ada bab terisi sampai nomor itu")
@@ -141,7 +146,9 @@ def main():
     print("=" * 74)
     print(f"Bab dirender            : {len(buku['bab'])} dari {total_bab} bab pada spec")
     print(f"Field terender          : {len(terpilih)}")
-    print(f"Field terisi seluruh buku: {len(asal)} (Bab 8-17 belum ditulis)")
+    ket = (f"Bab {belum[0]}-{belum[-1]} belum ditulis" if belum
+           else "seluruh bab sudah ditulis")
+    print(f"Field terisi seluruh buku: {len(asal)} dari {total_bab * 5 * 10} ({ket})")
     print(f"Berkas ditulis          : {os.path.basename(keluar_md)}, {baris} baris, "
           f"{os.path.getsize(keluar_md)} byte")
     print(f"Uji round-trip          : {len(peta_balik)} field diekspor balik, "

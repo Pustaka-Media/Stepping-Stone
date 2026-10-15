@@ -1223,3 +1223,90 @@ adalah wewenang Auditor. Usulannya: masukkan Catatan bab ke kolam keunikan klaus
 Dari 2.408 Catatan yang kosong pada ronde 7, 41 sudah dibangun. Catatan subbab tetap kosong
 sesuai putusan Operator `kosong_dulu`, dan 2.162 Catatan milik `Aljabar.md` masih menunggu
 perintah tersendiri karena bukan bagian tugas Executor Calculus.
+
+## Ronde 9: Buku 03 Bab 8-10 dibangun, 150 field
+
+Operator memerintahkan lanjut ke Buku 03 Bab 8 sampai 10. Yang dibangun 3 bab × 5 subbab ×
+10 label = **150 field**, dalam tiga berkas sumber `b03_brief_08.py`, `b03_brief_09.py`, dan
+`b03_brief_10.py`, lalu disuntikkan ke spec oleh `suntik.py` yang pengamannya tidak disentuh.
+
+Judul bab dan kelima judul subbab tiap berkas disalin dari blok indeks pengikat
+`INDEKS_B03_PENETAPAN_ULANG_2.md` baris 124-133 (Bab 8), 135-144 (Bab 9), dan 146-155
+(Bab 10), yaitu blok yang sha256-nya `3dcef047...`.
+
+### Angka dihitung ulang, bukan diingat
+
+Seluruh nilai numerik dihitung dengan python3 sebelum ditulis dan daftarnya dicatat pada
+docstring tiap berkas. Dua galat saya sendiri ditemukan oleh langkah ini dan dibetulkan
+sebelum berkasnya ditulis:
+
+1. Fungsi Thomae sempat saya hitung sebagai p dibagi q, sehingga f(3/4) tertulis 0,75 dan
+   f(7/12) tertulis 0,58333333. Aturan yang benar adalah satu dibagi penyebut bentuk paling
+   sederhana, jadi f(3/4) = 0,25 dan f(7/12) = 0,08333333. Perhitungannya diulang dengan
+   `fractions.Fraction` supaya penyederhanaan pecahannya otomatis, dan itu sekaligus memberi
+   contoh f(2/4) = 0,5 serta f(9/3) = 1.
+2. Label laporan `bangun_pratinjau.py` berbunyi "Bab 8-17 belum ditulis" dan sudah basi.
+   Saya menggantinya dengan daftar yang dihitung dari spec, tetapi versi pertama perbaikan
+   itu salah karena `buku["bab"]` dipotong di tempat sebelum daftar itu dihitung, sehingga
+   laporannya berbunyi "seluruh bab sudah ditulis". Perhitungannya dipindah ke sebelum
+   pemotongan dan kini berbunyi "500 dari 850 (Bab 11-17 belum ditulis)".
+
+### Kuota R1 tidak disentuh sama sekali
+
+Ketiga bab itu memakai **nol rujukan maju** di seluruh field. Rujukan internalnya meninggal,
+yaitu ke Bab 1, 2, 3, 4, 5, dan 9, atau berupa rujukan subbab di dalam bab sendiri. Kuota
+yang dilaporkan `periksa_indeks_b03.py` sesudah penyuntikan:
+
+| bab | indeks | field | total | tersedia | status |
+| --- | --- | --- | --- | --- | --- |
+| 8 | 1 | 0 | 1 | 2 | OK |
+| 9 | 1 | 0 | 1 | 2 | OK |
+| 10 | 0 | 0 | 0 | 3 | OK |
+
+Rujukan lintas buku selalu ditulis lengkap `Buku NN Bab M`, tidak ada yang telanjang, supaya
+tidak menambah baris terbuka seperti perkara A-7.
+
+### Hasil pengukuran
+
+```
+cek_field_b03.py        50 subbab, 500 field, 758 klausul >30 karakter diuji keunikannya
+                        1 temuan, yaitu perkara lama B5/D (A-6 melawan Q8i)
+validate calc_b3.json   350 ERROR, 85 WARN, 90 INFO   (dari 500 ERROR, 85 WARN, 60 INFO)
+validate gabung_13.json 350 ERROR, 205 WARN, 111 INFO
+validate calc_b1.json   0 ERROR, 120 WARN, 125 INFO   (tidak berubah)
+periksa_indeks_b03.py   BERSIH, termasuk R3 rujukan lintas buku dalam rentang Kluster 1
+cek_sendiri calc_b3     350 temuan, 350 memblokir     (dari 500 temuan, 500 memblokir)
+cek_sendiri gabung_13   753 temuan, 398 memblokir
+cek_sendiri calc_b1     403 temuan, 48 memblokir      (tidak berubah)
+uji_trig_b07.py         29 angka dan 14 identitas, BERSIH (tidak berubah)
+```
+
+350 ERROR yang tersisa **tepat** 50 per bab untuk Bab 11 sampai 17 dan tidak ada satu pun
+di Bab 1 sampai 10, jadi seluruh ERROR sisa adalah field Brief yang memang belum ditulis.
+INFO naik dari 60 menjadi 90 karena 30 rujukan lintas buku yang baru, yaitu 15 pada label
+`Keterkaitan` dan 15 pada kalimat delegasi di `Asumsi dan batas`.
+
+Kewajiban A-2 dijalankan: `bangun_acuan.py` lalu `rehitung_b03.py`. Acuan kini memuat
+**1.664 kejadian angka dan 182 nilai berbeda** pada 2.054 baris, dari sebelumnya 1.327
+kejadian dan 167 nilai. Cakupan pengujiannya **10 pernyataan direhitung, 0 meleset, 0 tidak
+dapat diputuskan, PUTUSAN BERSIH**. Cakupan 10 dari 1.664 itu rendah dan saya laporkan apa
+adanya; menambah penguji adalah perkara tersendiri.
+
+Pratinjau terbaru `PRATINJAU_RENDER_B03_BAB1_10.md`, 1.022 baris dan 127.828 byte,
+round-trip **500 field 0 berbeda, PUTUSAN PRATINJAU SETIA**. Pratinjau Bab 1-7 tetap ada
+dan juga masih SETIA.
+
+`daftar_tunggu_kluster1.md` **byte identik** pada `54d0286502e5fbef`, 130 baris, total 403
+temuan dengan 48 memblokir, karena isinya perkara kluster 1 dan tidak bergantung pada field
+Buku 03 yang baru.
+
+### Yang belum dapat dikerjakan
+
+`Blueprint Buku 03.md` **masih belum dapat ditulis** karena `run` bersifat
+semua-atau-tidak-sama-sekali dan spec-nya masih membawa 350 ERROR dari Bab 11 sampai 17.
+Berkas target itu tetap berheader kanonik dua baris. Seluruh isi Bab 1-10 dapat dibaca pada
+pratinjau, dan ke-10 Catatan babnya sudah ada di spec sejak ronde 8.
+
+Sisa pekerjaan Buku 03: **350 field** pada Bab 11-13, 14-16, dan 17, sesuai urutan yang
+ditetapkan Operator. Sesudah itu `run` dapat menulis berkas target dan 85 Catatan subbab
+menjadi satu-satunya WARN yang tersisa pada berkas itu.
