@@ -20,7 +20,7 @@
         {
           "number": 1,
           "title": "Pengertian limit sebagai pendekatan terukur",
-          "catatan": "",
+          "catatan": "Gagasan limit dimasuki lewat angka dan gambar lebih dulu, yaitu kemiringan sekan, tabel nilai dari dua arah, dan pembacaan kecenderungan nilai fungsi di sekitar sebuah titik, sebelum notasi epsilon-delta dipakai. Pembaca dapat menuliskan dugaan limit sebuah fungsi di satu titik beserta alasan numeriknya, memisahkan nilai fungsi di titik dari nilai yang didekati di sekitarnya, dan memperkirakan nilai itu pada titik yang tidak termasuk domain. Definisi epsilon-delta dan urutan kuantor belum dipakai di bab ini.",
           "fokus": "Kemiringan sekan, tabel nilai dari dua arah, dan pembacaan kecenderungan nilai fungsi di sekitar sebuah titik sebagai jalan masuk gagasan limit sebelum notasi epsilon-delta dipakai.",
           "capaian": "Pembaca dapat menuliskan dugaan limit sebuah fungsi di satu titik beserta alasan numeriknya, memisahkan nilai fungsi di titik dari nilai yang didekati di sekitarnya, dan menjelaskan mengapa limit tetap ada pada titik yang tidak termasuk domain.",
           "batas": "Tanpa definisi epsilon-delta dan tanpa urutan kuantor; ketelitian gagasan pendekatan ini didefinisikan pada Bab 2 buku ini, sedangkan penulisan domain alami sebuah bentuk aljabar menjadi milik Buku 01 Bab 11.",
@@ -110,7 +110,7 @@
         {
           "number": 2,
           "title": "Definisi epsilon-delta dan urutan kuantornya",
-          "catatan": "",
+          "catatan": "Kalimat limit formal dibaca sebagai urutan pilihan, yaitu epsilon diajukan lebih dulu, delta menjadi jawabannya, dan delta tidak boleh bergantung pada peubah masukan. Pembaca mampu menerjemahkan pertidaksamaan bernilai mutlak menjadi selang buka dan pita nilai, menemukan rumus delta untuk fungsi linear dan kuadratik, serta menulis bukti yang berlaku untuk setiap epsilon sekaligus. Konstruksi bilangan real dan sifat kelengkapannya tidak diulang di sini.",
           "fokus": "Pembacaan kalimat limit formal sebagai urutan pilihan, yaitu epsilon diajukan lebih dulu, delta menjadi jawabannya, dan delta tidak boleh bergantung pada peubah masukan.",
           "capaian": "Pembaca dapat menerjemahkan pertidaksamaan bernilai mutlak menjadi selang buka dan pita nilai, menemukan rumus delta untuk fungsi linear dan kuadratik, serta menulis bukti yang berlaku untuk setiap epsilon sekaligus.",
           "batas": "Konstruksi bilangan real dan sifat kelengkapannya tidak diulang di sini karena tuntas di: Buku 35 Bab 1, sedangkan penolakan limit melalui dua wilayah pendekatan didefinisikan pada Bab 4 buku ini.",
@@ -200,7 +200,7 @@
         {
           "number": 3,
           "title": "Limit satu sisi dan syarat keterbatasan limit",
-          "catatan": "",
+          "catatan": "Pendekatan ke sebuah titik dibelah menjadi wilayah kiri dan wilayah kanan pada selang buka yang tidak memuat titik itu sendiri, lalu syarat bahwa kedua sisi harus tersedia dan bernilai sama ditetapkan sebagai penentu keberadaan limit. Pembaca dapat menuliskan limit kiri dan limit kanan dengan notasinya, memutuskan keberadaan limit dua sisi dari keduanya, dan menangani titik ujung domain yang hanya dapat didekati dari satu arah. Titik ujung diperlakukan sebagai batas wilayah dan bukan sebagai kasus khusus limit.",
           "fokus": "Pemisahan pendekatan menjadi wilayah kiri dan wilayah kanan pada selang buka yang tidak memuat titik itu sendiri, beserta syarat bahwa kedua sisi harus tersedia dan bernilai sama.",
           "capaian": "Pembaca dapat menuliskan limit kiri dan limit kanan dengan notasinya, memutuskan keberadaan limit dua sisi dari keduanya, dan menangani titik ujung domain yang hanya dapat didekati dari satu arah.",
           "batas": "Titik ujung domain diperlakukan sebagai batas wilayah, bukan sebagai kasus khusus limit; penggolongan kecacatan kurva di sebuah titik didefinisikan pada Bab 9 buku ini, dan notasi fungsi bertingkat menjadi milik Buku 01 Bab 18.",
@@ -290,7 +290,7 @@
         {
           "number": 4,
           "title": "Teknik pembuktian limit dan penolakannya",
-          "catatan": "",
+          "catatan": "Satu klaim limit dikerjakan dari dua arah, yaitu menyusun bukti epsilon-delta dengan penaksiran berjenjang, dan menolak klaim dengan menunjukkan dua himpunan pendekatan yang menghasilkan nilai berbeda. Pembaca mampu membatasi delta lebih dulu agar faktor pengali terkendali, memilih angka pembulatan yang tidak merusak ketaksamaan akhir, serta merumuskan penolakan limit tanpa bergantung pada tabel yang terlalu jarang. Fungsi dua peubah dan perambatan galat pembulatan tidak dibahas di bab ini.",
           "fokus": "Dua arah kerja pada satu klaim limit, yaitu menyusun bukti epsilon-delta dengan penaksiran berjenjang, dan menolak klaim dengan menunjukkan dua himpunan pendekatan yang menghasilkan nilai berbeda.",
           "capaian": "Pembaca dapat membatasi delta lebih dulu agar faktor pengalnya terkendali, memilih angka pembulatan yang tidak merusak ketaksamaan akhir, dan merumuskan penolakan limit tanpa bergantung pada tabel yang terlalu jarang.",
           "batas": "Fungsi dua peubah dan perambatan galat pembulatan tidak dibahas di sini karena tuntas di: Buku 15 pada limit fungsi dua peubah serta Buku 29 pada galat numerik, sedangkan perilaku tak hingga yang menguji masukan ekstrem didefinisikan pada Bab 12 buku ini.",
@@ -380,7 +380,7 @@
         {
           "number": 5,
           "title": "Bentuk tak tentu 0/0 dan pembatalan faktor sekutu",
-          "catatan": "",
+          "catatan": "Limit pada pecahan yang pembilang dan penyebutnya sama-sama lenyap di titik tujuan dihitung lewat pembatalan faktor sekutu, rasionalisasi konjugat, dan identitas jumlah pangkat. Pembaca dapat memilih teknik penyederhanaan yang tepat untuk bentuk 0/0 yang memuat akar atau fungsi trigonometri, serta menuliskan syarat domain pada setiap hasil pembatalan. Aturan turunan tidak dipakai sebagai alat hitung di bab ini.",
           "fokus": "Perhitungan limit pada pecahan yang pembilang dan penyebutnya sama-sama lenyap di titik tujuan, lewat pembatalan faktor sekutu, rasionalisasi konjugat, dan identitas jumlah pangkat.",
           "capaian": "Pembaca dapat memilih teknik penyederhanaan yang tepat untuk bentuk 0/0 yang memuat akar atau fungsi trigonometri, dan menuliskan syarat domain pada setiap hasil pembatalan.",
           "batas": "Aturan turunan sebagai alat hitung tidak dipakai di sini karena tuntas di: Buku 04, sedangkan aljabar pembatalan faktor dan pola selisih serta jumlah pangkat yang menjadi bahan bakunya tuntas di Buku 01 Bab 7 dan Buku 01 Bab 6.",
@@ -470,7 +470,7 @@
         {
           "number": 6,
           "title": "Teorema apit dan batas geometris",
-          "catatan": "",
+          "catatan": "Sebuah fungsi dijepit di antara dua fungsi yang limitnya sudah diketahui, dan rantai ketaksamaan dari perbandingan luas pada lingkaran satuan ditelusuri sebagai sumber penjepitnya. Pembaca mampu menyusun dua penjepit yang layak, menolak usulan penjepit yang ketaksamaannya berbalik pada sebagian selang, serta memakai teorema apit pada fungsi yang berosilasi dengan amplitudo meredam. Teorema apit diterima sebagai pernyataan jadi dan penurunannya dari sifat dasar bilangan real tidak dikerjakan di sini.",
           "fokus": "Penjepitan sebuah fungsi di antara dua fungsi yang limitnya sudah diketahui, beserta rantai ketaksamaan dari perbandingan luas pada lingkaran satuan yang menjadi sumber penjepitnya.",
           "capaian": "Pembaca dapat menyusun dua penjepit yang layak, menolak usulan penjepit yang ketaksamaannya berbalik pada sebagian selang, dan memakai teorema apit pada fungsi yang berosilasi dengan amplitudo meredam.",
           "batas": "Teorema apit tidak dibuktikan dari sifat kelengkapan di sini dan pembuktiannya tuntas di: Buku 35 Bab 1, sedangkan limit trigonometri khusus yang menjadi pemakai pertama rantai ini didefinisikan pada Bab 7 buku ini.",
@@ -560,7 +560,7 @@
         {
           "number": 7,
           "title": "Limit trigonometri khusus dan syarat radian",
-          "catatan": "",
+          "catatan": "Tiga limit baku pada fungsi trigonometri di titik nol diturunkan, yaitu bentuk sinus per x, kosinus, dan tangen, lengkap dengan penyesuaian argumen dan koefisiennya, serta keharusan mengukur sudut dalam radian agar ketaksamaan penjepit tetap sah. Pembaca dapat memperoleh nilai ketiganya pada argumen yang sudah disetel dan menjelaskan mengapa bentuk baku itu gagal ketika derajat yang dipakai. Identitas trigonometri tidak diturunkan di bab ini.",
           "fokus": "Tiga limit baku pada fungsi trigonometri di titik nol, penyesuaian argumen dan koefisien, serta keharusan mengukur sudut dalam radian agar ketaksamaan penjepit tetap sah.",
           "capaian": "Pembaca dapat menurunkan nilai limit bentuk sinus per x, kosinus, dan tangen pada argumen yang sudah disetel, serta menjelaskan mengapa bentuk baku itu gagal ketika derajat dipakai.",
           "batas": "Identitas trigonometri tidak diturunkan di sini karena pembuktiannya tuntas di: berkas Trigonometri Buku 04 sampai Buku 07, dan penjepit geometris yang memayunginya disediakan oleh Bab 6 buku ini.",
@@ -650,7 +650,7 @@
         {
           "number": 8,
           "title": "Teorema nilai antara dan keberadaan akar",
-          "catatan": "",
+          "catatan": "Sifat nilai antara pada fungsi yang kontinu di selang tertutup dipakai untuk memastikan keberadaan akar, mempersempit letaknya lewat tabel tanda, dan membuktikan adanya akar real bagi polinomial berderajat ganjil. Pembaca dapat memutuskan bahwa sebuah akar real ada di dalam selang yang ditentukan, memperkecil selang itu, dan menjelaskan mengapa teorema tidak berbicara apa pun di luar syaratnya. Kekontinuan diterima lebih dulu sebagai syarat, dan teorema tidak berlaku ketika syarat itu terputus di tengah selang.",
           "fokus": "Penggunaan sifat nilai antara pada fungsi yang kontinu di selang tertutup untuk memastikan keberadaan akar, mempersempit letaknya, dan membuktikan adanya akar real bagi polinomial berderajat ganjil.",
           "capaian": "Pembaca dapat memutuskan bahwa sebuah akar real ada di dalam selang yang ditentukan, memperkecil selang itu melalui tabel tanda, dan menjelaskan mengapa teorema tidak berbicara apa pun di luar syaratnya.",
           "batas": "Teorema dinyatakan dengan kekontinuan sebagai syarat yang diterima lebih dulu, sedangkan syarat kekontinuan itu sendiri didefinisikan pada Bab 9 buku ini; kepastian selang bersarang dituntaskan di Buku 35 Bab 1 sampai Bab 3.",
@@ -740,7 +740,7 @@
         {
           "number": 9,
           "title": "Kekontinuan satu titik dan klasifikasi diskontinuitas",
-          "catatan": "",
+          "catatan": "Kekontinuan di sebuah titik ditegaskan sebagai kesamaan antara limit dan nilai fungsi, lalu kecacatan digolongkan menurut syarat mana dari tiga syarat itu yang gagal dipenuhi. Pembaca mampu menguji tiga syarat kekontinuan pada titik yang diberikan, memisahkan kecacatan yang dapat dihapus dari yang tidak dapat dihapus, serta membaca keduanya pada kurva maupun pada rumus. Kekontinuan per operasi fungsi dan kekontinuan keluarga fungsi elementer belum dikerjakan di bab ini.",
           "fokus": "Kekontinuan di sebuah titik sebagai kesamaan antara limit dan nilai fungsi, beserta penggolongan kecacatan ketika salah satu dari tiga syaratnya gagal dipenuhi.",
           "capaian": "Pembaca dapat menguji tiga syarat kekontinuan pada titik yang diberikan, memisahkan kecacatan yang dapat dihapus dari yang tidak dapat dihapus, dan membaca keduanya pada kurva maupun pada rumus.",
           "batas": "Kekontinuan per operasi fungsi dan kekontinuan keluarga fungsi elementer didefinisikan pada Bab 13 buku ini, sedangkan kasus fungsi yang aturannya berganti diserahkan ke bab berikutnya tanpa pengulangan di sini.",
@@ -830,7 +830,7 @@
         {
           "number": 10,
           "title": "Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak",
-          "catatan": "",
+          "catatan": "Kecacatan yang lahir ketika aturan fungsi berganti di sebuah titik diperiksa satu per satu, yaitu besarnya loncatan antara dua sisi, fungsi sepotong bersyarat, dan sudut pada grafik nilai mutlak. Pembaca dapat menghitung besar loncatan dari dua limit satu sisi, menuliskan aturan tiap wilayah dengan syarat yang tepat, serta memutuskan apakah sebuah titik sudut masih kontinu meskipun limit kemiringannya tidak ada. Notasi kurung kurawal dan grafik fungsi lantai maupun fungsi atap diterima sebagai bahan baca yang sudah tersedia.",
           "fokus": "Bentuk kecacatan yang lahir ketika aturan fungsi berganti di sebuah titik, yaitu besarnya loncatan antara dua sisi, fungsi sepotong bersyarat, dan sudut pada grafik nilai mutlak.",
           "capaian": "Pembaca dapat menghitung besar loncatan, menuliskan aturan tiap wilayah dengan syarat yang tepat, dan memutuskan apakah sebuah titik sudut masih kontinu meskipun limit kemiringannya tidak ada.",
           "batas": "Notasi kurung kurawal serta grafik fungsi lantai dan fungsi atap diterima sebagai bahan baca yang sumbernya ada di Buku 01 Bab 18; pengujian kekontinuan di titik ujung kurva mengikuti Bab 9 buku ini tanpa pembuktian ulang.",
@@ -920,7 +920,7 @@
         {
           "number": 11,
           "title": "Hukum aljabar limit dan limit komposisi",
-          "catatan": "",
+          "catatan": "Limit dihitung melalui operasi jumlah, selisih, hasil kali, dan hasil bagi atas limit yang sudah ada, dengan syarat keberlakuan tiap hukum ditegaskan dan batasnya pada fungsi komposisi diperiksa. Pembaca mampu memecah bentuk rumit menjadi bagian-bagian yang limitnya diketahui, membatalkan penerapan hukum ketika salah satu bagiannya tidak memiliki limit, serta menguji syarat fungsi luar sebelum substitusi pada komposisi. Bukti tiap hukum tidak diulang di bab ini.",
           "fokus": "Penghitungan limit melalui operasi jumlah, selisih, hasil kali, dan hasil bagi atas limit yang sudah ada, beserta syarat keberlakuan tiap hukum dan batasnya pada fungsi komposisi.",
           "capaian": "Pembaca dapat memecah bentuk rumit menjadi bagian-bagian yang limitnya diketahui, membatalkan penerapan hukum ketika salah satu bagiannya tidak memiliki limit, dan menguji syarat fungsi luar sebelum substitusi pada komposisi.",
           "batas": "Bukti tiap hukum tidak diulang di sini dan alat buktinya didefinisikan pada Bab 4 buku ini, sedangkan syarat kekontinuan fungsi luar yang menentukan sah atau tidaknya substitusi didefinisikan pada Bab 13 buku ini.",
@@ -1010,7 +1010,7 @@
         {
           "number": 12,
           "title": "Perilaku tak hingga dua arah",
-          "catatan": "",
+          "catatan": "Dua keadaan tanpa batas disatukan dalam satu bahasa, yaitu nilai fungsi yang membesar tanpa batas ketika x mendekati sebuah titik, dan nilai fungsi yang mendekati sebuah bilangan ketika x membesar tanpa batas. Pembaca dapat menyatakan limit tak hingga dengan notasi yang benar beserta tanda pada tiap sisi titik, menghitung limit di tak hingga melalui pembagian suku dominan, serta menolak klaim konvergen pada fungsi yang berosilasi tanpa redaman. Penamaan asimtot sebagai objek penggambaran kurva bukan milik buku ini.",
           "fokus": "Dua keadaan tanpa batas dalam satu bahasa, yaitu nilai fungsi yang membesar tanpa batas ketika x mendekati sebuah titik, dan nilai fungsi yang mendekati sebuah bilangan ketika x membesar tanpa batas.",
           "capaian": "Pembaca dapat menyatakan limit tak hingga dengan notasi yang benar beserta tanda pada tiap sisi titik, menghitung limit di tak hingga melalui pembagian suku dominan, dan menolak klaim konvergen pada fungsi yang berosilasi tanpa redaman.",
           "batas": "Penamaan asimtot sebagai objek penggambaran kurva bukan milik buku ini dan dituntaskan di Buku 06 Bab 6 sampai Bab 8; osilasi tanpa redaman yang di Bab 6 buku ini hanya disebut sebagai pembanding memperoleh bentuk penolakannya yang lengkap pada bab ini.",
@@ -1100,7 +1100,7 @@
         {
           "number": 13,
           "title": "Kekontinuan hasil operasi dan fungsi elementer",
-          "catatan": "",
+          "catatan": "Sifat kontinu ditularkan melalui jumlah, hasil kali, hasil bagi, dan komposisi, sehingga kekontinuan seluruh fungsi elementer dapat dinyatakan dari sejumlah kecil fungsi dasar. Pembaca mampu menurunkan kekontinuan sebuah fungsi baru dari fungsi-fungsi penyusunnya, menentukan selang tempat hasil bagi itu sah, serta menyatakan domain kekontinuan sebuah fungsi elementer majemuk. Kekontinuan seragam yang menguatkan klaim pada seluruh selang belum dikerjakan di bab ini.",
           "fokus": "Penularan sifat kontinu melalui jumlah, hasil kali, hasil bagi, dan komposisi, sehingga kekontinuan seluruh fungsi elementer dapat dinyatakan dari sejumlah kecil fungsi dasar.",
           "capaian": "Pembaca dapat menurunkan kekontinuan sebuah fungsi baru dari fungsi-fungsi penyusunnya, menentukan selang tempat hasil bagi itu sah, dan menyatakan domain kekontinuan sebuah fungsi elementer majemuk.",
           "batas": "Dasar satu titik dan penggolongan kecacatannya sudah tuntas di Bab 8, Bab 9, dan Bab 10 buku ini, sedangkan kekontinuan seragam yang menguatkan klaim pada seluruh selang didefinisikan pada Bab 16 buku ini.",
@@ -1190,7 +1190,7 @@
         {
           "number": 14,
           "title": "Kriteria keberadaan limit melalui kemonotonan",
-          "catatan": "",
+          "catatan": "Keteraturan nilai dipakai sebagai pengganti perhitungan angka, karena pada fungsi monoton yang terbatas limit satu sisi ada di setiap titik meskipun nilainya tidak dapat dituliskan. Pembaca dapat memutuskan kemonotonan sebuah fungsi pada selang, memakai keterbatasan sebagai jaminan keberadaan limit satu sisi, dan mengenali fungsi monoton yang limitnya tetap tidak berhingga. Teori kekonvergenan dan seluruh uji deret tidak digarap di sini, sebab yang diambil hanyalah kemonotonan sebagai kriteria keberadaan limit satu sisi.",
           "fokus": "Keteraturan nilai sebagai pengganti perhitungan angka, karena pada fungsi monoton yang terbatas limit satu sisi ada di setiap titik meskipun nilainya tidak dapat dituliskan.",
           "capaian": "Pembaca dapat memutuskan kemonotonan sebuah fungsi pada selang, memakai keterbatasan sebagai jaminan keberadaan limit satu sisi, dan mengenali fungsi monoton yang limitnya tetap tidak berhingga.",
           "batas": "Teori kekonvergenan barisan dan seluruh uji deret dituntaskan di Buku 26 dan Buku 27; yang digarap di sini hanyalah kemonotonan sebagai kriteria keberadaan limit satu sisi bagi fungsi pada sebuah selang.",
@@ -1280,7 +1280,7 @@
         {
           "number": 15,
           "title": "Bentuk berulang, bersarang, dan rekursif",
-          "catatan": "",
+          "catatan": "Nilai limit didekati melalui pengulangan sebuah aturan, yaitu akar bersarang, pecahan bersusun, dan relasi berulang ordo pertama yang calon nilainya diuji melalui titik tetap. Pembaca mampu menyusun relasi berulang dari sebuah bentuk bersarang, memperkirakan nilainya lewat persamaan titik tetap, serta menjaga perkiraan itu dengan selang yang mengecil dan kemonotonan yang diperiksa lebih dulu. Bukti umum kekonvergenan relasi berulang tidak dikerjakan di bab ini.",
           "fokus": "Nilai limit yang didekati melalui pengulangan sebuah aturan, yaitu akar bersarang, pecahan bersusun, dan relasi berulang ordo pertama yang calon nilainya diuji melalui titik tetap.",
           "capaian": "Pembaca dapat menyusun relasi berulang dari sebuah bentuk bersarang, memperkirakan nilainya melalui persamaan titik tetap, dan menjaga perkiraan itu dengan selang yang mengecil serta kemonotonan yang diperiksa lebih dulu.",
           "batas": "Bukti umum kekonvergenan relasi berulang menjadi milik Buku 26, dan kriteria kemonotonan yang dipakai di sini disediakan oleh Bab 14 buku ini; yang digarap di sini adalah cara menemukan nilainya dan memastikan batas mana yang berlaku.",
@@ -1370,7 +1370,7 @@
         {
           "number": 16,
           "title": "Teorema nilai ekstrem dan kekontinuan seragam",
-          "catatan": "",
+          "catatan": "Dua sifat yang menuntut selang tertutup dibahas bersamaan, yaitu tercapainya nilai terbesar dan terkecil, serta kekontinuan seragam yang menyediakan satu delta untuk seluruh titik sekaligus. Pembaca dapat memutuskan kapan teorema nilai ekstrem berlaku, menjelaskan kegagalannya pada selang buka atau pada fungsi yang terputus, dan membedakan kekontinuan titik demi titik dari kekontinuan seragam. Kedua teorema diterima sebagai pernyataan jadi dan tidak dibuktikan dari kelengkapan bilangan real.",
           "fokus": "Dua sifat yang menuntut selang tertutup, yaitu tercapainya nilai terbesar dan terkecil, serta kekontinuan seragam yang menyediakan satu delta untuk seluruh titik sekaligus.",
           "capaian": "Pembaca dapat memutuskan kapan teorema nilai ekstrem berlaku, menjelaskan kegagalannya pada selang buka atau pada fungsi terputus, dan membedakan kekontinuan titik demi titik dari kekontinuan seragam.",
           "batas": "Kedua teorema tidak dibuktikan dari sifat kelengkapan di sini dan pembuktiannya tuntas di: Buku 35 Bab 1 sampai Bab 3; pengertian kekontinuan yang dipakai keduanya sudah didefinisikan pada Bab 9 dan Bab 13 buku ini.",
@@ -1460,7 +1460,7 @@
         {
           "number": 17,
           "title": "Sintesis: memilih alat dan menilai klaim limit",
-          "catatan": "",
+          "catatan": "Seluruh alat buku ini disatukan dalam satu alur kerja, yaitu mengenali bentuk soal, memilih teknik, memutuskan ada atau tidaknya limit, lalu menulis kesimpulan beserta syarat keberlakuannya. Pembaca dituntut menangani seorang diri sebuah klaim limit yang belum pernah dilihat, mulai dari dugaan numerik sampai bukti epsilon-delta atau penolakannya, tanpa perlu bertanya teknik mana yang seharusnya dipakai. Bab ini tidak menambah konsep baru dan tidak mengulang pembuktian yang sudah ada.",
           "fokus": "Penyatuan seluruh alat buku ini dalam satu alur kerja, yaitu mengenali bentuk soal, memilih teknik, memutuskan ada atau tidaknya limit, dan menulis kesimpulan beserta syarat keberlakuannya.",
           "capaian": "Pembaca dapat menangani seorang diri sebuah klaim limit yang belum pernah dilihat, mulai dari dugaan numerik sampai bukti epsilon-delta atau penolakannya, tanpa perlu bertanya teknik mana yang seharusnya dipakai.",
           "batas": "Bab ini tidak menambah konsep baru dan tidak mengulang pembuktian yang sudah ada; bahan latihannya disusun dari Bab 1 sampai Bab 16 buku ini, dan rujukan keluar yang dipakai hanyalah tautan ke Buku 02 Bab 17 untuk pembacaan grafik osilasi.",

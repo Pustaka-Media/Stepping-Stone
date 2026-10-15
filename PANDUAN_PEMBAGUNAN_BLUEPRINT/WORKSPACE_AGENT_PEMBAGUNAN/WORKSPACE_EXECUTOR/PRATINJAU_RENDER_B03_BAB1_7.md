@@ -3,7 +3,7 @@
 <details>
 <summary><strong>Bab 1: Pengertian limit sebagai pendekatan terukur</strong></summary>
 
-**Catatan:**
+**Catatan:** Gagasan limit dimasuki lewat angka dan gambar lebih dulu, yaitu kemiringan sekan, tabel nilai dari dua arah, dan pembacaan kecenderungan nilai fungsi di sekitar sebuah titik, sebelum notasi epsilon-delta dipakai. Pembaca dapat menuliskan dugaan limit sebuah fungsi di satu titik beserta alasan numeriknya, memisahkan nilai fungsi di titik dari nilai yang didekati di sekitarnya, dan memperkirakan nilai itu pada titik yang tidak termasuk domain. Definisi epsilon-delta dan urutan kuantor belum dipakai di bab ini.
 
 <details>
 <summary><strong>A. Kemiringan sekan sebagai sumber angka gagasan limit</strong></summary>
@@ -105,7 +105,7 @@
 <details>
 <summary><strong>Bab 2: Definisi epsilon-delta dan urutan kuantornya</strong></summary>
 
-**Catatan:**
+**Catatan:** Kalimat limit formal dibaca sebagai urutan pilihan, yaitu epsilon diajukan lebih dulu, delta menjadi jawabannya, dan delta tidak boleh bergantung pada peubah masukan. Pembaca mampu menerjemahkan pertidaksamaan bernilai mutlak menjadi selang buka dan pita nilai, menemukan rumus delta untuk fungsi linear dan kuadratik, serta menulis bukti yang berlaku untuk setiap epsilon sekaligus. Konstruksi bilangan real dan sifat kelengkapannya tidak diulang di sini.
 
 <details>
 <summary><strong>A. Urutan kuantor dan larangan delta bergantung pada x</strong></summary>
@@ -207,7 +207,7 @@
 <details>
 <summary><strong>Bab 3: Limit satu sisi dan syarat keterbatasan limit</strong></summary>
 
-**Catatan:**
+**Catatan:** Pendekatan ke sebuah titik dibelah menjadi wilayah kiri dan wilayah kanan pada selang buka yang tidak memuat titik itu sendiri, lalu syarat bahwa kedua sisi harus tersedia dan bernilai sama ditetapkan sebagai penentu keberadaan limit. Pembaca dapat menuliskan limit kiri dan limit kanan dengan notasinya, memutuskan keberadaan limit dua sisi dari keduanya, dan menangani titik ujung domain yang hanya dapat didekati dari satu arah. Titik ujung diperlakukan sebagai batas wilayah dan bukan sebagai kasus khusus limit.
 
 <details>
 <summary><strong>A. Lingkungan titik yang berlubang dan pembelahannya menjadi dua wilayah</strong></summary>
@@ -309,7 +309,7 @@
 <details>
 <summary><strong>Bab 4: Teknik pembuktian limit dan penolakannya</strong></summary>
 
-**Catatan:**
+**Catatan:** Satu klaim limit dikerjakan dari dua arah, yaitu menyusun bukti epsilon-delta dengan penaksiran berjenjang, dan menolak klaim dengan menunjukkan dua himpunan pendekatan yang menghasilkan nilai berbeda. Pembaca mampu membatasi delta lebih dulu agar faktor pengali terkendali, memilih angka pembulatan yang tidak merusak ketaksamaan akhir, serta merumuskan penolakan limit tanpa bergantung pada tabel yang terlalu jarang. Fungsi dua peubah dan perambatan galat pembulatan tidak dibahas di bab ini.
 
 <details>
 <summary><strong>A. Klaim yang didukung tabel dan kewajiban pembuktian dua arah</strong></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><strong>Bab 5: Bentuk tak tentu 0/0 dan pembatalan faktor sekutu</strong></summary>
 
-**Catatan:**
+**Catatan:** Limit pada pecahan yang pembilang dan penyebutnya sama-sama lenyap di titik tujuan dihitung lewat pembatalan faktor sekutu, rasionalisasi konjugat, dan identitas jumlah pangkat. Pembaca dapat memilih teknik penyederhanaan yang tepat untuk bentuk 0/0 yang memuat akar atau fungsi trigonometri, serta menuliskan syarat domain pada setiap hasil pembatalan. Aturan turunan tidak dipakai sebagai alat hitung di bab ini.
 
 <details>
 <summary><strong>A. Pembatalan faktor sekutu dan syarat yang wajib menyertainya</strong></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><strong>Bab 6: Teorema apit dan batas geometris</strong></summary>
 
-**Catatan:**
+**Catatan:** Sebuah fungsi dijepit di antara dua fungsi yang limitnya sudah diketahui, dan rantai ketaksamaan dari perbandingan luas pada lingkaran satuan ditelusuri sebagai sumber penjepitnya. Pembaca mampu menyusun dua penjepit yang layak, menolak usulan penjepit yang ketaksamaannya berbalik pada sebagian selang, serta memakai teorema apit pada fungsi yang berosilasi dengan amplitudo meredam. Teorema apit diterima sebagai pernyataan jadi dan penurunannya dari sifat dasar bilangan real tidak dikerjakan di sini.
 
 <details>
 <summary><strong>A. Bunyi teorema apit dan kelonggaran syaratnya pada selang berlubang</strong></summary>
@@ -615,7 +615,7 @@
 <details>
 <summary><strong>Bab 7: Limit trigonometri khusus dan syarat radian</strong></summary>
 
-**Catatan:**
+**Catatan:** Tiga limit baku pada fungsi trigonometri di titik nol diturunkan, yaitu bentuk sinus per x, kosinus, dan tangen, lengkap dengan penyesuaian argumen dan koefisiennya, serta keharusan mengukur sudut dalam radian agar ketaksamaan penjepit tetap sah. Pembaca dapat memperoleh nilai ketiganya pada argumen yang sudah disetel dan menjelaskan mengapa bentuk baku itu gagal ketika derajat yang dipakai. Identitas trigonometri tidak diturunkan di bab ini.
 
 <details>
 <summary><strong>A. Limit sinus x per x dari rantai luas dan teorema apit</strong></summary>

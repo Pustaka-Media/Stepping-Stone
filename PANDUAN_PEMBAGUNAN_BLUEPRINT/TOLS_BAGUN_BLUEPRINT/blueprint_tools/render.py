@@ -8,7 +8,7 @@ Layout ini ditetapkan Operator menggantikan layout lama yang memakai bagian
     <details>
     <summary><strong>Bab 1: judul bab</strong></summary>
 
-    **Catatan:** satu paragraf karangan Executor, diaudit Auditor
+    **Catatan:** satu paragraf yang dibangun Executor, diaudit Auditor
 
     <details>
     <summary><strong>A. judul subbab</strong></summary>

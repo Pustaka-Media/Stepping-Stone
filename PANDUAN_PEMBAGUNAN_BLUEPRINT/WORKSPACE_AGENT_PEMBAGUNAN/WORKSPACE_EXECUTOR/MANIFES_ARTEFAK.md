@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `87ba7404ff7d468de2252fe6c161f0cfdb688322`
-- Remote: `87ba7404ff7d468de2252fe6c161f0cfdb688322`
+- HEAD saat manifes dibuat: `38081ae931d30faa7bc96d64a285a6b56569744f`
+- Remote: `38081ae931d30faa7bc96d64a285a6b56569744f`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -40,9 +40,9 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `JUMLAH_BAB_36_BUKU.md` | 78 | 3518 | `4b07b866999d855887580e1cb824e6dce996dad628e0aaadfefaeb74396cece6` | ASLI |
 | `PERMINTAAN_INDEKS_BUKU_03.md` | 155 | 8158 | `5c0e4d4ab0d1fd948f6d6ec8db2bfb8d9aab7677492b273c4deb2036e6b5a22d` | ASLI |
 | `PETA_KATALOG_CALCULUS.md` | 135 | 11663 | `24f104daf4e0a93038124efdb530c3b159c80c68a51d540db001f4c680ac456e` | REKONSTRUKSI |
-| `PRATINJAU_RENDER_B03_BAB1_7.md` | 716 | 84525 | `6e2658f20ef7d229a2869eca814921fc7cccf0855f6886ddd61ce526eb36edf6` | REKONSTRUKSI |
+| `PRATINJAU_RENDER_B03_BAB1_7.md` | 716 | 87876 | `06817f545549386121554e4b8a64339d502127ceea6800a22597ffac476f1130` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md` | 10 | 498 | `27f26076463d0973a24820ef695b5fe46f2ceb6f1344e91ff1bf010973c6ba5f` | REKONSTRUKSI |
-| `README_STATUS_PEMULIHAN.md` | 1118 | 64684 | `71d252738489e2d6b73e5c21d285565967a62c83117b68502f1d0f16471e88e4` | ASLI |
+| `README_STATUS_PEMULIHAN.md` | 1225 | 71239 | `c946f2c047d83fe1414a2889cb98ff3e702cdce627cabbafe0a37155b44df219` | ASLI |
 | `SAMPEL_ACAK_RONDE3.md` | 153 | 8930 | `d105d61b7953564eb0d80c979f6bb9e9e65d47aca82de8dacbfd9e7f607057e5` | REKONSTRUKSI |
 | `aljabar_layout_lama.json` | 32869 | 2873093 | `9884b99a51419f41672e9d2e039859698d0283987f72dd17c6479b15adaf2caf` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 1635 | 154799 | `40f5d1c9d4ef721064b4bae0350a7e147288520db20ce746cb587f589d8fd85d` | REKONSTRUKSI |
@@ -52,13 +52,14 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `b03_brief_07.py` | 95 | 14139 | `cdd3f216b7765f0d399446acdcdb16fb6ee31099b5d0fdbe907cd7114283ee56` | ASLI |
 | `bangun_acuan.py` | 396 | 19393 | `8133f9ae4216ed95f4a830f0fb6fb724d2d2d83ecae0174d2356bb30db1ac897` | REKONSTRUKSI |
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
+| `bangun_catatan_bab.py` | 284 | 30028 | `2f807da56927892f95b76c8f9369d1f40ce850cce864d527044664a4a11a779e` | ASLI |
 | `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 230 | 23193 | `c19aad3e543b83bbcb401de732a91a732650ff6a068530e20b78ff40813d22f5` | ASLI |
+| `bangun_manifes.py` | 233 | 24263 | `afcfb4d1a11ba34d2257b39b7748e6222f87a14fdf442d3377199a79bf82af12` | ASLI |
 | `bangun_pratinjau.py` | 160 | 7765 | `5e33e1dd4c35f5152c64c300207a3e22abdfe48ba0fccb3e92104ad7c6bcd601` | ASLI |
 | `bangun_spec_b03.py` | 162 | 7027 | `8b402df2f22483560254d36f35612017716ebdd985d10c0879c7edc5478da952` | ASLI |
 | `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
-| `calc_b1.json` | 2183 | 283116 | `1184fd080f5a7a2125c2d13e12a1cefc5b6169af29b801d50f80d8bcac0bf0d3` | PULIH |
-| `calc_b3.json` | 1553 | 138868 | `22f422f4b62abceabbb4182f5733d8f10a59fa1890f24a7ba5514140e0b6e03c` | REKONSTRUKSI |
+| `calc_b1.json` | 2183 | 294785 | `835cfefeb05a58ca77e68d0ead7944db2a0650f58ee054b3849352b544ade2f0` | PULIH |
+| `calc_b3.json` | 1553 | 147162 | `ac9a625115928260922b54b57c1259a056e01dfa97613520f4e1832fc1f6febe` | REKONSTRUKSI |
 | `cek_field_b03.py` | 247 | 10947 | `b3507da8c4b4c175b8cfad4e9a142523abbf13ffc904769154b46ec946f59fa4` | ASLI |
 | `cek_sendiri.py` | 237 | 13056 | `5dad19d6dd082923b8b4f22f7dbe7b2b36fa50341d9c8ddfd985b8cf0fb2519d` | PULIH |
 | `daftar_tunggu_kluster1.md` | 129 | 4851 | `54d0286502e5fbefa468af6eb5bb6c7f8c5d03dc07ebebb499cdea0144d1f119` | REKONSTRUKSI |
@@ -67,7 +68,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `indeks_b03_inventaris.json` | 250 | 5098 | `7de14052068eb3ed5e548c3018111ce131affb9cf2cdf5fcdcc8f75fdb45191d` | REKONSTRUKSI |
 | `kandidat_angka_b03.json` | 221 | 4660 | `b95778a051a6400e1800186f765abab6a3f7c09981dc28e5e2a5426839361aaf` | REKONSTRUKSI |
 | `migrasi_buku01.py` | 235 | 10802 | `9655c32447535ad5384fe5af690a17a016f803dcec8ba0ba8fab3011ea802c6e` | ASLI |
-| `migrasi_spec_catatan.py` | 101 | 4012 | `c4136b234f05f5dca41f2d4605e6acddf297cbe9e2e9e9c613d3eb919049aee7` | ASLI |
+| `migrasi_spec_catatan.py` | 101 | 4016 | `57f9cae65845acc9d5893439d6d11c7e8e9fbb1e8d35193660e8f2a590ebe860` | ASLI |
 | `pasang_header_katalog.py` | 251 | 10379 | `cf9eab67665000a9b948101ad6c9505c3f5dbc76ef2fb63db14c221c02239748` | ASLI |
 | `periksa_indeks_b03.py` | 329 | 13928 | `12511defc75f649401bdf7df1a74394b95e066fcb07d9153fe1bf89ce116fc54` | ASLI |
 | `periksa_sebelum_hapus.py` | 161 | 6360 | `4ae789e549ecfa2c9163fec9bbf914a117abd53e63033d3d39541f05f9e465b5` | ASLI |
@@ -115,7 +116,7 @@ Rekaman beku inventaris Calculus.md sebelum dihapus: 136 baris, 11.663 karakter,
 
 ### `PRATINJAU_RENDER_B03_BAB1_7.md` - REKONSTRUKSI
 
-Pratinjau Buku 03 Bab 1-7, 350 field, 716 baris pada layout Operator 2026-10-16. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Catatan penjelasnya tidak lagi disesapkan di dalam berkas karena layout baru tidak menyisakan wilayah yang diabaikan parser; catatan itu kini berkas pendamping PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py.
+Pratinjau Buku 03 Bab 1-7, 350 field, 716 baris dan 87.876 byte pada layout Operator 2026-10-16, sudah memuat 7 Catatan bab yang dibangun. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Catatan penjelasnya tidak lagi disesapkan di dalam berkas karena layout baru tidak menyisakan wilayah yang diabaikan parser; catatan itu kini berkas pendamping PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py.
 
 ### `PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md` - REKONSTRUKSI
 
@@ -164,6 +165,12 @@ Menjalankan: `python3 bangun_acuan.py`
 Pembangun ANGGARAN_R1_B03.md yang menjalankan periksa_indeks_b03.py lalu menyalin tabel kuota bagian 7 apa adanya. Dibuat karena T-3 melarang kuota diingat, dan karena tabel salinan tangan terbukti basi sesudah Bab 7 ditulis.
 
 Menjalankan: `python3 bangun_anggaran_r1.py`
+
+### `bangun_catatan_bab.py` - ASLI
+
+Pembangun Catatan bab untuk Buku 01 dan Buku 03, yaitu 41 paragraf yang disimpan sebagai data di dalam skrip lalu dipasang ke spec lewat model.dump_spec, bukan ditulis tangan ke berkas target. Bahannya field fokus, capaian, dan batas milik tiap bab yang tetap tersimpan di spec. Skrip ini menguji sendiri tiap paragraf sebelum memasang: satu baris, minimal 25 karakter, tanpa fragmen terlarang, tanpa CJK, tanpa angka bertitik desimal, tanpa rujukan Bab N buku ini supaya kuota R1 tidak tergerus, tanpa rujukan lintas buku supaya jumlah INFO tidak berubah, dan unik se-berkas. Sesudah memasang, ia membuktikan isi spec di luar field catatan identik dengan sebelumnya dan menolak menulis bila ada ERROR baru. Idempoten.
+
+Menjalankan: `python3 bangun_catatan_bab.py   (dukung --dry-run; sudah dijalankan pada ronde 8)`
 
 ### `bangun_daftar_tunggu.py` - REKONSTRUKSI
 
@@ -245,7 +252,7 @@ Menjalankan: `python3 migrasi_buku01.py   (--batalkan untuk melihat tanpa menuli
 
 ### `migrasi_spec_catatan.py` - ASLI
 
-Pemindah spec JSON ke layout Operator 2026-10-16 dengan menambahkan field catatan kosong pada tiap bab dan subbab. Tidak menghapus meta buku maupun fokus, capaian, dan batas bab, dan tidak mengarang Catatan. Membuktikan isi lama utuh dengan membandingkan jumlah buku, bab, subbab, Brief terisi, META, dan field bab lama sebelum dan sesudah, lalu menolak menulis bila satu pun berubah. Keempat spec dilaporkan AMAN.
+Pemindah spec JSON ke layout Operator 2026-10-16 dengan menambahkan field catatan kosong pada tiap bab dan subbab. Tidak menghapus meta buku maupun fokus, capaian, dan batas bab, dan tidak membangun Catatan. Membuktikan isi lama utuh dengan membandingkan jumlah buku, bab, subbab, Brief terisi, META, dan field bab lama sebelum dan sesudah, lalu menolak menulis bila satu pun berubah. Keempat spec dilaporkan AMAN.
 
 Menjalankan: `python3 migrasi_spec_catatan.py   (idempoten; sudah dijalankan pada ronde 7)`
 
@@ -326,12 +333,13 @@ Menjalankan: `python3 uji_trig_b07.py`
    dipulihkan dari riwayat git commit 0f09831.
    Katalog kini seluruhnya berupa 36 berkas per-buku pada
    `Calculus/<kluster>/Blueprint Buku NN.md`, dan sejak layout Operator 2026-10-16
-   semuanya bervalidasi 0 ERROR dengan total 179 WARN dan 125 INFO. WARN Pasal 5 sudah
-   tidak ada lagi karena pasal itu dicabut; 179 WARN kini terdiri atas 35 kerangka kosong
-   dan 144 Catatan yang belum diisi pada Buku 01, yaitu 24 Catatan bab dan 120 Catatan
-   subbab.
-   Buku 01 terisi penuh 1.200 field Brief, Buku 03 berheader kanonik dengan isi menunggu
-   500 field Bab 8-17, dan 34 sisanya kerangka kosong satu baris judul.
+   semuanya bervalidasi 0 ERROR dengan total 155 WARN dan 125 INFO, dan angka itu stabil
+   lintas dua kali pengukuran. WARN Pasal 5 sudah tidak ada lagi karena pasal itu dicabut.
+   Rincian 155 WARN: 120 Catatan subbab Buku 01 yang belum diisi, dan 35 kerangka kosong
+   pada berkas yang belum punya bab. Ke-24 Catatan bab Buku 01 sudah dibangun, jadi tidak
+   lagi menyumbang WARN.
+   Buku 01 terisi penuh 1.200 field Brief dan 24 Catatan bab, Buku 03 berheader kanonik
+   dengan isi menunggu 500 field Bab 8-17, dan 34 sisanya kerangka kosong satu baris judul.
    `Aljabar.md` dilindungi Operator dari penghapusan, tetapi ikut dikonversi ke layout
    baru sesuai putusan `semua_berkas`. Isinya terbukti tidak berkurang: 24 buku, 360 bab,
    1.802 subbab, dan 18.020 field Brief sama persis seperti sebelumnya. Sha256 berubah

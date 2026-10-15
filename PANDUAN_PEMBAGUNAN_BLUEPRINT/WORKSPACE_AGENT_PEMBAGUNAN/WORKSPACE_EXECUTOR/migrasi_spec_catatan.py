@@ -8,8 +8,8 @@ jadi skrip ini menambahkannya sebagai string kosong.
 Yang TIDAK dilakukan skrip ini:
   * tidak menghapus `meta` buku maupun `fokus`/`capaian`/`batas` bab. Keduanya
     field layout lama yang tetap disimpan di spec supaya tidak ada isi yang
-    hilang, dan supaya bahan karangan Catatan masih tersedia.
-  * tidak mengarang Catatan. Catatan bab adalah karangan Executor yang diaudit
+    hilang, dan supaya bahan untuk membangun Catatan masih tersedia.
+  * tidak membangun Catatan. Catatan bab dibangun oleh Executor dan diaudit
     Auditor (Bagian 3A butir 10), dan Catatan subbab dibiarkan kosong sementara
     sesuai putusan Operator `kosong_dulu` (butir 11).
 

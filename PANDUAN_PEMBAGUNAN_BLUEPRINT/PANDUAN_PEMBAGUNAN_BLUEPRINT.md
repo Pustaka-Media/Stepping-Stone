@@ -145,10 +145,10 @@ Ketentuan turunan:
 
 8. Satu berkas memuat satu buku. Nomor buku tidak ditulis di dalam berkas; nomor itu dibaca dari nama berkas `Blueprint Buku NN.md`.
 9. Berkas warisan yang masih memuat lebih dari satu buku memakai heading tingkat-2 `## <judul buku>` untuk tiap buku dan memisahkan buku dengan `---`. Berkas semacam itu wajib dipecah menjadi berkas per-buku begitu isinya disentuh.
-10. `Catatan` bab adalah karangan Executor dan diaudit Auditor. Ia bukan salinan mekanis dari field lain, dan bukan tempelan tiga field lama.
+10. `Catatan` bab dibangun oleh Executor dan diaudit Auditor. Ia bukan salinan mekanis dari field lain, dan bukan tempelan tiga field lama.
 11. Pada saat aturan ini ditetapkan `Catatan` subbab boleh kosong sementara, karena isinya memang belum pernah ada di pola lama. Jumlah yang masih kosong wajib dilaporkan setiap ronde sampai terisi seluruhnya. Kekosongan sementara ini dicatat sebagai WARN, bukan ERROR, dan tidak boleh dipakai sebagai alasan menunda pengisian.
 12. Metadata buku yang lama, yaitu Fokus, Level, Posisi dalam seri, Prasyarat, Jalur inti dan pengayaan, Tujuan buku, Cakupan, Batas cakupan, Hasil belajar, dan Pola evaluasi, tidak dirender lagi tetapi tidak dibuang: ia tetap disimpan di spec JSON supaya tidak ada isi yang hilang.
-13. Field bab yang lama, yaitu Fokus bab, Capaian bab, dan Batas bab, juga tidak dirender lagi dan tetap tersimpan di spec sebagai bahan mengarang `Catatan`.
+13. Field bab yang lama, yaitu Fokus bab, Capaian bab, dan Batas bab, juga tidak dirender lagi dan tetap tersimpan di spec sebagai bahan membangun `Catatan`.
 14. Aturan lama Bagian 3A, yaitu keharusan satu bagian teratas bernama persis `DAFTAR JUDUL EBOOK` beserta larangan bagian teratas lain, DICABUT dan diganti dengan ketentuan ini atas Perintah Operator 2026-10-16.
 15. Pasal 5 tentang minimum 12 buku per file DICABUT pada tanggal yang sama karena bertentangan dengan butir 8. Pasal 6 tentang minimum 15 bab per buku dan Pasal 7 tentang minimum 5 subbab per bab tetap berlaku sepenuhnya.
 16. Penulisan ke berkas target tetap wajib lewat `python3 -m blueprint_tools run`. Menulis Markdown tangan ke berkas target tetap terlarang, dan melonggarkan kode validator tetap terlarang.

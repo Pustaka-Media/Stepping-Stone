@@ -986,7 +986,7 @@ Empat putusan yang diambil Operator melalui permintaan keterangan:
 | bentuk Bab dan Subbab | `tetap_toggle`, hanya dua tingkat teratas yang dibuang |
 | T-5 larangan menyentuh `validate.py` | `cabut_t5` |
 | Catatan subbab yang belum ada isinya | `kosong_dulu`, dilaporkan tiap ronde sampai terisi |
-| Catatan bab | karangan Executor, lalu diaudit Auditor |
+| Catatan bab | dibangun Executor, lalu diaudit Auditor |
 
 ### Amandemen standar
 
@@ -1108,7 +1108,7 @@ Catatan yang masih kosong dan wajib dilaporkan tiap ronde sampai terisi:
 | `Aljabar.md` (24 buku) | 360 | 1.802 | 2.162 |
 | **total** | **401** | **2.007** | **2.408** |
 
-Catatan bab Calculus, yaitu 41 paragraf, adalah karangan Executor yang harus diserahkan
+Catatan bab Calculus, yaitu 41 paragraf, dibangun oleh Executor dan harus diserahkan
 kepada Auditor. Bahannya ada dan tidak hilang: Fokus, Capaian, dan Batas bab tetap tersimpan
 di `calc_b1.json` (72 field) dan `calc_b3.json` (51 field). Catatan milik `Aljabar.md`
 bukan tugas Executor Calculus; jumlahnya 2.162 paragraf dan memerlukan perintah tersendiri.
@@ -1116,3 +1116,110 @@ bukan tugas Executor Calculus; jumlahnya 2.162 paragraf dan memerlukan perintah 
 Satu catatan kecil atas rekaman git: pesan commit `87ba740` memuat salah ketik
 "AMAND EMEN STANDAR." yang seharusnya "AMANDEMEN STANDAR.". Tidak diperbaiki karena
 memperbaikinya menuntut force push, yang terlarang tanpa perintah Operator.
+
+## Ronde 8: 41 Catatan bab dibangun, dan istilahnya diganti
+
+Operator memerintahkan dua hal: kerjakan pembangunan Catatan bab, dan jangan menyebutnya
+"mengarang", sebut "membangun".
+
+### Penggantian istilah, dan apa yang sengaja tidak diganti
+
+14 penggantian pada 7 berkas: standar (2), `model.py` (4), `render.py` (1),
+`migrasi_spec_catatan.py` (2), `bangun_catatan_bab.py` (2), README ini (2), dan
+`bangun_manifes.py` (1). Yang diganti hanya pemakaian kata itu untuk pekerjaan menyusun
+Catatan, misalnya butir 10 Bagian 3A kini berbunyi "Catatan bab dibangun oleh Executor dan
+diaudit Auditor".
+
+Yang **sengaja tidak diganti** adalah setiap pemakaian yang artinya memalsukan, karena
+mengubahnya akan merusak makna aturan. Contohnya standar baris 111 "Jangan mengarang nama
+file, jumlah buku, jumlah bab, judul, isi, commit, branch, atau status pekerjaan", baris 521
+dan 1085 tentang mengarang fakta dan data, `siapkan_target_b03.py` "tidak mengarang satu
+karakter pun", dan `bangun_spec_b03.py` "hasil karangan". Tiga berkas juga tidak disentuh
+sama sekali: `INDEKS_B03_PENETAPAN_ULANG_2.md` karena ia dokumen pengikat Auditor dengan
+blok sha sendiri, `AMAR_AUDITOR_B03_RONDE1.md` karena T-10 menuntut ia dikirim ulang
+kata demi kata, dan seluruh isi `WORKSPACE_AUDITOR` karena Pasal 39 D.3 angka 6.
+
+Satu koreksi atas catatan saya sendiri: dokumen standar berukuran **1.327 baris**, bukan
+1.328 seperti yang saya laporkan pada ronde 7. `git diff --stat` atas suntingan ronde ini
+menunjukkan 2 insert dan 2 delete, jadi suntingan saya tidak mengubah jumlah baris; angka
+lama itu memang keliru sejak awal. Struktur tetap terjaga: tag `details` 97 buka dan 97
+tutup, 55 penanda bagian, tanpa CJK.
+
+### Yang dibangun
+
+41 Catatan bab, yaitu 24 untuk Buku 01 dan 17 untuk Buku 03. Panjangnya min 405, maks 538,
+rata-rata 486 karakter, satu paragraf satu baris tiap butir. Bahannya bukan tulisan bebas:
+tiap paragraf disusun dari field `fokus`, `capaian`, dan `batas` milik bab itu sendiri, yang
+tetap tersimpan di spec walaupun tidak lagi dirender.
+
+Tiga aturan yang saya pakai dan saya kunci di dalam pembangunnya:
+
+1. **Tanpa rujukan maju maupun mundur.** Tidak satu pun Catatan memuat pola `Bab N buku ini`
+   atau `Subbab X di bab ini`. Kuota R1 tiap bab sudah hampir habis, sisa satu untuk Bab 1
+   sampai 7 Buku 03, dan menambah rujukan maju dari Catatan akan menggerusnya.
+2. **Tanpa rujukan lintas buku.** Tidak ada `Buku NN Bab M` di dalam Catatan, supaya jumlah
+   INFO berkas target tidak berubah dari baseline 125. Kepemilikan materi yang dikecualikan
+   tetap terlacak di field `batas` pada spec dan di label `Keterkaitan` pada Brief tiap subbab.
+3. **Putusan terkunci dihormati.** Bab 1 Buku 01 tidak menyebut aksioma maupun kelengkapan
+   sebagai cakupannya; Bab 10 menyebut garis bantu aljabar dan menegaskan itu bukan asimtot
+   formal; Bab 21 menyatakan asimtot tidak dibahas sama sekali; Bab 11 menyatakan uji garis
+   vertikal tidak diajarkan di situ; Bab 12 memuat syarat keabsahan pemisahan cabang; Bab 4
+   Buku 03 memakai `himpunan pendekatan` dan tidak memakai kata `barisan` maupun `lintasan`
+   sesuai A-5; Bab 1 Buku 03 memakai `memperkirakan` sesuai A-4; Bab 12 Buku 03 menyebut
+   osilasi tanpa redaman sementara Bab 6 menyebut amplitudo meredam sesuai T-9.
+
+Pembangunnya `bangun_catatan_bab.py`. Ia menguji sendiri tiap paragraf sebelum memasang,
+lalu memasang lewat `model.dump_spec`, dan sesudah itu membuktikan dua hal: spec baru
+identik dengan spec lama setelah field `catatan` dibuang dari keduanya, dan tidak ada ERROR
+baru. Bila satu saja gagal, skrip menolak menulis. Berkas target tidak pernah disentuh
+skrip ini; target ditulis oleh `python3 -m blueprint_tools run`.
+
+### Hasil
+
+```
+calc_b1.json            1184fd080f5a7a21 -> 835cfefeb05a58ca   0 ERROR, 144 -> 120 WARN, 125 INFO
+calc_b3.json            22f422f4b62abcea -> ac9a625115928260   500 ERROR, 102 -> 85 WARN, 60 INFO
+Blueprint Buku 01.md    ed57aefb3f03d05d -> 6a18031d37452209   0 ERROR, 120 WARN, 125 INFO
+36 berkas per-buku      0 ERROR, 155 WARN, 125 INFO            stabil lintas dua pengukuran
+                        sha gabungan 36 berkas: 2166e748f821c81c6bacc100
+Aljabar.md              e88bcd307274632d, tidak tersentuh       0 ERROR, 2.162 WARN, 0 INFO
+PRATINJAU_RENDER_B03    716 baris, 87.876 byte                  round-trip 350 field, 0 berbeda
+```
+
+Rincian 155 WARN: 120 Catatan subbab Buku 01 yang belum diisi dan 35 kerangka kosong.
+`Blueprint Buku 03.md` **belum dapat ditulis** karena spec-nya masih membawa 500 ERROR dari
+field Brief Bab 8 sampai 17 yang kosong, dan `run` bersifat semua-atau-tidak-sama-sekali.
+Ke-17 Catatan bab Buku 03 karena itu berada di spec dan tampak pada pratinjau untuk Bab 1
+sampai 7; seluruhnya akan ikut terender begitu 500 field itu selesai.
+
+### Pemeriksaan yang tetap tidak berubah
+
+`cek_sendiri.py calc_b1.json 1` tetap **403 temuan, 48 memblokir** dan
+`cek_sendiri.py calc_b3.json 3` tetap **500 temuan, 500 memblokir**. `cek_field_b03.py`
+tetap 1 temuan pada perkara terbuka A-6 melawan Q8i. `periksa_indeks_b03.py` BERSIH.
+`uji_trig_b07.py` BERSIH. `rehitung_b03.py` BERSIH. `daftar_tunggu_kluster1.md` **byte
+identik** pada `54d0286502e5fbef`, 130 baris, dan itu sendiri bukti bahwa Catatan bab tidak
+menambah satu pun rujukan.
+
+### Perkara terbuka yang saya serahkan ke Auditor, bukan saya putuskan sendiri
+
+`cek_sendiri.py` tidak membaca field `catatan`, jadi 41 Catatan bab yang baru ini **tidak
+tercakup** oleh pemeriksaan kelas Q8a sampai Q8k. Yang mengawasinya sekarang hanya
+`validate.py`: satu baris, minimal 25 karakter, tanpa fragmen terlarang, bukan kalimat
+templat, dan unik se-berkas. Angka `cek_sendiri` yang tidak bergeser sesudah pemasangan
+Catatan adalah bukti jangkauan itu, bukan bukti bahwa Catatan lolos Q8. Saya tidak
+mengubah `cek_sendiri.py` karena T-4 melarang melonggarkannya dan perluasan cakupannya
+adalah wewenang Auditor. Usulannya: masukkan Catatan bab ke kolam keunikan klausa Q8h.
+
+### Utang kerja sesudah ronde ini
+
+| tempat | Catatan bab | Catatan subbab | jumlah |
+| --- | --- | --- | --- |
+| Buku 01 | 0 (24 sudah dibangun) | 120 | 120 |
+| Buku 03 | 0 (17 sudah dibangun, belum terender ke target) | 85 | 85 |
+| `Aljabar.md` (24 buku) | 360 | 1.802 | 2.162 |
+| **total sisa** | **360** | **2.007** | **2.367** |
+
+Dari 2.408 Catatan yang kosong pada ronde 7, 41 sudah dibangun. Catatan subbab tetap kosong
+sesuai putusan Operator `kosong_dulu`, dan 2.162 Catatan milik `Aljabar.md` masih menunggu
+perintah tersendiri karena bukan bagian tugas Executor Calculus.

@@ -12,7 +12,7 @@ Spec JSON (ditulis agent, satu berkas per buku atau per kumpulan buku):
         {
           "number": 1,
           "title": "Lapangan dan sublapangan",
-          "catatan": "satu paragraf karangan Executor",
+          "catatan": "satu paragraf yang dibangun Executor",
           "subbab": [
             {"title": "Definisi lapangan",
              "catatan": "satu paragraf",
@@ -29,7 +29,7 @@ Jumlah bab dan jumlah subbab per bab bebas (lihat rules.py untuk minimum).
 Field layout lama masih diterima dan disimpan: `meta` pada buku, serta `fokus`,
 `capaian`, dan `batas` pada bab. Ketiganya tidak dirender lagi sejak Operator
 menetapkan layout baru 2026-10-16, tetapi tidak dibuang, supaya isi lama tetap
-ada di spec dan dapat dipakai sebagai bahan mengarang `catatan`.
+ada di spec dan dapat dipakai sebagai bahan membangun `catatan`.
 """
 
 from __future__ import annotations
@@ -63,7 +63,7 @@ class Bab:
     catatan: str = ""
     # fokus/capaian/batas adalah field layout LAMA. Tidak dirender lagi, tetapi
     # tetap diterima dan disimpan di spec supaya isi lama tidak hilang dan
-    # dapat dipakai sebagai bahan mengarang Catatan.
+    # dapat dipakai sebagai bahan membangun Catatan.
     fokus: str = ""
     capaian: str = ""
     batas: str = ""
@@ -167,7 +167,7 @@ def blueprint_to_dict(bp: Blueprint) -> dict:
         for c in b.bab:
             satu = {"number": c.number, "title": c.title, "catatan": c.catatan}
             # field layout lama dipertahankan bila masih berisi, supaya ekspor
-            # bolak-balik tidak membuang bahan karangan Catatan.
+            # bolak-balik tidak membuang bahan untuk membangun Catatan.
             for nama in ("fokus", "capaian", "batas"):
                 nilai = getattr(c, nama)
                 if nilai:
