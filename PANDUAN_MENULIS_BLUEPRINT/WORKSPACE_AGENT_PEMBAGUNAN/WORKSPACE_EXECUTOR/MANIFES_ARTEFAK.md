@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_MENULIS_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `4840e4c210631756488ca16fa8e64a2eaae7990b`
-- Remote: `4840e4c210631756488ca16fa8e64a2eaae7990b`
+- HEAD saat manifes dibuat: `9ab726f5e244b9c13fa960cad046658836c757b9`
+- Remote: `9ab726f5e244b9c13fa960cad046658836c757b9`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -39,6 +39,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `INDEKS_B03_PENETAPAN_ULANG_2.md` | 302 | 31577 | `65791e8400c78fd1a818ef0b8757f7612df4dd6f32606a34e575b7b3f8b3cf45` | ASLI |
 | `JUMLAH_BAB_36_BUKU.md` | 78 | 3518 | `4b07b866999d855887580e1cb824e6dce996dad628e0aaadfefaeb74396cece6` | ASLI |
 | `PERMINTAAN_INDEKS_BUKU_03.md` | 155 | 8158 | `5c0e4d4ab0d1fd948f6d6ec8db2bfb8d9aab7677492b273c4deb2036e6b5a22d` | ASLI |
+| `PRATINJAU_RENDER_B03_BAB1_7.md` | 711 | 95876 | `f5be86710003788a38cc2ce5e691816b155e0c5d98ffe4868b5ec6258d3bc01f` | REKONSTRUKSI |
 | `README_STATUS_PEMULIHAN.md` | 505 | 30202 | `417757dc66f32fb40fa966db8e35413ae8f502faf8a1332287a9fd966cc62372` | ASLI |
 | `SAMPEL_ACAK_RONDE3.md` | 153 | 8930 | `d105d61b7953564eb0d80c979f6bb9e9e65d47aca82de8dacbfd9e7f607057e5` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 1635 | 154799 | `40f5d1c9d4ef721064b4bae0350a7e147288520db20ce746cb587f589d8fd85d` | REKONSTRUKSI |
@@ -49,7 +50,8 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_acuan.py` | 396 | 19393 | `8133f9ae4216ed95f4a830f0fb6fb724d2d2d83ecae0174d2356bb30db1ac897` | REKONSTRUKSI |
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
 | `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 193 | 15368 | `f14ab29c2987687dbd45f2f8017420974a7e8887ecc7291c279888b0a20ccb52` | ASLI |
+| `bangun_manifes.py` | 196 | 16149 | `9ea65fa1fe514308a8d68df665fa58e6153d44558d6df440bbf608308723605f` | ASLI |
+| `bangun_pratinjau.py` | 148 | 7059 | `35f320d53a5c8b28e1d4bcc9bb8910056bf92f550bb9886bbeed1ef2e9c26d24` | ASLI |
 | `bangun_spec_b03.py` | 155 | 6407 | `2fe7ee7b72f6dd3b585471d566bfaa36366ce5f8c9715b86569cbbc18e3862d6` | ASLI |
 | `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
 | `calc_b1.json` | 2039 | 279036 | `58f83b0b0a34951069db153f874a5eabfd0e49e697ebb59b326cf27eba200157` | PULIH |
@@ -97,6 +99,10 @@ Berkas ini. Dihasilkan oleh bangun_manifes.py, jangan disunting tangan.
 ### `PERMINTAAN_INDEKS_BUKU_03.md` - ASLI
 
 Permintaan pengiriman ulang indeks kepada Auditor, disusun ronde ini.
+
+### `PRATINJAU_RENDER_B03_BAB1_7.md` - REKONSTRUKSI
+
+Pratinjau Buku 03 Bab 1-7, 350 field, 711 baris. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py.
 
 ### `README_STATUS_PEMULIHAN.md` - ASLI
 
@@ -149,6 +155,12 @@ Menjalankan: `python3 bangun_daftar_tunggu.py`
 Pembangun berkas ini. Mencatat ukuran, sha256 penuh, jumlah baris, status keaslian, dan perintah menjalankan tiap berkas. Berkas keluarannya tidak ikut didaftar karena hash sebuah berkas tidak dapat memuat hash dirinya sendiri.
 
 Menjalankan: `python3 bangun_manifes.py`
+
+### `bangun_pratinjau.py` - ASLI
+
+Perender field yang sudah ditulis menjadi Markdown memakai blueprint_tools.render, yaitu mesin yang sama dengan perintah run. Dibuat karena berkas target tidak dapat ditulis sebelum seluruh 850 field ada. Keluarannya ditaruh di folder kerja, bukan di BLUEPRINT_PRODUKSI_EBOOK/, dan diuji round-trip: hasil render diekspor balik lalu dibandingkan byte-per-byte dengan calc_b3.json.
+
+Menjalankan: `python3 bangun_pratinjau.py 7`
 
 ### `bangun_spec_b03.py` - ASLI
 

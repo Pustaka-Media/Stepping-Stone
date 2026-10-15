@@ -60,6 +60,8 @@ STATUS = {
     "uji_trig_b07.py": ("ASLI", "Penghitung ulang angka trigonometri Bab 7 langsung dari math.sin, math.cos, math.tan, dan math.pi. Menguji dua arah: nilainya dihitung lalu stringnya dicari pada field yang disebut, sehingga suntingan angka tanpa hitung ulang akan gagal. Dibuat karena rehitung_b03.py tidak menjangkau Bab 7 yang tidak memuat delta maupun epsilon."),
     "buat_sampel_acak.py": ("ASLI", "Pengambil sampel acak 10 persen field untuk spot-check Q8 Auditor yang diwajibkan laporan per ronde. Benihnya dicetak pada keluaran supaya Auditor dapat mereproduksi sampel yang sama persis."),
     "SAMPEL_ACAK_RONDE3.md": ("REKONSTRUKSI", "Sampel ronde 3: 35 field dari populasi 350, benih 20261018, tersebar di Bab 1 sampai Bab 7. Isi fieldnya disalin apa adanya, bukan diringkas."),
+    "bangun_pratinjau.py": ("ASLI", "Perender field yang sudah ditulis menjadi Markdown memakai blueprint_tools.render, yaitu mesin yang sama dengan perintah run. Dibuat karena berkas target tidak dapat ditulis sebelum seluruh 850 field ada. Keluarannya ditaruh di folder kerja, bukan di BLUEPRINT_PRODUKSI_EBOOK/, dan diuji round-trip: hasil render diekspor balik lalu dibandingkan byte-per-byte dengan calc_b3.json."),
+    "PRATINJAU_RENDER_B03_BAB1_7.md": ("REKONSTRUKSI", "Pratinjau Buku 03 Bab 1-7, 350 field, 711 baris. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py."),
 }
 
 PERINTAH = {
@@ -76,6 +78,7 @@ PERINTAH = {
     "bangun_anggaran_r1.py": "python3 bangun_anggaran_r1.py",
     "uji_trig_b07.py": "python3 uji_trig_b07.py",
     "buat_sampel_acak.py": "python3 buat_sampel_acak.py 3",
+    "bangun_pratinjau.py": "python3 bangun_pratinjau.py 7",
     "terapkan_amar_ronde2.py": "python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada commit 4840e4c)",
 }
 

@@ -503,3 +503,77 @@ Bab 8 sampai Bab 17 (500 field), tiga perkara yang menunggu putusan Auditor (A-6
 Q8i, premis T-7 atas 4B yang sudah basi, dan saksi 2E pada 2,00195), serta pekerjaan
 perkakas amar 2.2, 4.1, dan 4.2. `Calculus.md` masih belum disentuh: belum ada satu pun
 field yang ditulis ke berkas target.
+
+## Ronde 3 lanjutan: ketuntasan Bab 1-7 dan mengapa berkas target belum dapat ditulis
+
+Perintah yang diterima adalah "bangun seluruh field hingga Bab 7". Keadaan yang terukur
+lebih dulu, sebelum apa pun dikerjakan:
+
+    Bab | subbab | field terisi | field kosong | 10 label urut
+      1 |   5    |      50      |      0       | YA
+      2 |   5    |      50      |      0       | YA
+      3 |   5    |      50      |      0       | YA
+      4 |   5    |      50      |      0       | YA
+      5 |   5    |      50      |      0       | YA
+      6 |   5    |      50      |      0       | YA
+      7 |   5    |      50      |      0       | YA
+
+    BAB 1-7 : 350 terisi, 0 kosong -> LENGKAP
+    BAB 8-17: 0 terisi, 500 kosong
+    TOTAL   : 350 + 500 = 850 field
+
+Jadi seluruh field sampai Bab 7 sudah terbangun dan tidak ada yang perlu ditambah.
+
+### Kedua jalur menuju berkas target ditolak perkakas, dibuktikan dengan --dry-run
+
+`pipeline.run` (baris 81-83) menolak menulis bila spec masih memuat ERROR.
+
+1. Spec utuh 17 bab:
+
+       DITOLAK: spec memiliki 500 kesalahan. Berkas tidak ditulis.
+
+2. Spec parsial berisi Bab 1-7 saja, dibangun di `/tmp` supaya tidak masuk repo:
+
+       [ERROR] Buku 03: jumlah bab 7 di bawah minimum 15 (Pasal 6)
+       [ERROR] Buku 03 Bab 3 Subbab C Brief Asumsi dan batas: rujukan ke Bab 9 buku ini yang tidak ada
+       [ERROR] Buku 03 Bab 4 Subbab D Brief Kedalaman: rujukan ke Bab 12 buku ini yang tidak ada
+       [ERROR] Buku 03 Bab 6 Subbab B Brief Asumsi dan batas: rujukan ke Bab 12 buku ini yang tidak ada
+       [ERROR] Buku 03 Bab 7 Subbab D Brief Asumsi dan batas: rujukan ke Bab 11 buku ini yang tidak ada
+       [ERROR] Buku 03 Bab 7 Subbab E Brief Asumsi dan batas: rujukan ke Bab 9 buku ini yang tidak ada
+       DITOLAK: spec memiliki 6 kesalahan. Berkas tidak ditulis.
+
+Jalur kedua gagal karena dua sebab yang saling menguatkan: `validate.py` baris 82-83
+menegakkan `rules.MIN_BAB_PER_BUKU = 15` sebagai ERROR, dan lima rujukan maju pada Bab 3,
+4, 6, serta 7 menjadi menggantung ketika Bab 8-17 tidak ikut terbawa. Kesimpulan: berkas
+target **hanya dapat ditulis sekali, sesudah seluruh 850 field ada**. Tidak ada jalur
+"tulis sebagian dulu" pada perkakas ini.
+
+Berkas target dipastikan tidak tersentuh selama pemeriksaan itu:
+
+    Calculus.md : 2.581 baris
+    sha256      : 59218501afbb20226723191311e6904746f8efb2b792adfcb364123496e0262b
+    git status  : bersih
+
+### Yang dibangun sebagai gantinya: pratinjau yang dapat dibaca
+
+`bangun_pratinjau.py` merender Bab 1-7 memakai `blueprint_tools.render`, yaitu mesin yang
+sama dengan yang dipakai `run`, sehingga bentuk Markdownnya identik dengan yang kelak masuk
+berkas target. Keluarannya `PRATINJAU_RENDER_B03_BAB1_7.md`, 711 baris, 95.876 byte,
+disimpan di folder kerja Executor dan **bukan** di `BLUEPRINT_PRODUKSI_EBOOK/`.
+
+Dua hal yang perlu dicatat tentang pembangunnya:
+
+1. Render saja tidak membuktikan kesetiaan isi, jadi hasilnya **diekspor balik** dengan
+   `pipeline.export_books` lalu seluruh fieldnya dibandingkan byte-per-byte dengan
+   `calc_b3.json`:
+
+       Field terender : 350
+       Uji round-trip : 350 field diekspor balik, 0 berbeda
+
+2. Catatan penjelas tidak dapat ditaruh di kepala maupun di ekor berkas. `parse._HEADER_RE`
+   menuntut berkas diawali persis `# Judul` lalu `## DAFTAR JUDUL EBOOK`, dan
+   `parse_segment` menolak teks apa pun sesudah segmen buku terakhir dengan pesan "ada teks
+   yang tidak dikenali sesudah buku". Satu-satunya wilayah yang diabaikan `split_file`
+   adalah di antara keduanya, jadi hanya di situ catatan itu disesapkan. Percobaan pertama
+   yang menaruhnya di kepala gagal dengan `ParseError` dan itulah sebabnya letaknya kini
+   demikian.
