@@ -46,7 +46,7 @@ LABEL = ("Tujuan", "Cakupan", "Kedalaman", "Istilah dan definisi", "Notasi",
          "Kesalahan umum", "Keterkaitan")
 
 # Spec mana yang menjadi sumber buku nomor berapa. Ditulis tegas, lihat docstring.
-SPEC_PETA = [("calc_b1.json", (1,)), ("calc_b3.json", (3,))]
+SPEC_PETA = [("calc_b1.json", (1,)), ("calc_b2.json", (2,)), ("calc_b3.json", (3,))]
 
 
 def sha16(jalur: str) -> str:
@@ -204,6 +204,7 @@ def main() -> int:
     dibangun = kosong()   # isi yang sudah dibangun, termasuk yang belum terrender
     terrender = kosong()  # isi yang benar-benar ada pada berkas target
     ewi = {"E": 0, "W": 0, "I": 0}
+    gap_buku = []   # (nomor buku, selisih field) untuk buku yang spec-nya melebihi target
 
     for nomor, kluster, jalur in berkas:
         t = ukur_target(jalur, nomor)
@@ -215,6 +216,8 @@ def main() -> int:
             terrender[k] += t[k]
         for k in ewi:
             ewi[k] += t[k]
+        if sumber["brief"] > t["brief"]:
+            gap_buku.append((nomor, sumber["brief"] - t["brief"], s[0] if s else None))
 
     A("")
     A("## Jumlah seluruh katalog Calculus")
@@ -241,8 +244,10 @@ def main() -> int:
     selisih = dibangun["brief"] - terrender["brief"]
     if selisih:
         A(f"Selisih **{selisih} field** sudah dibangun di spec tetapi belum terrender ke")
-        A("target, seluruhnya milik Buku 03, karena `run` menolak menulis selama spec")
-        A("masih memuat ERROR dari field Bab 11 sampai 17 yang belum ditulis.")
+        for nb, n, nama_spec in gap_buku:
+            A(f"target, dan seluruhnya milik Buku {nb:02d} ({n} field pada `{nama_spec}`),")
+        A("karena `pipeline.run` bersifat semua-atau-tidak-sama-sekali: selama spec sebuah")
+        A("buku masih memuat ERROR, berkas target buku itu tidak ditulis sama sekali.")
         A("")
 
     alj = os.path.join(MATEMATIKA, "Aljabar.md")

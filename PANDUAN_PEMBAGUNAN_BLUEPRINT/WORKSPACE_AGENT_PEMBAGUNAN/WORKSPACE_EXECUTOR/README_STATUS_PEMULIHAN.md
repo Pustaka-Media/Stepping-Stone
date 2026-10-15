@@ -1331,3 +1331,138 @@ nomornya bertabrakan dengan katalog Calculus. Pemindaian otomatis akan melaporka
 Aljabar sebagai isi buku Calculus.
 
 Skrip ini hanya membaca. Tidak ada berkas target yang disentuh.
+
+## Ronde 11: Buku 03 tuntas, 205 Catatan subbab, rancangan Buku 02, dan instruksi audit enam lensa
+
+Perintah Operator ronde ini: bangun Blueprint Buku 01 sampai 03 hingga selesai secara
+menyeluruh, lalu buat instruksi audit untuk Auditor dari enam lensa dalam satu blok kode
+Markdown. Tiga putusan Operator diambil lebih dulu melalui permintaan klarifikasi: lensa
+audit `enam_arsip`, Buku 02 tetap dibangun, dan Catatan subbab `isi_semua` yang mencabut
+putusan lama `kosong_dulu`.
+
+### Buku 03 selesai
+
+Tiga berkas naskah baru melengkapi 850 field: `b03_brief_11_13.py` (150), 
+`b03_brief_14_16.py` (150), dan `b03_brief_17.py` (50). Seluruh angkanya dihitung ulang
+dengan python3 sebelum ditulis; dua tebakan tangan Eksekutor terbukti salah dan terkoreksi
+oleh hitungan, yaitu Bab 12 Subbab C di x = 1000 yang benar 3,00201501 dan Bab 11 Subbab D
+di x = 2,1 yang benar −0,23809524.
+
+Bab 17 mematuhi `BATAS` pada indeks Auditor yang menyatakan rujukan keluar bab itu hanyalah
+tautan ke Buku 02 Bab 17, sehingga kelima subbabnya memakai satu rujukan keluar itu dan
+seluruh delegasinya memakai frasa `tidak ada materi yang didelegasikan` dengan rujukan
+internal yang meninggal. Berkas `b03_brief_14_16.py` juga tidak merujuk Buku 15 dan Buku 29
+sama sekali, karena Bagian 6 angka 3 indeks melarang mengarang nomor bab keduanya.
+
+Temuan `cek_field_b03.py` sesudah 850 field: satu butir pada satu kelas, yaitu perkara lama
+B5/D Q8i (A-6 melawan Q8i) yang menunggu putusan Auditor. 1331 klausul Buku 03 unik
+terhadap 2249 klausul Buku 01. Sepuluh field sempat gagal Q8b karena hanya memakai tanda
+`<` dan `>` yang tidak termasuk RELASI pemeriksa; seluruhnya diperbaiki dengan relasi yang
+dikenali, dan tidak ada pemeriksa yang dilonggarkan.
+
+### 205 Catatan subbab
+
+`bangun_catatan_subbab.py` membangun 120 Catatan subbab Buku 01 dan 85 Catatan subbab Buku
+03 dari label `Tujuan` dan `Cakupan` tiap subbab, dengan tiga pola kalimat bergilir dan dua
+keluarga pola karena seluruh `Tujuan` Buku 01 diawali kata "Pembaca" sedangkan seluruh
+`Tujuan` Buku 03 diawali kata kerja. Label `Kedalaman` sengaja tidak dipakai sebagai bahan:
+survei atas kedua spec menemukan tujuh subbab yang `Kedalaman`-nya memuat rujukan, dan bila
+tersalin ke Catatan akan menambah INFO, menggerus kuota R1, atau menjadi ERROR karena
+merujuk dirinya sendiri.
+
+Catatan yang dihasilkan tidak memuat rujukan apa pun, sehingga kuota R1 dan jumlah INFO
+kedua buku tidak berubah: Buku 01 tetap 125 INFO dan Buku 03 tetap 153 INFO, keduanya
+0 ERROR dan WARN Catatan turun dari 120 serta 85 menjadi nol. Keunikan diuji sekaligus atas
+205 paragraf lintas kedua spec, sebab `validate.py` menguji kolam Catatan subbab atas
+seluruh isi satu berkas dan `gabung_13.json` memuat kedua buku.
+
+### Berkas target
+
+`Blueprint Buku 01.md` menjadi 2450 baris dan 293194 byte dengan sha256 `dcee2d7e1f15ae9f`,
+naik dari 251102 byte karena 120 Catatan subbab terisi; jumlah barisnya tidak berubah sebab
+baris `**Catatan:**` kosong sudah ada sejak layout Operator dipasang.
+`Blueprint Buku 03.md` menjadi 1736 baris dan 263664 byte dengan sha256 `da9370936f0bdfa2`,
+naik dari kerangka dua baris 25 byte. Kedua berkas 0 ERROR dan 0 WARN, dan sha256 keduanya
+stabil lintas dua perintah `run` berturut-turut.
+
+### Buku 02 dirancang dan mulai dibangun
+
+`INDEKS_B02_RANCANGAN_EKSEKUTOR.md` memuat 22 bab dan 110 subbab dengan penanda
+MENUNGGU PENGESAHAN AUDITOR. Ini menyimpang dari standar baris 821 yang menetapkan Operator
+sebagai penentu judul buku, dan penyimpangan dilakukan atas perintah tegas Operator serta
+dinyatakan terbuka pada Bagian 1 berkas itu. Delapan bab terkunci oleh rujukan yang sudah
+ada di `calc_b1.json` dan `calc_b3.json`, yaitu Bab 1, 2, 3, 5, 6, 12, 13, dan 17; Bab 17
+adalah kunci terkuat karena `BATAS` Bab 17 Buku 03 menyatakan rujukan keluar bab itu
+hanyalah tautan ke Buku 02 Bab 17 untuk pembacaan grafik osilasi.
+
+Perkakas baru: `bangun_spec_b02.py` menulis `calc_b2.json` (sha blok indeks
+`2590c6e27e14a03eba4e667d33eb5a5a1960e60a992cf51010aaebd36cc886e4`), `cek_field_b02.py`
+menguji keunikan terhadap Buku 01 DAN Buku 03 sekaligus, dan `suntik_b02.py` membangun
+`gabung_123.json` untuk uji lintas tiga buku. `cek_field_b03.py` tidak disunting sama
+sekali; ambang dan regex-nya disalin ke berkas baru.
+
+Naskah pertama `b02_brief_01_03.py` mengisi 150 field Bab 1 sampai 3 dan lolos
+`cek_field_b02.py` tanpa temuan: 252 klausul unik terhadap 3705 klausul pembanding.
+Sisa 950 field Bab 4 sampai 22 belum ditulis, sehingga `calc_b2.json` memuat 950 ERROR
+dan berkas target Buku 02 belum dapat ditulis. `gabung_123.json` memberi 950 ERROR,
+132 WARN, dan 127 INFO; tidak ada satu pun ERROR duplikasi kalimat Brief maupun ERROR
+keunikan Catatan, yang berarti ketiga buku sejauh ini tidak saling menyalin.
+
+Dua cacat yang dibuat Eksekutor sendiri pada naskah itu ditemukan dan diperbaiki sebelum
+penyuntikan: sisa catatan draf pada field 1D label `Notasi`, dan kebocoran dua karakter CJK
+pada field 2C label `Cakupan`.
+
+### Instruksi audit enam lensa
+
+`INSTRUKSI_AUDIT_6_LENSA_B01_B02_B03.md` berisi tepat satu blok kode Markdown berlabel
+markdown sesuai Pasal 27 dan Bagian 9 huruf A, tanpa paragraf penjelasan di luar blok,
+407 baris sesudah tiga koreksi atas angka yang terukur. Enam lensanya: kebenaran materi, Q8 a sampai k, R1 sampai R4
+dan Q12, angka dan keterlacakan S-3, keunikan dan anti duplikasi, serta kesetiaan indeks dan
+struktur. Selisih dengan lima lensa pada standar baris 823 dilaporkan dan Operator memilih
+enam. Definisi Q12 tidak ada di standar; sumber satu-satunya di repo adalah
+`AMAR_AUDITOR_B03_RONDE1.md` baris 3.5, dan instruksi menyebut sumber itu apa adanya
+daripada mengarang definisi.
+
+Instruksi itu juga menyerahkan kepada Auditor tiga celah cakupan yang tidak ditutup sendiri
+oleh Eksekutor: Q8g tidak memiliki penegak mesin di berkas mana pun, `cek_sendiri.py` tidak
+membaca field `catatan` sehingga Q8 tidak mengaudit satu pun Catatan, dan Q8f tidak memiliki
+penegak untuk Buku 01.
+
+### Kewajiban A-2 dan pengukuran ulang
+
+`bangun_acuan.py` lalu `rehitung_b03.py` dijalankan sesudah Bab 11 sampai 17 masuk. Kejadian
+angka naik dari 1664 menjadi 2408, nilai berbeda dari 182 menjadi 228, dan
+`angka_acuan_b03.md` dari 2054 menjadi 2987 baris. Sepuluh ruas yang dapat diuji pengekstrak
+lolos seluruhnya dan nol meleset, tetapi cakupannya turun secara relatif dari 10 per 1664
+menjadi 10 per 2408 yaitu 0,4 persen. Angka ini dilaporkan apa adanya sesuai Bagian 6.3 dan
+dimasukkan ke instruksi audit sebagai perkara yang harus diputuskan Auditor, sebab amar
+baris 4.1 menuntut setiap token bilangan pada field `Contoh penerapan` dapat dihitung ulang
+dan tuntutan itu belum terpenuhi.
+
+`ukur_status_katalog.py` diperluas dengan `calc_b2.json` pada `SPEC_PETA`, dan kalimat
+penjelas selisih field yang tadinya menyebut Buku 03 secara keras kini dihitung dari data
+per buku. Keluarannya: sudah dibangun 63 bab, 315 subbab, 2200 dari 3150 field, 41 Catatan
+bab, dan 205 Catatan subbab; benar-benar terrender 41 bab, 205 subbab, 2050 dari 2050 field,
+41 Catatan bab, dan 205 Catatan subbab; validasi 36 berkas target 0 ERROR, 34 WARN, 278 INFO.
+
+`bangun_manifes.py` ternyata hanya mendaftar 54 berkas padahal folder memuat 66, dan baris
+keluarannya menyebut angka 66 sebagai "berkas terdaftar" sehingga menyesatkan. Kedua hal itu
+diperbaiki: dua belas berkas ronde ini mendapat entri status dan perintah, dan keluaran
+skrip kini membandingkan jumlah entri dengan jumlah berkas di folder serta memperingatkan
+berkas yang belum terdaftar. Manifes menjadi 468 baris dan 66 entri untuk 66 berkas.
+
+`daftar_tunggu_kluster1.md` dibangun ulang dan tetap 130 baris dengan sha256
+`54d0286502e5fbef`, identik byte demi byte dengan baseline ronde 9. Identik adalah hasil
+yang benar, bukan tanda skripnya macet: daftar itu memang hanya memuat temuan Buku 01 dari
+`cek_sendiri.py`, Brief Buku 01 tidak berubah pada ronde ini, dan `cek_sendiri.py` tidak
+membaca field `catatan` sehingga 205 Catatan subbab baru tidak mempengaruhinya.
+
+### Pemulihan re-clone keenam
+
+Di tengah ronde terjadi re-clone keenam: `.git/shallow` muncul, HEAD mundur ke `c04d78b`,
+dan `git status` melaporkan 459 perubahan palsu termasuk `Aljabar.md` yang tampak
+termodifikasi. Seluruh berkas pekerjaan ronde ini diverifikasi masih utuh di pohon kerja
+termasuk sha256 kedua berkas target, lalu riwayat dipulihkan dengan `git fetch --unshallow`
+diikuti `git reset --mixed faf9a0c`. `reset --hard` tidak dipakai karena akan memusnahkan
+pekerjaan yang belum di-commit. Sesudah pemulihan hanya 15 perubahan nyata yang tersisa dan
+tidak ada force-push.

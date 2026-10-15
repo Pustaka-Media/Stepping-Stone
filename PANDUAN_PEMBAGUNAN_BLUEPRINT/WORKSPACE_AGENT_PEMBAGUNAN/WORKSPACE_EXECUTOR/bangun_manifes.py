@@ -72,6 +72,18 @@ STATUS = {
     "aljabar_layout_lama.json": ("REKONSTRUKSI", "Cadangan isi Aljabar.md yang diekspor SEBELUM perkakas diubah ke layout Operator 2026-10-16, karena sesudah refactor ekspor setia dari berkas berlayout lama tidak mungkin lagi. Isinya 24 buku, 360 bab, 1.802 subbab, 18.020 field Brief, 240 label META, dan 1.080 field bab lama dalam 2.873.093 byte. Inilah satu-satunya tempat field Fokus bab, Capaian bab, Batas bab, dan META milik Aljabar masih lengkap, jadi berkas ini tidak boleh dihapus. Sudah dimigrasi menambah field catatan kosong oleh migrasi_spec_catatan.py."),
     "ukur_status_katalog.py": ("ASLI", "Pengukur status field seluruh Blueprint Buku di folder Calculus plus Aljabar.md, dibangun pada ronde 10 atas permintaan Operator. Melaporkan dua sumber secara terpisah dan tidak mencampurnya, yaitu berkas target yang dilihat pembaca katalog dan spec yang menjadi sumber kebenaran bagi perintah run, sebab sebuah buku dapat sudah dibangun di spec tetapi belum terrender ke target selama run masih menolak karena ERROR. Mengukur judul, bab, subbab, field Brief terisi, Catatan bab dan subbab terisi, hasil validasi, jumlah baris, dan sha256 tiap berkas. Pemetaan spec ke nomor buku ditulis tegas dan bukan dipindai otomatis, karena aljabar_layout_lama.json memuat buku bernomor 1 sampai 24 milik Aljabar.md yang nomornya bertabrakan dengan katalog Calculus. Hanya membaca, tidak menulis berkas target."),
     "STATUS_FIELD_KATALOG_CALCULUS.md": ("REKONSTRUKSI", "Keluaran ukur_status_katalog.py: tabel 36 berkas per-buku beserta status field masing-masing, dua blok jumlah yang dipisah antara yang sudah dibangun dan yang benar-benar ada pada berkas target, serta baris Aljabar.md dan keterangan bahwa Calculus.md sudah dihapus. Jangan disunting tangan; bangkitkan ulang dengan python3 ukur_status_katalog.py."),
+    "b03_brief_11_13.py": ("BERSUMBER", "Naskah Brief Buku 03 Bab 11 sampai 13, 150 field. Judul bab dan subbab disalin dari blok indeks Auditor yang sha256-nya terverifikasi, seluruh angkanya dihitung ulang dengan python3 sebelum ditulis, dan memakai nol rujukan maju."),
+    "b03_brief_14_16.py": ("BERSUMBER", "Naskah Brief Buku 03 Bab 14 sampai 16, 150 field. Tidak merujuk Buku 15 dan Buku 29 karena nomor bab keduanya belum diterbitkan dan Bagian 6 angka 3 indeks melarang mengarang nomor."),
+    "b03_brief_17.py": ("BERSUMBER", "Naskah Brief Buku 03 Bab 17, 50 field bab sintesis. Kelima subbab memakai Buku 02 Bab 17 sebagai satu-satunya rujukan keluar, mematuhi BATAS Bab 17 pada indeks Auditor."),
+    "INDEKS_B02_RANCANGAN_EKSEKUTOR.md": ("ASLI", "Rancangan indeks Buku 02, 22 bab dan 110 subbab, dengan penanda MENUNGGU PENGESAHAN AUDITOR. Menyimpang dari standar baris 821 atas perintah tegas Operator ronde 11; delapan bab terkunci oleh rujukan yang sudah ada di calc_b1.json dan calc_b3.json."),
+    "bangun_spec_b02.py": ("ASLI", "Pembangun calc_b2.json dari blok indeks Buku 02. Menolak menulis bila penanda pengesahan tertunda hilang, jumlah bab bukan 22, label META atau Brief tidak persis sepuluh, ada baris indeks di bawah 60 karakter, atau ada judul Subbab E yang tidak diawali Kasus batas."),
+    "calc_b2.json": ("REKONSTRUKSI", "Spec Buku 02 hasil bangun_spec_b02.py lalu disuntik b02_brief_01_03.py. Bab 1 sampai 3 terisi 150 field, Bab 4 sampai 22 masih kosong sehingga spec memuat 950 ERROR dan berkas targetnya belum dapat ditulis."),
+    "b02_brief_01_03.py": ("BERSUMBER", "Naskah Brief Buku 02 Bab 1 sampai 3, 150 field. Subbab 1D dan 1E hanya menggarap ciri visual kurva dan mendelegasikan uji garis vertikal ke Buku 01 Bab 12 karena uji itu bukan milik buku ini."),
+    "cek_field_b02.py": ("ASLI", "Penegak mutu tingkat field Buku 02. Ambang dan regex disalin apa adanya dari cek_field_b03.py yang tidak disunting sama sekali, dengan dua beda: sumbernya b02_brief_*.py dan kolam pembanding keunikannya Buku 01 DAN Buku 03 sekaligus."),
+    "suntik_b02.py": ("ASLI", "Penyuntik naskah b02_brief_*.py ke calc_b2.json dan pembangun gabung_123.json. Pengaman PENDING_INDEKS diganti penuntutan penanda MENUNGGU PENGESAHAN AUDITOR pada berkas indeks Buku 02."),
+    "gabung_123.json": ("REKONSTRUKSI", "Spec gabungan Buku 01, 02, dan 03 hasil suntik_b02.py. Dipakai untuk menguji duplikasi kalimat Brief serta keunikan Catatan bab dan Catatan subbab lintas tiga buku sekaligus, karena validate.py mengujinya atas seluruh isi satu berkas."),
+    "bangun_catatan_subbab.py": ("ASLI", "Pembangun 205 Catatan subbab, 120 milik Buku 01 dan 85 milik Buku 03, dari label Tujuan dan Cakupan tiap subbab dengan tiga pola kalimat bergilir. Label Kedalaman sengaja tidak dipakai karena pada tujuh subbab memuat rujukan. Pengamannya: isi lama utuh di luar field catatan, ERROR tidak bertambah, INFO tidak berubah, dan WARN Catatan subbab kosong menjadi nol."),
+    "INSTRUKSI_AUDIT_6_LENSA_B01_B02_B03.md": ("ASLI", "Instruksi audit untuk Auditor atas ketiga Blueprint, tepat satu blok kode Markdown berlabel markdown sesuai Pasal 27 dan Bagian 9 huruf A, tanpa paragraf penjelasan di luar blok. Enam lensa atas putusan Operator ronde 11."),
     "bangun_catatan_bab.py": ("ASLI", "Pembangun Catatan bab untuk Buku 01 dan Buku 03, yaitu 41 paragraf yang disimpan sebagai data di dalam skrip lalu dipasang ke spec lewat model.dump_spec, bukan ditulis tangan ke berkas target. Bahannya field fokus, capaian, dan batas milik tiap bab yang tetap tersimpan di spec. Skrip ini menguji sendiri tiap paragraf sebelum memasang: satu baris, minimal 25 karakter, tanpa fragmen terlarang, tanpa CJK, tanpa angka bertitik desimal, tanpa rujukan Bab N buku ini supaya kuota R1 tidak tergerus, tanpa rujukan lintas buku supaya jumlah INFO tidak berubah, dan unik se-berkas. Sesudah memasang, ia membuktikan isi spec di luar field catatan identik dengan sebelumnya dan menolak menulis bila ada ERROR baru. Idempoten."),
     "migrasi_spec_catatan.py": ("ASLI", "Pemindah spec JSON ke layout Operator 2026-10-16 dengan menambahkan field catatan kosong pada tiap bab dan subbab. Tidak menghapus meta buku maupun fokus, capaian, dan batas bab, dan tidak membangun Catatan. Membuktikan isi lama utuh dengan membandingkan jumlah buku, bab, subbab, Brief terisi, META, dan field bab lama sebelum dan sesudah, lalu menolak menulis bila satu pun berubah. Keempat spec dilaporkan AMAN."),
     "PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md": ("REKONSTRUKSI", "Berkas pendamping pratinjau, berisi keterangan bahwa pratinjau bukan berkas target dan dibangun oleh bangun_pratinjau.py. Dipisahkan karena layout Operator 2026-10-16 tidak lagi menyisakan wilayah yang diabaikan parser, sehingga catatan tidak dapat disesapkan di dalam berkas pratinjau tanpa merusak uji round-trip."),
@@ -105,6 +117,10 @@ PERINTAH = {
     "periksa_sebelum_hapus.py": "python3 periksa_sebelum_hapus.py   (kini mencetak TIDAK ADA; sumbernya sudah dihapus)",
     "rekam_peta_katalog.py": "python3 rekam_peta_katalog.py   (kini mencetak TIDAK ADA; sumbernya sudah dihapus)",
     "pasang_header_katalog.py": "python3 pasang_header_katalog.py   (--dry-run melihat tanpa menulis; --batalkan mengembalikan ke rintisan satu baris)",
+    "bangun_spec_b02.py": "python3 bangun_spec_b02.py   (menulis calc_b2.json; menolak bila penanda MENUNGGU PENGESAHAN AUDITOR hilang)",
+    "cek_field_b02.py": "python3 cek_field_b02.py   (sudah dijalankan ronde 11: 15 subbab, 150 field, BERSIH)",
+    "suntik_b02.py": "python3 suntik_b02.py   (menyuntik calc_b2.json lalu membangun ulang gabung_123.json)",
+    "bangun_catatan_subbab.py": "python3 bangun_catatan_subbab.py   (dukung --dry-run dan --contoh N; sudah dijalankan ronde 11 dan menulis calc_b1.json serta calc_b3.json)",
 }
 
 
@@ -233,7 +249,15 @@ def main():
     A("pernah diajukan dan sudah dijawab Auditor.")
     A("")
     open(KELUAR, "w", encoding="utf-8").write("\n".join(out))
-    print(f"MANIFES_ARTEFAK.md ditulis: {len(out)} baris, {len(berkas)} berkas terdaftar")
+    terdaftar = set(STATUS)
+    belum = sorted(set(berkas) - terdaftar)
+    print(f"MANIFES_ARTEFAK.md ditulis: {len(out)} baris, "
+          f"{len(terdaftar)} entri status, {len(berkas)} berkas di folder")
+    if belum:
+        print(f"PERINGATAN: {len(belum)} berkas di folder belum punya entri status: "
+              + ", ".join(belum[:8]) + (" ..." if len(belum) > 8 else ""))
+    else:
+        print("Setiap berkas di folder memiliki entri status.")
     print(f"HEAD: {repo['head'][:12]} | pohon kerja: {repo['bersih']}")
 
 

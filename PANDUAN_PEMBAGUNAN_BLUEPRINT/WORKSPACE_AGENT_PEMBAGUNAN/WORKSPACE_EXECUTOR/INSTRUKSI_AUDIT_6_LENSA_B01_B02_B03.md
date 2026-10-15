@@ -37,10 +37,19 @@ Ketiga berkas target, semuanya di
 | Buku | Berkas | Bab | Subbab | Field Brief | Catatan bab | Catatan subbab |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | `Blueprint Buku 01.md` | 24 | 120 | 1200 dari 1200 | 24 | 120 |
-| 02 | `Blueprint Buku 02.md` | 22 | 110 | lihat butir 4 | 22 | 110 |
+| 02 | `Blueprint Buku 02.md` | 0 | 0 | 150 dari 1100 | 0 | 0 |
 | 03 | `Blueprint Buku 03.md` | 17 | 85 | 850 dari 850 | 17 | 85 |
 
-ANGKA DI ATAS ADILAH KLAIM EKSEKUTOR, BUKAN KEBENARAN. Jangan memakainya sebagai dasar
+BARIS BUKU 02 WAJIB DIBACA DENGAN TELITI. Strukturnya sudah ada di `calc_b2.json` sebagai
+22 bab dan 110 subbab dengan 1100 slot field, tetapi baru Bab 1 sampai Bab 3 yang terisi
+yaitu 150 field. Karena `pipeline.run` bersifat semua-atau-tidak-sama-sekali, berkas target
+`Blueprint Buku 02.md` MASIH berupa kerangka satu baris judul dan belum memuat isi apa pun.
+Catatan bab dan Catatan subbab Buku 02 belum dibangun, sebab `bangun_catatan_subbab.py`
+mengambil bahannya dari label `Tujuan` dan `Cakupan` yang untuk 95 subbab masih kosong. Jadi
+pada ronde ini isi Buku 02 belum dapat diaudit; yang dapat diaudit baru struktur
+rancangannya pada Lensa 6 dan 150 field Bab 1 sampai 3 pada Lensa 1 sampai 5.
+
+ANGKA DI ATAS ADALAH KLAIM EKSEKUTOR, BUKAN KEBENARAN. Jangan memakainya sebagai dasar
 temuan. Bangkitkan ulang angkanya dari berkas dengan perintah ini dan audit angka hasil
 perintah, bukan angka di surat ini:
 
@@ -203,9 +212,16 @@ a. Setiap nilai numerik di field `Contoh penerapan` dan `Persamaan atau metode` 
 
    A-2: JANGAN PERNAH menyunting `angka_acuan_b03.md` dengan tangan. Berkas itu hasil
    ekstraksi. Bila ada angka yang salah, perbaiki field sumbernya lalu bangkitkan ulang.
-   Laporkan baris cakupan apa adanya. Cakapan lama 10 dari 1664 kejadian adalah RENDAH
-   dan sudah dilaporkan; sesudah Bab 11 sampai 17 masuk, cakupan wajib diukur ulang dan
-   angkanya dilaporkan, bukan diperkirakan.
+   Laporkan baris cakupan apa adanya. Cakupan lama 10 dari 1664 kejadian adalah RENDAH dan
+   sudah dilaporkan. Pengukuran ulang sesudah Bab 11 sampai 17 masuk, dijalankan 2026-10-16,
+   memberi hasil yang lebih buruk secara relatif: kejadian angka naik dari 1664 menjadi
+   2408, nilai berbeda naik dari 182 menjadi 228, dan `angka_acuan_b03.md` tumbuh dari 2054
+   menjadi 2987 baris, tetapi ruas yang dapat diuji pengekstrak tetap 10 sehingga cakupannya
+   turun dari 10 per 1664 menjadi 10 per 2408, yaitu 0,4 persen. Kesepuluh ruas itu lolos
+   seluruhnya dan nol meleset. Amar baris 4.1 menuntut setiap token bilangan pada field
+   `Contoh penerapan` dapat dihitung ulang, dan tuntutan itu BELUM terpenuhi. Putuskan
+   apakah pengekstrak `bangun_acuan.py` yang harus diperluas atau tuntutan amar baris 4.1
+   yang harus ditarik.
 b. Amar baris 4.1 menuntut aturan mekanis: setiap token bilangan di field
    `Contoh penerapan` Bab 1 sampai 6 wajib muncul di `rehitung_b03.py`. Amar baris 4.2
    mengizinkan pembulatan hanya bila selisih mentah ikut dilaporkan dan lebih kecil dari
