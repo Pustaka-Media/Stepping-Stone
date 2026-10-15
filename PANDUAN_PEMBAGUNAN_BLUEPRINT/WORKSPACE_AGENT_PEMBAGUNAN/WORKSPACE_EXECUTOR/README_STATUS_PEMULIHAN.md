@@ -969,3 +969,150 @@ Mulai ronde ini laporan Executor di chat tidak lagi memuat isi berkas yang sudah
 di repository. Yang disebut adalah path lengkap, branch, commit, dan lokasi di dalam berkas,
 beserta perintah yang membangkitkan ulang angkanya. Rincian pengukuran ronde ini karenanya
 ada di berkas ini dan di `MANIFES_ARTEFAK.md`, bukan di chat.
+
+## Ronde 7: layout Blueprint diganti total atas perintah Operator
+
+Operator menyatakan struktur yang berjalan salah dan menetapkan pola baru untuk seluruh
+Blueprint: judul buku di bagian atas, langsung Bab 1 dengan satu paragraf Catatan di
+bawahnya, langsung Subbab dengan satu paragraf Catatan di bawahnya, lalu Brief. Kutipan
+perintahnya: "Sesederhana itu Broo, nggak usah panjang sekali. Kalo Bertentangan dengan
+Panduan, Hapus Aturan lama & ganti dengan aturan baru ini."
+
+Empat putusan yang diambil Operator melalui permintaan keterangan:
+
+| perkara | putusan |
+| --- | --- |
+| cakupan layout | `semua_berkas`, satu layout untuk seluruh repo |
+| bentuk Bab dan Subbab | `tetap_toggle`, hanya dua tingkat teratas yang dibuang |
+| T-5 larangan menyentuh `validate.py` | `cabut_t5` |
+| Catatan subbab yang belum ada isinya | `kosong_dulu`, dilaporkan tiap ronde sampai terisi |
+| Catatan bab | karangan Executor, lalu diaudit Auditor |
+
+### Amandemen standar
+
+Bagian 3A ditulis ulang menjadi 16 butir: 7 butir pola wajib berurutan dari atas ke bawah
+dan 9 butir ketentuan turunan. Aturan lama tentang satu bagian teratas bernama persis
+`DAFTAR JUDUL EBOOK` DICABUT pada butir 14. Pasal 5 tentang minimum 12 buku per file
+DICABUT pada butir 15 dan sekaligus ditandai di tempatnya sendiri supaya pembaca yang
+masuk dari pasal itu langsung tahu statusnya; Pasal 6 dan Pasal 7 dinyatakan tetap berlaku
+penuh. Butir 12 dan 13 mengunci kewajiban menyimpan metadata buku serta Fokus, Capaian,
+dan Batas bab di spec walaupun tidak dirender lagi, supaya tidak ada isi yang hilang.
+
+Keseimbangan struktur dokumen dijaga dan diukur: tag `details` 97 buka dan 97 tutup,
+penanda bagian `<summary><strong>` tetap 55, tanpa CJK, 1.328 baris. Pada percobaan
+pertama hitungan tag mentah sempat 100 berbanding 97; sesudah ditelusuri sebabnya adalah
+sebutan `<details>` di dalam prosa butir 3 dan 5, bukan struktur yang rusak. Sebutan
+harfiah itu tetap saya ganti dengan rumusan kata, karena menggelembungkan hitungan
+penanda bagian dari 55 menjadi 57 dan dapat menyesatkan alat bantu.
+
+### Perkakas
+
+Tujuh berkas perkakas diubah. `render.py` ditulis ulang: `render_header` kini hanya
+`# judul`, `render_book` tidak lagi membungkus buku maupun merender META, ditambah
+`render_bab` dan fungsi `catatan`, dan `render_file` memilih layout satu buku atau multi
+buku. `parse.py` ditulis ulang untuk layout baru dan menerima nomor buku dari pemanggil,
+karena berkas satu buku tidak menuliskan nomornya di dalam berkas. `model.py` menambah
+`Bab.catatan` dan `Subbab.catatan`, dan dengan sengaja mempertahankan `meta` serta
+`fokus`, `capaian`, `batas` sebagai field warisan yang tidak dirender. `rules.py`
+menghapus `DAFTAR_HEADING`, `META_REQUIRED`, dan `MIN_BUKU_PER_FILE`. `validate.py`
+mencabut pemeriksaan META dan Pasal 5 lalu memeriksa Catatan bab dan Catatan subbab serta
+keunikannya. `pipeline.py` mengganti `splice_book` dengan lebur lalu render ulang dan
+membaca nomor buku dari nama berkas. `__main__.py` meneruskan nomor dari nama berkas ke
+validate dan memakai `render_file` untuk perintah render.
+
+Satu putusan yang saya ambil sendiri dan saya laporkan di sini: berkas yang baru berheader
+kini terbaca parser sebagai buku berisi 0 bab, sehingga kena ERROR Pasal 6 minimum 15 bab.
+Pada layout lama berkas semacam itu tidak terparse dan hanya menghasilkan WARN. Pasal 6
+TIDAK saya longgarkan; yang saya bedakan adalah keadaannya. Buku dengan 0 bab dilaporkan
+sebagai WARN "masih kerangka kosong, belum ada bab; Pasal 6 belum dapat diterapkan",
+sedangkan buku dengan 1 sampai 14 bab tetap ERROR seperti semula.
+
+### Insiden: re-clone kelima, dan mengapa pemulihan kali ini berbeda
+
+Sandbox di-re-clone lagi di tengah ronde, HEAD terlempar ke `c04d78b` dan `.git/shallow`
+muncul kembali, sementara **seluruh refactor ronde ini belum di-commit**. Prosedur
+pemulihan lama, yaitu `reset --hard` ke commit remote, kali ini akan MEMUSNAHKAN pekerjaan
+itu. Pemulihannya karena itu `fetch --unshallow` lalu `reset` **MIXED** ke `5727779`, yang
+memindahkan HEAD tanpa menyentuh pohon kerja. Sesudahnya selisih pohon kerja terhadap
+`5727779` tepat tujuh berkas perkakas, satu dokumen standar, dan satu spec cadangan, jadi
+tidak ada yang hilang dan tidak ada yang menyusup. Sesudah itu refactor segera di-commit
+dan di-push sebagai checkpoint `87ba740` sebelum langkah apa pun yang menulis ulang spec,
+sesuai Pasal 39 D.3 angka 3.
+
+### Cadangan dan migrasi
+
+`Aljabar.md` diekspor ke `aljabar_layout_lama.json` SEBELUM perkakas diubah, karena
+sesudah refactor ekspor setia dari berkas berlayout lama tidak mungkin lagi. Itulah
+satu-satunya tempat field Fokus bab, Capaian bab, Batas bab, dan META milik Aljabar masih
+lengkap: 24 buku, 360 bab, 1.802 subbab, 18.020 Brief, 240 META, 1.080 field bab lama.
+
+`migrasi_spec_catatan.py` menambahkan field `catatan` kosong pada keempat spec dan
+membuktikan isi lama utuh dengan membandingkan enam besaran sebelum dan sesudah. Seluruh
+spec AMAN. Sha256 berubah karena skemanya berubah:
+
+| spec | sha256 lama | sha256 baru |
+| --- | --- | --- |
+| `calc_b1.json` | `58f83b0b0a349510...` | `1184fd080f5a7a21...` |
+| `calc_b3.json` | `7829d565d7402adf...` | `22f422f4b62abcea...` |
+| `gabung_13.json` | `99e35ceb4d97ba8c...` | `1264744e6bd13dd2...` |
+| `aljabar_layout_lama.json` | `de22a0ef2e5d3c41...` | `9884b99a51419f41...` |
+
+### Hasil render ulang
+
+```
+Aljabar.md            0 ERROR, 2.162 WARN, 0 INFO    e97f80693588113e -> e88bcd307274632d
+                      24 buku, 360 bab, 1.802 subbab, 18.020 Brief: SAMA PERSIS
+Blueprint Buku 01.md  0 ERROR,   144 WARN, 125 INFO  d6e2219e9682a748 -> ed57aefb3f03d05d
+                      24 bab, 120 subbab, 1.200 Brief; 125 INFO rujukan tetap utuh
+36 berkas per-buku    0 ERROR,   179 WARN, 125 INFO  (35 kerangka kosong + 144 Catatan Buku 01)
+Blueprint Buku 03.md  header kanonik baru, 2 baris 25 byte, c32d3dfb -> ad31f21de301e14f
+```
+
+### Baseline yang GUGUR dan tidak boleh dipakai lagi
+
+`Aljabar.md` sebagai baseline emas 0 ERROR 0 WARN 0 INFO **gugur**; kini 0 ERROR 2.162
+WARN karena Catatan kosong. WARN Pasal 5 hilang seluruhnya karena pasalnya dicabut.
+Sha256 `calc_b3.json` `7829d565...` dan `gabung_13.json` `99e35ceb...` tidak berlaku lagi.
+Ukuran pratinjau 711 baris dan 95.944 byte tidak berlaku; kini 716 baris dan 84.525 byte
+karena Fokus, Capaian, dan Batas bab tidak dirender lagi. Sha256 Buku 01 `d6e2219e...` dan
+Buku 03 `c32d3dfb...` juga tidak berlaku.
+
+### Pemeriksaan yang TIDAK berubah
+
+`cek_sendiri.py calc_b3.json 3` tetap **500 temuan, 500 memblokir** dan
+`cek_sendiri.py calc_b1.json 1` tetap **403 temuan, 48 memblokir**, persis seperti baseline
+lama, karena keduanya membaca Brief dari JSON dan field warisan sengaja dipertahankan.
+`cek_field_b03.py` tetap 1 temuan pada perkara terbuka A-6 melawan Q8i.
+`periksa_indeks_b03.py` BERSIH. `uji_trig_b07.py` 29 angka dan 14 identitas BERSIH.
+`rehitung_b03.py` 10 dari 1.327 BERSIH. `daftar_tunggu_kluster1.md` byte identik pada
+`54d0286502e5fbef`, 130 baris. `bangun_pratinjau.py 7` round-trip 350 field 0 berbeda.
+
+Tiga skrip workspace perlu disesuaikan dan sudah diperbaiki: `pasang_header_katalog.py`
+(uji kanonik kini berarti baris pertama `# judul` tanpa heading tingkat-2, dan menerima dua
+bentuk lama yang keduanya hanya header), `siapkan_target_b03.py` (uji SUDAH SIAP yang sama,
+dan meneruskan nomor buku 3 ke `check_file_text`), serta `bangun_pratinjau.py` (memakai
+`render_file`, dan catatan penjelasnya dipindah ke berkas pendamping
+`PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md` karena layout baru tidak menyisakan wilayah yang
+diabaikan parser). Satu galat saya sendiri pada ronde ini: `pasang_header_katalog.py`
+sempat menolak 35 berkas karena saya menguji keanggotaan bilangan pada himpunan berisi
+himpunan, `{1}` dan `{1, 2}`, sehingga `2 not in BENTUK_LAMA` selalu benar.
+
+### Utang kerja yang tercipta, dengan jumlah persis
+
+Catatan yang masih kosong dan wajib dilaporkan tiap ronde sampai terisi:
+
+| tempat | Catatan bab | Catatan subbab | jumlah |
+| --- | --- | --- | --- |
+| Buku 01 | 24 | 120 | 144 |
+| Buku 03 | 17 | 85 | 102 |
+| `Aljabar.md` (24 buku) | 360 | 1.802 | 2.162 |
+| **total** | **401** | **2.007** | **2.408** |
+
+Catatan bab Calculus, yaitu 41 paragraf, adalah karangan Executor yang harus diserahkan
+kepada Auditor. Bahannya ada dan tidak hilang: Fokus, Capaian, dan Batas bab tetap tersimpan
+di `calc_b1.json` (72 field) dan `calc_b3.json` (51 field). Catatan milik `Aljabar.md`
+bukan tugas Executor Calculus; jumlahnya 2.162 paragraf dan memerlukan perintah tersendiri.
+
+Satu catatan kecil atas rekaman git: pesan commit `87ba740` memuat salah ketik
+"AMAND EMEN STANDAR." yang seharusnya "AMANDEMEN STANDAR.". Tidak diperbaiki karena
+memperbaikinya menuntut force push, yang terlarang tanpa perintah Operator.

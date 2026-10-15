@@ -1,49 +1,14 @@
 # Limit dan Kekontinuan
 
-## DAFTAR JUDUL EBOOK
-
-> PRATINJAU HASIL RENDER - BUKAN BERKAS TARGET.
-> Dibangun oleh `bangun_pratinjau.py` dari `calc_b3.json` memakai mesin render
-> `blueprint_tools` yang sama dengan perintah `run`. Memuat Buku 03 Bab 1 sampai
-> Bab 7, yaitu 350 field dari 350 field terisi seluruh buku.
-> Berkas target `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/01. Fondasi dan Kalkulus Diferensial/Blueprint Buku 03.md` belum boleh
-> ditulis sebelum seluruh 850 field ada; buktinya pada docstring pembangun ini.
-> Jangan disunting tangan; jalankan ulang `python3 bangun_pratinjau.py 7`.
-
-<details>
-<summary><strong>Buku 03: Limit dan Kekontinuan</strong></summary>
-
-**Fokus:** Keberadaan dan nilai limit fungsi real satu peubah: gagasan pendekatan terukur, definisi epsilon-delta dan urutan kuantornya, limit satu sisi beserta syarat keterbatasannya, teknik pembuktian dan penolakan, bentuk tak tentu 0/0, teorema apit dan sumber geometrisnya, teorema nilai antara dan nilai ekstrem, kekontinuan titik demi titik dan kekontinuan seragam, perilaku tak hingga dua arah, serta kasus batas yang menolak setiap generalisasi yang terlalu luas.
-
-**Level:** Dasar hingga menengah
-
-**Posisi dalam seri:** Kluster 1: Fondasi dan Kalkulus Diferensial, Buku 03 dari 36. Menjadi pintu masuk kalkulus diferensial bagi Buku 04 sampai Buku 08 dan prasyarat langsung bagi seluruh buku integral pada Kluster 2.
-
-**Prasyarat:** Seluruh bab Buku 01, yaitu sistem bilangan real dan notasi interval, pertidaksamaan dan nilai mutlak, faktorisasi serta pecahan rasional, konsep pemetaan dan domain alami, trigonometri radian dan identitas kerja, fungsi sepotong dan tangga, serta hasil bagi beda hingga; ditambah kemampuan membaca grafik fungsi yang dibangun di Buku 02.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 17 merupakan jalur inti tanpa bab pengayaan terpisah. Subbab E setiap bab menggarap kasus batas yang ditentukan khusus untuk bab itu (lihat daftar subbab E pada Bagian 3), bukan peran generik yang seragam. Bab 17 adalah bab sintesis yang tidak menambah konsep baru dan dilarang menjadi katalog ulang.
-
-**Tujuan buku:** Menjadikan pembaca mampu memutuskan sendiri apakah sebuah limit ada, membuktikannya dengan epsilon-delta atau menolaknya melalui dua wilayah pendekatan, dan menyatakan setiap kesimpulan beserta syarat keberlakuannya tanpa bergantung pada pembacaan tabel atau gambar.
-
-**Cakupan:** Gagasan limit dari kemiringan sekan dan pemisahan nilai di titik dari nilai di sekitarnya, definisi epsilon-delta dengan urutan kuantor dan pencarian delta, limit satu sisi dan titik ujung domain, teknik pembuktian dan penolakan klaim, bentuk tak tentu 0/0 lewat pembatalan faktor dan rasionalisasi, teorema apit dengan rantai luas lingkaran satuan, limit trigonometri khusus dan syarat radian, teorema nilai antara dan keberadaan akar, klasifikasi kekontinuan dan diskontinuitas, hukum aljabar limit dan komposisi, limit tak hingga dan limit di tak hingga, kekontinuan hasil operasi dan fungsi elementer, kriteria kemonotonan, bentuk berulang dan bersarang, teorema nilai ekstrem dan kekontinuan seragam, serta satu bab sintesis. Daftar kelompok konsep wajib buku ini: (1) pengertian limit sebagai pendekatan terukur; (2) definisi epsilon-delta dan urutan kuantornya; (3) limit satu sisi dan syarat keterbatasan limit; (4) teknik pembuktian limit dan penolakannya; (5) bentuk tak tentu 0/0 dan pembatalan faktor sekutu; (6) teorema apit dan batas geometris; (7) limit trigonometri khusus dan syarat radian; (8) teorema nilai antara dan keberadaan akar; (9) kekontinuan satu titik dan klasifikasi diskontinuitas; (10) diskontinuitas loncat, fungsi sepotong, dan nilai mutlak; (11) hukum aljabar limit dan limit komposisi; (12) perilaku tak hingga dua arah; (13) kekontinuan hasil operasi dan fungsi elementer; (14) kriteria keberadaan limit melalui kemonotonan; (15) bentuk berulang, bersarang, dan rekursif; (16) teorema nilai ekstrem dan kekontinuan seragam; (17) sintesis dan penilaian klaim.
-
-**Batas cakupan:** Tidak dibahas di buku ini karena tuntas di tempat lain: turunan dan seluruh aturan diferensiasi di Buku 04 dan Buku 07; penerapan turunan pada ekstrem dan optimasi di Buku 05; penentuan asimtot sebagai objek penggambaran kurva di Buku 06 Bab 6 sampai Bab 8; aproksimasi linear dan teorema nilai rata-rata di Buku 08; integral dan teorema dasar kalkulus di Buku 09 dan Buku 10; limit serta kekontinuan fungsi dua peubah di Buku 15; teori kekonvergenan barisan dan uji deret di Buku 26 dan Buku 27; deret pangkat dan deret Taylor di Buku 28; perambatan galat dan metode numerik di Buku 29; aksioma lapangan, konstruksi bilangan real, dan sifat kelengkapan di Buku 35 Bab 1 sampai Bab 3; pembuktian menyeluruh identitas trigonometri di berkas Trigonometri Buku 04 sampai Buku 07; serta pembacaan grafik dan tafsir visualnya di Buku 02. Dibahas di buku ini sampai tuntas: definisi epsilon-delta dan cara menyusun delta, syarat dua sisi, alat penolakan klaim limit, penghitungan bentuk tak tentu 0/0 beserta syarat domainnya, penggunaan teorema apit dan sumber geometrisnya, kekontinuan satu titik dan penggolongan kecacatan kurva, penularan kekontinuan melalui operasi aljabar dan komposisi, kriteria kemonotonan, bentuk berulang dan bersarang, teorema nilai antara, teorema nilai ekstrem, serta kekontinuan seragam beserta batas penerapannya.
-
-**Hasil belajar:** Pembaca mampu menuliskan definisi epsilon-delta sebagai urutan kuantor dan membuktikan limit fungsi linear dan kuadratik; menemukan delta sebagai fungsi epsilon dengan pembatasan awal yang sah; memutuskan keberadaan limit dua sisi dari kedua limit satu sisi; menghitung bentuk tak tentu 0/0 melalui pembatalan faktor sekutu, rasionalisasi konjugat, identitas jumlah pangkat, dan bentuk baku trigonometri sambil menuliskan syarat domain; menyusun serta menguji dua fungsi penjepit pada teorema apit; memakai teorema nilai antara untuk memastikan dan memperkecil letak akar; menggolongkan diskontinuitas terhapuskan, loncat, dan tak hingga pada rumus maupun kurva; menerapkan hukum aljabar limit beserta syarat keberlakuannya; menyatakan limit tak hingga dan limit di tak hingga dengan tanda yang benar pada tiap sisi; menurunkan kekontinuan fungsi elementer dari fungsi-fungsi penyusunnya; memakai kemonotonan sebagai jaminan keberadaan limit satu sisi; menangani bentuk berulang dan bersarang melalui titik tetap dan selang yang mengecil; menerapkan teorema nilai ekstrem; membedakan kekontinuan titik demi titik dari kekontinuan seragam; serta menolak klaim limit dengan argumen yang dapat dipertanggungjawabkan.
-
-**Pola evaluasi:** Soal pembuktian epsilon-delta pada fungsi linear dan kuadratik dengan penilaian atas ketepatan pembatasan delta; penentuan keberadaan limit satu sisi dan dua sisi pada fungsi sepotong; perhitungan bentuk tak tentu dengan kewajiban menuliskan syarat domain hasil pembatalan; penolakan klaim limit melalui dua wilayah pendekatan; penyusunan dan pengujian penjepit pada teorema apit; pemisahan letak akar melalui tabel tanda pada ujung subselang; penggolongan jenis diskontinuitas pada kurva dan pada rumus; penerapan hukum aljabar limit pada bentuk yang belum dapat dibagi langsung; penulisan limit tak hingga beserta tanda pada tiap sisi; uji keberlakuan teorema nilai ekstrem dan kekontinuan seragam pada selang yang disediakan; serta satu tugas sintesis berupa audit atas sembilan klaim limit yang keliru.
-
 <details>
 <summary><strong>Bab 1: Pengertian limit sebagai pendekatan terukur</strong></summary>
 
-**Fokus bab:** Kemiringan sekan, tabel nilai dari dua arah, dan pembacaan kecenderungan nilai fungsi di sekitar sebuah titik sebagai jalan masuk gagasan limit sebelum notasi epsilon-delta dipakai.
-
-**Capaian bab:** Pembaca dapat menuliskan dugaan limit sebuah fungsi di satu titik beserta alasan numeriknya, memisahkan nilai fungsi di titik dari nilai yang didekati di sekitarnya, dan menjelaskan mengapa limit tetap ada pada titik yang tidak termasuk domain.
-
-**Batas bab:** Tanpa definisi epsilon-delta dan tanpa urutan kuantor; ketelitian gagasan pendekatan ini didefinisikan pada Bab 2 buku ini, sedangkan penulisan domain alami sebuah bentuk aljabar menjadi milik Buku 01 Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kemiringan sekan sebagai sumber angka gagasan limit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menumbuhkan gagasan limit dari kebutuhan mengukur kemiringan garis singgung kurva y = x² di titik (2; 4) ketika garis sekan diputar mendekati titik singgung itu
@@ -62,6 +27,8 @@
 <details>
 <summary><strong>B. Nilai fungsi di titik dan nilai yang didekati di sekitar titik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan tiga keadaan yang sering tercampur, yaitu nilai f(a), nilai yang didekati f(x) ketika x menuju a, dan ada tidaknya hubungan wajib antara keduanya
 - **Cakupan:** Evaluasi tepat di titik, evaluasi di titik sekitar dari dua arah, dan kesimpulan bahwa keberadaan limit tidak menuntut fungsi terdefinisi di titik tersebut
@@ -78,6 +45,8 @@
 
 <details>
 <summary><strong>C. Dugaan limit dari tabel dua arah dan dari bacaan kurva</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Melatih pembacaan kecenderungan nilai fungsi dari tabel angka dua arah dan dari bentuk kurva, lalu menuliskan dugaan limit beserta alasan numerik yang mendukungnya
@@ -96,6 +65,8 @@
 <details>
 <summary><strong>D. Fungsi tanpa nilai di titik dan syarat domain hasil penyederhanaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ketiadaan nilai fungsi di satu titik tidak menghalangi keberadaan limit, sekaligus melatih penulisan syarat domain setiap kali sebuah bentuk disederhanakan
 - **Cakupan:** Bentuk pecahan dengan faktor sekutu, pembatalan faktor yang menuntut syarat tambahan, dan penulisan ulang fungsi sederhana beserta domain barunya
@@ -112,6 +83,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: dua fungsi berbeda rumus dengan limit yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji pemahaman bahwa limit hanya merekam perilaku sekitar titik dengan membandingkan dua fungsi yang berbeda rumus dan berbeda nilai di titik tetapi berbagi limit yang sama
@@ -132,14 +105,12 @@
 <details>
 <summary><strong>Bab 2: Definisi epsilon-delta dan urutan kuantornya</strong></summary>
 
-**Fokus bab:** Pembacaan kalimat limit formal sebagai urutan pilihan, yaitu epsilon diajukan lebih dulu, delta menjadi jawabannya, dan delta tidak boleh bergantung pada peubah masukan.
-
-**Capaian bab:** Pembaca dapat menerjemahkan pertidaksamaan bernilai mutlak menjadi selang buka dan pita nilai, menemukan rumus delta untuk fungsi linear dan kuadratik, serta menulis bukti yang berlaku untuk setiap epsilon sekaligus.
-
-**Batas bab:** Konstruksi bilangan real dan sifat kelengkapannya tidak diulang di sini karena tuntas di: Buku 35 Bab 1, sedangkan penolakan limit melalui dua wilayah pendekatan didefinisikan pada Bab 4 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Urutan kuantor dan larangan delta bergantung pada x</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membongkar kalimat definisi limit menjadi urutan kuantornya agar pembaca tahu mana yang dipilih lebih dulu dan mana yang tidak boleh bergantung pada pilihan tersebut
@@ -158,6 +129,8 @@
 <details>
 <summary><strong>B. Lingkungan dan pita nilai sebagai terjemahan geometris nilai mutlak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengubah pertidaksamaan bersimbol nilai mutlak menjadi lingkungan berbentuk selang buka di sekitar titik, agar batas delta dapat dibaca langsung sebagai lebar selang
 - **Cakupan:** Bentuk |x − a| < δ sebagai selang buka pada sumbu masukan, bentuk |f(x) − L| < ε sebagai pita pada sumbu nilai, dan penerjemahan dua arah antara simbol dan selang
@@ -174,6 +147,8 @@
 
 <details>
 <summary><strong>C. Delta sebagai fungsi epsilon pada dua keluarga fungsi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Melatih pencarian delta sebagai fungsi dari epsilon untuk dua keluarga fungsi, yaitu fungsi linear yang langsung terpecahkan dan fungsi kuadratik yang menuntut pembatasan awal
@@ -192,6 +167,8 @@
 <details>
 <summary><strong>D. Menyusun bukti yang berlaku untuk setiap epsilon</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun alur pembuktian yang berlaku untuk setiap epsilon sekaligus dan bukan memeriksa beberapa epsilon tertentu saja, sehingga klaim limit memiliki dasar yang umum
 - **Cakupan:** Strategi kerja mundur dari kesimpulan ke syarat, pemilihan delta dalam bentuk rumus, dan penulisan pembuktian sebagai paragraf deduktif yang runtut
@@ -208,6 +185,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: epsilon tunggal yang membuktikan terlalu sedikit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperlihatkan bahwa keberhasilan pada satu epsilon tidak membuktikan apa pun, memakai fungsi yang lolos pada epsilon longgar tetapi gagal pada epsilon yang ketat
@@ -228,14 +207,12 @@
 <details>
 <summary><strong>Bab 3: Limit satu sisi dan syarat keterbatasan limit</strong></summary>
 
-**Fokus bab:** Pemisahan pendekatan menjadi wilayah kiri dan wilayah kanan pada selang buka yang tidak memuat titik itu sendiri, beserta syarat bahwa kedua sisi harus tersedia dan bernilai sama.
-
-**Capaian bab:** Pembaca dapat menuliskan limit kiri dan limit kanan dengan notasinya, memutuskan keberadaan limit dua sisi dari keduanya, dan menangani titik ujung domain yang hanya dapat didekati dari satu arah.
-
-**Batas bab:** Titik ujung domain diperlakukan sebagai batas wilayah, bukan sebagai kasus khusus limit; penggolongan kecacatan kurva di sebuah titik didefinisikan pada Bab 9 buku ini, dan notasi fungsi bertingkat menjadi milik Buku 01 Bab 18.
+**Catatan:**
 
 <details>
 <summary><strong>A. Lingkungan titik yang berlubang dan pembelahannya menjadi dua wilayah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menegaskan bahwa pendekatan ke satu titik berlangsung di dalam selang buka yang tidak memuat titik itu sendiri, terpisah menjadi wilayah kiri dan wilayah kanan
@@ -254,6 +231,8 @@
 <details>
 <summary><strong>B. Definisi limit kiri dan limit kanan beserta notasinya</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memberikan definisi limit kiri dan limit kanan sebagai pembatasan definisi epsilon-delta pada satu wilayah saja, beserta notasi superskrip yang membedakannya
 - **Cakupan:** Bentuk x → a⁻ dan x → a⁺, syarat delta yang hanya berlaku pada satu sisi, serta contoh fungsi yang kedua sisinya ada tetapi berbeda nilainya
@@ -270,6 +249,8 @@
 
 <details>
 <summary><strong>C. Syarat kesamaan dua sisi bagi keberadaan limit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menetapkan bahwa limit dua sisi ada tepat ketika limit kiri dan limit kanan keduanya ada dan bernilai sama, lalu memakai syarat itu untuk menolak sebuah klaim limit
@@ -288,6 +269,8 @@
 <details>
 <summary><strong>D. Titik ujung domain yang hanya memiliki satu arah pendekatan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menangani titik yang hanya dapat didekati dari satu arah karena domain alami fungsi berhenti di sana, sehingga hanya satu limit satu sisi yang bermakna di titik itu
 - **Cakupan:** Domain alami dari akar dan logaritma, pendekatan dari arah yang tersedia, dan penarikan kesimpulan limit pada titik batas domain tanpa menuntut sisi yang tidak ada
@@ -304,6 +287,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: dua aturan yang bertemu di titik percabangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan syarat dua sisi pada fungsi yang aturannya berganti tepat di titik percabangan, sehingga pembaca terbiasa memisahkan wilayah sebelum memutuskan limitnya
@@ -324,14 +309,12 @@
 <details>
 <summary><strong>Bab 4: Teknik pembuktian limit dan penolakannya</strong></summary>
 
-**Fokus bab:** Dua arah kerja pada satu klaim limit, yaitu menyusun bukti epsilon-delta dengan penaksiran berjenjang, dan menolak klaim dengan menunjukkan dua himpunan pendekatan yang menghasilkan nilai berbeda.
-
-**Capaian bab:** Pembaca dapat membatasi delta lebih dulu agar faktor pengalnya terkendali, memilih angka pembulatan yang tidak merusak ketaksamaan akhir, dan merumuskan penolakan limit tanpa bergantung pada tabel yang terlalu jarang.
-
-**Batas bab:** Fungsi dua peubah dan perambatan galat pembulatan tidak dibahas di sini karena tuntas di: Buku 15 pada limit fungsi dua peubah serta Buku 29 pada galat numerik, sedangkan perilaku tak hingga yang menguji masukan ekstrem didefinisikan pada Bab 12 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Klaim yang didukung tabel dan kewajiban pembuktian dua arah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menegaskan bahwa sebuah klaim limit baru sah bila dibuktikan dari definisi dan bukan hanya didukung tabel, sehingga kewajiban berjalan dua arah antara dugaan dan bukti
@@ -350,6 +333,8 @@
 <details>
 <summary><strong>B. Penaksiran berjenjang dengan pembatasan delta lebih dulu</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun urutan penaksiran yang tidak melingkar, yaitu membatasi delta lebih dulu agar koefisiennya terkendali baru kemudian menyesuaikan sisanya dengan epsilon
 - **Cakupan:** Pembatasan awal pada delta, penaksiran faktor yang bergantung pada x, dan pemilihan angka pembulatan yang tidak merusak ketaksamaan akhir
@@ -366,6 +351,8 @@
 
 <details>
 <summary><strong>C. Penolakan limit melalui dua himpunan pendekatan bernilai berbeda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memakai dua himpunan pendekatan argumen yang sama-sama menuju satu titik tetapi memberi nilai fungsi berbeda sebagai alat penolak klaim limit yang paling langsung
@@ -384,6 +371,8 @@
 <details>
 <summary><strong>D. Pengujian dugaan pada masukan yang ekstrem</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membiasakan pengujian dugaan limit pada nilai masukan yang ekstrem, baik yang membesar tanpa batas maupun yang mengecil tanpa batas, sebelum sebuah klaim diajukan
 - **Cakupan:** Pemilihan masukan ekstrem pada dua arah, pembacaan kecenderungan nilainya, dan pengenalan tanda bahwa yang terjadi bukanlah limit berhingga
@@ -400,6 +389,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi Dirichlet pemisah rasional dan irasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperlihatkan sebuah fungsi yang limitnya ada tepat di satu titik dan tidak ada di titik lain manapun, sehingga pembaca tidak mengira limit selalu tersedia di sebagian besar titik
@@ -420,14 +411,12 @@
 <details>
 <summary><strong>Bab 5: Bentuk tak tentu 0/0 dan pembatalan faktor sekutu</strong></summary>
 
-**Fokus bab:** Perhitungan limit pada pecahan yang pembilang dan penyebutnya sama-sama lenyap di titik tujuan, lewat pembatalan faktor sekutu, rasionalisasi konjugat, dan identitas jumlah pangkat.
-
-**Capaian bab:** Pembaca dapat memilih teknik penyederhanaan yang tepat untuk bentuk 0/0 yang memuat akar atau fungsi trigonometri, dan menuliskan syarat domain pada setiap hasil pembatalan.
-
-**Batas bab:** Aturan turunan sebagai alat hitung tidak dipakai di sini karena tuntas di: Buku 04, sedangkan aljabar pembatalan faktor dan pola selisih serta jumlah pangkat yang menjadi bahan bakunya tuntas di Buku 01 Bab 7 dan Buku 01 Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pembatalan faktor sekutu dan syarat yang wajib menyertainya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung limit bentuk 0/0 dengan membatalkan faktor sekutu sambil menegaskan bahwa fungsi hasil pembatalan tidak identik dengan fungsi asalnya
@@ -446,6 +435,8 @@
 <details>
 <summary><strong>B. Rasionalisasi konjugat pada selisih akar kuadrat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghilangkan bentuk tak tentu yang memuat selisih akar kuadrat dengan mengalikan konjugat, sehingga pembilangnya menjadi polinomial yang dapat difaktorkan
 - **Cakupan:** Perkalian konjugat pada pembilang atau penyebut, penyederhanaan selisih kuadrat, dan pembatalan faktor yang muncul setelah rasionalisasi
@@ -462,6 +453,8 @@
 
 <details>
 <summary><strong>C. Faktor sekawan pangkat tiga dan identitas jumlah pangkat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperluas teknik rasionalisasi ke selisih akar pangkat tiga memakai identitas jumlah pangkat, sehingga bentuk 0/0 yang memuat akar kubik tetap dapat dihitung
@@ -480,6 +473,8 @@
 <details>
 <summary><strong>D. Bentuk 0/0 trigonometri tanpa aturan turunan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali bentuk 0/0 yang memuat fungsi trigonometri lalu mengubahnya menjadi kombinasi dua limit baku, sehingga nilainya dapat dihitung tanpa aturan turunan
 - **Cakupan:** Pengenalan bentuk 0/0 trigonometri, penyesuaian koefisien argumen, dan pemakaian identitas sudut rangkap untuk menurunkan pangkatnya
@@ -496,6 +491,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembatalan faktor yang menyingkirkan dua titik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa sebuah pecahan dapat kehilangan lebih dari satu titik domain ketika faktor sekutu dibatalkan, sehingga syarat domain harus diperiksa titik demi titik
@@ -516,14 +513,12 @@
 <details>
 <summary><strong>Bab 6: Teorema apit dan batas geometris</strong></summary>
 
-**Fokus bab:** Penjepitan sebuah fungsi di antara dua fungsi yang limitnya sudah diketahui, beserta rantai ketaksamaan dari perbandingan luas pada lingkaran satuan yang menjadi sumber penjepitnya.
-
-**Capaian bab:** Pembaca dapat menyusun dua penjepit yang layak, menolak usulan penjepit yang ketaksamaannya berbalik pada sebagian selang, dan memakai teorema apit pada fungsi yang berosilasi dengan amplitudo meredam.
-
-**Batas bab:** Teorema apit tidak dibuktikan dari sifat kelengkapan di sini dan pembuktiannya tuntas di: Buku 35 Bab 1, sedangkan limit trigonometri khusus yang menjadi pemakai pertama rantai ini didefinisikan pada Bab 7 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bunyi teorema apit dan kelonggaran syaratnya pada selang berlubang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema apit beserta syarat ketaksamaannya dan menegaskan bahwa ketaksamaan itu cukup berlaku pada suatu selang sekitar titik, bukan di mana-mana
@@ -542,6 +537,8 @@
 <details>
 <summary><strong>B. Memilih dua fungsi penjepit yang limitnya sudah diketahui</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Melatih pemilihan dua fungsi penjepit yang limitnya sudah diketahui lebih dulu, karena teorema apit hanya bekerja bila kedua ujungnya menuju bilangan yang sama
 - **Cakupan:** Sumber penjepit dari keterbatasan fungsi trigonometri, penjepit berbentuk polinomial, dan pemeriksaan bahwa kedua limit ujungnya benar-benar sama
@@ -558,6 +555,8 @@
 
 <details>
 <summary><strong>C. Rantai luas pada lingkaran satuan sebagai sumber ketaksamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan rantai ketaksamaan dari perbandingan luas pada lingkaran satuan, karena pola inilah yang menjadi sumber penjepit bagi banyak limit trigonometri
@@ -576,6 +575,8 @@
 <details>
 <summary><strong>D. Penolakan usulan penjepit dengan mencari tempat ketaksamaan berbalik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Melatih penolakan sebuah usulan penjepit dengan menemukan bagian selang tempat ketaksamaannya berbalik, karena penjepit yang cacat menghasilkan kesimpulan yang cacat
 - **Cakupan:** Pengujian arah ketaksamaan pada x positif dan x negatif, pemakaian sifat ganjil sinus, dan penulisan alasan penolakan secara ringkas
@@ -592,6 +593,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: osilasi teredam pada x sin(1/x)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan teorema apit pada fungsi yang berosilasi tanpa henti tetapi amplitudonya teredam oleh faktor yang menuju nol, sehingga limitnya tetap ada
@@ -612,14 +615,12 @@
 <details>
 <summary><strong>Bab 7: Limit trigonometri khusus dan syarat radian</strong></summary>
 
-**Fokus bab:** Tiga limit baku pada fungsi trigonometri di titik nol, penyesuaian argumen dan koefisien, serta keharusan mengukur sudut dalam radian agar ketaksamaan penjepit tetap sah.
-
-**Capaian bab:** Pembaca dapat menurunkan nilai limit bentuk sinus per x, kosinus, dan tangen pada argumen yang sudah disetel, serta menjelaskan mengapa bentuk baku itu gagal ketika derajat dipakai.
-
-**Batas bab:** Identitas trigonometri tidak diturunkan di sini karena pembuktiannya tuntas di: berkas Trigonometri Buku 04 sampai Buku 07, dan penjepit geometris yang memayunginya disediakan oleh Bab 6 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Limit sinus x per x dari rantai luas dan teorema apit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan nilai limit sinus x per x di titik nol dengan memasang rantai luas ke dalam teorema apit, sekaligus menegaskan bahwa kesimpulannya berupa limit dua sisi karena fungsinya genap
@@ -638,6 +639,8 @@
 <details>
 <summary><strong>B. Limit kosinus dan bentuk selisih satu kurang kosinus</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menetapkan nilai limit kosinus di titik nol lalu menurunkan dua bentuk selisih satu kurang kosinus yang sering tampil sebagai pembilang, yaitu yang dibagi x dan yang dibagi x kuadrat
 - **Cakupan:** Limit kosinus dari ujung kiri penjepit, pengubahan selisih menjadi kuadrat sinus sudut paruh, pembagian dengan x dan dengan x kuadrat, serta orde kecilnya selisih itu terhadap x
@@ -654,6 +657,8 @@
 
 <details>
 <summary><strong>C. Limit tangen dan batas tempatnya terdefinisi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan nilai limit tangen x per x di titik nol dari dua bentuk yang sudah ada, sekaligus menandai tempat fungsi tangen tidak terdefinisi agar bentuk itu tidak dipakai di luar wilayahnya
@@ -672,6 +677,8 @@
 <details>
 <summary><strong>D. Penyesuaian argumen dan koefisien pada ketiga bentuk baku</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Melatih penyetelan argumen dan koefisien agar sebuah bentuk yang tampak berbeda dapat dikembalikan ke salah satu dari tiga bentuk baku, termasuk mengenali kegagalannya ketika sudut diukur dalam derajat
 - **Cakupan:** Penggantian peubah pada argumen berkelipatan, penyesuaian koefisien pembilang dan penyebut, penerapan pada ketiga bentuk baku, dan perbandingan hasilnya ketika satuan derajat yang dipakai
@@ -689,6 +696,8 @@
 <details>
 <summary><strong>E. Kasus batas: fungsi sinc dan nilai yang harus didefinisikan ulang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menelaah fungsi sinc yang tidak memiliki nilai di titik nol walaupun limitnya ada, lalu menetapkan nilai pengganti yang menutup lubang pada kurva fungsi itu
 - **Cakupan:** Bentuk tak tentu pada fungsi sinc, nilai limit yang menjadi calon pengganti, galat antara nilai fungsi dan nilai pengganti itu, serta letak nol-nol fungsi sinc yang lain
@@ -704,8 +713,4 @@
 </details>
 
 </details>
-
-</details>
-
----
 

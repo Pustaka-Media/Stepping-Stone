@@ -73,7 +73,7 @@ def main():
         return 2
     sys.path.insert(0, TOOLS)
     from blueprint_tools.model import load_spec
-    from blueprint_tools.render import render_header, render_book
+    from blueprint_tools.render import render_file
     from blueprint_tools import pipeline
 
     spec = json.load(open(SPEC, encoding="utf-8"))
@@ -96,30 +96,32 @@ def main():
         json.dump(spec, open(spec_sementara, "w", encoding="utf-8"), ensure_ascii=False)
         bp = load_spec(spec_sementara)
 
-        # Catatan penjelas DISESAPKAN di antara header berkas dan segmen buku pertama.
-        # parse._HEADER_RE menuntut berkas diawali persis '# Judul\n\n## DAFTAR JUDUL
-        # EBOOK\n\n', dan parse_segment menolak teks apa pun SESUDAH segmen buku terakhir
-        # ("ada teks yang tidak dikenali sesudah buku"). Satu-satunya wilayah yang
-        # diabaikan split_file adalah di antara keduanya, jadi hanya di situ catatan dapat
-        # ditaruh tanpa merusak uji round-trip. Penanda buku pada parse._BOOK_START_RE
-        # berbentuk '<details>\n<summary><strong>Buku NN: ' sehingga kutipan ini tidak
-        # mungkin terbaca sebagai segmen buku.
+        # Layout Operator 2026-10-16 tidak lagi menyisakan wilayah yang diabaikan
+        # parser: seluruh teks sesudah '# judul' adalah segmen satu buku, sehingga
+        # catatan penjelas tidak dapat disesapkan di dalam berkas pratinjau tanpa
+        # merusak uji round-trip. Catatannya ditulis ke berkas pendamping.
         catatan = (
-            f"> PRATINJAU HASIL RENDER - BUKAN BERKAS TARGET.\n"
-            f"> Dibangun oleh `bangun_pratinjau.py` dari `calc_b3.json` memakai mesin render\n"
-            f"> `blueprint_tools` yang sama dengan perintah `run`. Memuat Buku 03 Bab 1 sampai\n"
-            f"> Bab {akhir}, yaitu {len(terpilih)} field dari {len(asal)} field terisi seluruh buku.\n"
-            f"> Berkas target `{TARGET}` belum boleh\n"
-            f"> ditulis sebelum seluruh 850 field ada; buktinya pada docstring pembangun ini.\n"
-            f"> Jangan disunting tangan; jalankan ulang `python3 bangun_pratinjau.py {akhir}`.\n\n"
+            f"# Catatan pratinjau render Buku 03 Bab 1-{akhir}\n\n"
+            f"PRATINJAU HASIL RENDER - BUKAN BERKAS TARGET.\n\n"
+            f"Dibangun oleh `bangun_pratinjau.py` dari `calc_b3.json` memakai mesin render\n"
+            f"`blueprint_tools` yang sama dengan perintah `run`. Memuat Buku 03 Bab 1 sampai\n"
+            f"Bab {akhir}, yaitu {len(terpilih)} field dari {len(asal)} field terisi seluruh buku.\n"
+            f"Berkas target belum boleh ditulis sebelum seluruh 850 field ada.\n"
+            f"Berkas pratinjaunya `PRATINJAU_RENDER_B03_BAB1_{akhir}.md`; jangan disunting\n"
+            f"tangan, jalankan ulang `python3 bangun_pratinjau.py {akhir}`.\n"
         )
-        teks = (render_header(bp.file_title) + catatan
-                + "".join(render_book(b) for b in bp.books))
+        open(os.path.join(HERE, f"PRATINJAU_RENDER_B03_BAB1_{akhir}_CATATAN.md"),
+             "w", encoding="utf-8").write(catatan)
+        teks = render_file(bp)
+        # Uji round-trip membaca nomor buku dari nama berkas 'Blueprint Buku NN.md',
+        # jadi pratinjau diekspor balik dari salinan bernama demikian di folder sementara.
+        jalur_ekspor = os.path.join(tmp, "Blueprint Buku 03.md")
+        open(jalur_ekspor, "w", encoding="utf-8").write(teks)
         open(keluar_md, "w", encoding="utf-8").write(teks)
 
         # Uji round-trip: ekspor pratinjau kembali menjadi spec, bandingkan byte-per-byte.
         spec_balik = os.path.join(tmp, "hasil_ekspor.json")
-        kode = pipeline.export_books(keluar_md, [3], spec_balik)
+        kode = pipeline.export_books(jalur_ekspor, [3], spec_balik)
         if kode != 0:
             print("EKSPOR BALIK GAGAL: pratinjau tidak dapat diparse kembali")
             return 1

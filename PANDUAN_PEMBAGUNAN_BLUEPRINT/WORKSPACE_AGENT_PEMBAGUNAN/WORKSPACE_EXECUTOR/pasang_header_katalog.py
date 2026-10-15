@@ -10,6 +10,12 @@ Yang dilakukan skrip ini hanyalah memasang header hasil `render_header`, yaitu
 header yang dibangkitkan mesin. Tidak ada satu pun kalimat blueprint yang
 disusun di sini, dan tidak ada field Brief yang ditulis.
 
+Sejak layout Operator 2026-10-16 header kanonik hanya satu baris judul, tanpa
+bagian `## DAFTAR JUDUL EBOOK`. Skrip ini menerima dua bentuk lama yang keduanya
+hanya header tanpa isi, yaitu rintisan satu baris warisan origin/main dan header
+dua baris hasil pemasangan ronde 5, lalu menggantinya dengan bentuk baru. Berkas
+yang memuat isi buku tidak pernah ditimpa.
+
 Pengaman:
 
   1. Berkas yang headernya sudah kanonik dilewati, tidak ditulis ulang.
@@ -81,14 +87,22 @@ def berkas_per_buku() -> list[tuple[int, Path]]:
 
 
 def sudah_kanonik(teks: str) -> tuple[bool, str]:
+    """Kanonik bila baris pertama '# judul' dan TIDAK ada heading tingkat-2.
+
+    Layout Operator 2026-10-16 tidak memuat bagian '## DAFTAR JUDUL EBOOK',
+    jadi keberadaan heading tingkat-2 apa pun berarti berkas masih berheader
+    lama dan perlu dipasang ulang.
+    """
     sys.path.insert(0, str(TOOLS))
     from blueprint_tools.parse import ParseError, split_file
 
     try:
         layout = split_file(teks)
-        return True, layout.title
     except ParseError:
         return False, ""
+    if layout.multi:
+        return False, layout.title
+    return True, layout.title
 
 
 def main() -> int:
@@ -160,7 +174,10 @@ def main() -> int:
             continue
 
         isi_baris = [l for l in teks.splitlines() if l.strip()]
-        if len(isi_baris) != 1:
+        # Dua bentuk lama diterima karena keduanya hanya header, tanpa isi:
+        #   a) rintisan satu baris warisan origin/main: '# judul'
+        #   b) header lama hasil pemasangan ronde 5: '# judul' + '## DAFTAR JUDUL EBOOK'
+        if len(isi_baris) not in (1, 2):
             n_tolak += 1
             tolak.append(f"Buku {nomor:02d}: {len(isi_baris)} baris isi, bentuk tidak dikenali")
             print(f"   {nomor:>4}  {'TOLAK':<14}  {'-':<9} {len(isi_baris)} baris isi, bentuk tak dikenali")
@@ -170,6 +187,16 @@ def main() -> int:
             n_tolak += 1
             tolak.append(f"Buku {nomor:02d}: baris pertama bukan '# judul'")
             print(f"   {nomor:>4}  {'TOLAK':<14}  {'-':<9} baris pertama bukan '# judul'")
+            continue
+        if len(isi_baris) == 2 and not isi_baris[1].startswith("## "):
+            n_tolak += 1
+            tolak.append(f"Buku {nomor:02d}: baris kedua bukan heading, bentuk tidak dikenali")
+            print(f"   {nomor:>4}  {'TOLAK':<14}  {'-':<9} baris kedua bukan heading")
+            continue
+        if "<details>" in teks:
+            n_tolak += 1
+            tolak.append(f"Buku {nomor:02d}: memuat isi buku, header tidak boleh ditimpa")
+            print(f"   {nomor:>4}  {'TOLAK':<14}  {'-':<9} memuat isi, tidak ditimpa")
             continue
         judul = m.group(1).strip()
 

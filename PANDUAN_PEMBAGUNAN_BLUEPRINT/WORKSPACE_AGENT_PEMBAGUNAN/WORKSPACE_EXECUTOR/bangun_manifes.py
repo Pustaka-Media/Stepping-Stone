@@ -63,7 +63,10 @@ STATUS = {
     "bangun_pratinjau.py": ("ASLI", "Perender field yang sudah ditulis menjadi Markdown memakai blueprint_tools.render, yaitu mesin yang sama dengan perintah run. Dibuat karena berkas target tidak dapat ditulis sebelum seluruh 850 field ada. Keluarannya ditaruh di folder kerja, bukan di BLUEPRINT_PRODUKSI_EBOOK/, dan diuji round-trip: hasil render diekspor balik lalu dibandingkan byte-per-byte dengan calc_b3.json."),
     "migrasi_buku01.py": ("ASLI", "Pemindah Buku 01 dari Calculus.md ke berkas per-buku atas perintah Operator 2026-10-16. Penulisan isi dilakukan oleh blueprint_tools run, bukan oleh skrip ini; skrip hanya memasang header kanonik lewat render_header. Intinya adalah uji kesetiaan: segmen Buku 01 dipotong dari Calculus.md memakai parse.split_file sebelum migrasi lalu dibandingkan byte-per-byte dengan segmen pada target sesudahnya. Idempoten: run kedua beralih ke mode verifikasi dan tidak menulis apa pun."),
     "siapkan_target_b03.py": ("ASLI", "Pemasang header kanonik pada berkas target per-buku Blueprint Buku 03.md yang ditetapkan Operator 2026-10-16. Header dibangun oleh blueprint_tools.render.render_header, bukan ditulis tangan, dan judulnya dibaca dari baris JUDUL BUKU pada blok indeks Auditor lalu dicocokkan dengan baris pertama berkas; bila tidak sama persis skrip menolak menulis. Idempoten: run kedua melaporkan SUDAH SIAP dan tidak menulis apa pun."),
-    "PRATINJAU_RENDER_B03_BAB1_7.md": ("REKONSTRUKSI", "Pratinjau Buku 03 Bab 1-7, 350 field, 711 baris. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py."),
+    "PRATINJAU_RENDER_B03_BAB1_7.md": ("REKONSTRUKSI", "Pratinjau Buku 03 Bab 1-7, 350 field, 716 baris pada layout Operator 2026-10-16. BUKAN berkas target dan bukan pengganti Calculus.md. Uji round-trip memberi 0 field berbeda, jadi isinya terbukti setia pada spec. Catatan penjelasnya tidak lagi disesapkan di dalam berkas karena layout baru tidak menyisakan wilayah yang diabaikan parser; catatan itu kini berkas pendamping PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md. Jangan disunting tangan; jalankan ulang bangun_pratinjau.py."),
+    "aljabar_layout_lama.json": ("REKONSTRUKSI", "Cadangan isi Aljabar.md yang diekspor SEBELUM perkakas diubah ke layout Operator 2026-10-16, karena sesudah refactor ekspor setia dari berkas berlayout lama tidak mungkin lagi. Isinya 24 buku, 360 bab, 1.802 subbab, 18.020 field Brief, 240 label META, dan 1.080 field bab lama dalam 2.873.093 byte. Inilah satu-satunya tempat field Fokus bab, Capaian bab, Batas bab, dan META milik Aljabar masih lengkap, jadi berkas ini tidak boleh dihapus. Sudah dimigrasi menambah field catatan kosong oleh migrasi_spec_catatan.py."),
+    "migrasi_spec_catatan.py": ("ASLI", "Pemindah spec JSON ke layout Operator 2026-10-16 dengan menambahkan field catatan kosong pada tiap bab dan subbab. Tidak menghapus meta buku maupun fokus, capaian, dan batas bab, dan tidak mengarang Catatan. Membuktikan isi lama utuh dengan membandingkan jumlah buku, bab, subbab, Brief terisi, META, dan field bab lama sebelum dan sesudah, lalu menolak menulis bila satu pun berubah. Keempat spec dilaporkan AMAN."),
+    "PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md": ("REKONSTRUKSI", "Berkas pendamping pratinjau, berisi keterangan bahwa pratinjau bukan berkas target dan dibangun oleh bangun_pratinjau.py. Dipisahkan karena layout Operator 2026-10-16 tidak lagi menyisakan wilayah yang diabaikan parser, sehingga catatan tidak dapat disesapkan di dalam berkas pratinjau tanpa merusak uji round-trip."),
     "periksa_sebelum_hapus.py": ("ASLI", "Penguji syarat sebelum penghapusan Calculus.md. Membandingkan tiap segmen katalog dengan berkas per-buku yang sepadan dan melaporkan LENGKAP, SEBAGIAN, atau HILANG, plus header dan celah sebelum segmen pertama. Hasil terakhirnya 1 LENGKAP dan 35 HILANG, yaitu 35 baris Fokus sepanjang 1.884 karakter serta komentar peta kluster 468 karakter yang hanya ada di katalog. Sejak Calculus.md dihapus skrip ini mencetak TIDAK ADA dan keluar dengan kode 1; ia disimpan sebagai rekaman cara syarat itu diuji."),
     "rekam_peta_katalog.py": ("ASLI", "Perekam isi katalog yang hanya ada di Calculus.md sebelum penghapusan. Membaca 36 segmen, judul, baris Fokus, header, komentar peta kluster, dan kluster pada disk, lalu menulis PETA_KATALOG_CALCULUS.md. Tidak menghapus dan tidak mengubah berkas target mana pun. Sejak Calculus.md dihapus skrip ini tidak dapat dibangkitkan ulang."),
     "pasang_header_katalog.py": ("ASLI", "Pemasang header kanonik Pasal 3A pada 34 berkas per-buku rintisan warisan origin/main, atas putusan Operator pasang_semua 2026-10-16. Header dibangun render_header, bukan ditulis tangan; tidak ada field Brief yang ditulis. Pengamannya: lewati yang sudah kanonik, tolak berkas yang isinya bukan tepat satu baris judul, cocokkan judul dengan segmen Calculus.md selagi berkas itu masih ada, dan wajib 0 ERROR sesudah ditulis. Idempoten: run kedua melewati 36 berkas. Aljabar.md dan Calculus.md dicetak sha256-nya sebelum dan sesudah untuk membuktikan keduanya tidak tersentuh."),
@@ -88,6 +91,7 @@ PERINTAH = {
     "migrasi_buku01.py": "python3 migrasi_buku01.py   (--batalkan untuk melihat tanpa menulis)",
     "bangun_pratinjau.py": "python3 bangun_pratinjau.py 7",
     "terapkan_amar_ronde2.py": "python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada commit 4840e4c)",
+    "migrasi_spec_catatan.py": "python3 migrasi_spec_catatan.py   (idempoten; sudah dijalankan pada ronde 7)",
     "periksa_sebelum_hapus.py": "python3 periksa_sebelum_hapus.py   (kini mencetak TIDAK ADA; sumbernya sudah dihapus)",
     "rekam_peta_katalog.py": "python3 rekam_peta_katalog.py   (kini mencetak TIDAK ADA; sumbernya sudah dihapus)",
     "pasang_header_katalog.py": "python3 pasang_header_katalog.py   (--dry-run melihat tanpa menulis; --batalkan mengembalikan ke rintisan satu baris)",
@@ -189,13 +193,20 @@ def main():
     A("   kluster 468 karakter. Sha256 terakhirnya 59218501afbb2022... dan keadaannya dapat")
     A("   dipulihkan dari riwayat git commit 0f09831.")
     A("   Katalog kini seluruhnya berupa 36 berkas per-buku pada")
-    A("   `Calculus/<kluster>/Blueprint Buku NN.md`, semuanya bervalidasi 0 ERROR dengan total")
-    A("   36 WARN dan 125 INFO. Tiap berkas membawa tepat satu WARN Pasal 5, yaitu 1 buku di")
-    A("   bawah minimum 12 per file, dan itu sudah dilaporkan sebagai perkara struktur.")
-    A("   Buku 01 terisi penuh 1.200 field, Buku 03 berheader kanonik dengan isi menunggu 500")
-    A("   field Bab 8-17, dan 34 sisanya baru berheader kanonik tanpa segmen buku.")
-    A("   `Aljabar.md` dilindungi Operator dari penghapusan dan tetap utuh, sha256")
-    A("   e97f80693588113e..., 35.246 baris.")
+    A("   `Calculus/<kluster>/Blueprint Buku NN.md`, dan sejak layout Operator 2026-10-16")
+    A("   semuanya bervalidasi 0 ERROR dengan total 179 WARN dan 125 INFO. WARN Pasal 5 sudah")
+    A("   tidak ada lagi karena pasal itu dicabut; 179 WARN kini terdiri atas 35 kerangka kosong")
+    A("   dan 144 Catatan yang belum diisi pada Buku 01, yaitu 24 Catatan bab dan 120 Catatan")
+    A("   subbab.")
+    A("   Buku 01 terisi penuh 1.200 field Brief, Buku 03 berheader kanonik dengan isi menunggu")
+    A("   500 field Bab 8-17, dan 34 sisanya kerangka kosong satu baris judul.")
+    A("   `Aljabar.md` dilindungi Operator dari penghapusan, tetapi ikut dikonversi ke layout")
+    A("   baru sesuai putusan `semua_berkas`. Isinya terbukti tidak berkurang: 24 buku, 360 bab,")
+    A("   1.802 subbab, dan 18.020 field Brief sama persis seperti sebelumnya. Sha256 berubah")
+    A("   dari e97f80693588113e... menjadi e88bcd307274632d... dan kini 36.855 baris dengan")
+    A("   0 ERROR dan 2.162 WARN yang seluruhnya Catatan kosong, yaitu 360 Catatan bab dan")
+    A("   1.802 Catatan subbab. Baseline lama 0 ERROR 0 WARN 0 INFO dengan itu GUGUR dan")
+    A("   tidak boleh lagi dipakai sebagai acuan.")
     A("3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3")
     A("   angka 8.")
     A("")

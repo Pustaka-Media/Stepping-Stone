@@ -87,14 +87,19 @@ def main():
     print(f"sha256 sebelum  : {sha256(TARGET)}")
     print(f"Isi sebelum     : {len(sebelum.splitlines())} baris, {len(sebelum)} karakter")
 
-    if f"## {HEADING}" in sebelum:
-        print(f"SUDAH SIAP: berkas sudah memuat '## {HEADING}', tidak ada yang ditulis")
+    # Layout Operator 2026-10-16: kanonik berarti baris pertama '# judul' dan
+    # tidak ada heading tingkat-2 sama sekali. Bagian '## DAFTAR JUDUL EBOOK'
+    # sudah dicabut dari standar (Bagian 3A butir 14).
+    if sebelum.startswith(f"# {judul}\n\n") and "\n## " not in sebelum:
+        print("SUDAH SIAP: header sudah kanonik menurut layout Operator 2026-10-16,")
+        print("            tidak ada yang ditulis.")
         return 0
 
     baris = [b for b in sebelum.splitlines() if b.strip()]
-    if len(baris) != 1:
-        print(f"DITOLAK: berkas memuat {len(baris)} baris berisi, seharusnya tepat 1 baris judul.")
-        print("Isi dari pihak lain tidak boleh ditimpa oleh skrip ini.")
+    bentuk_lama = len(baris) == 2 and baris[1] == f"## {HEADING}"
+    if len(baris) != 1 and not bentuk_lama:
+        print(f"DITOLAK: berkas memuat {len(baris)} baris berisi, seharusnya tepat 1 baris judul")
+        print("         atau header lama 2 baris. Isi dari pihak lain tidak boleh ditimpa.")
         return 1
     if baris[0] != f"# {judul}":
         print(f"DITOLAK: baris pertama berkas adalah {baris[0]!r}, "
@@ -114,7 +119,7 @@ def main():
     open(TARGET, "w", encoding="utf-8").write(baru)
 
     try:
-        issues, _ = check_file_text(open(TARGET, encoding="utf-8").read())
+        issues, _ = check_file_text(open(TARGET, encoding="utf-8").read(), 3)
     except ParseError as exc:
         print(f"GAGAL: hasil masih tidak dapat diparse: {exc}")
         return 1

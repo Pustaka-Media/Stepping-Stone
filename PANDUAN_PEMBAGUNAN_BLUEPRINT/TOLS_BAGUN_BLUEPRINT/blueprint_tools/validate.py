@@ -71,7 +71,14 @@ def check_book(book: Buku, index: Dict[int, Buku]) -> List[Issue]:
         issues.append(Issue(ERROR, bw, "judul buku kosong"))
 
     n_bab = len(book.bab)
-    if n_bab < rules.MIN_BAB_PER_BUKU:
+    if n_bab == 0:
+        # Berkas yang baru berheader bukan buku yang kurang bab, melainkan kerangka
+        # yang belum dimulai. Pasal 6 baru dapat diterapkan sesudah ada bab. Sejak
+        # layout Operator 2026-10-16 berkas semacam ini terbaca parser, sedangkan
+        # pada layout lama ia tidak terparse dan hanya menghasilkan WARN.
+        issues.append(Issue(WARN, bw,
+                            "masih kerangka kosong, belum ada bab; Pasal 6 belum dapat diterapkan"))
+    elif n_bab < rules.MIN_BAB_PER_BUKU:
         issues.append(Issue(ERROR, bw, f"jumlah bab {n_bab} di bawah minimum {rules.MIN_BAB_PER_BUKU} (Pasal 6)"))
     seen_bab_titles = set()
     for pos, bab in enumerate(book.bab, start=1):

@@ -20,12 +20,14 @@
         {
           "number": 1,
           "title": "Sistem bilangan real dan garis bilangan",
+          "catatan": "",
           "fokus": "Hierarki himpunan bilangan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ dan peran garis bilangan sebagai alat baca nilai, urutan, serta jarak antar titik.",
           "capaian": "Pembaca dapat mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis bilangan dalam notasi interval, dan membaca urutan maupun jarak langsung dari gambarnya.",
           "batas": "Tanpa aksioma lapangan dan tanpa pembuktian kelengkapan; ℝ diterima secara intuitif sebagai garis tanpa celah, sedangkan landasan formalnya milik Buku 35 Bab 1 dan Buku 26 Bab 10.",
           "subbab": [
             {
               "title": "Hierarki himpunan bilangan dan keanggotaannya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menempatkan sebuah bilangan pada himpunan terkecil yang memuatnya serta menjelaskan alasan rantai keanggotaan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.",
                 "Cakupan": "Anggota dan bukan anggota ℕ, ℤ, ℚ, dan ℝ; letak nol dan bilangan negatif; contoh irasional √2 dan π; alasan setiap bilangan asli sekaligus bulat, rasional, dan real.",
@@ -41,6 +43,7 @@
             },
             {
               "title": "Korespondensi bilangan dan titik serta kerapatan ℚ pada ℝ",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami bahwa setiap bilangan real berkorespondensi dengan tepat satu titik pada garis dan setiap titik mewakili tepat satu bilangan real.",
                 "Cakupan": "Korespondensi satu-satu bilangan dan titik; kerapatan ℚ yaitu di antara dua rasional selalu ada rasional lain; perbedaan rapat dan penuh saat menilai ada tidaknya celah.",
@@ -56,6 +59,7 @@
             },
             {
               "title": "Notasi interval dan penerjemahan pertidaksamaan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menerjemahkan pertidaksamaan menjadi notasi interval, membedakan kurung buka dari kurung tutup, serta menggambarkannya pada garis bilangan.",
                 "Cakupan": "Interval buka (a, b), tutup [a, b], dan setengah buka [a, b) maupun (a, b]; ruas tak terbatas (a, ∞) dan (−∞, b]; gabungan serta irisan dua interval.",
@@ -71,6 +75,7 @@
             },
             {
               "title": "Garis tanpa celah sebagai kebutuhan intuitif menuju limit",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami mengapa sifat garis real yang tanpa celah menjadi jaminan intuitif bahwa proses penyempitan nilai akan sampai pada satu nilai tujuan.",
                 "Cakupan": "Penyekatan √2 oleh rasional 7/5 dan 3/2; gagasan penyempitan interval berulang yang menunjuk satu titik; kaitan sifat itu dengan kebutuhan konsep limit.",
@@ -86,6 +91,7 @@
             },
             {
               "title": "Kasus batas: galat menganggap ℚ sama dengan ℝ dan √(x²) sama dengan x",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca mengenali dua galat klasifikasi yang paling sering muncul, yaitu menyamakan ℚ dengan ℝ serta melepas nilai mutlak dari bentuk √(x²).",
                 "Cakupan": "Diagnosis √2 dan π sebagai titik yang hilang dari ℚ; identitas √(x²) = |x| dengan kasus x negatif; akibat galat pada penyederhanaan akar dan penyelesaian persamaan.",
@@ -104,12 +110,14 @@
         {
           "number": 2,
           "title": "Pertidaksamaan linear, interval, dan geometri nilai mutlak",
+          "catatan": "",
           "fokus": "Aturan operasi pada pertidaksamaan, kewajiban membalik tanda saat mengali konstanta negatif, dan penafsiran |x − a| sebagai jarak dua titik.",
           "capaian": "Pembaca dapat menyelesaikan pertidaksamaan linear satu variabel, menerjemahkan bentuk |ax + b| < c dan |ax + b| > c menjadi interval, lalu memeriksa solusinya dengan nilai uji.",
           "batas": "Hanya pertidaksamaan linear dan nilai mutlak linear; pertidaksamaan kuadrat serta rasional dengan analisis tanda menjadi milik Bab 3 dan definisi limit ε-δ tidak disinggung sama sekali.",
           "subbab": [
             {
               "title": "Sifat urutan dan aturan pembalikan tanda",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca menguasai aturan menambah, mengurang, mengali, dan membagi kedua ruas pertidaksamaan serta mengetahui tepat kapan arah tanda wajib dibalik.",
                 "Cakupan": "Sifat transitif a < b dan b < c sehingga a < c; penjumlahan kedua ruas dengan bilangan yang sama; perkalian dan pembagian oleh konstanta positif serta negatif; akibatnya pada himpunan solusi.",
@@ -125,6 +133,7 @@
             },
             {
               "title": "|x − a| sebagai jarak dua titik pada garis bilangan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca menafsirkan nilai mutlak sebagai jarak sehingga pertidaksamaan nilai mutlak dapat dibaca secara geometris, bukan hanya dikerjakan secara aljabar.",
                 "Cakupan": "Definisi |x| per kasus tanda; makna |x − a| sebagai jarak x ke a; bentuk |x| < r sebagai interval (−r, r); bentuk |x| > r sebagai gabungan dua ruas.",
@@ -140,6 +149,7 @@
             },
             {
               "title": "Bentuk |ax + b| < c dan |ax + b| > c",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyelesaikan pertidaksamaan nilai mutlak dengan ruas linear lalu menyatakan hasilnya sebagai satu interval atau gabungan interval.",
                 "Cakupan": "Reduksi |ax + b| < c menjadi −c < ax + b < c; reduksi |ax + b| > c menjadi dua pertidaksamaan terpisah; kasus c ≤ 0; bentuk dengan koefisien a negatif.",
@@ -155,6 +165,7 @@
             },
             {
               "title": "Pertidaksamaan segitiga dan bentuk turunannya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memakai pertidaksamaan segitiga untuk menaksir besar suatu ekspresi serta menurunkan bentuk selisih dua nilai mutlak.",
                 "Cakupan": "Bentuk |a + b| ≤ |a| + |b| beserta syarat kesamaannya; bentuk ||a| − |b|| ≤ |a − b|; penerapan untuk memberi batas atas ekspresi dan menaksir galat.",
@@ -170,6 +181,7 @@
             },
             {
               "title": "Kasus batas: lupa membalik tanda saat mengali konstanta negatif",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendiagnosis galat pembalikan tanda pada penyelesaian pertidaksamaan lalu memperbaiki langkahnya dengan pemeriksaan nilai uji.",
                 "Cakupan": "Contoh penyelesaian salah pada −2x > 8; penyebab galat yaitu memperlakukan pertidaksamaan seperti persamaan; strategi verifikasi memakai nilai dari dalam dan luar interval.",
@@ -188,12 +200,14 @@
         {
           "number": 3,
           "title": "Analisis tanda himpunan penyelesaian",
+          "catatan": "",
           "fokus": "Pembuat nol pembilang dan penyebut sebagai titik partisi garis bilangan serta penyusunan tabel tanda untuk menetapkan himpunan penyelesaian.",
           "capaian": "Pembaca dapat menyelesaikan pertidaksamaan kuadrat dan rasional secara sistematis melalui titik partisi, interval uji, dan pemilihan tanda, lalu menuliskan solusinya dalam notasi interval.",
           "batas": "Tanpa asimtot; pembuat nol penyebut hanya menandai batas interval yang dikecualikan. Perilaku fungsi rasional dan lubangnya milik Bab 21, sedangkan asimtot formal milik Buku 06 Bab 6 sampai Bab 8.",
           "subbab": [
             {
               "title": "Pembuat nol dan titik partisi garis bilangan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan seluruh titik partisi sebuah pertidaksamaan dan menjelaskan mengapa titik-titik itu membagi garis menjadi interval bertanda tetap.",
                 "Cakupan": "Pembuat nol pembilang; pembuat nol penyebut sebagai titik tak terdefinisi; penstandaran bentuk dengan nol di satu ruas; alasan tanda tidak berubah di dalam satu interval.",
@@ -209,6 +223,7 @@
             },
             {
               "title": "Tabel tanda pada interval uji",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyusun tabel tanda per faktor, menggabungkannya menjadi tanda hasil bagi, dan membaca himpunan penyelesaian sesuai relasi yang diminta soal.",
                 "Cakupan": "Pemilihan satu nilai uji per interval; penentuan tanda tiap faktor; aturan tanda hasil kali dan hasil bagi; perlakuan ujung interval yang termasuk atau tidak termasuk.",
@@ -224,6 +239,7 @@
             },
             {
               "title": "Kasus kuadrat dan pola selisih kuadrat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyelesaikan pertidaksamaan kuadrat dengan memfaktorkan selisih kuadrat atau kuadrat sempurna serta menafsirkan kasus diskriminan negatif.",
                 "Cakupan": "Bentuk (x − p)(x − q) > 0; pola selisih kuadrat x² − a² = (x − a)(x + a); kuadrat sempurna (x − a)² ≥ 0; kuadrat berdiskriminan negatif yang bertanda tetap.",
@@ -239,6 +255,7 @@
             },
             {
               "title": "Penyebut bernilai nol dan pengecualiannya dari solusi",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membedakan pembuat nol pembilang yang boleh masuk solusi dari pembuat nol penyebut yang wajib dikecualikan tanpa pengecualian apa pun.",
                 "Cakupan": "Titik tak terdefinisi pada pecahan rasional; perlakuan relasi ≤ dan ≥ pada titik pembuat nol pembilang; penulisan kurung lengkung pada titik yang dibuang; verifikasi domain.",
@@ -254,6 +271,7 @@
             },
             {
               "title": "Kasus batas: faktor kuadrat tanpa akar real yang sering dilewatkan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca mengenali faktor kuadrat yang tidak memiliki akar real dan memahami bahwa faktor semacam itu bertanda tetap sehingga memengaruhi analisis tanda.",
                 "Cakupan": "Faktor x² + 1 dan x² + 2x + 5 dengan diskriminan negatif; alasan faktor semacam itu selalu positif; akibatnya pada banyaknya titik partisi; kasus koefisien utama negatif.",
@@ -272,12 +290,14 @@
         {
           "number": 4,
           "title": "Eksponen rasional, sifat radikal, dan rasionalisasi konjugat",
+          "catatan": "",
           "fokus": "Hukum pangkat untuk eksponen bulat dan rasional, penyederhanaan bentuk akar dengan syarat basis nonnegatif, serta perkalian sekawan untuk merasionalkan penyebut dan pembilang.",
           "capaian": "Pembaca dapat mengubah bentuk akar menjadi pangkat rasional, menyederhanakan ekspresi radikal, lalu merasionalkan penyebut maupun pembilang memakai sekawan kuadrat atau sekawan akar pangkat tiga.",
           "batas": "Tanpa bilangan kompleks dan tanpa limit berbentuk akar; rasionalisasi dibatasi pada bentuk yang muncul dalam manipulasi aljabar prasyarat, sedangkan bentuk tak tentu 0/0 milik Buku 03 Bab 5.",
           "subbab": [
             {
               "title": "Hukum eksponen bulat dan perluasannya ke eksponen rasional",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menerapkan hukum pangkat pada eksponen bulat negatif maupun nol dan memperluasnya ke eksponen rasional m/n secara konsisten.",
                 "Cakupan": "Hukum aᵐ · aⁿ = aᵐ⁺ⁿ dan (aᵐ)ⁿ = aᵐⁿ; makna a⁰ = 1 untuk a ≠ 0; makna a⁻ⁿ = 1/aⁿ; pengertian a^(m/n) = ⁿ√(aᵐ); syarat basis pada penyebut eksponen genap.",
@@ -293,6 +313,7 @@
             },
             {
               "title": "Menyederhanakan akar dan syarat basis nonnegatif",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyederhanakan bentuk akar dengan mengeluarkan faktor kuadrat sempurna sambil menjaga syarat nonnegatif pada ekspresi di dalam akar.",
                 "Cakupan": "Aturan √(ab) = √a · √b untuk a, b ≥ 0; pengeluaran faktor kuadrat sempurna; penyatuan dua akar menjadi satu; syarat x ≥ 0 pada √x; perbedaan akar kuadrat dan akar pangkat tiga.",
@@ -308,6 +329,7 @@
             },
             {
               "title": "Sekawan kuadrat dan pola selisih kuadrat untuk merasionalkan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat merasionalkan penyebut maupun pembilang yang memuat jumlah atau selisih dua akar kuadrat dengan mengalikan sekawannya.",
                 "Cakupan": "Sekawan dari a + √b dan a − √b; pola (a + √b)(a − √b) = a² − b; rasionalisasi penyebut berbentuk √a ± √b; rasionalisasi pembilang sebagai persiapan limit aljabar.",
@@ -323,6 +345,7 @@
             },
             {
               "title": "Sekawan akar pangkat tiga dan pola jumlah pangkat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat merasionalkan penyebut yang memuat akar pangkat tiga dengan memakai identitas selisih dan jumlah pangkat tiga.",
                 "Cakupan": "Identitas a³ − b³ = (a − b)(a² + ab + b²); pengali trinomial untuk ³√a − ³√b; kasus penyebut ³√a tunggal; penerapan pada beda hingga yang memuat selisih kubik.",
@@ -338,6 +361,7 @@
             },
             {
               "title": "Kasus batas: meniadakan akar tanpa memeriksa tanda basis",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendeteksi galat penghilangan tanda akar yang mengabaikan tanda basis lalu memperbaikinya dengan nilai mutlak atau syarat domain.",
                 "Cakupan": "Contoh √(x²) = x yang gagal untuk x negatif; bentuk √(x² − 4x + 4) yang harus menjadi |x − 2|; kasus akar pangkat tiga yang bebas nilai mutlak; penetapan domain sebelum menyederhanakan.",
@@ -356,12 +380,14 @@
         {
           "number": 5,
           "title": "Struktur polinomial, pembagian, dan teorema sisa",
+          "catatan": "",
           "fokus": "Bentuk umum polinomial beserta derajat dan koefisiennya, algoritma pembagian bersusun dan sintetik Horner, serta teorema sisa dan teorema faktor sebagai alat uji akar.",
           "capaian": "Pembaca dapat membagi polinomial dengan dua cara, menyimpulkan sisa cukup dari evaluasi P(c), dan mendaftar akar rasional kandidat sebelum memfaktorkan polinomial.",
           "batas": "Tanpa faktorisasi atas bilangan kompleks yang menjadi milik Bab 6 dan tanpa turunan polinomial; aturan tanda Descartes dipakai sebagai alat hitung akar, bukan dibuktikan.",
           "subbab": [
             {
               "title": "Suku, koefisien, derajat, dan bentuk umum polinomial",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali struktur polinomial satu peubah, menyebut derajat serta koefisien utamanya, dan membedakan polinomial dari ekspresi rasional.",
                 "Cakupan": "Bentuk umum P(x) = aₙxⁿ + a₁x + a₀ dengan n bulat tak negatif; pengertian derajat dan koefisien utama; suku konstan; polinomial monik; pembeda polinomial dari pecahan rasional.",
@@ -377,6 +403,7 @@
             },
             {
               "title": "Pembagian bersusun dan pembagian sintetik Horner",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membagi polinomial secara bersusun maupun dengan skema sintetik Horner lalu menuliskan hasil sebagai hasil tambah sisa atas pembagi.",
                 "Cakupan": "Langkah pembagian bersusun; skema sintetik untuk pembagi x − c; penataan koefisien termasuk pengisian suku yang hilang; perbandingan kesetaraan hasil kedua cara.",
@@ -392,6 +419,7 @@
             },
             {
               "title": "Teorema sisa dan teorema faktor",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan sisa pembagian oleh x − c cukup dengan mengevaluasi P(c) serta memutuskan apakah x − c merupakan faktor polinomial itu.",
                 "Cakupan": "Pernyataan teorema sisa; teorema faktor sebagai akibat langsungnya; sisa pembagian oleh ax − b; verifikasi faktor lewat substitusi; pemakaian keduanya pada polinomial berderajat tinggi.",
@@ -407,6 +435,7 @@
             },
             {
               "title": "Uji akar rasional dan penyaringan kandidatnya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendaftar kandidat akar rasional sebuah polinomial berkoefisien bulat lalu menyaringnya lewat substitusi atau pembagian sintetik.",
                 "Cakupan": "Pernyataan uji akar rasional p/q; faktor dari konstanta dan dari koefisien utama; penyaringan kandidat memakai teorema sisa; kasus polinomial monik; batas metode saat seluruh kandidat gagal.",
@@ -422,6 +451,7 @@
             },
             {
               "title": "Kasus batas: membatasi banyaknya akar dengan aturan tanda Descartes",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memakai aturan tanda Descartes untuk membatasi banyaknya akar positif dan akar negatif sebelum menguji kandidat satu per satu.",
                 "Cakupan": "Banyaknya perubahan tanda pada P(x) sebagai batas akar positif; perubahan tanda pada P(−x) sebagai batas akar negatif; pengurangan dengan kelipatan dua; penafsiran kekurangan akar sebagai kompleks.",
@@ -440,12 +470,14 @@
         {
           "number": 6,
           "title": "Faktorisasi lanjut dan akar kompleks konjugat",
+          "catatan": "",
           "fokus": "Pola faktorisasi tingkat tinggi seperti pengelompokan, selisih dan jumlah pangkat, serta peran pasangan akar kompleks konjugat dalam membentuk faktor kuadrat real.",
           "capaian": "Pembaca dapat memfaktorkan polinomial sampai tuntas atas bilangan real, mengenali faktor kuadrat tak tereduksi, dan menyusun polinomial berkoefisien real dari daftar akar yang diberikan.",
           "batas": "Tanpa penguraian pecahan parsial lengkap yang menjadi milik Bab 7 dan tanpa pembuktian teorema dasar aljabar; teorema itu hanya dinyatakan lalu dipakai sebagai penjamin jumlah akar.",
           "subbab": [
             {
               "title": "Faktorisasi dengan pengelompokan dan pemisahan kuadrat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memfaktorkan polinomial bersuku empat dengan pengelompokan serta mengenali pola selisih kuadrat yang tersembunyi di dalam kelompoknya.",
                 "Cakupan": "Pengelompokan dua-dua pada polinomial derajat tiga; pengeluaran faktor persekutuan tiap kelompok; pola selisih kuadrat a² − b²; pola kuadrat sempurna a² ± 2ab + b².",
@@ -461,6 +493,7 @@
             },
             {
               "title": "Pola selisih dan jumlah pangkat tinggi",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memfaktorkan selisih dan jumlah pangkat tiga maupun pangkat empat memakai identitas baku lalu mengenali faktor yang masih tersisa.",
                 "Cakupan": "Identitas a³ − b³ dan a³ + b³ bersama trinomialnya; a⁴ − b⁴ sebagai selisih kuadrat bertingkat; a⁴ + b⁴ lewat penambahan dan pengurangan 2a²b²; substitusi u = x² pada polinomial kuadratik dalam x².",
@@ -476,6 +509,7 @@
             },
             {
               "title": "Faktor kuadrat tak tereduksi dan pasangan akar konjugat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami bahwa akar kompleks polinomial berkoefisien real selalu datang berpasangan konjugat dan bahwa pasangan itu menghasilkan faktor kuadrat real.",
                 "Cakupan": "Bentuk akar p ± qi; hasil kali (x − (p + qi))(x − (p − qi)); diskriminan negatif sebagai penanda faktor tak tereduksi; penyusunan faktor real dari daftar akar campuran.",
@@ -491,6 +525,7 @@
             },
             {
               "title": "Teorema dasar aljabar sebagai pernyataan penjamin akar",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca menerima teorema dasar aljabar sebagai jaminan bahwa polinomial berderajat n memiliki tepat n akar kompleks bila dihitung bersama multiplisitasnya.",
                 "Cakupan": "Pernyataan teorema tanpa bukti; pengertian multiplisitas; akibat berupa faktorisasi penuh atas ℂ; akibat berupa faktorisasi atas ℝ menjadi faktor linear dan kuadrat tak tereduksi.",
@@ -506,6 +541,7 @@
             },
             {
               "title": "Kasus batas: menyusun polinomial dari akar konjugat dan galat menukar selisih dengan jumlah",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyusun polinomial berkoefisien real dari daftar akar yang memuat pasangan konjugat sekaligus menghindari galat menukar identitas selisih dengan jumlah pangkat.",
                 "Cakupan": "Prosedur mengalikan faktor dari akar yang diketahui; penentuan koefisien utama; galat menuliskan trinomial a³ − b³ dengan tanda tengah milik a³ + b³; verifikasi hasil lewat substitusi akar.",
@@ -524,12 +560,14 @@
         {
           "number": 7,
           "title": "Pecahan aljabar rasional dan domainnya",
+          "catatan": "",
           "fokus": "Operasi pada pecahan aljabar termasuk penentuan KPK penyebut, pembatalan faktor sekutu, dan penataan pecahan bersusun menjadi satu pecahan tunggal.",
           "capaian": "Pembaca dapat menyederhanakan ekspresi rasional, menjumlahkan dan mengalikan pecahan berpenyebut berbeda, serta menuliskan syarat domain pada setiap langkah penyederhanaan.",
           "batas": "Tanpa grafik fungsi rasional yang menjadi milik Bab 21 dan tanpa limit; penguraian pecahan parsial untuk keperluan integrasi tidak dikerjakan di buku ini.",
           "subbab": [
             {
               "title": "Penyebut bernilai nol dan penentuan domain keabsahan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan domain sebuah ekspresi rasional dengan menyelesaikan syarat penyebut tidak nol sebelum melakukan operasi apa pun pada bentuk itu.",
                 "Cakupan": "Syarat penyebut ≠ 0; penyelesaian persamaan penyebut untuk menemukan nilai terlarang; penulisan domain sebagai ℝ tanpa titik-titik terlarang; kasus penyebut yang tidak pernah bernilai nol.",
@@ -545,6 +583,7 @@
             },
             {
               "title": "KPK penyebut untuk penjumlahan dan pengurangan pecahan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan kelipatan persekutuan terkecil dari beberapa penyebut polinomial lalu menyamakan pecahan sebelum menjumlah atau menguranginya.",
                 "Cakupan": "Faktorisasi setiap penyebut; pembentukan KPK dari faktor berpangkat tertinggi; pengali pelengkap tiap pecahan; penyatuan pembilang; penyederhanaan hasil akhir.",
@@ -560,6 +599,7 @@
             },
             {
               "title": "Penyederhanaan dan pembatalan faktor sekutu",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyederhanakan pecahan rasional dengan membatalkan faktor sekutu pada pembilang dan penyebut serta menuliskan syarat yang menyertai pembatalan itu.",
                 "Cakupan": "Faktorisasi pembilang dan penyebut; pembatalan faktor yang sama; perbedaan membatalkan faktor dengan membatalkan suku; penulisan syarat x ≠ c setelah pembatalan dilakukan.",
@@ -575,6 +615,7 @@
             },
             {
               "title": "Pecahan bersusun dan penataan ulang bentuknya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyederhanakan pecahan bersusun dengan mengalikan pembilang dan penyebut memakai KPK seluruh penyebut kecil yang muncul di dalamnya.",
                 "Cakupan": "Bentuk pecahan di dalam pecahan; metode KPK untuk menghapus pecahan kecil; metode penyederhanaan bertahap lewat pembagian pecahan; kasus yang memuat selisih kuadrat.",
@@ -590,6 +631,7 @@
             },
             {
               "title": "Kasus batas: menyederhanakan tanpa menuliskan syarat domain",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menunjukkan bahwa penyederhanaan tanpa syarat domain menghasilkan fungsi yang berbeda dari fungsi asal serta membiasakan penulisan syarat di setiap langkah.",
                 "Cakupan": "Perbandingan (x² − 1)/(x − 1) dengan x + 1 pada x = 1; akibat galat pada grafik dan pada evaluasi numerik; daftar periksa tiga langkah untuk mencegah galat yang sama.",
@@ -608,12 +650,14 @@
         {
           "number": 8,
           "title": "Geometri koordinat: jarak, kemiringan, dan persamaan garis",
+          "catatan": "",
           "fokus": "Alat koordinat bidang berupa jarak dan titik tengah, kemiringan sebagai rasio perubahan, serta tiga bentuk persamaan garis beserta konversinya.",
           "capaian": "Pembaca dapat menghitung jarak dua titik, menentukan kemiringan dari dua titik atau dari persamaan, menuliskan persamaan garis dalam tiga bentuk, dan menguji kesejajaran serta ketegaklurusan.",
           "batas": "Tanpa kurva; kemiringan garis ditempatkan sebagai pendahulu konsep turunan, bukan sebagai turunannya. Irisan kerucut dikerjakan pada Bab 9 dan Bab 10.",
           "subbab": [
             {
               "title": "Jarak Euclidean dan titik tengah ruas garis",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menghitung jarak dua titik pada bidang koordinat dan menentukan koordinat titik tengah sebuah ruas garis dari kedua ujungnya.",
                 "Cakupan": "Rumus jarak yang berasal dari teorema Pythagoras; rumus titik tengah; jarak titik ke sumbu koordinat; penerapan pada segitiga untuk menguji sifat sama kaki.",
@@ -629,6 +673,7 @@
             },
             {
               "title": "Kemiringan sebagai Δy/Δx dan makna arah garis",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami kemiringan sebagai rasio perubahan tegak terhadap perubahan mendatar serta dapat menafsirkan tanda dan besar nilainya.",
                 "Cakupan": "Definisi m = Δy/Δx; kemiringan positif, negatif, nol, dan tak terdefinisi; perhitungan dari dua titik dan dari persamaan; makna kemiringan sebagai laju perubahan rata-rata.",
@@ -644,6 +689,7 @@
             },
             {
               "title": "Bentuk titik-gradien, kemiringan-iris, dan umum beserta konversinya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menuliskan persamaan garis dalam tiga bentuk baku serta mengubah satu bentuk ke bentuk lain tanpa kehilangan informasi apa pun.",
                 "Cakupan": "Bentuk y − y₁ = m(x − x₁); bentuk y = mx + b; bentuk umum Ax + By + C = 0; konversi antarbentuk; penyusunan persamaan dari dua titik yang diketahui.",
@@ -659,6 +705,7 @@
             },
             {
               "title": "Syarat sejajar dan tegak lurus dua garis",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menguji kesejajaran dan ketegaklurusan dua garis dari kemiringannya serta menyusun persamaan garis baru yang memenuhi syarat tersebut.",
                 "Cakupan": "Syarat sejajar m₁ = m₂ dengan irisan berbeda; syarat tegak lurus m₁m₂ = −1; pasangan garis tegak dan datar yang tetap saling tegak lurus; penyusunan persamaan garis melalui satu titik.",
@@ -674,6 +721,7 @@
             },
             {
               "title": "Kasus batas: garis vertikal dan kemiringan tak terdefinisi",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali garis tegak sebagai kasus yang tidak tertampung bentuk kemiringan-iris lalu menanganinya lewat bentuk umum persamaan garis.",
                 "Cakupan": "Persamaan x = k; pembagian oleh nol pada perhitungan kemiringan; perbedaan garis tegak dari garis yang tidak memotong sumbu y; domain dan range garis tegak.",
@@ -692,12 +740,14 @@
         {
           "number": 9,
           "title": "Lingkaran dan parabola dalam bentuk standar",
+          "catatan": "",
           "fokus": "Dua kurva kuadrat paling dasar beserta unsur-unsurnya, perubahan bentuk umum ke bentuk standar lewat melengkapkan kuadrat, dan syarat singgung melalui diskriminan.",
           "capaian": "Pembaca dapat menentukan pusat dan jari-jari lingkaran, mengubah persamaan parabola ke bentuk standar, serta menetapkan titik puncak, arah bukaan, parameter p, dan fokusnya.",
           "batas": "Tanpa eksentrisitas umum dan tanpa rotasi sumbu untuk mereduksi suku xy; penurunan sifat fokus-direktriks sebagai tempat kedudukan titik dirujuk ke berkas Geometri Buku 07.",
           "subbab": [
             {
               "title": "Lingkaran bentuk standar dengan pusat dan jari-jari",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membaca pusat dan jari-jari lingkaran dari bentuk standarnya serta menuliskan persamaan lingkaran dari kedua unsur tersebut.",
                 "Cakupan": "Bentuk (x − h)² + (y − k)² = r²; pusat (h, k) dan jari-jari r; lingkaran berpusat di titik asal; kedudukan titik pada lingkaran, di dalam, dan di luarnya.",
@@ -713,6 +763,7 @@
             },
             {
               "title": "Melengkapkan kuadrat untuk mengubah bentuk umum ke standar",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengubah persamaan kuadrat bentuk umum menjadi bentuk standar lingkaran dengan melengkapkan kuadrat pada kedua peubah sekaligus.",
                 "Cakupan": "Bentuk umum x² + y² + Dx + Ey + F = 0; pengelompokan suku x dan suku y; penambahan konstanta pelengkap pada kedua ruas; pembacaan pusat dan jari-jari dari hasilnya.",
@@ -728,6 +779,7 @@
             },
             {
               "title": "Syarat singgung lewat substitusi dan diskriminan nol",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan syarat agar sebuah garis menyinggung lingkaran dengan mensubstitusi persamaan garis lalu menuntut diskriminan bernilai nol.",
                 "Cakupan": "Substitusi y = mx + c ke persamaan lingkaran; pembentukan kuadrat dalam x; syarat D = 0 untuk satu titik potong; penentuan parameter yang diminta; pembeda singgung, memotong, dan tidak memotong.",
@@ -743,6 +795,7 @@
             },
             {
               "title": "Parabola bukaan vertikal dan horizontal",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali parabola dari pangkat peubahnya, menuliskan bentuk standar untuk bukaan vertikal maupun horizontal, lalu menentukan puncak dan parameter p.",
                 "Cakupan": "Bentuk (x − h)² = 4p(y − k) untuk bukaan vertikal; bentuk (y − k)² = 4p(x − h) untuk bukaan horizontal; puncak (h, k); tanda p sebagai penentu arah bukaan; fokus dan direktriks sebagai pembacaan dari p.",
@@ -758,6 +811,7 @@
             },
             {
               "title": "Kasus batas: keliru membaca koefisien saat melengkapkan kuadrat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendeteksi galat koefisien pada melengkapkan kuadrat, khususnya ketika koefisien peubah bukan satu, lalu memperbaikinya dengan pemeriksaan balik.",
                 "Cakupan": "Galat pada 2x² + 8x yang langsung dilengkapi tanpa dikeluarkan koefisiennya; galat menambah konstanta pada satu ruas saja; pemeriksaan dengan mengembangkan kembali bentuk standar.",
@@ -776,12 +830,14 @@
         {
           "number": 10,
           "title": "Elips dan hiperbola dalam bentuk standar",
+          "catatan": "",
           "fokus": "Dua kurva kuadrat lanjutan beserta parameter aljabarnya, yaitu elips dan hiperbola dalam bentuk standar, bersama fokus, sumbu, dan garis bantu hiperbola.",
           "capaian": "Pembaca dapat menentukan pusat, sumbu utama, fokus, dan eksentrisitas dari persamaan elips maupun hiperbola, lalu memperoleh garis bantu hiperbola secara aljabar.",
           "batas": "Tanpa penurunan sifat fokus-direktriks yang menjadi milik berkas Geometri Buku 07; garis bantu di sini hanya pasangan garis y = ±(b/a)x hasil manipulasi aljabar, bukan asimtot formal lewat limit.",
           "subbab": [
             {
               "title": "Elips berpusat di titik asal dan di (h, k)",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membaca unsur elips dari kedua bentuk standarnya serta menuliskan persamaan elips dari data pusat dan panjang kedua sumbunya.",
                 "Cakupan": "Bentuk x²/a² + y²/b² = 1 dengan a > b; bentuk (x − h)²/a² + (y − k)²/b² = 1; sumbu utama dan sumbu minor; letak titik puncak serta titik ujung minor.",
@@ -797,6 +853,7 @@
             },
             {
               "title": "Jarak fokus dan eksentrisitas sebagai pembentuk bentuk elips",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menghitung jarak fokus elips lewat hubungan c² = a² − b² dan menafsirkan eksentrisitas sebagai ukuran kepipihan bentuk kurva.",
                 "Cakupan": "Hubungan c² = a² − b²; koordinat fokus pada sumbu utama; eksentrisitas e = c/a dengan rentang 0 < e < 1; kasus e mendekati nol yang membuat elips menyerupai lingkaran.",
@@ -812,6 +869,7 @@
             },
             {
               "title": "Hiperbola horizontal dan vertikal beserta selisih jarak fokus",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membedakan bentuk standar hiperbola horizontal dari vertikal serta menentukan puncak, fokus, dan sumbu nyata dari persamaannya.",
                 "Cakupan": "Bentuk x²/a² − y²/b² = 1 dan y²/a² − x²/b² = 1; hubungan c² = a² + b²; selisih jarak fokus yang konstan bernilai 2a; sumbu nyata dan sumbu sekutu.",
@@ -827,6 +885,7 @@
             },
             {
               "title": "Garis bantu hiperbola diperoleh secara aljabar",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memperoleh pasangan garis bantu y = ±(b/a)x dari bentuk standar hiperbola lalu memakainya sebagai kerangka ketika melukis cabang kurva.",
                 "Cakupan": "Penulisan ulang x²/a² − y²/b² = 1 menjadi y = ±(b/a)√(x² − a²); perilaku perbandingan y terhadap (b/a)x saat |x| membesar; pelukisan garis bantu lewat pusat dan titik (a, b).",
@@ -842,6 +901,7 @@
             },
             {
               "title": "Kasus batas: tukar posisi a² dan b² serta syarat keduanya positif",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendeteksi galat tertukarnya peran a² dan b² pada elips maupun hiperbola serta menjaga syarat keduanya positif saat membaca persamaan.",
                 "Cakupan": "Perbedaan cara menentukan a² pada elips dan pada hiperbola; akibat galat terhadap letak fokus dan kemiringan garis bantu; syarat a > 0 dan b > 0; pemeriksaan hasil lewat titik puncak.",
@@ -860,12 +920,14 @@
         {
           "number": 11,
           "title": "Pemetaan fungsi: definisi, notasi, domain, dan range",
+          "catatan": "",
           "fokus": "Fungsi sebagai relasi pemetaan tunggal satu peubah real, notasi evaluasi pada masukan numerik dan aljabar, serta penentuan domain alami dan range fungsi elementer.",
           "capaian": "Pembaca dapat memutuskan apakah sebuah aturan merupakan fungsi, mengevaluasi f(a) dengan benar, menentukan domain alami dari penyebut dan akar, serta menemukan range lewat pemetaan balik.",
           "batas": "Tidak mengajarkan uji garis vertikal karena kriteria itu milik Bab 12; tanpa kekontinuan dan tanpa limit yang menjadi wewenang Buku 03 Bab 1 sampai Bab 10.",
           "subbab": [
             {
               "title": "Definisi pemetaan dan syarat ketunggalan nilai",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami fungsi sebagai aturan yang memasangkan setiap anggota domain dengan tepat satu anggota kodomain serta dapat menguji syarat ketunggalan itu.",
                 "Cakupan": "Pengertian aturan pemetaan; domain, kodomain, dan range; syarat setiap masukan memiliki tepat satu keluaran; contoh aturan yang gagal memenuhi syarat ketunggalan.",
@@ -881,6 +943,7 @@
             },
             {
               "title": "Notasi f(a) dan perbedaan f dari peubah bebas x",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membaca notasi fungsi secara tepat, membedakan f sebagai aturan dari f(a) sebagai nilai, serta menghitung f pada masukan berbentuk ekspresi aljabar.",
                 "Cakupan": "Notasi f(x) dan f(a); evaluasi pada masukan numerik serta aljabar; bentuk f(x + h) yang menjadi bahan kerja kalkulus; perbedaan lambang f dari peubah bebas x.",
@@ -896,6 +959,7 @@
             },
             {
               "title": "Domain alami dari penyebut, akar, dan logaritma",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan domain alami sebuah aturan dengan mengumpulkan seluruh syarat keabsahan yang muncul dari penyebut, akar genap, dan logaritma.",
                 "Cakupan": "Syarat penyebut tidak nol; syarat isi akar genap tidak negatif; syarat numerus logaritma positif; penggabungan beberapa syarat lewat irisan; penulisan domain akhir sebagai gabungan beberapa ruas.",
@@ -911,6 +975,7 @@
             },
             {
               "title": "Menentukan range melalui pemetaan balik",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan range sebuah fungsi dengan menyelesaikan y = f(x) terhadap x lalu membaca nilai y yang membuat penyelesaian itu mungkin dilakukan.",
                 "Cakupan": "Metode pemetaan balik; range fungsi kuadrat lewat nilai puncak; range fungsi rasional sederhana; range fungsi akar; peran domain dalam membatasi range.",
@@ -926,6 +991,7 @@
             },
             {
               "title": "Kasus batas: menuliskan range sebagai ℝ tanpa pemeriksaan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menunjukkan bahwa klaim range seluruh ℝ sering keliru pada fungsi kuadrat, rasional, dan akar, lalu memperbaikinya dengan argumen aljabar singkat.",
                 "Cakupan": "Range f(x) = x² yang hanya [0, ∞); range f(x) = 1/x yang mengecualikan nol; range f(x) = √x yang juga [0, ∞); cara memeriksa klaim lewat persamaan y = f(x).",
@@ -944,12 +1010,14 @@
         {
           "number": 12,
           "title": "Relasi bukan fungsi dan uji garis vertikal",
+          "catatan": "",
           "fokus": "Pembeda relasi dari fungsi, uji garis vertikal sebagai kriteria geometris ketunggalan nilai, serta pemecahan kurva menjadi cabang-cabang bernilai tunggal.",
           "capaian": "Pembaca dapat menguji kefungsiman sebuah kurva dengan garis tegak, menjelaskan alasan aljabar di balik kriteria itu, dan memisahkan kurva menjadi cabang fungsi beserta syarat keabsahannya.",
           "batas": "Tanpa invers fungsional yang menjadi milik Bab 19 dan tanpa diferensiasi implisit yang dibahas di Buku 07 Bab 1; lingkaran dipakai sebagai contoh pemisahan cabang, bukan sebagai materi irisan kerucut.",
           "subbab": [
             {
               "title": "Contoh relasi bukan fungsi dan alasan gagalnya pemetaan tunggal",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali relasi yang bukan fungsi lalu menjelaskan kegagalan pemetaan tunggal lewat dua nilai keluaran untuk satu masukan yang sama.",
                 "Cakupan": "Relasi y² = x; relasi x² + y² = r²; relasi berbentuk |y| = x; perbedaan relasi sebagai himpunan pasangan terurut dari fungsi sebagai aturan bernilai tunggal.",
@@ -965,6 +1033,7 @@
             },
             {
               "title": "Uji garis vertikal secara geometris dan alasan aljabarnya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menerapkan uji garis vertikal pada sebuah grafik serta menjelaskan mengapa kriteria itu setara dengan syarat ketunggalan nilai pada definisi fungsi.",
                 "Cakupan": "Pernyataan uji garis vertikal; penerapannya pada grafik lingkaran, parabola vertikal, dan parabola horizontal; kesetaraan kriteria dengan banyaknya solusi y untuk satu nilai x.",
@@ -980,6 +1049,7 @@
             },
             {
               "title": "Syarat keabsahan pemisahan cabang kurva",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memisahkan sebuah kurva menjadi cabang-cabang bernilai tunggal serta menetapkan syarat yang membuat setiap cabang sah sebagai fungsi tersendiri.",
                 "Cakupan": "Penyelesaian persamaan terhadap y sehingga muncul dua tanda akar; pemilihan cabang atas dan cabang bawah; penentuan domain tiap cabang; verifikasi ketunggalan nilai pada setiap cabang.",
@@ -995,6 +1065,7 @@
             },
             {
               "title": "Kurva lingkaran sebagai dua cabang fungsi",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menganalisis lingkaran sebagai gabungan dua fungsi setengah lingkaran serta menghitung domain dan range tiap cabang secara eksplisit.",
                 "Cakupan": "Setengah lingkaran atas dan bawah; lingkaran berpusat di (h, k); domain serta range tiap cabang; penggabungan cabang untuk memulihkan kurva asal; penentuan titik potong cabang dengan sumbu koordinat.",
@@ -1010,6 +1081,7 @@
             },
             {
               "title": "Kasus batas: menganggap setiap persamaan dua peubah sebagai fungsi",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menolak anggapan bahwa setiap persamaan dua peubah mendefinisikan fungsi serta membiasakan pemeriksaan ketunggalan sebelum memakai notasi f.",
                 "Cakupan": "Persamaan x = y² dan x² + y² = 1 sebagai penyangkal; persamaan yang tampak sederhana tetapi bukan fungsi y atas x; kebiasaan menuliskan y = f(x) hanya setelah uji lolos.",
@@ -1028,12 +1100,14 @@
         {
           "number": 13,
           "title": "Operasi aljabar fungsi dan dekomposisi komposisi",
+          "catatan": "",
           "fokus": "Aritmetika pemetaan berupa jumlah, selisih, hasil kali, dan hasil bagi fungsi, serta penyusunan dan penguraian fungsi majemuk menjadi fungsi dalam dan fungsi luar.",
           "capaian": "Pembaca dapat mengoperasikan dua fungsi beserta domain irisannya, menyusun komposisi f ∘ g, membedakan urutan komposisi, dan menguraikan fungsi majemuk menjadi dua fungsi penyusunnya.",
           "batas": "Tanpa turunan fungsi komposisi yang menjadi milik Buku 04 Bab 3 dan tanpa efek grafik akibat komposisi yang dibahas di Buku 02; domain komposisi ditentukan secara aljabar, bukan lewat gambar.",
           "subbab": [
             {
               "title": "Jumlah, selisih, hasil kali, dan hasil bagi beserta domain irisannya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membentuk empat operasi aljabar dari dua fungsi lalu menentukan domain hasil sebagai irisan domain keduanya dengan syarat tambahan pada hasil bagi.",
                 "Cakupan": "Definisi (f + g)(x), (f − g)(x), (fg)(x), dan (f/g)(x); domain sebagai irisan; syarat tambahan g(x) ≠ 0 pada hasil bagi; evaluasi hasil operasi pada satu titik tertentu.",
@@ -1049,6 +1123,7 @@
             },
             {
               "title": "Komposisi f ∘ g dan perbedaan urutannya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyusun komposisi dua fungsi, mengevaluasinya pada masukan tertentu, dan menunjukkan bahwa komposisi tidak bersifat komutatif.",
                 "Cakupan": "Definisi (f ∘ g)(x) = f(g(x)); urutan pengerjaan dari fungsi dalam ke fungsi luar; contoh pasangan yang tidak komutatif; komposisi tiga fungsi; komposisi fungsi dengan dirinya sendiri.",
@@ -1064,6 +1139,7 @@
             },
             {
               "title": "Menguraikan fungsi majemuk menjadi fungsi dalam dan fungsi luar",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memandang satu fungsi majemuk sebagai komposisi dua fungsi yang lebih sederhana serta memilih penguraian yang paling berguna untuk perhitungan berikutnya.",
                 "Cakupan": "Strategi mengenali bagian yang dihitung terakhir sebagai fungsi luar; penguraian bentuk akar, pecahan, dan pangkat; kenyataan bahwa penguraian tidak tunggal; pemilihan penguraian paling sederhana.",
@@ -1079,6 +1155,7 @@
             },
             {
               "title": "Domain komposisi sebagai irisan bersyarat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan domain fungsi komposisi sebagai himpunan masukan yang sah bagi fungsi dalam sekaligus menghasilkan nilai yang sah bagi fungsi luar.",
                 "Cakupan": "Syarat x ∈ D_g; syarat g(x) ∈ D_f; penyelesaian dua syarat menjadi satu interval; contoh komposisi dengan domain yang menyempit; penulisan domain komposisi sebagai satu ruas tertutup.",
@@ -1094,6 +1171,7 @@
             },
             {
               "title": "Kasus batas: menuliskan f(g(x)) sebagai g(f(x))",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendeteksi galat penukaran urutan komposisi, menunjukkan akibatnya pada nilai dan domain, serta membiasakan verifikasi memakai satu nilai uji.",
                 "Cakupan": "Perbandingan f(g(x)) dengan g(f(x)) pada pasangan fungsi konkret; perbedaan domain kedua hasil; pengaruh urutan terhadap bentuk aljabar akhir; verifikasi numerik pada satu titik.",
@@ -1112,12 +1190,14 @@
         {
           "number": 14,
           "title": "Simetri fungsi: genap, ganjil, dan periodik",
+          "catatan": "",
           "fokus": "Pengujian aljabar sifat genap, ganjil, dan periodik sebuah fungsi beserta konsekuensinya terhadap bentuk grafik dan efisiensi perhitungan nilai.",
           "capaian": "Pembaca dapat menguji f(−x) terhadap f(x) dan −f(x), menentukan periode fundamental fungsi trigonometri dasar, serta menyimpulkan bentuk grafik dari sifat simetri yang terbukti.",
           "batas": "Tanpa integral dan tanpa pembuktian kemonotonan melalui turunan; simetri dipakai sebagai alat baca grafik, bukan pengganti analisis kualitatif yang menjadi milik Buku 06.",
           "subbab": [
             {
               "title": "Uji aljabar fungsi genap dan fungsi ganjil",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menguji kegenapan dan keganjilan sebuah fungsi dengan membandingkan f(−x) terhadap f(x) serta terhadap −f(x) pada seluruh domain.",
                 "Cakupan": "Syarat genap f(−x) = f(x); syarat ganjil f(−x) = −f(x); fungsi yang tidak genap sekaligus tidak ganjil; pengujian pada polinomial berpangkat genap dan ganjil; pengujian pada fungsi rasional.",
@@ -1133,6 +1213,7 @@
             },
             {
               "title": "Periode dan periode fundamental",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan periode sebuah fungsi periodik serta membedakan periode fundamental dari kelipatannya yang juga memenuhi definisi.",
                 "Cakupan": "Definisi f(x + T) = f(x); periode sin x dan cos x bernilai 2π; periode tan x bernilai π; pengaruh koefisien dalam pada periode; pencarian periode fundamental.",
@@ -1148,6 +1229,7 @@
             },
             {
               "title": "Kaitan simetri dengan kemudahan melukis kurva",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memanfaatkan sifat genap dan ganjil untuk mengurangi separuh pekerjaan melukis grafik sekaligus memeriksa kebenaran hasil lukisannya.",
                 "Cakupan": "Pelukisan separuh domain lalu pencerminan terhadap sumbu y untuk fungsi genap; pemutaran setengah putaran terhadap titik asal untuk fungsi ganjil; pemakaian simetri untuk memeriksa tabel nilai.",
@@ -1163,6 +1245,7 @@
             },
             {
               "title": "Fungsi dengan dua sifat simetri sekaligus",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali fungsi yang genap sekaligus periodik atau ganjil sekaligus periodik serta menyimpulkan konsekuensi gabungan kedua sifat tersebut.",
                 "Cakupan": "cos x yang genap dan berperiode 2π; sin x yang ganjil dan berperiode 2π; fungsi konstan sebagai kasus yang genap sekaligus ganjil; akibat gabungan sifat pada pengulangan nilai di empat kuadran.",
@@ -1178,6 +1261,7 @@
             },
             {
               "title": "Kasus batas: mengira −f(x) sama dengan f(−x)",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membedakan −f(x) sebagai pencerminan terhadap sumbu x dari f(−x) sebagai pencerminan terhadap sumbu y serta menghindari galat pada uji keganjilan.",
                 "Cakupan": "Makna grafik −f(x) dan f(−x); contoh fungsi yang memenuhi salah satu tetapi tidak keduanya; akibat galat pada kesimpulan keganjilan; verifikasi memakai satu titik.",
@@ -1196,12 +1280,14 @@
         {
           "number": 15,
           "title": "Trigonometri radian, lingkaran satuan, dan nilai fungsi",
+          "catatan": "",
           "fokus": "Ukuran radian sebagai bahasa baku kalkulus, lingkaran satuan sebagai sumber definisi koordinat, dan evaluasi nilai eksak sudut istimewa di keempat kuadran.",
           "capaian": "Pembaca dapat mengonversi derajat ke radian dan sebaliknya, mengevaluasi keenam fungsi trigonometri pada sudut radian istimewa, serta menghitung panjang busur dan luas juring.",
           "batas": "Tanpa aturan sinus dan kosinus serta tanpa penyelesaian segitiga sembarang yang menjadi milik berkas Trigonometri Buku 13; identitas kerja dibahas terpisah pada Bab 16.",
           "subbab": [
             {
               "title": "Radian, hubungan 2π = 360°, dan konversi dua arah",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami radian sebagai ukuran sudut berbasis perbandingan busur terhadap jari-jari dan dapat mengonversi sudut antara derajat dan radian pada dua arah.",
                 "Cakupan": "Definisi satu radian sebagai sudut dengan busur sepanjang jari-jari; hubungan 2π rad = 360°; faktor konversi π/180 dan 180/π; sudut istimewa dalam kedua satuan.",
@@ -1217,6 +1303,7 @@
             },
             {
               "title": "Lingkaran satuan dengan x = cos θ dan y = sin θ",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendefinisikan kosinus dan sinus sebagai koordinat titik pada lingkaran satuan serta membaca nilai keduanya dari kedudukan sisi akhir sudut.",
                 "Cakupan": "Lingkaran satuan x² + y² = 1; titik (cos θ, sin θ); pengukuran θ berlawanan arah jarum jam dari sumbu x positif; tanda fungsi per kuadran; definisi tan θ sebagai sin θ/cos θ.",
@@ -1232,6 +1319,7 @@
             },
             {
               "title": "Panjang busur s = rθ dan luas juring lingkaran",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menghitung panjang busur dan luas juring lingkaran dengan sudut dalam radian serta menjelaskan mengapa rumusnya sederhana hanya pada satuan itu.",
                 "Cakupan": "Rumus s = rθ; rumus luas juring L = ½r²θ; perbandingan busur terhadap keliling penuh; penerapan pada roda berputar dan kecepatan sudut; syarat θ dalam radian.",
@@ -1247,6 +1335,7 @@
             },
             {
               "title": "Nilai eksak sudut istimewa dan tanda fungsi per kuadran",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengevaluasi keenam fungsi trigonometri pada sudut istimewa secara eksak dan menentukan tanda tiap fungsi di keempat kuadran.",
                 "Cakupan": "Nilai untuk 0, π/6, π/4, π/3, dan π/2 beserta kelipatannya; pola segitiga 30-60-90 dan 45-45-90 sebagai sumber nilai; aturan tanda per kuadran; sudut negatif dan sudut lebih dari 2π.",
@@ -1262,6 +1351,7 @@
             },
             {
               "title": "Kasus batas: menurunkan rumus turunan saat sudut masih dalam derajat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menjelaskan mengapa seluruh rumus turunan trigonometri mengandaikan radian serta menunjukkan faktor koreksi yang muncul bila derajat dipakai.",
                 "Cakupan": "Asal faktor π/180 pada hasil bagi sin h/h bila h dalam derajat; akibatnya pada rumus turunan sin dan cos; kebiasaan mengubah satuan sebelum menurunkan; contoh galat numerik.",
@@ -1280,12 +1370,14 @@
         {
           "number": 16,
           "title": "Identitas trigonometri kerja kalkulus",
+          "catatan": "",
           "fokus": "Kumpulan identitas trigonometri yang benar-benar dipakai pada diferensiasi dan integrasi beserta manipulasi aljabar untuk mengubah bentuk sebuah ekspresi.",
           "capaian": "Pembaca dapat menurunkan tiga bentuk identitas Pythagoras, memakai identitas sudut rangkap dan penurunan pangkat, serta mengubah bentuk ekspresi trigonometri agar perhitungannya lebih sederhana.",
           "batas": "Tanpa pembuktian menyeluruh seluruh identitas yang menjadi milik berkas Trigonometri Buku 04 sampai 07; hanya identitas yang muncul pada kerja kalkulus yang diturunkan dan dilatihkan di sini.",
           "subbab": [
             {
               "title": "Identitas Pythagoras dan tiga bentuk turunannya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menurunkan identitas Pythagoras dari lingkaran satuan lalu memperoleh dua bentuk turunannya dengan membagi seluruh suku oleh kuadrat fungsi.",
                 "Cakupan": "Kesamaan sin²x + cos²x = 1; bentuk 1 + tan²x = sec²x; bentuk 1 + cot²x = csc²x; pemakaian untuk menukar kuadrat sinus dengan kosinus dan sebaliknya.",
@@ -1301,6 +1393,7 @@
             },
             {
               "title": "Identitas sudut rangkap untuk sinus dan kosinus",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyatakan sinus dan kosinus sudut rangkap melalui fungsi sudut tunggal serta memilih bentuk cos 2x yang sesuai dengan data yang tersedia.",
                 "Cakupan": "Kesamaan sin 2x = 2 sin x cos x; tiga bentuk cos 2x yaitu cos²x − sin²x, 2cos²x − 1, dan 1 − 2sin²x; pemilihan bentuk berdasarkan fungsi yang diketahui; penyederhanaan hasil kali.",
@@ -1316,6 +1409,7 @@
             },
             {
               "title": "Bentuk penurunan pangkat untuk kuadrat sinus dan kosinus",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menurunkan identitas penurunan pangkat dari cos 2x lalu memakainya untuk menghapus kuadrat pada sebuah ekspresi trigonometri.",
                 "Cakupan": "Bentuk sin²x = (1 − cos 2x)/2; bentuk cos²x = (1 + cos 2x)/2; penurunannya dari 1 − 2sin²x; pemakaian berulang untuk pangkat empat; penghapusan hasil kali dua kuadrat.",
@@ -1331,6 +1425,7 @@
             },
             {
               "title": "Jumlah dan selisih sudut sebagai alat ubah bentuk",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memakai identitas jumlah dan selisih sudut untuk mengubah hasil kali fungsi trigonometri menjadi jumlah atau sebaliknya.",
                 "Cakupan": "Bentuk sin(a ± b) = sin a cos b ± cos a sin b; bentuk cos(a ± b) = cos a cos b ∓ sin a sin b; penurunan identitas hasil kali ke jumlah; evaluasi sudut yang tidak istimewa.",
@@ -1346,6 +1441,7 @@
             },
             {
               "title": "Kasus batas: memakai identitas pada sudut yang tidak sepadan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendeteksi pemakaian identitas pada sudut yang tidak sepadan, misalnya menyamakan sin 2x dengan 2 sin x, lalu memperbaiki langkah lewat substitusi sudut.",
                 "Cakupan": "Galat sin 2x = 2 sin x pada x = π/6; galat menguraikan sin(x²) dengan identitas sudut rangkap; pembedaan argumen 2x dari argumen x²; pemeriksaan identitas memakai satu nilai numerik.",
@@ -1364,12 +1460,14 @@
         {
           "number": 17,
           "title": "Fungsi eksponensial, bilangan e, dan logaritma natural",
+          "catatan": "",
           "fokus": "Pertumbuhan eksponensial berbasis aˣ, asal bilangan e dari pertumbuhan berkesinambungan, serta logaritma natural sebagai invers fungsi eksponensial alami.",
           "capaian": "Pembaca dapat mengevaluasi dan menyederhanakan bentuk eksponensial-logaritmik, menjelaskan makna bilangan e, mengubah basis logaritma, serta menentukan domain dan range kedua fungsi.",
           "batas": "Tanpa turunan aˣ maupun ln x yang menjadi milik Buku 04 Bab 6 dan tanpa model logistik yang dibahas di Buku 30 Bab 4; limit yang mendefinisikan e diperkenalkan secara intuitif lewat nilai numerik.",
           "subbab": [
             {
               "title": "Fungsi aˣ dengan syarat a > 0 dan a ≠ 1",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali fungsi eksponensial dari bentuknya, menjelaskan alasan syarat pada basisnya, dan membedakan pertumbuhan dari peluruhan.",
                 "Cakupan": "Bentuk f(x) = aˣ dengan a > 0; alasan a ≠ 1 ditolak; alasan basis negatif tidak dipakai; sifat a > 1 sebagai pertumbuhan dan 0 < a < 1 sebagai peluruhan; titik tetap (0, 1).",
@@ -1385,6 +1483,7 @@
             },
             {
               "title": "Bilangan e dari pertumbuhan berkesinambungan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami asal bilangan e dari proses pertumbuhan yang dimampatkan menjadi berulang tanpa batas dan dapat memakai bentuk eˣ sebagai basis alami.",
                 "Cakupan": "Bentuk (1 + 1/n)ⁿ yang mendekati e; nilai e ≈ 2,71828; makna pertumbuhan berkesinambungan; perbandingan majemuk diskret dengan majemuk kontinu; alasan e menjadi basis alami kalkulus.",
@@ -1400,6 +1499,7 @@
             },
             {
               "title": "ln x sebagai invers exp beserta pasangan domain dan range",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memakai logaritma natural sebagai invers fungsi eksponensial alami serta menentukan domain dan range keduanya dari hubungan invers tersebut.",
                 "Cakupan": "Definisi ln x = y tepat bila eʸ = x; domain ln x yaitu x > 0 dengan range ℝ; domain eˣ yaitu ℝ dengan range (0, ∞); sifat ln(eˣ) = x dan e^(ln x) = x; nilai ln 1 dan ln e.",
@@ -1415,6 +1515,7 @@
             },
             {
               "title": "Sifat logaritma dan perubahan basis",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menerapkan sifat logaritma pada hasil kali, hasil bagi, dan pangkat serta mengubah logaritma sebarang basis menjadi logaritma natural.",
                 "Cakupan": "Sifat ln(xy) = ln x + ln y; sifat ln(x/y) = ln x − ln y; sifat ln(xⁿ) = n ln x untuk x > 0; rumus perubahan basis log_b x = ln x/ln b; penerapan pada basis 10 dan basis 2.",
@@ -1430,6 +1531,7 @@
             },
             {
               "title": "Kasus batas: menganggap ln(x²) sama dengan 2 ln x tanpa nilai mutlak",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menunjukkan bahwa penyederhanaan ln(x²) = 2 ln x hanya sah untuk x positif lalu memperbaiki bentuknya dengan menyisipkan nilai mutlak.",
                 "Cakupan": "Perbandingan domain kedua bentuk; contoh numerik pada x negatif; bentuk benar ln(x²) = 2 ln|x|; akibat galat pada penyelesaian persamaan dan pada hasil integrasi.",
@@ -1448,12 +1550,14 @@
         {
           "number": 18,
           "title": "Fungsi sepotong-sepotong dan fungsi tangga",
+          "catatan": "",
           "fokus": "Kurva dengan aturan berbeda per wilayah, evaluasi tepat di titik percabangan, serta fungsi lantai dan fungsi atap sebagai contoh baku fungsi tangga.",
           "capaian": "Pembaca dapat membaca notasi kurung kurawal, mengevaluasi fungsi sepotong di sekitar dan tepat pada titik batas, serta menggambar fungsi lantai dan nilai mutlak sebagai fungsi sepotong.",
           "batas": "Tanpa definisi kekontinuan dan tanpa klasifikasi diskontinuitas yang menjadi milik Buku 03 Bab 9 sampai Bab 10; fungsi sepotong diperkenalkan sebagai aturan, bukan sebagai objek limit.",
           "subbab": [
             {
               "title": "Notasi kurung kurawal dan cara membaca syarat wilayah",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membaca definisi fungsi sepotong dari notasi kurung kurawal lalu menentukan aturan mana yang berlaku untuk sebuah masukan tertentu.",
                 "Cakupan": "Bentuk notasi kurung kurawal dengan syarat di sebelah kanan; urutan pemeriksaan syarat; wilayah yang saling lepas dan yang menutupi seluruh domain; masukan yang tidak tercakup syarat mana pun.",
@@ -1469,6 +1573,7 @@
             },
             {
               "title": "Evaluasi tepat di titik percabangan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengevaluasi fungsi sepotong tepat di titik percabangan serta membedakan nilai fungsi di titik itu dari nilai pada kedua sisi sekitarnya.",
                 "Cakupan": "Pemakaian syarat yang memuat tanda kesamaan; perhitungan nilai kiri dan nilai kanan titik percabangan secara terpisah; kasus titik percabangan yang tidak termasuk domain; penulisan kesimpulan yang tegas.",
@@ -1484,6 +1589,7 @@
             },
             {
               "title": "Fungsi lantai dan fungsi atap beserta grafiknya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengevaluasi fungsi lantai dan fungsi atap serta menjelaskan mengapa grafiknya berbentuk tangga dengan lompatan di setiap bilangan bulat.",
                 "Cakupan": "Definisi ⌊x⌋ sebagai bilangan bulat terbesar yang tidak melebihi x; definisi ⌈x⌉ sebagai bilangan bulat terkecil yang tidak kurang dari x; evaluasi pada masukan bulat dan non-bulat; hubungan ⌈x⌉ = −⌊−x⌋.",
@@ -1499,6 +1605,7 @@
             },
             {
               "title": "Nilai mutlak ditulis sebagai fungsi sepotong",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menulis ulang fungsi nilai mutlak sebagai fungsi sepotong dua aturan lalu memakai bentuk itu untuk mengevaluasi dan menggambar grafiknya.",
                 "Cakupan": "Bentuk |x| = x untuk x ≥ 0 dan −x untuk x < 0; penerapan pada |2x − 3|; penggabungan dengan fungsi lain; pembacaan grafik berbentuk V dari dua aturan linear.",
@@ -1514,6 +1621,7 @@
             },
             {
               "title": "Kasus batas: memakai aturan wilayah yang salah di titik batas",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendiagnosis galat pemilihan aturan pada titik batas wilayah lalu memperbaikinya dengan menajamkan tanda ketidaksamaan pada syaratnya.",
                 "Cakupan": "Galat memakai aturan x < c pada masukan x = c; galat akibat dua syarat yang tumpang tindih; perbaikan dengan menajamkan syarat; pemeriksaan ulang titik batas di sekitar setiap cabang.",
@@ -1532,12 +1640,14 @@
         {
           "number": 19,
           "title": "Fungsi invers: kekonekan, restriksi domain, dan grafik cermin",
+          "catatan": "",
           "fokus": "Syarat keterbalikan sebuah fungsi, algoritma memperoleh invers dengan menukar peubah, dan peran restriksi domain agar fungsi kuadratik maupun akar memiliki invers.",
           "capaian": "Pembaca dapat menguji kekonekan secara aljabar, menentukan invers beserta domain dan range barunya, membatasi domain fungsi yang tidak konek, serta menjelaskan hubungan grafik fungsi dengan grafik inversnya.",
           "batas": "Tanpa rumus turunan fungsi invers yang menjadi milik Buku 07 Bab 9 dan tanpa grafik invers sebagai bahasan utama; cabang utama invers trigonometri hanya disiapkan, tidak diturunkan sifat-sifatnya.",
           "subbab": [
             {
               "title": "Fungsi satu-ke-satu sebagai syarat keterbalikan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menguji apakah sebuah fungsi satu-ke-satu secara aljabar serta menjelaskan mengapa sifat itu menjadi syarat bagi keberadaan invers yang berupa fungsi.",
                 "Cakupan": "Definisi satu-ke-satu lewat implikasi f(a) = f(b) mengakibatkan a = b; pengujian pada fungsi linear dan kuadrat; fungsi yang gagal karena bersifat genap; hubungan kekonekan dengan keterbalikan.",
@@ -1553,6 +1663,7 @@
             },
             {
               "title": "Algoritma menukar x dan y beserta domain dan range invers",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memperoleh rumus invers dengan menukar peubah lalu menyelesaikan persamaan, serta menetapkan domain dan range invers dari fungsi asalnya.",
                 "Cakupan": "Langkah menulis y = f(x); penukaran menjadi x = f(y); penyelesaian terhadap y; penulisan hasil sebagai f⁻¹(x); penentuan domain invers dari range asal dan range invers dari domain asal.",
@@ -1568,6 +1679,7 @@
             },
             {
               "title": "Restriksi domain pada fungsi kuadratik dan fungsi akar",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membatasi domain fungsi yang tidak konek sehingga inversnya ada, lalu memilih restriksi yang paling lazim beserta alasan pemilihannya.",
                 "Cakupan": "Restriksi f(x) = x² pada [0, ∞) sehingga inversnya √x; restriksi pada (−∞, 0] yang memberi invers −√x; pemilihan cabang baku; akibat restriksi terhadap range invers.",
@@ -1583,6 +1695,7 @@
             },
             {
               "title": "Persiapan cabang utama invers trigonometri",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami mengapa invers trigonometri memerlukan pemilihan interval serta dapat menyebutkan cabang utama arcsin, arccos, dan arctan beserta domainnya.",
                 "Cakupan": "Alasan periodisitas membuat fungsi trigonometri tidak konek; cabang utama arcsin pada [−π/2, π/2]; cabang arccos pada [0, π]; cabang arctan pada (−π/2, π/2); domain tiap invers.",
@@ -1598,6 +1711,7 @@
             },
             {
               "title": "Kasus batas: menukar f⁻¹(x) dengan 1/f(x)",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membedakan invers fungsi dari resiprokalnya, menunjukkan akibat galat pada nilai dan domain, serta membiasakan notasi yang tegas.",
                 "Cakupan": "Makna f⁻¹(x) sebagai invers dan 1/f(x) sebagai resiprokal; contoh pada f(x) = 2x; kasus kebetulan berimpit pada f(x) = 1/x; penulisan notasi yang menghindari ambiguitas.",
@@ -1616,12 +1730,14 @@
         {
           "number": 20,
           "title": "Perilaku grafik: akar, multiplisitas, dan ujung kurva",
+          "catatan": "",
           "fokus": "Pembentukan perkiraan grafik polinomial tanpa alat turunan melalui akar beserta multiplisitasnya, koefisien utama, dan perilaku kedua ujung kurva.",
           "capaian": "Pembaca dapat menentukan titik potong sumbu, menafsirkan multiplisitas akar terhadap bentuk kurva di titik itu, memprediksi perilaku ujung dari suku berderajat tertinggi, dan menguji dugaan sketsa dengan nilai uji.",
           "batas": "Tanpa uji turunan pertama dan kedua yang menjadi milik Buku 06 Bab 3 sampai Bab 5 dan tanpa limit formal; perilaku ujung dijelaskan lewat tanda suku utama, bukan lewat notasi limit.",
           "subbab": [
             {
               "title": "Titik potong sumbu dan akar berulang",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan seluruh titik potong grafik dengan kedua sumbu serta mengenali akar berulang dari bentuk faktorisasi sebuah polinomial.",
                 "Cakupan": "Titik potong sumbu y dari nilai f(0); titik potong sumbu x dari akar polinomial; akar berulang sebagai faktor berpangkat lebih dari satu; perbandingan banyaknya akar real dengan derajat.",
@@ -1637,6 +1753,7 @@
             },
             {
               "title": "Multiplisitas ganjil memotong dan genap menyinggung",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membedakan perilaku grafik di akar bermultiplisitas ganjil dari akar bermultiplisitas genap serta menjelaskan alasannya lewat tanda faktor.",
                 "Cakupan": "Akar multiplisitas ganjil yang memotong sumbu x; akar multiplisitas genap yang menyinggung dan tidak berganti tanda; pengaruh besar multiplisitas terhadap kedataran kurva; verifikasi lewat nilai uji dua sisi.",
@@ -1652,6 +1769,7 @@
             },
             {
               "title": "Perilaku ujung kurva dari suku berderajat tertinggi",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memprediksi arah kedua ujung grafik polinomial dari derajat dan tanda koefisien utamanya tanpa menghitung nilai fungsi yang sangat besar.",
                 "Cakupan": "Dominasi suku aₙxⁿ untuk |x| besar; empat kombinasi derajat genap dan ganjil dengan koefisien positif dan negatif; perbandingan pertumbuhan antarsuku; tafsiran arah naik dan turun di ujung.",
@@ -1667,6 +1785,7 @@
             },
             {
               "title": "Menguji dugaan sketsa dengan nilai uji dan pertidaksamaan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memeriksa kebenaran sebuah sketsa grafik dengan menghitung nilai fungsi pada titik uji lalu membandingkannya dengan bentuk yang digambar.",
                 "Cakupan": "Pemilihan titik uji di antara akar-akar; perhitungan nilai fungsi pada titik uji; pemeriksaan tanda dan letak relatif kurva terhadap sumbu; pemakaian pertidaksamaan untuk memastikan tidak ada potong tambahan.",
@@ -1682,6 +1801,7 @@
             },
             {
               "title": "Kasus batas: menganggap jumlah akar real sama dengan derajat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menolak anggapan bahwa polinomial berderajat n selalu memiliki n akar real serta menghitung kekurangan akar real lewat faktor kuadrat tak tereduksi.",
                 "Cakupan": "Contoh polinomial derajat tiga dengan satu akar real; contoh polinomial derajat empat tanpa akar real; peran pasangan akar kompleks; cara memastikan banyaknya akar real dari faktorisasi.",
@@ -1700,12 +1820,14 @@
         {
           "number": 21,
           "title": "Fungsi rasional: faktor sekutu dan titik lubang terhapuskan",
+          "catatan": "",
           "fokus": "Pembatalan faktor sekutu pada fungsi rasional sebagai sumber diskontinuitas terhapuskan beserta penentuan koordinat titik lubang yang dihasilkannya.",
           "capaian": "Pembaca dapat menentukan lokasi lubang dari faktor sekutu, menghitung koordinatnya secara aljabar, membedakan lubang dari titik tempat penyebut nol tanpa faktor sekutu, dan menuliskan domain fungsi hasil penyederhanaan.",
           "batas": "Tanpa pembahasan asimtot datar, tegak, dan miring yang menjadi milik Buku 06 Bab 6 sampai Bab 8; nilai di lubang ditentukan lewat penyederhanaan aljabar, bukan lewat notasi limit formal.",
           "subbab": [
             {
               "title": "Faktor sekutu sebagai pembentuk titik lubang",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali faktor sekutu pada pembilang dan penyebut fungsi rasional serta menjelaskan mengapa faktor itu menghasilkan satu titik yang hilang dari grafik.",
                 "Cakupan": "Ciri faktor sekutu pada bentuk terfaktor; perbedaannya dari faktor yang hanya ada di penyebut; akibat pembatalan terhadap grafik; banyaknya lubang yang mungkin muncul pada satu fungsi.",
@@ -1721,6 +1843,7 @@
             },
             {
               "title": "Koordinat lubang dari penyederhanaan aljabar",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menghitung ordinat sebuah titik lubang dengan menyubstitusi absisnya ke bentuk fungsi yang sudah disederhanakan lebih dulu.",
                 "Cakupan": "Prosedur menyederhanakan lalu menyubstitusi; kasus ordinat bernilai nol sehingga lubang terletak pada sumbu x; kasus faktor sekutu berpangkat dua; penulisan koordinat lubang sebagai pasangan absis dan ordinat.",
@@ -1736,6 +1859,7 @@
             },
             {
               "title": "Beda lubang dan penyebut nol tanpa faktor sekutu",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat membedakan titik lubang dari titik tempat penyebut nol tanpa faktor sekutu serta menjelaskan akibat masing-masing pada grafik dan pada domain.",
                 "Cakupan": "Ciri titik dengan penyebut nol tanpa faktor sekutu; bentuk 0/0 sebagai penanda lubang sedangkan bentuk tak nol dibagi nol sebagai penanda titik lain; akibat keduanya pada domain; pemeriksaan lewat faktorisasi.",
@@ -1751,6 +1875,7 @@
             },
             {
               "title": "Menuliskan domain fungsi hasil penyederhanaan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menuliskan domain fungsi rasional hasil penyederhanaan dengan tetap mempertahankan seluruh pengecualian yang berasal dari fungsi asalnya.",
                 "Cakupan": "Pengumpulan pengecualian dari penyebut asal; pengecualian tambahan akibat faktor sekutu; penulisan domain hasil dalam notasi interval gabungan; pembedaan domain bentuk sederhana dari domain fungsi asal.",
@@ -1766,6 +1891,7 @@
             },
             {
               "title": "Kasus batas: menganggap fungsi tersederhana identik dengan fungsi aslinya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menunjukkan bahwa fungsi hasil penyederhanaan tidak identik dengan fungsi aslinya karena selisih domain, serta membiasakan penulisan syarat pada setiap penyederhanaan.",
                 "Cakupan": "Perbandingan f(x) = (x² − 9)/(x − 3) dengan g(x) = x + 3; selisih domain keduanya; akibatnya pada evaluasi di x = 3; kebiasaan menuliskan syarat setelah pembatalan faktor.",
@@ -1784,12 +1910,14 @@
         {
           "number": 22,
           "title": "Kurva parametrik dan koordinat kutub dasar",
+          "catatan": "",
           "fokus": "Kurva yang dibangkitkan oleh sebuah parameter serta kedudukan titik yang dinyatakan lewat jarak dan sudut, beserta konversi antarkedua representasi itu dan Kartesius.",
           "capaian": "Pembaca dapat membaca persamaan parametrik beserta arah grafiknya, mengeliminasi parameter dengan syarat wilayahnya, dan mengubah persamaan antara koordinat kutub, parametrik, serta Kartesius.",
           "batas": "Tanpa panjang busur yang menjadi milik Buku 13 Bab 5 dan tanpa integral lipat pada koordinat kutub yang dibahas di Buku 20 Bab 3; konversi dibatasi pada kurva dasar.",
           "subbab": [
             {
               "title": "Parameter sebagai peubah bantu dan grafik berarah",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami peran parameter sebagai peubah yang membangkitkan koordinat titik serta dapat menentukan arah pergerakan grafik ketika parameternya bertambah.",
                 "Cakupan": "Bentuk x = f(t) dan y = g(t); domain parameter; arah grafik dari nilai t yang menaik; contoh garis dan parabola parametrik; perbedaan grafik parametrik dari grafik fungsi biasa.",
@@ -1805,6 +1933,7 @@
             },
             {
               "title": "Eliminasi parameter beserta syarat wilayahnya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengeliminasi parameter untuk memperoleh persamaan Kartesius sebuah kurva serta mempertahankan syarat wilayah yang diwarisi dari domain parameter.",
                 "Cakupan": "Penyelesaian t dari salah satu persamaan; substitusi ke persamaan lainnya; pemindahan syarat domain t menjadi syarat pada x atau y; kasus parameter trigonometri yang memakai identitas.",
@@ -1820,6 +1949,7 @@
             },
             {
               "title": "Hubungan x = r cos θ, y = r sin θ, dan r² = x² + y²",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengubah persamaan antara koordinat kutub dan Kartesius memakai tiga hubungan dasar serta mengenali bentuk paling sederhana di tiap sistem.",
                 "Cakupan": "Tiga hubungan dasar konversi; perubahan persamaan lingkaran dan garis ke kutub; perubahan persamaan kutub ke Kartesius; pemakaian r² = x² + y² untuk menghindari tanda akar.",
@@ -1835,6 +1965,7 @@
             },
             {
               "title": "Kurva r konstan serta garis yang melalui titik asal",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mengenali dan melukis dua keluarga kurva kutub paling dasar, yaitu lingkaran berjari-jari konstan dan garis lurus yang melalui titik asal.",
                 "Cakupan": "Kurva r = a sebagai lingkaran berpusat di titik asal; kurva θ = c sebagai garis melalui titik asal; persamaan gabungan yang membatasi wilayah sudut; konversi keduanya ke bentuk Kartesius.",
@@ -1850,6 +1981,7 @@
             },
             {
               "title": "Kasus batas: eliminasi parameter yang melebarkan domain dan tafsir r negatif",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat mendeteksi dua galat representasi kurva, yaitu eliminasi parameter yang melebarkan domain serta penolakan terhadap r negatif pada koordinat kutub.",
                 "Cakupan": "Contoh eliminasi yang menghasilkan kurva lebih luas; contoh titik dengan r negatif beserta padanannya; prosedur memeriksa kesetaraan dua representasi; penulisan kembali syarat wilayah yang hilang.",
@@ -1868,12 +2000,14 @@
         {
           "number": 23,
           "title": "Laju perubahan rata-rata dan hasil bagi beda hingga",
+          "catatan": "",
           "fokus": "Rasio perubahan dua titik pada sebuah kurva sebagai jembatan menuju turunan, serta penyusunan dan penyederhanaan hasil bagi beda hingga untuk fungsi umum.",
           "capaian": "Pembaca dapat menyusun hasil bagi [f(x + h) − f(x)]/h untuk berbagai fungsi, menyederhanakannya melalui faktorisasi atau konjugat, dan menafsirkan maknanya sebagai kemiringan garis sekan.",
           "batas": "Tanpa mengambil batas h menuju 0 dan tanpa notasi turunan yang menjadi milik Buku 04 Bab 1; penyederhanaan berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.",
           "subbab": [
             {
               "title": "Δy/Δx sebagai kemiringan garis sekan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca memahami hasil bagi perubahan sebagai kemiringan garis yang menghubungkan dua titik pada kurva serta dapat menghitungnya dari pasangan koordinat.",
                 "Cakupan": "Definisi garis sekan; perhitungan Δy/Δx dari dua titik pada kurva; tafsiran hasil bagi sebagai laju perubahan rata-rata; perbandingan dua pasangan titik pada kurva yang sama.",
@@ -1889,6 +2023,7 @@
             },
             {
               "title": "Menyusun hasil bagi beda hingga untuk fungsi umum",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyusun hasil bagi beda hingga untuk fungsi umum dengan peubah tambahan h lalu menguraikan setiap sukunya secara sistematis.",
                 "Cakupan": "Bentuk baku hasil bagi beda hingga; penguraian f(x + h) untuk polinomial, rasional, dan akar; penataan suku agar faktor h terlihat; pencantuman syarat h ≠ 0.",
@@ -1904,6 +2039,7 @@
             },
             {
               "title": "Penyederhanaan melalui faktorisasi dan perkalian konjugat",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menyederhanakan hasil bagi beda hingga yang memuat pecahan atau akar dengan memakai faktorisasi maupun perkalian konjugat.",
                 "Cakupan": "Penyamaan penyebut untuk fungsi rasional; pengeluaran faktor h pada pembilang; perkalian konjugat untuk fungsi akar; penyederhanaan hasil akhir beserta syarat h ≠ 0.",
@@ -1919,6 +2055,7 @@
             },
             {
               "title": "Hasil bagi beda hingga sebagai alat ukur perubahan",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memakai hasil bagi beda hingga sebagai alat ukur laju perubahan rata-rata baik pada data diskret maupun pada model fungsi satu peubah.",
                 "Cakupan": "Pemakaian pada data diskret dua titik; pemakaian pada model fungsi kontinu; pemilihan lebar interval pengukuran; tafsiran satuan hasil bagi dalam konteks fisis.",
@@ -1934,6 +2071,7 @@
             },
             {
               "title": "Kasus batas: menyederhanakan h tanpa memeriksa syarat h ≠ 0",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menunjukkan mengapa pencoretan h pada hasil bagi beda hingga wajib disertai syarat h ≠ 0 serta menjelaskan akibat bila syarat itu dibuang.",
                 "Cakupan": "Asal bentuk 0/0 pada h = 0; makna pencoretan h sebagai penyederhanaan bersyarat; akibat membuang syarat terhadap pernyataan kesamaan fungsi; kebiasaan menuliskan syarat pada langkah akhir.",
@@ -1952,12 +2090,14 @@
         {
           "number": 24,
           "title": "Formulasi fungsi model dari kendala geometri dan fisis",
+          "catatan": "",
           "fokus": "Penerjemahan deskripsi verbal dan gambar menjadi fungsi satu peubah melalui pemilihan peubah, pemakaian kendala untuk eliminasi, dan pembatasan domain fisis.",
           "capaian": "Pembaca dapat menyusun fungsi model dari soal kendala, mengeliminasi peubah kedua memakai hubungan yang tersedia, menentukan domain fisis beserta alasannya, serta menguji model dengan dimensi dan kasus batas.",
           "batas": "Tanpa optimasi melalui turunan yang menjadi milik Buku 05 Bab 3 dan tanpa laju berkaitan yang dibahas di Buku 04 Bab 7; model dibatasi pada satu peubah bebas.",
           "subbab": [
             {
               "title": "Memilih peubah dan menuliskan relasi awal",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memilih peubah yang paling efisien dalam sebuah soal kendala lalu menuliskan relasi awal yang menghubungkan seluruh besaran yang disebutkan.",
                 "Cakupan": "Pemilihan peubah bebas dan peubah terikat; penulisan besaran sasaran sebagai ungkapan dua peubah lebih dulu; pencatatan satuan setiap besaran; pendataan relasi yang tersedia dari soal.",
@@ -1973,6 +2113,7 @@
             },
             {
               "title": "Kendala geometri untuk mengeliminasi variabel kedua",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memakai kendala geometri atau fisis dalam soal untuk menghapus peubah kedua sehingga model tersisa sebagai fungsi satu peubah.",
                 "Cakupan": "Kendala keliling dan luas; kendala teorema Pythagoras pada bentuk segitiga; kendala perbandingan pada bangun serupa; substitusi hasil penyelesaian kendala ke relasi awal.",
@@ -1988,6 +2129,7 @@
             },
             {
               "title": "Batas domain fisis dan alasan penetapannya",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menentukan domain model dari makna fisis peubahnya serta menjelaskan alasan setiap batas yang diberlakukan pada domain itu.",
                 "Cakupan": "Syarat besaran panjang dan waktu yang tidak negatif; syarat penyebut tidak nol pada model rasional; batas atas dari kendala bahan atau kapasitas; penulisan domain beserta alasan tiap ujungnya.",
@@ -2003,6 +2145,7 @@
             },
             {
               "title": "Uji dimensi serta uji kasus batas model",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat memeriksa kewajaran sebuah model fungsi melalui kesesuaian satuan setiap sukunya dan melalui perilakunya pada kasus batas domain.",
                 "Cakupan": "Pemeriksaan satuan setiap suku; uji kasus batas ketika peubah mendekati ujung domain; pembandingan nilai model dengan taksiran kasar; tindakan yang diambil bila salah satu uji gagal.",
@@ -2018,6 +2161,7 @@
             },
             {
               "title": "Kasus batas: memakai domain aljabar penuh untuk besaran fisis",
+              "catatan": "",
               "brief": {
                 "Tujuan": "Pembaca dapat menunjukkan akibat pemakaian domain aljabar penuh pada model besaran fisis lalu memperbaiki domain beserta tafsiran hasil yang diperoleh.",
                 "Cakupan": "Contoh model luas dengan domain aljabar seluruh ℝ; nilai negatif yang tidak bermakna sebagai besaran; titik ujung yang menghasilkan bangun degenerasi; penulisan ulang domain beserta alasan fisisnya.",
