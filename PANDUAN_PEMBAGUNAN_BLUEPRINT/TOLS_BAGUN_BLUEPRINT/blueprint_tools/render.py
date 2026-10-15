@@ -1,8 +1,35 @@
-"""Render model Blueprint ke Markdown dengan layout yang sama dengan Aljabar.md.
+"""Render model Blueprint ke Markdown dengan layout Operator 2026-10-16.
 
-Layout ini harus identik byte per byte dengan berkas referensi. parse.py
-memakai layout yang sama, sehingga render(parse(teks)) == teks adalah uji
-konformansi layout.
+Layout ini ditetapkan Operator menggantikan layout lama yang memakai bagian
+`## DAFTAR JUDUL EBOOK` dan pembungkus `<details>` per buku. Polanya:
+
+    # Judul buku
+
+    <details>
+    <summary><strong>Bab 1: judul bab</strong></summary>
+
+    **Catatan:** satu paragraf karangan Executor, diaudit Auditor
+
+    <details>
+    <summary><strong>A. judul subbab</strong></summary>
+
+    **Catatan:** satu paragraf
+
+    **Brief:**
+    - **Tujuan:** ...
+    ... sepuluh label Pasal 8 ...
+
+    </details>
+
+    </details>
+
+Satu berkas memuat satu buku, jadi judul buku adalah heading tingkat-1 berkas
+dan tidak ada lagi metadata buku di antara judul dan Bab 1. Berkas warisan yang
+memuat lebih dari satu buku memakai heading tingkat-2 per buku dan dipisahkan
+`---`, supaya isinya tetap dapat dipindahkan tanpa kehilangan apa pun.
+
+parse.py memakai layout yang sama, sehingga `render(parse(teks)) == teks`
+adalah uji konformansi layout.
 """
 
 from __future__ import annotations
@@ -11,35 +38,49 @@ from . import rules
 from .model import Blueprint, Buku, letter
 
 
-def render_book(book: Buku) -> str:
-    out = [f"<details>\n<summary><strong>Buku {book.number:02d}: {book.title}</strong></summary>\n\n"]
-    for label, value in book.meta.items():
-        out.append(f"**{label}:** {value}\n\n")
-    for bab in book.bab:
-        out.append(f"<details>\n<summary><strong>Bab {bab.number}: {bab.title}</strong></summary>\n\n")
-        out.append(
-            f"**Fokus bab:** {bab.fokus}\n\n"
-            f"**Capaian bab:** {bab.capaian}\n\n"
-            f"**Batas bab:** {bab.batas}\n\n"
-        )
-        for index, sub in enumerate(bab.subbab):
-            out.append(
-                f"<details>\n<summary><strong>{letter(index)}. {sub.title}</strong></summary>\n\n"
-                "**Brief:**\n"
-            )
-            for label in rules.BRIEF_LABELS:
-                out.append(f"- **{label}:** {sub.brief.get(label, '')}\n")
-            out.append("\n</details>\n\n")
-        out.append("</details>\n\n")
-    out.append("</details>\n\n---\n\n")
+def catatan(value: str) -> str:
+    """Satu paragraf `**Catatan:**`. Nilai kosong dirender tanpa spasi gantung."""
+    return f"**Catatan:** {value}\n\n" if value else "**Catatan:**\n\n"
+
+
+def render_bab(bab) -> str:
+    out = [f"<details>\n<summary><strong>Bab {bab.number}: {bab.title}</strong></summary>\n\n"]
+    out.append(catatan(bab.catatan))
+    for index, sub in enumerate(bab.subbab):
+        out.append(f"<details>\n<summary><strong>{letter(index)}. {sub.title}</strong></summary>\n\n")
+        out.append(catatan(sub.catatan))
+        out.append("**Brief:**\n")
+        for label in rules.BRIEF_LABELS:
+            out.append(f"- **{label}:** {sub.brief.get(label, '')}\n")
+        out.append("\n</details>\n\n")
+    out.append("</details>\n\n")
     return "".join(out)
 
 
-def render_header(file_title: str) -> str:
-    return f"# {file_title}\n\n## {rules.DAFTAR_HEADING}\n\n"
+def render_book(book: Buku) -> str:
+    """Isi satu buku: bab demi bab, tanpa pembungkus dan tanpa metadata buku."""
+    return "".join(render_bab(bab) for bab in book.bab)
+
+
+def render_header(title: str) -> str:
+    return f"# {title}\n\n"
+
+
+def render_book_heading(book: Buku) -> str:
+    return f"## {book.title}\n\n"
 
 
 def render_file(bp: Blueprint) -> str:
-    if bp.file_title is None:
-        raise ValueError("file_title wajib untuk merender berkas penuh")
-    return render_header(bp.file_title) + "".join(render_book(b) for b in bp.books)
+    if not bp.books:
+        return render_header(bp.file_title or "")
+    if len(bp.books) == 1:
+        book = bp.books[0]
+        judul = bp.file_title or book.title
+        return render_header(judul) + render_book(book)
+    out = [render_header(bp.file_title or "")]
+    for index, book in enumerate(bp.books):
+        if index:
+            out.append("---\n\n")
+        out.append(render_book_heading(book))
+        out.append(render_book(book))
+    return "".join(out)

@@ -129,17 +129,29 @@ ___
 
 </summary>
 
-Seluruh file Blueprint dalam repository wajib menggunakan pola layout tingkat teratas yang sama. Gunakan file `BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Mekanika Bahan.md` sebagai referensi layout yang telah ditetapkan Operator. File referensi tersebut menjadi acuan bentuk dan susunan layout, bukan bukti bahwa isi atau kelengkapan blueprint-nya sudah selesai.
+Seluruh file Blueprint dalam repository wajib memakai pola layout yang ditetapkan Operator pada 2026-10-16. Pola ini menggantikan pola lama yang memakai bagian teratas `DAFTAR JUDUL EBOOK` dan pembungkus toggle per buku.
 
-Aturan wajib:
-1. Pada tingkat teratas file Blueprint, hanya boleh ada satu bagian dengan judul persis `DAFTAR JUDUL EBOOK`.
-2. Dilarang menambahkan bagian tingkat teratas lain, termasuk tetapi tidak terbatas pada `KONSEP`, `PORTOFOLIO`, `PRIORITAS`, `PETA PORTOFOLIO`, `MATRIKS`, `CATATAN`, atau bagian pengantar/penutup lain yang berdiri sendiri.
-3. Setelah judul file, tampilkan heading `## DAFTAR JUDUL EBOOK`, lalu susun setiap judul ebook dalam toggle `<details>` mandiri dengan `<summary>Judul Ebook</summary>` dan penutup `</details>`, mengikuti pola visual dan urutan elemen pada file referensi.
-4. Jangan membuat bagian tambahan di luar bagian `DAFTAR JUDUL EBOOK` untuk menampung informasi kurasi, prioritas, peta cakupan, atau catatan editorial. Informasi yang memang diwajibkan oleh standar substansi harus ditempatkan pada lokasi yang tepat di dalam struktur buku/toggle terkait, atau ditangani melalui audit/laporan terpisah di chat jika bukan bagian dari isi Blueprint.
-5. Keseragaman layout berlaku untuk semua file Blueprint tanpa pengecualian, kecuali Operator memberikan instruksi eksplisit yang lebih baru.
-6. File referensi `Mekanika Bahan.md` saat ini dinyatakan belum selesai ditulis. Karena itu, tiru hanya pola layout yang benar, jangan menyalin kekurangan isi atau menganggap kelengkapan kontennya sebagai standar.
-7. Sebelum menyunting atau mengaudit file, periksa heading tingkat teratas dan pastikan hanya `DAFTAR JUDUL EBOOK` yang digunakan sebagai bagian utama. Jika ditemukan bagian tingkat teratas lain, tandai sebagai pelanggaran layout dan hapus atau pindahkan hanya sesuai otorisasi tugas.
-8. Aturan layout ini mengatur susunan bagian tingkat teratas; aturan hierarki buku, bab, subbab, Brief, kedalaman isi, dan jumlah minimum yang ditetapkan pada bagian lain dokumen ini tetap berlaku di dalam struktur yang sesuai. Jangan mengorbankan kelengkapan substansi demi menyerupai file referensi yang belum selesai.
+Pola wajib, berurutan dari atas ke bawah:
+
+1. Judul buku sebagai heading tingkat-1, yaitu baris pertama berkas, ditulis `# <judul buku>`.
+2. Langsung Bab 1. Tidak boleh ada apa pun di antara judul buku dan Bab pertama: tidak ada bagian `DAFTAR JUDUL EBOOK`, tidak ada pembungkus `Buku NN:`, dan tidak ada metadata buku.
+3. Setiap Bab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `Bab N: judul bab`.
+4. Di bawah judul Bab ada tepat satu paragraf `**Catatan:**`.
+5. Langsung Subbab. Setiap Subbab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `X. judul subbab`, dengan X huruf A sampai Z.
+6. Di bawah judul Subbab ada tepat satu paragraf `**Catatan:**`, lalu `**Brief:**` dengan sepuluh label Pasal 8 dalam urutan yang tetap.
+7. Sesudah Subbab terakhir toggle Bab ditutup, dan sesudah Bab terakhir tidak ada penutup buku maupun pemisah.
+
+Ketentuan turunan:
+
+8. Satu berkas memuat satu buku. Nomor buku tidak ditulis di dalam berkas; nomor itu dibaca dari nama berkas `Blueprint Buku NN.md`.
+9. Berkas warisan yang masih memuat lebih dari satu buku memakai heading tingkat-2 `## <judul buku>` untuk tiap buku dan memisahkan buku dengan `---`. Berkas semacam itu wajib dipecah menjadi berkas per-buku begitu isinya disentuh.
+10. `Catatan` bab adalah karangan Executor dan diaudit Auditor. Ia bukan salinan mekanis dari field lain, dan bukan tempelan tiga field lama.
+11. Pada saat aturan ini ditetapkan `Catatan` subbab boleh kosong sementara, karena isinya memang belum pernah ada di pola lama. Jumlah yang masih kosong wajib dilaporkan setiap ronde sampai terisi seluruhnya. Kekosongan sementara ini dicatat sebagai WARN, bukan ERROR, dan tidak boleh dipakai sebagai alasan menunda pengisian.
+12. Metadata buku yang lama, yaitu Fokus, Level, Posisi dalam seri, Prasyarat, Jalur inti dan pengayaan, Tujuan buku, Cakupan, Batas cakupan, Hasil belajar, dan Pola evaluasi, tidak dirender lagi tetapi tidak dibuang: ia tetap disimpan di spec JSON supaya tidak ada isi yang hilang.
+13. Field bab yang lama, yaitu Fokus bab, Capaian bab, dan Batas bab, juga tidak dirender lagi dan tetap tersimpan di spec sebagai bahan mengarang `Catatan`.
+14. Aturan lama Bagian 3A, yaitu keharusan satu bagian teratas bernama persis `DAFTAR JUDUL EBOOK` beserta larangan bagian teratas lain, DICABUT dan diganti dengan ketentuan ini atas Perintah Operator 2026-10-16.
+15. Pasal 5 tentang minimum 12 buku per file DICABUT pada tanggal yang sama karena bertentangan dengan butir 8. Pasal 6 tentang minimum 15 bab per buku dan Pasal 7 tentang minimum 5 subbab per bab tetap berlaku sepenuhnya.
+16. Penulisan ke berkas target tetap wajib lewat `python3 -m blueprint_tools run`. Menulis Markdown tangan ke berkas target tetap terlarang, dan melonggarkan kode validator tetap terlarang.
 
 </details>
 
@@ -148,11 +160,13 @@ Aturan wajib:
 
 </details>
 <details>
-<summary><strong>B. Jumlah Buku per File (Pasal 5)</strong></summary>
+<summary><strong>B. Jumlah Buku per File (Pasal 5) - DICABUT</strong></summary>
 
 </summary>
 
-Setiap file blueprint wajib mempunyai minimal 12 buku.
+PASAL INI DICABUT atas Perintah Operator 2026-10-16 dan tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 8. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
+
+Ketentuan lama yang sudah tidak berlaku: setiap file blueprint wajib mempunyai minimal 12 buku.
 
 Ketentuan:
 

@@ -2,7 +2,8 @@
 
 Tingkat temuan:
   ERROR  melanggar aturan; pipeline menolak menulis berkas.
-  WARN   tidak menghalangi, tetapi harus dicatat (mis. layout tidak kanonik).
+  WARN   tidak menghalangi, tetapi harus dicatat (mis. Catatan yang belum terisi
+         pada masa migrasi layout, atau segmen yang belum memuat bab).
   INFO   informasi (mis. jumlah subbab di atas sasaran 5-7).
 
 Pemeriksaan dibagi tiga: per buku (struktur dan isi), lintas buku (rujukan,
@@ -18,7 +19,7 @@ from typing import Dict, List, Optional, Tuple
 from . import rules
 from .model import Blueprint, Buku, letter
 from .parse import ParseError, parse_segment, split_file
-from .render import render_book
+from .render import render_book, render_file
 
 ERROR, WARN, INFO = "ERROR", "WARN", "INFO"
 
@@ -66,15 +67,6 @@ def check_book(book: Buku, index: Dict[int, Buku]) -> List[Issue]:
     issues: List[Issue] = []
     bw = f"Buku {book.number:02d}"
 
-    for label in rules.META_REQUIRED:
-        if label not in book.meta:
-            issues.append(Issue(ERROR, bw, f"metadata '{label}' tidak ada"))
-        else:
-            _check_text(f"{bw} META {label}", book.meta[label], issues, minimum=1)
-    for label, value in book.meta.items():
-        if "\n" in value:
-            issues.append(Issue(ERROR, f"{bw} META {label}", "nilai harus satu baris"))
-
     if not _nonempty(book.title):
         issues.append(Issue(ERROR, bw, "judul buku kosong"))
 
@@ -91,13 +83,12 @@ def check_book(book: Buku, index: Dict[int, Buku]) -> List[Issue]:
         elif bab.title in seen_bab_titles:
             issues.append(Issue(ERROR, bbw, "judul bab ganda dalam buku"))
         seen_bab_titles.add(bab.title)
-        _check_text(f"{bbw} Fokus bab", bab.fokus, issues)
-        _check_text(f"{bbw} Capaian bab", bab.capaian, issues)
-        _check_text(f"{bbw} Batas bab", bab.batas, issues)
-        if _nonempty(bab.fokus) and bab.fokus.strip() == bab.capaian.strip():
-            issues.append(Issue(ERROR, bbw, "Fokus dan Capaian identik"))
-        if _nonempty(bab.batas) and bab.batas.strip() in (bab.fokus.strip(), bab.capaian.strip()):
-            issues.append(Issue(ERROR, bbw, "Batas identik dengan Fokus atau Capaian"))
+        if not _nonempty(bab.catatan):
+            issues.append(Issue(WARN, f"{bbw} Catatan bab",
+                                "belum diisi (masa migrasi layout Operator 2026-10-16)"))
+        else:
+            _check_text(f"{bbw} Catatan bab", bab.catatan, issues)
+            _check_refs(f"{bbw} Catatan bab", bab.catatan, book, bab, "", index, issues)
 
         n_sub = len(bab.subbab)
         if n_sub < rules.MIN_SUBBAB_PER_BAB:
@@ -114,6 +105,12 @@ def check_book(book: Buku, index: Dict[int, Buku]) -> List[Issue]:
             elif sub.title in seen_sub_titles:
                 issues.append(Issue(ERROR, sw, "judul subbab ganda dalam bab"))
             seen_sub_titles.add(sub.title)
+            if not _nonempty(sub.catatan):
+                issues.append(Issue(WARN, f"{sw} Catatan",
+                                    "belum diisi (masa migrasi layout Operator 2026-10-16)"))
+            else:
+                _check_text(f"{sw} Catatan", sub.catatan, issues)
+                _check_refs(f"{sw} Catatan", sub.catatan, book, bab, letter(si), index, issues)
             keys = list(sub.brief.keys())
             missing = [k for k in rules.BRIEF_LABELS if k not in sub.brief]
             extra = [k for k in keys if k not in rules.BRIEF_LABELS]
@@ -192,36 +189,59 @@ def check_blueprint(books: List[Buku]) -> List[Issue]:
             short = text if len(text) <= 60 else text[:57] + "..."
             issues.append(Issue(ERROR, "berkas", f"kalimat Brief duplikat ({len(locs)} kali) '{short}' di: {'; '.join(locs)}"))
 
-    # Fokus, Capaian, dan Batas bab harus unik di seluruh berkas.
-    for field_name, attr in (("Fokus bab", "fokus"), ("Capaian bab", "capaian"), ("Batas bab", "batas")):
-        seen: Dict[str, List[str]] = {}
-        for book in books:
-            for bab in book.bab:
-                seen.setdefault(getattr(bab, attr).strip(), []).append(f"Buku {book.number:02d} Bab {bab.number}")
-        for text, locs in seen.items():
-            if text and len(locs) > 1:
-                issues.append(Issue(ERROR, "berkas", f"{field_name} tidak unik ({len(locs)} kali): {', '.join(locs)}"))
+    # Catatan bab harus unik di seluruh berkas (yang sudah terisi saja).
+    seen: Dict[str, List[str]] = {}
+    for book in books:
+        for bab in book.bab:
+            teks = bab.catatan.strip()
+            if teks:
+                seen.setdefault(teks, []).append(f"Buku {book.number:02d} Bab {bab.number}")
+    for teks, locs in seen.items():
+        if len(locs) > 1:
+            issues.append(Issue(ERROR, "berkas", f"Catatan bab tidak unik ({len(locs)} kali): {', '.join(locs)}"))
+
+    # Catatan subbab juga harus unik (yang sudah terisi saja).
+    seen_sub: Dict[str, List[str]] = {}
+    for book in books:
+        for bab in book.bab:
+            for si, sub in enumerate(bab.subbab):
+                teks = sub.catatan.strip()
+                if teks:
+                    seen_sub.setdefault(teks, []).append(
+                        f"Buku {book.number:02d} Bab {bab.number} Subbab {letter(si)}")
+    for teks, locs in seen_sub.items():
+        if len(locs) > 1:
+            issues.append(Issue(ERROR, "berkas", f"Catatan subbab tidak unik ({len(locs)} kali): {', '.join(locs)}"))
     return issues
 
 
-def check_file_text(text: str) -> Tuple[List[Issue], Optional[str]]:
-    """Pemeriksaan berkas Blueprint lengkap, termasuk buku yang tidak kanonik.
+def check_file_text(text: str, nomor_buku: Optional[int] = None) -> Tuple[List[Issue], Optional[str]]:
+    """Pemeriksaan berkas Blueprint lengkap.
 
-    Buku yang layout-nya tidak kanonik tidak diperiksa isinya, tetapi dicatat
-    sebagai WARN agar pembaca tahu bagian mana yang belum tervalidasi.
-    Mengembalikan (daftar temuan, judul berkas).
+    Segmen yang belum memuat bab atau yang layout-nya menyimpang tidak diperiksa
+    isinya, tetapi dicatat sebagai WARN agar pembaca tahu bagian mana yang belum
+    tervalidasi. Mengembalikan (daftar temuan, judul berkas).
+
+    `nomor_buku` menyatakan nomor buku pada berkas satu buku, karena layout baru
+    tidak menuliskan nomor itu di dalam berkas. Bila tidak diberikan, nomor
+    diambil dari nama berkas oleh pemanggil atau dianggap 1.
     """
     issues: List[Issue] = []
     try:
-        layout = split_file(text)
+        layout = split_file(text, nomor_buku)
     except ParseError as exc:
         return [Issue(ERROR, "header", str(exc))], None
 
     if len(re.findall(r"(?m)^# ", text)) != 1:
         issues.append(Issue(ERROR, "header", "harus tepat satu heading tingkat-1 (# )"))
     h2 = re.findall(r"(?m)^## (.*)$", text)
-    if h2 != [rules.DAFTAR_HEADING]:
-        issues.append(Issue(ERROR, "header", f"heading tingkat-2 harus tepat satu '## {rules.DAFTAR_HEADING}'"))
+    if layout.multi:
+        if len(h2) != len(layout.segments):
+            issues.append(Issue(ERROR, "header",
+                                f"jumlah heading tingkat-2 ({len(h2)}) harus sama dengan jumlah buku ({len(layout.segments)})"))
+    elif h2:
+        issues.append(Issue(ERROR, "header",
+                            "berkas satu buku tidak boleh memuat heading tingkat-2; judul buku adalah heading tingkat-1"))
     if not layout.title.strip():
         issues.append(Issue(ERROR, "header", "judul berkas kosong"))
 
@@ -229,16 +249,20 @@ def check_file_text(text: str) -> Tuple[List[Issue], Optional[str]]:
     for number, start, end in layout.segments:
         where = f"Buku {number:02d}"
         try:
-            book = parse_segment(text, start, end)
+            book = parse_segment(text, start, end, nomor=number, judul=layout.title)
         except ParseError as exc:
-            issues.append(Issue(WARN, where, f"layout tidak kanonik, isi tidak diperiksa ({exc})"))
+            issues.append(Issue(WARN, where, f"belum dapat diperiksa isinya ({exc})"))
             continue
-        if render_book(book) != text[start:end]:
-            issues.append(Issue(WARN, where, "layout menyimpang dari standar (spasi/baris kosong antar blok)"))
+        if not layout.multi and book.title.strip() != layout.title.strip():
+            issues.append(Issue(ERROR, "header",
+                                f"judul berkas '{layout.title}' tidak sama dengan judul buku '{book.title}'"))
         canonical_books.append(book)
 
-    if len(layout.segments) < rules.MIN_BUKU_PER_FILE:
-        issues.append(Issue(WARN, "berkas", f"{len(layout.segments)} buku, di bawah minimum {rules.MIN_BUKU_PER_FILE} per file (Pasal 5)"))
+    if canonical_books:
+        bp_uji = Blueprint(books=canonical_books, file_title=layout.title)
+        if len(canonical_books) == len(layout.segments) and render_file(bp_uji) != text:
+            issues.append(Issue(WARN, "berkas",
+                                "layout menyimpang dari standar (render ulang tidak menghasilkan byte yang sama)"))
     issues.extend(check_blueprint(canonical_books))
     return issues, layout.title
 

@@ -36,7 +36,7 @@ def cmd_validate(args) -> int:
         with open(path, encoding="utf-8") as fh:
             text = fh.read()
         try:
-            issues, _ = validate.check_file_text(text)
+            issues, _ = validate.check_file_text(text, pipeline.nomor_dari_nama(path))
         except ParseError as exc:
             print(f"[ERROR] {exc}")
             return 2
@@ -77,8 +77,7 @@ def cmd_render(args) -> int:
     except SpecError as exc:
         print(f"[ERROR] {exc}")
         return 2
-    for book in bp.books:
-        sys.stdout.write(render.render_book(book))
+    sys.stdout.write(render.render_file(bp))
     return 0
 
 

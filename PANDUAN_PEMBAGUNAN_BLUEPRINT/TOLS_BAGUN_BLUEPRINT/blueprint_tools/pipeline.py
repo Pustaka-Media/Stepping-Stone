@@ -10,33 +10,49 @@ Temuan yang sudah ada di berkas sebelum perubahan dilaporkan sebagai
 from __future__ import annotations
 
 import os
+import re
 import tempfile
 from typing import Dict, List, Optional, Tuple
 
 from . import rules
 from .model import Blueprint, Buku, SpecError, blueprint_to_dict, letter, load_spec
 from .parse import ParseError, parse_segment, split_file
-from .render import render_book, render_header
+from .render import render_file, render_header
 from .validate import ERROR, INFO, WARN, Issue, check_file_text, check_spec, errors
 
 
-def splice_book(text: str, block: str, number: int) -> str:
-    """Ganti buku bernomor `number` dengan `block`, atau sisipkan urut menurut nomor.
+_RE_NOMOR_BERKAS = re.compile(r"Blueprint Buku (\d+)\.md$")
 
-    Buku lain tidak disentuh sama sekali (byte per byte).
+
+def nomor_dari_nama(target: str) -> Optional[int]:
+    """Nomor buku yang tersirat pada nama berkas per-buku, atau None.
+
+    Layout Operator 2026-10-16 tidak menuliskan nomor buku di dalam berkas satu
+    buku, jadi nomornya dibaca dari nama berkas `Blueprint Buku NN.md`.
     """
-    layout = split_file(text)
-    for n, start, end in layout.segments:
-        if n == number:
-            return text[:start] + block + text[end:]
-    later = [start for n, start, _ in layout.segments if n > number]
-    if later:
-        pos = min(later)
-        return text[:pos] + block + text[pos:]
-    if layout.segments:
-        pos = layout.segments[-1][2]
-        return text[:pos] + block + text[pos:]
-    return text + block
+    m = _RE_NOMOR_BERKAS.search(os.path.basename(target))
+    return int(m.group(1)) if m else None
+
+
+def baca_buku_target(target: str, nomor: Optional[int]):
+    """Baca berkas target menjadi (judul, {nomor: Buku}, multi). Segmen kosong dilewati.
+
+    Mengembalikan (None, {}, False) bila berkas belum ada.
+    """
+    if not os.path.exists(target):
+        return None, {}, False
+    with open(target, encoding="utf-8") as fh:
+        text = fh.read()
+    layout = split_file(text, nomor)
+    books: Dict[int, Buku] = {}
+    for n, awal, akhir in layout.segments:
+        try:
+            books[n] = parse_segment(text, awal, akhir, nomor=n, judul=layout.title)
+        except ParseError:
+            # Segmen belum memuat bab (berkas baru berheader). Tidak ada isi yang
+            # perlu dipertahankan, jadi dilewati tanpa mengubah apa pun.
+            continue
+    return layout.title, books, layout.multi
 
 
 def _key(issue: Issue) -> Tuple[str, str, str]:
@@ -82,29 +98,39 @@ def run(spec_path: str, target: str, dry_run: bool = False, out=print) -> int:
         out(f"DITOLAK: spec memiliki {len(errors(spec_issues))} kesalahan. Berkas tidak ditulis.")
         return 1
 
+    nomor = nomor_dari_nama(target)
+    try:
+        judul_lama, buku_lama, multi = baca_buku_target(target, nomor)
+    except ParseError as exc:
+        out(f"[ERROR] berkas target: {exc}")
+        return 2
+
     if os.path.exists(target):
         with open(target, encoding="utf-8") as fh:
             base_text = fh.read()
-        try:
-            base_issues, _ = check_file_text(base_text)
-        except ParseError as exc:
-            out(f"[ERROR] berkas target: {exc}")
-            return 2
+        base_issues, _ = check_file_text(base_text, nomor)
     else:
-        if not bp.file_title:
-            out("[ERROR] berkas target belum ada: spec wajib memuat file_title")
-            return 2
-        base_text = render_header(bp.file_title)
+        base_text = render_header(bp.file_title or (bp.books[0].title if bp.books else ""))
         base_issues = []
 
-    text = base_text
-    for book in sorted(bp.books, key=lambda b: b.number):
-        text = splice_book(text, render_book(book), book.number)
+    # Lebur: buku dari spec mengganti buku bernomor sama, buku lain dipertahankan.
+    gabung: Dict[int, Buku] = dict(buku_lama)
+    for book in bp.books:
+        gabung[book.number] = book
+    urutan = [gabung[n] for n in sorted(gabung)]
+    if len(urutan) == 1:
+        # Satu berkas satu buku: judul berkas adalah judul buku itu sendiri,
+        # jadi file_title sengaja dikosongkan dan render_file memakai book.title.
+        judul_berkas = None
+    else:
+        # Berkas warisan multi-buku: pertahankan judul berkas yang sudah ada.
+        judul_berkas = judul_lama or bp.file_title
+    text = render_file(Blueprint(books=urutan, file_title=judul_berkas))
 
     try:
-        new_issues, _ = check_file_text(text)
+        new_issues, _ = check_file_text(text, nomor)
     except ParseError as exc:
-        out(f"[ERROR] hasil sisipan tidak valid: {exc}")
+        out(f"[ERROR] hasil render tidak valid: {exc}")
         return 1
 
     known = {_key(i) for i in base_issues}
@@ -139,13 +165,14 @@ def export_books(target: str, numbers: Optional[List[int]], out_spec: str, file_
     from .model import dump_spec
     with open(target, encoding="utf-8") as fh:
         text = fh.read()
-    layout = split_file(text)
+    nomor = nomor_dari_nama(target)
+    layout = split_file(text, nomor)
     books = []
     for n, start, end in layout.segments:
         if numbers and n not in numbers:
             continue
         try:
-            books.append(parse_segment(text, start, end))
+            books.append(parse_segment(text, start, end, nomor=n, judul=layout.title))
         except ParseError as exc:
             print(f"[WARN] Buku {n:02d} dilewati: layout tidak kanonik ({exc})")
     if numbers and len(books) != len(numbers):
@@ -169,10 +196,11 @@ def scaffold(number: int, title: str, bab_count: int, subbab_counts: List[int],
     if len(subbab_counts) != bab_count:
         raise SpecError(f"jumlah nilai subbab ({len(subbab_counts)}) harus sama dengan jumlah bab ({bab_count})")
     from .model import Bab, Subbab
-    book = Buku(number=number, title=title, meta={label: "" for label in rules.META_REQUIRED})
+    book = Buku(number=number, title=title)
     for c in range(1, bab_count + 1):
-        bab = Bab(number=c, title="", fokus="", capaian="", batas="")
+        bab = Bab(number=c, title="", catatan="")
         for s in range(subbab_counts[c - 1]):
-            bab.subbab.append(Subbab(title="", brief={label: "" for label in rules.BRIEF_LABELS}))
+            bab.subbab.append(Subbab(title="", catatan="",
+                                     brief={label: "" for label in rules.BRIEF_LABELS}))
         book.bab.append(bab)
     return Blueprint(books=[book], file_title=file_title)
