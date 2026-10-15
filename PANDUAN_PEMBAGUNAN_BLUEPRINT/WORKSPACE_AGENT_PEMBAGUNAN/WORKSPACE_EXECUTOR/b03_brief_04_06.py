@@ -121,7 +121,7 @@ BRIEF = {
  "Asumsi dan batas": "Seluruh argumen diukur dalam radian dan x menuju nol, sedangkan nilai baku kedua limit itu dinyatakan di sini dan penurunan geometrisnya tidak dibahas di sini karena tuntas di: bab teorema apit dan batas geometris serta bab limit trigonometri khusus yang didefinisikan pada Bab 6 sampai Bab 7 buku ini",
  "Contoh penerapan": "Contoh pertama memakai sin 3x / x yang berlaku untuk x ≠ 0 dalam radian dengan x = 0,01 memberi 2,999550 dan x = 0,001 memberi 2,999996; contoh kedua memakai (1 − cos x)/x² yang berlaku untuk x ≠ 0 dalam radian dengan x = 0,01 memberi 0,49999583 dan x = 0,001 memberi 0,49999996",
  "Kesalahan umum": "menerapkan limit baku sin u / u = 1 tanpa menyesuaikan koefisien argumennya; mengganti ukuran sudut ke derajat sehingga nilai tabelnya menyimpang dari 1; menguraikan 1 − cos x menjadi (1 − cos x)(1 + cos x) lalu lupa membagi dengan x² secara benar",
- "Keterkaitan": "Subbab A di bab ini melatih pembatalan faktor sekutu, sedangkan bentuk penurunan pangkat untuk kuadrat sinus dijelaskan di Buku 01 Bab 16, dan bentuk baku yang dipakainya didefinisikan pada Bab 7 buku ini",
+ "Keterkaitan": "Pembatalan faktor sekutu yang dilatih subbab sebelumnya memakai bentuk penurunan pangkat untuk kuadrat sinus yang dijelaskan di Buku 01 Bab 16, dan bentuk baku yang dipakainya didefinisikan pada Bab 7 buku ini",
 },
 "E": {
  "Tujuan": "Menunjukkan bahwa sebuah pecahan dapat kehilangan lebih dari satu titik domain ketika faktor sekutu dibatalkan, sehingga syarat domain harus diperiksa titik demi titik",

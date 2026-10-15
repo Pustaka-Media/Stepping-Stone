@@ -266,7 +266,12 @@ def main() -> int:
     if dry:
         print("DRY-RUN: tidak ada berkas yang ditulis.")
     else:
-        print("Catatan subbab tetap kosong sesuai putusan Operator `kosong_dulu`.")
+        # Koreksi ronde 12 (kaidah K-5, amar A-15): keluaran skrip tidak boleh memuat
+        # keterangan yang sudah dicabut. Putusan Operator `kosong_dulu` DIGANTI
+        # `isi_semua` pada 2026-10-16, jadi Catatan subbab dibangun oleh
+        # bangun_catatan_subbab.py, bukan dibiarkan kosong.
+        print("Catatan subbab dikerjakan terpisah oleh bangun_catatan_subbab.py")
+        print("(putusan Operator `isi_semua` menggantikan `kosong_dulu` pada 2026-10-16).")
     return 0
 
 

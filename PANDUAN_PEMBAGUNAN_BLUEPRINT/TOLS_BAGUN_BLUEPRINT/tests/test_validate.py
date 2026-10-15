@@ -91,13 +91,79 @@ class ValidateTests(unittest.TestCase):
         msgs = [i.message for i in V.errors(V.check_spec(bp))]
         self.assertTrue(any("belum diisi" in m for m in msgs))
 
-    def test_file_check_flags_noncanonical_and_reports_warn(self):
+    def test_file_check_accepts_canonical_single_book_file(self):
+        """Layout Operator 2026-10-16: satu berkas satu buku, judul berkas = judul buku.
+
+        Pengganti `test_file_check_flags_noncanonical_and_reports_warn`, yang
+        mengharapkan WARN "minimum 12 buku per file" (Pasal 5 lama) dan judul berkas
+        "Uji" yang berbeda dari judul buku. Pada layout baru kedua keadaan itu justru
+        ERROR: berkas satu buku tidak boleh memuat heading tingkat-2 dan judul berkas
+        wajib sama dengan judul buku. Ambang 12 buku per file diuji terpisah di
+        `test_min_buku_per_file_menunggu_putusan_operator_p2`.
+        """
         book = make_book(2, [5] * 15)
-        text = R.render_file(make_blueprint([book]))
-        issues, title = V.check_file_text(text)
-        self.assertEqual(title, "Uji")
-        self.assertTrue(any(i.level == V.WARN and "minimum 12" in i.message for i in issues))
+        text = R.render_file(make_blueprint([book], file_title=book.title))
+        issues, title = V.check_file_text(text, 2)
+        self.assertEqual(title, book.title)
         self.assertEqual(V.errors(issues), [])
+        # Catatan belum terisi pada data uji sintetis: WARN, bukan ERROR.
+        self.assertTrue(any(i.level == V.WARN and "Catatan" in i.where for i in issues))
+
+    def test_file_check_rejects_header_violations(self):
+        """Aturan header yang benar-benar ditegakkan pada layout satu buku.
+
+        Judul buku pada berkas satu buku diwarisi dari judul berkas, jadi "judul
+        berkas berbeda dari judul buku" tidak teramati di sana; yang ditegakkan
+        adalah tepat satu heading tingkat-1 dan judul berkas tidak kosong.
+        """
+        book = make_book(2, [5] * 15)
+        text = R.render_file(make_blueprint([book], file_title=book.title))
+        issues, _ = V.check_file_text("# Lain\n\n" + text, 2)
+        self.assertTrue(any("tepat satu heading tingkat-1" in i.message for i in V.errors(issues)))
+
+        isi = text[text.index("\n\n") + 2:]
+        issues2, judul2 = V.check_file_text("#   \n\n" + isi, 2)
+        self.assertEqual(judul2.strip(), "")
+        self.assertTrue(any("judul berkas kosong" in i.message for i in V.errors(issues2)))
+
+    @unittest.skip("Perkara P-2 (laporan audit ronde 12 T7-3): Pasal 5 'minimal 12 buku "
+                   "per file' dicabut baris 153 panduan tetapi masih diwajibkan baris "
+                   "163-184/210/947/1076; rules.MIN_BUKU_PER_FILE dihapus dan uji ini "
+                   "menunggu satu teks normatif Operator. Tidak diputuskan sepihak.")
+    def test_min_buku_per_file_menunggu_putusan_operator_p2(self):
+        book = make_book(2, [5] * 15)
+        text = R.render_file(make_blueprint([book], file_title=book.title))
+        issues, _ = V.check_file_text(text, 2)
+        self.assertTrue(any(i.level == V.WARN and "minimum 12" in i.message for i in issues))
+
+    def test_fokus_capaian_batas_mutu_ditegakkan_bila_terisi(self):
+        """Amar A-17 (perkara P-3): penegakan yang sempat ditarik dipulihkan."""
+        book = make_book(2, [5] * 15)
+        book.bab[1].fokus = "Pendek."
+        book.bab[2].capaian = "Capaian dengan elipsis..."
+        book.bab[3].batas = book.bab[3].fokus
+        msgs = " | ".join(i.message for i in V.errors(V.check_spec(make_blueprint([book]))))
+        self.assertIn("terlalu pendek", msgs)
+        self.assertIn("tidak boleh", msgs)
+        self.assertIn("identik", msgs)
+
+    def test_fokus_capaian_batas_kosong_hasil_parse_bukan_cacat(self):
+        """Field itu tidak dirender lagi, jadi berkas hasil parse tidak boleh kena ERROR."""
+        book = make_book(2, [5] * 15)
+        text = R.render_file(make_blueprint([book], file_title=book.title))
+        issues, _ = V.check_file_text(text, 2)
+        self.assertEqual(V.errors(issues), [])
+        self.assertFalse(any("Fokus bab" in i.where or "Capaian bab" in i.where
+                             or "Batas bab" in i.where for i in issues))
+
+    def test_fokus_capaian_batas_unik_lintas_buku_dalam_satu_spec(self):
+        a = make_book(2, [5] * 15)
+        b = make_book(3, [5] * 15)
+        b.bab[4].fokus = a.bab[4].fokus
+        b.bab[5].capaian = a.bab[5].capaian
+        msgs = [i.message for i in V.errors(V.check_spec(make_blueprint([a, b])))]
+        self.assertTrue(any("Fokus bab tidak unik" in m for m in msgs))
+        self.assertTrue(any("Capaian bab tidak unik" in m for m in msgs))
 
     def test_file_check_detects_layout_drift(self):
         book = make_book(2, [5] * 15)
@@ -107,10 +173,22 @@ class ValidateTests(unittest.TestCase):
         self.assertTrue(any(i.level == V.WARN and "menyimpang" in i.message for i in issues))
 
     def test_rules_constants_match_guide(self):
-        self.assertEqual(rules.MIN_BUKU_PER_FILE, 12)
+        """Konstanta yang tidak dipersengketakan (Pasal 6, Pasal 7, Pasal 8).
+
+        `MIN_BUKU_PER_FILE` tidak diuji di sini: lihat
+        `test_min_buku_per_file_menunggu_putusan_operator_p2` (perkara P-2).
+        """
         self.assertEqual(rules.MIN_BAB_PER_BUKU, 15)
         self.assertEqual(rules.MIN_SUBBAB_PER_BAB, 5)
+        self.assertEqual(rules.TARGET_SUBBAB_MAX, 7)
+        self.assertEqual(rules.MAX_SUBBAB_PER_BAB, 26)
+        self.assertEqual(rules.MIN_TEXT_LEN, 25)
+        self.assertEqual(rules.MIN_DUP_LEN, 30)
         self.assertEqual(len(rules.BRIEF_LABELS), 10)
+        self.assertEqual(rules.CATATAN_LABEL, "Catatan")
+        self.assertFalse(hasattr(rules, "MIN_BUKU_PER_FILE"),
+                         "Pasal 5 dicabut Operator 2026-10-16; konstanta tidak boleh "
+                         "muncul lagi sebelum P-2 diputus")
 
 
 if __name__ == "__main__":

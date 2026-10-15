@@ -98,12 +98,47 @@ def run(spec_path: str, target: str, dry_run: bool = False, out=print) -> int:
         out(f"DITOLAK: spec memiliki {len(errors(spec_issues))} kesalahan. Berkas tidak ditulis.")
         return 1
 
+    if len(bp.books) > 1 and not (bp.file_title or "").strip():
+        # Penjaga yang dipulihkan pada 1.1.0 (amar A-17). Pada berkas satu buku judul
+        # berkas adalah judul buku itu sendiri, jadi `file_title` boleh kosong; pada
+        # spec multi-buku judul berkas tidak dapat ditebak dan wajib dinyatakan.
+        out(f"[ERROR] spec: memuat {len(bp.books)} buku tetapi 'file_title' kosong; "
+            f"judul berkas warisan multi-buku tidak dapat ditebak.")
+        return 2
+
     nomor = nomor_dari_nama(target)
     try:
         judul_lama, buku_lama, multi = baca_buku_target(target, nomor)
     except ParseError as exc:
         out(f"[ERROR] berkas target: {exc}")
         return 2
+
+    if multi:
+        # Penjaga baru 1.1.0 (amar A-17). Pada berkas warisan multi-buku nomor buku
+        # dibaca dari URUTAN kemunculan (parse.py), bukan dari isi berkas, sehingga
+        # peleburan berdasar nomor tidak dapat dipercaya: menyisipkan buku bernomor
+        # baru menomori ulang buku lama dan diam-diam menghilangkan isinya. Karena
+        # itu penggantian hanya diizinkan bila judul buku pada segmen bernomor itu
+        # SAMA dengan judul buku di spec (identitas dipastikan lewat judul), dan
+        # penyisipan ditolak. Sejak layout Operator 2026-10-16 buku baru wajib masuk
+        # berkas per-buku `Blueprint Buku NN.md`; ini sekaligus penjaga mesin atas
+        # berkas katalog warisan yang dilindungi Operator dari suntingan.
+        for book in sorted(bp.books, key=lambda b: b.number):
+            lama = buku_lama.get(book.number)
+            if lama is None:
+                out(f"[ERROR] berkas target warisan multi-buku tidak memuat buku bernomor "
+                    f"{book.number}; nomor buku di berkas semacam itu dibaca dari urutan "
+                    f"kemunculan, jadi menyisipkannya akan menomori ulang buku yang sudah "
+                    f"ada. Tulis ke berkas per-buku `Blueprint Buku NN.md`. "
+                    f"Berkas target tidak diubah.")
+                return 2
+            if lama.title.strip() != book.title.strip():
+                out(f"[ERROR] berkas target warisan multi-buku: segmen bernomor {book.number} "
+                    f"berjudul '{lama.title}', sedangkan spec berjudul '{book.title}'. Nomor "
+                    f"buku di berkas semacam itu dibaca dari urutan kemunculan, bukan dari "
+                    f"isi, sehingga penggantian ini tidak dapat dipastikan tidak menimpa buku "
+                    f"lain. Berkas target tidak diubah.")
+                return 2
 
     if os.path.exists(target):
         with open(target, encoding="utf-8") as fh:

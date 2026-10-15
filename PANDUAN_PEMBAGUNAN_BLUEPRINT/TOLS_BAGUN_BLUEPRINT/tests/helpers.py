@@ -13,6 +13,12 @@ from blueprint_tools.model import Bab, Blueprint, Buku, Subbab  # noqa: E402
 REPO_ALJABAR = os.path.abspath(os.path.join(
     TOOLS_DIR, "..", "..", "BLUEPRINT_PRODUKSI_EBOOK", "01. MATEMATIKA", "Aljabar.md"))
 
+# Katalog per-buku Calculus (layout Operator 2026-10-16): satu berkas satu buku,
+# nomor buku dibaca dari nama berkas `Blueprint Buku NN.md`.
+REPO_CALCULUS = os.path.abspath(os.path.join(
+    TOOLS_DIR, "..", "..", "BLUEPRINT_PRODUKSI_EBOOK", "01. MATEMATIKA", "Calculus",
+    "01. Fondasi dan Kalkulus Diferensial"))
+
 
 def make_book(number: int, sub_counts, tag: str = "") -> Buku:
     """Buku sintetis dengan jumlah bab = len(sub_counts) dan subbab per bab sesuai daftar."""

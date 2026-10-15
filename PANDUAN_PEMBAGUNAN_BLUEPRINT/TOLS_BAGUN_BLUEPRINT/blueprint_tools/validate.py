@@ -7,7 +7,15 @@ Tingkat temuan:
   INFO   informasi (mis. jumlah subbab di atas sasaran 5-7).
 
 Pemeriksaan dibagi tiga: per buku (struktur dan isi), lintas buku (rujukan,
-duplikat, keunikan), dan berkas (header, layout, jumlah minimum buku).
+duplikat, keunikan), dan berkas (header, layout, kesetiaan render ulang).
+
+Sejak 1.1.0 pemeriksaan identitas dan keunikan `Fokus bab`, `Capaian bab`, dan
+`Batas bab` dipulihkan (amar A-17 ronde 12, perkara P-3); keduanya berjalan atas
+nilai yang terisi saja karena layout Operator 2026-10-16 tidak merender field itu.
+Ambang minimum buku per file (Pasal 5 lama) TIDAK ditegakkan di sini: pencabutannya
+masih menunggu satu teks normatif dari Operator (perkara P-2, laporan audit ronde 12
+T7-3) sehingga `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` baris 153 dan baris 163-184/210/947/1076
+saling bertentangan.
 """
 
 from __future__ import annotations
@@ -90,6 +98,21 @@ def check_book(book: Buku, index: Dict[int, Buku]) -> List[Issue]:
         elif bab.title in seen_bab_titles:
             issues.append(Issue(ERROR, bbw, "judul bab ganda dalam buku"))
         seen_bab_titles.add(bab.title)
+        # Fokus/Capaian/Batas bab adalah field layout lama. Sejak layout Operator
+        # 2026-10-16 ketiganya tidak dirender, tetapi tetap disimpan di spec
+        # (model.py: "tidak dibuang, supaya isi lama tetap ada"). Penegakan mutunya
+        # dipulihkan pada 1.1.0 (amar A-17 ronde 12, perkara P-3): pemeriksaan
+        # dijalankan atas nilai yang ADA, karena berkas hasil parse memang tidak
+        # memuat field ini sehingga kekosongannya bukan cacat berkas.
+        for nama_field, nilai in (("Fokus bab", bab.fokus),
+                                  ("Capaian bab", bab.capaian),
+                                  ("Batas bab", bab.batas)):
+            if _nonempty(nilai):
+                _check_text(f"{bbw} {nama_field}", nilai, issues)
+        if _nonempty(bab.fokus) and bab.fokus.strip() == bab.capaian.strip():
+            issues.append(Issue(ERROR, bbw, "Fokus dan Capaian identik"))
+        if _nonempty(bab.batas) and bab.batas.strip() in (bab.fokus.strip(), bab.capaian.strip()):
+            issues.append(Issue(ERROR, bbw, "Batas identik dengan Fokus atau Capaian"))
         if not _nonempty(bab.catatan):
             issues.append(Issue(WARN, f"{bbw} Catatan bab",
                                 "belum diisi (masa migrasi layout Operator 2026-10-16)"))
@@ -195,6 +218,22 @@ def check_blueprint(books: List[Buku]) -> List[Issue]:
         if len(locs) > 1:
             short = text if len(text) <= 60 else text[:57] + "..."
             issues.append(Issue(ERROR, "berkas", f"kalimat Brief duplikat ({len(locs)} kali) '{short}' di: {'; '.join(locs)}"))
+
+    # Fokus, Capaian, dan Batas bab harus unik di seluruh berkas. Dipulihkan pada
+    # 1.1.0 (amar A-17 ronde 12, perkara P-3) sesudah sempat tertarik keluar tanpa
+    # putusan tertulis. Nilai kosong tidak pernah dilaporkan, jadi berkas warisan
+    # yang sudah tidak memuat field ini (mis. hasil parse layout baru) tidak
+    # mendapat temuan palsu.
+    for field_name, attr in (("Fokus bab", "fokus"), ("Capaian bab", "capaian"), ("Batas bab", "batas")):
+        seen_field: Dict[str, List[str]] = {}
+        for book in books:
+            for bab in book.bab:
+                seen_field.setdefault(getattr(bab, attr).strip(), []).append(
+                    f"Buku {book.number:02d} Bab {bab.number}")
+        for text, locs in seen_field.items():
+            if text and len(locs) > 1:
+                issues.append(Issue(ERROR, "berkas",
+                                    f"{field_name} tidak unik ({len(locs)} kali): {', '.join(locs)}"))
 
     # Catatan bab harus unik di seluruh berkas (yang sudah terisi saja).
     seen: Dict[str, List[str]] = {}

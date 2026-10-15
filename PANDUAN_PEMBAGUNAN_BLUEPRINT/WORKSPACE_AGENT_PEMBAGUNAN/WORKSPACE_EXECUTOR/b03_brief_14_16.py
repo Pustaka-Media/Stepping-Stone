@@ -169,7 +169,7 @@ BRIEF = {
  "Asumsi dan batas": "Bentuk akar bersarang di sini diartikan sebagai pengulangan yang jumlahnya tak terhingga dan nilainya ada, sedangkan jaminan keberadaan nilai itu bagi sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: Buku 35 Bab 4",
  "Contoh penerapan": "Contoh pertama mengulang x berikutnya = √(6 + x) untuk x awal = 0 sehingga memperoleh 2,44948974 lalu 2,9068006 lalu 2,98442634 lalu 2,99740327 yang jelas menuju 3; contoh kedua memeriksa selang penjagaan pada langkah keempatnya yaitu [2,99740327; 3] dengan panjang 0,00259673 sehingga ketelitiannya sudah mencapai tiga angka di belakang koma",
  "Kesalahan umum": "menganggap nilai bulat yang diperoleh berarti pengulangannya tidak perlu diperiksa lagi; menerima akar −2 sebagai nilai bentuk semula padahal syarat x ≥ 0 menolaknya; menghitung suku pengulangan dari dalam ke luar sehingga urutan nilainya terbalik",
- "Keterkaitan": "Kemonotonan pengulangan ini yang membuat selang penjagaannya mengecil searah dijamin oleh kriteria pada Bab 14 buku ini, sedangkan operasi akar dan pangkat yang dipakai untuk menyaring akarnya disediakan di Buku 01 Bab 21",
+ "Keterkaitan": "Kemonotonan pengulangan ini yang membuat selang penjagaannya mengecil searah dijamin oleh kriteria pada Bab 14 buku ini, sedangkan operasi akar dan pangkat yang dipakai untuk menyaring akarnya disediakan di Buku 01 Bab 4",
 },
 },
 16: {
