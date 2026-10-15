@@ -1,2 +1,0 @@
-# Etika Kedokteran
-

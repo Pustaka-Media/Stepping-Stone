@@ -1,0 +1,1 @@
+# Turunan dan Aturan Diferensiasi

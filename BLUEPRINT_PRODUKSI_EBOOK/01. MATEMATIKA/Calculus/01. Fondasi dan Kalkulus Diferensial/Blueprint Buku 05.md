@@ -1,0 +1,1 @@
+# Aplikasi Turunan dalam Optimasi

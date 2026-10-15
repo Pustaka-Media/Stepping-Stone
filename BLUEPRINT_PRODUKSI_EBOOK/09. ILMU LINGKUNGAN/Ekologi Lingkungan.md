@@ -1,2 +1,0 @@
-# Ekologi Lingkungan
-
