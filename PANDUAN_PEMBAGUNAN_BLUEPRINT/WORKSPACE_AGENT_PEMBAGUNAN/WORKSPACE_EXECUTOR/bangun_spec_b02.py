@@ -41,6 +41,13 @@ INDEKS = os.path.join(HERE, "INDEKS_B02_RANCANGAN_EKSEKUTOR.md")
 KELUAR = os.path.join(HERE, "calc_b2.json")
 
 PENANDA_TUNDA = "MENUNGGU PENGESAHAN AUDITOR"
+# Amar A-16 (laporan audit enam lensa ronde 12, T6-4): selama struktur Buku 02 belum
+# disahkan, skrip ini tidak boleh menulis spec produksi yang dapat langsung di-`run`.
+# Penanda sah hanya boleh dinaikkan oleh sagahkan_struktur_b02.py, yang menjalankan
+# syarat (i)-(ii) T6-3 lebih dulu dan mencatat suntingannya.
+PENANDA_SAHAH = "DISAHKAN AUDITOR"
+KELUAR_TUNDA = KELUAR + ".TUNDA"
+KODE_TUNDA = 3
 MULAI = "=== MULAI INDEKS ==="
 AKHIR = "=== AKHIR INDEKS ==="
 FILE_TITLE = "Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi"
@@ -62,10 +69,20 @@ DESIMAL_TITIK = re.compile(r"\d+\.\d+")
 
 
 def baca_blok():
+    """Baca blok indeks dan laporkan status pengesahan struktur ('tunda' atau 'sah')."""
     s = open(INDEKS, encoding="utf-8").read()
-    if PENANDA_TUNDA not in s:
-        sys.exit(f"penanda {PENANDA_TUNDA!r} tidak ada pada {os.path.basename(INDEKS)}; "
-                 "status rancangan wajib terbaca bersama blok ini")
+    # Status dibaca dari KEPALA berkas (judul dan baris Status), bukan dari seluruh
+    # berkas: frasa penanda juga disebut sebagai prosa di Bagian 5, dan sebutan itu
+    # bukan pernyataan status.
+    kepala = "\n".join(s.splitlines()[:10])
+    if PENANDA_TUNDA in kepala:
+        status = "tunda"
+    elif PENANDA_SAHAH in kepala:
+        status = "sah"
+    else:
+        sys.exit(f"status pengesahan tidak terbaca pada {os.path.basename(INDEKS)}: "
+                 f"wajib memuat {PENANDA_TUNDA!r} atau {PENANDA_SAHAH!r} "
+                 "(amar A-16, laporan audit ronde 12 T6-4)")
     if MULAI not in s or AKHIR not in s:
         sys.exit(f"penanda blok tidak ditemukan pada {INDEKS}")
     isi = s.split(MULAI, 1)[1].split(AKHIR, 1)[0]
@@ -73,7 +90,7 @@ def baca_blok():
     baris = [x for x in baris if x]
     gabung = "\n".join(baris)
     h = hashlib.sha256(gabung.encode()).hexdigest()
-    return baris, h, len(gabung)
+    return baris, h, len(gabung), status
 
 
 def urai(baris):
@@ -180,7 +197,7 @@ def periksa(judul_buku, meta, bab):
 
 
 def main():
-    baris, h, panjang = baca_blok()
+    baris, h, panjang, status = baca_blok()
     judul_buku, meta, bab = urai(baris)
     n_topik_e = periksa(judul_buku, meta, bab)
 
@@ -195,12 +212,16 @@ def main():
                        for _, j in c["subbab"]],
         })
     spec = {"file_title": FILE_TITLE, "books": [buku]}
-    json.dump(spec, open(KELUAR, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    keluar = KELUAR if status == "sah" else KELUAR_TUNDA
+    json.dump(spec, open(keluar, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
     n_sub = sum(len(c["subbab"]) for c in buku["bab"])
     n_field = sum(len(s["brief"]) for c in buku["bab"] for s in c["subbab"])
     print("=" * 74)
-    print("BANGUN SPEC BUKU 02 - RANCANGAN EKSEKUTOR, MENUNGGU PENGESAHAN AUDITOR")
+    if status == "sah":
+        print("BANGUN SPEC BUKU 02 - STRUKTUR DISAHKAN AUDITOR (T6-3 BERSYARAT)")
+    else:
+        print("BANGUN SPEC BUKU 02 - RANCANGAN EKSEKUTOR, MENUNGGU PENGESAHAN AUDITOR")
     print("=" * 74)
     print(f"sha256 blok indeks : {h}")
     print(f"baris isi          : {len(baris)}   ({panjang} karakter)")
@@ -210,8 +231,24 @@ def main():
     print(f"subbab             : {n_sub}   (harus {JUMLAH_BAB * SUBBAB_PER_BAB})")
     print(f"field Brief        : {n_field}   (harus {JUMLAH_BAB * SUBBAB_PER_BAB * 10})")
     print(f"topik Subbab E unik: {n_topik_e}   (harus {JUMLAH_BAB})")
-    print(f"calc_b2.json ditulis: {os.path.getsize(KELUAR)} byte")
+    print(f"{os.path.basename(keluar)} ditulis: {os.path.getsize(keluar)} byte")
+
+    if status != "sah":
+        print("-" * 74)
+        print(f"DITAHAN (amar A-16, laporan audit ronde 12 T6-3 dan T6-4):")
+        print(f"  struktur Buku 02 masih {PENANDA_TUNDA}, jadi spec produksi")
+        print(f"  {os.path.basename(KELUAR)} TIDAK ditulis; hasilnya dialihkan ke")
+        print(f"  {os.path.basename(KELUAR_TUNDA)} yang tidak dipakai `run`.")
+        print(f"  Syarat T6-3 yang harus dipenuhi lebih dulu:")
+        print(f"   (i)  19 bab berikutnya lolos cek_field_b02.py dan validate sebelum render;")
+        print(f"   (ii) bangun_spec_b02.py lalu suntik_b02.py dijalankan berurutan dan sha")
+        print(f"        calc_b2.json + gabung_123.json dicatat pada ronde yang sama;")
+        print(f"   (iii) penanda dinaikkan menjadi '{PENANDA_SAHAH} ...' HANYA lewat")
+        print(f"        sagahkan_struktur_b02.py, yang memeriksa (i)-(ii) dan mencatat")
+        print(f"        suntingannya di berkas indeks.")
+        return KODE_TUNDA
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

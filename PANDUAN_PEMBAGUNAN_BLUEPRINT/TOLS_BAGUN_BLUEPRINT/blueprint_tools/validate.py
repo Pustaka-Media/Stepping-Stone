@@ -12,10 +12,10 @@ duplikat, keunikan), dan berkas (header, layout, kesetiaan render ulang).
 Sejak 1.1.0 pemeriksaan identitas dan keunikan `Fokus bab`, `Capaian bab`, dan
 `Batas bab` dipulihkan (amar A-17 ronde 12, perkara P-3); keduanya berjalan atas
 nilai yang terisi saja karena layout Operator 2026-10-16 tidak merender field itu.
-Ambang minimum buku per file (Pasal 5 lama) TIDAK ditegakkan di sini: pencabutannya
-masih menunggu satu teks normatif dari Operator (perkara P-2, laporan audit ronde 12
-T7-3) sehingga `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` baris 153 dan baris 163-184/210/947/1076
-saling bertentangan.
+Ambang minimum buku per file (Pasal 5 lama) TIDAK ditegakkan di sini: Operator memutus
+perkara P-2 pada 2026-10-17 dengan CABUT, dan panduan diselaraskan pada ronde yang sama
+(baris 153, banner pasal dicabut, butir 10 ketentuan jumlah bab, checklist Pemeriksaan
+Struktural, dan instruksi kerja nomor 4). Satu berkas memuat satu buku.
 """
 
 from __future__ import annotations

@@ -38,6 +38,58 @@ AKHIR = "=== AKHIR INDEKS ==="
 # adalah judul buku, bukan judul katalog. Judulnya dibaca dari baris JUDUL BUKU pada
 # blok indeks, jadi sama dengan yang dipasang siapkan_target_b03.py pada berkas target.
 FILE_TITLE = "Limit dan Kekontinuan"
+
+# KOREKSI_P1 - substitusi tercatat atas teks yang berasal dari blok indeks Auditor.
+#
+# Berkas INDEKS_B03_PENETAPAN_ULANG_2.md adalah penetapan Auditor dan TIDAK disunting
+# di sini: sha256 bloknya (SHA256_AMAN) diverifikasi apa adanya sebelum spec ditulis.
+# Auditor sendiri menyatakan baris 43 indeks itu keliru (lihat T1-1 laporan audit enam
+# lensa ronde 12 dan RALAT_DAN_KAIDAH_AUDITOR_R12.md bagian 1 butir 2: "berkas
+# Trigonometri Buku 04 sampai Buku 07" bukan trigonometri dalam katalog Calculus,
+# melainkan turunan, penerapan turunan, dan asimtot) dan menahan perbaikannya sampai
+# Operator memutus perkara P-1. Operator memutus 2026-10-17: OPSI A, pemilik yang benar
+# `Buku 01 Bab 15 sampai Bab 16` (terverifikasi dari calc_b1.json).
+#
+# Karena putusan itu mengubah isi spec tetapi tidak boleh mengubah berkas indeks,
+# koreksinya diterapkan di sini sebagai substitusi yang dicatat dan dijaga: setiap
+# pasangan wajib cocok tepat satu kali, dan bila tidak, skrip berhenti tanpa menulis.
+# Bentuk (lokasi, teks lama, teks baru); lokasi = "META <label>" atau "<nomor bab> batas".
+KOREKSI_P1 = [
+    ("META Batas cakupan",
+     "pembuktian menyeluruh identitas trigonometri di berkas Trigonometri Buku 04 sampai Buku 07",
+     "penurunan identitas trigonometri kerja kalkulus di Buku 01 Bab 15 sampai Bab 16"),
+    ("7 batas",
+     "Identitas trigonometri tidak diturunkan di sini karena pembuktiannya tuntas di: "
+     "berkas Trigonometri Buku 04 sampai Buku 07",
+     "Identitas trigonometri tidak diturunkan di sini karena penurunannya tuntas di: "
+     "Buku 01 Bab 15 sampai Bab 16"),
+]
+
+
+def terapkan_koreksi_p1(meta, bab):
+    """Terapkan KOREKSI_P1 pada hasil urai blok indeks. Gagal keras bila anchor tidak tunggal."""
+    for lokasi, lama, baru in KOREKSI_P1:
+        if lokasi.startswith("META "):
+            label = lokasi.split(" ", 1)[1]
+            if label not in meta:
+                sys.exit(f"KOREKSI_P1 {lokasi}: label META tidak ada; calc_b3.json tidak ditulis")
+            if meta[label].count(lama) != 1 and meta[label].count(baru) < 1:
+                sys.exit(f"KOREKSI_P1 {lokasi}: teks sasaran ditemukan "
+                         f"{meta[label].count(lama)} kali (harus 1); calc_b3.json tidak ditulis")
+            if meta[label].count(lama) == 1:
+                meta[label] = meta[label].replace(lama, baru, 1)
+                print(f"  [KOREKSI P-1] {lokasi}: alamat lama diganti pemilik terverifikasi")
+        else:
+            nomor, w = lokasi.split()
+            sasaran = next((c for c in bab if c["number"] == int(nomor)), None)
+            if sasaran is None:
+                sys.exit(f"KOREKSI_P1 {lokasi}: bab tidak ada; calc_b3.json tidak ditulis")
+            if sasaran[w].count(lama) != 1 and sasaran[w].count(baru) < 1:
+                sys.exit(f"KOREKSI_P1 {lokasi}: teks sasaran ditemukan "
+                         f"{sasaran[w].count(lama)} kali (harus 1); calc_b3.json tidak ditulis")
+            if sasaran[w].count(lama) == 1:
+                sasaran[w] = sasaran[w].replace(lama, baru, 1)
+                print(f"  [KOREKSI P-1] Bab {nomor} {w}: alamat lama diganti pemilik terverifikasi")
 NOMOR_BUKU = 3
 JUMLAH_BAB = 17
 SUBBAB_PER_BAB = 5
@@ -132,6 +184,7 @@ def periksa(judul_buku, meta, bab):
 def main():
     baris, h = baca_blok()
     judul_buku, meta, bab = urai(baris)
+    terapkan_koreksi_p1(meta, bab)
     periksa(judul_buku, meta, bab)
 
     buku = {"number": NOMOR_BUKU, "title": judul_buku,

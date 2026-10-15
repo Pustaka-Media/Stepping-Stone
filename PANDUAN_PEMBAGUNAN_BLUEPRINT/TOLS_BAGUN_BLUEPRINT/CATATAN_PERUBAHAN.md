@@ -13,10 +13,11 @@ berkas uji beserta alasan dan apa yang menggantikan cakupan lama.
 
 ## 1.1.0 — ronde 12 (2026-10-17), amar A-17
 
-Suite uji: `python3 -m unittest discover -s tests` → `Ran 42 tests ... OK (skipped=1)`
-(dari 34 uji dengan 8 kegagalan + 2 galat pada 1.0.7). Satu uji di-skip tertulis
-karena menunggu putusan Operator, bukan karena cacat; lihat bagian `UJI` di bawah
-dan perkara P-2.
+Suite uji: `python3 -m unittest discover -s tests` → `Ran 42 tests ... OK`
+(dari 34 uji dengan 8 kegagalan + 2 galat pada 1.0.7, tanpa satu pun skip).
+Selama perkara P-2 masih terbuka satu uji di-skip tertulis; sesudah Operator
+memutus CABUT pada 2026-10-17 skip itu diaktifkan menjadi penegas, jadi suite
+kini hijau penuh tanpa uji yang dilewati.
 
 ### PENEGAKAN DIPULIHKAN
 
@@ -59,13 +60,16 @@ dan perkara P-2.
 
 ### PENARIKAN (masih berlaku, statusnya kini tertulis)
 
-- `MIN_BUKU_PER_FILE` (Pasal 5 lama, "minimal 12 buku per file") tetap dihapus dari
-  `rules.py` dan tidak ditegakkan `validate.py`. Pencabutan ini berasal dari
-  perintah Operator 2026-10-16 (satu berkas satu buku) tetapi belum punya satu teks
-  normatif: `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` baris 153 mencabutnya sementara baris
-  163-184, 210, 947, dan 1076 masih mewajibkannya (laporan audit ronde 12 T7-3).
-  Perkara P-2. Selama P-2 terbuka tidak ada pihak yang boleh dipakai sebagai alasan
-  menolak temuan, dan konstanta itu tidak boleh muncul lagi di `rules.py`.
+- `MIN_BUKU_PER_FILE` (Pasal 5 lama, "minimal 12 buku per file") dihapus dari
+  `rules.py` dan tidak ditegakkan `validate.py`. Pencabutan ini berasal dari perintah
+  Operator 2026-10-16 (satu berkas satu buku) dan pada ronde 12 dikonfirmasi sebagai
+  putusan tertulis: Operator memilih CABUT atas perkara P-2 (laporan audit enam lensa
+  ronde 12 T7-3) pada 2026-10-17. Panduan diselaraskan pada ronde yang sama di empat
+  tempat yang masih normatif: butir 10 ketentuan jumlah bab, checklist Pemeriksaan
+  Struktural, instruksi kerja nomor 4, dan banner pasal dicabut yang kini menyebut
+  putusan P-2. Teks lama Pasal 5 tetap tersimpan sebagai catatan sejarah di dalam blok
+  berbanner DICABUT, jadi tidak ada isi yang dihapus. Konstanta itu tidak boleh
+  dikembalikan tanpa putusan Operator yang baru.
 - `DAFTAR_HEADING` dan `META_REQUIRED` tetap dihapus: bagian `## DAFTAR JUDUL EBOOK`
   dan metadata buku tidak dirender pada layout Operator 2026-10-16. Isinya tidak
   dibuang dari spec (`buku.meta` masih disimpan `model.py`).
@@ -106,10 +110,12 @@ dan perkara P-2.
   (lebih dari satu heading tingkat-1, judul berkas kosong).
 - `test_rules_constants_match_guide` kini menguji konstanta yang tidak
   dipersengketakan dan menegaskan `MIN_BUKU_PER_FILE` tidak boleh ada lagi.
-  Harapan `MIN_BUKU_PER_FILE == 12` dan WARN "minimum 12" dipindah ke
-  `test_min_buku_per_file_menunggu_putusan_operator_p2` yang di-skip dengan alasan
-  tertulis: menunggu putusan Operator atas perkara P-2. Ini satu-satunya skip pada
-  suite, dan jumlahnya wajib dilaporkan tiap ronde supaya tidak dianggap hijau penuh.
+  Harapan lama `MIN_BUKU_PER_FILE == 12` dan WARN "minimum 12" sempat dipindah ke uji
+  yang di-skip tertulis selama P-2 terbuka; sesudah Operator memutus CABUT, uji itu
+  menjadi `test_pasal_5_dicabut_tidak_ada_ambang_buku_per_file` yang menegas dua arah
+  (konstanta tidak ada, dan berkas satu buku kanonik tidak membawa WARN jumlah buku).
+  Suite kini 42 uji OK dengan 0 skip; bila kelak ada uji yang di-skip, jumlahnya wajib
+  dilaporkan tiap ronde supaya hijau tidak dibaca sebagai hijau penuh.
 - Uji baru untuk penegakan yang dipulihkan:
   `test_fokus_capaian_batas_mutu_ditegakkan_bila_terisi`,
   `test_fokus_capaian_batas_kosong_hasil_parse_bukan_cacat`,

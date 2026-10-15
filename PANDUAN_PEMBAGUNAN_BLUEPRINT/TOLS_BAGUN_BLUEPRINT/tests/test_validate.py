@@ -126,15 +126,24 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(judul2.strip(), "")
         self.assertTrue(any("judul berkas kosong" in i.message for i in V.errors(issues2)))
 
-    @unittest.skip("Perkara P-2 (laporan audit ronde 12 T7-3): Pasal 5 'minimal 12 buku "
-                   "per file' dicabut baris 153 panduan tetapi masih diwajibkan baris "
-                   "163-184/210/947/1076; rules.MIN_BUKU_PER_FILE dihapus dan uji ini "
-                   "menunggu satu teks normatif Operator. Tidak diputuskan sepihak.")
-    def test_min_buku_per_file_menunggu_putusan_operator_p2(self):
+    def test_pasal_5_dicabut_tidak_ada_ambang_buku_per_file(self):
+        """Putusan Operator atas perkara P-2 (2026-10-17): Pasal 5 DICABUT.
+
+        Uji ini dulu di-skip tertulis selama P-2 terbuka. Sesudah Operator memutus
+        "cabut", ia diaktifkan sebagai penegas dua arah: konstanta tidak boleh muncul
+        lagi di `rules.py`, dan berkas satu buku yang kanonik tidak boleh membawa WARN
+        tentang jumlah buku di bawah minimum. Teks normatifnya: panduan baris 153
+        (Bagian 3A butir 15), baris 167 (banner pasal dicabut), dan butir checklist
+        Pemeriksaan Struktural yang kini menyebut satu berkas satu buku.
+        """
+        self.assertFalse(hasattr(rules, "MIN_BUKU_PER_FILE"))
+        self.assertFalse(hasattr(rules, "DAFTAR_HEADING"))
         book = make_book(2, [5] * 15)
         text = R.render_file(make_blueprint([book], file_title=book.title))
         issues, _ = V.check_file_text(text, 2)
-        self.assertTrue(any(i.level == V.WARN and "minimum 12" in i.message for i in issues))
+        self.assertFalse(any("minimum 12" in i.message for i in issues))
+        self.assertFalse(any("jumlah buku" in i.message and i.level == V.WARN for i in issues))
+        self.assertEqual(V.errors(issues), [])
 
     def test_fokus_capaian_batas_mutu_ditegakkan_bila_terisi(self):
         """Amar A-17 (perkara P-3): penegakan yang sempat ditarik dipulihkan."""
@@ -187,8 +196,8 @@ class ValidateTests(unittest.TestCase):
         self.assertEqual(len(rules.BRIEF_LABELS), 10)
         self.assertEqual(rules.CATATAN_LABEL, "Catatan")
         self.assertFalse(hasattr(rules, "MIN_BUKU_PER_FILE"),
-                         "Pasal 5 dicabut Operator 2026-10-16; konstanta tidak boleh "
-                         "muncul lagi sebelum P-2 diputus")
+                         "Pasal 5 dicabut Operator 2026-10-16 dan ditegaskan putusan "
+                         "P-2 2026-10-17; konstanta tidak boleh muncul lagi")
 
 
 if __name__ == "__main__":

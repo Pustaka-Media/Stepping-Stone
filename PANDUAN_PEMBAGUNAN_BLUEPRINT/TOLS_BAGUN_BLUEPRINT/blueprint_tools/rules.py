@@ -12,12 +12,16 @@ bertentangan dengan struktur katalog per-buku; konstantanya dihapus dari sini
 dan pemeriksaannya dikeluarkan dari validate.py. Bagian 3A aturan lama tentang
 satu bagian teratas `DAFTAR JUDUL EBOOK` juga dicabut dan diganti.
 
-Status 1.1.0 (ronde 12): pencabutan Pasal 5 itu belum punya satu teks normatif.
-`PANDUAN_PEMBAGUNAN_BLUEPRINT.md` baris 153 mencabutnya sementara baris
-163-184, 210, 947, dan 1076 masih mewajibkan "minimal 12 buku per file", dan
-uji paket yang mengharapkan konstanta itu di-skip tertulis dengan alasan
-menunggu putusan Operator (perkara P-2, laporan audit ronde 12 T7-3). Tidak
-ada pihak yang boleh dipakai sebagai alasan menolak temuan selama P-2 terbuka.
+Status 1.1.0 (ronde 12): perkara P-2 (laporan audit enam lensa ronde 12 T7-3)
+DIPUTUS Operator 2026-10-17 dengan pilihan CABUT. Panduan diselaraskan pada
+ronde yang sama sehingga tidak ada lagi teks normatif yang mewajibkan 12 buku
+per file: baris 153 dan banner pasal dicabut menyebut pencabutan itu, butir 10
+ketentuan jumlah bab tidak lagi merujuk Pasal 5, checklist Pemeriksaan
+Struktural diganti satu berkas satu buku, dan instruksi kerja nomor 4 memakai
+satu buku per berkas. Teks lama Pasal 5 disimpan sebagai catatan sejarah di
+dalam blok yang sudah berbanner DICABUT. Konstanta `MIN_BUKU_PER_FILE` tidak
+boleh dikembalikan tanpa putusan Operator yang baru, dan uji paket
+`test_pasal_5_dicabut_tidak_ada_ambang_buku_per_file` menegakkannya.
 """
 
 # Pasal 8: sepuluh komponen Brief, selalu dalam urutan ini.

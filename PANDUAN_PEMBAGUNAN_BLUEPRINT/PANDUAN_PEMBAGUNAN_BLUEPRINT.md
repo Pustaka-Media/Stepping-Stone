@@ -164,7 +164,7 @@ Ketentuan turunan:
 
 </summary>
 
-PASAL INI DICABUT atas Perintah Operator 2026-10-16 dan tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 8. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
+PASAL INI DICABUT atas Perintah Operator 2026-10-16, dan pencabutannya ditegaskan sebagai satu teks normatif oleh putusan Operator atas perkara P-2 laporan audit enam lensa ronde 12 tanggal 2026-10-17. Pasal ini tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 8. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
 
 Ketentuan lama yang sudah tidak berlaku: setiap file blueprint wajib mempunyai minimal 12 buku.
 
@@ -207,7 +207,7 @@ Ketentuan:
 7. Setiap bab harus memiliki batas pembahasan agar tidak mengambil alih fungsi bab atau buku lain. Lengkap berarti tuntas dalam cakupan buku yang ditetapkan, bukan memasukkan seluruh materi bidang terkait.
 8. Penambahan, penggabungan, atau pemisahan bab harus memperbaiki kelengkapan, kedalaman, urutan, atau keterbacaan kurikulum. Jumlah bab yang lebih besar tidak otomatis menunjukkan mutu yang lebih tinggi.
 9. Buku dinyatakan memenuhi ketentuan jumlah bab setelah seluruh cakupan wajib terpetakan, kedalaman pembahasan memadai, prasyarat tersusun logis, dan tidak ada bab yang terlalu padat, kosong, atau berulang tanpa fungsi pedagogis.
-10. Minimum buku per file dan minimum subbab per bab tetap mengikuti Pasal 5 dan Pasal 7; perubahan ketentuan jumlah bab tidak mengubah kedua standar tersebut.
+10. Minimum subbab per bab tetap mengikuti Pasal 7. Pasal 5 tentang minimum buku per file sudah DICABUT (Bagian 3A butir 15 dan putusan Operator atas perkara P-2 tanggal 2026-10-17), jadi satu berkas memuat satu buku dan tidak ada ambang jumlah buku per file; perubahan ketentuan jumlah bab tidak mengubah standar Pasal 7.
 
 Untuk buku yang sudah mempunyai susunan bab, audit kelengkapan cakupan dan distribusi kedalamannya sebelum menentukan apakah jumlah bab perlu diubah. Jangan mempertahankan atau memperluas susunan hanya karena jumlahnya telah mencapai angka tertentu.
 
@@ -944,7 +944,7 @@ ___
 
 </summary>
 
-- [ ] File mempunyai minimal 12 buku.
+- [ ] Satu berkas memuat satu buku dan nomor bukunya dibaca dari nama berkas `Blueprint Buku NN.md` (Bagian 3A butir 8); Pasal 5 tentang minimal 12 buku per file sudah dicabut sehingga tidak ada ambang jumlah buku per file.
 - [ ] Setiap buku mempunyai jumlah bab ideal berdasarkan peta cakupan dan kedalaman pembahasan; target jumlah serta alasan pembagiannya tercatat dalam metadata buku.
 - [ ] Setiap bab mempunyai minimal 5 subbab.
 - [ ] Setiap subbab mempunyai Brief tersendiri.
@@ -1073,7 +1073,7 @@ Untuk setiap tugas blueprint:
 1. Pahami file aktual sebelum menyusun instruksi.
 2. Tetapkan target file secara eksplisit.
 3. Ikuti aturan khusus proyek dan file referensi yang disetujui.
-4. Terapkan standar minimum 12 buku per file dan 5 subbab per bab; tentukan jumlah bab ideal untuk setiap buku berdasarkan kelengkapan cakupan, kedalaman, dan urutan pembelajaran sesuai Pasal 6.
+4. Terapkan standar satu buku per berkas dan minimum 5 subbab per bab; tentukan jumlah bab ideal untuk setiap buku berdasarkan kelengkapan cakupan, kedalaman, dan urutan pembelajaran sesuai Pasal 6. Pasal 5 tentang minimum 12 buku per file sudah dicabut.
 5. Berikan setiap subbab Brief yang spesifik, teknis, dan berguna.
 6. Gunakan judul yang unik, jelas, dan profesional.
 7. Terapkan toggle bersarang secara konsisten.
