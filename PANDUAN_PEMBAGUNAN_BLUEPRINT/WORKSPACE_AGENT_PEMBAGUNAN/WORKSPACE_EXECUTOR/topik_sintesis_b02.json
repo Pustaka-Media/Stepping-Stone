@@ -1,0 +1,92 @@
+{
+  "buku": 2,
+  "dibangun_oleh": "bangun_topik_sintesis.py (amar A-12, laporan audit ronde 12 T2-2)",
+  "sumber": "calc_b2.json META[Cakupan]; bab sintesis dikenali dari judul berawalan 'Sintesis'",
+  "catatan_sumber": "PANDUAN_PEMBAGUNAN_BLUEPRINT.md tidak memuat daftar kelompok topik maupun istilah 'bab sintesis' (diukur dengan grep); selisih alamat sumber ini dilaporkan ke Auditor, tidak diputuskan Eksekutor.",
+  "bentuk_daftar": "daftar koma di META[Cakupan] (tidak bernomor di spec)",
+  "bab_sintesis": 22,
+  "judul_bab_sintesis": "Sintesis: memilih transformasi dan menilai sebuah sketsa",
+  "jumlah_topik": 20,
+  "topik": [
+    {
+      "nomor": 1,
+      "teks": "Fungsi sebagai kurva bidang"
+    },
+    {
+      "nomor": 2,
+      "teks": "kalibrasi sumbu dan satuan"
+    },
+    {
+      "nomor": 3,
+      "teks": "pembacaan domain dan range dari gambar"
+    },
+    {
+      "nomor": 4,
+      "teks": "empat representasi fungsi"
+    },
+    {
+      "nomor": 5,
+      "teks": "aturan sepotong beserta grafiknya"
+    },
+    {
+      "nomor": 6,
+      "teks": "simetri dan bentuk tangga"
+    },
+    {
+      "nomor": 7,
+      "teks": "pergeseran tegak dan mendatar"
+    },
+    {
+      "nomor": 8,
+      "teks": "skala tegak dan mendatar"
+    },
+    {
+      "nomor": 9,
+      "teks": "gabungan transformasi beserta urutannya"
+    },
+    {
+      "nomor": 10,
+      "teks": "komposisi dan pengulangannya"
+    },
+    {
+      "nomor": 11,
+      "teks": "pencerminan dan nilai mutlak"
+    },
+    {
+      "nomor": 12,
+      "teks": "transformasi gelombang"
+    },
+    {
+      "nomor": 13,
+      "teks": "penyusunan persamaan dari gambar"
+    },
+    {
+      "nomor": 14,
+      "teks": "operasi grafik titik demi titik"
+    },
+    {
+      "nomor": 15,
+      "teks": "grafik berosilasi"
+    },
+    {
+      "nomor": 16,
+      "teks": "penandaan lubang dan loncatan"
+    },
+    {
+      "nomor": 17,
+      "teks": "sketsa gabungan"
+    },
+    {
+      "nomor": 18,
+      "teks": "grafik sebagai alat periksa"
+    },
+    {
+      "nomor": 19,
+      "teks": "pencocokan bentuk pada sebaran titik"
+    },
+    {
+      "nomor": 20,
+      "teks": "dan sintesis penilaian sketsa"
+    }
+  ]
+}

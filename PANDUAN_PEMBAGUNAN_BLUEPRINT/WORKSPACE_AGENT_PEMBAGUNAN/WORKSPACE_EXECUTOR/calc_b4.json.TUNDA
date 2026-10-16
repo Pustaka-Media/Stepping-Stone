@@ -1,0 +1,1553 @@
+{
+  "file_title": "Turunan dan Aturan Diferensiasi",
+  "books": [
+    {
+      "number": 4,
+      "title": "Turunan dan Aturan Diferensiasi",
+      "meta": {
+        "Fokus": "Definisi turunan sebagai limit hasil bagi beda hingga, seluruh aturan diferensiasi untuk fungsi aljabar, trigonometri, eksponensial, dan logaritma, termasuk bentuk komposisi, implisit, invers, serta parametrik, beserta garis singgung, laju berkaitan, diferensial, dan teorema nilai rata-rata",
+        "Level": "Dasar",
+        "Posisi dalam seri": "Kluster 1: Fondasi dan Kalkulus Diferensial, Buku 04 dari 36. Mengubah penguasaan limit serta kekontinuan pada Buku 03 menjadi keterampilan menurunkan, dan menjadi prasyarat penerapan turunan pada Buku 05 beserta analisis kurva pada Buku 06.",
+        "Prasyarat": "Definisi limit dan limit satu sisi pada Buku 03 Bab 2 dan Buku 03 Bab 3, hukum aljabar limit pada Buku 03 Bab 11, kekontinuan pada Buku 03 Bab 9, hasil bagi beda hingga pada Buku 01 Bab 23, serta komposisi fungsi pada Buku 01 Bab 13 dan Buku 02 Bab 12.",
+        "Jalur inti dan pengayaan": "Bab 1 sampai Bab 17 merupakan jalur inti tanpa bab pengayaan terpisah. Subbab E setiap bab menggarap kasus batas yang ditentukan khusus untuk bab itu, bukan peran generik yang seragam antarbab.",
+        "Tujuan buku": "Menjadikan pembaca mampu menurunkan fungsi dari keluarga aljabar, trigonometri, eksponensial, dan logaritma, termasuk bentuk komposisi, implisit, invers, dan parametrik, serta memeriksa kewajaran hasil turunannya sendiri sebelum memakainya.",
+        "Cakupan": "Definisi turunan dan garis singgung, turunan dari definisi, aturan penjumlahan hasil kali dan rantai, garis normal, aturan hasil bagi, turunan trigonometri eksponensial dan logaritma, turunan parametrik dan laju berkaitan, turunan tingkat tinggi, diferensiasi implisit, turunan invers, diferensiasi logaritmik, keterdiferensialan, diferensial dan aproksimasi linear, turunan fungsi sepotong, teorema nilai rata-rata, strategi diferensiasi, dan sintesis. Daftar kelompok konsep wajib buku ini: (1) definisi turunan sebagai limit hasil bagi beda hingga; (2) turunan fungsi pangkat dan fungsi akar dari definisi; (3) aturan penjumlahan dan aturan hasil kali; (4) aturan rantai untuk fungsi komposisi; (5) persamaan garis singgung dan garis normal; (6) aturan hasil bagi dan turunan fungsi rasional; (7) turunan fungsi trigonometri dalam radian; (8) turunan fungsi eksponensial dan logaritma; (9) turunan kurva parametrik; (10) laju berkaitan antarbesaran; (11) turunan tingkat tinggi dan pola berulang; (12) diferensiasi implisit; (13) turunan fungsi invers; (14) diferensiasi logaritmik berpangkat peubah; (15) keterdiferensialan dan turunan sepihak; (16) diferensial dan aproksimasi linear; (17) teorema nilai rata-rata dan strategi diferensiasi gabungan.",
+        "Batas cakupan": "Tidak dibahas di buku ini karena tuntas di tempat lain: hasil bagi beda hingga sebagai laju rata-rata di Buku 01 Bab 23; limit yang mendasari definisi turunan di Buku 03 Bab 2; penerapan turunan pada ekstrem dan optimasi di Buku 05 Bab 3; kecekungan kurva dan asimtot formal di Buku 06 Bab 6 sampai Buku 06 Bab 8.",
+        "Hasil belajar": "Pembaca mampu menghitung turunan dari definisi untuk fungsi pangkat dan akar; memilih serta menggabungkan aturan penjumlahan, hasil kali, hasil bagi, dan rantai; menurunkan fungsi trigonometri, eksponensial, logaritma, implisit, invers, dan parametrik; menyusun persamaan garis singgung serta garis normal; menyelesaikan soal laju berkaitan; dan memeriksa kewajaran hasil turunannya.",
+        "Pola evaluasi": "Soal menghitung turunan dari definisi pada satu titik; soal memilih aturan yang tepat untuk fungsi majemuk bersarang; soal garis singgung dan garis normal dari satu titik di luar kurva; soal laju berkaitan geometri; dan soal menilai benar atau salahnya sebuah hasil turunan beserta alasan pemeriksaannya."
+      },
+      "bab": [
+        {
+          "number": 1,
+          "title": "Definisi turunan: kemiringan garis singgung dan laju sesaat",
+          "fokus": "Turunan diperkenalkan sebagai nilai limit hasil bagi beda hingga, yang sekaligus dibaca sebagai kemiringan garis singgung kurva pada satu titik dan sebagai laju perubahan sesaat sebuah besaran",
+          "capaian": "Pembaca dapat menyusun hasil bagi beda hingga, mengambil limitnya untuk memperoleh turunan pada satu titik, lalu menafsirkan nilainya sebagai kemiringan garis singgung maupun sebagai laju sesaat",
+          "batas": "Hasil bagi beda hingga sebagai laju rata-rata sudah tuntas di Buku 01 Bab 23; yang digarap di sini adalah pengambilan limitnya, bukan penyederhanaan bentuk aljabarnya",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Kemiringan garis sekan dan hasil bagi beda hingga",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Definisi turunan pada satu titik sebagai limit hasil bagi beda hingga",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan sebagai fungsi: dari turunan di satu titik ke aturan turunan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis singgung kurva dan laju sesaat sebagai dua makna turunan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik sudut tajam tempat kemiringan kiri dan kanan berbeda",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar",
+          "fokus": "Definisi turunan pada Bab 1 dijalankan secara eksplisit pada fungsi pangkat dan fungsi akar, supaya pembaca melihat dari mana aturan pangkat berasal sebelum aturan itu dipakai sebagai jalan pintas",
+          "capaian": "Pembaca dapat menurunkan fungsi pangkat bulat, fungsi akar kuadrat, dan fungsi kebalikan dari definisi limit, serta menyatakan aturan pangkat yang teramati dari pola hasil-hasil itu",
+          "batas": "Bukti umum aturan pangkat untuk pangkat real dikerjakan lewat diferensiasi logaritmik pada bab-bab akhir buku ini; di sini pangkat yang digarap adalah pangkat bulat, pecahan sederhana, dan negatif",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Turunan fungsi pangkat bulat dari definisi limit",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan fungsi akar kuadrat lewat perkalian sekawan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan pangkat pecahan dan pangkat negatif dari definisi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan fungsi kebalikan satu per x dari definisi limit",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: pangkat pecahan yang domainnya menyempit di titik nol",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Aturan penjumlahan, aturan hasil kali, dan aturan rantai",
+          "fokus": "Tiga aturan kerja utama diferensiasi dibangun di sini: turunan jumlah dan selisih, turunan hasil kali dua fungsi, dan turunan fungsi komposisi lewat aturan rantai beserta syarat fungsi luarnya",
+          "capaian": "Pembaca dapat menurunkan jumlah, selisih, dan hasil kali dua fungsi, lalu menurunkan fungsi komposisi satu dan dua lapis dengan aturan rantai sambil menyebutkan fungsi luar dan fungsi dalam yang dipilihnya",
+          "batas": "Aturan hasil bagi sengaja tidak digarap di sini karena tuntas di bab aturan hasil bagi buku ini; aritmetika fungsi sebagai prasyarat sudah tuntas di Buku 01 Bab 13 dan komposisi di Buku 02 Bab 12",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Aturan jumlah, selisih, dan kelipatan konstan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Aturan hasil kali dua fungsi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Mengapa aturan hasil kali memuat dua suku",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Aturan rantai untuk fungsi komposisi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: komposisi yang fungsi luarnya tidak terturunkan pada titik bayangannya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Persamaan garis singgung dan garis normal kurva",
+          "fokus": "Turunan dipakai sebagai kemiringan untuk menyusun persamaan garis singgung sebuah kurva pada satu titik, dan garis normal diperoleh sebagai garis yang tegak lurus terhadap garis singgung itu",
+          "capaian": "Pembaca dapat menyusun persamaan garis singgung dan garis normal sebuah kurva, menentukan titik tempat garis singgungnya mendatar, serta mencari garis singgung yang ditarik dari satu titik di luar kurva",
+          "batas": "Persamaan garis dari dua titik dan syarat sejajar tegak lurus sudah tuntas di Buku 01 Bab 8; yang baru di sini hanyalah sumber kemiringannya, yaitu nilai turunan pada titik singgung",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Menyusun persamaan garis singgung pada satu titik kurva",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis normal sebagai garis yang tegak lurus garis singgung",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis singgung mendatar dan titik tempat turunan bernilai nol",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis singgung yang ditarik dari satu titik di luar kurva",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik singgung yang garis singgungnya tidak tunggal",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Aturan hasil bagi dan turunan fungsi rasional",
+          "fokus": "Aturan hasil bagi dua fungsi dibangun sebagai pasangan aturan hasil kali, lalu dijalankan pada fungsi rasional dengan perhatian khusus pada penyederhanaan dan pada titik yang hilang dari domainnya",
+          "capaian": "Pembaca dapat menurunkan hasil bagi dua fungsi, menurunkan fungsi rasional langkah demi langkah, dan menjelaskan mengapa menyederhanakan dulu dapat mengubah jawaban pada satu titik tertentu",
+          "batas": "Faktor sekutu dan titik lubang terhapuskan sebagai perilaku grafik sudah tuntas di Buku 01 Bab 21; di sini yang digarap adalah akibatnya pada nilai turunan, bukan pada gambar kurvanya",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Aturan hasil bagi dua fungsi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Menurunkan fungsi rasional langkah demi langkah",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Menyederhanakan fungsi rasional sebelum dan sesudah diturunkan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Hasil bagi yang pembilang atau penyebutnya berupa komposisi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik lubang terhapuskan pada grafik fungsi rasional",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Turunan fungsi trigonometri, eksponensial, dan logaritma",
+          "fokus": "Keluarga fungsi transenden diturunkan di sini: sinus dan cosinus dengan kewajiban memakai radian, fungsi eksponensial basis e dan basis a, serta logaritma alami dan logaritma berbasis a",
+          "capaian": "Pembaca dapat menurunkan fungsi trigonometri dasar, fungsi eksponensial, dan fungsi logaritma, serta menjelaskan faktor pengali yang muncul bila sudut diukur dalam derajat, bukan radian",
+          "batas": "Identitas trigonometri yang dipakai sudah tuntas di Buku 01 Bab 15 sampai Bab 16 dan limit dasar sinus sudah tuntas di Buku 03 Bab 7; keduanya dipakai, tidak diturunkan ulang di sini",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Turunan sinus dan cosinus serta kewajiban memakai radian",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan tangen dan fungsi trigonometri lainnya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan fungsi eksponensial basis e dan basis a",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan logaritma alami dan logaritma berbasis a",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: turunan fungsi trigonometri yang memuat nilai mutlak",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Turunan kurva parametrik dan laju berkaitan",
+          "fokus": "Dua pemakaian turunan sebagai laju dibangun di sini: kemiringan kurva yang dinyatakan secara parametrik sebagai hasil bagi dua laju, dan hubungan laju dua besaran yang berubah bersama terhadap waktu",
+          "capaian": "Pembaca dapat menghitung kemiringan kurva parametrik, menentukan garis singgungnya, serta menyusun dan menyelesaikan model laju berkaitan pada soal geometri yang besaran-besarannya saling terikat",
+          "batas": "Kurva parametrik sebagai cara menyajikan gerak sudah tuntas di Buku 01 Bab 22 dan optimasi satu peubah adalah milik Buku 05 Bab 3; di sini yang digarap adalah laju dan kemiringannya saja",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Turunan pertama kurva parametrik sebagai hasil bagi dua laju",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis singgung dan garis mendatar pada kurva parametrik",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Laju berkaitan: menghubungkan laju dua besaran yang berubah bersama",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Menyusun model laju berkaitan pada soal geometri",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik parametrik tempat laju mendatarnya bernilai nol",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "title": "Turunan tingkat tinggi dan pola turunan berulang",
+          "fokus": "Turunan diturunkan lagi secara berulang, notasi turunan tingkat tinggi ditetapkan, dan pola yang muncul pada keluarga pangkat, sinus, cosinus, serta eksponensial dibaca sebagai aturan tersendiri",
+          "capaian": "Pembaca dapat menghitung turunan kedua dan turunan tingkat lebih tinggi dari fungsi pangkat, polinomial, trigonometri, dan eksponensial, serta meramalkan turunan berikutnya dari pola yang sudah terlihat",
+          "batas": "Makna turunan kedua sebagai kecekungan dan laju perubahan kemiringan untuk analisis kurva adalah milik Buku 06; di sini turunan tingkat tinggi digarap murni sebagai hitungan dan pola",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Turunan kedua dan notasi turunan tingkat tinggi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan berulang fungsi pangkat dan polinomial",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Pola siklus turunan sinus, cosinus, dan fungsi eksponensial",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan tingkat tinggi dari hasil kali sederhana",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: fungsi yang turunan tingkat tertentu berhenti ada",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Diferensiasi implisit",
+          "fokus": "Relasi yang tidak menyelesaikan y sebagai fungsi eksplisit dari x diturunkan terhadap x dengan memperlakukan y sebagai fungsi tersembunyi, sehingga kemiringan kurva implisit diperoleh tanpa menyelesaikan relasinya",
+          "capaian": "Pembaca dapat menurunkan relasi implisit, menentukan kemiringan serta persamaan garis singgung kurva implisit pada satu titik, dan menghitung turunan keduanya dari relasi yang sama",
+          "batas": "Relasi yang bukan fungsi dan uji garis vertikalnya sudah tuntas di Buku 01 Bab 12 dan Buku 02 Bab 1; di sini relasi implisit diterima apa adanya dan tidak digambar ulang sebagai grafik fungsi",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Gagasan menurunkan relasi implisit terhadap x",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan kurva implisit pada contoh lingkaran",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis singgung dan garis normal kurva implisit",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan kedua dari relasi implisit",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik kurva implisit tempat penyebut turunan bernilai nol",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Turunan fungsi invers dan trigonometri invers",
+          "fokus": "Turunan sebuah fungsi invers diperoleh dari turunan fungsi asalnya lewat hubungan kemiringan yang saling berkebalikan, lalu dijalankan pada arcsinus, arccosinus, arctangen, dan fungsi akar",
+          "capaian": "Pembaca dapat menghitung turunan fungsi invers pada satu titik tanpa menyusun rumus inversnya, serta menurunkan fungsi trigonometri invers dan fungsi akar dengan menyebut domain tempat hasilnya berlaku",
+          "batas": "Fungsi invers sebagai operasi dan cara memeriksa keinvertibelan sudah tuntas di Buku 01 Bab 14; di sini yang digarap hanyalah turunannya, bukan penyusunan rumus inversnya",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Teorema turunan fungsi invers pada satu titik",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan arcsinus, arccosinus, dan arctangen",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan fungsi akar sebagai invers fungsi pangkat",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Domain dan range fungsi invers yang terturunkan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik tempat turunan fungsi asal bernilai nol",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Diferensiasi logaritmik untuk fungsi berpangkat peubah",
+          "fokus": "Fungsi yang basis dan pangkatnya sama-sama peubah diturunkan dengan mengambil logaritma alami kedua ruas lebih dulu, dan teknik yang sama dipakai untuk menguraikan hasil kali serta hasil bagi yang rumit",
+          "capaian": "Pembaca dapat menurunkan fungsi berpangkat peubah langkah demi langkah, membuktikan aturan pangkat untuk pangkat real, dan memutuskan kapan diferensiasi logaritmik lebih hemat daripada aturan langsung",
+          "batas": "Sifat logaritma sebagai invers eksponensial sudah tuntas di Buku 01 Bab 17 dan turunannya di Bab 6 buku ini; di sini logaritma dipakai sebagai alat menurunkan, bukan sebagai objek baru",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Fungsi dengan basis dan pangkat sama-sama peubah",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Langkah diferensiasi logaritmik dari pengambilan logaritma sampai turunan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Hasil kali dan hasil bagi rumit yang diringankan logaritma",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Memilih antara aturan langsung dan diferensiasi logaritmik",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: basis yang tidak positif pada fungsi berpangkat peubah",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Keterdiferensialan dan kekontinuan: turunan sepihak dan garis singgung tegak",
+          "fokus": "Syarat sebuah fungsi memiliki turunan pada satu titik ditelaah lewat turunan sepihak dari kiri dan kanan, dan dibuktikan bahwa keterdiferensialan mengharuskan kekontinuan, bukan sebaliknya",
+          "capaian": "Pembaca dapat memeriksa ketakterturunan sebuah fungsi dengan urutan pemeriksaan yang tetap, membedakan titik sudut, titik balik tajam, dan garis singgung tegak, serta memberi contoh fungsi kontinu yang tidak terturunkan",
+          "batas": "Klasifikasi diskontinuitas dan kekontinuan satu titik sudah tuntas di Buku 03 Bab 9 dan Buku 03 Bab 10; telaah di sini berhenti pada ada atau tidak adanya turunan, bukan pada jenis diskontinuitasnya",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Terturunkan pada satu titik mengharuskan kontinu di titik itu",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan sepihak dari kiri dan dari kanan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Garis singgung tegak dan titik balik tajam",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Pemeriksaan berurutan untuk ketakterturunan sebuah fungsi",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: fungsi kontinu yang turunannya berosilasi di dekat satu titik",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Diferensial dan aproksimasi linear",
+          "fokus": "Turunan pada satu titik dipakai sebagai laju linear setempat: diferensial dy didefinisikan sebagai perubahan linear pendekatan, dan aproksimasi linear dipakai menaksir nilai fungsi di dekat titik yang diketahui",
+          "capaian": "Pembaca dapat menyusun aproksimasi linear sebuah fungsi pada satu titik, menaksir nilai akar dan pangkat tanpa kalkulator, serta menyatakan arah taksiran dan besar galat pendekatannya",
+          "batas": "Pembahasan galat berhenti pada perbandingan taksiran dengan nilai sebenarnya; rumus galat sisa dan deret pangkat bukan milik buku ini dan tidak digarap di sini sama sekali",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Diferensial sebagai perubahan linear pendekatan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Aproksimasi linear di sekitar satu titik",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Galat aproksimasi dan arah taksirannya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Aproksimasi nilai akar dan pangkat tanpa kalkulator",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: aproksimasi yang dipakai jauh dari titik pusatnya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 14,
+          "title": "Menurunkan fungsi sepotong dan fungsi nilai mutlak",
+          "fokus": "Fungsi yang aturannya berubah antar-selang diturunkan cabang demi cabang, sedangkan titik sambungnya diperiksa tersendiri, dan fungsi nilai mutlak diturunkan lewat pembukaan tanda berdasarkan daerahnya",
+          "capaian": "Pembaca dapat menurunkan fungsi sepotong pada tiap cabangnya, menyatakan syarat turunan di titik sambung, serta menurunkan fungsi nilai mutlak dan fungsi tangga dengan menyebut titik tempat turunannya tidak ada",
+          "batas": "Penggambaran grafik fungsi sepotong dan bentuk tangga sudah tuntas di Buku 02 Bab 5 dan Buku 02 Bab 6; di sini kedua bentuk itu diterima sebagai aturan dan hanya turunannya yang digarap",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Turunan fungsi sepotong pada tiap cabang",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Syarat turunan di titik sambung dua cabang",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan fungsi nilai mutlak berdasarkan daerah tandanya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan fungsi tangga dan fungsi lantai",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: titik sambung yang kontinu tetapi turunannya meloncat",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Teorema Rolle dan teorema nilai rata-rata",
+          "fokus": "Dua teorema keberadaan untuk turunan dibuktikan maknanya secara geometris: teorema Rolle tentang garis singgung mendatar dan teorema nilai rata-rata tentang kemiringan rata-rata yang tercapai pada satu titik dalam",
+          "capaian": "Pembaca dapat memeriksa syarat kedua teorema sebelum memakainya, memakai teorema nilai rata-rata untuk menyatakan hubungan dua nilai fungsi, dan menunjukkan akibat bahwa dua fungsi yang turunannya sama berbeda oleh konstanta",
+          "batas": "Nilai ekstrem dan syarat titik ekstrem sebagai penerapan optimasi adalah milik Buku 05 Bab 3; di sini kedua teorema digarap sebagai pernyataan tentang turunan, bukan sebagai alat optimasi",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Teorema Rolle dan syaratnya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Teorema nilai rata-rata dan kemiringan rata-rata",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Dua fungsi yang turunannya sama berbeda oleh konstanta",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Memakai teorema nilai rata-rata pada pertidaksamaan laju",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: fungsi yang gagal memenuhi satu syarat teorema",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Strategi diferensiasi: memilih dan menggabungkan aturan",
+          "fokus": "Seluruh aturan yang sudah dibangun dilatih sebagai keterampilan memilih: struktur terluar sebuah fungsi majemuk dibaca lebih dulu, lalu aturan yang sesuai diterapkan dari luar ke dalam secara berurutan",
+          "capaian": "Pembaca dapat menyusun peta aturan untuk fungsi majemuk bersarang sebelum menghitung, menggabungkan aturan hasil bagi dengan aturan rantai, dan menyederhanakan bentuk aljabarnya terlebih dahulu bila itu menghemat langkah",
+          "batas": "Bab ini tidak memperkenalkan aturan baru apa pun; fungsi yang muncul adalah gabungan keluarga yang sudah diturunkan pada Bab 2 sampai Bab 11 buku ini, bukan keluarga fungsi baru",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Membaca struktur terluar sebuah fungsi majemuk",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Komposisi bersarang tiga lapis dan urutan aturan rantainya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Menggabungkan aturan hasil bagi dengan aturan rantai",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Menyederhanakan bentuk sebelum menurunkan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: bentuk menyamar antara pangkat konstan dan pangkat peubah",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        },
+        {
+          "number": 17,
+          "title": "Sintesis: menurunkan fungsi majemuk dan memeriksa kewajaran hasil turunan",
+          "fokus": "Seluruh kelompok konsep wajib buku ini dilatih dalam satu bab penutup: fungsi majemuk campuran diturunkan secara utuh, lalu hasil turunannya diperiksa kewajarannya lewat tanda, titik uji, dan titik tempat turunan tidak ada",
+          "capaian": "Pembaca dapat menurunkan fungsi majemuk yang mencampur beberapa keluarga sekaligus, memeriksa hasil turunannya dengan paling sedikit dua pemeriksaan bebas, dan menyampaikan kesimpulan tentang titik tempat fungsi asal tidak terturunkan",
+          "batas": "Bab ini adalah sintesis keterampilan menurunkan, bukan penerapan: pemakaian turunan untuk optimasi dan analisis kurva adalah milik Buku 05 dan Buku 06, dan keduanya tidak digarap di sini",
+          "catatan": "",
+          "subbab": [
+            {
+              "title": "Menurunkan fungsi majemuk campuran dari banyak keluarga",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Memeriksa kewajaran tanda dan besar turunan",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Menangkap kesalahan aturan lewat pemeriksaan titik uji",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Turunan pada gabungan grafik, laju, dan kurva parametrik",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            },
+            {
+              "title": "Kasus batas: fungsi majemuk yang tidak terturunkan pada satu titik domainnya",
+              "catatan": "",
+              "brief": {
+                "Tujuan": "",
+                "Cakupan": "",
+                "Kedalaman": "",
+                "Istilah dan definisi": "",
+                "Notasi": "",
+                "Persamaan atau metode": "",
+                "Asumsi dan batas": "",
+                "Contoh penerapan": "",
+                "Kesalahan umum": "",
+                "Keterkaitan": ""
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

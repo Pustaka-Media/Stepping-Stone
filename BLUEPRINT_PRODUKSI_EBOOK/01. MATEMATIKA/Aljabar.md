@@ -1,41 +1,16 @@
 # Aljabar
 
-## DAFTAR JUDUL EBOOK
-
-<details>
-<summary><strong>Buku 01: Aljabar dari Nol: Simbol, Ekspresi, dan Aturan Operasi</strong></summary>
-
-**Fokus:** Aljabar dari Nol: bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen elementer, pecahan aljabar sederhana, dan pemodelan satu variabel.
-
-**Level:** Dasar
-
-**Posisi dalam seri:** Buku pertama cabang Aljabar. Buku ini menjadi prasyarat langsung bagi Buku 02, 03, dan 04.
-
-**Prasyarat:** Operasi bilangan bulat, pecahan, desimal, prioritas operasi, dan pemahaman dasar tanda negatif. Buku ini tidak memerlukan buku lain dalam seri sebagai prasyarat.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 15 merupakan jalur inti. Tidak ada bab pengayaan terpisah; subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
-
-**Tujuan buku:** Membangun transisi dari aritmetika ke bahasa simbol, serta kebiasaan memeriksa setiap transformasi aljabar dengan substitusi nilai.
-
-**Cakupan:** Bahasa simbol, evaluasi ekspresi, sifat operasi, penyederhanaan, eksponen bilangan bulat, pecahan aljabar sederhana, identitas, dan pemodelan satu variabel.
-
-**Batas cakupan:** Tidak membahas penyelesaian persamaan secara sistematis (Buku 02), faktorisasi polinomial lanjut (Buku 03), fungsi sebagai pemetaan formal (Buku 04), atau struktur aljabar abstrak.
-
-**Hasil belajar:** Menerjemahkan pernyataan aritmetika dan kalimat sehari-hari menjadi ekspresi; mengidentifikasi variabel, koefisien, suku, dan faktor; menyederhanakan ekspresi dengan sifat operasi dan pangkat bilangan bulat; memeriksa setiap transformasi melalui substitusi numerik dan pengecekan domain.
-
-**Pola evaluasi:** Nilai terjemahan kalimat ke ekspresi, penyederhanaan dengan hukum operasi, penjelasan langkah tertulis, dan diagnosis ekspresi yang tidak terdefinisi.
+## Aljabar dari Nol: Simbol, Ekspresi, dan Aturan Operasi
 
 <details>
 <summary><strong>Bab 1: Bahasa simbol dan makna variabel</strong></summary>
 
-**Fokus bab:** Membaca dan menulis lambang aljabar dengan benar, yaitu variabel, bilangan tetap, operator, pengelompokan, dan domain nilai.
-
-**Capaian bab:** Pembaca dapat menentukan peran setiap lambang dalam sebuah ekspresi, menyebut domain variabelnya, dan membedakan ekspresi dari pernyataan.
-
-**Batas bab:** Hanya lambang, ekspresi, dan domain variabelnya. Kalimat yang bernilai benar atau salah, termasuk persamaan, dibahas di Buku 02, dan fungsi formal dibahas di Buku 04.
+**Catatan:**
 
 <details>
 <summary><strong>A. Variabel sebagai wakil bilangan dan domainnya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca memahami variabel sebagai lambang untuk nilai yang belum ditentukan atau dapat diganti dalam suatu himpunan nilai (domain).
@@ -54,6 +29,8 @@
 <details>
 <summary><strong>B. Lambang operasi dan tanda pengelompokan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membaca setiap lambang operasi (+, −, ×, ÷, /, pangkat) dan memahami fungsi tanda kurung sebagai pengelompokan.
 - **Cakupan:** Perkalian implisit (ab, 2x); garis pecahan sebagai pembagian; tanda kurung; pangkat sebagai singkatan perkalian berulang.
@@ -70,6 +47,8 @@
 
 <details>
 <summary><strong>C. Ekspresi dan pernyataan: membedakan nilai dari kebenaran</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan ekspresi, yang memiliki nilai, dari pernyataan, yang bernilai benar atau salah.
@@ -88,6 +67,8 @@
 <details>
 <summary><strong>D. Variabel, parameter, dan konstanta dalam satu ekspresi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan peran setiap huruf dalam ekspresi yang memuat lebih dari satu huruf.
 - **Cakupan:** Konstanta numerik; konstanta bernama yang nilainya tetap dalam satu soal; variabel yang bebas diganti; parameter yang dinyatakan tetap tetapi tidak ditentukan nilainya.
@@ -104,6 +85,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: lambang yang sama dengan arti berbeda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendeteksi perubahan arti sebuah lambang ketika konteksnya berubah.
@@ -124,14 +107,12 @@
 <details>
 <summary><strong>Bab 2: Konstanta, koefisien, suku, dan faktor</strong></summary>
 
-**Fokus bab:** Mengurai ekspresi menjadi suku, koefisien, faktor, dan konstanta sebagai dasar penjumlahan dan perkalian bentuk aljabar.
-
-**Capaian bab:** Pembaca dapat menghitung jumlah suku, menyebut koefisien setiap suku, membedakan faktor dari suku, dan mengenali konstanta dalam sebuah ekspresi.
-
-**Batas bab:** Hanya penguraian bentuk. Penjumlahan suku sejenis dibahas di Bab 6, dan faktorisasi lanjut dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Mengenali suku dalam ekspresi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memisahkan ekspresi menjadi suku berdasarkan tanda + dan − pada tingkat pengelompokan paling luar.
@@ -150,6 +131,8 @@
 <details>
 <summary><strong>B. Koefisien dan bagian numerik suku</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyebut koefisien setiap suku, termasuk saat koefisien tidak tertulis, bernilai negatif, atau berupa pecahan.
 - **Cakupan:** Koefisien sebagai faktor numerik suku; koefisien 1 dan −1 yang tidak tertulis; koefisien pecahan, misalnya a/3 dan (1/3)a.
@@ -166,6 +149,8 @@
 
 <details>
 <summary><strong>C. Faktor sebagai hasil kali dan bedanya dengan suku</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca membedakan faktor, yang dikalikan, dari suku, yang dijumlahkan.
@@ -184,6 +169,8 @@
 <details>
 <summary><strong>D. Konstanta dan variabel dalam suku</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan suku konstanta, yang tidak memuat variabel, dari suku yang memuat variabel.
 - **Cakupan:** Konstanta numerik; suku yang koefisiennya nol; konstanta bernama yang nilainya ditetapkan dalam soal.
@@ -200,6 +187,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ekspresi nol dan suku yang saling meniadakan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani ekspresi yang hasilnya nol, termasuk suku yang saling meniadakan.
@@ -220,14 +209,12 @@
 <details>
 <summary><strong>Bab 3: Menerjemahkan kalimat ke ekspresi aljabar</strong></summary>
 
-**Fokus bab:** Mengubah frasa berbahasa Indonesia menjadi ekspresi aljabar dengan urutan operand yang tepat.
-
-**Capaian bab:** Pembaca dapat menerjemahkan frasa operasi, frasa perbandingan, persentase, dan kalimat berlapis ke ekspresi dengan satu atau dua variabel.
-
-**Batas bab:** Hanya menerjemahkan ke ekspresi. Kalimat yang memuat tanda kesamaan, misalnya “jumlahnya 20”, diubah menjadi persamaan dan diselesaikan di Buku 02.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kata kunci operasi dan urutannya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca memetakan kata “jumlah”, “selisih”, “hasil kali”, dan “hasil bagi” ke operasi yang tepat dengan urutan operand yang benar.
@@ -246,6 +233,8 @@
 <details>
 <summary><strong>B. Frasa berurutan: “dikurangi”, “kurang dari”, dan “lebih dari”</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerjemahkan “x dikurangi 5”, “5 dikurangi x”, “a kurang dari b”, dan “3 lebih dari x” secara berbeda sesuai urutannya.
 - **Cakupan:** Tiga pola frasa berurutan dengan dua operand; setiap pola diberi pasangan contoh.
@@ -262,6 +251,8 @@
 
 <details>
 <summary><strong>C. Persentase dan perubahan relatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menerjemahkan persentase sebagai pecahan dengan penyebut 100 dan perubahan relatif sebagai faktor pengali.
@@ -280,6 +271,8 @@
 <details>
 <summary><strong>D. Kalimat geometri sederhana dan satuan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerjemahkan uraian bangun datar sederhana menjadi ekspresi dengan satuan yang konsisten.
 - **Cakupan:** Keliling persegi panjang 2(p + l); luas persegi s²; luas persegi panjang p·l; kalimat “lebarnya setengah panjangnya” menjadi l = p/2.
@@ -296,6 +289,8 @@
 
 <details>
 <summary><strong>E. Kalimat berlapis dan tanda kurung yang wajib</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali frasa yang harus dikelompokkan dengan tanda kurung dan menerjemahkannya tanpa mengubah arti.
@@ -316,14 +311,12 @@
 <details>
 <summary><strong>Bab 4: Nilai ekspresi dan substitusi variabel</strong></summary>
 
-**Fokus bab:** Menghitung nilai ekspresi ketika variabel diganti dengan bilangan, termasuk ekspresi dengan lebih dari satu variabel.
-
-**Capaian bab:** Pembaca dapat menghitung nilai ekspresi, memakai tanda kurung saat substitusi, dan mendeteksi nilai yang membuat ekspresi tidak terdefinisi.
-
-**Batas bab:** Hanya substitusi dan evaluasi. Mencari nilai variabel dari suatu nilai ekspresi dibahas di Buku 02.
+**Catatan:**
 
 <details>
 <summary><strong>A. Prosedur substitusi dengan tanda kurung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengganti variabel dengan bilangan dan menulis hasilnya dengan tanda kurung yang benar.
@@ -342,6 +335,8 @@
 <details>
 <summary><strong>B. Ekspresi dengan dua atau lebih variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan beberapa variabel sekaligus tanpa melewatkan salah satu variabel.
 - **Cakupan:** Substitusi serentak. Contoh: 2a − 3b untuk a = 4 dan b = −1 menghasilkan 8 + 3 = 11. Contoh lain: a²b untuk a = −3 dan b = 2 menghasilkan 18.
@@ -358,6 +353,8 @@
 
 <details>
 <summary><strong>C. Substitusi pada pecahan dan pangkat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi berpangkat dan berpecahan, serta memeriksa nilai penyebut sebelum menghitung.
@@ -376,6 +373,8 @@
 <details>
 <summary><strong>D. Ekspresi bersarang dan urutan evaluasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengevaluasi ekspresi dengan kurung di dalam kurung secara berurutan dari bagian paling dalam.
 - **Cakupan:** Contoh 2(3x − 1) + x untuk x = 2 menghasilkan 2(5) + 2 = 12; penggunaan kurung siku [ ] sebagai tingkat luar.
@@ -392,6 +391,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: tanda negatif dan penyebut nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghindari kesalahan saat variabel bernilai negatif atau ketika nilainya membuat penyebut nol.
@@ -412,14 +413,12 @@
 <details>
 <summary><strong>Bab 5: Urutan operasi dan tanda kurung</strong></summary>
 
-**Fokus bab:** Menentukan urutan evaluasi yang benar dan memakai tanda kurung untuk mengubah urutan.
-
-**Capaian bab:** Pembaca dapat mengevaluasi ekspresi campuran dengan urutan yang benar, menjelaskan fungsi tanda kurung, dan mendeteksi penulisan yang ambigu.
-
-**Batas bab:** Hanya urutan dan pengelompokan. Penggabungan suku sejenis dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aturan urutan operasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menerapkan urutan standar: kurung, pangkat, lalu perkalian dan pembagian dari kiri ke kanan, lalu penjumlahan dan pengurangan dari kiri ke kanan.
@@ -438,6 +437,8 @@
 <details>
 <summary><strong>B. Mengubah urutan dengan tanda kurung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan bagaimana tanda kurung mengubah hasil, dan memakainya dengan sengaja.
 - **Cakupan:** 2 + 3·4 = 14 dibandingkan (2 + 3)·4 = 20; 8 − (3 + 2) = 3 dibandingkan 8 − 3 + 2 = 7.
@@ -454,6 +455,8 @@
 
 <details>
 <summary><strong>C. Pangkat, tanda negatif, dan urutan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan −2² dari (−2)², serta menerapkan pangkat sebelum perkalian.
@@ -472,6 +475,8 @@
 <details>
 <summary><strong>D. Garis pecahan sebagai pengelompokan pembilang dan penyebut</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca memahami bahwa garis pecahan berfungsi seperti tanda kurung bagi pembilang dan penyebut.
 - **Cakupan:** (a + b)/c berbeda dengan a + b/c; a/(bc) berbeda dengan (a/b)·c; penulisan pecahan yang benar pada penyebut majemuk.
@@ -488,6 +493,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: penulisan yang ambigu dan klarifikasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali ekspresi yang ambigu dan meminta penulisan yang jelas sebelum menghitung.
@@ -508,14 +515,12 @@
 <details>
 <summary><strong>Bab 6: Suku sejenis dan penyederhanaan</strong></summary>
 
-**Fokus bab:** Menyederhanakan ekspresi dengan menggabungkan suku sejenis dan menguraikan tanda kurung.
-
-**Capaian bab:** Pembaca dapat menggabungkan suku sejenis, menguraikan kurung dengan tanda yang benar, dan menulis hasil dalam bentuk paling sederhana.
-
-**Batas bab:** Penyederhanaan ekspresi polinomial satu atau dua variabel. Faktorisasi sistematis dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Syarat suku sejenis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan kapan dua suku sejenis, yaitu ketika bagian variabel dan pangkatnya sama.
@@ -534,6 +539,8 @@
 <details>
 <summary><strong>B. Menggabungkan koefisien suku sejenis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca menjumlahkan koefisien suku sejenis dan mempertahankan bagian variabelnya.
 - **Cakupan:** 3x + 5x − 2x = 6x; 4a² − a² + 7 = 3a² + 7; (1/2)x + (3/4)x = (5/4)x.
@@ -550,6 +557,8 @@
 
 <details>
 <summary><strong>C. Menguraikan tanda kurung dalam penyederhanaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menguraikan kurung yang didahului tanda plus atau minus, lalu menyederhanakan hasilnya.
@@ -568,6 +577,8 @@
 <details>
 <summary><strong>D. Penyederhanaan ekspresi berlapis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca menyederhanakan ekspresi dengan kurung bersarang secara bertahap dari bagian paling dalam.
 - **Cakupan:** 3[2(x + 1) − (x − 4)] = 3[2x + 2 − x + 4] = 3(x + 6) = 3x + 18, dan contoh berlapis lain.
@@ -584,6 +595,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: penjumlahan keliru dan hasil nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali kesalahan penjumlahan yang umum dan menerima hasil nol sebagai hasil yang sah.
@@ -604,14 +617,12 @@
 <details>
 <summary><strong>Bab 7: Sifat komutatif, asosiatif, dan distributif</strong></summary>
 
-**Fokus bab:** Sifat operasi yang mengizinkan penyusunan ulang, pengelompokan, dan penguraian ekspresi.
-
-**Capaian bab:** Pembaca dapat menerapkan sifat komutatif, asosiatif, dan distributif dengan benar, serta mengenali operasi yang tidak memiliki sifat tersebut.
-
-**Batas bab:** Sifat operasi pada bilangan real. Struktur abstrak (grup dan gelanggang) dibahas di Buku 11 dan Buku 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Komutatif dan asosiatif pada penjumlahan dan perkalian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menata ulang suku dan faktor untuk mempermudah hitungan tanpa mengubah nilai.
@@ -630,6 +641,8 @@
 <details>
 <summary><strong>B. Sifat distributif perkalian terhadap penjumlahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menguraikan perkalian terhadap jumlah atau selisih.
 - **Cakupan:** a(b + c) = ab + ac; a(b − c) = ab − ac; penerapan pada hitungan 6 × 19 = 6(20 − 1) = 114.
@@ -646,6 +659,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi sederhana sebagai kebalikan distributif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis ab + ac sebagai a(b + c) dengan mengeluarkan faktor persekutuan dari semua suku.
@@ -664,6 +679,8 @@
 <details>
 <summary><strong>D. Distributif untuk perhitungan dan penyederhanaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca memakai distributif untuk menyederhanakan hitungan numerik dan ekspresi campuran.
 - **Cakupan:** 98 × 5 = (100 − 2) × 5 = 490; 3(x + 4) − 2(x − 1) = x + 14.
@@ -680,6 +697,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: distributif yang tidak berlaku</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca mengenali pasangan operasi yang tidak memenuhi sifat distributif.
@@ -700,14 +719,12 @@
 <details>
 <summary><strong>Bab 8: Penjumlahan dan pengurangan bentuk aljabar</strong></summary>
 
-**Fokus bab:** Menjumlahkan dan mengurangi polinomial sederhana, termasuk ekspresi dengan dua variabel dan koefisien pecahan.
-
-**Capaian bab:** Pembaca dapat menulis hasil penjumlahan dan pengurangan dalam bentuk suku sejenis yang sudah digabung, dengan tanda yang benar.
-
-**Batas bab:** Penjumlahan dan pengurangan saja. Perkalian polinomial dibahas di Bab 9.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penjumlahan polinomial satu variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjumlahkan dua atau tiga polinomial satu variabel dengan mengelompokkan suku sejenis.
@@ -726,6 +743,8 @@
 <details>
 <summary><strong>B. Pengurangan dan tanda distributif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengurangi polinomial dengan mengubah tanda setiap suku pengurang.
 - **Cakupan:** (5a − 2b) − (3a − 4b) = 2a + 2b; −(x² − x + 1) = −x² + x − 1.
@@ -742,6 +761,8 @@
 
 <details>
 <summary><strong>C. Penjumlahan dan pengurangan dengan dua variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menggabungkan suku sejenis pada ekspresi dengan dua variabel.
@@ -760,6 +781,8 @@
 <details>
 <summary><strong>D. Kombinasi suku dengan koefisien pecahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjumlahkan suku sejenis yang koefisiennya berupa pecahan.
 - **Cakupan:** (1/2)x + (3/4)x = (5/4)x; (2/3)a − (1/6)a = (1/2)a.
@@ -776,6 +799,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: suku tidak sejenis yang tampak mirip</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali suku yang tampak bisa digabung tetapi tidak sejenis.
@@ -796,14 +821,12 @@
 <details>
 <summary><strong>Bab 9: Perkalian bentuk aljabar sederhana</strong></summary>
 
-**Fokus bab:** Mengalikan monomial, binomial, dan pola kuadrat serta selisih kuadrat.
-
-**Capaian bab:** Pembaca dapat mengalikan monomial dengan monomial, binomial dengan binomial, dan mengenali pola (a + b)², (a − b)², dan (a + b)(a − b) dengan benar.
-
-**Batas bab:** Perkalian polinomial berderajat rendah. Pembagian dibahas di Bab 10, dan faktorisasi lanjut di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Perkalian monomial dengan monomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengalikan koefisien dan menjumlahkan pangkat variabel yang sama.
@@ -822,6 +845,8 @@
 <details>
 <summary><strong>B. Perkalian monomial dengan polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan distributif untuk mengalikan monomial dengan polinomial.
 - **Cakupan:** 2x(3x² − x + 4) = 6x³ − 2x² + 8x; −3a(2a − 5b) = −6a² + 15ab.
@@ -838,6 +863,8 @@
 
 <details>
 <summary><strong>C. Perkalian dua binomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengalikan dua binomial dan menggabungkan suku sejenis hasilnya.
@@ -856,6 +883,8 @@
 <details>
 <summary><strong>D. Pola kuadrat dan selisih kuadrat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca mengenali dan memakai pola (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², dan (a + b)(a − b) = a² − b².
 - **Cakupan:** (x + 5)² = x² + 10x + 25; (2x − 3)² = 4x² − 12x + 9; (x + 4)(x − 4) = x² − 16.
@@ -872,6 +901,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pemeriksaan hasil perkalian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa hasil perkalian dengan substitusi nilai uji.
@@ -892,14 +923,12 @@
 <details>
 <summary><strong>Bab 10: Pembagian bentuk aljabar dan syaratnya</strong></summary>
 
-**Fokus bab:** Membagi monomial dan polinomial sederhana serta menyederhanakan pecahan dengan faktor persekutuan.
-
-**Capaian bab:** Pembaca dapat membagi monomial dengan monomial, polinomial dengan monomial, menulis syarat penyebut tidak nol, dan membatalkan faktor dengan benar.
-
-**Batas bab:** Pembagian polinomial dengan polinomial berderajat lebih tinggi dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pembagian monomial oleh monomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membagi koefisien dan mengurangi pangkat variabel yang sama.
@@ -918,6 +947,8 @@
 <details>
 <summary><strong>B. Pembagian polinomial oleh monomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca membagi setiap suku polinomial dengan monomial penyebut, lalu memeriksa hasilnya.
 - **Cakupan:** (6x³ − 9x² + 3x) ÷ 3x = 2x² − 3x + 1 untuk x ≠ 0; (4a²b + 8ab²) ÷ 2ab = 2a + 4b untuk a ≠ 0 dan b ≠ 0.
@@ -934,6 +965,8 @@
 
 <details>
 <summary><strong>C. Syarat penyebut tidak nol dan domain pecahan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan nilai yang dikecualikan dari sebuah pecahan aljabar.
@@ -952,6 +985,8 @@
 <details>
 <summary><strong>D. Penyederhanaan pecahan dengan faktor persekutuan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan pembilang dan penyebut, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
 - **Cakupan:** (2x² + 4x)/(2x) = x + 2 untuk x ≠ 0; (x² − 9)/(x − 3) = x + 3 untuk x ≠ 3, dengan pola selisih kuadrat dari Bab 9 Subbab D.
@@ -968,6 +1003,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembatalan yang tidak sah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali pembatalan yang tidak sah dan menolaknya.
@@ -988,14 +1025,12 @@
 <details>
 <summary><strong>Bab 11: Pangkat bilangan bulat dan aturan eksponen dasar</strong></summary>
 
-**Fokus bab:** Eksponen bilangan bulat dengan aturan perkalian, pembagian, pangkat dari pangkat, serta pangkat nol dan negatif.
-
-**Capaian bab:** Pembaca dapat menyederhanakan ekspresi berpangkat bilangan bulat dengan basis sama atau berbeda, dan menghindari kesalahan umum pada penjumlahan pangkat.
-
-**Batas bab:** Pangkat bilangan bulat. Pangkat pecahan dan akar tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pangkat sebagai perkalian berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membaca aⁿ sebagai perkalian a sebanyak n kali, dan membedakan basis dari eksponen.
@@ -1014,6 +1049,8 @@
 <details>
 <summary><strong>B. Perkalian dan pembagian dengan basis sama</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca menerapkan aᵐ · aⁿ = aᵐ⁺ⁿ dan aᵐ ÷ aⁿ = aᵐ⁻ⁿ dengan a ≠ 0 untuk pembagian.
 - **Cakupan:** x⁴ · x³ = x⁷; y⁸ ÷ y³ = y⁵; 5⁶ ÷ 5² = 5⁴ = 625.
@@ -1030,6 +1067,8 @@
 
 <details>
 <summary><strong>C. Pangkat nol dan pangkat negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca memahami a⁰ = 1 dan a⁻ⁿ = 1/aⁿ untuk a ≠ 0.
@@ -1048,6 +1087,8 @@
 <details>
 <summary><strong>D. Pangkat dari perkalian, pembagian, dan pangkat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca menerapkan (ab)ⁿ = aⁿbⁿ, (a/b)ⁿ = aⁿ/bⁿ untuk b ≠ 0, dan (aᵐ)ⁿ = aᵐⁿ.
 - **Cakupan:** (2x)³ = 8x³; (x²)⁴ = x⁸; (3/y)² = 9/y² untuk y ≠ 0.
@@ -1064,6 +1105,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: penjumlahan pangkat yang tidak sah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menolak penyederhanaan pangkat yang tidak sah pada penjumlahan dan memahami arti pangkat negatif.
@@ -1084,14 +1127,12 @@
 <details>
 <summary><strong>Bab 12: Pecahan aljabar elementer</strong></summary>
 
-**Fokus bab:** Menyederhanakan dan mengoperasikan pecahan aljabar dengan syarat domain yang jelas.
-
-**Capaian bab:** Pembaca dapat mengalikan, membagi, menjumlahkan, dan menyederhanakan pecahan aljabar sederhana, serta menyebut syarat setiap penyebut.
-
-**Batas bab:** Pecahan dengan penyebut polinomial berderajat tinggi dan dekomposisi pecahan parsial dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menyederhanakan pecahan dengan faktor persekutuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca memfaktorkan pembilang dan penyebut sederhana, lalu membatalkan faktor persekutuan dengan mencatat syaratnya.
@@ -1110,6 +1151,8 @@
 <details>
 <summary><strong>B. Perkalian dan pembagian pecahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca mengalikan pembilang dengan pembilang dan penyebut dengan penyebut, serta membagi dengan mengalikan kebalikan pembagi.
 - **Cakupan:** (a/b)(c/d) = ac/(bd); (x/2) ÷ (y/3) = 3x/(2y); syarat b, d, dan y tidak nol.
@@ -1126,6 +1169,8 @@
 
 <details>
 <summary><strong>C. Penjumlahan dan pengurangan pecahan dengan penyebut berbeda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menyamakan penyebut dengan kelipatan persekutuan, lalu menjumlahkan pembilangnya.
@@ -1144,6 +1189,8 @@
 <details>
 <summary><strong>D. Pecahan bertingkat sederhana</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca menyederhanakan pecahan yang pembilang atau penyebutnya memuat pecahan lain.
 - **Cakupan:** (1/x) ÷ (1 + 1/x) = 1/(x + 1) untuk x ≠ 0 dan x ≠ −1.
@@ -1160,6 +1207,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: penyebut nol dan pembatalan suku</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca mengenali nilai yang membuat penyebut nol dan menolak pembatalan suku.
@@ -1180,14 +1229,12 @@
 <details>
 <summary><strong>Bab 13: Identitas, kesetaraan, dan transformasi sah</strong></summary>
 
-**Fokus bab:** Membedakan identitas dari pernyataan yang hanya benar pada sebagian nilai, serta transformasi yang mempertahankan nilai ekspresi.
-
-**Capaian bab:** Pembaca dapat menguji kesetaraan dua ekspresi, membuktikan identitas dengan penjabaran, dan menilai apakah suatu transformasi mengubah domain.
-
-**Batas bab:** Identitas aljabar dasar. Identitas trigonometri dibahas pada cabang Trigonometri. Penyelesaian persamaan dibahas di Buku 02.
+**Catatan:**
 
 <details>
 <summary><strong>A. Identitas sebagai kesamaan untuk setiap nilai dalam domain</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca memahami identitas sebagai kesamaan yang berlaku untuk setiap nilai pada domain yang ditetapkan.
@@ -1206,6 +1253,8 @@
 <details>
 <summary><strong>B. Membuktikan kesetaraan dengan penjabaran dan kontra contoh</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan kesetaraan dua ekspresi dengan penjabaran, dan dapat membantahnya dengan satu kontra contoh.
 - **Cakupan:** (x + 1)² = x² + 2x + 1 dibuktikan dengan penjabaran; (x + 2)² ≠ x² + 4 dibantah dengan x = 1, karena 9 ≠ 5.
@@ -1222,6 +1271,8 @@
 
 <details>
 <summary><strong>C. Transformasi sah yang mempertahankan nilai ekspresi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca memilih transformasi, yaitu penataan ulang suku, penggabungan suku sejenis, dan penjabaran kurung, yang mempertahankan nilai ekspresi.
@@ -1240,6 +1291,8 @@
 <details>
 <summary><strong>D. Transformasi yang mengubah domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca mengenali transformasi yang tampak sah tetapi mengubah domain.
 - **Cakupan:** (x − 2) · 1/(x − 2) = 1 untuk x ≠ 2; (x² − 4)/(x − 2) = x + 2 untuk x ≠ 2.
@@ -1256,6 +1309,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kesamaan semu dan verifikasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca mengenali kesamaan semu yang tampak benar karena pola penulisan, lalu memverifikasinya.
@@ -1276,14 +1331,12 @@
 <details>
 <summary><strong>Bab 14: Pola aljabar dan generalisasi aritmetika</strong></summary>
 
-**Fokus bab:** Merumuskan pola bilangan dengan ekspresi umum serta membuktikan sifat bilangan genap dan ganjil secara aljabar.
-
-**Capaian bab:** Pembaca dapat menulis rumus suku ke-n dari barisan sederhana, menyatakan bilangan genap dan ganjil dalam bentuk aljabar, dan membuktikan sifat sederhana dengan ekspresi umum.
-
-**Batas bab:** Barisan rekursif dan induksi matematika tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rumus suku ke-n barisan dengan beda tetap</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis suku ke-n sebagai ekspresi dalam n untuk barisan dengan beda tetap.
@@ -1302,6 +1355,8 @@
 <details>
 <summary><strong>B. Bilangan genap dan ganjil dalam bentuk aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bilangan genap sebagai 2k dan bilangan ganjil sebagai 2k + 1, dengan k bilangan bulat.
 - **Cakupan:** Jumlah dua bilangan genap, jumlah bilangan genap dan ganjil, dan hasil kali bilangan ganjil.
@@ -1318,6 +1373,8 @@
 
 <details>
 <summary><strong>C. Membuktikan sifat aritmetika dengan ekspresi umum</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca membuktikan pernyataan bilangan untuk semua nilai, bukan hanya untuk contoh tertentu.
@@ -1336,6 +1393,8 @@
 <details>
 <summary><strong>D. Pola bilangan figuratif dan jumlah bertingkat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menemukan ekspresi dari pola susunan benda dan mengonfirmasinya dengan dua cara.
 - **Cakupan:** Jumlah bilangan ganjil berurutan 1 + 3 + 5 = 9 sebagai kuadrat; pola segitiga 1, 3, 6, 10 dengan Tₙ = n(n + 1)/2.
@@ -1352,6 +1411,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: menebak pola dari sedikit contoh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menilai kekuatan bukti sebuah pola dan mengenali pola yang gagal pada nilai di luar contoh.
@@ -1372,14 +1433,12 @@
 <details>
 <summary><strong>Bab 15: Pemodelan sederhana dan pemeriksaan hasil</strong></summary>
 
-**Fokus bab:** Menyusun model ekspresi dari situasi sederhana dan memeriksa kewajaran hasilnya.
-
-**Capaian bab:** Pembaca dapat mendefinisikan variabel dan satuan, menyusun ekspresi biaya atau luas, dan memeriksa model melalui nilai uji, satuan, serta tanda.
-
-**Batas bab:** Model berbasis satu variabel. Penyelesaian model dibahas di Buku 02, dan model dengan beberapa persamaan dibahas di Buku 05.
+**Catatan:**
 
 <details>
 <summary><strong>A. Mendefinisikan variabel, satuan, dan domain model</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menetapkan arti variabel, satuan, dan domain sebelum menulis ekspresi model.
@@ -1398,6 +1457,8 @@
 <details>
 <summary><strong>B. Model biaya dan pendapatan linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca menyusun ekspresi biaya total dari biaya tetap dan biaya per unit.
 - **Cakupan:** Biaya total C = 5.000x + 20.000 untuk x unit dengan biaya per unit Rp5.000 dan biaya tetap Rp20.000; pendapatan R = harga × jumlah unit.
@@ -1414,6 +1475,8 @@
 
 <details>
 <summary><strong>C. Model luas dan keliling bangun sederhana</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca menyusun ekspresi luas dan keliling dari ukuran yang saling bergantung.
@@ -1432,6 +1495,8 @@
 <details>
 <summary><strong>D. Pemeriksaan hasil model dengan nilai uji, satuan, dan tanda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca memeriksa model dengan nilai uji, satuan, dan tanda untuk menemukan kesalahan sebelum model dipakai.
 - **Cakupan:** Nilai uji seperti x = 0 atau x = 1; kesesuaian satuan, misalnya meter ditambah meter; tanda besaran yang tidak boleh negatif.
@@ -1449,6 +1514,8 @@
 <details>
 <summary><strong>E. Kasus batas: hasil negatif dan domain praktis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca mengenali model yang menghasilkan nilai di luar domain praktis, lalu membatasi domainnya.
 - **Cakupan:** Sisa stok S = 100 − 12x menjadi negatif untuk x > 8,33; karena x harus bilangan bulat tak negatif, domain praktisnya adalah bilangan bulat x dari 0 sampai 8.
@@ -1465,44 +1532,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 02: Persamaan dan Pertidaksamaan: Solusi, Transformasi, dan Interval</strong></summary>
-
-**Fokus:** Persamaan dan pertidaksamaan satu variabel: himpunan solusi, transformasi yang menjaga kesetaraan, domain, interval, analisis tanda, dan model kontekstual dasar.
-
-**Level:** Menengah
-
-**Posisi dalam seri:** Buku kedua cabang Aljabar. Buku ini bergantung pada Buku 01 dan menjadi prasyarat langsung bagi Buku 03 (polinomial) dan Buku 05 (sistem persamaan). Konsep himpunan solusi dan interval dari buku ini juga dipakai pada Buku 04 saat membahas domain dan grafik fungsi.
-
-**Prasyarat:** Operasi aljabar elementer, pecahan, eksponen dasar, dan konsep variabel serta ekspresi dari Buku 01 (terutama Bab 1 tentang lambang, Bab 6 tentang suku sejenis, Bab 10 dan Bab 12 tentang syarat penyebut).
-
-**Jalur inti dan pengayaan:** Jalur inti adalah Bab 1 sampai Bab 12. Bab 13 sampai Bab 15 merupakan pengayaan terarah: pertidaksamaan nilai mutlak, analisis tanda kuadrat, dan model kontekstual. Bab 13 hanya perlu dipelajari jika pembaca menuju Buku 04 bagian grafik nilai mutlak.
-
-**Tujuan buku:** Memberikan metode yang menjaga kesetaraan dan domain ketika menyelesaikan persamaan serta pertidaksamaan, sehingga pembaca tidak kehilangan maupun menambah solusi secara tidak sengaja.
-
-**Cakupan:** Persamaan dan pertidaksamaan satu variabel; himpunan solusi dan notasi interval; domain; transformasi ekuivalen; persamaan linear, bertanda kurung, pecahan, nilai mutlak, kuadrat, rasional, dan akar kuadrat; pertidaksamaan linear, majemuk, nilai mutlak, dan kuadrat; model kontekstual dasar.
-
-**Batas cakupan:** Tidak membahas teori polinomial abstrak (Buku 03), sistem banyak variabel (Buku 05), pangkat pecahan dan akar pangkat n, serta metode numerik untuk persamaan.
-
-**Hasil belajar:** Menentukan himpunan solusi dengan transformasi ekuivalen; menyelesaikan persamaan linear, kuadrat, rasional, akar, dan nilai mutlak dengan memeriksa syarat domain; menyatakan solusi pertidaksamaan sebagai interval; memeriksa dan menyisihkan solusi semu.
-
-**Pola evaluasi:** Verifikasi solusi dengan substitusi, penulisan langkah ekuivalen yang diberi alasan, pemeriksaan syarat domain, dan penafsiran solusi pada konteks model.
+## Persamaan dan Pertidaksamaan: Solusi, Transformasi, dan Interval
 
 <details>
 <summary><strong>Bab 1: Makna persamaan dan himpunan solusi</strong></summary>
 
-**Fokus bab:** Membaca persamaan sebagai pernyataan bersyarat yang benar hanya pada nilai tertentu, dan membaca himpunan solusi sebagai kumpulan nilai yang membuat pernyataan benar pada domain yang ditetapkan.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu bilangan merupakan solusi, menuliskan himpunan solusi dengan notasi yang benar, dan membedakan persamaan tanpa solusi, dengan satu solusi, serta dengan semua nilai dalam domain.
-
-**Batas bab:** Hanya persamaan satu variabel dan pengujian nilai. Metode penyelesaian sistematis dibahas mulai Bab 2.
+**Catatan:**
 
 <details>
 <summary><strong>A. Persamaan sebagai pernyataan bersyarat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan persamaan, yang benar pada nilai tertentu, dari identitas, yang benar pada setiap nilai dalam domain.
@@ -1521,6 +1563,8 @@
 <details>
 <summary><strong>B. Uji nilai dan keanggotaan himpunan solusi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa apakah suatu nilai termasuk himpunan solusi dengan mensubstitusikannya ke persamaan.
 - **Cakupan:** Uji x = 3 pada 3x − 1 = 8; uji nilai pada persamaan yang memuat pecahan atau nilai mutlak; perbedaan antara "memenuhi" dan "tidak memenuhi".
@@ -1537,6 +1581,8 @@
 
 <details>
 <summary><strong>C. Notasi himpunan solusi dan himpunan kosong</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menuliskan himpunan solusi dengan notasi himpunan yang tepat, termasuk himpunan kosong dan himpunan semesta.
@@ -1555,6 +1601,8 @@
 <details>
 <summary><strong>D. Domain persamaan dan syarat keberadaan ekspresi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan domain persamaan sebelum menyelesaikannya, lalu menyisihkan nilai yang tidak diizinkan dari himpunan solusi.
 - **Cakupan:** Syarat penyebut tidak nol (contoh 1/(x − 4) memerlukan x ≠ 4); syarat bilangan di bawah akar kuadrat tidak negatif (contoh √(x − 3) memerlukan x ≥ 3, dibahas lanjut di Bab 9).
@@ -1571,6 +1619,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: persamaan tanpa solusi dan semua nilai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendiagnosis kasus S = ∅ dan S = ℝ dari bentuk akhir persamaan.
@@ -1591,14 +1641,12 @@
 <details>
 <summary><strong>Bab 2: Prinsip kesetaraan dan operasi pada kedua ruas</strong></summary>
 
-**Fokus bab:** Transformasi ekuivalen yang mempertahankan himpunan solusi, serta cara mengenali transformasi yang dapat menambah atau menghilangkan solusi.
-
-**Capaian bab:** Pembaca dapat memilih transformasi ekuivalen, mengenali transformasi yang mengubah himpunan solusi, dan menyusun langkah penyelesaian yang dapat diperiksa.
-
-**Batas bab:** Transformasi pada persamaan satu variabel. Penyelesaian persamaan linear dan kuadrat lanjut dibahas di Bab 3 dan Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penjumlahan dan pengurangan pada kedua ruas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa menambah atau mengurangi bilangan yang sama pada kedua ruas mempertahankan solusi.
@@ -1617,6 +1665,8 @@
 <details>
 <summary><strong>B. Perkalian dan pembagian dengan bilangan tak nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan perkalian dan pembagian pada kedua ruas dengan syarat bilangan pengali tidak nol.
 - **Cakupan:** 3x = 12 menjadi x = 4; (x/2) = 5 menjadi x = 10; pengali negatif yang tidak mengubah solusi, misalnya −x = 3 menjadi x = −3.
@@ -1633,6 +1683,8 @@
 
 <details>
 <summary><strong>C. Transformasi yang memperluas dan mempersempit solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali transformasi yang menambah solusi baru, seperti mengkuadratkan kedua ruas, serta transformasi yang menghilangkan solusi, seperti membagi dengan faktor yang mungkin nol.
@@ -1651,6 +1703,8 @@
 <details>
 <summary><strong>D. Penataan langkah penyelesaian yang dapat diperiksa</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun setiap langkah sebagai kesamaan berurutan yang diberi alasan, lalu memeriksa hasil akhir.
 - **Cakupan:** Format langkah dengan ruas kiri, ruas kanan, dan alasan transformasi; pemeriksaan akhir dengan substitusi ke persamaan asal.
@@ -1667,6 +1721,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembagian dengan faktor yang dapat nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani persamaan yang melibatkan faktor variabel yang bisa bernilai nol tanpa kehilangan solusi.
@@ -1687,14 +1743,12 @@
 <details>
 <summary><strong>Bab 3: Persamaan linear satu variabel</strong></summary>
 
-**Fokus bab:** Penyelesaian persamaan berbentuk ax + b = c dan bentuk turunannya, termasuk kasus koefisien variabel bernilai nol.
-
-**Capaian bab:** Pembaca dapat menyelesaikan persamaan linear, memeriksa hasilnya, dan mengklasifikasikan kasus a = 0 menjadi tanpa solusi atau semua bilangan real.
-
-**Batas bab:** Persamaan linear dengan koefisien konstan. Tanda kurung dan pecahan dibahas di Bab 4, penyebut variabel di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Mengisolasi variabel pada bentuk ax + b = c</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengisolasi x dengan membalik urutan operasi pada persamaan ax + b = c.
@@ -1713,6 +1767,8 @@
 <details>
 <summary><strong>B. Variabel pada kedua ruas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengumpulkan suku bervariabel pada satu ruas dan suku konstanta pada ruas lain.
 - **Cakupan:** 5x + 3 = 2x + 12 menjadi x = 3; 7 − 4x = 3x − 14 menjadi x = 3; bentuk dengan variabel di kedua ruas dan koefisien negatif.
@@ -1729,6 +1785,8 @@
 
 <details>
 <summary><strong>C. Koefisien negatif dan penyebut konstanta</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan dengan koefisien negatif dan pecahan konstanta dengan menghilangkan penyebut secara tepat.
@@ -1747,6 +1805,8 @@
 <details>
 <summary><strong>D. Parameter dan kasus koefisien nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menganalisis persamaan ax = b dengan parameter a dan b, dan menentukan kapan solusinya tunggal, kosong, atau semua bilangan real.
 - **Cakupan:** a ≠ 0 menghasilkan x = b/a; a = 0 dan b = 0 menghasilkan ℝ; a = 0 dan b ≠ 0 menghasilkan ∅.
@@ -1763,6 +1823,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: persamaan linear yang tanpa atau semua solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali persamaan linear yang variabelnya habis dan hanya menyisakan pernyataan konstan.
@@ -1783,14 +1845,12 @@
 <details>
 <summary><strong>Bab 4: Persamaan dengan tanda kurung dan pecahan</strong></summary>
 
-**Fokus bab:** Menyederhanakan persamaan yang memuat tanda kurung dan pecahan dengan penyebut konstanta sebelum menentukan solusi linear.
-
-**Capaian bab:** Pembaca dapat menguraikan kurung dengan benar, menghapus pecahan dengan penyebut persekutuan, dan memeriksa hasil pada persamaan asal.
-
-**Batas bab:** Penyebut konstanta saja. Penyebut yang memuat variabel dibahas di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menguraikan kurung sebelum mengisolasi variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menguraikan kurung dengan mengalikan setiap suku di dalamnya, lalu menyelesaikan persamaan linear hasilnya.
@@ -1809,6 +1869,8 @@
 <details>
 <summary><strong>B. Kurung yang didahului tanda minus</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menguraikan kurung yang didahului tanda minus dengan membalik tanda setiap suku di dalamnya.
 - **Cakupan:** −(2x − 5) = x + 1 menjadi x = 4/3; 5 − (x + 2) = 2x menjadi x = 1; kurung bersarang sederhana seperti −(x − (x + 1)) = 1.
@@ -1825,6 +1887,8 @@
 
 <details>
 <summary><strong>C. Menghapus pecahan dengan penyebut persekutuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghapus pecahan konstanta dengan mengalikan semua suku dengan penyebut persekutuan terkecil.
@@ -1843,6 +1907,8 @@
 <details>
 <summary><strong>D. Pecahan pada kedua ruas dan perkalian silang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan yang memuat satu pecahan pada tiap ruas dengan perkalian silang yang sah.
 - **Cakupan:** x/3 = (x + 2)/5 menjadi x = 3; 2/3 = (x − 1)/6 menjadi x = 5.
@@ -1859,6 +1925,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kurung yang menghasilkan identitas atau kontradiksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali persamaan dengan kurung yang berakhir pada identitas atau kontradiksi setelah penguraian.
@@ -1879,14 +1947,12 @@
 <details>
 <summary><strong>Bab 5: Persamaan yang memuat variabel pada penyebut</strong></summary>
 
-**Fokus bab:** Menyelesaikan persamaan rasional sederhana dengan penyebut linear, dengan syarat penyebut tidak nol.
-
-**Capaian bab:** Pembaca dapat menentukan domain, mengalikan dengan penyebut yang bernilai tak nol, dan menyisihkan nilai terlarang dari himpunan solusi.
-
-**Batas bab:** Penyebut linear. Penyebut kuadrat dan persamaan rasional yang menghasilkan persamaan kuadrat dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menentukan syarat penyebut sebelum menyelesaikan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan syarat penyebut tidak nol sebelum menyentuh persamaannya.
@@ -1905,6 +1971,8 @@
 <details>
 <summary><strong>B. Mengalikan kedua ruas dengan penyebut bernilai tak nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghapus penyebut variabel dengan mengalikan kedua ruas dengan penyebut yang sudah dijamin tak nol.
 - **Cakupan:** 3/(x − 2) = 1 menjadi 3 = x − 2 dan x = 5; 4/(x + 1) = 2 menjadi x = 1.
@@ -1921,6 +1989,8 @@
 
 <details>
 <summary><strong>C. Penyebut linear pada kedua sisi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan dengan dua penyebut linear berbeda melalui perkalian silang dan pengecekan syarat.
@@ -1939,6 +2009,8 @@
 <details>
 <summary><strong>D. Memeriksa solusi terhadap syarat domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerima atau menolak hasil persamaan rasional berdasarkan domain yang ditentukan sejak awal.
 - **Cakupan:** (x + 3)/(x − 3) = 0 menghasilkan x = −3 yang diterima; x/(x − 1) = 1 menghasilkan 0 = −1, sehingga S = ∅.
@@ -1955,6 +2027,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: solusi terlarang dan persamaan yang tampak identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika hasil aljabar mengandung nilai yang justru dikecualikan oleh domain.
@@ -1975,14 +2049,12 @@
 <details>
 <summary><strong>Bab 6: Persamaan nilai mutlak</strong></summary>
 
-**Fokus bab:** Definisi nilai mutlak sebagai jarak dan penyelesaian persamaan nilai mutlak melalui pemisahan kasus tanda.
-
-**Capaian bab:** Pembaca dapat menyelesaikan persamaan |ax + b| = c, persamaan |f| = g dengan syarat g ≥ 0, dan persamaan dengan nilai mutlak di kedua ruas.
-
-**Batas bab:** Persamaan dengan nilai mutlak bersarang berlapis dua atau lebih tidak dibahas. Pertidaksamaan nilai mutlak dibahas di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Nilai mutlak sebagai jarak pada garis bilangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memaknai |x| sebagai jarak x ke 0 dan |x − p| sebagai jarak x ke p pada garis bilangan.
@@ -2001,6 +2073,8 @@
 <details>
 <summary><strong>B. Persamaan |x| = c dengan c ≥ 0</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan solusi |x| = c berdasarkan tanda c.
 - **Cakupan:** |x| = 5 menghasilkan x = 5 atau x = −5; |x| = 0 menghasilkan x = 0; |x| = −2 menghasilkan ∅.
@@ -2017,6 +2091,8 @@
 
 <details>
 <summary><strong>C. Persamaan |ax + b| = c dengan dua kasus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memisahkan |ax + b| = c menjadi dua persamaan linear dan memeriksa setiap solusi.
@@ -2035,6 +2111,8 @@
 <details>
 <summary><strong>D. Nilai mutlak pada kedua ruas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan |f(x)| = |g(x)| dengan menyamakan isi nilai mutlak atau menegasikan salah satu isi.
 - **Cakupan:** |x + 1| = |2x − 3| menghasilkan x = 4 dan x = 2/3; pemeriksaan x = 4: |5| = |5|, dan x = 2/3: |5/3| = |−5/3|.
@@ -2051,6 +2129,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ruas kanan harus nonnegatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani persamaan |f(x)| = g(x) dengan syarat g(x) ≥ 0 dan menolak hasil yang melanggar syarat.
@@ -2071,14 +2151,12 @@
 <details>
 <summary><strong>Bab 7: Persamaan kuadrat dan bentuk ekuivalen</strong></summary>
 
-**Fokus bab:** Penyelesaian persamaan kuadrat ax² + bx + c = 0 dengan pemfaktoran, melengkapkan kuadrat, dan rumus kuadrat.
-
-**Capaian bab:** Pembaca dapat memilih metode yang sesuai, menentukan jumlah solusi real melalui diskriminan, dan memverifikasi hasil.
-
-**Batas bab:** Solusi real saja. Bilangan kompleks dibahas di Buku 09. Pemfaktoran polinomial berderajat lebih tinggi dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pemfaktoran sederhana dan hasil kali nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan persamaan kuadrat sederhana dan menggunakan sifat hasil kali nol untuk mencari solusinya.
@@ -2097,6 +2175,8 @@
 <details>
 <summary><strong>B. Melengkapkan kuadrat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengubah persamaan kuadrat menjadi bentuk kuadrat sempurna lalu menentukan solusinya.
 - **Cakupan:** x² + 6x + 5 = 0 menjadi (x + 3)² = 4 sehingga x = −1 atau x = −5; x² − 4x = 1 menjadi x = 2 ± √5.
@@ -2113,6 +2193,8 @@
 
 <details>
 <summary><strong>C. Rumus kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan rumus x = (−b ± √D)/(2a) dengan D = b² − 4ac untuk persamaan kuadrat umum.
@@ -2131,6 +2213,8 @@
 <details>
 <summary><strong>D. Diskriminan dan jumlah solusi real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan jumlah solusi real dari tanda diskriminan tanpa menghitung akarnya.
 - **Cakupan:** x² − 4x + 4 = 0 dengan D = 0 menghasilkan satu solusi x = 2; x² − 2x − 3 = 0 dengan D = 16 menghasilkan dua solusi; x² + 4 = 0 dengan D = −16 tidak memiliki solusi real.
@@ -2147,6 +2231,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: koefisien utama nol dan akar ganda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali ketika persamaan tidak lagi kuadrat dan ketika akar terjadi dua kali pada nilai yang sama.
@@ -2167,14 +2253,12 @@
 <details>
 <summary><strong>Bab 8: Persamaan rasional dan pemeriksaan akar semu</strong></summary>
 
-**Fokus bab:** Persamaan rasional yang menghasilkan persamaan kuadrat, dan pemeriksaan solusi terhadap syarat domain untuk menyisihkan akar semu.
-
-**Capaian bab:** Pembaca dapat menyelesaikan persamaan rasional yang menghasilkan persamaan kuadrat, lalu menyisihkan hasil yang melanggar domain.
-
-**Batas bab:** Penyebut kuadrat dan faktor linear. Pembagian polinomial dan faktorisasi lanjut dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menyusun persamaan kuadrat dari penyebut selisih kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan rasional yang penyebutnya berbentuk selisih kuadrat dengan mengalikan dengan penyebut persekutuan.
@@ -2193,6 +2277,8 @@
 <details>
 <summary><strong>B. Akar semu pada penyebut linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan yang menghasilkan persamaan kuadrat dan menyisihkan akar yang dilarang domain.
 - **Cakupan:** x²/(x − 2) = 4/(x − 2) menghasilkan x² = 4, sehingga x = 2 atau x = −2; x = 2 dikecualikan sehingga S = {−2}.
@@ -2209,6 +2295,8 @@
 
 <details>
 <summary><strong>C. Persamaan kuadrat dengan satu akar terlarang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengubah persamaan rasional menjadi persamaan kuadrat, lalu memilih akar yang sah pada domain.
@@ -2227,6 +2315,8 @@
 <details>
 <summary><strong>D. Pemeriksaan hasil pada persamaan asal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa hasil persamaan rasional dengan substitusi ke persamaan asal, bukan ke persamaan hasil antara.
 - **Cakupan:** Pada Subbab C, x = 3 disubstitusikan ke 3x/(x − 2) = 6/(x − 2) + x: ruas kiri 9/1 = 9 dan ruas kanan 6/1 + 3 = 9.
@@ -2243,6 +2333,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembilang dan penyebut yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika pembilang dan penyebut memiliki faktor yang sama.
@@ -2263,14 +2355,12 @@
 <details>
 <summary><strong>Bab 9: Persamaan akar dan syarat domain</strong></summary>
 
-**Fokus bab:** Persamaan yang memuat akar kuadrat, dengan isolasi akar, pengkuadratan, dan pemeriksaan syarat domain serta tanda.
-
-**Capaian bab:** Pembaca dapat menentukan domain akar, mengisolasi akar dengan benar, mengkuadratkan kedua ruas secara tepat, dan menyisihkan solusi semu.
-
-**Batas bab:** Akar kuadrat saja. Akar pangkat n dan pangkat pecahan berada di luar buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Domain akar kuadrat: radikand tidak negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan syarat agar bilangan di bawah akar kuadrat tidak negatif.
@@ -2289,6 +2379,8 @@
 <details>
 <summary><strong>B. Mengisolasi akar lalu mengkuadratkan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengisolasi akar pada satu ruas, mengkuadratkan kedua ruas, dan menyelesaikan persamaan hasilnya.
 - **Cakupan:** √(x + 4) = x − 2 menghasilkan x = 0 atau x = 5; pemeriksaan x = 0 gagal karena √4 = 2 sedangkan 0 − 2 = −2; x = 5 diterima karena √9 = 3 dan 5 − 2 = 3.
@@ -2305,6 +2397,8 @@
 
 <details>
 <summary><strong>C. Dua akar dalam satu persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan persamaan dengan dua akar dengan mengisolasi satu akar, mengkuadratkan, dan mengulang langkah bila perlu.
@@ -2323,6 +2417,8 @@
 <details>
 <summary><strong>D. Memeriksa syarat tanda ruas lain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali persamaan akar yang tidak memiliki solusi karena ruas lain bernilai negatif.
 - **Cakupan:** √(2x + 1) = −3 menghasilkan 2x + 1 = 9 dan x = 4, tetapi karena akar kuadrat tidak negatif, S = ∅.
@@ -2339,6 +2435,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: radikand nol dan akar bernilai nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani kasus ketika akar bernilai nol dan ketika radikand sama dengan nol.
@@ -2359,14 +2457,12 @@
 <details>
 <summary><strong>Bab 10: Makna pertidaksamaan dan garis bilangan</strong></summary>
 
-**Fokus bab:** Pertidaksamaan sebagai perbandingan urutan bilangan real, dengan representasi pada garis bilangan dan tanda ketidaksamaan.
-
-**Capaian bab:** Pembaca dapat membaca tanda <, ≤, >, dan ≥, menggambar titik tertutup dan terbuka pada garis bilangan, serta menyatakan himpunan solusi pertidaksamaan sederhana.
-
-**Batas bab:** Pertidaksamaan satu variabel pada bilangan real. Sifat urutan pada struktur lain tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Urutan bilangan real dan arti tanda ketidaksamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membaca tanda ketidaksamaan sebagai perbandingan urutan antara dua bilangan.
@@ -2385,6 +2481,8 @@
 <details>
 <summary><strong>B. Garis bilangan dan titik tertutup atau terbuka</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menggambarkan himpunan solusi pertidaksamaan sederhana pada garis bilangan.
 - **Cakupan:** x ≥ 2 menghasilkan titik tertutup di 2 dengan sinar ke kanan; x < −1 menghasilkan titik terbuka di −1 dengan sinar ke kiri.
@@ -2401,6 +2499,8 @@
 
 <details>
 <summary><strong>C. Pertidaksamaan sebagai himpunan titik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memandang setiap pertidaksamaan sebagai himpunan bilangan real yang memenuhi syarat.
@@ -2419,6 +2519,8 @@
 <details>
 <summary><strong>D. Sifat urutan dan pembalikan tanda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan sifat urutan saat menjumlahkan, mengalikan dengan bilangan positif, atau mengalikan dengan bilangan negatif.
 - **Cakupan:** a < b maka a + c < b + c; mengalikan dengan 2 mempertahankan arah; −2x > 6 menghasilkan x < −3.
@@ -2435,6 +2537,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pertidaksamaan yang selalu benar atau selalu salah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali pertidaksamaan yang memiliki himpunan solusi ℝ atau ∅ tanpa bergantung pada pilihan variabel.
@@ -2455,14 +2559,12 @@
 <details>
 <summary><strong>Bab 11: Pertidaksamaan linear dan interval solusi</strong></summary>
 
-**Fokus bab:** Penyelesaian pertidaksamaan linear dan penulisan himpunan solusinya dalam notasi interval, dengan perhatian pada pembalikan tanda.
-
-**Capaian bab:** Pembaca dapat menyelesaikan pertidaksamaan linear, menulis hasil sebagai interval, dan menjelaskan kapan tanda harus dibalik.
-
-**Batas bab:** Pertidaksamaan linear satu variabel. Pertidaksamaan majemuk dibahas di Bab 12, pertidaksamaan rasional dan kuadrat di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Notasi interval terbuka, tertutup, dan tak hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis himpunan solusi dalam notasi interval dengan kurung yang tepat.
@@ -2481,6 +2583,8 @@
 <details>
 <summary><strong>B. Menyelesaikan pertidaksamaan linear satu langkah</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan linear yang hanya memerlukan satu operasi dan menuliskan hasilnya sebagai interval.
 - **Cakupan:** 2x + 3 ≤ 9 menghasilkan x ≤ 3 atau (−∞, 3]; x + 5 > 2 menghasilkan x > −3 atau (−3, ∞).
@@ -2497,6 +2601,8 @@
 
 <details>
 <summary><strong>C. Pertidaksamaan dengan tanda kurung dan pecahan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan linear dengan kurung dan pecahan konstanta menggunakan urutan langkah yang sama dengan persamaan.
@@ -2515,6 +2621,8 @@
 <details>
 <summary><strong>D. Pembalikan tanda saat mengalikan bilangan negatif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membalik arah pertidaksamaan ketika kedua ruas dikalikan atau dibagi dengan bilangan negatif.
 - **Cakupan:** −(x/3) < 2 menghasilkan x > −6 atau (−6, ∞); pemeriksaan x = 0: 0 < 2 benar dan 0 > −6 benar.
@@ -2531,6 +2639,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pertidaksamaan tanpa atau dengan semua solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika variabel habis dan hanya menyisakan pernyataan konstan.
@@ -2551,14 +2661,12 @@
 <details>
 <summary><strong>Bab 12: Pertidaksamaan majemuk dan irisan interval</strong></summary>
 
-**Fokus bab:** Pertidaksamaan ganda, serta penentuan irisan dan gabungan interval dari dua syarat.
-
-**Capaian bab:** Pembaca dapat menyelesaikan pertidaksamaan ganda, menentukan irisan dan gabungan interval, dan mengenali irisan yang kosong.
-
-**Batas bab:** Syarat berupa pertidaksamaan linear. Pertidaksamaan dengan nilai mutlak dibahas di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pertidaksamaan ganda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan yang memuat dua tanda sekaligus dengan mengubah semua bagian secara serentak.
@@ -2577,6 +2685,8 @@
 <details>
 <summary><strong>B. Irisan dua interval</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi yang memenuhi dua syarat sekaligus.
 - **Cakupan:** x > 1 dan x ≤ 4 menghasilkan (1, 4]; x ≥ −2 dan x < 0 menghasilkan [−2, 0).
@@ -2593,6 +2703,8 @@
 
 <details>
 <summary><strong>C. Gabungan dua interval</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi yang memenuhi salah satu dari dua syarat.
@@ -2611,6 +2723,8 @@
 <details>
 <summary><strong>D. Irisan kosong dan syarat yang tidak beririsan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali irisan yang kosong ketika dua syarat tidak memiliki bilangan yang sama.
 - **Cakupan:** x < 0 dan x > 2 menghasilkan ∅; x < 2 dan x > 2 menghasilkan ∅.
@@ -2627,6 +2741,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: titik ujung yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan irisan ketika dua interval bersinggungan pada satu titik ujung.
@@ -2647,14 +2763,12 @@
 <details>
 <summary><strong>Bab 13: Pertidaksamaan nilai mutlak</strong></summary>
 
-**Fokus bab:** Pertidaksamaan yang memuat nilai mutlak, dibaca sebagai jarak pada garis bilangan atau diselesaikan dengan pemisahan kasus tanda.
-
-**Capaian bab:** Pembaca dapat mengubah |x − a| < r dan |x − a| > r menjadi bentuk interval, dan menyelesaikan |f| < g dengan memeriksa syarat g > 0.
-
-**Batas bab:** Satu variabel. Nilai mutlak dua variabel dan sistem pertidaksamaan tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pertidaksamaan |x| < c dan |x| > c</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan |x| < c dan |x| > c dengan memahami nilai mutlak sebagai jarak dari 0.
@@ -2673,6 +2787,8 @@
 <details>
 <summary><strong>B. Bentuk |x − a| ≤ r sebagai interval di sekitar a</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membaca |x − a| ≤ r sebagai interval berpusat di a dengan radius r.
 - **Cakupan:** |x − 2| ≤ 1 menghasilkan [1, 3]; |x + 4| < 2 menghasilkan (−6, −2).
@@ -2689,6 +2805,8 @@
 
 <details>
 <summary><strong>C. Pertidaksamaan |ax + b| dengan koefisien a ≠ 0</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan nilai mutlak dengan koefisien variabel selain satu.
@@ -2707,6 +2825,8 @@
 <details>
 <summary><strong>D. Pertidaksamaan dengan ruas kanan variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan |f(x)| < g(x) dengan syarat g(x) > 0 dan memeriksa irisan kedua kasus.
 - **Cakupan:** |x − 1| < x + 1 menghasilkan x > 0 atau (0, ∞); pemeriksaan x = 1 menghasilkan 0 < 2 benar; x = 0 menghasilkan 1 < 1 yang salah.
@@ -2723,6 +2843,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: radius nol atau negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika radius bernilai nol atau negatif.
@@ -2743,14 +2865,12 @@
 <details>
 <summary><strong>Bab 14: Pertidaksamaan kuadrat melalui analisis tanda</strong></summary>
 
-**Fokus bab:** Penentuan tanda ekspresi kuadrat dan pertidaksamaan kuadrat melalui akar-akarnya dan uji titik.
-
-**Capaian bab:** Pembaca dapat memfaktorkan atau menghitung akar, menentukan tanda pada tiap interval, dan menyatakan solusi dalam notasi interval.
-
-**Batas bab:** Ekspresi kuadrat dan rasional sederhana. Penentuan tanda untuk polinomial berderajat tinggi dibahas di Buku 03.
+**Catatan:**
 
 <details>
 <summary><strong>A. Akar sebagai titik batas tanda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan akar persamaan kuadrat sebagai titik batas interval tanda.
@@ -2769,6 +2889,8 @@
 <details>
 <summary><strong>B. Uji titik untuk menentukan tanda pada setiap interval</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan tanda ekspresi pada tiap interval dengan menguji satu titik di dalamnya.
 - **Cakupan:** Untuk x² − 5x + 6: x = 0 memberi 6 (positif), x = 2,5 memberi −0,25 (negatif), x = 4 memberi 2 (positif).
@@ -2785,6 +2907,8 @@
 
 <details>
 <summary><strong>C. Pertidaksamaan kuadrat dengan koefisien utama negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan pertidaksamaan kuadrat yang koefisien x² negatif dengan membalik tanda terlebih dahulu.
@@ -2803,6 +2927,8 @@
 <details>
 <summary><strong>D. Diskriminan negatif dan tanpa akar real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi pertidaksamaan kuadrat ketika ekspresi tidak memiliki akar real.
 - **Cakupan:** x² + 2x + 5 > 0 menghasilkan ℝ karena D = −16 dan koefisien utama positif; x² + 2x + 5 < 0 menghasilkan ∅.
@@ -2819,6 +2945,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar ganda dan pertidaksamaan tak ketat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan solusi ketika ekspresi kuadrat memiliki akar ganda dan tanda pertidaksamaan berbeda.
@@ -2839,14 +2967,12 @@
 <details>
 <summary><strong>Bab 15: Penyusunan model dan verifikasi solusi</strong></summary>
 
-**Fokus bab:** Menerjemahkan masalah kontekstual sederhana menjadi persamaan atau pertidaksamaan, lalu menafsirkan solusi pada konteksnya.
-
-**Capaian bab:** Pembaca dapat menyusun model dari kalimat, menentukan domain praktis, memeriksa solusi terhadap konteks, dan menyatakan batas penafsirannya.
-
-**Batas bab:** Model satu variabel. Model dengan beberapa persamaan dibahas di Buku 05.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menerjemahkan kalimat menjadi persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengubah kalimat berbahasa Indonesia menjadi persamaan satu variabel.
@@ -2865,6 +2991,8 @@
 <details>
 <summary><strong>B. Model pertidaksamaan dengan batas anggaran</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun pertidaksamaan dari batas anggaran dan menentukan jumlah maksimum yang layak.
 - **Cakupan:** Biaya 5.000 per unit ditambah biaya tetap 20.000 tidak boleh melebihi 250.000 menghasilkan 5.000x ≤ 230.000 sehingga x ≤ 46; pemeriksaan x = 46: 230.000 + 20.000 = 250.000.
@@ -2881,6 +3009,8 @@
 
 <details>
 <summary><strong>C. Persamaan dari keliling dan luas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun persamaan dari keliling dan hubungan antar sisi, lalu menghitung luas.
@@ -2899,6 +3029,8 @@
 <details>
 <summary><strong>D. Pemeriksaan kewajaran solusi terhadap konteks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menolak solusi matematis yang tidak masuk akal pada konteks nyata.
 - **Cakupan:** Pada Subbab C, luas l(l + 4) = 96 menghasilkan l² + 4l − 96 = 0, sehingga l = 8 atau l = −12; l = −12 ditolak karena lebar harus positif, sedangkan l = 8 diterima.
@@ -2916,6 +3048,8 @@
 <details>
 <summary><strong>E. Kasus batas: solusi bukan bilangan bulat dalam konteks hitung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani model yang menghasilkan nilai pecahan ketika konteks mensyaratkan bilangan bulat.
 - **Cakupan:** Membagi 25 orang ke dalam kelompok berisi 4 orang menghasilkan 6,25 kelompok; kesimpulan yang sah adalah 7 kelompok, dengan satu kelompok tidak penuh.
@@ -2932,44 +3066,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 03: Polinomial: Operasi, Akar, Faktorisasi, dan Teorema Dasar</strong></summary>
-
-**Fokus:** Polinomial satu variabel atas medan koefisien: bentuk dan derajat, operasi aritmetika, algoritma pembagian, teorema sisa dan faktor, akar dan multiplisitas, faktorisasi atas bilangan real dan kompleks, teorema akar rasional, hubungan koefisien dengan akar, interpolasi, serta batas akar.
-
-**Level:** Menengah
-
-**Posisi dalam seri:** Buku ketiga cabang Aljabar. Bergantung pada Buku 01 dan Buku 02. Menjadi prasyarat langsung bagi Buku 04 (fungsi polinomial dan grafik), Buku 08 (polinomial karakteristik), Buku 10 (akar dan simetri), dan Buku 14 (ekstensi medan dan akar).
-
-**Prasyarat:** Operasi aljabar, persamaan dan pertidaksamaan satu variabel dari Buku 01 dan Buku 02, pangkat bilangan bulat, serta bilangan real. Bab 10 memakai bilangan kompleks secara ringkas, yaitu i² = −1 dan operasi dasarnya; penjelasan formal ada di Buku 09 dan sebaiknya dibaca sebelum Bab 10.
-
-**Jalur inti dan pengayaan:** Jalur inti adalah Bab 1 sampai Bab 12. Bab 13 sampai Bab 15 merupakan pengayaan: interpolasi, batas akar, dan studi kasus pembuktian identitas polinomial.
-
-**Tujuan buku:** Menyusun landasan teori polinomial, dari operasi dasar sampai analisis akar dan faktorisasi, sebagai alat bagi fungsi, sistem, dan struktur aljabar pada buku-buku berikutnya.
-
-**Cakupan:** Polinomial satu variabel atas bilangan rasional, real, dan kompleks; derajat dan koefisien; penjumlahan, perkalian, dan pembagian; algoritma pembagian; teorema sisa dan faktor; akar dan multiplisitas; faktorisasi atas ℝ dan ℂ; teorema akar rasional; hubungan Vieta; interpolasi; batas akar.
-
-**Batas cakupan:** Tidak membahas teori ideal polinomial multivariabel, basis Gröbner secara penuh, teori Galois, atau algoritma faktorisasi berskala besar. Polinomial atas gelanggang umum dibahas di Buku 12.
-
-**Hasil belajar:** Menentukan derajat dan koefisien polinomial; melakukan operasi dan pembagian polinomial; menerapkan algoritma pembagian, teorema sisa, dan teorema faktor; menganalisis akar dan multiplisitasnya; memfaktorkan polinomial atas ℝ dan ℂ; memakai teorema akar rasional dan hubungan Vieta; menyusun polinomial dari data.
-
-**Pola evaluasi:** Perhitungan pembagian dan sisa, pembuktian teorema faktor dan sisa, analisis multiplisitas, faktorisasi dengan medan yang dinyatakan, dan pembandingan koefisien untuk membuktikan identitas.
+## Polinomial: Operasi, Akar, Faktorisasi, dan Teorema Dasar
 
 <details>
 <summary><strong>Bab 1: Definisi, derajat, dan representasi polinomial</strong></summary>
 
-**Fokus bab:** Polinomial sebagai ekspresi f(x) = Σ aₖxᵏ atas suatu medan koefisien, dengan derajat sebagai ukuran utama strukturnya.
-
-**Capaian bab:** Pembaca dapat menentukan derajat, koefisien, dan suku utama suatu polinomial; membedakan polinomial dari bentuk yang bukan polinomial; serta menyatakan konvensi untuk polinomial nol.
-
-**Batas bab:** Polinomial satu variabel atas medan bilangan rasional, real, dan kompleks. Operasi aritmetika dibahas di Bab 3 dan Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk umum polinomial satu variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menuliskan polinomial satu variabel dalam bentuk umum dan menyebut setiap komponennya.
@@ -2988,6 +3097,8 @@
 <details>
 <summary><strong>B. Derajat, koefisien utama, dan polinomial nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan derajat dan koefisien utama polinomial, serta menyatakan derajat polinomial nol dengan konvensi yang benar.
 - **Cakupan:** Derajat deg f = n untuk aₙ ≠ 0; koefisien utama aₙ; polinomial nol; konstanta tak nol berderajat nol.
@@ -3004,6 +3115,8 @@
 
 <details>
 <summary><strong>C. Membedakan polinomial dari bentuk yang bukan polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa suatu ekspresi dan menentukan apakah ia polinomial atas medan yang ditetapkan.
@@ -3022,6 +3135,8 @@
 <details>
 <summary><strong>D. Polinomial sebagai fungsi dan kesamaan dua polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan polinomial sebagai ekspresi formal dari fungsi polinomial, lalu menentukan kapan dua polinomial dianggap sama.
 - **Cakupan:** Evaluasi f(c); kesamaan dua polinomial sebagai kesamaan koefisien; kasus medan terbatas yang berbeda dari medan tak terbatas.
@@ -3038,6 +3153,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: derajat konstanta dan polinomial nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani kasus batas derajat ketika polinomial adalah konstanta tak nol atau polinomial nol.
@@ -3058,14 +3175,12 @@
 <details>
 <summary><strong>Bab 2: Koefisien, suku utama, dan bentuk standar</strong></summary>
 
-**Fokus bab:** Penyusunan polinomial ke bentuk standar dengan pangkat menurun, agar koefisien, suku utama, dan derajat mudah dibaca.
-
-**Capaian bab:** Pembaca dapat menyusun polinomial ke bentuk standar, menentukan koefisien pada setiap pangkat termasuk yang nol, dan membuat polinomial monik dari polinomial tak nol.
-
-**Batas bab:** Bentuk standar atas satu variabel. Operasi antarpolinomial dibahas di Bab 3 dan Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penyusunan suku menurut pangkat menurun</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun polinomial dengan pangkat menurun dan menuliskan pangkat yang hilang sebagai suku nol.
@@ -3084,6 +3199,8 @@
 <details>
 <summary><strong>B. Koefisien utama dan suku utama</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengidentifikasi suku utama dan koefisien utama dari bentuk standar polinomial.
 - **Cakupan:** Suku utama aₙxⁿ; koefisien utama aₙ; contoh dengan koefisien utama positif, negatif, dan pecahan.
@@ -3100,6 +3217,8 @@
 
 <details>
 <summary><strong>C. Polinomial monik dan normalisasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membuat polinomial monik dengan membagi semua koefisien dengan koefisien utama, serta menjelaskan bahwa akar tidak berubah.
@@ -3118,6 +3237,8 @@
 <details>
 <summary><strong>D. Bentuk standar dan kesamaan koefisien</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membaca kesamaan dua polinomial dari bentuk standar dengan membandingkan koefisien pada tiap pangkat.
 - **Cakupan:** 2x² + bx + 3 = cx² − 4x + d; kesamaan koefisien sebagai syarat; contoh menentukan b, c, dan d.
@@ -3134,6 +3255,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: koefisien nol dan polinomial bersifat khusus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani polinomial dengan banyak koefisien nol dan bentuk khusus seperti x^n dan a(x − c)^n.
@@ -3154,14 +3277,12 @@
 <details>
 <summary><strong>Bab 3: Penjumlahan dan pengurangan polinomial</strong></summary>
 
-**Fokus bab:** Penjumlahan dan pengurangan polinomial melalui koefisien pada pangkat yang sama, termasuk perubahan derajat akibat pembatalan.
-
-**Capaian bab:** Pembaca dapat menghitung jumlah dan selisih polinomial, menentukan derajat hasilnya, dan mengenali kasus hasil nol.
-
-**Batas bab:** Penjumlahan dan pengurangan. Perkalian dibahas di Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penjumlahan koefisien pada pangkat yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjumlahkan dua polinomial dengan menjumlahkan koefisien pada pangkat yang sama.
@@ -3180,6 +3301,8 @@
 <details>
 <summary><strong>B. Pengurangan dan perubahan tanda koefisien</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung selisih dua polinomial dengan mengubah tanda setiap koefisien pada polinomial pengurang.
 - **Cakupan:** (3x² + 2x − 1) − (3x² − 5) = 2x + 4; pengurangan yang menghasilkan pembatalan pangkat tertinggi.
@@ -3196,6 +3319,8 @@
 
 <details>
 <summary><strong>C. Derajat hasil dan pembatalan suku utama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memprediksi derajat hasil penjumlahan atau pengurangan dan mengenali kapan derajat turun karena pembatalan.
@@ -3214,6 +3339,8 @@
 <details>
 <summary><strong>D. Penjumlahan polinomial konstan dan pangkat yang berbeda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjumlahkan polinomial berderajat berbeda, termasuk konstanta, tanpa menggabungkan suku yang tidak sejenis.
 - **Cakupan:** 5x⁴ + 3 + 2x² − 7 = 5x⁴ + 2x² − 4; penjumlahan dengan monomial tunggal.
@@ -3230,6 +3357,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: jumlah menjadi polinomial nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali penjumlahan yang menghasilkan polinomial nol dan menjelaskan konsekuensinya pada derajat.
@@ -3250,14 +3379,12 @@
 <details>
 <summary><strong>Bab 4: Perkalian dan identitas polinomial</strong></summary>
 
-**Fokus bab:** Perkalian polinomial dengan distributif, derajat hasil kali, dan identitas pangkat binomial sebagai pola perhitungan.
-
-**Capaian bab:** Pembaca dapat mengalikan dua polinomial, menentukan derajat dan koefisien utama hasil kali, dan menjabarkan (x + a)(x + b) serta (x + a)ⁿ untuk n kecil.
-
-**Batas bab:** Perkalian dan identitas pangkat. Pembagian dibahas di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Derajat dan koefisien utama hasil kali</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan derajat dan koefisien utama hasil kali dua polinomial tak nol tanpa menjabarkan seluruh hasil.
@@ -3276,6 +3403,8 @@
 <details>
 <summary><strong>B. Perkalian dengan distributif dan pengumpulan koefisien</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengalikan polinomial dengan distributif, lalu mengumpulkan suku sejenis hingga bentuk standar.
 - **Cakupan:** (x + 2)(x² − x + 3) = x³ + x² + x + 6; perkalian polinomial tiga suku dengan dua suku.
@@ -3292,6 +3421,8 @@
 
 <details>
 <summary><strong>C. Pangkat binomial untuk n kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjabarkan (x + a)ⁿ untuk n = 2 dan n = 3, serta mengenali koefisien binomial sebagai pola.
@@ -3310,6 +3441,8 @@
 <details>
 <summary><strong>D. Identitas (x + a)(x + b) dan kesamaan polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan identitas (x + a)(x + b) = x² + (a + b)x + ab sebagai pola untuk menyusun polinomial kuadrat.
 - **Cakupan:** (x + 2)(x − 3) = x² − x − 6; penyusunan polinomial kuadrat dari dua akar yang diketahui.
@@ -3326,6 +3459,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hasil kali nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan kapan hasil kali dua polinomial sama dengan polinomial nol.
@@ -3346,14 +3481,12 @@
 <details>
 <summary><strong>Bab 5: Pembagian panjang polinomial</strong></summary>
 
-**Fokus bab:** Algoritma pembagian panjang untuk polinomial dengan pembagi berderajat tidak nol, dengan hasil bagi dan sisa.
-
-**Capaian bab:** Pembaca dapat menghitung hasil bagi dan sisa pembagian panjang, serta memeriksanya dengan f = gq + r.
-
-**Batas bab:** Pembagian panjang atas medan dengan koefisien utama pembagi tak nol. Teori algoritma pembagian formal dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pembagian dengan pembagi linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membagi polinomial dengan pembagi linear x − c menggunakan pembagian panjang.
@@ -3372,6 +3505,8 @@
 <details>
 <summary><strong>B. Pembagian dengan pembagi berderajat dua</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membagi polinomial dengan pembagi berderajat dua dan menentukan sisa berderajat satu atau kurang.
 - **Cakupan:** (x⁴ + 2x² − 3) ÷ (x² + 1) menghasilkan hasil bagi x² + 1 dan sisa −4; (x³ + 2x − 1) ÷ (x² − 1) menghasilkan hasil bagi x dan sisa 3x − 1.
@@ -3388,6 +3523,8 @@
 
 <details>
 <summary><strong>C. Pemeriksaan hasil dengan f = gq + r</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa hasil pembagian dengan mengalikan kembali dan menjumlahkan sisa.
@@ -3406,6 +3543,8 @@
 <details>
 <summary><strong>D. Pembagian yang habis dan pembagi berbentuk pangkat tiga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali pembagian yang habis, yaitu sisa nol, dan menerapkannya pada selisih kubus.
 - **Cakupan:** (x³ − 8) ÷ (x − 2) menghasilkan x² + 2x + 4 dengan sisa 0; (x³ + 1) ÷ (x + 1) menghasilkan x² − x + 1 dengan sisa 0.
@@ -3422,6 +3561,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: derajat pembagi lebih besar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani pembagian ketika derajat yang dibagi lebih kecil dari derajat pembagi.
@@ -3442,14 +3583,12 @@
 <details>
 <summary><strong>Bab 6: Algoritma pembagian dan sisa</strong></summary>
 
-**Fokus bab:** Teori algoritma pembagian polinomial: keberadaan dan ketunggalan hasil bagi serta sisa dengan derajat yang lebih kecil dari pembagi.
-
-**Capaian bab:** Pembaca dapat menyatakan algoritma pembagian, menjelaskan ketunggalan hasil bagi dan sisa, dan menentukan sisa untuk pembagi berbentuk tertentu.
-
-**Batas bab:** Algoritma pembagian atas medan. Teorema sisa dan faktor dibahas di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan algoritma pembagian polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan algoritma pembagian untuk polinomial atas medan dan menggunakannya sebagai dasar pembagian panjang.
@@ -3468,6 +3607,8 @@
 <details>
 <summary><strong>B. Ketunggalan hasil bagi dan sisa</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa hasil bagi dan sisa dengan syarat derajat tersebut tunggal.
 - **Cakupan:** Jika f = gq₁ + r₁ = gq₂ + r₂, maka q₁ = q₂ dan r₁ = r₂; contoh dengan pembagi x − 1.
@@ -3484,6 +3625,8 @@
 
 <details>
 <summary><strong>C. Sisa linear dan kuadrat pada pembagi berderajat dua</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan sisa pembagian oleh pembagi berderajat dua sebagai polinomial linear.
@@ -3502,6 +3645,8 @@
 <details>
 <summary><strong>D. Pembagian dengan pembagi tidak monik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membagi polinomial dengan pembagi yang koefisien utamanya bukan 1 dan memperoleh hasil bagi pecahan bila perlu.
 - **Cakupan:** (2x³ + x − 1) ÷ (2x − 1) menghasilkan q = x² + x/2 + 3/4 dan r = −1/4 pada medan ℚ.
@@ -3518,6 +3663,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: sisa nol dan pembagi konstanta</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menangani pembagian oleh konstanta tak nol dan pembagian yang menghasilkan sisa nol.
@@ -3538,14 +3685,12 @@
 <details>
 <summary><strong>Bab 7: Teorema faktor dan evaluasi polinomial</strong></summary>
 
-**Fokus bab:** Hubungan antara nilai polinomial di suatu titik, sisa pembagian oleh x − c, dan faktor linear.
-
-**Capaian bab:** Pembaca dapat menghitung nilai polinomial dengan skema Horner, menerapkan teorema sisa dan teorema faktor, dan menentukan faktor linear dari akar.
-
-**Batas bab:** Evaluasi dan faktor linear atas medan. Akar dan multiplisitas dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema sisa</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa sisa pembagian f oleh x − c sama dengan f(c).
@@ -3564,6 +3709,8 @@
 <details>
 <summary><strong>B. Teorema faktor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan dan menerapkan teorema faktor: x − c membagi f jika dan hanya jika f(c) = 0.
 - **Cakupan:** f(x) = x³ − 2x² − x + 2 dengan f(2) = 0 sehingga x − 2 faktor; f(x) = (x − 2)(x² − 1).
@@ -3580,6 +3727,8 @@
 
 <details>
 <summary><strong>C. Evaluasi dengan skema Horner</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung f(c) dan hasil bagi oleh x − c dengan skema Horner sehingga perhitungan lebih sedikit.
@@ -3598,6 +3747,8 @@
 <details>
 <summary><strong>D. Banyak akar paling banyak sama dengan derajat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial tak nol berderajat n memiliki paling banyak n akar berbeda atas medan.
 - **Cakupan:** x³ − x memiliki tiga akar 0, 1, −1; polinomial berderajat dua dengan dua akar berbeda.
@@ -3614,6 +3765,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: polinomial tanpa faktor linear atas ℝ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali polinomial yang tidak memiliki faktor linear atas ℝ karena tidak memiliki akar real.
@@ -3634,14 +3787,12 @@
 <details>
 <summary><strong>Bab 8: Akar polinomial dan multiplisitas</strong></summary>
 
-**Fokus bab:** Akar polinomial sebagai titik dengan nilai nol, dan multiplisitas sebagai pangkat tertinggi faktor linear yang membagi polinomial.
-
-**Capaian bab:** Pembaca dapat menentukan multiplisitas akar, membedakan akar sederhana dan akar ganda, dan menghitung jumlah akar dengan multiplisitas.
-
-**Batas bab:** Akar atas medan yang ditetapkan. Faktorisasi atas ℝ dan ℂ dibahas di Bab 9 dan Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi akar dan hubungannya dengan faktor linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendefinisikan akar polinomial dan menghubungkannya dengan faktor linear x − c.
@@ -3660,6 +3811,8 @@
 <details>
 <summary><strong>B. Multiplisitas akar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan multiplisitas akar sebagai pangkat tertinggi faktor linear yang membagi polinomial.
 - **Cakupan:** f(x) = (x − 1)²(x + 3) dengan akar 1 berulang dua kali dan akar −3 sekali.
@@ -3676,6 +3829,8 @@
 
 <details>
 <summary><strong>C. Diagnosis akar ganda dengan pembagian berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menemukan akar ganda dengan menerapkan teorema faktor dan membagi berulang.
@@ -3694,6 +3849,8 @@
 <details>
 <summary><strong>D. Jumlah akar dengan multiplisitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bahwa jumlah seluruh akar dengan multiplisitas tidak melebihi derajat polinomial.
 - **Cakupan:** Polinomial derajat empat dengan akar 1 (multiplisitas 2) dan −2 (multiplisitas 2) memiliki jumlah multiplisitas tepat empat.
@@ -3710,6 +3867,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar yang tidak berada di medan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial dapat tidak memiliki akar dalam medan tertentu meskipun derajatnya positif.
@@ -3730,14 +3889,12 @@
 <details>
 <summary><strong>Bab 9: Faktorisasi atas bilangan real</strong></summary>
 
-**Fokus bab:** Faktorisasi polinomial atas ℝ menjadi faktor linear dan faktor kuadrat yang tidak memiliki akar real.
-
-**Capaian bab:** Pembaca dapat menentukan faktor linear real, mengenali kuadrat tak tereduksi melalui diskriminan, dan menulis faktorisasi real lengkap.
-
-**Batas bab:** Medan bilangan real. Faktorisasi atas bilangan kompleks dibahas di Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Polinomial tak tereduksi atas ℝ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan apa yang dimaksud polinomial tak tereduksi atas ℝ dan membedakannya dari polinomial yang dapat difaktorkan.
@@ -3756,6 +3913,8 @@
 <details>
 <summary><strong>B. Faktorisasi atas ℝ menjadi faktor linear dan kuadrat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan polinomial atas ℝ menjadi hasil kali faktor linear dan faktor kuadrat tak tereduksi.
 - **Cakupan:** x⁴ − 1 = (x − 1)(x + 1)(x² + 1); faktorisasi dengan akar real dan kuadrat tanpa akar real.
@@ -3772,6 +3931,8 @@
 
 <details>
 <summary><strong>C. Pemfaktoran selisih dan jumlah kubus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan selisih kubus dan jumlah kubus sebagai pola atas ℝ.
@@ -3790,6 +3951,8 @@
 <details>
 <summary><strong>D. Kuadrat tak tereduksi melalui diskriminan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan apakah faktor kuadrat tak tereduksi atas ℝ dengan menghitung diskriminan.
 - **Cakupan:** x² + 2x + 5 dengan D = −16 tak tereduksi; x² − 3x + 2 dengan D = 1 dapat difaktorkan menjadi (x − 1)(x − 2).
@@ -3806,6 +3969,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kuadrat sempurna dan faktor berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan polinomial yang memuat faktor kuadrat berulang atau kuadrat sempurna.
@@ -3826,14 +3991,12 @@
 <details>
 <summary><strong>Bab 10: Faktorisasi atas bilangan kompleks</strong></summary>
 
-**Fokus bab:** Faktorisasi polinomial atas ℂ, akar kompleks, dan pernyataan dasar bahwa setiap polinomial tak konstan atas ℂ memiliki akar.
-
-**Capaian bab:** Pembaca dapat menentukan akar kompleks kuadrat dengan diskriminan negatif, menulis faktorisasi kompleks lengkap, dan menjelaskan akar konjugat pada polinomial real.
-
-**Batas bab:** Bilangan kompleks dasar sebagai pengantar, dengan operasi lengkap di Buku 09. Pembuktian teorema dasar aljabar tidak diberikan di buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Akar kompleks kuadrat dengan diskriminan negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan akar kompleks dari persamaan kuadrat yang diskriminannya negatif.
@@ -3852,6 +4015,8 @@
 <details>
 <summary><strong>B. Teorema dasar aljabar sebagai pernyataan keberadaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan teorema dasar aljabar dan memakainya untuk menyimpulkan jumlah akar kompleks.
 - **Cakupan:** Setiap polinomial tak konstan atas ℂ memiliki akar kompleks; polinomial derajat n memiliki n akar dengan multiplisitas.
@@ -3868,6 +4033,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi lengkap atas ℂ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menuliskan polinomial sebagai hasil kali koefisien utama dan faktor linear atas ℂ.
@@ -3886,6 +4053,8 @@
 <details>
 <summary><strong>D. Akar konjugat pada polinomial real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa jika polinomial real memiliki akar kompleks, konjugatnya juga akar.
 - **Cakupan:** x² + 2x + 5 dengan akar −1 + 2i dan −1 − 2i; pemeriksaan bahwa akar tak real berpasangan.
@@ -3902,6 +4071,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar ganda kompleks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan multiplisitas akar kompleks pada polinomial dengan faktor berulang.
@@ -3922,14 +4093,12 @@
 <details>
 <summary><strong>Bab 11: Teorema akar rasional dan strategi pencarian</strong></summary>
 
-**Fokus bab:** Teorema akar rasional sebagai alat menyempitkan kandidat akar rasional polinomial berkoefisien bulat, dan strategi pengujiannya.
-
-**Capaian bab:** Pembaca dapat menyusun daftar kandidat akar rasional, menguji kandidat dengan teorema sisa atau skema Horner, dan memfaktorkan polinomial setelah akar ditemukan.
-
-**Batas bab:** Polinomial berkoefisien bulat. Teori faktorisasi dan kriteria irreduksibilitas lanjut dibahas di Buku 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan teorema akar rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan teorema akar rasional dan memakainya sebagai syarat perlu bagi akar rasional.
@@ -3948,6 +4117,8 @@
 <details>
 <summary><strong>B. Menyusun daftar kandidat p/q</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun daftar kandidat akar rasional secara sistematis dari pembagi a₀ dan aₙ.
 - **Cakupan:** Untuk 2x³ − 3x² − 3x + 2, p membagi a₀ = 2 sehingga p ∈ {±1, ±2}, dan q membagi aₙ = 2 sehingga q ∈ {1, 2}; setelah pecahan yang tidak paling sederhana dibuang, hasilnya ±1, ±2, ±1/2.
@@ -3964,6 +4135,8 @@
 
 <details>
 <summary><strong>C. Pengujian kandidat dengan teorema sisa dan Horner</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menguji setiap kandidat dengan f(c) atau skema Horner untuk menemukan akar rasional.
@@ -3982,6 +4155,8 @@
 <details>
 <summary><strong>D. Pemfaktoran lengkap setelah akar rasional</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menuliskan faktorisasi lengkap setelah semua akar rasional ditemukan.
 - **Cakupan:** 2x³ − 3x² − 3x + 2 = (x − 2)(x + 1)(2x − 1); verifikasi dengan perkalian kembali.
@@ -3998,6 +4173,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: tidak ada akar rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyimpulkan bahwa polinomial tidak memiliki akar rasional setelah semua kandidat gagal.
@@ -4018,14 +4195,12 @@
 <details>
 <summary><strong>Bab 12: Hubungan koefisien dengan akar</strong></summary>
 
-**Fokus bab:** Hubungan Vieta antara jumlah dan hasil kali akar dengan koefisien polinomial, tanpa menyelesaikan persamaan secara langsung.
-
-**Capaian bab:** Pembaca dapat menggunakan rumus Vieta untuk polinomial kuadrat dan kubik, menyusun polinomial dari akar, dan menghitung jumlah pangkat akar tertentu.
-
-**Batas bab:** Hubungan dasar untuk derajat dua dan tiga. Rumus umum untuk derajat yang lebih tinggi dinyatakan tanpa pembuktian rinci.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rumus Vieta untuk polinomial kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan jumlah dan hasil kali akar kuadrat dari koefisiennya.
@@ -4044,6 +4219,8 @@
 <details>
 <summary><strong>B. Rumus Vieta untuk polinomial kubik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan tiga hubungan Vieta untuk polinomial kubik dan menggunakannya untuk memeriksa akar.
 - **Cakupan:** ax³ + bx² + cx + d dengan akar r₁, r₂, r₃: jumlah −b/a, jumlah hasil kali berpasangan c/a, dan hasil kali d/a dengan tanda negatif; contoh x³ − 6x² + 11x − 6.
@@ -4060,6 +4237,8 @@
 
 <details>
 <summary><strong>C. Menyusun polinomial dari akar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun polinomial monik dengan akar yang diberikan.
@@ -4078,6 +4257,8 @@
 <details>
 <summary><strong>D. Jumlah kuadrat akar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung jumlah kuadrat akar dari jumlah dan hasil kali akar tanpa mencari akarnya.
 - **Cakupan:** Untuk x² − 5x + 6, r₁² + r₂² = (r₁ + r₂)² − 2r₁r₂ = 25 − 12 = 13.
@@ -4094,6 +4275,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar nol dan akar ganda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan Vieta pada polinomial dengan akar nol atau akar ganda.
@@ -4114,14 +4297,12 @@
 <details>
 <summary><strong>Bab 13: Polinomial interpolasi dan penentuan koefisien</strong></summary>
 
-**Fokus bab:** Menentukan polinomial dari nilai-nilainya di sejumlah titik berbeda, dengan derajat yang dibatasi oleh jumlah titik.
-
-**Capaian bab:** Pembaca dapat menyatakan keunikan polinomial interpolasi, menyusunnya dengan rumus Lagrange atau sistem koefisien, dan memakai syarat tambahan untuk memilih polinomial yang tepat.
-
-**Batas bab:** Titik-titik dengan absisa berbeda atas medan bilangan real. Interpolasi numerik, galat interpolasi, dan interpolasi spline berada di luar buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Keunikan polinomial interpolasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa untuk n titik dengan absisa berbeda, terdapat tepat satu polinomial berderajat paling tinggi n − 1 yang melalui semua titik tersebut.
@@ -4140,6 +4321,8 @@
 <details>
 <summary><strong>B. Rumus interpolasi Lagrange</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun polinomial interpolasi dengan rumus Lagrange dari titik-titik yang diberikan.
 - **Cakupan:** Titik (0, 1), (1, 3), (2, 7) dengan basis Lagrange L₀ = (x − 1)(x − 2)/2, L₁ = −x(x − 2), dan L₂ = x(x − 1)/2 menghasilkan x² + x + 1.
@@ -4156,6 +4339,8 @@
 
 <details>
 <summary><strong>C. Penentuan koefisien dengan sistem linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan koefisien polinomial interpolasi dengan menyelesaikan sistem linear dari nilai titik.
@@ -4174,6 +4359,8 @@
 <details>
 <summary><strong>D. Interpolasi dengan titik tambahan dan derajat terbatas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan polinomial interpolasi ketika jumlah titik melebihi derajat yang dimaksud, lalu memeriksa apakah polinomial itu memenuhi batas derajat.
 - **Cakupan:** Titik (0, 0), (1, 1), (2, 8), (−1, −1) menghasilkan f(x) = x³ dengan derajat 3, yang sesuai batas derajat paling tinggi 3.
@@ -4190,6 +4377,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: titik segaris dan derajat yang turun</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali kapan polinomial interpolasi berderajat lebih rendah dari jumlah titik minus satu.
@@ -4210,14 +4399,12 @@
 <details>
 <summary><strong>Bab 14: Batas akar dan perilaku derajat tinggi</strong></summary>
 
-**Fokus bab:** Batas nilai absolut akar, uji batas atas dengan pembagian sintetik, dan perilaku polinomial untuk x besar.
-
-**Capaian bab:** Pembaca dapat menentukan perilaku ujung polinomial dari derajat dan koefisien utama, menghitung batas Cauchy untuk akar kompleks, dan memakai pembagian sintetik sebagai uji batas atas akar real.
-
-**Batas bab:** Batas akar dan perilaku ujung untuk polinomial atas ℝ atau ℂ. Grafik lengkap dibahas di Buku 04.
+**Catatan:**
 
 <details>
 <summary><strong>A. Perilaku ujung polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan arah f(x) untuk x → ∞ dan x → −∞ dari suku utama polinomial.
@@ -4236,6 +4423,8 @@
 <details>
 <summary><strong>B. Batas akar Cauchy</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung batas Cauchy yang memuat semua akar kompleks polinomial.
 - **Cakupan:** x³ − 2x − 5 memiliki batas |z| < 1 + max{2/1, 5/1} = 6 untuk setiap akar kompleks z.
@@ -4252,6 +4441,8 @@
 
 <details>
 <summary><strong>C. Batas atas akar real dengan pembagian sintetik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan pembagian sintetik untuk membuktikan bahwa tidak ada akar real lebih besar dari c tertentu.
@@ -4270,6 +4461,8 @@
 <details>
 <summary><strong>D. Perilaku ujung untuk derajat ganjil dan genap</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membandingkan perilaku ujung polinomial berderajat ganjil dan genap.
 - **Cakupan:** x³ − x menuju −∞ untuk x → −∞ dan +∞ untuk x → +∞; x⁴ + 1 menuju +∞ di kedua arah.
@@ -4286,6 +4479,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: koefisien utama negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan perilaku ujung polinomial dengan koefisien utama negatif.
@@ -4306,14 +4501,12 @@
 <details>
 <summary><strong>Bab 15: Studi kasus dan pembuktian identitas polinomial</strong></summary>
 
-**Fokus bab:** Penerapan terpadu dari bab-bab sebelumnya: pembuktian identitas polinomial, pemodelan soal, dan pemeriksaan solusi terhadap batas domain.
-
-**Capaian bab:** Pembaca dapat membuktikan identitas polinomial dengan membandingkan koefisien atau nilai, memodelkan soal dengan polinomial, dan menolak solusi yang tidak memenuhi syarat soal.
-
-**Batas bab:** Studi kasus pada satu variabel atas bilangan real. Pembuktian identitas multivariabel dibahas di buku lanjutan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pembuktian identitas dengan membandingkan koefisien</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan identitas polinomial dengan menjabarkan kedua ruas dan membandingkan koefisien.
@@ -4332,6 +4525,8 @@
 <details>
 <summary><strong>B. Pembuktian dengan titik yang cukup banyak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan kesamaan dua polinomial berderajat terbatas dengan memeriksa cukup banyak titik.
 - **Cakupan:** f(x) = x² + 1 dan g(x) = (x + 1)² − 2x; keduanya sama sebagai polinomial karena g(x) = x² + 1.
@@ -4348,6 +4543,8 @@
 
 <details>
 <summary><strong>C. Pemodelan soal dengan polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menerjemahkan soal luas atau ukuran menjadi persamaan polinomial dengan variabel yang didefinisikan jelas.
@@ -4366,6 +4563,8 @@
 <details>
 <summary><strong>D. Pemeriksaan solusi dan penolakan nilai di luar domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa setiap solusi model terhadap syarat domain dan menolak solusi yang tidak memenuhi syarat soal.
 - **Cakupan:** l(l + 4) = 96 menghasilkan l = 8 atau l = −12, dengan l = −12 ditolak karena lebar tidak boleh negatif.
@@ -4383,6 +4582,8 @@
 <details>
 <summary><strong>E. Kasus batas: identitas yang salah dan contoh penyangkal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan bahwa suatu kesamaan polinomial tidak berlaku dengan memberikan contoh penyangkal.
 - **Cakupan:** (x + 1)² = x² + 1 tidak berlaku karena pada x = 1 ruas kiri bernilai 4 dan ruas kanan bernilai 2.
@@ -4399,44 +4600,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 04: Fungsi Aljabar: Domain, Grafik, Komposisi, dan Invers</strong></summary>
-
-**Fokus:** Fungsi sebagai pemetaan: domain, range, notasi dan evaluasi, fungsi linear, kuadrat, rasional, akar, nilai mutlak, dan potongan, transformasi grafik, operasi dan komposisi fungsi, injektivitas, invers, serta model fungsi.
-
-**Level:** Menengah
-
-**Posisi dalam seri:** Buku keempat cabang Aljabar. Buku ini bergantung pada Buku 01 (variabel, ekspresi, dan domain), Buku 02 (persamaan, pertidaksamaan, nilai mutlak, dan syarat akar), serta Buku 03 (polinomial dan akar polinomial). Buku ini menjadi prasyarat langsung bagi Buku 11 (fungsi dan pemetaan dalam teori grup). Buku 05 memakai buku ini sebagai prasyarat untuk fungsi linear, domain fungsi rasional, dan model biaya linear (Bab 3 Subbab A, Bab 4 Subbab A, dan Bab 15 Subbab A).
-
-**Prasyarat:** Konsep variabel, ekspresi, dan domain dari Buku 01 (terutama Bab 1, Bab 4, Bab 10, dan Bab 12); konsep persamaan, pertidaksamaan, dan syarat radikand dari Buku 02 (terutama Bab 6, Bab 9, dan Bab 11); serta polinomial dan akar polinomial dari Buku 03 (terutama Bab 1, Bab 8, dan Bab 14).
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 12 merupakan jalur inti. Bab 13 sampai Bab 15 merupakan pengayaan terarah: pembatasan domain untuk invers, grafik invers, dan model fungsi. Subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
-
-**Tujuan buku:** Membangun kebiasaan membaca fungsi sebagai pemetaan dengan domain dan range yang eksplisit, lalu menggunakannya untuk grafik, komposisi, dan invers dengan syarat yang sah.
-
-**Cakupan:** Notasi dan evaluasi fungsi; domain dan range; fungsi linear, kuadrat, rasional, akar, nilai mutlak, dan potongan; transformasi grafik; operasi aritmetika dan komposisi fungsi; injektivitas; invers, pembatasan domain, dan grafik invers; model fungsi sederhana.
-
-**Batas cakupan:** Tidak membahas limit, turunan, dan kekontinuan; fungsi eksponensial, logaritma, dan trigonometri; sistem persamaan dengan beberapa variabel (Buku 05); fungsi dengan lebih dari satu peubah; serta relasi umum yang bukan fungsi.
-
-**Hasil belajar:** Menentukan domain dan range dari rumus; mengevaluasi dan menyusun fungsi; menggambarkan transformasi grafik; menentukan komposisi beserta domainnya; menurunkan invers pada domain yang sah; membaca grafik invers sebagai pencerminan terhadap garis y = x; memodelkan situasi sederhana dengan fungsi.
-
-**Pola evaluasi:** Tulis domain sebelum rumus, periksa hasil dengan nilai uji, nyatakan domain dan range invers, dan verifikasi invers dengan komposisi.
+## Fungsi Aljabar: Domain, Grafik, Komposisi, dan Invers
 
 <details>
 <summary><strong>Bab 1: Fungsi sebagai pemetaan: domain, kodomain, dan range</strong></summary>
 
-**Fokus bab:** Fungsi sebagai aturan yang memasangkan setiap anggota domain tepat satu nilai, serta pembedaan domain, kodomain, dan range.
-
-**Capaian bab:** Pembaca dapat menguji apakah sebuah relasi merupakan fungsi, menyebut domain dan kodomain, dan menentukan range dari rumus atau grafik sederhana.
-
-**Batas bab:** Pengertian dasar dan pembacaan range. Notasi f(x) dan evaluasi dibahas di Bab 2; grafik transformasi di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Fungsi sebagai aturan satu nilai keluaran</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa fungsi memasangkan setiap anggota domain tepat satu nilai di kodomain.
@@ -4455,6 +4631,8 @@
 <details>
 <summary><strong>B. Domain, kodomain, dan range</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan domain, kodomain, dan range, lalu menyebut ketiganya untuk fungsi yang diberikan.
 - **Cakupan:** Makna domain dan kodomain; range sebagai himpunan keluaran nyata; notasi himpunan untuk ketiganya.
@@ -4471,6 +4649,8 @@
 
 <details>
 <summary><strong>C. Range dari rumus dan dari nilai pada domain terbatas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan range fungsi sederhana pada domain tertutup dengan membandingkan nilai ujung dan titik puncak.
@@ -4489,6 +4669,8 @@
 <details>
 <summary><strong>D. Uji garis vertikal dan fungsi dari grafik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan dari grafik apakah suatu kurva merupakan fungsi.
 - **Cakupan:** Uji garis vertikal pada grafik; hubungan grafik dengan syarat satu keluaran; pembacaan grafik dari titik-titik.
@@ -4505,6 +4687,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi konstan dan domain yang sempit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan domain dan range pada kasus khusus, yaitu fungsi konstan dan domain satu titik.
@@ -4525,14 +4709,12 @@
 <details>
 <summary><strong>Bab 2: Notasi fungsi, evaluasi, dan pembentukan rumus dari tabel</strong></summary>
 
-**Fokus bab:** Notasi f(x), evaluasi fungsi pada ekspresi, dan pembentukan rumus dari pola tabel.
-
-**Capaian bab:** Pembaca dapat mengevaluasi fungsi pada bilangan dan ekspresi, membedakan f(a + h) dari f(a) + f(h), dan menyusun rumus dari pola nilai.
-
-**Batas bab:** Notasi, evaluasi, dan rumus dari data. Definisi fungsi dan domain dibahas di Bab 1; operasi aljabar pada fungsi di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Notasi f(x) dan makna nama fungsi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca notasi f(x) dan membedakan nama fungsi dari variabel masukan.
@@ -4551,6 +4733,8 @@
 <details>
 <summary><strong>B. Evaluasi fungsi pada ekspresi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengevaluasi fungsi pada bilangan, variabel lain, atau ekspresi yang memuat variabel.
 - **Cakupan:** Substitusi ekspresi ke dalam rumus; evaluasi f(a + b), f(−x), dan f(x²).
@@ -4567,6 +4751,8 @@
 
 <details>
 <summary><strong>C. Menyusun rumus fungsi dari tabel nilai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menemukan rumus fungsi linear dari beberapa pasangan nilai dan memverifikasinya.
@@ -4585,6 +4771,8 @@
 <details>
 <summary><strong>D. Hasil bagi selisih (difference quotient) sebagai pola evaluasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyederhanakan bentuk (f(x + h) − f(x))/h untuk fungsi polinomial sederhana.
 - **Cakupan:** Rumus (f(x + h) − f(x))/h; penyederhanaan dengan pembatalan h; makna gradien garis sekan.
@@ -4601,6 +4789,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: evaluasi di luar domain</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kapan nilai fungsi tidak terdefinisi dan menuliskannya dengan benar.
@@ -4621,14 +4811,12 @@
 <details>
 <summary><strong>Bab 3: Fungsi linear dan fungsi kuadrat</strong></summary>
 
-**Fokus bab:** Fungsi linear dengan gradien dan titik potong, serta fungsi kuadrat dengan bentuk umum, bentuk puncak, dan akar.
-
-**Capaian bab:** Pembaca dapat membaca gradien, titik potong, dan puncak dari rumus, lalu menggambarkan sketsa grafik dan menafsirkan perubahan pada fungsi linear dan kuadrat.
-
-**Batas bab:** Fungsi derajat satu dan dua. Fungsi polinomial derajat tinggi dibahas di Buku 03; fungsi rasional di Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Fungsi linear: gradien dan titik potong</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca gradien dan titik potong dari f(x) = mx + c, lalu menggambar grafiknya.
@@ -4647,6 +4835,8 @@
 <details>
 <summary><strong>B. Fungsi kuadrat: bentuk umum dan bentuk puncak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengubah f(x) = ax² + bx + c menjadi bentuk puncak dan membaca titik puncak serta arah pembukaan.
 - **Cakupan:** Bentuk ax² + bx + c dan a(x − h)² + k; titik puncak; sumbu simetri; arah bukaan parabola.
@@ -4663,6 +4853,8 @@
 
 <details>
 <summary><strong>C. Akar fungsi kuadrat dan diskriminan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan jumlah titik potong sumbu-x dari fungsi kuadrat menggunakan diskriminan.
@@ -4681,6 +4873,8 @@
 <details>
 <summary><strong>D. Fungsi kuadrat dalam bentuk faktor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menulis fungsi kuadrat sebagai hasil kali faktor linear bila akar real tersedia, lalu membaca titik potong dari bentuk itu.
 - **Cakupan:** Bentuk a(x − x₁)(x − x₂); penentuan koefisien dari akar dan satu titik lain pada grafik.
@@ -4697,6 +4891,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi kuadrat yang merosot menjadi linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kapan koefisien kuadrat nol dan fungsi tidak lagi kuadrat.
@@ -4717,14 +4913,12 @@
 <details>
 <summary><strong>Bab 4: Fungsi rasional, domain penyebut, dan asimtot</strong></summary>
 
-**Fokus bab:** Fungsi rasional sebagai hasil bagi dua polinomial, domainnya, lubang, dan asimtot.
-
-**Capaian bab:** Pembaca dapat menentukan domain fungsi rasional, membedakan asimtot tegak dari lubang, dan menentukan asimtot datar dari perbandingan derajat.
-
-**Batas bab:** Fungsi rasional sederhana dengan penyebut polinomial. Fungsi akar dibahas di Bab 5. Asimtot miring dan grafik lengkap fungsi rasional tidak dibahas di buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Domain fungsi rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan domain fungsi rasional dengan mengecualikan nilai penyebut nol.
@@ -4743,6 +4937,8 @@
 <details>
 <summary><strong>B. Asimtot tegak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan asimtot tegak sebagai garis x = c ketika penyebut nol dan pembilang tidak nol di c.
 - **Cakupan:** Garis x = c pada akar penyebut yang tidak dibatalkan pembilang; perilaku grafik di kiri dan kanan garis.
@@ -4759,6 +4955,8 @@
 
 <details>
 <summary><strong>C. Lubang akibat faktor persekutuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali lubang pada grafik fungsi rasional dan menentukan koordinat lubang.
@@ -4777,6 +4975,8 @@
 <details>
 <summary><strong>D. Asimtot datar dari perbandingan derajat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan asimtot datar fungsi rasional dengan membandingkan derajat pembilang dan penyebut.
 - **Cakupan:** Derajat pembilang dan penyebut; rasio koefisien utama; kasus derajat lebih kecil, sama, dan lebih besar.
@@ -4793,6 +4993,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: penyebut tanpa akar real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan domain dan range fungsi rasional yang penyebutnya selalu positif.
@@ -4813,14 +5015,12 @@
 <details>
 <summary><strong>Bab 5: Fungsi akar kuadrat dan domain radikand</strong></summary>
 
-**Fokus bab:** Fungsi akar kuadrat sebagai bentuk fungsi dengan radikand, serta syarat domain dan nilai nonnegatif akar pokok.
-
-**Capaian bab:** Pembaca dapat menentukan domain dan range fungsi akar kuadrat sederhana, menggambarkan kurva dasarnya, dan menjelaskan mengapa nilai akar pokok nonnegatif.
-
-**Batas bab:** Fungsi akar kuadrat sederhana dan kombinasi linear di dalam radikand. Akar pangkat n dan pangkat pecahan tidak dibahas di buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Domain fungsi akar kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan domain f(x) = √(g(x)) dengan menyelesaikan g(x) ≥ 0.
@@ -4839,6 +5039,8 @@
 <details>
 <summary><strong>B. Radikand kuadrat dan domain terbatas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan domain dan range f(x) = √(a − x²) yang berbentuk setengah lingkaran atas.
 - **Cakupan:** Radikand a − x²; domain interval tertutup; range akar pada domain tersebut.
@@ -4855,6 +5057,8 @@
 
 <details>
 <summary><strong>C. Akar pokok dan nilai mutlak</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa √(x²) = |x| dan menerapkannya pada fungsi akar sederhana.
@@ -4873,6 +5077,8 @@
 <details>
 <summary><strong>D. Transformasi fungsi akar dan pergeseran domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan domain fungsi akar yang digeser dan diskalakan di dalam radikand.
 - **Cakupan:** Pergeseran dan pengali pada fungsi akar; perubahan titik awal domain; pengaruh pengali negatif.
@@ -4889,6 +5095,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: radikand nol dan domain satu titik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan domain dan range ketika radikand hanya bernilai nol pada satu titik.
@@ -4909,14 +5117,12 @@
 <details>
 <summary><strong>Bab 6: Nilai mutlak dan fungsi potongan</strong></summary>
 
-**Fokus bab:** Fungsi nilai mutlak, fungsi bertahap atau potongan, dan fungsi tanda sebagai contoh fungsi yang didefinisikan dengan lebih dari satu aturan.
-
-**Capaian bab:** Pembaca dapat menuliskan fungsi nilai mutlak dan fungsi potongan dalam bentuk bertahap, mengevaluasinya pada titik batas, dan menggambarkan bentuk grafiknya.
-
-**Batas bab:** Fungsi dengan aturan bertahap dan nilai mutlak sebagai fungsi. Persamaan dan pertidaksamaan nilai mutlak dibahas di Buku 02 Bab 6 dan Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Nilai mutlak sebagai fungsi bertahap</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menuliskan f(x) = |x − 1| sebagai fungsi bertahap dan mengevaluasinya di berbagai titik.
@@ -4935,6 +5141,8 @@
 <details>
 <summary><strong>B. Fungsi potongan dengan titik batas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengevaluasi dan menggambarkan fungsi yang didefinisikan dengan dua atau lebih aturan pada interval berbeda.
 - **Cakupan:** Notasi fungsi potongan; domain tiap aturan; titik batas dengan tanda ≤, <, ≥, dan >.
@@ -4951,6 +5159,8 @@
 
 <details>
 <summary><strong>C. Grafik |f(x)| sebagai pencerminan bagian negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggambarkan grafik |f(x)| dari grafik f(x) dengan mencerminkan bagian yang berada di bawah sumbu-x.
@@ -4969,6 +5179,8 @@
 <details>
 <summary><strong>D. Fungsi tanda (signum)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menuliskan fungsi tanda dan menggunakannya untuk menyatakan tanda suatu bilangan.
 - **Cakupan:** Fungsi tanda sgn; hubungan x sgn(x) = |x|; tiga kasus tanda.
@@ -4985,6 +5197,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: aturan bertumpang tindih dan nilai yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali fungsi potongan yang ditulis dengan aturan tumpang tindih dan memperbaiki penulisannya.
@@ -5005,14 +5219,12 @@
 <details>
 <summary><strong>Bab 7: Transformasi grafik: geser, skala, dan pencerminan</strong></summary>
 
-**Fokus bab:** Transformasi grafik fungsi berupa pergeseran, pencerminan, peregangan, dan pemampatan, serta urutan penerapannya.
-
-**Capaian bab:** Pembaca dapat menulis grafik hasil transformasi dari rumus dasar, menentukan titik puncak dan titik potong setelah transformasi, dan menjelaskan urutan operasi yang benar.
-
-**Batas bab:** Transformasi pada grafik fungsi yang sudah dikenal, yaitu fungsi kuadrat, akar, dan nilai mutlak. Transformasi melalui komposisi fungsi dibahas di Bab 9.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pergeseran horizontal dan vertikal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis y = f(x − h) + k sebagai pergeseran grafik y = f(x) sejauh h ke kanan dan k ke atas.
@@ -5031,6 +5243,8 @@
 <details>
 <summary><strong>B. Pencerminan terhadap sumbu</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan grafik f(−x) dan −f(x) sebagai pencerminan grafik f terhadap sumbu-y dan sumbu-x.
 - **Cakupan:** Pencerminan terhadap sumbu-x dan sumbu-y; f(−x) dan −f(x); perubahan domain pada f(−x).
@@ -5047,6 +5261,8 @@
 
 <details>
 <summary><strong>C. Peregangan dan pemampatan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan pengaruh pengali a pada y = a f(x) dan pengali b pada y = f(bx).
@@ -5065,6 +5281,8 @@
 <details>
 <summary><strong>D. Urutan transformasi dalam satu rumus</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan beberapa transformasi dalam urutan yang benar pada satu rumus.
 - **Cakupan:** Urutan transformasi pada rumus y = a·f(b(x − h)) + k; pengaruh urutan operasi.
@@ -5081,6 +5299,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi ganjil dan transformasi yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus ketika pencerminan terhadap sumbu-x dan sumbu-y menghasilkan grafik yang sama.
@@ -5101,14 +5321,12 @@
 <details>
 <summary><strong>Bab 8: Operasi aritmetika pada fungsi</strong></summary>
 
-**Fokus bab:** Penjumlahan, selisih, hasil kali, dan hasil bagi dua fungsi, termasuk penentuan domain hasil operasi.
-
-**Capaian bab:** Pembaca dapat menyusun rumus (f + g)(x), (f − g)(x), (fg)(x), dan (f/g)(x), serta menentukan domain hasil operasi dengan benar.
-
-**Batas bab:** Operasi aljabar pada pasangan fungsi. Komposisi fungsi dibahas di Bab 9; sifat invers di Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Jumlah dan selisih fungsi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun (f + g)(x) dan (f − g)(x) dari rumus dua fungsi dan mengevaluasinya.
@@ -5127,6 +5345,8 @@
 <details>
 <summary><strong>B. Hasil kali fungsi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun (fg)(x) dan menjabarkannya sebagai polinomial bila kedua fungsi polinomial.
 - **Cakupan:** Hasil kali fungsi; penjabaran dengan sifat distributif; domain sebagai irisan.
@@ -5143,6 +5363,8 @@
 
 <details>
 <summary><strong>C. Hasil bagi fungsi dan pembatalan faktor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun (f/g)(x) dan menentukan domainnya, termasuk nilai yang dibatalkan dari rumus sederhana.
@@ -5161,6 +5383,8 @@
 <details>
 <summary><strong>D. Domain gabungan dari dua syarat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan domain f + g ketika f dan g memiliki syarat domain berbeda.
 - **Cakupan:** Domain gabungan dari radikand dan penyebut; irisan syarat; notasi interval.
@@ -5177,6 +5401,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hasil operasi yang lebih sempit dari yang tampak</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa (f/g)(x) mungkin memiliki domain yang lebih sempit daripada bentuk sederhananya.
@@ -5197,14 +5423,12 @@
 <details>
 <summary><strong>Bab 9: Komposisi fungsi</strong></summary>
 
-**Fokus bab:** Komposisi fungsi sebagai penerapan satu fungsi pada keluaran fungsi lain, termasuk urutan, domain, dan penguraian fungsi majemuk.
-
-**Capaian bab:** Pembaca dapat menghitung dan menuliskan komposisi f∘g, menentukan domainnya, dan menguraikan fungsi majemuk menjadi komposisi dua fungsi sederhana.
-
-**Batas bab:** Komposisi dua fungsi dan penguraian fungsi majemuk. Invers fungsi dibahas di Bab 11 hingga Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Notasi dan rumus komposisi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis (f∘g)(x) = f(g(x)) dan menghitung rumusnya untuk fungsi polinomial sederhana.
@@ -5223,6 +5447,8 @@
 <details>
 <summary><strong>B. Evaluasi komposisi pada bilangan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengevaluasi (f∘g)(a) dan (g∘f)(a) dengan urutan yang benar.
 - **Cakupan:** Evaluasi berantai pada bilangan; perbedaan (f∘g)(a) dan (g∘f)(a).
@@ -5239,6 +5465,8 @@
 
 <details>
 <summary><strong>C. Domain komposisi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan domain f∘g dengan syarat bahwa g(x) harus berada di domain f.
@@ -5257,6 +5485,8 @@
 <details>
 <summary><strong>D. Menguraikan fungsi majemuk menjadi komposisi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menguraikan h(x) menjadi f(g(x)) dengan f dan g yang lebih sederhana.
 - **Cakupan:** Penguraian fungsi majemuk menjadi f∘g; bagian dalam dan bagian luar rumus.
@@ -5273,6 +5503,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi identitas dan komposisi yang kembali ke asal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan komposisi dengan fungsi identitas dan memahami peran elemen netral.
@@ -5293,14 +5525,12 @@
 <details>
 <summary><strong>Bab 10: Injektivitas dan uji garis mendatar</strong></summary>
 
-**Fokus bab:** Sifat injektif sebagai syarat agar setiap nilai keluaran berasal dari tepat satu masukan, serta uji injektivitas secara aljabar dan grafik.
-
-**Capaian bab:** Pembaca dapat membuktikan injektivitas dengan argumen aljabar, menerapkan uji garis mendatar, dan memperoleh fungsi injektif dengan membatasi domain.
-
-**Batas bab:** Injektivitas dan uji garis mendatar. Pembentukan invers dibahas di Bab 11 dan Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi fungsi injektif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa f injektif jika f(a) = f(b) hanya mungkin untuk a = b.
@@ -5319,6 +5549,8 @@
 <details>
 <summary><strong>B. Uji garis mendatar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan uji garis mendatar untuk menilai injektivitas dari grafik.
 - **Cakupan:** Uji garis mendatar; hubungan grafik dengan injektivitas; garis y = c.
@@ -5335,6 +5567,8 @@
 
 <details>
 <summary><strong>C. Membatasi domain agar injektif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memilih domain bagian sehingga fungsi kuadrat menjadi injektif.
@@ -5353,6 +5587,8 @@
 <details>
 <summary><strong>D. Fungsi pangkat ganjil dan monotonisitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa f(x) = x³ injektif pada ℝ dengan argumen aljabar.
 - **Cakupan:** Fungsi pangkat ganjil; faktorisasi a³ − b³; monotonisitas ketat.
@@ -5369,6 +5605,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi konstan dan domain satu titik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan injektivitas fungsi konstan dan fungsi dengan domain satu titik.
@@ -5389,14 +5627,12 @@
 <details>
 <summary><strong>Bab 11: Definisi dan syarat invers</strong></summary>
 
-**Fokus bab:** Invers fungsi sebagai pembalik pemetaan, syarat keberadaannya, dan pemeriksaannya melalui komposisi.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu fungsi memiliki invers pada domain yang diberikan, menyebut domain dan range inversnya, dan memverifikasi pasangan invers dengan komposisi.
-
-**Batas bab:** Definisi invers, syarat bijektivitas, dan pemeriksaan komposisi. Mencari rumus invers dibahas di Bab 12; pembatasan domain dibahas di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Invers sebagai pembalik pemetaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan invers f⁻¹ sebagai pemetaan yang mengembalikan setiap keluaran f ke masukannya semula.
@@ -5415,6 +5651,8 @@
 <details>
 <summary><strong>B. Syarat keberadaan invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan syarat yang harus dipenuhi fungsi agar memiliki invers pada domain dan kodomain yang diberikan.
 - **Cakupan:** Syarat invers: bijektivitas; surjektivitas terhadap kodomain; pengaruh pemilihan kodomain.
@@ -5431,6 +5669,8 @@
 
 <details>
 <summary><strong>C. Verifikasi invers dengan komposisi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa dua fungsi merupakan invers satu sama lain dengan menghitung kedua komposisi.
@@ -5449,6 +5689,8 @@
 <details>
 <summary><strong>D. Domain dan range invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan domain dan range f⁻¹ dari domain dan range f.
 - **Cakupan:** Domain dan range invers; hubungan dom f⁻¹ dengan ran f.
@@ -5465,6 +5707,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: fungsi yang tidak memiliki invers pada domain penuh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa fungsi tertentu tidak memiliki invers pada domain penuh dan menemukan cara memperbaikinya.
@@ -5485,14 +5729,12 @@
 <details>
 <summary><strong>Bab 12: Mencari rumus invers</strong></summary>
 
-**Fokus bab:** Prosedur aljabar untuk menyelesaikan y = f(x) terhadap x, termasuk fungsi linear, pangkat, akar, dan pecahan.
-
-**Capaian bab:** Pembaca dapat menurunkan rumus f⁻¹ dengan prosedur tertulis, menuliskan domain inversnya, dan memeriksa hasil dengan komposisi.
-
-**Batas bab:** Penurunan rumus invers untuk fungsi linear, pangkat, akar, dan pecahan sederhana. Syarat keberadaan invers dibahas di Bab 11 dan pemilihan domain di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Prosedur tiga langkah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan prosedur tiga langkah: tulis y = f(x), tukar x dan y, lalu selesaikan untuk y.
@@ -5511,6 +5753,8 @@
 <details>
 <summary><strong>B. Invers fungsi linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan invers fungsi linear dengan koefisien pecahan atau negatif.
 - **Cakupan:** Invers fungsi linear dengan koefisien pecahan dan koefisien negatif.
@@ -5527,6 +5771,8 @@
 
 <details>
 <summary><strong>C. Invers fungsi pangkat dan akar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan invers f(x) = x³ + k dan f(x) = √(x + k) dengan domain yang dinyatakan benar.
@@ -5545,6 +5791,8 @@
 <details>
 <summary><strong>D. Invers fungsi pecahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan invers fungsi pecahan linear per linear dan menentukan domain inversnya.
 - **Cakupan:** Invers fungsi pecahan linear per linear; determinan; domain invers.
@@ -5561,6 +5809,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: rumus invers yang tampak ada tetapi tidak sah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa menyelesaikan y = f(x) tidak selalu menghasilkan satu rumus invers.
@@ -5581,14 +5831,12 @@
 <details>
 <summary><strong>Bab 13: Pembatasan domain untuk invers</strong></summary>
 
-**Fokus bab:** Pemilihan subhimpunan domain agar fungsi bijektif dan memiliki invers, termasuk pemilihan cabang untuk fungsi kuadrat dan rasional.
-
-**Capaian bab:** Pembaca dapat memilih domain yang sah untuk fungsi tidak injektif, menurunkan invers pada domain tersebut, dan menyebut domain serta range inversnya.
-
-**Batas bab:** Pembatasan domain agar fungsi injektif dan pemilihan cabang invers. Penurunan rumus dasar invers dibahas di Bab 12; grafik invers di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Memilih domain monoton</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memilih domain yang membuat fungsi monoton ketat sehingga invers ada.
@@ -5607,6 +5855,8 @@
 <details>
 <summary><strong>B. Fungsi kuadrat dalam bentuk puncak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan invers fungsi kuadrat pada sisi puncak yang dipilih.
 - **Cakupan:** Bentuk puncak a(x − h)² + k; pemilihan sisi; invers berbentuk akar.
@@ -5623,6 +5873,8 @@
 
 <details>
 <summary><strong>C. Fungsi pecahan dengan penyebut kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membatasi fungsi pecahan dengan penyebut kuadrat agar memiliki invers.
@@ -5641,6 +5893,8 @@
 <details>
 <summary><strong>D. Memilih cabang invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memilih cabang invers untuk fungsi pangkat genap dan menulis rumus untuk setiap cabang.
 - **Cakupan:** Cabang invers x² pada x ≥ 0 dan x ≤ 0; pemilihan tanda akar.
@@ -5657,6 +5911,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: domain yang tidak memuat seluruh range</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa apakah domain pilihan memuat semua nilai yang dibutuhkan untuk invers.
@@ -5677,14 +5933,12 @@
 <details>
 <summary><strong>Bab 14: Grafik fungsi dan inversnya</strong></summary>
 
-**Fokus bab:** Hubungan grafik f dan f⁻¹ melalui pencerminan terhadap garis y = x, termasuk titik potong dan uji grafik.
-
-**Capaian bab:** Pembaca dapat menggambarkan grafik f⁻¹ dari grafik f, menentukan titik potong f dengan f⁻¹, dan memeriksa apakah grafik hasil pencerminan merupakan fungsi.
-
-**Batas bab:** Grafik f dan f⁻¹ pada bidang koordinat dengan fungsi yang sudah diketahui rumusnya. Rumus invers dibahas di Bab 12 dan pemilihan domain di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pencerminan terhadap garis y = x</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggambarkan grafik f⁻¹ sebagai pencerminan grafik f terhadap garis y = x.
@@ -5703,6 +5957,8 @@
 <details>
 <summary><strong>B. Pertukaran koordinat pada tabel nilai</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuat tabel nilai f⁻¹ dari tabel nilai f dengan menukar kolom masukan dan keluaran.
 - **Cakupan:** Tabel nilai f dan f⁻¹; pertukaran kolom; pengurutan ulang baris.
@@ -5719,6 +5975,8 @@
 
 <details>
 <summary><strong>C. Titik potong f dan f⁻¹</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan titik potong grafik f dan f⁻¹ dan membedakan titik potong pada garis y = x dari pasangan titik simetris.
@@ -5737,6 +5995,8 @@
 <details>
 <summary><strong>D. Domain dan range pada grafik invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membaca domain dan range f⁻¹ dari grafik f, sesuai dengan sumbu-x dan sumbu-y yang ditukar.
 - **Cakupan:** Domain dan range f⁻¹ dari grafik f; proyeksi grafik pada sumbu.
@@ -5753,6 +6013,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: grafik hasil pencerminan yang bukan fungsi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggunakan uji garis vertikal pada grafik f⁻¹ untuk menentukan apakah f⁻¹ adalah fungsi.
@@ -5773,14 +6035,12 @@
 <details>
 <summary><strong>Bab 15: Model fungsi dan studi kasus</strong></summary>
 
-**Fokus bab:** Penerapan fungsi, komposisi, dan invers pada model biaya, luas, pertumbuhan rata-rata, dan gerak, termasuk pemilihan domain praktis.
-
-**Capaian bab:** Pembaca dapat menyusun model fungsi dari situasi nyata, menentukan domain praktis, menurunkan invers jika dibutuhkan, dan memeriksa hasilnya dengan satuan dan nilai uji.
-
-**Batas bab:** Model sederhana dengan satu variabel dan satu fungsi utama. Sistem persamaan dan model dengan lebih dari satu peubah tidak dibahas di buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Model biaya linear dan inversnya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun fungsi biaya linear dari data lalu menentukan jumlah unit dari biaya yang diketahui.
@@ -5799,6 +6059,8 @@
 <details>
 <summary><strong>B. Model luas dan invers akar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun model luas persegi, menurunkan sisi dari luas, dan menentukan domainnya.
 - **Cakupan:** Model luas persegi; invers akar; domain nonnegatif; konsistensi satuan.
@@ -5815,6 +6077,8 @@
 
 <details>
 <summary><strong>C. Model rata-rata biaya dan asimtot datar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun fungsi biaya rata-rata dan menjelaskan perilakunya ketika jumlah unit membesar.
@@ -5833,6 +6097,8 @@
 <details>
 <summary><strong>D. Model jarak dan waktu dengan invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun fungsi jarak terhadap waktu dan menentukan waktu tempuh dari jarak yang diketahui.
 - **Cakupan:** Model jarak dan waktu dengan kecepatan tetap; invers waktu; konversi satuan.
@@ -5850,6 +6116,8 @@
 <details>
 <summary><strong>E. Kasus batas: domain praktis dan pemilihan cabang pada model</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan domain praktis sebuah model dan memilih cabang invers yang sesuai dengan konteks.
 - **Cakupan:** Model lemparan dengan fungsi kuadrat; domain praktis; dua cabang waktu.
@@ -5866,44 +6134,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 05: Sistem Persamaan: Eliminasi, Substitusi, dan Struktur Solusi</strong></summary>
-
-**Fokus:** Sistem persamaan linear dua dan tiga variabel: substitusi, eliminasi, matriks augmentasi, eliminasi Gauss, klasifikasi solusi, sistem homogen, sistem berparameter, sistem tidak linear sederhana, dan pemodelan.
-
-**Level:** Menengah
-
-**Posisi dalam seri:** Buku kelima cabang Aljabar. Buku ini bergantung pada Buku 01 (ekspresi, substitusi, dan suku sejenis) serta Buku 02 (kesetaraan, himpunan solusi, dan persamaan linear serta kuadrat). Buku ini menjadi prasyarat langsung bagi Buku 06 (matriks dan determinan) dan Buku 07 (ruang vektor dan transformasi linear). Buku 04 merujuk ke buku ini untuk sistem dengan beberapa variabel.
-
-**Prasyarat:** Substitusi dan penyederhanaan ekspresi dari Buku 01 (terutama Bab 4 dan Bab 6); prinsip kesetaraan, himpunan solusi, dan persamaan linear dari Buku 02 (terutama Bab 1, Bab 2, dan Bab 3); pemfaktoran kuadrat dari Buku 02 Bab 7 untuk Bab 13; serta fungsi linear, domain fungsi rasional, dan model biaya linear dari Buku 04 (Bab 3 Subbab A, Bab 4 Subbab A, dan Bab 15 Subbab A) yang dipakai kembali pada Bab 1, Bab 4, Bab 13, dan Bab 15.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 11 merupakan jalur inti. Bab 12 sampai Bab 15 merupakan pengayaan terarah: sistem berparameter, sistem tidak linear sederhana, pemodelan, dan studi kasus. Subbab E pada setiap bab berisi kasus batas yang berfungsi sebagai pengayaan.
-
-**Tujuan buku:** Membangun kemampuan menyelesaikan sistem persamaan dengan substitusi dan eliminasi, lalu membaca struktur solusinya sebagai unik, tak hingga, atau tidak ada.
-
-**Cakupan:** Sistem dua dan tiga persamaan linear dan makna geometrisnya; substitusi; eliminasi; kombinasi linear dan operasi baris; matriks augmentasi; bentuk eselon baris dan RREF; eliminasi Gauss dan Gauss-Jordan; konsistensi dan klasifikasi solusi; sistem homogen; sistem berparameter; sistem tidak linear sederhana; pemodelan dan pemeriksaan solusi.
-
-**Batas cakupan:** Tidak membahas operasi matriks umum, invers matriks, dan determinan (Buku 06); ruang vektor, basis, dan dimensi secara formal (Buku 07); sistem linear dengan banyak variabel secara umum; metode numerik iteratif; serta sistem persamaan tidak linear umum.
-
-**Hasil belajar:** Menyelesaikan sistem dua dan tiga variabel dengan substitusi dan eliminasi; menyusun matriks augmentasi dan melakukan eliminasi Gauss serta Gauss-Jordan; mengklasifikasikan solusi sebagai unik, tak hingga, atau tidak ada; menafsirkan solusi dalam konteks model.
-
-**Pola evaluasi:** Tulis sistem dan pilih metode sebelum menghitung, periksa setiap solusi pada semua persamaan, dan nyatakan jenis solusi sebelum menafsirkan hasil.
+## Sistem Persamaan: Eliminasi, Substitusi, dan Struktur Solusi
 
 <details>
 <summary><strong>Bab 1: Sistem dua persamaan dan makna geometris</strong></summary>
 
-**Fokus bab:** Sistem dua persamaan linear dua variabel sebagai himpunan syarat yang harus dipenuhi bersama, dengan makna geometris berupa dua garis pada bidang.
-
-**Capaian bab:** Pembaca dapat menyatakan himpunan solusi sistem sebagai irisan, mengenali tiga kemungkinan posisi dua garis, dan menguji apakah sebuah pasangan terurut merupakan solusi.
-
-**Batas bab:** Sistem dua persamaan linear dua variabel dan makna geometrisnya. Sistem tiga variabel dibahas di Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sistem dua persamaan dan himpunan solusinya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan solusi sistem dua persamaan linear dengan menemukan pasangan yang memenuhi kedua persamaan sekaligus.
@@ -5922,6 +6165,8 @@
 <details>
 <summary><strong>B. Makna geometris: tiga kemungkinan posisi dua garis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan apakah dua garis berpotongan di satu titik, sejajar tanpa titik temu, atau berimpit.
 - **Cakupan:** Persamaan linear dua variabel sebagai garis pada bidang koordinat, dan posisi relatif dua garis.
@@ -5938,6 +6183,8 @@
 
 <details>
 <summary><strong>C. Menguji pasangan terurut sebagai solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa apakah pasangan (a, b) memenuhi kedua persamaan sistem.
@@ -5956,6 +6203,8 @@
 <details>
 <summary><strong>D. Notasi sistem dan urutan variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menulis sistem dua persamaan dengan notasi yang konsisten dan urutan variabel yang tetap.
 - **Cakupan:** Notasi kurung kurawal, urutan variabel x lalu y, dan penulisan koefisien nol pada persamaan yang tidak memuat variabel.
@@ -5972,6 +6221,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: sistem tanpa solusi dan tak hingga solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali sistem yang tidak memiliki solusi dan sistem yang memiliki tak hingga solusi.
@@ -5992,14 +6243,12 @@
 <details>
 <summary><strong>Bab 2: Substitusi</strong></summary>
 
-**Fokus bab:** Metode substitusi untuk menyelesaikan sistem dua persamaan linear dengan mengganti satu variabel menggunakan persamaan lain.
-
-**Capaian bab:** Pembaca dapat memilih variabel yang mudah diisolasi, menyelesaikan sistem dengan substitusi, dan mendeteksi kontradiksi atau ketergantungan dari hasil substitusi.
-
-**Batas bab:** Metode substitusi untuk sistem linear dua variabel dan tiga variabel sederhana. Eliminasi dibahas di Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Substitusi dari persamaan yang sudah terisolasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem ketika salah satu persamaan sudah memuat variabel yang terisolasi.
@@ -6018,6 +6267,8 @@
 <details>
 <summary><strong>B. Memilih variabel yang mudah diisolasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan dua pilihan variabel yang akan diisolasi dan memilih yang menghasilkan perhitungan paling sederhana.
 - **Cakupan:** Pilihan variabel dengan koefisien ±1 menghindari pecahan; kadang pecahan tetap tidak dapat dihindari.
@@ -6034,6 +6285,8 @@
 
 <details>
 <summary><strong>C. Substitusi dengan tanda kurung dan variabel pada kedua ruas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem ketika substitusi menghasilkan persamaan dengan tanda kurung.
@@ -6052,6 +6305,8 @@
 <details>
 <summary><strong>D. Mendeteksi tidak ada solusi atau tak hingga solusi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali kontradiksi atau ketergantungan yang muncul setelah substitusi.
 - **Cakupan:** Hasil substitusi yang menjadi pernyataan salah seperti −2 = 3, atau pernyataan benar seperti 0 = 0.
@@ -6068,6 +6323,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: koefisien variabel terisolasi nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan solusi ketika variabel yang diisolasi berkoefisien nol atau tidak muncul.
@@ -6088,14 +6345,12 @@
 <details>
 <summary><strong>Bab 3: Eliminasi</strong></summary>
 
-**Fokus bab:** Metode eliminasi untuk menyelesaikan sistem dua persamaan linear dengan menghilangkan satu variabel melalui penjumlahan atau pengurangan persamaan.
-
-**Capaian bab:** Pembaca dapat menyamakan koefisien dengan pengali yang tepat, menghilangkan variabel, menyelesaikan sistem dua variabel, dan mengenali kasus tanpa atau tak hingga solusi dari hasil eliminasi.
-
-**Batas bab:** Eliminasi pada sistem linear dua variabel dan kasus pengali yang menghasilkan pecahan. Eliminasi pada sistem tiga variabel dibahas di Bab 4 dan Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Eliminasi dengan penjumlahan langsung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghilangkan satu variabel dengan menjumlahkan dua persamaan ketika koefisiennya berlawanan.
@@ -6114,6 +6369,8 @@
 <details>
 <summary><strong>B. Menyamakan koefisien dengan pengali</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengalikan persamaan dengan konstanta yang tepat sebelum eliminasi.
 - **Cakupan:** Pengali untuk menyamakan koefisien variabel dan pengurangan kedua persamaan yang sudah disejajarkan.
@@ -6130,6 +6387,8 @@
 
 <details>
 <summary><strong>C. Eliminasi dengan pengurangan dan tanda negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memilih pengurangan atau penjumlahan dengan memperhatikan tanda koefisien.
@@ -6148,6 +6407,8 @@
 <details>
 <summary><strong>D. Eliminasi dengan koefisien pecahan atau desimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengubah persamaan berpecahan atau berdesimal menjadi bentuk bilangan bulat sebelum eliminasi.
 - **Cakupan:** Pengalian dengan penyebut persekutuan atau pangkat sepuluh untuk menghapus pecahan atau desimal.
@@ -6164,6 +6425,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: eliminasi menghasilkan kontradiksi atau identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca hasil eliminasi yang menghasilkan 0 = c atau 0 = 0 sebagai tanda jenis solusi.
@@ -6184,14 +6447,12 @@
 <details>
 <summary><strong>Bab 4: Sistem tiga variabel</strong></summary>
 
-**Fokus bab:** Sistem tiga persamaan linear dengan tiga variabel, diselesaikan dengan reduksi bertahap menjadi sistem dua variabel lalu substitusi balik.
-
-**Capaian bab:** Pembaca dapat mereduksi sistem tiga variabel menjadi sistem dua variabel, menentukan solusi unik, dan mengenali kasus tak hingga solusi dari variabel yang tidak terbatas.
-
-**Batas bab:** Sistem tiga persamaan linear dengan tiga variabel dan reduksi bertahap dengan eliminasi serta substitusi. Bentuk matriks dan eliminasi Gauss dibahas di Bab 6 sampai Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sistem tiga persamaan dan makna geometrisnya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menuliskan sistem tiga persamaan linear dan menjelaskan bahwa setiap persamaan mewakili bidang dalam ruang tiga dimensi.
@@ -6210,6 +6471,8 @@
 <details>
 <summary><strong>B. Reduksi menjadi sistem dua variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghilangkan satu variabel dari dua pasang persamaan sehingga diperoleh sistem dua variabel.
 - **Cakupan:** Eliminasi satu variabel dari pasangan persamaan yang berbeda, lalu pengulangan untuk memperoleh sistem dua variabel.
@@ -6226,6 +6489,8 @@
 
 <details>
 <summary><strong>C. Substitusi balik untuk variabel terakhir</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung variabel yang tersisa setelah sistem dua variabel diselesaikan.
@@ -6244,6 +6509,8 @@
 <details>
 <summary><strong>D. Ketergantungan dan tak hingga solusi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali sistem tiga variabel yang memiliki banyak solusi karena salah satu persamaan bergantung pada yang lain.
 - **Cakupan:** Persamaan yang identik atau kelipatan persamaan lain menyebabkan variabel bebas dan solusi tak hingga.
@@ -6260,6 +6527,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: variabel yang tidak muncul pada persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan solusi sistem tiga variabel yang salah satu persamaannya hanya memuat dua variabel.
@@ -6280,14 +6549,12 @@
 <details>
 <summary><strong>Bab 5: Kombinasi linear dan operasi baris</strong></summary>
 
-**Fokus bab:** Kombinasi linear persamaan dan operasi baris elementer sebagai dasar sistematis untuk menurunkan sistem tanpa mengubah himpunan solusinya.
-
-**Capaian bab:** Pembaca dapat menerapkan operasi baris elementer, menjelaskan mengapa operasi itu mempertahankan solusi, dan memilih urutan operasi yang menurunkan sistem.
-
-**Batas bab:** Kombinasi linear dan tiga operasi baris elementer untuk sistem linear. Penulisan dalam matriks augmentasi dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kombinasi linear dua persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membentuk persamaan baru sebagai kombinasi linear dua persamaan dalam sistem.
@@ -6306,6 +6573,8 @@
 <details>
 <summary><strong>B. Tiga operasi baris elementer</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyebut dan menerapkan tiga operasi baris elementer pada sistem linear.
 - **Cakupan:** Pertukaran dua baris, perkalian baris dengan konstanta tak nol, dan penambahan kelipatan satu baris ke baris lain.
@@ -6322,6 +6591,8 @@
 
 <details>
 <summary><strong>C. Mengapa operasi baris mempertahankan solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa setiap operasi baris elementer menghasilkan sistem yang setara.
@@ -6340,6 +6611,8 @@
 <details>
 <summary><strong>D. Menurunkan sistem dengan urutan operasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memilih urutan operasi baris agar koefisien di bawah pivot menjadi nol.
 - **Cakupan:** Pertukaran baris bila pivot nol, lalu penambahan kelipatan baris pertama untuk membuat nol di bawahnya.
@@ -6356,6 +6629,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: operasi yang menghasilkan baris nol atau kontradiksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca baris yang menjadi nol sepenuhnya dan baris yang menjadi kontradiksi setelah operasi.
@@ -6376,14 +6651,12 @@
 <details>
 <summary><strong>Bab 6: Matriks augmentasi</strong></summary>
 
-**Fokus bab:** Penulisan sistem linear sebagai matriks augmentasi dan pembacaan kembali hasil operasi baris sebagai sistem persamaan.
-
-**Capaian bab:** Pembaca dapat menulis matriks augmentasi dari sistem, mengatur kolom variabel, menerjemahkan operasi persamaan menjadi operasi baris, dan membaca kembali solusi dari matriks.
-
-**Batas bab:** Penulisan dan pembacaan matriks augmentasi untuk sistem linear. Operasi matriks umum seperti perkalian, invers, dan determinan dibahas di Buku 06.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menulis sistem sebagai matriks augmentasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis matriks augmentasi dari sistem dua atau tiga persamaan tanpa kehilangan koefisien.
@@ -6402,6 +6675,8 @@
 <details>
 <summary><strong>B. Urutan kolom variabel dan kolom konstanta</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun kolom matriks sehingga setiap kolom mewakili satu variabel dalam urutan yang tetap.
 - **Cakupan:** Urutan kolom, kolom nol untuk variabel yang hilang, dan penanganan persamaan yang tidak lengkap.
@@ -6418,6 +6693,8 @@
 
 <details>
 <summary><strong>C. Hubungan operasi baris dan operasi persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerjemahkan penjumlahan dan pengalian persamaan menjadi operasi baris pada matriks augmentasi.
@@ -6436,6 +6713,8 @@
 <details>
 <summary><strong>D. Membaca kembali matriks menjadi sistem</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerjemahkan matriks augmentasi kembali menjadi sistem persamaan dan menyebut nilai variabelnya.
 - **Cakupan:** Pembacaan baris sebagai persamaan, kolom sebagai variabel, dan kolom terakhir sebagai konstanta.
@@ -6452,6 +6731,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: lebih banyak persamaan daripada variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis matriks augmentasi untuk sistem dengan lebih banyak persamaan daripada variabel dan mengenali ketidakkonsistenan.
@@ -6472,14 +6753,12 @@
 <details>
 <summary><strong>Bab 7: Bentuk eselon baris dan pivot</strong></summary>
 
-**Fokus bab:** Bentuk eselon baris, kolom pivot, dan variabel bebas sebagai hasil reduksi matriks augmentasi.
-
-**Capaian bab:** Pembaca dapat mengenali bentuk eselon baris, menentukan kolom pivot dan variabel bebas, memilih pivot dengan pertukaran baris, dan menormalisasi pivot.
-
-**Batas bab:** Bentuk eselon baris untuk matriks augmentasi sistem linear. Bentuk tereduksi dibahas di Bab 9 dan prosedur eliminasi Gauss di Bab 8. Klasifikasi solusi secara lengkap dibahas di Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi bentuk eselon baris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali apakah sebuah matriks berada dalam bentuk eselon baris.
@@ -6498,6 +6777,8 @@
 <details>
 <summary><strong>B. Kolom pivot dan variabel bebas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan kolom pivot dan variabel bebas dari bentuk eselon baris.
 - **Cakupan:** Identifikasi kolom pivot dan kolom tanpa pivot pada bentuk eselon, serta penetapan status terikat atau bebas setiap variabel.
@@ -6514,6 +6795,8 @@
 
 <details>
 <summary><strong>C. Pemilihan pivot dan pertukaran baris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memilih pivot tak nol dengan menukar baris jika entri pivot bernilai nol.
@@ -6532,6 +6815,8 @@
 <details>
 <summary><strong>D. Membaca jenis solusi dari bentuk eselon</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan jenis solusi sistem dari pivot dan baris kontradiksi pada bentuk eselon.
 - **Cakupan:** Solusi unik, tak hingga, dan tanpa solusi berdasarkan pivot dan baris kontradiksi.
@@ -6548,6 +6833,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pivot bukan satu dan normalisasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menormalisasi baris agar pivot bernilai satu tanpa mengubah himpunan solusi.
@@ -6568,14 +6855,12 @@
 <details>
 <summary><strong>Bab 8: Eliminasi Gauss</strong></summary>
 
-**Fokus bab:** Prosedur eliminasi Gauss dari matriks augmentasi menjadi bentuk eselon baris, dilanjutkan dengan substitusi balik.
-
-**Capaian bab:** Pembaca dapat menjalankan eliminasi maju secara sistematis, menangani pivot nol, membaca jenis solusi dari bentuk eselon, dan menyelesaikan sistem dengan substitusi balik.
-
-**Batas bab:** Eliminasi Gauss untuk sistem linear dengan hingga tiga variabel dalam contoh utama. Pembulatan numerik dan strategi pivot untuk ketelitian komputasi tidak dibahas. Klasifikasi solusi secara lengkap dibahas di Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Prosedur maju: membuat nol di bawah pivot</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjalankan eliminasi maju untuk memperoleh bentuk eselon pada sistem tiga variabel.
@@ -6594,6 +6879,8 @@
 <details>
 <summary><strong>B. Substitusi balik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan variabel dari bawah ke atas setelah matriks berbentuk eselon.
 - **Cakupan:** Pembacaan baris terakhir, substitusi ke baris di atasnya, dan penyelesaian berurutan.
@@ -6610,6 +6897,8 @@
 
 <details>
 <summary><strong>C. Pivot nol dan pertukaran baris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan pertukaran baris untuk memperoleh pivot tak nol sebelum melanjutkan eliminasi.
@@ -6628,6 +6917,8 @@
 <details>
 <summary><strong>D. Membaca jenis solusi setelah eliminasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan jenis solusi dari hasil eliminasi Gauss sebelum substitusi balik.
 - **Cakupan:** Hubungan pivot, kolom bebas, dan baris kontradiksi setelah eliminasi Gauss.
@@ -6644,6 +6935,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kolom tanpa pivot setelah eliminasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan perpindahan pencarian pivot ketika sebuah kolom tidak memiliki pivot.
@@ -6664,14 +6957,12 @@
 <details>
 <summary><strong>Bab 9: Gauss-Jordan dan RREF</strong></summary>
 
-**Fokus bab:** Eliminasi Gauss-Jordan dan bentuk eselon baris tereduksi (RREF) untuk membaca solusi langsung dari matriks.
-
-**Capaian bab:** Pembaca dapat mengubah bentuk eselon menjadi RREF, membaca solusi umum dari RREF, dan menjelaskan keunikan RREF untuk sebuah matriks.
-
-**Batas bab:** Gauss-Jordan dan RREF untuk sistem linear dengan koefisien real. Penggunaan RREF untuk menghitung invers matriks dibahas di Buku 06.
+**Catatan:**
 
 <details>
 <summary><strong>A. Eliminasi ke atas untuk membuat nol di atas pivot</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjalankan eliminasi Gauss-Jordan dengan membuat nol di atas dan di bawah setiap pivot.
@@ -6690,6 +6981,8 @@
 <details>
 <summary><strong>B. Bentuk RREF</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali bentuk eselon baris tereduksi (RREF) dan membedakannya dari bentuk eselon biasa.
 - **Cakupan:** Syarat pivot satu, nol di atas dan di bawah pivot, serta baris nol di bagian bawah.
@@ -6706,6 +6999,8 @@
 
 <details>
 <summary><strong>C. Membaca solusi dari RREF</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menuliskan solusi umum dari RREF dengan variabel bebas sebagai parameter.
@@ -6724,6 +7019,8 @@
 <details>
 <summary><strong>D. Keunikan RREF</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa setiap matriks memiliki tepat satu RREF, sehingga klasifikasi solusi tidak bergantung pada urutan operasi.
 - **Cakupan:** Keunikan RREF dan konsekuensinya bagi klasifikasi solusi sistem linear.
@@ -6740,6 +7037,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: RREF tidak konsisten dan matriks nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca RREF yang memuat baris kontradiksi dan RREF dari matriks yang seluruh elemennya nol.
@@ -6760,14 +7059,12 @@
 <details>
 <summary><strong>Bab 10: Konsistensi dan klasifikasi solusi</strong></summary>
 
-**Fokus bab:** Klasifikasi solusi sistem linear sebagai unik, tak hingga, atau tidak ada, berdasarkan rank matriks koefisien dan matriks augmentasi.
-
-**Capaian bab:** Pembaca dapat menghitung rank dari bentuk eselon, menerapkan kriteria konsistensi, dan menentukan jenis solusi tanpa menyelesaikan seluruh sistem.
-
-**Batas bab:** Klasifikasi solusi untuk sistem linear dengan koefisien real. Rank dipakai sebagai jumlah pivot; generalisasi rank dibahas di Buku 06 dan dimensi di Buku 07.
+**Catatan:**
 
 <details>
 <summary><strong>A. Tiga kelas solusi: unik, tak hingga, dan tidak ada</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan tiga kelas solusi sistem linear dan menjelaskan ciri masing-masing.
@@ -6786,6 +7083,8 @@
 <details>
 <summary><strong>B. Klasifikasi solusi dengan jumlah pivot</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai jumlah pivot untuk menentukan kelas solusi sistem; definisi rank umum dibahas di Buku 06 Bab 9 A.
 - **Cakupan:** Rank matriks koefisien dan rank matriks augmentasi, serta hubungannya dengan pivot.
@@ -6802,6 +7101,8 @@
 
 <details>
 <summary><strong>C. Kriteria konsistensi dan jumlah solusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan jenis solusi dengan membandingkan rank dan jumlah variabel, tanpa menulis solusi lengkap.
@@ -6820,6 +7121,8 @@
 <details>
 <summary><strong>D. Uji konsistensi sebelum menghitung solusi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa konsistensi sistem sebelum menghitung nilai variabel.
 - **Cakupan:** Uji konsistensi melalui baris kontradiksi pada bentuk eselon dan perbandingan rank.
@@ -6836,6 +7139,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: persamaan berlebih yang tetap konsisten</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali sistem dengan persamaan berlebih yang tetap konsisten dan memiliki solusi unik.
@@ -6856,14 +7161,12 @@
 <details>
 <summary><strong>Bab 11: Sistem homogen</strong></summary>
 
-**Fokus bab:** Sistem linear homogen Ax = 0, solusi trivial, dan hubungan solusinya dengan sistem tak homogen.
-
-**Capaian bab:** Pembaca dapat menentukan solusi trivial dan non-trivial, menulis solusi umum sistem homogen dengan parameter, dan menjelaskan struktur solusi sistem tak homogen.
-
-**Batas bab:** Sistem homogen dengan koefisien real dan solusi dinyatakan dengan parameter. Konsep ruang null, basis, dan dimensi dibahas di Buku 07.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sistem homogen dan solusi trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali sistem homogen dan menyebut solusi trivialnya.
@@ -6882,6 +7185,8 @@
 <details>
 <summary><strong>B. Syarat solusi non-trivial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan syarat sistem homogen memiliki solusi non-trivial dengan membandingkan jumlah variabel dan pivot.
 - **Cakupan:** Hubungan jumlah variabel, jumlah persamaan, dan jumlah pivot dalam sistem homogen.
@@ -6898,6 +7203,8 @@
 
 <details>
 <summary><strong>C. Solusi umum dari bentuk RREF</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis solusi umum sistem homogen dari RREF koefisien dengan variabel bebas sebagai parameter.
@@ -6916,6 +7223,8 @@
 <details>
 <summary><strong>D. Hubungan solusi sistem homogen dan sistem tak homogen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan solusi sistem tak homogen sebagai solusi khusus ditambah solusi homogen.
 - **Cakupan:** Solusi sistem Ax = b dibandingkan dengan solusi homogen Ax = 0.
@@ -6932,6 +7241,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks koefisien dengan pivot pada setiap variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali sistem homogen yang hanya memiliki solusi trivial karena setiap variabel memiliki pivot.
@@ -6952,14 +7263,12 @@
 <details>
 <summary><strong>Bab 12: Sistem dengan parameter</strong></summary>
 
-**Fokus bab:** Sistem linear dengan parameter pada koefisien atau konstanta, dan pembagian kasus nilai parameter yang menentukan jenis solusi.
-
-**Capaian bab:** Pembaca dapat membagi kasus parameter, menentukan nilai parameter untuk solusi unik, tak hingga, atau tidak ada, dan menuliskan solusi pada tiap kasus.
-
-**Batas bab:** Sistem dengan satu atau dua parameter dan koefisien linear dalam parameter. Penentuan kasus dengan determinan dibahas di Buku 06.
+**Catatan:**
 
 <details>
 <summary><strong>A. Parameter sebagai konstanta yang belum diketahui</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan parameter dari variabel dan mengenali bahwa nilainya memengaruhi jenis solusi.
@@ -6978,6 +7287,8 @@
 <details>
 <summary><strong>B. Nilai parameter yang menentukan solusi tak hingga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan nilai parameter yang membuat sistem memiliki solusi tak hingga.
 - **Cakupan:** Kasus koefisien variabel berparameter bernilai nol dan kasus konstanta yang sama.
@@ -6994,6 +7305,8 @@
 
 <details>
 <summary><strong>C. Syarat konsistensi yang berbentuk parameter</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan nilai konstanta yang membuat sistem berparameter konsisten.
@@ -7012,6 +7325,8 @@
 <details>
 <summary><strong>D. Membagi kasus pada langkah reduksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun pembagian kasus parameter secara lengkap dalam langkah reduksi.
 - **Cakupan:** Titik pembagian kasus, kasus umum, dan kasus khusus pada urutan reduksi.
@@ -7028,6 +7343,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pivot berparameter yang menjadi nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan nilai parameter yang membuat entri pivot menjadi nol, memisahkan kasusnya, dan menjelaskan akibatnya pada jenis solusi.
@@ -7048,14 +7365,12 @@
 <details>
 <summary><strong>Bab 13: Sistem tidak linear sederhana</strong></summary>
 
-**Fokus bab:** Sistem persamaan yang memuat kuadrat atau pecahan sederhana, diselesaikan dengan substitusi dan eliminasi.
-
-**Capaian bab:** Pembaca dapat menyelesaikan sistem linear-kuadrat dan sistem kuadrat sederhana, memeriksa domain, serta menyisihkan solusi asing hasil penguadratan.
-
-**Batas bab:** Sistem dengan satu persamaan linear dan satu kuadrat, atau dua persamaan kuadrat sederhana. Sistem tidak linear umum dan metode numerik tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sistem linear-kuadrat dengan substitusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem satu persamaan linear dan satu persamaan kuadrat dengan substitusi.
@@ -7074,6 +7389,8 @@
 <details>
 <summary><strong>B. Sistem dengan jumlah dan hasil kali</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem yang memuat jumlah dan hasil kali dua variabel dengan menyusun persamaan kuadrat.
 - **Cakupan:** Hubungan jumlah dan hasil kali dua bilangan dengan persamaan kuadrat berbentuk t² − st + p = 0.
@@ -7090,6 +7407,8 @@
 
 <details>
 <summary><strong>C. Eliminasi pada sistem dengan suku kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggunakan eliminasi pada sistem dengan x² dan y² sebagai variabel yang sama.
@@ -7108,6 +7427,8 @@
 <details>
 <summary><strong>D. Sistem berpenyebut dan syarat domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem berpenyebut dengan memeriksa syarat variabel tidak nol.
 - **Cakupan:** Penyebut dalam persamaan, penghapusan pecahan, dan syarat domain x ≠ 0 serta y ≠ 0.
@@ -7124,6 +7445,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: solusi asing hasil penguadratan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali solusi asing yang muncul setelah penguadratan dan menolaknya dengan pemeriksaan.
@@ -7144,14 +7467,12 @@
 <details>
 <summary><strong>Bab 14: Pemodelan dengan sistem persamaan</strong></summary>
 
-**Fokus bab:** Menerjemahkan situasi nyata dengan dua besaran tak diketahui menjadi sistem dua persamaan linear dan menafsirkan solusinya.
-
-**Capaian bab:** Pembaca dapat menyusun dua persamaan dari dua kondisi, menyelesaikannya, dan menilai kelayakan solusi dalam konteks.
-
-**Batas bab:** Model dengan dua besaran tak diketahui dan dua kondisi linear. Model dengan tiga besaran atau lebih tidak dibahas dalam buku ini; kerangka sistemnya ada di Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menerjemahkan dua kondisi menjadi dua persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyebut besaran tak diketahui dan menulis dua persamaan dari dua kondisi dalam cerita.
@@ -7170,6 +7491,8 @@
 <details>
 <summary><strong>B. Model campuran dengan persentase</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun sistem untuk campuran dengan kadar persentase dan volume total.
 - **Cakupan:** Volume campuran, kadar, dan jumlah zat terlarut dalam campuran.
@@ -7186,6 +7509,8 @@
 
 <details>
 <summary><strong>C. Model gerak dua objek</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun sistem untuk dua objek yang bergerak dengan kecepatan berbeda dan bertemu pada waktu yang sama.
@@ -7204,6 +7529,8 @@
 <details>
 <summary><strong>D. Model harga dengan dua produk</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun dan menyelesaikan sistem harga untuk dua produk, lalu menafsirkan hasilnya.
 - **Cakupan:** Harga satuan, jumlah barang, dan total belanja dalam dua transaksi.
@@ -7220,6 +7547,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: solusi negatif atau bukan bilangan bulat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menolak solusi yang tidak masuk akal dalam konteks, misalnya jumlah negatif atau pecahan untuk benda utuh.
@@ -7240,14 +7569,12 @@
 <details>
 <summary><strong>Bab 15: Studi kasus dan pemeriksaan solusi</strong></summary>
 
-**Fokus bab:** Pemeriksaan solusi terhadap semua persamaan dan konteks, dengan studi kasus perbandingan dan kelayakan model.
-
-**Capaian bab:** Pembaca dapat memeriksa solusi pada semua persamaan, menilai satuan dan bilangan bulat, membandingkan dua model, dan menentukan kapan model memerlukan syarat tambahan.
-
-**Batas bab:** Studi kasus dengan dua atau tiga persamaan linear dan konteks sederhana. Sistem dengan banyak variabel dan analisis sensitivitas tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pemeriksaan solusi pada semua persamaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa solusi dengan menguji setiap persamaan dalam sistem, bukan hanya persamaan yang dipakai untuk menghitung.
@@ -7266,6 +7593,8 @@
 <details>
 <summary><strong>B. Pemeriksaan satuan dan bilangan bulat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa apakah hasil memiliki satuan yang benar dan bilangan bulat bila konteksnya menuntut.
 - **Cakupan:** Konsistensi satuan rupiah dan jumlah benda, serta syarat bilangan bulat pada model.
@@ -7282,6 +7611,8 @@
 
 <details>
 <summary><strong>C. Studi kasus: titik impas dua paket</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membandingkan dua paket biaya dan menentukan titik impas ketika total biaya sama.
@@ -7300,6 +7631,8 @@
 <details>
 <summary><strong>D. Ketergantungan persamaan dan kebutuhan syarat tambahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menilai apakah model memberi solusi unik dan kapan perlu syarat tambahan untuk memilih satu solusi.
 - **Cakupan:** Persamaan bergantung dalam model, solusi tak hingga, dan syarat tambahan dari konteks.
@@ -7317,6 +7650,8 @@
 <details>
 <summary><strong>E. Kasus batas: model tanpa solusi bulat yang dapat diterima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyimpulkan bahwa model tidak memiliki solusi bulat yang sesuai konteks dan menjelaskan alasannya.
 - **Cakupan:** Solusi real yang bukan bilangan bulat dan keputusan model dalam konteks hitung.
@@ -7333,44 +7668,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 06: Matriks dan Determinan: Operasi, Invers, dan Sistem Linear</strong></summary>
-
-**Fokus:** Matriks sebagai objek aljabar: ordo dan entri, penjumlahan, perkalian, transpos, matriks elementer, invers, rank, determinan, dan aturan Cramer untuk sistem linear.
-
-**Level:** Menengah
-
-**Posisi dalam seri:** Buku keenam cabang Aljabar. Buku ini bergantung pada Buku 05 (sistem linear, matriks augmentasi, bentuk eselon, dan RREF) dan pada Buku 01 untuk operasi pada ekspresi aljabar. Buku ini menjadi prasyarat langsung bagi Buku 07 (ruang vektor dan transformasi linear) dan Buku 08 (nilai eigen dan diagonalisasi). Buku 05 merujuk ke buku ini untuk invers, rank, dan determinan.
-
-**Prasyarat:** Sistem linear, operasi baris, matriks augmentasi, bentuk eselon, dan RREF dari Buku 05 (terutama Bab 5, Bab 6, Bab 8, dan Bab 9); operasi aljabar pada bilangan real dan ekspresi dari Buku 01.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 9 merupakan jalur inti operasi matriks, invers, dan rank. Bab 10 sampai Bab 14 membahas determinan dan penggunaannya. Bab 15 merupakan studi kasus pengayaan terarah.
-
-**Tujuan buku:** Membangun kemampuan mengoperasikan matriks, mencari invers dan rank, serta menghitung dan menafsirkan determinan untuk menyelesaikan sistem linear.
-
-**Cakupan:** Ordo dan entri matriks; penjumlahan, perkalian skalar, dan perkalian matriks; transpos; matriks identitas dan matriks elementer; invers matriks dan metode Gauss-Jordan; rank; determinan dan sifatnya; ekspansi kofaktor; adjugat; aturan Cramer; studi kasus.
-
-**Batas cakupan:** Tidak membahas ruang vektor abstrak, basis, dan dimensi secara formal (Buku 07); nilai eigen dan diagonalisasi (Buku 08); dekomposisi LU dan metode iteratif numerik; serta matriks atas bilangan kompleks.
-
-**Hasil belajar:** Melakukan operasi matriks dengan ordo yang benar; mencari invers dengan eliminasi atau rumus; menghitung rank dan determinan; menerapkan aturan Cramer untuk sistem persegi dengan determinan tak nol; memeriksa syarat keberadaan invers.
-
-**Pola evaluasi:** Tulis ordo sebelum operasi, periksa syarat invers atau determinan tak nol sebelum memakainya, dan verifikasi hasil dengan perkalian balik.
+## Matriks dan Determinan: Operasi, Invers, dan Sistem Linear
 
 <details>
 <summary><strong>Bab 1: Matriks, ordo, dan notasi entri</strong></summary>
 
-**Fokus bab:** Definisi matriks, ordo, entri, vektor baris dan kolom, serta kesamaan dua matriks.
-
-**Capaian bab:** Pembaca dapat membaca ordo dan entri suatu matriks, menyatakan sistem linear dalam bentuk matriks, dan menentukan apakah dua matriks sama.
-
-**Batas bab:** Notasi dan kesamaan matriks atas bilangan real. Operasi antarmatriks dibahas di Bab 2 dan Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi matriks dan ordo</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca ordo dan entri suatu matriks dari notasinya.
@@ -7389,6 +7699,8 @@
 <details>
 <summary><strong>B. Vektor baris dan vektor kolom</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan vektor baris dan vektor kolom sebagai matriks berordo khusus.
 - **Cakupan:** Vektor baris berordo 1×n, vektor kolom berordo m×1, dan representasi vektor dalam bentuk matriks.
@@ -7405,6 +7717,8 @@
 
 <details>
 <summary><strong>C. Kesamaan dua matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan apakah dua matriks sama dengan memeriksa ordo dan setiap entrinya.
@@ -7423,6 +7737,8 @@
 <details>
 <summary><strong>D. Matriks persegi, diagonal, dan segitiga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali matriks persegi, diagonal utama, dan bentuk segitiga atas atau bawah.
 - **Cakupan:** Matriks persegi, diagonal utama, matriks diagonal, matriks segitiga atas, dan matriks segitiga bawah.
@@ -7439,6 +7755,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks nol dan matriks berordo 1×1</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan perilaku matriks nol dan matriks 1×1 dalam operasi dasar.
@@ -7459,14 +7777,12 @@
 <details>
 <summary><strong>Bab 2: Penjumlahan dan perkalian skalar</strong></summary>
 
-**Fokus bab:** Penjumlahan matriks berordo sama dan perkalian matriks dengan skalar, beserta sifat-sifatnya.
-
-**Capaian bab:** Pembaca dapat menjumlahkan dan mengalikan matriks dengan skalar, serta menerapkan sifat komutatif, asosiatif, dan distributif.
-
-**Batas bab:** Operasi pada matriks berordo sama. Perkalian dua matriks berordo berbeda dibahas di Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penjumlahan matriks berordo sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjumlahkan dua matriks berordo sama entri demi entri.
@@ -7485,6 +7801,8 @@
 <details>
 <summary><strong>B. Perkalian matriks dengan skalar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengalikan setiap entri matriks dengan skalar yang sama.
 - **Cakupan:** Definisi perkalian skalar dan sifat distributif terhadap penjumlahan matriks.
@@ -7501,6 +7819,8 @@
 
 <details>
 <summary><strong>C. Kombinasi linear matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun kombinasi linear beberapa matriks berordo sama dengan koefisien skalar.
@@ -7519,6 +7839,8 @@
 <details>
 <summary><strong>D. Sifat-sifat penjumlahan dan perkalian skalar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai sifat komutatif, asosiatif, dan distributif untuk menyederhanakan operasi matriks.
 - **Cakupan:** Sifat A + B = B + A, sifat asosiatif, keberadaan matriks nol, invers aditif, dan distributif skalar.
@@ -7535,6 +7857,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks berordo berbeda dan skalar nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kapan penjumlahan tidak terdefinisi dan apa hasil perkalian dengan nol.
@@ -7555,14 +7879,12 @@
 <details>
 <summary><strong>Bab 3: Perkalian matriks</strong></summary>
 
-**Fokus bab:** Perkalian dua matriks, syarat ordo, dan sifat-sifatnya, termasuk ketidakkomutatifan.
-
-**Capaian bab:** Pembaca dapat mengalikan dua matriks yang kompatibel, memeriksa syarat ordo, dan menjelaskan mengapa AB belum tentu sama dengan BA.
-
-**Batas bab:** Perkalian matriks atas bilangan real. Kaitan perkalian matriks dengan transformasi linear T(x) = Ax dibahas di Buku 07 Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi perkalian dua matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung hasil kali dua matriks dengan aturan baris kali kolom.
@@ -7581,6 +7903,8 @@
 <details>
 <summary><strong>B. Ketidakkomutatifan perkalian matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa urutan perkalian matriks biasanya menentukan hasilnya.
 - **Cakupan:** Contoh AB ≠ BA, kasus AB terdefinisi tetapi BA tidak, dan kasus komutatif khusus.
@@ -7597,6 +7921,8 @@
 
 <details>
 <summary><strong>C. Sifat asosiatif dan distributif perkalian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memakai sifat asosiatif dan distributif pada perkalian matriks dengan ordo yang kompatibel.
@@ -7615,6 +7941,8 @@
 <details>
 <summary><strong>D. Perkalian matriks dan sistem linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan sistem linear sebagai perkalian matriks dan memeriksa solusi dengan perkalian.
 - **Cakupan:** Bentuk Ax = b, hubungan kolom A dengan kombinasi linear, dan pemeriksaan solusi dengan perkalian.
@@ -7631,6 +7959,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hasil kali nol dan pembatalan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa AB = 0 dapat terjadi walaupun A dan B tidak nol, dan bahwa pembatalan tidak selalu berlaku.
@@ -7651,14 +7981,12 @@
 <details>
 <summary><strong>Bab 4: Transpos dan matriks simetris</strong></summary>
 
-**Fokus bab:** Transpos matriks, sifat-sifatnya, serta matriks simetris dan miring-simetris.
-
-**Capaian bab:** Pembaca dapat menghitung transpos hasil operasi matriks, mengenali matriks simetris dan miring-simetris, dan membuktikan sifat dasarnya.
-
-**Batas bab:** Transpos dan simetri atas bilangan real. Matriks Hermitian atas bilangan kompleks tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi transpos</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun transpos matriks dengan menukar baris dan kolom.
@@ -7677,6 +8005,8 @@
 <details>
 <summary><strong>B. Sifat-sifat transpos</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai sifat transpos pada jumlah, skalar, dan hasil kali matriks.
 - **Cakupan:** (Aᵀ)ᵀ = A, (A + B)ᵀ = Aᵀ + Bᵀ, (cA)ᵀ = cAᵀ, dan (AB)ᵀ = BᵀAᵀ.
@@ -7693,6 +8023,8 @@
 
 <details>
 <summary><strong>C. Matriks simetris dan miring-simetris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali matriks simetris dan miring-simetris dari hubungan transposnya.
@@ -7711,6 +8043,8 @@
 <details>
 <summary><strong>D. Hasil kali A Aᵀ dan AᵀA</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung AAᵀ dan AᵀA serta menyatakan bahwa keduanya simetris.
 - **Cakupan:** Ordo AAᵀ dan AᵀA, kesimetrisan keduanya, dan penggunaannya pada pemeriksaan data.
@@ -7727,6 +8061,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: transpos vektor dan transpos ganda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan transpos vektor baris dan vektor kolom serta mengenali bentuk awal setelah transpos dua kali.
@@ -7747,14 +8083,12 @@
 <details>
 <summary><strong>Bab 5: Matriks identitas dan elemen netral</strong></summary>
 
-**Fokus bab:** Matriks identitas, matriks nol, dan peran keduanya sebagai elemen netral dalam operasi matriks.
-
-**Capaian bab:** Pembaca dapat memakai matriks identitas dan matriks nol sebagai elemen netral, serta memverifikasi sifatnya pada perkalian dan penjumlahan.
-
-**Batas bab:** Matriks identitas dan matriks nol untuk ordo tertentu. Invers matriks dibahas di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membentuk matriks identitas berordo n dan menjelaskan sifat elemen satuannya.
@@ -7773,6 +8107,8 @@
 <details>
 <summary><strong>B. Perkalian dengan identitas dan matriks nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung hasil kali matriks dengan identitas dan dengan matriks nol.
 - **Cakupan:** A I = A, A 0 = 0, dan sifat identitas pada operasi penjumlahan.
@@ -7789,6 +8125,8 @@
 
 <details>
 <summary><strong>C. Elemen netral penjumlahan dan elemen satuan perkalian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan peran matriks nol sebagai elemen netral penjumlahan dari peran identitas pada perkalian.
@@ -7807,6 +8145,8 @@
 <details>
 <summary><strong>D. Kebalikan operasi dan peran identitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa operasi tertentu dapat dibalik dan bahwa identitas menjadi hasil akhir pembalikan.
 - **Cakupan:** Hubungan antara operasi, pembalikannya, dan identitas, tanpa invers matriks umum.
@@ -7823,6 +8163,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: identitas dengan ordo yang tidak cocok</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa ordo identitas kiri dan kanan pada matriks persegi panjang.
@@ -7843,14 +8185,12 @@
 <details>
 <summary><strong>Bab 6: Matriks elementer</strong></summary>
 
-**Fokus bab:** Matriks elementer sebagai hasil satu operasi baris pada matriks identitas, dan hubungannya dengan operasi baris.
-
-**Capaian bab:** Pembaca dapat membentuk matriks elementer dari operasi baris, dan menjelaskan bahwa perkalian kiri dengan matriks elementer melakukan operasi baris yang sama.
-
-**Batas bab:** Matriks elementer untuk ordo dua dan tiga. Penggunaan matriks elementer untuk membentuk invers dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks elementer dari operasi baris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membentuk matriks elementer dengan menerapkan satu operasi baris pada matriks identitas.
@@ -7869,6 +8209,8 @@
 <details>
 <summary><strong>B. Perkalian kiri dengan matriks elementer</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa perkalian kiri dengan matriks elementer melakukan operasi baris yang sama pada matriks lain.
 - **Cakupan:** Hubungan EA dengan operasi baris pada A dan contoh untuk tiga jenis operasi.
@@ -7885,6 +8227,8 @@
 
 <details>
 <summary><strong>C. Invers matriks elementer</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan invers matriks elementer dan menjelaskan pembalikan operasi baris.
@@ -7903,6 +8247,8 @@
 <details>
 <summary><strong>D. Urutan operasi baris sebagai hasil kali</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan urutan beberapa operasi baris sebagai hasil kali matriks elementer.
 - **Cakupan:** Hasil kali E₂E₁A sebagai hasil dua operasi baris berurutan.
@@ -7919,6 +8265,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: perkalian baris dengan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali operasi yang tidak menghasilkan matriks elementer yang dapat dibalik.
@@ -7939,14 +8287,12 @@
 <details>
 <summary><strong>Bab 7: Invers matriks dan syarat keberadaannya</strong></summary>
 
-**Fokus bab:** Definisi invers matriks persegi, sifat-sifatnya, dan syarat matriks memiliki invers.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah matriks persegi memiliki invers, membuktikan bahwa invers bersifat tunggal, dan memakai sifat invers hasil kali.
-
-**Batas bab:** Invers matriks persegi atas bilangan real. Metode pencarian invers dibahas di Bab 8, sedangkan rumus invers dengan determinan dibahas di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi invers matriks persegi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan apakah B adalah invers A dengan memeriksa AB = BA = I.
@@ -7965,6 +8311,8 @@
 <details>
 <summary><strong>B. Ketunggalan invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa invers suatu matriks, jika ada, hanya satu.
 - **Cakupan:** Bukti ketunggalan invers dan konsekuensinya untuk notasi A⁻¹.
@@ -7981,6 +8329,8 @@
 
 <details>
 <summary><strong>C. Invers hasil kali dan invers transpos</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung invers hasil kali dan invers transpos matriks yang memiliki invers.
@@ -7999,6 +8349,8 @@
 <details>
 <summary><strong>D. Invers matriks diagonal dan segitiga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan invers matriks diagonal tak nol dan mengenali kapan matriks segitiga memiliki invers.
 - **Cakupan:** Invers matriks diagonal dan syarat entri diagonal tak nol pada matriks segitiga.
@@ -8015,6 +8367,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks tanpa invers</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memberikan contoh matriks persegi tak nol yang tidak memiliki invers.
@@ -8035,14 +8389,12 @@
 <details>
 <summary><strong>Bab 8: Mencari invers dengan eliminasi Gauss-Jordan</strong></summary>
 
-**Fokus bab:** Metode menentukan invers dengan mereduksi matriks augmentasi [A | I] menjadi [I | A⁻¹].
-
-**Capaian bab:** Pembaca dapat mencari invers matriks berordo dua dan tiga dengan eliminasi, dan memeriksa hasilnya dengan perkalian balik.
-
-**Batas bab:** Matriks berordo dua dan tiga dalam contoh utama. Pembulatan numerik dan ketelitian komputasi tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Metode [A | I] menuju [I | A⁻¹]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mencari invers matriks dengan mereduksi [A | I] menjadi [I | A⁻¹].
@@ -8061,6 +8413,8 @@
 <details>
 <summary><strong>B. Invers matriks 3×3 dengan eliminasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung invers matriks 3×3 dengan reduksi Gauss-Jordan.
 - **Cakupan:** Pemilihan pivot, pembuatan nol di atas dan di bawah pivot, dan pemeriksaan hasil.
@@ -8077,6 +8431,8 @@
 
 <details>
 <summary><strong>C. Pemeriksaan invers dan kesalahan umum reduksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa hasil invers dengan perkalian balik dan menemukan langkah reduksi yang keliru.
@@ -8095,6 +8451,8 @@
 <details>
 <summary><strong>D. Invers dan sistem linear persegi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan Ax = b dengan x = A⁻¹b bila A memiliki invers.
 - **Cakupan:** Hubungan invers dengan sistem persegi dan batasan penggunaan rumus itu.
@@ -8111,6 +8469,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pivot nol pada reduksi invers</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan langkah pertukaran baris ketika pivot nol muncul pada reduksi invers, dan mengenali kasus tanpa invers.
@@ -8131,14 +8491,12 @@
 <details>
 <summary><strong>Bab 9: Rank matriks</strong></summary>
 
-**Fokus bab:** Rank matriks sebagai jumlah pivot, hubungan rank dengan invers, dan rank pada sistem linear.
-
-**Capaian bab:** Pembaca dapat menghitung rank dari bentuk eselon, menentukan rank matriks persegi yang memiliki invers, dan menghubungkan rank dengan jumlah solusi.
-
-**Batas bab:** Rank dihitung melalui pivot dan kolom bebas linear. Definisi dimensi ruang kolom dibahas di Buku 07 Bab 11, dan dimensinya di Bab 12 Subbab A.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rank sebagai jumlah pivot</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung rank matriks dari jumlah pivot pada bentuk eselon baris.
@@ -8157,6 +8515,8 @@
 <details>
 <summary><strong>B. Rank sebagai banyaknya kolom bebas linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan rank sebagai banyaknya kolom yang bebas linear.
 - **Cakupan:** Kolom bebas linear, hubungan kolom pivot dengan kolom bebas linear, dan kesetaraannya dengan definisi pivot.
@@ -8173,6 +8533,8 @@
 
 <details>
 <summary><strong>C. Rank matriks persegi dan invers</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghubungkan rank matriks persegi dengan keberadaan invers.
@@ -8191,6 +8553,8 @@
 <details>
 <summary><strong>D. Rank tidak berubah oleh operasi baris dan transpos</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa rank tidak berubah oleh operasi baris dan bahwa rank transpos sama dengan rank asal.
 - **Cakupan:** Rank tidak berubah oleh operasi baris elementer, dan rank(Aᵀ) = rank(A).
@@ -8207,6 +8571,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: rank nol dan rank satu</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan rank matriks nol dan matriks yang seluruh barisnya berkelipatan satu baris.
@@ -8227,14 +8593,12 @@
 <details>
 <summary><strong>Bab 10: Determinan matriks 2×2 dan 3×3</strong></summary>
 
-**Fokus bab:** Definisi determinan untuk matriks berordo dua dan tiga, dan makna geometrisnya sebagai faktor luas.
-
-**Capaian bab:** Pembaca dapat menghitung determinan matriks 2×2 dan 3×3, serta menjelaskan hubungan determinan dengan luas parallelogram pada bidang.
-
-**Batas bab:** Determinan untuk ordo dua dan tiga secara eksplisit. Determinan ordo umum dibahas di Bab 12 melalui ekspansi kofaktor.
+**Catatan:**
 
 <details>
 <summary><strong>A. Determinan matriks 2×2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung determinan matriks 2×2 dengan rumus ad − bc.
@@ -8253,6 +8617,8 @@
 <details>
 <summary><strong>B. Makna geometris determinan 2×2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menafsirkan |det(A)| sebagai faktor perubahan luas oleh transformasi matriks.
 - **Cakupan:** Luas parallelogram yang dibentuk oleh kolom matriks, dan tanda determinan sebagai orientasi.
@@ -8269,6 +8635,8 @@
 
 <details>
 <summary><strong>C. Determinan matriks 3×3 dengan aturan Sarrus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung determinan matriks 3×3 dengan aturan Sarrus.
@@ -8287,6 +8655,8 @@
 <details>
 <summary><strong>D. Determinan nol dan matriks singular</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghubungkan determinan nol dengan matriks yang tidak memiliki invers.
 - **Cakupan:** Syarat det(A) = 0 dan implikasinya terhadap rank dan invers.
@@ -8303,6 +8673,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: determinan matriks diagonal dan segitiga 3×3</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung determinan matriks diagonal dan segitiga tanpa aturan Sarrus.
@@ -8323,14 +8695,12 @@
 <details>
 <summary><strong>Bab 11: Sifat-sifat determinan</strong></summary>
 
-**Fokus bab:** Pengaruh operasi baris, transpos, hasil kali, dan perkalian skalar terhadap determinan.
-
-**Capaian bab:** Pembaca dapat memakai pengaruh operasi baris pada determinan untuk menghitung determinan tanpa ekspansi penuh, serta memakai sifat hasil kali dan transpos.
-
-**Batas bab:** Sifat determinan atas bilangan real. Penurunan sifat dari definisi permutasi tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pengaruh operasi baris pada determinan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan perubahan determinan setelah setiap jenis operasi baris elementer.
@@ -8349,6 +8719,8 @@
 <details>
 <summary><strong>B. Determinan transpos</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai kesamaan det(Aᵀ) = det(A) dalam perhitungan.
 - **Cakupan:** Kesamaan determinan transpos dan konsekuensinya untuk ekspansi menurut kolom.
@@ -8365,6 +8737,8 @@
 
 <details>
 <summary><strong>C. Determinan hasil kali matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung determinan hasil kali dua matriks persegi dari determinan masing-masing.
@@ -8383,6 +8757,8 @@
 <details>
 <summary><strong>D. Determinan perkalian skalar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung determinan dari matriks yang dikalikan skalar dan membedakannya dari penjumlahan.
 - **Cakupan:** det(cA) = cⁿ det(A) untuk matriks berordo n; det(A + B) tidak selalu sama dengan det(A) + det(B).
@@ -8399,6 +8775,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: baris berkelipatan dan baris nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali determinan nol dari baris yang berkelipatan atau baris nol.
@@ -8419,14 +8797,12 @@
 <details>
 <summary><strong>Bab 12: Ekspansi kofaktor</strong></summary>
 
-**Fokus bab:** Minor, kofaktor, dan ekspansi determinan menurut baris atau kolom untuk matriks berordo lebih dari tiga.
-
-**Capaian bab:** Pembaca dapat menghitung minor dan kofaktor, memilih baris atau kolom yang efisien untuk ekspansi, dan menghitung determinan matriks berordo empat.
-
-**Batas bab:** Ekspansi kofaktor untuk ordo berapa pun secara prosedural. Pembuktian umum ekspansi tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Minor dan kofaktor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan minor dan kofaktor entri matriks berordo tiga.
@@ -8445,6 +8821,8 @@
 <details>
 <summary><strong>B. Ekspansi menurut baris dan kolom</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung determinan dengan ekspansi kofaktor sepanjang baris atau kolom mana pun.
 - **Cakupan:** det(A) = Σⱼ aᵢⱼCᵢⱼ untuk baris i tetap, dan ekspansi menurut kolom.
@@ -8461,6 +8839,8 @@
 
 <details>
 <summary><strong>C. Determinan matriks berordo empat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung determinan matriks 4×4 dengan ekspansi dan reduksi.
@@ -8479,6 +8859,8 @@
 <details>
 <summary><strong>D. Matriks kofaktor dan adjugat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun matriks kofaktor dan adjugat dari suatu matriks persegi.
 - **Cakupan:** Matriks kofaktor, adjugat sebagai transpos matriks kofaktor, dan hubungannya dengan determinan.
@@ -8495,6 +8877,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ekspansi pada matriks jarang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan determinan matriks yang sebagian besar entrinya nol melalui satu ekspansi.
@@ -8515,14 +8899,12 @@
 <details>
 <summary><strong>Bab 13: Determinan, invers, dan adjugat</strong></summary>
 
-**Fokus bab:** Hubungan determinan dengan keberadaan invers, dan rumus invers melalui adjugat untuk matriks 2×2 dan 3×3.
-
-**Capaian bab:** Pembaca dapat menentukan invers dengan rumus adjugat untuk ordo kecil dan memeriksa bahwa matriks dengan determinan nol tidak memiliki invers.
-
-**Batas bab:** Rumus adjugat untuk ordo dua dan tiga sebagai contoh utama. Rumus umum untuk ordo besar tidak efisien dan tidak dibahas sebagai metode komputasi.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rumus invers 2×2 dengan determinan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan invers matriks 2×2 dengan rumus determinan dan memeriksa hasilnya.
@@ -8541,6 +8923,8 @@
 <details>
 <summary><strong>B. Rumus adjugat untuk matriks 3×3</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung invers matriks 3×3 dengan adjugat dan determinan.
 - **Cakupan:** A⁻¹ = (1/det A) adj(A) dan penggunaannya untuk ordo tiga.
@@ -8557,6 +8941,8 @@
 
 <details>
 <summary><strong>C. Determinan nol dan keberadaan invers</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa matriks persegi tidak memiliki invers jika determinannya nol.
@@ -8575,6 +8961,8 @@
 <details>
 <summary><strong>D. Pemeriksaan invers dengan adjugat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa hasil invers dengan A adj(A) = det(A) I pada matriks 3×3.
 - **Cakupan:** Verifikasi cepat invers dengan satu hasil kali dan konsistensi determinan.
@@ -8591,6 +8979,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: invers matriks segitiga atas 2×2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan invers matriks segitiga atas 2×2 dan mengenali syarat diagonal tak nol.
@@ -8611,14 +9001,12 @@
 <details>
 <summary><strong>Bab 14: Aturan Cramer untuk sistem linear</strong></summary>
 
-**Fokus bab:** Penyelesaian sistem persegi dengan determinan koefisien tak nol memakai aturan Cramer.
-
-**Capaian bab:** Pembaca dapat menerapkan aturan Cramer untuk sistem dua dan tiga variabel, dan membandingkan hasilnya dengan eliminasi.
-
-**Batas bab:** Sistem persegi dengan determinan koefisien tak nol. Sistem dengan determinan nol dan parameter dibahas di Buku 05 Bab 10 sampai Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aturan Cramer untuk sistem 2×2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem dua persamaan dua variabel dengan aturan Cramer.
@@ -8637,6 +9025,8 @@
 <details>
 <summary><strong>B. Aturan Cramer untuk sistem 3×3</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan sistem tiga persamaan dengan aturan Cramer dan determinan ordo tiga.
 - **Cakupan:** Tiga determinan pengganti kolom dan penerapan Sarrus untuk setiap determinan.
@@ -8653,6 +9043,8 @@
 
 <details>
 <summary><strong>C. Aturan Cramer dan determinan koefisien nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan kapan aturan Cramer tidak dapat dipakai dan memeriksa jenis solusinya.
@@ -8671,6 +9063,8 @@
 <details>
 <summary><strong>D. Aturan Cramer dan rumus invers sistem</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghubungkan aturan Cramer dengan rumus x = A⁻¹b untuk sistem persegi.
 - **Cakupan:** Kesetaraan Dₖ/D dan entri adj(A)b / det(A) melalui adjugat.
@@ -8687,6 +9081,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: koefisien berkelipatan pada Cramer</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali sistem persegi yang tampak dapat diselesaikan dengan Cramer, tetapi determinan koefisiennya nol.
@@ -8707,14 +9103,12 @@
 <details>
 <summary><strong>Bab 15: Studi kasus model matriks dan pemeriksaan hasil</strong></summary>
 
-**Fokus bab:** Pemodelan dengan matriks dan vektor kolom untuk data sederhana, dengan pemeriksaan ordo, invers, dan residu.
-
-**Capaian bab:** Pembaca dapat menyusun model matriks dari data kecil, memilih metode penyelesaian yang sesuai, dan memeriksa hasil dengan perkalian balik.
-
-**Batas bab:** Model dengan dua atau tiga variabel dan data kecil. Analisis numerik untuk data besar dan matriks jarang tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Model harga dengan dua transaksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun model harga dua produk dengan matriks dan memeriksa total belanja.
@@ -8733,6 +9127,8 @@
 <details>
 <summary><strong>B. Model konversi antar satuan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membaca matriks koefisien sebagai pemetaan dari satuan awal ke satuan baru dan membalikkan pemetaan itu.
 - **Cakupan:** Matriks konversi dua satuan, pembalikan dengan invers, dan pemeriksaan satuan.
@@ -8749,6 +9145,8 @@
 
 <details>
 <summary><strong>C. Model jaringan dengan matriks ketetanggaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggunakan matriks untuk menghitung jumlah jalur dua langkah dalam jaringan kecil.
@@ -8767,6 +9165,8 @@
 <details>
 <summary><strong>D. Pemeriksaan solusi dengan residu</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa solusi model matriks dengan residu dan perkalian balik.
 - **Cakupan:** Residu r = b − Ax, syarat r = 0, dan penilaian kewajaran hasil dalam konteks model.
@@ -8784,6 +9184,8 @@
 <details>
 <summary><strong>E. Kasus batas: model tanpa invers</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan langkah yang tepat ketika model matriks tidak dapat dibalik.
 - **Cakupan:** Matriks singular dalam model, pemeriksaan rank, dan pembatasan hasil.
@@ -8800,44 +9202,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 07: Ruang Vektor dan Transformasi Linear: Struktur dan Representasi</strong></summary>
-
-**Fokus:** Ruang vektor atas bilangan real, subruang, kombinasi linear, kebebasan linear, basis, dimensi, koordinat, ruang null, ruang kolom, ruang baris, serta transformasi linear dengan representasi matriks.
-
-**Level:** Menengah
-
-**Posisi dalam seri:** Buku ketujuh cabang Aljabar. Buku ini bergantung pada Buku 05 (kombinasi linear, sistem homogen, dan solusi umum) dan Buku 06 (operasi matriks, invers, rank, dan determinan). Buku ini menjadi prasyarat langsung bagi Buku 08 (nilai eigen dan diagonalisasi), Buku 18 (aljabar multilinear dan tensor, termasuk ruang dual dasar), dan Buku 19 (aljabar Lie).
-
-**Prasyarat:** Kombinasi linear, sistem homogen, dan solusi umum dari Buku 05 (terutama Bab 5, Bab 9, dan Bab 11); operasi matriks, rank, dan invers dari Buku 06 (Bab 1 sampai Bab 9).
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 9 merupakan jalur inti ruang vektor: struktur, subruang, kebebasan linear, basis, dimensi, dan koordinat. Bab 10 sampai Bab 12 menghubungkan ruang null, ruang kolom, dan rank. Bab 13 sampai Bab 15 membahas transformasi linear dan representasi matriks.
-
-**Tujuan buku:** Membangun pemahaman struktur ruang vektor serta kemampuan menentukan basis, dimensi, dan representasi transformasi linear dalam bentuk matriks.
-
-**Cakupan:** Vektor di R^n; aksioma ruang vektor; contoh ruang matriks, polinomial, dan fungsi; subruang dan uji subruang; kombinasi linear dan rentang; kebebasan linear; basis dan dimensi; koordinat dan matriks transisi; ruang null, ruang kolom, ruang baris, dan teorema rank-nulitas; transformasi linear, kernel, citra, injektivitas, dan surjektivitas; matriks representasi dan perubahan basis.
-
-**Batas cakupan:** Tidak membahas ruang hasil kali dalam, proyeksi ortogonal, dan proses Gram-Schmidt secara mendalam; nilai eigen dan diagonalisasi (Buku 08); ruang berdimensi tak hingga; serta ruang vektor atas medan selain bilangan real.
-
-**Hasil belajar:** Menentukan apakah himpunan vektor bebas linear, merentang, atau membentuk basis; menghitung dimensi, koordinat, serta basis ruang null, ruang kolom, dan ruang baris; memeriksa linearitas transformasi; menyusun matriks representasi dan matriks transisi.
-
-**Pola evaluasi:** Periksa syarat ruang atau subruang sebelum menghitung, nyatakan basis dengan alasan kebebasan linear dan rentang, lalu verifikasi koordinat atau representasi dengan mengembalikannya ke vektor asal.
+## Ruang Vektor dan Transformasi Linear: Struktur dan Representasi
 
 <details>
 <summary><strong>Bab 1: Vektor di R^n dan operasi dasar</strong></summary>
 
-**Fokus bab:** Vektor di R^n sebagai tupel bilangan real, notasi komponen, operasi penjumlahan dan perkalian skalar, serta norma Euklides.
-
-**Capaian bab:** Pembaca dapat menghitung penjumlahan, perkalian skalar, dan norma vektor di R^n, serta membedakan kesamaan vektor dari kemiripan komponen.
-
-**Batas bab:** Operasi vektor pada R^n dengan norma Euklides. Ruang vektor abstrak dibahas di Bab 2.
+**Catatan:**
 
 <details>
 <summary><strong>A. Vektor di R^n sebagai tupel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan vektor di R^n sebagai tupel bilangan real dan membaca komponennya.
@@ -8856,6 +9233,8 @@
 <details>
 <summary><strong>B. Penjumlahan dan perkalian skalar pada R^n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjumlahkan vektor dan mengalikannya dengan skalar komponen demi komponen.
 - **Cakupan:** Definisi u + v dan cv, serta makna geometris penjumlahan pada R².
@@ -8872,6 +9251,8 @@
 
 <details>
 <summary><strong>C. Sifat-sifat operasi vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan sifat komutatif, asosiatif, dan distributif serta keberadaan vektor nol dan invers aditif.
@@ -8890,6 +9271,8 @@
 <details>
 <summary><strong>D. Norma Euklides dan jarak vektor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung panjang vektor di R^n dengan norma Euklides dan jarak antara dua vektor.
 - **Cakupan:** Norma ‖v‖ = √(v₁² + ⋯ + vₙ²) dan jarak ‖u − v‖ antara dua titik.
@@ -8906,6 +9289,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: vektor nol dan dimensi tidak cocok</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali vektor nol dan kasus dimensi yang tidak cocok pada operasi vektor.
@@ -8926,14 +9311,12 @@
 <details>
 <summary><strong>Bab 2: Definisi ruang vektor dan aksioma</strong></summary>
 
-**Fokus bab:** Definisi ruang vektor atas bilangan real melalui himpunan, dua operasi, dan delapan aksioma.
-
-**Capaian bab:** Pembaca dapat memeriksa aksioma ruang vektor pada himpunan yang diberikan dan menurunkan sifat dasar dari aksioma tersebut.
-
-**Batas bab:** Ruang vektor atas bilangan real. Ruang atas medan lain dibahas di Buku 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ruang vektor atas bilangan real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan definisi ruang vektor atas bilangan real melalui himpunan, operasi, dan aksioma.
@@ -8952,6 +9335,8 @@
 <details>
 <summary><strong>B. Aksioma penjumlahan vektor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa aksioma penjumlahan: komutatif, asosiatif, elemen nol, dan invers aditif.
 - **Cakupan:** Empat aksioma penjumlahan dalam definisi ruang vektor.
@@ -8968,6 +9353,8 @@
 
 <details>
 <summary><strong>C. Aksioma perkalian skalar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa empat aksioma perkalian skalar: kompatibilitas, identitas, dan dua hukum distributif.
@@ -8986,6 +9373,8 @@
 <details>
 <summary><strong>D. Sifat turunan dari aksioma</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa sifat yang diturunkan dari aksioma berlaku pada setiap ruang vektor.
 - **Cakupan:** Keunikan vektor nol, 0v = 0, (−1)v = −v, dan c0 = 0.
@@ -9002,6 +9391,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: himpunan yang gagal sebagai ruang vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa himpunan dengan operasi tertentu gagal memenuhi aksioma ruang vektor.
@@ -9022,14 +9413,12 @@
 <details>
 <summary><strong>Bab 3: Contoh ruang vektor</strong></summary>
 
-**Fokus bab:** Contoh ruang vektor standar: R^n, matriks berordo tetap, polinomial berderajat terbatas, dan fungsi real.
-
-**Capaian bab:** Pembaca dapat menunjukkan bahwa suatu himpunan contoh adalah ruang vektor dan mengenali himpunan yang bukan ruang vektor.
-
-**Batas bab:** Contoh konkret dengan operasi standar. Dimensi setiap contoh dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ruang R^n sebagai contoh utama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memverifikasi bahwa R^n adalah ruang vektor dengan operasi komponen.
@@ -9048,6 +9437,8 @@
 <details>
 <summary><strong>B. Ruang matriks berordo m×n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa himpunan matriks berordo m×n membentuk ruang vektor.
 - **Cakupan:** Ruang M_{m×n} dengan penjumlahan matriks dan perkalian skalar.
@@ -9064,6 +9455,8 @@
 
 <details>
 <summary><strong>C. Ruang polinomial berderajat paling banyak n</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa himpunan polinomial berderajat paling banyak n membentuk ruang vektor.
@@ -9082,6 +9475,8 @@
 <details>
 <summary><strong>D. Ruang fungsi real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali himpunan fungsi real sebagai ruang vektor dengan penjumlahan titik demi titik.
 - **Cakupan:** Ruang fungsi real pada himpunan S dan contoh himpunan fungsi kontinu.
@@ -9098,6 +9493,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ruang nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali ruang vektor paling kecil yang hanya memuat vektor nol.
@@ -9118,14 +9515,12 @@
 <details>
 <summary><strong>Bab 4: Subruang</strong></summary>
 
-**Fokus bab:** Subruang, uji subruang, dan subruang yang diperoleh dari solusi sistem homogen, irisan, serta jumlah.
-
-**Capaian bab:** Pembaca dapat menguji subruang dengan tiga syarat, menentukan subruang dari sistem homogen, dan menjelaskan mengapa gabungan dua subruang umumnya bukan subruang.
-
-**Batas bab:** Subruang di R^n dan ruang yang diberikan secara eksplisit. Basis subruang dibahas di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi subruang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan apakah himpunan bagian suatu ruang vektor merupakan subruang.
@@ -9144,6 +9539,8 @@
 <details>
 <summary><strong>B. Uji subruang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai uji tiga syarat untuk memeriksa subruang dengan cepat.
 - **Cakupan:** Syarat tidak kosong atau 0 ∈ W, tertutup terhadap penjumlahan, dan tertutup terhadap perkalian skalar.
@@ -9160,6 +9557,8 @@
 
 <details>
 <summary><strong>C. Subruang sebagai himpunan solusi homogen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali himpunan solusi sistem homogen sebagai subruang.
@@ -9178,6 +9577,8 @@
 <details>
 <summary><strong>D. Irisan dan jumlah subruang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa apakah irisan dan jumlah dua subruang tetap merupakan subruang.
 - **Cakupan:** Irisan dua subruang selalu subruang; gabungan dua subruang umumnya bukan subruang.
@@ -9194,6 +9595,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: garis tergeser</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa garis yang tidak melalui titik asal bukan subruang.
@@ -9214,14 +9617,12 @@
 <details>
 <summary><strong>Bab 5: Kombinasi linear dan rentang</strong></summary>
 
-**Fokus bab:** Kombinasi linear vektor, rentang sebagai subruang yang dibangkitkan, dan pemeriksaan apakah suatu vektor berada di rentang.
-
-**Capaian bab:** Pembaca dapat menyatakan vektor sebagai kombinasi linear, menentukan rentang himpunan vektor, dan memeriksa keanggotaan rentang melalui sistem linear.
-
-**Batas bab:** Kombinasi linear dan rentang pada ruang R^n. Kebebasan linear dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kombinasi linear vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan vektor sebagai kombinasi linear dari vektor lain dengan skalar tertentu.
@@ -9240,6 +9641,8 @@
 <details>
 <summary><strong>B. Rentang sebagai subruang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan rentang dari himpunan vektor sebagai subruang yang dibangkitkan.
 - **Cakupan:** Rentang span(S) adalah himpunan semua kombinasi linear vektor di S.
@@ -9256,6 +9659,8 @@
 
 <details>
 <summary><strong>C. Himpunan merentang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa apakah suatu himpunan vektor merentang seluruh ruang.
@@ -9274,6 +9679,8 @@
 <details>
 <summary><strong>D. Menguji keanggotaan rentang melalui sistem</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan apakah vektor b berada di rentang vektor v₁, ⋯, vₖ.
 - **Cakupan:** b ∈ span{v₁, ⋯, vₖ} jika dan hanya jika sistem dengan kolom v₁, ⋯, vₖ konsisten untuk b.
@@ -9290,6 +9697,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: rentang himpunan kosong dan vektor nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali rentang himpunan kosong dan rentang yang hanya memuat vektor nol.
@@ -9310,14 +9719,12 @@
 <details>
 <summary><strong>Bab 6: Kebebasan dan ketergantungan linear</strong></summary>
 
-**Fokus bab:** Definisi kebebasan linear dan ketergantungan linear, pemeriksaannya dengan sistem homogen, serta sifat-sifat dasarnya.
-
-**Capaian bab:** Pembaca dapat menentukan apakah himpunan vektor bebas linear, menjelaskan ketergantungan melalui kombinasi nontrivial, dan memakai rank atau bentuk eselon untuk pemeriksaan.
-
-**Batas bab:** Kebebasan linear pada himpunan berhingga vektor di R^n dan ruang vektor umum. Basis dibahas di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi kebebasan linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan definisi kebebasan linear dan ketergantungan linear secara formal.
@@ -9336,6 +9743,8 @@
 <details>
 <summary><strong>B. Pemeriksaan melalui sistem homogen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan sistem homogen untuk memeriksa kebebasan linear.
 - **Cakupan:** Kolom matriks A bebas linear jika dan hanya jika Ax = 0 hanya memiliki solusi trivial.
@@ -9352,6 +9761,8 @@
 
 <details>
 <summary><strong>C. Sifat dasar kebebasan linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan sifat kebebasan linear yang sering dipakai dalam pembuktian.
@@ -9370,6 +9781,8 @@
 <details>
 <summary><strong>D. Ketergantungan linear dan vektor berlebih</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengidentifikasi vektor yang dapat dibuang tanpa mengubah rentang.
 - **Cakupan:** Jika v_j merupakan kombinasi linear vektor lain, maka span tanpa v_j sama dengan span seluruh himpunan.
@@ -9386,6 +9799,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: himpunan kosong dan himpunan satu vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kebebasan linear pada himpunan kosong dan himpunan dengan satu vektor.
@@ -9406,14 +9821,12 @@
 <details>
 <summary><strong>Bab 7: Basis</strong></summary>
 
-**Fokus bab:** Definisi basis sebagai himpunan yang bebas linear dan merentang, cara memperoleh basis dari himpunan merentang, serta basis standar.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan adalah basis, membentuk basis dari himpunan merentang, dan menyebutkan basis standar R^n.
-
-**Batas bab:** Basis pada ruang berdimensi hingga. Dimensi sebagai jumlah unsur basis dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan basis sebagai himpunan yang bebas linear dan merentang ruang.
@@ -9432,6 +9845,8 @@
 <details>
 <summary><strong>B. Basis dari himpunan merentang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membentuk basis dari himpunan merentang dengan membuang vektor berlebih.
 - **Cakupan:** Setiap himpunan merentang yang tidak bebas linear mengandung himpunan bagian yang merupakan basis.
@@ -9448,6 +9863,8 @@
 
 <details>
 <summary><strong>C. Basis dari himpunan bebas linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperluas himpunan bebas linear menjadi basis dengan menambah vektor.
@@ -9466,6 +9883,8 @@
 <details>
 <summary><strong>D. Basis standar R^n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyebutkan basis standar R^n dan memeriksa bahwa himpunan tersebut adalah basis.
 - **Cakupan:** Basis standar e₁, ⋯, eₙ dengan eᵢ memiliki 1 pada posisi ke-i dan 0 di tempat lain.
@@ -9482,6 +9901,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: basis dari ruang nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali basis ruang nol dan peran himpunan kosong sebagai basis.
@@ -9502,14 +9923,12 @@
 <details>
 <summary><strong>Bab 8: Dimensi</strong></summary>
 
-**Fokus bab:** Dimensi ruang vektor sebagai banyaknya unsur basis, kesamaan dimensi pada semua basis, dan dimensi ruang standar.
-
-**Capaian bab:** Pembaca dapat menentukan dimensi ruang vektor dari basisnya, memakai dimensi untuk menilai kebebasan dan rentang, serta menghitung dimensi ruang matriks dan polinomial.
-
-**Batas bab:** Dimensi pada ruang berdimensi hingga. Ruang berdimensi tak hingga tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi dimensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan dimensi ruang vektor sebagai banyaknya unsur sebuah basis.
@@ -9528,6 +9947,8 @@
 <details>
 <summary><strong>B. Dimensi ruang standar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan dimensi R^n, M_{m×n}, dan P_n dari basis standarnya.
 - **Cakupan:** dim R^n = n, dim M_{m×n} = mn, dan dim P_n = n + 1.
@@ -9544,6 +9965,8 @@
 
 <details>
 <summary><strong>C. Dimensi ruang nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan dimensi ruang nol dan memahami peran basis kosong.
@@ -9562,6 +9985,8 @@
 <details>
 <summary><strong>D. Dimensi subruang dan perbandingan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan dimensi dua ruang dan dimensi subruangnya.
 - **Cakupan:** Jika W subruang dari V berdimensi hingga, maka dim W ≤ dim V.
@@ -9578,6 +10003,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: dimensi tidak berubah oleh pilihan basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa bahwa dimensi tetap sama walaupun basis yang dipilih berbeda.
@@ -9598,14 +10025,12 @@
 <details>
 <summary><strong>Bab 9: Koordinat terhadap basis</strong></summary>
 
-**Fokus bab:** Koordinat vektor terhadap basis terurut, penentuan koordinat dengan sistem linear, dan penggunaan koordinat untuk mewakili vektor.
-
-**Capaian bab:** Pembaca dapat menentukan koordinat vektor terhadap basis terurut, memeriksa hasilnya, dan menjelaskan perbedaan antara vektor dan koordinatnya.
-
-**Batas bab:** Koordinat terhadap basis terurut pada ruang berdimensi hingga. Matriks transisi dibahas di Bab 15.
+**Catatan:**
 
 <details>
 <summary><strong>A. Basis terurut dan koordinat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan basis terurut dan koordinat vektor terhadap basis tersebut.
@@ -9624,6 +10049,8 @@
 <details>
 <summary><strong>B. Menentukan koordinat dengan sistem linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan koordinat vektor terhadap basis dengan menyelesaikan sistem linear.
 - **Cakupan:** Koordinat c memenuhi Bc = v, dengan kolom B adalah unsur basis.
@@ -9640,6 +10067,8 @@
 
 <details>
 <summary><strong>C. Koordinat dalam ruang polinomial dan matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan koordinat polinomial dan matriks terhadap basis standar ruang tersebut.
@@ -9658,6 +10087,8 @@
 <details>
 <summary><strong>D. Koordinat sebagai pemetaan linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memahami bahwa pemetaan v ↦ [v]_B bersifat linear dan bijektif.
 - **Cakupan:** [u + v]_B = [u]_B + [v]_B dan [cv]_B = c[v]_B.
@@ -9674,6 +10105,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: vektor nol dan basis tidak lengkap</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali koordinat vektor nol dan akibat jika himpunan bukan basis.
@@ -9694,14 +10127,12 @@
 <details>
 <summary><strong>Bab 10: Ruang null matriks</strong></summary>
 
-**Fokus bab:** Ruang null sebagai himpunan solusi Ax = 0, cara menentukan basisnya dari bentuk RREF, dan hubungannya dengan sistem homogen.
-
-**Capaian bab:** Pembaca dapat menentukan ruang null suatu matriks, menyatakan solusinya sebagai kombinasi linear vektor basis, dan menghitung nulitas.
-
-**Batas bab:** Ruang null matriks atas bilangan real. Ruang kolom dan ruang baris dibahas di Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ruang null</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan ruang null matriks sebagai himpunan semua solusi Ax = 0.
@@ -9720,6 +10151,8 @@
 <details>
 <summary><strong>B. Menentukan basis ruang null</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan basis ruang null dari bentuk eselon tereduksi.
 - **Cakupan:** Setiap variabel bebas menghasilkan satu vektor basis dalam solusi umum Ax = 0.
@@ -9736,6 +10169,8 @@
 
 <details>
 <summary><strong>C. Solusi umum dan kombinasi linear vektor basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis solusi umum Ax = 0 sebagai kombinasi linear vektor basis ruang null.
@@ -9754,6 +10189,8 @@
 <details>
 <summary><strong>D. Nulitas dan hubungan dengan rank</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung nulitas matriks dan mengaitkannya dengan jumlah kolom serta rank.
 - **Cakupan:** Nulitas(A) = dim Nul(A) = n − rank(A).
@@ -9770,6 +10207,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks nol dan matriks invertibel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan ruang null pada kasus matriks nol dan matriks berinvers.
@@ -9790,14 +10229,12 @@
 <details>
 <summary><strong>Bab 11: Ruang kolom dan ruang baris</strong></summary>
 
-**Fokus bab:** Ruang kolom dan ruang baris matriks sebagai ruang yang dibentuk oleh kolom dan baris, serta cara menentukan basisnya.
-
-**Capaian bab:** Pembaca dapat menentukan basis ruang kolom dan ruang baris, menjelaskan hubungannya dengan sistem Ax = b, dan membandingkan dimensinya.
-
-**Batas bab:** Ruang kolom dan ruang baris pada matriks atas bilangan real. Teorema dimensi lengkap dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ruang kolom</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan ruang kolom sebagai rentang kolom-kolom matriks.
@@ -9816,6 +10253,8 @@
 <details>
 <summary><strong>B. Basis ruang kolom</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan basis ruang kolom dengan memilih kolom asal yang bersesuaian dengan kolom pivot.
 - **Cakupan:** Kolom asal A yang bersesuaian dengan kolom pivot RREF membentuk basis Col(A).
@@ -9832,6 +10271,8 @@
 
 <details>
 <summary><strong>C. Definisi ruang baris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan ruang baris sebagai rentang baris-baris matriks.
@@ -9850,6 +10291,8 @@
 <details>
 <summary><strong>D. Basis ruang baris</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan basis ruang baris melalui bentuk eselon baris.
 - **Cakupan:** Baris tidak nol dari RREF A membentuk basis Row(A).
@@ -9866,6 +10309,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ruang kolom dan ruang baris matriks nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan ruang kolom dan ruang baris pada matriks nol.
@@ -9886,14 +10331,12 @@
 <details>
 <summary><strong>Bab 12: Rank dan teorema dimensi</strong></summary>
 
-**Fokus bab:** Rank sebagai dimensi ruang kolom dan ruang baris, kesamaan keduanya, serta teorema rank-nulitas.
-
-**Capaian bab:** Pembaca dapat menghitung rank dengan dua cara, menjelaskan mengapa rank baris sama dengan rank kolom, dan memakai teorema rank-nulitas.
-
-**Batas bab:** Rank dan teorema dimensi pada matriks atas bilangan real. Penerapan pada transformasi linear dibahas di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rank dan teorema rank-nulitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan rank matriks sebagai dimensi ruang kolom dan teorema rank-nulitas.
@@ -9912,6 +10355,8 @@
 <details>
 <summary><strong>B. Rank baris sama dengan rank kolom</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan atau menggunakan fakta bahwa dimensi ruang baris sama dengan dimensi ruang kolom.
 - **Cakupan:** dim Row(A) = dim Col(A) = rank(A) untuk setiap matriks A.
@@ -9928,6 +10373,8 @@
 
 <details>
 <summary><strong>C. Rank transpos</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa rank transpos sama dengan rank matriks asal.
@@ -9946,6 +10393,8 @@
 <details>
 <summary><strong>D. Rank dan sistem linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan rank untuk menilai konsistensi dan jumlah solusi sistem Ax = b.
 - **Cakupan:** Sistem Ax = b konsisten jika dan hanya jika rank[A | b] = rank(A).
@@ -9962,6 +10411,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: rank nol dan rank penuh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali rank nol dan rank penuh pada matriks berordo m×n.
@@ -9982,14 +10433,12 @@
 <details>
 <summary><strong>Bab 13: Transformasi linear: definisi dan contoh</strong></summary>
 
-**Fokus bab:** Transformasi linear sebagai pemetaan antar ruang vektor yang mempertahankan penjumlahan dan perkalian skalar, serta contoh standarnya.
-
-**Capaian bab:** Pembaca dapat memeriksa linearitas suatu pemetaan, menyatakan transformasi matriks, dan membedakan pemetaan linear dari pemetaan tak linear.
-
-**Batas bab:** Transformasi linear antara ruang vektor atas R. Kernel dan citra dibahas di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi transformasi linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan definisi transformasi linear antara dua ruang vektor.
@@ -10008,6 +10457,8 @@
 <details>
 <summary><strong>B. Transformasi matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan transformasi T(x) = Ax sebagai transformasi linear.
 - **Cakupan:** Setiap matriks A berordo m×n mendefinisikan T: Rⁿ → Rᵐ dengan T(x) = Ax.
@@ -10024,6 +10475,8 @@
 
 <details>
 <summary><strong>C. Contoh transformasi linear geometris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali rotasi, refleksi, dan penskalaan sebagai transformasi linear di R².
@@ -10042,6 +10495,8 @@
 <details>
 <summary><strong>D. Contoh pemetaan yang bukan transformasi linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa kegagalan linearitas pada pemetaan yang tampak sederhana.
 - **Cakupan:** T(x) = x + 1 gagal karena T(0) = 1 ≠ 0.
@@ -10058,6 +10513,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: transformasi nol dan identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali transformasi nol dan transformasi identitas sebagai contoh linear.
@@ -10078,14 +10535,12 @@
 <details>
 <summary><strong>Bab 14: Kernel, citra, injektivitas, dan surjektivitas</strong></summary>
 
-**Fokus bab:** Kernel dan citra transformasi linear, syarat injektif dan surjektif, serta teorema dimensi untuk transformasi linear.
-
-**Capaian bab:** Pembaca dapat menentukan kernel dan citra suatu transformasi, memeriksa injektivitas dan surjektivitas, dan memakai dimensi untuk menilai hasilnya.
-
-**Batas bab:** Kernel dan citra pada transformasi linear berhingga dimensi. Representasi matriks dibahas di Bab 15.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kernel dan citra</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan kernel dan citra suatu transformasi linear.
@@ -10104,6 +10559,8 @@
 <details>
 <summary><strong>B. Injektivitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa apakah transformasi linear bersifat injektif melalui kernelnya.
 - **Cakupan:** T injektif jika dan hanya jika ker(T) = {0}.
@@ -10120,6 +10577,8 @@
 
 <details>
 <summary><strong>C. Surjektivitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa apakah transformasi linear bersifat surjektif melalui citranya.
@@ -10138,6 +10597,8 @@
 <details>
 <summary><strong>D. Teorema dimensi untuk transformasi linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan teorema dimensi untuk menghubungkan dimensi domain, kernel, dan citra.
 - **Cakupan:** dim V = dim ker(T) + dim R(T) untuk V berhingga dimensi.
@@ -10154,6 +10615,8 @@
 
 <details>
 <summary><strong>E. Kernel dan citra transformasi nol serta identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan kernel dan citra pada transformasi nol dan transformasi identitas.
@@ -10174,14 +10637,12 @@
 <details>
 <summary><strong>Bab 15: Representasi matriks dan perubahan basis</strong></summary>
 
-**Fokus bab:** Matriks representasi transformasi linear terhadap basis, matriks transisi antarbasis, dan hubungan antarrepresentasi.
-
-**Capaian bab:** Pembaca dapat menyusun matriks representasi transformasi terhadap basis yang diberikan, menghitung matriks transisi, dan memeriksa hasil representasi.
-
-**Batas bab:** Representasi transformasi linear pada ruang berdimensi hingga atas R. Nilai eigen dan diagonalisasi dibahas di Buku 08.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks representasi terhadap basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun matriks representasi transformasi linear terhadap basis domain dan kodomain.
@@ -10200,6 +10661,8 @@
 <details>
 <summary><strong>B. Matriks transisi antarbasis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung matriks transisi yang mengubah koordinat dari satu basis ke basis lain.
 - **Cakupan:** Jika P adalah matriks dengan kolom unsur basis B terhadap basis standar, maka [v]_E = P[v]_B.
@@ -10216,6 +10679,8 @@
 
 <details>
 <summary><strong>C. Representasi transformasi terhadap basis yang sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung matriks representasi suatu transformasi terhadap satu basis dengan rumus P⁻¹AP.
@@ -10234,6 +10699,8 @@
 <details>
 <summary><strong>D. Pemeriksaan representasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa matriks representasi dengan membandingkan T(v) dan hasil kali matriks dengan koordinat.
 - **Cakupan:** [T(v)]_C = [T]_{C←B}[v]_B untuk setiap v ∈ V.
@@ -10251,6 +10718,8 @@
 <details>
 <summary><strong>E. Kasus batas: representasi dan rank</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali bahwa representasi berbeda untuk basis berbeda tetapi rank transformasi tetap.
 - **Cakupan:** Matriks representasi terhadap basis berbeda bersifat serupa, dan rank tetap sama.
@@ -10267,44 +10736,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 08: Nilai Eigen dan Diagonalisasi: Spektrum dan Dinamika Linear</strong></summary>
-
-**Fokus:** Nilai eigen dan vektor eigen, polinomial karakteristik, ruang eigen dan multiplisitas, kriteria diagonalisasi, pangkat matriks, sistem dinamik diskret, matriks simetris, dan teorema spektral dalam dimensi hingga.
-
-**Level:** Menengah hingga lanjut
-
-**Posisi dalam seri:** Buku kedelapan cabang Aljabar. Buku ini bergantung pada Buku 06 (determinan, invers, dan rank) dan Buku 07 (basis, dimensi, ruang null, dan transformasi linear). Buku ini menjadi tujuan lanjutan langsung bagi Buku 06 dan Buku 07, yang keduanya mengecualikan nilai eigen dari cakupannya.
-
-**Prasyarat:** Operasi matriks, invers, rank, dan determinan dari Buku 06 (Bab 1 sampai Bab 13, dengan Bab 15 untuk pemeriksaan hasil); bentuk eselon dan sistem homogen dari Buku 05 (Bab 7 dan Bab 11); ruang null, basis, dimensi, koordinat, dan transformasi linear dari Buku 07; polinomial, akar, dan multiplisitas dari Buku 03 Bab 7 sampai Bab 10; bilangan kompleks dasar dari Buku 09 Bab 2 sampai Bab 4, serta konjugasi dan pasangan akar pada Bab 12, untuk Bab 14 (pengenalan minimum sudah diberikan di Bab 14 sendiri).
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 6 merupakan jalur inti: nilai eigen, ruang eigen, multiplisitas, dan kriteria diagonalisasi. Bab 7 sampai Bab 9 menerapkan diagonalisasi pada konstruksi matriks, pangkat, dan sistem diskret. Bab 10 sampai Bab 14 membahas kasus khusus dan perluasan. Bab 15 merangkum interpretasi dan verifikasi.
-
-**Tujuan buku:** Membangun kemampuan menghitung spektrum matriks, menentukan apakah matriks dapat didiagonalkan, dan memakai basis eigen untuk menyederhanakan pangkat matriks serta sistem dinamik linear.
-
-**Cakupan:** Nilai dan vektor eigen; polinomial karakteristik; ruang eigen dan multiplisitas; kriteria diagonalisasi dan konstruksi A = PDP⁻¹; pangkat matriks; sistem diskret x_{k+1} = Ax_k; matriks simetris dan ortogonalitas vektor eigen; teorema spektral dalam dimensi hingga; nilai eigen matriks segitiga dan blok; pengantar bentuk Jordan; nilai eigen atas medan real dan kompleks; verifikasi numerik.
-
-**Batas cakupan:** Tidak membahas teori spektral operator berdimensi tak hingga atau teori Jordan lengkap. Hasil kali dalam dan ortonormalitas hanya diperkenalkan seperlunya pada Bab 10 dan Bab 11.
-
-**Hasil belajar:** Menghitung polinomial karakteristik dan nilai eigen; menentukan ruang eigen dan multiplisitas; menguji diagonalisasi; menggunakan basis eigen untuk menghitung pangkat matriks; menerapkan teorema spektral pada matriks simetris real.
-
-**Pola evaluasi:** Nilai karakteristik, ruang eigen, pemeriksaan diagonalisasi, dan verifikasi A = PDP⁻¹.
+## Nilai Eigen dan Diagonalisasi: Spektrum dan Dinamika Linear
 
 <details>
 <summary><strong>Bab 1: Motivasi nilai eigen melalui transformasi</strong></summary>
 
-**Fokus bab:** Arah yang tidak berubah arah di bawah transformasi linear, serta peran skala sebagai nilai eigen.
-
-**Capaian bab:** Pembaca dapat mengenali vektor yang hanya diskalakan oleh suatu transformasi dan menjelaskan mengapa arah tersebut berguna.
-
-**Batas bab:** Motivasi geometris pada R² dan R³ dengan matriks berdimensi kecil. Persamaan nilai eigen secara formal dibahas di Bab 2.
+**Catatan:**
 
 <details>
 <summary><strong>A. Arah yang tetap di bawah transformasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengidentifikasi vektor yang arahnya tidak berubah ketika dikenai matriks A.
@@ -10323,6 +10767,8 @@
 <details>
 <summary><strong>B. Skala vektor yang tetap arah</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membaca faktor skala pada vektor yang hanya diregangkan oleh transformasi.
 - **Cakupan:** Jika Av = λv, maka λ menjadi faktor skala pada arah v.
@@ -10339,6 +10785,8 @@
 
 <details>
 <summary><strong>C. Sumbu transformasi dan vektor yang tidak tetap</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan vektor yang tetap arah dari vektor yang berubah arah di bawah transformasi.
@@ -10357,6 +10805,8 @@
 <details>
 <summary><strong>D. Mengapa arah tetap menyederhanakan perhitungan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa arah tetap memudahkan perhitungan pangkat dan transformasi berulang.
 - **Cakupan:** Jika Av = λv, maka Aᵏv = λᵏv untuk setiap bilangan asli k.
@@ -10373,6 +10823,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: vektor nol dan transformasi identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa vektor nol tidak dihitung sebagai vektor eigen.
@@ -10393,14 +10845,12 @@
 <details>
 <summary><strong>Bab 2: Persamaan nilai eigen dan vektor eigen</strong></summary>
 
-**Fokus bab:** Definisi formal nilai eigen dan vektor eigen melalui persamaan Av = λv, serta penulisannya sebagai sistem homogen.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu skalar dan vektor memenuhi persamaan nilai eigen, dan menulis syaratnya sebagai sistem homogen.
-
-**Batas bab:** Persamaan nilai eigen pada matriks persegi atas bilangan real. Polinomial karakteristik sebagai alat perhitungan dibahas di Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi nilai dan vektor eigen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan definisi nilai eigen λ dan vektor eigen v untuk matriks persegi A.
@@ -10419,6 +10869,8 @@
 <details>
 <summary><strong>B. Syarat vektor eigen tidak nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa vektor eigen harus tak nol dan menerapkan syarat tersebut.
 - **Cakupan:** Vektor nol memenuhi Av = λ0 untuk setiap λ, sehingga syarat v ≠ 0 wajib dinyatakan.
@@ -10435,6 +10887,8 @@
 
 <details>
 <summary><strong>C. Penulisan sebagai sistem homogen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengubah persamaan Av = λv menjadi sistem homogen (A − λI)v = 0.
@@ -10453,6 +10907,8 @@
 <details>
 <summary><strong>D. Nilai eigen sebagai syarat solusi tak nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa λ adalah nilai eigen jika dan hanya jika sistem (A − λI)v = 0 memiliki solusi tak nol.
 - **Cakupan:** λ nilai eigen A ⇔ ker(A − λI) ≠ {0} ⇔ det(A − λI) = 0.
@@ -10469,6 +10925,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks nol dan matriks identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali nilai eigen dan vektor eigen pada matriks nol dan matriks identitas.
@@ -10489,14 +10947,12 @@
 <details>
 <summary><strong>Bab 3: Polinomial karakteristik</strong></summary>
 
-**Fokus bab:** Polinomial karakteristik det(A − λI) sebagai alat untuk menghitung seluruh nilai eigen matriks berordo kecil.
-
-**Capaian bab:** Pembaca dapat menyusun dan memfaktorkan polinomial karakteristik matriks 2×2 dan 3×3, lalu membaca nilai eigen dari akarnya.
-
-**Batas bab:** Polinomial karakteristik untuk matriks berordo 2 dan 3 dengan entri real. Ruang eigen dan multiplisitasnya dibahas di Bab 4 dan Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi polinomial karakteristik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan polinomial karakteristik p_A(λ) = det(A − λI).
@@ -10515,6 +10971,8 @@
 <details>
 <summary><strong>B. Polinomial karakteristik matriks 2×2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung polinomial karakteristik matriks 2×2 dengan rumus λ² − (tr A)λ + det A.
 - **Cakupan:** Untuk A = [a b; c d], p_A(λ) = λ² − (a + d)λ + (ad − bc).
@@ -10531,6 +10989,8 @@
 
 <details>
 <summary><strong>C. Polinomial karakteristik matriks 3×3</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung polinomial karakteristik matriks 3×3 dengan ekspansi determinan.
@@ -10549,6 +11009,8 @@
 <details>
 <summary><strong>D. Akar polinomial karakteristik sebagai nilai eigen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa akar real dari polinomial karakteristik tepat merupakan nilai eigen.
 - **Cakupan:** λ adalah nilai eigen A jika dan hanya jika p_A(λ) = 0.
@@ -10565,6 +11027,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks nilpoten dan akar ganda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membaca polinomial karakteristik pada matriks dengan akar ganda.
@@ -10585,14 +11049,12 @@
 <details>
 <summary><strong>Bab 4: Ruang eigen dan multiplisitas geometrik</strong></summary>
 
-**Fokus bab:** Ruang eigen sebagai himpunan semua vektor eigen bersama vektor nol untuk satu nilai eigen, serta dimensinya sebagai multiplisitas geometrik.
-
-**Capaian bab:** Pembaca dapat menentukan basis ruang eigen untuk setiap nilai eigen dan menghitung multiplisitas geometriknya.
-
-**Batas bab:** Ruang eigen pada matriks berordo kecil dengan nilai eigen real. Perbandingan dengan multiplisitas aljabar dibahas di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ruang eigen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan ruang eigen E_λ sebagai himpunan semua vektor v dengan Av = λv.
@@ -10611,6 +11073,8 @@
 <details>
 <summary><strong>B. Menentukan basis ruang eigen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan basis ruang eigen dengan menyelesaikan (A − λI)v = 0 lewat reduksi baris.
 - **Cakupan:** Setiap variabel bebas menghasilkan satu vektor basis pada E_λ.
@@ -10627,6 +11091,8 @@
 
 <details>
 <summary><strong>C. Multiplisitas geometrik sebagai dimensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan multiplisitas geometrik nilai eigen sebagai dimensi ruang eigennya.
@@ -10645,6 +11111,8 @@
 <details>
 <summary><strong>D. Ruang eigen sebagai subruang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan uji subruang untuk memeriksa bahwa ruang eigen tertutup terhadap penjumlahan dan skalar.
 - **Cakupan:** Jika u, v ∈ E_λ dan c ∈ R, maka A(u + v) = λ(u + v) dan A(cv) = λ(cv).
@@ -10661,6 +11129,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nilai yang bukan nilai eigen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ruang eigen untuk nilai yang bukan nilai eigen hanya memuat vektor nol.
@@ -10681,14 +11151,12 @@
 <details>
 <summary><strong>Bab 5: Multiplisitas aljabar dan perbandingannya</strong></summary>
 
-**Fokus bab:** Multiplisitas aljabar sebagai pangkat akar dalam polinomial karakteristik, dan perbandingannya dengan multiplisitas geometrik.
-
-**Capaian bab:** Pembaca dapat menghitung multiplisitas aljabar dan geometrik, lalu menyatakan hubungan keduanya pada contoh matriks.
-
-**Batas bab:** Multiplisitas pada matriks berordo kecil dengan akar real. Kriteria diagonalisasi lengkap dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi multiplisitas aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan multiplisitas aljabar am(λ) sebagai pangkat faktor (λ − λ₀) dalam p_A(λ).
@@ -10707,6 +11175,8 @@
 <details>
 <summary><strong>B. Hubungan multiplisitas geometrik dan aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan dan menerapkan ketaksamaan 1 ≤ mg(λ) ≤ am(λ) untuk setiap nilai eigen.
 - **Cakupan:** mg(λ) ≤ am(λ) untuk setiap nilai eigen λ dari matriks persegi.
@@ -10723,6 +11193,8 @@
 
 <details>
 <summary><strong>C. Contoh akar ganda dengan ruang eigen penuh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung akar ganda yang memiliki ruang eigen dengan dimensi sama dengan multiplisitas aljabar.
@@ -10741,6 +11213,8 @@
 <details>
 <summary><strong>D. Akibat untuk diagonalisasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa jumlah dimensi ruang eigen harus mencapai n agar matriks dapat didiagonalkan.
 - **Cakupan:** Jika jumlah mg(λ) atas semua nilai eigen sama dengan n, maka diperoleh n vektor eigen bebas linear.
@@ -10757,6 +11231,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar ganda tanpa ruang eigen penuh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus akar ganda yang ruang eigennya lebih kecil daripada multiplisitas aljabarnya.
@@ -10777,14 +11253,12 @@
 <details>
 <summary><strong>Bab 6: Kriteria diagonalisasi</strong></summary>
 
-**Fokus bab:** Definisi matriks yang dapat didiagonalkan dan kriteria berbasis jumlah vektor eigen yang bebas linear.
-
-**Capaian bab:** Pembaca dapat memutuskan apakah suatu matriks dapat didiagonalkan dengan memeriksa multiplisitas dan dimensi ruang eigen.
-
-**Batas bab:** Kriteria untuk matriks berordo kecil dengan nilai eigen real. Pembentukan matriks P dan D diuraikan di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi matriks yang dapat didiagonalkan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan definisi matriks yang dapat didiagonalkan melalui A = PDP⁻¹.
@@ -10803,6 +11277,8 @@
 <details>
 <summary><strong>B. Kriteria n vektor eigen bebas linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa A dapat didiagonalkan jika dan hanya jika Rⁿ memiliki basis dari vektor eigen A.
 - **Cakupan:** A dapat didiagonalkan ⇔ terdapat n vektor eigen yang bebas linear.
@@ -10819,6 +11295,8 @@
 
 <details>
 <summary><strong>C. Kriteria multiplisitas dan dimensi ruang eigen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan kriteria dengan membandingkan multiplisitas geometrik dan aljabar untuk setiap nilai eigen.
@@ -10837,6 +11315,8 @@
 <details>
 <summary><strong>D. Menguji diagonalisasi pada matriks 3×3</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menguji apakah matriks 3×3 dapat didiagonalkan dengan langkah sistematis.
 - **Cakupan:** Urutannya: hitung p_A, tentukan nilai eigen dan am, hitung mg, lalu bandingkan mg dengan am.
@@ -10853,6 +11333,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks defektif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali matriks defektif yang tidak dapat didiagonalkan walaupun nilai eigennya real.
@@ -10873,14 +11355,12 @@
 <details>
 <summary><strong>Bab 7: Membangun matriks diagonal dan basis eigen</strong></summary>
 
-**Fokus bab:** Konstruksi matriks P dan D dari basis vektor eigen, termasuk urutan kolom dan perhitungan P⁻¹.
-
-**Capaian bab:** Pembaca dapat menyusun P dan D untuk matriks yang dapat didiagonalkan, memverifikasi AP = PD, dan menghitung P⁻¹ untuk ordo 2.
-
-**Batas bab:** Konstruksi untuk matriks berordo 2 dan 3 yang dapat didiagonalkan. Kriteria keterdiagonalan dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Menyusun P dari vektor eigen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun matriks P yang kolomnya merupakan basis vektor eigen.
@@ -10899,6 +11379,8 @@
 <details>
 <summary><strong>B. Menyusun D dari nilai eigen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun matriks diagonal D yang entri diagonalnya merupakan nilai eigen sesuai urutan P.
 - **Cakupan:** Jika Pᵢ adalah kolom ke-i dan Pᵢ merupakan vektor eigen untuk λᵢ, maka D = diag(λ₁, ⋯, λₙ).
@@ -10915,6 +11397,8 @@
 
 <details>
 <summary><strong>C. Verifikasi AP = PD</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa hasil konstruksi dengan memverifikasi AP = PD.
@@ -10933,6 +11417,8 @@
 <details>
 <summary><strong>D. Menghitung P⁻¹ untuk matriks 2×2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung invers P untuk ordo 2 agar dapat menulis A = PDP⁻¹.
 - **Cakupan:** Untuk P = [a b; c d] dengan ad − bc ≠ 0, P⁻¹ = (1/(ad − bc)) [d −b; −c a].
@@ -10949,6 +11435,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: urutan kolom tidak sesuai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa menukar kolom P harus disertai penukaran entri D.
@@ -10969,14 +11457,12 @@
 <details>
 <summary><strong>Bab 8: Pangkat matriks melalui diagonalisasi</strong></summary>
 
-**Fokus bab:** Perhitungan Aᵏ melalui A = PDP⁻¹ sehingga Aᵏ = PDᵏP⁻¹, dengan Dᵏ mudah dihitung.
-
-**Capaian bab:** Pembaca dapat menghitung pangkat matriks yang dapat didiagonalkan dengan rumus PDᵏP⁻¹ dan memeriksa hasilnya terhadap perkalian langsung.
-
-**Batas bab:** Pangkat bilangan asli dan nol untuk matriks yang dapat didiagonalkan. Matriks defektif memakai bentuk Jordan dan hanya diperkenalkan pada Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rumus A^k = PD^kP⁻¹</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan rumus pangkat Aᵏ dari diagonalisasi A = PDP⁻¹.
@@ -10995,6 +11481,8 @@
 <details>
 <summary><strong>B. Pangkat matriks diagonal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung pangkat matriks diagonal dengan memangkatkan setiap entri diagonal.
 - **Cakupan:** diag(d₁, ⋯, dₙ)ᵏ = diag(d₁ᵏ, ⋯, dₙᵏ) untuk setiap k bilangan asli.
@@ -11011,6 +11499,8 @@
 
 <details>
 <summary><strong>C. Contoh pangkat 2×2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung A³ untuk matriks 2×2 yang dapat didiagonalkan.
@@ -11029,6 +11519,8 @@
 <details>
 <summary><strong>D. Pangkat dengan nilai eigen nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung pangkat matriks yang memiliki nilai eigen nol dengan rumus diagonalisasi.
 - **Cakupan:** Untuk nilai eigen 0 dan k ≥ 1, 0ᵏ = 0, sehingga entri diagonal yang bersesuaian menjadi nol.
@@ -11045,6 +11537,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pangkat nol dan matriks tidak dapat didiagonalkan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan A⁰ dan menjelaskan bahwa rumus diagonalisasi tidak berlaku untuk matriks defektif.
@@ -11065,14 +11559,12 @@
 <details>
 <summary><strong>Bab 9: Sistem dinamik diskret linear</strong></summary>
 
-**Fokus bab:** Model sistem linear diskret x_{k+1} = Ax_k dan solusinya melalui nilai eigen serta vektor eigen.
-
-**Capaian bab:** Pembaca dapat menulis solusi sistem diskret dengan nilai eigen, menafsirkan kestabilan, dan memeriksa solusi pada langkah awal.
-
-**Batas bab:** Sistem diskret linear dengan matriks yang dapat didiagonalkan. Sistem kontinu dan kestabilan nonlinear tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Model x_{k+1} = Ax_k</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan sistem diskret linear dan arti setiap komponennya.
@@ -11091,6 +11583,8 @@
 <details>
 <summary><strong>B. Solusi x_k = A^k x₀</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan solusi sistem diskret dengan pangkat matriks dan keadaan awal.
 - **Cakupan:** xₖ = Aᵏx₀ untuk setiap k ≥ 0.
@@ -11107,6 +11601,8 @@
 
 <details>
 <summary><strong>C. Kestabilan berdasarkan nilai eigen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menafsirkan perilaku jangka panjang sistem dari besar nilai eigennya.
@@ -11125,6 +11621,8 @@
 <details>
 <summary><strong>D. Model populasi dua kelompok</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan sistem diskret untuk memodelkan dua kelompok dengan aturan transisi tetap.
 - **Cakupan:** Jika xₖ = (uₖ, vₖ) menyatakan jumlah kelompok pada langkah k, maka x_{k+1} = Ax_k.
@@ -11141,6 +11639,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nilai eigen 1 dan −1</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menganalisis sistem dengan nilai eigen 1 dan −1 yang tidak meluruh atau tumbuh.
@@ -11161,14 +11661,12 @@
 <details>
 <summary><strong>Bab 10: Matriks simetris dan ortogonalitas eigen</strong></summary>
 
-**Fokus bab:** Sifat khusus matriks simetris real, yaitu nilai eigen real dan vektor eigen dari nilai berbeda yang saling ortogonal.
-
-**Capaian bab:** Pembaca dapat memeriksa kesimetrisan, menghitung vektor eigen ortogonal, dan menjelaskan mengapa sifat ini memudahkan diagonalisasi.
-
-**Batas bab:** Matriks simetris real berordo kecil. Hasil kali dalam Euclides dan ortonormalitas diperkenalkan seperlunya di bab ini dan Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks simetris dan nilai eigen real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengidentifikasi matriks simetris dan menjelaskan bahwa nilai eigennya real.
@@ -11187,6 +11685,8 @@
 <details>
 <summary><strong>B. Vektor eigen dari nilai berbeda saling ortogonal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa vektor eigen untuk nilai eigen berbeda pada matriks simetris saling ortogonal.
 - **Cakupan:** Jika Av = λv, Aw = μw, dan λ ≠ μ, maka v·w = 0 untuk A simetris.
@@ -11203,6 +11703,8 @@
 
 <details>
 <summary><strong>C. Contoh simetris 2×2 dengan vektor eigen ortogonal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung nilai dan vektor eigen matriks simetris 2×2 lalu memeriksa ortogonalitasnya.
@@ -11221,6 +11723,8 @@
 <details>
 <summary><strong>D. Diagonalisasi ortogonal sebagai ulasan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengulas bahwa matriks simetris real selalu dapat didiagonalkan dengan basis ortonormal.
 - **Cakupan:** Jika A simetris real, maka terdapat matriks ortogonal Q dengan A = QDQᵀ.
@@ -11237,6 +11741,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nilai eigen berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali matriks simetris dengan nilai eigen berulang dan memilih basis ortogonal pada ruang eigennya.
@@ -11257,14 +11763,12 @@
 <details>
 <summary><strong>Bab 11: Teorema spektral dalam dimensi hingga</strong></summary>
 
-**Fokus bab:** Teorema spektral untuk matriks simetris real, yaitu A = QDQᵀ dengan Q ortogonal dan D diagonal bernilai real.
-
-**Capaian bab:** Pembaca dapat menyatakan dekomposisi spektral suatu matriks simetris 2×2 dan memverifikasinya dengan perkalian langsung.
-
-**Batas bab:** Teorema spektral pada R^n berhingga dimensi dengan matriks simetris real. Operator berdimensi tak hingga tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan teorema spektral</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema spektral untuk matriks simetris real berordo n.
@@ -11283,6 +11787,8 @@
 <details>
 <summary><strong>B. Matriks ortogonal dan inversnya</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan sifat matriks ortogonal yang dipakai pada teorema spektral.
 - **Cakupan:** Q ortogonal jika QᵀQ = QQᵀ = I, sehingga Q⁻¹ = Qᵀ.
@@ -11299,6 +11805,8 @@
 
 <details>
 <summary><strong>C. Menyusun Q dari vektor eigen ortonormal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membentuk basis ortonormal dari vektor eigen, termasuk pada ruang eigen berdimensi lebih dari satu.
@@ -11317,6 +11825,8 @@
 <details>
 <summary><strong>D. Dekomposisi spektral A = Σ λᵢ uᵢuᵢᵀ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menulis A sebagai jumlah proyeksi bernilai nilai eigen dikalikan dengan vektor satuan.
 - **Cakupan:** A = Σ λᵢ uᵢuᵢᵀ dengan uᵢ vektor eigen ortonormal untuk λᵢ.
@@ -11333,6 +11843,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nilai eigen berulang pada dekomposisi spektral</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan dekomposisi spektral pada matriks dengan nilai eigen berulang.
@@ -11353,14 +11865,12 @@
 <details>
 <summary><strong>Bab 12: Nilai eigen matriks segitiga dan blok</strong></summary>
 
-**Fokus bab:** Nilai eigen matriks segitiga dan blok diagonal dibaca langsung dari entri diagonal atau dari blok-bloknya.
-
-**Capaian bab:** Pembaca dapat menentukan nilai eigen matriks segitiga dan blok diagonal tanpa menyusun seluruh polinomial karakteristik secara manual.
-
-**Batas bab:** Matriks segitiga dan blok diagonal berordo kecil dengan entri real. Pola yang lebih umum untuk bentuk Jordan dibahas di Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Nilai eigen matriks segitiga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa nilai eigen matriks segitiga adalah entri pada diagonal utamanya.
@@ -11379,6 +11889,8 @@
 <details>
 <summary><strong>B. Contoh segitiga 3×3</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan nilai eigen matriks segitiga 3×3 dengan membaca diagonal.
 - **Cakupan:** Nilai eigen matriks segitiga 3×3 adalah a₁₁, a₂₂, dan a₃₃.
@@ -11395,6 +11907,8 @@
 
 <details>
 <summary><strong>C. Matriks blok diagonal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan nilai eigen matriks blok diagonal dari nilai eigen tiap blok.
@@ -11413,6 +11927,8 @@
 <details>
 <summary><strong>D. Polinomial karakteristik blok</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa polinomial karakteristik blok diagonal adalah hasil kali polinomial karakteristik blok-bloknya.
 - **Cakupan:** p_M(λ) = det(M − λI) = p_B(λ) · p_C(λ) untuk M = diag(B, C).
@@ -11429,6 +11945,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: entri diagonal berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali matriks segitiga dengan entri diagonal berulang yang belum tentu dapat didiagonalkan.
@@ -11449,14 +11967,12 @@
 <details>
 <summary><strong>Bab 13: Kegagalan diagonalitas dan bentuk Jordan pengantar</strong></summary>
 
-**Fokus bab:** Kasus matriks yang gagal didiagonalkan dan pengantar bentuk Jordan sebagai representasi pengganti.
-
-**Capaian bab:** Pembaca dapat mengenali matriks defektif, menjelaskan mengapa diagonalisasi gagal, dan membaca bentuk Jordan 2×2 sebagai pengganti.
-
-**Batas bab:** Bentuk Jordan 2×2 sebagai pengantar. Teori Jordan lengkap dan bentuk Jordan untuk ordo yang lebih besar tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Contoh matriks defektif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan matriks yang tidak dapat didiagonalkan walaupun nilai eigennya real.
@@ -11475,6 +11991,8 @@
 <details>
 <summary><strong>B. Ruang eigen berdimensi satu</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan ruang eigen pada matriks defektif yang berdimensi lebih kecil dari multiplisitas aljabar.
 - **Cakupan:** E₁ = N(A − I) = span{(1, 0)} untuk A = [1 1; 0 1].
@@ -11491,6 +12009,8 @@
 
 <details>
 <summary><strong>C. Blok Jordan 2×2 sebagai pengantar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan blok Jordan J = [λ 1; 0 λ] sebagai bentuk pengganti diagonal.
@@ -11509,6 +12029,8 @@
 <details>
 <summary><strong>D. Diagonalisasi sebagai kasus khusus</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan hubungan diagonalisasi dan bentuk Jordan, yaitu diagonal adalah bentuk Jordan tanpa entri 1.
 - **Cakupan:** Jika semua blok Jordan berukuran 1 × 1, maka matriks dapat didiagonalkan.
@@ -11525,6 +12047,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: matriks nilpoten</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali matriks nilpoten yang memiliki nilai eigen nol berulang dan tidak dapat didiagonalkan.
@@ -11545,14 +12069,12 @@
 <details>
 <summary><strong>Bab 14: Nilai eigen atas medan real dan kompleks</strong></summary>
 
-**Fokus bab:** Nilai eigen kompleks dari matriks real, vektor eigen kompleks, dan perbedaan diagonalisasi atas bilangan real dan kompleks.
-
-**Capaian bab:** Pembaca dapat menemukan nilai eigen kompleks dari matriks real, menulis vektor eigen kompleks, dan menjelaskan mengapa diagonalisasi real dapat gagal.
-
-**Batas bab:** Nilai eigen kompleks untuk matriks berordo 2 dengan entri real. Penggunaan bilangan kompleks secara umum dijelaskan di Buku 09.
+**Catatan:**
 
 <details>
 <summary><strong>A. Akar kompleks polinomial karakteristik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung nilai eigen kompleks dari matriks real ketika polinomial karakteristik tidak memiliki akar real.
@@ -11571,6 +12093,8 @@
 <details>
 <summary><strong>B. Rotasi tanpa nilai eigen real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa rotasi bidang tidak memiliki vektor eigen real untuk sudut yang bukan kelipatan π.
 - **Cakupan:** Rotasi 90° berlawanan arah jarum jam memiliki matriks [0 −1; 1 0].
@@ -11587,6 +12111,8 @@
 
 <details>
 <summary><strong>C. Vektor eigen kompleks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung vektor eigen kompleks untuk nilai eigen kompleks dari matriks real.
@@ -11605,6 +12131,8 @@
 <details>
 <summary><strong>D. Diagonalisasi atas kompleks dan atas real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan diagonalisasi atas bilangan kompleks dan atas bilangan real.
 - **Cakupan:** Atas C, A = [0 −1; 1 0] dapat didiagonalkan sebagai PDP⁻¹ dengan D = diag(i, −i).
@@ -11621,6 +12149,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar kompleks berpasangan pada matriks real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa akar kompleks dari matriks real selalu datang berpasangan konjugat.
@@ -11641,14 +12171,12 @@
 <details>
 <summary><strong>Bab 15: Interpretasi, verifikasi numerik, dan batas metode</strong></summary>
 
-**Fokus bab:** Interpretasi nilai eigen, pemeriksaan hasil melalui jejak dan determinan, serta batas metode perhitungan manual.
-
-**Capaian bab:** Pembaca dapat memeriksa hasil nilai eigen dengan dua cara, menafsirkan faktor skala, dan menjelaskan batas metode pada matriks besar.
-
-**Batas bab:** Pemeriksaan untuk matriks berordo kecil. Metode numerik untuk matriks berordo besar dan analisis galat tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Interpretasi nilai eigen sebagai faktor skala</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menafsirkan nilai eigen sebagai faktor pemanjangan atau pemendekan arah tertentu.
@@ -11667,6 +12195,8 @@
 <details>
 <summary><strong>B. Pemeriksaan jejak dan determinan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan jumlah nilai eigen dan hasil kali nilai eigen untuk memeriksa hasil.
 - **Cakupan:** Jumlah nilai eigen sama dengan jejak matriks, dan hasil kali nilai eigen sama dengan determinan.
@@ -11683,6 +12213,8 @@
 
 <details>
 <summary><strong>C. Verifikasi Av = λv</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa setiap pasangan nilai dan vektor eigen dengan menghitung Av dan λv.
@@ -11701,6 +12233,8 @@
 <details>
 <summary><strong>D. Batas metode untuk matriks berordo besar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa perhitungan akar polinomial karakteristik manual terbatas pada ordo kecil.
 - **Cakupan:** Untuk ordo besar, akar polinomial karakteristik sulit dihitung eksak dan biasanya memakai metode numerik.
@@ -11718,6 +12252,8 @@
 <details>
 <summary><strong>E. Kasus batas: skala vektor eigen tidak unik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa vektor eigen hanya unik sampai kelipatan nonnol dan mengapa normalisasi perlu disebut.
 - **Cakupan:** Jika v adalah vektor eigen, maka cv dengan c ≠ 0 juga vektor eigen dengan nilai eigen sama.
@@ -11734,44 +12270,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 09: Bilangan Kompleks: Operasi, Geometri, dan Polinomial</strong></summary>
-
-**Fokus:** Bentuk a+bi, operasi aljabar, konjugat, modulus, argumen, bentuk polar dan eksponensial, rumus De Moivre, akar ke-n, dan geometri bidang kompleks.
-
-**Level:** Dasar hingga menengah
-
-**Posisi dalam seri:** Buku kesembilan cabang Aljabar. Buku ini memberi penjelasan formal bilangan kompleks yang dirujuk oleh Buku 02 Bab 7 (solusi kompleks persamaan kuadrat) dan Buku 03 Bab 10 (faktorisasi atas bilangan kompleks). Buku 08 Bab 14 membahas nilai eigen atas medan kompleks dan bergantung pada buku ini. Buku ini fondasi rujukan, bukan kelanjutan linier dari Buku 08. Level Dasar hingga menengah menyatakan tingkat materi, bukan urutan sesudah Buku 08.
-
-**Prasyarat:** Bilangan real, persamaan elementer, trigonometri dasar, dan eksponen. Polinomial dan akar dari Buku 03 (terutama Bab 1 sampai Bab 4, serta Bab 8 sampai Bab 10 untuk Bab 1, Bab 11, dan Bab 12) sangat membantu.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 5 merupakan jalur inti aljabar kompleks. Bab 6 sampai Bab 10 membahas argumen, bentuk polar, dan akar. Bab 11 sampai Bab 14 membahas polinomial, konjugasi, transformasi, dan identitas. Bab 15 merangkum pemodelan dan pemeriksaan.
-
-**Tujuan buku:** Menghubungkan operasi bilangan kompleks dengan geometri bidang dan akar polinomial.
-
-**Cakupan:** Bentuk a+bi; kesamaan bilangan kompleks; penjumlahan, perkalian, dan pembagian; konjugat; modulus dan jarak; argumen; bentuk polar dan eksponensial; rumus De Moivre; akar ke-n; akar polinomial dan konjugasi; transformasi geometris sederhana; identitas trigonometri; pemodelan osilasi.
-
-**Batas cakupan:** Tidak membahas analisis kompleks, integral kontur, atau teori medan kompleks abstrak. Bilangan kompleks dibahas sebagai pasangan bilangan real dengan operasi aljabar, tanpa konstruksi aksiomatik.
-
-**Hasil belajar:** Menghitung operasi kompleks dalam bentuk kartesius dan polar; menggunakan konjugat, modulus, dan argumen; menerapkan rumus De Moivre untuk pangkat dan akar; menafsirkan akar kompleks polinomial.
-
-**Pola evaluasi:** Nilai operasi kartesius dan polar, perhitungan akar, argumen modulo 2π, dan interpretasi geometris.
+## Bilangan Kompleks: Operasi, Geometri, dan Polinomial
 
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan real</strong></summary>
 
-**Fokus bab:** Alasan bilangan real tidak memuat akar setiap persamaan kuadrat, dan munculnya satuan imajiner i.
-
-**Capaian bab:** Pembaca dapat menjelaskan mengapa x² + 1 = 0 tidak memiliki solusi real dan menyatakan i sebagai salah satu solusinya.
-
-**Batas bab:** Motivasi dan notasi awal bilangan kompleks. Operasi formal dibahas mulai Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Persamaan x² + 1 = 0</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan mengapa persamaan x² + 1 = 0 tidak memiliki solusi dalam bilangan real.
@@ -11790,6 +12301,8 @@
 <details>
 <summary><strong>B. Bidang kompleks sebagai pasangan bilangan real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bilangan kompleks sebagai pasangan terurut bilangan real pada bidang.
 - **Cakupan:** Setiap bilangan kompleks a + bi berpadanan dengan titik (a, b) pada bidang koordinat.
@@ -11806,6 +12319,8 @@
 
 <details>
 <summary><strong>C. Mengapa bilangan real tidak cukup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa persamaan kuadrat dengan diskriminan negatif memerlukan bilangan kompleks.
@@ -11824,6 +12339,8 @@
 <details>
 <summary><strong>D. Hubungan dengan faktorisasi polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa faktorisasi polinomial atas bilangan kompleks lebih lengkap daripada atas bilangan real.
 - **Cakupan:** x² + 1 = (x − i)(x + i) atas bilangan kompleks, tetapi tidak dapat difaktorkan atas R menjadi faktor linear.
@@ -11840,6 +12357,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar real berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus diskriminan nol, yaitu akar real berulang yang tidak memerlukan bilangan kompleks.
@@ -11860,14 +12379,12 @@
 <details>
 <summary><strong>Bab 2: Bentuk a+bi dan kesamaan bilangan kompleks</strong></summary>
 
-**Fokus bab:** Penulisan bilangan kompleks dalam bentuk z = a + bi, bagian real dan imajiner, serta syarat kesamaan dua bilangan kompleks.
-
-**Capaian bab:** Pembaca dapat membaca bagian real dan imajiner suatu bilangan kompleks, mengenali bilangan real dan imajiner murni, serta memeriksa kesamaan dua bilangan kompleks.
-
-**Batas bab:** Bentuk a+bi dan kesamaan bilangan kompleks. Operasi aljabar dibahas di Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk a+bi dan bagian-bagiannya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bilangan kompleks z dalam bentuk a + bi dan membaca bagian real serta imajinernya.
@@ -11886,6 +12403,8 @@
 <details>
 <summary><strong>B. Syarat kesamaan dua bilangan kompleks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan syarat dua bilangan kompleks sama dalam bentuk bagian real dan imajinernya.
 - **Cakupan:** a + bi = c + di jika dan hanya jika a = c dan b = d.
@@ -11902,6 +12421,8 @@
 
 <details>
 <summary><strong>C. Bilangan real dan imajiner murni</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bilangan real dan bilangan imajiner murni sebagai kasus khusus bentuk a + bi.
@@ -11920,6 +12441,8 @@
 <details>
 <summary><strong>D. Pangkat satuan imajiner</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung pangkat i dengan memakai i² = −1 secara berulang.
 - **Cakupan:** i² = −1, i³ = −i, i⁴ = 1, dan pola berulang setiap empat pangkat.
@@ -11936,6 +12459,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nol dan bilangan real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bentuk a + bi untuk nol dan bilangan real sebagai kasus batas.
@@ -11956,14 +12481,12 @@
 <details>
 <summary><strong>Bab 3: Penjumlahan, pengurangan, dan perkalian kompleks</strong></summary>
 
-**Fokus bab:** Operasi penjumlahan, pengurangan, dan perkalian bilangan kompleks dengan aturan i² = −1.
-
-**Capaian bab:** Pembaca dapat menghitung jumlah, selisih, dan hasil kali dua bilangan kompleks serta memangkatkannya dengan perkalian berulang.
-
-**Batas bab:** Operasi dasar penjumlahan, pengurangan, dan perkalian. Pembagian dan konjugat dibahas di Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penjumlahan dan pengurangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjumlahkan dan mengurangkan bilangan kompleks dengan memisahkan bagian real dan imajiner.
@@ -11982,6 +12505,8 @@
 <details>
 <summary><strong>B. Perkalian bilangan kompleks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung hasil kali dua bilangan kompleks dengan distribusi dan i² = −1.
 - **Cakupan:** (a + bi)(c + di) = (ac − bd) + (ad + bc)i.
@@ -11998,6 +12523,8 @@
 
 <details>
 <summary><strong>C. Sifat komutatif, asosiatif, dan distributif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan sifat dasar operasi bilangan kompleks yang sama dengan operasi bilangan real.
@@ -12016,6 +12543,8 @@
 <details>
 <summary><strong>D. Pangkat melalui perkalian berulang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung pangkat bilangan kompleks dengan perkalian berulang.
 - **Cakupan:** zⁿ = z · z ⋯ z (n faktor) untuk bilangan asli n.
@@ -12032,6 +12561,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hasil kali bernilai real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali hasil kali dua bilangan kompleks yang berupa bilangan real.
@@ -12052,14 +12583,12 @@
 <details>
 <summary><strong>Bab 4: Pembagian dan penggunaan konjugat</strong></summary>
 
-**Fokus bab:** Konjugat bilangan kompleks dan pembagian dengan mengalikan pembilang serta penyebut dengan konjugat penyebut.
-
-**Capaian bab:** Pembaca dapat menghitung konjugat, menghitung z z̄, dan membagi dua bilangan kompleks dalam bentuk a + bi.
-
-**Batas bab:** Konjugat dan pembagian bilangan kompleks dengan penyebut tak nol. Bentuk polar pembagian dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi konjugat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan konjugat z̄ dari bilangan kompleks z = a + bi.
@@ -12078,6 +12607,8 @@
 <details>
 <summary><strong>B. Hasil kali z z̄ dan modulus</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa z z̄ selalu bernilai real nonnegatif.
 - **Cakupan:** Hasil kali z z̄ menyatakan kuadrat modulus z sebagai bilangan real nonnegatif.
@@ -12094,6 +12625,8 @@
 
 <details>
 <summary><strong>C. Pembagian dengan mengalikan konjugat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung hasil bagi dua bilangan kompleks dengan mengalikan pembilang dan penyebut dengan konjugat penyebut.
@@ -12112,6 +12645,8 @@
 <details>
 <summary><strong>D. Sifat konjugat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan sifat dasar konjugat yang sering dipakai dalam perhitungan.
 - **Cakupan:** conj(z + w) = z̄ + w̄, conj(zw) = z̄ w̄, dan conj(z̄) = z.
@@ -12128,6 +12663,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembagian dengan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa pembagian dengan nol tidak terdefinisi pada bilangan kompleks.
@@ -12148,14 +12685,12 @@
 <details>
 <summary><strong>Bab 5: Modulus dan jarak pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Modulus sebagai panjang vektor pada bidang kompleks dan jarak antara dua bilangan kompleks.
-
-**Capaian bab:** Pembaca dapat menghitung modulus, menghitung jarak antara dua titik kompleks, dan memakai sifat perkalian modulus.
-
-**Batas bab:** Modulus dan jarak pada bidang kompleks dengan bilangan berhingga. Argumen sudut dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi modulus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan modulus |z| sebagai panjang vektor dari nol ke titik z.
@@ -12174,6 +12709,8 @@
 <details>
 <summary><strong>B. Jarak antara dua bilangan kompleks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung jarak antara dua titik kompleks z dan w sebagai |z − w|.
 - **Cakupan:** Jarak antara z dan w adalah |z − w|.
@@ -12190,6 +12727,8 @@
 
 <details>
 <summary><strong>C. Sifat perkalian modulus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggunakan sifat |zw| = |z||w| untuk menghitung modulus hasil kali.
@@ -12208,6 +12747,8 @@
 <details>
 <summary><strong>D. Ketaksamaan segitiga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan ketaksamaan segitiga |z + w| ≤ |z| + |w| pada bidang kompleks.
 - **Cakupan:** |z + w| ≤ |z| + |w| untuk setiap z, w ∈ C.
@@ -12224,6 +12765,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: modulus nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali modulus nol dan syaratnya pada bilangan kompleks.
@@ -12244,14 +12787,12 @@
 <details>
 <summary><strong>Bab 6: Argumen dan sudut bilangan kompleks</strong></summary>
 
-**Fokus bab:** Argumen bilangan kompleks tak nol sebagai sudut terhadap sumbu real positif, termasuk argumen utama dan argumen umum.
-
-**Capaian bab:** Pembaca dapat menentukan argumen utama dan argumen umum suatu bilangan kompleks tak nol dengan memperhatikan kuadran.
-
-**Batas bab:** Argumen dan sudut bilangan kompleks tak nol. Bentuk polar lengkap dibahas di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi argumen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan argumen arg z sebagai sudut θ dari sumbu real positif ke vektor z.
@@ -12270,6 +12811,8 @@
 <details>
 <summary><strong>B. Argumen utama</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memilih argumen utama Arg z dalam interval (−π, π].
 - **Cakupan:** Arg z adalah argumen z yang terletak pada interval (−π, π].
@@ -12286,6 +12829,8 @@
 
 <details>
 <summary><strong>C. Menentukan kuadran</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan argumen dengan memperhatikan kuadran agar tidak salah oleh fungsi arctan.
@@ -12304,6 +12849,8 @@
 <details>
 <summary><strong>D. Argumen hasil kali</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan sifat arg(zw) = arg z + arg w modulo 2π.
 - **Cakupan:** arg(zw) ≡ arg z + arg w (mod 2π) untuk z, w ≠ 0.
@@ -12320,6 +12867,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: sumbu dan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan argumen untuk bilangan yang terletak pada sumbu koordinat, serta mengenali nol yang tidak memiliki argumen.
@@ -12340,14 +12889,12 @@
 <details>
 <summary><strong>Bab 7: Bentuk polar dan bentuk eksponensial</strong></summary>
 
-**Fokus bab:** Penulisan z = r(cos θ + i sin θ) dan z = r e^{iθ} dengan rumus Euler.
-
-**Capaian bab:** Pembaca dapat mengubah bentuk kartesius ke polar dan sebaliknya, serta menulis bilangan kompleks dalam bentuk eksponensial.
-
-**Batas bab:** Bentuk polar dan eksponensial bilangan kompleks. Operasi perkalian dan pembagian dalam bentuk polar dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk polar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bilangan kompleks dalam bentuk polar z = r(cos θ + i sin θ).
@@ -12366,6 +12913,8 @@
 <details>
 <summary><strong>B. Rumus Euler</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan rumus Euler e^{iθ} = cos θ + i sin θ sebagai notasi bentuk eksponensial.
 - **Cakupan:** e^{iθ} = cos θ + i sin θ untuk setiap θ real.
@@ -12382,6 +12931,8 @@
 
 <details>
 <summary><strong>C. Dari kartesius ke polar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengubah bilangan kompleks a + bi ke bentuk r e^{iθ}.
@@ -12400,6 +12951,8 @@
 <details>
 <summary><strong>D. Dari polar ke kartesius</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengubah bentuk r e^{iθ} kembali ke bentuk a + bi.
 - **Cakupan:** r e^{iθ} = r cos θ + i r sin θ.
@@ -12416,6 +12969,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: representasi berulang dan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa sudut yang berbeda kelipatan 2π menghasilkan bilangan kompleks yang sama.
@@ -12436,14 +12991,12 @@
 <details>
 <summary><strong>Bab 8: Perkalian serta pembagian dalam bentuk polar</strong></summary>
 
-**Fokus bab:** Perkalian dan pembagian dalam bentuk polar yang mengalikan modulus dan menjumlahkan atau mengurangkan argumen.
-
-**Capaian bab:** Pembaca dapat menghitung hasil kali dan hasil bagi bilangan kompleks dalam bentuk polar dan mengubahnya kembali ke bentuk kartesius.
-
-**Batas bab:** Perkalian dan pembagian dalam bentuk polar. Pangkat umum dibahas di Bab 9.
+**Catatan:**
 
 <details>
 <summary><strong>A. Perkalian bentuk polar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengalikan dua bilangan kompleks dalam bentuk polar dengan mengalikan modulus dan menjumlahkan argumen.
@@ -12462,6 +13015,8 @@
 <details>
 <summary><strong>B. Pembagian bentuk polar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membagi dua bilangan kompleks dalam bentuk polar dengan membagi modulus dan mengurangkan argumen.
 - **Cakupan:** r₁e^{iθ₁} / (r₂e^{iθ₂}) = (r₁/r₂) e^{i(θ₁ − θ₂)} untuk r₂ > 0.
@@ -12478,6 +13033,8 @@
 
 <details>
 <summary><strong>C. Contoh pangkat tiga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa hasil perkalian berulang dengan bentuk polar.
@@ -12496,6 +13053,8 @@
 <details>
 <summary><strong>D. Kebalikan bilangan kompleks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung kebalikan 1/z dalam bentuk polar.
 - **Cakupan:** Jika z = re^{iθ} dengan r > 0, maka 1/z = (1/r) e^{−iθ}.
@@ -12512,6 +13071,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: sudut besar dan pembagian nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali sudut lebih dari 2π dan pembagian dengan nol pada bentuk polar.
@@ -12532,14 +13093,12 @@
 <details>
 <summary><strong>Bab 9: Rumus De Moivre dan pangkat bilangan kompleks</strong></summary>
 
-**Fokus bab:** Rumus De Moivre untuk pangkat bilangan kompleks dalam bentuk polar dan penerapannya pada identitas trigonometri sederhana.
-
-**Capaian bab:** Pembaca dapat menghitung pangkat bilangan kompleks dengan rumus De Moivre dan menurunkan identitas cos nθ serta sin nθ sederhana.
-
-**Batas bab:** Rumus De Moivre untuk pangkat bilangan bulat. Akar ke-n dibahas di Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rumus De Moivre</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan rumus De Moivre untuk pangkat bilangan kompleks dengan modulus satu.
@@ -12558,6 +13117,8 @@
 <details>
 <summary><strong>B. Pangkat bentuk polar umum</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memangkatkan bilangan kompleks dengan modulus tidak satu dalam bentuk polar.
 - **Cakupan:** (re^{iθ})ⁿ = rⁿ e^{inθ} untuk n bilangan bulat dan r > 0.
@@ -12574,6 +13135,8 @@
 
 <details>
 <summary><strong>C. Identitas cos 3θ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan identitas cos 3θ dari rumus De Moivre dan pemangkatan binomial.
@@ -12592,6 +13155,8 @@
 <details>
 <summary><strong>D. Pangkat dengan notasi eksponensial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan notasi eksponensial untuk menulis pangkat bilangan kompleks dengan singkat.
 - **Cakupan:** (re^{iθ})ⁿ = rⁿe^{inθ} dan (e^{iθ})ⁿ = e^{inθ} untuk n ∈ Z.
@@ -12608,6 +13173,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pangkat negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung pangkat negatif dengan rumus De Moivre dan sifat kebalikan.
@@ -12628,14 +13195,12 @@
 <details>
 <summary><strong>Bab 10: Akar ke-n dan susunan akar pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Akar ke-n bilangan kompleks dan susunannya sebagai titik-titik sama jarak pada lingkaran.
-
-**Capaian bab:** Pembaca dapat menghitung n akar ke-n suatu bilangan kompleks tak nol dan menempatkannya pada bidang kompleks.
-
-**Batas bab:** Akar ke-n bilangan kompleks dengan n bilangan asli. Akar polinomial dibahas di Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi akar ke-n</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan akar ke-n dari z sebagai bilangan kompleks w yang memenuhi wⁿ = z.
@@ -12654,6 +13219,8 @@
 <details>
 <summary><strong>B. Rumus akar ke-n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan rumus akar ke-n dari z = re^{iθ} tak nol.
 - **Cakupan:** wₖ = r^{1/n} e^{i(θ + 2kπ)/n} untuk k = 0, 1, 2, hingga n − 1.
@@ -12670,6 +13237,8 @@
 
 <details>
 <summary><strong>C. Susunan akar pada lingkaran</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa akar ke-n dari bilangan tak nol terletak pada lingkaran dan berjarak sudut sama.
@@ -12688,6 +13257,8 @@
 <details>
 <summary><strong>D. Contoh akar kuadrat dan akar ketiga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung akar kuadrat dan akar ketiga dengan rumus akar ke-n.
 - **Cakupan:** Akar kuadrat i adalah e^{iπ/4} dan e^{i5π/4}; akar ketiga dari 1 adalah 1, e^{i2π/3}, dan e^{i4π/3}.
@@ -12704,6 +13275,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nol dan akar satuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali akar dari nol dan jumlah akar satuan sebagai kasus batas.
@@ -12724,14 +13297,12 @@
 <details>
 <summary><strong>Bab 11: Persamaan polinomial dan akar kompleks</strong></summary>
 
-**Fokus bab:** Akar kompleks polinomial, teorema dasar aljabar, dan faktorisasi polinomial atas bilangan kompleks.
-
-**Capaian bab:** Pembaca dapat menyelesaikan persamaan kuadrat dengan diskriminan negatif, menulis faktorisasi linear atas C, dan menyatakan jumlah akar dengan multiplisitas.
-
-**Batas bab:** Akar kompleks polinomial dan faktorisasi linear. Sifat konjugasi akar dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema dasar aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema dasar aljabar untuk polinomial atas bilangan kompleks.
@@ -12750,6 +13321,8 @@
 <details>
 <summary><strong>B. Persamaan kuadrat dengan diskriminan negatif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan persamaan kuadrat dengan D < 0 memakai bilangan kompleks.
 - **Cakupan:** Jika D < 0, akar persamaan ax² + bx + c = 0 adalah (−b ± i√(−D)) / (2a).
@@ -12766,6 +13339,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi dari akar kompleks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis faktor linear dari polinomial kuadrat dengan akar kompleks.
@@ -12784,6 +13359,8 @@
 <details>
 <summary><strong>D. Jumlah akar dan multiplisitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung jumlah akar dengan multiplisitas yang sama dengan derajat polinomial.
 - **Cakupan:** Polinomial berderajat n memiliki n akar kompleks dengan multiplisitas.
@@ -12800,6 +13377,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: polinomial konstan dan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali polinomial konstan dan polinomial nol sebagai kasus batas.
@@ -12820,14 +13399,12 @@
 <details>
 <summary><strong>Bab 12: Konjugasi, akar berpasangan, dan koefisien real</strong></summary>
 
-**Fokus bab:** Konjugasi akar polinomial dengan koefisien real dan faktor kuadrat real.
-
-**Capaian bab:** Pembaca dapat menjelaskan mengapa akar kompleks polinomial real datang berpasangan dan menulis faktorisasi real dari pasangan konjugat.
-
-**Batas bab:** Konjugasi akar untuk koefisien real. Faktorisasi lengkap dengan koefisien kompleks dibahas di Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Akar berpasangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa jika p memiliki koefisien real dan p(z) = 0, maka p(z̄) = 0.
@@ -12846,6 +13423,8 @@
 <details>
 <summary><strong>B. Contoh akar satuan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa akar polinomial x³ − 1 yang memiliki koefisien real.
 - **Cakupan:** Akar x³ − 1 adalah 1, ω = −1/2 + (√3/2)i, dan ω̄ = −1/2 − (√3/2)i.
@@ -12862,6 +13441,8 @@
 
 <details>
 <summary><strong>C. Faktor kuadrat real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menulis faktor kuadrat real dari pasangan konjugat z dan z̄.
@@ -12880,6 +13461,8 @@
 <details>
 <summary><strong>D. Multiplisitas pada pasangan konjugat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan multiplisitas akar kompleks pada polinomial real.
 - **Cakupan:** Jika z akar berulang dengan multiplisitas m, maka z̄ juga akar berulang dengan multiplisitas m.
@@ -12896,6 +13479,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: koefisien kompleks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa sifat konjugasi akar tidak berlaku jika koefisien tidak real.
@@ -12916,14 +13501,12 @@
 <details>
 <summary><strong>Bab 13: Transformasi geometris sederhana pada bidang kompleks</strong></summary>
 
-**Fokus bab:** Perkalian dengan i, perkalian dengan bilangan kompleks, translasi, dan konjugasi sebagai transformasi bidang.
-
-**Capaian bab:** Pembaca dapat menafsirkan z ↦ iz, z ↦ az, z ↦ z + c, dan z ↦ z̄ sebagai rotasi, skala, translasi, atau pencerminan.
-
-**Batas bab:** Transformasi bidang kompleks yang berupa rotasi, skala, translasi, dan pencerminan. Transformasi linear umum dibahas di Buku 06 dan Buku 07.
+**Catatan:**
 
 <details>
 <summary><strong>A. Perkalian dengan i sebagai rotasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menafsirkan perkalian dengan i sebagai rotasi 90 derajat berlawanan arah jarum jam.
@@ -12942,6 +13525,8 @@
 <details>
 <summary><strong>B. Perkalian dengan bilangan kompleks umum</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menafsirkan z ↦ re^{iθ}z sebagai rotasi sebesar θ dan skala sebesar r.
 - **Cakupan:** z ↦ re^{iθ}z mengubah modulus menjadi r|z| dan argumen menjadi arg z + θ.
@@ -12958,6 +13543,8 @@
 
 <details>
 <summary><strong>C. Translasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menafsirkan z ↦ z + c sebagai translasi sebesar c pada bidang kompleks.
@@ -12976,6 +13563,8 @@
 <details>
 <summary><strong>D. Pencerminan terhadap sumbu real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menafsirkan konjugasi z ↦ z̄ sebagai pencerminan terhadap sumbu real.
 - **Cakupan:** z ↦ z̄ mengubah a + bi menjadi a − bi, sehingga bagian imajiner berbalik tanda.
@@ -12992,6 +13581,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pengali nol dan periodisitas rotasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali pengali nol dan rotasi sebesar 2π sebagai kasus batas.
@@ -13012,14 +13603,12 @@
 <details>
 <summary><strong>Bab 14: Identitas trigonometri melalui bilangan kompleks</strong></summary>
 
-**Fokus bab:** Menurunkan identitas trigonometri dari sifat pangkat bilangan kompleks dan bagian real atau imajinernya.
-
-**Capaian bab:** Pembaca dapat menurunkan cos 2θ, sin 2θ, dan identitas penjumlahan sudut dengan membandingkan bagian real dan imajiner.
-
-**Batas bab:** Identitas trigonometri sudut ganda, penjumlahan sudut, dan pangkat tiga. Identitas yang lebih lanjut berada di luar buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sudut ganda</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan identitas sudut ganda dengan mengkuadratkan bentuk polar.
@@ -13038,6 +13627,8 @@
 <details>
 <summary><strong>B. Penjumlahan sudut</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan rumus penjumlahan sudut dari sifat e^{i(α+β)} = e^{iα}e^{iβ}.
 - **Cakupan:** cos(α + β) = cos α cos β − sin α sin β dan sin(α + β) = sin α cos β + cos α sin β.
@@ -13054,6 +13645,8 @@
 
 <details>
 <summary><strong>C. Jumlah deret geometri eksponensial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung jumlah deret geometri eksponensial untuk menurunkan jumlah cos atau sin.
@@ -13072,6 +13665,8 @@
 <details>
 <summary><strong>D. Pangkat tiga dan reduksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan identitas cos 3θ untuk menulis cos³θ sebagai kombinasi cos θ dan cos 3θ.
 - **Cakupan:** cos³θ = (3 cos θ + cos 3θ)/4.
@@ -13088,6 +13683,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: sudut kelipatan π</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali identitas pada sudut khusus seperti kelipatan π.
@@ -13108,14 +13705,12 @@
 <details>
 <summary><strong>Bab 15: Pemodelan dan pemeriksaan hasil kompleks</strong></summary>
 
-**Fokus bab:** Pemodelan osilasi dan rangkaian sinusoidal dengan bilangan kompleks, serta pemeriksaan hasil.
-
-**Capaian bab:** Pembaca dapat memodelkan amplitudo dan fase sinusoidal dengan e^{iωt}, dan memeriksa hasil akar atau operasi melalui substitusi dan modulus.
-
-**Batas bab:** Pemodelan sinusoidal dengan satu frekuensi dan pemeriksaan hasil. Analisis sinyal lanjut dan deret Fourier tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sinusoida sebagai bagian real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan sinusoida sebagai bagian real dari bilangan kompleks yang berputar.
@@ -13134,6 +13729,8 @@
 <details>
 <summary><strong>B. Penjumlahan sinusoida frekuensi sama</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggabungkan dua sinusoida dengan frekuensi sama menjadi satu sinusoida.
 - **Cakupan:** A cos ωt + B sin ωt = Re((A − iB) e^{iωt}), dengan amplitudo √(A² + B²).
@@ -13150,6 +13747,8 @@
 
 <details>
 <summary><strong>C. Pemeriksaan akar dengan substitusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa apakah suatu bilangan kompleks merupakan akar polinomial dengan substitusi langsung.
@@ -13168,6 +13767,8 @@
 <details>
 <summary><strong>D. Pemeriksaan dengan modulus</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa hasil perkalian atau pembagian dengan modulus sebagai kontrol cepat.
 - **Cakupan:** Pemeriksaan besaran hasil dengan |zw| = |z||w| dan |z/w| = |z|/|w| untuk w ≠ 0.
@@ -13185,6 +13786,8 @@
 <details>
 <summary><strong>E. Kasus batas: amplitudo nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali kasus amplitudo nol sebagai sinusoida yang selalu bernilai nol.
 - **Cakupan:** Jika A = B = 0, maka A cos ωt + B sin ωt = 0 untuk setiap t.
@@ -13201,44 +13804,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 10: Teori Galois: Simetri Akar dan Keterpecahan Persamaan</strong></summary>
-
-**Fokus:** Medan pemisah, automorfisme, grup Galois, separabilitas, medan antara, korespondensi Galois, solvabilitas dengan radikal, dan studi kasus.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kesepuluh cabang Aljabar. Buku ini menggabungkan polinomial dari Buku 03, teori grup dari Buku 11, dan teori lapangan dari Buku 14. Buku 17 membahas aksi grup lanjutan yang tidak diperlukan di sini. Nomor katalog bukan urutan baca dan bukan urutan produksi: Buku 10 dibaca dan diproduksi setelah penguasaan Buku 11 untuk teori grup dan Buku 14 untuk lapangan, ekstensi, derajat, polinomial minimal, normalitas, dan separabilitas. Bab 1 hanya memberi orientasi masalah klasik, bukan pengganti Buku 11 atau Buku 14.
-
-**Prasyarat:** Buku 03 (polinomial, akar, dan faktorisasi), Buku 11 (grup, subgrup, homomorfisme, dan koset), dan Buku 14 (lapangan, ekstensi, derajat, polinomial minimal, normalitas, dan separabilitas). Bagian awal Bab 1 hanya memberi orientasi bagi pembaca yang belum menguasai teori tersebut.
-
-**Jalur inti dan pengayaan:** Urutan prasyarat: Buku 11 dan Buku 14 dibaca sebelum seluruh jalur inti Buku 10. Bab 1 sampai Bab 3 memberi masalah dan bahasa ekstensi. Bab 4 sampai Bab 9 membangun grup Galois dan korespondensi. Bab 10 sampai Bab 12 memakai teori untuk kuadrat, kubik, dan solvabilitas. Bab 13 sampai Bab 15 membahas grup solvabel dan batas rumus radikal.
-
-**Tujuan buku:** Menjelaskan hubungan antara simetri akar, ekstensi lapangan, dan keterpecahan polinomial oleh radikal.
-
-**Cakupan:** Masalah klasik penyelesaian polinomial; medan dasar, medan pemisah, dan ekstensi aljabar; derajat ekstensi; automorfisme; grup Galois; separabilitas; medan antara; korespondensi Galois; kriteria solvabilitas; grup solvabel; studi kasus kuadrat dan kubik; ketidakmungkinan rumus radikal derajat lima.
-
-**Batas cakupan:** Tidak menggantikan pembelajaran teori grup atau ekstensi lapangan. Teori skema, kohomologi Galois, dan generalisasi lanjutan di luar cakupan.
-
-**Hasil belajar:** Menjelaskan medan pemisah dan grup Galois; menghitung derajat ekstensi pada contoh terbatas; menghubungkan automorfisme dengan akar; menggunakan korespondensi Galois pada ekstensi yang memenuhi syarat; menilai solvabilitas dengan radikal untuk contoh kuadrat, kubik, dan kuintik.
-
-**Pola evaluasi:** Nilai identifikasi medan dan ekstensi, pemeriksaan normalitas dan separabilitas, serta analisis korespondensi pada contoh yang memenuhi syarat.
+## Teori Galois: Simetri Akar dan Keterpecahan Persamaan
 
 <details>
 <summary><strong>Bab 1: Masalah klasik penyelesaian polinomial</strong></summary>
 
-**Fokus bab:** Rumus radikal untuk persamaan derajat rendah dan pertanyaan apakah rumus serupa ada untuk setiap derajat.
-
-**Capaian bab:** Pembaca dapat menuliskan rumus kuadrat, rumus kubik dalam bentuk umum, dan menjelaskan mengapa pertanyaan derajat lima berbeda.
-
-**Batas bab:** Rumus radikal sebagai latar sejarah. Bukti ketidakmungkinan untuk derajat lima dibahas di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Rumus kuadrat sebagai model radikal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali rumus kuadrat sebagai penyelesaian polinomial derajat dua dengan operasi akar.
@@ -13257,6 +13835,8 @@
 <details>
 <summary><strong>B. Rumus Cardano untuk kubik tereduksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bentuk umum penyelesaian kubik setelah substitusi yang menghilangkan suku kuadrat.
 - **Cakupan:** Untuk t³ + pt + q = 0, salah satu akar dapat ditulis dengan akar kubik dari ekspresi yang memuat p dan q.
@@ -13273,6 +13853,8 @@
 
 <details>
 <summary><strong>C. Rumus Ferrari untuk kuartik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan gagasan rumus Ferrari yang mereduksi kuartik menjadi kubik resolven.
@@ -13291,6 +13873,8 @@
 <details>
 <summary><strong>D. Pertanyaan tentang derajat lima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan pertanyaan terbuka apakah ada rumus radikal umum untuk semua persamaan berderajat lima.
 - **Cakupan:** Jika rumus radikal umum ada, setiap polinomial derajat lima dengan koefisien rasional memiliki akar dalam ekstensi radikal.
@@ -13307,6 +13891,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: polinomial yang bersifat radikal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali polinomial derajat lima yang tetap dapat diselesaikan dengan radikal.
@@ -13327,14 +13913,12 @@
 <details>
 <summary><strong>Bab 2: Akar, medan pemisah, dan medan dasar</strong></summary>
 
-**Fokus bab:** Medan dasar, akar polinomial di ekstensi medan, dan medan pemisah sebagai ekstensi terkecil yang memuat semua akar.
-
-**Capaian bab:** Pembaca dapat menentukan medan dasar, menuliskan ekstensi sederhana, dan menyebutkan medan pemisah untuk polinomial kecil.
-
-**Batas bab:** Medan dasar, ekstensi, dan medan pemisah pada polinomial dengan koefisien rasional. Derajat ekstensi dibahas di Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Medan dasar dan koefisien</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan medan dasar tempat koefisien polinomial berada.
@@ -13353,6 +13937,8 @@
 <details>
 <summary><strong>B. Akar polinomial di ekstensi medan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa polinomial yang tidak punya akar di medan dasar dapat punya akar di ekstensi.
 - **Cakupan:** x² + 1 tidak memiliki akar dalam Q, tetapi memiliki akar i di Q(i).
@@ -13369,6 +13955,8 @@
 
 <details>
 <summary><strong>C. Medan pemisah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan medan pemisah sebagai ekstensi terkecil yang memuat semua akar polinomial.
@@ -13387,6 +13975,8 @@
 <details>
 <summary><strong>D. Notasi ekstensi K/F</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai notasi K/F untuk menyatakan bahwa F adalah subbidang dari K.
 - **Cakupan:** K/F menyatakan ekstensi medan dengan F ⊆ K, dan derajat [K : F] adalah dimensi K sebagai ruang vektor atas F.
@@ -13403,6 +13993,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: medan pemisah sama dengan medan dasar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali medan pemisah yang sama dengan medan dasar ketika polinomial sudah terpecah.
@@ -13423,14 +14015,12 @@
 <details>
 <summary><strong>Bab 3: Ekstensi aljabar dan derajat</strong></summary>
 
-**Fokus bab:** Elemen aljabar atas suatu medan, polinomial minimal, dan derajat ekstensi sederhana.
-
-**Capaian bab:** Pembaca dapat menentukan polinomial minimal sebuah elemen aljabar dan menghitung derajat ekstensi dengan hukum menara.
-
-**Batas bab:** Elemen aljabar dan derajat ekstensi terbatas. Teori elemen transendental umum dibahas di Buku 14 Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Elemen aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyebut elemen α dari K sebagai aljabar atas F jika α adalah akar polinomial tak nol di F[x].
@@ -13449,6 +14039,8 @@
 <details>
 <summary><strong>B. Polinomial minimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan polinomial minimal sebagai polinomial monik tak tereduksi terkecil yang memiliki α sebagai akar.
 - **Cakupan:** Polinomial minimal m_α atas F memiliki derajat terkecil di antara polinomial tak nol dengan α sebagai akar.
@@ -13465,6 +14057,8 @@
 
 <details>
 <summary><strong>C. Derajat ekstensi sederhana</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung derajat ekstensi F(α) atas F sama dengan derajat polinomial minimal α.
@@ -13483,6 +14077,8 @@
 <details>
 <summary><strong>D. Hukum menara</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan hukum menara untuk ekstensi bertingkat F ⊆ E ⊆ K.
 - **Cakupan:** [K : F] = [K : E] · [E : F] untuk ekstensi berhingga.
@@ -13499,6 +14095,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: elemen dalam medan dasar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali derajat ekstensi bernilai satu ketika elemen sudah berada di medan dasar.
@@ -13519,14 +14117,12 @@
 <details>
 <summary><strong>Bab 4: Automorfisme medan dan aksi pada akar</strong></summary>
 
-**Fokus bab:** Automorfisme medan yang membiarkan medan dasar tetap dan cara automorfisme memetakan akar polinomial.
-
-**Capaian bab:** Pembaca dapat menentukan automorfisme sederhana dan menjelaskan bahwa automorfisme memetakan akar ke akar.
-
-**Batas bab:** Automorfisme medan dengan medan dasar tetap. Grup Galois sebagai kumpulan automorfisme dibahas di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi automorfisme medan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan automorfisme medan sebagai pemetaan bijektif yang mempertahankan penjumlahan dan perkalian.
@@ -13545,6 +14141,8 @@
 <details>
 <summary><strong>B. Automorfisme memetakan akar ke akar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa automorfisme yang membiarkan koefisien tetap memetakan akar polinomial ke akar polinomial.
 - **Cakupan:** Jika f ∈ F[x], σ fixes F, dan f(α) = 0, maka f(σ(α)) = 0.
@@ -13561,6 +14159,8 @@
 
 <details>
 <summary><strong>C. Automorfisme pada ekstensi kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan automorfisme Q(√2) atas Q melalui pemetaan akarnya.
@@ -13579,6 +14179,8 @@
 <details>
 <summary><strong>D. Aksi automorfisme pada akar ∛2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bagaimana automorfisme dari Q(∛2, ω) memetakan tiga akar x³ − 2.
 - **Cakupan:** Setiap automorfisme σ atas Q memetakan ∛2 ke salah satu akar x³ − 2 dan ω ke akar x² + x + 1.
@@ -13595,6 +14197,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: identitas dan medan tanpa perluasan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali identitas sebagai automorfisme dan medan dasar sebagai kasus paling sederhana.
@@ -13615,14 +14219,12 @@
 <details>
 <summary><strong>Bab 5: Grup Galois sebagai grup simetri</strong></summary>
 
-**Fokus bab:** Grup Galois sebagai himpunan automorfisme yang membiarkan medan dasar tetap dan operasi komposisinya.
-
-**Capaian bab:** Pembaca dapat menentukan grup Galois untuk ekstensi kecil dan mengidentifikasinya dengan grup simetri atau grup Klein.
-
-**Batas bab:** Grup Galois untuk ekstensi kecil dan identifikasi grupnya. Korespondensi dengan subgrup dibahas di Bab 8 dan Bab 9.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi grup Galois</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan grup Galois Gal(K/F) sebagai himpunan automorfisme K yang membiarkan F tetap.
@@ -13641,6 +14243,8 @@
 <details>
 <summary><strong>B. Grup Galois dari ekstensi kuadrat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan grup Galois dari ekstensi derajat dua sebagai grup berorde dua.
 - **Cakupan:** Jika [K : F] = 2, maka Gal(K/F) memiliki tepat dua elemen dan isomorfik dengan grup siklik C₂.
@@ -13657,6 +14261,8 @@
 
 <details>
 <summary><strong>C. Grup Klein dari dua akar kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan grup Galois Q(√2, √3) atas Q sebagai grup Klein berorde empat.
@@ -13675,6 +14281,8 @@
 <details>
 <summary><strong>D. Grup Galois dari x³ − 2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan grup Galois medan pemisah x³ − 2 atas Q sebagai grup simetri S₃.
 - **Cakupan:** Gal(Q(∛2, ω)/Q) memiliki enam elemen dan isomorfik dengan grup simetri S₃.
@@ -13691,6 +14299,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: grup Galois trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus grup Galois trivial ketika medan pemisah sama dengan medan dasar.
@@ -13711,14 +14321,12 @@
 <details>
 <summary><strong>Bab 6: Polinomial separabel dan inseparabel</strong></summary>
 
-**Fokus bab:** Akar berulang, turunan formal polinomial, dan syarat separabilitas yang menentukan apakah grup Galois bekerja dengan baik.
-
-**Capaian bab:** Pembaca dapat memeriksa separabilitas dengan turunan formal dan memberi contoh polinomial inseparabel dalam karakteristik positif.
-
-**Batas bab:** Pemeriksaan separabilitas untuk polinomial kecil. Teori karakteristik lanjutan dan medan sempurna tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Akar berulang dan turunan formal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan polinomial separabel sebagai polinomial tanpa akar berulang di medan pemisahnya.
@@ -13737,6 +14345,8 @@
 <details>
 <summary><strong>B. Separabilitas dalam karakteristik nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa semua polinomial tak tereduksi atas medan karakteristik nol bersifat separabel.
 - **Cakupan:** Jika f tak tereduksi atas F dengan karakteristik 0, maka f dan f′ tidak memiliki faktor persekutuan nontrivial.
@@ -13753,6 +14363,8 @@
 
 <details>
 <summary><strong>C. Contoh inseparabel dalam karakteristik dua</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengidentifikasi polinomial inseparabel atas medan karakteristik dua.
@@ -13771,6 +14383,8 @@
 <details>
 <summary><strong>D. Pengaruh karakteristik pada turunan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa turunan dari x^p dalam karakteristik p menjadi nol.
 - **Cakupan:** Jika karakteristik medan adalah p, maka d/dx(x^p) = p x^(p−1) = 0.
@@ -13787,6 +14401,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar berulang atas medan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus polinomial dengan akar berulang atas Q yang tetap tidak separabel.
@@ -13807,14 +14423,12 @@
 <details>
 <summary><strong>Bab 7: Medan pemisah dan konstruksi contoh</strong></summary>
 
-**Fokus bab:** Konstruksi medan pemisah untuk polinomial kecil dan penghitungan derajatnya dengan hukum menara.
-
-**Capaian bab:** Pembaca dapat menentukan medan pemisah dari x² + 1, x³ − 2, x⁴ − 2, dan polinomial siklotomik, lalu menghitung derajatnya.
-
-**Batas bab:** Konstruksi contoh dengan derajat rendah. Medan pemisah umum untuk derajat tinggi tidak dihitung secara eksplisit.
+**Catatan:**
 
 <details>
 <summary><strong>A. Medan pemisah x² + 1</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan medan pemisah x² + 1 atas Q sebagai Q(i).
@@ -13833,6 +14447,8 @@
 <details>
 <summary><strong>B. Medan pemisah x³ − 2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan medan pemisah x³ − 2 atas Q dan derajatnya.
 - **Cakupan:** Medan pemisah x³ − 2 atas Q adalah Q(∛2, ω) dengan [Q(∛2, ω) : Q] = 6.
@@ -13849,6 +14465,8 @@
 
 <details>
 <summary><strong>C. Medan pemisah x⁴ − 2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan medan pemisah x⁴ − 2 atas Q dan derajatnya sebagai delapan.
@@ -13867,6 +14485,8 @@
 <details>
 <summary><strong>D. Medan siklotomik Q(ζₚ)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan medan pemisah x^p − 1 atas Q sebagai Q(ζₚ) dengan derajat p − 1.
 - **Cakupan:** Untuk bilangan prima p, Q(ζₚ) memiliki derajat p − 1 atas Q dengan ζₚ = e^(2πi/p).
@@ -13883,6 +14503,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: polinomial terpecah dan grup Galois trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali grup Galois trivial ketika polinomial sudah terpecah atas medan dasar.
@@ -13903,14 +14525,12 @@
 <details>
 <summary><strong>Bab 8: Subgrup dan medan antara</strong></summary>
 
-**Fokus bab:** Medan antara sebagai objek di antara medan dasar dan medan yang lebih besar, serta hubungannya dengan subgrup grup Galois.
-
-**Capaian bab:** Pembaca dapat menentukan medan antara dan subgrup yang sesuai untuk ekstensi kecil, serta menghitung ukuran medan tetap.
-
-**Batas bab:** Penentuan medan antara untuk ekstensi kecil. Korespondensi penuh dibahas di Bab 9.
+**Catatan:**
 
 <details>
 <summary><strong>A. Medan antara</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan medan antara E sebagai medan dengan F ⊆ E ⊆ K.
@@ -13929,6 +14549,8 @@
 <details>
 <summary><strong>B. Dari subgrup ke medan tetap</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan medan tetap K^H sebagai himpunan elemen K yang tetap di bawah setiap anggota H.
 - **Cakupan:** Untuk subgrup H dari Gal(K/F), K^H = {a ∈ K : σ(a) = a untuk setiap σ ∈ H} adalah medan antara F dan K.
@@ -13945,6 +14567,8 @@
 
 <details>
 <summary><strong>C. Derajat medan tetap</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan hubungan antara ukuran subgrup dan derajat ekstensi K atas medan tetapnya.
@@ -13963,6 +14587,8 @@
 <details>
 <summary><strong>D. Subgrup yang sesuai dengan medan antara</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan subgrup Gal(K/E) yang sesuai dengan medan antara E.
 - **Cakupan:** Gal(K/E) = {σ ∈ Gal(K/F) : σ(a) = a untuk setiap a ∈ E} adalah subgrup Gal(K/F).
@@ -13979,6 +14605,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: subgrup trivial dan grup penuh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali medan tetap untuk subgrup trivial dan subgrup penuh.
@@ -13999,14 +14627,12 @@
 <details>
 <summary><strong>Bab 9: Korespondensi dasar Galois</strong></summary>
 
-**Fokus bab:** Korespondensi antara medan antara dan subgrup grup Galois untuk ekstensi Galois berhingga.
-
-**Capaian bab:** Pembaca dapat menggunakan korespondensi Galois untuk memeriksa normalitas medan antara dan menghitung indeks yang sesuai dengan derajat.
-
-**Batas bab:** Korespondensi untuk ekstensi Galois berhingga. Bukti penuh diberikan secara terbatas pada langkah yang menjadi inti contoh.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema dasar korespondensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema dasar korespondensi Galois untuk ekstensi Galois berhingga K/F.
@@ -14025,6 +14651,8 @@
 <details>
 <summary><strong>B. Urutan terbalik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa inklusi antara medan antara dibalik menjadi inklusi antara subgrup.
 - **Cakupan:** E₁ ⊆ E₂ jika dan hanya jika Gal(K/E₂) ⊆ Gal(K/E₁).
@@ -14041,6 +14669,8 @@
 
 <details>
 <summary><strong>C. Derajat dan indeks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghubungkan derajat medan antara dengan indeks subgrup yang sesuai.
@@ -14059,6 +14689,8 @@
 <details>
 <summary><strong>D. Subgrup normal dan ekstensi normal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa medan antara E atas F bersifat Galois jika dan hanya jika Gal(K/E) normal dalam G.
 - **Cakupan:** E/F Galois jika dan hanya jika Gal(K/E) ⊲ Gal(K/F); dalam kasus itu Gal(E/F) ≅ Gal(K/F) / Gal(K/E).
@@ -14075,6 +14707,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ekstensi tanpa subgrup nontrivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus ekstensi Galois dengan grup trivial sebagai korespondensi tunggal.
@@ -14095,14 +14729,12 @@
 <details>
 <summary><strong>Bab 10: Polinomial kuadrat dan kubik sebagai studi kasus</strong></summary>
 
-**Fokus bab:** Grup Galois polinomial kuadrat dan kubik yang dihitung dari diskriminan dan sifat tereduksi.
-
-**Capaian bab:** Pembaca dapat menentukan grup Galois kuadrat dan kubik dengan diskriminan, lalu membedakan kasus tereduksi dan tak tereduksi.
-
-**Batas bab:** Kuadrat dan kubik atas Q atau medan karakteristik nol. Kuartik dan kuintik dibahas di Bab 12 sampai Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Grup Galois kuadrat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan grup Galois polinomial kuadrat tak tereduksi atas F dengan karakteristik bukan dua.
@@ -14121,6 +14753,8 @@
 <details>
 <summary><strong>B. Grup Galois kubik tak tereduksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan grup Galois kubik tak tereduksi x³ + px + q atas Q dengan diskriminan Δ = −4p³ − 27q².
 - **Cakupan:** Gal(f) ≅ C₃ jika Δ kuadrat di Q, dan Gal(f) ≅ S₃ jika Δ bukan kuadrat di Q.
@@ -14137,6 +14771,8 @@
 
 <details>
 <summary><strong>C. Medan pemisah x³ − 3x + 1</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan medan pemisah x³ − 3x + 1 atas Q sebagai medan siklotomik real berderajat tiga.
@@ -14155,6 +14791,8 @@
 <details>
 <summary><strong>D. Diskriminan dan grup bilangan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa diskriminan kuadrat sempurna bersesuaian dengan grup Galois yang berada di A_n.
 - **Cakupan:** Grup Galois dari polinomial terletak dalam A_n jika dan hanya jika diskriminannya kuadrat sempurna di medan dasar.
@@ -14171,6 +14809,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kubik yang tereduksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa kubik yang memiliki akar rasional tereduksi menjadi kuadrat dan grupnya ikut berubah.
@@ -14191,14 +14831,12 @@
 <details>
 <summary><strong>Bab 11: Grup permutasi akar dan polinomial umum</strong></summary>
 
-**Fokus bab:** Grup Galois sebagai grup permutasi pada akar-akar polinomial dan hubungannya dengan koefisien melalui fungsi simetris.
-
-**Capaian bab:** Pembaca dapat menyatakan grup Galois sebagai subgrup grup simetri pada akar, serta menjelaskan peran koefisien sebagai invarian.
-
-**Batas bab:** Permutasi akar untuk polinomial berderajat kecil. Klasifikasi lengkap subgrup simetri tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Grup Galois sebagai grup permutasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa grup Galois bekerja sebagai grup permutasi pada himpunan akar polinomial.
@@ -14217,6 +14855,8 @@
 <details>
 <summary><strong>B. Polinomial umum berderajat n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan polinomial umum dengan koefisien sebagai variabel bebas dan grup Galois yang diperoleh darinya.
 - **Cakupan:** Atas Q(a₀, ⋯, aₙ₋₁), polinomial umum f = xⁿ + aₙ₋₁xⁿ⁻¹ + ⋯ + a₀ memiliki grup Galois Sₙ.
@@ -14233,6 +14873,8 @@
 
 <details>
 <summary><strong>C. Fungsi simetris akar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa fungsi simetris dasar dari akar adalah koefisien polinomial, sehingga tetap di bawah grup Galois.
@@ -14251,6 +14893,8 @@
 <details>
 <summary><strong>D. Subgrup sebagai grup akar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa grup Galois suatu polinomial dapat dibaca sebagai subgrup dari grup simetri pada akar.
 - **Cakupan:** Gal(f) adalah subgrup Sₙ, sehingga hanya perlu menentukan permutasi yang muncul dari automorfisme.
@@ -14267,6 +14911,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa grup Galois bekerja pada himpunan akar berbeda ketika polinomial memiliki akar berulang.
@@ -14287,14 +14933,12 @@
 <details>
 <summary><strong>Bab 12: Kriteria keterpecahan dengan radikal</strong></summary>
 
-**Fokus bab:** Ekstensi radikal dan kriteria bahwa polinomial dapat diselesaikan dengan radikal jika grup Galois solvabel.
-
-**Capaian bab:** Pembaca dapat menyatakan kriteria solvabilitas dengan radikal dan menerapkannya pada contoh derajat empat dan lima.
-
-**Batas bab:** Kriteria dinyatakan untuk karakteristik nol. Bukti penuh diberikan secara terbatas pada langkah yang mendukung contoh.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ekstensi radikal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ekstensi radikal sebagai rantai ekstensi yang setiap langkahnya menambahkan akar ke-n dari elemen sebelumnya.
@@ -14313,6 +14957,8 @@
 <details>
 <summary><strong>B. Polinomial yang dapat diselesaikan dengan radikal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan polinomial solvabel dengan radikal jika semua akarnya berada dalam ekstensi radikal atas F.
 - **Cakupan:** f solvabel dengan radikal jika medan pemisah f terkandung dalam suatu ekstensi radikal atas F.
@@ -14329,6 +14975,8 @@
 
 <details>
 <summary><strong>C. Teorema kriteria solvabilitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema bahwa polinomial solvabel dengan radikal jika dan hanya jika grup Galois solvabel, untuk karakteristik nol.
@@ -14347,6 +14995,8 @@
 <details>
 <summary><strong>D. Contoh derajat empat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan kriteria solvabilitas pada polinomial derajat empat x⁴ − 2.
 - **Cakupan:** Medan pemisah x⁴ − 2 memiliki grup Galois D₄ yang solvabel, sehingga akar-akarnya dapat ditulis dengan radikal.
@@ -14363,6 +15013,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: akar satuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali x⁵ − 1 sebagai contoh polinomial derajat lima yang tetap solvabel dengan radikal.
@@ -14383,14 +15035,12 @@
 <details>
 <summary><strong>Bab 13: Grup solvabel dan rantai komposisi</strong></summary>
 
-**Fokus bab:** Grup solvabel sebagai grup dengan rantai subgrup normal berfaktor abelian, serta rantai komposisi sebagai alat pemeriksaan.
-
-**Capaian bab:** Pembaca dapat memeriksa solvabilitas grup kecil dengan rantai normal dan menjelaskan mengapa A₅ tidak solvabel.
-
-**Batas bab:** Grup hingga kecil dan contoh standar. Teorema Jordan–Hölder dinyatakan tanpa bukti lengkap.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi grup solvabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan grup solvabel sebagai grup yang memiliki rantai subgrup normal dengan faktor-faktor abelian.
@@ -14409,6 +15059,8 @@
 <details>
 <summary><strong>B. Rantai komposisi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan rantai komposisi sebagai rantai subgrup normal yang faktor-faktornya sederhana.
 - **Cakupan:** Rantai 1 ⊲ A₃ ⊲ S₃ dengan faktor C₃ dan C₂ adalah rantai komposisi S₃.
@@ -14425,6 +15077,8 @@
 
 <details>
 <summary><strong>C. Solvabilitas S₄</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa S₄ solvabel melalui rantai normal yang memuat V₄ dan A₄.
@@ -14443,6 +15097,8 @@
 <details>
 <summary><strong>D. Grup sederhana A₅</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa A₅ adalah grup sederhana nonabelian sehingga tidak solvabel.
 - **Cakupan:** A₅ tidak memiliki subgrup normal sejati nontrivial, dan A₅ bukan abelian.
@@ -14459,6 +15115,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: grup abelian dan trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali grup abelian dan grup trivial sebagai contoh solvabel paling sederhana.
@@ -14479,14 +15137,12 @@
 <details>
 <summary><strong>Bab 14: Ketidakmungkinan rumus radikal umum derajat lima</strong></summary>
 
-**Fokus bab:** Ketidakmungkinan rumus radikal umum untuk derajat lima melalui grup simetri S₅ dan sifat grup sederhana A₅.
-
-**Capaian bab:** Pembaca dapat menjelaskan mengapa rumus radikal umum derajat lima tidak ada, serta memeriksa contoh x⁵ − 4x + 2.
-
-**Batas bab:** Pembuktian ditulis pada tingkat pengantar dengan langkah utama. Pembuktian lengkap membutuhkan teori yang lebih lanjut.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan ketidakmungkinan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa tidak ada rumus radikal umum untuk polinomial derajat lima dengan koefisien bebas.
@@ -14505,6 +15161,8 @@
 <details>
 <summary><strong>B. S₅ tidak solvabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa S₅ tidak solvabel karena memuat A₅ sebagai subgrup normal sejati yang sederhana dan nonabelian.
 - **Cakupan:** A₅ adalah subgrup normal dari S₅ dengan indeks dua, dan A₅ tidak solvabel sehingga S₅ tidak solvabel karena subgrup dari grup solvabel juga solvabel.
@@ -14521,6 +15179,8 @@
 
 <details>
 <summary><strong>C. Contoh x⁵ − 4x + 2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan grup Galois x⁵ − 4x + 2 atas Q sebagai S₅.
@@ -14539,6 +15199,8 @@
 <details>
 <summary><strong>D. Mengapa rumus umum tidak ada</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa rumus umum harus berlaku untuk semua koefisien, sehingga setiap polinomial umum harus solvabel.
 - **Cakupan:** Jika rumus radikal umum ada, maka setiap polinomial derajat lima atas karakteristik nol akan solvabel dengan radikal.
@@ -14555,6 +15217,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: derajat empat tetap solvabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa derajat empat memiliki rumus radikal umum sehingga kegagalan dimulai pada derajat lima.
@@ -14575,14 +15239,12 @@
 <details>
 <summary><strong>Bab 15: Contoh terpandu, batas teorema, dan sintesis</strong></summary>
 
-**Fokus bab:** Penerapan lengkap teori Galois pada contoh x³ − 2, batas hipotesis teorema, dan sintesis seluruh buku.
-
-**Capaian bab:** Pembaca dapat menjalankan seluruh alur analisis Galois pada contoh baru dan memeriksa hipotesis yang diperlukan.
-
-**Batas bab:** Sintesis terbatas pada contoh berderajat rendah dan teorema yang dinyatakan di buku ini. Teori skema dan kohomologi Galois di luar cakupan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Contoh terpandu x³ − 2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjalankan alur lengkap dari polinomial x³ − 2 sampai grup Galois, medan antara, dan solvabilitas.
@@ -14601,6 +15263,8 @@
 <details>
 <summary><strong>B. Batas hipotesis teorema</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa korespondensi Galois dan rumus |Gal| = [K : F] memerlukan ekstensi Galois berhingga.
 - **Cakupan:** Untuk E = Q(∛2), Aut(E/Q) hanya berisi identitas sehingga ukurannya 1, sedangkan [E : Q] = 3.
@@ -14617,6 +15281,8 @@
 
 <details>
 <summary><strong>C. Sintesis pemetaan dari polinomial ke struktur</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Merangkum pemetaan dari polinomial ke medan pemisah, grup Galois, medan antara, dan solvabilitas.
@@ -14635,6 +15301,8 @@
 <details>
 <summary><strong>D. Pemeriksaan hasil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa hasil dengan membandingkan orde grup Galois dan derajat medan pemisah untuk ekstensi Galois.
 - **Cakupan:** Untuk ekstensi Galois berhingga K/F, |Gal(K/F)| = [K : F].
@@ -14652,6 +15320,8 @@
 <details>
 <summary><strong>E. Kasus batas: ekstensi nonnormal sebagai peringatan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali bahwa medan antara nonnormal tidak memiliki grup Galois yang sesuai dengan derajatnya.
 - **Cakupan:** Q(∛2) memiliki derajat 3 atas Q, tetapi grup automorfismenya trivial sehingga tidak mencerminkan derajat itu.
@@ -14668,44 +15338,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 11: Teori Grup: Operasi, Subgrup, Homomorfisme, dan Struktur</strong></summary>
-
-**Fokus:** Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal dan hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kesebelas cabang Aljabar. Buku ini menyediakan bahasa grup yang dipakai Buku 10 untuk grup Galois dan Buku 17 untuk aksi grup.
-
-**Prasyarat:** Operasi himpunan, fungsi, relasi ekuivalensi, dan pembuktian elementer. Sifat asosiatif dan komutatif bilangan dari Buku 01 Bab 7 membantu, tetapi contoh permutasi dan simetri diperkenalkan di buku ini.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 membangun definisi dan aksioma. Bab 4 sampai Bab 8 membahas subgrup, koset, dan teorema Lagrange. Bab 9 sampai Bab 13 membahas normalitas, homomorfisme, dan struktur. Bab 14 dan Bab 15 membahas presentasi dan strategi klasifikasi.
-
-**Tujuan buku:** Memberi dasar formal untuk menguji dan membandingkan struktur grup serta pemetaan yang mempertahankannya.
-
-**Cakupan:** Operasi biner, grup, subgrup, grup siklik, permutasi, koset, Lagrange, grup normal dan hasil bagi, homomorfisme, isomorfisme, produk langsung, dan generator-relasi.
-
-**Batas cakupan:** Aksi grup pada objek selain contoh dasar dibahas lebih terarah di Buku 17. Teori representasi lanjutan tidak dicakup.
-
-**Hasil belajar:** Memeriksa aksioma grup pada contoh; menentukan subgrup, orde elemen, dan koset; menerapkan teorema Lagrange; membangun grup hasil bagi dan homomorfisme; membedakan grup dengan isomorfisme; membaca presentasi generator-relasi pada contoh kecil.
-
-**Pola evaluasi:** Nilai pemeriksaan aksioma, identifikasi subgrup dan normalitas, serta pembuktian isomorfisme pada contoh berhingga kecil.
+## Teori Grup: Operasi, Subgrup, Homomorfisme, dan Struktur
 
 <details>
 <summary><strong>Bab 1: Operasi biner dan definisi grup</strong></summary>
 
-**Fokus bab:** Operasi biner pada himpunan dan empat aksioma yang membentuk grup.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan dengan operasi merupakan grup dan menyebutkan aksioma yang gagal bila tidak.
-
-**Batas bab:** Definisi dan pemeriksaan aksioma pada contoh sederhana. Sifat lanjutan grup dibahas mulai Bab 3.
+**Catatan:**
 
 <details>
 <summary><strong>A. Operasi biner pada himpunan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan operasi biner sebagai fungsi yang mengambil dua elemen himpunan dan menghasilkan satu elemen himpunan yang sama.
@@ -14724,6 +15369,8 @@
 <details>
 <summary><strong>B. Aksioma grup</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyebut empat aksioma grup: tertutup, asosiatif, memiliki identitas, dan memiliki invers.
 - **Cakupan:** (G, ∗) adalah grup jika ∗ asosiatif, ada e ∈ G dengan e ∗ a = a ∗ e = a, dan untuk setiap a ada a⁻¹ dengan a ∗ a⁻¹ = e.
@@ -14740,6 +15387,8 @@
 
 <details>
 <summary><strong>C. Grup abelian dan nonabelian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan grup abelian dari grup nonabelian berdasarkan sifat komutatif operasinya.
@@ -14758,6 +15407,8 @@
 <details>
 <summary><strong>D. Notasi multiplikatif dan aditif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memakai notasi multiplikatif atau aditif secara konsisten selama pembuktian.
 - **Cakupan:** Dalam notasi multiplikatif, aⁿ menyatakan a ∗ a ∗ ⋯ ∗ a sebanyak n kali, dan dalam notasi aditif ditulis na.
@@ -14774,6 +15425,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: himpunan yang gagal menjadi grup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali himpunan yang gagal memenuhi aksioma invers atau identitas.
@@ -14794,14 +15447,12 @@
 <details>
 <summary><strong>Bab 2: Contoh grup numerik dan simetri</strong></summary>
 
-**Fokus bab:** Contoh grup dari bilangan modulo, grup perkalian satuan, grup simetri, dan grup dihedral.
-
-**Capaian bab:** Pembaca dapat mengenali grup numerik dan grup simetri, serta menghitung ukurannya.
-
-**Batas bab:** Contoh berhingga kecil dan contoh standar. Klasifikasi grup berhingga umum tidak dibahas di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Grup bilangan bulat modulo n</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan grup (Zₙ, +) dengan elemen {0, 1, ⋯, n − 1} dan penjumlahan modulo n.
@@ -14820,6 +15471,8 @@
 <details>
 <summary><strong>B. Grup satuan modulo n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan grup satuan (Zₙ^×, ·) sebagai himpunan elemen yang memiliki invers perkalian modulo n.
 - **Cakupan:** Zₙ^× = {a ∈ Zₙ : gcd(a, n) = 1} dengan perkalian modulo n membentuk grup.
@@ -14836,6 +15489,8 @@
 
 <details>
 <summary><strong>C. Grup simetri Sₙ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan grup simetri Sₙ sebagai himpunan semua bijeksi dari {1, ⋯, n} ke dirinya sendiri dengan komposisi.
@@ -14854,6 +15509,8 @@
 <details>
 <summary><strong>D. Grup dihedral Dₙ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan grup dihedral Dₙ sebagai grup simetri segi-n beraturan dengan 2n elemen.
 - **Cakupan:** Dₙ berisi n rotasi dan n refleksi, sehingga |Dₙ| = 2n.
@@ -14870,6 +15527,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: grup trivial dan grup kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali grup trivial sebagai grup berorde satu dan contoh paling sederhana.
@@ -14890,14 +15549,12 @@
 <details>
 <summary><strong>Bab 3: Identitas, invers, dan hukum pembatalan</strong></summary>
 
-**Fokus bab:** Sifat dasar grup: keunikan identitas dan invers, aturan invers hasil kali, dan hukum pembatalan.
-
-**Capaian bab:** Pembaca dapat membuktikan keunikan identitas dan invers, lalu menyelesaikan persamaan linear dalam grup.
-
-**Batas bab:** Sifat dasar yang berlaku untuk setiap grup, tanpa asumsi komutatif. Sifat khusus grup abelian tidak dibahas di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Keunikan identitas dalam grup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa identitas dalam grup bersifat tunggal.
@@ -14916,6 +15573,8 @@
 <details>
 <summary><strong>B. Keunikan invers dan aturan hasil kali</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa invers setiap elemen tunggal dan aturan (a ∗ b)⁻¹ = b⁻¹ ∗ a⁻¹ berlaku.
 - **Cakupan:** Jika b dan c keduanya invers dari a, maka b = b ∗ e = b ∗ (a ∗ c) = (b ∗ a) ∗ c = c.
@@ -14932,6 +15591,8 @@
 
 <details>
 <summary><strong>C. Hukum pembatalan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan hukum pembatalan kiri dan kanan dalam grup.
@@ -14950,6 +15611,8 @@
 <details>
 <summary><strong>D. Persamaan linear dalam grup</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyelesaikan persamaan a ∗ x = b dan x ∗ a = b dalam grup dengan solusi tunggal.
 - **Cakupan:** Solusi a ∗ x = b adalah x = a⁻¹ ∗ b, dan solusi x ∗ a = b adalah x = b ∗ a⁻¹.
@@ -14966,6 +15629,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembatalan gagal tanpa invers</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa pembatalan dapat gagal pada struktur yang bukan grup.
@@ -14986,14 +15651,12 @@
 <details>
 <summary><strong>Bab 4: Subgrup dan kriteria subgrup</strong></summary>
 
-**Fokus bab:** Subgrup sebagai himpunan bagian yang tertutup terhadap operasi dan invers, serta kriteria satu langkah untuk memeriksanya.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan bagian adalah subgrup dan menentukan subgrup trivial serta subgrup pusat.
-
-**Batas bab:** Kriteria subgrup untuk grup umum dan contoh berhingga kecil. Subgrup siklik dibahas di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi subgrup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan subgrup H dari G sebagai himpunan bagian H ⊆ G yang juga grup dengan operasi yang sama.
@@ -15012,6 +15675,8 @@
 <details>
 <summary><strong>B. Kriteria satu langkah</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan kriteria subgrup: H tidak kosong dan a ∗ b⁻¹ ∈ H untuk setiap a, b ∈ H.
 - **Cakupan:** H ≤ G jika dan hanya jika H ≠ ∅ dan a ∗ b⁻¹ ∈ H untuk setiap a, b ∈ H.
@@ -15028,6 +15693,8 @@
 
 <details>
 <summary><strong>C. Contoh dan bukan contoh subgrup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan contoh subgrup dari himpunan bagian yang gagal memenuhi aksioma.
@@ -15046,6 +15713,8 @@
 <details>
 <summary><strong>D. Pusat grup</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan pusat Z(G) sebagai himpunan elemen yang komutatif dengan semua elemen G.
 - **Cakupan:** Z(G) = {g ∈ G : g ∗ x = x ∗ g untuk setiap x ∈ G} adalah subgrup G.
@@ -15062,6 +15731,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: subgrup trivial dan himpunan kosong</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa {e} dan G selalu subgrup, sedangkan himpunan kosong bukan subgrup.
@@ -15082,14 +15753,12 @@
 <details>
 <summary><strong>Bab 5: Subgrup siklik dan orde elemen</strong></summary>
 
-**Fokus bab:** Subgrup yang dibangkitkan oleh satu elemen dan orde elemen sebagai ukuran panjang siklusnya.
-
-**Capaian bab:** Pembaca dapat menentukan orde elemen dan subgrup siklik, lalu menentukan generator grup siklik kecil.
-
-**Batas bab:** Subgrup siklik dan orde untuk grup kecil dan contoh standar. Klasifikasi grup siklik tak hingga dibatasi pada contoh.
+**Catatan:**
 
 <details>
 <summary><strong>A. Subgrup siklik ⟨a⟩</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan subgrup siklik ⟨a⟩ sebagai himpunan semua pangkat dari satu elemen a.
@@ -15108,6 +15777,8 @@
 <details>
 <summary><strong>B. Orde elemen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan orde elemen a sebagai bilangan bulat positif n terkecil dengan aⁿ = e.
 - **Cakupan:** ord(a) = min{n ≥ 1 : aⁿ = e}, dan jika tidak ada n seperti itu, orde a dikatakan tak hingga.
@@ -15124,6 +15795,8 @@
 
 <details>
 <summary><strong>C. Orde dan ukuran subgrup siklik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa ukuran subgrup siklik sama dengan orde generatornya ketika orde berhingga.
@@ -15142,6 +15815,8 @@
 <details>
 <summary><strong>D. Grup siklik dan generator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan grup siklik sebagai grup G = ⟨a⟩ yang dibangkitkan oleh satu elemen a.
 - **Cakupan:** Zₙ = ⟨1⟩ adalah grup siklik, dan elemen k merupakan generator Zₙ jika dan hanya jika gcd(k, n) = 1.
@@ -15158,6 +15833,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: grup nonsiklik dan identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali identitas sebagai elemen berorde satu dan grup Klein V₄ sebagai grup nonsiklik.
@@ -15178,14 +15855,12 @@
 <details>
 <summary><strong>Bab 6: Grup permutasi dan notasi siklus</strong></summary>
 
-**Fokus bab:** Permutasi sebagai bijeksi, komposisi permutasi, notasi siklus, paritas, dan orde permutasi.
-
-**Capaian bab:** Pembaca dapat menulis permutasi dalam notasi siklus, menghitung komposisinya, dan menentukan paritas serta orde.
-
-**Batas bab:** Permutasi pada himpunan berhingga kecil. Klasifikasi konjugasi permutasi dibahas di Buku 17 bersama aksi grup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Permutasi sebagai bijeksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan permutasi pada {1, ⋯, n} sebagai bijeksi dari himpunan itu ke dirinya sendiri.
@@ -15204,6 +15879,8 @@
 <details>
 <summary><strong>B. Komposisi permutasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan komposisi στ dengan konvensi kanan ke kiri, yaitu (στ)(i) = σ(τ(i)).
 - **Cakupan:** (στ)(i) = σ(τ(i)) untuk setiap i, dan komposisi dua permutasi tetap permutasi.
@@ -15220,6 +15897,8 @@
 
 <details>
 <summary><strong>C. Transposisi dan paritas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan transposisi sebagai permutasi yang menukar dua elemen dan menghitung paritasnya.
@@ -15238,6 +15917,8 @@
 <details>
 <summary><strong>D. Notasi siklus dan dekomposisi disjoint</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menulis permutasi sebagai produk siklus disjoint yang saling komutatif.
 - **Cakupan:** Siklus (a₁ a₂ ⋯ aₖ) memetakan a₁ ↦ a₂ ↦ ⋯ ↦ aₖ ↦ a₁; siklus disjoint saling komutatif.
@@ -15254,6 +15935,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: orde permutasi dan identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali orde permutasi sebagai kelipatan persekutuan terkecil dari panjang siklusnya.
@@ -15274,14 +15957,12 @@
 <details>
 <summary><strong>Bab 7: Koset kiri dan kanan</strong></summary>
 
-**Fokus bab:** Koset sebagai pembagian grup oleh subgrup, dengan perbedaan antara koset kiri dan koset kanan.
-
-**Capaian bab:** Pembaca dapat menentukan koset kiri dan kanan suatu subgrup kecil serta menghitung jumlah koset.
-
-**Batas bab:** Koset untuk subgrup dalam grup berhingga kecil dan grup bilangan. Teorema Lagrange dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi koset</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan koset kiri aH dan koset kanan Ha untuk subgrup H dan elemen a dari G.
@@ -15300,6 +15981,8 @@
 <details>
 <summary><strong>B. Koset membentuk partisi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa koset kiri dari H membentuk partisi G, yaitu saling lepas dan gabungannya G.
 - **Cakupan:** Relasi a ∼ b jika a⁻¹ ∗ b ∈ H adalah relasi ekuivalensi, dan kelas ekuivalensinya adalah koset kiri aH.
@@ -15316,6 +15999,8 @@
 
 <details>
 <summary><strong>C. Ukuran koset dan indeks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa setiap koset kiri memiliki ukuran sama dengan H, dan jumlah koset kiri disebut indeks.
@@ -15334,6 +16019,8 @@
 <details>
 <summary><strong>D. Koset kiri dan kanan dalam S₃</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan koset kiri dan kanan dalam S₃ untuk subgrup yang tidak normal.
 - **Cakupan:** Untuk H = {e, (1 2)}, koset kiri (1 3)H = {(1 3), (1 2 3)} dan koset kanan H(1 3) = {(1 3), (1 3 2)} berbeda.
@@ -15350,6 +16037,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: subgrup penuh dan subgrup trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus H = G dan H = {e} sebagai dua batas ekstrem koset.
@@ -15370,14 +16059,12 @@
 <details>
 <summary><strong>Bab 8: Teorema Lagrange dan konsekuensinya</strong></summary>
 
-**Fokus bab:** Teorema Lagrange sebagai pembagi ukuran grup, serta konsekuensinya untuk orde elemen dan grup berorde prima.
-
-**Capaian bab:** Pembaca dapat menerapkan teorema Lagrange untuk membatasi kemungkinan ukuran subgrup dan orde elemen.
-
-**Batas bab:** Teorema Lagrange untuk grup berhingga. Kebalikan teorema tidak berlaku umum dan dibahas sebagai kasus batas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema Lagrange</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema Lagrange: untuk grup berhingga G dan subgrup H, |H| membagi |G|.
@@ -15396,6 +16083,8 @@
 <details>
 <summary><strong>B. Orde elemen membagi orde grup</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa orde setiap elemen grup berhingga membagi ukuran grup.
 - **Cakupan:** Untuk a ∈ G berhingga, ord(a) = |⟨a⟩| dan ⟨a⟩ subgrup G, sehingga ord(a) membagi |G|.
@@ -15412,6 +16101,8 @@
 
 <details>
 <summary><strong>C. Grup berorde prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa setiap grup berorde prima p adalah siklik dan isomorfik dengan Zₚ.
@@ -15430,6 +16121,8 @@
 <details>
 <summary><strong>D. Teorema Fermat dari Lagrange</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan teorema kecil Fermat dari teorema Lagrange pada grup satuan Zₚ^×.
 - **Cakupan:** Untuk prima p dan p ∤ a, a^(p−1) ≡ 1 mod p karena ord(a) membagi |Zₚ^×| = p − 1.
@@ -15446,6 +16139,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kebalikan Lagrange tidak berlaku</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa ada grup yang memiliki pembagi ukuran tanpa subgrup dengan ukuran itu.
@@ -15466,14 +16161,12 @@
 <details>
 <summary><strong>Bab 9: Subgrup normal dan grup hasil bagi</strong></summary>
 
-**Fokus bab:** Subgrup normal sebagai syarat agar koset membentuk grup, dan grup hasil bagi sebagai struktur baru.
-
-**Capaian bab:** Pembaca dapat menguji normalitas subgrup dan membentuk grup hasil bagi untuk contoh kecil.
-
-**Batas bab:** Normalitas dan grup hasil bagi pada grup berhingga kecil dan contoh bilangan. Teorema isomorfisme pertama dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi subgrup normal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan subgrup normal N ⊲ G jika gNg⁻¹ = N untuk setiap g ∈ G.
@@ -15492,6 +16185,8 @@
 <details>
 <summary><strong>B. Kernel dan subgrup indeks dua</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan dua sumber subgrup normal: kernel homomorfisme dan subgrup berindeks dua.
 - **Cakupan:** Subgrup H dengan [G : H] = 2 normal dalam G karena koset kiri dan kanan masing-masing hanya ada dua.
@@ -15508,6 +16203,8 @@
 
 <details>
 <summary><strong>C. Grup hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan grup hasil bagi G/N sebagai himpunan koset N dengan operasi (aN)(bN) = (ab)N.
@@ -15526,6 +16223,8 @@
 <details>
 <summary><strong>D. Contoh grup hasil bagi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung beberapa grup hasil bagi yang sering dipakai sebagai contoh.
 - **Cakupan:** Z/nZ ≅ Zₙ, Sₙ/Aₙ ≅ Z₂ untuk n ≥ 2, dan G/G adalah grup trivial.
@@ -15542,6 +16241,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: subgrup nonnormal dalam S₃</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa H = {e, (1 2)} bukan subgrup normal dalam S₃.
@@ -15562,14 +16263,12 @@
 <details>
 <summary><strong>Bab 10: Homomorfisme dan kernel</strong></summary>
 
-**Fokus bab:** Pemetaan antargrup yang mempertahankan operasi, serta kernel sebagai subgrup normal yang mengukur kegagalan injektivitas.
-
-**Capaian bab:** Pembaca dapat menguji apakah suatu pemetaan adalah homomorfisme dan menentukan kernelnya.
-
-**Batas bab:** Homomorfisme antara grup kecil dan contoh standar. Teorema isomorfisme pertama dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi homomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan homomorfisme φ: G → H sebagai pemetaan dengan φ(ab) = φ(a)φ(b) untuk semua a, b ∈ G.
@@ -15588,6 +16287,8 @@
 <details>
 <summary><strong>B. Sifat dasar homomorfisme</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa homomorfisme memetakan identitas ke identitas dan invers ke invers.
 - **Cakupan:** φ(e) = e karena φ(e) = φ(e ∗ e) = φ(e)φ(e), lalu hukum pembatalan memberi φ(e) = e; φ(a⁻¹) = φ(a)⁻¹.
@@ -15604,6 +16305,8 @@
 
 <details>
 <summary><strong>C. Kernel homomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan kernel ker φ sebagai himpunan elemen G yang dipetakan ke identitas H.
@@ -15622,6 +16325,8 @@
 <details>
 <summary><strong>D. Contoh tanda permutasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan homomorfisme tanda sign: Sₙ → {1, −1} dan kernelnya Aₙ.
 - **Cakupan:** sign(στ) = sign(σ)sign(τ), dan kernelnya adalah himpunan permutasi genap Aₙ.
@@ -15638,6 +16343,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pemetaan yang gagal sebagai homomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali pemetaan yang gagal mempertahankan operasi walaupun tampak sederhana.
@@ -15658,14 +16365,12 @@
 <details>
 <summary><strong>Bab 11: Isomorfisme dan invariansi struktur</strong></summary>
 
-**Fokus bab:** Isomorfisme sebagai homomorfisme bijektif dan sifat-sifat grup yang tetap sama di bawah isomorfisme.
-
-**Capaian bab:** Pembaca dapat membuktikan dua grup isomorfik dengan bijeksi homomorfik, atau membuktikan tidak isomorfik dengan invarian.
-
-**Batas bab:** Invarian sederhana seperti orde, keabelan, dan orde elemen. Invarian yang lebih lanjut tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi isomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan isomorfisme sebagai homomorfisme yang bijektif, dan menuliskan G ≅ H jika ada isomorfisme antara keduanya.
@@ -15684,6 +16389,8 @@
 <details>
 <summary><strong>B. Invarian isomorfisme</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan invarian yang dipertahankan isomorfisme: orde grup, keabelan, dan banyak elemen dengan orde tertentu.
 - **Cakupan:** Jika G ≅ H, maka |G| = |H|, G abelian jika dan hanya jika H abelian, dan untuk setiap k banyaknya elemen berorde k sama.
@@ -15700,6 +16407,8 @@
 
 <details>
 <summary><strong>C. Z₄ dan V₄ tidak isomorfik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa Z₄ dan V₄ tidak isomorfik meskipun keduanya berorde empat.
@@ -15718,6 +16427,8 @@
 <details>
 <summary><strong>D. S₃ dan Z₆ tidak isomorfik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa S₃ dan Z₆ tidak isomorfik karena salah satunya abelian dan yang lain tidak.
 - **Cakupan:** S₃ nonabelian karena (1 2)(1 3) ≠ (1 3)(1 2), sedangkan Z₆ abelian sehingga keduanya tidak isomorfik.
@@ -15734,6 +16445,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: orde sama tetapi tidak isomorfik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa dua grup berorde sama bisa tidak isomorfik walaupun keduanya terkesan mirip.
@@ -15754,14 +16467,12 @@
 <details>
 <summary><strong>Bab 12: Teorema isomorfisme pertama</strong></summary>
 
-**Fokus bab:** Teorema isomorfisme pertama yang menghubungkan grup hasil bagi terhadap kernel dan citra homomorfisme.
-
-**Capaian bab:** Pembaca dapat menerapkan teorema isomorfisme pertama untuk mengidentifikasi grup hasil bagi dengan grup citra.
-
-**Batas bab:** Teorema untuk homomorfisme grup umum. Bukti penuh diberikan secara terbatas pada langkah yang mendukung contoh.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema isomorfisme pertama untuk grup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema isomorfisme pertama: untuk homomorfisme φ: G → H, G/ker φ ≅ im φ.
@@ -15780,6 +16491,8 @@
 <details>
 <summary><strong>B. Contoh tanda permutasi pada teorema isomorfisme</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan teorema pada homomorfisme tanda sign: Sₙ → {1, −1} untuk n ≥ 2.
 - **Cakupan:** sign adalah surjektif untuk n ≥ 2 dan kernelnya Aₙ, sehingga Sₙ/Aₙ ≅ {1, −1} ≅ Z₂.
@@ -15796,6 +16509,8 @@
 
 <details>
 <summary><strong>C. Contoh modulo</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan teorema pada pemetaan modulo n dari bilangan bulat ke grup Zₙ.
@@ -15814,6 +16529,8 @@
 <details>
 <summary><strong>D. Menghitung ukuran dengan teorema</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung ukuran grup hasil bagi dari ukuran grup dan kernel homomorfisme.
 - **Cakupan:** Jika φ: G → H surjektif, maka |G/ker φ| = |H| dan |G| = |ker φ| · |H| untuk G berhingga.
@@ -15830,6 +16547,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: homomorfisme trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali homomorfisme trivial sebagai kasus dengan kernel seluruh G dan citra satu elemen.
@@ -15850,14 +16569,12 @@
 <details>
 <summary><strong>Bab 13: Produk langsung grup</strong></summary>
 
-**Fokus bab:** Produk langsung dua grup sebagai grup pasangan dengan operasi komponen demi komponen.
-
-**Capaian bab:** Pembaca dapat membentuk produk langsung dua grup kecil dan menentukan kapan produk itu siklik atau abelian.
-
-**Batas bab:** Produk langsung dua grup dan proyeksi standar. Produk tak hingga dan produk semidirect tidak dibahas di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi produk langsung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan produk langsung G × H sebagai himpunan pasangan terurut dengan operasi komponen demi komponen.
@@ -15876,6 +16593,8 @@
 <details>
 <summary><strong>B. Produk langsung dan siklik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa Z_m × Z_n siklik jika dan hanya jika gcd(m, n) = 1, dan dalam kasus itu isomorfik dengan Z_(mn).
 - **Cakupan:** Z₂ × Z₃ ≅ Z₆ karena gcd(2, 3) = 1, dengan generator (1, 1).
@@ -15892,6 +16611,8 @@
 
 <details>
 <summary><strong>C. Keabelan produk langsung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa G × H abelian jika dan hanya jika G dan H keduanya abelian.
@@ -15910,6 +16631,8 @@
 <details>
 <summary><strong>D. Proyeksi dan injeksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan proyeksi π₁: G × H → G dan injeksi ι₁: G → G × H sebagai homomorfisme standar.
 - **Cakupan:** π₁(g, h) = g adalah homomorfisme surjektif dan ι₁(g) = (g, e) adalah homomorfisme injektif.
@@ -15926,6 +16649,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: produk dengan grup trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali produk langsung dengan grup trivial sebagai grup yang isomorfik dengan faktor lain.
@@ -15946,14 +16671,12 @@
 <details>
 <summary><strong>Bab 14: Aksioma presentasi grup dan generator-relasi</strong></summary>
 
-**Fokus bab:** Presentasi grup melalui generator dan relasi, serta cara membaca grup dari presentasinya.
-
-**Capaian bab:** Pembaca dapat membaca presentasi grup kecil, menjelaskan generator dan relasinya, dan membandingkan dua presentasi.
-
-**Batas bab:** Presentasi grup kecil dan pemeriksaan sederhana. Masalah kata dan masalah isomorfisme umum di luar cakupan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Generator dan relasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan presentasi ⟨S | R⟩ sebagai grup yang dibangkitkan oleh himpunan generator S dengan relasi R.
@@ -15972,6 +16695,8 @@
 <details>
 <summary><strong>B. Presentasi grup siklik dan bebas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menuliskan presentasi untuk Zₙ dan Z sebagai contoh dasar.
 - **Cakupan:** Zₙ ≅ ⟨a | aⁿ = e⟩, dan Z ≅ ⟨a | ⟩ karena tanpa relasi generator tunggal menghasilkan bilangan bulat.
@@ -15988,6 +16713,8 @@
 
 <details>
 <summary><strong>C. Presentasi S₃</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menuliskan presentasi S₃ dengan dua generator dan tiga relasi standar.
@@ -16006,6 +16733,8 @@
 <details>
 <summary><strong>D. Membuktikan isomorfisme dengan presentasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan cara membuktikan dua grup isomorfik dengan menunjukkan bahwa kedua presentasinya sama melalui transformasi Tietze.
 - **Cakupan:** Transformasi Tietze menambah atau menghapus generator dan relasi tanpa mengubah grup yang dihasilkan.
@@ -16022,6 +16751,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: masalah yang tidak memiliki algoritma umum</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa tidak ada algoritma umum yang dapat memutuskan apakah dua presentasi berhingga menghasilkan grup yang sama.
@@ -16042,14 +16773,12 @@
 <details>
 <summary><strong>Bab 15: Strategi pembuktian dan klasifikasi contoh hingga</strong></summary>
 
-**Fokus bab:** Strategi pembuktian untuk grup berhingga kecil, termasuk klasifikasi berdasarkan orde dan keabelan.
-
-**Capaian bab:** Pembaca dapat mengklasifikasikan grup berorde empat dan enam, serta membuktikan sifat grup dari syarat sederhana.
-
-**Batas bab:** Klasifikasi untuk orde kecil dan contoh yang eksplisit. Klasifikasi grup berhingga umum tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Klasifikasi grup berorde empat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengklasifikasikan grup berorde empat menjadi dua kelas isomorfik: Z₄ dan V₄.
@@ -16068,6 +16797,8 @@
 <details>
 <summary><strong>B. Klasifikasi grup berorde enam</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengklasifikasikan grup berorde enam menjadi dua kelas isomorfik: Z₆ dan S₃.
 - **Cakupan:** Jika G berorde enam dan memiliki elemen berorde enam, maka G ≅ Z₆; jika tidak, G ≅ S₃.
@@ -16084,6 +16815,8 @@
 
 <details>
 <summary><strong>C. Strategi pemeriksaan grup kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun strategi sistematis untuk menentukan jenis grup berhingga kecil.
@@ -16102,6 +16835,8 @@
 <details>
 <summary><strong>D. Contoh pembuktian keabelan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa setiap grup dengan a² = e untuk semua a adalah abelian.
 - **Cakupan:** Jika a² = e untuk setiap a, maka ab = (ab)⁻¹ = b⁻¹a⁻¹ = ba, sehingga G abelian.
@@ -16119,6 +16854,8 @@
 <details>
 <summary><strong>E. Kasus batas: keterbatasan klasifikasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali bahwa metode klasifikasi sederhana tidak cukup untuk grup dengan orde besar atau berstruktur kompleks.
 - **Cakupan:** Untuk orde seperti 60, daftar grup yang mungkin tidak dapat diperoleh hanya dengan orde elemen dan teorema Lagrange.
@@ -16135,44 +16872,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 12: Gelanggang dan Ideal: Struktur Penjumlahan serta Perkalian</strong></summary>
-
-**Fokus:** Gelanggang dengan konvensi identitas yang eksplisit, subgelanggang, unit, ideal kiri, kanan, dan dua sisi, ideal yang dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial dan matriks, serta pengantar ideal prima dan maksimal.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku keduabelas cabang Aljabar. Buku ini membangun bahasa gelanggang yang dipakai Buku 13 untuk faktorisasi dan Buku 14 untuk medan.
-
-**Prasyarat:** Aritmetika bilangan bulat, operasi himpunan, fungsi, relasi ekuivalensi, dan dasar pembuktian abstrak. Pengetahuan grup dan homomorfisme dari Buku 11 membantu, tetapi bahasa grup hanya diulas ringkas bila diperlukan.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 membangun definisi, konvensi, dan contoh dasar. Bab 4 sampai Bab 9 membahas subgelanggang, unit, ideal, dan hasil bagi. Bab 10 sampai Bab 12 membahas homomorfisme, teorema isomorfisme, dan gelanggang polinomial. Bab 13 sampai Bab 15 membahas matriks, ideal prima dan maksimal, serta perbandingan kontra contoh.
-
-**Tujuan buku:** Membangun bahasa gelanggang dan ideal untuk mempelajari struktur penjumlahan dan perkalian yang lebih umum.
-
-**Cakupan:** Gelanggang dengan konvensi identitas yang eksplisit, subgelanggang, unit, ideal kiri, kanan, dan dua sisi, ideal yang dibangkitkan, hasil bagi, homomorfisme, gelanggang polinomial dan matriks, serta pengantar ideal prima dan maksimal.
-
-**Batas cakupan:** Teori modul dan teori representasi tidak dicakup. Gelanggang tanpa identitas hanya dibahas sebagai variasi konvensi dan contoh kontras.
-
-**Hasil belajar:** Memeriksa aksioma gelanggang dan konvensi identitas; menentukan subgelanggang, unit, dan ideal; membentuk gelanggang hasil bagi dan menerapkan teorema isomorfisme; membedakan sifat komutatif, pembagi nol, dan karakteristik pada contoh kecil.
-
-**Pola evaluasi:** Nilai pemeriksaan aksioma dan konvensi, identifikasi ideal dan unit, serta kontra contoh untuk gelanggang yang tidak memenuhi sifat tertentu.
+## Gelanggang dan Ideal: Struktur Penjumlahan serta Perkalian
 
 <details>
 <summary><strong>Bab 1: Definisi gelanggang dan variasi konvensi</strong></summary>
 
-**Fokus bab:** Definisi gelanggang sebagai struktur dengan dua operasi, serta perbedaan konvensi tentang keberadaan identitas perkalian.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan dengan dua operasi merupakan gelanggang dan menyebutkan konvensi yang dipakai.
-
-**Batas bab:** Definisi dan konvensi gelanggang. Sifat lanjutan seperti ideal dan hasil bagi dibahas mulai Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi gelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan gelanggang sebagai himpunan R dengan dua operasi, penjumlahan dan perkalian, yang memenuhi aksioma tertentu.
@@ -16191,6 +16903,8 @@
 <details>
 <summary><strong>B. Konvensi identitas perkalian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan gelanggang dengan identitas perkalian dari gelanggang tanpa identitas, dan menyatakan konvensi yang dipakai buku ini.
 - **Cakupan:** Buku ini memakai konvensi gelanggang bersatuan: ada 1 ∈ R sehingga 1 · a = a · 1 = a untuk setiap a ∈ R.
@@ -16207,6 +16921,8 @@
 
 <details>
 <summary><strong>C. Gelanggang komutatif dan nonkomutatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan gelanggang komutatif, yaitu perkaliannya komutatif, dari gelanggang nonkomutatif.
@@ -16225,6 +16941,8 @@
 <details>
 <summary><strong>D. Aturan dasar perhitungan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan aturan dasar seperti 0 · a = 0 dan (−a)b = −(ab) langsung dari aksioma.
 - **Cakupan:** 0 · a = (0 + 0)a = 0a + 0a, sehingga 0a = 0; juga (−a)b + ab = (−a + a)b = 0.
@@ -16241,6 +16959,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: himpunan dengan operasi gagal distributif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus himpunan dengan dua operasi yang tampak mirip tetapi tidak membentuk gelanggang.
@@ -16261,14 +16981,12 @@
 <details>
 <summary><strong>Bab 2: Contoh gelanggang bilangan dan matriks</strong></summary>
 
-**Fokus bab:** Contoh gelanggang dari bilangan bulat, bilangan rasional, sisa modulo, fungsi bernilai real, dan matriks.
-
-**Capaian bab:** Pembaca dapat mengenali gelanggang standar, menentukan sifatnya, dan memeriksa aksioma pada contoh baru.
-
-**Batas bab:** Contoh gelanggang berhingga kecil dan gelanggang bilangan standar. Konstruksi gelanggang yang lebih abstrak dibahas di bab berikutnya.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bilangan bulat, rasional, real, dan kompleks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyebut ℤ, ℚ, ℝ, dan ℂ sebagai gelanggang komutatif bersatuan dengan operasi standar.
@@ -16287,6 +17005,8 @@
 <details>
 <summary><strong>B. Gelanggang sisa modulo n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan (ℤₙ, +, ·) sebagai gelanggang sisa modulo n dengan operasi yang dihitung lalu diambil sisanya.
 - **Cakupan:** ℤₙ = {0, 1, ⋯, n − 1} adalah gelanggang komutatif bersatuan dengan operasi modulo n.
@@ -16303,6 +17023,8 @@
 
 <details>
 <summary><strong>C. Matriks berukuran dua</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan M₂(ℝ) sebagai gelanggang matriks 2 × 2 dengan penjumlahan dan perkalian matriks.
@@ -16321,6 +17043,8 @@
 <details>
 <summary><strong>D. Gelanggang fungsi bernilai real</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan gelanggang fungsi ℝ^ℝ dengan operasi titik demi titik.
 - **Cakupan:** Untuk f, g: ℝ → ℝ, (f + g)(x) = f(x) + g(x) dan (fg)(x) = f(x)g(x) membentuk gelanggang komutatif bersatuan.
@@ -16337,6 +17061,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali gelanggang nol, yaitu gelanggang dengan satu elemen, sebagai kasus batas.
@@ -16357,14 +17083,12 @@
 <details>
 <summary><strong>Bab 3: Gelanggang komutatif, identitas, dan pembagi nol</strong></summary>
 
-**Fokus bab:** Sifat identitas, komutatif, dan pembagi nol sebagai karakteristik gelanggang yang menentukan perilaku pembagian.
-
-**Capaian bab:** Pembaca dapat membuktikan keunikan identitas dan menentukan pembagi nol pada gelanggang berhingga kecil.
-
-**Batas bab:** Sifat dasar gelanggang bersatuan dan pembagi nol. Domain integral sebagai kelas khusus dibahas lebih lanjut di Buku 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Gelanggang komutatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengidentifikasi gelanggang komutatif dan menyatakan bahwa banyak teorema hanya berlaku dalam kasus ini.
@@ -16383,6 +17107,8 @@
 <details>
 <summary><strong>B. Keunikan identitas perkalian gelanggang bersatuan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa identitas perkalian gelanggang bersatuan bersifat tunggal.
 - **Cakupan:** Jika 1 dan 1′ keduanya identitas, maka 1 = 1 · 1′ = 1′.
@@ -16399,6 +17125,8 @@
 
 <details>
 <summary><strong>C. Pembagi nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan pembagi nol sebagai elemen tak nol a yang memiliki b ≠ 0 dengan ab = 0.
@@ -16417,6 +17145,8 @@
 <details>
 <summary><strong>D. Gelanggang tanpa pembagi nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan gelanggang tanpa pembagi nol sebagai syarat untuk membatalkan faktor tak nol.
 - **Cakupan:** Jika R tidak memiliki pembagi nol dan ab = ac dengan a ≠ 0, maka b = c.
@@ -16433,6 +17163,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembagi nol dan nol sendiri</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa nol tidak pernah dihitung sebagai pembagi nol menurut definisi.
@@ -16453,14 +17185,12 @@
 <details>
 <summary><strong>Bab 4: Subgelanggang dan uji penutupan</strong></summary>
 
-**Fokus bab:** Subgelanggang sebagai himpunan bagian yang tertutup terhadap penjumlahan, negatif, dan perkalian.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan bagian merupakan subgelanggang dan membedakan identitas subgelanggang dari identitas gelanggang induk.
-
-**Batas bab:** Uji subgelanggang pada gelanggang bilangan dan gelanggang sisa kecil. Ideal dibahas sebagai kasus khusus di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi subgelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan subgelanggang S ⊆ R sebagai himpunan bagian yang juga gelanggang dengan operasi R.
@@ -16479,6 +17209,8 @@
 <details>
 <summary><strong>B. Uji satu langkah</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan uji satu langkah untuk subgelanggang: S tidak kosong, a − b ∈ S, dan ab ∈ S untuk setiap a, b ∈ S.
 - **Cakupan:** S ⊆ R adalah subgelanggang jika dan hanya jika S ≠ ∅, a − b ∈ S, dan ab ∈ S untuk setiap a, b ∈ S.
@@ -16495,6 +17227,8 @@
 
 <details>
 <summary><strong>C. Contoh subgelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memberi contoh subgelanggang dari gelanggang bilangan dan gelanggang matriks.
@@ -16513,6 +17247,8 @@
 <details>
 <summary><strong>D. Identitas subgelanggang yang berbeda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa subgelanggang dapat memiliki identitas perkalian yang berbeda dari identitas gelanggang induk.
 - **Cakupan:** Untuk S = {0, 2, 4} ⊆ ℤ₆, identitas perkalian S adalah 4, bukan 1, karena 4 · 2 = 2, 4 · 4 = 4, dan 4 · 0 = 0.
@@ -16529,6 +17265,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: subgelanggang tanpa identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali 2ℤ sebagai subgelanggang ℤ yang tidak memiliki identitas perkalian.
@@ -16549,14 +17287,12 @@
 <details>
 <summary><strong>Bab 5: Unit, elemen nilpoten, dan idempoten</strong></summary>
 
-**Fokus bab:** Elemen khusus gelanggang: unit yang memiliki invers, elemen nilpoten yang pangkatnya nol, dan elemen idempoten yang kuadratnya dirinya sendiri.
-
-**Capaian bab:** Pembaca dapat menentukan unit, nilpoten, dan idempoten pada gelanggang kecil, serta membentuk grup unit.
-
-**Batas bab:** Elemen khusus pada gelanggang bersatuan. Unit pada gelanggang tanpa identitas tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Unit gelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan unit sebagai elemen a yang memiliki invers perkalian b dengan ab = ba = 1.
@@ -16575,6 +17311,8 @@
 <details>
 <summary><strong>B. Grup unit</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa himpunan unit membentuk grup terhadap perkalian, yang disebut grup unit R^×.
 - **Cakupan:** R^× = {a ∈ R : a unit} adalah grup terhadap perkalian gelanggang.
@@ -16591,6 +17329,8 @@
 
 <details>
 <summary><strong>C. Elemen nilpoten</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen nilpoten sebagai a yang memiliki pangkat bulat positif k dengan aᵏ = 0, termasuk a = 0 dengan indeks 1.
@@ -16609,6 +17349,8 @@
 <details>
 <summary><strong>D. Elemen idempoten</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen idempoten sebagai e dengan e² = e.
 - **Cakupan:** e ∈ R idempoten jika e · e = e; contoh trivial adalah 0 dan 1 pada gelanggang bersatuan.
@@ -16625,6 +17367,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: elemen yang bukan unit, nilpoten, maupun idempoten</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali elemen yang tidak termasuk ketiga kategori sekaligus pada gelanggang kecil.
@@ -16645,14 +17389,12 @@
 <details>
 <summary><strong>Bab 6: Karakteristik gelanggang</strong></summary>
 
-**Fokus bab:** Karakteristik gelanggang sebagai bilangan bulat positif terkecil yang mengalikan elemen satuan menjadi nol.
-
-**Capaian bab:** Pembaca dapat menentukan karakteristik gelanggang kecil dan menggunakan sifat khusus pada karakteristik prima.
-
-**Batas bab:** Karakteristik pada gelanggang bersatuan. Karakteristik medan dibahas lanjut di Buku 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Karakteristik gelanggang bersatuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan karakteristik gelanggang bersatuan sebagai bilangan bulat positif n terkecil dengan n · 1 = 0.
@@ -16671,6 +17413,8 @@
 <details>
 <summary><strong>B. Karakteristik gelanggang sisa</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa karakteristik ℤₙ sama dengan n.
 - **Cakupan:** Untuk setiap n ≥ 1, char ℤₙ = n karena k · 1 = k mod n, dan nilai itu nol hanya jika n membagi k.
@@ -16687,6 +17431,8 @@
 
 <details>
 <summary><strong>C. Subgelanggang prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa setiap gelanggang bersatuan memuat salinan ℤ/char R sebagai subgelanggang prima.
@@ -16705,6 +17451,8 @@
 <details>
 <summary><strong>D. Sifat pangkat pada karakteristik prima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa pada gelanggang komutatif berkarakteristik p prima, (a + b)ᵖ = aᵖ + bᵖ.
 - **Cakupan:** Koefisien binomial C(p, k) habis dibagi p untuk 0 < k < p, sehingga suku silang hilang.
@@ -16721,6 +17469,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: karakteristik gelanggang nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali karakteristik gelanggang nol sebagai satu, bukan nol.
@@ -16741,14 +17491,12 @@
 <details>
 <summary><strong>Bab 7: Ideal kiri, kanan, dan dua sisi</strong></summary>
 
-**Fokus bab:** Ideal sebagai subgrup aditif yang menyerap perkalian dari kiri, dari kanan, atau dari kedua sisi.
-
-**Capaian bab:** Pembaca dapat membedakan ideal kiri, kanan, dan dua sisi, serta memeriksa sifat ideal pada contoh kecil.
-
-**Batas bab:** Definisi dan contoh ideal. Ideal yang dibangkitkan dan hasil bagi dibahas di bab berikutnya.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal kiri, kanan, dan dua sisi dari gelanggang R.
@@ -16767,6 +17515,8 @@
 <details>
 <summary><strong>B. Ideal kiri pada matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa matriks dengan kolom kedua nol membentuk ideal kiri, tetapi bukan ideal kanan, di M₂(ℝ).
 - **Cakupan:** I = {[a 0; c 0] : a, c ∈ ℝ} adalah ideal kiri M₂(ℝ), karena R · I ⊆ I, tetapi I · R tidak ⊆ I.
@@ -16783,6 +17533,8 @@
 
 <details>
 <summary><strong>C. Ideal dua sisi pada bilangan bulat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa nℤ adalah ideal dua sisi dari ℤ untuk setiap n ≥ 1.
@@ -16801,6 +17553,8 @@
 <details>
 <summary><strong>D. Subgelanggang yang bukan ideal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan subgelanggang dari ideal dengan contoh ℤ ⊆ ℚ.
 - **Cakupan:** ℤ adalah subgelanggang ℚ, tetapi bukan ideal dua sisi karena (1/2) · 1 = 1/2 ∉ ℤ.
@@ -16817,6 +17571,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ideal nol dan ideal penuh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali {0} dan R sebagai ideal dua sisi dari setiap gelanggang.
@@ -16837,14 +17593,12 @@
 <details>
 <summary><strong>Bab 8: Ideal yang dibangkitkan oleh himpunan</strong></summary>
 
-**Fokus bab:** Ideal terkecil yang memuat himpunan tertentu, ideal utama, serta penjumlahan dan irisan ideal.
-
-**Capaian bab:** Pembaca dapat menentukan ideal yang dibangkitkan oleh satu atau beberapa elemen pada ℤ dan gelanggang kecil.
-
-**Batas bab:** Ideal yang dibangkitkan pada gelanggang bersatuan komutatif. Bentuk umum pada gelanggang nonkomutatif hanya disebut sebagai catatan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ideal yang dibangkitkan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ⟨S⟩ sebagai irisan semua ideal yang memuat S, yaitu ideal terkecil yang memuat S.
@@ -16863,6 +17617,8 @@
 <details>
 <summary><strong>B. Ideal yang dibangkitkan oleh dua bilangan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan ⟨a, b⟩ di ℤ melalui pembagi persekutuan terbesar.
 - **Cakupan:** Di ℤ, ⟨2, 3⟩ = ℤ karena 3 − 2 = 1 ∈ ⟨2, 3⟩, dan ⟨4, 6⟩ = 2ℤ.
@@ -16879,6 +17635,8 @@
 
 <details>
 <summary><strong>C. Ideal utama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal utama sebagai ideal yang dibangkitkan oleh satu elemen.
@@ -16897,6 +17655,8 @@
 <details>
 <summary><strong>D. Penjumlahan dan irisan ideal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa I + J dan I ∩ J kembali merupakan ideal jika I dan J ideal.
 - **Cakupan:** I + J = {i + j : i ∈ I, j ∈ J} dan I ∩ J keduanya ideal dari R.
@@ -16913,6 +17673,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: himpunan kosong</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali ⟨∅⟩ = {0} sebagai kasus batas dalam setiap gelanggang.
@@ -16933,14 +17695,12 @@
 <details>
 <summary><strong>Bab 9: Gelanggang hasil bagi oleh ideal</strong></summary>
 
-**Fokus bab:** Konstruksi gelanggang R/I dari ideal dua sisi I dengan operasi pada koset, dan syarat keterdefinisian operasi.
-
-**Capaian bab:** Pembaca dapat membentuk gelanggang hasil bagi, memeriksa keterdefinisian operasi, dan menghitung ukuran hasil bagi pada contoh kecil.
-
-**Batas bab:** Konstruksi R/I untuk ideal dua sisi. Teorema isomorfisme dibahas di Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi gelanggang hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan R/I sebagai himpunan koset a + I dengan operasi (a + I) + (b + I) = (a + b) + I dan (a + I)(b + I) = ab + I.
@@ -16959,6 +17719,8 @@
 <details>
 <summary><strong>B. Syarat keterdefinisian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa perkalian koset terdefinisi dengan baik bila I ideal dua sisi.
 - **Cakupan:** Jika a + I = a′ + I dan b + I = b′ + I, maka ab − a′b′ = a(b − b′) + (a − a′)b′ ∈ I, karena I menyerap perkalian.
@@ -16975,6 +17737,8 @@
 
 <details>
 <summary><strong>C. Contoh ℤ/nℤ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤ/nℤ ≅ ℤₙ sebagai gelanggang hasil bagi standar.
@@ -16993,6 +17757,8 @@
 <details>
 <summary><strong>D. Contoh ℝ[x]/(x² + 1)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan koset pada ℝ[x]/(x² + 1) dan bentuk wakil tunggal a + bx.
 - **Cakupan:** Karena x² ≡ −1 modulo (x² + 1), setiap koset ditulis tunggal sebagai a + bx dengan a, b ∈ ℝ.
@@ -17009,6 +17775,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hasil bagi terhadap I = {0} dan I = R</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali dua kasus ekstrem hasil bagi: I = {0} dan I = R.
@@ -17029,14 +17797,12 @@
 <details>
 <summary><strong>Bab 10: Homomorfisme gelanggang dan kernel</strong></summary>
 
-**Fokus bab:** Pemetaan antargelanggang yang mempertahankan penjumlahan dan perkalian, serta kernel sebagai ideal.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu pemetaan merupakan homomorfisme gelanggang dan menentukan kernelnya.
-
-**Batas bab:** Homomorfisme gelanggang bersatuan. Teorema isomorfisme dibahas di Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi homomorfisme gelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan homomorfisme gelanggang sebagai pemetaan φ: R → S yang mempertahankan penjumlahan, perkalian, dan identitas.
@@ -17055,6 +17821,8 @@
 <details>
 <summary><strong>B. Kernel sebagai ideal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ker φ = {r ∈ R : φ(r) = 0} adalah ideal dua sisi dari R.
 - **Cakupan:** Jika φ(r) = 0 dan s ∈ R, maka φ(sr) = φ(s)φ(r) = 0 dan φ(rs) = 0, sehingga ker φ menyerap perkalian.
@@ -17071,6 +17839,8 @@
 
 <details>
 <summary><strong>C. Contoh homomorfisme dan bukan homomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memberi contoh homomorfisme dan pemetaan yang gagal sebagai homomorfisme gelanggang.
@@ -17089,6 +17859,8 @@
 <details>
 <summary><strong>D. Injektivitas dan kernel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa homomorfisme gelanggang injektif jika dan hanya jika ker φ = {0}.
 - **Cakupan:** Jika φ(a) = φ(b), maka φ(a − b) = 0, sehingga a − b ∈ ker φ; bila ker φ = {0}, maka a = b.
@@ -17105,6 +17877,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pemetaan nol bukan homomorfisme bersatuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa pemetaan nol bukan homomorfisme gelanggang bersatuan, kecuali target adalah gelanggang nol.
@@ -17125,14 +17899,12 @@
 <details>
 <summary><strong>Bab 11: Teorema isomorfisme gelanggang</strong></summary>
 
-**Fokus bab:** Teorema isomorfisme gelanggang: homomorfisme surjektif menginduksi isomorfisme dari hasil bagi oleh kernel.
-
-**Capaian bab:** Pembaca dapat menerapkan teorema isomorfisme gelanggang untuk mengenali hasil bagi yang setara dengan gelanggang lain.
-
-**Batas bab:** Teorema isomorfisme untuk homomorfisme surjektif. Kasus nonsurjektif hanya dibahas sebagai catatan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema isomorfisme pertama untuk gelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema isomorfisme pertama untuk gelanggang.
@@ -17151,6 +17923,8 @@
 <details>
 <summary><strong>B. Bukti isomorfisme pertama untuk gelanggang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa pemetaan ψ(r + I) = φ(r) terdefinisi baik, homomorfisme, injektif, dan surjektif.
 - **Cakupan:** Jika r + I = r′ + I, maka r − r′ ∈ I = ker φ, sehingga φ(r) = φ(r′); hal ini membuat ψ terdefinisi baik.
@@ -17167,6 +17941,8 @@
 
 <details>
 <summary><strong>C. Contoh ℝ[x]/(x² + 1) ≅ ℂ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℝ[x]/(x² + 1) isomorfik dengan ℂ melalui evaluasi di i.
@@ -17185,6 +17961,8 @@
 <details>
 <summary><strong>D. Contoh ℤ/nℤ ≅ ℤₙ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung ukuran hasil bagi ℤ/nℤ melalui teorema isomorfisme.
 - **Cakupan:** Dari φ: ℤ → ℤₙ surjektif dengan kernel nℤ, diperoleh |ℤ/nℤ| = |ℤₙ| = n.
@@ -17201,6 +17979,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: homomorfisme tidak surjektif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa tanpa surjektivitas, teorema hanya memberi R/ker φ ≅ im φ.
@@ -17221,14 +18001,12 @@
 <details>
 <summary><strong>Bab 12: Gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Gelanggang polinomial R[x] dengan koefisien di R, derajat, evaluasi, dan perilaku pembagi nol pada polinomial.
-
-**Capaian bab:** Pembaca dapat menjumlahkan dan mengalikan polinomial, menentukan derajat, dan menghitung nilai polinomial pada elemen gelanggang.
-
-**Batas bab:** Gelanggang polinomial dalam satu peubah dengan koefisien di gelanggang. Polinomial banyak peubah tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi gelanggang polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan R[x] sebagai himpunan ekspresi Σ aᵢxⁱ dengan hanya berhingga koefisien tak nol.
@@ -17247,6 +18025,8 @@
 <details>
 <summary><strong>B. Derajat polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan derajat polinomial tak nol sebagai pangkat tertinggi dengan koefisien tak nol.
 - **Cakupan:** Jika f = Σ aᵢxⁱ dengan suku utama aₙ ≠ 0, maka deg f = n; polinomial nol tidak memiliki derajat dalam konvensi standar.
@@ -17263,6 +18043,8 @@
 
 <details>
 <summary><strong>C. Evaluasi polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan evaluasi f(a) untuk a ∈ R pada gelanggang komutatif R, dan menunjukkan bahwa evaluasi mempertahankan operasi.
@@ -17281,6 +18063,8 @@
 <details>
 <summary><strong>D. Pembagi nol di polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa polinomial di atas gelanggang dengan pembagi nol dapat memiliki pembagi nol tak nol.
 - **Cakupan:** Di ℤ₄[x], (2x)(2x) = 4x² = 0, sehingga 2x adalah pembagi nol tak nol.
@@ -17297,6 +18081,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: konstanta dan polinomial nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali konstanta sebagai polinomial derajat nol dan R sebagai himpunan bagian R[x].
@@ -17317,14 +18103,12 @@
 <details>
 <summary><strong>Bab 13: Gelanggang matriks dan contoh nonkomutatif</strong></summary>
 
-**Fokus bab:** Gelanggang matriks Mₙ(R) sebagai contoh utama gelanggang nonkomutatif, dengan unit, pembagi nol, dan elemen idempoten.
-
-**Capaian bab:** Pembaca dapat menunjukkan nonkomutatif, menemukan invers, pembagi nol, dan idempoten pada matriks 2 × 2.
-
-**Batas bab:** Gelanggang matriks dengan entri di gelanggang komutatif sederhana. Gelanggang matriks umum dan representasi modul tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Nonkomutatif pada matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa Mₙ(R) gelanggang nonkomutatif untuk n ≥ 2 dan R tidak nol.
@@ -17343,6 +18127,8 @@
 <details>
 <summary><strong>B. Unit dan invers matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan unit M₂(ℝ), yaitu matriks dengan invers dalam M₂(ℝ).
 - **Cakupan:** A ∈ M₂(ℝ) adalah unit jika dan hanya jika det A ≠ 0, dan invers dihitung dari adjugat dibagi determinan.
@@ -17359,6 +18145,8 @@
 
 <details>
 <summary><strong>C. Pembagi nol matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa M₂(ℝ) memiliki pembagi nol tak nol.
@@ -17377,6 +18165,8 @@
 <details>
 <summary><strong>D. Elemen idempoten matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan matriks idempoten sebagai P dengan P² = P.
 - **Cakupan:** Matriks P = [1 0; 0 0] memenuhi P² = P, sehingga idempoten; sifat ini sama dengan proyeksi pada sumbu pertama.
@@ -17393,6 +18183,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: M₁(R) sama dengan R</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali M₁(R) sebagai gelanggang yang sama dengan R.
@@ -17413,14 +18205,12 @@
 <details>
 <summary><strong>Bab 14: Ideal prima dan maksimal sebagai pengantar</strong></summary>
 
-**Fokus bab:** Ideal prima dan ideal maksimal sebagai dua kelas ideal penting, dengan hubungan antara keduanya pada gelanggang komutatif bersatuan.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu ideal prima atau maksimal pada ℤ, ℤₙ, dan ℤ[x] kecil.
-
-**Batas bab:** Pengantar ideal prima dan maksimal pada gelanggang komutatif bersatuan. Teori lokalisasi dan spektrum tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pengantar: definisi ideal prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal prima P sebagai ideal sejati dengan sifat ab ∈ P hanya jika a ∈ P atau b ∈ P.
@@ -17439,6 +18229,8 @@
 <details>
 <summary><strong>B. Pengantar: definisi ideal maksimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal maksimal M sebagai ideal sejati yang tidak termuat secara sejati dalam ideal sejati lain.
 - **Cakupan:** M ≠ R adalah maksimal jika tidak ada ideal J dengan M ⊊ J ⊊ R.
@@ -17455,6 +18247,8 @@
 
 <details>
 <summary><strong>C. Maksimal menyiratkan prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa pada gelanggang komutatif bersatuan, setiap ideal maksimal adalah prima.
@@ -17473,6 +18267,8 @@
 <details>
 <summary><strong>D. Contoh ℤ[x]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan ideal prima dan maksimal pada gelanggang polinomial ℤ[x].
 - **Cakupan:** (x) adalah prima di ℤ[x] karena ℤ[x]/(x) ≅ ℤ adalah domain, tetapi tidak maksimal karena ℤ bukan medan.
@@ -17489,6 +18285,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ideal nol dan ℤ₆</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali (0) sebagai prima tetapi tidak maksimal pada ℤ, dan membandingkan dengan ideal di ℤ₆.
@@ -17509,14 +18307,12 @@
 <details>
 <summary><strong>Bab 15: Perbandingan contoh dan kontra contoh gelanggang</strong></summary>
 
-**Fokus bab:** Perbandingan contoh gelanggang standar dan penggunaan kontra contoh untuk menguji klaim tentang komutatif, identitas, pembagi nol, dan hasil bagi.
-
-**Capaian bab:** Pembaca dapat memilih satu kontra contoh untuk menolak klaim umum, dan memeriksa hasil hasil bagi pada contoh kecil.
-
-**Batas bab:** Perbandingan contoh pada tingkat dasar. Teorema klasifikasi gelanggang tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Tabel perbandingan contoh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membandingkan ℤ, ℤ₆, M₂(ℝ), 2ℤ, dan ℝ[x] menurut sifat komutatif, identitas, pembagi nol, dan medan.
@@ -17535,6 +18331,8 @@
 <details>
 <summary><strong>B. Kontra contoh standar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun kontra contoh untuk klaim umum yang sering salah.
 - **Cakupan:** 2ℤ menolak klaim bahwa setiap gelanggang memiliki identitas; M₂(ℝ) menolak klaim bahwa setiap gelanggang komutatif; ℤ₆ menolak klaim bahwa setiap gelanggang berhingga bersatuan tidak memiliki pembagi nol.
@@ -17551,6 +18349,8 @@
 
 <details>
 <summary><strong>C. Strategi penentuan sifat yang gagal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan aksioma atau sifat yang gagal dengan menguji elemen yang dipilih secara sistematis.
@@ -17569,6 +18369,8 @@
 <details>
 <summary><strong>D. Pemeriksaan hasil hasil bagi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa hasil hasil bagi dengan membandingkan ukuran dan sifatnya dengan konstruksi lain.
 - **Cakupan:** ℤ₁₂/⟨4⟩ berukuran 4 dan isomorfik dengan ℤ₄, sehingga hasilnya dapat diperiksa dengan dua cara.
@@ -17586,6 +18388,8 @@
 <details>
 <summary><strong>E. Kasus batas: gelanggang nol dan klaim universal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali gelanggang nol sebagai kasus yang sering menjadi pengecualian pada klaim umum.
 - **Cakupan:** Pada {0}, setiap klaim tentang pembagi nol atau karakteristik prima bergantung pada konvensi yang dipakai.
@@ -17602,44 +18406,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 13: Faktorisasi Aljabar: Domain Integral dan Faktorisasi Unik</strong></summary>
-
-**Fokus:** Domain integral, unit dan asosiasi, prima dan irreduksibel, domain Euclid, domain ideal utama, domain faktorisasi unik, faktorisasi polinomial, kriteria Eisenstein, lemma Gauss, dan contoh kegagalan faktorisasi unik.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku ketigabelas cabang Aljabar. Buku ini memakai gelanggang dan ideal dari Buku 12 untuk memisahkan domain yang memiliki faktorisasi unik dari yang tidak.
-
-**Prasyarat:** Buku 12 (gelanggang, ideal, dan hasil bagi), Buku 03 Bab 6 (algoritma pembagian dan sisa), dan Buku 14 Bab 1 (lapangan dan sublapangan) untuk contoh medan dan polinomial atas medan. Konsep domain integral dibangun dari awal pada Bab 3.
-
-**Jalur inti dan pengayaan:** Bab 1 sampai Bab 3 membangun unit, prima, irreduksibel, dan domain integral. Bab 4 sampai Bab 8 membahas algoritma pembagian, domain Euclid, domain ideal utama, dan domain faktorisasi unik. Bab 9 sampai Bab 12 membahas faktorisasi polinomial, kriteria Eisenstein, lemma Gauss, dan perluasan ke gelanggang polinomial. Bab 13 sampai Bab 15 membahas kegagalan, bilangan aljabar, dan strategi pembuktian.
-
-**Tujuan buku:** Membedakan kelas domain dan menjelaskan kapan faktorisasi elemen bersifat unik.
-
-**Cakupan:** Domain integral, unit dan asosiasi, prima dan irreduksibel, domain Euclid, domain ideal utama, domain faktorisasi unik, faktorisasi polinomial, lemma Gauss, kriteria Eisenstein, dan contoh kegagalan faktorisasi unik.
-
-**Batas cakupan:** Teori bilangan aljabar lanjutan, seperti teori ideal Dedekind dan kelas ideal, tidak dicakup. Bilangan aljabar hanya dibahas sebagai contoh pada Bab 14.
-
-**Hasil belajar:** Menentukan unit dan asosiasi; menguji irreduksibilitas dan primalitas; membedakan domain Euclid, domain ideal utama, dan domain faktorisasi unik; menerapkan kriteria Eisenstein dan lemma Gauss; menunjukkan kegagalan faktorisasi unik pada contoh.
-
-**Pola evaluasi:** Nilai identifikasi kelas domain, pemeriksaan irreduksibilitas dengan norma atau derajat, dan kontra contoh untuk faktorisasi yang tidak unik.
+## Faktorisasi Aljabar: Domain Integral dan Faktorisasi Unik
 
 <details>
 <summary><strong>Bab 1: Unit, asosiasi, dan faktorisasi trivial</strong></summary>
 
-**Fokus bab:** Unit, asosiasi, dan faktorisasi trivial pada gelanggang komutatif bersatuan.
-
-**Capaian bab:** Pembaca dapat menentukan unit, memeriksa asosiasi dua elemen, dan menulis faktorisasi trivial.
-
-**Batas bab:** Konsep dasar pada gelanggang komutatif bersatuan. Faktorisasi tak trivial dibahas mulai Bab 2.
+**Catatan:**
 
 <details>
 <summary><strong>A. Unit pada gelanggang komutatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan unit sebagai elemen yang memiliki invers perkalian dalam gelanggang komutatif bersatuan.
@@ -17658,6 +18437,8 @@
 <details>
 <summary><strong>B. Asosiasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan asosiasi: a dan b berasosiasi jika a = ub untuk suatu unit u.
 - **Cakupan:** a ~ b jika ada unit u dengan a = ub; relasi ini adalah relasi ekuivalensi pada elemen tak nol.
@@ -17674,6 +18455,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan faktorisasi trivial sebagai faktorisasi yang hanya memuat satu faktor, atau faktor unit.
@@ -17692,6 +18475,8 @@
 <details>
 <summary><strong>D. Unit dan ideal utama</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghubungkan unit dengan ideal utama: a adalah unit jika dan hanya jika (a) = R.
 - **Cakupan:** Jika a unit, maka 1 = a⁻¹a ∈ (a), sehingga (a) memuat 1 dan karenanya (a) = R; sebaliknya, 1 ∈ (a) memberi unit a.
@@ -17708,6 +18493,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: nol dan unit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus nol dan unit, yang tidak dianggap prima atau irreduksibel.
@@ -17728,14 +18515,12 @@
 <details>
 <summary><strong>Bab 2: Elemen prima dan irreduksibel</strong></summary>
 
-**Fokus bab:** Elemen irreduksibel dan elemen prima sebagai dua konsep pengganti pembagian dalam gelanggang komutatif.
-
-**Capaian bab:** Pembaca dapat menguji irreduksibilitas dan primalitas pada bilangan bulat dan gelanggang bilangan sederhana.
-
-**Batas bab:** Definisi dan hubungan dasar dalam domain integral. Hubungan lanjutan dibahas pada Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Elemen irreduksibel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen irreduksibel sebagai elemen nonnol dan bukan unit yang tidak dapat ditulis sebagai hasil kali dua non unit.
@@ -17754,6 +18539,8 @@
 <details>
 <summary><strong>B. Elemen prima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen prima p sebagai elemen nonnol dan bukan unit dengan p | ab selalu berarti p | a atau p | b.
 - **Cakupan:** p prima jika p | ab menyiratkan p | a atau p | b, dengan p nonnol dan bukan unit.
@@ -17770,6 +18557,8 @@
 
 <details>
 <summary><strong>C. Prima menyiratkan irreduksibel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa dalam domain integral setiap elemen prima adalah irreduksibel.
@@ -17788,6 +18577,8 @@
 <details>
 <summary><strong>D. Irreduksibel tidak selalu prima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa dalam ℤ[√−5], elemen 2 irreduksibel tetapi tidak prima.
 - **Cakupan:** Norma N(a + b√−5) = a² + 5b² bersifat multiplikatif; 2 tidak memiliki faktor non unit karena a² + 5b² = 2 tidak memiliki solusi bulat.
@@ -17804,6 +18595,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: unit dan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa unit dan nol tidak dihitung sebagai prima maupun irreduksibel.
@@ -17824,14 +18617,12 @@
 <details>
 <summary><strong>Bab 3: Domain integral dan pembagi nol</strong></summary>
 
-**Fokus bab:** Domain integral sebagai gelanggang komutatif bersatuan tanpa pembagi nol, dan hubungannya dengan pembatalan.
-
-**Capaian bab:** Pembaca dapat menguji apakah suatu gelanggang sederhana merupakan domain integral dan menerapkan sifat pembatalan.
-
-**Batas bab:** Domain integral pada gelanggang komutatif bersatuan. Domain Euclid dan domain ideal utama dibahas mulai Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi domain integral</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan domain integral sebagai gelanggang komutatif bersatuan dengan 1 ≠ 0 dan tanpa pembagi nol.
@@ -17850,6 +18641,8 @@
 <details>
 <summary><strong>B. Pembatalan dalam domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa dalam domain integral faktor tak nol dapat dibatalkan dari kedua sisi persamaan.
 - **Cakupan:** Jika ab = ac dan a ≠ 0 dalam domain integral, maka a(b − c) = 0 sehingga b = c.
@@ -17866,6 +18659,8 @@
 
 <details>
 <summary><strong>C. Domain dan bilangan prima modulo</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤₙ merupakan domain integral jika dan hanya jika n prima.
@@ -17884,6 +18679,8 @@
 <details>
 <summary><strong>D. Subgelanggang dari domain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa subgelanggang bersatuan dari domain integral juga merupakan domain integral.
 - **Cakupan:** Jika S subgelanggang R dengan 1 ∈ S, maka S tidak memiliki pembagi nol karena setiap hasil kali dalam S juga dihitung dalam R.
@@ -17900,6 +18697,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang nol dan syarat 1 ≠ 0</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa gelanggang nol bukan domain integral karena syarat 1 ≠ 0 tidak terpenuhi.
@@ -17920,14 +18719,12 @@
 <details>
 <summary><strong>Bab 4: Algoritma pembagian di bilangan bulat</strong></summary>
 
-**Fokus bab:** Algoritma pembagian di bilangan bulat, yang menghasilkan hasil bagi dan sisa, serta penerapannya pada pembagi persekutuan terbesar.
-
-**Capaian bab:** Pembaca dapat menghitung hasil bagi dan sisa, serta menentukan pembagi persekutuan terbesar dengan algoritma Euclid.
-
-**Batas bab:** Algoritma pembagian pada bilangan bulat. Generalisasi ke domain lain dibahas pada Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema algoritma pembagian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema algoritma pembagian: untuk a, b ∈ ℤ dengan b ≠ 0 terdapat q, r ∈ ℤ dengan a = bq + r dan 0 ≤ r < |b|.
@@ -17946,6 +18743,8 @@
 <details>
 <summary><strong>B. Bukti keberadaan q dan r dengan urutan terkecil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan keberadaan q dan r dengan prinsip urutan terkecil pada himpunan sisa nonnegatif.
 - **Cakupan:** Himpunan {a − bq : q ∈ ℤ, a − bq ≥ 0} tidak kosong, sehingga memiliki elemen terkecil r; maka r < |b| karena jika r ≥ |b| dapat dikurangi lagi.
@@ -17962,6 +18761,8 @@
 
 <details>
 <summary><strong>C. Pembagian dengan pembagi negatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa algoritma pembagian tetap berlaku untuk pembagi negatif dengan sisa nonnegatif.
@@ -17980,6 +18781,8 @@
 <details>
 <summary><strong>D. Algoritma Euclid untuk pembagi persekutuan terbesar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan algoritma Euclid untuk menentukan pembagi persekutuan terbesar dengan pembagian berulang.
 - **Cakupan:** gcd(a, b) = gcd(b, r) jika a = bq + r, dan proses berhenti ketika sisanya nol; nilai terakhir yang tak nol adalah gcd.
@@ -17996,6 +18799,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: pembagi satuan dan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus b = ±1 dan a = 0 sebagai batas algoritma pembagian.
@@ -18016,14 +18821,12 @@
 <details>
 <summary><strong>Bab 5: Domain Euclid dan fungsi ukuran</strong></summary>
 
-**Fokus bab:** Domain Euclid sebagai domain integral yang dilengkapi fungsi ukuran dengan algoritma pembagian, dengan contoh bilangan bulat Gauss dan polinomial.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu fungsi ukuran membentuk domain Euclid dan menghitung hasil bagi serta sisa pada ℤ[i].
-
-**Batas bab:** Domain Euclid dengan fungsi ukuran yang eksplisit. Hubungan ke domain ideal utama dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi domain Euclid</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan domain Euclid sebagai domain integral R dengan fungsi ukuran N: R \ {0} → ℕ yang memenuhi algoritma pembagian.
@@ -18042,6 +18845,8 @@
 <details>
 <summary><strong>B. Fungsi ukuran multiplikatif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa norma N(a + bi) = a² + b² pada ℤ[i] bersifat multiplikatif.
 - **Cakupan:** N(zw) = N(z)N(w) untuk setiap z, w ∈ ℤ[i], dan z adalah unit jika dan hanya jika N(z) = 1.
@@ -18058,6 +18863,8 @@
 
 <details>
 <summary><strong>C. Pembagian di ℤ[i]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung hasil bagi dan sisa pada ℤ[i] dengan membagi dalam bilangan kompleks lalu membulatkan ke bilangan Gauss terdekat.
@@ -18076,6 +18883,8 @@
 <details>
 <summary><strong>D. Domain Euclid pada polinomial atas medan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa F[x] dengan F medan adalah domain Euclid dengan fungsi ukuran derajat.
 - **Cakupan:** Untuk f, g ∈ F[x] dengan g ≠ 0, algoritma pembagian polinomial memberi f = gq + r dengan r = 0 atau deg r < deg g.
@@ -18092,6 +18901,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ℤ[x] bukan domain Euclid</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa ℤ[x] bukan domain Euclid karena pembagian oleh koefisien selain ±1 tidak selalu menghasilkan sisa berukuran lebih kecil.
@@ -18112,14 +18923,12 @@
 <details>
 <summary><strong>Bab 6: Domain ideal utama</strong></summary>
 
-**Fokus bab:** Domain ideal utama sebagai domain integral yang setiap idealnya dibangkitkan oleh satu elemen.
-
-**Capaian bab:** Pembaca dapat membuktikan bahwa domain Euclid adalah domain ideal utama, dan mengenali ideal yang bukan utama.
-
-**Batas bab:** Domain ideal utama dan contoh ideal pada ℤ, ℚ[x], dan ℤ[x]. Teori ideal lanjutan tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi domain ideal utama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan domain ideal utama atau PID sebagai domain integral yang setiap idealnya berbentuk (a) untuk suatu a.
@@ -18138,6 +18947,8 @@
 <details>
 <summary><strong>B. Domain Euclid menyiratkan PID</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa setiap domain Euclid adalah PID dengan memilih elemen tak nol berukuran minimum dalam ideal.
 - **Cakupan:** Jika I ≠ {0}, pilih d ∈ I tak nol dengan N(d) minimum; untuk a ∈ I, a = dq + r dengan r = 0 atau N(r) < N(d), dan r = a − dq ∈ I sehingga r = 0.
@@ -18154,6 +18965,8 @@
 
 <details>
 <summary><strong>C. Contoh ideal utama di ℚ[x]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ideal (x − 1, x² − 2) di ℚ[x] sama dengan seluruh ℚ[x].
@@ -18172,6 +18985,8 @@
 <details>
 <summary><strong>D. Ideal yang tidak utama di ℤ[x]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ideal (2, x) di ℤ[x] tidak utama, sehingga ℤ[x] bukan PID.
 - **Cakupan:** Jika (2, x) = (f), maka f membagi 2 dan x; karena f membagi x dan 2, f konstan dan memenuhi f | 1, sehingga f = ±1.
@@ -18188,6 +19003,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: (0) dan (1) sebagai ideal utama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali (0) dan (1) sebagai ideal utama trivial dalam setiap PID.
@@ -18208,14 +19025,12 @@
 <details>
 <summary><strong>Bab 7: Domain faktorisasi unik</strong></summary>
 
-**Fokus bab:** Domain faktorisasi unik sebagai domain integral tempat setiap elemen tak nol bukan unit memiliki faktorisasi menjadi irreduksibel yang tunggal sampai urutan dan asosiasi.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu faktorisasi unik dalam domain sederhana dan menyebutkan syarat yang membuatnya berlaku.
-
-**Batas bab:** Definisi dan sifat dasar domain faktorisasi unik. Kegagalan ketunggalan dibahas pada Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi domain faktorisasi unik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan domain faktorisasi unik atau UFD sebagai domain integral dengan eksistensi dan ketunggalan faktorisasi irreduksibel.
@@ -18234,6 +19049,8 @@
 <details>
 <summary><strong>B. Irreduksibel menjadi prima dalam UFD</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa dalam UFD setiap elemen irreduksibel adalah prima.
 - **Cakupan:** Jika p irreduksibel dan p | ab dengan ab = pc, faktorisasi a dan b ke irreduksibel dan ketunggalan menjamin p sama dengan salah satu faktor dari a atau b sampai asosiasi.
@@ -18250,6 +19067,8 @@
 
 <details>
 <summary><strong>C. Contoh faktorisasi unik di ℤ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa faktorisasi 12 ke elemen irreduksibel tunggal sampai urutan dan asosiasi.
@@ -18268,6 +19087,8 @@
 <details>
 <summary><strong>D. Hubungan PID dan UFD</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa setiap PID adalah UFD, yang dibuktikan dengan rantai ideal yang menaik.
 - **Cakupan:** Jika R PID, maka setiap rantai ideal yang menaik berhenti, sehingga eksistensi faktorisasi dapat dijamin.
@@ -18284,6 +19105,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: unit dan faktorisasi kosong</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali unit sebagai elemen yang tidak memerlukan faktorisasi irreduksibel.
@@ -18304,14 +19127,12 @@
 <details>
 <summary><strong>Bab 8: Hubungan prima dan irreduksibel</strong></summary>
 
-**Fokus bab:** Hubungan antara elemen prima, elemen irreduksibel, dan ideal prima atau maksimal dalam domain integral.
-
-**Capaian bab:** Pembaca dapat menjelaskan kapan irreduksibel menjadi prima, dan mengenali contoh ketika kedua konsep berbeda.
-
-**Batas bab:** Hubungan prima dan irreduksibel pada domain integral sederhana. Kasus ideal bilangan aljabar dibahas di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Dalam UFD irreduksibel sama dengan prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa dalam UFD, suatu elemen adalah irreduksibel jika dan hanya jika ia prima.
@@ -18330,6 +19151,8 @@
 <details>
 <summary><strong>B. Ekuivalensi irreduksibel-prima gagal tanpa UFD</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa 3 di ℤ[√−5] irreduksibel tetapi tidak prima, sehingga ekuivalensi gagal ketika UFD tidak berlaku.
 - **Cakupan:** N(3) = 9, dan a² + 5b² = 3 tidak memiliki solusi bulat, sehingga 3 irreduksibel; namun 3 | 6 = (1 + √−5)(1 − √−5) dan 3 tidak membagi 1 ± √−5.
@@ -18346,6 +19169,8 @@
 
 <details>
 <summary><strong>C. Ideal prima dan elemen prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa untuk domain integral R dan p ≠ 0 yang bukan unit, p prima jika dan hanya jika (p) adalah ideal prima.
@@ -18364,6 +19189,8 @@
 <details>
 <summary><strong>D. Irreduksibel dan ideal maksimal dalam PID</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa dalam PID, jika p irreduksibel maka (p) adalah ideal maksimal.
 - **Cakupan:** Jika (p) ⊆ I ⊆ R dengan I = (a), maka p = ab; irreduksibilitas memberi b unit atau a unit, sehingga I = (p) atau I = R.
@@ -18380,6 +19207,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ideal nol dan elemen nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa (0) adalah ideal prima dalam domain integral, tetapi 0 bukan elemen prima menurut definisi.
@@ -18400,14 +19229,12 @@
 <details>
 <summary><strong>Bab 9: Faktorisasi polinomial di atas medan</strong></summary>
 
-**Fokus bab:** Faktorisasi polinomial atas medan, dengan irreduksibilitas ditentukan oleh akar pada derajat dua dan tiga.
-
-**Capaian bab:** Pembaca dapat menentukan apakah polinomial berderajat kecil atas medan tertentu irreduksibel, dan menulis faktorisasinya.
-
-**Batas bab:** Faktorisasi polinomial atas medan. Kriteria Eisenstein untuk ℤ[x] dibahas pada Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. F[x] sebagai domain faktorisasi unik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa untuk medan F, gelanggang F[x] adalah domain ideal utama dan karenanya domain faktorisasi unik.
@@ -18426,6 +19253,8 @@
 <details>
 <summary><strong>B. Derajat dua dan tiga tanpa akar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa polinomial berderajat dua atau tiga atas medan irreduksibel jika dan hanya jika tidak memiliki akar di medan itu.
 - **Cakupan:** Jika f ∈ F[x] berderajat 2 atau 3 dan f tidak memiliki akar dalam F, maka f irreduksibel atas F.
@@ -18442,6 +19271,8 @@
 
 <details>
 <summary><strong>C. Faktor linear dan akar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa a adalah akar f jika dan hanya jika (x − a) membagi f.
@@ -18460,6 +19291,8 @@
 <details>
 <summary><strong>D. Faktorisasi atas ℝ dan ℂ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan irreduksibilitas x² + 1 atas ℝ dan ℂ.
 - **Cakupan:** x² + 1 irreduksibel atas ℝ karena tidak memiliki akar real, tetapi atas ℂ berfaktor menjadi (x − i)(x + i).
@@ -18476,6 +19309,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: derajat empat tanpa akar rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa polinomial berderajat empat dapat tetap reducible walaupun tidak memiliki akar rasional.
@@ -18496,14 +19331,12 @@
 <details>
 <summary><strong>Bab 10: Kriteria Eisenstein dan perubahan variabel</strong></summary>
 
-**Fokus bab:** Kriteria Eisenstein sebagai syarat cukup irreduksibilitas polinomial atas bilangan rasional, dan penerapannya setelah perubahan variabel.
-
-**Capaian bab:** Pembaca dapat menerapkan kriteria Eisenstein dengan memilih bilangan prima yang sesuai, termasuk setelah pergeseran x menjadi x + c.
-
-**Batas bab:** Kriteria Eisenstein sebagai syarat cukup. Kegagalannya tidak membuktikan reducibility.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan kriteria Eisenstein</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan kriteria Eisenstein: jika ada bilangan prima p yang membagi semua koefisien kecuali koefisien utama, tidak membagi koefisien utama, dan p² tidak membagi suku tetap, maka polinomial irreduksibel atas ℚ.
@@ -18522,6 +19355,8 @@
 <details>
 <summary><strong>B. Contoh langsung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan kriteria Eisenstein pada polinomial yang memenuhi syarat secara langsung.
 - **Cakupan:** x⁴ + 2x + 2 memenuhi kriteria Eisenstein dengan p = 2 karena 2 membagi koefisien x dan konstanta, 2 tidak membagi 1, dan 4 tidak membagi 2.
@@ -18538,6 +19373,8 @@
 
 <details>
 <summary><strong>C. Perubahan variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa jika f(x + c) memenuhi kriteria Eisenstein, maka f irreduksibel karena pergeseran tidak mengubah irreduksibilitas.
@@ -18556,6 +19393,8 @@
 <details>
 <summary><strong>D. Kegagalan kriteria</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa kriteria Eisenstein dapat gagal walaupun polinomial itu reducible.
 - **Cakupan:** Untuk x² − 4 dengan p = 2, 4 membagi suku tetap −4, sehingga kriteria gagal; memang x² − 4 = (x − 2)(x + 2).
@@ -18572,6 +19411,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kriteria tidak dapat diterapkan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali polinomial yang irreduksibel tetapi tidak memenuhi kriteria Eisenstein untuk prima mana pun.
@@ -18592,14 +19433,12 @@
 <details>
 <summary><strong>Bab 11: Lemma Gauss untuk polinomial</strong></summary>
 
-**Fokus bab:** Konten dan polinomial primitif, lemma Gauss, dan hubungan antara faktorisasi atas ℚ dan atas ℤ.
-
-**Capaian bab:** Pembaca dapat menentukan konten polinomial, memeriksa primitivitas, dan menerapkan lemma Gauss untuk memindahkan faktorisasi dari ℚ ke ℤ.
-
-**Batas bab:** Lemma Gauss untuk polinomial atas ℤ. Perluasan ke gelanggang polinomial umum dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Konten dan polinomial primitif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan konten c(f) sebagai FPB koefisien f, dan polinomial primitif sebagai polinomial dengan konten 1.
@@ -18618,6 +19457,8 @@
 <details>
 <summary><strong>B. Lemma Gauss</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan lemma Gauss: hasil kali dua polinomial primitif di ℤ[x] juga primitif.
 - **Cakupan:** Jika f, g ∈ ℤ[x] primitif, maka fg primitif, yaitu tidak ada bilangan prima yang membagi semua koefisien fg.
@@ -18634,6 +19475,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi ℚ ke ℤ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa jika f ∈ ℤ[x] primitif dan memiliki faktorisasi atas ℚ, maka ada faktorisasi atas ℤ dengan derajat yang sama.
@@ -18652,6 +19495,8 @@
 <details>
 <summary><strong>D. ℤ[x] sebagai domain faktorisasi unik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa ℤ[x] adalah UFD karena ℤ adalah UFD dan lemma Gauss berlaku.
 - **Cakupan:** Setiap polinomial tak nol di ℤ[x] difaktorkan menjadi konten dikali polinomial primitif, dan keduanya memiliki faktorisasi tunggal.
@@ -18668,6 +19513,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: konten dan irreduksibel atas ℚ</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa polinomial tak primitif dapat irreduksibel atas ℚ tetapi reducible atas ℤ.
@@ -18688,14 +19535,12 @@
 <details>
 <summary><strong>Bab 12: Perluasan faktorisasi ke gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Perluasan sifat faktorisasi dari gelanggang koefisien ke gelanggang polinomial, termasuk unit, elemen prima, dan batas kebalikannya.
-
-**Capaian bab:** Pembaca dapat menjelaskan bagaimana sifat UFD berpindah dari R ke R[x], dan mengenali batas arah sebaliknya.
-
-**Batas bab:** Perluasan faktorisasi ke gelanggang polinomial satu peubah. Gelanggang polinomial banyak peubah tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Teorema UFD ke gelanggang polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa jika R adalah UFD, maka R[x] juga UFD.
@@ -18714,6 +19559,8 @@
 <details>
 <summary><strong>B. Dari ℚ[x] ke ℤ[x]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa setiap polinomial di ℚ[x] dapat diskalakan menjadi konten dikali polinomial primitif di ℤ[x].
 - **Cakupan:** Untuk f ∈ ℚ[x] tak nol, ada c ∈ ℚ dan g ∈ ℤ[x] primitif dengan f = c · g.
@@ -18730,6 +19577,8 @@
 
 <details>
 <summary><strong>C. Elemen prima konstan di ℤ[x]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa bilangan prima p di ℤ tetap prima di ℤ[x].
@@ -18748,6 +19597,8 @@
 <details>
 <summary><strong>D. Unit di gelanggang polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa unit R[x] untuk R domain integral hanya berupa unit konstan dari R.
 - **Cakupan:** Jika fg = 1 di R[x] untuk R domain, derajat f dan g nol karena deg(fg) = deg f + deg g.
@@ -18764,6 +19615,8 @@
 
 <details>
 <summary><strong>E. Batas arah sebaliknya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa R[x] UFD mengimplikasikan R UFD, sehingga jika R bukan UFD maka R[x] juga bukan UFD.
@@ -18784,14 +19637,12 @@
 <details>
 <summary><strong>Bab 13: Contoh kegagalan faktorisasi unik</strong></summary>
 
-**Fokus bab:** Contoh gelanggang bilangan yang bukan UFD, termasuk ℤ[√−5] dan ℤ[√−3], dengan argumen norma untuk memeriksa irreduksibilitas.
-
-**Capaian bab:** Pembaca dapat menunjukkan dua faktorisasi berbeda dari elemen yang sama dan membuktikan irreduksibilitas faktor dengan norma.
-
-**Batas bab:** Contoh kegagalan pada gelanggang bilangan kuadratik sederhana. Teori umum kelas ideal tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Faktorisasi ganda di ℤ[√−5]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa 6 memiliki dua faktorisasi irreduksibel yang berbeda di ℤ[√−5].
@@ -18810,6 +19661,8 @@
 <details>
 <summary><strong>B. Argumen norma</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa faktor di ℤ[√−5] irreduksibel dengan norma N(a + b√−5) = a² + 5b².
 - **Cakupan:** N multiplikatif; unit hanya memiliki norma 1; faktorisasi tak trivial dari 2 atau 3 memerlukan elemen bernorma 2 atau 3, dan a² + 5b² tidak bernilai 2 atau 3.
@@ -18826,6 +19679,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi ganda di ℤ[√−3]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤ[√−3] juga bukan UFD, dengan 4 = 2 · 2 = (1 + √−3)(1 − √−3).
@@ -18844,6 +19699,8 @@
 <details>
 <summary><strong>D. Konsekuensi: bukan PID</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa ℤ[√−5] bukan PID, karena setiap PID adalah UFD.
 - **Cakupan:** Ideal 𝔭 = (2, 1 + √−5) tidak utama, sebab generator yang dimiliki norma 2 tidak mungkin ada.
@@ -18860,6 +19717,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ℤ[ω] sebagai UFD</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa ℤ[ω], dengan ω = (−1 + √−3)/2, adalah domain Euclid dan karenanya UFD, berbeda dari ℤ[√−3].
@@ -18880,14 +19739,12 @@
 <details>
 <summary><strong>Bab 14: Faktorisasi dalam konteks bilangan aljabar</strong></summary>
 
-**Fokus bab:** Faktorisasi dalam bilangan aljabar melalui gelanggang bilangan bulat, ideal, dan contoh ℤ[√−5] dan ℤ[ω].
-
-**Capaian bab:** Pembaca dapat menjelaskan mengapa faktorisasi elemen dapat gagal, dan menunjukkan ideal yang tidak utama pada gelanggang bilangan kuadratik.
-
-**Batas bab:** Pengantar faktorisasi dalam gelanggang bilangan kuadratik. Faktorisasi ideal umum dan teori kelas ideal hanya disebut sebagai arah lanjutan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bilangan aljabar dan gelanggang bilangan bulat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan bilangan aljabar sebagai akar polinomial tak nol berkoefisien rasional, bilangan bulat aljabar sebagai akar polinomial monik berkoefisien bulat, serta gelanggang bilangan bulatnya.
@@ -18906,6 +19763,8 @@
 <details>
 <summary><strong>B. Ideal yang tidak utama di ℤ[√−5]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa 2 membangkitkan kuadrat ideal 𝔭 = (2, 1 + √−5) di ℤ[√−5].
 - **Cakupan:** Dengan 𝔭² = (2) di ℤ[√−5], ideal (2) dapat ditulis sebagai kuadrat dari 𝔭 yang tidak utama.
@@ -18922,6 +19781,8 @@
 
 <details>
 <summary><strong>C. Ideal 𝔭 tidak utama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa ideal 𝔭 = (2, 1 + √−5) tidak utama di ℤ[√−5].
@@ -18940,6 +19801,8 @@
 <details>
 <summary><strong>D. Gelanggang bilangan Euclid</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa ℤ[i] dan ℤ[ω] adalah domain Euclid sehingga menjadi UFD dan PID.
 - **Cakupan:** Dengan norma a² + b² untuk ℤ[i] dan a² − ab + b² untuk ℤ[ω], algoritma pembagian menghasilkan sisa berukuran lebih kecil.
@@ -18956,6 +19819,8 @@
 
 <details>
 <summary><strong>E. Batas teori faktorisasi ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa faktorisasi unik dalam bentuk ideal lebih umum daripada faktorisasi elemen, dan tidak dibuktikan penuh di buku ini.
@@ -18976,14 +19841,12 @@
 <details>
 <summary><strong>Bab 15: Strategi pembuktian dan batas teorema faktorisasi</strong></summary>
 
-**Fokus bab:** Strategi pembuktian untuk domain, unit, irreduksibilitas, dan faktorisasi, serta batas teorema yang menghubungkan kelas domain.
-
-**Capaian bab:** Pembaca dapat memilih urutan pemeriksaan yang tepat untuk menentukan kelas sebuah domain dan menyebutkan batas teorema yang berlaku.
-
-**Batas bab:** Strategi dan batas teorema faktorisasi pada contoh yang dibahas di buku ini. Teorema klasifikasi domain umum tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Urutan pemeriksaan domain</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun urutan pemeriksaan: domain integral, unit, irreduksibilitas, lalu keberadaan dan ketunggalan faktorisasi.
@@ -19002,6 +19865,8 @@
 <details>
 <summary><strong>B. Derajat untuk polinomial atas medan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan derajat untuk menguji irreduksibilitas polinomial atas medan kecil.
 - **Cakupan:** Polinomial berderajat dua atau tiga irreduksibel atas medan jika dan hanya jika tidak memiliki akar di medan itu.
@@ -19018,6 +19883,8 @@
 
 <details>
 <summary><strong>C. Kontra contoh dengan dua faktorisasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun kontra contoh untuk klaim bahwa setiap domain integral memiliki faktorisasi unik.
@@ -19036,6 +19903,8 @@
 <details>
 <summary><strong>D. Batas: UFD tidak selalu PID</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa setiap PID adalah UFD, tetapi kebalikannya tidak benar, sebagaimana ditunjukkan oleh ℤ[x].
 - **Cakupan:** ℤ[x] adalah UFD karena ℤ adalah UFD dan lemma Gauss berlaku, tetapi ideal (2, x) tidak utama.
@@ -19053,6 +19922,8 @@
 <details>
 <summary><strong>E. Batas kriteria Eisenstein</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali bahwa kriteria Eisenstein hanya syarat cukup, sehingga polinomial irreduksibel dapat tetap gagal memenuhinya.
 - **Cakupan:** x⁴ + 1 irreduksibel atas ℚ, tetapi tidak memenuhi kriteria Eisenstein untuk prima mana pun.
@@ -19069,44 +19940,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 14: Teori Lapangan dan Ekstensi: Derajat, Akar, dan Konstruksi</strong></summary>
-
-**Fokus:** Arah buku: membangun lapangan dan ekstensi dari ruang vektor dan polinomial, lalu memakai derajat, polinomial minimal, dan normalitas untuk menentukan kapan akar dan lapangan pemisah dapat dicapai.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku keempat belas cabang Aljabar. Prasyarat langsung bagi Buku 10 (Teori Galois) dan Buku 13 Bab 1 (sublapangan dan contoh medan), serta rujukan Buku 24 untuk ekstensi bilangan. Nomor katalog 14 tidak berarti dibaca setelah Buku 10: Buku 10 bergantung padanya, sehingga Buku 14 dibaca lebih dulu.
-
-**Prasyarat:** Polinomial dan faktorisasi dasar dari Buku 03; dasar gelanggang dari Buku 12 membantu tetapi istilah lapangan dan ekstensi diperkenalkan dari definisi.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (lapangan, ekstensi, derajat, polinomial minimal, lapangan pemisah, normalitas, dan separabilitas). Pengayaan: Bab 10 sampai Bab 15 (medan berhingga, siklotomik, konstruksi geometri, dan inseparabilitas). Bab pengayaan yang dirujuk buku lain adalah Bab 10 (oleh Buku 22 dan 23), Bab 11 (oleh Buku 10 dan 24), Bab 12 (oleh Buku 10), dan Bab 14 (oleh Buku 10); bab-bab itu dibaca bila buku rujukan tersebut dipelajari.
-
-**Tujuan buku:** Memberi alat untuk membangun dan membandingkan ekstensi lapangan melalui derajat dan polinomial minimal.
-
-**Cakupan:** Lapangan, karakteristik, ekstensi sebagai ruang vektor, derajat, hukum menara, polinomial minimal, ekstensi aljabar/transendental, medan pemisah, normal/separabel, medan berhingga, dan konstruksi geometri.
-
-**Batas cakupan:** Korespondensi Galois lengkap menjadi fokus Buku 10; teori bilangan aljabar menjadi fokus Buku 24.
-
-**Hasil belajar:** Menentukan karakteristik dan sublapangan; menghitung derajat ekstensi dan menerapkan hukum menara; menentukan polinomial minimal; membedakan elemen aljabar/transendental; mengidentifikasi normalitas dan separabilitas pada contoh.
-
-**Pola evaluasi:** Nilai perhitungan derajat, polinomial minimal, konstruksi ekstensi, dan pemeriksaan hipotesis teorema.
+## Teori Lapangan dan Ekstensi: Derajat, Akar, dan Konstruksi
 
 <details>
 <summary><strong>Bab 1: Lapangan dan sublapangan</strong></summary>
 
-**Fokus bab:** Definisi lapangan sebagai gelanggang komutatif bersatuan tempat setiap elemen tak nol memiliki invers perkalian, serta uji sublapangan.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu himpunan dengan dua operasi merupakan lapangan dan apakah suatu himpunan bagian merupakan sublapangan.
-
-**Batas bab:** Definisi lapangan, contoh standar, dan sublapangan. Ekstensi dan derajatnya mulai dibahas di Bab 3 dan Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi lapangan dan contoh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan lapangan sebagai gelanggang komutatif dengan 1 ≠ 0 yang setiap elemen tak nolnya memiliki invers perkalian.
@@ -19125,6 +19971,8 @@
 <details>
 <summary><strong>B. Sublapangan dan uji sublapangan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan kapan himpunan bagian S dari lapangan F adalah sublapangan, yaitu lapangan dengan operasi yang sama.
 - **Cakupan:** Uji sublapangan: S memuat 0 dan 1, tertutup terhadap penjumlahan, perkalian, negatif, dan invers untuk elemen tak nol.
@@ -19141,6 +19989,8 @@
 
 <details>
 <summary><strong>C. Lapangan prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengidentifikasi lapangan prima sebagai sublapangan terkecil dari suatu lapangan, dan menunjukkan bahwa ia selalu ℚ atau ℤₚ.
@@ -19159,6 +20009,8 @@
 <details>
 <summary><strong>D. Ekstensi lapangan dan notasi K/F</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan ekstensi lapangan K/F sebagai lapangan K yang memuat F sebagai sublapangan, dan memakai notasi itu secara konsisten.
 - **Cakupan:** Ekstensi K/F berarti F ⊆ K dengan operasi yang sama; K menjadi ruang vektor atas F seperti dibahas di Bab 3.
@@ -19175,6 +20027,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang yang hampir lapangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji gelanggang yang nyaris lapangan untuk melihat syarat mana yang gagal, sehingga pembaca tidak mengira semuanya lapangan.
@@ -19195,14 +20049,12 @@
 <details>
 <summary><strong>Bab 2: Karakteristik lapangan</strong></summary>
 
-**Fokus bab:** Karakteristik lapangan sebagai bilangan nol atau prima yang menentukan lapangan prima, dengan homomorfisme Frobenius sebagai alat utama.
-
-**Capaian bab:** Pembaca dapat menentukan karakteristik suatu lapangan dan menjelaskan mengapa karakteristik selalu nol atau bilangan prima.
-
-**Batas bab:** Karakteristik, lapangan prima, dan Frobenius. Ekstensi berkarakteristik p yang inseparabel dibahas di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi karakteristik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan karakteristik char F sebagai bilangan bulat positif terkecil n dengan n·1 = 0, dan 0 jika tidak ada n seperti itu.
@@ -19221,6 +20073,8 @@
 <details>
 <summary><strong>B. Karakteristik nol dan karakteristik prima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa karakteristik setiap lapangan adalah nol atau bilangan prima, dan menyatakan konsekuensinya untuk ekstensi.
 - **Cakupan:** Jika char F = n bukan prima, n = ab dengan 1 < a, b < n sehingga (a·1)(b·1) = 0 memberi pembagi nol, mustahil di lapangan.
@@ -19237,6 +20091,8 @@
 
 <details>
 <summary><strong>C. Homomorfisme Frobenius</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan pemetaan x ↦ x^p pada lapangan berkarakteristik p dan membuktikan bahwa ia merupakan homomorfisme gelanggang.
@@ -19255,6 +20111,8 @@
 <details>
 <summary><strong>D. Lapangan prima sebagai ℚ atau ℤₚ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa lapangan prima berkarakteristik nol isomorfik dengan ℚ dan berkarakteristik p isomorfik dengan ℤₚ.
 - **Cakupan:** Pemetaan ℤ → F, m ↦ m·1 memiliki kernel nℤ dengan n = char F; kernel ini menentukan citra ℤₙ atau ℤ.
@@ -19271,6 +20129,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: Frobenius tidak surjektif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa homomorfisme Frobenius tidak selalu surjektif pada lapangan, meskipun ia injektif.
@@ -19291,14 +20151,12 @@
 <details>
 <summary><strong>Bab 3: Ekstensi lapangan sebagai ruang vektor</strong></summary>
 
-**Fokus bab:** Ekstensi lapangan K/F dipandang sebagai ruang vektor atas F, sehingga basis dan dimensi dari Buku 07 dapat dipakai langsung.
-
-**Capaian bab:** Pembaca dapat menentukan basis dan derajat ekstensi untuk contoh sederhana serta menjelaskan mengapa K adalah ruang vektor atas F.
-
-**Batas bab:** Derajat ekstensi sebagai dimensi atas subfield. Hukum menara dan polinomial minimal dibahas di Bab 4 dan Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Lapangan sebagai ruang vektor atas subfield</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa ekstensi K/F membuat K ruang vektor atas F dengan penjumlahan dari K dan perkalian skalar dari F ke K.
@@ -19317,6 +20175,8 @@
 <details>
 <summary><strong>B. Basis dan dimensi ekstensi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan derajat [K:F] sebagai dimensi K atas F, dan menentukan kapan derajat itu berhingga.
 - **Cakupan:** Basis K atas F adalah himpunan yang merentang K dan bebas linear atas F; dimensi adalah banyaknya elemen basis.
@@ -19333,6 +20193,8 @@
 
 <details>
 <summary><strong>C. Span dan generator F(α)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa F(α) adalah lapangan terkecil yang memuat F dan α, serta bagaimana ia dibangun sebagai span.
@@ -19351,6 +20213,8 @@
 <details>
 <summary><strong>D. Contoh ℚ(√2) dan ℚ(√2, √3)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung derajat ℚ(√2) dan ℚ(√2, √3) atas ℚ dengan menentukan basis masing-masing secara eksplisit.
 - **Cakupan:** ℚ(√2) memiliki basis {1, √2}, sedangkan ℚ(√2, √3) memiliki basis {1, √2, √3, √6} sehingga derajatnya 4.
@@ -19367,6 +20231,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ekstensi berdimensi tak hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengidentifikasi ekstensi yang tidak berderajat berhingga dan mencatat bahwa teori basis berhingga tidak berlaku langsung.
@@ -19387,14 +20253,12 @@
 <details>
 <summary><strong>Bab 4: Derajat ekstensi dan hukum menara</strong></summary>
 
-**Fokus bab:** Hukum menara derajat untuk rantai F ⊆ K ⊆ L dan penggunaannya untuk menghitung derajat ekstensi komposit.
-
-**Capaian bab:** Pembaca dapat menerapkan hukum menara untuk menghitung derajat dan menunjukkan bahwa suatu derajat tidak mungkin dicapai.
-
-**Batas bab:** Derajat berhingga dan hukum menara. Derajat elemen melalui polinomial minimal dibahas di Bab 5.
+**Catatan:**
 
 <details>
 <summary><strong>A. Derajat ekstensi berhingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ekstensi berhingga sebagai K/F dengan [K:F] < ∞, dan menjelaskan bahwa ekstensi seperti itu dapat dianalisis dengan basis.
@@ -19413,6 +20277,8 @@
 <details>
 <summary><strong>B. Hukum menara derajat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan hukum menara: jika F ⊆ K ⊆ L dan derajat berhingga, maka [L:F] = [L:K][K:F].
 - **Cakupan:** Jika {αᵢ} basis K atas F dan {βⱼ} basis L atas K, maka {αᵢβⱼ} adalah basis L atas F, sehingga jumlah elemennya adalah hasil kali derajat.
@@ -19429,6 +20295,8 @@
 
 <details>
 <summary><strong>C. Metode menghitung derajat lewat rantai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun rantai ekstensi bertahap untuk menghitung derajat ekstensi yang dibangun dari beberapa elemen sekaligus.
@@ -19447,6 +20315,8 @@
 <details>
 <summary><strong>D. Contoh ℚ(∛2, ω) atas ℚ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung derajat ℚ(∛2, ω) atas ℚ, dengan ω = (−1 + √−3)/2 sebagai akar satuan primitif ketiga.
 - **Cakupan:** ℚ(∛2, ω) memuat ∛2 dan ω, sehingga derajatnya kelipatan 3 karena ∛2 dan kelipatan 2 karena ω; hasilnya 6.
@@ -19463,6 +20333,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: derajat tak hingga pada rantai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa apa yang terjadi pada hukum menara bila salah satu ekstensi dalam rantai berderajat tak hingga.
@@ -19483,14 +20355,12 @@
 <details>
 <summary><strong>Bab 5: Elemen aljabar dan polinomial minimal</strong></summary>
 
-**Fokus bab:** Elemen aljabar atas F dan polinomial minimalnya, termasuk sifat monik, tak tereduksi, dan kesamaan derajat dengan [F(α):F].
-
-**Capaian bab:** Pembaca dapat menentukan polinomial minimal suatu bilangan aljabar dan memakainya untuk menghitung derajat ekstensi F(α).
-
-**Batas bab:** Polinomial minimal untuk elemen aljabar. Elemen transendental dibahas di Bab 6, konstruksi ekstensi dengan akar di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Elemen aljabar dan definisi polinomial minimal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan α ∈ K sebagai aljabar atas F bila α merupakan akar dari suatu polinomial taknol dengan koefisien di F.
@@ -19509,6 +20379,8 @@
 <details>
 <summary><strong>B. Keunikan dan sifat polinomial minimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa polinomial minimal unik dan bahwa ia membagi setiap polinomial atas F yang memiliki α sebagai akar.
 - **Cakupan:** Jika f(α) = 0 dan m_α tak tereduksi, maka m_α | f karena pembagian dengan sisa menghasilkan sisa yang juga memiliki α sebagai akar.
@@ -19525,6 +20397,8 @@
 
 <details>
 <summary><strong>C. Metode menentukan polinomial minimal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menentukan polinomial minimal α: cari polinomial monik dengan α sebagai akar, lalu periksa keterfaktoran.
@@ -19543,6 +20417,8 @@
 <details>
 <summary><strong>D. Contoh polinomial minimal √2 + √3</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan polinomial minimal α = √2 + √3 atas ℚ dan menghitung derajat [ℚ(α):ℚ] dari polinomial itu.
 - **Cakupan:** Dari α = √2 + √3, kuadratkan: α² = 5 + 2√6, lalu (α² − 5)² = 24, sehingga α memenuhi x⁴ − 10x² + 1 = 0.
@@ -19559,6 +20435,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: elemen di dalam F</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan polinomial minimal untuk elemen yang sudah berada di F, dan memeriksa bahwa derajatnya adalah 1.
@@ -19579,14 +20457,12 @@
 <details>
 <summary><strong>Bab 6: Elemen transendental dan ekstensi rasional</strong></summary>
 
-**Fokus bab:** Elemen transendental atas F, yaitu elemen yang tidak akar dari polinomial taknol atas F, dan ekstensi rasional yang dibangkitkan olehnya.
-
-**Capaian bab:** Pembaca dapat membedakan elemen aljabar dan transendental, serta menjelaskan bahwa F(α) ≅ F(x) bila α transendental.
-
-**Batas bab:** Elemen transendental dan lapangan fungsi rasional. Pembuktian transendensi konstanta tertentu hanya dikutip, bukan diturunkan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi elemen transendental</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan α sebagai transendental atas F bila tidak ada polinomial taknol f ∈ F[x] dengan f(α) = 0.
@@ -19605,6 +20481,8 @@
 <details>
 <summary><strong>B. F(α) ≅ F(x) untuk α transendental</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa bila α transendental atas F, maka F(α) isomorfik dengan lapangan fungsi rasional F(x).
 - **Cakupan:** Pemetaan F[x] → F[α] yang mengirim x ke α injektif karena α transendental; ia meluas ke pembagian menjadi F(x) ≅ F(α).
@@ -19621,6 +20499,8 @@
 
 <details>
 <summary><strong>C. Metode membuktikan transendensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun cara memeriksa transendensi: anggap α aljabar, turunkan polinomial taknol, lalu cari kontradiksi.
@@ -19639,6 +20519,8 @@
 <details>
 <summary><strong>D. Contoh ekstensi rasional F(t)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan ekstensi rasional F(t) atas F sebagai lapangan fungsi dalam satu variabel t yang transendental.
 - **Cakupan:** F(t) memuat semua p(t)/q(t) dengan q ≠ 0, dan derajatnya atas F tak hingga karena memuat F[t] yang tak berhingga dimensi.
@@ -19655,6 +20537,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ekstensi rasional berderajat dua</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji subfield F(t²) di dalam F(t) untuk melihat bahwa derajatnya 2 meskipun keduanya rasional.
@@ -19675,14 +20559,12 @@
 <details>
 <summary><strong>Bab 7: Konstruksi ekstensi dengan menambahkan akar</strong></summary>
 
-**Fokus bab:** Konstruksi lapangan F[x]/(f) untuk polinomial f tak tereduksi, dan penggunaannya untuk menambahkan akar polinomial ke suatu lapangan.
-
-**Capaian bab:** Pembaca dapat membangun ekstensi yang memuat akar polinomial tak tereduksi dan menjelaskan mengapa hasilnya lapangan.
-
-**Batas bab:** Konstruksi Kronecker untuk satu polinomial tak tereduksi. Lapangan pemisah untuk banyak polinomial dibahas di Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Konstruksi F[x]/(f) untuk f tak tereduksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan lapangan K = F[x]/(f) untuk f ∈ F[x] tak tereduksi dan menjelaskan mengapa K adalah lapangan.
@@ -19701,6 +20583,8 @@
 <details>
 <summary><strong>B. Akar baru dalam F[x]/(f)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa kelas x̄ = x + (f) adalah akar f di K, sehingga K memuat akar dari f.
 - **Cakupan:** Jika f(x) = Σ aᵢxⁱ, maka f(x̄) = Σ aᵢx̄ⁱ = [f] = 0 karena f ∈ (f), sehingga x̄ adalah akar.
@@ -19717,6 +20601,8 @@
 
 <details>
 <summary><strong>C. Metode konstruksi Kronecker</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun langkah konstruksi Kronecker: pilih f tak tereduksi dengan akar yang diinginkan, bentuk F[x]/(f), lalu identifikasi akar.
@@ -19735,6 +20621,8 @@
 <details>
 <summary><strong>D. Contoh ℚ[x]/(x²+1) dan ℚ[x]/(x³−2)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan dua contoh konstruksi Kronecker: ℚ[x]/(x²+1) yang isomorfik dengan ℚ(i) dan ℚ[x]/(x³−2) yang isomorfik dengan ℚ(∛2).
 - **Cakupan:** ℚ[x]/(x²+1) memiliki basis {1, x̄} dengan x̄² = −1, sehingga ia isomorfik dengan ℚ(i); ℚ[x]/(x³−2) berbasis {1, x̄, x̄²}.
@@ -19751,6 +20639,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: polinomial tereduksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa bila f tereduksi, hasil bagi F[x]/(f) bukan lapangan, sehingga konstruksi gagal.
@@ -19771,14 +20661,12 @@
 <details>
 <summary><strong>Bab 8: Lapangan pemisah dan pemecahan polinomial</strong></summary>
 
-**Fokus bab:** Lapangan pemisah sebagai ekstensi terkecil yang memecah suatu polinomial menjadi faktor linear, beserta keunikannya sampai isomorfisme.
-
-**Capaian bab:** Pembaca dapat menentukan lapangan pemisah suatu polinomial berderajat kecil dan menghitung derajatnya.
-
-**Batas bab:** Lapangan pemisah untuk polinomial tertentu. Korespondensi Galois dan grup Galois dibahas di Buku 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi lapangan pemisah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan lapangan pemisah f atas F sebagai ekstensi K/F tempat f terbagi menjadi faktor linear dan K dibangkitkan oleh akar-akarnya.
@@ -19797,6 +20685,8 @@
 <details>
 <summary><strong>B. Keunikan lapangan pemisah hingga isomorfisme</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa dua lapangan pemisah suatu polinomial atas F isomorfik sebagai F-lapangan, sehingga istilah 'lapangan pemisah' tepat.
 - **Cakupan:** Pemetaan dari F(α) ke F(β) yang mengirim akar ke akar, diperluas tahap demi tahap dengan induksi pada derajat.
@@ -19813,6 +20703,8 @@
 
 <details>
 <summary><strong>C. Metode menambah akar satu per satu</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menemukan lapangan pemisah dengan menambahkan akar satu per satu dan memeriksa apakah polinomial sudah terbagi.
@@ -19831,6 +20723,8 @@
 <details>
 <summary><strong>D. Contoh lapangan pemisah x³ − 2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan lapangan pemisah x³ − 2 atas ℚ, derajat ekstensinya, dan basis atas ℚ.
 - **Cakupan:** Akar x³ − 2 adalah ∛2, ω∛2, dan ω²∛2; lapangan pemisahnya ℚ(∛2, ω) dengan derajat 6 dan basis {1, ∛2, ∛4, ω, ω∛2, ω∛4}.
@@ -19847,6 +20741,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: polinomial yang sudah terpecah</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa lapangan pemisah suatu polinomial yang sudah memiliki semua akar di F, sehingga lapangan pemisahnya adalah F sendiri.
@@ -19867,14 +20763,12 @@
 <details>
 <summary><strong>Bab 9: Ekstensi normal dan separabel</strong></summary>
 
-**Fokus bab:** Ekstensi normal dan separabel sebagai dua syarat yang menentukan apakah polinomial minimal memiliki akar yang sesuai dan berbeda.
-
-**Capaian bab:** Pembaca dapat menguji normalitas dan separabilitas suatu ekstensi berhingga pada contoh sederhana dan menjelaskan perbedaannya.
-
-**Batas bab:** Definisi normal dan separabel untuk ekstensi berhingga. Ekstensi inseparabel dibahas lebih lanjut di Bab 14.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ekstensi normal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan K/F normal bila setiap polinomial tak tereduksi atas F yang memiliki akar di K terbagi menjadi faktor linear di K.
@@ -19893,6 +20787,8 @@
 <details>
 <summary><strong>B. Definisi separabel dan polinomial tanpa akar ganda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen α separabel atas F bila polinomial minimalnya tidak memiliki akar berulang di lapangan penutup aljabar.
 - **Cakupan:** Polinomial f tak tereduksi separabel jika f dan turunannya f' tidak punya faktor persekutuan tak trivial, sehingga akarnya berbeda.
@@ -19909,6 +20805,8 @@
 
 <details>
 <summary><strong>C. Metode menguji normalitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun langkah menguji normalitas ekstensi berhingga K/F dengan menentukan lapangan pemisah atas F yang memuat K.
@@ -19927,6 +20825,8 @@
 <details>
 <summary><strong>D. Contoh ℚ(∛2) bukan normal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa ℚ(∛2)/ℚ tidak normal dengan menunjukkan bahwa x³ − 2 memiliki akar yang tidak berada di ℚ(∛2).
 - **Cakupan:** Akar x³ − 2 yang kompleks adalah ω∛2, dan karena ℚ(∛2) ⊆ ℝ sedangkan ω∛2 tidak real, ω∛2 tidak berada di ℚ(∛2).
@@ -19943,6 +20843,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: karakteristik nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa setiap ekstensi berhingga atas lapangan berkarakteristik nol bersifat separabel.
@@ -19963,14 +20865,12 @@
 <details>
 <summary><strong>Bab 10: Medan berhingga dan polinomial irreduksibel</strong></summary>
 
-**Fokus bab:** Medan berhingga, keberadaan dan keunikan lapangan berorde p^n, grup perkalinya yang siklik, dan polinomial irreduksibel atas medan kecil.
-
-**Capaian bab:** Pembaca dapat membangun F_4 dan F_8, menghitung jumlah polinomial irreduksibel berderajat kecil, dan menjelaskan struktur grup perkali.
-
-**Batas bab:** Medan berhingga dan polinomial irreduksibel atas F_p. Aplikasi kode dan kriptografi dibahas di Buku 22.
+**Catatan:**
 
 <details>
 <summary><strong>A. Keberadaan dan orde medan berhingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa untuk setiap bilangan prima p dan n ≥ 1 terdapat lapangan dengan tepat p^n elemen, yang ditulis F_{p^n}.
@@ -19989,6 +20889,8 @@
 <details>
 <summary><strong>B. Grup perkalian medan berhingga siklik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa grup perkalian F_q* dari lapangan berhingga adalah siklik dengan orde q − 1.
 - **Cakupan:** Setiap subgrup berhingga dari grup perkalian lapangan adalah siklik; dengan jumlah elemen q − 1, F_q* siklik.
@@ -20005,6 +20907,8 @@
 
 <details>
 <summary><strong>C. Metode menghitung polinomial irreduksibel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun cara menghitung banyaknya polinomial monik tak tereduksi berderajat n atas F_q, dengan rumus berbasis pembagi.
@@ -20023,6 +20927,8 @@
 <details>
 <summary><strong>D. Contoh F_4 dan F_8</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membangun F_4 dan F_8 sebagai F_2[x]/(f) dengan f tak tereduksi, lalu menyebut elemen dan operasinya.
 - **Cakupan:** F_4 = F_2[x]/(x² + x + 1) dengan elemen {0, 1, ω, ω²}; F_8 = F_2[x]/(x³ + x + 1) dengan 8 elemen.
@@ -20039,6 +20945,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: F_2[x]/(x²+1)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa F_2[x]/(x² + 1) bukan lapangan karena x² + 1 = (x + 1)² atas F_2 sehingga tereduksi.
@@ -20059,14 +20967,12 @@
 <details>
 <summary><strong>Bab 11: Akar satuan dan ekstensi siklotomik</strong></summary>
 
-**Fokus bab:** Akar satuan dan polinomial siklotomik, dengan derajat ekstensi ℚ(ζₙ) atas ℚ yang dihitung melalui fungsi φ Euler.
-
-**Capaian bab:** Pembaca dapat menentukan polinomial siklotomik berderajat kecil dan menghitung derajat ℚ(ζₙ) atas ℚ.
-
-**Batas bab:** Akar satuan, polinomial siklotomik, dan derajat ℚ(ζₙ). Teori grup Galois siklotomik lengkap ada di Buku 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Akar satuan dan orde</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan akar satuan ke-n sebagai ζ dengan ζⁿ = 1, dan akar primitif sebagai ζ yang berorde tepat n.
@@ -20085,6 +20991,8 @@
 <details>
 <summary><strong>B. Polinomial siklotomik Φₙ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan polinomial siklotomik Φₙ sebagai hasil kali (x − ζ) untuk semua ζ akar primitif ke-n.
 - **Cakupan:** Derajat Φₙ adalah φ(n), dengan φ Euler; Φₙ monik dan koefisiennya bulat, dan Φₙ membagi xⁿ − 1.
@@ -20101,6 +21009,8 @@
 
 <details>
 <summary><strong>C. Metode derajat ℚ(ζₙ)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun cara menghitung [ℚ(ζₙ):ℚ] dengan menunjukkan bahwa Φₙ tak tereduksi atas ℚ, lalu membaca derajatnya dari Φₙ.
@@ -20119,6 +21029,8 @@
 <details>
 <summary><strong>D. Contoh Φ₃, Φ₄, dan Φ₆</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan Φ₃, Φ₄, dan Φ₆ atas ℚ, lalu menunjukkan bahwa setiap lapangan ℚ(ζₙ) yang dihasilkan berderajat 2.
 - **Cakupan:** Φ₃ = x² + x + 1 dan Φ₄ = x² + 1 memberi ℚ(ζ₃) = ℚ(√−3) dan ℚ(ζ₄) = ℚ(i); Φ₆ = x² − x + 1 memberi ℚ(ζ₆) = ℚ(√−3).
@@ -20135,6 +21047,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: n = 1 pada siklotomik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji kasus n = 1 pada definisi Φₙ dan derajat ℚ(ζₙ), untuk melihat bahwa batas formula tetap konsisten.
@@ -20155,14 +21069,12 @@
 <details>
 <summary><strong>Bab 12: Ekstensi melalui polinomial kuadrat dan kubik</strong></summary>
 
-**Fokus bab:** Ekstensi derajat dua dan tiga yang dibangun dari akar polinomial kuadrat dan kubik, serta kriteria ketakterdugaan kubik melalui akar.
-
-**Capaian bab:** Pembaca dapat menentukan apakah kubik tak tereduksi atas suatu lapangan dan menghitung derajat ekstensi kuadrat dan kubik.
-
-**Batas bab:** Ekstensi derajat dua dan tiga. Derajat empat dan lebih tinggi hanya disinggung sebagai batas kriteria kubik.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ekstensi derajat dua dan bentuk F(√d)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa setiap ekstensi K/F berderajat 2 dan char F ≠ 2 dapat ditulis sebagai K = F(√d) untuk suatu d ∈ F.
@@ -20181,6 +21093,8 @@
 <details>
 <summary><strong>B. Kriteria tak tereduksi untuk kubik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan bahwa polinomial kubik atas F tak tereduksi jika dan hanya jika tidak memiliki akar di F.
 - **Cakupan:** Jika f berderajat 3 dan tereduksi, ia memiliki faktor berderajat 1, yaitu akar di F; sebaliknya akar di F memberi faktor linear.
@@ -20197,6 +21111,8 @@
 
 <details>
 <summary><strong>C. Metode memeriksa derajat dua atau tiga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menentukan derajat ekstensi α berderajat kecil: cari polinomial minimal, periksa tak tereduksi, lalu baca derajat.
@@ -20215,6 +21131,8 @@
 <details>
 <summary><strong>D. Contoh ℚ(√2) dan ℚ(∛2)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan dua contoh: ℚ(√2) berderajat 2 atas ℚ dan ℚ(∛2) berderajat 3 atas ℚ, dan menyatakan basis masing-masing.
 - **Cakupan:** ℚ(√2) memiliki basis {1, √2} dan ℚ(∛2) memiliki basis {1, ∛2, ∛4}; keduanya didapat dari polinomial minimal masing-masing.
@@ -20231,6 +21149,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: kubik tereduksi di ekstensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa kubik yang tak tereduksi atas F dapat menjadi tereduksi di ekstensi K, sehingga kriteria berlaku relatif terhadap lapangan.
@@ -20251,14 +21171,12 @@
 <details>
 <summary><strong>Bab 13: Konstruksi geometri dengan penggaris dan jangka</strong></summary>
 
-**Fokus bab:** Konstruksi geometri dengan penggaris dan jangka sebagai ekstensi lapangan derajat pangkat dua, dan penggunaannya untuk menjawab tiga masalah klasik.
-
-**Capaian bab:** Pembaca dapat menentukan apakah bilangan tertentu dapat dikonstruksi dengan menghitung derajatnya atas ℚ.
-
-**Batas bab:** Konstruksi dengan penggaris dan jangka dan kriteria derajat. Konstruksi dengan alat lain dan teori transendensi tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bilangan yang dapat dikonstruksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan bilangan yang dapat dikonstruksi sebagai koordinat titik yang dapat dibuat dari titik awal dengan penggaris dan jangka.
@@ -20277,6 +21195,8 @@
 <details>
 <summary><strong>B. Tiga masalah klasik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membahas tiga masalah klasik: duplikasi kubus, trisection sudut, dan kuadratur lingkaran, serta menentukan mana yang mustahil.
 - **Cakupan:** Duplikasi kubus membutuhkan ∛2 yang berderajat 3; trisection sudut 60° membutuhkan cos 20° yang berderajat 3; kuadratur π mustahil karena π transendental.
@@ -20293,6 +21213,8 @@
 
 <details>
 <summary><strong>C. Metode uji derajat pangkat dua</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun uji konstruksibilitas: hitung derajat [ℚ(α):ℚ], lalu tolak α bila derajatnya bukan pangkat dua.
@@ -20311,6 +21233,8 @@
 <details>
 <summary><strong>D. Contoh √2 dan ∛2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan √2 yang konstruksibel dengan ∛2 yang tidak, melalui derajat masing-masing atas ℚ.
 - **Cakupan:** √2 memiliki polinomial minimal x² − 2 berderajat 2 dan konstruksibel; ∛2 memiliki x³ − 2 berderajat 3 dan tidak konstruksibel.
@@ -20327,6 +21251,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: trisection sudut 60°</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji batas konstruksi dengan membedakan sudut 60° yang dapat dikonstruksi dari sudut 20° yang tidak dapat dikonstruksi.
@@ -20347,14 +21273,12 @@
 <details>
 <summary><strong>Bab 14: Konsep dasar ekstensi inseparabel</strong></summary>
 
-**Fokus bab:** Ekstensi inseparabel sebagai kegagalan separabilitas di karakteristik p, dengan contoh polinomial x^p − t dan uji turunan.
-
-**Capaian bab:** Pembaca dapat menemukan ekstensi inseparabel pada karakteristik p dan menjelaskan mengapa karakteristik nol menghindari kasus ini.
-
-**Batas bab:** Ekstensi inseparabel dan lapangan perfek sebagai pengantar. Teori inseparabilitas lanjutan tidak dicakup.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ekstensi inseparabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen α inseparabel atas F bila polinomial minimalnya memiliki akar berulang di lapangan penutup aljabar.
@@ -20373,6 +21297,8 @@
 <details>
 <summary><strong>B. Contoh x^p − t atas F_p(t)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa x^p − t tak tereduksi atas F_p(t) dan bahwa ekstensinya berderajat p dan inseparabel.
 - **Cakupan:** Dalam lapangan penutup, x^p − t = (x − τ)^p dengan τ^p = t, sehingga semua akar sama dan polinomial inseparabel.
@@ -20389,6 +21315,8 @@
 
 <details>
 <summary><strong>C. Metode uji dengan turunan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun uji inseparabilitas: polinomial tak tereduksi f separabel jika dan hanya jika gcd(f, f') = 1 atas F.
@@ -20407,6 +21335,8 @@
 <details>
 <summary><strong>D. Contoh derajat inseparabel p atas F_p(t)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung derajat ekstensi F_p(t, τ)/F_p(t) untuk τ^p = t, dan menunjukkan derajatnya p.
 - **Cakupan:** Polinomial minimal τ atas F_p(t) adalah x^p − t, sehingga [F_p(τ):F_p(t)] = p dan ekstensi inseparabel.
@@ -20423,6 +21353,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: lapangan perfek</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan lapangan perfek sebagai lapangan tempat setiap ekstensi aljabar bersifat separabel, dan memeriksa contohnya.
@@ -20443,14 +21375,12 @@
 <details>
 <summary><strong>Bab 15: Contoh komputasi dan pembuktian derajat</strong></summary>
 
-**Fokus bab:** Komputasi derajat ekstensi sebagai rangkaian langkah: rantai ekstensi, polinomial minimal, dan pemeriksaan hipotesis teorema.
-
-**Capaian bab:** Pembaca dapat menghitung dan membuktikan derajat ekstensi untuk contoh terpadu, serta menolak derajat yang tidak mungkin.
-
-**Batas bab:** Contoh komputasi dan pembuktian derajat dari bab-bab sebelumnya. Teori baru tidak diperkenalkan di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Langkah komputasi derajat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun urutan langkah menghitung derajat: tentukan generator, cari polinomial minimal, bangun rantai, lalu kalikan derajat.
@@ -20469,6 +21399,8 @@
 <details>
 <summary><strong>B. Bukti derajat lewat polinomial minimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa [F(α):F] sama dengan derajat polinomial minimal α, dengan menunjukkan basis {1, α, ⋯, α^{d−1}}.
 - **Cakupan:** Jika m_α berderajat d, maka {1, α, ⋯, α^{d−1}} merentang F(α) dan bebas linear atas F, sehingga derajatnya d.
@@ -20485,6 +21417,8 @@
 
 <details>
 <summary><strong>C. Checklist derajat ekstensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyediakan daftar periksa berurutan untuk menyelesaikan soal derajat ekstensi dan menemukan kesalahan umum.
@@ -20503,6 +21437,8 @@
 <details>
 <summary><strong>D. Contoh derajat ℚ(√2 + √3)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung derajat ℚ(√2 + √3) atas ℚ dengan langkah lengkap: polinomial minimal, pemeriksaan tak tereduksi, dan derajat.
 - **Cakupan:** Polinomial minimal √2 + √3 adalah x⁴ − 10x² + 1, sehingga [ℚ(√2 + √3):ℚ] = 4 dan lapangan itu sama dengan ℚ(√2, √3).
@@ -20520,6 +21456,8 @@
 <details>
 <summary><strong>E. Kasus batas: derajat yang tidak sesuai</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menguji bagaimana menolak derajat yang tidak mungkin, misalnya derajat 2 untuk ℚ(∛2) yang sudah dipastikan berderajat 3.
 - **Cakupan:** Jika α memiliki polinomial minimal berderajat 3, maka derajat 2 mustahil karena deg m_α membagi [F(α):F] ketika F ⊆ F(α).
@@ -20536,44 +21474,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 15: Modul atas Gelanggang: Generator, Relasi, dan Struktur</strong></summary>
-
-**Fokus:** Arah buku: memperluas intuisi ruang vektor ke modul atas gelanggang, tempat basis dan dimensi dapat gagal; pembaca belajar membaca struktur modul lewat generator, relasi, dan homomorfisme.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kelima belas cabang Aljabar. Menjembatani ruang vektor (Buku 07) dan grup/gelanggang (Buku 12) menuju modul. Dipakai langsung oleh Buku 16 (modul terlokalisasi) dan Buku 18 (produk tensor, dirujuk dari Bab 14).
-
-**Prasyarat:** Buku 12 untuk gelanggang/ideal; Buku 07 membantu intuisi ruang vektor, tetapi modul bukan ruang vektor kecuali skalar berasal dari medan.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (definisi modul, submodul, modul siklik, basis, modul hasil bagi, homomorfisme, jumlah langsung, dan relasi). Pengayaan: Bab 10 sampai Bab 15, dengan Bab 11 sampai Bab 12 sebagai jembatan ke modul atas PID dan Bab 13 sampai Bab 14 sebagai jembatan ke Buku 16 dan Buku 18.
-
-**Tujuan buku:** Memperluas intuisi ruang vektor ke modul yang skalar-skalarnya berasal dari gelanggang.
-
-**Cakupan:** Modul kiri/kanan, submodul, modul siklik/bebas/hasil bagi, homomorfisme, jumlah langsung, generator-relasi, modul sederhana, modul atas PID, torsi, dan pengantar produk tensor.
-
-**Batas cakupan:** Produk tensor penuh dibahas di Buku 18; teori representasi dan kategori modul lanjutan di luar cakupan.
-
-**Hasil belajar:** Menguji submodul dan homomorfisme; membedakan modul bebas, siklik, torsi, dan bebas-torsi; membangun jumlah langsung; menerapkan teorema struktur modul hingga dibangkitkan atas PID pada syarat yang tepat.
-
-**Pola evaluasi:** Nilai uji submodul, kernel/citra homomorfisme, generator-relasi, dan penerapan teorema struktur hanya saat syaratnya benar.
+## Modul atas Gelanggang: Generator, Relasi, dan Struktur
 
 <details>
 <summary><strong>Bab 1: Definisi modul kiri dan kanan</strong></summary>
 
-**Fokus bab:** Definisi modul kiri dan kanan atas gelanggang bersatuan, sebagai perluasan gagasan ruang vektor dengan skalar dari gelanggang.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu grup abelian dengan aksi skalar merupakan modul kiri atau kanan, dan menyebut konvensi identitas yang dipakai.
-
-**Batas bab:** Definisi modul, konvensi identitas, dan contoh dasar. Submodul dan homomorfisme dibahas mulai Bab 3 dan Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi modul kiri dan kanan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan modul kiri M atas gelanggang R sebagai grup abelian (M, +) dengan aksi r·m yang memenuhi aksioma distributif dan asosiatif.
@@ -20592,6 +21505,8 @@
 <details>
 <summary><strong>B. Modul kanan dan perbedaannya</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan modul kanan M atas R sebagai grup abelian dengan aksi m·r yang memenuhi (m·r)·s = m·(rs).
 - **Cakupan:** Modul kanan atas R sama dengan modul kiri atas gelanggang lawan R^op; untuk R komutatif kedua definisi bertepatan.
@@ -20608,6 +21523,8 @@
 
 <details>
 <summary><strong>C. Metode memeriksa aksioma modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur memeriksa apakah suatu struktur merupakan modul: pastikan grup abelian, lalu periksa tiga hukum aksi.
@@ -20626,6 +21543,8 @@
 <details>
 <summary><strong>D. Contoh R sebagai modul atas dirinya sendiri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa setiap gelanggang bersatuan R adalah modul kiri atas dirinya sendiri dengan aksi perkalian.
 - **Cakupan:** Aksioma modul untuk R atas R diwarisi langsung dari aksioma gelanggang, karena penjumlahan dan perkalian memenuhi semua hukum yang diperlukan.
@@ -20642,6 +21561,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang tanpa identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji definisi modul pada gelanggang tanpa identitas, tempat aksioma 1m = m tidak dapat dituntut.
@@ -20662,14 +21583,12 @@
 <details>
 <summary><strong>Bab 2: Contoh modul atas bilangan bulat dan gelanggang polinomial</strong></summary>
 
-**Fokus bab:** Contoh modul atas ℤ dan atas gelanggang polinomial, termasuk grup abelian, ideal, dan modul yang diinduksi oleh operator linear.
-
-**Capaian bab:** Pembaca dapat mengenali suatu struktur sebagai modul atas ℤ atau ℚ[x] dan menjelaskan aksi skalarnya.
-
-**Batas bab:** Contoh modul atas ℤ dan ℚ[x]. Submodul dan homomorfisme dibahas di bab berikutnya.
+**Catatan:**
 
 <details>
 <summary><strong>A. Grup abelian sebagai ℤ-modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa setiap grup abelian (A, +) adalah modul atas ℤ dengan aksi n·a = a + ⋯ + a untuk n positif dan negasi untuk n negatif.
@@ -20688,6 +21607,8 @@
 <details>
 <summary><strong>B. Ideal sebagai modul dan modul bebas R^n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ideal kiri I ⊆ R adalah modul kiri atas R, dan bahwa R^n = R ⊕ ⋯ ⊕ R adalah modul bebas berpangkat n.
 - **Cakupan:** R^n dengan penjumlahan komponen dan aksi r(a₁, ⋯, aₙ) = (ra₁, ⋯, raₙ) memenuhi aksioma modul karena R adalah gelanggang.
@@ -20704,6 +21625,8 @@
 
 <details>
 <summary><strong>C. Metode mengenali modul dari operator linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur membaca ruang vektor V dengan operator linear T sebagai modul atas ℚ[x] dengan aksi x·v = T(v).
@@ -20722,6 +21645,8 @@
 <details>
 <summary><strong>D. Contoh ℤ/nℤ dan ℚ[x]-modul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan dua contoh: ℤ/nℤ sebagai ℤ-modul hingga, dan V dengan operator T sebagai ℚ[x]-modul.
 - **Cakupan:** ℤ/nℤ adalah ℤ-modul berorde n dengan aksi k·[a] = [ka]; ℚ[x]-modul V_T memiliki aksi f·v = f(T)v.
@@ -20738,6 +21663,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ℚ sebagai ℤ-modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji ℚ sebagai ℤ-modul untuk melihat bahwa ia torsi-bebas tetapi tidak bebas, sehingga keduanya perlu dibedakan.
@@ -20758,14 +21685,12 @@
 <details>
 <summary><strong>Bab 3: Submodul dan kriteria submodul</strong></summary>
 
-**Fokus bab:** Submodul sebagai himpunan bagian yang tertutup terhadap penjumlahan dan aksi skalar, serta kriteria praktis untuk mengujinya.
-
-**Capaian bab:** Pembaca dapat membuktikan bahwa suatu himpunan bagian merupakan submodul dan menentukan submodul sederhana atas ℤ.
-
-**Batas bab:** Submodul dan kriteria submodul. Submodul yang dibangkitkan oleh himpunan dibahas di Bab 4.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi submodul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan N ⊆ M sebagai submodul bila N adalah subgrup dari (M, +) dan tertutup terhadap aksi r·n untuk setiap r ∈ R.
@@ -20784,6 +21709,8 @@
 <details>
 <summary><strong>B. Kriteria submodul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan kriteria: N ⊆ M submodul jika dan hanya jika N tidak kosong dan untuk setiap r ∈ R dan m, n ∈ N, rm − n ∈ N.
 - **Cakupan:** Dari rm − n ∈ N dengan r = 1 atau r = 0 diperoleh bahwa N tertutup terhadap negasi dan penjumlahan, sehingga N subgrup.
@@ -20800,6 +21727,8 @@
 
 <details>
 <summary><strong>C. Metode menguji submodul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menentukan apakah himpunan N ⊆ M adalah submodul dengan cara sistematis dan mudah diperiksa ulang.
@@ -20818,6 +21747,8 @@
 <details>
 <summary><strong>D. Contoh submodul ℤ dan ℤ²</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan submodul ℤ atas ℤ dan beberapa submodul ℤ² atas ℤ, lalu membedakan yang berbentuk nℤ dan yang lebih kompleks.
 - **Cakupan:** Submodul ℤ atas ℤ adalah tepat nℤ untuk n ≥ 0, karena setiap subgrup ℤ berbentuk nℤ; ℤ² memiliki submodul seperti ℤ(1, 0) ⊕ ℤ(0, 2).
@@ -20834,6 +21765,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: himpunan kosong dan submodul nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji bahwa himpunan kosong bukan submodul, dan submodul trivial {0} selalu ada di setiap modul.
@@ -20854,14 +21787,12 @@
 <details>
 <summary><strong>Bab 4: Modul siklik dan modul yang dibangkitkan</strong></summary>
 
-**Fokus bab:** Submodul yang dibangkitkan oleh himpunan, modul siklik, dan annihilator sebagai alat mengenali struktur modul kecil.
-
-**Capaian bab:** Pembaca dapat menentukan submodul yang dibangkitkan dan menunjukkan bahwa modul siklik isomorfik dengan R/ann(m).
-
-**Batas bab:** Submodul yang dibangkitkan dan modul siklik. Modul hingga dibangkitkan secara umum dibahas di Bab 9.
+**Catatan:**
 
 <details>
 <summary><strong>A. Submodul yang dibangkitkan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan submodul yang dibangkitkan oleh S ⊆ M sebagai irisan semua submodul yang memuat S, dan menyatakannya dengan ⟨S⟩.
@@ -20880,6 +21811,8 @@
 <details>
 <summary><strong>B. Modul siklik dan annihilator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan modul siklik sebagai modul yang dibangkitkan oleh satu elemen, dan annihilator ann(m) = {r ∈ R : rm = 0}.
 - **Cakupan:** Rm ≅ R/ann(m) sebagai R-modul, melalui pemetaan r + ann(m) ↦ rm yang injektif dan surjektif ke Rm.
@@ -20896,6 +21829,8 @@
 
 <details>
 <summary><strong>C. Metode menghitung annihilator</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menghitung ann(m): tentukan semua r ∈ R dengan rm = 0, lalu kenali ideal yang terbentuk.
@@ -20914,6 +21849,8 @@
 <details>
 <summary><strong>D. Contoh ℤ/12 dan modul siklik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan semua submodul siklik dari ℤ/12 sebagai ℤ-modul, dan menyatakan isomorfismenya ke ℤ/d untuk setiap d.
 - **Cakupan:** Submodul siklik dari ℤ/12 adalah ⟨[d]⟩ untuk d | 12, dengan ⟨[d]⟩ ≅ ℤ/(12/d) karena orde [d] adalah 12/d.
@@ -20930,6 +21867,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: annihilator bernilai R</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji kapan ann(m) = R, yaitu saat rm = 0 untuk semua r, dan menyimpulkan bahwa ini hanya terjadi bila m = 0.
@@ -20950,14 +21889,12 @@
 <details>
 <summary><strong>Bab 5: Modul bebas dan basis</strong></summary>
 
-**Fokus bab:** Modul bebas dan basis, sebagai modul yang dibangkitkan secara bebas linear, serta kontras dengan modul torsi yang tidak bebas.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu modul bebas, menyebut basisnya, dan menunjukkan kegagalan kebebasan pada modul torsi.
-
-**Batas bab:** Basis dan modul bebas. Teori rank untuk gelanggang umum dibatasi pada pernyataan standar.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi basis modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan basis modul M sebagai himpunan B ⊆ M yang membangkitkan M dan bebas linear atas R.
@@ -20976,6 +21913,8 @@
 <details>
 <summary><strong>B. Modul bebas R^n dan rank</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa R^n memiliki basis standar {e₁, ⋯, eₙ} dan karena itu adalah modul bebas berpangkat n.
 - **Cakupan:** Setiap (a₁, ⋯, aₙ) ∈ R^n ditulis unik sebagai Σ aᵢeᵢ; ini menjelaskan bebasnya R^n.
@@ -20992,6 +21931,8 @@
 
 <details>
 <summary><strong>C. Metode memeriksa independensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur memeriksa apakah suatu himpunan elemen modul bebas linear, dengan menyelesaikan persamaan koefisien.
@@ -21010,6 +21951,8 @@
 <details>
 <summary><strong>D. Contoh ℤ² dan ℤ/2 sebagai modul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan ℤ² yang bebas dengan ℤ/2 yang tidak bebas, dan menjelaskan mengapa perbedaan itu muncul.
 - **Cakupan:** ℤ² memiliki basis {(1, 0), (0, 1)}, tetapi ℤ/2 tidak bebas karena 2·[1] = [0] dengan koefisien 2 ≠ 0.
@@ -21026,6 +21969,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ℚ sebagai ℤ-modul tidak bebas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℚ sebagai ℤ-modul tidak memiliki basis, meskipun setiap elemen tak nol memiliki sifat tertentu.
@@ -21046,14 +21991,12 @@
 <details>
 <summary><strong>Bab 6: Modul hasil bagi</strong></summary>
 
-**Fokus bab:** Modul hasil bagi M/N, yaitu hasil bagi modul oleh submodul, dan teorema isomorfisme yang menghubungkannya dengan homomorfisme.
-
-**Capaian bab:** Pembaca dapat membentuk M/N, menghitung kelas koset, dan menerapkan teorema isomorfisme pertama untuk modul.
-
-**Batas bab:** Modul hasil bagi dan isomorfisme pertama. Homomorfisme umum dibahas di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi modul hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan M/N sebagai himpunan kelas koset m + N dengan penjumlahan (m + N) + (m' + N) = (m + m') + N dan aksi r(m + N) = rm + N.
@@ -21072,6 +22015,8 @@
 <details>
 <summary><strong>B. Teorema isomorfisme pertama untuk modul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa untuk homomorfisme φ: M → M', M/ker φ ≅ im φ sebagai R-modul.
 - **Cakupan:** Pemetaan φ̄(m + ker φ) = φ(m) terdefinisi dengan baik, injektif, dan surjektif ke im φ.
@@ -21088,6 +22033,8 @@
 
 <details>
 <summary><strong>C. Korespondensi submodul pada hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa submodul M/N berkorespondensi satu-satu dengan submodul M yang memuat N.
@@ -21106,6 +22053,8 @@
 <details>
 <summary><strong>D. Contoh ℤ² dan hasil bagi dengan submodul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung M = ℤ² dengan N = ⟨(2,0)⟩ dan menunjukkan ℤ²/N ≅ ℤ/2 ⊕ ℤ.
 - **Cakupan:** Pemetaan (a, b) ↦ (a mod 2, b) dari ℤ² ke ℤ/2 ⊕ ℤ memiliki kernel ⟨(2,0)⟩ dan surjektif, sehingga teorema isomorfisme berlaku.
@@ -21122,6 +22071,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: N = 0 dan N = M</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji hasil bagi pada dua submodul ekstrem: N = {0} memberi M/{0} ≅ M, dan N = M memberi M/M = {0}.
@@ -21142,14 +22093,12 @@
 <details>
 <summary><strong>Bab 7: Homomorfisme modul dan kernel</strong></summary>
 
-**Fokus bab:** Homomorfisme modul sebagai pemetaan yang mempertahankan penjumlahan dan aksi skalar, serta kernel dan citra sebagai submodul.
-
-**Capaian bab:** Pembaca dapat membuktikan bahwa suatu pemetaan adalah homomorfisme modul, menghitung kernelnya, dan menentukan injektivitas atau surjektivitasnya.
-
-**Batas bab:** Homomorfisme modul, kernel, citra, dan sifat injektif serta surjektif. Teorema isomorfisme pertama dibahas di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi homomorfisme modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan φ: M → N sebagai homomorfisme R-modul bila φ(m + n) = φ(m) + φ(n) dan φ(rm) = rφ(m).
@@ -21168,6 +22117,8 @@
 <details>
 <summary><strong>B. Kernel dan citra sebagai submodul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa ker φ = {m ∈ M : φ(m) = 0} adalah submodul M, dan im φ = φ(M) adalah submodul N.
 - **Cakupan:** Untuk m, n ∈ ker φ dan r ∈ R, φ(rm − n) = rφ(m) − φ(n) = 0 sehingga ker φ adalah submodul.
@@ -21184,6 +22135,8 @@
 
 <details>
 <summary><strong>C. Injektivitas dan surjektivitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa φ injektif jika dan hanya jika ker φ = {0}, dan φ surjektif jika dan hanya jika im φ = N.
@@ -21202,6 +22155,8 @@
 <details>
 <summary><strong>D. Contoh perkalian dengan n dan proyeksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menganalisis perkalian dengan n: ℤ → ℤ dan proyeksi ℤ → ℤ/n sebagai homomorfisme modul dengan kernel yang berbeda.
 - **Cakupan:** Perkalian m_n: a ↦ na injektif untuk n ≠ 0 dan tidak surjektif untuk |n| > 1; proyeksi π: ℤ → ℤ/n surjektif dengan kernel nℤ.
@@ -21218,6 +22173,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: homomorfisme nol dan identitas modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji dua homomorfisme ekstrem: pemetaan nol dan identitas, untuk menyoroti kasus kernel dan citra paling sederhana.
@@ -21238,14 +22195,12 @@
 <details>
 <summary><strong>Bab 8: Produk langsung dan jumlah langsung</strong></summary>
 
-**Fokus bab:** Produk langsung dan jumlah langsung modul, yaitu cara memecah modul menjadi bagian yang saling bebas.
-
-**Capaian bab:** Pembaca dapat membedakan jumlah langsung internal dan eksternal, serta membuktikan bahwa suatu modul adalah jumlah langsung dari dua submodul.
-
-**Batas bab:** Jumlah langsung dua atau berhingga submodul dan produk langsung eksternal. Jumlah langsung tak hingga disinggung sebagai batas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Jumlah langsung internal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan M = N₁ ⊕ N₂ sebagai jumlah langsung internal bila N₁ + N₂ = M dan N₁ ∩ N₂ = {0}.
@@ -21264,6 +22219,8 @@
 <details>
 <summary><strong>B. Produk langsung eksternal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan produk langsung eksternal M₁ × M₂ dengan penjumlahan dan aksi komponen demi komponen.
 - **Cakupan:** M₁ × M₂ adalah modul atas R dengan r(m₁, m₂) = (rm₁, rm₂), dan memuat submodul M₁ × {0} serta {0} × M₂.
@@ -21280,6 +22237,8 @@
 
 <details>
 <summary><strong>C. Syarat jumlah langsung dua submodul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa M = N₁ ⊕ N₂ jika dan hanya jika setiap m ∈ M ditulis unik sebagai n₁ + n₂.
@@ -21298,6 +22257,8 @@
 <details>
 <summary><strong>D. Contoh ℤ/6 sebagai jumlah langsung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤ/6 ≅ ℤ/2 ⊕ ℤ/3 sebagai ℤ-modul, dan menyebut pemetaan isomorfisme eksplisit.
 - **Cakupan:** Pemetaan [a] ↦ ([a]₂, [a]₃) dari ℤ/6 ke ℤ/2 ⊕ ℤ/3 adalah homomorfisme bijektif karena 2 dan 3 saling prima.
@@ -21314,6 +22275,8 @@
 
 <details>
 <summary><strong>E. Jumlah langsung tak hingga dan batas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan jumlah langsung ⊕ᵢ Mᵢ dari produk ∏ᵢ Mᵢ bila indeksnya tak hingga, dan menyebut batasnya.
@@ -21334,14 +22297,12 @@
 <details>
 <summary><strong>Bab 9: Modul hingga dibangkitkan dan relasi</strong></summary>
 
-**Fokus bab:** Modul hingga dibangkitkan, yaitu modul yang memiliki himpunan pembangkit berhingga, serta presentasi melalui relasi.
-
-**Capaian bab:** Pembaca dapat menulis presentasi suatu modul hingga dibangkitkan dan menghitung hasil bagi R^n oleh relasi tertentu.
-
-**Batas bab:** Modul hingga dibangkitkan dan presentasi dengan relasi linear. Teorema struktur lengkap dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi modul hingga dibangkitkan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan M hingga dibangkitkan bila ada himpunan berhingga {m₁, ⋯, mₙ} sehingga M = Rm₁ + ⋯ + Rmₙ.
@@ -21360,6 +22321,8 @@
 <details>
 <summary><strong>B. Presentasi dan relasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan presentasi M ≅ R^n / K, dengan K submodul R^n yang dibangkitkan oleh relasi antar pembangkit.
 - **Cakupan:** Jika π: R^n → M memetakan basis standar ke pembangkit, maka ker π = K dan M ≅ R^n / K.
@@ -21376,6 +22339,8 @@
 
 <details>
 <summary><strong>C. Matriks relasi dan metode presentasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur: tulis setiap relasi sebagai baris matriks atas R, sehingga M ≅ R^n / baris relasi.
@@ -21394,6 +22359,8 @@
 <details>
 <summary><strong>D. Contoh ℤ²/⟨(2,0),(0,3)⟩</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung hasil bagi M = ℤ² oleh relasi (2,0) dan (0,3), dan menunjukkan bahwa hasilnya isomorfik dengan ℤ/2 ⊕ ℤ/3.
 - **Cakupan:** Karena relasi memisah komponen, ℤ²/⟨(2,0),(0,3)⟩ ≅ ℤ/2 ⊕ ℤ/3 ≅ ℤ/6, sebagai ℤ-modul siklik.
@@ -21410,6 +22377,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: tanpa relasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji modul yang dibangkitkan tanpa relasi, yaitu presentasi R^n / {0}, yang memberi modul bebas R^n.
@@ -21430,14 +22399,12 @@
 <details>
 <summary><strong>Bab 10: Modul sederhana dan semisederhana</strong></summary>
 
-**Fokus bab:** Modul sederhana sebagai modul tak nol tanpa submodul nontrivial, dan modul semisederhana sebagai jumlah langsung modul sederhana.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu modul sederhana, dan memeriksa apakah suatu modul adalah semisederhana.
-
-**Batas bab:** Modul sederhana, contoh atas ℤ dan lapangan, serta semisederhana berhingga. Teorema dekomposisi lengkap disinggung di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi modul sederhana</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan M sederhana bila M ≠ {0} dan satu-satunya submodul M adalah {0} dan M sendiri.
@@ -21456,6 +22423,8 @@
 <details>
 <summary><strong>B. Modul sederhana atas lapangan dan atas ℤ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa modul sederhana atas lapangan F adalah ruang vektor berdimensi satu, dan atas ℤ adalah ℤ/p.
 - **Cakupan:** Setiap ruang vektor berdimensi satu tidak memiliki subruang nontrivial, sehingga sederhana; sebaliknya, modul sederhana atas F harus berdimensi satu.
@@ -21472,6 +22441,8 @@
 
 <details>
 <summary><strong>C. Modul semisederhana sebagai jumlah langsung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan M semisederhana bila M adalah jumlah langsung dari submodul-submodul sederhana.
@@ -21490,6 +22461,8 @@
 <details>
 <summary><strong>D. Contoh ℤ/p dan ℤ/4</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan ℤ/p yang sederhana dengan ℤ/4 yang tidak sederhana, dan menjelaskan submodul yang membedakannya.
 - **Cakupan:** ℤ/p tidak memiliki subgrup nontrivial karena orde p prima, sedangkan ℤ/4 memuat 2ℤ/4ℤ ≅ ℤ/2 sebagai submodul nontrivial.
@@ -21506,6 +22479,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: modul nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji modul nol: ia tidak sederhana dan tidak memberi contoh untuk dekomposisi semisederhana yang tidak trivial.
@@ -21526,14 +22501,12 @@
 <details>
 <summary><strong>Bab 11: Modul atas domain ideal utama</strong></summary>
 
-**Fokus bab:** Modul atas domain ideal utama (PID), tempat setiap ideal dibangkitkan oleh satu elemen dan submodul modul bebas tetap bebas.
-
-**Capaian bab:** Pembaca dapat memakai sifat PID untuk menunjukkan bahwa submodul modul bebas berpangkat hingga juga bebas, dan menghitung pembangkit ideal dengan algoritma gcd.
-
-**Batas bab:** Sifat dasar PID dan submodul modul bebas. Teorema struktur lengkap dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Submodul modul bebas atas PID</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa jika R adalah PID dan F = R^n, maka setiap submodul L ⊆ F adalah modul bebas dengan rank paling banyak n.
@@ -21552,6 +22525,8 @@
 <details>
 <summary><strong>B. Ideal utama dan pembangkit tunggal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa setiap ideal di PID berbentuk (d) untuk suatu d, sehingga setiap submodul siklik dari R adalah ideal utama.
 - **Cakupan:** Pada ℤ, setiap ideal adalah nℤ untuk n ≥ 0, dan dua ideal (a) dan (b) sama bila a dan b berasosiasi.
@@ -21568,6 +22543,8 @@
 
 <details>
 <summary><strong>C. Metode gcd dan kombinasi Bezout</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menentukan pembangkit ideal (a, b) di PID dengan algoritma Euclid dan kombinasi Bezout.
@@ -21586,6 +22563,8 @@
 <details>
 <summary><strong>D. Contoh submodul ⟨(2,0),(0,3)⟩ ⊆ ℤ²</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa L = ⟨(2,0), (0,3)⟩ ⊆ ℤ² adalah modul bebas berpangkat 2 dengan basis {(2,0), (0,3)}.
 - **Cakupan:** Kedua vektor membangkitkan L dan bebas linear atas ℤ, karena a(2,0) + b(0,3) = (2a, 3b) = 0 hanya bila a = b = 0.
@@ -21602,6 +22581,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ℤ[x] bukan PID</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa sifat submodul bebas tidak berlaku di ℤ[x], karena ideal (2, x) ⊆ ℤ[x] tidak bebas.
@@ -21622,14 +22603,12 @@
 <details>
 <summary><strong>Bab 12: Teorema struktur modul hingga dibangkitkan</strong></summary>
 
-**Fokus bab:** Teorema struktur modul hingga dibangkitkan atas PID, yang menyatakan bahwa modul tersebut adalah jumlah langsung modul siklik dengan faktor invarian.
-
-**Capaian bab:** Pembaca dapat menuliskan bentuk faktor invarian suatu modul hingga dibangkitkan dan menghitungnya dari matriks relasi.
-
-**Batas bab:** Teorema struktur atas PID dan faktor invarian. Bentuk primer dan generalisasi ke gelanggang non-PID tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan teorema struktur</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa modul M hingga dibangkitkan atas PID R isomorfik dengan R^r ⊕ R/(d₁) ⊕ ⋯ ⊕ R/(dₖ), dengan d₁ | d₂ | ⋯ | dₖ.
@@ -21648,6 +22627,8 @@
 <details>
 <summary><strong>B. Garis besar bukti dengan bentuk normal Smith</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa bukti menggunakan operasi baris dan kolom pada matriks relasi untuk memperoleh bentuk diagonal Smith.
 - **Cakupan:** Operasi baris dan kolom tidak mengubah modul hasil bagi yang diwakilinya, sehingga bentuk diagonal memberi presentasi yang setara.
@@ -21664,6 +22645,8 @@
 
 <details>
 <summary><strong>C. Matriks relasi dan faktor invarian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghubungkan matriks relasi dengan faktor invarian: diagonal Smith dari matriks relasi memberi d₁, ⋯, dₖ.
@@ -21682,6 +22665,8 @@
 <details>
 <summary><strong>D. Contoh ℤ/12 ⊕ ℤ/18</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung faktor invarian dari ℤ/12 ⊕ ℤ/18 dengan memisahkan bagian prima, lalu menyusunnya kembali menjadi pembagian berantai.
 - **Cakupan:** Bagian 2 adalah ℤ/4 ⊕ ℤ/2 dan bagian 3 adalah ℤ/3 ⊕ ℤ/9; menyusun kembali memberi ℤ/6 ⊕ ℤ/36.
@@ -21698,6 +22683,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hipotesis PID</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji bahwa teorema struktur gagal bila R bukan PID, dan menyebut mengapa hipotesis PID tidak dapat dihilangkan.
@@ -21718,14 +22705,12 @@
 <details>
 <summary><strong>Bab 13: Torsi dan modul bebas-torsi</strong></summary>
 
-**Fokus bab:** Torsi dalam modul atas domain integral, termasuk submodul torsi, modul torsi, dan modul bebas-torsi.
-
-**Capaian bab:** Pembaca dapat menghitung submodul torsi suatu modul dan membedakan modul torsi, torsi-bebas, serta bebas.
-
-**Batas bab:** Torsi atas domain integral dan PID. Teorema struktur lengkap dibahas di Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Submodul torsi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen torsi m ∈ M sebagai m dengan rm = 0 untuk suatu r ≠ 0 di R, dan T(M) sebagai himpunan semua elemen torsi.
@@ -21744,6 +22729,8 @@
 <details>
 <summary><strong>B. Modul torsi dan contohnya</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan M torsi bila T(M) = M, yaitu setiap elemen memiliki annihilator tak nol.
 - **Cakupan:** Setiap modul hingga adalah torsi atas ℤ, karena orde setiap elemen berhingga memberi kelipatan bilangan bulat yang membatalkan.
@@ -21760,6 +22747,8 @@
 
 <details>
 <summary><strong>C. Metode menentukan torsi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun prosedur menghitung T(M): untuk setiap elemen m, cari r ≠ 0 dengan rm = 0, atau tunjukkan tidak ada.
@@ -21778,6 +22767,8 @@
 <details>
 <summary><strong>D. Contoh ℤ ⊕ ℤ/4</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan torsi, bagian torsi-bebas, dan dekomposisi ℤ ⊕ ℤ/4 sebagai contoh lengkap modul campuran.
 - **Cakupan:** T(ℤ ⊕ ℤ/4) = {0} ⊕ ℤ/4, dan hasil bagi M/T(M) ≅ ℤ adalah torsi-bebas dan bebas.
@@ -21794,6 +22785,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ℚ torsi-bebas tetapi tidak bebas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menguji ℚ sebagai ℤ-modul: ia torsi-bebas karena setiap elemen tak nol tidak dibatalkan oleh bilangan bulat tak nol, tetapi tidak bebas.
@@ -21814,14 +22807,12 @@
 <details>
 <summary><strong>Bab 14: Tensor produk sebagai pengantar</strong></summary>
 
-**Fokus bab:** Produk tensor modul sebagai pengantar, dengan definisi melalui pemetaan bilinear dan contoh atas ℤ dan gelanggang bilangan bulat.
-
-**Capaian bab:** Pembaca dapat menghitung produk tensor sederhana atas ℤ dan memeriksa sifat dasar pemetaan bilinear yang didefinisikannya.
-
-**Batas bab:** Pengantar produk tensor modul atas ℤ dan gelanggang komutatif sederhana. Produk tensor penuh dan sifat universalnya dibahas di Buku 18.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pemetaan bilinear dan produk tensor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan produk tensor M ⊗_R N sebagai hasil bagi grup abelian bebas atas M × N oleh relasi bilinearitas.
@@ -21840,6 +22831,8 @@
 <details>
 <summary><strong>B. Produk tensor ℤ/m ⊗ ℤ/n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤ/m ⊗_ℤ ℤ/n ≅ ℤ/gcd(m, n) dengan pemetaan generator [1] ⊗ [1] ↦ [1].
 - **Cakupan:** Karena m[1] = 0 dan n[1] = 0, maka gcd(m, n)([1] ⊗ [1]) = 0, dan kombinasi Bezout memberi bahwa produk tensor dibangkitkan oleh satu elemen.
@@ -21856,6 +22849,8 @@
 
 <details>
 <summary><strong>C. Produk tensor dengan gelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa R ⊗_R M ≅ M untuk setiap R-modul kiri M, dengan pemetaan r ⊗ m ↦ rm.
@@ -21874,6 +22869,8 @@
 <details>
 <summary><strong>D. Produk tensor dengan modul torsi dan ℚ</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung ℚ ⊗_ℤ ℤ/2 dan menunjukkan bahwa hasilnya nol, sedangkan ℤ ⊗_ℤ ℤ/2 ≅ ℤ/2.
 - **Cakupan:** Untuk q ∈ ℚ, q ⊗ [1] = (q/2)·2 ⊗ [1] = (q/2) ⊗ 2[1] = (q/2) ⊗ 0 = 0, sehingga ℚ ⊗ ℤ/2 = 0.
@@ -21890,6 +22887,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: batas pengantar produk tensor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan batas bab: produk tensor di sini hanya pengantar, sedangkan konstruksi universal lengkap dan aljabar tensor dibahas di Buku 18.
@@ -21910,14 +22909,12 @@
 <details>
 <summary><strong>Bab 15: Contoh pembuktian dan perbedaan dari ruang vektor</strong></summary>
 
-**Fokus bab:** Contoh pembuktian dalam teori modul dan perbedaan penting antara modul atas gelanggang dan ruang vektor atas lapangan.
-
-**Capaian bab:** Pembaca dapat menyusun pembuktian sifat modul dengan langkah yang tertib, serta menjelaskan mengapa intuisi ruang vektor tidak selalu berlaku.
-
-**Batas bab:** Pembuktian dan perbedaan modul-ruang vektor dalam konteks buku ini. Konsep multilinear penuh dibahas di Buku 18.
+**Catatan:**
 
 <details>
 <summary><strong>A. Checklist pembuktian modul</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun daftar langkah untuk membuktikan suatu pernyataan modul: definisi, pemeriksaan aksioma, dan kesimpulan.
@@ -21936,6 +22933,8 @@
 <details>
 <summary><strong>B. Perbedaan rank dan dimensi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan rank modul bebas atas gelanggang dengan dimensi ruang vektor atas lapangan, dan menjelaskan kapan keduanya sama.
 - **Cakupan:** Dimensi ruang vektor atas lapangan didefinisikan dengan baik untuk setiap ruang; rank modul bebas didefinisikan dengan baik untuk gelanggang komutatif bersatuan tak nol.
@@ -21952,6 +22951,8 @@
 
 <details>
 <summary><strong>C. Kesalahan intuisi: ℤ bukan ruang vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤ sebagai ℤ-modul bukan ruang vektor atas ℤ, karena ℤ bukan lapangan dan tidak semua skalar memiliki invers.
@@ -21970,6 +22971,8 @@
 <details>
 <summary><strong>D. Contoh pembuktian submodul ℤ²</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa L = {(a, b) ∈ ℤ² : a ≡ b mod 2} adalah submodul ℤ² dan menghitung pembangkitnya.
 - **Cakupan:** Untuk (a, b), (c, d) ∈ L dan r ∈ ℤ, r(a, b) − (c, d) = (ra − c, rb − d) dengan ra − c ≡ rb − d mod 2 sehingga berada di L.
@@ -21987,6 +22990,8 @@
 <details>
 <summary><strong>E. Kasus batas: modul atas lapangan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menguji bahwa bila gelanggang dasar adalah lapangan F, setiap F-modul adalah ruang vektor, dan teori rank menjadi dimensi.
 - **Cakupan:** Setiap elemen tak nol dalam lapangan memiliki invers, sehingga setiap F-modul adalah ruang vektor, dan rank setiap modul bebas sama dengan dimensi.
@@ -22003,44 +23008,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 16: Aljabar Komutatif: Ideal, Lokalisasi, dan Struktur Lokal</strong></summary>
-
-**Fokus:** Arah buku: menerjemahkan geometri himpunan solusi polinomial ke aljabar ideal, lalu mempelajari struktur lokal lewat lokalisasi, kondisi Noetherian, dan integralitas.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku keenam belas cabang Aljabar. Dibangun di atas Buku 12 (ideal), Buku 13 (domain integral), dan Buku 15 (modul pada Bab 8). Dipakai sebagai landasan Buku 23 (geometri aljabar) dan Buku 24 (bilangan aljabar).
-
-**Prasyarat:** Buku 12 untuk gelanggang dan ideal; Buku 13 untuk domain integral dan faktorisasi; dasar modul dari Buku 15 diperlukan pada bab modul terlokalisasi.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 (ideal prima dan maksimal, spektrum, radikal, lokalisasi, gelanggang lokal, dan kondisi Noetherian). Pengayaan: Bab 10 sampai Bab 13 (teorema basis Hilbert, dimensi Krull, integralitas, dan normalitas), serta Bab 14 sampai Bab 15 untuk contoh dan sintesis.
-
-**Tujuan buku:** Menggunakan ideal, lokalisasi, dan kondisi rantai untuk menganalisis gelanggang komutatif.
-
-**Cakupan:** Gelanggang komutatif, spektrum prima, radikal, lokalisasi, gelanggang lokal, modul terlokalisasi, kondisi Noetherian, teorema basis Hilbert, dimensi Krull pengantar, integralitas, normalitas, dan contoh ideal polinomial.
-
-**Batas cakupan:** Geometri skema dan teori komutatif tingkat riset tidak dicakup; penerapan ke cincin koordinat dan bilangan aljabar dirujuk ke Buku 23–24.
-
-**Hasil belajar:** Membedakan ideal prima dan maksimal; menjelaskan spektrum prima dan radikal; melakukan lokalisasi; menggunakan kondisi Noetherian dan teorema basis Hilbert; menguji integralitas dan penutupan integral.
-
-**Pola evaluasi:** Nilai identifikasi ideal prima/maksimal, lokalisasi, kondisi Noetherian, dan analisis integralitas dengan hipotesis eksplisit.
+## Aljabar Komutatif: Ideal, Lokalisasi, dan Struktur Lokal
 
 <details>
 <summary><strong>Bab 1: Motivasi dan bahasa aljabar komutatif</strong></summary>
 
-**Fokus bab:** Bab ini menjelaskan mengapa aljabar komutatif memakai gelanggang komutatif bersatuan dan ideal sebagai objek utama, serta hubungannya dengan himpunan solusi persamaan polinomial.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menerjemahkan himpunan solusi sistem polinomial menjadi ideal dan menjelaskan arti hipotesis komutativitas serta keberadaan satuan.
-
-**Batas bab:** Bab ini hanya memperkenalkan bahasa dan contoh motivasi. Teorema lanjutan dibahas pada bab berikutnya, dan geometri skema tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Gelanggang komutatif bersatuan dan contoh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan gelanggang komutatif bersatuan sebagai objek dasar yang dipakai sepanjang Buku 16.
@@ -22059,6 +23039,8 @@
 <details>
 <summary><strong>B. Himpunan solusi polinomial sebagai ideal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa himpunan polinomial yang dihasilkan oleh suatu kumpulan persamaan membentuk ideal, sehingga persamaan dapat dibaca melalui ideal itu.
 - **Cakupan:** Himpunan {f ∈ R[x] : f(a) = 0 untuk setiap a di himpunan solusi}, serta hubungan antara persamaan dan kombinasi polinomial yang menghasilkannya.
@@ -22075,6 +23057,8 @@
 
 <details>
 <summary><strong>C. Ideal dan kombinasi linear dengan koefisien gelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal sebagai himpunan yang tertutup terhadap penjumlahan dan perkalian dengan elemen gelanggang.
@@ -22093,6 +23077,8 @@
 <details>
 <summary><strong>D. Membedakan sifat komutatif dari sifat bersatuan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan dua hipotesis yang sering tertukar, yaitu komutativitas perkalian dan keberadaan elemen satuan.
 - **Cakupan:** Empat kombinasi: komutatif dan bersatuan, komutatif tanpa satuan, bersatuan tanpa komutatif, dan tanpa keduanya.
@@ -22109,6 +23095,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: subgelanggang tanpa satuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali bahwa subgelanggang dapat memiliki satuan yang berbeda dari satuan gelanggang induknya, atau tidak memilikinya sama sekali.
@@ -22129,14 +23117,12 @@
 <details>
 <summary><strong>Bab 2: Ideal prima dan ideal maksimal</strong></summary>
 
-**Fokus bab:** Bab ini membedakan ideal prima dan ideal maksimal, lalu menguji kedua konsep itu pada gelanggang bilangan bulat dan gelanggang polinomial.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu ideal prima atau maksimal dan menjelaskan hubungan kedua konsep tersebut.
-
-**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan. Spektrum prima dibahas pada Bab 3 dan lokalisasi pada Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ideal prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal prima P sebagai ideal sejati yang memenuhi sifat bahwa ab ∈ P hanya jika a ∈ P atau b ∈ P.
@@ -22155,6 +23141,8 @@
 <details>
 <summary><strong>B. Definisi ideal maksimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal maksimal M sebagai ideal sejati yang tidak termuat dalam ideal sejati lain.
 - **Cakupan:** Ideal sejati terbesar, korespondensi dengan ideal R/M yang merupakan medan, dan sifat keberadaan ideal maksimal yang memuat ideal sejati.
@@ -22171,6 +23159,8 @@
 
 <details>
 <summary><strong>C. Ideal maksimal selalu prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan bahwa setiap ideal maksimal adalah ideal prima, sehingga kelas ideal maksimal terkandung dalam kelas ideal prima.
@@ -22189,6 +23179,8 @@
 <details>
 <summary><strong>D. Ideal prima pada gelanggang polinomial atas medan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan ideal prima dan maksimal di gelanggang polinomial K[x] atas medan K menggunakan sifat faktorisasi.
 - **Cakupan:** Ideal utama (f) di K[x], dengan kasus f irreduksibel, f konstanta tak nol, dan f = 0.
@@ -22205,6 +23197,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ideal nol dan gelanggang bukan domain</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus ideal nol dan kasus gelanggang bukan domain yang sering menyebabkan kesalahan klasifikasi ideal prima.
@@ -22225,14 +23219,12 @@
 <details>
 <summary><strong>Bab 3: Spektrum prima sebagai himpunan terstruktur</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan spektrum prima Spec R sebagai himpunan semua ideal prima, lengkap dengan topologi yang dibentuk oleh himpunan V(I).
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan himpunan tertutup V(I) pada Spec R dan menjelaskan hubungan inklusi ideal dengan inklusi himpunan tertutup.
-
-**Batas bab:** Bab ini hanya membahas topologi Zariski pada spektrum prima. Konsep skema dan kohomologi tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Spektrum prima dan contohnya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan Spec R sebagai himpunan semua ideal prima R, dan menunjukkan contoh sederhana untuk bilangan bulat dan polinomial.
@@ -22251,6 +23243,8 @@
 <details>
 <summary><strong>B. Himpunan tertutup V(I)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan V(I) sebagai himpunan semua ideal prima yang memuat ideal I, dan menunjukkan bahwa himpunan ini tertutup dalam topologi Zariski.
 - **Cakupan:** Definisi V(I), hubungan V(I) dengan V(J) bila I ⊆ J, serta contoh V(0) dan V(R).
@@ -22267,6 +23261,8 @@
 
 <details>
 <summary><strong>C. Topologi Zariski pada spektrum</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun topologi Zariski pada Spec R dari himpunan tertutup V(I), dan menjelaskan bahwa himpunan ini memenuhi aksioma topologi.
@@ -22285,6 +23281,8 @@
 <details>
 <summary><strong>D. Spektrum bilangan bulat dan polinomial satu variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan Spec ℤ dan Spec K[x] secara lengkap, lalu membandingkan keduanya sebagai contoh kurva satu dimensi.
 - **Cakupan:** Ideal prima pada ℤ, ideal prima pada K[x] untuk medan K, dan hubungan keduanya dengan faktorisasi unik.
@@ -22301,6 +23299,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: spektrum gelanggang nol dan medan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali spektrum pada dua kasus ekstrem, yaitu gelanggang nol yang tidak punya ideal prima dan medan yang hanya punya ideal nol sebagai titik.
@@ -22321,14 +23321,12 @@
 <details>
 <summary><strong>Bab 4: Radikal ideal dan nilradikal</strong></summary>
 
-**Fokus bab:** Bab ini membahas radikal ideal sebagai himpunan elemen yang memiliki pangkat di dalam ideal, serta nilradikal sebagai radikal ideal nol.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung radikal ideal sederhana dan menjelaskan mengapa radikal suatu ideal prima adalah ideal itu sendiri.
-
-**Batas bab:** Bab ini tidak membahas dekomposisi primer lengkap. Hasil radikal dipakai kembali pada Bab 7 dan Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi radikal ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan radikal √I dari ideal I sebagai himpunan semua elemen yang memiliki pangkat positif di dalam I.
@@ -22347,6 +23345,8 @@
 <details>
 <summary><strong>B. Sifat dasar radikal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan sifat-sifat dasar radikal yang dipakai untuk menghitung dan membandingkan ideal, seperti monotonisitas dan idempotensi.
 - **Cakupan:** Monotonisitas I ⊆ J ⇒ √I ⊆ √J, idempotensi √(√I) = √I, dan sifat perkalian √(IJ) = √(I ∩ J).
@@ -22363,6 +23363,8 @@
 
 <details>
 <summary><strong>C. Nilradikal sebagai irisan ideal prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan nilradikal sebagai radikal ideal nol, dan menunjukkan bahwa nilradikal sama dengan irisan semua ideal prima.
@@ -22381,6 +23383,8 @@
 <details>
 <summary><strong>D. Radikal pada ideal polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung radikal ideal polinomial sederhana, dan menjelaskan bahwa radikal ideal yang dibangkitkan oleh polinomial kuadrat dapat dibaca dari faktor tereduksinya.
 - **Cakupan:** Ideal (x²) dan (x²(x − 1)) di K[x], radikal ideal dari polinomial yang memiliki faktor berulang, dan bentuk tereduksi polinomial.
@@ -22397,6 +23401,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: elemen nilpoten dan ideal radikal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus ideal yang tampak radikal tetapi bukan radikal, serta elemen nilpoten yang tidak nol pada gelanggang komutatif.
@@ -22417,14 +23423,12 @@
 <details>
 <summary><strong>Bab 5: Gelanggang hasil bagi dan korespondensi ideal</strong></summary>
 
-**Fokus bab:** Bab ini menjelaskan gelanggang hasil bagi R/I dan korespondensi antara ideal R/I dengan ideal R yang memuat I.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan ideal gelanggang hasil bagi dan memakai korespondensi untuk mencari ideal yang memuat I.
-
-**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan. Teorema isomorfisme gelanggang sudah dibahas di Buku 12 Bab 11 dan dipakai di sini tanpa pembuktian ulang.
+**Catatan:**
 
 <details>
 <summary><strong>A. Gelanggang hasil bagi R/I</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membangun gelanggang hasil bagi R/I dari gelanggang R dan ideal I, dengan operasi yang didefinisikan pada kelas ekuivalen.
@@ -22443,6 +23447,8 @@
 <details>
 <summary><strong>B. Proyeksi kanonik dan sifat universal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan proyeksi kanonik π: R → R/I dan menunjukkan sifat universal yang menentukan pemetaan dari R/I.
 - **Cakupan:** Homomorfisme π(a) = [a], inti π yang sama dengan I, dan pemetaan dari R yang mengecil pada I.
@@ -22459,6 +23465,8 @@
 
 <details>
 <summary><strong>C. Korespondensi ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan korespondensi satu-satu antara ideal dari R/I dan ideal dari R yang memuat I.
@@ -22477,6 +23485,8 @@
 <details>
 <summary><strong>D. Ideal prima dan maksimal pada hasil bagi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ideal prima dan maksimal pada R/I bersesuaian dengan ideal prima dan maksimal R yang memuat I.
 - **Cakupan:** Syarat J/I prima jika dan hanya jika J prima, dan J/I maksimal jika dan hanya jika J maksimal, untuk I ⊆ J.
@@ -22493,6 +23503,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: hasil bagi oleh ideal nol dan oleh R</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali dua kasus ekstrem hasil bagi, yaitu R/(0) yang sama dengan R dan R/R yang merupakan gelanggang nol.
@@ -22513,14 +23525,12 @@
 <details>
 <summary><strong>Bab 6: Lokalisasi terhadap himpunan multiplikatif</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan lokalisasi S⁻¹R sebagai cara membalik elemen-elemen tertentu dari gelanggang, lalu menguji akibatnya pada ideal dan pembagi nol.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membangun S⁻¹R untuk himpunan multiplikatif sederhana dan menentukan ideal yang dihasilkan oleh lokalisasi.
-
-**Batas bab:** Bab ini membatasi pembahasan pada himpunan multiplikatif di gelanggang komutatif bersatuan. Lokalisasi modul dibahas pada Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Himpunan multiplikatif dan contohnya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan himpunan multiplikatif S sebagai himpunan yang memuat 1, tidak memuat 0, dan tertutup terhadap perkalian.
@@ -22539,6 +23549,8 @@
 <details>
 <summary><strong>B. Konstruksi lokalisasi S⁻¹R</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membangun gelanggang lokalisasi S⁻¹R dari pasangan (a, s) dengan s di S, dengan relasi kesetaraan yang menjamin pembagian oleh s.
 - **Cakupan:** Relasi (a, s) ~ (b, t) jika u(at − bs) = 0 untuk suatu u di S, operasi penjumlahan dan perkalian pada kelas, serta pemetaan R → S⁻¹R.
@@ -22555,6 +23567,8 @@
 
 <details>
 <summary><strong>C. Sifat universal lokalisasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bahwa lokalisasi S⁻¹R adalah gelanggang terkecil yang membuat semua elemen S dapat dibalik, dengan pemetaan universal yang unik.
@@ -22573,6 +23587,8 @@
 <details>
 <summary><strong>D. Ideal pada lokalisasi dan korespondensi prima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ideal prima dari S⁻¹R bersesuaian dengan ideal prima dari R yang tidak memotong S.
 - **Cakupan:** Pemetaan P ↦ S⁻¹P dan prapeta ke R, serta syarat P ∩ S = ∅ untuk ideal prima yang dipertahankan.
@@ -22589,6 +23605,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: lokalisasi pada pembagi nol dan himpunan memuat nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus lokalisasi yang gagal ketika himpunan multiplikatif memuat nol atau ketika gelanggang memiliki pembagi nol.
@@ -22609,14 +23627,12 @@
 <details>
 <summary><strong>Bab 7: Gelanggang lokal dan ideal maksimal unik</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan gelanggang lokal sebagai gelanggang dengan tepat satu ideal maksimal, dan menguji cara mengenali kelas gelanggang ini.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu gelanggang lokal dan menghitung ideal maksimalnya dari lokalisasi pada ideal prima.
-
-**Batas bab:** Bab ini membahas gelanggang lokal dalam gelanggang komutatif bersatuan. Hubungan lokal dengan modul dibahas pada Bab 8.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi gelanggang lokal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan gelanggang lokal sebagai gelanggang komutatif bersatuan yang memiliki tepat satu ideal maksimal.
@@ -22635,6 +23651,8 @@
 <details>
 <summary><strong>B. Lokalisasi pada ideal prima menghasilkan gelanggang lokal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa lokalisasi R_P = S⁻¹R dengan S = R \ P adalah gelanggang lokal dengan ideal maksimal PR_P.
 - **Cakupan:** Pembentukan R_P untuk ideal prima P, hubungan ideal maksimal dengan P, dan contoh pada ℤ dan K[x].
@@ -22651,6 +23669,8 @@
 
 <details>
 <summary><strong>C. Unit dan nonunit dalam gelanggang lokal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa dalam gelanggang lokal, elemen tepat di luar ideal maksimal adalah unit dan elemen di dalamnya adalah nonunit.
@@ -22669,6 +23689,8 @@
 <details>
 <summary><strong>D. Gelanggang lokal dan lemma Nakayama pengantar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan lemma Nakayama pengantar sebagai alat untuk menunjukkan bahwa suatu modul kecil dalam gelanggang lokal bernilai nol.
 - **Cakupan:** Pernyataan lemma Nakayama untuk ideal hingga dibangkitkan pada gelanggang lokal, dan akibatnya untuk ideal maksimal.
@@ -22685,6 +23707,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang nol dan gelanggang dengan banyak maksimal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus gelanggang yang tidak lokal, yaitu gelanggang nol dan gelanggang dengan dua ideal maksimal berbeda.
@@ -22705,14 +23729,12 @@
 <details>
 <summary><strong>Bab 8: Modul terlokalisasi dan perilaku lokal</strong></summary>
 
-**Fokus bab:** Bab ini mendefinisikan lokalisasi modul M_S atas gelanggang komutatif dan menguji bagaimana sifat lokal modul diwariskan dari lokalisasi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membangun M_S untuk modul sederhana dan menentukan apakah suatu modul nol dengan memeriksa semua lokalisasinya pada ideal maksimal.
-
-**Batas bab:** Bab ini membatasi pembahasan pada modul atas gelanggang komutatif bersatuan. Teori homologi dan modul proyektif lanjut tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Lokalisasi modul M_S</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan lokalisasi M_S dari modul M atas R terhadap himpunan multiplikatif S, dengan operasi yang berasal dari S⁻¹R.
@@ -22731,6 +23753,8 @@
 <details>
 <summary><strong>B. Lokalisasi sebagai fungtor pada modul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa lokalisasi bersifat fungtorial, sehingga homomorfisme modul f: M → N menginduksi homomorfisme f_S: M_S → N_S.
 - **Cakupan:** Pemetaan f_S(m/s) = f(m)/s, syarat kompatibilitas dengan komposisi, dan identitas pada modul.
@@ -22747,6 +23771,8 @@
 
 <details>
 <summary><strong>C. Modul nol dan lokalisasi pada ideal maksimal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa modul M adalah nol jika dan hanya jika lokalisasi M_m pada setiap ideal maksimal m adalah nol.
@@ -22765,6 +23791,8 @@
 <details>
 <summary><strong>D. Sifat lokal sebagai kriteria kesamaan modul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggunakan lokalisasi sebagai kriteria untuk menentukan apakah dua homomorfisme modul sama, dengan memeriksa semua lokal pada ideal maksimal.
 - **Cakupan:** Homomorfisme f, g: M → N dengan f_m = g_m untuk setiap m, dan akibatnya f = g.
@@ -22781,6 +23809,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: modul torsi dan lokalisasi nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kasus modul torsi yang lenyap setelah lokalisasi, serta modul bebas yang tidak lenyap.
@@ -22801,14 +23831,12 @@
 <details>
 <summary><strong>Bab 9: Gelanggang Noetherian dan kondisi rantai</strong></summary>
 
-**Fokus bab:** Bab ini membahas kondisi rantai naik pada ideal sebagai syarat Noetherian, dan menguji bagaimana kondisi ini diwariskan pada subgelanggang dan hasil bagi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu gelanggang Noetherian dengan kondisi rantai naik dan menerapkan syarat ideal hingga dibangkitkan.
-
-**Batas bab:** Bab ini membahas kondisi rantai pada gelanggang komutatif bersatuan. Teorema basis Hilbert dibahas pada Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kondisi rantai naik pada ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan gelanggang Noetherian sebagai gelanggang yang setiap rantai naik ideal akhirnya menjadi stasioner.
@@ -22827,6 +23855,8 @@
 <details>
 <summary><strong>B. Ekuivalensi ideal hingga dibangkitkan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa gelanggang Noetherian sama dengan gelanggang yang setiap idealnya hingga dibangkitkan.
 - **Cakupan:** Pembuktian dua arah: rantai naik ke ideal hingga, dan ideal hingga ke rantai naik stabil.
@@ -22843,6 +23873,8 @@
 
 <details>
 <summary><strong>C. Kondisi rantai turun dan perbedaannya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan kondisi rantai turun Artinian dari kondisi rantai naik Noetherian, dan menunjukkan bahwa keduanya tidak sama.
@@ -22861,6 +23893,8 @@
 <details>
 <summary><strong>D. Noetherian pada subgelanggang dan hasil bagi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa hasil bagi gelanggang Noetherian oleh ideal tetap Noetherian, dan subgelanggang hingga dibangkitkan atas gelanggang Noetherian juga Noetherian.
 - **Cakupan:** Hasil bagi R/I dari R Noetherian, dan pewarisan kondisi Noetherian pada subgelanggang yang hingga dibangkitkan sebagai modul.
@@ -22877,6 +23911,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang tak Noetherian dan rantai tak stabil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali contoh gelanggang yang gagal Noetherian, dan rantai ideal tak stabil yang menjadi bukti kegagalan.
@@ -22897,14 +23933,12 @@
 <details>
 <summary><strong>Bab 10: Teorema basis Hilbert</strong></summary>
 
-**Fokus bab:** Bab ini membuktikan bahwa jika R Noetherian maka gelanggang polinomial R[x] juga Noetherian, dan menerapkannya pada polinomial atas medan dan bilangan bulat.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menjelaskan dan menerapkan teorema basis Hilbert untuk menyimpulkan kondisi Noetherian pada gelanggang polinomial berhingga variabel.
-
-**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan. Akibat geometris teorema dibahas pada Buku 23 dan tidak dibahas di sini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan teorema basis Hilbert</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema basis Hilbert: jika R Noetherian maka R[x] Noetherian.
@@ -22923,6 +23957,8 @@
 <details>
 <summary><strong>B. Koefisien utama dan ideal polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan ideal koefisien utama dari ideal I di R[x], dan menggunakannya untuk membandingkan derajat polinomial dalam ideal.
 - **Cakupan:** Himpunan koefisien utama L_k(I) = {koefisien utama polinomial berderajat k di I}, dan rantai naik ideal L_k(I).
@@ -22939,6 +23975,8 @@
 
 <details>
 <summary><strong>C. Bukti teorema basis Hilbert</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan teorema basis Hilbert dengan membangun generator ideal I dari koefisien utama dan menurunkan derajatnya.
@@ -22957,6 +23995,8 @@
 <details>
 <summary><strong>D. Penerapan pada polinomial berhingga variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan teorema basis Hilbert untuk menyimpulkan bahwa gelanggang polinomial dengan banyak variabel berhingga adalah Noetherian.
 - **Cakupan:** Induksi pada jumlah variabel, dan contoh ℤ[x, y], K[xᵢ : 1 ≤ i ≤ n], dan ℤ[x] dengan hasil bagi oleh ideal.
@@ -22973,6 +24013,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang deret pangkat dan polinomial dengan koefisien tak Noetherian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali batas penerapan teorema basis Hilbert, yaitu gelanggang deret pangkat dan polinomial dengan koefisien dari gelanggang tak Noetherian.
@@ -22993,14 +24035,12 @@
 <details>
 <summary><strong>Bab 11: Dimensi Krull sebagai ukuran rantai ideal</strong></summary>
 
-**Fokus bab:** Bab ini mendefinisikan dimensi Krull sebagai panjang maksimal rantai ideal prima, lalu menghitungnya pada contoh bilangan bulat, polinomial, dan gelanggang lokal.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung dimensi Krull contoh sederhana dan menjelaskan mengapa dimensi tidak berubah oleh perubahan ideal nol.
-
-**Batas bab:** Bab ini membahas dimensi Krull pada gelanggang komutatif bersatuan dengan contoh berhingga. Teorema dimensi lanjutan dan dimensi Krull pada skema tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Dimensi Krull pengantar sebagai panjang rantai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan dimensi Krull dim R sebagai supremum panjang rantai ideal prima dalam R.
@@ -23019,6 +24059,8 @@
 <details>
 <summary><strong>B. Rantai ideal prima dan panjangnya</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa rantai ideal prima dengan panjang tertentu dan menentukan kapan rantai itu maksimal.
 - **Cakupan:** Rantai tak dapat diperpanjang, rantai jenuh, dan perbedaan antara rantai maksimal dan rantai terpanjang.
@@ -23035,6 +24077,8 @@
 
 <details>
 <summary><strong>C. Dimensi Krull pada bilangan bulat dan polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan dimensi Krull dari ℤ dan K[x] untuk medan K, lalu membandingkan keduanya.
@@ -23053,6 +24097,8 @@
 <details>
 <summary><strong>D. Dimensi pada gelanggang lokal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan dimensi gelanggang lokal R sebagai tinggi ideal maksimalnya, dan memeriksa hubungannya dengan ideal prima pada lokalisasi.
 - **Cakupan:** Dimensi R_P sebagai tinggi P, hubungan dimensi lokal dengan dimensi global, dan contoh gelanggang lokal dimensi satu.
@@ -23069,6 +24115,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: gelanggang dimensi nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali gelanggang dimensi nol, yaitu gelanggang yang setiap ideal primanya maksimal, dan menguji contoh medan dan gelanggang artinian.
@@ -23089,14 +24137,12 @@
 <details>
 <summary><strong>Bab 12: Integralitas dan ekstensi integral</strong></summary>
 
-**Fokus bab:** Bab ini mendefinisikan elemen integral atas subgelanggang, lalu menguji ekstensi integral dan penutupannya sebagai alat untuk membandingkan gelanggang.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu elemen integral atas subgelanggang dan menjelaskan sifat penutupan integral.
-
-**Batas bab:** Bab ini membatasi pembahasan pada gelanggang komutatif bersatuan dan ekstensi integral berhingga. Normalitas domain dibahas pada Bab 13.
+**Catatan:**
 
 <details>
 <summary><strong>A. Elemen integral atas subgelanggang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan elemen integral b atas subgelanggang A sebagai elemen yang memenuhi persamaan polinomial monik dengan koefisien di A.
@@ -23115,6 +24161,8 @@
 <details>
 <summary><strong>B. Polinomial monik dan syarat integralitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan syarat ekuivalen integralitas melalui polinomial monik dan melalui modul hingga dibangkitkan.
 - **Cakupan:** Hubungan elemen integral dengan A[b] yang hingga sebagai modul atas A, dan syarat sebaliknya.
@@ -23131,6 +24179,8 @@
 
 <details>
 <summary><strong>C. Subgelanggang integral dan ekstensi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ekstensi integral A ⊆ B sebagai ekstensi di mana setiap elemen B integral atas A, dan menunjukkan sifat dasarnya.
@@ -23149,6 +24199,8 @@
 <details>
 <summary><strong>D. Penutupan integral</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan penutupan integral A' dari A dalam B sebagai himpunan semua elemen B yang integral atas A.
 - **Cakupan:** Penutupan integral sebagai subgelanggang, dan contoh ℤ di dalam ℚ(i) dengan penutupan integral ℤ[i].
@@ -23165,6 +24217,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: elemen tak integral dan ekstensi bukan integral</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali elemen yang tidak integral dan ekstensi yang gagal integral, sehingga batas teori dapat diuji secara eksplisit.
@@ -23185,14 +24239,12 @@
 <details>
 <summary><strong>Bab 13: Normalitas domain dan penutupan integral</strong></summary>
 
-**Fokus bab:** Bab ini membahas domain integral normal, yaitu domain yang tertutup integral dalam medan hasil baginya, dan menguji hubungan normalitas dengan faktorisasi ideal.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu domain normal dan memakai normalitas untuk membandingkan penutupan integral.
-
-**Batas bab:** Bab ini membatasi pembahasan pada domain integral dengan medan hasil bagi. Dedekind domain penuh dan teori ideal fraksional dibahas pada Buku 24.
+**Catatan:**
 
 <details>
 <summary><strong>A. Domain integral normal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan domain integral normal sebagai domain yang sama dengan penutupan integralnya dalam medan hasil baginya.
@@ -23211,6 +24263,8 @@
 <details>
 <summary><strong>B. Normalitas dan faktorisasi ideal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa domain faktorisasi unik adalah normal, sehingga normalitas menjadi syarat yang diperlukan untuk faktorisasi unik.
 - **Cakupan:** Argumen dengan faktorisasi unik untuk menutup elemen integral, dan contoh domain normal yang tidak selalu faktorisasi unik.
@@ -23227,6 +24281,8 @@
 
 <details>
 <summary><strong>C. Penutupan integral dalam medan hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan penutupan integral domain R dalam medan hasil baginya, dan menggunakannya untuk mengukur seberapa jauh R dari normal.
@@ -23245,6 +24301,8 @@
 <details>
 <summary><strong>D. Normalitas ℤ dan gelanggang bilangan bulat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ℤ normal dan menentukan penutupan integral dari gelanggang bilangan bulat ℤ[√d] untuk d bebas kuadrat.
 - **Cakupan:** Normalitas ℤ, syarat d ≡ 2 atau 3 mod 4 untuk ℤ[√d] sebagai penutupan integral, dan contoh d = −3.
@@ -23261,6 +24319,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: domain non-normal dan medan hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali domain integral non-normal, yaitu domain yang tidak sama dengan penutupan integralnya, serta menguji batas kriteria normalitas.
@@ -23281,14 +24341,12 @@
 <details>
 <summary><strong>Bab 14: Contoh komputasional ideal polinomial</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan urutan monomial, pembagian multivariat, dan basis Gröbner sebagai alat untuk menentukan keanggotaan ideal polinomial.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung sisa pembagian multivariat dan memeriksa apakah suatu polinomial berada dalam ideal yang diberikan.
-
-**Batas bab:** Bab ini membahas contoh kecil dengan perhitungan tangan. Algoritma efisien dan implementasi komputer tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Urutan monomial dan pembagian multivariat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan urutan monomial yang tetap, dan memakainya untuk membagi polinomial multivariat secara sistematis.
@@ -23307,6 +24365,8 @@
 <details>
 <summary><strong>B. Basis Gröbner sebagai generator tereduksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan basis Gröbner dari ideal sebagai himpunan generator dengan sifat bahwa suku utama ideal dibangkitkan oleh suku utama generator.
 - **Cakupan:** Syarat basis Gröbner, ideal suku utama LT(I), dan basis Gröbner tereduksi dengan normalisasi koefisien utama.
@@ -23323,6 +24383,8 @@
 
 <details>
 <summary><strong>C. Algoritma Buchberger untuk contoh kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan algoritma Buchberger pada contoh kecil untuk mengubah generator sebarang menjadi basis Gröbner.
@@ -23341,6 +24403,8 @@
 <details>
 <summary><strong>D. Keanggotaan ideal dengan basis Gröbner</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan apakah suatu polinomial f berada dalam ideal I dengan memeriksa sisa pembagian f oleh basis Gröbner dari I.
 - **Cakupan:** Pembagian f oleh basis Gröbner G, sisa nol sebagai keanggotaan, dan contoh dengan sisa tak nol.
@@ -23357,6 +24421,8 @@
 
 <details>
 <summary><strong>E. Kasus batas: ideal yang memuat konstanta tak nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali ideal yang memuat konstanta tak nol, yang sama dengan seluruh gelanggang, dan menguji bagaimana basis Gröbner mengenalinya.
@@ -23377,14 +24443,12 @@
 <details>
 <summary><strong>Bab 15: Sintesis sifat lokal-global dan asumsi teorema</strong></summary>
 
-**Fokus bab:** Bab ini menyatukan lokalisasi, ideal prima, dan dimensi untuk memeriksa hipotesis teorema sebelum menerapkannya pada gelanggang dan modul.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menyusun daftar hipotesis sebuah teorema dan memeriksa apakah setiap hipotesis dipenuhi oleh contoh yang diberikan.
-
-**Batas bab:** Bab ini merangkum hasil dari bab-bab sebelumnya dan tidak memperkenalkan teorema baru. Pembuktian lengkap dirujuk ke bab asal masing-masing hasil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Hipotesis teorema dalam gelanggang komutatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun daftar hipotesis teorema tentang ideal dan lokalisasi, agar setiap penerapan dapat diperiksa terhadap syarat yang tepat.
@@ -23403,6 +24467,8 @@
 <details>
 <summary><strong>B. Lokal-global untuk ideal dan modul</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Merangkum prinsip lokal-global untuk ideal dan modul, yaitu bahwa sifat global dapat diuji melalui semua lokalisasi pada ideal maksimal.
 - **Cakupan:** Kesamaan ideal secara lokal, nol modul secara lokal, dan kesamaan homomorfisme secara lokal.
@@ -23419,6 +24485,8 @@
 
 <details>
 <summary><strong>C. Peta prasyarat dari Buku 12 dan 13</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memetakan prasyarat dari Buku 12 dan Buku 13 yang dipakai pada Buku 16, sehingga pembaca tahu konsep mana yang perlu dibaca lebih dulu.
@@ -23437,6 +24505,8 @@
 <details>
 <summary><strong>D. Memeriksa hipotesis sebelum menerapkan teorema</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menetapkan langkah pemeriksaan hipotesis sebelum menerapkan teorema pada contoh tertentu, agar kesimpulan tidak diambil dari syarat yang tidak terpenuhi.
 - **Cakupan:** Pemeriksaan komutativitas, satuan, Noetherian, dimensi, dan integralitas pada satu contoh.
@@ -23454,6 +24524,8 @@
 <details>
 <summary><strong>E. Kasus batas: teorema gagal tanpa satu hipotesis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali contoh yang menunjukkan bahwa kesimpulan teorema gagal ketika satu hipotesis dihapus, sehingga batas teorema menjadi jelas.
 - **Cakupan:** Gelanggang tanpa Noetherian dengan rantai tak stabil, gelanggang tanpa satuan, dan domain non-normal.
@@ -23470,44 +24542,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 17: Aksi Grup: Orbit, Stabilizer, dan Simetri Kombinatorial</strong></summary>
-
-**Fokus:** Arah buku: memakai aksi grup pada himpunan untuk menghitung orbit, menentukan stabilizer, dan mengukur simetri konfigurasi.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku ketujuh belas cabang Aljabar, sesudah Buku 16. Dibangun di atas Buku 11 untuk grup, subgrup, koset, homomorfisme, dan teorema Lagrange. Buku 18 tidak memerlukannya sebagai prasyarat.
-
-**Prasyarat:** Buku 11 untuk grup, subgrup, koset, homomorfisme, dan teorema Lagrange; dasar himpunan dan permutasi dari Buku 11 Bab 6.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 9 dan Bab 11 (definisi aksi, orbit, stabilizer, teorema orbit-stabilizer, aksi transitif dan bebas, koset, konjugasi, dan lemma Burnside). Pengayaan: Bab 10, Bab 12, Bab 13, dan Bab 14 (graf, pewarnaan poligon, himpunan bagian, dan kernel), serta Bab 15 untuk klasifikasi dan audit.
-
-**Tujuan buku:** Menerapkan aksi grup untuk menghitung orbit, mengukur simetri, dan mengklasifikasikan konfigurasi.
-
-**Cakupan:** Aksi kiri dan kanan, orbit, stabilizer, aksi transitif dan bebas, aksi pada koset, graf, dan himpunan bagian, konjugasi, kelas konjugasi, lemma Burnside, pewarnaan poligon, dan kernel aksi.
-
-**Batas cakupan:** Teori graf umum dan kombinatorika aljabar yang lebih luas tidak dianggap tercakup hanya oleh contoh aksi pada graf. Pewarnaan dibatasi pada poligon dan simetrinya (Bab 12). Aksi grup dalam buku ini bukan teori representasi atau teori invarian, dan buku ini tidak mengklaim kedua teori itu tercakup hanya karena aksi grup dibahas.
-
-**Hasil belajar:** Memverifikasi definisi aksi grup; menentukan orbit dan stabilizer; menerapkan teorema orbit-stabilizer dan lemma Burnside; menghitung simetri konfigurasi; mengidentifikasi kernel dan faithfulness aksi.
-
-**Pola evaluasi:** Nilai verifikasi aksi, tabel orbit-stabilizer, penghitungan Burnside, dan penjelasan simetri yang dihitung.
+## Aksi Grup: Orbit, Stabilizer, dan Simetri Kombinatorial
 
 <details>
 <summary><strong>Bab 1: Definisi aksi grup pada himpunan</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan aksi grup pada himpunan sebagai pemetaan yang memenuhi dua aksioma, lalu menguji aksioma itu pada beberapa contoh konkret.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu pemetaan merupakan aksi grup dan menyebutkan aksioma mana yang gagal bila pemetaan itu bukan aksi.
-
-**Batas bab:** Bab ini hanya membahas aksi kiri dengan notasi g·x. Konvensi aksi kanan dibahas pada Bab 2 buku ini, dan orbit pada Bab 3 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aksi kiri sebagai pemetaan dari perkalian grup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi kiri grup G pada himpunan X sebagai pemetaan G × X → X yang memenuhi dua aksioma.
@@ -23526,6 +24573,8 @@
 <details>
 <summary><strong>B. Memeriksa aksioma aksi pada contoh</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan dengan langkah baku apakah suatu rumus pada himpunan merupakan aksi grup, termasuk ketika grupnya bukan bilangan.
 - **Cakupan:** Pemeriksaan identitas, pemeriksaan asosiatif, dan penentuan aksioma mana yang gagal bila rumus tidak memenuhi definisi.
@@ -23542,6 +24591,8 @@
 
 <details>
 <summary><strong>C. Contoh aksi pada bilangan dan vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyajikan contoh aksi grup pada bilangan real dan ruang vektor agar pembaca melihat bentuk aksi di luar grup permutasi.
@@ -23560,6 +24611,8 @@
 <details>
 <summary><strong>D. Aksi trivial dan aksi pada himpunan kecil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan aksi trivial yang membiarkan setiap titik tetap dari aksi tak trivial yang memindahkan beberapa titik.
 - **Cakupan:** Aksi trivial g·x = x untuk semua g, serta aksi pada himpunan dua atau tiga titik melalui grup permutasi kecil.
@@ -23576,6 +24629,8 @@
 
 <details>
 <summary><strong>E. Pemeriksaan aksioma yang sering terlewat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengumpulkan kesalahan pemeriksaan aksi yang sering muncul, agar pembaca dapat memeriksa setiap aksioma dengan benar.
@@ -23596,14 +24651,12 @@
 <details>
 <summary><strong>Bab 2: Aksi kiri, aksi kanan, dan konvensi</strong></summary>
 
-**Fokus bab:** Bab ini membandingkan aksi kiri dan aksi kanan, lalu menunjukkan cara mengubah satu jenis menjadi jenis lain tanpa mengubah orbit.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menulis aksi kanan dalam bentuk aksi kiri dan memilih konvensi yang konsisten dalam satu perhitungan.
-
-**Batas bab:** Bab ini tidak membahas aksi pada struktur tambahan seperti graf. Aksi pada graf dibahas pada Bab 10 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aksi kanan dan syarat aksiomanya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi kanan X × G → X dengan x·e = x dan (x·g)·h = x·(gh) sebagai pasangan syarat yang harus dipenuhi.
@@ -23622,6 +24675,8 @@
 <details>
 <summary><strong>B. Konversi aksi kanan menjadi aksi kiri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan cara mengubah aksi kanan menjadi aksi kiri dengan mengganti setiap g menjadi invers g⁻¹.
 - **Cakupan:** Pemetaan g·x = x·g⁻¹, pemeriksaan aksioma aksi kiri, dan syarat agar konversi menghasilkan aksi yang sama.
@@ -23638,6 +24693,8 @@
 
 <details>
 <summary><strong>C. Konvensi penulisan dalam satu pembahasan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memilih satu konvensi aksi dan menjaganya sepanjang perhitungan orbit, stabilizer, dan penghitungan Burnside.
@@ -23656,6 +24713,8 @@
 <details>
 <summary><strong>D. Aksi kiri dan kanan pada grup tidak abelian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa dua konvensi dapat memberi hasil berbeda pada grup tidak abelian bila urutan komposisi diabaikan.
 - **Cakupan:** Perbandingan g·x dan x·g pada grup, perbedaan hasil bila komposisi ditukar, dan contoh pada grup S₃.
@@ -23672,6 +24731,8 @@
 
 <details>
 <summary><strong>E. Kesalahan konvensi dan cara memeriksanya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat konvensi aksi bercampur dalam satu pembuktian dan cara memeriksanya dengan kontra contoh kecil.
@@ -23692,14 +24753,12 @@
 <details>
 <summary><strong>Bab 3: Orbit dan relasi ekuivalensi</strong></summary>
 
-**Fokus bab:** Bab ini menunjukkan bahwa orbit membentuk partisi himpunan, sehingga relasi berada dalam orbit yang sama merupakan relasi ekuivalensi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan bahwa orbit adalah kelas ekuivalensi dan menghitung orbit pada contoh kecil.
-
-**Batas bab:** Bab ini memakai relasi ekuivalensi sebagai alat. Bukti teorema orbit-stabilizer baru dibahas di Bab 5 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Orbit sebagai himpunan semua hasil aksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan orbit G·x sebagai himpunan semua hasil aksi {g·x : g ∈ G} untuk setiap titik x di X.
@@ -23718,6 +24777,8 @@
 <details>
 <summary><strong>B. Orbit membentuk partisi himpunan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa dua orbit sama atau saling lepas, sehingga orbit-orbit membentuk partisi dari himpunan X.
 - **Cakupan:** Relasi x ~ y bila y = g·x untuk suatu g, pembuktian sifat refleksif, simetris, dan transitif, serta hubungannya dengan partisi.
@@ -23734,6 +24795,8 @@
 
 <details>
 <summary><strong>C. Orbit tunggal dan titik tetap</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali titik yang orbitnya berukuran satu, yaitu titik yang dibiarkan tetap oleh seluruh grup.
@@ -23752,6 +24815,8 @@
 <details>
 <summary><strong>D. Orbit pada grup siklik kecil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan orbit pada aksi grup siklik Z/4ℤ yang bekerja pada himpunan empat unsur melalui pergeseran dengan 2n.
 - **Cakupan:** Aksi n·x = x + 2n pada Z/4ℤ, orbit yang terbentuk, dan jumlah orbit untuk aksi itu.
@@ -23768,6 +24833,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada orbit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan yang membuat orbit tampak berukuran sama, tidak saling lepas, atau dianggap sebagai subgrup.
@@ -23788,14 +24855,12 @@
 <details>
 <summary><strong>Bab 4: Subgrup stabilizer dan sifatnya</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan stabilizer sebagai subgrup dan menguji bagaimana stabilizer berubah sepanjang satu orbit.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan stabilizer suatu titik dan menunjukkan bahwa stabilizer titik-titik dalam satu orbit adalah subgrup konjugat.
-
-**Batas bab:** Bab ini tidak membuktikan rumus ukuran orbit; rumus itu dibahas pada Bab 5 buku ini. Konjugasi umum dibahas pada Bab 8 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Stabilizer sebagai subgrup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan stabilizer Stab(x) = {g ∈ G : g·x = x} dan membuktikan bahwa ia merupakan subgrup dari G.
@@ -23814,6 +24879,8 @@
 <details>
 <summary><strong>B. Stabilizer titik dalam satu orbit</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa stabilizer titik y = g·x adalah konjugat gStab(x)g⁻¹ dari stabilizer titik x.
 - **Cakupan:** Hubungan Stab(g·x) dan Stab(x), konjugasi subgrup, dan penerapannya pada S₃.
@@ -23830,6 +24897,8 @@
 
 <details>
 <summary><strong>C. Stabilizer dalam aksi transitif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa dalam aksi transitif semua stabilizer titik adalah konjugat satu sama lain.
@@ -23848,6 +24917,8 @@
 <details>
 <summary><strong>D. Titik tetap dan stabilizer besar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghubungkan stabilizer yang besar dengan titik yang banyak dibiarkan tetap oleh unsur-unsur grup.
 - **Cakupan:** Stabilizer besar, titik tetap bersama, dan contoh grup permutasi dengan satu titik yang dibiarkan tetap oleh subgrup besar.
@@ -23864,6 +24935,8 @@
 
 <details>
 <summary><strong>E. Stabilizer himpunan bagian dan perbedaannya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan stabilizer satu titik dari stabilizer himpunan bagian, agar pembaca tidak menyamakan keduanya.
@@ -23884,14 +24957,12 @@
 <details>
 <summary><strong>Bab 5: Teorema orbit-stabilizer</strong></summary>
 
-**Fokus bab:** Bab ini membuktikan bahwa ukuran orbit sama dengan indeks stabilizer, lalu memakainya untuk menghitung orbit pada grup hingga.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung |G·x| dari |G| dan |Stab(x)| dan menjelaskan syarat hingga yang dipakai.
-
-**Batas bab:** Bab ini membahas teorema untuk grup hingga secara penuh. Untuk grup tak hingga hanya bentuk indeks yang dipakai, dan syaratnya disebut eksplisit.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan teorema dan hipotesis hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan teorema orbit-stabilizer: untuk setiap x di X, |G·x| = [G : Stab(x)], dan untuk G hingga, |G·x| · |Stab(x)| = |G|.
@@ -23910,6 +24981,8 @@
 <details>
 <summary><strong>B. Bukti melalui koset kiri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa pemetaan gStab(x) ↦ g·x adalah bijeksi dari himpunan koset kiri ke orbit G·x.
 - **Cakupan:** Pemetaan terdefinisi baik, injektif, dan surjektif; bukti memakai koset kiri dan stabilizer dari subbab A.
@@ -23926,6 +24999,8 @@
 
 <details>
 <summary><strong>C. Penerapan pada grup permutasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung orbit suatu titik pada grup permutasi memakai rumus orbit-stabilizer dengan langkah yang dapat diperiksa.
@@ -23944,6 +25019,8 @@
 <details>
 <summary><strong>D. Penerapan pada simetri segitiga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung orbit sudut segitiga sama sisi dengan teorema orbit-stabilizer, memakai grup simetri segitiga yang berorde enam.
 - **Cakupan:** Grup simetri segitiga sama sisi D₃, aksinya pada tiga sudut, dan stabilizer satu sudut yang berisi identitas dan satu refleksi.
@@ -23960,6 +25037,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada teorema orbit-stabilizer</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat rumus orbit-stabilizer dipakai di luar hipotesisnya atau dibalik dengan cara yang keliru.
@@ -23980,14 +25059,12 @@
 <details>
 <summary><strong>Bab 6: Aksi transitif dan aksi bebas</strong></summary>
 
-**Fokus bab:** Bab ini membedakan aksi transitif dan aksi bebas, lalu menunjukkan bahwa grup bekerja bebas dan transitif pada dirinya sendiri lewat perkalian kiri.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu aksi transitif, bebas, atau keduanya, dan menentukan stabilizer untuk setiap kasus.
-
-**Batas bab:** Bab ini membatasi pembahasan pada aksi kiri. Konstruksi permutasi dari aksi transitif dibahas pada Bab 7 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aksi transitif dan satu orbit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi transitif sebagai aksi yang hanya memiliki satu orbit, dan menguji sifat itu pada contoh permutasi.
@@ -24006,6 +25083,8 @@
 <details>
 <summary><strong>B. Aksi bebas dan stabilizer trivial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi bebas sebagai aksi yang setiap titik hanya dibiarkan tetap oleh elemen identitas.
 - **Cakupan:** Definisi aksi bebas, stabilizer trivial, dan contoh aksi grup pada himpunan tanpa titik tetap bersama.
@@ -24022,6 +25101,8 @@
 
 <details>
 <summary><strong>C. Hubungan transitif dan bebas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa aksi transitif dan bebas dapat terjadi bersama, dan kombinasi keduanya menentukan aksi reguler.
@@ -24040,6 +25121,8 @@
 <details>
 <summary><strong>D. Grup bekerja reguler pada dirinya sendiri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa perkalian kiri pada G menghasilkan aksi reguler, sehingga setiap grup memiliki contoh aksi bebas dan transitif.
 - **Cakupan:** Pemetaan g·x = gx pada G, pemeriksaan aksioma, pemeriksaan transitivitas, dan pemeriksaan bahwa stabilizer trivial.
@@ -24056,6 +25139,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada aksi transitif dan bebas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat sifat transitif dan bebas tertukar, atau saat syarat satu titik dianggap cukup untuk semua titik.
@@ -24076,14 +25161,12 @@
 <details>
 <summary><strong>Bab 7: Aksi pada koset dan konstruksi permutasi</strong></summary>
 
-**Fokus bab:** Bab ini memakai koset kiri sebagai himpunan tempat grup bekerja, lalu menurunkan homomorfisme dari grup ke grup permutasi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menulis aksi kiri pada koset, menentukan kernelnya, dan menjelaskan teorema Cayley sebagai contoh khusus.
-
-**Batas bab:** Bab ini membahas koset untuk subgrup H tertentu. Penghitungan indeks tak hingga tidak dibahas secara rinci pada bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aksi kiri G pada himpunan koset</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi kiri G pada G/H melalui perkalian kiri, sehingga setiap koset kiri dipetakan ke koset kiri lain.
@@ -24102,6 +25185,8 @@
 <details>
 <summary><strong>B. Homomorfisme ke grup permutasi himpunan koset</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa aksi pada koset menghasilkan homomorfisme dari G ke grup permutasi Sym(G/H).
 - **Cakupan:** Pemetaan g ↦ π_g dengan π_g(xH) = (gx)H, pemeriksaan bahwa π_g permutasi, dan pemeriksaan sifat homomorfisme.
@@ -24118,6 +25203,8 @@
 
 <details>
 <summary><strong>C. Teorema Cayley sebagai kasus khusus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa setiap grup G berisi salinan dari grup permutasi pada himpunan G, yang disebut teorema Cayley.
@@ -24136,6 +25223,8 @@
 <details>
 <summary><strong>D. Kernel aksi pada koset</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan kernel aksi G pada G/H, yaitu himpunan elemen yang membiarkan setiap koset tetap.
 - **Cakupan:** Definisi kernel aksi, hubungannya dengan irisan konjugat subgrup H, dan contoh pada S₃ dengan H berukuran dua.
@@ -24152,6 +25241,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada aksi koset</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat aksi pada koset dianggap terdefinisi tanpa memeriksa subgrup, wakil koset, atau kernelnya.
@@ -24172,14 +25263,12 @@
 <details>
 <summary><strong>Bab 8: Aksi konjugasi pada grup</strong></summary>
 
-**Fokus bab:** Bab ini menjadikan konjugasi sebagai aksi grup pada dirinya sendiri, sehingga orbit berupa kelas konjugasi dan stabilizer berupa sentralisator.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung kelas konjugasi dan sentralisator elemen pada grup kecil, serta menjelaskan hubungannya dengan normalizer.
-
-**Batas bab:** Bab ini membahas konjugasi pada grup dan subgrupnya. Persamaan kelas dan pusat diperdalam pada Bab 9 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aksi konjugasi terdefinisi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi konjugasi g·x = gxg⁻¹ dari grup G pada dirinya sendiri, dan membuktikan bahwa ia memenuhi aksioma aksi.
@@ -24198,6 +25287,8 @@
 <details>
 <summary><strong>B. Stabilizer konjugasi dan sentralisator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa stabilizer x di bawah aksi konjugasi adalah sentralisator C_G(x) = {g : gx = xg}.
 - **Cakupan:** Definisi sentralisator, pembuktian kesamaan Stab(x) dengan C_G(x), dan contoh elemen pada S₃.
@@ -24214,6 +25305,8 @@
 
 <details>
 <summary><strong>C. Kelas konjugasi sebagai orbit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa orbit aksi konjugasi, yang disebut kelas konjugasi, adalah himpunan semua konjugat suatu elemen.
@@ -24232,6 +25325,8 @@
 <details>
 <summary><strong>D. Konjugasi pada S₄ dan indeks sentralisator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung ukuran kelas konjugasi elemen S₄ dengan rumus indeks sentralisator dari Bab 5.
 - **Cakupan:** Ukuran kelas sama dengan [G : C_G(x)], contoh pada siklus empat unsur di S₄, dan pemeriksaan jumlah total elemen.
@@ -24248,6 +25343,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada konjugasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat konjugasi disamakan dengan kesamaan elemen, atau saat kelas konjugasi dianggap sama untuk semua grup.
@@ -24268,14 +25365,12 @@
 <details>
 <summary><strong>Bab 9: Kelas konjugasi dan pusat grup</strong></summary>
 
-**Fokus bab:** Bab ini menggunakan kelas konjugasi untuk menyusun persamaan kelas dan mengenali pusat grup sebagai himpunan titik tetap aksi konjugasi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menyusun persamaan kelas untuk grup kecil dan menentukan pusat grup dari daftar kelas konjugasi.
-
-**Batas bab:** Bab ini tidak membahas klasifikasi p-grup secara lengkap; contoh yang dibahas tetap kecil dan dapat diperiksa dengan tangan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Persamaan kelas untuk grup hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan persamaan kelas: |G| sama dengan jumlah ukuran semua kelas konjugasi, dengan kelas pusat berukuran satu.
@@ -24294,6 +25389,8 @@
 <details>
 <summary><strong>B. Pusat grup sebagai titik tetap</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa pusat Z(G) adalah himpunan titik tetap aksi konjugasi, dan karena itu memuat semua kelas berukuran satu.
 - **Cakupan:** Definisi pusat, hubungan dengan titik tetap aksi konjugasi, dan contoh pada grup kecil.
@@ -24310,6 +25407,8 @@
 
 <details>
 <summary><strong>C. Kelas konjugasi dalam S₃</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan semua kelas konjugasi S₃ dan ukurannya, sebagai contoh lengkap persamaan kelas pada grup tidak abelian.
@@ -24328,6 +25427,8 @@
 <details>
 <summary><strong>D. Pusat grup dan elemen sentral</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali elemen sentral dan membedakan pusat grup dari subgrup abelian lain yang mungkin ada di dalam grup.
 - **Cakupan:** Elemen sentral, sifat subgrup pusat, dan contoh pusat pada grup abelian dan grup tidak abelian.
@@ -24344,6 +25445,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada kelas dan pusat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat kelas konjugasi, pusat, dan sentralisator dicampur atau dihitung dari wakil yang salah.
@@ -24364,14 +25467,12 @@
 <details>
 <summary><strong>Bab 10: Aksi pada graf dan konfigurasi</strong></summary>
 
-**Fokus bab:** Bab ini memakai graf sederhana sebagai objek aksi, sehingga automorfisme graf dapat dihitung sebagai grup yang bekerja pada titik dan sisi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan orbit titik dan sisi pada graf kecil, serta menghitung stabilizer titik dari automorfisme graf.
-
-**Batas bab:** Bab ini tidak membahas teori graf umum seperti keterhubungan atau pewarnaan graf. Pewarnaan dibahas pada simetri poligon di Bab 12 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Automorfisme graf sebagai aksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan automorfisme graf sebagai permutasi titik yang mengawetkan ketetanggaan sisi, dan membuktikan bahwa automorfisme membentuk grup.
@@ -24390,6 +25491,8 @@
 <details>
 <summary><strong>B. Aksi pada titik dan sisi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa Aut(Γ) bekerja secara alami pada himpunan titik V dan himpunan sisi E.
 - **Cakupan:** Aksi σ·v = σ(v) pada titik, aksi σ·{u, v} = {σ(u), σ(v)} pada sisi, dan pemeriksaan bahwa hasilnya tetap di V dan E.
@@ -24406,6 +25509,8 @@
 
 <details>
 <summary><strong>C. Orbit titik pada graf sederhana</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan orbit titik pada automorfisme graf, untuk melihat titik mana yang dapat dipetakan satu sama lain.
@@ -24424,6 +25529,8 @@
 <details>
 <summary><strong>D. Stabilizer titik dan konfigurasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan stabilizer titik dalam Aut(Γ) dan menerapkannya pada konfigurasi yang dibentuk oleh titik-titik graf.
 - **Cakupan:** Stab(v) = {σ ∈ Aut(Γ) : σ(v) = v}, pemakaian teorema orbit-stabilizer, dan contoh konfigurasi himpunan titik.
@@ -24440,6 +25547,8 @@
 
 <details>
 <summary><strong>E. Batas teori graf dan kesalahan umum</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membatasi cakupan bab pada aksi automorfisme dan mengenali kesalahan saat konsep graf umum dibawa ke bab ini.
@@ -24460,14 +25569,12 @@
 <details>
 <summary><strong>Bab 11: Lemma Burnside untuk penghitungan orbit</strong></summary>
 
-**Fokus bab:** Bab ini memakai titik tetap setiap elemen grup untuk menghitung banyak orbit, tanpa harus mendaftar setiap orbit satu per satu.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan lemma Burnside pada grup kecil, memeriksa hasilnya sebagai bilangan bulat, dan menjelaskan asumsi yang dipakai.
-
-**Batas bab:** Bab ini membahas lemma Burnside untuk grup hingga yang bekerja pada himpunan hingga. Audit penghitungan simetri secara lebih luas dibahas di Bab 15 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan lemma Burnside</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan lemma Burnside: banyak orbit sama dengan rata-rata banyak titik tetap setiap elemen grup hingga.
@@ -24486,6 +25593,8 @@
 <details>
 <summary><strong>B. Bukti dengan penghitungan pasangan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan lemma Burnside dengan menghitung banyak pasangan (g, x) yang memenuhi g·x = x dalam dua cara berbeda.
 - **Cakupan:** Penghitungan pasangan, penjumlahan menurut elemen g, penjumlahan menurut titik x, dan hubungan keduanya dengan orbit.
@@ -24502,6 +25611,8 @@
 
 <details>
 <summary><strong>C. Penghitungan gelang dengan manik-manik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung banyak gelang n manik-manik dengan k warna, dengan dua gelang dianggap sama bila saling diputar.
@@ -24520,6 +25631,8 @@
 <details>
 <summary><strong>D. Penghitungan orbit pada grup siklik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung banyak orbit aksi Z/4ℤ pada Z/4ℤ dengan rumus Burnside, sebagai pembanding hasil dari Bab 3 subbab D.
 - **Cakupan:** Aksi n·x = x + 2n, titik tetap setiap n, dan penjumlahan Fix(n) untuk seluruh grup.
@@ -24536,6 +25649,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada lemma Burnside</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan yang sering muncul saat lemma Burnside diterapkan, seperti salah grup atau salah pembagi.
@@ -24556,14 +25671,12 @@
 <details>
 <summary><strong>Bab 12: Pewarnaan dan simetri poligon</strong></summary>
 
-**Fokus bab:** Bab ini menerapkan aksi grup dihedral pada titik dan pewarnaan poligon, lalu menghitung pewarnaan yang berbeda dengan lemma Burnside.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan grup simetri poligon, menghitung pewarnaan yang tidak ekuivalen, dan memeriksa hasilnya dengan daftar kecil.
-
-**Batas bab:** Bab ini membatasi pembahasan pada pewarnaan dan simetri poligon, bukan teori graf umum. Teori graf dibahas hanya sebatas automorfisme pada Bab 10 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Grup dihedral sebagai simetri poligon</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan grup dihedral D_n sebagai grup simetri poligon beraturan n sisi, yang berisi n rotasi dan n refleksi.
@@ -24582,6 +25695,8 @@
 <details>
 <summary><strong>B. Aksi grup dihedral pada titik sudut</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa D_n bekerja pada himpunan n titik sudut poligon dan membentuk orbit pada titik sudut.
 - **Cakupan:** Aksi D_n pada titik sudut, orbit titik sudut, dan stabilizer titik sudut yang berisi identitas dan refleksi sumbu.
@@ -24598,6 +25713,8 @@
 
 <details>
 <summary><strong>C. Pewarnaan poligon sebagai orbit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa dua pewarnaan poligon dianggap sama bila satu dapat diubah menjadi yang lain oleh simetri poligon.
@@ -24616,6 +25733,8 @@
 <details>
 <summary><strong>D. Pewarnaan poligon dengan lemma Burnside</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung banyak pewarnaan persegi dengan dua warna yang berbeda menurut simetri D₄, memakai lemma Burnside.
 - **Cakupan:** Titik tetap setiap elemen D₄ pada pewarnaan dua warna, dan jumlah 48 dibagi 8 sebagai hasil akhir.
@@ -24632,6 +25751,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada pewarnaan poligon</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat pewarnaan poligon dihitung hanya dengan rotasi atau dengan grup yang keliru.
@@ -24652,14 +25773,12 @@
 <details>
 <summary><strong>Bab 13: Aksi pada himpunan bagian dan partisi</strong></summary>
 
-**Fokus bab:** Bab ini memperluas aksi grup ke himpunan bagian dan partisi suatu himpunan, lalu menghitung orbit dan stabilizer objek-objek itu.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan orbit himpunan bagian dan partisi di bawah grup permutasi, serta menghitung stabilizer setiap objek.
-
-**Batas bab:** Bab ini membahas aksi pada himpunan bagian dan partisi dari himpunan hingga. Stabilizer satu titik dibahas pada Bab 4 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aksi pada himpunan bagian berukuran k</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi grup pada himpunan semua himpunan bagian berukuran k, dengan g·S = {g(s) : s ∈ S}.
@@ -24678,6 +25797,8 @@
 <details>
 <summary><strong>B. Orbit himpunan bagian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan orbit himpunan bagian berukuran k di bawah grup permutasi, untuk melihat himpunan mana yang dapat dipetakan satu sama lain.
 - **Cakupan:** Orbit S di bawah G, pemeriksaan kesetaraan himpunan bagian, dan contoh pada S₄ dengan himpunan dua unsur.
@@ -24694,6 +25815,8 @@
 
 <details>
 <summary><strong>C. Stabilizer himpunan bagian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan stabilizer himpunan bagian S, yaitu semua g yang memetakan S ke dirinya sendiri.
@@ -24712,6 +25835,8 @@
 <details>
 <summary><strong>D. Aksi pada partisi himpunan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa grup permutasi juga bekerja pada partisi suatu himpunan, dan menghitung orbit partisi.
 - **Cakupan:** Partisi X menjadi blok-blok tak kosong, aksi permutasi pada blok, dan contoh partisi empat unsur menjadi dua pasang.
@@ -24728,6 +25853,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada himpunan bagian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat himpunan bagian dianggap sebagai titik, atau orbit himpunan bagian disamakan dengan orbit titik.
@@ -24748,14 +25875,12 @@
 <details>
 <summary><strong>Bab 14: Kernel aksi dan aksi faithful</strong></summary>
 
-**Fokus bab:** Bab ini menentukan kernel aksi sebagai subgrup normal yang membiarkan setiap titik tetap, dan mengenali aksi faithful sebagai aksi tanpa kernel tak trivial.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan kernel suatu aksi, memeriksa apakah aksi faithful, dan menjelaskan hasil bagi G/Ker sebagai grup yang bekerja setia.
-
-**Batas bab:** Bab ini membahas kernel aksi pada grup hingga dan himpunan hingga. Hubungan kernel dengan homomorfisme umum dibahas pada Buku 11 Bab 10.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kernel aksi sebagai subgrup normal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan kernel aksi sebagai himpunan elemen grup yang membiarkan setiap titik tetap, dan membuktikan bahwa ia subgrup normal.
@@ -24774,6 +25899,8 @@
 <details>
 <summary><strong>B. Aksi faithful dan kernel trivial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan aksi faithful sebagai aksi yang kernelnya hanya memuat identitas, sehingga setiap elemen tak trivial memindahkan sebagian titik.
 - **Cakupan:** Syarat faithful, hubungan dengan kernel trivial, dan contoh aksi faithful pada permutasi.
@@ -24790,6 +25917,8 @@
 
 <details>
 <summary><strong>C. Hasil bagi G/Ker sebagai grup yang bekerja setia</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa aksi G pada X dapat diturunkan menjadi aksi faithful dari hasil bagi G/Ker.
@@ -24808,6 +25937,8 @@
 <details>
 <summary><strong>D. Contoh aksi tidak faithful</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyajikan contoh aksi tidak faithful, yaitu aksi dengan kernel berisi elemen tak trivial, pada grup permutasi.
 - **Cakupan:** Aksi S₄ pada tiga pasangan pembagian {1, 2, 3, 4}, kernel berisi grup Klein V₄, dan pemeriksaan hasil faithful.
@@ -24824,6 +25955,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada kernel dan faithful</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat kernel dihitung dari satu titik saja atau saat aksi faithful disimpulkan tanpa pemeriksaan.
@@ -24844,14 +25977,12 @@
 <details>
 <summary><strong>Bab 15: Contoh klasifikasi serta audit penghitungan simetri</strong></summary>
 
-**Fokus bab:** Bab ini menyusun klasifikasi objek kecil dengan aksi grup, lalu mengaudit hasil penghitungan simetri agar konsisten dengan orbit dan stabilizer.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat mengklasifikasikan objek kecil menurut orbit, memeriksa hasil Burnside dengan daftar, dan menjelaskan grup simetri yang dipakai.
-
-**Batas bab:** Bab ini membatasi klasifikasi pada objek hingga yang kecil. Klasifikasi grup dan konfigurasi tak hingga tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Klasifikasi orbit objek kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengklasifikasikan objek kecil menurut orbit di bawah grup permutasi, dengan daftar yang lengkap dan dapat diperiksa.
@@ -24870,6 +26001,8 @@
 <details>
 <summary><strong>B. Audit hasil Burnside</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memeriksa hasil lemma Burnside dengan daftar orbit, agar jumlah orbit yang dihitung sama dengan jumlah wakil yang diperoleh.
 - **Cakupan:** Pemeriksaan bilangan bulat, pemeriksaan jumlah total titik tetap, dan pemeriksaan silang dengan daftar orbit.
@@ -24886,6 +26019,8 @@
 
 <details>
 <summary><strong>C. Contoh segitiga dengan dua warna</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung pewarnaan segitiga sama sisi dengan dua warna, memakai grup simetri D₃ dan audit dengan daftar orbit.
@@ -24904,6 +26039,8 @@
 <details>
 <summary><strong>D. Penjelasan grup simetri yang dihitung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan secara tertulis grup simetri yang dipakai dalam setiap hasil penghitungan, agar pembaca tahu apa yang dihitung.
 - **Cakupan:** Penamaan grup, daftar elemen grup, dan pernyataan himpunan yang dikerjakan aksi itu.
@@ -24921,6 +26058,8 @@
 <details>
 <summary><strong>E. Kesalahan umum pada audit simetri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali kesalahan audit yang sering terjadi, seperti grup yang tidak sesuai atau hasil yang hanya dicocokkan sebagian.
 - **Cakupan:** Kesalahan grup, kesalahan titik tetap, dan kesalahan pencocokan daftar dengan hasil bilangan.
@@ -24937,44 +26076,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 18: Aljabar Multilinear dan Tensor: Pemetaan Banyak Argumen</strong></summary>
-
-**Fokus:** Aljabar Multilinear dan Tensor: memakai pemetaan banyak argumen untuk menyatakan bentuk bilinear, produk tensor, dan transformasi komponennya antar basis.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kedelapan belas cabang Aljabar, sesudah Buku 17. Dibangun di atas Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar. Buku 06 dipakai untuk matriks dan determinan, dan Buku 08 Bab 10 sebagai contoh matriks simetris.
-
-**Prasyarat:** Buku 07 untuk ruang vektor, basis, koordinat, transformasi linear, rank, dan ruang dual dasar; Buku 06 untuk perkalian matriks, matriks identitas, dan determinan 2 × 2 dan 3 × 3; Buku 08 Bab 10 untuk matriks simetris, diagonalisasi, dan tanda nilai eigen yang dipakai di Bab 4.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 11 (pemetaan bilinear dan multilinear, bentuk bilinear dan kuadratik, matriks bentuk, produk tensor, sifat universal, rank, dimensi, transformasi terinduksi, kontraksi, dan ruang dual). Pengayaan: Bab 12 sampai Bab 14 (aljabar eksterior, aljabar simetris, dan koordinat tensor). Bab 15 untuk contoh pembuktian dan audit indeks.
-
-**Tujuan buku:** Menerapkan pemetaan multilinear dan produk tensor untuk menyatakan objek aljabar, menghitung dimensinya, dan mengubah komponennya antar basis.
-
-**Cakupan:** Pemetaan bilinear dan multilinear, bentuk bilinear dan kuadratik, matriks bentuk dan kongruensi, produk tensor dan sifat universalnya, rank tensor, dimensi dan basis produk tensor, transformasi terinduksi, kontraksi, ruang dual, aljabar eksterior dan simetris dasar, serta transformasi komponen tensor.
-
-**Batas cakupan:** Geometri diferensial, tensor analitik, dan teori representasi lanjutan berada di luar cakupan. Pembahasan dibatasi pada ruang vektor berdimensi hingga atas bilangan real atau kompleks. Bab 4 membahas bentuk kuadratik dan polarisasi, bukan konstruksi Aljabar Clifford.
-
-**Hasil belajar:** Membedakan pemetaan multilinear dan bentuk bilinear; merepresentasikan bentuk dengan matriks; menggunakan sifat universal produk tensor; menghitung rank dan dimensi tensor; membedakan konstruksi tensor, eksterior, dan simetris; serta menerapkan perubahan basis pada komponen tensor.
-
-**Pola evaluasi:** Nilai definisi multilinear, matriks bentuk dan kongruensinya, pembuktian sifat universal pada contoh konkret, perhitungan dimensi dan basis tensor, transformasi komponen, serta audit kesalahan indeks.
+## Aljabar Multilinear dan Tensor: Pemetaan Banyak Argumen
 
 <details>
 <summary><strong>Bab 1: Pemetaan bilinear dan multilinear</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan pemetaan yang linear di setiap argumen secara terpisah, dan membedakannya dari pemetaan linear biasa.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu pemetaan bilinear atau multilinear dan menjelaskan mengapa linearitas diuji per argumen.
-
-**Batas bab:** Bab ini hanya membahas pemetaan dari ruang vektor atas medan F. Pemetaan bilinear pada ruang berdimensi hingga dengan matriks dibahas pada Bab 3 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pemetaan linear di setiap argumen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan pemetaan bilinear sebagai pemetaan yang linear di setiap dua argumen ketika argumen lain dijaga tetap.
@@ -24993,6 +26107,8 @@
 <details>
 <summary><strong>B. Pemetaan multilinear dengan banyak argumen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperluas gagasan bilinear ke pemetaan dengan k argumen yang linear di setiap argumen secara terpisah.
 - **Cakupan:** Pemetaan k-linear, contoh determinan sebagai fungsi pada kolom matriks, dan contoh hasil kali tiga argumen.
@@ -25009,6 +26125,8 @@
 
 <details>
 <summary><strong>C. Syarat nol dan sifat dasar pemetaan multilinear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan sifat dasar pemetaan bilinear, seperti nilai nol bila salah satu argumen nol, dan kelinearan pada kombinasi linear.
@@ -25027,6 +26145,8 @@
 <details>
 <summary><strong>D. Pemetaan dari ruang tensor dan hubungan dengan bentuk</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa pemetaan bilinear dapat dipandang sebagai pemetaan linear dari ruang tensor, sebagai persiapan untuk Bab 6 buku ini.
 - **Cakupan:** Hubungan antara bilinear dan linear pada produk tensor, serta contoh pemetaan bilinear yang sama dengan satu pemetaan linear.
@@ -25043,6 +26163,8 @@
 
 <details>
 <summary><strong>E. Contoh pemetaan multilinear pada ruang kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa beberapa contoh pemetaan multilinear pada ruang kecil, agar pembaca terbiasa dengan langkah pemeriksaan sebelum teori lanjut.
@@ -25063,14 +26185,12 @@
 <details>
 <summary><strong>Bab 2: Contoh bentuk bilinear pada ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini menyajikan bentuk bilinear pada ruang vektor berdimensi kecil, lalu menguji sifat simetri dan nondegenerasi pada contoh konkret.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat mengenali bentuk bilinear simetris, alternan, dan nondegenerat dari rumus atau matriksnya.
-
-**Batas bab:** Bab ini membatasi contoh pada R² dan R³. Matriks umum dan perubahan basis dibahas pada Bab 3 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk bilinear pada R²</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyajikan bentuk bilinear pada R² melalui rumus koordinat, lalu memeriksa bahwa rumus itu linear di setiap argumen.
@@ -25089,6 +26209,8 @@
 <details>
 <summary><strong>B. Bentuk bilinear simetris</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan bentuk bilinear simetris sebagai bentuk dengan f(x, y) = f(y, x) untuk setiap x dan y.
 - **Cakupan:** Syarat simetri, contoh hasil kali titik pada R³, dan pemeriksaan bentuk simetris dari matriksnya.
@@ -25105,6 +26227,8 @@
 
 <details>
 <summary><strong>C. Bentuk bilinear alternan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan bentuk alternan sebagai bentuk yang bernilai nol pada pasangan sama, dan menurunkan sifat antisimetrinya.
@@ -25123,6 +26247,8 @@
 <details>
 <summary><strong>D. Bentuk nondegenerat dan radikal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan radikal bentuk bilinear dan menentukan kapan bentuk disebut nondegenerat.
 - **Cakupan:** Radikal {v : f(v, w) = 0 untuk setiap w}, kriteria nondegenerat, dan contoh pada R² dengan matriks singular.
@@ -25139,6 +26265,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada bentuk bilinear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat bentuk bilinear diperiksa hanya dari rumusnya, tanpa menguji linearitas dan sifat simetri.
@@ -25159,14 +26287,12 @@
 <details>
 <summary><strong>Bab 3: Matriks bentuk bilinear dan perubahan basis</strong></summary>
 
-**Fokus bab:** Bab ini menyatakan bentuk bilinear dalam matriks terhadap basis, lalu menunjukkan bagaimana matriks itu berubah ketika basis diganti.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menulis matriks bentuk bilinear dari rumus, menghitung matriks baru setelah perubahan basis, dan memeriksa invariansi rank.
-
-**Batas bab:** Bab ini membahas ruang berdimensi hingga dengan basis terurut. Kongruensi bentuk dalam kasus medan khusus dibahas pada bab lanjut.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks bentuk terhadap basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan matriks A dengan entri aij = f(ei, ej) terhadap basis tertentu, lalu menyatakan f(x, y) = xᵀ A y.
@@ -25185,6 +26311,8 @@
 <details>
 <summary><strong>B. Perubahan basis dan kongruensi matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan rumus matriks baru A′ = PᵀAP ketika basis diganti dengan matriks transisi P.
 - **Cakupan:** Matriks transisi P, rumus kongruensi A′ = PᵀAP, dan contoh dengan basis baru pada R².
@@ -25201,6 +26329,8 @@
 
 <details>
 <summary><strong>C. Rank bentuk bilinear sebagai invarian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa rank matriks bentuk bilinear tidak berubah ketika basis diganti, sehingga rank adalah invarian bentuk.
@@ -25219,6 +26349,8 @@
 <details>
 <summary><strong>D. Matriks bentuk pada ruang dengan basis baku</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyajikan matriks bentuk untuk basis baku di R^n, sebagai kasus paling sering dipakai dalam perhitungan.
 - **Cakupan:** Basis baku e1 sampai en, entri aij = f(ei, ej), dan contoh hasil kali titik dan bentuk bukan simetris.
@@ -25235,6 +26367,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada matriks bentuk</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan indeks dan urutan basis saat matriks bentuk dihitung atau dipakai dalam kongruensi.
@@ -25255,14 +26389,12 @@
 <details>
 <summary><strong>Bab 4: Bentuk kuadratik dan polarisasi</strong></summary>
 
-**Fokus bab:** Bab ini mengaitkan bentuk kuadratik q(x) = f(x, x) dengan bentuk bilinear simetris, dan menunjukkan bagaimana bentuk bilinear dipulihkan dari q.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung bentuk kuadratik dari matriks, memulihkan bentuk bilinear simetris dengan identitas polarisasi, dan menjelaskan syarat karakteristik medan.
-
-**Batas bab:** Bab ini mengasumsikan karakteristik medan bukan 2 saat memakai identitas polarisasi. Kasus karakteristik 2 hanya disebut sebagai peringatan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk kuadratik dari bentuk bilinear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan bentuk kuadratik q(x) = f(x, x) dari bentuk bilinear f, dan menunjukkan bahwa q(cx) = c² q(x).
@@ -25281,6 +26413,8 @@
 <details>
 <summary><strong>B. Identitas polarisasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan identitas polarisasi yang memulihkan bentuk bilinear simetris dari bentuk kuadratiknya.
 - **Cakupan:** Rumus f(x, y) = (q(x + y) − q(x) − q(y)) / 2, pembuktiannya, dan contoh pada R².
@@ -25297,6 +26431,8 @@
 
 <details>
 <summary><strong>C. Bentuk kuadratik dari matriks simetris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan bentuk kuadratik dengan matriks simetris A sebagai q(x) = xᵀ A x, dan menurunkan entri-entrinya.
@@ -25315,6 +26451,8 @@
 <details>
 <summary><strong>D. Bentuk kuadratik definit dan semidefinit</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengklasifikasikan bentuk kuadratik sebagai positif definit, negatif definit, atau tak definit menurut tanda nilainya.
 - **Cakupan:** Syarat positif definit q(x) > 0 untuk x ≠ 0, syarat negatif definit, dan contoh bentuk tak definit pada R².
@@ -25331,6 +26469,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada bentuk kuadratik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat bentuk kuadratik dihitung dari matriks tak simetris atau saat koefisien suku silang dibaca salah.
@@ -25351,14 +26491,12 @@
 <details>
 <summary><strong>Bab 5: Produk tensor ruang vektor</strong></summary>
 
-**Fokus bab:** Bab ini membangun produk tensor V ⊗ W sebagai ruang vektor yang memuat hasil kali v ⊗ w, dengan pembagian ruang bilinear menjadi pemetaan linear.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membangun produk tensor dengan basis dan menjelaskan mengapa v ⊗ w bersifat bilinear.
-
-**Batas bab:** Bab ini membahas produk tensor dua ruang vektor. Sifat universal dibahas pada Bab 6 buku ini, dan produk lebih dari dua ruang diperkenalkan pada Bab 8 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Konstruksi produk tensor melalui basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan V ⊗ W sebagai ruang vektor dengan basis {ei ⊗ fj}, untuk basis {ei} pada V dan {fj} pada W.
@@ -25377,6 +26515,8 @@
 <details>
 <summary><strong>B. Hasil kali sederhana v ⊗ w</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan v ⊗ w sebagai elemen V ⊗ W dan menunjukkan bahwa pemetaan (v, w) ↦ v ⊗ w bilinear.
 - **Cakupan:** Definisi simple tensor v ⊗ w, linearitas pada setiap argumen, dan contoh v = e1 + e2, w = f1.
@@ -25393,6 +26533,8 @@
 
 <details>
 <summary><strong>C. Ruang tensor sebagai ruang vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa V ⊗ W memiliki struktur ruang vektor, dengan penjumlahan dan perkalian skalar dari basis.
@@ -25411,6 +26553,8 @@
 <details>
 <summary><strong>D. Produk tensor dan matriks koefisien</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghubungkan tensor di V ⊗ W dengan matriks koefisien terhadap basis, sebagai cara praktis menghitung tensor.
 - **Cakupan:** Matriks T = [tij], hubungan antara tensor dan matriks, serta contoh pada R² ⊗ R².
@@ -25427,6 +26571,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada produk tensor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan yang sering terjadi saat produk tensor dihitung, seperti menyamakannya dengan produk langsung atau dengan hasil kali skalar.
@@ -25447,14 +26593,12 @@
 <details>
 <summary><strong>Bab 6: Sifat universal produk tensor</strong></summary>
 
-**Fokus bab:** Bab ini menyatakan produk tensor lewat sifat universalnya: setiap pemetaan bilinear dari V × W melewati satu pemetaan linear tunggal dari V ⊗ W.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan keberadaan dan ketunggalan pemetaan linear yang diinduksi oleh pemetaan bilinear, serta menjelaskan mengapa sifat itu menentukan produk tensor.
-
-**Batas bab:** Bab ini membahas ruang berdimensi hingga untuk pembuktian dengan basis. Sifat universal dalam kategori umum tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan sifat universal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan sifat universal produk tensor: untuk setiap bilinear b: V × W → U terdapat tepat satu linear T: V ⊗ W → U dengan T(v ⊗ w) = b(v, w).
@@ -25473,6 +26617,8 @@
 <details>
 <summary><strong>B. Pembuktian keberadaan melalui basis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membangun T pada basis {ei ⊗ fj}, dengan mendefinisikan T(ei ⊗ fj) = b(ei, fj), lalu memperluasnya secara linear.
 - **Cakupan:** Definisi T pada basis, perluasan linear ke seluruh V ⊗ W, dan pemeriksaan bahwa T(v ⊗ w) = b(v, w) untuk setiap v dan w.
@@ -25489,6 +26635,8 @@
 
 <details>
 <summary><strong>C. Ketunggalan pemetaan linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa jika dua pemetaan linear T dan T′ memenuhi T(v ⊗ w) = T′(v ⊗ w) untuk semua v dan w, maka T = T′.
@@ -25507,6 +26655,8 @@
 <details>
 <summary><strong>D. Hom(V ⊗ W, U) dan bilinear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa pemetaan linear dari V ⊗ W ke U berkorespondensi satu-satu dengan pemetaan bilinear dari V × W ke U.
 - **Cakupan:** Korespondensi φ ↦ φ ∘ ⊗ dan inversnya, serta contoh pada R² dan R.
@@ -25523,6 +26673,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada sifat universal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat sifat universal dipakai tanpa memeriksa bilinearitas atau ketunggalan.
@@ -25543,14 +26695,12 @@
 <details>
 <summary><strong>Bab 7: Tensor sederhana dan jumlah tensor</strong></summary>
 
-**Fokus bab:** Bab ini membedakan tensor sederhana dari jumlah tensor, dan menjelaskan rank tensor sebagai jumlah minimum tensor sederhana yang diperlukan.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu tensor sederhana, menghitung rank tensor dua indeks dengan matriks, dan menjelaskan mengapa rank tensor dapat berbeda dari dimensi.
-
-**Batas bab:** Bab ini membahas rank tensor dua indeks dengan matriks. Rank tensor dengan tiga indeks atau lebih memerlukan konsep yang tidak dibahas pada buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kriteria tensor sederhana</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menentukan apakah suatu tensor t ∈ V ⊗ W sederhana, yaitu berbentuk v ⊗ w untuk suatu v dan w.
@@ -25569,6 +26719,8 @@
 <details>
 <summary><strong>B. Jumlah tensor dan rank tensor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan rank tensor sebagai jumlah minimum tensor sederhana yang diperlukan untuk menyusun tensor itu.
 - **Cakupan:** Definisi rank tensor, jumlah simple tensor, dan contoh tensor berrank dua.
@@ -25585,6 +26737,8 @@
 
 <details>
 <summary><strong>C. Rank tensor dan rank matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa rank tensor dua indeks sama dengan rank matriks koefisiennya.
@@ -25603,6 +26757,8 @@
 <details>
 <summary><strong>D. Contoh rank tensor pada R² dan R³</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung rank beberapa tensor pada R² ⊗ R² dan R² ⊗ R³, sebagai latihan menentukan rank.
 - **Cakupan:** Tensor identitas, tensor rank satu, dan tensor berrank dua pada R² ⊗ R³.
@@ -25619,6 +26775,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada tensor sederhana dan rank</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat tensor sederhana dan rank tensor dicampur dengan dimensi atau dengan jumlah koefisien nol.
@@ -25639,14 +26797,12 @@
 <details>
 <summary><strong>Bab 8: Basis tensor dan dimensi produk tensor</strong></summary>
 
-**Fokus bab:** Bab ini menurunkan basis dan dimensi produk tensor lebih dari dua ruang, serta mengaitkannya dengan ruang matriks sebagai contoh produk tensor.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan basis dan dimensi V ⊗ W ⊗ U serta V^{⊗k}, dan mengenali ruang matriks sebagai produk tensor.
-
-**Batas bab:** Bab ini membahas produk tensor berhingga dengan ruang berdimensi hingga. Produk tensor tak hingga tidak dibahas dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Basis produk tensor dua ruang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan kembali basis {ei ⊗ fj} sebagai basis V ⊗ W, dan menurunkan dimensinya dari hasil kali dimensi.
@@ -25665,6 +26821,8 @@
 <details>
 <summary><strong>B. Produk tiga ruang vektor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperluas produk tensor ke tiga ruang V ⊗ W ⊗ U dengan basis ei ⊗ fj ⊗ gk.
 - **Cakupan:** Basis produk tiga ruang, dimensinya sebagai hasil kali tiga dimensi, dan contoh untuk R² ⊗ R² ⊗ R³.
@@ -25681,6 +26839,8 @@
 
 <details>
 <summary><strong>C. Pangkat tensor V^{⊗k}</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan V^{⊗k} sebagai produk tensor k salinan V, dan menyatakan dimensinya sebagai n^k.
@@ -25699,6 +26859,8 @@
 <details>
 <summary><strong>D. Ruang matriks sebagai produk tensor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa ruang matriks M_{m×n}(F) isomorfik dengan F^m ⊗ F^n, sebagai contoh konkret dimensi produk tensor.
 - **Cakupan:** Pemetaan e_i ⊗ f_j ↦ matriks satuan E_ij, dimensi mn, dan contoh untuk M_{2×3}(F).
@@ -25715,6 +26877,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada dimensi produk tensor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan dimensi saat produk tensor tiga ruang atau pangkat tensor dihitung.
@@ -25735,14 +26899,12 @@
 <details>
 <summary><strong>Bab 9: Transformasi linear yang diinduksi tensor</strong></summary>
 
-**Fokus bab:** Bab ini menunjukkan bagaimana dua transformasi linear pada V dan W menginduksi transformasi linear pada V ⊗ W, dengan matriks Kronecker sebagai representasinya.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung transformasi S ⊗ T pada simple tensor dan matriks, memeriksa sifat komposisi, dan menghitung jejaknya.
-
-**Batas bab:** Bab ini membatasi pembahasan pada transformasi linear antara ruang berdimensi hingga. Determinan transformasi terinduksi hanya disebut sebagai hasil dasar.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi transformasi terinduksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan S ⊗ T: V ⊗ W → V′ ⊗ W′ sebagai pemetaan linear dengan (S ⊗ T)(v ⊗ w) = Sv ⊗ Tw.
@@ -25761,6 +26923,8 @@
 <details>
 <summary><strong>B. Matriks Kronecker sebagai representasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan S ⊗ T dalam matriks Kronecker, dengan blok-blok hasil kali entri S dan matriks T.
 - **Cakupan:** Definisi matriks Kronecker A ⊗ B, pembentukan blok, dan contoh untuk matriks 2 × 2.
@@ -25777,6 +26941,8 @@
 
 <details>
 <summary><strong>C. Komposisi dan sifat campuran</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menurunkan sifat campuran (S ⊗ T)(S′ ⊗ T′) = (S S′) ⊗ (T T′) untuk transformasi yang dapat dikomposisikan.
@@ -25795,6 +26961,8 @@
 <details>
 <summary><strong>D. Jejak transformasi terinduksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan jejak tr(S ⊗ T) = tr(S) tr(T) untuk S ∈ End(V) dan T ∈ End(W), dengan memakai basis produk dan jumlah diagonal.
 - **Cakupan:** Definisi jejak, pembuktian dari basis, dan contoh pada matriks diagonal.
@@ -25811,6 +26979,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada transformasi terinduksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat transformasi terinduksi dihitung dari matriks biasa, bukan dari matriks Kronecker.
@@ -25831,14 +27001,12 @@
 <details>
 <summary><strong>Bab 10: Kontraksi tensor dan evaluasi dual</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan kontraksi, yaitu pemetaan yang memasangkan vektor dan kovektor dalam produk tensor, dan menunjukkan bahwa jejak matriks adalah contoh kontraksi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung kontraksi pada tensor sederhana dan berindeks dua, serta menjelaskan hubungannya dengan jejak.
-
-**Batas bab:** Bab ini membahas kontraksi pada ruang berdimensi hingga. Kontraksi pada tensor dengan lebih dari dua indeks hanya disebut sebagai perluasan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Evaluasi dual sebagai kontraksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan evaluasi dual C: V* ⊗ V → F dengan C(φ ⊗ v) = φ(v), dan menunjukkan bahwa C linear.
@@ -25857,6 +27025,8 @@
 <details>
 <summary><strong>B. Kontraksi pada tensor berindeks dua</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyatakan kontraksi pada tensor di V* ⊗ V sebagai jumlah entri diagonal koefisien terhadap basis dan dual.
 - **Cakupan:** Rumus C(t) = Σ tii untuk t = Σ tij (e^i ⊗ e_j), dengan e^i basis dual.
@@ -25873,6 +27043,8 @@
 
 <details>
 <summary><strong>C. Jejak matriks sebagai kontraksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa jejak matriks transformasi linear sama dengan kontraksi pada V* ⊗ V.
@@ -25891,6 +27063,8 @@
 <details>
 <summary><strong>D. Contoh kontraksi pada tensor identitas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung kontraksi tensor identitas pada V* ⊗ V, yang menghasilkan dimensi ruang sebagai nilai skalar.
 - **Cakupan:** Tensor identitas Σ e^i ⊗ e_i, kontraksinya, dan contoh pada R³.
@@ -25907,6 +27081,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada kontraksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat kontraksi dihitung dengan urutan argumen yang terbalik atau dengan indeks yang salah.
@@ -25927,14 +27103,12 @@
 <details>
 <summary><strong>Bab 11: Ruang dual dan tensor kovarian-kontravarian</strong></summary>
 
-**Fokus bab:** Bab ini mendalami ruang dual dan basis dual yang dipakai sebagai definisi kerja di Bab 10, membuktikan statusnya sebagai basis, lalu menunjukkan bahwa komponen vektor dan kovektor berubah dengan cara berbeda saat basis diganti.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung basis dual, menentukan komponen kontravarian dan kovarian, serta menurunkan rumus transformasinya.
-
-**Batas bab:** Bab ini membahas ruang vektor berdimensi hingga. Tensor pada manifold dan koordinat lengkung berada di luar cakupan buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ruang dual dan fungsional linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan ruang dual V* sebagai himpunan semua fungsional linear pada ruang vektor V atas medan F.
@@ -25953,6 +27127,8 @@
 <details>
 <summary><strong>B. Basis dual</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun basis dual {e^1 sampai e^n} dari basis {e_1 sampai e_n} sehingga e^i(e_j) = δij.
 - **Cakupan:** Definisi basis dual, pembuktian bahwa ia basis V*, dan contoh pada R².
@@ -25969,6 +27145,8 @@
 
 <details>
 <summary><strong>C. Komponen kontravarian dan kovarian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membedakan komponen vektor kontravarian dari komponen kovektor kovarian terhadap basis yang sama.
@@ -25987,6 +27165,8 @@
 <details>
 <summary><strong>D. Perubahan basis dan transformasi komponen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan rumus transformasi komponen vektor dan kovektor saat basis berubah dengan matriks P.
 - **Cakupan:** Transformasi x′ = P⁻¹ x untuk vektor dan a′ = Pᵀ a untuk kovektor, dengan contoh pada R².
@@ -26003,6 +27183,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada indeks dan dual</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat indeks atas dan bawah tertukar, atau saat basis dual dihitung dari basis yang salah.
@@ -26023,14 +27205,12 @@
 <details>
 <summary><strong>Bab 12: Aljabar eksterior, produk wedge, dan bentuk alternan</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan bentuk alternan dan produk wedge, lalu menunjukkan bahwa aljabar eksterior dua vektor berhubungan langsung dengan determinan.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung produk wedge dua vektor dalam R², memeriksa sifat antisimetri, dan menghubungkan produk wedge dengan determinan.
-
-**Batas bab:** Bab ini membatasi pembahasan pada aljabar eksterior ruang berdimensi hingga atas bilangan real atau kompleks. Bentuk diferensial dan integrasi di luar cakupan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk alternan pada ruang vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan bentuk alternan sebagai pemetaan multilinear yang bernilai nol bila dua argumennya sama.
@@ -26049,6 +27229,8 @@
 <details>
 <summary><strong>B. Produk wedge dua vektor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan produk wedge v ∧ w sebagai elemen ruang Λ²V yang bersifat antisimetris dan bilinear.
 - **Cakupan:** Definisi v ∧ w, sifat v ∧ v = 0, dan rumus koordinat pada R² dan R³.
@@ -26065,6 +27247,8 @@
 
 <details>
 <summary><strong>C. Produk wedge dan determinan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa koefisien produk wedge dua vektor di R² adalah determinan matriks yang tersusun dari keduanya.
@@ -26083,6 +27267,8 @@
 <details>
 <summary><strong>D. Basis dan dimensi aljabar eksterior</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan basis Λ^k V dari pasangan indeks terurut, dan menurunkan dimensinya sebagai koefisien binomial.
 - **Cakupan:** Basis e_i1 ∧ e_i2 ∧ e_i3 dan seterusnya untuk i1 < i2 < i3, dimensi C(n, k), dan contoh untuk R³.
@@ -26099,6 +27285,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada produk wedge</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan tanda dan kesalahan elemen nol saat produk wedge dihitung.
@@ -26119,14 +27307,12 @@
 <details>
 <summary><strong>Bab 13: Aljabar simetris, pangkat simetris, dan polinomial homogen</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan tensor simetris dan pangkat simetris, lalu menunjukkan hubungannya dengan polinomial homogen.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan basis dan dimensi pangkat simetris dua ruang kecil, serta menghubungkannya dengan polinomial homogen berderajat tertentu.
-
-**Batas bab:** Bab ini membatasi pembahasan pada karakteristik nol, yaitu medan bilangan real atau kompleks. Aljabar simetris atas gelanggang umum tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Tensor simetris dan antisimetris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan tensor simetris sebagai tensor yang tidak berubah bila dua indeksnya ditukar, dan tensor antisimetris yang berubah tanda.
@@ -26145,6 +27331,8 @@
 <details>
 <summary><strong>B. Pangkat simetris S^k V</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan pangkat simetris S^k V sebagai ruang tensor simetris berderajat k dengan perbandingan terhadap V^{⊗k}.
 - **Cakupan:** Definisi S^k V sebagai subruang simetris, dan contoh untuk k = 2 pada R².
@@ -26161,6 +27349,8 @@
 
 <details>
 <summary><strong>C. Polinomial homogen sebagai ruang simetris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa polinomial homogen berderajat k dalam n variabel dapat dipandang sebagai bagian dari ruang simetris.
@@ -26179,6 +27369,8 @@
 <details>
 <summary><strong>D. Dimensi ruang simetris</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan dimensi S^k(F^n) sebagai banyaknya monomial berderajat k dalam n variabel.
 - **Cakupan:** Rumus dimensi C(n + k − 1, k), dan contoh untuk n = 2, k = 2 serta n = 3, k = 2.
@@ -26195,6 +27387,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada simetris dan eksterior</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat ruang simetris dan ruang eksterior dicampur, terutama pada tanda dan dimensi.
@@ -26215,14 +27409,12 @@
 <details>
 <summary><strong>Bab 14: Koordinat tensor, perubahan basis, dan aplikasi bentuk bilinear</strong></summary>
 
-**Fokus bab:** Bab ini menurunkan rumus transformasi komponen tensor dua indeks ketika basis diganti, lalu menerapkannya pada bentuk bilinear dan matriks linear.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung komponen tensor dua indeks setelah perubahan basis, membedakan transformasi kovarian, kontravarian, dan campuran, serta menerapkannya pada contoh konkret.
-
-**Batas bab:** Bab ini membatasi pembahasan pada transformasi antara dua basis ruang berdimensi hingga. Transformasi tensor pada koordinat lengkung di luar cakupan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Komponen tensor terhadap basis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan komponen tensor dua indeks terhadap basis, sebagai koefisien pada kombinasi basis produk.
@@ -26241,6 +27433,8 @@
 <details>
 <summary><strong>B. Transformasi tensor kontravarian dua indeks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan rumus transformasi komponen tensor kontravarian dua indeks, yaitu T′ = P⁻¹ T (P⁻¹)ᵀ.
 - **Cakupan:** Hubungan basis lama e dan basis baru f, rumus transformasi komponen, dan contoh pada R².
@@ -26257,6 +27451,8 @@
 
 <details>
 <summary><strong>C. Transformasi bentuk bilinear sebagai tensor kovarian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa matriks bentuk bilinear A berubah menurut A′ = PᵀAP, sebagai kasus tensor kovarian dua indeks.
@@ -26275,6 +27471,8 @@
 <details>
 <summary><strong>D. Transformasi campuran dan matriks linear</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan transformasi tensor campuran V* ⊗ V, yang berkorespondensi dengan matriks transformasi linear.
 - **Cakupan:** Rumus M′ = P⁻¹ M P untuk matriks transformasi linear M, dan contoh dengan M = diag(2, 3).
@@ -26291,6 +27489,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada transformasi komponen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat komponen tensor ditransformasi dengan rumus yang salah atau dengan arah basis yang terbalik.
@@ -26311,14 +27511,12 @@
 <details>
 <summary><strong>Bab 15: Contoh pembuktian sifat universal dan kesalahan indeks</strong></summary>
 
-**Fokus bab:** Bab ini menyusun contoh pembuktian lengkap dari sifat universal dan dimensi produk tensor, lalu mengaudit kesalahan indeks yang paling sering muncul.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menulis pembuktian sifat universal pada contoh konkret, menghitung dimensi dan basis tensor dengan benar, dan mengenali kesalahan indeks dalam perhitungan.
-
-**Batas bab:** Bab ini hanya memuat contoh berdimensi kecil dan audit berbasis perhitungan. Pembuktian umum untuk dimensi tak hingga tidak dibahas di sini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pembuktian sifat universal pada contoh konkret</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membuktikan sifat universal produk tensor untuk pemetaan bilinear konkret pada R² × R², sebagai contoh lengkap.
@@ -26337,6 +27535,8 @@
 <details>
 <summary><strong>B. Pembuktian dimensi dan basis tensor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan bahwa R² ⊗ R³ berdimensi 6 dan menyusun basisnya dari hasil kali basis masing-masing ruang.
 - **Cakupan:** Basis {e_i ⊗ f_j} untuk i = 1, 2 dan j = 1, 2, 3, serta pembuktian kebebasan linearnya.
@@ -26353,6 +27553,8 @@
 
 <details>
 <summary><strong>C. Perhitungan tensor dan kontraksi konkret</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghitung tensor konkret dan kontraksinya pada R², sebagai latihan menggabungkan konsep dasar.
@@ -26371,6 +27573,8 @@
 <details>
 <summary><strong>D. Audit kesalahan indeks pada tensor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengaudit kesalahan indeks yang paling sering muncul pada perhitungan tensor, transformasi, dan kontraksi.
 - **Cakupan:** Kesalahan indeks atas dan bawah, urutan P dan Pᵀ, dan pemasangan indeks yang tidak sejenis.
@@ -26388,6 +27592,8 @@
 <details>
 <summary><strong>E. Ringkasan audit dan batas penerapan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Merangkum hasil audit dan menyatakan batas penerapan konsep tensor untuk pembaca buku ini.
 - **Cakupan:** Daftar pemeriksaan ringkas: bilinearitas, sifat universal, dimensi, transformasi, dan kontraksi.
@@ -26404,44 +27610,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 19: Aljabar Lie: Kurung, Subaljabar, dan Representasi</strong></summary>
-
-**Fokus:** Aljabar Lie: kurung Lie sebagai operasi bilinear dan antisimetris, identitas Jacobi, subaljabar, ideal, homomorfisme, representasi, dan adjoint, dengan matriks sebagai contoh utama.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kesembilan belas cabang Aljabar, sesudah Buku 18. Buku 18 bukan prasyarat formal, sehingga buku ini dapat dibaca setelah Buku 06 dan Buku 07. Buku 06 Bab 3, Buku 07 Bab 13 dan Bab 15, Buku 11 Bab 10, dan Buku 12 Bab 10 dirujuk sebagai pembanding struktur.
-
-**Prasyarat:** Buku 06 untuk perkalian matriks, matriks identitas, transpos, dan determinan; Buku 07 untuk ruang vektor, subruang, basis, transformasi linear, dan representasi matriks.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (kurung Lie, identitas Jacobi, contoh matriks, subaljabar, ideal, turunan dan pusat, homomorfisme, representasi, dan representasi adjoint). Pengayaan: Bab 11 sampai Bab 15 (nilpoten dan solvabel, komutator dan deret turunan, aljabar klasik, eksponensial matriks, dan sintesis).
-
-**Tujuan buku:** Membangun pemahaman aljabar Lie dari kurung matriks: memeriksa syarat kurung, menghitung subaljabar, ideal, dan representasi, serta membedakan homomorfisme dari pemetaan yang hanya linear.
-
-**Cakupan:** Komutator matriks, kurung Lie, identitas Jacobi, contoh gl(n), sl(n), dan so(n), subaljabar dan kriteria penutupan, ideal dan aljabar hasil bagi, turunan dan pusat, homomorfisme dan isomorfisme, representasi dan adjoint, nilpoten dan solvabel, aljabar klasik, serta eksponensial matriks sebagai jembatan.
-
-**Batas cakupan:** Pembahasan dibatasi pada aljabar Lie berdimensi hingga atas bilangan real atau kompleks. Grup Lie, geometri diferensial, klasifikasi lengkap aljabar sederhana, dan teori representasi lanjutan berada di luar cakupan. Kekonvergenan deret eksponensial tidak dibahas.
-
-**Hasil belajar:** Memeriksa syarat kurung Lie; memverifikasi identitas Jacobi pada contoh matriks; menghitung subaljabar, ideal, pusat, dan turunan; memeriksa homomorfisme dan representasi; menghitung matriks adjoint; menentukan sifat nilpoten atau solvabel pada aljabar kecil; dan menghitung eksponensial matriks nilpoten.
-
-**Pola evaluasi:** Pemeriksaan syarat kurung pada contoh, perhitungan tabel kurung basis, verifikasi identitas Jacobi, pemeriksaan penutupan subruang, perhitungan matriks adjoint, dan klasifikasi contoh kecil sebagai nilpoten, solvabel, atau keduanya.
+## Aljabar Lie: Kurung, Subaljabar, dan Representasi
 
 <details>
 <summary><strong>Bab 1: Motivasi aljabar Lie dari komutator matriks</strong></summary>
 
-**Fokus bab:** Bab ini menjelaskan mengapa komutator matriks menjadi pintu masuk ke aljabar Lie.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung komutator dua matriks dan menjelaskan sifat tak komutatifnya.
-
-**Batas bab:** Bab ini hanya membahas komutator pada matriks berukuran kecil dan belum memakai aksioma aljabar Lie.
+**Catatan:**
 
 <details>
 <summary><strong>A. Komutator dua matriks sebagai operasi biner</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan komutator [A, B] = AB − BA sebagai operasi biner pada himpunan matriks persegi berordo sama.
@@ -26460,6 +27641,8 @@
 <details>
 <summary><strong>B. Sifat tak komutatif dan antisimetri komutator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa komutator bersifat antisimetris dan bernilai nol pada pasangan yang sama.
 - **Cakupan:** Antisimetri [A, B] = −[B, A], nilai [A, A] = 0, dan kasus matriks yang komut.
@@ -26476,6 +27659,8 @@
 
 <details>
 <summary><strong>C. Ukuran ketidakkomutatifan matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa [A, B] mengukur seberapa jauh A dan B gagal saling komut.
@@ -26494,6 +27679,8 @@
 <details>
 <summary><strong>D. Contoh komutator matriks 2 × 2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Melatih perhitungan komutator pada matriks 2 × 2 dengan entri berbeda untuk melihat pola hasilnya.
 - **Cakupan:** Perhitungan langkah demi langkah, pemeriksaan jejak, dan hubungan hasil dengan matriks nol.
@@ -26510,6 +27697,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada komutator</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan yang paling sering muncul saat komutator dihitung untuk matriks yang tidak komut.
@@ -26530,14 +27719,12 @@
 <details>
 <summary><strong>Bab 2: Definisi kurung Lie dan antisimetrinya</strong></summary>
 
-**Fokus bab:** Bab ini merumuskan kurung Lie sebagai operasi bilinear dan antisimetris pada ruang vektor.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa bilinearitas dan antisimetri suatu kurung serta membedakannya dari perkalian biasa.
-
-**Batas bab:** Bab ini membahas kurung pada ruang vektor berdimensi hingga atas bilangan real atau kompleks.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi kurung Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan kurung Lie sebagai pemetaan dua argumen dari ruang vektor L ke L.
@@ -26556,6 +27743,8 @@
 <details>
 <summary><strong>B. Bilinearitas kurung Lie</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa kurung Lie linear di argumen pertama dan kedua secara terpisah.
 - **Cakupan:** Syarat linearitas kiri dan kanan, serta contoh pengujian pada kombinasi linear.
@@ -26572,6 +27761,8 @@
 
 <details>
 <summary><strong>C. Antisimetri dan kurung nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan antisimetri [x, y] = −[y, x] dan syarat [x, x] = 0 dalam definisi kurung Lie.
@@ -26590,6 +27781,8 @@
 <details>
 <summary><strong>D. Contoh kurung pada R³ dengan produk silang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa produk silang pada R³ adalah contoh kurung Lie yang bilinear dan antisimetris.
 - **Cakupan:** Definisi produk silang, basis baku, dan identitas e1 × e2 = e3 pada R³.
@@ -26606,6 +27799,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada definisi kurung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat sebuah operasi diklaim sebagai kurung Lie tanpa memeriksa semua syarat.
@@ -26626,14 +27821,12 @@
 <details>
 <summary><strong>Bab 3: Identitas Jacobi dan konsekuensinya</strong></summary>
 
-**Fokus bab:** Bab ini menurunkan identitas Jacobi sebagai syarat utama yang membuat aljabar Lie konsisten.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memverifikasi identitas Jacobi pada contoh konkret dan menjelaskan konsekuensinya untuk operator ad.
-
-**Batas bab:** Bab ini tidak membahas kohomologi aljabar Lie dan tidak menurunkan identitas Jacobi untuk struktur non-Lie.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan identitas Jacobi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyatakan identitas Jacobi sebagai syarat ketiga dalam definisi aljabar Lie.
@@ -26652,6 +27845,8 @@
 <details>
 <summary><strong>B. Verifikasi identitas Jacobi pada matriks</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan cara memverifikasi identitas Jacobi untuk kurung komutator pada matriks berordo kecil.
 - **Cakupan:** Perhitungan Jacobi pada matriks 2 × 2 dan pemeriksaan hasil nol melalui ekspansi.
@@ -26668,6 +27863,8 @@
 
 <details>
 <summary><strong>C. Operator ad dan identitas Jacobi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan operator ad_x yang memetakan y ke [x, y], dan bagaimana identitas Jacobi berbicara tentang ad.
@@ -26686,6 +27883,8 @@
 <details>
 <summary><strong>D. Contoh kegagalan Jacobi pada kurung salah</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa operasi yang tampak seperti kurung dapat gagal identitas Jacobi.
 - **Cakupan:** Contoh kurung [x, y] = x y pada bilangan real dan contoh kurung simetris yang gagal syarat.
@@ -26702,6 +27901,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada identitas Jacobi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan tanda, urutan suku, dan pengelompokan saat identitas Jacobi dipakai.
@@ -26722,14 +27923,12 @@
 <details>
 <summary><strong>Bab 4: Contoh aljabar Lie dari matriks</strong></summary>
 
-**Fokus bab:** Bab ini membangun contoh aljabar Lie dari ruang matriks yang tertutup terhadap komutator.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membuktikan bahwa ruang matriks tertentu membentuk aljabar Lie dengan kurung komutator.
-
-**Batas bab:** Bab ini membatasi contoh pada gl(n), sl(n), dan so(2) untuk n kecil.
+**Catatan:**
 
 <details>
 <summary><strong>A. gl(n) sebagai aljabar Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa gl(n) dengan komutator membentuk aljabar Lie.
@@ -26748,6 +27947,8 @@
 <details>
 <summary><strong>B. sl(2) dan matriks tak berjejak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan sl(2) sebagai subruang matriks 2 × 2 berjejak nol yang tertutup terhadap komutator.
 - **Cakupan:** Definisi sl(2), basis standar, dan pembuktian bahwa jejak komutator selalu nol.
@@ -26764,6 +27965,8 @@
 
 <details>
 <summary><strong>C. so(2) dan matriks skew-simetris</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa matriks skew-simetris 2 × 2 membentuk aljabar Lie yang tertutup terhadap komutator.
@@ -26782,6 +27985,8 @@
 <details>
 <summary><strong>D. Contoh basis sl(2)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun basis sl(2) dan menghitung kurung antar basis untuk memperlihatkan struktur aljabar.
 - **Cakupan:** Basis e, f, h dengan e = E12, f = E21, dan h = diag(1, −1), serta hasil kurungnya.
@@ -26798,6 +28003,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada contoh matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat ruang matriks dianggap aljabar Lie tanpa memeriksa tertutup dan jejak.
@@ -26818,14 +28025,12 @@
 <details>
 <summary><strong>Bab 5: Subaljabar Lie dan kriteria penutupan</strong></summary>
 
-**Fokus bab:** Bab ini memeriksa subruang yang tertutup terhadap kurung Lie sebagai subaljabar.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu subruang merupakan subaljabar Lie dengan menguji penutupan pada basis.
-
-**Batas bab:** Bab ini membahas subaljabar pada ruang berdimensi hingga, dengan contoh matriks berordo kecil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi subaljabar Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan subaljabar Lie sebagai subruang yang tertutup terhadap kurung dari aljabar induknya.
@@ -26844,6 +28049,8 @@
 <details>
 <summary><strong>B. Kriteria penutupan kurung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa penutupan kurung cukup diuji pada basis subruang, bukan pada semua elemen.
 - **Cakupan:** Kriteria bilinearitas, pengujian pada basis, dan konsekuensi untuk dimensi.
@@ -26860,6 +28067,8 @@
 
 <details>
 <summary><strong>C. Subaljabar dari matriks diagonal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa matriks diagonal membentuk subaljabar abelian dari gl(n).
@@ -26878,6 +28087,8 @@
 <details>
 <summary><strong>D. Subaljabar segitiga atas</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa matriks segitiga atas membentuk subaljabar dari gl(n) yang tidak abelian.
 - **Cakupan:** Definisi b(n) sebagai matriks segitiga atas, dan pembuktian penutupan melalui entri diagonal.
@@ -26894,6 +28105,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada subaljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat subruang diklaim sebagai subaljabar tanpa memeriksa penutupan kurung.
@@ -26914,14 +28127,12 @@
 <details>
 <summary><strong>Bab 6: Ideal Lie dan aljabar hasil bagi</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan ideal Lie sebagai subruang yang menyerap kurung dengan semua elemen aljabar.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa apakah suatu subruang adalah ideal dan membentuk aljabar hasil bagi.
-
-**Batas bab:** Bab ini hanya membahas ideal pada aljabar berdimensi hingga dan hasil bagi yang didefinisikan secara langsung.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi ideal Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan ideal Lie sebagai subruang yang menyerap kurung dengan setiap elemen aljabar induk.
@@ -26940,6 +28151,8 @@
 <details>
 <summary><strong>B. Ideal sebagai kernel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa kernel homomorfisme aljabar Lie selalu merupakan ideal.
 - **Cakupan:** Definisi kernel sebagai himpunan elemen yang dipetakan ke nol, serta pembuktian bahwa ia ideal.
@@ -26956,6 +28169,8 @@
 
 <details>
 <summary><strong>C. Aljabar hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan konstruksi aljabar hasil bagi g/i untuk ideal i dalam g.
@@ -26974,6 +28189,8 @@
 <details>
 <summary><strong>D. Ideal maksimal dan sederhana</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan ideal maksimal dan aljabar sederhana, dua konsep untuk membedakan aljabar Lie yang tidak dapat diuraikan lebih lanjut.
 - **Cakupan:** Definisi ideal sejati, ideal maksimal, dan aljabar Lie sederhana yang nonabelian.
@@ -26990,6 +28207,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat ideal diklaim tanpa memeriksa seluruh elemen aljabar induk.
@@ -27010,14 +28229,12 @@
 <details>
 <summary><strong>Bab 7: Aljabar Lie turunan dan pusat</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan aljabar turunan dan pusat sebagai ukuran ketidakabelan dan elemen yang komut dengan semua.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung aljabar turunan dan pusat untuk contoh matriks berordo kecil.
-
-**Batas bab:** Bab ini membatasi perhitungan pada aljabar matriks berdimensi kecil dan belum memakai klasifikasi umum.
+**Catatan:**
 
 <details>
 <summary><strong>A. Aljabar turunan [g, g]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan aljabar turunan [g, g] sebagai subruang yang dibangkitkan oleh semua kurung.
@@ -27036,6 +28253,8 @@
 <details>
 <summary><strong>B. Aljabar Lie abelian dan nilpoten singkat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan aljabar abelian sebagai aljabar dengan semua kurung nol.
 - **Cakupan:** Definisi aljabar abelian, contoh pada diagonal matriks, dan hubungannya dengan [g, g] = 0.
@@ -27052,6 +28271,8 @@
 
 <details>
 <summary><strong>C. Pusat aljabar Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan pusat z(g) sebagai himpunan elemen yang komut dengan semua elemen aljabar.
@@ -27070,6 +28291,8 @@
 <details>
 <summary><strong>D. Pusat dan kurung nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan hubungan pusat dengan kurung nol dan dengan dimensi aljabar.
 - **Cakupan:** Pusat sebagai himpunan kurung nol dan contoh bila pusat sama dengan seluruh aljabar.
@@ -27086,6 +28309,8 @@
 
 <details>
 <summary><strong>E. Contoh pusat pada aljabar matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan perhitungan pusat untuk aljabar matriks sederhana dengan skalar sebagai kandidat.
@@ -27106,14 +28331,12 @@
 <details>
 <summary><strong>Bab 8: Homomorfisme dan isomorfisme aljabar Lie</strong></summary>
 
-**Fokus bab:** Bab ini membahas pemetaan antar aljabar Lie yang menjaga kurung.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa homomorfisme dan isomorfisme aljabar Lie pada contoh matriks.
-
-**Batas bab:** Bab ini membahas homomorfisme antar aljabar berdimensi hingga dan tidak membahas kategori aljabar Lie.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi homomorfisme aljabar Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan homomorfisme aljabar Lie sebagai pemetaan linear yang menjaga kurung.
@@ -27132,6 +28355,8 @@
 <details>
 <summary><strong>B. Isomorfisme aljabar Lie</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan isomorfisme sebagai homomorfisme bijektif yang inversnya juga homomorfisme.
 - **Cakupan:** Definisi isomorfisme, pembuktian invers homomorfisme, dan contoh dua basis yang berbeda.
@@ -27148,6 +28373,8 @@
 
 <details>
 <summary><strong>C. Injektivitas dan kernel homomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa homomorfisme injektif bila dan hanya bila kernelnya nol.
@@ -27166,6 +28393,8 @@
 <details>
 <summary><strong>D. Citra homomorfisme sebagai subaljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa citra homomorfisme adalah subaljabar dari aljabar target.
 - **Cakupan:** Definisi citra, pembuktian penutupan, dan contoh citra pada matriks.
@@ -27182,6 +28411,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada homomorfisme</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat pemetaan dinyatakan homomorfisme tanpa uji penjagaan kurung.
@@ -27202,14 +28433,12 @@
 <details>
 <summary><strong>Bab 9: Representasi sebagai homomorfisme ke endomorfisme</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan representasi aljabar Lie sebagai homomorfisme ke aljabar endomorfisme ruang vektor.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menulis representasi sebagai matriks dan memeriksa syaratnya.
-
-**Batas bab:** Bab ini membahas representasi berdimensi hingga pada medan bilangan real atau kompleks.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi representasi aljabar Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan representasi sebagai homomorfisme dari aljabar Lie ke aljabar endomorfisme ruang vektor.
@@ -27228,6 +28457,8 @@
 <details>
 <summary><strong>B. Representasi matriks dan perubahan basis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bagaimana representasi dinyatakan sebagai matriks pada basis tertentu dan bagaimana matriksnya berubah.
 - **Cakupan:** Matriks representasi, perubahan basis P, dan hubungan ρ'(x) = P⁻¹ρ(x)P.
@@ -27244,6 +28475,8 @@
 
 <details>
 <summary><strong>C. Representasi sebagai aksi pada ruang vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan representasi sebagai aksi aljabar Lie pada ruang vektor V.
@@ -27262,6 +28495,8 @@
 <details>
 <summary><strong>D. Representasi trivial dan representasi adjoint singkat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan representasi trivial dan memberi pengantar representasi adjoint yang dibahas lebih rinci nanti.
 - **Cakupan:** Representasi trivial ρ(x) = 0, dan representasi adjoint ad: g → gl(g) sebagai contoh penting.
@@ -27278,6 +28513,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada representasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat representasi dibangun tanpa memeriksa penjagaan kurung atau bentuk matriks.
@@ -27298,14 +28535,12 @@
 <details>
 <summary><strong>Bab 10: Representasi adjoint</strong></summary>
 
-**Fokus bab:** Bab ini membahas representasi adjoint sebagai contoh representasi alami dari aljabar Lie pada dirinya sendiri.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung matriks adjoint untuk basis aljabar kecil dan memeriksa penjagaan kurung.
-
-**Batas bab:** Bab ini hanya membahas adjoint pada aljabar berdimensi hingga dengan basis yang dinyatakan secara eksplisit.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi representasi adjoint</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mendefinisikan representasi adjoint sebagai pemetaan dari aljabar Lie ke operator kurung terhadap dirinya sendiri.
@@ -27324,6 +28559,8 @@
 <details>
 <summary><strong>B. Matriks adjoint sl(2)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung matriks adjoint sl(2) terhadap basis e, f, h untuk memperlihatkan representasi berdimensi tiga.
 - **Cakupan:** Perhitungan ad_e, ad_f, dan ad_h dengan tabel kurung basis sl(2).
@@ -27340,6 +28577,8 @@
 
 <details>
 <summary><strong>C. Penjagaan kurung oleh adjoint</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa representasi adjoint memenuhi ad_[x, y] = [ad_x, ad_y].
@@ -27358,6 +28597,8 @@
 <details>
 <summary><strong>D. Kernel adjoint dan pusat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa kernel representasi adjoint sama dengan pusat aljabar Lie.
 - **Cakupan:** Hubungan ker ad = z(g), dengan contoh pada sl(2) dan aljabar abelian.
@@ -27374,6 +28615,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada adjoint</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat matriks adjoint disusun dan saat sifat penjagaan kurung diuji.
@@ -27394,14 +28637,12 @@
 <details>
 <summary><strong>Bab 11: Aljabar Lie nilpoten dan solvabel</strong></summary>
 
-**Fokus bab:** Bab ini mengklasifikasikan aljabar Lie berdasarkan keterbatasan turunan dan pusat yang berulang.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menentukan apakah suatu aljabar Lie kecil nilpoten atau solvabel.
-
-**Batas bab:** Bab ini membahas deret pusat dan deret turunan untuk aljabar berdimensi kecil dan tidak membahas klasifikasi umum.
+**Catatan:**
 
 <details>
 <summary><strong>A. Deret turunan aljabar Lie</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan deret turunan g ⊇ [g, g] ⊇ [[g, g], [g, g]] dan seterusnya sebagai alat klasifikasi aljabar.
@@ -27420,6 +28661,8 @@
 <details>
 <summary><strong>B. Aljabar solvabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mendefinisikan aljabar solvabel sebagai aljabar yang deret turunannya mencapai nol.
 - **Cakupan:** Definisi solvabel, contoh aljabar abelian, dan contoh aljabar segitiga atas.
@@ -27436,6 +28679,8 @@
 
 <details>
 <summary><strong>C. Aljabar nilpoten dan deret pusat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan deret pusat sebagai dasar aljabar nilpoten.
@@ -27454,6 +28699,8 @@
 <details>
 <summary><strong>D. Contoh n(3) sebagai aljabar Heisenberg</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa n(3) adalah contoh aljabar nilpoten yang tidak abelian.
 - **Cakupan:** Basis E12, E23, E13 pada matriks segitiga atas dengan diagonal nol dan tabel kurungnya.
@@ -27470,6 +28717,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada nilpoten dan solvabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat deret turunan atau pusat dihitung dengan urutan argumen yang keliru.
@@ -27490,14 +28739,12 @@
 <details>
 <summary><strong>Bab 12: Komutator dan deret turunan</strong></summary>
 
-**Fokus bab:** Bab ini menghubungkan komutator dengan deret turunan dan menunjukkan bagaimana turunan memperkecil aljabar.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung deret turunan untuk aljabar matriks kecil dan membedakan dari deret pusat.
-
-**Batas bab:** Bab ini hanya membahas turunan pada matriks berordo kecil dan tidak membahas hubungan umum dengan ruang modul.
+**Catatan:**
 
 <details>
 <summary><strong>A. Lokakarya turunan pertama pada gl(2)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Melatih perhitungan turunan pertama pada gl(2), dengan definisi [g, g] yang diambil dari Bab 7 subbab A.
@@ -27516,6 +28763,8 @@
 <details>
 <summary><strong>B. Turunan kedua dan seterusnya</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperluas turunan ke tingkat kedua dan seterusnya untuk aljabar yang mengecil.
 - **Cakupan:** Definisi g^(2) = [g^(1), g^(1)] dan contoh bagaimana dimensi turun.
@@ -27532,6 +28781,8 @@
 
 <details>
 <summary><strong>C. Perbedaan turunan dan deret pusat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membandingkan turunan dan deret pusat pada contoh yang sudah dibahas di Bab 11, agar kedua definisi tidak tertukar dalam perhitungan.
@@ -27550,6 +28801,8 @@
 <details>
 <summary><strong>D. Contoh turunan pada gl(3)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung turunan gl(3) sebagai contoh ketika turunan pertama tetap besar.
 - **Cakupan:** Turunan [gl(3), gl(3)] = sl(3), dengan argumen pada basis matriks satuan.
@@ -27566,6 +28819,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada turunan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat turunan dihitung dari argumen yang salah atau dari span yang tidak lengkap.
@@ -27586,14 +28841,12 @@
 <details>
 <summary><strong>Bab 13: Aljabar Lie klasik sebagai contoh</strong></summary>
 
-**Fokus bab:** Bab ini menyajikan aljabar Lie klasik gl(n), sl(n), so(n), dan sp(n) sebagai contoh standar.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat mengenali aljabar klasik kecil dan memeriksa syarat keanggotaannya.
-
-**Batas bab:** Bab ini membahas aljabar klasik untuk n kecil dan tidak membahas klasifikasi lengkap aljabar sederhana.
+**Catatan:**
 
 <details>
 <summary><strong>A. gl(n) dan sl(n) sebagai aljabar klasik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengulang gl(n) dan sl(n) sebagai aljabar klasik pertama yang dipelajari.
@@ -27612,6 +28865,8 @@
 <details>
 <summary><strong>B. so(n) sebagai matriks skew-simetris</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan so(n) sebagai aljabar matriks skew-simetris yang tertutup terhadap kurung.
 - **Cakupan:** Definisi so(n) sebagai X dengan Xᵀ = −X dan dimensi n(n − 1)/2.
@@ -27628,6 +28883,8 @@
 
 <details>
 <summary><strong>C. sp(2) dan matriks simplektik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan sp(2) sebagai aljabar matriks yang memenuhi syarat simplektik.
@@ -27646,6 +28903,8 @@
 <details>
 <summary><strong>D. Dimensi aljabar klasik kecil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membandingkan dimensi gl(n), sl(n), so(n), dan sp(n) untuk n kecil dalam satu tabel.
 - **Cakupan:** Rumus dimensi untuk setiap aljabar dan contoh nilai pada n = 2 dan n = 3.
@@ -27662,6 +28921,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada aljabar klasik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat keanggotaan aljabar klasik diperiksa dengan syarat yang keliru.
@@ -27682,14 +28943,12 @@
 <details>
 <summary><strong>Bab 14: Eksponensial matriks sebagai jembatan konseptual</strong></summary>
 
-**Fokus bab:** Bab ini menjelaskan eksponensial matriks sebagai jembatan dari aljabar Lie ke grup matriks.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung eksponensial matriks sederhana dan menjelaskan mengapa exp(X + Y) tidak selalu sama dengan exp(X) exp(Y).
-
-**Batas bab:** Bab ini membatasi eksponensial pada matriks kecil dengan perhitungan langsung dan tidak membahas kekonvergenan umum.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi eksponensial matriks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan eksponensial matriks exp(X) sebagai jumlah deret pangkat matriks.
@@ -27708,6 +28967,8 @@
 <details>
 <summary><strong>B. Eksponensial matriks nilpoten</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghitung eksponensial matriks nilpoten berordo kecil sebagai contoh berhingga.
 - **Cakupan:** Matriks nilpoten X dengan X^k = 0, dan deret eksponensial yang berhenti setelah k suku.
@@ -27724,6 +28985,8 @@
 
 <details>
 <summary><strong>C. Eksponensial dan komutator</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa exp(X + Y) = exp(X) exp(Y) hanya dijamin bila X dan Y komut.
@@ -27742,6 +29005,8 @@
 <details>
 <summary><strong>D. Eksponensial dari matriks dalam aljabar Lie</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa eksponensial memetakan aljabar Lie ke grup matriks, sebagai jembatan konseptual.
 - **Cakupan:** Hubungan exp: g → G dan contoh pada sl(2) yang menghasilkan matriks berdeterminan satu.
@@ -27758,6 +29023,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada eksponensial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat eksponensial matriks dihitung seperti bilangan real.
@@ -27778,14 +29045,12 @@
 <details>
 <summary><strong>Bab 15: Batas contoh, verifikasi identitas, dan sintesis</strong></summary>
 
-**Fokus bab:** Bab ini menutup buku dengan sintesis contoh, batas penerapan, dan verifikasi identitas aljabar Lie.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menyusun verifikasi lengkap untuk contoh aljabar Lie dan menyatakan batas kesimpulannya.
-
-**Batas bab:** Bab ini hanya menutup materi buku dan tidak memperkenalkan topik baru di luar aljabar Lie berdimensi hingga.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sintesis definisi dan syarat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Merangkum definisi kurung, subaljabar, ideal, homomorfisme, dan representasi dalam satu tabel.
@@ -27804,6 +29069,8 @@
 <details>
 <summary><strong>B. Verifikasi identitas pada contoh</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun langkah verifikasi identitas untuk kurung pada contoh matriks secara sistematis.
 - **Cakupan:** Langkah verifikasi: hitung kedua sisi, sederhanakan, lalu bandingkan entri demi entri.
@@ -27820,6 +29087,8 @@
 
 <details>
 <summary><strong>C. Batas kesimpulan dari contoh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan batas kesimpulan yang dapat diambil dari contoh kecil dalam aljabar Lie.
@@ -27838,6 +29107,8 @@
 <details>
 <summary><strong>D. Peta keterkaitan dengan buku lain</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memetakan keterkaitan aljabar Lie dengan matriks, transformasi linear, dan struktur grup serta gelanggang.
 - **Cakupan:** Peta keterkaitan dengan Buku 06, Buku 07, Buku 11, dan Buku 12 untuk pembaca lanjutan.
@@ -27855,6 +29126,8 @@
 <details>
 <summary><strong>E. Kesalahan umum dan rencana latihan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Merangkum kesalahan umum sepanjang buku dan menyusun rencana latihan singkat untuk memperbaikinya.
 - **Cakupan:** Daftar kesalahan: urutan kurung, syarat antisimetri, syarat ideal, dan syarat matriks khusus.
@@ -27871,44 +29144,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 20: Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital</strong></summary>
-
-**Fokus:** Aljabar Boolean dua nilai: operasi AND, OR, dan NOT, hukum-hukumnya, bentuk SOP dan POS, peta Karnaugh, serta penerapannya pada gerbang logika dan rangkaian kombinasi.
-
-**Level:** Dasar hingga menengah
-
-**Posisi dalam seri:** Buku kedua puluh cabang Aljabar, sesudah Buku 19. Buku ini tidak bergantung pada Buku 18 atau Buku 19. Buku 01 Bab 5 dan Bab 7 serta Buku 02 Bab 1 dirujuk sebagai pembanding sifat operasi dan himpunan solusi.
-
-**Prasyarat:** Operasi logika dasar (benar dan salah, konjungsi, disjungsi, dan negasi), himpunan dasar (gabungan, irisan, dan komplemen), serta aritmetika biner elementer dengan bilangan 0 dan 1.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 12 dan Bab 14 (aljabar Boolean, operasi, hukum, ekspresi, gerbang, SOP dan POS, bentuk kanonik, penyederhanaan aljabar, serta rangkaian kombinasi dan analisis keluarannya). Pengayaan: Bab 13 (peta Karnaugh sebagai metode visual) dan Bab 15 (verifikasi ekuivalensi dan kesalahan desain logika).
-
-**Tujuan buku:** Membangun pemahaman aljabar Boolean dua nilai sebagai dasar logika dan rangkaian digital, dari operasi dasar sampai penyederhanaan ekspresi dan analisis rangkaian kombinasi.
-
-**Cakupan:** Himpunan {0, 1}, operasi AND, OR, dan NOT, hukum identitas, dominasi, idempoten, komplemen, involusi, komutatif, asosiatif, distributif, De Morgan, dan dualitas, ekspresi dan tabel kebenaran, gerbang logika, SOP dan POS, minterm dan maxterm, penyederhanaan aljabar, peta Karnaugh, rangkaian kombinasi, half adder, full adder, serta verifikasi ekuivalensi.
-
-**Batas cakupan:** Pembahasan dibatasi pada aljabar Boolean dua nilai dengan variabel biner. Model gerbang ideal tanpa waktu tunda dipakai. Rangkaian sekuensial, memori, dan aljabar Boolean umum dengan elemen banyak berada di luar cakupan. Kondisi don't care hanya disinggung.
-
-**Hasil belajar:** Menghitung AND, OR, dan NOT untuk banyak masukan; membuktikan hukum Boolean dengan tabel dan aljabar; menerapkan De Morgan dan dualitas; menulis SOP, POS, dan bentuk kanonik; menyederhanakan ekspresi dengan hukum dan peta Karnaugh; menurunkan ekspresi dari rangkaian kombinasi; serta menganalisis half adder dan full adder.
-
-**Pola evaluasi:** Tabel kebenaran lengkap, pembuktian hukum dengan tabel dan aljabar, konversi SOP dan POS, penyederhanaan dengan peta, analisis keluaran rangkaian, dan kasus uji pada rangkaian penjumlah.
+## Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital
 
 <details>
 <summary><strong>Bab 1: Aljabar Boolean dan dua nilai logika</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan aljabar Boolean dua nilai sebagai dasar logika dan rangkaian digital.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat mengubah pernyataan sederhana menjadi variabel Boolean dan memeriksa operasi dasarnya.
-
-**Batas bab:** Bab ini membatasi variabel pada nilai 0 dan 1 serta tidak membahas aljabar Boolean dengan elemen lebih banyak.
+**Catatan:**
 
 <details>
 <summary><strong>A. Himpunan dua nilai 0 dan 1</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan himpunan {0, 1} sebagai dasar aljabar Boolean untuk pernyataan benar dan salah.
@@ -27927,6 +29175,8 @@
 <details>
 <summary><strong>B. Perbedaan aljabar Boolean dan aljabar biasa</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membedakan aturan aljabar Boolean dari aturan aljabar bilangan real untuk ekspresi yang tampak sama.
 - **Cakupan:** Perbedaan operasi, sifat idempoten, dan contoh 1 + 1 pada Boolean dibandingkan bilangan real.
@@ -27943,6 +29193,8 @@
 
 <details>
 <summary><strong>C. Struktur aljabar Boolean sebagai sistem</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan aljabar Boolean sebagai sistem dengan operasi OR, AND, NOT, dan elemen 0 serta 1.
@@ -27961,6 +29213,8 @@
 <details>
 <summary><strong>D. Aljabar himpunan sebagai contoh</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa aljabar himpunan memiliki struktur Boolean dengan gabungan, irisan, dan komplemen.
 - **Cakupan:** Himpunan semesta U, himpunan kosong ∅, serta hubungan irisan, gabungan, dan komplemen.
@@ -27977,6 +29231,8 @@
 
 <details>
 <summary><strong>E. Pernyataan logika dan variabel Boolean</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menghubungkan pernyataan logika proposisional dengan variabel Boolean dan operasi AND, OR, dan NOT.
@@ -27997,14 +29253,12 @@
 <details>
 <summary><strong>Bab 2: Operasi AND, OR, dan NOT</strong></summary>
 
-**Fokus bab:** Bab ini membahas tiga operasi dasar aljabar Boolean secara terpisah dan dalam kombinasi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menghitung AND, OR, dan NOT untuk banyak masukan serta menyusun tabel kebenarannya.
-
-**Batas bab:** Bab ini hanya membahas operasi dengan masukan biner dan tidak membahas operasi pada nilai selain 0 dan 1.
+**Catatan:**
 
 <details>
 <summary><strong>A. Operasi AND</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan AND sebagai operasi yang bernilai 1 hanya bila semua masukan bernilai 1.
@@ -28023,6 +29277,8 @@
 <details>
 <summary><strong>B. Operasi OR</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan OR sebagai operasi yang bernilai 1 bila salah satu atau kedua masukan bernilai 1.
 - **Cakupan:** Definisi OR, tabel nilai dua masukan, dan perluasan OR untuk banyak masukan.
@@ -28039,6 +29295,8 @@
 
 <details>
 <summary><strong>C. Operasi NOT dan komplemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan NOT sebagai operasi yang membalik nilai satu variabel.
@@ -28057,6 +29315,8 @@
 <details>
 <summary><strong>D. Tabel kebenaran dua masukan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun tabel kebenaran untuk AND, OR, NOT, dan kombinasinya sebagai alat verifikasi.
 - **Cakupan:** Susunan baris, pembanding kolom, dan contoh kombinasi tiga operasi.
@@ -28073,6 +29333,8 @@
 
 <details>
 <summary><strong>E. Operasi pada banyak masukan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperluas AND dan OR ke banyak masukan serta menjelaskan urutan evaluasi yang sah.
@@ -28093,14 +29355,12 @@
 <details>
 <summary><strong>Bab 3: Hukum identitas, dominasi, dan idempoten</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan hukum identitas, dominasi, dan idempoten sebagai alat penyederhanaan awal.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan hukum identitas, dominasi, dan idempoten untuk menyederhanakan ekspresi kecil.
-
-**Batas bab:** Bab ini membatasi pembuktian hukum pada tabel nilai dan tidak memakai aksioma abstrak dari aljabar Boolean umum.
+**Catatan:**
 
 <details>
 <summary><strong>A. Hukum identitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan elemen 0 sebagai identitas OR dan elemen 1 sebagai identitas AND.
@@ -28119,6 +29379,8 @@
 <details>
 <summary><strong>B. Hukum dominasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa 1 mendominasi OR dan 0 mendominasi AND sehingga hasilnya tetap konstan.
 - **Cakupan:** Hukum A + 1 = 1 dan A·0 = 0, serta cara memakainya untuk membatalkan suku.
@@ -28135,6 +29397,8 @@
 
 <details>
 <summary><strong>C. Hukum idempoten</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa mengulang variabel dengan operasi yang sama tidak mengubah hasil.
@@ -28153,6 +29417,8 @@
 <details>
 <summary><strong>D. Penerapan hukum identitas, dominasi, dan idempoten</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menerapkan tiga hukum sekaligus untuk menyederhanakan ekspresi yang memuat konstanta dan variabel berulang.
 - **Cakupan:** Urutan penerapan hukum dan contoh ekspresi yang disederhanakan menjadi satu variabel.
@@ -28169,6 +29435,8 @@
 
 <details>
 <summary><strong>E. Verifikasi hukum dengan tabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memverifikasi setiap hukum dasar dengan tabel nilai agar kesamaan tidak hanya diterima dari hafalan.
@@ -28189,14 +29457,12 @@
 <details>
 <summary><strong>Bab 4: Hukum komplemen dan involusi</strong></summary>
 
-**Fokus bab:** Bab ini membahas hukum komplemen, involusi, dan penyerapan sebagai alat untuk menghapus suku yang berlawanan.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memakai hukum komplemen dan involusi untuk menyederhanakan ekspresi Boolean.
-
-**Batas bab:** Bab ini membahas komplemen variabel tunggal dan ekspresi sederhana, tanpa bentuk penyederhanaan lanjutan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Hukum komplemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa suatu variabel dijumlahkan atau dikalikan dengan komplemennya menghasilkan konstanta.
@@ -28215,6 +29481,8 @@
 <details>
 <summary><strong>B. Komplemen konstanta</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menentukan komplemen konstanta 0 dan 1 sebagai kasus khusus hukum komplemen.
 - **Cakupan:** Hukum 0' = 1 dan 1' = 0 serta pemakaiannya dalam ekspresi yang memuat konstanta.
@@ -28231,6 +29499,8 @@
 
 <details>
 <summary><strong>C. Hukum involusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa komplemen dari komplemen mengembalikan variabel asalnya.
@@ -28249,6 +29519,8 @@
 <details>
 <summary><strong>D. Penyerapan sebagai konsekuensi hukum</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan hukum penyerapan A + AB = A dan A(A + B) = A dari hukum dasar.
 - **Cakupan:** Pembuktian penyerapan dengan hukum identitas, dominasi, dan distributif, serta contoh ekspresi.
@@ -28265,6 +29537,8 @@
 
 <details>
 <summary><strong>E. Penyederhanaan dengan komplemen dan involusi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan hukum komplemen dan involusi untuk menyederhanakan ekspresi dengan NOT berulang.
@@ -28285,14 +29559,12 @@
 <details>
 <summary><strong>Bab 5: Hukum komutatif, asosiatif, dan distributif</strong></summary>
 
-**Fokus bab:** Bab ini membahas hukum komutatif, asosiatif, dan distributif, termasuk bentuk distributif yang khas pada aljabar Boolean.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menata ulang dan mengelompokkan ekspresi Boolean serta memakai distributif dua arah dengan benar.
-
-**Batas bab:** Bab ini membahas hukum pada ekspresi dengan variabel biner dan tidak membahas bentuk aljabar Boolean abstrak yang lebih umum.
+**Catatan:**
 
 <details>
 <summary><strong>A. Hukum komutatif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa urutan masukan pada AND dan OR tidak mengubah hasil.
@@ -28311,6 +29583,8 @@
 <details>
 <summary><strong>B. Hukum asosiatif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa pengelompokan operand pada AND dan OR tidak mengubah hasil.
 - **Cakupan:** Hukum (A + B) + C = A + (B + C) dan (AB)C = A(BC), serta contoh pada empat variabel.
@@ -28327,6 +29601,8 @@
 
 <details>
 <summary><strong>C. Hukum distributif pertama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan distributif AND terhadap OR, yang mirip dengan distributif perkalian pada aljabar biasa.
@@ -28345,6 +29621,8 @@
 <details>
 <summary><strong>D. Hukum distributif kedua yang khas Boolean</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan distributif OR atas AND, yang tidak berlaku pada aljabar bilangan biasa.
 - **Cakupan:** Hukum A + BC = (A + B)(A + C) dan perbedaannya dengan aljabar biasa.
@@ -28361,6 +29639,8 @@
 
 <details>
 <summary><strong>E. Penerapan distributif pada penyederhanaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerapkan hukum distributif dua arah untuk menyederhanakan ekspresi Boolean yang memuat kurung.
@@ -28381,14 +29661,12 @@
 <details>
 <summary><strong>Bab 6: Hukum De Morgan dan dualitas</strong></summary>
 
-**Fokus bab:** Bab ini membahas hukum De Morgan dan prinsip dualitas, yang menjadi alat utama untuk mengubah bentuk ekspresi Boolean.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menerapkan hukum De Morgan dan membentuk dual suatu ekspresi.
-
-**Batas bab:** Bab ini membahas dualitas untuk ekspresi dengan AND, OR, NOT, dan konstanta 0 serta 1, tanpa generalisasi ke struktur lain.
+**Catatan:**
 
 <details>
 <summary><strong>A. Hukum De Morgan untuk dua variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan dua bentuk hukum De Morgan yang menghubungkan komplemen hasil kali dan komplemen jumlah.
@@ -28407,6 +29685,8 @@
 <details>
 <summary><strong>B. Pembuktian De Morgan dengan tabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Membuktikan hukum De Morgan dengan tabel nilai yang lengkap untuk dua variabel.
 - **Cakupan:** Tabel empat baris dengan kolom AB, (AB)', A', B', dan A' + B'.
@@ -28423,6 +29703,8 @@
 
 <details>
 <summary><strong>C. Hukum De Morgan untuk banyak variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperluas hukum De Morgan ke tiga atau lebih variabel dengan pola yang sama.
@@ -28441,6 +29723,8 @@
 <details>
 <summary><strong>D. Dualitas dan prinsip pertukaran</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan dual suatu ekspresi Boolean, yaitu ekspresi yang diperoleh dengan menukar 0 dan 1 serta AND dan OR.
 - **Cakupan:** Definisi dual dan contoh dual untuk ekspresi sederhana.
@@ -28457,6 +29741,8 @@
 
 <details>
 <summary><strong>E. Penerapan De Morgan pada NAND dan NOR</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa gerbang NAND dan NOR dapat dibaca sebagai hasil kali atau jumlah yang dibalik.
@@ -28477,14 +29763,12 @@
 <details>
 <summary><strong>Bab 7: Ekspresi Boolean dan tabel kebenaran</strong></summary>
 
-**Fokus bab:** Bab ini membahas struktur ekspresi Boolean dan cara mengubahnya menjadi tabel kebenaran lengkap.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat membaca ekspresi Boolean, menentukan urutan evaluasinya, dan menyusun tabel kebenaran untuk tiga variabel.
-
-**Batas bab:** Bab ini membahas ekspresi dengan hingga empat variabel dan tidak membahas ekspresi dengan variabel tak hingga.
+**Catatan:**
 
 <details>
 <summary><strong>A. Literal, suku, dan faktor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan literal sebagai variabel atau komplemennya, serta suku sebagai hasil kali literal.
@@ -28503,6 +29787,8 @@
 <details>
 <summary><strong>B. Urutan evaluasi operator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan urutan evaluasi NOT, AND, dan OR agar ekspresi tanpa kurung dapat dibaca dengan benar.
 - **Cakupan:** Prioritas NOT lebih tinggi daripada AND, dan AND lebih tinggi daripada OR, serta penggunaan kurung.
@@ -28519,6 +29805,8 @@
 
 <details>
 <summary><strong>C. Tabel kebenaran dengan kolom bantu</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menyusun tabel kebenaran dengan kolom bantu untuk setiap sub-ekspresi agar perhitungan terkendali.
@@ -28537,6 +29825,8 @@
 <details>
 <summary><strong>D. Tabel kebenaran tiga variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun tabel kebenaran lengkap untuk tiga variabel dengan delapan baris.
 - **Cakupan:** Urutan baris standar 000 sampai 111 dan contoh ekspresi F = AB + B'C.
@@ -28553,6 +29843,8 @@
 
 <details>
 <summary><strong>E. Ekspresi ekuivalen dan contoh pemeriksaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa dua ekspresi yang tampak berbeda agar terbukti ekuivalen melalui tabel lengkap.
@@ -28573,14 +29865,12 @@
 <details>
 <summary><strong>Bab 8: Gerbang logika sebagai implementasi operasi</strong></summary>
 
-**Fokus bab:** Bab ini menghubungkan operasi Boolean dengan gerbang logika sebagai bentuk implementasi pada rangkaian digital.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menggambarkan gerbang untuk ekspresi Boolean sederhana dan menyusun ekspresi dari sebuah rangkaian.
-
-**Batas bab:** Bab ini memakai model gerbang ideal tanpa waktu tunda, daya, atau karakteristik listrik.
+**Catatan:**
 
 <details>
 <summary><strong>A. Gerbang AND, OR, dan NOT</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan simbol gerbang dasar sebagai implementasi operasi AND, OR, dan NOT.
@@ -28599,6 +29889,8 @@
 <details>
 <summary><strong>B. Gerbang NAND dan NOR</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan NAND dan NOR sebagai gerbang yang menghasilkan komplemen AND dan OR.
 - **Cakupan:** Simbol NAND dan NOR, ekspresi (AB)' dan (A + B)', serta tabel keluarannya.
@@ -28615,6 +29907,8 @@
 
 <details>
 <summary><strong>C. NAND dan NOR sebagai gerbang universal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan bahwa NAND saja dan NOR saja masing-masing dapat membentuk NOT, AND, dan OR, sehingga keduanya disebut universal.
@@ -28633,6 +29927,8 @@
 <details>
 <summary><strong>D. Gerbang XOR dan XNOR</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan XOR sebagai keluaran 1 bila kedua masukan berbeda, serta XNOR sebagai komplemennya.
 - **Cakupan:** Definisi A ⊕ B = AB' + A'B dan A ⊙ B = AB + A'B', serta tabel keluarannya.
@@ -28649,6 +29945,8 @@
 
 <details>
 <summary><strong>E. Dari ekspresi ke rangkaian gerbang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menerjemahkan ekspresi Boolean menjadi rangkaian gerbang dengan urutan yang jelas dari masukan ke keluaran.
@@ -28669,14 +29967,12 @@
 <details>
 <summary><strong>Bab 9: Bentuk jumlah dari hasil kali</strong></summary>
 
-**Fokus bab:** Bab ini membahas bentuk jumlah dari hasil kali (SOP) sebagai bentuk standar ekspresi Boolean untuk implementasi dua tingkat.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat mengubah ekspresi ke bentuk SOP dan memeriksa ekuivalensinya.
-
-**Batas bab:** Bab ini membahas SOP untuk hingga empat variabel dan tidak membahas bentuk SOP dengan ketergantungan waktu.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi bentuk SOP</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bentuk jumlah dari hasil kali sebagai OR dari beberapa suku AND.
@@ -28695,6 +29991,8 @@
 <details>
 <summary><strong>B. Mengubah ekspresi ke SOP dengan distributif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengubah ekspresi dengan kurung menjadi SOP dengan hukum distributif dan komplemen.
 - **Cakupan:** Pembukaan kurung, penggunaan komplemen, dan penyederhanaan suku sejenis.
@@ -28711,6 +30009,8 @@
 
 <details>
 <summary><strong>C. Contoh SOP tiga variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menunjukkan pengubahan ekspresi tiga variabel ke SOP lengkap dan memeriksanya dengan tabel.
@@ -28729,6 +30029,8 @@
 <details>
 <summary><strong>D. Suku yang tidak perlu dan implikan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali suku SOP yang dapat dihapus karena sudah tercakup suku lain.
 - **Cakupan:** Penyerapan pada SOP dan contoh suku AB yang sudah tercakup oleh A.
@@ -28745,6 +30047,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada SOP</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat ekspresi diubah ke SOP, terutama pada tanda komplemen dan pembukaan kurung.
@@ -28765,14 +30069,12 @@
 <details>
 <summary><strong>Bab 10: Bentuk hasil kali dari jumlah</strong></summary>
 
-**Fokus bab:** Bab ini membahas bentuk hasil kali dari jumlah (POS) dan hubungannya dengan bentuk SOP.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat mengubah ekspresi ke bentuk POS dan menghubungkan hasilnya dengan SOP melalui komplemen.
-
-**Batas bab:** Bab ini membahas POS untuk hingga empat variabel dan tidak membahas bentuk POS dengan nilai selain 0 dan 1.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi bentuk POS</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bentuk hasil kali dari jumlah sebagai AND dari beberapa suku OR.
@@ -28791,6 +30093,8 @@
 <details>
 <summary><strong>B. Mengubah ekspresi ke POS dengan distributif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengubah ekspresi ke POS dengan hukum distributif OR atas AND yang khas aljabar Boolean.
 - **Cakupan:** Hukum A + BC = (A + B)(A + C) dan penerapannya pada suku SOP.
@@ -28807,6 +30111,8 @@
 
 <details>
 <summary><strong>C. Hubungan POS dan SOP melalui komplemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bahwa POS dapat diperoleh dari SOP dengan mengambil komplemen dan menerapkan De Morgan.
@@ -28825,6 +30131,8 @@
 <details>
 <summary><strong>D. Contoh POS tiga variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menunjukkan pengubahan ekspresi tiga variabel ke POS dan memeriksa hasilnya dengan tabel.
 - **Cakupan:** Contoh F = A + B'C dan bentuk POS-nya, serta pemeriksaan pada baris yang relevan.
@@ -28841,6 +30149,8 @@
 
 <details>
 <summary><strong>E. Kesalahan umum pada POS</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali kesalahan saat ekspresi diubah ke POS, terutama pada urutan operator dan tanda komplemen.
@@ -28861,14 +30171,12 @@
 <details>
 <summary><strong>Bab 11: Minterm, maxterm, dan bentuk kanonik</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan minterm dan maxterm sebagai dasar bentuk kanonik SOP dan POS.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menulis bentuk kanonik suatu fungsi dari tabel kebenarannya dan mengonversi antara SOP dan POS kanonik.
-
-**Batas bab:** Bab ini membahas bentuk kanonik untuk dua dan tiga variabel dengan indeks biner standar.
+**Catatan:**
 
 <details>
 <summary><strong>A. Minterm untuk dua variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan minterm sebagai suku AND yang bernilai 1 hanya pada satu baris tabel.
@@ -28887,6 +30195,8 @@
 <details>
 <summary><strong>B. Maxterm untuk dua variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memperkenalkan maxterm sebagai suku OR yang bernilai 0 hanya pada satu baris tabel.
 - **Cakupan:** Daftar maxterm M0 sampai M3 untuk dua variabel A dan B.
@@ -28903,6 +30213,8 @@
 
 <details>
 <summary><strong>C. Bentuk SOP kanonik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan bentuk SOP kanonik sebagai jumlah minterm untuk setiap baris yang bernilai 1.
@@ -28921,6 +30233,8 @@
 <details>
 <summary><strong>D. Bentuk POS kanonik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan bentuk POS kanonik sebagai hasil kali maxterm untuk setiap baris yang bernilai 0.
 - **Cakupan:** Notasi ΠM dan contoh F = ΠM(0, 3) dari tabel kebenaran dua variabel.
@@ -28937,6 +30251,8 @@
 
 <details>
 <summary><strong>E. Konversi antara SOP dan POS kanonik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengonversi fungsi antara SOP dan POS kanonik dengan memakai himpunan indeks yang saling melengkapi.
@@ -28957,14 +30273,12 @@
 <details>
 <summary><strong>Bab 12: Penyederhanaan aljabar ekspresi Boolean</strong></summary>
 
-**Fokus bab:** Bab ini membahas penyederhanaan ekspresi Boolean dengan hukum aljabar yang sudah dipelajari.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menyederhanakan ekspresi Boolean dengan hukum komplemen, penyerapan, dan konsensus, lalu memeriksa hasilnya.
-
-**Batas bab:** Bab ini menggunakan penyederhanaan aljabar tanpa menjamin bentuk paling minimal untuk ekspresi besar.
+**Catatan:**
 
 <details>
 <summary><strong>A. Penyederhanaan dengan hukum komplemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menggunakan hukum X + X' = 1 dan XX' = 0 untuk menghapus pasangan literal yang berlawanan.
@@ -28983,6 +30297,8 @@
 <details>
 <summary><strong>B. Penyederhanaan dengan penyerapan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menghapus suku yang sudah dicakup suku lain melalui hukum penyerapan.
 - **Cakupan:** Pola A + AB = A dan A(A + B) = A pada ekspresi yang lebih panjang.
@@ -28999,6 +30315,8 @@
 
 <details>
 <summary><strong>C. Penyederhanaan dengan konsensus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan teorema konsensus yang memungkinkan suku tertentu dihapus.
@@ -29017,6 +30335,8 @@
 <details>
 <summary><strong>D. Penyederhanaan bertahap</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menggabungkan beberapa teknik penyederhanaan secara berurutan untuk ekspresi panjang.
 - **Cakupan:** Urutan langkah: distributif, komplemen, penyerapan, lalu konsensus bila perlu.
@@ -29033,6 +30353,8 @@
 
 <details>
 <summary><strong>E. Pemeriksaan hasil penyederhanaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memeriksa bahwa ekspresi yang disederhanakan ekuivalen dengan ekspresi asal pada semua baris.
@@ -29053,14 +30375,12 @@
 <details>
 <summary><strong>Bab 13: Peta Karnaugh dan pengelompokan sel</strong></summary>
 
-**Fokus bab:** Bab ini memperkenalkan peta Karnaugh sebagai cara visual untuk menyederhanakan ekspresi Boolean.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menyusun peta Karnaugh dua hingga empat variabel dan mengelompokkan sel bernilai 1 menjadi suku sederhana.
-
-**Batas bab:** Bab ini membahas peta hingga empat variabel dan tidak membahas kondisi don't care secara mendalam.
+**Catatan:**
 
 <details>
 <summary><strong>A. Susunan peta dua variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memperkenalkan peta Karnaugh dua variabel sebagai tabel dengan urutan Gray code.
@@ -29079,6 +30399,8 @@
 <details>
 <summary><strong>B. Susunan peta tiga dan empat variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun peta tiga dan empat variabel dengan urutan Gray pada kolom dan baris, sehingga sel bertetangga berbeda satu literal.
 - **Cakupan:** Peta 2 × 4 untuk tiga variabel dan peta 4 × 4 untuk empat variabel, beserta label Gray-nya.
@@ -29095,6 +30417,8 @@
 
 <details>
 <summary><strong>C. Pengelompokan sel 1 dan 2</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengelompokkan sel bernilai 1 yang bertetangga menjadi satu suku yang lebih sederhana.
@@ -29113,6 +30437,8 @@
 <details>
 <summary><strong>D. Pengelompokan sel 4 dan tepi peta</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengelompokkan empat sel dan kelompok yang melewati tepi peta, termasuk pada peta empat variabel.
 - **Cakupan:** Kelompok empat sel berbentuk persegi 2 × 2 atau baris penuh, serta kelompok sudut pada peta 4 × 4.
@@ -29129,6 +30455,8 @@
 
 <details>
 <summary><strong>E. Menuliskan hasil dari kelompok</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menuliskan suku dari setiap kelompok dan memilih kelompok yang wajib dipakai dalam penutup minimal.
@@ -29149,14 +30477,12 @@
 <details>
 <summary><strong>Bab 14: Rangkaian kombinasi dan analisis keluaran</strong></summary>
 
-**Fokus bab:** Bab ini membahas rangkaian kombinasi dan cara menganalisis keluarannya dari gerbang dan ekspresi.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat menurunkan ekspresi keluaran dari rangkaian gerbang dan menganalisis half adder serta full adder.
-
-**Batas bab:** Bab ini membahas rangkaian kombinasi tanpa elemen memori dan tanpa waktu tunda gerbang.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pengertian rangkaian kombinasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan rangkaian kombinasi sebagai rangkaian yang keluarannya hanya bergantung pada masukan saat ini.
@@ -29175,6 +30501,8 @@
 <details>
 <summary><strong>B. Analisis keluaran dari diagram gerbang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menurunkan ekspresi keluaran dari diagram gerbang dengan menelusuri setiap gerbang dari masukan.
 - **Cakupan:** Penelusuran gerbang dari kiri ke kanan, pemberian nama sub-keluaran, dan penulisan ekspresi akhir.
@@ -29191,6 +30519,8 @@
 
 <details>
 <summary><strong>C. Half adder</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Menjelaskan half adder sebagai rangkaian yang menjumlahkan dua bit tanpa carry masuk.
@@ -29209,6 +30539,8 @@
 <details>
 <summary><strong>D. Full adder</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menjelaskan full adder sebagai rangkaian yang menjumlahkan tiga bit, yaitu A, B, dan carry masuk.
 - **Cakupan:** Ekspresi S = A ⊕ B ⊕ Cin dan Cout = AB + ACin + BCin, serta tabel delapan baris.
@@ -29225,6 +30557,8 @@
 
 <details>
 <summary><strong>E. Batas analisis rangkaian kombinasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Membahas batas model rangkaian kombinasi yang dipakai dalam buku, yaitu gerbang ideal tanpa waktu tunda.
@@ -29245,14 +30579,12 @@
 <details>
 <summary><strong>Bab 15: Verifikasi ekuivalensi dan kesalahan desain logika</strong></summary>
 
-**Fokus bab:** Bab ini membahas cara memverifikasi ekuivalensi ekspresi dan rangkaian serta mengenali kesalahan desain logika.
-
-**Capaian bab:** Setelah bab ini, pembaca dapat memeriksa ekuivalensi dengan tabel dan aljabar, serta mengidentifikasi kesalahan desain yang umum.
-
-**Batas bab:** Bab ini membahas verifikasi untuk ekspresi dan rangkaian kombinasi kecil, tanpa metode verifikasi formal berskala besar.
+**Catatan:**
 
 <details>
 <summary><strong>A. Verifikasi ekuivalensi dengan tabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Memverifikasi ekuivalensi dua ekspresi dengan tabel kebenaran lengkap untuk semua kombinasi masukan.
@@ -29271,6 +30603,8 @@
 <details>
 <summary><strong>B. Verifikasi ekuivalensi dengan aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Memverifikasi ekuivalensi dengan menerapkan hukum aljabar Boolean secara berurutan dari satu ruas ke ruas lain.
 - **Cakupan:** Urutan langkah dengan hukum yang dipakai pada setiap baris, mulai dari ekspresi awal sampai target.
@@ -29287,6 +30621,8 @@
 
 <details>
 <summary><strong>C. Tautologi dan kontradiksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Mengenali tautologi sebagai ekspresi yang bernilai 1 untuk semua masukan, dan kontradiksi yang bernilai 0.
@@ -29305,6 +30641,8 @@
 <details>
 <summary><strong>D. Kesalahan desain logika umum</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Mengenali kesalahan desain yang sering muncul saat ekspresi dan rangkaian disusun dari spesifikasi.
 - **Cakupan:** Kesalahan urutan operator, kesalahan komplemen, kesalahan kondisi default, dan kesalahan penggunaan kata atau.
@@ -29322,6 +30660,8 @@
 <details>
 <summary><strong>E. Kasus uji dan rencana verifikasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Menyusun kasus uji yang mewakili kombinasi penting untuk memeriksa rangkaian atau ekspresi.
 - **Cakupan:** Kasus uji batas, kasus uji umum, dan kasus uji yang menguji setiap gerbang.
@@ -29338,44 +30678,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 21: Algoritma Simbolik: Manipulasi Polinomial dan Komputasi Eksak</strong></summary>
-
-**Fokus:** Algoritma Simbolik: representasi simbolik, normalisasi, aritmetika eksak, evaluasi dan interpolasi, pembagian, gcd, faktorisasi, eliminasi variabel, basis Gröbner pengantar, urutan monomial, subresultan, dan biaya algoritmik.
-
-**Level:** Menengah hingga lanjut
-
-**Posisi dalam seri:** Buku kedua puluh satu cabang Aljabar, sesudah Buku 20. Buku 01 Bab 5, Buku 03 Bab 1, dan Buku 12 Bab 9 dirujuk sebagai prasyarat dan pembanding.
-
-**Prasyarat:** Buku 03 untuk polinomial, Buku 11 untuk grup dasar, Buku 12 untuk gelanggang, dan algoritma elementer. Bagian basis Gröbner bersifat pengantar konseptual.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 12 (representasi, aritmetika, pembagian, Euclid, faktorisasi, eliminasi, dan subresultan). Pengayaan: Bab 13 sampai Bab 15 (perbandingan eksak dan numerik, biaya algoritmik, dan pengujian keluaran).
-
-**Tujuan buku:** Menjelaskan metode komputasi simbolik yang menjaga ketepatan aljabar dan dapat diverifikasi.
-
-**Cakupan:** Representasi simbolik, normalisasi, aritmetika eksak, evaluasi/interpolasi, pembagian, gcd, faktorisasi, eliminasi variabel, basis Gröbner pengantar, urutan monomial, subresultan, dan biaya algoritmik.
-
-**Batas cakupan:** Implementasi sistem aljabar komputer lengkap dan pembuktian teori basis Gröbner tingkat lanjut tidak dicakup.
-
-**Hasil belajar:** Merepresentasikan ekspresi sebagai pohon; menormalisasi ekspresi; menjalankan aritmetika polinomial eksak, pembagian, Euclid, dan faktorisasi; menjelaskan tujuan basis Gröbner; membedakan aritmetika eksak dan numerik; serta memverifikasi keluaran simbolik. Hasil belajar tentang uji kesamaan dan galat numerik bergantung pada Bab 13 dan Bab 15 buku ini.
-
-**Pola evaluasi:** Nilai kebenaran algoritma melalui uji eksak, gcd/pembagian, kasus batas, dan reproduksibilitas hasil.
+## Algoritma Simbolik: Manipulasi Polinomial dan Komputasi Eksak
 
 <details>
 <summary><strong>Bab 1: Representasi simbolik dan pohon ekspresi</strong></summary>
 
-**Fokus bab:** Pohon ekspresi sebagai struktur data untuk ekspresi aljabar, termasuk sintaks, prioritas operator, dan evaluasi rekursif.
-
-**Capaian bab:** Pembaca dapat menggambar pohon ekspresi dari rumus, mengevaluasinya, dan menjelaskan mengapa dua pohon berbeda dapat bernilai sama.
-
-**Batas bab:** Bab ini tidak membahas parser lengkap atau bahasa pemrograman tertentu; fokusnya pada struktur pohon dan evaluasi pada aljabar eksak.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pohon ekspresi sebagai representasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengubah rumus aljabar menjadi pohon ekspresi dengan simpul operator dan simpul operand.
@@ -29394,6 +30709,8 @@
 <details>
 <summary><strong>B. Sintaks, makna, dan kesamaan struktur</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan kesamaan sintaksis dari kesamaan nilai untuk dua ekspresi yang berbeda bentuknya.
 - **Cakupan:** Pohon berbeda dapat menyatakan fungsi yang sama, misalnya x(y + z) dan xy + xz pada bilangan rasional.
@@ -29410,6 +30727,8 @@
 
 <details>
 <summary><strong>C. Traversal dan evaluasi rekursif</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengevaluasi pohon ekspresi dengan traversal postorder dan menghitung nilai pada titik tertentu.
@@ -29428,6 +30747,8 @@
 <details>
 <summary><strong>D. Substitusi pada pohon</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengganti variabel atau subekspresi dalam pohon tanpa mengubah bagian pohon yang lain.
 - **Cakupan:** Substitusi variabel dengan konstanta, substitusi subpohon, dan pembentukan pohon baru yang dipakai ulang.
@@ -29444,6 +30765,8 @@
 
 <details>
 <summary><strong>E. Kasus batas dan diagnosis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali pohon yang tidak terdefinisi, seperti pembagian dengan nol, dan menunjuk lokasinya.
@@ -29464,14 +30787,12 @@
 <details>
 <summary><strong>Bab 2: Normalisasi dan penyederhanaan ekspresi</strong></summary>
 
-**Fokus bab:** Bentuk normal sebagai representasi kanonik sehingga dua ekspresi polinomial dapat dibandingkan secara mekanis.
-
-**Capaian bab:** Pembaca dapat menulis ekspresi polinomial dalam bentuk normal dan menentukan kesamaan dua ekspresi dengan memeriksa bentuk normalnya.
-
-**Batas bab:** Normalisasi dibatasi pada polinomial atas bilangan bulat dan rasional; ekspresi dengan fungsi transendental tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bentuk normal sebagai representasi kanonik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan setiap polinomial dalam bentuk normal yang unik, sehingga perbandingan menjadi sederhana.
@@ -29490,6 +30811,8 @@
 <details>
 <summary><strong>B. Aturan penulisan ulang dan terminasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan aturan penulisan ulang secara berulang sampai tidak ada aturan yang dapat diterapkan lagi.
 - **Cakupan:** Aturan distributif, aturan pangkat, aturan nol dan satu, serta aturan penggabungan konstanta.
@@ -29506,6 +30829,8 @@
 
 <details>
 <summary><strong>C. Pengumpulan suku sejenis dan pengurutan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengumpulkan suku sejenis dan mengurutkannya agar bentuk normal menjadi kanonik.
@@ -29524,6 +30849,8 @@
 <details>
 <summary><strong>D. Contoh normalisasi dan pemeriksaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menormalisasi ekspresi campuran dan memeriksa hasilnya dengan substitusi.
 - **Cakupan:** Penjabaran hasil kali, penggabungan suku sejenis, dan pembuangan koefisien nol dalam satu urutan kerja.
@@ -29540,6 +30867,8 @@
 
 <details>
 <summary><strong>E. Kasus batas pada penyederhanaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menemukan kasus ketika penyederhanaan membuang informasi, misalnya pembagian dengan variabel yang bisa nol.
@@ -29560,14 +30889,12 @@
 <details>
 <summary><strong>Bab 3: Aritmetika polinomial eksak</strong></summary>
 
-**Fokus bab:** Aritmetika polinomial atas bilangan bulat dan rasional yang menjaga hasil tetap eksak.
-
-**Capaian bab:** Pembaca dapat menjumlahkan dan mengalikan polinomial dengan representasi dense dan sparse serta menghitung biaya operasinya.
-
-**Batas bab:** Aritmetika dibahas untuk koefisien dalam bilangan bulat dan rasional; koefisien dalam medan hingga dibahas di Buku 22.
+**Catatan:**
 
 <details>
 <summary><strong>A. Representasi dense dan sparse</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memilih representasi dense atau sparse untuk polinomial dan menjelaskan konsekuensi biayanya.
@@ -29586,6 +30913,8 @@
 <details>
 <summary><strong>B. Penjumlahan dan perkalian eksak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjumlahkan dan mengalikan dua polinomial atas bilangan rasional tanpa galat pembulatan.
 - **Cakupan:** Penjumlahan koefisien sejenis dan perkalian dengan konvolusi koefisien.
@@ -29602,6 +30931,8 @@
 
 <details>
 <summary><strong>C. Metode perkalian naif dan Karatsuba</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung biaya perkalian naif dan memahami gagasan dasar pemecahan Karatsuba.
@@ -29620,6 +30951,8 @@
 <details>
 <summary><strong>D. Contoh penjumlahan dan perkalian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjalankan rangkaian penjumlahan dan perkalian pada contoh bertingkat dan memeriksa hasilnya.
 - **Cakupan:** Dua polinomial dengan koefisien rasional diolah berurutan, lalu hasilnya diperiksa dengan substitusi.
@@ -29636,6 +30969,8 @@
 
 <details>
 <summary><strong>E. Kasus batas dan pembatalan koefisien</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali kasus ketika koefisien utama saling membatalkan dan derajat hasil menurun.
@@ -29656,14 +30991,12 @@
 <details>
 <summary><strong>Bab 4: Evaluasi polinomial dan interpolasi</strong></summary>
 
-**Fokus bab:** Evaluasi polinomial secara efisien dan rekonstruksi polinomial dari nilai-nilainya melalui interpolasi.
-
-**Capaian bab:** Pembaca dapat mengevaluasi polinomial dengan skema Horner dan membangun polinomial dari titik-titik yang diberikan.
-
-**Batas bab:** Interpolasi dibatasi pada titik berbeda atas bilangan rasional; galat numerik dan titik kompleks tidak dibahas pada bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi evaluasi dan titik uji</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan apa yang dimaksud evaluasi polinomial di suatu titik dan kapan hasilnya sah.
@@ -29682,6 +31015,8 @@
 <details>
 <summary><strong>B. Skema Horner</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengevaluasi polinomial berderajat n dengan n perkalian dan n penjumlahan memakai skema Horner.
 - **Cakupan:** Penataan ulang polinomial menjadi bentuk bersarang, lalu evaluasi dari dalam ke luar.
@@ -29698,6 +31033,8 @@
 
 <details>
 <summary><strong>C. Interpolasi Lagrange</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membangun polinomial berderajat paling banyak n yang melalui n+1 titik berbeda dengan rumus Lagrange.
@@ -29716,6 +31053,8 @@
 <details>
 <summary><strong>D. Interpolasi Newton dan selisih terbagi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung selisih terbagi dan menulis polinomial interpolasi dalam bentuk Newton.
 - **Cakupan:** Selisih terbagi orde pertama dan orde lebih tinggi, serta penambahan titik baru tanpa menghitung ulang semuanya.
@@ -29732,6 +31071,8 @@
 
 <details>
 <summary><strong>E. Kasus batas dan titik berulang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali kasus ketika titik interpolasi berulang atau derajat polinomial tidak diketahui.
@@ -29752,14 +31093,12 @@
 <details>
 <summary><strong>Bab 5: Algoritma pembagian polinomial</strong></summary>
 
-**Fokus bab:** Pembagian polinomial dengan sisa, termasuk pembagian semu ketika koefisien utama pembagi bukan satuan.
-
-**Capaian bab:** Pembaca dapat menghitung hasil bagi dan sisa, serta menjelaskan kapan pembagian semu diperlukan.
-
-**Batas bab:** Pembagian diuraikan untuk pembagi tidak nol; pembahasan gcd dan algoritma Euclid berada di Bab 6.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pembagian dengan sisa atas medan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung hasil bagi dan sisa untuk pembagian polinomial ketika koefisien utama pembagi dapat dibalik.
@@ -29778,6 +31117,8 @@
 <details>
 <summary><strong>B. Keunikan hasil bagi dan sisa</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa hasil bagi dan sisa atas medan ditentukan secara tunggal oleh f dan g.
 - **Cakupan:** Argumen keunikan dengan selisih dua representasi, serta akibatnya bagi kesamaan polinomial.
@@ -29794,6 +31135,8 @@
 
 <details>
 <summary><strong>C. Pembagian semu pada koefisien bulat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat melakukan pembagian semu bila koefisien utama pembagi bukan satuan dalam bilangan bulat.
@@ -29812,6 +31155,8 @@
 <details>
 <summary><strong>D. Pembagian dengan pembagi berderajat tinggi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa kapan pembagian menghasilkan hasil bagi nol dan sisa sama dengan dividen.
 - **Cakupan:** Pembagi berderajat lebih tinggi dari dividen, pembagi konstan, dan pembagian dengan pembagi nol yang dilarang.
@@ -29828,6 +31173,8 @@
 
 <details>
 <summary><strong>E. Kasus batas dan galat pembagian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali kesalahan umum pembagian polinomial, seperti koefisien utama yang tidak dibalik atau derajat yang salah.
@@ -29848,14 +31195,12 @@
 <details>
 <summary><strong>Bab 6: Algoritma Euclid untuk polinomial</strong></summary>
 
-**Fokus bab:** Algoritma Euclid untuk polinomial, termasuk normalisasi monik, bentuk diperluas, dan pembagian semu pada koefisien bulat.
-
-**Capaian bab:** Pembaca dapat menghitung pembagi persekutuan terbesar dua polinomial dan menyatakannya sebagai kombinasi polinomial kedua asal.
-
-**Batas bab:** Bab ini membahas gcd atas medan dan atas bilangan bulat dengan konten; pemfaktoran polinomial berada di Bab 7.
+**Catatan:**
 
 <details>
 <summary><strong>A. Gcd polinomial dan normalisasi monik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendefinisikan pembagi persekutuan terbesar dua polinomial dan menormalkannya menjadi monik.
@@ -29874,6 +31219,8 @@
 <details>
 <summary><strong>B. Algoritma Euclid dengan sisa</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjalankan algoritma Euclid dengan sisa untuk memperoleh gcd dua polinomial.
 - **Cakupan:** Iterasi gcd(f, g) = gcd(g, f mod g) hingga sisa nol, lalu gcd adalah sisa tak nol terakhir.
@@ -29890,6 +31237,8 @@
 
 <details>
 <summary><strong>C. Euclid diperluas dan identitas Bezout</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan gcd sebagai kombinasi polinomial s f + t g dengan algoritma Euclid diperluas.
@@ -29908,6 +31257,8 @@
 <details>
 <summary><strong>D. Pembagian semu dalam algoritma gcd</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjalankan algoritma gcd pada koefisien bulat tanpa keluar dari bilangan bulat.
 - **Cakupan:** Sisa semu prem(f, g) dan penghapusan konten pada setiap langkah agar koefisien tetap kecil.
@@ -29924,6 +31275,8 @@
 
 <details>
 <summary><strong>E. Kasus batas dan konten polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan gcd atas bilangan rasional dari gcd atas bilangan bulat dengan konten.
@@ -29944,14 +31297,12 @@
 <details>
 <summary><strong>Bab 7: Algoritma faktorisasi dan uji irreduksibilitas</strong></summary>
 
-**Fokus bab:** Algoritma faktorisasi dan uji irreduksibilitas atas bilangan bulat dan rasional dengan lemma Gauss dan kriteria akar.
-
-**Capaian bab:** Pembaca dapat memfaktorkan polinomial bilangan bulat sederhana, memeriksa irreduksibilitas, dan menjelaskan langkah yang dipakai.
-
-**Batas bab:** Algoritma faktorisasi lengkap berskala besar, seperti metode Zassenhaus dan LLL, tidak dibahas pada bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Konten, bagian primitif, dan faktorisasi awal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memisahkan konten dan bagian primitif sebagai langkah awal sebelum mencari faktor.
@@ -29970,6 +31321,8 @@
 <details>
 <summary><strong>B. Lemma Gauss</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan lemma Gauss dan memakainya untuk memindahkan pemfaktoran dari Q ke Z.
 - **Cakupan:** Hasil kali dua polinomial primitif tetap primitif, sehingga faktorisasi atas Q dapat dinormalkan ke Z.
@@ -29986,6 +31339,8 @@
 
 <details>
 <summary><strong>C. Kriteria Eisenstein</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan kriteria Eisenstein untuk membuktikan irreduksibilitas polinomial atas Q.
@@ -30004,6 +31359,8 @@
 <details>
 <summary><strong>D. Uji akar rasional</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mencari akar rasional polinomial bilangan bulat dengan teorema akar rasional.
 - **Cakupan:** Teorema akar rasional, kandidat p/q dari pembagi konstanta dan koefisien utama.
@@ -30020,6 +31377,8 @@
 
 <details>
 <summary><strong>E. Kasus batas derajat empat dan pengecualian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali polinomial yang tidak memiliki akar rasional tetapi tetap tereduksi atas Q.
@@ -30040,14 +31399,12 @@
 <details>
 <summary><strong>Bab 8: Aritmetika bilangan bulat besar dan koefisien</strong></summary>
 
-**Fokus bab:** Aritmetika bilangan bulat besar sebagai biaya koefisien, termasuk pertumbuhan koefisien pada algoritma Euclid dan pemakaian modular.
-
-**Capaian bab:** Pembaca dapat memperkirakan ukuran koefisien hasil dan memilih metode modular atau pembagian semu untuk menjaga biaya tetap terkendali.
-
-**Batas bab:** Algoritma perkalian bilangan besar yang rumit dan implementasi pustaka aritmetika tidak dibahas; fokusnya pada biaya dan pilihan metode.
+**Catatan:**
 
 <details>
 <summary><strong>A. Representasi bilangan besar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana bilangan bulat besar disimpan sebagai daftar digit atau limb dalam basis tertentu.
@@ -30066,6 +31423,8 @@
 <details>
 <summary><strong>B. Pertumbuhan koefisien pada Euclid</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengamati bahwa koefisien hasil algoritma Euclid dapat membesar jauh lebih cepat daripada input.
 - **Cakupan:** Pertumbuhan koefisien pada sisa dan pada koefisien Bezout, serta pengendaliannya dengan konten.
@@ -30082,6 +31441,8 @@
 
 <details>
 <summary><strong>C. Metode modular dan teorema sisa Cina</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung hasil dalam beberapa modulus kecil lalu merekonstruksi hasil dengan teorema sisa Cina.
@@ -30100,6 +31461,8 @@
 <details>
 <summary><strong>D. Penggunaan pembagian semu untuk menjaga bilangan bulat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memilih pembagian semu ketika pembagian bilangan rasional akan membesarkan pembilang dan penyebut.
 - **Cakupan:** Pembagian semu sebagai alternatif pembagian rasional, serta biaya kelipatan lc(g)^k yang dihasilkan.
@@ -30116,6 +31479,8 @@
 
 <details>
 <summary><strong>E. Kesalahan overflow dan batas ukuran</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendeteksi overflow pada koefisien yang melebihi kapasitas tipe bilangan tetap.
@@ -30136,14 +31501,12 @@
 <details>
 <summary><strong>Bab 9: Eliminasi variabel pada sistem polinomial</strong></summary>
 
-**Fokus bab:** Eliminasi variabel pada sistem polinomial dua variabel dengan resultan sebagai alat proyeksi.
-
-**Capaian bab:** Pembaca dapat menghitung resultan dua polinomial dan memakainya untuk mengeliminasi satu variabel dari sistem sederhana.
-
-**Batas bab:** Eliminasi pada sistem berdimensi tinggi dan algoritma resultan multivariat lengkap tidak dibahas pada bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Sistem polinomial dan proyeksi eliminasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan tujuan eliminasi: menghilangkan satu variabel untuk memperoleh persamaan dalam variabel lain.
@@ -30162,6 +31525,8 @@
 <details>
 <summary><strong>B. Resultan sebagai uji akar bersama</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan resultan sebagai determinan yang bernilai nol jika dua polinomial memiliki akar bersama.
 - **Cakupan:** Matriks Sylvester, determinannya sebagai resultan, dan hubungan dengan akar bersama.
@@ -30178,6 +31543,8 @@
 
 <details>
 <summary><strong>C. Eliminasi dengan resultan pada sistem dua variabel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengeliminasi satu variabel dari sistem dua persamaan dengan menghitung resultan terhadap variabel itu.
@@ -30196,6 +31563,8 @@
 <details>
 <summary><strong>D. Pemeriksaan solusi hasil eliminasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa setiap kandidat solusi dengan mensubstitusikannya kembali ke sistem asal.
 - **Cakupan:** Substitusi balik, pencatatan pasangan (x, y), dan penolakan kandidat yang tidak memenuhi kedua persamaan.
@@ -30212,6 +31581,8 @@
 
 <details>
 <summary><strong>E. Kasus batas koefisien utama dan faktor persekutuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali kasus ketika resultan nol bukan karena akar bersama, tetapi karena koefisien utama atau faktor persekutuan.
@@ -30232,14 +31603,12 @@
 <details>
 <summary><strong>Bab 10: Basis Gröbner sebagai pengantar konseptual</strong></summary>
 
-**Fokus bab:** Basis Gröbner sebagai pengantar konseptual untuk masalah keanggotaan ideal dan eliminasi pada banyak variabel.
-
-**Capaian bab:** Pembaca dapat menjelaskan apa yang dijamin basis Gröbner, membaca leading term, dan memeriksa keanggotaan ideal pada contoh kecil.
-
-**Batas bab:** Pembuktian teori basis Gröbner tingkat lanjut dan implementasi algoritma Buchberger yang efisien tidak dibahas; bab ini bersifat pengantar konseptual.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ideal dan masalah keanggotaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan masalah keanggotaan ideal: apakah suatu polinomial termasuk dalam ideal yang dibangkitkan generator tertentu.
@@ -30258,6 +31627,8 @@
 <details>
 <summary><strong>B. Urutan monomial dan leading term</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memilih urutan monomial dan menentukan leading term setiap polinomial terhadap urutan itu.
 - **Cakupan:** Urutan monomial total, leading term, leading coefficient, dan contoh pada banyak variabel.
@@ -30274,6 +31645,8 @@
 
 <details>
 <summary><strong>C. Pembagian multivariat dan S-polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membagi polinomial dengan himpunan pembagi banyak variabel dan memahami arti sisa pembagian.
@@ -30292,6 +31665,8 @@
 <details>
 <summary><strong>D. Contoh basis Gröbner kecil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan basis Gröbner untuk ideal kecil dan menjelaskan mengapa basis itu memenuhi definisi.
 - **Cakupan:** Ideal yang dibangkitkan dua polinomial linear, basis Gröbner dengan urutan lex, dan keanggotaan sebagai uji akhir.
@@ -30308,6 +31683,8 @@
 
 <details>
 <summary><strong>E. Kasus batas dan biaya komputasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali bahwa basis Gröbner bergantung urutan dan biaya perhitungannya dapat sangat besar.
@@ -30328,14 +31705,12 @@
 <details>
 <summary><strong>Bab 11: Urutan monomial dan dampak representasi</strong></summary>
 
-**Fokus bab:** Urutan monomial sebagai pilihan yang menentukan suku utama, pembagian, dan bentuk basis Gröbner.
-
-**Capaian bab:** Pembaca dapat membandingkan monomial menurut lex, grlex, dan grevlex, menentukan suku utama polinomial, dan menjelaskan mengapa pilihan urutan mengubah hasil algoritma.
-
-**Batas bab:** Bab ini tidak membuktikan keberhentian semua algoritma berbasis urutan monomial secara umum. Pembahasan dibatasi pada urutan yang dipakai dalam buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Monomial dan urutan lex</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membandingkan dua monomial dalam urutan lex dengan membandingkan pangkat variabel pertama yang berbeda.
@@ -30354,6 +31729,8 @@
 <details>
 <summary><strong>B. Urutan grlex dan grevlex</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membandingkan monomial berderajat total berbeda dan berderajat sama dengan grlex dan grevlex.
 - **Cakupan:** Urutan berdasarkan derajat total, dengan tiebreaker berupa lex atau aturan terbalik pada grevlex.
@@ -30370,6 +31747,8 @@
 
 <details>
 <summary><strong>C. Suku utama dan koefisien terdepan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan suku utama, monomial utama, dan koefisien utama dari polinomial terhadap urutan tertentu.
@@ -30388,6 +31767,8 @@
 <details>
 <summary><strong>D. Urutan dan algoritma pembagian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa hasil pembagian multivariat bergantung pada urutan monomial yang dipilih.
 - **Cakupan:** Pembagian multivariat dengan himpunan pembagi terurut dan sisa yang tidak dapat dibagi lagi.
@@ -30404,6 +31785,8 @@
 
 <details>
 <summary><strong>E. Dampak urutan pada representasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana perubahan urutan memengaruhi representasi polinomial yang sama.
@@ -30424,14 +31807,12 @@
 <details>
 <summary><strong>Bab 12: Subresultan dan perhitungan gcd</strong></summary>
 
-**Fokus bab:** Subresultan dan resultan sebagai alat untuk eliminasi variabel dan perhitungan gcd polinomial.
-
-**Capaian bab:** Pembaca dapat membentuk matriks Sylvester, menghitung resultan dua polinomial, dan menjelaskan hubungan resultan dengan akar bersama dan gcd.
-
-**Batas bab:** Bab ini membatasi pembahasan pada resultan dua polinomial dan subresultan dasar. Algoritma subresultan umum dan analisis kompleksitasnya tidak dibahas secara lengkap.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks Sylvester dan resultan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun matriks Sylvester dari dua polinomial dalam satu variabel dan menghitung determinannya.
@@ -30450,6 +31831,8 @@
 <details>
 <summary><strong>B. Subresultan dasar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan subresultan sebagai determinan submatriks Sylvester yang menghasilkan polinomial, bukan hanya skalar.
 - **Cakupan:** Subresultan ke-j sebagai polinomial yang diperoleh dari determinan submatriks tertentu.
@@ -30466,6 +31849,8 @@
 
 <details>
 <summary><strong>C. Resultan dan akar bersama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa resultan nol menandakan adanya akar bersama jika koefisien utama tidak nol.
@@ -30484,6 +31869,8 @@
 <details>
 <summary><strong>D. Gcd melalui subresultan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan subresultan untuk mencari gcd polinomial dalam kondisi generik.
 - **Cakupan:** Gcd dua polinomial sebagai pembagi persekutuan terbesar dan hubungannya dengan subresultan pertama yang tidak nol.
@@ -30500,6 +31887,8 @@
 
 <details>
 <summary><strong>E. Eliminasi variabel dengan resultan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan resultan untuk mengeliminasi satu variabel dari sistem dua persamaan polinomial.
@@ -30520,14 +31909,12 @@
 <details>
 <summary><strong>Bab 13: Perbandingan komputasi eksak dan floating-point</strong></summary>
 
-**Fokus bab:** Perbedaan komputasi eksak dan floating-point dalam aljabar, termasuk pembulatan, sensitivitas akar, dan uji nol.
-
-**Capaian bab:** Pembaca dapat memilih antara aritmetika eksak dan numerik untuk tugas tertentu, serta menjelaskan risiko pembulatan pada polinomial.
-
-**Batas bab:** Bab ini tidak membahas analisis galat numerik lanjutan atau algoritma pencarian akar numerik tertentu. Fokusnya adalah perbedaan konseptual dan contoh kecil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Representasi bilangan eksak dan pecahan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa bilangan rasional dapat direpresentasikan secara eksak pada komputasi simbolik.
@@ -30546,6 +31933,8 @@
 <details>
 <summary><strong>B. Pembulatan dan kehilangan presisi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali sumber galat pembulatan dan dampaknya pada hasil perhitungan polinomial.
 - **Cakupan:** Pembulatan pada aritmetika titik-mengambang dan galat yang terakumulasi selama perhitungan.
@@ -30562,6 +31951,8 @@
 
 <details>
 <summary><strong>C. Sensitivitas akar polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa akar berganda sangat sensitif terhadap perubahan kecil pada koefisien.
@@ -30580,6 +31971,8 @@
 <details>
 <summary><strong>D. Uji nol dan kesamaan polinomial</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa uji nol pada aritmetika eksak memberi jawaban pasti untuk kesamaan polinomial.
 - **Cakupan:** Uji kesamaan dua polinomial dengan memeriksa apakah selisihnya sama dengan nol secara eksak.
@@ -30596,6 +31989,8 @@
 
 <details>
 <summary><strong>E. Memilih mode komputasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memilih antara komputasi eksak dan numerik sesuai tujuan dan batas galat yang dapat diterima.
@@ -30616,14 +32011,12 @@
 <details>
 <summary><strong>Bab 14: Biaya algoritmik, ledakan ekspresi, dan optimasi</strong></summary>
 
-**Fokus bab:** Biaya algoritmik komputasi simbolik, ledakan ekspresi, dan teknik optimasi yang menjaga ketepatan hasil.
-
-**Capaian bab:** Pembaca dapat menghitung biaya operasi dasar pada polinomial, mengenali ledakan ekspresi, dan memilih teknik optimasi yang tidak mengubah hasil.
-
-**Batas bab:** Bab ini tidak membahas analisis kompleksitas tingkat lanjut atau implementasi sistem aljabar komputer tertentu. Pembahasan berfokus pada perhitungan operasi dasar dan contoh kecil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Notasi biaya dan operasi dasar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung jumlah operasi aritmetika dasar yang dibutuhkan suatu algoritma pada polinomial.
@@ -30642,6 +32035,8 @@
 <details>
 <summary><strong>B. Evaluasi Horner dan efisiensi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membandingkan evaluasi polinomial secara langsung dan dengan metode Horner.
 - **Cakupan:** Metode Horner mengevaluasi polinomial berderajat n dengan bentuk bersarang, menggunakan n perkalian dan n penjumlahan.
@@ -30658,6 +32053,8 @@
 
 <details>
 <summary><strong>C. Ledakan ekspresi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali ledakan ekspresi, yaitu pertumbuhan ukuran representasi yang jauh melampaui ukuran masukan.
@@ -30676,6 +32073,8 @@
 <details>
 <summary><strong>D. Optimasi dengan berbagi subekspresi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana menyimpan subekspresi yang berulang dapat mengurangi biaya perhitungan.
 - **Cakupan:** Subekspresi bersama dihitung sekali lalu digunakan kembali pada beberapa tempat dalam perhitungan.
@@ -30692,6 +32091,8 @@
 
 <details>
 <summary><strong>E. Biaya kasus terburuk dan rata-rata</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan biaya kasus terburuk dengan biaya kasus rata-rata pada algoritma simbolik.
@@ -30712,14 +32113,12 @@
 <details>
 <summary><strong>Bab 15: Pengujian keluaran simbolik dan reproduksibilitas</strong></summary>
 
-**Fokus bab:** Pengujian keluaran simbolik dan reproduksibilitas hasil komputasi aljabar.
-
-**Capaian bab:** Pembaca dapat memverifikasi keluaran simbolik dengan uji silang, uji acak, dan pencatatan parameter, serta menjelaskan batas setiap metode verifikasi.
-
-**Batas bab:** Bab ini tidak membahas sertifikasi perangkat lunak atau audit kode formal. Pembahasan berfokus pada metode verifikasi matematis dan pencatatan hasil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Uji silang dengan substitusi dan perkalian balik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memverifikasi hasil faktorisasi atau pembagian dengan mengalikan kembali dan membandingkan hasilnya.
@@ -30738,6 +32137,8 @@
 <details>
 <summary><strong>B. Uji acak dan batas kesalahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bagaimana uji acak memeriksa kesamaan polinomial dengan peluang kesalahan terbatas.
 - **Cakupan:** Uji acak mengevaluasi polinomial di titik acak dari himpunan terhingga untuk mendeteksi selisih yang tidak nol.
@@ -30754,6 +32155,8 @@
 
 <details>
 <summary><strong>C. Uji sampel tunggal dan kasus khusus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa uji pada satu titik tidak cukup untuk membuktikan kesamaan dua polinomial.
@@ -30772,6 +32175,8 @@
 <details>
 <summary><strong>D. Reproduksibilitas dan pencatatan parameter</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mencatat parameter dan urutan langkah sehingga hasil komputasi dapat diulang dengan hasil yang sama.
 - **Cakupan:** Reproduksibilitas memerlukan pencatatan urutan monomial, presisi, versi algoritma, dan nilai acak yang dipakai.
@@ -30789,6 +32194,8 @@
 <details>
 <summary><strong>E. Pelaporan hasil dan batas klaim</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun laporan hasil simbolik yang menyatakan metode verifikasi dan batas klaim yang didukung.
 - **Cakupan:** Laporan memuat klaim, metode verifikasi, asumsi, dan batas kesalahan atau ruang lingkup pemeriksaan.
@@ -30805,44 +32212,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 22: Aljabar untuk Kode dan Kriptografi: Medan Hingga dan Struktur Modular</strong></summary>
-
-**Fokus:** Aljabar untuk Kode dan Kriptografi: kelas residu, grup perkalian modular, medan hingga, polinomial atas medan hingga, kode linear dan siklik, matriks generator dan pemeriksa, sindrom, jarak Hamming, BCH dan Reed-Solomon pengantar, serta konsep kunci publik.
-
-**Level:** Menengah hingga lanjut
-
-**Posisi dalam seri:** Buku kedua puluh dua cabang Aljabar, sesudah Buku 21. Buku 21 Bab 5 sampai Bab 7 dan Bab 13 dirujuk untuk pembagian, Euclid, irreduksibilitas, dan sensitivitas numerik. Buku ini tidak bergantung pada Buku 23 atau Buku 24.
-
-**Prasyarat:** Aritmetika dasar dan urutan operasi (Buku 01), polinomial (Buku 03), matriks dan rank (Buku 06), grup dan subgrup (Buku 11), serta gelanggang, ideal, dan gelanggang hasil bagi (Buku 12), Buku 21 Bab 5–7 (pembagian, gcd, dan faktorisasi polinomial), dan Buku 21 Bab 13 (representasi eksak dan galat numerik). Konsep F^n, basis, dan dimensi diperkenalkan lokal pada Bab 7 buku ini; rujukan lanjut: Buku 14 Bab 3.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 dan Bab 12 sampai Bab 14 (modular, medan hingga, kode linear dan siklik, pertukaran kunci, logaritma diskret, dan prinsip kunci publik). Pengayaan: Bab 11 (BCH dan Reed-Solomon sebagai pengantar) dan Bab 15 (validasi dan batas klaim).
-
-**Tujuan buku:** Menghubungkan struktur modular dan medan hingga dengan kode koreksi kesalahan serta prinsip kriptografi.
-
-**Cakupan:** Kelas residu, grup perkalian modular, medan hingga, polinomial atas medan hingga, kode linear/siklik, matriks generator/pemeriksa, sindrom, jarak Hamming, BCH/Reed-Solomon pengantar, dan konsep kunci publik.
-
-**Batas cakupan:** Tidak menyatakan keamanan skema hanya dari operasi aljabar; protokol lengkap, implementasi kriptografi, dan analisis ancaman tingkat lanjut di luar cakupan.
-
-**Hasil belajar:** Menghitung kelas residu dan invers modular; membangun medan hingga pada contoh; memeriksa kode linear melalui matriks generator/pemeriksa; menghitung sindrom dan jarak Hamming; menjelaskan batas klaim keamanan kriptografi.
-
-**Pola evaluasi:** Nilai operasi modular, konstruksi medan hingga, sindrom/kode, serta pemisahan prinsip matematis dari klaim keamanan.
+## Aljabar untuk Kode dan Kriptografi: Medan Hingga dan Struktur Modular
 
 <details>
 <summary><strong>Bab 1: Aritmetika modular dan kelas residu</strong></summary>
 
-**Fokus bab:** Aritmetika modular sebagai dasar kelas residu, operasi pada Z_n, dan teorema sisa Cina pada kasus sederhana.
-
-**Capaian bab:** Pembaca dapat menghitung kelas residu, menjumlahkan dan mengalikan dalam modulo n, mencari invers ketika ada, dan menyelesaikan sistem kongruensi sederhana.
-
-**Batas bab:** Bab ini tidak membahas teori bilangan analitik atau algoritma faktorisasi bilangan besar. Pembahasan dibatasi pada modulus kecil dan contoh yang dapat dihitung tangan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kongruensi dan kelas residu</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan apakah dua bilangan bulat kongruen modulo n dan menulis kelas residunya.
@@ -30861,6 +32243,8 @@
 <details>
 <summary><strong>B. Penjumlahan dan perkalian modulo n</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung penjumlahan dan perkalian dalam Z_n dan menuliskan hasilnya sebagai wakil dari 0 sampai n − 1.
 - **Cakupan:** Penjumlahan dan perkalian kelas residu didefinisikan dengan mengambil wakil dan mengambil sisa pembagian.
@@ -30877,6 +32261,8 @@
 
 <details>
 <summary><strong>C. Invers modular dan kongruensi linear</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mencari invers modular suatu elemen atau menjelaskan mengapa invers tidak ada.
@@ -30895,6 +32281,8 @@
 <details>
 <summary><strong>D. Teorema sisa Cina pada kasus sederhana</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyelesaikan dua kongruensi dengan modulus yang saling prima dan menyatakan solusinya modulo hasil kali modulus.
 - **Cakupan:** Teorema sisa Cina menyatakan solusi unik modulo hasil kali modulus jika modulus saling prima.
@@ -30911,6 +32299,8 @@
 
 <details>
 <summary><strong>E. Pangkat modular dan sifat dasar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung pangkat modular dengan cepat dan menjelaskan kegunaan kecil teorema Fermat.
@@ -30931,14 +32321,12 @@
 <details>
 <summary><strong>Bab 2: Grup perkalian modular dan invers</strong></summary>
 
-**Fokus bab:** Grup perkalian modular dari elemen yang memiliki invers, serta orde elemen dan teorema Euler.
-
-**Capaian bab:** Pembaca dapat menentukan elemen grup perkalian modular, menghitung orde elemen, dan memakai teorema Euler untuk menyederhanakan pangkat.
-
-**Batas bab:** Bab ini membatasi pembahasan pada modulus kecil. Struktur grup perkalian modular umum dan bukti teorema Euler lanjutan tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Himpunan unit modulo n</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan himpunan unit Z_n^* dan membedakan elemen unit dari elemen yang bukan unit.
@@ -30957,6 +32345,8 @@
 <details>
 <summary><strong>B. Grup perkalian sebagai struktur</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa aksioma grup pada Z_n^* dan menjelaskan elemen identitas serta inversnya.
 - **Cakupan:** Z_n^* memenuhi aksioma grup: tertutup, asosiatif, memiliki identitas 1, dan setiap elemen memiliki invers.
@@ -30973,6 +32363,8 @@
 
 <details>
 <summary><strong>C. Orde elemen dalam grup perkalian</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung orde elemen dalam Z_n^* sebagai bilangan bulat positif terkecil dengan pangkat sama dengan 1.
@@ -30991,6 +32383,8 @@
 <details>
 <summary><strong>D. Teorema Euler dan penyederhanaan pangkat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memakai teorema Euler untuk menyederhanakan pangkat modulo n ketika gcd(a, n) = 1.
 - **Cakupan:** Jika gcd(a, n) = 1, maka a^{φ(n)} ≡ 1 (mod n). Teorema ini merupakan generalisasi teorema kecil Fermat.
@@ -31007,6 +32401,8 @@
 
 <details>
 <summary><strong>E. Invers dalam grup dan algoritma Euclid</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mencari invers dalam Z_n^* dengan algoritma Euclid yang diperluas dan memeriksa hasilnya.
@@ -31027,14 +32423,12 @@
 <details>
 <summary><strong>Bab 3: Medan hingga prima</strong></summary>
 
-**Fokus bab:** Medan hingga berorde prima, peran bilangan prima pada Z_p, dan pembedaan gelanggang yang merupakan medan dari yang bukan.
-
-**Capaian bab:** Pembaca dapat membedakan Z_p sebagai medan dari Z_n komposit, memeriksa keberadaan invers, dan menghitung operasi pada medan Z_p kecil.
-
-**Batas bab:** Bab ini hanya membahas medan Z_p untuk bilangan prima p kecil. Medan hingga dengan orde pangkat prima umum dibahas pada bab berikutnya.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi medan dan ciri Z_p</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa Z_p adalah medan untuk bilangan prima p dan menjelaskan syarat medan.
@@ -31053,6 +32447,8 @@
 <details>
 <summary><strong>B. Gelanggang bukan medan dan pembagi nol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengidentifikasi pembagi nol dalam Z_n komposit dan menjelaskan mengapa Z_n bukan medan.
 - **Cakupan:** Pembagi nol adalah elemen tak nol a dengan b tak nol sehingga a · b = 0.
@@ -31069,6 +32465,8 @@
 
 <details>
 <summary><strong>C. Operasi pada medan F_5 dan F_7</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung penjumlahan, perkalian, dan pembagian di medan Z_p kecil.
@@ -31087,6 +32485,8 @@
 <details>
 <summary><strong>D. Grup perkalian medan dan generator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan grup perkalian F_p^* dan mencari generator sederhana untuk p kecil.
 - **Cakupan:** F_p^* = F_p ∖ {0} adalah grup perkalian terhadap operasi medan. Generator adalah elemen dengan orde p − 1.
@@ -31103,6 +32503,8 @@
 
 <details>
 <summary><strong>E. Medan hingga dan batasan ukurannya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa medan hingga harus memiliki orde pangkat prima, dan Z_p hanya memberi orde p.
@@ -31123,14 +32525,12 @@
 <details>
 <summary><strong>Bab 4: Konstruksi medan hingga melalui polinomial</strong></summary>
 
-**Fokus bab:** Konstruksi medan hingga sebagai gelanggang hasil bagi polinomial oleh polinomial irreduksibel.
-
-**Capaian bab:** Pembaca dapat membangun F_4 dan F_8 dari polinomial irreduksibel, menghitung perkalian dalam representasi polinomial, dan mencari invers elemen tak nol.
-
-**Batas bab:** Bab ini hanya membahas konstruksi untuk F_2 dengan polinomial berderajat kecil. Konstruksi umum untuk berbagai karakteristik dibahas secara terbatas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Gelanggang hasil bagi oleh polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membentuk gelanggang hasil bagi F[x]/(p(x)) dan menuliskan elemennya sebagai polinomial dengan derajat lebih kecil dari derajat p.
@@ -31149,6 +32549,8 @@
 <details>
 <summary><strong>B. Syarat irreduksibilitas untuk medan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa F[x]/(p(x)) adalah medan jika dan hanya jika p(x) irreduksibel.
 - **Cakupan:** Polinomial irreduksibel adalah polinomial tak konstan yang tidak dapat ditulis sebagai hasil kali dua polinomial berderajat lebih kecil.
@@ -31165,6 +32567,8 @@
 
 <details>
 <summary><strong>C. Medan F_4 sebagai contoh</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membangun F_4 dari F_2[x]/(x^2 + x + 1) dan menghitung seluruh operasi pada empat elemennya.
@@ -31183,6 +32587,8 @@
 <details>
 <summary><strong>D. Medan F_8 dan elemen primitif</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membangun F_8 dari F_2[x]/(x^3 + x + 1) dan menunjukkan bahwa α adalah elemen primitif.
 - **Cakupan:** F_8 terdiri atas delapan kombinasi koefisien biner polinomial berderajat kurang dari 3 di atas F_2.
@@ -31199,6 +32605,8 @@
 
 <details>
 <summary><strong>E. Ideal maksimal dan medan hasil bagi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa gelanggang hasil bagi oleh ideal maksimal adalah medan.
@@ -31219,14 +32627,12 @@
 <details>
 <summary><strong>Bab 5: Polinomial di atas medan hingga</strong></summary>
 
-**Fokus bab:** Polinomial atas medan hingga, termasuk jumlah akar, faktorisasi, gcd, dan pemeriksaan kuadrat bebas.
-
-**Capaian bab:** Pembaca dapat menghitung pembagian dan gcd polinomial atas F_2, memfaktorkan polinomial kecil, dan menjelaskan batas jumlah akar pada medan hingga.
-
-**Batas bab:** Bab ini hanya membahas polinomial berderajat kecil atas F_2 dan F_p. Algoritma faktorisasi berskala besar tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Jumlah akar dan batas derajat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial tak nol berderajat d atas medan memiliki paling banyak d akar.
@@ -31245,6 +32651,8 @@
 <details>
 <summary><strong>B. Faktorisasi polinomial atas F_2</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan polinomial kecil atas F_2 dengan memeriksa akar dan pembagian oleh polinomial irreduksibel.
 - **Cakupan:** Faktorisasi polinomial atas F_2 adalah penulisan sebagai hasil kali polinomial irreduksibel dengan koefisien di F_2.
@@ -31261,6 +32669,8 @@
 
 <details>
 <summary><strong>C. Gcd dan pembagian atas medan hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung pembagian dan gcd polinomial atas F_2 dengan algoritma Euclid.
@@ -31279,6 +32689,8 @@
 <details>
 <summary><strong>D. Kuadrat bebas dan akar berganda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa apakah polinomial kuadrat bebas dan menjelaskan hubungannya dengan akar berganda.
 - **Cakupan:** Polinomial kuadrat bebas tidak memiliki faktor kuadrat, yaitu tidak ada faktor g dengan g^2 membagi f.
@@ -31295,6 +32707,8 @@
 
 <details>
 <summary><strong>E. Polinomial pembagi x^n − 1</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan x^n − 1 untuk n kecil atas F_2 dan memakai hasilnya pada pembahasan kode siklik.
@@ -31315,14 +32729,12 @@
 <details>
 <summary><strong>Bab 6: Akar satuan dan struktur grup hingga</strong></summary>
 
-**Fokus bab:** Akar satuan dalam medan hingga dan struktur grup perkalian sebagai grup siklik.
-
-**Capaian bab:** Pembaca dapat menentukan akar satuan dalam F_q, menghitung orde elemen, dan menjelaskan mengapa grup perkalian medan hingga bersifat siklik.
-
-**Batas bab:** Bab ini tidak membuktikan struktur siklik grup perkalian medan hingga secara umum dengan semua detail. Pembahasan memakai contoh kecil dan argumen orde elemen.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi akar satuan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan akar satuan ke-n di medan F dengan mencari elemen yang memenuhi x^n = 1.
@@ -31341,6 +32753,8 @@
 <details>
 <summary><strong>B. Orde elemen dalam medan hingga</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung orde elemen dalam F_q^* dan menjelaskan bahwa orde setiap elemen membagi q − 1.
 - **Cakupan:** Orde elemen a di F_q^* adalah bilangan terkecil k sehingga a^k = 1.
@@ -31357,6 +32771,8 @@
 
 <details>
 <summary><strong>C. Grup perkalian siklik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa F_q^* adalah grup siklik dan mencari generatornya untuk q kecil.
@@ -31375,6 +32791,8 @@
 <details>
 <summary><strong>D. Akar satuan dalam F_4 dan F_8</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan akar satuan dalam F_4 dan F_8 dan menghubungkannya dengan orde elemen.
 - **Cakupan:** Akar satuan ke-3 di F_4 adalah seluruh elemen tak nol F_4 karena setiap elemen tak nol memenuhi x^3 = 1.
@@ -31391,6 +32809,8 @@
 
 <details>
 <summary><strong>E. Akar satuan dan kode siklik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghubungkan akar satuan dengan faktorisasi x^n − 1 yang dipakai pada kode siklik.
@@ -31411,14 +32831,12 @@
 <details>
 <summary><strong>Bab 7: Kode linear dan matriks generator</strong></summary>
 
-**Fokus bab:** Kode linear sebagai subruang vektor atas medan hingga, dengan matriks generator sebagai representasi basisnya.
-
-**Capaian bab:** Pembaca dapat menyusun matriks generator dari kode linear, menghasilkan kodeword dari pesan, dan menghitung jarak minimum kode kecil.
-
-**Batas bab:** Bab ini membahas kode linear kecil atas F_2 dan F_q. Teori kode optimal dan batas ukuran kode umum tidak dibahas secara lengkap.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kode linear sebagai subruang</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan kode linear sebagai subruang vektor atas medan F berdimensi k dalam F^n.
@@ -31437,6 +32855,8 @@
 <details>
 <summary><strong>B. Matriks generator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun matriks generator G dari basis kode linear dan menghasilkan kodeword dari pesan u.
 - **Cakupan:** Matriks generator G berukuran k × n yang barisnya membentuk basis kode.
@@ -31453,6 +32873,8 @@
 
 <details>
 <summary><strong>C. Bentuk standar dan kode sistematis</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengubah matriks generator menjadi bentuk standar [I_k | P] dan mengenali kode sistematis.
@@ -31471,6 +32893,8 @@
 <details>
 <summary><strong>D. Jarak minimum dari matriks generator</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung jarak minimum kode linear dengan memeriksa bobot kodeword tak nol.
 - **Cakupan:** Jarak minimum d dari kode linear adalah bobot minimum kodeword tak nol.
@@ -31487,6 +32911,8 @@
 
 <details>
 <summary><strong>E. Contoh kode kecil dan konstruksinya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membangun kode linear kecil dari matriks generator dan menjelaskan parameter [n, k, d]-nya.
@@ -31507,14 +32933,12 @@
 <details>
 <summary><strong>Bab 8: Matriks pemeriksa paritas dan sindrom</strong></summary>
 
-**Fokus bab:** Matriks pemeriksa paritas dan sindrom sebagai alat untuk memeriksa kodeword dan mendeteksi kesalahan.
-
-**Capaian bab:** Pembaca dapat menyusun matriks pemeriksa paritas dari matriks generator, menghitung sindrom suatu vektor, dan membedakan deteksi dari koreksi kesalahan.
-
-**Batas bab:** Bab ini tidak membahas algoritma dekoding untuk kode besar. Pembahasan berfokus pada sindrom untuk kode kecil dan contoh tangan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Matriks pemeriksa paritas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun matriks pemeriksa paritas H yang memenuhi G H^T = 0 untuk kode linear.
@@ -31533,6 +32957,8 @@
 <details>
 <summary><strong>B. Sindrom suatu vektor</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung sindrom s = r H^T dari vektor terima r dan menjelaskan artinya.
 - **Cakupan:** Sindrom suatu vektor r adalah s = r H^T. Vektor r adalah kodeword jika dan hanya jika s = 0.
@@ -31549,6 +32975,8 @@
 
 <details>
 <summary><strong>C. Deteksi kesalahan dengan sindrom</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menggunakan sindrom untuk mendeteksi adanya kesalahan pada vektor terima.
@@ -31567,6 +32995,8 @@
 <details>
 <summary><strong>D. Sindrom dan koreksi kesalahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa sindrom yang sama dapat berasal dari beberapa pola kesalahan berbeda.
 - **Cakupan:** Pola kesalahan dengan sindrom sama termasuk dalam kelas koset yang sama.
@@ -31583,6 +33013,8 @@
 
 <details>
 <summary><strong>E. Kode dengan parameter sindrom kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membandingkan jumlah sindrom dengan jumlah pola kesalahan untuk kode kecil.
@@ -31603,14 +33035,12 @@
 <details>
 <summary><strong>Bab 9: Jarak Hamming dan kemampuan koreksi</strong></summary>
 
-**Fokus bab:** Jarak Hamming, bola Hamming, dan hubungan jarak minimum dengan kemampuan deteksi dan koreksi kesalahan.
-
-**Capaian bab:** Pembaca dapat menghitung jarak Hamming, menentukan kemampuan deteksi dan koreksi kode dari jarak minimumnya, dan menjelaskan batas bola Hamming.
-
-**Batas bab:** Bab ini membatasi pembahasan pada kode atas F_2 dan F_q kecil. Batas kode optimal yang lebih kuat tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Jarak Hamming antar vektor</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung jarak Hamming antara dua vektor berpanjang sama atas medan F.
@@ -31629,6 +33059,8 @@
 <details>
 <summary><strong>B. Jarak minimum dan kemampuan deteksi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kode dengan jarak minimum d dapat mendeteksi sampai d − 1 kesalahan.
 - **Cakupan:** Jarak minimum kode adalah jarak terkecil antara dua kodeword berbeda.
@@ -31645,6 +33077,8 @@
 
 <details>
 <summary><strong>C. Jarak minimum dan kemampuan koreksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung jumlah kesalahan yang dapat dikoreksi dari jarak minimum dengan rumus lantai.
@@ -31663,6 +33097,8 @@
 <details>
 <summary><strong>D. Bola Hamming dan batas pengepakan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung volume bola Hamming dan menggunakannya sebagai batas atas ukuran kode koreksi.
 - **Cakupan:** Bola Hamming berjari-jari t di sekitar vektor x memuat semua vektor dengan jarak Hamming paling banyak t dari x.
@@ -31679,6 +33115,8 @@
 
 <details>
 <summary><strong>E. Kode Hamming dan batas Singleton</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan kode Hamming [7, 4, 3] sebagai contoh kode sempurna dan batas Singleton sebagai batas umum.
@@ -31699,14 +33137,12 @@
 <details>
 <summary><strong>Bab 10: Kode siklik dan polinomial pembangkit</strong></summary>
 
-**Fokus bab:** Kode siklik sebagai ideal dalam gelanggang polinomial modulo x^n − 1, dengan polinomial pembangkit sebagai pusat konstruksi.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu kode bersifat siklik, menentukan polinomial pembangkit, dan menghasilkan kodeword melalui perkalian polinomial.
-
-**Batas bab:** Bab ini membahas kode siklik atas F_2 dan F_q kecil. Dekoding kode siklik umum dan kode siklik panjang besar tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi kode siklik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa apakah suatu kode linear bersifat siklik dengan melihat pergeseran sirkular kodeword.
@@ -31725,6 +33161,8 @@
 <details>
 <summary><strong>B. Representasi polinomial dan gelanggang x^n − 1</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengubah kodeword menjadi polinomial dalam gelanggang F[x]/(x^n − 1) dan menjelaskan pergeseran sebagai perkalian x.
 - **Cakupan:** Dalam F[x]/(x^n − 1), perkalian dengan x menghasilkan pergeseran sirkular kodeword.
@@ -31741,6 +33179,8 @@
 
 <details>
 <summary><strong>C. Polinomial pembangkit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan polinomial pembangkit g(x) dari kode siklik dan menjelaskan derajatnya terhadap dimensi.
@@ -31759,6 +33199,8 @@
 <details>
 <summary><strong>D. Pembentukan kodeword dari pesan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membentuk kodeword siklik dengan mengalikan pesan polinomial dengan g(x).
 - **Cakupan:** Kodeword c(x) = m(x) g(x), dengan m(x) berderajat kurang dari k dan koefisiennya di F.
@@ -31775,6 +33217,8 @@
 
 <details>
 <summary><strong>E. Pengkodean sistematis dan pemeriksaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghasilkan kodeword sistematis dari pesan dengan sisa pembagian oleh g(x).
@@ -31795,14 +33239,12 @@
 <details>
 <summary><strong>Bab 11: Pengantar kode BCH dan Reed-Solomon</strong></summary>
 
-**Fokus bab:** Pengantar kode BCH dan Reed-Solomon sebagai kode siklik dengan jarak minimum yang dirancang melalui akar-akar tertentu.
-
-**Capaian bab:** Pembaca dapat menjelaskan jarak rancangan pada kode BCH, menghitung parameter Reed-Solomon kecil, dan menghubungkan kode dengan akar satuan.
-
-**Batas bab:** Bab ini hanya memberi pengantar konseptual dan contoh kecil. Algoritma dekoding BCH dan Reed-Solomon secara lengkap tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Jarak rancangan pada kode BCH</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa jarak rancangan kode BCH adalah batas bawah jarak minimum berdasarkan akar-akar berurutan polinomial pembangkit.
@@ -31821,6 +33263,8 @@
 <details>
 <summary><strong>B. Hubungan BCH dengan kode Hamming biner</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan bahwa kode Hamming [7, 4, 3] merupakan kode BCH dengan polinomial pembangkit x^3 + x + 1.
 - **Cakupan:** Polinomial x^3 + x + 1 adalah polinomial minimal untuk α di F_8, dan juga memuat akar α^2 dan α^4.
@@ -31837,6 +33281,8 @@
 
 <details>
 <summary><strong>C. Kode Reed-Solomon sebagai kode MDS</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan kode Reed-Solomon sebagai kode atas F_q dengan panjang n = q − 1 atau kurang.
@@ -31855,6 +33301,8 @@
 <details>
 <summary><strong>D. Akar satuan pada konstruksi kode</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghubungkan konstruksi kode siklik dengan akar satuan ke-n dalam medan perluasan.
 - **Cakupan:** Panjang kode siklik n dan akar satuan ke-n di medan perluasan saling terkait melalui x^n − 1.
@@ -31871,6 +33319,8 @@
 
 <details>
 <summary><strong>E. Dekoding sebagai pengantar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan ide umum dekoding BCH dan Reed-Solomon melalui sindrom pada akar-akar pembangkit.
@@ -31891,14 +33341,12 @@
 <details>
 <summary><strong>Bab 12: Struktur grup pada pertukaran kunci</strong></summary>
 
-**Fokus bab:** Struktur grup siklik pada grup perkalian modulo prima sebagai dasar protokol pertukaran kunci.
-
-**Capaian bab:** Pembaca dapat menghitung pertukaran kunci Diffie-Hellman pada parameter kecil, memeriksa bahwa kedua pihak memperoleh rahasia yang sama, dan menjelaskan peran orde elemen.
-
-**Batas bab:** Bab ini hanya memakai parameter kecil untuk tujuan pemahaman. Parameter yang aman, implementasi protokol, dan analisis serangan tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Grup siklik modulo prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa grup perkalian F_p^* adalah siklik dan menentukan generatornya untuk p kecil.
@@ -31917,6 +33365,8 @@
 <details>
 <summary><strong>B. Protokol Diffie-Hellman dengan parameter kecil</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung kunci publik A dan B serta rahasia bersama pada protokol Diffie-Hellman dengan p = 23 dan g = 5.
 - **Cakupan:** Pihak pertama memilih rahasia a dan mengirim A = g^a mod p. Pihak kedua memilih b dan mengirim B = g^b mod p.
@@ -31933,6 +33383,8 @@
 
 <details>
 <summary><strong>C. Mengapa kedua pihak memperoleh rahasia sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kedua pihak memperoleh g^{ab} karena sifat pangkat pada grup.
@@ -31951,6 +33403,8 @@
 <details>
 <summary><strong>D. Peran orde elemen dalam protokol</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa orde generator menentukan jumlah kemungkinan eksponen yang digunakan protokol.
 - **Cakupan:** Orde g menentukan periode pangkat g^k. Eksponen rahasia a cukup diambil dari rentang yang sesuai dengan orde.
@@ -31967,6 +33421,8 @@
 
 <details>
 <summary><strong>E. Parameter dan pemilihan generator</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan syarat parameter publik pada protokol Diffie-Hellman dan alasan memilih generator dengan orde yang memadai.
@@ -31987,14 +33443,12 @@
 <details>
 <summary><strong>Bab 13: Logaritma diskret sebagai masalah komputasi</strong></summary>
 
-**Fokus bab:** Logaritma diskret sebagai masalah komputasi dalam grup siklik, serta perbandingan cara pencarian langsung dan algoritma berbasis langkah.
-
-**Capaian bab:** Pembaca dapat menghitung logaritma diskret pada grup kecil, menerapkan langkah bayi-raksasa pada contoh kecil, dan menjelaskan mengapa kesulitan itu bergantung pada parameter.
-
-**Batas bab:** Bab ini tidak membahas algoritma tingkat lanjut seperti penyaringan bilangan lanjut atau analisis kompleksitas formal. Pembahasan berfokus pada contoh kecil dan intuisi.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi logaritma diskret</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendefinisikan logaritma diskret x = log_g(h) sebagai eksponen yang memenuhi g^x = h dalam grup.
@@ -32013,6 +33467,8 @@
 <details>
 <summary><strong>B. Pencarian langsung dan batas waktu</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan pencarian langsung untuk logaritma diskret dan memperkirakan jumlah langkahnya.
 - **Cakupan:** Pencarian langsung menghitung g^0, g^1, ⋯, g^{ord−1} dan membandingkan setiap hasil dengan h.
@@ -32029,6 +33485,8 @@
 
 <details>
 <summary><strong>C. Langkah bayi-raksasa pada contoh kecil</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menerapkan langkah bayi-raksasa untuk mencari logaritma diskret dengan jumlah langkah sekitar akar orde.
@@ -32047,6 +33505,8 @@
 <details>
 <summary><strong>D. Mengapa kesulitan bergantung pada parameter</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kesulitan logaritma diskret bergantung pada grup dan representasi elemennya.
 - **Cakupan:** Kesulitan komputasi tidak sama untuk setiap grup. Grup dengan orde besar dan struktur tak teratur umumnya lebih sulit.
@@ -32063,6 +33523,8 @@
 
 <details>
 <summary><strong>E. Hubungan dengan protokol Diffie-Hellman</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa dari A = g^a, pihak ketiga yang dapat menyelesaikan logaritma diskret dapat memperoleh a.
@@ -32083,14 +33545,12 @@
 <details>
 <summary><strong>Bab 14: Prinsip aljabar pada skema kriptografi kunci publik</strong></summary>
 
-**Fokus bab:** Prinsip aljabar pada skema kriptografi kunci publik, termasuk fungsi satu arah, fungsi jebakan, dan asumsi kesulitan.
-
-**Capaian bab:** Pembaca dapat menjelaskan prinsip kunci publik pada contoh kecil, menghitung enkripsi dan dekripsi pada parameter mainan, dan menyebut asumsi kesulitan yang mendasarinya.
-
-**Batas bab:** Bab ini tidak membahas protokol kriptografi lengkap, bukti keamanan formal, atau implementasi standar. Contoh yang dipakai hanya untuk ilustrasi.
+**Catatan:**
 
 <details>
 <summary><strong>A. Fungsi satu arah dan intuisi kunci publik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan fungsi satu arah sebagai fungsi yang mudah dihitung tetapi sulit dibalik tanpa informasi tambahan.
@@ -32109,6 +33569,8 @@
 <details>
 <summary><strong>B. Fungsi jebakan dan informasi rahasia</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan fungsi jebakan sebagai fungsi satu arah yang menjadi mudah dibalik dengan informasi rahasia.
 - **Cakupan:** Fungsi jebakan memiliki informasi rahasia, misalnya faktorisasi modulus, yang membuat inversnya dapat dihitung efisien.
@@ -32125,6 +33587,8 @@
 
 <details>
 <summary><strong>C. Contoh RSA dengan parameter mainan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung kunci RSA kecil, enkripsi, dan dekripsi untuk pesan sederhana.
@@ -32143,6 +33607,8 @@
 <details>
 <summary><strong>D. Asumsi kesulitan dan batas bukti</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyebut asumsi kesulitan yang mendasari RSA dan Diffie-Hellman serta statusnya sebagai asumsi.
 - **Cakupan:** Asumsi kesulitan menyatakan bahwa masalah tertentu sulit dipecahkan dalam waktu polinomial untuk parameter yang cukup besar.
@@ -32159,6 +33625,8 @@
 
 <details>
 <summary><strong>E. Kunci publik dan distribusi kunci</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan kunci publik yang boleh dibagikan dari kunci privat yang harus dirahasiakan, dan menjelaskan keterkaitannya secara aljabar.
@@ -32179,14 +33647,12 @@
 <details>
 <summary><strong>Bab 15: Validasi contoh, batas keamanan, dan penggunaan bertanggung jawab</strong></summary>
 
-**Fokus bab:** Validasi contoh aljabar, batas klaim keamanan, dan penggunaan kriptografi secara bertanggung jawab.
-
-**Capaian bab:** Pembaca dapat memeriksa ulang contoh hitungan, menyatakan batas klaim keamanan dengan jelas, dan menghindari penggunaan parameter atau implementasi yang tidak sesuai.
-
-**Batas bab:** Bab ini tidak memberi panduan implementasi kriptografi siap produksi. Penilaian keamanan sistem nyata memerlukan keahlian dan audit tersendiri.
+**Catatan:**
 
 <details>
 <summary><strong>A. Validasi ulang contoh hitungan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa ulang setiap contoh hitungan dengan perhitungan terpisah sebelum menerimanya.
@@ -32205,6 +33671,8 @@
 <details>
 <summary><strong>B. Batas klaim keamanan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas klaim keamanan dengan jelas dan membedakannya dari bukti matematis.
 - **Cakupan:** Klaim keamanan harus menyebut asumsi, model ancaman, dan parameter yang digunakan.
@@ -32221,6 +33689,8 @@
 
 <details>
 <summary><strong>C. Parameter yang tidak sesuai</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali parameter kecil yang tidak cocok untuk penggunaan nyata dan menyebut alasannya.
@@ -32239,6 +33709,8 @@
 <details>
 <summary><strong>D. Implementasi dan sumber acak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa implementasi yang benar secara matematis dapat tetap lemah karena detail teknis.
 - **Cakupan:** Detail implementasi meliputi sumber bilangan acak, kebocoran waktu eksekusi, dan penanganan kesalahan.
@@ -32256,6 +33728,8 @@
 <details>
 <summary><strong>E. Penggunaan bertanggung jawab dan pelaporan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun laporan kriptografi yang jujur tentang asumsi, batas, dan hasil pengujian.
 - **Cakupan:** Penggunaan bertanggung jawab berarti tidak memakai skema tanpa analisis risiko dan pemeriksaan pihak berkompeten.
@@ -32272,44 +33746,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 23: Geometri Aljabar: Polinomial, Himpunan Aljabar, dan Cincin Koordinat</strong></summary>
-
-**Fokus:** Geometri Aljabar: himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz sebagai penghubung, komponen irreduksibel, kurva dan konik, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, resultan, dan parametrisasi.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kedua puluh tiga cabang Aljabar, sesudah Buku 22. Buku 03 Bab 7 dan Bab 10, Buku 12 Bab 8 dan Bab 11, serta Buku 16 Bab 2 dan Bab 4 dirujuk sebagai prasyarat dan pembanding.
-
-**Prasyarat:** Buku 03 untuk polinomial dan teorema faktor, Buku 12 untuk ideal dan teorema isomorfisme gelanggang, dan Buku 16 untuk ideal prima, radikal, dan lokalisasi, serta kalkulus multivariabel dasar (turunan parsial) untuk Bab 9. Eliminasi dan resultan merujuk Buku 21 Bab 9 dan Bab 12. Nullstellensatz diperkenalkan untuk medan aljabar tertutup pada kasus afin yang ditetapkan.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (persamaan, himpunan aljabar, polinomial multivariabel, ideal, cincin koordinat, Nullstellensatz, komponen irreduksibel, kurva, singularitas, dan pemetaan). Pengayaan: Bab 11 sampai Bab 15 (perpotongan, eliminasi dan resultan, parametrisasi, invarian, dan contoh analisis).
-
-**Tujuan buku:** Menghubungkan ideal polinomial dengan himpunan geometri afin di bawah asumsi medan yang dinyatakan secara eksplisit.
-
-**Cakupan:** Himpunan aljabar afin, polinomial multivariabel, ideal polinomial, cincin koordinat, Nullstellensatz versi dasar, komponen irreduksibel, kurva dan konik, singularitas dasar, pemetaan polinomial, perpotongan, eliminasi, resultan, dan parametrisasi rasional.
-
-**Batas cakupan:** Varietas projektif, skema, kohomologi, dan generalisasi Nullstellensatz di luar medan aljabar tertutup tidak dibahas. Ideal prima, radikal, dan lokalisasi dibahas di Buku 16 sebagai rumah utama dan hanya dirujuk di sini. Teorema Chevalley dan klasifikasi singularitas tingkat tinggi ditunda ke pembahasan lanjutan.
-
-**Hasil belajar:** Membangun himpunan nol dan cincin koordinat; membedakan ideal dari himpunan nol; menerapkan Nullstellensatz dengan medan dasar dan asumsi eksplisit; menggunakan eliminasi dan resultan pada contoh; mengidentifikasi titik singular dengan gradien nol; menjelaskan batas analisis singularitas dasar.
-
-**Pola evaluasi:** Nilai penentuan medan dasar, himpunan nol dan cincin koordinat, penerapan Nullstellensatz, pemeriksaan hasil eliminasi, dan identifikasi titik singular.
+## Geometri Aljabar: Polinomial, Himpunan Aljabar, dan Cincin Koordinat
 
 <details>
 <summary><strong>Bab 1: Persamaan polinomial dan lokus geometri</strong></summary>
 
-**Fokus bab:** Persamaan polinomial sebagai cara menyatakan lokus geometri, dengan perhatian pada domain bilangan yang dipakai untuk mencari solusi.
-
-**Capaian bab:** Pembaca dapat menentukan himpunan solusi persamaan polinomial pada R dan C, lalu menjelaskan perbedaan keduanya untuk lingkaran dan parabola.
-
-**Batas bab:** Bab ini belum memakai ideal atau cincin koordinat; penyelesaian sistem dengan metode umum dibahas pada Bab 11 buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Persamaan polinomial sebagai himpunan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan suatu lokus geometri sebagai himpunan nol dari satu polinomial dengan koefisien yang diketahui.
@@ -32328,6 +33777,8 @@
 <details>
 <summary><strong>B. Lokus geometri dari persamaan tunggal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali bentuk lokus dari satu persamaan polinomial dengan melengkapi kuadrat dan menguji titik khusus.
 - **Cakupan:** Lingkaran, elips, hiperbola, dan parabola sebagai lokus persamaan derajat dua dengan koefisien real.
@@ -32344,6 +33795,8 @@
 
 <details>
 <summary><strong>C. Sistem persamaan dan irisan lokus</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan solusi bersama dua persamaan sebagai irisan dua lokus dan memeriksa jumlah titiknya.
@@ -32362,6 +33815,8 @@
 <details>
 <summary><strong>D. Parametrisasi sebagai alternatif persamaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan titik suatu kurva dengan parameter dan memeriksa bahwa setiap nilai parameter menghasilkan titik pada lokus.
 - **Cakupan:** Parametrisasi lingkaran dan parabola sebagai pemetaan dari garis bilangan ke bidang.
@@ -32378,6 +33833,8 @@
 
 <details>
 <summary><strong>E. Batas domain: solusi real, kompleks, dan rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bahwa himpunan solusi bergantung pada domain dan menghitung solusi pada domain yang berbeda.
@@ -32398,14 +33855,12 @@
 <details>
 <summary><strong>Bab 2: Himpunan aljabar di bidang afin</strong></summary>
 
-**Fokus bab:** Himpunan aljabar afin sebagai himpunan nol keluarga polinomial dan sifat dasarnya sebagai himpunan tertutup dalam topologi Zariski.
-
-**Capaian bab:** Pembaca dapat menentukan V(S) untuk keluarga polinomial tertentu dan memeriksa apakah suatu himpunan merupakan himpunan aljabar.
-
-**Batas bab:** Topologi Zariski dibahas hanya sampai sifat dasar pada ruang afin; topologi umum dan kekompakan tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi V(S) untuk keluarga polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis himpunan nol V(S) dari keluarga polinomial S dan menentukan titik-titik yang termasuk di dalamnya.
@@ -32424,6 +33879,8 @@
 <details>
 <summary><strong>B. Sifat himpunan aljabar: gabungan dan irisan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa irisan dan gabungan dua himpunan aljabar kembali menjadi himpunan aljabar.
 - **Cakupan:** Irisan keluarga himpunan aljabar dan gabungan dua himpunan aljabar sebagai sifat dasar penutupan.
@@ -32440,6 +33897,8 @@
 
 <details>
 <summary><strong>C. Topologi Zariski pada ruang afin</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyebutkan himpunan terbuka dan tertutup Zariski pada A^n serta membedakannya dari topologi standar.
@@ -32458,6 +33917,8 @@
 <details>
 <summary><strong>D. Contoh himpunan aljabar: garis, bidang, dan hiperbola</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan garis, bidang, dan hiperbola sebagai himpunan aljabar dan menguji titik keanggotaannya.
 - **Cakupan:** Garis dan bidang dalam A^2 dan A^3 serta hiperbola xy = 1 sebagai contoh dasar.
@@ -32474,6 +33935,8 @@
 
 <details>
 <summary><strong>E. Titik dan himpunan terhingga sebagai himpunan aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan bahwa satu titik dan himpunan terhingga titik adalah himpunan aljabar pada A^n.
@@ -32494,14 +33957,12 @@
 <details>
 <summary><strong>Bab 3: Polinomial multivariabel dan notasi multiindeks</strong></summary>
 
-**Fokus bab:** Notasi multiindeks dan operasi pada polinomial banyak variabel sebagai bahasa dasar untuk geometri afin.
-
-**Capaian bab:** Pembaca dapat menulis polinomial banyak variabel dengan notasi multiindeks, menghitung derajat, dan mengurutkan suku dengan aturan yang dinyatakan.
-
-**Batas bab:** Pembahasan urutan monomial dan algoritma pembagian multivariat diringkas di sini dan dibahas lebih lanjut pada Buku 21 Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Monomial dan notasi multiindeks</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis suatu monomial dengan multiindeks dan mengubah dua penulisan itu satu sama lain.
@@ -32520,6 +33981,8 @@
 <details>
 <summary><strong>B. Derajat total dan derajat pada tiap variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan derajat total dan derajat terhadap setiap variabel dari suatu polinomial.
 - **Cakupan:** Derajat total deg(f) dan derajat terhadap variabel x_i dalam polinomial banyak variabel.
@@ -32536,6 +33999,8 @@
 
 <details>
 <summary><strong>C. Urutan monomial sebagai alat pengurutan suku</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mengurutkan suku polinomial dengan urutan lexicographic dan memilih suku utama.
@@ -32554,6 +34019,8 @@
 <details>
 <summary><strong>D. Pembagian multivariat sebagai alat geometri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjalankan pembagian polinomial multivariat oleh beberapa pembagi dan membaca sisanya.
 - **Cakupan:** Pembagian f oleh g_1, g_2, dan seterusnya sampai g_s dengan sisa r, serta hubungan sisa dengan keanggotaan ideal.
@@ -32570,6 +34037,8 @@
 
 <details>
 <summary><strong>E. Ruang polinomial berderajat terbatas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial berderajat total paling banyak d membentuk ruang vektor berdimensi hingga atas K.
@@ -32590,14 +34059,12 @@
 <details>
 <summary><strong>Bab 4: Ideal polinomial dan himpunan nol</strong></summary>
 
-**Fokus bab:** Ideal polinomial I(X) dari suatu himpunan titik dan hubungannya dengan himpunan nol keluarga polinomial.
-
-**Capaian bab:** Pembaca dapat menentukan I(X) untuk himpunan titik kecil, memeriksa inklusi I(V(J)) dan J, dan menjelaskan mengapa ideal dan himpunan nol tidak saling tunggal.
-
-**Batas bab:** Teorema basis Hilbert dan teori ideal umum dirujuk dari Buku 16 dan tidak dibuktikan ulang di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ideal polinomial I(X) dari himpunan titik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan ideal I(X) yang terdiri atas semua polinomial bernilai nol pada setiap titik X.
@@ -32616,6 +34083,8 @@
 <details>
 <summary><strong>B. Hubungan I dan V: inklusi yang tidak selalu kesamaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa J di dalam I(V(J)) dan menunjukkan kasus ketika inklusi itu tegas.
 - **Cakupan:** Inklusi J ⊆ I(V(J)) untuk setiap keluarga polinomial J, serta inklusi V(I(X)) ⊇ X untuk setiap himpunan X.
@@ -32632,6 +34101,8 @@
 
 <details>
 <summary><strong>C. Ideal yang dibangkitkan dan basis hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan ideal yang dibangkitkan oleh keluarga polinomial dan menjelaskan mengapa setiap ideal pada K[x_1, dan seterusnya sampai x_n] memiliki generator hingga.
@@ -32650,6 +34121,8 @@
 <details>
 <summary><strong>D. Contoh: I(V(x^2)) dan akar berganda</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan ideal dari himpunan nol polinomial dengan akar berganda dan menjelaskan mengapa ia tidak sama dengan ideal asal.
 - **Cakupan:** Hubungan antara multiplisitas akar pada polinomial satu variabel dan ideal dari himpunan nolnya.
@@ -32666,6 +34139,8 @@
 
 <details>
 <summary><strong>E. Perbedaan ideal dan himpunan nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa V(I) = V(J) tidak mengimplikasikan I = J, dan memberi contoh pembandingnya.
@@ -32686,14 +34161,12 @@
 <details>
 <summary><strong>Bab 5: Cincin koordinat dan fungsi polinomial</strong></summary>
 
-**Fokus bab:** Cincin koordinat sebagai gelanggang fungsi polinomial pada himpunan aljabar, dan hubungannya dengan ideal polinomial.
-
-**Capaian bab:** Pembaca dapat membentuk cincin koordinat A(X) = K[x]/I(X) dan menjelaskan mengapa elemennya adalah fungsi polinomial pada X.
-
-**Batas bab:** Pembahasan lokalisasi dan modul atas cincin koordinat dirujuk dari Buku 16 dan tidak dibahas penuh di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Cincin koordinat A(X) = K[x]/I(X)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membentuk cincin koordinat untuk himpunan aljabar dan menjelaskan elemennya sebagai kelas residu polinomial.
@@ -32712,6 +34185,8 @@
 <details>
 <summary><strong>B. Fungsi polinomial pada himpunan aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan fungsi polinomial pada X sebagai fungsi yang diperoleh dari polinomial dengan evaluasi titik.
 - **Cakupan:** Fungsi polinomial X → K yang diinduksi oleh polinomial f, dan kesamaan dua fungsi pada X.
@@ -32728,6 +34203,8 @@
 
 <details>
 <summary><strong>C. Kesetaraan cincin koordinat dan fungsi pada medan tak hingga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa elemen A(X) untuk K tak hingga sama dengan fungsi polinomial pada X.
@@ -32746,6 +34223,8 @@
 <details>
 <summary><strong>D. Homomorfisme titik dan evaluasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan evaluasi di titik p sebagai homomorfisme gelanggang dari K[x] ke K dengan kernel ideal titik.
 - **Cakupan:** Evaluasi ev_p: K[x] → K dan hubungannya dengan ideal maksimal dari titik p.
@@ -32762,6 +34241,8 @@
 
 <details>
 <summary><strong>E. Contoh: cincin koordinat parabola</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan cincin koordinat parabola y = x^2 dan menunjukkan bahwa ia isomorfik dengan K[x].
@@ -32782,14 +34263,12 @@
 <details>
 <summary><strong>Bab 6: Teorema Nullstellensatz sebagai penghubung konseptual</strong></summary>
 
-**Fokus bab:** Teorema Nullstellensatz sebagai jembatan antara ideal radikal dan himpunan nol pada medan aljabar tertutup.
-
-**Capaian bab:** Pembaca dapat menyatakan Nullstellensatz Hilbert dengan hipotesisnya, memberi contoh kegagalan atas R, dan menerapkannya pada ideal radikal sederhana.
-
-**Batas bab:** Pembuktian lengkap Nullstellensatz tidak diberikan di bab ini; generalisasi pada gelanggang umum dan skema berada di luar bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pernyataan Nullstellensatz Hilbert</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bentuk I(V(J)) = √J untuk medan K yang tertutup aljabar.
@@ -32808,6 +34287,8 @@
 <details>
 <summary><strong>B. Hipotesis medan tertutup dan kegagalan atas R</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan contoh ketika Nullstellensatz gagal karena medan dasar tidak tertutup aljabar.
 - **Cakupan:** Polinomial x^2 + 1 atas R dan himpunan nolnya yang kosong, dibandingkan dengan keadaan atas C.
@@ -32824,6 +34305,8 @@
 
 <details>
 <summary><strong>C. Versi lemah: himpunan nol kosong dan ideal trivial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan Nullstellensatz lemah dan menjelaskan hubungannya dengan teorema yang lebih kuat.
@@ -32842,6 +34325,8 @@
 <details>
 <summary><strong>D. Radikal ideal dan korespondensi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan apakah suatu ideal radikal dan menghitung radikalnya untuk polinomial sederhana.
 - **Cakupan:** Radikal √J dari ideal J, sifat bahwa √J adalah ideal radikal, dan korespondensi antara ideal radikal dan himpunan aljabar.
@@ -32858,6 +34343,8 @@
 
 <details>
 <summary><strong>E. Contoh penerapan: lingkaran tanpa titik real</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memakai Nullstellensatz untuk menentukan ideal dari himpunan nol sederhana dan memeriksa radikalnya.
@@ -32878,14 +34365,12 @@
 <details>
 <summary><strong>Bab 7: Komponen irreduksibel dan faktorisasi geometri</strong></summary>
 
-**Fokus bab:** Komponen irreduksibel himpunan aljabar sebagai analog faktorisasi polinomial pada tingkat geometri.
-
-**Capaian bab:** Pembaca dapat menentukan komponen irreduksibel dari himpunan aljabar sederhana dan menghubungkannya dengan faktorisasi polinomial.
-
-**Batas bab:** Dimensi dan teori dimensi umum tidak dibahas penuh; pembahasan dibatasi pada himpunan aljabar afin dengan contoh konkret.
+**Catatan:**
 
 <details>
 <summary><strong>A. Himpunan aljabar tereduksi dan irreduksibel</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan apakah suatu himpunan aljabar dapat dinyatakan sebagai gabungan dua himpunan aljabar yang lebih kecil.
@@ -32904,6 +34389,8 @@
 <details>
 <summary><strong>B. Dekomposisi komponen irreduksibel untuk ideal radikal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mendekomposisi himpunan aljabar menjadi komponen irreduksibel dengan memfaktorkan polinomial pendefinisinya.
 - **Cakupan:** Hubungan antara komponen irreduksibel, ideal prima yang sesuai, dan faktor tereduksi dari polinomial pendefinisi.
@@ -32920,6 +34407,8 @@
 
 <details>
 <summary><strong>C. Ideal prima dan irreduksibilitas</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan hubungan X irreduksibel dengan I(X) prima dan memeriksa syaratnya.
@@ -32938,6 +34427,8 @@
 <details>
 <summary><strong>D. Contoh: V(xy) dan dua sumbu koordinat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menguraikan V(xy) menjadi komponennya dan memeriksa titik persekutuannya.
 - **Cakupan:** Himpunan nol V(xy) = V(x) ∪ V(y), komponen-komponennya, dan titik persekutuan di (0, 0).
@@ -32954,6 +34445,8 @@
 
 <details>
 <summary><strong>E. Faktorisasi polinomial dan komponen geometri</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membaca faktorisasi polinomial sebagai dekomposisi geometri dan menyebutkan komponennya untuk contoh sederhana.
@@ -32974,14 +34467,12 @@
 <details>
 <summary><strong>Bab 8: Kurva aljabar dan contoh konik</strong></summary>
 
-**Fokus bab:** Kurva aljabar afin sebagai himpunan aljabar berdimensi satu, dengan konik sebagai kelas contoh utama.
-
-**Capaian bab:** Pembaca dapat mengklasifikasikan konik sederhana, menentukan titik rasional, dan membuat parametrisasi rasional bila tersedia.
-
-**Batas bab:** Klasifikasi konik proyektif dan kurva derajat tinggi tidak dibahas; hanya kasus afin atas R dan C yang diberikan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kurva afin sebagai himpunan aljabar dimensi satu</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan kurva afin sebagai V(f) dengan f polinomial tak konstan dan menjelaskan maksud dimensi satu secara intuitif.
@@ -33000,6 +34491,8 @@
 <details>
 <summary><strong>B. Konik sebagai kelas persamaan derajat dua</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali konik dari persamaan derajat dua dan membedakan lingkaran, elips, hiperbola, parabola, dan kasus degenerasi.
 - **Cakupan:** Persamaan umum a x^2 + b x y + c y^2 + d x + e y + f = 0 dan jenis kurvanya atas R.
@@ -33016,6 +34509,8 @@
 
 <details>
 <summary><strong>C. Kurva irreduksibel dan titik rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mencari titik rasional pada kurva sederhana dan memeriksa apakah kurva tersebut irreduksibel atas Q.
@@ -33034,6 +34529,8 @@
 <details>
 <summary><strong>D. Parametrisasi rasional lingkaran</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menurunkan parametrisasi rasional lingkaran satuan dari titik awal dan memeriksa bahwa setiap parameter menghasilkan titik lingkaran.
 - **Cakupan:** Parametrisasi lingkaran x^2 + y^2 = 1 dengan parameter t melalui garis yang berpusat pada titik (-1, 0).
@@ -33050,6 +34547,8 @@
 
 <details>
 <summary><strong>E. Perpotongan garis dengan konik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan jumlah titik garis dengan konik dan menjelaskan kasus garis yang termuat seluruhnya dalam konik.
@@ -33070,14 +34569,12 @@
 <details>
 <summary><strong>Bab 9: Singularitas dasar pada kurva</strong></summary>
 
-**Fokus bab:** Titik singular pada kurva afin melalui gradien dan multiplisitas dasar, sebagai pengantar analisis lokal.
-
-**Capaian bab:** Pembaca dapat menentukan titik singular kurva sederhana, menghitung garis singgung pada titik nonsingular, dan membedakan node dan cusp.
-
-**Batas bab:** Resolusi singularitas, klasifikasi lanjut, dan analisis singularitas di luar kurva rata tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Titik singular dan gradien nol</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan titik singular kurva f = 0 dengan mencari titik yang memenuhi f = 0 dan kedua turunan parsial bernilai nol.
@@ -33096,6 +34593,8 @@
 <details>
 <summary><strong>B. Titik nonsingular dan garis singgung</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis garis singgung pada titik nonsingular kurva dan memeriksa bahwa garis itu memotong kurva secara kembar di titik tersebut.
 - **Cakupan:** Persamaan garis singgung f_x(p) (x - p_1) + f_y(p) (y - p_2) = 0 pada titik nonsingular p.
@@ -33112,6 +34611,8 @@
 
 <details>
 <summary><strong>C. Contoh node dan cusp</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan node dan cusp dari bentuk lokal di titik singular asal.
@@ -33130,6 +34631,8 @@
 <details>
 <summary><strong>D. Multiplisitas titik pada kurva</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan multiplisitas titik kurva sebagai derajat terendah bentuk lokal di titik itu.
 - **Cakupan:** Multiplisitas m_p(f) sebagai orde terendah suku tak nol pada ekspansi f di titik p.
@@ -33146,6 +34649,8 @@
 
 <details>
 <summary><strong>E. Batas analisis singularitas dasar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan apa yang tercakup dan tidak tercakup dalam analisis singularitas dasar pada kurva rata.
@@ -33166,14 +34671,12 @@
 <details>
 <summary><strong>Bab 10: Pemetaan polinomial dan citra geometri</strong></summary>
 
-**Fokus bab:** Pemetaan polinomial antar ruang afin, pullback fungsi, dan sifat citra yang tidak selalu berupa himpunan aljabar.
-
-**Capaian bab:** Pembaca dapat menghitung pullback fungsi pada pemetaan polinomial, menentukan citra sederhana, dan membedakan isomorfisme dari bijeksi.
-
-**Batas bab:** Pembahasan teorema Chevalley dan sifat pemetaan dominan dibatasi; pembuktiannya tidak diberikan di buku ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Pemetaan polinomial dari ruang afin ke ruang afin</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis pemetaan polinomial antar ruang afin dan memeriksa bahwa setiap komponennya polinomial.
@@ -33192,6 +34695,8 @@
 <details>
 <summary><strong>B. Pullback fungsi dan homomorfisme cincin koordinat</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung pullback φ^*(f) = f ∘ φ untuk fungsi polinomial f dan menjelaskan bahwa pullback itu homomorfisme gelanggang.
 - **Cakupan:** Pullback φ^* dari K[y_1, y_2, dan seterusnya sampai y_n] ke gelanggang polinomial dalam variabel asal pemetaan.
@@ -33208,6 +34713,8 @@
 
 <details>
 <summary><strong>C. Citra pemetaan polinomial</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan citra pemetaan polinomial sederhana dan memeriksa apakah citranya merupakan himpunan aljabar.
@@ -33226,6 +34733,8 @@
 <details>
 <summary><strong>D. Pemetaan dominan dan kepadatan citra</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan pemetaan dominan dari pemetaan yang citranya tidak padat dalam kodomain.
 - **Cakupan:** Pemetaan dominan sebagai pemetaan yang citranya padat dalam topologi Zariski pada kodomain.
@@ -33242,6 +34751,8 @@
 
 <details>
 <summary><strong>E. Isomorfisme afin dan bijeksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan isomorfisme afin dari pemetaan bijektif yang inversnya tidak polinomial.
@@ -33262,14 +34773,12 @@
 <details>
 <summary><strong>Bab 11: Perpotongan varietas dan sistem persamaan</strong></summary>
 
-**Fokus bab:** Perpotongan himpunan aljabar dan penyelesaian sistem polinomial, termasuk titik kembar dan perpotongan tidak transversal.
-
-**Capaian bab:** Pembaca dapat menentukan titik perpotongan dua kurva, menjelaskan multiplisitas kembar, dan memilih metode eliminasi yang sesuai.
-
-**Batas bab:** Teorema Bezout pada bidang proyektif dan perhitungan jumlah perpotongan global tidak dibahas dalam bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Perpotongan dua himpunan aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan perpotongan dua himpunan aljabar sebagai himpunan nol gabungan persamaan dan menghitung titik-titiknya.
@@ -33288,6 +34797,8 @@
 <details>
 <summary><strong>B. Sistem persamaan dan ideal yang dibangkitkan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengganti sistem persamaan dengan ideal yang dibangkitkan tanpa mengubah himpunan solusinya.
 - **Cakupan:** Kesetaraan sistem f_1 = 0, f_2 = 0, dan seterusnya sampai f_r = 0 dengan ideal (f_1, f_2, dan seterusnya sampai f_r).
@@ -33304,6 +34815,8 @@
 
 <details>
 <summary><strong>C. Garis dan lingkaran: perpotongan konkret</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung perpotongan garis dan lingkaran dan membedakan dua titik, satu titik, atau tidak ada titik.
@@ -33322,6 +34835,8 @@
 <details>
 <summary><strong>D. Perpotongan tidak transversal dan multiplisitas kembar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengenali garis singgung sebagai perpotongan kembar dan menghitung multiplisitas titik persekutuan.
 - **Cakupan:** Perpotongan kurva yang bersinggungan dan perbedaannya dengan perpotongan transversal.
@@ -33338,6 +34853,8 @@
 
 <details>
 <summary><strong>E. Penyelesaian sistem dengan substitusi dan eliminasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memilih antara substitusi langsung dan eliminasi variabel untuk sistem polinomial dua persamaan.
@@ -33358,14 +34875,12 @@
 <details>
 <summary><strong>Bab 12: Eliminasi variabel dan resultan</strong></summary>
 
-**Fokus bab:** Eliminasi variabel dengan ideal eliminasi dan resultan, serta penggunaannya untuk memproyeksikan himpunan aljabar.
-
-**Capaian bab:** Pembaca dapat menghitung resultan dua polinomial satu variabel dalam parameter, menafsirkan nolnya, dan membaca proyeksi himpunan aljabar.
-
-**Batas bab:** Basis Gröbner lengkap dan algoritma eliminasi umum tidak dibahas; perhitungan subresultan lanjut dirujuk pada Buku 21 Bab 12.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ideal eliminasi dan proyeksi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan ideal eliminasi I ∩ K[y] dan menjelaskan bahwa proyeksi himpunan nol termuat dalam himpunan nol ideal eliminasi.
@@ -33384,6 +34899,8 @@
 <details>
 <summary><strong>B. Resultan dua polinomial satu variabel</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung resultan dua polinomial dalam satu variabel yang koefisiennya memuat parameter.
 - **Cakupan:** Resultan Res_x(f, g) sebagai determinan matriks Sylvester dari f dan g terhadap x.
@@ -33400,6 +34917,8 @@
 
 <details>
 <summary><strong>C. Resultan nol dan akar bersama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan hubungan resultan nol dengan akar bersama dan menguji syaratnya.
@@ -33418,6 +34937,8 @@
 <details>
 <summary><strong>D. Proyeksi irisan lingkaran dan garis</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memakai resultan untuk memproyeksikan perpotongan lingkaran dan garis ke sumbu x.
 - **Cakupan:** Eliminasi y dari x^2 + y^2 = 1 dan y = x + c yang menghasilkan polinomial dalam x dan c.
@@ -33434,6 +34955,8 @@
 
 <details>
 <summary><strong>E. Batas proyeksi dan kasus tak tertutup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa proyeksi himpunan aljabar tidak selalu tertutup dan memberi contoh xy = 1.
@@ -33454,14 +34977,12 @@
 <details>
 <summary><strong>Bab 13: Parametrisasi dan penutupan aljabar</strong></summary>
 
-**Fokus bab:** Parametrisasi rasional kurva dan penutupan aljabar citra pemetaan polinomial.
-
-**Capaian bab:** Pembaca dapat membuat parametrisasi rasional kurva konik sederhana dan menentukan penutupan aljabar citra pemetaan sederhana.
-
-**Batas bab:** Teorema Lüroth, medan fungsi umum, dan teorema Chevalley tidak dibuktikan; hanya kasus sederhana dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Parametrisasi rasional kurva</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan kurva rasional, yaitu kurva dengan parametrisasi rasional, dari kurva yang tidak memilikinya dalam kasus sederhana.
@@ -33480,6 +35001,8 @@
 <details>
 <summary><strong>B. Penutupan aljabar citra pemetaan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan penutupan aljabar citra pemetaan polinomial sederhana sebagai himpunan aljabar terkecil yang memuatnya.
 - **Cakupan:** Penutupan Zariski cl(φ(A^m)) dan hubungannya dengan ideal kernel pullback.
@@ -33496,6 +35019,8 @@
 
 <details>
 <summary><strong>C. Contoh citra tidak tertutup</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan bahwa citra pemetaan polinomial dapat berupa himpunan yang tidak tertutup, dan menghitung penutupannya.
@@ -33514,6 +35039,8 @@
 <details>
 <summary><strong>D. Fungsi rasional pada kurva</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan fungsi rasional pada kurva sebagai hasil bagi dua fungsi polinomial dengan penyebut tidak identik nol pada kurva.
 - **Cakupan:** Medan fungsi K(C) sebagai hasil bagi cincin koordinat untuk kurva irreduksibel, dan contoh pada lingkaran.
@@ -33530,6 +35057,8 @@
 
 <details>
 <summary><strong>E. Batas parametrisasi dan penutupan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas hasil parametrisasi dan penutupan yang dibahas dalam bab ini.
@@ -33550,14 +35079,12 @@
 <details>
 <summary><strong>Bab 14: Invarian dasar serta perubahan koordinat</strong></summary>
 
-**Fokus bab:** Invarian dasar himpunan aljabar di bawah perubahan koordinat afin, dan pengaruhnya pada persamaan yang mewakili himpunan yang sama.
-
-**Capaian bab:** Pembaca dapat menerapkan translasi dan rotasi pada persamaan, memeriksa invarian derajat dan jumlah komponen, dan menjelaskan mengapa persamaan berbeda dapat mewakili himpunan yang sama.
-
-**Batas bab:** Invarian lanjut seperti genus dan invarian kohomologi tidak dibahas; daftar invarian dibatasi pada yang mudah diperiksa.
+**Catatan:**
 
 <details>
 <summary><strong>A. Translasi dan rotasi sebagai isomorfisme afin</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis translasi dan rotasi koordinat sebagai pemetaan afin dan menghitung persamaan barunya.
@@ -33576,6 +35103,8 @@
 <details>
 <summary><strong>B. Derajat sebagai invarian di bawah transformasi afin</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa derajat total polinomial tetap sama di bawah transformasi afin tak singular.
 - **Cakupan:** Derajat f ∘ T dan f untuk transformasi afin tak singular T.
@@ -33592,6 +35121,8 @@
 
 <details>
 <summary><strong>C. Konik di bawah transformasi afin</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan apakah dua persamaan konik mewakili jenis konik yang sama setelah transformasi afin.
@@ -33610,6 +35141,8 @@
 <details>
 <summary><strong>D. Jumlah komponen irreduksibel sebagai invarian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa jumlah komponen irreduksibel tidak berubah di bawah isomorfisme afin.
 - **Cakupan:** Isomorfisme afin memetakan komponen irreduksibel ke komponen irreduksibel dan mengawetkan jumlahnya.
@@ -33626,6 +35159,8 @@
 
 <details>
 <summary><strong>E. Perubahan koordinat dan persamaan yang mewakili himpunan sama</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan persamaan yang berbeda tetapi mewakili himpunan sama dari persamaan yang mewakili himpunan berbeda.
@@ -33646,14 +35181,12 @@
 <details>
 <summary><strong>Bab 15: Contoh analisis geometri-aljabar dan batas generalisasi</strong></summary>
 
-**Fokus bab:** Contoh terintegrasi yang menggabungkan persamaan, ideal, cincin koordinat, eliminasi, dan singularitas, serta batas generalisasi.
-
-**Capaian bab:** Pembaca dapat menyusun analisis lengkap sebuah himpunan aljabar konkret dan menyatakan batas generalisasi yang berlaku.
-
-**Batas bab:** Varietas projektif, skema, dan kohomologi tidak dibahas; generalisasi di luar medan tertutup aljabar hanya disebut sebagai batas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Contoh terintegrasi: lingkaran dan garis singgung</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menganalisis lingkaran bersama garis singgungnya, cincin koordinatnya, dan perpotongannya dengan garis.
@@ -33672,6 +35205,8 @@
 <details>
 <summary><strong>B. Contoh kurva kubik dengan node</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan titik singular kubik sederhana dan mengidentifikasi jenis singularitasnya.
 - **Cakupan:** Kubik y^2 = x^2 (x + 1) yang memiliki node di titik asal.
@@ -33688,6 +35223,8 @@
 
 <details>
 <summary><strong>C. Batas generalisasi: projektif, skema, dan kohomologi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan secara eksplisit perluasan yang berada di luar buku ini: varietas projektif, skema, dan kohomologi.
@@ -33706,6 +35243,8 @@
 <details>
 <summary><strong>D. Verifikasi titik dan pemeriksaan ideal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memverifikasi bahwa titik yang diklaim berada pada himpunan nol dan bahwa polinomial yang diklaim berada dalam ideal.
 - **Cakupan:** Prosedur audit: substitusi titik ke persamaan, pemeriksaan keanggotaan ideal melalui pembagian, dan pengecekan radikal.
@@ -33723,6 +35262,8 @@
 <details>
 <summary><strong>E. Sintesis dan jembatan ke teori bilangan aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat merangkum hubungan antara ideal, himpunan nol, dan cincin koordinat, serta menjelaskan analoginya dengan gelanggang bilangan.
 - **Cakupan:** Analogi antara himpunan aljabar afin dan spektrum gelanggang bilangan bulat, sebagai jembatan ke Buku 24.
@@ -33739,44 +35280,19 @@
 
 </details>
 
-</details>
-
 ---
 
-<details>
-<summary><strong>Buku 24: Teori Bilangan Aljabar: Bilangan, Ideal, dan Faktorisasi dalam Ekstensi</strong></summary>
-
-**Fokus:** Teori bilangan aljabar: bilangan aljabar, polinomial minimal, medan bilangan, gelanggang bilangan bulat, norma dan jejak, unit, faktorisasi, ideal pecahan, ideal prima, diskriminan, dan grup kelas.
-
-**Level:** Lanjut
-
-**Posisi dalam seri:** Buku kedua puluh empat cabang Aljabar, sesudah Buku 23. Buku 12 Bab 8 dan Bab 9, Buku 13 Bab 5 sampai Bab 7, Buku 14 Bab 4 dan Bab 5, serta Buku 16 Bab 6 dan Bab 13 dirujuk sebagai prasyarat dan pembanding.
-
-**Prasyarat:** Buku 12 untuk ideal, hasil bagi, dan homomorfisme gelanggang; Buku 13 untuk domain Euclid, domain ideal utama, domain faktorisasi unik, dan kriteria Eisenstein; Buku 14 untuk derajat ekstensi, elemen aljabar, dan polinomial minimal; Buku 16 untuk ideal prima, lokalisasi, dan normalitas. Bahasa yang dipakai konsisten dengan Buku 21 dan Buku 22, yaitu medan.
-
-**Jalur inti dan pengayaan:** Jalur inti: Bab 1 sampai Bab 10 (motivasi, bilangan aljabar, polinomial minimal, medan bilangan, gelanggang bilangan bulat, jejak dan norma, unit, faktorisasi elemen, kegagalan faktorisasi unik, dan ideal pecahan). Pengayaan: Bab 11 sampai Bab 15 (ideal prima, diskriminan, perilaku prima rasional, grup kelas, dan contoh hitungan).
-
-**Tujuan buku:** Menjelaskan bagaimana sifat aritmetika bilangan bulat diperluas ke medan bilangan, dan mengapa faktorisasi elemen dapat gagal namun dipulihkan pada tingkat ideal.
-
-**Cakupan:** Bilangan aljabar dan transendental, polinomial minimal dan derajat, medan bilangan kuadratik dan kubik sederhana, gelanggang bilangan bulat, jejak dan norma, unit dan persamaan Pell, faktorisasi elemen, Z[√-5] sebagai contoh kegagalan, ideal pecahan dan ideal prima, dekomposisi prima rasional, diskriminan, dan grup kelas Q(√-5).
-
-**Batas cakupan:** Bukti lengkap bahwa gelanggang bilangan bulat medan bilangan adalah domain Dedekind tidak diberikan; teorema unit Dirichlet, teorema Chebotarev, dan rumus analitik untuk jumlah kelas dirujuk. Ideal prima, lokalisasi, dan normalitas dibahas di Buku 16 sebagai rumah utama dan hanya dirujuk di sini.
-
-**Hasil belajar:** Menentukan polinomial minimal dan derajat bilangan aljabar; menghitung gelanggang bilangan bulat medan kuadratik; menghitung norma, jejak, dan unit; memfaktorkan elemen dan ideal sederhana; menghitung diskriminan dan dekomposisi prima; menentukan grup kelas Q(√-5) dengan batas Minkowski.
-
-**Pola evaluasi:** Penentuan polinomial minimal, perhitungan norma dan jejak, pemeriksaan unit, faktorisasi elemen dan ideal, perhitungan diskriminan, dan penentuan jumlah kelas pada contoh yang diberikan.
+## Teori Bilangan Aljabar: Bilangan, Ideal, dan Faktorisasi dalam Ekstensi
 
 <details>
 <summary><strong>Bab 1: Motivasi perluasan bilangan rasional</strong></summary>
 
-**Fokus bab:** Alasan memperluas bilangan rasional ketika persamaan polinomial sederhana tidak memiliki solusi rasional.
-
-**Capaian bab:** Pembaca dapat menunjukkan bahwa x^2 = 2 tidak memiliki solusi rasional, lalu membangun Q(√2) sebagai perluasan yang memuat akar itu.
-
-**Batas bab:** Konstruksi bilangan real dan pembahasan himpunan bilangan secara aksiomatik tidak dibahas; bab ini hanya memakai sifat medan Q.
+**Catatan:**
 
 <details>
 <summary><strong>A. Kegagalan solusi rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa x^2 = 2 tidak memiliki solusi dalam Q dengan argumen paritas pada pecahan tereduksi.
@@ -33795,6 +35311,8 @@
 <details>
 <summary><strong>B. Himpunan Q(√2) sebagai perluasan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan Q(√2) sebagai himpunan a + b√2 dengan a dan b rasional, lalu memeriksa bahwa himpunan itu tertutup terhadap operasi.
 - **Cakupan:** Penjumlahan, perkalian, dan invers pada Q(√2), serta syarat penutupannya.
@@ -33811,6 +35329,8 @@
 
 <details>
 <summary><strong>C. Dari persamaan ke perluasan medan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa perluasan medan dibangun dengan menambahkan akar polinomial yang tidak memiliki akar di medan asal.
@@ -33829,6 +35349,8 @@
 <details>
 <summary><strong>D. Pola perluasan dari Q(√d)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membentuk Q(√d) untuk bilangan bulat d bebas kuadrat dan menentukan kapan dua nilai d menghasilkan medan yang sama.
 - **Cakupan:** Keluarga medan kuadratik Q(√d) untuk d = −1, 2, 3, −5, dan 5, serta kasus umum d bebas kuadrat yang tidak sama dengan 1.
@@ -33845,6 +35367,8 @@
 
 <details>
 <summary><strong>E. Batas motivasi dan rencana bab</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan mengapa bab-bab berikutnya membutuhkan struktur gelanggang bilangan bulat, bukan hanya medan.
@@ -33865,14 +35389,12 @@
 <details>
 <summary><strong>Bab 2: Bilangan aljabar dan bilangan transendental</strong></summary>
 
-**Fokus bab:** Pembagian bilangan kompleks menjadi bilangan aljabar, yaitu akar polinomial dengan koefisien rasional, dan bilangan transendental.
-
-**Capaian bab:** Pembaca dapat menentukan apakah suatu bilangan aljabar, mencari polinomial pembangkitnya, dan menjelaskan contoh bilangan transendental.
-
-**Batas bab:** Bukti transendensi e dan π serta teorema Lindemann–Weierstrass tidak diberikan; bab ini hanya menyatakan contoh.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi bilangan aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bilangan aljabar sebagai akar polinomial tak nol dengan koefisien rasional.
@@ -33891,6 +35413,8 @@
 <details>
 <summary><strong>B. Himpunan bilangan aljabar sebagai medan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa jumlah dan hasil kali bilangan aljabar tetap aljabar, dan mengapa Q-bar membentuk medan.
 - **Cakupan:** Penutupan Q-bar terhadap jumlah, hasil kali, dan invers.
@@ -33907,6 +35431,8 @@
 
 <details>
 <summary><strong>C. Bilangan transendental dan contoh klasik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyebutkan contoh bilangan transendental klasik dan membedakan bukti keberadaan dari konstruksi eksplisit.
@@ -33925,6 +35451,8 @@
 <details>
 <summary><strong>D. Akar satuan sebagai bilangan aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menunjukkan bahwa akar satuan adalah bilangan aljabar dan menuliskan polinomial pembangkitnya.
 - **Cakupan:** Akar ke-n dari satu, termasuk −1, i, dan (−1 + √−3)/2.
@@ -33941,6 +35469,8 @@
 
 <details>
 <summary><strong>E. Batas kelas bilangan aljabar dan transendental</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas bab ini: apa yang dibuktikan, apa yang dirujuk, dan apa yang dibahas lanjut pada bab berikutnya.
@@ -33961,14 +35491,12 @@
 <details>
 <summary><strong>Bab 3: Polinomial minimal dan derajat aljabar</strong></summary>
 
-**Fokus bab:** Polinomial minimal sebagai alat untuk menentukan derajat bilangan aljabar dan struktur perluasan sederhana.
-
-**Capaian bab:** Pembaca dapat menghitung polinomial minimal bilangan aljabar sederhana, menentukan derajatnya, dan menjelaskan hubungannya dengan dimensi medan.
-
-**Batas bab:** Teorema dasar teori Galois dan pembahasan polinomial siklotomik umum tidak dibahas; pemakaiannya hanya pada contoh derajat dua dan tiga.
+**Catatan:**
 
 <details>
 <summary><strong>A. Polinomial monik tak tereduksi sebagai pembangkit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan polinomial monik tak tereduksi dengan akar α atas Q.
@@ -33987,6 +35515,8 @@
 <details>
 <summary><strong>B. Derajat bilangan aljabar</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan derajat bilangan aljabar sebagai derajat polinomial minimalnya.
 - **Cakupan:** Derajat [Q(α) : Q] dan hubungannya dengan polinomial minimal.
@@ -34003,6 +35533,8 @@
 
 <details>
 <summary><strong>C. Keunikan polinomial minimal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa polinomial minimal unik untuk bilangan aljabar tertentu.
@@ -34021,6 +35553,8 @@
 <details>
 <summary><strong>D. Pembagian oleh polinomial minimal</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mereduksi polinomial dalam α dengan membagi polinomial minimal, dan menulis hasilnya dalam bentuk derajat lebih rendah.
 - **Cakupan:** Pembagian f oleh m_α untuk menyatakan f(α) sebagai polinomial berderajat kurang dari deg α.
@@ -34037,6 +35571,8 @@
 
 <details>
 <summary><strong>E. Batas derajat dan contoh derajat tiga</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa bahwa polinomial derajat tiga tanpa akar rasional tidak tereduksi atas Q, dan menyimpulkan derajat bilangan aljabar terkait.
@@ -34057,14 +35593,12 @@
 <details>
 <summary><strong>Bab 4: Medan bilangan dan basis atas rasional</strong></summary>
 
-**Fokus bab:** Medan bilangan sebagai perluasan berhingga dari Q, dengan basis sebagai ruang vektor atas Q.
-
-**Capaian bab:** Pembaca dapat menyatakan medan bilangan berderajat dua dan tiga dalam basis rasional, serta menghitung koordinat elemen terhadap basis itu.
-
-**Batas bab:** Teorema basis normal dan teori ekstensi siklotomik umum tidak dibahas; hanya kasus sederhana dengan basis eksplisit yang diberikan.
+**Catatan:**
 
 <details>
 <summary><strong>A. Definisi medan bilangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan medan bilangan sebagai perluasan berhingga dari Q yang berada dalam bilangan kompleks.
@@ -34083,6 +35617,8 @@
 <details>
 <summary><strong>B. Basis rasional dan koordinat elemen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis elemen medan bilangan sebagai kombinasi rasional dari basis dan menentukan koordinatnya.
 - **Cakupan:** Basis {1, α} untuk medan kuadratik dan {1, α, α^2} untuk medan kubik, dengan koordinat rasional.
@@ -34099,6 +35635,8 @@
 
 <details>
 <summary><strong>C. Ekstensi kuadratik dan contoh-contohnya</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan basis dan derajat medan kuadratik Q(√d) untuk beberapa nilai d.
@@ -34117,6 +35655,8 @@
 <details>
 <summary><strong>D. Medan kubik dan basis tiga elemen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan basis Q(α) atas Q untuk α akar real dari x^3 − 2, dan menghitung koordinat elemen dalam basis itu.
 - **Cakupan:** Medan Q(α) dengan α akar real dari x^3 − 2, berderajat tiga atas Q.
@@ -34133,6 +35673,8 @@
 
 <details>
 <summary><strong>E. Batas basis rasional dan generator medan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas basis rasional: apa yang dihitung dengan mudah dan apa yang memerlukan teori lebih lanjut.
@@ -34153,14 +35695,12 @@
 <details>
 <summary><strong>Bab 5: Gelanggang bilangan bulat aljabar</strong></summary>
 
-**Fokus bab:** Bilangan bulat aljabar sebagai elemen integral atas Z dan gelanggang bilangan bulat dari medan bilangan.
-
-**Capaian bab:** Pembaca dapat memeriksa apakah suatu bilangan aljabar merupakan bilangan bulat aljabar, menentukan gelanggang bilangan bulat medan kuadratik, dan membedakannya dari Z[α] umum.
-
-**Batas bab:** Pembuktian umum bahwa gelanggang bilangan bulat medan bilangan adalah domain Dedekind tidak diberikan di bab ini; sifat itu dipakai pada Bab 10 dan Bab 11.
+**Catatan:**
 
 <details>
 <summary><strong>A. Bilangan bulat aljabar</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bilangan bulat aljabar sebagai akar polinomial monik dengan koefisien bulat.
@@ -34179,6 +35719,8 @@
 <details>
 <summary><strong>B. Keterintegralan dan kestabilan penjumlahan dan perkalian</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa bilangan bulat aljabar membentuk gelanggang, sehingga jumlah dan hasil kali tetap bilangan bulat aljabar.
 - **Cakupan:** Penutupan Z-bar terhadap penjumlahan dan perkalian, dengan argumen modul hingga.
@@ -34195,6 +35737,8 @@
 
 <details>
 <summary><strong>C. Gelanggang bilangan bulat medan kuadratik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan gelanggang bilangan bulat O_K untuk K = Q(√d) dengan d bebas kuadrat.
@@ -34213,6 +35757,8 @@
 <details>
 <summary><strong>D. Memeriksa elemen integral pada medan kuadratik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa apakah suatu elemen (a + b√d)/2 merupakan bilangan bulat aljabar menggunakan jejak dan norma.
 - **Cakupan:** Syarat elemen (a + b√d)/2 menjadi integral pada d ≡ 1 mod 4 dan kegagalannya pada d ≡ 2 atau 3 mod 4.
@@ -34229,6 +35775,8 @@
 
 <details>
 <summary><strong>E. Batas gelanggang bilangan bulat dan Z[α]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa Z[α] bisa lebih kecil daripada gelanggang bilangan bulat dan menyebut akibatnya.
@@ -34249,14 +35797,12 @@
 <details>
 <summary><strong>Bab 6: Jejak dan norma elemen</strong></summary>
 
-**Fokus bab:** Jejak dan norma sebagai fungsi dari medan bilangan ke Q, dengan sifat multiplikatif dan hubungannya dengan unit.
-
-**Capaian bab:** Pembaca dapat menghitung jejak dan norma elemen medan kuadratik, memeriksa integralitas nilai itu, dan menentukan unit dengan norma ±1.
-
-**Batas bab:** Jejak dan norma untuk ekstensi umum berderajat tinggi tidak dibahas; hanya medan kuadratik dan kubik sederhana.
+**Catatan:**
 
 <details>
 <summary><strong>A. Konjugat dan pemetaan konjugasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan konjugat elemen medan kuadratik dengan mengganti tanda √d.
@@ -34275,6 +35821,8 @@
 <details>
 <summary><strong>B. Jejak elemen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung jejak elemen medan kuadratik sebagai jumlah elemen dan konjugatnya.
 - **Cakupan:** Tr(α) = α + ᾱ untuk medan kuadratik, dengan nilai selalu rasional.
@@ -34291,6 +35839,8 @@
 
 <details>
 <summary><strong>C. Norma elemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung norma elemen medan kuadratik sebagai hasil kali α dan konjugatnya.
@@ -34309,6 +35859,8 @@
 <details>
 <summary><strong>D. Sifat multiplikatif norma dan jejak</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa norma bersifat multiplikatif dan jejak bersifat aditif.
 - **Cakupan:** N(αβ) = N(α) N(β) dan Tr(α + β) = Tr(α) + Tr(β).
@@ -34326,6 +35878,8 @@
 <details>
 <summary><strong>E. Integralitas jejak dan norma</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa jejak dan norma dari bilangan bulat aljabar adalah bilangan bulat.
 - **Cakupan:** Jejak dan norma dari elemen gelanggang bilangan bulat medan kuadratik.
@@ -34342,6 +35896,8 @@
 
 <details>
 <summary><strong>F. Batas jejak dan norma pada medan kubik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan bagaimana jejak dan norma dihitung pada medan kubik secara lebih umum, tanpa membuktikan rumus semua kasus.
@@ -34362,14 +35918,12 @@
 <details>
 <summary><strong>Bab 7: Unit dan persamaan Pell sebagai contoh</strong></summary>
 
-**Fokus bab:** Unit gelanggang bilangan bulat medan kuadratik, dengan persamaan Pell sebagai contoh konkret untuk menentukan unit tak trivial.
-
-**Capaian bab:** Pembaca dapat menentukan unit Z[√2] dan Z[√3], mengenali unit dengan norma −1, dan menjelaskan hubungan persamaan Pell dengan unit.
-
-**Batas bab:** Teorema unit Dirichlet secara umum tidak dibuktikan; algoritma pencarian unit fundamental untuk diskriminan besar tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Unit dan kelompok unit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan unit gelanggang bilangan bulat sebagai elemen yang memiliki invers dalam gelanggang itu.
@@ -34388,6 +35942,8 @@
 <details>
 <summary><strong>B. Persamaan Pell sebagai pencarian unit</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghubungkan persamaan x^2 − d y^2 = ±1 dengan unit dalam Z[√d].
 - **Cakupan:** Persamaan Pell x^2 − d y^2 = 1 dan varian norma −1 untuk d tertentu.
@@ -34404,6 +35960,8 @@
 
 <details>
 <summary><strong>C. Unit fundamental Z[√2]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan unit fundamental Z[√2] dan menjelaskan bahwa semua unit berbentuk ±(1 + √2)^n.
@@ -34422,6 +35980,8 @@
 <details>
 <summary><strong>D. Unit pada medan imajiner</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan unit Z[i], Z[√−2], dan Z[√−5], serta menjelaskan mengapa unit pada medan imajiner terbatas.
 - **Cakupan:** Unit gelanggang Z[i] = {±1, ±i}, Z[√−2] = {±1}, dan Z[√−5] = {±1}.
@@ -34438,6 +35998,8 @@
 
 <details>
 <summary><strong>E. Batas contoh unit</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas contoh unit: apa yang dihitung dan apa yang dirujuk tanpa bukti.
@@ -34458,14 +36020,12 @@
 <details>
 <summary><strong>Bab 8: Faktorisasi elemen dalam gelanggang bilangan</strong></summary>
 
-**Fokus bab:** Faktorisasi elemen gelanggang bilangan bulat ke dalam elemen irreduksibel, dengan perhatian pada kasus yang unik dan kasus yang belum tentu unik.
-
-**Capaian bab:** Pembaca dapat menentukan elemen irreduksibel dan prima di Z[i] dan Z[√2], serta memeriksa apakah faktorisasi suatu elemen unik.
-
-**Batas bab:** Teorema bahwa setiap gelanggang bilangan bulat adalah domain faktorisasi unik tidak berlaku dan tidak dibuktikan; kasus Euclid hanya diperiksa untuk contoh.
+**Catatan:**
 
 <details>
 <summary><strong>A. Elemen irreduksibel dalam gelanggang bilangan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memeriksa apakah elemen gelanggang bilangan bulat irreduksibel dengan bantuan norma.
@@ -34484,6 +36044,8 @@
 <details>
 <summary><strong>B. Gelanggang Z[i] sebagai domain Euclid</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa Z[i] adalah domain Euclid dengan fungsi ukuran norma.
 - **Cakupan:** Algoritma pembagian pada Z[i] dengan pembulatan ke bilangan Gaussian terdekat.
@@ -34500,6 +36062,8 @@
 
 <details>
 <summary><strong>C. Faktorisasi unik di Z[i]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan bilangan Gaussian menjadi elemen prima dan menjelaskan bahwa faktorisasinya unik sampai unit.
@@ -34518,6 +36082,8 @@
 <details>
 <summary><strong>D. Faktorisasi di Z[√2]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat memfaktorkan elemen Z[√2] dengan bantuan norma dan menemukan prima dengan norma kecil.
 - **Cakupan:** Faktorisasi √2 sebagai elemen prima, 7 = (3 + √2)(3 − √2), dan elemen dengan norma kecil.
@@ -34534,6 +36100,8 @@
 
 <details>
 <summary><strong>E. Batas faktorisasi elemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan apa yang dibuktikan di bab ini tentang faktorisasi elemen, dan apa yang tidak.
@@ -34554,14 +36122,12 @@
 <details>
 <summary><strong>Bab 9: Kegagalan faktorisasi unik dan contoh klasik</strong></summary>
 
-**Fokus bab:** Kegagalan faktorisasi unik dalam gelanggang bilangan bulat yang bukan domain faktorisasi unik, dengan contoh klasik Z[√−5].
-
-**Capaian bab:** Pembaca dapat menemukan dua faktorisasi berbeda dari suatu elemen, membuktikan irreduksibilitas dengan norma, dan menjelaskan mengapa kegagalan itu tidak selalu tampak.
-
-**Batas bab:** Klasifikasi lengkap gelanggang bilangan bulat yang merupakan domain faktorisasi unik tidak dibahas; daftar lengkap medan dengan jumlah kelas satu juga tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Dua faktorisasi dari 6</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menulis 6 sebagai dua hasil kali elemen irreduksibel yang berbeda di Z[√−5].
@@ -34580,6 +36146,8 @@
 <details>
 <summary><strong>B. Irreduksibilitas 2 dan 3 di Z[√−5]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa 2 dan 3 irreduksibel di Z[√−5] dengan argumen norma.
 - **Cakupan:** Keberadaan atau ketiadaan elemen dengan norma 2 atau 3 dalam Z[√−5].
@@ -34596,6 +36164,8 @@
 
 <details>
 <summary><strong>C. Elemen tak irreduksibel dan asosiasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membedakan elemen irreduksibel dari elemen prima dalam Z[√−5], khususnya pada 2.
@@ -34614,6 +36184,8 @@
 <details>
 <summary><strong>D. Ideal sebagai pengganti elemen</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa kegagalan pada level elemen dapat diatasi dengan memandang ideal, bukan elemen tunggal.
 - **Cakupan:** Ideal (2), (3), dan (1 + √−5) serta kaitannya dengan faktorisasi ideal.
@@ -34630,6 +36202,8 @@
 
 <details>
 <summary><strong>E. Batas contoh klasik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas kesimpulan tentang kegagalan faktorisasi unik dari contoh Z[√−5].
@@ -34650,14 +36224,12 @@
 <details>
 <summary><strong>Bab 10: Ideal pecahan dan faktorisasi ideal</strong></summary>
 
-**Fokus bab:** Ideal dalam gelanggang bilangan bulat medan sebagai pengganti elemen, dengan ideal pecahan untuk membentuk invers ideal.
-
-**Capaian bab:** Pembaca dapat menghitung hasil kali ideal, menentukan ideal pecahan, dan memfaktorkan ideal sederhana di Z[√−5].
-
-**Batas bab:** Teorema ideal pecahan invertibel dalam gelanggang Dedekind umum dirujuk; pembuktiannya tidak diberikan di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ideal dan hasil kali ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung hasil kali dua ideal dan menjelaskan bahwa hasil kali itu tetap merupakan ideal.
@@ -34676,6 +36248,8 @@
 <details>
 <summary><strong>B. Ideal pecahan</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan ideal pecahan sebagai subhimpunan K yang dikalikan dengan suatu elemen tak nol menjadi ideal bulat.
 - **Cakupan:** Ideal pecahan I dengan d I ⊆ O_K untuk suatu d tak nol dalam O_K.
@@ -34692,6 +36266,8 @@
 
 <details>
 <summary><strong>C. Invers ideal pada gelanggang bilangan bulat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung invers sebuah ideal sederhana dengan memeriksa syarat x I ⊆ O_K.
@@ -34710,6 +36286,8 @@
 <details>
 <summary><strong>D. Faktorisasi ideal (2) dan (3) dalam Z[√−5]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menemukan ideal prima p_2 dan p_3 yang memfaktorkan (2) dan (3).
 - **Cakupan:** p_2 = (2, 1 + √−5), p_3 = (3, 1 + √−5), dan p_3′ = (3, 1 − √−5).
@@ -34726,6 +36304,8 @@
 
 <details>
 <summary><strong>E. Batas ideal pecahan dan faktorisasi</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas ideal pecahan dan faktorisasi ideal, termasuk syarat yang tidak dibuktikan.
@@ -34746,14 +36326,12 @@
 <details>
 <summary><strong>Bab 11: Ideal prima dan dekomposisi prima</strong></summary>
 
-**Fokus bab:** Ideal prima sebagai unit dasar faktorisasi di gelanggang bilangan bulat, dan dekomposisi bilangan prima rasional ke dalam ideal prima.
-
-**Capaian bab:** Pembaca dapat menentukan ideal prima di atas bilangan prima rasional, menghitung norma ideal, dan menulis dekomposisi p O_K.
-
-**Batas bab:** Teorema Chebotarev dan distribusi ideal prima tidak dibahas; pembahasan dibatasi pada medan kuadratik dan contoh kecil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ideal prima dalam gelanggang bilangan bulat</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan ideal prima P dalam O_K dan memeriksa bahwa P bukan seluruh gelanggang.
@@ -34772,6 +36350,8 @@
 <details>
 <summary><strong>B. Norma ideal prima</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung norma ideal prima sebagai banyaknya elemen gelanggang hasil bagi.
 - **Cakupan:** N(P) = |O_K / P| untuk ideal prima P.
@@ -34788,6 +36368,8 @@
 
 <details>
 <summary><strong>C. Dekomposisi bilangan prima rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan bagaimana bilangan prima rasional p terurai dalam O_K: terpisah, inert, atau bercabang.
@@ -34806,6 +36388,8 @@
 <details>
 <summary><strong>D. Dekomposisi prima pada Z[i]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat membandingkan dekomposisi prima pada Z[i] dengan Z[√−5] dan menjelaskan mengapa 3 inert di Z[i].
 - **Cakupan:** Dekomposisi 2, 3, dan 5 pada Z[i].
@@ -34822,6 +36406,8 @@
 
 <details>
 <summary><strong>E. Batas dekomposisi prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas pembahasan dekomposisi prima pada bab ini.
@@ -34842,14 +36428,12 @@
 <details>
 <summary><strong>Bab 12: Diskriminan dan basis integral</strong></summary>
 
-**Fokus bab:** Diskriminan medan bilangan sebagai alat untuk membedakan gelanggang bilangan bulat dan menentukan basis integral.
-
-**Capaian bab:** Pembaca dapat menghitung diskriminan basis dan medan kuadratik, menentukan indeks Z[α] dalam O_K, dan memakai diskriminan untuk memeriksa ramifikasi.
-
-**Batas bab:** Rumus diskriminan umum untuk medan berderajat tinggi dan algoritma pencarian basis integral lanjut tidak dibahas.
+**Catatan:**
 
 <details>
 <summary><strong>A. Diskriminan dua elemen</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung diskriminan dua elemen α1 dan α2 sebagai determinan matriks jejak.
@@ -34868,6 +36452,8 @@
 <details>
 <summary><strong>B. Diskriminan medan kuadratik</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan diskriminan medan kuadratik K = Q(√d) dari bentuk gelanggang bilangan bulatnya.
 - **Cakupan:** d_K = 4d untuk d ≡ 2 atau 3 mod 4, dan d_K = d untuk d ≡ 1 mod 4.
@@ -34884,6 +36470,8 @@
 
 <details>
 <summary><strong>C. Indeks Z[α] dalam O_K</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung indeks [O_K : Z[α]] dari perbandingan diskriminan.
@@ -34902,6 +36490,8 @@
 <details>
 <summary><strong>D. Diskriminan dan ramifikasi</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan bahwa prima yang membagi d_K adalah prima bercabang dalam medan kuadratik.
 - **Cakupan:** Hubungan bercabang dan diskriminan untuk medan kuadratik.
@@ -34918,6 +36508,8 @@
 
 <details>
 <summary><strong>E. Batas diskriminan dan basis integral</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas perhitungan diskriminan dan basis integral di bab ini.
@@ -34938,14 +36530,12 @@
 <details>
 <summary><strong>Bab 13: Perilaku prima rasional dalam ekstensi</strong></summary>
 
-**Fokus bab:** Perilaku bilangan prima rasional dalam ekstensi medan, dengan pembagian ke ideal terpisah, inert, dan bercabang serta hukum derajat.
-
-**Capaian bab:** Pembaca dapat menentukan e dan f untuk prima dalam medan kuadratik dan medan kubik sederhana, serta memeriksa hukum Σ e_i f_i = n.
-
-**Batas bab:** Hukum timbal balik kuadratik lanjut dan teorema Chebotarev tidak dibuktikan di bab ini.
+**Catatan:**
 
 <details>
 <summary><strong>A. Hukum derajat pembagian prima</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan hukum Σ e_i f_i = [K : Q] untuk dekomposisi prima rasional.
@@ -34964,6 +36554,8 @@
 <details>
 <summary><strong>B. Prima terpisah, inert, dan bercabang</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mengklasifikasikan prima rasional dalam medan kuadratik ke dalam tiga jenis.
 - **Cakupan:** Pemetaan prima p ke jenis: terpisah (dua ideal, e = f = 1), inert (satu ideal, f = 2), dan bercabang (satu ideal, e = 2).
@@ -34980,6 +36572,8 @@
 
 <details>
 <summary><strong>C. Contoh terpisah dan inert pada Q(√−5)</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menentukan jenis beberapa prima dalam Q(√−5) dengan memeriksa apakah −5 merupakan residu kuadrat modulo p.
@@ -34998,6 +36592,8 @@
 <details>
 <summary><strong>D. Prima dalam medan kubik sederhana</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan pola dekomposisi prima pada medan kubik Q(α) dengan α = 2^(1/3), untuk prima p = 2 dan p = 3.
 - **Cakupan:** Ramifikasi 2 dan 3 pada Q(α) dengan polinomial x^3 − 2.
@@ -35014,6 +36610,8 @@
 
 <details>
 <summary><strong>E. Batas hukum prima rasional</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyatakan batas hukum dekomposisi prima pada bab ini.
@@ -35034,14 +36632,12 @@
 <details>
 <summary><strong>Bab 14: Grup kelas dan ukuran kegagalan prinsipal</strong></summary>
 
-**Fokus bab:** Grup kelas ideal sebagai ukuran seberapa jauh gelanggang bilangan bulat dari memiliki faktorisasi unik.
-
-**Capaian bab:** Pembaca dapat menentukan kelas ideal dari ideal non-utama, menghitung jumlah kelas untuk Q(√−5), dan menjelaskan hubungannya dengan faktorisasi unik.
-
-**Batas bab:** Rumus analitik untuk jumlah kelas dan algoritma komputasi grup kelas umum tidak dibahas; hanya kasus sederhana dengan batas Minkowski.
+**Catatan:**
 
 <details>
 <summary><strong>A. Ideal utama dan kelas ideal</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat mendefinisikan kelas ideal sebagai ideal modulo ideal utama.
@@ -35060,6 +36656,8 @@
 <details>
 <summary><strong>B. Jumlah kelas h</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan h = |Cl(K)| dan menghubungkannya dengan faktorisasi unik.
 - **Cakupan:** h = 1 jika dan hanya jika O_K adalah domain ideal utama, yang juga berarti domain faktorisasi unik.
@@ -35076,6 +36674,8 @@
 
 <details>
 <summary><strong>C. Ideal non-utama pada Z[√−5]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat membuktikan bahwa p_2 bukan ideal utama dalam Z[√−5].
@@ -35094,6 +36694,8 @@
 <details>
 <summary><strong>D. Batas Minkowski untuk Q(√−5)</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menghitung batas Minkowski untuk Q(√−5) dan menyimpulkan bahwa setiap kelas memuat ideal bernorma kecil.
 - **Cakupan:** Batas M_K = (n!/n^n)(4/π)^(r_2) √|d_K| dengan n = 2, r_2 = 1, dan d_K = −20.
@@ -35111,6 +36713,8 @@
 <details>
 <summary><strong>E. Kelas ideal Q(√−5) berorde dua</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyimpulkan bahwa Cl(Q(√−5)) berorde 2 dari batas Minkowski dan argumen norma.
 - **Cakupan:** Setiap kelas diwakili oleh ideal bernorma 1 atau 2, dan norma 2 hanya oleh p_2.
@@ -35127,6 +36731,8 @@
 
 <details>
 <summary><strong>F. Batas grup kelas dan rumus analitik</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan batas teori grup kelas dan menghubungkannya dengan kegagalan faktorisasi unik.
@@ -35147,14 +36753,12 @@
 <details>
 <summary><strong>Bab 15: Contoh hitungan, asumsi, dan sintesis aritmetika</strong></summary>
 
-**Fokus bab:** Contoh hitungan terpadu di Z[√−5] dan Z[i] yang menggabungkan norma, ideal, diskriminan, dan grup kelas, dengan asumsi yang dinyatakan.
-
-**Capaian bab:** Pembaca dapat menyusun analisis aritmetika lengkap untuk medan kuadratik kecil, dan menyatakan asumsi serta batas setiap kesimpulan.
-
-**Batas bab:** Medan berderajat tinggi, teorema kelas umum, dan sintesis lintas medan tidak dibahas; hanya medan kuadratik kecil.
+**Catatan:**
 
 <details>
 <summary><strong>A. Contoh hitungan terpadu di Z[√−5]</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun langkah hitungan terpadu untuk menemukan faktorisasi dan kegagalan keunikan di Z[√−5].
@@ -35173,6 +36777,8 @@
 <details>
 <summary><strong>B. Contoh terpadu di Z[i]</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat menyusun langkah hitungan serupa di Z[i] dan membandingkan hasilnya dengan Z[√−5].
 - **Cakupan:** Faktorisasi 5, 2, dan 3 di Z[i], serta klaim faktorisasi unik.
@@ -35189,6 +36795,8 @@
 
 <details>
 <summary><strong>C. Diskriminan dan dekomposisi sebagai pemeriksaan</strong></summary>
+
+**Catatan:**
 
 **Brief:**
 - **Tujuan:** Pembaca dapat memakai diskriminan untuk mengecek ramifikasi pada contoh hitungan.
@@ -35207,6 +36815,8 @@
 <details>
 <summary><strong>D. Asumsi yang dipakai dalam analisis aritmetika</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat mendaftar asumsi yang dipakai dalam analisis aritmetika bab ini dan menyatakan mengapa setiap asumsi diperlukan.
 - **Cakupan:** Asumsi: medan kuadratik, gelanggang bilangan bulat, sifat Dedekind, dan batas Minkowski.
@@ -35224,6 +36834,8 @@
 <details>
 <summary><strong>E. Sintesis aritmetika dan jembatan ke geometri</strong></summary>
 
+**Catatan:**
+
 **Brief:**
 - **Tujuan:** Pembaca dapat merangkum hubungan antara norma, ideal prima, faktorisasi, dan kelas, serta menjelaskan analoginya dengan geometri Buku 23.
 - **Cakupan:** Ringkasan rantai: gelanggang bilangan bulat, ideal, norma, prima, dan grup kelas, dengan analogi ke Buku 23.
@@ -35239,8 +36851,4 @@
 </details>
 
 </details>
-
-</details>
-
----
 

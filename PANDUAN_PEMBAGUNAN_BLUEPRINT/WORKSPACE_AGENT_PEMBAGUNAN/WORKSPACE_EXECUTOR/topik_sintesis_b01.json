@@ -1,0 +1,108 @@
+{
+  "buku": 1,
+  "dibangun_oleh": "bangun_topik_sintesis.py (amar A-12, laporan audit ronde 12 T2-2)",
+  "sumber": "calc_b1.json META[Cakupan]; bab sintesis dikenali dari judul berawalan 'Sintesis'",
+  "catatan_sumber": "PANDUAN_PEMBAGUNAN_BLUEPRINT.md tidak memuat daftar kelompok topik maupun istilah 'bab sintesis' (diukur dengan grep); selisih alamat sumber ini dilaporkan ke Auditor, tidak diputuskan Eksekutor.",
+  "bentuk_daftar": "daftar bernomor di META[Cakupan]",
+  "bab_sintesis": null,
+  "judul_bab_sintesis": null,
+  "jumlah_topik": 24,
+  "topik": [
+    {
+      "nomor": 1,
+      "teks": "sistem bilangan real dan garis bilangan"
+    },
+    {
+      "nomor": 2,
+      "teks": "pertidaksamaan linear, interval, dan nilai mutlak"
+    },
+    {
+      "nomor": 3,
+      "teks": "analisis tanda himpunan penyelesaian"
+    },
+    {
+      "nomor": 4,
+      "teks": "eksponen, radikal, dan rasionalisasi konjugat"
+    },
+    {
+      "nomor": 5,
+      "teks": "struktur polinomial, sisa, dan faktor"
+    },
+    {
+      "nomor": 6,
+      "teks": "faktorisasi lanjut dan akar kompleks konjugat"
+    },
+    {
+      "nomor": 7,
+      "teks": "pecahan aljabar rasional dan domain"
+    },
+    {
+      "nomor": 8,
+      "teks": "geometri koordinat garis dan kemiringan"
+    },
+    {
+      "nomor": 9,
+      "teks": "lingkaran dan parabola bentuk standar"
+    },
+    {
+      "nomor": 10,
+      "teks": "elips dan hiperbola bentuk standar"
+    },
+    {
+      "nomor": 11,
+      "teks": "pemetaan fungsi, notasi, domain, dan range"
+    },
+    {
+      "nomor": 12,
+      "teks": "relasi bukan fungsi dan uji garis vertikal"
+    },
+    {
+      "nomor": 13,
+      "teks": "operasi aljabar fungsi dan dekomposisi komposisi"
+    },
+    {
+      "nomor": 14,
+      "teks": "simetri genap, ganjil, dan periodik"
+    },
+    {
+      "nomor": 15,
+      "teks": "radian, lingkaran satuan, dan nilai fungsi trigonometri"
+    },
+    {
+      "nomor": 16,
+      "teks": "identitas trigonometri kerja diferensiasi dan integrasi"
+    },
+    {
+      "nomor": 17,
+      "teks": "eksponensial alami, bilangan e, dan logaritma natural"
+    },
+    {
+      "nomor": 18,
+      "teks": "fungsi sepotong dan fungsi tangga"
+    },
+    {
+      "nomor": 19,
+      "teks": "fungsi invers, kekonekan, dan restriksi domain"
+    },
+    {
+      "nomor": 20,
+      "teks": "perilaku grafik, multiplisitas akar, dan ujung kurva"
+    },
+    {
+      "nomor": 21,
+      "teks": "faktor sekutu dan titik lubang terhapuskan"
+    },
+    {
+      "nomor": 22,
+      "teks": "kurva parametrik dan koordinat kutub"
+    },
+    {
+      "nomor": 23,
+      "teks": "laju perubahan rata-rata dan hasil bagi beda hingga"
+    },
+    {
+      "nomor": 24,
+      "teks": "formulasi fungsi satu variabel dari kendala geometri dan fisis"
+    }
+  ]
+}
