@@ -1,2 +1,134 @@
 # Pengantar Persamaan Diferensial Biasa: Formulasi dan Model Dasar
 
+<details>
+<summary><strong>Bab 1: Pengantar PDB: Konsep, Notasi, dan Orde Persamaan</strong></summary>
+
+**Catatan:** Bab ini mendefinisikan persamaan diferensial biasa, orde, solusi, dan bedanya dengan persamaan aljabar biasa.
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Formulasi PDB dari Masalah Nyata</strong></summary>
+
+**Catatan:** Bab ini menerjemahkan laju perubahan pada situasi nyata menjadi persamaan diferensial yang tepat.
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Solusi Eksponensial: Pertumbuhan dan Peluruhan</strong></summary>
+
+**Catatan:** Bab ini menyelesaikan dan menafsirkan solusi eksponensial sebagai model pertumbuhan dan peluruhan.
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Model Pertumbuhan Logistik dan Keterbatasan Lingkungan</strong></summary>
+
+**Catatan:** Bab ini mengembangkan model logistik sebagai pertumbuhan berhambatan dengan kapasitas lingkungan.
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Masalah Nilai Awal dan Penentukan Konstanta</strong></summary>
+
+**Catatan:** Bab ini menetapkan solusi khusus dari kondisi awal yang diberikan beserta pengecekannya.
+
+</details>
+
+<details>
+<summary><strong>Bab 6: PDB Linear Orde Satu dan Faktor Persekutuan</strong></summary>
+
+**Catatan:** Bab ini menyelesaikan persamaan linear orde satu melalui faktor persekutuan.
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Keselarasan dan Pemeriksaan Solusi PDB</strong></summary>
+
+**Catatan:** Bab ini memeriksa apakah sebuah fungsi benar-benar memenuhi persamaan yang diberikan.
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Bidang Arah dan Pembacaan Kualitatif Solusi</strong></summary>
+
+**Catatan:** Bab ini menggambar arah laju pada bidang dan membaca perilaku solusi tanpa menyelesaikannya penuh.
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Keberadaan dan Kekunikan Solusi: Tinjauan</strong></summary>
+
+**Catatan:** Bab ini merangkum syarat keberadaan dan keunikan solusi, dengan pembuktian teoretisnya di Buku 40 Bab 4.
+
+</details>
+
+<details>
+<summary><strong>Bab 10: PDB dalam Model Kimia dan Laju Reaksi</strong></summary>
+
+**Catatan:** Bab ini memformulasikan laju reaksi dan konsentrasi sebagai persamaan diferensial sederhana.
+
+</details>
+
+<details>
+<summary><strong>Bab 11: PDB dalam Model Fisika: Pendinginan dan Gerak</strong></summary>
+
+**Catatan:** Bab ini menerapkan PDB pada pendinginan Newton dan gerak dengan hambatan proporsional laju.
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Solusi Implisit dan Kasus Bentuk Eksplisit Tidak Ada</strong></summary>
+
+**Catatan:** Bab ini menangani persamaan yang solusinya hanya terdefinisi secara implisit.
+
+</details>
+
+<details>
+<summary><strong>Bab 13: PDB Tanpa Salah Satu Peubah (Kasus Khusus)</strong></summary>
+
+**Catatan:** Bab ini menyelesaikan persamaan yang tidak memuat salah satu peubah melalui penggantian sederhana.
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Kesalahan Umum Formulasi dan Penyelesaian PDB</strong></summary>
+
+**Catatan:** Bab ini menghimpun kesalahan seperti laju yang tertukar tanda dan konstanta yang lupa ditentukan.
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Analisis Dimensi dan Kesesuaian Model PDB</strong></summary>
+
+**Catatan:** Bab ini memeriksa konsistensi satuan persamaan agar model yang diformulasikan masuk akal.
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Latihan Terpadu Formulasi dan Penyelesaian</strong></summary>
+
+**Catatan:** Bab ini menggabungkan penerjemahan masalah dan penyelesaian dalam satu rangkaian latihan.
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Tinjauan Terpadu PDB Orde Satu</strong></summary>
+
+**Catatan:** Bab ini merangkum kelas persamaan, teknik penyelesaian, dan pembacaan kualitatif orde satu.
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Jembatan ke PDB Orde Lebih Tinggi dan Sistem</strong></summary>
+
+**Catatan:** Bab ini memetakan pertanyaan lanjutan yang dijawab Buku 36 dan Buku 37.
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Studi Kasus: Memformulasikan dan Menyelesaikan Model Sederhana</strong></summary>
+
+**Catatan:** Bab ini menuntun satu masalah dari penerjemahan situasi sampai solusi dan tafsir akhirnya.
+
+</details>

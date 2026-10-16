@@ -1,2 +1,169 @@
 # Barisan dan Kekonvergenan
 
+<details>
+<summary><strong>Bab 1: Pengantar Barisan dan Notasi Indeks</strong></summary>
+
+**Catatan:** Bab ini memperkenalkan barisan sebagai fungsi berdomain bilangan asli beserta notasi umumnya.
+
+</details>
+
+<details>
+<summary><strong>Bab 2: Batas Barisan: Definisi dan Uji Dasar</strong></summary>
+
+**Catatan:** Bab ini menetapkan definisi batas barisan dan uji sederhana untuk menilai kekonvergenannya.
+
+</details>
+
+<details>
+<summary><strong>Bab 3: Kemonotonan, Keterbatasan, dan Bukti Kekonvergenan e</strong></summary>
+
+**Catatan:** Bab ini memakai sifat kemonotonan dan keterbatasan untuk membuktikan batas barisan, termasuk keberadaan bilangan e.
+
+</details>
+
+<details>
+<summary><strong>Bab 4: Ketaksamaan dan Metode Sandwich untuk Barisan</strong></summary>
+
+**Catatan:** Bab ini membatasi barisan antara dua pembanding yang batasnya sama untuk menyimpulkan batasnya.
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Teorema Aritmetika Limit Barisan</strong></summary>
+
+**Catatan:** Bab ini menjalankan operasi batas pada jumlah, hasil kali, dan hasil bagi barisan konvergen.
+
+</details>
+
+<details>
+<summary><strong>Bab 6: Barisan Geometri, Aritmetika, dan Polinomial</strong></summary>
+
+**Catatan:** Bab ini menghitung batas berbagai barisan pola yang sering muncul dalam soal dan aplikasi.
+
+</details>
+
+<details>
+<summary><strong>Bab 7: Perbandingan Laju Pertumbuhan: Pangkat, Eksponen, Faktorial</strong></summary>
+
+**Catatan:** Bab ini menetapkan urutan pertumbuhan tiga kelompok fungsi yang menentukan batas barisan majemuk.
+
+</details>
+
+<details>
+<summary><strong>Bab 8: Pendahuluan Barisan Rekursif dan Pola Barisannya</strong></summary>
+
+**Catatan:** Bab ini mengenali barisan yang dibangkitkan rekursi dan langkah awal menganalisis batasnya.
+
+</details>
+
+<details>
+<summary><strong>Bab 9: Kaitan Limit Barisan dengan Limit Fungsi</strong></summary>
+
+**Catatan:** Bab ini menghubungkan batas barisan dengan batas fungsi melalui korespondensi peubah bilangan asli.
+
+</details>
+
+<details>
+<summary><strong>Bab 10: Landasan Kelengkapan: Supremum, Cauchy, Relasi Berulang, dan Baris</strong></summary>
+
+**Catatan:** Bab ini merampungkan landasan teori: batas atas terkecil, kebergantungan Cauchy pada kelengkapan, syarat umum relasi berulang, serta pengantar baris nilai menuju satu bilangan.
+
+</details>
+
+<details>
+<summary><strong>Bab 11: Sifat Limit dan Pertidaksamaan pada Barisan</strong></summary>
+
+**Catatan:** Bab ini merangkum sifat keunikan, pelestarian tanda, dan pertidaksamaan sebagai alat pembuktian.
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Teorema Bolzano-Weierstrass dan Sub-barisan Konvergen</strong></summary>
+
+**Catatan:** Bab ini membuktikan bahwa setiap barisan terbatas memuat sub-barisan konvergen.
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Eksistensi dan Keunikan Batas: Rangkuman Sifat</strong></summary>
+
+**Catatan:** Bab ini menyatukan seluruh sifat batas barisan dalam satu daftar pemeriksaan pembuktian.
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Bentuk Tak Tentu pada Limit Barisan dan Pembanding</strong></summary>
+
+**Catatan:** Bab ini menangani bentuk tak tentu barisan melalui pembanding yang tajam tanpa mengabaikan syaratnya.
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Latihan Membangun Bukti Kekonvergenan</strong></summary>
+
+**Catatan:** Bab ini melatih dua jalur pembuktian utama: epsilon-n dan kemonotonan-keterbatasan.
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Pengantar Deret sebagai Penjumlahan Barisan Tanpa Batas</strong></summary>
+
+**Catatan:** Bab ini mengaitkan batas jumlah parsial dengan gagasan deret sebagai persiapan Buku 30.
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Kesalahan Umum pada Barisan dan Kekonvergenan</strong></summary>
+
+**Catatan:** Bab ini menghimpun kesalahan seperti menukar batas dengan jumlah dan menganggap keterbatasan menjamin konvergen.
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Pendahuluan Aproksimasi Numerik Batas Barisan</strong></summary>
+
+**Catatan:** Bab ini menilai batas secara numerik sebagai pengantar, dengan analisis galatnya di Buku 33.
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Latihan Terpadu Barisan</strong></summary>
+
+**Catatan:** Bab ini menggabungkan perhitungan, pembuktian, dan analisis pola dalam satu rangkaian latihan.
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Aplikasi Limit Barisan dalam Pertumbuhan dan Pendekatan</strong></summary>
+
+**Catatan:** Bab ini menerapkan batas barisan pada model pertumbuhan dan pendekatan berulang sederhana.
+
+</details>
+
+<details>
+<summary><strong>Bab 21: Pendahuluan Barisan Fungsi dan Kekonvergenan Titik per Titik</strong></summary>
+
+**Catatan:** Bab ini memperluas gagasan batas ke barisan fungsi sebagai pengantar deret fungsi nanti.
+
+</details>
+
+<details>
+<summary><strong>Bab 22: Membaca Kekonvergenan dari Grafik dan Tabel Data</strong></summary>
+
+**Catatan:** Bab ini melatih menilai perilaku jangka panjang barisan dari tampilan grafik dan tabel.
+
+</details>
+
+<details>
+<summary><strong>Bab 23: Tinjauan Terpadu Teori Barisan</strong></summary>
+
+**Catatan:** Bab ini merangkum definisi, uji, sifat, dan landasan kelengkapan dalam satu kerangka utuh.
+
+</details>
+
+<details>
+<summary><strong>Bab 24: Studi Kasus: Menganalisis dan Membuktikan Kekonvergenan Barisan</strong></summary>
+
+**Catatan:** Bab ini menuntun analisis beberapa barisan khas dari pola sampai bukti kekonvergenannya.
+
+</details>
