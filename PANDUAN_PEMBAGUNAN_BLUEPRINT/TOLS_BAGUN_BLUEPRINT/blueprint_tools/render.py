@@ -43,8 +43,19 @@ def catatan(value: str) -> str:
     return f"**Catatan:** {value}\n\n" if value else "**Catatan:**\n\n"
 
 
+def baris_batas(value: str) -> str:
+    """Baris `**Batas bab:**` (putusan Operator P-3, 2026-10-17).
+
+    Dicetak hanya bila kolom `batas` pada bab tidak kosong, sehingga berkas warisan
+    seperti `Aljabar.md` tetap identik byte. Teks yang dicetak wajib singkat; rujukan
+    pemilik tingkat bab yang tidak dapat digantikan Brief tetap dipertahankan.
+    """
+    return f"**Batas bab:** {value}\n\n" if value else ""
+
+
 def render_bab(bab) -> str:
     out = [f"<details>\n<summary><strong>Bab {bab.number}: {bab.title}</strong></summary>\n\n"]
+    out.append(baris_batas(bab.batas))
     out.append(catatan(bab.catatan))
     for index, sub in enumerate(bab.subbab):
         out.append(f"<details>\n<summary><strong>{letter(index)}. {sub.title}</strong></summary>\n\n")

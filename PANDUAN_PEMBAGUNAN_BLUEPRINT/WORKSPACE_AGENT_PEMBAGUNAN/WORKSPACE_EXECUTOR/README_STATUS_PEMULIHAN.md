@@ -1567,3 +1567,84 @@ berubah), B02 964/950, B03 0/0 · `daftar_tunggu_kluster1.md` 139 baris.
 5. **Buku 01** tetap membawa 403 temuan dan 48 memblokir (D-12: R1 tidak berlaku surut).
 6. Perkara TUNDA yang teks aslinya tidak ada di repo dan tidak dikarang siapa pun:
    Q-C, I-1, I-2, I-3, I-4, D-13.
+
+## Ronde 12 lanjutan: putusan P-3 dijalankan, kolom `Batas bab` dicetak dengan versi singkat
+
+Perkara P-3 diajukan ke Operator dua kali. Jawaban pertama "tidak memahami pertanyaan ini";
+jawaban kedua Operator balik bertanya apakah Brief per subbab dapat mengantikan ketiga kolom.
+Pengukuran dijalankan lebih dulu sebelum menjawab, dan hasilnya dilaporkan ke Operator:
+
+- Dari 63 kolom bab pada Buku 01, 02, dan 03, **0 kolom yang topiknya hilang dari babnya**:
+  Brief per subbab sudah mengantikan materi `Fokus` dan `Capaian`.
+- Kolom `Batas bab` TIDAK dapat digantikan Brief karena memuat rujukan pemilik tingkat bab
+  yang tidak ada di Brief mana pun: **18 rujukan pada Buku 01 (0 tercermin di Brief), 33 pada
+  Buku 02 (5 tercermin), 29 pada Buku 03 (9 tercermin)**. Sebabnya kaidah K-3: rujukan di
+  tingkat `Batas bab` dan indeks TIDAK dihitung kuota R1, sedangkan rujukan pada label Brief
+  DIHITUNG dengan maksimal tiga per bab. Memindahkan rujukan itu ke Brief karena itu mustahil.
+- Teks aslinya panjang: 179 sampai 255 karakter per bab.
+
+Putusan Operator pada 2026-10-17: **cetak kolom `Batas bab` saja, dan tulis dengan singkat**.
+`Fokus` dan `Capaian` tetap tidak dicetak. Kekosongan ketiganya di spec TIDAK menjadi ERROR.
+
+### Yang dikerjakan
+
+1. **TOLS_BAGUN_BLUEPRINT 1.1.0 menjadi 1.1.1** (`CATATAN_PERUBAHAN.md` bagian 1.1.1).
+   `render.baris_batas` (baru) mencetak `**Batas bab:** <teks>` di bawah judul bab **hanya bila
+   kolom `batas` tidak kosong**, sehingga `Aljabar.md` dan berkas warisan lain tetap
+   byte-identik. `parse._BAB_RE` dan `parse._parse_bab_list` membaca baris itu kembali sebagai
+   field opsional sebelum `**Catatan:**`. Tiga uji baru di `tests/test_roundtrip.py` memaku
+   bentuk cetak, ketiadaan baris saat kolom kosong, dan urutan judul -> Batas bab -> Catatan ->
+   subbab. Suite: **53 uji OK, 0 skip**.
+2. **`ringkas_batas_bab.py`** (baru, terdaftar di `MANIFES_ARTEFAK.md`) meringkas 63 teks bab
+   pada ketiga spec dari rata-rata **193 menjadi 139 karakter** (12176 menjadi 8763 karakter).
+   Lima penjaga menahan skrip bila satu saja gagal: seluruh rujukan asli wajib ada pada teks
+   baru dan tidak boleh ada rujukan baru yang dikarang; panjang 60 sampai 170 karakter (lantai
+   60 adalah ambang `cek_sendiri.py` bagi `indeks batas`); unik di dalam buku dan lintas spec
+   gabungan; tidak identik dengan `Fokus` atau `Capaian`; bebas fragmen terlarang, CJK, dan
+   desimal bertitik. Skrip idempoten.
+
+### Hasil terukur
+
+```
+validate calc_b1    : 0 ERROR, 0 WARN, 125 INFO        validate gabung_13 : 0 ERROR, 0 WARN, 147 INFO
+validate calc_b2    : 900 ERROR, 132 WARN, 39 INFO     validate gabung_123: 900 ERROR, 132 WARN, 127 INFO
+validate calc_b3    : 0 ERROR, 0 WARN, 155 INFO          (0 duplikat, 0 tidak unik)
+cek_sendiri: B01 403/48 · B02 914/900 · B03 0/0        (B02 byte-identik dengan HEAD)
+cek_field_b02: BERSIH (200 field, 327 klausul vs 3705) · cek_field_b03: TIDAK ADA TEMUAN
+uji_bab_b03: 263 klausa, 53 pernyataan teruji, 0 meleset; gerbang A-9 masih gagal di Bab 1-6, 8, 9
+Blueprint Buku 01.md  1d763d9441804953  2498 baris  24 baris Batas bab  (stabil lintas dua run)
+Blueprint Buku 03.md  731648e8dcc45be6  1770 baris  17 baris Batas bab  (stabil lintas dua run)
+Blueprint Buku 02.md  35eaf31666789d45  tetap kerangka 2 baris (run semua-atau-tidak-sama-sekali)
+Aljabar.md            e88bcd307274632d  TIDAK TERSENTUH, 0 baris Batas bab
+```
+
+### Tiga temuan atas artefak ronde 12 sendiri (Bagian 6.3: dilaporkan, tidak disamakan diam-diam)
+
+1. **Ledger pada commit `ec1c859` sudah basi.** `LEDGER_RUJUKAN_LINTAS_BUKU.md` mencatat 455
+   kejadian dengan B2 = 81, tetapi skrip yang sama dijalankan atas spec commit itu menghasilkan
+   **464 kejadian dengan B2 = 90**. Penyebabnya ledger dibangkitkan sebelum `b02_brief_04.py`
+   disuntikkan, jadi sembilan rujukan Bab 4 Buku 02 tidak pernah masuk. Ledger kini
+   dibangkitkan ulang: 464 kejadian (bernomor bab 397, telanjang 56, katalog warisan 11),
+   22 `DI LUAR PENETAPAN`, gerbang "tak terdaftar 0" tetap lulus. Sampel acak Buku 02 karena
+   itu juga bergerak dari 15 menjadi 20 field (populasi 200, bukan 150), dan total sampel
+   menjadi 225 dari 2250 field = 10,0 persen.
+2. **`SAMPEL_ACAK_B3_RONDE12.md` juga basi pada satu field.** Berkas itu dibangkitkan pada
+   amar A-11, sebelum amar A-12 memperbaiki 17A `Cakupan` dan `Persamaan atau metode` karena
+   celah Q8g. Field B3/17A `[Cakupan]` karena itu tercatat 267 karakter padahal kini 443
+   karakter. Sampel dibangkitkan ulang dengan benih yang sama (20261018) dan memilih 85 field
+   yang sama, hanya isi field itu yang benar.
+3. **Pemendekan sempat memecahkan keunikan kalimat.** Teks Bab 21 Buku 02 diringkas menjadi
+   kalimat pertama yang sama persis dengan Bab 4, sehingga `cek_sendiri.py` menaikkan satu
+   temuan `Q8h kalimat duplikat >30 karakter` yang memblokir (914/900 menjadi 915/901).
+   Teks Bab 21 dibedakan, dan keluaran `cek_sendiri.py` Buku 02 kembali byte-identik dengan
+   HEAD. Ini dibuktikan dengan membandingkan keluaran skrip atas spec HEAD dan spec kerja,
+   bukan dengan mata.
+
+### Yang masih terbuka
+
+- **P-5**: tidak ada registri judul 36 buku, sehingga 90 rujukan bernomor bab ke luar Kluster 1
+  berstatus `TAK TERVERIFIKASI` di ledger.
+- **Buku 01** tetap membawa 403 temuan dan 48 memblokir (D-12: R1 tidak berlaku surut).
+- **Buku 02** masih 200 dari 1100 field, 22 Catatan bab dan 110 Catatan subbab belum dibangun,
+  dan berkas targetnya masih kerangka.
+- Perkara TUNDA yang teks aslinya tidak ada di repo: Q-C, I-1, I-2, I-3, I-4, D-13.

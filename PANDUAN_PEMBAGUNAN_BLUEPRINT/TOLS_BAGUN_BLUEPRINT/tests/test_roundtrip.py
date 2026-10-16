@@ -102,6 +102,44 @@ class RoundTripTests(unittest.TestCase):
         if not diperiksa:
             self.skipTest("belum ada berkas target Calculus yang lengkap terparse")
 
+    # --- Putusan Operator P-3 (2026-10-17): kolom `Batas bab` dicetak, ditulis singkat ---
+    def test_batas_bab_dicetak_bila_terisi_dan_roundtrip(self):
+        """Kolom `batas` yang terisi dicetak sebagai satu baris di bawah judul bab."""
+        book = make_book(3, [5] * 3)
+        teks = ("Tanpa asimtot; pembuat nol penyebut hanya menandai interval yang dikecualikan. "
+                "lubang fungsi rasional milik Bab 21; asimtot formal milik Buku 06 Bab 6 sampai Bab 8.")
+        book.bab[1].batas = teks
+        keluar = R.render_book(book)
+        self.assertIn(f"**Batas bab:** {teks}\n\n", keluar)
+        parsed = P.parse_segment(keluar, 0, len(keluar), nomor=book.number, judul=book.title)
+        self.assertEqual(parsed.bab[1].batas, teks)
+        self.assertEqual(R.render_book(parsed), keluar)
+        self.assertEqual(R.render_file(P.parse_file(R.render_file(
+            make_blueprint([book], file_title=None)), 3)), R.render_file(
+            make_blueprint([book], file_title=None)))
+
+    def test_batas_bab_kosong_tidak_dicetak(self):
+        """Batas bab kosong tidak meninggalkan baris apa pun (kasus `Aljabar.md`)."""
+        book = make_book(3, [5] * 3)
+        for bab in book.bab:
+            bab.batas = ""
+        keluar = R.render_book(book)
+        self.assertNotIn("**Batas bab:**", keluar)
+        parsed = P.parse_segment(keluar, 0, len(keluar), nomor=book.number, judul=book.title)
+        self.assertTrue(all(b.batas == "" for b in parsed.bab))
+        self.assertEqual(R.render_book(parsed), keluar)
+
+    def test_baris_batas_hanya_sebelum_catatan(self):
+        """Urutan bab: judul, Batas bab (bila ada), lalu Catatan."""
+        book = make_book(3, [5])
+        book.bab[0].batas = "Pembuktian kedua teorema tuntas di: Buku 35 Bab 1 sampai Bab 3."
+        keluar = R.render_book(book)
+        pos_batas = keluar.index("**Batas bab:**")
+        pos_catatan = keluar.index("**Catatan:**")
+        pos_subbab = keluar.index("<summary><strong>A.")
+        self.assertLess(pos_batas, pos_catatan)
+        self.assertLess(pos_catatan, pos_subbab)
+
     def test_parse_error_points_to_line(self):
         """Layout baru: toggle Bab wajib diikuti baris `**Catatan:**`."""
         bad = "# Judul\n\n<details>\n<summary><strong>Bab 1: X</strong></summary>\n\nkosong\n"

@@ -317,9 +317,9 @@ Perilaku 1/x pada selang (0; 1] yang tidak terbatas di atas, nilai terkecil yang
 
 Perilaku hasil bagi yang penyebutnya menuju nol sudah diuraikan pada Bab 12 buku ini, sedangkan pembacaan grafik sebuah fungsi yang meledak di ujung selang dikerjakan di Buku 06 Bab 8
 
-## B3/17A [Cakupan] - 267 karakter
+## B3/17A [Cakupan] - 443 karakter
 
-Empat ciri bentuk yang paling menentukan yaitu nilai fungsi di titik tujuannya, perilaku penyebutnya, ada tidaknya osilasi, dan kepotongan definisinya; cabang keputusan bagi tiap ciri; teknik yang ditunjuk setiap cabang; dan urutan pemeriksaan yang menghemat hitungan
+Empat ciri bentuk yang paling menentukan yaitu nilai fungsi di titik tujuannya, perilaku penyebutnya, ada tidaknya osilasi, dan kepotongan definisinya; cabang keputusan bagi tiap ciri; teknik yang ditunjuk setiap cabang termasuk hukum aljabar limit dan limit komposisi untuk bentuk yang terpisah menjadi beberapa bagian serta bentuk berulang dan bersarang untuk aturan yang dibangun berkali-kali; dan urutan pemeriksaan yang menghemat hitungan
 
 ## B3/17A [Contoh penerapan] - 393 karakter
 

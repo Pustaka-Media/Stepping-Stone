@@ -23,7 +23,7 @@
           "catatan": "Bab ini menata ulang pengertian bilangan yang sudah dipakai pembaca sejak sekolah dengan menegaskan hierarki ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, lalu menempatkan garis bilangan sebagai alat baca nilai, urutan, dan jarak antar titik. Sesudahnya pembaca mampu mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis dalam notasi interval, dan membaca jarak langsung dari gambarnya. ℝ diterima secara intuitif sebagai garis tanpa celah, sedangkan aksioma lapangan dan pembuktian kelengkapan sengaja tidak dikerjakan di sini.",
           "fokus": "Hierarki himpunan bilangan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ dan peran garis bilangan sebagai alat baca nilai, urutan, serta jarak antar titik.",
           "capaian": "Pembaca dapat mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis bilangan dalam notasi interval, dan membaca urutan maupun jarak langsung dari gambarnya.",
-          "batas": "Tanpa aksioma lapangan dan tanpa pembuktian kelengkapan; ℝ diterima secara intuitif sebagai garis tanpa celah, sedangkan landasan formalnya milik Buku 35 Bab 1 dan Buku 26 Bab 10.",
+          "batas": "Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 35 Bab 1 dan Buku 26 Bab 10.",
           "subbab": [
             {
               "title": "Hierarki himpunan bilangan dan keanggotaannya",
@@ -113,7 +113,7 @@
           "catatan": "Pertidaksamaan diperlakukan sebagai penalaran tentang urutan dan bukan sebagai hafalan aturan, dengan dua pusat perhatian: kewajiban membalik tanda saat kedua ruas dikali konstanta negatif, serta tafsiran |x − a| sebagai jarak antara dua titik. Pembaca dilatih menyelesaikan pertidaksamaan linear satu variabel, menerjemahkan |ax + b| < c maupun |ax + b| > c menjadi interval, lalu memeriksa hasilnya dengan nilai uji. Pertidaksamaan kuadrat dan rasional yang menuntut analisis tanda tidak disentuh, begitu pula definisi limit ε-δ.",
           "fokus": "Aturan operasi pada pertidaksamaan, kewajiban membalik tanda saat mengali konstanta negatif, dan penafsiran |x − a| sebagai jarak dua titik.",
           "capaian": "Pembaca dapat menyelesaikan pertidaksamaan linear satu variabel, menerjemahkan bentuk |ax + b| < c dan |ax + b| > c menjadi interval, lalu memeriksa solusinya dengan nilai uji.",
-          "batas": "Hanya pertidaksamaan linear dan nilai mutlak linear; pertidaksamaan kuadrat serta rasional dengan analisis tanda menjadi milik Bab 3 dan definisi limit ε-δ tidak disinggung sama sekali.",
+          "batas": "Hanya pertidaksamaan linear dan nilai mutlak linear; pertidaksamaan kuadrat dan rasional milik Bab 3, limit ε-δ tidak disentuh.",
           "subbab": [
             {
               "title": "Sifat urutan dan aturan pembalikan tanda",
@@ -203,7 +203,7 @@
           "catatan": "Titik berat bab ini adalah pembuat nol pembilang dan penyebut sebagai titik partisi yang membelah garis bilangan, lalu tabel tanda sebagai cara menetapkan himpunan penyelesaian secara sistematis. Pembaca mampu menyelesaikan pertidaksamaan kuadrat dan rasional lewat titik partisi, interval uji, dan pemilihan tanda, serta menuliskan hasilnya dalam notasi interval. Asimtot tidak dibahas, dan pembuat nol penyebut hanya menandai batas interval yang dikecualikan dari solusi.",
           "fokus": "Pembuat nol pembilang dan penyebut sebagai titik partisi garis bilangan serta penyusunan tabel tanda untuk menetapkan himpunan penyelesaian.",
           "capaian": "Pembaca dapat menyelesaikan pertidaksamaan kuadrat dan rasional secara sistematis melalui titik partisi, interval uji, dan pemilihan tanda, lalu menuliskan solusinya dalam notasi interval.",
-          "batas": "Tanpa asimtot; pembuat nol penyebut hanya menandai batas interval yang dikecualikan. Perilaku fungsi rasional dan lubangnya milik Bab 21, sedangkan asimtot formal milik Buku 06 Bab 6 sampai Bab 8.",
+          "batas": "Tanpa asimtot; pembuat nol penyebut hanya menandai interval yang dikecualikan. lubang fungsi rasional milik Bab 21; asimtot formal milik Buku 06 Bab 6 sampai Bab 8.",
           "subbab": [
             {
               "title": "Pembuat nol dan titik partisi garis bilangan",
@@ -293,7 +293,7 @@
           "catatan": "Hukum pangkat diperluas dari eksponen bulat ke eksponen rasional, bentuk akar disederhanakan dengan syarat basis nonnegatif, dan perkalian sekawan dipakai untuk merasionalkan penyebut maupun pembilang. Pembaca dapat berpindah antara bentuk akar dan pangkat rasional, menyederhanakan ekspresi radikal, serta merasionalkan dengan sekawan kuadrat atau sekawan akar pangkat tiga. Bilangan kompleks dan limit berbentuk akar tidak masuk, dan bentuk tak tentu 0/0 tidak dikerjakan di sini.",
           "fokus": "Hukum pangkat untuk eksponen bulat dan rasional, penyederhanaan bentuk akar dengan syarat basis nonnegatif, serta perkalian sekawan untuk merasionalkan penyebut dan pembilang.",
           "capaian": "Pembaca dapat mengubah bentuk akar menjadi pangkat rasional, menyederhanakan ekspresi radikal, lalu merasionalkan penyebut maupun pembilang memakai sekawan kuadrat atau sekawan akar pangkat tiga.",
-          "batas": "Tanpa bilangan kompleks dan tanpa limit berbentuk akar; rasionalisasi dibatasi pada bentuk yang muncul dalam manipulasi aljabar prasyarat, sedangkan bentuk tak tentu 0/0 milik Buku 03 Bab 5.",
+          "batas": "Tanpa bilangan kompleks dan tanpa limit berbentuk akar; rasionalisasi dibatasi pada bentuk prasyarat, sedangkan bentuk tak tentu 0/0 milik Buku 03 Bab 5.",
           "subbab": [
             {
               "title": "Hukum eksponen bulat dan perluasannya ke eksponen rasional",
@@ -383,7 +383,7 @@
           "catatan": "Struktur polinomial dikenalkan lewat suku, koefisien, dan derajat, lalu dilengkapi algoritma pembagian bersusun dan sintetik Horner serta teorema sisa dan teorema faktor sebagai alat uji akar. Pembaca dapat membagi polinomial dengan dua cara, menyimpulkan sisa cukup dari evaluasi P(c), dan mendaftar akar rasional kandidat sebelum memfaktorkan. Faktorisasi atas bilangan kompleks dan turunan polinomial tidak dikerjakan, sedangkan aturan tanda Descartes dipakai sebagai alat hitung dan bukan sebagai sesuatu yang dibuktikan.",
           "fokus": "Bentuk umum polinomial beserta derajat dan koefisiennya, algoritma pembagian bersusun dan sintetik Horner, serta teorema sisa dan teorema faktor sebagai alat uji akar.",
           "capaian": "Pembaca dapat membagi polinomial dengan dua cara, menyimpulkan sisa cukup dari evaluasi P(c), dan mendaftar akar rasional kandidat sebelum memfaktorkan polinomial.",
-          "batas": "Tanpa faktorisasi atas bilangan kompleks yang menjadi milik Bab 6 dan tanpa turunan polinomial; aturan tanda Descartes dipakai sebagai alat hitung akar, bukan dibuktikan.",
+          "batas": "Tanpa faktorisasi atas bilangan kompleks yang milik Bab 6 dan tanpa turunan polinomial; aturan tanda Descartes dipakai sebagai alat hitung, bukan dibuktikan.",
           "subbab": [
             {
               "title": "Suku, koefisien, derajat, dan bentuk umum polinomial",
@@ -473,7 +473,7 @@
           "catatan": "Faktorisasi didorong sampai tuntas atas bilangan real dengan pola tingkat tinggi seperti pengelompokan serta selisih dan jumlah pangkat, lalu dijelaskan mengapa pasangan akar kompleks konjugat selalu membentuk faktor kuadrat real. Pembaca mampu mengenali faktor kuadrat tak tereduksi dan menyusun polinomial berkoefisien real dari daftar akar yang diberikan. Penguraian pecahan parsial lengkap tidak dikerjakan, dan teorema dasar aljabar hanya dinyatakan sebagai penjamin jumlah akar.",
           "fokus": "Pola faktorisasi tingkat tinggi seperti pengelompokan, selisih dan jumlah pangkat, serta peran pasangan akar kompleks konjugat dalam membentuk faktor kuadrat real.",
           "capaian": "Pembaca dapat memfaktorkan polinomial sampai tuntas atas bilangan real, mengenali faktor kuadrat tak tereduksi, dan menyusun polinomial berkoefisien real dari daftar akar yang diberikan.",
-          "batas": "Tanpa penguraian pecahan parsial lengkap yang menjadi milik Bab 7 dan tanpa pembuktian teorema dasar aljabar; teorema itu hanya dinyatakan lalu dipakai sebagai penjamin jumlah akar.",
+          "batas": "Tanpa penguraian pecahan parsial lengkap yang milik Bab 7 dan tanpa pembuktian teorema dasar aljabar; teorema itu hanya dinyatakan lalu dipakai.",
           "subbab": [
             {
               "title": "Faktorisasi dengan pengelompokan dan pemisahan kuadrat",
@@ -563,7 +563,7 @@
           "catatan": "Pecahan aljabar dikerjakan sebagai operasi yang selalu bersyarat, mulai dari penentuan KPK penyebut, pembatalan faktor sekutu, sampai penataan pecahan bersusun menjadi satu pecahan tunggal. Pembaca dapat menyederhanakan ekspresi rasional, menjumlahkan dan mengalikan pecahan berpenyebut berbeda, serta menuliskan syarat domain pada setiap langkah. Grafik fungsi rasional, limit, dan penguraian pecahan parsial untuk keperluan integrasi tidak disentuh.",
           "fokus": "Operasi pada pecahan aljabar termasuk penentuan KPK penyebut, pembatalan faktor sekutu, dan penataan pecahan bersusun menjadi satu pecahan tunggal.",
           "capaian": "Pembaca dapat menyederhanakan ekspresi rasional, menjumlahkan dan mengalikan pecahan berpenyebut berbeda, serta menuliskan syarat domain pada setiap langkah penyederhanaan.",
-          "batas": "Tanpa grafik fungsi rasional yang menjadi milik Bab 21 dan tanpa limit; penguraian pecahan parsial untuk keperluan integrasi tidak dikerjakan di buku ini.",
+          "batas": "Tanpa grafik fungsi rasional yang milik Bab 21 dan tanpa limit; penguraian pecahan parsial untuk keperluan integrasi tidak dikerjakan di buku ini.",
           "subbab": [
             {
               "title": "Penyebut bernilai nol dan penentuan domain keabsahan",
@@ -653,7 +653,7 @@
           "catatan": "Alat koordinat bidang disusun di sini, yaitu jarak dan titik tengah, kemiringan sebagai rasio perubahan, serta tiga bentuk persamaan garis beserta konversinya. Pembaca mampu menghitung jarak dua titik, menentukan kemiringan dari dua titik atau dari persamaan, menuliskan persamaan garis dalam tiga bentuk, dan menguji kesejajaran maupun ketegaklurusan. Kurva tidak dibahas, dan kemiringan garis ditempatkan sebagai pendahulu konsep turunan, bukan sebagai turunannya.",
           "fokus": "Alat koordinat bidang berupa jarak dan titik tengah, kemiringan sebagai rasio perubahan, serta tiga bentuk persamaan garis beserta konversinya.",
           "capaian": "Pembaca dapat menghitung jarak dua titik, menentukan kemiringan dari dua titik atau dari persamaan, menuliskan persamaan garis dalam tiga bentuk, dan menguji kesejajaran serta ketegaklurusan.",
-          "batas": "Tanpa kurva; kemiringan garis ditempatkan sebagai pendahulu konsep turunan, bukan sebagai turunannya. Irisan kerucut dikerjakan pada Bab 9 dan Bab 10.",
+          "batas": "Tanpa kurva; kemiringan garis ditempatkan sebagai pendahulu turunan, bukan sebagai turunannya. Irisan kerucut dikerjakan pada Bab 9 dan Bab 10.",
           "subbab": [
             {
               "title": "Jarak Euclidean dan titik tengah ruas garis",
@@ -743,7 +743,7 @@
           "catatan": "Dua kurva kuadrat paling dasar diturunkan unsur-unsurnya, yaitu lingkaran dan parabola, dengan melengkapkan kuadrat sebagai jembatan dari bentuk umum ke bentuk standar dan diskriminan nol sebagai syarat singgung. Pembaca dapat menentukan pusat dan jari-jari lingkaran, mengubah persamaan parabola ke bentuk standar, lalu menetapkan titik puncak, arah bukaan, parameter p, dan fokusnya. Eksentrisitas umum dan rotasi sumbu untuk mereduksi suku xy tidak dikerjakan.",
           "fokus": "Dua kurva kuadrat paling dasar beserta unsur-unsurnya, perubahan bentuk umum ke bentuk standar lewat melengkapkan kuadrat, dan syarat singgung melalui diskriminan.",
           "capaian": "Pembaca dapat menentukan pusat dan jari-jari lingkaran, mengubah persamaan parabola ke bentuk standar, serta menetapkan titik puncak, arah bukaan, parameter p, dan fokusnya.",
-          "batas": "Tanpa eksentrisitas umum dan tanpa rotasi sumbu untuk mereduksi suku xy; penurunan sifat fokus-direktriks sebagai tempat kedudukan titik dirujuk ke berkas Geometri Buku 07.",
+          "batas": "Tanpa eksentrisitas umum dan tanpa rotasi sumbu untuk mereduksi suku xy; penurunan sifat fokus-direktriks dirujuk ke berkas Geometri Buku 07.",
           "subbab": [
             {
               "title": "Lingkaran bentuk standar dengan pusat dan jari-jari",
@@ -833,7 +833,7 @@
           "catatan": "Elips dan hiperbola dibaca dari parameter aljabarnya, yaitu pusat, sumbu utama, fokus, eksentrisitas, dan selisih jarak fokus. Pembaca mampu menentukan unsur-unsur itu dari persamaan bentuk standar, baik yang berpusat di titik asal maupun di (h, k), serta memperoleh garis bantu hiperbola secara aljabar. Sifat fokus-direktriks sebagai tempat kedudukan titik tidak diturunkan, dan garis bantu di sini hanyalah pasangan garis y = ±(b/a)x hasil manipulasi aljabar, bukan asimtot formal.",
           "fokus": "Dua kurva kuadrat lanjutan beserta parameter aljabarnya, yaitu elips dan hiperbola dalam bentuk standar, bersama fokus, sumbu, dan garis bantu hiperbola.",
           "capaian": "Pembaca dapat menentukan pusat, sumbu utama, fokus, dan eksentrisitas dari persamaan elips maupun hiperbola, lalu memperoleh garis bantu hiperbola secara aljabar.",
-          "batas": "Tanpa penurunan sifat fokus-direktriks yang menjadi milik berkas Geometri Buku 07; garis bantu di sini hanya pasangan garis y = ±(b/a)x hasil manipulasi aljabar, bukan asimtot formal lewat limit.",
+          "batas": "Tanpa penurunan sifat fokus-direktriks yang milik berkas Geometri Buku 07; garis bantu di sini hanya pasangan y = ±(b/a)x, bukan asimtot formal lewat limit.",
           "subbab": [
             {
               "title": "Elips berpusat di titik asal dan di (h, k)",
@@ -923,7 +923,7 @@
           "catatan": "Fungsi didefinisikan sebagai relasi pemetaan tunggal satu peubah real, lalu notasi evaluasi diterapkan pada masukan numerik dan aljabar, dan domain alami serta range fungsi elementer ditentukan dari bentuk rumusnya. Pembaca dapat memutuskan apakah sebuah aturan merupakan fungsi, mengevaluasi f(a) dengan benar, menemukan domain dari penyebut dan akar, serta memperoleh range lewat pemetaan balik. Uji garis vertikal tidak diajarkan di sini, begitu pula kekontinuan dan limit.",
           "fokus": "Fungsi sebagai relasi pemetaan tunggal satu peubah real, notasi evaluasi pada masukan numerik dan aljabar, serta penentuan domain alami dan range fungsi elementer.",
           "capaian": "Pembaca dapat memutuskan apakah sebuah aturan merupakan fungsi, mengevaluasi f(a) dengan benar, menentukan domain alami dari penyebut dan akar, serta menemukan range lewat pemetaan balik.",
-          "batas": "Tidak mengajarkan uji garis vertikal karena kriteria itu milik Bab 12; tanpa kekontinuan dan tanpa limit yang menjadi wewenang Buku 03 Bab 1 sampai Bab 10.",
+          "batas": "Tidak mengajarkan uji garis vertikal karena kriteria itu milik Bab 12; kekontinuan dan limit menjadi wewenang Buku 03 Bab 1 sampai Bab 10.",
           "subbab": [
             {
               "title": "Definisi pemetaan dan syarat ketunggalan nilai",
@@ -1013,7 +1013,7 @@
           "catatan": "Relasi dipisahkan dari fungsi dengan uji garis vertikal sebagai kriteria geometris ketunggalan nilai beserta alasan aljabar yang membuatnya sah, lalu sebuah kurva dipecah menjadi cabang-cabang bernilai tunggal dengan syarat keabsahan pemisahan yang ditegaskan lebih dulu. Pembaca mampu menguji kefungsiman sebuah kurva, menjelaskan kriteria itu, dan memisahkan lingkaran menjadi dua cabang fungsi. Invers fungsional dan diferensiasi implisit tidak dikerjakan di sini.",
           "fokus": "Pembeda relasi dari fungsi, uji garis vertikal sebagai kriteria geometris ketunggalan nilai, serta pemecahan kurva menjadi cabang-cabang bernilai tunggal.",
           "capaian": "Pembaca dapat menguji kefungsiman sebuah kurva dengan garis tegak, menjelaskan alasan aljabar di balik kriteria itu, dan memisahkan kurva menjadi cabang fungsi beserta syarat keabsahannya.",
-          "batas": "Tanpa invers fungsional yang menjadi milik Bab 19 dan tanpa diferensiasi implisit yang dibahas di Buku 07 Bab 1; lingkaran dipakai sebagai contoh pemisahan cabang, bukan sebagai materi irisan kerucut.",
+          "batas": "Tanpa invers fungsional yang milik Bab 19 dan tanpa diferensiasi implisit di Buku 07 Bab 1; lingkaran dipakai sebagai contoh pemisahan cabang, bukan irisan kerucut.",
           "subbab": [
             {
               "title": "Contoh relasi bukan fungsi dan alasan gagalnya pemetaan tunggal",
@@ -1103,7 +1103,7 @@
           "catatan": "Aritmetika pemetaan dikerjakan lebih dulu, yaitu jumlah, selisih, hasil kali, dan hasil bagi fungsi beserta domain irisannya, lalu komposisi f ∘ g disusun dan diuraikan kembali menjadi fungsi dalam dan fungsi luar. Pembaca dapat mengoperasikan dua fungsi, membedakan urutan komposisi, dan menentukan domain komposisi secara aljabar. Turunan fungsi komposisi dan efek grafik akibat komposisi tidak dibahas.",
           "fokus": "Aritmetika pemetaan berupa jumlah, selisih, hasil kali, dan hasil bagi fungsi, serta penyusunan dan penguraian fungsi majemuk menjadi fungsi dalam dan fungsi luar.",
           "capaian": "Pembaca dapat mengoperasikan dua fungsi beserta domain irisannya, menyusun komposisi f ∘ g, membedakan urutan komposisi, dan menguraikan fungsi majemuk menjadi dua fungsi penyusunnya.",
-          "batas": "Tanpa turunan fungsi komposisi yang menjadi milik Buku 04 Bab 3 dan tanpa efek grafik akibat komposisi yang dibahas di Buku 02; domain komposisi ditentukan secara aljabar, bukan lewat gambar.",
+          "batas": "Tanpa turunan fungsi komposisi yang milik Buku 04 Bab 3 dan tanpa efek grafik akibat komposisi di Buku 02; domain komposisi ditentukan secara aljabar.",
           "subbab": [
             {
               "title": "Jumlah, selisih, hasil kali, dan hasil bagi beserta domain irisannya",
@@ -1193,7 +1193,7 @@
           "catatan": "Sifat genap, ganjil, dan periodik diuji secara aljabar dengan membandingkan f(−x) terhadap f(x) dan −f(x), lalu konsekuensinya terhadap bentuk grafik dan efisiensi perhitungan nilai diturunkan. Pembaca mampu menentukan periode fundamental fungsi trigonometri dasar dan menyimpulkan bentuk kurva dari simetri yang terbukti. Integral dan pembuktian kemonotonan melalui turunan tidak dikerjakan, karena simetri di sini dipakai sebagai alat baca grafik dan bukan sebagai pengganti analisis kualitatif.",
           "fokus": "Pengujian aljabar sifat genap, ganjil, dan periodik sebuah fungsi beserta konsekuensinya terhadap bentuk grafik dan efisiensi perhitungan nilai.",
           "capaian": "Pembaca dapat menguji f(−x) terhadap f(x) dan −f(x), menentukan periode fundamental fungsi trigonometri dasar, serta menyimpulkan bentuk grafik dari sifat simetri yang terbukti.",
-          "batas": "Tanpa integral dan tanpa pembuktian kemonotonan melalui turunan; simetri dipakai sebagai alat baca grafik, bukan pengganti analisis kualitatif yang menjadi milik Buku 06.",
+          "batas": "Tanpa integral dan tanpa pembuktian kemonotonan melalui turunan; simetri dipakai sebagai alat baca grafik, bukan pengganti analisis kualitatif di Buku 06.",
           "subbab": [
             {
               "title": "Uji aljabar fungsi genap dan fungsi ganjil",
@@ -1283,7 +1283,7 @@
           "catatan": "Radian ditetapkan sebagai bahasa baku kalkulus, lingkaran satuan dijadikan sumber definisi koordinat x = cos θ dan y = sin θ, dan nilai eksak sudut istimewa dievaluasi di keempat kuadran. Pembaca dapat mengonversi derajat ke radian dan sebaliknya, mengevaluasi keenam fungsi trigonometri pada sudut istimewa, serta menghitung panjang busur dan luas juring. Aturan sinus dan kosinus serta penyelesaian segitiga sembarang tidak masuk ke bab ini.",
           "fokus": "Ukuran radian sebagai bahasa baku kalkulus, lingkaran satuan sebagai sumber definisi koordinat, dan evaluasi nilai eksak sudut istimewa di keempat kuadran.",
           "capaian": "Pembaca dapat mengonversi derajat ke radian dan sebaliknya, mengevaluasi keenam fungsi trigonometri pada sudut radian istimewa, serta menghitung panjang busur dan luas juring.",
-          "batas": "Tanpa aturan sinus dan kosinus serta tanpa penyelesaian segitiga sembarang yang menjadi milik berkas Trigonometri Buku 13; identitas kerja dibahas terpisah pada Bab 16.",
+          "batas": "Tanpa aturan sinus dan kosinus serta penyelesaian segitiga sembarang yang milik berkas Trigonometri Buku 13; identitas kerja dibahas pada Bab 16.",
           "subbab": [
             {
               "title": "Radian, hubungan 2π = 360°, dan konversi dua arah",
@@ -1373,7 +1373,7 @@
           "catatan": "Kumpulan identitas trigonometri yang benar-benar dipakai pada kerja kalkulus diturunkan dan dilatihkan, yaitu tiga bentuk identitas Pythagoras, identitas sudut rangkap, bentuk penurunan pangkat, serta jumlah dan selisih sudut sebagai alat ubah bentuk. Pembaca mampu mengubah sebuah ekspresi trigonometri menjadi bentuk yang perhitungannya lebih sederhana. Pembuktian menyeluruh atas seluruh identitas tidak dikerjakan, karena yang diambil hanyalah yang muncul pada diferensiasi dan integrasi.",
           "fokus": "Kumpulan identitas trigonometri yang benar-benar dipakai pada diferensiasi dan integrasi beserta manipulasi aljabar untuk mengubah bentuk sebuah ekspresi.",
           "capaian": "Pembaca dapat menurunkan tiga bentuk identitas Pythagoras, memakai identitas sudut rangkap dan penurunan pangkat, serta mengubah bentuk ekspresi trigonometri agar perhitungannya lebih sederhana.",
-          "batas": "Tanpa pembuktian menyeluruh seluruh identitas di luar yang dipakai kerja kalkulus; hanya identitas yang muncul pada kerja kalkulus yang diturunkan dan dilatihkan di sini.",
+          "batas": "Tanpa pembuktian menyeluruh identitas di luar yang dipakai kerja kalkulus; hanya identitas yang muncul pada kerja kalkulus yang diturunkan di sini.",
           "subbab": [
             {
               "title": "Identitas Pythagoras dan tiga bentuk turunannya",
@@ -1463,7 +1463,7 @@
           "catatan": "Pertumbuhan eksponensial berbasis aˣ dibahas lebih dulu dengan syarat a > 0 dan a ≠ 1, lalu bilangan e dikenalkan dari gagasan pertumbuhan berkesinambungan, dan ln x ditempatkan sebagai inversnya. Pembaca dapat mengevaluasi dan menyederhanakan bentuk eksponensial-logaritmik, mengubah basis logaritma, serta menentukan domain dan range kedua fungsi. Turunan aˣ maupun ln x dan model logistik tidak dikerjakan, sedangkan limit yang mendefinisikan e diperkenalkan secara intuitif lewat nilai numerik.",
           "fokus": "Pertumbuhan eksponensial berbasis aˣ, asal bilangan e dari pertumbuhan berkesinambungan, serta logaritma natural sebagai invers fungsi eksponensial alami.",
           "capaian": "Pembaca dapat mengevaluasi dan menyederhanakan bentuk eksponensial-logaritmik, menjelaskan makna bilangan e, mengubah basis logaritma, serta menentukan domain dan range kedua fungsi.",
-          "batas": "Tanpa turunan aˣ maupun ln x yang menjadi milik Buku 04 Bab 6 dan tanpa model logistik yang dibahas di Buku 30 Bab 4; limit yang mendefinisikan e diperkenalkan secara intuitif lewat nilai numerik.",
+          "batas": "Tanpa turunan aˣ maupun ln x yang milik Buku 04 Bab 6 dan tanpa model logistik di Buku 30 Bab 4; limit yang mendefinisikan e diperkenalkan lewat nilai numerik.",
           "subbab": [
             {
               "title": "Fungsi aˣ dengan syarat a > 0 dan a ≠ 1",
@@ -1553,7 +1553,7 @@
           "catatan": "Kurva dengan aturan berbeda per wilayah dibaca dari notasi kurung kurawal, dengan penekanan pada evaluasi tepat di titik percabangan serta pada fungsi lantai dan fungsi atap sebagai contoh baku fungsi tangga. Pembaca mampu mengevaluasi fungsi sepotong di sekitar dan tepat pada titik batas, lalu menggambar fungsi lantai dan nilai mutlak sebagai fungsi sepotong. Kekontinuan dan klasifikasi diskontinuitas tidak dibahas, karena fungsi sepotong di sini diperkenalkan sebagai aturan dan bukan sebagai objek limit.",
           "fokus": "Kurva dengan aturan berbeda per wilayah, evaluasi tepat di titik percabangan, serta fungsi lantai dan fungsi atap sebagai contoh baku fungsi tangga.",
           "capaian": "Pembaca dapat membaca notasi kurung kurawal, mengevaluasi fungsi sepotong di sekitar dan tepat pada titik batas, serta menggambar fungsi lantai dan nilai mutlak sebagai fungsi sepotong.",
-          "batas": "Tanpa definisi kekontinuan dan tanpa klasifikasi diskontinuitas yang menjadi milik Buku 03 Bab 9 sampai Bab 10; fungsi sepotong diperkenalkan sebagai aturan, bukan sebagai objek limit.",
+          "batas": "Tanpa definisi kekontinuan dan klasifikasi diskontinuitas yang milik Buku 03 Bab 9 sampai Bab 10; fungsi sepotong diperkenalkan sebagai aturan, bukan objek limit.",
           "subbab": [
             {
               "title": "Notasi kurung kurawal dan cara membaca syarat wilayah",
@@ -1643,7 +1643,7 @@
           "catatan": "Syarat keterbalikan sebuah fungsi ditetapkan lebih dulu, lalu invers diperoleh dengan algoritma menukar peubah, dan restriksi domain dipakai agar fungsi kuadratik maupun fungsi akar memiliki invers. Pembaca dapat menguji kekonekan secara aljabar, menentukan invers beserta domain dan range barunya, serta menjelaskan hubungan grafik sebuah fungsi dengan grafik inversnya. Rumus turunan fungsi invers tidak diturunkan, dan cabang utama invers trigonometri hanya disiapkan tanpa penurunan sifat-sifatnya.",
           "fokus": "Syarat keterbalikan sebuah fungsi, algoritma memperoleh invers dengan menukar peubah, dan peran restriksi domain agar fungsi kuadratik maupun akar memiliki invers.",
           "capaian": "Pembaca dapat menguji kekonekan secara aljabar, menentukan invers beserta domain dan range barunya, membatasi domain fungsi yang tidak konek, serta menjelaskan hubungan grafik fungsi dengan grafik inversnya.",
-          "batas": "Tanpa rumus turunan fungsi invers yang menjadi milik Buku 07 Bab 9 dan tanpa grafik invers sebagai bahasan utama; cabang utama invers trigonometri hanya disiapkan, tidak diturunkan sifat-sifatnya.",
+          "batas": "Tanpa rumus turunan fungsi invers yang milik Buku 07 Bab 9 dan tanpa grafik invers sebagai bahasan utama; cabang utama invers trigonometri hanya disiapkan.",
           "subbab": [
             {
               "title": "Fungsi satu-ke-satu sebagai syarat keterbalikan",
@@ -1733,7 +1733,7 @@
           "catatan": "Perkiraan grafik polinomial dibentuk tanpa alat turunan, yaitu dari akar beserta multiplisitasnya, koefisien utama, dan perilaku kedua ujung kurva. Pembaca mampu menentukan titik potong sumbu, menafsirkan multiplisitas ganjil yang memotong dan genap yang menyinggung, memprediksi perilaku ujung dari suku berderajat tertinggi, lalu menguji dugaan sketsa dengan nilai uji. Uji turunan pertama dan kedua tidak dipakai, dan perilaku ujung dijelaskan lewat tanda suku utama, bukan lewat notasi limit.",
           "fokus": "Pembentukan perkiraan grafik polinomial tanpa alat turunan melalui akar beserta multiplisitasnya, koefisien utama, dan perilaku kedua ujung kurva.",
           "capaian": "Pembaca dapat menentukan titik potong sumbu, menafsirkan multiplisitas akar terhadap bentuk kurva di titik itu, memprediksi perilaku ujung dari suku berderajat tertinggi, dan menguji dugaan sketsa dengan nilai uji.",
-          "batas": "Tanpa uji turunan pertama dan kedua yang menjadi milik Buku 06 Bab 3 sampai Bab 5 dan tanpa limit formal; perilaku ujung dijelaskan lewat tanda suku utama, bukan lewat notasi limit.",
+          "batas": "Tanpa uji turunan pertama dan kedua yang milik Buku 06 Bab 3 sampai Bab 5 dan tanpa limit formal; perilaku ujung dijelaskan lewat tanda suku utama.",
           "subbab": [
             {
               "title": "Titik potong sumbu dan akar berulang",
@@ -1823,7 +1823,7 @@
           "catatan": "Pembatalan faktor sekutu pada fungsi rasional diperlakukan sebagai sumber diskontinuitas terhapuskan, dan koordinat titik lubang yang dihasilkannya ditentukan secara aljabar. Pembaca dapat menemukan lokasi lubang, menghitung koordinatnya, membedakan lubang dari titik tempat penyebut nol tanpa faktor sekutu, serta menuliskan domain fungsi hasil penyederhanaan. Asimtot datar, tegak, dan miring tidak dibahas sama sekali, dan nilai di lubang diperoleh lewat penyederhanaan aljabar, bukan lewat notasi limit formal.",
           "fokus": "Pembatalan faktor sekutu pada fungsi rasional sebagai sumber diskontinuitas terhapuskan beserta penentuan koordinat titik lubang yang dihasilkannya.",
           "capaian": "Pembaca dapat menentukan lokasi lubang dari faktor sekutu, menghitung koordinatnya secara aljabar, membedakan lubang dari titik tempat penyebut nol tanpa faktor sekutu, dan menuliskan domain fungsi hasil penyederhanaan.",
-          "batas": "Tanpa pembahasan asimtot datar, tegak, dan miring yang menjadi milik Buku 06 Bab 6 sampai Bab 8; nilai di lubang ditentukan lewat penyederhanaan aljabar, bukan lewat notasi limit formal.",
+          "batas": "Tanpa pembahasan asimtot datar, tegak, dan miring yang milik Buku 06 Bab 6 sampai Bab 8; nilai di lubang ditentukan lewat penyederhanaan aljabar.",
           "subbab": [
             {
               "title": "Faktor sekutu sebagai pembentuk titik lubang",
@@ -1913,7 +1913,7 @@
           "catatan": "Kurva yang dibangkitkan oleh sebuah parameter dibaca beserta arah grafiknya, lalu kedudukan titik yang dinyatakan lewat jarak dan sudut dikenalkan, dan konversi antarkedua representasi itu serta Kartesius dikerjakan. Pembaca mampu mengeliminasi parameter dengan syarat wilayahnya dan mengubah persamaan antara koordinat kutub, parametrik, serta Kartesius. Panjang busur dan integral lipat pada koordinat kutub tidak dikerjakan, dan konversinya dibatasi pada kurva dasar.",
           "fokus": "Kurva yang dibangkitkan oleh sebuah parameter serta kedudukan titik yang dinyatakan lewat jarak dan sudut, beserta konversi antarkedua representasi itu dan Kartesius.",
           "capaian": "Pembaca dapat membaca persamaan parametrik beserta arah grafiknya, mengeliminasi parameter dengan syarat wilayahnya, dan mengubah persamaan antara koordinat kutub, parametrik, serta Kartesius.",
-          "batas": "Tanpa panjang busur yang menjadi milik Buku 13 Bab 5 dan tanpa integral lipat pada koordinat kutub yang dibahas di Buku 20 Bab 3; konversi dibatasi pada kurva dasar.",
+          "batas": "Tanpa panjang busur yang milik Buku 13 Bab 5 dan tanpa integral lipat pada koordinat kutub di Buku 20 Bab 3; konversi dibatasi pada kurva dasar.",
           "subbab": [
             {
               "title": "Parameter sebagai peubah bantu dan grafik berarah",
@@ -2003,7 +2003,7 @@
           "catatan": "Rasio perubahan dua titik pada sebuah kurva dipakai sebagai jembatan menuju turunan, dan hasil bagi beda hingga [f(x + h) − f(x)]/h disusun untuk berbagai fungsi lalu disederhanakan melalui faktorisasi atau perkalian konjugat. Pembaca dapat menafsirkan hasilnya sebagai kemiringan garis sekan dan mengukur perubahan tanpa menyebut turunan. Batas h menuju nol dan notasi turunan tidak diambil, sedangkan penyederhanaannya berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.",
           "fokus": "Rasio perubahan dua titik pada sebuah kurva sebagai jembatan menuju turunan, serta penyusunan dan penyederhanaan hasil bagi beda hingga untuk fungsi umum.",
           "capaian": "Pembaca dapat menyusun hasil bagi [f(x + h) − f(x)]/h untuk berbagai fungsi, menyederhanakannya melalui faktorisasi atau konjugat, dan menafsirkan maknanya sebagai kemiringan garis sekan.",
-          "batas": "Tanpa mengambil batas h menuju 0 dan tanpa notasi turunan yang menjadi milik Buku 04 Bab 1; penyederhanaan berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.",
+          "batas": "Tanpa mengambil batas h menuju 0 dan tanpa notasi turunan yang milik Buku 04 Bab 1; penyederhanaan berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.",
           "subbab": [
             {
               "title": "Δy/Δx sebagai kemiringan garis sekan",
@@ -2093,7 +2093,7 @@
           "catatan": "Deskripsi verbal dan gambar diterjemahkan menjadi fungsi satu peubah melalui pemilihan peubah, pemakaian kendala geometri atau fisis untuk mengeliminasi peubah kedua, serta pembatasan domain sesuai makna besarannya. Pembaca mampu menyusun fungsi model dari soal kendala, menentukan domain fisis beserta alasannya, dan menguji model dengan dimensi serta kasus batas. Optimasi melalui turunan dan laju berkaitan tidak dikerjakan, karena modelnya dibatasi pada satu peubah bebas.",
           "fokus": "Penerjemahan deskripsi verbal dan gambar menjadi fungsi satu peubah melalui pemilihan peubah, pemakaian kendala untuk eliminasi, dan pembatasan domain fisis.",
           "capaian": "Pembaca dapat menyusun fungsi model dari soal kendala, mengeliminasi peubah kedua memakai hubungan yang tersedia, menentukan domain fisis beserta alasannya, serta menguji model dengan dimensi dan kasus batas.",
-          "batas": "Tanpa optimasi melalui turunan yang menjadi milik Buku 05 Bab 3 dan tanpa laju berkaitan yang dibahas di Buku 04 Bab 7; model dibatasi pada satu peubah bebas.",
+          "batas": "Tanpa optimasi melalui turunan yang milik Buku 05 Bab 3 dan tanpa laju berkaitan di Buku 04 Bab 7; model dibatasi pada satu peubah bebas.",
           "subbab": [
             {
               "title": "Memilih peubah dan menuliskan relasi awal",

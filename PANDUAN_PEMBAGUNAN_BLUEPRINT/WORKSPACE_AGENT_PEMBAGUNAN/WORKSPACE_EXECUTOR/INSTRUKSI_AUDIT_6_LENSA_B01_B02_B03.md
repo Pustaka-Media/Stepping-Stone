@@ -431,8 +431,22 @@ rujukan identitas trigonometri) = OPSI A `Buku 01 Bab 15 sampai Bab 16`, diterap
 `terapkan_p1_rujukan_trigonometri.py` dan tabel `KOREKSI_P1` di `bangun_spec_b03.py`;
 P-2 (Pasal 5 minimum 12 buku per file) = CABUT, panduan diselaraskan di empat tempat dan
 suite uji tidak lagi mempunyai uji yang di-skip; P-4 (urutan pengesahan Buku 02) =
-LANJUTKAN mengisi 19 bab. Yang masih terbuka: P-3 (status kekosongan `Fokus`/`Capaian`/
-`Batas bab` di spec) dan P-5 (tidak ada registri judul 36 buku sesudah `Calculus.md`
+LANJUTKAN mengisi 19 bab. Putusan P-3 dijatuhkan Operator pada 2026-10-17 sesudah pengukuran
+dilaporkan lebih dulu: Brief per subbab sudah mengantikan materi `Fokus` dan `Capaian` (0 dari
+63 kolom yang topiknya hilang dari babnya), tetapi kolom `Batas bab` memuat rujukan pemilik
+tingkat bab yang tidak ada di Brief mana pun (18 rujukan Buku 01 dengan 0 tercermin, 33 Buku 02
+dengan 5, 29 Buku 03 dengan 9) dan kaidah K-3 membuat rujukan itu tidak terhitung kuota R1,
+sedangkan rujukan Brief terhitung dengan maksimal tiga per bab. Putusannya: **cetak `Batas bab`
+saja, ditulis singkat**; `Fokus` dan `Capaian` tetap tidak dicetak; kekosongan ketiganya di spec
+tidak menjadi ERROR. Pelaksanaannya: TOLS 1.1.1 dengan `render.baris_batas` dan
+`parse._BAB_RE`, plus `ringkas_batas_bab.py` yang memendekkan 63 teks dari rata-rata 193 menjadi
+139 karakter dengan lima penjaga, salah satunya seluruh rujukan asli wajib tetap ada. Hasilnya
+`Blueprint Buku 01.md` 1d763d9441804953 (2498 baris, 24 baris Batas bab) dan
+`Blueprint Buku 03.md` 731648e8dcc45be6 (1770 baris, 17 baris Batas bab), keduanya stabil lintas
+dua `run`; `Aljabar.md` tetap e88bcd307274632d dengan 0 baris Batas bab. Rinciannya di
+`README_STATUS_PEMULIHAN.md` bagian "Ronde 12 lanjutan".
+
+Yang masih terbuka: P-5 (tidak ada registri judul 36 buku sesudah `Calculus.md`
 dihapus, sehingga 90 rujukan bernomor bab ke luar Kluster 1 berstatus TAK TERVERIFIKASI di
 `LEDGER_RUJUKAN_LINTAS_BUKU.md`).
 

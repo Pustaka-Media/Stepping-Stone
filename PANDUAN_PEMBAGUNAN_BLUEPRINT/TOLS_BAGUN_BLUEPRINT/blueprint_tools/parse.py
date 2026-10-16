@@ -51,6 +51,7 @@ _HEADER_RE = re.compile(r"# (?P<title>[^\n]+)\n\n")
 _BOOK_HEAD_RE = re.compile(r"(?m)^## (?P<t>[^\n]+)\n\n")
 _BAB_RE = re.compile(
     r"<details>\n<summary><strong>Bab (?P<n>\d+): (?P<t>[^\n]*?)</strong></summary>\n\n"
+    r"(?:\*\*Batas bab:\*\*(?: (?P<b>[^\n]*))?\n\n)?"
     r"\*\*Catatan:\*\*(?: (?P<c>[^\n]*))?\n\n"
 )
 _SUB_RE = re.compile(
@@ -80,7 +81,7 @@ def _parse_bab_list(text: str, pos: int, akhir: int):
         if not bm:
             _fail(text, pos, "awal bab tidak dikenali (harus toggle Bab N lalu '**Catatan:**')")
         bab = Bab(number=int(bm.group("n")), title=bm.group("t"),
-                  catatan=(bm.group("c") or ""))
+                  catatan=(bm.group("c") or ""), batas=(bm.group("b") or ""))
         pos = bm.end()
         while not text.startswith("</details>", pos):
             sm = _SUB_RE.match(text, pos)

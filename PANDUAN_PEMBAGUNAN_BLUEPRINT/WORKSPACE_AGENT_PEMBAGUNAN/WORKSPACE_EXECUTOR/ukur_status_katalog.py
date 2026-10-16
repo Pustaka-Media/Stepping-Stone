@@ -167,7 +167,7 @@ def main() -> int:
     A = out.append
     A("# STATUS FIELD KATALOG CALCULUS")
     A("")
-    A("Diukur oleh `ukur_status_katalog.py` pada 2026-10-16 atas berkas yang benar-benar")
+    A("Diukur oleh `ukur_status_katalog.py` pada 2026-10-17 atas berkas yang benar-benar")
     A("ada di disk. Bangkitkan ulang dengan:")
     A("")
     A("    python3 ukur_status_katalog.py")

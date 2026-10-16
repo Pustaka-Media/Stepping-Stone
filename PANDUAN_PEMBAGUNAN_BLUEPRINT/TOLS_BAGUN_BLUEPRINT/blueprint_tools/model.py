@@ -27,9 +27,11 @@ Spec JSON (ditulis agent, satu berkas per buku atau per kumpulan buku):
 Jumlah bab dan jumlah subbab per bab bebas (lihat rules.py untuk minimum).
 
 Field layout lama masih diterima dan disimpan: `meta` pada buku, serta `fokus`,
-`capaian`, dan `batas` pada bab. Ketiganya tidak dirender lagi sejak Operator
-menetapkan layout baru 2026-10-16, tetapi tidak dibuang, supaya isi lama tetap
-ada di spec dan dapat dipakai sebagai bahan membangun `catatan`.
+`capaian`, dan `batas` pada bab. Sejak Operator menetapkan layout baru 2026-10-16
+`fokus` dan `capaian` tidak dirender lagi, tetapi tidak dibuang, supaya isi lama tetap
+ada di spec dan dapat dipakai sebagai bahan membangun `catatan`. Kolom `batas` KEMBALI
+dirender sejak putusan Operator P-3 pada 2026-10-17: satu baris `**Batas bab:**` di
+bawah judul bab, hanya bila kolom itu tidak kosong, dan teksnya wajib singkat.
 """
 
 from __future__ import annotations
@@ -61,11 +63,13 @@ class Bab:
     # Satu paragraf di bawah judul bab (layout Operator 2026-10-16). Karangan
     # Executor, diaudit Auditor.
     catatan: str = ""
-    # fokus/capaian/batas adalah field layout LAMA. Tidak dirender lagi, tetapi
-    # tetap diterima dan disimpan di spec supaya isi lama tidak hilang dan
-    # dapat dipakai sebagai bahan membangun Catatan.
+    # fokus/capaian adalah field layout LAMA. Tidak dirender lagi sejak layout
+    # Operator 2026-10-16, tetapi tetap diterima dan disimpan di spec supaya isi
+    # lama tidak hilang dan dapat dipakai sebagai bahan membangun Catatan.
     fokus: str = ""
     capaian: str = ""
+    # batas dirender kembali sebagai baris `**Batas bab:**` sejak putusan Operator
+    # P-3 (2026-10-17), bila tidak kosong; lihat render.baris_batas.
     batas: str = ""
     subbab: List[Subbab] = field(default_factory=list)
 

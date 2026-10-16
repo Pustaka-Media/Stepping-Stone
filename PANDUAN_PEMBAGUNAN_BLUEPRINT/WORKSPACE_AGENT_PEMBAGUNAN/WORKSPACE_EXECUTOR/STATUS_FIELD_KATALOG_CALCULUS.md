@@ -1,6 +1,6 @@
 # STATUS FIELD KATALOG CALCULUS
 
-Diukur oleh `ukur_status_katalog.py` pada 2026-10-16 atas berkas yang benar-benar
+Diukur oleh `ukur_status_katalog.py` pada 2026-10-17 atas berkas yang benar-benar
 ada di disk. Bangkitkan ulang dengan:
 
     python3 ukur_status_katalog.py

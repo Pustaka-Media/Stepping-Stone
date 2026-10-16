@@ -11,6 +11,38 @@ Cara membaca: `PENEGAKAN DIPULIHKAN` dan `PENJAGA BARU` memperketat; `PENARIKAN`
 melonggarkan dan wajib punya putusan Operator tertulis; `UJI` menyebut perubahan
 berkas uji beserta alasan dan apa yang menggantikan cakupan lama.
 
+## 1.1.1 — ronde 12 (2026-10-17), putusan Operator P-3
+
+Suite uji: `python3 -m unittest discover -s tests` → `Ran 53 tests ... OK`, 0 skip.
+
+### CETAK KEMBALI (putusan Operator P-3)
+
+Operator menjawab pertanyaan P-3 pada 2026-10-17: ketiga kolom bab tampak penting
+dan sebaiknya tersedia di Blueprint, tetapi berkas menjadi tidak rapi bila
+ketiganya dicetak, dan Brief per subbab tidak dapat sepenuhnya mengantikannya.
+Putusannya: **cetak kolom `Batas bab` saja, dan tulis dengan singkat**. `Fokus` dan
+`Capaian` tetap tidak dirender.
+
+- `render.baris_batas` (baru) dan `render.render_bab`: baris `**Batas bab:** <teks>`
+  dicetak di bawah judul bab, **hanya bila kolom `batas` tidak kosong**. Kolom
+  kosong tidak meninggalkan baris apa pun, sehingga `Aljabar.md` dan berkas warisan
+  lain tetap byte-identik.
+- `parse._BAB_RE` dan `parse._parse_bab_list`: baris `**Batas bab:**` dibaca
+  kembali (opsional, sebelum `**Catatan:**`) sehingga roundtrip tetap utuh.
+- `model.py`: docstring modul dan komentar field `Bab` diselaraskan dengan putusan
+  P-3; sebelumnya menyatakan ketiga kolom tidak dirender lagi.
+- `tests/test_roundtrip.py`: tiga uji baru memaku bentuk cetak (ada, tidak ada saat
+  kosong, urutan judul → Batas bab → Catatan → subbab) dan roundtrip keduanya.
+
+Alasan kelayakan: kolom `Batas bab` memuat rujukan pemilik tingkat bab yang tidak
+tersedia di Brief mana pun, yaitu 18 rujukan pada Buku 01 (0 tercermin di Brief),
+33 pada Buku 02 (5 tercermin), dan 29 pada Buku 03 (9 tercermin). Kaidah K-3
+menetapkan rujukan di tingkat `Batas bab` dan indeks TIDAK dihitung kuota R1,
+sedangkan rujukan pada label Brief DIHITUNG dengan maksimal tiga per bab, sehingga
+rujukan itu mustahil dipindahkan ke Brief. Teksnya diringkas lebih dulu oleh
+`WORKSPACE_EXECUTOR/ringkas_batas_bab.py` (dari 179-255 karakter menjadi 60-170
+karakter) dengan penjaga bahwa SELURUH rujukan asli tetap ada.
+
 ## 1.1.0 — ronde 12 (2026-10-17), amar A-17
 
 Suite uji: `python3 -m unittest discover -s tests` → `Ran 42 tests ... OK`
