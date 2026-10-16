@@ -1,7 +1,7 @@
 <h1>PANDUAN MENULIS NASKAH</h1>
 
 <details>
-<summary><strong>1. IDENTITAS</strong></summary>
+<summary><h2>1. IDENTITAS</h2></summary>
 
 <details>
 <summary><strong>A. Tiga peran utama</strong></summary>
@@ -67,7 +67,7 @@ Operator:
 ___
 
 <details>
-<summary><strong>2. TUJUAN</strong></summary>
+<summary><h2>2. TUJUAN</h2></summary>
 
 Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Indonesia dan Inggris di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
 
@@ -78,7 +78,7 @@ ___
 
 
 <details>
-<summary><strong>3. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</strong></summary>
+<summary><h2>3. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</h2></summary>
 
 <details>
 <summary><strong>A. Bentuk kode dokumen</strong></summary>
@@ -174,7 +174,7 @@ Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
 ___
 
 <details>
-<summary><strong>4. ATURAN PENULISAN NASKAH</strong></summary>
+<summary><h2>4. ATURAN PENULISAN NASKAH</h2></summary>
 
 <details>
 <summary><strong>A. Gambar dan visual</strong></summary>
@@ -223,7 +223,7 @@ ___
 ___
 
 <details>
-<summary><strong>5. TARGET PANJANG NASKAH</strong></summary>
+<summary><h2>5. TARGET PANJANG NASKAH</h2></summary>
 
 <details>
 <summary><strong>A. Target mengikat</strong></summary>
@@ -263,7 +263,7 @@ ___
 
 
 <details>
-<summary><strong>6. GOOGLE DOCS</strong></summary>
+<summary><h2>6. GOOGLE DOCS</h2></summary>
 
 </details>
 
@@ -272,7 +272,7 @@ ___
 
 
 <details>
-<summary><strong>7. ATURAN AMAZON KDP</strong></summary>
+<summary><h2>7. ATURAN AMAZON KDP</h2></summary>
 
 <details>
 <summary><strong>A. Kualitas Konten KDP</strong></summary>
@@ -369,7 +369,7 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 ___
 
 <details>
-<summary><strong>8. LARANGAN</strong></summary>
+<summary><h2>8. LARANGAN</h2></summary>
 
 <details>
 <summary><strong>A. Larangan naskah</strong></summary>
