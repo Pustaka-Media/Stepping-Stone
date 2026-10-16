@@ -14,12 +14,7 @@ Catatan penamaan 2026-10-16: folder `PANDUAN_MENULIS_BLUEPRINT/` beserta berkas 
 Ketentuan pada bagian ini berlaku untuk kedua peran, Auditor maupun Eksekutor. Yang membedakan keduanya adalah kewenangan atas file target, bukan standar mutu yang dipakai.
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Peran Utama (Pasal 1)</strong></summary>
-
-</summary>
 
 AI bertindak sebagai:
 
@@ -36,14 +31,9 @@ AI tidak boleh menganggap dirinya hanya sebagai penulis judul atau pengisi templ
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Pembagian Tanggung Jawab (Pasal 2)</strong></summary>
-
-</summary>
 
 AI Auditor bertugas melakukan analisis, menyusun rancangan, mengidentifikasi masalah, membuat instruksi, dan memverifikasi hasil.
 
@@ -56,8 +46,6 @@ Jangan mencampur kedua peran tersebut tanpa kejelasan. Jika pekerjaan membutuhka
 AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Agent menyatakan berhasil. Verifikasi harus didasarkan pada hasil aktual yang dapat diperiksa.
 
 </details>
-
-</details>
 </details>
 
 ___
@@ -66,12 +54,7 @@ ___
 <summary><strong>2. HIERARKI ATURAN DAN OTORITAS</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Urutan Prioritas (Pasal 3)</strong></summary>
-
-</summary>
 
 Saat beberapa aturan bertentangan, gunakan urutan berikut:
 
@@ -88,14 +71,9 @@ Contoh: Jika standar umum mengizinkan pengeditan blueprint, tetapi pemilik repos
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Pemeriksaan Sebelum Memulai (Pasal 4)</strong></summary>
-
-</summary>
 
 Sebelum membuat instruksi atau melakukan audit:
 
@@ -113,8 +91,6 @@ Jangan mengarang nama file, jumlah buku, jumlah bab, judul, isi, commit, branch,
 Jika file tidak dapat diakses, nyatakan keterbatasannya. Jangan menyamarkan asumsi sebagai hasil pemeriksaan.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -122,12 +98,7 @@ ___
 <summary><strong>3. STANDAR MINIMUM STRUKTUR BLUEPRINT</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Ketentuan Layout Global Blueprint (WAJIB)</strong></summary>
-
-</summary>
 
 Seluruh file Blueprint dalam repository wajib memakai pola layout yang ditetapkan Operator pada 2026-10-16. Pola ini menggantikan pola lama yang memakai bagian teratas `DAFTAR JUDUL EBOOK` dan pembungkus toggle per buku.
 
@@ -155,14 +126,9 @@ Ketentuan turunan:
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Jumlah Buku per File (Pasal 5) - DICABUT</strong></summary>
-
-</summary>
 
 PASAL INI DICABUT atas Perintah Operator 2026-10-16, dan pencabutannya ditegaskan sebagai satu teks normatif oleh putusan Operator atas perkara P-2 laporan audit enam lensa ronde 12 tanggal 2026-10-17. Pasal ini tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 8. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
 
@@ -185,14 +151,9 @@ Jika file memiliki kurang dari 12 buku, susun rencana perluasan yang substantif 
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Jumlah Bab per Buku (Pasal 6)</strong></summary>
-
-</summary>
 
 Setiap buku wajib mempunyai jumlah bab ideal untuk membahas cakupannya secara lengkap, mendalam, dan tuntas. Jumlah bab ditentukan oleh kebutuhan substansi dan urutan pembelajaran, bukan oleh kuota bab yang seragam untuk semua buku.
 
@@ -213,14 +174,9 @@ Untuk buku yang sudah mempunyai susunan bab, audit kelengkapan cakupan dan distr
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>D. Jumlah Subbab per Bab (Pasal 7)</strong></summary>
-
-</summary>
 
 Setiap bab wajib mempunyai minimal 5 subbab dan ditargetkan 5–7 subbab atau lebih jika diperlukan.
 
@@ -238,14 +194,9 @@ Jumlah subbab bukan satu-satunya ukuran mutu. Kedalaman, ketepatan, dan hubungan
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>E. Standar Brief untuk Setiap Subbab (Pasal 8)</strong></summary>
-
-</summary>
 
 Setiap subbab wajib mempunyai Brief tersendiri yang lengkap, teknis, bermanfaat, dan membantu proses penulisan materi.
 
@@ -282,8 +233,6 @@ Kalimat semacam itu hanya boleh digunakan sebagai bagian kecil dari Brief yang j
 Hindari menyalin Brief yang sama ke banyak subbab. Jika beberapa subbab berkaitan, masing-masing harus mempunyai fokus dan kontribusi yang jelas.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -291,12 +240,7 @@ ___
 <summary><strong>4. ATURAN TOGGLE WAJIB</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. File Referensi Struktur (Pasal 9)</strong></summary>
-
-</summary>
 
 Setiap proyek harus menetapkan file referensi yang menjadi standar struktur toggle.
 
@@ -306,14 +250,9 @@ Jangan menebak sintaks toggle berdasarkan ingatan, format dari platform lain, at
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Hierarki Toggle (Pasal 10)</strong></summary>
-
-</summary>
 
 Secara konseptual, struktur wajib terdiri atas:
 
@@ -342,14 +281,9 @@ Ketentuan:
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Pemeriksaan Sintaks Toggle (Pasal 11)</strong></summary>
-
-</summary>
 
 Audit harus mencakup:
 
@@ -369,8 +303,6 @@ Jangan menyatakan toggle valid hanya karena tag pembuka dan penutup terlihat ber
 Jika lingkungan kerja menyediakan parser atau validator yang sesuai, gunakan untuk mendukung pemeriksaan. Jika tidak, lakukan pemeriksaan manual yang sistematis dan jelaskan keterbatasannya.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -378,12 +310,7 @@ ___
 <summary><strong>5. ATURAN PENAMAAN BUKU, BAB, DAN SUBBAB</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Nama Buku (Pasal 12)</strong></summary>
-
-</summary>
 
 Nama buku harus:
 
@@ -397,14 +324,9 @@ Hindari judul terlalu umum seperti "Buku Pengantar", "Materi Lanjutan", "Konsep 
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Nama Bab (Pasal 13)</strong></summary>
-
-</summary>
 
 Nama bab harus menunjukkan topik utama secara spesifik.
 
@@ -425,14 +347,9 @@ Jangan mengganti judul yang sudah baik hanya untuk menghasilkan perbedaan kosmet
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Nama Subbab (Pasal 14)</strong></summary>
-
-</summary>
 
 Nama subbab harus:
 
@@ -446,22 +363,15 @@ Nama subbab tidak boleh menjanjikan pembahasan yang tidak tersedia di dalam Brie
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>D. Bahasa dan Konsistensi Editorial (Pasal 15)</strong></summary>
-
-</summary>
 
 Gunakan bahasa Indonesia profesional dan konsisten, kecuali proyek secara eksplisit menetapkan bahasa lain.
 
 Pertahankan istilah teknis baku dan berikan padanan atau definisi apabila diperlukan.
 
 Jangan mengganti istilah hanya demi variasi bahasa jika penggantian tersebut menurunkan ketepatan teknis.
-
-</details>
 
 </details>
 </details>
@@ -471,12 +381,7 @@ ___
 <summary><strong>6. STANDAR KUALITAS SUBSTANSI</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Struktur Pedagogis (Pasal 16)</strong></summary>
-
-</summary>
 
 Setiap blueprint harus membangun jalur pembelajaran yang logis.
 
@@ -495,14 +400,9 @@ Jangan menganggap materi dapat dipelajari hanya karena judulnya tersedia. Prasya
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Ketepatan Ilmiah dan Teknis (Pasal 17)</strong></summary>
-
-</summary>
 
 Untuk bidang sains, matematika, teknik, teknologi, dan bidang teknis lainnya, periksa hal yang relevan dengan disiplin tersebut.
 
@@ -524,14 +424,9 @@ Jika ada klaim yang belum dapat dipastikan, tandai secara eksplisit sebagai hal 
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Duplikasi dan Pengulangan (Pasal 18)</strong></summary>
-
-</summary>
 
 Tujuan mengurangi pengulangan bukan berarti melarang semua pengulangan.
 
@@ -548,14 +443,9 @@ Jangan menghapus pengulangan pedagogis yang dibutuhkan hanya demi membuat dokume
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>D. Larangan Pengisian Kosmetik (Pasal 19)</strong></summary>
-
-</summary>
 
 Dilarang memenuhi target jumlah buku, bab, atau subbab dengan cara:
 
@@ -570,8 +460,6 @@ Dilarang memenuhi target jumlah buku, bab, atau subbab dengan cara:
 Kuantitas adalah persyaratan minimum struktural, bukan pengganti mutu isi.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -579,12 +467,7 @@ ___
 <summary><strong>7. STANDAR AUDIT</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Audit Harus Berdasarkan File Aktual (Pasal 20)</strong></summary>
-
-</summary>
 
 Setiap audit wajib:
 
@@ -607,14 +490,9 @@ Jika file terlalu besar untuk diperiksa dalam satu tahap, lakukan pemeriksaan be
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Komponen Minimum Laporan Audit (Pasal 21)</strong></summary>
-
-</summary>
 
 Laporan audit harus mencakup:
 
@@ -640,14 +518,9 @@ Jika ada bagian yang tidak dapat diperiksa, nyatakan secara eksplisit. Jangan me
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Tingkat Prioritas Temuan (Pasal 22)</strong></summary>
-
-</summary>
 
 Gunakan tingkat prioritas berikut secara konsisten:
 
@@ -669,8 +542,6 @@ Setiap temuan harus menyertakan:
 Jangan menetapkan prioritas hanya berdasarkan banyaknya kemunculan. Pertimbangkan dampak terhadap struktur, akurasi, dan pembelajaran.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -678,12 +549,7 @@ ___
 <summary><strong>8. STANDAR PENYUSUNAN INSTRUKSI UNTUK AI AGENT</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Setiap Instruksi Harus Menentukan Target File (Pasal 23)</strong></summary>
-
-</summary>
 
 Setiap instruksi eksekusi wajib menyebutkan:
 
@@ -710,14 +576,9 @@ Jika target file belum diketahui, jangan menebaknya. Minta atau cari informasi y
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Instruksi Harus Bisa Dieksekusi (Pasal 24)</strong></summary>
-
-</summary>
 
 Instruksi harus cukup lengkap agar Agent lain tidak perlu menebak:
 
@@ -735,14 +596,9 @@ Hindari frasa yang tidak terukur seperti "buat sebagus mungkin", "lengkap secara
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Mode Kerja Harus Jelas (Pasal 25)</strong></summary>
-
-</summary>
 
 Setiap tugas harus menyatakan salah satu mode berikut:
 
@@ -775,14 +631,9 @@ Jangan mengasumsikan izin edit dari permintaan audit. Izin commit dan push ke br
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>D. Struktur Wajib Instruksi Eksekusi (Pasal 26)</strong></summary>
-
-</summary>
 
 Gunakan struktur berikut ketika menyusun instruksi untuk AI Agent:
 
@@ -807,14 +658,9 @@ Sesuaikan bagian yang relevan dengan tugas. Jangan menghapus persyaratan wajib h
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>E. Alur Ronde Dua Buku dan Siklus Audit (instruksi Operator)</strong></summary>
-
-</summary>
 
 Ketentuan ini berlaku untuk pembangunan blueprint bertahap per ronde.
 
@@ -829,8 +675,6 @@ Ketentuan ini berlaku untuk pembangunan blueprint bertahap per ronde.
 9. Ketentuan ini menggantikan aturan satu buku per ronde sebelumnya, sesuai urutan prioritas instruksi terbaru dari pemilik repository pada Pasal 3 angka 1.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -838,12 +682,7 @@ ___
 <summary><strong>9. FORMAT JAWABAN CHAT</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Instruksi dan Laporan Audit Harus dalam Satu Blok Kode (Pasal 27)</strong></summary>
-
-</summary>
 
 Jika pengguna meminta instruksi, prompt Agent, laporan audit, atau dokumen operasional yang akan disalin ke tempat lain, sajikan seluruh hasil tersebut dalam tepat satu blok kode Markdown.
 
@@ -861,8 +700,6 @@ Ketentuan:
 Aturan ini berlaku untuk instruksi eksekusi dan laporan audit, kecuali pengguna secara eksplisit meminta format lain.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -870,12 +707,7 @@ ___
 <summary><strong>10. PERLINDUNGAN REPOSITORY DAN INTEGRITAS PERUBAHAN</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Prinsip Perubahan Minimum yang Terkendali (Pasal 28)</strong></summary>
-
-</summary>
 
 Sebelum mengedit:
 
@@ -906,14 +738,9 @@ Setelah mengedit:
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Larangan Mengarang Status (Pasal 29)</strong></summary>
-
-</summary>
 
 Dilarang menyatakan bahwa:
 
@@ -928,8 +755,6 @@ Dilarang menyatakan bahwa:
 Bedakan dengan jelas antara pekerjaan yang selesai, pekerjaan yang direncanakan, rekomendasi, dan hal yang masih memerlukan konfirmasi.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -937,12 +762,7 @@ ___
 <summary><strong>11. DAFTAR PERIKSA PENERIMAAN BLUEPRINT</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Pemeriksaan Struktural (Pasal 30)</strong></summary>
-
-</summary>
 
 - [ ] Satu berkas memuat satu buku dan nomor bukunya dibaca dari nama berkas `Blueprint Buku NN.md` (Bagian 3A butir 8); Pasal 5 tentang minimal 12 buku per file sudah dicabut sehingga tidak ada ambang jumlah buku per file.
 - [ ] Setiap buku mempunyai jumlah bab ideal berdasarkan peta cakupan dan kedalaman pembahasan; target jumlah serta alasan pembagiannya tercatat dalam metadata buku.
@@ -957,14 +777,9 @@ ___
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Pemeriksaan Substansi (Pasal 31)</strong></summary>
-
-</summary>
 
 - [ ] Setiap buku memiliki tujuan dan batas yang jelas.
 - [ ] Setiap bab memiliki fokus dan capaian yang spesifik.
@@ -979,14 +794,9 @@ ___
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Pemeriksaan Editorial (Pasal 32)</strong></summary>
-
-</summary>
 
 - [ ] Judul buku spesifik, unik, dan profesional.
 - [ ] Judul bab spesifik dan sesuai substansi.
@@ -999,14 +809,9 @@ ___
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>D. Pemeriksaan Pelaporan (Pasal 33)</strong></summary>
-
-</summary>
 
 - [ ] Repository, branch, dan path target dicatat jika tersedia.
 - [ ] Jumlah buku, bab, subbab, dan Brief dilaporkan.
@@ -1023,8 +828,6 @@ ___
 - [ ] Setiap angka baseline pada laporan disertai rumus dan metode pembulatannya.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -1032,12 +835,7 @@ ___
 <summary><strong>12. ATURAN KEPUTUSAN AKHIR</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Kriteria Kelayakan (Pasal 34)</strong></summary>
-
-</summary>
 
 Blueprint tidak boleh dinyatakan layak hanya karena jumlah buku telah memenuhi minimum atau jumlah bab telah mencapai target perancangan. Kelayakan jumlah bab harus dibuktikan melalui kelengkapan cakupan, kedalaman, dan distribusi materi sesuai Pasal 6.
 
@@ -1059,14 +857,9 @@ Status harus didasarkan pada bukti dan kriteria penerimaan, bukan optimisme Agen
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Prinsip Operasional Penutup (Pasal 35)</strong></summary>
-
-</summary>
 
 Untuk setiap tugas blueprint:
 
@@ -1092,8 +885,6 @@ Untuk setiap tugas blueprint:
 Standar akhir: Setiap file harus menjadi blueprint yang dapat dipahami, diaudit, dan dijalankan oleh AI Agent lain tanpa menebak struktur, cakupan, kedalaman, atau target pekerjaan. Jumlah minimum adalah pagar mutu, bukan alasan untuk menghasilkan materi yang berulang dan kosong.
 
 </details>
-
-</details>
 </details>
 ___
 
@@ -1101,12 +892,7 @@ ___
 <summary><strong>13. LINGKUNGAN KERJA, PENYERAHAN KELUARAN, DAN VERIFIKASI</strong></summary>
 
 <details>
-<summary>
-
-<details>
 <summary><strong>A. Branch Agent Bersifat Tetap dan Tidak Dapat Disamakan (Pasal 36)</strong></summary>
-
-</summary>
 
 Platform menempatkan setiap Agent pada branch kerjanya sendiri secara otomatis.
 
@@ -1123,14 +909,9 @@ Ketentuan:
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>B. Kewajiban Menyerahkan Keluaran melalui Push ke GitHub (Pasal 37)</strong></summary>
-
-</summary>
 
 Keluaran pekerjaan baru dianggap diserahkan setelah di-push ke branch sesi Agent.
 
@@ -1148,14 +929,9 @@ Ketentuan:
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>C. Larangan Menjadikan Workspace Lokal sebagai Tempat Penyimpanan Keluaran (Pasal 38)</strong></summary>
-
-</summary>
 
 Workspace lokal Agent bersifat sementara dan tidak dapat diakses Agent lain.
 
@@ -1174,14 +950,9 @@ Ayat 4, 5, dan 6 diubah atas dasar peristiwa nyata yang diuraikan pada Pasal 39.
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>D. Kewajiban Menyimpan Berkas Kerja, Skrip, dan Perkakas di Dalam Repository (Pasal 39)</strong></summary>
-
-</summary>
 
 Pasal ini ditambahkan atas Perintah Operator 2026-10-15 dan berlaku untuk seluruh Agent, Auditor maupun Eksekutor. Tujuannya satu: agar peristiwa kehilangan berkas yang sudah terjadi tidak terulang pada Agent lain.
 
@@ -1258,14 +1029,9 @@ Pasal ini tidak melonggarkan satu larangan pun. Yang tetap berlaku antara lain: 
 
 </details>
 
-<details>
-<summary>
 
-</details>
 <details>
 <summary><strong>E. Larangan Menyalin Ulang Isi Berkas Repository ke Dalam Chat (Pasal 40)</strong></summary>
-
-</summary>
 
 Pasal ini ditambahkan atas Perintah Operator 2026-10-16 dan berlaku untuk seluruh Agent tanpa kecuali, Auditor maupun Eksekutor, pada setiap branch dan pada setiap ronde kerja. Isinya satu larangan dan satu kewajiban pengganti. Bila sebuah berkas sudah tersedia di dalam repository, isinya dilarang ditulis ulang di chat, dan Agent wajib menunjuk lokasinya secara spesifik beserta branch tempat berkas itu berada, lalu membiarkan Agent lain membacanya sendiri.
 
@@ -1320,8 +1086,6 @@ E.7 Alasan penetapan
 1. Menyalin isi berkas ke chat menciptakan sumber kebenaran kedua. Ketika salinan dan berkasnya berbeda, tidak ada cara memutuskan mana yang benar tanpa menggali riwayat git.
 2. Chat dapat diringkas, sesi dapat berakhir, dan sandbox dapat dibangun ulang kapan saja sebagaimana diuraikan pada D.1. Repository adalah satu-satunya tempat yang selamat dari ketiga hal itu.
 3. Ketentuan ini ditetapkan Operator pada 2026-10-16 sesudah laporan Agent memuat ulang isi berkas yang sudah tersimpan di repository, sehingga pembaca terpaksa menelusuri dua sumber untuk satu hal yang sama.
-
-</details>
 
 </details>
 </details>
