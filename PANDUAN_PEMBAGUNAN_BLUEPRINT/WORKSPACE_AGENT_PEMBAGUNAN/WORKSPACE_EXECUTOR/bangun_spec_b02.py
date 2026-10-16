@@ -201,12 +201,23 @@ def main():
     judul_buku, meta, bab = urai(baris)
     n_topik_e = periksa(judul_buku, meta, bab)
 
+    # Putusan Operator P-3 (2026-10-17): kolom `batas` yang dicetak adalah versi
+    # singkat dari ringkas_batas_bab.RINGKAS. Blok indeks tetap memuat teks panjang
+    # sebagai sumber, tetapi spec yang dibangun wajib memakai teks singkat yang
+    # sama dengan spec produksi, supaya gerbang struktur sahkan_struktur_b02.py
+    # membandingkan dua hal yang memang sebanding.
+    try:
+        from ringkas_batas_bab import RINGKAS as RINGKAS_BATAS
+    except Exception:
+        RINGKAS_BATAS = {}
     buku = {"number": NOMOR_BUKU, "title": judul_buku,
             "meta": {k: meta[k] for k in META_LABEL}, "bab": []}
     for c in bab:
         buku["bab"].append({
             "number": c["number"], "title": c["title"], "fokus": c["fokus"],
-            "capaian": c["capaian"], "batas": c["batas"], "catatan": "",
+            "capaian": c["capaian"],
+            "batas": RINGKAS_BATAS.get((NOMOR_BUKU, c["number"]), c["batas"]),
+            "catatan": "",
             "subbab": [{"title": j, "catatan": "",
                         "brief": {lab: "" for lab in BRIEF_LABEL}}
                        for _, j in c["subbab"]],

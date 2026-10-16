@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Membangun Catatan subbab untuk Buku 01 dan Buku 03 lalu memasangnya ke spec.
+"""Membangun Catatan subbab untuk Buku 01, 02, dan 03 lalu memasangnya ke spec.
 
 Sejak layout Operator 2026-10-16 setiap subbab membawa satu paragraf
 `**Catatan:**` di bawah judulnya. Putusan Operator pada ronde 11 (2026-10-16)
@@ -57,7 +57,7 @@ from copy import deepcopy
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.abspath(os.path.join(HERE, "..", "..", "TOLS_BAGUN_BLUEPRINT"))
 
-TARGET = [("calc_b1.json", 1), ("calc_b3.json", 3)]
+TARGET = [("calc_b1.json", 1), ("calc_b2.json", 2), ("calc_b3.json", 3)]
 
 CJK = re.compile(r"[\u3000-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
 RUJUK_BAB = re.compile(r"Bab\s+\d+\s+buku\s+ini", re.IGNORECASE)
@@ -196,7 +196,7 @@ def main() -> int:
     from blueprint_tools.validate import check_spec
 
     print("=" * 74)
-    print("BANGUN CATATAN SUBBAB - BUKU 01 DAN BUKU 03" + ("  [DRY-RUN]" if dry else ""))
+    print("BANGUN CATATAN SUBBAB - BUKU 01, 02, DAN 03" + ("  [DRY-RUN]" if dry else ""))
     print("=" * 74)
 
     # ---- Tahap 1: susun seluruh paragraf, lalu uji mandiri dan uji keunikan.

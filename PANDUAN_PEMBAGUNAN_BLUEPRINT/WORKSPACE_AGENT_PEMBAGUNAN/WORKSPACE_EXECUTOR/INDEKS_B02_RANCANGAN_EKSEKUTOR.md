@@ -1,8 +1,8 @@
-# INDEKS BUKU 02 — RANCANGAN EKSEKUTOR, **MENUNGGU PENGESAHAN AUDITOR**
+# INDEKS BUKU 02 — RANCANGAN EKSEKUTOR, **DISAHKAN AUDITOR 2026-10-17 (BERSYARAT)**
 
 Dibuat: 2026-10-16 di branch Executor `arena/b937de1c-panduan-kerja-arena-agent`
 Pemakai: Agent Eksekutor, `WORKSPACE_EXECUTOR/`
-Status: **RANCANGAN, BELUM DISAHKAN**. Lihat Bagian 1 sebelum memakai berkas ini.
+Status: **DISAHKAN AUDITOR 2026-10-17 (BERSYARAT)** — syarat T6-3 (i) dan (ii) terpenuhi terukur; lihat Bagian 7.
 
 ## 1. Sifat berkas ini dan penyimpangan yang wajib terbaca
 
@@ -323,7 +323,7 @@ Perintah (dijalankan dari folder `WORKSPACE_EXECUTOR/`):
 
     python3 bangun_spec_b02.py
 
-Skrip itu menolak menulis `calc_b2.json` bila: penanda `MENUNGGU PENGESAHAN AUDITOR` tidak
+Sejak amar A-16 skrip itu menahan spec produksi selama status masih tunda: hasilnya dialihkan ke `calc_b2.json.TUNDA` dan ia keluar dengan kode 3. Status hanya dapat dinaikkan oleh `sahkan_struktur_b02.py`. Penanda lama `MENUNGGU PENGESAHAN AUDITOR` tidak
 ada pada Bagian 1 berkas ini; jumlah bab bukan 22; jumlah subbab per bab bukan 5; label
 META bukan persis sepuluh label yang dipakai Buku 01 dan Buku 03; ada baris `FOKUS`,
 `CAPAIAN`, atau `BATAS` yang panjangnya di bawah 60 karakter; atau ada judul Subbab E yang
@@ -342,3 +342,38 @@ apa pun pada blok ini terlacak pada laporan ronde.
 4.  Memutuskan apakah Bab 21 boleh memakai kata "pengamatan" tanpa membahas metode
     pencocokan numerik, sebab metode itu milik buku aproksimasi numerik yang indeksnya
     belum diterbitkan.
+
+## 7. Catatan pengesahan struktur (ditulis mesin oleh `sahkan_struktur_b02.py`)
+
+Tanggal pengesahan: 2026-10-17. Dasar: `LAPORAN_AUDIT_6_LENSA_R12.md` T6-3 (DITERIMA
+BERSYARAT), T6-4, amar A-16, dan putusan Operator atas perkara P-4 (struktur rancangan
+Eksekutor dipakai, 19 bab berikutnya diisi).
+
+Angka di bawah adalah keluaran gerbang yang dijalankan skrip ini pada saat pengesahan,
+bukan prosa yang disalin (kaidah K-5):
+
+- blok indeks: 231 baris, 25212 karakter, sha256 `2590c6e27e14a03eba4e667d33eb5a5a1960e60a992cf51010aaebd36cc886e4` — tidak berubah.
+- `cek_field_b02.py`: kode keluar 0, tidak ada temuan, 1100 field diperiksa.
+- `validate` atas `calc_b2.json`: 0 ERROR, 0 WARN, 163 INFO.
+- struktur: 22 bab, 110 subbab, field terisi 1100 dari 1100.
+- topik Subbab E: 22 dari 22 berawalan `Kasus batas:`, seluruhnya unik.
+- `calc_b2.json.TUNDA` cocok struktur dengan `calc_b2.json` pada judul buku, label META,
+  judul bab beserta fokus/capaian/batas, dan judul subbab.
+- sha256 `calc_b2.json` saat pengesahan: `fc8cfd6f8f7eb9c871acdcf2901e49fbd3f2693e702112273108ccc89318f078`.
+- sha256 `gabung_123.json` saat pengesahan: `b47db22040a7d5ec8d263d6c728d53268a10113c4f68b6a9c29209aa6d0418a2`.
+
+Status ini BERSYARAT, bukan final. Yang masih mengikat sesudah pengesahan:
+
+1.  syarat (ii) T6-3: rantai `bangun_spec_b02.py; suntik_b02.py; bangun_catatan_bab_b02.py;
+    bangun_catatan_subbab.py; suntik_b02.py` wajib dijalankan ulang berurutan dan sha
+    `calc_b2.json` + `gabung_123.json` yang baru dicatat pada ronde yang sama;
+2.  19 bab yang strukturnya disahkan di sini adalah rancangan Eksekutor tanpa indeks
+    Auditor (penyimpangan dari Bagian 8.E.3 panduan, atas perintah tegas Operator ronde 11
+    dan dilaporkan Auditor di T6-5). Bila Operator mengembalikan urutan normal, indeks
+    Auditor untuk Buku 02 ditulis lebih dulu dan bagian yang bertentangan dengannya
+    direvisi pada buku yang merujuk, bukan dengan menghapus rujukan;
+3.  Catatan bab (22) dan Catatan subbab (110) Buku 02 wajib sudah dibangun sebelum `run`
+    dinyatakan menutup Buku 02; jumlah WARN di atas menyatakan berapa yang belum terisi
+    pada saat pengesahan ini;
+4.  pengesahan ini dapat dibatalkan Operator (T6-5 butir a), dan pembatalannya dicatat di
+    bagian ini, bukan dengan menghapus catatan ini.

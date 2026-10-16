@@ -102,51 +102,95 @@ Rasio perubahan dua titik pada sebuah kurva dipakai sebagai jembatan menuju turu
 
 Deskripsi verbal dan gambar diterjemahkan menjadi fungsi satu peubah melalui pemilihan peubah, pemakaian kendala geometri atau fisis untuk mengeliminasi peubah kedua, serta pembatasan domain sesuai makna besarannya. Pembaca mampu menyusun fungsi model dari soal kendala, menentukan domain fisis beserta alasannya, dan menguji model dengan dimensi serta kasus batas. Optimasi melalui turunan dan laju berkaitan tidak dikerjakan, karena modelnya dibatasi pada satu peubah bebas.
 
-## Buku 02 - Catatan bab terisi 0, kosong 22; Catatan subbab terisi 0, kosong 110
+## Buku 02 - Catatan bab terisi 22, kosong 0; Catatan subbab terisi 110, kosong 0
 
-### Bab 1: Fungsi sebagai kurva bidang: dari pemetaan ke grafik — BELUM DIBANGUN
+### Bab 1: Fungsi sebagai kurva bidang: dari pemetaan ke grafik (540 karakter)
 
-### Bab 2: Kalibrasi pembacaan grafik: skala sumbu dan satuan — BELUM DIBANGUN
+Bab ini memindahkan sudut pandang pembaca dari sebuah fungsi sebagai aturan hitung menjadi sebuah fungsi sebagai himpunan titik pada bidang, sehingga tiap titik pada kurva dibaca sebagai catatan satu pasangan masukan dan keluaran. Pembaca dilatih mengubah aturan menjadi himpunan titik, menjelaskan arti tiap titik itu, dan menafsirkan bentuk keseluruhan kurva sebagai ringkasan perilaku fungsinya. Sebuah kurva yang gagal menjadi grafik fungsi dikenali dari ciri visualnya, termasuk kasus seluruh titik yang terletak pada satu garis tegak.
 
-### Bab 3: Membaca domain dan range langsung dari grafik — BELUM DIBANGUN
+### Bab 2: Kalibrasi pembacaan grafik: skala sumbu dan satuan (488 karakter)
 
-### Bab 4: Empat representasi fungsi dan perpindahan antar-representasi — BELUM DIBANGUN
+Ketelitian membaca grafik diperlakukan sebagai keterampilan yang dapat dilatih, mulai dari menentukan skala sebuah sumbu dari dua titik yang bertanda, memperkirakan nilai di antara dua tanda, sampai menyatakan batas ketelitian gambar itu sendiri. Pembaca dilatih membaca satuan dan label sumbu sebelum menafsirkan nilai, serta memutuskan kapan sebuah gambar sudah tidak cukup dan hitungan wajib dipakai. Kasus batasnya adalah sumbu yang tiap bagiannya mewakili selisih nilai yang berbeda.
 
-### Bab 5: Fungsi sepotong: aturan per bagian dan grafiknya — BELUM DIBANGUN
+### Bab 3: Membaca domain dan range langsung dari grafik (493 karakter)
 
-### Bab 6: Simetri grafik dan pembacaan bentuk tangga — BELUM DIBANGUN
+Domain dan range dibaca sebagai bayangan sebuah kurva pada sumbu masukan dan pada sumbu keluaran, sehingga keduanya dapat dinyatakan dalam notasi selang tanpa menyelesaikan pertidaksamaan apa pun. Pembaca dilatih membedakan ujung yang diikutkan dari ujung yang ditinggalkan, menjelaskan mengapa sebagian nilai tidak tercapai, dan mengenali kurva yang domainnya berupa gabungan dua selang terpisah. Yang digarap hanyalah pembacaan dari gambar, bukan penentuan domain dari sebuah aturan aljabar.
 
-### Bab 7: Pergeseran tegak: menambah konstanta pada keluaran — BELUM DIBANGUN
+### Bab 4: Empat representasi fungsi dan perpindahan antar-representasi (491 karakter)
 
-### Bab 8: Pergeseran mendatar: menambah konstanta pada masukan — BELUM DIBANGUN
+Sebuah fungsi disajikan dalam empat wajah, yaitu rumus, tabel, grafik, dan uraian kata, dan bab ini melatih perpindahan antar-wajah itu beserta kesadaran tentang informasi yang hilang pada tiap perpindahan. Pembaca dilatih mengubah tabel menjadi sketsa, mengubah uraian kata menjadi aturan hitung, dan memilih wajah yang paling hemat untuk sebuah pertanyaan tertentu. Kasus batasnya memperlihatkan bahwa satu tabel berhingga dapat diwakili oleh dua rumus yang berbeda di luar baris-barisnya.
 
-### Bab 9: Skala tegak: peregangan dan pemapatan grafik — BELUM DIBANGUN
+### Bab 5: Fungsi sepotong: aturan per bagian dan grafiknya (475 karakter)
 
-### Bab 10: Skala mendatar: peregangan dan pemapatan pada masukan — BELUM DIBANGUN
+Fungsi sepotong dibaca sebagai daftar aturan yang masing-masing berlaku pada selangnya sendiri, dan bab ini melatih cara menggambar tiap bagian hanya pada selang kekuasaannya serta menandai ujung mana yang diikutkan. Pembaca juga dilatih menuliskan kembali aturan sepotong dari sebuah gambar yang diberikan. Fungsi lantai dihadirkan sebagai aturan sepotong dengan bagian yang tidak berhingga banyaknya, sehingga cara membacanya tidak berhenti pada daftar baris yang tertulis.
 
-### Bab 11: Gabungan transformasi dan urutan yang menentukan hasil — BELUM DIBANGUN
+### Bab 6: Simetri grafik dan pembacaan bentuk tangga (486 karakter)
 
-### Bab 12: Komposisi fungsi dan pengulangan komposisi pada grafik — BELUM DIBANGUN
+Simetri sebuah kurva terhadap sumbu tegak, terhadap titik asal, dan terhadap garis tegak lain dipakai sebagai alat menghemat pekerjaan melukis, karena separuh kurva menentukan separuh sisanya. Pembaca dilatih mengenali simetri itu dari gambar, mencerminkan separuh kurva yang sudah dilukis, dan membaca tinggi serta letak tiap anak tangga pada sebuah grafik tangga. Sumbu lipat yang bukan sumbu koordinat dihadirkan sebagai kasus batas yang garisnya wajib dicari dari pasangan titiknya.
 
-### Bab 13: Pencerminan grafik, nilai mutlak, dan titik sudut tajam — BELUM DIBANGUN
+### Bab 7: Pergeseran tegak: menambah konstanta pada keluaran (481 karakter)
 
-### Bab 14: Transformasi grafik trigonometri: amplitudo, periode, dan fase — BELUM DIBANGUN
+Menambah sebuah konstanta pada keluaran memindahkan seluruh kurva sejauh konstanta itu ke arah tegak tanpa mengubah bentuknya sama sekali, dan bab ini melatih pembacaan arah serta besar perpindahan itu dari tanda konstantanya. Pembaca dilatih menggambar kurva hasil tanpa menghitung ulang titiknya dan membaca besar pergeseran dari dua gambar yang diberikan. Pada fungsi yang range-nya terbatas, pergeseran itu memindahkan seluruh selang nilainya tanpa memperlebar selang tersebut.
 
-### Bab 15: Membangun persamaan fungsi dari grafiknya — BELUM DIBANGUN
+### Bab 8: Pergeseran mendatar: menambah konstanta pada masukan (478 karakter)
 
-### Bab 16: Menjumlahkan dan mengalikan grafik secara titik demi titik — BELUM DIBANGUN
+Mengganti masukan dengan masukan yang dikurangi sebuah konstanta memindahkan kurva ke arah mendatar, dan bab ini menegaskan alasan arah perpindahan itu berlawanan dengan tanda yang tertulis di dalam kurung. Pembaca dilatih menggambar hasil pergeseran dari grafik dasarnya dan memakai pergeseran mendatar bersama pergeseran tegak pada satu kurva. Pada fungsi yang domainnya tidak utuh, lubang dan ujung domainnya ikut berpindah bersama kurvanya dan tidak boleh digambar tertutup.
 
-### Bab 17: Membaca grafik fungsi berosilasi — BELUM DIBANGUN
+### Bab 9: Skala tegak: peregangan dan pemapatan grafik (463 karakter)
 
-### Bab 18: Menandai lubang dan loncatan pada sebuah grafik — BELUM DIBANGUN
+Mengalikan keluaran dengan sebuah faktor menjauhkan atau mendekatkan tiap titik kurva terhadap sumbu masukan, dan bab ini membedakan faktor yang lebih besar dari satu sebagai peregangan dari faktor yang lebih kecil sebagai pemapatan. Pembaca dilatih menggambar hasil skala tegak dari sebuah grafik dasar dan membaca faktornya dari dua gambar yang diberikan. Faktor nol dihadirkan sebagai kasus batas yang meratakan seluruh kurva menjadi sumbu masukan itu sendiri.
 
-### Bab 19: Sketsa gabungan dari rumus ke gambar — BELUM DIBANGUN
+### Bab 10: Skala mendatar: peregangan dan pemapatan pada masukan (458 karakter)
 
-### Bab 20: Grafik sebagai alat periksa hasil numerik dan aljabar — BELUM DIBANGUN
+Mengalikan masukan dengan sebuah faktor bekerja terbalik terhadap lebar kurva, dan bab ini menelusuri alasan faktor dua pada masukan memampatkan lebar menjadi separuhnya. Pembaca dilatih menggambar hasil skala mendatar dari grafik dasarnya serta membedakan skala mendatar dari skala tegak pada satu gambar hasil. Faktor negatif pada masukan dihadirkan sebagai kasus batas yang ternyata merupakan gabungan pemapatan dengan pencerminan terhadap sumbu keluaran.
 
-### Bab 21: Pencocokan bentuk grafik pada sebaran titik pengamatan — BELUM DIBANGUN
+### Bab 11: Gabungan transformasi dan urutan yang menentukan hasil (465 karakter)
 
-### Bab 22: Sintesis: memilih transformasi dan menilai sebuah sketsa — BELUM DIBANGUN
+Beberapa transformasi yang diterapkan sekaligus memerlukan urutan yang disepakati, dan bab ini menetapkan urutan baku itu lalu memperlihatkan dua urutan yang memberi hasil berbeda beserta alasan perbedaannya. Pembaca dilatih menerapkan urutan baku pada sebuah grafik dasar dan menguraikan sebuah gambar menjadi daftar transformasinya. Dua transformasi yang menyentuh koordinat berbeda dihadirkan sebagai kasus batas yang ternyata dapat ditukar tanpa mengubah hasil.
+
+### Bab 12: Komposisi fungsi dan pengulangan komposisi pada grafik (523 karakter)
+
+Komposisi diperlakukan sebagai penerapan dua aturan secara berurutan, dengan keluaran aturan pertama menjadi masukan aturan kedua, dan bab ini melatih pembacaannya dari grafik kedua penyusunnya. Domain komposisi ditentukan dari dua syarat yang berlaku berurutan, bukan dari satu domain saja. Pengulangan komposisi sebuah fungsi terhadap dirinya sendiri diikuti sebagai perjalanan nilai yang dapat menetap, menjauh, atau berosilasi, dan komposisi yang penyusunnya tidak satu-satu dihadirkan sebagai yang tidak dapat dibalik.
+
+### Bab 13: Pencerminan grafik, nilai mutlak, dan titik sudut tajam (482 karakter)
+
+Pencerminan terhadap kedua sumbu ditetapkan sebagai perkalian negatif pada keluaran dan sebagai penggantian tanda pada masukan, lalu dua peletakan nilai mutlak pada sebuah aturan dibedakan akibatnya pada gambar. Nilai mutlak pada keluaran melipat bagian kurva yang berada di bawah sumbu ke atas, sedangkan nilai mutlak pada masukan melipat bagian kanan kurva ke sisi kiri. Titik sudut tajam tempat dua bagian kurva bertemu dihadirkan sebagai ciri bentuk yang khas dari nilai mutlak.
+
+### Bab 14: Transformasi grafik trigonometri: amplitudo, periode, dan fase (479 karakter)
+
+Grafik sinus dan kosinus ditransformasikan melalui tiga parameter yang masing-masing mengatur tinggi gelombang, lebar pengulangannya, dan letak awalnya, dan bab ini melatih pembacaan ketiga parameter itu dari sebuah gambar. Pembaca dilatih menyusun persamaan sebuah gelombang dari gambarnya dengan membaca garis tengah lebih dulu sebelum amplitudonya. Gelombang yang garis tengahnya berpindah dari sumbu masukan dihadirkan sebagai kasus batas yang mengubah cara amplitudo dibaca.
+
+### Bab 15: Membangun persamaan fungsi dari grafiknya (497 karakter)
+
+Arah kerja bab ini terbalik dari menggambar, yaitu membaca sebuah gambar lalu menuliskan aturan yang menghasilkannya dengan memilih fungsi dasar beserta transformasinya. Titik kunci gambar dipakai sebagai penentu besar tiap transformasi, dan aturan yang diperoleh wajib diuji pada titik yang tidak dipakai saat menyusunnya. Dua aturan berbeda yang gambarnya sama pada sebuah selang terbatas dihadirkan untuk menegaskan bahwa persamaan dari gambar hanya sah pada selang tempat gambar itu diberikan.
+
+### Bab 16: Menjumlahkan dan mengalikan grafik secara titik demi titik (480 karakter)
+
+Operasi aljabar pada dua fungsi dibaca langsung dari kedua grafiknya dengan menjumlahkan dan mengalikan tinggi kedua kurva pada tiap masukan yang sama, tanpa menurunkan rumus apa pun. Domain hasil operasi ditetapkan sebagai irisan domain kedua penyusunnya, dan sketsa hasil operasi dibangun dari masukan-masukan yang menentukan bentuknya. Hasil kali dua kurva yang keduanya menuju nol pada titik yang sama dihadirkan sebagai kasus batas yang menyentuh sumbu tanpa berpindah tanda.
+
+### Bab 17: Membaca grafik fungsi berosilasi (535 karakter)
+
+Grafik yang nilainya berulang naik turun dibaca dari puncak, lembah, dan jarak antar-puncaknya, dan bab ini membedakan osilasi yang amplitudonya tetap dari yang amplitudonya mengecil maupun yang semakin rapat mendekati sebuah titik. Pembaca dilatih membaca kekerapan pengulangan dari sebuah gambar dan menyatakan dengan tegas kesimpulan apa saja yang tidak boleh ditarik dari gambar semacam itu. Bab ini adalah rujukan utama buku lain untuk pembacaan grafik berosilasi, jadi batas kesimpulannya dinyatakan berulang kali dengan sengaja.
+
+### Bab 18: Menandai lubang dan loncatan pada sebuah grafik (496 karakter)
+
+Dua cacat gambar yang wajib ditandai dengan benar dibakukan di sini, yaitu titik yang dikecualikan dengan lingkaran terbuka dan loncatan sebagai dua ujung kurva yang terpisah ke arah tegak. Pembaca dilatih membedakan lingkaran penuh dari lingkaran terbuka pada satu masukan yang sama dan membaca cacat pada sketsa yang dibuat orang lain. Sebuah grafik yang memuat lubang dan loncatan sekaligus pada dua masukan berbeda dihadirkan sebagai kasus batas yang menuntut dua lambang yang tidak tertukar.
+
+### Bab 19: Sketsa gabungan dari rumus ke gambar (490 karakter)
+
+Satu alur kerja utuh mengubah sebuah rumus menjadi sketsa yang dapat dipercaya dengan mengenali fungsi dasarnya, menerapkan transformasinya menurut urutan baku, lalu menandai titik-titik kuncinya sebelum kurva dilukis. Sketsa yang selesai diperiksa dengan beberapa titik uji yang tidak dipakai saat menandainya. Rumus yang fungsi dasarnya tersamar oleh sebuah faktor sekutu dihadirkan sebagai kasus batas, karena sketsanya yang benar bergantung pada syarat yang menyertai penyederhanaannya.
+
+### Bab 20: Grafik sebagai alat periksa hasil numerik dan aljabar (502 karakter)
+
+Sebuah gambar dipakai sebagai pemeriksa silang atas hasil numerik dan aljabar, dengan membayangkan bentuk yang diharapkan sebelum menghitung lalu memperkirakan tanda dan besaran hasilnya dari sketsa. Galat penyederhanaan yang mengubah bentuk grafik dikenali dengan membandingkan gambar sebelum dan sesudah langkah yang dicurigai. Batas gambar sebagai alat periksa dinyatakan dengan tegas, dan hasil hitungan yang benar tetapi gambarnya menyesatkan karena pemotongan sumbu dihadirkan sebagai penutupnya.
+
+### Bab 21: Pencocokan bentuk grafik pada sebaran titik pengamatan (518 karakter)
+
+Sebuah bentuk dasar beserta transformasinya dipilih agar cocok dengan sekumpulan titik pengamatan, dan kecocokan itu dinilai dari sisa yang tampak pada gambar tanpa menunggu ukuran yang lebih berat. Pembaca dilatih menentukan pergeseran dan skala dari titik-titik terpilih, menuliskan rentang data bersama aturan yang diperoleh, dan menolak memperumum aturan itu keluar dari rentang pengamatannya. Sebaran yang cocok pada satu rentang dan melenceng pada rentang lain dihadirkan sebagai alasan mempersempit keberlakuan.
+
+### Bab 22: Sintesis: memilih transformasi dan menilai sebuah sketsa (569 karakter)
+
+Seluruh alat buku ini disatukan dalam satu peta keputusan yang memilih transformasi dari bentuk yang tampak, menuliskan aturan sebuah grafik beserta syarat keberlakuannya, dan menelaah satu fungsi dari gambar sampai persamaan lalu kembali ke gambar. Sembilan sketsa keliru dihadirkan dengan titik kegagalan masing-masing yang berbeda supaya penilaian sebuah sketsa selalu menunjuk langkah yang gagal dan bukan sekadar menyatakan salah. Bab ini tidak menambah konsep baru, dan grafik yang seluruh transformasinya saling meniadakan dihadirkan sebagai kasus batas penutup.
 
 ## Buku 03 - Catatan bab terisi 17, kosong 0; Catatan subbab terisi 85, kosong 0
 
@@ -220,4 +264,4 @@ Seluruh alat buku ini disatukan dalam satu alur kerja, yaitu mengenali bentuk so
 
 ---
 
-Jumlah seluruh Catatan bab: terisi 41, belum dibangun 22, total 63.
+Jumlah seluruh Catatan bab: terisi 63, belum dibangun 0, total 63.

@@ -7,7 +7,7 @@ ronde 12, kaidah K-2 dan K-5). Berkas ini TIDAK ditulis tangan: jalankan ulang
 - Berkas ini byte-reproducible: commit git TIDAK dicetak di sini supaya `git diff
   --exit-code` sesudah membangun ulang selalu bersih (amar A-15). Provenance-nya adalah
   sha256 ketiga spec di atas; cabang dan HEAD dicatat `MANIFES_ARTEFAK.md`.
-- Korpus: `calc_b1.json` (sha256 `eaeec541278c22e9...`), `calc_b2.json` (`4d50791b417b7803...`), `calc_b3.json` (`7ae0425dd51389cd...`).
+- Korpus: `calc_b1.json` (sha256 `eaeec541278c22e9...`), `calc_b2.json` (`fc8cfd6f8f7eb9c8...`), `calc_b3.json` (`7ae0425dd51389cd...`).
 - Regex: `Buku (\d+) Bab (\d+)(?: sampai Bab (\d+))?(?:, Subbab ([A-Z]))?` untuk rujukan
   bernomor bab; `Buku (\d+)(?!\s+Bab)(?!\d)` untuk rujukan telanjang;
   `berkas ([A-Za-z]+) Buku (\d+)` untuk rujukan katalog warisan.
@@ -16,10 +16,10 @@ ronde 12, kaidah K-2 dan K-5). Berkas ini TIDAK ditulis tangan: jalankan ulang
 
 ## 1. Ringkasan terukur
 
-- Kejadian rujukan seluruhnya: **464** (bernomor bab 397, telanjang 56, katalog warisan 11).
-- Per buku asal: B1 177, B2 90, B3 197.
-- Per status: **DI LUAR PENETAPAN** 22, **TAK TERVERIFIKASI** 101, **TANPA NOMOR BAB** 56, **TERVERIFIKASI** 285.
-- Rujukan bernomor bab ke sasaran tanpa penetapan: **90** (19.4% dari seluruh kejadian).
+- Kejadian rujukan seluruhnya: **594** (bernomor bab 527, telanjang 56, katalog warisan 11).
+- Per buku asal: B1 177, B2 220, B3 197.
+- Per status: **DI LUAR PENETAPAN** 23, **TAK TERVERIFIKASI** 102, **TANPA NOMOR BAB** 56, **TERVERIFIKASI** 413.
+- Rujukan bernomor bab ke sasaran tanpa penetapan: **91** (15.3% dari seluruh kejadian).
 
 Selisih dengan laporan audit ronde 12 T3-4 (dilaporkan, tidak disamakan diam-diam):
 Auditor mengukur 423 rujukan `Buku NN Bab M` pada `calc_b1.json` + `calc_b3.json`
@@ -54,12 +54,12 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 
 | Sasaran | Kejadian | TERVERIFIKASI | DI LUAR PENETAPAN | TAK TERVERIFIKASI | TANPA NOMOR BAB |
 | --- | --- | --- | --- | --- | --- |
-| Buku 01 | 186 | 181 | 0 | 0 | 5 |
-| Buku 02 | 26 | 21 | 0 | 0 | 5 |
-| Buku 03 | 45 | 40 | 0 | 0 | 5 |
-| Buku 04 | 42 | 0 | 0 | 33 | 9 |
+| Buku 01 | 288 | 283 | 0 | 0 | 5 |
+| Buku 02 | 32 | 27 | 0 | 0 | 5 |
+| Buku 03 | 64 | 59 | 0 | 0 | 5 |
+| Buku 04 | 43 | 0 | 0 | 34 | 9 |
 | Buku 05 | 6 | 0 | 0 | 5 | 1 |
-| Buku 06 | 37 | 18 | 18 | 0 | 1 |
+| Buku 06 | 39 | 19 | 19 | 0 | 1 |
 | Buku 07 | 24 | 0 | 0 | 17 | 7 |
 | Buku 08 | 4 | 0 | 0 | 1 | 3 |
 | Buku 09 | 4 | 0 | 0 | 3 | 1 |
@@ -81,10 +81,10 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 
 ## 4. Gerbang amar A-13
 
-- Rujukan bernomor bab ke buku tanpa indeks: **90**, dan seluruhnya
+- Rujukan bernomor bab ke buku tanpa indeks: **91**, dan seluruhnya
   TERDAFTAR di bagian 6 ledger ini. Yang tidak terdaftar: **0**.
 - Rujukan `DI LUAR PENETAPAN` (sasaran punya penetapan tetapi nomor babnya di luar itu):
-  **22**, dicetak tersendiri di bagian 5 karena inilah yang paling mungkin
+  **23**, dicetak tersendiri di bagian 5 karena inilah yang paling mungkin
   salah alamat dan dapat diputuskan dari repo.
 - Dua rujukan telanjang yang diminta amar A-13 didaftarkan di bagian 7.
 - Kaidah K-2 ditegakkan sebagai DAFTAR CETAKAN (bagian 6, kolom `padan bentuk` dan
@@ -113,6 +113,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | B1 | 20D [Keterkaitan] | `Buku 06 Bab 4` | Buku 06 bab 6-8 | tik puncak serta lembah yang melengkapi sketsa dikerjakan di |
 | B2 | META [Batas cakupan] | `Buku 06 Bab 3` | Buku 06 bab 6-8 | monotonan, kecekungan, dan asimtot sebagai objek analisis di |
 | B2 | Bab 19 [batas] | `Buku 06 Bab 3` | Buku 06 bab 6-8 | tonan, kecekungan, dan asimtot sebagai alat sketsa tuntas di |
+| B2 | 19A [Asumsi dan batas] | `Buku 06 Bab 3` | Buku 06 bab 6-8 |  sebagai alat sketsa tidak dibahas di sini karena tuntas di: |
 | B3 | 10D [Keterkaitan] | `Buku 06 Bab 3` | Buku 06 bab 6-8 |  selalu naik sehingga tiap loncatannya positif dijelaskan di |
 | B3 | 14A [Keterkaitan] | `Buku 06 Bab 3` | Buku 06 bab 6-8 | fsiran arah perubahan nilai dari sebuah grafik dikerjakan di |
 | B3 | 15B [Asumsi dan batas] | `Buku 35 Bab 4` | Buku 35 bab 1-3 | aturan yang mengerut tidak dibahas di sini karena tuntas di: |
@@ -300,293 +301,423 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 175 | B1 | META [Posisi dalam seri] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ku 01 dari 36. Menjadi fondasi awal wajib dan prasyarat langsung bagi |
 | 176 | B1 | META [Posisi dalam seri] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i 36. Menjadi fondasi awal wajib dan prasyarat langsung bagi Buku 02, |
 | 177 | B1 | META [Posisi dalam seri] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | fondasi awal wajib dan prasyarat langsung bagi Buku 02, Buku 03, dan |
-| 178 | B2 | 1A [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | ungsi sebagai sebuah pemetaan tidak dibahas di sini karena tuntas di: |
-| 179 | B2 | 1A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | n beserta notasi fungsi yang menjadi sumber pasangannya dijelaskan di |
-| 180 | B2 | 1B [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | a kedudukan titik pada bidang tidak dibahas di sini karena tuntas di: |
-| 181 | B2 | 1B [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | ada bidang koordinat beserta pengertian jarak dua titik disediakan di |
-| 182 | B2 | 1C [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | ku ujung kurva secara aljabar tidak dibahas di sini karena tuntas di: |
-| 183 | B2 | 1C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | rilaku akar, multiplisitas, dan ujung kurva secara aljabar digarap di |
-| 184 | B2 | 1D [Asumsi dan batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | serta seluruh pengecualiannya tidak dibahas di sini karena tuntas di: |
-| 185 | B2 | 1D [Keterkaitan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | elasi yang bukan fungsi beserta seluruh pengecualiannya dijelaskan di |
-| 186 | B2 | 1E [Asumsi dan batas] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | atau sebagai kurva parametrik tidak dibahas di sini karena tuntas di: |
-| 187 | B2 | 1E [Keterkaitan] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | metrik beserta parameter yang membebaskan masukan tetap dijelaskan di |
-| 188 | B2 | 2A [Asumsi dan batas] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | udukannya pada garis bilangan tidak dibahas di sini karena tuntas di: |
-| 189 | B2 | 2A [Keterkaitan] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | n sebuah bilangan pada garis bilangan beserta urutannya dijelaskan di |
-| 190 | B2 | 2B [Asumsi dan batas] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | uran laju perubahan rata-rata tidak dibahas di sini karena tuntas di: |
-| 191 | B2 | 2B [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | enjadi ukuran laju perubahan rata-rata antara dua titik dijelaskan di |
-| 192 | B2 | 2C [Asumsi dan batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | s beserta pemilihan satuannya tidak dibahas di sini karena tuntas di: |
-| 193 | B2 | 2C [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | ari besaran geometri dan fisis beserta pemilihan satuannya digarap di |
-| 194 | B2 | 2D [Asumsi dan batas] | `Buku 03 Bab 1` | 1 | TERVERIFIKASI | Pengertian limit sebagai pendekatan terukur | endasari penilaian ketelitian tidak dibahas di sini karena tuntas di: |
-| 195 | B2 | 2D [Keterkaitan] | `Buku 03 Bab 1` | 1 | TERVERIFIKASI | Pengertian limit sebagai pendekatan terukur | rukur beserta tabel nilai dua arah yang menggantikannya dijelaskan di |
-| 196 | B2 | 2E [Asumsi dan batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | ar sebuah skala tidak seragam tidak dibahas di sini karena tuntas di: |
-| 197 | B2 | 2E [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | lkan selisih yang tampak seragam pada sumbu semacam itu dijelaskan di |
-| 198 | B2 | 3A [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | a syarat penyebut dan akarnya tidak dibahas di sini karena tuntas di: |
-| 199 | B2 | 3A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | buah aturan aljabar beserta syarat penyebut dan akarnya dijelaskan di |
-| 200 | B2 | 3B [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | yang tidak tampak pada gambar tidak dibahas di sini karena tuntas di: |
-| 201 | B2 | 3B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | a yang dapat memperlihatkan nilai tidak tampak pada gambar digarap di |
-| 202 | B2 | 3C [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | pada interval secara aljabar tidak dibahas di sini karena tuntas di: |
-| 203 | B2 | 3C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | i interval beserta operasi pada interval secara aljabar dijelaskan di |
-| 204 | B2 | 3D [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | syarat penyebutnya tidak nol tidak dibahas di sini karena tuntas di: |
-| 205 | B2 | 3D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ah pecahan aljabar beserta syarat penyebutnya tidak nol dijelaskan di |
-| 206 | B2 | 3E [Asumsi dan batas] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ebuah bentuk akar terdefinisi tidak dibahas di sini karena tuntas di: |
-| 207 | B2 | 3E [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ntuk akar terdefinisi beserta rasionalisasi konjugatnya dijelaskan di |
-| 208 | B2 | 4A [Asumsi dan batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | sebagai grafik sebuah fungsi tidak dibahas di sini karena tuntas di: |
-| 209 | B2 | 4A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | omain dan range sebagai bahan yang diterjemahkan di sini diberikan di |
-| 210 | B2 | 4B [Asumsi dan batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | sebuah fungsi pada satu titik tidak dibahas di sini karena tuntas di: |
-| 211 | B2 | 4B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | rva polinomial di sekitar akarnya dan di ujung-ujungnya dijelaskan di |
-| 212 | B2 | 4C [Asumsi dan batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | ri kendala geometri dan fisis tidak dibahas di sini karena tuntas di: |
-| 213 | B2 | 4C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | kan arti nilai mutlak sebagai jarak pada garis bilangan dijelaskan di |
-| 214 | B2 | 4D [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | gai kasus yang paling bergantung pada pilihan penyajian dijelaskan di |
-| 215 | B2 | 4E [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | buat kedua rumus itu berulang tidak dibahas di sini karena tuntas di: |
-| 216 | B2 | 4E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | fungsi trigonometri dalam radian yang dipakai keduanya dijelaskan di |
-| 217 | B2 | Bab 1 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | Definisi formal pemetaan dan domain alami tuntas di |
-| 218 | B2 | Bab 1 [batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | n domain alami tuntas di Buku 01 Bab 11; uji garis vertikal tuntas di |
-| 219 | B2 | Bab 10 [batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | antian peubah pada sebuah persamaan beserta penyelesaiannya tuntas di |
-| 220 | B2 | Bab 11 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | Dekomposisi sebuah fungsi menjadi komposisi dua fungsi tuntas di |
-| 221 | B2 | Bab 12 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | Operasi aljabar komposisi beserta dekomposisinya tuntas di |
-| 222 | B2 | Bab 12 [batas] | `Buku 03 Bab 15` | 15 | TERVERIFIKASI | Bentuk berulang, bersarang, dan rekursif | u 01 Bab 13; pengulangan komposisi sebagai bentuk berulang digarap di |
-| 223 | B2 | Bab 13 [batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | Sifat aljabar nilai mutlak tuntas di |
-| 224 | B2 | Bab 13 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | ntas di Buku 01 Bab 2; penulisannya sebagai aturan sepotong tuntas di |
-| 225 | B2 | Bab 14 [batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | Nilai fungsi trigonometri dalam radian tuntas di |
-| 226 | B2 | Bab 14 [batas] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | m radian tuntas di Buku 01 Bab 15; identitas kerja kalkulus tuntas di |
-| 227 | B2 | Bab 15 [batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | Perilaku grafik berupa akar, multiplisitas, dan ujung kurva tuntas di |
-| 228 | B2 | Bab 16 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | erasi aljabar fungsi beserta dekomposisinya secara simbolik tuntas di |
-| 229 | B2 | Bab 17 [batas] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | eberadaan limit pada fungsi berosilasi beserta teorema apit tuntas di |
-| 230 | B2 | Bab 17 [batas] | `Buku 03 Bab 12` | 12 | TERVERIFIKASI | Perilaku tak hingga dua arah | pit tuntas di Buku 03 Bab 6; perilaku osilasi tanpa redaman tuntas di |
-| 231 | B2 | Bab 18 [batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | Titik lubang terhapuskan pada fungsi rasional tuntas di |
-| 232 | B2 | Bab 18 [batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | untas di Buku 01 Bab 21; penggolongan jenis diskontinuitas digarap di |
-| 233 | B2 | Bab 18 [batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | ab 21; penggolongan jenis diskontinuitas digarap di Buku 03 Bab 9 dan |
-| 234 | B2 | Bab 19 [batas] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | pa kemonotonan, kecekungan, dan asimtot sebagai alat sketsa tuntas di |
-| 235 | B2 | Bab 19 [batas] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ungan, dan asimtot sebagai alat sketsa tuntas di Buku 06 Bab 3 sampai |
-| 236 | B2 | Bab 2 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | Pengertian fungsi dan cara menghitung nilainya dari aturan tuntas di |
-| 237 | B2 | Bab 20 [batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | lat penyederhanaan tanpa syarat domain pada pecahan aljabar tuntas di |
-| 238 | B2 | Bab 20 [batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | pecahan aljabar tuntas di Buku 01 Bab 7; pada titik lubang tuntas di |
-| 239 | B2 | Bab 21 [batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | Fungsi model dari kendala geometri atau fisis tuntas di |
-| 240 | B2 | Bab 22 [batas] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | a disusun dari Bab 1 sampai Bab 21 buku ini dan dari alat baca grafik |
-| 241 | B2 | Bab 3 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | Domain alami dari aturan aljabar tuntas di |
-| 242 | B2 | Bab 3 [batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | an aljabar tuntas di Buku 01 Bab 11; domain pecahan aljabar tuntas di |
-| 243 | B2 | Bab 4 [batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | Penyusunan fungsi model dari kendala geometri atau fisis tuntas di |
-| 244 | B2 | Bab 5 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | Penulisan nilai mutlak sebagai fungsi sepotong tuntas di |
-| 245 | B2 | Bab 5 [batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | Buku 01 Bab 18; akibat kepotongan aturan pada kekontinuan digarap di |
-| 246 | B2 | Bab 6 [batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | Uji aljabar sifat genap dan ganjil beserta periodisitas tuntas di |
-| 247 | B2 | Bab 7 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | Operasi aljabar pada dua fungsi beserta domain irisannya tuntas di |
-| 248 | B2 | Bab 8 [batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | amaan dan pertidaksamaan yang mendasari penggantian masukan tuntas di |
-| 249 | B2 | Bab 9 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | fat perkalian bilangan real dan operasi aljabar pada fungsi tuntas di |
-| 250 | B2 | META [Batas cakupan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | as di tempat lain: definisi formal pemetaan dan uji garis vertikal di |
-| 251 | B2 | META [Batas cakupan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | definisi formal pemetaan dan uji garis vertikal di Buku 01 Bab 11 dan |
-| 252 | B2 | META [Batas cakupan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | 01 Bab 11 dan Buku 01 Bab 12; limit dan klasifikasi diskontinuitas di |
-| 253 | B2 | META [Batas cakupan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | 01 Bab 12; limit dan klasifikasi diskontinuitas di Buku 03 Bab 9 dan |
-| 254 | B2 | META [Batas cakupan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Bab 9 dan Buku 03 Bab 10; turunan serta kemiringan garis singgung di |
-| 255 | B2 | META [Batas cakupan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | Bab 1; kemonotonan, kecekungan, dan asimtot sebagai objek analisis di |
-| 256 | B2 | META [Batas cakupan] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ecekungan, dan asimtot sebagai objek analisis di Buku 06 Bab 3 sampai |
-| 257 | B2 | META [Posisi dalam seri] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | sial, Buku 02 dari 36. Menjadi jembatan antara penguasaan fungsi pada |
-| 258 | B2 | META [Posisi dalam seri] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Kluster 1: Fondasi dan Kalkulus Diferensial, |
-| 259 | B2 | META [Posisi dalam seri] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | batan antara penguasaan fungsi pada Buku 01 dan penelaahan limit pada |
-| 260 | B2 | META [Posisi dalam seri] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | imit pada Buku 03, sekaligus penyediaan keterampilan baca grafik bagi |
-| 261 | B2 | META [Posisi dalam seri] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | 03, sekaligus penyediaan keterampilan baca grafik bagi Buku 04 sampai |
-| 262 | B2 | META [Prasyarat] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | bab Buku 01, khususnya pemetaan fungsi beserta domain dan range pada |
-| 263 | B2 | META [Prasyarat] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | eserta domain dan range pada Buku 01 Bab 11, relasi bukan fungsi pada |
-| 264 | B2 | META [Prasyarat] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | relasi bukan fungsi pada Buku 01 Bab 12, operasi aljabar fungsi pada |
-| 265 | B2 | META [Prasyarat] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ljabar fungsi pada Buku 01 Bab 13, simetri genap ganjil periodik pada |
-| 266 | B2 | META [Prasyarat] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | i genap ganjil periodik pada Buku 01 Bab 14, dan fungsi sepotong pada |
-| 267 | B2 | META [Prasyarat] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Seluruh bab |
-| 268 | B3 | 10A [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | yang menjadi contoh utamanya tidak dibahas di sini karena tuntas di: |
-| 269 | B3 | 10A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ngkan penafsiran selisih dua nilai sebagai sebuah jarak dijelaskan di |
-| 270 | B3 | 10B [Asumsi dan batas] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | tu dari sebuah pertidaksamaan tidak dibahas di sini karena tuntas di: |
-| 271 | B3 | 10B [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | edangkan notasi kurung kurawal untuk aturan per wilayah dijelaskan di |
-| 272 | B3 | 10C [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | i dua titik pada sebuah garis tidak dibahas di sini karena tuntas di: |
-| 273 | B3 | 10C [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | ini, sedangkan ketiadaan turunan di sebuah titik sudut dijelaskan di |
-| 274 | B3 | 10D [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | yang membuat polanya berulang tidak dibahas di sini karena tuntas di: |
-| 275 | B3 | 10D [Keterkaitan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | ah fungsi selalu naik sehingga tiap loncatannya positif dijelaskan di |
-| 276 | B3 | 10E [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
-| 277 | B3 | 10E [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ni, sedangkan sifat fungsi signum sebagai fungsi ganjil dijelaskan di |
-| 278 | B3 | 11A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | saja, dan landasan sifat itu tidak dibahas di sini karena tuntas di: |
-| 279 | B3 | 11A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | dan hasil bagi atas dua fungsi beserta domain irisannya dijelaskan di |
-| 280 | B3 | 11B [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | sudah dikuasai, dan keduanya tidak dibahas di sini karena tuntas di: |
-| 281 | B3 | 11B [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | teorema faktor sebagai alat menemukan faktor pembilang dijelaskan di |
-| 282 | B3 | 11C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
-| 283 | B3 | 11C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | syarat fungsi luar pada aturan rantai turunan komposisi dijelaskan di |
-| 284 | B3 | 11D [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sudah tersedia, dan keduanya tidak dibahas di sini karena tuntas di: |
-| 285 | B3 | 11D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | penataan pecahan bersusun menjadi satu pecahan tunggal dijelaskan di |
-| 286 | B3 | 11E [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
-| 287 | B3 | 11E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | kan grafik dan notasi fungsi lantai beserta fungsi atap dijelaskan di |
-| 288 | B3 | 12A [Asumsi dan batas] | `Buku 06 Bab 6` | 6 | TERVERIFIKASI | (tidak ada strukturnya di repo) | atas bukan milik buku ini dan tidak dibahas di sini karena tuntas di: |
-| 289 | B3 | 12A [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | n penyebut bernilai nol dan pengecualiannya dari domain dijelaskan di |
-| 290 | B3 | 12B [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
-| 291 | B3 | 12B [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ran selisih dua nilai sebagai jarak pada garis bilangan dijelaskan di |
-| 292 | B3 | 12C [Asumsi dan batas] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ini bukan milik buku ini dan tidak dibahas di sini karena tuntas di: |
-| 293 | B3 | 12C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | aan perilaku ujung kurva dari suku berderajat tertinggi dijelaskan di |
-| 294 | B3 | 12D [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | ahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: |
-| 295 | B3 | 12D [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | an kuadrat dan pola selisih kuadrat untuk merasionalkan dijelaskan di |
-| 296 | B3 | 12E [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | gai bahan baca, dan sifat itu tidak dibahas di sini karena tuntas di: |
-| 297 | B3 | 12E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | ukuran radian dan nilai eksak sudut istimewa pada sinus dijelaskan di |
-| 298 | B3 | 13A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | begitu saja, dan landasan itu tidak dibahas di sini karena tuntas di: |
-| 299 | B3 | 13A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | sih, dan hasil kali dua fungsi beserta domain irisannya dijelaskan di |
-| 300 | B3 | 13B [Asumsi dan batas] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | atakan selangnya, dan caranya tidak dibahas di sini karena tuntas di: |
-| 301 | B3 | 13B [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | nilai nol dan penentuan domain keabsahan sebuah pecahan dijelaskan di |
-| 302 | B3 | 13C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
-| 303 | B3 | 13C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | syarat itu pada aturan rantai turunan sebuah komposisi dijelaskan di |
-| 304 | B3 | 13D [Asumsi dan batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | diterima dari sumbernya, dan tidak dibahas di sini karena tuntas di: |
-| 305 | B3 | 13D [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | alami sebuah fungsi dari penyebut, akar, dan logaritma dijelaskan di |
-| 306 | B3 | 13E [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: |
-| 307 | B3 | 13E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | ekutu dan titik lubang terhapuskan pada fungsi rasional dijelaskan di |
-| 308 | B3 | 14A [Asumsi dan batas] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | tanda selisih memakai turunan tidak dibahas di sini karena tuntas di: |
-| 309 | B3 | 14A [Keterkaitan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | gkan penafsiran arah perubahan nilai dari sebuah grafik dikerjakan di |
-| 310 | B3 | 14B [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | fat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: |
-| 311 | B3 | 14B [Keterkaitan] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | a batas atas terkecil bagi himpunan nilai yang terbatas dijelaskan di |
-| 312 | B3 | 14C [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: |
-| 313 | B3 | 14C [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | il bagi yang menjadi sumber contoh tak terbatas di sini disediakan di |
-| 314 | B3 | 14D [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | at dua sebuah bilangan real yang dipakai contoh pertama dijelaskan di |
-| 315 | B3 | 14E [Asumsi dan batas] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | ebagai sebuah fungsi sepotong tidak dibahas di sini karena tuntas di: |
-| 316 | B3 | 14E [Keterkaitan] | `Buku 02 Bab 6` | 6 | TERVERIFIKASI | Simetri grafik dan pembacaan bentuk tangga | ngkan pembacaan bentuk tangga pada grafik fungsi lantai dikerjakan di |
-| 317 | B3 | 15A [Asumsi dan batas] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | komposisi fungsi yang diulang tidak dibahas di sini karena tuntas di: |
-| 318 | B3 | 15A [Keterkaitan] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | enulisan bentuk berulang sebagai komposisi yang diulang dijelaskan di |
-| 319 | B3 | 15B [Asumsi dan batas] | `Buku 35 Bab 4` | 4 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | i sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: |
-| 320 | B3 | 15B [Keterkaitan] | `Buku 35 Bab 4` | 4 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | etunggalan titik tetap bagi sebuah aturan yang mengerut dibuktikan di |
-| 321 | B3 | 15C [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | elang bersarang yang mengecil tidak dibahas di sini karena tuntas di: |
-| 322 | B3 | 15C [Keterkaitan] | `Buku 26 Bab 10` | 10 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ngkan pengertian baris nilai yang menuju satu bilangan dituntaskan di |
-| 323 | B3 | 15D [Asumsi dan batas] | `Buku 26 Bab 10` | 10 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | rgenan sebuah relasi berulang tidak dibahas di sini karena tuntas di: |
-| 324 | B3 | 15D [Keterkaitan] | `Buku 26 Bab 10` | 10 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ngkan syarat umum kekonvergenan sebuah relasi berulang dituntaskan di |
-| 325 | B3 | 15E [Asumsi dan batas] | `Buku 35 Bab 4` | 4 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | i sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: |
-| 326 | B3 | 15E [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | i akar dan pangkat yang dipakai untuk menyaring akarnya disediakan di |
-| 327 | B3 | 16A [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: |
-| 328 | B3 | 16A [Keterkaitan] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ngertian batas atas terkecil bagi sebuah himpunan nilai dijelaskan di |
-| 329 | B3 | 16B [Asumsi dan batas] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ngan real, dan pembuktian itu tidak dibahas di sini karena tuntas di: |
-| 330 | B3 | 16B [Keterkaitan] | `Buku 06 Bab 6` | 6 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ncarian nilai ekstrem sebuah fungsi dengan alat turunan dikerjakan di |
-| 331 | B3 | 16C [Asumsi dan batas] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ktinya dari sifat kelengkapan tidak dibahas di sini karena tuntas di: |
-| 332 | B3 | 16C [Keterkaitan] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | taan bahwa selang tertutup menjamin kekontinuan seragam dibuktikan di |
-| 333 | B3 | 16D [Asumsi dan batas] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | san yang paling sering muncul tidak dibahas di sini karena tuntas di: |
-| 334 | B3 | 16D [Keterkaitan] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | dangkan fungsi sepotong sebagai sumber keterputusan itu dijelaskan di |
-| 335 | B3 | 16E [Keterkaitan] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | acaan grafik sebuah fungsi yang meledak di ujung selang dikerjakan di |
-| 336 | B3 | 17A [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | bacaan grafik osilasi yang menjadi salah satu cabangnya dikerjakan di |
-| 337 | B3 | 17B [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | edangkan penyajian klaim semacam itu pada sebuah grafik dikerjakan di |
-| 338 | B3 | 17C [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | ik fungsi yang sama sebagai pelengkap telaah numeriknya dikerjakan di |
-| 339 | B3 | 17D [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | penolakan sebuah klaim dengan membaca grafik osilasinya dikerjakan di |
-| 340 | B3 | 17E [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | grafik sebuah fungsi yang berosilasi rapat seperti ini dikerjakan di |
-| 341 | B3 | 1A [Asumsi dan batas] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | inggung sebagai objek turunan tidak dibahas di sini karena tuntas di: |
-| 342 | B3 | 1A [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | kan penyusunan hasil bagi beda hingga untuk fungsi umum dikerjakan di |
-| 343 | B3 | 1B [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | alami dari penyebut dan akar tidak dibahas di sini karena tuntas di: |
-| 344 | B3 | 1B [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | ya, sedangkan perbedaan notasi f(a) dari peubah bebas x dijelaskan di |
-| 345 | B3 | 1C [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | ketsa kurva memakai nilai uji tidak dibahas di sini karena tuntas di: |
-| 346 | B3 | 1C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | r, sedangkan lukisan kurva dari akar dan perilaku ujungnya dibahas di |
-| 347 | B3 | 1D [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | yebut nol tanpa faktor sekutu tidak dibahas di sini karena tuntas di: |
-| 348 | B3 | 1D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ngkan penentuan domain keabsahan sebuah pecahan aljabar dijelaskan di |
-| 349 | B3 | 1E [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | tur berbeda pada tiap wilayah tidak dibahas di sini karena tuntas di: |
-| 350 | B3 | 1E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | evaluasi tepat di titik percabangan sebuah fungsi sepotong dibahas di |
-| 351 | B3 | 2A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | dan konstruksi bilangan real tidak dibahas di sini karena tuntas di: |
-| 352 | B3 | 2A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | sir /x − a/ sebagai jarak dua titik pada garis bilangan dijelaskan di |
-| 353 | B3 | 2B [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | / > c beserta penyelesaiannya tidak dibahas di sini karena tuntas di: |
-| 354 | B3 | 2B [Keterkaitan] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | ngkan konversi sebuah pertidaksamaan ke notasi interval dikerjakan di |
-| 355 | B3 | 2C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | yederhanaan /2x − 2/ menjadi 2/x − 1/ memakai sifat nilai mutlak dari |
-| 356 | B3 | 2D [Asumsi dan batas] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | n supremum dan barisan Cauchy tidak dibahas di sini karena tuntas di: |
-| 357 | B3 | 2D [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | gi beda hingga sebagai objek yang kelak dibuktikan limitnya muncul di |
-| 358 | B3 | 2E [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | kontinu di titik percabangan tidak dibahas di sini karena tuntas di: |
-| 359 | B3 | 2E [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | identitas /x² − 4/ = /x + 2//x − 2/ yang dipakai di sini berasal dari |
-| 360 | B3 | 3A [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | yelesaian bentuk /ax + b/ < c tidak dibahas di sini karena tuntas di: |
-| 361 | B3 | 3A [Keterkaitan] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | isis tanda untuk menentukan wilayah positif dan negatif dikerjakan di |
-| 362 | B3 | 3B [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | , sedangkan lukisan grafiknya tidak dibahas di sini karena tuntas di: |
-| 363 | B3 | 3B [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | ra membaca syarat wilayah pada sebuah fungsi bertingkat dijelaskan di |
-| 364 | B3 | 3C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | laahan perilaku ujung kurva dari suku berderajat tertinggi dibahas di |
-| 365 | B3 | 3D [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | an domain alami dari penyebut tidak dibahas di sini karena tuntas di: |
-| 366 | B3 | 3D [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | pasangan domain dan range dari ln x sebagai invers exp dijelaskan di |
-| 367 | B3 | 3E [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | membaca notasi kurung kurawal tidak dibahas di sini karena tuntas di: |
-| 368 | B3 | 3E [Keterkaitan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | edangkan syarat keabsahan pemisahan cabang sebuah kurva dijelaskan di |
-| 369 | B3 | 4A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | logis definisi epsilon-delta tidak dibahas di sini karena tuntas di: |
-| 370 | B3 | 4A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | sir pertidaksamaan segitiga sebagai alat penaksir jarak dijelaskan di |
-| 371 | B3 | 4B [Asumsi dan batas] | `Buku 29` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | n perambatan galat pembulatan tidak dibahas di sini karena tuntas di: |
-| 372 | B3 | 4B [Keterkaitan] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | penentuan wilayah tempat sebuah faktor bernilai positif dikerjakan di |
-| 373 | B3 | 4C [Asumsi dan batas] | `Buku 15` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | lewat pendekatan berupa kurva tidak dibahas di sini karena tuntas di: |
-| 374 | B3 | 4C [Kedalaman] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | untuk menolak limit tidak dibuktikan di buku ini karena menjadi milik |
-| 375 | B3 | 4C [Kedalaman] | `Buku 35` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | limit tidak dibuktikan di buku ini karena menjadi milik Buku 26 serta |
-| 376 | B3 | 4C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | sisinya, sedangkan ukuran radian dan hubungan 2π = 360° dijelaskan di |
-| 377 | B3 | 4D [Asumsi dan batas] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | elalui derajat dan uji formal tidak dibahas di sini karena tuntas di: |
-| 378 | B3 | 4D [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | atan, sedangkan fungsi aˣ dengan syarat a > 0 dan a ≠ 1 dijelaskan di |
-| 379 | B3 | 4E [Asumsi dan batas] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | rima, sedangkan pembuktiannya tidak dibahas di sini karena tuntas di: |
-| 380 | B3 | 4E [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | n uji aljabar fungsi ganjil yang memenuhi f(−x) = −f(x) dijelaskan di |
-| 381 | B3 | 5A [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | ubang sebagai objek geometris tidak dibahas di sini karena tuntas di: |
-| 382 | B3 | 5A [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | an pembatalan faktor sekutu pada sebuah pecahan aljabar dikerjakan di |
-| 383 | B3 | 5B [Asumsi dan batas] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | akar beserta syarat basisnya tidak dibahas di sini karena tuntas di: |
-| 384 | B3 | 5B [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ngkan pola sekawan kuadrat untuk merasionalkan penyebut dijelaskan di |
-| 385 | B3 | 5C [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sih dan jumlah pangkat tinggi tidak dibahas di sini karena tuntas di: |
-| 386 | B3 | 5C [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ngkan sekawan akar pangkat tiga dan pola jumlah pangkat dijelaskan di |
-| 387 | B3 | 5D [Keterkaitan] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | makai bentuk penurunan pangkat untuk kuadrat sinus yang dijelaskan di |
-| 388 | B3 | 5E [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | yebut nol tanpa faktor sekutu tidak dibahas di sini karena tuntas di: |
-| 389 | B3 | 5E [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | keharusan menuliskan syarat domain saat menyederhanakan dijelaskan di |
-| 390 | B3 | 6A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | a apit dari sifat kelengkapan tidak dibahas di sini karena tuntas di: |
-| 391 | B3 | 6A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | kan pertidaksamaan segitiga sebagai alat penaksir jarak dijelaskan di |
-| 392 | B3 | 6B [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | efisien, dan derajat polinomial sebagai sumber penjepit dijelaskan di |
-| 393 | B3 | 6C [Asumsi dan batas] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | lus yang dipakai sebagai alat tidak dibahas di sini karena tuntas di: |
-| 394 | B3 | 6C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | edangkan panjang busur s = rθ dan luas juring lingkaran dijelaskan di |
-| 395 | B3 | 6D [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | menyederhanakan lukisan kurva tidak dibahas di sini karena tuntas di: |
-| 396 | B3 | 6D [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | i aljabar fungsi ganjil yang menjelaskan pembalikan itu dikerjakan di |
-| 397 | B3 | 6E [Asumsi dan batas] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | ng membuat limitnya tidak ada tidak dibahas di sini karena tuntas di: |
-| 398 | B3 | 6E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | gkan lingkaran satuan sebagai sumber keterbatasan sinus dijelaskan di |
-| 399 | B3 | 7A [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | nometri dari lingkaran satuan tidak dibahas di sini karena tuntas di: |
-| 400 | B3 | 7A [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | genap dan ganjil yang memperluas limitnya ke arah kiri dijelaskan di |
-| 401 | B3 | 7B [Asumsi dan batas] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | dari identitas sudut rangkap tidak dibahas di sini karena tuntas di: |
-| 402 | B3 | 7B [Keterkaitan] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | angkan identitas kerja kalkulus yang memuat sudut paruh dijelaskan di |
-| 403 | B3 | 7C [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | lami sebuah hasil bagi fungsi tidak dibahas di sini karena tuntas di: |
-| 404 | B3 | 7C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | i fungsi trigonometri yang dibaca dari lingkaran satuan dijelaskan di |
-| 405 | B3 | 7D [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | ungsi menjadi komposisi dua fungsi yang lebih sederhana dijelaskan di |
-| 406 | B3 | 7E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | skan pada fungsi rasional sebagai pembanding aljabarnya dijelaskan di |
-| 407 | B3 | 8A [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | fat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: |
-| 408 | B3 | 8A [Keterkaitan] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | sifat kelengkapan yang menjamin kebenaran teorema ini dituntaskan di |
-| 409 | B3 | 8B [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | n sebelum tabel tanda disusun tidak dibahas di sini karena tuntas di: |
-| 410 | B3 | 8B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | r beserta multiplisitasnya dari bentuk kurva polinomial dijelaskan di |
-| 411 | B3 | 8C [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sangan akar kompleks konjugat tidak dibahas di sini karena tuntas di: |
-| 412 | B3 | 8C [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | gkan pengertian derajat, suku, dan koefisien polinomial dijelaskan di |
-| 413 | B3 | 8D [Asumsi dan batas] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | menjadi landasan teorema ini tidak dibahas di sini karena tuntas di: |
-| 414 | B3 | 8D [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | asi kurung kurawal untuk fungsi yang aturannya berganti dijelaskan di |
-| 415 | B3 | 8E [Asumsi dan batas] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | uk menemukan akar semacam itu tidak dibahas di sini karena tuntas di: |
-| 416 | B3 | 8E [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | edangkan arti multiplisitas genap terhadap bentuk kurva dijelaskan di |
-| 417 | B3 | 9A [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ungsi semacam itu terdefinisi tidak dibahas di sini karena tuntas di: |
-| 418 | B3 | 9A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | an domain alami sebuah fungsi dari penyebut dan akarnya dijelaskan di |
-| 419 | B3 | 9B [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | k menemukan faktor sekutu itu tidak dibahas di sini karena tuntas di: |
-| 420 | B3 | 9B [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | n titik lubang terhapuskan pada fungsi rasional dibahas tersendiri di |
-| 421 | B3 | 9C [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
-| 422 | B3 | 9C [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | evaluasi fungsi sepotong tepat di titik percabangannya dijelaskan di |
-| 423 | B3 | 9D [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | , dan cara membaca notasi itu tidak dibahas di sini karena tuntas di: |
-| 424 | B3 | 9D [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | antara lubang dan penyebut yang nol tanpa faktor sekutu dijelaskan di |
-| 425 | B3 | 9E [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | dan teknik penyederhanaannya tidak dibahas di sini karena tuntas di: |
-| 426 | B3 | 9E [Keterkaitan] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kan kerapatan bilangan rasional di antara bilangan real dijelaskan di |
-| 427 | B3 | Bab 1 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | efinisikan pada Bab 2 buku ini, dan domain alami bentuk aljabar milik |
-| 428 | B3 | Bab 10 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | erta grafik fungsi lantai dan aturan diterima sebagai bahan baca dari |
-| 429 | B3 | Bab 12 [batas] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | Penamaan asimtot dituntaskan di |
-| 430 | B3 | Bab 14 [batas] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Teori kekonvergenan barisan dan seluruh uji deret dituntaskan di |
-| 431 | B3 | Bab 14 [batas] | `Buku 27` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ekonvergenan barisan dan seluruh uji deret dituntaskan di Buku 26 dan |
-| 432 | B3 | Bab 15 [batas] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Bukti umum kekonvergenan relasi berulang milik |
-| 433 | B3 | Bab 16 [batas] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | Pembuktian kedua teorema tidak diulang di sini dan tuntas di: |
-| 434 | B3 | Bab 17 [batas] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | a disusun dari Bab 1 sampai Bab 16 buku ini, dengan rujukan keluar ke |
-| 435 | B3 | Bab 2 [batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ilangan real dan sifat kelengkapannya tidak diulang karena tuntas di: |
-| 436 | B3 | Bab 3 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | kurva didefinisikan pada Bab 9 buku ini, dan fungsi bertingkat milik |
-| 437 | B3 | Bab 4 [batas] | `Buku 15` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Fungsi dua peubah dan perambatan galat pembulatan tuntas di: |
-| 438 | B3 | Bab 4 [batas] | `Buku 29` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | gsi dua peubah dan perambatan galat pembulatan tuntas di: Buku 15 dan |
-| 439 | B3 | Bab 5 [batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | bar pembatalan faktor serta pola selisih dan jumlah pangkat tuntas di |
-| 440 | B3 | Bab 5 [batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | tor serta pola selisih dan jumlah pangkat tuntas di Buku 01 Bab 7 dan |
-| 441 | B3 | Bab 5 [batas] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Aturan turunan sebagai alat hitung tuntas di: |
-| 442 | B3 | Bab 6 [batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | idak dibuktikan dari kelengkapan di sini dan pembuktiannya tuntas di: |
-| 443 | B3 | Bab 7 [batas] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | trigonometri tidak diturunkan di sini karena penurunannya tuntas di: |
-| 444 | B3 | Bab 8 [batas] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | an pada Bab 9 buku ini, dan kepastian selang bersarang dituntaskan di |
-| 445 | B3 | META [Batas cakupan] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | ab 1 sampai Bab 3; penurunan identitas trigonometri kerja kalkulus di |
-| 446 | B3 | META [Batas cakupan] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Bab 15 sampai Bab 16; serta pembacaan grafik dan tafsir visualnya di |
-| 447 | B3 | META [Batas cakupan] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ena tuntas di tempat lain: turunan dan seluruh aturan diferensiasi di |
-| 448 | B3 | META [Batas cakupan] | `Buku 05` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i Buku 04 dan Buku 07; penerapan turunan pada ekstrem dan optimasi di |
-| 449 | B3 | META [Batas cakupan] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | asi di Buku 05; penentuan asimtot sebagai objek penggambaran kurva di |
-| 450 | B3 | META [Batas cakupan] | `Buku 07` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i tempat lain: turunan dan seluruh aturan diferensiasi di Buku 04 dan |
-| 451 | B3 | META [Batas cakupan] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Bab 6 sampai Bab 8; aproksimasi linear dan teorema nilai rata-rata di |
-| 452 | B3 | META [Batas cakupan] | `Buku 09` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ma nilai rata-rata di Buku 08; integral dan teorema dasar kalkulus di |
-| 453 | B3 | META [Batas cakupan] | `Buku 10` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | a-rata di Buku 08; integral dan teorema dasar kalkulus di Buku 09 dan |
-| 454 | B3 | META [Batas cakupan] | `Buku 15` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | di Buku 09 dan Buku 10; limit serta kekontinuan fungsi dua peubah di |
-| 455 | B3 | META [Batas cakupan] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i dua peubah di Buku 15; teori kekonvergenan barisan dan uji deret di |
-| 456 | B3 | META [Batas cakupan] | `Buku 27` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | di Buku 15; teori kekonvergenan barisan dan uji deret di Buku 26 dan |
-| 457 | B3 | META [Batas cakupan] | `Buku 28` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | n uji deret di Buku 26 dan Buku 27; deret pangkat dan deret Taylor di |
-| 458 | B3 | META [Batas cakupan] | `Buku 29` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | t dan deret Taylor di Buku 28; perambatan galat dan metode numerik di |
-| 459 | B3 | META [Batas cakupan] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | aksioma lapangan, konstruksi bilangan real, dan sifat kelengkapan di |
-| 460 | B3 | META [Posisi dalam seri] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Kluster 1: Fondasi dan Kalkulus Diferensial, |
-| 461 | B3 | META [Posisi dalam seri] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | nsial, Buku 03 dari 36. Menjadi pintu masuk kalkulus diferensial bagi |
-| 462 | B3 | META [Posisi dalam seri] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | dari 36. Menjadi pintu masuk kalkulus diferensial bagi Buku 04 sampai |
-| 463 | B3 | META [Prasyarat] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Seluruh bab |
-| 464 | B3 | META [Prasyarat] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | eda hingga; ditambah kemampuan membaca grafik fungsi yang dibangun di |
+| 178 | B2 | 10A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | an masukan sebagai penggantian peubah pada sebuah aturan diberikan di |
+| 179 | B2 | 10B [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | k antar-puncak sebuah gelombang sebagai lebar yang terukur digarap di |
+| 180 | B2 | 10C [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | sedangkan bentuk kurva akar yang menjadi contoh pertama diberikan di |
+| 181 | B2 | 10D [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | ar pembacaan sebuah gelombang tidak dibahas di sini karena tuntas di: |
+| 182 | B2 | 10D [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | alian keluaran sebagai operasi yang dibandingkan di sini diberikan di |
+| 183 | B2 | 10E [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | askan mengapa parabola tidak berubah oleh faktor negatif diberikan di |
+| 184 | B2 | 11A [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | beserta titik baliknya yang menjadi fungsi dasar contoh diberikan di |
+| 185 | B2 | 11B [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | aljabar pada dua fungsi yang menjadi dasar hitungan ini diberikan di |
+| 186 | B2 | 11C [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | lik sebuah parabola sebagai titik kunci yang dipindahkan diberikan di |
+| 187 | B2 | 11D [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | di sekitar akarnya yang menjadi bahan bacaan titik kunci diberikan di |
+| 188 | B2 | 11E [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | ua fungsi yang menjadi dasar hitung pasangan sekoordinat diberikan di |
+| 189 | B2 | 12A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | si aljabar fungsi beserta dekomposisinya secara simbolik diberikan di |
+| 190 | B2 | 12B [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | dari syarat akar dan penyebut tidak dibahas di sini karena tuntas di: |
+| 191 | B2 | 12B [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | k, sedangkan pengertian domain dan range sebuah pemetaan diberikan di |
+| 192 | B2 | 12C [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | n range sebuah pemetaan yang menjadi dasar pembacaan ini diberikan di |
+| 193 | B2 | 12D [Asumsi dan batas] | `Buku 03 Bab 15` | 15 | TERVERIFIKASI | Bentuk berulang, bersarang, dan rekursif | genan sebuah barisan berulang tidak dibahas di sini karena tuntas di: |
+| 194 | B2 | 12D [Keterkaitan] | `Buku 03 Bab 15` | 15 | TERVERIFIKASI | Bentuk berulang, bersarang, dan rekursif | an bentuk berulang dan cara menemukan nilainya dari grafik digarap di |
+| 195 | B2 | 12E [Asumsi dan batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | ibalik beserta cabang akarnya tidak dibahas di sini karena tuntas di: |
+| 196 | B2 | 12E [Keterkaitan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | asi yang gagal menjadi fungsi beserta uji garis tegaknya diberikan di |
+| 197 | B2 | 13A [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | aitan dengan pembalikan tanda tidak dibahas di sini karena tuntas di: |
+| 198 | B2 | 13A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | lian keluaran sebagai operasi aljabar pada sebuah fungsi diberikan di |
+| 199 | B2 | 13B [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | berubah oleh pencerminan ini tidak dibahas di sini karena tuntas di: |
+| 200 | B2 | 13B [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | ah fungsi akar yang berasal dari syarat di dalam akarnya diberikan di |
+| 201 | B2 | 13C [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | g beserta evaluasi aljabarnya tidak dibahas di sini karena tuntas di: |
+| 202 | B2 | 13C [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | ilai mutlak beserta penulisannya sebagai aturan sepotong diberikan di |
+| 203 | B2 | 13D [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | aris bilangan yang menjelaskan ketergantungan pada jarak diberikan di |
+| 204 | B2 | 13E [Asumsi dan batas] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | daan turunan pada titik sudut tidak dibahas di sini karena tuntas di: |
+| 205 | B2 | 13E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | lak sebagai aturan sepotong yang menjelaskan dua ruasnya diberikan di |
+| 206 | B2 | 14A [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | eserta satuannya dalam radian tidak dibahas di sini karena tuntas di: |
+| 207 | B2 | 14A [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | n gelombang sinus beserta nilai terbesar dan terkecilnya diberikan di |
+| 208 | B2 | 14B [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | n sifat periodik sebuah fungsi sebagai pengulangan nilai diberikan di |
+| 209 | B2 | 14C [Asumsi dan batas] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | pat mengubah bentuk gelombang tidak dibahas di sini karena tuntas di: |
+| 210 | B2 | 14C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | igonometri dalam radian yang menjadi satuan fase di sini diberikan di |
+| 211 | B2 | 14D [Keterkaitan] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | onometri yang dapat mengubah tampang gelombang yang sama diberikan di |
+| 212 | B2 | 14E [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | keluaran sebuah model berkala tidak dibahas di sini karena tuntas di: |
+| 213 | B2 | 14E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | ng sinus beserta garis tengahnya sebagai nilai rata-rata diberikan di |
+| 214 | B2 | 15A [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | beserta multiplisitas akarnya tidak dibahas di sini karena tuntas di: |
+| 215 | B2 | 15A [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | awanan, sedangkan bentuk parabola beserta titik baliknya diberikan di |
+| 216 | B2 | 15B [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | lik sebuah parabola beserta cara menemukannya dari rumus diberikan di |
+| 217 | B2 | 15C [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | n bentuk umum parabola dalam kedudukan titik terendahnya diberikan di |
+| 218 | B2 | 15D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | galat penyederhanaan yang mengubah bentuk sebuah grafik diberikan di |
+| 219 | B2 | 15E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | turan sepotong yang dapat meniru gambar pada satu selang diberikan di |
+| 220 | B2 | 16A [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | ekomposisinya secara simbolik tidak dibahas di sini karena tuntas di: |
+| 221 | B2 | 16A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | operasi aljabar pada dua fungsi beserta domain irisannya diberikan di |
+| 222 | B2 | 16B [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | mbolik beserta pemfaktorannya tidak dibahas di sini karena tuntas di: |
+| 223 | B2 | 16B [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | angkan pemfaktoran sebuah bentuk kuadrat beserta akarnya diberikan di |
+| 224 | B2 | 16C [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | gkan pengertian domain sebuah pemetaan beserta notasinya diberikan di |
+| 225 | B2 | 16D [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bar pada dua fungsi yang menjadi dasar hitungan titiknya diberikan di |
+| 226 | B2 | 16E [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | angkan pemfaktoran sebuah bentuk kuadrat beserta akarnya diberikan di |
+| 227 | B2 | 17A [Asumsi dan batas] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | sebuah fungsi yang berosilasi tidak dibahas di sini karena tuntas di: |
+| 228 | B2 | 17A [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | n gelombang sinus beserta nilai terbesar dan terkecilnya diberikan di |
+| 229 | B2 | 17B [Asumsi dan batas] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | sebuah osilasi yang terkurung tidak dibahas di sini karena tuntas di: |
+| 230 | B2 | 17B [Keterkaitan] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | ngkan teorema apit yang mengatasi osilasi yang terkurung diberikan di |
+| 231 | B2 | 17C [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | buah fungsi sebagai pengulangan nilai dengan jarak tetap diberikan di |
+| 232 | B2 | 17D [Asumsi dan batas] | `Buku 03 Bab 12` | 12 | TERVERIFIKASI | Perilaku tak hingga dua arah | i beserta cara membuktikannya tidak dibahas di sini karena tuntas di: |
+| 233 | B2 | 17D [Keterkaitan] | `Buku 03 Bab 12` | 12 | TERVERIFIKASI | Perilaku tak hingga dua arah | a, sedangkan perilaku tak hingga dan osilasi tanpa redaman digarap di |
+| 234 | B2 | 17E [Asumsi dan batas] | `Buku 03 Bab 12` | 12 | TERVERIFIKASI | Perilaku tak hingga dua arah | cam itu tidak mempunyai limit tidak dibahas di sini karena tuntas di: |
+| 235 | B2 | 17E [Keterkaitan] | `Buku 03 Bab 12` | 12 | TERVERIFIKASI | Perilaku tak hingga dua arah | edangkan bentuk penolakan limit bagi osilasi tanpa redaman digarap di |
+| 236 | B2 | 18A [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | onal beserta faktor sekutunya tidak dibahas di sini karena tuntas di: |
+| 237 | B2 | 18A [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | dan titik lubang terhapuskan yang menjadi sumber contoh diberikan di |
+| 238 | B2 | 18B [Asumsi dan batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | dari nilai dan pendekatannya tidak dibahas di sini karena tuntas di: |
+| 239 | B2 | 18B [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | ntinuan satu titik dari nilai dan ketinggian pendekatannya digarap di |
+| 240 | B2 | 18C [Asumsi dan batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | gai satu jenis diskontinuitas tidak dibahas di sini karena tuntas di: |
+| 241 | B2 | 18C [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | angkan klasifikasi diskontinuitas loncat beserta syaratnya digarap di |
+| 242 | B2 | 18D [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | ada fungsi rasional yang menjadi sumber salah satu cacat diberikan di |
+| 243 | B2 | 18E [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | kedua cacat ini sebagai jenis diskontinuitas yang berbeda digarap di |
+| 244 | B2 | 19A [Asumsi dan batas] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | ecekungan sebagai alat sketsa tidak dibahas di sini karena tuntas di: |
+| 245 | B2 | 19A [Asumsi dan batas] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | t sketsa tidak dibahas di sini karena tuntas di: Buku 06 Bab 3 sampai |
+| 246 | B2 | 19A [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | an, sedangkan bentuk nilai mutlak beserta titik sudutnya diberikan di |
+| 247 | B2 | 19B [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | an keluaran sebagai operasi aljabar yang mendasari skala diberikan di |
+| 248 | B2 | 19C [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | turan sepotong yang memberi dua ruas dari titik sudutnya diberikan di |
+| 249 | B2 | 19D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | g mengubah bentuk sebuah grafik beserta syarat domainnya diberikan di |
+| 250 | B2 | 19E [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | skan beserta faktor sekutunya tidak dibahas di sini karena tuntas di: |
+| 251 | B2 | 19E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | sekutu dan titik lubang terhapuskan pada fungsi rasional diberikan di |
+| 252 | B2 | 1A [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | ungsi sebagai sebuah pemetaan tidak dibahas di sini karena tuntas di: |
+| 253 | B2 | 1A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | n beserta notasi fungsi yang menjadi sumber pasangannya dijelaskan di |
+| 254 | B2 | 1B [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | a kedudukan titik pada bidang tidak dibahas di sini karena tuntas di: |
+| 255 | B2 | 1B [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | ada bidang koordinat beserta pengertian jarak dua titik disediakan di |
+| 256 | B2 | 1C [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | ku ujung kurva secara aljabar tidak dibahas di sini karena tuntas di: |
+| 257 | B2 | 1C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | rilaku akar, multiplisitas, dan ujung kurva secara aljabar digarap di |
+| 258 | B2 | 1D [Asumsi dan batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | serta seluruh pengecualiannya tidak dibahas di sini karena tuntas di: |
+| 259 | B2 | 1D [Keterkaitan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | elasi yang bukan fungsi beserta seluruh pengecualiannya dijelaskan di |
+| 260 | B2 | 1E [Asumsi dan batas] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | atau sebagai kurva parametrik tidak dibahas di sini karena tuntas di: |
+| 261 | B2 | 1E [Keterkaitan] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | metrik beserta parameter yang membebaskan masukan tetap dijelaskan di |
+| 262 | B2 | 20A [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | baliknya yang menjadi fungsi dasar paling sering diramal diberikan di |
+| 263 | B2 | 20B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | i sekitar akarnya yang menjadi patokan perkiraan besaran diberikan di |
+| 264 | B2 | 20C [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | lubang sebuah fungsi rasional tidak dibahas di sini karena tuntas di: |
+| 265 | B2 | 20C [Keterkaitan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | sedangkan syarat keabsahan pemisahan cabang sebuah akar diberikan di |
+| 266 | B2 | 20D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | erhanaan tanpa syarat domain pada sebuah pecahan aljabar diberikan di |
+| 267 | B2 | 20E [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | dan range yang dibaca dari gambar bersumbu terpotong itu diberikan di |
+| 268 | B2 | 21A [Asumsi dan batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | i kendala geometri atau fisis tidak dibahas di sini karena tuntas di: |
+| 269 | B2 | 21A [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | nan sebuah fungsi model dari kendala geometri atau fisis diberikan di |
+| 270 | B2 | 21B [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | ometri atau fisis yang menjadi pembanding pencocokan ini diberikan di |
+| 271 | B2 | 21C [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | erhanaan tanpa syarat domain pada sebuah pecahan aljabar diberikan di |
+| 272 | B2 | 21D [Asumsi dan batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | yang berlaku di luar rentang tidak dibahas di sini karena tuntas di: |
+| 273 | B2 | 21D [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | nan sebuah fungsi model dari kendala geometri atau fisis diberikan di |
+| 274 | B2 | 21E [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | dala geometri atau fisis yang membedakan dua rentang itu diberikan di |
+| 275 | B2 | 22A [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | eserta titik baliknya yang menjadi contoh peta keputusan diberikan di |
+| 276 | B2 | 22B [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | i model dari kendala yang berlaku di luar rentang gambar diberikan di |
+| 277 | B2 | 22C [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | pada dua fungsi yang menjadi dasar pemeriksaan titiknya diberikan di |
+| 278 | B2 | 22D [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | k lubang terhapuskan yang menjadi salah satu cacat acuan diberikan di |
+| 279 | B2 | 22E [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | ar pada dua fungsi yang menjadi dasar daftar langkah itu diberikan di |
+| 280 | B2 | 2A [Asumsi dan batas] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | udukannya pada garis bilangan tidak dibahas di sini karena tuntas di: |
+| 281 | B2 | 2A [Keterkaitan] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | n sebuah bilangan pada garis bilangan beserta urutannya dijelaskan di |
+| 282 | B2 | 2B [Asumsi dan batas] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | uran laju perubahan rata-rata tidak dibahas di sini karena tuntas di: |
+| 283 | B2 | 2B [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | enjadi ukuran laju perubahan rata-rata antara dua titik dijelaskan di |
+| 284 | B2 | 2C [Asumsi dan batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | s beserta pemilihan satuannya tidak dibahas di sini karena tuntas di: |
+| 285 | B2 | 2C [Keterkaitan] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | ari besaran geometri dan fisis beserta pemilihan satuannya digarap di |
+| 286 | B2 | 2D [Asumsi dan batas] | `Buku 03 Bab 1` | 1 | TERVERIFIKASI | Pengertian limit sebagai pendekatan terukur | endasari penilaian ketelitian tidak dibahas di sini karena tuntas di: |
+| 287 | B2 | 2D [Keterkaitan] | `Buku 03 Bab 1` | 1 | TERVERIFIKASI | Pengertian limit sebagai pendekatan terukur | rukur beserta tabel nilai dua arah yang menggantikannya dijelaskan di |
+| 288 | B2 | 2E [Asumsi dan batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | ar sebuah skala tidak seragam tidak dibahas di sini karena tuntas di: |
+| 289 | B2 | 2E [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | lkan selisih yang tampak seragam pada sumbu semacam itu dijelaskan di |
+| 290 | B2 | 3A [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | a syarat penyebut dan akarnya tidak dibahas di sini karena tuntas di: |
+| 291 | B2 | 3A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | buah aturan aljabar beserta syarat penyebut dan akarnya dijelaskan di |
+| 292 | B2 | 3B [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | yang tidak tampak pada gambar tidak dibahas di sini karena tuntas di: |
+| 293 | B2 | 3B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | a yang dapat memperlihatkan nilai tidak tampak pada gambar digarap di |
+| 294 | B2 | 3C [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | pada interval secara aljabar tidak dibahas di sini karena tuntas di: |
+| 295 | B2 | 3C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | i interval beserta operasi pada interval secara aljabar dijelaskan di |
+| 296 | B2 | 3D [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | syarat penyebutnya tidak nol tidak dibahas di sini karena tuntas di: |
+| 297 | B2 | 3D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ah pecahan aljabar beserta syarat penyebutnya tidak nol dijelaskan di |
+| 298 | B2 | 3E [Asumsi dan batas] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ebuah bentuk akar terdefinisi tidak dibahas di sini karena tuntas di: |
+| 299 | B2 | 3E [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ntuk akar terdefinisi beserta rasionalisasi konjugatnya dijelaskan di |
+| 300 | B2 | 4A [Asumsi dan batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | sebagai grafik sebuah fungsi tidak dibahas di sini karena tuntas di: |
+| 301 | B2 | 4A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | omain dan range sebagai bahan yang diterjemahkan di sini diberikan di |
+| 302 | B2 | 4B [Asumsi dan batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | sebuah fungsi pada satu titik tidak dibahas di sini karena tuntas di: |
+| 303 | B2 | 4B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | rva polinomial di sekitar akarnya dan di ujung-ujungnya dijelaskan di |
+| 304 | B2 | 4C [Asumsi dan batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | ri kendala geometri dan fisis tidak dibahas di sini karena tuntas di: |
+| 305 | B2 | 4C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | kan arti nilai mutlak sebagai jarak pada garis bilangan dijelaskan di |
+| 306 | B2 | 4D [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | gai kasus yang paling bergantung pada pilihan penyajian dijelaskan di |
+| 307 | B2 | 4E [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | buat kedua rumus itu berulang tidak dibahas di sini karena tuntas di: |
+| 308 | B2 | 4E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | fungsi trigonometri dalam radian yang dipakai keduanya dijelaskan di |
+| 309 | B2 | 5A [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | utlak sebagai aturan sepotong tidak dibahas di sini karena tuntas di: |
+| 310 | B2 | 5A [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | n yang berbeda per selang sebagai bahan dasar bentuk ini diberikan di |
+| 311 | B2 | 5B [Asumsi dan batas] | `Buku 02 Bab 18` | 18 | TERVERIFIKASI | Menandai lubang dan loncatan pada sebuah grafik | ang resmi sebuah cacat gambar tidak dibahas di sini karena tuntas di: |
+| 312 | B2 | 5B [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | tu, sedangkan penggolongan loncatan sebagai diskontinuitas digarap di |
+| 313 | B2 | 5C [Asumsi dan batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | gai satu jenis diskontinuitas tidak dibahas di sini karena tuntas di: |
+| 314 | B2 | 5C [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | kan akibat keikutsertaan ujung bagi kekontinuan satu titik digarap di |
+| 315 | B2 | 5D [Asumsi dan batas] | `Buku 02 Bab 14` | 14 | TERVERIFIKASI | Transformasi grafik trigonometri: amplitudo, periode, dan fase | buah gelombang dari gambarnya tidak dibahas di sini karena tuntas di: |
+| 316 | B2 | 5D [Keterkaitan] | `Buku 02 Bab 15` | 15 | TERVERIFIKASI | Membangun persamaan fungsi dari grafiknya | milihan fungsi dasar dari bentuk keseluruhan sebuah gambar digarap di |
+| 317 | B2 | 5E [Asumsi dan batas] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | kontinuan dan limit satu sisi tidak dibahas di sini karena tuntas di: |
+| 318 | B2 | 5E [Asumsi dan batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | t satu sisi tidak dibahas di sini karena tuntas di: Buku 03 Bab 3 dan |
+| 319 | B2 | 5E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | bagai aturan sepotong yang menjadi pembanding bentuk ini diberikan di |
+| 320 | B2 | 6A [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | enap dan ganjil sebuah fungsi tidak dibahas di sini karena tuntas di: |
+| 321 | B2 | 6A [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | genap sebuah fungsi sebagai uji aljabar bagi simetri ini diberikan di |
+| 322 | B2 | 6B [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ar sifat ganjil sebuah fungsi tidak dibahas di sini karena tuntas di: |
+| 323 | B2 | 6B [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | anjil sebuah fungsi sebagai uji aljabar bagi simetri ini diberikan di |
+| 324 | B2 | 6C [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | serta titik baliknya yang menjadi contoh utama pelukisan diberikan di |
+| 325 | B2 | 6D [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | an pengertian range sebagai himpunan nilai yang tercapai diberikan di |
+| 326 | B2 | 6E [Asumsi dan batas] | `Buku 01 Bab 9` | 9 | TERVERIFIKASI | Lingkaran dan parabola dalam bentuk standar | h kurva terhadap garis miring tidak dibahas di sini karena tuntas di: |
+| 327 | B2 | 6E [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | ku ini, sedangkan bentuk parabola beserta titik baliknya diberikan di |
+| 328 | B2 | 7A [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | ngsi beserta domain irisannya tidak dibahas di sini karena tuntas di: |
+| 329 | B2 | 7A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | nambahan konstanta pada keluaran sebagai operasi aljabar diberikan di |
+| 330 | B2 | 7B [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | , sedangkan sifat nilai mutlak yang menjadi contoh kedua diberikan di |
+| 331 | B2 | 7C [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | gkan bentuk kurva akar sebagai fungsi dasar yang digeser diberikan di |
+| 332 | B2 | 7D [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | caan domain dan range yang ikut berpindah bersama kurvanya digarap di |
+| 333 | B2 | 7E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | n gelombang sinus beserta nilai terbesar dan terkecilnya diberikan di |
+| 334 | B2 | 8A [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | dari syarat penyebut dan akar tidak dibahas di sini karena tuntas di: |
+| 335 | B2 | 8A [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | n sebuah fungsi akar yang ikut bergeser bersama kurvanya diberikan di |
+| 336 | B2 | 8B [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | , sedangkan titik balik sebuah parabola beserta letaknya diberikan di |
+| 337 | B2 | 8C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | main hasil operasi dua fungsi tidak dibahas di sini karena tuntas di: |
+| 338 | B2 | 8C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | k sebagai jarak yang menentukan titik sudut contoh kedua diberikan di |
+| 339 | B2 | 8D [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | akukan, sedangkan bentuk parabola beserta titik baliknya diberikan di |
+| 340 | B2 | 8E [Asumsi dan batas] | `Buku 02 Bab 18` | 18 | TERVERIFIKASI | Menandai lubang dan loncatan pada sebuah grafik | terbuka sebagai lambang resmi tidak dibahas di sini karena tuntas di: |
+| 341 | B2 | 8E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | l dan titik lubang terhapuskan yang menjadi contoh kedua diberikan di |
+| 342 | B2 | 9A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | lian keluaran sebagai operasi aljabar pada sebuah fungsi diberikan di |
+| 343 | B2 | 9B [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | g sinus yang tingginya menjadi bahan penerapan skala ini diberikan di |
+| 344 | B2 | 9C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | bentuk gelombang sinus yang tingginya diskalakan di sini diberikan di |
+| 345 | B2 | 9D [Keterkaitan] | `Buku 02 Bab 14` | 14 | TERVERIFIKASI | Transformasi grafik trigonometri: amplitudo, periode, dan fase | angkan pembacaan amplitudo sebuah gelombang dari gambarnya digarap di |
+| 346 | B2 | 9E [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | an sebagai operasi aljabar yang mendasari faktor negatif diberikan di |
+| 347 | B2 | Bab 1 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | Definisi formal pemetaan dan domain alami tuntas di |
+| 348 | B2 | Bab 1 [batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | n domain alami tuntas di Buku 01 Bab 11; uji garis vertikal tuntas di |
+| 349 | B2 | Bab 10 [batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | antian peubah pada sebuah persamaan beserta penyelesaiannya tuntas di |
+| 350 | B2 | Bab 11 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | Dekomposisi sebuah fungsi menjadi komposisi dua fungsi tuntas di |
+| 351 | B2 | Bab 12 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | Operasi aljabar komposisi beserta dekomposisinya tuntas di |
+| 352 | B2 | Bab 12 [batas] | `Buku 03 Bab 15` | 15 | TERVERIFIKASI | Bentuk berulang, bersarang, dan rekursif | u 01 Bab 13; pengulangan komposisi sebagai bentuk berulang digarap di |
+| 353 | B2 | Bab 13 [batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | Sifat aljabar nilai mutlak tuntas di |
+| 354 | B2 | Bab 13 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | ntas di Buku 01 Bab 2; penulisannya sebagai aturan sepotong tuntas di |
+| 355 | B2 | Bab 14 [batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | Nilai fungsi trigonometri dalam radian tuntas di |
+| 356 | B2 | Bab 14 [batas] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | m radian tuntas di Buku 01 Bab 15; identitas kerja kalkulus tuntas di |
+| 357 | B2 | Bab 15 [batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | Perilaku grafik berupa akar, multiplisitas, dan ujung kurva tuntas di |
+| 358 | B2 | Bab 16 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | erasi aljabar fungsi beserta dekomposisinya secara simbolik tuntas di |
+| 359 | B2 | Bab 17 [batas] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | eberadaan limit pada fungsi berosilasi beserta teorema apit tuntas di |
+| 360 | B2 | Bab 17 [batas] | `Buku 03 Bab 12` | 12 | TERVERIFIKASI | Perilaku tak hingga dua arah | pit tuntas di Buku 03 Bab 6; perilaku osilasi tanpa redaman tuntas di |
+| 361 | B2 | Bab 18 [batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | Titik lubang terhapuskan pada fungsi rasional tuntas di |
+| 362 | B2 | Bab 18 [batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | untas di Buku 01 Bab 21; penggolongan jenis diskontinuitas digarap di |
+| 363 | B2 | Bab 18 [batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | ab 21; penggolongan jenis diskontinuitas digarap di Buku 03 Bab 9 dan |
+| 364 | B2 | Bab 19 [batas] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | pa kemonotonan, kecekungan, dan asimtot sebagai alat sketsa tuntas di |
+| 365 | B2 | Bab 19 [batas] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ungan, dan asimtot sebagai alat sketsa tuntas di Buku 06 Bab 3 sampai |
+| 366 | B2 | Bab 2 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | Pengertian fungsi dan cara menghitung nilainya dari aturan tuntas di |
+| 367 | B2 | Bab 20 [batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | lat penyederhanaan tanpa syarat domain pada pecahan aljabar tuntas di |
+| 368 | B2 | Bab 20 [batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | pecahan aljabar tuntas di Buku 01 Bab 7; pada titik lubang tuntas di |
+| 369 | B2 | Bab 21 [batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | Fungsi model dari kendala geometri atau fisis tuntas di |
+| 370 | B2 | Bab 22 [batas] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | a disusun dari Bab 1 sampai Bab 21 buku ini dan dari alat baca grafik |
+| 371 | B2 | Bab 3 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | Domain alami dari aturan aljabar tuntas di |
+| 372 | B2 | Bab 3 [batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | an aljabar tuntas di Buku 01 Bab 11; domain pecahan aljabar tuntas di |
+| 373 | B2 | Bab 4 [batas] | `Buku 01 Bab 24` | 24 | TERVERIFIKASI | Formulasi fungsi model dari kendala geometri dan fisis | Penyusunan fungsi model dari kendala geometri atau fisis tuntas di |
+| 374 | B2 | Bab 5 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | Penulisan nilai mutlak sebagai fungsi sepotong tuntas di |
+| 375 | B2 | Bab 5 [batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | Buku 01 Bab 18; akibat kepotongan aturan pada kekontinuan digarap di |
+| 376 | B2 | Bab 6 [batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | Uji aljabar sifat genap dan ganjil beserta periodisitas tuntas di |
+| 377 | B2 | Bab 7 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | Operasi aljabar pada dua fungsi beserta domain irisannya tuntas di |
+| 378 | B2 | Bab 8 [batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | amaan dan pertidaksamaan yang mendasari penggantian masukan tuntas di |
+| 379 | B2 | Bab 9 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | fat perkalian bilangan real dan operasi aljabar pada fungsi tuntas di |
+| 380 | B2 | META [Batas cakupan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | as di tempat lain: definisi formal pemetaan dan uji garis vertikal di |
+| 381 | B2 | META [Batas cakupan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | definisi formal pemetaan dan uji garis vertikal di Buku 01 Bab 11 dan |
+| 382 | B2 | META [Batas cakupan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | 01 Bab 11 dan Buku 01 Bab 12; limit dan klasifikasi diskontinuitas di |
+| 383 | B2 | META [Batas cakupan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | 01 Bab 12; limit dan klasifikasi diskontinuitas di Buku 03 Bab 9 dan |
+| 384 | B2 | META [Batas cakupan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Bab 9 dan Buku 03 Bab 10; turunan serta kemiringan garis singgung di |
+| 385 | B2 | META [Batas cakupan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | Bab 1; kemonotonan, kecekungan, dan asimtot sebagai objek analisis di |
+| 386 | B2 | META [Batas cakupan] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ecekungan, dan asimtot sebagai objek analisis di Buku 06 Bab 3 sampai |
+| 387 | B2 | META [Posisi dalam seri] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | sial, Buku 02 dari 36. Menjadi jembatan antara penguasaan fungsi pada |
+| 388 | B2 | META [Posisi dalam seri] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Kluster 1: Fondasi dan Kalkulus Diferensial, |
+| 389 | B2 | META [Posisi dalam seri] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | batan antara penguasaan fungsi pada Buku 01 dan penelaahan limit pada |
+| 390 | B2 | META [Posisi dalam seri] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | imit pada Buku 03, sekaligus penyediaan keterampilan baca grafik bagi |
+| 391 | B2 | META [Posisi dalam seri] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | 03, sekaligus penyediaan keterampilan baca grafik bagi Buku 04 sampai |
+| 392 | B2 | META [Prasyarat] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | bab Buku 01, khususnya pemetaan fungsi beserta domain dan range pada |
+| 393 | B2 | META [Prasyarat] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | eserta domain dan range pada Buku 01 Bab 11, relasi bukan fungsi pada |
+| 394 | B2 | META [Prasyarat] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | relasi bukan fungsi pada Buku 01 Bab 12, operasi aljabar fungsi pada |
+| 395 | B2 | META [Prasyarat] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ljabar fungsi pada Buku 01 Bab 13, simetri genap ganjil periodik pada |
+| 396 | B2 | META [Prasyarat] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | i genap ganjil periodik pada Buku 01 Bab 14, dan fungsi sepotong pada |
+| 397 | B2 | META [Prasyarat] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Seluruh bab |
+| 398 | B3 | 10A [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | yang menjadi contoh utamanya tidak dibahas di sini karena tuntas di: |
+| 399 | B3 | 10A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ngkan penafsiran selisih dua nilai sebagai sebuah jarak dijelaskan di |
+| 400 | B3 | 10B [Asumsi dan batas] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | tu dari sebuah pertidaksamaan tidak dibahas di sini karena tuntas di: |
+| 401 | B3 | 10B [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | edangkan notasi kurung kurawal untuk aturan per wilayah dijelaskan di |
+| 402 | B3 | 10C [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | i dua titik pada sebuah garis tidak dibahas di sini karena tuntas di: |
+| 403 | B3 | 10C [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | ini, sedangkan ketiadaan turunan di sebuah titik sudut dijelaskan di |
+| 404 | B3 | 10D [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | yang membuat polanya berulang tidak dibahas di sini karena tuntas di: |
+| 405 | B3 | 10D [Keterkaitan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | ah fungsi selalu naik sehingga tiap loncatannya positif dijelaskan di |
+| 406 | B3 | 10E [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
+| 407 | B3 | 10E [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ni, sedangkan sifat fungsi signum sebagai fungsi ganjil dijelaskan di |
+| 408 | B3 | 11A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | saja, dan landasan sifat itu tidak dibahas di sini karena tuntas di: |
+| 409 | B3 | 11A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | dan hasil bagi atas dua fungsi beserta domain irisannya dijelaskan di |
+| 410 | B3 | 11B [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | sudah dikuasai, dan keduanya tidak dibahas di sini karena tuntas di: |
+| 411 | B3 | 11B [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | teorema faktor sebagai alat menemukan faktor pembilang dijelaskan di |
+| 412 | B3 | 11C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
+| 413 | B3 | 11C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | syarat fungsi luar pada aturan rantai turunan komposisi dijelaskan di |
+| 414 | B3 | 11D [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sudah tersedia, dan keduanya tidak dibahas di sini karena tuntas di: |
+| 415 | B3 | 11D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | penataan pecahan bersusun menjadi satu pecahan tunggal dijelaskan di |
+| 416 | B3 | 11E [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
+| 417 | B3 | 11E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | kan grafik dan notasi fungsi lantai beserta fungsi atap dijelaskan di |
+| 418 | B3 | 12A [Asumsi dan batas] | `Buku 06 Bab 6` | 6 | TERVERIFIKASI | (tidak ada strukturnya di repo) | atas bukan milik buku ini dan tidak dibahas di sini karena tuntas di: |
+| 419 | B3 | 12A [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | n penyebut bernilai nol dan pengecualiannya dari domain dijelaskan di |
+| 420 | B3 | 12B [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
+| 421 | B3 | 12B [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ran selisih dua nilai sebagai jarak pada garis bilangan dijelaskan di |
+| 422 | B3 | 12C [Asumsi dan batas] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ini bukan milik buku ini dan tidak dibahas di sini karena tuntas di: |
+| 423 | B3 | 12C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | aan perilaku ujung kurva dari suku berderajat tertinggi dijelaskan di |
+| 424 | B3 | 12D [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | ahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: |
+| 425 | B3 | 12D [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | an kuadrat dan pola selisih kuadrat untuk merasionalkan dijelaskan di |
+| 426 | B3 | 12E [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | gai bahan baca, dan sifat itu tidak dibahas di sini karena tuntas di: |
+| 427 | B3 | 12E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | ukuran radian dan nilai eksak sudut istimewa pada sinus dijelaskan di |
+| 428 | B3 | 13A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | begitu saja, dan landasan itu tidak dibahas di sini karena tuntas di: |
+| 429 | B3 | 13A [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | sih, dan hasil kali dua fungsi beserta domain irisannya dijelaskan di |
+| 430 | B3 | 13B [Asumsi dan batas] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | atakan selangnya, dan caranya tidak dibahas di sini karena tuntas di: |
+| 431 | B3 | 13B [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | nilai nol dan penentuan domain keabsahan sebuah pecahan dijelaskan di |
+| 432 | B3 | 13C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
+| 433 | B3 | 13C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | syarat itu pada aturan rantai turunan sebuah komposisi dijelaskan di |
+| 434 | B3 | 13D [Asumsi dan batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | diterima dari sumbernya, dan tidak dibahas di sini karena tuntas di: |
+| 435 | B3 | 13D [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | alami sebuah fungsi dari penyebut, akar, dan logaritma dijelaskan di |
+| 436 | B3 | 13E [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: |
+| 437 | B3 | 13E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | ekutu dan titik lubang terhapuskan pada fungsi rasional dijelaskan di |
+| 438 | B3 | 14A [Asumsi dan batas] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | tanda selisih memakai turunan tidak dibahas di sini karena tuntas di: |
+| 439 | B3 | 14A [Keterkaitan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | gkan penafsiran arah perubahan nilai dari sebuah grafik dikerjakan di |
+| 440 | B3 | 14B [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | fat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: |
+| 441 | B3 | 14B [Keterkaitan] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | a batas atas terkecil bagi himpunan nilai yang terbatas dijelaskan di |
+| 442 | B3 | 14C [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: |
+| 443 | B3 | 14C [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | il bagi yang menjadi sumber contoh tak terbatas di sini disediakan di |
+| 444 | B3 | 14D [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | at dua sebuah bilangan real yang dipakai contoh pertama dijelaskan di |
+| 445 | B3 | 14E [Asumsi dan batas] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | ebagai sebuah fungsi sepotong tidak dibahas di sini karena tuntas di: |
+| 446 | B3 | 14E [Keterkaitan] | `Buku 02 Bab 6` | 6 | TERVERIFIKASI | Simetri grafik dan pembacaan bentuk tangga | ngkan pembacaan bentuk tangga pada grafik fungsi lantai dikerjakan di |
+| 447 | B3 | 15A [Asumsi dan batas] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | komposisi fungsi yang diulang tidak dibahas di sini karena tuntas di: |
+| 448 | B3 | 15A [Keterkaitan] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | enulisan bentuk berulang sebagai komposisi yang diulang dijelaskan di |
+| 449 | B3 | 15B [Asumsi dan batas] | `Buku 35 Bab 4` | 4 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | i sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: |
+| 450 | B3 | 15B [Keterkaitan] | `Buku 35 Bab 4` | 4 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | etunggalan titik tetap bagi sebuah aturan yang mengerut dibuktikan di |
+| 451 | B3 | 15C [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | elang bersarang yang mengecil tidak dibahas di sini karena tuntas di: |
+| 452 | B3 | 15C [Keterkaitan] | `Buku 26 Bab 10` | 10 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ngkan pengertian baris nilai yang menuju satu bilangan dituntaskan di |
+| 453 | B3 | 15D [Asumsi dan batas] | `Buku 26 Bab 10` | 10 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | rgenan sebuah relasi berulang tidak dibahas di sini karena tuntas di: |
+| 454 | B3 | 15D [Keterkaitan] | `Buku 26 Bab 10` | 10 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ngkan syarat umum kekonvergenan sebuah relasi berulang dituntaskan di |
+| 455 | B3 | 15E [Asumsi dan batas] | `Buku 35 Bab 4` | 4 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | i sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: |
+| 456 | B3 | 15E [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | i akar dan pangkat yang dipakai untuk menyaring akarnya disediakan di |
+| 457 | B3 | 16A [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: |
+| 458 | B3 | 16A [Keterkaitan] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ngertian batas atas terkecil bagi sebuah himpunan nilai dijelaskan di |
+| 459 | B3 | 16B [Asumsi dan batas] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ngan real, dan pembuktian itu tidak dibahas di sini karena tuntas di: |
+| 460 | B3 | 16B [Keterkaitan] | `Buku 06 Bab 6` | 6 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ncarian nilai ekstrem sebuah fungsi dengan alat turunan dikerjakan di |
+| 461 | B3 | 16C [Asumsi dan batas] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ktinya dari sifat kelengkapan tidak dibahas di sini karena tuntas di: |
+| 462 | B3 | 16C [Keterkaitan] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | taan bahwa selang tertutup menjamin kekontinuan seragam dibuktikan di |
+| 463 | B3 | 16D [Asumsi dan batas] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | san yang paling sering muncul tidak dibahas di sini karena tuntas di: |
+| 464 | B3 | 16D [Keterkaitan] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | dangkan fungsi sepotong sebagai sumber keterputusan itu dijelaskan di |
+| 465 | B3 | 16E [Keterkaitan] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | acaan grafik sebuah fungsi yang meledak di ujung selang dikerjakan di |
+| 466 | B3 | 17A [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | bacaan grafik osilasi yang menjadi salah satu cabangnya dikerjakan di |
+| 467 | B3 | 17B [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | edangkan penyajian klaim semacam itu pada sebuah grafik dikerjakan di |
+| 468 | B3 | 17C [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | ik fungsi yang sama sebagai pelengkap telaah numeriknya dikerjakan di |
+| 469 | B3 | 17D [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | penolakan sebuah klaim dengan membaca grafik osilasinya dikerjakan di |
+| 470 | B3 | 17E [Keterkaitan] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | grafik sebuah fungsi yang berosilasi rapat seperti ini dikerjakan di |
+| 471 | B3 | 1A [Asumsi dan batas] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | inggung sebagai objek turunan tidak dibahas di sini karena tuntas di: |
+| 472 | B3 | 1A [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | kan penyusunan hasil bagi beda hingga untuk fungsi umum dikerjakan di |
+| 473 | B3 | 1B [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | alami dari penyebut dan akar tidak dibahas di sini karena tuntas di: |
+| 474 | B3 | 1B [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | ya, sedangkan perbedaan notasi f(a) dari peubah bebas x dijelaskan di |
+| 475 | B3 | 1C [Asumsi dan batas] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | ketsa kurva memakai nilai uji tidak dibahas di sini karena tuntas di: |
+| 476 | B3 | 1C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | r, sedangkan lukisan kurva dari akar dan perilaku ujungnya dibahas di |
+| 477 | B3 | 1D [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | yebut nol tanpa faktor sekutu tidak dibahas di sini karena tuntas di: |
+| 478 | B3 | 1D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ngkan penentuan domain keabsahan sebuah pecahan aljabar dijelaskan di |
+| 479 | B3 | 1E [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | tur berbeda pada tiap wilayah tidak dibahas di sini karena tuntas di: |
+| 480 | B3 | 1E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | evaluasi tepat di titik percabangan sebuah fungsi sepotong dibahas di |
+| 481 | B3 | 2A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | dan konstruksi bilangan real tidak dibahas di sini karena tuntas di: |
+| 482 | B3 | 2A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | sir /x − a/ sebagai jarak dua titik pada garis bilangan dijelaskan di |
+| 483 | B3 | 2B [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | / > c beserta penyelesaiannya tidak dibahas di sini karena tuntas di: |
+| 484 | B3 | 2B [Keterkaitan] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | ngkan konversi sebuah pertidaksamaan ke notasi interval dikerjakan di |
+| 485 | B3 | 2C [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | yederhanaan /2x − 2/ menjadi 2/x − 1/ memakai sifat nilai mutlak dari |
+| 486 | B3 | 2D [Asumsi dan batas] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | n supremum dan barisan Cauchy tidak dibahas di sini karena tuntas di: |
+| 487 | B3 | 2D [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | gi beda hingga sebagai objek yang kelak dibuktikan limitnya muncul di |
+| 488 | B3 | 2E [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | kontinu di titik percabangan tidak dibahas di sini karena tuntas di: |
+| 489 | B3 | 2E [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | identitas /x² − 4/ = /x + 2//x − 2/ yang dipakai di sini berasal dari |
+| 490 | B3 | 3A [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | yelesaian bentuk /ax + b/ < c tidak dibahas di sini karena tuntas di: |
+| 491 | B3 | 3A [Keterkaitan] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | isis tanda untuk menentukan wilayah positif dan negatif dikerjakan di |
+| 492 | B3 | 3B [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | , sedangkan lukisan grafiknya tidak dibahas di sini karena tuntas di: |
+| 493 | B3 | 3B [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | ra membaca syarat wilayah pada sebuah fungsi bertingkat dijelaskan di |
+| 494 | B3 | 3C [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | laahan perilaku ujung kurva dari suku berderajat tertinggi dibahas di |
+| 495 | B3 | 3D [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | an domain alami dari penyebut tidak dibahas di sini karena tuntas di: |
+| 496 | B3 | 3D [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | pasangan domain dan range dari ln x sebagai invers exp dijelaskan di |
+| 497 | B3 | 3E [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | membaca notasi kurung kurawal tidak dibahas di sini karena tuntas di: |
+| 498 | B3 | 3E [Keterkaitan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | edangkan syarat keabsahan pemisahan cabang sebuah kurva dijelaskan di |
+| 499 | B3 | 4A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | logis definisi epsilon-delta tidak dibahas di sini karena tuntas di: |
+| 500 | B3 | 4A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | sir pertidaksamaan segitiga sebagai alat penaksir jarak dijelaskan di |
+| 501 | B3 | 4B [Asumsi dan batas] | `Buku 29` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | n perambatan galat pembulatan tidak dibahas di sini karena tuntas di: |
+| 502 | B3 | 4B [Keterkaitan] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | penentuan wilayah tempat sebuah faktor bernilai positif dikerjakan di |
+| 503 | B3 | 4C [Asumsi dan batas] | `Buku 15` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | lewat pendekatan berupa kurva tidak dibahas di sini karena tuntas di: |
+| 504 | B3 | 4C [Kedalaman] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | untuk menolak limit tidak dibuktikan di buku ini karena menjadi milik |
+| 505 | B3 | 4C [Kedalaman] | `Buku 35` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | limit tidak dibuktikan di buku ini karena menjadi milik Buku 26 serta |
+| 506 | B3 | 4C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | sisinya, sedangkan ukuran radian dan hubungan 2π = 360° dijelaskan di |
+| 507 | B3 | 4D [Asumsi dan batas] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | elalui derajat dan uji formal tidak dibahas di sini karena tuntas di: |
+| 508 | B3 | 4D [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | atan, sedangkan fungsi aˣ dengan syarat a > 0 dan a ≠ 1 dijelaskan di |
+| 509 | B3 | 4E [Asumsi dan batas] | `Buku 01 Bab 1` | 1 | TERVERIFIKASI | Sistem bilangan real dan garis bilangan | rima, sedangkan pembuktiannya tidak dibahas di sini karena tuntas di: |
+| 510 | B3 | 4E [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | n uji aljabar fungsi ganjil yang memenuhi f(−x) = −f(x) dijelaskan di |
+| 511 | B3 | 5A [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | ubang sebagai objek geometris tidak dibahas di sini karena tuntas di: |
+| 512 | B3 | 5A [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | an pembatalan faktor sekutu pada sebuah pecahan aljabar dikerjakan di |
+| 513 | B3 | 5B [Asumsi dan batas] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | akar beserta syarat basisnya tidak dibahas di sini karena tuntas di: |
+| 514 | B3 | 5B [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ngkan pola sekawan kuadrat untuk merasionalkan penyebut dijelaskan di |
+| 515 | B3 | 5C [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sih dan jumlah pangkat tinggi tidak dibahas di sini karena tuntas di: |
+| 516 | B3 | 5C [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | ngkan sekawan akar pangkat tiga dan pola jumlah pangkat dijelaskan di |
+| 517 | B3 | 5D [Keterkaitan] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | makai bentuk penurunan pangkat untuk kuadrat sinus yang dijelaskan di |
+| 518 | B3 | 5E [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | yebut nol tanpa faktor sekutu tidak dibahas di sini karena tuntas di: |
+| 519 | B3 | 5E [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | keharusan menuliskan syarat domain saat menyederhanakan dijelaskan di |
+| 520 | B3 | 6A [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | a apit dari sifat kelengkapan tidak dibahas di sini karena tuntas di: |
+| 521 | B3 | 6A [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | kan pertidaksamaan segitiga sebagai alat penaksir jarak dijelaskan di |
+| 522 | B3 | 6B [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | efisien, dan derajat polinomial sebagai sumber penjepit dijelaskan di |
+| 523 | B3 | 6C [Asumsi dan batas] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | lus yang dipakai sebagai alat tidak dibahas di sini karena tuntas di: |
+| 524 | B3 | 6C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | edangkan panjang busur s = rθ dan luas juring lingkaran dijelaskan di |
+| 525 | B3 | 6D [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | menyederhanakan lukisan kurva tidak dibahas di sini karena tuntas di: |
+| 526 | B3 | 6D [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | i aljabar fungsi ganjil yang menjelaskan pembalikan itu dikerjakan di |
+| 527 | B3 | 6E [Asumsi dan batas] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | ng membuat limitnya tidak ada tidak dibahas di sini karena tuntas di: |
+| 528 | B3 | 6E [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | gkan lingkaran satuan sebagai sumber keterbatasan sinus dijelaskan di |
+| 529 | B3 | 7A [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | nometri dari lingkaran satuan tidak dibahas di sini karena tuntas di: |
+| 530 | B3 | 7A [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | genap dan ganjil yang memperluas limitnya ke arah kiri dijelaskan di |
+| 531 | B3 | 7B [Asumsi dan batas] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | dari identitas sudut rangkap tidak dibahas di sini karena tuntas di: |
+| 532 | B3 | 7B [Keterkaitan] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | angkan identitas kerja kalkulus yang memuat sudut paruh dijelaskan di |
+| 533 | B3 | 7C [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | lami sebuah hasil bagi fungsi tidak dibahas di sini karena tuntas di: |
+| 534 | B3 | 7C [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | i fungsi trigonometri yang dibaca dari lingkaran satuan dijelaskan di |
+| 535 | B3 | 7D [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | ungsi menjadi komposisi dua fungsi yang lebih sederhana dijelaskan di |
+| 536 | B3 | 7E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | skan pada fungsi rasional sebagai pembanding aljabarnya dijelaskan di |
+| 537 | B3 | 8A [Asumsi dan batas] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | fat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: |
+| 538 | B3 | 8A [Keterkaitan] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | sifat kelengkapan yang menjamin kebenaran teorema ini dituntaskan di |
+| 539 | B3 | 8B [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | n sebelum tabel tanda disusun tidak dibahas di sini karena tuntas di: |
+| 540 | B3 | 8B [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | r beserta multiplisitasnya dari bentuk kurva polinomial dijelaskan di |
+| 541 | B3 | 8C [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sangan akar kompleks konjugat tidak dibahas di sini karena tuntas di: |
+| 542 | B3 | 8C [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | gkan pengertian derajat, suku, dan koefisien polinomial dijelaskan di |
+| 543 | B3 | 8D [Asumsi dan batas] | `Buku 35 Bab 3` | 3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | menjadi landasan teorema ini tidak dibahas di sini karena tuntas di: |
+| 544 | B3 | 8D [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | asi kurung kurawal untuk fungsi yang aturannya berganti dijelaskan di |
+| 545 | B3 | 8E [Asumsi dan batas] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | uk menemukan akar semacam itu tidak dibahas di sini karena tuntas di: |
+| 546 | B3 | 8E [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | edangkan arti multiplisitas genap terhadap bentuk kurva dijelaskan di |
+| 547 | B3 | 9A [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ungsi semacam itu terdefinisi tidak dibahas di sini karena tuntas di: |
+| 548 | B3 | 9A [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | an domain alami sebuah fungsi dari penyebut dan akarnya dijelaskan di |
+| 549 | B3 | 9B [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | k menemukan faktor sekutu itu tidak dibahas di sini karena tuntas di: |
+| 550 | B3 | 9B [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | n titik lubang terhapuskan pada fungsi rasional dibahas tersendiri di |
+| 551 | B3 | 9C [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
+| 552 | B3 | 9C [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | evaluasi fungsi sepotong tepat di titik percabangannya dijelaskan di |
+| 553 | B3 | 9D [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | , dan cara membaca notasi itu tidak dibahas di sini karena tuntas di: |
+| 554 | B3 | 9D [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | antara lubang dan penyebut yang nol tanpa faktor sekutu dijelaskan di |
+| 555 | B3 | 9E [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | dan teknik penyederhanaannya tidak dibahas di sini karena tuntas di: |
+| 556 | B3 | 9E [Keterkaitan] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kan kerapatan bilangan rasional di antara bilangan real dijelaskan di |
+| 557 | B3 | Bab 1 [batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | efinisikan pada Bab 2 buku ini, dan domain alami bentuk aljabar milik |
+| 558 | B3 | Bab 10 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | erta grafik fungsi lantai dan aturan diterima sebagai bahan baca dari |
+| 559 | B3 | Bab 12 [batas] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | Penamaan asimtot dituntaskan di |
+| 560 | B3 | Bab 14 [batas] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Teori kekonvergenan barisan dan seluruh uji deret dituntaskan di |
+| 561 | B3 | Bab 14 [batas] | `Buku 27` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ekonvergenan barisan dan seluruh uji deret dituntaskan di Buku 26 dan |
+| 562 | B3 | Bab 15 [batas] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Bukti umum kekonvergenan relasi berulang milik |
+| 563 | B3 | Bab 16 [batas] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | Pembuktian kedua teorema tidak diulang di sini dan tuntas di: |
+| 564 | B3 | Bab 17 [batas] | `Buku 02 Bab 17` | 17 | TERVERIFIKASI | Membaca grafik fungsi berosilasi | a disusun dari Bab 1 sampai Bab 16 buku ini, dengan rujukan keluar ke |
+| 565 | B3 | Bab 2 [batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ilangan real dan sifat kelengkapannya tidak diulang karena tuntas di: |
+| 566 | B3 | Bab 3 [batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | kurva didefinisikan pada Bab 9 buku ini, dan fungsi bertingkat milik |
+| 567 | B3 | Bab 4 [batas] | `Buku 15` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Fungsi dua peubah dan perambatan galat pembulatan tuntas di: |
+| 568 | B3 | Bab 4 [batas] | `Buku 29` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | gsi dua peubah dan perambatan galat pembulatan tuntas di: Buku 15 dan |
+| 569 | B3 | Bab 5 [batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | bar pembatalan faktor serta pola selisih dan jumlah pangkat tuntas di |
+| 570 | B3 | Bab 5 [batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | tor serta pola selisih dan jumlah pangkat tuntas di Buku 01 Bab 7 dan |
+| 571 | B3 | Bab 5 [batas] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Aturan turunan sebagai alat hitung tuntas di: |
+| 572 | B3 | Bab 6 [batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | idak dibuktikan dari kelengkapan di sini dan pembuktiannya tuntas di: |
+| 573 | B3 | Bab 7 [batas] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | trigonometri tidak diturunkan di sini karena penurunannya tuntas di: |
+| 574 | B3 | Bab 8 [batas] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | an pada Bab 9 buku ini, dan kepastian selang bersarang dituntaskan di |
+| 575 | B3 | META [Batas cakupan] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | ab 1 sampai Bab 3; penurunan identitas trigonometri kerja kalkulus di |
+| 576 | B3 | META [Batas cakupan] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Bab 15 sampai Bab 16; serta pembacaan grafik dan tafsir visualnya di |
+| 577 | B3 | META [Batas cakupan] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ena tuntas di tempat lain: turunan dan seluruh aturan diferensiasi di |
+| 578 | B3 | META [Batas cakupan] | `Buku 05` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i Buku 04 dan Buku 07; penerapan turunan pada ekstrem dan optimasi di |
+| 579 | B3 | META [Batas cakupan] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | asi di Buku 05; penentuan asimtot sebagai objek penggambaran kurva di |
+| 580 | B3 | META [Batas cakupan] | `Buku 07` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i tempat lain: turunan dan seluruh aturan diferensiasi di Buku 04 dan |
+| 581 | B3 | META [Batas cakupan] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Bab 6 sampai Bab 8; aproksimasi linear dan teorema nilai rata-rata di |
+| 582 | B3 | META [Batas cakupan] | `Buku 09` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ma nilai rata-rata di Buku 08; integral dan teorema dasar kalkulus di |
+| 583 | B3 | META [Batas cakupan] | `Buku 10` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | a-rata di Buku 08; integral dan teorema dasar kalkulus di Buku 09 dan |
+| 584 | B3 | META [Batas cakupan] | `Buku 15` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | di Buku 09 dan Buku 10; limit serta kekontinuan fungsi dua peubah di |
+| 585 | B3 | META [Batas cakupan] | `Buku 26` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | i dua peubah di Buku 15; teori kekonvergenan barisan dan uji deret di |
+| 586 | B3 | META [Batas cakupan] | `Buku 27` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | di Buku 15; teori kekonvergenan barisan dan uji deret di Buku 26 dan |
+| 587 | B3 | META [Batas cakupan] | `Buku 28` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | n uji deret di Buku 26 dan Buku 27; deret pangkat dan deret Taylor di |
+| 588 | B3 | META [Batas cakupan] | `Buku 29` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | t dan deret Taylor di Buku 28; perambatan galat dan metode numerik di |
+| 589 | B3 | META [Batas cakupan] | `Buku 35 Bab 1 sampai Bab 3` | 1-3 | TERVERIFIKASI | (tidak ada strukturnya di repo) | aksioma lapangan, konstruksi bilangan real, dan sifat kelengkapan di |
+| 590 | B3 | META [Posisi dalam seri] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Kluster 1: Fondasi dan Kalkulus Diferensial, |
+| 591 | B3 | META [Posisi dalam seri] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | nsial, Buku 03 dari 36. Menjadi pintu masuk kalkulus diferensial bagi |
+| 592 | B3 | META [Posisi dalam seri] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | dari 36. Menjadi pintu masuk kalkulus diferensial bagi Buku 04 sampai |
+| 593 | B3 | META [Prasyarat] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Seluruh bab |
+| 594 | B3 | META [Prasyarat] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | eda hingga; ditambah kemampuan membaca grafik fungsi yang dibangun di |
 
 ## 7. Rujukan telanjang yang wajib terdaftar (amar A-13)
 
