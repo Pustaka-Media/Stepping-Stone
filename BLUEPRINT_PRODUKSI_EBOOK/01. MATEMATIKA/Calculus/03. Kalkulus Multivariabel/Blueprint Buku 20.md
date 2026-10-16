@@ -19,14 +19,14 @@
 <details>
 <summary><strong>Bab 3: Integral Lipat Kutub dan Faktor Jacobian pada Domain Kutub</strong></summary>
 
-**Catatan:** Bab ini menurunkan persamaan konik berbasis jari-jari fokus serta menjalankan integral lipat dalam koordinat kutub. Batas: integrasi di sini wilayah kutub dua peubah, bukan permukaan melengkung.
+**Catatan:** Bab ini menjalankan integral lipat dalam koordinat kutub: faktor r pada unsur luas, konversi integrand ke pasangan (r, θ), penetapan batas r dan sudut, serta evaluasi pada domain yang jelas. Batas: integrasi di sini wilayah kutub dua peubah, bukan permukaan melengkung.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Konik dan Kurva Kuadrat dalam Koordinat Kutub</strong></summary>
 
-**Catatan:** Bab ini menerapkan bentuk standar kurva kuadrat pada koordinat kutub dan mengenali pola persamaannya.
+**Catatan:** Bab ini menurunkan persamaan konik berbasis jari-jari fokus pada koordinat kutub, lalu menerapkan bentuk standar kurva kuadrat ke dalam koordinat kutub dan mengenali pola persamaannya.
 
 </details>
 

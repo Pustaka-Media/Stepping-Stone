@@ -979,7 +979,7 @@
 - **Asumsi dan batas:** Hubungan c² = a² − b² hanya berlaku untuk elips; hiperbola memakai c² = a² + b² sehingga pertukaran keduanya menjadi galat yang paling sering terjadi.
 - **Contoh penerapan:** Elips x²/25 + y²/9 = 1 memberi c = √(25 − 9) = 4 sehingga fokusnya di (±4, 0) dan e = 4/5 = 0,8 yang menandai elips cukup pipih.
 - **Kesalahan umum:** Memakai c² = a² + b² pada elips sehingga c menjadi √34; menempatkan fokus pada sumbu minor; menyebut e = 1 untuk elips padahal nilai itu milik parabola.
-- **Keterkaitan:** Bab 9 buku ini menetapkan pengertian parameter pada kurva kuadrat, dan hubungan c untuk hiperbola yang berbeda tanda dikerjakan pada subbab C serta dipakai ulang di Buku 20 Bab 3.
+- **Keterkaitan:** Bab 9 buku ini menetapkan pengertian parameter pada kurva kuadrat, dan hubungan c untuk hiperbola yang berbeda tanda dikerjakan pada subbab C serta dipakai ulang di Buku 20 Bab 4.
 
 </details>
 

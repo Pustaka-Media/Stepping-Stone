@@ -31,16 +31,16 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Kasus F Tanpa x: Kuantitas yang Terpelihara</strong></summary>
+<summary><strong>Bab 5: Kasus F Tanpa x: Identitas Beltrami F − y′F_y′ = C</strong></summary>
 
-**Catatan:** Bab ini menurunkan kuantitas terpelihara F − y′F_y′ = C untuk fungsi F tanpa x eksplisit beserta cara memakainya.
+**Catatan:** Bab ini menurunkan identitas Beltrami F − y′F_y′ = C dari persamaan Euler–Lagrange untuk fungsi F tanpa x eksplisit dengan syarat F_x = 0, beserta cara memakainya dan perbedaannya dari kasus koordinat siklik pada Bab 6.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Kasus F Tanpa y: Identitas Beltrami</strong></summary>
+<summary><strong>Bab 6: Kasus F Tanpa y: Koordinat Siklik dan Momentum Konjugat</strong></summary>
 
-**Catatan:** Bab ini memakai koordinat siklik F_y′ = C untuk fungsi F tanpa y eksplisit, lalu menurunkan identitas Beltrami sebagai jalan pintasnya.
+**Catatan:** Bab ini menetapkan koordinat siklik dengan syarat F_y = 0 untuk fungsi F tanpa y eksplisit, sehingga momentum konjugat F_y′ = C konstan beserta cara memakainya; hal ini berbeda dari identitas Beltrami pada Bab 5 yang mensyaratkan F_x = 0, dan perbedaan dua syarat itu dinyatakan eksplisit di sini.
 
 </details>
 
