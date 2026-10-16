@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `c11ff84e86274b6d57b4f69668226f3705e90321`
-- Remote: `c11ff84e86274b6d57b4f69668226f3705e90321`
+- HEAD saat manifes dibuat: `1aef6d934bbd5269dde39769c3dff790906cd57c`
+- Remote: `1aef6d934bbd5269dde39769c3dff790906cd57c`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -57,7 +57,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `aljabar_layout_lama.json` | 32869 | 2873093 | `9884b99a51419f41672e9d2e039859698d0283987f72dd17c6479b15adaf2caf` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 3002 | 273197 | `aa10f856de4d37b59f398f4b7946ce0d97a0a9cfd1744465064e633260f88b93` | REKONSTRUKSI |
 | `b02_brief_01_03.py` | 231 | 45868 | `3cdda564dc2929b20a6a192f5a490aa24af594a3362ebcb3e0bd213c59a82188` | BERSUMBER |
-| `b02_brief_04.py` | 92 | 16566 | `cfbc091ad941aa2196bfd323bf1ae708564fe5c4b930dfcdeeff54115511068e` | ? |
+| `b02_brief_04.py` | 92 | 16566 | `cfbc091ad941aa2196bfd323bf1ae708564fe5c4b930dfcdeeff54115511068e` | ASLI |
 | `b03_brief_01_02.py` | 143 | 23391 | `9aa2e1a734ceda8cb8ab2bb7dd3095d901fd84e594806759d075a94ef8b09023` | BERSUMBER |
 | `b03_brief_03.py` | 71 | 11294 | `83a8e899f1812057b6c5e21c33da7255c5570b903291cb074170db8a64a895da` | BERSUMBER |
 | `b03_brief_04_06.py` | 201 | 34071 | `9d5508b082e3c2e4fec530555477c2020a4124050051686cc7bd0710e4718aab` | BERSUMBER |
@@ -74,7 +74,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_catatan_subbab.py` | 351 | 13713 | `7479880e7bff58dfc9ba1d86e73ea30bd159c663e714df5614b99f35e0abcc49` | ASLI |
 | `bangun_daftar_tunggu.py` | 251 | 11389 | `0ea3a3fa96b0a462fa4dafe997b9686bd4fdce8b7fad90a5d286018c289f4677` | REKONSTRUKSI |
 | `bangun_ledger_rujukan.py` | 346 | 18439 | `0d927ca0d1ea22e517ba084dc12823d3478d29c2a24480f82ceb4dab952497ae` | ASLI |
-| `bangun_manifes.py` | 388 | 43077 | `35b810c5f3d87a900d4952fc6cc0476870b513cc96fb87ebbff24169e1c2fb43` | ASLI |
+| `bangun_manifes.py` | 390 | 43592 | `9673b18baacd5639460441e11198660af9ddffd56247420d6418c6728a188017` | ASLI |
 | `bangun_pratinjau.py` | 167 | 8250 | `681aade51fb34e2576d38b079333e58f9f71b6223b520bd7a81c2e8bd6523e30` | ASLI |
 | `bangun_spec_b02.py` | 254 | 11879 | `0d9394a39980dda3481c2ced59e35d3a7f8168ceda45fcb96110baafc075bdf3` | ASLI |
 | `bangun_spec_b03.py` | 215 | 10221 | `0d0a504b40d8edf7f5237b2d014460c1a7f790630180f386f81eb162dd881b7e` | ASLI |
@@ -219,6 +219,12 @@ Tabel acuan hasil ekstraksi. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jan
 ### `b02_brief_01_03.py` - BERSUMBER
 
 Naskah Brief Buku 02 Bab 1 sampai 3, 150 field. Subbab 1D dan 1E hanya menggarap ciri visual kurva dan mendelegasikan uji garis vertikal ke Buku 01 Bab 12 karena uji itu bukan milik buku ini.
+
+### `b02_brief_04.py` - ASLI
+
+50 field Brief Buku 02 Bab 4 (empat representasi fungsi dan perpindahan antar-representasi). Judul bab dan kelima judul subbab disalin dari blok indeks Buku 02 yang disahkan Auditor bersyarat pada T6-3. Docstring-nya mencatat setiap angka beserta cara menghitungnya, anggaran rujukan maju R1 bab itu, dan nomor bab sasaran yang dicocokkan dengan judul babnya sesuai kaidah K-2.
+
+Menjalankan: `tidak dijalankan langsung; dibaca suntik_b02.py dan diuji cek_field_b02.py`
 
 ### `b03_brief_01_02.py` - BERSUMBER
 
