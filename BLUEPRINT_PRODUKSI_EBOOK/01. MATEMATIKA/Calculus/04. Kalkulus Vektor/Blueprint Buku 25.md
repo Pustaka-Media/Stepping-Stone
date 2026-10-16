@@ -1,2 +1,1 @@
-# Teorema Divergensi Gauss
-
+# Medan Konservatif dan Potensial Skalar

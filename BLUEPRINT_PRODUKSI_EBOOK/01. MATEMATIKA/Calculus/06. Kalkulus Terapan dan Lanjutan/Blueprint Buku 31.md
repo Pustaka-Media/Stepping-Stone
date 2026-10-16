@@ -1,2 +1,0 @@
-# Persamaan Diferensial Orde Tinggi
-
