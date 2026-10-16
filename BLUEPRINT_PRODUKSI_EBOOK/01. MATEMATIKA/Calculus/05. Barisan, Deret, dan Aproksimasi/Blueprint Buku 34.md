@@ -1,5 +1,7 @@
 # Deret Fourier dan Aplikasi
 
+# DAFTAR BAB BUKU 34
+
 <details>
 <summary><strong>Bab 1: Pengantar Gagasan Fourier: Mengapa Sin dan Cos?</strong></summary>
 

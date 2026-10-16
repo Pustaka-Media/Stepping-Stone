@@ -1,5 +1,7 @@
 # Barisan dan Kekonvergenan
 
+# DAFTAR BAB BUKU 29
+
 <details>
 <summary><strong>Bab 1: Pengantar Barisan dan Notasi Indeks</strong></summary>
 

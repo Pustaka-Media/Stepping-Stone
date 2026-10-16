@@ -1,5 +1,7 @@
 # Teorema Divergensi Gauss
 
+# DAFTAR BAB BUKU 28
+
 <details>
 <summary><strong>Bab 1: Pengantar Teorema Gauss: Dari Volume ke Permukaan</strong></summary>
 

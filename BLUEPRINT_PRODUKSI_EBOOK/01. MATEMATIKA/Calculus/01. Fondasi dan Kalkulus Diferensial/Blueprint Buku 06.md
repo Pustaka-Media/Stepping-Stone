@@ -1,5 +1,7 @@
 # Analisis Kualitatif Fungsi: Monotonisitas, Ekstrem, dan Asimtot
 
+# DAFTAR BAB BUKU 06
+
 <details>
 <summary><strong>Bab 1: Pengantar Analisis Kualitatif Fungsi dan Kerangka Sketsa</strong></summary>
 

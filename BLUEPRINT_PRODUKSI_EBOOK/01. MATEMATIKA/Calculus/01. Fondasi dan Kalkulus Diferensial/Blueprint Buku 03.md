@@ -1,5 +1,7 @@
 # Limit dan Kekontinuan
 
+# DAFTAR BAB BUKU 03
+
 <details>
 <summary><strong>Bab 1: Pengertian limit sebagai pendekatan terukur</strong></summary>
 
@@ -1767,4 +1769,3 @@
 </details>
 
 </details>
-

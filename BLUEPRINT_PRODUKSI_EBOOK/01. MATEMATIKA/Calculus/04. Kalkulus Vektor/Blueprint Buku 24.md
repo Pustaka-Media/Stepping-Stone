@@ -1,5 +1,7 @@
 # Integral Garis pada Medan Vektor
 
+# DAFTAR BAB BUKU 24
+
 <details>
 <summary><strong>Bab 1: Pengantar Integral Garis Medan Vektor dan Bedanya dengan Skalar</strong></summary>
 

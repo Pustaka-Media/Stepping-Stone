@@ -1,5 +1,7 @@
 # Gradien, Turunan Berarah, dan Bidang Singgung
 
+# DAFTAR BAB BUKU 17
+
 <details>
 <summary><strong>Bab 1: Gradien: Definisi, Notasi, dan Pembacaan</strong></summary>
 

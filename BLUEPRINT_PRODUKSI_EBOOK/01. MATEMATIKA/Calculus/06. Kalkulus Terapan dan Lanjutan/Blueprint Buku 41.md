@@ -1,5 +1,7 @@
 # Pemodelan Matematika dengan Kalkulus
 
+# DAFTAR BAB BUKU 41
+
 <details>
 <summary><strong>Bab 1: Proses Pemodelan: Dari Masalah ke Persamaan dan Kembali</strong></summary>
 

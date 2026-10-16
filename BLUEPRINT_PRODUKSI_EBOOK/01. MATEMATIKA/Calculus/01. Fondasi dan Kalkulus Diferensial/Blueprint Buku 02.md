@@ -1,5 +1,7 @@
 # Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi
 
+# DAFTAR BAB BUKU 02
+
 <details>
 <summary><strong>Bab 1: Fungsi sebagai kurva bidang: dari pemetaan ke grafik</strong></summary>
 
@@ -2287,4 +2289,3 @@
 </details>
 
 </details>
-

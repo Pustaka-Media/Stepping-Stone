@@ -1,5 +1,7 @@
 # Deret Tak Hingga dan Uji Konvergensi
 
+# DAFTAR BAB BUKU 30
+
 <details>
 <summary><strong>Bab 1: Pengantar Deret: Dari Barisan ke Penjumlahan Tak Hingga</strong></summary>
 

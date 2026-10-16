@@ -1,5 +1,7 @@
 # Deret Pangkat dan Radius Konvergensi
 
+# DAFTAR BAB BUKU 31
+
 <details>
 <summary><strong>Bab 1: Pengantar Deret Pangkat: Bentuk dan Notasi</strong></summary>
 

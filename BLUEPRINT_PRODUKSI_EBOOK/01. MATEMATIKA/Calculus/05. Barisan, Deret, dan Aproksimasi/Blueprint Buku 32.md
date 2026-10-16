@@ -1,5 +1,7 @@
 # Deret Taylor dan Maclaurin
 
+# DAFTAR BAB BUKU 32
+
 <details>
 <summary><strong>Bab 1: Gagasan Taylor: Dari Garis Singgung ke Aproksimasi Orde Tinggi</strong></summary>
 
