@@ -99,7 +99,9 @@ e. Batas wilayah antar buku yang baru terbentuk pada ronde 11 dan BELUM PERNAH d
    identitas trigonometri, perilaku akar dan multiplisitas, penyusunan model), materi
    Buku 03 (limit, kekontinuan, teorema apit), materi Buku 04 (turunan), atau materi
    Buku 06 (kemonotonan, kecekungan, asimtot sebagai objek analisis).
-f. Saksi angka 2E = 2,00195 masih berupa perkara terbuka yang menunggu putusan Auditor.
+f. Saksi angka 2E = 2,00195: DIPUTUS Auditor ronde 12 (K-4 butir 3 dan 4) bahwa nilai di
+   field BENAR dan amar Auditor yang salah kutip; amar A-9b sudah diterapkan sehingga 2E
+   memuat batas seragam 4δ + δ² = 0,008004 < 0,01 dan saksi itu dilabeli "saksi dekat ujung".
 
 Alat bantu dan letak bukti:
 
@@ -404,4 +406,34 @@ pernyataan bahwa amar sudah benar.
 Semua perintah di atas hanya membaca atau menulis di dalam ruang kerja Eksekutor dan tidak
 pernah menyentuh berkas target. Berkas target hanya ditulis oleh
 `python3 -m blueprint_tools run`, bukan oleh Markdown tangan.
+
+## 11. Status perkara §10 sesudah audit enam lensa ronde 12 (ditambahkan 2026-10-17)
+
+Audit sudah dijalankan Auditor atas arsip commit `e218354`; laporannya ada di
+`WORKSPACE_AUDITOR/LAPORAN_AUDIT_6_LENSA_R12.md` pada cabang `arena/efbcc74e-...` commit
+`aa98f9e`, bersama `RALAT_DAN_KAIDAH_AUDITOR_R12.md`. Bagian ini mencatat putusan setiap
+perkara §10 supaya berkas perintah ini tidak memuat klaim kedaluwarsa (kaidah K-5). Teks
+§1 sampai §10 di atas TIDAK diubah kecuali satu baris koreksi pada butir f, karena keduanya
+adalah teks perintah yang sudah dijalankan apa adanya oleh Auditor.
+
+| Perkara §10 | Putusan Auditor ronde 12 | Tindak lanjut Eksekutor |
+| --- | --- | --- |
+| A-6 lawan Q8i | T2-1: A-6 dilaksanakan dengan MENGGANTI, bukan menambah; diterbitkan kaidah K-1 (Q8i tepat dua rujukan di `Keterkaitan`) | diterapkan: klausa `Subbab A di bab ini` dihapus dari 5D; `cek_field_b03.py` kini TIDAK ADA TEMUAN; kuota R1 Bab 5 tetap 2 dari 3 |
+| Premis T-7 atas 4B | 1.2(f) DITOLAK dengan bukti `git log -S`; T1-3 menghitung ulang 4B dan seluruh angkanya cocok | tidak ada tindakan; butir dinyatakan selesai dan terverifikasi |
+| Saksi 2E | K-4 butir 3 dan 4: nilai saksi di field benar, amar Auditor yang salah kutip; diterbitkan amar A-9b | diterapkan: 2E memuat batas seragam 4δ + δ² = 0,008004 < 0,01 dan saksi dilabeli "saksi dekat ujung" |
+| Indeks Buku 02 | T6-3: struktur 22 bab DITERIMA BERSYARAT (syarat i-iii); T6-5 melaporkan deviasi urutannya secara terbuka; P-4 diputus Operator: struktur dipakai dan 19 bab diisi | A-16 diterapkan: `bangun_spec_b02.py` menahan spec produksi (kode keluar 3, hasil ke `calc_b2.json.TUNDA`); penaikan status hanya lewat `sahkan_struktur_b02.py` |
+| Q8g tanpa penegak | T2-2 DITERIMA; amar A-12 menuntut sidecar `topik_sintesis_b0N.json` | diterapkan; hasil pertama: bab sintesis Buku 03 hanya meliput 15 dari 17 topik wajib, dan celah topik 11 serta 15 DIPERBAIKI di 17A sehingga kini 17 dari 17 |
+| Catatan tidak teruji | T2-3 DITERIMA dengan dampak nol (246 Catatan diperiksa manual Auditor, 0 temuan); amar A-12 | diterapkan: empat periksa universal atas `catatan` di `cek_sendiri.py` plus 8 uji paket; 144 Catatan Buku 01 dan 102 Catatan Buku 03 memberi 0 temuan baru |
+| Cacat pada amar Auditor | Bagian 8: 2.6, N-1, dan 1.2(d) DITERIMA sebagai ralat Auditor sendiri; 3.3, 1.2(f), dan 3.1 DITOLAK dengan bukti berkas dan kode | tidak ada tindakan atas yang ditolak; yang diterima sudah tercermin pada field |
+
+Perkara yang diangkat Auditor kepada Operator dan sudah diputus 2026-10-17: P-1 (pemilik
+rujukan identitas trigonometri) = OPSI A `Buku 01 Bab 15 sampai Bab 16`, diterapkan oleh
+`terapkan_p1_rujukan_trigonometri.py` dan tabel `KOREKSI_P1` di `bangun_spec_b03.py`;
+P-2 (Pasal 5 minimum 12 buku per file) = CABUT, panduan diselaraskan di empat tempat dan
+suite uji tidak lagi mempunyai uji yang di-skip; P-4 (urutan pengesahan Buku 02) =
+LANJUTKAN mengisi 19 bab. Yang masih terbuka: P-3 (status kekosongan `Fokus`/`Capaian`/
+`Batas bab` di spec) dan P-5 (tidak ada registri judul 36 buku sesudah `Calculus.md`
+dihapus, sehingga 90 rujukan bernomor bab ke luar Kluster 1 berstatus TAK TERVERIFIKASI di
+`LEDGER_RUJUKAN_LINTAS_BUKU.md`).
+
 ```

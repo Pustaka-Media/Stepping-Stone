@@ -43,7 +43,7 @@ KELUAR = os.path.join(HERE, "calc_b2.json")
 PENANDA_TUNDA = "MENUNGGU PENGESAHAN AUDITOR"
 # Amar A-16 (laporan audit enam lensa ronde 12, T6-4): selama struktur Buku 02 belum
 # disahkan, skrip ini tidak boleh menulis spec produksi yang dapat langsung di-`run`.
-# Penanda sah hanya boleh dinaikkan oleh sagahkan_struktur_b02.py, yang menjalankan
+# Penanda sah hanya boleh dinaikkan oleh sahkan_struktur_b02.py, yang menjalankan
 # syarat (i)-(ii) T6-3 lebih dulu dan mencatat suntingannya.
 PENANDA_SAHAH = "DISAHKAN AUDITOR"
 KELUAR_TUNDA = KELUAR + ".TUNDA"
@@ -244,7 +244,7 @@ def main():
         print(f"   (ii) bangun_spec_b02.py lalu suntik_b02.py dijalankan berurutan dan sha")
         print(f"        calc_b2.json + gabung_123.json dicatat pada ronde yang sama;")
         print(f"   (iii) penanda dinaikkan menjadi '{PENANDA_SAHAH} ...' HANYA lewat")
-        print(f"        sagahkan_struktur_b02.py, yang memeriksa (i)-(ii) dan mencatat")
+        print(f"        sahkan_struktur_b02.py, yang memeriksa (i)-(ii) dan mencatat")
         print(f"        suntingannya di berkas indeks.")
         return KODE_TUNDA
     return 0

@@ -6,8 +6,8 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `44439f3fff1c51b5f2c00e2521d029abd86a6121`
-- Remote: `44439f3fff1c51b5f2c00e2521d029abd86a6121`
+- HEAD saat manifes dibuat: `2bc604139e858f263d12229438a44c54aafa9849`
+- Remote: `2bc604139e858f263d12229438a44c54aafa9849`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
@@ -36,54 +36,66 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | --- | ---: | ---: | --- | --- |
 | `AMAR_AUDITOR_B03_RONDE1.md` | 113 | 25834 | `8d2c330696e440ab592d8da8f050a33d1aa964e91e8e9603763934a4bae99199` | ASLI |
 | `ANGGARAN_R1_B03.md` | 96 | 5482 | `2fb3c104133af700ace989376ee45163cd9efe5b62a863a18ae52e868127ea78` | REKONSTRUKSI |
+| `CATATAN_BAB_SEMUA_BUKU_RONDE12.md` | 222 | 25497 | `e24addbd9c74efc12393297ffba27391df1840ea13ab7ab59d559126cd249e32` | ASLI |
 | `INDEKS_B02_RANCANGAN_EKSEKUTOR.md` | 344 | 31954 | `2d6db95d9878c54a1590d865c263244cb836ef173e4dab9e77cc6c950264e81e` | ASLI |
 | `INDEKS_B03_PENETAPAN_ULANG_2.md` | 302 | 31577 | `65791e8400c78fd1a818ef0b8757f7612df4dd6f32606a34e575b7b3f8b3cf45` | ASLI |
-| `INSTRUKSI_AUDIT_6_LENSA_B01_B02_B03.md` | 407 | 25783 | `725944cd6a68a07909e9e78a7bb03797b1d9d0db79ceb06a8cbdb157e6ff4706` | ASLI |
+| `INSTRUKSI_AUDIT_6_LENSA_B01_B02_B03.md` | 439 | 29185 | `d0758fb7fe761881faa98703775f7a2913b87b6f94d237e658367335dc6fe94c` | ASLI |
 | `JUMLAH_BAB_36_BUKU.md` | 78 | 3518 | `4b07b866999d855887580e1cb824e6dce996dad628e0aaadfefaeb74396cece6` | ASLI |
+| `LEDGER_RUJUKAN_LINTAS_BUKU.md` | 610 | 100685 | `7e1699ad1c3eaf50a330808c1ee31195d90302c6104a2ab1d01d411d58eebde8` | ASLI |
 | `PERMINTAAN_INDEKS_BUKU_03.md` | 155 | 8158 | `5c0e4d4ab0d1fd948f6d6ec8db2bfb8d9aab7677492b273c4deb2036e6b5a22d` | ASLI |
 | `PETA_KATALOG_CALCULUS.md` | 135 | 11663 | `24f104daf4e0a93038124efdb530c3b159c80c68a51d540db001f4c680ac456e` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_10.md` | 1022 | 127828 | `a02682224b3f8ab35368a5c09e598b4903066aa35df3e2080de8f8dbfa6eb512` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_10_CATATAN.md` | 10 | 502 | `f7ebfa5e9517bcdfa62360ac2f4f51b8997c2d455e288da5a345c088b820b16b` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7.md` | 716 | 87876 | `06817f545549386121554e4b8a64339d502127ceea6800a22597ffac476f1130` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_7_CATATAN.md` | 10 | 498 | `b5b9f24364fe7d532ee346eee7f0b4a1bdd7e458319dcd3ea2411d7e3911db7f` | REKONSTRUKSI |
-| `README_STATUS_PEMULIHAN.md` | 1468 | 85797 | `064d8d50257ae68cd4384db78e4fa7ab28bb5ef6dd1d8eae63903a1301d30940` | ASLI |
-| `SAMPEL_ACAK_RONDE3.md` | 153 | 8930 | `d105d61b7953564eb0d80c979f6bb9e9e65d47aca82de8dacbfd9e7f607057e5` | REKONSTRUKSI |
-| `STATUS_FIELD_KATALOG_CALCULUS.md` | 82 | 6853 | `4cd51a823a259abfb0ff65278c1c7afa1955a6c2c75de6f946895224912164e9` | REKONSTRUKSI |
+| `README_STATUS_PEMULIHAN.md` | 1569 | 93801 | `96825566f33b5d732261f6f9d14a5e8412f4ddf9b6b04d5347d867bf96d53d70` | ASLI |
+| `SAMPEL_ACAK_B1_RONDE12.md` | 494 | 25582 | `94feb167f3c473cfbd45bb33fee7143796dd31b3a7e6f7d6463eaf82d51e92b7` | ASLI |
+| `SAMPEL_ACAK_B2_RONDE12.md` | 74 | 5504 | `4d0480d5205fe3926c382734fde762105ce57179209f448c2e0fbde99292ae84` | ASLI |
+| `SAMPEL_ACAK_B3_RONDE12.md` | 354 | 23382 | `075b3679086992a1c42a3c736e13dcba4a73f382a95cd88b8b5bd55173634b98` | ASLI |
+| `SAMPEL_ACAK_RONDE3.md` | 353 | 23187 | `87c2195eec29c7f779ffd3f0306308e36642b68b38949d4dc15d45584ac89e99` | REKONSTRUKSI |
+| `STATUS_FIELD_KATALOG_CALCULUS.md` | 82 | 6853 | `ce8e95d27bfa2baefa14586e361753e4244057953e29aad72a1c577ce9d0fab1` | REKONSTRUKSI |
 | `aljabar_layout_lama.json` | 32869 | 2873093 | `9884b99a51419f41672e9d2e039859698d0283987f72dd17c6479b15adaf2caf` | REKONSTRUKSI |
-| `angka_acuan_b03.md` | 2986 | 271318 | `e9f7e945e6962b34fa005696a4b2ade73dfb997445fa8fb34273a8076c803601` | REKONSTRUKSI |
+| `angka_acuan_b03.md` | 3002 | 273197 | `aa10f856de4d37b59f398f4b7946ce0d97a0a9cfd1744465064e633260f88b93` | REKONSTRUKSI |
 | `b02_brief_01_03.py` | 231 | 45868 | `3cdda564dc2929b20a6a192f5a490aa24af594a3362ebcb3e0bd213c59a82188` | BERSUMBER |
-| `b03_brief_01_02.py` | 143 | 23071 | `4add4f827cf6a06b2ae76a63064190980ff2801df618a637d95a0917eb54a3d8` | BERSUMBER |
+| `b03_brief_01_02.py` | 143 | 23391 | `9aa2e1a734ceda8cb8ab2bb7dd3095d901fd84e594806759d075a94ef8b09023` | BERSUMBER |
 | `b03_brief_03.py` | 71 | 11294 | `83a8e899f1812057b6c5e21c33da7255c5570b903291cb074170db8a64a895da` | BERSUMBER |
-| `b03_brief_04_06.py` | 201 | 34039 | `cc056a27045e17500500c47840f283fc5b84d1d24ed930cfc9df0e6a2a3cca49` | BERSUMBER |
-| `b03_brief_07.py` | 95 | 14139 | `cdd3f216b7765f0d399446acdcdb16fb6ee31099b5d0fdbe907cd7114283ee56` | ASLI |
+| `b03_brief_04_06.py` | 201 | 34071 | `9d5508b082e3c2e4fec530555477c2020a4124050051686cc7bd0710e4718aab` | BERSUMBER |
+| `b03_brief_07.py` | 95 | 14109 | `0fdcf8a4540374b285fdd18be32bd1791ca1b54ed47610ad77db7695a5a241f1` | ASLI |
 | `b03_brief_08.py` | 95 | 14106 | `9be8808531ac3f832fb06a3f0edf00791f2dabae36f1bdbaf6ebd85f45a14eb3` | ASLI |
 | `b03_brief_09.py` | 99 | 14052 | `be407d115b0e26e5ffd477f8408201b1f1f056eb7fa3d7cf48e1b3929c04519b` | ASLI |
 | `b03_brief_10.py` | 96 | 14011 | `2d1460e4456c9be323aca45616b6e2950d713314d70704095cc769aca11edbb2` | ASLI |
 | `b03_brief_11_13.py` | 229 | 37278 | `0688dd079763a39102e2c697f04d68c7b5a47e9d8b0961085065402029889f5f` | BERSUMBER |
-| `b03_brief_14_16.py` | 237 | 46425 | `96daa11794a0185381832b0aa22d9df496ddfcf7ce25e797cdfc790dd18b2f2f` | BERSUMBER |
-| `b03_brief_17.py` | 104 | 17412 | `264ec39ce409b2efde7c691224dcfeca80ea6e3e6dec4546987eeb8f4e24b820` | BERSUMBER |
-| `bangun_acuan.py` | 396 | 19393 | `8133f9ae4216ed95f4a830f0fb6fb724d2d2d83ecae0174d2356bb30db1ac897` | REKONSTRUKSI |
+| `b03_brief_14_16.py` | 237 | 46424 | `d10806cf0917f968d5947b8aae3df94cbdb65b1920498aba3425dd51c3668890` | BERSUMBER |
+| `b03_brief_17.py` | 104 | 17875 | `bb96d24cee154d7e8cff7ea20034c55cd534c8293b2724161bb5e12c6f68cedc` | BERSUMBER |
+| `bangun_acuan.py` | 471 | 22974 | `4a5e4cc516d5a258c19d5c56ba014472bcb6ebd384c80b2b2679594aa494f19e` | REKONSTRUKSI |
 | `bangun_anggaran_r1.py` | 159 | 7485 | `548555296d703b4200c1dbef1be5fa62463b0435f13048669479b488134ab473` | ASLI |
-| `bangun_catatan_bab.py` | 284 | 30028 | `2f807da56927892f95b76c8f9369d1f40ce850cce864d527044664a4a11a779e` | ASLI |
+| `bangun_catatan_bab.py` | 289 | 30417 | `1ca58070586b87913c59efe0a0d451a4233f589780897063595ed93101bfb6b5` | ASLI |
 | `bangun_catatan_subbab.py` | 351 | 13713 | `7479880e7bff58dfc9ba1d86e73ea30bd159c663e714df5614b99f35e0abcc49` | ASLI |
-| `bangun_daftar_tunggu.py` | 177 | 7187 | `fbe179395fc0e7ef0adfbc5e3871c9dba2b6d32ee9f7f574c051444bf59999b5` | REKONSTRUKSI |
-| `bangun_manifes.py` | 265 | 31779 | `a70df87c6bb38ba24777e6125734f799e163eeeb10953421c6bfc441924f6dec` | ASLI |
+| `bangun_daftar_tunggu.py` | 251 | 11389 | `0ea3a3fa96b0a462fa4dafe997b9686bd4fdce8b7fad90a5d286018c289f4677` | REKONSTRUKSI |
+| `bangun_ledger_rujukan.py` | 344 | 18143 | `049f9a0776dd87771aab3f6a80758625eae21357dbc08896e8095688c327e65d` | ASLI |
+| `bangun_manifes.py` | 388 | 43077 | `35b810c5f3d87a900d4952fc6cc0476870b513cc96fb87ebbff24169e1c2fb43` | ASLI |
 | `bangun_pratinjau.py` | 167 | 8250 | `681aade51fb34e2576d38b079333e58f9f71b6223b520bd7a81c2e8bd6523e30` | ASLI |
-| `bangun_spec_b02.py` | 217 | 9798 | `a52b6384b1dac46bca18dba73cecfa04d886b23dda28958633ee10478c8b3455` | ASLI |
-| `bangun_spec_b03.py` | 162 | 7027 | `8b402df2f22483560254d36f35612017716ebdd985d10c0879c7edc5478da952` | ASLI |
-| `buat_sampel_acak.py` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | ASLI |
-| `calc_b1.json` | 2183 | 336757 | `99dd44854860b40bb79416c09b9cbc70bfb3e15acc57605ee8bf7be0c19fb7da` | PULIH |
+| `bangun_spec_b02.py` | 254 | 11879 | `0d9394a39980dda3481c2ced59e35d3a7f8168ceda45fcb96110baafc075bdf3` | ASLI |
+| `bangun_spec_b03.py` | 215 | 10221 | `0d0a504b40d8edf7f5237b2d014460c1a7f790630180f386f81eb162dd881b7e` | ASLI |
+| `bangun_topik_sintesis.py` | 102 | 4819 | `9aa4ed5ea8550fe8d203368ab0de090be50e0e7572e41ff8f766c98ad6141bf6` | ASLI |
+| `buat_sampel_acak.py` | 192 | 8037 | `3840febee8b3f513df23b7945fb1c79fdbad27490f96c2fbdd53072c833e1c2e` | ASLI |
+| `buat_sampel_acak.py.ronde11` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | PULIH |
+| `cakupan_rehitung_b03.json` | 5572 | 146841 | `4e8b6a054241fe4f0b6b0f7cd46bacf9ef52f62727a44a165bc83dd258da2810` | ASLI |
+| `calc_b1.json` | 2183 | 336711 | `4f6b78ba20b71be6e3acf4bccd12d313f49895ad790b5a1828f4cfed451f9254` | PULIH |
 | `calc_b2.json` | 2002 | 121360 | `2458f92bcdb0551b2ac9572ef1bcefaf54f93a8c192a0aef32214f10548ebcaa` | REKONSTRUKSI |
-| `calc_b3.json` | 1552 | 298614 | `7587664b9e2aa84c875c334b99204fc10ba2014409968cb440bec3f32187f2b3` | REKONSTRUKSI |
+| `calc_b2.json.TUNDA` | 2002 | 81712 | `9761911139ab855a9cd492d6fc920a518f3b3563d92449aeee9e6f384816560c` | ASLI |
+| `calc_b3.json` | 1552 | 299548 | `90431127b0b4f0171c4348fdd424c964684fda10de1c57e301b73a942812fa11` | REKONSTRUKSI |
 | `cek_field_b02.py` | 238 | 10096 | `35e56bfcaf418e87111bcdf30109d69ed75b668a4b9f9adcb4b298927492ce66` | ASLI |
 | `cek_field_b03.py` | 247 | 10947 | `b3507da8c4b4c175b8cfad4e9a142523abbf13ffc904769154b46ec946f59fa4` | ASLI |
-| `cek_sendiri.py` | 237 | 13056 | `5dad19d6dd082923b8b4f22f7dbe7b2b36fa50341d9c8ddfd985b8cf0fb2519d` | PULIH |
-| `daftar_tunggu_kluster1.md` | 129 | 4851 | `54d0286502e5fbefa468af6eb5bb6c7f8c5d03dc07ebebb499cdea0144d1f119` | REKONSTRUKSI |
-| `gabung_123.json` | 5728 | 756567 | `6ef55786a78eae6ff50d2ae1cb8221f521d4a7cbee2cf10136f5ec8580e7ea34` | REKONSTRUKSI |
-| `gabung_13.json` | 3730 | 635310 | `bb2230f6f585186582b05bf5276fae5dfbbde2c4e3df50f4f2cd291675039de0` | REKONSTRUKSI |
+| `cek_sendiri.py` | 371 | 20737 | `8e3dd0ec1a32f450d32af7dcb926c7ff97af6c90956ba20ea55019395a20418e` | PULIH |
+| `cek_sendiri.py.ronde11` | 237 | 13056 | `5dad19d6dd082923b8b4f22f7dbe7b2b36fa50341d9c8ddfd985b8cf0fb2519d` | PULIH |
+| `daftar_tunggu_kluster1.md` | 139 | 6057 | `d2bc3d3d2d4a63ea9db20f3588d2206fa6d31257e8b03d4fedea01b4ed29d920` | REKONSTRUKSI |
+| `gabung_123.json` | 5728 | 757455 | `33459363245abd5eb393084517e4379ef7a59530bc6a79440932f20d02b49476` | REKONSTRUKSI |
+| `gabung_13.json` | 3730 | 636198 | `665d97f426b3be5d0a9af3257acb2fd43b16bb99b594c4172a21260e9f6d1211` | REKONSTRUKSI |
 | `indeks_b03.py` | 267 | 12785 | `9a6620eecf4435fe558455cbd5a245b4999528fd820ebe9b3e8a6b3c3d702b00` | REKONSTRUKSI |
 | `indeks_b03_inventaris.json` | 250 | 5098 | `7de14052068eb3ed5e548c3018111ce131affb9cf2cdf5fcdcc8f75fdb45191d` | REKONSTRUKSI |
 | `kandidat_angka_b03.json` | 221 | 4660 | `b95778a051a6400e1800186f765abab6a3f7c09981dc28e5e2a5426839361aaf` | REKONSTRUKSI |
+| `klausa_hasil_b03.json` | 5449 | 142626 | `158b5af2e3b081da74db4e80a9beb7ef98cfc64a0ecbab7a739d180a3da766e5` | ASLI |
 | `migrasi_buku01.py` | 235 | 10802 | `9655c32447535ad5384fe5af690a17a016f803dcec8ba0ba8fab3011ea802c6e` | ASLI |
 | `migrasi_spec_catatan.py` | 101 | 4016 | `57f9cae65845acc9d5893439d6d11c7e8e9fbb1e8d35193660e8f2a590ebe860` | ASLI |
 | `pasang_header_katalog.py` | 251 | 10379 | `cf9eab67665000a9b948101ad6c9505c3f5dbc76ef2fb63db14c221c02239748` | ASLI |
@@ -92,11 +104,17 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `rehitung_b03.py` | 185 | 7571 | `996359be48f8304f0f5c0a0462d9a70321a115bc9ffffeab8831456271aa2f0f` | REKONSTRUKSI |
 | `rekam_peta_katalog.py` | 226 | 9005 | `e06a0efcd5013498ded980f5cd7217e5283c25afd9fe174608699e578d1f2da5` | ASLI |
 | `ringkasan_tunggu_b1.json` | 13 | 425 | `054d8292f2d3f2eb1f76fd853c6041e729ae37e415d85882f50c749c6253d9b2` | REKONSTRUKSI |
+| `sahkan_struktur_b02.py` | 247 | 12617 | `a0894690a8788021f4a022af89c5d2a81b0d8b347a033d330fd0971313f86422` | ASLI |
 | `siapkan_target_b03.py` | 142 | 6251 | `0946fb6656a2767dcacf2d22f14d9e32f8ea364c25f46f012f0000c998c5a2f3` | ASLI |
 | `suntik.py` | 96 | 4074 | `096de3b0fb832768f43b708589eaff35c9b3c120e6e4baf36f99f3ca098a41d7` | PULIH |
 | `suntik_b02.py` | 104 | 4705 | `ead0420be65d7d926d7b04c124c23f5fc65a8613751ca90edbeb0d03483ecf6c` | ASLI |
 | `terapkan_amar_ronde1.py` | 413 | 25609 | `57a288d9b8433583ac1914c46f89b9d103edf1c763516dcfdb1956f0b4473574` | ASLI |
 | `terapkan_amar_ronde2.py` | 193 | 9059 | `b162e75344eb879a7e3f309a3c432fbfd1c4755175c1a26c9fd981b3b7a277a4` | ASLI |
+| `terapkan_p1_rujukan_trigonometri.py` | 127 | 6285 | `6b5845768015151d193236289133e0290d710903707c02be5c663b1a9dc10f1e` | ASLI |
+| `topik_sintesis_b01.json` | 107 | 2782 | `ca054f7f3365ae30c16b5d9c9ac5061c4e1ffc45d77433f41620e3e55e4738cd` | ASLI |
+| `topik_sintesis_b02.json` | 91 | 2171 | `027ddd7985629e7e3a7a2bd795e52a8df62e7ad049a5fa358d8b227d70df2ef7` | ASLI |
+| `topik_sintesis_b03.json` | 79 | 2149 | `7850b66dc1913a5ef2b95945acc7aa08789a6e59a002b276ca4f08770b1aa881` | ASLI |
+| `uji_bab_b03.py` | 275 | 13009 | `9f682f7b15299be0b0207230274089d29fda403c84e83f294a46f7d1d1dd31d0` | ASLI |
 | `uji_trig_b07.py` | 181 | 8760 | `38115cb014b27fba34067d905b62850478b047f0d6f98edbbdb9551389e3a391` | ASLI |
 | `ukur_status_katalog.py` | 275 | 11588 | `a6fbb0c090f88b00dc58043f1206250d91b748b80cf88f8b046a4b482d235063` | ASLI |
 
@@ -113,6 +131,10 @@ Rekaman amar Auditor atas Bab 1-6 yang Executor tulis dari suratnya. Sebagian bu
 
 Tabel kuota rujukan maju R1 per bab beserta aturan T-4 dan perkara terbuka A-6 melawan Q8i. Jangan disunting tangan.
 
+### `CATATAN_BAB_SEMUA_BUKU_RONDE12.md` - ASLI
+
+Seluruh Catatan bab tiga buku tanpa sampling, seperti yang diminta amar A-11 karena jumlahnya kecil dan pintu masuknya baru. Menyatakan dengan terus terang berapa yang belum dibangun.
+
 ### `INDEKS_B02_RANCANGAN_EKSEKUTOR.md` - ASLI
 
 Rancangan indeks Buku 02, 22 bab dan 110 subbab, dengan penanda MENUNGGU PENGESAHAN AUDITOR. Menyimpang dari standar baris 821 atas perintah tegas Operator ronde 11; delapan bab terkunci oleh rujukan yang sudah ada di calc_b1.json dan calc_b3.json.
@@ -128,6 +150,10 @@ Instruksi audit untuk Auditor atas ketiga Blueprint, tepat satu blok kode Markdo
 ### `JUMLAH_BAB_36_BUKU.md` - ASLI
 
 Tabel Auditor yang menetapkan 624 bab untuk 36 buku. Menggantikan hitungan 223 bab yang dinyatakan TIDAK SAH oleh T-2 karena rules.MIN_BAB_PER_BUKU 15 ditegakkan sebagai ERROR.
+
+### `LEDGER_RUJUKAN_LINTAS_BUKU.md` - ASLI
+
+Ledger rujukan lintas buku (amar A-13). Satu baris per kejadian rujukan dengan perujuk, sasaran, nomor bab yang diakui, padan bentuk untuk kaidah K-2, dan status TERVERIFIKASI, DI LUAR PENETAPAN, TAK TERVERIFIKASI, atau TANPA NOMOR BAB. Dicetak dari spec oleh bangun_ledger_rujukan.py, tidak pernah ditulis tangan. Memuat registri penetapan dua arah, termasuk penetapan milik Auditor (Buku 35 Bab 1-3 dan Buku 06 Bab 6-8), serta bagian tersendiri untuk dua rujukan telanjang Buku 15 di 4C dan Buku 29 di 4B.
 
 ### `MANIFES_ARTEFAK.md` - REKONSTRUKSI
 
@@ -161,6 +187,18 @@ Berkas pendamping pratinjau, berisi keterangan bahwa pratinjau bukan berkas targ
 
 Catatan status pemulihan, koreksi atas catatan Executor sendiri, dan riwayat enam galat perkakas.
 
+### `SAMPEL_ACAK_B1_RONDE12.md` - ASLI
+
+Sampel acak 10 persen field Buku 01 yang TERISI (amar A-11). Populasi dari calc_b1.json, benih tercetak di berkasnya.
+
+### `SAMPEL_ACAK_B2_RONDE12.md` - ASLI
+
+Sampel acak 10 persen field Buku 02 yang terisi (amar A-11); populasinya masih 150 field Bab 1-3.
+
+### `SAMPEL_ACAK_B3_RONDE12.md` - ASLI
+
+Sampel acak 10 persen field Buku 03 (amar A-11). Memilih 85 field yang SAMA PERSIS dengan pembangkit ronde 11 pada benih yang sama, jadi reproduksibilitas terjaga meskipun sumber populasinya pindah dari berkas brief ke spec.
+
 ### `SAMPEL_ACAK_RONDE3.md` - REKONSTRUKSI
 
 Sampel ronde 3: 35 field dari populasi 350, benih 20261018, tersebar di Bab 1 sampai Bab 7. Isi fieldnya disalin apa adanya, bukan diringkas.
@@ -175,7 +213,7 @@ Cadangan isi Aljabar.md yang diekspor SEBELUM perkakas diubah ke layout Operator
 
 ### `angka_acuan_b03.md` - REKONSTRUKSI
 
-Tabel acuan hasil ekstraksi, 2.054 baris, 1.664 kejadian angka dan 182 nilai berbeda. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py.
+Tabel acuan hasil ekstraksi. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py. Jumlah baris dan kejadian angkanya berubah setiap kali field berubah, jadi angkanya tidak ditulis di sini (amar A-15); lihat keluaran bangun_acuan.py dan bagian Pengukuran.
 
 ### `b02_brief_01_03.py` - BERSUMBER
 
@@ -251,6 +289,12 @@ Penurun daftar tunggu dari calc_b1.json lewat cek_sendiri.py.
 
 Menjalankan: `python3 bangun_daftar_tunggu.py`
 
+### `bangun_ledger_rujukan.py` - ASLI
+
+Pembangkit LEDGER_RUJUKAN_LINTAS_BUKU.md (amar A-13). Mencetak regex dan korpusnya di kepala berkas keluaran supaya dapat dihitung ulang, dan melaporkan selisihnya dengan angka laporan audit T3-4 apa adanya.
+
+Menjalankan: `python3 bangun_ledger_rujukan.py   (membangun LEDGER_RUJUKAN_LINTAS_BUKU.md dari tiga spec)`
+
 ### `bangun_manifes.py` - ASLI
 
 Pembangun berkas ini. Mencatat ukuran, sha256 penuh, jumlah baris, status keaslian, dan perintah menjalankan tiap berkas. Berkas keluarannya tidak ikut didaftar karena hash sebuah berkas tidak dapat memuat hash dirinya sendiri.
@@ -275,23 +319,41 @@ Pembangun calc_b3.json dari blok indeks penetapan ulang. Menolak menulis bila sh
 
 Menjalankan: `python3 bangun_spec_b03.py`
 
+### `bangun_topik_sintesis.py` - ASLI
+
+Pembangkit sidecar topik wajib untuk Q8g (amar A-12). Mengambil daftar dari META[Cakupan] spec, bukan dari panduan dan bukan dari laporan audit, karena panduan tidak memuat daftar itu; selisih alamat sumbernya dicatat di dalam berkas ini dan di docstring-nya.
+
+Menjalankan: `python3 bangun_topik_sintesis.py [1 2 3]   (membangun topik_sintesis_b0N.json dari META[Cakupan] spec)`
+
 ### `buat_sampel_acak.py` - ASLI
 
 Pengambil sampel acak 10 persen field untuk spot-check Q8 Auditor yang diwajibkan laporan per ronde. Benihnya dicetak pada keluaran supaya Auditor dapat mereproduksi sampel yang sama persis.
 
-Menjalankan: `python3 buat_sampel_acak.py 3`
+Menjalankan: `python3 buat_sampel_acak.py semua 20261018   dan   python3 buat_sampel_acak.py catatan-bab`
+
+### `buat_sampel_acak.py.ronde11` - PULIH
+
+Salinan pembangkit sampel versi ronde 11, disimpan sebagai pembanding reproducibility. Argumen pertamanya nomor ronde dan populasinya hanya b03_brief_*.py.
+
+### `cakupan_rehitung_b03.json` - ASLI
+
+Keluaran uji_bab_b03.py: cakupan per bab, daftar klausa bernomor dengan status TERUJI atau PERLU_EKSPRESI, dan alasan satu baris untuk tiap bab di bawah gerbang atau bab konseptual.
 
 ### `calc_b1.json` - PULIH
 
-Spec Buku 01, dibangun ulang dengan export --buku 1. validate memberi 0 ERROR, 0 WARN, 125 INFO, persis baseline.
+Spec Buku 01, dibangun ulang dengan export --buku 1 lalu disunting lewat perkakas tercatat. Angka validate-nya ada di bagian Pengukuran (amar A-15); pada ronde 12 spec ini disentuh terapkan_p1_rujukan_trigonometri.py untuk putusan Operator P-1.
 
 ### `calc_b2.json` - REKONSTRUKSI
 
 Spec Buku 02 hasil bangun_spec_b02.py lalu disuntik b02_brief_01_03.py. Bab 1 sampai 3 terisi 150 field, Bab 4 sampai 22 masih kosong sehingga spec memuat 950 ERROR dan berkas targetnya belum dapat ditulis.
 
+### `calc_b2.json.TUNDA` - ASLI
+
+Spec Buku 02 hasil bangun_spec_b02.py selama status struktur belum disahkan (amar A-16). Berkas ini BUKAN masukan run; ia dipakai sahkan_struktur_b02.py untuk membuktikan spec produksi benar-benar berasal dari blok indeks.
+
 ### `calc_b3.json` - REKONSTRUKSI
 
-Spec Buku 03. Dibangun oleh bangun_spec_b03.py lalu diisi suntik.py dari b03_brief_*.py. Sejak T-11a spec wajib di-commit pada ronde yang sama ketika ia dibangun. validate memberi 500 ERROR belum diisi, 0 WARN, 60 INFO.
+Spec Buku 03. Dibangun oleh bangun_spec_b03.py lalu diisi suntik.py dari b03_brief_*.py, kemudian Catatan bab dan Catatan subbab dipasang dan suntik.py dijalankan ulang (rantai lima langkah). Sejak T-11a spec wajib di-commit pada ronde yang sama ketika ia dibangun. Angka validate-nya TIDAK ditulis di sini karena angka prosa terbukti basi (amar A-15); lihat bagian Pengukuran.
 
 ### `cek_field_b02.py` - ASLI
 
@@ -311,6 +373,10 @@ Penegak Q8 a-k, R1, R3, dan panjang baris indeks. Teruji identik: mereproduksi s
 
 Menjalankan: `python3 cek_sendiri.py calc_b1.json 1`
 
+### `cek_sendiri.py.ronde11` - PULIH
+
+Salinan cek_sendiri.py sebelum amar A-12, yaitu versi yang tidak membaca field catatan. Disimpan supaya selisih perilakunya dapat diukur, bukan diingat.
+
 ### `daftar_tunggu_kluster1.md` - REKONSTRUKSI
 
 Artefak wajib tiap ronde (M-4). 403 temuan, 48 memblokir, 8 kelas pada Buku 01. Jangan disunting tangan.
@@ -321,7 +387,7 @@ Spec gabungan Buku 01, 02, dan 03 hasil suntik_b02.py. Dipakai untuk menguji dup
 
 ### `gabung_13.json` - REKONSTRUKSI
 
-Gabungan Buku 01 dan Buku 03, dibangun ulang oleh suntik.py supaya uji keunikan Q8h dan uji R3 berjalan lintas buku. validate memberi 500 ERROR, 0 WARN, 105 INFO.
+Gabungan Buku 01 dan Buku 03, dibangun ulang oleh suntik.py supaya uji keunikan Q8h dan uji R3 berjalan lintas buku. Angka validate-nya ada di bagian Pengukuran, bukan di sini (amar A-15: berkas ini pernah tercatat 500 ERROR padahal keadaannya sudah 0 ERROR).
 
 ### `indeks_b03.py` - REKONSTRUKSI
 
@@ -336,6 +402,10 @@ Keluaran mesin indeks_b03.py, termasuk daftar 20 alamat lintas buku yang benar-b
 ### `kandidat_angka_b03.json` - REKONSTRUKSI
 
 10 ruas aritmetika yang dapat diuji mesin, masukan bagi rehitung_b03.py.
+
+### `klausa_hasil_b03.json` - ASLI
+
+Ledger klausa hasil Buku 03 (amar A-8, kaidah K-4). Satu catatan per klausa pada tiga label Contoh penerapan, Persamaan atau metode, dan Kesalahan umum yang memuat sedikitnya satu angka dan satu tanda relasi. Ekstraksi struktural tanpa penyaringan kata kunci; pemecah klausanya melindungi notasi selang seperti (1,9; 2).
 
 ### `migrasi_buku01.py` - ASLI
 
@@ -369,7 +439,7 @@ Menjalankan: `python3 periksa_sebelum_hapus.py   (kini mencetak TIDAK ADA; sumbe
 
 ### `rehitung_b03.py` - REKONSTRUKSI
 
-Penguji ulang angka. Cakupan 10 pernyataan dari 1327 kejadian angka, BUKAN pemulihan 116 pernyataan yang hilang. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py.
+Penguji ulang angka ruas delta dan epsilon. Cakupannya dicetak sendiri oleh skripnya dan tidak disalin ke sini (amar A-15); laporan audit ronde 12 T4-2 menilai cakupan itu terlalu sempit, sehingga amar A-8 dan A-9 menambah klausa_hasil_b03.json dan uji_bab_b03.py. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py yang kini dipakai ulang uji_bab_b03.py.
 
 Menjalankan: `python3 rehitung_b03.py`
 
@@ -382,6 +452,12 @@ Menjalankan: `python3 rekam_peta_katalog.py   (kini mencetak TIDAK ADA; sumberny
 ### `ringkasan_tunggu_b1.json` - REKONSTRUKSI
 
 Ringkasan mesin dari daftar tunggu, untuk pembandingan cepat antar ronde.
+
+### `sahkan_struktur_b02.py` - ASLI
+
+Satu-satunya jalan menaikkan status pengesahan struktur Buku 02 (amar A-16, syarat T6-3 iii). Menjalankan lima gerbang lebih dulu, mencetak angka yang diukurnya, menolak tanpa menulis bila satu gerbang gagal, lalu menulis Bagian 7 catatan pengesahan dan memverifikasi ulang bahwa sha256 blok indeks 231 baris tidak berubah.
+
+Menjalankan: `python3 sahkan_struktur_b02.py   (menolak dan tidak menulis bila satu gerbang T6-3 gagal)`
 
 ### `siapkan_target_b03.py` - ASLI
 
@@ -411,6 +487,30 @@ Penerap enam suntingan amar ronde 2: A-4, penarikan 1.3 dua kali, A-5, perapian 
 
 Menjalankan: `python3 terapkan_amar_ronde2.py   (historis; sudah diterapkan pada commit 4840e4c)`
 
+### `terapkan_p1_rujukan_trigonometri.py` - ASLI
+
+Penerap putusan Operator atas perkara P-1 (opsi A). Idempoten, dijaga count(lama)==1, dan mencetak dua butir Buku 01 yang SENGAJA tidak dialihkan beserta alasannya: keduanya batas milik Buku 01 sendiri sehingga rujukan ke Buku 01 Bab 15-16 akan menyangkal dirinya sendiri.
+
+Menjalankan: `python3 terapkan_p1_rujukan_trigonometri.py   (idempoten; sesudahnya jalankan rantai lima langkah Buku 03)`
+
+### `topik_sintesis_b01.json` - ASLI
+
+Sidecar Q8g Buku 01: 24 kelompok konsep wajib dari META[Cakupan], bab_sintesis null karena tidak ada bab berjudul Sintesis, jadi Q8g dilaporkan TIDAK BERLAKU untuk buku ini.
+
+### `topik_sintesis_b02.json` - ASLI
+
+Sidecar Q8g Buku 02: 20 topik dari META[Cakupan] berbentuk daftar koma (spec Buku 02 tidak memuat daftar bernomor), bab sintesis Bab 22.
+
+### `topik_sintesis_b03.json` - ASLI
+
+Sidecar Q8g Buku 03: 17 kelompok konsep wajib bernomor dari META[Cakupan], bab sintesis Bab 17. Inilah daftar 17 topik yang disebut laporan audit ronde 12 T2-2.
+
+### `uji_bab_b03.py` - ASLI
+
+Generalisasi uji_trig_b07.py menjadi penghitung ulang per bab (amar A-9). Memakai tabel Bab 7 dengan mengimpornya supaya hanya ada satu sumber kebenaran, menjalankan rehitung_b03.py sebagai subprocess, dan membaca tabel tambahan dari tabel_uji_bab_b03.py bila ada. Klausa yang tidak tercetak ekspresinya tetap bernomor sebagai PERLU_EKSPRESI. Gerbang A-9 (>=25 pernyataan teruji per bab komputasional) dicetak apa adanya termasuk bab yang belum memenuhinya, dan kode keluarnya 1 selama gerbang itu gagal.
+
+Menjalankan: `python3 uji_bab_b03.py   atau   python3 uji_bab_b03.py --bab 7   (laporan cakupan rehitung per bab + cakupan_rehitung_b03.json)`
+
 ### `uji_trig_b07.py` - ASLI
 
 Penghitung ulang angka trigonometri Bab 7 langsung dari math.sin, math.cos, math.tan, dan math.pi. Menguji dua arah: nilainya dihitung lalu stringnya dicari pada field yang disebut, sehingga suntingan angka tanpa hitung ulang akan gagal. Dibuat karena rehitung_b03.py tidak menjangkau Bab 7 yang tidak memuat delta maupun epsilon.
@@ -437,21 +537,20 @@ Menjalankan: `python3 ukur_status_katalog.py   (dukung --cetak untuk tidak menul
    kluster 468 karakter. Sha256 terakhirnya 59218501afbb2022... dan keadaannya dapat
    dipulihkan dari riwayat git commit 0f09831.
    Katalog kini seluruhnya berupa 36 berkas per-buku pada
-   `Calculus/<kluster>/Blueprint Buku NN.md`, dan sejak layout Operator 2026-10-16
-   semuanya bervalidasi 0 ERROR dengan total 155 WARN dan 125 INFO, dan angka itu stabil
-   lintas dua kali pengukuran. WARN Pasal 5 sudah tidak ada lagi karena pasal itu dicabut.
-   Rincian 155 WARN: 120 Catatan subbab Buku 01 yang belum diisi, dan 35 kerangka kosong
-   pada berkas yang belum punya bab. Ke-24 Catatan bab Buku 01 sudah dibangun, jadi tidak
-   lagi menyumbang WARN.
-   Buku 01 terisi penuh 1.200 field Brief dan 24 Catatan bab, Buku 03 berheader kanonik
-   dengan 500 field Bab 1-10 terisi dan isi menunggu 350 field Bab 11-17, dan 34 sisanya kerangka kosong satu baris judul.
+   `Calculus/<kluster>/Blueprint Buku NN.md`. Angka validasi dan pengisian field TIDAK
+   ditulis sebagai prosa di sini lagi: bagian Pengukuran di bawah mencetak keluaran
+   `validate` untuk tiap berkas target dan `ukur_status_katalog.py` mencetak jumlah
+   field serta Catatan yang terisi (amar A-15, kaidah K-5). Prosa lama di tempat ini
+   pernah menyatakan Buku 03 berisi 500 field Bab 1-10, dan itu sudah tidak benar sejak
+   ronde 11.
    `Aljabar.md` dilindungi Operator dari penghapusan, tetapi ikut dikonversi ke layout
    baru sesuai putusan `semua_berkas`. Isinya terbukti tidak berkurang: 24 buku, 360 bab,
    1.802 subbab, dan 18.020 field Brief sama persis seperti sebelumnya. Sha256 berubah
-   dari e97f80693588113e... menjadi e88bcd307274632d... dan kini 36.855 baris dengan
-   0 ERROR dan 2.162 WARN yang seluruhnya Catatan kosong, yaitu 360 Catatan bab dan
-   1.802 Catatan subbab. Baseline lama 0 ERROR 0 WARN 0 INFO dengan itu GUGUR dan
-   tidak boleh lagi dipakai sebagai acuan.
+   dari e97f80693588113e... menjadi e88bcd307274632d... Seluruh WARN-nya adalah Catatan
+   kosong; jumlahnya dicetak bagian Pengukuran dan oleh ukur_status_katalog.py, bukan
+   ditulis sebagai prosa di sini (amar A-15). Baseline lama 0 ERROR 0 WARN 0 INFO GUGUR
+   dan tidak boleh lagi dipakai sebagai acuan. Berkas ini tidak boleh disunting: uji
+   paket tests/test_roundtrip.py membacanya dan membuktikan 24 bukunya kanonik.
 3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3
    angka 8.
 
@@ -465,3 +564,46 @@ sejak T-11a wajib di-commit pada ronde yang sama ketika dibangun. Bagian ini dit
 supaya manifes ronde lama tidak lagi dibaca sebagai keadaan yang berlaku.
 `PERMINTAAN_INDEKS_BUKU_03.md` tetap disimpan sebagai rekaman bahwa permintaan itu
 pernah diajukan dan sudah dijawab Auditor.
+
+## Pengukuran pada saat manifes ini dibuat (amar A-15, kaidah K-5)
+
+Seluruh angka di bagian ini adalah **keluaran perintah yang dijalankan saat manifes
+dibangun**, bukan prosa yang disalin dari ronde lama. Bila sebuah angka di bagian lain
+manifes ini bertentangan dengan bagian ini, bagian ini yang menang dan angka prosa itu
+wajib dibuang pada pembangunan berikutnya.
+
+### Validasi spec dan berkas target
+
+| Berkas | Keluaran `validate` |
+| --- | --- |
+| `calc_b1.json` | Ringkasan: 0 ERROR, 0 WARN, 125 INFO |
+| `calc_b2.json` | Ringkasan: 950 ERROR, 132 WARN, 30 INFO |
+| `calc_b3.json` | Ringkasan: 0 ERROR, 0 WARN, 155 INFO |
+| `gabung_13.json` | Ringkasan: 0 ERROR, 0 WARN, 147 INFO |
+| `gabung_123.json` | Ringkasan: 950 ERROR, 132 WARN, 127 INFO |
+| `Blueprint Buku 01.md` (target) | Ringkasan: 0 ERROR, 0 WARN, 125 INFO |
+| `Blueprint Buku 02.md` (target) | Ringkasan: 0 ERROR, 1 WARN, 0 INFO |
+| `Blueprint Buku 03.md` (target) | Ringkasan: 0 ERROR, 0 WARN, 155 INFO |
+| `Aljabar.md` (dilindungi Operator) | Ringkasan: 0 ERROR, 2162 WARN, 0 INFO |
+
+### Penegak dan perkakas
+
+- `cek_sendiri Buku 01`: Ringkasan cek_sendiri: 403 temuan, 48 memblokir (kode keluar 1)
+- `cek_sendiri Buku 02`: Ringkasan cek_sendiri: 964 temuan, 950 memblokir (kode keluar 1)
+- `cek_sendiri Buku 03`: Ringkasan cek_sendiri: 0 temuan, 0 memblokir (kode keluar 0)
+- `cek_field_b03`: PUTUSAN: BERSIH (kode keluar 0)
+- `cek_field_b02`: BERSIH: tidak ada temuan. (kode keluar 0)
+- `uji_bab_b03 (gerbang A-9)`: total pernyataan teruji : 53 | meleset: 0; PUTUSAN: TIDAK ADA YANG MELESET, tetapi gerbang A-9 BELUM terpenuhi pada Bab [1, 2, 3, 4, 5, 6, 8, 9] (kode keluar 1)
+- suite uji TOLS_BAGUN_BLUEPRINT: `OK | kode keluar 0`
+
+### Artefak terukur lain
+
+- `klausa_hasil_b03.json`: jumlah = 263
+- `cakupan_rehitung_b03.json`: total_teruji = 53
+- `LEDGER_RUJUKAN_LINTAS_BUKU.md`: 610 baris
+- `topik_sintesis_b03.json`: jumlah_topik = 17
+- `topik_sintesis_b02.json`: jumlah_topik = 20
+- `topik_sintesis_b01.json`: jumlah_topik = 24
+- `SAMPEL_ACAK_B1_RONDE12.md`: 120 field tersampel
+- `SAMPEL_ACAK_B2_RONDE12.md`: 15 field tersampel
+- `SAMPEL_ACAK_B3_RONDE12.md`: 85 field tersampel

@@ -1,0 +1,5573 @@
+{
+  "dibangun_oleh": "uji_bab_b03.py (amar A-9, kaidah K-4)",
+  "gerbang": 25,
+  "bab_komputasional": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "total_teruji": 53,
+  "total_meleset": 0,
+  "gagal_gerbang": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "per_bab": {
+    "1": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 14,
+      "alasan": "klausa hasil terdaftar, ekspresi hitungnya belum dienkode; gerbang BELUM terpenuhi"
+    },
+    "2": {
+      "teruji": 2,
+      "meleset": 0,
+      "klausa_teruji": 3,
+      "perlu_ekspresi": 23,
+      "alasan": "baru ruas delta/epsilon dari rehitung_b03.py yang teruji; gerbang BELUM terpenuhi"
+    },
+    "3": {
+      "teruji": 8,
+      "meleset": 0,
+      "klausa_teruji": 4,
+      "perlu_ekspresi": 13,
+      "alasan": "baru ruas delta/epsilon dari rehitung_b03.py yang teruji; gerbang BELUM terpenuhi"
+    },
+    "4": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 21,
+      "alasan": "klausa hasil terdaftar, ekspresi hitungnya belum dienkode; gerbang BELUM terpenuhi"
+    },
+    "5": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 20,
+      "alasan": "klausa hasil terdaftar, ekspresi hitungnya belum dienkode; gerbang BELUM terpenuhi"
+    },
+    "6": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 18,
+      "alasan": "klausa hasil terdaftar, ekspresi hitungnya belum dienkode; gerbang BELUM terpenuhi"
+    },
+    "7": {
+      "teruji": 43,
+      "meleset": 0,
+      "klausa_teruji": 15,
+      "perlu_ekspresi": 2,
+      "alasan": null
+    },
+    "8": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 23,
+      "alasan": "klausa hasil terdaftar, ekspresi hitungnya belum dienkode; gerbang BELUM terpenuhi"
+    },
+    "9": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 12,
+      "alasan": "klausa hasil terdaftar, ekspresi hitungnya belum dienkode; gerbang BELUM terpenuhi"
+    },
+    "10": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 12,
+      "alasan": "bab konseptual (klasifikasi diskontinuitas), angka hanya penanda jenis"
+    },
+    "11": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 9,
+      "alasan": "bab konseptual (hukum aljabar limit), bukti bersifat bentuk umum"
+    },
+    "12": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 8,
+      "alasan": "bab konseptual (perilaku tak hingga), angka hanya ilustrasi arah"
+    },
+    "13": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 10,
+      "alasan": "bab konseptual (kekontinuan hasil operasi), tidak memuat hitungan baru"
+    },
+    "14": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 18,
+      "alasan": "bab konseptual (kriteria kemonotonan), argumen berbentuk syarat cukup"
+    },
+    "15": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 9,
+      "alasan": "bab konseptual (bentuk berulang), angka contoh sudah teruji di ruas Bab 3"
+    },
+    "16": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 18,
+      "alasan": "bab konseptual (teorema nilai ekstrem dan kekontinuan seragam), bukti eksistensi"
+    },
+    "17": {
+      "teruji": 0,
+      "meleset": 0,
+      "klausa_teruji": 0,
+      "perlu_ekspresi": 11,
+      "alasan": "bab sintesis, memakai ulang alat bab lain sehingga tidak menghasilkan angka baru"
+    }
+  },
+  "klausa": [
+    {
+      "id": "B3/1A [Contoh penerapan]#3",
+      "bab": 1,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "3,61) yang memberi kemiringan 3,9 dan berlaku untuk setiap x ≠ 2, sedangkan contoh kedua memakai sekan ke (2,01",
+      "angka": [
+        "3,61",
+        "3,9",
+        "2",
+        "2,01"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1A [Persamaan atau metode]#1",
+      "bab": 1,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "m(x) = (x² − 4)/(x − 2) = ((x − 2)(x + 2))/(x − 2) = x + 2 selama x ≠ 2, lalu substitusikan x = 1,9 yang memberi m = 3,9, kemudian x = 1,99 yang memberi m = 3,99, selanjutnya x = 1,999 yang memberi m = 3,999 sehingga m mendekati 4 = 2 + 2",
+      "angka": [
+        "4",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "1,9",
+        "3,9",
+        "1,99",
+        "3,99",
+        "1,999",
+        "3,999",
+        "4",
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1A [Kesalahan umum]#2",
+      "bab": 1,
+      "subbab": "A",
+      "label": "Kesalahan umum",
+      "klausa": "membagi dengan x − 2 tanpa menuliskan syarat x ≠ 2",
+      "angka": [
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1A [Kesalahan umum]#3",
+      "bab": 1,
+      "subbab": "A",
+      "label": "Kesalahan umum",
+      "klausa": "membaca kemiringan sekan tepat di x = 2 sebagai nilai yang terdefinisi",
+      "angka": [
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1B [Contoh penerapan]#1",
+      "bab": 1,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = 2x + 3 yang berlaku untuk setiap x real dengan f(0,96) = 4,92 dan f(1,04) = 5,08, sedangkan contoh kedua memakai g(x) = (x² − 4)/(x − 2) yang berlaku untuk x ≠ 2 dengan g(1,9) = 3,9 dan g(2,1) = 4,1",
+      "angka": [
+        "2",
+        "3",
+        "0,96",
+        "4,92",
+        "1,04",
+        "5,08",
+        "4",
+        "2",
+        "2",
+        "1,9",
+        "3,9",
+        "2,1",
+        "4,1"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1B [Persamaan atau metode]#1",
+      "bab": 1,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "f(x) = 2x + 3 memberi f(1) = 5 dan f(1,04) = 5,08 dengan selisih 0,08, sedangkan g(x) = (x² − 4)/(x − 2) tidak memuat g(2) tetapi g(1,99) = 3,99 dan g(2,01) = 4,01, lalu bandingkan keduanya dan simpulkan nilai sekitar g mendekati 4 = 2 + 2",
+      "angka": [
+        "2",
+        "3",
+        "1",
+        "5",
+        "1,04",
+        "5,08",
+        "0,08",
+        "4",
+        "2",
+        "2",
+        "1,99",
+        "3,99",
+        "2,01",
+        "4,01",
+        "4",
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1C [Contoh penerapan]#1",
+      "bab": 1,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai sin x / x yang berlaku untuk x ≠ 0 dalam radian dengan x = 0,1 memberi 0,99833417 dan x = 0,0001 memberi 1,00000000, sedangkan contoh kedua memakai 1/x yang berlaku untuk x > 0 dengan x = 10 memberi 0,1 dan x = 1000 memberi 0,001",
+      "angka": [
+        "0",
+        "0,1",
+        "0,99833417",
+        "0,0001",
+        "1,00000000",
+        "1",
+        "0",
+        "10",
+        "0,1",
+        "1000",
+        "0,001"
+      ],
+      "relasi": [
+        "=",
+        ">",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1C [Persamaan atau metode]#2",
+      "bab": 1,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "untuk sin x / x berlaku x = 0,1 memberi 0,99833417 dan x = 0,01 memberi 0,99998333 serta x = 0,001 memberi 0,99999983 sehingga dugaannya L = 1",
+      "angka": [
+        "0,1",
+        "0,99833417",
+        "0,01",
+        "0,99998333",
+        "0,001",
+        "0,99999983",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1D [Contoh penerapan]#1",
+      "bab": 1,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai g(x) = (x² − x − 6)/(x − 3) yang berlaku untuk x ≠ 3 dengan g(2,9) = 4,9 dan g(3,1) = 5,1, sedangkan contoh kedua memakai h(x) = (x² − 4)/(x − 2) yang berlaku untuk x ≠ 2 dengan h(1,999) = 3,999 dan h(2,001) = 4,001",
+      "angka": [
+        "6",
+        "3",
+        "3",
+        "2,9",
+        "4,9",
+        "3,1",
+        "5,1",
+        "4",
+        "2",
+        "2",
+        "1,999",
+        "3,999",
+        "2,001",
+        "4,001"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1D [Persamaan atau metode]#1",
+      "bab": 1,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "faktorkan pembilang menjadi (x − 3)(x + 2), lalu batalkan faktor (x − 3) dengan syarat x ≠ 3, kemudian tulis g*(x) = x + 2, selanjutnya substitusikan x = 2,9 yang memberi 4,9 dan x = 3,1 yang memberi 5,1 sehingga nilai sekitarnya menuju 5 = 3 + 2",
+      "angka": [
+        "3",
+        "2",
+        "3",
+        "3",
+        "2",
+        "2,9",
+        "4,9",
+        "3,1",
+        "5,1",
+        "5",
+        "3",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1D [Kesalahan umum]#1",
+      "bab": 1,
+      "subbab": "D",
+      "label": "Kesalahan umum",
+      "klausa": "membatalkan faktor sekutu tanpa menuliskan syarat x ≠ 3 sehingga domain fungsi melebar",
+      "angka": [
+        "3"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1D [Kesalahan umum]#2",
+      "bab": 1,
+      "subbab": "D",
+      "label": "Kesalahan umum",
+      "klausa": "menyatakan g(3) = 5 padahal g tidak terdefinisi di titik itu",
+      "angka": [
+        "3",
+        "5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1E [Contoh penerapan]#1",
+      "bab": 1,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = x + 2 yang berlaku untuk semua x real dengan f(2) = 4 dan f(1,99) = 3,99, sedangkan contoh kedua memakai g(x) = (x² − 4)/(x − 2) yang berlaku untuk x ≠ 2 dengan g(1,99) = 3,99 lalu g(2,01) = 4,01",
+      "angka": [
+        "2",
+        "2",
+        "4",
+        "1,99",
+        "3,99",
+        "4",
+        "2",
+        "2",
+        "1,99",
+        "3,99",
+        "2,01",
+        "4,01"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/1E [Persamaan atau metode]#1",
+      "bab": 1,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama hitung f(2) = 4, lalu perhatikan bahwa g(2) tidak ada, kemudian bandingkan nilai sekitarnya yaitu g(1,9) = 3,9 sama dengan f(1,9) = 3,9 dan g(2,1) = 4,1 sama dengan f(2,1) = 4,1, selanjutnya perkirakan kedua fungsi menuju 4 = f(2)",
+      "angka": [
+        "2",
+        "4",
+        "2",
+        "1,9",
+        "3,9",
+        "1,9",
+        "3,9",
+        "2,1",
+        "4,1",
+        "2,1",
+        "4,1",
+        "4",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2A [Contoh penerapan]#1",
+      "bab": 2,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = 2x + 3 di a = 1 dengan L = 5 yang berlaku untuk semua x real sehingga tantangan ε = 0,1 dijawab δ = 0,05",
+      "angka": [
+        "2",
+        "3",
+        "1",
+        "5",
+        "0,1",
+        "0,05"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2A [Contoh penerapan]#2",
+      "bab": 2,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai g(x) = x² di a = 2 dengan L = 4 yang berlaku untuk x pada selang [1",
+      "angka": [
+        "2",
+        "4",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2A [Contoh penerapan]#3",
+      "bab": 2,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "3] sehingga ε = 0,1 dijawab δ = 0,02",
+      "angka": [
+        "3",
+        "0,1",
+        "0,02"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2A [Persamaan atau metode]#1",
+      "bab": 2,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis tantangan ε > 0, lalu nyatakan jawaban δ > 0 sebagai fungsi epsilon, kemudian uji implikasi 0 < |x − a| < δ maka |f(x) − L| < ε untuk f(x) = 2x + 3, selanjutnya periksa bahwa δ = ε/2 tidak memuat x, dan simpulkan urutan kuantornya sah",
+      "angka": [
+        "0",
+        "0",
+        "0",
+        "2",
+        "3",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2A [Kesalahan umum]#3",
+      "bab": 2,
+      "subbab": "A",
+      "label": "Kesalahan umum",
+      "klausa": "menuliskan |x − a| < δ tanpa syarat 0 < |x − a| sehingga titik a sendiri ikut teruji",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2B [Contoh penerapan]#1",
+      "bab": 2,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai δ = 0,05 di sekitar a = 1 yang memberi selang (0,95",
+      "angka": [
+        "0,05",
+        "1",
+        "0,95"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2B [Contoh penerapan]#2",
+      "bab": 2,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "1,05) dan berlaku untuk x ≠ 1, sedangkan contoh kedua memakai ε = 0,1 di sekitar L = 5 yang memberi pita (4,9",
+      "angka": [
+        "1,05",
+        "1",
+        "0,1",
+        "5",
+        "4,9"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2B [Contoh penerapan]#3",
+      "bab": 2,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "5,1) dan berlaku untuk nilai f(x) = 2x + 3 pada selang itu",
+      "angka": [
+        "5,1",
+        "2",
+        "3"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2B [Persamaan atau metode]#1",
+      "bab": 2,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uraikan |x − a| < δ menjadi −δ < x − a < δ, lalu tambahkan a pada ketiga ruas sehingga a − δ < x < a + δ, kemudian sisihkan x = a karena syarat 0 < |x − a|, selanjutnya uji ujung selang dengan δ = 0,05 di a = 1 yang memberi (0,95",
+      "angka": [
+        "0",
+        "0,05",
+        "1",
+        "0,95"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2B [Kesalahan umum]#2",
+      "bab": 2,
+      "subbab": "B",
+      "label": "Kesalahan umum",
+      "klausa": "lupa mengeluarkan x = a padahal definisi memakai syarat 0 < |x − a|",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2C [Contoh penerapan]#1",
+      "bab": 2,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = 2x + 3 di a = 1 dengan ε = 0,1 yang memberi δ = 0,05 serta berlaku untuk semua x real sehingga x = 1,04 menghasilkan f = 5,08 dengan selisih 0,08",
+      "angka": [
+        "2",
+        "3",
+        "1",
+        "0,1",
+        "0,05",
+        "1,04",
+        "5,08",
+        "0,08"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2C [Contoh penerapan]#2",
+      "bab": 2,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai g(x) = x² di a = 2 dengan ε = 0,1 yang memberi δ = 0,02 serta berlaku untuk x pada selang [1",
+      "angka": [
+        "2",
+        "0,1",
+        "0,02",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2C [Contoh penerapan]#3",
+      "bab": 2,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "3] sehingga x = 2,019 menghasilkan 4,076361",
+      "angka": [
+        "3",
+        "2,019",
+        "4,076361"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2C [Persamaan atau metode]#1",
+      "bab": 2,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "untuk f(x) = 2x + 3 tulis |f(x) − 5| = |2x − 2| = 2|x − 1|, lalu pilih δ = ε/2 sehingga 2|x − 1| < 2δ = ε",
+      "angka": [
+        "2",
+        "3",
+        "5",
+        "2",
+        "2",
+        "2",
+        "1",
+        "2",
+        "2",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2C [Persamaan atau metode]#2",
+      "bab": 2,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "untuk g(x) = x² batasi δ ≤ 1 agar |x + 2| ≤ 5, kemudian |x² − 4| = |x + 2||x − 2| ≤ 5|x − 2|, selanjutnya pilih δ = min(1",
+      "angka": [
+        "1",
+        "2",
+        "5",
+        "4",
+        "2",
+        "2",
+        "5",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2C [Kesalahan umum]#1",
+      "bab": 2,
+      "subbab": "C",
+      "label": "Kesalahan umum",
+      "klausa": "memilih δ = ε/5 untuk fungsi kuadratik tanpa pembatasan δ ≤ 1 sehingga taksiran |x + 2| ≤ 5 tidak sah",
+      "angka": [
+        "5",
+        "1",
+        "2",
+        "5"
+      ],
+      "relasi": [
+        "=",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2D [Contoh penerapan]#1",
+      "bab": 2,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama adalah bukti limit f(x) = 2x + 3 menuju 5 di a = 1 yang berlaku untuk setiap ε > 0 dengan δ = ε/2 sehingga ε = 0,1 memberi δ = 0,05",
+      "angka": [
+        "2",
+        "3",
+        "5",
+        "1",
+        "0",
+        "2",
+        "0,1",
+        "0,05"
+      ],
+      "relasi": [
+        "=",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2D [Contoh penerapan]#2",
+      "bab": 2,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua adalah bukti limit g(x) = 1/x menuju 1 di a = 1 yang berlaku untuk x pada selang (0,5",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "0,5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,5, 0,5"
+    },
+    {
+      "id": "B3/2D [Contoh penerapan]#3",
+      "bab": 2,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "1,5) dengan δ = min(0,5",
+      "angka": [
+        "1,5",
+        "0,5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,5, 1,5, 0,5"
+    },
+    {
+      "id": "B3/2D [Contoh penerapan]#4",
+      "bab": 2,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "ε/2) sehingga ε = 0,2 memberi δ = 0,1 dan x = 1,09 menghasilkan 0,917431",
+      "angka": [
+        "2",
+        "0,2",
+        "0,1",
+        "1,09",
+        "0,917431"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 1,09, 0,917431"
+    },
+    {
+      "id": "B3/2D [Persamaan atau metode]#1",
+      "bab": 2,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis target |2x + 3 − 5| < ε, lalu sederhanakan menjadi 2|x − 1| < ε, kemudian bagilah kedua ruas dengan 2 sehingga |x − 1| < ε/2, selanjutnya nyatakan δ = ε/2 = 0,05 saat ε = 0,1, dan simpulkan pilihan itu menjamin target untuk setiap ε > 0 karena pertidaksamaan ketat pada |x − 1| yang menahan ketatnya kesimpulan",
+      "angka": [
+        "2",
+        "3",
+        "5",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2",
+        "2",
+        "0,05",
+        "0,1",
+        "0",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2D [Kesalahan umum]#3",
+      "bab": 2,
+      "subbab": "D",
+      "label": "Kesalahan umum",
+      "klausa": "meninggalkan syarat 0 < |x − a| pada kalimat akhir pembuktian",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2E [Contoh penerapan]#1",
+      "bab": 2,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai δ₀ = 0,05 pada g(x) = x² di a = 2 dengan ε₁ = 0,1 yang gagal karena x = 2,049 memberi selisih 0,198401 dan berlaku untuk x pada selang [1",
+      "angka": [
+        "0,05",
+        "2",
+        "0,1",
+        "2,049",
+        "0,198401",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2E [Contoh penerapan]#3",
+      "bab": 2,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai δ = 0,002 pada ε₂ = 0,01 untuk memeriksa klaim bahwa delta itu memenuhi untuk setiap x dengan |x − 2| < δ, karena batas seragam 4δ + δ² = 0,008004 < 0,01 tidak tercapai pada selang terbuka sehingga x = 2,00195 dipakai sebagai saksi dekat ujung dengan |x − 2| = 0,00195 yang memberi 4,0078038025 dan selisih 0,0078038, berlaku pada selang yang sama",
+      "angka": [
+        "0,002",
+        "0,01",
+        "2",
+        "4",
+        "0,008004",
+        "0,01",
+        "2,00195",
+        "2",
+        "0,00195",
+        "4,0078038025",
+        "0,0078038"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2E [Persamaan atau metode]#1",
+      "bab": 2,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uji δ₀ = 0,05 pada ε₁ = 0,1 untuk g(x) = x² di a = 2, lalu periksa x = 2,049 yang memberi 4,198401 dengan selisih 0,198401 > 0,1 sehingga gagal, kemudian perbaiki dengan δ = min(1",
+      "angka": [
+        "0,05",
+        "0,1",
+        "2",
+        "2,049",
+        "4,198401",
+        "0,198401",
+        "0,1",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/2E [Persamaan atau metode]#2",
+      "bab": 2,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "ε/5) yang pada ε₂ = 0,01 memberi δ = 0,002, selanjutnya tegaskan jaminannya seragam karena |x² − 4| = |x − 2||x + 2| < δ(4 + δ) sehingga batas atasnya 4δ + δ² = 0,008004 < 0,01 untuk setiap x dengan |x − 2| < δ, dan simpulkan hanya delta yang dirumuskan dari epsilon yang sah",
+      "angka": [
+        "5",
+        "0,01",
+        "0,002",
+        "4",
+        "2",
+        "2",
+        "4",
+        "4",
+        "0,008004",
+        "0,01",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3A [Contoh penerapan]#1",
+      "bab": 3,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai a = 2 dengan δ = 0,1 yang berlaku untuk setiap x pada (1,9",
+      "angka": [
+        "2",
+        "0,1",
+        "1,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 1,9, 2, 0,1"
+    },
+    {
+      "id": "B3/3A [Contoh penerapan]#3",
+      "bab": 3,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "2,1), sedangkan contoh kedua memakai a = 2 dengan δ = 0,05 yang berlaku untuk x pada (1,95",
+      "angka": [
+        "2,1",
+        "2",
+        "0,05",
+        "1,95"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 1,9, 2, 2"
+    },
+    {
+      "id": "B3/3A [Persamaan atau metode]#1",
+      "bab": 3,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tetapkan a = 2 dan δ = 0,1, lalu tulis selang kiri (1,9",
+      "angka": [
+        "2",
+        "0,1",
+        "1,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 1,9, 2, 0,1"
+    },
+    {
+      "id": "B3/3A [Persamaan atau metode]#5",
+      "bab": 3,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "2,05), selanjutnya uji bahwa titik a = 2 sendiri tidak pernah termuat",
+      "angka": [
+        "2,05",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 2, 2, 2"
+    },
+    {
+      "id": "B3/3B [Contoh penerapan]#1",
+      "bab": 3,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai ⌊x⌋ di a = 1 yang berlaku untuk semua x real dengan ⌊0,99⌋ = 0 lalu ⌊1,01⌋ = 1, sedangkan contoh kedua memakai 1/x di a = 0 yang berlaku untuk x ≠ 0 dengan x = 0,01 memberi 100 dan x = −0,01 memberi −100",
+      "angka": [
+        "1",
+        "0,99",
+        "0",
+        "1,01",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0,01",
+        "100",
+        "0,01",
+        "100"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3B [Persamaan atau metode]#1",
+      "bab": 3,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "untuk ⌊x⌋ di a = 1 tulis pendekatan kiri x = 0,99 yang memberi ⌊0,99⌋ = 0, lalu pendekatan kanan x = 1,01 yang memberi ⌊1,01⌋ = 1, kemudian nyatakan L⁻ = 0 dan L⁺ = 1, selanjutnya simpulkan kedua limit satu sisinya ada walaupun nilainya berbeda",
+      "angka": [
+        "1",
+        "0,99",
+        "0,99",
+        "0",
+        "1,01",
+        "1,01",
+        "1",
+        "0",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3B [Kesalahan umum]#2",
+      "bab": 3,
+      "subbab": "B",
+      "label": "Kesalahan umum",
+      "klausa": "menganggap ⌊1⌋ = 1 sebagai nilai limit kanan padahal yang dibutuhkan adalah nilai di sekitar titik",
+      "angka": [
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3C [Contoh penerapan]#1",
+      "bab": 3,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai ⌊x⌋ di a = 1 yang berlaku untuk semua x real dengan L⁻ = 0 dan L⁺ = 1, sedangkan contoh kedua memakai 1/x di a = 0 yang berlaku untuk x ≠ 0 dengan x = 0,1 memberi 10 dan x = −0,1 memberi −10 sehingga kedua contoh menolak keberadaan limit dua sisi",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0,1",
+        "10",
+        "0,1",
+        "10"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3C [Persamaan atau metode]#2",
+      "bab": 3,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "untuk ⌊x⌋ di a = 1 diperoleh L⁻ = 0 dan L⁺ = 1 sehingga L⁻ ≠ L⁺, sedangkan untuk 1/x di a = 0 dari kanan nilainya melampaui setiap batas yang kita tetapkan dan dari kiri nilainya berada di bawah setiap batas yang kita tetapkan sehingga kedua sisinya tidak menuju bilangan yang sama",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3D [Contoh penerapan]#1",
+      "bab": 3,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai akar x yang berlaku untuk x ≥ 0 dengan x = 0,01 memberi 0,1 dan x = 0,000001 memberi 0,001, sedangkan contoh kedua memakai ln x yang berlaku untuk x > 0 dengan x = 0,01 memberi −4,6052 dan x = 0,001 memberi −6,9078",
+      "angka": [
+        "0",
+        "0,01",
+        "0,1",
+        "0,000001",
+        "0,001",
+        "0",
+        "0,01",
+        "4,6052",
+        "0,001",
+        "6,9078"
+      ],
+      "relasi": [
+        "=",
+        ">",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3D [Persamaan atau metode]#2",
+      "bab": 3,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "untuk akar x berlaku x = 0,01 memberi 0,1 dan x = 0,0001 memberi 0,01 serta x = 0,000001 memberi 0,001 sehingga limitnya 0, sedangkan untuk ln x berlaku x = 0,1 memberi −2,3026 dan x = 0,001 memberi −6,9078 sehingga nilainya berada di bawah setiap batas yang kita tetapkan",
+      "angka": [
+        "0,01",
+        "0,1",
+        "0,0001",
+        "0,01",
+        "0,000001",
+        "0,001",
+        "0",
+        "0,1",
+        "2,3026",
+        "0,001",
+        "6,9078"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3D [Kesalahan umum]#1",
+      "bab": 3,
+      "subbab": "D",
+      "label": "Kesalahan umum",
+      "klausa": "menuntut limit kiri dari akar x di x = 0 padahal domainnya tidak memuat bilangan negatif",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3D [Kesalahan umum]#2",
+      "bab": 3,
+      "subbab": "D",
+      "label": "Kesalahan umum",
+      "klausa": "menulis limit ln x di x = 0 sebagai bilangan berhingga padahal nilainya berada di bawah setiap batas yang kita tetapkan",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3E [Contoh penerapan]#1",
+      "bab": 3,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai sisi kiri f(x) = x + 1 yang berlaku untuk x < 2 dengan f(1,9) = 2,9 dan f(1,99) = 2,99, sedangkan contoh kedua memakai sisi kanan f(x) = 2x yang berlaku untuk x > 2 dengan f(2,01) = 4,02 dan f(2,1) = 4,2",
+      "angka": [
+        "1",
+        "2",
+        "1,9",
+        "2,9",
+        "1,99",
+        "2,99",
+        "2",
+        "2",
+        "2,01",
+        "4,02",
+        "2,1",
+        "4,2"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3E [Persamaan atau metode]#1",
+      "bab": 3,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama ambil aturan kiri f(x) = x + 1 sehingga L⁻ = 2 + 1 = 3, lalu ambil aturan kanan f(x) = 2x sehingga L⁺ = 2 · 2 = 4, kemudian bandingkan dengan f(2) = 4, selanjutnya simpulkan L⁻ ≠ L⁺ sehingga limit dua sisi di a = 2 tidak ada walaupun f(2) terdefinisi",
+      "angka": [
+        "1",
+        "2",
+        "1",
+        "3",
+        "2",
+        "2",
+        "2",
+        "4",
+        "2",
+        "4",
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3E [Kesalahan umum]#1",
+      "bab": 3,
+      "subbab": "E",
+      "label": "Kesalahan umum",
+      "klausa": "memakai aturan x > 2 untuk menghitung limit kiri sehingga hasilnya keliru",
+      "angka": [
+        "2"
+      ],
+      "relasi": [
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/3E [Kesalahan umum]#2",
+      "bab": 3,
+      "subbab": "E",
+      "label": "Kesalahan umum",
+      "klausa": "menganggap f(2) = 4 otomatis menjadi nilai limit hanya karena fungsinya terdefinisi di sana",
+      "angka": [
+        "2",
+        "4"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4A [Contoh penerapan]#1",
+      "bab": 4,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama membuktikan limit f(x) = 2x + 3 menuju 5 di a = 1 yang berlaku untuk semua x real dengan δ = ε/2 sehingga ε = 0,1 memberi δ = 0,05 dan x = 1,04 menghasilkan selisih 0,08",
+      "angka": [
+        "2",
+        "3",
+        "5",
+        "1",
+        "2",
+        "0,1",
+        "0,05",
+        "1,04",
+        "0,08"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4A [Contoh penerapan]#2",
+      "bab": 4,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua membuktikan limit g(x) = x² menuju 4 di a = 2 yang berlaku untuk x pada selang [1",
+      "angka": [
+        "4",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4A [Contoh penerapan]#3",
+      "bab": 4,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "3] dengan δ = 0,02 sehingga x = 2,019 menghasilkan selisih 0,076361",
+      "angka": [
+        "3",
+        "0,02",
+        "2,019",
+        "0,076361"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4A [Persamaan atau metode]#1",
+      "bab": 4,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama ambil ε > 0, lalu untuk f(x) = 2x + 3 di a = 1 tulis |f(x) − 5| = 2|x − 1| dan pilih δ = ε/2, kemudian untuk g(x) = x² di a = 2 batasi δ ≤ 1 sehingga |x + 2| ≤ 5 dan pilih δ = min(1",
+      "angka": [
+        "0",
+        "2",
+        "3",
+        "1",
+        "5",
+        "2",
+        "1",
+        "2",
+        "2",
+        "1",
+        "2",
+        "5",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        ">",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4A [Persamaan atau metode]#2",
+      "bab": 4,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "ε/5), selanjutnya uji keduanya pada ε = 0,1 dan simpulkan buktinya selesai",
+      "angka": [
+        "5",
+        "0,1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Contoh penerapan]#1",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai δ = min(1",
+      "angka": [
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Contoh penerapan]#2",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "ε/5) dengan ε = 0,1 yang berlaku untuk x pada selang [1",
+      "angka": [
+        "5",
+        "0,1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Contoh penerapan]#3",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "3] sehingga δ = 0,02 dan x = 2,019 menghasilkan selisih 0,076361",
+      "angka": [
+        "3",
+        "0,02",
+        "2,019",
+        "0,076361"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Contoh penerapan]#4",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai ε = 10 pada selang yang sama sehingga δ = 1 dan pembatasannya yang bekerja, bukan ε/5 = 2",
+      "angka": [
+        "10",
+        "1",
+        "5",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Persamaan atau metode]#1",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tetapkan δ ≤ 1 sehingga 1 < x < 3, lalu dari 1 < x < 3 peroleh 1 < x² < 9 sehingga −4 < x² − 4 < 5 dan karenanya |x² − 4| < 5, kemudian tulis |x² − 4| = |x + 2||x − 2| dengan |x + 2| < 5 sehingga |x² − 4| < 5|x − 2|, selanjutnya paksa 5|x − 2| < ε dengan δ = ε/5, dan simpulkan δ = min(1",
+      "angka": [
+        "1",
+        "1",
+        "3",
+        "1",
+        "3",
+        "1",
+        "9",
+        "4",
+        "4",
+        "5",
+        "4",
+        "5",
+        "4",
+        "2",
+        "2",
+        "2",
+        "5",
+        "4",
+        "5",
+        "2",
+        "5",
+        "2",
+        "5",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Persamaan atau metode]#2",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "ε/5) yang pada ε = 0,1 memberi 0,02 lalu pada ε = 4 memberi 0,8 dan pada ε = 10 memberi 1",
+      "angka": [
+        "5",
+        "0,1",
+        "0,02",
+        "4",
+        "0,8",
+        "10",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4B [Kesalahan umum]#1",
+      "bab": 4,
+      "subbab": "B",
+      "label": "Kesalahan umum",
+      "klausa": "memakai δ = ε/5 tanpa pembatasan δ ≤ 1 sehingga taksiran |x + 2| ≤ 5 kehilangan dasarnya",
+      "angka": [
+        "5",
+        "1",
+        "2",
+        "5"
+      ],
+      "relasi": [
+        "=",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4C [Contoh penerapan]#1",
+      "bab": 4,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai himpunan pendekatan x = 1/(2πk) dengan k = 1 yang berlaku untuk x > 0 sehingga x = 0,159155 dan sin(1/x) = 0",
+      "angka": [
+        "1",
+        "2",
+        "1",
+        "0",
+        "0,159155",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4C [Contoh penerapan]#2",
+      "bab": 4,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai himpunan pendekatan x = 1/(π/2 + 2πk) dengan k = 1 yang berlaku untuk x > 0 sehingga x = 0,127324 dan sin(1/x) = 1",
+      "angka": [
+        "1",
+        "2",
+        "2",
+        "1",
+        "0",
+        "0,127324",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4C [Persamaan atau metode]#1",
+      "bab": 4,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama ambil himpunan pendekatan x = 1/(2πk) sehingga 1/x = 2πk dan sin(1/x) = 0 untuk k = 1 lalu 2 lalu 3 dengan x = 0,159155 lalu 0,079577 lalu 0,053052, kemudian ambil himpunan pendekatan x = 1/(π/2 + 2πk) sehingga sin(1/x) = 1 untuk k = 1 lalu 2 lalu 3 dengan x = 0,127324 lalu 0,070736 lalu 0,048971, selanjutnya simpulkan 0 ≠ 1 sehingga limitnya tidak ada",
+      "angka": [
+        "1",
+        "2",
+        "1",
+        "2",
+        "1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "0,159155",
+        "0,079577",
+        "0,053052",
+        "1",
+        "2",
+        "2",
+        "1",
+        "1",
+        "1",
+        "2",
+        "3",
+        "0,127324",
+        "0,070736",
+        "0,048971",
+        "0",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4D [Contoh penerapan]#2",
+      "bab": 4,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "π/2) dengan x = 1,57 memberi 1255,766 dan x = 1,5707 memberi 10381,327",
+      "angka": [
+        "2",
+        "1,57",
+        "1255,766",
+        "1,5707",
+        "10381,327"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4D [Contoh penerapan]#3",
+      "bab": 4,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai eˣ yang berlaku untuk semua x real dengan x = −10 memberi 4,540·10⁻⁵ dan x = −20 memberi 2,061·10⁻⁹",
+      "angka": [
+        "10",
+        "4,540",
+        "10",
+        "20",
+        "2,061",
+        "10"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4D [Persamaan atau metode]#1",
+      "bab": 4,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uji tan x pada x = 1,5 lalu 1,57 lalu 1,5707 lalu 1,57079 yang memberi 14,101 lalu 1255,766 lalu 10381,327 lalu 158057,913, kemudian uji eˣ pada x = −5 lalu −10 lalu −20 yang memberi 6,738·10⁻³ lalu 4,540·10⁻⁵ lalu 2,061·10⁻⁹, selanjutnya simpulkan arah kecenderungannya",
+      "angka": [
+        "1,5",
+        "1,57",
+        "1,5707",
+        "1,57079",
+        "14,101",
+        "1255,766",
+        "10381,327",
+        "158057,913",
+        "5",
+        "10",
+        "20",
+        "6,738",
+        "10",
+        "4,540",
+        "10",
+        "2,061",
+        "10"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4E [Contoh penerapan]#1",
+      "bab": 4,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai a = 0 yang berlaku untuk semua x real dengan x = 0,1 rasional memberi f = 0,1 dan x = 0,141421 irasional memberi f = −0,141421",
+      "angka": [
+        "0",
+        "0,1",
+        "0,1",
+        "0,141421",
+        "0,141421"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4E [Contoh penerapan]#2",
+      "bab": 4,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai a = 1 yang berlaku untuk semua x real dengan x = 1,01 memberi f = 1,01 dan x = 1,014142 memberi f = −1,014142",
+      "angka": [
+        "1",
+        "1,01",
+        "1,01",
+        "1,014142",
+        "1,014142"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/4E [Persamaan atau metode]#1",
+      "bab": 4,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uji di a = 0 dengan himpunan pendekatan rasional x = 0,1 lalu 0,01 yang memberi f = 0,1 lalu 0,01, kemudian uji himpunan pendekatan irasional x = 0,141421 lalu 0,014142 yang memberi f = −0,141421 lalu −0,014142, selanjutnya simpulkan keduanya menuju 0 sehingga limitnya ada di a = 0, lalu ulangi di a = 1 dengan x = 1,1 dan x = 1,01 yang memberi 1,1 dan 1,01 sedangkan x = 1,141421 dan x = 1,014142 memberi −1,141421 dan −1,014142 sehingga limitnya tidak ada",
+      "angka": [
+        "0",
+        "0,1",
+        "0,01",
+        "0,1",
+        "0,01",
+        "0,141421",
+        "0,014142",
+        "0,141421",
+        "0,014142",
+        "0",
+        "0",
+        "1",
+        "1,1",
+        "1,01",
+        "1,1",
+        "1,01",
+        "1,141421",
+        "1,014142",
+        "1,141421",
+        "1,014142"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5A [Contoh penerapan]#1",
+      "bab": 5,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = (x² − 4)/(x − 2) yang berlaku untuk x ≠ 2 dengan f(1,999) = 3,999 dan f(2,001) = 4,001",
+      "angka": [
+        "4",
+        "2",
+        "2",
+        "1,999",
+        "3,999",
+        "2,001",
+        "4,001"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5A [Contoh penerapan]#2",
+      "bab": 5,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai g(x) = (x² − x − 6)/(x − 3) yang berlaku untuk x ≠ 3 dengan g(2,9) = 4,9 dan g(3,1) = 5,1",
+      "angka": [
+        "6",
+        "3",
+        "3",
+        "2,9",
+        "4,9",
+        "3,1",
+        "5,1"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5A [Persamaan atau metode]#1",
+      "bab": 5,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama faktorkan pembilang menjadi (x − 2)(x + 2), lalu batalkan faktor (x − 2) dengan syarat x ≠ 2 sehingga f(x) = x + 2, kemudian substitusikan x = 2 yang memberi 4, selanjutnya ulangi pada g dengan faktorisasi (x − 3)(x + 2) sehingga g(x) = x + 2 untuk x ≠ 3 dengan g(2,9) = 4,9 lalu g(3,1) = 5,1 yang menuju 5",
+      "angka": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "4",
+        "3",
+        "2",
+        "2",
+        "3",
+        "2,9",
+        "4,9",
+        "3,1",
+        "5,1",
+        "5"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5A [Kesalahan umum]#1",
+      "bab": 5,
+      "subbab": "A",
+      "label": "Kesalahan umum",
+      "klausa": "menuliskan f(2) = 4 setelah pembatalan padahal fungsi asalnya tidak terdefinisi di titik itu",
+      "angka": [
+        "2",
+        "4"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5B [Contoh penerapan]#1",
+      "bab": 5,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai (√x − 2)/(x − 4) yang berlaku untuk x ≥ 0 dan x ≠ 4 dengan x = 4,01 memberi 0,249844 dan x = 3,99 memberi 0,250156",
+      "angka": [
+        "2",
+        "4",
+        "0",
+        "4",
+        "4,01",
+        "0,249844",
+        "3,99",
+        "0,250156"
+      ],
+      "relasi": [
+        "=",
+        "≥",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5B [Contoh penerapan]#2",
+      "bab": 5,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai (√(1 + x) − 1)/x yang berlaku untuk x > −1 dan x ≠ 0 dengan x = 0,01 memberi 0,498756 dan x = 0,001 memberi 0,499875",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0,01",
+        "0,498756",
+        "0,001",
+        "0,499875"
+      ],
+      "relasi": [
+        "=",
+        ">",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5B [Persamaan atau metode]#1",
+      "bab": 5,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama kalikan (√x − 2)/(x − 4) dengan (√x + 2)/(√x + 2), lalu sederhanakan pembilangnya menjadi x − 4, kemudian batalkan faktor (x − 4) dengan syarat x ≠ 4 sehingga bentuknya menjadi 1/(√x + 2), selanjutnya substitusikan x = 4 yang memberi 1/4 = 0,25 dan uji dengan x = 4,01 yang memberi 0,249844",
+      "angka": [
+        "2",
+        "4",
+        "2",
+        "2",
+        "4",
+        "4",
+        "4",
+        "1",
+        "2",
+        "4",
+        "1",
+        "4",
+        "0,25",
+        "4,01",
+        "0,249844"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5B [Kesalahan umum]#3",
+      "bab": 5,
+      "subbab": "B",
+      "label": "Kesalahan umum",
+      "klausa": "membagi dengan x − 4 tanpa syarat x ≠ 4 setelah pembatalan",
+      "angka": [
+        "4",
+        "4"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5C [Contoh penerapan]#1",
+      "bab": 5,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai (∛x − 2)/(x − 8) yang berlaku untuk x ≠ 8 dengan x = 8,01 memberi 0,083299 dan x = 7,99 memberi 0,083368",
+      "angka": [
+        "2",
+        "8",
+        "8",
+        "8,01",
+        "0,083299",
+        "7,99",
+        "0,083368"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5C [Contoh penerapan]#2",
+      "bab": 5,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai rumus 1/(3∛a²) dengan a = 8 yang berlaku untuk setiap a ≠ 0 sehingga hasilnya 1/12 = 0,083333",
+      "angka": [
+        "1",
+        "3",
+        "8",
+        "0",
+        "1",
+        "12",
+        "0,083333"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5C [Persamaan atau metode]#1",
+      "bab": 5,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama kalikan (∛x − 2)/(x − 8) dengan (∛x² + 2∛x + 4)/(∛x² + 2∛x + 4), lalu ubah pembilangnya menjadi x − 8, kemudian batalkan dengan syarat x ≠ 8 sehingga bentuknya menjadi 1/(∛x² + 2∛x + 4), selanjutnya substitusikan x = 8 yang memberi 1/12 = 0,083333 dan uji dengan x = 8,01 yang memberi 0,083299",
+      "angka": [
+        "2",
+        "8",
+        "2",
+        "4",
+        "2",
+        "4",
+        "8",
+        "8",
+        "1",
+        "2",
+        "4",
+        "8",
+        "1",
+        "12",
+        "0,083333",
+        "8,01",
+        "0,083299"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5C [Kesalahan umum]#3",
+      "bab": 5,
+      "subbab": "C",
+      "label": "Kesalahan umum",
+      "klausa": "membatalkan x − 8 tanpa menuliskan syarat x ≠ 8",
+      "angka": [
+        "8",
+        "8"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5D [Contoh penerapan]#1",
+      "bab": 5,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai sin 3x / x yang berlaku untuk x ≠ 0 dalam radian dengan x = 0,01 memberi 2,999550 dan x = 0,001 memberi 2,999996",
+      "angka": [
+        "3",
+        "0",
+        "0,01",
+        "2,999550",
+        "0,001",
+        "2,999996"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5D [Contoh penerapan]#2",
+      "bab": 5,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai (1 − cos x)/x² yang berlaku untuk x ≠ 0 dalam radian dengan x = 0,01 memberi 0,49999583 dan x = 0,001 memberi 0,49999996",
+      "angka": [
+        "1",
+        "0",
+        "0,01",
+        "0,49999583",
+        "0,001",
+        "0,49999996"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5D [Persamaan atau metode]#1",
+      "bab": 5,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis sin 3x / x = 3 · sin 3x / 3x, lalu substitusikan u = 3x sehingga bentuknya menjadi 3 · sin u / u, kemudian terapkan limit baku sehingga hasilnya 3 = 3 · 1, selanjutnya untuk (1 − cos x)/x² uraikan menjadi 2 sin²(x/2)/x² = 1/2 · (sin(x/2)/(x/2))² dan simpulkan hasilnya 1/2",
+      "angka": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3",
+        "1",
+        "1",
+        "2",
+        "2",
+        "1",
+        "2",
+        "2",
+        "2",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5D [Kesalahan umum]#1",
+      "bab": 5,
+      "subbab": "D",
+      "label": "Kesalahan umum",
+      "klausa": "menerapkan limit baku sin u / u = 1 tanpa menyesuaikan koefisien argumennya",
+      "angka": [
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5E [Contoh penerapan]#1",
+      "bab": 5,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai p(x) = ((x² − 1)(x + 2))/((x² − 1)(x − 3)) yang berlaku untuk x ≠ −1, x ≠ 1, dan x ≠ 3 dengan x = 1,01 memberi −1,512563 dan x = 0,99 memberi −1,487562",
+      "angka": [
+        "1",
+        "2",
+        "1",
+        "3",
+        "1",
+        "1",
+        "3",
+        "1,01",
+        "1,512563",
+        "0,99",
+        "1,487562"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5E [Contoh penerapan]#2",
+      "bab": 5,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai q(x) = (x + 2)/(x − 3) yang berlaku untuk x ≠ 3 dengan x = −1,01 memberi −0,246883 dan x = −0,99 memberi −0,253133 sehingga kedua titik terhapus itu terisi nilai",
+      "angka": [
+        "2",
+        "3",
+        "3",
+        "1,01",
+        "0,246883",
+        "0,99",
+        "0,253133"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5E [Persamaan atau metode]#1",
+      "bab": 5,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama faktorkan penyebut menjadi (x − 1)(x + 1)(x − 3), lalu batalkan faktor (x² − 1) dengan syarat x ≠ 1 dan x ≠ −1 sehingga p(x) = (x + 2)/(x − 3), kemudian bandingkan domainnya yaitu p menolak x = −1, x = 1, dan x = 3 sedangkan q hanya menolak x = 3, selanjutnya substitusikan x = 1 pada q yang memberi 3/(−2) = −1,5 dan x = −1 yang memberi 1/(−4) = −0,25, dan uji dengan x = 1,01 yang memberi −1,512563 lalu x = −1,01 yang memberi −0,246883",
+      "angka": [
+        "1",
+        "1",
+        "3",
+        "1",
+        "1",
+        "1",
+        "2",
+        "3",
+        "1",
+        "1",
+        "3",
+        "3",
+        "1",
+        "3",
+        "2",
+        "1,5",
+        "1",
+        "1",
+        "4",
+        "0,25",
+        "1,01",
+        "1,512563",
+        "1,01",
+        "0,246883"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/5E [Kesalahan umum]#2",
+      "bab": 5,
+      "subbab": "E",
+      "label": "Kesalahan umum",
+      "klausa": "menghitung p(1) = −1,5 tanpa menyadari bahwa p tidak terdefinisi di titik itu",
+      "angka": [
+        "1",
+        "1,5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6A [Contoh penerapan]#1",
+      "bab": 6,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai x² sin(1/x) yang berlaku untuk x ≠ 0 dengan x = 0,1 memberi −0,00544021 dan x = 0,01 memberi −0,00005064",
+      "angka": [
+        "1",
+        "0",
+        "0,1",
+        "0,00544021",
+        "0,01",
+        "0,00005064"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6A [Contoh penerapan]#3",
+      "bab": 6,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "0,1) tanpa titik nol dengan −x² = −0,01 dan x² = 0,01 di ujung selang",
+      "angka": [
+        "0,1",
+        "0,01",
+        "0,01"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6A [Persamaan atau metode]#1",
+      "bab": 6,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis −x² ≤ x² sin(1/x) ≤ x² untuk x ≠ 0, lalu hitung limit kedua penjepitnya yaitu −0² = 0 dan 0² = 0, kemudian terapkan teoremanya dan simpulkan limit fungsi tengahnya 0, selanjutnya uji pada x = 0,1 yang memberi −0,01 ≤ −0,00544021 ≤ 0,01",
+      "angka": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0,1",
+        "0,01",
+        "0,00544021",
+        "0,01"
+      ],
+      "relasi": [
+        "=",
+        "≤",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6A [Kesalahan umum]#3",
+      "bab": 6,
+      "subbab": "A",
+      "label": "Kesalahan umum",
+      "klausa": "melupakan syarat x ≠ 0 pada fungsi yang memuat 1/x",
+      "angka": [
+        "0",
+        "1"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6B [Contoh penerapan]#1",
+      "bab": 6,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai penjepit ±x² yang berlaku untuk x ≠ 0 dengan x = 0,01 memberi −0,0001 ≤ −0,00005064 ≤ 0,0001",
+      "angka": [
+        "0",
+        "0,01",
+        "0,0001",
+        "0,00005064",
+        "0,0001"
+      ],
+      "relasi": [
+        "=",
+        "≤",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6B [Contoh penerapan]#2",
+      "bab": 6,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai penjepit cos x dan 1 yang berlaku untuk 0 < |x| < π/2 dengan x = 0,01 memberi 0,99995000 ≤ 0,99998333 ≤ 1",
+      "angka": [
+        "1",
+        "0",
+        "2",
+        "0,01",
+        "0,99995000",
+        "0,99998333",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6B [Persamaan atau metode]#1",
+      "bab": 6,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama mulai dari −1 ≤ sin(1/x) ≤ 1, lalu kalikan ketiga ruas dengan x² yang tidak negatif sehingga −x² ≤ x² sin(1/x) ≤ x², kemudian hitung limit kedua ujungnya yaitu 0 dan 0, selanjutnya bandingkan dengan pasangan cos x ≤ sin x / x ≤ 1 yang pada x = 0,1 memberi 0,99500417 ≤ 0,99833417 ≤ 1 dan simpulkan kedua ujungnya menuju 1",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1",
+        "0,1",
+        "0,99500417",
+        "0,99833417",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6B [Kesalahan umum]#3",
+      "bab": 6,
+      "subbab": "B",
+      "label": "Kesalahan umum",
+      "klausa": "memakai |sin(1/x)| ≤ 1 lalu menyimpulkan limit sin(1/x) ada",
+      "angka": [
+        "1",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6C [Contoh penerapan]#1",
+      "bab": 6,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai rantai sin x < x < tan x yang berlaku untuk 0 < x < π/2 dengan x = 0,1 memberi 0,09983342 < 0,1 < 0,10033467",
+      "angka": [
+        "0",
+        "2",
+        "0,1",
+        "0,09983342",
+        "0,1",
+        "0,10033467"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6C [Contoh penerapan]#2",
+      "bab": 6,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai rantai cos x < sin x / x < 1 yang berlaku pada selang sama dengan x = 0,001 memberi 0,99999950 < 0,99999983 < 1",
+      "angka": [
+        "1",
+        "0,001",
+        "0,99999950",
+        "0,99999983",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6C [Persamaan atau metode]#1",
+      "bab": 6,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama bandingkan luas segitiga dalam sin x/2 ≤ luas juring x/2 ≤ luas segitiga luar tan x/2, lalu kalikan ketiga ruas dengan 2 sehingga sin x < x < tan x, kemudian bagilah dengan sin x yang positif sehingga 1 < x/sin x < 1/cos x, selanjutnya balikkan pecahannya dan simpulkan cos x < sin x / x < 1 yang pada x = 0,1 memberi 0,99500417 < 0,99833417 < 1",
+      "angka": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "1",
+        "1",
+        "1",
+        "0,1",
+        "0,99500417",
+        "0,99833417",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6D [Contoh penerapan]#1",
+      "bab": 6,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai x = 0,1 yang berlaku untuk x > 0 dengan sin 0,1 = 0,09983342 sehingga usulan penjepit sin x < x benar",
+      "angka": [
+        "0,1",
+        "0",
+        "0,1",
+        "0,09983342"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6D [Contoh penerapan]#2",
+      "bab": 6,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai x = −0,1 yang berlaku untuk x < 0 dengan sin(−0,1) = −0,09983342 sehingga usulan itu berbalik dan harus ditolak",
+      "angka": [
+        "0,1",
+        "0",
+        "0,1",
+        "0,09983342"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6D [Persamaan atau metode]#1",
+      "bab": 6,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uji usulan sin x < x untuk x ≠ 0 pada x = 0,1 yang memberi 0,09983342 < 0,1 sehingga benar, lalu uji pada x = −0,1 yang memberi sin(−0,1) = −0,09983342 sedangkan ruas kanannya −0,1, kemudian simpulkan −0,09983342 > −0,1 sehingga ketaksamaannya berbalik, selanjutnya batasi pemakaian usulan itu pada x > 0",
+      "angka": [
+        "0",
+        "0,1",
+        "0,09983342",
+        "0,1",
+        "0,1",
+        "0,1",
+        "0,09983342",
+        "0,1",
+        "0,09983342",
+        "0,1",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        ">",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6E [Contoh penerapan]#1",
+      "bab": 6,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai x sin(1/x) yang berlaku untuk x ≠ 0 dengan x = 0,01 memberi −0,00506366 dan x = 0,001 memberi 0,00082688",
+      "angka": [
+        "1",
+        "0",
+        "0,01",
+        "0,00506366",
+        "0,001",
+        "0,00082688"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6E [Contoh penerapan]#3",
+      "bab": 6,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "0,01) tanpa titik nol dengan −|x| = −0,01 dan |x| = 0,01 di ujung selang",
+      "angka": [
+        "0,01",
+        "0,01",
+        "0,01"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6E [Persamaan atau metode]#1",
+      "bab": 6,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis |sin(1/x)| ≤ 1 untuk x ≠ 0, lalu kalikan dengan |x| yang tidak negatif sehingga −|x| ≤ x sin(1/x) ≤ |x|, kemudian hitung limit kedua penjepitnya yaitu 0 dan 0, selanjutnya uji pada x = 0,1 yang memberi −0,1 ≤ −0,05440211 ≤ 0,1 dan simpulkan limitnya 0",
+      "angka": [
+        "1",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0,1",
+        "0,1",
+        "0,05440211",
+        "0,1",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "≤",
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/6E [Kesalahan umum]#2",
+      "bab": 6,
+      "subbab": "E",
+      "label": "Kesalahan umum",
+      "klausa": "memakai penjepit −1 ≤ x sin(1/x) ≤ 1 yang kedua ujungnya tidak menuju nol",
+      "angka": [
+        "1",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/7A [Contoh penerapan]#1",
+      "bab": 7,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai penjepit cos x < sin x / x < 1 yang berlaku untuk 0 < x < π/2 dengan x = 0,05 sehingga 0,99875026 < 0,99958339 < 1 dan kedua ujungnya berjarak 0,00124974",
+      "angka": [
+        "1",
+        "0",
+        "2",
+        "0,05",
+        "0,99875026",
+        "0,99958339",
+        "1",
+        "0,00124974"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,99875026, 0,99958339, 0,00124974"
+    },
+    {
+      "id": "B3/7A [Contoh penerapan]#2",
+      "bab": 7,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai x = −0,2 yang berlaku pada wilayah negatif sehingga sin(−0,2)/(−0,2) = 0,99334665 sama persis dengan nilainya di x = 0,2",
+      "angka": [
+        "0,2",
+        "0,2",
+        "0,2",
+        "0,99334665",
+        "0,2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,99334665, 0,99334665"
+    },
+    {
+      "id": "B3/7A [Persamaan atau metode]#1",
+      "bab": 7,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama ambil rantai cos x < sin x / x < 1 yang sah untuk 0 < x < π/2, lalu hitung limit kedua ujungnya yaitu lim cos x = 1 dan lim 1 = 1, kemudian terapkan teorema apit sehingga lim sin x / x = 1 dari arah kanan, selanjutnya pakai kegenapan sin(−x)/(−x) = sin x / x untuk memperluas hasilnya ke arah kiri, dan uji pada x = 0,05 yang memberi 0,99875026 < 0,99958339 < 1",
+      "angka": [
+        "1",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0,05",
+        "0,99875026",
+        "0,99958339",
+        "1"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,99875026, 0,99958339"
+    },
+    {
+      "id": "B3/7B [Contoh penerapan]#1",
+      "bab": 7,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai (1 − cos x)/x² yang berlaku untuk x ≠ 0 dengan x = 0,1 sehingga hasilnya 0,49958347 dan sudah berjarak 0,00041653 dari 1/2",
+      "angka": [
+        "1",
+        "0",
+        "0,1",
+        "0,49958347",
+        "0,00041653",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,49958347, 0,00041653"
+    },
+    {
+      "id": "B3/7B [Contoh penerapan]#2",
+      "bab": 7,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memperkecil masukan menjadi x = 0,02 yang berlaku pada syarat yang sama sehingga hasilnya 0,49998333",
+      "angka": [
+        "0,02",
+        "0,49998333"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,49998333"
+    },
+    {
+      "id": "B3/7B [Persamaan atau metode]#1",
+      "bab": 7,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis 1 − cos x = 2 sin²(x/2), lalu bagi kedua ruas dengan x² sehingga (1 − cos x)/x² = 2 sin²(x/2)/x², kemudian susun ulang ruas kanannya menjadi setengah dari kuadrat sin(x/2) dibagi (x/2), selanjutnya terapkan bentuk baku pertama pada argumen x/2 yang juga menuju nol dan simpulkan limitnya 1/2, terakhir uji pada x = 0,1 yang memberi (1 − cos 0,1)/0,01 = 0,49958347",
+      "angka": [
+        "1",
+        "2",
+        "2",
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "1",
+        "2",
+        "0,1",
+        "1",
+        "0,1",
+        "0,01",
+        "0,49958347"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,49958347"
+    },
+    {
+      "id": "B3/7B [Kesalahan umum]#3",
+      "bab": 7,
+      "subbab": "B",
+      "label": "Kesalahan umum",
+      "klausa": "lupa menuliskan syarat x ≠ 0 pada kedua bentuk selisih itu",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/7C [Contoh penerapan]#1",
+      "bab": 7,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai tan x / x yang berlaku untuk 0 < |x| < π/2 dengan x = 0,05 sehingga tan 0,05 = 0,05004171 dan hasil baginya 1,00083417",
+      "angka": [
+        "0",
+        "2",
+        "0,05",
+        "0,05",
+        "0,05004171",
+        "1,00083417"
+      ],
+      "relasi": [
+        "=",
+        "<"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,05004171, 1,00083417"
+    },
+    {
+      "id": "B3/7C [Contoh penerapan]#2",
+      "bab": 7,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua mengambil x = 1,57 yang berlaku sangat dekat dengan titik luar domain karena π/2 = 1,57079633 sehingga tan 1,57 = 1255,7656 dan bentuk bakunya jelas tidak berlaku di situ",
+      "angka": [
+        "1,57",
+        "2",
+        "1,57079633",
+        "1,57",
+        "1255,7656"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 1,57079633, 1255,7656"
+    },
+    {
+      "id": "B3/7C [Persamaan atau metode]#1",
+      "bab": 7,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uraikan tan x / x = (sin x / x)(1 / cos x) untuk x ≠ 0 dan cos x ≠ 0, lalu pakai bentuk baku pertama sehingga sin x / x menuju 1, kemudian pakai limit kosinus di titik nol sehingga 1 / cos x juga menuju 1, selanjutnya kalikan kedua hasilnya dan simpulkan limit tangen x per x sama dengan satu, terakhir uji pada x = 0,05 yang memberi sin x / x = 0,99958339 dan 1 / cos x = 1,00125130 sehingga hasil kalinya = 1,00083417",
+      "angka": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0,05",
+        "0,99958339",
+        "1",
+        "1,00125130",
+        "1,00083417"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,99958339, 1,00125130, 1,00083417"
+    },
+    {
+      "id": "B3/7D [Contoh penerapan]#1",
+      "bab": 7,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai (1 − cos 4x)/x² yang berlaku untuk x ≠ 0 dengan x = 0,05 sehingga hasilnya 7,97336886 dan menuju 8",
+      "angka": [
+        "1",
+        "4",
+        "0",
+        "0,05",
+        "7,97336886",
+        "8"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 7,97336886"
+    },
+    {
+      "id": "B3/7D [Contoh penerapan]#2",
+      "bab": 7,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai sudut dalam derajat yaitu sin x° / x yang berlaku pada satuan derajat dengan x = 0,1 sehingga hasilnya 0,01745328 menuju π/180 = 0,01745329 dan bukan menuju satu",
+      "angka": [
+        "0,1",
+        "0,01745328",
+        "180",
+        "0,01745329"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,01745328, 0,01745329"
+    },
+    {
+      "id": "B3/7D [Persamaan atau metode]#1",
+      "bab": 7,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama misalkan u = kx sehingga u menuju nol bersama x, lalu tulis sin kx / x = k sin u / u dan simpulkan limitnya k, kemudian terapkan pola yang sama pada tan kx / x = k, selanjutnya untuk (1 − cos kx)/x² keluarkan faktor k² dan peroleh k²/2, terakhir uji sin 3x / (2x) pada x = 0,1 yang memberi 1,47760103 menuju 3/2 = 1,5",
+      "angka": [
+        "1",
+        "2",
+        "3",
+        "2",
+        "0,1",
+        "1,47760103",
+        "3",
+        "2",
+        "1,5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 1,47760103, 1,5"
+    },
+    {
+      "id": "B3/7E [Contoh penerapan]#1",
+      "bab": 7,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai sinc(x) yang berlaku untuk x ≠ 0 dengan x = 0,02 sehingga nilainya 0,99993333 dan hanya berbeda 0,00006667 dari nilai pengganti",
+      "angka": [
+        "0",
+        "0,02",
+        "0,99993333",
+        "0,00006667"
+      ],
+      "relasi": [
+        "=",
+        "≠"
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,99993333, 0,00006667"
+    },
+    {
+      "id": "B3/7E [Contoh penerapan]#2",
+      "bab": 7,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua mengambil x = π yang berlaku pada nol pertama fungsi dengan sin π = 0 sehingga sinc(π) = 0 padahal π = 3,14159265 bukan titik lubang",
+      "angka": [
+        "0",
+        "0",
+        "3,14159265"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 3,14159265"
+    },
+    {
+      "id": "B3/7E [Persamaan atau metode]#1",
+      "bab": 7,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama periksa sinc(0) yang memberi sin 0 dibagi 0 sehingga tidak terdefinisi, lalu hitung limitnya memakai bentuk baku pertama dan peroleh 1, kemudian tetapkan sinc(0) = 1 sebagai nilai pengganti, selanjutnya ukur galatnya pada x = 0,2 yang memberi 1 − 0,99334665 = 0,00665335, dan simpulkan galat itu mengecil menjadi 0,00006667 ketika x = 0,02",
+      "angka": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0,2",
+        "1",
+        "0,99334665",
+        "0,00665335",
+        "0,00006667",
+        "0,02"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "TERUJI",
+      "dihitung_oleh": "nilai terverifikasi cocok pada klausa: 0,99334665, 0,00665335, 0,00006667"
+    },
+    {
+      "id": "B3/7E [Kesalahan umum]#1",
+      "bab": 7,
+      "subbab": "E",
+      "label": "Kesalahan umum",
+      "klausa": "menyebut sinc(0) = 1 sebagai nilai asli fungsi padahal nilai itu hasil sebuah penetapan ulang",
+      "angka": [
+        "0",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8A [Contoh penerapan]#1",
+      "bab": 8,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = x² − 2 pada selang tutup [1",
+      "angka": [
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8A [Contoh penerapan]#2",
+      "bab": 8,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "2] dengan f(1) = −1 dan f(2) = 2 sehingga hasil kalinya −2 dan teorema menjamin satu akar di antara keduanya, yaitu 1,41421356",
+      "angka": [
+        "2",
+        "1",
+        "1",
+        "2",
+        "2",
+        "2",
+        "1,41421356"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8A [Contoh penerapan]#3",
+      "bab": 8,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai g(x) = 1/x pada selang yang sama dan menunjukkan syaratnya gagal karena g tidak terdefinisi di x = 0",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8A [Persamaan atau metode]#2",
+      "bab": 8,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "b], lalu hitung f(a) dan f(b), kemudian uji tanda hasil kalinya yaitu f(a) × f(b) < 0, selanjutnya simpulkan ada satu c di dalam (a",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "<"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8A [Persamaan atau metode]#3",
+      "bab": 8,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "b) dengan f(c) = 0, dan terakhir catat bahwa teorema tidak memberi nilai c melainkan hanya keberadaannya",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8B [Contoh penerapan]#1",
+      "bab": 8,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memisahkan akar f(x) = x² − 2 pada selang tutup [1",
+      "angka": [
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8B [Contoh penerapan]#2",
+      "bab": 8,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "2] dengan f(1,5) = 0,25 sehingga hasil kali f(1) × f(1,5) = −0,25 dan akarnya pindah ke [1",
+      "angka": [
+        "2",
+        "1,5",
+        "0,25",
+        "1",
+        "1,5",
+        "0,25",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8B [Contoh penerapan]#3",
+      "bab": 8,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "1,5], lalu f(1,25) = −0,4375 memindahkannya lagi ke [1,25",
+      "angka": [
+        "1,5",
+        "1,25",
+        "0,4375",
+        "1,25"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8B [Contoh penerapan]#5",
+      "bab": 8,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua melanjutkan sampai f(1,4375) = 0,06640625 sehingga untuk toleransi 0,0625 selangnya tinggal [1,375",
+      "angka": [
+        "1,4375",
+        "0,06640625",
+        "0,0625",
+        "1,375"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8B [Persamaan atau metode]#1",
+      "bab": 8,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama hitung titik tengah m = (a + b)/2, lalu evaluasi f(m), kemudian uji tanda hasil kali f(a) × f(m)",
+      "angka": [
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8C [Contoh penerapan]#1",
+      "bab": 8,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai p(x) = x³ + 2x + 1 dengan p(−1) = −2 dan p(0) = 1 sehingga akarnya ada di dalam selang tutup [−1",
+      "angka": [
+        "2",
+        "1",
+        "1",
+        "2",
+        "0",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8C [Contoh penerapan]#2",
+      "bab": 8,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "0], lalu pengecilan memberi p(−0,5) = −0,125 dan p(−0,4) = 0,136 sehingga akarnya berada di [−0,5",
+      "angka": [
+        "0",
+        "0,5",
+        "0,125",
+        "0,4",
+        "0,136",
+        "0,5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8C [Contoh penerapan]#4",
+      "bab": 8,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai q(x) = x³ − 3x + 1 dengan q(0) = 1 dan q(1) = −1 untuk selang [0",
+      "angka": [
+        "3",
+        "1",
+        "0",
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8C [Persamaan atau metode]#1",
+      "bab": 8,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama ambil polinomial p(x) berderajat ganjil, lalu pilih M yang cukup besar sehingga p(M) > 0 dan p(−M) < 0, kemudian uji tanda hasil kalinya yaitu p(−M) × p(M) < 0, selanjutnya terapkan teorema pada selang [−M",
+      "angka": [
+        "0",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "<",
+        ">"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8C [Persamaan atau metode]#2",
+      "bab": 8,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "M], dan simpulkan ada c dengan p(c) = 0",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8D [Contoh penerapan]#1",
+      "bab": 8,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai g(x) = 1/x pada selang tutup [−1",
+      "angka": [
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8D [Contoh penerapan]#2",
+      "bab": 8,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "1] dengan g(−1) = −1 dan g(1) = 1 sehingga hasil kalinya −1, tetapi g tidak terdefinisi di x = 0 dan karenanya tidak punya akar",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8D [Contoh penerapan]#3",
+      "bab": 8,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai fungsi yang bernilai −1 untuk x < 0 dan bernilai 1 untuk x ≥ 0 pada selang yang sama",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "<",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8D [Persamaan atau metode]#1",
+      "bab": 8,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis fungsi penyangkalnya beserta selangnya, lalu hitung f(a) dan f(b) dan pastikan hasil kalinya negatif, kemudian cari titik di dalam selang tempat fungsi itu tidak terdefinisi atau meloncat, selanjutnya uji apakah ada c dengan f(c) = 0, dan simpulkan syarat mana yang tidak dipenuhi",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8E [Contoh penerapan]#1",
+      "bab": 8,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai h(x) = (x − 1)² pada selang tutup [0",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8E [Contoh penerapan]#2",
+      "bab": 8,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "2] dengan h(0) = 1 dan h(2) = 1 sehingga hasil kalinya 1 dan positif, padahal h(1) = 0 tepat di tengahnya",
+      "angka": [
+        "2",
+        "0",
+        "1",
+        "2",
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8E [Contoh penerapan]#3",
+      "bab": 8,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa h(0,5) = 0,25 dan h(1,5) = 0,25 untuk menunjukkan bahwa setiap subselang yang memuat akar ganda tetap bertanda sama",
+      "angka": [
+        "0,5",
+        "0,25",
+        "1,5",
+        "0,25"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/8E [Persamaan atau metode]#1",
+      "bab": 8,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis fungsinya sebagai kuadrat sempurna h(x) = (x − c)², lalu hitung nilai kedua ujung selangnya, kemudian perhatikan bahwa keduanya positif sehingga hasil kalinya tidak negatif, selanjutnya uji titik di tengahnya yaitu h(c) = 0, dan simpulkan bahwa metode bagi dua tidak akan pernah menemukan akar itu",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9A [Contoh penerapan]#1",
+      "bab": 9,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menguji f(x) = (x² − 1)/(x − 1) di a = 1 dengan f(1,1) = 2,1 dan f(0,9) = 1,9 sehingga limitnya 2 tetapi f(1) tidak terdefinisi dan syarat pertama gagal",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1,1",
+        "2,1",
+        "0,9",
+        "1,9",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9A [Contoh penerapan]#2",
+      "bab": 9,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menguji g(x) = x² di a = 2 untuk fungsi yang memenuhi ketiganya karena g(2) = 4 dan limitnya juga 4",
+      "angka": [
+        "2",
+        "2",
+        "4",
+        "4"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9B [Contoh penerapan]#1",
+      "bab": 9,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama mengisi lubang f(x) = (x² − 1)/(x − 1) di a = 1 dengan f(1) = 2 sehingga fungsi barunya kontinu dan cocok dengan f(1,01) = 2,01 serta f(0,9) = 1,9",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "1,01",
+        "2,01",
+        "0,9",
+        "1,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9B [Contoh penerapan]#2",
+      "bab": 9,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai h(x) = (x² − 4)/(x − 2) untuk lubang di x = 2 yang koordinatnya (2",
+      "angka": [
+        "4",
+        "2",
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9B [Contoh penerapan]#3",
+      "bab": 9,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "4) karena h(2,1) = 4,1 dan h(1,9) = 3,9",
+      "angka": [
+        "4",
+        "2,1",
+        "4,1",
+        "1,9",
+        "3,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9C [Contoh penerapan]#1",
+      "bab": 9,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai fungsi yang bernilai x² untuk x < 1 dan 3 − x untuk x ≥ 1 di titik a = 1 dengan limit kiri 1, limit kanan 2, dan f(1) = 2 sehingga fungsi itu kontinu dari kanan saja",
+      "angka": [
+        "1",
+        "3",
+        "1",
+        "1",
+        "1",
+        "2",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9C [Contoh penerapan]#2",
+      "bab": 9,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa f(0,9) = 0,81 dan f(1,1) = 1,9 untuk menunjukkan kedua sisinya mendekati nilai yang berbeda",
+      "angka": [
+        "0,9",
+        "0,81",
+        "1,1",
+        "1,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9D [Contoh penerapan]#1",
+      "bab": 9,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menggolongkan f(x) = (x² − 4)/(x − 2) di a = 2 sebagai kecacatan yang dapat dihapus karena limitnya 4 sesuai f(2,1) = 4,1 dan f(1,9) = 3,9 tetapi f(2) tidak ada karena domain fungsinya mengecualikan x = 2",
+      "angka": [
+        "4",
+        "2",
+        "2",
+        "4",
+        "2,1",
+        "4,1",
+        "1,9",
+        "3,9",
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9D [Contoh penerapan]#2",
+      "bab": 9,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menggolongkan fungsi lantai di a = 1 sebagai loncatan karena limit kirinya 0, limit kanannya 1, dan f(1) = 1",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9E [Contoh penerapan]#1",
+      "bab": 9,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung f(3/4) = 0,25 dan f(7/12) = 0,08333333 untuk masukan rasional, lalu f(2/4) = 0,5 karena pecahan itu wajib disederhanakan lebih dulu menjadi 1/2",
+      "angka": [
+        "3",
+        "4",
+        "0,25",
+        "7",
+        "12",
+        "0,08333333",
+        "2",
+        "4",
+        "0,5",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9E [Contoh penerapan]#2",
+      "bab": 9,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua membandingkan f(9/3) = 1 karena penyebutnya tinggal satu dengan nilai 0 yang berlaku untuk masukan irasional misalnya pada 1 dibagi √2 yang hampiran desimalnya 0,70710678",
+      "angka": [
+        "9",
+        "3",
+        "1",
+        "0",
+        "1",
+        "2",
+        "0,70710678"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/9E [Persamaan atau metode]#1",
+      "bab": 9,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama sederhanakan pecahan yang menjadi masukan, lalu tetapkan penyebut q dari bentuk paling sederhananya, kemudian hitung f(x) = 1/q untuk masukan rasional dan f(x) = 0 untuk masukan irasional, selanjutnya uji nilai di sekitar titik yang diperiksa, dan simpulkan perilakunya dari mengecilnya nilai yang mungkin",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10A [Contoh penerapan]#1",
+      "bab": 10,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung besar loncatan fungsi lantai di x = 2 dengan limit kiri 1 dan limit kanan 2 sehingga selisihnya 1 untuk loncatan yang naik",
+      "angka": [
+        "2",
+        "1",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10A [Contoh penerapan]#2",
+      "bab": 10,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa titik x = 2,5 pada fungsi yang sama dan memperoleh limit kiri 2 serta limit kanan 2 sehingga selisihnya 0 dan titiknya tidak meloncat",
+      "angka": [
+        "2,5",
+        "2",
+        "2",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10B [Contoh penerapan]#1",
+      "bab": 10,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai fungsi bernilai x + 1 untuk x < 2 dan 7 − x untuk x ≥ 2 dengan limit kiri 3, limit kanan 5, dan f(2) = 5 sehingga loncatannya 2 dan fungsinya kontinu dari kanan saja",
+      "angka": [
+        "1",
+        "2",
+        "7",
+        "2",
+        "3",
+        "5",
+        "2",
+        "5",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10B [Contoh penerapan]#2",
+      "bab": 10,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa f(1,9) = 2,9 dan f(2,1) = 4,9 untuk menunjukkan kedua sisi mendekati nilai yang berlainan",
+      "angka": [
+        "1,9",
+        "2,9",
+        "2,1",
+        "4,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10C [Contoh penerapan]#1",
+      "bab": 10,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memeriksa |x| di x = 0 dengan nilai fungsi 0, limit kiri 0, dan limit kanan 0 sehingga kontinu, tetapi kemiringan kirinya −1 dan kemiringan kanannya 1 untuk selisih 2",
+      "angka": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10C [Contoh penerapan]#2",
+      "bab": 10,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa |x − 2| di x = 2 yang juga bersudut di titik itu karena kemiringannya berpindah dari −1 ke 1",
+      "angka": [
+        "2",
+        "2",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10C [Persamaan atau metode]#1",
+      "bab": 10,
+      "subbab": "C",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis nilai mutlak sebagai fungsi sepotong dengan dua aturan, lalu hitung nilai fungsinya di titik sudut yaitu |0| = 0, kemudian bandingkan dengan kedua limit satu sisinya yang keduanya juga 0, selanjutnya uji kemiringan kiri dan kanan di titik itu, dan simpulkan bahwa fungsinya kontinu tetapi kemiringannya meloncat",
+      "angka": [
+        "0",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10D [Contoh penerapan]#1",
+      "bab": 10,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai fungsi lantai dari 2x yang meloncat di x = 0,5 lalu 1 lalu 1,5 lalu 2 dengan ukuran 1 di tiap titiknya, dan di x = 1 limit kirinya 1 serta limit kanannya 2 untuk selisih 1",
+      "angka": [
+        "2",
+        "0,5",
+        "1",
+        "1,5",
+        "2",
+        "1",
+        "1",
+        "1",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10D [Persamaan atau metode]#1",
+      "bab": 10,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis aturan fungsi tangganya, lalu tentukan himpunan titik tempat aturannya berganti, kemudian hitung limit kiri dan limit kanan di salah satu titik itu sehingga selisihnya = 1, selanjutnya uji apakah selisih yang sama muncul di setiap titik loncatan, dan simpulkan ukuran serta jarak yang berlaku bagi seluruh keluarganya",
+      "angka": [
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10E [Contoh penerapan]#1",
+      "bab": 10,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memeriksa fungsi signum di x = 0 dengan limit kiri −1, limit kanan 1, dan nilai fungsi 0 sehingga selisih kedua sisinya 2 untuk loncatan yang tidak terhapus",
+      "angka": [
+        "0",
+        "1",
+        "1",
+        "0",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10E [Contoh penerapan]#2",
+      "bab": 10,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa x = 2,5 dan x = −2,5 yang masing-masing memberi nilai 1 dan −1 sehingga fungsinya tetap di dalam tiap wilayahnya",
+      "angka": [
+        "2,5",
+        "2,5",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/10E [Persamaan atau metode]#1",
+      "bab": 10,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis ketiga aturan fungsi signum beserta syarat wilayahnya, lalu hitung limit kiri di titik nol yang bernilai −1, kemudian hitung limit kanan yang bernilai 1, selanjutnya uji selisih keduanya yaitu 1 − (−1) = 2, dan simpulkan bahwa kecacatannya berupa loncatan yang tidak dapat dihapus",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11A [Contoh penerapan]#1",
+      "bab": 11,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung lim (x² + 3x) untuk x menuju 2 dengan memecahnya menjadi lim x² = 4 dan lim 3x = 6 sehingga jumlahnya 10",
+      "angka": [
+        "3",
+        "2",
+        "4",
+        "3",
+        "6",
+        "10"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11A [Contoh penerapan]#2",
+      "bab": 11,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menghitung lim x²(x + 1) untuk x menuju 2 dengan hasil kali 4 × 3 = 12 dan menunjukkan syarat keberadaannya terpenuhi pada kedua bagiannya",
+      "angka": [
+        "1",
+        "2",
+        "4",
+        "3",
+        "12"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11A [Persamaan atau metode]#1",
+      "bab": 11,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama pecah bentuknya menjadi bagian-bagian yang lebih sederhana, lalu hitung limit tiap bagian secara terpisah, kemudian pastikan setiap hasilnya berupa bilangan hingga, selanjutnya jumlahkan atau kalikan hasil-hasil itu sesuai hukumnya, dan simpulkan nilai bentuk semula yaitu lim (f + g) = lim f + lim g = 4 + 6 = 10",
+      "angka": [
+        "4",
+        "6",
+        "10"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11B [Persamaan atau metode]#1",
+      "bab": 11,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama hitung limit pembilang dan limit penyebut secara terpisah, lalu uji apakah limit penyebutnya ≠ 0, kemudian hentikan penerapan hukum bila hasilnya nol, selanjutnya sederhanakan bentuk asalnya dengan faktorisasi atau sekawan, dan ulangi pemeriksaan syarat itu pada bentuk yang sudah sederhana",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11C [Contoh penerapan]#1",
+      "bab": 11,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung lim √(x + 1) untuk x menuju 3 dengan limit fungsi dalam 4 dan fungsi luar yang kontinu di 4 sehingga hasilnya √4 = 2, cocok dengan √(3,1 + 1) = 2,02484567 dan √(2,9 + 1) = 1,97484177",
+      "angka": [
+        "1",
+        "3",
+        "4",
+        "4",
+        "4",
+        "2",
+        "3,1",
+        "1",
+        "2,02484567",
+        "2,9",
+        "1",
+        "1,97484177"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11D [Contoh penerapan]#1",
+      "bab": 11,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menyelesaikan lim (x³ − 8)/(x − 2) untuk x menuju 2 dengan memfaktorkan pembilangnya menjadi (x − 2)(x² + 2x + 4) sehingga hasilnya 4 + 4 + 4 = 12",
+      "angka": [
+        "8",
+        "2",
+        "2",
+        "2",
+        "2",
+        "4",
+        "4",
+        "4",
+        "4",
+        "12"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11D [Contoh penerapan]#2",
+      "bab": 11,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menyelesaikan lim (1/x − 1/2)/(x − 2) untuk x menuju 2 dengan menyatukan pecahannya, yang nilainya mendekati −0,25 dari dua sisi yaitu −0,23809524 pada x = 2,1 dan −0,26315789 pada x = 1,9",
+      "angka": [
+        "1",
+        "1",
+        "2",
+        "2",
+        "2",
+        "0,25",
+        "0,23809524",
+        "2,1",
+        "0,26315789",
+        "1,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11E [Contoh penerapan]#1",
+      "bab": 11,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai komposisi floor(1 − x²) untuk x menuju 0 dengan limit fungsi dalam 1, tetapi pada masukan x = 0,5 nilainya floor(0,75) = 0 dan pada x = 0,1 nilainya floor(0,99) = 0 sehingga limitnya 0",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "0,5",
+        "0,75",
+        "0",
+        "0,1",
+        "0,99",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/11E [Contoh penerapan]#2",
+      "bab": 11,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua membandingkannya dengan hasil substitusi floor(1) = 1 untuk menunjukkan selisih sebesar 1 antara keduanya",
+      "angka": [
+        "1",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12A [Contoh penerapan]#1",
+      "bab": 12,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = 1/x² untuk x menuju 0 dengan f(0,1) = 100, f(0,01) = 10000, dan f(0,001) = 1000000 sehingga nilainya membesar tanpa batas dari kedua sisi",
+      "angka": [
+        "1",
+        "0",
+        "0,1",
+        "100",
+        "0,01",
+        "10000",
+        "0,001",
+        "1000000"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12B [Contoh penerapan]#1",
+      "bab": 12,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = 1/x untuk x menuju 0 dengan f(0,1) = 10 dan f(0,01) = 100 di sisi kanan tetapi f(−0,1) = −10 dan f(−0,01) = −100 di sisi kiri sehingga kedua arahnya berlawanan",
+      "angka": [
+        "1",
+        "0",
+        "0,1",
+        "10",
+        "0,01",
+        "100",
+        "0,1",
+        "10",
+        "0,01",
+        "100"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12C [Contoh penerapan]#1",
+      "bab": 12,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung f(x) = (3x² + 2x)/(x² − 5) untuk x yang membesar dengan membagi tiap suku oleh x² sehingga hasilnya 3, cocok dengan f(10) = 3,36842105, f(100) = 3,02151076, dan f(1000) = 3,00201501",
+      "angka": [
+        "3",
+        "2",
+        "5",
+        "3",
+        "10",
+        "3,36842105",
+        "100",
+        "3,02151076",
+        "1000",
+        "3,00201501"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12D [Contoh penerapan]#1",
+      "bab": 12,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung √(x² + x) − x untuk x yang membesar dan memperoleh 0,48808848 pada x = 10, 0,49875621 pada x = 100, serta 0,49987506 pada x = 1000 sehingga mendekati 1/2",
+      "angka": [
+        "0,48808848",
+        "10",
+        "0,49875621",
+        "100",
+        "0,49987506",
+        "1000",
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12D [Persamaan atau metode]#1",
+      "bab": 12,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tuliskan bentuk selisih akarnya, lalu kalikan pembilang dan penyebut dengan sekawannya, kemudian sederhanakan hasil kalinya sehingga akarnya hilang, selanjutnya bagi tiap suku dengan suku dominan pada penyebut yang baru, dan simpulkan nilai akhirnya yaitu lim = 1/2",
+      "angka": [
+        "1",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12E [Contoh penerapan]#1",
+      "bab": 12,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai sin(1/x) dengan masukan x = 0,63661977 yang memberi argumen π/2 dan nilai 1, lalu masukan x = 0,21220659 yang memberi argumen 3π/2 dan nilai −1, padahal keduanya menuju nol",
+      "angka": [
+        "1",
+        "0,63661977",
+        "2",
+        "1",
+        "0,21220659",
+        "3",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12E [Contoh penerapan]#2",
+      "bab": 12,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai masukan x = 0,31830989 yang memberi nilai 0 untuk menunjukkan ayunannya melewati setiap nilai di antara −1 dan 1",
+      "angka": [
+        "0,31830989",
+        "0",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/12E [Persamaan atau metode]#1",
+      "bab": 12,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tentukan masukan yang membuat argumennya sebuah kelipatan tertentu, lalu susun dua kelompok masukan yang keduanya menuju nol, kemudian hitung nilai fungsinya pada tiap kelompok yaitu sin(π/2) = 1 dan sin(3π/2) = −1, selanjutnya uji apakah kedua kelompok itu memberi nilai yang sama, dan simpulkan limitnya tidak ada",
+      "angka": [
+        "2",
+        "1",
+        "3",
+        "2",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13A [Contoh penerapan]#1",
+      "bab": 13,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai f(x) = x² dan g(x) = 3x + 1 yang keduanya kontinu di mana pun, sehingga pada x = 2 diperoleh (f + g)(2) = 4 + 7 = 11 dan (f × g)(2) = 4 × 7 = 28 tanpa perlu menguji limitnya",
+      "angka": [
+        "3",
+        "1",
+        "2",
+        "2",
+        "4",
+        "7",
+        "11",
+        "2",
+        "4",
+        "7",
+        "28"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13B [Contoh penerapan]#1",
+      "bab": 13,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai (x² + 1)/(x − 3) yang kontinu untuk setiap x kecuali 3, dengan nilai −5 pada x = 2 dan 17 pada x = 4",
+      "angka": [
+        "1",
+        "3",
+        "3",
+        "5",
+        "2",
+        "17",
+        "4"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13B [Contoh penerapan]#2",
+      "bab": 13,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa titik x = 3 yang wajib dikeluarkan dari domain kekontinuan karena penyebutnya lenyap sedangkan pembilangnya bernilai 10",
+      "angka": [
+        "3",
+        "10"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13B [Persamaan atau metode]#1",
+      "bab": 13,
+      "subbab": "B",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis fungsinya sebagai hasil bagi dua fungsi yang sudah diketahui kontinu, lalu tentukan himpunan titik tempat penyebutnya lenyap yaitu g(x) = 0, kemudian keluarkan titik-titik itu dari domain kekontinuan, selanjutnya uji sebuah titik di dalam domain itu dengan tiga syarat kekontinuan, dan simpulkan selang tempat fungsinya kontinu",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13C [Contoh penerapan]#1",
+      "bab": 13,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai √(x² + 1) yang merupakan komposisi fungsi dalam x² + 1 dan fungsi luar akar, keduanya kontinu sehingga hasilnya kontinu untuk semua x dengan nilai 1 pada x = 0 dan 3,16227766 pada x = 3",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "3,16227766",
+        "3"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13D [Contoh penerapan]#1",
+      "bab": 13,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menentukan domain kekontinuan √(4 − x²) dengan syarat 4 − x² ≥ 0 sehingga hasilnya −2 ≤ x ≤ 2, dengan nilai 2 pada x = 0 dan nilai 0 pada kedua ujungnya",
+      "angka": [
+        "4",
+        "4",
+        "0",
+        "2",
+        "2",
+        "2",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "≤",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13D [Contoh penerapan]#2",
+      "bab": 13,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menunjukkan x = 2,1 berada di luar domain karena 4 − 4,41 = −0,41 yang negatif sehingga akarnya tidak terdefinisi untuk masukan itu",
+      "angka": [
+        "2,1",
+        "4",
+        "4,41",
+        "0,41"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13D [Persamaan atau metode]#1",
+      "bab": 13,
+      "subbab": "D",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama uraikan fungsi majemuk menjadi fungsi-fungsi dasarnya, lalu ambil domain kekontinuan tiap dasarnya, kemudian iris seluruh domain itu dan keluarkan titik yang membuat penyebut lenyap, selanjutnya periksa titik ujung domain dengan syarat satu sisi karena batasnya x ≥ 0, dan simpulkan himpunan akhirnya",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13E [Contoh penerapan]#1",
+      "bab": 13,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai (x² − 9)/(x − 3) di x = 3 yang pembilang dan penyebutnya sama-sama lenyap sehingga lubangnya bernilai 6, cocok dengan f(3,1) = 6,1 dan f(2,9) = 5,9",
+      "angka": [
+        "9",
+        "3",
+        "3",
+        "6",
+        "3,1",
+        "6,1",
+        "2,9",
+        "5,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/13E [Contoh penerapan]#2",
+      "bab": 13,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memakai (x + 1)/(x − 3) di x = 3 yang penyebutnya lenyap sendirian sehingga f(3,1) = 41 dan f(2,9) = −39 untuk perilaku tanpa batas",
+      "angka": [
+        "1",
+        "3",
+        "3",
+        "3,1",
+        "41",
+        "2,9",
+        "39"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14A [Contoh penerapan]#1",
+      "bab": 14,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menguji f(x) = x³ pada selang [−2",
+      "angka": [
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14A [Contoh penerapan]#2",
+      "bab": 14,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "2] dengan pasangan a = −1 dan b = 2 sehingga f(a) = −1 dan f(b) = 8 yang memenuhi −1 ≤ 8, artinya fungsi itu naik",
+      "angka": [
+        "2",
+        "1",
+        "2",
+        "1",
+        "8",
+        "1",
+        "8"
+      ],
+      "relasi": [
+        "=",
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14A [Contoh penerapan]#3",
+      "bab": 14,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menguji g(x) = 1/x untuk x > 0 dengan pasangan a = 1 dan b = 4 sehingga g(a) = 1 dan g(b) = 0,25 yang memenuhi 1 ≥ 0,25, artinya fungsi itu turun pada selang (0",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "4",
+        "1",
+        "0,25",
+        "1",
+        "0,25",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        ">",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14A [Persamaan atau metode]#1",
+      "bab": 14,
+      "subbab": "A",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama ambil dua titik sembarang a dan b di selang yang diuji dengan syarat a < b, lalu bentuk selisih f(b) − f(a), kemudian faktorkan atau sederhanakan selisih itu sampai tandanya terbaca, selanjutnya nyatakan kesimpulannya sebagai f(b) − f(a) ≥ 0 untuk fungsi naik atau f(b) − f(a) ≤ 0 untuk fungsi turun, dan uji ulang apakah tanda itu berlaku untuk setiap pasangan titik sebelum menyimpulkan kemonotonannya",
+      "angka": [
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "<",
+        "≤",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14B [Contoh penerapan]#1",
+      "bab": 14,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menelaah f(x) = floor(x)/2 pada selang [0",
+      "angka": [
+        "2",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14B [Contoh penerapan]#2",
+      "bab": 14,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "4] yang monoton naik dan terbatas oleh M = 2 sehingga di c = 2 limit kirinya 0,5 dan limit kanannya 1, keduanya ada walaupun tidak sama",
+      "angka": [
+        "4",
+        "2",
+        "2",
+        "0,5",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14B [Contoh penerapan]#3",
+      "bab": 14,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menelaah g(x) = x/(1 + x) untuk x ≥ 0 pada selang [0",
+      "angka": [
+        "1",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14B [Contoh penerapan]#4",
+      "bab": 14,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "9] yang monoton naik dengan nilai 0,5 di x = 1, 0,75 di x = 3, dan 0,9 di x = 9 sehingga limit satu sisinya ada di setiap titik selang itu",
+      "angka": [
+        "9",
+        "0,5",
+        "1",
+        "0,75",
+        "3",
+        "0,9",
+        "9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14C [Contoh penerapan]#1",
+      "bab": 14,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memeriksa g(x) = 1/x pada selang (0",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14C [Contoh penerapan]#2",
+      "bab": 14,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "1] yang monoton turun namun tidak memiliki batas atas hingga karena g(0,1) = 10 dan g(0,01) = 100 menunjukkan nilainya dapat sebesar apa pun",
+      "angka": [
+        "1",
+        "0,1",
+        "10",
+        "0,01",
+        "100"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14C [Contoh penerapan]#3",
+      "bab": 14,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa h(x) = x/(1 + x) untuk x ≥ 0 yang memenuhi 0 ≤ h(x) < 1 dengan nilai 0,5 di x = 1 dan 0,9 di x = 9 sehingga batas atas 1 dan batas bawah 0 keduanya ada",
+      "angka": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0,5",
+        "1",
+        "0,9",
+        "9",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≤",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14D [Contoh penerapan]#1",
+      "bab": 14,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menelaah f(x) = x² pada selang [−1",
+      "angka": [
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14D [Contoh penerapan]#2",
+      "bab": 14,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "1] yang terbatas oleh M = 1 namun tidak monoton karena f(−0,5) = 0,25 lalu f(0) = 0 lalu f(0,5) = 0,25 sehingga kriteria tidak berlaku padahal limitnya tetap ada di setiap titik",
+      "angka": [
+        "1",
+        "1",
+        "0,5",
+        "0,25",
+        "0",
+        "0",
+        "0,5",
+        "0,25"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14D [Contoh penerapan]#3",
+      "bab": 14,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menelaah g(x) = 1/x pada selang (0",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14D [Contoh penerapan]#4",
+      "bab": 14,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "1] yang monoton turun namun tidak terbatas karena g(0,1) = 10 dan g(0,01) = 100 sehingga limitnya di 0 bukan sebuah bilangan hingga",
+      "angka": [
+        "1",
+        "0,1",
+        "10",
+        "0,01",
+        "100",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14E [Contoh penerapan]#2",
+      "bab": 14,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "5] di c = 3 dengan limit kiri 2, limit kanan 3, dan nilai fungsinya 3 sehingga loncatannya berukuran 1",
+      "angka": [
+        "5",
+        "3",
+        "2",
+        "3",
+        "3",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14E [Contoh penerapan]#3",
+      "bab": 14,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menghitung floor(x)/2 untuk x ≥ 0 pada selang yang sama di c = 3 dengan limit kiri 1 dan limit kanan 1,5 sehingga loncatannya berukuran 0,5 dan keterbatasannya tetap terjaga oleh batas atas 2,5",
+      "angka": [
+        "2",
+        "0",
+        "3",
+        "1",
+        "1,5",
+        "0,5",
+        "2,5"
+      ],
+      "relasi": [
+        "=",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/14E [Persamaan atau metode]#1",
+      "bab": 14,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama daftar bilangan bulat yang berada di dalam selang yang ditinjau, lalu hitung limit kiri di tiap bilangan bulat itu sebagai nilai lantai dari bilangan sebelumnya, kemudian hitung limit kanannya sebagai nilai lantai di bilangan itu sendiri, selanjutnya bandingkan keduanya untuk memastikan selisihnya tepat 1 yaitu floor(c) dikurangi limit kirinya = 1, dan uji ulang keterbatasannya dengan menyebut batas atas 5 serta batas bawah 0 sebelum menyimpulkan bahwa limit satu sisi ada di setiap titik",
+      "angka": [
+        "1",
+        "1",
+        "5",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15A [Contoh penerapan]#1",
+      "bab": 15,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung √(2 + √2) untuk x awal = 0 sebagai bentuk dua tingkat yang nilainya 1,84775907 dan membandingkannya dengan √2 = 1,41421356 sebagai bentuk satu tingkat",
+      "angka": [
+        "2",
+        "2",
+        "0",
+        "1,84775907",
+        "2",
+        "1,41421356"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15B [Contoh penerapan]#1",
+      "bab": 15,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menyelesaikan x = √(2 + x) untuk akar bersarang yang mengulang dirinya sehingga diperoleh x² − x − 2 = 0 dengan akar 2 dan −1, lalu syarat x ≥ 0 menyisakan x = 2 yang diuji balik sebagai √(2 + 2) = 2",
+      "angka": [
+        "2",
+        "2",
+        "0",
+        "2",
+        "1",
+        "0",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "relasi": [
+        "=",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15B [Contoh penerapan]#2",
+      "bab": 15,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menyelesaikan x = 1 + 1/x untuk pecahan bersusun sehingga diperoleh x² − x − 1 = 0 dengan akar positif (1 + √5)/2 = 1,61803399 yang diuji balik sebagai 1 + 1/1,61803399 = 1,61803399",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "0",
+        "1",
+        "5",
+        "2",
+        "1,61803399",
+        "1",
+        "1",
+        "1,61803399",
+        "1,61803399"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15C [Contoh penerapan]#1",
+      "bab": 15,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menjaga nilai pengulangan √(2 + x) untuk x awal = 0 dengan perkiraan berurutan 1,41421356 lalu 1,84775907 lalu 1,96157056 lalu 1,99036945 sehingga selang [1,99036945",
+      "angka": [
+        "2",
+        "0",
+        "1,41421356",
+        "1,84775907",
+        "1,96157056",
+        "1,99036945",
+        "1,99036945"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15D [Contoh penerapan]#1",
+      "bab": 15,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama mengulang aturan x berikutnya = 1/x untuk x awal = 2 sehingga memperoleh 0,5 lalu kembali ke 2 yang berarti pengulangannya bersiklus dengan periode dua dan tidak memiliki satu nilai tujuan",
+      "angka": [
+        "1",
+        "2",
+        "0,5",
+        "2"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15D [Contoh penerapan]#2",
+      "bab": 15,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua mengulang aturan x berikutnya = x² untuk x awal = 2 sehingga memperoleh 4, 16, dan 256 yang berarti nilainya melarikan diri karena melewati setiap bilangan yang ditetapkan",
+      "angka": [
+        "2",
+        "4",
+        "16",
+        "256"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15E [Contoh penerapan]#1",
+      "bab": 15,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama mengulang x berikutnya = √(6 + x) untuk x awal = 0 sehingga memperoleh 2,44948974 lalu 2,9068006 lalu 2,98442634 lalu 2,99740327 yang jelas menuju 3",
+      "angka": [
+        "6",
+        "0",
+        "2,44948974",
+        "2,9068006",
+        "2,98442634",
+        "2,99740327",
+        "3"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15E [Persamaan atau metode]#1",
+      "bab": 15,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tulis persamaan titik tetapnya sebagai x = √(6 + x), lalu kuadratkan kedua ruasnya sehingga diperoleh x² = 6 + x dan pindahkan seluruh suku agar menjadi x² − x − 6 = 0, kemudian faktorkan menjadi (x − 3)(x + 2) = 0 dan sebut kedua akarnya, selanjutnya saring dengan syarat x ≥ 0 sehingga tersisa x = 3, dan uji ulang dengan mensubstitusikan balik √(6 + 3) = 3 sebelum menyimpulkan nilainya tepat 3",
+      "angka": [
+        "6",
+        "6",
+        "6",
+        "0",
+        "3",
+        "2",
+        "0",
+        "0",
+        "3",
+        "6",
+        "3",
+        "3",
+        "3"
+      ],
+      "relasi": [
+        "=",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/15E [Kesalahan umum]#2",
+      "bab": 15,
+      "subbab": "E",
+      "label": "Kesalahan umum",
+      "klausa": "menerima akar −2 sebagai nilai bentuk semula padahal syarat x ≥ 0 menolaknya",
+      "angka": [
+        "2",
+        "0"
+      ],
+      "relasi": [
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16A [Contoh penerapan]#1",
+      "bab": 16,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menelaah f(x) = x pada selang (0",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16A [Contoh penerapan]#2",
+      "bab": 16,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "1) yang terbatas oleh 1 dengan f(0,9) = 0,9 dan f(0,99) = 0,99 namun tidak pernah mencapai 1 karena setiap titik di selang itu kurang dari 1",
+      "angka": [
+        "1",
+        "1",
+        "0,9",
+        "0,9",
+        "0,99",
+        "0,99",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16A [Contoh penerapan]#4",
+      "bab": 16,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "1] yang mencapai batasnya di c = 1 sebab f(1) = 1 walaupun kedua selang itu berisi titik yang hampir sama",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16B [Contoh penerapan]#1",
+      "bab": 16,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memakai teorema ini untuk f(x) = x² − 2x pada selang [0",
+      "angka": [
+        "2",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16B [Contoh penerapan]#2",
+      "bab": 16,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "3] yang kontinu dan selangnya tertutup sehingga nilai terkecilnya −1 dicapai di x = 1 dan nilai terbesarnya 3 dicapai di x = 3 dengan f(0) = 0 serta f(2) = 0 sebagai pembanding",
+      "angka": [
+        "3",
+        "1",
+        "1",
+        "3",
+        "3",
+        "0",
+        "0",
+        "2",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16B [Contoh penerapan]#3",
+      "bab": 16,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menolak pemakaiannya untuk g(x) = x pada selang (0",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16C [Contoh penerapan]#1",
+      "bab": 16,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama memeriksa f(x) = 2x pada seluruh garis real dengan epsilon = 0,1 sehingga delta = 0,05 berlaku untuk setiap pasangan titik karena |f(x) − f(y)| = 2|x − y| = 2 × 0,05 = 0,1",
+      "angka": [
+        "2",
+        "0,1",
+        "0,05",
+        "2",
+        "2",
+        "0,05",
+        "0,1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16C [Contoh penerapan]#2",
+      "bab": 16,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa g(x) = 1/x pada selang (0",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16C [Contoh penerapan]#3",
+      "bab": 16,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "1) yang kontinu di setiap titiknya namun tidak seragam sebab untuk epsilon = 0,1 pasangan x = 0,01 dan y = 0,011 memberi |x − y| = 0,001 dengan selisih nilai 100 − 90,90909091 = 9,09090909",
+      "angka": [
+        "1",
+        "0,1",
+        "0,01",
+        "0,011",
+        "0,001",
+        "100",
+        "90,90909091",
+        "9,09090909"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16D [Contoh penerapan]#1",
+      "bab": 16,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menelaah g(x) = x untuk x < 1 dan g(x) = 0,5 untuk x ≥ 1 pada selang [0",
+      "angka": [
+        "1",
+        "0,5",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "<",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16D [Contoh penerapan]#2",
+      "bab": 16,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "2] yang tertutup namun terputus di x = 1 sehingga g(0,9) = 0,9 mendekati 1 tetapi g(1) = 0,5 dan nilai terbesar 1 tidak pernah dicapai",
+      "angka": [
+        "2",
+        "1",
+        "0,9",
+        "0,9",
+        "1",
+        "1",
+        "0,5",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16D [Contoh penerapan]#3",
+      "bab": 16,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menelaah f(x) = x pada selang (0",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16D [Contoh penerapan]#4",
+      "bab": 16,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "1) yang kontinu namun selangnya buka sehingga f(0,99) = 0,99 dan nilai terbesar 1 terletak di ujung yang tidak diikutkan",
+      "angka": [
+        "1",
+        "0,99",
+        "0,99",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16E [Contoh penerapan]#1",
+      "bab": 16,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung f(x) = 1/x pada selang (0",
+      "angka": [
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16E [Contoh penerapan]#2",
+      "bab": 16,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "1] di tiga titik yaitu f(1) = 1, f(0,1) = 10, dan f(0,01) = 100 sehingga calon batas atas M = 50 sudah terlampaui di x = 0,1",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "0,1",
+        "10",
+        "0,01",
+        "100",
+        "50",
+        "0,1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16E [Contoh penerapan]#3",
+      "bab": 16,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua memeriksa apakah nilai terkecilnya dicapai pada selang yang sama dan memperoleh f(1) = 1 yang tidak melebihi f(x) untuk setiap x di selang itu, sehingga nilai terkecilnya ada walaupun nilai terbesarnya tidak",
+      "angka": [
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16E [Persamaan atau metode]#1",
+      "bab": 16,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tetapkan sebuah bilangan M sebesar apa pun sebagai calon batas atas, lalu pilih x = 1/M bila M lebih besar dari 1 sehingga x tetap berada di dalam selang (0",
+      "angka": [
+        "1",
+        "1",
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/16E [Persamaan atau metode]#2",
+      "bab": 16,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "1], kemudian hitung f(x) = 1/x = M yang menunjukkan calon itu dapat dilampaui, selanjutnya periksa ujung kanan selangnya dengan menghitung f(1) = 1 dan bandingkan dengan nilai fungsi di titik lain, dan simpulkan bahwa nilai terkecilnya dicapai di x = 1 sementara nilai terbesarnya tidak ada",
+      "angka": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17A [Contoh penerapan]#1",
+      "bab": 17,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama membaca bentuk (x² − 9)/(x − 3) di titik 3 sebagai cabang pembilang dan penyebut sama-sama nol sehingga alatnya adalah faktorisasi yang memberi limit 6, berlaku untuk setiap x ≠ 3",
+      "angka": [
+        "9",
+        "3",
+        "3",
+        "6",
+        "3"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17A [Contoh penerapan]#2",
+      "bab": 17,
+      "subbab": "A",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua membaca bentuk 1/(x − 3) di titik 3 sebagai cabang penyebut nol dengan pembilang tidak nol sehingga alatnya adalah perilaku tak hingga yang memberi 10 dari x = 3,1 dan −10 dari x = 2,9",
+      "angka": [
+        "1",
+        "3",
+        "3",
+        "10",
+        "3,1",
+        "10",
+        "2,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17B [Contoh penerapan]#1",
+      "bab": 17,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menulis klaim lengkap lim (5x² − x)/(2x² + 7) = 2,5 untuk x menuju tak hingga dengan syarat penyebutnya tidak nol, yang didukung oleh nilai 2,36714976 di x = 10, 2,49412706 di x = 100, dan 2,49949125 di x = 1000",
+      "angka": [
+        "5",
+        "2",
+        "7",
+        "2,5",
+        "2,36714976",
+        "10",
+        "2,49412706",
+        "100",
+        "2,49949125",
+        "1000"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17B [Contoh penerapan]#2",
+      "bab": 17,
+      "subbab": "B",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua mengoreksi klaim cacat yang menulis limit 1/(x − 3) di titik 3 sebagai tak hingga tanpa menyebut arahnya, sebab dari atas nilainya 10 di x = 3,1 sedangkan dari bawah −10 di x = 2,9",
+      "angka": [
+        "1",
+        "3",
+        "3",
+        "10",
+        "3,1",
+        "10",
+        "2,9"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17C [Contoh penerapan]#1",
+      "bab": 17,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menelaah f(x) = x² pada selang [0",
+      "angka": [
+        "0"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17C [Contoh penerapan]#2",
+      "bab": 17,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "2] dengan nilai f(1) = 1 dan f(2) = 4 sehingga sekan antara kedua titik itu bernilai (4 − 1)/(2 − 1) = 3 dan kekontinuannya di x = 1 terpenuhi karena limitnya sama dengan 1",
+      "angka": [
+        "2",
+        "1",
+        "1",
+        "2",
+        "4",
+        "4",
+        "1",
+        "2",
+        "1",
+        "3",
+        "1",
+        "1"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17C [Contoh penerapan]#3",
+      "bab": 17,
+      "subbab": "C",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menuntaskan penelaahan fungsi yang sama dengan menyebut nilai terkecil 0 di x = 0, nilai terbesar 4 di x = 2, dan kekontinuan seragam yang dipenuhi delta = epsilon/4 sehingga untuk epsilon = 0,1 berlaku delta = 0,025",
+      "angka": [
+        "0",
+        "0",
+        "4",
+        "2",
+        "4",
+        "0,1",
+        "0,025"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17D [Contoh penerapan]#1",
+      "bab": 17,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menolak klaim bahwa nol dibagi nol selalu bernilai nol dengan fungsi (x² − 4)/(x − 2) di titik 2 yang limitnya 4 dan bukan 0, berlaku untuk setiap x ≠ 2",
+      "angka": [
+        "4",
+        "2",
+        "2",
+        "4",
+        "0",
+        "2"
+      ],
+      "relasi": [
+        "≠"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17D [Contoh penerapan]#2",
+      "bab": 17,
+      "subbab": "D",
+      "label": "Contoh penerapan",
+      "klausa": "contoh kedua menolak klaim bahwa sebuah fungsi yang terbatas di sekitar sebuah titik pasti memiliki limit di titik itu, dengan fungsi Dirichlet yang bernilai 1 pada setiap x rasional dan 0 pada setiap x irasional sehingga terbatas oleh 1 namun tidak memiliki limit di x = 0,5",
+      "angka": [
+        "1",
+        "0",
+        "1",
+        "0,5"
+      ],
+      "relasi": [
+        "="
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17E [Contoh penerapan]#1",
+      "bab": 17,
+      "subbab": "E",
+      "label": "Contoh penerapan",
+      "klausa": "Contoh pertama menghitung x × D(x) untuk x ≥ 0 di x = 0,5 yang rasional sehingga hasilnya 0,5 dan di x = 0,35355339 yang irasional sehingga hasilnya 0, dan keduanya menuju 0 ketika x menuju 0",
+      "angka": [
+        "0",
+        "0,5",
+        "0,5",
+        "0,35355339",
+        "0",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "=",
+        "≥"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    },
+    {
+      "id": "B3/17E [Persamaan atau metode]#1",
+      "bab": 17,
+      "subbab": "E",
+      "label": "Persamaan atau metode",
+      "klausa": "pertama tunjukkan bahwa di setiap selang sekitar sebuah titik ada bilangan rasional dan ada bilangan irasional sehingga D(x) mengambil nilai 1 dan nilai 0 bergantian, lalu simpulkan D(x) tidak memiliki limit di titik mana pun, kemudian bentuk versi berskalanya dan apit dengan −|x| ≤ x × D(x) ≤ |x| yang kedua pengapitnya menuju 0, selanjutnya terapkan teorema apit untuk menyimpulkan limit x × D(x) sama dengan 0 di titik 0, dan uji ulang kesimpulan itu dengan menghitung nilainya pada satu titik rasional dan satu titik irasional",
+      "angka": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "relasi": [
+        "≤"
+      ],
+      "status": "PERLU_EKSPRESI",
+      "dihitung_oleh": null
+    }
+  ]
+}

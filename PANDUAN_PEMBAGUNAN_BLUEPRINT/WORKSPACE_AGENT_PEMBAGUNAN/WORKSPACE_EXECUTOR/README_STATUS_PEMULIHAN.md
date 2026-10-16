@@ -1466,3 +1466,104 @@ termasuk sha256 kedua berkas target, lalu riwayat dipulihkan dengan `git fetch -
 diikuti `git reset --mixed faf9a0c`. `reset --hard` tidak dipakai karena akan memusnahkan
 pekerjaan yang belum di-commit. Sesudah pemulihan hanya 15 perubahan nyata yang tersisa dan
 tidak ada force-push.
+
+## Ronde 12: audit enam lensa diterima, amar A-6 sampai A-17 dijalankan, tiga perkara diputus
+
+Auditor mengirim laporan enam lensa atas arsip commit `e218354`:
+`WORKSPACE_AUDITOR/LAPORAN_AUDIT_6_LENSA_R12.md` (656 baris, 12 bagian + Lampiran C) dan
+`RALAT_DAN_KAIDAH_AUDITOR_R12.md` (97 baris, kaidah K-1 sampai K-6) pada cabang
+`arena/efbcc74e-panduan-kerja-arena-agent` commit `aa98f9e`. Laporan diambil dengan
+`git fetch` lalu `git archive` ke luar repo, jadi pohon kerja Eksekutor tidak disentuh dan
+cabang Auditor tidak pernah di-checkout. Tidak ada satu buku pun dinyatakan layak ditutup.
+
+### Putusan Operator yang diambil lebih dulu
+
+Empat perkara Bagian 11 diajukan ke Operator dan dijawab pada ronde ini:
+
+- **P-1 = OPSI A.** Pemilik "pembuktian menyeluruh identitas trigonometri" adalah
+  `Buku 01 Bab 15 sampai Bab 16`, terverifikasi dari `calc_b1.json`.
+- **P-2 = CABUT.** Pasal 5 "minimal 12 buku per file" dicabut sebagai satu teks normatif.
+- **P-4 = LANJUTKAN.** Struktur 22 bab Buku 02 dipakai dan 19 bab berikutnya diisi.
+- **P-3** belum terjawab karena pertanyaannya tidak dipahami Operator; diajukan ulang dengan
+  bahasa sederhana. Sementara itu status quo 1.1.0 berlaku dan tercatat di
+  `CATATAN_PERUBAHAN.md`.
+
+### Amar yang dijalankan
+
+| Amar | Yang dikerjakan | Hasil terukur |
+| --- | --- | --- |
+| A-6 | Klausa `Subbab A di bab ini` dihapus dari 5D `Keterkaitan` (mengganti, bukan menambah, sesuai kaidah K-1) | `cek_field_b03.py` dari 1 temuan menjadi TIDAK ADA TEMUAN; kuota R1 Bab 5 tetap `0\|2\|2\|1` |
+| A-14 | `B3/15E [Keterkaitan]`: `Buku 01 Bab 21` menjadi `Buku 01 Bab 4` | `periksa_indeks_b03.py` butir 8 tetap dalam rentang |
+| A-9b | `B3/2E` `Persamaan atau metode` dan `Contoh penerapan` memuat batas seragam | `4δ + δ² = 0,008004 < 0,01` dihitung dengan Decimal; saksi `x = 2,00195` dilabeli "saksi dekat ujung" dengan `\|x − 2\| = 0,00195` |
+| A-11 | `buat_sampel_acak.py` dibangun ulang: argumen pertama NOMOR BUKU, populasi dari spec | 120 + 15 + 85 = 220 field (10,0 %) plus 63 slot Catatan bab tanpa sampling |
+| A-12 | `cek_sendiri.py` membaca `catatan` (4 periksa universal) + sidecar Q8g | 144 Catatan Buku 01 dan 102 Catatan Buku 03: 0 temuan baru; B01 tetap 403/48 |
+| A-13 | `bangun_ledger_rujukan.py` → `LEDGER_RUJUKAN_LINTAS_BUKU.md` | 455 kejadian, 610 baris, 22 `DI LUAR PENETAPAN`, gerbang "tak terdaftar 0" |
+| A-15 | Ledger dan manifes tidak lagi memuat angka prosa basi | `daftar_tunggu_kluster1.md` §Buku 03 diganti bagian terukur + §Buku 02 baru; MANIFES 610 baris dengan bagian Pengukuran; 84 entri untuk 84 berkas |
+| A-16 | `bangun_spec_b02.py` menahan spec produksi; `sahkan_struktur_b02.py` satu-satunya penaik status | keluar `calc_b2.json.TUNDA` + kode keluar 3; pengesahan DITOLAK selama field belum 1100 |
+| A-17 | TOLS 1.0.7 → 1.1.0 + `CATATAN_PERUBAHAN.md`; penegakan dipulihkan; dua penjaga baru | suite dari 34 uji (8 gagal + 2 galat) menjadi **42 uji OK**, lalu **50 uji OK** sesudah uji A-12 |
+| A-8 | `bangun_acuan.py` menambah keluaran `klausa_hasil_b03.json` | 263 catatan pada 17 bab, ekstraksi struktural tanpa penyaringan kata kunci |
+| A-9 | `uji_bab_b03.py` generalisasi `uji_trig_b07.py` | 53 pernyataan teruji, 0 meleset; gerbang ≥25 per bab komputasional **BARU terpenuhi di Bab 7**; Bab 1-6, 8, 9 BELUM dan dicetak apa adanya |
+
+### Tiga koreksi atas laporan Auditor (Bagian 6.3, dilaporkan bukan ditaati diam-diam)
+
+1. **T7-4 tidak tepat sebabnya.** `Aljabar.md` dinyatakan "tidak mungkin lulus lagi" uji
+   roundtrip karena `render_book` menyisipkan `**Catatan:**`. Pengukuran menunjukkan
+   `Aljabar.md` sudah memuat baris `**Catatan:**` dan **kanonik 24 dari 24**: penyebab
+   kegagalan adalah pembandingan `render_book(buku)` dengan potongan segmen yang memuat
+   heading `## judul` dan pemisah `---` milik buku berikutnya. Dibandingkan dengan bentuk
+   yang benar (`render_book_heading + render_book`, plus `---` bila bukan buku terakhir),
+   hasilnya identik, dan `render_file(parse_file(teks))` sama byte dengan berkasnya. Uji
+   itu karena itu DIPERBAIKI, bukan di-skip, dan `Aljabar.md` tetap tidak disunting.
+2. **T2-2 salah alamat sumber.** Daftar 17 kelompok topik dinyatakan bersumber pada
+   `PANDUAN_PEMBAGUNAN_BLUEPRINT.md`. Panduan tidak memuat "kelompok topik", tidak memuat
+   "17", dan tidak menyebut "bab sintesis" (diperiksa dengan grep). Sumber yang benar-benar
+   ada di repo adalah `META[Cakupan]` spec: "Daftar kelompok konsep wajib buku ini"
+   bernomor 1 sampai 17 untuk Buku 03. Sidecar A-12 dibangun dari sana, tidak dikarang.
+3. **T3-4 tidak dapat direproduksi.** 423 rujukan `Buku NN Bab M` (B01 215, B03 208) tidak
+   muncul dari empat varian regex maupun tiga varian korpus; pengukuran atas spec produksi
+   memberi B01 144 dan B03 170. Selisihnya dicetak di bagian 1 ledger, tidak disamakan
+   diam-diam. Angka `catatan` bab dan subbab = 0 rujukan, jadi bukan itu sumber selisihnya.
+
+### Temuan baru yang muncul dari amar yang dijalankan
+
+- **Q8g menemukan celah isi nyata.** Bab sintesis Buku 03 hanya meliput 15 dari 17 topik
+  wajib: topik 11 (hukum aljabar limit dan limit komposisi) dan topik 15 (bentuk berulang,
+  bersarang, dan rekursif) tidak muncul sekali pun di Bab 17 (0 kemunculan kata `hukum`,
+  `aljabar`, `komposisi`, `berulang`, `bersarang`, `rekursif`). Diperbaiki di 17A
+  `Cakupan` dan `Persamaan atau metode` dengan dua cabang baru yang menunjuk Bab 11 dan
+  Bab 15 (rujukan mundur, kuota R1 Bab 17 tetap 0 dari 3). Cakupan kini 17 dari 17.
+- **`SAMPEL_ACAK_RONDE3.md` yang ter-commit basi**: populasinya 350 field dan terpilih 35,
+  sedangkan pembangkitnya kini memberi 850 dan 85 seperti yang diukur Auditor. Dibangkitkan
+  ulang, dan sampel baru yang mengambil populasi dari spec memilih **85 field yang sama
+  persis**, jadi reproduksibilitas terjaga lintas perubahan sumber populasi.
+- **`bangun_catatan_bab.py` mencetak putusan yang sudah dicabut** (`kosong_dulu`). Diganti
+  petunjuk yang benar sesuai kaidah K-5.
+- **Penjaga baru `pipeline.run` menutup kehilangan isi yang senyap.** Sebelum 1.1.0,
+  menyisipkan buku 2 ke berkas warisan yang memuat buku 1 dan 3 menghasilkan berkas berisi
+  buku 1 dan 2 saja: buku 3 hilang tanpa satu pesan pun, karena nomor buku pada berkas
+  multi-buku dibaca dari urutan kemunculan. Kini penggantian hanya diizinkan bila judul
+  segmen cocok dengan judul buku di spec; selain itu `run` keluar dengan kode 2.
+
+### Keadaan terukur pada akhir ronde
+
+`calc_b1.json` 0 ERROR/0 WARN/125 INFO · `calc_b3.json` 0/0/155 · `gabung_13.json` 0/0/147 ·
+`calc_b2.json` 950/132/30 · `gabung_123.json` 950/132/127 dengan 0 butir duplikat dan
+0 butir tidak unik · target Buku 01 `dcee2d7e1f15ae9f` stabil dua run dan tidak berubah
+(META serta `batas` bab tidak dirender) · target Buku 03 `0b9dae448e6d9cf8` stabil dua run ·
+`Aljabar.md` `e88bcd307274632d` dengan 0/2162/0 tidak tersentuh · 36 berkas target
+0 ERROR/34 WARN/280 INFO · suite TOLS 50 uji OK 0 skip · `cek_sendiri` B01 403/48 (tidak
+berubah), B02 964/950, B03 0/0 · `daftar_tunggu_kluster1.md` 139 baris.
+
+### Yang masih terbuka sesudah ronde ini
+
+1. **Buku 02**: 950 field Bab 4-22, 22 Catatan bab, 110 Catatan subbab, lalu rantai +
+   `run` + penaikan status lewat `sahkan_struktur_b02.py` (syarat T6-3 i-iii).
+2. **Gerbang A-9** belum terpenuhi pada Bab 1-6, 8, dan 9 Buku 03: 241 klausa hasil masih
+   `PERLU_EKSPRESI`. Kerangkanya sudah ada (`tabel_uji_bab_b03.py` tinggal diisi).
+3. **P-3** menunggu jawaban Operator dengan pertanyaan yang sudah disederhanakan.
+4. **P-5** belum diputus: tidak ada registri judul 36 buku, sehingga 90 rujukan bernomor bab
+   ke luar Kluster 1 berstatus `TAK TERVERIFIKASI` di ledger dan dua rujukan katalog warisan
+   (`berkas Trigonometri Buku 13` dan `Buku 19`) sengaja tidak diubah nomornya.
+5. **Buku 01** tetap membawa 403 temuan dan 48 memblokir (D-12: R1 tidak berlaku surut).
+6. Perkara TUNDA yang teks aslinya tidak ada di repo dan tidak dikarang siapa pun:
+   Q-C, I-1, I-2, I-3, I-4, D-13.

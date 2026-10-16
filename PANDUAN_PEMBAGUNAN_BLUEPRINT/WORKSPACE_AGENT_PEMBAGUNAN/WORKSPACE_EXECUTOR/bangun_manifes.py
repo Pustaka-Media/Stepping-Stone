@@ -13,8 +13,10 @@ sha256 dicatat penuh, bukan dipotong, supaya kecocokan dapat dipastikan tanpa ke
 """
 import glob
 import hashlib
+import json
 import os
 import subprocess
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KELUAR = os.path.join(HERE, "MANIFES_ARTEFAK.md")
@@ -26,13 +28,13 @@ STATUS = {
     "b03_brief_01_02.py": ("BERSUMBER", "100 field Brief Bab 1-2. Isi terbukti byte-exact lewat checksum, tetapi docstring pemulihannya ditambah sesudah kehilangan sehingga hash berkas berbeda dari sebelum hilang."),
     "b03_brief_03.py": ("BERSUMBER", "50 field Brief Bab 3. Seperti di atas. Docstringnya satu-satunya tempat judul bab verbatim tersisa di repo."),
     "b03_brief_04_06.py": ("BERSUMBER", "150 field Brief Bab 4-6. Seperti di atas. Docstringnya memuat catatan cacat N-1 pada Bab 5 Subbab E dan anggaran R1 yang kini tidak dapat diverifikasi."),
-    "calc_b1.json": ("PULIH", "Spec Buku 01, dibangun ulang dengan export --buku 1. validate memberi 0 ERROR, 0 WARN, 125 INFO, persis baseline."),
+    "calc_b1.json": ("PULIH", "Spec Buku 01, dibangun ulang dengan export --buku 1 lalu disunting lewat perkakas tercatat. Angka validate-nya ada di bagian Pengukuran (amar A-15); pada ronde 12 spec ini disentuh terapkan_p1_rujukan_trigonometri.py untuk putusan Operator P-1."),
     "cek_sendiri.py": ("PULIH", "Penegak Q8 a-k, R1, R3, dan panjang baris indeks. Teruji identik: mereproduksi sembilan kelas temuan Buku 01 dengan angka yang sama persis."),
     "suntik.py": ("PULIH", "Penyuntik idempoten b03_brief_*.py ke calc_b3.json. Ditambah pengaman: menolak berjalan selama penanda PENDING_INDEKS_DARI_AUDITOR masih ada."),
     "bangun_acuan.py": ("REKONSTRUKSI", "Pengekstrak angka dari seluruh field yang ada (kini 500 field Bab 1-10). Enam galat versi awal dicatat pada RIWAYAT_GALAT di dalam berkasnya. Bagian input manual penulis kini memuat §15 untuk Bab 5 Subbab E dan §16 untuk angka trigonometri Bab 7."),
-    "angka_acuan_b03.md": ("REKONSTRUKSI", "Tabel acuan hasil ekstraksi, 2.054 baris, 1.664 kejadian angka dan 182 nilai berbeda. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py."),
+    "angka_acuan_b03.md": ("REKONSTRUKSI", "Tabel acuan hasil ekstraksi. BUKAN pemulihan 278 baris §1-§14 yang hilang. Jangan disunting tangan; jalankan ulang bangun_acuan.py. Jumlah baris dan kejadian angkanya berubah setiap kali field berubah, jadi angkanya tidak ditulis di sini (amar A-15); lihat keluaran bangun_acuan.py dan bagian Pengukuran."),
     "kandidat_angka_b03.json": ("REKONSTRUKSI", "10 ruas aritmetika yang dapat diuji mesin, masukan bagi rehitung_b03.py."),
-    "rehitung_b03.py": ("REKONSTRUKSI", "Penguji ulang angka. Cakupan 10 pernyataan dari 1327 kejadian angka, BUKAN pemulihan 116 pernyataan yang hilang. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py."),
+    "rehitung_b03.py": ("REKONSTRUKSI", "Penguji ulang angka ruas delta dan epsilon. Cakupannya dicetak sendiri oleh skripnya dan tidak disalin ke sini (amar A-15); laporan audit ronde 12 T4-2 menilai cakupan itu terlalu sempit, sehingga amar A-8 dan A-9 menambah klausa_hasil_b03.json dan uji_bab_b03.py. Angka Bab 7 tidak terjangkau skrip ini karena Bab 7 tidak memuat delta maupun epsilon; celah itu ditutup uji_trig_b07.py yang kini dipakai ulang uji_bab_b03.py."),
     "bangun_daftar_tunggu.py": ("REKONSTRUKSI", "Penurun daftar tunggu dari calc_b1.json lewat cek_sendiri.py."),
     "daftar_tunggu_kluster1.md": ("REKONSTRUKSI", "Artefak wajib tiap ronde (M-4). 403 temuan, 48 memblokir, 8 kelas pada Buku 01. Jangan disunting tangan."),
     "ringkasan_tunggu_b1.json": ("REKONSTRUKSI", "Ringkasan mesin dari daftar tunggu, untuk pembandingan cepat antar ronde."),
@@ -49,8 +51,8 @@ STATUS = {
     "AMAR_AUDITOR_B03_RONDE1.md": ("ASLI", "Rekaman amar Auditor atas Bab 1-6 yang Executor tulis dari suratnya. Sebagian butirnya kemudian dicabut oleh surat 2026-10-15: T-4 mencabut pemisahan resmi §3.1, dan T-7 menyatakan 6B, 5D, 4B, serta 2E sudah diterapkan sehingga tidak boleh diulang."),
     # --- Perkakas dan artefak yang dibangun Executor pada ronde 2 dan ronde 3
     "bangun_spec_b03.py": ("ASLI", "Pembangun calc_b3.json dari blok indeks penetapan ulang. Menolak menulis bila sha256 blok tidak cocok, bila jumlah butir tidak persis 17 bab dan 85 subbab dan 850 field, atau bila ada baris indeks di bawah 60 karakter."),
-    "calc_b3.json": ("REKONSTRUKSI", "Spec Buku 03. Dibangun oleh bangun_spec_b03.py lalu diisi suntik.py dari b03_brief_*.py. Sejak T-11a spec wajib di-commit pada ronde yang sama ketika ia dibangun. validate memberi 500 ERROR belum diisi, 0 WARN, 60 INFO."),
-    "gabung_13.json": ("REKONSTRUKSI", "Gabungan Buku 01 dan Buku 03, dibangun ulang oleh suntik.py supaya uji keunikan Q8h dan uji R3 berjalan lintas buku. validate memberi 500 ERROR, 0 WARN, 105 INFO."),
+    "calc_b3.json": ("REKONSTRUKSI", "Spec Buku 03. Dibangun oleh bangun_spec_b03.py lalu diisi suntik.py dari b03_brief_*.py, kemudian Catatan bab dan Catatan subbab dipasang dan suntik.py dijalankan ulang (rantai lima langkah). Sejak T-11a spec wajib di-commit pada ronde yang sama ketika ia dibangun. Angka validate-nya TIDAK ditulis di sini karena angka prosa terbukti basi (amar A-15); lihat bagian Pengukuran."),
+    "gabung_13.json": ("REKONSTRUKSI", "Gabungan Buku 01 dan Buku 03, dibangun ulang oleh suntik.py supaya uji keunikan Q8h dan uji R3 berjalan lintas buku. Angka validate-nya ada di bagian Pengukuran, bukan di sini (amar A-15: berkas ini pernah tercatat 500 ERROR padahal keadaannya sudah 0 ERROR)."),
     "cek_field_b03.py": ("ASLI", "Penegak mutu tingkat field yang bekerja tanpa spec, membaca b03_brief_*.py langsung: Q8 a sampai Q8 k, R1, dan larangan karakter. Ambangnya dipetik dari amar §2; menurunkan ambang adalah temuan terhadap audit. Saat ini melaporkan tepat satu temuan, yaitu Q8i pada B5/D akibat amar A-6."),
     "terapkan_amar_ronde1.py": ("ASLI", "Penerap suntingan amar ronde 1 dengan pengaman idempotensi. Kini historis: tiga suntingannya ditarik kembali pada ronde 2 karena T-4 mencabut §3.1, dan menjalankannya ulang gagal secara aman tanpa menulis apa pun."),
     "terapkan_amar_ronde2.py": ("ASLI", "Penerap enam suntingan amar ronde 2: A-4, penarikan 1.3 dua kali, A-5, perapian N-4, A-6, dan pengembalian 6E sesuai T-9. Memuat daftar LARANGAN dan klausul PENGECUALIAN_BARISAN yang menyelamatkan frasa barisan Cauchy pada 2D."),
@@ -81,6 +83,24 @@ STATUS = {
     "b02_brief_01_03.py": ("BERSUMBER", "Naskah Brief Buku 02 Bab 1 sampai 3, 150 field. Subbab 1D dan 1E hanya menggarap ciri visual kurva dan mendelegasikan uji garis vertikal ke Buku 01 Bab 12 karena uji itu bukan milik buku ini."),
     "cek_field_b02.py": ("ASLI", "Penegak mutu tingkat field Buku 02. Ambang dan regex disalin apa adanya dari cek_field_b03.py yang tidak disunting sama sekali, dengan dua beda: sumbernya b02_brief_*.py dan kolam pembanding keunikannya Buku 01 DAN Buku 03 sekaligus."),
     "suntik_b02.py": ("ASLI", "Penyuntik naskah b02_brief_*.py ke calc_b2.json dan pembangun gabung_123.json. Pengaman PENDING_INDEKS diganti penuntutan penanda MENUNGGU PENGESAHAN AUDITOR pada berkas indeks Buku 02."),
+    "LEDGER_RUJUKAN_LINTAS_BUKU.md": ("ASLI", "Ledger rujukan lintas buku (amar A-13). Satu baris per kejadian rujukan dengan perujuk, sasaran, nomor bab yang diakui, padan bentuk untuk kaidah K-2, dan status TERVERIFIKASI, DI LUAR PENETAPAN, TAK TERVERIFIKASI, atau TANPA NOMOR BAB. Dicetak dari spec oleh bangun_ledger_rujukan.py, tidak pernah ditulis tangan. Memuat registri penetapan dua arah, termasuk penetapan milik Auditor (Buku 35 Bab 1-3 dan Buku 06 Bab 6-8), serta bagian tersendiri untuk dua rujukan telanjang Buku 15 di 4C dan Buku 29 di 4B."),
+    "bangun_ledger_rujukan.py": ("ASLI", "Pembangkit LEDGER_RUJUKAN_LINTAS_BUKU.md (amar A-13). Mencetak regex dan korpusnya di kepala berkas keluaran supaya dapat dihitung ulang, dan melaporkan selisihnya dengan angka laporan audit T3-4 apa adanya."),
+    "bangun_topik_sintesis.py": ("ASLI", "Pembangkit sidecar topik wajib untuk Q8g (amar A-12). Mengambil daftar dari META[Cakupan] spec, bukan dari panduan dan bukan dari laporan audit, karena panduan tidak memuat daftar itu; selisih alamat sumbernya dicatat di dalam berkas ini dan di docstring-nya."),
+    "topik_sintesis_b01.json": ("ASLI", "Sidecar Q8g Buku 01: 24 kelompok konsep wajib dari META[Cakupan], bab_sintesis null karena tidak ada bab berjudul Sintesis, jadi Q8g dilaporkan TIDAK BERLAKU untuk buku ini."),
+    "topik_sintesis_b02.json": ("ASLI", "Sidecar Q8g Buku 02: 20 topik dari META[Cakupan] berbentuk daftar koma (spec Buku 02 tidak memuat daftar bernomor), bab sintesis Bab 22."),
+    "topik_sintesis_b03.json": ("ASLI", "Sidecar Q8g Buku 03: 17 kelompok konsep wajib bernomor dari META[Cakupan], bab sintesis Bab 17. Inilah daftar 17 topik yang disebut laporan audit ronde 12 T2-2."),
+    "klausa_hasil_b03.json": ("ASLI", "Ledger klausa hasil Buku 03 (amar A-8, kaidah K-4). Satu catatan per klausa pada tiga label Contoh penerapan, Persamaan atau metode, dan Kesalahan umum yang memuat sedikitnya satu angka dan satu tanda relasi. Ekstraksi struktural tanpa penyaringan kata kunci; pemecah klausanya melindungi notasi selang seperti (1,9; 2)."),
+    "uji_bab_b03.py": ("ASLI", "Generalisasi uji_trig_b07.py menjadi penghitung ulang per bab (amar A-9). Memakai tabel Bab 7 dengan mengimpornya supaya hanya ada satu sumber kebenaran, menjalankan rehitung_b03.py sebagai subprocess, dan membaca tabel tambahan dari tabel_uji_bab_b03.py bila ada. Klausa yang tidak tercetak ekspresinya tetap bernomor sebagai PERLU_EKSPRESI. Gerbang A-9 (>=25 pernyataan teruji per bab komputasional) dicetak apa adanya termasuk bab yang belum memenuhinya, dan kode keluarnya 1 selama gerbang itu gagal."),
+    "cakupan_rehitung_b03.json": ("ASLI", "Keluaran uji_bab_b03.py: cakupan per bab, daftar klausa bernomor dengan status TERUJI atau PERLU_EKSPRESI, dan alasan satu baris untuk tiap bab di bawah gerbang atau bab konseptual."),
+    "terapkan_p1_rujukan_trigonometri.py": ("ASLI", "Penerap putusan Operator atas perkara P-1 (opsi A). Idempoten, dijaga count(lama)==1, dan mencetak dua butir Buku 01 yang SENGAJA tidak dialihkan beserta alasannya: keduanya batas milik Buku 01 sendiri sehingga rujukan ke Buku 01 Bab 15-16 akan menyangkal dirinya sendiri."),
+    "sahkan_struktur_b02.py": ("ASLI", "Satu-satunya jalan menaikkan status pengesahan struktur Buku 02 (amar A-16, syarat T6-3 iii). Menjalankan lima gerbang lebih dulu, mencetak angka yang diukurnya, menolak tanpa menulis bila satu gerbang gagal, lalu menulis Bagian 7 catatan pengesahan dan memverifikasi ulang bahwa sha256 blok indeks 231 baris tidak berubah."),
+    "SAMPEL_ACAK_B1_RONDE12.md": ("ASLI", "Sampel acak 10 persen field Buku 01 yang TERISI (amar A-11). Populasi dari calc_b1.json, benih tercetak di berkasnya."),
+    "SAMPEL_ACAK_B2_RONDE12.md": ("ASLI", "Sampel acak 10 persen field Buku 02 yang terisi (amar A-11); populasinya masih 150 field Bab 1-3."),
+    "SAMPEL_ACAK_B3_RONDE12.md": ("ASLI", "Sampel acak 10 persen field Buku 03 (amar A-11). Memilih 85 field yang SAMA PERSIS dengan pembangkit ronde 11 pada benih yang sama, jadi reproduksibilitas terjaga meskipun sumber populasinya pindah dari berkas brief ke spec."),
+    "CATATAN_BAB_SEMUA_BUKU_RONDE12.md": ("ASLI", "Seluruh Catatan bab tiga buku tanpa sampling, seperti yang diminta amar A-11 karena jumlahnya kecil dan pintu masuknya baru. Menyatakan dengan terus terang berapa yang belum dibangun."),
+    "buat_sampel_acak.py.ronde11": ("PULIH", "Salinan pembangkit sampel versi ronde 11, disimpan sebagai pembanding reproducibility. Argumen pertamanya nomor ronde dan populasinya hanya b03_brief_*.py."),
+    "cek_sendiri.py.ronde11": ("PULIH", "Salinan cek_sendiri.py sebelum amar A-12, yaitu versi yang tidak membaca field catatan. Disimpan supaya selisih perilakunya dapat diukur, bukan diingat."),
+    "calc_b2.json.TUNDA": ("ASLI", "Spec Buku 02 hasil bangun_spec_b02.py selama status struktur belum disahkan (amar A-16). Berkas ini BUKAN masukan run; ia dipakai sahkan_struktur_b02.py untuk membuktikan spec produksi benar-benar berasal dari blok indeks."),
     "gabung_123.json": ("REKONSTRUKSI", "Spec gabungan Buku 01, 02, dan 03 hasil suntik_b02.py. Dipakai untuk menguji duplikasi kalimat Brief serta keunikan Catatan bab dan Catatan subbab lintas tiga buku sekaligus, karena validate.py mengujinya atas seluruh isi satu berkas."),
     "bangun_catatan_subbab.py": ("ASLI", "Pembangun 205 Catatan subbab, 120 milik Buku 01 dan 85 milik Buku 03, dari label Tujuan dan Cakupan tiap subbab dengan tiga pola kalimat bergilir. Label Kedalaman sengaja tidak dipakai karena pada tujuh subbab memuat rujukan. Pengamannya: isi lama utuh di luar field catatan, ERROR tidak bertambah, INFO tidak berubah, dan WARN Catatan subbab kosong menjadi nol."),
     "INSTRUKSI_AUDIT_6_LENSA_B01_B02_B03.md": ("ASLI", "Instruksi audit untuk Auditor atas ketiga Blueprint, tepat satu blok kode Markdown berlabel markdown sesuai Pasal 27 dan Bagian 9 huruf A, tanpa paragraf penjelasan di luar blok. Enam lensa atas putusan Operator ronde 11."),
@@ -120,8 +140,111 @@ PERINTAH = {
     "bangun_spec_b02.py": "python3 bangun_spec_b02.py   (menulis calc_b2.json; menolak bila penanda MENUNGGU PENGESAHAN AUDITOR hilang)",
     "cek_field_b02.py": "python3 cek_field_b02.py   (sudah dijalankan ronde 11: 15 subbab, 150 field, BERSIH)",
     "suntik_b02.py": "python3 suntik_b02.py   (menyuntik calc_b2.json lalu membangun ulang gabung_123.json)",
+    "bangun_ledger_rujukan.py": "python3 bangun_ledger_rujukan.py   (membangun LEDGER_RUJUKAN_LINTAS_BUKU.md dari tiga spec)",
+    "bangun_topik_sintesis.py": "python3 bangun_topik_sintesis.py [1 2 3]   (membangun topik_sintesis_b0N.json dari META[Cakupan] spec)",
+    "uji_bab_b03.py": "python3 uji_bab_b03.py   atau   python3 uji_bab_b03.py --bab 7   (laporan cakupan rehitung per bab + cakupan_rehitung_b03.json)",
+    "terapkan_p1_rujukan_trigonometri.py": "python3 terapkan_p1_rujukan_trigonometri.py   (idempoten; sesudahnya jalankan rantai lima langkah Buku 03)",
+    "sahkan_struktur_b02.py": "python3 sahkan_struktur_b02.py   (menolak dan tidak menulis bila satu gerbang T6-3 gagal)",
+    "buat_sampel_acak.py": "python3 buat_sampel_acak.py semua 20261018   dan   python3 buat_sampel_acak.py catatan-bab",
     "bangun_catatan_subbab.py": "python3 bangun_catatan_subbab.py   (dukung --dry-run dan --contoh N; sudah dijalankan ronde 11 dan menulis calc_b1.json serta calc_b3.json)",
 }
+
+
+TOLS = os.path.abspath(os.path.join(HERE, "..", "..", "TOLS_BAGUN_BLUEPRINT"))
+TARGET_DIR = os.path.abspath(os.path.join(
+    HERE, "..", "..", "..", "BLUEPRINT_PRODUKSI_EBOOK", "01. MATEMATIKA", "Calculus",
+    "01. Fondasi dan Kalkulus Diferensial"))
+ALJABAR = os.path.abspath(os.path.join(
+    HERE, "..", "..", "..", "BLUEPRINT_PRODUKSI_EBOOK", "01. MATEMATIKA", "Aljabar.md"))
+
+
+def ringkas_validate(jalur):
+    """Jalankan `blueprint_tools validate` dan kembalikan baris Ringkasan apa adanya."""
+    if not os.path.exists(jalur):
+        return "berkas tidak ada"
+    r = subprocess.run([sys.executable, "-m", "blueprint_tools", "validate", jalur],
+                       cwd=TOLS, capture_output=True, text=True)
+    for baris in reversed((r.stdout + r.stderr).splitlines()):
+        if baris.startswith("Ringkasan:"):
+            return baris.strip()
+    return f"tidak ada baris Ringkasan (kode keluar {r.returncode})"
+
+
+def suite_tols():
+    r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"],
+                       cwd=TOLS, capture_output=True, text=True)
+    ekor = [b for b in (r.stderr or "").splitlines() if b.strip()]
+    return (ekor[-1] if ekor else "tanpa keluaran") + f" | kode keluar {r.returncode}"
+
+
+def pengukuran():
+    """Bagian terukur manifes: seluruh angka di sini adalah keluaran perintah (A-15, K-5)."""
+    L = []
+    A = L.append
+    A("## Pengukuran pada saat manifes ini dibuat (amar A-15, kaidah K-5)")
+    A("")
+    A("Seluruh angka di bagian ini adalah **keluaran perintah yang dijalankan saat manifes")
+    A("dibangun**, bukan prosa yang disalin dari ronde lama. Bila sebuah angka di bagian lain")
+    A("manifes ini bertentangan dengan bagian ini, bagian ini yang menang dan angka prosa itu")
+    A("wajib dibuang pada pembangunan berikutnya.")
+    A("")
+    A("### Validasi spec dan berkas target")
+    A("")
+    A("| Berkas | Keluaran `validate` |")
+    A("| --- | --- |")
+    for nama in ("calc_b1.json", "calc_b2.json", "calc_b3.json", "gabung_13.json",
+                 "gabung_123.json"):
+        A(f"| `{nama}` | {ringkas_validate(os.path.join(HERE, nama))} |")
+    for n in (1, 2, 3):
+        jalur = os.path.join(TARGET_DIR, f"Blueprint Buku {n:02d}.md")
+        A(f"| `Blueprint Buku {n:02d}.md` (target) | {ringkas_validate(jalur)} |")
+    A(f"| `Aljabar.md` (dilindungi Operator) | {ringkas_validate(ALJABAR)} |")
+    A("")
+    A("### Penegak dan perkakas")
+    A("")
+    for perintah, label in ((["cek_sendiri.py", "calc_b1.json", "1"], "cek_sendiri Buku 01"),
+                            (["cek_sendiri.py", "calc_b2.json", "2"], "cek_sendiri Buku 02"),
+                            (["cek_sendiri.py", "calc_b3.json", "3"], "cek_sendiri Buku 03"),
+                            (["cek_field_b03.py"], "cek_field_b03"),
+                            (["cek_field_b02.py"], "cek_field_b02"),
+                            (["uji_bab_b03.py"], "uji_bab_b03 (gerbang A-9)")):
+        r = subprocess.run([sys.executable, *perintah], cwd=HERE, capture_output=True, text=True)
+        baris = [b.strip() for b in (r.stdout + r.stderr).splitlines() if b.strip()]
+        kunci = [b for b in baris if b.startswith(("Ringkasan", "PUTUSAN", "HASIL", "BERSIH",
+                                                   "total pernyataan", "gagal_gerbang"))]
+        ringkas = "; ".join(kunci[-2:]) if kunci else (baris[-1] if baris else "tanpa keluaran")
+        A(f"- `{label}`: {ringkas} (kode keluar {r.returncode})")
+    A(f"- suite uji TOLS_BAGUN_BLUEPRINT: `{suite_tols()}`")
+    A("")
+    A("### Artefak terukur lain")
+    A("")
+    for nama, kunci in (("klausa_hasil_b03.json", "jumlah"),
+                        ("cakupan_rehitung_b03.json", "total_teruji"),
+                        ("LEDGER_RUJUKAN_LINTAS_BUKU.md", None),
+                        ("topik_sintesis_b03.json", "jumlah_topik"),
+                        ("topik_sintesis_b02.json", "jumlah_topik"),
+                        ("topik_sintesis_b01.json", "jumlah_topik")):
+        jalur = os.path.join(HERE, nama)
+        if not os.path.exists(jalur):
+            A(f"- `{nama}`: TIDAK ADA")
+            continue
+        if kunci and nama.endswith(".json"):
+            with open(jalur, encoding="utf-8") as fh:
+                d = json.load(fh)
+            A(f"- `{nama}`: {kunci} = {d.get(kunci)}")
+        else:
+            with open(jalur, encoding="utf-8") as fh:
+                isi = fh.read()
+            A(f"- `{nama}`: {len(isi.splitlines())} baris")
+    for n in (1, 2, 3):
+        nama = f"SAMPEL_ACAK_B{n}_RONDE12.md"
+        jalur = os.path.join(HERE, nama)
+        if os.path.exists(jalur):
+            with open(jalur, encoding="utf-8") as fh:
+                isi = fh.read()
+            A(f"- `{nama}`: {isi.count(chr(10) + '## B')} field tersampel")
+    A("")
+    return L
 
 
 def info_repo():
@@ -219,21 +342,20 @@ def main():
     A("   kluster 468 karakter. Sha256 terakhirnya 59218501afbb2022... dan keadaannya dapat")
     A("   dipulihkan dari riwayat git commit 0f09831.")
     A("   Katalog kini seluruhnya berupa 36 berkas per-buku pada")
-    A("   `Calculus/<kluster>/Blueprint Buku NN.md`, dan sejak layout Operator 2026-10-16")
-    A("   semuanya bervalidasi 0 ERROR dengan total 155 WARN dan 125 INFO, dan angka itu stabil")
-    A("   lintas dua kali pengukuran. WARN Pasal 5 sudah tidak ada lagi karena pasal itu dicabut.")
-    A("   Rincian 155 WARN: 120 Catatan subbab Buku 01 yang belum diisi, dan 35 kerangka kosong")
-    A("   pada berkas yang belum punya bab. Ke-24 Catatan bab Buku 01 sudah dibangun, jadi tidak")
-    A("   lagi menyumbang WARN.")
-    A("   Buku 01 terisi penuh 1.200 field Brief dan 24 Catatan bab, Buku 03 berheader kanonik")
-    A("   dengan 500 field Bab 1-10 terisi dan isi menunggu 350 field Bab 11-17, dan 34 sisanya kerangka kosong satu baris judul.")
+    A("   `Calculus/<kluster>/Blueprint Buku NN.md`. Angka validasi dan pengisian field TIDAK")
+    A("   ditulis sebagai prosa di sini lagi: bagian Pengukuran di bawah mencetak keluaran")
+    A("   `validate` untuk tiap berkas target dan `ukur_status_katalog.py` mencetak jumlah")
+    A("   field serta Catatan yang terisi (amar A-15, kaidah K-5). Prosa lama di tempat ini")
+    A("   pernah menyatakan Buku 03 berisi 500 field Bab 1-10, dan itu sudah tidak benar sejak")
+    A("   ronde 11.")
     A("   `Aljabar.md` dilindungi Operator dari penghapusan, tetapi ikut dikonversi ke layout")
     A("   baru sesuai putusan `semua_berkas`. Isinya terbukti tidak berkurang: 24 buku, 360 bab,")
     A("   1.802 subbab, dan 18.020 field Brief sama persis seperti sebelumnya. Sha256 berubah")
-    A("   dari e97f80693588113e... menjadi e88bcd307274632d... dan kini 36.855 baris dengan")
-    A("   0 ERROR dan 2.162 WARN yang seluruhnya Catatan kosong, yaitu 360 Catatan bab dan")
-    A("   1.802 Catatan subbab. Baseline lama 0 ERROR 0 WARN 0 INFO dengan itu GUGUR dan")
-    A("   tidak boleh lagi dipakai sebagai acuan.")
+    A("   dari e97f80693588113e... menjadi e88bcd307274632d... Seluruh WARN-nya adalah Catatan")
+    A("   kosong; jumlahnya dicetak bagian Pengukuran dan oleh ukur_status_katalog.py, bukan")
+    A("   ditulis sebagai prosa di sini (amar A-15). Baseline lama 0 ERROR 0 WARN 0 INFO GUGUR")
+    A("   dan tidak boleh lagi dipakai sebagai acuan. Berkas ini tidak boleh disunting: uji")
+    A("   paket tests/test_roundtrip.py membacanya dan membuktikan 24 bukunya kanonik.")
     A("3. `__pycache__/`. Dikeluarkan oleh `.gitignore` folder ini sesuai Pasal 39 huruf D.3")
     A("   angka 8.")
     A("")
@@ -248,6 +370,7 @@ def main():
     A("`PERMINTAAN_INDEKS_BUKU_03.md` tetap disimpan sebagai rekaman bahwa permintaan itu")
     A("pernah diajukan dan sudah dijawab Auditor.")
     A("")
+    out.extend(pengukuran())
     open(KELUAR, "w", encoding="utf-8").write("\n".join(out))
     terdaftar = set(STATUS)
     belum = sorted(set(berkas) - terdaftar)

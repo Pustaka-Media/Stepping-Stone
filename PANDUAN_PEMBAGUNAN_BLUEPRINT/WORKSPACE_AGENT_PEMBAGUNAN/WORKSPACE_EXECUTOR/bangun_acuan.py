@@ -247,6 +247,64 @@ def cari_kandidat(nb, huruf, label, teks):
     return unik
 
 
+# --- A-8 (laporan audit ronde 12): ledger klausa hasil ---------------------
+# Amar 4.1 lama ("setiap token bilangan wajib muncul di rehitung") diamandemen Auditor
+# menjadi K-4: setiap KLAUSA HASIL wajib tercatat lalu direhitung. Ekstraksinya murni
+# struktural, bukan penyaringan kata kunci: satu klausa dicatat bila memuat sedikitnya
+# satu angka dan sedikitnya satu tanda relasi. Tidak ada kata seperti "memberi" atau
+# "sehingga" yang dipakai sebagai saringan, karena penyaringan kata kunci terbukti
+# menghasilkan metrik yang mengukur pengekstraknya, bukan isinya (T4-2).
+KELUAR_KLAUSA = os.path.join(HERE, "klausa_hasil_b03.json")
+LABEL_KLAUSA = ("Contoh penerapan", "Persamaan atau metode", "Kesalahan umum")
+RELASI_KLAUSA = "=<>≤≥→≠"
+
+
+def pecah_klausa(teks):
+    """Pecah teks pada ';' dan '.' yang berada DI LUAR tanda kurung atau siku.
+
+    RIWAYAT_GALAT: pemecahan naif merusak notasi selang seperti `(1,9; 2)` dan `[1; 3]`
+    sehingga satu butir pecah menjadi dua butir pendek; karena itu isi kurung dilindungi
+    lebih dulu dengan penanda sementara dan dipulihkan sesudah pemecahan.
+    """
+    lindung = []
+
+    def simpan(m):
+        lindung.append(m.group(0))
+        return "\x00%d\x00" % (len(lindung) - 1)
+
+    terlindung = re.sub(r"[\(\[][ ^\)\]]*[\)\]]", simpan, teks)
+    for bagian in re.split(r";\s*|\.\s+|\.$", terlindung):
+        for i, asli in enumerate(lindung):
+            bagian = bagian.replace("\x00%d\x00" % i, asli)
+        bagian = bagian.strip()
+        if bagian:
+            yield bagian
+
+
+def klausa_hasil(brief):
+    """Satu catatan per klausa hasil pada tiga label yang disebut amar A-8."""
+    catatan = []
+    for nb in sorted(brief):
+        for huruf in sorted(brief[nb]):
+            for label in LABEL_KLAUSA:
+                teks = brief[nb][huruf].get(label, "")
+                if not teks.strip():
+                    continue
+                for urut, kl in enumerate(pecah_klausa(teks), 1):
+                    angka = ANGKA.findall(kl)
+                    relasi = [c for c in RELASI_KLAUSA if c in kl]
+                    if not angka or not relasi:
+                        continue
+                    catatan.append({
+                        "id": "B3/%d%s [%s]#%d" % (nb, huruf, label, urut),
+                        "bab": nb, "subbab": huruf, "label": label,
+                        "klausa": kl, "angka": angka, "relasi": relasi,
+                        "status": "PERLU_EKSPRESI",
+                        "dihitung_oleh": None,
+                    })
+    return catatan
+
+
 def kumpulkan(brief):
     per_bab = OrderedDict()
     kandidat = []
@@ -390,6 +448,23 @@ def main():
     print("rincian jenis:", jenis or "(kosong)")
     print(f"angka_acuan_b03.md ditulis: {baris} baris")
     print(f"kandidat_angka_b03.json ditulis: {len(kandidat)} ruas")
+
+    klausa = klausa_hasil(brief)
+    per_bab_klausa = OrderedDict()
+    for c in klausa:
+        per_bab_klausa[c["bab"]] = per_bab_klausa.get(c["bab"], 0) + 1
+    with open(KELUAR_KLAUSA, "w", encoding="utf-8") as fh:
+        json.dump({"dibangun_oleh": "bangun_acuan.py (amar A-8, kaidah K-4)",
+                   "sumber": "b03_brief_*.py, tiga label: " + ", ".join(LABEL_KLAUSA),
+                   "kaidah_ekstraksi": "satu catatan per klausa yang memuat >=1 angka dan "
+                                       ">=1 tanda relasi " + RELASI_KLAUSA +
+                                       "; tanpa penyaringan kata kunci",
+                   "jumlah": len(klausa),
+                   "per_bab": {str(k): v for k, v in sorted(per_bab_klausa.items())},
+                   "catatan": klausa}, fh, ensure_ascii=False, indent=2)
+    print(f"klausa_hasil_b03.json ditulis: {len(klausa)} catatan pada "
+          f"{len(per_bab_klausa)} bab")
+    print("  per bab: " + ", ".join(f"{k}:{v}" for k, v in sorted(per_bab_klausa.items())))
 
 
 if __name__ == "__main__":
