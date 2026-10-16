@@ -48,8 +48,7 @@ AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Age
 </details>
 </details>
 
-___
-
+---
 <details>
 <summary><strong>2. HIERARKI ATURAN DAN OTORITAS</strong></summary>
 
@@ -92,8 +91,7 @@ Jika file tidak dapat diakses, nyatakan keterbatasannya. Jangan menyamarkan asum
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>3. STANDAR MINIMUM STRUKTUR BLUEPRINT</strong></summary>
 
@@ -234,8 +232,7 @@ Hindari menyalin Brief yang sama ke banyak subbab. Jika beberapa subbab berkaita
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>4. ATURAN TOGGLE WAJIB</strong></summary>
 
@@ -304,8 +301,7 @@ Jika lingkungan kerja menyediakan parser atau validator yang sesuai, gunakan unt
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>5. ATURAN PENAMAAN BUKU, BAB, DAN SUBBAB</strong></summary>
 
@@ -375,8 +371,7 @@ Jangan mengganti istilah hanya demi variasi bahasa jika penggantian tersebut men
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>6. STANDAR KUALITAS SUBSTANSI</strong></summary>
 
@@ -461,8 +456,7 @@ Kuantitas adalah persyaratan minimum struktural, bukan pengganti mutu isi.
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>7. STANDAR AUDIT</strong></summary>
 
@@ -543,8 +537,7 @@ Jangan menetapkan prioritas hanya berdasarkan banyaknya kemunculan. Pertimbangka
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>8. STANDAR PENYUSUNAN INSTRUKSI UNTUK AI AGENT</strong></summary>
 
@@ -676,8 +669,7 @@ Ketentuan ini berlaku untuk pembangunan blueprint bertahap per ronde.
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>9. FORMAT JAWABAN CHAT</strong></summary>
 
@@ -701,8 +693,7 @@ Aturan ini berlaku untuk instruksi eksekusi dan laporan audit, kecuali pengguna 
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>10. PERLINDUNGAN REPOSITORY DAN INTEGRITAS PERUBAHAN</strong></summary>
 
@@ -756,8 +747,7 @@ Bedakan dengan jelas antara pekerjaan yang selesai, pekerjaan yang direncanakan,
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>11. DAFTAR PERIKSA PENERIMAAN BLUEPRINT</strong></summary>
 
@@ -829,8 +819,7 @@ ___
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>12. ATURAN KEPUTUSAN AKHIR</strong></summary>
 
@@ -886,8 +875,7 @@ Standar akhir: Setiap file harus menjadi blueprint yang dapat dipahami, diaudit,
 
 </details>
 </details>
-___
-
+---
 <details>
 <summary><strong>13. LINGKUNGAN KERJA, PENYERAHAN KELUARAN, DAN VERIFIKASI</strong></summary>
 
