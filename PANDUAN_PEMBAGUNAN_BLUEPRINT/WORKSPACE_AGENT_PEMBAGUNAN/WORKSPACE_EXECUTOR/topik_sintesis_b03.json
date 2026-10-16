@@ -1,0 +1,80 @@
+{
+  "buku": 3,
+  "dibangun_oleh": "bangun_topik_sintesis.py (amar A-12, laporan audit ronde 12 T2-2)",
+  "sumber": "calc_b3.json META[Cakupan]; bab sintesis dikenali dari judul berawalan 'Sintesis'",
+  "catatan_sumber": "PANDUAN_PEMBAGUNAN_BLUEPRINT.md tidak memuat daftar kelompok topik maupun istilah 'bab sintesis' (diukur dengan grep); selisih alamat sumber ini dilaporkan ke Auditor, tidak diputuskan Eksekutor.",
+  "bentuk_daftar": "daftar bernomor di META[Cakupan]",
+  "bab_sintesis": 17,
+  "judul_bab_sintesis": "Sintesis: memilih alat dan menilai klaim limit",
+  "jumlah_topik": 17,
+  "topik": [
+    {
+      "nomor": 1,
+      "teks": "pengertian limit sebagai pendekatan terukur"
+    },
+    {
+      "nomor": 2,
+      "teks": "definisi epsilon-delta dan urutan kuantornya"
+    },
+    {
+      "nomor": 3,
+      "teks": "limit satu sisi dan syarat keterbatasan limit"
+    },
+    {
+      "nomor": 4,
+      "teks": "teknik pembuktian limit dan penolakannya"
+    },
+    {
+      "nomor": 5,
+      "teks": "bentuk tak tentu 0/0 dan pembatalan faktor sekutu"
+    },
+    {
+      "nomor": 6,
+      "teks": "teorema apit dan batas geometris"
+    },
+    {
+      "nomor": 7,
+      "teks": "limit trigonometri khusus dan syarat radian"
+    },
+    {
+      "nomor": 8,
+      "teks": "teorema nilai antara dan keberadaan akar"
+    },
+    {
+      "nomor": 9,
+      "teks": "kekontinuan satu titik dan klasifikasi diskontinuitas"
+    },
+    {
+      "nomor": 10,
+      "teks": "diskontinuitas loncat, fungsi sepotong, dan nilai mutlak"
+    },
+    {
+      "nomor": 11,
+      "teks": "hukum aljabar limit dan limit komposisi"
+    },
+    {
+      "nomor": 12,
+      "teks": "perilaku tak hingga dua arah"
+    },
+    {
+      "nomor": 13,
+      "teks": "kekontinuan hasil operasi dan fungsi elementer"
+    },
+    {
+      "nomor": 14,
+      "teks": "kriteria keberadaan limit melalui kemonotonan"
+    },
+    {
+      "nomor": 15,
+      "teks": "bentuk berulang, bersarang, dan rekursif"
+    },
+    {
+      "nomor": 16,
+      "teks": "teorema nilai ekstrem dan kekontinuan seragam"
+    },
+    {
+      "nomor": 17,
+      "teks": "sintesis dan penilaian klaim"
+    }
+  ]
+}

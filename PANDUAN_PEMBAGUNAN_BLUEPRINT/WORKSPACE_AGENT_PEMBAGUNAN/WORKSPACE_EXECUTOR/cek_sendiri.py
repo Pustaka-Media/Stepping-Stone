@@ -13,6 +13,7 @@ Dipulihkan byte-per-byte dari konteks percakapan setelah sandbox di-re-clone
 (2026-10-15) dan dipindahkan ke dalam repo sesuai aturan baru Operator.
 """
 import json
+import os
 import re
 import sys
 from collections import defaultdict
@@ -48,11 +49,101 @@ LARANGAN = (("LaTeX", re.compile(r"\$|\\frac|\\sqrt|\\theta|\\cdot|\\le\b|\\ge\b
             ("elipsis", re.compile(r"\.\.\.|…")))
 RUJUK_INTERNAL = re.compile(r"Bab (\d+) buku ini|Subbab ([A-Z]) di bab ini")
 RUJUK_MAJU = re.compile(r"Bab (\d+) buku ini")
+RUJUK_SWA_SUB = re.compile(r"Subbab ([A-Z]) di bab ini")
 RUJUK_LINTAS = re.compile(r"Buku (\d+) Bab (\d+)")
 FRASA_R1 = "didefinisikan pada"
 MAKS_RUJUK_MAJU = 3         # R1: maksimal tiga rujukan internal bernomor lebih besar per bab
 RUJUK_KELUAR = re.compile(r"Buku (\d+) Bab (\d+)|berkas [A-Za-z]+ buku \d+|[A-Za-z]+ buku \d+ Bab \d+")
 DELEGASI = re.compile(r"tidak dibahas di sini karena tuntas di:|tidak ada materi yang didelegasikan")
+
+# --- empat periksa universal atas field `catatan` (amar A-12, laporan audit ronde 12 T2-3) ---
+# Sebelum ronde 12 skrip ini tidak membaca field `catatan` sama sekali, sehingga 246 Catatan
+# (B01 24 bab + 120 subbab, B03 17 + 85) tidak terperiksa mesin mana pun. Empat periksa di
+# bawah memakai ambang dan larangan yang sama dengan Brief. Q8i SENGAJA tidak diteruskan ke
+# Catatan: Q8i adalah aturan label `Keterkaitan`, dan meneruskannya akan menciptakan ambang
+# baru yang bukan wewenang Eksekutor (putusan sadar Auditor di T2-3).
+MIN_CHAR_CATATAN = 60
+CJK = re.compile(r"[\u3000-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
+DESIMAL_TITIK = re.compile(r"\d\.\d")
+PRANALA = re.compile(r"\[[^\]]*\]\([^)]*\)")
+LATEX = re.compile(r"\$|\\frac|\\sqrt|\\theta|\\cdot")
+ELIPSIS = re.compile(r"\.\.\.|\u2026")
+
+# --- Q8g: cakupan kelompok topik wajib oleh bab sintesis (amar A-12, T2-2) ---
+# Daftarnya TIDAK dikarang: sidecar dibangun `bangun_topik_sintesis.py` dari
+# `META[Cakupan]` spec ("Daftar kelompok konsep wajib buku ini"). Panduan tidak memuat
+# daftar itu (diukur dengan grep), dan selisih alamat sumber tersebut sudah dilaporkan.
+SIDECAR_TOPIK = "topik_sintesis_b{n:02d}.json"
+MIN_KATA_TOPIK = 2          # kata kunci topik yang harus muncul di bab sintesis
+KATA_HENTI = {"dengan", "untuk", "dalam", "pada", "dari", "yang", "dan", "atau", "serta",
+              "sebagai", "adalah", "lewat", "atas", "bukan", "saja", "agar", "bila", "jika",
+              "suatu", "sebuah", "satu", "dua", "tiga", "empat", "lima", "tanpa", "sampai",
+              "setiap", "semua", "seluruh", "antara", "menuju", "kembali", "lalu", "kemudian"}
+
+
+def kata_kunci(teks):
+    """Kata bermakna (>=5 huruf, bukan kata henti) untuk laporan cakupan Q8g."""
+    return {w for w in re.findall(r"[A-Za-z]{5,}", teks.lower()) if w not in KATA_HENTI}
+
+
+def muat_topik(nomor_buku):
+    """Sidecar topik wajib untuk satu buku; (None, alasan) bila tidak ada."""
+    jalur = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                         SIDECAR_TOPIK.format(n=nomor_buku))
+    if not os.path.exists(jalur):
+        return None, f"sidecar {os.path.basename(jalur)} tidak ada"
+    with open(jalur, encoding="utf-8") as fh:
+        return json.load(fh), None
+
+
+def laporan_q8g(spec, nomor_buku=None):
+    """Q8g sebagai DAFTAR CETAKAN, bukan vonis (kaidah K-2 menolak ambang leksikal).
+
+    Mengembalikan (baris laporan, daftar topik yang tidak terliput). Baris laporan dicetak
+    apa adanya dan TIDAK dihitung sebagai temuan, supaya angka `cek_sendiri.py` tetap dapat
+    dibandingkan antar ronde; yang menjadi temuan hanya topik wajib yang tidak terliput.
+    """
+    baris, tidak_terliput = [], []
+    buku_list = spec.get("books", [])
+    if nomor_buku is not None:
+        buku_list = [b for b in buku_list if b.get("number") == nomor_buku]
+    for buku in buku_list:
+        bn = buku.get("number")
+        sidecar, alasan = muat_topik(bn)
+        if sidecar is None:
+            baris.append(f"B{bn}: Q8g TIDAK DIPERIKSA - {alasan}; "
+                         f"jalankan `python3 bangun_topik_sintesis.py {bn}`")
+            continue
+        nb = sidecar.get("bab_sintesis")
+        if not nb:
+            baris.append(f"B{bn}: Q8g TIDAK BERLAKU - buku ini tidak punya bab berjudul "
+                         f"'Sintesis...' (sidecar mencatat null, {sidecar.get('jumlah_topik')} topik terdaftar)")
+            continue
+        bab = next((b for b in buku.get("bab", []) if b.get("number") == nb), None)
+        if bab is None:
+            baris.append(f"B{bn}: Q8g TIDAK DIPERIKSA - bab sintesis {nb} tidak ada di spec")
+            continue
+        teks = [bab.get("title", ""), bab.get("catatan", "")]
+        for sub in bab.get("subbab", []):
+            teks += [sub.get("title", ""), sub.get("catatan", "")]
+            teks += list(sub.get("brief", {}).values())
+        kunci_korpus = kata_kunci(" ".join(teks))
+        baris.append(f"B{bn} bab sintesis {nb} '{bab.get('title','')}' - sumber topik: "
+                     f"{sidecar.get('bentuk_daftar')}")
+        terliput = 0
+        for tp in sidecar.get("topik", []):
+            cocok = sorted(kata_kunci(tp["teks"]) & kunci_korpus)
+            if len(cocok) >= MIN_KATA_TOPIK:
+                terliput += 1
+                baris.append(f"   topik {tp['nomor']:>2} TERLIPUT  ({len(cocok)} kata: "
+                             f"{', '.join(cocok[:5])}) :: {tp['teks'][:70]}")
+            else:
+                baris.append(f"   topik {tp['nomor']:>2} TIDAK     ({len(cocok)} kata) "
+                             f":: {tp['teks'][:70]}")
+                tidak_terliput.append(f"B{bn}/{nb} topik {tp['nomor']} :: {tp['teks'][:80]}")
+        baris.append(f"   cakupan: {terliput} dari {sidecar.get('jumlah_topik')} topik wajib "
+                     f"terliput bab sintesis (daftar cetakan; penilaian akhir milik Auditor)")
+    return baris, tidak_terliput
 
 
 def kalimat(v):
@@ -173,11 +264,40 @@ def periksa(spec, nomor_buku=None):
                     judul_e = sub.get("title", "")
                     if not judul_e.lower().startswith("kasus batas"):
                         temuan["Q8f subbab E bukan kasus batas"].append(f"{lokasi}: {judul_e}")
+            # Empat periksa universal atas `catatan` (amar A-12). Kekosongan Catatan tidak
+            # diperiksa di sini: itu WARN milik validate.py pada masa migrasi layout.
+            daftar_catatan = [(f"B{bn}/{nb} [catatan bab]", bab.get("catatan", ""), None)]
+            for i_cat, sub_cat in enumerate(subs):
+                daftar_catatan.append((f"B{bn}/{nb}{chr(65 + i_cat)} [catatan subbab]",
+                                       sub_cat.get("catatan", ""), chr(65 + i_cat)))
+            for lokasi_c, nilai_c, huruf_c in daftar_catatan:
+                if not nilai_c or not nilai_c.strip():
+                    continue
+                if len(nilai_c.strip()) < MIN_CHAR_CATATAN:
+                    temuan[f"catatan <{MIN_CHAR_CATATAN} karakter"].append(
+                        f"{lokasi_c} ({len(nilai_c.strip())})")
+                if "\n" in nilai_c:
+                    temuan["catatan lebih dari satu baris"].append(lokasi_c)
+                for nama_c, pola_c in (("elipsis", ELIPSIS), ("LaTeX", LATEX),
+                                       ("pranala Markdown", PRANALA), ("CJK", CJK),
+                                       ("desimal bertitik", DESIMAL_TITIK)):
+                    if pola_c.search(nilai_c):
+                        temuan[f"catatan fragmen terlarang {nama_c}"].append(lokasi_c)
+                for m in RUJUK_MAJU.finditer(nilai_c):
+                    if int(m.group(1)) == nb:
+                        temuan["catatan swa-rujuk ke bab sendiri"].append(lokasi_c)
+                for m in RUJUK_SWA_SUB.finditer(nilai_c):
+                    if huruf_c is not None and m.group(1) == huruf_c:
+                        temuan["catatan swa-rujuk ke subbab sendiri"].append(lokasi_c)
+
             # R1: arah rujukan internal. N wajib lebih kecil dari nomor bab, kecuali maksimal
             # tiga per bab dan wajib memakai frasa "didefinisikan pada".
-            teks_bab = [bab.get(f, "") for f in ("title", "fokus", "capaian", "batas")]
+            # Sejak amar A-12 teks `catatan` ikut dipindai, supaya kuota R1 tidak dapat
+            # diselundupkan lewat Catatan (sebelumnya Catatan buta terhadap R1).
+            teks_bab = [bab.get(f, "") for f in ("title", "fokus", "capaian", "batas", "catatan")]
             for sub in subs:
                 teks_bab.append(sub.get("title", ""))
+                teks_bab.append(sub.get("catatan", ""))
                 teks_bab.extend(sub.get("brief", {}).values())
             maju = []
             for v in teks_bab:
@@ -195,6 +315,12 @@ def periksa(spec, nomor_buku=None):
                 kunci = judul_e.lower().replace("kasus batas:", "").strip()
                 unik[f"E::{kunci}"].append(f"B{bn}/{nb}")
 
+    # Q8g: topik wajib yang tidak terliput bab sintesis menjadi temuan (tidak memblokir);
+    # laporan cakupan lengkapnya dicetak terpisah oleh utama() dan tidak dihitung di sini.
+    _, tidak_terliput = laporan_q8g(spec, nomor_buku)
+    for butir in tidak_terliput:
+        temuan["Q8g topik wajib tidak terliput bab sintesis"].append(butir)
+
     dup = {k: v for k, v in unik.items() if len(v) > 1 and not k.startswith("E::")}
     dup_e = {k: v for k, v in unik.items() if len(v) > 1 and k.startswith("E::")}
     for k, v in dup.items():
@@ -204,7 +330,8 @@ def periksa(spec, nomor_buku=None):
     return temuan
 
 
-MEMBLOKIR = ("label kosong", "larangan", "lebih dari satu baris", "Q8h", "Q8f topik", "R1", "R3")
+MEMBLOKIR = ("label kosong", "larangan", "lebih dari satu baris", "Q8h", "Q8f topik", "R1", "R3",
+           "catatan")   # "catatan" ditambah amar A-12: empat periksa universal atas Catatan
 
 
 def utama():
@@ -224,10 +351,17 @@ def utama():
         total += len(items)
         penanda = "BLOKIR" if any(kelas.startswith(m) for m in MEMBLOKIR) else "catatan"
         print(f"[{penanda}] {kelas}: {len(items)}")
-        for it in items[:6]:
+        batas_cetak = len(items) if kelas.startswith("Q8g") else 6
+        for it in items[:batas_cetak]:
             print(f"    - {it}")
-        if len(items) > 6:
-            print(f"    ... dan {len(items) - 6} lainnya")
+        if len(items) > batas_cetak:
+            print(f"    ... dan {len(items) - batas_cetak} lainnya")
+    baris_q8g, _ = laporan_q8g(spec, nb)
+    if baris_q8g:
+        print("-" * 70)
+        print("LAPORAN Q8g (daftar cetakan, TIDAK dihitung sebagai temuan):")
+        for b in baris_q8g:
+            print(b)
     blokir = sum(len(v) for k, v in temuan.items() if any(k.startswith(m) for m in MEMBLOKIR))
     print(f"Ringkasan cek_sendiri: {total} temuan, {blokir} memblokir")
     return 1 if blokir else 0

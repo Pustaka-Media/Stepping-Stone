@@ -2,152 +2,352 @@
 
 Dibangun oleh `buat_sampel_acak.py`. Sampel ini untuk spot-check Q8 Auditor.
 
-- Populasi        : 350 field pada 7 bab (Bab 1 sampai 7)
+- Populasi        : 850 field pada 17 bab (Bab 1 sampai 17)
 - Benih           : 20261018  (ditetapkan dari tanggal 2026-10-15 + nomor ronde, bukan dari jam)
-- Jumlah terpilih : 35 field = round(350 x 10/100)
+- Jumlah terpilih : 85 field = round(850 x 10/100)
 - Cara mengulang  : `python3 buat_sampel_acak.py 3 20261018`
 
 Isi field disalin apa adanya dari `b03_brief_*.py` supaya yang diuji Auditor
 adalah teks yang sesungguhnya terpakai, bukan ringkasannya.
 
-Sebaran sampel per bab: Bab 1 = 7, Bab 2 = 6, Bab 3 = 6, Bab 4 = 1, Bab 5 = 2, Bab 6 = 8, Bab 7 = 5
+Sebaran sampel per bab: Bab 1 = 4, Bab 2 = 11, Bab 3 = 5, Bab 4 = 2, Bab 5 = 8, Bab 6 = 2, Bab 7 = 3, Bab 9 = 1, Bab 10 = 4, Bab 11 = 8, Bab 12 = 9, Bab 13 = 4, Bab 14 = 3, Bab 15 = 6, Bab 16 = 6, Bab 17 = 9
 
 ## B1/A [Tujuan] - 160 karakter
 
 Menumbuhkan gagasan limit dari kebutuhan mengukur kemiringan garis singgung kurva y = x² di titik (2; 4) ketika garis sekan diputar mendekati titik singgung itu
 
-## B1/C [Kesalahan umum] - 248 karakter
-
-memilih titik uji yang terlalu jarang sehingga tabel menyembunyikan lonjakan nilai fungsi; membaca grafik dengan skala sumbu yang tidak sama lalu menyimpulkan limit dari kesan visual semata; menuliskan dugaan sebagai kepastian tanpa tanda perkiraan
-
-## B1/C [Persamaan atau metode] - 228 karakter
-
-pertama susun lajur kiri, lalu susun lajur kanan, kemudian bandingkan kedua ujungnya; untuk sin x / x berlaku x = 0,1 memberi 0,99833417 dan x = 0,01 memberi 0,99998333 serta x = 0,001 memberi 0,99999983 sehingga dugaannya L = 1
-
 ## B1/D [Kedalaman] - 197 karakter
 
 Pembatalan faktor dilakukan secara aljabar penuh dengan syarat domain dituliskan eksplisit, sedangkan penamaan resmi titik lubang sebagai salah satu jenis keterputusan tidak diberikan di subbab ini
 
-## B1/D [Kesalahan umum] - 230 karakter
+## B1/D [Tujuan] - 173 karakter
 
-membatalkan faktor sekutu tanpa menuliskan syarat x ≠ 3 sehingga domain fungsi melebar; menyatakan g(3) = 5 padahal g tidak terdefinisi di titik itu; menyamakan fungsi asal dengan bentuk sederhananya sebagai dua objek yang identik
+Menunjukkan bahwa ketiadaan nilai fungsi di satu titik tidak menghalangi keberadaan limit, sekaligus melatih penulisan syarat domain setiap kali sebuah bentuk disederhanakan
 
-## B1/D [Keterkaitan] - 141 karakter
+## B1/E [Istilah dan definisi] - 184 karakter
 
-Subbab C di bab ini melatih pembacaan tabel nilainya, sedangkan penentuan domain keabsahan sebuah pecahan aljabar dijelaskan di Buku 01 Bab 7
+Limit bersama adalah nilai L yang dituju oleh dua fungsi berbeda ketika x mendekati titik yang sama, dan kesamaan limit tidak menyiratkan kesamaan fungsi maupun kesamaan nilai di titik
 
-## B1/E [Keterkaitan] - 160 karakter
+## B2/A [Contoh penerapan] - 262 karakter
 
-Subbab D di bab ini menyiapkan kasus fungsi tanpa nilai di titik, sedangkan evaluasi tepat di titik percabangan sebuah fungsi sepotong dibahas di Buku 01 Bab 18
-
-## B2/A [Asumsi dan batas] - 205 karakter
-
-Fungsi yang diuji bernilai real dengan domain memuat lingkungan a kecuali mungkin a sendiri, sedangkan aksioma kelengkapan dan konstruksi bilangan real tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
-
-## B2/A [Kedalaman] - 181 karakter
-
-Kalimat kuantor dibaca kata per kata lalu diterjemahkan ke bahasa jarak, sedangkan keabsahan logis yang bersandar pada sifat kelengkapan bilangan real tidak diturunkan di subbab ini
+Contoh pertama memakai f(x) = 2x + 3 di a = 1 dengan L = 5 yang berlaku untuk semua x real sehingga tantangan ε = 0,1 dijawab δ = 0,05; contoh kedua memakai g(x) = x² di a = 2 dengan L = 4 yang berlaku untuk x pada selang [1; 3] sehingga ε = 0,1 dijawab δ = 0,02
 
 ## B2/A [Keterkaitan] - 145 karakter
 
 Bab 1 buku ini menyiapkan intuisi pendekatannya, sedangkan tafsir |x − a| sebagai jarak dua titik pada garis bilangan dijelaskan di Buku 01 Bab 2
 
+## B2/A [Tujuan] - 165 karakter
+
+Membongkar kalimat definisi limit menjadi urutan kuantornya agar pembaca tahu mana yang dipilih lebih dulu dan mana yang tidak boleh bergantung pada pilihan tersebut
+
 ## B2/B [Notasi] - 118 karakter
 
 0 < |x − a| < δ setara dengan a − δ < x < a + δ dan x ≠ a, sedangkan |f(x) − L| < ε setara dengan L − ε < f(x) < L + ε
 
-## B2/D [Contoh penerapan] - 345 karakter
+## B2/B [Persamaan atau metode] - 244 karakter
 
-Contoh pertama adalah bukti limit f(x) = 2x + 3 menuju 5 di a = 1 yang berlaku untuk setiap ε > 0 dengan δ = ε/2 sehingga ε = 0,1 memberi δ = 0,05; contoh kedua adalah bukti limit g(x) = 1/x menuju 1 di a = 1 yang berlaku untuk x pada selang (0,5; 1,5) dengan δ = min(0,5; ε/2) sehingga ε = 0,2 memberi δ = 0,1 dan x = 1,09 menghasilkan 0,917431
+pertama uraikan |x − a| < δ menjadi −δ < x − a < δ, lalu tambahkan a pada ketiga ruas sehingga a − δ < x < a + δ, kemudian sisihkan x = a karena syarat 0 < |x − a|, selanjutnya uji ujung selang dengan δ = 0,05 di a = 1 yang memberi (0,95; 1,05)
 
-## B2/E [Persamaan atau metode] - 304 karakter
+## B2/C [Contoh penerapan] - 335 karakter
 
-pertama uji δ₀ = 0,05 pada ε₁ = 0,1 untuk g(x) = x² di a = 2, lalu periksa x = 2,049 yang memberi 4,198401 dengan selisih 0,198401 > 0,1 sehingga gagal, kemudian perbaiki dengan δ = min(1; ε/5) yang pada ε₂ = 0,01 memberi δ = 0,002, selanjutnya simpulkan hanya delta yang dirumuskan dari epsilon yang sah
+Contoh pertama memakai f(x) = 2x + 3 di a = 1 dengan ε = 0,1 yang memberi δ = 0,05 serta berlaku untuk semua x real sehingga x = 1,04 menghasilkan f = 5,08 dengan selisih 0,08; contoh kedua memakai g(x) = x² di a = 2 dengan ε = 0,1 yang memberi δ = 0,02 serta berlaku untuk x pada selang [1; 3] sehingga x = 2,019 menghasilkan 4,076361
 
-## B3/A [Kedalaman] - 184 karakter
+## B2/C [Keterkaitan] - 167 karakter
 
-Selang dinyatakan dengan ujung numerik eksplisit lalu digambarkan sebagai garis bilangan, sedangkan penyelesaian pertidaksamaan yang menghasilkan selang itu tidak diulang di subbab ini
+Subbab B di bab ini menerjemahkan δ menjadi selang pada sumbu masukan, sedangkan penyederhanaan |2x − 2| menjadi 2|x − 1| memakai sifat nilai mutlak dari Buku 01 Bab 2
 
-## B3/A [Kesalahan umum] - 254 karakter
+## B2/D [Cakupan] - 147 karakter
 
-menuliskan selang pendekatan sebagai selang tutup sehingga titik a ikut menjadi anggota wilayah; memakai δ yang sama untuk kedua sisi padahal domain fungsi hanya tersedia di satu sisi; menggambar lingkungan berlubang tanpa menandai titik yang dikeluarkan
+Strategi kerja mundur dari kesimpulan ke syarat, pemilihan delta dalam bentuk rumus, dan penulisan pembuktian sebagai paragraf deduktif yang runtut
+
+## B2/E [Kedalaman] - 166 karakter
+
+Kegagalan ditunjukkan dengan angka eksplisit dan bukan dengan argumen abstrak, sedangkan penyusunan taksonomi jenis kegagalan pembuktian tidak dilakukan di subbab ini
+
+## B2/E [Kesalahan umum] - 240 karakter
+
+menganggap satu contoh epsilon yang berhasil sebagai bukti untuk semua epsilon; memperbesar delta agar tampak mencakup lebih banyak x tanpa memeriksa ulang targetnya; menyalahkan fungsi yang diuji padahal yang keliru adalah pilihan deltanya
+
+## B2/E [Keterkaitan] - 147 karakter
+
+Subbab D di bab ini menuntut bukti yang berlaku umum, sedangkan identitas |x² − 4| = |x + 2||x − 2| yang dipakai di sini berasal dari Buku 01 Bab 2
+
+## B3/A [Notasi] - 125 karakter
+
+(a − δ; a) untuk wilayah kiri, (a; a + δ) untuk wilayah kanan, dan (a − δ; a + δ) tanpa titik a untuk lingkungan berlubangnya
+
+## B3/B [Contoh penerapan] - 226 karakter
+
+Contoh pertama memakai ⌊x⌋ di a = 1 yang berlaku untuk semua x real dengan ⌊0,99⌋ = 0 lalu ⌊1,01⌋ = 1, sedangkan contoh kedua memakai 1/x di a = 0 yang berlaku untuk x ≠ 0 dengan x = 0,01 memberi 100 dan x = −0,01 memberi −100
 
 ## B3/B [Istilah dan definisi] - 156 karakter
 
 Limit kiri adalah nilai L yang didekati f(x) ketika x menuju a dari arah x < a, dan limit kanan adalah nilai yang didekati ketika x menuju a dari arah x > a
 
-## B3/C [Kedalaman] - 148 karakter
+## B3/B [Kesalahan umum] - 260 karakter
 
-Syarat dipakai sebagai alat keputusan pada dua fungsi penguji, sedangkan penamaan resmi jenis keterputusan yang muncul tidak diberikan di subbab ini
+menuliskan limit kiri dengan notasi x → a tanpa superskrip sehingga arah pendekatannya hilang; menganggap ⌊1⌋ = 1 sebagai nilai limit kanan padahal yang dibutuhkan adalah nilai di sekitar titik; menyamakan limit satu sisi dengan nilai fungsi tepat di titik itu
 
-## B3/D [Cakupan] - 163 karakter
+## B3/C [Keterkaitan] - 151 karakter
 
-Domain alami dari akar dan logaritma, pendekatan dari arah yang tersedia, dan penarikan kesimpulan limit pada titik batas domain tanpa menuntut sisi yang tidak ada
+Subbab B di bab ini menyediakan notasi satu sisinya, sedangkan penelaahan perilaku ujung kurva dari suku berderajat tertinggi dibahas di Buku 01 Bab 20
 
-## B3/D [Keterkaitan] - 147 karakter
+## B4/C [Persamaan atau metode] - 362 karakter
 
-Subbab A di bab ini menetapkan wilayah pendekatannya, sedangkan pasangan domain dan range dari ln x sebagai invers exp dijelaskan di Buku 01 Bab 17
+pertama ambil himpunan pendekatan x = 1/(2πk) sehingga 1/x = 2πk dan sin(1/x) = 0 untuk k = 1 lalu 2 lalu 3 dengan x = 0,159155 lalu 0,079577 lalu 0,053052, kemudian ambil himpunan pendekatan x = 1/(π/2 + 2πk) sehingga sin(1/x) = 1 untuk k = 1 lalu 2 lalu 3 dengan x = 0,127324 lalu 0,070736 lalu 0,048971, selanjutnya simpulkan 0 ≠ 1 sehingga limitnya tidak ada
 
-## B4/B [Kesalahan umum] - 246 karakter
+## B4/E [Tujuan] - 180 karakter
 
-memakai δ = ε/5 tanpa pembatasan δ ≤ 1 sehingga taksiran |x + 2| ≤ 5 kehilangan dasarnya; membulatkan delta ke atas sehingga ketaksamaan akhirnya justru terlampaui; menyusun penaksiran yang melingkar karena memakai kesimpulan yang belum diperoleh
+Memperlihatkan sebuah fungsi yang limitnya ada tepat di satu titik dan tidak ada di titik lain manapun, sehingga pembaca tidak mengira limit selalu tersedia di sebagian besar titik
 
-## B5/D [Notasi] - 127 karakter
+## B5/A [Kedalaman] - 157 karakter
 
-sin 3x / x ditulis ulang sebagai 3 · sin 3x / 3x; bentuk (1 − cos x)/x² ditulis ulang memakai identitas 1 − cos x = 2 sin²(x/2)
+Dua bentuk pecahan dikerjakan sampai nilainya diperoleh, sedangkan aturan hasil bagi limit yang membenarkan langkah pembatalan tidak diturunkan di subbab ini
 
-## B5/E [Kesalahan umum] - 238 karakter
+## B5/A [Notasi] - 136 karakter
 
-menyatakan domain q sebagai domain p padahal p menolak dua titik tambahan; menghitung p(1) = −1,5 tanpa menyadari bahwa p tidak terdefinisi di titik itu; membatalkan faktor yang sebenarnya tidak sekutu karena tanda atau pangkatnya berbeda
+f(x) = (x² − 4)/(x − 2) dengan x ≠ 2; g(x) = (x² − x − 6)/(x − 3) dengan x ≠ 3; bentuk sederhananya dituliskan setelah pembatalan faktor
 
-## B6/A [Asumsi dan batas] - 173 karakter
+## B5/A [Persamaan atau metode] - 314 karakter
 
-Ketaksamaan penjepit hanya dituntut pada selang sekitar titik, sedangkan pembuktian teorema apit dari sifat kelengkapan tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+pertama faktorkan pembilang menjadi (x − 2)(x + 2), lalu batalkan faktor (x − 2) dengan syarat x ≠ 2 sehingga f(x) = x + 2, kemudian substitusikan x = 2 yang memberi 4, selanjutnya ulangi pada g dengan faktorisasi (x − 3)(x + 2) sehingga g(x) = x + 2 untuk x ≠ 3 dengan g(2,9) = 4,9 lalu g(3,1) = 5,1 yang menuju 5
 
-## B6/A [Contoh penerapan] - 269 karakter
+## B5/B [Contoh penerapan] - 276 karakter
 
-Contoh pertama memakai x² sin(1/x) yang berlaku untuk x ≠ 0 dengan x = 0,1 memberi −0,00544021 dan x = 0,01 memberi −0,00005064; contoh kedua memakai kedua penjepitnya yang berlaku pada selang (−0,1; 0,1) tanpa titik nol dengan −x² = −0,01 dan x² = 0,01 di ujung selang
+Contoh pertama memakai (√x − 2)/(x − 4) yang berlaku untuk x ≥ 0 dan x ≠ 4 dengan x = 4,01 memberi 0,249844 dan x = 3,99 memberi 0,250156; contoh kedua memakai (√(1 + x) − 1)/x yang berlaku untuk x > −1 dan x ≠ 0 dengan x = 0,01 memberi 0,498756 dan x = 0,001 memberi 0,499875
 
-## B6/B [Tujuan] - 159 karakter
+## B5/C [Asumsi dan batas] - 239 karakter
 
-Melatih pemilihan dua fungsi penjepit yang limitnya sudah diketahui lebih dulu, karena teorema apit hanya bekerja bila kedua ujungnya menuju bilangan yang sama
+Akar pangkat tiga terdefinisi untuk semua bilangan real sehingga tidak ada pembatasan tanda, sedangkan pola selisih dan jumlah pangkat tinggi tidak dibahas di sini karena tuntas di: Buku 01 Bab 6 pada pola selisih dan jumlah pangkat tinggi
 
-## B6/C [Asumsi dan batas] - 189 karakter
+## B5/C [Contoh penerapan] - 243 karakter
 
-Sudut diukur dalam radian dan x berada pada selang 0 < x < π/2, sedangkan pembuktian menyeluruh identitas trigonometri tidak dibahas di sini karena tuntas di: Trigonometri buku 04 sampai 07
+Contoh pertama memakai (∛x − 2)/(x − 8) yang berlaku untuk x ≠ 8 dengan x = 8,01 memberi 0,083299 dan x = 7,99 memberi 0,083368; contoh kedua memakai rumus 1/(3∛a²) dengan a = 8 yang berlaku untuk setiap a ≠ 0 sehingga hasilnya 1/12 = 0,083333
+
+## B5/D [Istilah dan definisi] - 153 karakter
+
+Limit baku trigonometri adalah lim x → 0 sin x / x = 1 dan lim x → 0 (1 − cos x)/x² = 1/2, dan keduanya menjadi sasaran bentuk setelah manipulasi aljabar
+
+## B5/E [Persamaan atau metode] - 446 karakter
+
+pertama faktorkan penyebut menjadi (x − 1)(x + 1)(x − 3), lalu batalkan faktor (x² − 1) dengan syarat x ≠ 1 dan x ≠ −1 sehingga p(x) = (x + 2)/(x − 3), kemudian bandingkan domainnya yaitu p menolak x = −1, x = 1, dan x = 3 sedangkan q hanya menolak x = 3, selanjutnya substitusikan x = 1 pada q yang memberi 3/(−2) = −1,5 dan x = −1 yang memberi 1/(−4) = −0,25, dan uji dengan x = 1,01 yang memberi −1,512563 lalu x = −1,01 yang memberi −0,246883
+
+## B6/B [Kedalaman] - 147 karakter
+
+Dua pasangan penjepit dibandingkan pada satu fungsi sasaran, sedangkan penentuan limit fungsi rasional di tak hingga tidak diturunkan di subbab ini
 
 ## B6/C [Keterkaitan] - 136 karakter
 
 Subbab A di bab ini menyediakan bentuk teoremanya, sedangkan panjang busur s = rθ dan luas juring lingkaran dijelaskan di Buku 01 Bab 15
 
-## B6/D [Notasi] - 107 karakter
-
-usulan sin x < x untuk x ≠ 0 diuji pada x = 0,1 dan pada x = −0,1; sifat ganjilnya ditulis sin(−x) = −sin x
-
-## B6/D [Tujuan] - 165 karakter
-
-Melatih penolakan sebuah usulan penjepit dengan menemukan bagian selang tempat ketaksamaannya berbalik, karena penjepit yang cacat menghasilkan kesimpulan yang cacat
-
-## B6/E [Notasi] - 102 karakter
-
-f(x) = x sin(1/x) dengan x ≠ 0; penjepitnya −|x| ≤ x sin(1/x) ≤ |x| yang diperoleh dari |sin(1/x)| ≤ 1
-
 ## B7/A [Cakupan] - 178 karakter
 
 Susunan penjepit kosinus di kiri dan konstanta satu di kanan, limit kedua ujungnya, penerapan teorema apit pada fungsi tengah, dan perluasan hasilnya ke x negatif lewat kegenapan
 
-## B7/B [Asumsi dan batas] - 213 karakter
+## B7/D [Contoh penerapan] - 305 karakter
 
-Identitas sudut paruh dipakai sebagai alat yang sudah terbukti kebenarannya, sedangkan penurunan menyeluruh identitas trigonometri tidak dibahas di sini karena tuntas di: berkas Trigonometri buku 04 sampai buku 07
+Contoh pertama memakai (1 − cos 4x)/x² yang berlaku untuk x ≠ 0 dengan x = 0,05 sehingga hasilnya 7,97336886 dan menuju 8; contoh kedua memakai sudut dalam derajat yaitu sin x° / x yang berlaku pada satuan derajat dengan x = 0,1 sehingga hasilnya 0,01745328 menuju π/180 = 0,01745329 dan bukan menuju satu
 
-## B7/B [Tujuan] - 182 karakter
+## B7/E [Persamaan atau metode] - 347 karakter
 
-Menetapkan nilai limit kosinus di titik nol lalu menurunkan dua bentuk selisih satu kurang kosinus yang sering tampil sebagai pembilang, yaitu yang dibagi x dan yang dibagi x kuadrat
+pertama periksa sinc(0) yang memberi sin 0 dibagi 0 sehingga tidak terdefinisi, lalu hitung limitnya memakai bentuk baku pertama dan peroleh 1, kemudian tetapkan sinc(0) = 1 sebagai nilai pengganti, selanjutnya ukur galatnya pada x = 0,2 yang memberi 1 − 0,99334665 = 0,00665335, dan simpulkan galat itu mengecil menjadi 0,00006667 ketika x = 0,02
 
-## B7/C [Contoh penerapan] - 326 karakter
+## B9/E [Cakupan] - 192 karakter
 
-Contoh pertama memakai tan x / x yang berlaku untuk 0 < |x| < π/2 dengan x = 0,05 sehingga tan 0,05 = 0,05004171 dan hasil baginya 1,00083417; contoh kedua mengambil x = 1,57 yang berlaku sangat dekat dengan titik luar domain karena π/2 = 1,57079633 sehingga tan 1,57 = 1255,7656 dan bentuk bakunya jelas tidak berlaku di situ
+Aturan fungsi Thomae pada pecahan bentuk paling sederhana, nilainya di titik rasional dan di titik irasional, alasan kekontinuannya di titik irasional, dan sebab kegagalannya di titik rasional
 
-## B7/E [Kesalahan umum] - 258 karakter
+## B10/B [Kesalahan umum] - 277 karakter
 
-menyebut sinc(0) = 1 sebagai nilai asli fungsi padahal nilai itu hasil sebuah penetapan ulang; mengira lubang di titik nol membuat limit fungsi sinc tidak ada; menyamakan fungsi sinc dengan fungsi sinus sehingga nol-nolnya dianggap berada di tempat yang sama
+mengevaluasi titik pergantian dengan aturan wilayah sebelah kiri padahal syaratnya memuat wilayah kanan; menghitung kedua limit satu sisi dari aturan yang sama sehingga loncatannya tampak nol; menuliskan syarat wilayah yang tumpang tindih sehingga nilai fungsinya menjadi ganda
+
+## B10/C [Tujuan] - 170 karakter
+
+Membedakan dua perkara yang sering tertukar, yaitu fungsi yang tetap kontinu di sebuah titik tetapi kemiringannya meloncat di titik itu sehingga grafiknya membentuk sudut
+
+## B10/D [Notasi] - 150 karakter
+
+letak loncatan fungsi lantai dari 2x ditulis pada kelipatan 0,5; ukuran tiap loncatannya ditulis sebagai selisih dua nilai utuh yang berurutan yaitu 1
+
+## B10/E [Asumsi dan batas] - 174 karakter
+
+Nilai mutlak dipakai untuk menuliskan fungsi ini dalam satu rumus, dan sifat nilai mutlak sebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: Buku 01 Bab 2
+
+## B11/A [Kedalaman] - 145 karakter
+
+Hukum diterima sebagai pernyataan jadi lalu dipakai untuk menghitung, sedangkan bukti epsilon-delta atas tiap hukum tidak diulang pada subbab ini
+
+## B11/A [Kesalahan umum] - 264 karakter
+
+memakai hukum jumlah pada bentuk yang salah satu bagiannya tidak memiliki limit; menjumlahkan limit bagian tanpa memeriksa apakah keduanya berupa bilangan hingga; memecah bentuk menjadi bagian yang justru lebih rumit sehingga hukumnya tidak menyederhanakan apa pun
+
+## B11/B [Istilah dan definisi] - 199 karakter
+
+Hukum hasil bagi menyatakan limit sebuah pecahan sama dengan pecahan dari kedua limitnya; penyebut lenyap berarti limit penyebutnya nol; bentuk yang tersisa sesudah kegagalan itu menuntut teknik lain
+
+## B11/B [Notasi] - 172 karakter
+
+hukumnya ditulis lim f/g = lim f dibagi lim g dengan syarat lim g ≠ 0; kegagalan syaratnya ditandai oleh lim g = 0; keadaan pembilang yang juga nol disebut bentuk tak tentu
+
+## B11/C [Notasi] - 150 karakter
+
+bentuknya ditulis lim f(g(x)) ketika x menuju a; syarat sahnya adalah f kontinu di L dengan L = lim g(x); bila syaratnya gagal maka lim f(g(x)) ≠ f(L)
+
+## B11/C [Tujuan] - 164 karakter
+
+Menetapkan kapan sebuah nilai limit boleh disubstitusikan langsung ke fungsi luar, yaitu hanya bila fungsi luar itu kontinu di titik yang menjadi limit fungsi dalam
+
+## B11/D [Cakupan] - 158 karakter
+
+Tanda bahwa substitusi langsung akan gagal, tiga teknik penyederhanaan yang tersedia, urutan pemakaiannya, dan pemeriksaan ulang syarat sesudah penyederhanaan
+
+## B11/D [Tujuan] - 166 karakter
+
+Melatih alur kerja yang benar pada bentuk yang substitusi langsungnya gagal, yaitu memecah atau menyederhanakan bentuknya lebih dulu lalu mengulang pemeriksaan syarat
+
+## B12/A [Kedalaman] - 147 karakter
+
+Pengenalan pola dikerjakan sampai pembaca dapat menuliskan pernyataannya dengan notasi yang benar, tanpa definisi epsilon untuk keadaan tanpa batas
+
+## B12/A [Kesalahan umum] - 236 karakter
+
+menulis tak hingga sebagai sebuah bilangan lalu mengoperasikannya seperti bilangan biasa; menyimpulkan limitnya tanpa batas hanya karena penyebutnya nol tanpa memeriksa pembilangnya; lupa memeriksa tanda sehingga arah membesarnya keliru
+
+## B12/B [Keterkaitan] - 194 karakter
+
+Pemisahan pendekatan menjadi dua arah ini memakai pengertian yang sama dengan Bab 3 buku ini, sedangkan penafsiran selisih dua nilai sebagai jarak pada garis bilangan dijelaskan di Buku 01 Bab 2
+
+## B12/B [Tujuan] - 157 karakter
+
+Menunjukkan bahwa perilaku tanpa batas di sebuah titik dapat berbeda arah pada sisi kiri dan sisi kanan, sehingga pernyataannya wajib dipisah untuk tiap arah
+
+## B12/C [Kesalahan umum] - 255 karakter
+
+membagi hanya penyebutnya oleh suku dominan lalu membiarkan pembilangnya utuh; menyimpulkan hasilnya nol setiap kali pembaginya membesar tanpa memeriksa suku yang tersisa; keliru menentukan derajat tertinggi karena terpaku pada koefisien yang paling besar
+
+## B12/D [Cakupan] - 169 karakter
+
+Ciri sebuah bentuk selisih akar, perkalian dengan sekawan sebagai jalan keluarnya, penyederhanaan yang menghasilkan pecahan, dan penerapan teknik suku dominan sesudahnya
+
+## B12/D [Keterkaitan] - 204 karakter
+
+Rasionalisasi dengan sekawan yang menjadi kunci bentuk ini adalah teknik yang sama dengan Bab 5 buku ini, sedangkan sekawan kuadrat dan pola selisih kuadrat untuk merasionalkan dijelaskan di Buku 01 Bab 4
+
+## B12/D [Persamaan atau metode] - 273 karakter
+
+pertama tuliskan bentuk selisih akarnya, lalu kalikan pembilang dan penyebut dengan sekawannya, kemudian sederhanakan hasil kalinya sehingga akarnya hilang, selanjutnya bagi tiap suku dengan suku dominan pada penyebut yang baru, dan simpulkan nilai akhirnya yaitu lim = 1/2
+
+## B12/E [Asumsi dan batas] - 150 karakter
+
+Sifat periodik sinus yang membuat ayunannya berulang diterima sebagai bahan baca, dan sifat itu tidak dibahas di sini karena tuntas di: Buku 01 Bab 14
+
+## B13/A [Kedalaman] - 125 karakter
+
+Penularan dipakai sampai kekontinuan sebuah polinomial dinyatakan, tanpa bukti epsilon-delta atas sifat penularan itu sendiri
+
+## B13/C [Cakupan] - 153 karakter
+
+Bunyi sifat penularan pada komposisi, letak syarat pada fungsi luar, contoh komposisi yang sah, dan contoh yang gagal karena fungsi luarnya tidak kontinu
+
+## B13/D [Kedalaman] - 159 karakter
+
+Penyusunan daftar dikerjakan sampai domain kekontinuan sebuah fungsi majemuk dapat dinyatakan, tanpa penurunan kekontinuan fungsi trigonometri dari definisinya
+
+## B13/E [Tujuan] - 161 karakter
+
+Membedakan dua akibat yang sangat berbeda dari lenyapnya sebuah penyebut, yaitu lubang yang masih dapat dihapus dan perilaku tanpa batas yang tidak dapat dihapus
+
+## B14/A [Persamaan atau metode] - 411 karakter
+
+pertama ambil dua titik sembarang a dan b di selang yang diuji dengan syarat a < b, lalu bentuk selisih f(b) − f(a), kemudian faktorkan atau sederhanakan selisih itu sampai tandanya terbaca, selanjutnya nyatakan kesimpulannya sebagai f(b) − f(a) ≥ 0 untuk fungsi naik atau f(b) − f(a) ≤ 0 untuk fungsi turun, dan uji ulang apakah tanda itu berlaku untuk setiap pasangan titik sebelum menyimpulkan kemonotonannya
+
+## B14/E [Contoh penerapan] - 361 karakter
+
+Contoh pertama menghitung floor(x) pada selang [0; 5] di c = 3 dengan limit kiri 2, limit kanan 3, dan nilai fungsinya 3 sehingga loncatannya berukuran 1; contoh kedua menghitung floor(x)/2 untuk x ≥ 0 pada selang yang sama di c = 3 dengan limit kiri 1 dan limit kanan 1,5 sehingga loncatannya berukuran 0,5 dan keterbatasannya tetap terjaga oleh batas atas 2,5
+
+## B14/E [Istilah dan definisi] - 261 karakter
+
+Fungsi lantai adalah fungsi yang memetakan x ke bilangan bulat terbesar yang tidak melebihi x; titik loncat adalah titik tempat limit kiri dan limit kanannya berbeda; banyaknya loncatan pada selang [0; 5] sama dengan banyaknya bilangan bulat di dalam selang itu
+
+## B15/A [Istilah dan definisi] - 245 karakter
+
+Akar bersarang adalah bentuk yang memuat akar dari dirinya sendiri; pecahan bersusun adalah pecahan yang penyebutnya memuat pecahan serupa; relasi berulang ordo pertama adalah aturan yang menentukan suku berikutnya dari satu suku sebelumnya saja
+
+## B15/A [Persamaan atau metode] - 419 karakter
+
+pertama tulis bentuknya sampai sejumlah tingkat yang terhingga, lalu hitung nilainya dari tingkat paling dalam ke luar, kemudian bandingkan hasilnya dengan nilai bentuk yang tingkatnya ditambah satu, selanjutnya nyatakan aturan pengulangannya sebagai x berikutnya = f(x) sehingga bentuk semula adalah titik tetap dari f, dan uji ulang apakah aturan itu menghasilkan nilai yang semakin mendekati sebuah bilangan tertentu
+
+## B15/C [Keterkaitan] - 193 karakter
+
+Kemonotonan yang menjamin selang ini mengecil searah adalah kriteria yang dibangun pada Bab 14 buku ini, sedangkan pengertian baris nilai yang menuju satu bilangan dituntaskan di Buku 26 Bab 10
+
+## B15/C [Persamaan atau metode] - 482 karakter
+
+pertama hitung dua perkiraan berurutan dari aturan pengulangannya, lalu tentukan mana yang lebih kecil dan mana yang lebih besar dengan memeriksa kemonotonan pengulangannya, kemudian bentuk selang yang kedua ujungnya adalah kedua perkiraan itu dan hitung panjangnya sebagai b − a = selisih keduanya, selanjutnya bandingkan panjang selang tersebut dengan ketelitian yang diminta, dan nyatakan pengulangannya boleh dihentikan bila panjang selangnya sudah tidak melebihi ketelitian itu
+
+## B15/D [Notasi] - 234 karakter
+
+sebuah siklus berperiode dua ditulis sebagai baris nilai 2 lalu 0,5 lalu 2, pelarian ditulis |x| > M untuk setiap M yang diberikan, dan kegagalan kekonvergenan dinyatakan dengan menyebut bahwa baris nilainya tidak menuju satu bilangan
+
+## B15/E [Keterkaitan] - 220 karakter
+
+Kemonotonan pengulangan ini yang membuat selang penjagaannya mengecil searah dijamin oleh kriteria pada Bab 14 buku ini, sedangkan operasi akar dan pangkat yang dipakai untuk menyaring akarnya disediakan di Buku 01 Bab 4
+
+## B16/A [Kedalaman] - 169 karakter
+
+Perbedaan ini ditunjukkan lewat dua selang yang isinya hampir sama sehingga pembaca dapat menyebut titik pencapaiannya atau menunjukkan bahwa titik semacam itu tidak ada
+
+## B16/A [Tujuan] - 226 karakter
+
+Membedakan sebuah bilangan yang hanya membatasi nilai sebuah fungsi dari bilangan yang benar-benar dicapai sebagai nilai fungsi, sebab keduanya sering disamakan padahal yang kedua menuntut adanya titik tempat nilai itu terjadi
+
+## B16/B [Asumsi dan batas] - 148 karakter
+
+Teorema ini diterima tanpa pembuktian dari sifat kelengkapan bilangan real, dan pembuktian itu tidak dibahas di sini karena tuntas di: Buku 35 Bab 3
+
+## B16/C [Tujuan] - 220 karakter
+
+Memperkenalkan kekontinuan seragam sebagai kekontinuan yang satu deltanya berlaku untuk seluruh titik di selang itu sekaligus, dan membedakannya dari kekontinuan titik demi titik yang deltanya boleh berbeda di tiap titik
+
+## B16/E [Cakupan] - 217 karakter
+
+Perilaku 1/x pada selang (0; 1] yang tidak terbatas di atas, nilai terkecil yang tetap dicapai di ujung kanannya, arti kasus ini bagi kedua syarat teorema, dan perbandingannya dengan selang yang ditutup di kedua ujung
+
+## B16/E [Keterkaitan] - 183 karakter
+
+Perilaku hasil bagi yang penyebutnya menuju nol sudah diuraikan pada Bab 12 buku ini, sedangkan pembacaan grafik sebuah fungsi yang meledak di ujung selang dikerjakan di Buku 06 Bab 8
+
+## B17/A [Cakupan] - 267 karakter
+
+Empat ciri bentuk yang paling menentukan yaitu nilai fungsi di titik tujuannya, perilaku penyebutnya, ada tidaknya osilasi, dan kepotongan definisinya; cabang keputusan bagi tiap ciri; teknik yang ditunjuk setiap cabang; dan urutan pemeriksaan yang menghemat hitungan
+
+## B17/A [Contoh penerapan] - 393 karakter
+
+Contoh pertama membaca bentuk (x² − 9)/(x − 3) di titik 3 sebagai cabang pembilang dan penyebut sama-sama nol sehingga alatnya adalah faktorisasi yang memberi limit 6, berlaku untuk setiap x ≠ 3; contoh kedua membaca bentuk 1/(x − 3) di titik 3 sebagai cabang penyebut nol dengan pembilang tidak nol sehingga alatnya adalah perilaku tak hingga yang memberi 10 dari x = 3,1 dan −10 dari x = 2,9
+
+## B17/A [Notasi] - 217 karakter
+
+cabang pertama ditulis f(c) terdefinisi atau tidak, cabang kedua ditulis penyebutnya nol atau tidak, cabang ketiga ditulis nilainya berosilasi atau menetap, dan cabang keempat ditulis definisinya tunggal atau terpecah
+
+## B17/B [Asumsi dan batas] - 233 karakter
+
+Penulisan klaim ini mengandaikan pembaca sudah memilih teknik yang benar dari peta keputusan, dan alat untuk menolak sebuah klaim lewat ingkaran definisi sudah tersedia pada Bab 2 buku ini sehingga tidak ada materi yang didelegasikan
+
+## B17/B [Tujuan] - 202 karakter
+
+Menetapkan bentuk penulisan sebuah klaim limit yang sah, yaitu klaim yang menyebut titik tujuannya, arah pendekatannya, nilainya, dan syarat keberlakuannya sehingga klaim itu dapat diuji oleh orang lain
+
+## B17/D [Kesalahan umum] - 294 karakter
+
+menolak sebuah klaim tanpa menyebut syarat yang dilanggarnya sehingga penolakannya tidak dapat dipakai ulang; memakai contoh penyanggah yang sebenarnya tidak memenuhi anggapan klaimnya; memperbaiki sebuah klaim dengan menambahkan syarat yang terlalu kuat sehingga klaimnya menjadi tidak berguna
+
+## B17/E [Kedalaman] - 159 karakter
+
+Kasus ini dikerjakan sampai kedua pernyataannya terbukti dengan satu apitan dan satu pasangan nilai, tanpa membahas ukuran atau teori himpunan yang lebih dalam
+
+## B17/E [Persamaan atau metode] - 531 karakter
+
+pertama tunjukkan bahwa di setiap selang sekitar sebuah titik ada bilangan rasional dan ada bilangan irasional sehingga D(x) mengambil nilai 1 dan nilai 0 bergantian, lalu simpulkan D(x) tidak memiliki limit di titik mana pun, kemudian bentuk versi berskalanya dan apit dengan −|x| ≤ x × D(x) ≤ |x| yang kedua pengapitnya menuju 0, selanjutnya terapkan teorema apit untuk menyimpulkan limit x × D(x) sama dengan 0 di titik 0, dan uji ulang kesimpulan itu dengan menghitung nilainya pada satu titik rasional dan satu titik irasional
+
+## B17/E [Tujuan] - 247 karakter
+
+Menutup buku ini dengan sebuah fungsi yang gabungan dua sifatnya tampak bertentangan, yaitu fungsi Dirichlet yang tidak memiliki limit di mana pun namun sesudah dikalikan x menjadi memiliki limit nol, sehingga pembaca melihat kekuatan teorema apit
