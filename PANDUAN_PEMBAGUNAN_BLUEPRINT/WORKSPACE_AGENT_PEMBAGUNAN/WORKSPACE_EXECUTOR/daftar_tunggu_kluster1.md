@@ -132,8 +132,8 @@ Keadaan terukur saat berkas ini dibangun (bukan prosa yang disalin):
 
 Keadaan terukur saat berkas ini dibangun (bukan prosa yang disalin):
 
-- `calc_b2.json`: 22 bab, 110 subbab, field Brief terisi **150 dari 1100**, Catatan bab terisi 0 dari 22, Catatan subbab terisi 0 dari 110.
-- `cek_sendiri.py calc_b2.json 2`: **964 temuan, 950 memblokir**.
+- `calc_b2.json`: 22 bab, 110 subbab, field Brief terisi **200 dari 1100**, Catatan bab terisi 0 dari 22, Catatan subbab terisi 0 dari 110.
+- `cek_sendiri.py calc_b2.json 2`: **914 temuan, 900 memblokir**.
 - `cek_field_b02.py`: BERSIH: tidak ada temuan. (kode keluar 0)
 - Field yang masih kosong adalah Bab 4 sampai 22, dan itu keadaan yang direncanakan, bukan cacat: `pipeline.run` semua-atau-tidak-sama-sekali, jadi berkas target Buku 02 belum ditulis.
 - Struktur 22 bab disahkan Auditor **BERSYARAT** (laporan ronde 12 T6-3, syarat i-iii); penaikan status hanya lewat `sahkan_struktur_b02.py`, dan `bangun_spec_b02.py` menahan spec produksi selama status masih tunda (A-16).

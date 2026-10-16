@@ -6,9 +6,9 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `3f3a4c356d338b35ddf9eabf68a38e4c4345425a`
-- Remote: `6e6cd892b31178fc62cbfce87686e15eb94ace61`
-- Pohon kerja saat manifes dibuat: bersih
+- HEAD saat manifes dibuat: `c11ff84e86274b6d57b4f69668226f3705e90321`
+- Remote: `c11ff84e86274b6d57b4f69668226f3705e90321`
+- Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
 HEAD di atas adalah **induk** dari commit yang memuat manifes ini, karena manifes
 merekam keadaan repo sebelum ia sendiri di-commit. Kolom pohon kerja karena itu wajar
@@ -53,10 +53,11 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `SAMPEL_ACAK_B2_RONDE12.md` | 74 | 5504 | `4d0480d5205fe3926c382734fde762105ce57179209f448c2e0fbde99292ae84` | ASLI |
 | `SAMPEL_ACAK_B3_RONDE12.md` | 354 | 23382 | `075b3679086992a1c42a3c736e13dcba4a73f382a95cd88b8b5bd55173634b98` | ASLI |
 | `SAMPEL_ACAK_RONDE3.md` | 353 | 23187 | `87c2195eec29c7f779ffd3f0306308e36642b68b38949d4dc15d45584ac89e99` | REKONSTRUKSI |
-| `STATUS_FIELD_KATALOG_CALCULUS.md` | 82 | 6853 | `ce8e95d27bfa2baefa14586e361753e4244057953e29aad72a1c577ce9d0fab1` | REKONSTRUKSI |
+| `STATUS_FIELD_KATALOG_CALCULUS.md` | 82 | 6853 | `b1ef71e7ff37ab4792f5af8b040c08c85dfca17b2c8ae2091f8ab42db1b370ec` | REKONSTRUKSI |
 | `aljabar_layout_lama.json` | 32869 | 2873093 | `9884b99a51419f41672e9d2e039859698d0283987f72dd17c6479b15adaf2caf` | REKONSTRUKSI |
 | `angka_acuan_b03.md` | 3002 | 273197 | `aa10f856de4d37b59f398f4b7946ce0d97a0a9cfd1744465064e633260f88b93` | REKONSTRUKSI |
 | `b02_brief_01_03.py` | 231 | 45868 | `3cdda564dc2929b20a6a192f5a490aa24af594a3362ebcb3e0bd213c59a82188` | BERSUMBER |
+| `b02_brief_04.py` | 92 | 16566 | `cfbc091ad941aa2196bfd323bf1ae708564fe5c4b930dfcdeeff54115511068e` | ? |
 | `b03_brief_01_02.py` | 143 | 23391 | `9aa2e1a734ceda8cb8ab2bb7dd3095d901fd84e594806759d075a94ef8b09023` | BERSUMBER |
 | `b03_brief_03.py` | 71 | 11294 | `83a8e899f1812057b6c5e21c33da7255c5570b903291cb074170db8a64a895da` | BERSUMBER |
 | `b03_brief_04_06.py` | 201 | 34071 | `9d5508b082e3c2e4fec530555477c2020a4124050051686cc7bd0710e4718aab` | BERSUMBER |
@@ -82,15 +83,15 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `buat_sampel_acak.py.ronde11` | 97 | 4009 | `8ec233fad67b902cbb39ca4d50069659809206aa965df6e0c360e482e44a9d9f` | PULIH |
 | `cakupan_rehitung_b03.json` | 5572 | 146841 | `4e8b6a054241fe4f0b6b0f7cd46bacf9ef52f62727a44a165bc83dd258da2810` | ASLI |
 | `calc_b1.json` | 2183 | 336711 | `4f6b78ba20b71be6e3acf4bccd12d313f49895ad790b5a1828f4cfed451f9254` | PULIH |
-| `calc_b2.json` | 2002 | 121360 | `2458f92bcdb0551b2ac9572ef1bcefaf54f93a8c192a0aef32214f10548ebcaa` | REKONSTRUKSI |
+| `calc_b2.json` | 2002 | 135031 | `a53390af37a6ea36c961cace4fdf918c4e98bb91b5882b51aa3dbd20f494ce8c` | REKONSTRUKSI |
 | `calc_b2.json.TUNDA` | 2002 | 81712 | `9761911139ab855a9cd492d6fc920a518f3b3563d92449aeee9e6f384816560c` | ASLI |
 | `calc_b3.json` | 1552 | 299548 | `90431127b0b4f0171c4348fdd424c964684fda10de1c57e301b73a942812fa11` | REKONSTRUKSI |
 | `cek_field_b02.py` | 238 | 10096 | `35e56bfcaf418e87111bcdf30109d69ed75b668a4b9f9adcb4b298927492ce66` | ASLI |
 | `cek_field_b03.py` | 247 | 10947 | `b3507da8c4b4c175b8cfad4e9a142523abbf13ffc904769154b46ec946f59fa4` | ASLI |
 | `cek_sendiri.py` | 371 | 20737 | `8e3dd0ec1a32f450d32af7dcb926c7ff97af6c90956ba20ea55019395a20418e` | PULIH |
 | `cek_sendiri.py.ronde11` | 237 | 13056 | `5dad19d6dd082923b8b4f22f7dbe7b2b36fa50341d9c8ddfd985b8cf0fb2519d` | PULIH |
-| `daftar_tunggu_kluster1.md` | 139 | 6055 | `31b4b5b16e3d2a7ff713a47e6d48f47110f2b4adff7137cf00c5768b64a7888f` | REKONSTRUKSI |
-| `gabung_123.json` | 5728 | 757455 | `33459363245abd5eb393084517e4379ef7a59530bc6a79440932f20d02b49476` | REKONSTRUKSI |
+| `daftar_tunggu_kluster1.md` | 139 | 6055 | `01751538690d3bc7805251c38b11e7e99e8a06bfc16d6d52b138a71e1f104758` | REKONSTRUKSI |
+| `gabung_123.json` | 5728 | 771126 | `4a4f7636f6fffcb60f9a64634796adcc34159ca5a5fcc53a995d931ce5cb6748` | REKONSTRUKSI |
 | `gabung_13.json` | 3730 | 636198 | `665d97f426b3be5d0a9af3257acb2fd43b16bb99b594c4172a21260e9f6d1211` | REKONSTRUKSI |
 | `indeks_b03.py` | 267 | 12785 | `9a6620eecf4435fe558455cbd5a245b4999528fd820ebe9b3e8a6b3c3d702b00` | REKONSTRUKSI |
 | `indeks_b03_inventaris.json` | 250 | 5098 | `7de14052068eb3ed5e548c3018111ce131affb9cf2cdf5fcdcc8f75fdb45191d` | REKONSTRUKSI |
@@ -577,10 +578,10 @@ wajib dibuang pada pembangunan berikutnya.
 | Berkas | Keluaran `validate` |
 | --- | --- |
 | `calc_b1.json` | Ringkasan: 0 ERROR, 0 WARN, 125 INFO |
-| `calc_b2.json` | Ringkasan: 950 ERROR, 132 WARN, 30 INFO |
+| `calc_b2.json` | Ringkasan: 900 ERROR, 132 WARN, 39 INFO |
 | `calc_b3.json` | Ringkasan: 0 ERROR, 0 WARN, 155 INFO |
 | `gabung_13.json` | Ringkasan: 0 ERROR, 0 WARN, 147 INFO |
-| `gabung_123.json` | Ringkasan: 950 ERROR, 132 WARN, 127 INFO |
+| `gabung_123.json` | Ringkasan: 900 ERROR, 132 WARN, 127 INFO |
 | `Blueprint Buku 01.md` (target) | Ringkasan: 0 ERROR, 0 WARN, 125 INFO |
 | `Blueprint Buku 02.md` (target) | Ringkasan: 0 ERROR, 1 WARN, 0 INFO |
 | `Blueprint Buku 03.md` (target) | Ringkasan: 0 ERROR, 0 WARN, 155 INFO |
@@ -589,7 +590,7 @@ wajib dibuang pada pembangunan berikutnya.
 ### Penegak dan perkakas
 
 - `cek_sendiri Buku 01`: Ringkasan cek_sendiri: 403 temuan, 48 memblokir (kode keluar 1)
-- `cek_sendiri Buku 02`: Ringkasan cek_sendiri: 964 temuan, 950 memblokir (kode keluar 1)
+- `cek_sendiri Buku 02`: Ringkasan cek_sendiri: 914 temuan, 900 memblokir (kode keluar 1)
 - `cek_sendiri Buku 03`: Ringkasan cek_sendiri: 0 temuan, 0 memblokir (kode keluar 0)
 - `cek_field_b03`: PUTUSAN: BERSIH (kode keluar 0)
 - `cek_field_b02`: BERSIH: tidak ada temuan. (kode keluar 0)

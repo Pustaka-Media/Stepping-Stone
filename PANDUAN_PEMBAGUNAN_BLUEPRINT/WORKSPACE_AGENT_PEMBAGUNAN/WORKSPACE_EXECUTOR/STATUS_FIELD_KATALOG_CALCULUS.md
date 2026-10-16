@@ -16,7 +16,7 @@ Jumlah berkas per-buku ditemukan: **36**
 | Buku | Kluster | Judul | Bab | Subbab | Brief | Cat. bab | Cat. sub | Spec | E/W/I | Keadaan |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fondasi dan Kalkulus Diferensial | Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik | 24 | 120 | 1200/1200 | 24/24 | 120/120 | calc_b1 | 0/0/125 | LENGKAP di spec |
-| 02 | Fondasi dan Kalkulus Diferensial | Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi | 0 | 0 | 150/1100 | 0/22 | 0/110 | calc_b2 | 0/1/0 | SEBAGIAN di spec |
+| 02 | Fondasi dan Kalkulus Diferensial | Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi | 0 | 0 | 200/1100 | 0/22 | 0/110 | calc_b2 | 0/1/0 | SEBAGIAN di spec |
 | 03 | Fondasi dan Kalkulus Diferensial | Limit dan Kekontinuan | 17 | 85 | 850/850 | 17/17 | 85/85 | calc_b3 | 0/0/155 | LENGKAP di spec |
 | 04 | Fondasi dan Kalkulus Diferensial | Turunan dan Aturan Diferensiasi | 0 | 0 | 0/0 | 0/0 | 0/0 | - | 0/1/0 | KERANGKA KOSONG |
 | 05 | Fondasi dan Kalkulus Diferensial | Aplikasi Turunan dalam Optimasi | 0 | 0 | 0/0 | 0/0 | 0/0 | - | 0/1/0 | KERANGKA KOSONG |
@@ -60,7 +60,7 @@ dibangun di spec tetapi belum terrender ke berkas target.
 **Sudah dibangun, termasuk yang belum terrender ke target**
 
 - Bab: **63**; subbab: **315**
-- Field Brief terisi: **2200** dari 3150 yang tersedia pada struktur yang sudah ada
+- Field Brief terisi: **2250** dari 3150 yang tersedia pada struktur yang sudah ada
 - Catatan bab terisi: **41**; Catatan subbab terisi: **205**
 
 **Benar-benar ada pada berkas target di folder Calculus**
@@ -70,8 +70,8 @@ dibangun di spec tetapi belum terrender ke berkas target.
 - Catatan bab terisi: **41**; Catatan subbab terisi: **205**
 - Validasi 36 berkas target: **0 ERROR, 34 WARN, 280 INFO**
 
-Selisih **150 field** sudah dibangun di spec tetapi belum terrender ke
-target, dan seluruhnya milik Buku 02 (150 field pada `calc_b2.json`),
+Selisih **200 field** sudah dibangun di spec tetapi belum terrender ke
+target, dan seluruhnya milik Buku 02 (200 field pada `calc_b2.json`),
 karena `pipeline.run` bersifat semua-atau-tidak-sama-sekali: selama spec sebuah
 buku masih memuat ERROR, berkas target buku itu tidak ditulis sama sekali.
 
