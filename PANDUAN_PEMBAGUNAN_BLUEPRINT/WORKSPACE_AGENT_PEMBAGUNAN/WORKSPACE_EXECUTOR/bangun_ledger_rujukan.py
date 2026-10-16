@@ -17,7 +17,7 @@ mendaftarkan seluruh kejadian, gerbangnya berbunyi: jumlah rujukan bernomor bab 
 tanpa penetapan yang TIDAK terdaftar harus 0. Dua rujukan telanjang yang diminta amar
 (`Buku 15` pada 4C dan `Buku 29` pada 4B) dicetak di bagian tersendiri.
 
-Korpus: calc_b1.json, calc_b2.json, calc_b3.json (spec produksi). Regex dan korpus dicetak
+Korpus: calc_b1.json, calc_b2.json, calc_b3.json, calc_b4.json (spec produksi). Regex dan korpus dicetak
 di kepala berkas keluaran supaya siapa pun dapat menghitung ulang; angka pihak lain yang
 berbeda dilaporkan sebagai selisih, bukan disamakan diam-diam.
 """
@@ -30,7 +30,7 @@ from collections import Counter, OrderedDict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KELUAR = os.path.join(HERE, "LEDGER_RUJUKAN_LINTAS_BUKU.md")
-SPEC = OrderedDict((("calc_b1.json", 1), ("calc_b2.json", 2), ("calc_b3.json", 3)))
+SPEC = OrderedDict((("calc_b1.json", 1), ("calc_b2.json", 2), ("calc_b3.json", 3), ("calc_b4.json", 4)))
 
 RX_BERBAB = re.compile(r"Buku (\d+) Bab (\d+)(?: sampai Bab (\d+))?(?:, Subbab ([A-Z]))?")
 RX_TELANJANG = re.compile(r"Buku (\d+)(?!\s+Bab)(?!\d)")
@@ -46,6 +46,9 @@ PENETAPAN = {
     2: {"nama": "Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi",
         "sumber": "INDEKS_B02_RANCANGAN_EKSEKUTOR.md blok 231 baris sha256 2590c6e2... "
                   "(disahkan Auditor bersyarat, T6-3) + calc_b2.json", "bab": set(range(1, 23))},
+    4: {"nama": "Turunan dan Aturan Diferensiasi",
+        "sumber": "INDEKS_B04_RANCANGAN_EKSEKUTOR.md blok 181 baris sha256 0758f962... "
+                  "(disahkan Auditor bersyarat mengikuti preseden T6-3) + calc_b4.json", "bab": set(range(1, 18))},
     3: {"nama": "Limit dan Kekontinuan",
         "sumber": "INDEKS_B03_PENETAPAN_ULANG_2.md blok 181 baris sha256 3dcef047... + calc_b3.json",
         "bab": set(range(1, 18))},
@@ -58,11 +61,10 @@ PENETAPAN = {
                   "calc_b1.json META Batas cakupan (asimtot dan penggambaran kurva)",
         "rentang": set(range(6, 9))},
 }
-# Buku yang disebut INDEKS_B03 baris 43 tanpa nomor bab: 04 dan 07 turunan serta aturan
-# diferensiasi, 05 penerapan turunan pada ekstrem dan optimasi. Tidak ada penetapan nomor
-# bab untuk ketiganya, jadi rujukan bernomor bab ke sana tetap TAK TERVERIFIKASI.
+# Buku yang disebut INDEKS_B03 baris 43 tanpa nomor bab: 07 turunan serta aturan
+# diferensiasi, 05 penerapan turunan pada ekstrem dan optimasi. Buku 04 kini mempunyai
+# struktur di repo (INDEKS_B04), jadi ia dikeluarkan dari daftar topik tanpa nomor bab.
 TOPIK_DIKETAHUI = {
-    4: "turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak)",
     5: "penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan)",
     7: "turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak)",
 }

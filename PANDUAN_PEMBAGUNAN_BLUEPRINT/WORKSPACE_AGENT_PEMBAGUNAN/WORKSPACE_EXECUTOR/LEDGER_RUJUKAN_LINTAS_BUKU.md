@@ -16,10 +16,10 @@ ronde 12, kaidah K-2 dan K-5). Berkas ini TIDAK ditulis tangan: jalankan ulang
 
 ## 1. Ringkasan terukur
 
-- Kejadian rujukan seluruhnya: **594** (bernomor bab 527, telanjang 56, katalog warisan 11).
-- Per buku asal: B1 177, B2 220, B3 197.
-- Per status: **DI LUAR PENETAPAN** 23, **TAK TERVERIFIKASI** 102, **TANPA NOMOR BAB** 56, **TERVERIFIKASI** 413.
-- Rujukan bernomor bab ke sasaran tanpa penetapan: **91** (15.3% dari seluruh kejadian).
+- Kejadian rujukan seluruhnya: **749** (bernomor bab 668, telanjang 70, katalog warisan 11).
+- Per buku asal: B1 177, B2 220, B3 197, B4 155.
+- Per status: **DI LUAR PENETAPAN** 25, **TAK TERVERIFIKASI** 77, **TANPA NOMOR BAB** 70, **TERVERIFIKASI** 577.
+- Rujukan bernomor bab ke sasaran tanpa penetapan: **66** (8.8% dari seluruh kejadian).
 
 Selisih dengan laporan audit ronde 12 T3-4 (dilaporkan, tidak disamakan diam-diam):
 Auditor mengukur 423 rujukan `Buku NN Bab M` pada `calc_b1.json` + `calc_b3.json`
@@ -38,9 +38,9 @@ mengikat `run`. Rekonsiliasi diserahkan ke Auditor.
 | Buku 01 | Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik | 1-24 (struktur ada di repo) | calc_b1.json (struktur terbangun, 24 bab) |
 | Buku 02 | Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi | 1-22 (struktur ada di repo) | INDEKS_B02_RANCANGAN_EKSEKUTOR.md blok 231 baris sha256 2590c6e2... (disahkan Auditor bersyarat, T6-3) + calc_b2.json |
 | Buku 03 | Limit dan Kekontinuan | 1-17 (struktur ada di repo) | INDEKS_B03_PENETAPAN_ULANG_2.md blok 181 baris sha256 3dcef047... + calc_b3.json |
+| Buku 04 | Turunan dan Aturan Diferensiasi | 1-17 (struktur ada di repo) | INDEKS_B04_RANCANGAN_EKSEKUTOR.md blok 181 baris sha256 0758f962... (disahkan Auditor bersyarat mengikuti preseden T6-3) + calc_b4.json |
 | Buku 06 | TIDAK TERDAFTAR (perkara P-5) | 6-8 saja | penetapan Auditor: INDEKS_B03_PENETAPAN_ULANG_2.md baris 43 dan calc_b1.json META Batas cakupan (asimtot dan penggambaran kurva) |
 | Buku 35 | TIDAK TERDAFTAR (tidak ada registri judul 36 buku, perkara P-5) | 1-3 saja | penetapan Auditor: INDEKS_B03_PENETAPAN_ULANG_2.md baris 43 (aksioma lapangan, konstruksi bilangan real, sifat kelengkapan) |
-| Buku 04 | TIDAK TERDAFTAR (perkara P-5) | tidak ada | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak) |
 | Buku 05 | TIDAK TERDAFTAR (perkara P-5) | tidak ada | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) |
 | Buku 07 | TIDAK TERDAFTAR (perkara P-5) | tidak ada | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak) |
 
@@ -54,12 +54,12 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 
 | Sasaran | Kejadian | TERVERIFIKASI | DI LUAR PENETAPAN | TAK TERVERIFIKASI | TANPA NOMOR BAB |
 | --- | --- | --- | --- | --- | --- |
-| Buku 01 | 288 | 283 | 0 | 0 | 5 |
-| Buku 02 | 32 | 27 | 0 | 0 | 5 |
-| Buku 03 | 64 | 59 | 0 | 0 | 5 |
-| Buku 04 | 43 | 0 | 0 | 34 | 9 |
-| Buku 05 | 6 | 0 | 0 | 5 | 1 |
-| Buku 06 | 39 | 19 | 19 | 0 | 1 |
+| Buku 01 | 333 | 328 | 0 | 0 | 5 |
+| Buku 02 | 53 | 47 | 0 | 0 | 6 |
+| Buku 03 | 95 | 86 | 0 | 0 | 9 |
+| Buku 04 | 82 | 70 | 0 | 2 | 10 |
+| Buku 05 | 16 | 0 | 0 | 12 | 4 |
+| Buku 06 | 48 | 21 | 21 | 0 | 6 |
 | Buku 07 | 24 | 0 | 0 | 17 | 7 |
 | Buku 08 | 4 | 0 | 0 | 1 | 3 |
 | Buku 09 | 4 | 0 | 0 | 3 | 1 |
@@ -81,10 +81,10 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 
 ## 4. Gerbang amar A-13
 
-- Rujukan bernomor bab ke buku tanpa indeks: **91**, dan seluruhnya
+- Rujukan bernomor bab ke buku tanpa indeks: **66**, dan seluruhnya
   TERDAFTAR di bagian 6 ledger ini. Yang tidak terdaftar: **0**.
 - Rujukan `DI LUAR PENETAPAN` (sasaran punya penetapan tetapi nomor babnya di luar itu):
-  **23**, dicetak tersendiri di bagian 5 karena inilah yang paling mungkin
+  **25**, dicetak tersendiri di bagian 5 karena inilah yang paling mungkin
   salah alamat dan dapat diputuskan dari repo.
 - Dua rujukan telanjang yang diminta amar A-13 didaftarkan di bagian 7.
 - Kaidah K-2 ditegakkan sebagai DAFTAR CETAKAN (bagian 6, kolom `padan bentuk` dan
@@ -119,6 +119,8 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | B3 | 15B [Asumsi dan batas] | `Buku 35 Bab 4` | Buku 35 bab 1-3 | aturan yang mengerut tidak dibahas di sini karena tuntas di: |
 | B3 | 15B [Keterkaitan] | `Buku 35 Bab 4` | Buku 35 bab 1-3 | n titik tetap bagi sebuah aturan yang mengerut dibuktikan di |
 | B3 | 15E [Asumsi dan batas] | `Buku 35 Bab 4` | Buku 35 bab 1-3 | aturan yang mengerut tidak dibahas di sini karena tuntas di: |
+| B4 | 13C [Asumsi dan batas] | `Buku 06 Bab 3` | Buku 06 bab 6-8 | cekungan secara umum tidak dibahas di sini karena tuntas di: |
+| B4 | 17D [Asumsi dan batas] | `Buku 06 Bab 3` | Buku 06 bab 6-8 |  lengkap dari grafik tidak dibahas di sini karena tuntas di: |
 
 ## 6. Ledger lengkap (satu baris per kejadian rujukan)
 
@@ -135,7 +137,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 9 | B1 | 11A [Keterkaitan] | `Buku 03 Bab 1` | 1 | TERVERIFIKASI | Pengertian limit sebagai pendekatan terukur | rkas Aljabar Buku 04, dan fungsi sebagai objek limit diperkenalkan di |
 | 10 | B1 | 11A [Keterkaitan] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | gertian pemetaan sebagai struktur aljabar diperluas di berkas Aljabar |
 | 11 | B1 | 11A [Keterkaitan] | `berkas Aljabar Buku 04` | - | TAK TERVERIFIKASI | berkas katalog warisan 'Aljabar' tidak ada di repo | yang gagal, pengertian pemetaan sebagai struktur aljabar diperluas di |
-| 12 | B1 | 11B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | gi beda hingga, dan notasi yang sama dipakai pada definisi turunan di |
+| 12 | B1 | 11B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | gi beda hingga, dan notasi yang sama dipakai pada definisi turunan di |
 | 13 | B1 | 11C [Keterkaitan] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | tma ditetapkan pada Bab 17 buku ini serta dipakai pada kekontinuan di |
 | 14 | B1 | 11D [Keterkaitan] | `Buku 06 Bab 5` | 5 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | penentuan range lewat grafik serta perilaku ujung kurva dikerjakan di |
 | 15 | B1 | 11E [Keterkaitan] | `Buku 02 Bab 3` | 3 | TERVERIFIKASI | Membaca domain dan range langsung dari grafik | idak tercapai, dan pembacaan range langsung dari grafik dikerjakan di |
@@ -144,11 +146,11 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 18 | B1 | 12C [Keterkaitan] | `Buku 07 Bab 8` | 8 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | dan cabang utama invers trigonometri dipilih dengan logika serupa di |
 | 19 | B1 | 12D [Keterkaitan] | `Buku 20 Bab 2` | 2 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ama lebih ringkas lewat persamaan parametrik serta koordinat kutub di |
 | 20 | B1 | 12E [Keterkaitan] | `Buku 07 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | dapat dipisah secara aljabar ditangani lewat diferensiasi implisit di |
-| 21 | B1 | 13A [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | tmetika fungsi yang sama dipakai saat menurunkan aturan hasil kali di |
-| 22 | B1 | 13B [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | upa komposisi, dan aturan rantai sebagai turunan komposisi dibahas di |
-| 23 | B1 | 13C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | an dekomposisi ini menjadi langkah pertama penerapan aturan rantai di |
+| 21 | B1 | 13A [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | tmetika fungsi yang sama dipakai saat menurunkan aturan hasil kali di |
+| 22 | B1 | 13B [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | upa komposisi, dan aturan rantai sebagai turunan komposisi dibahas di |
+| 23 | B1 | 13C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | an dekomposisi ini menjadi langkah pertama penerapan aturan rantai di |
 | 24 | B1 | 13D [Keterkaitan] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | domain alami yang menjadi dasar syarat pertama serta dipakai ulang di |
-| 25 | B1 | 13E [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | n, dan urutan operasi yang sama menentukan penerapan aturan rantai di |
+| 25 | B1 | 13E [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | n, dan urutan operasi yang sama menentukan penerapan aturan rantai di |
 | 26 | B1 | 14A [Keterkaitan] | `Buku 02 Bab 6` | 6 | TERVERIFIKASI | Simetri grafik dan pembacaan bentuk tangga | sebut, dan simetri grafik sebagai alat bantu melukis kurva dibahas di |
 | 27 | B1 | 14B [Keterkaitan] | `Buku 36 Bab 6` | 6 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ilai 2π, dan fungsi periodik sebagai model gejala berulang dipakai di |
 | 28 | B1 | 14C [Keterkaitan] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | rafik, dan transformasi pencerminan sebagai operasi grafik dibahas di |
@@ -156,19 +158,19 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 30 | B1 | 14D [Keterkaitan] | `Buku 19` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ku 10 Bab 8, dan deret fungsi periodik dibahas di berkas Trigonometri |
 | 31 | B1 | 14D [Keterkaitan] | `berkas Trigonometri Buku 19` | - | TAK TERVERIFIKASI | berkas katalog warisan 'Trigonometri' tidak ada di repo | a satu periode di Buku 10 Bab 8, dan deret fungsi periodik dibahas di |
 | 32 | B1 | 14E [Keterkaitan] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | rafik, dan penelusuran efek transformasi secara sistematis dibahas di |
-| 33 | B1 | 15A [Keterkaitan] | `Buku 04 Bab 6` | 6 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | memakai radian saat menurunkan turunan fungsi trigonometri dibahas di |
-| 34 | B1 | 15B [Keterkaitan] | `Buku 04 Bab 6` | 6 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | si pada sudut negatif dipakai saat menurunkan turunan trigonometri di |
+| 33 | B1 | 15A [Keterkaitan] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | memakai radian saat menurunkan turunan fungsi trigonometri dibahas di |
+| 34 | B1 | 15B [Keterkaitan] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | si pada sudut negatif dipakai saat menurunkan turunan trigonometri di |
 | 35 | B1 | 15C [Keterkaitan] | `Buku 13 Bab 5` | 5 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | anjang busur, dan panjang busur kurva umum dihitung lewat integral di |
-| 36 | B1 | 15D [Keterkaitan] | `Buku 04 Bab 6` | 6 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | asi tanda per kuadran dipakai pada identitas di Bab 16 buku ini serta |
+| 36 | B1 | 15D [Keterkaitan] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | asi tanda per kuadran dipakai pada identitas di Bab 16 buku ini serta |
 | 37 | B1 | 15E [Asumsi dan batas] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | tuan; penurunan rumus turunan trigonometri secara penuh dikerjakan di |
 | 38 | B1 | 15E [Kedalaman] | `Buku 03 Bab 4` | 4 | TERVERIFIKASI | Teknik pembuktian limit dan penolakannya | dalam dua satuan, tanpa pembuktian limit formal yang menjadi wewenang |
-| 39 | B1 | 15E [Keterkaitan] | `Buku 04 Bab 6` | 6 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | dan penurunan lengkap turunan trigonometri dalam radian dikerjakan di |
+| 39 | B1 | 15E [Keterkaitan] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | dan penurunan lengkap turunan trigonometri dalam radian dikerjakan di |
 | 40 | B1 | 16A [Keterkaitan] | `Buku 11 Bab 4` | 4 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | urunkan pada subbab C dipakai mengintegralkan pangkat trigonometri di |
 | 41 | B1 | 16B [Keterkaitan] | `Buku 11 Bab 5` | 5 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | li sinus dengan kosinus yang muncul di sini diintegralkan langsung di |
 | 42 | B1 | 16C [Keterkaitan] | `Buku 11 Bab 4` | 4 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | nus serta kosinus yang sudah turun menjadi langsung terintegralkan di |
 | 43 | B1 | 16D [Keterkaitan] | `Buku 11 Bab 5` | 5 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | tas hasil kali ke jumlah menjadi alat utama integrasi trigonometri di |
-| 44 | B1 | 16E [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | argumen fungsi yang sama diperlukan saat menerapkan aturan rantai di |
-| 45 | B1 | 17A [Keterkaitan] | `Buku 04 Bab 6` | 6 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | an inversnya dibahas pada subbab C sementara turunannya dikerjakan di |
+| 44 | B1 | 16E [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | argumen fungsi yang sama diperlukan saat menerapkan aturan rantai di |
+| 45 | B1 | 17A [Keterkaitan] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | an inversnya dibahas pada subbab C sementara turunannya dikerjakan di |
 | 46 | B1 | 17B [Asumsi dan batas] | `Buku 26 Bab 3` | 3 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | bukti formalnya menuntut kemonotonan dan keterbatasan yang dibahas di |
 | 47 | B1 | 17B [Keterkaitan] | `Buku 26 Bab 3` | 3 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | n, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di |
 | 48 | B1 | 17C [Keterkaitan] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | aannya, dan domain fungsi logaritma dipakai menentukan kekontinuan di |
@@ -202,15 +204,15 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 76 | B1 | 21C [Keterkaitan] | `Buku 06 Bab 6` | 6 | TERVERIFIKASI | (tidak ada strukturnya di repo) | lewat syarat domain, dan perilaku grafik di sekitarnya ditetapkan di |
 | 77 | B1 | 21D [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | dan domain hasil penyederhanaan ini dipakai memeriksa kekontinuan di |
 | 78 | B1 | 21E [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | ang dilanggar, dan diskontinuitas terhapuskan ini diklasifikasikan di |
-| 79 | B1 | 22A [Keterkaitan] | `Buku 04 Bab 7` | 7 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | dan turunan kurva parametrik sebagai laju perubahan posisi dibahas di |
+| 79 | B1 | 22A [Keterkaitan] | `Buku 04 Bab 7` | 7 | TERVERIFIKASI | Turunan kurva parametrik dan laju berkaitan | dan turunan kurva parametrik sebagai laju perubahan posisi dibahas di |
 | 80 | B1 | 22B [Keterkaitan] | `Buku 07 Bab 2` | 2 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | yang menjadi dasar syarat wilayah dibahas pada Bab 19 buku ini serta |
 | 81 | B1 | 22C [Keterkaitan] | `Buku 20 Bab 2` | 2 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | aran hasil konversi, dan integrasi pada koordinat kutub dikerjakan di |
 | 82 | B1 | 22D [Keterkaitan] | `Buku 20 Bab 2` | 2 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | karan sebagai hasil konversi r = a, dan luas daerah kutub dihitung di |
 | 83 | B1 | 22E [Keterkaitan] | `Buku 20 Bab 2` | 2 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | t pelebaran, dan tafsir r negatif dipakai pada lukisan kurva kutub di |
-| 84 | B1 | 23A [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | yempitan interval menuju satu titik menjadi dasar definisi turunan di |
-| 85 | B1 | 23B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | n, dan bentuk 6x + 3h ini menjadi turunan 6x setelah batas diambil di |
-| 86 | B1 | 23C [Keterkaitan] | `Buku 04 Bab 2` | 2 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | gsi rasional, dan bentuk sederhana ini menjadi turunan fungsi akar di |
-| 87 | B1 | 23D [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | sis, dan laju sesaat sebagai nilai batas hasil bagi ini ditetapkan di |
+| 84 | B1 | 23A [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | yempitan interval menuju satu titik menjadi dasar definisi turunan di |
+| 85 | B1 | 23B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | n, dan bentuk 6x + 3h ini menjadi turunan 6x setelah batas diambil di |
+| 86 | B1 | 23C [Keterkaitan] | `Buku 04 Bab 2` | 2 | TERVERIFIKASI | Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar | gsi rasional, dan bentuk sederhana ini menjadi turunan fungsi akar di |
+| 87 | B1 | 23D [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | sis, dan laju sesaat sebagai nilai batas hasil bagi ini ditetapkan di |
 | 88 | B1 | 23E [Keterkaitan] | `Buku 03 Bab 5` | 5 | TERVERIFIKASI | Bentuk tak tentu 0/0 dan pembatalan faktor sekutu | r, dan perlakuan bentuk 0/0 secara formal melalui limit dikerjakan di |
 | 89 | B1 | 24A [Keterkaitan] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | engukur laju perubahan rata-rata, dan optimasi nilainya dikerjakan di |
 | 90 | B1 | 24B [Keterkaitan] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | at untuk kendala berbentuk jarak, dan optimasi modelnya dikerjakan di |
@@ -231,7 +233,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 105 | B1 | 4A [Keterkaitan] | `Buku 09 Bab 1` | 1 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | agi polinomial dan antiturunan suku berpangkat rasional dikerjakan di |
 | 106 | B1 | 4B [Keterkaitan] | `Buku 15 Bab 3` | 3 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | agi beda hingga, sedangkan bentuk akar dalam geometri ruang muncul di |
 | 107 | B1 | 4C [Keterkaitan] | `Buku 03 Bab 5` | 5 | TERVERIFIKASI | Bentuk tak tentu 0/0 dan pembatalan faktor sekutu | dan teknik konjugat untuk menghitung limit bentuk akar dikerjakan di |
-| 108 | B1 | 4D [Keterkaitan] | `Buku 04 Bab 2` | 2 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | an penyederhanaan selisih kubik pada hasil bagi beda hingga muncul di |
+| 108 | B1 | 4D [Keterkaitan] | `Buku 04 Bab 2` | 2 | TERVERIFIKASI | Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar | an penyederhanaan selisih kubik pada hasil bagi beda hingga muncul di |
 | 109 | B1 | 4E [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | gai jarak, sedangkan perlakuan /x/ pada kekontinuan fungsi dibahas di |
 | 110 | B1 | 5A [Keterkaitan] | `Buku 11 Bab 6` | 6 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | pembagian polinomial sebagai langkah awal pecahan parsial dibahas di |
 | 111 | B1 | 5B [Keterkaitan] | `Buku 11 Bab 7` | 7 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | dan pembagian yang sama menjadi syarat penguraian pecahan parsial di |
@@ -246,16 +248,16 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 120 | B1 | 7A [Keterkaitan] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | is bilangan, dan domain alami fungsi ditentukan dengan cara serupa di |
 | 121 | B1 | 7B [Keterkaitan] | `Buku 11 Bab 6` | 6 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ecahan hasil penjumlahan diuraikan kembali menjadi pecahan parsial di |
 | 122 | B1 | 7C [Keterkaitan] | `Buku 03 Bab 5` | 5 | TERVERIFIKASI | Bentuk tak tentu 0/0 dan pembatalan faktor sekutu | , dan penyederhanaan yang sama dipakai menyiapkan limit bentuk 0/0 di |
-| 123 | B1 | 7D [Keterkaitan] | `Buku 04 Bab 5` | 5 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | , dan bentuk serupa muncul saat menurunkan turunan fungsi rasional di |
+| 123 | B1 | 7D [Keterkaitan] | `Buku 04 Bab 5` | 5 | TERVERIFIKASI | Aturan hasil bagi dan turunan fungsi rasional | , dan bentuk serupa muncul saat menurunkan turunan fungsi rasional di |
 | 124 | B1 | 7E [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | 21 buku ini, sedangkan diskontinuitas terhapuskan diklasifikasikan di |
 | 125 | B1 | 8A [Keterkaitan] | `Buku 13 Bab 5` | 5 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | i dasar Δx, dan panjang kurva yang bukan ruas garis dihitung ulang di |
-| 126 | B1 | 8B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | n kemiringan garis sekan menjadi pendahulu langsung garis singgung di |
-| 127 | B1 | 8C [Keterkaitan] | `Buku 04 Bab 4` | 4 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | jadi bentuk standar, dan persamaan garis singgung kurva diturunkan di |
-| 128 | B1 | 8D [Keterkaitan] | `Buku 04 Bab 4` | 4 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | garis normal sebagai garis yang tegak lurus garis singgung dibahas di |
+| 126 | B1 | 8B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | n kemiringan garis sekan menjadi pendahulu langsung garis singgung di |
+| 127 | B1 | 8C [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | jadi bentuk standar, dan persamaan garis singgung kurva diturunkan di |
+| 128 | B1 | 8D [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | garis normal sebagai garis yang tegak lurus garis singgung dibahas di |
 | 129 | B1 | 8E [Keterkaitan] | `Buku 07 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | sar uji garis vertikal, dan garis singgung tegak pada kurva muncul di |
 | 130 | B1 | 9A [Keterkaitan] | `Buku 13 Bab 2` | 2 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | gsi, dan cakram lingkaran sebagai unsur volume benda putar dibahas di |
 | 131 | B1 | 9B [Keterkaitan] | `Buku 15 Bab 2` | 2 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | ng sama, sedangkan pelengkapan kuadrat pada persamaan bola dipakai di |
-| 132 | B1 | 9C [Keterkaitan] | `Buku 04 Bab 4` | 4 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | dan garis singgung kurva umum yang diperoleh lewat turunan dibahas di |
+| 132 | B1 | 9C [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | dan garis singgung kurva umum yang diperoleh lewat turunan dibahas di |
 | 133 | B1 | 9D [Asumsi dan batas] | `Buku 07` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | engan suku xy memerlukan rotasi sumbu yang dirujuk ke berkas Geometri |
 | 134 | B1 | 9D [Asumsi dan batas] | `berkas Geometri Buku 07` | - | TAK TERVERIFIKASI | berkas katalog warisan 'Geometri' tidak ada di repo | inat; parabola dengan suku xy memerlukan rotasi sumbu yang dirujuk ke |
 | 135 | B1 | 9D [Keterkaitan] | `Buku 36 Bab 4` | 4 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | rupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di |
@@ -269,11 +271,11 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 143 | B1 | Bab 11 [batas] | `Buku 03 Bab 1 sampai Bab 10` | 1-10 | TERVERIFIKASI | Pengertian limit sebagai pendekatan terukur | ena kriteria itu milik Bab 12; kekontinuan dan limit menjadi wewenang |
 | 144 | B1 | Bab 12 [batas] | `Buku 07 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | nvers fungsional yang milik Bab 19 dan tanpa diferensiasi implisit di |
 | 145 | B1 | Bab 13 [batas] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | si yang milik Buku 04 Bab 3 dan tanpa efek grafik akibat komposisi di |
-| 146 | B1 | Bab 13 [batas] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Tanpa turunan fungsi komposisi yang milik |
+| 146 | B1 | Bab 13 [batas] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | Tanpa turunan fungsi komposisi yang milik |
 | 147 | B1 | Bab 14 [batas] | `Buku 06` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | akai sebagai alat baca grafik, bukan pengganti analisis kualitatif di |
 | 148 | B1 | Bab 15 [batas] | `Buku 13` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | serta penyelesaian segitiga sembarang yang milik berkas Trigonometri |
 | 149 | B1 | Bab 15 [batas] | `berkas Trigonometri Buku 13` | - | TAK TERVERIFIKASI | berkas katalog warisan 'Trigonometri' tidak ada di repo | an sinus dan kosinus serta penyelesaian segitiga sembarang yang milik |
-| 150 | B1 | Bab 17 [batas] | `Buku 04 Bab 6` | 6 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Tanpa turunan aˣ maupun ln x yang milik |
+| 150 | B1 | Bab 17 [batas] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | Tanpa turunan aˣ maupun ln x yang milik |
 | 151 | B1 | Bab 17 [batas] | `Buku 30 Bab 4` | 4 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | n aˣ maupun ln x yang milik Buku 04 Bab 6 dan tanpa model logistik di |
 | 152 | B1 | Bab 18 [batas] | `Buku 03 Bab 9 sampai Bab 10` | 9-10 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | Tanpa definisi kekontinuan dan klasifikasi diskontinuitas yang milik |
 | 153 | B1 | Bab 19 [batas] | `Buku 07 Bab 9` | 9 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Tanpa rumus turunan fungsi invers yang milik |
@@ -281,8 +283,8 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 155 | B1 | Bab 21 [batas] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | Tanpa pembahasan asimtot datar, tegak, dan miring yang milik |
 | 156 | B1 | Bab 22 [batas] | `Buku 13 Bab 5` | 5 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | Tanpa panjang busur yang milik |
 | 157 | B1 | Bab 22 [batas] | `Buku 20 Bab 3` | 3 | TAK TERVERIFIKASI | (tidak ada strukturnya di repo) | milik Buku 13 Bab 5 dan tanpa integral lipat pada koordinat kutub di |
-| 158 | B1 | Bab 23 [batas] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Tanpa mengambil batas h menuju 0 dan tanpa notasi turunan yang milik |
-| 159 | B1 | Bab 24 [batas] | `Buku 04 Bab 7` | 7 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | melalui turunan yang milik Buku 05 Bab 3 dan tanpa laju berkaitan di |
+| 158 | B1 | Bab 23 [batas] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | Tanpa mengambil batas h menuju 0 dan tanpa notasi turunan yang milik |
+| 159 | B1 | Bab 24 [batas] | `Buku 04 Bab 7` | 7 | TERVERIFIKASI | Turunan kurva parametrik dan laju berkaitan | melalui turunan yang milik Buku 05 Bab 3 dan tanpa laju berkaitan di |
 | 160 | B1 | Bab 24 [batas] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | Tanpa optimasi melalui turunan yang milik |
 | 161 | B1 | Bab 3 [batas] | `Buku 06 Bab 6 sampai Bab 8` | 6-8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | kecualikan. lubang fungsi rasional milik Bab 21; asimtot formal milik |
 | 162 | B1 | Bab 4 [batas] | `Buku 03 Bab 5` | 5 | TERVERIFIKASI | Bentuk tak tentu 0/0 dan pembatalan faktor sekutu | dibatasi pada bentuk prasyarat, sedangkan bentuk tak tentu 0/0 milik |
@@ -327,7 +329,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 201 | B2 | 13C [Asumsi dan batas] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | g beserta evaluasi aljabarnya tidak dibahas di sini karena tuntas di: |
 | 202 | B2 | 13C [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | ilai mutlak beserta penulisannya sebagai aturan sepotong diberikan di |
 | 203 | B2 | 13D [Keterkaitan] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | aris bilangan yang menjelaskan ketergantungan pada jarak diberikan di |
-| 204 | B2 | 13E [Asumsi dan batas] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | daan turunan pada titik sudut tidak dibahas di sini karena tuntas di: |
+| 204 | B2 | 13E [Asumsi dan batas] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | daan turunan pada titik sudut tidak dibahas di sini karena tuntas di: |
 | 205 | B2 | 13E [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | lak sebagai aturan sepotong yang menjelaskan dua ruasnya diberikan di |
 | 206 | B2 | 14A [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | eserta satuannya dalam radian tidak dibahas di sini karena tuntas di: |
 | 207 | B2 | 14A [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | n gelombang sinus beserta nilai terbesar dan terkecilnya diberikan di |
@@ -507,7 +509,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 381 | B2 | META [Batas cakupan] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | definisi formal pemetaan dan uji garis vertikal di Buku 01 Bab 11 dan |
 | 382 | B2 | META [Batas cakupan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | 01 Bab 11 dan Buku 01 Bab 12; limit dan klasifikasi diskontinuitas di |
 | 383 | B2 | META [Batas cakupan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | 01 Bab 12; limit dan klasifikasi diskontinuitas di Buku 03 Bab 9 dan |
-| 384 | B2 | META [Batas cakupan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | Bab 9 dan Buku 03 Bab 10; turunan serta kemiringan garis singgung di |
+| 384 | B2 | META [Batas cakupan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | Bab 9 dan Buku 03 Bab 10; turunan serta kemiringan garis singgung di |
 | 385 | B2 | META [Batas cakupan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | Bab 1; kemonotonan, kecekungan, dan asimtot sebagai objek analisis di |
 | 386 | B2 | META [Batas cakupan] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | ecekungan, dan asimtot sebagai objek analisis di Buku 06 Bab 3 sampai |
 | 387 | B2 | META [Posisi dalam seri] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | sial, Buku 02 dari 36. Menjadi jembatan antara penguasaan fungsi pada |
@@ -526,7 +528,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 400 | B3 | 10B [Asumsi dan batas] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | tu dari sebuah pertidaksamaan tidak dibahas di sini karena tuntas di: |
 | 401 | B3 | 10B [Keterkaitan] | `Buku 01 Bab 18` | 18 | TERVERIFIKASI | Fungsi sepotong-sepotong dan fungsi tangga | edangkan notasi kurung kurawal untuk aturan per wilayah dijelaskan di |
 | 402 | B3 | 10C [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | i dua titik pada sebuah garis tidak dibahas di sini karena tuntas di: |
-| 403 | B3 | 10C [Keterkaitan] | `Buku 04 Bab 1` | 1 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | ini, sedangkan ketiadaan turunan di sebuah titik sudut dijelaskan di |
+| 403 | B3 | 10C [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | ini, sedangkan ketiadaan turunan di sebuah titik sudut dijelaskan di |
 | 404 | B3 | 10D [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | yang membuat polanya berulang tidak dibahas di sini karena tuntas di: |
 | 405 | B3 | 10D [Keterkaitan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | ah fungsi selalu naik sehingga tiap loncatannya positif dijelaskan di |
 | 406 | B3 | 10E [Asumsi dan batas] | `Buku 01 Bab 2` | 2 | TERVERIFIKASI | Pertidaksamaan linear, interval, dan geometri nilai mutlak | ebagai jarak antara dua titik tidak dibahas di sini karena tuntas di: |
@@ -536,7 +538,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 410 | B3 | 11B [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | sudah dikuasai, dan keduanya tidak dibahas di sini karena tuntas di: |
 | 411 | B3 | 11B [Keterkaitan] | `Buku 01 Bab 5` | 5 | TERVERIFIKASI | Struktur polinomial, pembagian, dan teorema sisa | teorema faktor sebagai alat menemukan faktor pembilang dijelaskan di |
 | 412 | B3 | 11C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
-| 413 | B3 | 11C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | syarat fungsi luar pada aturan rantai turunan komposisi dijelaskan di |
+| 413 | B3 | 11C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | syarat fungsi luar pada aturan rantai turunan komposisi dijelaskan di |
 | 414 | B3 | 11D [Asumsi dan batas] | `Buku 01 Bab 6` | 6 | TERVERIFIKASI | Faktorisasi lanjut dan akar kompleks konjugat | sudah tersedia, dan keduanya tidak dibahas di sini karena tuntas di: |
 | 415 | B3 | 11D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | penataan pecahan bersusun menjadi satu pecahan tunggal dijelaskan di |
 | 416 | B3 | 11E [Asumsi dan batas] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
@@ -556,12 +558,12 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 430 | B3 | 13B [Asumsi dan batas] | `Buku 01 Bab 3` | 3 | TERVERIFIKASI | Analisis tanda himpunan penyelesaian | atakan selangnya, dan caranya tidak dibahas di sini karena tuntas di: |
 | 431 | B3 | 13B [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | nilai nol dan penentuan domain keabsahan sebuah pecahan dijelaskan di |
 | 432 | B3 | 13C [Asumsi dan batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | bahan yang sudah dikenal, dan tidak dibahas di sini karena tuntas di: |
-| 433 | B3 | 13C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | syarat itu pada aturan rantai turunan sebuah komposisi dijelaskan di |
+| 433 | B3 | 13C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | syarat itu pada aturan rantai turunan sebuah komposisi dijelaskan di |
 | 434 | B3 | 13D [Asumsi dan batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | diterima dari sumbernya, dan tidak dibahas di sini karena tuntas di: |
 | 435 | B3 | 13D [Keterkaitan] | `Buku 01 Bab 11` | 11 | TERVERIFIKASI | Pemetaan fungsi: definisi, notasi, domain, dan range | alami sebuah fungsi dari penyebut, akar, dan logaritma dijelaskan di |
 | 436 | B3 | 13E [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | ahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: |
 | 437 | B3 | 13E [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | ekutu dan titik lubang terhapuskan pada fungsi rasional dijelaskan di |
-| 438 | B3 | 14A [Asumsi dan batas] | `Buku 04 Bab 3` | 3 | TAK TERVERIFIKASI | turunan dan aturan diferensiasi (topik diketahui dari INDEKS_B03 baris 43, nomor bab tidak | tanda selisih memakai turunan tidak dibahas di sini karena tuntas di: |
+| 438 | B3 | 14A [Asumsi dan batas] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | tanda selisih memakai turunan tidak dibahas di sini karena tuntas di: |
 | 439 | B3 | 14A [Keterkaitan] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | gkan penafsiran arah perubahan nilai dari sebuah grafik dikerjakan di |
 | 440 | B3 | 14B [Asumsi dan batas] | `Buku 35 Bab 1` | 1 | TERVERIFIKASI | (tidak ada strukturnya di repo) | fat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: |
 | 441 | B3 | 14B [Keterkaitan] | `Buku 35 Bab 2` | 2 | TERVERIFIKASI | (tidak ada strukturnya di repo) | a batas atas terkecil bagi himpunan nilai yang terbatas dijelaskan di |
@@ -718,6 +720,161 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | 592 | B3 | META [Posisi dalam seri] | `Buku 08` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | dari 36. Menjadi pintu masuk kalkulus diferensial bagi Buku 04 sampai |
 | 593 | B3 | META [Prasyarat] | `Buku 01` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Seluruh bab |
 | 594 | B3 | META [Prasyarat] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | eda hingga; ditambah kemampuan membaca grafik fungsi yang dibangun di |
+| 595 | B4 | 10A [Asumsi dan batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | cara memeriksa keinvertibelan tidak dibahas di sini karena tuntas di: |
+| 596 | B4 | 10A [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ini, sedangkan pengertian fungsi invers sebagai operasi dibangun pada |
+| 597 | B4 | 10B [Keterkaitan] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | ini, sedangkan invers trigonometri sebagai fungsi diperkenalkan pada |
+| 598 | B4 | 10C [Keterkaitan] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | Bab 2 buku ini, sedangkan pembatasan daerah untuk invers dibahas pada |
+| 599 | B4 | 10D [Keterkaitan] | `Buku 03 Bab 13` | 13 | TERVERIFIKASI | Kekontinuan hasil operasi dan fungsi elementer | i bab ini, sedangkan kekontinuan invers yang menopangnya dibahas pada |
+| 600 | B4 | 10E [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | 12 buku ini, sedangkan fungsi pangkat tiga dan inversnya dilatih pada |
+| 601 | B4 | 11A [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | an eksponensial yang menjadi bahan kedua aturan lama itu dilatih pada |
+| 602 | B4 | 11B [Keterkaitan] | `Buku 04 Bab 9` | 9 | TERVERIFIKASI | Diferensiasi implisit | ngkan penurunan implisit yang menjadi langkah tengahnya dibangun pada |
+| 603 | B4 | 11C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | sedangkan aturan hasil kali yang menjadi pembandingnya dibangun pada |
+| 604 | B4 | 11D [Keterkaitan] | `Buku 02 Bab 11` | 11 | TERVERIFIKASI | Gabungan transformasi dan urutan yang menentukan hasil | embaca struktur terluar sebuah bentuk dari luar ke dalam dilatih pada |
+| 605 | B4 | 11E [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | tong, sedangkan sifat logaritma pada bilangan positif ditetapkan pada |
+| 606 | B4 | 12A [Asumsi dan batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | ertian kekontinuan satu titik tidak dibahas di sini karena tuntas di: |
+| 607 | B4 | 12A [Kedalaman] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | s; syarat kekontinuan yang dipakai adalah kekontinuan satu titik dari |
+| 608 | B4 | 12A [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | edangkan kekontinuan satu titik yang menjadi bahannya ditetapkan pada |
+| 609 | B4 | 12B [Asumsi dan batas] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | k; pengertian limit satu sisi tidak dibahas di sini karena tuntas di: |
+| 610 | B4 | 12B [Kedalaman] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | hubungannya dengan limit satu sisi fungsi dianggap sudah dikenal dari |
+| 611 | B4 | 12B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | di bab ini, sedangkan kasus titik sudut pertamanya sudah muncul pada |
+| 612 | B4 | 12C [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | ngkan klasifikasi diskontinuitas yang berbeda darinya ditetapkan pada |
+| 613 | B4 | 12D [Keterkaitan] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | i, sedangkan syarat titik sambungnya dirumuskan dari kekontinuan pada |
+| 614 | B4 | 12E [Asumsi dan batas] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | orema apit sebagai alat limit tidak dibahas di sini karena tuntas di: |
+| 615 | B4 | 12E [Keterkaitan] | `Buku 03 Bab 6` | 6 | TERVERIFIKASI | Teorema apit dan batas geometris | ensialan, sedangkan teorema apit yang menjadi alatnya ditetapkan pada |
+| 616 | B4 | 13A [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | ab ini, sedangkan garis singgung yang menjadi sumbernya dibangun pada |
+| 617 | B4 | 13B [Keterkaitan] | `Buku 04 Bab 2` | 2 | TERVERIFIKASI | Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar | i bab ini, sedangkan turunan akar yang menjadi bahannya dihitung pada |
+| 618 | B4 | 13C [Asumsi dan batas] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | alisis kecekungan secara umum tidak dibahas di sini karena tuntas di: |
+| 619 | B4 | 13C [Kedalaman] | `Buku 06` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | embuktian umum lewat turunan kedua hanya disinggung dan menjadi milik |
+| 620 | B4 | 13C [Keterkaitan] | `Buku 02 Bab 6` | 6 | TERVERIFIKASI | Simetri grafik dan pembacaan bentuk tangga | b ini, sedangkan pembacaan lengkung kurva dari grafiknya dilatih pada |
+| 621 | B4 | 13D [Keterkaitan] | `Buku 04 Bab 11` | 11 | TERVERIFIKASI | Diferensiasi logaritmik untuk fungsi berpangkat peubah | ab ini, sedangkan turunan pangkat yang menjadi bahannya dibangun pada |
+| 622 | B4 | 13E [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | bab ini, sedangkan garis singgung yang diperpanjang itu dibangun pada |
+| 623 | B4 | 14A [Keterkaitan] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | ini, sedangkan aturan sepotong sebagai penyajian fungsi dibahas pada |
+| 624 | B4 | 14B [Keterkaitan] | `Buku 04 Bab 12` | 12 | TERVERIFIKASI | Keterdiferensialan dan kekontinuan: turunan sepihak dan garis singgung tegak | ubbab E di bab ini, sedangkan urutan pemeriksaan umumnya disusun pada |
+| 625 | B4 | 14C [Asumsi dan batas] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | k nilai mutlak sebagai gambar tidak dibahas di sini karena tuntas di: |
+| 626 | B4 | 14C [Keterkaitan] | `Buku 04 Bab 12` | 12 | TERVERIFIKASI | Keterdiferensialan dan kekontinuan: turunan sepihak dan garis singgung tegak | bab D di bab ini, sedangkan titik sudut sebagai golongan dibahas pada |
+| 627 | B4 | 14D [Asumsi dan batas] | `Buku 02 Bab 6` | 6 | TERVERIFIKASI | Simetri grafik dan pembacaan bentuk tangga | atan; pembacaan grafik tangga tidak dibahas di sini karena tuntas di: |
+| 628 | B4 | 14D [Kedalaman] | `Buku 02` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ringan cabang; penggambaran bentuk tangga dianggap sudah dikenal dari |
+| 629 | B4 | 14D [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | sedangkan klasifikasi loncatan sebagai diskontinuitas ditetapkan pada |
+| 630 | B4 | 14E [Keterkaitan] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | u ini, sedangkan penggambaran fungsi sepotongnya sendiri dilatih pada |
+| 631 | B4 | 15A [Asumsi dan batas] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | ai ekstrem sebagai alat bukti tidak dibahas di sini karena tuntas di: |
+| 632 | B4 | 15A [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | gkan titik singgung mendatar yang menjadi kesimpulannya dibangun pada |
+| 633 | B4 | 15B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | , sedangkan kemiringan sekan yang menjadi pembandingnya dibangun pada |
+| 634 | B4 | 15C [Keterkaitan] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | pemakaian nilai ekstrem yang menjadi alat buktinya dikembangkan pada |
+| 635 | B4 | 15D [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | angkan pengertian laju terikat itu berpangkal pada makna turunan pada |
+| 636 | B4 | 15E [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | ni, sedangkan klasifikasi diskontinuitas contoh kedua ditetapkan pada |
+| 637 | B4 | 16A [Keterkaitan] | `Buku 04 Bab 2` | 2 | TERVERIFIKASI | Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar | ab ini, sedangkan aturan pangkat yang menjadi contohnya dibangun pada |
+| 638 | B4 | 16B [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | Subbab C di bab ini, sedangkan aturan rantai dua lapis dibangun pada |
+| 639 | B4 | 16C [Keterkaitan] | `Buku 04 Bab 5` | 5 | TERVERIFIKASI | Aturan hasil bagi dan turunan fungsi rasional | an pada Bab 17 buku ini, sedangkan aturan hasil baginya dibangun pada |
+| 640 | B4 | 16D [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | b 17 buku ini, sedangkan faktor sekutu dan pencoretannya dilatih pada |
+| 641 | B4 | 16E [Keterkaitan] | `Buku 04 Bab 11` | 11 | TERVERIFIKASI | Diferensiasi logaritmik untuk fungsi berpangkat peubah | an diferensiasi logaritmik yang menjadi jalan ketiganya dibangun pada |
+| 642 | B4 | 17A [Asumsi dan batas] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | erapan turunan untuk optimasi tidak dibahas di sini karena tuntas di: |
+| 643 | B4 | 17A [Keterkaitan] | `Buku 04 Bab 16` | 16 | TERVERIFIKASI | Strategi diferensiasi: memilih dan menggabungkan aturan | ab ini, sedangkan peta strategi yang menjadi kerangkanya disusun pada |
+| 644 | B4 | 17B [Keterkaitan] | `Buku 04 Bab 15` | 15 | TERVERIFIKASI | Teorema Rolle dan teorema nilai rata-rata | sedangkan ikatan perubahan yang menjadi pembenarannya dibuktikan pada |
+| 645 | B4 | 17C [Keterkaitan] | `Buku 04 Bab 3 sampai Bab 5` | 3-5 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | bab B di bab ini, sedangkan galeri kesalahan per aturan tersebar pada |
+| 646 | B4 | 17D [Asumsi dan batas] | `Buku 06 Bab 3` | 3 | DI LUAR PENETAPAN | (tidak ada strukturnya di repo) | sis kurva lengkap dari grafik tidak dibahas di sini karena tuntas di: |
+| 647 | B4 | 17D [Keterkaitan] | `Buku 02 Bab 20` | 20 | TERVERIFIKASI | Grafik sebagai alat periksa hasil numerik dan aljabar | dangkan pembacaan grafik yang menjadi konteks pertamanya dilatih pada |
+| 648 | B4 | 17E [Keterkaitan] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | ngkan campuran nilai mutlak dengan fungsi lain grafiknya dibahas pada |
+| 649 | B4 | 1A [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | b ini, sedangkan penyederhanaan aljabarnya sendiri sudah dilatih pada |
+| 650 | B4 | 1B [Asumsi dan batas] | `Buku 03 Bab 2` | 2 | TERVERIFIKASI | Definisi epsilon-delta dan urutan kuantornya | an limit secara epsilon-delta tidak dibahas di sini karena tuntas di: |
+| 651 | B4 | 1B [Keterkaitan] | `Buku 03 Bab 2` | 2 | TERVERIFIKASI | Definisi epsilon-delta dan urutan kuantornya | bab ini, sedangkan gagasan limit yang dipakai di sini ditetapkan pada |
+| 652 | B4 | 1C [Keterkaitan] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | , sedangkan perhitungan limit satu sisi yang menopangnya dibahas pada |
+| 653 | B4 | 1D [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | ersamaan garis dari dua titik tidak dibahas di sini karena tuntas di: |
+| 654 | B4 | 1D [Keterkaitan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | dangkan laju rata-rata yang menjadi titik tolaknya sudah dibahas pada |
+| 655 | B4 | 1E [Keterkaitan] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | i, sedangkan sifat grafik nilai mutlaknya sendiri sudah digambar pada |
+| 656 | B4 | 2A [Keterkaitan] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | b ini, sedangkan penguraian pangkat yang dipakai di sini dilatih pada |
+| 657 | B4 | 2B [Asumsi dan batas] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | sekawan sebagai alat aljabar tidak dibahas di sini karena tuntas di: |
+| 658 | B4 | 2B [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | an penafsiran kemiringan hasilnya mengikuti makna garis singgung pada |
+| 659 | B4 | 2C [Keterkaitan] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | di bab ini, sedangkan pembacaan domain fungsi pangkatnya dilatih pada |
+| 660 | B4 | 2D [Keterkaitan] | `Buku 04 Bab 5` | 5 | TERVERIFIKASI | Aturan hasil bagi dan turunan fungsi rasional | di bab ini, sedangkan bentuk umumnya sebagai hasil bagi dibangun pada |
+| 661 | B4 | 2E [Keterkaitan] | `Buku 02 Bab 2` | 2 | TERVERIFIKASI | Kalibrasi pembacaan grafik: skala sumbu dan satuan | a Bab 12 buku ini, sedangkan gambar grafik akarnya sudah dilukis pada |
+| 662 | B4 | 3A [Keterkaitan] | `Buku 03 Bab 11` | 11 | TERVERIFIKASI | Hukum aljabar limit dan limit komposisi | B di bab ini, sedangkan hukum limit yang menopangnya ditetapkan pada |
+| 663 | B4 | 3B [Keterkaitan] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | angkan aritmetika fungsi yang menjadi prasyaratnya sudah dibahas pada |
+| 664 | B4 | 3C [Keterkaitan] | `Buku 03 Bab 5` | 5 | TERVERIFIKASI | Bentuk tak tentu 0/0 dan pembatalan faktor sekutu | an gagasan orde suku yang lenyap sejalan dengan pembahasan limit pada |
+| 665 | B4 | 3D [Asumsi dan batas] | `Buku 03 Bab 13` | 13 | TERVERIFIKASI | Kekontinuan hasil operasi dan fungsi elementer | ngsi dalam pada pembuktiannya tidak dibahas di sini karena tuntas di: |
+| 666 | B4 | 3D [Keterkaitan] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | omposisi dan pengulangannya sebagai operasi fungsi sudah dibahas pada |
+| 667 | B4 | 3E [Keterkaitan] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | buku ini, sedangkan bentuk grafik nilai mutlaknya sudah dibahas pada |
+| 668 | B4 | 4A [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | miringan dari persamaan garis tidak dibahas di sini karena tuntas di: |
+| 669 | B4 | 4A [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | da Subbab B di bab ini, sedangkan makna kemiringannya ditetapkan pada |
+| 670 | B4 | 4B [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | syarat dua garis tegak lurus tidak dibahas di sini karena tuntas di: |
+| 671 | B4 | 4B [Keterkaitan] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | kan syarat dua garis tegak lurus yang dipakai di sini ditetapkan pada |
+| 672 | B4 | 4C [Kedalaman] | `Buku 05` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | k singgung mendatar; penafsirannya sebagai titik ekstrem adalah milik |
+| 673 | B4 | 4C [Keterkaitan] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | Penafsiran titik stasioner sebagai calon ekstrem diserahkan kepada |
+| 674 | B4 | 4D [Keterkaitan] | `Buku 01 Bab 10` | 10 | TERVERIFIKASI | Elips dan hiperbola dalam bentuk standar | 9 buku ini, sedangkan bentuk parabola dan titik-titiknya dilatih pada |
+| 675 | B4 | 4E [Keterkaitan] | `Buku 04 Bab 7` | 7 | TERVERIFIKASI | Turunan kurva parametrik dan laju berkaitan | , sedangkan garis singgung tegak dari kurva parametrik ditangani pada |
+| 676 | B4 | 5A [Keterkaitan] | `Buku 04 Bab 2` | 2 | TERVERIFIKASI | Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar | urunan 1/x yang menjadi bahan bangunannya dihitung dari definisi pada |
+| 677 | B4 | 5B [Asumsi dan batas] | `Buku 01 Bab 4` | 4 | TERVERIFIKASI | Eksponen rasional, sifat radikal, dan rasionalisasi konjugat | toran polinomial yang dipakai tidak dibahas di sini karena tuntas di: |
+| 678 | B4 | 5B [Keterkaitan] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | an pengertian fungsi rasional dan faktor sekutunya sudah dibahas pada |
+| 679 | B4 | 5C [Asumsi dan batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | laku grafik di sekitar lubang tidak dibahas di sini karena tuntas di: |
+| 680 | B4 | 5C [Keterkaitan] | `Buku 01 Bab 7` | 7 | TERVERIFIKASI | Pecahan aljabar rasional dan domainnya | bbab E di bab ini, sedangkan cara mencoret faktor sekutu dilatih pada |
+| 681 | B4 | 5D [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | buku ini, sedangkan aturan rantai yang menjadi bahannya dibangun pada |
+| 682 | B4 | 5E [Asumsi dan batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | ai diskontinuitas terhapuskan tidak dibahas di sini karena tuntas di: |
+| 683 | B4 | 5E [Kedalaman] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | or sekutu linear; penggolongan diskontinuitas titik itu sudah dibahas |
+| 684 | B4 | 5E [Keterkaitan] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | edangkan klasifikasi lubangnya sebagai diskontinuitas ditetapkan pada |
+| 685 | B4 | 6A [Asumsi dan batas] | `Buku 01 Bab 16` | 16 | TERVERIFIKASI | Identitas trigonometri kerja kalkulus | adian; identitas jumlah sudut tidak dibahas di sini karena tuntas di: |
+| 686 | B4 | 6A [Asumsi dan batas] | `Buku 03 Bab 7` | 7 | TERVERIFIKASI | Limit trigonometri khusus dan syarat radian | di sini karena tuntas di: Buku 01 Bab 16 serta limit dasar sinus pada |
+| 687 | B4 | 6A [Keterkaitan] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | b ini, sedangkan ukuran radian yang menjadi syaratnya ditetapkan pada |
+| 688 | B4 | 6B [Asumsi dan batas] | `Buku 01 Bab 15` | 15 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | lah kuadrat sinus dan cosinus tidak dibahas di sini karena tuntas di: |
+| 689 | B4 | 6B [Keterkaitan] | `Buku 04 Bab 5` | 5 | TERVERIFIKASI | Aturan hasil bagi dan turunan fungsi rasional | b ini, sedangkan aturan hasil bagi yang dipakai di sini dibangun pada |
+| 690 | B4 | 6C [Asumsi dan batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | t eksponensial sebagai fungsi tidak dibahas di sini karena tuntas di: |
+| 691 | B4 | 6C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | ini, sedangkan aturan rantai yang dipakai untuk basis a dibangun pada |
+| 692 | B4 | 6D [Keterkaitan] | `Buku 04 Bab 10` | 10 | TERVERIFIKASI | Turunan fungsi invers dan trigonometri invers | angkan fungsi invers yang menjadi dasar rumus ini dibahas tuntas pada |
+| 693 | B4 | 6E [Keterkaitan] | `Buku 02 Bab 14` | 14 | TERVERIFIKASI | Transformasi grafik trigonometri: amplitudo, periode, dan fase | sedangkan grafik nilai mutlak sinus sebagai gambar sudah dibahas pada |
+| 694 | B4 | 7A [Asumsi dan batas] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | urva parametrik sebagai gerak tidak dibahas di sini karena tuntas di: |
+| 695 | B4 | 7A [Keterkaitan] | `Buku 04 Bab 1` | 1 | TERVERIFIKASI | Definisi turunan: kemiringan garis singgung dan laju sesaat | ab B di bab ini, sedangkan makna turunan sebagai laju ditetapkan pada |
+| 696 | B4 | 7B [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | bbab E di bab ini, sedangkan bentuk persamaan garisnya mengikuti pola |
+| 697 | B4 | 7C [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | antai yang membuat penurunan terhadap waktu itu mungkin dibangun pada |
+| 698 | B4 | 7D [Keterkaitan] | `Buku 01 Bab 20` | 20 | TERVERIFIKASI | Perilaku grafik: akar, multiplisitas, dan ujung kurva | 7 buku ini, sedangkan volume bola sebagai rumus geometri dilatih pada |
+| 699 | B4 | 7E [Keterkaitan] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | uku ini, sedangkan kurva parametrik sebagai sajian gerak dibahas pada |
+| 700 | B4 | 8A [Kedalaman] | `Buku 06` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | pkan di sini; makna turunan kedua untuk kecekungan kurva adalah milik |
+| 701 | B4 | 8A [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | i bab ini, sedangkan aturan menurunkan yang dipakai tetap aturan pada |
+| 702 | B4 | 8B [Keterkaitan] | `Buku 04 Bab 2` | 2 | TERVERIFIKASI | Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar | Subbab C di bab ini, sedangkan aturan pangkat dasarnya dibangun pada |
+| 703 | B4 | 8C [Keterkaitan] | `Buku 04 Bab 6` | 6 | TERVERIFIKASI | Turunan fungsi trigonometri, eksponensial, dan logaritma | buku ini, sedangkan rumus turunan pertama keluarga ini dibangun pada |
+| 704 | B4 | 8D [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | kan pada Bab 9 buku ini, sedangkan aturan hasil kalinya dibangun pada |
+| 705 | B4 | 8E [Keterkaitan] | `Buku 02 Bab 13` | 13 | TERVERIFIKASI | Pencerminan grafik, nilai mutlak, dan titik sudut tajam | ini, sedangkan grafik nilai mutlak yang menjadi bahannya dibahas pada |
+| 706 | B4 | 9A [Asumsi dan batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | fungsi dan garis vertikalnya tidak dibahas di sini karena tuntas di: |
+| 707 | B4 | 9A [Keterkaitan] | `Buku 04 Bab 3` | 3 | TERVERIFIKASI | Aturan penjumlahan, aturan hasil kali, dan aturan rantai | bab ini, sedangkan aturan rantai yang menjadi mesinnya dibangun pada |
+| 708 | B4 | 9B [Keterkaitan] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | i bab ini, sedangkan dua cabang lingkaran sebagai fungsi dibahas pada |
+| 709 | B4 | 9C [Asumsi dan batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | ris dari titik dan kemiringan tidak dibahas di sini karena tuntas di: |
+| 710 | B4 | 9C [Keterkaitan] | `Buku 04 Bab 4` | 4 | TERVERIFIKASI | Persamaan garis singgung dan garis normal kurva | n pola garis singgung dan normal untuk fungsi eksplisit dibangun pada |
+| 711 | B4 | 9D [Keterkaitan] | `Buku 04 Bab 5` | 5 | TERVERIFIKASI | Aturan hasil bagi dan turunan fungsi rasional | ab 8 buku ini, sedangkan aturan hasil bagi yang dipakai dibangun pada |
+| 712 | B4 | 9E [Keterkaitan] | `Buku 01 Bab 10` | 10 | TERVERIFIKASI | Elips dan hiperbola dalam bentuk standar | Bab 4 buku ini, sedangkan lingkaran sebagai kurva konik dibahas pada |
+| 713 | B4 | Bab 1 [batas] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | Hasil bagi beda hingga sebagai laju rata-rata sudah tuntas di |
+| 714 | B4 | Bab 10 [batas] | `Buku 01 Bab 14` | 14 | TERVERIFIKASI | Simetri fungsi: genap, ganjil, dan periodik | ers sebagai operasi dan cara memeriksa keinvertibelan sudah tuntas di |
+| 715 | B4 | Bab 11 [batas] | `Buku 01 Bab 17` | 17 | TERVERIFIKASI | Fungsi eksponensial, bilangan e, dan logaritma natural | Sifat logaritma sebagai invers eksponensial sudah tuntas di |
+| 716 | B4 | Bab 12 [batas] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | Klasifikasi diskontinuitas dan kekontinuan satu titik sudah tuntas di |
+| 717 | B4 | Bab 12 [batas] | `Buku 03 Bab 10` | 10 | TERVERIFIKASI | Diskontinuitas loncat, fungsi sepotong, dan nilai mutlak | tinuitas dan kekontinuan satu titik sudah tuntas di Buku 03 Bab 9 dan |
+| 718 | B4 | Bab 14 [batas] | `Buku 02 Bab 5` | 5 | TERVERIFIKASI | Fungsi sepotong: aturan per bagian dan grafiknya | Penggambaran grafik fungsi sepotong dan bentuk tangga sudah tuntas di |
+| 719 | B4 | Bab 14 [batas] | `Buku 02 Bab 6` | 6 | TERVERIFIKASI | Simetri grafik dan pembacaan bentuk tangga | k fungsi sepotong dan bentuk tangga sudah tuntas di Buku 02 Bab 5 dan |
+| 720 | B4 | Bab 15 [batas] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | trem dan syarat titik ekstrem sebagai penerapan optimasi adalah milik |
+| 721 | B4 | Bab 17 [batas] | `Buku 05` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | pan: pemakaian turunan untuk optimasi dan analisis kurva adalah milik |
+| 722 | B4 | Bab 17 [batas] | `Buku 06` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | an turunan untuk optimasi dan analisis kurva adalah milik Buku 05 dan |
+| 723 | B4 | Bab 3 [batas] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | il bagi buku ini; aritmetika fungsi sebagai prasyarat sudah tuntas di |
+| 724 | B4 | Bab 3 [batas] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | gsi sebagai prasyarat sudah tuntas di Buku 01 Bab 13 dan komposisi di |
+| 725 | B4 | Bab 4 [batas] | `Buku 01 Bab 8` | 8 | TERVERIFIKASI | Geometri koordinat: jarak, kemiringan, dan persamaan garis | n garis dari dua titik dan syarat sejajar tegak lurus sudah tuntas di |
+| 726 | B4 | Bab 5 [batas] | `Buku 01 Bab 21` | 21 | TERVERIFIKASI | Fungsi rasional: faktor sekutu dan titik lubang terhapuskan | dan titik lubang terhapuskan sebagai perilaku grafik sudah tuntas di |
+| 727 | B4 | Bab 6 [batas] | `Buku 01 Bab 15 sampai Bab 16` | 15-16 | TERVERIFIKASI | Trigonometri radian, lingkaran satuan, dan nilai fungsi | Identitas trigonometri yang dipakai sudah tuntas di |
+| 728 | B4 | Bab 6 [batas] | `Buku 03 Bab 7` | 7 | TERVERIFIKASI | Limit trigonometri khusus dan syarat radian | di Buku 01 Bab 15 sampai Bab 16 dan limit dasar sinus sudah tuntas di |
+| 729 | B4 | Bab 7 [batas] | `Buku 01 Bab 22` | 22 | TERVERIFIKASI | Kurva parametrik dan koordinat kutub dasar | Kurva parametrik sebagai cara menyajikan gerak sudah tuntas di |
+| 730 | B4 | Bab 7 [batas] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | sudah tuntas di Buku 01 Bab 22 dan optimasi satu peubah adalah milik |
+| 731 | B4 | Bab 8 [batas] | `Buku 06` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | ungan dan laju perubahan kemiringan untuk analisis kurva adalah milik |
+| 732 | B4 | Bab 9 [batas] | `Buku 01 Bab 12` | 12 | TERVERIFIKASI | Relasi bukan fungsi dan uji garis vertikal | Relasi yang bukan fungsi dan uji garis vertikalnya sudah tuntas di |
+| 733 | B4 | Bab 9 [batas] | `Buku 02 Bab 1` | 1 | TERVERIFIKASI | Fungsi sebagai kurva bidang: dari pemetaan ke grafik | n fungsi dan uji garis vertikalnya sudah tuntas di Buku 01 Bab 12 dan |
+| 734 | B4 | META [Batas cakupan] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | ntas di tempat lain: hasil bagi beda hingga sebagai laju rata-rata di |
+| 735 | B4 | META [Batas cakupan] | `Buku 03 Bab 2` | 2 | TERVERIFIKASI | Definisi epsilon-delta dan urutan kuantornya | rata-rata di Buku 01 Bab 23; limit yang mendasari definisi turunan di |
+| 736 | B4 | META [Batas cakupan] | `Buku 05 Bab 3` | 3 | TAK TERVERIFIKASI | penerapan turunan pada ekstrem dan optimasi (topik diketahui, nomor bab tidak ditetapkan) | unan di Buku 03 Bab 2; penerapan turunan pada ekstrem dan optimasi di |
+| 737 | B4 | META [Batas cakupan] | `Buku 06 Bab 6` | 6 | TERVERIFIKASI | (tidak ada strukturnya di repo) | dan optimasi di Buku 05 Bab 3; kecekungan kurva dan asimtot formal di |
+| 738 | B4 | META [Batas cakupan] | `Buku 06 Bab 8` | 8 | TERVERIFIKASI | (tidak ada strukturnya di repo) | 05 Bab 3; kecekungan kurva dan asimtot formal di Buku 06 Bab 6 sampai |
+| 739 | B4 | META [Posisi dalam seri] | `Buku 03` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | al, Buku 04 dari 36. Mengubah penguasaan limit serta kekontinuan pada |
+| 740 | B4 | META [Posisi dalam seri] | `Buku 04` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | Kluster 1: Fondasi dan Kalkulus Diferensial, |
+| 741 | B4 | META [Posisi dalam seri] | `Buku 05` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | keterampilan menurunkan, dan menjadi prasyarat penerapan turunan pada |
+| 742 | B4 | META [Posisi dalam seri] | `Buku 06` | - | TANPA NOMOR BAB | (rujukan tanpa nomor bab; Q12 sah per AMAR baris 3.5) | prasyarat penerapan turunan pada Buku 05 beserta analisis kurva pada |
+| 743 | B4 | META [Prasyarat] | `Buku 01 Bab 23` | 23 | TERVERIFIKASI | Laju perubahan rata-rata dan hasil bagi beda hingga | 3 Bab 11, kekontinuan pada Buku 03 Bab 9, hasil bagi beda hingga pada |
+| 744 | B4 | META [Prasyarat] | `Buku 01 Bab 13` | 13 | TERVERIFIKASI | Operasi aljabar fungsi dan dekomposisi komposisi | sil bagi beda hingga pada Buku 01 Bab 23, serta komposisi fungsi pada |
+| 745 | B4 | META [Prasyarat] | `Buku 02 Bab 12` | 12 | TERVERIFIKASI | Komposisi fungsi dan pengulangan komposisi pada grafik | a pada Buku 01 Bab 23, serta komposisi fungsi pada Buku 01 Bab 13 dan |
+| 746 | B4 | META [Prasyarat] | `Buku 03 Bab 2` | 2 | TERVERIFIKASI | Definisi epsilon-delta dan urutan kuantornya | Definisi limit dan limit satu sisi pada |
+| 747 | B4 | META [Prasyarat] | `Buku 03 Bab 3` | 3 | TERVERIFIKASI | Limit satu sisi dan syarat keterbatasan limit | Definisi limit dan limit satu sisi pada Buku 03 Bab 2 dan |
+| 748 | B4 | META [Prasyarat] | `Buku 03 Bab 11` | 11 | TERVERIFIKASI | Hukum aljabar limit dan limit komposisi | u sisi pada Buku 03 Bab 2 dan Buku 03 Bab 3, hukum aljabar limit pada |
+| 749 | B4 | META [Prasyarat] | `Buku 03 Bab 9` | 9 | TERVERIFIKASI | Kekontinuan satu titik dan klasifikasi diskontinuitas | u 03 Bab 3, hukum aljabar limit pada Buku 03 Bab 11, kekontinuan pada |
 
 ## 7. Rujukan telanjang yang wajib terdaftar (amar A-13)
 
@@ -727,7 +884,7 @@ repo. Nomor bab untuk buku-buku itu TIDAK BOLEH dikarang (indeks B03 bagian 6 an
 | B3 | 4C [Asumsi dan batas] | `Buku 15` | tanpa nomor bab, jadi tidak menggantung menurut Q12 (AMAR_AUDITOR_B03_RONDE1.md baris 3.5); alamatnya tetap tak terverifikasi (P-5) |
 
 Rujukan telanjang lain (tanpa nomor bab) juga terdaftar di bagian 6 dengan status
-`TANPA NOMOR BAB`; jumlahnya 56 kejadian.
+`TANPA NOMOR BAB`; jumlahnya 70 kejadian.
 
 ## 8. Rujukan katalog warisan `berkas X Buku NN`
 

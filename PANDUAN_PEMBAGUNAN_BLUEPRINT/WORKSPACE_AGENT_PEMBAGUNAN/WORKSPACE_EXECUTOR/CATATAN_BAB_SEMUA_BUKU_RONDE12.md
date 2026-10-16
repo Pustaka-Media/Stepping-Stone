@@ -262,6 +262,76 @@ Dua sifat yang menuntut selang tertutup dibahas bersamaan, yaitu tercapainya nil
 
 Seluruh alat buku ini disatukan dalam satu alur kerja, yaitu mengenali bentuk soal, memilih teknik, memutuskan ada atau tidaknya limit, lalu menulis kesimpulan beserta syarat keberlakuannya. Pembaca dituntut menangani seorang diri sebuah klaim limit yang belum pernah dilihat, mulai dari dugaan numerik sampai bukti epsilon-delta atau penolakannya, tanpa perlu bertanya teknik mana yang seharusnya dipakai. Bab ini tidak menambah konsep baru dan tidak mengulang pembuktian yang sudah ada.
 
+## Buku 04 - Catatan bab terisi 17, kosong 0; Catatan subbab terisi 85, kosong 0
+
+### Bab 1: Definisi turunan: kemiringan garis singgung dan laju sesaat (497 karakter)
+
+Turunan diperkenalkan sebagai nilai limit hasil bagi beda hingga, yang sekaligus dibaca sebagai kemiringan garis singgung kurva pada satu titik dan sebagai laju perubahan sesaat sebuah besaran. Pembaca dilatih menyusun hasil bagi itu, mengambil limitnya pada satu titik, lalu memperluasnya menjadi fungsi turunan yang berlaku untuk banyak titik. Kasus batasnya adalah titik sudut tajam, tempat kemiringan dari kiri dan dari kanan tidak sama sehingga turunan tidak ada walaupun kurvanya bersambung.
+
+### Bab 2: Menghitung turunan dari definisi: fungsi pangkat dan fungsi akar (454 karakter)
+
+Definisi turunan dijalankan secara eksplisit pada fungsi pangkat dan fungsi akar, supaya pembaca melihat dari mana aturan pangkat berasal sebelum aturan itu dipakai sebagai jalan pintas. Perkalian sekawan dipakai untuk menghilangkan akar pada pembilang, dan fungsi kebalikan diturunkan dengan menyamakan penyebut. Kasus batasnya adalah pangkat berpenyebut genap pada titik ujung domain, tempat kemiringan membesar tanpa batas dan garis singgungnya tegak.
+
+### Bab 3: Aturan penjumlahan, aturan hasil kali, dan aturan rantai (468 karakter)
+
+Tiga aturan kerja utama diferensiasi dibangun di sini, yaitu turunan jumlah dan selisih, turunan hasil kali dua fungsi, dan turunan fungsi komposisi lewat aturan rantai beserta syarat fungsi luarnya. Pembaca dilatih menyebutkan fungsi luar dan fungsi dalam yang dipilihnya sebelum mengalikan kedua turunan itu. Kasus batasnya adalah komposisi yang fungsi luarnya tidak terturunkan pada titik bayangannya, sehingga aturan rantai gagal walaupun komposisinya terdefinisi.
+
+### Bab 4: Persamaan garis singgung dan garis normal kurva (474 karakter)
+
+Turunan dipakai sebagai kemiringan untuk menyusun persamaan garis singgung sebuah kurva pada satu titik, dan garis normal diperoleh sebagai garis yang tegak lurus terhadap garis singgung itu. Pembaca dilatih menentukan titik tempat garis singgung mendatar serta mencari garis singgung yang ditarik dari satu titik di luar kurva. Kasus batasnya adalah titik yang garis singgungnya tegak atau tidak tunggal, yang persamaannya tidak dapat ditulis dalam bentuk kemiringan biasa.
+
+### Bab 5: Aturan hasil bagi dan turunan fungsi rasional (469 karakter)
+
+Aturan hasil bagi dua fungsi dibangun sebagai pasangan aturan hasil kali, lalu dijalankan pada fungsi rasional dengan perhatian khusus pada penyederhanaan dan pada titik yang hilang dari domainnya. Pembaca dilatih membandingkan hasil menurunkan secara langsung dengan menyederhanakan lebih dulu, yang sama pada domain asal tetapi berbeda keberlakuannya. Kasus batasnya adalah titik lubang terhapuskan, tempat fungsi asal tidak terdefinisi sehingga turunannya tidak ada.
+
+### Bab 6: Turunan fungsi trigonometri, eksponensial, dan logaritma (439 karakter)
+
+Keluarga fungsi transenden diturunkan di sini, yaitu sinus dan kosinus dengan kewajiban memakai radian, fungsi eksponensial basis e dan basis a, serta logaritma alami dan logaritma berbasis a. Pembaca dilatih menurunkan fungsi trigonometri lainnya lewat aturan hasil bagi dan menjelaskan faktor pengali yang muncul bila sudut diukur dalam derajat. Kasus batasnya adalah fungsi trigonometri yang memuat nilai mutlak pada titik nol sinusnya.
+
+### Bab 7: Turunan kurva parametrik dan laju berkaitan (445 karakter)
+
+Dua pemakaian turunan sebagai laju dibangun di sini, yaitu kemiringan kurva yang dinyatakan secara parametrik sebagai hasil bagi dua laju, dan hubungan laju dua besaran yang berubah bersama terhadap waktu. Pembaca dilatih menyusun persamaan pengikat sebuah model geometri, menurunkannya terhadap waktu, lalu menyelesaikan laju yang ditanyakan. Kasus batasnya adalah titik parametrik tempat laju mendatarnya nol, sehingga garis singgungnya tegak.
+
+### Bab 8: Turunan tingkat tinggi dan pola turunan berulang (470 karakter)
+
+Turunan diturunkan lagi secara berulang, notasi turunan tingkat tinggi ditetapkan, dan pola yang muncul pada keluarga pangkat, sinus, kosinus, serta eksponensial dibaca sebagai aturan tersendiri. Pembaca dilatih meramalkan turunan berikutnya dari pola yang sudah terlihat dan mengumpulkan suku sejenis sesudah penurunan bertingkat pada hasil kali. Kasus batasnya adalah fungsi yang terturunkan satu kali di mana-mana tetapi turunan keduanya berhenti ada pada satu titik.
+
+### Bab 9: Diferensiasi implisit (458 karakter)
+
+Relasi yang tidak menyelesaikan y sebagai fungsi eksplisit diturunkan terhadap x dengan memperlakukan y sebagai fungsi tersembunyi, sehingga kemiringan kurva implisit diperoleh tanpa menyelesaikan relasinya. Pembaca dilatih menyusun garis singgung dan garis normal kurva implisit serta menghitung turunan keduanya dengan mensubstitusikan kembali turunan pertama. Kasus batasnya adalah titik tempat penyebut turunan bernilai nol, yang garis singgungnya tegak.
+
+### Bab 10: Turunan fungsi invers dan trigonometri invers (437 karakter)
+
+Turunan sebuah fungsi invers diperoleh dari turunan fungsi asalnya lewat hubungan kemiringan yang saling berkebalikan, lalu dijalankan pada fungsi trigonometri invers dan fungsi akar. Pembaca dilatih menghitung turunan invers pada satu titik tanpa menyusun rumus inversnya dan menyebutkan domain tempat hasilnya berlaku. Kasus batasnya adalah titik tempat turunan fungsi asal bernilai nol, yang membuat inversnya bergaris singgung tegak.
+
+### Bab 11: Diferensiasi logaritmik untuk fungsi berpangkat peubah (450 karakter)
+
+Fungsi yang basis dan pangkatnya sama-sama peubah diturunkan dengan mengambil logaritma alami kedua ruas lebih dulu, dan teknik yang sama dipakai untuk menguraikan hasil kali serta hasil bagi yang rumit menjadi jumlah logaritma. Pembaca dilatih memutuskan kapan jalan logaritmik lebih hemat daripada aturan langsung dan membuktikan aturan pangkat untuk pangkat real. Kasus batasnya adalah basis yang tidak positif, tempat logaritma tidak terdefinisi.
+
+### Bab 12: Keterdiferensialan dan kekontinuan: turunan sepihak dan garis singgung tegak (444 karakter)
+
+Syarat sebuah fungsi memiliki turunan pada satu titik ditelaah lewat turunan sepihak dari kiri dan kanan, dan dibuktikan bahwa keterdiferensialan mengharuskan kekontinuan, bukan sebaliknya. Pembaca dilatih memeriksa ketakterturunan dengan urutan tetap dan membedakan titik sudut, titik balik tajam, dan garis singgung tegak. Kasus batasnya adalah fungsi yang terturunkan pada satu titik tetapi fungsi turunannya berosilasi di sekitar titik itu.
+
+### Bab 13: Diferensial dan aproksimasi linear (452 karakter)
+
+Turunan pada satu titik dipakai sebagai laju linear setempat, dengan diferensial sebagai perubahan linear pendekatan dan aproksimasi linear untuk menaksir nilai fungsi di dekat titik yang diketahui. Pembaca dilatih menaksir nilai akar dan pangkat tanpa kalkulator serta menyatakan arah taksiran dan besar galat pendekatannya. Kasus batasnya adalah aproksimasi yang dipakai jauh dari titik pusatnya, tempat galatnya tumbuh lebih cepat daripada jaraknya.
+
+### Bab 14: Menurunkan fungsi sepotong dan fungsi nilai mutlak (438 karakter)
+
+Fungsi yang aturannya berubah antar-selang diturunkan cabang demi cabang, sedangkan titik sambungnya diperiksa tersendiri, dan fungsi nilai mutlak diturunkan lewat pembukaan tanda berdasarkan daerahnya. Pembaca dilatih menyatakan syarat turunan di titik sambung serta menurunkan fungsi tangga dan fungsi lantai dengan menyebut titik tempat turunannya tidak ada. Kasus batasnya adalah titik sambung yang kontinu tetapi turunannya meloncat.
+
+### Bab 15: Teorema Rolle dan teorema nilai rata-rata (450 karakter)
+
+Dua teorema keberadaan untuk turunan dibaca maknanya secara geometris, yaitu teorema Rolle tentang garis singgung mendatar dan teorema nilai rata-rata tentang kemiringan rata-rata yang tercapai pada satu titik dalam. Pembaca dilatih memeriksa ketiga syaratnya sebelum memakainya dan mengikat perubahan sebuah fungsi dari batas laju turunannya. Kasus batasnya adalah fungsi yang gagal memenuhi satu syarat, sehingga jaminan keberadaan titik itu gugur.
+
+### Bab 16: Strategi diferensiasi: memilih dan menggabungkan aturan (498 karakter)
+
+Seluruh aturan yang sudah dibangun dilatih sebagai keterampilan memilih, dengan membaca struktur terluar sebuah fungsi majemuk lebih dulu lalu menerapkan aturan yang sesuai dari luar ke dalam secara berurutan. Pembaca dilatih menyusun peta aturan sebelum menghitung, menggabungkan aturan hasil bagi dengan aturan rantai, dan menyederhanakan bentuk aljabarnya terlebih dahulu bila itu menghemat langkah. Kasus batasnya adalah tiga bentuk yang menyamar satu sama lain karena letak konstannya berbeda.
+
+### Bab 17: Sintesis: menurunkan fungsi majemuk dan memeriksa kewajaran hasil turunan (489 karakter)
+
+Seluruh kelompok konsep wajib buku ini dilatih dalam satu bab penutup, tempat fungsi majemuk campuran diturunkan secara utuh lalu hasil turunannya diperiksa kewajarannya lewat tanda, titik uji, dan titik tempat turunan tidak ada. Pembaca juga dilatih mengerjakan soal gabungan yang mencampur pembacaan grafik, laju berkaitan, dan kurva parametrik dengan memilih alat yang sesuai untuk tiap bagiannya. Bab ini adalah sintesis keterampilan menurunkan, bukan tempat konsep baru diperkenalkan.
+
 ---
 
-Jumlah seluruh Catatan bab: terisi 63, belum dibangun 0, total 63.
+Jumlah seluruh Catatan bab: terisi 80, belum dibangun 0, total 80.

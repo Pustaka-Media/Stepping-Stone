@@ -46,7 +46,7 @@ LABEL = ("Tujuan", "Cakupan", "Kedalaman", "Istilah dan definisi", "Notasi",
          "Kesalahan umum", "Keterkaitan")
 
 # Spec mana yang menjadi sumber buku nomor berapa. Ditulis tegas, lihat docstring.
-SPEC_PETA = [("calc_b1.json", (1,)), ("calc_b2.json", (2,)), ("calc_b3.json", (3,))]
+SPEC_PETA = [("calc_b1.json", (1,)), ("calc_b2.json", (2,)), ("calc_b3.json", (3,)), ("calc_b4.json", (4,))]
 
 
 def sha16(jalur: str) -> str:

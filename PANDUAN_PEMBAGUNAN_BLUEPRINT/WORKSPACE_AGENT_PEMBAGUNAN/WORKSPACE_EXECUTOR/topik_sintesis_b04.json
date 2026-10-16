@@ -1,0 +1,80 @@
+{
+  "buku": 4,
+  "dibangun_oleh": "bangun_topik_sintesis.py (amar A-12, laporan audit ronde 12 T2-2)",
+  "sumber": "calc_b4.json META[Cakupan]; bab sintesis dikenali dari judul berawalan 'Sintesis'",
+  "catatan_sumber": "PANDUAN_PEMBAGUNAN_BLUEPRINT.md tidak memuat daftar kelompok topik maupun istilah 'bab sintesis' (diukur dengan grep); selisih alamat sumber ini dilaporkan ke Auditor, tidak diputuskan Eksekutor.",
+  "bentuk_daftar": "daftar bernomor di META[Cakupan]",
+  "bab_sintesis": 17,
+  "judul_bab_sintesis": "Sintesis: menurunkan fungsi majemuk dan memeriksa kewajaran hasil turunan",
+  "jumlah_topik": 17,
+  "topik": [
+    {
+      "nomor": 1,
+      "teks": "definisi turunan sebagai limit hasil bagi beda hingga"
+    },
+    {
+      "nomor": 2,
+      "teks": "turunan fungsi pangkat dan fungsi akar dari definisi"
+    },
+    {
+      "nomor": 3,
+      "teks": "aturan penjumlahan dan aturan hasil kali"
+    },
+    {
+      "nomor": 4,
+      "teks": "aturan rantai untuk fungsi komposisi"
+    },
+    {
+      "nomor": 5,
+      "teks": "persamaan garis singgung dan garis normal"
+    },
+    {
+      "nomor": 6,
+      "teks": "aturan hasil bagi dan turunan fungsi rasional"
+    },
+    {
+      "nomor": 7,
+      "teks": "turunan fungsi trigonometri dalam radian"
+    },
+    {
+      "nomor": 8,
+      "teks": "turunan fungsi eksponensial dan logaritma"
+    },
+    {
+      "nomor": 9,
+      "teks": "turunan kurva parametrik"
+    },
+    {
+      "nomor": 10,
+      "teks": "laju berkaitan antarbesaran"
+    },
+    {
+      "nomor": 11,
+      "teks": "turunan tingkat tinggi dan pola berulang"
+    },
+    {
+      "nomor": 12,
+      "teks": "diferensiasi implisit"
+    },
+    {
+      "nomor": 13,
+      "teks": "turunan fungsi invers"
+    },
+    {
+      "nomor": 14,
+      "teks": "diferensiasi logaritmik berpangkat peubah"
+    },
+    {
+      "nomor": 15,
+      "teks": "keterdiferensialan dan turunan sepihak"
+    },
+    {
+      "nomor": 16,
+      "teks": "diferensial dan aproksimasi linear"
+    },
+    {
+      "nomor": 17,
+      "teks": "teorema nilai rata-rata dan strategi diferensiasi gabungan"
+    }
+  ]
+}

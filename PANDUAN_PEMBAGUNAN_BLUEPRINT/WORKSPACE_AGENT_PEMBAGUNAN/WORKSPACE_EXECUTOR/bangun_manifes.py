@@ -83,6 +83,28 @@ STATUS = {
     "b02_brief_01_03.py": ("BERSUMBER", "Naskah Brief Buku 02 Bab 1 sampai 3, 150 field. Subbab 1D dan 1E hanya menggarap ciri visual kurva dan mendelegasikan uji garis vertikal ke Buku 01 Bab 12 karena uji itu bukan milik buku ini."),
     "cek_field_b02.py": ("ASLI", "Penegak mutu tingkat field Buku 02. Ambang dan regex disalin apa adanya dari cek_field_b03.py yang tidak disunting sama sekali, dengan dua beda: sumbernya b02_brief_*.py dan kolam pembanding keunikannya Buku 01 DAN Buku 03 sekaligus."),
     "suntik_b02.py": ("ASLI", "Penyuntik naskah b02_brief_*.py ke calc_b2.json dan pembangun gabung_123.json. Pengaman PENDING_INDEKS diganti penuntutan penanda MENUNGGU PENGESAHAN AUDITOR pada berkas indeks Buku 02."),
+    "INDEKS_B04_RANCANGAN_EKSEKUTOR.md": ("ASLI", "Rancangan indeks Buku 04, 17 bab dan 85 subbab; tujuh bab pertama terkunci oleh 32 rujukan dari Buku 01, 02, dan 03. Penandanya sudah dinaikkan menjadi DISAHKAN AUDITOR oleh sahkan_struktur_b04.py sesudah seluruh gerbang preseden T6-3 terpenuhi."),
+    "bangun_spec_b04.py": ("ASLI", "Pembangun calc_b4.json dari blok indeks Buku 04. Menahan hasil ke calc_b4.json.TUNDA selama penanda masih MENUNGGU PENGESAHAN AUDITOR dan menolak menulis bila jumlah bab bukan 17 atau label META dan Brief tidak persis sepuluh."),
+    "sahkan_struktur_b04.py": ("ASLI", "Satu-satunya jalan menaikkan status pengesahan struktur Buku 04, mengikuti preseden gerbang T6-3 Buku 02: sha blok indeks, cek_field_b04 bersih atas 850 field, validate 0 ERROR, kecocokan struktur .TUNDA, dan kelengkapan field."),
+    "cek_field_b04.py": ("ASLI", "Penegak mutu tingkat field Buku 04 tanpa calc_b4.json. Ambang dan regex sama dengan versi Buku 02; kolam pembanding keunikannya Buku 01, 02, dan 03 sekaligus (5.499 klausul) dan sumber naskahnya b04_brief_*.py."),
+    "suntik_b04.py": ("ASLI", "Penyuntik naskah b04_brief_*.py ke calc_b4.json dan pembangun gabung_1234.json. Menuntut penanda status pada berkas indeks Buku 04 tetap terbaca sebelum menyuntik."),
+    "calc_b4.json": ("REKONSTRUKSI", "Spec Buku 04 lengkap: 17 bab, 85 subbab, 850 field Brief terisi, 17 Catatan bab dan 85 Catatan subbab terpasang; validate 0 ERROR, 0 WARN, 73 INFO dan cek_sendiri 0 temuan dengan Q8g 17 dari 17. Dirender ke Blueprint Buku 04.md dengan sha256 stabil lintas dua run."),
+    "calc_b4.json.TUNDA": ("REKONSTRUKSI", "Hasil bangun_spec_b04.py selama struktur masih tertahan. Bukan masukan run; disimpan sebagai pembanding gerbang struktur sahkan_struktur_b04.py."),
+    "gabung_1234.json": ("REKONSTRUKSI", "Spec gabungan Buku 01, 02, 03, dan 04 hasil suntik_b04.py, untuk menguji duplikasi kalimat dan keunikan Catatan lintas empat buku sekaligus."),
+    "b04_brief_01_02.py": ("ASLI", "100 field Brief Buku 04 Bab 1 sampai 2 (definisi turunan dan garis singgung; turunan dari definisi untuk pangkat dan akar)."),
+    "b04_brief_03_04.py": ("ASLI", "100 field Brief Buku 04 Bab 3 sampai 4 (aturan penjumlahan, hasil kali, dan rantai; garis singgung dan garis normal)."),
+    "b04_brief_05_06.py": ("ASLI", "100 field Brief Buku 04 Bab 5 sampai 6 (aturan hasil bagi dan fungsi rasional; turunan trigonometri, eksponensial, dan logaritma)."),
+    "b04_brief_07_08.py": ("ASLI", "100 field Brief Buku 04 Bab 7 sampai 8 (turunan parametrik dan laju berkaitan; turunan tingkat tinggi)."),
+    "b04_brief_09_10.py": ("ASLI", "100 field Brief Buku 04 Bab 9 sampai 10 (diferensiasi implisit; turunan fungsi invers)."),
+    "b04_brief_11_12.py": ("ASLI", "100 field Brief Buku 04 Bab 11 sampai 12 (diferensiasi logaritmik; keterdiferensialan dan turunan sepihak)."),
+    "b04_brief_13_14.py": ("ASLI", "100 field Brief Buku 04 Bab 13 sampai 14 (diferensial dan aproksimasi linear; fungsi sepotong dan nilai mutlak)."),
+    "b04_brief_15_16.py": ("ASLI", "100 field Brief Buku 04 Bab 15 sampai 16 (teorema Rolle dan nilai rata-rata; strategi diferensiasi)."),
+    "b04_brief_17.py": ("ASLI", "50 field Brief Buku 04 Bab 17, bab sintesis yang Cakupan Subbab A-nya menyebut ketujuh belas kelompok konsep wajib sehingga Q8g mencatat 17 dari 17 terliput."),
+    "bangun_catatan_bab_b04.py": ("ASLI", "Pembangun 17 Catatan bab Buku 04 dari fokus, capaian, dan batas tiap bab, dengan penjaga yang sama seperti versi Buku 02: tanpa rujukan, isi lama di luar catatan utuh, dan tidak ada ERROR baru. Idempoten."),
+    "ukur_maju_b04.py": ("ASLI", "Pengukur rujukan maju R1 per bab pada calc_b4.json, salinan terarah dari pengukur Buku 02."),
+    "perbaiki_r1_b04.py": ("ASLI", "Penertib anggaran R1 Buku 04: memasang frasa didefinisikan pada pada rujukan maju yang dipertahankan dan mengalihkan kelebihan kuota pada field Kedalaman dan Asumsi menjadi sebutan deskriptif. Idempoten."),
+    "topik_sintesis_b04.json": ("ASLI", "Sidecar Q8g Buku 04: 17 topik dari daftar bernomor di META[Cakupan], bab sintesis Bab 17."),
+    "SAMPEL_ACAK_B4_RONDE12.md": ("ASLI", "Sampel acak 10 persen field Buku 04 yang terisi (amar A-11): 85 dari 850 field, benih 20261018."),
     "b02_brief_05_06.py": ("ASLI", "100 field Brief Buku 02 Bab 5 sampai 6 (fungsi sepotong termasuk fungsi lantai; simetri grafik dan bentuk tangga)."),
     "b02_brief_07_08.py": ("ASLI", "100 field Brief Buku 02 Bab 7 sampai 8 (pergeseran tegak dan mendatar)."),
     "b02_brief_09_10.py": ("ASLI", "100 field Brief Buku 02 Bab 9 sampai 10 (skala tegak dan mendatar)."),
@@ -154,7 +176,7 @@ PERINTAH = {
     "cek_field_b02.py": "python3 cek_field_b02.py   (sudah dijalankan ronde 11: 15 subbab, 150 field, BERSIH)",
     "suntik_b02.py": "python3 suntik_b02.py   (menyuntik calc_b2.json lalu membangun ulang gabung_123.json)",
     "b02_brief_04.py": "tidak dijalankan langsung; dibaca suntik_b02.py dan diuji cek_field_b02.py",
-    "bangun_ledger_rujukan.py": "python3 bangun_ledger_rujukan.py   (membangun LEDGER_RUJUKAN_LINTAS_BUKU.md dari tiga spec)",
+    "bangun_ledger_rujukan.py": "python3 bangun_ledger_rujukan.py   (membangun LEDGER_RUJUKAN_LINTAS_BUKU.md dari empat spec)",
     "ringkas_batas_bab.py": "python3 ringkas_batas_bab.py   (mendukung --dry-run; jalankan sebelum suntik.py dan suntik_b02.py)",
     "bangun_topik_sintesis.py": "python3 bangun_topik_sintesis.py [1 2 3]   (membangun topik_sintesis_b0N.json dari META[Cakupan] spec)",
     "uji_bab_b03.py": "python3 uji_bab_b03.py   atau   python3 uji_bab_b03.py --bab 7   (laporan cakupan rehitung per bab + cakupan_rehitung_b03.json)",
@@ -172,7 +194,23 @@ PERINTAH = {
     "bangun_catatan_bab_b02.py": "python3 bangun_catatan_bab_b02.py   (dukung --dry-run; memasang 22 Catatan bab Buku 02)",
     "ukur_maju_b02.py": "python3 ukur_maju_b02.py   (pengukur rujukan maju R1 per bab Buku 02)",
     "perbaiki_r1_b02.py": "python3 perbaiki_r1_b02.py   (idempoten; penertib anggaran R1 Buku 02)",
-    "bangun_catatan_subbab.py": "python3 bangun_catatan_subbab.py   (dukung --dry-run dan --contoh N; TARGET kini memuat Buku 01, 02, dan 03)",
+    "b04_brief_01_02.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_03_04.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_05_06.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_07_08.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_09_10.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_11_12.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_13_14.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_15_16.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "b04_brief_17.py": "tidak dijalankan langsung; dibaca suntik_b04.py dan diuji cek_field_b04.py",
+    "bangun_catatan_subbab.py": "python3 bangun_catatan_subbab.py   (dukung --dry-run dan --contoh N; TARGET kini memuat Buku 01, 02, 03, dan 04)",
+    "bangun_spec_b04.py": "python3 bangun_spec_b04.py   (menulis calc_b4.json; selama status tunda hasilnya dialihkan ke calc_b4.json.TUNDA)",
+    "cek_field_b04.py": "python3 cek_field_b04.py   (memeriksa naskah b04_brief_*.py terhadap kolam Buku 01, 02, dan 03)",
+    "suntik_b04.py": "python3 suntik_b04.py   (menyuntik calc_b4.json lalu membangun ulang gabung_1234.json)",
+    "sahkan_struktur_b04.py": "python3 sahkan_struktur_b04.py   (menolak dan tidak menulis bila satu gerbang preseden T6-3 gagal)",
+    "bangun_catatan_bab_b04.py": "python3 bangun_catatan_bab_b04.py   (dukung --dry-run; memasang 17 Catatan bab Buku 04)",
+    "perbaiki_r1_b04.py": "python3 perbaiki_r1_b04.py   (idempoten; penertib anggaran R1 Buku 04)",
+    "ukur_maju_b04.py": "python3 ukur_maju_b04.py   (pengukur rujukan maju R1 per bab Buku 04)",
 }
 
 
@@ -218,10 +256,10 @@ def pengukuran():
     A("")
     A("| Berkas | Keluaran `validate` |")
     A("| --- | --- |")
-    for nama in ("calc_b1.json", "calc_b2.json", "calc_b3.json", "gabung_13.json",
-                 "gabung_123.json"):
+    for nama in ("calc_b1.json", "calc_b2.json", "calc_b3.json", "calc_b4.json",
+                 "gabung_13.json", "gabung_123.json", "gabung_1234.json"):
         A(f"| `{nama}` | {ringkas_validate(os.path.join(HERE, nama))} |")
-    for n in (1, 2, 3):
+    for n in (1, 2, 3, 4):
         jalur = os.path.join(TARGET_DIR, f"Blueprint Buku {n:02d}.md")
         A(f"| `Blueprint Buku {n:02d}.md` (target) | {ringkas_validate(jalur)} |")
     A(f"| `Aljabar.md` (dilindungi Operator) | {ringkas_validate(ALJABAR)} |")
@@ -233,6 +271,8 @@ def pengukuran():
                             (["cek_sendiri.py", "calc_b3.json", "3"], "cek_sendiri Buku 03"),
                             (["cek_field_b03.py"], "cek_field_b03"),
                             (["cek_field_b02.py"], "cek_field_b02"),
+                            (["cek_sendiri.py", "calc_b4.json", "4"], "cek_sendiri Buku 04"),
+                            (["cek_field_b04.py"], "cek_field_b04"),
                             (["uji_bab_b03.py"], "uji_bab_b03 (gerbang A-9)")):
         r = subprocess.run([sys.executable, *perintah], cwd=HERE, capture_output=True, text=True)
         baris = [b.strip() for b in (r.stdout + r.stderr).splitlines() if b.strip()]
@@ -249,7 +289,8 @@ def pengukuran():
                         ("LEDGER_RUJUKAN_LINTAS_BUKU.md", None),
                         ("topik_sintesis_b03.json", "jumlah_topik"),
                         ("topik_sintesis_b02.json", "jumlah_topik"),
-                        ("topik_sintesis_b01.json", "jumlah_topik")):
+                        ("topik_sintesis_b01.json", "jumlah_topik"),
+                        ("topik_sintesis_b04.json", "jumlah_topik")):
         jalur = os.path.join(HERE, nama)
         if not os.path.exists(jalur):
             A(f"- `{nama}`: TIDAK ADA")

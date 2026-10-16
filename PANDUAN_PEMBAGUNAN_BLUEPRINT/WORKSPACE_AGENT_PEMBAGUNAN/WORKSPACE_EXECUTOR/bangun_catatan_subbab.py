@@ -57,7 +57,7 @@ from copy import deepcopy
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.abspath(os.path.join(HERE, "..", "..", "TOLS_BAGUN_BLUEPRINT"))
 
-TARGET = [("calc_b1.json", 1), ("calc_b2.json", 2), ("calc_b3.json", 3)]
+TARGET = [("calc_b1.json", 1), ("calc_b2.json", 2), ("calc_b3.json", 3), ("calc_b4.json", 4)]
 
 CJK = re.compile(r"[\u3000-\u30ff\u4e00-\u9fff\uac00-\ud7af]")
 RUJUK_BAB = re.compile(r"Bab\s+\d+\s+buku\s+ini", re.IGNORECASE)
@@ -196,7 +196,7 @@ def main() -> int:
     from blueprint_tools.validate import check_spec
 
     print("=" * 74)
-    print("BANGUN CATATAN SUBBAB - BUKU 01, 02, DAN 03" + ("  [DRY-RUN]" if dry else ""))
+    print("BANGUN CATATAN SUBBAB - BUKU 01, 02, 03, DAN 04" + ("  [DRY-RUN]" if dry else ""))
     print("=" * 74)
 
     # ---- Tahap 1: susun seluruh paragraf, lalu uji mandiri dan uji keunikan.

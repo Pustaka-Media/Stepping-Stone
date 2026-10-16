@@ -149,7 +149,7 @@ def tulis_catatan_bab():
     A("sampel biasa per buku.")
     A("")
     total_isi = total_kosong = 0
-    for nomor in (1, 2, 3):
+    for nomor in (1, 2, 3, 4):
         spec, _ = muat_spec(nomor)
         daftar, hitung = populasi_catatan(spec, nomor)
         total_isi += hitung[0]

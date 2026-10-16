@@ -18,7 +18,7 @@ Jumlah berkas per-buku ditemukan: **36**
 | 01 | Fondasi dan Kalkulus Diferensial | Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik | 24 | 120 | 1200/1200 | 24/24 | 120/120 | calc_b1 | 0/0/125 | LENGKAP di spec |
 | 02 | Fondasi dan Kalkulus Diferensial | Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi | 22 | 110 | 1100/1100 | 22/22 | 110/110 | calc_b2 | 0/0/163 | LENGKAP di spec |
 | 03 | Fondasi dan Kalkulus Diferensial | Limit dan Kekontinuan | 17 | 85 | 850/850 | 17/17 | 85/85 | calc_b3 | 0/0/155 | LENGKAP di spec |
-| 04 | Fondasi dan Kalkulus Diferensial | Turunan dan Aturan Diferensiasi | 0 | 0 | 0/0 | 0/0 | 0/0 | - | 0/1/0 | KERANGKA KOSONG |
+| 04 | Fondasi dan Kalkulus Diferensial | Turunan dan Aturan Diferensiasi | 17 | 85 | 850/850 | 17/17 | 85/85 | calc_b4 | 0/0/73 | LENGKAP di spec |
 | 05 | Fondasi dan Kalkulus Diferensial | Aplikasi Turunan dalam Optimasi | 0 | 0 | 0/0 | 0/0 | 0/0 | - | 0/1/0 | KERANGKA KOSONG |
 | 06 | Fondasi dan Kalkulus Diferensial | Analisis Kualitatif Fungsi: Monotonisitas, Ekstrem, dan Asimtot | 0 | 0 | 0/0 | 0/0 | 0/0 | - | 0/1/0 | KERANGKA KOSONG |
 | 07 | Fondasi dan Kalkulus Diferensial | Diferensiasi Implisit dan Fungsi Invers | 0 | 0 | 0/0 | 0/0 | 0/0 | - | 0/1/0 | KERANGKA KOSONG |
@@ -59,16 +59,16 @@ dibangun di spec tetapi belum terrender ke berkas target.
 
 **Sudah dibangun, termasuk yang belum terrender ke target**
 
-- Bab: **63**; subbab: **315**
-- Field Brief terisi: **3150** dari 3150 yang tersedia pada struktur yang sudah ada
-- Catatan bab terisi: **63**; Catatan subbab terisi: **315**
+- Bab: **80**; subbab: **400**
+- Field Brief terisi: **4000** dari 4000 yang tersedia pada struktur yang sudah ada
+- Catatan bab terisi: **80**; Catatan subbab terisi: **400**
 
 **Benar-benar ada pada berkas target di folder Calculus**
 
-- Bab: **63**; subbab: **315**
-- Field Brief terisi: **3150** dari 3150
-- Catatan bab terisi: **63**; Catatan subbab terisi: **315**
-- Validasi 36 berkas target: **0 ERROR, 33 WARN, 443 INFO**
+- Bab: **80**; subbab: **400**
+- Field Brief terisi: **4000** dari 4000
+- Catatan bab terisi: **80**; Catatan subbab terisi: **400**
+- Validasi 36 berkas target: **0 ERROR, 32 WARN, 516 INFO**
 
 ## Di luar folder Calculus, untuk kelengkapan
 
