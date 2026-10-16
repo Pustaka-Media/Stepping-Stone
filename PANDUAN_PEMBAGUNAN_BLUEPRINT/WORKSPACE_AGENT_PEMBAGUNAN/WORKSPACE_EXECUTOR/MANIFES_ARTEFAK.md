@@ -6,7 +6,7 @@ Dihasilkan oleh `bangun_manifes.py`. **Jangan disunting tangan**; jalankan ulang
 
 - Folder: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBAGUNAN/WORKSPACE_EXECUTOR/`
 - Branch: `arena/b937de1c-panduan-kerja-arena-agent`
-- HEAD saat manifes dibuat: `2bc604139e858f263d12229438a44c54aafa9849`
+- HEAD saat manifes dibuat: `7a1e735c65febb41a36f9835e8df99fe418b8852`
 - Remote: `2bc604139e858f263d12229438a44c54aafa9849`
 - Pohon kerja saat manifes dibuat: ADA PERUBAHAN BELUM DI-COMMIT
 
@@ -41,7 +41,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `INDEKS_B03_PENETAPAN_ULANG_2.md` | 302 | 31577 | `65791e8400c78fd1a818ef0b8757f7612df4dd6f32606a34e575b7b3f8b3cf45` | ASLI |
 | `INSTRUKSI_AUDIT_6_LENSA_B01_B02_B03.md` | 439 | 29185 | `d0758fb7fe761881faa98703775f7a2913b87b6f94d237e658367335dc6fe94c` | ASLI |
 | `JUMLAH_BAB_36_BUKU.md` | 78 | 3518 | `4b07b866999d855887580e1cb824e6dce996dad628e0aaadfefaeb74396cece6` | ASLI |
-| `LEDGER_RUJUKAN_LINTAS_BUKU.md` | 610 | 100685 | `7e1699ad1c3eaf50a330808c1ee31195d90302c6104a2ab1d01d411d58eebde8` | ASLI |
+| `LEDGER_RUJUKAN_LINTAS_BUKU.md` | 612 | 100844 | `d79e469e65d8481aeb3521dc269ad0bbdee9337fc18f4d236186cfc66ebf3bc5` | ASLI |
 | `PERMINTAAN_INDEKS_BUKU_03.md` | 155 | 8158 | `5c0e4d4ab0d1fd948f6d6ec8db2bfb8d9aab7677492b273c4deb2036e6b5a22d` | ASLI |
 | `PETA_KATALOG_CALCULUS.md` | 135 | 11663 | `24f104daf4e0a93038124efdb530c3b159c80c68a51d540db001f4c680ac456e` | REKONSTRUKSI |
 | `PRATINJAU_RENDER_B03_BAB1_10.md` | 1022 | 127828 | `a02682224b3f8ab35368a5c09e598b4903066aa35df3e2080de8f8dbfa6eb512` | REKONSTRUKSI |
@@ -72,7 +72,7 @@ Auditor, sedangkan sebelumnya berada di luar repo dan tidak dapat diakses.
 | `bangun_catatan_bab.py` | 289 | 30417 | `1ca58070586b87913c59efe0a0d451a4233f589780897063595ed93101bfb6b5` | ASLI |
 | `bangun_catatan_subbab.py` | 351 | 13713 | `7479880e7bff58dfc9ba1d86e73ea30bd159c663e714df5614b99f35e0abcc49` | ASLI |
 | `bangun_daftar_tunggu.py` | 251 | 11389 | `0ea3a3fa96b0a462fa4dafe997b9686bd4fdce8b7fad90a5d286018c289f4677` | REKONSTRUKSI |
-| `bangun_ledger_rujukan.py` | 344 | 18143 | `049f9a0776dd87771aab3f6a80758625eae21357dbc08896e8095688c327e65d` | ASLI |
+| `bangun_ledger_rujukan.py` | 346 | 18439 | `0d927ca0d1ea22e517ba084dc12823d3478d29c2a24480f82ceb4dab952497ae` | ASLI |
 | `bangun_manifes.py` | 388 | 43077 | `35b810c5f3d87a900d4952fc6cc0476870b513cc96fb87ebbff24169e1c2fb43` | ASLI |
 | `bangun_pratinjau.py` | 167 | 8250 | `681aade51fb34e2576d38b079333e58f9f71b6223b520bd7a81c2e8bd6523e30` | ASLI |
 | `bangun_spec_b02.py` | 254 | 11879 | `0d9394a39980dda3481c2ced59e35d3a7f8168ceda45fcb96110baafc075bdf3` | ASLI |
@@ -600,7 +600,7 @@ wajib dibuang pada pembangunan berikutnya.
 
 - `klausa_hasil_b03.json`: jumlah = 263
 - `cakupan_rehitung_b03.json`: total_teruji = 53
-- `LEDGER_RUJUKAN_LINTAS_BUKU.md`: 610 baris
+- `LEDGER_RUJUKAN_LINTAS_BUKU.md`: 612 baris
 - `topik_sintesis_b03.json`: jumlah_topik = 17
 - `topik_sintesis_b02.json`: jumlah_topik = 20
 - `topik_sintesis_b01.json`: jumlah_topik = 24

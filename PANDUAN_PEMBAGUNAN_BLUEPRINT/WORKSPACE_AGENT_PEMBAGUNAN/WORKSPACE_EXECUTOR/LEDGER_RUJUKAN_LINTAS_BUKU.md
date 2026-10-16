@@ -4,8 +4,10 @@ Dibangun mesin oleh `bangun_ledger_rujukan.py` (amar A-13 laporan audit enam len
 ronde 12, kaidah K-2 dan K-5). Berkas ini TIDAK ditulis tangan: jalankan ulang
 `python3 bangun_ledger_rujukan.py` dari `WORKSPACE_EXECUTOR/` untuk membangkitkannya.
 
-- Cabang: `arena/b937de1c-panduan-kerja-arena-agent`; commit saat dibangun: `e82ea52`.
-- Korpus: `calc_b1.json` (sha256 `4f6b78ba20b71be6...`), `calc_b2.json` (`2458f92bcdb0551b...`), `calc_b3.json` (`1ed09a7d6c64b9f5...`).
+- Berkas ini byte-reproducible: commit git TIDAK dicetak di sini supaya `git diff
+  --exit-code` sesudah membangun ulang selalu bersih (amar A-15). Provenance-nya adalah
+  sha256 ketiga spec di atas; cabang dan HEAD dicatat `MANIFES_ARTEFAK.md`.
+- Korpus: `calc_b1.json` (sha256 `4f6b78ba20b71be6...`), `calc_b2.json` (`2458f92bcdb0551b...`), `calc_b3.json` (`90431127b0b4f017...`).
 - Regex: `Buku (\d+) Bab (\d+)(?: sampai Bab (\d+))?(?:, Subbab ([A-Z]))?` untuk rujukan
   bernomor bab; `Buku (\d+)(?!\s+Bab)(?!\d)` untuk rujukan telanjang;
   `berkas ([A-Za-z]+) Buku (\d+)` untuk rujukan katalog warisan.

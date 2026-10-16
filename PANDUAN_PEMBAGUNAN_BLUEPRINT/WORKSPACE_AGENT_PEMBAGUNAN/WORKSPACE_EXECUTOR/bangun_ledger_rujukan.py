@@ -177,7 +177,7 @@ def kepala_repo():
 def main():
     muat_judul()
     baris = kumpulkan()
-    commit, branch = kepala_repo()
+    commit, branch = kepala_repo()   # hanya untuk pesan di stdout, tidak masuk berkas
 
     n_berbab = [b for b in baris if b["jenis"] == "berbab"]
     n_tel = [b for b in baris if b["jenis"] == "telanjang"]
@@ -197,7 +197,9 @@ def main():
     A(f"ronde 12, kaidah K-2 dan K-5). Berkas ini TIDAK ditulis tangan: jalankan ulang")
     A(f"`python3 bangun_ledger_rujukan.py` dari `WORKSPACE_EXECUTOR/` untuk membangkitkannya.")
     A("")
-    A(f"- Cabang: `{branch}`; commit saat dibangun: `{commit}`.")
+    A(f"- Berkas ini byte-reproducible: commit git TIDAK dicetak di sini supaya `git diff")
+    A(f"  --exit-code` sesudah membangun ulang selalu bersih (amar A-15). Provenance-nya adalah")
+    A(f"  sha256 ketiga spec di atas; cabang dan HEAD dicatat `MANIFES_ARTEFAK.md`.")
     A(f"- Korpus: `calc_b1.json` (sha256 `{sha(os.path.join(HERE,'calc_b1.json'))[:16]}...`), "
       f"`calc_b2.json` (`{sha(os.path.join(HERE,'calc_b2.json'))[:16]}...`), "
       f"`calc_b3.json` (`{sha(os.path.join(HERE,'calc_b3.json'))[:16]}...`).")
@@ -328,7 +330,7 @@ def main():
     open(KELUAR, "w", encoding="utf-8").write(teks)
 
     print("=" * 74)
-    print("LEDGER RUJUKAN LINTAS BUKU (amar A-13)")
+    print(f"LEDGER RUJUKAN LINTAS BUKU (amar A-13) - cabang {branch}, HEAD {commit}")
     print("=" * 74)
     print(f"kejadian rujukan   : {len(baris)} (bernomor bab {len(n_berbab)}, telanjang {len(n_tel)}, warisan {len(n_berkas)})")
     print(f"per buku asal      : " + ", ".join(f"{k}={v}" for k, v in sorted(per_asal.items())))
