@@ -26,7 +26,7 @@
 <details>
 <summary><strong>Bab 4: Volume dengan Penampang Melintang dan Pemilihan Metode</strong></summary>
 
-**Catatan:** Bab ini menilai penampang umum lalu memutuskan cakram, selimut, atau penampang sebagai alat yang paling pas.
+**Catatan:** Bab ini menilai penampang umum lalu memutuskan cakram, selimut, atau penampang sebagai alat yang paling pas. Batas: penampang umum non-putar beserta derivasi integralnya; perbandingan tiga metode pada geometri sama menjadi milik Bab 11.
 
 </details>
 
@@ -59,9 +59,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 9: Aplikasi Volume dalam Konteks Nyata: Tanki dan Galian</strong></summary>
+<summary><strong>Bab 9: Aplikasi Volume dalam Konteks Nyata: Tangki dan Galian</strong></summary>
 
-**Catatan:** Bab ini menghitung volume tanki, pipa, dan galian dari penampang yang diberikan.
+**Catatan:** Bab ini menghitung volume tangki, pipa, dan galian dari penampang yang diberikan.
 
 </details>
 
@@ -75,14 +75,14 @@
 <details>
 <summary><strong>Bab 11: Peta Keputusan: Cakram, Selimut, atau Penampang Melintang</strong></summary>
 
-**Catatan:** Bab ini menyusun kriteria pemilihan metode volume berdasarkan bentuk soal dan kemudahan penulisan penampang.
+**Catatan:** Bab ini menyusun kriteria pemilihan metode volume berdasarkan bentuk soal dan kemudahan penulisan penampang. Batas: hanya perbandingan efisiensi tiga metode pada geometri yang sama, tanpa derivasi ulang penampang.
 
 </details>
 
 <details>
-<summary><strong>Bab 12: Verifikasi Hasil: Pengecekan Dimensi dan Kesesuaian Satuan</strong></summary>
+<summary><strong>Bab 12: Verifikasi Hasil: Uji Dimensi, Uji Skala, dan Kesesuaian Satuan</strong></summary>
 
-**Catatan:** Bab ini melatih memeriksa hasil luas, volume, dan panjang dari segi dimensi dan akal sehat.
+**Catatan:** Bab ini melatih memeriksa hasil luas, volume, dan panjang dari segi dimensi dan akal sehat. Bab ini memeriksa konsistensi satuan tiap hasil agar kesalahan bentuk rumus tertangkap lebih awal.
 
 </details>
 
@@ -108,29 +108,23 @@
 </details>
 
 <details>
-<summary><strong>Bab 16: Analisis Dimensi pada Besaran Geometri</strong></summary>
-
-**Catatan:** Bab ini memeriksa konsistensi satuan tiap hasil agar kesalahan bentuk rumus tertangkap lebih awal.
-
-</details>
-
-<details>
-<summary><strong>Bab 17: Tinjauan Terpadu Luas, Volume, dan Panjang Kurva</strong></summary>
+<summary><strong>Bab 16: Tinjauan Terpadu Luas, Volume, dan Panjang Kurva</strong></summary>
 
 **Catatan:** Bab ini merangkum ketiga rumus utama beserta kondisi penggunaan masing-masing.
 
 </details>
 
 <details>
-<summary><strong>Bab 18: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 17: Latihan Aplikasi Lintas Topik: Memilih Cakram, Selimut, atau Penampang</strong></summary>
 
-**Catatan:** Bab ini menggabungkan beberapa teknik dalam satu kumpulan soal yang menuntut pemilihan alat secara bergantian.
+**Catatan:** Bab ini menggabungkan beberapa teknik dalam satu kumpulan soal yang menuntut pemilihan alat secara bergantian. Paket tugas: satu padatan dengan dua pilihan — cakram atau selimut — beserta hasil yang diserahkan berupa langkah, hasil, dan pemeriksaan dimensi.
 
 </details>
 
 <details>
-<summary><strong>Bab 19: Studi Kasus: Proyek Perancangan Benda Putar Sederhana</strong></summary>
+<summary><strong>Bab 18: Studi Kasus: Proyek Perancangan Benda Putar Sederhana</strong></summary>
 
 **Catatan:** Bab ini mengantar perancangan dimensi benda putar agar memenuhi volume dan luas permukaan yang ditentukan.
 
 </details>
+

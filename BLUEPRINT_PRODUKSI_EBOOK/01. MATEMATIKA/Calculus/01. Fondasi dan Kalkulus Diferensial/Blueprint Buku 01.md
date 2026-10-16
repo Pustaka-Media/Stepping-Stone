@@ -5,9 +5,9 @@
 <details>
 <summary><strong>Bab 1: Sistem bilangan real dan garis bilangan</strong></summary>
 
-**Batas bab:** Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 40 Bab 1 dan Buku 29 Bab 10.
+**Batas bab:** Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 40 Bab 1 dan Buku 29 Bab 3.
 
-**Catatan:** Bab ini menata ulang pengertian bilangan yang sudah dipakai pembaca sejak sekolah dengan menegaskan hierarki ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, lalu menempatkan garis bilangan sebagai alat baca nilai, urutan, dan jarak antar titik. Sesudahnya pembaca mampu mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis dalam notasi interval, dan membaca jarak langsung dari gambarnya. ℝ diterima secara intuitif sebagai garis tanpa celah, sedangkan aksioma lapangan dan pembuktian kelengkapan sengaja tidak dikerjakan di sini.
+**Catatan:** Bab ini menata ulang pengertian bilangan yang sudah dipakai pembaca sejak sekolah dengan menegaskan hierarki ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ dan menempatkan garis bilangan sebagai alat baca nilai, urutan, dan jarak antar titik, sehingga pembaca mampu mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis dalam notasi interval, dan membaca jarak langsung dari gambarnya, dengan ℝ diterima secara intuitif sebagai garis tanpa celah sedangkan aksioma lapangan, pembuktian kelengkapan, dan pembuktian kerapatan ℚ pada ℝ tidak dikerjakan di sini karena menjadi milik Buku 40 Bab 1 sampai Bab 2.
 
 <details>
 <summary><strong>A. Hierarki himpunan bilangan dan keanggotaannya</strong></summary>
@@ -43,7 +43,7 @@
 - **Asumsi dan batas:** Garis dianggap membentang tak terbatas ke dua arah dan setiap titiknya berkoordinat real; klaim ℝ tanpa celah diterima secara intuitif dan bukan dibuktikan secara formal di buku ini.
 - **Contoh penerapan:** Antara 1/2 dan 3/5 terdapat m = (1/2 + 3/5)/2 = 11/20 = 0,55, lalu antara 11/20 dan 3/5 ada 23/40 = 0,575, sehingga penyisipan rasional baru tidak pernah berhenti.
 - **Kesalahan umum:** Menyimpulkan kerapatan ℚ berarti ℚ menutupi seluruh garis, padahal titik √2 tidak pernah dicapai rasional mana pun berapa pun rapatnya penyisipan.
-- **Keterkaitan:** Bab 3 buku ini memakai garis bilangan yang terpartisi oleh pembuat nol, sedangkan landasan barisan dan kelengkapan real dibahas di Buku 29 Bab 10.
+- **Keterkaitan:** Bab 3 buku ini memakai garis bilangan yang terpartisi oleh pembuat nol, sedangkan landasan barisan dan kelengkapan real dibahas di Buku 29 Bab 3.
 
 </details>
 
@@ -111,7 +111,7 @@
 
 **Batas bab:** Hanya pertidaksamaan linear dan nilai mutlak linear; pertidaksamaan kuadrat dan rasional milik Bab 3, limit ε-δ tidak disentuh.
 
-**Catatan:** Pertidaksamaan diperlakukan sebagai penalaran tentang urutan dan bukan sebagai hafalan aturan, dengan dua pusat perhatian: kewajiban membalik tanda saat kedua ruas dikali konstanta negatif, serta tafsiran |x − a| sebagai jarak antara dua titik. Pembaca dilatih menyelesaikan pertidaksamaan linear satu variabel, menerjemahkan |ax + b| < c maupun |ax + b| > c menjadi interval, lalu memeriksa hasilnya dengan nilai uji. Pertidaksamaan kuadrat dan rasional yang menuntut analisis tanda tidak disentuh, begitu pula definisi limit ε-δ.
+**Catatan:** Pertidaksamaan diperlakukan sebagai penalaran tentang urutan dan bukan sebagai hafalan aturan, dengan dua pusat perhatian: kewajiban membalik tanda saat kedua ruas dikali konstanta negatif, serta tafsiran |x − a| sebagai jarak antara dua titik, dan pembaca dilatih menyelesaikan pertidaksamaan linear satu variabel, menerjemahkan |ax + b| < c maupun |ax + b| > c menjadi interval, lalu memeriksa hasilnya dengan nilai uji, dan pertidaksamaan kuadrat dan rasional yang menuntut analisis tanda tidak disentuh, begitu pula definisi limit ε-δ.
 
 <details>
 <summary><strong>A. Sifat urutan dan aturan pembalikan tanda</strong></summary>
@@ -215,7 +215,7 @@
 
 **Batas bab:** Tanpa asimtot; pembuat nol penyebut hanya menandai interval yang dikecualikan. lubang fungsi rasional milik Bab 21; asimtot formal milik Buku 06 Bab 6 sampai Bab 8.
 
-**Catatan:** Titik berat bab ini adalah pembuat nol pembilang dan penyebut sebagai titik partisi yang membelah garis bilangan, lalu tabel tanda sebagai cara menetapkan himpunan penyelesaian secara sistematis. Pembaca mampu menyelesaikan pertidaksamaan kuadrat dan rasional lewat titik partisi, interval uji, dan pemilihan tanda, serta menuliskan hasilnya dalam notasi interval. Asimtot tidak dibahas, dan pembuat nol penyebut hanya menandai batas interval yang dikecualikan dari solusi.
+**Catatan:** Titik berat bab ini adalah pembuat nol pembilang dan penyebut sebagai titik partisi yang membelah garis bilangan, lalu tabel tanda sebagai cara menetapkan himpunan penyelesaian secara sistematis, dan pembaca mampu menyelesaikan pertidaksamaan kuadrat dan rasional lewat titik partisi, interval uji, dan pemilihan tanda, serta menuliskan hasilnya dalam notasi interval, dan asimtot tidak dibahas, dan pembuat nol penyebut hanya menandai batas interval yang dikecualikan dari solusi.
 
 <details>
 <summary><strong>A. Pembuat nol dan titik partisi garis bilangan</strong></summary>
@@ -319,7 +319,7 @@
 
 **Batas bab:** Tanpa bilangan kompleks dan tanpa limit berbentuk akar; rasionalisasi dibatasi pada bentuk prasyarat, sedangkan bentuk tak tentu 0/0 milik Buku 03 Bab 5.
 
-**Catatan:** Hukum pangkat diperluas dari eksponen bulat ke eksponen rasional, bentuk akar disederhanakan dengan syarat basis nonnegatif, dan perkalian sekawan dipakai untuk merasionalkan penyebut maupun pembilang. Pembaca dapat berpindah antara bentuk akar dan pangkat rasional, menyederhanakan ekspresi radikal, serta merasionalkan dengan sekawan kuadrat atau sekawan akar pangkat tiga. Bilangan kompleks dan limit berbentuk akar tidak masuk, dan bentuk tak tentu 0/0 tidak dikerjakan di sini.
+**Catatan:** Hukum pangkat diperluas dari eksponen bulat ke eksponen rasional, bentuk akar disederhanakan dengan syarat basis nonnegatif, dan perkalian sekawan dipakai untuk merasionalkan penyebut maupun pembilang, dan pembaca dapat berpindah antara bentuk akar dan pangkat rasional, menyederhanakan ekspresi radikal, serta merasionalkan dengan sekawan kuadrat atau sekawan akar pangkat tiga, dan bilangan kompleks dan limit berbentuk akar tidak masuk, dan bentuk tak tentu 0/0 tidak dikerjakan di sini.
 
 <details>
 <summary><strong>A. Hukum eksponen bulat dan perluasannya ke eksponen rasional</strong></summary>
@@ -423,7 +423,7 @@
 
 **Batas bab:** Tanpa faktorisasi atas bilangan kompleks yang milik Bab 6 dan tanpa turunan polinomial; aturan tanda Descartes dipakai sebagai alat hitung, bukan dibuktikan.
 
-**Catatan:** Struktur polinomial dikenalkan lewat suku, koefisien, dan derajat, lalu dilengkapi algoritma pembagian bersusun dan sintetik Horner serta teorema sisa dan teorema faktor sebagai alat uji akar. Pembaca dapat membagi polinomial dengan dua cara, menyimpulkan sisa cukup dari evaluasi P(c), dan mendaftar akar rasional kandidat sebelum memfaktorkan. Faktorisasi atas bilangan kompleks dan turunan polinomial tidak dikerjakan, sedangkan aturan tanda Descartes dipakai sebagai alat hitung dan bukan sebagai sesuatu yang dibuktikan.
+**Catatan:** Struktur polinomial dikenalkan lewat suku, koefisien, dan derajat, lalu dilengkapi algoritma pembagian bersusun dan sintetik Horner serta teorema sisa dan teorema faktor sebagai alat uji akar, dan pembaca dapat membagi polinomial dengan dua cara, menyimpulkan sisa cukup dari evaluasi P(c), dan mendaftar akar rasional kandidat sebelum memfaktorkan, dan faktorisasi atas bilangan kompleks dan turunan polinomial tidak dikerjakan, sedangkan aturan tanda Descartes dipakai sebagai alat hitung dan bukan sebagai sesuatu yang dibuktikan.
 
 <details>
 <summary><strong>A. Suku, koefisien, derajat, dan bentuk umum polinomial</strong></summary>
@@ -516,7 +516,7 @@
 - **Asumsi dan batas:** Koefisien nol dilewati ketika menghitung perubahan tanda; aturan hanya memberi batas atas sehingga pengujian kandidat tetap diperlukan untuk memastikan jumlahnya.
 - **Contoh penerapan:** Pada P(x) = x³ − 4x² + x + 6 ada dua perubahan tanda sehingga akar positifnya 2 atau 0, sedangkan P(−x) = −x³ − 4x² − x + 6 memiliki satu perubahan sehingga tepat ada satu akar negatif.
 - **Kesalahan umum:** Menghitung koefisien nol sebagai perubahan tanda; menyimpulkan banyaknya akar pasti sama dengan v₊; lupa menyusun suku menurut pangkat menurun sebelum menghitung perubahan.
-- **Keterkaitan:** Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 40 Bab 5.
+- **Keterkaitan:** Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 40 Bab 7.
 
 </details>
 
@@ -527,7 +527,7 @@
 
 **Batas bab:** Tanpa penguraian pecahan parsial lengkap yang milik Bab 7 dan tanpa pembuktian teorema dasar aljabar; teorema itu hanya dinyatakan lalu dipakai.
 
-**Catatan:** Faktorisasi didorong sampai tuntas atas bilangan real dengan pola tingkat tinggi seperti pengelompokan serta selisih dan jumlah pangkat, lalu dijelaskan mengapa pasangan akar kompleks konjugat selalu membentuk faktor kuadrat real. Pembaca mampu mengenali faktor kuadrat tak tereduksi dan menyusun polinomial berkoefisien real dari daftar akar yang diberikan. Penguraian pecahan parsial lengkap tidak dikerjakan, dan teorema dasar aljabar hanya dinyatakan sebagai penjamin jumlah akar.
+**Catatan:** Faktorisasi didorong sampai tuntas atas bilangan real dengan pola tingkat tinggi seperti pengelompokan serta selisih dan jumlah pangkat, lalu dijelaskan mengapa pasangan akar kompleks konjugat selalu membentuk faktor kuadrat real, dan pembaca mampu mengenali faktor kuadrat tak tereduksi dan menyusun polinomial berkoefisien real dari daftar akar yang diberikan, dan penguraian pecahan parsial lengkap tidak dikerjakan, dan teorema dasar aljabar hanya dinyatakan sebagai penjamin jumlah akar.
 
 <details>
 <summary><strong>A. Faktorisasi dengan pengelompokan dan pemisahan kuadrat</strong></summary>
@@ -631,7 +631,7 @@
 
 **Batas bab:** Tanpa grafik fungsi rasional yang milik Bab 21 dan tanpa limit; penguraian pecahan parsial untuk keperluan integrasi tidak dikerjakan di buku ini.
 
-**Catatan:** Pecahan aljabar dikerjakan sebagai operasi yang selalu bersyarat, mulai dari penentuan KPK penyebut, pembatalan faktor sekutu, sampai penataan pecahan bersusun menjadi satu pecahan tunggal. Pembaca dapat menyederhanakan ekspresi rasional, menjumlahkan dan mengalikan pecahan berpenyebut berbeda, serta menuliskan syarat domain pada setiap langkah. Grafik fungsi rasional, limit, dan penguraian pecahan parsial untuk keperluan integrasi tidak disentuh.
+**Catatan:** Pecahan aljabar dikerjakan sebagai operasi yang selalu bersyarat, mulai dari penentuan KPK penyebut, pembatalan faktor sekutu, sampai penataan pecahan bersusun menjadi satu pecahan tunggal, dan pembaca dapat menyederhanakan ekspresi rasional, menjumlahkan dan mengalikan pecahan berpenyebut berbeda, serta menuliskan syarat domain pada setiap langkah, dan grafik fungsi rasional, limit, dan penguraian pecahan parsial untuk keperluan integrasi tidak disentuh.
 
 <details>
 <summary><strong>A. Penyebut bernilai nol dan penentuan domain keabsahan</strong></summary>
@@ -735,7 +735,7 @@
 
 **Batas bab:** Tanpa kurva; kemiringan garis ditempatkan sebagai pendahulu turunan, bukan sebagai turunannya. Irisan kerucut dikerjakan pada Bab 9 dan Bab 10.
 
-**Catatan:** Alat koordinat bidang disusun di sini, yaitu jarak dan titik tengah, kemiringan sebagai rasio perubahan, serta tiga bentuk persamaan garis beserta konversinya. Pembaca mampu menghitung jarak dua titik, menentukan kemiringan dari dua titik atau dari persamaan, menuliskan persamaan garis dalam tiga bentuk, dan menguji kesejajaran maupun ketegaklurusan. Kurva tidak dibahas, dan kemiringan garis ditempatkan sebagai pendahulu konsep turunan, bukan sebagai turunannya.
+**Catatan:** Alat koordinat bidang disusun di sini, yaitu jarak dan titik tengah, kemiringan sebagai rasio perubahan, serta tiga bentuk persamaan garis beserta konversinya, dan pembaca mampu menghitung jarak dua titik, menentukan kemiringan dari dua titik atau dari persamaan, menuliskan persamaan garis dalam tiga bentuk, dan menguji kesejajaran maupun ketegaklurusan, dan kurva tidak dibahas, dan kemiringan garis ditempatkan sebagai pendahulu konsep turunan, bukan sebagai turunannya.
 
 <details>
 <summary><strong>A. Jarak Euclidean dan titik tengah ruas garis</strong></summary>
@@ -839,7 +839,7 @@
 
 **Batas bab:** Tanpa eksentrisitas umum dan tanpa rotasi sumbu untuk mereduksi suku xy; penurunan sifat fokus-direktriks dirujuk ke berkas Geometri Buku 07.
 
-**Catatan:** Dua kurva kuadrat paling dasar diturunkan unsur-unsurnya, yaitu lingkaran dan parabola, dengan melengkapkan kuadrat sebagai jembatan dari bentuk umum ke bentuk standar dan diskriminan nol sebagai syarat singgung. Pembaca dapat menentukan pusat dan jari-jari lingkaran, mengubah persamaan parabola ke bentuk standar, lalu menetapkan titik puncak, arah bukaan, parameter p, dan fokusnya. Eksentrisitas umum dan rotasi sumbu untuk mereduksi suku xy tidak dikerjakan.
+**Catatan:** Dua kurva kuadrat paling dasar diturunkan unsur-unsurnya, yaitu lingkaran dan parabola, dengan melengkapkan kuadrat sebagai jembatan dari bentuk umum ke bentuk standar dan diskriminan nol sebagai syarat singgung, dan pembaca dapat menentukan pusat dan jari-jari lingkaran, mengubah persamaan parabola ke bentuk standar, lalu menetapkan titik puncak, arah bukaan, parameter p, dan fokusnya, dan eksentrisitas umum dan rotasi sumbu untuk mereduksi suku xy tidak dikerjakan.
 
 <details>
 <summary><strong>A. Lingkaran bentuk standar dengan pusat dan jari-jari</strong></summary>
@@ -943,7 +943,7 @@
 
 **Batas bab:** Tanpa penurunan sifat fokus-direktriks yang milik berkas Geometri Buku 07; garis bantu di sini hanya pasangan y = ±(b/a)x, bukan asimtot formal lewat limit.
 
-**Catatan:** Elips dan hiperbola dibaca dari parameter aljabarnya, yaitu pusat, sumbu utama, fokus, eksentrisitas, dan selisih jarak fokus. Pembaca mampu menentukan unsur-unsur itu dari persamaan bentuk standar, baik yang berpusat di titik asal maupun di (h, k), serta memperoleh garis bantu hiperbola secara aljabar. Sifat fokus-direktriks sebagai tempat kedudukan titik tidak diturunkan, dan garis bantu di sini hanyalah pasangan garis y = ±(b/a)x hasil manipulasi aljabar, bukan asimtot formal.
+**Catatan:** Elips dan hiperbola dibaca dari parameter aljabarnya, yaitu pusat, sumbu utama, fokus, eksentrisitas, dan selisih jarak fokus, dan pembaca mampu menentukan unsur-unsur itu dari persamaan bentuk standar, baik yang berpusat di titik asal maupun di (h, k), serta memperoleh garis bantu hiperbola secara aljabar, dan sifat fokus-direktriks sebagai tempat kedudukan titik tidak diturunkan, dan garis bantu di sini hanyalah pasangan garis y = ±(b/a)x hasil manipulasi aljabar, bukan asimtot formal.
 
 <details>
 <summary><strong>A. Elips berpusat di titik asal dan di (h, k)</strong></summary>
@@ -1047,7 +1047,7 @@
 
 **Batas bab:** Tidak mengajarkan uji garis vertikal karena kriteria itu milik Bab 12; kekontinuan dan limit menjadi wewenang Buku 03 Bab 1 sampai Bab 10.
 
-**Catatan:** Fungsi didefinisikan sebagai relasi pemetaan tunggal satu peubah real, lalu notasi evaluasi diterapkan pada masukan numerik dan aljabar, dan domain alami serta range fungsi elementer ditentukan dari bentuk rumusnya. Pembaca dapat memutuskan apakah sebuah aturan merupakan fungsi, mengevaluasi f(a) dengan benar, menemukan domain dari penyebut dan akar, serta memperoleh range lewat pemetaan balik. Uji garis vertikal tidak diajarkan di sini, begitu pula kekontinuan dan limit.
+**Catatan:** Fungsi didefinisikan sebagai relasi pemetaan tunggal satu peubah real, lalu notasi evaluasi diterapkan pada masukan numerik dan aljabar, dan domain alami serta range fungsi elementer ditentukan dari bentuk rumusnya, dan pembaca dapat memutuskan apakah sebuah aturan merupakan fungsi, mengevaluasi f(a) dengan benar, menemukan domain dari penyebut dan akar, serta memperoleh range lewat pemetaan balik, dan uji garis vertikal tidak diajarkan di sini, begitu pula kekontinuan dan limit.
 
 <details>
 <summary><strong>A. Definisi pemetaan dan syarat ketunggalan nilai</strong></summary>
@@ -1102,7 +1102,7 @@
 - **Asumsi dan batas:** Bila soal menetapkan domain yang lebih kecil, domain soal yang dipakai; domain alami hanya berlaku ketika soal tidak memberi batasan tambahan.
 - **Contoh penerapan:** Fungsi f(x) = √(x − 1)/(x − 3) mensyaratkan x − 1 ≥ 0 sekaligus x ≠ 3 sehingga domainnya [1, 3) ∪ (3, ∞).
 - **Kesalahan umum:** Melupakan syarat penyebut ketika syarat akar sudah ditangani; menulis domain √(x − 1) sebagai x > 1 sehingga titik ujungnya hilang; menggabungkan syarat dengan gabungan alih-alih irisan.
-- **Keterkaitan:** Bab 7 buku ini melatih penyelesaian syarat penyebut tidak nol, dan domain fungsi logaritma ditetapkan pada Bab 17 buku ini serta dipakai pada kekontinuan di Buku 03 Bab 3.
+- **Keterkaitan:** Bab 7 buku ini melatih penyelesaian syarat penyebut tidak nol, dan domain fungsi logaritma ditetapkan pada Bab 17 buku ini serta dipakai pada kekontinuan di Buku 03 Bab 13.
 
 </details>
 
@@ -1151,7 +1151,7 @@
 
 **Batas bab:** Tanpa invers fungsional yang milik Bab 19 dan tanpa diferensiasi implisit di Buku 07 Bab 1; lingkaran dipakai sebagai contoh pemisahan cabang, bukan irisan kerucut.
 
-**Catatan:** Relasi dipisahkan dari fungsi dengan uji garis vertikal sebagai kriteria geometris ketunggalan nilai beserta alasan aljabar yang membuatnya sah, lalu sebuah kurva dipecah menjadi cabang-cabang bernilai tunggal dengan syarat keabsahan pemisahan yang ditegaskan lebih dulu. Pembaca mampu menguji kefungsiman sebuah kurva, menjelaskan kriteria itu, dan memisahkan lingkaran menjadi dua cabang fungsi. Invers fungsional dan diferensiasi implisit tidak dikerjakan di sini.
+**Catatan:** Relasi dipisahkan dari fungsi dengan uji garis vertikal sebagai kriteria geometris ketunggalan nilai beserta alasan aljabar yang membuatnya sah, lalu sebuah kurva dipecah menjadi cabang-cabang bernilai tunggal dengan syarat keabsahan pemisahan yang ditegaskan lebih dulu, dan pembaca mampu menguji kefungsiman sebuah kurva, menjelaskan kriteria itu, dan memisahkan lingkaran menjadi dua cabang fungsi, dan invers fungsional dan diferensiasi implisit tidak dikerjakan di sini.
 
 <details>
 <summary><strong>A. Contoh relasi bukan fungsi dan alasan gagalnya pemetaan tunggal</strong></summary>
@@ -1255,7 +1255,7 @@
 
 **Batas bab:** Tanpa turunan fungsi komposisi yang milik Buku 04 Bab 3 dan tanpa efek grafik akibat komposisi di Buku 02; domain komposisi ditentukan secara aljabar.
 
-**Catatan:** Aritmetika pemetaan dikerjakan lebih dulu, yaitu jumlah, selisih, hasil kali, dan hasil bagi fungsi beserta domain irisannya, lalu komposisi f ∘ g disusun dan diuraikan kembali menjadi fungsi dalam dan fungsi luar. Pembaca dapat mengoperasikan dua fungsi, membedakan urutan komposisi, dan menentukan domain komposisi secara aljabar. Turunan fungsi komposisi dan efek grafik akibat komposisi tidak dibahas.
+**Catatan:** Aritmetika pemetaan dikerjakan lebih dulu, yaitu jumlah, selisih, hasil kali, dan hasil bagi fungsi beserta domain irisannya, lalu komposisi f ∘ g disusun dan diuraikan kembali menjadi fungsi dalam dan fungsi luar, dan pembaca dapat mengoperasikan dua fungsi, membedakan urutan komposisi, dan menentukan domain komposisi secara aljabar, dan turunan fungsi komposisi dan efek grafik akibat komposisi tidak dibahas.
 
 <details>
 <summary><strong>A. Jumlah, selisih, hasil kali, dan hasil bagi beserta domain irisannya</strong></summary>
@@ -1359,7 +1359,7 @@
 
 **Batas bab:** Tanpa integral dan tanpa pembuktian kemonotonan melalui turunan; simetri dipakai sebagai alat baca grafik, bukan pengganti analisis kualitatif di Buku 06.
 
-**Catatan:** Sifat genap, ganjil, dan periodik diuji secara aljabar dengan membandingkan f(−x) terhadap f(x) dan −f(x), lalu konsekuensinya terhadap bentuk grafik dan efisiensi perhitungan nilai diturunkan. Pembaca mampu menentukan periode fundamental fungsi trigonometri dasar dan menyimpulkan bentuk kurva dari simetri yang terbukti. Integral dan pembuktian kemonotonan melalui turunan tidak dikerjakan, karena simetri di sini dipakai sebagai alat baca grafik dan bukan sebagai pengganti analisis kualitatif.
+**Catatan:** Sifat genap, ganjil, dan periodik diuji secara aljabar dengan membandingkan f(−x) terhadap f(x) dan −f(x), lalu konsekuensinya terhadap bentuk grafik dan efisiensi perhitungan nilai diturunkan, dan pembaca mampu menentukan periode fundamental fungsi trigonometri dasar dan menyimpulkan bentuk kurva dari simetri yang terbukti, dan integral dan pembuktian kemonotonan melalui turunan tidak dikerjakan, karena simetri di sini dipakai sebagai alat baca grafik dan bukan sebagai pengganti analisis kualitatif.
 
 <details>
 <summary><strong>A. Uji aljabar fungsi genap dan fungsi ganjil</strong></summary>
@@ -1463,7 +1463,7 @@
 
 **Batas bab:** Tanpa aturan sinus dan kosinus serta penyelesaian segitiga sembarang yang milik berkas Trigonometri Buku 13; identitas kerja dibahas pada Bab 16.
 
-**Catatan:** Radian ditetapkan sebagai bahasa baku kalkulus, lingkaran satuan dijadikan sumber definisi koordinat x = cos θ dan y = sin θ, dan nilai eksak sudut istimewa dievaluasi di keempat kuadran. Pembaca dapat mengonversi derajat ke radian dan sebaliknya, mengevaluasi keenam fungsi trigonometri pada sudut istimewa, serta menghitung panjang busur dan luas juring. Aturan sinus dan kosinus serta penyelesaian segitiga sembarang tidak masuk ke bab ini.
+**Catatan:** Radian ditetapkan sebagai bahasa baku kalkulus, lingkaran satuan dijadikan sumber definisi koordinat x = cos θ dan y = sin θ, dan nilai eksak sudut istimewa dievaluasi di keempat kuadran, dan pembaca dapat mengonversi derajat ke radian dan sebaliknya, mengevaluasi keenam fungsi trigonometri pada sudut istimewa, serta menghitung panjang busur dan luas juring, dan aturan sinus dan kosinus serta penyelesaian segitiga sembarang tidak masuk ke bab ini.
 
 <details>
 <summary><strong>A. Radian, hubungan 2π = 360°, dan konversi dua arah</strong></summary>
@@ -1549,7 +1549,7 @@
 **Brief:**
 - **Tujuan:** Pembaca dapat menjelaskan mengapa seluruh rumus turunan trigonometri mengandaikan radian serta menunjukkan faktor koreksi yang muncul bila derajat dipakai.
 - **Cakupan:** Asal faktor π/180 pada hasil bagi sin h/h bila h dalam derajat; akibatnya pada rumus turunan sin dan cos; kebiasaan mengubah satuan sebelum menurunkan; contoh galat numerik.
-- **Kedalaman:** Penjelasan intuitif lewat perbandingan nilai sin h/h pada h kecil dalam dua satuan, tanpa pembuktian limit formal yang menjadi wewenang Buku 03 Bab 4.
+- **Kedalaman:** Penjelasan intuitif lewat perbandingan nilai sin h/h pada h kecil dalam dua satuan, tanpa pembuktian limit formal yang menjadi wewenang Buku 03 Bab 6–7.
 - **Istilah dan definisi:** Satuan sudut baku kalkulus adalah radian karena hanya pada satuan itu hasil bagi sin h/h mendekati satu. Faktor koreksi derajat adalah π/180 yang muncul dari konversi satuan.
 - **Notasi:** sin h/h menuju 1 untuk h dalam radian ketika h mengecil; untuk h dalam derajat hasil bagi itu menuju π/180; turunan sin x dalam derajat menjadi (π/180) cos x.
 - **Persamaan atau metode:** Ubah seluruh sudut ke radian sebelum menurunkan; bila soal memaksa derajat, kalikan hasil turunan dengan π/180 dan nyatakan faktor koreksi itu secara eksplisit.
@@ -1567,7 +1567,7 @@
 
 **Batas bab:** Tanpa pembuktian menyeluruh identitas di luar yang dipakai kerja kalkulus; hanya identitas yang muncul pada kerja kalkulus yang diturunkan di sini.
 
-**Catatan:** Kumpulan identitas trigonometri yang benar-benar dipakai pada kerja kalkulus diturunkan dan dilatihkan, yaitu tiga bentuk identitas Pythagoras, identitas sudut rangkap, bentuk penurunan pangkat, serta jumlah dan selisih sudut sebagai alat ubah bentuk. Pembaca mampu mengubah sebuah ekspresi trigonometri menjadi bentuk yang perhitungannya lebih sederhana. Pembuktian menyeluruh atas seluruh identitas tidak dikerjakan, karena yang diambil hanyalah yang muncul pada diferensiasi dan integrasi.
+**Catatan:** Kumpulan identitas trigonometri yang benar-benar dipakai pada kerja kalkulus diturunkan dan dilatihkan, yaitu tiga bentuk identitas Pythagoras, identitas sudut rangkap, bentuk penurunan pangkat, serta jumlah dan selisih sudut sebagai alat ubah bentuk, dan pembaca mampu mengubah sebuah ekspresi trigonometri menjadi bentuk yang perhitungannya lebih sederhana, dan pembuktian menyeluruh atas seluruh identitas tidak dikerjakan, karena yang diambil hanyalah yang muncul pada diferensiasi dan integrasi.
 
 <details>
 <summary><strong>A. Identitas Pythagoras dan tiga bentuk turunannya</strong></summary>
@@ -1671,7 +1671,7 @@
 
 **Batas bab:** Tanpa turunan aˣ maupun ln x yang milik Buku 04 Bab 6 dan tanpa model logistik di Buku 35 Bab 4; limit yang mendefinisikan e diperkenalkan lewat nilai numerik.
 
-**Catatan:** Pertumbuhan eksponensial berbasis aˣ dibahas lebih dulu dengan syarat a > 0 dan a ≠ 1, lalu bilangan e dikenalkan dari gagasan pertumbuhan berkesinambungan, dan ln x ditempatkan sebagai inversnya. Pembaca dapat mengevaluasi dan menyederhanakan bentuk eksponensial-logaritmik, mengubah basis logaritma, serta menentukan domain dan range kedua fungsi. Turunan aˣ maupun ln x dan model logistik tidak dikerjakan, sedangkan limit yang mendefinisikan e diperkenalkan secara intuitif lewat nilai numerik.
+**Catatan:** Pertumbuhan eksponensial berbasis aˣ dibahas lebih dulu dengan syarat a > 0 dan a ≠ 1, lalu bilangan e dikenalkan dari gagasan pertumbuhan berkesinambungan, dan ln x ditempatkan sebagai inversnya, dan pembaca dapat mengevaluasi dan menyederhanakan bentuk eksponensial-logaritmik, mengubah basis logaritma, serta menentukan domain dan range kedua fungsi, dan turunan aˣ maupun ln x dan model logistik tidak dikerjakan, sedangkan limit yang mendefinisikan e diperkenalkan secara intuitif lewat nilai numerik.
 
 <details>
 <summary><strong>A. Fungsi aˣ dengan syarat a > 0 dan a ≠ 1</strong></summary>
@@ -1704,10 +1704,10 @@
 - **Istilah dan definisi:** Bilangan e adalah nilai yang didekati oleh (1 + 1/n)ⁿ ketika n membesar tanpa batas. Pertumbuhan berkesinambungan adalah pertumbuhan yang dimampatkan sehingga terjadi pada setiap saat.
 - **Notasi:** e ≈ 2,71828; bentuk (1 + 1/n)ⁿ dengan n ∈ ℕ; bentuk setara (1 + x/n)ⁿ yang mendekati eˣ untuk n yang besar.
 - **Persamaan atau metode:** Hitung (1 + 1/n)ⁿ untuk n = 10, 100, 1000, dan 10000, amati nilai yang menetap di sekitar 2,718, lalu pakai e sebagai basis fungsi eksponensial alami.
-- **Asumsi dan batas:** Penjelasan memakai pendekatan numerik, bukan bukti kekonvergenan barisan; bukti formalnya menuntut kemonotonan dan keterbatasan yang dibahas di Buku 29 Bab 3.
+- **Asumsi dan batas:** Penjelasan memakai pendekatan numerik, bukan bukti kekonvergenan barisan; bukti formalnya menuntut kemonotonan dan keterbatasan yang dibahas di Buku 29 Bab 4.
 - **Contoh penerapan:** Nilai (1 + 1/10)¹⁰ ≈ 2,5937, (1 + 1/100)¹⁰⁰ ≈ 2,7048, (1 + 1/1000)¹⁰⁰⁰ ≈ 2,7169, dan (1 + 1/10000)¹⁰⁰⁰⁰ ≈ 2,7181 sehingga barisannya mendekati e ≈ 2,71828.
 - **Kesalahan umum:** Menyebut e bernilai tepat 2,718 sehingga perhitungan lanjutan melenceng; mengira (1 + 1/n)ⁿ tumbuh tanpa batas; menukar eˣ dengan 10ˣ pada model pertumbuhan alami.
-- **Keterkaitan:** Bab 23 buku ini memakai bentuk hasil bagi yang serupa ketika mendekati nilai turunan, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di Buku 29 Bab 3.
+- **Keterkaitan:** Bab 23 buku ini memakai bentuk hasil bagi yang serupa ketika mendekati nilai turunan, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di Buku 29 Bab 4.
 
 </details>
 
@@ -1726,7 +1726,7 @@
 - **Asumsi dan batas:** Numerus harus positif sehingga ln 0 dan ln dari bilangan negatif tidak terdefinisi pada bilangan real; penyelesaian persamaan logaritma wajib disertai pemeriksaan syarat itu.
 - **Contoh penerapan:** Selesaikan eˣ = 7 dengan mengambil ln kedua ruas sehingga x = ln 7 ≈ 1,9459, lalu periksa e^1,9459 ≈ 7,00 yang cocok dengan ruas kanan persamaan.
 - **Kesalahan umum:** Menulis ln(x + y) = ln x + ln y; menganggap domain ln x seluruh ℝ; menyimpulkan e^(ln x) = x berlaku juga untuk x negatif.
-- **Keterkaitan:** Bab 19 buku ini membahas invers secara umum beserta syarat kekonekan yang menjamin keberadaannya, dan domain fungsi logaritma dipakai menentukan kekontinuan di Buku 03 Bab 3.
+- **Keterkaitan:** Bab 19 buku ini membahas invers secara umum beserta syarat sifat satu-ke-satu (injektivitas) yang menjamin keberadaannya, dan domain fungsi logaritma dipakai menentukan kekontinuan di Buku 03 Bab 13.
 
 </details>
 
@@ -1775,7 +1775,7 @@
 
 **Batas bab:** Tanpa definisi kekontinuan dan klasifikasi diskontinuitas yang milik Buku 03 Bab 9 sampai Bab 10; fungsi sepotong diperkenalkan sebagai aturan, bukan objek limit.
 
-**Catatan:** Kurva dengan aturan berbeda per wilayah dibaca dari notasi kurung kurawal, dengan penekanan pada evaluasi tepat di titik percabangan serta pada fungsi lantai dan fungsi atap sebagai contoh baku fungsi tangga. Pembaca mampu mengevaluasi fungsi sepotong di sekitar dan tepat pada titik batas, lalu menggambar fungsi lantai dan nilai mutlak sebagai fungsi sepotong. Kekontinuan dan klasifikasi diskontinuitas tidak dibahas, karena fungsi sepotong di sini diperkenalkan sebagai aturan dan bukan sebagai objek limit.
+**Catatan:** Kurva dengan aturan berbeda per wilayah dibaca dari notasi kurung kurawal, dengan penekanan pada evaluasi tepat di titik percabangan serta pada fungsi lantai dan fungsi atap sebagai contoh baku fungsi tangga, dan pembaca mampu mengevaluasi fungsi sepotong di sekitar dan tepat pada titik batas, lalu menggambar fungsi lantai dan nilai mutlak sebagai fungsi sepotong, dan kekontinuan dan klasifikasi diskontinuitas tidak dibahas, karena fungsi sepotong di sini diperkenalkan sebagai aturan dan bukan sebagai objek limit.
 
 <details>
 <summary><strong>A. Notasi kurung kurawal dan cara membaca syarat wilayah</strong></summary>
@@ -1875,27 +1875,27 @@
 </details>
 
 <details>
-<summary><strong>Bab 19: Fungsi invers: kekonekan, restriksi domain, dan grafik cermin</strong></summary>
+<summary><strong>Bab 19: Fungsi invers: sifat satu-ke-satu (injektivitas), restriksi domain, dan grafik cermin</strong></summary>
 
 **Batas bab:** Tanpa rumus turunan fungsi invers yang milik Buku 07 Bab 9 dan tanpa grafik invers sebagai bahasan utama; cabang utama invers trigonometri hanya disiapkan.
 
-**Catatan:** Syarat keterbalikan sebuah fungsi ditetapkan lebih dulu, lalu invers diperoleh dengan algoritma menukar peubah, dan restriksi domain dipakai agar fungsi kuadratik maupun fungsi akar memiliki invers. Pembaca dapat menguji kekonekan secara aljabar, menentukan invers beserta domain dan range barunya, serta menjelaskan hubungan grafik sebuah fungsi dengan grafik inversnya. Rumus turunan fungsi invers tidak diturunkan, dan cabang utama invers trigonometri hanya disiapkan tanpa penurunan sifat-sifatnya.
+**Catatan:** Syarat sifat satu-ke-satu (injektivitas) sebuah fungsi ditetapkan lebih dulu, lalu invers diperoleh dengan algoritma menukar peubah dan restriksi domain dipakai agar fungsi kuadratik maupun fungsi akar memiliki invers, sehingga pembaca dapat menguji injektivitas secara aljabar, menentukan invers beserta domain dan range barunya, serta menjelaskan hubungan grafik sebuah fungsi dengan grafik inversnya, sedangkan rumus turunan fungsi invers tidak diturunkan dan cabang utama invers trigonometri hanya disiapkan tanpa penurunan sifat-sifatnya.
 
 <details>
 <summary><strong>A. Fungsi satu-ke-satu sebagai syarat keterbalikan</strong></summary>
 
-**Catatan:** Pembaca dapat menguji apakah sebuah fungsi satu-ke-satu secara aljabar serta menjelaskan mengapa sifat itu menjadi syarat bagi keberadaan invers yang berupa fungsi. Adapun bahan yang digarapnya definisi satu-ke-satu lewat implikasi f(a) = f(b) mengakibatkan a = b; pengujian pada fungsi linear dan kuadrat; fungsi yang gagal karena bersifat genap; hubungan kekonekan dengan keterbalikan.
+**Catatan:** Pembaca dapat menguji apakah sebuah fungsi satu-ke-satu secara aljabar serta menjelaskan mengapa sifat itu menjadi syarat bagi keberadaan invers yang berupa fungsi. Adapun bahan yang digarapnya definisi satu-ke-satu lewat implikasi f(a) = f(b) mengakibatkan a = b; pengujian pada fungsi linear dan kuadrat; fungsi yang gagal karena bersifat genap; hubungan sifat satu-ke-satu dengan keterbalikan.
 
 **Brief:**
 - **Tujuan:** Pembaca dapat menguji apakah sebuah fungsi satu-ke-satu secara aljabar serta menjelaskan mengapa sifat itu menjadi syarat bagi keberadaan invers yang berupa fungsi.
-- **Cakupan:** Definisi satu-ke-satu lewat implikasi f(a) = f(b) mengakibatkan a = b; pengujian pada fungsi linear dan kuadrat; fungsi yang gagal karena bersifat genap; hubungan kekonekan dengan keterbalikan.
+- **Cakupan:** Definisi satu-ke-satu lewat implikasi f(a) = f(b) mengakibatkan a = b; pengujian pada fungsi linear dan kuadrat; fungsi yang gagal karena bersifat genap; hubungan sifat satu-ke-satu dengan keterbalikan.
 - **Kedalaman:** Pengujian aljabar pada empat fungsi dengan kesimpulan keberadaan inversnya, tanpa menjadikan uji garis mendatar sebagai kriteria utama.
 - **Istilah dan definisi:** Fungsi satu-ke-satu adalah fungsi yang tidak pernah memberikan nilai keluaran sama untuk dua masukan berbeda. Sifat ini menjamin inversnya juga berupa fungsi, bukan relasi.
 - **Notasi:** Implikasi f(a) = f(b) ⇒ a = b sebagai uji aljabar; lambang f⁻¹ untuk invers; syarat verifikasi f⁻¹(f(x)) = x pada domain f.
 - **Persamaan atau metode:** Andaikan f(a) = f(b), sederhanakan persamaan itu, lalu periksa apakah kesimpulannya pasti a = b; bila masih terbuka kemungkinan a ≠ b, fungsi tidak satu-ke-satu.
 - **Asumsi dan batas:** Pengujian berlaku pada seluruh domain; fungsi yang tidak konek pada domain penuh masih dapat memiliki invers setelah domainnya dibatasi pada subbab C.
 - **Contoh penerapan:** Uji f(x) = 2x + 3: dari 2a + 3 = 2b + 3 diperoleh 2a = 2b sehingga a = b dan fungsi ini satu-ke-satu, sedangkan f(x) = x² gagal karena f(2) = f(−2) = 4.
-- **Kesalahan umum:** Menguji kekonekan hanya pada dua nilai yang kebetulan berbeda; menganggap setiap fungsi yang grafiknya naik pasti satu-ke-satu tanpa memeriksa seluruh domainnya; menyamakan satu-ke-satu dengan sifat genap.
+- **Kesalahan umum:** Menguji sifat satu-ke-satu hanya pada dua nilai yang kebetulan berbeda; menganggap setiap fungsi yang grafiknya naik pasti satu-ke-satu tanpa memeriksa seluruh domainnya; menyamakan satu-ke-satu dengan sifat genap.
 - **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pencerminan grafik sebagai operasi pelukisan dibaca di Bab 14 buku ini, sedangkan kriteria injektivitas menjadi milik Aljabar buku 04 Bab 10.
 
 </details>
@@ -1983,7 +1983,7 @@
 
 **Batas bab:** Tanpa uji turunan pertama dan kedua yang milik Buku 06 Bab 3 sampai Bab 5 dan tanpa limit formal; perilaku ujung dijelaskan lewat tanda suku utama.
 
-**Catatan:** Perkiraan grafik polinomial dibentuk tanpa alat turunan, yaitu dari akar beserta multiplisitasnya, koefisien utama, dan perilaku kedua ujung kurva. Pembaca mampu menentukan titik potong sumbu, menafsirkan multiplisitas ganjil yang memotong dan genap yang menyinggung, memprediksi perilaku ujung dari suku berderajat tertinggi, lalu menguji dugaan sketsa dengan nilai uji. Uji turunan pertama dan kedua tidak dipakai, dan perilaku ujung dijelaskan lewat tanda suku utama, bukan lewat notasi limit.
+**Catatan:** Perkiraan grafik polinomial dibentuk tanpa alat turunan, yaitu dari akar beserta multiplisitasnya, koefisien utama, dan perilaku kedua ujung kurva, dan pembaca mampu menentukan titik potong sumbu, menafsirkan multiplisitas ganjil yang memotong dan genap yang menyinggung, memprediksi perilaku ujung dari suku berderajat tertinggi, lalu menguji dugaan sketsa dengan nilai uji, dan uji turunan pertama dan kedua tidak dipakai, dan perilaku ujung dijelaskan lewat tanda suku utama, bukan lewat notasi limit.
 
 <details>
 <summary><strong>A. Titik potong sumbu dan akar berulang</strong></summary>
@@ -2087,7 +2087,7 @@
 
 **Batas bab:** Tanpa pembahasan asimtot datar, tegak, dan miring yang milik Buku 06 Bab 6 sampai Bab 8; nilai di lubang ditentukan lewat penyederhanaan aljabar.
 
-**Catatan:** Pembatalan faktor sekutu pada fungsi rasional diperlakukan sebagai sumber diskontinuitas terhapuskan, dan koordinat titik lubang yang dihasilkannya ditentukan secara aljabar. Pembaca dapat menemukan lokasi lubang, menghitung koordinatnya, membedakan lubang dari titik tempat penyebut nol tanpa faktor sekutu, serta menuliskan domain fungsi hasil penyederhanaan. Asimtot datar, tegak, dan miring tidak dibahas sama sekali, dan nilai di lubang diperoleh lewat penyederhanaan aljabar, bukan lewat notasi limit formal.
+**Catatan:** Pembatalan faktor sekutu pada fungsi rasional diperlakukan sebagai sumber diskontinuitas terhapuskan, dan koordinat titik lubang yang dihasilkannya ditentukan secara aljabar, dan pembaca dapat menemukan lokasi lubang, menghitung koordinatnya, membedakan lubang dari titik tempat penyebut nol tanpa faktor sekutu, serta menuliskan domain fungsi hasil penyederhanaan, dan asimtot datar, tegak, dan miring tidak dibahas sama sekali, dan nilai di lubang diperoleh lewat penyederhanaan aljabar, bukan lewat notasi limit formal.
 
 <details>
 <summary><strong>A. Faktor sekutu sebagai pembentuk titik lubang</strong></summary>
@@ -2191,7 +2191,7 @@
 
 **Batas bab:** Tanpa panjang busur yang milik Buku 13 Bab 5 dan tanpa integral lipat pada koordinat kutub di Buku 20 Bab 3; konversi dibatasi pada kurva dasar.
 
-**Catatan:** Kurva yang dibangkitkan oleh sebuah parameter dibaca beserta arah grafiknya, lalu kedudukan titik yang dinyatakan lewat jarak dan sudut dikenalkan, dan konversi antarkedua representasi itu serta Kartesius dikerjakan. Pembaca mampu mengeliminasi parameter dengan syarat wilayahnya dan mengubah persamaan antara koordinat kutub, parametrik, serta Kartesius. Panjang busur dan integral lipat pada koordinat kutub tidak dikerjakan, dan konversinya dibatasi pada kurva dasar.
+**Catatan:** Kurva yang dibangkitkan oleh sebuah parameter dibaca beserta arah grafiknya, lalu kedudukan titik yang dinyatakan lewat jarak dan sudut dikenalkan, dan konversi antarkedua representasi itu serta Kartesius dikerjakan, dan pembaca mampu mengeliminasi parameter dengan syarat wilayahnya dan mengubah persamaan antara koordinat kutub, parametrik, serta Kartesius, dan panjang busur dan integral lipat pada koordinat kutub tidak dikerjakan, dan konversinya dibatasi pada kurva dasar.
 
 <details>
 <summary><strong>A. Parameter sebagai peubah bantu dan grafik berarah</strong></summary>
@@ -2295,7 +2295,7 @@
 
 **Batas bab:** Tanpa mengambil batas h menuju 0 dan tanpa notasi turunan yang milik Buku 04 Bab 1; penyederhanaan berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.
 
-**Catatan:** Rasio perubahan dua titik pada sebuah kurva dipakai sebagai jembatan menuju turunan, dan hasil bagi beda hingga [f(x + h) − f(x)]/h disusun untuk berbagai fungsi lalu disederhanakan melalui faktorisasi atau perkalian konjugat. Pembaca dapat menafsirkan hasilnya sebagai kemiringan garis sekan dan mengukur perubahan tanpa menyebut turunan. Batas h menuju nol dan notasi turunan tidak diambil, sedangkan penyederhanaannya berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.
+**Catatan:** Rasio perubahan dua titik pada sebuah kurva dipakai sebagai jembatan menuju turunan, dan hasil bagi beda hingga [f(x + h) − f(x)]/h disusun untuk berbagai fungsi lalu disederhanakan melalui faktorisasi atau perkalian konjugat, dan pembaca dapat menafsirkan hasilnya sebagai kemiringan garis sekan dan mengukur perubahan tanpa menyebut turunan, dan batas h menuju nol dan notasi turunan tidak diambil, sedangkan penyederhanaannya berhenti pada bentuk yang h-nya sudah tercoret dengan syarat h ≠ 0.
 
 <details>
 <summary><strong>A. Δy/Δx sebagai kemiringan garis sekan</strong></summary>
@@ -2399,7 +2399,7 @@
 
 **Batas bab:** Tanpa optimasi melalui turunan yang milik Buku 05 Bab 3 dan tanpa laju berkaitan di Buku 04 Bab 7; model dibatasi pada satu peubah bebas.
 
-**Catatan:** Deskripsi verbal dan gambar diterjemahkan menjadi fungsi satu peubah melalui pemilihan peubah, pemakaian kendala geometri atau fisis untuk mengeliminasi peubah kedua, serta pembatasan domain sesuai makna besarannya. Pembaca mampu menyusun fungsi model dari soal kendala, menentukan domain fisis beserta alasannya, dan menguji model dengan dimensi serta kasus batas. Optimasi melalui turunan dan laju berkaitan tidak dikerjakan, karena modelnya dibatasi pada satu peubah bebas.
+**Catatan:** Deskripsi verbal dan gambar diterjemahkan menjadi fungsi satu peubah melalui pemilihan peubah, pemakaian kendala geometri atau fisis untuk mengeliminasi peubah kedua, serta pembatasan domain sesuai makna besarannya, dan pembaca mampu menyusun fungsi model dari soal kendala, menentukan domain fisis beserta alasannya, dan menguji model dengan dimensi serta kasus batas, dan optimasi melalui turunan dan laju berkaitan tidak dikerjakan, karena modelnya dibatasi pada satu peubah bebas.
 
 <details>
 <summary><strong>A. Memilih peubah dan menuliskan relasi awal</strong></summary>

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Bab 1: Pendahuluan Integral Tentu sebagai Limit Jumlah</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan integral tentu sebagai batas jumlah persegi yang menyempit, dilengkapi tafsir geometrisnya.
+**Catatan:** Bab ini memperkenalkan integral tentu sebagai batas jumlah persegi panjang yang menyempit, dilengkapi tafsir geometrisnya.
 
 </details>
 
@@ -68,19 +68,19 @@
 <details>
 <summary><strong>Bab 10: Integral dengan Nilai Mutlak dan Fungsi Pecahan Seragam</strong></summary>
 
-**Catatan:** Bab ini menangani integrand bertanda dan pecahan seragam dengan membedah selang sesuai tanda dan pangkatnya.
+**Catatan:** Bab ini menangani integrand bertanda dan bentuk pecahan yang menuntut partisi selang: tiap selang dinyatakan beserta aturan dan pangkatnya, lalu diintegrasikan satu per satu.
 
 </details>
 
 <details>
 <summary><strong>Bab 11: Rata-Rata Nilai Integral dan Rata-Rata Suatu Fungsi</strong></summary>
 
-**Catatan:** Bab ini mendefinisikan rata-rata suatu fungsi pada selang dan menghubungkannya dengan teorema nilai rata-rata integral.
+**Catatan:** Bab ini mendefinisikan rata-rata suatu fungsi pada selang dan menghubungkannya dengan teorema nilai rata-rata integral. Bab ini pemilik definisi dan teorema nilai rata-rata integral.
 
 </details>
 
 <details>
-<summary><strong>Bab 12: Derivatif Integral dengan Batas Berpemvariatif</strong></summary>
+<summary><strong>Bab 12: Derivatif Integral dengan Batas Bervariabel</strong></summary>
 
 **Catatan:** Bab ini menurunkan integral yang batas atasnya memuat peubah, memakai aturan rantai pada teorema dasar kalkulus.
 
@@ -96,7 +96,7 @@
 <details>
 <summary><strong>Bab 14: Kecepatan Rata-Rata dan Nilai Sesaat melalui Integral</strong></summary>
 
-**Catatan:** Bab ini membandingkan besaran rata-rata hasil pembagian jarak dengan nilai sesaat hasil turunan pada titik yang sama.
+**Catatan:** Bab ini membedakan perpindahan dibagi waktu dari jarak dibagi waktu melalui hubungan integral v dt dan integral |v| dt, lalu memakai teorema nilai rata-rata untuk integral dengan syaratnya untuk membandingkan besaran sesaat hasil turunan pada titik yang sama.
 
 </details>
 

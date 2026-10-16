@@ -19,14 +19,14 @@
 <details>
 <summary><strong>Bab 3: Batas Berganda yang Bergantung Peubah</strong></summary>
 
-**Catatan:** Bab ini menangani batas luar yang memuat peubah lain melalui integrasi berurutan yang benar.
+**Catatan:** Bab ini menangani batas luar yang memuat peubah lain melalui integrasi berurutan yang benar. Bentuk batas ditulis eksplisit sebagai integral luar dx dari a sampai b berisi integral dalam dy dari g1(x) sampai g2(x) beserta analog tiga dimensinya, tanpa peubah lain tersisa pada batas integral luar yang dievaluasi.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Wilayah Tipe I dan Tipe II serta Penulisan Batas</strong></summary>
 
-**Catatan:** Bab ini membedakan wilayah dibatasi fungsi vertikal dan horisontal beserta cara menuliskan batasnya.
+**Catatan:** Bab ini membedakan wilayah dibatasi fungsi vertikal dan horizontal beserta cara menuliskan batasnya.
 
 </details>
 
@@ -61,7 +61,7 @@
 <details>
 <summary><strong>Bab 9: Massa dan Pusat Massa Bidang dengan Kepadatan Titik</strong></summary>
 
-**Catatan:** Bab ini menghitung massa dan letak pusat massa bidang yang kepadatannya bervariasi.
+**Catatan:** Bab ini menghitung massa dan letak pusat massa bidang yang kepadatannya bervariasi. Bab ini pemilik kepadatan dua peubah umum beserta massa dan pusat massa bidang yang tidak tereduksi.
 
 </details>
 
@@ -110,7 +110,7 @@
 <details>
 <summary><strong>Bab 16: Estimasi dan Pendekatan Integral Lipat secara Numerik (Pengantar)</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan pendekatan diskrit dua dan tiga dimensi sebagai pengantar ke Buku 33.
+**Catatan:** Bab ini memperkenalkan pendekatan diskrit dua dan tiga dimensi sebagai pengantar ke Buku 33. Batas: hanya kuadratur tensor sederhana dua dan tiga dimensi dengan asumsi serta galat awal; aturan kuadratur satu dimensi milik Buku 33 Bab 6 sampai Bab 8 dan perluasan multidimensi belum mempunyai pemilik rinci sehingga tidak boleh ditagih ke Buku 33.
 
 </details>
 
@@ -152,7 +152,7 @@
 <details>
 <summary><strong>Bab 22: Studi Kasus: Menghitung Besaran Akumulatif pada Wilayah Rumit</strong></summary>
 
-**Catatan:** Bab ini menuntun penyelesaian akumulasi pada wilayah berkelok dari gambar sampai angka akhir.
+**Catatan:** Bab ini menuntun penyelesaian akumulasi pada wilayah berkelok dari gambar sampai angka akhir. Spesifikasi kasus: satu domain lipat terpotong beserta batas integral yang diserahkan.
 
 </details>
 

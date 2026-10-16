@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Bab 1: Pengantar PDB Orde Tinggi dan Teknik Pengurangan Orde</strong></summary>
 
-**Catatan:** Bab ini menurunkan persamaan orde tinggi menjadi sistem atau orde lebih rendah melalui penggantian.
+**Catatan:** Bab ini menurunkan persamaan orde tinggi menjadi sistem atau orde lebih rendah melalui penggantian. Kerangka awal meliputi persamaan linear homogen dan nonhomogen, independensi solusi, kondisi awal dan batas, serta teknik koefisien konstanta dan Euler–Cauchy; metode yang tidak dicakup, misalnya variasi parameter, dibatasi eksplisit sehingga judul tidak menjanjikan seluruh persamaan orde tinggi.
 
 </details>
 
@@ -33,14 +33,14 @@
 <details>
 <summary><strong>Bab 5: Metode Koefisien Tak Tentu: Gaya Polinomial</strong></summary>
 
-**Catatan:** Bab ini membangun penyelesaian khusus untuk gaya berbentuk polinomial yang tidak tercantum pada solusi homogen.
+**Catatan:** Bab ini membangun penyelesaian khusus untuk gaya berbentuk polinomial yang tidak tercantum pada solusi homogen. Jawaban umum ini menerima kerangka Bab 1, termasuk batas cakupan teknik yang dinyatakan di sana.
 
 </details>
 
 <details>
 <summary><strong>Bab 6: Metode Koefisien Tak Tentu: Gaya Eksponen dan Trigonometri</strong></summary>
 
-**Catatan:** Bab ini menangani gaya eksponensial dan sinus-kosinus termasuk kasus resonansi yang memerlukan pengali.
+**Catatan:** Bab ini menangani gaya eksponensial dan sinus-kosinus termasuk kasus resonansi yang memerlukan pengali. Syarat multiplicitas dan kasus akar berulang masuk dalam kerangka awal Bab 1.
 
 </details>
 
@@ -54,7 +54,7 @@
 <details>
 <summary><strong>Bab 8: PDB Linear Koefisien Variabel: Bentuk Euler-Cauchy</strong></summary>
 
-**Catatan:** Bab ini menyelesaikan persamaan Euler-Cauchy melalui percobaan berbentuk pangkat dan akarnya bisa kompleks.
+**Catatan:** Bab ini menyelesaikan persamaan Euler-Cauchy melalui percobaan berbentuk pangkat dan akarnya bisa kompleks. Solusi dengan akar kompleks memakai eksponensial kompleks yang dijembatani pada kerangka Bab 1.
 
 </details>
 
@@ -68,7 +68,7 @@
 <details>
 <summary><strong>Bab 10: Getaran Teredam: Akar Kompleks Berpenyusut</strong></summary>
 
-**Catatan:** Bab ini menganalisis peredaman kritis, berlebih, dan kurang melalui nilai real akar kompleks.
+**Catatan:** Bab ini menganalisis peredaman kritis, berlebih, dan kurang melalui nilai real akar kompleks. Klasifikasi memakai tiga golongan akar karakteristik: real berbeda, real berulang, dan kompleks konjugat.
 
 </details>
 
@@ -89,14 +89,14 @@
 <details>
 <summary><strong>Bab 13: Kestabilan dan Perilaku Jangka Panjang Solusi</strong></summary>
 
-**Catatan:** Bab ini membaca tanda real akar karakteristik untuk menilai apakah solusi menuju nol, meledak, atau berdenyut.
+**Catatan:** Bab ini membaca tanda real akar karakteristik untuk menilai apakah solusi menuju nol, meledak, atau berdenyut. Bacaan tanda ini memasukkan faktor t pangkat k pada akar berulang serta kasus bagian real akar sama dengan nol yang berdenyut.
 
 </details>
 
 <details>
 <summary><strong>Bab 14: Aplikasi Teknik: Sistem Mekanis dan Struktural</strong></summary>
 
-**Catatan:** Bab ini menerapkan PDB orde tinggi pada sistem peredam, balok, dan model teknik sederhana.
+**Catatan:** Bab ini menerapkan PDB orde tinggi pada sistem peredam, balok, dan model teknik sederhana. Spesifikasi: satu sistem mekanis atau struktural dengan model, rentang parameter, dan hasil yang diserahkan.
 
 </details>
 
@@ -117,7 +117,7 @@
 <details>
 <summary><strong>Bab 17: Latihan Aplikasi Fisika dan Teknik</strong></summary>
 
-**Catatan:** Bab ini menyelesaikan beberapa sistem fisika dari penulisan persamaan sampai tafsir solusinya.
+**Catatan:** Bab ini menyelesaikan beberapa sistem fisika dari penulisan persamaan sampai tafsir solusinya. Spesifikasi: satu soal fisika atau teknik dengan model, metode, dan hasil berupa solusi beserta verifikasinya.
 
 </details>
 
@@ -138,6 +138,6 @@
 <details>
 <summary><strong>Bab 20: Studi Kasus: Menganalisis dan Menafsirkan Solusi Orde Tinggi</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis lengkap satu sistem getaran dari persamaan sampai simpulan fisiknya.
+**Catatan:** Bab ini menuntun analisis lengkap satu sistem getaran dari persamaan sampai simpulan fisiknya. Spesifikasi: satu persamaan orde tinggi dengan kondisi awal, metode, dan hasil tafsiran beserta verifikasi.
 
 </details>

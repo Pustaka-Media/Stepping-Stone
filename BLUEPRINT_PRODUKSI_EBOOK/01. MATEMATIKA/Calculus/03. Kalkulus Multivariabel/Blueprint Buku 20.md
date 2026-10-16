@@ -17,14 +17,14 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Konik dalam Koordinat Kutub dan Integral Lipat Kutub</strong></summary>
+<summary><strong>Bab 3: Integral Lipat Kutub dan Faktor Jacobian pada Domain Kutub</strong></summary>
 
-**Catatan:** Bab ini menurunkan persamaan konik berbasis jari-jari fokus serta menjalankan integral lipat dalam koordinat kutub.
+**Catatan:** Bab ini menurunkan persamaan konik berbasis jari-jari fokus serta menjalankan integral lipat dalam koordinat kutub. Batas: integrasi di sini wilayah kutub dua peubah, bukan permukaan melengkung.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Kurva Kuadrat Orde Dua dalam Koordinat Kutub</strong></summary>
+<summary><strong>Bab 4: Konik dan Kurva Kuadrat dalam Koordinat Kutub</strong></summary>
 
 **Catatan:** Bab ini menerapkan bentuk standar kurva kuadrat pada koordinat kutub dan mengenali pola persamaannya.
 
@@ -47,7 +47,7 @@
 <details>
 <summary><strong>Bab 7: Pengantar Koordinat Bola</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan jari-jari, azimut, dan kolatitude beserta wilayah ruang yang diwakilinya.
+**Catatan:** Bab ini memperkenalkan jari-jari, azimut, dan kolatitud (sudut kutub) beserta wilayah ruang yang diwakilinya.
 
 </details>
 
@@ -73,9 +73,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 11: Perbandingan Koordinat: Kartesius, Kutub, Silinder, dan Bola</strong></summary>
+<summary><strong>Bab 11: Peta Pemilihan Koordinat: Kartesius, Kutub, Silinder, dan Bola</strong></summary>
 
-**Catatan:** Bab ini membandingkan kelebihan tiap sistem terhadap bentuk integrand dan simetri wilayahnya.
+**Catatan:** Bab ini membandingkan kelebihan tiap sistem terhadap bentuk integrand dan simetri wilayahnya. Bab ini menyusun kriteria pemilihan sistem koordinat berdasarkan simetri soal sebelum perhitungan dimulai. Bab ini merangkum empat sistem koordinat dalam satu tabel konversi dan penggunaan. Tinjauan perbandingan sistem koordinat dipadatkan menjadi ringkasan singkat di sini, bukan bab dengan capaian sama.
 
 </details>
 
@@ -101,50 +101,37 @@
 </details>
 
 <details>
-<summary><strong>Bab 15: Kapan Memilih Kutub, Silinder, atau Bola</strong></summary>
-
-**Catatan:** Bab ini menyusun kriteria pemilihan sistem koordinat berdasarkan simetri soal sebelum perhitungan dimulai.
-
-</details>
-
-<details>
-<summary><strong>Bab 16: Latihan Terpadu Koordinat Kutub</strong></summary>
+<summary><strong>Bab 15: Latihan Terpadu Koordinat Kutub</strong></summary>
 
 **Catatan:** Bab ini menggabungkan konversi kurva, luas, dan integral lipat kutub dalam satu rangkaian latihan.
 
 </details>
 
 <details>
-<summary><strong>Bab 17: Latihan Terpadu Koordinat Silinder dan Bola</strong></summary>
+<summary><strong>Bab 16: Latihan Terpadu Koordinat Silinder dan Bola</strong></summary>
 
 **Catatan:** Bab ini melatih konversi dan penilaian integral tiga peubah pada dua sistem koordinat ruang.
 
 </details>
 
 <details>
-<summary><strong>Bab 18: Tinjauan Perbandingan Sistem Koordinat</strong></summary>
-
-**Catatan:** Bab ini merangkum empat sistem koordinat dalam satu tabel konversi dan penggunaan.
-
-</details>
-
-<details>
-<summary><strong>Bab 19: Estimasi dan Verifikasi Hasil pada Koordinat Khusus</strong></summary>
+<summary><strong>Bab 17: Estimasi dan Verifikasi Hasil pada Koordinat Khusus</strong></summary>
 
 **Catatan:** Bab ini memeriksa hasil konversi terhadap kasus sederhana yang nilainya sudah diketahui.
 
 </details>
 
 <details>
-<summary><strong>Bab 20: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 18: Latihan Aplikasi Lintas Topik: Pemilihan Koordinat pada Wilayah Rumit</strong></summary>
 
-**Catatan:** Bab ini menyajikan soal yang menuntut pemilihan sistem koordinat secara tepat dan bergantian.
+**Catatan:** Bab ini menyajikan soal yang menuntut pemilihan sistem koordinat secara tepat dan bergantian. Paket tugas: satu domain bersimetri dengan pemilihan Jacobian yang harus dipertanggungjawabkan, disertai hasil berupa konversi batas, batas integral, dan hasil akhir.
 
 </details>
 
 <details>
-<summary><strong>Bab 21: Studi Kasus: Memilih Sistem Koordinat untuk Wilayah Rumit</strong></summary>
+<summary><strong>Bab 19: Studi Kasus: Memilih Sistem Koordinat untuk Wilayah Rumit</strong></summary>
 
-**Catatan:** Bab ini menuntun pemilihan dan evaluasi sistem koordinat terbaik pada satu masalah kompleks.
+**Catatan:** Bab ini menuntun pemilihan dan evaluasi sistem koordinat terbaik pada satu masalah kompleks. Spesifikasi kasus: satu wilayah rumit dengan pemilihan sistem koordinat atau Jacobian yang dipertanggungjawabkan.
 
 </details>
+

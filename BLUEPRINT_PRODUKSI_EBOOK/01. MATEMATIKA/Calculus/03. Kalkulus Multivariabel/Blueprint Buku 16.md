@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Bab 1: Batas, Kekontinuan, dan Keteraturan Fungsi Dua Peubah</strong></summary>
 
-**Catatan:** Bab ini menguji batas dan kekontinuan fungsi dua peubah melalui beberapa jalur pendekatan.
+**Catatan:** Bab ini menguji batas dan kekontinuan fungsi dua peubah, memakai lawan contoh dua jalur pendekatan hanya untuk menolak klaim, sementara pembuktian keberadaan memakai norma atau estimasi yang berlaku pada seluruh jalur melalui definisi epsilon-delta atau pembatas radial yang uniform terhadap sudut.
 
 </details>
 
@@ -40,7 +40,7 @@
 <details>
 <summary><strong>Bab 6: Contoh Ketakterturunan dan Keterbatasan Turunan Parsial</strong></summary>
 
-**Catatan:** Bab ini menunjukkan fungsi yang turunan parsialnya ada tetapi tidak menjamin keterdiferensiatan penuh.
+**Catatan:** Bab ini menunjukkan fungsi yang turunan parsialnya ada tetapi tidak menjamin keterdiferensialan penuh.
 
 </details>
 
@@ -87,7 +87,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 13: Pemeriksaan Keterdiferensiatan dan Hubungannya dengan Kekontinuan</strong></summary>
+<summary><strong>Bab 13: Pemeriksaan Keterdiferensialan dan Hubungannya dengan Kekontinuan</strong></summary>
 
 **Catatan:** Bab ini menilai kapan sebuah fungsi dijamin dapat didiferensiasikan dan bagaimana hubungannya dengan kekontinuan.
 

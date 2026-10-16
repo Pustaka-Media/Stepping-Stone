@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 5: Kepadatan dan Massa Benda Linier</strong></summary>
+<summary><strong>Bab 5: Kepadatan dan Massa Benda Linear</strong></summary>
 
 **Catatan:** Bab ini menghitung massa benda berbentuk batang atau kawat dengan kepadatan yang bervariasi sepanjangnya.
 
@@ -40,21 +40,21 @@
 <details>
 <summary><strong>Bab 6: Massa Benda Bidang dan Kepadatan Permukaan</strong></summary>
 
-**Catatan:** Bab ini mengintegrasikan kepadatan luas untuk menemukan massa lembaran dan bidang tipis.
+**Catatan:** Bab ini mengintegrasikan kepadatan luas untuk menemukan massa lembaran dan bidang tipis. Batas: lamina hanya yang bisa direduksi ke irisan satu variabel atau memakai simetri, dengan rumus modelnya ditulis di bab ini.
 
 </details>
 
 <details>
 <summary><strong>Bab 7: Pusat Massa dan Titik Berat Benda Sederhana</strong></summary>
 
-**Catatan:** Bab ini menentukan koordinat pusat massa dari distribusi massa yang simetris maupun tidak seragam.
+**Catatan:** Bab ini menentukan koordinat pusat massa dari distribusi massa yang simetris maupun tidak seragam. Batas: pusat massa untuk lamina reduksi satu peubah; distribusi kepadatan dua peubah umum menjadi milik Buku 19 Bab 9.
 
 </details>
 
 <details>
 <summary><strong>Bab 8: Definisi Nilai Rata-Rata Suatu Fungsi</strong></summary>
 
-**Catatan:** Bab ini mendefinisikan rata-rata fungsi kontinu pada selang sebagai integral dibagi panjang selang.
+**Catatan:** Bab ini mendefinisikan rata-rata fungsi kontinu pada selang sebagai integral dibagi panjang selang. Batas: tinjauan singkat nilai rata-rata saja; definisi dan teorema menjadi milik Buku 10 Bab 11, sementara yang digarap di sini aplikasi satuan serta pembobotan tanpa klaim kursus statistika lengkap.
 
 </details>
 
@@ -75,7 +75,7 @@
 <details>
 <summary><strong>Bab 11: Massa dan Kerja pada Media dengan Kepadatan Tidak Seragam</strong></summary>
 
-**Catatan:** Bab ini menangani kepadatan yang bergantung peubah dengan menetapkan fungsi kepadatan lebih dulu.
+**Catatan:** Bab ini menangani kepadatan yang bergantung peubah dengan menetapkan fungsi kepadatan lebih dulu. Batas: kepadatan bergantung satu peubah; kepadatan dua variabel umum dirujuk ke Buku 19 Bab 9.
 
 </details>
 

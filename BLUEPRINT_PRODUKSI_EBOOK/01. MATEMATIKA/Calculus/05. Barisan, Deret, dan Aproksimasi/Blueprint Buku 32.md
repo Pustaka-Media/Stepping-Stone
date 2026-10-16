@@ -38,16 +38,16 @@
 </details>
 
 <details>
-<summary><strong>Bab 6: Sumbu Taylor pada Titik Sembarang dan Pergeseran Sumbu</strong></summary>
+<summary><strong>Bab 6: Ekspansi Taylor pada Titik Sembarang dan Pergeseran Sumbu</strong></summary>
 
-**Catatan:** Bab ini memindahkan kembang deret ke titik lain beserta pengaruhnya pada bentuk suku.
+**Catatan:** Bab ini memindahkan pusat ekspansi deret ke titik lain beserta pengaruhnya pada bentuk suku.
 
 </details>
 
 <details>
 <summary><strong>Bab 7: Sisa Lagrange dan Pembatasan Galat Aproksimasi</strong></summary>
 
-**Catatan:** Bab ini menurunkan batas galat melalui sisa berbentuk Lagrange dan memakainya membatasi selisih.
+**Catatan:** Bab ini menurunkan batas galat melalui sisa berbentuk Lagrange dan memakainya membatasi selisih. Bab ini pemilik teorema Taylor dan pembatasan sisa beserta penerapannya.
 
 </details>
 
@@ -124,12 +124,12 @@
 <details>
 <summary><strong>Bab 18: Aplikasi: Menghitung Nilai Numerik dari Deret Taylor</strong></summary>
 
-**Catatan:** Bab ini memakai deret terpotong menghitung nilai praktis dengan ketepatan yang dapat diperiksa.
+**Catatan:** Bab ini memakai deret terpotong menghitung nilai praktis dengan ketepatan yang dapat diperiksa. Spesifikasi: satu kasus nilai numerik dengan deret yang dipakai dan batas galat yang dinyatakan.
 
 </details>
 
 <details>
-<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik: Aproksimasi Fungsi dan Sisa Taylor</strong></summary>
 
 **Catatan:** Bab ini menyajikan soal yang menuntut keputusan cepat antara pengembangan, estimasi galat, dan verifikasi.
 
@@ -138,6 +138,6 @@
 <details>
 <summary><strong>Bab 20: Studi Kasus: Memilih Orde Aproksimasi untuk Suatu Masalah</strong></summary>
 
-**Catatan:** Bab ini menuntun pemilihan orde deret yang paling efisien untuk tingkat ketepatan tertentu.
+**Catatan:** Bab ini menuntun pemilihan orde deret yang paling efisien untuk tingkat ketepatan tertentu. Spesifikasi: satu masalah dengan pilihan orde aproksimasi, kelas contoh fungsi, dan bentuk galat yang diserahkan.
 
 </details>

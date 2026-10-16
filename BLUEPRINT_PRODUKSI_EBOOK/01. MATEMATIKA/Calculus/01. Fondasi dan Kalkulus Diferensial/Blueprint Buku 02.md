@@ -7,7 +7,7 @@
 
 **Batas bab:** Definisi formal pemetaan dan domain alami tuntas di Buku 01 Bab 11; uji garis vertikal tuntas di Buku 01 Bab 12.
 
-**Catatan:** Bab ini memindahkan sudut pandang pembaca dari sebuah fungsi sebagai aturan hitung menjadi sebuah fungsi sebagai himpunan titik pada bidang, sehingga tiap titik pada kurva dibaca sebagai catatan satu pasangan masukan dan keluaran. Pembaca dilatih mengubah aturan menjadi himpunan titik, menjelaskan arti tiap titik itu, dan menafsirkan bentuk keseluruhan kurva sebagai ringkasan perilaku fungsinya. Sebuah kurva yang gagal menjadi grafik fungsi dikenali dari ciri visualnya, termasuk kasus seluruh titik yang terletak pada satu garis tegak.
+**Catatan:** Bab ini memindahkan sudut pandang pembaca dari sebuah fungsi sebagai aturan hitung menjadi sebuah fungsi sebagai himpunan titik pada bidang, sehingga tiap titik pada kurva dibaca sebagai catatan satu pasangan masukan dan keluaran, dan pembaca dilatih mengubah aturan menjadi himpunan titik, menjelaskan arti tiap titik itu, dan menafsirkan bentuk keseluruhan kurva sebagai ringkasan perilaku fungsinya, dan sebuah kurva yang gagal menjadi grafik fungsi dikenali dari ciri visualnya, termasuk kasus seluruh titik yang terletak pada satu garis tegak.
 
 <details>
 <summary><strong>A. Titik pada bidang sebagai catatan satu pasangan masukan dan keluaran</strong></summary>
@@ -111,7 +111,7 @@
 
 **Batas bab:** Pengertian fungsi dan cara menghitung nilainya dari aturan tuntas di Buku 01 Bab 11.
 
-**Catatan:** Ketelitian membaca grafik diperlakukan sebagai keterampilan yang dapat dilatih, mulai dari menentukan skala sebuah sumbu dari dua titik yang bertanda, memperkirakan nilai di antara dua tanda, sampai menyatakan batas ketelitian gambar itu sendiri. Pembaca dilatih membaca satuan dan label sumbu sebelum menafsirkan nilai, serta memutuskan kapan sebuah gambar sudah tidak cukup dan hitungan wajib dipakai. Kasus batasnya adalah sumbu yang tiap bagiannya mewakili selisih nilai yang berbeda.
+**Catatan:** Ketelitian membaca grafik diperlakukan sebagai keterampilan yang dapat dilatih, mulai dari menentukan skala sebuah sumbu dari dua titik yang bertanda, memperkirakan nilai di antara dua tanda, sampai menyatakan batas ketelitian gambar itu sendiri, dan pembaca dilatih membaca satuan dan label sumbu sebelum menafsirkan nilai, serta memutuskan kapan sebuah gambar sudah tidak cukup dan hitungan wajib dipakai, dan kasus batasnya adalah sumbu yang tiap bagiannya mewakili selisih nilai yang berbeda.
 
 <details>
 <summary><strong>A. Menentukan skala sebuah sumbu dari dua titik yang bertanda</strong></summary>
@@ -215,7 +215,7 @@
 
 **Batas bab:** Domain alami dari aturan aljabar tuntas di Buku 01 Bab 11; domain pecahan aljabar tuntas di Buku 01 Bab 7.
 
-**Catatan:** Domain dan range dibaca sebagai bayangan sebuah kurva pada sumbu masukan dan pada sumbu keluaran, sehingga keduanya dapat dinyatakan dalam notasi selang tanpa menyelesaikan pertidaksamaan apa pun. Pembaca dilatih membedakan ujung yang diikutkan dari ujung yang ditinggalkan, menjelaskan mengapa sebagian nilai tidak tercapai, dan mengenali kurva yang domainnya berupa gabungan dua selang terpisah. Yang digarap hanyalah pembacaan dari gambar, bukan penentuan domain dari sebuah aturan aljabar.
+**Catatan:** Domain dan range dibaca sebagai bayangan sebuah kurva pada sumbu masukan dan pada sumbu keluaran, sehingga keduanya dapat dinyatakan dalam notasi selang tanpa menyelesaikan pertidaksamaan apa pun, dan pembaca dilatih membedakan ujung yang diikutkan dari ujung yang ditinggalkan, menjelaskan mengapa sebagian nilai tidak tercapai, dan mengenali kurva yang domainnya berupa gabungan dua selang terpisah, dan yang digarap hanyalah pembacaan dari gambar, bukan penentuan domain dari sebuah aturan aljabar.
 
 <details>
 <summary><strong>A. Domain sebagai bayangan sebuah kurva pada sumbu masukan</strong></summary>
@@ -319,7 +319,7 @@
 
 **Batas bab:** Penyusunan fungsi model dari kendala geometri atau fisis tuntas di Buku 01 Bab 24.
 
-**Catatan:** Sebuah fungsi disajikan dalam empat wajah, yaitu rumus, tabel, grafik, dan uraian kata, dan bab ini melatih perpindahan antar-wajah itu beserta kesadaran tentang informasi yang hilang pada tiap perpindahan. Pembaca dilatih mengubah tabel menjadi sketsa, mengubah uraian kata menjadi aturan hitung, dan memilih wajah yang paling hemat untuk sebuah pertanyaan tertentu. Kasus batasnya memperlihatkan bahwa satu tabel berhingga dapat diwakili oleh dua rumus yang berbeda di luar baris-barisnya.
+**Catatan:** Sebuah fungsi disajikan dalam empat wajah, yaitu rumus, tabel, grafik, dan uraian kata, dan bab ini melatih perpindahan antar-wajah itu beserta kesadaran tentang informasi yang hilang pada tiap perpindahan, dan pembaca dilatih mengubah tabel menjadi sketsa, mengubah uraian kata menjadi aturan hitung, dan memilih wajah yang paling hemat untuk sebuah pertanyaan tertentu, dan kasus batasnya memperlihatkan bahwa satu tabel berhingga dapat diwakili oleh dua rumus yang berbeda di luar baris-barisnya.
 
 <details>
 <summary><strong>A. Rumus, tabel, grafik, dan uraian kata sebagai empat wajah satu fungsi</strong></summary>
@@ -423,7 +423,7 @@
 
 **Batas bab:** Penulisan nilai mutlak sebagai fungsi sepotong tuntas di Buku 01 Bab 18; akibat kepotongan aturan pada kekontinuan digarap di Buku 03 Bab 10.
 
-**Catatan:** Fungsi sepotong dibaca sebagai daftar aturan yang masing-masing berlaku pada selangnya sendiri, dan bab ini melatih cara menggambar tiap bagian hanya pada selang kekuasaannya serta menandai ujung mana yang diikutkan. Pembaca juga dilatih menuliskan kembali aturan sepotong dari sebuah gambar yang diberikan. Fungsi lantai dihadirkan sebagai aturan sepotong dengan bagian yang tidak berhingga banyaknya, sehingga cara membacanya tidak berhenti pada daftar baris yang tertulis.
+**Catatan:** Fungsi sepotong dibaca sebagai daftar aturan yang masing-masing berlaku pada selangnya sendiri, dan bab ini melatih cara menggambar tiap bagian hanya pada selang kekuasaannya serta menandai ujung mana yang diikutkan, dan pembaca juga dilatih menuliskan kembali aturan sepotong dari sebuah gambar yang diberikan, dan fungsi lantai dihadirkan sebagai aturan sepotong dengan bagian yang tidak berhingga banyaknya, sehingga cara membacanya tidak berhenti pada daftar baris yang tertulis.
 
 <details>
 <summary><strong>A. Bentuk umum sebuah aturan yang berganti pada titik tertentu</strong></summary>
@@ -527,7 +527,7 @@
 
 **Batas bab:** Uji aljabar sifat genap dan ganjil beserta periodisitas tuntas di Buku 01 Bab 14.
 
-**Catatan:** Simetri sebuah kurva terhadap sumbu tegak, terhadap titik asal, dan terhadap garis tegak lain dipakai sebagai alat menghemat pekerjaan melukis, karena separuh kurva menentukan separuh sisanya. Pembaca dilatih mengenali simetri itu dari gambar, mencerminkan separuh kurva yang sudah dilukis, dan membaca tinggi serta letak tiap anak tangga pada sebuah grafik tangga. Sumbu lipat yang bukan sumbu koordinat dihadirkan sebagai kasus batas yang garisnya wajib dicari dari pasangan titiknya.
+**Catatan:** Simetri sebuah kurva terhadap sumbu tegak, terhadap titik asal, dan terhadap garis tegak lain dipakai sebagai alat menghemat pekerjaan melukis, karena separuh kurva menentukan separuh sisanya, dan pembaca dilatih mengenali simetri itu dari gambar, mencerminkan separuh kurva yang sudah dilukis, dan membaca tinggi serta letak tiap anak tangga pada sebuah grafik tangga, dan sumbu lipat yang bukan sumbu koordinat dihadirkan sebagai kasus batas yang garisnya wajib dicari dari pasangan titiknya.
 
 <details>
 <summary><strong>A. Simetri terhadap sumbu tegak dan cara mengenalinya dari gambar</strong></summary>
@@ -582,7 +582,7 @@
 - **Asumsi dan batas:** Simetri kurva sudah dipastikan lebih dulu dan sumbu simetrinya adalah sumbu tegak, sedangkan melukis kurva yang sumbu simetrinya bukan sumbu tegak tidak dibahas di sini karena tuntas di: Subbab E di bab ini pada kasus batas garis tegak lain
 - **Contoh penerapan:** Contoh pertama melukis y = x² − 4 pada selang −2 sampai 2 yang berlaku untuk x real dari separuh kanan (0, −4), (1, −3), dan (2, 0) beserta cerminnya; contoh kedua melukis y = |x| − 1 pada selang −3 sampai 3 yang berlaku untuk x real dari separuh kanan (0, −1), (1, 0), dan (3, 2) beserta cerminnya (−3, 2)
 - **Kesalahan umum:** mencerminkan titik dengan membalik tanda koordinat keduanya sehingga hasilnya adalah cermin titik asal dan bukan cermin sumbu tegak; menggambar ulang separuh kiri dari tabel baru padahal simetrinya sudah memberi separuh itu secara cuma-cuma; melupakan titik yang terletak pada sumbu simetri sehingga kurva tampak terputus di tengah
-- **Keterkaitan:** Simetri terhadap sumbu tegak yang menjadi dasar pelukisan ini dikerjakan di Subbab A di bab ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi contoh utama pelukisan diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Simetri terhadap sumbu tegak yang menjadi dasar pelukisan ini dikerjakan di Subbab A di bab ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi contoh utama pelukisan diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -620,7 +620,7 @@
 - **Asumsi dan batas:** Kurva yang dibahas mempunyai tepat satu garis lipat tegak, sedangkan simetri sebuah kurva terhadap garis miring tidak dibahas di sini karena tuntas di: Buku 01 Bab 9 pada kurva irisan kerucut
 - **Contoh penerapan:** Contoh pertama menentukan garis lipat y = (x − 2)² dari pasangan (1, 1) dan (3, 1) yang berlaku untuk x real sehingga garisnya adalah x = 2; contoh kedua menentukan garis lipat kurva bertitik terendah (5, −1) yang berlaku untuk masukan di sekitar 5 dan memperoleh x = 5 lalu memeriksa pasangan (4, 0) dan (6, 0)
 - **Kesalahan umum:** menganggap setiap parabola simetris terhadap sumbu tegak koordinat sehingga separuh cerminnya dilukis pada tempat yang salah; menentukan garis lipat dari satu titik saja padahal satu titik tidak menentukan cermin mana pun; mencerminkan titik terhadap garis lipat dengan membalik tanda koordinat pertama tanpa mengukur jaraknya ke garis itu
-- **Keterkaitan:** Pergeseran mendatar yang menjelaskan mengapa garis lipat parabola berpindah dari sumbu tegak yang didefinisikan pada Bab 8 buku ini, sedangkan bentuk parabola beserta titik baliknya diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Pergeseran mendatar yang menjelaskan mengapa garis lipat parabola berpindah dari sumbu tegak yang didefinisikan pada Bab 8 buku ini, sedangkan bentuk parabola beserta titik baliknya diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -631,7 +631,7 @@
 
 **Batas bab:** Operasi aljabar pada dua fungsi beserta domain irisannya tuntas di Buku 01 Bab 13.
 
-**Catatan:** Menambah sebuah konstanta pada keluaran memindahkan seluruh kurva sejauh konstanta itu ke arah tegak tanpa mengubah bentuknya sama sekali, dan bab ini melatih pembacaan arah serta besar perpindahan itu dari tanda konstantanya. Pembaca dilatih menggambar kurva hasil tanpa menghitung ulang titiknya dan membaca besar pergeseran dari dua gambar yang diberikan. Pada fungsi yang range-nya terbatas, pergeseran itu memindahkan seluruh selang nilainya tanpa memperlebar selang tersebut.
+**Catatan:** Menambah sebuah konstanta pada keluaran memindahkan seluruh kurva sejauh konstanta itu ke arah tegak tanpa mengubah bentuknya sama sekali, dan bab ini melatih pembacaan arah serta besar perpindahan itu dari tanda konstantanya, dan pembaca dilatih menggambar kurva hasil tanpa menghitung ulang titiknya dan membaca besar pergeseran dari dua gambar yang diberikan, dan pada fungsi yang range-nya terbatas, pergeseran itu memindahkan seluruh selang nilainya tanpa memperlebar selang tersebut.
 
 <details>
 <summary><strong>A. Pengaruh penambahan konstanta pada setiap titik sebuah kurva</strong></summary>
@@ -686,7 +686,7 @@
 - **Asumsi dan batas:** Bentuk kurva asal sudah dikenal dan titik kuncinya terbaca dari gambarnya, sedangkan pengenalan fungsi dasar di dalam sebuah rumus majemuk tidak dibahas di sini karena tuntas di: Bab 19 buku ini yang didefinisikan pada bab sketsa gabungan dari rumus ke gambar
 - **Contoh penerapan:** Contoh pertama menggambar y = x² − 3 yang berlaku untuk x real dengan memindahkan titik terendah (0, 0) ke (0, −3) lalu melukis parabola yang sama; contoh kedua menggambar y = akar(x) + 1 yang berlaku untuk x ≥ 0 dengan memindahkan titik awal (0, 0) ke (0, 1) dan titik (4, 2) ke (4, 3)
 - **Kesalahan umum:** menghitung ulang tabel lengkap untuk kurva hasil padahal bentuknya sama persis dengan kurva asal; memindahkan titik kunci tetapi mengubah kemiringan ruasnya sehingga bentuk hasil berbeda dari asalnya; lupa memindahkan titik potong sumbu sehingga gambar hasil tampak bergeser sebagian saja
-- **Keterkaitan:** Melukis separuh kurva lalu mencerminkannya dengan bantuan simetri dikerjakan di Bab 6 buku ini, sedangkan bentuk kurva akar sebagai fungsi dasar yang digeser diberikan di Buku 01 Bab 17
+- **Keterkaitan:** Melukis separuh kurva lalu mencerminkannya dengan bantuan simetri dikerjakan di Bab 6 buku ini, sedangkan bentuk kurva akar sebagai fungsi dasar yang digeser diberikan di Buku 01 Bab 4
 
 </details>
 
@@ -735,7 +735,7 @@
 
 **Batas bab:** Penyelesaian persamaan dan pertidaksamaan yang mendasari penggantian masukan tuntas di Buku 01 Bab 2.
 
-**Catatan:** Mengganti masukan dengan masukan yang dikurangi sebuah konstanta memindahkan kurva ke arah mendatar, dan bab ini menegaskan alasan arah perpindahan itu berlawanan dengan tanda yang tertulis di dalam kurung. Pembaca dilatih menggambar hasil pergeseran dari grafik dasarnya dan memakai pergeseran mendatar bersama pergeseran tegak pada satu kurva. Pada fungsi yang domainnya tidak utuh, lubang dan ujung domainnya ikut berpindah bersama kurvanya dan tidak boleh digambar tertutup.
+**Catatan:** Mengganti masukan dengan masukan yang dikurangi sebuah konstanta memindahkan kurva ke arah mendatar, dan bab ini menegaskan alasan arah perpindahan itu berlawanan dengan tanda yang tertulis di dalam kurung, dan pembaca dilatih menggambar hasil pergeseran dari grafik dasarnya dan memakai pergeseran mendatar bersama pergeseran tegak pada satu kurva, dan pada fungsi yang domainnya tidak utuh, lubang dan ujung domainnya ikut berpindah bersama kurvanya dan tidak boleh digambar tertutup.
 
 <details>
 <summary><strong>A. Pengaruh penggantian masukan terhadap letak tiap titik sebuah kurva</strong></summary>
@@ -752,7 +752,7 @@
 - **Asumsi dan batas:** Konstanta yang dikurangkan dari masukan berupa bilangan real tetap, sedangkan penentuan domain alami sebuah aturan dari syarat penyebut dan akar tidak dibahas di sini karena tuntas di: Buku 01 Bab 11
 - **Contoh penerapan:** Contoh pertama menggeser y = x² ke kanan 2 satuan yang berlaku untuk x real sehingga titik terendahnya berpindah dari (0, 0) ke (2, 0); contoh kedua menggeser y = akar(x) ke kanan 4 satuan yang berlaku untuk x ≥ 4 sehingga titik awalnya berpindah dari (0, 0) ke (4, 0) dan nilai pada x = 8 menjadi 2
 - **Kesalahan umum:** mengira y sama dengan f(x kurang 2) bergeser ke kiri karena tandanya negatif padahal titik terendahnya berpindah ke kanan; memindahkan keluaran bukannya masukan sehingga kurva naik bukannya bergeser menyamping; mengganti masukan tetapi membiarkan titik terendah pada masukan semula saat menggambarnya
-- **Keterkaitan:** Pergeseran tegak sebagai bandingan arah perpindahan kurva dikerjakan di Bab 7 buku ini, sedangkan domain sebuah fungsi akar yang ikut bergeser bersama kurvanya diberikan di Buku 01 Bab 17
+- **Keterkaitan:** Pergeseran tegak sebagai bandingan arah perpindahan kurva dikerjakan di Bab 7 buku ini, sedangkan domain sebuah fungsi akar yang ikut bergeser bersama kurvanya diberikan di Buku 01 Bab 11
 
 </details>
 
@@ -771,7 +771,7 @@
 - **Asumsi dan batas:** Aturan yang dibahas memuat masukan dalam satu kurung tunggal tanpa perkalian tambahan, sedangkan gabungan pergeseran mendatar dengan skala mendatar tidak dibahas di sini karena tuntas di: Bab 10 buku ini yang didefinisikan pada bab skala mendatar grafik
 - **Contoh penerapan:** Contoh pertama membaca y = (x + 3)² yang berlaku untuk x real sebagai pergeseran ke kiri 3 karena titik terendahnya berada di (−3, 0); contoh kedua membaca y = (x − 5)² yang berlaku untuk x real sebagai pergeseran ke kanan 5 lalu memeriksanya dengan nilai pada x = 5 yang memberi 0 dan pada x = 7 yang memberi 4
 - **Kesalahan umum:** membaca arah pergeseran mendatar sama seperti pergeseran tegak sehingga tanda kurang dibaca sebagai perpindahan ke kiri; memeriksa arah dari satu titik yang keluarannya berubah sehingga titik itu bukan padanan yang sah; menyatakan y sama dengan (x tambah 3) bergeser ke kanan karena melihat tanda tambah tanpa menelusuri titik terendahnya
-- **Keterkaitan:** Arah dan besar pergeseran yang dibaca dari tanda konstanta pada pergeseran tegak dikerjakan di Bab 7 buku ini, sedangkan titik balik sebuah parabola beserta letaknya diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Arah dan besar pergeseran yang dibaca dari tanda konstanta pada pergeseran tegak dikerjakan di Bab 7 buku ini, sedangkan titik balik sebuah parabola beserta letaknya diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -809,7 +809,7 @@
 - **Asumsi dan batas:** Kedua konstanta berupa bilangan tetap dan kurva dasarnya mempunyai titik kunci yang tunggal, sedangkan urutan baku penerapan beberapa transformasi sekaligus tidak dibahas di sini karena tuntas di: Bab 11 buku ini yang didefinisikan pada bab gabungan transformasi dan urutannya
 - **Contoh penerapan:** Contoh pertama menggambar y = (x − 2)² + 3 yang berlaku untuk x real dari titik terendah (2, 3) dan memeriksa nilai 7 pada x = 0; contoh kedua menggambar y = |x + 2| − 1 yang berlaku untuk x real dari titik sudut (−2, −1) dan memeriksa nilai 2 pada x = 1 serta nilai 0 pada x = −3
 - **Kesalahan umum:** menerapkan konstanta luar pada masukan dan konstanta dalam pada keluaran sehingga kedua arah perpindahan tertukar; memindahkan titik kunci hanya menyamping lalu menggambar kurva hasil pada ketinggian asal; membaca titik terendah gabungan sebagai (2, −3) karena tanda konstanta luar dibalik mengikuti kebiasaan mendatar
-- **Keterkaitan:** Urutan baku penerapan beberapa transformasi sekaligus yang didefinisikan pada Bab 11 buku ini menjadi tempat gabungan ini dibakukan, sedangkan bentuk parabola beserta titik baliknya diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Urutan baku penerapan beberapa transformasi sekaligus yang didefinisikan pada Bab 11 buku ini menjadi tempat gabungan ini dibakukan, sedangkan bentuk parabola beserta titik baliknya diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -839,7 +839,7 @@
 
 **Batas bab:** Sifat perkalian bilangan real dan operasi aljabar pada fungsi tuntas di Buku 01 Bab 13.
 
-**Catatan:** Mengalikan keluaran dengan sebuah faktor menjauhkan atau mendekatkan tiap titik kurva terhadap sumbu masukan, dan bab ini membedakan faktor yang lebih besar dari satu sebagai peregangan dari faktor yang lebih kecil sebagai pemapatan. Pembaca dilatih menggambar hasil skala tegak dari sebuah grafik dasar dan membaca faktornya dari dua gambar yang diberikan. Faktor nol dihadirkan sebagai kasus batas yang meratakan seluruh kurva menjadi sumbu masukan itu sendiri.
+**Catatan:** Mengalikan keluaran dengan sebuah faktor a menjauhkan atau mendekatkan tiap titik kurva terhadap sumbu masukan, di mana |a| > 1 memberi peregangan dan 0 < |a| < 1 memberi pemapatan sementara a < 0 menambahkan pencerminan terhadap sumbu masukan, sehingga pembaca dilatih menggambar hasil skala tegak dari sebuah grafik dasar dan membaca faktornya dari dua gambar yang diberikan, dengan a = 0 hanya menghasilkan himpunan {(x, 0) : x pada domain f}, bukan seluruh sumbu masukan kecuali f sendiri datar pada domainnya.
 
 <details>
 <summary><strong>A. Perkalian keluaran dan akibatnya pada jarak tiap titik ke sumbu</strong></summary>
@@ -943,7 +943,7 @@
 
 **Batas bab:** Penggantian peubah pada sebuah persamaan beserta penyelesaiannya tuntas di Buku 01 Bab 2.
 
-**Catatan:** Mengalikan masukan dengan sebuah faktor bekerja terbalik terhadap lebar kurva, dan bab ini menelusuri alasan faktor dua pada masukan memampatkan lebar menjadi separuhnya. Pembaca dilatih menggambar hasil skala mendatar dari grafik dasarnya serta membedakan skala mendatar dari skala tegak pada satu gambar hasil. Faktor negatif pada masukan dihadirkan sebagai kasus batas yang ternyata merupakan gabungan pemapatan dengan pencerminan terhadap sumbu keluaran.
+**Catatan:** Mengalikan masukan dengan sebuah faktor b bekerja terbalik terhadap lebar kurva di mana |b| > 1 memampatkan lebar dan 0 < |b| < 1 meregangkannya sementara b < 0 merupakan gabungan pemapatan dengan pencerminan terhadap sumbu keluaran, sehingga pembaca dilatih menggambar hasil skala mendatar dari grafik dasarnya serta membedakan skala mendatar dari skala tegak pada satu gambar hasil, dengan skala masukan b = 0 ditangani hanya bila f(0) terdefinisi.
 
 <details>
 <summary><strong>A. Perkalian masukan dan perbandingan terbalik pada lebar sebuah kurva</strong></summary>
@@ -998,7 +998,7 @@
 - **Asumsi dan batas:** Faktor skala masukan positif dan bentuk kurva asal dikenal, sedangkan gabungan skala mendatar dengan pergeseran mendatar digarap tersendiri sebagai penerapan urutan baku transformasi dan tidak ada materi yang didelegasikan di subbab ini
 - **Contoh penerapan:** Contoh pertama menggambar y = akar(2x) yang berlaku untuk x ≥ 0 dari kurva y = akar(x) dengan memindahkan titik (4, 2) ke (2, 2); contoh kedua menggambar gelombang yang jarak puncaknya 6 menjadi 12 yang berlaku untuk x real dengan faktor setengah pada masukan lalu memeriksa puncak ketiga tetap pada ketinggian yang sama
 - **Kesalahan umum:** mengalikan ketinggian titik kunci bersama masukannya sehingga kurva hasil berubah pada kedua arah; membiarkan akar kurva pada tempat semula padahal lebar kurva sudah berubah; menggambar kurva hasil lebih lebar untuk faktor yang lebih besar dari satu karena mengikuti kebiasaan skala tegak
-- **Keterkaitan:** Menggambar hasil skala tegak dari sebuah grafik dasar dikerjakan di Bab 9 buku ini sebagai bandingan arah perubahan bentuknya, sedangkan bentuk kurva akar yang menjadi contoh pertama diberikan di Buku 01 Bab 17
+- **Keterkaitan:** Menggambar hasil skala tegak dari sebuah grafik dasar dikerjakan di Bab 9 buku ini sebagai bandingan arah perubahan bentuknya, sedangkan bentuk kurva akar yang menjadi contoh pertama diberikan di Buku 01 Bab 4
 
 </details>
 
@@ -1047,7 +1047,7 @@
 
 **Batas bab:** Dekomposisi sebuah fungsi menjadi komposisi dua fungsi tuntas di Buku 01 Bab 13.
 
-**Catatan:** Beberapa transformasi yang diterapkan sekaligus memerlukan urutan yang disepakati, dan bab ini menetapkan urutan baku itu lalu memperlihatkan dua urutan yang memberi hasil berbeda beserta alasan perbedaannya. Pembaca dilatih menerapkan urutan baku pada sebuah grafik dasar dan menguraikan sebuah gambar menjadi daftar transformasinya. Dua transformasi yang menyentuh koordinat berbeda dihadirkan sebagai kasus batas yang ternyata dapat ditukar tanpa mengubah hasil.
+**Catatan:** Beberapa transformasi yang diterapkan sekaligus memerlukan urutan yang disepakati, dan bab ini menetapkan urutan baku itu lalu memperlihatkan dua urutan yang memberi hasil berbeda beserta alasan perbedaannya, dan pembaca dilatih menerapkan urutan baku pada sebuah grafik dasar dan menguraikan sebuah gambar menjadi daftar transformasinya, dan dua transformasi yang menyentuh koordinat berbeda dihadirkan sebagai kasus batas yang ternyata dapat ditukar tanpa mengubah hasil.
 
 <details>
 <summary><strong>A. Urutan baku penerapan beberapa transformasi sekaligus</strong></summary>
@@ -1064,7 +1064,7 @@
 - **Asumsi dan batas:** Fungsi dasar yang dipakai mempunyai gambar yang dikenal dan keempat konstanta berupa bilangan tetap, sedangkan pengenalan fungsi dasar yang tersamar oleh sebuah faktor sekutu tidak dibahas di sini karena tuntas di: Bab 19 buku ini yang didefinisikan pada bab sketsa gabungan dari rumus ke gambar
 - **Contoh penerapan:** Contoh pertama menerapkan urutan baku pada y = 2(x − 1)² + 3 yang berlaku untuk x real dan memperoleh titik terendah (1, 3) dengan nilai 11 pada x = 3; contoh kedua menerapkan urutan baku pada y = −0,5(x + 2)² + 4 yang berlaku untuk x real dan memperoleh titik tertinggi (−2, 4) dengan nilai 2 pada x = 0
 - **Kesalahan umum:** menerapkan pergeseran lebih dulu lalu skala sehingga konstanta pergeseran ikut terkalikan tanpa disadari; membaca huruf c sebagai arah pergeseran yang searah dengan tandanya padahal pergeseran mendatar berlawanan arah; mencampurkan pencerminan ke dalam kelompok pergeseran sehingga tanda kurva hasil terbalik
-- **Keterkaitan:** Gabungan pergeseran mendatar dan pergeseran tegak pada satu kurva dikerjakan di Bab 8 buku ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi fungsi dasar contoh diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Gabungan pergeseran mendatar dan pergeseran tegak pada satu kurva dikerjakan di Bab 8 buku ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi fungsi dasar contoh diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -1102,7 +1102,7 @@
 - **Asumsi dan batas:** Fungsi dasar digambar dari titik yang sudah diketahui tanpa tabel baru, sedangkan memilih transformasi dari bentuk yang tampak pada sebuah gambar asing digarap tersendiri pada bab sintesis penutup dan tidak ada materi yang didelegasikan di subbab ini
 - **Contoh penerapan:** Contoh pertama menerapkan tiga langkah pada y = x² yang berlaku untuk x real sampai menjadi y = 2(x − 1)² + 3 dengan titik terendah (1, 3); contoh kedua menerapkan skala setengah, cermin, dan geser pada y = x² yang berlaku untuk x real sampai menjadi y = −0,5(x + 2)² + 4 dengan titik tertinggi (−2, 4)
 - **Kesalahan umum:** melompat langsung ke gambar akhir sehingga kesalahan urutan tidak dapat ditunjuk langkahnya; menggeser gambar antara dengan konstanta yang sudah terkalikan oleh skala langkah sebelumnya; lupa mengubah letak titik potong sumbu pada langkah pergeseran mendatar
-- **Keterkaitan:** Menggambar hasil skala tegak dan skala mendatar dari sebuah grafik dasar dikerjakan di Bab 9 dan Bab 10 buku ini, sedangkan titik balik sebuah parabola sebagai titik kunci yang dipindahkan diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Menggambar hasil skala tegak dan skala mendatar dari sebuah grafik dasar dikerjakan di Bab 9 dan Bab 10 buku ini, sedangkan titik balik sebuah parabola sebagai titik kunci yang dipindahkan diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -1151,7 +1151,7 @@
 
 **Batas bab:** Operasi aljabar komposisi beserta dekomposisinya tuntas di Buku 01 Bab 13; pengulangan komposisi sebagai bentuk berulang digarap di Buku 03 Bab 15.
 
-**Catatan:** Komposisi diperlakukan sebagai penerapan dua aturan secara berurutan, dengan keluaran aturan pertama menjadi masukan aturan kedua, dan bab ini melatih pembacaannya dari grafik kedua penyusunnya. Domain komposisi ditentukan dari dua syarat yang berlaku berurutan, bukan dari satu domain saja. Pengulangan komposisi sebuah fungsi terhadap dirinya sendiri diikuti sebagai perjalanan nilai yang dapat menetap, menjauh, atau berosilasi, dan komposisi yang penyusunnya tidak satu-satu dihadirkan sebagai yang tidak dapat dibalik.
+**Catatan:** Komposisi diperlakukan sebagai penerapan dua aturan secara berurutan, dengan keluaran aturan pertama menjadi masukan aturan kedua, dan bab ini melatih pembacaannya dari grafik kedua penyusunnya, dan domain komposisi ditentukan dari dua syarat yang berlaku berurutan, bukan dari satu domain saja, dan pengulangan komposisi sebuah fungsi terhadap dirinya sendiri diikuti sebagai perjalanan nilai yang dapat menetap, menjauh, atau berosilasi, dan komposisi yang penyusunnya tidak satu-satu dihadirkan sebagai yang tidak dapat dibalik.
 
 <details>
 <summary><strong>A. Komposisi sebagai penerapan dua aturan secara berurutan</strong></summary>
@@ -1241,7 +1241,7 @@
 - **Istilah dan definisi:** Fungsi satu-satu adalah fungsi yang tidak pernah memberi keluaran yang sama untuk dua masukan yang berbeda, dan komposisi yang memuat penyusun tidak satu-satu tidak mempunyai aturan balik yang berupa fungsi pada domain penuhnya
 - **Notasi:** g(x) = x² memberi g(−2) = 4 dan g(2) = 4 dari dua masukan berbeda; komposisi g sesudah f dengan f(x) = x + 1 memberi nilai 9 pada masukan 2 dan juga pada masukan −4 karena f(−4) = −3 lalu (−3)² = 9
 - **Persamaan atau metode:** pertama cari dua masukan yang dilipat penyusun tidak satu-satu yaitu −2 dan 2 yang sama-sama memberi 4 pada x², lalu susun komposisinya dan hitung pada masukan 2 sehingga f(2) = 3 dan g(3) = 9, kemudian cari masukan kedua yang memberi hasil sama yaitu −4 dengan f(−4) = −3 dan g(−3) = 9, selanjutnya nyatakan bahwa arah baliknya mempunyai dua calon masukan, dan simpulkan bahwa komposisi itu tidak dapat dibalik pada domain penuh
-- **Asumsi dan batas:** Penyusun yang dibahas tidak satu-satu pada seluruh bilangan real, sedangkan pembatasan domain agar sebuah parabola dapat dibalik beserta cabang akarnya tidak dibahas di sini karena tuntas di: Buku 01 Bab 12 pada syarat keabsahan pemisahan cabang
+- **Asumsi dan batas:** Penyusun yang dibahas tidak satu-satu pada seluruh bilangan real, sedangkan pembatasan domain agar sebuah parabola dapat dibalik beserta cabang akarnya tidak dibahas di sini karena tuntas di: Buku 01 Bab 19 pada restriksi domain fungsi invers
 - **Contoh penerapan:** Contoh pertama menunjukkan komposisi g sesudah f dengan f(x) = x + 1 dan g(x) = x² yang berlaku untuk x real memberi 9 pada masukan 2 dan pada masukan −4; contoh kedua menunjukkan aturan |x| sesudah dikuadratkan yang berlaku untuk x real memberi 4 pada masukan −2 dan 2 sehingga arah baliknya tidak tunggal
 - **Kesalahan umum:** menganggap setiap komposisi dapat dibalik dengan menukar urutan dan membalik tiap penyusun tanpa memeriksa sifat satu-satunya; menyatakan parabola dapat dibalik pada seluruh bilangan real karena rumusnya dapat ditulis terbalik secara simbolik; mengira dua masukan yang memberi keluaran sama adalah kesalahan hitung dan bukan sifat penyusunnya
 - **Keterkaitan:** Komposisi sebagai penerapan dua aturan secara berurutan dikerjakan di Subbab A di bab ini, sedangkan relasi yang gagal menjadi fungsi beserta uji garis tegaknya diberikan di Buku 01 Bab 12
@@ -1255,7 +1255,7 @@
 
 **Batas bab:** Sifat aljabar nilai mutlak tuntas di Buku 01 Bab 2; penulisannya sebagai aturan sepotong tuntas di Buku 01 Bab 18.
 
-**Catatan:** Pencerminan terhadap kedua sumbu ditetapkan sebagai perkalian negatif pada keluaran dan sebagai penggantian tanda pada masukan, lalu dua peletakan nilai mutlak pada sebuah aturan dibedakan akibatnya pada gambar. Nilai mutlak pada keluaran melipat bagian kurva yang berada di bawah sumbu ke atas, sedangkan nilai mutlak pada masukan melipat bagian kanan kurva ke sisi kiri. Titik sudut tajam tempat dua bagian kurva bertemu dihadirkan sebagai ciri bentuk yang khas dari nilai mutlak.
+**Catatan:** Pencerminan terhadap kedua sumbu ditetapkan sebagai perkalian negatif pada keluaran dan sebagai penggantian tanda pada masukan, lalu dua peletakan nilai mutlak pada sebuah aturan dibedakan akibatnya pada gambar, dan nilai mutlak pada keluaran melipat bagian kurva yang berada di bawah sumbu ke atas, sedangkan nilai mutlak pada masukan melipat bagian kanan kurva ke sisi kiri, dan titik sudut tajam tempat dua bagian kurva bertemu dihadirkan sebagai ciri bentuk yang khas dari nilai mutlak.
 
 <details>
 <summary><strong>A. Pencerminan terhadap sumbu mendatar sebagai perkalian negatif pada keluaran</strong></summary>
@@ -1291,7 +1291,7 @@
 - **Asumsi dan batas:** Kurva asal yang dicerminkan tidak harus simetris dan domain hasilnya ditulis ulang sesudah pencerminan, sedangkan uji aljabar sifat genap untuk kurva yang tidak berubah oleh pencerminan ini tidak dibahas di sini karena tuntas di: Buku 01 Bab 14
 - **Contoh penerapan:** Contoh pertama mencerminkan y = akar(x) yang berlaku untuk x ≤ 0 sesudah dicerminkan dan memperoleh cabang yang melalui (−4, 2); contoh kedua mencerminkan parabola bertitik terendah (2, 0) yang berlaku untuk x real sehingga titik terendahnya berpindah ke (−2, 0) dan titik (4, 4) berpindah ke (−4, 4)
 - **Kesalahan umum:** membalik tanda ketinggian padahal cerminnya adalah sumbu tegak sehingga kurva terbalik arah bukanya; menuliskan domain hasil pencerminan tetap x ≥ 0 padahal cabangnya kini membuka ke kiri untuk x ≤ 0; menganggap setiap kurva berubah gambarnya oleh pencerminan ini padahal kurva yang simetris terhadap sumbu itu berimpit dengan dirinya
-- **Keterkaitan:** Simetri terhadap sumbu tegak yang menjelaskan kurva yang tidak berubah oleh pencerminan ini dikerjakan di Bab 6 buku ini, sedangkan domain sebuah fungsi akar yang berasal dari syarat di dalam akarnya diberikan di Buku 01 Bab 17
+- **Keterkaitan:** Simetri terhadap sumbu tegak yang menjelaskan kurva yang tidak berubah oleh pencerminan ini dikerjakan di Bab 6 buku ini, sedangkan domain sebuah fungsi akar yang berasal dari syarat di dalam akarnya diberikan di Buku 01 Bab 11
 
 </details>
 
@@ -1359,7 +1359,7 @@
 
 **Batas bab:** Nilai fungsi trigonometri dalam radian tuntas di Buku 01 Bab 15; identitas kerja kalkulus tuntas di Buku 01 Bab 16.
 
-**Catatan:** Grafik sinus dan kosinus ditransformasikan melalui tiga parameter yang masing-masing mengatur tinggi gelombang, lebar pengulangannya, dan letak awalnya, dan bab ini melatih pembacaan ketiga parameter itu dari sebuah gambar. Pembaca dilatih menyusun persamaan sebuah gelombang dari gambarnya dengan membaca garis tengah lebih dulu sebelum amplitudonya. Gelombang yang garis tengahnya berpindah dari sumbu masukan dihadirkan sebagai kasus batas yang mengubah cara amplitudo dibaca.
+**Catatan:** Grafik sinus dan kosinus ditransformasikan melalui tiga parameter yang masing-masing mengatur tinggi gelombang, lebar pengulangannya, dan letak awalnya, dan bab ini melatih pembacaan ketiga parameter itu dari sebuah gambar, dan pembaca dilatih menyusun persamaan sebuah gelombang dari gambarnya dengan membaca garis tengah lebih dulu sebelum amplitudonya, dan gelombang yang garis tengahnya berpindah dari sumbu masukan dihadirkan sebagai kasus batas yang mengubah cara amplitudo dibaca.
 
 <details>
 <summary><strong>A. Amplitudo sebagai skala tegak pada sebuah gelombang</strong></summary>
@@ -1463,7 +1463,7 @@
 
 **Batas bab:** Perilaku grafik berupa akar, multiplisitas, dan ujung kurva tuntas di Buku 01 Bab 20.
 
-**Catatan:** Arah kerja bab ini terbalik dari menggambar, yaitu membaca sebuah gambar lalu menuliskan aturan yang menghasilkannya dengan memilih fungsi dasar beserta transformasinya. Titik kunci gambar dipakai sebagai penentu besar tiap transformasi, dan aturan yang diperoleh wajib diuji pada titik yang tidak dipakai saat menyusunnya. Dua aturan berbeda yang gambarnya sama pada sebuah selang terbatas dihadirkan untuk menegaskan bahwa persamaan dari gambar hanya sah pada selang tempat gambar itu diberikan.
+**Catatan:** Arah kerja bab ini terbalik dari menggambar, yaitu membaca sebuah gambar lalu menuliskan aturan yang menghasilkannya dengan memilih fungsi dasar beserta transformasinya, dan titik kunci gambar dipakai sebagai penentu besar tiap transformasi, dan aturan yang diperoleh wajib diuji pada titik yang tidak dipakai saat menyusunnya, dan dua aturan berbeda yang gambarnya sama pada sebuah selang terbatas dihadirkan untuk menegaskan bahwa persamaan dari gambar hanya sah pada selang tempat gambar itu diberikan.
 
 <details>
 <summary><strong>A. Memilih fungsi dasar dari bentuk keseluruhan sebuah gambar</strong></summary>
@@ -1480,7 +1480,7 @@
 - **Asumsi dan batas:** Gambar yang dibaca adalah gambar satu fungsi dasar yang ditransformasikan, sedangkan perilaku ujung kurva polinomial beserta multiplisitas akarnya tidak dibahas di sini karena tuntas di: Buku 01 Bab 20
 - **Contoh penerapan:** Contoh pertama memilih parabola untuk gambar bertitik terendah (2, −1) yang berlaku untuk x real karena kedua cabangnya lengkung dan simetris; contoh kedua memilih nilai mutlak untuk gambar bertitik sudut (−1, 3) yang berlaku untuk x real karena kedua cabangnya garis lurus yang bertemu patah
 - **Kesalahan umum:** memilih fungsi dasar dari satu titik yang tampak tanpa memeriksa bentuk kedua cabangnya; mempertahankan parabola untuk gambar yang cabangnya lurus karena titik terendahnya kebetulan sama; memilih bentuk dasar yang ujung-ujungnya naik padahal gambar yang diberikan kedua ujungnya turun
-- **Keterkaitan:** Mengenali fungsi dasar di dalam sebuah rumus majemuk yang didefinisikan pada Bab 19 buku ini dari arah yang berlawanan, sedangkan bentuk parabola beserta titik baliknya diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Mengenali fungsi dasar di dalam sebuah rumus majemuk yang didefinisikan pada Bab 19 buku ini dari arah yang berlawanan, sedangkan bentuk parabola beserta titik baliknya diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -1499,7 +1499,7 @@
 - **Asumsi dan batas:** Gambar mempunyai titik kunci yang terlihat jelas dan satu titik biasa yang bertanda, sedangkan pembacaan skala sebuah sumbu dari dua titik bertanda tidak dibahas di sini karena tuntas di: Bab 2 buku ini pada kalibrasi pembacaan grafik
 - **Contoh penerapan:** Contoh pertama menentukan pergeseran kanan 2 dan turun 1 serta skala 2 yang berlaku untuk x real dari titik (2, −1) dan (0, 7); contoh kedua menentukan pergeseran kiri 1 dan naik 3 serta skala 2 yang berlaku untuk x real dari titik sudut (−1, 3) dan titik (1, 7) pada gambar nilai mutlak
 - **Kesalahan umum:** menentukan skala dari ketinggian mutlak sebuah titik tanpa mengurangkan ketinggian titik kuncinya; memakai titik kunci kedua yang sebenarnya menyimpan informasi yang sama sehingga skalanya tetap tidak tentu; membaca pergeseran mendatar dari titik potong sumbu yang sudah ikut berpindah karena skala
-- **Keterkaitan:** Titik kunci sebagai penentu besar tiap transformasi pada sebuah gelombang dikerjakan di Bab 14 buku ini, sedangkan titik balik sebuah parabola beserta cara menemukannya dari rumus diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Titik kunci sebagai penentu besar tiap transformasi pada sebuah gelombang dikerjakan di Bab 14 buku ini, sedangkan titik balik sebuah parabola beserta cara menemukannya dari rumus diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -1518,7 +1518,7 @@
 - **Asumsi dan batas:** Fungsi dasar dan ketiga konstanta sudah terbaca dari dua subbab sebelumnya, sedangkan menguji aturan yang diperoleh pada titik yang tidak dipakai tidak dibahas di sini karena tuntas di: Subbab D di bab ini
 - **Contoh penerapan:** Contoh pertama menyusun y = 2(x − 2)² − 1 yang berlaku untuk x real dari parabola bertitik terendah (2, −1) dan titik (0, 7); contoh kedua menyusun y = 2|x + 1| + 3 yang berlaku untuk x real dari gambar nilai mutlak bertitik sudut (−1, 3) dan titik (1, 7) lalu memeriksa nilai 5 pada x = 0
 - **Kesalahan umum:** menuliskan pergeseran mendatar dengan tanda yang searah dengan perpindahan titik kuncinya; menempatkan skala di dalam kurung masukan padahal yang terbaca adalah skala pada keluaran; berhenti pada kerangka bentuk tanpa mengisi seluruh hurufnya sehingga aturan belum dapat diuji
-- **Keterkaitan:** Urutan baku penerapan beberapa transformasi sekaligus dikerjakan di Bab 11 buku ini, sedangkan bentuk umum parabola dalam kedudukan titik terendahnya diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Urutan baku penerapan beberapa transformasi sekaligus dikerjakan di Bab 11 buku ini, sedangkan bentuk umum parabola dalam kedudukan titik terendahnya diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -1567,7 +1567,7 @@
 
 **Batas bab:** Operasi aljabar fungsi beserta dekomposisinya secara simbolik tuntas di Buku 01 Bab 13.
 
-**Catatan:** Operasi aljabar pada dua fungsi dibaca langsung dari kedua grafiknya dengan menjumlahkan dan mengalikan tinggi kedua kurva pada tiap masukan yang sama, tanpa menurunkan rumus apa pun. Domain hasil operasi ditetapkan sebagai irisan domain kedua penyusunnya, dan sketsa hasil operasi dibangun dari masukan-masukan yang menentukan bentuknya. Hasil kali dua kurva yang keduanya menuju nol pada titik yang sama dihadirkan sebagai kasus batas yang menyentuh sumbu tanpa berpindah tanda.
+**Catatan:** Operasi aljabar pada dua fungsi dibaca langsung dari kedua grafiknya dengan menjumlahkan dan mengalikan tinggi kedua kurva pada tiap masukan yang sama tanpa menurunkan rumus apa pun, domain hasil operasi ditetapkan sebagai irisan domain kedua penyusunnya, dan sketsa hasil operasi dibangun dari masukan-masukan yang menentukan bentuknya, dengan kesimpulan hasil kali menyentuh nol bersama dibatasi pada dua faktor yang masing-masing berubah tanda atau polinomial dengan jumlah multiplisitas genap — lawan contoh f = x dan g = x² menghasilkan fg = x³ yang tetap memotong sumbu — sehingga kasus batasnya tetap dibaca dari perpindahan tanda kedua penyusun.
 
 <details>
 <summary><strong>A. Menjumlahkan tinggi dua kurva pada tiap masukan yang sama</strong></summary>
@@ -1603,7 +1603,7 @@
 - **Asumsi dan batas:** Kedua kurva digambar pada skala yang sama dan akarnya terbaca dari titik potongnya dengan sumbu, sedangkan perkalian dua fungsi secara simbolik beserta pemfaktorannya tidak dibahas di sini karena tuntas di: Buku 01 Bab 13
 - **Contoh penerapan:** Contoh pertama mengalikan garis x − 1 dan x + 1 pada x = 3 yang berlaku untuk x real dan memperoleh 8 dengan titik nol pada −1 dan 1; contoh kedua mengalikan kurva yang tingginya 3 dengan kurva yang tingginya −2 pada masukan yang sama yang berlaku untuk masukan pada irisan domain keduanya dan memperoleh ketinggian −6
 - **Kesalahan umum:** menjumlahkan akar kedua penyusun untuk memperoleh akar hasil kali padahal hasil kali nol bila salah satu faktornya nol; mengabaikan tanda kedua ketinggian sehingga hasil kali dua ketinggian negatif dinyatakan negatif; menggambar hasil kali sebagai garis lurus karena kedua penyusunnya masing-masing garis lurus
-- **Keterkaitan:** Menjumlahkan tinggi dua kurva pada tiap masukan yang sama dikerjakan di Subbab A di bab ini, sedangkan pemfaktoran sebuah bentuk kuadrat beserta akarnya diberikan di Buku 01 Bab 7
+- **Keterkaitan:** Menjumlahkan tinggi dua kurva pada tiap masukan yang sama dikerjakan di Subbab A di bab ini, sedangkan pemfaktoran sebuah bentuk kuadrat beserta akarnya diberikan di Buku 01 Bab 5–6
 
 </details>
 
@@ -1660,7 +1660,7 @@
 - **Asumsi dan batas:** Kedua penyusun melalui akar yang sama dan terbaca ketinggiannya di dekat akar itu, sedangkan pemakaian grafik sebagai alat periksa hasil numerik dan aljabar tidak dibahas di sini karena tuntas di: Bab 20 buku ini yang didefinisikan pada bab grafik sebagai alat periksa hasil
 - **Contoh penerapan:** Contoh pertama menghitung hasil kali dua garis yang sama-sama nol pada x = 1 yang berlaku untuk x real dan memperoleh 0,01 pada x = 1,1 serta pada x = 0,9; contoh kedua membandingkan hasil kali itu dengan hasil kali satu garis dan kurva yang tidak nol di sana yang berlaku untuk x real dan memperoleh perubahan tanda pada akar yang sama
 - **Kesalahan umum:** menyatakan hasil kali dua kurva yang menuju nol ikut menuju nol dengan kecepatan yang sama seperti penyusunnya; menggambar hasil kali memotong sumbu pada akar bersama padahal kedua faktornya berpindah tanda bersamaan; menganggap akar bersama tidak terlihat pada hasil kali karena tidak ada perpindahan tanda di sana
-- **Keterkaitan:** Grafik sebagai alat periksa hasil numerik dan aljabar yang didefinisikan pada Bab 20 buku ini menjadi tempat perilaku akar bersama ini dipakai memeriksa, sedangkan pemfaktoran sebuah bentuk kuadrat beserta akarnya diberikan di Buku 01 Bab 7
+- **Keterkaitan:** Grafik sebagai alat periksa hasil numerik dan aljabar yang didefinisikan pada Bab 20 buku ini menjadi tempat perilaku akar bersama ini dipakai memeriksa, sedangkan pemfaktoran sebuah bentuk kuadrat beserta akarnya diberikan di Buku 01 Bab 5–6
 
 </details>
 
@@ -1671,7 +1671,7 @@
 
 **Batas bab:** Keberadaan limit pada fungsi berosilasi beserta teorema apit tuntas di Buku 03 Bab 6; perilaku osilasi tanpa redaman tuntas di Buku 03 Bab 12.
 
-**Catatan:** Grafik yang nilainya berulang naik turun dibaca dari puncak, lembah, dan jarak antar-puncaknya, dan bab ini membedakan osilasi yang amplitudonya tetap dari yang amplitudonya mengecil maupun yang semakin rapat mendekati sebuah titik. Pembaca dilatih membaca kekerapan pengulangan dari sebuah gambar dan menyatakan dengan tegas kesimpulan apa saja yang tidak boleh ditarik dari gambar semacam itu. Bab ini adalah rujukan utama buku lain untuk pembacaan grafik berosilasi, jadi batas kesimpulannya dinyatakan berulang kali dengan sengaja.
+**Catatan:** Grafik yang nilainya berulang naik turun dibaca dari puncak, lembah, dan jarak antar-puncaknya, dan bab ini membedakan osilasi yang amplitudonya tetap dari yang amplitudonya mengecil maupun yang semakin rapat mendekati sebuah titik, dan pembaca dilatih membaca kekerapan pengulangan dari sebuah gambar dan menyatakan dengan tegas kesimpulan apa saja yang tidak boleh ditarik dari gambar semacam itu, dan bab ini adalah rujukan utama buku lain untuk pembacaan grafik berosilasi, jadi batas kesimpulannya dinyatakan berulang kali dengan sengaja.
 
 <details>
 <summary><strong>A. Puncak, lembah, dan jarak antar-puncak pada sebuah gelombang</strong></summary>
@@ -1775,7 +1775,7 @@
 
 **Batas bab:** Titik lubang terhapuskan pada fungsi rasional tuntas di Buku 01 Bab 21; penggolongan jenis diskontinuitas digarap di Buku 03 Bab 9 dan Buku 03 Bab 10.
 
-**Catatan:** Dua cacat gambar yang wajib ditandai dengan benar dibakukan di sini, yaitu titik yang dikecualikan dengan lingkaran terbuka dan loncatan sebagai dua ujung kurva yang terpisah ke arah tegak. Pembaca dilatih membedakan lingkaran penuh dari lingkaran terbuka pada satu masukan yang sama dan membaca cacat pada sketsa yang dibuat orang lain. Sebuah grafik yang memuat lubang dan loncatan sekaligus pada dua masukan berbeda dihadirkan sebagai kasus batas yang menuntut dua lambang yang tidak tertukar.
+**Catatan:** Dua cacat gambar yang wajib ditandai dengan benar dibakukan di sini, yaitu titik yang dikecualikan dengan lingkaran terbuka dan loncatan sebagai dua ujung kurva yang terpisah ke arah tegak, dan pembaca dilatih membedakan lingkaran penuh dari lingkaran terbuka pada satu masukan yang sama dan membaca cacat pada sketsa yang dibuat orang lain, dan sebuah grafik yang memuat lubang dan loncatan sekaligus pada dua masukan berbeda dihadirkan sebagai kasus batas yang menuntut dua lambang yang tidak tertukar.
 
 <details>
 <summary><strong>A. Lingkaran terbuka sebagai tanda sebuah titik yang dikecualikan</strong></summary>
@@ -1879,7 +1879,7 @@
 
 **Batas bab:** Analisis kualitatif berupa kemonotonan, kecekungan, dan asimtot sebagai alat sketsa tuntas di Buku 06 Bab 3 sampai Buku 06 Bab 8.
 
-**Catatan:** Satu alur kerja utuh mengubah sebuah rumus menjadi sketsa yang dapat dipercaya dengan mengenali fungsi dasarnya, menerapkan transformasinya menurut urutan baku, lalu menandai titik-titik kuncinya sebelum kurva dilukis. Sketsa yang selesai diperiksa dengan beberapa titik uji yang tidak dipakai saat menandainya. Rumus yang fungsi dasarnya tersamar oleh sebuah faktor sekutu dihadirkan sebagai kasus batas, karena sketsanya yang benar bergantung pada syarat yang menyertai penyederhanaannya.
+**Catatan:** Satu alur kerja utuh mengubah sebuah rumus menjadi sketsa yang dapat dipercaya dengan mengenali fungsi dasarnya, menerapkan transformasinya menurut urutan baku, lalu menandai titik-titik kuncinya sebelum kurva dilukis, dan sketsa yang selesai diperiksa dengan beberapa titik uji yang tidak dipakai saat menandainya, dan Rumus yang fungsi dasarnya tersamar oleh sebuah faktor sekutu dihadirkan sebagai kasus batas, karena sketsanya yang benar bergantung pada syarat yang menyertai penyederhanaannya.
 
 <details>
 <summary><strong>A. Mengenali fungsi dasar di dalam sebuah rumus majemuk</strong></summary>
@@ -1983,7 +1983,7 @@
 
 **Batas bab:** Akibat galat penyederhanaan tanpa syarat domain pada pecahan aljabar tuntas di Buku 01 Bab 7; pada titik lubang tuntas di Buku 01 Bab 21.
 
-**Catatan:** Sebuah gambar dipakai sebagai pemeriksa silang atas hasil numerik dan aljabar, dengan membayangkan bentuk yang diharapkan sebelum menghitung lalu memperkirakan tanda dan besaran hasilnya dari sketsa. Galat penyederhanaan yang mengubah bentuk grafik dikenali dengan membandingkan gambar sebelum dan sesudah langkah yang dicurigai. Batas gambar sebagai alat periksa dinyatakan dengan tegas, dan hasil hitungan yang benar tetapi gambarnya menyesatkan karena pemotongan sumbu dihadirkan sebagai penutupnya.
+**Catatan:** Sebuah gambar dipakai sebagai pemeriksa silang atas hasil numerik dan aljabar, dengan membayangkan bentuk yang diharapkan sebelum menghitung lalu memperkirakan tanda dan besaran hasilnya dari sketsa, dan galat penyederhanaan yang mengubah bentuk grafik dikenali dengan membandingkan gambar sebelum dan sesudah langkah yang dicurigai, dan batas gambar sebagai alat periksa dinyatakan dengan tegas, dan hasil hitungan yang benar tetapi gambarnya menyesatkan karena pemotongan sumbu dihadirkan sebagai penutupnya.
 
 <details>
 <summary><strong>A. Bentuk yang diharapkan dari sebuah aturan sebelum dihitung</strong></summary>
@@ -2000,7 +2000,7 @@
 - **Asumsi dan batas:** Aturan yang diramal ditulis dalam bentuk gabungan transformasi dari fungsi dasar yang dikenal, sedangkan memperkirakan tanda dan besaran sebuah hasil dari sketsanya tidak dibahas di sini karena tuntas di: Subbab B di bab ini
 - **Contoh penerapan:** Contoh pertama meramalkan y = 2(x − 1)² + 3 yang berlaku untuk x real sebagai parabola bertitik terendah (1, 3) yang tidak memotong sumbu masukan; contoh kedua meramalkan y = akar(x − 4) + 1 yang berlaku untuk x ≥ 4 sebagai cabang naik melambat bertitik awal (4, 1) yang tidak pernah berada di bawah ketinggian 1
 - **Kesalahan umum:** menghitung lebih dulu tanpa ramalan apa pun sehingga hasil yang mustahil bentuknya diterima begitu saja; meramalkan bentuk dari satu suku rumus dan bukan dari fungsi dasar berikut transformasinya; menyatakan ramalan yang terlalu rinci sehingga perbedaan kecil pada gambar dianggap kesalahan hitung
-- **Keterkaitan:** Mengenali fungsi dasar di dalam sebuah rumus majemuk dikerjakan di Bab 19 buku ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi fungsi dasar paling sering diramal diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Mengenali fungsi dasar di dalam sebuah rumus majemuk dikerjakan di Bab 19 buku ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi fungsi dasar paling sering diramal diberikan di Buku 01 Bab 9
 
 </details>
 
@@ -2087,7 +2087,7 @@
 
 **Batas bab:** Fungsi model dari kendala geometri atau fisis tuntas di Buku 01 Bab 24; pencocokan kuadrat terkecil beserta galat numeriknya tidak digarap di buku ini.
 
-**Catatan:** Sebuah bentuk dasar beserta transformasinya dipilih agar cocok dengan sekumpulan titik pengamatan, dan kecocokan itu dinilai dari sisa yang tampak pada gambar tanpa menunggu ukuran yang lebih berat. Pembaca dilatih menentukan pergeseran dan skala dari titik-titik terpilih, menuliskan rentang data bersama aturan yang diperoleh, dan menolak memperumum aturan itu keluar dari rentang pengamatannya. Sebaran yang cocok pada satu rentang dan melenceng pada rentang lain dihadirkan sebagai alasan mempersempit keberlakuan.
+**Catatan:** Sebuah bentuk dasar beserta transformasinya dipilih agar cocok dengan sekumpulan titik pengamatan, dan kecocokan itu dinilai dari sisa yang tampak pada gambar tanpa menunggu ukuran yang lebih berat, dan pembaca dilatih menentukan pergeseran dan skala dari titik-titik terpilih, menuliskan rentang data bersama aturan yang diperoleh, dan menolak memperumum aturan itu keluar dari rentang pengamatannya, dan sebaran yang cocok pada satu rentang dan melenceng pada rentang lain dihadirkan sebagai alasan mempersempit keberlakuan.
 
 <details>
 <summary><strong>A. Sebaran titik dan bentuk dasar yang paling mungkin mewakilinya</strong></summary>
@@ -2191,7 +2191,7 @@
 
 **Batas bab:** Bab ini tidak menambah konsep baru dan tidak mengulang penurunan; bahan latihannya disusun dari Bab 1 sampai Bab 21 buku ini dan dari alat baca grafik Buku 01.
 
-**Catatan:** Seluruh alat buku ini disatukan dalam satu peta keputusan yang memilih transformasi dari bentuk yang tampak, menuliskan aturan sebuah grafik beserta syarat keberlakuannya, dan menelaah satu fungsi dari gambar sampai persamaan lalu kembali ke gambar. Sembilan sketsa keliru dihadirkan dengan titik kegagalan masing-masing yang berbeda supaya penilaian sebuah sketsa selalu menunjuk langkah yang gagal dan bukan sekadar menyatakan salah. Bab ini tidak menambah konsep baru, dan grafik yang seluruh transformasinya saling meniadakan dihadirkan sebagai kasus batas penutup.
+**Catatan:** Seluruh alat buku ini disatukan dalam satu peta keputusan yang memilih transformasi dari bentuk yang tampak, menuliskan aturan sebuah grafik beserta syarat keberlakuannya, dan menelaah satu fungsi dari gambar sampai persamaan lalu kembali ke gambar, dan sembilan sketsa keliru dihadirkan dengan titik kegagalan masing-masing yang berbeda supaya penilaian sebuah sketsa selalu menunjuk langkah yang gagal dan bukan sekadar menyatakan salah, dan bab ini tidak menambah konsep baru, dan grafik yang seluruh transformasinya saling meniadakan dihadirkan sebagai kasus batas penutup.
 
 <details>
 <summary><strong>A. Peta keputusan memilih transformasi dari bentuk yang tampak</strong></summary>
@@ -2208,7 +2208,7 @@
 - **Asumsi dan batas:** Gambar yang dinilai berasal dari satu fungsi dasar yang ditransformasikan, sedangkan memilih transformasi dan menilai sketsa pada bab ini adalah gabungan alat bab-bab sebelumnya dan tidak ada materi yang didelegasikan ke bab lain dari buku ini
 - **Contoh penerapan:** Contoh pertama menjalankan peta keputusan pada gambar nilai mutlak bertitik sudut (1, 3) yang berlaku untuk x real dan memperoleh y = −2|x − 1| + 3; contoh kedua menjalankan peta yang sama pada parabola bertitik terendah (2, −1) yang berlaku untuk x real dan memperoleh y = 2(x − 2)² − 1 dari titik (0, 7)
 - **Kesalahan umum:** menjawab pertanyaan skala sebelum fungsi dasar dan titik kuncinya tetap sehingga skala yang terbaca tercampur pergeseran; melompati pertanyaan yang jawabannya tidak tampak lalu menebak transformasi yang seharusnya ditentukan olehnya; memakai peta keputusan sebagai daftar langkah menggambar sehingga urutan pengerjaan gambarnya kacau
-- **Keterkaitan:** Memilih fungsi dasar dari bentuk keseluruhan sebuah gambar dikerjakan di Bab 15 buku ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi contoh peta keputusan diberikan di Buku 01 Bab 8
+- **Keterkaitan:** Memilih fungsi dasar dari bentuk keseluruhan sebuah gambar dikerjakan di Bab 15 buku ini, sedangkan bentuk parabola beserta titik baliknya yang menjadi contoh peta keputusan diberikan di Buku 01 Bab 9
 
 </details>
 

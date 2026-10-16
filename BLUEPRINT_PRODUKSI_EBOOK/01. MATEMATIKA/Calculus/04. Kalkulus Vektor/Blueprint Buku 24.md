@@ -129,7 +129,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik: Parametrisasi Lintasan dan Perhitungan Kerja</strong></summary>
 
 **Catatan:** Bab ini menyajikan soal yang menuntut pemilihan cepat antara kerja, sirkulasi, dan estimasi.
 
@@ -145,6 +145,6 @@
 <details>
 <summary><strong>Bab 21: Studi Kasus: Menghitung Kerja pada Sistem Lintasan Majemuk</strong></summary>
 
-**Catatan:** Bab ini menuntun perhitungan kerja pada lintasan berpotongan beberapa segmen dan lengkung.
+**Catatan:** Bab ini menuntun perhitungan kerja pada lintasan berpotongan beberapa segmen dan lengkung. Spesifikasi kasus: satu lintasan majemuk dengan parametrisasi dan hasil kerja yang diserahkan.
 
 </details>

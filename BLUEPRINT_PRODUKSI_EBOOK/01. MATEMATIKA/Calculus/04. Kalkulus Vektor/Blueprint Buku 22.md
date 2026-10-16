@@ -138,6 +138,6 @@
 <details>
 <summary><strong>Bab 20: Studi Kasus: Membaca dan Menyusun Medan dari Konteks Fisika</strong></summary>
 
-**Catatan:** Bab ini menuntun penyusunan medan dari data situasi fisik beserta verifikasi dimensinya.
+**Catatan:** Bab ini menuntun penyusunan medan dari data situasi fisik beserta verifikasi dimensinya. Spesifikasi kasus: satu medan gaya terdefinisi beserta lintasan, tegak lurus, dan hasil akhir yang diserahkan.
 
 </details>

@@ -19,28 +19,28 @@
 <details>
 <summary><strong>Bab 3: Uji Konservatif pada Dua Dimensi</strong></summary>
 
-**Catatan:** Bab ini memakai kesejajaran turunan silang P dan Q untuk menguji sifat konservatif dua dimensi.
+**Catatan:** Bab ini memakai kesejajaran turunan silang P dan Q untuk menguji sifat konservatif dua dimensi. Syaratnya domain terbuka simpel-terhubung dengan turunan parsial P dan Q berkelanjutan sebagaimana yang dipakai.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Uji Curl Nol sebagai Syarat Konservatif</strong></summary>
 
-**Catatan:** Bab ini memakai hasil kali vektor nol sebagai uji konservatif tiga dimensi.
+**Catatan:** Bab ini memakai hasil kali vektor nol sebagai uji konservatif tiga dimensi. Kecukupan tiga dimensi menuntut curl F = 0 pada domain bersyarat, bukan sekadar kebetulan nilai.
 
 </details>
 
 <details>
 <summary><strong>Bab 5: Domain Simpel Terhubung dan Kelengkungan Jalur</strong></summary>
 
-**Catatan:** Bab ini menjelaskan mengapa bentuk domain menentukan keabsahan uji curl nol.
+**Catatan:** Bab ini menjelaskan mengapa bentuk domain menentukan keabsahan uji curl nol. Domain harus terbuka simpel-terhubung; kebergantungan pada bentuk domain menjadi syarat kecukupan uji.
 
 </details>
 
 <details>
 <summary><strong>Bab 6: Langkah Menemukan Potensial Skalar</strong></summary>
 
-**Catatan:** Bab ini menurunkan potensial melalui integrasi parsial bertahap beserta penentuan fungsi sisa.
+**Catatan:** Bab ini menurunkan potensial melalui integrasi terhadap satu peubah lebih dulu, lalu menentukan fungsi sisa dari parsialnya — bukan lewat rumus parsial u dv.
 
 </details>
 
@@ -124,6 +124,6 @@
 <details>
 <summary><strong>Bab 18: Studi Kasus: Menghitung Potensial dan Kerja pada Model Fisika</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis lengkap satu sistem gaya dari uji konservatif sampai energi potensial.
+**Catatan:** Bab ini menuntun analisis lengkap satu sistem gaya dari uji konservatif sampai energi potensial. Spesifikasi kasus: satu acuan analitik untuk verifikasi potensial dan kerja.
 
 </details>

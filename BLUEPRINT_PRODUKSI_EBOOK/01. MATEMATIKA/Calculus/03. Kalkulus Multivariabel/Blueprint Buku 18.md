@@ -26,7 +26,7 @@
 <details>
 <summary><strong>Bab 4: Matriks Hessian dan Uji Turunan Kedua</strong></summary>
 
-**Catatan:** Bab ini membentuk matriks turunan kedua dan memakai determinannya untuk mengklasifikasikan titik kritis.
+**Catatan:** Bab ini membentuk matriks turunan kedua dan memakai determinannya untuk mengklasifikasikan titik kritis. Uji dua kali dua memakai D dan fxx; untuk dimensi umum klasifikasikan lewat definiteness matriks, bukan determinan saja.
 
 </details>
 
@@ -54,14 +54,14 @@
 <details>
 <summary><strong>Bab 8: Pengali Lagrange: Satu Kendala</strong></summary>
 
-**Catatan:** Bab ini membangun persamaan gradien f = pengali kali gradien g dan menyelesaikan sistemnya.
+**Catatan:** Bab ini membangun persamaan gradien f = pengali kali gradien g dan menyelesaikan sistemnya. Bab ini pemilik lengkap metode Lagrange beserta sistem gradien kendalanya. Lagrange menghasilkan kandidat ketika gradien kendala independen, sementara optimasi akhir tetap menuntut pemeriksaan nilai, orde dua, dan batas.
 
 </details>
 
 <details>
 <summary><strong>Bab 9: Pengali Lagrange: Dua atau Lebih Kendala</strong></summary>
 
-**Catatan:** Bab ini memperluas metode pengali ke sistem dengan beberapa persamaan kendala sekaligus.
+**Catatan:** Bab ini memperluas metode pengali ke sistem dengan beberapa persamaan kendala sekaligus. Sistem majemuk juga menghasilkan kandidat dengan prasyarat gradien kendala independen.
 
 </details>
 
@@ -75,7 +75,7 @@
 <details>
 <summary><strong>Bab 11: Kegagalan Syarat dan Kasus Khusus Pengali Lagrange</strong></summary>
 
-**Catatan:** Bab ini menganalisis situasi ketika syarat kecukupan gagal atau kendala tidak memotong secara bersih.
+**Catatan:** Bab ini menganalisis situasi ketika syarat kecukupan gagal atau kendala tidak memotong secara bersih. Keputusan akhir memeriksa nilai pada kandidat, uji orde dua, serta nilai pada batas.
 
 </details>
 
@@ -103,7 +103,7 @@
 <details>
 <summary><strong>Bab 15: Penelusuran Titik Kritis secara Numerik (Pendahuluan)</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan penelusuran gradien numerik sebagai pengantar, dengan metode rincinya di Buku 33.
+**Catatan:** Bab ini memperkenalkan penelusuran gradien numerik sebagai pengantar, dengan metode rincinya di Buku 33. Batas: penelusuran hanya pengantar; rincian metode gradien beserta konvergensinya menjadi milik Buku 33 Bab 19, dan delegasi itu disinkronkan pada kedua sisi sebelum naskah.
 
 </details>
 
@@ -138,6 +138,6 @@
 <details>
 <summary><strong>Bab 20: Studi Kasus: Optimasi Sistem dengan Kendala</strong></summary>
 
-**Catatan:** Bab ini menuntun satu masalah nyata yang menuntut seluruh alur optimasi terkendala sampai simpulan.
+**Catatan:** Bab ini menuntun satu masalah nyata yang menuntut seluruh alur optimasi terkendala sampai simpulan. Spesifikasi kasus: optimasi kendala anggaran pada dua peubah beserta kandidat dan hasil pemeriksaan yang diserahkan.
 
 </details>

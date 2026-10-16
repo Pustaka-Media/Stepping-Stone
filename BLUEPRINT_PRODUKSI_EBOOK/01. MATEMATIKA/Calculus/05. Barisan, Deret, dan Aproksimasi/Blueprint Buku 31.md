@@ -68,7 +68,7 @@
 <details>
 <summary><strong>Bab 10: Titik Singular Terdekat sebagai Batas Radius Konvergensi</strong></summary>
 
-**Catatan:** Bab ini menghubungkan radius konvergensi dengan jarak ke titik singular terdekat fungsi.
+**Catatan:** Bab ini menghubungkan radius konvergensi dengan jarak ke titik singular terdekat hanya sebagai pengayaan bagi fungsi yang mempunyai perluasan holomorfik; untuk kalkulus real dipakai uji rasio atau uji akar, sebab 1/(1+x²) tetap mempunyai radius konvergensi satu meski tanpa singularitas real.
 
 </details>
 
@@ -110,7 +110,7 @@
 <details>
 <summary><strong>Bab 16: Jembatan ke Deret Taylor: Dari Koefisien ke Turunan Fungsi</strong></summary>
 
-**Catatan:** Bab ini mengaitkan koefisien deret pangkat dengan turunan fungsi sebagai persiapan Buku 32.
+**Catatan:** Bab ini mengaitkan koefisien deret pangkat dengan turunan fungsi sebagai persiapan Buku 32. Batas: kaitan koefisien deret dengan turunan hanya persiapan; penurunan sisa Lagrange menjadi milik Buku 32 Bab 7.
 
 </details>
 
@@ -129,7 +129,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik: Operasi, Radius, dan Sisa Deret</strong></summary>
 
 **Catatan:** Bab ini menyajikan soal yang menuntut pemilihan cepat antara operasi, substitusi, dan uji konvergensi.
 
@@ -138,7 +138,7 @@
 <details>
 <summary><strong>Bab 20: Studi Kasus: Menganalisis Deret Pangkat Berbagai Bentuk</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis lengkap beberapa deret pangkat dari radius sampai aplikasi perhitungan.
+**Catatan:** Bab ini menuntun analisis lengkap beberapa deret pangkat dari radius sampai aplikasi perhitungan. Spesifikasi: deret pangkat berbagai bentuk dengan kelas contoh, radius, dan bentuk bukti yang diserahkan.
 
 </details>
 

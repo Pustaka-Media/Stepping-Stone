@@ -5,21 +5,21 @@
 <details>
 <summary><strong>Bab 1: Diferensiasi Implisit: Dasar Aturan dan Notasi dy/dx</strong></summary>
 
-**Catatan:** Bab ini menetapkan cara menurunkan persamaan yang mengikat x dan y tanpa memisalkan y lebih dulu, beserta notasi turunan hasil implisit.
+**Catatan:** Bab ini menetapkan cara menurunkan persamaan yang mengikat x dan y tanpa memisalkan y lebih dulu, beserta notasi turunan hasil implisit. Bab ini berangkat dari dasar diferensiasi implisit yang sudah diperkenalkan Buku 04 Bab 9 dan hanya memakainya tanpa mengulang aturan dasarnya, sehingga fokusnya pada notasi hasil implisit dan penerapan lanjutannya.
 
 </details>
 
 <details>
-<summary><strong>Bab 2: Restriksi Domain dan Syarat Kebalikan Fungsi</strong></summary>
+<summary><strong>Bab 2: Restriksi Domain, Syarat Kebalikan Fungsi, dan Pengantar Invers</strong></summary>
 
-**Catatan:** Bab ini membahas restriksi domain yang muncul dari hasil eliminasi persamaan implisit serta syarat sebuah fungsi agar memiliki invers.
+**Catatan:** Bab ini membahas restriksi domain yang muncul dari hasil eliminasi persamaan implisit serta syarat sebuah fungsi agar memiliki invers. Bab ini mengulang syarat kebalikan dan sifat cermin grafik terhadap garis y = x sebagai persiapan turunan invers.
 
 </details>
 
 <details>
 <summary><strong>Bab 3: Garis Singgung Tegak dan Uji Garis Vertikal</strong></summary>
 
-**Catatan:** Bab ini menangani kurva yang tegak pada titik potong sumbu x ketika turunan implisit menuju tak hingga, termasuk kaitannya dengan uji garis vertikal.
+**Catatan:** Bab ini menangani garis singgung tegak pada titik reguler umum F = 0 dengan Fy = 0 dan Fx ≠ 0, membedakannya dari kegagalan uji garis vertikal, serta menandai kasus singular tempat Fx = Fy = 0 yang memerlukan analisis tersendiri.
 
 </details>
 
@@ -40,14 +40,14 @@
 <details>
 <summary><strong>Bab 6: Titik Singular dan Geometri Kurva Implisit</strong></summary>
 
-**Catatan:** Bab ini mengenali titik pada kurva implisit yang turunannya tidak ada atau tidak tunggal, beserta bentuk geometrinya seperti simpul dan cus.
+**Catatan:** Bab ini mengenali titik pada kurva implisit yang turunannya tidak ada atau tidak tunggal, beserta bentuk geometrinya seperti simpul dan puncak tajam (cusp).
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Pengantar Fungsi Invers: Kebalikan, Domain, dan Grafiknya</strong></summary>
+<summary><strong>Bab 7: Audit Cabang Implisit: Titik Uji, Singularitas, dan Keluaran Baru</strong></summary>
 
-**Catatan:** Bab ini mengulang syarat kebalikan dan sifat cermin grafik terhadap garis y = x sebagai persiapan turunan invers.
+**Catatan:** Bab ini mengaudit relasi implisit yang cabangnya tidak tunggal: memilih cabang dari titik uji, menandai singularitas, dan menyusun keluaran periksa yang tidak selesai pada contoh dasar, dengan dasar diferensiasi dan rumus invers diterima dari Buku 04 Bab 9 sampai Bab 10.
 
 </details>
 
@@ -61,21 +61,21 @@
 <details>
 <summary><strong>Bab 9: Turunan Fungsi Invers melalui Aturan Rantai</strong></summary>
 
-**Catatan:** Bab ini menurunkan rumus turunan invers umum dari persamaan f(g(x)) = x dan membuktikannya lewat aturan rantai.
+**Catatan:** Bab ini menurunkan rumus turunan invers umum dari persamaan f(g(x)) = x dan membuktikannya lewat aturan rantai. Pembuktian syarat invers serta analisis cabang yang tidak selesai pada contoh dasar Buku 04 Bab 10 digarap tuntas di sini, dengan batas: rumus invers dasar diterima dari sana.
 
 </details>
 
 <details>
 <summary><strong>Bab 10: Turunan Invers Trigonometri Dasar</strong></summary>
 
-**Catatan:** Bab ini mengembangkan turunan arcsin, arccos, dan arctan dari rumus invers umum beserta bentuk penyederhanaannya.
+**Catatan:** Bab ini mengembangkan turunan arcsin, arccos, dan arctan dari rumus invers umum beserta bentuk penyederhanaannya. Turunan invers trigonometri dibangun dari rumus invers umum yang sudah dibuktikan pada Bab 9, bukan dari pengantar Buku 04 Bab 10, sehingga batas perkenalan hitung tetap menjadi milik sana.
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Turunan Invers Trigonometri Terbalik</strong></summary>
+<summary><strong>Bab 11: Turunan arccot, arcsec, dan arccsc</strong></summary>
 
-**Catatan:** Bab ini menghitung turunan arccot, arcsec, dan arccsc serta membandingkan tanda hasilnya dengan kelompok dasar.
+**Catatan:** Bab ini menghitung turunan arccot, arcsec, dan arccsc, membandingkan tanda hasilnya dengan kelompok dasar, serta menegaskan konvensi cabang dan pemakaian nilai mutlak pada turunan sekan invers.
 
 </details>
 
@@ -110,7 +110,7 @@
 <details>
 <summary><strong>Bab 16: Turunan Implisit melalui Turunan Parsial</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan rumus dy/dx = -(Fx/Fy) untuk persamaan F(x, y) = 0 sebagai jalan pintas yang rapi.
+**Catatan:** Bab ini memperkenalkan rumus dy/dx = −(Fx/Fy) sebagai jalan pintas untuk persamaan F(x, y) = 0 dengan mendefinisikan turunan parsial Fx dan Fy secara lokal di bawah syarat F ∈ C¹ dan Fy ≠ 0, tanpa pembuktian panjang yang menjadi milik Buku 16 Bab 10. Batas: pratinjau yang menerima turunan parsial dari luar; definisi, sifat, dan pembuktian panjangnya dirujuk ke Buku 16 Bab 10 dan Buku 17.
 
 </details>
 
@@ -145,6 +145,7 @@
 <details>
 <summary><strong>Bab 21: Studi Kasus: Memverifikasi Hasil Implisit dan Invers dengan Grafik</strong></summary>
 
-**Catatan:** Bab ini memeriksa hasil turunan implisit dan invers terhadap tampilan grafik untuk memastikan kebenaran tiap langkah.
+**Catatan:** Bab ini memeriksa hasil turunan implisit dan invers terhadap tampilan grafik untuk memastikan kebenaran tiap langkah. Spesifikasi kasus: satu kurva implisit tertentu beserta titik uji dan hasil periksa yang harus diserahkan.
 
 </details>
+

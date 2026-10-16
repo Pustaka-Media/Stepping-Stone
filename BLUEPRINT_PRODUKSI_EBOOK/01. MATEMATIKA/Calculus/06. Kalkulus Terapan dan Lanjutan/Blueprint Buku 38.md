@@ -33,14 +33,14 @@
 <details>
 <summary><strong>Bab 5: Kasus F Tanpa x: Kuantitas yang Terpelihara</strong></summary>
 
-**Catatan:** Bab ini menunjukkan bahwa ketidakadaan x eksplisit menghasilkan konstanta yang membantu penyelesaian.
+**Catatan:** Bab ini menurunkan kuantitas terpelihara F − y′F_y′ = C untuk fungsi F tanpa x eksplisit beserta cara memakainya.
 
 </details>
 
 <details>
 <summary><strong>Bab 6: Kasus F Tanpa y: Identitas Beltrami</strong></summary>
 
-**Catatan:** Bab ini menurunkan identitas Beltrami sebagai jalan pintas ketika fungsi tidak memuat y eksplisit.
+**Catatan:** Bab ini memakai koordinat siklik F_y′ = C untuk fungsi F tanpa y eksplisit, lalu menurunkan identitas Beltrami sebagai jalan pintasnya.
 
 </details>
 
@@ -68,7 +68,7 @@
 <details>
 <summary><strong>Bab 10: Pendahuluan Persamaan Euler untuk Fungsi Dua Peubah</strong></summary>
 
-**Catatan:** Bab ini mengangkat gagasan variasi ke fungsi dua peubah dengan persamaan Euler yang sesuai.
+**Catatan:** Bab ini mengangkat gagasan variasi ke fungsi dua peubah dengan persamaan Euler yang sesuai. Label: pengayaan terbatas — penurunan formal hanya untuk fungsional dua peubah pada satu contoh yang sudah ditetapkan, tanpa menjanjikan teknik penyelesaian PDE umum; prasyarat turunan parsial dan integral lipat dinyatakan.
 
 </details>
 
@@ -80,9 +80,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 12: Menilai Apakah Solusi Benar-Benar Meminimumkan</strong></summary>
+<summary><strong>Bab 12: Menilai dan Menguji Apakah Solusi Benar-Benar Meminimumkan</strong></summary>
 
-**Catatan:** Bab ini mengantar pemeriksaan variasi kedua sebagai syarat minimum yang lebih kuat.
+**Catatan:** Bab ini mengantar pemeriksaan variasi kedua sebagai syarat minimum yang lebih kuat. Bab ini membahas secara pengantar bagaimana membedakan minimum, maksimum, serta titik pelana (stasioner tetapi bukan ekstrem). Variasi kedua, syarat perlu dan cukup, serta contoh titik stasioner yang bukan minimum dihimpun di sini, dengan istilah titik pelana dipakai tanpa menyebutnya titik belok fungsional.
 
 </details>
 
@@ -94,50 +94,44 @@
 </details>
 
 <details>
-<summary><strong>Bab 14: Prinsip Tindakan Minimum sebagai Pengantar Fisika</strong></summary>
+<summary><strong>Bab 14: Prinsip Aksi Stasioner sebagai Pengantar Fisika</strong></summary>
 
-**Catatan:** Bab ini mengaitkan persamaan Euler-Lagrange dengan prinsip optimasi yang dipakai fisika.
-
-</details>
-
-<details>
-<summary><strong>Bab 15: Uji Orde Kedua dan Kondisi Minimum (Pengantar)</strong></summary>
-
-**Catatan:** Bab ini membahas secara pengantar bagaimana membedakan minimum, maksimum, dan titik belok fungsional.
+**Catatan:** Bab ini mengaitkan persamaan Euler-Lagrange dengan prinsip aksi stasioner yang dipakai fisika, menyatakan bahwa ekstrem stasioner dengan batas tetap tidak otomatis merupakan minimum.
 
 </details>
 
 <details>
-<summary><strong>Bab 16: Penyelesaian Numerik Masalah Variasi (Pengantar)</strong></summary>
+<summary><strong>Bab 15: Penyelesaian Numerik Masalah Variasi (Pengantar)</strong></summary>
 
 **Catatan:** Bab ini memperkenalkan pendekatan diskrit untuk masalah variasi sebagai pengantar metode numerik.
 
 </details>
 
 <details>
-<summary><strong>Bab 17: Kesalahan Umum Kalkulus Variasi</strong></summary>
+<summary><strong>Bab 16: Kesalahan Umum Kalkulus Variasi</strong></summary>
 
 **Catatan:** Bab ini menghimpun kesalahan seperti lupa syarat batas dan salah memilih kasus F tanpa x atau y.
 
 </details>
 
 <details>
-<summary><strong>Bab 18: Latihan Terpadu Persamaan Euler-Lagrange</strong></summary>
+<summary><strong>Bab 17: Latihan Terpadu Persamaan Euler-Lagrange</strong></summary>
 
 **Catatan:** Bab ini menggabungkan berbagai bentuk F dalam satu rangkaian latihan penyelesaian.
 
 </details>
 
 <details>
-<summary><strong>Bab 19: Tinjauan Terpadu Kalkulus Variasi</strong></summary>
+<summary><strong>Bab 18: Tinjauan Terpadu Kalkulus Variasi</strong></summary>
 
 **Catatan:** Bab ini merangkum masalah, persamaan, syarat batas, dan kendala integral dalam satu kerangka.
 
 </details>
 
 <details>
-<summary><strong>Bab 20: Studi Kasus: Menyelesaikan Masalah Optimasi Fungsi</strong></summary>
+<summary><strong>Bab 19: Studi Kasus: Menyelesaikan Masalah Optimasi Fungsi</strong></summary>
 
-**Catatan:** Bab ini menuntun satu masalah variasi lengkap dari penyusunan integral sampai verifikasi solusi.
+**Catatan:** Bab ini menuntun satu masalah variasi lengkap dari penyusunan integral sampai verifikasi solusi. Spesifikasi: satu masalah variasi dengan model, rentang parameter, metode, dan hasil berupa fungsi optimal beserta nilainya.
 
 </details>
+

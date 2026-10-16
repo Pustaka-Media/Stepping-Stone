@@ -40,14 +40,14 @@
 <details>
 <summary><strong>Bab 6: Titik Keseimbangan dan Klasifikasi Kualitatifnya</strong></summary>
 
-**Catatan:** Bab ini mencari titik keseimbangan dan mengklasifikasikan perilaku di sekitarnya secara kualitatif.
+**Catatan:** Bab ini mencari titik keseimbangan dan mengklasifikasikan perilaku di sekitarnya secara kualitatif. Batas: pembacaan kualitatif lintasan saja; prasyarat matriks 2×2, determinan, pasangan eigen, dan eksponensial matriks disediakan modul sebelumnya.
 
 </details>
 
 <details>
 <summary><strong>Bab 7: Kestabilan Keseimbangan: Menarik, Menolak, dan Saddle</strong></summary>
 
-**Catatan:** Bab ini menilai kecenderungan solusi di sekitar keseimbangan sebagai dasar membaca model.
+**Catatan:** Bab ini menilai kecenderungan solusi di sekitar keseimbangan sebagai dasar membaca model. Batas: klasifikasi kualitatif tanpa diagonalisasi penuh; pasangan eigen beserta kasus berulang dan kompleks menjadi prasyarat modul.
 
 </details>
 
@@ -61,14 +61,14 @@
 <details>
 <summary><strong>Bab 9: Pendahuluan Nilai Karakteristik untuk Sistem Linear</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan pendekatan nilai karakteristik sebagai alat menyelesaikan sistem linear.
+**Catatan:** Bab ini memperkenalkan pendekatan nilai karakteristik sebagai alat menyelesaikan sistem linear. Bab ini memberi algoritme penyelesaian nyata, bukan sekadar menyebut nama metode.
 
 </details>
 
 <details>
 <summary><strong>Bab 10: Penyelesaian Kuantitatif Sistem Linear Homogen</strong></summary>
 
-**Catatan:** Bab ini menurunkan bentuk solusi sistem linear homogen dari pasangan nilai dan vektor karakteristik.
+**Catatan:** Bab ini menurunkan bentuk solusi sistem linear homogen dari pasangan nilai dan vektor karakteristik. Batas: analisis kualitatif; langkah numerik rinci tidak dicakup.
 
 </details>
 
@@ -124,6 +124,6 @@
 <details>
 <summary><strong>Bab 18: Studi Kasus: Menganalisis Sistem Model Interaktif</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis lengkap satu sistem interaksi dari formulasi sampai simpulan kualitatifnya.
+**Catatan:** Bab ini menuntun analisis lengkap satu sistem interaksi dari formulasi sampai simpulan kualitatifnya. Spesifikasi: satu sistem kawalan dengan model, rentang parameter, metode, dan hasil klasifikasi lintasannya.
 
 </details>

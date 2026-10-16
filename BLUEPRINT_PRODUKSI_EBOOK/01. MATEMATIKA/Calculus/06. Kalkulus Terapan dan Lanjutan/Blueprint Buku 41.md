@@ -33,21 +33,21 @@
 <details>
 <summary><strong>Bab 5: Fungsi Tangga dan Model Biaya Diskret</strong></summary>
 
-**Catatan:** Bab ini memakai fungsi tangga memodelkan besaran diskret seperti biaya bertingkat dan langkah langkah keputusan.
+**Catatan:** Bab ini memakai fungsi tangga memodelkan besaran diskret seperti biaya bertingkat dan langkah-langkah keputusan.
 
 </details>
 
 <details>
 <summary><strong>Bab 6: Fungsi Periodik dan Model Gejala Berulang</strong></summary>
 
-**Catatan:** Bab ini memodelkan gejala berulang dengan fungsi periodik beserta amplitudo, periode, dan fasetnya.
+**Catatan:** Bab ini memodelkan gejala berulang dengan fungsi periodik beserta amplitudo, periode, dan fasenya.
 
 </details>
 
 <details>
 <summary><strong>Bab 7: Verifikasi Model terhadap Data Nyata</strong></summary>
 
-**Catatan:** Bab ini memeriksa kesesuaian hasil model dengan data pengamatan serta mengukur deviasinya.
+**Catatan:** Bab ini memeriksa kesesuaian hasil model dengan data pengamatan serta mengukur deviasinya. Bab ini menyatakan residu dan ukuran galat beserta satuannya.
 
 </details>
 
@@ -61,7 +61,7 @@
 <details>
 <summary><strong>Bab 9: Kalibrasi Parameter dari Data</strong></summary>
 
-**Catatan:** Bab ini menentukan nilai parameter model agar paling mewakili kumpulan data yang tersedia.
+**Catatan:** Bab ini menentukan nilai parameter model agar paling mewakili kumpulan data yang tersedia. Metode kalibrasi dibatasi pada satu pendekatan sederhana, misalnya kuadrat terkecil satu parameter.
 
 </details>
 
@@ -82,7 +82,7 @@
 <details>
 <summary><strong>Bab 12: Diskret vs Kontinu: Memilih Bentuk Model</strong></summary>
 
-**Catatan:** Bab ini menimbang kapan model diskret lebih tepat daripada model kontinus dan sebaliknya.
+**Catatan:** Bab ini menimbang kapan model diskret lebih tepat daripada model kontinu dan sebaliknya.
 
 </details>
 
@@ -96,7 +96,7 @@
 <details>
 <summary><strong>Bab 14: Analisis Sensitivitas Model terhadap Parameter</strong></summary>
 
-**Catatan:** Bab ini mengukur seberapa besar hasil model berubah ketika parameter masukannya digeser.
+**Catatan:** Bab ini mengukur seberapa besar hasil model berubah ketika parameter masukannya digeser. Sensitivitas dinyatakan lewat turunan atau elastisitas, dengan data latih dibedakan dari data pemeriksaan.
 
 </details>
 
@@ -136,15 +136,15 @@
 </details>
 
 <details>
-<summary><strong>Bab 20: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 20: Latihan Aplikasi Lintas Topik: Validasi Model</strong></summary>
 
-**Catatan:** Bab ini menyajikan kasus yang menuntut pemilihan model dan alat kalkulus yang paling sesuai.
+**Catatan:** Bab ini menyajikan kasus yang menuntut pemilihan model dan alat kalkulus yang paling sesuai. Paket tugas: validasi model melalui residu dan analisis sensitivitas beserta satuan, dengan hasil berupa nilai residu, rentang sensitivitas, dan kesimpulan kecocokan.
 
 </details>
 
 <details>
 <summary><strong>Bab 21: Studi Kasus Lengkap: Satu Masalah Nyata dari Awal sampai Validasi</strong></summary>
 
-**Catatan:** Bab ini menuntun satu masalah nyata melalui seluruh siklus pemodelan beserta iterasi perbaikannya.
+**Catatan:** Bab ini menuntun satu masalah nyata melalui seluruh siklus pemodelan beserta iterasi perbaikannya. Spesifikasi: satu model beserta data, rentang parameter, metode, dan hasil validasi.
 
 </details>

@@ -7,7 +7,7 @@
 
 **Batas bab:** Hasil bagi beda hingga sebagai laju rata-rata sudah tuntas di Buku 01 Bab 23; yang digarap di sini adalah pengambilan limitnya, bukan penyederhanaan bentuk aljabarnya
 
-**Catatan:** Turunan diperkenalkan sebagai nilai limit hasil bagi beda hingga, yang sekaligus dibaca sebagai kemiringan garis singgung kurva pada satu titik dan sebagai laju perubahan sesaat sebuah besaran. Pembaca dilatih menyusun hasil bagi itu, mengambil limitnya pada satu titik, lalu memperluasnya menjadi fungsi turunan yang berlaku untuk banyak titik. Kasus batasnya adalah titik sudut tajam, tempat kemiringan dari kiri dan dari kanan tidak sama sehingga turunan tidak ada walaupun kurvanya bersambung.
+**Catatan:** Turunan diperkenalkan sebagai nilai limit hasil bagi beda hingga, yang sekaligus dibaca sebagai kemiringan garis singgung kurva pada satu titik dan sebagai laju perubahan sesaat sebuah besaran, dan pembaca dilatih menyusun hasil bagi itu, mengambil limitnya pada satu titik, lalu memperluasnya menjadi fungsi turunan yang berlaku untuk banyak titik, dan kasus batasnya adalah titik sudut tajam, tempat kemiringan dari kiri dan dari kanan tidak sama sehingga turunan tidak ada walaupun kurvanya bersambung.
 
 <details>
 <summary><strong>A. Kemiringan garis sekan dan hasil bagi beda hingga</strong></summary>
@@ -111,7 +111,7 @@
 
 **Batas bab:** Bukti umum aturan pangkat untuk pangkat real dikerjakan lewat diferensiasi logaritmik pada bab-bab akhir buku ini; di sini pangkat yang digarap adalah pangkat bulat, pecahan sederhana, dan negatif
 
-**Catatan:** Definisi turunan dijalankan secara eksplisit pada fungsi pangkat dan fungsi akar, supaya pembaca melihat dari mana aturan pangkat berasal sebelum aturan itu dipakai sebagai jalan pintas. Perkalian sekawan dipakai untuk menghilangkan akar pada pembilang, dan fungsi kebalikan diturunkan dengan menyamakan penyebut. Kasus batasnya adalah pangkat berpenyebut genap pada titik ujung domain, tempat kemiringan membesar tanpa batas dan garis singgungnya tegak.
+**Catatan:** Definisi turunan dijalankan secara eksplisit pada fungsi pangkat dan fungsi akar, supaya pembaca melihat dari mana aturan pangkat berasal sebelum aturan itu dipakai sebagai jalan pintas, dan perkalian sekawan dipakai untuk menghilangkan akar pada pembilang, dan fungsi kebalikan diturunkan dengan menyamakan penyebut, dan kasus batasnya adalah pangkat berpenyebut genap pada titik ujung domain, tempat kemiringan membesar tanpa batas dan garis singgungnya tegak.
 
 <details>
 <summary><strong>A. Turunan fungsi pangkat bulat dari definisi limit</strong></summary>
@@ -144,7 +144,7 @@
 - **Istilah dan definisi:** Sekawan dari √(x+h) − √x adalah √(x+h) + √x; merasionalkan pembilang berarti mengalikan pembilang dan penyebut dengan sekawan itu supaya akar pada pembilang lenyap.
 - **Notasi:** Fungsi ditulis f(x) = √x dengan domain x ≥ 0, hasil bagi beda hingga ditulis (√(x+h) − √x) / h, dan turunannya ditulis f'(x) = 1 / (2√x) untuk x > 0.
 - **Persamaan atau metode:** Pertama kalikan hasil bagi dengan sekawan (√(x+h) + √x) / (√(x+h) + √x) sehingga pembilang menjadi (x + h) − x = h, lalu coret h dan masukkan h = 0, sehingga diperoleh f'(x) = 1 / (2√x).
-- **Asumsi dan batas:** Rumus hanya berlaku untuk x > 0 karena pada x = 0 penyebutnya nol; sifat akar dan perkalian sekawan sebagai alat aljabar tidak dibahas di sini karena tuntas di: Buku 01 Bab 7.
+- **Asumsi dan batas:** Rumus hanya berlaku untuk x > 0 karena pada x = 0 penyebutnya nol; sifat akar dan perkalian sekawan sebagai alat aljabar tidak dibahas di sini karena tuntas di: Buku 01 Bab 4.
 - **Contoh penerapan:** Contoh pertama: f(x) = √x pada domain x > 0 memberi f'(4) = 1 / (2 · 2) = 0,25; contoh kedua: pada x = 9 diperoleh f'(9) = 1 / 6, dan kedua nilai berlaku hanya pada bagian dalam domain akarnya.
 - **Kesalahan umum:** Pembaca mengalikan sekawan hanya pada pembilang sehingga nilai hasil bagi berubah; pembaca memakai rumus turunan akar pada x = 0 dan menerima penyebut nol sebagai jawaban
 - **Keterkaitan:** Teknik yang sama diperluas ke pangkat pecahan pada Subbab C di bab ini, sedangkan penafsiran kemiringan hasilnya mengikuti makna garis singgung pada Buku 04 Bab 1.
@@ -166,7 +166,7 @@
 - **Asumsi dan batas:** Pangkat pecahan berpenyebut genap menuntut basis tidak negatif; pembuktian aturan pangkat untuk semua pangkat real tidak dibahas di sini karena tuntas di: aturan pangkat real yang didefinisikan pada Bab 11 buku ini.
 - **Contoh penerapan:** Contoh pertama: f(x) = x^(1/3) pada domain semua bilangan real memberi f'(8) = 1 / (3 · 4) = 1/12 karena akar kubik dari 8 adalah 2; contoh kedua: f(x) = x^(−2) pada x = 1 memberi f'(1) = −2, dan keduanya berlaku pada titik yang disebut itu.
 - **Kesalahan umum:** Pembaca menerapkan pola n x^(n−1) pada pangkat pecahan tanpa memeriksa domain basisnya; pembaca menganggap turunan x^(1/3) ada pada x = 0 padahal penyebut hasilnya nol di sana
-- **Keterkaitan:** Kasus pangkat negatif diteruskan secara khusus pada Subbab D di bab ini, sedangkan pembacaan domain fungsi pangkatnya dilatih pada Buku 01 Bab 17.
+- **Keterkaitan:** Kasus pangkat negatif diteruskan secara khusus pada Subbab D di bab ini, sedangkan pembacaan domain fungsi pangkatnya dilatih pada Buku 01 Bab 11.
 
 </details>
 
@@ -204,7 +204,7 @@
 - **Asumsi dan batas:** Pemeriksaan hanya dari arah kanan karena domainnya sepihak; telaah turunan sepihak secara umum tidak dibahas di sini karena tuntas di: bab keterdiferensialan pada buku ini.
 - **Contoh penerapan:** Contoh pertama: f(x) = √x pada domain x ≥ 0 mempunyai hasil bagi 1/√h yang bernilai 10 pada h = 0,01 dan terus membesar; contoh kedua: f(x) = x^(1/2) pada titik yang sama menunjukkan garis singgung tegak x = 0 dan berlaku sebagai kasus ujung domain.
 - **Kesalahan umum:** Pembaca menulis f'(0) = tak hingga seolah tak hingga adalah bilangan turunan yang sah; pembaca memakai rumus 1/(2√x) pada x = 0 tanpa menyadari penyebutnya nol
-- **Keterkaitan:** Kasus ujung domain ini menjadi satu golongan pada telaah keterdiferensialan yang didefinisikan pada Bab 12 buku ini, sedangkan gambar grafik akarnya sudah dilukis pada Buku 02 Bab 2.
+- **Keterkaitan:** Kasus ujung domain ini menjadi satu golongan pada telaah keterdiferensialan yang didefinisikan pada Bab 12 buku ini, sedangkan gambar grafik akarnya sudah dilukis pada Buku 02 Bab 19.
 
 </details>
 
@@ -215,7 +215,7 @@
 
 **Batas bab:** Aturan hasil bagi sengaja tidak digarap di sini karena tuntas di bab aturan hasil bagi buku ini; aritmetika fungsi sebagai prasyarat sudah tuntas di Buku 01 Bab 13 dan komposisi di Buku 02 Bab 12
 
-**Catatan:** Tiga aturan kerja utama diferensiasi dibangun di sini, yaitu turunan jumlah dan selisih, turunan hasil kali dua fungsi, dan turunan fungsi komposisi lewat aturan rantai beserta syarat fungsi luarnya. Pembaca dilatih menyebutkan fungsi luar dan fungsi dalam yang dipilihnya sebelum mengalikan kedua turunan itu. Kasus batasnya adalah komposisi yang fungsi luarnya tidak terturunkan pada titik bayangannya, sehingga aturan rantai gagal walaupun komposisinya terdefinisi.
+**Catatan:** Tiga aturan kerja utama diferensiasi dibangun di sini, yaitu turunan jumlah dan selisih, turunan hasil kali dua fungsi, dan turunan fungsi komposisi lewat aturan rantai beserta syarat fungsi luarnya, dan pembaca dilatih menyebutkan fungsi luar dan fungsi dalam yang dipilihnya sebelum mengalikan kedua turunan itu, dan kasus batasnya adalah komposisi yang fungsi luarnya tidak terturunkan pada titik bayangannya, sehingga aturan rantai gagal walaupun komposisinya terdefinisi.
 
 <details>
 <summary><strong>A. Aturan jumlah, selisih, dan kelipatan konstan</strong></summary>
@@ -319,7 +319,7 @@
 
 **Batas bab:** Persamaan garis dari dua titik dan syarat sejajar tegak lurus sudah tuntas di Buku 01 Bab 8; yang baru di sini hanyalah sumber kemiringannya, yaitu nilai turunan pada titik singgung
 
-**Catatan:** Turunan dipakai sebagai kemiringan untuk menyusun persamaan garis singgung sebuah kurva pada satu titik, dan garis normal diperoleh sebagai garis yang tegak lurus terhadap garis singgung itu. Pembaca dilatih menentukan titik tempat garis singgung mendatar serta mencari garis singgung yang ditarik dari satu titik di luar kurva. Kasus batasnya adalah titik yang garis singgungnya tegak atau tidak tunggal, yang persamaannya tidak dapat ditulis dalam bentuk kemiringan biasa.
+**Catatan:** Turunan dipakai sebagai kemiringan untuk menyusun persamaan garis singgung sebuah kurva pada satu titik, dan garis normal diperoleh sebagai garis yang tegak lurus terhadap garis singgung itu, dan pembaca dilatih menentukan titik tempat garis singgung mendatar serta mencari garis singgung yang ditarik dari satu titik di luar kurva, dan kasus batasnya adalah titik yang garis singgungnya tegak atau tidak tunggal, yang persamaannya tidak dapat ditulis dalam bentuk kemiringan biasa.
 
 <details>
 <summary><strong>A. Menyusun persamaan garis singgung pada satu titik kurva</strong></summary>
@@ -393,7 +393,7 @@
 - **Asumsi dan batas:** Titik luar dianggap tidak berada pada kurva, sehingga untuk persoalan dua garis singgung ini tidak ada materi yang didelegasikan.
 - **Contoh penerapan:** Contoh pertama: dari titik (0, −1) di bawah parabola y = x^2 pada domain semua bilangan real diperoleh dua garis singgung y = 2x − 1 dan y = −2x − 1; contoh kedua: dari titik (0, 1) di dalam parabola tidak ada garis singgung real, dan perbedaan kedua keadaan itu berlaku dari posisi titiknya.
 - **Kesalahan umum:** Pembaca menurunkan terhadap titik luar seolah titik itu titik singgung pada kurva; pembaca membuang satu akar persamaan a sehingga satu garis singgung hilang dari jawaban
-- **Keterkaitan:** Teknik menetapkan absis singgung ini dipakai lagi untuk kurva implisit yang didefinisikan pada Bab 9 buku ini, sedangkan bentuk parabola dan titik-titiknya dilatih pada Buku 01 Bab 10.
+- **Keterkaitan:** Teknik menetapkan absis singgung ini dipakai lagi untuk kurva implisit yang didefinisikan pada Bab 9 buku ini, sedangkan bentuk parabola dan titik-titiknya dilatih pada Buku 01 Bab 9.
 
 </details>
 
@@ -423,7 +423,7 @@
 
 **Batas bab:** Faktor sekutu dan titik lubang terhapuskan sebagai perilaku grafik sudah tuntas di Buku 01 Bab 21; di sini yang digarap adalah akibatnya pada nilai turunan, bukan pada gambar kurvanya
 
-**Catatan:** Aturan hasil bagi dua fungsi dibangun sebagai pasangan aturan hasil kali, lalu dijalankan pada fungsi rasional dengan perhatian khusus pada penyederhanaan dan pada titik yang hilang dari domainnya. Pembaca dilatih membandingkan hasil menurunkan secara langsung dengan menyederhanakan lebih dulu, yang sama pada domain asal tetapi berbeda keberlakuannya. Kasus batasnya adalah titik lubang terhapuskan, tempat fungsi asal tidak terdefinisi sehingga turunannya tidak ada.
+**Catatan:** Aturan hasil bagi dua fungsi dibangun sebagai pasangan aturan hasil kali, lalu dijalankan pada fungsi rasional dengan perhatian khusus pada penyederhanaan dan pada titik yang hilang dari domainnya, dan pembaca dilatih membandingkan hasil menurunkan secara langsung dengan menyederhanakan lebih dulu, yang sama pada domain asal tetapi berbeda keberlakuannya, dan kasus batasnya adalah titik lubang terhapuskan, tempat fungsi asal tidak terdefinisi sehingga turunannya tidak ada.
 
 <details>
 <summary><strong>A. Aturan hasil bagi dua fungsi</strong></summary>
@@ -456,7 +456,7 @@
 - **Istilah dan definisi:** Fungsi rasional adalah fungsi yang dinyatakan sebagai hasil bagi dua polinomial; menyederhanakan hasil turunan berarti memfaktorkan pembilang hasil dan mencoret faktor yang sama dengan penyebut bila ada.
 - **Notasi:** Fungsi ditulis f(x) = p(x) / q(x) dengan p pembilang dan q penyebut, turunannya ditulis f'(x) = (p' q − p q') / q^2, dan domain selalu disertai syarat q(x) ≠ 0.
 - **Persamaan atau metode:** Pertama tetapkan p = x^2 + 1 dan q = x − 2, lalu hitung p' = 2x dan q' = 1, kemudian susun f' = (p' q − p q') / q^2 dan faktorkan pembilang hasilnya, misalnya pada x = 3 diperoleh f'(3) = −4 sesuai aturan umum itu.
-- **Asumsi dan batas:** Seluruh langkah hanya berlaku pada domain tempat penyebut asal tidak nol; pemfaktoran polinomial yang dipakai tidak dibahas di sini karena tuntas di: Buku 01 Bab 4.
+- **Asumsi dan batas:** Seluruh langkah hanya berlaku pada domain tempat penyebut asal tidak nol; pemfaktoran polinomial yang dipakai tidak dibahas di sini karena tuntas di: Buku 01 Bab 5–6.
 - **Contoh penerapan:** Contoh pertama: f(x) = (x^2 + 1)/(x − 2) pada domain x ≠ 2 mempunyai turunan (x^2 − 4x − 1)/(x − 2)^2; contoh kedua: g(x) = (x − 1)/(x + 3) pada domain x ≠ −3 memberi g'(0) = 4/9, dan langkah kerja yang sama berlaku pada keduanya.
 - **Kesalahan umum:** Pembaca menurunkan pembilang dan penyebut secara terpisah lalu membaginya seperti turunan hasil bagi yang keliru; pembaca mencoret faktor penyebut yang belum tentu sama dengan faktor pembilang hasil
 - **Keterkaitan:** Penyederhanaan sebelum menurunkan dibandingkan akibatnya pada Subbab C di bab ini, sedangkan pengertian fungsi rasional dan faktor sekutunya sudah dibahas pada Buku 01 Bab 21.
@@ -513,10 +513,10 @@
 - **Istilah dan definisi:** Titik lubang terhapuskan adalah titik yang hilang dari domain karena faktor sekutunya bernilai nol di sana, walaupun limit fungsi pada titik itu ada dan hingga.
 - **Notasi:** Fungsi contoh ditulis f(x) = (x^2 − 4)/(x − 2) dengan x ≠ 2, limitnya pada x menuju 2 ditulis 4, dan ketiadaan turunan ditulis f'(2) tidak ada.
 - **Persamaan atau metode:** Pertama periksa keberadaan fungsi pada titiknya dan temukan f(2) tidak terdefinisi karena penyebut = 0, lalu simpulkan turunan = limit hasil bagi beda hingga tidak dapat disusun pada titik itu, kemudian nyatakan f'(2) tidak ada walaupun bentuk sederhananya x + 2.
-- **Asumsi dan batas:** Kesimpulan memakai syarat turunan yang menuntut titik itu termasuk domain; penggolongan lubang sebagai diskontinuitas terhapuskan tidak dibahas di sini karena tuntas di: Buku 03 Bab 10.
+- **Asumsi dan batas:** Kesimpulan memakai syarat turunan yang menuntut titik itu termasuk domain; penggolongan lubang sebagai diskontinuitas terhapuskan tidak dibahas di sini karena tuntas di: Buku 03 Bab 9.
 - **Contoh penerapan:** Contoh pertama: f(x) = (x^2 − 4)/(x − 2) pada domain x ≠ 2 tidak mempunyai turunan di x = 2; contoh kedua: f(x) = (x^2 − 9)/(x − 3) pada domain x ≠ 3 menunjukkan keadaan yang sama di x = 3, dan syarat domain ini berlaku untuk semua fungsi rasional bersaktor sekutu.
 - **Kesalahan umum:** Pembaca menurunkan bentuk sederhana lalu melaporkan turunannya sebagai turunan fungsi asal pada titik lubang; pembaca menyimpulkan turunan tidak ada karena limit fungsi tidak ada, padahal limitnya ada dan yang hilang adalah nilai fungsinya
-- **Keterkaitan:** Syarat keberadaan turunan ini menjadi satu butir pemeriksaan yang didefinisikan pada Bab 12 buku ini, sedangkan klasifikasi lubangnya sebagai diskontinuitas ditetapkan pada Buku 03 Bab 10.
+- **Keterkaitan:** Syarat keberadaan turunan ini menjadi satu butir pemeriksaan yang didefinisikan pada Bab 12 buku ini, sedangkan klasifikasi lubangnya sebagai diskontinuitas ditetapkan pada Buku 03 Bab 9.
 
 </details>
 
@@ -527,7 +527,7 @@
 
 **Batas bab:** Identitas trigonometri yang dipakai sudah tuntas di Buku 01 Bab 15 sampai Bab 16 dan limit dasar sinus sudah tuntas di Buku 03 Bab 7; keduanya dipakai, tidak diturunkan ulang di sini
 
-**Catatan:** Keluarga fungsi transenden diturunkan di sini, yaitu sinus dan kosinus dengan kewajiban memakai radian, fungsi eksponensial basis e dan basis a, serta logaritma alami dan logaritma berbasis a. Pembaca dilatih menurunkan fungsi trigonometri lainnya lewat aturan hasil bagi dan menjelaskan faktor pengali yang muncul bila sudut diukur dalam derajat. Kasus batasnya adalah fungsi trigonometri yang memuat nilai mutlak pada titik nol sinusnya.
+**Catatan:** Keluarga fungsi transenden diturunkan di sini, yaitu sinus dan kosinus dengan kewajiban memakai radian, fungsi eksponensial basis e dan basis a, serta logaritma alami dan logaritma berbasis a, dan pembaca dilatih menurunkan fungsi trigonometri lainnya lewat aturan hasil bagi dan menjelaskan faktor pengali yang muncul bila sudut diukur dalam derajat, dan kasus batasnya adalah fungsi trigonometri yang memuat nilai mutlak pada titik nol sinusnya.
 
 <details>
 <summary><strong>A. Turunan sinus dan cosinus serta kewajiban memakai radian</strong></summary>
@@ -631,7 +631,7 @@
 
 **Batas bab:** Kurva parametrik sebagai cara menyajikan gerak sudah tuntas di Buku 01 Bab 22 dan optimasi satu peubah adalah milik Buku 05 Bab 3; di sini yang digarap adalah laju dan kemiringannya saja
 
-**Catatan:** Dua pemakaian turunan sebagai laju dibangun di sini, yaitu kemiringan kurva yang dinyatakan secara parametrik sebagai hasil bagi dua laju, dan hubungan laju dua besaran yang berubah bersama terhadap waktu. Pembaca dilatih menyusun persamaan pengikat sebuah model geometri, menurunkannya terhadap waktu, lalu menyelesaikan laju yang ditanyakan. Kasus batasnya adalah titik parametrik tempat laju mendatarnya nol, sehingga garis singgungnya tegak.
+**Catatan:** Dua pemakaian turunan sebagai laju dibangun di sini, yaitu kemiringan kurva yang dinyatakan secara parametrik sebagai hasil bagi dua laju, dan hubungan laju dua besaran yang berubah bersama terhadap waktu, dan pembaca dilatih menyusun persamaan pengikat sebuah model geometri, menurunkannya terhadap waktu, lalu menyelesaikan laju yang ditanyakan, dan kasus batasnya adalah titik parametrik tempat laju mendatarnya nol, sehingga garis singgungnya tegak.
 
 <details>
 <summary><strong>A. Turunan pertama kurva parametrik sebagai hasil bagi dua laju</strong></summary>
@@ -705,7 +705,7 @@
 - **Asumsi dan batas:** Bentuk benda dianggap tetap bola selama perubahan; tidak ada materi yang didelegasikan dari subbab pemodelan ini.
 - **Contoh penerapan:** Contoh pertama: balon bola berjari-jari 3 yang mengembang dengan dr/dt = 0,5 pada domain waktu pengisian mempunyai laju volume 18 pi; contoh kedua: kubus bersisi 2 yang memuai 0,25 per detik mempunyai laju volume 3 · 4 · 0,25 = 3, dan langkah pemodelan yang sama berlaku pada keduanya.
 - **Kesalahan umum:** Pembaca menurunkan rumus volume terhadap jari-jari lalu menyebutnya laju terhadap waktu; pembaca melupakan faktor turunan dalam dr/dt sesudah menerapkan aturan rantai pada r^3
-- **Keterkaitan:** Pemeriksaan kewajaran tanda dan satuan hasil model ini dilatih lagi dalam sintesis yang didefinisikan pada Bab 17 buku ini, sedangkan volume bola sebagai rumus geometri dilatih pada Buku 01 Bab 20.
+- **Keterkaitan:** Pemeriksaan kewajaran tanda dan satuan hasil model ini dilatih lagi dalam sintesis yang didefinisikan pada Bab 17 buku ini, sedangkan volume bola diterima sebagai rumus geometri prasyarat lokal yang tidak dibangun di sini.
 
 </details>
 
@@ -735,7 +735,7 @@
 
 **Batas bab:** Makna turunan kedua sebagai kecekungan dan laju perubahan kemiringan untuk analisis kurva adalah milik Buku 06; di sini turunan tingkat tinggi digarap murni sebagai hitungan dan pola
 
-**Catatan:** Turunan diturunkan lagi secara berulang, notasi turunan tingkat tinggi ditetapkan, dan pola yang muncul pada keluarga pangkat, sinus, kosinus, serta eksponensial dibaca sebagai aturan tersendiri. Pembaca dilatih meramalkan turunan berikutnya dari pola yang sudah terlihat dan mengumpulkan suku sejenis sesudah penurunan bertingkat pada hasil kali. Kasus batasnya adalah fungsi yang terturunkan satu kali di mana-mana tetapi turunan keduanya berhenti ada pada satu titik.
+**Catatan:** Turunan diturunkan lagi secara berulang, notasi turunan tingkat tinggi ditetapkan, dan pola yang muncul pada keluarga pangkat, sinus, kosinus, serta eksponensial dibaca sebagai aturan tersendiri, dan pembaca dilatih meramalkan turunan berikutnya dari pola yang sudah terlihat dan mengumpulkan suku sejenis sesudah penurunan bertingkat pada hasil kali, dan kasus batasnya adalah fungsi yang terturunkan satu kali di mana-mana tetapi turunan keduanya berhenti ada pada satu titik.
 
 <details>
 <summary><strong>A. Turunan kedua dan notasi turunan tingkat tinggi</strong></summary>
@@ -839,7 +839,7 @@
 
 **Batas bab:** Relasi yang bukan fungsi dan uji garis vertikalnya sudah tuntas di Buku 01 Bab 12 dan Buku 02 Bab 1; di sini relasi implisit diterima apa adanya dan tidak digambar ulang sebagai grafik fungsi
 
-**Catatan:** Relasi yang tidak menyelesaikan y sebagai fungsi eksplisit diturunkan terhadap x dengan memperlakukan y sebagai fungsi tersembunyi, sehingga kemiringan kurva implisit diperoleh tanpa menyelesaikan relasinya. Pembaca dilatih menyusun garis singgung dan garis normal kurva implisit serta menghitung turunan keduanya dengan mensubstitusikan kembali turunan pertama. Kasus batasnya adalah titik tempat penyebut turunan bernilai nol, yang garis singgungnya tegak.
+**Catatan:** Relasi yang tidak menyelesaikan y sebagai fungsi eksplisit diturunkan terhadap x dengan memperlakukan y sebagai fungsi tersembunyi sehingga kemiringan kurva implisit diperoleh tanpa menyelesaikan relasinya, dan pembaca dilatih menyusun garis singgung serta garis normal kurva implisit dengan mensubstitusikan kembali turunan pertama, dengan kasus batas pada titik reguler tempat penyebut turunan Fy = 0 dan pembilang Fx ≠ 0 sehingga garis singgungnya tegak sementara kasus Fx = Fy = 0 memerlukan analisis singular tersendiri yang tidak digarap di sini, karena pendalaman cabang, singularitas, dan persoalan lanjutan menjadi milik Buku 07 Bab 1 sampai Bab 7.
 
 <details>
 <summary><strong>A. Gagasan menurunkan relasi implisit terhadap x</strong></summary>
@@ -875,7 +875,7 @@
 - **Asumsi dan batas:** Penyebut y pada hasil menuntut titik dengan y ≠ 0; tidak ada materi yang didelegasikan dari subbab contoh lingkaran ini.
 - **Contoh penerapan:** Contoh pertama: lingkaran x^2 + y^2 = 25 pada domain titik lingkarannya mempunyai kemiringan −3/4 di titik (3, 4); contoh kedua: elips x^2/9 + y^2/4 = 1 di titik (0, 2) memberi y' = 0 karena pembilang turunannya memuat faktor x, dan langkah implisit yang sama berlaku pada keduanya.
 - **Kesalahan umum:** Pembaca menilai y' pada titik yang tidak memenuhi relasi kurvanya; pembaca menyelesaikan y = √(25 − x^2) lebih dulu dan kehilangan cabang bawah lingkaran dari perhatiannya
-- **Keterkaitan:** Kemiringan ini dipakai untuk garis singgung kurva implisit pada Subbab C di bab ini, sedangkan dua cabang lingkaran sebagai fungsi dibahas pada Buku 02 Bab 12.
+- **Keterkaitan:** Kemiringan ini dipakai untuk garis singgung kurva implisit pada Subbab C di bab ini, sedangkan dua cabang lingkaran sebagai fungsi dibahas pada Buku 01 Bab 12.
 
 </details>
 
@@ -929,10 +929,10 @@
 - **Istilah dan definisi:** Titik singgung tegak implisit adalah titik kurva tempat penyebut dy/dx bernilai nol sedangkan pembilangnya tidak, sehingga garis singgungnya adalah garis vertikal.
 - **Notasi:** Turunan lingkaran ditulis y' = −x/y dengan penyebut y, titik yang diperiksa adalah (5, 0), dan garis singgungnya ditulis x = 5.
 - **Persamaan atau metode:** Pertama nilai penyebut hasil y' = −x/y pada titik (5, 0) dan temukan penyebut = 0 sedangkan pembilang = −5 tidak nol, lalu simpulkan kemiringan tidak hingga, kemudian nyatakan garis singgungnya sebagai x = 5.
-- **Asumsi dan batas:** Kesimpulan tegak menuntut pembilang tidak nol pada titik yang sama; tidak ada materi yang didelegasikan dari subbab kasus batas implisit ini.
+- **Asumsi dan batas:** Kesimpulan tegak memakai titik reguler dengan Fy = 0 dan Fx ≠ 0 pada titik yang sama; kasus Fx = Fy = 0 memerlukan analisis singular tersendiri, dan tidak ada materi yang didelegasikan dari subbab kasus batas implisit ini.
 - **Contoh penerapan:** Contoh pertama: lingkaran x^2 + y^2 = 25 pada domain titik lingkarannya mempunyai garis singgung tegak x = 5 di titik (5, 0); contoh kedua: pada titik (0, 5) kemiringannya 0 dan garis singgungnya mendatar y = 5, dan pembedaan penyebut nol dari pembilang nol itu berlaku pada semua titik lingkaran.
 - **Kesalahan umum:** Pembaca menulis kemiringan tak hingga sebagai bilangan dan tetap memakai bentuk titik-kemiringan biasa; pembaca menyimpulkan turunan nol pada titik berpenyebut nol karena tertukar dengan titik berpembilang nol
-- **Keterkaitan:** Kesimpulan garis tegak ini sejalan dengan kasus batas garis singgung pada Bab 4 buku ini, sedangkan lingkaran sebagai kurva konik dibahas pada Buku 01 Bab 10.
+- **Keterkaitan:** Kesimpulan garis tegak ini sejalan dengan kasus batas garis singgung pada Bab 4 buku ini, sedangkan lingkaran sebagai kurva konik dibahas pada Buku 01 Bab 9.
 
 </details>
 
@@ -941,9 +941,9 @@
 <details>
 <summary><strong>Bab 10: Turunan fungsi invers dan trigonometri invers</strong></summary>
 
-**Batas bab:** Fungsi invers sebagai operasi dan cara memeriksa keinvertibelan sudah tuntas di Buku 01 Bab 14; di sini yang digarap hanyalah turunannya, bukan penyusunan rumus inversnya
+**Batas bab:** Fungsi invers sebagai operasi dan cara memeriksa keinvertibelan sudah tuntas di Buku 01 Bab 19; di sini yang digarap hanyalah turunannya, bukan penyusunan rumus inversnya
 
-**Catatan:** Turunan sebuah fungsi invers diperoleh dari turunan fungsi asalnya lewat hubungan kemiringan yang saling berkebalikan, lalu dijalankan pada fungsi trigonometri invers dan fungsi akar. Pembaca dilatih menghitung turunan invers pada satu titik tanpa menyusun rumus inversnya dan menyebutkan domain tempat hasilnya berlaku. Kasus batasnya adalah titik tempat turunan fungsi asal bernilai nol, yang membuat inversnya bergaris singgung tegak.
+**Catatan:** Turunan sebuah fungsi invers diperoleh dari turunan fungsi asalnya lewat hubungan kemiringan yang saling berkebalikan lalu dijalankan pada fungsi trigonometri invers dan fungsi akar, sehingga pembaca dapat menghitung turunan invers pada satu titik tanpa menyusun rumus inversnya dan menyebutkan domain tempat hasilnya berlaku, dengan kasus batas pada titik tempat turunan fungsi asal bernilai nol yang membuat inversnya bergaris singgung tegak, sedangkan pembuktian syarat invers dan persoalan yang tidak selesai pada contoh dasar menjadi milik Buku 07 Bab 9 sampai Bab 13.
 
 <details>
 <summary><strong>A. Teorema turunan fungsi invers pada satu titik</strong></summary>
@@ -957,10 +957,10 @@
 - **Istilah dan definisi:** Fungsi invers adalah fungsi yang membalik pemetaan fungsi asal; titik bersesuaian adalah pasangan a dan b = f(a) yang tempatnya tertukar pada fungsi invers.
 - **Notasi:** Invers ditulis f^(−1), turunannya pada b ditulis (f^(−1))'(b) = 1 / f'(a), dan syaratnya ditulis f'(a) ≠ 0.
 - **Persamaan atau metode:** Pertama cari a yang memenuhi f(a) = b, lalu hitung f'(a) dari fungsi asal, kemudian ambil kebalikannya (f^(−1))'(b) = 1 / f'(a), misalnya f(x) = x^3 pada b = 8 memberi a = 2 dan hasil = 1 / (3 · 4) = 1/12.
-- **Asumsi dan batas:** Fungsi asal wajib satu-satu dan terturunkan dengan turunan tidak nol pada titik itu; cara memeriksa keinvertibelan tidak dibahas di sini karena tuntas di: Buku 01 Bab 14.
+- **Asumsi dan batas:** Fungsi asal wajib satu-satu dan terturunkan dengan turunan tidak nol pada titik itu; cara memeriksa keinvertibelan tidak dibahas di sini karena tuntas di: Buku 01 Bab 19.
 - **Contoh penerapan:** Contoh pertama: invers dari f(x) = x^3 pada domain semua bilangan real mempunyai turunan 1/12 pada nilai 8; contoh kedua: invers dari g(x) = x^3 + x mempunyai turunan 1/4 pada nilai 0 karena g'(0) = 1, dan hubungan kebalikan kemiringan itu berlaku pada kedua titiknya.
 - **Kesalahan umum:** Pembaca menilai turunan fungsi asal pada b, bukan pada titik asal a yang bersesuaian dengan b; pembaca menginverskan nilai fungsi, bukan nilai turunan, sehingga yang dibalik adalah pasangan titiknya
-- **Keterkaitan:** Teorema ini dijalankan pada fungsi trigonometri invers pada Subbab B di bab ini, sedangkan pengertian fungsi invers sebagai operasi dibangun pada Buku 01 Bab 14.
+- **Keterkaitan:** Teorema ini dijalankan pada fungsi trigonometri invers pada Subbab B di bab ini, sedangkan pengertian fungsi invers sebagai operasi dibangun pada Buku 01 Bab 19.
 
 </details>
 
@@ -979,7 +979,7 @@
 - **Asumsi dan batas:** Rumus arcsinus hanya berlaku pada selang terbuka antara −1 dan 1; tidak ada materi yang didelegasikan dari subbab trigonometri invers ini.
 - **Contoh penerapan:** Contoh pertama: f(x) = arcsin x pada domain −1 < x < 1 memberi f'(0,5) = 1/√0,75 = 2/√3; contoh kedua: g(x) = arctan x pada domain semua bilangan real memberi g'(1) = 1/2, dan pembatasan domain itu berlaku sesuai keluarga fungsinya.
 - **Kesalahan umum:** Pembaca menulis turunan arccosinus sama dengan turunan arcsinus tanpa tanda negatif; pembaca memakai rumus arcsinus pada x = 1 yang penyebutnya nol dan berada di ujung domain
-- **Keterkaitan:** Fungsi akar sebagai invers pangkat diturunkan dengan cara yang sama pada Subbab C di bab ini, sedangkan invers trigonometri sebagai fungsi diperkenalkan pada Buku 01 Bab 16.
+- **Keterkaitan:** Fungsi akar sebagai invers pangkat diturunkan dengan cara yang sama pada Subbab C di bab ini, sedangkan invers trigonometri sebagai fungsi diperkenalkan pada Buku 01 Bab 19.
 
 </details>
 
@@ -998,7 +998,7 @@
 - **Asumsi dan batas:** Daerah asal dibatasi pada x ≥ 0 supaya inversnya ada; perhitungan akar dari definisi tidak dibahas di sini karena tuntas di: Bab 2 buku ini pada turunan fungsi akar.
 - **Contoh penerapan:** Contoh pertama: f(x) = √x pada domain x > 0 memberi f'(4) = 1/(2 · 2) = 0,25 lewat teorema invers; contoh kedua: akar pangkat tiga dari 8 mempunyai turunan 1/12 pada titik itu dari pola yang sama, dan kesesuaian dua jalan itu berlaku pada keluarga akar.
 - **Kesalahan umum:** Pembaca mengambil invers kuadrat tanpa membatasi daerah asal sehingga memperoleh dua cabang sekaligus; pembaca menilai turunan fungsi asal pada nilai akar, bukan pada titik asal yang bersesuaian
-- **Keterkaitan:** Hasil ini menutup lingkaran dengan perhitungan definisi pada Bab 2 buku ini, sedangkan pembatasan daerah untuk invers dibahas pada Buku 01 Bab 14.
+- **Keterkaitan:** Hasil ini menutup lingkaran dengan perhitungan definisi pada Bab 2 buku ini, sedangkan pembatasan daerah untuk invers dibahas pada Buku 01 Bab 19.
 
 </details>
 
@@ -1036,7 +1036,7 @@
 - **Asumsi dan batas:** Kesimpulan memakai syarat teorema invers yang menuntut turunan asal tidak nol; tidak ada materi yang didelegasikan dari subbab kasus batas invers ini.
 - **Contoh penerapan:** Contoh pertama: invers dari f(x) = x^3 pada domain semua bilangan real, yaitu x^(1/3), tidak terturunkan di x = 0; contoh kedua: f(x) = x^3 pada titik a = 1 memberi turunan invers 1/3 di nilai 1, dan perbedaan keadaan nol dan tidak nol itu berlaku pada seluruh domainnya.
 - **Kesalahan umum:** Pembaca menulis turunan invers di titik itu sebagai tak hingga dan menerimanya sebagai jawaban bilangan; pembaca menyimpulkan invers tidak ada karena turunannya tidak ada, padahal inversnya ada dan hanya tidak terturunkan
-- **Keterkaitan:** Garis singgung tegak ini bergabung dengan golongan ketakterturunan yang didefinisikan pada Bab 12 buku ini, sedangkan fungsi pangkat tiga dan inversnya dilatih pada Buku 01 Bab 17.
+- **Keterkaitan:** Garis singgung tegak ini bergabung dengan golongan ketakterturunan yang didefinisikan pada Bab 12 buku ini, sedangkan fungsi pangkat tiga dilatih pada Buku 01 Bab 4 dan inversnya pada Buku 01 Bab 19.
 
 </details>
 
@@ -1047,7 +1047,7 @@
 
 **Batas bab:** Sifat logaritma sebagai invers eksponensial sudah tuntas di Buku 01 Bab 17 dan turunannya di Bab 6 buku ini; di sini logaritma dipakai sebagai alat menurunkan, bukan sebagai objek baru
 
-**Catatan:** Fungsi yang basis dan pangkatnya sama-sama peubah diturunkan dengan mengambil logaritma alami kedua ruas lebih dulu, dan teknik yang sama dipakai untuk menguraikan hasil kali serta hasil bagi yang rumit menjadi jumlah logaritma. Pembaca dilatih memutuskan kapan jalan logaritmik lebih hemat daripada aturan langsung dan membuktikan aturan pangkat untuk pangkat real. Kasus batasnya adalah basis yang tidak positif, tempat logaritma tidak terdefinisi.
+**Catatan:** Fungsi yang basis dan pangkatnya sama-sama peubah diturunkan dengan mengambil logaritma alami kedua ruas lebih dulu, dan teknik yang sama dipakai untuk menguraikan hasil kali serta hasil bagi yang rumit menjadi jumlah logaritma, dan pembaca dilatih memutuskan kapan jalan logaritmik lebih hemat daripada aturan langsung dan membuktikan aturan pangkat untuk pangkat real, dan kasus batasnya adalah basis yang tidak positif, tempat logaritma tidak terdefinisi.
 
 <details>
 <summary><strong>A. Fungsi dengan basis dan pangkat sama-sama peubah</strong></summary>
@@ -1151,7 +1151,7 @@
 
 **Batas bab:** Klasifikasi diskontinuitas dan kekontinuan satu titik sudah tuntas di Buku 03 Bab 9 dan Buku 03 Bab 10; telaah di sini berhenti pada ada atau tidak adanya turunan, bukan pada jenis diskontinuitasnya
 
-**Catatan:** Syarat sebuah fungsi memiliki turunan pada satu titik ditelaah lewat turunan sepihak dari kiri dan kanan, dan dibuktikan bahwa keterdiferensialan mengharuskan kekontinuan, bukan sebaliknya. Pembaca dilatih memeriksa ketakterturunan dengan urutan tetap dan membedakan titik sudut, titik balik tajam, dan garis singgung tegak. Kasus batasnya adalah fungsi yang terturunkan pada satu titik tetapi fungsi turunannya berosilasi di sekitar titik itu.
+**Catatan:** Syarat sebuah fungsi memiliki turunan pada satu titik ditelaah lewat turunan sepihak dari kiri dan kanan, dan dibuktikan bahwa keterdiferensialan mengharuskan kekontinuan, bukan sebaliknya, dan pembaca dilatih memeriksa ketakterturunan dengan urutan tetap dan membedakan titik sudut, titik balik tajam, dan garis singgung tegak, dan kasus batasnya adalah fungsi yang terturunkan pada satu titik tetapi fungsi turunannya berosilasi di sekitar titik itu.
 
 <details>
 <summary><strong>A. Terturunkan pada satu titik mengharuskan kontinu di titik itu</strong></summary>
@@ -1255,7 +1255,7 @@
 
 **Batas bab:** Pembahasan galat berhenti pada perbandingan taksiran dengan nilai sebenarnya; rumus galat sisa dan deret pangkat bukan milik buku ini dan tidak digarap di sini sama sekali
 
-**Catatan:** Turunan pada satu titik dipakai sebagai laju linear setempat, dengan diferensial sebagai perubahan linear pendekatan dan aproksimasi linear untuk menaksir nilai fungsi di dekat titik yang diketahui. Pembaca dilatih menaksir nilai akar dan pangkat tanpa kalkulator serta menyatakan arah taksiran dan besar galat pendekatannya. Kasus batasnya adalah aproksimasi yang dipakai jauh dari titik pusatnya, tempat galatnya tumbuh lebih cepat daripada jaraknya.
+**Catatan:** Turunan pada satu titik dipakai sebagai laju linear setempat dengan diferensial sebagai perubahan linear pendekatan dan aproksimasi linear untuk menaksir nilai fungsi di dekat titik yang diketahui, sehingga pembaca dapat menaksir nilai akar dan pangkat tanpa kalkulator serta menyatakan arah taksiran dan besar galat pendekatannya, dengan kasus batas pada pemakaian jauh dari titik pusatnya tempat galatnya tumbuh lebih cepat daripada jaraknya, sedangkan sisa berorde tinggi, deret Taylor, dan galat algoritme tidak masuk karena menjadi milik Buku 08, Buku 31, Buku 32, dan Buku 33.
 
 <details>
 <summary><strong>A. Diferensial sebagai perubahan linear pendekatan</strong></summary>
@@ -1307,7 +1307,7 @@
 - **Istilah dan definisi:** Galat aproksimasi adalah selisih antara nilai sebenarnya dan nilai taksiran; taksiran berlebih berarti garis singgung meramalkan nilai yang lebih besar daripada nilai fungsi sebenarnya.
 - **Notasi:** Galatnya ditulis galat = f(x) − L(x), taksiran berlebih ditandai galat < 0, dan taksiran kurang ditandai galat > 0.
 - **Persamaan atau metode:** Pertama hitung taksiran L(x) = f(a) + f'(a)(x − a), lalu hitung nilai sebenarnya f(x) pada titik yang sama bila tersedia, kemudian kurangkan keduanya menjadi galat = f(x) − L(x) dan baca tandanya untuk menyatakan arah taksiran.
-- **Asumsi dan batas:** Penentuan arah memakai bentuk lengkung setempat; analisis kecekungan secara umum tidak dibahas di sini karena tuntas di: Buku 06 Bab 3 pada analisis kurva.
+- **Asumsi dan batas:** Penentuan arah memakai bentuk lengkung setempat; analisis kecekungan secara umum tidak dibahas di sini karena tuntas di: Buku 06 Bab 12 pada kecekungan.
 - **Contoh penerapan:** Contoh pertama: taksiran √4,04 = 2,01 pada domain x > 0 berlebih karena nilai sebenarnya 2,00998 dan galatnya sekitar −0,00002; contoh kedua: taksiran (1,02)^5 = 1,1 berkekurangan karena nilai sebenarnya 1,10408, dan tanda galat yang berlawanan itu berlaku sesuai lengkung fungsinya.
 - **Kesalahan umum:** Pembaca melaporkan galat tanpa tanda sehingga arah taksiran hilang dari jawaban; pembaca menganggap galat kecil pada satu jarak menjamin galat kecil pada jarak yang lebih jauh
 - **Keterkaitan:** Batas jarak pemakaian aproksimasi ini dibedah pada Subbab E di bab ini, sedangkan pembacaan lengkung kurva dari grafiknya dilatih pada Buku 02 Bab 6.
@@ -1359,7 +1359,7 @@
 
 **Batas bab:** Penggambaran grafik fungsi sepotong dan bentuk tangga sudah tuntas di Buku 02 Bab 5 dan Buku 02 Bab 6; di sini kedua bentuk itu diterima sebagai aturan dan hanya turunannya yang digarap
 
-**Catatan:** Fungsi yang aturannya berubah antar-selang diturunkan cabang demi cabang, sedangkan titik sambungnya diperiksa tersendiri, dan fungsi nilai mutlak diturunkan lewat pembukaan tanda berdasarkan daerahnya. Pembaca dilatih menyatakan syarat turunan di titik sambung serta menurunkan fungsi tangga dan fungsi lantai dengan menyebut titik tempat turunannya tidak ada. Kasus batasnya adalah titik sambung yang kontinu tetapi turunannya meloncat.
+**Catatan:** Fungsi yang aturannya berubah antar-selang diturunkan cabang demi cabang, sedangkan titik sambungnya diperiksa tersendiri, dan fungsi nilai mutlak diturunkan lewat pembukaan tanda berdasarkan daerahnya, dan pembaca dilatih menyatakan syarat turunan di titik sambung serta menurunkan fungsi tangga dan fungsi lantai dengan menyebut titik tempat turunannya tidak ada, dan kasus batasnya adalah titik sambung yang kontinu tetapi turunannya meloncat.
 
 <details>
 <summary><strong>A. Turunan fungsi sepotong pada tiap cabang</strong></summary>
@@ -1463,7 +1463,7 @@
 
 **Batas bab:** Nilai ekstrem dan syarat titik ekstrem sebagai penerapan optimasi adalah milik Buku 05 Bab 3; di sini kedua teorema digarap sebagai pernyataan tentang turunan, bukan sebagai alat optimasi
 
-**Catatan:** Dua teorema keberadaan untuk turunan dibaca maknanya secara geometris, yaitu teorema Rolle tentang garis singgung mendatar dan teorema nilai rata-rata tentang kemiringan rata-rata yang tercapai pada satu titik dalam. Pembaca dilatih memeriksa ketiga syaratnya sebelum memakainya dan mengikat perubahan sebuah fungsi dari batas laju turunannya. Kasus batasnya adalah fungsi yang gagal memenuhi satu syarat, sehingga jaminan keberadaan titik itu gugur.
+**Catatan:** Dua teorema keberadaan untuk turunan dibaca maknanya secara geometris, yaitu teorema Rolle tentang garis singgung mendatar dan teorema nilai rata-rata tentang kemiringan rata-rata yang tercapai pada satu titik dalam, dan pembaca dilatih memeriksa ketiga syaratnya sebelum memakainya dan mengikat perubahan sebuah fungsi dari batas laju turunannya, dan kasus batasnya adalah fungsi yang gagal memenuhi satu syarat, sehingga jaminan keberadaan titik itu gugur.
 
 <details>
 <summary><strong>A. Teorema Rolle dan syaratnya</strong></summary>
@@ -1477,7 +1477,7 @@
 - **Istilah dan definisi:** Teorema Rolle adalah pernyataan bahwa fungsi yang kontinu dan terturunkan dengan nilai ujung sama pasti mempunyai titik dalam yang garis singgungnya mendatar.
 - **Notasi:** Syaratnya ditulis f kontinu pada [a, b], f terturunkan pada (a, b), dan f(a) = f(b), sedangkan kesimpulannya ditulis terdapat c pada (a, b) dengan f'(c) = 0.
 - **Persamaan atau metode:** Pertama periksa f(a) = f(b) beserta kekontinuan dan keterdiferensialannya, lalu turunkan f dan selesaikan f'(x) = 0, kemudian periksa akar yang diperoleh berada pada selang terbuka, misalnya f(x) = x^2 − 4x + 3 memberi f'(x) = 2x − 4 = 0 sehingga c = 2.
-- **Asumsi dan batas:** Ketiga syarat wajib diperiksa sebelum kesimpulan dipakai; nilai ekstrem sebagai alat bukti tidak dibahas di sini karena tuntas di: Buku 05 Bab 3 pada penerapan ekstrem.
+- **Asumsi dan batas:** Ketiga syarat wajib diperiksa sebelum kesimpulan dipakai; nilai ekstrem sebagai alat bukti tidak dibahas di sini karena tuntas di: Buku 03 Bab 16 untuk teorema nilai ekstrem dan Buku 05 Bab 2 untuk syarat titik ekstrem.
 - **Contoh penerapan:** Contoh pertama: f(x) = x^2 − 4x + 3 pada domain selang [1, 3] memenuhi f(1) = f(3) = 0 sehingga terdapat c = 2 dengan f'(c) = 0; contoh kedua: f(x) = x^2 pada selang [−1, 1] memberi c = 0, dan ketiga syarat itu berlaku sebagai pintu masuk teorema.
 - **Kesalahan umum:** Pembaca menyelesaikan f'(x) = 0 tanpa memeriksa nilai ujung yang sama lebih dulu; pembaca menerima akar persamaan turunan yang berada di luar selang terbuka sebagai titik c
 - **Keterkaitan:** Teorema ini menjadi kasus khusus teorema nilai rata-rata pada Subbab B di bab ini, sedangkan titik singgung mendatar yang menjadi kesimpulannya dibangun pada Buku 04 Bab 4.
@@ -1518,7 +1518,7 @@
 - **Asumsi dan batas:** Selang yang dimaksud wajib satu selang utuh tanpa celah diskontinuitas; tidak ada materi yang didelegasikan dari subbab akibat teorema ini.
 - **Contoh penerapan:** Contoh pertama: f(x) = x^2 dan g(x) = x^2 + 7 pada domain semua bilangan real mempunyai turunan sama 2x dan berbeda konstanta 7; contoh kedua: fungsi yang turunannya nol pada satu selang, misalnya fungsi konstan 4, hanya dapat berbentuk konstan pada selang itu, dan kesimpulan satu selang utuh itu berlaku pada keduanya.
 - **Kesalahan umum:** Pembaca menyimpulkan dua fungsi sama hanya karena turunannya sama, tanpa menambahkan konstanta selisih; pembaca menerapkan kesimpulan pada gabungan dua selang yang terpisah oleh diskontinuitas
-- **Keterkaitan:** Teorema yang menopangnya dibangun pada Subbab B di bab ini, sedangkan pemakaian nilai ekstrem yang menjadi alat buktinya dikembangkan pada Buku 05 Bab 3.
+- **Keterkaitan:** Teorema yang menopangnya dibangun pada Subbab B di bab ini, sedangkan pemakaian nilai ekstrem yang menjadi alat buktinya dikembangkan pada Buku 03 Bab 16 untuk teorema nilai ekstrem dan Buku 05 Bab 2 untuk syarat titik ekstrem.
 
 </details>
 
@@ -1567,7 +1567,7 @@
 
 **Batas bab:** Bab ini tidak memperkenalkan aturan baru apa pun; fungsi yang muncul adalah gabungan keluarga yang sudah diturunkan pada Bab 2 sampai Bab 11 buku ini, bukan keluarga fungsi baru
 
-**Catatan:** Seluruh aturan yang sudah dibangun dilatih sebagai keterampilan memilih, dengan membaca struktur terluar sebuah fungsi majemuk lebih dulu lalu menerapkan aturan yang sesuai dari luar ke dalam secara berurutan. Pembaca dilatih menyusun peta aturan sebelum menghitung, menggabungkan aturan hasil bagi dengan aturan rantai, dan menyederhanakan bentuk aljabarnya terlebih dahulu bila itu menghemat langkah. Kasus batasnya adalah tiga bentuk yang menyamar satu sama lain karena letak konstannya berbeda.
+**Catatan:** Seluruh aturan yang sudah dibangun dilatih sebagai keterampilan memilih, dengan membaca struktur terluar sebuah fungsi majemuk lebih dulu lalu menerapkan aturan yang sesuai dari luar ke dalam secara berurutan, dan pembaca dilatih menyusun peta aturan sebelum menghitung, menggabungkan aturan hasil bagi dengan aturan rantai, dan menyederhanakan bentuk aljabarnya terlebih dahulu bila itu menghemat langkah, dan kasus batasnya adalah tiga bentuk yang menyamar satu sama lain karena letak konstannya berbeda.
 
 <details>
 <summary><strong>A. Membaca struktur terluar sebuah fungsi majemuk</strong></summary>
@@ -1671,7 +1671,7 @@
 
 **Batas bab:** Bab ini adalah sintesis keterampilan menurunkan, bukan penerapan: pemakaian turunan untuk optimasi dan analisis kurva adalah milik Buku 05 dan Buku 06, dan keduanya tidak digarap di sini
 
-**Catatan:** Seluruh kelompok konsep wajib buku ini dilatih dalam satu bab penutup, tempat fungsi majemuk campuran diturunkan secara utuh lalu hasil turunannya diperiksa kewajarannya lewat tanda, titik uji, dan titik tempat turunan tidak ada. Pembaca juga dilatih mengerjakan soal gabungan yang mencampur pembacaan grafik, laju berkaitan, dan kurva parametrik dengan memilih alat yang sesuai untuk tiap bagiannya. Bab ini adalah sintesis keterampilan menurunkan, bukan tempat konsep baru diperkenalkan.
+**Catatan:** Seluruh kelompok konsep wajib buku ini dilatih dalam satu bab penutup, tempat fungsi majemuk campuran diturunkan secara utuh lalu hasil turunannya diperiksa kewajarannya lewat tanda, titik uji, dan titik tempat turunan tidak ada, dan pembaca juga dilatih mengerjakan soal gabungan yang mencampur pembacaan grafik, laju berkaitan, dan kurva parametrik dengan memilih alat yang sesuai untuk tiap bagiannya, dan bab ini adalah sintesis keterampilan menurunkan, bukan tempat konsep baru diperkenalkan.
 
 <details>
 <summary><strong>A. Menurunkan fungsi majemuk campuran dari banyak keluarga</strong></summary>
@@ -1742,7 +1742,7 @@
 - **Istilah dan definisi:** Soal gabungan adalah soal yang bagian-bagiannya menuntut alat turunan yang berbeda; kesesuaian alat berarti aturan yang dipilih cocok dengan cara fungsi atau besaran disajikan.
 - **Notasi:** Kemiringan parametrik ditulis dy/dx = (dy/dt)/(dx/dt), laju berkaitan ditulis dA/dt = 2 pi r dr/dt, dan tanda kemiringan grafik dibaca dari arah naik turun kurva.
 - **Persamaan atau metode:** Pertama kenali sajian tiap bagian soal, lalu pasangkan grafik dengan pembacaan tanda, besaran berubah dengan laju berkaitan dA/dt = 2 pi r dr/dt, dan kurva parametrik dengan dy/dx = (dy/dt)/(dx/dt) yang pada contohnya bernilai = 3, kemudian kerjakan tiap bagian dengan alat pasangannya sampai selesai.
-- **Asumsi dan batas:** Soal gabungan tidak memperkenalkan konteks baru; analisis kurva lengkap dari grafik tidak dibahas di sini karena tuntas di: Buku 06 Bab 3.
+- **Asumsi dan batas:** Soal gabungan tidak memperkenalkan konteks baru; analisis kurva lengkap dari grafik tidak dibahas di sini karena tuntas di: Buku 06 Bab 5.
 - **Contoh penerapan:** Contoh pertama: lingkaran yang membesar dengan dr/dt = 0,2 pada domain waktu pengisian mempunyai laju luas 2 pi saat r = 5, dibaca bersama kemiringan grafik jari-jarinya yang positif; contoh kedua: kurva x = t^2 dan y = t^3 mempunyai kemiringan 3 pada t = 2, dan pemasangan alat dengan sajian itu berlaku pada ketiga konteks.
 - **Kesalahan umum:** Pembaca memakai satu alat yang paling dikuasai untuk semua bagian soal tanpa membaca cara besaran disajikan; pembaca membaca kemiringan grafik sebagai nilai fungsi karena tertukar antara kurva dan turunannya
 - **Keterkaitan:** Soal gabungan ini merangkum alat dari Bab 7 buku ini, sedangkan pembacaan grafik yang menjadi konteks pertamanya dilatih pada Buku 02 Bab 20.

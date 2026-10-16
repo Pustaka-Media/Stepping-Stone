@@ -12,14 +12,14 @@
 <details>
 <summary><strong>Bab 2: Divergensi: Definisi dan Perhitungan</strong></summary>
 
-**Catatan:** Bab ini mendefinisikan divergensi sebagai hasil kali titik gradien dengan medan dan melatih perhitungannya.
+**Catatan:** Bab ini mendefinisikan divergensi sebagai operator diferensial ∇· pada koordinat Kartesius — bukan perkalian dengan nilai gradien suatu fungsi — dan melatih perhitungannya pada komponen medan.
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Interpretasi Geometris Divergensi: Sumber dan Tambek</strong></summary>
+<summary><strong>Bab 3: Interpretasi Geometris Divergensi: Sumber dan Serapan (Sink)</strong></summary>
 
-**Catatan:** Bab ini menafsirkan divergensi positif, negatif, dan nol sebagai sumber, tambek, dan keseimbangan.
+**Catatan:** Bab ini menafsirkan divergensi positif, negatif, dan nol sebagai sumber, serapan, dan keseimbangan.
 
 </details>
 
@@ -40,7 +40,7 @@
 <details>
 <summary><strong>Bab 6: Curl: Definisi dan Perhitungan</strong></summary>
 
-**Catatan:** Bab ini mendefinisikan curl melalui hasil kali vektor gradien dan melatih perhitungannya pada komponen medan.
+**Catatan:** Bab ini mendefinisikan curl sebagai operasi ∇× pada koordinat Kartesius, bukan perkalian gradien dengan medan, lalu melatih perhitungannya pada komponen medan.
 
 </details>
 
@@ -68,7 +68,7 @@
 <details>
 <summary><strong>Bab 10: Identitas Divergensi dari Curl dan Maknanya</strong></summary>
 
-**Catatan:** Bab ini menunjukkan bahwa divergensi curl selalu nol dan menafsirkannya sebagai konsistensi medan putar.
+**Catatan:** Bab ini menunjukkan bahwa divergensi dari curl selalu nol di bawah syarat F ∈ C² atau hipotesis campuran yang memadai, lalu menafsirkannya sebagai konsistensi medan putar.
 
 </details>
 
@@ -131,6 +131,6 @@
 <details>
 <summary><strong>Bab 19: Studi Kasus: Menganalisis Medan dari Konteks Fisika</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis divergensi dan curl pada medan hasil model fisika yang diberikan.
+**Catatan:** Bab ini menuntun analisis divergensi dan curl pada medan hasil model fisika yang diberikan. Spesifikasi kasus: satu acuan analitik untuk verifikasi hasil analisis medan.
 
 </details>

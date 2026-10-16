@@ -17,58 +17,58 @@
 </details>
 
 <details>
-<summary><strong>Bab 3: Kemonotonan, Keterbatasan, dan Bukti Kekonvergenan e</strong></summary>
+<summary><strong>Bab 3: Landasan Kelengkapan: Supremum dan Jaminan Eksistensi Batas</strong></summary>
 
-**Catatan:** Bab ini memakai sifat kemonotonan dan keterbatasan untuk membuktikan batas barisan, termasuk keberadaan bilangan e.
+**Catatan:** Bab ini menerima sifat kelengkapan ℝ sebagai landasan, membangun sifat supremum dan infimum beserta jaminan selang bersarang, lalu menjalankannya pada konvergensi barisan; konstruksi bilangan real sendiri menjadi milik Buku 40.
 
 </details>
 
 <details>
-<summary><strong>Bab 4: Ketaksamaan dan Metode Sandwich untuk Barisan</strong></summary>
+<summary><strong>Bab 4: Kemonotonan, Keterbatasan, dan Bukti Kekonvergenan e</strong></summary>
+
+**Catatan:** Bab ini memakai sifat kemonotonan dan keterbatasan untuk membuktikan batas barisan, termasuk keberadaan bilangan e. Landasan supremum Bab 3 diterima lebih dulu sebelum bukti kekonvergenan e dibangun pada Bab 4, dengan konstruksi bilangan real tetap milik Buku 40 dan rujukan buku lain dimigrasikan ke bab lanjutan.
+
+</details>
+
+<details>
+<summary><strong>Bab 5: Ketaksamaan dan Metode Sandwich untuk Barisan</strong></summary>
 
 **Catatan:** Bab ini membatasi barisan antara dua pembanding yang batasnya sama untuk menyimpulkan batasnya.
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Teorema Aritmetika Limit Barisan</strong></summary>
+<summary><strong>Bab 6: Teorema Aritmetika Limit Barisan</strong></summary>
 
 **Catatan:** Bab ini menjalankan operasi batas pada jumlah, hasil kali, dan hasil bagi barisan konvergen.
 
 </details>
 
 <details>
-<summary><strong>Bab 6: Barisan Geometri, Aritmetika, dan Polinomial</strong></summary>
+<summary><strong>Bab 7: Barisan Geometri, Aritmetika, dan Polinomial</strong></summary>
 
 **Catatan:** Bab ini menghitung batas berbagai barisan pola yang sering muncul dalam soal dan aplikasi.
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Perbandingan Laju Pertumbuhan: Pangkat, Eksponen, Faktorial</strong></summary>
+<summary><strong>Bab 8: Perbandingan Laju Pertumbuhan: Pangkat, Eksponen, Faktorial</strong></summary>
 
 **Catatan:** Bab ini menetapkan urutan pertumbuhan tiga kelompok fungsi yang menentukan batas barisan majemuk.
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Pendahuluan Barisan Rekursif dan Pola Barisannya</strong></summary>
+<summary><strong>Bab 9: Pendahuluan Barisan Rekursif dan Pola Barisannya</strong></summary>
 
-**Catatan:** Bab ini mengenali barisan yang dibangkitkan rekursi dan langkah awal menganalisis batasnya.
+**Catatan:** Bab ini mengenali barisan yang dibangkitkan rekursi dan langkah awal menganalisis batasnya. Bab ini merampungkan landasan teori: batas atas terkecil, kebergantungan Cauchy pada kelengkapan, syarat umum relasi berulang, serta pengantar baris nilai menuju satu bilangan. Syarat umum relasi berulang beserta keberadaan batasnya dijadikan bagian dari kelompok iterasi ini, tanpa membuktikan ulang landasan supremum.
 
 </details>
 
 <details>
-<summary><strong>Bab 9: Kaitan Limit Barisan dengan Limit Fungsi</strong></summary>
+<summary><strong>Bab 10: Kaitan Limit Barisan dengan Limit Fungsi</strong></summary>
 
 **Catatan:** Bab ini menghubungkan batas barisan dengan batas fungsi melalui korespondensi peubah bilangan asli.
-
-</details>
-
-<details>
-<summary><strong>Bab 10: Landasan Kelengkapan: Supremum, Cauchy, Relasi Berulang, dan Baris</strong></summary>
-
-**Catatan:** Bab ini merampungkan landasan teori: batas atas terkecil, kebergantungan Cauchy pada kelengkapan, syarat umum relasi berulang, serta pengantar baris nilai menuju satu bilangan.
 
 </details>
 
@@ -80,9 +80,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 12: Teorema Bolzano-Weierstrass dan Sub-barisan Konvergen</strong></summary>
+<summary><strong>Bab 12: Kebergantungan Cauchy, Teorema Bolzano-Weierstrass, dan Sub-barisan Konvergen</strong></summary>
 
-**Catatan:** Bab ini membuktikan bahwa setiap barisan terbatas memuat sub-barisan konvergen.
+**Catatan:** Bab ini membuktikan bahwa setiap barisan terbatas memuat sub-barisan konvergen. Bab ini merampungkan landasan teori: batas atas terkecil, kebergantungan Cauchy pada kelengkapan, syarat umum relasi berulang, serta pengantar baris nilai menuju satu bilangan. Kebergantungan Cauchy dan sifat sub-barisan konvergen diletakkan menyusul landasan supremum, dengan kelengkapan tetap diterima dari kelompok landasan.
 
 </details>
 
@@ -110,7 +110,7 @@
 <details>
 <summary><strong>Bab 16: Pengantar Deret sebagai Penjumlahan Barisan Tanpa Batas</strong></summary>
 
-**Catatan:** Bab ini mengaitkan batas jumlah parsial dengan gagasan deret sebagai persiapan Buku 30.
+**Catatan:** Bab ini mengaitkan batas jumlah parsial dengan gagasan deret sebagai persiapan Buku 30. Bab ini merampungkan landasan teori: batas atas terkecil, kebergantungan Cauchy pada kelengkapan, syarat umum relasi berulang, serta pengantar baris nilai menuju satu bilangan. Pengantar baris nilai menuju satu bilangan diserahkan ke sini sebagai jembatan ke deret, bukan bagian dari landasan kelengkapan.
 
 </details>
 
@@ -138,7 +138,7 @@
 <details>
 <summary><strong>Bab 20: Aplikasi Limit Barisan dalam Pertumbuhan dan Pendekatan</strong></summary>
 
-**Catatan:** Bab ini menerapkan batas barisan pada model pertumbuhan dan pendekatan berulang sederhana.
+**Catatan:** Bab ini menerapkan batas barisan pada model pertumbuhan dan pendekatan berulang sederhana. Spesifikasi: kelas contoh barisan yang dikerjakan beserta bentuk bukti konvergensi yang diserahkan.
 
 </details>
 
@@ -166,6 +166,7 @@
 <details>
 <summary><strong>Bab 24: Studi Kasus: Menganalisis dan Membuktikan Kekonvergenan Barisan</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis beberapa barisan khas dari pola sampai bukti kekonvergenannya.
+**Catatan:** Bab ini menuntun analisis beberapa barisan khas dari pola sampai bukti kekonvergenannya. Spesifikasi: kelas contoh barisan beserta bentuk bukti kekonvergenan dan batas galat yang diserahkan.
 
 </details>
+

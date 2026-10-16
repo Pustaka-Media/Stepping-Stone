@@ -40,35 +40,35 @@
 <details>
 <summary><strong>Bab 6: Syarat Dirichlet dan Kekonvergenan Deret</strong></summary>
 
-**Catatan:** Bab ini menetapkan syarat cukup agar deret Fourier konvergen mewakili fungsi aslinya.
+**Catatan:** Bab ini menetapkan syarat cukup agar deret Fourier konvergen mewakili fungsi aslinya. Konvergensi di titik lompat menuju rata-rata limit kiri dan kanan, dengan kecocokan f hanya di titik kontinu atau nilai yang disetel.
 
 </details>
 
 <details>
 <summary><strong>Bab 7: Perilaku Deret pada Titik Ketidaklanjutan</strong></summary>
 
-**Catatan:** Bab ini menentukan nilai deret pada titik lompat sebagai rata-rata batas kiri dan kanannya.
+**Catatan:** Bab ini menentukan nilai deret pada titik lompat sebagai rata-rata batas kiri dan kanannya. Nilai rata-rata ini hanya cocok dengan f pada titik kontinu atau pada nilai yang memang disetel.
 
 </details>
 
 <details>
 <summary><strong>Bab 8: Ekstensi Ganjil dan Genap (Deret Setengah Periode)</strong></summary>
 
-**Catatan:** Bab ini memperluas fungsi pada satu setengah periode menjadi deret sinus maupun kosinus murni.
+**Catatan:** Bab ini memperluas fungsi pada satu setengah periode menjadi deret sinus maupun kosinus murni. Ekstensi diperluas dari setengah periode sesuai paritas fungsi.
 
 </details>
 
 <details>
 <summary><strong>Bab 9: Perpindahan Sumbu Fungsi dan Pengaruhnya pada Deret</strong></summary>
 
-**Catatan:** Bab ini menganalisis efek pergeseran titik kembang deret pada koefisiennya.
+**Catatan:** Bab ini menganalisis efek pergeseran fase pada koefisien deret, yang mencampurkan koefisien sinus dan kosinus — bukan pergeseran titik kembang Taylor.
 
 </details>
 
 <details>
-<summary><strong>Bab 10: Identitas Parsingval dan Energi Sinyal</strong></summary>
+<summary><strong>Bab 10: Identitas Parseval dan Energi Sinyal</strong></summary>
 
-**Catatan:** Bab ini menghubungkan jumlah kuadrat koefisien dengan energi rata-rata fungsi melalui identitas Parsingval.
+**Catatan:** Bab ini menghubungkan jumlah kuadrat koefisien dengan energi rata-rata fungsi melalui identitas Parseval.
 
 </details>
 
@@ -124,7 +124,7 @@
 <details>
 <summary><strong>Bab 18: Pendahuluan Deret Fourier Kompleks</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan bentuk kompleks ringkas dari deret Fourier sebagai pengantar lanjutan.
+**Catatan:** Bab ini memperkenalkan bentuk kompleks ringkas dari deret Fourier sebagai pengantar lanjutan. Identitas e^(iθ) = cos θ + i sin θ diperkenalkan sebagai jembatan lokal dengan notasi i, koefisien c_n, dan relasi ke a_n serta b_n, tanpa memasukkan analisis kompleks umum.
 
 </details>
 
@@ -136,7 +136,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 20: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 20: Latihan Aplikasi Lintas Topik: Transformasi dan Identitas Fourier</strong></summary>
 
 **Catatan:** Bab ini menyajikan soal yang menuntut pemilihan bentuk deret dan pembacaan makna koefisien.
 
@@ -145,6 +145,6 @@
 <details>
 <summary><strong>Bab 21: Studi Kasus: Menganalisis Sinyal Periodik dengan Deret Fourier</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis satu sinyal dari penulisan fungsi sampai penyajian spektrumnya.
+**Catatan:** Bab ini menuntun analisis satu sinyal dari penulisan fungsi sampai penyajian spektrumnya. Spesifikasi: satu sinyal dengan periode dan amplitudo, metode analisis, dan hasil berupa koefisien serta energi.
 
 </details>

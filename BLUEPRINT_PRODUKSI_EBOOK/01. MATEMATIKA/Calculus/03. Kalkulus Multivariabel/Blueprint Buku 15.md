@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Bab 1: Ruang Koordinat Tiga Dimensi dan Titik dalam Ruang</strong></summary>
 
-**Catatan:** Bab ini membangun pembacaan sumbu, kuadran, dan koordinat titik sebagai dasar seluruh geometri ruang.
+**Catatan:** Bab ini membangun pembacaan oktan, kuadran, dan koordinat titik di R³ sebagai dasar seluruh geometri ruang.
 
 </details>
 
@@ -47,14 +47,14 @@
 <details>
 <summary><strong>Bab 7: Silinder: Persamaan yang Melibatkan Satu Peubah Bebas</strong></summary>
 
-**Catatan:** Bab ini mengenali persamaan yang hanya memuat dua peubah sebagai silender tegak serta cara membacanya.
+**Catatan:** Bab ini mengenali persamaan yang hanya memuat dua peubah sebagai silinder tegak dengan koordinat ketiga bebas serta cara membacanya.
 
 </details>
 
 <details>
-<summary><strong>Bab 8: Kerucut dan Kekoniknya</strong></summary>
+<summary><strong>Bab 8: Kerucut dan Irisan Koniknya</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan kerucut putar sebagai induk kekonik: lingkaran, elips, parabola, dan hiperbola.
+**Catatan:** Bab ini memperkenalkan kerucut putar sebagai induk irisan konik: lingkaran, elips, parabola, dan hiperbola.
 
 </details>
 
@@ -66,9 +66,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 10: Klasifikasi Quadrik melalui Pelengkapan Kuadrat</strong></summary>
+<summary><strong>Bab 10: Klasifikasi Kuadrik melalui Pelengkapan Kuadrat</strong></summary>
 
-**Catatan:** Bab ini mengelompokkan persamaan kuadratis dua peubah menjadi jenis quadrik yang dikenali bentuknya.
+**Catatan:** Bab ini mengelompokkan persamaan kuadratis dua peubah menjadi jenis kuadrik tiga koordinat, sementara konik diperlakukan sebagai persamaan kuadrat bidang.
 
 </details>
 
@@ -89,14 +89,14 @@
 <details>
 <summary><strong>Bab 13: Persamaan Garis dan Bidang dalam Ruang</strong></summary>
 
-**Catatan:** Bab ini menyusun persamaan garis lurus dan bidang datar dari data titik dan arah yang diberikan.
+**Catatan:** Bab ini menyusun persamaan garis lurus dan bidang datar dari data titik dan arah yang diberikan. Batas: rumus dibangun dari komponen tanpa mengandaikan vektor sudah dibaca; modul vektor dasar disediakan sebelum Buku 17 dan Buku 21, bukan mengasumsikan Buku 22 sudah lalu.
 
 </details>
 
 <details>
 <summary><strong>Bab 14: Jarak Titik ke Bidang dan Proyeksi Titik</strong></summary>
 
-**Catatan:** Bab ini menghitung jarak titik ke bidang serta proyeksi tegak lurusnya dengan rumus langsung.
+**Catatan:** Bab ini menghitung jarak titik ke bidang serta proyeksi tegak lurusnya dengan rumus langsung. Batas: perhitungan ini dirumuskan komponen demi komponen tanpa prasyarat abstraksi vektor dari buku lain.
 
 </details>
 
@@ -110,7 +110,7 @@
 <details>
 <summary><strong>Bab 16: Pertidaksamaan Multivariabel dan Daerah Solusinya</strong></summary>
 
-**Catatan:** Bab ini menggambar daerah solusi pertidaksamaan dua peubah sebagai permukaan atau ruas yang diarsir.
+**Catatan:** Bab ini menggambar daerah solusi pertidaksamaan dua peubah di bidang, bukan sebagai permukaan ruang, beserta cara mengarsirnya.
 
 </details>
 

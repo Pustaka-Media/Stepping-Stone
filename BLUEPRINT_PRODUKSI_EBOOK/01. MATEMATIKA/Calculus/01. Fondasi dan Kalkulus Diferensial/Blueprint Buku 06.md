@@ -19,14 +19,14 @@
 <details>
 <summary><strong>Bab 3: Kemonotonan dan Uji Turunan Pertama</strong></summary>
 
-**Catatan:** Bab ini menentukan interval kenaikan dan penurunan suatu fungsi melalui analisis tanda turunan pertama, memakai teknik partisi dan nilai uji yang menjadi dasar pembacaan arah perubahan grafik.
+**Catatan:** Bab ini menentukan interval kenaikan dan penurunan suatu fungsi melalui analisis tanda turunan pertama, memakai teknik partisi dan nilai uji yang menjadi dasar pembacaan arah perubahan grafik. Uji turunan dipakai sebagai alat baca-tanda prasyarat, bukan derivasi ulang, karena penyelesaian optimasi objektif menjadi milik Buku 05.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Ekstrem Lokal, Titik Belok, dan Uji Turunan Kedua</strong></summary>
 
-**Catatan:** Bab ini menentukan titik puncak dan lembah dengan uji turunan pertama maupun kedua, mengklasifikasikan titik belok, serta memeriksa bentuk kurva dari persamaannya.
+**Catatan:** Bab ini menentukan titik puncak dan lembah dengan uji turunan pertama maupun kedua, mengklasifikasikan titik belok, serta memeriksa bentuk kurva dari persamaannya. Batas: penilaian optimalitas pada model tetap di Buku 05; bab ini menggarap pembacaan bentuk kurva.
 
 </details>
 
@@ -40,7 +40,7 @@
 <details>
 <summary><strong>Bab 6: Asimtot Datar dan Analisis Limit di Titik</strong></summary>
 
-**Catatan:** Bab ini menetapkan asimtot datar dan perilaku fungsi di sekitar titik yang tidak dapat disederhanakan (lubang dan titik pengecualian) secara formal melalui limit.
+**Catatan:** Bab ini menetapkan asimtot datar melalui limit f(x) ketika x menuju tak hingga positif maupun negatif beserta tafsir fungsi yang mendekati garis y = L, sedangkan lubang dan titik pengecualian bukan asimtot dan tidak digarap di sini.
 
 </details>
 
@@ -54,7 +54,7 @@
 <details>
 <summary><strong>Bab 8: Asimtot Tegak dan Perilaku Ujung Kurva</strong></summary>
 
-**Catatan:** Bab ini membahas asimtot tegak, penamaan garis yang didekati kurva, pembacaan fungsi yang meledak di ujung selang, dan penentuan nilai ujung secara formal lewat limit.
+**Catatan:** Bab ini menangani limit tak hingga ketika x mendekati sebuah titik dari kiri atau kanan sehingga terbentuk asimtot tegak berupa garis x = a, lalu membaca fungsi yang meledak di ujung selang dan menentukan nilai ujung secara formal lewat limit.
 
 </details>
 
@@ -80,9 +80,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 12: Kekonkavan Fungsi Transenden dan Titik Belok Lanjutan</strong></summary>
+<summary><strong>Bab 12: Kekonkavan Fungsi Aljabar dan Transenden serta Titik Belok Lanjutan</strong></summary>
 
-**Catatan:** Bab ini menganalisis kecekungan dan titik belok pada fungsi transenden (rasional, eksponensial, logaritmik, trigonometri) melalui turunan kedua.
+**Catatan:** Bab ini menganalisis kecekungan dan titik belok pada fungsi aljabar rasional serta fungsi transenden — eksponensial, logaritmik, trigonometri — melalui turunan kedua.
 
 </details>
 
@@ -110,7 +110,7 @@
 <details>
 <summary><strong>Bab 16: Nilai Ekstrem Global dan Batas Fungsi</strong></summary>
 
-**Catatan:** Bab ini menentukan nilai ekstrem global dengan membandingkan nilai kritis dan nilai batas di ujung domain, termasuk fungsi yang tidak terbatas pada selangnya.
+**Catatan:** Bab ini menentukan nilai ekstrem global dengan membandingkan nilai kritis dan nilai batas di ujung domain, termasuk fungsi yang tidak terbatas pada selangnya. Ekstrem global yang menjadi penyelesaian optimasi interval tertutup tetap dirujuk ke Buku 05 Bab 4, dengan fokus sini pada nilai ujung dan perilaku fungsi.
 
 </details>
 

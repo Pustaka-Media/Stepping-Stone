@@ -26,7 +26,7 @@
 <details>
 <summary><strong>Bab 4: Syarat Kewajiban: Kontinuitas Medan dan Wilayah Tanpa Lubang</strong></summary>
 
-**Catatan:** Bab ini menetapkan syarat kontinuitas komponen medan dan kepatuhan wilayah agar teorema berlaku.
+**Catatan:** Bab ini menetapkan syarat kontinuitas komponen medan dan kepatuhan wilayah agar teorema berlaku. Syarat diperinci: F ∈ C¹ pada lingkungan wilayah dengan batas piecewise smooth; lubang diperbolehkan bila seluruh komponen batas berorientasi konsisten.
 
 </details>
 
@@ -45,7 +45,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 7: Bentuk Curah Teorema Green (Flux Melalui Batas)</strong></summary>
+<summary><strong>Bab 7: Bentuk Fluks Teorema Green (Fluks Melalui Batas)</strong></summary>
 
 **Catatan:** Bab ini memakai bentuk normal teorema Green untuk menghitung aliran melalui batas wilayah.
 
@@ -73,7 +73,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 11: Aplikasi Sirkulasi dan Curah pada Medan Fluida Sederhana</strong></summary>
+<summary><strong>Bab 11: Aplikasi Sirkulasi dan Fluks pada Medan Fluida Sederhana</strong></summary>
 
 **Catatan:** Bab ini membaca gerak putar dan aliran keluar wilayah dari dua bentuk teorema.
 
@@ -96,7 +96,7 @@
 <details>
 <summary><strong>Bab 14: Latihan Terpadu Teorema Green</strong></summary>
 
-**Catatan:** Bab ini menggabungkan penilaian integral garis, luas, dan curah dalam satu rangkaian latihan.
+**Catatan:** Bab ini menggabungkan penilaian integral garis, luas, dan fluks dalam satu rangkaian latihan.
 
 </details>
 
@@ -129,7 +129,7 @@
 </details>
 
 <details>
-<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik</strong></summary>
+<summary><strong>Bab 19: Latihan Aplikasi Lintas Topik: Sirkulasi dan Fluks pada Bidang Planar</strong></summary>
 
 **Catatan:** Bab ini menyajikan soal yang menuntut pemilihan bentuk teorema dan orientasi yang tepat.
 
@@ -138,6 +138,6 @@
 <details>
 <summary><strong>Bab 20: Studi Kasus: Menyelesaikan Integral Sulit dengan Teorema Green</strong></summary>
 
-**Catatan:** Bab ini menuntun penyelesaian satu integral garis rumit yang tidak terjangkau teknik langsung.
+**Catatan:** Bab ini menuntun penyelesaian satu integral garis rumit yang lebih efisien diselesaikan lewat teorema Green daripada teknik langsung. Spesifikasi: satu model bidang dengan geometri dan rentang parameter tertentu, metode yang dipilih, dan hasil berupa nilai serta pemeriksaan; teknik langsung tidak mustahil, hanya tidak efisien untuk kasus ini.
 
 </details>

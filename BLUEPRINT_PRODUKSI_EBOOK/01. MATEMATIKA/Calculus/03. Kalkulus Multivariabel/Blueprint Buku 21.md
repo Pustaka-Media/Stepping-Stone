@@ -54,14 +54,14 @@
 <details>
 <summary><strong>Bab 8: Permukaan Parametrik dan Parameterisasi Permukaan</strong></summary>
 
-**Catatan:** Bab ini menyusun parameterisasi permukaan dari dua parameter bebas beserta domain parameternya.
+**Catatan:** Bab ini menyusun parameterisasi permukaan dari dua parameter bebas beserta domain parameternya. Vektor singgung dan hasil kali silang disediakan pada modul vektor dasar sebelum bagian ini, bukan diandaikan dari Buku 22.
 
 </details>
 
 <details>
 <summary><strong>Bab 9: Luas Permukaan melalui Integral Permukaan</strong></summary>
 
-**Catatan:** Bab ini menghitung luas permukaan parametrik dari hasil kali panjang dua vektor singgungnya.
+**Catatan:** Bab ini menghitung luas permukaan parametrik dari norma hasil kali silang dua vektor singgungnya, yaitu integral ‖r_u × r_v‖ du dv, di bawah syarat parameterisasi reguler dengan titik singular dikecualikan; integral skalar ini berbeda dari fluks vektor yang menjadi milik Buku 27 sampai Buku 28, dan prasyarat vektor singgung disediakan modul vektor dasar pada jalur baca, bukan mengandaikan Buku 22 sudah dibaca.
 
 </details>
 
@@ -75,7 +75,7 @@
 <details>
 <summary><strong>Bab 11: Integral Permukaan pada Permukaan Parametrik r(u,v)</strong></summary>
 
-**Catatan:** Bab ini memperluas penilaian integral permukaan ke parameterisasi umum dua peubah.
+**Catatan:** Bab ini memperluas penilaian integral permukaan ke parameterisasi umum dua peubah. Batas: parameterisasi umum tetap integral skalar; penilaian F · n dS dan curl F · n dS tidak dicakup. Parameterisasi umum ini tetap memakai prasyarat vektor dari modul jalur awal.
 
 </details>
 
@@ -145,13 +145,13 @@
 <details>
 <summary><strong>Bab 21: Verifikasi Hasil: Uji Simetri dan Kasus Khusus</strong></summary>
 
-**Catatan:** Bab ini memeriksa hasil melalui simetri, kasus eksak sederhana, dan perkiraan kasar.
+**Catatan:** Bab ini memeriksa hasil melalui simetri, kasus eksak sederhana, dan perkiraan kasar. Spesifikasi kasus: satu kawat dan satu selimut beserta massa atau luas hasil perhitungan yang diserahkan.
 
 </details>
 
 <details>
 <summary><strong>Bab 22: Studi Kasus: Menghitung Besaran pada Kurva dan Permukaan Campuran</strong></summary>
 
-**Catatan:** Bab ini menuntun satu masalah yang menuntut integral garis dan permukaan dalam satu alur.
+**Catatan:** Bab ini menuntun satu masalah yang menuntut integral garis dan permukaan dalam satu alur. Spesifikasi kasus: satu acuan analitik untuk verifikasi hasil integrasi kurva dan permukaan campuran.
 
 </details>

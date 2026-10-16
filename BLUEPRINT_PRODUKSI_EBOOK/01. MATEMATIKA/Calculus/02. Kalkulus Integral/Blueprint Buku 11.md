@@ -108,9 +108,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 16: Membongkar Bentuk Komposit dan Pemilihan Teknik yang Tepat</strong></summary>
+<summary><strong>Bab 16: Analisis Struktur Bentuk Komposit dan Peta Keputusan Teknik</strong></summary>
 
-**Catatan:** Bab ini melatih menganalisis struktur integrand lebih dulu lalu memilih teknik yang paling singkat.
+**Catatan:** Bab ini melatih menganalisis struktur integrand lebih dulu lalu memilih teknik yang paling singkat. Bab ini menyusun strategi urutan mencoba teknik berdasarkan bentuk integrand yang ditemui.
 
 </details>
 
@@ -124,7 +124,7 @@
 <details>
 <summary><strong>Bab 18: Bentuk-Bentuk yang Mengarah ke Integral Tak Wajar</strong></summary>
 
-**Catatan:** Bab ini mengenali integrand yang tidak terintegralkan tertutup atau berbatas tak terbatas sebagai jembatan ke Buku 12.
+**Catatan:** Bab ini mengenali dua hal berbeda sebagai jembatan ke Buku 12, yaitu integrand berbatas tak terbatas serta bentuk tanpa antiturunan elementer, tanpa mencampurkannya dengan klasifikasi integral tak wajar.
 
 </details>
 
@@ -136,29 +136,23 @@
 </details>
 
 <details>
-<summary><strong>Bab 20: Peta Keputusan: Urutan Percobaan Teknik Integrasi</strong></summary>
-
-**Catatan:** Bab ini menyusun strategi urutan mencoba teknik berdasarkan bentuk integrand yang ditemui.
-
-</details>
-
-<details>
-<summary><strong>Bab 21: Perbandingan Efisiensi Teknik pada Contoh yang Sama</strong></summary>
+<summary><strong>Bab 20: Perbandingan Efisiensi Teknik pada Contoh yang Sama</strong></summary>
 
 **Catatan:** Bab ini menyelesaikan satu integrand dengan beberapa teknik lalu membandingkan panjang dan keamanannya.
 
 </details>
 
 <details>
-<summary><strong>Bab 22: Tabel Integrasi dan Rumus Khusus yang Perlu Dikuasai</strong></summary>
+<summary><strong>Bab 21: Tabel Integrasi dan Rumus Khusus yang Perlu Dikuasai</strong></summary>
 
 **Catatan:** Bab ini merangkum rumus khusus yang sering muncul beserta catatan asal-usulnya agar tidak sekadar dihafal.
 
 </details>
 
 <details>
-<summary><strong>Bab 23: Studi Kasus: Menyelesaikan Integral Rumit Bertahap</strong></summary>
+<summary><strong>Bab 22: Studi Kasus: Menyelesaikan Integral Rumit Bertahap</strong></summary>
 
 **Catatan:** Bab ini menuntun penyelesaian integrand rumit dari observasi awal sampai hasil akhir terverifikasi.
 
 </details>
+

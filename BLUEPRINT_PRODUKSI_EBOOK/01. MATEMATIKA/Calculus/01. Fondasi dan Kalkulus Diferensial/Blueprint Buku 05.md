@@ -12,21 +12,21 @@
 <details>
 <summary><strong>Bab 2: Titik Kritis dan Uji Turunan Pertama</strong></summary>
 
-**Catatan:** Bab ini membahas pencarian titik kritis melalui penyelesaian f'(x)=0 atau titik dengan turunan yang tidak ada, lalu menentukan jenis ekstremum dengan uji turunan pertama berdasarkan perubahan tanda f'.
+**Catatan:** Bab ini membahas pencarian titik kritis melalui penyelesaian f'(x)=0 atau titik dengan turunan yang tidak ada, lalu menentukan jenis ekstremum dengan uji turunan pertama berdasarkan perubahan tanda f'. Fokus bab ini pemodelan objektif dan pembuktian optimalitas; tabel tanda dan sketsa kurva menjadi milik Buku 06.
 
 </details>
 
 <details>
 <summary><strong>Bab 3: Uji Turunan Kedua dan Kekonkavan</strong></summary>
 
-**Catatan:** Bab ini menggunakan f''(x) untuk mengklasifikasikan titik kritis, memperkenalkan kekonkavan dan titik belok, serta menunjukkan kapan uji turunan kedua lebih efisien daripada uji turunan pertama.
+**Catatan:** Bab ini menggunakan f''(x) untuk mengklasifikasikan titik kritis, memperkenalkan kekonkavan dan titik belok, serta menunjukkan kapan uji turunan kedua lebih efisien daripada uji turunan pertama. Uji di sini dipakai dalam penyelesaian optimasi, sementara klasifikasi bentuk kurva lengkap menjadi milik Buku 06 Bab 4.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Optimasi pada Interval Tertutup</strong></summary>
 
-**Catatan:** Bab ini menangani masalah optimasi pada interval tertutup dengan membandingkan nilai fungsi di titik kritis interior dan di titik ujung interval, termasuk pembahasan kasus batas dan keberadaan ekstremum.
+**Catatan:** Bab ini menangani masalah optimasi pada interval tertutup dengan membandingkan nilai fungsi di titik kritis interior dan di titik ujung interval, termasuk pembahasan kasus batas dan keberadaan ekstremum. Batas: analisis perilaku ujung dan sketsa lanjut tidak digarap di sini karena menjadi milik Buku 06.
 
 </details>
 
@@ -103,14 +103,14 @@
 <details>
 <summary><strong>Bab 15: Optimasi dengan Kendala (Pengali Lagrange)</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan metode pengali Lagrange untuk optimasi terkendala, mencakup kasus satu kendala dan interpretasi geometris.
+**Catatan:** Bab ini memperkenalkan metode pengali Lagrange untuk optimasi terkendala, mencakup kasus satu kendala dan interpretasi geometris. Batas: hanya pratinjau nonteknis kendala tanpa algoritme, dan bila dibaca teknis bab ini harus datang sesudah Buku 05 Bab 16; pemilik Lagrange dan Hessian lengkap adalah Buku 18 Bab 8, dengan gradien serta turunan parsial prasyarat dari Buku 16 sampai Buku 18 melalui jalur baca yang dirujuk jelas.
 
 </details>
 
 <details>
 <summary><strong>Bab 16: Pengantar Optimasi Multivariabel</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan ekstremum fungsi dua variabel, turunan parsial, dan uji turunan kedua (Hessian) sebagai jembatan ke kalkulus multivariabel.
+**Catatan:** Bab ini memperkenalkan ekstremum fungsi dua variabel, turunan parsial, dan uji turunan kedua (Hessian) sebagai jembatan ke kalkulus multivariabel. Batas: pratinjau ekstremum dua peubah tanpa pembangunan turunan parsial dan Hessian — keduanya milik Buku 17 dan Buku 18 — sehingga menjadi jembatan, bukan sumber prasyarat.
 
 </details>
 
@@ -124,7 +124,7 @@
 <details>
 <summary><strong>Bab 18: Optimasi Numerik: Metode Gradien</strong></summary>
 
-**Catatan:** Bab ini membahas metode gradien (gradient descent/ascent) untuk optimasi numerik, termasuk laju belajar dan kondisi penghentian.
+**Catatan:** Bab ini membahas metode gradien (gradient descent/ascent) untuk optimasi numerik, termasuk laju belajar dan kondisi penghentian. Batas: pratinjau metode gradien tanpa analisis konvergensi; laju belajar dan kondisi penghentian menjadi milik Buku 33 Bab 19 setelah perluasan terotorisasi, dengan Hessian dan Lagrange tetap di Buku 18.
 
 </details>
 

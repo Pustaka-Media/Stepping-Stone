@@ -12,7 +12,7 @@
 <details>
 <summary><strong>Bab 2: Aproksimasi Linear dan Diferensial</strong></summary>
 
-**Catatan:** Bab ini membangun pendekatan f(x) di sekitar titik sentuh serta menafsirkan diferensial sebagai perubahan kecil nilai fungsi.
+**Catatan:** Bab ini membangun pendekatan f(x) di sekitar titik sentuh serta menafsirkan diferensial sebagai perubahan kecil nilai fungsi. Batas: pembangunan hanya sejauh teorema nilai rata-rata orde satu, tanpa deret umum.
 
 </details>
 
@@ -54,7 +54,7 @@
 <details>
 <summary><strong>Bab 8: Membuktikan Ketaksamaan dan Kemonotonan dengan MVT</strong></summary>
 
-**Catatan:** Bab ini memakai teorema nilai rata-rata untuk membuktikan ketaksamaan dan sifat naik-turun yang lazim muncul dalam analisis.
+**Catatan:** Bab ini memakai teorema nilai rata-rata untuk membuktikan ketaksamaan dan sifat naik-turun yang lazim muncul dalam analisis. Bab ini khusus pembuktian ketaksamaan konkret dengan teorema nilai rata-rata; bukti monoton tidak diulang di sini.
 
 </details>
 
@@ -68,14 +68,14 @@
 <details>
 <summary><strong>Bab 10: Konsekuensi MVT: Fungsi Konstan dan Sifat Monoton</strong></summary>
 
-**Catatan:** Bab ini menyimpulkan kapan dua fungsi sama persis dan kapan sebuah fungsi terjamin naik atau turun pada selangnya.
+**Catatan:** Bab ini menyimpulkan bahwa turunan dua fungsi yang sama pada suatu interval hanya menjamin selisih konstan di interval itu — kesamaan nilai di satu titik cukup untuk fungsi sama persis — dan menjadikannya dasar membuktikan kenaikan atau penurunan fungsi pada selangnya.
 
 </details>
 
 <details>
 <summary><strong>Bab 11: Pendekatan Kuadrat dan Kubik serta Pembatasan Galatnya</strong></summary>
 
-**Catatan:** Bab ini membangun pendekatan derajat dua dan tiga serta membatasi sisa galatnya dengan ketaksamaan.
+**Catatan:** Bab ini membangun pendekatan derajat dua dan tiga serta membatasi sisa galatnya dengan ketaksamaan. Batas: pendekatan kuadrat dan kubik beserta batas sisa hanya sampai contoh polinomial; teorema Taylor dan sisa menjadi milik Buku 32, sedangkan operasi deret milik Buku 31.
 
 </details>
 
@@ -103,14 +103,14 @@
 <details>
 <summary><strong>Bab 15: Pendahuluan Deret Taylor: Dari Linear ke Orde Tinggi</strong></summary>
 
-**Catatan:** Bab ini menunjukkan bahwa aproksimasi linear adalah langkah pertama deret Taylor sebagai jembatan menuju Buku 32.
+**Catatan:** Bab ini menunjukkan bahwa aproksimasi linear adalah langkah pertama deret Taylor sebagai jembatan menuju Buku 32. Jembatan ini menyatakan arah perkembangan, bukan penggantian: teorema Taylor beserta sisa tetap milik Buku 32 Bab 7.
 
 </details>
 
 <details>
 <summary><strong>Bab 16: Keterbatasan Aproksimasi Linear dan Titik Gagalnya</strong></summary>
 
-**Catatan:** Bab ini menganalisis kegagalan pendekatan linear pada titik singgung datar, titik belok, atau jarak yang terlalu jauh dari titik sentuh.
+**Catatan:** Bab ini menganalisis kapan pendekatan linear kehilangan akurasinya: linearisasi di titik datar atau titik belok tetap sah bagi fungsi terdiferensialkan, sementara yang bisa gagal adalah target akurasi, galat relatif, atau radius pemakaian yang terlalu jauh dari titik sentuh.
 
 </details>
 
@@ -131,6 +131,6 @@
 <details>
 <summary><strong>Bab 19: Studi Kasus: Memilih Aproksimasi yang Tepat</strong></summary>
 
-**Catatan:** Bab ini membandingkan beberapa tingkat aproksimasi pada satu masalah nyata dan menentukan pilihan yang paling efisien.
+**Catatan:** Bab ini membandingkan beberapa tingkat aproksimasi pada satu masalah nyata dan menentukan pilihan yang paling efisien. Spesifikasi kasus: satu acuan analitik ditetapkan sebagai pembanding verifikasi hasil aproksimasi.
 
 </details>

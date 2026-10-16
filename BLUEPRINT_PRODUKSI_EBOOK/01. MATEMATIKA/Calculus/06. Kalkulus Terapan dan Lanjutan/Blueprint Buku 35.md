@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Bab 1: Pengantar PDB: Konsep, Notasi, dan Orde Persamaan</strong></summary>
 
-**Catatan:** Bab ini mendefinisikan persamaan diferensial biasa, orde, solusi, dan bedanya dengan persamaan aljabar biasa.
+**Catatan:** Bab ini mendefinisikan persamaan diferensial biasa, orde, solusi, dan bedanya dengan persamaan aljabar biasa. Bab ini menjadi jalur baca wajib sebelum metode Euler pada Buku 33 Bab 12.
 
 </details>
 
@@ -19,19 +19,19 @@
 <details>
 <summary><strong>Bab 3: Solusi Eksponensial: Pertumbuhan dan Peluruhan</strong></summary>
 
-**Catatan:** Bab ini menyelesaikan dan menafsirkan solusi eksponensial sebagai model pertumbuhan dan peluruhan.
+**Catatan:** Bab ini menyelesaikan dan menafsirkan solusi eksponensial sebagai model pertumbuhan dan peluruhan. Pemisahan peubah dibangun lebih dulu beserta pemilahan solusi keseimbangan yang hilang saat membagi, sehingga penggunaannya pada model aman.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Model Pertumbuhan Logistik dan Keterbatasan Lingkungan</strong></summary>
 
-**Catatan:** Bab ini mengembangkan model logistik sebagai pertumbuhan berhambatan dengan kapasitas lingkungan.
+**Catatan:** Bab ini mengembangkan model logistik sebagai pertumbuhan berhambatan dengan kapasitas lingkungan. Penerapan logistik ini memakai hasil pemisahan peubah dari Bab 3, termasuk penanganan solusi keseimbangan.
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Masalah Nilai Awal dan Penentukan Konstanta</strong></summary>
+<summary><strong>Bab 5: Masalah Nilai Awal dan Penentuan Konstanta</strong></summary>
 
 **Catatan:** Bab ini menetapkan solusi khusus dari kondisi awal yang diberikan beserta pengecekannya.
 
@@ -40,7 +40,7 @@
 <details>
 <summary><strong>Bab 6: PDB Linear Orde Satu dan Faktor Persekutuan</strong></summary>
 
-**Catatan:** Bab ini menyelesaikan persamaan linear orde satu melalui faktor persekutuan.
+**Catatan:** Bab ini menyelesaikan persamaan linear orde satu y′ + p(x)y = q(x) memakai faktor integrasi mu = e pangkat integral p(x) dx pada interval tempat koefisien sesuai, dan membedakannya dari faktor persekutuan aljabar.
 
 </details>
 
@@ -59,9 +59,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 9: Keberadaan dan Kekunikan Solusi: Tinjauan</strong></summary>
+<summary><strong>Bab 9: Keberadaan dan Keunikan Solusi: Tinjauan</strong></summary>
 
-**Catatan:** Bab ini merangkum syarat keberadaan dan keunikan solusi, dengan pembuktian teoretisnya di Buku 40 Bab 4.
+**Catatan:** Bab ini menerima keberadaan dan keunikan solusi PDB dengan hipotesis kontinuitas dan Lipschitz sebagai hasil siap pakai beserta cara memeriksa syaratnya, tanpa mendelegasikan pembuktian Picard–Lindelöf ke Buku 40 karena teorema kontraksi skalar di sana hanya untuk titik tetap iterasi.
 
 </details>
 
@@ -89,7 +89,7 @@
 <details>
 <summary><strong>Bab 13: PDB Tanpa Salah Satu Peubah (Kasus Khusus)</strong></summary>
 
-**Catatan:** Bab ini menyelesaikan persamaan yang tidak memuat salah satu peubah melalui penggantian sederhana.
+**Catatan:** Bab ini menyelesaikan persamaan yang tidak memuat salah satu peubah melalui penggantian sederhana. Kasus otonom dibedakan dari peubah yang tidak muncul di ruas kanan.
 
 </details>
 
@@ -131,6 +131,6 @@
 <details>
 <summary><strong>Bab 19: Studi Kasus: Memformulasikan dan Menyelesaikan Model Sederhana</strong></summary>
 
-**Catatan:** Bab ini menuntun satu masalah dari penerjemahan situasi sampai solusi dan tafsir akhirnya.
+**Catatan:** Bab ini menuntun satu masalah dari penerjemahan situasi sampai solusi dan tafsir akhirnya. Spesifikasi: satu PDB beserta kondisi awal, metode penyelesaian, dan hasil disertai pemeriksaan substitusi.
 
 </details>

@@ -5,7 +5,7 @@
 <details>
 <summary><strong>Bab 1: Aturan Pangkat: Antiturunan Suku Berpangkat Rasional</strong></summary>
 
-**Catatan:** Bab ini menerapkan aturan pangkat terbalik pada suku berpangkat rasional, termasuk pangkat pecah dan negatif.
+**Catatan:** Bab ini menerapkan aturan pangkat terbalik pada suku berpangkat rasional, termasuk pangkat pecah dan negatif. Bab ini berisi mini-definisi notasi integral dan keluarga solusi yang sah dipakai sebelum Bab 2, sehingga tidak ada alat yang dipakai sebelum didefinisikan.
 
 </details>
 
@@ -73,28 +73,28 @@
 </details>
 
 <details>
-<summary><strong>Bab 11: Kumpulan Bentuk Dasar dan Keterbacaan Notasi</strong></summary>
+<summary><strong>Bab 11: Kumpulan Bentuk Dasar, Peta Antiturunan, dan Keterbacaan Notasi</strong></summary>
 
-**Catatan:** Bab ini merangkum bentuk dasar yang perlu dikuasai beserta cara membaca dan menulis notasi integral yang rapi.
+**Catatan:** Bab ini merangkum bentuk dasar yang perlu dikuasai beserta cara membaca dan menulis notasi integral yang rapi. Bab ini merangkum seluruh bentuk dasar dalam satu peta yang mudah ditelusuri saat menyelesaikan soal.
 
 </details>
 
 <details>
 <summary><strong>Bab 12: Fungsi Pecahan Seragam dan Nilai Mutlak pada Integrand</strong></summary>
 
-**Catatan:** Bab ini membahas integrand yang memuat nilai mutlak dan pecahan seragam yang harus dijabarkan dulu sebelum diintegrasikan.
+**Catatan:** Bab ini membahas integrand yang memuat nilai mutlak dan bentuk pecahan rasional — pecahan dengan penyebut polinomial beserta faktor-faktornya — yang harus dijabarkan lebih dulu sebelum diintegrasikan.
 
 </details>
 
 <details>
 <summary><strong>Bab 13: Antiturunan Fungsi Periodik dan Sifat Periodenya</strong></summary>
 
-**Catatan:** Bab ini mengamati bahwa antiturunan fungsi periodik terdiri dari bagian periodik dan bagian linear.
+**Catatan:** Bab ini membatasi hasil pada fungsi kontinu berperiode T, mengambil rata-rata m = (1/T) integral f dari 0 sampai T, lalu memperlihatkan bahwa antiturunannya bertekstur F(x) = mx + P(x) dengan P periodik beserta konstanta integrasinya.
 
 </details>
 
 <details>
-<summary><strong>Bab 14: Pendahuluan Substitusi Linier sebagai Jembatan Teknik</strong></summary>
+<summary><strong>Bab 14: Pendahuluan Substitusi Linear sebagai Jembatan Teknik</strong></summary>
 
 **Catatan:** Bab ini memperkenalkan penggantian variabel sederhana sebagai persiapan menuju teknik lengkap di Buku 11.
 
@@ -129,15 +129,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 19: Tinjauan Terpadu Bentuk Dasar</strong></summary>
-
-**Catatan:** Bab ini merangkum seluruh bentuk dasar dalam satu peta yang mudah ditelusuri saat menyelesaikan soal.
-
-</details>
-
-<details>
-<summary><strong>Bab 20: Studi Kasus: Menyusun Antiturunan Langkah demi Langkah</strong></summary>
+<summary><strong>Bab 19: Studi Kasus: Menyusun Antiturunan Langkah demi Langkah</strong></summary>
 
 **Catatan:** Bab ini menuntun penyelesaian beberapa contoh dari integrand rumit sampai hasil akhir yang terverifikasi.
 
 </details>
+
