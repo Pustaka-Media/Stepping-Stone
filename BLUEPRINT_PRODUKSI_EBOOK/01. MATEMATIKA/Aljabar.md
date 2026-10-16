@@ -24313,7 +24313,7 @@
 - **Asumsi dan batas:** Klasifikasi ini berlaku untuk d bebas kuadrat dan d ≠ 1; kasus d = 1 bukan medan kuadratik yang dibahas di sini.
 - **Contoh penerapan:** Untuk d = −3, d ≡ 1 mod 4, sehingga penutupan integral memuat ω = (1 + √−3)/2 dan tidak sama dengan ℤ[√−3].
 - **Kesalahan umum:** Menganggap penutupan integral ℤ[√d] selalu ℤ[√d] sendiri; untuk d ≡ 1 mod 4, penutupan lebih besar.
-- **Keterkaitan:** Subbab C di bab ini untuk penutupan integral. Buku 24 untuk bilangan aljabar dan gelanggang bilangan bulat yang lebih umum.
+- **Keterkaitan:** Subbab C di bab ini untuk penutupan integral. Buku 27 untuk bilangan aljabar dan gelanggang bilangan bulat yang lebih umum.
 
 </details>
 
@@ -34522,7 +34522,7 @@
 - **Asumsi dan batas:** Pencarian titik rasional tidak selalu memberi semua titik, sehingga pembahasan ini tidak mengklaim kelengkapan himpunan rasional.
 - **Contoh penerapan:** Untuk lingkaran x^2 + y^2 = 1, titik (1, 0) rasional; garis y = (x - 1)/2 memberi 5x^2 - 2x - 3 = 0 dan titik rasional kedua (-3/5, -4/5).
 - **Kesalahan umum:** Kesalahan umum adalah menyimpulkan bahwa kurva tidak memiliki titik rasional dari kegagalan menemukan titik kecil dengan percobaan.
-- **Keterkaitan:** Motivasi perluasan bilangan rasional dibahas pada Buku 24 Bab 1 sebagai latar.
+- **Keterkaitan:** Motivasi perluasan bilangan rasional dibahas pada Buku 27 Bab 1 sebagai latar.
 
 </details>
 
@@ -35266,15 +35266,15 @@
 
 **Brief:**
 - **Tujuan:** Pembaca dapat merangkum hubungan antara ideal, himpunan nol, dan cincin koordinat, serta menjelaskan analoginya dengan gelanggang bilangan.
-- **Cakupan:** Analogi antara himpunan aljabar afin dan spektrum gelanggang bilangan bulat, sebagai jembatan ke Buku 24.
+- **Cakupan:** Analogi antara himpunan aljabar afin dan spektrum gelanggang bilangan bulat, sebagai jembatan ke Buku 27.
 - **Kedalaman:** Sintesis disusun sebagai tabel konsep: titik berkorespondensi dengan ideal maksimal, himpunan nol dengan ideal prima, dan cincin koordinat dengan gelanggang.
 - **Istilah dan definisi:** Spektrum prima Spec(R) adalah himpunan ideal prima gelanggang R. Analogi geometri menyebut ideal maksimal sebagai titik.
 - **Notasi:** Notasi Spec(R) untuk spektrum prima gelanggang R, dibahas pada Buku 16 Bab 3.
 - **Persamaan atau metode:** Untuk R = Z, ideal maksimal (p) berkorespondensi dengan bilangan prima p; analogi ini tidak berarti Z adalah cincin koordinat atas medan.
-- **Asumsi dan batas:** Analogi ini bersifat pedagogis; korespondensi formal memerlukan syarat yang dibahas di Buku 16 dan Buku 24.
+- **Asumsi dan batas:** Analogi ini bersifat pedagogis; korespondensi formal memerlukan syarat yang dibahas di Buku 16 dan Buku 27.
 - **Contoh penerapan:** Ideal (5) dalam Z sesuai dengan titik 5 pada Spec(Z) secara analogi, sedangkan ideal (0) berkorespondensi dengan titik generik.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap analogi geometri dan bilangan sebagai kesetaraan formal tanpa syarat.
-- **Keterkaitan:** Teori bilangan aljabar dibahas pada Buku 24 sebagai lanjutan, dengan cincin koordinat pada Bab 5 buku ini sebagai analogi.
+- **Keterkaitan:** Teori bilangan aljabar dibahas pada Buku 27 sebagai lanjutan, dengan cincin koordinat pada Bab 5 buku ini sebagai analogi.
 
 </details>
 
@@ -36837,16 +36837,16 @@
 **Catatan:**
 
 **Brief:**
-- **Tujuan:** Pembaca dapat merangkum hubungan antara norma, ideal prima, faktorisasi, dan kelas, serta menjelaskan analoginya dengan geometri Buku 23.
-- **Cakupan:** Ringkasan rantai: gelanggang bilangan bulat, ideal, norma, prima, dan grup kelas, dengan analogi ke Buku 23.
+- **Tujuan:** Pembaca dapat merangkum hubungan antara norma, ideal prima, faktorisasi, dan kelas, serta menjelaskan analoginya dengan geometri Buku 26.
+- **Cakupan:** Ringkasan rantai: gelanggang bilangan bulat, ideal, norma, prima, dan grup kelas, dengan analogi ke Buku 26.
 - **Kedalaman:** Sintesis disusun sebagai rangkaian pertanyaan: apakah faktorisasi unik, jika tidak apa penyebabnya, dan bagaimana grup kelas menjelaskannya.
 - **Istilah dan definisi:** Analogi geometri-aritmetika menyamakan titik pada himpunan aljabar dengan ideal prima dalam gelanggang bilangan bulat.
 - **Notasi:** Notasi Spec(O_K) untuk himpunan ideal prima dalam O_K.
 - **Persamaan atau metode:** O_K adalah domain faktorisasi unik jika dan hanya jika h_K = 1; untuk Z[√−5], h = 2 sehingga faktorisasi unik gagal.
-- **Asumsi dan batas:** Analogi ini bersifat pedagogis; korespondensi formal dengan himpunan aljabar memerlukan syarat yang dibahas di Buku 23 Bab 15 dan Buku 16.
+- **Asumsi dan batas:** Analogi ini bersifat pedagogis; korespondensi formal dengan himpunan aljabar memerlukan syarat yang dibahas di Buku 26 Bab 15 dan Buku 16.
 - **Contoh penerapan:** Pada Z[√−5], p_2 berfungsi sebagai ideal prima yang tidak utama, sejalan dengan pembahasan kelas ideal pada Bab 14 buku ini.
 - **Kesalahan umum:** Kesalahan umum adalah menganggap analogi geometri-aritmetika sebagai kesetaraan formal tanpa syarat yang dinyatakan.
-- **Keterkaitan:** Analogi ke geometri afin dinyatakan pada Buku 23 Bab 15 sebagai jembatan.
+- **Keterkaitan:** Analogi ke geometri afin dinyatakan pada Buku 26 Bab 15 sebagai jembatan.
 
 </details>
 

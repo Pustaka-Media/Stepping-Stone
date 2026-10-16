@@ -1,2 +1,2 @@
-# Aproksimasi Numerik dalam Kalkulus
+# Barisan dan Kekonvergenan
 

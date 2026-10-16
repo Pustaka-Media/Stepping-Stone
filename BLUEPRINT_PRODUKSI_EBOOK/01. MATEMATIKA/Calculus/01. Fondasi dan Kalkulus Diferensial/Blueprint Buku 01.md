@@ -3,7 +3,7 @@
 <details>
 <summary><strong>Bab 1: Sistem bilangan real dan garis bilangan</strong></summary>
 
-**Batas bab:** Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 35 Bab 1 dan Buku 26 Bab 10.
+**Batas bab:** Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 40 Bab 1 dan Buku 29 Bab 10.
 
 **Catatan:** Bab ini menata ulang pengertian bilangan yang sudah dipakai pembaca sejak sekolah dengan menegaskan hierarki ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, lalu menempatkan garis bilangan sebagai alat baca nilai, urutan, dan jarak antar titik. Sesudahnya pembaca mampu mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis dalam notasi interval, dan membaca jarak langsung dari gambarnya. ℝ diterima secara intuitif sebagai garis tanpa celah, sedangkan aksioma lapangan dan pembuktian kelengkapan sengaja tidak dikerjakan di sini.
 
@@ -15,7 +15,7 @@
 **Brief:**
 - **Tujuan:** Pembaca dapat menempatkan sebuah bilangan pada himpunan terkecil yang memuatnya serta menjelaskan alasan rantai keanggotaan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.
 - **Cakupan:** Anggota dan bukan anggota ℕ, ℤ, ℚ, dan ℝ; letak nol dan bilangan negatif; contoh irasional √2 dan π; alasan setiap bilangan asli sekaligus bulat, rasional, dan real.
-- **Kedalaman:** Klasifikasi berjenjang disertai alasan satu kalimat per tingkat, tanpa pembuktian formal ketidakrasionalan √2 yang menjadi wewenang Buku 35.
+- **Kedalaman:** Klasifikasi berjenjang disertai alasan satu kalimat per tingkat, tanpa pembuktian formal ketidakrasionalan √2 yang menjadi wewenang Buku 40.
 - **Istilah dan definisi:** Bilangan asli ℕ adalah bilangan cacah positif 1, 2, 3, dan seterusnya; bilangan bulat ℤ menambahkan nol serta lawan negatif; bilangan rasional ℚ adalah hasil bagi dua bilangan bulat dengan penyebut tak nol; bilangan real ℝ memuat seluruh titik pada garis bilangan.
 - **Notasi:** ℕ, ℤ, ℚ, ℝ untuk himpunan bilangan; ∈ untuk keanggotaan; ⊂ untuk himpunan bagian sejati; √2 dan π sebagai contoh anggota ℝ yang bukan anggota ℚ.
 - **Persamaan atau metode:** Uji berjenjang: bila x dapat ditulis p/q dengan p, q ∈ ℤ dan q ≠ 0 maka x ∈ ℚ; bila tidak dapat, x irasional; kedua jenis itu tetap anggota ℝ.
@@ -41,7 +41,7 @@
 - **Asumsi dan batas:** Garis dianggap membentang tak terbatas ke dua arah dan setiap titiknya berkoordinat real; klaim ℝ tanpa celah diterima secara intuitif dan bukan dibuktikan secara formal di buku ini.
 - **Contoh penerapan:** Antara 1/2 dan 3/5 terdapat m = (1/2 + 3/5)/2 = 11/20 = 0,55, lalu antara 11/20 dan 3/5 ada 23/40 = 0,575, sehingga penyisipan rasional baru tidak pernah berhenti.
 - **Kesalahan umum:** Menyimpulkan kerapatan ℚ berarti ℚ menutupi seluruh garis, padahal titik √2 tidak pernah dicapai rasional mana pun berapa pun rapatnya penyisipan.
-- **Keterkaitan:** Bab 3 buku ini memakai garis bilangan yang terpartisi oleh pembuat nol, sedangkan landasan barisan dan kelengkapan real dibahas di Buku 26 Bab 10.
+- **Keterkaitan:** Bab 3 buku ini memakai garis bilangan yang terpartisi oleh pembuat nol, sedangkan landasan barisan dan kelengkapan real dibahas di Buku 29 Bab 10.
 
 </details>
 
@@ -514,7 +514,7 @@
 - **Asumsi dan batas:** Koefisien nol dilewati ketika menghitung perubahan tanda; aturan hanya memberi batas atas sehingga pengujian kandidat tetap diperlukan untuk memastikan jumlahnya.
 - **Contoh penerapan:** Pada P(x) = x³ − 4x² + x + 6 ada dua perubahan tanda sehingga akar positifnya 2 atau 0, sedangkan P(−x) = −x³ − 4x² − x + 6 memiliki satu perubahan sehingga tepat ada satu akar negatif.
 - **Kesalahan umum:** Menghitung koefisien nol sebagai perubahan tanda; menyimpulkan banyaknya akar pasti sama dengan v₊; lupa menyusun suku menurut pangkat menurun sebelum menghitung perubahan.
-- **Keterkaitan:** Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 35 Bab 5.
+- **Keterkaitan:** Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 40 Bab 5.
 
 </details>
 
@@ -580,7 +580,7 @@
 - **Asumsi dan batas:** Seluruh koefisien polinomial harus real; bila koefisiennya kompleks, akar tidak wajib berpasangan konjugat sehingga kesimpulan ini tidak dapat dipakai.
 - **Contoh penerapan:** Akar 1 ± 2i menghasilkan faktor (x − 1)² + 4 = x² − 2x + 5; dikalikan faktor (x − 3) diperoleh P(x) = x³ − 5x² + 11x − 15 yang seluruh koefisiennya real.
 - **Kesalahan umum:** Menuliskan faktor untuk akar 1 ± 2i sebagai (x − 1)(x − 2i); mengira diskriminan negatif berarti polinomial tidak punya faktor real sama sekali; menghitung i² sebagai 1.
-- **Keterkaitan:** Bab 5 buku ini menyediakan teorema faktor untuk memverifikasi hasil kali tersebut, dan akar kompleks sebagai sumber solusi berosilasi muncul di Buku 31 Bab 3.
+- **Keterkaitan:** Bab 5 buku ini menyediakan teorema faktor untuk memverifikasi hasil kali tersebut, dan akar kompleks sebagai sumber solusi berosilasi muncul di Buku 36 Bab 3.
 
 </details>
 
@@ -618,7 +618,7 @@
 - **Asumsi dan batas:** Derajat hasil sama dengan banyaknya akar yang diberikan; bila koefisien utama tidak ditentukan soal, nilai 1 dipakai dan pilihan itu dinyatakan secara eksplisit.
 - **Contoh penerapan:** Akar 2, −1, dan 1 ± i memberi P(x) = (x − 2)(x + 1)((x − 1)² + 1) = (x² − x − 2)(x² − 2x + 2) = x⁴ − 3x³ + 2x² + 2x − 4, dan P(2) = 16 − 24 + 8 + 4 − 4 = 0.
 - **Kesalahan umum:** Menuliskan a³ − b³ = (a − b)(a² − ab + b²); memasukkan faktor (x − i) tanpa pasangannya sehingga koefisien tidak real; lupa mengalikan koefisien utama yang ditentukan soal.
-- **Keterkaitan:** Bab 4 buku ini memperkenalkan identitas pangkat tiga yang sama untuk rasionalisasi, pembagian sintetik pada Bab 5 memverifikasi hasil kalinya, dan akar kompleks sebagai pembangkit osilasi dipakai di Buku 31 Bab 4.
+- **Keterkaitan:** Bab 4 buku ini memperkenalkan identitas pangkat tiga yang sama untuk rasionalisasi, pembagian sintetik pada Bab 5 memverifikasi hasil kalinya, dan akar kompleks sebagai pembangkit osilasi dipakai di Buku 36 Bab 4.
 
 </details>
 
@@ -911,7 +911,7 @@
 - **Asumsi dan batas:** Sumbu parabola dianggap sejajar sumbu koordinat; parabola dengan suku xy memerlukan rotasi sumbu yang dirujuk ke berkas Geometri Buku 07.
 - **Contoh penerapan:** Persamaan y = x² − 4x + 3 ditulis ulang menjadi (x − 2)² = y + 1 sehingga puncaknya (2, −1) dan 4p = 1 memberi p = 1/4 dengan fokus di (2, −3/4).
 - **Kesalahan umum:** Menulis 4p sebagai p sehingga letak fokus bergeser empat kali lipat; menganggap parabola horizontal sebagai fungsi y atas x; membaca puncak dari konstanta sebelum melengkapkan kuadrat.
-- **Keterkaitan:** Bab 12 buku ini menetapkan bahwa hanya parabola bukaan vertikal yang merupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di Buku 36 Bab 4.
+- **Keterkaitan:** Bab 12 buku ini menetapkan bahwa hanya parabola bukaan vertikal yang merupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di Buku 41 Bab 4.
 
 </details>
 
@@ -1393,7 +1393,7 @@
 - **Asumsi dan batas:** Setiap kelipatan periode fundamental juga merupakan periode sehingga jawaban harus dinyatakan sebagai nilai terkecil kecuali soal meminta bentuk lain.
 - **Contoh penerapan:** Fungsi f(x) = sin(3x) memiliki periode 2π/3 karena sin(3(x + 2π/3)) = sin(3x + 2π) = sin(3x), dan 2π/3 adalah nilai terkecil yang memenuhi kesamaan itu.
 - **Kesalahan umum:** Menyebut periode tan x sebagai 2π; mengalikan periode dengan b alih-alih membaginya; menganggap setiap fungsi genap pasti periodik.
-- **Keterkaitan:** Bab 15 buku ini menetapkan radian sebagai satuan yang membuat periode bernilai 2π, dan fungsi periodik sebagai model gejala berulang dipakai di Buku 36 Bab 6.
+- **Keterkaitan:** Bab 15 buku ini menetapkan radian sebagai satuan yang membuat periode bernilai 2π, dan fungsi periodik sebagai model gejala berulang dipakai di Buku 41 Bab 6.
 
 </details>
 
@@ -1667,7 +1667,7 @@
 <details>
 <summary><strong>Bab 17: Fungsi eksponensial, bilangan e, dan logaritma natural</strong></summary>
 
-**Batas bab:** Tanpa turunan aˣ maupun ln x yang milik Buku 04 Bab 6 dan tanpa model logistik di Buku 30 Bab 4; limit yang mendefinisikan e diperkenalkan lewat nilai numerik.
+**Batas bab:** Tanpa turunan aˣ maupun ln x yang milik Buku 04 Bab 6 dan tanpa model logistik di Buku 35 Bab 4; limit yang mendefinisikan e diperkenalkan lewat nilai numerik.
 
 **Catatan:** Pertumbuhan eksponensial berbasis aˣ dibahas lebih dulu dengan syarat a > 0 dan a ≠ 1, lalu bilangan e dikenalkan dari gagasan pertumbuhan berkesinambungan, dan ln x ditempatkan sebagai inversnya. Pembaca dapat mengevaluasi dan menyederhanakan bentuk eksponensial-logaritmik, mengubah basis logaritma, serta menentukan domain dan range kedua fungsi. Turunan aˣ maupun ln x dan model logistik tidak dikerjakan, sedangkan limit yang mendefinisikan e diperkenalkan secara intuitif lewat nilai numerik.
 
@@ -1702,10 +1702,10 @@
 - **Istilah dan definisi:** Bilangan e adalah nilai yang didekati oleh (1 + 1/n)ⁿ ketika n membesar tanpa batas. Pertumbuhan berkesinambungan adalah pertumbuhan yang dimampatkan sehingga terjadi pada setiap saat.
 - **Notasi:** e ≈ 2,71828; bentuk (1 + 1/n)ⁿ dengan n ∈ ℕ; bentuk setara (1 + x/n)ⁿ yang mendekati eˣ untuk n yang besar.
 - **Persamaan atau metode:** Hitung (1 + 1/n)ⁿ untuk n = 10, 100, 1000, dan 10000, amati nilai yang menetap di sekitar 2,718, lalu pakai e sebagai basis fungsi eksponensial alami.
-- **Asumsi dan batas:** Penjelasan memakai pendekatan numerik, bukan bukti kekonvergenan barisan; bukti formalnya menuntut kemonotonan dan keterbatasan yang dibahas di Buku 26 Bab 3.
+- **Asumsi dan batas:** Penjelasan memakai pendekatan numerik, bukan bukti kekonvergenan barisan; bukti formalnya menuntut kemonotonan dan keterbatasan yang dibahas di Buku 29 Bab 3.
 - **Contoh penerapan:** Nilai (1 + 1/10)¹⁰ ≈ 2,5937, (1 + 1/100)¹⁰⁰ ≈ 2,7048, (1 + 1/1000)¹⁰⁰⁰ ≈ 2,7169, dan (1 + 1/10000)¹⁰⁰⁰⁰ ≈ 2,7181 sehingga barisannya mendekati e ≈ 2,71828.
 - **Kesalahan umum:** Menyebut e bernilai tepat 2,718 sehingga perhitungan lanjutan melenceng; mengira (1 + 1/n)ⁿ tumbuh tanpa batas; menukar eˣ dengan 10ˣ pada model pertumbuhan alami.
-- **Keterkaitan:** Bab 23 buku ini memakai bentuk hasil bagi yang serupa ketika mendekati nilai turunan, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di Buku 26 Bab 3.
+- **Keterkaitan:** Bab 23 buku ini memakai bentuk hasil bagi yang serupa ketika mendekati nilai turunan, dan kekonvergenan barisan yang menjamin keberadaan e dibuktikan di Buku 29 Bab 3.
 
 </details>
 
@@ -1828,7 +1828,7 @@
 - **Asumsi dan batas:** Kedua fungsi bernilai bulat sehingga tidak tunduk pada sifat linear; bentuk ⌊x + y⌋ tidak selalu sama dengan ⌊x⌋ + ⌊y⌋ dan wajib diperiksa per kasus.
 - **Contoh penerapan:** Hitung ⌊−1,2⌋ = −2 karena −2 adalah bilangan bulat terbesar yang tidak melebihi −1,2, sedangkan ⌈−1,2⌉ = −1 sehingga jumlah keduanya −3.
 - **Kesalahan umum:** Menulis ⌊−1,2⌋ = −1 karena mengabaikan arah pembulatan pada bilangan negatif; menganggap ⌊x⌋ = x untuk setiap x; mengira ⌊2x⌋ = 2⌊x⌋ berlaku umum padahal x = 1,5 menyangkalnya.
-- **Keterkaitan:** Bab 1 buku ini menetapkan ℤ sebagai himpunan range fungsi ini, dan fungsi tangga sebagai model besaran diskret dipakai pada pemodelan biaya di Buku 36 Bab 5.
+- **Keterkaitan:** Bab 1 buku ini menetapkan ℤ sebagai himpunan range fungsi ini, dan fungsi tangga sebagai model besaran diskret dipakai pada pemodelan biaya di Buku 41 Bab 5.
 
 </details>
 
@@ -2471,7 +2471,7 @@
 - **Asumsi dan batas:** Kedua uji hanya menyaring model yang jelas keliru; model yang lolos uji tetap memerlukan pemeriksaan terhadap seluruh syarat yang diberikan soal.
 - **Contoh penerapan:** Model L(x) = x² + 128/x untuk kotak bervolume 32 m³ lolos uji dimensi karena x² bersatuan m² dan 128/x juga m², sedangkan kasus batas x mendekati nol membuat L membesar tanpa batas.
 - **Kesalahan umum:** Menjumlahkan suku bersatuan meter dengan suku bersatuan meter persegi; menguji model hanya pada satu nilai tengah; menganggap model benar karena aljabarnya rapi tanpa memeriksa konteksnya.
-- **Keterkaitan:** Bab 20 buku ini memakai perilaku ujung untuk menafsirkan model polinomial, Bab 23 mengukur laju perubahan model yang sama, dan verifikasi model terhadap data nyata dibahas di Buku 36 Bab 7.
+- **Keterkaitan:** Bab 20 buku ini memakai perilaku ujung untuk menafsirkan model polinomial, Bab 23 mengukur laju perubahan model yang sama, dan verifikasi model terhadap data nyata dibahas di Buku 41 Bab 7.
 
 </details>
 

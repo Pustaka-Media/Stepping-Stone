@@ -1,2 +1,0 @@
-# Barisan dan Kekonvergenan
-
