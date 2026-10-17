@@ -3,6 +3,6 @@
 <details>
 <summary><strong>Ringkasan dan Batas Cakupan</strong></summary>
 
-Menurunkan dan memakai ukuran panjang, luas, dan volume secara klasik: Pythagoras beserta pemuasnya, rumus Heron, pembuktian luas dan volume dengan potong-susun serta prinsip Cavalieri, dan metode pengukuran Archimedes. Pengukuran bangun ruang lengkap ada di Buku 15, dan versi isoperimetrik modern dibahas di Buku 24.
+Menurunkan dan memakai ukuran klasik cakupan datar dan prisma dasar: Pythagoras beserta pemuasnya, rumus Heron, pembuktian luas dengan potong-susun serta prinsip Cavalieri dua dimensi, dan metode pengukuran Archimedes. Pengukuran bangun ruang lengkap beserta penerapan prinsip Cavalieri tiga dimensi ada di Buku 15, dan versi isoperimetrik modern dibahas di Buku 24.
 
 </details>

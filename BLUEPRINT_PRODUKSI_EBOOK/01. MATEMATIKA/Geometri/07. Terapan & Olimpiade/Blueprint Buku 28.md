@@ -1,4 +1,4 @@
-# Geometri Perspektif dan Seni Rupa: Titik Hilang, Kedalaman Pictorial, dan Estetika Visual
+# Geometri Perspektif dan Seni Rupa: Titik Hilang, Kedalaman Gambar, dan Estetika Visual
 
 <details>
 <summary><strong>Ringkasan dan Batas Cakupan</strong></summary>
