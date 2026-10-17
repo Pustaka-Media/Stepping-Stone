@@ -1,6 +1,6 @@
 # Buku 14 — Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata
 
-**Catatan:** Batas: penerapan integral pada kuantitas fisik satu peubah — kerja, massa dan pusat massa, nilai rata-rata fungsi; probabilitas serta statistika data menjadi milik cabang Statistika & Probabilitas, integrasi peubah banyak menjadi milik Buku 19.
+**Catatan:** Batas: penerapan integral pada kuantitas fisik satu peubah — kerja, massa dan pusat massa, nilai rata-rata fungsi; probabilitas menjadi milik cabang Probabilitas dan statistika data menjadi milik cabang Statistika, integrasi peubah banyak menjadi milik Buku 19.
 
 # DAFTAR BAB BUKU 14
 

@@ -1,6 +1,6 @@
 # Buku 29 — Barisan dan Kekonvergenan
 
-**Catatan:** Batas: barisan bilangan dan kekonvergenannya termasuk tinjauan barisan sekolah; deret beserta seluruh uji konvergensi menjadi milik Buku 30 dan bukti epsilon-N formal menjadi milik Buku 40.
+**Catatan:** Batas: barisan bilangan dan kekonvergenannya termasuk tinjauan barisan sekolah; deret beserta seluruh uji konvergensi menjadi milik Buku 30 dan bukti epsilon-N formal menjadi milik Buku 39.
 
 # DAFTAR BAB BUKU 29
 
@@ -21,14 +21,14 @@
 <details>
 <summary><strong>Bab 3: Landasan Kelengkapan: Supremum dan Jaminan Eksistensi Batas</strong></summary>
 
-**Catatan:** Bab ini menerima sifat kelengkapan ℝ sebagai landasan, membangun sifat supremum dan infimum beserta jaminan selang bersarang, lalu menjalankannya pada konvergensi barisan; konstruksi bilangan real sendiri menjadi milik Buku 40.
+**Catatan:** Bab ini menerima sifat kelengkapan ℝ sebagai landasan, membangun sifat supremum dan infimum beserta jaminan selang bersarang, lalu menjalankannya pada konvergensi barisan; konstruksi bilangan real sendiri menjadi milik Buku 39.
 
 </details>
 
 <details>
 <summary><strong>Bab 4: Kemonotonan, Keterbatasan, dan Bukti Kekonvergenan e</strong></summary>
 
-**Catatan:** Bab ini memakai sifat kemonotonan dan keterbatasan untuk membuktikan batas barisan, termasuk keberadaan bilangan e. Landasan supremum Bab 3 diterima lebih dulu sebelum bukti kekonvergenan e dibangun pada Bab 4, dengan konstruksi bilangan real tetap milik Buku 40 dan rujukan buku lain dimigrasikan ke bab lanjutan.
+**Catatan:** Bab ini memakai sifat kemonotonan dan keterbatasan untuk membuktikan batas barisan, termasuk keberadaan bilangan e. Landasan supremum Bab 3 diterima lebih dulu sebelum bukti kekonvergenan e dibangun pada Bab 4, dengan konstruksi bilangan real tetap milik Buku 39 dan rujukan buku lain dimigrasikan ke bab lanjutan.
 
 </details>
 

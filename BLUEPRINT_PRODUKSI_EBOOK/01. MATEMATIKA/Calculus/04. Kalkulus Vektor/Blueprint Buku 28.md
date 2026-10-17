@@ -84,7 +84,7 @@
 <details>
 <summary><strong>Bab 12: Peta Teorema Vektor: Green, Stokes, dan Gauss dalam Satu Keluarga</strong></summary>
 
-**Catatan:** Bab ini merangkum tiga teorema vektor sebagai satu keluarga kesamaan integral. Bab ini membandingkan syarat, rumus, dan tafsir fisik tiap teorema berdampingan. Bab ini menutup buku dengan peta penggunaan Green, Stokes, dan Gauss beserta cakupannya masing-masing. Bab ini pemilik tunggal perbandingan penuh Green, Stokes, dan Gauss beserta syarat, bentuk, dan maknanya, dengan Buku 27 Bab 15 hanya pratinjau sebagian.
+**Catatan:** Bab ini merangkum tiga teorema vektor sebagai satu keluarga kesamaan integral. Bab ini membandingkan syarat, rumus, dan tafsir fisik tiap teorema berdampingan. Bab ini menutup buku dengan peta penggunaan Green, Stokes, dan Gauss beserta lingkupnya masing-masing. Bab ini pemilik tunggal perbandingan penuh Green, Stokes, dan Gauss beserta syarat, bentuk, dan maknanya, dengan Buku 27 Bab 15 hanya pratinjau sebagian.
 
 </details>
 

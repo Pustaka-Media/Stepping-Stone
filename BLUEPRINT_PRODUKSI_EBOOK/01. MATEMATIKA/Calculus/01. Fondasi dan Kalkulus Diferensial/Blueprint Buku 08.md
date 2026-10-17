@@ -1,6 +1,6 @@
 # Buku 08 — Aproksimasi Linear dan Teorema Nilai Rata-Rata
 
-**Catatan:** Batas: hampiran linier, diferensial, dan teorema nilai rata-rata beserta aturan L'Hopital; bukti formal epsilon-delta menjadi milik Buku 40 dan deret aproksimasi Taylor menjadi milik Buku 32.
+**Catatan:** Batas: hampiran linier, diferensial, dan teorema nilai rata-rata beserta aturan L'Hopital; bukti formal epsilon-delta menjadi milik Buku 39 dan deret aproksimasi Taylor menjadi milik Buku 32.
 
 # DAFTAR BAB BUKU 08
 

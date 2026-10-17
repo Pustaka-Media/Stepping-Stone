@@ -1,131 +1,174 @@
-# Buku 39 — Kalkulus Fraksional
+# Buku 39 — Analisis Real untuk Kalkulus
 
-**Catatan:** Batas: kalkulus fraksional tingkat pengantar — definisi orde pecahan, sifat dasar, dan penerapan ringkas; turunan biasa serta turunan tingkat tinggi menjadi milik Buku 04, teori fraksional tingkat lanjut tidak dibahas.
+**Catatan:** Batas: landasan analisis real yang dipakai kalkulus — limit epsilon-delta, kekontinuan, integral Riemann, dan konvergensi; aksioma lapangan abstrak menjadi milik Aljabar rumpun 04 dan analisis fungsi kompleks menjadi milik Aljabar Buku 10.
 
 # DAFTAR BAB BUKU 39
 
 <details>
-<summary><strong>Bab 1: Pengantar Turunan Fraksional: Gagasan Orde Pecah</strong></summary>
+<summary><strong>Bab 1: Konstruksi Bilangan Real (Potongan Dedekind) dan Aksioma Kelengkapan</strong></summary>
 
-**Catatan:** Bab ini memotivasi turunan berorde bukan bilangan bulat dan posisinya relatif terhadap kalkulus klasik.
-
-</details>
-
-<details>
-<summary><strong>Bab 2: Dari Turunan Beriterasi ke Turunan Fraksional</strong></summary>
-
-**Catatan:** Bab ini menunjukkan bagaimana pola iterasi turunan ke-n disempurnakan menjadi fungsi orde pecah. Bab ini memperluas kerangka dengan fungsi gamma dan beta beserta domain fungsinya.
+**Catatan:** Bab ini memilih satu konstruksi bilangan real, yaitu potongan Dedekind, lalu menegaskan aksioma kelengkapan beserta konsekuensinya; konstruksi ini menjadi tempat keabsahan supremum berakar, sebelum sifat itu dipakai.
 
 </details>
 
 <details>
-<summary><strong>Bab 3: Integral Fraksional Riemann-Liouville (Pengantar)</strong></summary>
+<summary><strong>Bab 2: Kerapatan Bilangan Rasional dan Aksioma Archimedes</strong></summary>
 
-**Catatan:** Bab ini mendefinisikan integral berorde pecah sebagai fondasi pembentukan turunan fraksional. Rentang orde ditegaskan antara 0 dan 1 beserta ruang fungsi dan definisi yang dipakai, dengan integral berorde pecah sebagai fondasi — bukan komposisi turunan bersyarat — dan kernel beserta normalisasinya ditegaskan di sini. Bila penjelasan kurang tegas, syarat dan ruang fungsi ditegaskan pada klausul utama integral fraksional ini.
-
-</details>
-
-<details>
-<summary><strong>Bab 4: Turunan Fraksional Riemann-Liouville</strong></summary>
-
-**Catatan:** Bab ini menurunkan turunan fraksional Riemann-Liouville beserta cara memakainya pada fungsi dasar. Turunan fraksional Riemann–Liouville didefinisikan pada ruang fungsi yang dinyatakan dan dibedakan dari semigrup integral Riemann–Liouville.
+**Catatan:** Bab ini membuktikan kerapatan ℚ pada ℝ dan menurunkan aksioma Archimedes beserta akibatnya; hasil ini dipakai sebagai bahan bukti di seluruh buku tanpa dibangun ulang.
 
 </details>
 
 <details>
-<summary><strong>Bab 5: Turunan Fraksional Caputo dan Keunggulannya</strong></summary>
+<summary><strong>Bab 3: Logika Limit Epsilon-Delta: Definisi dan Keabsahannya</strong></summary>
 
-**Catatan:** Bab ini memperkenalkan definisi Caputo yang lebih ramah kondisi awal dan kekontinuan. Definisi Caputo dipakai dengan kondisi awal yang sesuai pada ruang fungsi yang disepakati, termasuk beda turunan konstanta Caputo.
-
-</details>
-
-<details>
-<summary><strong>Bab 6: Perbandingan Tiga Definisi Utama Fraksional</strong></summary>
-
-**Catatan:** Bab ini membandingkan Riemann-Liouville, Caputo, dan Grunwald-Letnikov beserta situasi penggunaannya. Grunwald–Letnikov didefinisikan lebih dulu sebelum dibandingkan dengan Riemann–Liouville dan Caputo. Definisi Grunwald–Letnikov disertai fungsi gamma dan rumus integral spesial yang dipakainya.
+**Catatan:** Bab ini merapikan logika definisi limit epsilon-delta: urutan kuantor, pilihan delta yang bergantung epsilon, dan penulisan penolakan; teorema apit tidak dibahas di sini melainkan pada kelompok teorema limit buku ini.
 
 </details>
 
 <details>
-<summary><strong>Bab 7: Sifat Dasar Operasi Fraksional</strong></summary>
+<summary><strong>Bab 4: Supremum, Infimum, dan Jaminan Selang Bersarang</strong></summary>
 
-**Catatan:** Bab ini membahas linearitas dan sifat penjumlahan orde yang tetap berlaku pada operasi fraksional. Sifat penjumlahan orde dibatasi pada semigrup integral Riemann–Liouville, bukan komposisi turunan bersyarat.
-
-</details>
-
-<details>
-<summary><strong>Bab 8: Turunan Fraksional Fungsi Dasar</strong></summary>
-
-**Catatan:** Bab ini menghitung turunan fraksional pangkat, eksponen, dan sinus sebagai latihan pembentuk intuisi. Latihan ini memakai fungsi gamma dan kernel yang sudah diperkenalkan beserta beda turunan konstanta Riemann–Liouville dan Caputo.
+**Catatan:** Bab ini menjelaskan batas atas terkecil sebagai sebuah bilangan beserta jaminan keberadaan titik persekutuan selang bersarang.
 
 </details>
 
 <details>
-<summary><strong>Bab 9: Persamaan Diferensial Fraksional Orde Satu (Pengantar)</strong></summary>
+<summary><strong>Bab 5: Kekontinuan, Selang Bersarang, dan Teorema-Teorema Dasar</strong></summary>
 
-**Catatan:** Bab ini menuliskan persamaan fraksional orde satu beserta syarat awal yang sesuai definisinya. Maksud fraksional orde satu diperjelas sebagai orde mendekati satu pada definisi yang dipakai, dengan syarat awal dan kernel yang dinyatakan.
-
-</details>
-
-<details>
-<summary><strong>Bab 10: Solusi Persamaan Fraksional Sederhana</strong></summary>
-
-**Catatan:** Bab ini menyelesaikan beberapa persamaan fraksional dasar langsung dari definisi. Penyelesaian langsung dari definisi dibatasi pada bentuk yang selesai tanpa memakai fungsi khusus Mittag-Leffler; penggunaan fungsi itu dialokasikan tersendiri.
+**Catatan:** Bab ini menurunkan kepastian selang bersarang menjadi teorema dasar termasuk kekontinuan seragam selang tertutup. Daftar teorema di sini tepat: teorema nilai antara, teorema nilai ekstrem, dan Heine–Cantor, beserta status diterima versus dibuktikan serta ketergantungannya.
 
 </details>
 
 <details>
-<summary><strong>Bab 11: Aplikasi: Sistem Redaman dan Memori Anomali</strong></summary>
+<summary><strong>Bab 6: Aturan yang Mengerut dan Ketunggalan Titik Tetap</strong></summary>
 
-**Catatan:** Bab ini memakai turunan fraksional memodelkan sistem dengan memori dan redaman yang tidak klasik.
-
-</details>
-
-<details>
-<summary><strong>Bab 12: Aplikasi: Penyebaran dan Akumulasi Anomali (Pendahuluan)</strong></summary>
-
-**Catatan:** Bab ini mengantar model penyebaran yang lajunya tidak mengikuti difusi biasa secara pengantar.
+**Catatan:** Bab ini membuktikan keberadaan dan keunikan titik tetap sebuah aturan yang mengerut dari sifat kelengkapan. Bab ini memakai sifat kelengkapan yang sudah dibuktikan pada konstruksi awal buku, bukan membangunnya ulang, sehingga rantai supremum ke teorema kontinu tetap linear.
 
 </details>
 
 <details>
-<summary><strong>Bab 13: Keterbatasan dan Batas Cakupan Kalkulus Fraksional</strong></summary>
+<summary><strong>Bab 7: Eksistensi Akar Real Polinomial dari Sifat Kelengkapan</strong></summary>
 
-**Catatan:** Bab ini menegaskan kapan fraksional hanya menjadi alat tambahan dan kapan model klasik sudah cukup.
-
-</details>
-
-<details>
-<summary><strong>Bab 14: Kesalahan Umum Kalkulus Fraksional</strong></summary>
-
-**Catatan:** Bab ini menghimpun kesalahan seperti tertukarnya definisi dan kesalahan satuan orde pecah.
+**Catatan:** Bab ini membuktikan keberadaan akar real polinomial ganjil derajat tinggi melalui analisis kelengkapan.
 
 </details>
 
 <details>
-<summary><strong>Bab 15: Latihan Terpadu Operasi Fraksional</strong></summary>
+<summary><strong>Bab 8: Teorema-Teorema Limit Fungsi dari Definisi</strong></summary>
 
-**Catatan:** Bab ini menggabungkan integral fraksional dan turunan fraksional dalam satu rangkaian latihan.
-
-</details>
-
-<details>
-<summary><strong>Bab 16: Perbandingan Kalkulus Klasik dan Fraksional dalam Satu Kerangka</strong></summary>
-
-**Catatan:** Bab ini menempatkan kedua kerangka berdampingan agar batas pemakaian masing-masing jelas.
+**Catatan:** Bab ini menurunkan sifat aritmetika dan ketaksamaan limit langsung dari definisi epsilon-delta. Batas: kontraksi skalar membuktikan ketunggalan titik tetap aturan iterasi, bukan teorema keberadaan dan keunikan PDB.
 
 </details>
 
 <details>
-<summary><strong>Bab 17: Latihan Aplikasi Lintas Topik: Orde dan Kernel Fraksional</strong></summary>
+<summary><strong>Bab 9: Turunan Fungsi: Definisi dan Sifat-Sifat Formal</strong></summary>
 
-**Catatan:** Bab ini menyajikan soal yang menuntut pemilihan definisi dan interpretasi model yang tepat.
+**Catatan:** Bab ini menegaskan definisi turunan dan sifat dasarnya secara formal sebagai landasan buku teknik.
 
 </details>
 
 <details>
-<summary><strong>Bab 18: Studi Kasus: Menganalisis Satu Model Fraksional Sederhana</strong></summary>
+<summary><strong>Bab 10: Teorema Nilai Rata-Rata (Lagrange) dan Akibatnya Secara Formal</strong></summary>
 
-**Catatan:** Bab ini menuntun analisis satu model dari formulasi orde pecah sampai tafsir hasilnya. Spesifikasi: satu persamaan fraksional dengan definisi dan kondisi awal yang dinyatakan, metode, dan hasil beserta pemeriksaan definisi.
+**Catatan:** Bab ini membuktikan teorema nilai rata-rata (Lagrange) beserta akibat-akibatnya dari kekontinuan dan keterdiferensiatan, dengan daftar akibat dibatasi pada Rolle dan teorema nilai rata-rata beserta status pembuktian serta dependensinya.
 
 </details>
+
+<details>
+<summary><strong>Bab 11: Kekonvergenan Seragam Fungsi dan Sifatnya</strong></summary>
+
+**Catatan:** Bab ini membedakan konvergen titik per titik dari konvergen seragam beserta akibat kekontinuannya. Yang dibedakan adalah kontinuitas limit, bukan sekadar konvergensi seragam fungsi.
+
+</details>
+
+<details>
+<summary><strong>Bab 12: Deret Bilangan: Sifat Formal dan Teorema Penunjang</strong></summary>
+
+**Catatan:** Bab ini merangkum sifat deret konvergen secara formal termasuk kekonvergenan mutlak yang menjamin kebergantian. Istilah dipakai tegas: deret berselang-seling (alternating) untuk pola tanda, konvergensi bersyarat untuk konvergen tetapi tidak mutlak.
+
+</details>
+
+<details>
+<summary><strong>Bab 13: Kekonvergenan Seragam Deret Fungsi dan Akibatnya</strong></summary>
+
+**Catatan:** Bab ini menunjukkan kapan deret fungsi mempertahankan kekontinuan dan dapat diturunkan per suku. Teorema konvergensi seragam turunan disertai konvergensi pada satu titik beserta hipotesis interval dan regularitasnya, bukan hanya seragam fungsi.
+
+</details>
+
+<details>
+<summary><strong>Bab 14: Integrabilitas Riemann dan Syarat Keterintegralkan</strong></summary>
+
+**Catatan:** Bab ini menetapkan syarat keterintegralkan Riemann beserta sifat integralnya secara formal. Definisi jumlah atas-bawah dan kriteria Riemann didaftarkan tepat di sini beserta status diterima versus dibuktikan.
+
+</details>
+
+<details>
+<summary><strong>Bab 15: Teorema Dasar Kalkulus: Bukti dari Sifat Kelengkapan</strong></summary>
+
+**Catatan:** Bab ini membuktikan kedua bagian teorema dasar kalkulus dari landasan yang sudah dibangun.
+
+</details>
+
+<details>
+<summary><strong>Bab 16: Kesalahan Umum Penulisan Bukti dan Notasi Analisis</strong></summary>
+
+**Catatan:** Bab ini menghimpun kesalahan seperti urutan kuantor yang tertukar dan epsilon yang tidak konsisten.
+
+</details>
+
+<details>
+<summary><strong>Bab 17: Latihan Pembuktian: Kelengkapan dan Supremum</strong></summary>
+
+**Catatan:** Bab ini melatih pembuktian berbasis supremum, infimum, dan sifat kelengkapan.
+
+</details>
+
+<details>
+<summary><strong>Bab 18: Latihan Pembuktian: Batas dan Kekontinuan Fungsi</strong></summary>
+
+**Catatan:** Bab ini melatih pembuktian limit dan kekontinuan langsung dari definisi epsilon-delta.
+
+</details>
+
+<details>
+<summary><strong>Bab 19: Latihan Pembuktian: Turunan dan Teorema Nilai Rata-Rata</strong></summary>
+
+**Catatan:** Bab ini melatih pembuktian turunan dan turunan turunan teorema nilai rata-rata beserta akibatnya.
+
+</details>
+
+<details>
+<summary><strong>Bab 20: Latihan Pembuktian: Deret dan Integrabilitas</strong></summary>
+
+**Catatan:** Bab ini melatih pembuktian kekonvergenan deret dan keterintegralkan fungsi.
+
+</details>
+
+<details>
+<summary><strong>Bab 21: Tinjauan Rantai: Dari Aksioma Kelengkapan ke Teorema Kalkulus</strong></summary>
+
+**Catatan:** Bab ini menyusun urutan ketergantungan seluruh teorema dari aksiomatisasi sampai teorema inti kalkulus.
+
+</details>
+
+<details>
+<summary><strong>Bab 22: Peta Kepemilikan: Landasan Formal dan Batas Cakupannya</strong></summary>
+
+**Catatan:** Bab ini memetakan teorema mana yang menjadi wewenang buku ini dan mana yang diserahkan ke buku teknik.
+
+</details>
+
+<details>
+<summary><strong>Bab 23: Dari Intuisi Buku Sebelumnya ke Bukti Formal</strong></summary>
+
+**Catatan:** Bab ini membandingkan penerimaan intuitif di buku awal dengan pembuktian penuh di buku ini.
+
+</details>
+
+<details>
+<summary><strong>Bab 24: Studi Kasus: Membangun Satu Rantai Bukti Lengkap dari Awal</strong></summary>
+
+**Catatan:** Bab ini menuntun pembangunan satu rantai teorema lengkap dari kelengkapan sampai kesimpulan kalkulus. Spesifikasi rantai: teorema akhir yang dibuktikan pada rantai ini adalah teorema dasar kalkulus dari sifat kelengkapan, beserta seluruh dependensi yang didaftarkan.
+
+</details>
+

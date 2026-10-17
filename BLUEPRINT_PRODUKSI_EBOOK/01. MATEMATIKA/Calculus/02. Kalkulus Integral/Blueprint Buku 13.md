@@ -1,6 +1,6 @@
 # Buku 13 — Aplikasi Integral pada Luas, Volume, dan Panjang Kurva
 
-**Catatan:** Batas: aplikasi integral tentu pada geometri datar dan benda putar — luas, volume, panjang kurva, luas permukaan; kerja-massa-keseluruhan menjadi milik Buku 14, kegeometrian murni menjadi milik cabang Geometri, integral lipat menjadi milik Buku 19.
+**Catatan:** Batas: aplikasi integral tentu pada geometri datar dan benda putar — luas, volume, panjang kurva, luas permukaan; kerja-massa-keseluruhan menjadi milik Buku 14, ukuran bangun ruang serta penampangnya menjadi milik cabang Geometri Buku 15, integral lipat menjadi milik Buku 19.
 
 # DAFTAR BAB BUKU 13
 
@@ -42,7 +42,7 @@
 <details>
 <summary><strong>Bab 6: Luas Permukaan Benda Putar</strong></summary>
 
-**Catatan:** Bab ini membentuk luas permukaan benda putar dari unsur busur yang diputar, melanjutkan hasil Bab 5.
+**Catatan:** Bab ini membentuk luas permukaan benda putar dari unsur busur yang diputar, melanjutkan hasil Bab 5; luas permukaan umum serta permukaan parametrik menjadi milik Buku 21.
 
 </details>
 

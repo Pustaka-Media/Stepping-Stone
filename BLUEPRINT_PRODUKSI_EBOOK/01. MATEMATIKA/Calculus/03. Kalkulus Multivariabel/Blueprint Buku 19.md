@@ -1,6 +1,6 @@
 # Buku 19 — Integral Lipat Dua dan Tiga
 
-**Catatan:** Batas: integral lipat dua dan tiga — konsep, iterasi, dan teorema pemindahan peubah; sistem koordinat khusus menjadi milik Buku 20, integral garis-permukaan menjadi milik Buku 21 dan 24, probabilitas peubah banyak menjadi milik cabang Statistika & Probabilitas.
+**Catatan:** Batas: integral lipat dua dan tiga — konsep, iterasi, dan teorema pemindahan peubah; sistem koordinat khusus menjadi milik Buku 20, integral garis-permukaan menjadi milik Buku 21 dan 24, probabilitas peubah banyak menjadi milik cabang Probabilitas.
 
 # DAFTAR BAB BUKU 19
 

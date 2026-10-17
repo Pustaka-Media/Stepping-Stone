@@ -1,6 +1,6 @@
 # Buku 10 — Integral Tentu dan Teorema Dasar Kalkulus
 
-**Catatan:** Batas: integral tentu, sifat-sifatnya, dan Teorema Dasar Kalkulus beserta penerapan pertamanya; teknik integrasi menjadi milik Buku 11, integral tak wajar menjadi milik Buku 12, bukti formal menjadi milik Buku 40.
+**Catatan:** Batas: integral tentu, sifat-sifatnya, dan Teorema Dasar Kalkulus beserta penerapan pertamanya; teknik integrasi menjadi milik Buku 11, integral tak wajar menjadi milik Buku 12, bukti formal menjadi milik Buku 39.
 
 # DAFTAR BAB BUKU 10
 

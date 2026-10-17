@@ -63,7 +63,7 @@
 <details>
 <summary><strong>Bab 9: Keberadaan dan Keunikan Solusi: Tinjauan</strong></summary>
 
-**Catatan:** Bab ini menerima keberadaan dan keunikan solusi PDB dengan hipotesis kontinuitas dan Lipschitz sebagai hasil siap pakai beserta cara memeriksa syaratnya, tanpa mendelegasikan pembuktian Picard–Lindelöf ke Buku 40 karena teorema kontraksi skalar di sana hanya untuk titik tetap iterasi.
+**Catatan:** Bab ini menerima keberadaan dan keunikan solusi PDB dengan hipotesis kontinuitas dan Lipschitz sebagai hasil siap pakai beserta cara memeriksa syaratnya, tanpa mendelegasikan pembuktian Picard–Lindelöf ke Buku 39 karena teorema kontraksi skalar di sana hanya untuk titik tetap iterasi.
 
 </details>
 

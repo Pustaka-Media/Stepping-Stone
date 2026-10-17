@@ -35,7 +35,7 @@
 <details>
 <summary><strong>Bab 5: Metode Koefisien Tak Tentu: Gaya Polinomial</strong></summary>
 
-**Catatan:** Bab ini membangun penyelesaian khusus untuk gaya berbentuk polinomial yang tidak tercantum pada solusi homogen. Jawaban umum ini menerima kerangka Bab 1, termasuk batas cakupan teknik yang dinyatakan di sana.
+**Catatan:** Bab ini membangun penyelesaian khusus untuk gaya berbentuk polinomial yang tidak tercantum pada solusi homogen. Jawaban umum ini menerima kerangka Bab 1, termasuk batas teknik yang dinyatakan di sana.
 
 </details>
 

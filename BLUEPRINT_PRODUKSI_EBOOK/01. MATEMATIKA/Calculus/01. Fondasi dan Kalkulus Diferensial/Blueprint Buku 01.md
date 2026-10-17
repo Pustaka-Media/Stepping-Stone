@@ -7,9 +7,9 @@
 <details>
 <summary><strong>Bab 1: Sistem bilangan real dan garis bilangan</strong></summary>
 
-**Batas bab:** Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 40 Bab 1 dan Buku 29 Bab 3.
+**Batas bab:** Tanpa aksioma lapangan dan pembuktian kelengkapan; landasan formalnya milik Buku 39 Bab 1 dan Buku 29 Bab 3.
 
-**Catatan:** Bab ini menata ulang pengertian bilangan yang sudah dipakai pembaca sejak sekolah dengan menegaskan hierarki ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ dan menempatkan garis bilangan sebagai alat baca nilai, urutan, dan jarak antar titik, sehingga pembaca mampu mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis dalam notasi interval, dan membaca jarak langsung dari gambarnya, dengan ℝ diterima secara intuitif sebagai garis tanpa celah sedangkan aksioma lapangan, pembuktian kelengkapan, dan pembuktian kerapatan ℚ pada ℝ tidak dikerjakan di sini karena menjadi milik Buku 40 Bab 1 sampai Bab 2.
+**Catatan:** Bab ini menata ulang pengertian bilangan yang sudah dipakai pembaca sejak sekolah dengan menegaskan hierarki ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ dan menempatkan garis bilangan sebagai alat baca nilai, urutan, dan jarak antar titik, sehingga pembaca mampu mengklasifikasikan sebuah bilangan ke himpunan terkecil yang memuatnya, menuliskan ruas garis dalam notasi interval, dan membaca jarak langsung dari gambarnya, dengan ℝ diterima secara intuitif sebagai garis tanpa celah sedangkan aksioma lapangan, pembuktian kelengkapan, dan pembuktian kerapatan ℚ pada ℝ tidak dikerjakan di sini karena menjadi milik Buku 39 Bab 1 sampai Bab 2.
 
 <details>
 <summary><strong>A. Hierarki himpunan bilangan dan keanggotaannya</strong></summary>
@@ -19,7 +19,7 @@
 **Brief:**
 - **Tujuan:** Pembaca dapat menempatkan sebuah bilangan pada himpunan terkecil yang memuatnya serta menjelaskan alasan rantai keanggotaan ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.
 - **Cakupan:** Anggota dan bukan anggota ℕ, ℤ, ℚ, dan ℝ; letak nol dan bilangan negatif; contoh irasional √2 dan π; alasan setiap bilangan asli sekaligus bulat, rasional, dan real.
-- **Kedalaman:** Klasifikasi berjenjang disertai alasan satu kalimat per tingkat, tanpa pembuktian formal ketidakrasionalan √2 yang menjadi wewenang Buku 40.
+- **Kedalaman:** Klasifikasi berjenjang disertai alasan satu kalimat per tingkat, tanpa pembuktian formal ketidakrasionalan √2 yang menjadi wewenang Buku 39.
 - **Istilah dan definisi:** Bilangan asli ℕ adalah bilangan cacah positif 1, 2, 3, dan seterusnya; bilangan bulat ℤ menambahkan nol serta lawan negatif; bilangan rasional ℚ adalah hasil bagi dua bilangan bulat dengan penyebut tak nol; bilangan real ℝ memuat seluruh titik pada garis bilangan.
 - **Notasi:** ℕ, ℤ, ℚ, ℝ untuk himpunan bilangan; ∈ untuk keanggotaan; ⊂ untuk himpunan bagian sejati; √2 dan π sebagai contoh anggota ℝ yang bukan anggota ℚ.
 - **Persamaan atau metode:** Uji berjenjang: bila x dapat ditulis p/q dengan p, q ∈ ℤ dan q ≠ 0 maka x ∈ ℚ; bila tidak dapat, x irasional; kedua jenis itu tetap anggota ℝ.
@@ -518,7 +518,7 @@
 - **Asumsi dan batas:** Koefisien nol dilewati ketika menghitung perubahan tanda; aturan hanya memberi batas atas sehingga pengujian kandidat tetap diperlukan untuk memastikan jumlahnya.
 - **Contoh penerapan:** Pada P(x) = x³ − 4x² + x + 6 ada dua perubahan tanda sehingga akar positifnya 2 atau 0, sedangkan P(−x) = −x³ − 4x² − x + 6 memiliki satu perubahan sehingga tepat ada satu akar negatif.
 - **Kesalahan umum:** Menghitung koefisien nol sebagai perubahan tanda; menyimpulkan banyaknya akar pasti sama dengan v₊; lupa menyusun suku menurut pangkat menurun sebelum menghitung perubahan.
-- **Keterkaitan:** Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 40 Bab 7.
+- **Keterkaitan:** Bab 6 buku ini memakai batas ini untuk menduga pasangan akar kompleks konjugat, dan jaminan keberadaan akar real dibahas lewat analisis kelengkapan di Buku 39 Bab 7.
 
 </details>
 
@@ -596,7 +596,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menerima teorema dasar aljabar sebagai jaminan bahwa polinomial berderajat n memiliki tepat n akar kompleks bila dihitung bersama multiplisitasnya.
 - **Cakupan:** Pernyataan teorema tanpa bukti; pengertian multiplisitas; akibat berupa faktorisasi penuh atas ℂ; akibat berupa faktorisasi atas ℝ menjadi faktor linear dan kuadrat tak tereduksi.
-- **Kedalaman:** Pernyataan dan dua akibatnya disertai contoh penghitungan jumlah akar; bukti analitik maupun aljabar dinyatakan berada di luar cakupan buku ini.
+- **Kedalaman:** Pernyataan dan dua akibatnya disertai contoh penghitungan jumlah akar; bukti analitik maupun aljabar dinyatakan berada di luar bahasan buku ini.
 - **Istilah dan definisi:** Multiplisitas akar adalah banyaknya kemunculan faktor (x − c) pada faktorisasi penuh. Teorema dasar aljabar menjamin sedikitnya satu akar kompleks untuk setiap polinomial tak konstan.
 - **Notasi:** P(x) berderajat n dengan akar c₁, c₂, sampai cₙ di ℂ; faktorisasi penuh ditulis P(x) = aₙ(x − c₁)(x − c₂) dan faktor berikutnya sampai cₙ.
 - **Persamaan atau metode:** Jumlahkan multiplisitas seluruh akar lalu samakan dengan derajat; bila banyaknya akar real kurang dari n, kekurangannya adalah akar kompleks yang datang berpasangan konjugat.
@@ -915,7 +915,7 @@
 - **Asumsi dan batas:** Sumbu parabola dianggap sejajar sumbu koordinat; parabola dengan suku xy memerlukan rotasi sumbu yang dirujuk ke berkas Geometri Buku 07.
 - **Contoh penerapan:** Persamaan y = x² − 4x + 3 ditulis ulang menjadi (x − 2)² = y + 1 sehingga puncaknya (2, −1) dan 4p = 1 memberi p = 1/4 dengan fokus di (2, −3/4).
 - **Kesalahan umum:** Menulis 4p sebagai p sehingga letak fokus bergeser empat kali lipat; menganggap parabola horizontal sebagai fungsi y atas x; membaca puncak dari konstanta sebelum melengkapkan kuadrat.
-- **Keterkaitan:** Bab 12 buku ini menetapkan bahwa hanya parabola bukaan vertikal yang merupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di Buku 41 Bab 4.
+- **Keterkaitan:** Bab 12 buku ini menetapkan bahwa hanya parabola bukaan vertikal yang merupakan fungsi, dan parabola sebagai lintasan proyektil dimodelkan di Buku 40 Bab 4.
 
 </details>
 
@@ -1397,7 +1397,7 @@
 - **Asumsi dan batas:** Setiap kelipatan periode fundamental juga merupakan periode sehingga jawaban harus dinyatakan sebagai nilai terkecil kecuali soal meminta bentuk lain.
 - **Contoh penerapan:** Fungsi f(x) = sin(3x) memiliki periode 2π/3 karena sin(3(x + 2π/3)) = sin(3x + 2π) = sin(3x), dan 2π/3 adalah nilai terkecil yang memenuhi kesamaan itu.
 - **Kesalahan umum:** Menyebut periode tan x sebagai 2π; mengalikan periode dengan b alih-alih membaginya; menganggap setiap fungsi genap pasti periodik.
-- **Keterkaitan:** Bab 15 buku ini menetapkan radian sebagai satuan yang membuat periode bernilai 2π, dan fungsi periodik sebagai model gejala berulang dipakai di Buku 41 Bab 6.
+- **Keterkaitan:** Bab 15 buku ini menetapkan radian sebagai satuan yang membuat periode bernilai 2π, dan fungsi periodik sebagai model gejala berulang dipakai di Buku 40 Bab 6.
 
 </details>
 
@@ -1435,7 +1435,7 @@
 - **Asumsi dan batas:** Fungsi nol adalah satu-satunya fungsi yang genap sekaligus ganjil; di luar itu kedua sifat paritas saling meniadakan sehingga tidak perlu diuji keduanya bila salah satu sudah gagal.
 - **Contoh penerapan:** Untuk f(x) = cos(2x) diperoleh f(−x) = cos(−2x) = cos(2x) sehingga genap, dan periodenya 2π/2 = π, jadi grafik cukup dilukis pada [0, π/2] lalu dicerminkan dan diulang.
 - **Kesalahan umum:** Menganggap fungsi genap tidak mungkin periodik; menyebut fungsi konstan sebagai fungsi ganjil; melukis satu periode penuh padahal simetri memotong pekerjaan menjadi separuh.
-- **Keterkaitan:** Bab 16 buku ini memakai sifat paritas untuk menyederhanakan identitas trigonometri, sifat periodik menyederhanakan perhitungan integral pada satu periode di Buku 10 Bab 8, dan deret fungsi periodik dibahas di berkas Trigonometri Buku 19.
+- **Keterkaitan:** Bab 16 buku ini memakai sifat paritas untuk menyederhanakan identitas trigonometri, sifat periodik menyederhanakan perhitungan integral pada satu periode di Buku 10 Bab 8, dan deret fungsi periodik dibahas di cabang Trigonometri.
 
 </details>
 
@@ -1463,7 +1463,7 @@
 <details>
 <summary><strong>Bab 15: Trigonometri radian, lingkaran satuan, dan nilai fungsi</strong></summary>
 
-**Batas bab:** Tanpa aturan sinus dan kosinus serta penyelesaian segitiga sembarang yang milik berkas Trigonometri Buku 13; identitas kerja dibahas pada Bab 16.
+**Batas bab:** Tanpa aturan sinus dan kosinus serta penyelesaian segitiga sembarang yang milik cabang Trigonometri; identitas kerja dibahas pada Bab 16.
 
 **Catatan:** Radian ditetapkan sebagai bahasa baku kalkulus, lingkaran satuan dijadikan sumber definisi koordinat x = cos θ dan y = sin θ, dan nilai eksak sudut istimewa dievaluasi di keempat kuadran, dan pembaca dapat mengonversi derajat ke radian dan sebaliknya, mengevaluasi keenam fungsi trigonometri pada sudut istimewa, serta menghitung panjang busur dan luas juring, dan aturan sinus dan kosinus serta penyelesaian segitiga sembarang tidak masuk ke bab ini.
 
@@ -1832,7 +1832,7 @@
 - **Asumsi dan batas:** Kedua fungsi bernilai bulat sehingga tidak tunduk pada sifat linear; bentuk ⌊x + y⌋ tidak selalu sama dengan ⌊x⌋ + ⌊y⌋ dan wajib diperiksa per kasus.
 - **Contoh penerapan:** Hitung ⌊−1,2⌋ = −2 karena −2 adalah bilangan bulat terbesar yang tidak melebihi −1,2, sedangkan ⌈−1,2⌉ = −1 sehingga jumlah keduanya −3.
 - **Kesalahan umum:** Menulis ⌊−1,2⌋ = −1 karena mengabaikan arah pembulatan pada bilangan negatif; menganggap ⌊x⌋ = x untuk setiap x; mengira ⌊2x⌋ = 2⌊x⌋ berlaku umum padahal x = 1,5 menyangkalnya.
-- **Keterkaitan:** Bab 1 buku ini menetapkan ℤ sebagai himpunan range fungsi ini, dan fungsi tangga sebagai model besaran diskret dipakai pada pemodelan biaya di Buku 41 Bab 5.
+- **Keterkaitan:** Bab 1 buku ini menetapkan ℤ sebagai himpunan range fungsi ini, dan fungsi tangga sebagai model besaran diskret dipakai pada pemodelan biaya di Buku 40 Bab 5.
 
 </details>
 
@@ -2475,7 +2475,7 @@
 - **Asumsi dan batas:** Kedua uji hanya menyaring model yang jelas keliru; model yang lolos uji tetap memerlukan pemeriksaan terhadap seluruh syarat yang diberikan soal.
 - **Contoh penerapan:** Model L(x) = x² + 128/x untuk kotak bervolume 32 m³ lolos uji dimensi karena x² bersatuan m² dan 128/x juga m², sedangkan kasus batas x mendekati nol membuat L membesar tanpa batas.
 - **Kesalahan umum:** Menjumlahkan suku bersatuan meter dengan suku bersatuan meter persegi; menguji model hanya pada satu nilai tengah; menganggap model benar karena aljabarnya rapi tanpa memeriksa konteksnya.
-- **Keterkaitan:** Bab 20 buku ini memakai perilaku ujung untuk menafsirkan model polinomial, Bab 23 mengukur laju perubahan model yang sama, dan verifikasi model terhadap data nyata dibahas di Buku 41 Bab 7.
+- **Keterkaitan:** Bab 20 buku ini memakai perilaku ujung untuk menafsirkan model polinomial, Bab 23 mengukur laju perubahan model yang sama, dan verifikasi model terhadap data nyata dibahas di Buku 40 Bab 7.
 
 </details>
 

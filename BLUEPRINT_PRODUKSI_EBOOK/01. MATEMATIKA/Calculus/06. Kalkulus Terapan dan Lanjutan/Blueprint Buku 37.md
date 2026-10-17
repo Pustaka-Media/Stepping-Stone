@@ -119,7 +119,7 @@
 <details>
 <summary><strong>Bab 17: Jembatan Menuju Kalkulus Variasi dan Pemodelan Lanjutan</strong></summary>
 
-**Catatan:** Bab ini mengaitkan sistem dinamis dengan pertanyaan optimalitas yang dibahas Buku 38 dan Buku 41.
+**Catatan:** Bab ini mengaitkan sistem dinamis dengan pertanyaan optimalitas yang dibahas Buku 38 dan Buku 40.
 
 </details>
 

@@ -1,6 +1,6 @@
 # Buku 30 — Deret Tak Hingga dan Uji Konvergensi
 
-**Catatan:** Batas: deret tak hingga dan uji-uji konvergensi deret termasuk uji integral; deret pangkat menjadi milik Buku 31, deret Fourier menjadi milik Buku 34, landasan formal menjadi milik Buku 40.
+**Catatan:** Batas: deret tak hingga dan uji-uji konvergensi deret termasuk uji integral; deret pangkat menjadi milik Buku 31, deret Fourier menjadi milik Buku 34, landasan formal menjadi milik Buku 39.
 
 # DAFTAR BAB BUKU 30
 
