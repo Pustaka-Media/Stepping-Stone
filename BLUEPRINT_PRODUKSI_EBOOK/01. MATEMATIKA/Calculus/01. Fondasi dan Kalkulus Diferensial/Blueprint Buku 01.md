@@ -1064,7 +1064,7 @@
 - **Asumsi dan batas:** Domain dan kodomain harus dinyatakan lebih dulu karena aturan yang sama dapat menjadi fungsi atau bukan bergantung pada himpunan yang dipilih.
 - **Contoh penerapan:** Aturan f(x) = √x dengan domain x ≥ 0 adalah fungsi karena setiap masukan memberi satu nilai, sedangkan aturan y² = x bukan fungsi pada ℝ karena x = 4 memberi y = 2 dan y = −2.
 - **Kesalahan umum:** Menyebut setiap persamaan dua peubah sebagai fungsi; menyamakan kodomain dengan range; menganggap aturan yang tidak terdefinisi di sebagian domain otomatis bukan fungsi.
-- **Keterkaitan:** Bab 12 buku ini menyediakan kriteria geometris untuk menolak aturan yang gagal, pengertian pemetaan sebagai struktur aljabar diperluas di berkas Aljabar Buku 04, dan fungsi sebagai objek limit diperkenalkan di Buku 03 Bab 1.
+- **Keterkaitan:** Bab 12 buku ini menyediakan kriteria geometris untuk menolak aturan yang gagal, pengertian pemetaan sebagai struktur aljabar diperluas di berkas Aljabar Buku 06, dan fungsi sebagai objek limit diperkenalkan di Buku 03 Bab 1.
 
 </details>
 
@@ -1896,7 +1896,7 @@
 - **Asumsi dan batas:** Pengujian berlaku pada seluruh domain; fungsi yang tidak konek pada domain penuh masih dapat memiliki invers setelah domainnya dibatasi pada subbab C.
 - **Contoh penerapan:** Uji f(x) = 2x + 3: dari 2a + 3 = 2b + 3 diperoleh 2a = 2b sehingga a = b dan fungsi ini satu-ke-satu, sedangkan f(x) = x² gagal karena f(2) = f(−2) = 4.
 - **Kesalahan umum:** Menguji sifat satu-ke-satu hanya pada dua nilai yang kebetulan berbeda; menganggap setiap fungsi yang grafiknya naik pasti satu-ke-satu tanpa memeriksa seluruh domainnya; menyamakan satu-ke-satu dengan sifat genap.
-- **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pencerminan grafik sebagai operasi pelukisan dibaca di Bab 14 buku ini, sedangkan kriteria injektivitas menjadi milik Aljabar buku 04 Bab 10.
+- **Keterkaitan:** Bab 11 buku ini menetapkan pengertian pemetaan yang menjadi dasar uji tersebut, dan pencerminan grafik sebagai operasi pelukisan dibaca di Bab 14 buku ini, sedangkan kriteria injektivitas menjadi milik Aljabar Buku 06.
 
 </details>
 
