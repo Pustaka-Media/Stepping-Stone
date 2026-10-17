@@ -1,4 +1,6 @@
-# Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik
+# Buku 01 — Prasyarat Kalkulus: Fungsi, Aljabar, dan Geometri Analitik
+
+**Catatan:** Batas: prasyarat murni — fungsi, aljabar bentuk, geometri analitik, dan trigonometri dasar — tanpa limit, turunan, maupun integral; identitas trigonometri mendalam menjadi milik cabang Trigonometri dan manipulasi bentuk aljabar menjadi milik Aljabar Buku 02.
 
 # DAFTAR BAB BUKU 01
 

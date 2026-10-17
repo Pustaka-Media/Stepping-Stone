@@ -1,4 +1,6 @@
-# Deret Taylor dan Maclaurin
+# Buku 32 — Deret Taylor dan Maclaurin
+
+**Catatan:** Batas: polinomial Taylor dan Maclaurin beserta galat aproksimasinya; deret pangkat umum menjadi milik Buku 31, metode numerik praktis menjadi milik Buku 33, Taylor multivariabel hanya pengantar ringkas.
 
 # DAFTAR BAB BUKU 32
 

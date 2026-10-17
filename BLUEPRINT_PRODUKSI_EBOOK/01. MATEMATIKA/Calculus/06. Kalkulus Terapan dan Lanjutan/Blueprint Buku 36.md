@@ -1,4 +1,6 @@
-# Persamaan Diferensial Orde Tinggi
+# Buku 36 — Pengantar Persamaan Diferensial Orde Tinggi
+
+**Catatan:** Batas: persamaan diferensial linier orde tinggi dan penerapan dasarnya; pengantar orde satu menjadi milik Buku 35, sistem menjadi milik Buku 37, metode lanjut serta persamaan diferensial parsial menjadi milik cabang Persamaan Diferensial.
 
 # DAFTAR BAB BUKU 36
 

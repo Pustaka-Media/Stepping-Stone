@@ -1,4 +1,6 @@
-# Analisis Real untuk Kalkulus
+# Buku 40 — Analisis Real untuk Kalkulus
+
+**Catatan:** Batas: landasan analisis real yang dipakai kalkulus — limit epsilon-delta, kekontinuan, integral Riemann, dan konvergensi; aksioma lapangan abstrak menjadi milik Aljabar rumpun 04 dan analisis fungsi kompleks menjadi milik Aljabar Buku 10.
 
 # DAFTAR BAB BUKU 40
 

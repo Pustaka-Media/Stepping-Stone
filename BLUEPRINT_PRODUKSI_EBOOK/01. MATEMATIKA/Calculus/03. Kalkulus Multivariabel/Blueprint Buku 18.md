@@ -1,4 +1,6 @@
-# Optimasi Multivariabel dan Pengali Lagrange
+# Buku 18 — Optimasi Multivariabel dan Pengali Lagrange
+
+**Catatan:** Batas: optimasi fungsi peubah banyak termasuk pengali Lagrange; optimasi satu peubah menjadi milik Buku 05, pemrograman linier serta optimasi diskret menjadi milik cabang Matematika Terapan.
 
 # DAFTAR BAB BUKU 18
 

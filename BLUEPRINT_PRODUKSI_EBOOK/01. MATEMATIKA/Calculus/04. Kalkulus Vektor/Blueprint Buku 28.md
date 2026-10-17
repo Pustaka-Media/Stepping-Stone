@@ -1,4 +1,6 @@
-# Teorema Divergensi Gauss
+# Buku 28 — Teorema Divergensi Gauss
+
+**Catatan:** Batas: Teorema Divergensi Gauss — fluks keluar permukaan tertutup dan perhitungan volume; pasangannya Teorema Green di Buku 26 serta Stokes di Buku 27, massa serta kepadatan berada pada Buku 14 dan 19.
 
 # DAFTAR BAB BUKU 28
 

@@ -1,4 +1,6 @@
-# Kalkulus Fraksional
+# Buku 39 — Kalkulus Fraksional
+
+**Catatan:** Batas: kalkulus fraksional tingkat pengantar — definisi orde pecahan, sifat dasar, dan penerapan ringkas; turunan biasa serta turunan tingkat tinggi menjadi milik Buku 04, teori fraksional tingkat lanjut tidak dibahas.
 
 # DAFTAR BAB BUKU 39
 

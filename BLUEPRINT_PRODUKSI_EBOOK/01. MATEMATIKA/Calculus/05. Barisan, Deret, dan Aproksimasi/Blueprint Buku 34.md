@@ -1,4 +1,6 @@
-# Deret Fourier dan Aplikasi
+# Buku 34 — Deret Fourier dan Aplikasi
+
+**Catatan:** Batas: deret Fourier trigonometri — koefisien, konvergensi, dan aplikasi gelombang ringkas; deret pangkat serta Taylor menjadi milik Buku 31–32, persamaan diferensial penuh menjadi milik Buku 35–37, statistika sinyal menjadi milik cabang Statistika & Probabilitas.
 
 # DAFTAR BAB BUKU 34
 

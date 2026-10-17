@@ -1,4 +1,6 @@
-# Aplikasi Turunan dalam Optimasi
+# Buku 05 — Aplikasi Turunan dalam Optimasi
+
+**Catatan:** Batas: optimasi nilai dan laju perubahan tersambung pada satu peubah; analisis kualitatif grafik menjadi milik Buku 06, optimasi multivariabel menjadi milik Buku 18, formulasi persamaan diferensial model menjadi milik Buku 35.
 
 # DAFTAR BAB BUKU 05
 

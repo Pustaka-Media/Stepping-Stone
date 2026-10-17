@@ -1,4 +1,6 @@
-# Barisan dan Kekonvergenan
+# Buku 29 — Barisan dan Kekonvergenan
+
+**Catatan:** Batas: barisan bilangan dan kekonvergenannya termasuk tinjauan barisan sekolah; deret beserta seluruh uji konvergensi menjadi milik Buku 30 dan bukti epsilon-N formal menjadi milik Buku 40.
 
 # DAFTAR BAB BUKU 29
 

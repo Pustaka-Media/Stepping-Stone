@@ -1,4 +1,6 @@
-# Integral Tak Tentu dan Antiturunan
+# Buku 09 — Integral Tak Tentu dan Antiturunan
+
+**Catatan:** Batas: integral tak tentu sebagai balikan turunan satu peubah termasuk pengantar persamaan diferensial orde satu; teknik integrasi menjadi milik Buku 11 dan seluruh metode persamaan diferensial menjadi milik Buku 35.
 
 # DAFTAR BAB BUKU 09
 

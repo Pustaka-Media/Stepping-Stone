@@ -1,4 +1,6 @@
-# Integral Garis dan Integral Permukaan
+# Buku 21 — Integral Garis dan Permukaan Fungsi Skalar
+
+**Catatan:** Batas: integral garis dan integral permukaan untuk FUNGSI SKALAR — panjang, luas, dan massa sepanjang kurva atau permukaan; integral pada medan vektor beserta fluks dan sirkuitasinya menjadi milik Buku 24–28 rumpun Kalkulus Vektor.
 
 # DAFTAR BAB BUKU 21
 

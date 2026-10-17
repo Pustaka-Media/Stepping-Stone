@@ -1,4 +1,6 @@
-# Diferensiasi Implisit dan Fungsi Invers
+# Buku 07 — Diferensiasi Implisit dan Fungsi Invers
+
+**Catatan:** Batas: teknik diferensiasi lanjutan satu peubah (implisit, logaritmik, fungsi invers); aturan dasar menjadi milik Buku 04, hampiran dan teorema nilai rata-rata menjadi milik Buku 08.
 
 # DAFTAR BAB BUKU 07
 

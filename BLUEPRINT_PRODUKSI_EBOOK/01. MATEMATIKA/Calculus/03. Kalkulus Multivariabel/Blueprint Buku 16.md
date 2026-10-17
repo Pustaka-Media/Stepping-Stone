@@ -1,4 +1,6 @@
-# Turunan Parsial dan Diferensial Total
+# Buku 16 — Turunan Parsial dan Diferensial Total
+
+**Catatan:** Batas: turunan parsial, diferensial total, dan rantai multivariabel; gradien serta turunan berarah menjadi milik Buku 17, optimasi menjadi milik Buku 18, integral lipat menjadi milik Buku 19.
 
 # DAFTAR BAB BUKU 16
 

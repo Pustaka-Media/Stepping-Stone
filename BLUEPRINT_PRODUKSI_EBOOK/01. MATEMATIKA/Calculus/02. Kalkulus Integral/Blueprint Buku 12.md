@@ -1,4 +1,6 @@
-# Integral Tak Wajar
+# Buku 12 — Integral Tak Wajar
+
+**Catatan:** Batas: integral pada interval tak hingga atau titik kejanggalan beserta uji konvergensinya; deret dan uji konvergensi deret menjadi milik Buku 30, landasan formal menjadi milik Buku 40.
 
 # DAFTAR BAB BUKU 12
 

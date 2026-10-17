@@ -1,4 +1,6 @@
-# Deret Pangkat dan Radius Konvergensi
+# Buku 31 — Deret Pangkat dan Radius Konvergensi
+
+**Catatan:** Batas: deret pangkat — radius konvergensi, operasi, dan sifat fungsi yang didefinisikan lewat deret; deret Taylor beserta galatnya menjadi milik Buku 32, deret Fourier menjadi milik Buku 34.
 
 # DAFTAR BAB BUKU 31
 

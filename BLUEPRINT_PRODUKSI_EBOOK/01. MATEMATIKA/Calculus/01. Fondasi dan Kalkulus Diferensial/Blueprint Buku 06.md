@@ -1,4 +1,6 @@
-# Analisis Kualitatif Fungsi: Monotonisitas, Ekstrem, dan Asimtot
+# Buku 06 — Analisis Kualitatif Fungsi: Monotonisitas, Ekstrem, dan Asimtot
+
+**Catatan:** Batas: membaca perilaku fungsi dari hasil turunan — kemonotonan, klasifikasi ekstrem, kelengkungkan, dan asimtot — tanpa masalah optimasi terapan; prosedur optimasi dan laju tersambung menjadi milik Buku 05.
 
 # DAFTAR BAB BUKU 06
 

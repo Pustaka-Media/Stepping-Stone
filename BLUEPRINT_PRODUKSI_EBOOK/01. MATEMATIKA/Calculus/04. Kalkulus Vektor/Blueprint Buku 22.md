@@ -1,4 +1,6 @@
-# Medan Vektor: Definisi, Visualisasi, dan Operasi Dasar
+# Buku 22 — Medan Vektor: Definisi, Visualisasi, dan Operasi Dasar
+
+**Catatan:** Batas: vektor dan medan vektor sebagai objek — definisi, visualisasi, dan operasi dasar; divergensi-curl menjadi milik Buku 23, integral garis medan menjadi milik Buku 24, teorema Green-Stokes-Gauss menjadi milik Buku 26–28.
 
 # DAFTAR BAB BUKU 22
 

@@ -1,4 +1,6 @@
-# Divergensi dan Curl: Definisi dan Interpretasi
+# Buku 23 — Divergensi dan Curl: Definisi dan Interpretasi
+
+**Catatan:** Batas: divergensi dan curl — definisi, perhitungan, dan interpretasi pada koordinat kartesius; perannya dalam Teorema Green, Stokes, dan Gauss dibahas di Buku 26–28, integral garis medan di Buku 24.
 
 # DAFTAR BAB BUKU 23
 

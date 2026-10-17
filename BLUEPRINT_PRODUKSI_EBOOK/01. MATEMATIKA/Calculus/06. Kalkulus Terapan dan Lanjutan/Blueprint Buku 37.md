@@ -1,4 +1,6 @@
-# Pengantar Sistem Persamaan Diferensial: Formulasi dan Model Multivariabel
+# Buku 37 — Pengantar Sistem Persamaan Diferensial: Formulasi dan Model Multivariabel
+
+**Catatan:** Batas: pengantar sistem persamaan diferensial — formulasi model, titik tetap, dan analisis kualitatif sederhana; persamaan tunggal menjadi milik Buku 35–36 dan teori sistem tingkat lanjut menjadi milik cabang Persamaan Diferensial.
 
 # DAFTAR BAB BUKU 37
 

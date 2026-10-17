@@ -1,4 +1,6 @@
-# Teknik Integrasi
+# Buku 11 — Teknik Integrasi
+
+**Catatan:** Batas: teknik menghitung integral tak tentu — substitusi, parsial, fungsi rasional, dan trigonometri — pada satu peubah; penerapan luas-volume menjadi milik Buku 13, integral ganda menjadi milik Buku 19.
 
 # DAFTAR BAB BUKU 11
 

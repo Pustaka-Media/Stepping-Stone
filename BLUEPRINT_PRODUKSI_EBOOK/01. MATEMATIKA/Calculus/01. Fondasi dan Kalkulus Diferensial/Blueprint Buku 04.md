@@ -1,4 +1,6 @@
-# Turunan dan Aturan Diferensiasi
+# Buku 04 — Turunan dan Aturan Diferensiasi
+
+**Catatan:** Batas: definisi dan aturan diferensiasi fungsi satu peubah beserta notasinya; optimasi dan analisis grafik menjadi milik Buku 05–06, implisit serta fungsi invers menjadi milik Buku 07, hampiran dan teorema nilai rata-rata menjadi milik Buku 08.
 
 # DAFTAR BAB BUKU 04
 

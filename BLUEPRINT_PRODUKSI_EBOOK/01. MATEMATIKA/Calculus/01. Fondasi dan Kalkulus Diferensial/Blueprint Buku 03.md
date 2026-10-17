@@ -1,4 +1,6 @@
-# Limit dan Kekontinuan
+# Buku 03 — Limit dan Kekontinuan
+
+**Catatan:** Batas: konsep limit dan kekontinuan tingkat kalkulus lewat grafik, tabel, dan teorema dasar, tanpa bukti epsilon-delta; bukti formal menjadi milik Buku 40, turunan dan integral menjadi milik Buku 04 dan 09.
 
 # DAFTAR BAB BUKU 03
 

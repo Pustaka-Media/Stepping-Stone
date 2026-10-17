@@ -1,4 +1,6 @@
-# Gradien, Turunan Berarah, dan Bidang Singgung
+# Buku 17 — Gradien, Turunan Berarah, dan Bidang Singgung
+
+**Catatan:** Batas: gradien, turunan berarah, bidang singgung dan normal, serta hampiran linear permukaan; optimasi berbasis gradien menjadi milik Buku 18, medan vektor beserta operasinya menjadi milik Buku 22–23.
 
 # DAFTAR BAB BUKU 17
 

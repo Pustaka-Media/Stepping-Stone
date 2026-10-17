@@ -1,4 +1,6 @@
-# Aplikasi Integral pada Luas, Volume, dan Panjang Kurva
+# Buku 13 — Aplikasi Integral pada Luas, Volume, dan Panjang Kurva
+
+**Catatan:** Batas: aplikasi integral tentu pada geometri datar dan benda putar — luas, volume, panjang kurva, luas permukaan; kerja-massa-keseluruhan menjadi milik Buku 14, kegeometrian murni menjadi milik cabang Geometri, integral lipat menjadi milik Buku 19.
 
 # DAFTAR BAB BUKU 13
 

@@ -1,4 +1,6 @@
-# Medan Konservatif dan Potensial Skalar
+# Buku 25 — Medan Konservatif dan Potensial Skalar
+
+**Catatan:** Batas: medan konservatif, uji konservatif, dan potensial skalar; teknik integral garis menjadi milik Buku 24, teorema Green-Stokes-Gauss menjadi milik Buku 26–28, analisis fungsi kompleks menjadi milik Aljabar Buku 10.
 
 # DAFTAR BAB BUKU 25
 

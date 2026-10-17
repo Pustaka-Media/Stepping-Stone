@@ -1,4 +1,6 @@
-# Teorema Stokes
+# Buku 27 — Teorema Stokes
+
+**Catatan:** Batas: Teorema Stokes — sirkuitasi dan fluks curl dengan orientasi permukaan; Teorema Green menjadi milik Buku 26 dan permukaan tertutup beserta volumenya menjadi milik Buku 28.
 
 # DAFTAR BAB BUKU 27
 

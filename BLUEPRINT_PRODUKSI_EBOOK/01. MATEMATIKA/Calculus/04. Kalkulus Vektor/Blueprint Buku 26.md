@@ -1,4 +1,6 @@
-# Teorema Green dan Penerapannya
+# Buku 26 — Teorema Green dan Penerapannya
+
+**Catatan:** Batas: Teorema Green dalam dua bentuk beserta penerapannya pada daerah sambung; integral garis dasar menjadi milik Buku 24, Teorema Stokes menjadi milik Buku 27, Teorema Divergensi menjadi milik Buku 28.
 
 # DAFTAR BAB BUKU 26
 

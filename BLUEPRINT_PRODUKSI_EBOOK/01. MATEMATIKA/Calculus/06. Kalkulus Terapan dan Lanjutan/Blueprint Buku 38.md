@@ -1,4 +1,6 @@
-# Kalkulus Variasi
+# Buku 38 — Kalkulus Variasi
+
+**Catatan:** Batas: kalkulus variasi tingkat pengantar — persamaan Euler-Lagrange dan masalah klasik; optimasi fungsi biasa menjadi milik Buku 18, persamaan diferensial menjadi milik Buku 35–37, sisi teoretis tingkat lanjut tidak dibahas.
 
 # DAFTAR BAB BUKU 38
 

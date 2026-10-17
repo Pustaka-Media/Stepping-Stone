@@ -1,4 +1,6 @@
-# Pemodelan Matematika dengan Kalkulus
+# Buku 41 — Pemodelan Matematika dengan Kalkulus
+
+**Catatan:** Batas: siklus pemodelan dan studi kasus yang memakai alat kalkulus satu hingga multivariabel; teori lengkap alat tersebut menjadi milik Buku 03–35 sesuai topiknya, optimasi model operasional menjadi milik cabang Matematika Terapan.
 
 # DAFTAR BAB BUKU 41
 

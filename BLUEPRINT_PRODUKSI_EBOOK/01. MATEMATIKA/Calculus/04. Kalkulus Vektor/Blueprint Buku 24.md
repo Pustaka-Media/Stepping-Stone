@@ -1,4 +1,6 @@
-# Integral Garis pada Medan Vektor
+# Buku 24 — Integral Garis pada Medan Vektor
+
+**Catatan:** Batas: integral garis pada medan vektor — kerja, sirkuitasi, dan orientasi jalur; integral garis fungsi skalar menjadi milik Buku 21, medan konservatif-potensial menjadi milik Buku 25, Teorema Green menjadi milik Buku 26.
 
 # DAFTAR BAB BUKU 24
 

@@ -1,4 +1,6 @@
-# Koordinat Polar, Silinder, dan Bola dalam Integrasi
+# Buku 20 — Koordinat Polar, Silinder, dan Bola dalam Integrasi
+
+**Catatan:** Batas: penerapan koordinat kutub, silinder, dan bola pada integral lipat; teknik integral lipat umum menjadi milik Buku 19 dan kegeometrian statis murni menjadi milik cabang Geometri.
 
 # DAFTAR BAB BUKU 20
 

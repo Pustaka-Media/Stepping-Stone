@@ -1,4 +1,6 @@
-# Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi
+# Buku 02 — Fungsi dan Transformasi Grafik: Pergeseran, Skala, dan Komposisi
+
+**Catatan:** Batas: pengenalan fungsi beserta transformasi grafiknya serta sifat dasar fungsi eksponen dan logaritma sebagai fungsi; analisis limit dan turunan fungsi tersebut menjadi milik Buku 03–04, aturan pangkat bervariabel menjadi milik Aljabar Buku 02.
 
 # DAFTAR BAB BUKU 02
 

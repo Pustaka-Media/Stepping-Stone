@@ -1,4 +1,6 @@
-# Aproksimasi Numerik dalam Kalkulus
+# Buku 33 — Aproksimasi Numerik dalam Kalkulus
+
+**Catatan:** Batas: metode numerik untuk limit, turunan, dan integral beserta analisis galatnya; Newton-Raphson menjadi milik Buku 08, deret sebagai aproksimasi menjadi milik Buku 32, implementasi komputer menjadi milik cabang Ilmu Komputer.
 
 # DAFTAR BAB BUKU 33
 

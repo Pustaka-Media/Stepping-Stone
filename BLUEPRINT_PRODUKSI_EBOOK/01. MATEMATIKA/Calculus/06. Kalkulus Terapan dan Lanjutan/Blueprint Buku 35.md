@@ -1,4 +1,6 @@
-# Pengantar Persamaan Diferensial Biasa: Formulasi dan Model Dasar
+# Buku 35 — Pengantar Persamaan Diferensial Biasa: Formulasi dan Model Dasar
+
+**Catatan:** Batas: pengantar persamaan diferensial biasa orde satu — formulasi, metode dasar, dan model — setingkat Kalkulus II mengikuti silabus; orde tinggi menjadi milik Buku 36, sistem menjadi milik Buku 37, metode lanjut beserta persamaan diferensial parsial menjadi milik cabang Persamaan Diferensial.
 
 # DAFTAR BAB BUKU 35
 

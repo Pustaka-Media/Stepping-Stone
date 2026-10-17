@@ -1,4 +1,6 @@
-# Fungsi Multivariabel dan Geometri Ruang
+# Buku 15 — Fungsi Multivariabel dan Geometri Ruang
+
+**Catatan:** Batas: pengantar fungsi peubah banyak dan geometri ruang — domain, permukaan level, limit, dan kekontinuan — tanpa turunan parsial; turunan parsial menjadi milik Buku 16, gradien serta bidang singgung menjadi milik Buku 17.
 
 # DAFTAR BAB BUKU 15
 
