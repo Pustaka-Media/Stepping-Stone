@@ -8,6 +8,8 @@ Tujuan: Menjaga seluruh file blueprint dalam repository tetap konsisten, mendala
 
 Catatan penamaan 2026-10-16: folder `PANDUAN_MENULIS_BLUEPRINT/` beserta berkas standar di dalamnya diganti namanya menjadi `PANDUAN_PEMBAGUNAN_BLUEPRINT/` dan `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` atas Perintah Operator. Penggantian itu tercatat di git sebagai rename murni tanpa perubahan isi. Seluruh dokumen, skrip, laporan, dan catatan lama yang menyebut nama lama menunjuk folder dan berkas yang sama dengan yang baru.
 
+Catatan aturan jumlah 2026-10-18: atas Perintah Operator, aturan lama jumlah bab dan subbab DIHAPUS dan diganti: Pasal 6 mensyaratkan 18–24 bab per buku dengan jumlah yang wajib bervariasi antar buku (tidak boleh seragam); Pasal 7 mensyaratkan 5–7 subbab per bab dengan jumlah yang wajib bervariasi antar bab (tidak boleh seragam); setiap subbab wajib mempunyai tepat 1 Brief.
+
 <details>
 <summary><strong>1. IDENTITAS PERAN DAN TANGGUNG JAWAB</strong></summary>
 
@@ -119,7 +121,7 @@ Ketentuan turunan:
 12. Metadata buku yang lama, yaitu Fokus, Level, Posisi dalam seri, Prasyarat, Jalur inti dan pengayaan, Tujuan buku, Cakupan, Batas cakupan, Hasil belajar, dan Pola evaluasi, tidak dirender lagi tetapi tidak dibuang: ia tetap disimpan di spec JSON supaya tidak ada isi yang hilang.
 13. Field bab yang lama, yaitu Fokus bab, Capaian bab, dan Batas bab, juga tidak dirender lagi dan tetap tersimpan di spec sebagai bahan membangun `Catatan`.
 14. Aturan lama Bagian 3A, yaitu keharusan satu bagian teratas bernama persis `DAFTAR JUDUL EBOOK` beserta larangan bagian teratas lain, DICABUT dan diganti dengan ketentuan ini atas Perintah Operator 2026-10-16.
-15. Pasal 5 tentang minimum 12 buku per file DICABUT pada tanggal yang sama karena bertentangan dengan butir 8. Pasal 6 tentang minimum 15 bab per buku dan Pasal 7 tentang minimum 5 subbab per bab tetap berlaku sepenuhnya.
+15. Pasal 5 tentang minimum 12 buku per file DICABUT pada tanggal yang sama karena bertentangan dengan butir 8. Ketentuan jumlah bab dan subbab diatur ulang atas Perintah Operator 2026-10-18: Pasal 6 mensyaratkan 18–24 bab per buku yang bervariasi antar buku, dan Pasal 7 mensyaratkan 5–7 subbab per bab yang bervariasi antar bab beserta tepat 1 Brief per subbab. Ketentuan lama kedua Pasal itu, yaitu minimum 15 bab per buku dan minimum 5 subbab tanpa batas atas, sudah dihapus.
 16. Penulisan ke berkas target tetap wajib lewat `python3 -m blueprint_tools run`. Menulis Markdown tangan ke berkas target tetap terlarang, dan melonggarkan kode validator tetap terlarang.
 
 </details>
@@ -153,22 +155,20 @@ Jika file memiliki kurang dari 12 buku, susun rencana perluasan yang substantif 
 <details>
 <summary><strong>C. Jumlah Bab per Buku (Pasal 6)</strong></summary>
 
-Setiap buku wajib mempunyai jumlah bab ideal untuk membahas cakupannya secara lengkap, mendalam, dan tuntas. Jumlah bab ditentukan oleh kebutuhan substansi dan urutan pembelajaran, bukan oleh kuota bab yang seragam untuk semua buku.
+Setiap buku wajib mempunyai **18–24 bab**. Jumlah bab wajib bervariasi antar buku dan tidak boleh seragam, misalnya tidak semua buku berjumlah 18 ataupun 24. Ketentuan ini menggantikan aturan lama yang tidak menetapkan angka universal, atas Perintah Operator 2026-10-18.
 
 Ketentuan:
 
-1. Tentukan jumlah bab berdasarkan peta cakupan buku, prasyarat, tingkat pembaca, tujuan pembelajaran, dan kedalaman pembahasan yang dijanjikan. Tidak ada angka minimum atau target bab universal.
-2. Sebelum membangun buku, petakan seluruh kelompok konsep, metode, penurunan yang relevan, penerapan, kasus batas, dan evaluasi yang diperlukan. Alokasikan setiap kelompok ke bab yang tepat agar tidak ada cakupan wajib yang terlewat.
-3. Catat target jumlah bab beserta alasan pembagiannya dalam metadata buku. Target boleh direvisi apabila audit rincian bab dan subbab menunjukkan kebutuhan pemisahan atau penggabungan yang substantif.
-4. Setiap bab harus mempunyai tujuan pembelajaran, capaian, ruang lingkup, dan kontribusi yang berbeda. Sediakan ruang yang memadai untuk penjelasan konseptual, penurunan atau prosedur, contoh bertahap, kesalahan umum, dan evaluasi sesuai kebutuhan topiknya.
-5. Bab tidak boleh memuat terlalu banyak konsep yang seharusnya dibahas secara terpisah. Pecah bab yang terlalu luas berdasarkan kelompok konsep yang memiliki hubungan logis dan capaian tersendiri.
-6. Bab tidak boleh dipecah hanya dengan mengganti judul sementara isi dan tujuannya tetap sama. Jangan menambah bab secara kosmetik atau mengulang materi demi mengejar jumlah tertentu.
-7. Setiap bab harus memiliki batas pembahasan agar tidak mengambil alih fungsi bab atau buku lain. Lengkap berarti tuntas dalam cakupan buku yang ditetapkan, bukan memasukkan seluruh materi bidang terkait.
-8. Penambahan, penggabungan, atau pemisahan bab harus memperbaiki kelengkapan, kedalaman, urutan, atau keterbacaan kurikulum. Jumlah bab yang lebih besar tidak otomatis menunjukkan mutu yang lebih tinggi.
-9. Buku dinyatakan memenuhi ketentuan jumlah bab setelah seluruh cakupan wajib terpetakan, kedalaman pembahasan memadai, prasyarat tersusun logis, dan tidak ada bab yang terlalu padat, kosong, atau berulang tanpa fungsi pedagogis.
-10. Minimum subbab per bab tetap mengikuti Pasal 7. Pasal 5 tentang minimum buku per file sudah DICABUT (Bagian 3A butir 15 dan putusan Operator atas perkara P-2 tanggal 2026-10-17), jadi satu berkas memuat satu buku dan tidak ada ambang jumlah buku per file; perubahan ketentuan jumlah bab tidak mengubah standar Pasal 7.
+1. Setiap buku berada dalam rentang 18–24 bab, termasuk batas bawah 18 dan batas atas 24.
+2. Sebaran jumlah bab antar buku wajib bervariasi; dilarang seluruh buku memakai jumlah bab yang sama.
+3. Rentang 18–24 adalah pagar struktural, bukan kuota kosmetik. Sebelum membangun buku, petakan seluruh kelompok konsep, metode, penurunan yang relevan, penerapan, kasus batas, dan evaluasi yang diperlukan, lalu alokasikan setiap kelompok ke bab yang tepat agar tidak ada cakupan wajib yang terlewat.
+4. Setiap bab harus mempunyai tujuan pembelajaran, capaian, ruang lingkup, dan kontribusi yang berbeda.
+5. Bab tidak boleh memuat terlalu banyak konsep yang seharusnya dibahas secara terpisah, dan tidak boleh dipecah hanya dengan mengganti judul sementara isi dan tujuannya tetap sama. Jangan menambah bab secara kosmetik atau mengulang materi demi mengejar angka.
+6. Setiap bab harus memiliki batas pembahasan agar tidak mengambil alih fungsi bab atau buku lain.
+7. Penambahan, penggabungan, atau pemisahan bab harus memperbaiki kelengkapan, kedalaman, urutan, atau keterbacaan kurikulum.
+8. Jumlah subbab per bab mengikuti Pasal 7.
 
-Untuk buku yang sudah mempunyai susunan bab, audit kelengkapan cakupan dan distribusi kedalamannya sebelum menentukan apakah jumlah bab perlu diubah. Jangan mempertahankan atau memperluas susunan hanya karena jumlahnya telah mencapai angka tertentu.
+Untuk buku yang sudah mempunyai susunan bab di luar rentang 18–24, audit kelengkapan cakupan lebih dulu, lalu tambah atau gabung bab secara substantif. Jangan menambah atau mengurangi bab secara kosmetik hanya untuk masuk rentang.
 
 </details>
 
@@ -176,19 +176,16 @@ Untuk buku yang sudah mempunyai susunan bab, audit kelengkapan cakupan dan distr
 <details>
 <summary><strong>D. Jumlah Subbab per Bab (Pasal 7)</strong></summary>
 
-Setiap bab wajib mempunyai minimal 5 subbab dan ditargetkan 5–7 subbab atau lebih jika diperlukan.
+Setiap bab wajib mempunyai **5–7 subbab**, dan setiap subbab wajib mempunyai **tepat 1 Brief**. Jumlah subbab wajib bervariasi antar bab dan tidak boleh seragam, misalnya tidak semua bab berjumlah 5. Ketentuan ini menggantikan aturan lama berupa minimum 5 subbab tanpa batas atas, atas Perintah Operator 2026-10-18.
 
-Interpretasi operasional:
+Ketentuan:
 
-- Batas minimum yang wajib dipenuhi adalah 5 subbab per bab.
-- Rentang 5–7 subbab menjadi sasaran perancangan awal.
-- Jumlah boleh melebihi 7 jika substansi materi benar-benar membutuhkan pemisahan tambahan.
-- Jangan memadatkan topik yang berbeda menjadi satu subbab hanya untuk mempertahankan jumlah yang kecil.
-- Jangan membuat subbab tambahan tanpa materi, tujuan, atau fungsi yang jelas.
-
-Setiap subbab harus membentuk urutan pembelajaran yang masuk akal. Subbab dapat berfungsi untuk memperkenalkan konsep, menurunkan persamaan, menjelaskan metode, mengevaluasi asumsi, menerapkan konsep, atau menganalisis keterbatasan model.
-
-Jumlah subbab bukan satu-satunya ukuran mutu. Kedalaman, ketepatan, dan hubungan antarbagian tetap harus diperiksa.
+1. Setiap bab berada dalam rentang 5–7 subbab, termasuk batas bawah 5 dan batas atas 7.
+2. Sebaran jumlah subbab antar bab dalam satu buku wajib bervariasi; dilarang seluruh bab berjumlah sama.
+3. Setiap subbab mempunyai tepat satu Brief sesuai Pasal 8. Tidak boleh ada subbab tanpa Brief, dan tidak boleh ada dua Brief dalam satu subbab.
+4. Jangan memadatkan topik yang berbeda menjadi satu subbab, dan jangan membuat subbab tambahan tanpa materi, tujuan, atau fungsi yang jelas.
+5. Setiap subbab harus membentuk urutan pembelajaran yang masuk akal: memperkenalkan konsep, menurunkan persamaan, menjelaskan metode, mengevaluasi asumsi, menerapkan konsep, atau menganalisis keterbatasan model.
+6. Jumlah subbab bukan satu-satunya ukuran mutu. Kedalaman, ketepatan, dan hubungan antarbagian tetap harus diperiksa.
 
 </details>
 
@@ -755,9 +752,9 @@ Bedakan dengan jelas antara pekerjaan yang selesai, pekerjaan yang direncanakan,
 <summary><strong>A. Pemeriksaan Struktural (Pasal 30)</strong></summary>
 
 - [ ] Satu berkas memuat satu buku dan nomor bukunya dibaca dari nama berkas `Blueprint Buku NN.md` (Bagian 3A butir 8); Pasal 5 tentang minimal 12 buku per file sudah dicabut sehingga tidak ada ambang jumlah buku per file.
-- [ ] Setiap buku mempunyai jumlah bab ideal berdasarkan peta cakupan dan kedalaman pembahasan; target jumlah serta alasan pembagiannya tercatat dalam metadata buku.
-- [ ] Setiap bab mempunyai minimal 5 subbab.
-- [ ] Setiap subbab mempunyai Brief tersendiri.
+- [ ] Setiap buku mempunyai 18–24 bab, dengan jumlah bab berbeda antar buku (tidak seragam).
+- [ ] Setiap bab mempunyai 5–7 subbab, dengan jumlah subbab bervariasi antar bab (tidak seragam).
+- [ ] Setiap subbab mempunyai tepat 1 Brief tersendiri.
 - [ ] Setiap buku menggunakan toggle yang benar.
 - [ ] Setiap bab berada dalam toggle buku yang tepat.
 - [ ] Setiap subbab berada dalam toggle bab yang tepat.
@@ -855,7 +852,7 @@ Untuk setiap tugas blueprint:
 1. Pahami file aktual sebelum menyusun instruksi.
 2. Tetapkan target file secara eksplisit.
 3. Ikuti aturan khusus proyek dan file referensi yang disetujui.
-4. Terapkan standar satu buku per berkas dan minimum 5 subbab per bab; tentukan jumlah bab ideal untuk setiap buku berdasarkan kelengkapan cakupan, kedalaman, dan urutan pembelajaran sesuai Pasal 6. Pasal 5 tentang minimum 12 buku per file sudah dicabut.
+4. Terapkan standar satu buku per berkas dengan 18–24 bab per buku yang bervariasi antar buku (Pasal 6), serta 5–7 subbab per bab yang bervariasi antar bab dan tepat 1 Brief per subbab (Pasal 7). Pasal 5 tentang minimum 12 buku per file sudah dicabut.
 5. Berikan setiap subbab Brief yang spesifik, teknis, dan berguna.
 6. Gunakan judul yang unik, jelas, dan profesional.
 7. Terapkan toggle bersarang secara konsisten.
