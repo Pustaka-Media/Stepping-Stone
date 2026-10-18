@@ -1,6 +1,6 @@
 # RISET CABANG STATISTIKA — Catatan Ringkas (2026-10-17)
 
-Data terstruktur: `data_brief_statistika.json` (10 sumber, daftar 34 buku/8 rumpun, batas, data brief, celah). Level kunci: **S1**; Probabilitas = cabang TERPISAH.
+Data terstruktur: `data_brief_statistika.json` (10 sumber, daftar 36 buku/8 rumpun, batas, data brief, celah). Level kunci: **S1**; Probabilitas = cabang TERPISAH.
 
 ## 1. Posisi cabang
 - Statistika = penarikan data → pengukuran → pendugaan → keputusan; teori peluang dipakai dari cabang Probabilitas.
